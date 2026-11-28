@@ -1,5 +1,31 @@
 # 变更日志
 
+### 章节级二级索引：App 可单章点播，不必整包下载
+
+发布物仍是「每课一包」的 tar（193 卷 / 34.7 GB / 421,210 个文件），新增两层索引，**不改发布物**：
+
+| 产物 | 内容 | 规模 |
+|---|---|---|
+| `media-chapters.json` | 章 → {课程, 分卷, 索引文件, 时长, 字节, 文件数} | 189 门 · 2,169 章 · 766 KB |
+| `<分卷>.tar.idx.json` | 分卷内每个文件的 `{路径, 偏移 o, 字节 s}` | 193 个 · 合计 41 MB |
+
+口径：`o` 是 **tar 内数据起始**（已跳过 512 字节头），`s` 是字节数；`Range: bytes=o-(o+s-1)` 取回的就是该文件本体。GitHub 附件支持 Range，因此 App 只需先读 `media-chapters.json` 定位章，再读对应 `.idx.json` 定位切片，逐段取流。
+
+**端到端实证**（`scratch/verify_chapter_stream.py`，走镜像 = 匿名用户路径）：
+
+```
+抽样章节 04-gushang/09-guke-yingxiang-zhenduan / 09-guhuaisi-daixie（263 文件 · 569 s）
+  ✅ master.m3u8          Range 225144832-225145336 → 505 B
+  ✅ 1080p/index.m3u8     Range 201187840-201190072 → 2,233 B
+  ✅ 1080p/seg_00001.m4s  Range 201355264-201440167 → 84,904 B
+  ✅ poster.jpg           Range 225145856-225151722 → 5,867 B
+  → 4/4 与本地 sha256 一致
+```
+
+生成器：`python scripts/build_media_chapter_index.py`（`npm run media:chapters`）；下载页 `npm run media:page` 已把两者入口写进 KPI 与页脚。<br>
+`media-index.json` 增 `chapterIndex` 指针（含 `howto`），App 侧无需硬编码文件名。
+
+
 ### 实名回归门 + 外源证据去名 + App 下载导航页
 
 **一、`scripts/check_anon_names.js`（已接进 `npm run check`）**

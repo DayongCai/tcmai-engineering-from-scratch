@@ -45,6 +45,19 @@ if (!fs.existsSync(INDEX)) {
 const bundle = JSON.parse(fs.readFileSync(INDEX, 'utf8'));
 const base = `https://github.com/${REPO}/releases/download/${TAG}/`;
 
+// 章节级二级索引（可选）：存在时在页面上给出单章点播入口与统计
+let chaptersDoc = null;
+const chaptersPath = path.join(RELEASE, 'media-chapters.json');
+if (fs.existsSync(chaptersPath)) {
+  chaptersDoc = JSON.parse(fs.readFileSync(chaptersPath, 'utf8'));
+}
+const chapterCount = new Map();
+if (chaptersDoc) {
+  for (const c of chaptersDoc.chapters) {
+    chapterCount.set(c.course, (chapterCount.get(c.course) || 0) + 1);
+  }
+}
+
 const courses = bundle.bundles.map((b) => {
   const [dept, slug] = b.course.split('/');
   return {
@@ -89,6 +102,14 @@ const indexJson = {
     page: `https://github.com/${BOOKS_REPO}/releases/tag/${BOOKS_TAG}`,
     mirror: MIRROR + `https://github.com/${BOOKS_REPO}/releases/tag/${BOOKS_TAG}`,
   },
+  chapterIndex: chaptersDoc ? {
+    asset: 'media-chapters.json',
+    url: base + 'media-chapters.json',
+    mirror: MIRROR + base + 'media-chapters.json',
+    schema: chaptersDoc.schema,
+    totals: chaptersDoc.totals,
+    howto: 'chapter → part/idx；再按 idx 里的 {o,s} 发 Range: bytes=o-(o+s-1) 取单个切片，即单章点播。',
+  } : { asset: null, note: '尚未生成章节级索引（跑 npm run media:chapters）' },
   courses,
 };
 fs.writeFileSync(path.join(RELEASE, 'media-index.json'),
@@ -172,6 +193,7 @@ const html = `<!doctype html>
     <div><span>分卷</span><b>${totals.parts}</b></div>
     <div><span>总体积</span><b>${gb(totals.bytes)} GB</b></div>
     <div><span>总时长</span><b>${hm(totals.durationSec)}</b></div>
+    ${chaptersDoc ? `<div><span>章节索引</span><b>${chaptersDoc.totals.chapters} 章</b></div>` : ''}
   </div>
 
   <p class="lede">配套教材：<a href="https://github.com/${BOOKS_REPO}/releases/tag/${BOOKS_TAG}">五卷 EPUB / PDF</a>
@@ -181,7 +203,9 @@ const html = `<!doctype html>
 
   <footer>
     本资料为人类共同知识财产的整理与再表述，不等于原著；引用只为溯源，不署个人姓名与职务。<br>
-    机器可读清单：<code>media-index.json</code>（同目录）；直链格式 <code>${esc(base)}&lt;分卷名&gt;</code>。<br>
+    机器可读清单：<code>media-index.json</code>（课程/分卷）；单章点播用 <code>media-chapters.json</code> + 各分卷的 <code>*.tar.idx.json</code>。<br>
+    直链格式 <code>${esc(base)}&lt;分卷名&gt;</code>；GitHub 附件支持 Range，按索引里的 <code>o</code>（数据起始）与 <code>s</code>（字节）取
+    <code>Range: bytes=o-(o+s-1)</code> 即可只下这一章的切片，不必整包。<br>
     仓库：<a href="https://github.com/${REPO}/releases/tag/${TAG}">${REPO} · ${TAG}</a>
   </footer>
 </body>
