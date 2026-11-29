@@ -35,6 +35,15 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HANZI = re.compile(r"[\u4e00-\u9fff]")
 BAD = re.compile(r"待补|TODO|占位|待填|XXX")
+# 成稿层去名：底本正文里的「姓氏＋职称」统一改为通用称谓。
+# 底本层 units.json 保留逐字原名（可溯源），本脚本只在教材章落笔时改写，并在章首声明。
+TITLE_ANON = re.compile(r"[一-龥]{2,3}\s*(?:教授|院士|研究员|主任医师|副主任医师|国医大师|名老中医)")
+
+
+def anonymize(text):
+    if not text:
+        return text
+    return TITLE_ANON.sub("有关学者", text)
 H2 = re.compile(r"^##\s+(.+)$", re.M)
 
 
@@ -81,6 +90,10 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals):
         f"全书 {len(cfg['chapters'])} 章 / {total_units} 单元 / {total_hanzi:,} 汉字；"
         f"本章 {len(cu)} 单元 / {ch_hanzi:,} 汉字。证据层：`{cfg['basisEvidence']}`。"
     )
+    L.append(
+        "> **去名**：底本正文中的原姓名与职称，按成稿层口径统一写作「有关学者」；"
+        f"逐字原文见 `{cfg['unitsPath']}`（底本层保留署名，可溯源）。"
+    )
     L.append(f"> **本章要回答的问题：** {ch['question']}")
     L.append(
         "> **免责**：本章为教学整理，不构成诊断或治疗建议；"
@@ -101,10 +114,10 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals):
     L.append("| 单元 | 底本 locator | 底本来源 | 汉字 | 首句 |")
     L.append("|---:|---|---|---:|---|")
     for i, u in enumerate(cu, 1):
-        body = u.get("body") or ""
+        body = anonymize(u.get("body") or "")
         L.append(
             "| %d | `%s` | %s | %s | %s |"
-            % (i, u.get("locator") or "", u.get("source") or "", f"{hanzi(body):,}", first_sentence(body))
+            % (i, u.get("locator") or "", u.get("source") or "", f"{hanzi(body):,}", anonymize(first_sentence(body)))
         )
     L.append("")
 
