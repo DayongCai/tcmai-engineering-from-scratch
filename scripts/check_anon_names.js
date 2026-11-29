@@ -157,4 +157,33 @@ if (violations.length) {
   process.exit(1);
 }
 
+// 反向守卫：底本层必须保留原著署名（去名脚本不许越界到这里）
+const dibenFiles = [];
+for (const base of [path.join(ROOT, 'standards')]) {
+  if (!fs.existsSync(base)) continue;
+  for (const de of fs.readdirSync(base, { withFileTypes: true })) {
+    if (!de.isDirectory()) continue;
+    for (const name of ['units.json', '底本.json']) {
+      const p = path.join(base, de.name, name);
+      if (fs.existsSync(p)) dibenFiles.push(p);
+    }
+  }
+}
+let dibenHits = 0;
+const dibenScanned = [];
+for (const p of dibenFiles) {
+  let t = '';
+  try { t = fs.readFileSync(p, 'utf8'); } catch { continue; }
+  dibenScanned.push(p);
+  TITLE.lastIndex = 0;
+  let m;
+  while ((m = TITLE.exec(t)) !== null) dibenHits += 1;
+}
+if (dibenScanned.length && dibenHits === 0) {
+  console.error(`\n✗ 底本层被误去名：${dibenScanned.length} 个 units/底本 文件里一处原著署名都没有。`);
+  console.error('  口径：底本是逐字原文，署名保留才可溯源（见 docs/开源与署名口径.md）。');
+  process.exit(1);
+}
+
 console.log(`✓ 实名回归门通过：扫描 ${files.length} 个文件 · 黑名单 ${deny.size} 条 · 0 处命中`);
+console.log(`  底本层署名保留：${dibenHits} 处 / ${dibenScanned.length} 文件（逐字原文，可溯源；去名不到这一层）`);
