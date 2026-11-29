@@ -40485,8 +40485,8 @@
    "videoStatus": "platform",
    "lectures": 6,
    "teachingChapters": 6,
-   "textbookChapters": 34,
-   "mappedBy": null,
+   "textbookChapters": 6,
+   "mappedBy": "teaching=textbook 序号",
    "status": "linked",
    "linkedLectures": 6,
    "unlinkedLectures": 0,
@@ -40504,12 +40504,12 @@
      "textbook": [
       {
        "no": 1,
-       "title": "公理 0 · 三为枢纽：信息的三元结构",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/01-第1章-公理 0 · 三为枢纽：信息的三元结构.md"
+       "title": "三元结构：第三根支柱是语义，不是算力",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/01-第1章-三元结构：第三根支柱是语义，不是算力.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "三元结构",
+     "linkedBy": "order",
+     "keyword": null,
      "unitEvidence": null
     },
     {
@@ -40525,13 +40525,13 @@
      "textbook": [
       {
        "no": 2,
-       "title": "公理 1 · 中边结构：完备知识 = 隐中心 + 显边缘",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/02-第2章-公理 1 · 中边结构：完备知识 = 隐中心 + 显边缘.md"
+       "title": "学科定位：研究对象是信息的运动",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/02-第2章-学科定位：研究对象是信息的运动.md"
       }
      ],
-     "linkedBy": "unit",
+     "linkedBy": "order",
      "keyword": null,
-     "unitEvidence": "unit-body:学科定位"
+     "unitEvidence": null
     },
     {
      "lectureNo": 3,
@@ -40546,13 +40546,13 @@
      "textbook": [
       {
        "no": 3,
-       "title": "公理 2 · 去中降维：从证候到症状的展开",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/03-第3章-公理 2 · 去中降维：从证候到症状的展开.md"
+       "title": "标准化：标准是代码里的枚举与校验",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/03-第3章-标准化：标准是代码里的枚举与校验.md"
       }
      ],
-     "linkedBy": "unit",
+     "linkedBy": "order",
      "keyword": null,
-     "unitEvidence": "unit-body:标准化"
+     "unitEvidence": null
     },
     {
      "lectureNo": 4,
@@ -40567,13 +40567,13 @@
      "textbook": [
       {
        "no": 4,
-       "title": "公理 3 · 自乘升维：从症状到知识族的细化",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/04-第4章-公理 3 · 自乘升维：从症状到知识族的细化.md"
+       "title": "挖掘：规则是假设，不是知识",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/04-第4章-挖掘：规则是假设，不是知识.md"
       }
      ],
-     "linkedBy": "unit",
+     "linkedBy": "order",
      "keyword": null,
-     "unitEvidence": "unit-body:lift"
+     "unitEvidence": null
     },
     {
      "lectureNo": 5,
@@ -40588,13 +40588,13 @@
      "textbook": [
       {
        "no": 5,
-       "title": "公理 4 · 阴阳互含：显的变化即隐的显现",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/05-第5章-公理 4 · 阴阳互含：显的变化即隐的显现.md"
+       "title": "学科建设：先保资源，再做挖掘",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/05-第5章-学科建设：先保资源，再做挖掘.md"
       }
      ],
-     "linkedBy": "unit",
+     "linkedBy": "order",
      "keyword": null,
-     "unitEvidence": "unit-body:学科建设"
+     "unitEvidence": null
     },
     {
      "lectureNo": 6,
@@ -40609,13 +40609,13 @@
      "textbook": [
       {
        "no": 6,
-       "title": "公理 5 · 尺度伸缩：编码—检索—挖掘的自相似",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/06-第6章-公理 5 · 尺度伸缩：编码—检索—挖掘的自相似.md"
+       "title": "临床信息：采集负担决定数据质量",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/06-第6章-临床信息：采集负担决定数据质量.md"
       }
      ],
-     "linkedBy": "unit",
+     "linkedBy": "order",
      "keyword": null,
-     "unitEvidence": "unit-body:临床信息"
+     "unitEvidence": null
     }
    ]
   },
