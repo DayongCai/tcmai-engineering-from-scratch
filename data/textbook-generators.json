@@ -125,6 +125,54 @@
       "rewriteBlocks": false,
       "granularity": "母本章",
       "why": "医院信息化与病案管理：教材章按母本粒度出（18 章），从 standards/11-yiyuan-xinxihua-bingan/units.json 整篇产出（判断层在 textbook-hand.json），--std 11-yiyuan-xinxihua-bingan --check 逐字节比对。"
+    },
+    "02-zhongyiyao-zhengce-fagui": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "源教材正文层",
+      "why": "中医药政策与法规：8 章，由 build_textbook_from_units.py 从 standards/02-zhongyiyao-zhengce-fagui/units.json 整篇产出（判断层在 textbook-hand.json），--std 02-zhongyiyao-zhengce-fagui --check 逐字节比对。"
+    },
+    "03-zhongyi-guanli-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "源教材正文层",
+      "why": "中医管理学：8 章，由 build_textbook_from_units.py 从 standards/03-zhongyi-guanli-xue/units.json 整篇产出（判断层在 textbook-hand.json），--std 03-zhongyi-guanli-xue --check 逐字节比对。"
+    },
+    "05-zhongyi-wenhua-chuanbo": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "中医文化传播学：6 章，由 build_textbook_from_units.py 从 standards/05-zhongyi-wenhua-chuanbo/units.json 整篇产出（判断层在 textbook-hand.json），--std 05-zhongyi-wenhua-chuanbo --check 逐字节比对。"
+    },
+    "07-zhongyi-jiaoyu-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "中医教育学：8 章，由 build_textbook_from_units.py 从 standards/07-zhongyi-jiaoyu-xue/units.json 整篇产出（判断层在 textbook-hand.json），--std 07-zhongyi-jiaoyu-xue --check 逐字节比对。"
+    },
+    "08-jiankang-fuwu-guanli": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "源教材正文层",
+      "why": "健康服务与管理：8 章，由 build_textbook_from_units.py 从 standards/08-jiankang-fuwu-guanli/units.json 整篇产出（判断层在 textbook-hand.json），--std 08-jiankang-fuwu-guanli --check 逐字节比对。"
+    },
+    "12-zhongyiyao-biaozhunhua": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "中医药标准化：8 章，由 build_textbook_from_units.py 从 standards/12-zhongyiyao-biaozhunhua/units.json 整篇产出（判断层在 textbook-hand.json），--std 12-zhongyiyao-biaozhunhua --check 逐字节比对。"
+    },
+    "14-zhishichanquan-zhuanhua": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "中医药知识产权与成果转化：6 章，由 build_textbook_from_units.py 从 standards/14-zhishichanquan-zhuanhua/units.json 整篇产出（判断层在 textbook-hand.json），--std 14-zhishichanquan-zhuanhua --check 逐字节比对。"
+    },
+    "15-zhongyi-guojijiaoyu": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "中医国际教育与传播：6 章，由 build_textbook_from_units.py 从 standards/15-zhongyi-guojijiaoyu/units.json 整篇产出（判断层在 textbook-hand.json），--std 15-zhongyi-guojijiaoyu --check 逐字节比对。"
     }
   }
 }

@@ -15,10 +15,10 @@
   "chaptersTarget": 2169,
   "chaptersBuilt": 2169,
   "chaptersPct": 100,
-  "textbookSubjects": 170,
-  "textbookChapters": 2421,
-  "hanzi": 32384387,
-  "nonWs": 39450319,
+  "textbookSubjects": 178,
+  "textbookChapters": 2479,
+  "hanzi": 32664345,
+  "nonWs": 39873267,
   "syndromes": 97,
   "syndromeUnits": 104,
   "shanghanTiao": 398,
@@ -115,7 +115,7 @@
  "gaps": [
   {
    "kind": "教材缺稿",
-   "n": 19,
+   "n": 11,
    "detail": [
     "中医系/医学衷中参西录选读(10章)",
     "骨伤系/骨伤解剖学(10章)",
@@ -127,8 +127,7 @@
     "骨伤系/骨质疏松与退行性疾病(8章)",
     "骨伤系/中医整脊学(8章)",
     "骨伤系/康复工程与支具学(8章)",
-    "骨伤系/骨伤康复评定(8章)",
-    "管理系/中医药政策与法规(8章)"
+    "骨伤系/骨伤康复评定(8章)"
    ],
    "fix": "按目标章节数从大到小补稿（先补 14 章的病理生理学、12 章的大语言模型/细胞生物学）"
   },
@@ -142,7 +141,7 @@
   },
   {
    "kind": "教材过薄",
-   "n": 63,
+   "n": 71,
    "detail": [
     "中医面部望诊学 749 字/章",
     "管理实习与实践 1253 字/章",
@@ -264,10 +263,10 @@
    "subjects": 26,
    "chaptersTarget": 292,
    "chaptersBuilt": 292,
-   "textbookSubjects": 18,
-   "hanzi": 5059427,
-   "thin": 1,
-   "noBook": 8,
+   "textbookSubjects": 26,
+   "hanzi": 5339385,
+   "thin": 9,
+   "noBook": 0,
    "videos": 0
   },
   {

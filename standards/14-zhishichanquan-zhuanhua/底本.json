@@ -1,0 +1,51 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 6,
+  "units": 30,
+  "hanzi": 14970
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "一张方子不是一件财产，它是一束可以分开主张的权利",
+   "units": 5,
+   "hanzi": 2596
+  },
+  {
+   "no": 2,
+   "title": "中药的知识产权不是一个筐，是五种互不替代的保护",
+   "units": 5,
+   "hanzi": 2549
+  },
+  {
+   "no": 3,
+   "title": "专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的",
+   "units": 5,
+   "hanzi": 2414
+  },
+  {
+   "no": 4,
+   "title": "转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段",
+   "units": 5,
+   "hanzi": 2449
+  },
+  {
+   "no": 5,
+   "title": "新技术的麻烦不在能不能申请，在申请下来算谁的",
+   "units": 5,
+   "hanzi": 2398
+  },
+  {
+   "no": 6,
+   "title": "侵权判定不比两个方子像不像，比权利要求覆盖不覆盖",
+   "units": 5,
+   "hanzi": 2564
+  }
+ ]
+}

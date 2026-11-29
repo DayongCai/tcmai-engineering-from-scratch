@@ -13,10 +13,10 @@
     "hanziCount": "上述文件 [\\u4e00-\\u9fa5] 字符数"
   },
   "gapBodyStats": {
-    "gapSubjects": 19,
-    "gapWithBody": 19,
-    "gapWithBodyChapters": 154,
-    "gapWithBodyChars": 592752,
+    "gapSubjects": 11,
+    "gapWithBody": 11,
+    "gapWithBodyChapters": 96,
+    "gapWithBodyChars": 374897,
     "gapNoBody": 0
   },
   "totals": {
@@ -26,32 +26,32 @@
     "electives": 18,
     "hours": 11547,
     "chaptersTarget": 2169,
-    "textbookSubjects": 170,
-    "baseSubjects": 150,
+    "textbookSubjects": 178,
+    "baseSubjects": 158,
     "extSubjects": 2,
     "hbSubjects": 18,
-    "baseHours": 8829,
+    "baseHours": 9207,
     "extHours": 90,
     "hbHours": 1620,
-    "baseChapters": 2153,
+    "baseChapters": 2211,
     "extChapters": 138,
     "hbChapters": 130,
-    "baseNonWs": 38999807,
+    "baseNonWs": 39422755,
     "extNonWs": 214152,
     "hbNonWs": 236360,
-    "coverageBaseHours": 76.5,
-    "coverageBaseSubjects": 79.4,
-    "textbookHours": 10539,
-    "chapters": 2421,
-    "hanzi": 32384387,
-    "nonWs": 39450319,
+    "coverageBaseHours": 79.7,
+    "coverageBaseSubjects": 83.6,
+    "textbookHours": 10917,
+    "chapters": 2479,
+    "hanzi": 32664345,
+    "nonWs": 39873267,
     "metaWords": 33874545,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
     "registrySubjects": 101,
-    "coverageSubjects": 89.9,
-    "coverageHours": 91.3,
+    "coverageSubjects": 94.2,
+    "coverageHours": 94.5,
     "semesters": 10
   },
   "prereqStats": {
@@ -104,7 +104,7 @@
       "subjects": 23,
       "hours": 1458,
       "weekly": 81,
-      "textbooks": 20,
+      "textbooks": 21,
       "depts": 9
     },
     {
@@ -114,7 +114,7 @@
       "subjects": 25,
       "hours": 1593,
       "weekly": 88.5,
-      "textbooks": 21,
+      "textbooks": 23,
       "depts": 9
     },
     {
@@ -124,7 +124,7 @@
       "subjects": 37,
       "hours": 2196,
       "weekly": 122,
-      "textbooks": 35,
+      "textbooks": 37,
       "depts": 8
     },
     {
@@ -134,7 +134,7 @@
       "subjects": 35,
       "hours": 1926,
       "weekly": 107,
-      "textbooks": 30,
+      "textbooks": 31,
       "depts": 8
     },
     {
@@ -144,7 +144,7 @@
       "subjects": 18,
       "hours": 810,
       "weekly": 45,
-      "textbooks": 13,
+      "textbooks": 15,
       "depts": 8
     },
     {
@@ -13611,10 +13611,10 @@
           "bridge": "法规条文→检索问答 / 合规判断→规则树",
           "textbook": {
             "dir": "textbooks/06-guanli/02-zhongyiyao-zhengce-fagui",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 37506,
+            "nonWs": 57045,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -13635,7 +13635,7 @@
             "order": 2
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -13654,10 +13654,10 @@
           "bridge": "科室绩效→多指标评价 / 资源配置→线性规划",
           "textbook": {
             "dir": "textbooks/06-guanli/03-zhongyi-guanli-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 38497,
+            "nonWs": 60328,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -13680,7 +13680,7 @@
             "order": 3
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -13748,10 +13748,10 @@
           "bridge": "传播内容→主题建模 / 受众画像→用户分群",
           "textbook": {
             "dir": "textbooks/06-guanli/05-zhongyi-wenhua-chuanbo",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 6,
+            "hanzi": 26697,
+            "nonWs": 39222,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -13778,7 +13778,7 @@
             "order": 5
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -13846,10 +13846,10 @@
           "bridge": "教学评价→学习分析 / 课程图谱→先修关系图",
           "textbook": {
             "dir": "textbooks/06-guanli/07-zhongyi-jiaoyu-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 37779,
+            "nonWs": 56130,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -13872,7 +13872,7 @@
             "order": 9
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -13891,10 +13891,10 @@
           "bridge": "健康档案→数据治理 / 干预方案→推荐系统",
           "textbook": {
             "dir": "textbooks/06-guanli/08-jiankang-fuwu-guanli",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 41967,
+            "nonWs": 66648,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -13917,7 +13917,7 @@
             "order": 10
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -14080,10 +14080,10 @@
           "bridge": "证候术语→本体与编码 / 标准符合性→自动核查",
           "textbook": {
             "dir": "textbooks/06-guanli/12-zhongyiyao-biaozhunhua",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 41003,
+            "nonWs": 62024,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -14106,7 +14106,7 @@
             "order": 16
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -14168,10 +14168,10 @@
           "bridge": "专利检索→文本相似 / 转化路径→决策支持",
           "textbook": {
             "dir": "textbooks/06-guanli/14-zhishichanquan-zhuanhua",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 6,
+            "hanzi": 28067,
+            "nonWs": 40151,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -14197,7 +14197,7 @@
             "order": 21
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -14216,10 +14216,10 @@
           "bridge": "多语种教材→i18n 流水线 / 术语对齐→跨语言嵌入",
           "textbook": {
             "dir": "textbooks/06-guanli/15-zhongyi-guojijiaoyu",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 6,
+            "hanzi": 28442,
+            "nonWs": 41400,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -14245,7 +14245,7 @@
             "order": 24
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -14862,10 +14862,10 @@
           "bridge": "法规条文→检索问答 / 合规判断→规则树",
           "textbook": {
             "dir": "textbooks/06-guanli/02-zhongyiyao-zhengce-fagui",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 37506,
+            "nonWs": 57045,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -14886,7 +14886,7 @@
             "order": 2
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -14905,10 +14905,10 @@
           "bridge": "科室绩效→多指标评价 / 资源配置→线性规划",
           "textbook": {
             "dir": "textbooks/06-guanli/03-zhongyi-guanli-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 38497,
+            "nonWs": 60328,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -14931,7 +14931,7 @@
             "order": 3
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -14999,10 +14999,10 @@
           "bridge": "传播内容→主题建模 / 受众画像→用户分群",
           "textbook": {
             "dir": "textbooks/06-guanli/05-zhongyi-wenhua-chuanbo",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 6,
+            "hanzi": 26697,
+            "nonWs": 39222,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -15029,7 +15029,7 @@
             "order": 5
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -15198,10 +15198,10 @@
           "bridge": "教学评价→学习分析 / 课程图谱→先修关系图",
           "textbook": {
             "dir": "textbooks/06-guanli/07-zhongyi-jiaoyu-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 37779,
+            "nonWs": 56130,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -15224,7 +15224,7 @@
             "order": 9
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -15243,10 +15243,10 @@
           "bridge": "健康档案→数据治理 / 干预方案→推荐系统",
           "textbook": {
             "dir": "textbooks/06-guanli/08-jiankang-fuwu-guanli",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 41967,
+            "nonWs": 66648,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -15269,7 +15269,7 @@
             "order": 10
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -15531,10 +15531,10 @@
           "bridge": "证候术语→本体与编码 / 标准符合性→自动核查",
           "textbook": {
             "dir": "textbooks/06-guanli/12-zhongyiyao-biaozhunhua",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 41003,
+            "nonWs": 62024,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -15557,7 +15557,7 @@
             "order": 16
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -15775,10 +15775,10 @@
           "bridge": "专利检索→文本相似 / 转化路径→决策支持",
           "textbook": {
             "dir": "textbooks/06-guanli/14-zhishichanquan-zhuanhua",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 6,
+            "hanzi": 28067,
+            "nonWs": 40151,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -15804,7 +15804,7 @@
             "order": 21
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -15927,10 +15927,10 @@
           "bridge": "多语种教材→i18n 流水线 / 术语对齐→跨语言嵌入",
           "textbook": {
             "dir": "textbooks/06-guanli/15-zhongyi-guojijiaoyu",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 6,
+            "hanzi": 28442,
+            "nonWs": 41400,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -15956,7 +15956,7 @@
             "order": 24
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -16058,7 +16058,7 @@
           "count": 2,
           "hours": 126,
           "weekly": 7,
-          "textbooks": 1,
+          "textbooks": 2,
           "subjects": [
             {
               "order": 1,
@@ -16088,7 +16088,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 0,
@@ -16104,7 +16104,7 @@
           "count": 3,
           "hours": 144,
           "weekly": 8,
-          "textbooks": 1,
+          "textbooks": 3,
           "subjects": [
             {
               "order": 3,
@@ -16117,7 +16117,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -16154,7 +16154,7 @@
               },
               "chaptersTarget": 6,
               "chaptersPerWeek": 0.4,
-              "chapters": 0,
+              "chapters": 6,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -16170,7 +16170,7 @@
           "count": 7,
           "hours": 342,
           "weekly": 19,
-          "textbooks": 5,
+          "textbooks": 7,
           "subjects": [
             {
               "order": 6,
@@ -16243,7 +16243,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -16260,7 +16260,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -16310,7 +16310,7 @@
           "count": 8,
           "hours": 360,
           "weekly": 20,
-          "textbooks": 7,
+          "textbooks": 8,
           "subjects": [
             {
               "order": 13,
@@ -16377,7 +16377,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -16470,7 +16470,7 @@
           "count": 4,
           "hours": 144,
           "weekly": 8,
-          "textbooks": 2,
+          "textbooks": 4,
           "subjects": [
             {
               "order": 21,
@@ -16486,7 +16486,7 @@
               },
               "chaptersTarget": 6,
               "chaptersPerWeek": 0.4,
-              "chapters": 0,
+              "chapters": 6,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -16546,7 +16546,7 @@
               },
               "chaptersTarget": 6,
               "chaptersPerWeek": 0.4,
-              "chapters": 0,
+              "chapters": 6,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -16619,26 +16619,26 @@
         "electives": 9,
         "hours": 1296,
         "chaptersTarget": 292,
-        "textbookSubjects": 18,
-        "baseSubjects": 16,
+        "textbookSubjects": 26,
+        "baseSubjects": 24,
         "extSubjects": 0,
         "hbSubjects": 2,
-        "baseHours": 738,
+        "baseHours": 1116,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 280,
+        "baseChapters": 338,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 5930894,
+        "baseNonWs": 6353842,
         "extNonWs": 0,
         "hbNonWs": 22516,
-        "coverageBaseHours": 56.9,
-        "textbookHours": 918,
-        "chapters": 292,
-        "hanzi": 5059427,
-        "nonWs": 5953410,
-        "coverageSubjects": 69.2,
-        "coverageHours": 70.8,
+        "coverageBaseHours": 86.1,
+        "textbookHours": 1296,
+        "chapters": 350,
+        "hanzi": 5339385,
+        "nonWs": 6376358,
+        "coverageSubjects": 100,
+        "coverageHours": 100,
         "semesterSpan": "4–10",
         "peakWeekly": 20,
         "peakSemester": 7
@@ -23148,104 +23148,7 @@
       "slug": "06-guanli",
       "title": "管理系",
       "icon": "📊",
-      "missing": [
-        {
-          "slug": "02-zhongyiyao-zhengce-fagui",
-          "title": "中医药政策与法规",
-          "type": "Core",
-          "semester": 4,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 31990
-          },
-          "note": "教学章已有正文（8 章 / 3.2 万字），未接教材出版线"
-        },
-        {
-          "slug": "03-zhongyi-guanli-xue",
-          "title": "中医管理学",
-          "type": "Core",
-          "semester": 5,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 27787
-          },
-          "note": "教学章已有正文（8 章 / 2.8 万字），未接教材出版线"
-        },
-        {
-          "slug": "05-zhongyi-wenhua-chuanbo",
-          "title": "中医文化传播学",
-          "type": "Reference",
-          "semester": 5,
-          "hours": 36,
-          "body": {
-            "chapters": 6,
-            "chars": 22430
-          },
-          "note": "教学章已有正文（6 章 / 2.2 万字），未接教材出版线"
-        },
-        {
-          "slug": "07-zhongyi-jiaoyu-xue",
-          "title": "中医教育学",
-          "type": "Build",
-          "semester": 6,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 30603
-          },
-          "note": "教学章已有正文（8 章 / 3.1 万字），未接教材出版线"
-        },
-        {
-          "slug": "08-jiankang-fuwu-guanli",
-          "title": "健康服务与管理",
-          "type": "Build",
-          "semester": 6,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 28042
-          },
-          "note": "教学章已有正文（8 章 / 2.8 万字），未接教材出版线"
-        },
-        {
-          "slug": "12-zhongyiyao-biaozhunhua",
-          "title": "中医药标准化",
-          "type": "Build",
-          "semester": 7,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 28726
-          },
-          "note": "教学章已有正文（8 章 / 2.9 万字），未接教材出版线"
-        },
-        {
-          "slug": "14-zhishichanquan-zhuanhua",
-          "title": "中医药知识产权与成果转化",
-          "type": "Reference",
-          "semester": 8,
-          "hours": 36,
-          "body": {
-            "chapters": 6,
-            "chars": 24635
-          },
-          "note": "教学章已有正文（6 章 / 2.5 万字），未接教材出版线"
-        },
-        {
-          "slug": "15-zhongyi-guojijiaoyu",
-          "title": "中医国际教育与传播",
-          "type": "Reference",
-          "semester": 8,
-          "hours": 36,
-          "body": {
-            "chapters": 6,
-            "chars": 23642
-          },
-          "note": "教学章已有正文（6 章 / 2.4 万字），未接教材出版线"
-        }
-      ]
+      "missing": []
     },
     {
       "slug": "07-zhineng",
@@ -23407,12 +23310,76 @@
       "detail": "meta 0 章 ≠ 磁盘 10 章"
     },
     {
+      "slug": "06-guanli/02-zhongyiyao-zhengce-fagui",
+      "title": "中医药政策与法规",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "06-guanli/03-zhongyi-guanli-xue",
+      "title": "中医管理学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "06-guanli/05-zhongyi-wenhua-chuanbo",
+      "title": "中医文化传播学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 6 章"
+    },
+    {
+      "slug": "06-guanli/07-zhongyi-jiaoyu-xue",
+      "title": "中医教育学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "06-guanli/08-jiankang-fuwu-guanli",
+      "title": "健康服务与管理",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
       "slug": "06-guanli/11-yiyuan-xinxihua-bingan",
       "title": "医院信息化与病案管理",
       "flags": [
         "meta-disk-mismatch"
       ],
       "detail": "meta 0 章 ≠ 磁盘 18 章"
+    },
+    {
+      "slug": "06-guanli/12-zhongyiyao-biaozhunhua",
+      "title": "中医药标准化",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "06-guanli/14-zhishichanquan-zhuanhua",
+      "title": "中医药知识产权与成果转化",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 6 章"
+    },
+    {
+      "slug": "06-guanli/15-zhongyi-guojijiaoyu",
+      "title": "中医国际教育与传播",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 6 章"
     },
     {
       "slug": "07-zhineng/01-yixue-rengong-zhineng-daolun",
@@ -23547,10 +23514,10 @@
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
-    "diskChapters": 2421,
-    "diskHanzi": 32384387,
+    "diskChapters": 2479,
+    "diskHanzi": 32664345,
     "registryFiles": 100,
-    "subjectsWithoutTextbook": 19,
+    "subjectsWithoutTextbook": 11,
     "unmatchedRegistrySubjects": []
   }
 }

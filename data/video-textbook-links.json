@@ -5,8 +5,8 @@
  "totals": {
   "courses": 189,
   "lectures": 2447,
-  "linkedCourses": 122,
-  "linkedLectures": 2014,
+  "linkedCourses": 130,
+  "linkedLectures": 2072,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -21,15 +21,7 @@
    "12-guzhishusong-tuibian",
    "13-zhongyi-zhengji-xue",
    "14-kangfu-gongcheng-zhiju",
-   "15-gushang-kangfu-pingding",
-   "02-zhongyiyao-zhengce-fagui",
-   "03-zhongyi-guanli-xue",
-   "05-zhongyi-wenhua-chuanbo",
-   "07-zhongyi-jiaoyu-xue",
-   "08-jiankang-fuwu-guanli",
-   "12-zhongyiyao-biaozhunhua",
-   "14-zhishichanquan-zhuanhua",
-   "15-zhongyi-guojijiaoyu"
+   "15-gushang-kangfu-pingding"
   ]
  },
  "courses": [
@@ -30936,11 +30928,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -30952,8 +30944,14 @@
       "no": 1,
       "title": "一条规矩四个层级：中医药法的效力从哪里来"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "卫生法与中医药法的法理基础",
+       "file": "textbooks/06-guanli/02-zhongyiyao-zhengce-fagui/01-第1章-卫生法与中医药法的法理基础.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -30967,8 +30965,14 @@
       "no": 2,
       "title": "罚则写在纸上，执法站在门外"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "立法、执法与行政责任",
+       "file": "textbooks/06-guanli/02-zhongyiyao-zhengce-fagui/02-第2章-立法、执法与行政责任.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -30982,8 +30986,14 @@
       "no": 3,
       "title": "两条轨的准入：机构靠一张证，人员靠一条路"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "机构与人员管理制度",
+       "file": "textbooks/06-guanli/02-zhongyiyao-zhengce-fagui/03-第3章-机构与人员管理制度.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -30997,8 +31007,14 @@
       "no": 4,
       "title": "规范进不了诊室的那一步"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "医疗行为与质量安全",
+       "file": "textbooks/06-guanli/02-zhongyiyao-zhengce-fagui/04-第4章-医疗行为与质量安全.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31012,8 +31028,14 @@
       "no": 5,
       "title": "老祖宗的方子，要过现代的审"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "药品、器械与消毒产品监管",
+       "file": "textbooks/06-guanli/02-zhongyiyao-zhengce-fagui/05-第5章-药品、器械与消毒产品监管.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31027,8 +31049,14 @@
       "no": 6,
       "title": "治未病的钱，付给了谁"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "公共卫生与健康促进法制",
+       "file": "textbooks/06-guanli/02-zhongyiyao-zhengce-fagui/06-第6章-公共卫生与健康促进法制.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31042,8 +31070,14 @@
       "no": 7,
       "title": "并重写在文件里，差价写在账本上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "中医药法律制度与政策工具",
+       "file": "textbooks/06-guanli/02-zhongyiyao-zhengce-fagui/07-第7章-中医药法律制度与政策工具.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31057,8 +31091,14 @@
       "no": 8,
       "title": "技术跑在规则前面，救济跟在后面"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "新兴技术立法与权益救济",
+       "file": "textbooks/06-guanli/02-zhongyiyao-zhengce-fagui/08-第8章-新兴技术立法与权益救济.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -31072,11 +31112,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -31088,8 +31128,14 @@
       "no": 1,
       "title": "中医机构的效率，不能按手术台的产出来算"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中医机构的管理原理",
+       "file": "textbooks/06-guanli/03-zhongyi-guanli-xue/01-第1章-中医机构的管理原理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31103,8 +31149,14 @@
       "no": 2,
       "title": "规划一家中医机构，真正要决定的是关掉哪些科室"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "中医机构的决策与计划",
+       "file": "textbooks/06-guanli/03-zhongyi-guanli-xue/02-第2章-中医机构的决策与计划.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31118,8 +31170,14 @@
       "no": 3,
       "title": "名医工作室的成本，记在导师的号源上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "组织设计与人力资源",
+       "file": "textbooks/06-guanli/03-zhongyi-guanli-xue/03-第3章-组织设计与人力资源.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31133,8 +31191,14 @@
       "no": 4,
       "title": "科主任的两套权威，一套来自疗效，一套来自表格"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "领导、激励与沟通",
+       "file": "textbooks/06-guanli/03-zhongyi-guanli-xue/04-第4章-领导、激励与沟通.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31148,8 +31212,14 @@
       "no": 5,
       "title": "中医治疗率 92%，没有一张方是对证的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "质量控制与绩效评价",
+       "file": "textbooks/06-guanli/03-zhongyi-guanli-xue/05-第5章-质量控制与绩效评价.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31163,8 +31233,14 @@
       "no": 6,
       "title": "中药房是成本中心，也是唯一不能省的那道关"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "中医药机构的管理专题",
+       "file": "textbooks/06-guanli/03-zhongyi-guanli-xue/06-第6章-中医药机构的管理专题.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31178,8 +31254,14 @@
       "no": 7,
       "title": "门诊流程是按检查设计的，病人却是来复诊调方的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "中医医院的运行管理",
+       "file": "textbooks/06-guanli/03-zhongyi-guanli-xue/07-第7章-中医医院的运行管理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31193,8 +31275,14 @@
       "no": 8,
       "title": "医共体的牌子挂上了，中医馆里没有人会开方"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "中医政策与治理趋势",
+       "file": "textbooks/06-guanli/03-zhongyi-guanli-xue/08-第8章-中医政策与治理趋势.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -31386,11 +31474,11 @@
    "videoStatus": "platform",
    "lectures": 6,
    "teachingChapters": 6,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 6,
+   "textbookChapters": 6,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 6,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -31402,8 +31490,14 @@
       "no": 1,
       "title": "先秦到汉唐留下来的是三种说话方式，不是一条族谱"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中医文化的源流：从先秦到汉唐",
+       "file": "textbooks/06-guanli/05-zhongyi-wenhua-chuanbo/01-第1章-中医文化的源流：从先秦到汉唐.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31417,8 +31511,14 @@
       "no": 2,
       "title": "能传走的是判据，不是神医"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "典籍与医家：可传播的内容从哪来",
+       "file": "textbooks/06-guanli/05-zhongyi-wenhua-chuanbo/02-第2章-典籍与医家：可传播的内容从哪来.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31432,8 +31532,14 @@
       "no": 3,
       "title": "制度化救下的是编制与课表，不是可传播性"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "近现代转型与制度化",
+       "file": "textbooks/06-guanli/05-zhongyi-wenhua-chuanbo/03-第3章-近现代转型与制度化.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31447,8 +31553,14 @@
       "no": 4,
       "title": "典籍变不成资源，除非先被切成一格一格"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "信息组织与检索：把典籍变成可查资源",
+       "file": "textbooks/06-guanli/05-zhongyi-wenhua-chuanbo/04-第4章-信息组织与检索：把典籍变成可查资源.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31462,8 +31574,14 @@
       "no": 5,
       "title": "传播的底线不是说得动人，是说得住回查"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "传播内容的标准与证据",
+       "file": "textbooks/06-guanli/05-zhongyi-wenhua-chuanbo/05-第5章-传播内容的标准与证据.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31477,8 +31595,14 @@
       "no": 6,
       "title": "把中医讲成奇迹，是最快也最贵的一种传播"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "当代传播与边界：不神化、不虚构",
+       "file": "textbooks/06-guanli/05-zhongyi-wenhua-chuanbo/06-第6章-当代传播与边界：不神化、不虚构.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -31700,11 +31824,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -31716,8 +31840,14 @@
       "no": 1,
       "title": "中医教育的对象不是「学生」，是五类先验不同的人"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中医教育的对象与目标",
+       "file": "textbooks/06-guanli/07-zhongyi-jiaoyu-xue/01-第1章-中医教育的对象与目标.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31731,8 +31861,14 @@
       "no": 2,
       "title": "学科强不等于学生会看病：这是两本账"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "学科建设与人才培养",
+       "file": "textbooks/06-guanli/07-zhongyi-jiaoyu-xue/02-第2章-学科建设与人才培养.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31746,8 +31882,14 @@
       "no": 3,
       "title": "课程表是一份资源分配文件，不是一个知识清单"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "课程与教学组织",
+       "file": "textbooks/06-guanli/07-zhongyi-jiaoyu-xue/03-第3章-课程与教学组织.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31761,8 +31903,14 @@
       "no": 4,
       "title": "会看病与会讲课是两种手艺，多数老师只被训练过其中一种"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "师资与培训体系",
+       "file": "textbooks/06-guanli/07-zhongyi-jiaoyu-xue/04-第4章-师资与培训体系.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31776,8 +31924,14 @@
       "no": 5,
       "title": "考什么就学什么：选择题考不出会看病的人"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "教学评价与质量保障",
+       "file": "textbooks/06-guanli/07-zhongyi-jiaoyu-xue/05-第5章-教学评价与质量保障.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31791,8 +31945,14 @@
       "no": 6,
       "title": "师承给的是手感，院校给的是边界，谁也替代不了谁"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "临床教学与师承",
+       "file": "textbooks/06-guanli/07-zhongyi-jiaoyu-xue/06-第6章-临床教学与师承.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31806,8 +31966,14 @@
       "no": 7,
       "title": "认证保证的是底线，不是水平"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "中医教育标准化与认证",
+       "file": "textbooks/06-guanli/07-zhongyi-jiaoyu-xue/07-第7章-中医教育标准化与认证.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31821,8 +31987,14 @@
       "no": 8,
       "title": "教育改革的证据链很短：多数「有效」只测了满意度"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "教育研究与改革趋势",
+       "file": "textbooks/06-guanli/07-zhongyi-jiaoyu-xue/08-第8章-教育研究与改革趋势.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -31836,11 +32008,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -31852,8 +32024,14 @@
       "no": 1,
       "title": "供给主体的分界，在能承担什么责任，不在挂了什么牌子"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "健康服务的供给主体",
+       "file": "textbooks/06-guanli/08-jiankang-fuwu-guanli/01-第1章-健康服务的供给主体.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31867,8 +32045,14 @@
       "no": 2,
       "title": "分级不是排座次，是让每一段服务有人接得住"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "分级诊疗与服务体系",
+       "file": "textbooks/06-guanli/08-jiankang-fuwu-guanli/02-第2章-分级诊疗与服务体系.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31882,8 +32066,14 @@
       "no": 3,
       "title": "基层的本事，是把一次就诊变成一段随访"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "基层与社区健康服务",
+       "file": "textbooks/06-guanli/08-jiankang-fuwu-guanli/03-第3章-基层与社区健康服务.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31897,8 +32087,14 @@
       "no": 4,
       "title": "公共卫生的产出，是“没有发生的事”"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "公共卫生服务管理",
+       "file": "textbooks/06-guanli/08-jiankang-fuwu-guanli/04-第4章-公共卫生服务管理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31912,8 +32108,14 @@
       "no": 5,
       "title": "质量的底线是可比，绩效的前提是可归因"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "服务质量与绩效评价",
+       "file": "textbooks/06-guanli/08-jiankang-fuwu-guanli/05-第5章-服务质量与绩效评价.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31927,8 +32129,14 @@
       "no": 6,
       "title": "支付方式决定行为，比任何动员都硬"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "支付方式与激励机制",
+       "file": "textbooks/06-guanli/08-jiankang-fuwu-guanli/06-第6章-支付方式与激励机制.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31942,8 +32150,14 @@
       "no": 7,
       "title": "改革的难点不在出政策，在最后一公里不改形"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "健康服务改革与政策",
+       "file": "textbooks/06-guanli/08-jiankang-fuwu-guanli/07-第7章-健康服务改革与政策.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -31957,8 +32171,14 @@
       "no": 8,
       "title": "协同不是开会，是把责任写进同一张流程单"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "多部门协同与应急",
+       "file": "textbooks/06-guanli/08-jiankang-fuwu-guanli/08-第8章-多部门协同与应急.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -32506,11 +32726,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -32522,8 +32742,14 @@
       "no": 1,
       "title": "标准化的第一刀，切在名词上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "标准化的对象：从术语到数据元",
+       "file": "textbooks/06-guanli/12-zhongyiyao-biaozhunhua/01-第1章-标准化的对象：从术语到数据元.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32537,8 +32763,14 @@
       "no": 2,
       "title": "标准的分量，取决于它站在哪一层"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "标准体系与层级",
+       "file": "textbooks/06-guanli/12-zhongyiyao-biaozhunhua/02-第2章-标准体系与层级.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32552,8 +32784,14 @@
       "no": 3,
       "title": "编码错一位，临床上就是另一味药"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "编码与分类",
+       "file": "textbooks/06-guanli/12-zhongyiyao-biaozhunhua/03-第3章-编码与分类.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32567,8 +32805,14 @@
       "no": 4,
       "title": "标准能不能用，看它能否被一条检测记录复现"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "数据元与元数据",
+       "file": "textbooks/06-guanli/12-zhongyiyao-biaozhunhua/04-第4章-数据元与元数据.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32582,8 +32826,14 @@
       "no": 5,
       "title": "一张古方的标准，卡在「一两」是多少克"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "知识组织与本体",
+       "file": "textbooks/06-guanli/12-zhongyiyao-biaozhunhua/05-第5章-知识组织与本体.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32597,8 +32847,14 @@
       "no": 6,
       "title": "走出国门的标准，先要学会翻译自己"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "映射与对齐",
+       "file": "textbooks/06-guanli/12-zhongyiyao-biaozhunhua/06-第6章-映射与对齐.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32612,8 +32868,14 @@
       "no": 7,
       "title": "操作规范写在纸上，扎针的手不会自己变标准"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "标准落地：系统与流程",
+       "file": "textbooks/06-guanli/12-zhongyiyao-biaozhunhua/07-第7章-标准落地：系统与流程.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32627,8 +32889,14 @@
       "no": 8,
       "title": "标准发出去不算完，要能算出它有没有用"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "标准评价与合规",
+       "file": "textbooks/06-guanli/12-zhongyiyao-biaozhunhua/08-第8章-标准评价与合规.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -32826,11 +33094,11 @@
    "videoStatus": "platform",
    "lectures": 6,
    "teachingChapters": 6,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 6,
+   "textbookChapters": 6,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 6,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -32842,8 +33110,14 @@
       "no": 1,
       "title": "一张方子不是一件财产，它是一束可以分开主张的权利"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "一张方子不是一件财产，它是一束可以分开主张的权利",
+       "file": "textbooks/06-guanli/14-zhishichanquan-zhuanhua/01-第1章-一张方子不是一件财产，它是一束可以分开主张的权利.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32857,8 +33131,14 @@
       "no": 2,
       "title": "中药的知识产权不是一个筐，是五种互不替代的保护"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "中药的知识产权不是一个筐，是五种互不替代的保护",
+       "file": "textbooks/06-guanli/14-zhishichanquan-zhuanhua/02-第2章-中药的知识产权不是一个筐，是五种互不替代的保护.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32872,8 +33152,14 @@
       "no": 3,
       "title": "专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的",
+       "file": "textbooks/06-guanli/14-zhishichanquan-zhuanhua/03-第3章-专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32887,8 +33173,14 @@
       "no": 4,
       "title": "转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段",
+       "file": "textbooks/06-guanli/14-zhishichanquan-zhuanhua/04-第4章-转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32902,8 +33194,14 @@
       "no": 5,
       "title": "新技术的麻烦不在能不能申请，在申请下来算谁的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "新技术的麻烦不在能不能申请，在申请下来算谁的",
+       "file": "textbooks/06-guanli/14-zhishichanquan-zhuanhua/05-第5章-新技术的麻烦不在能不能申请，在申请下来算谁的.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32917,8 +33215,14 @@
       "no": 6,
       "title": "侵权判定不比两个方子像不像，比权利要求覆盖不覆盖"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "侵权判定不比两个方子像不像，比权利要求覆盖不覆盖",
+       "file": "textbooks/06-guanli/14-zhishichanquan-zhuanhua/06-第6章-侵权判定不比两个方子像不像，比权利要求覆盖不覆盖.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -32932,11 +33236,11 @@
    "videoStatus": "platform",
    "lectures": 6,
    "teachingChapters": 6,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 6,
+   "textbookChapters": 6,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 6,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -32948,8 +33252,14 @@
       "no": 1,
       "title": "中医走出去，走的不是文化，是接口"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中医走出去的历史脉络",
+       "file": "textbooks/06-guanli/15-zhongyi-guojijiaoyu/01-第1章-中医走出去的历史脉络.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32963,8 +33273,14 @@
       "no": 2,
       "title": "名字定不下来，课就讲不下去"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "国际标准与术语对接",
+       "file": "textbooks/06-guanli/15-zhongyi-guojijiaoyu/02-第2章-国际标准与术语对接.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32978,8 +33294,14 @@
       "no": 3,
       "title": "课程被压缩时，先死的是临床"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "海外课程与教材",
+       "file": "textbooks/06-guanli/15-zhongyi-guojijiaoyu/03-第3章-海外课程与教材.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -32993,8 +33315,14 @@
       "no": 4,
       "title": "学历认的是「学过」，执照认的是「能用」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "学历互认与执业准入",
+       "file": "textbooks/06-guanli/15-zhongyi-guojijiaoyu/04-第4章-学历互认与执业准入.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -33008,8 +33336,14 @@
       "no": 5,
       "title": "合作办学签的是协议，赌的是师资与病床"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "国际合作办学与机构",
+       "file": "textbooks/06-guanli/15-zhongyi-guojijiaoyu/05-第5章-国际合作办学与机构.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -33023,8 +33357,14 @@
       "no": 6,
       "title": "学生记住的是比喻，用的是比喻"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "跨文化传播的边界",
+       "file": "textbooks/06-guanli/15-zhongyi-guojijiaoyu/06-第6章-跨文化传播的边界.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
