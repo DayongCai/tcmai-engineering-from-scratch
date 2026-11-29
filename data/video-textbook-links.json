@@ -5,8 +5,8 @@
  "totals": {
   "courses": 189,
   "lectures": 2447,
-  "linkedCourses": 109,
-  "linkedLectures": 1888,
+  "linkedCourses": 121,
+  "linkedLectures": 2002,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -30,19 +30,7 @@
    "11-yiyuan-xinxihua-bingan",
    "12-zhongyiyao-biaozhunhua",
    "14-zhishichanquan-zhuanhua",
-   "15-zhongyi-guojijiaoyu",
-   "02-zhongyi-ruanjian-jiagou-xue",
-   "04-zhongyi-ziran-yuyan-chuli",
-   "06-zhongyi-zhineng-bianzheng",
-   "07-yixue-tuxiang-shezhen",
-   "08-maizhen-keguanhua",
-   "09-zhongyi-dashuju-fenxi",
-   "10-llm-yu-zhongyi-zhinengti",
-   "11-zhongyi-jiqiren-xue",
-   "12-shuzi-renti-xuni-fangzhen",
-   "13-zhongyi-duomotai-ronghe",
-   "14-yixue-shuju-anquan-yinsi",
-   "15-zhongyi-ai-lunli-zhili"
+   "15-zhongyi-guojijiaoyu"
   ]
  },
  "courses": [
@@ -36836,8 +36824,8 @@
    "textbookChapters": 8,
    "mappedBy": "teaching=textbook 序号",
    "status": "partial",
-   "linkedLectures": 12,
-   "unlinkedLectures": 25,
+   "linkedLectures": 14,
+   "unlinkedLectures": 23,
    "rows": [
     {
      "lectureNo": 1,
@@ -36918,9 +36906,15 @@
      "cues": 0,
      "source": "platform",
      "teaching": null,
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "知识怎么放进机器",
+       "file": "textbooks/07-zhineng/01-yixue-rengong-zhineng-daolun/05-第5章-知识怎么放进机器.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "最像捷径的",
      "unitEvidence": null
     },
     {
@@ -37176,9 +37170,15 @@
      "cues": 328,
      "source": "video-subtitle",
      "teaching": null,
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "什么是医学人工智能",
+       "file": "textbooks/07-zhineng/01-yixue-rengong-zhineng-daolun/01-第1章-什么是医学人工智能.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "大语言模型",
      "unitEvidence": null
     },
     {
@@ -37365,11 +37365,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -37381,8 +37381,14 @@
       "no": 1,
       "title": "架构不是一张图，是一条能被人接手的依赖方向"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "架构与依赖方向",
+       "file": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/01-第1章-架构与依赖方向.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37396,8 +37402,14 @@
       "no": 2,
       "title": "接口不是函数签名，是一份能单独验收的文档"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "接口契约",
+       "file": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/02-第2章-接口契约.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37411,8 +37423,14 @@
       "no": 3,
       "title": "模块按变化频率切，不按组织架构切"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "模块边界",
+       "file": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/03-第3章-模块边界.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37426,8 +37444,14 @@
       "no": 4,
       "title": "可扩展性不是预留接口，是把变化关进一个盒子"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "可扩展性",
+       "file": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/04-第4章-可扩展性.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37441,8 +37465,14 @@
       "no": 5,
       "title": "数据模型的第一版定不了终身，改动方式才定终身"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "数据模型演进",
+       "file": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/05-第5章-数据模型演进.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37456,8 +37486,14 @@
       "no": 6,
       "title": "没写下来的决策，等于没做过决策"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "架构决策记录",
+       "file": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/06-第6章-架构决策记录.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37471,8 +37507,14 @@
       "no": 7,
       "title": "指标算错不会报错，只会安静地错"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "指标与回归",
+       "file": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/07-第7章-指标与回归.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37486,8 +37528,14 @@
       "no": 8,
       "title": "上线不是部署的终点，回滚能力才是"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "部署与回滚",
+       "file": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/08-第8章-部署与回滚.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37501,8 +37549,14 @@
       "no": 9,
       "title": "证候不是一个标签，是一次可以拆开的判断"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "中医业务域建模",
+       "file": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/09-第9章-中医业务域建模.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37516,8 +37570,14 @@
       "no": 10,
       "title": "新能力不是替换旧系统，是先绕过它再说"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "遗留系统演进",
+       "file": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/10-第10章-遗留系统演进.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -37637,11 +37697,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -37653,8 +37713,14 @@
       "no": 1,
       "title": "中医语料不是一种文本，是四种文本挤在同一列"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中医文本从哪来：语料、文体与噪声",
+       "file": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli/01-第1章-中医文本从哪来：语料、文体与噪声.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37668,8 +37734,14 @@
       "no": 2,
       "title": "分词切错的不是词，是概念边界"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "分词、术语与规范化",
+       "file": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli/02-第2章-分词、术语与规范化.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37683,8 +37755,14 @@
       "no": 3,
       "title": "n-gram 算得出下一个字，算不出这句话是谁写的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "语言模型与概率推断",
+       "file": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli/03-第3章-语言模型与概率推断.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37698,8 +37776,14 @@
       "no": 4,
       "title": "词袋分得开科室，分不开证型"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "文本分类：从词袋到判别",
+       "file": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli/04-第4章-文本分类：从词袋到判别.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37713,8 +37797,14 @@
       "no": 5,
       "title": "标注不是把词圈出来，是把边界争议写下来"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "序列标注与标注成本",
+       "file": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli/05-第5章-序列标注与标注成本.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37728,8 +37818,14 @@
       "no": 6,
       "title": "检索的失败不在召回率，在找回来的那条没有出处"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "检索与排序",
+       "file": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli/06-第6章-检索与排序.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37743,8 +37839,14 @@
       "no": 7,
       "title": "抽到「麻黄」，不等于抽到「麻黄汤去麻黄」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "实体与关系抽取",
+       "file": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli/07-第7章-实体与关系抽取.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37758,8 +37860,14 @@
       "no": 8,
       "title": "规则不是模型的补丁，是模型的天花板"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "规则与知识约束",
+       "file": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli/08-第8章-规则与知识约束.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37773,8 +37881,14 @@
       "no": 9,
       "title": "F1 高不等于抽得对，可能只是学会了标注员的习惯"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "评测：精确率、召回率与人工一致性",
+       "file": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli/09-第9章-评测：精确率、召回率与人工一致性.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37788,8 +37902,14 @@
       "no": 10,
       "title": "抽得出「舌红苔黄」，断不出「此为热证」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "落地边界：能抽不能断",
+       "file": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli/10-第10章-落地边界：能抽不能断.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -37921,11 +38041,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -37937,8 +38057,14 @@
       "no": 1,
       "title": "辨证算不出来，多半是「证」先没写清楚"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "辨证的形式化：从规则到概率",
+       "file": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng/01-第1章-辨证的形式化：从规则到概率.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37952,8 +38078,14 @@
       "no": 2,
       "title": "采集界面决定了证候能算到多细"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "症状采集的界面与信度",
+       "file": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng/02-第2章-症状采集的界面与信度.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37967,8 +38099,14 @@
       "no": 3,
       "title": "规则引擎的天花板，是它写不出的那条例外"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "规则引擎与专家系统",
+       "file": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng/03-第3章-规则引擎与专家系统.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37982,8 +38120,14 @@
       "no": 4,
       "title": "贝叶斯的先验，就是医者没写出来的那部分经验"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "贝叶斯网络与概率推理",
+       "file": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng/04-第4章-贝叶斯网络与概率推理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -37997,8 +38141,14 @@
       "no": 5,
       "title": "向量能算出「像」，算不出「为什么是证」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "症状—证候的嵌入表示",
+       "file": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng/05-第5章-症状—证候的嵌入表示.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38012,8 +38162,14 @@
       "no": 6,
       "title": "证候不是一道单选题，但系统必须给出一个答案"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "多证并存的输出设计",
+       "file": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng/06-第6章-多证并存的输出设计.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38027,8 +38183,14 @@
       "no": 7,
       "title": "kappa 高不代表系统对，只代表它像那位医生"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "与医生诊断的一致性评估",
+       "file": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng/07-第7章-与医生诊断的一致性评估.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38042,8 +38204,14 @@
       "no": 8,
       "title": "漏诊与误诊的代价不对称，阈值就不该对称"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "安全性：漏诊与误诊的代价",
+       "file": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng/08-第8章-安全性：漏诊与误诊的代价.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38057,8 +38225,14 @@
       "no": 9,
       "title": "解释不是附赠的一段话，是可被反驳的证据链"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "可解释输出的设计",
+       "file": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng/09-第9章-可解释输出的设计.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38072,8 +38246,14 @@
       "no": 10,
       "title": "试用不是演示，是事先写好的失败条件"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "临床试用的设计与报告",
+       "file": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng/10-第10章-临床试用的设计与报告.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -38087,11 +38267,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -38103,8 +38283,14 @@
       "no": 1,
       "title": "图像从哪来，决定了你能问什么问题"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中医图像从哪来：舌象、面象与图谱",
+       "file": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen/01-第1章-中医图像从哪来：舌象、面象与图谱.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38118,8 +38304,14 @@
       "no": 2,
       "title": "采集没定，模型只是在背光"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "采集与质控：光照、色卡与重复性",
+       "file": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen/02-第2章-采集与质控：光照、色卡与重复性.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38133,8 +38325,14 @@
       "no": 3,
       "title": "特征不是越多越好，是越稳越好"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "图像特征与降维",
+       "file": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen/03-第3章-图像特征与降维.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38148,8 +38346,14 @@
       "no": 4,
       "title": "卷积不是魔法，是「局部」加「共享」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "卷积与表征学习",
+       "file": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen/04-第4章-卷积与表征学习.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38163,8 +38367,14 @@
       "no": 5,
       "title": "把临床问题写成分类任务，一半的工作在写之前"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "分类任务的写法：样本、标签与代价",
+       "file": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen/05-第5章-分类任务的写法：样本、标签与代价.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38178,8 +38388,14 @@
       "no": 6,
       "title": "不平衡不是数据问题，是决策问题"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "类别不平衡与误判的代价",
+       "file": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen/06-第6章-类别不平衡与误判的代价.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38193,8 +38409,14 @@
       "no": 7,
       "title": "集成降的是方差，不是无知"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "集成与稳健性",
+       "file": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen/07-第7章-集成与稳健性.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38208,8 +38430,14 @@
       "no": 8,
       "title": "一致性不是算出来的，是谈出来的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "标注规范与判读一致性",
+       "file": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen/08-第8章-标注规范与判读一致性.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38223,8 +38451,14 @@
       "no": 9,
       "title": "热力图讲的是模型在看哪，不是它为什么对"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "可解释输出：图上看什么",
+       "file": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen/09-第9章-可解释输出：图上看什么.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38238,8 +38472,14 @@
       "no": 10,
       "title": "影像不出院，结论不下诊断"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "边界：影像不外流、结果不下诊断",
+       "file": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen/10-第10章-边界：影像不外流、结果不下诊断.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -38253,11 +38493,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -38269,8 +38509,14 @@
       "no": 1,
       "title": "脉象采集：机器接得住波形，接不住「按到什么程度」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "脉象采集：物理基础、传感器与信号质控",
+       "file": "textbooks/07-zhineng/08-maizhen-keguanhua/01-第1章-脉象采集：物理基础、传感器与信号质控.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38284,8 +38530,14 @@
       "no": 2,
       "title": "朴素贝叶斯：先验选错了，后验算得再准也是错的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "朴素贝叶斯与概率判据",
+       "file": "textbooks/07-zhineng/08-maizhen-keguanhua/02-第2章-朴素贝叶斯与概率判据.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38299,8 +38551,14 @@
       "no": 3,
       "title": "特征提取：可重复的不是特征，是提取它的那套流程"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "特征选择与降维",
+       "file": "textbooks/07-zhineng/08-maizhen-keguanhua/03-第3章-特征选择与降维.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38314,8 +38572,14 @@
       "no": 4,
       "title": "浮沉迟数：把一个形容词切成两类，切点就是全部"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "线性判别与基线模型",
+       "file": "textbooks/07-zhineng/08-maizhen-keguanhua/04-第4章-线性判别与基线模型.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38329,8 +38593,14 @@
       "no": 5,
       "title": "决策树：能背下来的规则，才是能进诊室的规则"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "决策树与可解释规则",
+       "file": "textbooks/07-zhineng/08-maizhen-keguanhua/05-第5章-决策树与可解释规则.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38344,8 +38614,14 @@
       "no": 6,
       "title": "端到端学习：省掉特征工程，也省掉了「谁在负责」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "神经网络与表征学习",
+       "file": "textbooks/07-zhineng/08-maizhen-keguanhua/06-第6章-神经网络与表征学习.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38359,8 +38635,14 @@
       "no": 7,
       "title": "支持向量机：边界由最难分的那几个人决定"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "核方法与支持向量机",
+       "file": "textbooks/07-zhineng/08-maizhen-keguanhua/07-第7章-核方法与支持向量机.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38374,8 +38656,14 @@
       "no": 8,
       "title": "集成学习：平均能降方差，但降不掉「大家都错在同一处」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "集成学习与稳健性",
+       "file": "textbooks/07-zhineng/08-maizhen-keguanhua/08-第8章-集成学习与稳健性.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38389,8 +38677,14 @@
       "no": 9,
       "title": "聚类：算法一定会给你几个簇，问题是谁来认领它们"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "聚类与无监督分型",
+       "file": "textbooks/07-zhineng/08-maizhen-keguanhua/09-第9章-聚类与无监督分型.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38404,8 +38698,14 @@
       "no": 10,
       "title": "评估：唯一能证伪前面九章的那一步，也是最容易被走过场的一步"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "模型评估与交叉验证",
+       "file": "textbooks/07-zhineng/08-maizhen-keguanhua/10-第10章-模型评估与交叉验证.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -38419,11 +38719,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -38435,8 +38735,14 @@
       "no": 1,
       "title": "数据不是捡来的，是签过字的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "数据的搜集、整理与图表",
+       "file": "textbooks/07-zhineng/09-zhongyi-dashuju-fenxi/01-第1章-数据的搜集、整理与图表.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38450,8 +38756,14 @@
       "no": 2,
       "title": "平均数是一句没说完的话"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "集中趋势、离散程度与正态分布",
+       "file": "textbooks/07-zhineng/09-zhongyi-dashuju-fenxi/02-第2章-集中趋势、离散程度与正态分布.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38465,8 +38777,14 @@
       "no": 3,
       "title": "p 值不是有效性的判决书"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "抽样误差、参数估计与假设检验",
+       "file": "textbooks/07-zhineng/09-zhongyi-dashuju-fenxi/03-第3章-抽样误差、参数估计与假设检验.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38480,8 +38798,14 @@
       "no": 4,
       "title": "三个检验的名字，不如它们假设的四句话"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "t 检验、方差分析与卡方检验",
+       "file": "textbooks/07-zhineng/09-zhongyi-dashuju-fenxi/04-第4章-t 检验、方差分析与卡方检验.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38495,8 +38819,14 @@
       "no": 5,
       "title": "换成秩，你换掉的是「差多少」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "非参数检验与直线相关回归",
+       "file": "textbooks/07-zhineng/09-zhongyi-dashuju-fenxi/05-第5章-非参数检验与直线相关回归.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38510,8 +38840,14 @@
       "no": 6,
       "title": "单因素显著、多因素消失，那不是数据变了"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "多重回归与生存分析",
+       "file": "textbooks/07-zhineng/09-zhongyi-dashuju-fenxi/06-第6章-多重回归与生存分析.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38525,8 +38861,14 @@
       "no": 7,
       "title": "设计决定你能问什么问题"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "研究设计与诊断试验",
+       "file": "textbooks/07-zhineng/09-zhongyi-dashuju-fenxi/07-第7章-研究设计与诊断试验.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38540,8 +38882,14 @@
       "no": 8,
       "title": "聚类给出的是分组，不是证型"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "卫生统计、中医研究与智能分析",
+       "file": "textbooks/07-zhineng/09-zhongyi-dashuju-fenxi/08-第8章-卫生统计、中医研究与智能分析.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -38555,11 +38903,11 @@
    "videoStatus": "platform",
    "lectures": 12,
    "teachingChapters": 12,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 12,
+   "textbookChapters": 12,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 12,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -38571,8 +38919,14 @@
       "no": 1,
       "title": "特征是人挑的，表示是数据自己长出来的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "从统计学习到表示学习",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/01-第1章-从统计学习到表示学习.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38586,8 +38940,14 @@
       "no": 2,
       "title": "深层网络不是更聪明，是把误差分配得更细"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "神经网络：层、激活与反向传播",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/02-第2章-神经网络：层、激活与反向传播.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38601,8 +38961,14 @@
       "no": 3,
       "title": "证候要能被检索，先得能被放进一个能算距离的空间"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "表征与嵌入：把词与证候放进同一空间",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/03-第3章-表征与嵌入：把词与证候放进同一空间.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38616,8 +38982,14 @@
       "no": 4,
       "title": "模型说的每一句话，都是在一个概率分布上抽的一次签"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "概率图与序列生成",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/04-第4章-概率图与序列生成.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38631,8 +39003,14 @@
       "no": 5,
       "title": "标注不够时，最贵的不是算法，是判断哪些样本值得标"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "半监督与自训练：标注不够时怎么办",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/05-第5章-半监督与自训练：标注不够时怎么办.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38646,8 +39024,14 @@
       "no": 6,
       "title": "泛化不是模型的本事，是假设与问题凑巧对上了"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "泛化从哪来：计算学习理论的回答",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/06-第6章-泛化从哪来：计算学习理论的回答.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38661,8 +39045,14 @@
       "no": 7,
       "title": "知识不是喂给模型的背景，是它必须引用的证据"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "知识增强：规则与图谱怎么进模型",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/07-第7章-知识增强：规则与图谱怎么进模型.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38676,8 +39066,14 @@
       "no": 8,
       "title": "对齐不是让模型更聪明，是让它在该停的地方停"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "强化学习与对齐",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/08-第8章-强化学习与对齐.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38691,8 +39087,14 @@
       "no": 9,
       "title": "测不出幻觉率的模型，不该进临床流程"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "评估：基准分、幻觉与人工评",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/09-第9章-评估：基准分、幻觉与人工评.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38706,8 +39108,14 @@
       "no": 10,
       "title": "智能体不是一个更会说话的模型，是一个会被工具纠正的循环"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "智能体的工具与检索",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/10-第10章-智能体的工具与检索.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38721,8 +39129,14 @@
       "no": 11,
       "title": "延迟与单价不是运维指标，是临床能不能用的门槛"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 11,
+       "title": "部署与成本：算力、延迟与更新",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/11-第11章-部署与成本：算力、延迟与更新.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38736,8 +39150,14 @@
       "no": 12,
       "title": "模型可以生成建议，但不能承担责任——所以它不能给建议"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 12,
+       "title": "生成内容的责任与合规",
+       "file": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti/12-第12章-生成内容的责任与合规.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -38751,11 +39171,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -38767,8 +39187,14 @@
       "no": 1,
       "title": "机器人不是更快的器械，是必须能停下来的执行体"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "机器人是什么：从器械到执行体",
+       "file": "textbooks/07-zhineng/11-zhongyi-jiqiren-xue/01-第1章-机器人是什么：从器械到执行体.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38782,8 +39208,14 @@
       "no": 2,
       "title": "感知的瓶颈不在传感器，在「信号到语义」的那一跳"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "感知：传感器与信号",
+       "file": "textbooks/07-zhineng/11-zhongyi-jiqiren-xue/02-第2章-感知：传感器与信号.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38797,8 +39229,14 @@
       "no": 3,
       "title": "决策的难点不是选最优，是错一步还能回头"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "决策：强化学习与序贯选择",
+       "file": "textbooks/07-zhineng/11-zhongyi-jiqiren-xue/03-第3章-决策：强化学习与序贯选择.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38812,8 +39250,14 @@
       "no": 4,
       "title": "接触式任务的规划，不能只算「怎么过去」，要算「怎么压下去」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "规划与规则约束",
+       "file": "textbooks/07-zhineng/11-zhongyi-jiqiren-xue/04-第4章-规划与规则约束.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38827,8 +39271,14 @@
       "no": 5,
       "title": "控制的好坏不看增益多高，看超调落在人体上是多少牛"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "控制与反馈：线性模型的视角",
+       "file": "textbooks/07-zhineng/11-zhongyi-jiqiren-xue/05-第5章-控制与反馈：线性模型的视角.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38842,8 +39292,14 @@
       "no": 6,
       "title": "集成不是把模块连起来，是把「同一个词的同一个意思」对齐"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "系统集成与接口",
+       "file": "textbooks/07-zhineng/11-zhongyi-jiqiren-xue/06-第6章-系统集成与接口.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38857,8 +39313,14 @@
       "no": 7,
       "title": "安全不是「不出故障」，是故障之后朝哪个方向倒"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "安全与失效处理",
+       "file": "textbooks/07-zhineng/11-zhongyi-jiqiren-xue/07-第7章-安全与失效处理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38872,8 +39334,14 @@
       "no": 8,
       "title": "能交给机器的是「可参数化的部分」，不是「手法」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "中医场景：推拿、灸疗机器人的边界",
+       "file": "textbooks/07-zhineng/11-zhongyi-jiqiren-xue/08-第8章-中医场景：推拿、灸疗机器人的边界.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -38887,11 +39355,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -38903,8 +39371,14 @@
       "no": 1,
       "title": "人体先被写成可寻址的结构，才谈得上被计算"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "数字人体的概念与来源",
+       "file": "textbooks/07-zhineng/12-shuzi-renti-xuni-fangzhen/01-第1章-数字人体的概念与来源.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38918,8 +39392,14 @@
       "no": 2,
       "title": "数据不是「采得越细越好」，而是「这一层问题配这一层数据」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "数据从哪里来：体表、影像与传感",
+       "file": "textbooks/07-zhineng/12-shuzi-renti-xuni-fangzhen/02-第2章-数据从哪里来：体表、影像与传感.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38933,8 +39413,14 @@
       "no": 3,
       "title": "人体不是一棵树，写成一棵树就得付代价"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "结构与层级：把人体写成知识组织",
+       "file": "textbooks/07-zhineng/12-shuzi-renti-xuni-fangzhen/03-第3章-结构与层级：把人体写成知识组织.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38948,8 +39434,14 @@
       "no": 4,
       "title": "建模是选择「忘掉什么」，不是追求「记住一切」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "建模：降维、嵌入与参数化",
+       "file": "textbooks/07-zhineng/12-shuzi-renti-xuni-fangzhen/04-第4章-建模：降维、嵌入与参数化.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38963,8 +39455,14 @@
       "no": 5,
       "title": "聚类总能给你几个簇，问题是你敢不敢把它们当分型"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "人群分型与聚类",
+       "file": "textbooks/07-zhineng/12-shuzi-renti-xuni-fangzhen/05-第5章-人群分型与聚类.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38978,8 +39476,14 @@
       "no": 6,
       "title": "收敛只证明方程被解对了，不证明方程是对的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "仿真结果怎么验：评估与对照",
+       "file": "textbooks/07-zhineng/12-shuzi-renti-xuni-fangzhen/06-第6章-仿真结果怎么验：评估与对照.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -38993,8 +39497,14 @@
       "no": 7,
       "title": "可视化不是把模型画出来，而是把不确定度摆到台面上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "可视化与交互：系统怎么长",
+       "file": "textbooks/07-zhineng/12-shuzi-renti-xuni-fangzhen/07-第7章-可视化与交互：系统怎么长.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39008,8 +39518,14 @@
       "no": 8,
       "title": "去掉了姓名，人体数据仍然是一个人"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "隐私：人体数据是敏感信息",
+       "file": "textbooks/07-zhineng/12-shuzi-renti-xuni-fangzhen/08-第8章-隐私：人体数据是敏感信息.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -39023,11 +39539,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -39039,8 +39555,14 @@
       "no": 1,
       "title": "四诊本来就是多模态，缺的不是传感器而是时钟"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "多模态是什么：从四诊到设备",
+       "file": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe/01-第1章-多模态是什么：从四诊到设备.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39054,8 +39576,14 @@
       "no": 2,
       "title": "采集链上掉一次时钟，融合就少一分可信"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "采集链路与质控",
+       "file": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe/02-第2章-采集链路与质控.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39069,8 +39597,14 @@
       "no": 3,
       "title": "预处理不是洗干净，是翻译到同一把尺子上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "信号与图像的基本处理",
+       "file": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe/03-第3章-信号与图像的基本处理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39084,8 +39618,14 @@
       "no": 4,
       "title": "特征是压缩，压缩必须留下判据"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "特征、降维与表征",
+       "file": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe/04-第4章-特征、降维与表征.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39099,8 +39639,14 @@
       "no": 5,
       "title": "学到的表征，未必是你想要的那个"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "神经网络与表征学习",
+       "file": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe/05-第5章-神经网络与表征学习.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39114,8 +39660,14 @@
       "no": 6,
       "title": "融合的难点不在拼，而在对齐"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "融合策略与对齐",
+       "file": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe/06-第6章-融合策略与对齐.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39129,8 +39681,14 @@
       "no": 7,
       "title": "聚类出来的亚型，先问它稳不稳"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "无监督分型与聚类",
+       "file": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe/07-第7章-无监督分型与聚类.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39144,8 +39702,14 @@
       "no": 8,
       "title": "知识不是特征，是约束"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "结构化知识怎么接进来",
+       "file": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe/08-第8章-结构化知识怎么接进来.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39159,8 +39723,14 @@
       "no": 9,
       "title": "说多模态更好之前，先让它可被反驳"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "评估：多模态是否真的更好",
+       "file": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe/09-第9章-评估：多模态是否真的更好.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39174,8 +39744,14 @@
       "no": 10,
       "title": "多源数据的红线，在合并之前就画好了"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "隐私与合规（多源数据的红线）",
+       "file": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe/10-第10章-隐私与合规（多源数据的红线）.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -39189,11 +39765,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -39205,8 +39781,14 @@
       "no": 1,
       "title": "安全的第一道闸门不在防火墙，在字段定义"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "信息标准与编码基础",
+       "file": "textbooks/07-zhineng/14-yixue-shuju-anquan-yinsi/01-第1章-信息标准与编码基础.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39220,8 +39802,14 @@
       "no": 2,
       "title": "标准落地不是文件对照，是把要求变成字段"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "标准落地的合规要求",
+       "file": "textbooks/07-zhineng/14-yixue-shuju-anquan-yinsi/02-第2章-标准落地的合规要求.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39235,8 +39823,14 @@
       "no": 3,
       "title": "合规的底线是分级，不是覆盖率"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "政策法规与伦理总则",
+       "file": "textbooks/07-zhineng/14-yixue-shuju-anquan-yinsi/03-第3章-政策法规与伦理总则.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39250,8 +39844,14 @@
       "no": 4,
       "title": "同意不是一次签字，是一段可撤回的授权"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "伦理审查与知情同意",
+       "file": "textbooks/07-zhineng/14-yixue-shuju-anquan-yinsi/04-第4章-伦理审查与知情同意.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39265,8 +39865,14 @@
       "no": 5,
       "title": "风险不是漏洞清单，是可能性乘影响"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "信息安全体系与风险",
+       "file": "textbooks/07-zhineng/14-yixue-shuju-anquan-yinsi/05-第5章-信息安全体系与风险.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39280,8 +39886,14 @@
       "no": 6,
       "title": "权限不是发给岗位的，是发给任务的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "访问控制与加密备份",
+       "file": "textbooks/07-zhineng/14-yixue-shuju-anquan-yinsi/06-第6章-访问控制与加密备份.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39295,8 +39907,14 @@
       "no": 7,
       "title": "病案的每一次调阅都应当留下能追问的痕迹"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "病案与医疗数据管理",
+       "file": "textbooks/07-zhineng/14-yixue-shuju-anquan-yinsi/07-第7章-病案与医疗数据管理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39310,8 +39928,14 @@
       "no": 8,
       "title": "去标识不是删掉姓名，是让组合失去分辨力"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "数据治理与隐私保护",
+       "file": "textbooks/07-zhineng/14-yixue-shuju-anquan-yinsi/08-第8章-数据治理与隐私保护.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -39325,11 +39949,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -39341,8 +39965,14 @@
       "no": 1,
       "title": "人会犹豫，模型不会：医疗 AI 要治理的正是这份「不犹豫」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "为什么医疗 AI 需要专门治理",
+       "file": "textbooks/07-zhineng/15-zhongyi-ai-lunli-zhili/01-第1章-为什么医疗 AI 需要专门治理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39356,8 +39986,14 @@
       "no": 2,
       "title": "先写预期用途，再写模型：合规的顺序不能倒"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "法规与标准的地基",
+       "file": "textbooks/07-zhineng/15-zhongyi-ai-lunli-zhili/02-第2章-法规与标准的地基.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39371,8 +40007,14 @@
       "no": 3,
       "title": "患者同意的是「被记录」，不是「被训练」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "知情同意与伦理审查",
+       "file": "textbooks/07-zhineng/15-zhongyi-ai-lunli-zhili/03-第3章-知情同意与伦理审查.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39386,8 +40028,14 @@
       "no": 4,
       "title": "脱敏不是删名字：可识别性藏在方剂与病程里"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "敏感个人信息与脱敏",
+       "file": "textbooks/07-zhineng/15-zhongyi-ai-lunli-zhili/04-第4章-敏感个人信息与脱敏.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39401,8 +40049,14 @@
       "no": 5,
       "title": "风险分级不是贴标签：每一级都要配一个「谁能停它」的人"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "安全体系与风险分级",
+       "file": "textbooks/07-zhineng/15-zhongyi-ai-lunli-zhili/05-第5章-安全体系与风险分级.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39416,8 +40070,14 @@
       "no": 6,
       "title": "权限的最小化不是少给，是到期就收回"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "访问控制、加密与备份",
+       "file": "textbooks/07-zhineng/15-zhongyi-ai-lunli-zhili/06-第6章-访问控制、加密与备份.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39431,8 +40091,14 @@
       "no": 7,
       "title": "可解释不是画热图：审计要的是「这一次依据了哪几条记录」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "模型审计与可追溯",
+       "file": "textbooks/07-zhineng/15-zhongyi-ai-lunli-zhili/07-第7章-模型审计与可追溯.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -39446,8 +40112,14 @@
       "no": 8,
       "title": "「系统提示」不是免责声明：责任链的每一环都要有人签字"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "出问题谁负责：责任链与复盘",
+       "file": "textbooks/07-zhineng/15-zhongyi-ai-lunli-zhili/08-第8章-出问题谁负责：责任链与复盘.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }

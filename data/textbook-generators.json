@@ -81,6 +81,26 @@
       "generator": "scripts/build_textbook_from_units.py",
       "rewriteBlocks": false,
       "why": "中医康复学：教材章由 build_textbook_from_units.py 从 standards/zhongyi-kangfu-xue/units.json 整篇产出（判断层在 textbook-hand.json），--std zhongyi-kangfu-xue --check 逐字节比对。"
+    },
+    "01-yixue-rengong-zhineng-daolun": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "医学人工智能导论：教材章由 build_textbook_from_units.py 从 standards/yixue-rengong-zhineng-daolun/units.json 整篇产出（判断层在 textbook-hand.json），--std yixue-rengong-zhineng-daolun --check 逐字节比对。"
+    },
+    "16-jiqi-xuexi": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "机器学习：教材章由 build_textbook_from_units.py 从 standards/jiqi-xuexi/units.json 整篇产出（判断层在 textbook-hand.json），--std jiqi-xuexi --check 逐字节比对。"
+    },
+    "14-yixue-shuju-anquan-yinsi": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "医学数据安全与隐私保护：教材章由 build_textbook_from_units.py 从 standards/yixue-shuju-anquan-yinsi/units.json 整篇产出（判断层在 textbook-hand.json），--std yixue-shuju-anquan-yinsi --check 逐字节比对。"
+    },
+    "15-zhongyi-ai-lunli-zhili": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "中医AI伦理与治理：教材章由 build_textbook_from_units.py 从 standards/zhongyi-ai-lunli-zhili/units.json 整篇产出（判断层在 textbook-hand.json），--std zhongyi-ai-lunli-zhili --check 逐字节比对。"
     }
   }
 }

@@ -13,10 +13,10 @@
     "hanziCount": "上述文件 [\\u4e00-\\u9fa5] 字符数"
   },
   "gapBodyStats": {
-    "gapSubjects": 32,
-    "gapWithBody": 32,
-    "gapWithBodyChapters": 274,
-    "gapWithBodyChars": 1085404,
+    "gapSubjects": 20,
+    "gapWithBody": 20,
+    "gapWithBodyChapters": 162,
+    "gapWithBodyChars": 623361,
     "gapNoBody": 0
   },
   "totals": {
@@ -26,32 +26,32 @@
     "electives": 18,
     "hours": 11547,
     "chaptersTarget": 2169,
-    "textbookSubjects": 157,
-    "baseSubjects": 137,
+    "textbookSubjects": 169,
+    "baseSubjects": 149,
     "extSubjects": 2,
     "hbSubjects": 18,
-    "baseHours": 7983,
+    "baseHours": 8775,
     "extHours": 90,
     "hbHours": 1620,
-    "baseChapters": 2023,
+    "baseChapters": 2135,
     "extChapters": 138,
     "hbChapters": 130,
-    "baseNonWs": 37811295,
+    "baseNonWs": 38431437,
     "extNonWs": 214152,
     "hbNonWs": 236360,
-    "coverageBaseHours": 69.1,
-    "coverageBaseSubjects": 72.5,
-    "textbookHours": 9693,
-    "chapters": 2291,
-    "hanzi": 31575899,
-    "nonWs": 38261807,
+    "coverageBaseHours": 76,
+    "coverageBaseSubjects": 78.8,
+    "textbookHours": 10485,
+    "chapters": 2403,
+    "hanzi": 31940117,
+    "nonWs": 38881949,
     "metaWords": 33874545,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
     "registrySubjects": 101,
-    "coverageSubjects": 83.1,
-    "coverageHours": 83.9,
+    "coverageSubjects": 89.4,
+    "coverageHours": 90.8,
     "semesters": 10
   },
   "prereqStats": {
@@ -104,7 +104,7 @@
       "subjects": 23,
       "hours": 1458,
       "weekly": 81,
-      "textbooks": 19,
+      "textbooks": 20,
       "depts": 9
     },
     {
@@ -114,7 +114,7 @@
       "subjects": 25,
       "hours": 1593,
       "weekly": 88.5,
-      "textbooks": 20,
+      "textbooks": 21,
       "depts": 9
     },
     {
@@ -124,7 +124,7 @@
       "subjects": 37,
       "hours": 2196,
       "weekly": 122,
-      "textbooks": 31,
+      "textbooks": 35,
       "depts": 8
     },
     {
@@ -134,7 +134,7 @@
       "subjects": 35,
       "hours": 1926,
       "weekly": 107,
-      "textbooks": 25,
+      "textbooks": 29,
       "depts": 8
     },
     {
@@ -144,7 +144,7 @@
       "subjects": 18,
       "hours": 810,
       "weekly": 45,
-      "textbooks": 11,
+      "textbooks": 13,
       "depts": 8
     },
     {
@@ -16670,8 +16670,8 @@
             "dir": "textbooks/07-zhineng/01-yixue-rengong-zhineng-daolun",
             "exists": true,
             "chapters": 8,
-            "hanzi": 92752,
-            "nonWs": 119446,
+            "hanzi": 47641,
+            "nonWs": 79060,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -16718,10 +16718,10 @@
           "bridge": "分层架构→领域驱动设计 / API→契约优先",
           "textbook": {
             "dir": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 47899,
+            "nonWs": 69878,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -16744,7 +16744,7 @@
             "order": 3
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -16812,10 +16812,10 @@
           "bridge": "医案分词→BPE 从零 / 实体识别→序列标注",
           "textbook": {
             "dir": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 46176,
+            "nonWs": 72096,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -16839,7 +16839,7 @@
             "order": 5
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -16910,10 +16910,10 @@
           "bridge": "四诊合参→多模态融合 / 证型输出→可解释性",
           "textbook": {
             "dir": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 44521,
+            "nonWs": 68332,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -16937,7 +16937,7 @@
             "order": 11
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -16956,10 +16956,10 @@
           "bridge": "舌象分割→CNN / 颜色校正→色彩空间变换",
           "textbook": {
             "dir": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 50983,
+            "nonWs": 83817,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -16983,7 +16983,7 @@
             "order": 8
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17002,10 +17002,10 @@
           "bridge": "脉搏波→小波变换 / 特征提取→时频分析",
           "textbook": {
             "dir": "textbooks/07-zhineng/08-maizhen-keguanhua",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 53465,
+            "nonWs": 81625,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17029,7 +17029,7 @@
             "order": 9
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17048,10 +17048,10 @@
           "bridge": "医案仓库→ETL / 证型聚类→无监督学习",
           "textbook": {
             "dir": "textbooks/07-zhineng/09-zhongyi-dashuju-fenxi",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 40689,
+            "nonWs": 71572,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17075,7 +17075,7 @@
             "order": 10
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17094,10 +17094,10 @@
           "bridge": "君臣佐使→注意力从零实现 / 方证对应→RAG / 辨证论治→ReAct 智能体 / 经典检索→MCP 服务",
           "textbook": {
             "dir": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 12,
+            "hanzi": 51323,
+            "nonWs": 81739,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17121,7 +17121,7 @@
             "order": 13
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17140,10 +17140,10 @@
           "bridge": "机械臂推拿→运动学正逆解 / 力控→阻抗控制",
           "textbook": {
             "dir": "textbooks/07-zhineng/11-zhongyi-jiqiren-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 38034,
+            "nonWs": 60421,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17167,7 +17167,7 @@
             "order": 12
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17186,10 +17186,10 @@
           "bridge": "经络三维建模→网格几何 / 虚拟针刺→碰撞检测",
           "textbook": {
             "dir": "textbooks/07-zhineng/12-shuzi-renti-xuni-fangzhen",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 37171,
+            "nonWs": 57072,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17213,7 +17213,7 @@
             "order": 15
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17232,10 +17232,10 @@
           "bridge": "望闻问切→跨模态对齐 / 融合层→注意力机制",
           "textbook": {
             "dir": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 45336,
+            "nonWs": 73866,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17260,7 +17260,7 @@
             "order": 14
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17279,10 +17279,10 @@
           "bridge": "脱敏→k-匿名 / 联邦学习→差分隐私",
           "textbook": {
             "dir": "textbooks/07-zhineng/14-yixue-shuju-anquan-yinsi",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 41616,
+            "nonWs": 59800,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17305,7 +17305,7 @@
             "order": 16
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17324,10 +17324,10 @@
           "bridge": "可解释性→SHAP 从零 / 模型卡→治理文档",
           "textbook": {
             "dir": "textbooks/07-zhineng/15-zhongyi-ai-lunli-zhili",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 38827,
+            "nonWs": 54253,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17350,7 +17350,7 @@
             "order": 17
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17371,8 +17371,8 @@
             "dir": "textbooks/07-zhineng/16-jiqi-xuexi",
             "exists": true,
             "chapters": 16,
-            "hanzi": 199423,
-            "nonWs": 306145,
+            "hanzi": 72712,
+            "nonWs": 132202,
             "metaChapters": 16,
             "metaWords": 216088,
             "status": "wip",
@@ -17562,8 +17562,8 @@
             "dir": "textbooks/07-zhineng/01-yixue-rengong-zhineng-daolun",
             "exists": true,
             "chapters": 8,
-            "hanzi": 92752,
-            "nonWs": 119446,
+            "hanzi": 47641,
+            "nonWs": 79060,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17612,8 +17612,8 @@
             "dir": "textbooks/07-zhineng/16-jiqi-xuexi",
             "exists": true,
             "chapters": 16,
-            "hanzi": 199423,
-            "nonWs": 306145,
+            "hanzi": 72712,
+            "nonWs": 132202,
             "metaChapters": 16,
             "metaWords": 216088,
             "status": "wip",
@@ -17659,10 +17659,10 @@
           "bridge": "分层架构→领域驱动设计 / API→契约优先",
           "textbook": {
             "dir": "textbooks/07-zhineng/02-zhongyi-ruanjian-jiagou-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 47899,
+            "nonWs": 69878,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17685,7 +17685,7 @@
             "order": 3
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17753,10 +17753,10 @@
           "bridge": "医案分词→BPE 从零 / 实体识别→序列标注",
           "textbook": {
             "dir": "textbooks/07-zhineng/04-zhongyi-ziran-yuyan-chuli",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 46176,
+            "nonWs": 72096,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17780,7 +17780,7 @@
             "order": 5
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17903,10 +17903,10 @@
           "bridge": "舌象分割→CNN / 颜色校正→色彩空间变换",
           "textbook": {
             "dir": "textbooks/07-zhineng/07-yixue-tuxiang-shezhen",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 50983,
+            "nonWs": 83817,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17930,7 +17930,7 @@
             "order": 8
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17949,10 +17949,10 @@
           "bridge": "脉搏波→小波变换 / 特征提取→时频分析",
           "textbook": {
             "dir": "textbooks/07-zhineng/08-maizhen-keguanhua",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 53465,
+            "nonWs": 81625,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -17976,7 +17976,7 @@
             "order": 9
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -17995,10 +17995,10 @@
           "bridge": "医案仓库→ETL / 证型聚类→无监督学习",
           "textbook": {
             "dir": "textbooks/07-zhineng/09-zhongyi-dashuju-fenxi",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 40689,
+            "nonWs": 71572,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -18022,7 +18022,7 @@
             "order": 10
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -18041,10 +18041,10 @@
           "bridge": "四诊合参→多模态融合 / 证型输出→可解释性",
           "textbook": {
             "dir": "textbooks/07-zhineng/06-zhongyi-zhineng-bianzheng",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 44521,
+            "nonWs": 68332,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -18068,7 +18068,7 @@
             "order": 11
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -18087,10 +18087,10 @@
           "bridge": "机械臂推拿→运动学正逆解 / 力控→阻抗控制",
           "textbook": {
             "dir": "textbooks/07-zhineng/11-zhongyi-jiqiren-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 38034,
+            "nonWs": 60421,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -18114,7 +18114,7 @@
             "order": 12
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -18133,10 +18133,10 @@
           "bridge": "君臣佐使→注意力从零实现 / 方证对应→RAG / 辨证论治→ReAct 智能体 / 经典检索→MCP 服务",
           "textbook": {
             "dir": "textbooks/07-zhineng/10-llm-yu-zhongyi-zhinengti",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 12,
+            "hanzi": 51323,
+            "nonWs": 81739,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -18160,7 +18160,7 @@
             "order": 13
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -18179,10 +18179,10 @@
           "bridge": "望闻问切→跨模态对齐 / 融合层→注意力机制",
           "textbook": {
             "dir": "textbooks/07-zhineng/13-zhongyi-duomotai-ronghe",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 45336,
+            "nonWs": 73866,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -18207,7 +18207,7 @@
             "order": 14
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -18226,10 +18226,10 @@
           "bridge": "经络三维建模→网格几何 / 虚拟针刺→碰撞检测",
           "textbook": {
             "dir": "textbooks/07-zhineng/12-shuzi-renti-xuni-fangzhen",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 37171,
+            "nonWs": 57072,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -18253,7 +18253,7 @@
             "order": 15
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -18272,10 +18272,10 @@
           "bridge": "脱敏→k-匿名 / 联邦学习→差分隐私",
           "textbook": {
             "dir": "textbooks/07-zhineng/14-yixue-shuju-anquan-yinsi",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 41616,
+            "nonWs": 59800,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -18298,7 +18298,7 @@
             "order": 16
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -18317,10 +18317,10 @@
           "bridge": "可解释性→SHAP 从零 / 模型卡→治理文档",
           "textbook": {
             "dir": "textbooks/07-zhineng/15-zhongyi-ai-lunli-zhili",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 38827,
+            "nonWs": 54253,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -18343,7 +18343,7 @@
             "order": 17
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -18473,7 +18473,7 @@
           "count": 3,
           "hours": 198,
           "weekly": 11,
-          "textbooks": 2,
+          "textbooks": 3,
           "subjects": [
             {
               "order": 2,
@@ -18503,7 +18503,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -18536,7 +18536,7 @@
           "count": 2,
           "hours": 144,
           "weekly": 8,
-          "textbooks": 1,
+          "textbooks": 2,
           "subjects": [
             {
               "order": 5,
@@ -18549,7 +18549,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -18582,7 +18582,7 @@
           "count": 5,
           "hours": 306,
           "weekly": 17,
-          "textbooks": 1,
+          "textbooks": 5,
           "subjects": [
             {
               "order": 7,
@@ -18615,7 +18615,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -18632,7 +18632,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -18649,7 +18649,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -18666,7 +18666,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -18682,7 +18682,7 @@
           "count": 4,
           "hours": 270,
           "weekly": 15,
-          "textbooks": 0,
+          "textbooks": 4,
           "subjects": [
             {
               "order": 12,
@@ -18695,7 +18695,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -18712,7 +18712,7 @@
               "halfTerm": null,
               "chaptersTarget": 12,
               "chaptersPerWeek": 0.8,
-              "chapters": 0,
+              "chapters": 12,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -18729,7 +18729,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 3,
@@ -18746,7 +18746,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -18762,7 +18762,7 @@
           "count": 2,
           "hours": 108,
           "weekly": 6,
-          "textbooks": 0,
+          "textbooks": 2,
           "subjects": [
             {
               "order": 16,
@@ -18775,7 +18775,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -18792,7 +18792,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -18865,26 +18865,26 @@
         "electives": 1,
         "hours": 1260,
         "chaptersTarget": 166,
-        "textbookSubjects": 7,
-        "baseSubjects": 5,
+        "textbookSubjects": 19,
+        "baseSubjects": 17,
         "extSubjects": 0,
         "hbSubjects": 2,
-        "baseHours": 288,
+        "baseHours": 1080,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 94,
+        "baseChapters": 206,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 510713,
+        "baseNonWs": 1130855,
         "extNonWs": 0,
         "hbNonWs": 22580,
-        "coverageBaseHours": 22.9,
-        "textbookHours": 468,
-        "chapters": 106,
-        "hanzi": 351132,
-        "nonWs": 533293,
-        "coverageSubjects": 36.8,
-        "coverageHours": 37.1,
+        "coverageBaseHours": 85.7,
+        "textbookHours": 1260,
+        "chapters": 218,
+        "hanzi": 715350,
+        "nonWs": 1153435,
+        "coverageSubjects": 100,
+        "coverageHours": 100,
         "semesterSpan": "3–10",
         "peakWeekly": 17,
         "peakSemester": 6
@@ -23263,152 +23263,7 @@
       "slug": "07-zhineng",
       "title": "智能系",
       "icon": "🤖",
-      "missing": [
-        {
-          "slug": "02-zhongyi-ruanjian-jiagou-xue",
-          "title": "中医软件架构学",
-          "type": "Build",
-          "semester": 4,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 37975
-          },
-          "note": "教学章已有正文（10 章 / 3.8 万字），未接教材出版线"
-        },
-        {
-          "slug": "04-zhongyi-ziran-yuyan-chuli",
-          "title": "中医自然语言处理",
-          "type": "Build",
-          "semester": 5,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 40529
-          },
-          "note": "教学章已有正文（10 章 / 4.1 万字），未接教材出版线"
-        },
-        {
-          "slug": "06-zhongyi-zhineng-bianzheng",
-          "title": "中医智能辨证系统",
-          "type": "Build",
-          "semester": 6,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 39580
-          },
-          "note": "教学章已有正文（10 章 / 4.0 万字），未接教材出版线"
-        },
-        {
-          "slug": "07-yixue-tuxiang-shezhen",
-          "title": "医学图像处理与舌诊客观化",
-          "type": "Build",
-          "semester": 6,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 43388
-          },
-          "note": "教学章已有正文（10 章 / 4.3 万字），未接教材出版线"
-        },
-        {
-          "slug": "08-maizhen-keguanhua",
-          "title": "脉诊客观化与信号处理",
-          "type": "Build",
-          "semester": 6,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 44972
-          },
-          "note": "教学章已有正文（10 章 / 4.5 万字），未接教材出版线"
-        },
-        {
-          "slug": "09-zhongyi-dashuju-fenxi",
-          "title": "中医大数据分析",
-          "type": "Build",
-          "semester": 6,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 36726
-          },
-          "note": "教学章已有正文（8 章 / 3.7 万字），未接教材出版线"
-        },
-        {
-          "slug": "10-llm-yu-zhongyi-zhinengti",
-          "title": "大语言模型与中医智能体",
-          "type": "Build",
-          "semester": 7,
-          "hours": 90,
-          "body": {
-            "chapters": 12,
-            "chars": 47967
-          },
-          "note": "教学章已有正文（12 章 / 4.8 万字），未接教材出版线"
-        },
-        {
-          "slug": "11-zhongyi-jiqiren-xue",
-          "title": "中医机器人学",
-          "type": "Build",
-          "semester": 7,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 32442
-          },
-          "note": "教学章已有正文（8 章 / 3.2 万字），未接教材出版线"
-        },
-        {
-          "slug": "12-shuzi-renti-xuni-fangzhen",
-          "title": "数字人体与虚拟仿真",
-          "type": "Build",
-          "semester": 7,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 32703
-          },
-          "note": "教学章已有正文（8 章 / 3.3 万字），未接教材出版线"
-        },
-        {
-          "slug": "13-zhongyi-duomotai-ronghe",
-          "title": "中医多模态数据融合",
-          "type": "Build",
-          "semester": 7,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 40245
-          },
-          "note": "教学章已有正文（10 章 / 4.0 万字），未接教材出版线"
-        },
-        {
-          "slug": "14-yixue-shuju-anquan-yinsi",
-          "title": "医学数据安全与隐私保护",
-          "type": "Build",
-          "semester": 8,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 36406
-          },
-          "note": "教学章已有正文（8 章 / 3.6 万字），未接教材出版线"
-        },
-        {
-          "slug": "15-zhongyi-ai-lunli-zhili",
-          "title": "中医AI伦理与治理",
-          "type": "Build",
-          "semester": 8,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 29110
-          },
-          "note": "教学章已有正文（8 章 / 2.9 万字），未接教材出版线"
-        }
-      ]
+      "missing": []
     },
     {
       "slug": "08-wuguan",
@@ -23573,12 +23428,108 @@
       "detail": "源表 0 章 → 磁盘 8 章（+8）；meta 0 章 ≠ 磁盘 8 章"
     },
     {
+      "slug": "07-zhineng/02-zhongyi-ruanjian-jiagou-xue",
+      "title": "中医软件架构学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "07-zhineng/04-zhongyi-ziran-yuyan-chuli",
+      "title": "中医自然语言处理",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
       "slug": "07-zhineng/05-zhongyi-zhishi-tupu",
       "title": "中医知识树",
       "flags": [
         "manual-source"
       ],
       "detail": "registry status=manual：人工整理层，非纯抽取"
+    },
+    {
+      "slug": "07-zhineng/06-zhongyi-zhineng-bianzheng",
+      "title": "中医智能辨证系统",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "07-zhineng/07-yixue-tuxiang-shezhen",
+      "title": "医学图像处理与舌诊客观化",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "07-zhineng/08-maizhen-keguanhua",
+      "title": "脉诊客观化与信号处理",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "07-zhineng/09-zhongyi-dashuju-fenxi",
+      "title": "中医大数据分析",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "07-zhineng/10-llm-yu-zhongyi-zhinengti",
+      "title": "大语言模型与中医智能体",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 12 章"
+    },
+    {
+      "slug": "07-zhineng/11-zhongyi-jiqiren-xue",
+      "title": "中医机器人学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "07-zhineng/12-shuzi-renti-xuni-fangzhen",
+      "title": "数字人体与虚拟仿真",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "07-zhineng/13-zhongyi-duomotai-ronghe",
+      "title": "中医多模态数据融合",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "07-zhineng/14-yixue-shuju-anquan-yinsi",
+      "title": "医学数据安全与隐私保护",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "07-zhineng/15-zhongyi-ai-lunli-zhili",
+      "title": "中医AI伦理与治理",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
     },
     {
       "slug": "08-wuguan/11-kouqiang-hemian-waike",
@@ -23600,10 +23551,10 @@
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
-    "diskChapters": 2291,
-    "diskHanzi": 31575899,
+    "diskChapters": 2403,
+    "diskHanzi": 31940117,
     "registryFiles": 100,
-    "subjectsWithoutTextbook": 32,
+    "subjectsWithoutTextbook": 20,
     "unmatchedRegistrySubjects": []
   }
 }
