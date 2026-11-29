@@ -1,17 +1,22 @@
 {
  "$generated": "python scratch/mk_external_refs.py",
- "note": "外源参考：只作逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
- "book": "renti-jiepouxue",
- "bookTitle": "人体解剖学",
- "unitsPath": "standards/external-books/renti-jiepouxue/units.json",
+ "note": "外源参考：逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
+ "books": {
+  "renti-jiepouxue": {
+   "title": "人体解剖学",
+   "unitsPath": "standards/external-books/renti-jiepouxue/units.json"
+  }
+ },
  "excerptHanzi": 600,
  "chapters": {
   "1": {
    "srcChapters": [
-    1
+    "renti-jiepouxue#1"
    ],
    "picks": [
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 1,
      "chapterTitle": "01 绪论",
      "unit": "1.1.1.2",
@@ -19,6 +24,8 @@
      "title": "人体的组成与系统划分的类别"
     },
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 1,
      "chapterTitle": "01 绪论",
      "unit": "1.1.1.3",
@@ -26,6 +33,8 @@
      "title": "器官与组织与细胞的层次关系"
     },
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 1,
      "chapterTitle": "01 绪论",
      "unit": "1.1.2.1",
@@ -36,10 +45,12 @@
   },
   "2": {
    "srcChapters": [
-    2
+    "renti-jiepouxue#2"
    ],
    "picks": [
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 2,
      "chapterTitle": "02 运动系统",
      "unit": "2.2.1.2",
@@ -47,6 +58,8 @@
      "title": "骨的形态与分类"
     },
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 2,
      "chapterTitle": "02 运动系统",
      "unit": "2.2.1.3",
@@ -54,6 +67,8 @@
      "title": "骨的构造与理化特性的类别"
     },
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 2,
      "chapterTitle": "02 运动系统",
      "unit": "2.2.2.1",
@@ -64,11 +79,13 @@
   },
   "3": {
    "srcChapters": [
-    3,
-    7
+    "renti-jiepouxue#3",
+    "renti-jiepouxue#7"
    ],
    "picks": [
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 3,
      "chapterTitle": "03 消化系统",
      "unit": "3.3.1.2",
@@ -76,6 +93,8 @@
      "title": "口腔与咽与食管"
     },
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 3,
      "chapterTitle": "03 消化系统",
      "unit": "3.3.1.3",
@@ -83,6 +102,8 @@
      "title": "胃与小肠与大肠"
     },
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 3,
      "chapterTitle": "03 消化系统",
      "unit": "3.3.2.1",
@@ -93,10 +114,12 @@
   },
   "8": {
    "srcChapters": [
-    1
+    "renti-jiepouxue#1"
    ],
    "picks": [
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 1,
      "chapterTitle": "01 绪论",
      "unit": "1.1.1.2",
@@ -104,6 +127,8 @@
      "title": "人体的组成与系统划分的类别"
     },
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 1,
      "chapterTitle": "01 绪论",
      "unit": "1.1.1.3",
@@ -111,6 +136,8 @@
      "title": "器官与组织与细胞的层次关系"
     },
     {
+     "book": "renti-jiepouxue",
+     "bookTitle": "人体解剖学",
      "srcChapter": 1,
      "chapterTitle": "01 绪论",
      "unit": "1.1.2.1",

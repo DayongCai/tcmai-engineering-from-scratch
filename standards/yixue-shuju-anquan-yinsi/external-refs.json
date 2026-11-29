@@ -1,17 +1,22 @@
 {
  "$generated": "python scratch/mk_external_refs.py",
- "note": "外源参考：只作逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
- "book": "weisheng-xinxiguanli",
- "bookTitle": "卫生信息管理",
- "unitsPath": "standards/external-books/weisheng-xinxiguanli/units.json",
+ "note": "外源参考：逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
+ "books": {
+  "weisheng-xinxiguanli": {
+   "title": "卫生信息管理",
+   "unitsPath": "standards/external-books/weisheng-xinxiguanli/units.json"
+  }
+ },
  "excerptHanzi": 600,
  "chapters": {
   "1": {
    "srcChapters": [
-    3
+    "weisheng-xinxiguanli#3"
    ],
    "picks": [
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 3,
      "chapterTitle": "03 卫生信息标准与编码",
      "unit": "3.3.1.2",
@@ -19,6 +24,8 @@
      "title": "卫生信息标准体系框架"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 3,
      "chapterTitle": "03 卫生信息标准与编码",
      "unit": "3.3.1.3",
@@ -26,6 +33,8 @@
      "title": "标准的制定与采用"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 3,
      "chapterTitle": "03 卫生信息标准与编码",
      "unit": "3.3.2.1",
@@ -36,11 +45,13 @@
   },
   "2": {
    "srcChapters": [
-    3,
-    4
+    "weisheng-xinxiguanli#3",
+    "weisheng-xinxiguanli#4"
    ],
    "picks": [
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 3,
      "chapterTitle": "03 卫生信息标准与编码",
      "unit": "3.3.1.2",
@@ -48,6 +59,8 @@
      "title": "卫生信息标准体系框架"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 3,
      "chapterTitle": "03 卫生信息标准与编码",
      "unit": "3.3.1.3",
@@ -55,6 +68,8 @@
      "title": "标准的制定与采用"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 3,
      "chapterTitle": "03 卫生信息标准与编码",
      "unit": "3.3.2.1",
@@ -65,10 +80,12 @@
   },
   "3": {
    "srcChapters": [
-    4
+    "weisheng-xinxiguanli#4"
    ],
    "picks": [
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 4,
      "chapterTitle": "04 卫生信息政策法规与伦理",
      "unit": "4.4.1.2",
@@ -76,6 +93,8 @@
      "title": "行政法规与部门规章"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 4,
      "chapterTitle": "04 卫生信息政策法规与伦理",
      "unit": "4.4.1.3",
@@ -83,6 +102,8 @@
      "title": "机构内部制度"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 4,
      "chapterTitle": "04 卫生信息政策法规与伦理",
      "unit": "4.4.2.1",
@@ -93,10 +114,12 @@
   },
   "4": {
    "srcChapters": [
-    4
+    "weisheng-xinxiguanli#4"
    ],
    "picks": [
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 4,
      "chapterTitle": "04 卫生信息政策法规与伦理",
      "unit": "4.4.1.2",
@@ -104,6 +127,8 @@
      "title": "行政法规与部门规章"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 4,
      "chapterTitle": "04 卫生信息政策法规与伦理",
      "unit": "4.4.1.3",
@@ -111,6 +136,8 @@
      "title": "机构内部制度"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 4,
      "chapterTitle": "04 卫生信息政策法规与伦理",
      "unit": "4.4.2.1",
@@ -121,10 +148,12 @@
   },
   "5": {
    "srcChapters": [
-    8
+    "weisheng-xinxiguanli#8"
    ],
    "picks": [
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 8,
      "chapterTitle": "08 卫生信息安全管理",
      "unit": "8.8.1.2",
@@ -132,6 +161,8 @@
      "title": "风险管理"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 8,
      "chapterTitle": "08 卫生信息安全管理",
      "unit": "8.8.1.3",
@@ -139,6 +170,8 @@
      "title": "安全责任体系"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 8,
      "chapterTitle": "08 卫生信息安全管理",
      "unit": "8.8.2.1",
@@ -149,10 +182,12 @@
   },
   "6": {
    "srcChapters": [
-    8
+    "weisheng-xinxiguanli#8"
    ],
    "picks": [
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 8,
      "chapterTitle": "08 卫生信息安全管理",
      "unit": "8.8.1.2",
@@ -160,6 +195,8 @@
      "title": "风险管理"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 8,
      "chapterTitle": "08 卫生信息安全管理",
      "unit": "8.8.1.3",
@@ -167,6 +204,8 @@
      "title": "安全责任体系"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 8,
      "chapterTitle": "08 卫生信息安全管理",
      "unit": "8.8.2.1",
@@ -177,10 +216,12 @@
   },
   "7": {
    "srcChapters": [
-    12
+    "weisheng-xinxiguanli#12"
    ],
    "picks": [
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 12,
      "chapterTitle": "12 病案与医疗数据管理",
      "unit": "12.12.1.2",
@@ -188,6 +229,8 @@
      "title": "病案质量控制"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 12,
      "chapterTitle": "12 病案与医疗数据管理",
      "unit": "12.12.1.3",
@@ -195,6 +238,8 @@
      "title": "病案的借阅与复制"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 12,
      "chapterTitle": "12 病案与医疗数据管理",
      "unit": "12.12.2.1",
@@ -205,11 +250,13 @@
   },
   "8": {
    "srcChapters": [
-    8,
-    12
+    "weisheng-xinxiguanli#8",
+    "weisheng-xinxiguanli#12"
    ],
    "picks": [
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 8,
      "chapterTitle": "08 卫生信息安全管理",
      "unit": "8.8.1.2",
@@ -217,6 +264,8 @@
      "title": "风险管理"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 8,
      "chapterTitle": "08 卫生信息安全管理",
      "unit": "8.8.1.3",
@@ -224,6 +273,8 @@
      "title": "安全责任体系"
     },
     {
+     "book": "weisheng-xinxiguanli",
+     "bookTitle": "卫生信息管理",
      "srcChapter": 8,
      "chapterTitle": "08 卫生信息安全管理",
      "unit": "8.8.2.1",

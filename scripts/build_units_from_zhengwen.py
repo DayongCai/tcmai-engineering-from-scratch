@@ -107,10 +107,74 @@ def parse_coded(wb):
     return chapters
 
 
+def parse_coded4(wb):
+    """四列编码版式：A=章 B=节 C=小节 D=类型（1 小节标题 / 2 正文段 …）E=文本。
+    例：《中医诊断学》——sheet 名「6八纲辨证」，小节 6.1.1，段 6.1.1.1/6.1.1.2。"""
+    chapters = []
+    for name in wb.sheetnames:
+        if not re.match(r'^[1-9]\d?[^\d\s]', name.strip()):
+            continue
+        ws = wb[name]
+        cur_no, cur_title = None, name.strip()
+        sec_no, sec_title = '', ''
+        sub_no, sub_title = '', ''
+        units = []
+        cur = None
+        for row in ws.iter_rows(values_only=True):
+            v = [('' if c is None else str(c)) for c in row] + [''] * 5
+            a, b, c, d, e = v[0].strip(), v[1].strip(), v[2].strip(), v[3].strip(), v[4].strip()
+            if not e:
+                continue
+            if a and not b and not c and not d:
+                m = re.match(r'^第\s*(\d+)\s*章', e)
+                cur_no = int(m.group(1)) if m else (int(a) if a.isdigit() else cur_no or len(chapters) + 1)
+                cur_title = e
+            elif b and not c and not d:
+                sec_no, sec_title = _strip_dup_no(e)
+            elif c and not d:
+                sub_no, sub_title = _strip_dup_no(e)
+                cur = {'sec': sec_no, 'secTitle': sec_title, 'sub': sub_no,
+                       'title': sub_title, 'titleSeen': False, 'paras': []}
+                units.append(cur)
+            elif d == '1':
+                # 小节内的段标题（如「6.1.1.1 表证（…）」）：只作段落前缀，不改写小节标题
+                if cur is not None:
+                    _, t = _strip_dup_no(e)
+                    if t:
+                        cur['paras'].append(f"**{t}**")
+            elif cur is not None:
+                cur['paras'].append(e)
+        subs = []
+        for u in units:
+            body = '\n'.join(p for p in u['paras'] if p)
+            if not body:
+                continue
+            subs.append({'sec': u['sec'], 'secTitle': u['secTitle'], 'sub': u['sub'],
+                         'title': u['title'], 'body': body})
+        if subs:
+            chapters.append({'no': cur_no if cur_no else len(chapters) + 1,
+                             'title': cur_title, 'sheet': name.strip(),
+                             'units': subs, 'hanzi': sum(hanzi(u['body']) for u in subs)})
+    return chapters
+
+
 def parse(book_path):
     wb = openpyxl.load_workbook(book_path, read_only=True, data_only=True)
-    if not any(re.match(r'^第.+章', s.strip()) for s in wb.sheetnames):
+    names = [s.strip() for s in wb.sheetnames]
+    if any(re.match(r'^第.+章', s) for s in names):
+        mode = 'kind'
+    elif any(re.match(r'^\d{2}\s+\S', s) for s in names):
+        mode = 'coded'
+    elif any(re.match(r'^[1-9]\d?[^\d\s]', s) for s in names):
+        mode = 'coded4'
+    else:
+        mode = 'none'
+    if mode == 'coded':
         return parse_coded(wb)
+    if mode == 'coded4':
+        return parse_coded4(wb)
+    if mode == 'none':
+        return []
     chapters = []
     for name in wb.sheetnames:
         if not re.match(r'^第.+章', name.strip()):

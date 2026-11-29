@@ -1,136 +1,137 @@
 {
-  "dept": "02-zhongyao",
-  "course": "11-zhongyao-yaodai-donglixue",
-  "courseTitle": "中药药代动力学",
-  "layerLabel": "派生底本层",
-  "layerNote": "本库无独立的《中药药代动力学》母本，单元由底本按 chapter-map 重排（locator 记「派生·第N章·X.Y」，母本位置在 source）",
-  "basisEvidence": "standards/zhongyao-yaodai-donglixue/units.json（40 单元 / 141,772 汉字 / 8 章）",
-  "docConfig": "standards/zhongyao-yaodai-donglixue/doc-config.json",
-  "interfaces": [
-    {
-      "course": "《中药化学》",
-      "how": "成分的骨架类型与理化性质决定能否被吸收、被哪类酶代谢"
-    },
-    {
-      "course": "《中药药理学》",
-      "how": "暴露与效应的连接由药理课给出，本课只负责暴露这一端"
-    },
-    {
-      "course": "《药物代谢动力学》",
-      "how": "经典药代的模型与参数体系是本课的母语，本课处理的是它在复方场景的失真"
-    },
-    {
-      "course": "《中药分析》",
-      "how": "生物样品分析的方法学验证决定参数能不能被相信"
-    }
-  ],
-  "reading": [
-    "`standards/zhongyao-yaodai-donglixue/chapter-map.json`——教学章 ↔ 单元 ↔ 母本章的对照与分组理由"
-  ],
-  "chapters": [
-    {
-      "n": 1,
-      "teaching": "01-adme-gailun",
-      "title": "中药药代动力学概论",
-      "question": "一个复方里，哪个成分有资格当「药代代表」？",
-      "units": [
-        "1.1",
-        "1.2",
-        "1.3",
-        "1.4",
-        "1.5"
-      ]
-    },
-    {
-      "n": 2,
-      "teaching": "02-tinei-guocheng",
-      "title": "体内过程与生物利用度",
-      "question": "同一张方改了剂型，暴露为什么会掉？三段乘积怎么拆？",
-      "units": [
-        "2.1",
-        "2.2",
-        "2.3",
-        "2.4",
-        "2.5"
-      ]
-    },
-    {
-      "n": 3,
-      "teaching": "03-canshu-moxing",
-      "title": "药动学参数与房室模型",
-      "question": "两篇文献都写「半衰期约四小时」，凭什么说它们不可比？",
-      "units": [
-        "3.1",
-        "3.2",
-        "3.3",
-        "3.4",
-        "3.5"
-      ]
-    },
-    {
-      "n": 4,
-      "teaching": "04-chengfen-zhuanyun",
-      "title": "成分吸收与转运",
-      "question": "进了血的成分，为什么只是被转运体「挑过」的一部分？",
-      "units": [
-        "4.1",
-        "4.2",
-        "4.3",
-        "4.4",
-        "4.5"
-      ]
-    },
-    {
-      "n": 5,
-      "teaching": "05-daixie-daixiewu",
-      "title": "代谢与代谢物",
-      "question": "母体浓度下降，能不能直接读成药效结束？",
-      "units": [
-        "5.1",
-        "5.2",
-        "5.3",
-        "5.4",
-        "5.5"
-      ]
-    },
-    {
-      "n": 6,
-      "teaching": "06-xianghu-zuoyong",
-      "title": "药物相互作用与酶",
-      "question": "体外抑制实验的结论，离临床相互作用还差几级？",
-      "units": [
-        "6.1",
-        "6.2",
-        "6.3",
-        "6.4",
-        "6.5"
-      ]
-    },
-    {
-      "n": 7,
-      "teaching": "07-fufang-tedian",
-      "title": "中药复方药动学特点",
-      "question": "复方的暴露为什么是一条谱，而不是一个点？",
-      "units": [
-        "7.1",
-        "7.2",
-        "7.3",
-        "7.4",
-        "7.5"
-      ]
-    },
-    {
-      "n": 8,
-      "teaching": "08-fangfaxue-guifan",
-      "title": "方法学与研究规范",
-      "question": "同一批样品两个实验室差三成，问题出在哪？",
-      "units": [
-        "8.1",
-        "8.2",
-        "8.3",
-        "8.4",
-        "8.5"
-      ]
-    }
-  ]
+ "dept": "02-zhongyao",
+ "course": "11-zhongyao-yaodai-donglixue",
+ "courseTitle": "中药药代动力学",
+ "layerLabel": "派生底本层",
+ "layerNote": "本库无独立的《中药药代动力学》母本，单元由底本按 chapter-map 重排（locator 记「派生·第N章·X.Y」，母本位置在 source）",
+ "basisEvidence": "standards/zhongyao-yaodai-donglixue/units.json（40 单元 / 141,772 汉字 / 8 章）",
+ "docConfig": "standards/zhongyao-yaodai-donglixue/doc-config.json",
+ "interfaces": [
+  {
+   "course": "《中药化学》",
+   "how": "成分的骨架类型与理化性质决定能否被吸收、被哪类酶代谢"
+  },
+  {
+   "course": "《中药药理学》",
+   "how": "暴露与效应的连接由药理课给出，本课只负责暴露这一端"
+  },
+  {
+   "course": "《药物代谢动力学》",
+   "how": "经典药代的模型与参数体系是本课的母语，本课处理的是它在复方场景的失真"
+  },
+  {
+   "course": "《中药分析》",
+   "how": "生物样品分析的方法学验证决定参数能不能被相信"
+  }
+ ],
+ "reading": [
+  "`standards/zhongyao-yaodai-donglixue/chapter-map.json`——教学章 ↔ 单元 ↔ 母本章的对照与分组理由"
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "teaching": "01-adme-gailun",
+   "title": "中药药代动力学概论",
+   "question": "一个复方里，哪个成分有资格当「药代代表」？",
+   "units": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5"
+   ]
+  },
+  {
+   "n": 2,
+   "teaching": "02-tinei-guocheng",
+   "title": "体内过程与生物利用度",
+   "question": "同一张方改了剂型，暴露为什么会掉？三段乘积怎么拆？",
+   "units": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5"
+   ]
+  },
+  {
+   "n": 3,
+   "teaching": "03-canshu-moxing",
+   "title": "药动学参数与房室模型",
+   "question": "两篇文献都写「半衰期约四小时」，凭什么说它们不可比？",
+   "units": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5"
+   ]
+  },
+  {
+   "n": 4,
+   "teaching": "04-chengfen-zhuanyun",
+   "title": "成分吸收与转运",
+   "question": "进了血的成分，为什么只是被转运体「挑过」的一部分？",
+   "units": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "n": 5,
+   "teaching": "05-daixie-daixiewu",
+   "title": "代谢与代谢物",
+   "question": "母体浓度下降，能不能直接读成药效结束？",
+   "units": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5"
+   ]
+  },
+  {
+   "n": 6,
+   "teaching": "06-xianghu-zuoyong",
+   "title": "药物相互作用与酶",
+   "question": "体外抑制实验的结论，离临床相互作用还差几级？",
+   "units": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5"
+   ]
+  },
+  {
+   "n": 7,
+   "teaching": "07-fufang-tedian",
+   "title": "中药复方药动学特点",
+   "question": "复方的暴露为什么是一条谱，而不是一个点？",
+   "units": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5"
+   ]
+  },
+  {
+   "n": 8,
+   "teaching": "08-fangfaxue-guifan",
+   "title": "方法学与研究规范",
+   "question": "同一批样品两个实验室差三成，问题出在哪？",
+   "units": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5"
+   ]
+  }
+ ],
+ "sourceClass": "课程派生（正文即底本，无外源）"
 }

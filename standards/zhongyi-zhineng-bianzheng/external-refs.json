@@ -1,76 +1,269 @@
 {
  "$generated": "python scratch/mk_external_refs.py",
- "note": "外源参考：只作逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
- "book": "liuxingbingxue",
- "bookTitle": "流行病学",
- "unitsPath": "standards/external-books/liuxingbingxue/units.json",
+ "note": "外源参考：逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
+ "books": {
+  "zhongyi-zhenduanxue": {
+   "title": "中医诊断学",
+   "unitsPath": "standards/external-books/zhongyi-zhenduanxue/units.json"
+  },
+  "liuxingbingxue": {
+   "title": "流行病学",
+   "unitsPath": "standards/external-books/liuxingbingxue/units.json"
+  }
+ },
  "excerptHanzi": 600,
  "chapters": {
-  "2": {
+  "1": {
    "srcChapters": [
-    3,
-    13
+    "zhongyi-zhenduanxue#6"
    ],
    "picks": [
     {
-     "srcChapter": 3,
-     "chapterTitle": "03 现况调查与筛检",
-     "unit": "3.3.1.2",
-     "locator": "外源·流行病学·第3章·3.1.2",
-     "title": "抽样方法与样本量思路"
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 6,
+     "chapterTitle": "第6章　八纲辨证",
+     "unit": "6.6.1.1",
+     "locator": "外源·中医诊断学·第6章·6.1.1",
+     "title": "表证与里证"
     },
     {
-     "srcChapter": 3,
-     "chapterTitle": "03 现况调查与筛检",
-     "unit": "3.3.1.3",
-     "locator": "外源·流行病学·第3章·3.1.3",
-     "title": "实施与质量控制"
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 6,
+     "chapterTitle": "第6章　八纲辨证",
+     "unit": "6.6.1.2",
+     "locator": "外源·中医诊断学·第6章·6.1.2",
+     "title": "半表半里证与表里关系"
     },
     {
-     "srcChapter": 3,
-     "chapterTitle": "03 现况调查与筛检",
-     "unit": "3.3.2.1",
-     "locator": "外源·流行病学·第3章·3.2.1",
-     "title": "筛检的目的与实施原则"
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 6,
+     "chapterTitle": "第6章　八纲辨证",
+     "unit": "6.6.2.1",
+     "locator": "外源·中医诊断学·第6章·6.2.1",
+     "title": "寒证与热证"
+    }
+   ]
+  },
+  "3": {
+   "srcChapters": [
+    "zhongyi-zhenduanxue#8"
+   ],
+   "picks": [
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 8,
+     "chapterTitle": "第8章　脏腑辨证",
+     "unit": "8.8.1.1",
+     "locator": "外源·中医诊断学·第8章·8.1.1",
+     "title": "心病的常见证候"
+    },
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 8,
+     "chapterTitle": "第8章　脏腑辨证",
+     "unit": "8.8.1.2",
+     "locator": "外源·中医诊断学·第8章·8.1.2",
+     "title": "小肠病辨证"
+    },
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 8,
+     "chapterTitle": "第8章　脏腑辨证",
+     "unit": "8.8.2.1",
+     "locator": "外源·中医诊断学·第8章·8.2.1",
+     "title": "肺病辨证"
     }
    ]
   },
   "4": {
    "srcChapters": [
-    3
+    "zhongyi-zhenduanxue#6",
+    "liuxingbingxue#3"
    ],
    "picks": [
     {
-     "srcChapter": 3,
-     "chapterTitle": "03 现况调查与筛检",
-     "unit": "3.3.1.2",
-     "locator": "外源·流行病学·第3章·3.1.2",
-     "title": "抽样方法与样本量思路"
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 6,
+     "chapterTitle": "第6章　八纲辨证",
+     "unit": "6.6.1.1",
+     "locator": "外源·中医诊断学·第6章·6.1.1",
+     "title": "表证与里证"
     },
     {
-     "srcChapter": 3,
-     "chapterTitle": "03 现况调查与筛检",
-     "unit": "3.3.1.3",
-     "locator": "外源·流行病学·第3章·3.1.3",
-     "title": "实施与质量控制"
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 6,
+     "chapterTitle": "第6章　八纲辨证",
+     "unit": "6.6.1.2",
+     "locator": "外源·中医诊断学·第6章·6.1.2",
+     "title": "半表半里证与表里关系"
     },
     {
-     "srcChapter": 3,
-     "chapterTitle": "03 现况调查与筛检",
-     "unit": "3.3.2.1",
-     "locator": "外源·流行病学·第3章·3.2.1",
-     "title": "筛检的目的与实施原则"
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 6,
+     "chapterTitle": "第6章　八纲辨证",
+     "unit": "6.6.2.1",
+     "locator": "外源·中医诊断学·第6章·6.2.1",
+     "title": "寒证与热证"
+    }
+   ]
+  },
+  "5": {
+   "srcChapters": [
+    "zhongyi-zhenduanxue#7"
+   ],
+   "picks": [
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 7,
+     "chapterTitle": "第7章　病性辨证",
+     "unit": "7.7.1.1",
+     "locator": "外源·中医诊断学·第7章·7.1.1",
+     "title": "六淫证候"
+    },
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 7,
+     "chapterTitle": "第7章　病性辨证",
+     "unit": "7.7.1.2",
+     "locator": "外源·中医诊断学·第7章·7.1.2",
+     "title": "疫疠证候"
+    },
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 7,
+     "chapterTitle": "第7章　病性辨证",
+     "unit": "7.7.2.1",
+     "locator": "外源·中医诊断学·第7章·7.2.1",
+     "title": "七情致病特点"
+    }
+   ]
+  },
+  "6": {
+   "srcChapters": [
+    "zhongyi-zhenduanxue#8"
+   ],
+   "picks": [
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 8,
+     "chapterTitle": "第8章　脏腑辨证",
+     "unit": "8.8.1.1",
+     "locator": "外源·中医诊断学·第8章·8.1.1",
+     "title": "心病的常见证候"
+    },
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 8,
+     "chapterTitle": "第8章　脏腑辨证",
+     "unit": "8.8.1.2",
+     "locator": "外源·中医诊断学·第8章·8.1.2",
+     "title": "小肠病辨证"
+    },
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 8,
+     "chapterTitle": "第8章　脏腑辨证",
+     "unit": "8.8.2.1",
+     "locator": "外源·中医诊断学·第8章·8.2.1",
+     "title": "肺病辨证"
     }
    ]
   },
   "7": {
    "srcChapters": [
-    3,
-    11,
-    16
+    "zhongyi-zhenduanxue#13",
+    "liuxingbingxue#3",
+    "liuxingbingxue#11"
    ],
    "picks": [
     {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 13,
+     "chapterTitle": "第13章　诊断思路与病案",
+     "unit": "13.13.1.1",
+     "locator": "外源·中医诊断学·第13章·13.1.1",
+     "title": "四诊资料的整理"
+    },
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 13,
+     "chapterTitle": "第13章　诊断思路与病案",
+     "unit": "13.13.2.1",
+     "locator": "外源·中医诊断学·第13章·13.2.1",
+     "title": "辨证的基本方法"
+    },
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 13,
+     "chapterTitle": "第13章　诊断思路与病案",
+     "unit": "13.13.2.2",
+     "locator": "外源·中医诊断学·第13章·13.2.2",
+     "title": "辨证与辨病的关系"
+    }
+   ]
+  },
+  "9": {
+   "srcChapters": [
+    "zhongyi-zhenduanxue#6",
+    "zhongyi-zhenduanxue#8"
+   ],
+   "picks": [
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 6,
+     "chapterTitle": "第6章　八纲辨证",
+     "unit": "6.6.1.1",
+     "locator": "外源·中医诊断学·第6章·6.1.1",
+     "title": "表证与里证"
+    },
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 6,
+     "chapterTitle": "第6章　八纲辨证",
+     "unit": "6.6.1.2",
+     "locator": "外源·中医诊断学·第6章·6.1.2",
+     "title": "半表半里证与表里关系"
+    },
+    {
+     "book": "zhongyi-zhenduanxue",
+     "bookTitle": "中医诊断学",
+     "srcChapter": 6,
+     "chapterTitle": "第6章　八纲辨证",
+     "unit": "6.6.2.1",
+     "locator": "外源·中医诊断学·第6章·6.2.1",
+     "title": "寒证与热证"
+    }
+   ]
+  },
+  "2": {
+   "srcChapters": [
+    "liuxingbingxue#3",
+    "liuxingbingxue#13"
+   ],
+   "picks": [
+    {
+     "book": "liuxingbingxue",
+     "bookTitle": "流行病学",
      "srcChapter": 3,
      "chapterTitle": "03 现况调查与筛检",
      "unit": "3.3.1.2",
@@ -78,6 +271,8 @@
      "title": "抽样方法与样本量思路"
     },
     {
+     "book": "liuxingbingxue",
+     "bookTitle": "流行病学",
      "srcChapter": 3,
      "chapterTitle": "03 现况调查与筛检",
      "unit": "3.3.1.3",
@@ -85,6 +280,8 @@
      "title": "实施与质量控制"
     },
     {
+     "book": "liuxingbingxue",
+     "bookTitle": "流行病学",
      "srcChapter": 3,
      "chapterTitle": "03 现况调查与筛检",
      "unit": "3.3.2.1",
@@ -95,10 +292,12 @@
   },
   "8": {
    "srcChapters": [
-    3
+    "liuxingbingxue#3"
    ],
    "picks": [
     {
+     "book": "liuxingbingxue",
+     "bookTitle": "流行病学",
      "srcChapter": 3,
      "chapterTitle": "03 现况调查与筛检",
      "unit": "3.3.1.2",
@@ -106,6 +305,8 @@
      "title": "抽样方法与样本量思路"
     },
     {
+     "book": "liuxingbingxue",
+     "bookTitle": "流行病学",
      "srcChapter": 3,
      "chapterTitle": "03 现况调查与筛检",
      "unit": "3.3.1.3",
@@ -113,6 +314,8 @@
      "title": "实施与质量控制"
     },
     {
+     "book": "liuxingbingxue",
+     "bookTitle": "流行病学",
      "srcChapter": 3,
      "chapterTitle": "03 现况调查与筛检",
      "unit": "3.3.2.1",
@@ -123,11 +326,13 @@
   },
   "10": {
    "srcChapters": [
-    6,
-    10
+    "liuxingbingxue#6",
+    "liuxingbingxue#10"
    ],
    "picks": [
     {
+     "book": "liuxingbingxue",
+     "bookTitle": "流行病学",
      "srcChapter": 6,
      "chapterTitle": "06 实验流行病学",
      "unit": "6.6.1.2",
@@ -135,6 +340,8 @@
      "title": "设计与随机化"
     },
     {
+     "book": "liuxingbingxue",
+     "bookTitle": "流行病学",
      "srcChapter": 6,
      "chapterTitle": "06 实验流行病学",
      "unit": "6.6.1.3",
@@ -142,6 +349,8 @@
      "title": "盲法与安慰剂对照"
     },
     {
+     "book": "liuxingbingxue",
+     "bookTitle": "流行病学",
      "srcChapter": 6,
      "chapterTitle": "06 实验流行病学",
      "unit": "6.6.2.1",

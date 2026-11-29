@@ -101,6 +101,8 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
         "> **去名**：底本正文中的原姓名与职称，按成稿层口径统一写作「有关学者」；"
         f"逐字原文见 `{cfg['unitsPath']}`（底本层保留署名，可溯源）。"
     )
+    if cfg.get("sourceClass"):
+        L.append(f"> **来源分类**：{cfg['sourceClass']}")
     L.append(f"> **本章要回答的问题：** {ch['question']}")
     L.append(
         "> **免责**：本章为教学整理，不构成诊断或治疗建议；"
@@ -267,22 +269,24 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
     if ext:
         refs = ext.get("refs") or {}
         picks = (refs.get("chapters") or {}).get(str(n), {}).get("picks") or []
+        books = ext.get("books") or {}
         L.append("## 外源参考（逐字摘录）")
         L.append("")
         if picks:
+            names = "、".join(dict.fromkeys(p.get("bookTitle") or p.get("book") or "" for p in picks))
             L.append(
-                f"下列摘录取自外源教材《{refs.get('bookTitle')}》，**逐字照录、未改写**，"
+                f"下列摘录取自外源教材《{names}》，**逐字照录、未改写**，"
                 f"只作本章概念的对照读物；外源不参与本课底本，也不承担本章判断层的结论。"
-                f"全文见 `{refs.get('unitsPath')}`。"
             )
             L.append("")
             limit = int(refs.get("excerptHanzi") or 600)
             for i, p in enumerate(picks, 1):
-                body = ext["units"].get(p["unit"]) or ""
+                key = f"{p.get('book')}:{p.get('unit')}" if p.get("book") else p.get("unit")
+                body = ext["units"].get(key) or ""
                 body = re.sub(r"\s+", " ", body).strip()
                 cut = body[:limit]
                 L.append(
-                    f"**外源 {i} · {p.get('chapterTitle')} · {p.get('title') or ''}**"
+                    f"**外源 {i} · 《{p.get('bookTitle') or ''}》{p.get('chapterTitle')} · {p.get('title') or ''}**"
                     f"（`{p.get('locator')}`）"
                 )
                 L.append("")
@@ -338,11 +342,17 @@ def main():
         if os.path.isfile(erp):
             refs = read_json(erp)
             eu = {}
-            up = os.path.join(ROOT, refs.get("unitsPath") or "")
-            if refs.get("unitsPath") and os.path.isfile(up):
-                for x in (read_json(up).get("units") or []):
+            books = refs.get("books") or {}
+            if books:
+                for slug, b in books.items():
+                    up = os.path.join(ROOT, b.get("unitsPath") or "")
+                    if os.path.isfile(up):
+                        for x in (read_json(up).get("units") or []):
+                            eu[f"{slug}:{x['chapter']}.{x['sub']}"] = x.get("body") or ""
+            elif refs.get("unitsPath"):
+                for x in (read_json(os.path.join(ROOT, refs["unitsPath"])).get("units") or []):
                     eu[f"{x['chapter']}.{x['sub']}"] = x.get("body") or ""
-            ext = {"refs": refs, "units": eu}
+            ext = {"refs": refs, "units": eu, "books": books}
 
         units_by_loc = {}
         units_by_sub = {}

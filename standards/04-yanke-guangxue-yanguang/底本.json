@@ -1,0 +1,63 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 8,
+  "units": 40,
+  "hanzi": 19335
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "眼的光学结构：屈光力来自折射率的跃变，不来自透明",
+   "units": 5,
+   "hanzi": 2729
+  },
+  {
+   "no": 2,
+   "title": "屈光不正的类型：先问「哪条路径」，再问「多少度」",
+   "units": 5,
+   "hanzi": 2379
+  },
+  {
+   "no": 3,
+   "title": "视力与对比敏感度：1.0 测的是曲线的尾巴",
+   "units": 5,
+   "hanzi": 2325
+  },
+  {
+   "no": 4,
+   "title": "验光原理：三个度数都是真的，只有一个是基准",
+   "units": 5,
+   "hanzi": 2365
+  },
+  {
+   "no": 5,
+   "title": "镜片与矫正：改的是入射光，不是眼",
+   "units": 5,
+   "hanzi": 2342
+  },
+  {
+   "no": 6,
+   "title": "儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事",
+   "units": 5,
+   "hanzi": 2442
+  },
+  {
+   "no": 7,
+   "title": "屈光手术与边界：这一章教的是什么时候不做",
+   "units": 5,
+   "hanzi": 2462
+  },
+  {
+   "no": 8,
+   "title": "验光记录与安全：记录不是数据，是判断链",
+   "units": 5,
+   "hanzi": 2291
+  }
+ ]
+}

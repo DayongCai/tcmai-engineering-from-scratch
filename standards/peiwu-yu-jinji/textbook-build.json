@@ -1,148 +1,149 @@
 {
-  "dept": "02-zhongyao",
-  "course": "14-peiwu-yu-jinji",
-  "courseTitle": "中药配伍与禁忌",
-  "layerLabel": "派生底本层",
-  "layerNote": "本库无独立的《中药配伍与禁忌》母本，单元由底本按 chapter-map 重排（locator 记「派生·第N章·X.Y」，母本位置记在每单元的 source 字段）",
-  "basisEvidence": "standards/peiwu-yu-jinji/units.json（42 单元 / 81,746 汉字 / 8 章）",
-  "docConfig": "standards/peiwu-yu-jinji/doc-config.json",
-  "interfaces": [
-    {
-      "course": "中药学（01-zhongyaoxue）",
-      "how": "性味、归经、功效与使用注意的条目出处；本课的药性判断一律回该课的条目值，不自行造句。"
-    },
-    {
-      "course": "方剂学（03-fangjixue）",
-      "how": "君臣佐使与成方结构的主课；本课只取位次判据，方剂谱系与加减法在那里展开。"
-    },
-    {
-      "course": "中药炮制学（08-zhongyao-paozhi-xue）",
-      "how": "减毒第一条路径的主课：加热、辅料、制霜、水飞、净制的机理与终点判据，本课只引用其结论与边界。"
-    },
-    {
-      "course": "中药药理学（07-zhongyao-yaoli-xue）",
-      "how": "七情与中西药联用的机制层；本课把机制当对照物，不把它当经典表述的证明。"
-    },
-    {
-      "course": "中药分析学（10-zhongyao-fenxi-xue）",
-      "how": "含量测定、验证参数（准确度、精密度、专属性）与生物活性测定的方法学细节；第八章只给判读顺序。"
-    },
-    {
-      "course": "中药毒理学（21-zhongyao-du-li-xue）",
-      "how": "毒性分级、毒理数值与中毒处置；本课只写识别与第一步指令，数值一律回该课与药典。"
-    }
-  ],
-  "reading": [
-    "`departments/02-zhongyao/14-peiwu-yu-jinji/chapters/*/docs/zh.md`——教学章原文，本章判断层据此写，可逐段对照",
-    "`standards/peiwu-yu-jinji/units.json` 的 `source` 字段——每个单元的母本位置与父课归属，用于回查原文",
-    "《中国药典》一部相关品种项下的炮制、用法用量与使用注意——剂量红线与毒性分级的法定出处"
-  ],
-  "chapters": [
-    {
-      "n": 1,
-      "teaching": "01-qiqing-lilun",
-      "title": "七情与配伍理论",
-      "question": "七情七个名字如何归成五个方向？为什么「半夏畏生姜」与「生姜杀半夏」只算一个动作？",
-      "units": [
-        "1.1",
-        "1.2",
-        "1.3",
-        "1.4",
-        "1.5",
-        "1.6"
-      ]
-    },
-    {
-      "n": 2,
-      "teaching": "02-junchenzuoshi",
-      "title": "君臣佐使与组方",
-      "question": "君臣佐使分的是责任还是等级？四逆汤里甘草用量不小，凭什么仍判佐使？",
-      "units": [
-        "2.1",
-        "2.2",
-        "2.3",
-        "2.4",
-        "2.5"
-      ]
-    },
-    {
-      "n": 3,
-      "teaching": "03-shihba-fan",
-      "title": "十八反与十九畏",
-      "question": "十八反与十九畏为什么不能合并背诵？两张清单的数目与结构各是什么？",
-      "units": [
-        "3.1",
-        "3.2",
-        "3.3",
-        "3.4",
-        "3.5",
-        "3.6"
-      ]
-    },
-    {
-      "n": 4,
-      "teaching": "04-renshen-jinji",
-      "title": "妊娠与哺乳期禁忌",
-      "question": "妊娠禁忌的判据是药名还是条件？「有故」与「无损」为什么必须同时成立？",
-      "units": [
-        "4.1",
-        "4.2",
-        "4.3",
-        "4.4",
-        "4.5"
-      ]
-    },
-    {
-      "n": 5,
-      "teaching": "05-zhenghou-jinji",
-      "title": "证候禁忌",
-      "question": "证候禁忌的错法为什么只有「把药性当药理作用」一种？四组对撞各自的判据是什么？",
-      "units": [
-        "5.1",
-        "5.2",
-        "5.3",
-        "5.4",
-        "5.5"
-      ]
-    },
-    {
-      "n": 6,
-      "teaching": "06-zhongxi-lianyong",
-      "title": "中西药联用禁忌",
-      "question": "中西药联用的风险落在哪四层通道上？为什么处置不是「停中药还是停西药」？",
-      "units": [
-        "6.1",
-        "6.2",
-        "6.3",
-        "6.4",
-        "6.5"
-      ]
-    },
-    {
-      "n": 7,
-      "teaching": "07-duyao-peiwu",
-      "title": "毒性药的配伍",
-      "question": "毒性药的配伍先算什么账？减毒三条路径的边界各在哪里？",
-      "units": [
-        "7.1",
-        "7.2",
-        "7.3",
-        "7.4",
-        "7.5"
-      ]
-    },
-    {
-      "n": 8,
-      "teaching": "08-fangfa-pingjia",
-      "title": "配伍研究的证据方法",
-      "question": "配伍证据的强弱由什么决定？「成分种类增加」能支撑到哪一句结论？",
-      "units": [
-        "8.1",
-        "8.2",
-        "8.3",
-        "8.4",
-        "8.5"
-      ]
-    }
-  ]
+ "dept": "02-zhongyao",
+ "course": "14-peiwu-yu-jinji",
+ "courseTitle": "中药配伍与禁忌",
+ "layerLabel": "派生底本层",
+ "layerNote": "本库无独立的《中药配伍与禁忌》母本，单元由底本按 chapter-map 重排（locator 记「派生·第N章·X.Y」，母本位置记在每单元的 source 字段）",
+ "basisEvidence": "standards/peiwu-yu-jinji/units.json（42 单元 / 81,746 汉字 / 8 章）",
+ "docConfig": "standards/peiwu-yu-jinji/doc-config.json",
+ "interfaces": [
+  {
+   "course": "中药学（01-zhongyaoxue）",
+   "how": "性味、归经、功效与使用注意的条目出处；本课的药性判断一律回该课的条目值，不自行造句。"
+  },
+  {
+   "course": "方剂学（03-fangjixue）",
+   "how": "君臣佐使与成方结构的主课；本课只取位次判据，方剂谱系与加减法在那里展开。"
+  },
+  {
+   "course": "中药炮制学（08-zhongyao-paozhi-xue）",
+   "how": "减毒第一条路径的主课：加热、辅料、制霜、水飞、净制的机理与终点判据，本课只引用其结论与边界。"
+  },
+  {
+   "course": "中药药理学（07-zhongyao-yaoli-xue）",
+   "how": "七情与中西药联用的机制层；本课把机制当对照物，不把它当经典表述的证明。"
+  },
+  {
+   "course": "中药分析学（10-zhongyao-fenxi-xue）",
+   "how": "含量测定、验证参数（准确度、精密度、专属性）与生物活性测定的方法学细节；第八章只给判读顺序。"
+  },
+  {
+   "course": "中药毒理学（21-zhongyao-du-li-xue）",
+   "how": "毒性分级、毒理数值与中毒处置；本课只写识别与第一步指令，数值一律回该课与药典。"
+  }
+ ],
+ "reading": [
+  "`departments/02-zhongyao/14-peiwu-yu-jinji/chapters/*/docs/zh.md`——教学章原文，本章判断层据此写，可逐段对照",
+  "`standards/peiwu-yu-jinji/units.json` 的 `source` 字段——每个单元的母本位置与父课归属，用于回查原文",
+  "《中国药典》一部相关品种项下的炮制、用法用量与使用注意——剂量红线与毒性分级的法定出处"
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "teaching": "01-qiqing-lilun",
+   "title": "七情与配伍理论",
+   "question": "七情七个名字如何归成五个方向？为什么「半夏畏生姜」与「生姜杀半夏」只算一个动作？",
+   "units": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6"
+   ]
+  },
+  {
+   "n": 2,
+   "teaching": "02-junchenzuoshi",
+   "title": "君臣佐使与组方",
+   "question": "君臣佐使分的是责任还是等级？四逆汤里甘草用量不小，凭什么仍判佐使？",
+   "units": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5"
+   ]
+  },
+  {
+   "n": 3,
+   "teaching": "03-shihba-fan",
+   "title": "十八反与十九畏",
+   "question": "十八反与十九畏为什么不能合并背诵？两张清单的数目与结构各是什么？",
+   "units": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6"
+   ]
+  },
+  {
+   "n": 4,
+   "teaching": "04-renshen-jinji",
+   "title": "妊娠与哺乳期禁忌",
+   "question": "妊娠禁忌的判据是药名还是条件？「有故」与「无损」为什么必须同时成立？",
+   "units": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "n": 5,
+   "teaching": "05-zhenghou-jinji",
+   "title": "证候禁忌",
+   "question": "证候禁忌的错法为什么只有「把药性当药理作用」一种？四组对撞各自的判据是什么？",
+   "units": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5"
+   ]
+  },
+  {
+   "n": 6,
+   "teaching": "06-zhongxi-lianyong",
+   "title": "中西药联用禁忌",
+   "question": "中西药联用的风险落在哪四层通道上？为什么处置不是「停中药还是停西药」？",
+   "units": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5"
+   ]
+  },
+  {
+   "n": 7,
+   "teaching": "07-duyao-peiwu",
+   "title": "毒性药的配伍",
+   "question": "毒性药的配伍先算什么账？减毒三条路径的边界各在哪里？",
+   "units": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5"
+   ]
+  },
+  {
+   "n": 8,
+   "teaching": "08-fangfa-pingjia",
+   "title": "配伍研究的证据方法",
+   "question": "配伍证据的强弱由什么决定？「成分种类增加」能支撑到哪一句结论？",
+   "units": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5"
+   ]
+  }
+ ],
+ "sourceClass": "课程派生（正文即底本，无外源）"
 }

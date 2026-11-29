@@ -1,121 +1,122 @@
 {
-  "dept": "03-zhenjiu",
-  "course": "09-kangfu-yixue-jichu",
-  "courseTitle": "康复医学基础",
-  "layerLabel": "派生底本层",
-  "layerNote": "本库无独立的《康复医学基础》母本，单元由底本按 chapter-map 重排（locator 记「派生·第N章·X.Y」，母本位置记在每单元的 source 字段）",
-  "basisEvidence": "standards/kangfu-yixue-jichu/units.json（23 单元 / 375,098 汉字 / 8 章）",
-  "docConfig": "standards/kangfu-yixue-jichu/doc-config.json",
-  "interfaces": [
-    {
-      "course": "《康复护理学》",
-      "how": "本课的目标轴、功能分层与照护类别取自护理父课；剂量、评定工具与训练处方的确定权仍留在护理与治疗技术方向，本课只写配合、观察、记录与报告"
-    },
-    {
-      "course": "《中医康复学》",
-      "how": "中医康复技术的适应证与禁忌在本课只到「类别与配合要求」，具体技术选择与操作参数归中医康复学"
-    },
-    {
-      "course": "《推拿学》",
-      "how": "第 3 章辨析的摇法与膝骨关节炎条目来自推拿临床，手法参数只在推拿学内成立，本课只取可迁移的原理（近端固定、远端引导、渐进、遇阻即止）"
-    },
-    {
-      "course": "《基础护理技能》",
-      "how": "体位摆放、转移协助与观察记录的基本动作在本课按康复场景重排，操作规范与考核标准归基础护理技能课"
-    }
-  ],
-  "reading": [
-    "`standards/kangfu-yixue-jichu/chapter-map.json`——教学章 ↔ 单元 ↔ 母本章的对照与分组理由",
-    "`standards/kangfu-yixue-jichu/textbook-hand.json`——判断层（N.2 / N.5 / 思考题，人写）",
-    "`departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/`——8 章教学章原文，每章「运行与验证」给出可当场复算的命令"
-  ],
-  "chapters": [
-    {
-      "n": 1,
-      "teaching": "01-kangfu-gailun",
-      "title": "康复医学概论",
-      "question": "康复的目标为什么必须落在活动上？「功能」按三层拆开后，一条康复安排要答全哪四问才算成立？",
-      "units": [
-        "1.1",
-        "1.2",
-        "1.3"
-      ]
-    },
-    {
-      "n": 2,
-      "teaching": "02-gongneng-pingding",
-      "title": "功能评定",
-      "question": "评定为什么不产出分数而产出可复核的事实？口径三件套（定义、分子、分母）与来源怎样锁住一次判断？",
-      "units": [
-        "2.1",
-        "2.2",
-        "2.3"
-      ]
-    },
-    {
-      "n": 3,
-      "teaching": "03-yundong-gongneng",
-      "title": "运动功能与训练",
-      "question": "训练为什么要从「加量」翻成「换回可控的动作」？六类目的与三档参与程度交叉后，观察与停止靠什么判据？",
-      "units": [
-        "3.1",
-        "3.2",
-        "3.3"
-      ]
-    },
-    {
-      "n": 4,
-      "teaching": "04-richeng-shenghuo",
-      "title": "日常生活活动与作业治疗",
-      "question": "为什么自理能力是康复的终点？三档协助与七件事怎样让「帮到哪一刀为止」变成可说清的事？",
-      "units": [
-        "4.1",
-        "4.2",
-        "4.3"
-      ]
-    },
-    {
-      "n": 5,
-      "teaching": "05-yanyu-yinshi",
-      "title": "言语、吞咽与认知康复",
-      "question": "言语、吞咽与认知三块的时间尺度差在哪？为什么记录只能写「所见」、进食安全要先于沟通被检查？",
-      "units": [
-        "5.1",
-        "5.2"
-      ]
-    },
-    {
-      "n": 6,
-      "teaching": "06-kangfu-huli",
-      "title": "康复护理与并发症预防",
-      "question": "五类并发症为什么是一组彼此拉扯的要求？一次翻身要同时守住哪五条，二十四项观察里为什么只有一项可比大小？",
-      "units": [
-        "6.1",
-        "6.2",
-        "6.3"
-      ]
-    },
-    {
-      "n": 7,
-      "teaching": "07-shequ-changqi",
-      "title": "社区与长期照护",
-      "question": "康复的主战场为什么在出院之后？交接六要素与「三问复述」怎样判断一次换手算不算完成？",
-      "units": [
-        "7.1",
-        "7.2",
-        "7.3"
-      ]
-    },
-    {
-      "n": 8,
-      "teaching": "08-tuandui-lunli",
-      "title": "康复团队与伦理",
-      "question": "团队分工与伦理为什么都要写成可拒收的结构？三种协作深度、六类职责与两列必填各自卡在哪个环节？",
-      "units": [
-        "8.1",
-        "8.2",
-        "8.3"
-      ]
-    }
-  ]
+ "dept": "03-zhenjiu",
+ "course": "09-kangfu-yixue-jichu",
+ "courseTitle": "康复医学基础",
+ "layerLabel": "派生底本层",
+ "layerNote": "本库无独立的《康复医学基础》母本，单元由底本按 chapter-map 重排（locator 记「派生·第N章·X.Y」，母本位置记在每单元的 source 字段）",
+ "basisEvidence": "standards/kangfu-yixue-jichu/units.json（23 单元 / 375,098 汉字 / 8 章）",
+ "docConfig": "standards/kangfu-yixue-jichu/doc-config.json",
+ "interfaces": [
+  {
+   "course": "《康复护理学》",
+   "how": "本课的目标轴、功能分层与照护类别取自护理父课；剂量、评定工具与训练处方的确定权仍留在护理与治疗技术方向，本课只写配合、观察、记录与报告"
+  },
+  {
+   "course": "《中医康复学》",
+   "how": "中医康复技术的适应证与禁忌在本课只到「类别与配合要求」，具体技术选择与操作参数归中医康复学"
+  },
+  {
+   "course": "《推拿学》",
+   "how": "第 3 章辨析的摇法与膝骨关节炎条目来自推拿临床，手法参数只在推拿学内成立，本课只取可迁移的原理（近端固定、远端引导、渐进、遇阻即止）"
+  },
+  {
+   "course": "《基础护理技能》",
+   "how": "体位摆放、转移协助与观察记录的基本动作在本课按康复场景重排，操作规范与考核标准归基础护理技能课"
+  }
+ ],
+ "reading": [
+  "`standards/kangfu-yixue-jichu/chapter-map.json`——教学章 ↔ 单元 ↔ 母本章的对照与分组理由",
+  "`standards/kangfu-yixue-jichu/textbook-hand.json`——判断层（N.2 / N.5 / 思考题，人写）",
+  "`departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/`——8 章教学章原文，每章「运行与验证」给出可当场复算的命令"
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "teaching": "01-kangfu-gailun",
+   "title": "康复医学概论",
+   "question": "康复的目标为什么必须落在活动上？「功能」按三层拆开后，一条康复安排要答全哪四问才算成立？",
+   "units": [
+    "1.1",
+    "1.2",
+    "1.3"
+   ]
+  },
+  {
+   "n": 2,
+   "teaching": "02-gongneng-pingding",
+   "title": "功能评定",
+   "question": "评定为什么不产出分数而产出可复核的事实？口径三件套（定义、分子、分母）与来源怎样锁住一次判断？",
+   "units": [
+    "2.1",
+    "2.2",
+    "2.3"
+   ]
+  },
+  {
+   "n": 3,
+   "teaching": "03-yundong-gongneng",
+   "title": "运动功能与训练",
+   "question": "训练为什么要从「加量」翻成「换回可控的动作」？六类目的与三档参与程度交叉后，观察与停止靠什么判据？",
+   "units": [
+    "3.1",
+    "3.2",
+    "3.3"
+   ]
+  },
+  {
+   "n": 4,
+   "teaching": "04-richeng-shenghuo",
+   "title": "日常生活活动与作业治疗",
+   "question": "为什么自理能力是康复的终点？三档协助与七件事怎样让「帮到哪一刀为止」变成可说清的事？",
+   "units": [
+    "4.1",
+    "4.2",
+    "4.3"
+   ]
+  },
+  {
+   "n": 5,
+   "teaching": "05-yanyu-yinshi",
+   "title": "言语、吞咽与认知康复",
+   "question": "言语、吞咽与认知三块的时间尺度差在哪？为什么记录只能写「所见」、进食安全要先于沟通被检查？",
+   "units": [
+    "5.1",
+    "5.2"
+   ]
+  },
+  {
+   "n": 6,
+   "teaching": "06-kangfu-huli",
+   "title": "康复护理与并发症预防",
+   "question": "五类并发症为什么是一组彼此拉扯的要求？一次翻身要同时守住哪五条，二十四项观察里为什么只有一项可比大小？",
+   "units": [
+    "6.1",
+    "6.2",
+    "6.3"
+   ]
+  },
+  {
+   "n": 7,
+   "teaching": "07-shequ-changqi",
+   "title": "社区与长期照护",
+   "question": "康复的主战场为什么在出院之后？交接六要素与「三问复述」怎样判断一次换手算不算完成？",
+   "units": [
+    "7.1",
+    "7.2",
+    "7.3"
+   ]
+  },
+  {
+   "n": 8,
+   "teaching": "08-tuandui-lunli",
+   "title": "康复团队与伦理",
+   "question": "团队分工与伦理为什么都要写成可拒收的结构？三种协作深度、六类职责与两列必填各自卡在哪个环节？",
+   "units": [
+    "8.1",
+    "8.2",
+    "8.3"
+   ]
+  }
+ ],
+ "sourceClass": "课程派生（正文即底本，无外源）"
 }

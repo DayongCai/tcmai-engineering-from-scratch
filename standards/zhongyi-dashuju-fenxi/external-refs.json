@@ -1,17 +1,22 @@
 {
  "$generated": "python scratch/mk_external_refs.py",
- "note": "外源参考：只作逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
- "book": "weisheng-tongjixue",
- "bookTitle": "卫生统计学",
- "unitsPath": "standards/external-books/weisheng-tongjixue/units.json",
+ "note": "外源参考：逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
+ "books": {
+  "weisheng-tongjixue": {
+   "title": "卫生统计学",
+   "unitsPath": "standards/external-books/weisheng-tongjixue/units.json"
+  }
+ },
  "excerptHanzi": 600,
  "chapters": {
   "1": {
    "srcChapters": [
-    2
+    "weisheng-tongjixue#2"
    ],
    "picks": [
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 2,
      "chapterTitle": "02 数据的搜集、整理与统计图表",
      "unit": "2.2.1.2",
@@ -19,6 +24,8 @@
      "title": "数据来源与类型"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 2,
      "chapterTitle": "02 数据的搜集、整理与统计图表",
      "unit": "2.2.1.3",
@@ -26,6 +33,8 @@
      "title": "抽样方法"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 2,
      "chapterTitle": "02 数据的搜集、整理与统计图表",
      "unit": "2.2.2.1",
@@ -36,11 +45,13 @@
   },
   "2": {
    "srcChapters": [
-    3,
-    4
+    "weisheng-tongjixue#3",
+    "weisheng-tongjixue#4"
    ],
    "picks": [
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 3,
      "chapterTitle": "03 集中趋势与离散程度的描述",
      "unit": "3.3.1.2",
@@ -48,6 +59,8 @@
      "title": "几何均数"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 3,
      "chapterTitle": "03 集中趋势与离散程度的描述",
      "unit": "3.3.1.3",
@@ -55,6 +68,8 @@
      "title": "中位数与百分位数"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 3,
      "chapterTitle": "03 集中趋势与离散程度的描述",
      "unit": "3.3.2.1",
@@ -65,11 +80,13 @@
   },
   "3": {
    "srcChapters": [
-    5,
-    6
+    "weisheng-tongjixue#5",
+    "weisheng-tongjixue#6"
    ],
    "picks": [
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 5,
      "chapterTitle": "05 抽样误差与参数估计",
      "unit": "5.5.1.2",
@@ -77,6 +94,8 @@
      "title": "均数的标准误"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 5,
      "chapterTitle": "05 抽样误差与参数估计",
      "unit": "5.5.1.3",
@@ -84,6 +103,8 @@
      "title": "频率的标准误"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 5,
      "chapterTitle": "05 抽样误差与参数估计",
      "unit": "5.5.2.1",
@@ -94,11 +115,13 @@
   },
   "4": {
    "srcChapters": [
-    7,
-    8
+    "weisheng-tongjixue#7",
+    "weisheng-tongjixue#8"
    ],
    "picks": [
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 7,
      "chapterTitle": "07 t检验与方差分析基础",
      "unit": "7.7.1.2",
@@ -106,6 +129,8 @@
      "title": "配对设计资料比较"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 7,
      "chapterTitle": "07 t检验与方差分析基础",
      "unit": "7.7.1.3",
@@ -113,6 +138,8 @@
      "title": "成组设计两样本均数比较"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 7,
      "chapterTitle": "07 t检验与方差分析基础",
      "unit": "7.7.2.1",
@@ -123,11 +150,13 @@
   },
   "5": {
    "srcChapters": [
-    9,
-    10
+    "weisheng-tongjixue#9",
+    "weisheng-tongjixue#10"
    ],
    "picks": [
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 9,
      "chapterTitle": "09 非参数检验",
      "unit": "9.9.1.2",
@@ -135,6 +164,8 @@
      "title": "参数检验与非参数检验的选择"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 9,
      "chapterTitle": "09 非参数检验",
      "unit": "9.9.1.3",
@@ -142,6 +173,8 @@
      "title": "秩次的形成规则"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 9,
      "chapterTitle": "09 非参数检验",
      "unit": "9.9.2.1",
@@ -152,11 +185,13 @@
   },
   "6": {
    "srcChapters": [
-    11,
-    12
+    "weisheng-tongjixue#11",
+    "weisheng-tongjixue#12"
    ],
    "picks": [
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 11,
      "chapterTitle": "11 多重线性回归与logistic回归",
      "unit": "11.11.1.2",
@@ -164,6 +199,8 @@
      "title": "自变量的筛选"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 11,
      "chapterTitle": "11 多重线性回归与logistic回归",
      "unit": "11.11.1.3",
@@ -171,6 +208,8 @@
      "title": "多重共线性"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 11,
      "chapterTitle": "11 多重线性回归与logistic回归",
      "unit": "11.11.2.1",
@@ -181,11 +220,13 @@
   },
   "7": {
    "srcChapters": [
-    13,
-    14
+    "weisheng-tongjixue#13",
+    "weisheng-tongjixue#14"
    ],
    "picks": [
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 13,
      "chapterTitle": "13 实验设计与临床研究设计",
      "unit": "13.13.1.2",
@@ -193,6 +234,8 @@
      "title": "随机化"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 13,
      "chapterTitle": "13 实验设计与临床研究设计",
      "unit": "13.13.1.3",
@@ -200,6 +243,8 @@
      "title": "重复与盲法"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 13,
      "chapterTitle": "13 实验设计与临床研究设计",
      "unit": "13.13.2.1",
@@ -210,12 +255,14 @@
   },
   "8": {
    "srcChapters": [
-    15,
-    17,
-    18
+    "weisheng-tongjixue#15",
+    "weisheng-tongjixue#17",
+    "weisheng-tongjixue#18"
    ],
    "picks": [
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 15,
      "chapterTitle": "15 卫生服务与健康统计",
      "unit": "15.15.1.2",
@@ -223,6 +270,8 @@
      "title": "常用健康状况指标"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 15,
      "chapterTitle": "15 卫生服务与健康统计",
      "unit": "15.15.1.3",
@@ -230,6 +279,8 @@
      "title": "生命质量评价"
     },
     {
+     "book": "weisheng-tongjixue",
+     "bookTitle": "卫生统计学",
      "srcChapter": 15,
      "chapterTitle": "15 卫生服务与健康统计",
      "unit": "15.15.2.1",

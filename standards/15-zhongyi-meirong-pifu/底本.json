@@ -1,0 +1,63 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 8,
+  "units": 56,
+  "hanzi": 21411
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "蛇串疮：皮疹是过程，疼痛才是结局",
+   "units": 7,
+   "hanzi": 2329
+  },
+  {
+   "no": 2,
+   "title": "湿疮：辨证辨得再准，剂型用错也白搭",
+   "units": 7,
+   "hanzi": 2526
+  },
+  {
+   "no": 3,
+   "title": "瘾疹：几小时就消失的皮疹，说明战场不在皮肤上",
+   "units": 7,
+   "hanzi": 2388
+  },
+  {
+   "no": 4,
+   "title": "白疕：越用力去治的那块皮，长得越厚",
+   "units": 7,
+   "hanzi": 2594
+  },
+  {
+   "no": 5,
+   "title": "油风：先确认毛囊还在，再谈补肝肾",
+   "units": 7,
+   "hanzi": 2797
+  },
+  {
+   "no": 6,
+   "title": "粉刺：会不会留疤，多半取决于谁在挤它",
+   "units": 7,
+   "hanzi": 2831
+  },
+  {
+   "no": 7,
+   "title": "酒齄鼻：一张遇热就红的脸，先改环境，再改方子",
+   "units": 7,
+   "hanzi": 2699
+  },
+  {
+   "no": 8,
+   "title": "药毒与疥疮：这两件事的第一步处置，都不是开方",
+   "units": 7,
+   "hanzi": 3247
+  }
+ ]
+}

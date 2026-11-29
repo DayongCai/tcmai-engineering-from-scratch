@@ -1,0 +1,99 @@
+{
+ "$generated": "python scratch/build_external_books.py",
+ "note": "外源参考语料：只用于教材章「外源参考（逐字摘录）」，不参与本课底本/判断层。",
+ "book": "中医诊断学",
+ "bookPath": "E:/textbooks/qhzy-中医诊断学.xlsx",
+ "sha256": "051d830a627c04cfd6e684f76537c19c691b63590fe3c0ca6bd3efa3ab9c5355",
+ "forCourse": "06-zhongyi-zhineng-bianzheng",
+ "counts": {
+  "chapters": 14,
+  "units": 101,
+  "hanzi": 19605
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "第1章　绪论与AI时代学习体系",
+   "units": 8,
+   "hanzi": 1749
+  },
+  {
+   "no": 2,
+   "title": "第2章　望诊",
+   "units": 11,
+   "hanzi": 2515
+  },
+  {
+   "no": 3,
+   "title": "第3章　闻诊",
+   "units": 5,
+   "hanzi": 754
+  },
+  {
+   "no": 4,
+   "title": "第4章　问诊",
+   "units": 10,
+   "hanzi": 2043
+  },
+  {
+   "no": 5,
+   "title": "第5章　切诊",
+   "units": 6,
+   "hanzi": 1750
+  },
+  {
+   "no": 6,
+   "title": "第6章　八纲辨证",
+   "units": 10,
+   "hanzi": 1658
+  },
+  {
+   "no": 7,
+   "title": "第7章　病性辨证",
+   "units": 10,
+   "hanzi": 1669
+  },
+  {
+   "no": 8,
+   "title": "第8章　脏腑辨证",
+   "units": 11,
+   "hanzi": 2387
+  },
+  {
+   "no": 9,
+   "title": "第9章　经络辨证",
+   "units": 6,
+   "hanzi": 568
+  },
+  {
+   "no": 10,
+   "title": "第10章　六经辨证",
+   "units": 4,
+   "hanzi": 702
+  },
+  {
+   "no": 11,
+   "title": "第11章　卫气营血辨证",
+   "units": 6,
+   "hanzi": 539
+  },
+  {
+   "no": 12,
+   "title": "第12章　三焦辨证",
+   "units": 4,
+   "hanzi": 325
+  },
+  {
+   "no": 13,
+   "title": "第13章　诊断思路与病案",
+   "units": 5,
+   "hanzi": 1120
+  },
+  {
+   "no": 14,
+   "title": "第14章　AI时代诊断学教学平台与评价",
+   "units": 5,
+   "hanzi": 1826
+  }
+ ]
+}

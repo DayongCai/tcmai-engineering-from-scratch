@@ -1,0 +1,507 @@
+{
+ "$generated": "python scratch/classify_textbooks.py",
+ "note": "教材来源分类：A 母本 / B 派生+外源 / C 纯派生 / D 导入稿。供看板与审计引用。",
+ "labels": {
+  "A": "母本教材（正文逐字取自母本单元层）",
+  "B": "课程派生 + 外源参考（无本课母本，章末附他书逐字摘录）",
+  "C": "课程派生（正文即底本，无外源）",
+  "D": "导入稿（未纳入生成器口径）"
+ },
+ "counts": {
+  "C": 57,
+  "A": 8,
+  "B": 5
+ },
+ "subjects": [
+  {
+   "std": "01-zhongyi-yundong-xue",
+   "course": "01-zhongyi-yundong-xue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "02-yao-shang-jiepou",
+   "course": "02-yao-shang-jiepou",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "02-zhongyiyao-zhengce-fagui",
+   "course": "02-zhongyiyao-zhengce-fagui",
+   "class": "A",
+   "label": "母本教材（正文逐字取自母本单元层）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "03-zhongyi-guanli-xue",
+   "course": "03-zhongyi-guanli-xue",
+   "class": "A",
+   "label": "母本教材（正文逐字取自母本单元层）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "04-chuangshang-jijiu-xue",
+   "course": "04-chuangshang-jijiu-xue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "04-yanke-guangxue-yanguang",
+   "course": "04-yanke-guangxue-yanguang",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "05-yundong-yixue",
+   "course": "05-yundong-yixue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "05-zhongyi-wenhua-chuanbo",
+   "course": "05-zhongyi-wenhua-chuanbo",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "07-zhongyi-jiaoyu-xue",
+   "course": "07-zhongyi-jiaoyu-xue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "08-jiankang-fuwu-guanli",
+   "course": "08-jiankang-fuwu-guanli",
+   "class": "A",
+   "label": "母本教材（正文逐字取自母本单元层）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "10-jizhu-bing-xue",
+   "course": "10-jizhu-bing-xue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "11-guanjie-bing-xue",
+   "course": "11-guanjie-bing-xue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "11-yiyuan-xinxihua-bingan",
+   "course": "11-yiyuan-xinxihua-bingan",
+   "class": "A",
+   "label": "母本教材（正文逐字取自母本单元层）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "12-guzhishusong-tuibian",
+   "course": "12-guzhishusong-tuibian",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "12-zhongyiyao-biaozhunhua",
+   "course": "12-zhongyiyao-biaozhunhua",
+   "class": "A",
+   "label": "母本教材（正文逐字取自母本单元层）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "13-zhongyi-zhengji-xue",
+   "course": "13-zhongyi-zhengji-xue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "14-kangfu-gongcheng-zhiju",
+   "course": "14-kangfu-gongcheng-zhiju",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "14-zhishichanquan-zhuanhua",
+   "course": "14-zhishichanquan-zhuanhua",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "15-gushang-kangfu-pingding",
+   "course": "15-gushang-kangfu-pingding",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "15-zhongyi-guojijiaoyu",
+   "course": "15-zhongyi-guojijiaoyu",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "15-zhongyi-meirong-pifu",
+   "course": "15-zhongyi-meirong-pifu",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "16-gushang-linchuang-lunzhuan",
+   "course": "16-gushang-linchuang-lunzhuan",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "16-jichu-keyan-shixun",
+   "course": "16-jichu-keyan-shixun",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "16-wuguan-linchuang-lunzhuan",
+   "course": "16-wuguan-linchuang-lunzhuan",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "17-gushang-biye-sheji",
+   "course": "17-gushang-biye-sheji",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "17-jichu-biye-sheji",
+   "course": "17-jichu-biye-sheji",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "17-wuguan-biye-sheji",
+   "course": "17-wuguan-biye-sheji",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "18-zhineng-gongcheng-shijian",
+   "course": "18-zhineng-gongcheng-shijian",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "19-zhineng-biye-sheji",
+   "course": "19-zhineng-biye-sheji",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "19-zhongyao-zhuanye-shijian",
+   "course": "19-zhongyao-zhuanye-shijian",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "20-zhongyao-biye-sheji",
+   "course": "20-zhongyao-biye-sheji",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "21-zhenjiu-linchuang-lunzhuan",
+   "course": "21-zhenjiu-linchuang-lunzhuan",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "21-zhongyi-linchuang-lunzhuan",
+   "course": "21-zhongyi-linchuang-lunzhuan",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "22-zhenjiu-biye-sheji",
+   "course": "22-zhenjiu-biye-sheji",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "25-guanli-shixi-shijian",
+   "course": "25-guanli-shixi-shijian",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "26-guanli-biye-sheji",
+   "course": "26-guanli-biye-sheji",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "26-huli-linchuang-lunzhuan",
+   "course": "26-huli-linchuang-lunzhuan",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "27-huli-biye-sheji",
+   "course": "27-huli-biye-sheji",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "daodi-yaocai",
+   "course": "12-daodi-yaocai",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "erxue-zhenduan-xue",
+   "course": "12-erxue-zhenduan-xue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "jichu-huli",
+   "course": "02-jichu-huli-xue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "jiqi-xuexi",
+   "course": "16-jiqi-xuexi",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "jiwei-huli",
+   "course": "12-jiwei-zhengzheng-huli",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "kangfu-yixue-jichu",
+   "course": "09-kangfu-yixue-jichu",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "knowledge-tree",
+   "course": "05-zhongyi-zhishi-tupu",
+   "class": "A",
+   "label": "母本教材（正文逐字取自母本单元层）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "kouqiang-hemian-waike",
+   "course": "11-kouqiang-hemian-waike",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "llm-yu-zhongyi-zhinengti",
+   "course": "10-llm-yu-zhongyi-zhinengti",
+   "class": "C",
+   "label": "课程派生（无本课母本；E:/textbooks 内无同构教材，未挂外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "maizhen-keguanhua",
+   "course": "08-maizhen-keguanhua",
+   "class": "C",
+   "label": "课程派生（无本课母本；E:/textbooks 内无同构教材，未挂外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "peiwu-yu-jinji",
+   "course": "14-peiwu-yu-jinji",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "shuzi-renti-xuni-fangzhen",
+   "course": "12-shuzi-renti-xuni-fangzhen",
+   "class": "B",
+   "label": "课程派生 + 外源参考（无本课母本，章末附他书逐字摘录）",
+   "hasExternalRefs": true
+  },
+  {
+   "std": "wuli-zhiliao",
+   "course": "11-wuli-zhiliao",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "yixue-rengong-zhineng-daolun",
+   "course": "01-yixue-rengong-zhineng-daolun",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "yixue-shuju-anquan-yinsi",
+   "course": "14-yixue-shuju-anquan-yinsi",
+   "class": "B",
+   "label": "课程派生 + 外源参考（无本课母本，章末附他书逐字摘录）",
+   "hasExternalRefs": true
+  },
+  {
+   "std": "yixue-tuxiang-shezhen",
+   "course": "07-yixue-tuxiang-shezhen",
+   "class": "C",
+   "label": "课程派生（无本课母本；E:/textbooks 内无同构教材，未挂外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "yixue-yichuan-xue",
+   "course": "09-yixue-yichuan-xue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhendao-yixue",
+   "course": "13-zhendao-yixue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhenjiu-zhentong-mazui",
+   "course": "14-zhenjiu-zhentong-mazui",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhongcan-xilu",
+   "course": "23-zhongcan-xilu-xuandu",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhongchengyao-linchuang",
+   "course": "13-zhongchengyao-linchuang",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhongyao-yaodai-donglixue",
+   "course": "11-zhongyao-yaodai-donglixue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhongyi-ai-lunli-zhili",
+   "course": "15-zhongyi-ai-lunli-zhili",
+   "class": "B",
+   "label": "课程派生 + 外源参考（无本课母本，章末附他书逐字摘录）",
+   "hasExternalRefs": true
+  },
+  {
+   "std": "zhongyi-dashuju-fenxi",
+   "course": "09-zhongyi-dashuju-fenxi",
+   "class": "B",
+   "label": "课程派生 + 外源参考（无本课母本，章末附他书逐字摘录）",
+   "hasExternalRefs": true
+  },
+  {
+   "std": "zhongyi-duomotai-ronghe",
+   "course": "13-zhongyi-duomotai-ronghe",
+   "class": "C",
+   "label": "课程派生（无本课母本；E:/textbooks 内无同构教材，未挂外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhongyi-jiqiren-xue",
+   "course": "11-zhongyi-jiqiren-xue",
+   "class": "C",
+   "label": "课程派生（无本课母本；E:/textbooks 内无同构教材，未挂外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhongyi-kangfu-xue",
+   "course": "15-zhongyi-kangfu-xue",
+   "class": "C",
+   "label": "课程派生（正文即底本，无外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhongyi-ruanjian-jiagou",
+   "course": "02-zhongyi-ruanjian-jiagou-xue",
+   "class": "C",
+   "label": "课程派生（无本课母本；E:/textbooks 内无同构教材，未挂外源）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhongyi-xinxi-xue",
+   "course": "17-zhongyi-xinxi-xue",
+   "class": "A",
+   "label": "母本教材（正文逐字取自母本单元层）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhongyi-zhineng-bianzheng",
+   "course": "06-zhongyi-zhineng-bianzheng",
+   "class": "B",
+   "label": "课程派生 + 外源参考（无本课母本，章末附他书逐字摘录）",
+   "hasExternalRefs": true
+  },
+  {
+   "std": "zhongyi-zhineng-shebei",
+   "course": "03-zhongyi-zhineng-shebei",
+   "class": "A",
+   "label": "母本教材（正文逐字取自母本单元层）",
+   "hasExternalRefs": false
+  },
+  {
+   "std": "zhongyi-ziran-yuyan-chuli",
+   "course": "04-zhongyi-ziran-yuyan-chuli",
+   "class": "C",
+   "label": "课程派生（无本课母本；E:/textbooks 内无同构教材，未挂外源）",
+   "hasExternalRefs": false
+  }
+ ]
+}

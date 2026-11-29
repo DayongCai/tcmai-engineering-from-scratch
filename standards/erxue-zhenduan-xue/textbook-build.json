@@ -1,147 +1,148 @@
 {
-  "dept": "03-zhenjiu",
-  "course": "12-erxue-zhenduan-xue",
-  "courseTitle": "耳穴诊治学",
-  "layerLabel": "派生底本层",
-  "layerNote": "本库无独立的《耳穴诊治学》母本，单元由底本按 chapter-map 重排（locator 记「派生·第N章·X.Y」，母本位置记在每单元的 source 字段）",
-  "basisEvidence": "standards/erxue-zhenduan-xue/units.json（40 单元 / 58,090 汉字 / 8 章）",
-  "docConfig": "standards/erxue-zhenduan-xue/doc-config.json",
-  "interfaces": [
-    {
-      "course": "经络学（01-jingluo-xue）",
-      "how": "十二经与耳的联系、经别与络脉的分工在主课；本课只取路径与「经/络」的区别，不讲路径上的流量。"
-    },
-    {
-      "course": "腧穴学（02-shuxue-xue）",
-      "how": "体表标志法与骨度分寸法的主课；本课「耳穴只有体表标志法可用」的判断回该课对照，不另立定位法。"
-    },
-    {
-      "course": "刺法灸法学（07-cifa-jiufa-xue）",
-      "how": "针具谱系、消毒流程、补泻手法与埋线禁忌的条款来源；本课从中取与耳廓相容的交集，不重写操作规范。"
-    },
-    {
-      "course": "针灸治疗学（08-zhenjiu-zhiliao-xue）",
-      "how": "病证「辨证—治法—主穴—配穴—方义」范式与辨经方法的主课；本课的耳针方接在它的「其他治疗」项上，共用同一条辨经结论。"
-    },
-    {
-      "course": "针灸学（16-zhenjiu-xue）",
-      "how": "九十三穴清单与国家标准条目的出处；本课只取判据与区号粒度，不重抄穴位表，编号一律回标准原文核。"
-    },
-    {
-      "course": "实验针灸学（10-shiyan-zhenjiu-xue）",
-      "how": "耳穴—内脏联系的实验证据层；本课只把迷走神经耳支当一条解剖线索（原文作「之一」），不引实验结论当机制定论。"
-    }
-  ],
-  "reading": [
-    "`departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/*/docs/zh.md`——教学章原文，本章判断层据此写，可逐段对照",
-    "`standards/erxue-zhenduan-xue/units.json` 的 `source` 字段——每个单元的父课位置，用于回查原文",
-    "`standards/erxue-zhenduan-xue/doc-config.json` 的 `chain` 字段——八章的链条句，N.4 的分工界线以它为准",
-    "国家标准《耳穴名称与定位》的封面、前言与分区图示——编号、区界与点的坐标的法定出处；本课正文不转抄编号"
-  ],
-  "chapters": [
-    {
-      "n": 1,
-      "teaching": "01-yuanliu-lilun",
-      "title": "耳穴诊治的源流与理论",
-      "question": "《灵枢》三处关于耳的记载各是什么性质？为什么并排一列会读出一个并不存在的耳穴体系？",
-      "units": [
-        "1.1",
-        "1.2",
-        "1.3",
-        "1.4",
-        "1.5"
-      ]
-    },
-    {
-      "n": 2,
-      "teaching": "02-jiepou-fenqu",
-      "title": "耳廓解剖与分区",
-      "question": "九个区名与十三个结构名对不上，缺口在哪几处？为什么说「区名是索引，不是坐标」？",
-      "units": [
-        "2.1",
-        "2.2",
-        "2.3",
-        "2.4",
-        "2.5"
-      ]
-    },
-    {
-      "n": 3,
-      "teaching": "03-dingwei",
-      "title": "耳穴定位",
-      "question": "耳穴定位的方法母体为什么是体表标志法而不是骨度分寸法？定位精度到哪一级为止？",
-      "units": [
-        "3.1",
-        "3.2",
-        "3.3",
-        "3.4",
-        "3.5"
-      ]
-    },
-    {
-      "n": 4,
-      "teaching": "04-zhenduan",
-      "title": "耳穴诊断",
-      "question": "望、压、电测三条通道各由谁判断、各查什么？为什么没有一条能单独定病名？",
-      "units": [
-        "4.1",
-        "4.2",
-        "4.3",
-        "4.4",
-        "4.5"
-      ]
-    },
-    {
-      "n": 5,
-      "teaching": "05-zhiliao-fangfa",
-      "title": "耳穴治疗方法",
-      "question": "五种刺激方式按「针尖停在哪一层」怎么排？耳穴自己的刺激量底本给了没有？",
-      "units": [
-        "5.1",
-        "5.2",
-        "5.3",
-        "5.4",
-        "5.5"
-      ]
-    },
-    {
-      "n": 6,
-      "teaching": "06-neike-yingyong",
-      "title": "耳穴在内科的应用",
-      "question": "耳针在内科的位置为什么由辨经那一步决定？两套坐标（经与区）在头痛方上差在哪里？",
-      "units": [
-        "6.1",
-        "6.2",
-        "6.3",
-        "6.4",
-        "6.5"
-      ]
-    },
-    {
-      "n": 7,
-      "teaching": "07-fuer-wuguan",
-      "title": "耳穴在妇儿与五官的应用",
-      "question": "鼻病两方逐穴对照能看出什么？耳病两节缺的那四项为什么不能靠类推补上？",
-      "units": [
-        "7.1",
-        "7.2",
-        "7.3",
-        "7.4",
-        "7.5"
-      ]
-    },
-    {
-      "n": 8,
-      "teaching": "08-anquan-guifan",
-      "title": "耳穴操作安全与规范",
-      "question": "耳穴的安全规范为什么要从四门相邻技术的条款里取交集？交集之外耳穴独有的风险是哪一项？",
-      "units": [
-        "8.1",
-        "8.2",
-        "8.3",
-        "8.4",
-        "8.5"
-      ]
-    }
-  ]
+ "dept": "03-zhenjiu",
+ "course": "12-erxue-zhenduan-xue",
+ "courseTitle": "耳穴诊治学",
+ "layerLabel": "派生底本层",
+ "layerNote": "本库无独立的《耳穴诊治学》母本，单元由底本按 chapter-map 重排（locator 记「派生·第N章·X.Y」，母本位置记在每单元的 source 字段）",
+ "basisEvidence": "standards/erxue-zhenduan-xue/units.json（40 单元 / 58,090 汉字 / 8 章）",
+ "docConfig": "standards/erxue-zhenduan-xue/doc-config.json",
+ "interfaces": [
+  {
+   "course": "经络学（01-jingluo-xue）",
+   "how": "十二经与耳的联系、经别与络脉的分工在主课；本课只取路径与「经/络」的区别，不讲路径上的流量。"
+  },
+  {
+   "course": "腧穴学（02-shuxue-xue）",
+   "how": "体表标志法与骨度分寸法的主课；本课「耳穴只有体表标志法可用」的判断回该课对照，不另立定位法。"
+  },
+  {
+   "course": "刺法灸法学（07-cifa-jiufa-xue）",
+   "how": "针具谱系、消毒流程、补泻手法与埋线禁忌的条款来源；本课从中取与耳廓相容的交集，不重写操作规范。"
+  },
+  {
+   "course": "针灸治疗学（08-zhenjiu-zhiliao-xue）",
+   "how": "病证「辨证—治法—主穴—配穴—方义」范式与辨经方法的主课；本课的耳针方接在它的「其他治疗」项上，共用同一条辨经结论。"
+  },
+  {
+   "course": "针灸学（16-zhenjiu-xue）",
+   "how": "九十三穴清单与国家标准条目的出处；本课只取判据与区号粒度，不重抄穴位表，编号一律回标准原文核。"
+  },
+  {
+   "course": "实验针灸学（10-shiyan-zhenjiu-xue）",
+   "how": "耳穴—内脏联系的实验证据层；本课只把迷走神经耳支当一条解剖线索（原文作「之一」），不引实验结论当机制定论。"
+  }
+ ],
+ "reading": [
+  "`departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/*/docs/zh.md`——教学章原文，本章判断层据此写，可逐段对照",
+  "`standards/erxue-zhenduan-xue/units.json` 的 `source` 字段——每个单元的父课位置，用于回查原文",
+  "`standards/erxue-zhenduan-xue/doc-config.json` 的 `chain` 字段——八章的链条句，N.4 的分工界线以它为准",
+  "国家标准《耳穴名称与定位》的封面、前言与分区图示——编号、区界与点的坐标的法定出处；本课正文不转抄编号"
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "teaching": "01-yuanliu-lilun",
+   "title": "耳穴诊治的源流与理论",
+   "question": "《灵枢》三处关于耳的记载各是什么性质？为什么并排一列会读出一个并不存在的耳穴体系？",
+   "units": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5"
+   ]
+  },
+  {
+   "n": 2,
+   "teaching": "02-jiepou-fenqu",
+   "title": "耳廓解剖与分区",
+   "question": "九个区名与十三个结构名对不上，缺口在哪几处？为什么说「区名是索引，不是坐标」？",
+   "units": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5"
+   ]
+  },
+  {
+   "n": 3,
+   "teaching": "03-dingwei",
+   "title": "耳穴定位",
+   "question": "耳穴定位的方法母体为什么是体表标志法而不是骨度分寸法？定位精度到哪一级为止？",
+   "units": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5"
+   ]
+  },
+  {
+   "n": 4,
+   "teaching": "04-zhenduan",
+   "title": "耳穴诊断",
+   "question": "望、压、电测三条通道各由谁判断、各查什么？为什么没有一条能单独定病名？",
+   "units": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "n": 5,
+   "teaching": "05-zhiliao-fangfa",
+   "title": "耳穴治疗方法",
+   "question": "五种刺激方式按「针尖停在哪一层」怎么排？耳穴自己的刺激量底本给了没有？",
+   "units": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5"
+   ]
+  },
+  {
+   "n": 6,
+   "teaching": "06-neike-yingyong",
+   "title": "耳穴在内科的应用",
+   "question": "耳针在内科的位置为什么由辨经那一步决定？两套坐标（经与区）在头痛方上差在哪里？",
+   "units": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5"
+   ]
+  },
+  {
+   "n": 7,
+   "teaching": "07-fuer-wuguan",
+   "title": "耳穴在妇儿与五官的应用",
+   "question": "鼻病两方逐穴对照能看出什么？耳病两节缺的那四项为什么不能靠类推补上？",
+   "units": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5"
+   ]
+  },
+  {
+   "n": 8,
+   "teaching": "08-anquan-guifan",
+   "title": "耳穴操作安全与规范",
+   "question": "耳穴的安全规范为什么要从四门相邻技术的条款里取交集？交集之外耳穴独有的风险是哪一项？",
+   "units": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5"
+   ]
+  }
+ ],
+ "sourceClass": "课程派生（正文即底本，无外源）"
 }

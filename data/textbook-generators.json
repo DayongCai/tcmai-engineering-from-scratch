@@ -239,6 +239,18 @@
       "rewriteBlocks": false,
       "layerLabel": "源教材正文层",
       "why": "《医学衷中参西录》选读：母本 265 章 / 534 单元 / 459,728 汉字（简体）；教材 10 章按主题聚合 171 个母本章，章内「底本正文（逐字）」+ 讲义判断 + N.1 出处表；未选入的 94 章在 standards/zhongcan-xilu/selection.json 逐条列明理由。"
+    },
+    "04-yanke-guangxue-yanguang": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "眼科光学与验光：8 章，正文即底本（单元由课程正文按「## 节」切分），判断层在 standards/04-yanke-guangxue-yanguang/textbook-hand.json，--std 04-yanke-guangxue-yanguang --check 逐字节比对。"
+    },
+    "15-zhongyi-meirong-pifu": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "中医美容与皮肤治疗学：8 章，正文即底本（单元由课程正文按「## 节」切分），判断层在 standards/15-zhongyi-meirong-pifu/textbook-hand.json，--std 15-zhongyi-meirong-pifu --check 逐字节比对。"
     }
   }
 }
