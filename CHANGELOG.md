@@ -1,5 +1,35 @@
 # 变更日志
 
+### 书卷在线预览页（PDF.js 单文件封装，不连 CDN）
+
+问题：书只有 EPUB/PDF 下载，读者不下载就看不到一页；跨源直读又被 CORS 挡（release 附件无 `Access-Control-Allow-Origin`）。
+
+做法：`npm run books:preview` 生成 `textbooks/build/books-preview.html`（**1.38 MB 单文件**）：
+
+- PDF.js 3.11.174 与 worker **全部内联**，worker 走 Blob URL；`<script src>` 计数为 0，无任何外部域名；
+- 左栏五卷切换（卷名/章数/体积），主区 canvas 渲染，支持翻页、页码跳转、±缩放、适应宽度、`←/→/PageUp/PageDown/Home/End`；
+- `?v=<序号>` 直开某卷；暖色深底 + 宋体栈，与 `media-download.html` 同一套视觉语言；
+- 载入失败时区分“跨源/file://”与“文件缺失”，并给出下载与镜像链接。
+
+发布：同源才能 fetch，故建 `gh-pages` 分支（index.html + 五卷 PDF，131 MB）并开 Pages：
+
+```
+在线预览  https://dayongcai.github.io/tcm-course-books/
+离线副本  books-v1 附件 books-preview.html（与五卷 PDF 同目录即可打开）
+```
+
+验收（CDP 驱动真浏览器，非 mock）：
+
+| 用例 | 断言 | 结果 |
+|---|---|---|
+| 本机 HTTP | `?v=3` → 卷 4、115 页 | ✓ |
+| 线上首页 | 卷 1、7745 页，TOC 正常渲染 | ✓ |
+| 线上 `?v=3` | 卷 4、115 页 | ✓ |
+| 附件 | `books-preview.html` 1,417,856 B HTTP 201 | ✓ |
+
+坑：`--virtual-time-budget` 截图不会等网络与 worker，页面停在“正在加载”；改 CDP 轮询 `data-preview-ready` 才判得准。另：模板字符串里的 `\d` 会被 JS 吃掉，正则须写 `[0-9]`。
+
+
 ### 三层署名口径固化 + 底本层反向守卫
 
 口径写成 `docs/开源与署名口径.md`（三层界限）：

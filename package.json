@@ -273,6 +273,7 @@
     "video:rebuild:completed": "node scripts/rebuild_completed_courses.js",
     "anon:check": "node scripts/check_anon_names.js",
     "media:page": "node scripts/build_media_download_page.js",
-    "media:chapters": "python scripts/build_media_chapter_index.py"
+    "media:chapters": "python scripts/build_media_chapter_index.py",
+    "books:preview": "node scripts/build_books_preview.js"
   }
 }
