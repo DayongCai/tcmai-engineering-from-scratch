@@ -1,6 +1,6 @@
 {
  "$generated": "node scripts/build_content_board.js",
- "generatedAt": "2026-11-28",
+ "generatedAt": "2026-11-29",
  "rules": {
   "structure": "catalog.json（SSOT）",
   "chapters": "catalog.chaptersBuilt + 盘上 departments/*/*/chapters/* 目录核对",
@@ -15,10 +15,10 @@
   "chaptersTarget": 2169,
   "chaptersBuilt": 2169,
   "chaptersPct": 100,
-  "textbookSubjects": 143,
-  "textbookChapters": 2161,
-  "hanzi": 30985313,
-  "nonWs": 37388821,
+  "textbookSubjects": 151,
+  "textbookChapters": 2241,
+  "hanzi": 31324131,
+  "nonWs": 37877458,
   "syndromes": 97,
   "syndromeUnits": 104,
   "shanghanTiao": 398,
@@ -115,20 +115,20 @@
  "gaps": [
   {
    "kind": "教材缺稿",
-   "n": 46,
+   "n": 38,
    "detail": [
-    "护理系/基础护理学(14章)",
     "智能系/大语言模型与中医智能体(12章)",
-    "基础医学院/医学遗传学(12章)",
     "中医系/医学衷中参西录选读(10章)",
-    "中药系/中成药与临床用药(10章)",
     "针灸系/中医康复学(10章)",
     "骨伤系/骨伤解剖学(10章)",
     "骨伤系/脊柱病学(10章)",
     "骨伤系/关节病学(10章)",
-    "护理系/急危重症护理学(10章)",
     "智能系/中医软件架构学(10章)",
-    "智能系/中医自然语言处理(10章)"
+    "智能系/中医自然语言处理(10章)",
+    "智能系/中医智能辨证系统(10章)",
+    "智能系/医学图像处理与舌诊客观化(10章)",
+    "智能系/脉诊客观化与信号处理(10章)",
+    "智能系/中医多模态数据融合(10章)"
    ],
    "fix": "按目标章节数从大到小补稿（先补 14 章的病理生理学、12 章的大语言模型/细胞生物学）"
   },
@@ -142,7 +142,7 @@
   },
   {
    "kind": "教材过薄",
-   "n": 35,
+   "n": 43,
    "detail": [
     "中医信息学 568 字/章",
     "中医知识树 636 字/章",
@@ -200,7 +200,7 @@
    "chaptersTarget": 291,
    "chaptersBuilt": 291,
    "textbookSubjects": 22,
-   "hanzi": 5959517,
+   "hanzi": 5959520,
    "thin": 5,
    "noBook": 1,
    "videos": 24
@@ -212,10 +212,10 @@
    "subjects": 21,
    "chaptersTarget": 235,
    "chaptersBuilt": 235,
-   "textbookSubjects": 17,
-   "hanzi": 2931320,
-   "thin": 4,
-   "noBook": 4,
+   "textbookSubjects": 21,
+   "hanzi": 3082818,
+   "thin": 8,
+   "noBook": 0,
    "videos": 0
   },
   {
@@ -226,7 +226,7 @@
    "chaptersTarget": 228,
    "chaptersBuilt": 228,
    "textbookSubjects": 16,
-   "hanzi": 2558354,
+   "hanzi": 2558343,
    "thin": 2,
    "noBook": 6,
    "videos": 0
@@ -251,10 +251,10 @@
    "subjects": 27,
    "chaptersTarget": 348,
    "chaptersBuilt": 348,
-   "textbookSubjects": 25,
-   "hanzi": 7208915,
-   "thin": 2,
-   "noBook": 2,
+   "textbookSubjects": 27,
+   "hanzi": 7301346,
+   "thin": 4,
+   "noBook": 0,
    "videos": 0
   },
   {
@@ -265,7 +265,7 @@
    "chaptersTarget": 292,
    "chaptersBuilt": 292,
    "textbookSubjects": 17,
-   "hanzi": 4707190,
+   "hanzi": 4707183,
    "thin": 1,
    "noBook": 9,
    "videos": 0
@@ -290,10 +290,10 @@
    "subjects": 17,
    "chaptersTarget": 144,
    "chaptersBuilt": 144,
-   "textbookSubjects": 16,
-   "hanzi": 910881,
-   "thin": 12,
-   "noBook": 1,
+   "textbookSubjects": 17,
+   "hanzi": 957346,
+   "thin": 13,
+   "noBook": 0,
    "videos": 0
   },
   {
@@ -303,10 +303,10 @@
    "subjects": 17,
    "chaptersTarget": 315,
    "chaptersBuilt": 315,
-   "textbookSubjects": 16,
-   "hanzi": 5510959,
-   "thin": 3,
-   "noBook": 1,
+   "textbookSubjects": 17,
+   "hanzi": 5559398,
+   "thin": 4,
+   "noBook": 0,
    "videos": 0
   }
  ],
