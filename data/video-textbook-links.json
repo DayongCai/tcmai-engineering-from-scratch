@@ -5,19 +5,13 @@
  "totals": {
   "courses": 189,
   "lectures": 2447,
-  "linkedCourses": 103,
-  "linkedLectures": 1838,
+  "linkedCourses": 109,
+  "linkedLectures": 1888,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
   "noTextbook": [
    "23-zhongcan-xilu-xuandu",
-   "09-kangfu-yixue-jichu",
-   "11-wuli-zhiliao",
-   "12-erxue-zhenduan-xue",
-   "13-zhendao-yixue",
-   "14-zhenjiu-zhentong-mazui",
-   "15-zhongyi-kangfu-xue",
    "01-zhongyi-yundong-xue",
    "02-yao-shang-jiepou",
    "04-chuangshang-jijiu-xue",
@@ -17186,11 +17180,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -17202,8 +17196,14 @@
       "no": 1,
       "title": "康复的目标是功能而不是治愈，判据必须落在活动上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "康复医学概论",
+       "file": "textbooks/03-zhenjiu/09-kangfu-yixue-jichu/01-第1章-康复医学概论.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17217,8 +17217,14 @@
       "no": 2,
       "title": "评定不是打分，是把功能变化变成别人能复核的说法"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "功能评定",
+       "file": "textbooks/03-zhenjiu/09-kangfu-yixue-jichu/02-第2章-功能评定.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17232,8 +17238,14 @@
       "no": 3,
       "title": "训练不是加量，是在能承受的范围里换回可控的动作"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "运动功能与训练",
+       "file": "textbooks/03-zhenjiu/09-kangfu-yixue-jichu/03-第3章-运动功能与训练.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17247,8 +17259,14 @@
       "no": 4,
       "title": "自理能力是康复的终点，替他做得越多他恢复得越少"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "日常生活活动与作业治疗",
+       "file": "textbooks/03-zhenjiu/09-kangfu-yixue-jichu/04-第4章-日常生活活动与作业治疗.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17262,8 +17280,14 @@
       "no": 5,
       "title": "言语、吞咽与认知康复：三块里只有一块按秒计时"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "言语、吞咽与认知康复",
+       "file": "textbooks/03-zhenjiu/09-kangfu-yixue-jichu/05-第5章-言语、吞咽与认知康复.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17277,8 +17301,14 @@
       "no": 6,
       "title": "康复护理与并发症预防：同一个翻身动作，既是五种并发症的解药，也是引信"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "康复护理与并发症预防",
+       "file": "textbooks/03-zhenjiu/09-kangfu-yixue-jichu/06-第6章-康复护理与并发症预防.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17292,8 +17322,14 @@
       "no": 7,
       "title": "社区与长期照护：断点不在家里，在从机构到家那一次交接"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "社区与长期照护",
+       "file": "textbooks/03-zhenjiu/09-kangfu-yixue-jichu/07-第7章-社区与长期照护.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17307,8 +17343,14 @@
       "no": 8,
       "title": "康复团队与伦理：分工写在职责里，伦理写在两列里"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "康复团队与伦理",
+       "file": "textbooks/03-zhenjiu/09-kangfu-yixue-jichu/08-第8章-康复团队与伦理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -17533,11 +17575,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -17549,8 +17591,14 @@
       "no": 1,
       "title": "物理治疗的门槛不在选哪一种因子，而在能不能给这个因子配出四个量"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "物理治疗概论",
+       "file": "textbooks/03-zhenjiu/11-wuli-zhiliao/01-第1章-物理治疗概论.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17564,8 +17612,14 @@
       "no": 2,
       "title": "电针的杀伤力主要不来自参数，而来自那一对电极接在哪"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "电疗与电针",
+       "file": "textbooks/03-zhenjiu/11-wuli-zhiliao/02-第2章-电疗与电针.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17579,8 +17633,14 @@
       "no": 3,
       "title": "热疗的剂量藏在壮数与灸时里，光疗在本章只剩一条安全红线"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "热疗与光疗",
+       "file": "textbooks/03-zhenjiu/11-wuli-zhiliao/03-第3章-热疗与光疗.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17594,8 +17654,14 @@
       "no": 4,
       "title": "冷与超声是章名上的两个空位，能执行的只有牵引的力与它的禁区"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "冷疗、超声与牵引",
+       "file": "textbooks/03-zhenjiu/11-wuli-zhiliao/04-第4章-冷疗、超声与牵引.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17609,8 +17675,14 @@
       "no": 5,
       "title": "运动疗法的基础不是动作清单，而是评、练、报的分工"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "运动疗法基础",
+       "file": "textbooks/03-zhenjiu/11-wuli-zhiliao/05-第5章-运动疗法基础.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17624,8 +17696,14 @@
       "no": 6,
       "title": "松得开不等于有力，被动手替不了主动练"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "关节活动与肌力训练",
+       "file": "textbooks/03-zhenjiu/11-wuli-zhiliao/06-第6章-关节活动与肌力训练.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17639,8 +17717,14 @@
       "no": 7,
       "title": "平衡的判据不是站得稳，是晃了还能把身体拉回来"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "平衡、协调与步态训练",
+       "file": "textbooks/03-zhenjiu/11-wuli-zhiliao/07-第7章-平衡、协调与步态训练.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17654,8 +17738,14 @@
       "no": 8,
       "title": "方案的分量在告知，风险的分量在记录"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "运动康复方案与风险控制",
+       "file": "textbooks/03-zhenjiu/11-wuli-zhiliao/08-第8章-运动康复方案与风险控制.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -17669,11 +17759,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -17685,8 +17775,14 @@
       "no": 1,
       "title": "「宗脉所聚」把耳变成一张诊图，而不是一个器官"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "耳穴诊治的源流与理论",
+       "file": "textbooks/03-zhenjiu/12-erxue-zhenduan-xue/01-第1章-耳穴诊治的源流与理论.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17700,8 +17796,14 @@
       "no": 2,
       "title": "分区是在十三个结构上另划九张网，网眼比结构粗"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "耳廓解剖与分区",
+       "file": "textbooks/03-zhenjiu/12-erxue-zhenduan-xue/02-第2章-耳廓解剖与分区.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17715,8 +17817,14 @@
       "no": 3,
       "title": "定位的分歧不在手稳，而在先认地形还是先记穴名"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "耳穴定位",
+       "file": "textbooks/03-zhenjiu/12-erxue-zhenduan-xue/03-第3章-耳穴定位.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17730,8 +17838,14 @@
       "no": 4,
       "title": "望、压、电测查的是同一件事的三个通道，没有一条能单独定病名"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "耳穴诊断",
+       "file": "textbooks/03-zhenjiu/12-erxue-zhenduan-xue/04-第4章-耳穴诊断.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17745,8 +17859,14 @@
       "no": 5,
       "title": "耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "耳穴治疗方法",
+       "file": "textbooks/03-zhenjiu/12-erxue-zhenduan-xue/05-第5章-耳穴治疗方法.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17760,8 +17880,14 @@
       "no": 6,
       "title": "内科应用的可复现性在辨经那一步，不在穴位表上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "耳穴在内科的应用",
+       "file": "textbooks/03-zhenjiu/12-erxue-zhenduan-xue/06-第6章-耳穴在内科的应用.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17775,8 +17901,14 @@
       "no": 7,
       "title": "换人群先换禁忌，取穴反倒可以照搬"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "耳穴在妇儿与五官的应用",
+       "file": "textbooks/03-zhenjiu/12-erxue-zhenduan-xue/07-第7章-耳穴在妇儿与五官的应用.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17790,8 +17922,14 @@
       "no": 8,
       "title": "耳穴的安全规范不在底本里，只能从四门技术的条款里取交集"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "耳穴操作安全与规范",
+       "file": "textbooks/03-zhenjiu/12-erxue-zhenduan-xue/08-第8章-耳穴操作安全与规范.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -17805,11 +17943,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -17821,8 +17959,14 @@
       "no": 1,
       "title": "「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "针刀医学概论",
+       "file": "textbooks/03-zhenjiu/13-zhendao-yixue/01-第1章-针刀医学概论.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17836,8 +17980,14 @@
       "no": 2,
       "title": "刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "器械、进针与操作规范",
+       "file": "textbooks/03-zhenjiu/13-zhendao-yixue/02-第2章-器械、进针与操作规范.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17851,8 +18001,14 @@
       "no": 3,
       "title": "粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "软组织解剖与病理",
+       "file": "textbooks/03-zhenjiu/13-zhendao-yixue/03-第3章-软组织解剖与病理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17866,8 +18022,14 @@
       "no": 4,
       "title": "颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "颈肩腰腿痛",
+       "file": "textbooks/03-zhenjiu/13-zhendao-yixue/04-第4章-颈肩腰腿痛.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17881,8 +18043,14 @@
       "no": 5,
       "title": "这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "关节与腱鞘疾病",
+       "file": "textbooks/03-zhenjiu/13-zhendao-yixue/05-第5章-关节与腱鞘疾病.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17896,8 +18064,14 @@
       "no": 6,
       "title": "这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "神经卡压",
+       "file": "textbooks/03-zhenjiu/13-zhendao-yixue/06-第6章-神经卡压.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17911,8 +18085,14 @@
       "no": 7,
       "title": "这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "安全性：禁忌与并发症",
+       "file": "textbooks/03-zhenjiu/13-zhendao-yixue/07-第7章-安全性：禁忌与并发症.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17926,8 +18106,14 @@
       "no": 8,
       "title": "这一章讲的全是针灸的证据，针刀的证据一条也没有"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "疗效评价与循证",
+       "file": "textbooks/03-zhenjiu/13-zhendao-yixue/08-第8章-疗效评价与循证.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -17941,11 +18127,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -17957,8 +18143,14 @@
       "no": 1,
       "title": "痛的层次决定评估指标，指标决定针能不能进场"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "疼痛生理与评估",
+       "file": "textbooks/03-zhenjiu/14-zhenjiu-zhentong-mazui/01-第1章-疼痛生理与评估.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17972,8 +18164,14 @@
       "no": 2,
       "title": "机制的用处不在解释痛，而在规定什么算证据"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "针刺镇痛机制",
+       "file": "textbooks/03-zhenjiu/14-zhenjiu-zhentong-mazui/02-第2章-针刺镇痛机制.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -17987,8 +18185,14 @@
       "no": 3,
       "title": "电针真正可调的只有两个把手，其余都是刻度换算"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "电针参数与量效",
+       "file": "textbooks/03-zhenjiu/14-zhenjiu-zhentong-mazui/03-第3章-电针参数与量效.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18002,8 +18206,14 @@
       "no": 4,
       "title": "急性痛是唯一能在二十四小时内被证伪的场景"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "急性痛与术后镇痛",
+       "file": "textbooks/03-zhenjiu/14-zhenjiu-zhentong-mazui/04-第4章-急性痛与术后镇痛.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18017,8 +18227,14 @@
       "no": 5,
       "title": "慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "慢性痛",
+       "file": "textbooks/03-zhenjiu/14-zhenjiu-zhentong-mazui/05-第5章-慢性痛.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18032,8 +18248,14 @@
       "no": 6,
       "title": "针麻能减的是药量，减不掉的是麻醉医师的判断"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "针刺辅助麻醉",
+       "file": "textbooks/03-zhenjiu/14-zhenjiu-zhentong-mazui/06-第6章-针刺辅助麻醉.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18047,8 +18269,14 @@
       "no": 7,
       "title": "围手术期的针刺，价值在三个时间窗而不在一套手法"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "围手术期应用",
+       "file": "textbooks/03-zhenjiu/14-zhenjiu-zhentong-mazui/07-第7章-围手术期应用.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18062,8 +18290,14 @@
       "no": 8,
       "title": "「有效」与「证据充分」是两列，并成一列就会说谎"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "安全与证据等级",
+       "file": "textbooks/03-zhenjiu/14-zhenjiu-zhentong-mazui/08-第8章-安全与证据等级.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -18077,11 +18311,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -18093,8 +18327,14 @@
       "no": 1,
       "title": "中医康复借了养生的方法，没借它的对象"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中医康复学概论",
+       "file": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue/01-第1章-中医康复学概论.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18108,8 +18348,14 @@
       "no": 2,
       "title": "证候与功能是两张纸，缺一张就交不了班"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "辨证与功能评定",
+       "file": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue/02-第2章-辨证与功能评定.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18123,8 +18369,14 @@
       "no": 3,
       "title": "中药康复只有一条路铺到底：内服"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "中药康复",
+       "file": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue/03-第3章-中药康复.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18138,8 +18390,14 @@
       "no": 4,
       "title": "名为针灸康复，底本里「灸」是「针」的十一倍"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "针灸康复",
+       "file": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue/04-第4章-针灸康复.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18153,8 +18411,14 @@
       "no": 5,
       "title": "推拿康复的处方是六件事的顺序，不是六个手法"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "推拿康复",
+       "file": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue/05-第5章-推拿康复.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18168,8 +18432,14 @@
       "no": 6,
       "title": "气功康复教的是把呼吸调慢，不是把气送到某处"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "气功导引康复",
+       "file": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue/06-第6章-气功导引康复.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18183,8 +18453,14 @@
       "no": 7,
       "title": "饮食与情志康复的处方开在饭桌和床头，不在药罐里"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "饮食与情志康复",
+       "file": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue/07-第7章-饮食与情志康复.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18198,8 +18474,14 @@
       "no": 8,
       "title": "中风康复的底本只有一根针，它把急救写在了康复前面"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "中风康复",
+       "file": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue/08-第8章-中风康复.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18213,8 +18495,14 @@
       "no": 9,
       "title": "骨伤与慢病康复的底本只收了颈、腰和落枕三个病"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "骨伤与慢病康复",
+       "file": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue/09-第9章-骨伤与慢病康复.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -18228,8 +18516,14 @@
       "no": 10,
       "title": "社区与家庭康复这一章，底本里一个中医词都没有"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "社区与家庭康复",
+       "file": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue/10-第10章-社区与家庭康复.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }

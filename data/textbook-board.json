@@ -13,10 +13,10 @@
     "hanziCount": "上述文件 [\\u4e00-\\u9fa5] 字符数"
   },
   "gapBodyStats": {
-    "gapSubjects": 38,
-    "gapWithBody": 38,
-    "gapWithBodyChapters": 324,
-    "gapWithBodyChars": 1353072,
+    "gapSubjects": 32,
+    "gapWithBody": 32,
+    "gapWithBodyChapters": 274,
+    "gapWithBodyChars": 1085404,
     "gapNoBody": 0
   },
   "totals": {
@@ -26,32 +26,32 @@
     "electives": 18,
     "hours": 11547,
     "chaptersTarget": 2169,
-    "textbookSubjects": 151,
-    "baseSubjects": 131,
+    "textbookSubjects": 157,
+    "baseSubjects": 137,
     "extSubjects": 2,
     "hbSubjects": 18,
-    "baseHours": 7641,
+    "baseHours": 7983,
     "extHours": 90,
     "hbHours": 1620,
-    "baseChapters": 1973,
+    "baseChapters": 2023,
     "extChapters": 138,
     "hbChapters": 130,
-    "baseNonWs": 37426946,
+    "baseNonWs": 37798759,
     "extNonWs": 214152,
     "hbNonWs": 236360,
-    "coverageBaseHours": 66.2,
-    "coverageBaseSubjects": 69.3,
-    "textbookHours": 9351,
-    "chapters": 2241,
-    "hanzi": 31324131,
-    "nonWs": 37877458,
+    "coverageBaseHours": 69.1,
+    "coverageBaseSubjects": 72.5,
+    "textbookHours": 9693,
+    "chapters": 2291,
+    "hanzi": 31570309,
+    "nonWs": 38249271,
     "metaWords": 33874545,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
     "registrySubjects": 101,
-    "coverageSubjects": 79.9,
-    "coverageHours": 81,
+    "coverageSubjects": 83.1,
+    "coverageHours": 83.9,
     "semesters": 10
   },
   "prereqStats": {
@@ -114,7 +114,7 @@
       "subjects": 25,
       "hours": 1593,
       "weekly": 88.5,
-      "textbooks": 19,
+      "textbooks": 20,
       "depts": 9
     },
     {
@@ -124,7 +124,7 @@
       "subjects": 37,
       "hours": 2196,
       "weekly": 122,
-      "textbooks": 29,
+      "textbooks": 31,
       "depts": 8
     },
     {
@@ -134,7 +134,7 @@
       "subjects": 35,
       "hours": 1926,
       "weekly": 107,
-      "textbooks": 22,
+      "textbooks": 25,
       "depts": 8
     },
     {
@@ -6006,10 +6006,10 @@
           "bridge": "功能评定→量表计分 / 康复计划→路径搜索",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/09-kangfu-yixue-jichu",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 40590,
+            "nonWs": 60238,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -6032,7 +6032,7 @@
             "order": 9
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -6101,10 +6101,10 @@
           "bridge": "运动处方→个性化推荐 / 步态数据→时序分类",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/11-wuli-zhiliao",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 39912,
+            "nonWs": 60976,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -6127,7 +6127,7 @@
             "order": 13
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -6146,10 +6146,10 @@
           "bridge": "耳穴分区→图像配准 / 阳性反应点→目标检测",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/12-erxue-zhenduan-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 37602,
+            "nonWs": 58361,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -6173,7 +6173,7 @@
             "order": 15
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -6192,10 +6192,10 @@
           "bridge": "松解层次→解剖分层模型 / 操作规划→路径规划",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/13-zhendao-yixue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 39343,
+            "nonWs": 59305,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -6219,7 +6219,7 @@
             "order": 19
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -6238,10 +6238,10 @@
           "bridge": "镇痛机制→神经环路建模 / 疼痛评分→回归",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/14-zhenjiu-zhentong-mazui",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 39124,
+            "nonWs": 57582,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -6265,7 +6265,7 @@
             "order": 18
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -6284,10 +6284,10 @@
           "bridge": "辨证施康→规则+ML 混合 / 随访数据→生存分析",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 49607,
+            "nonWs": 75351,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -6311,7 +6311,7 @@
             "order": 17
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -7072,10 +7072,10 @@
           "bridge": "功能评定→量表计分 / 康复计划→路径搜索",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/09-kangfu-yixue-jichu",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 40590,
+            "nonWs": 60238,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -7098,7 +7098,7 @@
             "order": 9
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -7271,10 +7271,10 @@
           "bridge": "运动处方→个性化推荐 / 步态数据→时序分类",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/11-wuli-zhiliao",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 39912,
+            "nonWs": 60976,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -7297,7 +7297,7 @@
             "order": 13
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -7366,10 +7366,10 @@
           "bridge": "耳穴分区→图像配准 / 阳性反应点→目标检测",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/12-erxue-zhenduan-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 37602,
+            "nonWs": 58361,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -7393,7 +7393,7 @@
             "order": 15
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -7462,10 +7462,10 @@
           "bridge": "辨证施康→规则+ML 混合 / 随访数据→生存分析",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/15-zhongyi-kangfu-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 49607,
+            "nonWs": 75351,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -7489,7 +7489,7 @@
             "order": 17
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -7508,10 +7508,10 @@
           "bridge": "镇痛机制→神经环路建模 / 疼痛评分→回归",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/14-zhenjiu-zhentong-mazui",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 39124,
+            "nonWs": 57582,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -7535,7 +7535,7 @@
             "order": 18
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -7554,10 +7554,10 @@
           "bridge": "松解层次→解剖分层模型 / 操作规划→路径规划",
           "textbook": {
             "dir": "textbooks/03-zhenjiu/13-zhendao-yixue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 39343,
+            "nonWs": 59305,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -7581,7 +7581,7 @@
             "order": 19
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -7910,7 +7910,7 @@
           "count": 3,
           "hours": 216,
           "weekly": 12,
-          "textbooks": 2,
+          "textbooks": 3,
           "subjects": [
             {
               "order": 9,
@@ -7923,7 +7923,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -7973,7 +7973,7 @@
           "count": 4,
           "hours": 216,
           "weekly": 12,
-          "textbooks": 2,
+          "textbooks": 4,
           "subjects": [
             {
               "order": 12,
@@ -8006,7 +8006,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -8040,7 +8040,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -8056,7 +8056,7 @@
           "count": 4,
           "hours": 234,
           "weekly": 13,
-          "textbooks": 1,
+          "textbooks": 4,
           "subjects": [
             {
               "order": 16,
@@ -8086,7 +8086,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -8103,7 +8103,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -8120,7 +8120,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -8225,26 +8225,26 @@
         "electives": 0,
         "hours": 1386,
         "chaptersTarget": 228,
-        "textbookSubjects": 16,
-        "baseSubjects": 14,
+        "textbookSubjects": 22,
+        "baseSubjects": 20,
         "extSubjects": 0,
         "hbSubjects": 2,
-        "baseHours": 864,
+        "baseHours": 1206,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 198,
+        "baseChapters": 248,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 3064293,
+        "baseNonWs": 3436106,
         "extNonWs": 0,
         "hbNonWs": 23789,
-        "coverageBaseHours": 62.3,
-        "textbookHours": 1044,
-        "chapters": 210,
-        "hanzi": 2558343,
-        "nonWs": 3088082,
-        "coverageSubjects": 72.7,
-        "coverageHours": 75.3,
+        "coverageBaseHours": 87,
+        "textbookHours": 1386,
+        "chapters": 260,
+        "hanzi": 2804521,
+        "nonWs": 3459895,
+        "coverageSubjects": 100,
+        "coverageHours": 100,
         "semesterSpan": "2–10",
         "peakWeekly": 14,
         "peakSemester": 4
@@ -23009,80 +23009,7 @@
       "slug": "03-zhenjiu",
       "title": "针灸系",
       "icon": "🪡",
-      "missing": [
-        {
-          "slug": "09-kangfu-yixue-jichu",
-          "title": "康复医学基础",
-          "type": "Core",
-          "semester": 5,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 43846
-          },
-          "note": "教学章已有正文（8 章 / 4.4 万字），未接教材出版线"
-        },
-        {
-          "slug": "11-wuli-zhiliao",
-          "title": "物理治疗与运动康复",
-          "type": "Build",
-          "semester": 6,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 44393
-          },
-          "note": "教学章已有正文（8 章 / 4.4 万字），未接教材出版线"
-        },
-        {
-          "slug": "12-erxue-zhenduan-xue",
-          "title": "耳穴诊治学",
-          "type": "Build",
-          "semester": 6,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 39186
-          },
-          "note": "教学章已有正文（8 章 / 3.9 万字），未接教材出版线"
-        },
-        {
-          "slug": "13-zhendao-yixue",
-          "title": "针刀医学",
-          "type": "Clinic",
-          "semester": 7,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 44995
-          },
-          "note": "教学章已有正文（8 章 / 4.5 万字），未接教材出版线"
-        },
-        {
-          "slug": "14-zhenjiu-zhentong-mazui",
-          "title": "针灸镇痛与麻醉",
-          "type": "Build",
-          "semester": 7,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 38174
-          },
-          "note": "教学章已有正文（8 章 / 3.8 万字），未接教材出版线"
-        },
-        {
-          "slug": "15-zhongyi-kangfu-xue",
-          "title": "中医康复学",
-          "type": "Clinic",
-          "semester": 7,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 57074
-          },
-          "note": "教学章已有正文（10 章 / 5.7 万字），未接教材出版线"
-        }
-      ]
+      "missing": []
     },
     {
       "slug": "04-gushang",
@@ -23573,6 +23500,54 @@
       "detail": "教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存）"
     },
     {
+      "slug": "03-zhenjiu/09-kangfu-yixue-jichu",
+      "title": "康复医学基础",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "03-zhenjiu/11-wuli-zhiliao",
+      "title": "物理治疗与运动康复",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "03-zhenjiu/12-erxue-zhenduan-xue",
+      "title": "耳穴诊治学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "03-zhenjiu/13-zhendao-yixue",
+      "title": "针刀医学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "03-zhenjiu/14-zhenjiu-zhentong-mazui",
+      "title": "针灸镇痛与麻醉",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "03-zhenjiu/15-zhongyi-kangfu-xue",
+      "title": "中医康复学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
       "slug": "05-huli/02-jichu-huli-xue",
       "title": "基础护理学",
       "flags": [
@@ -23625,10 +23600,10 @@
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
-    "diskChapters": 2241,
-    "diskHanzi": 31324131,
+    "diskChapters": 2291,
+    "diskHanzi": 31570309,
     "registryFiles": 100,
-    "subjectsWithoutTextbook": 38,
+    "subjectsWithoutTextbook": 32,
     "unmatchedRegistrySubjects": []
   }
 }

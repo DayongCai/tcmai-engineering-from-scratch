@@ -1,0 +1,139 @@
+{
+  "dept": "03-zhenjiu",
+  "course": "14-zhenjiu-zhentong-mazui",
+  "courseTitle": "针灸镇痛与麻醉",
+  "layerLabel": "派生底本层",
+  "layerNote": "本库无独立的《针灸镇痛与麻醉》母本，单元由底本按 chapter-map 重排（locator 记「派生·第N章·X.Y」，母本位置记在每单元的 source 字段）",
+  "basisEvidence": "standards/zhenjiu-zhentong-mazui/units.json（37 单元 / 81,773 汉字 / 8 章）",
+  "docConfig": "standards/zhenjiu-zhentong-mazui/doc-config.json",
+  "interfaces": [
+    {
+      "course": "《实验针灸学》",
+      "how": "闸门、内源性阿片与下行抑制的实验证据在该课按方法与动物模型讲；本课只取「参与 / 必要 / 相关」这一层证据等级，用来判断一句话能说多重"
+    },
+    {
+      "course": "《刺法灸法学》",
+      "how": "波形、频率、强度的操作定义与仪器规范归该课；本课只讲这三个把手如何互相牵连、如何被记录，不给具体取法"
+    },
+    {
+      "course": "《针灸治疗学》",
+      "how": "病证辨治、取穴处方与疗程安排由该课承担；本课把同一批病证重新按「痛在哪一层、能不能被验证」排序，只取判断顺序不取处方"
+    },
+    {
+      "course": "《针灸学》",
+      "how": "经络循行与腧穴定位是该课的基础层；本章的归经定位（如前额属阳明、腰脊两侧属足太阳）在此只作判据使用，不重讲定位"
+    },
+    {
+      "course": "《康复医学基础》",
+      "how": "围手术期的功能结局与康复训练由该课给出；本课只借用其「类别—观察—报告」的记录纪律，把它套到针刺这一项附加措施上"
+    }
+  ],
+  "reading": [
+    "`standards/zhenjiu-zhentong-mazui/chapter-map.json`——教学章 ↔ 单元 ↔ 母本章的对照与分组理由",
+    "`standards/zhenjiu-zhentong-mazui/textbook-hand.json`——判断层（N.2 / N.5 / 思考题，人写）",
+    "`standards/zhenjiu-zhentong-mazui/doc-config.json`——本课与父课的分工链条句（哪些内容不在本课写）"
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "teaching": "01-tengtong-shengli",
+      "title": "疼痛生理与评估",
+      "question": "同一个「痛」字，凭什么要先分层才谈得上评估？层分错了，指标会怎样替治疗背锅？",
+      "units": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5"
+      ]
+    },
+    {
+      "n": 2,
+      "teaching": "02-zhentong-jizhi",
+      "title": "针刺镇痛机制",
+      "question": "机制的用处不在解释痛，而在规定什么算证据：一条结论要说到哪一步，才不算越界？",
+      "units": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4"
+      ]
+    },
+    {
+      "n": 3,
+      "teaching": "03-dianzhen-canshu",
+      "title": "电针参数与量效",
+      "question": "电针真正可调的只有两个把手，那么一次治疗该被记成什么，才能让下一诊的人接得上？",
+      "units": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5"
+      ]
+    },
+    {
+      "n": 4,
+      "teaching": "04-jixing-tong",
+      "title": "急性痛与术后镇痛",
+      "question": "术后是唯一能在二十四小时内被证伪的场景，为什么反而最容易被「有效」两个字骗过去？",
+      "units": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5"
+      ]
+    },
+    {
+      "n": 5,
+      "teaching": "05-manxing-tong",
+      "title": "慢性痛",
+      "question": "慢性痛的分水岭为什么不在痛了多久，而在性质与失能是否已经改写？",
+      "units": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6"
+      ]
+    },
+    {
+      "n": 6,
+      "teaching": "06-zhenci-mazui",
+      "title": "针刺辅助麻醉",
+      "question": "针麻能减的是药量，减不掉的是麻醉医师的判断——这条边界凭什么不是保守说法？",
+      "units": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ]
+    },
+    {
+      "n": 7,
+      "teaching": "07-weishouqi",
+      "title": "围手术期应用",
+      "question": "围手术期的针刺，价值为什么在三个时间窗而不在一套手法？",
+      "units": [
+        "7.1",
+        "7.2",
+        "7.3"
+      ]
+    },
+    {
+      "n": 8,
+      "teaching": "08-anquan-zhengju",
+      "title": "安全与证据等级",
+      "question": "「有效」与「证据充分」是两列，并成一列就会说谎——这两列各自该用什么话来说？",
+      "units": [
+        "8.1",
+        "8.2",
+        "8.3",
+        "8.4",
+        "8.5"
+      ]
+    }
+  ]
+}

@@ -37,6 +37,11 @@
       "rewriteBlocks": false,
       "why": "中药药代动力学：教材章由 build_textbook_from_units.py 从 standards/zhongyao-yaodai-donglixue/units.json 整篇产出（判断层在 textbook-hand.json），--std zhongyao-yaodai-donglixue --check 逐字节比对。"
     },
+    "13-zhendao-yixue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "针刀医学：教材章由 build_textbook_from_units.py 从 standards/zhendao-yixue/units.json 整篇产出（判断层在 textbook-hand.json），--std zhendao-yixue --check 逐字节比对。"
+    },
     "12-daodi-yaocai": {
       "generator": "scripts/build_textbook_from_units.py",
       "rewriteBlocks": false,
@@ -51,6 +56,31 @@
       "generator": "scripts/build_textbook_from_units.py",
       "rewriteBlocks": false,
       "why": "中药配伍与禁忌：教材章由 build_textbook_from_units.py 从 standards/peiwu-yu-jinji/units.json 整篇产出（判断层在 textbook-hand.json），--std peiwu-yu-jinji --check 逐字节比对。"
+    },
+    "09-kangfu-yixue-jichu": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "康复医学基础：教材章由 build_textbook_from_units.py 从 standards/kangfu-yixue-jichu/units.json 整篇产出（判断层在 textbook-hand.json），--std kangfu-yixue-jichu --check 逐字节比对。"
+    },
+    "11-wuli-zhiliao": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "物理治疗与运动康复：教材章由 build_textbook_from_units.py 从 standards/wuli-zhiliao/units.json 整篇产出（判断层在 textbook-hand.json），--std wuli-zhiliao --check 逐字节比对。"
+    },
+    "12-erxue-zhenduan-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "耳穴诊治学：教材章由 build_textbook_from_units.py 从 standards/erxue-zhenduan-xue/units.json 整篇产出（判断层在 textbook-hand.json），--std erxue-zhenduan-xue --check 逐字节比对。"
+    },
+    "14-zhenjiu-zhentong-mazui": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "针灸镇痛与麻醉：教材章由 build_textbook_from_units.py 从 standards/zhenjiu-zhentong-mazui/units.json 整篇产出（判断层在 textbook-hand.json），--std zhenjiu-zhentong-mazui --check 逐字节比对。"
+    },
+    "15-zhongyi-kangfu-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "中医康复学：教材章由 build_textbook_from_units.py 从 standards/zhongyi-kangfu-xue/units.json 整篇产出（判断层在 textbook-hand.json），--std zhongyi-kangfu-xue --check 逐字节比对。"
     }
   }
 }
