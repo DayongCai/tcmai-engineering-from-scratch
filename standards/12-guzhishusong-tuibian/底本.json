@@ -1,0 +1,63 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/04-gushang/12-guzhishusong-tuibian/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 8,
+  "units": 40,
+  "hanzi": 17753
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "骨量的峰值，三十岁那年就已经写定",
+   "units": 5,
+   "hanzi": 2273
+  },
+  {
+   "no": 2,
+   "title": "一张 T 值报告，回答不了「他会不会骨折」",
+   "units": 5,
+   "hanzi": 2331
+  },
+  {
+   "no": 3,
+   "title": "「原发性」是排除出来的，不是默认的",
+   "units": 5,
+   "hanzi": 2092
+  },
+  {
+   "no": 4,
+   "title": "骨关节炎不是「磨没了」，是整个关节在改建",
+   "units": 5,
+   "hanzi": 2343
+  },
+  {
+   "no": 5,
+   "title": "报告上的「退变」，有一半是年龄",
+   "units": 5,
+   "hanzi": 2034
+  },
+  {
+   "no": 6,
+   "title": "抗骨质疏松药不改「骨头的年龄」，只改斜率",
+   "units": 5,
+   "hanzi": 2322
+  },
+  {
+   "no": 7,
+   "title": "跌倒不是意外，是一串可以被算出来的事件",
+   "units": 5,
+   "hanzi": 1951
+  },
+  {
+   "no": 8,
+   "title": "骨质疏松的治疗，多半输在第二年",
+   "units": 5,
+   "hanzi": 2407
+  }
+ ]
+}

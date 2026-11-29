@@ -1,0 +1,75 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/04-gushang/02-yao-shang-jiepou/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 10,
+  "units": 50,
+  "hanzi": 23631
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "骨不是一根柱子：它按受力方向长成",
+   "units": 5,
+   "hanzi": 2778
+  },
+  {
+   "no": 2,
+   "title": "骺板是一条时间线，不是一道缝",
+   "units": 5,
+   "hanzi": 2487
+  },
+  {
+   "no": 3,
+   "title": "关节的稳定不在骨头上，在骨头以外的四层",
+   "units": 5,
+   "hanzi": 2230
+  },
+  {
+   "no": 4,
+   "title": "肌不拉骨头，它拉的是自己的附着点",
+   "units": 5,
+   "hanzi": 2282
+  },
+  {
+   "no": 5,
+   "title": "神经和血管走的是空隙，不是路线",
+   "units": 5,
+   "hanzi": 2362
+  },
+  {
+   "no": 6,
+   "title": "脊柱的稳定是三根柱子的事，不是一块骨头的事",
+   "units": 5,
+   "hanzi": 2294
+  },
+  {
+   "no": 7,
+   "title": "上肢用稳定换灵活，代价写在同一副骨架上",
+   "units": 5,
+   "hanzi": 2344
+  },
+  {
+   "no": 8,
+   "title": "下肢的力线一偏，整副骨架都要还债",
+   "units": 5,
+   "hanzi": 2369
+  },
+  {
+   "no": 9,
+   "title": "摸得到的解剖，才是能在病人身上用的解剖",
+   "units": 5,
+   "hanzi": 2155
+  },
+  {
+   "no": 10,
+   "title": "同一个结构，在三种影像上是三个样子",
+   "units": 5,
+   "hanzi": 2330
+  }
+ ]
+}

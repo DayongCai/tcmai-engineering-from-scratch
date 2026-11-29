@@ -1,0 +1,75 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/04-gushang/11-guanjie-bing-xue/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 10,
+  "units": 50,
+  "hanzi": 24806
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "关节病的第一个动作不是开药，是把病人放进正确的类别里",
+   "units": 5,
+   "hanzi": 2380
+  },
+  {
+   "no": 2,
+   "title": "关节病的体征长得很慢，判据必须写在流程里",
+   "units": 5,
+   "hanzi": 2526
+  },
+  {
+   "no": 3,
+   "title": "治疗不是选项的堆叠，是先分层、再分期、后选法",
+   "units": 5,
+   "hanzi": 2740
+  },
+  {
+   "no": 4,
+   "title": "化脓性关节病的时间里没有「观察一下」这个选项",
+   "units": 5,
+   "hanzi": 2567
+  },
+  {
+   "no": 5,
+   "title": "骨结核最像的不是结核，是劳损",
+   "units": 5,
+   "hanzi": 2499
+  },
+  {
+   "no": 6,
+   "title": "骨肿瘤的第一个动作是拍片，不是解释",
+   "units": 5,
+   "hanzi": 2201
+  },
+  {
+   "no": 7,
+   "title": "骨量的流失是安静的，骨折是它第一次说话",
+   "units": 5,
+   "hanzi": 2391
+  },
+  {
+   "no": 8,
+   "title": "骨坏死的窗口期，落在 X 线还看不见的那段时间里",
+   "units": 5,
+   "hanzi": 2150
+  },
+  {
+   "no": 9,
+   "title": "骨关节炎与类风湿的治疗方向是相反的",
+   "units": 5,
+   "hanzi": 2857
+  },
+  {
+   "no": 10,
+   "title": "畸形不疼，所以它总在没人看着的时候长",
+   "units": 5,
+   "hanzi": 2495
+  }
+ ]
+}

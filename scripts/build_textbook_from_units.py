@@ -128,7 +128,8 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals):
     L.append("")
 
     # ── 底本正文（母本层教材：逐字搬入单元正文；教学层教材则由下面的讲义正文承担）──
-    if not teaching_doc.strip():
+    # includeSourceBody=True 时两种都出：选读类课程既要原文，也要讲义判断。
+    if not teaching_doc.strip() or cfg.get("includeSourceBody"):
         L.append("## 底本正文（逐字）")
         L.append("")
         L.append(
@@ -261,6 +262,7 @@ def main():
 
         units_by_loc = {}
         units_by_sub = {}
+        units_by_qualified = {}
         for u in units.get("units") or []:
             loc = u.get("locator")
             if loc:
@@ -269,6 +271,15 @@ def main():
             # 因为 sub 在同书内唯一，而 chapter-map 允许一个教学章跨底本章取单元。
             units_by_sub[(str(u.get("chapter")), str(u.get("sub")))] = u
             units_by_sub.setdefault(str(u.get("sub")), u)
+            # 母本子号重名（如《衷中参西录》每章都是 1/2/3）时，用「章号.子号」限定，避免解串
+            units_by_qualified[f"{u.get('chapter')}.{u.get('sub')}"] = u
+
+        def resolve_unit(s, n):
+            key = str(s)
+            if key in units_by_qualified:
+                return units_by_qualified[key]
+            hit = units_by_sub.get((str(n), key)) or units_by_sub.get(key)
+            return hit
 
         tdir = os.path.join(ROOT, "departments", cfg["dept"], cfg["course"], "chapters")
         teaching_dirs = sorted(os.listdir(tdir)) if os.path.isdir(tdir) else []
@@ -308,12 +319,12 @@ def main():
                 if BAD.search(hand.get(k) or ""):
                     print(f"✗ {std} 第 {n} 章 {k} 含占位词")
                     problems += 1
-            missing = [s for s in ch["units"] if (str(n), str(s)) not in units_by_sub and str(s) not in units_by_sub]
+            missing = [s for s in ch["units"] if resolve_unit(s, n) is None]
             if missing:
                 print(f"✗ {std} 第 {n} 章小节号在 units.json 里不存在：{missing[:3]}")
                 problems += 1
                 continue
-            ch_units = [units_by_sub.get((str(n), str(s))) or units_by_sub[str(s)] for s in ch["units"]]
+            ch_units = [resolve_unit(s, n) for s in ch["units"]]
 
             tslug = ch.get("teaching")
             doc = read(os.path.join(tdir, tslug, "docs", "zh.md")) if tslug else ""

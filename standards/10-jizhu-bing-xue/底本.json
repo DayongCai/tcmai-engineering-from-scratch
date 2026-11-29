@@ -1,0 +1,75 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/04-gushang/10-jizhu-bing-xue/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 10,
+  "units": 50,
+  "hanzi": 19991
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "脊柱不是一根柱子，而是一组会互相代偿的关节",
+   "units": 5,
+   "hanzi": 1978
+  },
+  {
+   "no": 2,
+   "title": "片子回答「有没有」，不回答「痛不痛」",
+   "units": 5,
+   "hanzi": 2160
+  },
+  {
+   "no": 3,
+   "title": "颈痛九成不是颈椎病，颈椎病九成不必手术",
+   "units": 5,
+   "hanzi": 2037
+  },
+  {
+   "no": 4,
+   "title": "颈椎损伤的第一分钟，比后面的三十天更重要",
+   "units": 5,
+   "hanzi": 2044
+  },
+  {
+   "no": 5,
+   "title": "椎间盘突出是影像诊断，腰痛是一个人的生活",
+   "units": 5,
+   "hanzi": 2023
+  },
+  {
+   "no": 6,
+   "title": "走不远的人：狭窄与滑脱，先分清是管窄还是骨错位",
+   "units": 5,
+   "hanzi": 1956
+  },
+  {
+   "no": 7,
+   "title": "侧弯不是姿势问题：谁在长，谁在弯，谁在代偿",
+   "units": 5,
+   "hanzi": 1946
+  },
+  {
+   "no": 8,
+   "title": "一次椎体压缩骨折，是下一次骨折的预告",
+   "units": 5,
+   "hanzi": 1933
+  },
+  {
+   "no": 9,
+   "title": "手法与手术之间，隔着的不是勇气，是判据",
+   "units": 5,
+   "hanzi": 1886
+  },
+  {
+   "no": 10,
+   "title": "把「治好」换成「能过」：脊柱的长期管理",
+   "units": 5,
+   "hanzi": 2028
+  }
+ ]
+}

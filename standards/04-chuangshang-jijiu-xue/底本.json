@@ -1,0 +1,63 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/04-gushang/04-chuangshang-jijiu-xue/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 8,
+  "units": 43,
+  "hanzi": 16514
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "急救的第一分钟不救任何人，只做判断",
+   "units": 6,
+   "hanzi": 2096
+  },
+  {
+   "no": 2,
+   "title": "搬运不是把人抬走，是把断端抬走",
+   "units": 6,
+   "hanzi": 2096
+  },
+  {
+   "no": 3,
+   "title": "止住看得见的血，盯住看不见的血",
+   "units": 5,
+   "hanzi": 2105
+  },
+  {
+   "no": 4,
+   "title": "颅脑伤救的是\"不再加重\"，脊柱伤救的是\"不再移动\"",
+   "units": 6,
+   "hanzi": 1908
+  },
+  {
+   "no": 5,
+   "title": "胸腹伤的死因，多半在体表看不见",
+   "units": 5,
+   "hanzi": 1926
+  },
+  {
+   "no": 6,
+   "title": "四肢急救的成败，落在\"末梢\"两个字上",
+   "units": 5,
+   "hanzi": 2027
+  },
+  {
+   "no": 7,
+   "title": "挤压伤的危险，在松开的瞬间",
+   "units": 5,
+   "hanzi": 2279
+  },
+  {
+   "no": 8,
+   "title": "灾难现场最稀缺的不是技术，是\"谁先走\"的决定",
+   "units": 5,
+   "hanzi": 2077
+  }
+ ]
+}

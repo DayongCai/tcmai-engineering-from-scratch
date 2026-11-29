@@ -1,0 +1,63 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/04-gushang/13-zhongyi-zhengji-xue/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 8,
+  "units": 48,
+  "hanzi": 17402
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "整脊的第一道门槛不是手法，是「什么算有效」",
+   "units": 6,
+   "hanzi": 2364
+  },
+  {
+   "no": 2,
+   "title": "脊柱的稳定不是骨头撑住的，是三种组织在互相欠账",
+   "units": 6,
+   "hanzi": 2291
+  },
+  {
+   "no": 3,
+   "title": "影像的用法是排除禁忌，不是找病因",
+   "units": 6,
+   "hanzi": 2084
+  },
+  {
+   "no": 4,
+   "title": "手法分三层，风险也分三层，两层必须一一对上",
+   "units": 6,
+   "hanzi": 2040
+  },
+  {
+   "no": 5,
+   "title": "颈椎不是一段，是两段，风险也在两段之间分",
+   "units": 6,
+   "hanzi": 2338
+  },
+  {
+   "no": 6,
+   "title": "胸腰段的手法失误，多半不是瘫，是折",
+   "units": 6,
+   "hanzi": 2121
+  },
+  {
+   "no": 7,
+   "title": "骨盆是地基，但「地基歪了」是最容易被滥用的一句话",
+   "units": 6,
+   "hanzi": 2012
+  },
+  {
+   "no": 8,
+   "title": "不良事件不是意外，是可以分类的事件",
+   "units": 6,
+   "hanzi": 2152
+  }
+ ]
+}

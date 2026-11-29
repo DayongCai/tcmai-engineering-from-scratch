@@ -1,0 +1,122 @@
+{
+ "dept": "04-gushang",
+ "course": "04-chuangshang-jijiu-xue",
+ "courseTitle": "创伤急救学",
+ "layerLabel": "派生底本层",
+ "layerNote": "无独立母本：正文即底本，43 单元 / 16,514 汉字",
+ "basisEvidence": "standards/04-chuangshang-jijiu-xue/units.json（43 单元 / 16,514 汉字 / 8 章）",
+ "docConfig": "standards/04-chuangshang-jijiu-xue/doc-config.json",
+ "interfaces": [],
+ "reading": [
+  "`standards/04-chuangshang-jijiu-xue/chapter-map.json`——教学章 ↔ 单元 ↔ 母本章的对照与分组理由"
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "teaching": "01-jijiu-gailun",
+   "title": "急救的第一分钟不救任何人，只做判断",
+   "question": "为什么 A 里最先看的是「能不能说话」，这一句话同时证明了哪两件事？",
+   "units": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6"
+   ]
+  },
+  {
+   "n": 2,
+   "teaching": "02-xianchang-huli",
+   "title": "搬运不是把人抬走，是把断端抬走",
+   "question": "「会不会再出事、有没有防护、有几个人」这三个问题，为什么第三个直接决定了能做什么？",
+   "units": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6"
+   ]
+  },
+  {
+   "n": 3,
+   "teaching": "03-chuxue-shuke",
+   "title": "止住看得见的血，盯住看不见的血",
+   "question": "为什么「伤口在渗血」会让人忽略体腔内更凶的出血？这个错觉靠哪三个动作打破？",
+   "units": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5"
+   ]
+  },
+  {
+   "n": 4,
+   "teaching": "04-lunao-jizhu",
+   "title": "颅脑伤救的是·不再加重·，脊柱伤救的是·不再移动·",
+   "question": "为什么一次瞳孔记录几乎没有价值，而两次记录才有？两次之间真正在比较什么？",
+   "units": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "n": 5,
+   "teaching": "05-xiongfu",
+   "title": "胸腹伤的死因，多半在体表看不见",
+   "question": "四种胸部致命伤里，为什么院前不需要区分心脏压塞与大血胸，却必须认出张力性气胸？",
+   "units": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5"
+   ]
+  },
+  {
+   "n": 6,
+   "teaching": "06-sizhi-guzhe-tuowei",
+   "title": "四肢急救的成败，落在·末梢·两个字上",
+   "question": "四肢伤为什么要从末端开始查？五个观察项里，哪一项出现得最早、哪两项出现得最晚？",
+   "units": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5"
+   ]
+  },
+  {
+   "n": 7,
+   "teaching": "07-shaoshang-jishang",
+   "title": "挤压伤的危险，在松开的瞬间",
+   "question": "为什么手掌法要用伤员自己的手？这个「百分之一」在什么情形下会明显失真？",
+   "units": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5"
+   ]
+  },
+  {
+   "n": 8,
+   "teaching": "08-zainan-zhuanyun",
+   "title": "灾难现场最稀缺的不是技术，是·谁先走·的决定",
+   "question": "同一个事件，在什么条件下是事故、在什么条件下是灾难？判据为什么不是伤亡人数？",
+   "units": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5"
+   ]
+  }
+ ]
+}

@@ -5,24 +5,12 @@
  "totals": {
   "courses": 189,
   "lectures": 2447,
-  "linkedCourses": 130,
-  "linkedLectures": 2072,
+  "linkedCourses": 141,
+  "linkedLectures": 2168,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
-  "noTextbook": [
-   "23-zhongcan-xilu-xuandu",
-   "01-zhongyi-yundong-xue",
-   "02-yao-shang-jiepou",
-   "04-chuangshang-jijiu-xue",
-   "05-yundong-yixue",
-   "10-jizhu-bing-xue",
-   "11-guanjie-bing-xue",
-   "12-guzhishusong-tuibian",
-   "13-zhongyi-zhengji-xue",
-   "14-kangfu-gongcheng-zhiju",
-   "15-gushang-kangfu-pingding"
-  ]
+  "noTextbook": []
  },
  "courses": [
   {
@@ -9569,11 +9557,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -9585,8 +9573,14 @@
       "no": 1,
       "title": "书名不是纲领：「衷中参西」是一次排序，不是一次合并"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "书名不是纲领：「衷中参西」是一次排序，不是一次合并",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/01-第1章-书名不是纲领：「衷中参西」是一次排序，不是一次合并.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -9600,8 +9594,14 @@
       "no": 2,
       "title": "大气下陷：先有临床，后有名字"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "大气下陷：一个被后人删掉的病名",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/02-第2章-大气下陷：一个被后人删掉的病名.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -9615,8 +9615,14 @@
       "no": 3,
       "title": "石膏：被误读的不是剂量，是三个动作"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "石膏：用量是这本书最不合时宜的地方",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/03-第3章-石膏：用量是这本书最不合时宜的地方.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -9630,8 +9636,14 @@
       "no": 4,
       "title": "赭石的六条特长里，只有一条是「重」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "赭石：镇逆不是一个症状，是一条轴",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/04-第4章-赭石：镇逆不是一个症状，是一条轴.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -9645,8 +9657,14 @@
       "no": 5,
       "title": "山药管「久」，山萸肉管「急」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "山药与山萸肉：把「补」写成可计量的做法",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/05-第5章-山药与山萸肉：把「补」写成可计量的做法.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -9660,8 +9678,14 @@
       "no": 6,
       "title": "资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "阴虚劳热：一方一法，不立总方",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/06-第6章-阴虚劳热：一方一法，不立总方.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -9675,8 +9699,14 @@
       "no": 7,
       "title": "吐衄不是三条路，是一个主轴加四个岔口"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "吐衄血证：止血先问血从哪里来",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/07-第7章-吐衄血证：止血先问血从哪里来.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -9690,8 +9720,14 @@
       "no": 8,
       "title": "脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "脑充血：借来的病名，换掉的治法",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/08-第8章-脑充血：借来的病名，换掉的治法.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -9705,8 +9741,14 @@
       "no": 9,
       "title": "医案的五段式：一张能被反驳的表"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "医案：他把「治好了」写成可复核的步骤",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/09-第9章-医案：他把「治好了」写成可复核的步骤.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -9720,8 +9762,14 @@
       "no": 10,
       "title": "参西的边界：能借病名与验证，不能借解释与因果"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "参西的边界：能借病名与验证，不能借解释与因果",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/10-第10章-参西的边界：能借病名与验证，不能借解释与因果.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -20518,11 +20566,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -20534,8 +20582,14 @@
       "no": 1,
       "title": "导引能进医书，靠的不是古老，是能被开出方"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "导引能进医书，靠的不是古老，是能被开出方",
+       "file": "textbooks/04-gushang/01-zhongyi-yundong-xue/01-第1章-导引能进医书，靠的不是古老，是能被开出方.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20549,8 +20603,14 @@
       "no": 2,
       "title": "运动调的不是肌肉，是气机的升降出入"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "运动调的不是肌肉，是气机的升降出入",
+       "file": "textbooks/04-gushang/01-zhongyi-yundong-xue/02-第2章-运动调的不是肌肉，是气机的升降出入.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20564,8 +20624,14 @@
       "no": 3,
       "title": "体能不是六项指标的并列，是一条有先后的链"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "体能不是六项指标的并列，是一条有先后的链",
+       "file": "textbooks/04-gushang/01-zhongyi-yundong-xue/03-第3章-体能不是六项指标的并列，是一条有先后的链.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20579,8 +20645,14 @@
       "no": 4,
       "title": "处方的完整性不在功法选得对不对，在停的条件写没写"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "处方的完整性不在功法选得对不对，在停的条件写没写",
+       "file": "textbooks/04-gushang/01-zhongyi-yundong-xue/04-第4章-处方的完整性不在功法选得对不对，在停的条件写没写.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20594,8 +20666,14 @@
       "no": 5,
       "title": "柔韧不是拉得越开越好，是关节在该动的地方动、该稳的地方稳"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "柔韧不是拉得越开越好，是关节在该动的地方动、该稳的地方稳",
+       "file": "textbooks/04-gushang/01-zhongyi-yundong-xue/05-第5章-柔韧不是拉得越开越好，是关节在该动的地方动、该稳的地方稳.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20609,8 +20687,14 @@
       "no": 6,
       "title": "力量练的是能不能做，耐力练的是能做多久"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "力量练的是能不能做，耐力练的是能做多久",
+       "file": "textbooks/04-gushang/01-zhongyi-yundong-xue/06-第6章-力量练的是能不能做，耐力练的是能做多久.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20624,8 +20708,14 @@
       "no": 7,
       "title": "跌倒不是意外，是一次没通过的压力测试"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "跌倒不是意外，是一次没通过的压力测试",
+       "file": "textbooks/04-gushang/01-zhongyi-yundong-xue/07-第7章-跌倒不是意外，是一次没通过的压力测试.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20639,8 +20729,14 @@
       "no": 8,
       "title": "损伤处理的第一件事不是止痛，是判断这能不能由你处理"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "损伤处理的第一件事不是止痛，是判断这能不能由你处理",
+       "file": "textbooks/04-gushang/01-zhongyi-yundong-xue/08-第8章-损伤处理的第一件事不是止痛，是判断这能不能由你处理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -20654,11 +20750,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -20670,8 +20766,14 @@
       "no": 1,
       "title": "骨不是一根柱子：它按受力方向长成"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "骨不是一根柱子：它按受力方向长成",
+       "file": "textbooks/04-gushang/02-yao-shang-jiepou/01-第1章-骨不是一根柱子：它按受力方向长成.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20685,8 +20787,14 @@
       "no": 2,
       "title": "骺板是一条时间线，不是一道缝"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "骺板是一条时间线，不是一道缝",
+       "file": "textbooks/04-gushang/02-yao-shang-jiepou/02-第2章-骺板是一条时间线，不是一道缝.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20700,8 +20808,14 @@
       "no": 3,
       "title": "关节的稳定不在骨头上，在骨头以外的四层"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "关节的稳定不在骨头上，在骨头以外的四层",
+       "file": "textbooks/04-gushang/02-yao-shang-jiepou/03-第3章-关节的稳定不在骨头上，在骨头以外的四层.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20715,8 +20829,14 @@
       "no": 4,
       "title": "肌不拉骨头，它拉的是自己的附着点"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "肌不拉骨头，它拉的是自己的附着点",
+       "file": "textbooks/04-gushang/02-yao-shang-jiepou/04-第4章-肌不拉骨头，它拉的是自己的附着点.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20730,8 +20850,14 @@
       "no": 5,
       "title": "神经和血管走的是空隙，不是路线"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "神经和血管走的是空隙，不是路线",
+       "file": "textbooks/04-gushang/02-yao-shang-jiepou/05-第5章-神经和血管走的是空隙，不是路线.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20745,8 +20871,14 @@
       "no": 6,
       "title": "脊柱的稳定是三根柱子的事，不是一块骨头的事"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "脊柱的稳定是三根柱子的事，不是一块骨头的事",
+       "file": "textbooks/04-gushang/02-yao-shang-jiepou/06-第6章-脊柱的稳定是三根柱子的事，不是一块骨头的事.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20760,8 +20892,14 @@
       "no": 7,
       "title": "上肢用稳定换灵活，代价写在同一副骨架上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "上肢用稳定换灵活，代价写在同一副骨架上",
+       "file": "textbooks/04-gushang/02-yao-shang-jiepou/07-第7章-上肢用稳定换灵活，代价写在同一副骨架上.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20775,8 +20913,14 @@
       "no": 8,
       "title": "下肢的力线一偏，整副骨架都要还债"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "下肢的力线一偏，整副骨架都要还债",
+       "file": "textbooks/04-gushang/02-yao-shang-jiepou/08-第8章-下肢的力线一偏，整副骨架都要还债.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20790,8 +20934,14 @@
       "no": 9,
       "title": "摸得到的解剖，才是能在病人身上用的解剖"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "摸得到的解剖，才是能在病人身上用的解剖",
+       "file": "textbooks/04-gushang/02-yao-shang-jiepou/09-第9章-摸得到的解剖，才是能在病人身上用的解剖.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -20805,8 +20955,14 @@
       "no": 10,
       "title": "同一个结构，在三种影像上是三个样子"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "同一个结构，在三种影像上是三个样子",
+       "file": "textbooks/04-gushang/02-yao-shang-jiepou/10-第10章-同一个结构，在三种影像上是三个样子.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -21028,11 +21184,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -21044,8 +21200,14 @@
       "no": 1,
       "title": "急救的第一分钟不救任何人，只做判断"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "急救的第一分钟不救任何人，只做判断",
+       "file": "textbooks/04-gushang/04-chuangshang-jijiu-xue/01-第1章-急救的第一分钟不救任何人，只做判断.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21059,8 +21221,14 @@
       "no": 2,
       "title": "搬运不是把人抬走，是把断端抬走"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "搬运不是把人抬走，是把断端抬走",
+       "file": "textbooks/04-gushang/04-chuangshang-jijiu-xue/02-第2章-搬运不是把人抬走，是把断端抬走.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21074,8 +21242,14 @@
       "no": 3,
       "title": "止住看得见的血，盯住看不见的血"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "止住看得见的血，盯住看不见的血",
+       "file": "textbooks/04-gushang/04-chuangshang-jijiu-xue/03-第3章-止住看得见的血，盯住看不见的血.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21089,8 +21263,14 @@
       "no": 4,
       "title": "颅脑伤救的是\"不再加重\"，脊柱伤救的是\"不再移动\""
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "颅脑伤救的是·不再加重·，脊柱伤救的是·不再移动·",
+       "file": "textbooks/04-gushang/04-chuangshang-jijiu-xue/04-第4章-颅脑伤救的是·不再加重·，脊柱伤救的是·不再移动·.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21104,8 +21284,14 @@
       "no": 5,
       "title": "胸腹伤的死因，多半在体表看不见"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "胸腹伤的死因，多半在体表看不见",
+       "file": "textbooks/04-gushang/04-chuangshang-jijiu-xue/05-第5章-胸腹伤的死因，多半在体表看不见.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21119,8 +21305,14 @@
       "no": 6,
       "title": "四肢急救的成败，落在\"末梢\"两个字上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "四肢急救的成败，落在·末梢·两个字上",
+       "file": "textbooks/04-gushang/04-chuangshang-jijiu-xue/06-第6章-四肢急救的成败，落在·末梢·两个字上.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21134,8 +21326,14 @@
       "no": 7,
       "title": "挤压伤的危险，在松开的瞬间"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "挤压伤的危险，在松开的瞬间",
+       "file": "textbooks/04-gushang/04-chuangshang-jijiu-xue/07-第7章-挤压伤的危险，在松开的瞬间.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21149,8 +21347,14 @@
       "no": 8,
       "title": "灾难现场最稀缺的不是技术，是\"谁先走\"的决定"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "灾难现场最稀缺的不是技术，是·谁先走·的决定",
+       "file": "textbooks/04-gushang/04-chuangshang-jijiu-xue/08-第8章-灾难现场最稀缺的不是技术，是·谁先走·的决定.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -21164,11 +21368,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -21180,8 +21384,14 @@
       "no": 1,
       "title": "运动医学的终点不是不疼，是这个人还能不能做回原来那个动作"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "运动医学的终点不是不疼，是这个人还能不能做回原来那个动作",
+       "file": "textbooks/04-gushang/05-yundong-yixue/01-第1章-运动医学的终点不是不疼，是这个人还能不能做回原来那个动作.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21195,8 +21405,14 @@
       "no": 2,
       "title": "分类的价值不在名字起得准，在这一刀切下去处理方案会跟着变"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "分类的价值不在名字起得准，在这一刀切下去处理方案会跟着变",
+       "file": "textbooks/04-gushang/05-yundong-yixue/02-第2章-分类的价值不在名字起得准，在这一刀切下去处理方案会跟着变.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21210,8 +21426,14 @@
       "no": 3,
       "title": "影像回答哪里断了，查体回答他还能做什么，两者不能互相代替"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "影像回答哪里断了，查体回答他还能做什么，两者不能互相代替",
+       "file": "textbooks/04-gushang/05-yundong-yixue/03-第3章-影像回答哪里断了，查体回答他还能做什么，两者不能互相代替.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21225,8 +21447,14 @@
       "no": 4,
       "title": "冰敷退场不是因为冷不好，是因为「先消炎」这个前提被换掉了"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "冰敷退场不是因为冷不好，是因为「先消炎」这个前提被换掉了",
+       "file": "textbooks/04-gushang/05-yundong-yixue/04-第4章-冰敷退场不是因为冷不好，是因为「先消炎」这个前提被换掉了.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21240,8 +21468,14 @@
       "no": 5,
       "title": "踝与膝的伤多半不是那一次扭，是扭完之后没人管它该稳在哪"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "踝与膝的伤多半不是那一次扭，是扭完之后没人管它该稳在哪",
+       "file": "textbooks/04-gushang/05-yundong-yixue/05-第5章-踝与膝的伤多半不是那一次扭，是扭完之后没人管它该稳在哪.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21255,8 +21489,14 @@
       "no": 6,
       "title": "过用性损伤不是用得太多，是修复追不上破坏"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "过用性损伤不是用得太多，是修复追不上破坏",
+       "file": "textbooks/04-gushang/05-yundong-yixue/06-第6章-过用性损伤不是用得太多，是修复追不上破坏.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21270,8 +21510,14 @@
       "no": 7,
       "title": "热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍",
+       "file": "textbooks/04-gushang/05-yundong-yixue/07-第7章-热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -21285,8 +21531,14 @@
       "no": 8,
       "title": "能上场不是判据，能在这个强度下反复出现而不出问题才是"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "能上场不是判据，能在这个强度下反复出现而不出问题才是",
+       "file": "textbooks/04-gushang/05-yundong-yixue/08-第8章-能上场不是判据，能在这个强度下反复出现而不出问题才是.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -22210,11 +22462,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -22226,8 +22478,14 @@
       "no": 1,
       "title": "脊柱不是一根柱子，而是一组会互相代偿的关节"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "脊柱不是一根柱子，而是一组会互相代偿的关节",
+       "file": "textbooks/04-gushang/10-jizhu-bing-xue/01-第1章-脊柱不是一根柱子，而是一组会互相代偿的关节.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22241,8 +22499,14 @@
       "no": 2,
       "title": "片子回答「有没有」，不回答「痛不痛」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "片子回答「有没有」，不回答「痛不痛」",
+       "file": "textbooks/04-gushang/10-jizhu-bing-xue/02-第2章-片子回答「有没有」，不回答「痛不痛」.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22256,8 +22520,14 @@
       "no": 3,
       "title": "颈痛九成不是颈椎病，颈椎病九成不必手术"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "颈痛九成不是颈椎病，颈椎病九成不必手术",
+       "file": "textbooks/04-gushang/10-jizhu-bing-xue/03-第3章-颈痛九成不是颈椎病，颈椎病九成不必手术.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22271,8 +22541,14 @@
       "no": 4,
       "title": "颈椎损伤的第一分钟，比后面的三十天更重要"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "颈椎损伤的第一分钟，比后面的三十天更重要",
+       "file": "textbooks/04-gushang/10-jizhu-bing-xue/04-第4章-颈椎损伤的第一分钟，比后面的三十天更重要.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22286,8 +22562,14 @@
       "no": 5,
       "title": "椎间盘突出是影像诊断，腰痛是一个人的生活"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "椎间盘突出是影像诊断，腰痛是一个人的生活",
+       "file": "textbooks/04-gushang/10-jizhu-bing-xue/05-第5章-椎间盘突出是影像诊断，腰痛是一个人的生活.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22301,8 +22583,14 @@
       "no": 6,
       "title": "走不远的人：狭窄与滑脱，先分清是管窄还是骨错位"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "走不远的人：狭窄与滑脱，先分清是管窄还是骨错位",
+       "file": "textbooks/04-gushang/10-jizhu-bing-xue/06-第6章-走不远的人：狭窄与滑脱，先分清是管窄还是骨错位.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22316,8 +22604,14 @@
       "no": 7,
       "title": "侧弯不是姿势问题：谁在长，谁在弯，谁在代偿"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "侧弯不是姿势问题：谁在长，谁在弯，谁在代偿",
+       "file": "textbooks/04-gushang/10-jizhu-bing-xue/07-第7章-侧弯不是姿势问题：谁在长，谁在弯，谁在代偿.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22331,8 +22625,14 @@
       "no": 8,
       "title": "一次椎体压缩骨折，是下一次骨折的预告"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "一次椎体压缩骨折，是下一次骨折的预告",
+       "file": "textbooks/04-gushang/10-jizhu-bing-xue/08-第8章-一次椎体压缩骨折，是下一次骨折的预告.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22346,8 +22646,14 @@
       "no": 9,
       "title": "手法与手术之间，隔着的不是勇气，是判据"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "手法与手术之间，隔着的不是勇气，是判据",
+       "file": "textbooks/04-gushang/10-jizhu-bing-xue/09-第9章-手法与手术之间，隔着的不是勇气，是判据.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22361,8 +22667,14 @@
       "no": 10,
       "title": "把「治好」换成「能过」：脊柱的长期管理"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "把「治好」换成「能过」：脊柱的长期管理",
+       "file": "textbooks/04-gushang/10-jizhu-bing-xue/10-第10章-把「治好」换成「能过」：脊柱的长期管理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -22376,11 +22688,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -22392,8 +22704,14 @@
       "no": 1,
       "title": "关节病的第一个动作不是开药，是把病人放进正确的类别里"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "关节病的第一个动作不是开药，是把病人放进正确的类别里",
+       "file": "textbooks/04-gushang/11-guanjie-bing-xue/01-第1章-关节病的第一个动作不是开药，是把病人放进正确的类别里.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22407,8 +22725,14 @@
       "no": 2,
       "title": "关节病的体征长得很慢，判据必须写在流程里"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "关节病的体征长得很慢，判据必须写在流程里",
+       "file": "textbooks/04-gushang/11-guanjie-bing-xue/02-第2章-关节病的体征长得很慢，判据必须写在流程里.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22422,8 +22746,14 @@
       "no": 3,
       "title": "治疗不是选项的堆叠，是先分层、再分期、后选法"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "治疗不是选项的堆叠，是先分层、再分期、后选法",
+       "file": "textbooks/04-gushang/11-guanjie-bing-xue/03-第3章-治疗不是选项的堆叠，是先分层、再分期、后选法.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22437,8 +22767,14 @@
       "no": 4,
       "title": "化脓性关节病的时间里没有「观察一下」这个选项"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "化脓性关节病的时间里没有「观察一下」这个选项",
+       "file": "textbooks/04-gushang/11-guanjie-bing-xue/04-第4章-化脓性关节病的时间里没有「观察一下」这个选项.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22452,8 +22788,14 @@
       "no": 5,
       "title": "骨结核最像的不是结核，是劳损"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "骨结核最像的不是结核，是劳损",
+       "file": "textbooks/04-gushang/11-guanjie-bing-xue/05-第5章-骨结核最像的不是结核，是劳损.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22467,8 +22809,14 @@
       "no": 6,
       "title": "骨肿瘤的第一个动作是拍片，不是解释"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "骨肿瘤的第一个动作是拍片，不是解释",
+       "file": "textbooks/04-gushang/11-guanjie-bing-xue/06-第6章-骨肿瘤的第一个动作是拍片，不是解释.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22482,8 +22830,14 @@
       "no": 7,
       "title": "骨量的流失是安静的，骨折是它第一次说话"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "骨量的流失是安静的，骨折是它第一次说话",
+       "file": "textbooks/04-gushang/11-guanjie-bing-xue/07-第7章-骨量的流失是安静的，骨折是它第一次说话.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22497,8 +22851,14 @@
       "no": 8,
       "title": "骨坏死的窗口期，落在 X 线还看不见的那段时间里"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "骨坏死的窗口期，落在 X 线还看不见的那段时间里",
+       "file": "textbooks/04-gushang/11-guanjie-bing-xue/08-第8章-骨坏死的窗口期，落在 X 线还看不见的那段时间里.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22512,8 +22872,14 @@
       "no": 9,
       "title": "骨关节炎与类风湿的治疗方向是相反的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "骨关节炎与类风湿的治疗方向是相反的",
+       "file": "textbooks/04-gushang/11-guanjie-bing-xue/09-第9章-骨关节炎与类风湿的治疗方向是相反的.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22527,8 +22893,14 @@
       "no": 10,
       "title": "畸形不疼，所以它总在没人看着的时候长"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "畸形不疼，所以它总在没人看着的时候长",
+       "file": "textbooks/04-gushang/11-guanjie-bing-xue/10-第10章-畸形不疼，所以它总在没人看着的时候长.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -22542,11 +22914,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -22558,8 +22930,14 @@
       "no": 1,
       "title": "骨量的峰值，三十岁那年就已经写定"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "骨量的峰值，三十岁那年就已经写定",
+       "file": "textbooks/04-gushang/12-guzhishusong-tuibian/01-第1章-骨量的峰值，三十岁那年就已经写定.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22573,8 +22951,14 @@
       "no": 2,
       "title": "一张 T 值报告，回答不了「他会不会骨折」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "一张 T 值报告，回答不了「他会不会骨折」",
+       "file": "textbooks/04-gushang/12-guzhishusong-tuibian/02-第2章-一张 T 值报告，回答不了「他会不会骨折」.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22588,8 +22972,14 @@
       "no": 3,
       "title": "「原发性」是排除出来的，不是默认的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "「原发性」是排除出来的，不是默认的",
+       "file": "textbooks/04-gushang/12-guzhishusong-tuibian/03-第3章-「原发性」是排除出来的，不是默认的.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22603,8 +22993,14 @@
       "no": 4,
       "title": "骨关节炎不是「磨没了」，是整个关节在改建"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "骨关节炎不是「磨没了」，是整个关节在改建",
+       "file": "textbooks/04-gushang/12-guzhishusong-tuibian/04-第4章-骨关节炎不是「磨没了」，是整个关节在改建.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22618,8 +23014,14 @@
       "no": 5,
       "title": "报告上的「退变」，有一半是年龄"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "报告上的「退变」，有一半是年龄",
+       "file": "textbooks/04-gushang/12-guzhishusong-tuibian/05-第5章-报告上的「退变」，有一半是年龄.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22633,8 +23035,14 @@
       "no": 6,
       "title": "抗骨质疏松药不改「骨头的年龄」，只改斜率"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "抗骨质疏松药不改「骨头的年龄」，只改斜率",
+       "file": "textbooks/04-gushang/12-guzhishusong-tuibian/06-第6章-抗骨质疏松药不改「骨头的年龄」，只改斜率.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22648,8 +23056,14 @@
       "no": 7,
       "title": "跌倒不是意外，是一串可以被算出来的事件"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "跌倒不是意外，是一串可以被算出来的事件",
+       "file": "textbooks/04-gushang/12-guzhishusong-tuibian/07-第7章-跌倒不是意外，是一串可以被算出来的事件.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22663,8 +23077,14 @@
       "no": 8,
       "title": "骨质疏松的治疗，多半输在第二年"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "骨质疏松的治疗，多半输在第二年",
+       "file": "textbooks/04-gushang/12-guzhishusong-tuibian/08-第8章-骨质疏松的治疗，多半输在第二年.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -22678,11 +23098,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -22694,8 +23114,14 @@
       "no": 1,
       "title": "整脊的第一道门槛不是手法，是「什么算有效」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "整脊的第一道门槛不是手法，是「什么算有效」",
+       "file": "textbooks/04-gushang/13-zhongyi-zhengji-xue/01-第1章-整脊的第一道门槛不是手法，是「什么算有效」.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22709,8 +23135,14 @@
       "no": 2,
       "title": "脊柱的稳定不是骨头撑住的，是三种组织在互相欠账"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "脊柱的稳定不是骨头撑住的，是三种组织在互相欠账",
+       "file": "textbooks/04-gushang/13-zhongyi-zhengji-xue/02-第2章-脊柱的稳定不是骨头撑住的，是三种组织在互相欠账.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22724,8 +23156,14 @@
       "no": 3,
       "title": "影像的用法是排除禁忌，不是找病因"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "影像的用法是排除禁忌，不是找病因",
+       "file": "textbooks/04-gushang/13-zhongyi-zhengji-xue/03-第3章-影像的用法是排除禁忌，不是找病因.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22739,8 +23177,14 @@
       "no": 4,
       "title": "手法分三层，风险也分三层，两层必须一一对上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "手法分三层，风险也分三层，两层必须一一对上",
+       "file": "textbooks/04-gushang/13-zhongyi-zhengji-xue/04-第4章-手法分三层，风险也分三层，两层必须一一对上.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22754,8 +23198,14 @@
       "no": 5,
       "title": "颈椎不是一段，是两段，风险也在两段之间分"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "颈椎不是一段，是两段，风险也在两段之间分",
+       "file": "textbooks/04-gushang/13-zhongyi-zhengji-xue/05-第5章-颈椎不是一段，是两段，风险也在两段之间分.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22769,8 +23219,14 @@
       "no": 6,
       "title": "胸腰段的手法失误，多半不是瘫，是折"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "胸腰段的手法失误，多半不是瘫，是折",
+       "file": "textbooks/04-gushang/13-zhongyi-zhengji-xue/06-第6章-胸腰段的手法失误，多半不是瘫，是折.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22784,8 +23240,14 @@
       "no": 7,
       "title": "骨盆是地基，但「地基歪了」是最容易被滥用的一句话"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "骨盆是地基，但「地基歪了」是最容易被滥用的一句话",
+       "file": "textbooks/04-gushang/13-zhongyi-zhengji-xue/07-第7章-骨盆是地基，但「地基歪了」是最容易被滥用的一句话.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22799,8 +23261,14 @@
       "no": 8,
       "title": "不良事件不是意外，是可以分类的事件"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "不良事件不是意外，是可以分类的事件",
+       "file": "textbooks/04-gushang/13-zhongyi-zhengji-xue/08-第8章-不良事件不是意外，是可以分类的事件.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -22814,11 +23282,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -22830,8 +23298,14 @@
       "no": 1,
       "title": "支具不治病，它改变的是力的分配"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "支具不治病，它改变的是力的分配",
+       "file": "textbooks/04-gushang/14-kangfu-gongcheng-zhiju/01-第1章-支具不治病，它改变的是力的分配.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22845,8 +23319,14 @@
       "no": 2,
       "title": "分类看约束的方向，材料看它能撑多久"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "分类看约束的方向，材料看它能撑多久",
+       "file": "textbooks/04-gushang/14-kangfu-gongcheng-zhiju/02-第2章-分类看约束的方向，材料看它能撑多久.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22860,8 +23340,14 @@
       "no": 3,
       "title": "脊柱支具靠三点力，不靠把躯干裹紧"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "脊柱支具靠三点力，不靠把躯干裹紧",
+       "file": "textbooks/04-gushang/14-kangfu-gongcheng-zhiju/03-第3章-脊柱支具靠三点力，不靠把躯干裹紧.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22875,8 +23361,14 @@
       "no": 4,
       "title": "手部支具的目标是滑动，不是固定"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "手部支具的目标是滑动，不是固定",
+       "file": "textbooks/04-gushang/14-kangfu-gongcheng-zhiju/04-第4章-手部支具的目标是滑动，不是固定.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22890,8 +23382,14 @@
       "no": 5,
       "title": "下肢支具先回答负重，再回答步态"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "下肢支具先回答负重，再回答步态",
+       "file": "textbooks/04-gushang/14-kangfu-gongcheng-zhiju/05-第5章-下肢支具先回答负重，再回答步态.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22905,8 +23403,14 @@
       "no": 6,
       "title": "鞋垫改变力矩，压力衣改变梯度"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "鞋垫改变力矩，压力衣改变梯度",
+       "file": "textbooks/04-gushang/14-kangfu-gongcheng-zhiju/06-第6章-鞋垫改变力矩，压力衣改变梯度.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22920,8 +23424,14 @@
       "no": 7,
       "title": "辅具的第一判据是使用者能不能自己用"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "辅具的第一判据是使用者能不能自己用",
+       "file": "textbooks/04-gushang/14-kangfu-gongcheng-zhiju/07-第7章-辅具的第一判据是使用者能不能自己用.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22935,8 +23445,14 @@
       "no": 8,
       "title": "适配好不好，皮肤先说话"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "适配好不好，皮肤先说话",
+       "file": "textbooks/04-gushang/14-kangfu-gongcheng-zhiju/08-第8章-适配好不好，皮肤先说话.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -22950,11 +23466,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -22966,8 +23482,14 @@
       "no": 1,
       "title": "评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」",
+       "file": "textbooks/04-gushang/15-gushang-kangfu-pingding/01-第1章-评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22981,8 +23503,14 @@
       "no": 2,
       "title": "角度量得出来，力量量得出来，「够不够用」量不出来"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "角度量得出来，力量量得出来，「够不够用」量不出来",
+       "file": "textbooks/04-gushang/15-gushang-kangfu-pingding/02-第2章-角度量得出来，力量量得出来，「够不够用」量不出来.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -22996,8 +23524,14 @@
       "no": 3,
       "title": "平衡不好的人不是站不住，是他不知道自己正在站不住"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "平衡不好的人不是站不住，是他不知道自己正在站不住",
+       "file": "textbooks/04-gushang/15-gushang-kangfu-pingding/03-第3章-平衡不好的人不是站不住，是他不知道自己正在站不住.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23011,8 +23545,14 @@
       "no": 4,
       "title": "ADL 满分的人，可以完全回不到原来的生活"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "ADL 满分的人，可以完全回不到原来的生活",
+       "file": "textbooks/04-gushang/15-gushang-kangfu-pingding/04-第4章-ADL 满分的人，可以完全回不到原来的生活.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23026,8 +23566,14 @@
       "no": 5,
       "title": "疼痛评分是他给你的一个数，不是他承受的那个量"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "疼痛评分是他给你的一个数，不是他承受的那个量",
+       "file": "textbooks/04-gushang/15-gushang-kangfu-pingding/05-第5章-疼痛评分是他给你的一个数，不是他承受的那个量.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23041,8 +23587,14 @@
       "no": 6,
       "title": "片子上的愈合有时间表，能不能负重没有"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "片子上的愈合有时间表，能不能负重没有",
+       "file": "textbooks/04-gushang/15-gushang-kangfu-pingding/06-第6章-片子上的愈合有时间表，能不能负重没有.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23056,8 +23608,14 @@
       "no": 7,
       "title": "量表不是越全越好，是能测出变化才算有用"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "量表不是越全越好，是能测出变化才算有用",
+       "file": "textbooks/04-gushang/15-gushang-kangfu-pingding/07-第7章-量表不是越全越好，是能测出变化才算有用.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23071,8 +23629,14 @@
       "no": 8,
       "title": "报告是写给三个月后的自己看的，不是写给今天签字的人看的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "报告是写给三个月后的自己看的，不是写给今天签字的人看的",
+       "file": "textbooks/04-gushang/15-gushang-kangfu-pingding/08-第8章-报告是写给三个月后的自己看的，不是写给今天签字的人看的.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }

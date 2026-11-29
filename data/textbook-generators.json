@@ -173,6 +173,72 @@
       "rewriteBlocks": false,
       "layerLabel": "派生底本层",
       "why": "中医国际教育与传播：6 章，由 build_textbook_from_units.py 从 standards/15-zhongyi-guojijiaoyu/units.json 整篇产出（判断层在 textbook-hand.json），--std 15-zhongyi-guojijiaoyu --check 逐字节比对。"
+    },
+    "01-zhongyi-yundong-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "中医运动学：8 章，无独立母本，单元由课程正文切分（正文即底本），由 build_textbook_from_units.py 从 standards/01-zhongyi-yundong-xue/units.json 整篇产出，判断层在 textbook-hand.json，--std 01-zhongyi-yundong-xue --check 逐字节比对。"
+    },
+    "02-yao-shang-jiepou": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "骨伤解剖学：10 章，无独立母本，单元由课程正文切分（正文即底本），由 build_textbook_from_units.py 从 standards/02-yao-shang-jiepou/units.json 整篇产出，判断层在 textbook-hand.json，--std 02-yao-shang-jiepou --check 逐字节比对。"
+    },
+    "04-chuangshang-jijiu-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "创伤急救学：8 章，无独立母本，单元由课程正文切分（正文即底本），由 build_textbook_from_units.py 从 standards/04-chuangshang-jijiu-xue/units.json 整篇产出，判断层在 textbook-hand.json，--std 04-chuangshang-jijiu-xue --check 逐字节比对。"
+    },
+    "05-yundong-yixue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "运动医学与损伤防护：8 章，无独立母本，单元由课程正文切分（正文即底本），由 build_textbook_from_units.py 从 standards/05-yundong-yixue/units.json 整篇产出，判断层在 textbook-hand.json，--std 05-yundong-yixue --check 逐字节比对。"
+    },
+    "10-jizhu-bing-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "脊柱病学：10 章，无独立母本，单元由课程正文切分（正文即底本），由 build_textbook_from_units.py 从 standards/10-jizhu-bing-xue/units.json 整篇产出，判断层在 textbook-hand.json，--std 10-jizhu-bing-xue --check 逐字节比对。"
+    },
+    "11-guanjie-bing-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "关节病学：10 章，无独立母本，单元由课程正文切分（正文即底本），由 build_textbook_from_units.py 从 standards/11-guanjie-bing-xue/units.json 整篇产出，判断层在 textbook-hand.json，--std 11-guanjie-bing-xue --check 逐字节比对。"
+    },
+    "12-guzhishusong-tuibian": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "骨质疏松与退行性疾病：8 章，无独立母本，单元由课程正文切分（正文即底本），由 build_textbook_from_units.py 从 standards/12-guzhishusong-tuibian/units.json 整篇产出，判断层在 textbook-hand.json，--std 12-guzhishusong-tuibian --check 逐字节比对。"
+    },
+    "13-zhongyi-zhengji-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "中医整脊学：8 章，无独立母本，单元由课程正文切分（正文即底本），由 build_textbook_from_units.py 从 standards/13-zhongyi-zhengji-xue/units.json 整篇产出，判断层在 textbook-hand.json，--std 13-zhongyi-zhengji-xue --check 逐字节比对。"
+    },
+    "14-kangfu-gongcheng-zhiju": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "康复工程与支具学：8 章，无独立母本，单元由课程正文切分（正文即底本），由 build_textbook_from_units.py 从 standards/14-kangfu-gongcheng-zhiju/units.json 整篇产出，判断层在 textbook-hand.json，--std 14-kangfu-gongcheng-zhiju --check 逐字节比对。"
+    },
+    "15-gushang-kangfu-pingding": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "派生底本层",
+      "why": "骨伤康复评定：8 章，无独立母本，单元由课程正文切分（正文即底本），由 build_textbook_from_units.py 从 standards/15-gushang-kangfu-pingding/units.json 整篇产出，判断层在 textbook-hand.json，--std 15-gushang-kangfu-pingding --check 逐字节比对。"
+    },
+    "23-zhongcan-xilu-xuandu": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "layerLabel": "源教材正文层",
+      "why": "《医学衷中参西录》选读：母本 265 章 / 534 单元 / 459,728 汉字（简体）；教材 10 章按主题聚合 171 个母本章，章内「底本正文（逐字）」+ 讲义判断 + N.1 出处表；未选入的 94 章在 standards/zhongcan-xilu/selection.json 逐条列明理由。"
     }
   }
 }

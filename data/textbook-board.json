@@ -13,10 +13,10 @@
     "hanziCount": "上述文件 [\\u4e00-\\u9fa5] 字符数"
   },
   "gapBodyStats": {
-    "gapSubjects": 11,
-    "gapWithBody": 11,
-    "gapWithBodyChapters": 96,
-    "gapWithBodyChars": 374897,
+    "gapSubjects": 0,
+    "gapWithBody": 0,
+    "gapWithBodyChapters": 0,
+    "gapWithBodyChars": 0,
     "gapNoBody": 0
   },
   "totals": {
@@ -26,32 +26,32 @@
     "electives": 18,
     "hours": 11547,
     "chaptersTarget": 2169,
-    "textbookSubjects": 178,
-    "baseSubjects": 158,
+    "textbookSubjects": 189,
+    "baseSubjects": 169,
     "extSubjects": 2,
     "hbSubjects": 18,
-    "baseHours": 9207,
+    "baseHours": 9837,
     "extHours": 90,
     "hbHours": 1620,
-    "baseChapters": 2211,
+    "baseChapters": 2307,
     "extChapters": 138,
     "hbChapters": 130,
-    "baseNonWs": 39422755,
+    "baseNonWs": 40449761,
     "extNonWs": 214152,
     "hbNonWs": 236360,
-    "coverageBaseHours": 79.7,
-    "coverageBaseSubjects": 83.6,
-    "textbookHours": 10917,
-    "chapters": 2479,
-    "hanzi": 32664345,
-    "nonWs": 39873267,
-    "metaWords": 33874545,
+    "coverageBaseHours": 85.2,
+    "coverageBaseSubjects": 89.4,
+    "textbookHours": 11547,
+    "chapters": 2575,
+    "hanzi": 33431787,
+    "nonWs": 40900273,
+    "metaWords": 34334273,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
     "registrySubjects": 101,
-    "coverageSubjects": 94.2,
-    "coverageHours": 94.5,
+    "coverageSubjects": 100,
+    "coverageHours": 100,
     "semesters": 10
   },
   "prereqStats": {
@@ -104,7 +104,7 @@
       "subjects": 23,
       "hours": 1458,
       "weekly": 81,
-      "textbooks": 21,
+      "textbooks": 23,
       "depts": 9
     },
     {
@@ -114,7 +114,7 @@
       "subjects": 25,
       "hours": 1593,
       "weekly": 88.5,
-      "textbooks": 23,
+      "textbooks": 25,
       "depts": 9
     },
     {
@@ -134,7 +134,7 @@
       "subjects": 35,
       "hours": 1926,
       "weekly": 107,
-      "textbooks": 31,
+      "textbooks": 35,
       "depts": 8
     },
     {
@@ -144,7 +144,7 @@
       "subjects": 18,
       "hours": 810,
       "weekly": 45,
-      "textbooks": 15,
+      "textbooks": 18,
       "depts": 8
     },
     {
@@ -1196,10 +1196,10 @@
           "bridge": "原文→单元层 / 方证→药物频次与剂量 / 参西→可替换的解释层",
           "textbook": {
             "dir": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 398600,
+            "nonWs": 486875,
             "metaChapters": 10,
             "metaWords": 459728,
             "status": "wip",
@@ -1225,9 +1225,7 @@
             "depth": 4,
             "order": 20
           },
-          "flags": [
-            "no-textbook"
-          ]
+          "flags": []
         },
         {
           "dept": "01-zhongyi",
@@ -2286,10 +2284,10 @@
           "bridge": "原文→单元层 / 方证→药物频次与剂量 / 参西→可替换的解释层",
           "textbook": {
             "dir": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 398600,
+            "nonWs": 486875,
             "metaChapters": 10,
             "metaWords": 459728,
             "status": "wip",
@@ -2315,9 +2313,7 @@
             "depth": 4,
             "order": 20
           },
-          "flags": [
-            "no-textbook"
-          ]
+          "flags": []
         },
         {
           "dept": "01-zhongyi",
@@ -2853,7 +2849,7 @@
           "count": 4,
           "hours": 144,
           "weekly": 8,
-          "textbooks": 3,
+          "textbooks": 4,
           "subjects": [
             {
               "order": 18,
@@ -2909,7 +2905,7 @@
               },
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "wip",
               "origin": "base",
               "prereqCount": 2,
@@ -3002,26 +2998,26 @@
         "electives": 5,
         "hours": 1458,
         "chaptersTarget": 291,
-        "textbookSubjects": 22,
-        "baseSubjects": 20,
+        "textbookSubjects": 23,
+        "baseSubjects": 21,
         "extSubjects": 0,
         "hbSubjects": 2,
-        "baseHours": 1242,
+        "baseHours": 1278,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 274,
+        "baseChapters": 284,
         "extChapters": 0,
         "hbChapters": 34,
-        "baseNonWs": 8018282,
+        "baseNonWs": 8505157,
         "extNonWs": 0,
         "hbNonWs": 53873,
-        "coverageBaseHours": 85.2,
-        "textbookHours": 1422,
-        "chapters": 308,
-        "hanzi": 5959520,
-        "nonWs": 8072155,
-        "coverageSubjects": 95.7,
-        "coverageHours": 97.5,
+        "coverageBaseHours": 87.7,
+        "textbookHours": 1458,
+        "chapters": 318,
+        "hanzi": 6358120,
+        "nonWs": 8559030,
+        "coverageSubjects": 100,
+        "coverageHours": 100,
         "semesterSpan": "1–10",
         "peakWeekly": 14,
         "peakSemester": 5
@@ -8274,10 +8270,10 @@
           "bridge": "导引术式→动作序列 / 运动学参数→运动捕捉",
           "textbook": {
             "dir": "textbooks/04-gushang/01-zhongyi-yundong-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 33112,
+            "nonWs": 49286,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -8301,7 +8297,7 @@
             "order": 2
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -8320,10 +8316,10 @@
           "bridge": "断层解剖→三维重建 / 定位→坐标系变换",
           "textbook": {
             "dir": "textbooks/04-gushang/02-yao-shang-jiepou",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 43997,
+            "nonWs": 63128,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -8346,7 +8342,7 @@
             "order": 1
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -8415,10 +8411,10 @@
           "bridge": "创伤评分→风险分层 / 急救流程→决策树",
           "textbook": {
             "dir": "textbooks/04-gushang/04-chuangshang-jijiu-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 34139,
+            "nonWs": 51055,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -8442,7 +8438,7 @@
             "order": 4
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -8461,10 +8457,10 @@
           "bridge": "损伤预测→幸存分析 / 负荷管理→时序模型",
           "textbook": {
             "dir": "textbooks/04-gushang/05-yundong-yixue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 31954,
+            "nonWs": 47026,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -8488,7 +8484,7 @@
             "order": 5
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -8708,10 +8704,10 @@
           "bridge": "脊柱曲度→几何测量 / 退变分级→有序回归",
           "textbook": {
             "dir": "textbooks/04-gushang/10-jizhu-bing-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 39160,
+            "nonWs": 57140,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -8735,7 +8731,7 @@
             "order": 11
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -8754,10 +8750,10 @@
           "bridge": "关节间隙→自动测量 / 炎症活动度→影像组学",
           "textbook": {
             "dir": "textbooks/04-gushang/11-guanjie-bing-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 44112,
+            "nonWs": 63089,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -8781,7 +8777,7 @@
             "order": 12
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -8800,10 +8796,10 @@
           "bridge": "骨密度→回归预测 / 骨折风险→FRAX 类模型",
           "textbook": {
             "dir": "textbooks/04-gushang/12-guzhishusong-tuibian",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 34722,
+            "nonWs": 50320,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -8827,7 +8823,7 @@
             "order": 10
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -8846,10 +8842,10 @@
           "bridge": "脊柱序列→姿态估计 / 调整方案→规划算法",
           "textbook": {
             "dir": "textbooks/04-gushang/13-zhongyi-zhengji-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 34845,
+            "nonWs": 51646,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -8873,7 +8869,7 @@
             "order": 13
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -8892,10 +8888,10 @@
           "bridge": "支具设计→参数化建模 / 3D 打印→增材制造流程",
           "textbook": {
             "dir": "textbooks/04-gushang/14-kangfu-gongcheng-zhiju",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 37863,
+            "nonWs": 54595,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -8919,7 +8915,7 @@
             "order": 14
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -8938,10 +8934,10 @@
           "bridge": "评定量表→信效度分析 / 康复进度→增长曲线模型",
           "textbook": {
             "dir": "textbooks/04-gushang/15-gushang-kangfu-pingding",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 34938,
+            "nonWs": 52846,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -8965,7 +8961,7 @@
             "order": 15
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9075,10 +9071,10 @@
           "bridge": "断层解剖→三维重建 / 定位→坐标系变换",
           "textbook": {
             "dir": "textbooks/04-gushang/02-yao-shang-jiepou",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 43997,
+            "nonWs": 63128,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -9101,7 +9097,7 @@
             "order": 1
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9120,10 +9116,10 @@
           "bridge": "导引术式→动作序列 / 运动学参数→运动捕捉",
           "textbook": {
             "dir": "textbooks/04-gushang/01-zhongyi-yundong-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 33112,
+            "nonWs": 49286,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -9147,7 +9143,7 @@
             "order": 2
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9216,10 +9212,10 @@
           "bridge": "创伤评分→风险分层 / 急救流程→决策树",
           "textbook": {
             "dir": "textbooks/04-gushang/04-chuangshang-jijiu-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 34139,
+            "nonWs": 51055,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -9243,7 +9239,7 @@
             "order": 4
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9262,10 +9258,10 @@
           "bridge": "损伤预测→幸存分析 / 负荷管理→时序模型",
           "textbook": {
             "dir": "textbooks/04-gushang/05-yundong-yixue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 31954,
+            "nonWs": 47026,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -9289,7 +9285,7 @@
             "order": 5
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9509,10 +9505,10 @@
           "bridge": "骨密度→回归预测 / 骨折风险→FRAX 类模型",
           "textbook": {
             "dir": "textbooks/04-gushang/12-guzhishusong-tuibian",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 34722,
+            "nonWs": 50320,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -9536,7 +9532,7 @@
             "order": 10
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9555,10 +9551,10 @@
           "bridge": "脊柱曲度→几何测量 / 退变分级→有序回归",
           "textbook": {
             "dir": "textbooks/04-gushang/10-jizhu-bing-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 39160,
+            "nonWs": 57140,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -9582,7 +9578,7 @@
             "order": 11
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9601,10 +9597,10 @@
           "bridge": "关节间隙→自动测量 / 炎症活动度→影像组学",
           "textbook": {
             "dir": "textbooks/04-gushang/11-guanjie-bing-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 44112,
+            "nonWs": 63089,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -9628,7 +9624,7 @@
             "order": 12
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9647,10 +9643,10 @@
           "bridge": "脊柱序列→姿态估计 / 调整方案→规划算法",
           "textbook": {
             "dir": "textbooks/04-gushang/13-zhongyi-zhengji-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 34845,
+            "nonWs": 51646,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -9674,7 +9670,7 @@
             "order": 13
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9693,10 +9689,10 @@
           "bridge": "支具设计→参数化建模 / 3D 打印→增材制造流程",
           "textbook": {
             "dir": "textbooks/04-gushang/14-kangfu-gongcheng-zhiju",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 37863,
+            "nonWs": 54595,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -9720,7 +9716,7 @@
             "order": 14
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9739,10 +9735,10 @@
           "bridge": "评定量表→信效度分析 / 康复进度→增长曲线模型",
           "textbook": {
             "dir": "textbooks/04-gushang/15-gushang-kangfu-pingding",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 34938,
+            "nonWs": 52846,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -9766,7 +9762,7 @@
             "order": 15
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -9868,7 +9864,7 @@
           "count": 2,
           "hours": 126,
           "weekly": 7,
-          "textbooks": 0,
+          "textbooks": 2,
           "subjects": [
             {
               "order": 1,
@@ -9881,7 +9877,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -9898,7 +9894,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -9914,7 +9910,7 @@
           "count": 3,
           "hours": 180,
           "weekly": 10,
-          "textbooks": 1,
+          "textbooks": 3,
           "subjects": [
             {
               "order": 3,
@@ -9944,7 +9940,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -9961,7 +9957,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -10057,7 +10053,7 @@
           "count": 4,
           "hours": 252,
           "weekly": 14,
-          "textbooks": 0,
+          "textbooks": 4,
           "subjects": [
             {
               "order": 10,
@@ -10070,7 +10066,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -10087,7 +10083,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -10104,7 +10100,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -10121,7 +10117,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -10137,7 +10133,7 @@
           "count": 2,
           "hours": 108,
           "weekly": 6,
-          "textbooks": 0,
+          "textbooks": 2,
           "subjects": [
             {
               "order": 14,
@@ -10150,7 +10146,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -10167,7 +10163,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -10240,26 +10236,26 @@
         "electives": 0,
         "hours": 1152,
         "chaptersTarget": 150,
-        "textbookSubjects": 7,
-        "baseSubjects": 5,
+        "textbookSubjects": 17,
+        "baseSubjects": 15,
         "extSubjects": 0,
         "hbSubjects": 2,
-        "baseHours": 378,
+        "baseHours": 972,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 59,
+        "baseChapters": 145,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 994453,
+        "baseNonWs": 1534584,
         "extNonWs": 0,
         "hbNonWs": 23153,
-        "coverageBaseHours": 32.8,
-        "textbookHours": 558,
-        "chapters": 71,
-        "hanzi": 847045,
-        "nonWs": 1017606,
-        "coverageSubjects": 41.2,
-        "coverageHours": 48.4,
+        "coverageBaseHours": 84.4,
+        "textbookHours": 1152,
+        "chapters": 157,
+        "hanzi": 1215887,
+        "nonWs": 1557737,
+        "coverageSubjects": 100,
+        "coverageHours": 100,
         "semesterSpan": "4–10",
         "peakWeekly": 17,
         "peakSemester": 6
@@ -22984,20 +22980,7 @@
       "slug": "01-zhongyi",
       "title": "中医系",
       "icon": "☯️",
-      "missing": [
-        {
-          "slug": "23-zhongcan-xilu-xuandu",
-          "title": "医学衷中参西录选读",
-          "type": "Reference",
-          "semester": 8,
-          "hours": 36,
-          "body": {
-            "chapters": 10,
-            "chars": 47960
-          },
-          "note": "教学章已有正文（10 章 / 4.8 万字），未接教材出版线"
-        }
-      ]
+      "missing": []
     },
     {
       "slug": "02-zhongyao",
@@ -23015,128 +22998,7 @@
       "slug": "04-gushang",
       "title": "骨伤系",
       "icon": "🦴",
-      "missing": [
-        {
-          "slug": "01-zhongyi-yundong-xue",
-          "title": "中医运动学",
-          "type": "Core",
-          "semester": 4,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 30380
-          },
-          "note": "教学章已有正文（8 章 / 3.0 万字），未接教材出版线"
-        },
-        {
-          "slug": "02-yao-shang-jiepou",
-          "title": "骨伤解剖学",
-          "type": "Core",
-          "semester": 4,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 40535
-          },
-          "note": "教学章已有正文（10 章 / 4.1 万字），未接教材出版线"
-        },
-        {
-          "slug": "04-chuangshang-jijiu-xue",
-          "title": "创伤急救学",
-          "type": "Clinic",
-          "semester": 5,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 31199
-          },
-          "note": "教学章已有正文（8 章 / 3.1 万字），未接教材出版线"
-        },
-        {
-          "slug": "05-yundong-yixue",
-          "title": "运动医学与损伤防护",
-          "type": "Build",
-          "semester": 5,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 28445
-          },
-          "note": "教学章已有正文（8 章 / 2.8 万字），未接教材出版线"
-        },
-        {
-          "slug": "10-jizhu-bing-xue",
-          "title": "脊柱病学",
-          "type": "Clinic",
-          "semester": 7,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 34537
-          },
-          "note": "教学章已有正文（10 章 / 3.5 万字），未接教材出版线"
-        },
-        {
-          "slug": "11-guanjie-bing-xue",
-          "title": "关节病学",
-          "type": "Clinic",
-          "semester": 7,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 40437
-          },
-          "note": "教学章已有正文（10 章 / 4.0 万字），未接教材出版线"
-        },
-        {
-          "slug": "12-guzhishusong-tuibian",
-          "title": "骨质疏松与退行性疾病",
-          "type": "Build",
-          "semester": 7,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 31522
-          },
-          "note": "教学章已有正文（8 章 / 3.2 万字），未接教材出版线"
-        },
-        {
-          "slug": "13-zhongyi-zhengji-xue",
-          "title": "中医整脊学",
-          "type": "Clinic",
-          "semester": 7,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 30533
-          },
-          "note": "教学章已有正文（8 章 / 3.1 万字），未接教材出版线"
-        },
-        {
-          "slug": "14-kangfu-gongcheng-zhiju",
-          "title": "康复工程与支具学",
-          "type": "Build",
-          "semester": 8,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 31605
-          },
-          "note": "教学章已有正文（8 章 / 3.2 万字），未接教材出版线"
-        },
-        {
-          "slug": "15-gushang-kangfu-pingding",
-          "title": "骨伤康复评定",
-          "type": "Build",
-          "semester": 8,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 27744
-          },
-          "note": "教学章已有正文（8 章 / 2.8 万字），未接教材出版线"
-        }
-      ]
+      "missing": []
     },
     {
       "slug": "05-huli",
@@ -23292,6 +23154,86 @@
         "meta-disk-mismatch"
       ],
       "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "04-gushang/01-zhongyi-yundong-xue",
+      "title": "中医运动学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "04-gushang/02-yao-shang-jiepou",
+      "title": "骨伤解剖学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "04-gushang/04-chuangshang-jijiu-xue",
+      "title": "创伤急救学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "04-gushang/05-yundong-yixue",
+      "title": "运动医学与损伤防护",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "04-gushang/10-jizhu-bing-xue",
+      "title": "脊柱病学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "04-gushang/11-guanjie-bing-xue",
+      "title": "关节病学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "04-gushang/12-guzhishusong-tuibian",
+      "title": "骨质疏松与退行性疾病",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "04-gushang/13-zhongyi-zhengji-xue",
+      "title": "中医整脊学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "04-gushang/14-kangfu-gongcheng-zhiju",
+      "title": "康复工程与支具学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "04-gushang/15-gushang-kangfu-pingding",
+      "title": "骨伤康复评定",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
     },
     {
       "slug": "05-huli/02-jichu-huli-xue",
@@ -23514,10 +23456,10 @@
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
-    "diskChapters": 2479,
-    "diskHanzi": 32664345,
+    "diskChapters": 2575,
+    "diskHanzi": 33431787,
     "registryFiles": 100,
-    "subjectsWithoutTextbook": 11,
+    "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []
   }
 }

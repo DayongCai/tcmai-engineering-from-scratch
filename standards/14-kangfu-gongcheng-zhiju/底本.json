@@ -1,0 +1,63 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 8,
+  "units": 40,
+  "hanzi": 18491
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "支具不治病，它改变的是力的分配",
+   "units": 5,
+   "hanzi": 2621
+  },
+  {
+   "no": 2,
+   "title": "分类看约束的方向，材料看它能撑多久",
+   "units": 5,
+   "hanzi": 2551
+  },
+  {
+   "no": 3,
+   "title": "脊柱支具靠三点力，不靠把躯干裹紧",
+   "units": 5,
+   "hanzi": 2258
+  },
+  {
+   "no": 4,
+   "title": "手部支具的目标是滑动，不是固定",
+   "units": 5,
+   "hanzi": 2342
+  },
+  {
+   "no": 5,
+   "title": "下肢支具先回答负重，再回答步态",
+   "units": 5,
+   "hanzi": 2234
+  },
+  {
+   "no": 6,
+   "title": "鞋垫改变力矩，压力衣改变梯度",
+   "units": 5,
+   "hanzi": 2210
+  },
+  {
+   "no": 7,
+   "title": "辅具的第一判据是使用者能不能自己用",
+   "units": 5,
+   "hanzi": 2118
+  },
+  {
+   "no": 8,
+   "title": "适配好不好，皮肤先说话",
+   "units": 5,
+   "hanzi": 2157
+  }
+ ]
+}

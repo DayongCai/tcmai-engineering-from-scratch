@@ -1,0 +1,63 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 8,
+  "units": 54,
+  "hanzi": 15459
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」",
+   "units": 6,
+   "hanzi": 2075
+  },
+  {
+   "no": 2,
+   "title": "角度量得出来，力量量得出来，「够不够用」量不出来",
+   "units": 7,
+   "hanzi": 1919
+  },
+  {
+   "no": 3,
+   "title": "平衡不好的人不是站不住，是他不知道自己正在站不住",
+   "units": 7,
+   "hanzi": 1864
+  },
+  {
+   "no": 4,
+   "title": "ADL 满分的人，可以完全回不到原来的生活",
+   "units": 7,
+   "hanzi": 1985
+  },
+  {
+   "no": 5,
+   "title": "疼痛评分是他给你的一个数，不是他承受的那个量",
+   "units": 7,
+   "hanzi": 1870
+  },
+  {
+   "no": 6,
+   "title": "片子上的愈合有时间表，能不能负重没有",
+   "units": 6,
+   "hanzi": 1911
+  },
+  {
+   "no": 7,
+   "title": "量表不是越全越好，是能测出变化才算有用",
+   "units": 7,
+   "hanzi": 1909
+  },
+  {
+   "no": 8,
+   "title": "报告是写给三个月后的自己看的，不是写给今天签字的人看的",
+   "units": 7,
+   "hanzi": 1926
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "$generated": "python scratch/mk_units_from_docs.py",
+ "note": "无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。",
+ "source": {
+  "type": "派生",
+  "from": "departments/04-gushang/01-zhongyi-yundong-xue/chapters/*/docs/zh.md"
+ },
+ "counts": {
+  "chapters": 8,
+  "units": 41,
+  "hanzi": 17637
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "导引能进医书，靠的不是古老，是能被开出方",
+   "units": 4,
+   "hanzi": 2176
+  },
+  {
+   "no": 2,
+   "title": "运动调的不是肌肉，是气机的升降出入",
+   "units": 5,
+   "hanzi": 2068
+  },
+  {
+   "no": 3,
+   "title": "体能不是六项指标的并列，是一条有先后的链",
+   "units": 5,
+   "hanzi": 2139
+  },
+  {
+   "no": 4,
+   "title": "处方的完整性不在功法选得对不对，在停的条件写没写",
+   "units": 5,
+   "hanzi": 2177
+  },
+  {
+   "no": 5,
+   "title": "柔韧不是拉得越开越好，是关节在该动的地方动、该稳的地方稳",
+   "units": 5,
+   "hanzi": 2092
+  },
+  {
+   "no": 6,
+   "title": "力量练的是能不能做，耐力练的是能做多久",
+   "units": 6,
+   "hanzi": 2213
+  },
+  {
+   "no": 7,
+   "title": "跌倒不是意外，是一次没通过的压力测试",
+   "units": 5,
+   "hanzi": 2101
+  },
+  {
+   "no": 8,
+   "title": "损伤处理的第一件事不是止痛，是判断这能不能由你处理",
+   "units": 6,
+   "hanzi": 2671
+  }
+ ]
+}
