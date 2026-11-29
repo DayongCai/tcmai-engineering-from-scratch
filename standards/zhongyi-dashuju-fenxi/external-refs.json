@@ -1,0 +1,242 @@
+{
+ "$generated": "python scratch/mk_external_refs.py",
+ "note": "外源参考：只作逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
+ "book": "weisheng-tongjixue",
+ "bookTitle": "卫生统计学",
+ "unitsPath": "standards/external-books/weisheng-tongjixue/units.json",
+ "excerptHanzi": 600,
+ "chapters": {
+  "1": {
+   "srcChapters": [
+    2
+   ],
+   "picks": [
+    {
+     "srcChapter": 2,
+     "chapterTitle": "02 数据的搜集、整理与统计图表",
+     "unit": "2.2.1.2",
+     "locator": "外源·卫生统计学·第2章·2.1.2",
+     "title": "数据来源与类型"
+    },
+    {
+     "srcChapter": 2,
+     "chapterTitle": "02 数据的搜集、整理与统计图表",
+     "unit": "2.2.1.3",
+     "locator": "外源·卫生统计学·第2章·2.1.3",
+     "title": "抽样方法"
+    },
+    {
+     "srcChapter": 2,
+     "chapterTitle": "02 数据的搜集、整理与统计图表",
+     "unit": "2.2.2.1",
+     "locator": "外源·卫生统计学·第2章·2.2.1",
+     "title": "数据核查与整理"
+    }
+   ]
+  },
+  "2": {
+   "srcChapters": [
+    3,
+    4
+   ],
+   "picks": [
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 集中趋势与离散程度的描述",
+     "unit": "3.3.1.2",
+     "locator": "外源·卫生统计学·第3章·3.1.2",
+     "title": "几何均数"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 集中趋势与离散程度的描述",
+     "unit": "3.3.1.3",
+     "locator": "外源·卫生统计学·第3章·3.1.3",
+     "title": "中位数与百分位数"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 集中趋势与离散程度的描述",
+     "unit": "3.3.2.1",
+     "locator": "外源·卫生统计学·第3章·3.2.1",
+     "title": "极差与四分位数间距"
+    }
+   ]
+  },
+  "3": {
+   "srcChapters": [
+    5,
+    6
+   ],
+   "picks": [
+    {
+     "srcChapter": 5,
+     "chapterTitle": "05 抽样误差与参数估计",
+     "unit": "5.5.1.2",
+     "locator": "外源·卫生统计学·第5章·5.1.2",
+     "title": "均数的标准误"
+    },
+    {
+     "srcChapter": 5,
+     "chapterTitle": "05 抽样误差与参数估计",
+     "unit": "5.5.1.3",
+     "locator": "外源·卫生统计学·第5章·5.1.3",
+     "title": "频率的标准误"
+    },
+    {
+     "srcChapter": 5,
+     "chapterTitle": "05 抽样误差与参数估计",
+     "unit": "5.5.2.1",
+     "locator": "外源·卫生统计学·第5章·5.2.1",
+     "title": "t分布的概念与特征"
+    }
+   ]
+  },
+  "4": {
+   "srcChapters": [
+    7,
+    8
+   ],
+   "picks": [
+    {
+     "srcChapter": 7,
+     "chapterTitle": "07 t检验与方差分析基础",
+     "unit": "7.7.1.2",
+     "locator": "外源·卫生统计学·第7章·7.1.2",
+     "title": "配对设计资料比较"
+    },
+    {
+     "srcChapter": 7,
+     "chapterTitle": "07 t检验与方差分析基础",
+     "unit": "7.7.1.3",
+     "locator": "外源·卫生统计学·第7章·7.1.3",
+     "title": "成组设计两样本均数比较"
+    },
+    {
+     "srcChapter": 7,
+     "chapterTitle": "07 t检验与方差分析基础",
+     "unit": "7.7.2.1",
+     "locator": "外源·卫生统计学·第7章·7.2.1",
+     "title": "方差齐性检验"
+    }
+   ]
+  },
+  "5": {
+   "srcChapters": [
+    9,
+    10
+   ],
+   "picks": [
+    {
+     "srcChapter": 9,
+     "chapterTitle": "09 非参数检验",
+     "unit": "9.9.1.2",
+     "locator": "外源·卫生统计学·第9章·9.1.2",
+     "title": "参数检验与非参数检验的选择"
+    },
+    {
+     "srcChapter": 9,
+     "chapterTitle": "09 非参数检验",
+     "unit": "9.9.1.3",
+     "locator": "外源·卫生统计学·第9章·9.1.3",
+     "title": "秩次的形成规则"
+    },
+    {
+     "srcChapter": 9,
+     "chapterTitle": "09 非参数检验",
+     "unit": "9.9.2.1",
+     "locator": "外源·卫生统计学·第9章·9.2.1",
+     "title": "配对设计资料的符号秩和检验"
+    }
+   ]
+  },
+  "6": {
+   "srcChapters": [
+    11,
+    12
+   ],
+   "picks": [
+    {
+     "srcChapter": 11,
+     "chapterTitle": "11 多重线性回归与logistic回归",
+     "unit": "11.11.1.2",
+     "locator": "外源·卫生统计学·第11章·11.1.2",
+     "title": "自变量的筛选"
+    },
+    {
+     "srcChapter": 11,
+     "chapterTitle": "11 多重线性回归与logistic回归",
+     "unit": "11.11.1.3",
+     "locator": "外源·卫生统计学·第11章·11.1.3",
+     "title": "多重共线性"
+    },
+    {
+     "srcChapter": 11,
+     "chapterTitle": "11 多重线性回归与logistic回归",
+     "unit": "11.11.2.1",
+     "locator": "外源·卫生统计学·第11章·11.2.1",
+     "title": "残差分析"
+    }
+   ]
+  },
+  "7": {
+   "srcChapters": [
+    13,
+    14
+   ],
+   "picks": [
+    {
+     "srcChapter": 13,
+     "chapterTitle": "13 实验设计与临床研究设计",
+     "unit": "13.13.1.2",
+     "locator": "外源·卫生统计学·第13章·13.1.2",
+     "title": "随机化"
+    },
+    {
+     "srcChapter": 13,
+     "chapterTitle": "13 实验设计与临床研究设计",
+     "unit": "13.13.1.3",
+     "locator": "外源·卫生统计学·第13章·13.1.3",
+     "title": "重复与盲法"
+    },
+    {
+     "srcChapter": 13,
+     "chapterTitle": "13 实验设计与临床研究设计",
+     "unit": "13.13.2.1",
+     "locator": "外源·卫生统计学·第13章·13.2.1",
+     "title": "完全随机设计"
+    }
+   ]
+  },
+  "8": {
+   "srcChapters": [
+    15,
+    17,
+    18
+   ],
+   "picks": [
+    {
+     "srcChapter": 15,
+     "chapterTitle": "15 卫生服务与健康统计",
+     "unit": "15.15.1.2",
+     "locator": "外源·卫生统计学·第15章·15.1.2",
+     "title": "常用健康状况指标"
+    },
+    {
+     "srcChapter": 15,
+     "chapterTitle": "15 卫生服务与健康统计",
+     "unit": "15.15.1.3",
+     "locator": "外源·卫生统计学·第15章·15.1.3",
+     "title": "生命质量评价"
+    },
+    {
+     "srcChapter": 15,
+     "chapterTitle": "15 卫生服务与健康统计",
+     "unit": "15.15.2.1",
+     "locator": "外源·卫生统计学·第15章·15.2.1",
+     "title": "卫生服务需要、需求与利用"
+    }
+   ]
+  }
+ }
+}

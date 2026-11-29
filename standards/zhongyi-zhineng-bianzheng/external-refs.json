@@ -1,0 +1,154 @@
+{
+ "$generated": "python scratch/mk_external_refs.py",
+ "note": "外源参考：只作逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
+ "book": "liuxingbingxue",
+ "bookTitle": "流行病学",
+ "unitsPath": "standards/external-books/liuxingbingxue/units.json",
+ "excerptHanzi": 600,
+ "chapters": {
+  "2": {
+   "srcChapters": [
+    3,
+    13
+   ],
+   "picks": [
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.1.2",
+     "locator": "外源·流行病学·第3章·3.1.2",
+     "title": "抽样方法与样本量思路"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.1.3",
+     "locator": "外源·流行病学·第3章·3.1.3",
+     "title": "实施与质量控制"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.2.1",
+     "locator": "外源·流行病学·第3章·3.2.1",
+     "title": "筛检的目的与实施原则"
+    }
+   ]
+  },
+  "4": {
+   "srcChapters": [
+    3
+   ],
+   "picks": [
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.1.2",
+     "locator": "外源·流行病学·第3章·3.1.2",
+     "title": "抽样方法与样本量思路"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.1.3",
+     "locator": "外源·流行病学·第3章·3.1.3",
+     "title": "实施与质量控制"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.2.1",
+     "locator": "外源·流行病学·第3章·3.2.1",
+     "title": "筛检的目的与实施原则"
+    }
+   ]
+  },
+  "7": {
+   "srcChapters": [
+    3,
+    11,
+    16
+   ],
+   "picks": [
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.1.2",
+     "locator": "外源·流行病学·第3章·3.1.2",
+     "title": "抽样方法与样本量思路"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.1.3",
+     "locator": "外源·流行病学·第3章·3.1.3",
+     "title": "实施与质量控制"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.2.1",
+     "locator": "外源·流行病学·第3章·3.2.1",
+     "title": "筛检的目的与实施原则"
+    }
+   ]
+  },
+  "8": {
+   "srcChapters": [
+    3
+   ],
+   "picks": [
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.1.2",
+     "locator": "外源·流行病学·第3章·3.1.2",
+     "title": "抽样方法与样本量思路"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.1.3",
+     "locator": "外源·流行病学·第3章·3.1.3",
+     "title": "实施与质量控制"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 现况调查与筛检",
+     "unit": "3.3.2.1",
+     "locator": "外源·流行病学·第3章·3.2.1",
+     "title": "筛检的目的与实施原则"
+    }
+   ]
+  },
+  "10": {
+   "srcChapters": [
+    6,
+    10
+   ],
+   "picks": [
+    {
+     "srcChapter": 6,
+     "chapterTitle": "06 实验流行病学",
+     "unit": "6.6.1.2",
+     "locator": "外源·流行病学·第6章·6.1.2",
+     "title": "设计与随机化"
+    },
+    {
+     "srcChapter": 6,
+     "chapterTitle": "06 实验流行病学",
+     "unit": "6.6.1.3",
+     "locator": "外源·流行病学·第6章·6.1.3",
+     "title": "盲法与安慰剂对照"
+    },
+    {
+     "srcChapter": 6,
+     "chapterTitle": "06 实验流行病学",
+     "unit": "6.6.2.1",
+     "locator": "外源·流行病学·第6章·6.2.1",
+     "title": "研究方案与注册"
+    }
+   ]
+  }
+ }
+}

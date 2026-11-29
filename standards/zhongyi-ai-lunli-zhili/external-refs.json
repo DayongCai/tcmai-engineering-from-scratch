@@ -1,0 +1,210 @@
+{
+ "$generated": "python scratch/mk_external_refs.py",
+ "note": "外源参考：只作逐字摘录附在教材章后，不参与底本与判断层；未列出的章表示无对口外源。",
+ "book": "yixue-lunlixue",
+ "bookTitle": "医学伦理学",
+ "unitsPath": "standards/external-books/yixue-lunlixue/units.json",
+ "excerptHanzi": 600,
+ "chapters": {
+  "1": {
+   "srcChapters": [
+    1,
+    2
+   ],
+   "picks": [
+    {
+     "srcChapter": 1,
+     "chapterTitle": "01 医学伦理学概述",
+     "unit": "1.1.1.2",
+     "locator": "外源·医学伦理学·第1章·1.1.2",
+     "title": "医学伦理学的研究内容"
+    },
+    {
+     "srcChapter": 1,
+     "chapterTitle": "01 医学伦理学概述",
+     "unit": "1.1.1.3",
+     "locator": "外源·医学伦理学·第1章·1.1.3",
+     "title": "医学伦理学与相关学科"
+    },
+    {
+     "srcChapter": 1,
+     "chapterTitle": "01 医学伦理学概述",
+     "unit": "1.1.2.1",
+     "locator": "外源·医学伦理学·第1章·1.2.1",
+     "title": "古代医学伦理思想"
+    }
+   ]
+  },
+  "2": {
+   "srcChapters": [
+    3,
+    16
+   ],
+   "picks": [
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 医学伦理学的基本原则与规范",
+     "unit": "3.3.1.2",
+     "locator": "外源·医学伦理学·第3章·3.1.2",
+     "title": "自主与自主能力的判断类别"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 医学伦理学的基本原则与规范",
+     "unit": "3.3.1.3",
+     "locator": "外源·医学伦理学·第3章·3.1.3",
+     "title": "尊重原则的实现要求"
+    },
+    {
+     "srcChapter": 3,
+     "chapterTitle": "03 医学伦理学的基本原则与规范",
+     "unit": "3.3.2.1",
+     "locator": "外源·医学伦理学·第3章·3.2.1",
+     "title": "不伤害原则的含义"
+    }
+   ]
+  },
+  "3": {
+   "srcChapters": [
+    10,
+    16
+   ],
+   "picks": [
+    {
+     "srcChapter": 10,
+     "chapterTitle": "10 人体研究伦理",
+     "unit": "10.10.1.2",
+     "locator": "外源·医学伦理学·第10章·10.1.2",
+     "title": "知情同意的要素与程序"
+    },
+    {
+     "srcChapter": 10,
+     "chapterTitle": "10 人体研究伦理",
+     "unit": "10.10.1.3",
+     "locator": "外源·医学伦理学·第10章·10.1.3",
+     "title": "免于同意的情形与限制"
+    },
+    {
+     "srcChapter": 10,
+     "chapterTitle": "10 人体研究伦理",
+     "unit": "10.10.2.1",
+     "locator": "外源·医学伦理学·第10章·10.2.1",
+     "title": "研究方案的伦理要求"
+    }
+   ]
+  },
+  "4": {
+   "srcChapters": [
+    10
+   ],
+   "picks": [
+    {
+     "srcChapter": 10,
+     "chapterTitle": "10 人体研究伦理",
+     "unit": "10.10.1.2",
+     "locator": "外源·医学伦理学·第10章·10.1.2",
+     "title": "知情同意的要素与程序"
+    },
+    {
+     "srcChapter": 10,
+     "chapterTitle": "10 人体研究伦理",
+     "unit": "10.10.1.3",
+     "locator": "外源·医学伦理学·第10章·10.1.3",
+     "title": "免于同意的情形与限制"
+    },
+    {
+     "srcChapter": 10,
+     "chapterTitle": "10 人体研究伦理",
+     "unit": "10.10.2.1",
+     "locator": "外源·医学伦理学·第10章·10.2.1",
+     "title": "研究方案的伦理要求"
+    }
+   ]
+  },
+  "5": {
+   "srcChapters": [
+    11
+   ],
+   "picks": [
+    {
+     "srcChapter": 11,
+     "chapterTitle": "11 公共卫生与健康治理伦理",
+     "unit": "11.11.1.2",
+     "locator": "外源·医学伦理学·第11章·11.1.2",
+     "title": "干预措施的比例原则"
+    },
+    {
+     "srcChapter": 11,
+     "chapterTitle": "11 公共卫生与健康治理伦理",
+     "unit": "11.11.1.3",
+     "locator": "外源·医学伦理学·第11章·11.1.3",
+     "title": "个体权利与公共利益的平衡"
+    },
+    {
+     "srcChapter": 11,
+     "chapterTitle": "11 公共卫生与健康治理伦理",
+     "unit": "11.11.2.1",
+     "locator": "外源·医学伦理学·第11章·11.2.1",
+     "title": "健康促进的伦理要求"
+    }
+   ]
+  },
+  "7": {
+   "srcChapters": [
+    17
+   ],
+   "picks": [
+    {
+     "srcChapter": 17,
+     "chapterTitle": "17 医学科研诚信与学术伦理",
+     "unit": "17.17.1.2",
+     "locator": "外源·医学伦理学·第17章·17.1.2",
+     "title": "真实与可重复的要求"
+    },
+    {
+     "srcChapter": 17,
+     "chapterTitle": "17 医学科研诚信与学术伦理",
+     "unit": "17.17.1.3",
+     "locator": "外源·医学伦理学·第17章·17.1.3",
+     "title": "科研诚信与伦理的关系"
+    },
+    {
+     "srcChapter": 17,
+     "chapterTitle": "17 医学科研诚信与学术伦理",
+     "unit": "17.17.2.1",
+     "locator": "外源·医学伦理学·第17章·17.2.1",
+     "title": "署名的原则与要求"
+    }
+   ]
+  },
+  "8": {
+   "srcChapters": [
+    13,
+    14
+   ],
+   "picks": [
+    {
+     "srcChapter": 13,
+     "chapterTitle": "13 医学新技术伦理",
+     "unit": "13.13.1.2",
+     "locator": "外源·医学伦理学·第13章·13.1.2",
+     "title": "基因编辑的伦理边界"
+    },
+    {
+     "srcChapter": 13,
+     "chapterTitle": "13 医学新技术伦理",
+     "unit": "13.13.1.3",
+     "locator": "外源·医学伦理学·第13章·13.1.3",
+     "title": "遗传信息保护的特殊要求"
+    },
+    {
+     "srcChapter": 13,
+     "chapterTitle": "13 医学新技术伦理",
+     "unit": "13.13.2.1",
+     "locator": "外源·医学伦理学·第13章·13.2.1",
+     "title": "医疗人工智能的伦理问题"
+    }
+   ]
+  }
+ }
+}

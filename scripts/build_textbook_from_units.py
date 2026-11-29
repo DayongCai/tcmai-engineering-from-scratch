@@ -83,7 +83,7 @@ def section(doc, key):
     return "\n".join(ln for ln in body.split("\n") if "免责声明" not in ln and "不构成诊断" not in ln).strip()
 
 
-def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals):
+def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
     n, title = ch["n"], ch["title"]
     total_units, total_hanzi = totals
     ch_hanzi = sum(hanzi(u.get("body") or "") for u in cu)
@@ -263,6 +263,35 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals):
             L.append(f"- {q}")
         L.append("")
 
+    # ── 外源参考（逐字摘录）──
+    if ext:
+        refs = ext.get("refs") or {}
+        picks = (refs.get("chapters") or {}).get(str(n), {}).get("picks") or []
+        L.append("## 外源参考（逐字摘录）")
+        L.append("")
+        if picks:
+            L.append(
+                f"下列摘录取自外源教材《{refs.get('bookTitle')}》，**逐字照录、未改写**，"
+                f"只作本章概念的对照读物；外源不参与本课底本，也不承担本章判断层的结论。"
+                f"全文见 `{refs.get('unitsPath')}`。"
+            )
+            L.append("")
+            limit = int(refs.get("excerptHanzi") or 600)
+            for i, p in enumerate(picks, 1):
+                body = ext["units"].get(p["unit"]) or ""
+                body = re.sub(r"\s+", " ", body).strip()
+                cut = body[:limit]
+                L.append(
+                    f"**外源 {i} · {p.get('chapterTitle')} · {p.get('title') or ''}**"
+                    f"（`{p.get('locator')}`）"
+                )
+                L.append("")
+                L.append(cut + ("" if len(body) <= limit else "…（摘录至此，全文见 locator）"))
+                L.append("")
+        else:
+            L.append("本章无对口外源（`E:/textbooks` 内没有与本章主题同构的教材章）；不硬凑摘录。")
+            L.append("")
+
     # ── 延伸阅读 ──
     L.append("## 延伸阅读")
     L.append("")
@@ -303,6 +332,17 @@ def main():
         cfg.setdefault("unitsPath", f"standards/{std}/units.json")
         hand_all = read_json(os.path.join(sd, "textbook-hand.json"))
         units = read_json(os.path.join(sd, "units.json"))
+
+        ext = None
+        erp = os.path.join(sd, "external-refs.json")
+        if os.path.isfile(erp):
+            refs = read_json(erp)
+            eu = {}
+            up = os.path.join(ROOT, refs.get("unitsPath") or "")
+            if refs.get("unitsPath") and os.path.isfile(up):
+                for x in (read_json(up).get("units") or []):
+                    eu[f"{x['chapter']}.{x['sub']}"] = x.get("body") or ""
+            ext = {"refs": refs, "units": eu}
 
         units_by_loc = {}
         units_by_sub = {}
@@ -380,7 +420,7 @@ def main():
                     quiz = [x.get("question", "") for x in (q.get("questions") or [])]
                 except Exception:
                     quiz = []
-            text = build_chapter(cfg, hand, ch, ch_units, doc, quiz, totals)
+            text = build_chapter(cfg, hand, ch, ch_units, doc, quiz, totals, ext=ext)
             name = "%02d-第%d章-%s.md" % (n, n, ch["title"])
             path = os.path.join(out_dir, name)
             if check:

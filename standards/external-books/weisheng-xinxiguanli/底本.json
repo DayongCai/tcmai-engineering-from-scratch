@@ -1,0 +1,123 @@
+{
+ "$generated": "python scratch/build_external_books.py",
+ "note": "外源参考语料：只用于教材章「外源参考（逐字摘录）」，不参与本课底本/判断层。",
+ "book": "卫生信息管理",
+ "bookPath": "E:/textbooks/qhzy-卫生信息管理.xlsx",
+ "sha256": "71028a0061200cb162a2955dabde31ec424deb7a8ce768682c0fdd0dcea912a9",
+ "forCourse": "14-yixue-shuju-anquan-yinsi",
+ "counts": {
+  "chapters": 18,
+  "units": 216,
+  "hanzi": 317374
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "01 卫生信息管理导论",
+   "units": 12,
+   "hanzi": 17679
+  },
+  {
+   "no": 2,
+   "title": "02 卫生信息与数据资源",
+   "units": 12,
+   "hanzi": 16311
+  },
+  {
+   "no": 3,
+   "title": "03 卫生信息标准与编码",
+   "units": 12,
+   "hanzi": 17623
+  },
+  {
+   "no": 4,
+   "title": "04 卫生信息政策法规与伦理",
+   "units": 12,
+   "hanzi": 17777
+  },
+  {
+   "no": 5,
+   "title": "05 卫生信息系统概论",
+   "units": 12,
+   "hanzi": 17476
+  },
+  {
+   "no": 6,
+   "title": "06 电子病历与临床信息系统",
+   "units": 12,
+   "hanzi": 17841
+  },
+  {
+   "no": 7,
+   "title": "07 公共卫生信息系统",
+   "units": 12,
+   "hanzi": 18480
+  },
+  {
+   "no": 8,
+   "title": "08 卫生信息安全管理",
+   "units": 12,
+   "hanzi": 17622
+  },
+  {
+   "no": 9,
+   "title": "09 信息技术基础与新兴技术",
+   "units": 12,
+   "hanzi": 17494
+  },
+  {
+   "no": 10,
+   "title": "10 卫生信息资源的组织与检索",
+   "units": 12,
+   "hanzi": 16804
+  },
+  {
+   "no": 11,
+   "title": "11 卫生统计与数据分析应用",
+   "units": 12,
+   "hanzi": 17967
+  },
+  {
+   "no": 12,
+   "title": "12 病案与医疗数据管理",
+   "units": 12,
+   "hanzi": 17320
+  },
+  {
+   "no": 13,
+   "title": "13 卫生信息项目管理",
+   "units": 12,
+   "hanzi": 17452
+  },
+  {
+   "no": 14,
+   "title": "14 卫生信息分析与决策支持",
+   "units": 12,
+   "hanzi": 18474
+  },
+  {
+   "no": 15,
+   "title": "15 卫生信息化规划与建设",
+   "units": 12,
+   "hanzi": 17916
+  },
+  {
+   "no": 16,
+   "title": "16 中医药信息化",
+   "units": 12,
+   "hanzi": 17797
+  },
+  {
+   "no": 17,
+   "title": "17 智慧医疗与数字健康",
+   "units": 12,
+   "hanzi": 17950
+  },
+  {
+   "no": 18,
+   "title": "18 卫生信息管理与 tcmP 平台",
+   "units": 12,
+   "hanzi": 17391
+  }
+ ]
+}

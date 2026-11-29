@@ -1,0 +1,123 @@
+{
+ "$generated": "python scratch/build_external_books.py",
+ "note": "外源参考语料：只用于教材章「外源参考（逐字摘录）」，不参与本课底本/判断层。",
+ "book": "卫生统计学",
+ "bookPath": "E:/textbooks/qhzy-卫生统计学.xlsx",
+ "sha256": "aff212154b6bb4b7faf701962d5ab477c307ec32263b0ba7b8c0715d084ef0e7",
+ "forCourse": "09-zhongyi-dashuju-fenxi",
+ "counts": {
+  "chapters": 18,
+  "units": 216,
+  "hanzi": 303145
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "title": "01 卫生统计学导论",
+   "units": 12,
+   "hanzi": 18102
+  },
+  {
+   "no": 2,
+   "title": "02 数据的搜集、整理与统计图表",
+   "units": 12,
+   "hanzi": 17038
+  },
+  {
+   "no": 3,
+   "title": "03 集中趋势与离散程度的描述",
+   "units": 12,
+   "hanzi": 15286
+  },
+  {
+   "no": 4,
+   "title": "04 正态分布与医学参考值范围",
+   "units": 12,
+   "hanzi": 15065
+  },
+  {
+   "no": 5,
+   "title": "05 抽样误差与参数估计",
+   "units": 12,
+   "hanzi": 15372
+  },
+  {
+   "no": 6,
+   "title": "06 假设检验的基本原理",
+   "units": 12,
+   "hanzi": 18203
+  },
+  {
+   "no": 7,
+   "title": "07 t检验与方差分析基础",
+   "units": 12,
+   "hanzi": 15186
+  },
+  {
+   "no": 8,
+   "title": "08 卡方检验",
+   "units": 12,
+   "hanzi": 17506
+  },
+  {
+   "no": 9,
+   "title": "09 非参数检验",
+   "units": 12,
+   "hanzi": 14950
+  },
+  {
+   "no": 10,
+   "title": "10 直线相关与回归",
+   "units": 12,
+   "hanzi": 17524
+  },
+  {
+   "no": 11,
+   "title": "11 多重线性回归与logistic回归",
+   "units": 12,
+   "hanzi": 16680
+  },
+  {
+   "no": 12,
+   "title": "12 生存分析与Cox回归",
+   "units": 12,
+   "hanzi": 15752
+  },
+  {
+   "no": 13,
+   "title": "13 实验设计与临床研究设计",
+   "units": 12,
+   "hanzi": 18533
+  },
+  {
+   "no": 14,
+   "title": "14 诊断试验与循证医学中的统计方法",
+   "units": 12,
+   "hanzi": 17172
+  },
+  {
+   "no": 15,
+   "title": "15 卫生服务与健康统计",
+   "units": 12,
+   "hanzi": 16641
+  },
+  {
+   "no": 16,
+   "title": "16 生命统计与疾病统计",
+   "units": 12,
+   "hanzi": 18246
+  },
+  {
+   "no": 17,
+   "title": "17 中医药研究中的统计方法",
+   "units": 12,
+   "hanzi": 18069
+  },
+  {
+   "no": 18,
+   "title": "18 统计软件与智能分析",
+   "units": 12,
+   "hanzi": 17820
+  }
+ ]
+}
