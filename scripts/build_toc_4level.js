@@ -67,8 +67,12 @@ function parseChapter(file, text) {
       sections.push(cur);
       continue;
     }
-    const m3 = /^###\s+(?:(\d{2}\.\d{2}\.\d{2}\.\d{2})\s+)?(.+)$/.exec(ln);
-    if (m3 && cur) cur.units.push({ explicit: m3[1] || null, title: m3[2].trim() });
+    const m3 = /^###\s+(?:(\d+\.\d+\.\d+\.\d+)\s+)?(.+)$/.exec(ln);
+    if (m3 && cur) {
+      // 4 段显式编码（手写目录科目）照旧采用；3 段编码是四级编码课程的自编号，目录里已有编码列，去掉免重复
+      const t = m3[2].trim().replace(/^\d+\.\d+\.\d+\s+/, '');
+      cur.units.push({ explicit: m3[1] || null, title: t });
+    }
   }
   return { no: chNo, title: (h1 || titleFromFile).trim(), sections };
 }

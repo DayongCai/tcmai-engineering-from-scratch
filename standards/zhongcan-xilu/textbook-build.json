@@ -6,6 +6,7 @@
  "layerNote": "母本《医学衷中参西录》文字化本 265 章 / 534 单元 / 459,728 汉字（简体），本课为选读：按主题归 10 章，章内「底本正文（逐字）」照录所选母本章，未选入的母本章在 standards/zhongcan-xilu/selection.json 逐条列明理由",
  "basisEvidence": "standards/zhongcan-xilu/units.json（534 单元 / 459,728 汉字 / 265 章）",
  "includeSourceBody": true,
+ "fourLevel": true,
  "interfaces": [],
  "chapters": [
   {

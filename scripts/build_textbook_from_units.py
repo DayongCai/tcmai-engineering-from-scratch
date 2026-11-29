@@ -26,6 +26,7 @@
 """
 from __future__ import annotations
 
+import collections
 import io
 import json
 import os
@@ -108,6 +109,7 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals):
     L.append("")
     L.append("---")
     L.append("")
+    anchor = len(L)   # fourLevel 时四级正文插到这里（在 N.1 之前），保证正文节号 = 目录节号
 
     # ── N.1 ──
     L.append("## N.1 概念与出处")
@@ -129,7 +131,49 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals):
 
     # ── 底本正文（母本层教材：逐字搬入单元正文；教学层教材则由下面的讲义正文承担）──
     # includeSourceBody=True 时两种都出：选读类课程既要原文，也要讲义判断。
-    if not teaching_doc.strip() or cfg.get("includeSourceBody"):
+    # fourLevel=True 时按「章-节-小节-段落」四级编码重排：节=母本章（门）、小节=母本单元（篇）、
+    # 段落=篇内每一自然段（行），段首带 (N.M.K.P) 编码，可与目录逐条对应。
+    if cfg.get("fourLevel"):
+        FB = []
+        def sec_of(u):
+            """节：母本标题带「（N）门」时取部·门（如 一、医方·（五）治痰饮方）；
+            否则取部（如 三、医论），此时小节=母本篇。"""
+            ct = (u.get("chapterTitle") or "").strip()
+            if "·" in ct:
+                head, tail = ct.split("·", 1)
+                return ct if tail.strip().startswith("（") else head.strip()
+            return ct
+
+        groups = collections.OrderedDict()
+        for u in cu:
+            groups.setdefault(sec_of(u), []).append(u)
+        # 章首四级总表（引用块，不用 ## 以免污染节层）
+        FB.append("> **四级编码**：章 `%d` → 节 `%d.M`（母本一门）→ 小节 `%d.M.K`（母本一篇）→ 段落 `%d.M.K.P`。" % (n, n, n, n))
+        FB.append(">")
+        FB.append("> | 节 | 标题 | 小节 | 段落 |")
+        FB.append("> |---:|---|---:|---:|")
+        for mi, (sec, us) in enumerate(groups.items(), 1):
+            paras = sum(len([x for x in (u.get("body") or "").split("\n") if x.strip()]) for u in us)
+            FB.append("> | %d.%d | %s | %d | %d |" % (n, mi, sec, len(us), paras))
+        FB.append("")
+        FB.append("按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。")
+        FB.append("")
+        for mi, (sec, us) in enumerate(groups.items(), 1):
+            FB.append("## %d.%d %s" % (n, mi, sec))
+            FB.append("")
+            for ki, u in enumerate(us, 1):
+                head = (u.get("title") or "").strip()
+                FB.append("### %d.%d.%d%s" % (n, mi, ki, (" " + head) if head else ""))
+                FB.append("")
+                if u.get("locator"):
+                    FB.append("> 底本：`%s`" % u["locator"])
+                    FB.append("")
+                paras = [p for p in anonymize(u.get("body") or "").split("\n") if p.strip()]
+                for pi, para in enumerate(paras, 1):
+                    FB.append("**（%d.%d.%d.%02d）** %s" % (n, mi, ki, pi, para.strip()))
+                    FB.append("")
+        L[anchor:anchor] = FB
+    elif not teaching_doc.strip() or cfg.get("includeSourceBody"):
         L.append("## 底本正文（逐字）")
         L.append("")
         L.append(
