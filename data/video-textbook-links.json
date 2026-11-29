@@ -5,17 +5,13 @@
  "totals": {
   "courses": 189,
   "lectures": 2447,
-  "linkedCourses": 99,
-  "linkedLectures": 1804,
+  "linkedCourses": 103,
+  "linkedLectures": 1838,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
   "noTextbook": [
    "23-zhongcan-xilu-xuandu",
-   "11-zhongyao-yaodai-donglixue",
-   "12-daodi-yaocai",
-   "13-zhongchengyao-linchuang",
-   "14-peiwu-yu-jinji",
    "09-kangfu-yixue-jichu",
    "11-wuli-zhiliao",
    "12-erxue-zhenduan-xue",
@@ -12790,11 +12786,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -12806,8 +12802,14 @@
       "no": 1,
       "title": "药代动力学先问成分能不能被追到"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中药药代动力学概论",
+       "file": "textbooks/02-zhongyao/11-zhongyao-yaodai-donglixue/01-第1章-中药药代动力学概论.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -12821,8 +12823,14 @@
       "no": 2,
       "title": "生物利用度是剂型与工艺的最终判决"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "体内过程与生物利用度",
+       "file": "textbooks/02-zhongyao/11-zhongyao-yaodai-donglixue/02-第2章-体内过程与生物利用度.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -12836,8 +12844,14 @@
       "no": 3,
       "title": "参数不是数据，是可比较性的契约"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "药动学参数与房室模型",
+       "file": "textbooks/02-zhongyao/11-zhongyao-yaodai-donglixue/03-第3章-药动学参数与房室模型.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -12851,8 +12865,14 @@
       "no": 4,
       "title": "进了血的成分是被转运体挑过的"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "成分吸收与转运",
+       "file": "textbooks/02-zhongyao/11-zhongyao-yaodai-donglixue/04-第4章-成分吸收与转运.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -12866,8 +12886,14 @@
       "no": 5,
       "title": "代谢不是减活，是把外来物改成能排出去的形状"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "代谢与代谢物",
+       "file": "textbooks/02-zhongyao/11-zhongyao-yaodai-donglixue/05-第5章-代谢与代谢物.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -12881,8 +12907,14 @@
       "no": 6,
       "title": "相互作用的证据差一级，结论就差一个量级"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "药物相互作用与酶",
+       "file": "textbooks/02-zhongyao/11-zhongyao-yaodai-donglixue/06-第6章-药物相互作用与酶.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -12896,8 +12928,14 @@
       "no": 7,
       "title": "复方的暴露是一条谱，不是一个点"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "中药复方药动学特点",
+       "file": "textbooks/02-zhongyao/11-zhongyao-yaodai-donglixue/07-第7章-中药复方药动学特点.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -12911,8 +12949,14 @@
       "no": 8,
       "title": "方法学的门槛不在仪器，在于别人能不能重做一遍"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "方法学与研究规范",
+       "file": "textbooks/02-zhongyao/11-zhongyao-yaodai-donglixue/08-第8章-方法学与研究规范.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -12926,11 +12970,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -12942,8 +12986,14 @@
       "no": 1,
       "title": "道地不是产地标签，而是「产区—品种—工艺」三证合一"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "道地药材的概念与源流",
+       "file": "textbooks/02-zhongyao/12-daodi-yaocai/01-第1章-道地药材的概念与源流.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -12957,8 +13007,14 @@
       "no": 2,
       "title": "产区不是地图上的一个点，而是三条地带性叠加出来的一条带"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "产区分布与区划",
+       "file": "textbooks/02-zhongyao/12-daodi-yaocai/02-第2章-产区分布与区划.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -12972,8 +13028,14 @@
       "no": 3,
       "title": "品质差异一半写在地里，一半写在采收与加工那几天"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "生态因子与品质形成",
+       "file": "textbooks/02-zhongyao/12-daodi-yaocai/03-第3章-生态因子与品质形成.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -12987,8 +13049,14 @@
       "no": 4,
       "title": "基原错了，后面所有鉴定都只是在给错的东西作证"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "基原、品种与种质",
+       "file": "textbooks/02-zhongyao/12-daodi-yaocai/04-第4章-基原、品种与种质.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13002,8 +13070,14 @@
       "no": 5,
       "title": "栽培把「找到好药」换成了「每年都做出好药」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "栽培与采收",
+       "file": "textbooks/02-zhongyao/12-daodi-yaocai/05-第5章-栽培与采收.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13017,8 +13091,14 @@
       "no": 6,
       "title": "产地加工是把「植物」定成「药材」的那道工序"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "产地加工",
+       "file": "textbooks/02-zhongyao/12-daodi-yaocai/06-第6章-产地加工.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13032,8 +13112,14 @@
       "no": 7,
       "title": "等级是商品的语言，不是药效的刻度"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "规格等级与商品",
+       "file": "textbooks/02-zhongyao/12-daodi-yaocai/07-第7章-规格等级与商品.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13047,8 +13133,14 @@
       "no": 8,
       "title": "合格是最低线，评价是另一件事"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "品质评价与追溯",
+       "file": "textbooks/02-zhongyao/12-daodi-yaocai/08-第8章-品质评价与追溯.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -13062,11 +13154,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -13078,8 +13170,14 @@
       "no": 1,
       "title": "剂型是把用法固定在药里的那一步"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中成药概论与分类",
+       "file": "textbooks/02-zhongyao/13-zhongchengyao-linchuang/01-第1章-中成药概论与分类.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13093,8 +13191,14 @@
       "no": 2,
       "title": "剂型决定药怎么出来，工艺决定每一批是不是同一批"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "剂型与制备工艺",
+       "file": "textbooks/02-zhongyao/13-zhongchengyao-linchuang/02-第2章-剂型与制备工艺.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13108,8 +13212,14 @@
       "no": 3,
       "title": "标准不替好药背书，它只替不合格的药划线"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "质量标准与检验",
+       "file": "textbooks/02-zhongyao/13-zhongchengyao-linchuang/03-第3章-质量标准与检验.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13123,8 +13233,14 @@
       "no": 4,
       "title": "注射剂拿掉了胃肠这道屏障，就得把每一项要求补回来"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "中药注射剂与特殊剂型",
+       "file": "textbooks/02-zhongyao/13-zhongchengyao-linchuang/04-第4章-中药注射剂与特殊剂型.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13138,8 +13254,14 @@
       "no": 5,
       "title": "选药的入口是证候，不是药名里的那两个字"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "内科常用中成药",
+       "file": "textbooks/02-zhongyao/13-zhongchengyao-linchuang/05-第5章-内科常用中成药.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13153,8 +13275,14 @@
       "no": 6,
       "title": "人群一变，剂量、疗程、禁忌三样一起变"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "妇科与儿科用药",
+       "file": "textbooks/02-zhongyao/13-zhongchengyao-linchuang/06-第6章-妇科与儿科用药.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13168,8 +13296,14 @@
       "no": 7,
       "title": "外用不是内服的降级版，它换了一条吸收路径"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "骨伤与皮肤科用药",
+       "file": "textbooks/02-zhongyao/13-zhongchengyao-linchuang/07-第7章-骨伤与皮肤科用药.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13183,8 +13317,14 @@
       "no": 8,
       "title": "联用不是加法，是把两条作用曲线叠在同一张图上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "联合用药与相互作用",
+       "file": "textbooks/02-zhongyao/13-zhongchengyao-linchuang/08-第8章-联合用药与相互作用.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13198,8 +13338,14 @@
       "no": 9,
       "title": "监测的对象不是药，是药、人和用法组成的三元组"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "不良反应与监测",
+       "file": "textbooks/02-zhongyao/13-zhongchengyao-linchuang/09-第9章-不良反应与监测.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13213,8 +13359,14 @@
       "no": 10,
       "title": "合理用药的最后一公里，是一张能被打勾的核对表"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "合理使用与处方审核",
+       "file": "textbooks/02-zhongyao/13-zhongchengyao-linchuang/10-第10章-合理使用与处方审核.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -13228,11 +13380,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "textbookChapters": 8,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -13244,8 +13396,14 @@
       "no": 1,
       "title": "七情不是七条并列的规则，是五个方向的利害判断"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "七情与配伍理论",
+       "file": "textbooks/02-zhongyao/14-peiwu-yu-jinji/01-第1章-七情与配伍理论.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13259,8 +13417,14 @@
       "no": 2,
       "title": "君臣佐使分的是责任，不是药味的等级"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "君臣佐使与组方",
+       "file": "textbooks/02-zhongyao/14-peiwu-yu-jinji/02-第2章-君臣佐使与组方.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13274,8 +13438,14 @@
       "no": 3,
       "title": "十八反十九畏是两张不同性质的清单，不能合并背诵"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "十八反与十九畏",
+       "file": "textbooks/02-zhongyao/14-peiwu-yu-jinji/03-第3章-十八反与十九畏.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13289,8 +13459,14 @@
       "no": 4,
       "title": "妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "妊娠与哺乳期禁忌",
+       "file": "textbooks/02-zhongyao/14-peiwu-yu-jinji/04-第4章-妊娠与哺乳期禁忌.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13304,8 +13480,14 @@
       "no": 5,
       "title": "证候禁忌的错法只有一种：把药性当成了药理作用"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "证候禁忌",
+       "file": "textbooks/02-zhongyao/14-peiwu-yu-jinji/05-第5章-证候禁忌.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13319,8 +13501,14 @@
       "no": 6,
       "title": "中西药联用的风险多半不在成分，而在同一套代谢通道"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "中西药联用禁忌",
+       "file": "textbooks/02-zhongyao/14-peiwu-yu-jinji/06-第6章-中西药联用禁忌.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13334,8 +13522,14 @@
       "no": 7,
       "title": "毒性药的配伍先算一笔账：减毒抵不抵得过增毒"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "毒性药的配伍",
+       "file": "textbooks/02-zhongyao/14-peiwu-yu-jinji/07-第7章-毒性药的配伍.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -13349,8 +13543,14 @@
       "no": 8,
       "title": "配伍证据的强弱由设计决定，不由成分数量决定"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "配伍研究的证据方法",
+       "file": "textbooks/02-zhongyao/14-peiwu-yu-jinji/08-第8章-配伍研究的证据方法.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }

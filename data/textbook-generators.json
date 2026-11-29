@@ -31,6 +31,26 @@
       "generator": "scripts/build_textbook_from_units.py",
       "rewriteBlocks": false,
       "why": "基础护理技能：教材章由 build_textbook_from_units.py 从 standards/jichu-huli/units.json 整篇产出（判断层在 textbook-hand.json），--std jichu-huli --check 逐字节比对。"
+    },
+    "11-zhongyao-yaodai-donglixue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "中药药代动力学：教材章由 build_textbook_from_units.py 从 standards/zhongyao-yaodai-donglixue/units.json 整篇产出（判断层在 textbook-hand.json），--std zhongyao-yaodai-donglixue --check 逐字节比对。"
+    },
+    "12-daodi-yaocai": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "中药材道地性：教材章由 build_textbook_from_units.py 从 standards/daodi-yaocai/units.json 整篇产出（判断层在 textbook-hand.json），--std daodi-yaocai --check 逐字节比对。"
+    },
+    "13-zhongchengyao-linchuang": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "中成药临床应用：教材章由 build_textbook_from_units.py 从 standards/zhongchengyao-linchuang/units.json 整篇产出（判断层在 textbook-hand.json），--std zhongchengyao-linchuang --check 逐字节比对。"
+    },
+    "14-peiwu-yu-jinji": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "中药配伍与禁忌：教材章由 build_textbook_from_units.py 从 standards/peiwu-yu-jinji/units.json 整篇产出（判断层在 textbook-hand.json），--std peiwu-yu-jinji --check 逐字节比对。"
     }
   }
 }

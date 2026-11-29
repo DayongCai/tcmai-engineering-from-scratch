@@ -13,10 +13,10 @@
     "hanziCount": "上述文件 [\\u4e00-\\u9fa5] 字符数"
   },
   "gapBodyStats": {
-    "gapSubjects": 42,
-    "gapWithBody": 42,
-    "gapWithBodyChapters": 358,
-    "gapWithBodyChars": 1502677,
+    "gapSubjects": 38,
+    "gapWithBody": 38,
+    "gapWithBodyChapters": 324,
+    "gapWithBodyChars": 1353072,
     "gapNoBody": 0
   },
   "totals": {
@@ -26,32 +26,32 @@
     "electives": 18,
     "hours": 11547,
     "chaptersTarget": 2169,
-    "textbookSubjects": 147,
-    "baseSubjects": 127,
+    "textbookSubjects": 151,
+    "baseSubjects": 131,
     "extSubjects": 2,
     "hbSubjects": 18,
-    "baseHours": 7407,
+    "baseHours": 7641,
     "extHours": 90,
     "hbHours": 1620,
-    "baseChapters": 1939,
+    "baseChapters": 1973,
     "extChapters": 138,
     "hbChapters": 130,
-    "baseNonWs": 37206191,
+    "baseNonWs": 37426946,
     "extNonWs": 214152,
     "hbNonWs": 236360,
-    "coverageBaseHours": 64.1,
-    "coverageBaseSubjects": 67.2,
-    "textbookHours": 9117,
-    "chapters": 2207,
-    "hanzi": 31172633,
-    "nonWs": 37656703,
+    "coverageBaseHours": 66.2,
+    "coverageBaseSubjects": 69.3,
+    "textbookHours": 9351,
+    "chapters": 2241,
+    "hanzi": 31324131,
+    "nonWs": 37877458,
     "metaWords": 33874545,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
     "registrySubjects": 101,
-    "coverageSubjects": 77.8,
-    "coverageHours": 79,
+    "coverageSubjects": 79.9,
+    "coverageHours": 81,
     "semesters": 10
   },
   "prereqStats": {
@@ -124,7 +124,7 @@
       "subjects": 37,
       "hours": 2196,
       "weekly": 122,
-      "textbooks": 27,
+      "textbooks": 29,
       "depts": 8
     },
     {
@@ -134,7 +134,7 @@
       "subjects": 35,
       "hours": 1926,
       "weekly": 107,
-      "textbooks": 20,
+      "textbooks": 22,
       "depts": 8
     },
     {
@@ -3544,10 +3544,10 @@
           "bridge": "血药浓度→房室模型 / 参数估计→非线性拟合",
           "textbook": {
             "dir": "textbooks/02-zhongyao/11-zhongyao-yaodai-donglixue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 32335,
+            "nonWs": 48623,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -3571,7 +3571,7 @@
             "order": 13
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -3590,10 +3590,10 @@
           "bridge": "产地指纹→地理加权 / 品质溯源→区块链账本",
           "textbook": {
             "dir": "textbooks/02-zhongyao/12-daodi-yaocai",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 39087,
+            "nonWs": 54700,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -3617,7 +3617,7 @@
             "order": 10
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -3636,10 +3636,10 @@
           "bridge": "联合用药→推荐系统 / 不良反应→异常检测",
           "textbook": {
             "dir": "textbooks/02-zhongyao/13-zhongchengyao-linchuang",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 41677,
+            "nonWs": 62758,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -3664,7 +3664,7 @@
             "order": 16
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -3683,10 +3683,10 @@
           "bridge": "十八反十九畏→规则图谱 / 配伍风险→图推理",
           "textbook": {
             "dir": "textbooks/02-zhongyao/14-peiwu-yu-jinji",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 38399,
+            "nonWs": 54674,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -3710,7 +3710,7 @@
             "order": 15
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -4515,10 +4515,10 @@
           "bridge": "产地指纹→地理加权 / 品质溯源→区块链账本",
           "textbook": {
             "dir": "textbooks/02-zhongyao/12-daodi-yaocai",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 39087,
+            "nonWs": 54700,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -4542,7 +4542,7 @@
             "order": 10
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -4655,10 +4655,10 @@
           "bridge": "血药浓度→房室模型 / 参数估计→非线性拟合",
           "textbook": {
             "dir": "textbooks/02-zhongyao/11-zhongyao-yaodai-donglixue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 32335,
+            "nonWs": 48623,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -4682,7 +4682,7 @@
             "order": 13
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -4760,10 +4760,10 @@
           "bridge": "十八反十九畏→规则图谱 / 配伍风险→图推理",
           "textbook": {
             "dir": "textbooks/02-zhongyao/14-peiwu-yu-jinji",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 8,
+            "hanzi": 38399,
+            "nonWs": 54674,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -4787,7 +4787,7 @@
             "order": 15
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -4806,10 +4806,10 @@
           "bridge": "联合用药→推荐系统 / 不良反应→异常检测",
           "textbook": {
             "dir": "textbooks/02-zhongyao/13-zhongchengyao-linchuang",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 41677,
+            "nonWs": 62758,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -4834,7 +4834,7 @@
             "order": 16
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -5286,7 +5286,7 @@
           "count": 4,
           "hours": 234,
           "weekly": 13,
-          "textbooks": 2,
+          "textbooks": 4,
           "subjects": [
             {
               "order": 10,
@@ -5299,7 +5299,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -5350,7 +5350,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -5366,7 +5366,7 @@
           "count": 4,
           "hours": 198,
           "weekly": 11,
-          "textbooks": 2,
+          "textbooks": 4,
           "subjects": [
             {
               "order": 14,
@@ -5399,7 +5399,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 8,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -5416,7 +5416,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 3,
@@ -5558,26 +5558,26 @@
         "electives": 3,
         "hours": 1368,
         "chaptersTarget": 235,
-        "textbookSubjects": 17,
-        "baseSubjects": 15,
+        "textbookSubjects": 21,
+        "baseSubjects": 19,
         "extSubjects": 0,
         "hbSubjects": 2,
-        "baseHours": 954,
+        "baseHours": 1188,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 221,
+        "baseChapters": 255,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 3506321,
+        "baseNonWs": 3727076,
         "extNonWs": 0,
         "hbNonWs": 21774,
-        "coverageBaseHours": 69.7,
-        "textbookHours": 1134,
-        "chapters": 233,
-        "hanzi": 2931320,
-        "nonWs": 3528095,
-        "coverageSubjects": 81,
-        "coverageHours": 82.9,
+        "coverageBaseHours": 86.8,
+        "textbookHours": 1368,
+        "chapters": 267,
+        "hanzi": 3082818,
+        "nonWs": 3748850,
+        "coverageSubjects": 100,
+        "coverageHours": 100,
         "semesterSpan": "2–10",
         "peakWeekly": 13,
         "peakSemester": 6
@@ -23003,56 +23003,7 @@
       "slug": "02-zhongyao",
       "title": "中药系",
       "icon": "🌾",
-      "missing": [
-        {
-          "slug": "11-zhongyao-yaodai-donglixue",
-          "title": "中药药代动力学",
-          "type": "Build",
-          "semester": 6,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 36424
-          },
-          "note": "教学章已有正文（8 章 / 3.6 万字），未接教材出版线"
-        },
-        {
-          "slug": "12-daodi-yaocai",
-          "title": "道地药材与产地加工",
-          "type": "Reference",
-          "semester": 6,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 36605
-          },
-          "note": "教学章已有正文（8 章 / 3.7 万字），未接教材出版线"
-        },
-        {
-          "slug": "13-zhongchengyao-linchuang",
-          "title": "中成药与临床用药",
-          "type": "Clinic",
-          "semester": 7,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 40958
-          },
-          "note": "教学章已有正文（10 章 / 4.1 万字），未接教材出版线"
-        },
-        {
-          "slug": "14-peiwu-yu-jinji",
-          "title": "中药配伍与禁忌",
-          "type": "Build",
-          "semester": 7,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 35618
-          },
-          "note": "教学章已有正文（8 章 / 3.6 万字），未接教材出版线"
-        }
-      ]
+      "missing": []
     },
     {
       "slug": "03-zhenjiu",
@@ -23582,6 +23533,38 @@
       "detail": "教材 12 章 < 教学计划 27 章"
     },
     {
+      "slug": "02-zhongyao/11-zhongyao-yaodai-donglixue",
+      "title": "中药药代动力学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "02-zhongyao/12-daodi-yaocai",
+      "title": "道地药材与产地加工",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "02-zhongyao/13-zhongchengyao-linchuang",
+      "title": "中成药与临床用药",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "02-zhongyao/14-peiwu-yu-jinji",
+      "title": "中药配伍与禁忌",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
       "slug": "02-zhongyao/18-yaoshi-guanli-xue",
       "title": "药事管理学",
       "flags": [
@@ -23642,10 +23625,10 @@
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
-    "diskChapters": 2207,
-    "diskHanzi": 31172633,
+    "diskChapters": 2241,
+    "diskHanzi": 31324131,
     "registryFiles": 100,
-    "subjectsWithoutTextbook": 42,
+    "subjectsWithoutTextbook": 38,
     "unmatchedRegistrySubjects": []
   }
 }
