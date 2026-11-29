@@ -12,7 +12,6 @@
 
 产物（与既有教材章同形）：
   textbooks/<dept>/<course>/NN-第N章-<章名>.md
-  textbooks/<dept>/<course>/00-目录-四级编码.md
 
 硬规则（缺一条就退出 1，不写占位符）：
   1. 章节 1:1 对教学章，章数三方一致（配置 / 教学章目录 / 产物）；
@@ -196,13 +195,6 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals):
     return "\n".join(L).rstrip() + "\n"
 
 
-def build_toc(cfg, chapters):
-    L = ["# 目录 · 四级编码", "", f"> 生成：`scripts/build_textbook_from_units.py --std {cfg['std']}`", ""]
-    for c in chapters:
-        L.append(f"- 第 {c['n']} 章 {c['title']}（{len(c['units'])} 单元）")
-    return "\n".join(L).rstrip() + "\n"
-
-
 def main():
     args = sys.argv[1:]
     check = "--check" in args
@@ -248,6 +240,7 @@ def main():
             problems += 1
             continue
 
+        # 目录 00-目录-四级编码.md 归 scripts/build_toc_4level.js，本脚本不写（双写必然漂移）
         out_dir = os.path.join(ROOT, "textbooks", cfg["dept"], cfg["course"])
         totals = (len(units.get("units") or []),
                   sum(hanzi(u.get("body") or "") for u in (units.get("units") or [])))
@@ -295,19 +288,6 @@ def main():
                 with io.open(path, "w", encoding="utf-8", newline="\n") as f:
                     f.write(text)
                 written += 1
-
-        toc = build_toc(cfg, cfg["chapters"])
-        toc_path = os.path.join(out_dir, "00-目录-四级编码.md")
-        if check:
-            if not os.path.isfile(toc_path) or read(toc_path) != toc:
-                print(f"✗ {std} 目录漂移")
-                problems += 1
-        else:
-            os.makedirs(out_dir, exist_ok=True)
-            with io.open(toc_path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(toc)
-            written += 1
-            print(f"✓ {std} → textbooks/{cfg['dept']}/{cfg['course']}/ · {written} 个文件")
 
     if problems:
         print(f"\n共 {problems} 处问题")
