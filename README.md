@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>中医药 · 从零起步的工程化教育体系</b><br/>
-  <sub>1 领域 · 9 院系 · 187 学科 · 10 学期 · 5 阶段（生长壮老已）</sub>
+  <sub>1 领域 · 9 院系 · 189 学科 · 10 学期 · 5 阶段（生长壮老已）</sub>
 </p>
 
 <!-- COUNTS:START (由 scripts/build_catalog.js 生成 — 请勿手工编辑) -->
@@ -13,8 +13,8 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT License"></a>
-  <a href="ROADMAP.md"><img src="https://img.shields.io/badge/%E5%AD%A6%E7%A7%91-120-3553ff?style=flat-square" alt="120 subjects"></a>
-  <a href="departments/README.md"><img src="https://img.shields.io/badge/%E9%99%A2%E7%B3%BB-8-3553ff?style=flat-square" alt="8 departments"></a>
+  <a href="ROADMAP.md"><img src="https://img.shields.io/badge/%E5%AD%A6%E7%A7%91-189-3553ff?style=flat-square" alt="189 subjects"></a>
+  <a href="departments/README.md"><img src="https://img.shields.io/badge/%E9%99%A2%E7%B3%BB-9-3553ff?style=flat-square" alt="9 departments"></a>
   <a href="platform/"><img src="https://img.shields.io/badge/%F0%9F%8E%AC-tcmP%20%E8%A7%86%E9%A2%91%E5%B9%B3%E5%8F%B0-3553ff?style=flat-square" alt="tcmP"></a>
   <a href="textbooks/"><img src="https://img.shields.io/badge/%F0%9F%93%9A-textbooks%20%E6%95%99%E6%9D%90-3553ff?style=flat-square" alt="textbooks"></a>
 </p>
@@ -26,10 +26,10 @@
 > **从零起步，生长壮老已，终成医圣。**
 >
 > 中医药院校教的是"知道什么"，工程教育要的是"能造出什么"。这个项目把两者焊在一起：
-> 一门学科，从经典原文出发，一路推到可运行的系统。187 门学科，1929 个章节，
+> 一门学科，从经典原文出发，一路推到可运行的系统。189 门学科，2169 个章节，
 > 每个章节都留下一个能塞进临床工作流的产出物 —— Prompt、Skill、Agent、MCP 服务或临床工具。
 >
-> 两类交付物：**[tcmP]** 网络视频教育平台 · **[textbooks]** 187 门学科教材。
+> 两类交付物：**[tcmP]** 网络视频教育平台 · **[textbooks]** 189 门学科教材。
 >
 > 免费，开源，MIT。在你自己的机器上跑。
 
@@ -42,13 +42,13 @@
 | 断层 | 表现 | 本项目的答案 |
 |------|------|-------------|
 | **语义断层** | 「肝主疏泄」写不进模型，因为它不是一个可计算对象 | 每个中医概念必须给出**形式化表示**，且能**回指**到经典原文 |
-| **能力断层** | 会背方剂的人不会写代码，会写代码的人不懂辨证 | 187 门学科按学期排课，中医与工程双线并进，第 7 学期汇聚于「大语言模型与中医智能体」 |
+| **能力断层** | 会背方剂的人不会写代码，会写代码的人不懂辨证 | 189 门学科按学期排课，中医与工程双线并进，第 7 学期汇聚于「大语言模型与中医智能体」 |
 
 传统教材止步于"理解"。这里每章都要跑得起来：**读原文 → 形式化 → 从零实现 → 用成熟库验证 → 留下产出物**。
 
 ---
 
-## 内容设计：1 领域 → 9 院系 → 187 学科
+## 内容设计：1 领域 → 9 院系 → 189 学科
 
 > 学科元组第 10 位是 `prereq`（先修图，286 条边）；院系内排课按学期的同时按先修链深度排序，
 > 第 9 学期是轮转/专业实践、第 10 学期是毕业设计与知识移交。
@@ -64,7 +64,7 @@ graph TD
   D --> A7["🤖 智能系<br/>18+1 学科"]
   D --> A8["👁️ 五官口腔系<br/>17 学科"]
   D --> A9["🧬 基础医学院<br/>17 学科"]
-  A1 --> C["187 学科<br/>2042 章节<br/>11457 学时"]
+  A1 --> C["189 学科<br/>2169 章节<br/>11547 学时"]
   A2 --> C
   A3 --> C
   A4 --> C
@@ -77,16 +77,16 @@ graph TD
 
 | # | 院系 | 定位 | 学科 | 学时 | 章节 |
 |---|------|------|------|------|------|
-| 1 | ☯️ [中医系](departments/01-zhongyi/) | 理法方药的内核：基础理论、经典、临床各科 | 18+4 | 1422 | 218 |
-| 2 | 🌾 [中药系](departments/02-zhongyao/) | 本草、方剂与中药全产业链 | 17+3 | 1314 | 209 |
-| 3 | 🪡 [针灸系](departments/03-zhenjiu/) | 经络腧穴—刺法灸法—针灸治疗—推拿康复 | 22 | 1386 | 226 |
+| 1 | ☯️ [中医系](departments/01-zhongyi/) | 理法方药的内核：基础理论、经典、临床各科 | 18+5 | 1458 | 291 |
+| 2 | 🌾 [中药系](departments/02-zhongyao/) | 本草、方剂与中药全产业链 | 18+3 | 1368 | 235 |
+| 3 | 🪡 [针灸系](departments/03-zhenjiu/) | 经络腧穴—刺法灸法—针灸治疗—推拿康复 | 22 | 1386 | 228 |
 | 4 | 🦴 [骨伤系](departments/04-gushang/) | 正骨理筋—骨病退变—运动损伤与康复工程 | 17 | 1152 | 150 |
-| 5 | 🩺 [护理系](departments/05-huli/) | 中医护理特色技术 + 现代护理全科能力 | 27 | 1494 | 320 |
+| 5 | 🩺 [护理系](departments/05-huli/) | 中医护理特色技术 + 现代护理全科能力 | 27 | 1494 | 348 |
 | 6 | 📊 [管理系](departments/06-guanli/) | 中医药治理、政策、教育与卫生信息化 | 17+9 | 1296 | 292 |
-| 7 | 🤖 [智能系](departments/07-zhineng/) | 中医 × AI：架构、数据、模型、设备与治理 | 18+1 | 1260 | 202 |
+| 7 | 🤖 [智能系](departments/07-zhineng/) | 中医 × AI：架构、数据、模型、设备与治理 | 18+1 | 1260 | 166 |
 | 8 | 👁️ [五官口腔系](departments/08-wuguan/) | 眼、耳鼻喉、口腔三科的经典辨证与现代诊疗 | 17 | 1098 | 144 |
-| 9 | 🧬 [基础医学院](departments/09-jichu/) | 形态·功能·病理·药理四条基线：中医概念落地前的正常与异常人体图景 | 17 | 1035 | 276 |
-| | **合计** | | **187**（必修 170 + 选修 17） | **11457** | **2042** |
+| 9 | 🧬 [基础医学院](departments/09-jichu/) | 形态·功能·病理·药理四条基线：中医概念落地前的正常与异常人体图景 | 17 | 1035 | 315 |
+| | **合计** | | **189**（必修 171 + 选修 18） | **11547** | **2169** |
 
 完整清单与学期排课见 **[九院系地图](departments/README.md)** 与 **[ROADMAP.md](ROADMAP.md)**。
 
