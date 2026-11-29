@@ -9557,8 +9557,8 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 10,
-   "mappedBy": "teaching=textbook 序号",
+   "textbookChapters": 11,
+   "mappedBy": null,
    "status": "linked",
    "linkedLectures": 10,
    "unlinkedLectures": 0,
@@ -9580,8 +9580,8 @@
        "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/01-第1章-书名不是纲领：「衷中参西」是一次排序，不是一次合并.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "「衷中",
      "unitEvidence": null
     },
     {
@@ -9601,8 +9601,8 @@
        "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/02-第2章-大气下陷：一个被后人删掉的病名.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "大气下陷",
      "unitEvidence": null
     },
     {
@@ -9617,13 +9617,13 @@
      },
      "textbook": [
       {
-       "no": 3,
-       "title": "石膏：用量是这本书最不合时宜的地方",
-       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/03-第3章-石膏：用量是这本书最不合时宜的地方.md"
+       "no": 6,
+       "title": "阴虚劳热：一方一法，不立总方",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/06-第6章-阴虚劳热：一方一法，不立总方.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "是三个",
      "unitEvidence": null
     },
     {
@@ -9643,8 +9643,8 @@
        "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/04-第4章-赭石：镇逆不是一个症状，是一条轴.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "赭石的",
      "unitEvidence": null
     },
     {
@@ -9664,8 +9664,8 @@
        "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/05-第5章-山药与山萸肉：把「补」写成可计量的做法.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "山萸肉",
      "unitEvidence": null
     },
     {
@@ -9685,8 +9685,8 @@
        "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/06-第6章-阴虚劳热：一方一法，不立总方.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "资生汤",
      "unitEvidence": null
     },
     {
@@ -9701,13 +9701,13 @@
      },
      "textbook": [
       {
-       "no": 7,
-       "title": "吐衄血证：止血先问血从哪里来",
-       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/07-第7章-吐衄血证：止血先问血从哪里来.md"
+       "no": 4,
+       "title": "赭石：镇逆不是一个症状，是一条轴",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/04-第4章-赭石：镇逆不是一个症状，是一条轴.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "是一个",
      "unitEvidence": null
     },
     {
@@ -9727,8 +9727,8 @@
        "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/08-第8章-脑充血：借来的病名，换掉的治法.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "脑充血",
      "unitEvidence": null
     },
     {
@@ -9748,8 +9748,8 @@
        "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/09-第9章-医案：他把「治好了」写成可复核的步骤.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "医案的",
      "unitEvidence": null
     },
     {
@@ -9769,8 +9769,8 @@
        "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/10-第10章-参西的边界：能借病名与验证，不能借解释与因果.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "参西的",
      "unitEvidence": null
     }
    ]

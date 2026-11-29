@@ -33,18 +33,18 @@
     "baseHours": 9837,
     "extHours": 90,
     "hbHours": 1620,
-    "baseChapters": 2307,
+    "baseChapters": 2308,
     "extChapters": 138,
     "hbChapters": 130,
-    "baseNonWs": 40503109,
+    "baseNonWs": 40701274,
     "extNonWs": 214152,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
-    "chapters": 2575,
-    "hanzi": 33433375,
-    "nonWs": 40953621,
+    "chapters": 2576,
+    "hanzi": 33579330,
+    "nonWs": 41151786,
     "metaWords": 34334273,
     "registryChapters": 1621,
     "registryChars": 28596788,
@@ -1197,9 +1197,9 @@
           "textbook": {
             "dir": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu",
             "exists": true,
-            "chapters": 10,
-            "hanzi": 400188,
-            "nonWs": 540223,
+            "chapters": 11,
+            "hanzi": 546143,
+            "nonWs": 738388,
             "metaChapters": 10,
             "metaWords": 459728,
             "status": "wip",
@@ -1225,7 +1225,9 @@
             "depth": 4,
             "order": 20
           },
-          "flags": []
+          "flags": [
+            "meta-disk-mismatch"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -2285,9 +2287,9 @@
           "textbook": {
             "dir": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu",
             "exists": true,
-            "chapters": 10,
-            "hanzi": 400188,
-            "nonWs": 540223,
+            "chapters": 11,
+            "hanzi": 546143,
+            "nonWs": 738388,
             "metaChapters": 10,
             "metaWords": 459728,
             "status": "wip",
@@ -2313,7 +2315,9 @@
             "depth": 4,
             "order": 20
           },
-          "flags": []
+          "flags": [
+            "meta-disk-mismatch"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -2905,7 +2909,7 @@
               },
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 10,
+              "chapters": 11,
               "status": "wip",
               "origin": "base",
               "prereqCount": 2,
@@ -3005,17 +3009,17 @@
         "baseHours": 1278,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 284,
+        "baseChapters": 285,
         "extChapters": 0,
         "hbChapters": 34,
-        "baseNonWs": 8558505,
+        "baseNonWs": 8756670,
         "extNonWs": 0,
         "hbNonWs": 53873,
         "coverageBaseHours": 87.7,
         "textbookHours": 1458,
-        "chapters": 318,
-        "hanzi": 6359708,
-        "nonWs": 8612378,
+        "chapters": 319,
+        "hanzi": 6505663,
+        "nonWs": 8810543,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "1–10",
@@ -23068,6 +23072,14 @@
       "detail": "教材 12 章 < 教学计划 27 章"
     },
     {
+      "slug": "01-zhongyi/23-zhongcan-xilu-xuandu",
+      "title": "医学衷中参西录选读",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 10 章 ≠ 磁盘 11 章"
+    },
+    {
       "slug": "02-zhongyao/11-zhongyao-yaodai-donglixue",
       "title": "中药药代动力学",
       "flags": [
@@ -23456,8 +23468,8 @@
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
-    "diskChapters": 2575,
-    "diskHanzi": 33433375,
+    "diskChapters": 2576,
+    "diskHanzi": 33579330,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []
