@@ -13,10 +13,10 @@
     "hanziCount": "上述文件 [\\u4e00-\\u9fa5] 字符数"
   },
   "gapBodyStats": {
-    "gapSubjects": 20,
-    "gapWithBody": 20,
-    "gapWithBodyChapters": 162,
-    "gapWithBodyChars": 623361,
+    "gapSubjects": 19,
+    "gapWithBody": 19,
+    "gapWithBodyChapters": 154,
+    "gapWithBodyChars": 592752,
     "gapNoBody": 0
   },
   "totals": {
@@ -26,32 +26,32 @@
     "electives": 18,
     "hours": 11547,
     "chaptersTarget": 2169,
-    "textbookSubjects": 169,
-    "baseSubjects": 149,
+    "textbookSubjects": 170,
+    "baseSubjects": 150,
     "extSubjects": 2,
     "hbSubjects": 18,
-    "baseHours": 8775,
+    "baseHours": 8829,
     "extHours": 90,
     "hbHours": 1620,
-    "baseChapters": 2135,
+    "baseChapters": 2153,
     "extChapters": 138,
     "hbChapters": 130,
-    "baseNonWs": 38523355,
+    "baseNonWs": 38999807,
     "extNonWs": 214152,
     "hbNonWs": 236360,
-    "coverageBaseHours": 76,
-    "coverageBaseSubjects": 78.8,
-    "textbookHours": 10485,
-    "chapters": 2403,
-    "hanzi": 31999696,
-    "nonWs": 38973867,
+    "coverageBaseHours": 76.5,
+    "coverageBaseSubjects": 79.4,
+    "textbookHours": 10539,
+    "chapters": 2421,
+    "hanzi": 32384387,
+    "nonWs": 39450319,
     "metaWords": 33874545,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
     "registrySubjects": 101,
-    "coverageSubjects": 89.4,
-    "coverageHours": 90.8,
+    "coverageSubjects": 89.9,
+    "coverageHours": 91.3,
     "semesters": 10
   },
   "prereqStats": {
@@ -134,7 +134,7 @@
       "subjects": 35,
       "hours": 1926,
       "weekly": 107,
-      "textbooks": 29,
+      "textbooks": 30,
       "depts": 8
     },
     {
@@ -14035,10 +14035,10 @@
           "bridge": "病案首页→编码 NLP / HIS 集成→接口编排",
           "textbook": {
             "dir": "textbooks/06-guanli/11-yiyuan-xinxihua-bingan",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 18,
+            "hanzi": 352244,
+            "nonWs": 415100,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -14061,7 +14061,7 @@
             "order": 15
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -15486,10 +15486,10 @@
           "bridge": "病案首页→编码 NLP / HIS 集成→接口编排",
           "textbook": {
             "dir": "textbooks/06-guanli/11-yiyuan-xinxihua-bingan",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 18,
+            "hanzi": 352244,
+            "nonWs": 415100,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -15512,7 +15512,7 @@
             "order": 15
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -16310,7 +16310,7 @@
           "count": 8,
           "hours": 360,
           "weekly": 20,
-          "textbooks": 6,
+          "textbooks": 7,
           "subjects": [
             {
               "order": 13,
@@ -16360,7 +16360,7 @@
               "halfTerm": null,
               "chaptersTarget": 8,
               "chaptersPerWeek": 0.5,
-              "chapters": 0,
+              "chapters": 18,
               "status": "planned",
               "origin": "base",
               "prereqCount": 1,
@@ -16619,26 +16619,26 @@
         "electives": 9,
         "hours": 1296,
         "chaptersTarget": 292,
-        "textbookSubjects": 17,
-        "baseSubjects": 15,
+        "textbookSubjects": 18,
+        "baseSubjects": 16,
         "extSubjects": 0,
         "hbSubjects": 2,
-        "baseHours": 684,
+        "baseHours": 738,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 262,
+        "baseChapters": 280,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 5515794,
+        "baseNonWs": 5930894,
         "extNonWs": 0,
         "hbNonWs": 22516,
-        "coverageBaseHours": 52.8,
-        "textbookHours": 864,
-        "chapters": 274,
-        "hanzi": 4707183,
-        "nonWs": 5538310,
-        "coverageSubjects": 65.4,
-        "coverageHours": 66.7,
+        "coverageBaseHours": 56.9,
+        "textbookHours": 918,
+        "chapters": 292,
+        "hanzi": 5059427,
+        "nonWs": 5953410,
+        "coverageSubjects": 69.2,
+        "coverageHours": 70.8,
         "semesterSpan": "4–10",
         "peakWeekly": 20,
         "peakSemester": 7
@@ -16765,8 +16765,8 @@
             "dir": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei",
             "exists": true,
             "chapters": 26,
-            "hanzi": 40473,
-            "nonWs": 68911,
+            "hanzi": 52555,
+            "nonWs": 92318,
             "metaChapters": 26,
             "metaWords": 12224,
             "status": "wip",
@@ -16860,8 +16860,8 @@
             "dir": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu",
             "exists": true,
             "chapters": 10,
-            "hanzi": 14674,
-            "nonWs": 25711,
+            "hanzi": 20480,
+            "nonWs": 36306,
             "metaChapters": 10,
             "metaWords": 11351,
             "status": "wip",
@@ -17420,8 +17420,8 @@
             "dir": "textbooks/07-zhineng/17-zhongyi-xinxi-xue",
             "exists": true,
             "chapters": 34,
-            "hanzi": 46027,
-            "nonWs": 82059,
+            "hanzi": 60586,
+            "nonWs": 109409,
             "metaChapters": 34,
             "metaWords": 19545,
             "status": "wip",
@@ -17706,8 +17706,8 @@
             "dir": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei",
             "exists": true,
             "chapters": 26,
-            "hanzi": 40473,
-            "nonWs": 68911,
+            "hanzi": 52555,
+            "nonWs": 92318,
             "metaChapters": 26,
             "metaWords": 12224,
             "status": "wip",
@@ -17801,8 +17801,8 @@
             "dir": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu",
             "exists": true,
             "chapters": 10,
-            "hanzi": 14674,
-            "nonWs": 25711,
+            "hanzi": 20480,
+            "nonWs": 36306,
             "metaChapters": 10,
             "metaWords": 11351,
             "status": "wip",
@@ -17853,8 +17853,8 @@
             "dir": "textbooks/07-zhineng/17-zhongyi-xinxi-xue",
             "exists": true,
             "chapters": 34,
-            "hanzi": 46027,
-            "nonWs": 82059,
+            "hanzi": 60586,
+            "nonWs": 109409,
             "metaChapters": 34,
             "metaWords": 19545,
             "status": "wip",
@@ -18875,14 +18875,14 @@
         "baseChapters": 206,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 1222773,
+        "baseNonWs": 1284125,
         "extNonWs": 0,
         "hbNonWs": 22580,
         "coverageBaseHours": 85.7,
         "textbookHours": 1260,
         "chapters": 218,
-        "hanzi": 774929,
-        "nonWs": 1245353,
+        "hanzi": 807376,
+        "nonWs": 1306705,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "3–10",
@@ -23210,18 +23210,6 @@
           "note": "教学章已有正文（8 章 / 2.8 万字），未接教材出版线"
         },
         {
-          "slug": "11-yiyuan-xinxihua-bingan",
-          "title": "医院信息化与病案管理",
-          "type": "Build",
-          "semester": 7,
-          "hours": 54,
-          "body": {
-            "chapters": 8,
-            "chars": 30609
-          },
-          "note": "教学章已有正文（8 章 / 3.1 万字），未接教材出版线"
-        },
-        {
           "slug": "12-zhongyiyao-biaozhunhua",
           "title": "中医药标准化",
           "type": "Build",
@@ -23419,6 +23407,14 @@
       "detail": "meta 0 章 ≠ 磁盘 10 章"
     },
     {
+      "slug": "06-guanli/11-yiyuan-xinxihua-bingan",
+      "title": "医院信息化与病案管理",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 18 章"
+    },
+    {
       "slug": "07-zhineng/01-yixue-rengong-zhineng-daolun",
       "title": "医学人工智能导论",
       "flags": [
@@ -23551,10 +23547,10 @@
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
-    "diskChapters": 2403,
-    "diskHanzi": 31999696,
+    "diskChapters": 2421,
+    "diskHanzi": 32384387,
     "registryFiles": 100,
-    "subjectsWithoutTextbook": 20,
+    "subjectsWithoutTextbook": 19,
     "unmatchedRegistrySubjects": []
   }
 }

@@ -51,8 +51,66 @@ def _mk(lines, sec_no, sec_title, idx):
             'sub': sub, 'title': '', 'body': '\n'.join(lines)}
 
 
+def _strip_dup_no(text):
+    """「12.1.1 12.1.1 病案管理的任务与流程」这类重复编号，只留一次。"""
+    m = re.match(r'^((?:[0-9]+\.)*[0-9]+)\s+\1\s+(.*)$', text)
+    if m:
+        return m.group(1), m.group(2).strip()
+    m = re.match(r'^((?:[0-9]+\.)*[0-9]+)\s+(.*)$', text)
+    if m:
+        return m.group(1), m.group(2).strip()
+    return '', text.strip()
+
+
+def parse_coded(wb):
+    """列式母本：A=章号 B=节号 C=小节号 D=类型码(1 要点 / 11 正文) E=文本。"""
+    chapters = []
+    for name in wb.sheetnames:
+        if not re.match(r'^\d{2}\s+\S', name.strip()):
+            continue
+        ws = wb[name]
+        cur_no, cur_title = None, name.strip()
+        sec_no, sec_title = '', ''
+        sub_no, sub_title = '', ''
+        tip = ''
+        subs = []
+        idx = {}
+        for row in ws.iter_rows(values_only=True):
+            v = [('' if c is None else str(c)).strip() for c in row] + [''] * 5
+            a, b, c, d, e = v[0], v[1], v[2], v[3], v[4]
+            if not e:
+                continue
+            if a and not b and not c and not d:
+                cur_no = int(a) if a.isdigit() else (cur_no or len(chapters) + 1)
+                cur_title = e
+            elif b:
+                sec_no, sec_title = _strip_dup_no(e)
+                sub_no, sub_title, tip = '', '', ''
+            elif c:
+                sub_no, sub_title = _strip_dup_no(e)
+                tip = ''
+            elif d == '1':
+                tip = e
+            elif d == '11':
+                if not cur_no:
+                    cur_no = len(chapters) + 1
+                sid = sec_no or '?'
+                idx[sid] = idx.get(sid, 0) + 1
+                sub = f'{sid}.{idx[sid]}'
+                subs.append({'sec': sec_no, 'secTitle': sec_title, 'sub': sub,
+                             'title': sub_title or tip, 'tip': tip, 'body': e})
+        if subs:
+            chapters.append({'no': int(cur_no) if cur_no else len(chapters) + 1,
+                             'title': cur_title, 'sheet': name.strip(),
+                             'units': subs,
+                             'hanzi': sum(hanzi(u['body']) for u in subs)})
+    return chapters
+
+
 def parse(book_path):
     wb = openpyxl.load_workbook(book_path, read_only=True, data_only=True)
+    if not any(re.match(r'^第.+章', s.strip()) for s in wb.sheetnames):
+        return parse_coded(wb)
     chapters = []
     for name in wb.sheetnames:
         if not re.match(r'^第.+章', name.strip()):
@@ -123,6 +181,12 @@ def build(book_path, std):
     chapters = parse(book_path)
     units = []
     for ch in chapters:
+        if 'sections' not in ch:
+            ch['sections'] = [
+                {'no': s_no, 'title': s_title,
+                 'units': [u for u in ch['units'] if u['sec'] == s_no]}
+                for (s_no, s_title) in sorted({(u['sec'], u['secTitle']) for u in ch['units']})
+            ]
         for u in ch['units']:
             loc = f"教材·第{ch['no']}章·{u['sub']}"
             units.append({

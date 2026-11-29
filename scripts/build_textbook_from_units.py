@@ -127,20 +127,38 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals):
         )
     L.append("")
 
+    # ── 底本正文（母本层教材：逐字搬入单元正文；教学层教材则由下面的讲义正文承担）──
+    if not teaching_doc.strip():
+        L.append("## 底本正文（逐字）")
+        L.append("")
+        L.append(
+            "以下按 N.1 的 locator 逐单元照录母本正文，**一字未改**；"
+            "改写与判断在 N.2–N.5，二者不混排。"
+        )
+        L.append("")
+        for u in cu:
+            head = (u.get("title") or "").strip()
+            loc = u.get("locator") or ""
+            L.append(f"### {loc}" + (f" · {head}" if head else ""))
+            L.append("")
+            L.append(anonymize(u.get("body") or "").strip())
+            L.append("")
+
     # ── 讲义正文（课程判断层原样搬入）──
-    L.append("## 讲义正文")
-    L.append("")
-    for key in re.findall(r"^##\s+(.+)$", teaching_doc, re.M):
-        if key.startswith("资料来源") or key.strip() in ("代价与边界",) or re.fullmatch(r"[一二三四五六七八九十]+、代价与边界", key.strip()):
-            continue
-        body = section(teaching_doc, key)
-        if not body:
-            continue
-        L.append(f"### {key.strip()}")
+    if teaching_doc.strip():
+        L.append("## 讲义正文")
         L.append("")
-        L.append(body)
-        L.append("")
-        doc_hanzi += hanzi(body)
+        for key in re.findall(r"^##\s+(.+)$", teaching_doc, re.M):
+            if key.startswith("资料来源") or key.strip() in ("代价与边界",) or re.fullmatch(r"[一二三四五六七八九十]+、代价与边界", key.strip()):
+                continue
+            body = section(teaching_doc, key)
+            if not body:
+                continue
+            L.append(f"### {key.strip()}")
+            L.append("")
+            L.append(body)
+            L.append("")
+            doc_hanzi += hanzi(body)
 
     if doc_hanzi and doc_hanzi < 6000:
         L.insert(3, (

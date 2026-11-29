@@ -119,6 +119,12 @@
       "rewriteBlocks": false,
       "granularity": "母本章",
       "why": "中医信息学：教材章按母本粒度出（34 章，不并入教学章），由 build_textbook_from_units.py 从 standards/zhongyi-xinxi-xue/units.json 整篇产出（判断层在 textbook-hand.json），--std zhongyi-xinxi-xue --check 逐字节比对。"
+    },
+    "11-yiyuan-xinxihua-bingan": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "granularity": "母本章",
+      "why": "医院信息化与病案管理：教材章按母本粒度出（18 章），从 standards/11-yiyuan-xinxihua-bingan/units.json 整篇产出（判断层在 textbook-hand.json），--std 11-yiyuan-xinxihua-bingan --check 逐字节比对。"
     }
   }
 }

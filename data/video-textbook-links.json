@@ -5,8 +5,8 @@
  "totals": {
   "courses": 189,
   "lectures": 2447,
-  "linkedCourses": 121,
-  "linkedLectures": 2006,
+  "linkedCourses": 122,
+  "linkedLectures": 2014,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -27,7 +27,6 @@
    "05-zhongyi-wenhua-chuanbo",
    "07-zhongyi-jiaoyu-xue",
    "08-jiankang-fuwu-guanli",
-   "11-yiyuan-xinxihua-bingan",
    "12-zhongyiyao-biaozhunhua",
    "14-zhishichanquan-zhuanhua",
    "15-zhongyi-guojijiaoyu"
@@ -32323,11 +32322,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 0,
+   "textbookChapters": 18,
    "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 8,
+   "status": "linked",
+   "linkedLectures": 8,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -32339,10 +32338,16 @@
       "no": 1,
       "title": "医院信息系统的构成：系统不是模块清单，是记录的分布图"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "卫生信息系统概论",
+       "file": "textbooks/06-guanli/11-yiyuan-xinxihua-bingan/05-第5章-卫生信息系统概论.md"
+      }
+     ],
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:医院信息系统的构成"
     },
     {
      "lectureNo": 2,
@@ -32354,10 +32359,16 @@
       "no": 2,
       "title": "标准、编码与互操作：编码少一位，整组就匹配不上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 18,
+       "title": "卫生信息管理与 tcmP 平台",
+       "file": "textbooks/06-guanli/11-yiyuan-xinxihua-bingan/18-第18章-卫生信息管理与 tcmP 平台.md"
+      }
+     ],
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:编码与互操作"
     },
     {
      "lectureNo": 3,
@@ -32369,10 +32380,16 @@
       "no": 3,
       "title": "电子病历与临床信息系统：写得快不等于写得对，签了名才算写完"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "电子病历与临床信息系统",
+       "file": "textbooks/06-guanli/11-yiyuan-xinxihua-bingan/06-第6章-电子病历与临床信息系统.md"
+      }
+     ],
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:电子病历与临床信息系统"
     },
     {
      "lectureNo": 4,
@@ -32384,10 +32401,16 @@
       "no": 4,
       "title": "病案首页与主诊断：一个诊断选错，整组都错"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 12,
+       "title": "病案与医疗数据管理",
+       "file": "textbooks/06-guanli/11-yiyuan-xinxihua-bingan/12-第12章-病案与医疗数据管理.md"
+      }
+     ],
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:病案首页与主诊断"
     },
     {
      "lectureNo": 5,
@@ -32399,10 +32422,16 @@
       "no": 5,
       "title": "数据质量与统计上报：同一个数，三个分母"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "卫生信息管理导论",
+       "file": "textbooks/06-guanli/11-yiyuan-xinxihua-bingan/01-第1章-卫生信息管理导论.md"
+      }
+     ],
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:数据质量与统计上报"
     },
     {
      "lectureNo": 6,
@@ -32414,10 +32443,16 @@
       "no": 6,
       "title": "信息安全与权限：能登录的人越多，签名越不值钱"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "卫生信息管理导论",
+       "file": "textbooks/06-guanli/11-yiyuan-xinxihua-bingan/01-第1章-卫生信息管理导论.md"
+      }
+     ],
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:信息安全与权限"
     },
     {
      "lectureNo": 7,
@@ -32429,10 +32464,16 @@
       "no": 7,
       "title": "项目实施与验收：验收单上不能写「满足临床需要」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "卫生信息系统概论",
+       "file": "textbooks/06-guanli/11-yiyuan-xinxihua-bingan/05-第5章-卫生信息系统概论.md"
+      }
+     ],
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:项目实施与验收"
     },
     {
      "lectureNo": 8,
@@ -32444,10 +32485,16 @@
       "no": 8,
       "title": "智慧医院与规划：评级是体检报告，不是成绩单"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 17,
+       "title": "智慧医疗与数字健康",
+       "file": "textbooks/06-guanli/11-yiyuan-xinxihua-bingan/17-第17章-智慧医疗与数字健康.md"
+      }
+     ],
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:智慧医院与规划"
     }
    ]
   },
