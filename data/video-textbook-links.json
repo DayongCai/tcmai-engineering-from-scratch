@@ -5,8 +5,8 @@
  "totals": {
   "courses": 189,
   "lectures": 2447,
-  "linkedCourses": 95,
-  "linkedLectures": 1758,
+  "linkedCourses": 99,
+  "linkedLectures": 1804,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -32,8 +32,6 @@
    "13-zhongyi-zhengji-xue",
    "14-kangfu-gongcheng-zhiju",
    "15-gushang-kangfu-pingding",
-   "02-jichu-huli-xue",
-   "12-jiwei-zhengzheng-huli",
    "02-zhongyiyao-zhengce-fagui",
    "03-zhongyi-guanli-xue",
    "05-zhongyi-wenhua-chuanbo",
@@ -54,9 +52,7 @@
    "12-shuzi-renti-xuni-fangzhen",
    "13-zhongyi-duomotai-ronghe",
    "14-yixue-shuju-anquan-yinsi",
-   "15-zhongyi-ai-lunli-zhili",
-   "11-kouqiang-hemian-waike",
-   "09-yixue-yichuan-xue"
+   "15-zhongyi-ai-lunli-zhili"
   ]
  },
  "courses": [
@@ -23139,11 +23135,11 @@
    "videoStatus": "platform",
    "lectures": 14,
    "teachingChapters": 14,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 14,
+   "textbookChapters": 14,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 14,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -23155,8 +23151,14 @@
       "no": 1,
       "title": "技能练到能被打断再接着做完，才算练成"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "护理综合技能概述与训练要求",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/01-第1章-护理综合技能概述与训练要求.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23170,8 +23172,14 @@
       "no": 2,
       "title": "核对不是问一句，是给患者一次纠正你的资格"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "技能操作中的患者安全与权益保护",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/02-第2章-技能操作中的患者安全与权益保护.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23185,8 +23193,14 @@
       "no": 3,
       "title": "一个测量值的意义，取决于你同时记下的条件"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "生命体征与一般状况观察技能",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/03-第3章-生命体征与一般状况观察技能.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23200,8 +23214,14 @@
       "no": 4,
       "title": "核对能防给错人，防不了不该给"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "给药相关护理技能",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/04-第4章-给药相关护理技能.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23215,8 +23235,14 @@
       "no": 5,
       "title": "无菌技术的难点不是不碰，是承认自己已经碰了"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "无菌技术与伤口护理技能",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/05-第5章-无菌技术与伤口护理技能.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23230,8 +23256,14 @@
       "no": 6,
       "title": "给氧是最容易被「顺手打开」的一项技术"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "氧疗与气道护理技能",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/06-第6章-氧疗与气道护理技能.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23245,8 +23277,14 @@
       "no": 7,
       "title": "排泄观察的价值在记录，不在处置"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "排泄与导尿护理技能",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/07-第7章-排泄与导尿护理技能.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23260,8 +23298,14 @@
       "no": 8,
       "title": "翻身的意义不在翻，在翻完之后看了什么"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "体位、活动与转运技能",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/08-第8章-体位、活动与转运技能.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23275,8 +23319,14 @@
       "no": 9,
       "title": "复苏配合的关键是知道自己的位置，不是抢着做"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "急救与复苏配合技能",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/09-第9章-急救与复苏配合技能.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23290,8 +23340,14 @@
       "no": 10,
       "title": "中医护理技术的门槛不在手法，在什么情况下不做"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "中医护理技能",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/10-第10章-中医护理技能.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23305,8 +23361,14 @@
       "no": 11,
       "title": "术前准备的每一件事，都是为术后那一次观察留基线"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 11,
+       "title": "围手术期与专科协作技能",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/11-第11章-围手术期与专科协作技能.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23320,8 +23382,14 @@
       "no": 12,
       "title": "演练的价值不在演得像，在复盘时敢说哪一步没做"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 12,
+       "title": "综合模拟训练与情景演练",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/12-第12章-综合模拟训练与情景演练.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23335,8 +23403,14 @@
       "no": 13,
       "title": "考核的成品是一份改进项，不是一个分数"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 13,
+       "title": "技能考核与教学团队协作",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/13-第13章-技能考核与教学团队协作.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -23350,8 +23424,14 @@
       "no": 14,
       "title": "质量管理的证据在复核，不在报告数量"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 14,
+       "title": "技能风险、质量管理与社区居家",
+       "file": "textbooks/05-huli/02-jichu-huli-xue/14-第14章-技能风险、质量管理与社区居家.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -25375,11 +25455,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -25391,8 +25471,14 @@
       "no": 1,
       "title": "分诊不是排队，是把有限的注意力按分钟重新分配"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "分诊、优先级与团队协作",
+       "file": "textbooks/05-huli/12-jiwei-zhengzheng-huli/01-第1章-分诊、优先级与团队协作.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -25406,8 +25492,14 @@
       "no": 2,
       "title": "复苏的成败不在手法漂亮，而在中断的那几十秒"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "心搏骤停与心肺复苏、除颤",
+       "file": "textbooks/05-huli/12-jiwei-zhengzheng-huli/02-第2章-心搏骤停与心肺复苏、除颤.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -25421,8 +25513,14 @@
       "no": 3,
       "title": "休克先看灌注够不够，再问血压低不低"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "休克、严重过敏与液体复苏",
+       "file": "textbooks/05-huli/12-jiwei-zhengzheng-huli/03-第3章-休克、严重过敏与液体复苏.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -25436,8 +25534,14 @@
       "no": 4,
       "title": "呼吸急症先保氧合，病因留到气道通了再谈"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "呼吸急症、呼吸衰竭与通气支持",
+       "file": "textbooks/05-huli/12-jiwei-zhengzheng-huli/04-第4章-呼吸急症、呼吸衰竭与通气支持.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -25451,8 +25555,14 @@
       "no": 5,
       "title": "中毒先问时间与途径，解毒从来不是第一动作"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "急性中毒与理化因素损伤",
+       "file": "textbooks/05-huli/12-jiwei-zhengzheng-huli/05-第5章-急性中毒与理化因素损伤.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -25466,8 +25576,14 @@
       "no": 6,
       "title": "多发伤的死有三个高峰，护理各守一段"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "创伤与多发伤的重症护理",
+       "file": "textbooks/05-huli/12-jiwei-zhengzheng-huli/06-第6章-创伤与多发伤的重症护理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -25481,8 +25597,14 @@
       "no": 7,
       "title": "监护仪给的是数，护士要给的是趋势"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "重症监测、常用技术与配合",
+       "file": "textbooks/05-huli/12-jiwei-zhengzheng-huli/07-第7章-重症监测、常用技术与配合.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -25496,8 +25618,14 @@
       "no": 8,
       "title": "意识下降先当急症处理，别急着给它贴标签"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "意识障碍、抽搐与谵妄管理",
+       "file": "textbooks/05-huli/12-jiwei-zhengzheng-huli/08-第8章-意识障碍、抽搐与谵妄管理.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -25511,8 +25639,14 @@
       "no": 9,
       "title": "转运是一次可控的病情恶化，不是一段路程"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "特殊人群急症与转运安全",
+       "file": "textbooks/05-huli/12-jiwei-zhengzheng-huli/09-第9章-特殊人群急症与转运安全.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -25526,8 +25660,14 @@
       "no": 10,
       "title": "抢救记录写的是可复核的时刻，不是事后的叙述"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "抢救记录、质量与伦理决策",
+       "file": "textbooks/05-huli/12-jiwei-zhengzheng-huli/10-第10章-抢救记录、质量与伦理决策.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -41451,11 +41591,11 @@
    "videoStatus": "platform",
    "lectures": 10,
    "teachingChapters": 10,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 10,
+   "textbookChapters": 10,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 10,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -41467,8 +41607,14 @@
       "no": 1,
       "title": "一个科的边界不在器官上，在「谁能承担后果」上"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "口腔颌面外科的范围与边界",
+       "file": "textbooks/08-wuguan/11-kouqiang-hemian-waike/01-第1章-口腔颌面外科的范围与边界.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -41482,8 +41628,14 @@
       "no": 2,
       "title": "层次是防线，间隙是走廊"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "颌面部解剖：头颈部的层次与间隙",
+       "file": "textbooks/08-wuguan/11-kouqiang-hemian-waike/02-第2章-颌面部解剖：头颈部的层次与间隙.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -41497,8 +41649,14 @@
       "no": 3,
       "title": "火毒是结论，不是原因"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "颌面部感染的病因病机",
+       "file": "textbooks/08-wuguan/11-kouqiang-hemian-waike/03-第3章-颌面部感染的病因病机.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -41512,8 +41670,14 @@
       "no": 4,
       "title": "肿、痛、脓：三个词，九种组合，只有一种可以「等」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "辨证：肿、痛、脓的判据",
+       "file": "textbooks/08-wuguan/11-kouqiang-hemian-waike/04-第4章-辨证：肿、痛、脓的判据.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -41527,8 +41691,14 @@
       "no": 5,
       "title": "消托补管时间，刀管空间：两套手段不能互相代付"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "治法与手术的边界",
+       "file": "textbooks/08-wuguan/11-kouqiang-hemian-waike/05-第5章-治法与手术的边界.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -41542,8 +41712,14 @@
       "no": 6,
       "title": "十个病名是一条深度轴：从疖到走黄，差的是「脓有没有出路」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "疮疡与痈疽：从疖到走黄",
+       "file": "textbooks/08-wuguan/11-kouqiang-hemian-waike/06-第6章-疮疡与痈疽：从疖到走黄.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -41557,8 +41733,14 @@
       "no": 7,
       "title": "急不是病重，是窗口短：八个病证，三种钟"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "颌面外伤与口齿急症",
+       "file": "textbooks/08-wuguan/11-kouqiang-hemian-waike/07-第7章-颌面外伤与口齿急症.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -41572,8 +41754,14 @@
       "no": 8,
       "title": "术后调护的第一顺位不是「补」，是三条通道"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "术后调护与康复",
+       "file": "textbooks/08-wuguan/11-kouqiang-hemian-waike/08-第8章-术后调护与康复.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -41587,8 +41775,14 @@
       "no": 9,
       "title": "识别并发症靠的不是经验，是术前就写好的那张「如果」清单"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "并发症识别与风险沟通",
+       "file": "textbooks/08-wuguan/11-kouqiang-hemian-waike/09-第9章-并发症识别与风险沟通.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -41602,8 +41796,14 @@
       "no": 10,
       "title": "病历、同意书、转诊单，写的是同一件事：把判断搬出脑袋"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "病历、知情同意与转诊",
+       "file": "textbooks/08-wuguan/11-kouqiang-hemian-waike/10-第10章-病历、知情同意与转诊.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
@@ -45306,11 +45506,11 @@
    "videoStatus": "platform",
    "lectures": 12,
    "teachingChapters": 12,
-   "textbookChapters": 0,
-   "mappedBy": null,
-   "status": "no-textbook",
-   "linkedLectures": 0,
-   "unlinkedLectures": 12,
+   "textbookChapters": 12,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 12,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -45322,8 +45522,14 @@
       "no": 1,
       "title": "遗传学的医学价值不在「找到那个基因」，在「把个体风险从人群平均里拆出来」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "医学遗传学概论",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/01-第1章-医学遗传学概论.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45337,8 +45543,14 @@
       "no": 2,
       "title": "基因不是「一段编码」，是一套带开关的坐标系"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "基因的结构与组织",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/02-第2章-基因的结构与组织.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45352,8 +45564,14 @@
       "no": 3,
       "title": "突变的后果不取决于它多大，取决于它落在哪一格、以及阅读框还在不在"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "基因突变与效应",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/03-第3章-基因突变与效应.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45367,8 +45585,14 @@
       "no": 4,
       "title": "系谱不是「看图猜病」，是一台把家族史折成概率的机器"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "系谱分析与传递方式",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/04-第4章-系谱分析与传递方式.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45382,8 +45606,14 @@
       "no": 5,
       "title": "单基因病的「单」，说的是传递单位，不是病因的单一性"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "单基因遗传病",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/05-第5章-单基因遗传病.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45397,8 +45627,14 @@
       "no": 6,
       "title": "多基因病不在某一条染色体上，在「易患性的分布」里"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "多基因遗传与阈值模型",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/06-第6章-多基因遗传与阈值模型.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45412,8 +45648,14 @@
       "no": 7,
       "title": "再发风险不是一个数字，是一个随每条新信息改动的后验"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 7,
+       "title": "易感性与再发风险",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/07-第7章-易感性与再发风险.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45427,8 +45669,14 @@
       "no": 8,
       "title": "核型是一条「分辨率就是判据」的技术"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "核型与染色体畸变",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/08-第8章-核型与染色体畸变.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45442,8 +45690,14 @@
       "no": 9,
       "title": "染色体病的表型不是「某个基因坏了」，是「一整批基因的剂量偏了」"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "常见染色体病",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/09-第9章-常见染色体病.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45457,8 +45711,14 @@
       "no": 10,
       "title": "遗传平衡不是自然界的常态，是一把用来量「什么力在起作用」的尺子"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "群体遗传学",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/10-第10章-群体遗传学.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45472,8 +45732,14 @@
       "no": 11,
       "title": "遗传咨询的产出不是「一个风险数字」，是一份能在几个选项里做决定的框架"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 11,
+       "title": "临床遗传学",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/11-第11章-临床遗传学.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -45487,8 +45753,14 @@
       "no": 12,
       "title": "「禀赋」不是遗传学的同义词，它是一套描述系统，价值在提问而不在术语对接"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 12,
+       "title": "中医遗传学",
+       "file": "textbooks/09-jichu/09-yixue-yichuan-xue/12-第12章-中医遗传学.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     }
