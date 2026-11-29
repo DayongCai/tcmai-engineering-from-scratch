@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 121,
-  "linkedLectures": 2002,
+  "linkedLectures": 2006,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -37594,8 +37594,8 @@
    "textbookChapters": 26,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 0,
-   "unlinkedLectures": 6,
+   "linkedLectures": 4,
+   "unlinkedLectures": 2,
    "rows": [
     {
      "lectureNo": 1,
@@ -37607,9 +37607,15 @@
       "no": 1,
       "title": "「指下难明」不是修辞：仪器要解决的是留证，不是替代手指"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 11,
+       "title": "中医药通用六快：吃 · 喝 · 拉 · 撒 · 睡 · 警觉安全",
+       "file": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei/11-第11章-中医药通用六快：吃 · 喝 · 拉 · 撒 · 睡 · 警觉安全.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是替代",
      "unitEvidence": null
     },
     {
@@ -37622,9 +37628,15 @@
       "no": 2,
       "title": "结论的上限由信号质量封顶：一次两百倍的压缩，误差不会自己报告"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "多模态融合与四诊合参",
+       "file": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei/10-第10章-多模态融合与四诊合参.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "结论的",
      "unitEvidence": null
     },
     {
@@ -37652,9 +37664,15 @@
       "no": 4,
       "title": "「诊法常以平旦」：条件不写进元数据，这次采集就等于没做"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 15,
+       "title": "智能四诊数据采集（与四元 · 六快衔接）",
+       "file": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei/15-第15章-智能四诊数据采集（与四元 · 六快衔接）.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "「诊法",
      "unitEvidence": null
     },
     {
@@ -37667,9 +37685,15 @@
       "no": 5,
       "title": "从样机到器械：四道门，以及一道不该打开的门"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 24,
+       "title": "科技布局与未来（含实验）",
+       "file": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei/24-第24章-科技布局与未来（含实验）.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "四道门",
      "unitEvidence": null
     },
     {
@@ -37986,9 +38010,9 @@
      },
      "textbook": [
       {
-       "no": 1,
-       "title": "绪论——从知识图谱到中医知识树",
-       "file": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu/01-第1章-绪论——从知识图谱到中医知识树.md"
+       "no": 9,
+       "title": "知识树的应用",
+       "file": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu/09-第9章-知识树的应用.md"
       }
      ],
      "linkedBy": "keyword",
@@ -38022,13 +38046,13 @@
      },
      "textbook": [
       {
-       "no": 1,
-       "title": "绪论——从知识图谱到中医知识树",
-       "file": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu/01-第1章-绪论——从知识图谱到中医知识树.md"
+       "no": 6,
+       "title": "跨枝经脉：五行与经络、六经",
+       "file": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu/06-第6章-跨枝经脉：五行与经络、六经.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "只有一",
+     "keyword": "「恶寒",
      "unitEvidence": null
     }
    ]
@@ -40485,8 +40509,8 @@
    "videoStatus": "platform",
    "lectures": 6,
    "teachingChapters": 6,
-   "textbookChapters": 6,
-   "mappedBy": "teaching=textbook 序号",
+   "textbookChapters": 34,
+   "mappedBy": null,
    "status": "linked",
    "linkedLectures": 6,
    "unlinkedLectures": 0,
@@ -40504,12 +40528,12 @@
      "textbook": [
       {
        "no": 1,
-       "title": "三元结构：第三根支柱是语义，不是算力",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/01-第1章-三元结构：第三根支柱是语义，不是算力.md"
+       "title": "公理 0 · 三为枢纽：信息的三元结构",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/01-第1章-公理 0 · 三为枢纽：信息的三元结构.md"
       }
      ],
-     "linkedBy": "order",
-     "keyword": null,
+     "linkedBy": "keyword",
+     "keyword": "三元结构",
      "unitEvidence": null
     },
     {
@@ -40524,14 +40548,14 @@
      },
      "textbook": [
       {
-       "no": 2,
-       "title": "学科定位：研究对象是信息的运动",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/02-第2章-学科定位：研究对象是信息的运动.md"
+       "no": 12,
+       "title": "绪论——从信息检索到信息挖掘",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/12-第12章-绪论——从信息检索到信息挖掘.md"
       }
      ],
-     "linkedBy": "order",
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:学科定位"
     },
     {
      "lectureNo": 3,
@@ -40545,14 +40569,14 @@
      },
      "textbook": [
       {
-       "no": 3,
-       "title": "标准化：标准是代码里的枚举与校验",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/03-第3章-标准化：标准是代码里的枚举与校验.md"
+       "no": 15,
+       "title": "中医药信息标准化",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/15-第15章-中医药信息标准化.md"
       }
      ],
-     "linkedBy": "order",
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:标准化"
     },
     {
      "lectureNo": 4,
@@ -40566,14 +40590,14 @@
      },
      "textbook": [
       {
-       "no": 4,
-       "title": "挖掘：规则是假设，不是知识",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/04-第4章-挖掘：规则是假设，不是知识.md"
+       "no": 20,
+       "title": "关联规则挖掘",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/20-第20章-关联规则挖掘.md"
       }
      ],
-     "linkedBy": "order",
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:lift"
     },
     {
      "lectureNo": 5,
@@ -40587,14 +40611,14 @@
      },
      "textbook": [
       {
-       "no": 5,
-       "title": "学科建设：先保资源，再做挖掘",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/05-第5章-学科建设：先保资源，再做挖掘.md"
+       "no": 25,
+       "title": "学科建设与人才培养",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/25-第25章-学科建设与人才培养.md"
       }
      ],
-     "linkedBy": "order",
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:学科建设"
     },
     {
      "lectureNo": 6,
@@ -40608,14 +40632,14 @@
      },
      "textbook": [
       {
-       "no": 6,
-       "title": "临床信息：采集负担决定数据质量",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/06-第6章-临床信息：采集负担决定数据质量.md"
+       "no": 28,
+       "title": "中医临床信息学概述",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/28-第28章-中医临床信息学概述.md"
       }
      ],
-     "linkedBy": "order",
+     "linkedBy": "unit",
      "keyword": null,
-     "unitEvidence": null
+     "unitEvidence": "unit-body:临床信息"
     }
    ]
   },

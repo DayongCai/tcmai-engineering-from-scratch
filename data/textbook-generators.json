@@ -101,6 +101,24 @@
       "generator": "scripts/build_textbook_from_units.py",
       "rewriteBlocks": false,
       "why": "中医AI伦理与治理：教材章由 build_textbook_from_units.py 从 standards/zhongyi-ai-lunli-zhili/units.json 整篇产出（判断层在 textbook-hand.json），--std zhongyi-ai-lunli-zhili --check 逐字节比对。"
+    },
+    "03-zhongyi-zhineng-shebei": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "granularity": "母本章",
+      "why": "中医智能仪器与可穿戴设备：教材章按母本粒度出（26 章，不并入教学章），由 build_textbook_from_units.py 从 standards/zhongyi-zhineng-shebei/units.json 整篇产出（判断层在 textbook-hand.json），--std zhongyi-zhineng-shebei --check 逐字节比对。"
+    },
+    "05-zhongyi-zhishi-tupu": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "granularity": "母本章",
+      "why": "中医知识树：教材章按母本粒度出（10 章，不并入教学章），由 build_textbook_from_units.py 从 standards/knowledge-tree/units.json 整篇产出（判断层在 textbook-hand.json），--std knowledge-tree --check 逐字节比对。"
+    },
+    "17-zhongyi-xinxi-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "granularity": "母本章",
+      "why": "中医信息学：教材章按母本粒度出（34 章，不并入教学章），由 build_textbook_from_units.py 从 standards/zhongyi-xinxi-xue/units.json 整篇产出（判断层在 textbook-hand.json），--std zhongyi-xinxi-xue --check 逐字节比对。"
     }
   }
 }

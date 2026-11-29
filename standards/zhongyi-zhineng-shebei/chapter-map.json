@@ -1,0 +1,138 @@
+{
+ "$generated": "python scratch/mk_muben_config.py",
+ "std": "zhongyi-zhineng-shebei",
+ "granularity": "母本章",
+ "note": "母本层教材：教材章 = 母本章；与 departments 教学章是多对一关系。",
+ "chapters": [
+  {
+   "textbookChapter": 1,
+   "title": "绪论——从器械到可穿戴：中医智能仪器学",
+   "units": 6
+  },
+  {
+   "textbookChapter": 2,
+   "title": "学科定位与认知地图：120 门学科 · 语义张量 · 四阶",
+   "units": 17
+  },
+  {
+   "textbookChapter": 3,
+   "title": "可感测物理量四元：光子 · 电子电压 · 质量 · 运动",
+   "units": 6
+  },
+  {
+   "textbookChapter": 4,
+   "title": "中医智能仪器的分类与可穿戴形态",
+   "units": 4
+  },
+  {
+   "textbookChapter": 5,
+   "title": "生理信号通道",
+   "units": 5
+  },
+  {
+   "textbookChapter": 6,
+   "title": "数据标准与互操作",
+   "units": 7
+  },
+  {
+   "textbookChapter": 7,
+   "title": "信号质量与设备质控",
+   "units": 6
+  },
+  {
+   "textbookChapter": 8,
+   "title": "Holter 心律检测与 HRV 分析",
+   "units": 10
+  },
+  {
+   "textbookChapter": 9,
+   "title": "脉象与舌象的客观化",
+   "units": 7
+  },
+  {
+   "textbookChapter": 10,
+   "title": "多模态融合与四诊合参",
+   "units": 7
+  },
+  {
+   "textbookChapter": 11,
+   "title": "中医药通用六快：吃 · 喝 · 拉 · 撒 · 睡 · 警觉安全",
+   "units": 6
+  },
+  {
+   "textbookChapter": 12,
+   "title": "健康自动评价：从可穿戴数据到评分",
+   "units": 10
+  },
+  {
+   "textbookChapter": 13,
+   "title": "临床应用与可穿戴场景",
+   "units": 5
+  },
+  {
+   "textbookChapter": 14,
+   "title": "智能中医学：概念与「象—素—候—证」框架",
+   "units": 11
+  },
+  {
+   "textbookChapter": 15,
+   "title": "智能四诊数据采集（与四元 · 六快衔接）",
+   "units": 7
+  },
+  {
+   "textbookChapter": 16,
+   "title": "智能中医诊疗标准化：数据 · 过程 · 疗效",
+   "units": 5
+  },
+  {
+   "textbookChapter": 17,
+   "title": "典型应用：中医慢性疼痛智能诊疗",
+   "units": 5
+  },
+  {
+   "textbookChapter": 18,
+   "title": "智慧中医学：内涵、任务与教材体系",
+   "units": 8
+  },
+  {
+   "textbookChapter": 19,
+   "title": "智慧中医伦理要求与基本条件",
+   "units": 6
+  },
+  {
+   "textbookChapter": 20,
+   "title": "智能装备 · 扩展现实 · 生成式人工智能",
+   "units": 8
+  },
+  {
+   "textbookChapter": 21,
+   "title": "智慧中医综合实训：设备清单与改进方法",
+   "units": 9
+  },
+  {
+   "textbookChapter": 22,
+   "title": "伦理、安全与展望（含实验）",
+   "units": 9
+  },
+  {
+   "textbookChapter": 23,
+   "title": "光遗传学与神经调控（2026 诺贝尔生理学或医学奖）",
+   "units": 7
+  },
+  {
+   "textbookChapter": 24,
+   "title": "科技布局与未来（含实验）",
+   "units": 10
+  },
+  {
+   "textbookChapter": 25,
+   "title": "发展前景与展望（含实验）",
+   "units": 11
+  },
+  {
+   "textbookChapter": 26,
+   "title": "实验（扩展：四元捕获 · 六快评价 · 光遗传学辨析）",
+   "units": 12
+  }
+ ]
+}

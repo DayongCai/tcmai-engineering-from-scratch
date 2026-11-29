@@ -1,0 +1,58 @@
+{
+ "$generated": "python scratch/mk_muben_config.py",
+ "std": "knowledge-tree",
+ "granularity": "母本章",
+ "note": "母本层教材：教材章 = 母本章；与 departments 教学章是多对一关系。",
+ "chapters": [
+  {
+   "textbookChapter": 1,
+   "title": "绪论——从知识图谱到中医知识树",
+   "units": 15
+  },
+  {
+   "textbookChapter": 2,
+   "title": "中医药知识的表示基础",
+   "units": 11
+  },
+  {
+   "textbookChapter": 3,
+   "title": "须与根：哲学根基与核心公理",
+   "units": 8
+  },
+  {
+   "textbookChapter": 4,
+   "title": "干与枝：院系域与学科分枝",
+   "units": 9
+  },
+  {
+   "textbookChapter": 5,
+   "title": "叶层：章节知识点与病证单元",
+   "units": 12
+  },
+  {
+   "textbookChapter": 6,
+   "title": "跨枝经脉：五行与经络、六经",
+   "units": 9
+  },
+  {
+   "textbookChapter": 7,
+   "title": "病证桥接与 ICD-11 编码",
+   "units": 7
+  },
+  {
+   "textbookChapter": 8,
+   "title": "构建管线与工程实现",
+   "units": 9
+  },
+  {
+   "textbookChapter": 9,
+   "title": "知识树的应用",
+   "units": 7
+  },
+  {
+   "textbookChapter": 10,
+   "title": "实验",
+   "units": 11
+  }
+ ]
+}

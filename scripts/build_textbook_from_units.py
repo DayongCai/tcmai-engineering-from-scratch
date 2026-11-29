@@ -63,6 +63,12 @@ def hanzi(s):
 
 def first_sentence(s):
     s = re.sub(r"\s+", " ", (s or "").strip())
+    if s.startswith("|"):
+        # 表格类单元：取第一行非分隔线的单元格，读成「表：甲 · 乙 · 丙」
+        cells = [c.strip() for c in s.split("|") if c.strip() and not re.fullmatch(r"[-:\s]+", c)]
+        if cells:
+            return ("表：" + " · ".join(cells))[:40]
+    s = s.replace("|", "｜")
     m = re.match(r"(.{0,40}?)[。；！？]", s)
     return m.group(1) if m else s[:40]
 
@@ -247,11 +253,23 @@ def main():
             units_by_sub.setdefault(str(u.get("sub")), u)
 
         tdir = os.path.join(ROOT, "departments", cfg["dept"], cfg["course"], "chapters")
-        teaching = sorted(os.listdir(tdir)) if os.path.isdir(tdir) else []
-        if len(teaching) != len(cfg["chapters"]):
-            print(f"✗ {std}: 教学章 {len(teaching)} ≠ 配置章 {len(cfg['chapters'])}")
-            problems += 1
-            continue
+        teaching_dirs = sorted(os.listdir(tdir)) if os.path.isdir(tdir) else []
+        # 两种教材口径并存：
+        #  ① 教学层教材：一章对一个教学章（教学章数必须等于配置章数）；
+        #  ② 母本层教材：教材章按母本粒度出（如 26 母本章 vs 6 教学章），此时 ch["teaching"] 省略。
+        #     只有显式给了 teaching 的章，才要求该教学章目录存在。
+        linked = [ch for ch in cfg["chapters"] if ch.get("teaching")]
+        if len(linked) == len(cfg["chapters"]):
+            if len(teaching_dirs) != len(cfg["chapters"]):
+                print(f"✗ {std}: 教学章 {len(teaching_dirs)} ≠ 配置章 {len(cfg['chapters'])}")
+                problems += 1
+                continue
+        else:
+            bad = [ch["teaching"] for ch in linked if ch["teaching"] not in teaching_dirs]
+            if bad:
+                print(f"✗ {std}: 配置引用的教学章不存在：{bad[:3]}")
+                problems += 1
+                continue
 
         # 目录 00-目录-四级编码.md 归 scripts/build_toc_4level.js，本脚本不写（双写必然漂移）
         out_dir = os.path.join(ROOT, "textbooks", cfg["dept"], cfg["course"])
@@ -279,10 +297,10 @@ def main():
                 continue
             ch_units = [units_by_sub.get((str(n), str(s))) or units_by_sub[str(s)] for s in ch["units"]]
 
-            tslug = ch["teaching"]
-            doc = read(os.path.join(tdir, tslug, "docs", "zh.md"))
+            tslug = ch.get("teaching")
+            doc = read(os.path.join(tdir, tslug, "docs", "zh.md")) if tslug else ""
             quiz = []
-            qp = os.path.join(tdir, tslug, "quiz.json")
+            qp = os.path.join(tdir, tslug, "quiz.json") if tslug else ""
             if os.path.isfile(qp):
                 try:
                     q = read_json(qp)
