@@ -13,10 +13,10 @@
     "hanziCount": "上述文件 [\\u4e00-\\u9fa5] 字符数"
   },
   "gapBodyStats": {
-    "gapSubjects": 46,
-    "gapWithBody": 46,
-    "gapWithBodyChapters": 404,
-    "gapWithBodyChars": 1694023,
+    "gapSubjects": 42,
+    "gapWithBody": 42,
+    "gapWithBodyChapters": 358,
+    "gapWithBodyChars": 1502677,
     "gapNoBody": 0
   },
   "totals": {
@@ -26,32 +26,32 @@
     "electives": 18,
     "hours": 11547,
     "chaptersTarget": 2169,
-    "textbookSubjects": 143,
-    "baseSubjects": 123,
+    "textbookSubjects": 147,
+    "baseSubjects": 127,
     "extSubjects": 2,
     "hbSubjects": 18,
-    "baseHours": 7155,
+    "baseHours": 7407,
     "extHours": 90,
     "hbHours": 1620,
-    "baseChapters": 1893,
+    "baseChapters": 1939,
     "extChapters": 138,
     "hbChapters": 130,
-    "baseNonWs": 36938293,
+    "baseNonWs": 37206191,
     "extNonWs": 214152,
     "hbNonWs": 236360,
-    "coverageBaseHours": 62,
-    "coverageBaseSubjects": 65.1,
-    "textbookHours": 8865,
-    "chapters": 2161,
-    "hanzi": 30985298,
-    "nonWs": 37388805,
+    "coverageBaseHours": 64.1,
+    "coverageBaseSubjects": 67.2,
+    "textbookHours": 9117,
+    "chapters": 2207,
+    "hanzi": 31172633,
+    "nonWs": 37656703,
     "metaWords": 33874545,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
     "registrySubjects": 101,
-    "coverageSubjects": 75.7,
-    "coverageHours": 76.8,
+    "coverageSubjects": 77.8,
+    "coverageHours": 79,
     "semesters": 10
   },
   "prereqStats": {
@@ -84,7 +84,7 @@
       "subjects": 11,
       "hours": 684,
       "weekly": 38,
-      "textbooks": 10,
+      "textbooks": 11,
       "depts": 5
     },
     {
@@ -94,7 +94,7 @@
       "subjects": 16,
       "hours": 936,
       "weekly": 52,
-      "textbooks": 15,
+      "textbooks": 16,
       "depts": 6
     },
     {
@@ -134,7 +134,7 @@
       "subjects": 35,
       "hours": 1926,
       "weekly": 107,
-      "textbooks": 18,
+      "textbooks": 20,
       "depts": 8
     },
     {
@@ -10338,10 +10338,10 @@
           "bridge": "护理操作→标准作业流程 / 生命体征→异常检测",
           "textbook": {
             "dir": "textbooks/05-huli/02-jichu-huli-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 14,
+            "hanzi": 52573,
+            "nonWs": 74191,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -10362,7 +10362,7 @@
             "order": 2
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -10821,10 +10821,10 @@
           "bridge": "危重评分→风险模型 / 抢救流程→实时决策支持",
           "textbook": {
             "dir": "textbooks/05-huli/12-jiwei-zhengzheng-huli",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 39858,
+            "nonWs": 55982,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -10848,7 +10848,7 @@
             "order": 23
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -11661,10 +11661,10 @@
           "bridge": "护理操作→标准作业流程 / 生命体征→异常检测",
           "textbook": {
             "dir": "textbooks/05-huli/02-jichu-huli-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 14,
+            "hanzi": 52573,
+            "nonWs": 74191,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -11685,7 +11685,7 @@
             "order": 2
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -12703,10 +12703,10 @@
           "bridge": "危重评分→风险模型 / 抢救流程→实时决策支持",
           "textbook": {
             "dir": "textbooks/05-huli/12-jiwei-zhengzheng-huli",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 39858,
+            "nonWs": 55982,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -12730,7 +12730,7 @@
             "order": 23
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -12925,7 +12925,7 @@
           "count": 3,
           "hours": 180,
           "weekly": 10,
-          "textbooks": 2,
+          "textbooks": 3,
           "subjects": [
             {
               "order": 1,
@@ -12958,7 +12958,7 @@
               "halfTerm": null,
               "chaptersTarget": 14,
               "chaptersPerWeek": 0.9,
-              "chapters": 0,
+              "chapters": 14,
               "status": "planned",
               "origin": "base",
               "prereqCount": 0,
@@ -13323,7 +13323,7 @@
           "count": 4,
           "hours": 180,
           "weekly": 10,
-          "textbooks": 3,
+          "textbooks": 4,
           "subjects": [
             {
               "order": 20,
@@ -13396,7 +13396,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -13515,26 +13515,26 @@
         "electives": 0,
         "hours": 1494,
         "chaptersTarget": 348,
-        "textbookSubjects": 25,
-        "baseSubjects": 23,
+        "textbookSubjects": 27,
+        "baseSubjects": 25,
         "extSubjects": 0,
         "hbSubjects": 2,
-        "baseHours": 1170,
+        "baseHours": 1314,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 382,
+        "baseChapters": 406,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 8134673,
+        "baseNonWs": 8264846,
         "extNonWs": 0,
         "hbNonWs": 23059,
-        "coverageBaseHours": 78.3,
-        "textbookHours": 1350,
-        "chapters": 394,
-        "hanzi": 7208915,
-        "nonWs": 8157732,
-        "coverageSubjects": 92.6,
-        "coverageHours": 90.4,
+        "coverageBaseHours": 88,
+        "textbookHours": 1494,
+        "chapters": 418,
+        "hanzi": 7301346,
+        "nonWs": 8287905,
+        "coverageSubjects": 100,
+        "coverageHours": 100,
         "semesterSpan": "2–10",
         "peakWeekly": 15,
         "peakSemester": 5
@@ -19388,10 +19388,10 @@
           "bridge": "颌面重建→三维规划 / 手术导航→配准算法",
           "textbook": {
             "dir": "textbooks/08-wuguan/11-kouqiang-hemian-waike",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 46465,
+            "nonWs": 66566,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -19415,7 +19415,7 @@
             "order": 14
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -20324,10 +20324,10 @@
           "bridge": "颌面重建→三维规划 / 手术导航→配准算法",
           "textbook": {
             "dir": "textbooks/08-wuguan/11-kouqiang-hemian-waike",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 10,
+            "hanzi": 46465,
+            "nonWs": 66566,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -20351,7 +20351,7 @@
             "order": 14
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -20710,7 +20710,7 @@
           "count": 4,
           "hours": 270,
           "weekly": 15,
-          "textbooks": 3,
+          "textbooks": 4,
           "subjects": [
             {
               "order": 11,
@@ -20774,7 +20774,7 @@
               "halfTerm": null,
               "chaptersTarget": 10,
               "chaptersPerWeek": 0.6,
-              "chapters": 0,
+              "chapters": 10,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -20876,26 +20876,26 @@
         "electives": 0,
         "hours": 1098,
         "chaptersTarget": 144,
-        "textbookSubjects": 16,
-        "baseSubjects": 12,
+        "textbookSubjects": 17,
+        "baseSubjects": 13,
         "extSubjects": 2,
         "hbSubjects": 2,
-        "baseHours": 756,
+        "baseHours": 828,
         "extHours": 90,
         "hbHours": 180,
-        "baseChapters": 112,
+        "baseChapters": 122,
         "extChapters": 138,
         "hbChapters": 12,
-        "baseNonWs": 946784,
+        "baseNonWs": 1013350,
         "extNonWs": 214152,
         "hbNonWs": 22578,
-        "coverageBaseHours": 68.9,
-        "textbookHours": 1026,
-        "chapters": 262,
-        "hanzi": 910881,
-        "nonWs": 1183514,
-        "coverageSubjects": 94.1,
-        "coverageHours": 93.4,
+        "coverageBaseHours": 75.4,
+        "textbookHours": 1098,
+        "chapters": 272,
+        "hanzi": 957346,
+        "nonWs": 1250080,
+        "coverageSubjects": 100,
+        "coverageHours": 100,
         "semesterSpan": "4–10",
         "peakWeekly": 19,
         "peakSemester": 6
@@ -21314,10 +21314,10 @@
           "bridge": "家系→贝叶斯网络 / 基因型—表型→关联分析",
           "textbook": {
             "dir": "textbooks/09-jichu/09-yixue-yichuan-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 12,
+            "hanzi": 48439,
+            "nonWs": 71159,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -21344,7 +21344,7 @@
             "order": 9
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -22141,10 +22141,10 @@
           "bridge": "家系→贝叶斯网络 / 基因型—表型→关联分析",
           "textbook": {
             "dir": "textbooks/09-jichu/09-yixue-yichuan-xue",
-            "exists": false,
-            "chapters": 0,
-            "hanzi": 0,
-            "nonWs": 0,
+            "exists": true,
+            "chapters": 12,
+            "hanzi": 48439,
+            "nonWs": 71159,
             "metaChapters": 0,
             "metaWords": 0,
             "status": "planned",
@@ -22171,7 +22171,7 @@
             "order": 9
           },
           "flags": [
-            "no-textbook"
+            "meta-disk-mismatch"
           ]
         },
         {
@@ -22718,7 +22718,7 @@
           "count": 3,
           "hours": 162,
           "weekly": 9,
-          "textbooks": 2,
+          "textbooks": 3,
           "subjects": [
             {
               "order": 8,
@@ -22751,7 +22751,7 @@
               },
               "chaptersTarget": 12,
               "chaptersPerWeek": 0.8,
-              "chapters": 0,
+              "chapters": 12,
               "status": "planned",
               "origin": "base",
               "prereqCount": 2,
@@ -22953,26 +22953,26 @@
         "electives": 0,
         "hours": 1035,
         "chaptersTarget": 315,
-        "textbookSubjects": 16,
-        "baseSubjects": 14,
+        "textbookSubjects": 17,
+        "baseSubjects": 15,
         "extSubjects": 0,
         "hbSubjects": 2,
-        "baseHours": 819,
+        "baseHours": 855,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 291,
+        "baseChapters": 303,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 6246980,
+        "baseNonWs": 6318139,
         "extNonWs": 0,
         "hbNonWs": 23038,
-        "coverageBaseHours": 79.1,
-        "textbookHours": 999,
-        "chapters": 303,
-        "hanzi": 5510959,
-        "nonWs": 6270018,
-        "coverageSubjects": 94.1,
-        "coverageHours": 96.5,
+        "coverageBaseHours": 82.6,
+        "textbookHours": 1035,
+        "chapters": 315,
+        "hanzi": 5559398,
+        "nonWs": 6341177,
+        "coverageSubjects": 100,
+        "coverageHours": 100,
         "semesterSpan": "1–10",
         "peakWeekly": 14,
         "peakSemester": 2
@@ -23264,32 +23264,7 @@
       "slug": "05-huli",
       "title": "护理系",
       "icon": "🩺",
-      "missing": [
-        {
-          "slug": "02-jichu-huli-xue",
-          "title": "基础护理学",
-          "type": "Core",
-          "semester": 2,
-          "hours": 72,
-          "body": {
-            "chapters": 14,
-            "chars": 57208
-          },
-          "note": "教学章已有正文（14 章 / 5.7 万字），未接教材出版线"
-        },
-        {
-          "slug": "12-jiwei-zhengzheng-huli",
-          "title": "急危重症护理学",
-          "type": "Clinic",
-          "semester": 7,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 40864
-          },
-          "note": "教学章已有正文（10 章 / 4.1 万字），未接教材出版线"
-        }
-      ]
+      "missing": []
     },
     {
       "slug": "06-guanli",
@@ -23561,39 +23536,13 @@
       "slug": "08-wuguan",
       "title": "五官口腔系",
       "icon": "👁️",
-      "missing": [
-        {
-          "slug": "11-kouqiang-hemian-waike",
-          "title": "口腔颌面外科学",
-          "type": "Clinic",
-          "semester": 7,
-          "hours": 72,
-          "body": {
-            "chapters": 10,
-            "chars": 45900
-          },
-          "note": "教学章已有正文（10 章 / 4.6 万字），未接教材出版线"
-        }
-      ]
+      "missing": []
     },
     {
       "slug": "09-jichu",
       "title": "基础医学院",
       "icon": "🧬",
-      "missing": [
-        {
-          "slug": "09-yixue-yichuan-xue",
-          "title": "医学遗传学",
-          "type": "Core",
-          "semester": 3,
-          "hours": 36,
-          "body": {
-            "chapters": 12,
-            "chars": 47374
-          },
-          "note": "教学章已有正文（12 章 / 4.7 万字），未接教材出版线"
-        }
-      ]
+      "missing": []
     }
   ],
   "exceptions": [
@@ -23641,6 +23590,22 @@
       "detail": "教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存）"
     },
     {
+      "slug": "05-huli/02-jichu-huli-xue",
+      "title": "基础护理学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 14 章"
+    },
+    {
+      "slug": "05-huli/12-jiwei-zhengzheng-huli",
+      "title": "急危重症护理学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
       "slug": "07-zhineng/01-yixue-rengong-zhineng-daolun",
       "title": "医学人工智能导论",
       "flags": [
@@ -23656,15 +23621,31 @@
         "manual-source"
       ],
       "detail": "registry status=manual：人工整理层，非纯抽取"
+    },
+    {
+      "slug": "08-wuguan/11-kouqiang-hemian-waike",
+      "title": "口腔颌面外科学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "09-jichu/09-yixue-yichuan-xue",
+      "title": "医学遗传学",
+      "flags": [
+        "meta-disk-mismatch"
+      ],
+      "detail": "meta 0 章 ≠ 磁盘 12 章"
     }
   ],
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
-    "diskChapters": 2161,
-    "diskHanzi": 30985298,
+    "diskChapters": 2207,
+    "diskHanzi": 31172633,
     "registryFiles": 100,
-    "subjectsWithoutTextbook": 46,
+    "subjectsWithoutTextbook": 42,
     "unmatchedRegistrySubjects": []
   }
 }

@@ -1,0 +1,163 @@
+{
+  "dept": "05-huli",
+  "course": "02-jichu-huli-xue",
+  "courseTitle": "基础护理技能",
+  "layerLabel": "派生底本层",
+  "layerNote": "本库无独立的《基础护理技能》母本，单元由底本按 chapter-map 重排（locator 记「派生·第N章·X.Y」，母本位置记在每单元的 source 字段）",
+  "basisEvidence": "standards/jichu-huli/units.json（18 单元 / 355,351 汉字 / 18 章）",
+  "docConfig": "standards/jichu-huli/doc-config.json",
+  "interfaces": [
+    {
+      "course": "《护理学导论》",
+      "how": "技能的训练逻辑与专业角色来自导论，本课只把它落到可操作、可考核的步骤上"
+    },
+    {
+      "course": "《急危重症护理学》",
+      "how": "急救配合与监护在本课只到「基础层的配合」，分钟级的判断留给重症课"
+    },
+    {
+      "course": "《中医护理技术》",
+      "how": "中医护理技术的适应证与禁忌在本课只给门槛，具体手法与处方归中医护理技术课"
+    },
+    {
+      "course": "《护理管理与质量》",
+      "how": "第 13、14 章的考核与质量管理在此打底，指标体系与评价方法归管理课"
+    }
+  ],
+  "reading": [
+    "`standards/jichu-huli/chapter-map.json`——教学章 ↔ 单元 ↔ 母本章的对照与分组理由",
+    "`standards/jichu-huli/textbook-hand.json`——判断层（N.2 / N.5 / 思考题，人写）"
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "teaching": "01-gaishu-gufan",
+      "title": "护理综合技能概述与训练要求",
+      "question": "技能练到什么程度才算练成？三条可观察标准是什么？",
+      "units": [
+        "1.1.2",
+        "2.1.2"
+      ]
+    },
+    {
+      "n": 2,
+      "teaching": "02-anquan-quanyi",
+      "title": "技能操作中的患者安全与权益保护",
+      "question": "核对为什么不是问一句，而要给患者一次纠正的机会？",
+      "units": [
+        "3.1.2"
+      ]
+    },
+    {
+      "n": 3,
+      "teaching": "03-shengming-tizheng",
+      "title": "生命体征与一般状况观察技能",
+      "question": "一个测出来的数值，缺了什么就无法与下次比较？",
+      "units": [
+        "4.1.2"
+      ]
+    },
+    {
+      "n": 4,
+      "teaching": "04-geiyao-jineng",
+      "title": "给药相关护理技能",
+      "question": "核对能防给错人，为什么防不了「不该给」？",
+      "units": [
+        "5.1.2"
+      ]
+    },
+    {
+      "n": 5,
+      "teaching": "05-wujun-shangkou",
+      "title": "无菌技术与伤口护理技能",
+      "question": "无菌技术真正的难点为什么是「承认自己已经碰了」？",
+      "units": [
+        "6.1.2"
+      ]
+    },
+    {
+      "n": 6,
+      "teaching": "06-yangliao-qidao",
+      "title": "氧疗与气道护理技能",
+      "question": "给氧为什么是最容易被「顺手打开」的一项技术？",
+      "units": [
+        "7.1.2"
+      ]
+    },
+    {
+      "n": 7,
+      "teaching": "07-paixie-daoniao",
+      "title": "排泄与导尿护理技能",
+      "question": "排泄观察的价值为什么在记录而不在处置？",
+      "units": [
+        "8.1.2"
+      ]
+    },
+    {
+      "n": 8,
+      "teaching": "08-tiwei-zhuanyun",
+      "title": "体位、活动与转运技能",
+      "question": "翻身的价值为什么不在翻，而在翻完之后看了什么？",
+      "units": [
+        "9.1.2"
+      ]
+    },
+    {
+      "n": 9,
+      "teaching": "09-jijiu-fuhui",
+      "title": "急救与复苏配合技能",
+      "question": "复苏配合凭什么先讲「位置」后讲「动作」？",
+      "units": [
+        "10.1.2"
+      ]
+    },
+    {
+      "n": 10,
+      "teaching": "10-zhongyi-jineng",
+      "title": "中医护理技能",
+      "question": "中医护理技术的门槛，为什么在「什么情况下不做」？",
+      "units": [
+        "11.1.2"
+      ]
+    },
+    {
+      "n": 11,
+      "teaching": "11-weishoushu-xiezuo",
+      "title": "围手术期与专科协作技能",
+      "question": "术前准备的真正产出，为什么是「记下来了」而不是「做完了」？",
+      "units": [
+        "12.1.2"
+      ]
+    },
+    {
+      "n": 12,
+      "teaching": "12-monixing-xunlian",
+      "title": "综合模拟训练与情景演练",
+      "question": "演练的价值，为什么在「敢说哪一步没做」？",
+      "units": [
+        "13.1.2"
+      ]
+    },
+    {
+      "n": 13,
+      "teaching": "13-kaohe-pingjia",
+      "title": "技能考核与教学团队协作",
+      "question": "考核的成品为什么是一份改进项，而不是一个分数？",
+      "units": [
+        "14.1.2",
+        "15.1.2"
+      ]
+    },
+    {
+      "n": 14,
+      "teaching": "14-zhiliang-shequ",
+      "title": "技能风险、质量管理与社区居家",
+      "question": "质量管理的证据为什么在复核，而不在报告数量？",
+      "units": [
+        "16.1.2",
+        "17.1.2",
+        "18.1.2"
+      ]
+    }
+  ]
+}

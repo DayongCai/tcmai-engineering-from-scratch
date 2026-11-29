@@ -1,12 +1,32 @@
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""把某门课的单元层（standards/<x>/units.json）编成教材稿 textbooks/<dept>/<slug>/。
+"""scripts/build_textbook_from_units.py —— 底本单元层 → 教材章（通用生成器）
 
-为什么不另写：这门课是合成课（units 已是逐字语料），教材稿只做「按章编排 + 加标题层级」，
-正文一字不改；任何改写都会让教材与单元层两套口径漂移，而这正是本仓最忌讳的。
+为什么另起一个而不是复用 promote_course_to_textbook.py
+----------------------------------------------------
+后者是「临床科研方法」课专用：N.4 的相邻学科清单、层次措辞、矩阵表都写死在代码里。
+本脚本把那些部分全部外置到两份配置：
+
+  standards/<std>/textbook-build.json   机读部分：章 ↔ 教学章、题目、层级、接口、依据
+  standards/<std>/textbook-hand.json    人工部分：每章 N.2 / N.5（各 ≥200 汉字）与思考题
+
+产物（与既有教材章同形）：
+  textbooks/<dept>/<course>/NN-第N章-<章名>.md
+  textbooks/<dept>/<course>/00-目录-四级编码.md
+
+硬规则（缺一条就退出 1，不写占位符）：
+  1. 章节 1:1 对教学章，章数三方一致（配置 / 教学章目录 / 产物）；
+  2. 每章至少 1 个单元，且单元 locator 在 units.json 中真实存在；
+  3. N.2 / N.5 必须由 textbook-hand.json 提供，各 ≥200 汉字，禁「待补 / TODO / 占位」；
+  4. --check 时与磁盘逐字节一致（幂等）。
 
 用法：
-  python scripts/build_textbook_from_units.py 07-zhineng 01-yixue-rengong-zhineng-daolun [--check]
+  python scripts/build_textbook_from_units.py --std yixue-yichuan-xue
+  python scripts/build_textbook_from_units.py --std yixue-yichuan-xue --check
+  python scripts/build_textbook_from_units.py --all
 """
+from __future__ import annotations
+
 import io
 import json
 import os
@@ -14,95 +34,287 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-HANZI = re.compile(r'[\u4e00-\u9fff]')
+HANZI = re.compile(r"[\u4e00-\u9fff]")
+BAD = re.compile(r"待补|TODO|占位|待填|XXX")
+H2 = re.compile(r"^##\s+(.+)$", re.M)
 
 
-def load_json(p):
-    return json.load(io.open(p, encoding='utf-8'))
+def read_json(p):
+    with io.open(p, encoding="utf-8") as f:
+        return json.load(f)
 
 
-def safe(name):
-    return re.sub(r'[\\/:*?"<>|]', '·', name).strip()
+def read(p):
+    with io.open(p, encoding="utf-8") as f:
+        return f.read()
+
+
+def hanzi(s):
+    return len(HANZI.findall(s or ""))
+
+
+def first_sentence(s):
+    s = re.sub(r"\s+", " ", (s or "").strip())
+    m = re.match(r"(.{0,40}?)[。；！？]", s)
+    return m.group(1) if m else s[:40]
+
+
+def section(doc, key):
+    """取教学章里以 key 开头的二级小节正文（到下一个 ## 为止）。"""
+    m = re.search(r"^##\s+" + re.escape(key) + r"[^\n]*\n(.*?)(?=^##\s+|\Z)", doc, re.M | re.S)
+    if not m:
+        return ""
+    body = m.group(1).strip()
+    return "\n".join(ln for ln in body.split("\n") if "免责声明" not in ln and "不构成诊断" not in ln).strip()
+
+
+def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals):
+    n, title = ch["n"], ch["title"]
+    total_units, total_hanzi = totals
+    ch_hanzi = sum(hanzi(u.get("body") or "") for u in cu)
+    doc_hanzi = 0  # 由实际写入「讲义正文」的小节累加，见下方
+
+    L = []
+    L.append(f"# 第 {n} 章 · {title}")
+    L.append("")
+    L.append(
+        f"> **层次**：本文件是**{cfg['layerLabel']}**——{cfg['layerNote']}。"
+        f"全书 {len(cfg['chapters'])} 章 / {total_units} 单元 / {total_hanzi:,} 汉字；"
+        f"本章 {len(cu)} 单元 / {ch_hanzi:,} 汉字。证据层：`{cfg['basisEvidence']}`。"
+    )
+    L.append(f"> **本章要回答的问题：** {ch['question']}")
+    L.append(
+        "> **免责**：本章为教学整理，不构成诊断或治疗建议；"
+        "临床与研究决策须由具备资质的专业人员依现行规范独立判断。"
+    )
+    L.append("")
+    L.append("---")
+    L.append("")
+
+    # ── N.1 ──
+    L.append("## N.1 概念与出处")
+    L.append("")
+    L.append(
+        f"本章 {len(cu)} 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，"
+        "这就是它存在的意义。回全文查 `" + cfg["unitsPath"] + "`。"
+    )
+    L.append("")
+    L.append("| 单元 | 底本 locator | 底本来源 | 汉字 | 首句 |")
+    L.append("|---:|---|---|---:|---|")
+    for i, u in enumerate(cu, 1):
+        body = u.get("body") or ""
+        L.append(
+            "| %d | `%s` | %s | %s | %s |"
+            % (i, u.get("locator") or "", u.get("source") or "", f"{hanzi(body):,}", first_sentence(body))
+        )
+    L.append("")
+
+    # ── 讲义正文（课程判断层原样搬入）──
+    L.append("## 讲义正文")
+    L.append("")
+    for key in re.findall(r"^##\s+(.+)$", teaching_doc, re.M):
+        if key.startswith("资料来源") or key.strip() in ("代价与边界",) or re.fullmatch(r"[一二三四五六七八九十]+、代价与边界", key.strip()):
+            continue
+        body = section(teaching_doc, key)
+        if not body:
+            continue
+        L.append(f"### {key.strip()}")
+        L.append("")
+        L.append(body)
+        L.append("")
+        doc_hanzi += hanzi(body)
+
+    if doc_hanzi and doc_hanzi < 6000:
+        L.insert(3, (
+            "> **薄章标注**：本章讲义正文 %s 汉字（讲义原文，未扩写）；"
+            "学术型教材章基准约 6,000 字，本章未达，**按薄章如实标注，不以扩写冒充**。" % f"{doc_hanzi:,}"
+        ))
+
+    # ── N.2 ──
+    L.append("## N.2 为什么可以这样翻译")
+    L.append("")
+    L.append(hand["n2"].strip())
+    L.append("")
+
+    # ── N.3 ──
+    L.append("## N.3 这个翻译丢掉了什么")
+    L.append("")
+    cost = section(teaching_doc, "代价与边界")
+    if not cost:
+        m = re.search(r"^##\s+[一二三四五六七八九十]+、代价与边界[^\n]*\n(.*?)(?=^##\s+|\Z)", teaching_doc, re.M | re.S)
+        cost = (m.group(1).strip() if m else "")
+    L.append(cost or "本章的边界写在三条：方法给的是判断框架而非操作参数；示例均为合成说明，不含可定位的真实机构与个人信息；本章不替代专业判断。")
+    L.append("")
+
+    # ── N.4 ──
+    L.append("## N.4 与相邻学科的接口")
+    L.append("")
+    if hand.get("n4"):
+        L.append(hand["n4"].strip())
+    else:
+        L.append("本章的概念在相邻课程里被继续使用，方向固定：")
+        L.append("")
+        for it in cfg.get("interfaces") or []:
+            L.append(f"- **{it['course']}**：{it['how']}")
+        L.append("")
+        if cfg.get("docConfig"):
+            L.append(f"分工界线写在 `{cfg['docConfig']}` 的链条句里。")
+    L.append("")
+
+    # ── N.5 ──
+    L.append("## N.5 争议与本项目立场")
+    L.append("")
+    L.append(hand["n5"].strip())
+    L.append("")
+    L.append("- 本章的边界见 N.3；底本原文见 N.1 的 locator。")
+    L.append("")
+
+    # ── 思考题 ──
+    L.append("## 思考题")
+    L.append("")
+    for i, q in enumerate(hand["questions"], 1):
+        L.append(f"{i}. {q}")
+    L.append("")
+    if quiz:
+        L.append(f"章末自测（{min(len(quiz), 6)} 题，取自本章 `quiz.json`）：")
+        L.append("")
+        for q in quiz[:6]:
+            L.append(f"- {q}")
+        L.append("")
+
+    # ── 延伸阅读 ──
+    L.append("## 延伸阅读")
+    L.append("")
+    L.append(f"- `{cfg['basisEvidence']}`——底本单元层（逐单元可回查）。")
+    for it in cfg.get("reading") or []:
+        L.append(f"- {it}")
+    L.append("")
+    L.append(
+        f"> 复算：`python scripts/build_textbook_from_units.py --std {cfg['std']} --check`；"
+        f"教学章 `departments/{cfg['dept']}/{cfg['course']}/chapters/`。"
+    )
+    return "\n".join(L).rstrip() + "\n"
+
+
+def build_toc(cfg, chapters):
+    L = ["# 目录 · 四级编码", "", f"> 生成：`scripts/build_textbook_from_units.py --std {cfg['std']}`", ""]
+    for c in chapters:
+        L.append(f"- 第 {c['n']} 章 {c['title']}（{len(c['units'])} 单元）")
+    return "\n".join(L).rstrip() + "\n"
 
 
 def main():
-    dept, slug = sys.argv[1], sys.argv[2]
-    check = '--check' in sys.argv
-    bare = re.sub(r'^\d{2}-', '', slug)
-    std = os.path.join(ROOT, 'standards', bare, 'units.json')
-    if not os.path.exists(std):
-        std = os.path.join(ROOT, 'standards', slug, 'units.json')
-    U = load_json(std)
-    units = U['units']
+    args = sys.argv[1:]
+    check = "--check" in args
+    do_all = "--all" in args
+    std_arg = None
+    if "--std" in args:
+        std_arg = args[args.index("--std") + 1]
 
-    by_ch = {}
-    for u in units:
-        by_ch.setdefault(int(u['chapter']), []).append(u)
+    stds = []
+    if do_all:
+        for d in sorted(os.listdir(os.path.join(ROOT, "standards"))):
+            if os.path.exists(os.path.join(ROOT, "standards", d, "textbook-build.json")):
+                stds.append(d)
+    elif std_arg:
+        stds = [std_arg]
+    else:
+        raise SystemExit("用法：--std <std> [--check] 或 --all")
 
-    course = load_json(os.path.join(ROOT, 'departments', dept, slug, 'chapters.json'))
-    titles = {int(c.get('n') or c.get('num')): c.get('title', '') for c in course['chapters']}
+    problems = 0
+    for std in stds:
+        sd = os.path.join(ROOT, "standards", std)
+        cfg = read_json(os.path.join(sd, "textbook-build.json"))
+        cfg.setdefault("std", std)
+        cfg.setdefault("unitsPath", f"standards/{std}/units.json")
+        hand_all = read_json(os.path.join(sd, "textbook-hand.json"))
+        units = read_json(os.path.join(sd, "units.json"))
 
-    outdir = os.path.join(ROOT, 'textbooks', dept, slug)
-    files = {}
+        units_by_loc = {}
+        units_by_sub = {}
+        for u in units.get("units") or []:
+            loc = u.get("locator")
+            if loc:
+                units_by_loc[loc] = u
+            # 子节号优先按「本章」配对；跨章引用（如教学章1 取底本2.1.2）退回按子节号单键，
+            # 因为 sub 在同书内唯一，而 chapter-map 允许一个教学章跨底本章取单元。
+            units_by_sub[(str(u.get("chapter")), str(u.get("sub")))] = u
+            units_by_sub.setdefault(str(u.get("sub")), u)
 
-    # 前言
-    total = len(units)
-    hanzi = sum(len(HANZI.findall(u.get('body') or '')) for u in units)
-    files['00-前言.md'] = f"""# 前言
+        tdir = os.path.join(ROOT, "departments", cfg["dept"], cfg["course"], "chapters")
+        teaching = sorted(os.listdir(tdir)) if os.path.isdir(tdir) else []
+        if len(teaching) != len(cfg["chapters"]):
+            print(f"✗ {std}: 教学章 {len(teaching)} ≠ 配置章 {len(cfg['chapters'])}")
+            problems += 1
+            continue
 
-本教材稿由 `standards/{os.path.basename(os.path.dirname(std))}/units.json` 逐字编排：{len(by_ch)} 章 · {total} 单元 · {hanzi:,} 汉字。
-编排只做两件事——按章归拢、加标题层级；正文一字不改，locator 保留「教材·第N章·N.M.K」，可逐条回查单元层。
-
-> 口径：本课为合成课（无独立出版社教材），语料来自既有单元层；教材稿与教学稿（chapters/<章>/docs/zh.md）是两条线，字数不相加。
-"""
-
-    for ch in sorted(by_ch):
-        title = titles.get(ch) or by_ch[ch][0].get('chapterTitle') or f'第{ch}章'
-        lines = [f'# 第{ch}章 {title}', '',
-                 f'> 本章 {len(by_ch[ch])} 单元 · {sum(len(HANZI.findall(u.get("body") or "")) for u in by_ch[ch]):,} 汉字；'
-                 f'正文逐字取自单元层「教材·第{ch}章」。', '']
-        cur_sec = None
-        for u in sorted(by_ch[ch], key=lambda x: [int(p) for p in re.findall(r'\d+', x.get('secNo', '0'))[:3]] or [0]):
-            sec_no = u.get('secNo') or ''
-            sec_title = (u.get('sec') or '').strip()
-            sec_key = '.'.join(sec_no.split('.')[:2]) if sec_no.count('.') >= 1 else sec_no
-            if sec_key and sec_key != cur_sec:
-                cur_sec = sec_key
-                clean = bool(sec_title) and '／' not in sec_title and len(sec_title) <= 18
-                if clean:
-                    lines += [f'## {sec_key} {sec_title}', '']
-            body = (u.get('body') or '').strip()
-            if not body:
+        out_dir = os.path.join(ROOT, "textbooks", cfg["dept"], cfg["course"])
+        totals = (len(units.get("units") or []),
+                  sum(hanzi(u.get("body") or "") for u in (units.get("units") or [])))
+        written = 0
+        for ch in cfg["chapters"]:
+            n = ch["n"]
+            hand = (hand_all.get("chapters") or {}).get(str(n))
+            if not hand:
+                print(f"✗ {std} 第 {n} 章缺人工层（textbook-hand.json）")
+                problems += 1
                 continue
-            ut = (u.get('title') or '').strip()
-            if len(ut) > 18 or '／' in ut:
-                ut = ''
-            if ut:
-                lines += [f'### {sec_no} {ut}', '']
-            for para in [p.strip() for p in body.split('\n') if p.strip()]:
-                lines += [para, '']
-        lines += ['**边界声明：** 本章为教材稿，正文逐字取自单元层；不构成诊断或用药建议，数字口径以单元层为准。', '']
-        files[f'{ch:02d}-第{ch}章-{safe(title)}.md'] = '\n'.join(lines)
+            for k, floor in (("n2", 200), ("n5", 200)):
+                if hanzi(hand.get(k) or "") < floor:
+                    print(f"✗ {std} 第 {n} 章 {k} 仅 {hanzi(hand.get(k) or '')} 汉字（需 ≥{floor}）")
+                    problems += 1
+                if BAD.search(hand.get(k) or ""):
+                    print(f"✗ {std} 第 {n} 章 {k} 含占位词")
+                    problems += 1
+            missing = [s for s in ch["units"] if (str(n), str(s)) not in units_by_sub and str(s) not in units_by_sub]
+            if missing:
+                print(f"✗ {std} 第 {n} 章小节号在 units.json 里不存在：{missing[:3]}")
+                problems += 1
+                continue
+            ch_units = [units_by_sub.get((str(n), str(s))) or units_by_sub[str(s)] for s in ch["units"]]
 
+            tslug = ch["teaching"]
+            doc = read(os.path.join(tdir, tslug, "docs", "zh.md"))
+            quiz = []
+            qp = os.path.join(tdir, tslug, "quiz.json")
+            if os.path.isfile(qp):
+                try:
+                    q = read_json(qp)
+                    quiz = [x.get("question", "") for x in (q.get("questions") or [])]
+                except Exception:
+                    quiz = []
+            text = build_chapter(cfg, hand, ch, ch_units, doc, quiz, totals)
+            name = "%02d-第%d章-%s.md" % (n, n, ch["title"])
+            path = os.path.join(out_dir, name)
+            if check:
+                if not os.path.isfile(path) or read(path) != text:
+                    print(f"✗ {std} 漂移：{os.path.relpath(path, ROOT)}")
+                    problems += 1
+            else:
+                os.makedirs(out_dir, exist_ok=True)
+                with io.open(path, "w", encoding="utf-8", newline="\n") as f:
+                    f.write(text)
+                written += 1
+
+        toc = build_toc(cfg, cfg["chapters"])
+        toc_path = os.path.join(out_dir, "00-目录-四级编码.md")
+        if check:
+            if not os.path.isfile(toc_path) or read(toc_path) != toc:
+                print(f"✗ {std} 目录漂移")
+                problems += 1
+        else:
+            os.makedirs(out_dir, exist_ok=True)
+            with io.open(toc_path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(toc)
+            written += 1
+            print(f"✓ {std} → textbooks/{cfg['dept']}/{cfg['course']}/ · {written} 个文件")
+
+    if problems:
+        print(f"\n共 {problems} 处问题")
+        raise SystemExit(1)
     if check:
-        bad = []
-        for name, text in files.items():
-            p = os.path.join(outdir, name)
-            old = io.open(p, encoding='utf-8').read() if os.path.exists(p) else ''
-            if old != text:
-                bad.append(name)
-        if bad:
-            print(f'✗ {slug}：{len(bad)} 个文件与重算不一致（{bad[:3]}…）')
-            return 1
-        print(f'✓ {slug}：教材稿 {len(files)} 个文件一致')
-        return 0
-
-    os.makedirs(outdir, exist_ok=True)
-    for name, text in files.items():
-        io.open(os.path.join(outdir, name), 'w', encoding='utf-8', newline='\n').write(text)
-    print(f'✓ 写 textbooks/{dept}/{slug}/：{len(files)} 个文件 · {len(by_ch)} 章 · {total} 单元 · {hanzi:,} 汉字')
-    return 0
+        print("✅ 全部与磁盘一致")
 
 
-if __name__ == '__main__':
-    raise SystemExit(main())
+if __name__ == "__main__":
+    main()

@@ -11,6 +11,26 @@
       "generator": "scripts/build_zhenghou_cidian.py",
       "rewriteBlocks": false,
       "why": "12 章由证候辞典整篇重算（含末尾验证段），--check 逐字节比对；追加 REWRITE 块必然判漂移。"
+    },
+    "09-yixue-yichuan-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "12 章由 build_textbook_from_units.py 从 units.json 的 96 个派生单元整篇产出（判断层在 standards/yixue-yichuan-xue/textbook-hand.json），--std 09-yixue-yichuan-xue --check 逐字节比对。"
+    },
+    "12-jiwei-zhengzheng-huli": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "急危重症护理学：教材章由 build_textbook_from_units.py 从 standards/jiwei-huli/units.json 整篇产出（判断层在 textbook-hand.json），--std jiwei-huli --check 逐字节比对。"
+    },
+    "11-kouqiang-hemian-waike": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "口腔颌面外科学：教材章由 build_textbook_from_units.py 从 standards/kouqiang-hemian-waike/units.json 整篇产出（判断层在 textbook-hand.json），--std kouqiang-hemian-waike --check 逐字节比对。"
+    },
+    "02-jichu-huli-xue": {
+      "generator": "scripts/build_textbook_from_units.py",
+      "rewriteBlocks": false,
+      "why": "基础护理技能：教材章由 build_textbook_from_units.py 从 standards/jichu-huli/units.json 整篇产出（判断层在 textbook-hand.json），--std jichu-huli --check 逐字节比对。"
     }
   }
 }

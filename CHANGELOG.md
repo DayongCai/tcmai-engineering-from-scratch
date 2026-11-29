@@ -1,5 +1,35 @@
 # 变更日志
 
+### 教材层补齐 4 门（143 → 147 / 189，77.8%）
+
+用户定的方向是「先做护理 2 / 五官 1 / 中医 1 / 基础 1」。本轮完成 4 门，中医那门（《医学衷中参西录》选读）需先把 265 个底本章映射到 10 个教学章，属编辑判断，只出了草案。
+
+| 学科 | 院系 | 教材章 | 底本单元 | 底本汉字 |
+|---|---|---:|---:|---:|
+| 医学遗传学 `09-yixue-yichuan-xue` | 基础 | 12 | 96 | 163,921 |
+| 急危重症护理学 `12-jiwei-zhengzheng-huli` | 护理 | 10 | 18 | 312,058 |
+| 口腔颌面外科学 `11-kouqiang-hemian-waike` | 五官 | 10 | 154 | 148,366 |
+| 基础护理技能 `02-jichu-huli-xue` | 护理 | 14 | 18 | 355,351 |
+
+**新生成器** `scripts/build_textbook_from_units.py`：底本单元层 → 教材章，判断层外置。
+
+- 输入：`standards/<std>/units.json` + `chapter-map.json` + 手写 `textbook-hand.json`；
+- 产物：`textbooks/<dept>/<course>/NN-第N章-*.md` + 目录，与既有教材章同形（层次 / 薄章标注 / N.1–N.5 / 思考题 / 延伸阅读）；
+- 硬规则：N.2、N.5 必须人写且各 ≥200 汉字，含「待补/TODO/占位」直接退 1，**不生成占位符**；`--check` 逐字节幂等；
+- 已接入 `npm run check`（`python scripts/build_textbook_from_units.py --all --check`），并登记进 `data/textbook-generators.json`，`test_rewrite_blocks` 因此跳过这 4 门（整篇由生成器复算）。
+
+**口径**：这 4 门的判断层由本次撰写，属「派生底本层」——底本正文逐单元搬运（locator 可回查 units.json），讲义正文取自课程章，N.2/N.5 是本轮新写，不是底本原文。
+
+验收：
+
+```
+board      147 / 189（77.8%）· 章 2,207 · 学时覆盖 79%
+生成器     --all --check ✅ 全部与磁盘一致
+看板/书/链接/实名门  rc=0（build_textbook_board --check、build_book --check、check_links --strict、check_anon_names）
+thin       《医学衷中参西录》选读：265→10 映射草案见 scratch（关键词归组只覆盖 74/265，需人工定分组）
+```
+
+
 ### 书卷在线预览页（PDF.js 单文件封装，不连 CDN）
 
 问题：书只有 EPUB/PDF 下载，读者不下载就看不到一页；跨源直读又被 CORS 挡（release 附件无 `Access-Control-Allow-Origin`）。
