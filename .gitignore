@@ -39,6 +39,10 @@ textbooks/**/build/
 #            + source-map.json（出处与指纹，小且需长期保存）
 # 重建：node scripts/import_materials.js
 standards/materials/*/content.json
+# 例外：内经全文语料是 10 章内经选读代码的运行时输入。它是派生件，但由入库的
+# 单份 md 源逐字节可重放（import_materials --only 实测与入库值 cmp 相同）；
+# 不入库的话，CI 上这 10 章必然 ENOENT，而 --only 会重写整张 registry，不能拿来当 CI 重建手段。
+!standards/materials/neijing-quanwen/content.json
 
 # Python
 __pycache__/
