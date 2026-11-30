@@ -9,11 +9,16 @@
  *   · `_tmp_01_ch9`、`_tmp_06_ch7`、`_tmp_lcz` 三个临时目录（共 85 个文件）。
  * 靠人眼在 1.2 万个文件里发现它们太晚，所以做成门。
  *
- * 三层判据（任一不满足即 exit 1）：
+ * 五层判据（任一不满足即 exit 1）：
  *   A. 根目录只允许 ALLOW 名单里的名字（新增要入库的文件必须显式登记，逼一次决定）；
  *   B. 根目录不许出现空格/括号/中点等 shell 事故特征名，也不许放日志与媒体派生物；
  *   C. **全库已跟踪文件**里不许有：事故特征名、`*.log/*.tmp/*.bak/*.orig/*.rej/*.swp`、
- *      `.DS_Store`、`Thumbs.db`，以及 `_tmp`/`.tmp_` 开头的临时目录内容。
+ *      `.DS_Store`、`Thumbs.db`，以及 `_tmp`/`.tmp_` 开头的临时目录内容；
+ *   D. **`.gitignore` 不许被削弱**：下面 REQUIRED_IGNORES 里那几条必须仍在（有人删规则就等于
+ *      给临时文件开了门，门禁却还全绿）；并且**不许有「已被忽略却仍被跟踪」的文件** ——
+ *      `git add -f` 是临时文件溜进 main 的现实路径，`git ls-files -ci` 能当场揪出来；
+ *   E. 根目录 `outputs/` 只许放登记过的三件索引（它同样是生成物，只是路径被站点与看板直接引用，
+ *      所以留在原地而不是 dist/）。
  *
  * 只看「已跟踪」：本机未入库的缓存（node_modules、scratch、.cache）本来就不该进这道门。
  *
@@ -62,6 +67,31 @@ const DIST_ALLOW = new Set([
   'kt-history.html',      // scripts/build_kt_history_html.py
 ]);
 
+/** 根目录 outputs/ 里允许出现的索引三件（scripts/build_outputs_index.js 写） */
+const OUTPUTS_ALLOW = new Set(['README.md', 'index.json', 'index.html']);
+
+/**
+ * `.gitignore` 里必须一直存在的规则。
+ *
+ * 为什么门禁要管这个文件：仓库整洁度的**全部**防线都建立在「这些东西被忽略」之上。
+ * 删掉一行 `_tmp*` 规则，门禁 A–C 依然全绿（因为它只看已跟踪文件），下一次事故就没东西拦了。
+ * 所以把「规则本身」也当成受保护资产 —— 想删规则，必须先改这个门，等于强制一次复核。
+ */
+const REQUIRED_IGNORES = [
+  'node_modules/',
+  '*.log',
+  '.DS_Store',
+  'build/',
+  '_tmp*/',
+  '.tmp*/',
+  '.tmp/',
+  'scratch/',
+  'tmp/',
+  '.cache/',
+  '.refcache/',
+  '.github-token',
+];
+
 /** 根目录禁止的扩展名 */
 const BAD_EXT = /\.(log|mp4|mp3|wav|png|jpg|jpeg|gif|webm|zip|tar|gz|tmp)$/i;
 /** 根目录：事故特征更严（空格、半角括号、方括号、花括号、中点都算） */
@@ -101,7 +131,43 @@ if (fs.existsSync(distDir)) {
   }
 }
 
-/* ── C：全库已跟踪文件 ── */
+/* ── A3：outputs/ 只放三件索引 ── */
+const outputsDir = path.join(ROOT, 'outputs');
+if (fs.existsSync(outputsDir)) {
+  for (const e of fs.readdirSync(outputsDir, { withFileTypes: true })) {
+    if (OUTPUTS_ALLOW.has(e.name)) continue;
+    problems.push(`outputs/ 出现未登记的${e.isDirectory() ? '目录' : '文件'} ${JSON.stringify(e.name)} —— 这里只放 build_outputs_index.js 的索引三件；章节产出物写进 departments/**/chapters/**/outputs/`);
+  }
+}
+
+/* ── D：`.gitignore` 不许被削弱 ── */
+const giPath = path.join(ROOT, '.gitignore');
+let giLines = [];
+try {
+  giLines = fs.readFileSync(giPath, 'utf8').split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
+} catch {
+  problems.push('.gitignore 读不到 —— 整洁度的所有防线都靠它，缺文件等于门禁失效');
+}
+if (giLines.length) {
+  const missing = REQUIRED_IGNORES.filter((p) => !giLines.includes(p));
+  if (missing.length) {
+    problems.push(`.gitignore 缺少受保护规则 ${missing.length} 条：${missing.join('、')} —— 删规则会静默放开临时文件（确需删除请先改 scripts/check_root_hygiene.js 的 REQUIRED_IGNORES）`);
+  }
+}
+
+/* ── D2：被忽略却仍被跟踪（git add -f 的痕迹）── */
+if (!ROOT_ONLY) {
+  try {
+    const forced = execFileSync('git', ['ls-files', '-ci', '--exclude-standard', '-z'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 })
+      .split('\0')
+      .filter(Boolean);
+    for (const rel of forced) {
+      problems.push(`已被 .gitignore 忽略却仍被跟踪（git add -f 的痕迹）${rel} —— 应 git rm --cached 并删除`);
+    }
+  } catch {
+    // git 不可用或该版本不支持 -ci 组合：跳过，不误判
+  }
+}
 if (!ROOT_ONLY) {
   let tracked = [];
   try {
@@ -133,7 +199,10 @@ if (!ROOT_ONLY) {
 
 if (!problems.length) {
   if (!QUIET) {
-    console.log(`✅ 仓库整洁度：根目录 ${entries.length} 个条目全部在册` + (ROOT_ONLY ? '' : ' · 全库已跟踪文件无事故命名/临时文件'));
+    console.log(`✅ 仓库整洁度：根目录 ${entries.length} 个条目全部在册`
+      + ` · outputs/ 只放索引三件`
+      + ` · .gitignore 受保护规则 ${REQUIRED_IGNORES.length} 条全部在位`
+      + (ROOT_ONLY ? '' : ' · 全库已跟踪文件无事故命名/临时文件 · 无 git add -f 痕迹'));
   }
   process.exit(0);
 }
@@ -152,6 +221,8 @@ for (const [key, list] of grouped) {
   if (list.length > 5) console.error(`      … 另有 ${list.length - 5} 项`);
 }
 console.error('\n处理办法：');
-console.error('  · 临时文件/事故文件：`git rm --cached` 后删除，或移进 scratch/（已 gitignore）；');
-console.error('  · 真要入库的新文件：在 scripts/check_root_hygiene.js 的 ALLOW 里登记，并在 CONTRIBUTING.md 写明用途。');
+console.error('  · 临时文件/事故文件：`git rm --cached` 后删除，或移进仓库外的归档目录（scratch/ 与 tmp/ 已 gitignore，但根目录外更安全）；');
+console.error('  · 真要入库的新文件：在 scripts/check_root_hygiene.js 的 ALLOW 里登记，并在 CONTRIBUTING.md 写明用途；');
+console.error('  · 命中「已在忽略却仍被跟踪」：`git rm --cached <路径>`（保留磁盘副本）后提交；');
+console.error('  · 命中「.gitignore 缺少受保护规则」：恢复该行，或在 REQUIRED_IGNORES 里显式删掉并说明理由。');
 process.exit(1);

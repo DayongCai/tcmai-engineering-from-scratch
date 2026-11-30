@@ -1,5 +1,33 @@
 # 变更日志
 
+### 仓库整洁度收口：门禁自检 `.gitignore` 与 `git add -f` · 根目录实物清理 · main 禁直推
+
+这一轮针对的是「规则写在文档里，但没人拦得住有人把它删掉」这个缝。四项改动都有实测负例/回读证据。
+
+**① 整洁度门多两道判据（`scripts/check_root_hygiene.js`，判据 3 层 → 5 层）**
+
+| 新判据 | 拦的是什么 | 负例实测 |
+| --- | --- | --- |
+| `.gitignore` 12 条受保护规则必须在位 | 有人删掉 `_tmp*` / `tmp/` / `*.log` 等一行 —— 门禁只看已跟踪文件，删规则后**依然全绿**，下一次事故就没人拦 | 删掉 `_tmp*/` → `✗ .gitignore 缺少受保护规则 1 条：_tmp*/`，exit 1 |
+| 不许有「已被忽略却仍被跟踪」的文件 | `git add -f` 是临时文件真的溜进 main 的唯一现实路径，A–C 三条都查不出来 | `git add -f tmp/_negtest.txt` → `✗ 已被 .gitignore 忽略却仍被跟踪`，exit 1 |
+| 根目录 `outputs/` 只许索引三件 | 它是生成物，路径被站点与看板直接引用，此前没有任何白名单管它 | 塞一个文件 → `✗ outputs/ 出现未登记的文件`，exit 1 |
+
+三条负例跑完恢复原状再复验：`✅ 根目录 41 个条目全部在册 · .gitignore 受保护规则 12 条全部在位 · 无 git add -f 痕迹`，exit 0。
+
+**② 根目录实物清理**：`.tmp/`（126 MB，157 个构建日志 + 工具下载缓存）、`tmp/`（3.9 MB 一次性脚本）、
+`scratch/` 下 797 个草稿脚本与 `*-OLD.json`（60 MB）一并**移出**到 `E:\tcmai-archive\2026-11-30-root-cleanup\`
+（同盘 rename，内容零改动，附 `MANIFEST.md` 写明每件是什么、怎么搬回）。
+`scratch/zgh_ocr/`（491 MB）**保留**——`scripts/zgh_ocr/*` 把它当默认数据目录，`verify_weihou_pages.py` 缺它直接退出。
+
+**③ `.gitignore` 的「故意不忽略清单」写进 CONTRIBUTING 硬规则 12**：`site/data.js`（站点无构建步骤，忽略它等于打空线上站点）、
+`sources/**` 原件（文件名要对得上 sha256）、`standards/**/{units,底本}.json`（底本署名是可溯源证据）、`dist/**` 与 `outputs/**`。
+每一条都写明「忽略会坏掉什么」与「谁保证它不跑偏」。
+
+**④ main 禁直推**：ruleset `28364688` 增补 `pull_request` 规则（保留原有 5 项必需检查 + deletion + non_fast_forward）。
+个人账号仓库**不能**把 GitHub Actions 加进 bypass（API 报 `Actor GitHub Actions integration must be part of the ruleset source or owner organization`），
+所以自愈链改为用细粒度 PAT（存 Actions secret `TCM_PUSH_TOKEN`，不进仓库）推送，`rebuild-artifacts` 另加 `needs: hygiene`。
+owner 本人仍在 `bypass_actors`（RepositoryRole admin，`always`）——**这条必须说清**：禁直推对协作者与机器人生效，对自己不生效。
+
 ### 三项收口：中医诊断学版式合并 · 智能系七门归类 · 19 门实践类教材规范化
 
 **① 《中医诊断学》版式合并**。这本 xlsx 是第三套版式（sheet 名「6八纲辨证」，A=章 B=节 C=小节 D=类型 1 标题 / 2 正文），原解析器认不出（0 章）。现 `parse_coded4` 支持它：14 章 / 101 单元 / 19,605 汉字，进外源语料库。外源参考也随之升级为**多书**（`external-refs.json` 的 `books` + `picks[book]`）：

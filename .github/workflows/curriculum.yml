@@ -27,9 +27,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      # 根目录只允许登记过的名字；dist/ 只允许登记过的生成物；
-      # 全库已跟踪文件里不许有 *.log / *.tmp / _tmp_* / 引号断裂的残骸文件名。
-      - name: 根目录与生成物目录卫生
+
+      # 第一步只查根目录（秒级）：PR 一开就知道「有没有把临时文件/垃圾目录带进来」。
+      # 注意：本 job 的 name 是 main 必需检查的 context，改名会让 ruleset 永远等一个不存在的检查。
+      - name: 根目录只许登记过的名字
+        run: node scripts/check_root_hygiene.js --root-only
+
+      # 第二步扫全库已跟踪文件，外加两条容易漏的：
+      #   · .gitignore 里 12 条受保护规则是否仍在（删一行会静默放开临时文件，门禁却还全绿）
+      #   · 有没有「已被忽略却仍被跟踪」的文件 —— git add -f 是临时文件真的溜进 main 的唯一现实路径
+      - name: 全库事故命名 / 临时文件 / 被忽略却仍入库
         run: node scripts/check_root_hygiene.js
 
   # ── 阻断门：课程结构与章节契约 ──────────────────────────────
@@ -152,12 +159,17 @@ jobs:
   rebuild-artifacts:
     name: "重建生成物（仅 main）"
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-    needs: [audit, chapters]
+    needs: [hygiene, audit, chapters]
     runs-on: ubuntu-latest
     steps:
+      # 为什么要用 PAT 而不是 GITHUB_TOKEN：main 上的 ruleset 现在带 pull_request 规则
+      # （禁止直推），而个人账号仓库**不能**把 GitHub Actions 加进 bypass 名单
+      # （API 会返回 "Actor GitHub Actions integration must be part of the ruleset source or owner organization"）。
+      # 所以自愈推送改用一个具有 admin 角色（因此在 bypass_actors 里）的细粒度 PAT。
+      # 该 token 只存在 Actions secret 里（TCM_PUSH_TOKEN），不进仓库。
       - uses: actions/checkout@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.TCM_PUSH_TOKEN }}
       - uses: actions/setup-node@v4
         with:
           node-version: '20'

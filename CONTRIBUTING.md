@@ -59,8 +59,30 @@ site/                      # [tcmP] 静态站点
 platform/                  # [tcmP] 课程与视频生产
 textbooks/                 # [textbooks] 教材与出版流水线
 tests/                     # CI 门控 + 人机闭环审核
+sources/                   # 外部原件（xlsx/ppt/pdf；文件名保持来源原样，见硬规则 6）
+standards/                 # 底本层：units.json / 典籍全文 / ICD-11 快照说明
+data/                      # 数据台账（toc / 链 / 视频清单等，多为生成物）
+assets/                    # 横幅、知识树、图片
+docs/                      # 项目级文档（口径、开源与署名等）
+outputs/                   # 生成物：全库产出物索引三件
+  index.json               #   机器可读索引（站点与看板直接引用此路径）
+  index.html               #   自包含浏览页
+  README.md                #   人读索引
 .github/workflows/curriculum.yml
 ```
+
+### 本机目录（磁盘上有、从不入库）
+
+| 名字 | 是什么 | 谁能删 |
+| --- | --- | --- |
+| `node_modules/` | npm 依赖（本仓脚本不用第三方包，只有站点工具会装） | 可删，`npm i` 重装 |
+| `.cache/` | `external_batch` 的运行时租约 | 可删 |
+| `.refcache/` | 上游参考仓库的浅克隆（1.4 MB，`PORTING.md` 新鲜度比对用） | 可删，下次自动重建 |
+| `scratch/` | 本机草稿与 **`zgh_ocr/` 数据落点**（`scripts/zgh_ocr/*` 默认路径） | 除 `zgh_ocr/` 外可清；清前先看 `scratch/zgh_ocr/README.md` |
+| `.github-token` | 本地发布令牌 | 可删，但发布脚本要用 |
+
+**新的一次性文件不要往仓库里写**：放仓库外的归档目录（本次清理的归档在
+`E:\tcmai-archive\2026-11-30-root-cleanup\`，含清单与搬回方法）。
 
 ---
 
@@ -75,7 +97,10 @@ tests/                     # CI 门控 + 人机闭环审核
    - 根目录任何名字**不得含空格、括号、方括号、中点「·」**——这是 `node -e "…" > 文件` 引号断裂的特征。
      历史事故：`(t.match(re)`、`c[x.title]`、`console.log(w+ +(t.match(new` 三个 0 字节文件被 git 跟踪了很久。
    - 根目录不许放 `*.log` / `*.mp4` / `*.mp3` / `*.png` 等派生物：成片走 release，日志与帧都不入库。
-   - 临时目录统一放 `scratch/`（已 gitignore），不要用 `_tmp_xxx/`、`.tmp_xxx/`（这两个前缀现在也被忽略，但仍应避免）。
+   - 临时文件**写到仓库外**（`E:\tcmai-archive\<日期>-<用途>\`），不要用 `_tmp_xxx/`、`.tmp_xxx/`。
+     这两个前缀与 `scratch/`、`tmp/` 虽然都被忽略，但根目录多一个目录就多一份"这是什么"的困惑。
+   - 这道门还查两件容易漏的事：① `.gitignore` 里 12 条受保护规则是否仍在（删一行会静默放开临时文件）；
+     ② 有没有「已被忽略却仍被跟踪」的文件 —— 那是 `git add -f` 的痕迹，也是临时文件真的溜进 main 的唯一现实路径。
 6. **文件命名一律英文小写 + 连字符**：`NN-chapter-slug`（`NN` 两位数字、`slug` 全小写连字符，如 `03-zang-fu-bian-zheng`）。
    章节内容用中文写在 `docs/zh.md` 里，**文件名不出现中文**（唯一的例外是根目录的 `补源约定.md`，已登记）。
    脚本用 `动作_对象.js|py`（`build_catalog.js`、`check_root_hygiene.js`、`sync_course_yaml_media.py`），测试用 `test_<主题>.js`。
@@ -87,8 +112,29 @@ tests/                     # CI 门控 + 人机闭环审核
 7. **中医概念必须可回指。** 任何形式化定义都要能指回经典原文、国家标准或权威教材的明确出处。禁止凭印象编造条文。
 8. **临床边界必须显式声明。** 任何涉及诊疗的内容，都要写出「本内容不构成临床建议」以及失效场景。
 9. **依赖白名单**（见下）。标准库优先。
-10. **不提交生成物**：`dist/**`（`catalog.json` 与四份看板）、`ROADMAP.md`、`departments/**/README.md`、`departments/**/meta.json` 由脚本生成、CI 在 main 上重建。
+10. **不提交生成物**：`dist/**`（`catalog.json` 与四份看板）、`outputs/**`（产出物索引三件）、
+    `ROADMAP.md`、`departments/**/README.md`、`departments/**/meta.json`、`data/*.json`（台账）
+    都由脚本生成、CI 在 main 上重建。
     生成物只由脚本写，人不手改 —— 手改会在下一次 `--check` 判红，因为判据是「重算结果 vs 磁盘」。
+    - `outputs/` 为什么不在 `dist/`：站点与看板直接引用 `outputs/index.json` 这个路径，
+      挪进 `dist/` 要同步改站点、看板与三份脚本的引用；它同样是生成物，只是路径被历史引用了。
+      门禁对 `outputs/` 的约束与 `dist/` 一样：只许出现登记过的文件（`scripts/check_root_hygiene.js` 的 `OUTPUTS_ALLOW`）。
+11. **改了正文，就要重钉章节测试的体量数字**：每章 `code/main.test.js` 里钉着「正文 N 汉字 / M 段 / K 节」，
+    这是故意的（正文改了就该报红）。全局性改动（加小节、改抬头、去名）会让 2000 多章同时变红 ——
+    跑 `npm run repin:chapters`（= `node scripts/repin_chapter_tests.js --fix`），它会**现算**新值并只改体量类断言：
+    - 改：汉字数 / 段数 / 节数 / 平均段长 / 实质段 / 表格行列数
+    - **不改**：引文接地条数、算术量、quiz 题数与选项分布 —— 那些属于内容判据，变了必须人看
+    跑完必须 `git diff` 复核（应当只有体量数字在动），再提交。
+12. **有几样东西看起来该忽略，但故意不忽略** —— 每一件都有「忽略会坏掉什么」：
+
+    | 路径 | 为什么不忽略 | 谁保证它不跑偏 |
+    | --- | --- | --- |
+    | `site/data.js` | `site/index.html` 直接 `<script src="data.js">`，站点**没有构建步骤**（GitHub Pages 直接吐 `site/`）。忽略它等于把线上站点打空 | CI 的 `site-artifacts` job 重跑 `site/build.js` 后比对；手改判红 |
+    | `sources/**` 的外部原件 | 文件名必须保持来源原样（`qhzy-黄帝内经(通读注释版).xlsx`），改一个字符就与出处 sha256 对不上 | `source-map.json` 里的指纹 |
+    | `standards/**/{units,底本}.json` | 底本层保留原著署名，是「逐字可查」的证据本身 | `scripts/check_anon_names.js` 的反向守卫 |
+    | `dist/**`、`outputs/**` | 人要双击打开看，CI 重建后提交 | `check_root_hygiene.js` 的白名单 + 各脚本的 `--check` |
+
+    真要忽略其中任何一个，先回答「线上/证据/可复现哪一样会坏」，再改本节与对应脚本。
 
 ---
 

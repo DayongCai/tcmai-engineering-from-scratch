@@ -272,8 +272,14 @@ tcmai-engineering-from-scratch/
 ├── textbooks/                [textbooks] 教材与出版流水线
 ├── tests/                    CI 门控与人机闭环审核
 ├── assets/                   横幅、知识树、图片
+├── outputs/                  生成物：全库产出物索引（index.json / index.html / README.md）
 └── .github/workflows/        curriculum.yml（审计 / 整洁度 / 计数同步 / 站点重建）
 ```
+
+**本机目录**（磁盘上有、从不入库）：`node_modules/`、`.cache/`、`.refcache/`、
+`scratch/`（草稿 + `zgh_ocr/` 数据落点）、`.github-token`。
+新的一次性文件请写到仓库外，别写进仓库 —— 判据与删除方式见
+[CONTRIBUTING.md「本机目录」](CONTRIBUTING.md#本机目录磁盘上有从不入库)。
 
 **根目录为什么这么干净**：根目录只放人写的东西（`curriculum.json`、`package.json`、几份 md），
 生成物一律落 `dist/` —— 明细见 [dist/README.md](dist/README.md)。这条规则由门禁强制：
