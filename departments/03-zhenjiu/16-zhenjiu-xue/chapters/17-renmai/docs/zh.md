@@ -93,7 +93,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的规模与禁忌词频：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的规模与禁忌词频：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const r=u.units.filter(x=>x.chapter==='17');const t=r.map(x=>x.rawBody).join('');const n=re=>(t.match(re)||[]).length;console.log(r.length+' 单元 · '+(t.match(/[\u4e00-\u9fff]/g)||[]).length+' 汉字');console.log('孕妇 '+n(/孕妇/g)+' · 慎用 '+n(/慎用/g)+' · 禁用 '+n(/禁用/g)+' · 禁针 '+n(/禁针/g));console.log('成套操作 '+n(/操作：/g)+' · 待核实 '+n(/待核实/g)+' · 针刺安全 '+n(/针刺安全/g))"

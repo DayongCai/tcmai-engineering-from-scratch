@@ -113,7 +113,7 @@
 
 ## 七、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的篇幅与词频：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的篇幅与词频：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const r=u.units.filter(x=>x.chapter==='20');const t=r.map(x=>x.rawBody).join('');const n=re=>(t.match(re)||[]).length;const hz=r.reduce((a,b)=>a+b.hanzi,0);const err=r.filter(x=>['20.6.1','20.6.2','20.6.3'].includes(x.sub)).reduce((a,b)=>a+b.hanzi,0);console.log(r.length+' 单元 · '+hz+' 汉字');console.log('得气 '+n(/得气/g)+' · 晕针 '+n(/晕针/g)+' · 滞针 '+n(/滞针/g)+' · 弯针 '+n(/弯针/g));console.log('异常三节 '+err+' 字 · 占 '+(err/hz*100).toFixed(1)+'% · 针刺安全 '+n(/针刺安全/g)+' · 临床红线 '+n(/临床红线/g))"

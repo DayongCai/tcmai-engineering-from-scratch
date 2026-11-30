@@ -86,7 +86,7 @@
     {
       "n": 8,
       "role": "verify",
-      "text": "```bash\npython scripts/build_wenbing_text.py --check      # 三书 sha256 / 条数 / 方数 与留档一致\nnode code/main.js | head -20\nnode --test code/main.test.js                    # 11 项\ncd E:/tcmai-engineering-from-scatch && node scripts/audit_curriculum.js 0\n```",
+      "text": "```bash\npython scripts/build_wenbing_text.py --check      # 三书 sha256 / 条数 / 方数 与留档一致\nnode code/main.js | head -20\nnode --test code/main.test.js                    # 11 项\ncd E:/tcmai-engineering-from-scratch && node scripts/audit_curriculum.js 0\n```",
       "slide": "verify",
       "heading": "验证",
       "spoken": "这一段以代码实现为主，请看画面上的代码块。",

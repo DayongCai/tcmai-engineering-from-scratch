@@ -84,7 +84,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下核出本章容量与「背俞」词频——后者是本章结构重心的现算指标：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下核出本章容量与「背俞」词频——后者是本章结构重心的现算指标：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const r=u.units.filter(x=>x.chapter==='10');const t=r.map(x=>x.rawBody).join('');const n=re=>(t.match(re)||[]).length;console.log(r.length+' 单元 · '+(t.match(/[\u4e00-\u9fff]/g)||[]).length+' 汉字');console.log('背俞 '+n(/背俞/g)+' · 临床红线 '+n(/临床红线/g));console.log('不宜深刺 '+n(/不宜深刺/g)+' · 原文 '+n(/【原文】/g))"

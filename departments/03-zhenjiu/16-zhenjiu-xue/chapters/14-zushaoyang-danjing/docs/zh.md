@@ -82,7 +82,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的两种密度：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的两种密度：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const t=u.units.filter(x=>x.chapter==='14').map(x=>x.rawBody).join('\n');const H=s=>(s.match(/[\u4e00-\u9fff]/g)||[]).length;const N=re=>(t.match(re)||[]).length;const P=s=>H(t.slice(t.indexOf(s),t.indexOf('\n',t.indexOf(s))));console.log(u.units.filter(x=>x.chapter==='14').length+' 单元 · '+H(t)+' 汉字 · '+Math.round(H(t)/44)+' 字/穴');console.log('定位 '+N(/【定位】/g)+' · 临床红线 '+N(/临床红线/g)+' · 原文 '+N(/【原文】/g)+' · 现代认识 '+N(/现代认识/g)+' · 孕妇 '+N(/孕妇/g));console.log('三段 '+(P('除上述重点穴外，胆经头面部及躯干部')+P('除上述重点穴外，胆经下肢部')+P('除上述重点穴外，胆经尚有丘墟'))+' 字 · 31 穴 · 平均 '+Math.round((P('除上述重点穴外，胆经头面部及躯干部')+P('除上述重点穴外，胆经下肢部')+P('除上述重点穴外，胆经尚有丘墟'))/31)+' 字/穴')"

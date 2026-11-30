@@ -73,5 +73,5 @@ chapters:
   - slug: 08-gongxu-moxing
     title: 药材价格的大起大落，来自供给曲线在短期近乎垂直
     video: rendered
-    estimate_minutes: 12.70      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 12.72      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 12.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

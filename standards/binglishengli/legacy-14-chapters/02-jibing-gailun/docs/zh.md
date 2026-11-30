@@ -336,10 +336,10 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 单元级正文渲染进本页（「教材小节：逐条落位」）
-cd /e/tcmai-engineering-from-scatch && node scripts/render_binglishengli_unit_notes.js
+cd /e/tcmai-engineering-from-scratch && node scripts/render_binglishengli_unit_notes.js
 
 # 4) 章级门（六文件 + 引文逐字 + quiz 契约 + 单测 + 教学边界 + 单元覆盖 + 单元级正文）
-cd /e/tcmai-engineering-from-scatch && node tests/test_binglishengli_chapters.js
+cd /e/tcmai-engineering-from-scratch && node tests/test_binglishengli_chapters.js
 ```
 
 `node code/main.js` 的真实输出（节选）：

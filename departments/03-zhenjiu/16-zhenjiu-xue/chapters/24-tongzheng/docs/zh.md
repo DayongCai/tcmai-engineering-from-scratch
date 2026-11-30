@@ -79,7 +79,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的模板对齐度与引文来源：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的模板对齐度与引文来源：
 
 ```
 $ node -e 'const u=require("./standards/zhenjiu-xue/units.json");const r=u.units.filter(x=>x.chapter==="24");const t=r.map(x=>x.rawBody).join("");const n=re=>(t.match(re)||[]).length;console.log(r.length+" 单元 · "+(t.match(/[\u4e00-\u9fff]/g)||[]).length+" 汉字");console.log("原文 "+n(/【原文】/g)+" · 转引自教材 "+n(/转引自《针灸学》/g)+" · 红线 "+n(/针刺安全，临床红线/g));const c={};r.forEach(x=>c[x.title]=(c[x.title]||0)+1);console.log(Object.entries(c).map(([k,v])=>k+" "+v).join(" · "));'

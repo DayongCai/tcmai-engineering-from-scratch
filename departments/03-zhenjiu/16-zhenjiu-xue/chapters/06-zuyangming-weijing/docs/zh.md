@@ -89,7 +89,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下确认底本未换版本，并核出本章的容量与条目数：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下确认底本未换版本，并核出本章的容量与条目数：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const r=u.units.filter(x=>x.chapter==='6');const t=r.map(x=>x.rawBody).join('');const n=re=>(t.match(re)||[]).length;console.log(r.length+' 单元 · '+(t.match(/[\u4e00-\u9fff]/g)||[]).length+' 汉字');console.log('定位 '+n(/【定位】/g)+' · 主治 '+n(/【主治】/g)+' · 刺灸法 '+n(/【刺灸法】/g));console.log('临床红线 '+n(/临床红线/g)+' · 不可深刺 '+n(/不可深刺/g)+' · 禁针 '+n(/禁针/g))"

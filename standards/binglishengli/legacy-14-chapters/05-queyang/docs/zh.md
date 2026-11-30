@@ -205,7 +205,7 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 单元级正文渲染（从 standards/binglishengli/unit-notes/05.json 生成「教材小节：逐条落位」）
-cd /e/tcmai-engineering-from-scatch && node scripts/render_binglishengli_unit_notes.js
+cd /e/tcmai-engineering-from-scratch && node scripts/render_binglishengli_unit_notes.js
 ```
 
 `node code/main.js` 的真实输出（节选）：

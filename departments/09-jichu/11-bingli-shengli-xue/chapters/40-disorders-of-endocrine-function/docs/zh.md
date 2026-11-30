@@ -220,7 +220,7 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 章级门（全 53 章契约，只看自己负责的章是否全绿）
-cd /e/tcmai-engineering-from-scatch && node tests/test_binglishengli_chapters.js
+cd /e/tcmai-engineering-from-scratch && node tests/test_binglishengli_chapters.js
 ```
 
 `node code/main.js` 的真实输出（节选；本页正文字数那一行故意不贴——把它抄进来会改变它自己读到的数）：

@@ -8,7 +8,7 @@ import json
 import os
 import re
 
-ROOT = r'E:\tcmai-engineering-from-scatch'
+ROOT = r'E:\tcmai-engineering-from-scratch'
 SUBJ = os.path.join(ROOT, 'platform', 'courses', '01-zhongyi', '01-zhongyi-jichu-lilun')
 README = os.path.join(ROOT, 'platform', 'README.md')
 

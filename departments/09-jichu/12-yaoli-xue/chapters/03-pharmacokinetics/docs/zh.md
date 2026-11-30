@@ -271,7 +271,7 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 全章体检（六文件 + 引文逐字回查 + quiz + 单测 + 教学边界 + 数值口径）
-cd /e/tcmai-engineering-from-scatch && node scripts/check_yaoli_chapter.js 03-pharmacokinetics
+cd /e/tcmai-engineering-from-scratch && node scripts/check_yaoli_chapter.js 03-pharmacokinetics
 ```
 
 `node code/main.js` 的真实输出（节选）：

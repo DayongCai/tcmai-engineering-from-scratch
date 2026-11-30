@@ -110,7 +110,7 @@
 
 ## 七、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的篇幅分布与引文密度：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的篇幅分布与引文密度：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const r=u.units.filter(x=>x.chapter==='19');const t=r.map(x=>x.rawBody).join('');const n=re=>(t.match(re)||[]).length;const hz=r.reduce((a,b)=>a+b.hanzi,0);const ban=r.filter(x=>x.sub==='19.3.1'||x.sub==='19.3.2').reduce((a,b)=>a+b.hanzi,0);console.log(r.length+' 单元 · '+hz+' 汉字');console.log('原文 '+n(/【原文】/g)+' · 针刺安全 '+n(/针刺安全/g)+' · 临床红线 '+n(/临床红线/g));console.log('禁忌两节 '+ban+' 字 · 占 '+(ban/hz*100).toFixed(1)+'%')"

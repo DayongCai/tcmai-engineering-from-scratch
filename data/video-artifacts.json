@@ -8,8 +8,8 @@
     "rendered": 2169,
     "partial": 0,
     "missing": 0,
-    "durationSec": 914250.32,
-    "bytes": 24454816842
+    "durationSec": 914250.77,
+    "bytes": 24454816610
   },
   "courses": [
     {
@@ -31381,8 +31381,8 @@
       "rendered": 49,
       "partial": 0,
       "missing": 0,
-      "durationSec": 68816.9,
-      "bytes": 1931242494,
+      "durationSec": 68817.35,
+      "bytes": 1931242262,
       "items": [
         {
           "slug": "01-introduction",
@@ -31982,8 +31982,8 @@
           "audio": 11,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 2240.31,
-          "bytes": 64488401,
+          "durationSec": 2240.39,
+          "bytes": 64488393,
           "status": "rendered"
         },
         {
@@ -31996,8 +31996,8 @@
           "audio": 11,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 2646.85,
-          "bytes": 77839085,
+          "durationSec": 2646.91,
+          "bytes": 77839061,
           "status": "rendered"
         },
         {
@@ -32010,8 +32010,8 @@
           "audio": 12,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 1968.06,
-          "bytes": 55412853,
+          "durationSec": 1968.13,
+          "bytes": 55412813,
           "status": "rendered"
         },
         {
@@ -32024,8 +32024,8 @@
           "audio": 12,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 2104.29,
-          "bytes": 58988094,
+          "durationSec": 2104.31,
+          "bytes": 58988074,
           "status": "rendered"
         },
         {
@@ -32038,8 +32038,8 @@
           "audio": 12,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 2549.97,
-          "bytes": 74227042,
+          "durationSec": 2550.03,
+          "bytes": 74227038,
           "status": "rendered"
         },
         {
@@ -32052,8 +32052,8 @@
           "audio": 12,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 2589.84,
-          "bytes": 76259838,
+          "durationSec": 2589.91,
+          "bytes": 76259790,
           "status": "rendered"
         },
         {
@@ -32066,8 +32066,8 @@
           "audio": 12,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 2689.39,
-          "bytes": 77124724,
+          "durationSec": 2689.48,
+          "bytes": 77124636,
           "status": "rendered"
         }
       ]

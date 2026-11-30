@@ -187,7 +187,7 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 本章自检（六文件 + 引文逐字 + quiz + 单测 + 教学边界 + 数值零容忍）
-cd /e/tcmai-engineering-from-scatch && node tests/test_binglishengli_chapters.js
+cd /e/tcmai-engineering-from-scratch && node tests/test_binglishengli_chapters.js
 ```
 
 `node code/main.js` 的真实输出（节选）：

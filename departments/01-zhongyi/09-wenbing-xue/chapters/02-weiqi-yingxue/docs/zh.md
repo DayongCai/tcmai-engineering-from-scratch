@@ -134,7 +134,7 @@ node --test code/main.test.js
 python scripts/build_wenbing_text.py --check      # 三书 sha256 / 条数 / 方数 与留档一致
 node code/main.js | head -20
 node --test code/main.test.js                    # 11 项
-cd E:/tcmai-engineering-from-scatch && node scripts/audit_curriculum.js 0
+cd E:/tcmai-engineering-from-scratch && node scripts/audit_curriculum.js 0
 ```
 
 ## 代价与边界

@@ -86,7 +86,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章容量与两个密度指标：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章容量与两个密度指标：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const t=u.units.filter(x=>x.chapter==='11').map(x=>x.rawBody).join('\n');const H=s=>(s.match(/[\u4e00-\u9fff]/g)||[]).length;const N=re=>(t.match(re)||[]).length;const P=s=>H(t.slice(t.indexOf(s),t.indexOf('\n',t.indexOf(s))));console.log(u.units.filter(x=>x.chapter==='11').length+' 单元 · '+H(t)+' 汉字 · '+Math.round(H(t)/27)+' 字/穴');console.log('定位 '+N(/【定位】/g)+' · 临床红线 '+N(/临床红线/g)+' · 原文 '+N(/【原文】/g));console.log('腹部 11 穴一段 '+P('除上述重点穴外，肾经尚有胸腹部')+' 字 · 胸部 4 穴一段 '+P('胸部腧穴位于前正中线旁开2寸')+' 字')"

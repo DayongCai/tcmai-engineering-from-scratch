@@ -86,7 +86,7 @@ node code/main.js
 规模与结构可复算：
 
 ```bash
-cd /e/tcmai-engineering-from-scatch
+cd /e/tcmai-engineering-from-scratch
 node -e "const u=require('./standards/mianyi-bingyuan-shengwu/units.json').units.filter(x=>x.chapter==='10');console.log('单元',u.length,'| 汉字',u.reduce((s,x)=>s+(x.rawBody.match(/[\u4e00-\u9fff]/g)||[]).length,0),'| 节',[...new Set(u.map(x=>x.secNo))].join(','))"
 ```
 

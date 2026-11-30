@@ -79,7 +79,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的穴名密度：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的穴名密度：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const r=u.units.filter(x=>x.chapter==='18');const t=r.map(x=>x.rawBody).join('');const n=re=>(t.match(re)||[]).length;const hz=(t.match(/[\u4e00-\u9fff]/g)||[]).length;const c=[...new Set(t.match(/EX-[A-Z]+\d+/g)||[])];console.log(r.length+' 单元 · '+hz+' 汉字');console.log('EX 编号 '+c.length+' · 穴名 '+(c.length+6)+' · 每穴 '+(hz/(c.length+6)).toFixed(0)+' 字');console.log('点刺 '+n(/点刺/g)+' · 经验 '+n(/经验/g)+' · 针刺安全 '+n(/针刺安全/g))"

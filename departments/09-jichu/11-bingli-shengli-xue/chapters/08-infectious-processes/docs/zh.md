@@ -270,7 +270,7 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 章级门（六文件 + 引文逐字 + quiz 契约 + 节覆盖 + 教学边界）
-cd /e/tcmai-engineering-from-scatch && node tests/test_binglishengli_chapters.js
+cd /e/tcmai-engineering-from-scratch && node tests/test_binglishengli_chapters.js
 ```
 
 `node code/main.js` 的真实输出（节选：略去逐条栏）：

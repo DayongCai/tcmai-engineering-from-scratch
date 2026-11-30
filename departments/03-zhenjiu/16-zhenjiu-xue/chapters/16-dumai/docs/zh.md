@@ -93,7 +93,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的单元数、字数与三个方向的计数：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的单元数、字数与三个方向的计数：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const r=u.units.filter(x=>x.chapter==='16');const t=r.map(x=>x.rawBody).join('');const n=re=>(t.match(re)||[]).length;console.log(r.length+' 单元 · '+(t.match(/[\u4e00-\u9fff]/g)||[]).length+' 汉字');console.log('向上斜刺 '+n(/向上斜刺/g)+' · 平刺 '+n(/平刺/g)+' · 下颌 '+n(/下颌/g));console.log('针刺安全 '+n(/针刺安全/g)+' · 待核实 '+n(/待核实/g))"

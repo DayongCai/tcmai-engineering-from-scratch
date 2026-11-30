@@ -236,7 +236,7 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 本章自检（六文件 + 引文逐字 + quiz + 单测 + 教学边界）
-cd /e/tcmai-engineering-from-scatch && node scripts/check_shengli_chapter.js 08-shenzang-paixie
+cd /e/tcmai-engineering-from-scratch && node scripts/check_shengli_chapter.js 08-shenzang-paixie
 ```
 
 `node code/main.js` 的真实输出（节选）：

@@ -93,7 +93,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的「度／壮」配比——这是本章论点的直接指标：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的「度／壮」配比——这是本章论点的直接指标：
 
 ```
 $ node -e 'const u=require("./standards/zhenjiu-xue/units.json");const r=u.units.filter(x=>x.chapter==="21");const t=r.map(x=>x.rawBody).join("");const n=re=>(t.match(re)||[]).length;console.log(r.length+" 单元 · "+(t.match(/[\u4e00-\u9fff]/g)||[]).length+" 汉字");console.log("为度 "+n(/为度/g)+" · 壮 "+n(/壮/g)+" · 不拘壮数 "+n(/不拘壮数/g));console.log("原文 "+n(/【原文】/g)+" · 本节要点 "+n(/本节要点/g)+" · 红线 "+n(/针刺安全，临床红线/g));'

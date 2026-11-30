@@ -238,7 +238,7 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 本章自检
-cd /e/tcmai-engineering-from-scatch && node scripts/check_shengli_chapter.js 03-xueye
+cd /e/tcmai-engineering-from-scratch && node scripts/check_shengli_chapter.js 03-xueye
 ```
 
 `node code/main.js` 的真实输出（节选，占比按本书口径省去）：

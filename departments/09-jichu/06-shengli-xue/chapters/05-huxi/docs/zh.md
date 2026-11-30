@@ -223,7 +223,7 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 单章自检（六文件 + 引文逐字 + 数值零容忍 + quiz + 单测 + 教学边界）
-cd /e/tcmai-engineering-from-scatch && node scripts/check_shengli_chapter.js 05-huxi
+cd /e/tcmai-engineering-from-scratch && node scripts/check_shengli_chapter.js 05-huxi
 ```
 
 `node code/main.js` 的真实输出（节选）：

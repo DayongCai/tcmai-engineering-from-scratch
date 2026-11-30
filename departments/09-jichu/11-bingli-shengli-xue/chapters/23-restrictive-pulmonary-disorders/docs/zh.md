@@ -225,7 +225,7 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 章级门（53 章契约；本机目前只有部分章，门会报其余章缺文件）
-cd /e/tcmai-engineering-from-scatch && node tests/test_binglishengli_chapters.js
+cd /e/tcmai-engineering-from-scratch && node tests/test_binglishengli_chapters.js
 ```
 
 `node code/main.js` 的真实输出（节选）：

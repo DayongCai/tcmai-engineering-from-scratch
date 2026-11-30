@@ -98,7 +98,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算两块篇幅的真实比例：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算两块篇幅的真实比例：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const t=u.units.filter(x=>x.chapter==='15').map(x=>x.rawBody).join('\n');const H=s=>(s.match(/[\u4e00-\u9fff]/g)||[]).length;const N=re=>(t.match(re)||[]).length;const a=t.indexOf('1.大敦'),b=t.indexOf('8.其余腧穴');console.log(u.units.filter(x=>x.chapter==='15').length+' 单元 · '+H(t)+' 汉字 · '+Math.round(H(t)/14)+' 字/穴');console.log('定位 '+N(/【定位】/g)+' · 临床红线 '+N(/临床红线/g)+' · 原文 '+N(/【原文】/g));console.log('七个立条穴 '+H(t.slice(a,b))+' 字 · 简表七穴 '+H(t.slice(b,t.indexOf('本节要点',b)))+' 字')"

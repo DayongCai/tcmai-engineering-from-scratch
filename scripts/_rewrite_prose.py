@@ -7,7 +7,7 @@
 import io
 import re
 
-P = r"E:\tcmai-engineering-from-scatch\scripts\build_quannao_workbook.py"
+P = r"E:\tcmai-engineering-from-scratch\scripts\build_quannao_workbook.py"
 s = io.open(P, encoding="utf-8").read()
 
 BRIEF = '''BRIEF = [

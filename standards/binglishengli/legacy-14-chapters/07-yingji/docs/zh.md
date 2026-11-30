@@ -338,7 +338,7 @@ node code/main.js
 node --test code/main.test.js
 
 # 3) 逐条落位（unit-notes → docs 的 UNITNOTES 块）
-cd /e/tcmai-engineering-from-scatch && node scripts/render_binglishengli_unit_notes.js
+cd /e/tcmai-engineering-from-scratch && node scripts/render_binglishengli_unit_notes.js
 
 # 4) 补充层（讲义第 2 章）引文门：节必须存在、引语逐字可查（第 15 项）
 node tests/test_binglishengli_chapters.js 2>&1 | grep -E "^not ok|补充层"

@@ -94,7 +94,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的密度与依据：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的密度与依据：
 
 ```
 $ node -e 'const u=require("./standards/zhenjiu-xue/units.json");const r=u.units.filter(x=>x.chapter==="25");const t=r.map(x=>x.rawBody).join("");const n=re=>(t.match(re)||[]).length;const hz=(t.match(/[\u4e00-\u9fff]/g)||[]).length;console.log(r.length+" 单元 · "+hz+" 汉字 · 每单元 "+Math.round(hz/r.length)+" 汉字");console.log("证型(，为) "+n(/，为[^。；]{2,12}(?=[；。])/g)+" · 原文 "+n(/【原文】/g)+" · 书名 "+n(/《[^》]+》/g));console.log("红线 "+n(/针刺安全，临床红线/g)+" · 现代认识 "+n(/现代认识/g));const c={};r.forEach(x=>c[x.title]=(c[x.title]||0)+1);console.log(Object.entries(c).map(([k,v])=>k+" "+v).join(" · "));'

@@ -69,7 +69,7 @@ Agent 侧：`viking_search(query, scope="viking://resources/projects/tcmai")`，
 ```bash
 OV=E:/openviking/venv/Scripts/ov.exe
 "$OV" rm viking://resources/projects/tcmai --recursive --wait
-"$OV" add-resource "E:/tcmai-engineering-from-scatch" \
+"$OV" add-resource "E:/tcmai-engineering-from-scratch" \
   --to "viking://resources/projects/tcmai" \
   --include "*.md" \
   --ignore-dirs "node_modules,.git,site,data,.cache,standards/materials" \
@@ -82,7 +82,7 @@ OpenViking 会监视本地目录按间隔刷新。代价是每次扫描都有开
 要把 `standards/materials/` 也收进来，换一个目标根单独导一次：
 
 ```bash
-"$OV" add-resource "E:/tcmai-engineering-from-scatch" \
+"$OV" add-resource "E:/tcmai-engineering-from-scratch" \
   --to "viking://resources/projects/tcmai-materials" \
   --include "*.md" --ignore-dirs "node_modules,.git,site,data,.cache" \
   --processing-mode vectors_only --watch-interval 0
@@ -90,7 +90,7 @@ OpenViking 会监视本地目录按间隔刷新。代价是每次扫描都有开
 
 ## 变更记录
 
-- 2026-10-19 22:35 首次接入：导到 `viking://resources/projects/tcmai/tcmai-engineering-from-scatch`
+- 2026-10-19 22:35 首次接入：导到 `viking://resources/projects/tcmai/tcmai-engineering-from-scratch`
   （279 文件，任务 `4d7c606d…`）——多套了一层仓库名。
 - 2026-10-19 23:30 **改根**：删掉那棵 533 节点的子树，用 `--to viking://resources/projects/tcmai` 重导，
   项目根即这一层（任务 `25fa90a7…`，`stat.count=534`）。检索复验仍是 0.829 / 0.820。

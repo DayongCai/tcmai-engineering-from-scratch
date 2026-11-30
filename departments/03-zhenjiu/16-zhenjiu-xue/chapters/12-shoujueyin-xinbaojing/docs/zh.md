@@ -86,7 +86,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的字/穴比与定位密度：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的字/穴比与定位密度：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const r=u.units.filter(x=>x.chapter==='12');const t=r.map(x=>x.rawBody).join('\n');const H=s=>(s.match(/[\u4e00-\u9fff]/g)||[]).length;const N=re=>(t.match(re)||[]).length;console.log(r.length+' 单元 · '+H(t)+' 汉字 · '+Math.round(H(t)/9)+' 字/穴');console.log('定位 '+N(/【定位】/g)+' · 临床红线 '+N(/临床红线/g)+' · 原文 '+N(/【原文】/g)+' · 待核实 '+N(/待核实/g));console.log('两肌腱之间 '+N(/两肌腱之间/g)+' · 掌长肌腱 '+N(/掌长肌腱/g))"

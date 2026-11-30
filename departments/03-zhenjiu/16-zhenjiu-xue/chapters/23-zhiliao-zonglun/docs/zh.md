@@ -93,7 +93,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下现算本章的「引文密度」与「零定位」两个指标：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下现算本章的「引文密度」与「零定位」两个指标：
 
 ```
 $ node -e 'const u=require("./standards/zhenjiu-xue/units.json");const r=u.units.filter(x=>x.chapter==="23");const t=r.map(x=>x.rawBody).join("");const n=re=>(t.match(re)||[]).length;const hz=(t.match(/[\u4e00-\u9fff]/g)||[]).length;console.log(r.length+" 单元 · "+hz+" 汉字");console.log("原文 "+n(/【原文】/g)+" · 配穴 "+n(/配穴/g)+" · 选穴 "+n(/选穴/g));const b=new Set(t.match(/《[^》]{1,20}》/g)||[]);console.log("书名种类 "+b.size+" · 含篇名 "+[...b].filter(s=>s.includes("·")).length);console.log("定位词 寸 "+n(/寸/g)+" · 棘突 "+n(/棘突/g)+" · 旁开 "+n(/旁开/g)+" · 凹陷 "+n(/凹陷/g));'

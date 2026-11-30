@@ -72,7 +72,7 @@
 
 ## 六、运行与验证
 
-第一步，在仓库根目录 `tcmai-engineering-from-scatch` 下核出本章的单元数、字数与条目分布：
+第一步，在仓库根目录 `tcmai-engineering-from-scratch` 下核出本章的单元数、字数与条目分布：
 
 ```
 $ node -e "const u=require('./standards/zhenjiu-xue/units.json');const r=u.units.filter(x=>x.chapter==='7');const t=r.map(x=>x.rawBody).join('');const n=re=>(t.match(re)||[]).length;console.log(r.length+' 单元 · '+(t.match(/[\u4e00-\u9fff]/g)||[]).length+' 汉字');console.log('定位 '+n(/【定位】/g)+' · 主治 '+n(/【主治】/g)+' · 操作 '+n(/【操作】/g));console.log('孕妇 '+n(/孕妇/g)+' · 禁针 '+n(/禁针/g)+' · 临床红线 '+n(/临床红线/g))"
