@@ -47,6 +47,10 @@
    "units": "linchuang-zhongyao",
    "evidence": "书名「临床中药学」对课程名「中药学」"
   },
+  "03-fangjixue": {
+   "units": "fangji",
+   "evidence": "章题主干重合 2 个：方剂与治法、解表剂"
+  },
   "04-zhongyao-ziyuan-xue": {
    "units": "zhongyao-ziyuan",
    "evidence": "书名「中药资源学」对课程名「中药资源学」"
@@ -175,14 +179,22 @@
    "units": "knowledge-tree",
    "evidence": "书名「中医知识树」对课程名「中医知识树」"
   },
+  "06-shengli-xue": {
+   "units": "shengli",
+   "evidence": "章题主干重合 8 个：内分泌、感觉器官、消化和吸收、神经系统"
+  },
+  "10-bingli-xue": {
+   "units": "bingli",
+   "evidence": "章题主干重合 14 个：呼吸系统疾病、局部血液循环障碍、常见传染病及寄生虫病、常见神经及内分泌系统疾病"
+  },
   "12-yaoli-xue": {
    "units": "zhongyao-yaoli",
    "evidence": "书名「中药药理学」对课程名「药理学」"
   }
  },
  "stats": {
-  "alias": 44,
-  "unmatched": 37,
+  "alias": 47,
+  "unmatched": 34,
   "own": 108
  }
 }

@@ -1,6 +1,6 @@
 {
   "$generated": "node scripts/build_textbook_board.js",
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-01",
   "rules": {
     "weeks": 18,
     "teachWeeks": 16,

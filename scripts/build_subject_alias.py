@@ -22,6 +22,18 @@ def norm(t):
     return re.sub(r'[\s\d\.．、·:：]', '', t)
 
 
+def core(t):
+    """章题主干：去「第N章」前缀与「：」后的副标题，再做 norm。
+
+    教材章题写「第4章 血液循环」，课程章题写「血液循环：泵血·血管·调节·器官循环」——
+    同一章、两种写法。只做精确比对会全部落空（生理学 11 章对 11 章，交集 0），
+    加上主干比对才能认上，而且仍要求 ≥2 章命中，不靠单章碰运气。
+    """
+    t = re.sub(r'^第\s*[0-9０-９一二三四五六七八九十百千]+\s*[章节篇部]\s*[、\.．:：]?\s*', '', str(t or ''))
+    t = re.split(r'[：:]', t)[0]
+    return norm(t)
+
+
 def load(p):
     try:
         return json.load(io.open(p, encoding='utf-8'))
@@ -59,13 +71,16 @@ for name in sorted(os.listdir(os.path.join(ROOT, 'standards'))):
     U = load(p)
     if not U:
         continue
-    titles = set()
+    titles, cores = set(), set()
     for u in U.get('units', []):
         for k in ('chapterTitle', 'title'):
             v = norm(u.get(k))
             if len(v) >= 4:
                 titles.add(v)
-    std_index[name] = {'titles': titles, 'books': book_of(name)}
+            c = core(u.get(k))
+            if len(c) >= 3:
+                cores.add(c)
+    std_index[name] = {'titles': titles, 'cores': cores, 'books': book_of(name)}
 
 aliases, stats = {}, defaultdict(int)
 for dept in CUR['departments']:
@@ -81,6 +96,8 @@ for dept in CUR['departments']:
             continue
         C = load(cp) or {}
         mine = {norm(c.get('title')) for c in C.get('chapters', []) if len(norm(c.get('title'))) >= 4}
+        mine_core = {core(c.get('title')) for c in C.get('chapters', [])}
+        mine_core = {c for c in mine_core if len(c) >= 3}
         title = str(sub[1] or '').strip()
         best, ev = None, None
         for name, idx in std_index.items():
@@ -97,6 +114,12 @@ for dept in CUR['departments']:
                 if len(hit) >= 2 and (best is None or len(hit) > best[0][0]):
                     best = ((len(hit), 0), name)
                     ev = '章题重合 %d 个：%s' % (len(hit), '、'.join(sorted(hit)[:4]))
+        if best is None:
+            for name, idx in std_index.items():
+                hit = mine_core & idx['cores']
+                if len(hit) >= 2 and (best is None or len(hit) > best[0][0]):
+                    best = ((len(hit), 1), name)
+                    ev = '章题主干重合 %d 个：%s' % (len(hit), '、'.join(sorted(hit)[:4]))
         if best is None:
             stats['unmatched'] += 1
             continue
