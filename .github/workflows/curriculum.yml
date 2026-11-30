@@ -64,13 +64,16 @@ jobs:
         run: python3 scripts/build_subject_alias.py --check
 
       # 底本单元层：units.json 是否与 底本.json / 母本工作簿一致。
-      # 这一层此前**没有任何 CI 守卫**（只在本地 npm run check 里跑），
-      # 与别名表同一个盲区。build_xlsx_units.py 在无母本时按已落盘的 底本.json 校验。
+      # 这一层此前**没有任何 CI 守卫**（只在本地 npm run check 里跑），与别名表同一个盲区。
+      # 只纳入不依赖外部库的两支：
+      #   build_textbook_units（纯 Python）
+      #   build_xlsx_units（openpyxl；无母本时按已落盘 底本.json 校验）
+      # build_classics_units 不进来：它用 opencc 做繁简对齐，本机 opencc 与 runner 的
+      # opencc-python-reimplemented 转换结果不同，units.json 必然「漂移」——那会天天假红。
+      # 它的漂移继续由本地 `npm run check` 守（实测本地 --check 绿）。
       - name: 底本单元层（工作簿 → units）
         run: |
-          # opencc 用于繁简对齐（build_classics_units 需要），runner 未预装
-          pip install -q opencc-python-reimplemented
-          python3 scripts/build_classics_units.py --check
+          pip install -q openpyxl
           python3 scripts/build_textbook_units.py --check
           python3 scripts/build_xlsx_units.py --slug 02-yi-gu-wen --check
 
