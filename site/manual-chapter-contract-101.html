@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>章节契约 101 · 中医药 · 从零工程 | tcmai-engineering-from-scratch</title>
+<meta name="description" content="一章从脚手架到合并，六个文件各自要满足什么"/>
+<meta name="color-scheme" content="light"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body data-page="manual-chapter-contract-101">
+<header class="site-header"><div class="inner">
+  <div class="brand"><span class="zh">中医药 · 从零工程</span><span class="en">tcmai / from scratch</span></div>
+  <nav class="site-nav">
+    <a href="index.html" >总览</a><a href="catalog.html" >课程目录</a><a href="roadmap.html" >进度</a><a href="paths.html" >学习路径</a><a href="glossary.html" >术语表</a><a href="semtensor.html" >语义张量</a><a href="books.html" >教材</a><a href="manuals.html" >手册</a><a href="zhenghou.html" >证候辞典</a><a href="about.html" >关于</a>
+  </nav>
+</div></header>
+<style>
+.manual-lead{max-width:720px}
+.manual-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:18px 0;background:#fff}
+.manual-card h2{margin:0 0 4px}
+.manual-card .ver{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:10px}
+.manual-card .parts{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.manual-card .parts span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted)}
+.manual-card .acts{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-top:10px}
+.manual-doc{max-width:820px}
+.manual-doc .doc-ver{font-family:var(--mono);font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:22px}
+.manual-doc pre{background:#1f1d19;color:#f3efe4;padding:14px 16px;border-radius:8px;overflow:auto;font-size:13px;line-height:1.6}
+.manual-doc code{font-family:var(--mono)}
+.manual-doc h2{margin-top:38px;border-top:1px solid var(--line);padding-top:20px}
+.manual-doc h3{margin-top:26px}
+.manual-doc table{border-collapse:collapse;width:100%;font-size:14px}
+.manual-doc th,.manual-doc td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+</style>
+<main>
+<div class="manual-doc">
+<p><a href="manuals.html">← 全部手册</a></p>
+<h1>章节契约 101</h1>
+<p class="muted">一章从脚手架到合并，六个文件各自要满足什么</p>
+<p class="doc-ver">所有已建章节（departments/**/chapters/**）的契约与本地校验 · v1.44.0 · 098f41a36 · 2026-11-30 · 2026.11 · 8 parts · 16 sections · 3 captured</p>
+<h1 id="章节契约-101">章节契约 101</h1>
+<p>《门禁 101》讲的是「一道门怎么判」，这本讲<strong>人怎么交</strong>：一章从脚手架到合并，六个文件各自要满足什么，
+哪一步该跑哪条命令，红了先改哪里。</p>
+<p>本仓现在有 2,169 章，每章都长成同一个形状。形状是门禁守出来的，不是靠自觉——
+所以照着这本走，最少的路也能过。</p>
+<h2 id="一-一章由什么组成">一、一章由什么组成</h2>
+<h3 id="1-1-六个文件-两个索引">1.1 六个文件，两个索引</h3>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">departments/&lt;NN-dept&gt;/&lt;MM-subject&gt;/chapters/&lt;NN-chapter-slug&gt;/
+  docs/zh.md            正文（人写；九段骨架）
+  code/main.js          可运行脚本（人写；从本章正文现算）
+  code/main.test.js     验收测试（人写；钉住体量与结构）
+  quiz.json             小测 6 题（人写）
+  exercises.md          练习（人写）
+  outputs/
+    prompt-&lt;base&gt;.md    提示词（人写或生成后改）
+    skill-&lt;base&gt;.md     技能（同上）</code></pre></div>
+<p>两个索引由脚手架维护，不进章节目录：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">departments/&lt;NN-dept&gt;/&lt;MM-subject&gt;/chapters.json   # 本章序号、slug、标题
+departments/&lt;NN-dept&gt;/&lt;MM-subject&gt;/meta.json       # 学科元数据（含章节列表）</code></pre></div>
+<h3 id="1-2-谁生成-谁手写">1.2 谁生成、谁手写</h3>
+<div class="table-wrap"><table><thead><tr><th>文件</th><th>谁写</th><th>判断标准</th></tr></thead><tbody><tr><td><code>docs/zh.md</code></td><td>人</td><td>九段骨架齐全，内容可回指出处</td></tr><tr><td><code>code/main.js</code></td><td>人</td><td>打印的每个数字都能从正文复算</td></tr><tr><td><code>code/main.test.js</code></td><td>人（数字可由脚本重钉）</td><td>断言覆盖规模/结构/quiz/边界</td></tr><tr><td><code>quiz.json</code></td><td>人</td><td>6 题，三段齐备，选项与答案合规</td></tr><tr><td><code>exercises.md</code></td><td>人</td><td>题面能在正文里找到依据</td></tr><tr><td><code>outputs/*</code></td><td>人</td><td>入口真实（引用的章节目录存在）</td></tr><tr><td><code>chapters.json</code> / <code>meta.json</code></td><td>脚手架 + <code>scripts/sync_chapter_titles.js</code></td><td>与正文标题一致</td></tr></tbody></table></div>
+<h3 id="1-3-目录名的规则">1.3 目录名的规则</h3>
+<p><code>NN-english-slug</code>：两位数字 + 全英文小写 slug，连字符分隔。<strong>目录名就是章号</strong>，
+章节测试会用它比对 <code>chapters.json</code> 里的 <code>n</code> 与 <code>docs/zh.md</code> 的 H1。写错了不是风格问题，
+是 <code>test_curriculum_contract</code> 直接红。</p>
+<h2 id="二-第一步-脚手架">二、第一步：脚手架</h2>
+<h3 id="2-1-三个参数">2.1 三个参数</h3>
+<div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node scripts/scaffold_chapter.js &lt;deptSlug&gt;/&lt;subjectSlug&gt; &lt;NN-slug&gt; &quot;章节标题&quot;</code></pre></div>
+<p>例：<code>node scripts/scaffold_chapter.js 01-zhongyi/01-zhongyi-jichu-lilun 11-demo-contract &amp;quot;演示：章节契约&amp;quot;</code></p>
+<p>它会拒绝三类输入：slug 不合 <code>NN-english-slug</code>、学科不在 <code>curriculum.json</code>、目录已存在。</p>
+<h3 id="2-2-先用-dry-看清单">2.2 先用 <code>--dry</code> 看清单</h3>
+<p><code>--dry</code> 只报「会生成什么」，一个字节都不写。手册里这条就靠它做可核示例：</p>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">试运行（--dry，未写盘）：departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/11-demo-contract
+  章节号  11 · slug 11-demo-contract · 标题 演示：章节契约
+  将生成  6 个文件
+    docs/zh.md            九段骨架：H1 章题 / MOTTO+PROBLEM / 双根因定位 / 参考件状态
+                          / 4–8 个内容小节 / 代价与边界 / 资料来源（主要参考）
+    code/main.js          从正文现算规模、关键词、门禁、算术，并打印教学样例
+    code/main.test.js     钉住体量与结构断言（正文改了要重钉）
+    quiz.json             6 题：pre 1 / check 3 / post 2，每题 4 选项
+    exercises.md          练习，题面可回指正文
+    outputs/              prompt-&lt;base&gt;.md 与 skill-&lt;base&gt;.md
+  并更新  departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters.json 与 meta.json</code></pre></div>
+<h3 id="2-3-生成之后还缺什么">2.3 生成之后还缺什么</h3>
+<p>脚手架只保证<strong>形状</strong>能过 <code>audit_curriculum</code>，内容全是占位：</p>
+<ul><li><code>docs/zh.md</code> 里是【章节标题】【一句话点明学习者的痛点】这类方括号占位；</li><li><code>quiz.json</code> 六题全同构，答案分布是脚手架给的，<strong>必须改</strong>（同一位置连着答对会被 <code>content_review</code> 记一笔）；</li><li><code>exercises.md</code> 与 <code>outputs/</code> 是模板文本，<code>check_chapter_exercises</code> 会因为「脚手架残留」直接红。</li></ul>
+<p>所以脚手架的下一句提示永远是那一条：填 MOTTO/PROBLEM/双根因，然后跑审计。</p>
+<h2 id="三-docs-zh-md-的骨架">三、docs/zh.md 的骨架</h2>
+<p>现行骨架（不是 <code>templates/chapter-template.md</code> 那份早期模板，两者不一样）：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text"># 第 N 章 · &lt;一句判断式标题&gt;
+
+&gt; **MOTTO:** 「一句经典原文」——《出处·篇名》
+&gt;
+&gt; **PROBLEM:** 具体到数字的痛点（不是「很重要」，是「132 个证候对应 82 个病名」）
+
+**双根因定位:** 环境逼迫（…）+ 知识积累（…）
+
+**参考件状态:** 本课程有没有足本参考件；引用了什么、缺什么、哪些是教学设定
+
+## 一、…            ← 4–8 个内容小节，每节都承载一个可复算的判断
+## 二、…
+## 代价与边界        ← 明确的失效场景与临床/法律边界
+## 资料来源（主要参考）← 底本与外源，逐条可查</code></pre></div>
+<p>四条硬约束（都在门禁里）：</p>
+<ol><li><strong>小节 4–8 个</strong>（含「代价与边界」「资料来源」）。少于此是没写完，多于此是没收住。</li><li><strong>必须出现「代价与边界」</strong>。章节测试会断言这个标题存在。</li><li><strong>必须写免责/边界声明</strong>，<code>content_review</code> 认的是语义不是固定句式——</li></ol>
+<p>   「不构成诊断依据、治疗建议或用药指征」这类变体也算。</p>
+<ol><li><strong>引文要么写全篇名，要么别写书名号引直引</strong>。只写《素问》又紧跟直引，会在底本里被判「唯一属于某篇却没写篇名」。</li></ol>
+<h2 id="四-quiz-json-六题与答案分布">四、quiz.json：六题与答案分布</h2>
+<div class="codeblock"><div class="codeblock-lang">json</div><pre><code class="lang-json">{
+  &quot;title&quot;: &quot;与 chapters.json 一致&quot;,
+  &quot;lesson&quot;: &quot;&lt;本章 slug&gt;&quot;,
+  &quot;questions&quot;: [ { &quot;stage&quot;: &quot;pre|check|post&quot;, &quot;q&quot;: &quot;…&quot;, &quot;options&quot;: [&quot;…&quot;,&quot;…&quot;,&quot;…&quot;,&quot;…&quot;], &quot;correct&quot;: 0, &quot;explain&quot;: &quot;…&quot; } ]
+}</code></pre></div>
+<p>六条判据：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>要求</th><th>谁在查</th></tr></thead><tbody><tr><td>题数</td><td>恰好 6</td><td><code>test_chapter_code</code> / <code>content_review</code></td></tr><tr><td>三段</td><td>pre ≥1、check ≥3、post ≥1（现行分布 1/3/2）</td><td>同上</td></tr><tr><td>选项</td><td>每题 4 个</td><td>同上</td></tr><tr><td><code>correct</code></td><td>0–3 的整数</td><td>同上</td></tr><tr><td>解释</td><td>≥30 汉字</td><td>同上</td></tr><tr><td>check 题接地</td><td>正确选项里的 4 字词能在正文找到</td><td>同上</td></tr></tbody></table></div>
+<p>「接地」这条最容易被忽略：check 题考的是<strong>正文里讲过的东西</strong>，所以正确选项的关键词必须
+出现在正文里。判据是取正确选项的 4 字连续片段，看有多少能在正文命中——命中 0 就是没接地。</p>
+<h2 id="五-code-算得出才算写完">五、code/：算得出才算写完</h2>
+<h3 id="5-1-main-js-打印什么">5.1 <code>main.js</code> 打印什么</h3>
+<p>一章的脚本不是「示例代码」，是<strong>这一章的复算器</strong>。它读 <code>docs/zh.md</code> 与 <code>quiz.json</code>，打印：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">正文 N 汉字 · M 段 · 二级节 K 个
+表 X 张：…
+判据清单 … 条（逐条在正文定位）
+本章算术（全部从正文解析后计算）：
+  …
+quiz 6 题（pre 1 / check 3 / post 2）· 答案 …
+※ 以上数字由本章正文与 quiz 现算，改正文后重跑即可复核。
+※ 本章为教学材料，不构成临床判断依据…</code></pre></div>
+<p>两条要求：<strong>每个数字都从正文现算</strong>（不写死）、<strong>结尾必须带边界声明</strong>。
+后者是 <code>test_chapter_code</code> 的断言之一。</p>
+<h3 id="5-2-main-test-js-钉什么">5.2 <code>main.test.js</code> 钉什么</h3>
+<p>测试钉的是「正文有多大、结构是什么」：</p>
+<ul><li>体量：汉字数、段落数、小节数、平均段长、实质段数</li><li>结构：小节标题数组、表格行列、引书列表</li><li>quiz：题数、选项、答案分布、最短解释</li><li>边界：必须有「代价与边界」、必须有免责声明</li></ul>
+<p><strong>钉体量数字是故意的</strong>：正文一改就该红，逼你回去确认「这个变化是我要的吗」。</p>
+<h3 id="5-3-为什么会有-repin">5.3 为什么会有 <code>repin</code></h3>
+<p>全局性改动（加一节、改抬头、去名）会让几百章同时红。这时不该逐章改数字，
+而是跑：</p>
+<div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">npm run repin:chapters        # = node scripts/repin_chapter_tests.js --fix</code></pre></div>
+<p>它<strong>只</strong>重钉体量与结构类数字，且现算：</p>
+<ul><li>改：汉字数 / 段数 / 节数 / 平均段长 / 实质段 / 表格行列</li><li><strong>不改</strong>：引文接地条数、算术量、quiz 题数与选项分布 —— 那些变了必须人看</li></ul>
+<p>跑完必须 <code>git diff</code> 复核：应当只有数字在动。</p>
+<h2 id="六-outputs-可复用的两件">六、outputs/：可复用的两件</h2>
+<p>每章交出两件东西，它们才是「工程化」与「讲课」的分界——代码能跑只证明写对了，
+<strong>能交出去复用</strong>才算工程化。</p>
+<div class="table-wrap"><table><thead><tr><th>产物</th><th>是什么</th><th>判据</th></tr></thead><tbody><tr><td><code>prompt-&amp;lt;base&amp;gt;.md</code></td><td>让大模型按本章判断格式输出的提示词</td><td>入口真实、声明数字与实测一致</td></tr><tr><td><code>skill-&amp;lt;base&amp;gt;.md</code></td><td>带 frontmatter 的技能，把流程固化成可复用操作</td><td>同上，且 frontmatter 完整</td></tr></tbody></table></div>
+<p><code>check_chapter_outputs</code> 查的就是「不是模板复制」：引用的章节目录要存在、
+里面写的数字要能和正文对上、引用要能核。</p>
+<h2 id="七-本地四道门">七、本地四道门</h2>
+<h3 id="7-1-习题与产出物">7.1 习题与产出物</h3>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">扫描已登记科目 189 门 / 2169 章（跳过未登记 10 门）
+✅ 习题与正文同源（无脚手架残留、题型齐、解释够长、判据可在正文找到）</code></pre></div>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">扫描已登记科目 189 门 / 2169 章
+✓ 章节 outputs 与正文同源（无脚手架残留、入口真实、声明数字与实测一致、引用可核）</code></pre></div>
+<p>这两道是秒级的，改完正文、quiz、exercises、outputs 都可以先跑它们。</p>
+<h3 id="7-2-章节代码门">7.2 章节代码门</h3>
+<div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node tests/test_chapter_code.js    # 2169 章逐章跑 main.js + node --test，本机约 11–13 分钟</code></pre></div>
+<p>它红的时候，<strong>先判断是哪一类</strong>：</p>
+<div class="table-wrap"><table><thead><tr><th>现象</th><th>正确动作</th></tr></thead><tbody><tr><td>只有体量/结构数字不对</td><td><code>npm run repin:chapters</code>，复核 diff</td></tr><tr><td>报「非体量数字断言 → 需人工」</td><td>才是内容问题，看那一条断言在说什么</td></tr><tr><td>一条 test 里连续几条都差</td><td>repin 会转最多 5 圈逐条修；仍不绿就是内容</td></tr><tr><td>整章报 <code>xxx is not a function</code></td><td>契约错配（test 与 main.js 不是一套），别急着改正文</td></tr></tbody></table></div>
+<p>最后一条是真事：25/26 两门实践课的 <code>main.test.js</code> 来自「教材单元层」模板，
+要读 <code>standards/&amp;lt;课&amp;gt;/units.json</code>，而那两门在手册线上没有这个文件——12 章 8 条断言全红，
+根因是模板错配，不是内容错。</p>
+<h3 id="7-3-提交前的完整门">7.3 提交前的完整门</h3>
+<div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">npm run check        # 结构 → 契约 → 反造假 → 产物 → 整洁度 → 手册，一路 &amp;&amp;</code></pre></div>
+<p>前面一道红，后面的门不跑。所以读红第一步是「它是第几道」。</p>
+<h2 id="八-提交与-pr">八、提交与 PR</h2>
+<h3 id="8-1-一条提交只动一章">8.1 一条提交只动一章</h3>
+<p>十条章的 PR 就是十个 commit。理由不是洁癖：<code>test_chapter_code</code> 按章报错，
+一条提交对应一章，红了能直接 revert 一章而不牵连别的。</p>
+<h3 id="8-2-主题行">8.2 主题行</h3>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">feat(&lt;dept-NN&gt;/&lt;subject-MM&gt;): &lt;chapter-slug&gt;
+fix(&lt;dept-NN&gt;/&lt;subject-MM&gt;/&lt;chapter-slug&gt;): &lt;改了什么&gt;</code></pre></div>
+<p>主题行 ≤72 字符，正文解释「为什么」，不解释「是什么」。</p>
+<h3 id="8-3-pr-上会发生什么">8.3 PR 上会发生什么</h3>
+<p>main 分支有 ruleset：5 项必需检查 + 必须走 PR（<code>Changes must be made through a pull request.</code>）。
+PR 一开，<code>hygiene</code> 会在几秒内先出结果——它只查根目录与生成物目录，
+<strong>「有没有把临时文件带进来」这一步几秒就知道</strong>；内容审计与章节门随后并行跑。</p>
+<h3 id="8-4-一张自查表">8.4 一张自查表</h3>
+<div class="table-wrap"><table><thead><tr><th>我改了什么</th><th>必须跑</th></tr></thead><tbody><tr><td>正文 <code>docs/zh.md</code></td><td><code>repin:chapters</code> → <code>test_chapter_code</code>（该章）→ <code>check:exercises</code> / <code>check:outputs</code></td></tr><tr><td><code>quiz.json</code></td><td><code>test_chapter_code</code>（该章）</td></tr><tr><td><code>exercises.md</code> / <code>outputs/</code></td><td><code>check:exercises</code> / <code>check:outputs</code></td></tr><tr><td><code>code/main.js</code></td><td>该章 <code>node code/main.js</code> + <code>node --test code/main.test.js</code></td></tr><tr><td>一章的标题</td><td><code>sync_chapter_titles.js --check</code> + <code>audit_curriculum</code></td></tr><tr><td>全局（加一节 / 去名）</td><td><code>repin:chapters</code> → <code>npm run check</code></td></tr></tbody></table></div>
+<hr/>
+<p class="muted">重出这本手册的命令块：<code>node manuals/chapter-contract-101/capture.js</code>
+（加 <code>--check</code> 只比对，加 <code>--write</code> 重出）</p>
+</div>
+</main>
+<footer class="site-footer"><div class="inner">
+  <div>© 2026 tcmai-engineering-from-scratch · MIT</div>
+  <div><a href="../README.md">README</a> · <a href="../CONTRIBUTING.md">贡献手册</a> · <a href="../ROADMAP.md">ROADMAP</a></div>
+  <div class="small">教育用途，不构成临床诊疗建议。</div>
+</div></footer>
+</body>
+</html>

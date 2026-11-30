@@ -13,7 +13,9 @@ const fs = require('fs');
 const path = require('path');
 const { ROOT, loadCurriculum, writeJson } = require('./lib');
 
-const [target, chapterSlug, ...titleParts] = process.argv.slice(2);
+const DRY = process.argv.includes('--dry');
+const argv = process.argv.slice(2).filter((a) => a !== '--dry');
+const [target, chapterSlug, ...titleParts] = argv;
 
 if (!target || !chapterSlug) {
   console.error('用法: node scripts/scaffold_chapter.js <deptSlug>/<subjectSlug> <NN-slug> [章节标题]');
@@ -43,6 +45,23 @@ const dir = path.join(ROOT, subject.path, 'chapters', chapterSlug);
 if (fs.existsSync(dir)) {
   console.error(`✗ 已存在: ${subject.path}/chapters/${chapterSlug}`);
   process.exit(1);
+}
+
+if (DRY) {
+  // 试运行：只报「会生成什么」，不碰盘。手册（manuals/chapter-contract-101）用它做可核示例。
+  const rel = `${subject.path}/chapters/${chapterSlug}`;
+  console.log(`试运行（--dry，未写盘）：${rel}`);
+  console.log(`  章节号  ${n} · slug ${chapterSlug} · 标题 ${title}`);
+  console.log('  将生成  6 个文件');
+  console.log('    docs/zh.md            九段骨架：H1 章题 / MOTTO+PROBLEM / 双根因定位 / 参考件状态');
+  console.log('                          / 4–8 个内容小节 / 代价与边界 / 资料来源（主要参考）');
+  console.log('    code/main.js          从正文现算规模、关键词、门禁、算术，并打印教学样例');
+  console.log('    code/main.test.js     钉住体量与结构断言（正文改了要重钉）');
+  console.log('    quiz.json             6 题：pre 1 / check 3 / post 2，每题 4 选项');
+  console.log('    exercises.md          练习，题面可回指正文');
+  console.log('    outputs/              prompt-<base>.md 与 skill-<base>.md');
+  console.log(`  并更新  ${subject.path}/chapters.json 与 meta.json`);
+  process.exit(0);
 }
 
 fs.mkdirSync(path.join(dir, 'docs'), { recursive: true });

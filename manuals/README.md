@@ -33,6 +33,10 @@ manuals/<slug>/
 
 ## 已有手册
 
-| slug | 标题 | 状态 |
-|---|---|---|
-| `gates-101` | 门禁 101 | 正文 + capture 已就绪 |
+| slug | 标题 | 讲什么 | 命令块 |
+|---|---|---|---|
+| `gates-101` | 门禁 101 | 一道门怎么判、红了怎么读 | 4 |
+| `chapter-contract-101` | 章节契约 101 | 一章怎么交：六个文件各自要满足什么 | 3 |
+
+新增一本不需要改 CI 或 `package.json`：`scripts/check_manuals.js` 会遍历 `manuals/*/capture.js`，
+`scripts/build_manuals.js` 会遍历 `manuals/*/manual.json`。

@@ -1,5 +1,21 @@
 # 变更日志
 
+### 手册第二本《章节契约 101》· `check_manuals` 汇总 · `scaffold --dry`
+
+《门禁 101》讲「门怎么判」，这本讲「人怎么交」：一章从脚手架到合并，六个文件各自要满足什么。
+
+- **8 部分 / 16 节 / 3 条命令块**：一章由什么组成 → 脚手架 → `docs/zh.md` 骨架 →
+  `quiz.json` 六题与答案分布 → `code/` 算得出才算写完 → `outputs/` 可复用的两件 →
+  本地四道门 → 提交与 PR（含一张「我改了什么 → 必须跑什么」自查表）。
+- **`scaffold_chapter.js` 新增 `--dry`**：只报「会生成什么」、一个字节都不写，
+  手册用它做可核示例（输出里列清 6 个文件与九段骨架）。
+- **新增 `scripts/check_manuals.js`**：遍历 `manuals/*/capture.js` 汇总校验，
+  新增一本手册不用再改 CI 或 `package.json`。`npm run manuals:check` 与 `npm run check` 末尾都改成它。
+- 手册索引页现在列出两本；`manuals/README.md` 的表补上「讲什么 / 命令块数」。
+
+实测：`node scripts/check_manuals.js` → **2 本手册的命令块全部一致**（4 + 3 条），
+`build_manuals --check` → 3 个页面与源一致（索引 + 两本详情）。
+
 ### 工程手册：`manuals/` + 站点页 + capture 校验（参考 aiengineeringfromscratch.com/manuals）
 
 参考站的手册有两条值得抄的骨头：**一本讲一个主题、钉在一个确切版本上**；**每条 listing 来自真实运行，

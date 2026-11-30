@@ -309,13 +309,15 @@ node scripts/check_root_hygiene.js   # 根目录只许登记过的名字；dist/
    从 `manuals/*/{manual.json,index.md}` 生成，`--check` 会拦住手改。
 
 ```bash
-npm run manuals              # 生成站点页
-npm run manuals:check        # 命令块 + 生成页双向比对（CI 跑这个）
-node manuals/gates-101/capture.js --write   # 重出某本手册的命令块
+npm run manuals              # 生成站点页（跑遍 manuals/*/manual.json）
+npm run manuals:check        # 命令块 + 生成页双向比对（CI 跑这个，跑遍 manuals/*/capture.js）
+node manuals/<slug>/capture.js --write      # 重出某本手册的命令块
 ```
 
-已发布：[门禁 101](manuals/gates-101/index.md) —— 一百零二道检查各自在拦什么，红了怎么读
-（在线阅读：`site/manuals.html`）。
+已发布两本（在线阅读：`site/manuals.html`）：
+
+- [门禁 101](manuals/gates-101/index.md) —— 一百零二道检查各自在拦什么，红了怎么读；
+- [章节契约 101](manuals/chapter-contract-101/index.md) —— 一章从脚手架到合并，六个文件各自要满足什么。
 
 > **想把这份仓库改造成另一门领域的课程？** 见 [FORKING.md](FORKING.md) ——
 > 从参考项目出发的实际流程、该保留与该替换的分界、不能省的质量门，

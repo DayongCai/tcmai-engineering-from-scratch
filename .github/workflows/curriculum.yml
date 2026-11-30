@@ -173,8 +173,8 @@ jobs:
           python-version: '3.12'
       # 手册里有一条门要读 dist/catalog.json（README 计数漂移），先重建它
       - run: node scripts/build_catalog.js
-      - name: 命令块与实跑比对
-        run: node manuals/gates-101/capture.js --check
+      - name: 命令块与实跑比对（跑遍 manuals/*/capture.js）
+        run: node scripts/check_manuals.js
       - name: 手册页与源一致
         run: node scripts/build_manuals.js --check
 
