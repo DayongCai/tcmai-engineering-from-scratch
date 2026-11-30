@@ -289,12 +289,12 @@ CI 门（`.github/workflows/curriculum.yml`）：
 
 ### main 分支保护（GitHub Ruleset `28364688`）
 
-规则集 `main：CI 必需检查（整洁度 + 站点 + 证候 + 教材 + 讲稿）` 已生效，作用于默认分支：
+规则集 `main：CI 必需检查（整洁度 + 审计 + 站点 + 证候 + 教材 + 讲稿 + 手册）` 已生效，作用于默认分支：
 
 | 规则 | 效果 |
 |---|---|
-| `required_status_checks` | 合并 PR 前必须通过：`仓库整洁度（根目录 + dist/）`、`课程审计（结构 + 契约）`、`tcmP 站点构建与生成物校验`、`证候辞典：数据 / 编码器 / 接口 / 百姓页`、`textbooks 教材汇总与事实校核`、`tcmP 讲稿与幻灯片（不含成片）` |
-| `pull_request` | 改动 main 必须走 PR（`required_approving_review_count: 0`：不需人工批准，但要过上面六道检查） |
+| `required_status_checks` | 合并 PR 前必须通过 7 项：`仓库整洁度（根目录 + dist/）`、`课程审计（结构 + 契约）`、`tcmP 站点构建与生成物校验`、`证候辞典：数据 / 编码器 / 接口 / 百姓页`、`textbooks 教材汇总与事实校核`、`tcmP 讲稿与幻灯片（不含成片）`、`工程手册（命令块与实跑一致）` |
+| `pull_request` | 改动 main 必须走 PR（`required_approving_review_count: 0`：不需人工批准，但要过上面七道检查） |
 | `deletion` | 禁止删除 `main` |
 | `non_fast_forward` | 禁止强推 / 重写历史 |
 | bypass | 仓库管理员（`DayongCai`）可直推 —— 保留一条应急通道，日常仍建议走 PR |

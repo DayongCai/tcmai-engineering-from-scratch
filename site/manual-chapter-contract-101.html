@@ -171,7 +171,8 @@ quiz 6 题（pre 1 / check 3 / post 2）· 答案 …
 fix(&lt;dept-NN&gt;/&lt;subject-MM&gt;/&lt;chapter-slug&gt;): &lt;改了什么&gt;</code></pre></div>
 <p>主题行 ≤72 字符，正文解释「为什么」，不解释「是什么」。</p>
 <h3 id="8-3-pr-上会发生什么">8.3 PR 上会发生什么</h3>
-<p>main 分支有 ruleset：5 项必需检查 + 必须走 PR（<code>Changes must be made through a pull request.</code>）。
+<p>main 分支有 ruleset：7 项必需检查（整洁度 / 审计 / 站点 / 证候 / 教材 / 讲稿 / 手册）+ 必须走 PR
+（<code>Changes must be made through a pull request.</code>）。
 PR 一开，<code>hygiene</code> 会在几秒内先出结果——它只查根目录与生成物目录，
 <strong>「有没有把临时文件带进来」这一步几秒就知道</strong>；内容审计与章节门随后并行跑。</p>
 <h3 id="8-4-一张自查表">8.4 一张自查表</h3>
