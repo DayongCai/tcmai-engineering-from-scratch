@@ -154,5 +154,5 @@ test('命令行可运行：打印章题、命中与边界声明', () => {
   assert.ok(out.includes(M.TITLE), '输出未含章题');
   assert.match(out, /由本章正文现算/);
   assert.match(out, /不构成医学意见/);
-  assert.ok(out.includes(`实质段 25 段`), '输出未含实质段数');
+  assert.ok(out.includes(`实质段 27 段`), '输出未含实质段数');
 });

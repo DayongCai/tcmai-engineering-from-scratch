@@ -56,6 +56,6 @@ test('脚本可运行，输出含现算口径与边界声明', () => {
   const out = String(r.stdout || '');
   assert.match(out, /均从本章 docs\/zh\.md 现算/);
   assert.match(out, /不构成诊疗意见/);
-  assert.ok(out.includes('汉字 3225 字'), '输出里的汉字数与快照不一致');
+  assert.ok(out.includes('汉字 3325 字'), '输出里的汉字数与快照不一致');
   assert.ok(out.includes('次序成立'), '输出没有给出程序链次序结论');
 });

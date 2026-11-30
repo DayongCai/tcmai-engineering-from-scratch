@@ -56,6 +56,7 @@ const CONTENT_EXPR = /grounded|verdict|weight|threshold|collectItem|hardRules|ce
  */
 const STDOUT_SIZE = [
   { name: '汉字', mode: 'tail', re: /(?<![≥\d])(\d[\d,]*)(\s*汉字)/g, pick: (m) => m.hanzi },
+  { name: '汉字(前置)', mode: 'pair', re: /(汉字\s*)(\d[\d,]*)(\s*字)/g, pick: (m) => m.hanzi },
   { name: '实质段', mode: 'pair', re: /(实质段\s*)(\d+)(\s*段)/g, pick: (m) => m.subst },
   { name: '段落', mode: 'pair', re: /(段落\s*)(\d+)(\s*个)/g, pick: (m) => m.paras },
 ];
@@ -94,7 +95,7 @@ function measureStdout(out) {
     return m ? m[1].replace(/,/g, '') : null;
   };
   return {
-    hanzi: grab(/(?<![≥\d])(\d[\d,]*)\s*汉字/),
+    hanzi: grab(/(?<![≥\d])(\d[\d,]*)\s*汉字/) || grab(/汉字\s*(\d[\d,]*)\s*字/),
     subst: grab(/实质段\s*(\d+)\s*段/),
     paras: grab(/段落\s*(\d+)\s*个/),
   };
@@ -210,14 +211,19 @@ function planOutputEdits(c, fails, lines) {
   return edits;
 }
 
-/** 失败子测试的名字（不做 pairs 过滤 —— stdout 断言本来就没有数字对） */
+/**
+ * 失败子测试的名字。
+ *
+ * 这里**不按 test 名过滤**：实测「命令行可运行：打印章题、命中与边界声明」这种名字里
+ * 一个体量词都没有，里面却钉着「实质段 26 段」；按名字筛会整类漏掉。
+ * 真正的守门在 planStdoutEdits：只改「行内命中 STDOUT_SIZE 单位 + 现算值与钉值不同」的那几行。
+ */
 function parseFailNames(out) {
   const names = [];
   for (const line of out.split(/\r?\n/)) {
     const m = line.match(/^not ok \d+ - (.+)$/);
     if (!m) continue;
     const name = m[1].replace(/^\[[^\]]*\]\s*/, '').trim();
-    if (!SIZE_TITLE.test(name) || CONTENT_EXPR.test(name)) continue;
     if (!names.includes(name)) names.push(name);
   }
   return names;

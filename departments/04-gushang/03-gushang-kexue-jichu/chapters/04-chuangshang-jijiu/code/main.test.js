@@ -54,6 +54,6 @@ test('脚本可运行，输出含现算口径与边界声明', () => {
   const out = String(r.stdout || '');
   assert.match(out, /均从本章 docs\/zh\.md 现算/);
   assert.match(out, /院前急救规范/);
-  assert.ok(out.includes('汉字 2828 字'));
+  assert.ok(out.includes('汉字 2928 字'));
   assert.ok(out.includes('次序成立'));
 });

@@ -53,7 +53,7 @@ test('脚本可运行，输出含现算口径与边界声明', () => {
   const out = String(r.stdout || '');
   assert.ok(out.includes('均从本章 docs/zh.md 现算'), '缺少现算口径声明');
   assert.ok(out.includes('不构成诊断或治疗意见'), '缺少边界声明');
-  assert.ok(out.includes('汉字 3176 字'), '输出里的汉字数与快照不一致');
+  assert.ok(out.includes('汉字 3273 字'), '输出里的汉字数与快照不一致');
   assert.ok(out.includes('引文 2 条'), '输出里的引文条数与快照不一致');
   assert.ok(out.includes('命中最多的词'), '输出里没有判据词汇总');
 });

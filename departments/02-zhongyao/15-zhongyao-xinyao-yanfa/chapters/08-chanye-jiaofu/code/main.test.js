@@ -127,7 +127,7 @@ test('脚本可运行，输出含教学样例与边界声明', () => {
   const r = spawnSync(process.execPath, [MAIN], { encoding: 'utf8', timeout: 60000 });
   assert.strictEqual(r.status, 0, r.stderr);
   const out = String(r.stdout || '');
-  assert.ok(out.includes('3,397 汉字'), '输出汉字数与实测不符');
+  assert.ok(out.includes('3,495 汉字'), '输出汉字数与实测不符');
   assert.match(out, /教学样例：数字由本章 docs\/zh\.md 现算/);
   assert.match(out, /不构成临床判断依据/);
 });

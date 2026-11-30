@@ -57,6 +57,6 @@ test('脚本可运行，输出含现算口径与边界声明', () => {
   const out = String(r.stdout || '');
   assert.match(out, /均从本章 docs\/zh\.md 现算/);
   assert.match(out, /不列方名、不给剂量/);
-  assert.ok(out.includes('汉字 2873 字'));
+  assert.ok(out.includes('汉字 2973 字'));
   assert.ok(out.includes('三条齐全'));
 });
