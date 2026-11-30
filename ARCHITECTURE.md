@@ -70,7 +70,7 @@
   L1 投影 / 索引（可重跑）                  ▲
   ┌──────────────────────┐                 │ 每层各查一次
   │ curriculum.json      │                 │
-  │ catalog.json         │─────────────────┘
+  │ dist/catalog.json    │─────────────────┘
   └──────────┬───────────┘
              │ 渲染（单向）
              ▼
@@ -87,7 +87,7 @@
 | 层 | 本仓库 | 参考对应 | 门 |
 |---|---|---|---|
 | **L0 事实源（不可再生）** | `departments/` · `standards/materials/*/sources/` · `standards/knowledge-tree/sources/` · `standards/shanghan/` · `data/icd11/` | phases/ 里的内容 + 上游素材 | `npm run audit（L0 数据层）` |
-| **L1 投影 / 索引（可重跑）** | `curriculum.json` · `catalog.json` · `standards/materials/*/source-map.json` | catalog.json ← build_catalog.py | `npm run counts` |
+| **L1 投影 / 索引（可重跑）** | `curriculum.json` · `dist/catalog.json` · `standards/materials/*/source-map.json` | catalog.json ← build_catalog.py | `npm run counts` |
 | **L2 内容（人写）** | `departments/**/chapters/**/docs/zh.md` · `departments/**/chapters/**/quiz.json` · `glossary/` · `learning-paths/` | lesson 的 docs/ 与 quiz.json | `npm run audit（L1 结构 / L2 契约 / L3 内容）` |
 | **L3 交付物（两类）** | `site/` · `textbooks/build/` · `outputs/` | site/ + outputs/ | `npm run outputs（双向一致 / 缺口显式 / 不漂移）` |
 
@@ -183,7 +183,7 @@
 |---|---|---|---|
 | phases/ | departments/ | L0 | 改名 + 深一层（2 层 → 3 层：院系/学科/章节） |
 | lesson 目录四点 | chapters/<NN-slug>/ | L2 | docs → docs/zh.md（中文正文要求） |
-| catalog.json | curriculum.json + catalog.json | L1 | 拆成课程树与目录两份投影 |
+| catalog.json | curriculum.json + dist/catalog.json | L1 | 拆成课程树与目录两份投影 |
 | outputs/ 的约定 | outputs/ | L3 | 从「目录里有什么」收紧为「文件内容达标」 |
 | site/ | site/ + platform/ | L3 | 加视频平台线（截图/配音/合成），站点不再只是目录页 |
 | requirements.txt（Python 栈） | 零第三方依赖 | 横切 | 换运行时；为读 xlsx 自写 lib_xlsx.js |

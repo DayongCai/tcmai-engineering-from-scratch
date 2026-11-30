@@ -29,7 +29,7 @@ const OUT = path.join(ROOT, 'outputs');
 const CHECK_ONLY = process.argv.includes('--check');
 
 const cur = JSON.parse(fs.readFileSync(path.join(ROOT, 'curriculum.json'), 'utf8'));
-const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
+const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'dist', 'catalog.json'), 'utf8'));
 
 // ── 扫描 ──────────────────────────────────────────────────────────────
 

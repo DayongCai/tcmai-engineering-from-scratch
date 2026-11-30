@@ -48,7 +48,7 @@ console.log('═══ 两条交付物线的成品 ═══\n');
 test('[tcmP] site/stats.json 生成，且数字与 catalog / outputs 索引对得上', () => {
   buildSite();
   const stats = JSON.parse(fs.readFileSync(path.join(SITE, 'stats.json'), 'utf8'));
-  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'dist', 'catalog.json'), 'utf8'));
   const outputsIndex = JSON.parse(fs.readFileSync(path.join(ROOT, 'outputs', 'index.json'), 'utf8'));
 
   assert.strictEqual(stats.subjects, catalog.counts.subjects, 'stats 学科数与 catalog 不符');

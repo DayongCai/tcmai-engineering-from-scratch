@@ -43,7 +43,7 @@ function numberInDoc(pattern, what) {
 }
 
 test('scope 行的六个数与 catalog.json / curriculum 实际一致', () => {
-  const cat = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
+  const cat = JSON.parse(fs.readFileSync(path.join(ROOT, 'dist', 'catalog.json'), 'utf8'));
   const depts = cat.departments.length;
   const subjects = cat.departments.flatMap((d) => d.subjects).length;
 

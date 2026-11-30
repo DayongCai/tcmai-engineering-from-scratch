@@ -122,7 +122,7 @@ function run(cmd, args) {
 
 // ── 课程选择 ───────────────────────────────────────────────
 function catalogCourses() {
-  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'dist', 'catalog.json'), 'utf8'));
   const list = [];
   for (const d of catalog.departments) {
     for (const s of d.subjects) {

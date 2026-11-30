@@ -31,7 +31,7 @@ const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT_JSON = path.join(ROOT, 'data/content-board.json');
-const OUT_HTML = path.join(ROOT, 'content-board.html');
+const OUT_HTML = path.join(ROOT, 'dist/content-board.html');
 
 const readJson = (p) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8')); } catch { return null; } };
 const exists = (p) => fs.existsSync(path.join(ROOT, p));
@@ -72,7 +72,7 @@ const fmt = (n) => (n >= 1e8 ? `${(n / 1e8).toFixed(2)} 亿` : n >= 1e4 ? `${(n 
 
 // ── ① 结构层（catalog = 单一事实来源）─────────────────────────────
 function structure() {
-  const cat = readJson('catalog.json') || {};
+  const cat = readJson('dist/catalog.json') || {};
   const depts = (cat.departments || []).map((d) => {
     const subs = d.subjects || [];
     return {
@@ -89,7 +89,7 @@ function structure() {
     };
   });
   return {
-    source: 'catalog.json',
+    source: 'dist/catalog.json',
     departments: depts.length,
     subjects: sum(depts, (d) => d.subjects.length),
     hours: sum(depts, (d) => d.hours),
@@ -393,7 +393,7 @@ function build() {
     $generated: 'node scripts/build_content_board.js',
     generatedAt: sourceDate(['departments', 'standards']),
     rules: {
-      structure: 'catalog.json（SSOT）',
+      structure: 'dist/catalog.json（SSOT）',
       chapters: 'catalog.chaptersBuilt + 盘上 departments/*/*/chapters/* 目录核对',
       textbook: 'data/textbook-board.json（汉字口径 [\\u4e00-\\u9fa5]，与教材看板同源）',
       syndrome: 'reference-units（kind=dsu）+ dsu-descriptions + external',
@@ -592,7 +592,7 @@ function main() {
   console.log(`  教材 ${doc.kpi.textbookSubjects}/${doc.kpi.subjects} 学科 · ${fmt(doc.kpi.hanzi || 0)} 汉字 · ${doc.kpi.textbookChapters} 章`);
   console.log(`  证候 ${doc.kpi.syndromes} 个（${doc.kpi.syndromeUnits} 单元，重复 ${doc.syndromeDetail.duplicates.length} 对）· 伤寒 ${doc.kpi.shanghanTiao} 条 / ${doc.kpi.formulas} 方 · ISTT ${doc.kpi.istt}`);
   console.log(`  缺口 ${doc.gaps.length} 类：${doc.gaps.map((g) => `${g.kind}(${g.n})`).join(' · ')}`);
-  console.log(`  → data/content-board.json · content-board.html`);
+  console.log(`  → data/content-board.json · dist/content-board.html`);
   return 0;
 }
 

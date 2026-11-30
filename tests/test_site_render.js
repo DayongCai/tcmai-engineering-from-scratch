@@ -384,7 +384,7 @@ test('进度数据不出本机：localStorage 键固定且不含任何网络上�
 // 非根课必须列出前置课并给出可点的链接，跨院系前置必须标出来。
 test('[subject] 根课页显示登记理由，而不是只写「无前置」', () => {
   const keys = ['01-zhongyi/01-zhongyi-jichu-lilun', '02-zhongyao/02-yaoyong-zhiwu-xue'];
-  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'dist', 'catalog.json'), 'utf8'));
   const roots = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'prereq-roots.json'), 'utf8')).roots;
   const why = new Map(roots.map((r) => [r.key, r.why]));
   for (const key of keys) {
@@ -400,7 +400,7 @@ test('[subject] 根课页显示登记理由，而不是只写「无前置」', (
 
 test('[subject] 非根课页列出前置、链深与后续课', () => {
   const key = '01-zhongyi/10-zhongyi-neike-xue';
-  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'dist', 'catalog.json'), 'utf8'));
   const info = catalog.prereqIndex[key];
   assert.ok(info && info.prereq.length >= 2, '中医内科学应当有多门前置');
   const html = render('subject', `?path=${encodeURIComponent(key)}`).html();

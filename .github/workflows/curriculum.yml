@@ -14,6 +14,24 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # ── 阻断门：仓库整洁度（单独成 job，秒级出结果）──────────────────
+  #
+  # 为什么从 audit 里拆出来：它和课程内容无关，却要跑在 1.2 万个文件的审计之后；
+  # 拆开后 PR 几秒内就知道「有没有把临时文件带进来」，而内容门可以慢慢跑。
+  # 这条 job 是 main 分支保护的必需检查之一。
+  hygiene:
+    name: "仓库整洁度（根目录 + dist/）"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      # 根目录只允许登记过的名字；dist/ 只允许登记过的生成物；
+      # 全库已跟踪文件里不许有 *.log / *.tmp / _tmp_* / 引号断裂的残骸文件名。
+      - name: 根目录与生成物目录卫生
+        run: node scripts/check_root_hygiene.js
+
   # ── 阻断门：课程结构与章节契约 ──────────────────────────────
   audit:
     name: "课程审计（结构 + 契约）"
@@ -165,7 +183,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json ROADMAP.md departments/ site/ learning-paths/ README.md standards/zhenghou-cidian/ textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/
+          git add dist/ ROADMAP.md departments/ site/ learning-paths/ README.md standards/zhenghou-cidian/ textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/
           if git diff --cached --quiet; then
             echo "无生成物变更"
           else

@@ -132,7 +132,7 @@ R(t) = K(t) \cdot E(t) \cdot \sin\!\big(\arctan2(K, E)\big)
 
 ```text
 site/            静态站点：课程目录 / 学科页 / 章节页 / 路线图 / 图灵式交互图
-  build.js       curriculum.json + catalog.json + glossary → data.js
+  build.js       curriculum.json + dist/catalog.json + glossary → data.js
 platform/        视频生产与播放：讲稿 → TTS 旁白 → 渲染 MP4 → 课程页嵌入
   courses/<dept>/<subject>/course.yaml   课程元数据 + 章节→视频映射
 ```
@@ -252,14 +252,16 @@ node site/snapshot.js
 
 ```text
 tcmai-engineering-from-scratch/
-├── curriculum.json           ← 单一事实来源：1领域/8院系/120学科
-├── catalog.json              生成物：全量课程表 + 进度
+├── curriculum.json           ← 单一事实来源：课程树（院系/学科/章节/学时）
 ├── README.md                 门面（计数块自动同步）
 ├── ROADMAP.md                院系/学科/章节状态追踪
-├── dashboard.html            工程看板（套件/门禁/工作流，生成）
-├── textbook-board.html       教材看板（源表→底本/外源/手册，生成）
-├── content-board.html        专业内容看板（中医药七层内容与缺口，生成）
-├── CONTRIBUTING.md           贡献者与 AI agent 的操作手册（含章节契约）
+├── CONTRIBUTING.md           贡献者与 AI agent 的操作手册（含章节契约 + 命名规则）
+├── dist/                     生成物统一落点（见下方说明，禁止手改）
+│   ├── catalog.json          全量课程表 + 进度（机器可读，站点上游）
+│   ├── dashboard.html        工程看板（套件/门禁/工作流）
+│   ├── textbook-board.html   教材看板（源表→底本/外源/手册）
+│   ├── content-board.html    专业内容看板（中医药七层内容与缺口）
+│   └── kt-history.html       知识树断代史（单文件，离线可开）
 ├── departments/              9 院系 × 15–25 必修 + 选修 × N 章节
 ├── learning-paths/           学分路径（临床型 / 工程型 / 科研型 / 教学型）
 ├── glossary/                 中医术语表 + AI 术语表 + 对照表
@@ -270,8 +272,18 @@ tcmai-engineering-from-scratch/
 ├── textbooks/                [textbooks] 教材与出版流水线
 ├── tests/                    CI 门控与人机闭环审核
 ├── assets/                   横幅、知识树、图片
-└── .github/workflows/        curriculum.yml（审计 / 计数同步 / 站点重建）
+└── .github/workflows/        curriculum.yml（审计 / 整洁度 / 计数同步 / 站点重建）
 ```
+
+**根目录为什么这么干净**：根目录只放人写的东西（`curriculum.json`、`package.json`、几份 md），
+生成物一律落 `dist/` —— 明细见 [dist/README.md](dist/README.md)。这条规则由门禁强制：
+
+```bash
+node scripts/check_root_hygiene.js   # 根目录只许登记过的名字；dist/ 只许登记的生成物
+```
+
+`npm run check` 与 CI（`.github/workflows/curriculum.yml`）都会跑它，
+所以「临时文件被顺手推到 main」这件事在会合前就会被拦下。
 
 > **想把这份仓库改造成另一门领域的课程？** 见 [FORKING.md](FORKING.md) ——
 > 从参考项目出发的实际流程、该保留与该替换的分界、不能省的质量门，

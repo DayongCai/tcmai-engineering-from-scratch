@@ -19,7 +19,7 @@ def build() -> str:
 
 
 def main() -> int:
-    out = os.path.join(ROOT, "kt-history.html")
+    out = os.path.join(ROOT, "dist", "kt-history.html")
     html = build()
     if "--check" in sys.argv:
         old = io.open(out, encoding="utf-8").read() if os.path.exists(out) else ""

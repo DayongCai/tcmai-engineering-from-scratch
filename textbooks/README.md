@@ -419,7 +419,7 @@ node scripts/build_textbook_board.js --check   # 重算比对，漂移即退出�
 | 产物 | 内容 |
 |---|---|
 | [SCHEDULE.md](SCHEDULE.md) | 9 院系内部教学进度：学期 → 课程顺序 → 周学时（学时 ÷ 18）→ 周次 → 章推进 → 教材章实况 |
-| [../textbook-board.html](../textbook-board.html) | 教材看板：9 院系分布、每项指标的「口径 + 现实锚点 + 复核命令」、缺口清单 |
+| [dist/textbook-board.html](../dist/textbook-board.html) | 教材看板：9 院系分布、每项指标的「口径 + 现实锚点 + 复核命令」、缺口清单 |
 | `../data/textbook-board.json` | 上面两份的数据源（逐学科对账矩阵 + 排课结果） |
 
 口径：**周学时 = 学时 ÷ 18**（18 教学周 = 16 讲授 + 1 复习 + 1 考核），学时 ≤ 45 的课另给「前九周」方案；

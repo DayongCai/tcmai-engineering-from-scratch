@@ -6,7 +6,7 @@
 ```text
 site/                       静态站点（课程目录 / 学科页 / 章节页 / 进度 / 路径 / 术语表）
   pages.js                  生成 8 个 HTML 外壳
-  build.js                  curriculum.json + catalog.json + docs/zh.md → data.js / content.js
+  build.js                  curriculum.json + dist/catalog.json + docs/zh.md → data.js / content.js
   app.js  md.js  figures.js  progress.js  serve.js
 platform/                   视频生产与课程编排（本目录）
 ```

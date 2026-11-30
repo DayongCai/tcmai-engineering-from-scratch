@@ -16,7 +16,7 @@ const { spawnSync } = require('node:child_process');
 const assert = require('node:assert');
 
 const ROOT = path.resolve(__dirname, '..');
-const HTML = path.join(ROOT, 'dashboard.html');
+const HTML = path.join(ROOT, 'dist', 'dashboard.html');
 
 let passed = 0;
 const failures = [];
@@ -42,12 +42,12 @@ function kpi(label) {
 }
 
 test('KPI「学科」与 catalog.json 一致', () => {
-  const catalog = readJson('catalog.json');
+  const catalog = readJson('dist/catalog.json');
   assert.strictEqual(kpi('学科'), String(catalog.counts.subjects));
 });
 
 test('KPI「章节（目标）」与 catalog.json 一致', () => {
-  const catalog = readJson('catalog.json');
+  const catalog = readJson('dist/catalog.json');
   assert.strictEqual(kpi('章节（目标）'), String(catalog.counts.chapters));
 });
 

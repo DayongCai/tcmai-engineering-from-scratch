@@ -19,7 +19,7 @@ const ROOT = path.resolve(__dirname, '..');
 const p = (...x) => path.join(ROOT, ...x);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 
-const catalog = readJson(p('catalog.json'));
+const catalog = readJson(p('dist', 'catalog.json'));
 const subjects = [];
 for (const d of catalog.departments) {
   for (const s of d.subjects) {

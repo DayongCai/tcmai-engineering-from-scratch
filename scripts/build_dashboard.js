@@ -16,7 +16,8 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 
 const ROOT = path.resolve(__dirname, '..');
-const OUT = path.join(ROOT, 'dashboard.html');
+const DIST = path.join(ROOT, 'dist');
+const OUT = path.join(DIST, 'dashboard.html');
 
 const readJson = (p) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8')); } catch { return null; } };
 const exists = (p) => fs.existsSync(path.join(ROOT, p));
@@ -32,7 +33,7 @@ const walk = (dir, out = []) => {
 
 // ── 事实收集 ──────────────────────────────────────────────────────────
 const cur = readJson('curriculum.json') || {};
-const catalog = readJson('catalog.json') || {};
+const catalog = readJson('dist/catalog.json') || {};
 const pkg = readJson('package.json') || {};
 const outputsIndex = readJson('outputs/index.json');
 const stats = readJson('site/stats.json');
@@ -358,6 +359,7 @@ const html = `<!DOCTYPE html>
 </html>
 `;
 
+fs.mkdirSync(DIST, { recursive: true });
 fs.writeFileSync(OUT, html, 'utf8');
 console.log(`═══ 项目看板 ═══`);
 console.log(`  版本 v${pkg.version} · 已建章节 ${built}/${target} · 教材 ${tbChaptersBase.length}+${tbChaptersExt.length}+${tbChaptersHb.length} 章（底本+外源+手册） · 视频 ${videos.length} · 套件 ${suiteCount} · 扫描 md ${mdCount}`);

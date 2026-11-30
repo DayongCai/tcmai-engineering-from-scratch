@@ -2,7 +2,7 @@
  "$generated": "node scripts/build_content_board.js",
  "generatedAt": "2026-11-30",
  "rules": {
-  "structure": "catalog.json（SSOT）",
+  "structure": "dist/catalog.json（SSOT）",
   "chapters": "catalog.chaptersBuilt + 盘上 departments/*/*/chapters/* 目录核对",
   "textbook": "data/textbook-board.json（汉字口径 [\\u4e00-\\u9fa5]，与教材看板同源）",
   "syndrome": "reference-units（kind=dsu）+ dsu-descriptions + external",
@@ -578,7 +578,7 @@
   "教材汉字数取 textbook-board 的 totals.hanzi（[\\u4e00-\\u9fa5]）；非空白字符另计"
  ],
  "sources": {
-  "structure": "catalog.json",
+  "structure": "dist/catalog.json",
   "textbook": "data/textbook-board.json",
   "syndrome": "standards/semtensor/datasets/reference-units.json + descriptions/dsu-descriptions.json + descriptions/external.json",
   "classics": "standards/shanghan/semtensor-398.json",

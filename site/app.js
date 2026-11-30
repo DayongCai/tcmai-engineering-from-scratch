@@ -566,7 +566,7 @@ function renderRoadmap() {
   const sem = DATA.semesterPlan;
   return shell('roadmap.html', '进度', `
 <h1>进度</h1>
-<p class="lede">学科与章节的建设状态。数据来自 <code>catalog.json</code>（由文件系统实测生成）。</p>
+<p class="lede">学科与章节的建设状态。数据来自 <code>dist/catalog.json</code>（由文件系统实测生成）。</p>
 ${countsBar()}
 
 <h2>全局</h2>

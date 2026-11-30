@@ -28,9 +28,14 @@
 ## 仓库布局
 
 ```text
-curriculum.json            # 单一事实来源：1领域 / 8院系 / 120学科
-catalog.json               # 生成物：全量课程表 + 进度（勿手工编辑）
+curriculum.json            # 单一事实来源：课程树（院系/学科/章节/学时）
 ROADMAP.md                 # 生成物：三层状态追踪（勿手工编辑）
+dist/                      # 生成物落点（勿手工编辑；见 dist/README.md）
+  catalog.json             #   全量课程表 + 进度
+  dashboard.html           #   工程看板
+  textbook-board.html      #   教材看板
+  content-board.html       #   专业内容看板
+  kt-history.html          #   知识树断代史
 CONTRIBUTING.md            # 本文件
 departments/
   NN-dept-slug/
@@ -65,10 +70,25 @@ tests/                     # CI 门控 + 人机闭环审核
 2. **Conventional commit 主题行 ≤72 字符**：`feat(dept-NN/subject-MM): <slug>`。正文解释"为什么"，不解释"是什么"。
 3. **图只用 Mermaid 或 SVG。** 禁止 ASCII / Unicode 制表符画框图。
 4. **每个围栏代码块必须有语言标签。** 用 `text`、`json`、`javascript`、`python`、`bash`、`console`、`mermaid`、`yaml`。
-5. **中医概念必须可回指。** 任何形式化定义都要能指回经典原文、国家标准或权威教材的明确出处。禁止凭印象编造条文。
-6. **临床边界必须显式声明。** 任何涉及诊疗的内容，都要写出「本内容不构成临床建议」以及失效场景。
-7. **依赖白名单**（见下）。标准库优先。
-8. **不提交生成物**：`catalog.json`、`ROADMAP.md`、`departments/**/README.md`、`departments/**/meta.json`、`site/data.js` 由 CI 在 main 上重建。
+5. **根目录卫生门（`node scripts/check_root_hygiene.js`，CI 与 `npm run check` 都会跑）。**
+   - 根目录只允许登记过的名字（名单在脚本的 `ALLOW` 里）；新增要入库的文件，先在 `ALLOW` 登记、再在本节写清用途。
+   - 根目录任何名字**不得含空格、括号、方括号、中点「·」**——这是 `node -e "…" > 文件` 引号断裂的特征。
+     历史事故：`(t.match(re)`、`c[x.title]`、`console.log(w+ +(t.match(new` 三个 0 字节文件被 git 跟踪了很久。
+   - 根目录不许放 `*.log` / `*.mp4` / `*.mp3` / `*.png` 等派生物：成片走 release，日志与帧都不入库。
+   - 临时目录统一放 `scratch/`（已 gitignore），不要用 `_tmp_xxx/`、`.tmp_xxx/`（这两个前缀现在也被忽略，但仍应避免）。
+6. **文件命名一律英文小写 + 连字符**：`NN-chapter-slug`（`NN` 两位数字、`slug` 全小写连字符，如 `03-zang-fu-bian-zheng`）。
+   章节内容用中文写在 `docs/zh.md` 里，**文件名不出现中文**（唯一的例外是根目录的 `补源约定.md`，已登记）。
+   脚本用 `动作_对象.js|py`（`build_catalog.js`、`check_root_hygiene.js`、`sync_course_yaml_media.py`），测试用 `test_<主题>.js`。
+   - **允许字符**：`a-z` `0-9` `-` `_` `.`（点只用于扩展名）。**禁止**大写、空格、半角括号/方括号/花括号、中点「·」、中文。
+     例外只有两处：根目录 `补源约定.md`（已登记），以及 `sources/**` 下的外部原件
+     （`qhzy-黄帝内经(通读注释版).xlsx` 这类文件名必须保持来源原样，改了就与出处 sha256 对不上）。
+   - **目录层级**：`departments/NN-dept-slug/MM-subject-slug/chapters/NN-chapter-slug/`，编号两位起、按序不跳号。
+   - **章节内固定名**：`docs/zh.md`、`quiz.json`、`exercises.md`、`code/main.js`、`code/main.test.js`、`outputs/prompt-<base>.md`、`outputs/skill-<base>.md`。
+7. **中医概念必须可回指。** 任何形式化定义都要能指回经典原文、国家标准或权威教材的明确出处。禁止凭印象编造条文。
+8. **临床边界必须显式声明。** 任何涉及诊疗的内容，都要写出「本内容不构成临床建议」以及失效场景。
+9. **依赖白名单**（见下）。标准库优先。
+10. **不提交生成物**：`dist/**`（`catalog.json` 与四份看板）、`ROADMAP.md`、`departments/**/README.md`、`departments/**/meta.json` 由脚本生成、CI 在 main 上重建。
+    生成物只由脚本写，人不手改 —— 手改会在下一次 `--check` 判红，因为判据是「重算结果 vs 磁盘」。
 
 ---
 
@@ -202,10 +222,55 @@ CI 门（`.github/workflows/curriculum.yml`）：
 
 | Job | 触发 | 行为 |
 |-----|------|------|
-| `audit` | push + PR | 跑 `audit_curriculum.js`。**阻断**。 |
-| `counts-sync`（仅 main） | push to main | 重建 catalog / ROADMAP / 院系 README，自改 README 计数块并提交 |
-| `site-rebuild`（仅 main） | push to main | 重跑 `node site/build.js`，提交 `site/data.js` |
+| `hygiene` | push + PR | 根目录 + `dist/` 整洁度（`check_root_hygiene.js`）。**阻断**，秒级出结果。 |
+| `audit` | push + PR | `audit_curriculum.js` + 契约/术语/内容复核测试。**阻断**。 |
+| `chapters` | push + PR | 逐章跑 `main.js` 与单元测试（`test_chapter_code.js`）。**阻断**。 |
+| `site-artifacts` | push + PR | 构建站点并校验生成物形状。**阻断**。 |
+| `zhenghou` | push + PR | 证候辞典四层（数据 → 编码器 → 接口 → 百姓页）。**阻断**。 |
+| `textbooks` | push + PR | 教材汇总与事实校核。**阻断**。 |
+| `video-pipeline` | push + PR | 讲稿/幻灯片/免责声明卡（不含成片）。**阻断**。 |
+| `video-render` | push + PR | 画面帧与静音成片。**非阻断**（未在真实 runner 上验证过，见 workflow 注释）。 |
 | `counts-drift` | PR | 仅提示；main 合并时自愈 |
+| `rebuild-artifacts`（仅 main） | push to main | 重建 `dist/` / ROADMAP / 院系索引 / 站点数据，自改 README 计数块并提交 |
+
+### main 分支保护（GitHub Ruleset `28364688`）
+
+规则集 `main：CI 必需检查（整洁度 + 站点 + 证候 + 教材 + 讲稿）` 已生效，作用于默认分支：
+
+| 规则 | 效果 |
+|---|---|
+| `required_status_checks` | 合并 PR 前必须通过：`仓库整洁度（根目录 + dist/）`、`tcmP 站点构建与生成物校验`、`证候辞典：数据 / 编码器 / 接口 / 百姓页`、`textbooks 教材汇总与事实校核`、`tcmP 讲稿与幻灯片（不含成片）` |
+| `deletion` | 禁止删除 `main` |
+| `non_fast_forward` | 禁止强推 / 重写历史 |
+| bypass | 仓库管理员（`DayongCai`）可直推 —— 保留一条应急通道，日常仍建议走 PR |
+
+检查当前状态：
+
+```bash
+curl -s -H "Authorization: Bearer $TOKEN" \
+  https://api.github.com/repos/DayongCai/tcmai-engineering-from-scratch/rules/branches/main
+```
+
+**为什么暂未开「必须走 PR」**：CI 的 `rebuild-artifacts` 用 `GITHUB_TOKEN` 直推生成物，
+`pull_request` 规则会把这种推送挡下；而 user 仓库的 ruleset **不允许把 GitHub Actions 加进 bypass**
+（API 实测 422：`Actor GitHub Actions integration must be part of the ruleset source or owner organization`）。
+要打开它，先二选一：
+
+1. 把一个具有 `contents: write` 的 PAT 存成仓库 secret，`rebuild-artifacts` 的 `checkout.token` 换成它；
+2. 或把 `rebuild-artifacts` 改成「开一个 PR，由人一键合并」。
+
+任一条做完后，用同一条 PATCH 把 `pull_request` 规则加进 ruleset（`required_approving_review_count: 0`，
+即不需要人工批准，但要过 CI）：
+
+```bash
+curl -s -X PATCH -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" \
+  https://api.github.com/repos/DayongCai/tcmai-engineering-from-scratch/rulesets/28364688 \
+  -d '{"rules":[{"type":"pull_request","parameters":{"required_approving_review_count":0,"dismiss_stale_reviews_on_push":false,"require_code_owner_review":false,"require_last_push_approval":false,"required_review_thread_resolution":false}}]}'
+```
+
+> 现状提醒：`main` 上 `audit`（内容复核 3 条）与 `chapters`（逐章代码）目前是红的，
+> 所以这两条**没有**放进必需检查 —— 把一条长期红的门设成必需，等于把 PR 永久锁死。
+> 修绿之后再把它们的 job 名加进 `required_status_checks` 即可。
 
 ---
 
@@ -215,7 +280,7 @@ CI 门（`.github/workflows/curriculum.yml`）：
 
 | 表面 | 触发时机 |
 |------|---------|
-| `catalog.json` | 每次 CI job |
+| `dist/catalog.json` 与 `dist/*.html` | 每次 CI job（`rebuild-artifacts` 在 main 上提交） |
 | `ROADMAP.md` | push 到 main |
 | `departments/**/README.md` | push 到 main |
 | `departments/**/meta.json` | push 到 main |

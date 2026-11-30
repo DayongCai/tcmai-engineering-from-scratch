@@ -27,7 +27,7 @@ const mdRenderer = require(path.join(ROOT, 'site', 'md'));
 const TBDIR = path.join(ROOT, 'textbooks');
 const volumes = JSON.parse(fs.readFileSync(path.join(TBDIR, 'volumes.json'), 'utf8'));
 
-const catalogPath = path.join(ROOT, 'catalog.json');
+const catalogPath = path.join(ROOT, 'dist', 'catalog.json');
 if (!fs.existsSync(catalogPath)) {
   console.error('✗ 缺 catalog.json，先跑: node scripts/build_catalog.js');
   process.exit(1);

@@ -37,7 +37,7 @@ const { loadCurriculum } = require('./lib');
 const ROOT = path.resolve(__dirname, '..');
 const OUT_JSON = 'data/textbook-board.json';
 const OUT_MD = 'textbooks/SCHEDULE.md';
-const OUT_HTML = 'textbook-board.html';
+const OUT_HTML = 'dist/textbook-board.html';
 
 const CHECK = process.argv.includes('--check');
 

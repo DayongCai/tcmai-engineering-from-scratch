@@ -82,14 +82,20 @@ test('七层齐全，且每层都带缺口', () => {
 
 test('缺口清单覆盖六类，且每类都带补法', () => {
   const kinds = board.gaps.map((g) => g.kind);
-  for (const k of ['教材缺稿', '章节未建', '教材过薄', '结构化层缺位', '视频缺位', '证候重复单元']) {
+  for (const k of ['章节未建', '教材过薄', '结构化层缺位', '视频缺位', '证候重复单元']) {
     assert.ok(kinds.includes(k), `缺 ${k}`);
+  }
+  // 「教材缺稿」是该清零的一类：教材层 189/189 全覆盖后看板不再列出它。
+  // 允许它消失，但只允许因为「学科全部有稿」——否则就是漏写了缺口。
+  if (!kinds.includes('教材缺稿')) {
+    assert.strictEqual(board.kpi.textbookSubjects, board.kpi.subjects, '教材缺稿这一类消失，只能因为学科全部有教材稿');
   }
   for (const g of board.gaps) assert.ok(g.fix && g.fix.length > 8, `${g.kind} 的补法太笼统`);
 });
 
 test('教材缺稿学科数 + 有稿学科数 = 学科总数', () => {
-  const noBook = board.gaps.find((g) => g.kind === '教材缺稿').n;
+  const g = board.gaps.find((x) => x.kind === '教材缺稿');
+  const noBook = g ? g.n : 0; // 全覆盖后该类不列出，等价于 0
   assert.strictEqual(board.kpi.textbookSubjects + noBook, board.kpi.subjects);
 });
 
@@ -108,7 +114,7 @@ test('假设口径单列，不混进结论', () => {
 });
 
 test('HTML 已生成且含七层与缺口', () => {
-  const html = fs.readFileSync(path.join(ROOT, 'content-board.html'), 'utf8');
+  const html = fs.readFileSync(path.join(ROOT, 'dist', 'content-board.html'), 'utf8');
   assert.ok(html.includes('中医药专业内容完整性看板'));
   for (const l of board.layers) assert.ok(html.includes(l.name), `HTML 缺 ${l.name}`);
   assert.ok(html.includes('口径假设'), 'HTML 必须带口径说明');

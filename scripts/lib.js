@@ -15,6 +15,23 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const CURRICULUM_PATH = path.join(ROOT, 'curriculum.json');
 
+/**
+ * 生成物的统一落点 dist/。
+ *
+ * 为什么不是根目录：根目录是「人一进来就读的地方」，放生成的 JSON/HTML 会让
+ * 读者把产物当源码（历史事故：根目录一度有 5 个 7MB 的看板 + 440KB 的 catalog）。
+ * 生成物全部进 dist/，根目录只留人写的东西（README、package.json、curriculum.json…）。
+ *
+ * 谁写 dist/：build_catalog.js（catalog.json）· build_dashboard.js（dashboard.html）·
+ *            build_content_board.js（content-board.html）· build_textbook_board.js
+ *            （textbook-board.html）· build_kt_history_html.py（kt-history.html）。
+ * 谁读 dist/：site/build.js、各处 --check 门、tests/ 下的断言。
+ * 一律用 artifact('名字') 拼路径，不要在别处再写死 'dist/…'。
+ */
+const DIST = path.join(ROOT, 'dist');
+/** 生成物绝对路径：artifact('catalog.json') → <repo>/dist/catalog.json */
+const artifact = (name) => path.join(DIST, name);
+
 /** 状态字形 —— ROADMAP.md 与站点共用，勿改形状 */
 const STATUS = {
   DONE: '✅',
@@ -202,6 +219,8 @@ function countPublishedVideos(root) {
 
 module.exports = {
   ROOT,
+  DIST,
+  artifact,
   CURRICULUM_PATH,
   STATUS,
   TRACKS,

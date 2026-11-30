@@ -25,9 +25,9 @@ const math = require('./math');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = path.join(ROOT, 'site');
 
-const catalogPath = path.join(ROOT, 'catalog.json');
+const catalogPath = path.join(ROOT, 'dist', 'catalog.json');
 if (!fs.existsSync(catalogPath)) {
-  console.error('✗ catalog.json 不存在，先运行: node scripts/build_catalog.js');
+  console.error('✗ dist/catalog.json 不存在，先运行: node scripts/build_catalog.js');
   process.exit(1);
 }
 const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));

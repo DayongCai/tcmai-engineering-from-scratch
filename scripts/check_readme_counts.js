@@ -16,15 +16,15 @@
 const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
-const { ROOT } = require('./lib');
+const { ROOT, artifact } = require('./lib');
 
 const fix = process.argv.includes('--fix');
 const readmePath = path.join(ROOT, 'README.md');
-const catalogPath = path.join(ROOT, 'catalog.json');
+const catalogPath = artifact('catalog.json');
 const forkingPath = path.join(ROOT, 'FORKING.md');
 
 if (!fs.existsSync(catalogPath)) {
-  console.error('✗ catalog.json 不存在，先运行 node scripts/build_catalog.js');
+  console.error('✗ dist/catalog.json 不存在，先运行 node scripts/build_catalog.js');
   process.exit(1);
 }
 if (!fs.existsSync(readmePath)) {

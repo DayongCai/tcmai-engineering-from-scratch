@@ -54,7 +54,7 @@
     {
       "id": "L1",
       "name": "投影 / 索引（可重跑）",
-      "ours": ["curriculum.json", "catalog.json", "standards/materials/*/source-map.json"],
+      "ours": ["curriculum.json", "dist/catalog.json", "standards/materials/*/source-map.json"],
       "ref": "catalog.json ← build_catalog.py",
       "note": "由 L0 扫出来的投影。**手改这里等于改错地方** —— 下次重跑就没了。",
       "gate": "npm run counts"
@@ -169,7 +169,7 @@
   "transposition": [
     { "ref": "phases/", "ours": "departments/", "layer": "L0", "change": "改名 + 深一层（2 层 → 3 层：院系/学科/章节）" },
     { "ref": "lesson 目录四点", "ours": "chapters/<NN-slug>/", "layer": "L2", "change": "docs → docs/zh.md（中文正文要求）" },
-    { "ref": "catalog.json", "ours": "curriculum.json + catalog.json", "layer": "L1", "change": "拆成课程树与目录两份投影" },
+    { "ref": "catalog.json", "ours": "curriculum.json + dist/catalog.json", "layer": "L1", "change": "拆成课程树与目录两份投影" },
     { "ref": "outputs/ 的约定", "ours": "outputs/", "layer": "L3", "change": "从「目录里有什么」收紧为「文件内容达标」" },
     { "ref": "site/", "ours": "site/ + platform/", "layer": "L3", "change": "加视频平台线（截图/配音/合成），站点不再只是目录页" },
     { "ref": "requirements.txt（Python 栈）", "ours": "零第三方依赖", "layer": "横切", "change": "换运行时；为读 xlsx 自写 lib_xlsx.js" }

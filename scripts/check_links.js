@@ -117,7 +117,7 @@ let UNBUILT_PREFIXES = [];
 function loadDeclared() {
   const declared = [];
   try {
-    const cat = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
+    const cat = JSON.parse(fs.readFileSync(path.join(ROOT, 'dist', 'catalog.json'), 'utf8'));
     for (const d of cat.departments || []) {
       const deptBase = (d.path || path.join('departments', d.slug)).replace(/\\/g, '/').replace(/\/+$/, '');
       declared.push(deptBase);

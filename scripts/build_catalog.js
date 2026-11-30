@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /**
- * build_catalog.js — 由 curriculum.json 生成 catalog.json 与 site/data.js
+ * build_catalog.js — 由 curriculum.json 生成 dist/catalog.json
  *
- *   catalog.json   机器可读全量课程表（含文件系统探测到的进度）
- *   site/data.js   站点运行时数据（window.TCMAI_DATA）
+ *   dist/catalog.json   机器可读全量课程表（含文件系统探测到的进度）
+ *   site/data.js        站点运行时数据（由 node site/build.js 从 catalog 生成）
  *
  * 二者均为生成物，不入库手工编辑。CI 在 main 分支上重建。
  */
@@ -15,6 +15,7 @@ const path = require('path');
 const {
   ROOT,
   TRACKS,
+  artifact,
   loadCurriculum,
   semesterPlan,
   subjectStatus,
@@ -151,7 +152,7 @@ const catalog = {
   departments,
 };
 
-writeJson(path.join(ROOT, 'catalog.json'), catalog);
+writeJson(artifact('catalog.json'), catalog);
 
 console.log('═══ tcmai-engineering-from-scratch · catalog ═══');
 console.log(`  领域      : ${cur.domain.title} (${cur.domain.en})`);
@@ -162,4 +163,4 @@ console.log(`  章节目标  : ${catalog.counts.chapters}`);
 console.log(`  学时合计  : ${catalog.counts.hours}`);
 console.log(`  已建章节  : ${catalog.counts.chaptersBuilt}`);
 console.log(`  视频已发  : ${catalog.counts.videos}`);
-console.log(`  → catalog.json  （站点数据由 node site/build.js 生成）`);
+console.log(`  → dist/catalog.json  （站点数据由 node site/build.js 生成）`);

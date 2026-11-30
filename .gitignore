@@ -3,6 +3,8 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+# 任意层级的构建目录（教材排版、站点打包、本地实验都往里写）
+build/
 
 # 站点构建缓存
 site/.cache/
@@ -54,6 +56,11 @@ __pycache__/
 scratch/
 tmp/
 site/snapshot/
+# 一次性临时目录（历史事故：_tmp_01_ch9、_tmp_lcz 这类曾以 73 个文件入库）
+_tmp*/
+.tmp*/
+.tmp_ci/
+.worktrees/
 
 # 嵌入层派生产物（可由 node scripts/build_embeddings.js 重跑；README.md 入库）
 standards/semtensor/embeddings/index.json
@@ -76,3 +83,11 @@ data/icd11/
 .tmp/
 site/content.js
 site/content-index.js
+
+# 生成物统一落点在 dist/（catalog.json + 四份看板）：**这些要入库**，
+# 因为 CI 重建后提交、人直接双击看；名单由 scripts/check_root_hygiene.js 的 DIST_ALLOW 管。
+#
+# site/data.js **故意不忽略**：site/index.html 直接 <script src="data.js"> 加载，
+# 站点没有任何构建步骤（GitHub Pages 直接吐 site/），忽略它等于把线上站点打空。
+# 它由 `node site/build.js` 生成、CI 的 rebuild-artifacts job 提交；手改会被 site-artifacts 判红。
+
