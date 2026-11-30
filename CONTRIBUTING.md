@@ -289,7 +289,8 @@ CI 门（`.github/workflows/curriculum.yml`）：
 
 | 规则 | 效果 |
 |---|---|
-| `required_status_checks` | 合并 PR 前必须通过：`仓库整洁度（根目录 + dist/）`、`tcmP 站点构建与生成物校验`、`证候辞典：数据 / 编码器 / 接口 / 百姓页`、`textbooks 教材汇总与事实校核`、`tcmP 讲稿与幻灯片（不含成片）` |
+| `required_status_checks` | 合并 PR 前必须通过：`仓库整洁度（根目录 + dist/）`、`课程审计（结构 + 契约）`、`tcmP 站点构建与生成物校验`、`证候辞典：数据 / 编码器 / 接口 / 百姓页`、`textbooks 教材汇总与事实校核`、`tcmP 讲稿与幻灯片（不含成片）` |
+| `pull_request` | 改动 main 必须走 PR（`required_approving_review_count: 0`：不需人工批准，但要过上面六道检查） |
 | `deletion` | 禁止删除 `main` |
 | `non_fast_forward` | 禁止强推 / 重写历史 |
 | bypass | 仓库管理员（`DayongCai`）可直推 —— 保留一条应急通道，日常仍建议走 PR |
@@ -297,30 +298,23 @@ CI 门（`.github/workflows/curriculum.yml`）：
 检查当前状态：
 
 ```bash
-curl -s -H "Authorization: Bearer $TOKEN" \
+curl -s -H "Authorization: Bearer ***" \
   https://api.github.com/repos/DayongCai/tcmai-engineering-from-scratch/rules/branches/main
 ```
 
-**为什么暂未开「必须走 PR」**：CI 的 `rebuild-artifacts` 用 `GITHUB_TOKEN` 直推生成物，
-`pull_request` 规则会把这种推送挡下；而 user 仓库的 ruleset **不允许把 GitHub Actions 加进 bypass**
-（API 实测 422：`Actor GitHub Actions integration must be part of the ruleset source or owner organization`）。
-要打开它，先二选一：
-
-1. 把一个具有 `contents: write` 的 PAT 存成仓库 secret，`rebuild-artifacts` 的 `checkout.token` 换成它；
-2. 或把 `rebuild-artifacts` 改成「开一个 PR，由人一键合并」。
-
-任一条做完后，用同一条 PATCH 把 `pull_request` 规则加进 ruleset（`required_approving_review_count: 0`，
-即不需要人工批准，但要过 CI）：
+**`chapters`（逐章代码）为什么还没设成必需**：它现在仍是红的 —— 2169 章里 534 章未过，
+属于「H1 标题钉值」「每节最短字数与新增『资料来源』一节冲突」「关键词命中」这几类，
+需要逐类判断（不是体量数字，不能自动抹平）。把一条长期红的检查设成必需，等于把 PR 永久锁死。
+修绿之后，把它加进 `required_status_checks`：
 
 ```bash
-curl -s -X PATCH -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" \
+curl -s -X PUT -H "Authorization: Bearer ***" -H "Accept: application/vnd.github+json" \
   https://api.github.com/repos/DayongCai/tcmai-engineering-from-scratch/rulesets/28364688 \
-  -d '{"rules":[{"type":"pull_request","parameters":{"required_approving_review_count":0,"dismiss_stale_reviews_on_push":false,"require_code_owner_review":false,"require_last_push_approval":false,"required_review_thread_resolution":false}}]}'
+  -d '{"rules":[ … 现有 rules 原样带上，在 required_status_checks 里追加 {"context":"章节代码可执行性"} … ]}'
 ```
 
-> 现状提醒：`main` 上 `audit`（内容复核 3 条）与 `chapters`（逐章代码）目前是红的，
-> 所以这两条**没有**放进必需检查 —— 把一条长期红的门设成必需，等于把 PR 永久锁死。
-> 修绿之后再把它们的 job 名加进 `required_status_checks` 即可。
+> 另注：`pull_request` 规则开启后，`rebuild-artifacts`（仅 main）用 `GITHUB_TOKEN` 直推生成物会被挡下；
+> 由于管理员 bypass 只覆盖人，不覆盖 Actions，这条自愈任务需要换成 PAT secret 或改成「开 PR」才真正可用。
 
 ---
 
