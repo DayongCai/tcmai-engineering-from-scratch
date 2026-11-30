@@ -17,25 +17,21 @@ import csv, io, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CUR = json.load(io.open(os.path.join(ROOT, 'curriculum.json'), encoding='utf-8'))
 STD_REF = re.compile(r'standards/([A-Za-z0-9_\-]+)')
-# 课程 slug 与底本目录不同名的，单元层会「看不见」——与 build_kt_sphere_data.py 同一张表。
-# 2026-11-13 补：中药学的 340 单元在 standards/zhongyao-xue（母本同一本 xlsx），
-# 不登记别名，缺口清单会把它算成「有底本·无单元层」，是清单的错，不是课的错。
-STD_ALIAS = {
-    'shanghanlun': 'shanghan', 'jingui-yaolue': 'jingui', 'wenbing-xue': 'wenbing',
-    'zhongyi-neike-xue': 'neike', 'zhongyaoxue': 'zhongyao-xue',
-    'bingli-shengli-xue': 'binglishengli', 'zhongcan-xilu-xuandu': 'zhongcan-xilu',
-    'zhongyi-jichu-lilun': 'jichu', 'zhongyi-zhen-duan-xue': 'zhenduan',
-    'fangjixue': 'fangji', 'yaoli-xue': 'yaoli',
-    'zhongyi-zhenghou-xue': 'zhenghou',
-}
+# 课程 slug → 底本目录的唯一事实来源是 standards/subject-alias.json（生成器
+# scripts/build_subject_alias.py，判据＝书名或章题主干重合，evidenced）。
+# 本脚本以前自己维护一份 12 条硬编码表，与 47 条的表各说各话 —— 它输出的
+# 「缺底本」清单因此长期比实际偏大。不要再往这里加课，加进生成器。
+ALIAS = ((json.load(io.open(os.path.join(ROOT, 'standards', 'subject-alias.json'),
+                           encoding='utf-8')).get('subjects')) or {})
 HANZI = re.compile(r'[\u4e00-\u9fff]')
 
 
 def std_candidates(slug):
     bare = re.sub(r'^\d{2}-', '', slug)
     out = [slug, bare]
-    if STD_ALIAS.get(bare):
-        out.append(STD_ALIAS[bare])
+    rec = ALIAS.get(slug)
+    if rec:
+        out.append(rec['units'] if isinstance(rec, dict) else rec)
     return out
 
 
@@ -207,7 +203,7 @@ for d in CUR['departments']:
     })
 
 out_dir = os.environ.get('GAP_OUT') or os.path.join(os.environ['USERPROFILE'], 'Desktop')
-STAMP = os.environ.get('GAP_STAMP', '2026-11-09')
+STAMP = os.environ.get('GAP_STAMP') or __import__('datetime').date.today().isoformat()
 os.makedirs(out_dir, exist_ok=True)
 csv_path = os.path.join(out_dir, '学科教材编写缺口清单-%s.csv' % STAMP)
 fields = ['院系', '学科', 'slug', '学期', '目标章', '已建章', '章缺口', '底本', '单元层', '中文正文汉字', '类别', '备注']
