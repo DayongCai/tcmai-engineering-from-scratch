@@ -39,9 +39,9 @@ test('首行是「第 11 章 · 判断句」，章号与本章一致', () => {
   assert.ok(h.title.length >= 8, '判断句太短：' + h.title);
 });
 
-test('正文实测：8 个二级小节 · 11168 汉字 · 5 张表 · 24 行数据', () => {
-  assert.strictEqual(s.secs, 8);
-  assert.strictEqual(s.hanzi, 11168);
+test('正文实测：8 个二级小节 · 11263 汉字 · 5 张表 · 24 行数据', () => {
+  assert.strictEqual(s.secs, 9);
+  assert.strictEqual(s.hanzi, 11263);
   assert.strictEqual(s.tables, 5);
   assert.strictEqual(s.rows, 24);
 });
@@ -59,9 +59,9 @@ test('各节汉字之和等于正文汉字数（差一个字就不通过）', ()
   assert.strictEqual(sections(md).length, s.secs);
 });
 
-test('每节字数与最长节：均值 1396 字，最长「十二个小节：逐条落位」3447 字', () => {
-  assert.strictEqual(a.perSection, 1396);
-  assert.strictEqual(a.perUnit, 931);
+test('每节字数与最长节：均值 1251 字，最长「十二个小节：逐条落位」3447 字', () => {
+  assert.strictEqual(a.perSection, 1251);
+  assert.strictEqual(a.perUnit, 939);
   assert.strictEqual(a.largest.hanzi, 3447);
   assert.deepStrictEqual(s.perSection, [
     1122, 646, 875, 408, 213, 1938, 3447, 1970

@@ -39,7 +39,7 @@ test('正文在：规模够一章，且目录名与常量一致', () => {
 
 test('小节结构：八节，末节为「代价与边界」', () => {
   const titles = h2Titles(readDoc());
-  assert.strictEqual(titles.length, 8, `小节数 ${titles.length}`);
+  assert.strictEqual(titles.length, 9, `小节数 ${titles.length}`);
   assert.ok(titles[7].includes('代价与边界'), titles[7]);
   assert.ok(titles.slice(0, 7).every((t) => /^[一二三四五六七]、/.test(t)), '前七节未按一至七编号');
 });

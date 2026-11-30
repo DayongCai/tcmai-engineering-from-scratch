@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 14);
   assert.strictEqual(TITLE, '文化不是墙上的标语，是没人监督时默认的那套做法');
-  assert.strictEqual(sections(TEXT).length, 8);
+  assert.strictEqual(sections(TEXT).length, 9);
 });
 
 test('沙因三层、三个诊断问题、承诺三成分逐条命中', () => {

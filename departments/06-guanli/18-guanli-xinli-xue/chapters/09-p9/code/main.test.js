@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 9);
   assert.strictEqual(TITLE, '团队不是人凑齐就有战斗力，群体先生产出来的是一套规范');
-  assert.strictEqual(sections(TEXT).length, 6);
+  assert.strictEqual(sections(TEXT).length, 7);
 });
 
 test('群体思维六症状与四条对冲逐条命中', () => {

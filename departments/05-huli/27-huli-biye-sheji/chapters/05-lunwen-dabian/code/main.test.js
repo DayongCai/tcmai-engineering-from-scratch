@@ -17,9 +17,9 @@ const quiz = JSON.parse(fs.readFileSync(QUIZ, 'utf8'));
 test('规模：汉字数与正文独立复算一致，且不少于两千五', () => {
   const n = (doc.match(/[\u4e00-\u9fff]/g) || []).length;
   assert.strictEqual(report().size.hanzi, n);
-  assert.strictEqual(report().size.hanzi, 2836);
+  assert.strictEqual(report().size.hanzi, 2984);
   assert.ok(n >= 2500, `正文汉字过少：${n}`);
-  assert.deepStrictEqual(report().size, { hanzi: 2836, sections: 6, tables: 3, rows: 15 });
+  assert.deepStrictEqual(report().size, { hanzi: 2984, sections: 7, tables: 3, rows: 15 });
 });
 
 test('时间分配：平均 3.75，五段 2/3/5/4/1 合计 15，结果与讨论占 60%', () => {

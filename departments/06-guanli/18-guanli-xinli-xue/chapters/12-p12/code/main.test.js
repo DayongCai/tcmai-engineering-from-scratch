@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 12);
   assert.strictEqual(TITLE, '冲突不需要消灭，需要定价');
-  assert.strictEqual(sections(TEXT).length, 8);
+  assert.strictEqual(sections(TEXT).length, 9);
 });
 
 test('托马斯—基尔曼五方式从正文表格解析，适用与代价齐', () => {

@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 9 章 产科手术护理');
 });
 
-test('规模：2906 汉字 / 6 节 / 平均 484 字每节', () => {
+test('规模：3049 汉字 / 7 节 / 平均 436 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2906);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 484);
+  assert.strictEqual(s.hanzi, 3049);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 436);
 });
 
-test('骨架：5 张表、24 段，且节标题可读', () => {
+test('骨架：5 张表、25 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 24);
+  assert.strictEqual(o.paragraphs, 25);
   assert.strictEqual(o.sections[0], "一、产科手术的三个\"短\"");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });
@@ -47,7 +47,7 @@ test('词频与正文一致，且最重的是「手术」（30 次）', () => {
   assert.strictEqual(top[0], '手术');
   assert.strictEqual(top[1], 30);
   const table = Object.fromEntries(freq(text));
-  assert.strictEqual(table["核对"], 20);
+  assert.strictEqual(table["核对"], 21);
 });
 
 test('词表每个词都在表内，不留悬空词', () => {

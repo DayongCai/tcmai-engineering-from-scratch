@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 6 章 高危妊娠管理');
 });
 
-test('规模：2888 汉字 / 6 节 / 平均 481 字每节', () => {
+test('规模：3031 汉字 / 7 节 / 平均 433 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2888);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 481);
+  assert.strictEqual(s.hanzi, 3031);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 433);
 });
 
-test('骨架：5 张表、22 段，且节标题可读', () => {
+test('骨架：5 张表、23 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 22);
+  assert.strictEqual(o.paragraphs, 23);
   assert.strictEqual(o.sections[0], "一、分层的三个维度");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

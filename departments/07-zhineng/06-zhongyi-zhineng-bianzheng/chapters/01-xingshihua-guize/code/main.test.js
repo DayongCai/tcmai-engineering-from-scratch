@@ -17,7 +17,7 @@ test('正文存在且是补实过的（不是占位稿）', () => {
 
 test('六个小节都在，末节是代价与边界', () => {
   const heads = sections(loadDoc()).map((s) => s.heading);
-  assert.strictEqual(heads.length, 7, '应为一节章首 + 六个小节');
+  assert.strictEqual(heads.length, 8, '应为一节章首 + 六个小节');
   assert.match(heads[1], /病、证、症/);
   assert.match(heads[heads.length - 1], /代价与边界/);
 });

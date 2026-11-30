@@ -26,7 +26,7 @@ test('正文就在本章目录下，章号与标题对得上', () => {
 
 test('规模可复算：汉字、节、引文', () => {
   assert.ok(hanzi(BODY) > 2500, String(hanzi(BODY)));
-  assert.strictEqual(sections(BODY).length, 5);
+  assert.strictEqual(sections(BODY).length, 6);
   assert.ok([...BODY.matchAll(/《([^》\n]+)》/g)].length >= 1);
 });
 

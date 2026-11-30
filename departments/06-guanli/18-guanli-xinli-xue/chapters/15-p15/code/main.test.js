@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 15);
   assert.strictEqual(TITLE, '压力不是活多，是要得多、能控的少');
-  assert.strictEqual(sections(TEXT).length, 8);
+  assert.strictEqual(sections(TEXT).length, 9);
 });
 
 test('识别信号、转介三步、ICD-11 编码都在正文里', () => {

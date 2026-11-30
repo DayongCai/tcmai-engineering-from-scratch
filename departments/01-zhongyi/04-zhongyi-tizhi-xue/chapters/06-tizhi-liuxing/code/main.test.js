@@ -20,8 +20,8 @@ const rawQuiz = fs.readFileSync(m.QUIZ, 'utf8');
 const quiz = JSON.parse(rawQuiz);
 
 test('正文规模与结构：汉字、小节、表格、段落、引书', () => {
-  assert.strictEqual(r.hanzi, 2949);
-  assert.strictEqual(r.sections.length, 6);
+  assert.strictEqual(r.hanzi, 3091);
+  assert.strictEqual(r.sections.length, 7);
   assert.deepStrictEqual(r.sections, [
     '一、三种设计能回答什么，不能回答什么',
     '二、本库能给什么：共现的形状',
@@ -32,7 +32,7 @@ test('正文规模与结构：汉字、小节、表格、段落、引书', () =>
   ]);
   assert.strictEqual(r.table.tables, 4);
   assert.strictEqual(r.table.rows, 23);
-  assert.strictEqual(r.paragraphs, 25);
+  assert.strictEqual(r.paragraphs, 26);
   assert.deepStrictEqual(r.books, ['灵枢·百病始生']);
 });
 
@@ -165,7 +165,7 @@ test('脚本可运行，输出正文实测值并带临床边界声明', () => {
     timeout: 60000,
   });
   assert.strictEqual(res.status, 0, res.stderr);
-  assert.match(res.stdout, /2,949 汉字/);
+  assert.match(res.stdout, /3,091 汉字/);
   assert.match(res.stdout, /兼夹：38 \/ 132 = 28\.8%/);
   assert.match(res.stdout, /不构成临床判断依据/);
 });

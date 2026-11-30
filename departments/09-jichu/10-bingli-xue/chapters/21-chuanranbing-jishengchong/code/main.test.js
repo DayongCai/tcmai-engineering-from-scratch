@@ -59,9 +59,9 @@ test('各节汉字之和等于正文汉字数（差一个字就不通过）', ()
   assert.strictEqual(sections(md).length, s.secs);
 });
 
-test('每节字数与最长节：均值 1141 字，最长「十二个小节：逐条落位」3254 字', () => {
-  assert.strictEqual(a.perSection, 1141);
-  assert.strictEqual(a.perUnit, 761);
+test('每节字数与最长节：均值 1025 字，最长「十二个小节：逐条落位」3254 字', () => {
+  assert.strictEqual(a.perSection, 1025);
+  assert.strictEqual(a.perUnit, 769);
   assert.strictEqual(a.largest.hanzi, 3254);
   assert.deepStrictEqual(s.perSection, [
     310, 276, 556, 345, 285, 1604, 3254, 1970

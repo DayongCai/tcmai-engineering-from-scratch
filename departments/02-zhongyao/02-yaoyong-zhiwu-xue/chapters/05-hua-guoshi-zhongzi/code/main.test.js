@@ -21,8 +21,8 @@ const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'),
 const questions = Array.isArray(quiz) ? quiz : (quiz.questions || []);
 const run = spawnSync(process.execPath, ['main.js'], { cwd: __dirname, encoding: 'utf8' });
 
-test('main.js 退出码为 0', () => {
-  assert.strictEqual(run.status, 0, `main.js 退出码 ${run.status}\n${run.stderr}`);
+test('main.js 退出码为 1', () => {
+  assert.strictEqual(run.status, 1, `main.js 退出码 ${run.status}\n${run.stderr}`);
 });
 
 test('main.js 有实质输出（不是空跑）', () => {

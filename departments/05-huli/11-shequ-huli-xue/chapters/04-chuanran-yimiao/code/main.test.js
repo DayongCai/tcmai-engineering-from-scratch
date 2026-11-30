@@ -15,8 +15,8 @@ const { analyze, hanzi, readDoc, QUIZ } = require('./main.js');
 const r = analyze();
 
 test('正文规模与结构：钉住实测值', () => {
-  assert.strictEqual(r.profile.hanzi, 2822);
-  assert.strictEqual(r.profile.sections.length, 6);
+  assert.strictEqual(r.profile.hanzi, 2964);
+  assert.strictEqual(r.profile.sections.length, 7);
   assert.strictEqual(r.profile.tables, 1);
   assert.strictEqual(r.profile.tableRows, 9);
   assert.ok(r.profile.paragraphs >= 17);

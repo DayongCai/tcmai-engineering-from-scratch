@@ -30,9 +30,9 @@ test('章号与标题取自正文，slug 与目录一致', () => {
   assert.strictEqual(SLUG, "03-shengli-bingli-tedian");
 });
 
-test('正文规模：2366 汉字 · 6 节', () => {
-  assert.strictEqual(m.hanzi, 2366);
-  assert.strictEqual(m.sections.length, 6);
+test('正文规模：2501 汉字 · 7 节', () => {
+  assert.strictEqual(m.hanzi, 2501);
+  assert.strictEqual(m.sections.length, 7);
 });
 
 test('小节标题与正文一致', () => {

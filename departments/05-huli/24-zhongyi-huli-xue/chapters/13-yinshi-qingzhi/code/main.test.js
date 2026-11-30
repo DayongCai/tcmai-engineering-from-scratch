@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 13 章 饮食与情志护理');
 });
 
-test('规模：2864 汉字 / 6 节', () => {
+test('规模：3006 汉字 / 6 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2864);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 477);
+  assert.strictEqual(s.hanzi, 3006);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 429);
 });
 
-test('骨架：3 张表、32 段，且节标题可读', () => {
+test('骨架：3 张表、33 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 32);
+  assert.strictEqual(o.paragraphs, 33);
   assert.strictEqual(o.sections[0], '一、饮食护理的四条原则与一条底线');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

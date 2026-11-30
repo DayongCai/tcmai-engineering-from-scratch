@@ -19,7 +19,7 @@ test('正文可读，汉字数与实测一致', () => {
 });
 
 test('小节数与实测一致', () => {
-  assert.strictEqual(main.sections(doc).length, 6);
+  assert.strictEqual(main.sections(doc).length, 7);
 });
 
 test('表格数与实测一致', () => {

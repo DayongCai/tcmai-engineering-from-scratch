@@ -31,7 +31,7 @@ function shingles(str, n = 4) {
 }
 
 test('本章正文规模与结构（只读本章 docs/zh.md 现算）', () => {
-  assert.strictEqual(s.hanzi, 2820);
+  assert.strictEqual(s.hanzi, 2963);
   assert.strictEqual(s.sections.length, 6);
   assert.strictEqual(s.tables, 6);
   assert.strictEqual(s.rows, 43);

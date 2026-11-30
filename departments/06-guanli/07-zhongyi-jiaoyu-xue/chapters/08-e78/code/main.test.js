@@ -66,7 +66,7 @@ test('方案骨架五项、伦理三条', () => {
 
 test('章节共六节，代价与边界单列', () => {
   const titles = sections(TEXT).map((s) => s.title);
-  assert.strictEqual(titles.length, 6);
+  assert.strictEqual(titles.length, 7);
   assert.ok(titles[5].includes('代价与边界'));
   assert.ok(tables(TEXT).length >= 2);
 });

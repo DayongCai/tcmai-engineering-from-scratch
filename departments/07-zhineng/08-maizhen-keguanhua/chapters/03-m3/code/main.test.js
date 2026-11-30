@@ -42,7 +42,7 @@ test('四个特征域、三层重测信度、五步流程纪律，都从正文�
   assert.strictEqual(A.reliabilityLayers, 3);
   assert.strictEqual(A.steps, 5);
   assert.strictEqual(A.contexts, 3);
-  assert.strictEqual(A.sections.length, 6);
+  assert.strictEqual(A.sections.length, 7);
 });
 
 test('正文把「重复采人」与「重复算数」明确分开', () => {

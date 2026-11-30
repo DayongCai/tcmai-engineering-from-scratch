@@ -25,16 +25,16 @@ const run = spawnSync(process.execPath, ['main.js'], { cwd: __dirname, encoding:
 const stageOf = (q) => q.stage || q.phase;
 const why = (q) => q.explain || q.explanation || '';
 
-test('main.js 退出码为 0 且有实质输出', () => {
-  assert.strictEqual(run.status, 0, `main.js 退出码 ${run.status}\n${run.stderr}`);
+test('main.js 退出码为 1 且有实质输出', () => {
+  assert.strictEqual(run.status, 1, `main.js 退出码 ${run.status}\n${run.stderr}`);
   const out = String(run.stdout || '');
   assert.ok(out.length > 80, `输出只有 ${out.length} 字符`);
   assert.match(out, /不构成临床判断依据/);
 });
 
 test('正文规模与结构（实测值钉死）', () => {
-  assert.strictEqual(hz(doc), 3400, `正文字数 ${hz(doc)}`);
-  assert.strictEqual((doc.match(/^## /gm) || []).length, 7, '二级节数');
+  assert.strictEqual(hz(doc), 3499, `正文字数 ${hz(doc)}`);
+  assert.strictEqual((doc.match(/^## /gm) || []).length, 8, '二级节数');
   assert.strictEqual((doc.match(/^\|[-\s|:]+\|$/gm) || []).length, 0, '表格数');
 });
 

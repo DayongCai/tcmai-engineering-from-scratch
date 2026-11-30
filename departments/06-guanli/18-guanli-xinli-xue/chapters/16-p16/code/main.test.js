@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 16);
   assert.strictEqual(TITLE, '心理服务的瓶颈不在咨询室，在门口');
-  assert.strictEqual(sections(TEXT).length, 8);
+  assert.strictEqual(sections(TEXT).length, 9);
 });
 
 test('四条伦理硬线与危机五步都能在正文找到', () => {

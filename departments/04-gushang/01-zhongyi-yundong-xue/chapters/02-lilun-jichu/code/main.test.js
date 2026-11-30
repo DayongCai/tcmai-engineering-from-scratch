@@ -19,11 +19,11 @@ test('正文就在本章目录下，章号与标题取自正文', () => {
 });
 
 test('汉字数与正文快照一致', () => {
-  assert.strictEqual(A.hanzi, 2741);
+  assert.strictEqual(A.hanzi, 2838);
 });
 
 test('节数、表格数、引文条数与正文快照一致', () => {
-  assert.strictEqual(A.sections.length, 6);
+  assert.strictEqual(A.sections.length, 7);
   assert.strictEqual(A.tables, 1);
   assert.strictEqual(A.citeCount, 12);
   assert.strictEqual(A.cites.length, 10);

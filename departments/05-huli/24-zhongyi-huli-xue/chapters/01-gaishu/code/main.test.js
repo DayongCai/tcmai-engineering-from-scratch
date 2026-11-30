@@ -25,27 +25,27 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 1 章 中医护理学概述');
 });
 
-test('规模：3228 汉字 / 6 节', () => {
+test('规模：3370 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 3228);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 538);
+  assert.strictEqual(s.hanzi, 3370);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 481);
 });
 
-test('骨架：3 张表、25 段，且节标题可读', () => {
+test('骨架：3 张表、26 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 25);
+  assert.strictEqual(o.paragraphs, 26);
   assert.strictEqual(o.sections[0], '一、同一条医嘱，落在两个证上是两套做法');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });
 
-test('词频与正文一致，且最重的是「护理」（20 次）', () => {
+test('词频与正文一致，且最重的是「护理」（21 次）', () => {
   const text = readDoc();
   for (const [word, n] of freq(text)) assert.strictEqual(n, hits(text, word), word + ' 计数不一致');
   const top = freq(text)[0];
   assert.strictEqual(top[0], '护理');
-  assert.strictEqual(top[1], 20);
+  assert.strictEqual(top[1], 21);
   const table = Object.fromEntries(freq(text));
   assert.strictEqual(table['四诊'], 4);
 });

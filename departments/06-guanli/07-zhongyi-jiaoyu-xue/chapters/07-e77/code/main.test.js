@@ -61,7 +61,7 @@ test('认证三种用坏方式取到，正确用法是体检', () => {
 
 test('章节共六节，代价与边界单列', () => {
   const titles = sections(TEXT).map((s) => s.title);
-  assert.strictEqual(titles.length, 6);
+  assert.strictEqual(titles.length, 7);
   assert.ok(titles[5].includes('代价与边界'));
   assert.ok(tables(TEXT).length >= 2);
 });

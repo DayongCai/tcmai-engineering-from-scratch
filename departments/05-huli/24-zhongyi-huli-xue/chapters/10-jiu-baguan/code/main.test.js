@@ -25,27 +25,27 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 10 章 灸法与拔罐技术');
 });
 
-test('规模：2867 汉字 / 5 节', () => {
+test('规模：3239 汉字 / 6 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2867);
-  assert.strictEqual(s.sections.length, 5);
-  assert.strictEqual(s.perSection, 573);
+  assert.strictEqual(s.hanzi, 3239);
+  assert.strictEqual(s.sections.length, 6);
+  assert.strictEqual(s.perSection, 540);
 });
 
-test('骨架：3 张表、33 段，且节标题可读', () => {
+test('骨架：3 张表、34 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 33);
+  assert.strictEqual(o.paragraphs, 34);
   assert.strictEqual(o.sections[0], '一、灸：核心变量是「热」，不是「穴」');
   assert.strictEqual(o.sections[4], '五、代价与边界');
 });
 
-test('词频与正文一致，且最重的是「灸」（33 次）', () => {
+test('词频与正文一致，且最重的是「灸」（36 次）', () => {
   const text = readDoc();
   for (const [word, n] of freq(text)) assert.strictEqual(n, hits(text, word), word + ' 计数不一致');
   const top = freq(text)[0];
   assert.strictEqual(top[0], '灸');
-  assert.strictEqual(top[1], 33);
+  assert.strictEqual(top[1], 36);
   const table = Object.fromEntries(freq(text));
   assert.strictEqual(table['拔罐'], 7);
 });

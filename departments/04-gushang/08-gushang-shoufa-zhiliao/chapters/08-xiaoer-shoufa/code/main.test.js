@@ -40,7 +40,7 @@ test('正文在：规模够一章，且章节号与目录一致', () => {
 
 test('小节结构：七个二级标题，末节为代价与边界', () => {
   const titles = h2Titles(readDoc());
-  assert.strictEqual(titles.length, 7, `小节数 ${titles.length}`);
+  assert.strictEqual(titles.length, 8, `小节数 ${titles.length}`);
   assert.ok(titles[6].endsWith('代价与边界'), titles[6]);
 });
 

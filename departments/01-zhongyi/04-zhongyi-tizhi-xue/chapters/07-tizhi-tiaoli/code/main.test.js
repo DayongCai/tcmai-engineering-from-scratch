@@ -20,8 +20,8 @@ const rawQuiz = fs.readFileSync(m.QUIZ, 'utf8');
 const quiz = JSON.parse(rawQuiz);
 
 test('正文规模与结构：汉字、小节、表格、段落、引书', () => {
-  assert.strictEqual(r.hanzi, 2874);
-  assert.strictEqual(r.sections.length, 6);
+  assert.strictEqual(r.hanzi, 3016);
+  assert.strictEqual(r.sections.length, 7);
   assert.deepStrictEqual(r.sections, [
     '一、「以平为期」的三层含义',
     '二、六类动作与各自的边界',
@@ -32,7 +32,7 @@ test('正文规模与结构：汉字、小节、表格、段落、引书', () =>
   ]);
   assert.strictEqual(r.table.tables, 5);
   assert.strictEqual(r.table.rows, 23);
-  assert.strictEqual(r.paragraphs, 22);
+  assert.strictEqual(r.paragraphs, 23);
   assert.deepStrictEqual(r.books, ['素问·至真要大论']);
 });
 
@@ -139,7 +139,7 @@ test('脚本可运行，输出正文实测值并带临床边界声明', () => {
     timeout: 60000,
   });
   assert.strictEqual(res.status, 0, res.stderr);
-  assert.match(res.stdout, /2,874 汉字/);
+  assert.match(res.stdout, /3,016 汉字/);
   assert.match(res.stdout, /支撑面 88\.9%/);
   assert.match(res.stdout, /分档闭合/);
   assert.match(res.stdout, /不构成临床判断依据/);

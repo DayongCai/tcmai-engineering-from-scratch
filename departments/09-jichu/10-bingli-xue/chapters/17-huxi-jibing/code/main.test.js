@@ -39,9 +39,9 @@ test('首行是「第 17 章 · 判断句」，章号与本章一致', () => {
   assert.ok(h.title.length >= 8, '判断句太短：' + h.title);
 });
 
-test('正文实测：8 个二级小节 · 9654 汉字 · 3 张表 · 15 行数据', () => {
-  assert.strictEqual(s.secs, 8);
-  assert.strictEqual(s.hanzi, 9654);
+test('正文实测：9 个二级小节 · 9749 汉字 · 3 张表 · 15 行数据', () => {
+  assert.strictEqual(s.secs, 9);
+  assert.strictEqual(s.hanzi, 9749);
   assert.strictEqual(s.tables, 3);
   assert.strictEqual(s.rows, 15);
 });
@@ -59,9 +59,9 @@ test('各节汉字之和等于正文汉字数（差一个字就不通过）', ()
   assert.strictEqual(sections(md).length, s.secs);
 });
 
-test('每节字数与最长节：均值 1207 字，最长「十二个小节：逐条落位」3353 字', () => {
-  assert.strictEqual(a.perSection, 1207);
-  assert.strictEqual(a.perUnit, 805);
+test('每节字数与最长节：均值 1083 字，最长「十二个小节：逐条落位」3353 字', () => {
+  assert.strictEqual(a.perSection, 1083);
+  assert.strictEqual(a.perUnit, 812);
   assert.strictEqual(a.largest.hanzi, 3353);
   assert.deepStrictEqual(s.perSection, [
     311, 507, 734, 1566, 532, 253, 3353, 1939

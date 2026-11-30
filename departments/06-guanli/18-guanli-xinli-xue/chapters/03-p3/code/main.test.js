@@ -14,7 +14,7 @@ test('正文文件就在本章目录下', () => {
   assert.strictEqual(CHAPTER, 3);
   assert.strictEqual(TITLE, '每一种人性假设，都是一份事先写好的免责声明');
   assert.ok(TEXT.startsWith('# 第 3 章'));
-  assert.strictEqual(sections(TEXT).length, 6);
+  assert.strictEqual(sections(TEXT).length, 7);
 });
 
 test('四条判准与六种假设都在正文里逐条命中', () => {

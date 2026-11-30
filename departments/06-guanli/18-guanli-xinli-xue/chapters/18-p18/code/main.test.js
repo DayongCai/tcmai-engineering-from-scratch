@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 18);
   assert.strictEqual(TITLE, '平台算得出相关，算不出该由谁负责');
-  assert.strictEqual(sections(TEXT).length, 8);
+  assert.strictEqual(sections(TEXT).length, 9);
 });
 
 test('PBU、责任链、门禁与两部法律都在正文里', () => {

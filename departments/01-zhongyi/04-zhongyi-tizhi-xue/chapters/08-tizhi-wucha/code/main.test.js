@@ -20,8 +20,8 @@ const rawQuiz = fs.readFileSync(m.QUIZ, 'utf8');
 const quiz = JSON.parse(rawQuiz);
 
 test('正文规模与结构：汉字、小节、表格、段落、引书', () => {
-  assert.strictEqual(r.hanzi, 2882);
-  assert.strictEqual(r.sections.length, 6);
+  assert.strictEqual(r.hanzi, 3024);
+  assert.strictEqual(r.sections.length, 7);
   assert.deepStrictEqual(r.sections, [
     '一、三种误差：同一个人、不同施测者、同一工具',
     '二、重测怎么做：条件比间隔更重要',
@@ -32,7 +32,7 @@ test('正文规模与结构：汉字、小节、表格、段落、引书', () =>
   ]);
   assert.strictEqual(r.table.tables, 5);
   assert.strictEqual(r.table.rows, 23);
-  assert.strictEqual(r.paragraphs, 21);
+  assert.strictEqual(r.paragraphs, 22);
   assert.deepStrictEqual(r.books, ['素问·三部九候论']);
 });
 
@@ -138,7 +138,7 @@ test('脚本可运行，输出正文实测值并带临床边界声明', () => {
     timeout: 60000,
   });
   assert.strictEqual(res.status, 0, res.stderr);
-  assert.match(res.stdout, /2,882 汉字/);
+  assert.match(res.stdout, /3,024 汉字/);
   assert.match(res.stdout, /只占 6\.7%/);
   assert.match(res.stdout, /Kappa ≈ 0\.47（与正文一致）/);
   assert.match(res.stdout, /不构成临床判断依据/);

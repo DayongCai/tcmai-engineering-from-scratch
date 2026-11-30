@@ -34,11 +34,11 @@ const {
 const md = read();
 const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
 
-test('正文规模：9641 汉字 / 8 个二级 / 10 个三级 / 12 个四级 / 55 行表格 / 55 段', () => {
+test('正文规模：9736 汉字 / 9 个二级 / 10 个三级 / 12 个四级 / 55 行表格 / 55 段', () => {
   const s = shape(md);
-  assert.strictEqual(s.hanzi, 9641);
+  assert.strictEqual(s.hanzi, 9736);
   assert.strictEqual(s.h1, 1);
-  assert.strictEqual(s.h2, 8);
+  assert.strictEqual(s.h2, 9);
   assert.strictEqual(s.h3, 10);
   assert.strictEqual(s.h4, 12);
   assert.strictEqual(s.tables, 55);
@@ -134,6 +134,6 @@ test('quiz 接地：check 题正确项与正文共享 4 字词组（≥2 道）'
 
 test('main() 返回的规模与实测一致', () => {
   const r = main();
-  assert.strictEqual(r.shape.hanzi, 9641);
+  assert.strictEqual(r.shape.hanzi, 9736);
   assert.strictEqual(r.routes, 2);
 });

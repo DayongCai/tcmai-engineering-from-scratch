@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 3 章 中医护理的评估方法');
 });
 
-test('规模：3016 汉字 / 6 节', () => {
+test('规模：3158 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 3016);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 503);
+  assert.strictEqual(s.hanzi, 3158);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 451);
 });
 
-test('骨架：4 张表、33 段，且节标题可读', () => {
+test('骨架：4 张表、34 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 4);
-  assert.strictEqual(o.paragraphs, 33);
+  assert.strictEqual(o.paragraphs, 34);
   assert.strictEqual(o.sections[0], '一、评估的产出物不是「资料」，是三条判断');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

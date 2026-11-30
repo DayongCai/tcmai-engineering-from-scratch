@@ -19,8 +19,8 @@ const rawQuiz = fs.readFileSync(m.QUIZ, 'utf8');
 const quiz = JSON.parse(rawQuiz);
 
 test('正文规模与结构：汉字、小节、表格、引书', () => {
-  assert.strictEqual(r.hanzi, 2825);
-  assert.strictEqual(r.sections.length, 6);
+  assert.strictEqual(r.hanzi, 2967);
+  assert.strictEqual(r.sections.length, 7);
   assert.deepStrictEqual(r.sections, [
     "一、常与变：先判断这是不是常",
     "二、逆与顺：方向错了，药越对越坏",

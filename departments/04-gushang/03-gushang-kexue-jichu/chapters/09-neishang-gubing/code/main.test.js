@@ -19,8 +19,8 @@ test('正文就在本章目录下，章号与标题取自正文', () => {
 });
 
 test('规模与正文快照一致', () => {
-  assert.strictEqual(A.hanzi, 2867);
-  assert.strictEqual(A.sections.length, 7);
+  assert.strictEqual(A.hanzi, 2967);
+  assert.strictEqual(A.sections.length, 8);
   assert.strictEqual(A.citeCount, 4);
 });
 

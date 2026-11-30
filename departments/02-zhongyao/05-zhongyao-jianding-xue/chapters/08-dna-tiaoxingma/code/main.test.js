@@ -42,11 +42,11 @@ function shingles(text, n = 4) {
   return out;
 }
 
-test('规模：汉字 3916、段 28（正文段 18）、二级节 6', () => {
-  assert.strictEqual(S.hanzi, 3916);
-  assert.strictEqual(S.blocks, 28);
+test('规模：汉字 4013、段 30（正文段 18）、二级节 7', () => {
+  assert.strictEqual(S.hanzi, 4013);
+  assert.strictEqual(S.blocks, 30);
   assert.strictEqual(S.body, 18);
-  assert.strictEqual(S.sections, 6);
+  assert.strictEqual(S.sections, 7);
   assert.strictEqual(S.subsections, 0);
 });
 
@@ -81,9 +81,9 @@ test('占比：75.7 / 13.8 / 10.5，三项相加为 100.0%', () => {
   assert.ok(CH.rows[0].share > 0.7, '分子一条链应占绝对多数（本章的论点）');
 });
 
-test('覆盖：三条链落在 24/28 个段落上', () => {
+test('覆盖：三条链落在 24/30 个段落上', () => {
   assert.strictEqual(COV.covered, 24);
-  assert.strictEqual(COV.blocks, 28);
+  assert.strictEqual(COV.blocks, 30);
   assert.strictEqual((COV.share * 100).toFixed(1), '85.7');
 });
 

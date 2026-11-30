@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 4);
   assert.strictEqual(TITLE, '选人不是挑最好的，是挑最不容易在这个岗位上失败的');
-  assert.strictEqual(sections(TEXT).length, 6);
+  assert.strictEqual(sections(TEXT).length, 7);
 });
 
 test('大五、三关口、三原则逐条命中正文', () => {

@@ -13,12 +13,12 @@ const doc = fs.readFileSync(DOC, 'utf8');
 const hanzi = (s) => (String(s || '').match(/[\u3400-\u4dbf\u4e00-\u9fff]/g) || []).length;
 
 test('正文可读，汉字数与实测一致', () => {
-  assert.strictEqual(countHanzi(doc), 2906);
-  assert.strictEqual(summarize().hanzi, 2906);
+  assert.strictEqual(countHanzi(doc), 3048);
+  assert.strictEqual(summarize().hanzi, 3048);
 });
 
 test('小节数与实测一致', () => {
-  assert.strictEqual(sections(doc).length, 6);
+  assert.strictEqual(sections(doc).length, 7);
 });
 
 test('表格数与实测一致', () => {

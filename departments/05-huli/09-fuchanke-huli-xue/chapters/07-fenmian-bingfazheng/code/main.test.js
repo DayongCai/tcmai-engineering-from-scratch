@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 7 章 分娩并发症');
 });
 
-test('规模：2872 汉字 / 6 节 / 平均 479 字每节', () => {
+test('规模：3015 汉字 / 7 节 / 平均 431 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2872);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 479);
+  assert.strictEqual(s.hanzi, 3015);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 431);
 });
 
-test('骨架：5 张表、26 段，且节标题可读', () => {
+test('骨架：5 张表、27 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 26);
+  assert.strictEqual(o.paragraphs, 27);
   assert.strictEqual(o.sections[0], "一、四个原因，四种床边可辨的差异");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

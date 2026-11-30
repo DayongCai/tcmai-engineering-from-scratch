@@ -23,11 +23,11 @@ test('章号与标题取自本章正文', () => {
 });
 
 test('汉字数与正文快照一致', () => {
-  assert.strictEqual(A.hanzi, 3357);
+  assert.strictEqual(A.hanzi, 3453);
 });
 
 test('节数、表格数、引文条数与正文快照一致', () => {
-  assert.strictEqual(A.sections.length, 8);
+  assert.strictEqual(A.sections.length, 9);
   assert.strictEqual(A.tables, 1);
   assert.strictEqual(A.cites.length, 1);
 });

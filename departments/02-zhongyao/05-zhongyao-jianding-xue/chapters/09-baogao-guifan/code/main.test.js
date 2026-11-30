@@ -40,11 +40,11 @@ function shingles(text, n = 4) {
   return out;
 }
 
-test('规模：汉字 3790、段 33（正文段 23）、二级节 6', () => {
-  assert.strictEqual(S.hanzi, 3790);
-  assert.strictEqual(S.blocks, 33);
+test('规模：汉字 3887、段 35（正文段 23）、二级节 7', () => {
+  assert.strictEqual(S.hanzi, 3887);
+  assert.strictEqual(S.blocks, 35);
   assert.strictEqual(S.body, 23);
-  assert.strictEqual(S.sections, 6);
+  assert.strictEqual(S.sections, 7);
   assert.strictEqual(S.subsections, 0);
 });
 
@@ -76,11 +76,11 @@ test('四维占比：24.2 / 36.4 / 21.2 / 18.2，合计 100.0%', () => {
   assert.ok(D.rows[1].share > D.rows[0].share, '灰分（纯净度）应是本章词频最高的维度');
 });
 
-test('报告字段 11/11 命中，缺 0，字段词合计 33 次', () => {
+test('报告字段 11/11 命中，缺 0，字段词合计 34 次', () => {
   assert.strictEqual(F.total, 11);
   assert.strictEqual(F.found, 11);
   assert.deepStrictEqual(F.miss, []);
-  assert.strictEqual(F.mentions, 33);
+  assert.strictEqual(F.mentions, 34);
 });
 
 test('取样档位 4/4、程序六步 6/6', () => {

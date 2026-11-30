@@ -23,7 +23,7 @@ test('章号与标题取自本章正文', () => {
 });
 
 test('正文六节，节名可复算（不是硬编码清单）', () => {
-  assert.strictEqual(A.length, 6);
+  assert.strictEqual(A.length, 7);
   assert.strictEqual(A[0], '一、研究对象是三层，不是「人心」');
   assert.strictEqual(A[5], '六、代价与边界');
 });

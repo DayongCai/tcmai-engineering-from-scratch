@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 11 章 刮痧、推拿与穴位技术');
 });
 
-test('规模：2800 汉字 / 6 节', () => {
+test('规模：2942 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2800);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 467);
+  assert.strictEqual(s.hanzi, 2942);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 420);
 });
 
-test('骨架：3 张表、30 段，且节标题可读', () => {
+test('骨架：3 张表、31 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 30);
+  assert.strictEqual(o.paragraphs, 31);
   assert.strictEqual(o.sections[0], '一、刮痧：板下是皮部，三个量决定一切');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

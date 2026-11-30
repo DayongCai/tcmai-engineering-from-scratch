@@ -25,9 +25,9 @@ test('章号与目录一致', () => {
 
 test('正文实测规模被钉住', () => {
   const s = stats(loadDoc());
-  assert.strictEqual(s.hanzi, 2970);
-  assert.strictEqual(s.sections, 6);
-  assert.strictEqual(s.paras, 28);
+  assert.strictEqual(s.hanzi, 3112);
+  assert.strictEqual(s.sections, 7);
+  assert.strictEqual(s.paras, 30);
   assert.strictEqual(s.tableRows, 14);
 });
 
@@ -49,14 +49,14 @@ test('run() 的覆盖计数与表格行数可复算', () => {
   assert.strictEqual(r.covered, 8);
   assert.strictEqual(r.total, 8);
   assert.strictEqual(r.rows, 12);
-  assert.strictEqual(r.sectionList.length, 6);
+  assert.strictEqual(r.sectionList.length, 7);
 });
 
 test('脚本可运行，输出含实测口径与边界声明', () => {
   const r = spawnSync(process.execPath, [path.join(__dirname, 'main.js')], { encoding: 'utf8', timeout: 60000 });
   assert.strictEqual(r.status, 0, r.stderr);
   const out = String(r.stdout || '');
-  assert.match(out, /本章 6 节 · 2,970 汉字/);
+  assert.match(out, /本章 6 节 · 3,112 汉字/);
   assert.match(out, /判据落点（概念 → 出现次数 → 首见节）：8\/8/);
   assert.match(out, /不构成临床判断或分级护理依据/);
 });

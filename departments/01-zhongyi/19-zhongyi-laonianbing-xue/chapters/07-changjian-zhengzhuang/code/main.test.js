@@ -30,9 +30,9 @@ test('章号与标题取自正文，slug 与目录一致', () => {
   assert.strictEqual(SLUG, "07-changjian-zhengzhuang");
 });
 
-test('正文规模：2237 汉字 · 6 节', () => {
-  assert.strictEqual(m.hanzi, 2237);
-  assert.strictEqual(m.sections.length, 6);
+test('正文规模：2372 汉字 · 7 节', () => {
+  assert.strictEqual(m.hanzi, 2372);
+  assert.strictEqual(m.sections.length, 7);
 });
 
 test('小节标题与正文一致', () => {

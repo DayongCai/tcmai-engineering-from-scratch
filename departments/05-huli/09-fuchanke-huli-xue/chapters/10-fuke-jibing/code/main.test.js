@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 10 章 妇科疾病护理');
 });
 
-test('规模：2819 汉字 / 6 节 / 平均 470 字每节', () => {
+test('规模：2962 汉字 / 6 节 / 平均 423 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2819);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 470);
+  assert.strictEqual(s.hanzi, 2962);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 423);
 });
 
-test('骨架：5 张表、24 段，且节标题可读', () => {
+test('骨架：5 张表、25 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 24);
+  assert.strictEqual(o.paragraphs, 25);
   assert.strictEqual(o.sections[0], "一、四类主诉与它们的延迟结构");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

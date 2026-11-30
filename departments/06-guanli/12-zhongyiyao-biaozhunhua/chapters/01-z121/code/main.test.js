@@ -53,7 +53,7 @@ test('中文数字解析：十八万、十二、两千、十三点八都解得�
 
 test('小节结构：七节，末节为「代价与边界」', () => {
   const titles = h2Titles(readDoc());
-  assert.strictEqual(titles.length, 7, `小节数 ${titles.length}`);
+  assert.strictEqual(titles.length, 8, `小节数 ${titles.length}`);
   assert.ok(titles[6].includes('代价与边界'), titles[6]);
   assert.ok(titles.slice(0, 6).every((t) => /^[一二三四五六]、/.test(t)), '前六节未按一至六编号');
 });

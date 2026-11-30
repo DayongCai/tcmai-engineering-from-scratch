@@ -33,8 +33,8 @@ test('main.js 退出码为 0 且有实质输出', () => {
 });
 
 test('正文规模与结构（实测值钉死）', () => {
-  assert.strictEqual(hz(doc), 3231, `正文字数 ${hz(doc)}`);
-  assert.strictEqual((doc.match(/^## /gm) || []).length, 7, '二级节数');
+  assert.strictEqual(hz(doc), 3330, `正文字数 ${hz(doc)}`);
+  assert.strictEqual((doc.match(/^## /gm) || []).length, 8, '二级节数');
   assert.strictEqual((doc.match(/^\|[-\s|:]+\|$/gm) || []).length, 0, '表格数');
 });
 

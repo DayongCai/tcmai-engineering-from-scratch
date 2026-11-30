@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 9 章 中医护理技术总论');
 });
 
-test('规模：2862 汉字 / 6 节', () => {
+test('规模：3004 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2862);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 477);
+  assert.strictEqual(s.hanzi, 3004);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 429);
 });
 
-test('骨架：3 张表、35 段，且节标题可读', () => {
+test('骨架：3 张表、36 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 35);
+  assert.strictEqual(o.paragraphs, 36);
   assert.strictEqual(o.sections[0], '一、技术分类与它们共有的三道门');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

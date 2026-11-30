@@ -24,12 +24,12 @@ const QUIZ = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'),
 const cjk = (x) => (String(x).match(/[\u4e00-\u9fff]/g) || []).length;
 
 const EXPECT = {
-  total: 2831,
-  sectionCount: 6,
-  sectionHanzi: 2560,
+  total: 2967,
+  sectionCount: 7,
+  sectionHanzi: 2688,
   tableCount: 5,
   tableRows: 29,
-  perSection: 472,
+  perSection: 424,
   maxSection: 884,
   counts: {"火":156,"热":39,"急迫":9},
   shares: {"火":76.5,"热":19.1,"急迫":4.4},

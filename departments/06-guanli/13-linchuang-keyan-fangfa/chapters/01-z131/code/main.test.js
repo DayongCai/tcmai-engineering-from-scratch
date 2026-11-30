@@ -33,8 +33,8 @@ test('章号与标题取自本章正文', () => {
 });
 
 test('正文统计可复算：汉字、节、加粗判断、引文', () => {
-  assert.strictEqual(A.hanzi, 2921);
-  assert.strictEqual(A.sections.length, 6);
+  assert.strictEqual(A.hanzi, 3020);
+  assert.strictEqual(A.sections.length, 7);
   assert.strictEqual(A.claims, 26);
   assert.strictEqual(A.quotes.length, 1);
   const sum = A.sections.reduce((s, x) => s + x.hanzi, 0);

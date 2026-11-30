@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 7 章 外科与妇科病证的辨证施护');
 });
 
-test('规模：2840 汉字 / 5 节', () => {
+test('规模：2982 汉字 / 6 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2840);
-  assert.strictEqual(s.sections.length, 5);
-  assert.strictEqual(s.perSection, 568);
+  assert.strictEqual(s.hanzi, 2982);
+  assert.strictEqual(s.sections.length, 6);
+  assert.strictEqual(s.perSection, 497);
 });
 
-test('骨架：3 张表、22 段，且节标题可读', () => {
+test('骨架：3 张表、23 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 22);
+  assert.strictEqual(o.paragraphs, 23);
   assert.strictEqual(o.sections[0], '一、外科三条线：皮肤是共同的观察面');
   assert.strictEqual(o.sections[4], '五、代价与边界');
 });

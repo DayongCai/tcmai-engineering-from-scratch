@@ -19,8 +19,8 @@ const rawQuiz = fs.readFileSync(m.QUIZ, 'utf8');
 const quiz = JSON.parse(rawQuiz);
 
 test('正文规模与结构：汉字、小节、表格、引书', () => {
-  assert.strictEqual(r.hanzi, 2842);
-  assert.strictEqual(r.sections.length, 6);
+  assert.strictEqual(r.hanzi, 2984);
+  assert.strictEqual(r.sections.length, 7);
   assert.deepStrictEqual(r.sections, [
     "一、三个参数：时、地、人",
     "二、参数怎样进入诊断与治法",

@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 10);
   assert.strictEqual(TITLE, '团队不是把能人凑齐，是把互依关系设计出来');
-  assert.strictEqual(sections(TEXT).length, 7);
+  assert.strictEqual(sections(TEXT).length, 8);
 });
 
 test('贝尔宾九角色从正文表格解析，三类各三人', () => {

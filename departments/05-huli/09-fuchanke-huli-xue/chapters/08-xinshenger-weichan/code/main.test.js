@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 8 章 新生儿护理');
 });
 
-test('规模：2916 汉字 / 6 节 / 平均 486 字每节', () => {
+test('规模：3059 汉字 / 6 节 / 平均 437 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2916);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 486);
+  assert.strictEqual(s.hanzi, 3059);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 437);
 });
 
-test('骨架：5 张表、23 段，且节标题可读', () => {
+test('骨架：5 张表、24 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 23);
+  assert.strictEqual(o.paragraphs, 24);
   assert.strictEqual(o.sections[0], "一、四套切换：失败先于病名");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });
@@ -47,7 +47,7 @@ test('词频与正文一致，且最重的是「喂养」（26 次）', () => {
   assert.strictEqual(top[0], '喂养');
   assert.strictEqual(top[1], 26);
   const table = Object.fromEntries(freq(text));
-  assert.strictEqual(table["核对"], 14);
+  assert.strictEqual(table["核对"], 15);
 });
 
 test('词表每个词都在表内，不留悬空词', () => {

@@ -73,7 +73,7 @@ test('三段能力的排法是技能 → 理法 → 边界', () => {
 
 test('章节共六节，代价与边界单列一节', () => {
   const titles = sections(TEXT).map((s) => s.title);
-  assert.strictEqual(titles.length, 6);
+  assert.strictEqual(titles.length, 7);
   assert.ok(titles[5].includes('代价与边界'));
   assert.strictEqual(tables(TEXT).length >= 3, true);
 });

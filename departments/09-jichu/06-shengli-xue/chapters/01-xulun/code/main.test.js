@@ -35,14 +35,14 @@ const {
 const md = read();
 const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
 
-test('正文规模：8516 汉字 / 7 个二级 / 10 个三级 / 12 个四级 / 26 行表格 / 55 段', () => {
+test('正文规模：8611 汉字 / 8 个二级 / 10 个三级 / 12 个四级 / 26 行表格 / 56 段', () => {
   const s = shape(md);
-  assert.strictEqual(s.hanzi, 8516);
-  assert.strictEqual(s.h2, 7);
+  assert.strictEqual(s.hanzi, 8611);
+  assert.strictEqual(s.h2, 8);
   assert.strictEqual(s.h3, 10);
   assert.strictEqual(s.h4, 12);
   assert.strictEqual(s.tables, 26);
-  assert.strictEqual(s.paras, 55);
+  assert.strictEqual(s.paras, 56);
   assert.strictEqual(s.h1, 1);
 });
 
@@ -140,7 +140,7 @@ test('quiz 接地：check 题的正确项里能找到正文的 4 字词组（≥
 
 test('main() 的末行是教学边界声明，且返回的规模与实测一致', () => {
   const r = main();
-  assert.strictEqual(r.shape.hanzi, 8516);
+  assert.strictEqual(r.shape.hanzi, 8611);
   assert.strictEqual(r.arc, true);
   assert.strictEqual(r.judges.length, 24);
   assert.strictEqual(r.cites.length, 8);

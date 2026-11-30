@@ -18,8 +18,8 @@ const MAIN = path.join(__dirname, 'main.js');
 const EXPECT = {
   "chapter": 8,
   "floor": 3300,
-  "hanzi": 3397,
-  "sections": 6,
+  "hanzi": 3495,
+  "sections": 7,
   "tables": 3,
   "keyRows": 4,
   "keyCols": 4,

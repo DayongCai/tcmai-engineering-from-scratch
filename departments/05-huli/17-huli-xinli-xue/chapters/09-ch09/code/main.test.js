@@ -52,10 +52,10 @@ test('正文首行标题标注本章章号', () => {
 
 test('正文规模：汉字与结构实测值', () => {
   const s = m.parseDoc(m.readDoc());
-  assert.strictEqual(s.hanzi, 2869);
-  assert.strictEqual(s.chars, 3645);
-  assert.strictEqual(s.lines, 97);
-  assert.strictEqual(s.sections.length, 6);
+  assert.strictEqual(s.hanzi, 3011);
+  assert.strictEqual(s.chars, 3915);
+  assert.strictEqual(s.lines, 104);
+  assert.strictEqual(s.sections.length, 7);
   assert.deepStrictEqual(s.sections.map((x) => x.hanzi), [373,242,205,189,511,412]);
   assert.strictEqual(s.tables, 4);
   assert.strictEqual(s.tableRows, 19);

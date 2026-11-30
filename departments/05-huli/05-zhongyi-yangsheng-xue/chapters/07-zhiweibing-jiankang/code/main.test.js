@@ -28,8 +28,8 @@ const FINGERPRINTS = [/三辨/, /四位面/, /单元规模/, /本章实测/, /�
 
 test('正文规模已钉住', () => {
   const s = analyze();
-  assert.strictEqual(s.hanzi, 2849);
-  assert.strictEqual(s.sections, 6);
+  assert.strictEqual(s.hanzi, 2991);
+  assert.strictEqual(s.sections, 7);
   assert.strictEqual(s.tables, 4);
 });
 

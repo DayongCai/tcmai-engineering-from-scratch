@@ -61,7 +61,7 @@ test('三个可统计的量都从正文第五节取到', () => {
 
 test('章节共六节，两本账的辨析在第一节', () => {
   const titles = sections(TEXT).map((s) => s.title);
-  assert.strictEqual(titles.length, 6);
+  assert.strictEqual(titles.length, 7);
   assert.ok(titles[0].includes('学科与专业'));
   assert.ok(titles[5].includes('代价与边界'));
   assert.ok(tables(TEXT).length >= 1);

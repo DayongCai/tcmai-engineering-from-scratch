@@ -19,8 +19,8 @@ const rawQuiz = fs.readFileSync(m.QUIZ, 'utf8');
 const quiz = JSON.parse(rawQuiz);
 
 test('正文规模与结构：汉字、小节、表格、引书', () => {
-  assert.strictEqual(r.hanzi, 2818);
-  assert.strictEqual(r.sections.length, 6);
+  assert.strictEqual(r.hanzi, 2960);
+  assert.strictEqual(r.sections.length, 7);
   assert.deepStrictEqual(r.sections, [
     "一、从日照向背到两分范畴",
     "二、四组关系，四种读法",

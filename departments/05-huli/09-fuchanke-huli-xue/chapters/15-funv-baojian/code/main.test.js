@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 15 章 妇女保健');
 });
 
-test('规模：2879 汉字 / 6 节 / 平均 480 字每节', () => {
+test('规模：3022 汉字 / 7 节 / 平均 432 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2879);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 480);
+  assert.strictEqual(s.hanzi, 3022);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 432);
 });
 
-test('骨架：5 张表、24 段，且节标题可读', () => {
+test('骨架：5 张表、25 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 24);
+  assert.strictEqual(o.paragraphs, 25);
   assert.strictEqual(o.sections[0], "一、四个人群段，四套重点");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

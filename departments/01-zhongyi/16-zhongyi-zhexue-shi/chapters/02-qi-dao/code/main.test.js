@@ -19,8 +19,8 @@ const rawQuiz = fs.readFileSync(m.QUIZ, 'utf8');
 const quiz = JSON.parse(rawQuiz);
 
 test('正文规模与结构：汉字、小节、表格、引书', () => {
-  assert.strictEqual(r.hanzi, 2870);
-  assert.strictEqual(r.sections.length, 6);
+  assert.strictEqual(r.hanzi, 3012);
+  assert.strictEqual(r.sections.length, 7);
   assert.deepStrictEqual(r.sections, [
     "一、气的三义：质料、动力、中介",
     "二、道不是另一种气",

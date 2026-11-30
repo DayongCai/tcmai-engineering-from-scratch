@@ -11,12 +11,12 @@ const DOC = path.join(__dirname, '..', 'docs', 'zh.md');
 const QUIZ = path.join(__dirname, '..', 'quiz.json');
 const MAIN = path.join(__dirname, 'main.js');
 const EXPECT = {
-  "hanzi": 3399,
-  "sections": 5,
-  "paragraphs": 28,
+  "hanzi": 3541,
+  "sections": 6,
+  "paragraphs": 29,
   "tables": 1,
   "tableDataRows": 6,
-  "listItems": 4,
+  "listItems": 7,
   "boldTerms": 37,
   "citations": 1,
   "books": 1,
@@ -24,7 +24,7 @@ const EXPECT = {
     "时点": 8,
     "条件": 5,
     "表现": 7,
-    "来源": 10
+    "来源": 11
   }
 };
 

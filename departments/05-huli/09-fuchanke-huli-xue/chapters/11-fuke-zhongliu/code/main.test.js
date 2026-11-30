@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 11 章 妇科肿瘤护理');
 });
 
-test('规模：2963 汉字 / 6 节 / 平均 494 字每节', () => {
+test('规模：3106 汉字 / 6 节 / 平均 444 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2963);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 494);
+  assert.strictEqual(s.hanzi, 3106);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 444);
 });
 
-test('骨架：5 张表、24 段，且节标题可读', () => {
+test('骨架：5 张表、25 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 24);
+  assert.strictEqual(o.paragraphs, 25);
   assert.strictEqual(o.sections[0], "一、三条治疗线，三个观察面");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

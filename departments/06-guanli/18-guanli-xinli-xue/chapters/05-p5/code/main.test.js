@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 5);
   assert.strictEqual(TITLE, '绩效评价评的从来不是绩效，是主管对绩效的记忆与解释');
-  assert.strictEqual(sections(TEXT).length, 6);
+  assert.strictEqual(sections(TEXT).length, 7);
 });
 
 test('五种知觉偏差与四条对冲机制逐条命中正文', () => {

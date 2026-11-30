@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 2 章 妇产科护理评估');
 });
 
-test('规模：2989 汉字 / 6 节 / 平均 498 字每节', () => {
+test('规模：3132 汉字 / 7 节 / 平均 447 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2989);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 498);
+  assert.strictEqual(s.hanzi, 3132);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 447);
 });
 
-test('骨架：3 张表、25 段，且节标题可读', () => {
+test('骨架：3 张表、26 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 25);
+  assert.strictEqual(o.paragraphs, 26);
   assert.strictEqual(o.sections[0], "一、先确定\"谁在听\"，再确定\"问什么\"");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

@@ -31,8 +31,8 @@ test('正文在本章目录下，章号与标题与正文首行一致', () => {
 });
 
 test('规模与正文快照一致', () => {
-  assert.strictEqual(A.hanzi, 2867);
-  assert.strictEqual(A.sections.length, 6);
+  assert.strictEqual(A.hanzi, 2965);
+  assert.strictEqual(A.sections.length, 7);
   assert.strictEqual(A.tables, 1);
 });
 

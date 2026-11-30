@@ -18485,8 +18485,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 蛇串疮：皮疹是过程，疼痛才是结局 · 提示词 | — | 825 | [`prompt-shechuanchuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/prompt-shechuanchuang.md) |
-| skill | 蛇串疮：皮疹是过程，疼痛才是结局 | 蛇串疮：皮疹是过程，疼痛才是结局——按「三个词把病位钉在经络上 → 时间轴：病性在三段里换了三次 → 三证的判据，摊开对照 → 外治的分寸，全在「破没破」」走一遍本章判据 | 721 | [`skill-shechuanchuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/skill-shechuanchuang.md) |
+| prompt | 蛇串疮：皮疹是过程，疼痛才是结局 · 提示词 | — | 831 | [`prompt-shechuanchuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/prompt-shechuanchuang.md) |
+| skill | 蛇串疮：皮疹是过程，疼痛才是结局 | 蛇串疮：皮疹是过程，疼痛才是结局——按「三个词把病位钉在经络上 → 时间轴：病性在三段里换了三次 → 三证的判据，摊开对照 → 外治的分寸，全在「破没破」」走一遍本章判据 | 727 | [`skill-shechuanchuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/skill-shechuanchuang.md) |
 
 #### 第 2 章 · 湿疮：辨证辨得再准，剂型用错也白搭
 

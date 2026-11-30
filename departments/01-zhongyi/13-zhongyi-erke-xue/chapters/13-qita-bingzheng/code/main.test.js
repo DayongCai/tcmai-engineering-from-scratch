@@ -16,10 +16,10 @@ const m = require('./main.js');
 const text = m.read();
 const TITLE = m.headings(text);
 
-test('正文规模：2901 汉字 · 16 段 · 6 个二级标题', () => {
-  assert.strictEqual(m.hanzi(text), 2901);
+test('正文规模：3043 汉字 · 16 段 · 6 个二级标题', () => {
+  assert.strictEqual(m.hanzi(text), 3043);
   assert.strictEqual(m.paragraphs(text).length, 16);
-  assert.strictEqual(TITLE.length, 6);
+  assert.strictEqual(TITLE.length, 7);
 });
 
 test('二级标题与正文一致', () => {

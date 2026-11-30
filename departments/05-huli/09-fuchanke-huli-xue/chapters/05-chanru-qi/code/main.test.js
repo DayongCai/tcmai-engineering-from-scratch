@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 5 章 产褥期护理');
 });
 
-test('规模：3008 汉字 / 6 节 / 平均 501 字每节', () => {
+test('规模：3151 汉字 / 7 节 / 平均 450 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 3008);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 501);
+  assert.strictEqual(s.hanzi, 3151);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 450);
 });
 
-test('骨架：5 张表、24 段，且节标题可读', () => {
+test('骨架：5 张表、25 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 24);
+  assert.strictEqual(o.paragraphs, 25);
   assert.strictEqual(o.sections[0], "一、三条线：复旧、恶露、泌乳");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

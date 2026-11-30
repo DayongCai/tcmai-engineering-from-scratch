@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 17 章 中医护理学与 tcmP 平台');
 });
 
-test('规模：3042 汉字 / 6 节', () => {
+test('规模：3184 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 3042);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 507);
+  assert.strictEqual(s.hanzi, 3184);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 455);
 });
 
-test('骨架：4 张表、32 段，且节标题可读', () => {
+test('骨架：4 张表、33 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 4);
-  assert.strictEqual(o.paragraphs, 32);
+  assert.strictEqual(o.paragraphs, 33);
   assert.strictEqual(o.sections[0], '一、四级编码：让每个知识单元能被唯一定位');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });
@@ -47,7 +47,7 @@ test('词频与正文一致，且最重的是「单元」（17 次）', () => {
   assert.strictEqual(top[0], '单元');
   assert.strictEqual(top[1], 17);
   const table = Object.fromEntries(freq(text));
-  assert.strictEqual(table['核对'], 3);
+  assert.strictEqual(table['核对'], 4);
 });
 
 test('词表每个词都在正文出现过或明确为 0，不留悬空词', () => {

@@ -30,7 +30,7 @@ test('正文就在本章目录下，章号与标题对得上', () => {
 
 test('规模可复算：汉字、节、引文', () => {
   assert.ok(hanzi(BODY) > 2500, String(hanzi(BODY)));
-  assert.strictEqual(sections(BODY).filter((s) => s.title).length, 6);
+  assert.strictEqual(sections(BODY).filter((s) => s.title).length, 7);
   assert.ok(sections(BODY).filter((s) => s.title).every((s) => s.hanzi > 150), '某一节过短');
   assert.ok(new Set([...BODY.matchAll(/《([^》]+)》/g)].map((m) => m[1])).size >= 2);
 });

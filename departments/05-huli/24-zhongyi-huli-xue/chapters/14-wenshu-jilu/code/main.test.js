@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 14 章 中医护理文书与记录');
 });
 
-test('规模：2857 汉字 / 6 节', () => {
+test('规模：2999 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2857);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 476);
+  assert.strictEqual(s.hanzi, 2999);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 428);
 });
 
-test('骨架：4 张表、31 段，且节标题可读', () => {
+test('骨架：4 张表、32 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 4);
-  assert.strictEqual(o.paragraphs, 31);
+  assert.strictEqual(o.paragraphs, 32);
   assert.strictEqual(o.sections[0], '一、五性落到字段：一句合格记录长什么样');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

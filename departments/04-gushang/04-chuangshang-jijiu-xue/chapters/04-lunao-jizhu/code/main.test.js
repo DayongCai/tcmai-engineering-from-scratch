@@ -34,12 +34,12 @@ test('正文就在本章目录下，章号与标题与正文一致', () => {
 });
 
 test('汉字数与正文现算一致', () => {
-  assert.strictEqual(A.hanzi, 2858);
+  assert.strictEqual(A.hanzi, 2955);
   assert.ok(A.hanzi > 1500, `汉字过少：${A.hanzi}`);
 });
 
 test('节数、表格数、引文数与正文现算一致', () => {
-  assert.strictEqual(A.sections.length, 7);
+  assert.strictEqual(A.sections.length, 8);
   assert.strictEqual(A.tables, 0);
   assert.strictEqual(A.citeCount, 1);
   assert.strictEqual(A.cites.length, 1);

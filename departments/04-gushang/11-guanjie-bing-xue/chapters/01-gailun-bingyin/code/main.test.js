@@ -36,7 +36,7 @@ test('正文在：规模够一章，且目录名与登记一致', () => {
 
 test('小节结构：六个二级标题，末节为「代价与边界」，前五节按一至五编号', () => {
   const titles = h2Titles(readDoc());
-  assert.strictEqual(titles.length, 6, `小节数 ${titles.length}`);
+  assert.strictEqual(titles.length, 7, `小节数 ${titles.length}`);
   assert.strictEqual(titles[5], '代价与边界');
   for (let i = 0; i < 5; i += 1) {
     assert.match(titles[i], /^[一二三四五]、/, `第 ${i + 1} 节未按汉字序号起头：${titles[i]}`);

@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 16 章 质量指标与平台');
 });
 
-test('规模：2910 汉字 / 6 节 / 平均 485 字每节', () => {
+test('规模：3053 汉字 / 7 节 / 平均 436 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2910);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 485);
+  assert.strictEqual(s.hanzi, 3053);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 436);
 });
 
-test('骨架：6 张表、28 段，且节标题可读', () => {
+test('骨架：6 张表、29 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 6);
-  assert.strictEqual(o.paragraphs, 28);
+  assert.strictEqual(o.paragraphs, 29);
   assert.strictEqual(o.sections[0], "一、四个维度各能证明什么");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

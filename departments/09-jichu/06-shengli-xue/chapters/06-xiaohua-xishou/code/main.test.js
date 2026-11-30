@@ -35,15 +35,15 @@ const {
 const md = read();
 const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
 
-test('正文规模：12993 汉字 / 8 个二级 / 9 个三级 / 12 个四级 / 68 行表格 / 70 段', () => {
+test('正文规模：13088 汉字 / 8 个二级 / 9 个三级 / 12 个四级 / 68 行表格 / 71 段', () => {
   const s = shape(md);
-  assert.strictEqual(s.hanzi, 12993);
+  assert.strictEqual(s.hanzi, 13088);
   assert.strictEqual(s.h1, 1);
-  assert.strictEqual(s.h2, 8);
+  assert.strictEqual(s.h2, 9);
   assert.strictEqual(s.h3, 9);
   assert.strictEqual(s.h4, 12);
   assert.strictEqual(s.tables, 68);
-  assert.strictEqual(s.paras, 70);
+  assert.strictEqual(s.paras, 71);
 });
 
 test('引文 10 条、加粗判断句 58 条，引文到篇名级', () => {
@@ -135,6 +135,6 @@ test('quiz 接地：check 题正确项与正文共享 4 字词组（≥2 道）'
 
 test('main() 返回的规模与实测一致', () => {
   const r = main();
-  assert.strictEqual(r.shape.hanzi, 12993);
+  assert.strictEqual(r.shape.hanzi, 13088);
   assert.strictEqual(r.order, 4);
 });

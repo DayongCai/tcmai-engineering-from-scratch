@@ -20,14 +20,14 @@ test('章号、章名与正文首行一致', () => {
 });
 
 test('正文规模与实测一致（段落、汉字、平均）', () => {
-  assert.strictEqual(r.paras, 24, `段落数 ${r.paras}`);
-  assert.strictEqual(r.docHanzi, 2972, `汉字数 ${r.docHanzi}`);
-  assert.strictEqual(r.avgPara, 124, `平均每段 ${r.avgPara}`);
+  assert.strictEqual(r.paras, 25, `段落数 ${r.paras}`);
+  assert.strictEqual(r.docHanzi, 3114, `汉字数 ${r.docHanzi}`);
+  assert.strictEqual(r.avgPara, 125, `平均每段 ${r.avgPara}`);
   assert.ok(r.paraHanzi.every((x) => x > 0), '有段落不含汉字');
 });
 
 test('节齐全，节标题不含脚手架名目', () => {
-  assert.strictEqual(r.sections.length, 5, `节数 ${r.sections.length}`);
+  assert.strictEqual(r.sections.length, 6, `节数 ${r.sections.length}`);
   for (const s of r.sections) assert.ok(!/三辨|四位面|单元规模/.test(s), `节标题含脚手架：${s}`);
   assert.ok(r.sections[0].startsWith('一、'), `首节标题是「${r.sections[0]}」`);
 });

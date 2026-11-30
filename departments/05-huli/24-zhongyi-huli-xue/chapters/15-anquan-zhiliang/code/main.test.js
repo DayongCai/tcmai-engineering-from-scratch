@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 15 章 中医护理安全与质量');
 });
 
-test('规模：2813 汉字 / 6 节', () => {
+test('规模：2955 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2813);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 469);
+  assert.strictEqual(s.hanzi, 2955);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 422);
 });
 
-test('骨架：3 张表、34 段，且节标题可读', () => {
+test('骨架：3 张表、35 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 34);
+  assert.strictEqual(o.paragraphs, 35);
   assert.strictEqual(o.sections[0], '一、风险类型：先分类，才谈识别');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

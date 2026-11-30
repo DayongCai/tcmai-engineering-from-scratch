@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 8 章 儿科与老年病证的辨证施护');
 });
 
-test('规模：2871 汉字 / 6 节', () => {
+test('规模：3013 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2871);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 479);
+  assert.strictEqual(s.hanzi, 3013);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 430);
 });
 
-test('骨架：1 张表、33 段，且节标题可读', () => {
+test('骨架：1 张表、34 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 1);
-  assert.strictEqual(o.paragraphs, 33);
+  assert.strictEqual(o.paragraphs, 34);
   assert.strictEqual(o.sections[0], '一、两条替代通道：代诉与观察');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

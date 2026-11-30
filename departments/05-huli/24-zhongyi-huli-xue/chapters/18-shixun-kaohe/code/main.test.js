@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 18 章 中医护理技术实训与考核导引');
 });
 
-test('规模：2835 汉字 / 6 节', () => {
+test('规模：2977 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2835);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 473);
+  assert.strictEqual(s.hanzi, 2977);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 425);
 });
 
-test('骨架：2 张表、32 段，且节标题可读', () => {
+test('骨架：2 张表、33 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 2);
-  assert.strictEqual(o.paragraphs, 32);
+  assert.strictEqual(o.paragraphs, 33);
   assert.strictEqual(o.sections[0], '一、三层目标：会做、会看、会停');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

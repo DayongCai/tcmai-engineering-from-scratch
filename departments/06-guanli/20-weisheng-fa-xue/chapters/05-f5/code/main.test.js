@@ -25,11 +25,11 @@ test('章号、标题与正文一级标题一致', () => {
 test('汉字数是现算的，与正文逐字重数一致', () => {
   const recount = (TEXT.match(/[\u3400-\u4dbf\u4e00-\u9fff]/g) || []).length;
   assert.strictEqual(A.hanzi, recount);
-  assert.strictEqual(A.hanzi, 3107);
+  assert.strictEqual(A.hanzi, 3203);
 });
 
 test('节、表格、引文数量与正文快照一致', () => {
-  assert.strictEqual(A.sections.length, 6);
+  assert.strictEqual(A.sections.length, 7);
   assert.strictEqual(A.tables, 1);
   assert.strictEqual(A.cites.length, 1);
   assert.deepStrictEqual(A.cites, ['周礼·天官冢宰']);
@@ -50,7 +50,7 @@ test('五个判据词都在正文出现，且与独立重数一致', () => {
   }
     assert.strictEqual(A.terms['科目'], 27);
   assert.strictEqual(A.terms['变更'], 13);
-  assert.strictEqual(A.terms['校验'], 11);
+  assert.strictEqual(A.terms['校验'], 12);
   assert.strictEqual(A.terms['留痕'], 2);
   assert.strictEqual(A.terms['备案'], 5);
 });

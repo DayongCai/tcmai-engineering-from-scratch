@@ -20,8 +20,8 @@ test('正文可解析：标题、题记、问题、双根因都在', () => {
 });
 
 test('小节数与汉字数钉在实测值上', () => {
-  assert.strictEqual(r.sections.length, 6, '小节数变成 ' + r.sections.length);
-  assert.strictEqual(r.docHanzi, 3395, '正文汉字变成 ' + r.docHanzi);
+  assert.strictEqual(r.sections.length, 7, '小节数变成 ' + r.sections.length);
+  assert.strictEqual(r.docHanzi, 3537, '正文汉字变成 ' + r.docHanzi);
   for (const s of r.sections) assert.ok(s.hanzi > 80, '小节「' + s.heading + '」只有 ' + s.hanzi + ' 字，太薄');
 });
 

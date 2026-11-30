@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 1 章 妇产科护理的分界');
 });
 
-test('规模：3499 汉字 / 6 节 / 平均 583 字每节', () => {
+test('规模：3642 汉字 / 6 节 / 平均 520 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 3499);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 583);
+  assert.strictEqual(s.hanzi, 3642);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 520);
 });
 
-test('骨架：5 张表、28 段，且节标题可读', () => {
+test('骨架：5 张表、29 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 28);
+  assert.strictEqual(o.paragraphs, 29);
   assert.strictEqual(o.sections[0], "一、两个当事人：这条线决定了后面所有动作");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

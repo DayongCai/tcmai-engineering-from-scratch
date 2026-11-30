@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 14 章 计划生育护理');
 });
 
-test('规模：2813 汉字 / 6 节 / 平均 469 字每节', () => {
+test('规模：2956 汉字 / 6 节 / 平均 422 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2813);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 469);
+  assert.strictEqual(s.hanzi, 2956);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 422);
 });
 
-test('骨架：6 张表、22 段，且节标题可读', () => {
+test('骨架：6 张表、23 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 6);
-  assert.strictEqual(o.paragraphs, 22);
+  assert.strictEqual(o.paragraphs, 23);
   assert.strictEqual(o.sections[0], "一、四种方式：指导口径与必须说清的一句");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

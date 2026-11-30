@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 6 章 内科常见病证的辨证施护');
 });
 
-test('规模：3306 汉字 / 6 节', () => {
+test('规模：3448 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 3306);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 551);
+  assert.strictEqual(s.hanzi, 3448);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 493);
 });
 
-test('骨架：3 张表、30 段，且节标题可读', () => {
+test('骨架：3 张表、31 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 30);
+  assert.strictEqual(o.paragraphs, 31);
   assert.strictEqual(o.sections[0], '一、十二病证的共同骨架：一个病名、三个证、四条观察');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

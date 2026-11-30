@@ -63,7 +63,7 @@ test('合流点三处，都在病床边；四种整合共用一种失败', () =>
 
 test('章节共六节，代价与边界单列', () => {
   const titles = sections(TEXT).map((s) => s.title);
-  assert.strictEqual(titles.length, 6);
+  assert.strictEqual(titles.length, 7);
   assert.ok(titles[5].includes('代价与边界'));
   assert.ok(tables(TEXT).length >= 4);
 });

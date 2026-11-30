@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 3 章 孕期随访');
 });
 
-test('规模：2889 汉字 / 6 节 / 平均 482 字每节', () => {
+test('规模：3032 汉字 / 7 节 / 平均 433 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2889);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 482);
+  assert.strictEqual(s.hanzi, 3032);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 433);
 });
 
-test('骨架：3 张表、24 段，且节标题可读', () => {
+test('骨架：3 张表、25 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 24);
+  assert.strictEqual(o.paragraphs, 25);
   assert.strictEqual(o.sections[0], "一、三段，三种判据问题");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

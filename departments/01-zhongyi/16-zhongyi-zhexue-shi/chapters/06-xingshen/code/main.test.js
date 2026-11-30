@@ -19,8 +19,8 @@ const rawQuiz = fs.readFileSync(m.QUIZ, 'utf8');
 const quiz = JSON.parse(rawQuiz);
 
 test('正文规模与结构：汉字、小节、表格、引书', () => {
-  assert.strictEqual(r.hanzi, 2803);
-  assert.strictEqual(r.sections.length, 6);
+  assert.strictEqual(r.hanzi, 2945);
+  assert.strictEqual(r.sections.length, 7);
   assert.deepStrictEqual(r.sections, [
     "一、两句话构成一个双向结构",
     "二、形病及神：治形即所以治神",

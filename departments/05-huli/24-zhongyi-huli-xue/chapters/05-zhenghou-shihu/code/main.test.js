@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 5 章 常见证候的辨证施护');
 });
 
-test('规模：2915 汉字 / 6 节', () => {
+test('规模：3057 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2915);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 486);
+  assert.strictEqual(s.hanzi, 3057);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 437);
 });
 
-test('骨架：3 张表、34 段，且节标题可读', () => {
+test('骨架：3 张表、35 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 34);
+  assert.strictEqual(o.paragraphs, 35);
   assert.strictEqual(o.sections[0], '一、六个基本证候：判据是成组的，不是单点的');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

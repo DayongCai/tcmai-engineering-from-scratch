@@ -29,7 +29,7 @@ test('正文可读且规模合理', () => {
 
 test('段落结构：五个问题节 + 代价与边界', () => {
   const t = sections(doc).map((s) => s.title);
-  assert.strictEqual(t.length, 7);
+  assert.strictEqual(t.length, 8);
   assert.ok(t.some((x) => x.includes('六类误断')));
 });
 

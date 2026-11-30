@@ -62,7 +62,7 @@ test('霍桑效应的判据与两条边界在正文里', () => {
   for (const k of ['被测者会因被测而改变', '设了对照组', '非正式组织', '社会人']) {
     assert.ok(TEXT.includes(k), k);
   }
-  assert.strictEqual(sections(TEXT).length, 6);
+  assert.strictEqual(sections(TEXT).length, 7);
 });
 
 test('脚本可运行，输出含分解后的试点账与边界声明', () => {

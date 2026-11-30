@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 13 章 生殖内分泌护理');
 });
 
-test('规模：2861 汉字 / 6 节 / 平均 477 字每节', () => {
+test('规模：3004 汉字 / 7 节 / 平均 429 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2861);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 477);
+  assert.strictEqual(s.hanzi, 3004);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 429);
 });
 
-test('骨架：5 张表、23 段，且节标题可读', () => {
+test('骨架：5 张表、24 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 23);
+  assert.strictEqual(o.paragraphs, 24);
   assert.strictEqual(o.sections[0], "一、周期：三个可问的层面");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

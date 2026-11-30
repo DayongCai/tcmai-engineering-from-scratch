@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 13);
   assert.strictEqual(TITLE, '领导力不是一种人格，是一组被情境激活的关系');
-  assert.strictEqual(sections(TEXT).length, 7);
+  assert.strictEqual(sections(TEXT).length, 8);
 });
 
 test('变革型四成分与三个模型名都能在正文找到', () => {

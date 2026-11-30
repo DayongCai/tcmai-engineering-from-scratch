@@ -41,11 +41,11 @@ function shingles(text, n = 4) {
   return out;
 }
 
-test('规模：汉字 3660、段 31（正文段 21）、二级节 6', () => {
-  assert.strictEqual(S.hanzi, 3660);
-  assert.strictEqual(S.blocks, 31);
+test('规模：汉字 3757、段 33（正文段 21）、二级节 7', () => {
+  assert.strictEqual(S.hanzi, 3757);
+  assert.strictEqual(S.blocks, 33);
   assert.strictEqual(S.body, 21);
-  assert.strictEqual(S.sections, 6);
+  assert.strictEqual(S.sections, 7);
   assert.strictEqual(S.subsections, 0);
 });
 

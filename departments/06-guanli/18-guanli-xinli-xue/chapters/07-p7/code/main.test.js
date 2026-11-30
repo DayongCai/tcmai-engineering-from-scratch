@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 7);
   assert.strictEqual(TITLE, '要求员工「态度好」，是把一项成本从患者转给了员工');
-  assert.strictEqual(sections(TEXT).length, 6);
+  assert.strictEqual(sections(TEXT).length, 7);
 });
 
 test('倦怠三维与两种扮演都命中正文', () => {

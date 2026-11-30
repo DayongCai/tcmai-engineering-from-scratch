@@ -14,7 +14,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 17);
   assert.strictEqual(TITLE, '人抗拒的不是变化，是变化里的损失');
-  assert.strictEqual(sections(TEXT).length, 8);
+  assert.strictEqual(sections(TEXT).length, 9);
 });
 
 test('四类损失、科特八步、三个理论名都在正文里', () => {

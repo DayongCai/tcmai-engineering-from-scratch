@@ -39,9 +39,9 @@ test('本章 4 个单元，单元号与映射逐一对应', () => {
   for (const u of units) assert.ok(u.hanzi > 0, `${u.sub} 没有字数`);
 });
 
-test('正文 3879 汉字 · 二级节 6 · 表格 3 张（14 行）', () => {
-  assert.strictEqual(d.hanzi, 3879);
-  assert.strictEqual(d.sections, 6);
+test('正文 3977 汉字 · 二级节 7 · 表格 3 张（14 行）', () => {
+  assert.strictEqual(d.hanzi, 3977);
+  assert.strictEqual(d.sections, 7);
   assert.strictEqual(d.tables, 3);
   assert.strictEqual(d.tableRows, 14);
   assert.strictEqual(d.judgments, 16);

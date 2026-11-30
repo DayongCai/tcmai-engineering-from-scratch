@@ -92,7 +92,9 @@ for (const c of chapters) {
 
   test(`[${c.slug}] 正文「验证」段引用的命令真实存在`, () => {
     const zh = fs.readFileSync(path.join(c.dir, 'docs', 'zh.md'), 'utf8');
-    const cmds = [...zh.matchAll(/node\s+(?:--test\s+)?(code\/[^\s`#]+)/g)].map((m) => m[1]);
+    // 路径到标点为止：正文里也会出现「台账一行写 node code/main.js｜张三｜第 8 周」这种举例，
+    // 全角竖线与中文标点都算结束符，否则会把整句当一个文件名。
+    const cmds = [...zh.matchAll(/node\s+(?:--test\s+)?(code\/[^\s`#｜|"'“”「」，。；、）)】]+)/g)].map((m) => m[1]);
     assert.ok(cmds.length > 0, `${c.rel} 的验证段没有给出可执行命令`);
     for (const cmd of cmds) {
       const p = path.join(c.dir, cmd);

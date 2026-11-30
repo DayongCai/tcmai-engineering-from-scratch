@@ -45574,14 +45574,14 @@
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/prompt-shechuanchuang.md",
                   "title": "蛇串疮：皮疹是过程，疼痛才是结局 · 提示词",
                   "description": null,
-                  "chars": 825
+                  "chars": 831
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/skill-shechuanchuang.md",
                   "title": "蛇串疮：皮疹是过程，疼痛才是结局",
                   "description": "蛇串疮：皮疹是过程，疼痛才是结局——按「三个词把病位钉在经络上 → 时间轴：病性在三段里换了三次 → 三证的判据，摊开对照 → 外治的分寸，全在「破没破」」走一遍本章判据",
-                  "chars": 721
+                  "chars": 727
                 }
               ]
             },
@@ -109745,7 +109745,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 825
+      "chars": 831
     },
     {
       "dept": "五官口腔系",
@@ -109760,7 +109760,7 @@
       "name": "shechuanchuang",
       "description": "蛇串疮：皮疹是过程，疼痛才是结局——按「三个词把病位钉在经络上 → 时间轴：病性在三段里换了三次 → 三证的判据，摊开对照 → 外治的分寸，全在「破没破」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 721
+      "chars": 727
     },
     {
       "dept": "五官口腔系",

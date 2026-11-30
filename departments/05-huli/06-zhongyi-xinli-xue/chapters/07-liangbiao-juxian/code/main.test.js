@@ -30,7 +30,7 @@ test('正文在，目录名与章号一致', () => {
 
 test('小节结构：五个编号节加代价与边界', () => {
   const titles = [...DOC.replace(/\r\n/g, '\n').matchAll(/^##\s+(.+)$/gm)].map((m) => m[1].trim());
-  assert.strictEqual(titles.length, 6, `小节数 ${titles.length}`);
+  assert.strictEqual(titles.length, 7, `小节数 ${titles.length}`);
   assert.strictEqual(titles[5], '代价与边界');
   assert.deepStrictEqual(
     titles.slice(0, 5).map((t) => t.slice(0, 2)),
@@ -38,12 +38,12 @@ test('小节结构：五个编号节加代价与边界', () => {
   );
 });
 
-test('正文规模：2889 汉字 · 实质段 23 段／2120 字', () => {
+test('正文规模：3031 汉字 · 实质段 25 段／2227 字', () => {
   const r = M.analyze();
-  assert.strictEqual(r.hanzi, 2889);
-  assert.strictEqual(r.paragraphs, 26);
-  assert.strictEqual(r.segs, 23);
-  assert.strictEqual(r.segHanzi, 2120);
+  assert.strictEqual(r.hanzi, 3031);
+  assert.strictEqual(r.paragraphs, 29);
+  assert.strictEqual(r.segs, 25);
+  assert.strictEqual(r.segHanzi, 2227);
 });
 
 test('实质段的计数规则：以换行分隔、35 汉字起算，标题与表格行不计', () => {
@@ -143,5 +143,5 @@ test('命令行可运行：打印章题、规模与边界声明', () => {
   assert.ok(out.includes(M.TITLE), '输出未含章题');
   assert.match(out, /由本章正文现算/);
   assert.match(out, /不构成医学意见/);
-  assert.ok(out.includes('实质段 23 段'), '输出未含实质段数');
+  assert.ok(out.includes('实质段 25 段'), '输出未含实质段数');
 });

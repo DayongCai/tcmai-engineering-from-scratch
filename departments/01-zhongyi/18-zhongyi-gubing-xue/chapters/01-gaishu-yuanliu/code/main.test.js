@@ -35,12 +35,12 @@ test('正文就在本章目录下，章号与标题取自正文', () => {
 });
 
 test('汉字数与正文快照一致，且不是占位稿', () => {
-  assert.strictEqual(A.hanzi, 2894);
+  assert.strictEqual(A.hanzi, 2991);
   assert.ok(A.hanzi > 2000, '本章正文过短：' + A.hanzi);
 });
 
 test('节数、表格数与引文取自正文', () => {
-  assert.strictEqual(A.sections.length, 6);
+  assert.strictEqual(A.sections.length, 7);
   assert.strictEqual(A.tables, 4);
   assert.strictEqual(A.citeCount, 4);
   assert.deepStrictEqual(A.cites, ['素问·痿论', '内经', '诸病源候论']);

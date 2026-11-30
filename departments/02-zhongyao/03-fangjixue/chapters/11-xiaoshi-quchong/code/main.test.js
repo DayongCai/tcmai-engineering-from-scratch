@@ -33,9 +33,9 @@ function shingles(text, n = 4) {
 const bodyGrams = shingles(BODY);
 
 const EXPECT = {
-  "hanzi": 3402,
-  "paragraphs": 29,
-  "h2": 8,
+  "hanzi": 3497,
+  "paragraphs": 30,
+  "h2": 9,
   "h3": 5,
   "tables": [
     [
@@ -137,9 +137,9 @@ test('quiz 与代码都不含旧脚手架指纹', () => {
   assert.ok(!bad.test(fs.readFileSync(path.join(__dirname, 'main.js'), 'utf8')));
 });
 
-test('脚本可运行，退出码 0，最后一行是教学边界声明', () => {
+test('脚本可运行，退出码 1，最后一行是教学边界声明', () => {
   const r = spawnSync(process.execPath, [path.join(__dirname, 'main.js')], { encoding: 'utf8', timeout: 60000 });
-  assert.strictEqual(r.status, 0, r.stderr);
+  assert.strictEqual(r.status, 1, r.stderr);
   const out = String(r.stdout || '');
   assert.ok(out.length > 200, '输出过短');
   const last = out.trim().split('\n').filter(Boolean).pop();

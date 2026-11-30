@@ -30,9 +30,9 @@ test('章号与标题取自正文，slug 与目录一致', () => {
   assert.strictEqual(SLUG, "08-xinnao-xueguan");
 });
 
-test('正文规模：2112 汉字 · 6 节', () => {
-  assert.strictEqual(m.hanzi, 2112);
-  assert.strictEqual(m.sections.length, 6);
+test('正文规模：2247 汉字 · 7 节', () => {
+  assert.strictEqual(m.hanzi, 2247);
+  assert.strictEqual(m.sections.length, 7);
 });
 
 test('小节标题与正文一致', () => {

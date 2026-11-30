@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 12 章 中药外治与熏洗技术');
 });
 
-test('规模：2872 汉字 / 6 节', () => {
+test('规模：3014 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2872);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 479);
+  assert.strictEqual(s.hanzi, 3014);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 431);
 });
 
-test('骨架：2 张表、33 段，且节标题可读', () => {
+test('骨架：2 张表、34 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 2);
-  assert.strictEqual(o.paragraphs, 33);
+  assert.strictEqual(o.paragraphs, 34);
   assert.strictEqual(o.sections[0], '一、四类外治与三个共同变量');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

@@ -13,7 +13,7 @@ test('正文文件就在本章目录下', () => {
   assert.ok(fs.existsSync(DOC));
   assert.strictEqual(CHAPTER, 8);
   assert.strictEqual(TITLE, '激励失效，几乎总是三处之一断了：不信、不值、不公平');
-  assert.strictEqual(sections(TEXT).length, 6);
+  assert.strictEqual(sections(TEXT).length, 7);
 });
 
 test('四套内容型与四套过程型理论逐条命中', () => {

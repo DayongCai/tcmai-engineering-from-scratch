@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 4 章 辨体质与施护');
 });
 
-test('规模：3179 汉字 / 6 节', () => {
+test('规模：3321 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 3179);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 530);
+  assert.strictEqual(s.hanzi, 3321);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 474);
 });
 
-test('骨架：3 张表、27 段，且节标题可读', () => {
+test('骨架：3 张表、28 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 27);
+  assert.strictEqual(o.paragraphs, 28);
   assert.strictEqual(o.sections[0], '一、质与证的分工：证管当下，质管底色');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

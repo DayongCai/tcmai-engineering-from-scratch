@@ -18,10 +18,10 @@ const {
 
 const MAIN = path.join(__dirname, 'main.js');
 
-test('正文规模锁定：4980 汉字、7 个二级节', () => {
+test('正文规模锁定：5077 汉字、7 个二级节', () => {
   const a = audit();
-  assert.strictEqual(a.hanzi, 4980, '正文字数漂移');
-  assert.strictEqual(a.secs, 7, '二级节数漂移');
+  assert.strictEqual(a.hanzi, 5077, '正文字数漂移');
+  assert.strictEqual(a.secs, 8, '二级节数漂移');
   assert.strictEqual(a.hanzi, hz(doc));
 });
 
@@ -73,7 +73,7 @@ test('本章统计可复算：引书数、操作词与节数互相自洽', () =>
   const list = chapterUnits();
   const s = shape(list);
   assert.strictEqual(s.units, list.length);
-  assert.strictEqual(s.hanzi, 4980, '正文汉字应能整章复原');
+  assert.strictEqual(s.hanzi, 5077, '正文汉字应能整章复原');
   const c = citations(list);
   assert.ok(c.total >= c.books, '引书计数不成立');
   if (/《[^》]{2,40}》/.test(doc)) assert.ok(c.books >= 1, '正文有书名号却未统计到引书');

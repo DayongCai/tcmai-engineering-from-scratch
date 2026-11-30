@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 2 章 中医护理的理论基础');
 });
 
-test('规模：3047 汉字 / 6 节', () => {
+test('规模：3189 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 3047);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 508);
+  assert.strictEqual(s.hanzi, 3189);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 456);
 });
 
-test('骨架：4 张表、24 段，且节标题可读', () => {
+test('骨架：4 张表、25 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 4);
-  assert.strictEqual(o.paragraphs, 24);
+  assert.strictEqual(o.paragraphs, 25);
   assert.strictEqual(o.sections[0], '一、阴阳：两把尺，四个问题');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

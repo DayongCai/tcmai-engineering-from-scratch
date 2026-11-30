@@ -31,12 +31,12 @@ function shingles(text, n = 4) {
 
 const body = shingles(doc);
 
-test('正文规模实测：8167 汉字', () => {
-  assert.strictEqual(hanzi(doc), 8167);
+test('正文规模实测：8274 汉字', () => {
+  assert.strictEqual(hanzi(doc), 8274);
 });
 
-test('分节实测：7 个二级节', () => {
-  assert.strictEqual(sections().length, 7);
+test('分节实测：8 个二级节', () => {
+  assert.strictEqual(sections().length, 8);
   assert.ok(sections().includes('代价与边界'), '缺少「代价与边界」一节');
 });
 
@@ -58,12 +58,12 @@ test('逐节占比合计约等于一百，且每节非空', () => {
 
 test('本章算术自洽：倍差与密度可复算', () => {
   const a = arithmetic();
-  assert.strictEqual(a.body, 8167);
-  assert.strictEqual(a.sections, 6);
-  assert.strictEqual(a.avg, 1211);
-  assert.strictEqual(a.ratio, 3.25);
+  assert.strictEqual(a.body, 8274);
+  assert.strictEqual(a.sections, 7);
+  assert.strictEqual(a.avg, 1052);
+  assert.strictEqual(a.ratio, 23.37);
   assert.strictEqual(a.hits, 100);
-  assert.strictEqual(a.density, 12.2);
+  assert.strictEqual(a.density, 12.1);
 });
 
 test('关键词全部在正文出现，且分布可定位', () => {

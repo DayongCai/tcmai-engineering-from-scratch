@@ -43,12 +43,12 @@ const longestHit = (option, doc) => {
   return best;
 };
 
-test('正文规模：汉字 3999 / 段 29 / 节 7', () => {
+test('正文规模：汉字 4096 / 段 29 / 节 8', () => {
   const r = m.analyze();
-  assert.strictEqual(r.docHanzi, 3999);
+  assert.strictEqual(r.docHanzi, 4096);
   assert.strictEqual(r.paragraphs, 29);
-  assert.strictEqual(r.sections.length, 7);
-  assert.strictEqual(hanzi(readDoc()), 3999, '汉字口径必须与正文一致');
+  assert.strictEqual(r.sections.length, 8);
+  assert.strictEqual(hanzi(readDoc()), 4096, '汉字口径必须与正文一致');
 });
 
 test('表格：1 张，列数 [3]，行数 [8]', () => {
@@ -57,11 +57,11 @@ test('表格：1 张，列数 [3]，行数 [8]', () => {
   assert.deepStrictEqual(r.tables.map((t) => t.rows), [8]);
 });
 
-test('逐节规模：单元 7 个，汉字 3300，平均 471 字/节', () => {
+test('逐节规模：单元 7 个，汉字 3389，平均 424 字/节', () => {
   const s = m.analyze().shape;
-  assert.strictEqual(s.units, 7);
-  assert.strictEqual(s.hanzi, 3300);
-  assert.strictEqual(s.mean, 471);
+  assert.strictEqual(s.units, 8);
+  assert.strictEqual(s.hanzi, 3389);
+  assert.strictEqual(s.mean, 424);
   assert.strictEqual(s.hanzi, m.analyze().units.reduce((a, u) => a + u.hanzi, 0), '逐节相加必须等于总量');
 });
 

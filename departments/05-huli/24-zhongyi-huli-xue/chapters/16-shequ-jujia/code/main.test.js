@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 16 章 社区与居家中医护理');
 });
 
-test('规模：2901 汉字 / 6 节', () => {
+test('规模：3043 汉字 / 7 节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2901);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 484);
+  assert.strictEqual(s.hanzi, 3043);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 435);
 });
 
-test('骨架：3 张表、31 段，且节标题可读', () => {
+test('骨架：3 张表、32 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 31);
+  assert.strictEqual(o.paragraphs, 32);
   assert.strictEqual(o.sections[0], '一、场景变了，判断链不变');
   assert.strictEqual(o.sections[5], '六、代价与边界');
 });

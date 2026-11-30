@@ -25,7 +25,7 @@ test('正文可读，规模与章题相称', () => {
 
 test('六节齐，起于两维不可压缩、收于代价与边界', () => {
   const a = analyze();
-  assert.strictEqual(a.sections.length, 6, `节数变了：${a.sections.join(' / ')}`);
+  assert.strictEqual(a.sections.length, 7, `节数变了：${a.sections.join(' / ')}`);
   assert.ok(a.sections[0].includes('两个维度'), a.sections[0]);
   assert.ok(a.sections[5].includes('代价与边界'), a.sections[5]);
 });

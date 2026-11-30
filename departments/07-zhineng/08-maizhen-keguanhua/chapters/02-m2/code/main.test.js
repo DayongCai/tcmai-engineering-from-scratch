@@ -52,7 +52,7 @@ test('零频在未平滑时归零，拉普拉斯后不为零', () => {
 test('三项对照表 3 行、适用场合 3 条，都从正文数出来', () => {
   assert.strictEqual(A.rows, 3);
   assert.strictEqual(A.uses, 3);
-  assert.strictEqual(A.sections.length, 6);
+  assert.strictEqual(A.sections.length, 7);
 });
 
 test('正文把示意与实测分开：30% 与 3% 明标为示意算式', () => {

@@ -25,17 +25,17 @@ test('正文存在且标题指向本章', () => {
   assert.strictEqual(TITLE, '第 12 章 妇科手术护理');
 });
 
-test('规模：2864 汉字 / 6 节 / 平均 477 字每节', () => {
+test('规模：3007 汉字 / 7 节 / 平均 430 字每节', () => {
   const s = stats();
-  assert.strictEqual(s.hanzi, 2864);
-  assert.strictEqual(s.sections.length, 6);
-  assert.strictEqual(s.perSection, 477);
+  assert.strictEqual(s.hanzi, 3007);
+  assert.strictEqual(s.sections.length, 7);
+  assert.strictEqual(s.perSection, 430);
 });
 
-test('骨架：5 张表、24 段，且节标题可读', () => {
+test('骨架：5 张表、25 段，且节标题可读', () => {
   const o = outline(readDoc());
   assert.strictEqual(o.tables, 5);
-  assert.strictEqual(o.paragraphs, 24);
+  assert.strictEqual(o.paragraphs, 25);
   assert.strictEqual(o.sections[0], "一、四条路径，四套限制");
   assert.strictEqual(o.sections[o.sections.length - 1], "六、代价与边界");
 });

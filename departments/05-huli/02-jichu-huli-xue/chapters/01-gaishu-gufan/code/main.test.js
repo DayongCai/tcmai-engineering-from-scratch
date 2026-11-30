@@ -31,7 +31,7 @@ test('正文在，目录名与章号一致', () => {
 
 test('小节结构：五个编号节加代价与边界', () => {
   const titles = [...DOC.replace(/\r\n/g, '\n').matchAll(/^##\s+(.+)$/gm)].map((m) => m[1].trim());
-  assert.strictEqual(titles.length, 6, `小节数 ${titles.length}`);
+  assert.strictEqual(titles.length, 7, `小节数 ${titles.length}`);
   assert.strictEqual(titles[5], '六、代价与边界');
   assert.deepStrictEqual(
     titles.slice(0, 5).map((t) => t.slice(0, 2)),
@@ -39,11 +39,11 @@ test('小节结构：五个编号节加代价与边界', () => {
   );
 });
 
-test('正文规模：2919 汉字 · 实质段 26 段／1859 字', () => {
+test('正文规模：3061 汉字 · 实质段 28 段／1966 字', () => {
   const r = M.analyze();
-  assert.strictEqual(r.hanzi, 2919);
-  assert.strictEqual(r.segs, 26);
-  assert.strictEqual(r.segHanzi, 1859);
+  assert.strictEqual(r.hanzi, 3061);
+  assert.strictEqual(r.segs, 28);
+  assert.strictEqual(r.segHanzi, 1966);
 });
 
 test('实质段的计数规则：以换行分隔、35 汉字起算，标题与表格行不计', () => {

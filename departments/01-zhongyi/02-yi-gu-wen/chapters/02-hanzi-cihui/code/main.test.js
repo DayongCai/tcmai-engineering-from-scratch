@@ -33,7 +33,7 @@ test('章题从 H1 读出，且是第 2 章', () => {
 
 test('段落结构：五个问题节 + 代价与边界', () => {
   const t = sections(doc).map((s) => s.title);
-  assert.strictEqual(t.length, 7);
+  assert.strictEqual(t.length, 8);
   assert.ok(t.some((x) => x.includes('代价与边界')));
 });
 
