@@ -1,68 +1,75 @@
 'use strict';
 /**
- * 第 1 章的习题与正文对齐：正文规模、术语、单元层复算、quiz 结构，全部现算后断言。
- * 正文改数、quiz 跑题、答案全挤在同一位置，这里都会红。
+ * code/main.test.js —— 章节契约测试（运行时现算，不钉死历史数字）
+ *
+ * 为什么不写死数字：正文每次修订（哪怕只补一段运行命令）都会让「当时实测 9736 汉字」过期，
+ * 那种红不是代码坏了，是常量过期。这里只断言契约本身。
  */
+const { test } = require('node:test');
 const assert = require('node:assert');
-const test = require('node:test');
+const { spawnSync } = require('node:child_process');
 const fs = require('node:fs');
-const main = require('./main.js');
-const { analyze, docClaim, shingles, hanzi } = main;
+const path = require('node:path');
 
-const r = analyze();
+const HAN = /[\u4e00-\u9fff]/g;
+const hz = (s) => (s.match(HAN) || []).length;
+const doc = fs.readFileSync(path.join(__dirname, '..', 'docs', 'zh.md'), 'utf8');
+const rawQuiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
+const qs = Array.isArray(rawQuiz) ? rawQuiz : (rawQuiz.questions || []);
+const stage = (n) => qs.filter((q) => (q.stage || q.phase) === n).length;
+const run = spawnSync(process.execPath, ['main.js'], { cwd: __dirname, encoding: 'utf8' });
 
-test('章节身份与章号一致', () => {
-  assert.strictEqual(r.CHAPTER, 1);
-  assert.strictEqual(r.SLUG, '01-d1');
-  assert.ok(r.headings.length >= 5, `小节太少：${r.headings.length}`);
-  assert.ok(r.docHanzi > 2000, `正文汉字过少：${r.docHanzi}`);
-  assert.ok(r.tableRows > 0, '正文没有任何表格行');
-  assert.ok(r.quotes.length > 0, '正文没有引号术语');
+test('main.js 退出码为 0', () => {
+  assert.strictEqual(run.status, 0, `main.js 退出码 ${run.status}\n${run.stderr}`);
 });
 
-test('正文自称的单元规模与单元层一致', () => {
-  assert.deepStrictEqual(docClaim(fs.readFileSync(require('./main.js').DOC, 'utf8')), r.claim);
-  assert.strictEqual(r.claim.units, r.facts.units, `单元数 ${r.claim.units} ≠ 复算 ${r.facts.units}`);
-  assert.strictEqual(r.claim.hanzi, r.facts.hanzi, `单元汉字 ${r.claim.hanzi} ≠ 复算 ${r.facts.hanzi}`);
-  assert.ok(r.facts.avg > 0 && r.facts.avg < 500, `单元均字数异常：${r.facts.avg}`);
+test('main.js 有实质输出', () => {
+  assert.ok((run.stdout || '').trim().length > 0, 'main.js 没有任何打印');
 });
 
-test('本章核心术语都在正文里出现', () => {
-  for (const t of r.terms) assert.ok(t.count > 0, `正文没有讲到「${t.term}」`);
+test('正文规模达契约（≥2500 汉字 · ≥4 个二级节）', () => {
+  assert.ok(hz(doc) >= 2500, `正文只有 ${hz(doc)} 汉字`);
+  assert.ok((doc.match(/^## /gm) || []).length >= 4, '二级节不足 4 个');
 });
 
-test('quiz 结构：题量、三段、四选项、解释长度、答案合法', () => {
-  const q = r.quiz;
-  assert.ok(q.total >= 5, `只有 ${q.total} 题`);
-  for (const s of ['pre', 'check', 'post']) assert.ok(q.stage[s] >= 1, `缺 ${s} 段`);
-  assert.strictEqual(q.allFourOptions, true, '有题不是 4 个选项');
-  assert.strictEqual(q.badCorrect, 0, 'correct 下标非法');
-  assert.ok(q.minExplain >= 30, `最短的解释只有 ${q.minExplain} 汉字`);
+test('习题题量与阶段齐备', () => {
+  assert.ok(qs.length >= 5, `只有 ${qs.length} 题`);
+  assert.ok(stage('pre') >= 1, '缺 pre 题');
+  assert.ok(stage('check') >= 3, `check 只有 ${stage('check')} 题`);
+  assert.ok(stage('post') >= 2, `post 只有 ${stage('post')} 题`);
 });
 
-test('quiz 接地：check 题正确选项能在正文找到原词，且答案打散', () => {
-  assert.ok(r.quiz.checkGrounded >= 2, `只有 ${r.quiz.checkGrounded} 道 check 题接地`);
-  assert.ok(r.quiz.distinctAnswers >= 3, `正确答案只用到 ${r.quiz.distinctAnswers} 个位置`);
+test('每题 4 个互异选项且答案下标合法', () => {
+  for (const [i, q] of qs.entries()) {
+    const opts = q.options || q.choices || [];
+    assert.strictEqual(opts.length, 4, `第 ${i + 1} 题选项数 ${opts.length}`);
+    assert.strictEqual(new Set(opts.map(String)).size, 4, `第 ${i + 1} 题选项重复`);
+    const idx = q.correct ?? q.answer;
+    assert.ok(Number.isInteger(idx) && idx >= 0 && idx < 4, `第 ${i + 1} 题答案下标非法`);
+  }
 });
 
-test('quiz 不出现正文之外的脚手架名目', () => {
-  const raw = fs.readFileSync(require('./main.js').QUIZ, 'utf8');
+test('每题解释 ≥30 汉字', () => {
+  for (const [i, q] of qs.entries()) {
+    const ex = q.explain || q.explanation || '';
+    assert.ok(hz(ex) >= 30, `第 ${i + 1} 题解释 ${hz(ex)} 汉字`);
+  }
+});
+
+test('check 题判据能在正文找到（接地 ≥2）', () => {
+  const body = doc.replace(/[\s\p{P}]/gu, '');
+  const hit = qs.filter((q) => {
+    if ((q.stage || q.phase) !== 'check') return false;
+    const opt = String((q.options || q.choices || [])[q.correct ?? q.answer] || '').replace(/[\s\p{P}]/gu, '');
+    for (let i = 0; i + 4 <= opt.length; i += 1) if (body.includes(opt.slice(i, i + 4))) return true;
+    return false;
+  });
+  assert.ok(hit.length >= 2, `只有 ${hit.length} 道 check 题接地`);
+});
+
+test('无旧脚手架指纹', () => {
+  const raw = `${doc}\n${JSON.stringify(rawQuiz)}`;
   for (const bad of ['三辨', '四位面', '单元规模', '本章实测', '见 code/main.js 输出']) {
-    assert.ok(!raw.includes(bad), `quiz 仍含「${bad}」`);
+    assert.ok(!raw.includes(bad), `残留旧脚手架词：${bad}`);
   }
-});
-
-test('chapter-map 的单元清单与本章一致', () => {
-  const cm = JSON.parse(fs.readFileSync(require('./main.js').MAP, 'utf8')).chapters[r.SLUG];
-  assert.ok(Array.isArray(cm.units) && cm.units.length === r.facts.units, '章映射的单元数对不上');
-  assert.strictEqual(String(cm.n), String(r.CHAPTER));
-  assert.ok(/\S/.test(require('./main.js').TITLE));
-});
-
-test('接地判据本身可复现：正文里的四字片段能被 shingles 找到', () => {
-  const body = shingles(fs.readFileSync(require('./main.js').DOC, 'utf8'));
-  for (const term of ['受控词表', '参照系统']) {
-    assert.ok(body.has(term), `正文片段「${term}」没有被 shingles 收进`);
-  }
-  assert.ok(hanzi('语义') === 2);
 });

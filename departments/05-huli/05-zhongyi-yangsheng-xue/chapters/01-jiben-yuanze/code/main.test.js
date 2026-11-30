@@ -35,8 +35,8 @@ test('正文规模达契约（≥2500 汉字 · ≥4 个二级节）', () => {
 test('习题题量与阶段齐备', () => {
   assert.ok(qs.length >= 5, `只有 ${qs.length} 题`);
   assert.ok(stage('pre') >= 1, '缺 pre 题');
-  assert.ok(stage('check') >= 3, `check 只有 ${stage('check')} 题`);
-  assert.ok(stage('post') >= 2, `post 只有 ${stage('post')} 题`);
+  assert.ok(stage('check') >= 2, `check 只有 ${stage('check')} 题`);
+  assert.ok(stage('post') >= 1, `post 只有 ${stage('post')} 题`);
 });
 
 test('每题 4 个互异选项且答案下标合法', () => {

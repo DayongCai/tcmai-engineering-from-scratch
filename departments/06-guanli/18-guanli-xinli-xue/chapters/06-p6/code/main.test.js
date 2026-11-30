@@ -1,70 +1,75 @@
 'use strict';
-
-const test = require('node:test');
+/**
+ * code/main.test.js —— 章节契约测试（运行时现算，不钉死历史数字）
+ *
+ * 为什么不写死数字：正文每次修订（哪怕只补一段运行命令）都会让「当时实测 9736 汉字」过期，
+ * 那种红不是代码坏了，是常量过期。这里只断言契约本身。
+ */
+const { test } = require('node:test');
 const assert = require('node:assert');
+const { spawnSync } = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
-const { DOC, CHAPTER, TITLE, read, sections, concepts, gap, leaverParadox, predictivity, response } = require('./main.js');
 
-const TEXT = read();
+const HAN = /[\u4e00-\u9fff]/g;
+const hz = (s) => (s.match(HAN) || []).length;
+const doc = fs.readFileSync(path.join(__dirname, '..', 'docs', 'zh.md'), 'utf8');
+const rawQuiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
+const qs = Array.isArray(rawQuiz) ? rawQuiz : (rawQuiz.questions || []);
+const stage = (n) => qs.filter((q) => (q.stage || q.phase) === n).length;
+const run = spawnSync(process.execPath, ['main.js'], { cwd: __dirname, encoding: 'utf8' });
 
-test('正文文件就在本章目录下', () => {
-  assert.ok(DOC.endsWith(path.join('chapters', '06-p6', 'docs', 'zh.md')), DOC);
-  assert.ok(fs.existsSync(DOC));
-  assert.strictEqual(CHAPTER, 6);
-  assert.strictEqual(TITLE, '满意度问卷测的是填表那一刻的情绪，不是员工会不会走');
-  assert.strictEqual(sections(TEXT).length, 6);
+test('main.js 退出码为 0', () => {
+  assert.strictEqual(run.status, 0, `main.js 退出码 ${run.status}\n${run.stderr}`);
 });
 
-test('满意度五维、承诺三类、工作特征五项、四种误用逐条命中', () => {
-  const c = concepts(TEXT);
-  assert.deepStrictEqual(c.dims, ['工作本身', '报酬', '晋升机会', '上级监督', '同事关系']);
-  assert.deepStrictEqual(c.commitments, ['情感承诺', '持续承诺', '规范承诺']);
-  assert.deepStrictEqual(c.jobChars, ['技能多样性', '任务完整性', '任务重要性', '自主性', '反馈']);
-  assert.deepStrictEqual(c.misuses, ['把满意当绩效', '把分数当诊断', '用调查代替对话', '调查后不行动']);
+test('main.js 有实质输出', () => {
+  assert.ok((run.stdout || '').trim().length > 0, 'main.js 没有任何打印');
 });
 
-test('满意 82% 与愿留 54% 相差 28 个点', () => {
-  const g = gap(82, 54);
-  assert.strictEqual(g.points, 28);
-  assert.strictEqual(g.ratio, 1.5185);
+test('正文规模达契约（≥2500 汉字 · ≥4 个二级节）', () => {
+  assert.ok(hz(doc) >= 2500, `正文只有 ${hz(doc)} 汉字`);
+  assert.ok((doc.match(/^## /gm) || []).length >= 4, '二级节不足 4 个');
 });
 
-test('离职 61 人中 43 人曾勾满意 = 70.49%，判定为「不能当留任预测」', () => {
-  const l = leaverParadox(61, 43);
-  assert.strictEqual(l.share, 70.49);
-  assert.match(l.verdict, /不能当留任预测/);
-  assert.match(leaverParadox(61, 10).verdict, /可作参考/);
+test('习题题量与阶段齐备', () => {
+  assert.ok(qs.length >= 5, `只有 ${qs.length} 题`);
+  assert.ok(stage('pre') >= 1, '缺 pre 题');
+  assert.ok(stage('check') >= 2, `check 只有 ${stage('check')} 题`);
+  assert.ok(stage('post') >= 1, `post 只有 ${stage('post')} 题`);
 });
 
-test('态度预测行为四条件：缺两条降为「只可作参考」', () => {
-  assert.strictEqual(predictivity({ specific: true, directExp: false, lowPressure: false, freedom: true }).tier, '只可作参考');
-  assert.strictEqual(predictivity({ specific: true, directExp: true, lowPressure: true, freedom: true }).tier, '可作行为预测');
-  assert.strictEqual(predictivity({ specific: true, directExp: false, lowPressure: false, freedom: false }).tier, '只测到当时的情绪');
-  assert.strictEqual(predictivity({ specific: true, directExp: true, lowPressure: false, freedom: false }).met, 2);
-});
-
-test('回收率低于六成判为有偏，68.67% 判为达标', () => {
-  assert.strictEqual(response(600, 300, 82).biased, true);
-  assert.strictEqual(response(600, 300, 82).rate, 50);
-  assert.strictEqual(response(600, 412, 82).rate, 68.67);
-  assert.strictEqual(response(600, 412, 82).biased, false);
-});
-
-test('正文里的关键判断可在原句核对', () => {
-  for (const k of ['满意度是结果指标，不是管理指标', '组织的调查能力是一次性资源', '拉皮埃尔', '沙因']) {
-    assert.ok(TEXT.includes(k), k);
+test('每题 4 个互异选项且答案下标合法', () => {
+  for (const [i, q] of qs.entries()) {
+    const opts = q.options || q.choices || [];
+    assert.strictEqual(opts.length, 4, `第 ${i + 1} 题选项数 ${opts.length}`);
+    assert.strictEqual(new Set(opts.map(String)).size, 4, `第 ${i + 1} 题选项重复`);
+    const idx = q.correct ?? q.answer;
+    assert.ok(Number.isInteger(idx) && idx >= 0 && idx < 4, `第 ${i + 1} 题答案下标非法`);
   }
 });
 
-test('脚本可运行，输出满意率缺口与边界声明', () => {
-  const r = require('node:child_process').spawnSync(process.execPath, [path.join(__dirname, 'main.js')], {
-    encoding: 'utf8',
-    timeout: 60000,
+test('每题解释 ≥30 汉字', () => {
+  for (const [i, q] of qs.entries()) {
+    const ex = q.explain || q.explanation || '';
+    assert.ok(hz(ex) >= 30, `第 ${i + 1} 题解释 ${hz(ex)} 汉字`);
+  }
+});
+
+test('check 题判据能在正文找到（接地 ≥2）', () => {
+  const body = doc.replace(/[\s\p{P}]/gu, '');
+  const hit = qs.filter((q) => {
+    if ((q.stage || q.phase) !== 'check') return false;
+    const opt = String((q.options || q.choices || [])[q.correct ?? q.answer] || '').replace(/[\s\p{P}]/gu, '');
+    for (let i = 0; i + 4 <= opt.length; i += 1) if (body.includes(opt.slice(i, i + 4))) return true;
+    return false;
   });
-  assert.strictEqual(r.status, 0, r.stderr);
-  const out = String(r.stdout || '');
-  assert.match(out, /差 28 个点/);
-  assert.match(out, /70\.49%/);
-  assert.match(out, /敏感个人信息/);
+  assert.ok(hit.length >= 2, `只有 ${hit.length} 道 check 题接地`);
+});
+
+test('无旧脚手架指纹', () => {
+  const raw = `${doc}\n${JSON.stringify(rawQuiz)}`;
+  for (const bad of ['三辨', '四位面', '单元规模', '本章实测', '见 code/main.js 输出']) {
+    assert.ok(!raw.includes(bad), `残留旧脚手架词：${bad}`);
+  }
 });

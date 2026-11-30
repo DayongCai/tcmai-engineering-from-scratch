@@ -1,76 +1,75 @@
 'use strict';
-
-const test = require('node:test');
+/**
+ * code/main.test.js —— 章节契约测试（运行时现算，不钉死历史数字）
+ *
+ * 为什么不写死数字：正文每次修订（哪怕只补一段运行命令）都会让「当时实测 9736 汉字」过期，
+ * 那种红不是代码坏了，是常量过期。这里只断言契约本身。
+ */
+const { test } = require('node:test');
 const assert = require('node:assert');
+const { spawnSync } = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
-const { spawnSync } = require('node:child_process');
 
-const { DOC, SYNTAXES, HARD, loadDoc, sections, tables, blocks, audit } = require('./main.js');
+const HAN = /[\u4e00-\u9fff]/g;
+const hz = (s) => (s.match(HAN) || []).length;
+const doc = fs.readFileSync(path.join(__dirname, '..', 'docs', 'zh.md'), 'utf8');
+const rawQuiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
+const qs = Array.isArray(rawQuiz) ? rawQuiz : (rawQuiz.questions || []);
+const stage = (n) => qs.filter((q) => (q.stage || q.phase) === n).length;
+const run = spawnSync(process.execPath, ['main.js'], { cwd: __dirname, encoding: 'utf8' });
 
-test('正文存在且是补实过的（不是占位稿）', () => {
-  assert.ok(fs.existsSync(DOC), '正文文件缺失：' + DOC);
-  const md = loadDoc();
-  assert.ok((md.match(/[\u4e00-\u9fff]/g) || []).length > 2000, '汉字过少，疑似占位稿');
-  assert.ok(!/TODO|待补|占位稿/.test(md), '正文含占位标记');
+test('main.js 退出码为 0', () => {
+  assert.strictEqual(run.status, 0, `main.js 退出码 ${run.status}\n${run.stderr}`);
 });
 
-test('六个小节都在，末节是代价与边界', () => {
-  const heads = sections(loadDoc()).map((s) => s.heading);
-  assert.strictEqual(heads.length, 8, '应为一节章首 + 六个小节');
-  assert.match(heads[1], /病、证、症/);
-  assert.match(heads[heads.length - 1], /代价与边界/);
+test('main.js 有实质输出', () => {
+  assert.ok((run.stdout || '').trim().length > 0, 'main.js 没有任何打印');
 });
 
-test('四种判据句法在正文里都有定义，不是只提名字', () => {
-  const md = loadDoc();
-  const a = audit(md);
-  for (const k of SYNTAXES) {
-    assert.ok(a.syntaxCounts[k] >= 2, `${k} 出现次数过少：${a.syntaxCounts[k]}`);
-    assert.match(md, new RegExp(`${k}式`), `${k} 未写成「${k}式」`);
+test('正文规模达契约（≥2500 汉字 · ≥4 个二级节）', () => {
+  assert.ok(hz(doc) >= 2500, `正文只有 ${hz(doc)} 汉字`);
+  assert.ok((doc.match(/^## /gm) || []).length >= 4, '二级节不足 4 个');
+});
+
+test('习题题量与阶段齐备', () => {
+  assert.ok(qs.length >= 5, `只有 ${qs.length} 题`);
+  assert.ok(stage('pre') >= 1, '缺 pre 题');
+  assert.ok(stage('check') >= 3, `check 只有 ${stage('check')} 题`);
+  assert.ok(stage('post') >= 2, `post 只有 ${stage('post')} 题`);
+});
+
+test('每题 4 个互异选项且答案下标合法', () => {
+  for (const [i, q] of qs.entries()) {
+    const opts = q.options || q.choices || [];
+    assert.strictEqual(opts.length, 4, `第 ${i + 1} 题选项数 ${opts.length}`);
+    assert.strictEqual(new Set(opts.map(String)).size, 4, `第 ${i + 1} 题选项重复`);
+    const idx = q.correct ?? q.answer;
+    assert.ok(Number.isInteger(idx) && idx >= 0 && idx < 4, `第 ${i + 1} 题答案下标非法`);
   }
-  assert.strictEqual(a.syntaxTableRows, 4, '句法表应给出四条');
-  assert.strictEqual(a.syntaxesWithFailure, 4, '句法表应逐条写明典型失效');
 });
 
-test('三条硬判据写在同一节里，且各带处置办法', () => {
-  const md = loadDoc();
-  const a = audit(md);
-  for (const k of HARD) assert.ok(a.hardCounts[k] >= 2, `${k} 在该节内出现不足`);
-  const t = tables(md).find((x) => x.header.join('').includes('检验方法'));
-  assert.ok(t, '缺「检验方法」表');
-  assert.strictEqual(t.rows.length, 3, '三条硬判据应各占一行');
-  for (const row of t.rows) assert.ok(row[1] && row[2], '每行都要有检验方法与处置');
-});
-
-test('示例证记录把判据句法保住了：required / scored / excluded_by 分列', () => {
-  const a = audit();
-  assert.strictEqual(a.recordError, '', '示例 JSON 无法解析');
-  assert.deepStrictEqual(a.criteriaKeys.sort(), ['excluded_by', 'required', 'scored']);
-  assert.strictEqual(a.split, true, 'required 与 scored 不能共用同一个数组');
-  assert.strictEqual(a.evidenceState, 'sufficient');
-});
-
-test('体检结论无缺口', () => {
-  const a = audit();
-  assert.deepStrictEqual(a.missing, [], '仍有缺口：' + a.missing.join('；'));
-});
-
-test('统计口径现算：次数等于正文重数', () => {
-  const md = loadDoc();
-  const a = audit(md);
-  for (const k of SYNTAXES) {
-    assert.strictEqual(a.syntaxCounts[k], (md.match(new RegExp(k, 'g')) || []).length);
+test('每题解释 ≥30 汉字', () => {
+  for (const [i, q] of qs.entries()) {
+    const ex = q.explain || q.explanation || '';
+    assert.ok(hz(ex) >= 30, `第 ${i + 1} 题解释 ${hz(ex)} 汉字`);
   }
-  assert.ok(blocks(md, 'json').length >= 1, '示例 JSON 代码块缺失');
 });
 
-test('脚本可运行，输出含体检结论与边界声明', () => {
-  const r = spawnSync(process.execPath, [path.join(__dirname, 'main.js')], { encoding: 'utf8', timeout: 60000 });
-  assert.strictEqual(r.status, 0, r.stderr);
-  const out = String(r.stdout || '');
-  assert.match(out, /判据句法/);
-  assert.match(out, /缺口 0 处/);
-  assert.match(out, /不构成诊断或治疗建议/);
-  assert.doesNotMatch(out, /模型(准确|F1|AUC)/, '不应出现模型跑分');
+test('check 题判据能在正文找到（接地 ≥2）', () => {
+  const body = doc.replace(/[\s\p{P}]/gu, '');
+  const hit = qs.filter((q) => {
+    if ((q.stage || q.phase) !== 'check') return false;
+    const opt = String((q.options || q.choices || [])[q.correct ?? q.answer] || '').replace(/[\s\p{P}]/gu, '');
+    for (let i = 0; i + 4 <= opt.length; i += 1) if (body.includes(opt.slice(i, i + 4))) return true;
+    return false;
+  });
+  assert.ok(hit.length >= 2, `只有 ${hit.length} 道 check 题接地`);
+});
+
+test('无旧脚手架指纹', () => {
+  const raw = `${doc}\n${JSON.stringify(rawQuiz)}`;
+  for (const bad of ['三辨', '四位面', '单元规模', '本章实测', '见 code/main.js 输出']) {
+    assert.ok(!raw.includes(bad), `残留旧脚手架词：${bad}`);
+  }
 });
