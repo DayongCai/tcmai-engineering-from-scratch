@@ -63,6 +63,15 @@ jobs:
       - name: 底本别名表与单元层对齐
         run: python3 scripts/build_subject_alias.py --check
 
+      # 底本单元层：units.json 是否与 底本.json / 母本工作簿一致。
+      # 这一层此前**没有任何 CI 守卫**（只在本地 npm run check 里跑），
+      # 与别名表同一个盲区。build_xlsx_units.py 在无母本时按已落盘的 底本.json 校验。
+      - name: 底本单元层（工作簿 → units）
+        run: |
+          python3 scripts/build_classics_units.py --check
+          python3 scripts/build_textbook_units.py --check
+          python3 scripts/build_xlsx_units.py --slug 02-yi-gu-wen --check
+
       - name: 学习路径校验
         run: node tests/test_learning_paths.js
 

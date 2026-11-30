@@ -1,5 +1,22 @@
 # 变更日志
 
+### 医古文补底本层 + 底本单元校验首次进 CI
+
+A 类缺底本 5 门里，医古文先打样（章节最独立、母本最干净）。
+
+- **新增 `scripts/build_xlsx_units.py`**：`qhzy-*.xlsx` 的 5 列工作簿（章|节|小节|段|内容）
+  → `底本.json` + `units.json` + `底本.md`。一小节一单元，locator 写「教材·第N章·1.1.1」，
+  可逐字回查工作簿；`段` 列按「首位＝条目序号、后续位＝条目第几行」解析，正文一字不改写。
+- **踩到一个会静默吃掉 9 章的坑**：元数据 sheet 用 `startswith('0')` 过滤，把
+  「01 医古文概论与学习门径」这类正文章一起杀了 —— 解析结果只剩 3 章。改成 `^0[^\d]`
+  后拿到 12 章 / 23 节 / 47 单元 / 132,295 汉字。
+- **`--check` 双模式**：本地给 `--xlsx` 走全链路；CI 上没有 `E:\textbooks`，省略 `--xlsx`
+  就按已提交的 `底本.json` 重算 units 做比对。两种模式实测都 exit 0。
+- **底本单元校验第一次进 CI**（audit job）：`build_classics_units` / `build_textbook_units` /
+  `build_xlsx_units` 三道 `--check`。此前这些只在本地 `npm run check` 里跑，CI 完全没有守卫 ——
+  与别名表是同一个盲区。
+- **覆盖 155 → 156/189**（own 109 / alias 47 / unmatched 33）。
+
 ### 别名表纳入门禁 + 修正漂移（底本层覆盖 152/189）
 
 `standards/subject-alias.json`（课程 slug → standards 底本目录）一直没有 `--check`：
