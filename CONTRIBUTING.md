@@ -302,8 +302,8 @@ curl -s -H "Authorization: Bearer ***" \
   https://api.github.com/repos/DayongCai/tcmai-engineering-from-scratch/rules/branches/main
 ```
 
-**`chapters`（逐章代码）为什么还没设成必需**：它现在仍是红的 —— 2169 章里 534 章未过，
-属于「H1 标题钉值」「每节最短字数与新增『资料来源』一节冲突」「关键词命中」这几类，
+**`chapters`（逐章代码）为什么还没设成必需**：它现在仍是红的 —— CI 实测 13015 个子测试里 **540 条**未过
+（修前 1108 条），剩下的是「H1 标题钉值」「每节最短字数与新增『资料来源』一节冲突」「关键词命中」这几类，
 需要逐类判断（不是体量数字，不能自动抹平）。把一条长期红的检查设成必需，等于把 PR 永久锁死。
 修绿之后，把它加进 `required_status_checks`：
 
