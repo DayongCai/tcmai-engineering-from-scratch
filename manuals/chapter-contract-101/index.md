@@ -264,7 +264,7 @@ fix(<dept-NN>/<subject-MM>/<chapter-slug>): <改了什么>
 
 ### 8.3 PR 上会发生什么
 
-main 分支有 ruleset：7 项必需检查（整洁度 / 审计 / 站点 / 证候 / 教材 / 讲稿 / 手册）+ 必须走 PR
+main 分支有 ruleset：8 项必需检查（整洁度 / 审计 / 章节 / 站点 / 证候 / 教材 / 讲稿 / 手册）+ 必须走 PR
 （`Changes must be made through a pull request.`）。
 PR 一开，`hygiene` 会在几秒内先出结果——它只查根目录与生成物目录，
 **「有没有把临时文件带进来」这一步几秒就知道**；内容审计与章节门随后并行跑。

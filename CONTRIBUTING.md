@@ -289,12 +289,12 @@ CI 门（`.github/workflows/curriculum.yml`）：
 
 ### main 分支保护（GitHub Ruleset `28364688`）
 
-规则集 `main：CI 必需检查（整洁度 + 审计 + 站点 + 证候 + 教材 + 讲稿 + 手册）` 已生效，作用于默认分支：
+规则集 `main：CI 必需检查（整洁度 + 审计 + 章节 + 站点 + 证候 + 教材 + 讲稿 + 手册）` 已生效，作用于默认分支：
 
 | 规则 | 效果 |
 |---|---|
-| `required_status_checks` | 合并 PR 前必须通过 7 项：`仓库整洁度（根目录 + dist/）`、`课程审计（结构 + 契约）`、`tcmP 站点构建与生成物校验`、`证候辞典：数据 / 编码器 / 接口 / 百姓页`、`textbooks 教材汇总与事实校核`、`tcmP 讲稿与幻灯片（不含成片）`、`工程手册（命令块与实跑一致）` |
-| `pull_request` | 改动 main 必须走 PR（`required_approving_review_count: 0`：不需人工批准，但要过上面七道检查） |
+| `required_status_checks` | 合并 PR 前必须通过 8 项：`仓库整洁度（根目录 + dist/）`、`课程审计（结构 + 契约）`、`章节代码可执行性`、`tcmP 站点构建与生成物校验`、`证候辞典：数据 / 编码器 / 接口 / 百姓页`、`textbooks 教材汇总与事实校核`、`tcmP 讲稿与幻灯片（不含成片）`、`工程手册（命令块与实跑一致）` |
+| `pull_request` | 改动 main 必须走 PR（`required_approving_review_count: 0`：不需人工批准，但要过上面八道检查） |
 | `deletion` | 禁止删除 `main` |
 | `non_fast_forward` | 禁止强推 / 重写历史 |
 | bypass | 仓库管理员（`DayongCai`）可直推 —— 保留一条应急通道，日常仍建议走 PR |
@@ -306,19 +306,18 @@ curl -s -H "Authorization: Bearer ***" \
   https://api.github.com/repos/DayongCai/tcmai-engineering-from-scratch/rules/branches/main
 ```
 
-**`chapters`（逐章代码）为什么还没设成必需**：它现在仍是红的 —— CI 实测 13015 个子测试里 **540 条**未过
-（修前 1108 条），剩下的是「H1 标题钉值」「每节最短字数与新增『资料来源』一节冲突」「关键词命中」这几类，
-需要逐类判断（不是体量数字，不能自动抹平）。把一条长期红的检查设成必需，等于把 PR 永久锁死。
-修绿之后，把它加进 `required_status_checks`：
+**`chapters`（逐章代码）已成必需（第 8 项）**：2026-11-30 它在 CI 上转绿 ——
+13015 个子测试全过。这条检查曾经是唯一的长期阻断项（1108 → 540 → 448 条未过），
+逐类收敛的过程是：体量钉值交给 `scripts/repin_chapter_tests.js` 重钉、
+两门管理实践课（25/26，没有 `units.json` 的手册线设计）按 `main.js` 的真实出口重写契约、
+章题与 `sections` 快照随正文同步。
 
-```bash
-curl -s -X PUT -H "Authorization: Bearer ***" -H "Accept: application/vnd.github+json" \
-  https://api.github.com/repos/DayongCai/tcmai-engineering-from-scratch/rulesets/28364688 \
-  -d '{"rules":[ … 现有 rules 原样带上，在 required_status_checks 里追加 {"context":"章节代码可执行性"} … ]}'
-```
+把它设成必需的前提正是它已经绿了 —— **把一条长期红的检查设成必需，等于把 PR 永久锁死**。
+现在八项必需检查全部可过，`pull_request` 规则才真正起到「防回归」的作用而不是「防提交」。
 
-> 另注：`pull_request` 规则开启后，`rebuild-artifacts`（仅 main）用 `GITHUB_TOKEN` 直推生成物会被挡下；
-> 由于管理员 bypass 只覆盖人，不覆盖 Actions，这条自愈任务需要换成 PAT secret 或改成「开 PR」才真正可用。
+> 自愈链：`rebuild-artifacts`（仅 main）用 `GITHUB_TOKEN` 直推生成物会被 `pull_request` 规则挡下
+> （管理员 bypass 只覆盖人，不覆盖 Actions）。现改用细粒度 PAT secret `TCM_PUSH_TOKEN` 推送，
+> 已实测跑通（`03aa7476b chore(build): 重建生成物 [skip ci]`）。
 
 ---
 
