@@ -48,6 +48,9 @@ SRC_DIR = os.path.join(OUT_DIR, 'sources')
 SRC_NAME = 'qhzy-黄帝内经(通读注释版).xlsx'
 
 CANDIDATES = [
+    # 归档件优先：CI（ubuntu-latest）只有仓库，没有 Desktop/F:/E: 的母本，
+    # 少了这一条，10 章内经选读代码在 CI 里必然 ENOENT。
+    os.path.join(SRC_DIR, SRC_NAME),
     r'F:\textbooks\qhzy-黄帝内经(通读注释版).xlsx',
     r'E:\textbooks\qhzy-黄帝内经(通读注释版).xlsx',
     os.path.join(os.path.expanduser('~'), 'Desktop', 'textbooks', SRC_NAME),
@@ -263,7 +266,10 @@ def build():
     ben = {
         'book': BOOK,
         'source': {
-            'path': src,
+            # 从归档件读时记相对路径，不记本机绝对路径：否则同一份底本在不同机器上
+            # 生成的 units.json 会差一行，`npm run check` 逐字比对过不了。
+            'path': f'standards/neijing-xuandu/sources/{SRC_NAME}'
+                    if os.path.abspath(src).startswith(os.path.abspath(SRC_DIR)) else src,
             'archive': f'standards/neijing-xuandu/sources/{SRC_NAME}',
             'sha256': sha,
             'bytes': os.path.getsize(src),

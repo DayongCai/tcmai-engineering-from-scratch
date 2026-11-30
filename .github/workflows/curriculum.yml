@@ -80,6 +80,17 @@ jobs:
         with:
           node-version: '20'
       - run: node scripts/build_catalog.js
+      # 内经选读 10 章代码要读 standards/materials/neijing-quanwen/content.json，
+      # 而该文件按 .gitignore 是生成物（不入库）——不进 CI 就会 ENOENT。
+      # 母本的归档件 standards/neijing-xuandu/sources/*.xlsx 是入库的，可据此重建。
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 重建内经全文语料（生成物，不入库）
+        run: |
+          python -m pip install --quiet openpyxl
+          python scripts/build_neijing_text.py
+          ls -la standards/materials/neijing-quanwen/content.json
       - name: 逐章运行 main.js 与单元测试
         run: node tests/test_chapter_code.js
 
