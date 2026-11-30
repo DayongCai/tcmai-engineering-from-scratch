@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>教材底本 101 · 中医药 · 从零工程 | tcmai-engineering-from-scratch</title>
+<meta name="description" content="standards/ 那一层：数据从哪来，改了什么要重跑什么"/>
+<meta name="color-scheme" content="light"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body data-page="manual-textbook-standards-101">
+<header class="site-header"><div class="inner">
+  <div class="brand"><span class="zh">中医药 · 从零工程</span><span class="en">tcmai / from scratch</span></div>
+  <nav class="site-nav">
+    <a href="index.html" >总览</a><a href="catalog.html" >课程目录</a><a href="roadmap.html" >进度</a><a href="paths.html" >学习路径</a><a href="glossary.html" >术语表</a><a href="semtensor.html" >语义张量</a><a href="books.html" >教材</a><a href="manuals.html" >手册</a><a href="zhenghou.html" >证候辞典</a><a href="about.html" >关于</a>
+  </nav>
+</div></header>
+<style>
+.manual-lead{max-width:720px}
+.manual-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:18px 0;background:#fff}
+.manual-card h2{margin:0 0 4px}
+.manual-card .ver{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:10px}
+.manual-card .parts{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.manual-card .parts span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted)}
+.manual-card .acts{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-top:10px}
+.manual-doc{max-width:820px}
+.manual-doc .doc-ver{font-family:var(--mono);font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:22px}
+.manual-doc pre{background:#1f1d19;color:#f3efe4;padding:14px 16px;border-radius:8px;overflow:auto;font-size:13px;line-height:1.6}
+.manual-doc code{font-family:var(--mono)}
+.manual-doc h2{margin-top:38px;border-top:1px solid var(--line);padding-top:20px}
+.manual-doc h3{margin-top:26px}
+.manual-doc table{border-collapse:collapse;width:100%;font-size:14px}
+.manual-doc th,.manual-doc td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+</style>
+<main>
+<div class="manual-doc">
+<p><a href="manuals.html">← 全部手册</a></p>
+<h1>教材底本 101</h1>
+<p class="muted">standards/ 那一层：数据从哪来，改了什么要重跑什么</p>
+<p class="doc-ver">standards/ 底本层 + sources/ 原件 + data/handbook 手册线 · v1.44.0 · ebd69402b · 2026-11-30 · 2026.11 · 8 parts · 4 sections · 2 captured</p>
+<h1 id="教材底本-101">教材底本 101</h1>
+<p>前两本讲「门怎么判」和「人怎么交」，这本讲<strong>数据从哪来</strong>：<code>standards/</code> 那一层里，哪些是母本教材派生的、
+哪些是正文自算的、哪些是共享数据；<code>units.json</code> 与 <code>底本.json</code> 各记什么；改了底本要跑哪四道校验。</p>
+<p>这一层是全仓最容易看晕的地方：216 个目录里既有 205 门课的底本，也混着 ICD-11 快照说明、
+语义张量键、证候辞典数据、中药共享库。它也不是「一份数据」，而是<strong>四种角色的混合体</strong>。</p>
+<h2 id="一-这一层是什么">一、这一层是什么</h2>
+<h3 id="1-1-四个角色共存于-standards">1.1 四个角色共存于 <code>standards/</code></h3>
+<div class="table-wrap"><table><thead><tr><th>角色</th><th>例子</th><th>特征</th></tr></thead><tbody><tr><td>课程底本</td><td><code>standards/24-zhongyi-jiankang-guanli/units.json</code></td><td>一门课一套，单元带出处与汉字数</td></tr><tr><td>共享数据</td><td><code>standards/zhongyao/{drugs,gates,pairing}.json</code></td><td>跨课共用，有 <code>底本.json</code> 但没有 <code>units.json</code></td></tr><tr><td>外源索引</td><td><code>standards/external-books/</code></td><td>外部书目的检索与摘录</td></tr><tr><td>服务定义</td><td><code>standards/icd11/</code>、<code>standards/semtensor/</code></td><td>检索栈与嵌入层，不是课程内容</td></tr></tbody></table></div>
+<p>所以「standards 里有多少数据」这个问题，得先问是哪个角色——这正是报表脚本存在的原因。</p>
+<h3 id="1-2-一张报表看清现状">1.2 一张报表看清现状</h3>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">standards/ 底本层：216 个课程目录
+  有 units.json   203 门
+  有 底本.json     84 门
+  materials        19 套
+  单元合计       21,749 条
+  汉字合计    36,578,806
+  无 units.json    13 个（01-zhongyi-jichu-lilun、02-yi-gu-wen、03-zhongguo-yixue-shi、25-guanli-shixi-shijian、26-guanli-biye-sheji、endpoints、external-books、icd11、knowledge-structure、leijing-tuyi、semtensor、zhenghou-cidian、zhongyao）
+                  —— 多为无母本课程（正文自写/手册线）或共享数据目录（zhongyao 有底本无 units）</code></pre></div>
+<p>读法：<code>有 units.json</code> 的课数是底本层的主干；<code>底本.json</code> 只 84 门有，因为它是<strong>骨架摘要</strong>，
+不是每门课都需要（见第四节）；<code>materials</code> 是外源语料库（见第六节）。</p>
+<h2 id="二-units-json-一个单元长什么样">二、units.json：一个单元长什么样</h2>
+<h3 id="2-1-顶层-一门课的底本摘要">2.1 顶层：一门课的底本摘要</h3>
+<div class="codeblock"><div class="codeblock-lang">json</div><pre><code class="lang-json">{
+  &quot;subject&quot;: &quot;24-zhongyi-jiankang-guanli&quot;,
+  &quot;title&quot;: &quot;中医健康管理学&quot;,
+  &quot;views&quot;:   { &quot;制度与规则&quot;: [&quot;制度&quot;,&quot;政策&quot;,&quot;法规&quot;,&quot;规定&quot;,&quot;标准&quot;,&quot;职责&quot;], &quot;…&quot;: [] },
+  &quot;levels&quot;:  { &quot;理论与辨识&quot;: [1,2,3,4], &quot;干预&quot;: [5,6,7,8,9], &quot;…&quot;: [] },
+  &quot;source&quot;:  { &quot;kind&quot;: &quot;textbook&quot;, &quot;file&quot;: &quot;qhzy-中医健康管理.xlsx&quot;, &quot;sheetCount&quot;: 18, &quot;groups&quot;: [[1],[2]] },
+  &quot;counts&quot;:  { &quot;chapters&quot;: 18, &quot;units&quot;: 198, &quot;hanzi&quot;: 297188 },
+  &quot;units&quot;:   [ … ],
+  &quot;chapters&quot;:[ … ]
+}</code></pre></div>
+<p>三个字段值得单独说：</p>
+<ul><li><strong><code>views</code> / <code>levels</code></strong> 是这门课的「三辨」与「教学位面」骨架。章节里的统计（主导一辨、主导位面）</li></ul>
+<p>  都从这两个字典取键，所以它们是<strong>契约</strong>：改键名会让下游统计全变。</p>
+<ul><li><strong><code>source</code></strong> 记录这份底本从哪来。形态不统一是历史事实——<code>kind: textbook</code> 是从母本 xlsx 派生，</li></ul>
+<p>  <code>kind: synthesized</code> 是正文自算后合成的，也有的直接是一句中文说明。手册不粉饰这一点。</p>
+<ul><li><strong><code>counts</code></strong> 是派生器写进去的现算值。报表脚本直接取它，不重算正文——避免与派生器口径打架。</li></ul>
+<h3 id="2-2-单元-带出处的一节">2.2 单元：带出处的一节</h3>
+<div class="codeblock"><div class="codeblock-lang">json</div><pre><code class="lang-json">{
+  &quot;chapter&quot;: &quot;3&quot;, &quot;chapterTitle&quot;: &quot;…&quot;, &quot;sub&quot;: &quot;3.2&quot;, &quot;sec&quot;: &quot;3.2.1 …&quot;, &quot;secNo&quot;: &quot;3.2&quot;,
+  &quot;title&quot;: &quot;3.2.1 …&quot;, &quot;locator&quot;: &quot;教材·第3章·3.2&quot;, &quot;source&quot;: &quot;qhzy-….xlsx:第3章·3.2&quot;,
+  &quot;body&quot;: &quot;…正文…&quot;, &quot;brief&quot;: &quot;…摘要…&quot;, &quot;hanzi&quot;: 1234,
+  &quot;segments&quot;: [ … ], &quot;measure&quot;: { … }, &quot;prose&quot;: { … }
+}</code></pre></div>
+<p><code>body</code> 是逐字原文（底本层的证据），<code>hanzi</code> 与 <code>segments</code> 是派生物，<code>locator</code> / <code>source</code> 是可追溯的坐标。
+<strong>底本层保留原著署名</strong>（主编/版次/ISBN）——那是「逐字可查」的依据，去名脚本不得越过这一层
+（<code>check_anon_names</code> 有反向守卫，见《门禁 101》4.2）。</p>
+<h2 id="三-三种来源-三种派生器">三、三种来源，三种派生器</h2>
+<div class="table-wrap"><table><thead><tr><th>来源</th><th>派生器</th><th>底本特征</th></tr></thead><tbody><tr><td>母本教材 xlsx</td><td><code>python scripts/build_textbook_units.py</code></td><td><code>source.kind = textbook</code>，坐标指向 xlsx 的章·节</td></tr><tr><td>正文自算</td><td>各课的 <code>scratch/mk_units_from_docs.py</code> 类脚本</td><td><code>底本.json</code> 的 <code>note</code> 写「无独立母本，底本即课程正文」</td></tr><tr><td>外源语料</td><td><code>python scripts/build_kouqiang_sources.py</code> 等</td><td><code>standards/materials/**</code>，与 units 分开</td></tr></tbody></table></div>
+<p>三种都走同一个模式：<strong>派生器 + <code>--check</code> 幂等</strong>。改了什么就重跑什么，
+<code>--check</code> 发现磁盘与重算结果不一致就红。这条规矩让「底本」不是一份静态快照，而是可重建的产物。</p>
+<p>另有三门经典课（素问/灵枢、伤寒论、金匮要略）走 <code>build_classics_units.py</code> 与专门的全文派生器，
+它们的单元粒度是「篇」而不是「节」——因为经典本来就按篇分。</p>
+<h2 id="四-底本-json-骨架与出处">四、底本.json：骨架与出处</h2>
+<p><code>底本.json</code> 是<strong>轻量骨架</strong>：不存单元正文，只记这门课的章、每章单元数与汉字数，外加来源。</p>
+<div class="codeblock"><div class="codeblock-lang">json</div><pre><code class="lang-json">{
+  &quot;$generated&quot;: &quot;python scratch/mk_units_from_docs.py&quot;,
+  &quot;note&quot;: &quot;无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。&quot;,
+  &quot;source&quot;: { &quot;type&quot;: &quot;派生&quot;, &quot;from&quot;: &quot;departments/…/chapters/*/docs/zh.md&quot; },
+  &quot;counts&quot;: { &quot;chapters&quot;: 8, &quot;units&quot;: 41, &quot;hanzi&quot;: 17637 },
+  &quot;chapters&quot;: [ { &quot;no&quot;: 1, &quot;title&quot;: &quot;…&quot;, &quot;units&quot;: 4, &quot;hanzi&quot;: 2176 } ]
+}</code></pre></div>
+<p><code>$generated</code> 是它的关键字段：<strong>记着哪个脚本生成的</strong>。看到这个字段就知道该跑什么来重建，
+不用去猜。「哪门课有底本、哪门没有」不构成缺陷——骨架只在需要「先看规模再进正文」的场合才有用。</p>
+<h2 id="五-母本-xlsx-与-sources">五、母本 xlsx 与 <code>sources/</code></h2>
+<p>母本原件放在 <code>sources/</code>，<strong>文件名必须保持来源原样</strong>（<code>qhzy-黄帝内经(通读注释版).xlsx</code> 这类），
+因为出处用 sha256 对账，改一个字符就对不上。这也是根目录整洁度门为什么对 <code>sources/**</code> 放宽半角括号。</p>
+<p>一个外源语料库目录长这样：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">standards/materials/&lt;库&gt;/
+  source-map.json        指纹：源文件 + sha256 + 切分规则
+  sources/               可再生的中间件（按需保留）
+  &lt;标题&gt;.md              人读全本（交付物）
+  content.json           纯派生（几十 MB，gitignore，可由源重跑）</code></pre></div>
+<p><code>content.json</code> 不入库的理由写得很直白：它是<strong>纯派生</strong>，重跑一次就有；入库只会让仓库变胖且永远过时。</p>
+<h2 id="六-外源语料-19-套-materials">六、外源语料：19 套 materials</h2>
+<p><code>standards/materials/</code> 现在有 19 套（陈瑞春讲稿、伤寒、音频转写等）。它们与课程底本的区别是：
+底本是「一门课照着一本教材」，语料是「一批材料供多门课引用」。所以它们没有 <code>units.json</code>，
+只有 <code>source-map.json</code> + 人读全本 + 摘录。</p>
+<p>引用关系由 <code>data/external-refs.json</code> 与各课的 <code>doc-config.json</code> 记录，<code>check_source_paths</code> 守
+「路径形态正确、无重复前缀」。</p>
+<h2 id="七-手册线-18-门-130-章">七、手册线：18 门 130 章</h2>
+<p>有 18 门课（轮转、毕设、实践、handbook）不走母本派生，而是走<strong>手册线</strong>：
+数据在 <code>data/handbook/&amp;lt;dept&amp;gt;__&amp;lt;subject&amp;gt;.json</code>，由 <code>scripts/build_handbook_textbooks.js</code> 生成
+<code>handbook-v1</code> 结构的教材章（H.1–H.7 七节 + 步骤/清单/失效/考核/模板）。</p>
+<p>这条线有独立的契约与校验：</p>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">═══ 操作型章契约（handbook-v1）═══
+
+  ✅ 18 门 / 130 章全部满足 handbook-v1
+  ✅ 结构：H.1–H.7 七节齐全 · 步骤 ≥4 · 清单 ≥6 · 失效 ≥3 · 考核 ≥3 · 模板 ≥4 字段
+  ✅ 篇幅与声明：每章 ≥400 汉字，且带免责/边界声明
+  ✅ 契约一致：18 门 meta.json 的 textbook.contract = handbook-v1</code></pre></div>
+<p><strong>不要用通用教材生成器覆盖手册线的产物</strong>——两者结构不同（通用线是 MOTTO/PROBLEM/CONCEPT，
+手册线是 H.1–H.7），覆盖会直接让 <code>check_handbook_contract</code> 红。</p>
+<h2 id="八-改了底本要跑什么">八、改了底本要跑什么</h2>
+<div class="table-wrap"><table><thead><tr><th>我改了什么</th><th>必须跑</th></tr></thead><tbody><tr><td>母本 xlsx（换版、补页）</td><td><code>python scripts/build_textbook_units.py</code> → <code>--check</code> → <code>npm run check</code></td></tr><tr><td>经典课底本（素问/伤寒/金匮）</td><td>对应 <code>build_*_units.py</code> 的 <code>--check</code>；再跑 <code>tests/test_*_text.js</code></td></tr><tr><td><code>data/handbook/*.json</code></td><td><code>node scripts/build_handbook_textbooks.js</code> → <code>check_handbook_contract.js</code></td></tr><tr><td>外源语料</td><td><code>python scripts/import_materials.js</code> 或对应 <code>build_*_sources.py --check</code></td></tr><tr><td>任何底本改动</td><td><code>python scripts/build_textbook_chain.py --check</code>（台账：学科/章/视频对齐）与 <code>npm run check</code></td></tr></tbody></table></div>
+<p>最后一行是总账：<code>build_textbook_chain.py --check</code> 一旦红，说明底本、章节、视频三者的数量关系断了，
+它比任何单课的 <code>--check</code> 都先告诉你「整个链条不再自洽」。</p>
+<hr/>
+<p class="muted">重出这本手册的命令块：<code>node manuals/textbook-standards-101/capture.js</code>
+（加 <code>--check</code> 只比对，加 <code>--write</code> 重出）</p>
+</div>
+</main>
+<footer class="site-footer"><div class="inner">
+  <div>© 2026 tcmai-engineering-from-scratch · MIT</div>
+  <div><a href="../README.md">README</a> · <a href="../CONTRIBUTING.md">贡献手册</a> · <a href="../ROADMAP.md">ROADMAP</a></div>
+  <div class="small">教育用途，不构成临床诊疗建议。</div>
+</div></footer>
+</body>
+</html>

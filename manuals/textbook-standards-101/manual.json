@@ -1,0 +1,71 @@
+{
+  "id": "textbook-standards-101",
+  "title": "教材底本 101",
+  "subtitle": "standards/ 那一层：数据从哪来，改了什么要重跑什么",
+  "blurb": "216 个目录里混着课程底本、共享数据、外源语料与服务定义。这本讲清 units.json 与 底本.json 各记什么、三种派生器怎么分工、手册线为什么不能覆盖。",
+  "edition": "2026.11",
+  "scope": "standards/ 底本层 + sources/ 原件 + data/handbook 手册线",
+  "parts": [
+    {
+      "title": "这一层是什么",
+      "items": [
+        "四个角色共存",
+        "一张报表现状"
+      ]
+    },
+    {
+      "title": "units.json：一个单元长什么样",
+      "items": [
+        "顶层字段",
+        "单元条目与坐标"
+      ]
+    },
+    {
+      "title": "三种来源，三种派生器",
+      "items": [
+        "母本 xlsx",
+        "正文自算",
+        "经典课按篇"
+      ]
+    },
+    {
+      "title": "底本.json：骨架与出处",
+      "items": [
+        "$generated 记脚本",
+        "为什么只有 84 门有"
+      ]
+    },
+    {
+      "title": "母本 xlsx 与 sources/",
+      "items": [
+        "文件名保持来源原样",
+        "content.json 为何不入库"
+      ]
+    },
+    {
+      "title": "外源语料：19 套 materials",
+      "items": [
+        "与课程底本的分工",
+        "引用由谁记录"
+      ]
+    },
+    {
+      "title": "手册线：18 门 130 章",
+      "items": [
+        "handbook 数据与生成器",
+        "不要用通用生成器覆盖"
+      ]
+    },
+    {
+      "title": "改了底本要跑什么",
+      "items": [
+        "五类改动对应命令",
+        "总账 chain --check"
+      ]
+    }
+  ],
+  "capture": "node manuals/textbook-standards-101/capture.js",
+  "captured_at": "2026-11-30",
+  "captured_commit": "ebd69402b",
+  "captured_version": "1.44.0"
+}

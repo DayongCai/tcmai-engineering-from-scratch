@@ -37,6 +37,7 @@ manuals/<slug>/
 |---|---|---|---|
 | `gates-101` | 门禁 101 | 一道门怎么判、红了怎么读 | 4 |
 | `chapter-contract-101` | 章节契约 101 | 一章怎么交：六个文件各自要满足什么 | 3 |
+| `textbook-standards-101` | 教材底本 101 | 数据从哪来：units.json / 底本.json / 三种派生器 / 手册线 | 2 |
 
 新增一本不需要改 CI 或 `package.json`：`scripts/check_manuals.js` 会遍历 `manuals/*/capture.js`，
 `scripts/build_manuals.js` 会遍历 `manuals/*/manual.json`。
