@@ -1,5 +1,23 @@
 # 变更日志
 
+### 别名表纳入门禁 + 修正漂移（底本层覆盖 152/189）
+
+`standards/subject-alias.json`（课程 slug → standards 底本目录）一直没有 `--check`：
+生成器 `build_subject_alias.py` 存在，但没人守它，表与数据就此悄悄脱钩。
+
+- **漂移实况**：`--check` 首次跑就红。重算后 1 条指向变了
+  （`05-zhongyi-zhishi-tupu`：`zhongyi-zhishishu` → `knowledge-tree`；后者 98 单元 10 章，
+  章题与课程章更贴合），stats 由 `unmatched 45` 变 `37`。
+- **加入 `npm run check`**：`python scripts/build_subject_alias.py --check` 接在
+  `build_textbook_chain.py --check` 之后，别名表与单元层同受守。
+- **覆盖率口径澄清**（本次审计最值钱的一条）：底本层实际覆盖 **152/189**，
+  而不是按「`standards/<slug>/units.json` 存在」估出的 80。差额来自两条被漏掉的路径 ——
+  **bare 名**（`09-wenbing-xue` → `standards/wenbing-xue/`，72 门）与**别名**（44 门）。
+  只查 slug 会低估近一半，任何「还差 109 门」的结论都是这个 bug 造出来的。
+
+未匹配 37 门 = 手册线/轮转/毕设（设计上无教材底本）+ 少数有母本待补的课（医古文、
+伤寒论、温病学、中医各家学说、方剂学、药事管理学等，母本 xlsx 已在本地）。
+
 ### 手册 PDF 定落点 + 过期检测（manifest 指纹）
 
 决定了：**手册与书的 PDF 分开放**。手册跟代码同版本，留在 `site/manuals-pdf/` 随 Pages 下载；

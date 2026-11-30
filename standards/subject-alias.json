@@ -172,7 +172,7 @@
    "evidence": "书名「中医临床护理学」对课程名「中医临床护理学」"
   },
   "05-zhongyi-zhishi-tupu": {
-   "units": "zhongyi-zhishishu",
+   "units": "knowledge-tree",
    "evidence": "书名「中医知识树」对课程名「中医知识树」"
   },
   "12-yaoli-xue": {
@@ -182,7 +182,7 @@
  },
  "stats": {
   "alias": 44,
-  "unmatched": 45,
-  "own": 100
+  "unmatched": 37,
+  "own": 108
  }
 }
