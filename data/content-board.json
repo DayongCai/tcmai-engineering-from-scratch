@@ -1,6 +1,6 @@
 {
  "$generated": "node scripts/build_content_board.js",
- "generatedAt": "2026-11-29",
+ "generatedAt": "2026-11-30",
  "rules": {
   "structure": "catalog.json（SSOT）",
   "chapters": "catalog.chaptersBuilt + 盘上 departments/*/*/chapters/* 目录核对",
@@ -17,8 +17,8 @@
   "chaptersPct": 100,
   "textbookSubjects": 189,
   "textbookChapters": 2576,
-  "hanzi": 33644078,
-  "nonWs": 41247552,
+  "hanzi": 33633949,
+  "nonWs": 41233724,
   "syndromes": 97,
   "syndromeUnits": 104,
   "shanghanTiao": 398,
@@ -131,7 +131,7 @@
     "工程实践与系统交付 1286 字/章",
     "中药专业实践 1392 字/章",
     "中医诊断学 1604 字/章",
-    "中医信息学 1801 字/章",
+    "中医信息学 1782 字/章",
     "健康评估 1860 字/章",
     "中药毒理学 1909 字/章",
     "中药新药研发 1947 字/章",
@@ -181,7 +181,7 @@
    "chaptersTarget": 291,
    "chaptersBuilt": 291,
    "textbookSubjects": 23,
-   "hanzi": 6505839,
+   "hanzi": 6505663,
    "thin": 5,
    "noBook": 0,
    "videos": 24
@@ -194,7 +194,7 @@
    "chaptersTarget": 235,
    "chaptersBuilt": 235,
    "textbookSubjects": 21,
-   "hanzi": 3084824,
+   "hanzi": 3084280,
    "thin": 8,
    "noBook": 0,
    "videos": 0
@@ -207,7 +207,7 @@
    "chaptersTarget": 228,
    "chaptersBuilt": 228,
    "textbookSubjects": 22,
-   "hanzi": 2807471,
+   "hanzi": 2806671,
    "thin": 8,
    "noBook": 0,
    "videos": 0
@@ -220,7 +220,7 @@
    "chaptersTarget": 150,
    "chaptersBuilt": 150,
    "textbookSubjects": 17,
-   "hanzi": 1217263,
+   "hanzi": 1215887,
    "thin": 12,
    "noBook": 0,
    "videos": 0
@@ -233,7 +233,7 @@
    "chaptersTarget": 348,
    "chaptersBuilt": 348,
    "textbookSubjects": 27,
-   "hanzi": 7302762,
+   "hanzi": 7302378,
    "thin": 4,
    "noBook": 0,
    "videos": 0
@@ -246,7 +246,7 @@
    "chaptersTarget": 292,
    "chaptersBuilt": 292,
    "textbookSubjects": 26,
-   "hanzi": 5340751,
+   "hanzi": 5339385,
    "thin": 9,
    "noBook": 0,
    "videos": 0
@@ -259,7 +259,7 @@
    "chaptersTarget": 166,
    "chaptersBuilt": 166,
    "textbookSubjects": 19,
-   "hanzi": 869199,
+   "hanzi": 864324,
    "thin": 18,
    "noBook": 0,
    "videos": 0
@@ -272,7 +272,7 @@
    "chaptersTarget": 144,
    "chaptersBuilt": 144,
    "textbookSubjects": 17,
-   "hanzi": 955863,
+   "hanzi": 955447,
    "thin": 13,
    "noBook": 0,
    "videos": 0
@@ -285,7 +285,7 @@
    "chaptersTarget": 315,
    "chaptersBuilt": 315,
    "textbookSubjects": 17,
-   "hanzi": 5560106,
+   "hanzi": 5559914,
    "thin": 4,
    "noBook": 0,
    "videos": 0

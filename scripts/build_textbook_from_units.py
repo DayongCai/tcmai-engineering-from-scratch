@@ -101,8 +101,6 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
         "> **去名**：底本正文中的原姓名与职称，按成稿层口径统一写作「有关学者」；"
         f"逐字原文见 `{cfg['unitsPath']}`（底本层保留署名，可溯源）。"
     )
-    if cfg.get("sourceClass"):
-        L.append(f"> **来源分类**：{cfg['sourceClass']}")
     L.append(f"> **本章要回答的问题：** {ch['question']}")
     L.append(
         "> **免责**：本章为教学整理，不构成诊断或治疗建议；"
@@ -274,9 +272,16 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
         L.append("")
         if picks:
             names = "、".join(dict.fromkeys(p.get("bookTitle") or p.get("book") or "" for p in picks))
+            single = len(dict.fromkeys(p.get("book") or "" for p in picks)) == 1
+            tail = ""
+            if single:
+                slug = picks[0].get("book") or ""
+                up = (books.get(slug) or {}).get("unitsPath") or ""
+                if up:
+                    tail = f"全文见 `{up}`。"
             L.append(
                 f"下列摘录取自外源教材《{names}》，**逐字照录、未改写**，"
-                f"只作本章概念的对照读物；外源不参与本课底本，也不承担本章判断层的结论。"
+                f"只作本章概念的对照读物；外源不参与本课底本，也不承担本章判断层的结论。{tail}"
             )
             L.append("")
             limit = int(refs.get("excerptHanzi") or 600)
@@ -285,10 +290,10 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
                 body = ext["units"].get(key) or ""
                 body = re.sub(r"\s+", " ", body).strip()
                 cut = body[:limit]
-                L.append(
-                    f"**外源 {i} · 《{p.get('bookTitle') or ''}》{p.get('chapterTitle')} · {p.get('title') or ''}**"
-                    f"（`{p.get('locator')}`）"
-                )
+                head = f"{p.get('chapterTitle')} · {p.get('title') or ''}"
+                if not single:
+                    head = f"《{p.get('bookTitle') or ''}》{head}"
+                L.append(f"**外源 {i} · {head}**（`{p.get('locator')}`）")
                 L.append("")
                 L.append(cut + ("" if len(body) <= limit else "…（摘录至此，全文见 locator）"))
                 L.append("")
