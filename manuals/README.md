@@ -10,8 +10,9 @@
 |---|---|---|
 | 每本手册一个路由 `manual-<slug>-101` | `manuals/<slug>/` 一目录一本 | 目录即手册，`manual.json` 是元数据 |
 | Read：网页面，图随滚动播放 | `site/manual-<slug>.html` | 由 `scripts/build_manuals.js` 从 `index.md` 生成 |
-| Keep：PDF 挂在每个 release | 暂缺 | 需要时用 `manuals/<slug>/index.md` 直接排版 |
+| Keep：PDF | `site/manuals-pdf/<slug>.pdf` | `node scripts/build_manuals_pdf.js`（浏览器 print-to-pdf，缺浏览器就报错、不出占位文件） |
 | Rerun：capture kit 一条命令重出所有 listing | `manuals/<slug>/capture.js` | `--check` 比对，`--write` 重出 |
+| Keep：PDF | `site/manuals-pdf/<slug>.pdf` | `npm run manuals:pdf`（Chrome/Edge/Chromium 的 print-to-pdf） |
 | 版本行：协议版本 · commit · 日期 · Edition | `manual.json` 的 `version/commit/captured_at/edition` | 渲染进每页页脚 |
 
 ## 一本手册的目录

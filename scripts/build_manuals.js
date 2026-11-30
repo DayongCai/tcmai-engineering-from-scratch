@@ -91,6 +91,11 @@ function stats(manual, src) {
   return { parts: manual.parts.length, sections, captured };
 }
 
+/** 手册 PDF 是否已生成（build_manuals_pdf.js 产出，缺失时不渲染链接，避免 404） */
+function hasPdf(id) {
+  return fs.existsSync(path.join(SITE, 'manuals-pdf', `${id}.pdf`));
+}
+
 function loadManuals() {
   if (!fs.existsSync(MANUALS)) return [];
   return fs.readdirSync(MANUALS, { withFileTypes: true })
@@ -124,6 +129,18 @@ const STYLE = `<style>
 .manual-doc h3{margin-top:26px}
 .manual-doc table{border-collapse:collapse;width:100%;font-size:14px}
 .manual-doc th,.manual-doc td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+/* 打印 / PDF：去掉导航与页脚，代码块换浅底（省墨、可读），表格与代码块不跨页断开 */
+@media print{
+  .site-header,.site-footer,.no-print{display:none!important}
+  body{background:#fff}
+  main{padding:0;max-width:none}
+  .manual-doc{max-width:none}
+  .manual-doc pre{background:#f6f4ee;color:#1b1a17;border:1px solid #ddd7c8;break-inside:avoid}
+  .manual-doc pre code{color:inherit}
+  .manual-doc h1,.manual-doc h2,.manual-doc h3{break-after:avoid}
+  .manual-doc table{break-inside:avoid}
+  .manual-doc a{color:inherit;text-decoration:none}
+}
 </style>`;
 
 function renderIndex(list) {
@@ -137,6 +154,7 @@ function renderIndex(list) {
   <div class="ver">${esc(manual.scope)} · ${st.parts} parts · ${st.sections} sections · ${st.captured} captured</div>
   <div class="acts">
     <a href="manual-${esc(manual.id)}.html">读手册</a>
+    ${hasPdf(manual.id) ? `<a href="manuals-pdf/${esc(manual.id)}.pdf">下载 PDF</a>` : ''}
     <a href="../manuals/${esc(manual.id)}/index.md">Markdown 源</a>
     <a href="../manuals/${esc(manual.id)}/">源码目录</a>
   </div>
@@ -171,7 +189,7 @@ function renderManual({ manual, src, st }) {
 ${STYLE}
 <main>
 <div class="manual-doc">
-<p><a href="manuals.html">← 全部手册</a></p>
+<p class="no-print"><a href="manuals.html">← 全部手册</a>${hasPdf(manual.id) ? ` · <a href="manuals-pdf/${esc(manual.id)}.pdf">下载 PDF</a>` : ''}</p>
 <h1>${esc(manual.title)}</h1>
 <p class="muted">${esc(manual.subtitle)}</p>
 <p class="doc-ver">${esc(manual.scope)} · ${ver} · ${st.parts} parts · ${st.sections} sections · ${st.captured} captured</p>

@@ -31,10 +31,22 @@
 .manual-doc h3{margin-top:26px}
 .manual-doc table{border-collapse:collapse;width:100%;font-size:14px}
 .manual-doc th,.manual-doc td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+/* 打印 / PDF：去掉导航与页脚，代码块换浅底（省墨、可读），表格与代码块不跨页断开 */
+@media print{
+  .site-header,.site-footer,.no-print{display:none!important}
+  body{background:#fff}
+  main{padding:0;max-width:none}
+  .manual-doc{max-width:none}
+  .manual-doc pre{background:#f6f4ee;color:#1b1a17;border:1px solid #ddd7c8;break-inside:avoid}
+  .manual-doc pre code{color:inherit}
+  .manual-doc h1,.manual-doc h2,.manual-doc h3{break-after:avoid}
+  .manual-doc table{break-inside:avoid}
+  .manual-doc a{color:inherit;text-decoration:none}
+}
 </style>
 <main>
 <div class="manual-doc">
-<p><a href="manuals.html">← 全部手册</a></p>
+<p class="no-print"><a href="manuals.html">← 全部手册</a> · <a href="manuals-pdf/gates-101.pdf">下载 PDF</a></p>
 <h1>门禁 101</h1>
 <p class="muted">一百零二道检查各自在拦什么，红了怎么读</p>
 <p class="doc-ver">本仓全部门禁（npm run check 的串联顺序 + CI 的 10 个 job） · v1.44.0 · 1a4a4aaf4 · 2026-11-30 · 2026.11 · 8 parts · 23 sections · 4 captured</p>

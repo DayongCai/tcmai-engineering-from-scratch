@@ -1,5 +1,21 @@
 # 变更日志
 
+### 手册补 Keep：三本 PDF（浏览器 print-to-pdf，不依赖 pandoc）
+
+参考站的 Keep 是「每个 release 挂一份 PDF」。本仓的教材线用 pandoc + xelatex，但手册只需要
+「网页版原样打印」，于是走浏览器自带的 `--print-to-pdf`——零新依赖，且与 Read 版完全同源。
+
+- **新增 `scripts/build_manuals_pdf.js`**：按 `CHROME_PATH` → 平台常见路径 找 Chrome/Edge/Chromium，
+  先跑 `build_manuals` 确保 HTML 最新，逐本转 PDF，再跑一次让页面上的「下载 PDF」链接出现。
+  缺浏览器时明确报错，**不生成占位 PDF**（与 `textbooks/build_book.js` 同一原则）。
+- **打印样式**：隐藏导航与页脚、代码块换浅底（省墨且可读）、表格与代码块 `break-inside: avoid`、
+  标题 `break-after: avoid`（避免标题落页底）。
+- **页面**：索引卡片与详情页顶部在 PDF 存在时才渲染下载链接，缺失时不留 404。
+- **`npm run manuals:pdf`** 一条命令做完三步。
+
+实测：gates-101 **8 页 / 509 KB**、chapter-contract-101 **9 页 / 481 KB**、
+textbook-standards-101 **7 页 / 412 KB**；字体已嵌入（`FontFile ×9`），首页中文与版本行正常。
+
 ### 手册第三本《教材底本 101》· `report_standards.js` 只读报表
 
 三本手册现在构成完整三角：**门怎么判**（门禁 101）→ **人怎么交**（章节契约 101）→ **数据从哪来**（这本）。

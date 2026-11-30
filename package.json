@@ -278,6 +278,7 @@
     "media:chapters": "python scripts/build_media_chapter_index.py",
     "books:preview": "node scripts/build_books_preview.js",
     "manuals": "node scripts/build_manuals.js",
-    "manuals:check": "node scripts/check_manuals.js && node scripts/build_manuals.js --check"
+    "manuals:check": "node scripts/check_manuals.js && node scripts/build_manuals.js --check",
+    "manuals:pdf": "node scripts/build_manuals_pdf.js"
   }
 }
