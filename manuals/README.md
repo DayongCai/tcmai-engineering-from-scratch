@@ -24,6 +24,21 @@ manuals/<slug>/
   capture.js     执行标记的命令并与正文比对（--check / --write）
 ```
 
+## PDF 为什么不进 release
+
+仓库里有两类 PDF，落点刻意分开：
+
+| 类别 | 落点 | 为什么 |
+|---|---|---|
+| 手册（`manuals/`） | `site/manuals-pdf/<slug>.pdf`，随 GitHub Pages 直接下载 | 手册跟代码**同版本**：正文改了 PDF 就得跟着改。留在仓库里才能一条命令重出、一个 diff 看清变化 |
+| 书（`textbooks/`） | release 附件（`tcm-course-books`） | 成品交付物，单个几十 MB；进版本库会让 clone 变慢，也不该跟代码 diff 混在一起 |
+
+两条线不混：`npm run manuals:pdf` 只动手册，书的打包走发版脚本。
+
+**PDF 过期会被拦住**：`build_manuals_pdf.js` 生成时把每本源文件（`index.md` / `manual.json`）的
+sha256 写进 `site/manuals-pdf/manifest.json`；`manuals:check` 比对指纹，对不上就报
+「index.md 改过，PDF 没重出」并 exit 1。留在仓库里的旧 PDF 比没有 PDF 更糟——读者会以为那就是当前版本。
+
 ## 两条硬规则
 
 1. **命令块必须是真实输出。** 正文里挂着 `<!-- run: <命令> -->` 的 ```console 块，

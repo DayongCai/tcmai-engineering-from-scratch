@@ -1,0 +1,20 @@
+{
+  "browser": "msedge.exe",
+  "books": {
+    "chapter-contract-101": {
+      "index_md": "1d3fee739f6ac230dc6972c980534de15d2f435bf63c13b2bb831dd3ea9874ce",
+      "manual_json": "7f78b74480ca94831054a52570bc695b975709f629ed6c1df3e77e96f1e12dec",
+      "bytes": 492533
+    },
+    "gates-101": {
+      "index_md": "04d1869ef03cbabce3a5142285d07b3fcef1489b5e73c48aab0b890229844fc2",
+      "manual_json": "cae9640dac2a96861ceb03adb52285883652f064a11e90d3276483ae840f9382",
+      "bytes": 521693
+    },
+    "textbook-standards-101": {
+      "index_md": "eee83aab9a34b3bf2a58e280e6590324d21a0f3485fdde6448be064f47fb1391",
+      "manual_json": "0fd015d1ddc0c703294b610c5660705cb17e708eae8c91ee1e332589e640bf15",
+      "bytes": 422353
+    }
+  }
+}

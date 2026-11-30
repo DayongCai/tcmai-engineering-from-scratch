@@ -1,5 +1,22 @@
 # 变更日志
 
+### 手册 PDF 定落点 + 过期检测（manifest 指纹）
+
+决定了：**手册与书的 PDF 分开放**。手册跟代码同版本，留在 `site/manuals-pdf/` 随 Pages 下载；
+书是成品交付物（几十 MB），继续走 `tcm-course-books` 的 release。两条线不混。
+
+- **`build_manuals_pdf.js` 写 `manifest.json`**：记录每本 PDF 生成时 `index.md` 与 `manual.json`
+  的 sha256、字节数、生成日与浏览器。跨机器有效，不依赖 mtime（checkout 后 mtime 不可信）。
+- **`check_manuals.js` 增加 Keep 层校验**：manifest 与源指纹不符 → 列出「哪本、哪个文件改过、
+  PDF 没重出」并 exit 1。没有 PDF 时不报错（Keep 可选）；有 PDF 却没有 manifest 也判红。
+- **负例实测**：给 `textbook-standards-101/index.md` 追加一行注释 → `✗ textbook-standards-101：
+  index.md 改过，PDF 没重出` **exit 1**；恢复后 `✓ 3 本手册 PDF 与源同步` exit 0。
+- **增量重出**：源指纹没变就跳过 —— 浏览器每次输出都带时间戳，无谓重出只会制造
+  1.4 MB 的二进制 diff 噪音。实测「重出 0 · 跳过 3」时 `git status` 里 PDF 一个都没变。
+  manifest 也因此不记生成日期（记了天天变）。
+- 文档：README 的「三条约定」补第 4 条、命令块加 `manuals:pdf`、「两本」订正为三本；
+  `manuals/README.md` 新增「PDF 为什么不进 release」一节（含落点表与过期机制）。
+
 ### 手册补 Keep：三本 PDF（浏览器 print-to-pdf，不依赖 pandoc）
 
 参考站的 Keep 是「每个 release 挂一份 PDF」。本仓的教材线用 pandoc + xelatex，但手册只需要

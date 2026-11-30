@@ -300,21 +300,25 @@ node scripts/check_root_hygiene.js   # 根目录只许登记过的名字；dist/
 **一本手册讲一个主题，讲到这一个确切的版本为止**。与课程正文不同，手册讲的是「这套工程怎么运转」——
 每道门在拦什么、红在哪儿、怎么读。
 
-三条约定（写在 [manuals/README.md](manuals/README.md)）：
+四条约定（写在 [manuals/README.md](manuals/README.md)）：
 
 1. **命令块必须是真实输出**：正文里 `<!-- run: <命令> -->` 下的 ```console 块由
    `capture.js` 执行该命令后写入，`--check` 重跑比对，不一致就 exit 1。CI 有独立 job 守它。
 2. **数字只从命令里来**：不在正文手写「189 门学科」这类数字，要么是命令输出的一部分，要么由命令现算。
 3. **生成页可重建**：`site/manuals.html` 与 `site/manual-<slug>.html` 由 `scripts/build_manuals.js`
    从 `manuals/*/{manual.json,index.md}` 生成，`--check` 会拦住手改。
+4. **PDF 跟代码同版本，留在站点目录**：`site/manuals-pdf/<slug>.pdf` 由浏览器 print-to-pdf 生成，
+   `manifest.json` 记着每本 PDF 的源文件指纹——正文改了没重出 PDF，`manuals:check` 判红。
+   手册不进 release：书的成品（几十 MB）才走 `tcm-course-books`，手册要的是「跟着 diff 一起变」。
 
 ```bash
 npm run manuals              # 生成站点页（跑遍 manuals/*/manual.json）
-npm run manuals:check        # 命令块 + 生成页双向比对（CI 跑这个，跑遍 manuals/*/capture.js）
+npm run manuals:check        # 命令块 + 生成页 + PDF 指纹三向比对（CI 跑这个）
+npm run manuals:pdf          # 重出三本 PDF（需 Chrome / Edge / Chromium）
 node manuals/<slug>/capture.js --write      # 重出某本手册的命令块
 ```
 
-已发布两本（在线阅读：`site/manuals.html`）：
+已发布三本（在线阅读：`site/manuals.html`）：
 
 - [门禁 101](manuals/gates-101/index.md) —— 一百零二道检查各自在拦什么，红了怎么读；
 - [章节契约 101](manuals/chapter-contract-101/index.md) —— 一章从脚手架到合并，六个文件各自要满足什么；
