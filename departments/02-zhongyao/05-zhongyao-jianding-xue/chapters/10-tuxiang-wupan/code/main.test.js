@@ -135,7 +135,7 @@ test('脚本可运行、exit 0，输出不含准确率与阈值口径', () => {
   const r = spawnSync(process.execPath, [path.join(__dirname, 'main.js')], { encoding: 'utf8', timeout: 60000 });
   assert.strictEqual(r.status, 0, r.stderr);
   const out = String(r.stdout);
-  assert.match(out, /规模：汉字 3660 · 段 31（正文段 21）· 二级节 6/);
+  assert.match(out, /规模：汉字 3757 · 段 31（正文段 21）· 二级节 6/);
   assert.match(out, /条目对账 11\/11（100\.0%）· 词频合计 14/);
   assert.match(out, /置信度 6 · 正确率 3 · 人工复核 3/);
   assert.match(out, /✓ 规模、三组清单条目、置信度对账与 quiz 结构/);

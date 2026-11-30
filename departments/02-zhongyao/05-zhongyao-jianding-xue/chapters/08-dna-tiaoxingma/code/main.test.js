@@ -141,7 +141,7 @@ test('脚本可运行、exit 0，并输出规模与对账两行', () => {
   const r = spawnSync(process.execPath, [path.join(__dirname, 'main.js')], { encoding: 'utf8', timeout: 60000 });
   assert.strictEqual(r.status, 0, r.stderr);
   const out = String(r.stdout);
-  assert.match(out, /规模：汉字 3916 · 段 28（正文段 18）· 二级节 6/);
+  assert.match(out, /规模：汉字 4013 · 段 28（正文段 18）· 二级节 6/);
   assert.match(out, /合计 152 次/);
   assert.match(out, /检出 3 · 未检出 1 · 合计 4/);
   assert.match(out, /✓ 规模、证据链合计、检出对账与 quiz 结构/);

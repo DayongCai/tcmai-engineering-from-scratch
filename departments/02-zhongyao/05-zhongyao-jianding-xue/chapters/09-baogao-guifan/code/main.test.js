@@ -135,7 +135,7 @@ test('脚本可运行、exit 0，输出不含具体限度与用量口径', () =>
   const r = spawnSync(process.execPath, [path.join(__dirname, 'main.js')], { encoding: 'utf8', timeout: 60000 });
   assert.strictEqual(r.status, 0, r.stderr);
   const out = String(r.stdout);
-  assert.match(out, /规模：汉字 3790 · 段 33（正文段 23）· 二级节 6/);
+  assert.match(out, /规模：汉字 3887 · 段 33（正文段 23）· 二级节 6/);
   assert.match(out, /合计 33 次 · 四维齐 4\/4/);
   assert.match(out, /报告字段：11\/11 命中/);
   assert.match(out, /符合规定 7 · 不符合规定 1 · 合计 8/);

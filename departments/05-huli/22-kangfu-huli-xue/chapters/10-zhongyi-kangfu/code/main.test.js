@@ -39,7 +39,7 @@ test('脚本可运行，输出实测值与边界声明', () => {
   assert.strictEqual(r.status, 0, r.stderr);
   const out = String(r.stdout || '');
   assert.match(out, /正文汉字 2884 个/);
-  assert.match(out, /小节 6 节/);
+  assert.match(out, /小节 7 节/);
   assert.match(out, /不构成/);
 });
 

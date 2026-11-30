@@ -57,8 +57,14 @@ const CONTENT_EXPR = /grounded|verdict|weight|threshold|collectItem|hardRules|ce
 const STDOUT_SIZE = [
   { name: '汉字', mode: 'tail', re: /(?<![≥\d])(\d[\d,]*)(\s*汉字)/g, pick: (m) => m.hanzi },
   { name: '汉字(前置)', mode: 'pair', re: /(汉字\s*)(\d[\d,]*)(\s*字)/g, pick: (m) => m.hanzi },
+  // `规模：汉字 3790 · 段 33（正文段 23）· 二级节 6` —— 数字后不是「字」而是分隔点
+  { name: '汉字(粗)', mode: 'pair', re: /(汉字\s*)(\d[\d,]*)(\s*·)/g, pick: (m) => m.hanzi },
+  // `out.includes('汉字 ' + 2809 + ' 字')` —— 数字嵌在字符串拼接里（运动医学等 22 章）
+  { name: '汉字(拼接)', mode: 'pair', re: /(汉字\s*'\s*\+\s*)(\d[\d,]*)(\s*\+\s*'\s*字)/g, pick: (m) => m.hanzi },
   { name: '实质段', mode: 'pair', re: /(实质段\s*)(\d+)(\s*段)/g, pick: (m) => m.subst },
   { name: '段落', mode: 'pair', re: /(段落\s*)(\d+)(\s*个)/g, pick: (m) => m.paras },
+  // `汉字 2991 字 · 节 7 节 · 表格 4 张` —— 骨病学的输出格式，钉的是「节 N 节」
+  { name: '节数', mode: 'pair', re: /(节\s*)(\d+)(\s*节)/g, pick: (m) => m.sections },
 ];
 
 /** 保号：原数字带千分位就继续带，不带就不带 */
@@ -95,9 +101,10 @@ function measureStdout(out) {
     return m ? m[1].replace(/,/g, '') : null;
   };
   return {
-    hanzi: grab(/(?<![≥\d])(\d[\d,]*)\s*汉字/) || grab(/汉字\s*(\d[\d,]*)\s*字/),
+    hanzi: grab(/(?<![≥\d])(\d[\d,]*)\s*汉字/) || grab(/汉字\s*(\d[\d,]*)\s*字/) || grab(/汉字\s*(\d[\d,]*)\s*·/),
     subst: grab(/实质段\s*(\d+)\s*段/),
     paras: grab(/段落\s*(\d+)\s*个/),
+    sections: grab(/节\s*(\d+)\s*节/),
   };
 }
 

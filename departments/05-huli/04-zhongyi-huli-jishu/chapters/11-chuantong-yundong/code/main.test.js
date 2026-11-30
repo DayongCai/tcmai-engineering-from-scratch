@@ -83,6 +83,6 @@ test('脚本可运行并声明边界', () => {
   const r = spawnSync(process.execPath, [MAIN], { encoding: 'utf8', timeout: 60000 });
   assert.strictEqual(r.status, 0, r.stderr);
   const out = String(r.stdout || '');
-  assert.ok(out.includes('汉字 ' + 2841 + ' 字'), '输出与快照不一致');
+  assert.ok(out.includes('汉字 ' + 2984 + ' 字'), '输出与快照不一致');
   assert.match(out, /不构成操作指导/);
 });
