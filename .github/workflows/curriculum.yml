@@ -155,6 +155,29 @@ jobs:
       - run: node scripts/check_readme_counts.js
         continue-on-error: true
 
+  # ── 阻断门：工程手册（正文里的命令块必须与实跑一致）────────
+  #
+  # 为什么要有它：手册的价值全在「这段输出是真的」这句话上。人手抄一份输出，三个月后
+  # 就是一段没人敢信的历史文本。capture.js 把正文里的每个 `<!-- run: … -->` 命令重跑一遍，
+  # 与 ```console 块逐字比对；build_manuals 再确认站点生成页没有被手改。
+  manuals:
+    name: "工程手册（命令块与实跑一致）"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # 手册里有一条门要读 dist/catalog.json（README 计数漂移），先重建它
+      - run: node scripts/build_catalog.js
+      - name: 命令块与实跑比对
+        run: node manuals/gates-101/capture.js --check
+      - name: 手册页与源一致
+        run: node scripts/build_manuals.js --check
+
   # ── main 自愈：重建生成物并提交 ─────────────────────────────
   rebuild-artifacts:
     name: "重建生成物（仅 main）"
@@ -181,6 +204,8 @@ jobs:
           node scripts/build_doc_indexes.js
           node site/pages.js
           node site/build.js
+          # 工程手册：manuals/ 改了要重出站点页（site/manuals.html 与 site/manual-*.html）
+          node scripts/build_manuals.js
           # 证候辞典：数据层（正文层 JSON 变了就要重出 19 件）与百姓页
           python scripts/build_zhenghou_cidian.py || true
           node scripts/build_zhenghou_site.js || true

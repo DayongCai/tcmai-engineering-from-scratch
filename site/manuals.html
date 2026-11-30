@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>手册 Manuals · 中医药 · 从零工程 | tcmai-engineering-from-scratch</title>
+<meta name="description" content="工程手册 —— 一本讲一个主题，讲到这一个确切的版本为止"/>
+<meta name="color-scheme" content="light"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body data-page="manuals">
+<header class="site-header"><div class="inner">
+  <div class="brand"><span class="zh">中医药 · 从零工程</span><span class="en">tcmai / from scratch</span></div>
+  <nav class="site-nav">
+    <a href="index.html" >总览</a><a href="catalog.html" >课程目录</a><a href="roadmap.html" >进度</a><a href="paths.html" >学习路径</a><a href="glossary.html" >术语表</a><a href="semtensor.html" >语义张量</a><a href="books.html" >教材</a><a href="manuals.html" >手册</a><a href="zhenghou.html" >证候辞典</a><a href="about.html" >关于</a>
+  </nav>
+</div></header>
+<style>
+.manual-lead{max-width:720px}
+.manual-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:18px 0;background:#fff}
+.manual-card h2{margin:0 0 4px}
+.manual-card .ver{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:10px}
+.manual-card .parts{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.manual-card .parts span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted)}
+.manual-card .acts{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-top:10px}
+.manual-doc{max-width:820px}
+.manual-doc .doc-ver{font-family:var(--mono);font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:22px}
+.manual-doc pre{background:#1f1d19;color:#f3efe4;padding:14px 16px;border-radius:8px;overflow:auto;font-size:13px;line-height:1.6}
+.manual-doc code{font-family:var(--mono)}
+.manual-doc h2{margin-top:38px;border-top:1px solid var(--line);padding-top:20px}
+.manual-doc h3{margin-top:26px}
+.manual-doc table{border-collapse:collapse;width:100%;font-size:14px}
+.manual-doc th,.manual-doc td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+</style>
+<main>
+<div class="manual-lead">
+<h1>手册 · Manuals</h1>
+<p>每本手册讲清一个主题、并钉在这一个确切的版本上：从它的用途，到每一条命令与它的真实输出。
+正文里的命令块由<strong>真实运行</strong>产生，再由 <code>capture.js</code> 重出并比对 ——
+如果某条命令的输出变了而正文没改，校验会判红。</p>
+<p class="muted">Read 是网页版；Rerun 是一条命令重出全部命令块（每个目录自带 <code>capture.js</code>）；
+Keep（PDF）尚未提供。</p>
+</div>
+<article class="manual-card" id="gates-101">
+  <h2><a href="manual-gates-101.html">门禁 101</a></h2>
+  <p class="muted">一百零二道检查各自在拦什么，红了怎么读</p>
+  <p>从结构门到反造假门：每道门的判据、真实输出与读法。所有命令块由 capture.js 重出并比对。</p>
+  <div class="parts"><span>门禁在一条命令里</span><span>结构门</span><span>契约门</span><span>反造假门</span><span>产物门</span><span>整洁度门</span><span>读红：先定位，再改</span><span>重出这本手册</span></div>
+  <div class="ver">本仓全部门禁（npm run check 的串联顺序 + CI 的 10 个 job） · 8 parts · 23 sections · 7 captured</div>
+  <div class="acts">
+    <a href="manual-gates-101.html">读手册</a>
+    <a href="../manuals/gates-101/index.md">Markdown 源</a>
+    <a href="../manuals/gates-101/">源码目录</a>
+  </div>
+</article>
+</main>
+<footer class="site-footer"><div class="inner">
+  <div>© 2026 tcmai-engineering-from-scratch · MIT</div>
+  <div><a href="../README.md">README</a> · <a href="../CONTRIBUTING.md">贡献手册</a> · <a href="../ROADMAP.md">ROADMAP</a></div>
+  <div class="small">教育用途，不构成临床诊疗建议。</div>
+</div></footer>
+</body>
+</html>

@@ -68,6 +68,10 @@ outputs/                   # 生成物：全库产出物索引三件
   index.json               #   机器可读索引（站点与看板直接引用此路径）
   index.html               #   自包含浏览页
   README.md                #   人读索引
+manuals/<slug>/            # 工程手册（一本一目录；约定见 manuals/README.md）
+  manual.json              #   元数据：标题/分部分/版本行/capture 日期
+  index.md                 #   正文（命令块用 <!-- run: 命令 --> 标记）
+  capture.js               #   重出并比对命令块（--check / --write）
 .github/workflows/curriculum.yml
 ```
 

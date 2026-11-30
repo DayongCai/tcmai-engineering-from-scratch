@@ -1,5 +1,33 @@
 # 变更日志
 
+### 工程手册：`manuals/` + 站点页 + capture 校验（参考 aiengineeringfromscratch.com/manuals）
+
+参考站的手册有两条值得抄的骨头：**一本讲一个主题、钉在一个确切版本上**；**每条 listing 来自真实运行，
+由 capture kit 一条命令重出**。本仓照这个结构落地：
+
+| 参考站 | 本仓 |
+|---|---|
+| 路由 `manual-<slug>-101` | `manuals/<slug>/`（`manual.json` + `index.md` + `capture.js`） |
+| Read：网页版 | `site/manuals.html` + `site/manual-<slug>.html`，由 `scripts/build_manuals.js` 生成 |
+| Rerun：capture kit | `capture.js --check`（CI）/ `--write`（重出） |
+| 版本行：版本 · commit · 日期 · Edition | 同四段，由 `package.json` / `git rev-parse` / `manual.json` 现取 |
+
+第一本 **《门禁 101》**：8 部分 / 23 节 / 7 条命令块，讲 `npm run check` 串起的 102 道检查各自在拦什么、
+红了怎么读（含三个真实案例：503 章「非体量数字断言」的真因、12 章 8 条断言全红的模板错配、t 检验 NaN 的下标 bug）。
+
+工程上新增四道约束：
+
+1. **命令块必须与实跑一致** —— `capture.js --check` 重跑 7 条命令逐字比对，不一致 exit 1。
+   实现上踩过两个坑：正文里 ```markdown 包着的示例不能被当成真标记执行（要按围栏状态扫描）；
+   `| tail -5` 会吞退出码，所以只比对输出。
+2. **CI 新增 `manuals` job**，并在 `rebuild-artifacts` 里补 `build_manuals`，manuals 改了会重出站点页。
+3. **`npm run check` 末尾挂上手册校验**（`manuals:check` = capture --check + build_manuals --check）。
+4. **根目录 ALLOW 登记 `manuals`**；`manuals/` 下每个目录自成一个单元，README/CONTRIBUTING 都写了约定。
+
+顺带：新增两个 md 让 FORKING.md 的扫描数从 12322 漂到 12324，`check_readme_counts --fix` 已同步
+（这正是手册里 5.3 那节讲的自愈路径）。
+
+
 ### 仓库整洁度收口：门禁自检 `.gitignore` 与 `git add -f` · 根目录实物清理 · main 禁直推
 
 这一轮针对的是「规则写在文档里，但没人拦得住有人把它删掉」这个缝。四项改动都有实测负例/回读证据。

@@ -273,6 +273,7 @@ tcmai-engineering-from-scratch/
 ├── tests/                    CI 门控与人机闭环审核
 ├── assets/                   横幅、知识树、图片
 ├── outputs/                  生成物：全库产出物索引（index.json / index.html / README.md）
+├── manuals/                  工程手册（一本一目录；生成页落 site/manuals.html）
 └── .github/workflows/        curriculum.yml（审计 / 整洁度 / 计数同步 / 站点重建）
 ```
 
@@ -290,6 +291,31 @@ node scripts/check_root_hygiene.js   # 根目录只许登记过的名字；dist/
 
 `npm run check` 与 CI（`.github/workflows/curriculum.yml`）都会跑它，
 所以「临时文件被顺手推到 main」这件事在会合前就会被拦下。
+
+---
+
+## 工程手册（`manuals/`）
+
+照 [aiengineeringfromscratch.com/manuals](https://aiengineeringfromscratch.com/manuals) 的组织方式：
+**一本手册讲一个主题，讲到这一个确切的版本为止**。与课程正文不同，手册讲的是「这套工程怎么运转」——
+每道门在拦什么、红在哪儿、怎么读。
+
+三条约定（写在 [manuals/README.md](manuals/README.md)）：
+
+1. **命令块必须是真实输出**：正文里 `<!-- run: <命令> -->` 下的 ```console 块由
+   `capture.js` 执行该命令后写入，`--check` 重跑比对，不一致就 exit 1。CI 有独立 job 守它。
+2. **数字只从命令里来**：不在正文手写「189 门学科」这类数字，要么是命令输出的一部分，要么由命令现算。
+3. **生成页可重建**：`site/manuals.html` 与 `site/manual-<slug>.html` 由 `scripts/build_manuals.js`
+   从 `manuals/*/{manual.json,index.md}` 生成，`--check` 会拦住手改。
+
+```bash
+npm run manuals              # 生成站点页
+npm run manuals:check        # 命令块 + 生成页双向比对（CI 跑这个）
+node manuals/gates-101/capture.js --write   # 重出某本手册的命令块
+```
+
+已发布：[门禁 101](manuals/gates-101/index.md) —— 一百零二道检查各自在拦什么，红了怎么读
+（在线阅读：`site/manuals.html`）。
 
 > **想把这份仓库改造成另一门领域的课程？** 见 [FORKING.md](FORKING.md) ——
 > 从参考项目出发的实际流程、该保留与该替换的分界、不能省的质量门，

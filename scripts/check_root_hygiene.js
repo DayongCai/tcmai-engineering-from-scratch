@@ -51,6 +51,8 @@ const ALLOW = new Set([
   // 内容与代码
   'assets', 'data', 'departments', 'docs', 'glossary', 'learning-paths', 'outputs',
   'platform', 'scripts', 'site', 'sources', 'standards', 'templates', 'tests', 'textbooks',
+  // 工程手册（一本一目录，见 manuals/README.md；生成页落 site/)
+  'manuals',
   // 本机目录（.gitignore 已排除，但会出现在磁盘上）
   '.git', '.cache', '.refcache', '.tmp', 'node_modules', 'scratch', 'tmp',
   // 本机凭据（.gitignore 已排除；只允许存在，内容绝不入库、也不被任何脚本读取）

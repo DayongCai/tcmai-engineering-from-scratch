@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>门禁 101 · 中医药 · 从零工程 | tcmai-engineering-from-scratch</title>
+<meta name="description" content="一百零二道检查各自在拦什么，红了怎么读"/>
+<meta name="color-scheme" content="light"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body data-page="manual-gates-101">
+<header class="site-header"><div class="inner">
+  <div class="brand"><span class="zh">中医药 · 从零工程</span><span class="en">tcmai / from scratch</span></div>
+  <nav class="site-nav">
+    <a href="index.html" >总览</a><a href="catalog.html" >课程目录</a><a href="roadmap.html" >进度</a><a href="paths.html" >学习路径</a><a href="glossary.html" >术语表</a><a href="semtensor.html" >语义张量</a><a href="books.html" >教材</a><a href="manuals.html" >手册</a><a href="zhenghou.html" >证候辞典</a><a href="about.html" >关于</a>
+  </nav>
+</div></header>
+<style>
+.manual-lead{max-width:720px}
+.manual-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin:18px 0;background:#fff}
+.manual-card h2{margin:0 0 4px}
+.manual-card .ver{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:10px}
+.manual-card .parts{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.manual-card .parts span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted)}
+.manual-card .acts{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-top:10px}
+.manual-doc{max-width:820px}
+.manual-doc .doc-ver{font-family:var(--mono);font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:22px}
+.manual-doc pre{background:#1f1d19;color:#f3efe4;padding:14px 16px;border-radius:8px;overflow:auto;font-size:13px;line-height:1.6}
+.manual-doc code{font-family:var(--mono)}
+.manual-doc h2{margin-top:38px;border-top:1px solid var(--line);padding-top:20px}
+.manual-doc h3{margin-top:26px}
+.manual-doc table{border-collapse:collapse;width:100%;font-size:14px}
+.manual-doc th,.manual-doc td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+</style>
+<main>
+<div class="manual-doc">
+<p><a href="manuals.html">← 全部手册</a></p>
+<h1>门禁 101</h1>
+<p class="muted">一百零二道检查各自在拦什么，红了怎么读</p>
+<p class="doc-ver">本仓全部门禁（npm run check 的串联顺序 + CI 的 10 个 job） · v1.44.0 · 1e4406997 · 2026-11-30 · 2026.11 · 8 parts · 23 sections · 7 captured</p>
+<h1 id="门禁-101">门禁 101</h1>
+<p>这个仓库有 12,300 多个文件、2,169 章正文、205 套底本数据。改动一次正文，可能同时影响五处：
+章节测试里钉的体量数字、<code>dist/</code> 里的课程表、站点的 <code>data.js</code>、README 的计数块、教材汇总。
+靠人记住这些不现实，所以每一类都做成一道门。</p>
+<p>这本手册讲的是：<strong>一道门各自在拦什么、它红了该怎么读</strong>。每条命令的输出都是本机真实运行的结果，
+由 <code>capture.js</code> 重出并比对——如果某条命令的输出变了而正文没改，<code>--check</code> 会判红。</p>
+<h2 id="一-门禁在一条命令里">一、门禁在一条命令里</h2>
+<h3 id="1-1-门禁的作用不是防人-是防-下次的我">1.1 门禁的作用不是防人，是防「下次的我」</h3>
+<p>这仓库踩过的坑都很具体：73 个临时文件以 <code>_tmp_</code> 名字进过库、5 个 0 字节文件是
+<code>node -e &amp;quot;…&amp;quot; &amp;gt; 文件</code> 引号断裂的残骸、825 章引用过没写篇名的《素问》、1538 章明明写了
+免责声明却被正则判成缺失。这些都不是人故意做错，是<strong>改了 A 忘了 B</strong>。</p>
+<p>门的写法因此有一条硬要求：<strong>判据要能自己复算</strong>。不是「检查有没有写免责声明」，
+而是「用重算的结果与磁盘上的值比对」——重算结果不同就红，红得没有争议。</p>
+<h3 id="1-2-npm-run-check-把全部门串起来">1.2 <code>npm run check</code> 把全部门串起来</h3>
+<div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">npm run check          # 结构 → 契约 → 反造假 → 产物 → 整洁度，一路 &amp;&amp; 串下去
+npm run check:av       # 另一条线：音画台账（--deep 才查多媒体）
+npm run check:docs     # 文档质量（与 audit_curriculum 不是一回事）</code></pre></div>
+<p>它是一串 <code>&amp;amp;&amp;amp;</code>：<strong>前面一道红，后面的门根本不跑</strong>。这是有意的——结构都不对的时候，
+讨论引文是否可核没有意义。所以读红的第一步永远是「它是第几道」。</p>
+<h3 id="1-3-三层-各自的判据不一样">1.3 三层，各自的判据不一样</h3>
+<div class="table-wrap"><table><thead><tr><th>层</th><th>问的问题</th><th>红了说明</th></tr></thead><tbody><tr><td>结构门</td><td>课程树/路径/契约形状对不对</td><td>数据或脚手架出了问题，内容再对也没用</td></tr><tr><td>契约门</td><td>每章的正文、代码、小测、产出物是否自洽</td><td>内容是「写了」，但经不起复算</td></tr><tr><td>反造假门</td><td>引文、署名、证候归属是否可回溯</td><td>这是最严重的一类，机器只能判它判得了的部分</td></tr></tbody></table></div>
+<h2 id="二-结构门">二、结构门</h2>
+<h3 id="2-1-课程树审计-audit_curriculum-js">2.1 课程树审计：<code>audit_curriculum.js</code></h3>
+<p>拦的是 <code>curriculum.json</code> 与实际目录的偏离：某门学科登记了 12 章但盘上只有 10 章、
+章节号跳号、<code>chapters.json</code> 与 <code>curriculum.json</code> 的学科名不一致。</p>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">· 01-zhongyi 选修 5 门（不计入必修基准）
+   · 02-zhongyao 选修 3 门（不计入必修基准）
+   · 06-guanli 选修 9 门（不计入必修基准）
+   · 07-zhineng 选修 1 门（不计入必修基准）
+   · 先修覆盖率 100% = 172 / (189 − 17 已登记根课)
+═══ tcmai-engineering-from-scratch · 课程审计 ═══
+
+  ✅ L0 先修图: 294 条边 · 根课 17（登记 17）· 最长先修链 7 层 · 跨院系 55 条 · 覆盖率 100%
+  ✅ L0 数据层: 9 院系 / 189 学科 / 学期与类型字段全部合法
+  ✅ L1 结构层: 已落盘院系/学科的 README + meta.json + 章节知识结构齐备
+  ✅ L2 契约层: 2169 个已建章节通过 docs/quiz/outputs 契约
+  ✅ L3 内容层: 2169 个已建章节通过 引文/免责/代价与边界/篇幅 校验
+
+─── 统计 ───
+  院系 9 · 学科 189 · 章节目标 2169 · 已建章节 2169
+  提示 0 · 错误 0
+
+✅ 审计通过</code></pre></div>
+<p>读法：<code>提示</code> 是「可以但现在别」的事（比如某章还没建），<code>错误</code> 是必须停下来的。
+两者都为 0 才算过。</p>
+<h3 id="2-2-脚手架路径-check_scaffold_paths-py">2.2 脚手架路径：<code>check_scaffold_paths.py</code></h3>
+<p>拦的是正文里引用的 <code>standards/…</code> 路径。规则是：一门课引用的底本目录必须是
+<strong>该课众数</strong>，或者在 <code>meta.json</code> / <code>standards/__crossrefs.json</code> 里备案说明。
+不是「不许引别的」——是「引了别的要说清为什么」，否则半年后没人知道这个路径是不是笔误。</p>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">路径无残留（189 个学科全部通过）。</code></pre></div>
+<p>读法：红了会给「学科 · 章节 · 引用路径 · 该课众数」四列。90% 的情况是把
+<code>standards/xxx</code> 写成了近似的 <code>standards/xx</code>，改路径；剩下 10% 是真要跨课引用，去备案。</p>
+<h3 id="2-3-课程契约-test_curriculum_contract-js">2.3 课程契约：<code>test_curriculum_contract.js</code></h3>
+<p>拦的是「元组形状」：院系/学科/章节的编号、slug、必填字段、章节数与学时的加总关系。
+它和审计的分工是——审计看<strong>内容层的偏离</strong>，契约测试看<strong>结构层的字段</strong>。</p>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console"># fail 0
+# cancelled 0
+# skipped 0
+# todo 0</code></pre></div>
+<h2 id="三-契约门">三、契约门</h2>
+<h3 id="3-1-章节代码可执行-test_chapter_code-js">3.1 章节代码可执行：<code>test_chapter_code.js</code></h3>
+<p>这是最重的一道门：2,169 章，每章跑一次 <code>node code/main.js</code> 与 <code>node --test code/main.test.js</code>，
+共 13,015 个子测试。它验证的不是「代码写得好看」，是<strong>正文里承诺的命令真的能跑，
+跑出来的数字与正文一致</strong>。</p>
+<p>它慢（本机约 11–13 分钟），所以 CI 里单独成 job，与内容审计并行跑。</p>
+<p><strong>它红了先别改正文</strong>。绝大多数情况是「正文改了、钉值没跟着重算」，正确动作是
+<code>npm run repin:chapters</code>（它只重钉体量与结构类数字，不碰引文接地条数、算术量、quiz 题数）。
+如果 repin 说「非体量数字断言 → 需人工」，那才是内容问题。</p>
+<h3 id="3-2-习题同源-check_chapter_exercises-js">3.2 习题同源：<code>check_chapter_exercises.js</code></h3>
+<p>拦的是习题与正文脱钩：脚手架残留的占位题干、题型不全、解释太短、
+判据在正文里找不到（题目考的东西正文没讲）。</p>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">扫描已登记科目 189 门 / 2169 章（跳过未登记 10 门）
+✅ 习题与正文同源（无脚手架残留、题型齐、解释够长、判据可在正文找到）</code></pre></div>
+<h3 id="3-3-产出物同源-check_chapter_outputs-js">3.3 产出物同源：<code>check_chapter_outputs.js</code></h3>
+<p>每章 <code>outputs/</code> 下的 <code>prompt-*.md</code> / <code>skill-*.md</code> 是可复用交付物。这道门查它们
+不是模板复制：入口真实（引用的章节目录存在）、声明数字与实测一致、引用可核。</p>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">扫描已登记科目 189 门 / 2169 章
+✓ 章节 outputs 与正文同源（无脚手架残留、入口真实、声明数字与实测一致、引用可核）</code></pre></div>
+<h2 id="四-反造假门">四、反造假门</h2>
+<h3 id="4-1-引文可核-test_content_review-js">4.1 引文可核：<code>test_content_review.js</code></h3>
+<p>这门的边界值得单独说，因为它最容易写成「逼人编造」的门：</p>
+<ul><li><strong>只判能核的</strong>：本仓存有全文的典籍（素问/灵枢/伤寒论/金匮要略），如果正文里</li></ul>
+<p>  《书名》后紧跟直引，而这段引文在底本里唯一属于某一篇、正文又没写篇名，才判红。</p>
+<ul><li><strong>核不到的进人工清单</strong>，不判红：书级提及（《说文》《尔雅》《康熙字典》没有「篇」这一级）、</li></ul>
+<p>  底本未收、同文多篇——判红只会逼人写一个他没把握的篇名。</p>
+<p>判据的这段注释写在 <code>tests/test_content_review.js</code> 里，附实测数字（825 章命中、697 个书名）。</p>
+<h3 id="4-2-去名与底本署名-check_anon_names-js">4.2 去名与底本署名：<code>check_anon_names.js</code></h3>
+<p>三层口径：成稿层（docs/quiz/textbooks/narration）不署个人姓名与职称；底本层
+（<code>standards/**/{units,底本}.json</code>）<strong>保留</strong>原著署名——那是「逐字可查」的证据本身。
+这道门有两个方向：正向扫黑名单，反向守「底本署名不被误伤」。</p>
+<h3 id="4-3-证候辞典四层">4.3 证候辞典四层</h3>
+<p>数据层（18+ 件辞典的幂等重建）→ 编码器（12 门黄金样例 + 两条危候 + 负例）→
+接口（<code>/health /encode /search /hou /openapi.json</code> 自检）→ 百姓页（页面内核 == 接口结论）。
+四层在 CI 里是一个 job，任何一层红都停。</p>
+<h2 id="五-产物门">五、产物门</h2>
+<h3 id="5-1-dist-与-outputs-的白名单">5.1 <code>dist/</code> 与 <code>outputs/</code> 的白名单</h3>
+<p>生成物只能落在登记过的地方：<code>dist/</code> 六件、<code>outputs/</code> 三件。多一个文件就红。
+这样「临时产物」不会以「反正没人管」的方式留在根目录。</p>
+<h3 id="5-2-站点产物-test_site_artifacts-js">5.2 站点产物：<code>test_site_artifacts.js</code></h3>
+<p>重跑 <code>site/pages.js</code> + <code>site/build.js</code>，比对产物形状：<code>data.js</code> 能被解析、章节数与
+<code>curriculum.json</code> 一致、<code>content-index.js</code> 的 key 都能在正文里找到对应文件。</p>
+<h3 id="5-3-readme-计数漂移-check_readme_counts-js">5.3 README 计数漂移：<code>check_readme_counts.js</code></h3>
+<p>README 里的「9 院系 · 189 学科 · 2169 章节 · 11547 学时」是从 <code>catalog.json</code> 现算的。
+这道门只比数字，不改文案；main 上它会自愈（<code>--fix</code> 后由 CI 提交），PR 上只提示。</p>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">✅ README 计数与 catalog 一致
+   9 院系 · 189 学科 · 2169 章节 · 11547 学时
+✅ FORKING.md 扫描数一致（12324 个 md）
+✅ FORKING.md scope 行一致（2169 章节 · 11547 学时）</code></pre></div>
+<h2 id="六-整洁度门">六、整洁度门</h2>
+<h3 id="6-1-根目录白名单-check_root_hygiene-js">6.1 根目录白名单：<code>check_root_hygiene.js</code></h3>
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">✅ 仓库整洁度：根目录 42 个条目全部在册 · outputs/ 只放索引三件 · .gitignore 受保护规则 12 条全部在位 · 全库已跟踪文件无事故命名/临时文件 · 无 git add -f 痕迹</code></pre></div>
+<p>根目录只允许登记过的名字。新增要入库的文件，先在脚本的 <code>ALLOW</code> 里登记——
+逼一次「它为什么必须在根目录」的决定。</p>
+<h3 id="6-2-gitignore-是受保护资产">6.2 <code>.gitignore</code> 是受保护资产</h3>
+<p>删掉一行 <code>_tmp*</code> 规则，原来的门禁<strong>依然全绿</strong>：它只看已跟踪文件，规则没了就等于门开了。
+所以 12 条关键规则本身也在校验范围内，缺一条就红。</p>
+<h3 id="6-3-git-add-f-的痕迹">6.3 <code>git add -f</code> 的痕迹</h3>
+<p><code>git ls-files -ci --exclude-standard</code> 能揪出「已被忽略却仍被跟踪」的文件——那是临时文件
+溜进 main 的唯一现实路径。这道判据加进来之前，仓库里真的躺着 85 个这样的文件（三个 <code>_tmp_*</code> 目录）。</p>
+<h2 id="七-读红-先定位-再改">七、读红：先定位，再改</h2>
+<h3 id="7-1-第一步永远是-它是第几道">7.1 第一步永远是「它是第几道」</h3>
+<p><code>npm run check</code> 红在第 N 道时，后面的门<strong>没有跑过</strong>，所以不能假设它们是对的。
+判断顺序：结构 → 契约 → 产物 → 整洁度。反造假门的红单独处理，因为它可能需要回改正文。</p>
+<h3 id="7-2-诊断优先于猜测-diag_chapter_fails-js">7.2 诊断优先于猜测：<code>diag_chapter_fails.js</code></h3>
+<p>章节门一次报几百条时，<strong>不要从 CI 日志里数</strong>。<code>tests/test_chapter_code.js</code> 把每章的输出
+塞进一条 error，日志只留尾部 50 行——失败子测试的 stack 会被截掉，从日志统计只会得到
+「391 条抓不到行号」这种假象（真实数字是 6）。</p>
+<p>正确做法是逐章直跑，把真实失败行落成台账：</p>
+<div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node scripts/diag_chapter_fails.js            # 6 并发，约 2.5 分钟，输出 TSV
+node scripts/diag_chapter_fails.js --limit=60 # 冒烟</code></pre></div>
+<h3 id="7-3-三个真实案例">7.3 三个真实案例</h3>
+<div class="table-wrap"><table><thead><tr><th>现象</th><th>真正的原因</th><th>教训</th></tr></thead><tbody><tr><td>503 章都报「非体量数字断言 → 需人工」</td><td>repin 认不出三种写法：<code>/2,949 汉字/</code>（写死在 stdout 正则）、<code>EXPECT.hanzi</code>（两边都是变量）、一个 test 里 4–6 条断言（node:test 遇首条失败就抛）</td><td>工具说「需人工」不等于真的是内容问题，先看它认不认这个形态</td></tr><tr><td>12 章 8 条断言全红</td><td><code>main.test.js</code> 来自「教材单元层」模板，要读 <code>standards/&amp;lt;课&amp;gt;/units.json</code>；而这两门是手册线实践课，<code>standards</code> 下根本没有这个文件</td><td>两份模板拼在一起时，先问「它们读的是同一份数据吗」</td></tr><tr><td>26/03 的 t 检验一直是 NaN</td><td>`(text.match(/…(\\d+)/) \</td><td>\</td><td>[])[2]<code> —— 正则只有一个捕获组，</code>[2]` 恒 undefined</td><td>下标写错不会报错，只会静默算成 NaN；所以要有「算术里不许出现 NaN」这条断言</td></tr></tbody></table></div>
+<h2 id="八-重出这本手册">八、重出这本手册</h2>
+<h3 id="8-1-每条命令块都由-capture-生成">8.1 每条命令块都由 capture 生成</h3>
+<div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node manuals/gates-101/capture.js --check   # 重跑所有 run 标记，与正文比对（CI 跑这个）
+node manuals/gates-101/capture.js --write   # 重出（写完必须人读一遍，确认文字讲的就是这个输出）</code></pre></div>
+<p>正文里的命令块长这样，<code>run</code> 标记是契约，块内容是产物：</p>
+<div class="codeblock"><div class="codeblock-lang">markdown</div><pre><code class="lang-markdown">```console
+✗ 整洁度门未通过：1 项
+   [根目录目录 &quot;manuals&quot; —— 未在 ALLOW 名单登记] 1 项
+      根目录目录 &quot;manuals&quot; —— 未在 ALLOW 名单登记
+
+处理办法：
+  · 临时文件/事故文件：`git rm --cached` 后删除，或移进仓库外的归档目录（scratch/ 与 tmp/ 已 gitignore，但根目录外更安全）；
+  · 真要入库的新文件：在 scripts/check_root_hygiene.js 的 ALLOW 里登记，并在 CONTRIBUTING.md 写明用途；
+  · 命中「已在忽略却仍被跟踪」：`git rm --cached &lt;路径&gt;`（保留磁盘副本）后提交；
+  · 命中「.gitignore 缺少受保护规则」：恢复该行，或在 REQUIRED_IGNORES 里显式删掉并说明理由。</code></pre></div>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">
+### 8.2 版本行从哪来
+
+页脚的「`v1.44.0 · &lt;commit&gt; · 2026-11-30 · 2026.11`」四个字段分别来自：
+`package.json` 的 `version`、`git rev-parse --short HEAD`、capture 运行日期、`manual.json` 的 `edition`。
+它们由 `scripts/build_manuals.js` 在生成页面时现取，不手写。
+</code></pre></div>
+<hr/>
+<p class="muted">重出这本手册的命令块：<code>node manuals/gates-101/capture.js</code>
+（加 <code>--check</code> 只比对，加 <code>--write</code> 重出）</p>
+</div>
+</main>
+<footer class="site-footer"><div class="inner">
+  <div>© 2026 tcmai-engineering-from-scratch · MIT</div>
+  <div><a href="../README.md">README</a> · <a href="../CONTRIBUTING.md">贡献手册</a> · <a href="../ROADMAP.md">ROADMAP</a></div>
+  <div class="small">教育用途，不构成临床诊疗建议。</div>
+</div></footer>
+</body>
+</html>
