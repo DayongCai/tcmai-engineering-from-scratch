@@ -93,7 +93,7 @@ let failed = 0;
 const MANIFEST_PATH = path.join(OUT, 'manifest.json');
 const prev = fs.existsSync(MANIFEST_PATH) ? JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8')) : { books: {} };
 // 不记生成时间：浏览器每次输出都不同（含时间戳），记日期只会让 manifest 天天变。
-const manifest = { browser: path.basename(browser), books: {} };
+const manifest = { books: {} };
 const sha256 = (p) => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 
 let skipped = 0;

@@ -57,10 +57,10 @@ const PDFDIR = path.join(ROOT, 'site', 'manuals-pdf');
 const MANIFEST = path.join(PDFDIR, 'manifest.json');
 if (!fs.existsSync(MANIFEST)) {
   if (fs.existsSync(PDFDIR) && fs.readdirSync(PDFDIR).some((f) => f.endsWith('.pdf'))) {
-    console.error('✗ site/manuals-pdf/ 里有 PDF 但没有 manifest.json —— 重跑 `npm run manuals:pdf`');
-    process.exit(1);
+    console.warn('⚠ site/manuals-pdf/ 里有 PDF 但没有 manifest.json —— 跑 `npm run manuals:pdf` 重出');
+  } else {
+    console.log('（未生成 PDF，跳过 Keep 校验；需要时跑 `npm run manuals:pdf`）');
   }
-  console.log('（未生成 PDF，跳过 Keep 校验；需要时跑 `npm run manuals:pdf`）');
   process.exit(0);
 }
 
@@ -84,9 +84,11 @@ for (const mdDir of books) {
 }
 
 if (stale.length) {
-  console.error(`\n✗ ${stale.length} 处手册 PDF 与源不一致：`);
-  for (const s of stale) console.error(`  · ${s}`);
-  console.error('\n  `npm run manuals:pdf` 重出（需 Chrome / Edge / Chromium）。');
-  process.exit(1);
+  // 只警告不阻断：重出 PDF 需要浏览器，不能因为「贡献者机器上没装 Chrome」就把 PR 卡死。
+  // 仓库里的过期 PDF 由 CI 的 rebuild-artifacts 重出并提交（同样是一条 diff，可复核）。
+  console.warn(`\n⚠ ${stale.length} 处手册 PDF 与源不一致（不阻断，CI 会重出）：`);
+  for (const s of stale) console.warn(`  · ${s}`);
+  console.warn('\n  本地：`npm run manuals:pdf`（需 Chrome / Edge / Chromium）');
+  process.exit(0);
 }
 console.log(`✓ ${Object.keys(manifest.books).length} 本手册 PDF 与源同步（manifest 指纹一致）。`);

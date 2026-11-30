@@ -206,6 +206,9 @@ jobs:
           node site/build.js
           # 工程手册：manuals/ 改了要重出站点页（site/manuals.html 与 site/manual-*.html）
           node scripts/build_manuals.js
+          # 手册 PDF（Keep 层）：增量重出 —— 源指纹没变就跳过；runner 自带 Chrome。
+          # 缺浏览器时只告警不阻断：过期 PDF 不该卡住任何人，但也不该长期留在仓库里。
+          node scripts/build_manuals_pdf.js || echo "⚠ 手册 PDF 未重出（缺浏览器），site/manuals-pdf/ 保持原状"
           # 证候辞典：数据层（正文层 JSON 变了就要重出 19 件）与百姓页
           python scripts/build_zhenghou_cidian.py || true
           node scripts/build_zhenghou_site.js || true

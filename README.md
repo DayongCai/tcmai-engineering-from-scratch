@@ -308,7 +308,8 @@ node scripts/check_root_hygiene.js   # 根目录只许登记过的名字；dist/
 3. **生成页可重建**：`site/manuals.html` 与 `site/manual-<slug>.html` 由 `scripts/build_manuals.js`
    从 `manuals/*/{manual.json,index.md}` 生成，`--check` 会拦住手改。
 4. **PDF 跟代码同版本，留在站点目录**：`site/manuals-pdf/<slug>.pdf` 由浏览器 print-to-pdf 生成，
-   `manifest.json` 记着每本 PDF 的源文件指纹——正文改了没重出 PDF，`manuals:check` 判红。
+   `manifest.json` 记着每本 PDF 的源文件指纹——正文改了没重出 PDF，`manuals:check` 会点名提示
+   （不阻断：重出需要浏览器，不该因为机器上没 Chrome 就把 PR 卡死），CI 的 rebuild 会补上。
    手册不进 release：书的成品（几十 MB）才走 `tcm-course-books`，手册要的是「跟着 diff 一起变」。
 
 ```bash

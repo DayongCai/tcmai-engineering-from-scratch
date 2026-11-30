@@ -35,9 +35,15 @@ manuals/<slug>/
 
 两条线不混：`npm run manuals:pdf` 只动手册，书的打包走发版脚本。
 
-**PDF 过期会被拦住**：`build_manuals_pdf.js` 生成时把每本源文件（`index.md` / `manual.json`）的
-sha256 写进 `site/manuals-pdf/manifest.json`；`manuals:check` 比对指纹，对不上就报
-「index.md 改过，PDF 没重出」并 exit 1。留在仓库里的旧 PDF 比没有 PDF 更糟——读者会以为那就是当前版本。
+**PDF 过期会被点名，但不由它卡门**：`build_manuals_pdf.js` 生成时把每本源文件（`index.md` /
+`manual.json`）的 sha256 写进 `site/manuals-pdf/manifest.json`；`manuals:check` 比对指纹，
+对不上就报「index.md 改过，PDF 没重出」——**只提示，不阻断**。
+
+为什么是提示而不是判红：重出 PDF 需要本机有 Chrome / Edge / Chromium。把「装没装浏览器」
+设成合并门槛，等于给贡献者加一道与其改动无关的门槛。真正的兜底在 CI：`rebuild-artifacts`
+在 main 上跑 `node scripts/build_manuals_pdf.js`（runner 自带 Chrome、增量重出），
+把 PDF 连同其余生成物一起提交。留在仓库里的旧 PDF 比没有 PDF 更糟，所以这条不能不管——
+只是「谁来补」交给机器，不交给人。
 
 ## 两条硬规则
 
