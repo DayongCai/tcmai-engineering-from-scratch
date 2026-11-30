@@ -37,7 +37,7 @@
 <p><a href="manuals.html">← 全部手册</a></p>
 <h1>教材底本 101</h1>
 <p class="muted">standards/ 那一层：数据从哪来，改了什么要重跑什么</p>
-<p class="doc-ver">standards/ 底本层 + sources/ 原件 + data/handbook 手册线 · v1.44.0 · ebd69402b · 2026-11-30 · 2026.11 · 8 parts · 4 sections · 2 captured</p>
+<p class="doc-ver">standards/ 底本层 + sources/ 原件 + data/handbook 手册线 · v1.44.0 · ebd69402b · 2026-11-30 · 2026.11 · 8 parts · 16 sections · 2 captured</p>
 <h1 id="教材底本-101">教材底本 101</h1>
 <p>前两本讲「门怎么判」和「人怎么交」，这本讲<strong>数据从哪来</strong>：<code>standards/</code> 那一层里，哪些是母本教材派生的、
 哪些是正文自算的、哪些是共享数据；<code>units.json</code> 与 <code>底本.json</code> 各记什么；改了底本要跑哪四道校验。</p>
@@ -87,13 +87,16 @@
 <strong>底本层保留原著署名</strong>（主编/版次/ISBN）——那是「逐字可查」的依据，去名脚本不得越过这一层
 （<code>check_anon_names</code> 有反向守卫，见《门禁 101》4.2）。</p>
 <h2 id="三-三种来源-三种派生器">三、三种来源，三种派生器</h2>
+<h3 id="3-1-一张对照表">3.1 一张对照表</h3>
 <div class="table-wrap"><table><thead><tr><th>来源</th><th>派生器</th><th>底本特征</th></tr></thead><tbody><tr><td>母本教材 xlsx</td><td><code>python scripts/build_textbook_units.py</code></td><td><code>source.kind = textbook</code>，坐标指向 xlsx 的章·节</td></tr><tr><td>正文自算</td><td>各课的 <code>scratch/mk_units_from_docs.py</code> 类脚本</td><td><code>底本.json</code> 的 <code>note</code> 写「无独立母本，底本即课程正文」</td></tr><tr><td>外源语料</td><td><code>python scripts/build_kouqiang_sources.py</code> 等</td><td><code>standards/materials/**</code>，与 units 分开</td></tr></tbody></table></div>
+<h3 id="3-2-派生器加-check-幂等">3.2 派生器加 <code>--check</code> 幂等</h3>
 <p>三种都走同一个模式：<strong>派生器 + <code>--check</code> 幂等</strong>。改了什么就重跑什么，
 <code>--check</code> 发现磁盘与重算结果不一致就红。这条规矩让「底本」不是一份静态快照，而是可重建的产物。</p>
 <p>另有三门经典课（素问/灵枢、伤寒论、金匮要略）走 <code>build_classics_units.py</code> 与专门的全文派生器，
 它们的单元粒度是「篇」而不是「节」——因为经典本来就按篇分。</p>
 <h2 id="四-底本-json-骨架与出处">四、底本.json：骨架与出处</h2>
 <p><code>底本.json</code> 是<strong>轻量骨架</strong>：不存单元正文，只记这门课的章、每章单元数与汉字数，外加来源。</p>
+<h3 id="4-1-一条-generated-指出该跑什么">4.1 一条 <code>$generated</code> 指出该跑什么</h3>
 <div class="codeblock"><div class="codeblock-lang">json</div><pre><code class="lang-json">{
   &quot;$generated&quot;: &quot;python scratch/mk_units_from_docs.py&quot;,
   &quot;note&quot;: &quot;无独立母本课程：底本即课程正文，按「## 节」切分；底本.json 只记骨架与来源文件。&quot;,
@@ -102,10 +105,14 @@
   &quot;chapters&quot;: [ { &quot;no&quot;: 1, &quot;title&quot;: &quot;…&quot;, &quot;units&quot;: 4, &quot;hanzi&quot;: 2176 } ]
 }</code></pre></div>
 <p><code>$generated</code> 是它的关键字段：<strong>记着哪个脚本生成的</strong>。看到这个字段就知道该跑什么来重建，
-不用去猜。「哪门课有底本、哪门没有」不构成缺陷——骨架只在需要「先看规模再进正文」的场合才有用。</p>
+不用去猜。</p>
+<h3 id="4-2-为什么只有-84-门有">4.2 为什么只有 84 门有</h3>
+<p>「哪门课有底本、哪门没有」不构成缺陷——骨架只在需要「先看规模再进正文」的场合才有用。</p>
 <h2 id="五-母本-xlsx-与-sources">五、母本 xlsx 与 <code>sources/</code></h2>
+<h3 id="5-1-文件名为什么必须原样">5.1 文件名为什么必须原样</h3>
 <p>母本原件放在 <code>sources/</code>，<strong>文件名必须保持来源原样</strong>（<code>qhzy-黄帝内经(通读注释版).xlsx</code> 这类），
 因为出处用 sha256 对账，改一个字符就对不上。这也是根目录整洁度门为什么对 <code>sources/**</code> 放宽半角括号。</p>
+<h3 id="5-2-一个语料库目录长什么样">5.2 一个语料库目录长什么样</h3>
 <p>一个外源语料库目录长这样：</p>
 <div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">standards/materials/&lt;库&gt;/
   source-map.json        指纹：源文件 + sha256 + 切分规则
@@ -114,15 +121,18 @@
   content.json           纯派生（几十 MB，gitignore，可由源重跑）</code></pre></div>
 <p><code>content.json</code> 不入库的理由写得很直白：它是<strong>纯派生</strong>，重跑一次就有；入库只会让仓库变胖且永远过时。</p>
 <h2 id="六-外源语料-19-套-materials">六、外源语料：19 套 materials</h2>
+<h3 id="6-1-与课程底本的分工">6.1 与课程底本的分工</h3>
 <p><code>standards/materials/</code> 现在有 19 套（陈瑞春讲稿、伤寒、音频转写等）。它们与课程底本的区别是：
 底本是「一门课照着一本教材」，语料是「一批材料供多门课引用」。所以它们没有 <code>units.json</code>，
 只有 <code>source-map.json</code> + 人读全本 + 摘录。</p>
+<h3 id="6-2-引用关系由谁记录">6.2 引用关系由谁记录</h3>
 <p>引用关系由 <code>data/external-refs.json</code> 与各课的 <code>doc-config.json</code> 记录，<code>check_source_paths</code> 守
 「路径形态正确、无重复前缀」。</p>
 <h2 id="七-手册线-18-门-130-章">七、手册线：18 门 130 章</h2>
 <p>有 18 门课（轮转、毕设、实践、handbook）不走母本派生，而是走<strong>手册线</strong>：
 数据在 <code>data/handbook/&amp;lt;dept&amp;gt;__&amp;lt;subject&amp;gt;.json</code>，由 <code>scripts/build_handbook_textbooks.js</code> 生成
 <code>handbook-v1</code> 结构的教材章（H.1–H.7 七节 + 步骤/清单/失效/考核/模板）。</p>
+<h3 id="7-1-handbook-v1-的结构">7.1 handbook-v1 的结构</h3>
 <p>这条线有独立的契约与校验：</p>
 <div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">═══ 操作型章契约（handbook-v1）═══
 
@@ -130,10 +140,15 @@
   ✅ 结构：H.1–H.7 七节齐全 · 步骤 ≥4 · 清单 ≥6 · 失效 ≥3 · 考核 ≥3 · 模板 ≥4 字段
   ✅ 篇幅与声明：每章 ≥400 汉字，且带免责/边界声明
   ✅ 契约一致：18 门 meta.json 的 textbook.contract = handbook-v1</code></pre></div>
+<h3 id="7-2-不要用通用生成器覆盖">7.2 不要用通用生成器覆盖</h3>
 <p><strong>不要用通用教材生成器覆盖手册线的产物</strong>——两者结构不同（通用线是 MOTTO/PROBLEM/CONCEPT，
 手册线是 H.1–H.7），覆盖会直接让 <code>check_handbook_contract</code> 红。</p>
 <h2 id="八-改了底本要跑什么">八、改了底本要跑什么</h2>
+<p>底本改动的影响面比正文大：一门课的 <code>units.json</code> 变了，教材汇总、链条台账、
+站点统计都会跟着变。下面按「我改了什么」列命令。</p>
+<h3 id="8-1-五类改动对应五条命令">8.1 五类改动对应五条命令</h3>
 <div class="table-wrap"><table><thead><tr><th>我改了什么</th><th>必须跑</th></tr></thead><tbody><tr><td>母本 xlsx（换版、补页）</td><td><code>python scripts/build_textbook_units.py</code> → <code>--check</code> → <code>npm run check</code></td></tr><tr><td>经典课底本（素问/伤寒/金匮）</td><td>对应 <code>build_*_units.py</code> 的 <code>--check</code>；再跑 <code>tests/test_*_text.js</code></td></tr><tr><td><code>data/handbook/*.json</code></td><td><code>node scripts/build_handbook_textbooks.js</code> → <code>check_handbook_contract.js</code></td></tr><tr><td>外源语料</td><td><code>python scripts/import_materials.js</code> 或对应 <code>build_*_sources.py --check</code></td></tr><tr><td>任何底本改动</td><td><code>python scripts/build_textbook_chain.py --check</code>（台账：学科/章/视频对齐）与 <code>npm run check</code></td></tr></tbody></table></div>
+<h3 id="8-2-总账-chain-check">8.2 总账：<code>chain --check</code></h3>
 <p>最后一行是总账：<code>build_textbook_chain.py --check</code> 一旦红，说明底本、章节、视频三者的数量关系断了，
 它比任何单课的 <code>--check</code> 都先告诉你「整个链条不再自洽」。</p>
 <hr/>

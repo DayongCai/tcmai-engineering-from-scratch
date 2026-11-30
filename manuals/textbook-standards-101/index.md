@@ -78,11 +78,15 @@ standards/ 底本层：216 个课程目录
 
 ## 三、三种来源，三种派生器
 
+### 3.1 一张对照表
+
 | 来源 | 派生器 | 底本特征 |
 |---|---|---|
 | 母本教材 xlsx | `python scripts/build_textbook_units.py` | `source.kind = textbook`，坐标指向 xlsx 的章·节 |
 | 正文自算 | 各课的 `scratch/mk_units_from_docs.py` 类脚本 | `底本.json` 的 `note` 写「无独立母本，底本即课程正文」 |
 | 外源语料 | `python scripts/build_kouqiang_sources.py` 等 | `standards/materials/**`，与 units 分开 |
+
+### 3.2 派生器加 `--check` 幂等
 
 三种都走同一个模式：**派生器 + `--check` 幂等**。改了什么就重跑什么，
 `--check` 发现磁盘与重算结果不一致就红。这条规矩让「底本」不是一份静态快照，而是可重建的产物。
@@ -93,6 +97,8 @@ standards/ 底本层：216 个课程目录
 ## 四、底本.json：骨架与出处
 
 `底本.json` 是**轻量骨架**：不存单元正文，只记这门课的章、每章单元数与汉字数，外加来源。
+
+### 4.1 一条 `$generated` 指出该跑什么
 
 ```json
 {
@@ -105,12 +111,20 @@ standards/ 底本层：216 个课程目录
 ```
 
 `$generated` 是它的关键字段：**记着哪个脚本生成的**。看到这个字段就知道该跑什么来重建，
-不用去猜。「哪门课有底本、哪门没有」不构成缺陷——骨架只在需要「先看规模再进正文」的场合才有用。
+不用去猜。
+
+### 4.2 为什么只有 84 门有
+
+「哪门课有底本、哪门没有」不构成缺陷——骨架只在需要「先看规模再进正文」的场合才有用。
 
 ## 五、母本 xlsx 与 `sources/`
 
+### 5.1 文件名为什么必须原样
+
 母本原件放在 `sources/`，**文件名必须保持来源原样**（`qhzy-黄帝内经(通读注释版).xlsx` 这类），
 因为出处用 sha256 对账，改一个字符就对不上。这也是根目录整洁度门为什么对 `sources/**` 放宽半角括号。
+
+### 5.2 一个语料库目录长什么样
 
 一个外源语料库目录长这样：
 
@@ -126,9 +140,13 @@ standards/materials/<库>/
 
 ## 六、外源语料：19 套 materials
 
+### 6.1 与课程底本的分工
+
 `standards/materials/` 现在有 19 套（陈瑞春讲稿、伤寒、音频转写等）。它们与课程底本的区别是：
 底本是「一门课照着一本教材」，语料是「一批材料供多门课引用」。所以它们没有 `units.json`，
 只有 `source-map.json` + 人读全本 + 摘录。
+
+### 6.2 引用关系由谁记录
 
 引用关系由 `data/external-refs.json` 与各课的 `doc-config.json` 记录，`check_source_paths` 守
 「路径形态正确、无重复前缀」。
@@ -138,6 +156,8 @@ standards/materials/<库>/
 有 18 门课（轮转、毕设、实践、handbook）不走母本派生，而是走**手册线**：
 数据在 `data/handbook/<dept>__<subject>.json`，由 `scripts/build_handbook_textbooks.js` 生成
 `handbook-v1` 结构的教材章（H.1–H.7 七节 + 步骤/清单/失效/考核/模板）。
+
+### 7.1 handbook-v1 的结构
 
 这条线有独立的契约与校验：
 
@@ -151,10 +171,17 @@ standards/materials/<库>/
   ✅ 契约一致：18 门 meta.json 的 textbook.contract = handbook-v1
 ```
 
+### 7.2 不要用通用生成器覆盖
+
 **不要用通用教材生成器覆盖手册线的产物**——两者结构不同（通用线是 MOTTO/PROBLEM/CONCEPT，
 手册线是 H.1–H.7），覆盖会直接让 `check_handbook_contract` 红。
 
 ## 八、改了底本要跑什么
+
+底本改动的影响面比正文大：一门课的 `units.json` 变了，教材汇总、链条台账、
+站点统计都会跟着变。下面按「我改了什么」列命令。
+
+### 8.1 五类改动对应五条命令
 
 | 我改了什么 | 必须跑 |
 |---|---|
@@ -163,6 +190,8 @@ standards/materials/<库>/
 | `data/handbook/*.json` | `node scripts/build_handbook_textbooks.js` → `check_handbook_contract.js` |
 | 外源语料 | `python scripts/import_materials.js` 或对应 `build_*_sources.py --check` |
 | 任何底本改动 | `python scripts/build_textbook_chain.py --check`（台账：学科/章/视频对齐）与 `npm run check` |
+
+### 8.2 总账：`chain --check`
 
 最后一行是总账：`build_textbook_chain.py --check` 一旦红，说明底本、章节、视频三者的数量关系断了，
 它比任何单课的 `--check` 都先告诉你「整个链条不再自洽」。
