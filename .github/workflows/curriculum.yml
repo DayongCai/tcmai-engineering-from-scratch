@@ -68,6 +68,8 @@ jobs:
       # 与别名表同一个盲区。build_xlsx_units.py 在无母本时按已落盘的 底本.json 校验。
       - name: 底本单元层（工作簿 → units）
         run: |
+          # opencc 用于繁简对齐（build_classics_units 需要），runner 未预装
+          pip install -q opencc-python-reimplemented
           python3 scripts/build_classics_units.py --check
           python3 scripts/build_textbook_units.py --check
           python3 scripts/build_xlsx_units.py --slug 02-yi-gu-wen --check
