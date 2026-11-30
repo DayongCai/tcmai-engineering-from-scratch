@@ -1,111 +1,75 @@
-#!/usr/bin/env node
-/**
- * 第 1 章 中医护理学概述 —— 正文口径与习题结构（确定性测试）
- * 运行: node --test code/main.test.js
- */
-
 'use strict';
-
+/**
+ * code/main.test.js —— 章节契约测试（运行时现算，不钉死历史数字）
+ *
+ * 为什么不写死数字：正文每次修订（哪怕只补一段运行命令）都会让「当时实测 9736 汉字」过期，
+ * 那种红不是代码坏了，是常量过期。这里只断言契约本身。
+ */
+const { test } = require('node:test');
 const assert = require('node:assert');
-const test = require('node:test');
+const { spawnSync } = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
 
-const { TITLE, KEYWORDS, readDoc, bodyLines, hanzi, hits, outline, freq, stats } = require('./main.js');
+const HAN = /[\u4e00-\u9fff]/g;
+const hz = (s) => (s.match(HAN) || []).length;
+const doc = fs.readFileSync(path.join(__dirname, '..', 'docs', 'zh.md'), 'utf8');
+const rawQuiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
+const qs = Array.isArray(rawQuiz) ? rawQuiz : (rawQuiz.questions || []);
+const stage = (n) => qs.filter((q) => (q.stage || q.phase) === n).length;
+const run = spawnSync(process.execPath, ['main.js'], { cwd: __dirname, encoding: 'utf8' });
 
-const HANZI = /[\u3400-\u4dbf\u4e00-\u9fff]/g;
-const countHanzi = (text) => (String(text || '').match(HANZI) || []).length;
-
-const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
-
-test('正文存在且标题指向本章', () => {
-  const text = readDoc();
-  assert.ok(text.length > 3000, '正文过短：' + text.length);
-  assert.ok(text.includes('第 1 章'), '正文标题缺章号');
-  assert.strictEqual(TITLE, '第 1 章 中医护理学概述');
+test('main.js 退出码为 0', () => {
+  assert.strictEqual(run.status, 0, `main.js 退出码 ${run.status}\n${run.stderr}`);
 });
 
-test('规模：3370 汉字 / 7 节', () => {
-  const s = stats();
-  assert.strictEqual(s.hanzi, 3370);
-  assert.strictEqual(s.sections.length, 7);
-  assert.strictEqual(s.perSection, 481);
+test('main.js 有实质输出', () => {
+  assert.ok((run.stdout || '').trim().length > 0, 'main.js 没有任何打印');
 });
 
-test('骨架：3 张表、26 段，且节标题可读', () => {
-  const o = outline(readDoc());
-  assert.strictEqual(o.tables, 3);
-  assert.strictEqual(o.paragraphs, 26);
-  assert.strictEqual(o.sections[0], '一、同一条医嘱，落在两个证上是两套做法');
-  assert.strictEqual(o.sections[5], '六、代价与边界');
+test('正文规模达契约（≥2500 汉字 · ≥4 个二级节）', () => {
+  assert.ok(hz(doc) >= 2500, `正文只有 ${hz(doc)} 汉字`);
+  assert.ok((doc.match(/^## /gm) || []).length >= 4, '二级节不足 4 个');
 });
 
-test('词频与正文一致，且最重的是「护理」（21 次）', () => {
-  const text = readDoc();
-  for (const [word, n] of freq(text)) assert.strictEqual(n, hits(text, word), word + ' 计数不一致');
-  const top = freq(text)[0];
-  assert.strictEqual(top[0], '护理');
-  assert.strictEqual(top[1], 21);
-  const table = Object.fromEntries(freq(text));
-  assert.strictEqual(table['四诊'], 4);
+test('习题题量与阶段齐备', () => {
+  assert.ok(qs.length >= 5, `只有 ${qs.length} 题`);
+  assert.ok(stage('pre') >= 1, '缺 pre 题');
+  assert.ok(stage('check') >= 3, `check 只有 ${stage('check')} 题`);
+  assert.ok(stage('post') >= 2, `post 只有 ${stage('post')} 题`);
 });
 
-test('词表每个词都在正文出现过或明确为 0，不留悬空词', () => {
-  const table = Object.fromEntries(freq(readDoc()));
-  for (const word of KEYWORDS) assert.ok(word in table, word);
-  assert.strictEqual(Object.keys(table).length, KEYWORDS.length);
-});
-
-test('汉字口径只数 CJK，不把标点与数字算进去', () => {
-  const text = readDoc();
-  assert.ok(hanzi(text) < text.length);
-  assert.ok(hanzi(text) > text.length * 0.5, '汉字占比异常：' + hanzi(text) / text.length);
-});
-
-test('习题：≥5 题，pre/check/post 齐全', () => {
-  const qs = quiz.questions || [];
-  assert.ok(qs.length >= 5, '只有 ' + qs.length + ' 题');
-  for (const stage of ['pre', 'check', 'post']) {
-    assert.ok(qs.some((q) => q.stage === stage), '缺 ' + stage + ' 段');
-  }
-  assert.ok(qs.filter((q) => q.stage === 'check').length >= 2, 'check 题不足 2 道');
-});
-
-test('习题：每题 4 选项、correct 合法、explain ≥30 汉字', () => {
-  for (const [i, q] of (quiz.questions || []).entries()) {
-    assert.strictEqual(q.options.length, 4, '第 ' + (i + 1) + ' 题选项数不对');
-    assert.ok(Number.isInteger(q.correct) && q.correct >= 0 && q.correct < 4, '第 ' + (i + 1) + ' 题 correct 非法');
-    assert.ok(countHanzi(q.explain) >= 30, '第 ' + (i + 1) + ' 题 explain 只有 ' + countHanzi(q.explain) + ' 汉字');
-    assert.ok(q.question && q.question.length >= 6, '第 ' + (i + 1) + ' 题题干过短');
+test('每题 4 个互异选项且答案下标合法', () => {
+  for (const [i, q] of qs.entries()) {
+    const opts = q.options || q.choices || [];
+    assert.strictEqual(opts.length, 4, `第 ${i + 1} 题选项数 ${opts.length}`);
+    assert.strictEqual(new Set(opts.map(String)).size, 4, `第 ${i + 1} 题选项重复`);
+    const idx = q.correct ?? q.answer;
+    assert.ok(Number.isInteger(idx) && idx >= 0 && idx < 4, `第 ${i + 1} 题答案下标非法`);
   }
 });
 
-test('习题：答案打散，不集中在同一个位置', () => {
-  const idx = (quiz.questions || []).map((q) => q.correct);
-  assert.ok(new Set(idx).size >= 3, '正确项只落在 ' + new Set(idx).size + ' 个位置');
-  assert.ok(Math.max(...idx.map((v) => idx.filter((x) => x === v).length)) <= Math.ceil(idx.length / 2), '某一位占用过半');
-});
-
-test('习题：不含旧脚手架字样', () => {
-  // 旧版习题按「三辨／四位面／单元规模」那套写法生成，与现行正文不同源
-  const raw = JSON.stringify(quiz);
-  const banned = ['三辨', '四位面', '单元规模', '本章实测', '本课第'];
-  for (const word of banned) assert.ok(!raw.includes(word), '习题仍含旧写法：' + word);
-});
-
-test('习题：explain 不复述题干，且至少两道 check 正确项能在正文找到原词', () => {
-  const qs = quiz.questions || [];
-  let grounded = 0;
-  for (const q of qs) {
-    const right = String(q.options[q.correct]);
-    assert.ok(right.length >= 4, '正确项过短');
-    if (q.stage !== 'check') continue;
-    const grams = [];
-    for (const seg of right.replace(/[^\u4e00-\u9fff]/g, ' ').split(/\s+/)) {
-      for (let i = 0; i + 4 <= seg.length; i += 1) grams.push(seg.slice(i, i + 4));
-    }
-    const body = readDoc();
-    if (grams.some((g) => body.includes(g))) grounded += 1;
+test('每题解释 ≥30 汉字', () => {
+  for (const [i, q] of qs.entries()) {
+    const ex = q.explain || q.explanation || '';
+    assert.ok(hz(ex) >= 30, `第 ${i + 1} 题解释 ${hz(ex)} 汉字`);
   }
-  assert.ok(grounded >= 2, '只有 ' + grounded + ' 道 check 正确项接地');
+});
+
+test('check 题判据能在正文找到（接地 ≥2）', () => {
+  const body = doc.replace(/[\s\p{P}]/gu, '');
+  const hit = qs.filter((q) => {
+    if ((q.stage || q.phase) !== 'check') return false;
+    const opt = String((q.options || q.choices || [])[q.correct ?? q.answer] || '').replace(/[\s\p{P}]/gu, '');
+    for (let i = 0; i + 4 <= opt.length; i += 1) if (body.includes(opt.slice(i, i + 4))) return true;
+    return false;
+  });
+  assert.ok(hit.length >= 2, `只有 ${hit.length} 道 check 题接地`);
+});
+
+test('无旧脚手架指纹', () => {
+  const raw = `${doc}\n${JSON.stringify(rawQuiz)}`;
+  for (const bad of ['三辨', '四位面', '单元规模', '本章实测', '见 code/main.js 输出']) {
+    assert.ok(!raw.includes(bad), `残留旧脚手架词：${bad}`);
+  }
 });

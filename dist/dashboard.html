@@ -66,7 +66,7 @@
     <div class="kpi"><div class="k">视频成片</div><div class="v">2169</div></div>
     <div class="kpi"><div class="k">产出物</div><div class="v">4338<small>undefined 章</small></div></div>
     <div class="kpi"><div class="k">测试套件</div><div class="v">105</div></div>
-    <div class="kpi"><div class="k">扫描 md</div><div class="v">12322<small>0 断链</small></div></div>
+    <div class="kpi"><div class="k">扫描 md</div><div class="v">12326<small>0 断链</small></div></div>
     <div class="kpi"><div class="k">版本</div><div class="v">1.44.0</div></div>
   </div>
 
@@ -85,7 +85,7 @@
     <thead><tr><th style="width:210px">工作流</th><th style="width:74px">状态</th><th>证据（来自仓库）</th></tr></thead>
     <tbody>
     <tr><td>[tcmP] 平台 · 站点</td><td><span class="pill s-done">已完成</span></td>
-        <td>site/ 11 个页面 · data/content/semtensor-spec/manifest/stats 生成于构建<div class="why">静态站 + 单文件离线快照；Range 请求与路径穿越防护已测</div></td></tr>
+        <td>site/ 12 个页面 · data/content/semtensor-spec/manifest/stats 生成于构建<div class="why">静态站 + 单文件离线快照；Range 请求与路径穿越防护已测</div></td></tr>
     <tr><td>[tcmP] 平台 · 视频流水线</td><td><span class="pill s-done">已完成</span></td>
         <td>2169 成片 · 17398 配音 · 26418 帧 · 4338 幻灯片/讲稿件<div class="why">TTS 降级链 edge-tts → Windows SAPI → 人工；时长用实测配音时长；字幕对视音差逐章实测（毫秒级）</div></td></tr>
     <tr><td>[textbooks] 教材 · 内容</td><td><span class="pill s-active">进行中</span></td>
@@ -99,7 +99,7 @@
     <tr><td>ICD-11 客户端（规格 ⑦）</td><td><span class="pill s-active">进行中</span></td>
         <td>本地库 13960 实体（MMS 2025-01）· 仓库 7 个编码 7/7 解析<div class="why">WHO API 通道需凭据（无凭据一律 401，本机未配置）；中文标题通道**未验证**</div></td></tr>
     <tr><td>质量门 · 审计与测试</td><td><span class="pill s-done">已完成</span></td>
-        <td>审计 L0–L3 · 105 个测试套件（112 个测试文件）· 链接扫描 12322 个 md（0 断链） · npm run check 四道门<div class="why">L3 内容层实测抓到 2 处契约违约；文档事实核对测试已 4 次抓到过期数字</div></td></tr>
+        <td>审计 L0–L3 · 105 个测试套件（112 个测试文件）· 链接扫描 12326 个 md（0 断链） · npm run check 四道门<div class="why">L3 内容层实测抓到 2 处契约违约；文档事实核对测试已 4 次抓到过期数字</div></td></tr>
     </tbody>
   </table>
 
@@ -141,18 +141,18 @@
 
   <h2>最近提交</h2>
   <div class="card git">
-    <div>05b6218f <b> docs(dist): 说明 outputs/ 为何不在 dist/，并与章节内 outputs/ 区分</b></div>
-    <div>507c77f6 <b> docs(contributing): 命名规则的例外写清，并说明为什么不设自动命名门</b></div>
-    <div>f4061469 <b> chore(repo): 整洁度门自检 .gitignore 与 git add -f · 根目录移出临时目录 · main 禁直推</b></div>
-    <div>6c60d169 <b> chore(repo): 生成物迁入 dist/ · 整洁度门独立成 job · main 分支保护</b></div>
-    <div>1990370b <b> fix(textbooks): 撤回逐章统一抬头，来源分类只留数据台账</b></div>
-    <div>4c071179 <b> feat(textbooks): 《中医诊断学》版式合并 · 智能系七门归类 · 眼科/美容两门规范化</b></div>
-    <div>bc50f10f <b> chore(derived): 外源参考层落库后重算 SCHEDULE（智能系正文 130.7 万 → 137.5 万）</b></div>
-    <div>709113a1 <b> feat(textbooks): 智能系 5 门补外源参考层（参考 E:/textbooks，+55,276 汉字）</b></div>
-    <div>9d578d0f <b> chore(derived): 附录章落库后重算 SCHEDULE（中医学 318→319 章 / 正文 881.1 万）</b></div>
-    <div>cee39886 <b> feat(textbooks): 衷中参西选读补附录章，母本 265/265 章全覆盖</b></div>
-    <div>09673ea3 <b> feat(textbooks): 衷中参西选读按「章-节-小节-段落」四级编码重排正文</b></div>
-    <div>0ae3a0b7 <b> feat(textbooks): 骨伤 10 门 + 《医学衷中参西录》选读入库，教材层 189/189 满覆盖</b></div>
+    <div>581cc05f <b> fix(repo): 目录更名 tcmai-engineering-from-scratch + 全库路径同步 + 讲稿字幕重抽</b></div>
+    <div>fc5718d3 <b> chore(ruleset): 手册门设为必需检查（5 → 7 项）+ 文档同步</b></div>
+    <div>ebe8dc8b <b> fix(manuals): 补提交索引页——上次只提交了详情页，索引里的 sections 统计没跟上</b></div>
+    <div>c7941259 <b> docs(manuals): 教材底本 101 补 12 个小节标题，4 节铺到 16 节</b></div>
+    <div>62d0b2a3 <b> feat(manuals): 第三本《教材底本 101》+ report_standards 只读报表</b></div>
+    <div>ebd69402 <b> feat(manuals): 第二本《章节契约 101》+ check_manuals 汇总 + scaffold --dry</b></div>
+    <div>098f41a3 <b> fix(manuals): capture 只订环境无关的命令 · 版本行改用 captured_commit</b></div>
+    <div>1a4a4aaf <b> feat(manuals): 工程手册 —— manuals/ 目录 + 站点页 + capture 校验（参考 aiengineeringfromscratch.com/manuals）</b></div>
+    <div>1e440699 <b> fix(26-guanli/03-fangan-shixian): 样本量 n 取错捕获组，t 检验一直算成 NaN</b></div>
+    <div>2ffb0e45 <b> fix(06-guanli): 重写 25/26 两门实践课的章节测试——原先 8 条断言与 main.js 不同源</b></div>
+    <div>0f553133 <b> fix(chapters): repin 再补三条规则 · 新增失败台账工具（逐章直跑）</b></div>
+    <div>03f4a446 <b> fix(chapters): repin 补两类盲区——「汉字 N 字」前置单位 · test 名不含体量词</b></div>
   </div>
 
   <footer>
