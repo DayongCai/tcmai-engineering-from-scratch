@@ -143,7 +143,9 @@ function numericGates(text) {
 function chapterArithmetic(text, ts) {
   const out = [];
   const r = Number((text.match(/r = ([\d.]+)，n = (\d+)/) || [])[1]);
-  const n = Number((text.match(/r = [\d.]+，n = (\d+)/) || [])[2]);
+  // 这里原来取 [])[2]，但正则只有一个捕获组 → undefined → n = NaN → t 值全变 NaN。
+  // 2026-11-30 修：取 first group。正文第 52 行写的是「r = 0.45，n = 30」，数据是对的。
+  const n = Number((text.match(/r = [\d.]+，n = (\d+)/) || [])[1]);
   const r2 = r * r;
   const tstat = r / Math.sqrt((1 - r2) / (n - 2));
   const df = n - 2;
