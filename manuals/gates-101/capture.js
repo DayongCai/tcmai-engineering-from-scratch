@@ -23,7 +23,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { spawnSync } = require('node:child_process');
+const { spawnSync, execFileSync } = require('node:child_process');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const MD = path.join(__dirname, 'index.md');
@@ -61,6 +61,26 @@ function findBlocks(lines) {
     i = j;
   }
   return out;
+}
+
+/** 把本次 capture 的时间/版本/commit 写进 manual.json（版本行从这三项来，不读当前 HEAD） */
+function stampMeta() {
+  const metaPath = path.join(__dirname, 'manual.json');
+  if (!fs.existsSync(metaPath)) return;
+  const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+  meta.captured_at = new Date().toISOString().slice(0, 10);
+  try {
+    meta.captured_commit = execFileSync('git', ['rev-parse', '--short', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim();
+  } catch {
+    meta.captured_commit = meta.captured_commit || 'unknown';
+  }
+  try {
+    meta.captured_version = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8')).version;
+  } catch {
+    // 保持原值
+  }
+  fs.writeFileSync(metaPath, `${JSON.stringify(meta, null, 2)}\n`, 'utf8');
+  console.log(`已更新 manual.json：${meta.captured_version} · ${meta.captured_commit} · ${meta.captured_at}`);
 }
 
 let text = fs.readFileSync(MD, 'utf8');
@@ -116,21 +136,14 @@ if (MODE === 'write' && rewrites.length) {
   }
   fs.writeFileSync(MD, lines.join('\n'), 'utf8');
 
-  // 版本行里的「capture 日期」也一起更新 —— 站点页从 manual.json 读它
-  const metaPath = path.join(__dirname, 'manual.json');
-  if (fs.existsSync(metaPath)) {
-    const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
-    meta.captured_at = new Date().toISOString().slice(0, 10);
-    fs.writeFileSync(metaPath, `${JSON.stringify(meta, null, 2)}\n`, 'utf8');
-    console.log(`已更新 manual.json 的 captured_at = ${meta.captured_at}`);
-  }
-
   console.log(`\n已重出 ${rewrites.length} 处；请人读一遍确认文字讲的就是这个输出。`);
+  stampMeta();
   process.exit(0);
 }
 
 if (MODE === 'write') {
   console.log('\n✓ 全部一致，无需重出。');
+  stampMeta();
   process.exit(0);
 }
 

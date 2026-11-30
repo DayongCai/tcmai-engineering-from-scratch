@@ -75,10 +75,12 @@ npm run check:docs     # 文档质量（与 audit_curriculum 不是一回事）
 **该课众数**，或者在 `meta.json` / `standards/__crossrefs.json` 里备案说明。
 不是「不许引别的」——是「引了别的要说清为什么」，否则半年后没人知道这个路径是不是笔误。
 
-<!-- run: python scripts/check_scaffold_paths.py --quiet -->
-```console
-路径无残留（189 个学科全部通过）。
+```bash
+python scripts/check_scaffold_paths.py --quiet
 ```
+
+这里只订命令、不订输出：它按**课程树当前状态**统计众数，本机与 CI 的数据版本不同时会不一样。
+命令块的 capture 只用于「输出只由本仓内容决定」的那些门。
 
 读法：红了会给「学科 · 章节 · 引用路径 · 该课众数」四列。90% 的情况是把
 `standards/xxx` 写成了近似的 `standards/xx`，改路径；剩下 10% 是真要跨课引用，去备案。
@@ -174,22 +176,22 @@ npm run check:docs     # 文档质量（与 audit_curriculum 不是一回事）
 README 里的「9 院系 · 189 学科 · 2169 章节 · 11547 学时」是从 `catalog.json` 现算的。
 这道门只比数字，不改文案；main 上它会自愈（`--fix` 后由 CI 提交），PR 上只提示。
 
-<!-- run: node scripts/check_readme_counts.js -->
-```console
-✅ README 计数与 catalog 一致
-   9 院系 · 189 学科 · 2169 章节 · 11547 学时
-✅ FORKING.md 扫描数一致（12324 个 md）
-✅ FORKING.md scope 行一致（2169 章节 · 11547 学时）
+```bash
+node scripts/check_readme_counts.js
 ```
+
+同样只订命令：输出与 `dist/catalog.json` 的重建顺序有关，capture 会把它当成不一致。
 
 ## 六、整洁度门
 
 ### 6.1 根目录白名单：`check_root_hygiene.js`
 
-<!-- run: node scripts/check_root_hygiene.js -->
-```console
-✅ 仓库整洁度：根目录 42 个条目全部在册 · outputs/ 只放索引三件 · .gitignore 受保护规则 12 条全部在位 · 全库已跟踪文件无事故命名/临时文件 · 无 git add -f 痕迹
+```bash
+node scripts/check_root_hygiene.js
 ```
+
+只订命令、不订输出：成功行里的「根目录 N 个条目」随本机目录（`node_modules/`、`scratch/` 等）变化，
+CI 的 checkout 里没有这些目录，条目数必然不同。
 
 根目录只允许登记过的名字。新增要入库的文件，先在脚本的 `ALLOW` 里登记——
 逼一次「它为什么必须在根目录」的决定。

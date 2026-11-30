@@ -17,7 +17,6 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { execFileSync } = require('node:child_process');
 const md = require('../site/md');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -26,12 +25,6 @@ const MANUALS = path.join(ROOT, 'manuals');
 const CHECK = process.argv.includes('--check');
 
 const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
-let commit = 'unknown';
-try {
-  commit = execFileSync('git', ['rev-parse', '--short', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim();
-} catch {
-  // 不在 git 里（例如下载的 zip）就写 unknown，不让构建失败
-}
 
 /**
  * 页头与页脚与 site/app.js 的 shell() 保持一致。
@@ -171,7 +164,9 @@ ${foot()}
 
 function renderManual({ manual, src, st }) {
   const body = md.render(stripRunMarkers(src));
-  const ver = `v${pkg.version} · ${commit} · ${manual.captured_at} · ${manual.edition}`;
+  // 版本行钉的是「capture 时的版本与 commit」，不是当前 HEAD ——
+  // 否则每提交一次，页面里的 commit 就与生成时不同，--check 会永远红。
+  const ver = `v${manual.captured_version || pkg.version} · ${manual.captured_commit || 'unknown'} · ${manual.captured_at} · ${manual.edition}`;
   return `${head(`manual-${manual.id}`, manual.title, manual.subtitle)}
 ${STYLE}
 <main>

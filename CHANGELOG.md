@@ -12,12 +12,13 @@
 | Rerun：capture kit | `capture.js --check`（CI）/ `--write`（重出） |
 | 版本行：版本 · commit · 日期 · Edition | 同四段，由 `package.json` / `git rev-parse` / `manual.json` 现取 |
 
-第一本 **《门禁 101》**：8 部分 / 23 节 / 7 条命令块，讲 `npm run check` 串起的 102 道检查各自在拦什么、
+第一本 **《门禁 101》**：8 部分 / 23 节 / 4 条命令块，讲 `npm run check` 串起的 102 道检查各自在拦什么、
 红了怎么读（含三个真实案例：503 章「非体量数字断言」的真因、12 章 8 条断言全红的模板错配、t 检验 NaN 的下标 bug）。
 
 工程上新增四道约束：
 
-1. **命令块必须与实跑一致** —— `capture.js --check` 重跑 7 条命令逐字比对，不一致 exit 1。
+1. **命令块必须与实跑一致** —— `capture.js --check` 重跑 4 条命令逐字比对，不一致 exit 1（只订「输出只由本仓内容决定」的门；
+   根目录条目数、catalog 重建顺序这类随环境变化的输出不做 capture）。
    实现上踩过两个坑：正文里 ```markdown 包着的示例不能被当成真标记执行（要按围栏状态扫描）；
    `| tail -5` 会吞退出码，所以只比对输出。
 2. **CI 新增 `manuals` job**，并在 `rebuild-artifacts` 里补 `build_manuals`，manuals 改了会重出站点页。
