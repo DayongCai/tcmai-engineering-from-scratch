@@ -23,17 +23,17 @@
 
 <!-- run: node scripts/report_standards.js -->
 ```console
-standards/ 底本层：216 个课程目录
-  有 units.json   204 门
-  有 底本.json     85 门
+standards/ 底本层：219 个课程目录
+  有 units.json   207 门
+  有 底本.json     88 门
   materials        19 套
-  单元合计       21,796 条
-  汉字合计    36,711,101
+  单元合计       21,964 条
+  汉字合计    37,339,090
   无 units.json    12 个（01-zhongyi-jichu-lilun、03-zhongguo-yixue-shi、25-guanli-shixi-shijian、26-guanli-biye-sheji、endpoints、external-books、icd11、knowledge-structure、leijing-tuyi、semtensor、zhenghou-cidian、zhongyao）
                   —— 多为无母本课程（正文自写/手册线）或共享数据目录（zhongyao 有底本无 units）
 ```
 
-读法：`有 units.json` 的课数是底本层的主干；`底本.json` 只 85 门有，因为它是**骨架摘要**，
+读法：`有 units.json` 的课数是底本层的主干；`底本.json` 只 88 门有，因为它是**骨架摘要**，
 不是每门课都需要（见第四节）；`materials` 是外源语料库（见第六节）。
 
 ## 二、units.json：一个单元长什么样
