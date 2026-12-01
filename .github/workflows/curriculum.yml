@@ -76,7 +76,7 @@ jobs:
       - name: 底本单元层（工作簿 → units）
         run: |
           pip install -q openpyxl
-          python3 scripts/build_xlsx_units.py --slug 02-yi-gu-wen --check
+          python3 scripts/build_xlsx_units.py --all --check
 
       - name: 学习路径校验
         run: node tests/test_learning_paths.js

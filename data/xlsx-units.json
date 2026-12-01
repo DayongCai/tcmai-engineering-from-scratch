@@ -1,0 +1,9 @@
+{
+ "$comment": "按 qhzy 工作簿切底本层的课程清单（scripts/build_xlsx_units.py --all）。母本在 E:\\textbooks，CI 上没有，--check 会按已落盘的 底本.json 重算比对。",
+ "subjects": {
+  "02-yi-gu-wen": "qhzy-医古文.xlsx",
+  "07-shanghanlun": "qhzy-伤寒论讲义.xlsx",
+  "09-wenbing-xue": "qhzy-温病学.xlsx",
+  "15-zhongyi-gejia-xueshuo": "qhzy-中医各家学说.xlsx"
+ }
+}

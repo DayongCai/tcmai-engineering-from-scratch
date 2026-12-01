@@ -63,7 +63,9 @@ def sha256(path):
 
 def cell(row, i):
     v = row[i] if i < len(row) else None
-    return ("" if v is None else str(v)).strip()
+    t = ("" if v is None else str(v)).strip()
+    # 部分工作簿（如伤寒论讲义）用「00」占位空层级
+    return "" if t in ("00", "0") and i > 0 else t
 
 
 def parse_workbook(path):
@@ -75,15 +77,21 @@ def parse_workbook(path):
         if sn in META_NAMES or re.match(r"^0[^\d]", sn):
             continue
         m = re.match(r"^(\d{1,2})\s+(.+)$", sn)
-        if not m:
-            continue
+        if m:
+            ch_no, ch_title = str(int(m.group(1))), m.group(2).strip()
+        else:
+            # 卷制工作簿：「卷第一」「附章AI时代」也算一章，编号取顺序
+            mv = re.match(r"^(卷第?[一二三四五六七八九十百零\d]+|附章)(.*)$", sn)
+            if not mv:
+                continue
+            ch_no, ch_title = str(len(chapters) + 1), f"{mv.group(1)}{mv.group(2)}".strip()
         ws = wb[sn]
         rows = list(ws.iter_rows(values_only=True))
         if not rows:
             continue
         # 表头：章|节|小节|段|内容
         start = 1 if rows and str(rows[0][0] or "").strip() == "章" else 0
-        ch = {"no": str(int(m.group(1))), "title": m.group(2).strip(), "sheet": sn, "secs": []}
+        ch = {"no": ch_no, "title": ch_title, "sheet": sn, "secs": []}
         cur_sec = cur_sub = None
         for row in rows[start:]:
             no_ch, no_sec, no_sub, no_par, text = (cell(row, i) for i in range(5))
@@ -92,6 +100,12 @@ def parse_workbook(path):
             mt = CH_TITLE.match(text)
             if mt and not no_sec and not no_sub and not no_par:
                 ch["title"] = mt.group(2).strip() or ch["title"]
+                continue
+            # 卷制工作簿把「篇」写成正文行：【篇】辨脉法第一
+            if text.startswith("【篇】") and not no_sec and not no_sub:
+                cur_sec = {"no": str(len(ch["secs"]) + 1), "title": text[3:].strip(), "subs": []}
+                ch["secs"].append(cur_sec)
+                cur_sub = None
                 continue
             if no_sec and not no_sub and not no_par:
                 cur_sec = {"no": no_sec, "title": text, "subs": []}
@@ -234,28 +248,45 @@ def render_md(diben):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--xlsx", default=None, help="母本工作簿；省略时按已落盘的 底本.json 校验")
-    ap.add_argument("--slug", required=True)
+    ap.add_argument("--slug", default=None, help="单个学科；与 --all 二选一")
+    ap.add_argument("--all", action="store_true", help="按 data/xlsx-units.json 逐门处理")
     ap.add_argument("--book", default=None)
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
-    d = os.path.join(STD, a.slug)
+
+    if a.all:
+        man = json.load(io.open(os.path.join(ROOT, "data", "xlsx-units.json"), encoding="utf-8"))
+        bad = 0
+        for slug, xlsx in (man.get("subjects") or {}).items():
+            path = os.path.join(r"E:\textbooks", xlsx) if os.name == "nt" else ""
+            rc = run_one(a, slug, path if os.path.exists(path) else None)
+            bad += 1 if rc is False else 0
+        print(f"{'✗' if bad else '✓'} {len(man['subjects'])} 门 · 失败 {bad}")
+        sys.exit(1 if bad else 0)
+
+    rc = run_one(a, a.slug, a.xlsx)
+    sys.exit(0 if rc else 1)
+
+
+def run_one(a, slug, xlsx):
+    d = os.path.join(STD, slug)
     diben_path = os.path.join(d, "底本.json")
     units_path = os.path.join(d, "units.json")
 
-    if a.xlsx and os.path.exists(a.xlsx):
-        diben = build(a.xlsx, a.slug, a.book)
+    if xlsx and os.path.exists(xlsx):
+        diben = build(xlsx, slug, a.book)
     elif os.path.exists(diben_path):
         # CI 上没有 E:\textbooks：以已提交的 底本.json 为源，校验 units.json 是否与它一致
         diben = json.load(io.open(diben_path, encoding="utf-8"))
-        print(f"{a.slug}：未提供母本工作簿，按 standards/{a.slug}/底本.json 校验")
+        print(f"{slug}：未提供母本工作簿，按 standards/{slug}/底本.json 校验")
     else:
-        print(f"✗ 既没有 --xlsx，也没有 standards/{a.slug}/底本.json", file=sys.stderr)
-        sys.exit(1)
+        print(f"✗ 既没有 --xlsx，也没有 standards/{slug}/底本.json", file=sys.stderr)
+        return False
 
     units = units_from_diben(diben)
     diben_text = json.dumps(diben, ensure_ascii=False, indent=1) + "\n"
     uj = {
-        "source": {"file": f"standards/{a.slug}/底本.json",
+        "source": {"file": f"standards/{slug}/底本.json",
                    "sha256": hashlib.sha256(diben_text.encode()).hexdigest(),
                    "dibenSource": diben.get("source"),
                    "script": "scripts/build_xlsx_units.py"},
@@ -265,7 +296,7 @@ def main():
         "units": units,
     }
     c = diben["counts"]
-    print(f"{a.slug}：章 {c['chapters']} · 节 {c['secs']} · 单元 {len(units)} · 汉字 {c['hanzi']}")
+    print(f"{slug}：章 {c['chapters']} · 节 {c['secs']} · 单元 {len(units)} · 汉字 {c['hanzi']}")
 
     os.makedirs(d, exist_ok=True)
     targets = {diben_path: diben_text, os.path.join(d, "底本.md"): render_md(diben),
@@ -280,10 +311,11 @@ def main():
     if a.check:
         if drift:
             print("✗ 漂移：%s" % "、".join(drift), file=sys.stderr)
-            sys.exit(1)
+            return False
         print("✓ 底本层与源一致")
-    else:
-        print(f"✓ 写入 standards/{a.slug}/：底本.json · 底本.md · units.json")
+        return True
+    print(f"✓ 写入 standards/{slug}/：底本.json · 底本.md · units.json")
+    return True
 
 
 if __name__ == "__main__":

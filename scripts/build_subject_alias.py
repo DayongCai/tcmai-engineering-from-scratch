@@ -82,6 +82,8 @@ for name in sorted(os.listdir(os.path.join(ROOT, 'standards'))):
                 cores.add(c)
     std_index[name] = {'titles': titles, 'cores': cores, 'books': book_of(name)}
 
+OVR = (load(os.path.join(ROOT, 'data', 'subject-alias-overrides.json')) or {}).get('subjects', {})
+
 aliases, stats = {}, defaultdict(int)
 for dept in CUR['departments']:
     for sub in dept['subjects']:
@@ -120,6 +122,11 @@ for dept in CUR['departments']:
                 if len(hit) >= 2 and (best is None or len(hit) > best[0][0]):
                     best = ((len(hit), 1), name)
                     ev = '章题主干重合 %d 个：%s' % (len(hit), '、'.join(sorted(hit)[:4]))
+        if best is None and slug in OVR:
+            # 自动判据认不上，但人工核对确属同一套底本（证据写在 overrides 里）
+            aliases[slug] = {'units': OVR[slug]['units'], 'evidence': OVR[slug]['evidence']}
+            stats['alias'] += 1
+            continue
         if best is None:
             stats['unmatched'] += 1
             continue

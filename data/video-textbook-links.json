@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 141,
-  "linkedLectures": 2168,
+  "linkedLectures": 2167,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -4668,9 +4668,9 @@
        "file": "textbooks/01-zhongyi/07-shanghanlun/10-第10章-《伤寒论》卷第十.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "《伤寒论》",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:《伤寒论》的成书"
     },
     {
      "lectureNo": 1,
@@ -4681,14 +4681,14 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 10,
-       "title": "《伤寒论》卷第十",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/10-第10章-《伤寒论》卷第十.md"
+       "no": 11,
+       "title": "条文的检索与可复现",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/11-第11章-条文的检索与可复现.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "伤寒论",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:论治伤寒之学"
     },
     {
      "lectureNo": 1,
@@ -4716,9 +4716,9 @@
        "file": "textbooks/01-zhongyi/07-shanghanlun/06-第6章-《伤寒论》卷第六.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "六经辨证",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:六经辨证的框架"
     },
     {
      "lectureNo": 2,
@@ -4729,14 +4729,14 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 10,
-       "title": "《伤寒论》卷第十",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/10-第10章-《伤寒论》卷第十.md"
+       "no": 11,
+       "title": "条文的检索与可复现",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/11-第11章-条文的检索与可复现.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "伤寒论",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:论治伤寒之学"
     },
     {
      "lectureNo": 2,
@@ -4783,14 +4783,14 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 10,
-       "title": "《伤寒论》卷第十",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/10-第10章-《伤寒论》卷第十.md"
+       "no": 11,
+       "title": "条文的检索与可复现",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/11-第11章-条文的检索与可复现.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "伤寒论",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:伤寒论总论"
     },
     {
      "lectureNo": 3,
@@ -4813,9 +4813,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 4,
-       "title": "《伤寒论》卷第四",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/04-第4章-《伤寒论》卷第四.md"
+       "no": 5,
+       "title": "《伤寒论》卷第五",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/05-第5章-《伤寒论》卷第五.md"
       }
      ],
      "linkedBy": "unit",
@@ -4836,9 +4836,9 @@
        "file": "textbooks/01-zhongyi/07-shanghanlun/03-第3章-《伤寒论》卷第三.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "活血化瘀",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:三焦辨证"
     },
     {
      "lectureNo": 4,
@@ -4867,9 +4867,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 5,
-       "title": "《伤寒论》卷第五",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/05-第5章-《伤寒论》卷第五.md"
+       "no": 2,
+       "title": "《伤寒论》卷第二",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/02-第2章-《伤寒论》卷第二.md"
       }
      ],
      "linkedBy": "unit",
@@ -4885,14 +4885,14 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 10,
-       "title": "《伤寒论》卷第十",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/10-第10章-《伤寒论》卷第十.md"
+       "no": 11,
+       "title": "条文的检索与可复现",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/11-第11章-条文的检索与可复现.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "伤寒论",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:伤寒论总论"
     },
     {
      "lectureNo": 5,
@@ -4939,9 +4939,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 2,
-       "title": "《伤寒论》卷第二",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/02-第2章-《伤寒论》卷第二.md"
+       "no": 11,
+       "title": "条文的检索与可复现",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/11-第11章-条文的检索与可复现.md"
       }
      ],
      "linkedBy": "unit",
@@ -4975,9 +4975,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 7,
-       "title": "《伤寒论》卷第七",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/07-第7章-《伤寒论》卷第七.md"
+       "no": 1,
+       "title": "《伤寒论》卷第一",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/01-第1章-《伤寒论》卷第一.md"
       }
      ],
      "linkedBy": "unit",
@@ -4993,9 +4993,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 1,
-       "title": "《伤寒论》卷第一",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/01-第1章-《伤寒论》卷第一.md"
+       "no": 11,
+       "title": "条文的检索与可复现",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/11-第11章-条文的检索与可复现.md"
       }
      ],
      "linkedBy": "unit",
@@ -5023,9 +5023,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 8,
-       "title": "《伤寒论》卷第八",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/08-第8章-《伤寒论》卷第八.md"
+       "no": 6,
+       "title": "《伤寒论》卷第六",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/06-第6章-《伤寒论》卷第六.md"
       }
      ],
      "linkedBy": "unit",
@@ -5041,9 +5041,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 2,
-       "title": "《伤寒论》卷第二",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/02-第2章-《伤寒论》卷第二.md"
+       "no": 3,
+       "title": "《伤寒论》卷第三",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/03-第3章-《伤寒论》卷第三.md"
       }
      ],
      "linkedBy": "unit",
@@ -5076,9 +5076,9 @@
        "file": "textbooks/01-zhongyi/07-shanghanlun/02-第2章-《伤寒论》卷第二.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "两经同",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:合病与并病"
     },
     {
      "lectureNo": 9,
@@ -5089,9 +5089,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 2,
-       "title": "《伤寒论》卷第二",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/02-第2章-《伤寒论》卷第二.md"
+       "no": 6,
+       "title": "《伤寒论》卷第六",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/06-第6章-《伤寒论》卷第六.md"
       }
      ],
      "linkedBy": "unit",
@@ -5119,14 +5119,14 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 12,
-       "title": "经方剂量的三把尺",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/12-第12章-经方剂量的三把尺.md"
+       "no": 11,
+       "title": "条文的检索与可复现",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/11-第11章-条文的检索与可复现.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "为什么",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:方证对应"
     },
     {
      "lectureNo": 10,
@@ -5137,24 +5137,24 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 1,
-       "title": "《伤寒论》卷第一",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/01-第1章-《伤寒论》卷第一.md"
-      },
-      {
-       "no": 2,
-       "title": "《伤寒论》卷第二",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/02-第2章-《伤寒论》卷第二.md"
+       "no": 3,
+       "title": "《伤寒论》卷第三",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/03-第3章-《伤寒论》卷第三.md"
       },
       {
        "no": 4,
        "title": "《伤寒论》卷第四",
        "file": "textbooks/01-zhongyi/07-shanghanlun/04-第4章-《伤寒论》卷第四.md"
+      },
+      {
+       "no": 6,
+       "title": "《伤寒论》卷第六",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/06-第6章-《伤寒论》卷第六.md"
       }
      ],
      "linkedBy": "method",
      "keyword": null,
-     "unitEvidence": "method:汗法+下法→章1,2,4"
+     "unitEvidence": "method:汗法+下法→章3,4,6"
     },
     {
      "lectureNo": 10,
@@ -5225,14 +5225,14 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 12,
-       "title": "经方剂量的三把尺",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/12-第12章-经方剂量的三把尺.md"
+       "no": 11,
+       "title": "条文的检索与可复现",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/11-第11章-条文的检索与可复现.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "桂枝三两",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:经方剂量"
     },
     {
      "lectureNo": 12,
@@ -5243,9 +5243,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 2,
-       "title": "《伤寒论》卷第二",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/02-第2章-《伤寒论》卷第二.md"
+       "no": 3,
+       "title": "《伤寒论》卷第三",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/03-第3章-《伤寒论》卷第三.md"
       }
      ],
      "linkedBy": "unit",
@@ -5273,24 +5273,24 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 1,
-       "title": "《伤寒论》卷第一",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/01-第1章-《伤寒论》卷第一.md"
-      },
-      {
-       "no": 2,
-       "title": "《伤寒论》卷第二",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/02-第2章-《伤寒论》卷第二.md"
-      },
-      {
        "no": 3,
        "title": "《伤寒论》卷第三",
        "file": "textbooks/01-zhongyi/07-shanghanlun/03-第3章-《伤寒论》卷第三.md"
+      },
+      {
+       "no": 4,
+       "title": "《伤寒论》卷第四",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/04-第4章-《伤寒论》卷第四.md"
+      },
+      {
+       "no": 6,
+       "title": "《伤寒论》卷第六",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/06-第6章-《伤寒论》卷第六.md"
       }
      ],
      "linkedBy": "method",
      "keyword": null,
-     "unitEvidence": "method:下法+和法→章1,2,3"
+     "unitEvidence": "method:下法+和法→章3,4,6"
     },
     {
      "lectureNo": 13,
@@ -5313,9 +5313,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 2,
-       "title": "《伤寒论》卷第二",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/02-第2章-《伤寒论》卷第二.md"
+       "no": 11,
+       "title": "条文的检索与可复现",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/11-第11章-条文的检索与可复现.md"
       }
      ],
      "linkedBy": "unit",
@@ -5343,9 +5343,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 3,
-       "title": "《伤寒论》卷第三",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/03-第3章-《伤寒论》卷第三.md"
+       "no": 4,
+       "title": "《伤寒论》卷第四",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/04-第4章-《伤寒论》卷第四.md"
       }
      ],
      "linkedBy": "unit",
@@ -5379,9 +5379,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 3,
-       "title": "《伤寒论》卷第三",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/03-第3章-《伤寒论》卷第三.md"
+       "no": 4,
+       "title": "《伤寒论》卷第四",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/04-第4章-《伤寒论》卷第四.md"
       }
      ],
      "linkedBy": "unit",
@@ -5409,9 +5409,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 3,
-       "title": "《伤寒论》卷第三",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/03-第3章-《伤寒论》卷第三.md"
+       "no": 4,
+       "title": "《伤寒论》卷第四",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/04-第4章-《伤寒论》卷第四.md"
       }
      ],
      "linkedBy": "unit",
@@ -5444,9 +5444,9 @@
        "file": "textbooks/01-zhongyi/07-shanghanlun/04-第4章-《伤寒论》卷第四.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "理中汤",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:温脾法"
     },
     {
      "lectureNo": 18,
@@ -5469,9 +5469,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 8,
-       "title": "《伤寒论》卷第八",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/08-第8章-《伤寒论》卷第八.md"
+       "no": 6,
+       "title": "《伤寒论》卷第六",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/06-第6章-《伤寒论》卷第六.md"
       }
      ],
      "linkedBy": "unit",
@@ -5499,9 +5499,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 8,
-       "title": "《伤寒论》卷第八",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/08-第8章-《伤寒论》卷第八.md"
+       "no": 6,
+       "title": "《伤寒论》卷第六",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/06-第6章-《伤寒论》卷第六.md"
       }
      ],
      "linkedBy": "unit",
@@ -5529,9 +5529,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 8,
-       "title": "《伤寒论》卷第八",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/08-第8章-《伤寒论》卷第八.md"
+       "no": 6,
+       "title": "《伤寒论》卷第六",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/06-第6章-《伤寒论》卷第六.md"
       }
      ],
      "linkedBy": "unit",
@@ -5559,9 +5559,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 2,
-       "title": "《伤寒论》卷第二",
-       "file": "textbooks/01-zhongyi/07-shanghanlun/02-第2章-《伤寒论》卷第二.md"
+       "no": 6,
+       "title": "《伤寒论》卷第六",
+       "file": "textbooks/01-zhongyi/07-shanghanlun/06-第6章-《伤寒论》卷第六.md"
       }
      ],
      "linkedBy": "unit",
@@ -5594,9 +5594,9 @@
        "file": "textbooks/01-zhongyi/07-shanghanlun/04-第4章-《伤寒论》卷第四.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "心律失常",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:消化系统疾病治疗"
     },
     {
      "lectureNo": 23,
@@ -6239,8 +6239,8 @@
    "textbookChapters": 12,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 7,
-   "unlinkedLectures": 3,
+   "linkedLectures": 6,
+   "unlinkedLectures": 4,
    "rows": [
     {
      "lectureNo": 1,
@@ -6280,9 +6280,9 @@
        "file": "textbooks/01-zhongyi/09-wenbing-xue/04-第4章-温病的辨证体系.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "卫气营血",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:卫气营血不是四个格子"
     },
     {
      "lectureNo": 3,
@@ -6331,9 +6331,9 @@
        "file": "textbooks/01-zhongyi/09-wenbing-xue/09-第9章-暑温.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "暑温与",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:暑温与湿温"
     },
     {
      "lectureNo": 6,
@@ -6362,9 +6362,9 @@
      },
      "textbook": [
       {
-       "no": 3,
-       "title": "温病的病因与发病",
-       "file": "textbooks/01-zhongyi/09-wenbing-xue/03-第3章-温病的病因与发病.md"
+       "no": 4,
+       "title": "温病的辨证体系",
+       "file": "textbooks/01-zhongyi/09-wenbing-xue/04-第4章-温病的辨证体系.md"
       }
      ],
      "linkedBy": "unit",
@@ -6383,9 +6383,9 @@
      },
      "textbook": [
       {
-       "no": 1,
-       "title": "温病学发展简史",
-       "file": "textbooks/01-zhongyi/09-wenbing-xue/01-第1章-温病学发展简史.md"
+       "no": 2,
+       "title": "温病的概念与特点",
+       "file": "textbooks/01-zhongyi/09-wenbing-xue/02-第2章-温病的概念与特点.md"
       }
      ],
      "linkedBy": "unit",
@@ -6402,16 +6402,10 @@
       "no": 9,
       "title": "温病书里用得最多的不是清热药，是人参：34 方 / 19.1%"
      },
-     "textbook": [
-      {
-       "no": 8,
-       "title": "春温",
-       "file": "textbooks/01-zhongyi/09-wenbing-xue/08-第8章-春温.md"
-      }
-     ],
-     "linkedBy": "unit",
+     "textbook": [],
+     "linkedBy": null,
      "keyword": null,
-     "unitEvidence": "unit-body:是人参"
+     "unitEvidence": null
     },
     {
      "lectureNo": 10,
@@ -8164,9 +8158,9 @@
        "file": "textbooks/01-zhongyi/15-zhongyi-gejia-xueshuo/06-第6章-河间学派.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "学派不",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:学派不是标签"
     },
     {
      "lectureNo": 2,
@@ -8215,9 +8209,9 @@
        "file": "textbooks/01-zhongyi/15-zhongyi-gejia-xueshuo/10-第10章-温补学派.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "内伤发热",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:内伤发热"
     },
     {
      "lectureNo": 5,
@@ -8272,9 +8266,9 @@
        "file": "textbooks/01-zhongyi/15-zhongyi-gejia-xueshuo/11-第11章-温病学派.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "温病不",
-     "unitEvidence": null
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:温病不是一派"
     },
     {
      "lectureNo": 8,

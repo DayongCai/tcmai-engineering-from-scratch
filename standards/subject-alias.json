@@ -83,6 +83,10 @@
    "units": "zhongyao-shangpin",
    "evidence": "书名「中药商品学」对课程名「中药商品学」"
   },
+  "18-yaoshi-guanli-xue": {
+   "units": "yaoshi-guanli",
+   "evidence": "章数完全相同（28:28）；课程章题「注册不是递材料等批文…」对底本「第1章 药品注册的定义与分类管理」逐章同序；全书二字组 Jaccard 0.30（其余三门候选课均 <0.10）。课程正文为重写，故章题主干不重合，自动判据认不上，人工核对后登记。"
+  },
   "02-shuxue-xue": {
    "units": "jingluo",
    "evidence": "书名「经络腧穴学」对课程名「腧穴学」"
@@ -193,8 +197,8 @@
   }
  },
  "stats": {
-  "alias": 47,
-  "own": 109,
-  "unmatched": 33
+  "alias": 48,
+  "own": 112,
+  "unmatched": 29
  }
 }
