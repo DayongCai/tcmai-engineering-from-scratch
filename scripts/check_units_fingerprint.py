@@ -47,11 +47,17 @@ def sha256_of(path: str) -> str:
 
 
 def classify_missing(rel: str) -> str:
-    """源文件找不到时分两类：库内路径失效（真错）与源在库外（CI 上正常）。"""
+    """源文件找不到时分两类：库内路径失效（真错）与源在库外（CI 上正常）。
+
+    「派生：无独立教材（母本 流行病学 / 生物化学）」这类说明文字也在 source.file 里，
+    它含空格与斜杠，Linux 上会被当成相对路径 —— 用「有没有文件扩展名」先挡掉。
+    """
     if rel.startswith("standards/"):
         return "broken"
     if WIN_ABS.match(rel):
         return "external"
+    if not re.search(r"\.[A-Za-z0-9]{2,5}\s*$", rel):
+        return "external"          # 说明文字，不是路径
     if os.sep in rel and not os.path.isabs(rel):
         return "broken"
     return "external"
