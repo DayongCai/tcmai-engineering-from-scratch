@@ -155,14 +155,32 @@ def main():
                 U = json.load(io.open(os.path.join(ROOT, "standards", units_dir, "units.json"), encoding="utf-8"))
                 ul = U.get("units") or U.get("items") or []
                 nu = len(ul)
+                ch_hit = 0
                 locs = set()
                 for u in ul:
                     lc = u.get("locator")
                     if lc:
                         locs.add(lc)
                 if locs:
+                    # 三种写法都算「引用到了这个单元」：
+                    #   ① 完整 locator：教材·第3章·3.1.1
+                    #   ② 「第3章」+ 节号 3.1.1 同时出现在正文（本仓常见写法）
+                    #   ③ 范围：3.1.1–3.1.2（展开后逐条命中）
                     hit = {lc for lc in locs if lc in body}
+                    ch_nums = {m for m in re.findall(r"第\s*(\d+)\s*章", body)}
+                    sec_seen = set(re.findall(r"(?<![\d.])(\d+\.\d+(?:\.\d+)?)(?![\d.])", body))
+                    for lc in locs:
+                        if lc in hit:
+                            continue
+                        m = re.search(r"教材·第\s*(\d+)\s*章·([\d.]+)", lc)
+                        if m and m.group(1) in ch_nums and m.group(2) in sec_seen:
+                            hit.add(lc)
                     covered = (len(hit), len(locs))
+                    # 章级：正文出现「第 N 章」（允许「第 3 章」这种带空格的写法）
+                    ch_seen = {int(m) for m in re.findall(r"第\s*(\d+)\s*章", body) if m.isdigit()}
+                    ch_all = {int(re.search(r"第\s*(\d+)\s*章", c.get("chapterTitle") or "第0章").group(1))
+                              for c in ul if re.search(r"第\s*(\d+)\s*章", c.get("chapterTitle") or "")}
+                    ch_hit = len(ch_seen & ch_all)
 
             kind = course_kind(d["slug"], title, slug)
             # 口腔修复/正畸属于「修复设计」范式，套「辨证—治法」是错的口径
@@ -203,7 +221,9 @@ def main():
                 "min_ch": min(per) if per else 0, "max_ch": max(per) if per else 0,
                 "avg_ch": round(hz / len(per)) if per else 0,
                 "units_dir": units_dir, "units": nu,
-                "covered": covered, "elems": elems,
+                "covered": covered, "ch_hit": ch_hit,
+                "ch_all": len({c.get("chapterTitle") for c in ul}) if ul else 0,
+                "elems": elems,
             })
 
     if "--json" in sys.argv:
@@ -226,7 +246,11 @@ def main():
     if withu:
         tot_hit = sum(r["covered"][0] for r in withu)
         tot_loc = sum(r["covered"][1] for r in withu)
-        print(f"  有 locator 可比的课 {len(withu)} 门 · 单元被正文引用 {tot_hit}/{tot_loc} = {round(100 * tot_hit / max(1, tot_loc), 1)}%")
+        print(f"  有底本可比的课 {len(withu)} 门")
+        ch_hit = sum(r["ch_hit"] for r in withu)
+        ch_all = sum(r["ch_all"] for r in withu)
+        print(f"    章级（正文提到「第 N 章」）：{ch_hit}/{ch_all} = {round(100 * ch_hit / max(1, ch_all), 1)}%")
+        print(f"    单元级（精确 locator）：{tot_hit}/{tot_loc} = {round(100 * tot_hit / max(1, tot_loc), 1)}%")
         low = sorted(withu, key=lambda r: r["covered"][0] / max(1, r["covered"][1]))[:6]
         print("  引用率最低：")
         for r in low:
@@ -265,9 +289,10 @@ def main():
             if miss:
                 content_gaps.append((r["title"], r["slug"], "要素缺 " + "/".join(miss)))
         if r["covered"] and r["covered"][1] and r["covered"][0] / r["covered"][1] < 0.2:
+            pct = round(100 * r["covered"][0] / r["covered"][1])
+            tag = "章级已溯源、单元级未落" if r["ch_hit"] else "章级也未落"
             trace_gaps.append((r["title"], r["slug"],
-                               f"底本引用 {r['covered'][0]}/{r['covered'][1]} = "
-                               f"{round(100 * r['covered'][0] / r['covered'][1])}%"))
+                               f"单元级 {r['covered'][0]}/{r['covered'][1]} = {pct}% · {tag}"))
 
     print(f"  【课程级要素缺失】{len(content_gaps)} 项" + ("（无）" if not content_gaps else ""))
     for t, sl, why in content_gaps[:12]:
