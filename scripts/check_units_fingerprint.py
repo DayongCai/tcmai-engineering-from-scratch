@@ -69,7 +69,10 @@ def main():
             # 两种「找不到」要分开：
             #   库内路径（standards/…）失效 → 真错，红
             #   库外母本（裸文件名 qhzy-*.xlsx / 绝对路径 / 「派生：…」说明）→ CI 上必然没有，不算错
-            if rel.startswith("standards/") or os.sep in rel and not os.path.isabs(rel):
+            # Windows 绝对路径（E:/textbooks/…）在 Linux runner 上不是 os.path.isabs，
+            # 必须单独认出来，否则会被误判成「库内路径失效」
+            win_abs = bool(__import__("re").match(r"^[A-Za-z]:[\/]", rel))
+            if rel.startswith("standards/") or (os.sep in rel and not os.path.isabs(rel) and not win_abs):
                 broken.append((name, rel))
             else:
                 external.append((name, rel))
