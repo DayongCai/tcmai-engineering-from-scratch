@@ -585,5 +585,10 @@
    "hanzi": 266,
    "source": "departments/04-gushang/13-zhongyi-zhengji-xue/chapters/08-fengxian-liaoxiao/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/13-zhongyi-zhengji-xue/底本.json",
+  "sha256": "15228a9d0f05cdb2fd633207b830233f36d7a934f8d4352965be47e3217d6ed1",
+  "label": "底本"
+ }
 }

@@ -73,9 +73,12 @@ jobs:
       #                            与磁盘 units.json 不一致，同样假红（实测 jichu/zhenduan/fangji）
       # 两支继续由本地 `npm run check` 守（本地实测均 exit 0）。要让它们进 CI 得先让
       # --check 彻底摆脱母本文件，那是另一件事。
-      - name: 底本单元层（工作簿 → units）
+      - name: 底本单元层（源指纹 + 工作簿重算）
         run: |
           pip install -q openpyxl
+          # 主力：全库 207 份 units.json 的源指纹校验（零外部依赖、跨环境可复现）
+          python3 scripts/check_units_fingerprint.py
+          # 逐字重算：按工作簿切底的 4 门（无母本时按已落盘 底本.json）
           python3 scripts/build_xlsx_units.py --all --check
 
       - name: 学习路径校验

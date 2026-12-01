@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医急诊学.xlsx",
-  "sha256": "06170ef480c5c3ab186c51d5e24cd1da5bf071e23bbedd7007046f42081e4d0f",
-  "script": "scripts/build_jizhen_text.py"
+  "file": "standards/jizhen/底本.json",
+  "sha256": "486a19a1737b8576c8a08bc2e3b3d13182ac182f0f81dbe674eb59171d4805bc",
+  "script": "scripts/build_jizhen_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医急诊学.xlsx",
+   "originSha256": "06170ef480c5c3ab186c51d5e24cd1da5bf071e23bbedd7007046f42081e4d0f"
+  }
  },
  "counts": {
   "chapters": 12,

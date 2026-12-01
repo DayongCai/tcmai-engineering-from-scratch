@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医养生学.xlsx",
-  "sha256": "8f5c0e109fd9e82042c830f74272859b76ceabc28d36106c38c8152e6df1c7a9",
-  "script": "scripts/build_huli_course.py"
+  "file": "standards/zhongyi-yangsheng-xue/底本.json",
+  "sha256": "b95d3c6126f8c123ac14528b5bcfe94914fb34f1aba85cc92b6a89f19e775a3d",
+  "script": "scripts/build_huli_course.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医养生学.xlsx",
+   "originSha256": "8f5c0e109fd9e82042c830f74272859b76ceabc28d36106c38c8152e6df1c7a9"
+  }
  },
  "counts": {
   "chapters": 12,

@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医外科学.xlsx",
-  "sha256": "7be0dbbfeda810d310d21a8483beaebfccd96afbe411861b140ed7a1c95f8519",
-  "script": "scripts/build_waike_text.py"
+  "file": "standards/waike/底本.json",
+  "sha256": "84a76940a26facac189c255b8ff18ee7190e5a3a4eec74cc21439dac631ab308",
+  "script": "scripts/build_waike_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医外科学.xlsx",
+   "originSha256": "7be0dbbfeda810d310d21a8483beaebfccd96afbe411861b140ed7a1c95f8519"
+  }
  },
  "counts": {
   "chapters": 13,

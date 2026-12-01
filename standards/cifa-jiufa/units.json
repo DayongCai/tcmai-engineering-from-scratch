@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-针法灸法学.xlsx",
-  "sha256": "b18d7b1e6b958f4925bd3fb178517226282092fafe6d931dbf5f6888200b490c",
-  "script": "scripts/build_shiyan_zhenjiu_text.py"
+  "file": "standards/cifa-jiufa/底本.json",
+  "sha256": "d4c48d559b06bb346c2e2489f4c7b900f4a0f938cb2a823ac8a09ad84e982b11",
+  "script": "scripts/build_shiyan_zhenjiu_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-针法灸法学.xlsx",
+   "originSha256": "b18d7b1e6b958f4925bd3fb178517226282092fafe6d931dbf5f6888200b490c"
+  }
  },
  "counts": {
   "chapters": 12,

@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-经络腧穴学.xlsx",
-  "sha256": "a630e66b5a4609ab6734d4ba933cb080be715dbb4bb428f0f95f83ed3dafaa0b",
-  "script": "scripts/build_jingluo_text.py"
+  "file": "standards/jingluo/底本.json",
+  "sha256": "4421b2e8bdd142b9019296d7a0c2385fd1e84d069e450a876ba9932dcf656325",
+  "script": "scripts/build_jingluo_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-经络腧穴学.xlsx",
+   "originSha256": "a630e66b5a4609ab6734d4ba933cb080be715dbb4bb428f0f95f83ed3dafaa0b"
+  }
  },
  "counts": {
   "chapters": 20,

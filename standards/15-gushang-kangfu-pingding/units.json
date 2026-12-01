@@ -651,5 +651,10 @@
    "hanzi": 220,
    "source": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/08-baogao-suifang/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/15-gushang-kangfu-pingding/底本.json",
+  "sha256": "b1f1bc91e7ad50438a877210ca731cee518fa8b997d1b894c4e5b176f5263080",
+  "label": "底本"
+ }
 }

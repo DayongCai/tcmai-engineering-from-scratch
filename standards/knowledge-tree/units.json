@@ -1137,5 +1137,10 @@
    "hanzi": 18,
    "source": "qhzy-中医知识树.xlsx:教材·第10章·10.4.3"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/knowledge-tree/底本.json",
+  "sha256": "2a6aedebf68fbced5bfad3b217f503d985f2a5ac51a478e764ee0b93f1e16a40",
+  "label": "底本"
+ }
 }

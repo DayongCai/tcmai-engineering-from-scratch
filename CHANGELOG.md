@@ -1,5 +1,27 @@
 # 变更日志
 
+### 底本单元层改「源指纹」校验：可校验门数 17 → 88
+
+units.json 有六七支生成器，各自的 `--check` 依赖不同输入：`build_textbook_units` 要读
+`E:\textbooks` 里的母本 xlsx，`build_classics_units` 靠 opencc 做繁简转换。CI 两样都没有，
+实测都判假漂移（前者误报 jichu/zhenduan/fangji，后者误报 jingui/wenbing）。
+
+**换判据而不是加依赖**：产物自带源指纹，校验只重算 sha256 比对 —— 不读母本、不调 opencc。
+
+- **新增 `scripts/check_units_fingerprint.py`**：扫全库 207 份 units.json，三条判据 —
+  ① source.file 的当前 sha256 等于 source.sha256；② 库内路径必须存在；③ counts.units 等于 units 长度。
+  库外母本（裸文件名 `qhzy-*.xlsx`、绝对路径、「派生：…」说明）单独归类，不算错 ——
+  它们在 CI 上本来就不存在，混进错误里只会淹掉真问题。
+- **新增 `scripts/relink_units_source.py`**：把 71 门的 source.file 从库外母本改指
+  `standards/<x>/底本.json`，原母本信息留在 `dibenSource.originFile`。只动 source 块，
+  units/counts 一个字节不碰（不重跑生成器 —— 那些课的老脚本已不在库，重跑等于换数据）。
+- **实测三类**：库内可校验 **17 → 88** · 源在库外 25 · 未登记指纹 94。
+  没有假装全覆盖：三条分开报数，覆盖率一栏摆在那儿逼着补。
+- **CI**：audit job 的底本单元层 step 改为「指纹门为主力（207 份）+ `build_xlsx_units --all`（4 门逐字）」。
+- **为什么保留 `build_xlsx_units` 的逐字重算**：它从 底本.json 生成、不碰外部文件，
+  是唯一能做到「改动即重算即比对」的一支；指纹门只能发现「源变了没重出」，
+  发现不了「生成逻辑变了没重出」——两者互补，都留着。
+
 ### A 类剩余 4 门补齐：底本层覆盖 156 → 160/189
 
 医古文之后，把 A 类剩下的课一次做完。四门的形态各不相同，脚本因此长出了三种能力：

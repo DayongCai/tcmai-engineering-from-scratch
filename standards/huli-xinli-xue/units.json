@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-护理心理学.xlsx",
-  "sha256": "c79dbc284c59fade42163b6a29c60025406a3ebe393a0b8fe556a69c58bf8d41",
-  "script": "scripts/build_huli_course.py"
+  "file": "standards/huli-xinli-xue/底本.json",
+  "sha256": "6741180d2e9f0d7746ad2d0635fbd15f18a0e767142125f56339530b191d4c0b",
+  "script": "scripts/build_huli_course.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-护理心理学.xlsx",
+   "originSha256": "c79dbc284c59fade42163b6a29c60025406a3ebe393a0b8fe556a69c58bf8d41"
+  }
  },
  "counts": {
   "chapters": 18,

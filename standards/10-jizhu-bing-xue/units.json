@@ -619,5 +619,10 @@
    "hanzi": 401,
    "source": "departments/04-gushang/10-jizhu-bing-xue/chapters/10-kangfu/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/10-jizhu-bing-xue/底本.json",
+  "sha256": "d9d6c740baf04f8653ddfa3e570a20bc9543da10d20ff6d9ca7e157a2fcd3e91",
+  "label": "底本"
+ }
 }

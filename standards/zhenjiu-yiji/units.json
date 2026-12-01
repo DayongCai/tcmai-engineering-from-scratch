@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-针灸医籍选读.xlsx",
-  "sha256": "9d8568f3c36994d6b2e967d1fcb6bf547b1337c7846d519340e739e8e96eacc1",
-  "script": "scripts/build_zhenjiu_yiji_text.py"
+  "file": "standards/zhenjiu-yiji/底本.json",
+  "sha256": "8874cf398aecc297b850de6564c7c25437d1ad4a1013ce01dc30a44393246f06",
+  "script": "scripts/build_zhenjiu_yiji_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-针灸医籍选读.xlsx",
+   "originSha256": "9d8568f3c36994d6b2e967d1fcb6bf547b1337c7846d519340e739e8e96eacc1"
+  }
  },
  "counts": {
   "chapters": 10,

@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-药用植物学.xlsx",
-  "sha256": "93c58dc2dad4c4be88dfc319195998cde3e58dd8298492696ed3134e3e1b2dc9",
-  "script": "scripts/build_yaoyong_zhiwu_text.py"
+  "file": "standards/yaoyong-zhiwu-xue/底本.json",
+  "sha256": "2bb5e50a3b1b7dd9a84bd40d5ddda4a0c9890ed78989501bc5a76c8a934f1c69",
+  "script": "scripts/build_yaoyong_zhiwu_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-药用植物学.xlsx",
+   "originSha256": "93c58dc2dad4c4be88dfc319195998cde3e58dd8298492696ed3134e3e1b2dc9"
+  }
  },
  "counts": {
   "chapters": 12,

@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医护理适宜技术.xlsx",
-  "sha256": "b2d14d5a8af8a8a1b5d3bc31d6bc9435c377f4cd7a97d7be119d03e79869c3e8",
-  "script": "scripts/build_huli_course.py"
+  "file": "standards/zhongyi-huli-jishu/底本.json",
+  "sha256": "09468d8aacfae5d3161069237113b86f8d6de74f5e10552cc8bcf8dc16c257e1",
+  "script": "scripts/build_huli_course.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医护理适宜技术.xlsx",
+   "originSha256": "b2d14d5a8af8a8a1b5d3bc31d6bc9435c377f4cd7a97d7be119d03e79869c3e8"
+  }
  },
  "counts": {
   "chapters": 18,

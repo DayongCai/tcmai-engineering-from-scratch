@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-推拿治疗学.xlsx",
-  "sha256": "38144970836470d99179baa59fa352915ed61f46fb0b0b862ed118ae44b58892",
-  "script": "scripts/build_zhiliao_text.py"
+  "file": "standards/zhiliao/底本.json",
+  "sha256": "ded0c833b060ecc80e89bbaf19df8d88da89ad3d9833e1ebedab93400c594e9f",
+  "script": "scripts/build_zhiliao_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-推拿治疗学.xlsx",
+   "originSha256": "38144970836470d99179baa59fa352915ed61f46fb0b0b862ed118ae44b58892"
+  }
  },
  "counts": {
   "chapters": 12,

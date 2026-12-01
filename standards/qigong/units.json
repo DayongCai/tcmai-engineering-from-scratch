@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医气功学.xlsx",
-  "sha256": "e430c5dcb89d56c13fd33ec6c3181fd5b9f2caa9596a33e0cab9699aaa9d6ed7",
-  "script": "scripts/build_shiyan_zhenjiu_text.py"
+  "file": "standards/qigong/底本.json",
+  "sha256": "3d3734a62583050789860c9f70605aa70565961dbe91b9f7fc9b35753d749e7d",
+  "script": "scripts/build_shiyan_zhenjiu_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医气功学.xlsx",
+   "originSha256": "e430c5dcb89d56c13fd33ec6c3181fd5b9f2caa9596a33e0cab9699aaa9d6ed7"
+  }
  },
  "counts": {
   "chapters": 13,

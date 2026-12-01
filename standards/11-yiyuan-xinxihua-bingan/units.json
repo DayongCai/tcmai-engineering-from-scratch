@@ -2475,5 +2475,10 @@
    "hanzi": 1707,
    "source": "qhzy-卫生信息管理.xlsx:教材·第18章·18.4.3"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/11-yiyuan-xinxihua-bingan/底本.json",
+  "sha256": "5833bcc8c1cd7240f82eb07b44be9b69f6ae2b34d675c16e83c778bcc30bb955",
+  "label": "底本"
+ }
 }

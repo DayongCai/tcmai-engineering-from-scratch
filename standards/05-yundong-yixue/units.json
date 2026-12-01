@@ -552,5 +552,10 @@
    "hanzi": 393,
    "source": "departments/04-gushang/05-yundong-yixue/chapters/08-chongfan-yundong/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/05-yundong-yixue/底本.json",
+  "sha256": "269ae66cf6ef1191095dab924c4d744c439da2fe8b18ffe3511bb8aef7a0f2ed",
+  "label": "底本"
+ }
 }

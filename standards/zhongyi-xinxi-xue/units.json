@@ -3281,5 +3281,10 @@
    "hanzi": 20,
    "source": "qhzy-中医信息学.xlsx:教材·第34章·34.4.3"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/zhongyi-xinxi-xue/底本.json",
+  "sha256": "5981e86bf9ef69fe7fb719e9f81b2d869bc09adb52c17837cf917778554ac28c",
+  "label": "底本"
+ }
 }

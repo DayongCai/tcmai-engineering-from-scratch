@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中药药剂学.xlsx",
-  "sha256": "2c3a663d13161323a4afee88af34a9d5c31091ed0d00c5f8ffac3ea53009e317",
-  "script": "scripts/build_zhongyao_yaoji_text.py"
+  "file": "standards/zhongyao-yaoji/底本.json",
+  "sha256": "4ed0666099b6e3ab761b556d9e8d5b7bd07db5f518b5445026299596ff0a6dc2",
+  "script": "scripts/build_zhongyao_yaoji_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中药药剂学.xlsx",
+   "originSha256": "2c3a663d13161323a4afee88af34a9d5c31091ed0d00c5f8ffac3ea53009e317"
+  }
  },
  "counts": {
   "chapters": 12,

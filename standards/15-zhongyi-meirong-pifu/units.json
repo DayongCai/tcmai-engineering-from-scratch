@@ -673,5 +673,10 @@
    "hanzi": 74,
    "source": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/08-yaodu-jiechuang/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/15-zhongyi-meirong-pifu/底本.json",
+  "sha256": "61c8955ab05959647d26d544e00ca2119b5d9fe42abccad5da568bea460925c0",
+  "label": "底本"
+ }
 }

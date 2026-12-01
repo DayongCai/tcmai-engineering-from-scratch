@@ -375,5 +375,10 @@
    "hanzi": 662,
    "source": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/06-ip6/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/14-zhishichanquan-zhuanhua/底本.json",
+  "sha256": "c9e7b5816b523c8458aec6760750f8186c44800d88e0c213b68a97bf811dc7d1",
+  "label": "底本"
+ }
 }

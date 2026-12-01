@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中药炮制学.xlsx",
-  "sha256": "c545fa676d204704aa6870b4b2dd5c97677371d5df652d152fa4aab8803dc276",
-  "script": "scripts/build_zhongyao_paozhi_text.py"
+  "file": "standards/zhongyao-paozhi/底本.json",
+  "sha256": "a778bac87c821c190be09dbd06a69746d77f7c1a3158f4660f2535afc57a6f65",
+  "script": "scripts/build_zhongyao_paozhi_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中药炮制学.xlsx",
+   "originSha256": "c545fa676d204704aa6870b4b2dd5c97677371d5df652d152fa4aab8803dc276"
+  }
  },
  "counts": {
   "chapters": 12,

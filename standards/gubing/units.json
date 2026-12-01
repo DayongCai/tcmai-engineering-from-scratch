@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医骨病学.xlsx",
-  "sha256": "63d72b4e2792189323ce9a0795d578a79edb0cd81b5852a2da3f49758cf13693",
-  "script": "scripts/build_gubing_text.py"
+  "file": "standards/gubing/底本.json",
+  "sha256": "671dd06bd54cb5e2f76d9f3aa975ec2a607955d36c7c1af2866ab63a3194c39e",
+  "script": "scripts/build_gubing_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医骨病学.xlsx",
+   "originSha256": "63d72b4e2792189323ce9a0795d578a79edb0cd81b5852a2da3f49758cf13693"
+  }
  },
  "counts": {
   "chapters": 12,

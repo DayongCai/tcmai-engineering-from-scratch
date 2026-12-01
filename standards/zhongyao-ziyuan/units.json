@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中药资源学.xlsx",
-  "sha256": "5b9276ed851ba16cf541b1a1dac6588a6b624e7994bafdfc2e1fcd824d502fcf",
-  "script": "scripts/build_zhongyao_ziyuan_text.py"
+  "file": "standards/zhongyao-ziyuan/底本.json",
+  "sha256": "f1cc93a707a52c5dff624e558554fe0734035a925be1051e32ac249caa784534",
+  "script": "scripts/build_zhongyao_ziyuan_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中药资源学.xlsx",
+   "originSha256": "5b9276ed851ba16cf541b1a1dac6588a6b624e7994bafdfc2e1fcd824d502fcf"
+  }
  },
  "counts": {
   "chapters": 12,

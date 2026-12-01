@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-护理管理学.xlsx",
-  "sha256": "4670abc3ae1b14ec009de00c6bc1275cc7c85cb8b3e9c0d7f66b1032ba070d5a",
-  "script": "scripts/build_huli_course.py"
+  "file": "standards/huli-guanli-xue/底本.json",
+  "sha256": "81844c116246276366e68d224cd6e90b43aa1aa2fb558adc9f67a20c543dcae4",
+  "script": "scripts/build_huli_course.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-护理管理学.xlsx",
+   "originSha256": "4670abc3ae1b14ec009de00c6bc1275cc7c85cb8b3e9c0d7f66b1032ba070d5a"
+  }
  },
  "counts": {
   "chapters": 18,

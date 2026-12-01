@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-医古文.xlsx",
-  "sha256": "d97171a5f9c1e3ba36a9ba564eb1538b159a11ae75c2982c69210bde25626758",
-  "script": "scripts/build_yiguwen_text.py"
+  "file": "standards/yiguwen/底本.json",
+  "sha256": "e7e060f37f43150110f205cd9e3f1e534f5d482b02f95566e4688d0868fd2c3f",
+  "script": "scripts/build_yiguwen_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-医古文.xlsx",
+   "originSha256": "d97171a5f9c1e3ba36a9ba564eb1538b159a11ae75c2982c69210bde25626758"
+  }
  },
  "counts": {
   "chapters": 12,

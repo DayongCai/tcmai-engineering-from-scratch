@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-针灸治疗学.xlsx",
-  "sha256": "0dce1130861b70c422e211eabbf635081f6c20a8f3ead6d89bf491bff6bb3851",
-  "script": "scripts/build_zhenjiu_zhiliao_text.py"
+  "file": "standards/zhenjiu-zhiliao/底本.json",
+  "sha256": "7bd88053283061e1f35488b8c9988f2a03880238a23a06604666d8587165ea01",
+  "script": "scripts/build_zhenjiu_zhiliao_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-针灸治疗学.xlsx",
+   "originSha256": "0dce1130861b70c422e211eabbf635081f6c20a8f3ead6d89bf491bff6bb3851"
+  }
  },
  "counts": {
   "chapters": 14,

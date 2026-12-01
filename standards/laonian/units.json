@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医老年病学.xlsx",
-  "sha256": "34ed4762661643aac607bacd355764e9d3e6dcce61882e23d5ef245041ff9975",
-  "script": "scripts/build_laonian_text.py"
+  "file": "standards/laonian/底本.json",
+  "sha256": "5b164d6c5814aeaed1c7642741f3d7a917e34e475acba517fe51aeeaf71f3a1d",
+  "script": "scripts/build_laonian_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医老年病学.xlsx",
+   "originSha256": "34ed4762661643aac607bacd355764e9d3e6dcce61882e23d5ef245041ff9975"
+  }
  },
  "counts": {
   "chapters": 12,

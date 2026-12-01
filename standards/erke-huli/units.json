@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-儿科护理学.xlsx",
-  "sha256": "47883e9b68f78b972f2a0154d2beac9d382b4cd27c24c12a990e3ade3df2f85c",
-  "script": "scripts/build_huli_course.py"
+  "file": "standards/erke-huli/底本.json",
+  "sha256": "096f9aa6c62853502c443d9bb59d8b996317fbdfe7cfce0dd9fb0d917f22eac6",
+  "script": "scripts/build_huli_course.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-儿科护理学.xlsx",
+   "originSha256": "47883e9b68f78b972f2a0154d2beac9d382b4cd27c24c12a990e3ade3df2f85c"
+  }
  },
  "counts": {
   "chapters": 18,

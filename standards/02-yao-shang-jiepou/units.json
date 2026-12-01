@@ -619,5 +619,10 @@
    "hanzi": 408,
    "source": "departments/04-gushang/02-yao-shang-jiepou/chapters/10-yingxiang-jiepou/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/02-yao-shang-jiepou/底本.json",
+  "sha256": "4735889ea40a7f018a1bd68057bad40d0430d81bb96d2a40f12fdfe040dcfc96",
+  "label": "底本"
+ }
 }

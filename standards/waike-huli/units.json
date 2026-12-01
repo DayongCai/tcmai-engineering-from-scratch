@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-外科护理学.xlsx",
-  "sha256": "62b6f3745e88506c85e36d44d61509bd94e0015f3b337427620f1771054e1086",
-  "script": "scripts/build_huli_course.py"
+  "file": "standards/waike-huli/底本.json",
+  "sha256": "89fb110dd73a81704955f2bcc005886c511cc524f5b3aeedeb577389fdb9502d",
+  "script": "scripts/build_huli_course.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-外科护理学.xlsx",
+   "originSha256": "62b6f3745e88506c85e36d44d61509bd94e0015f3b337427620f1771054e1086"
+  }
  },
  "counts": {
   "chapters": 18,

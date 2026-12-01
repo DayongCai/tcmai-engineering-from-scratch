@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-护理伦理学.xlsx",
-  "sha256": "40df5113d0ecd56633e6f7233e012d2c5288b0f567d225ba9c55011d86168c67",
-  "script": "scripts/build_huli_course.py"
+  "file": "standards/huli-lunli-fagui/底本.json",
+  "sha256": "68a31970bf370b1c4fad00f0e667e96af842d64104c73968650eceaefdcebb1d",
+  "script": "scripts/build_huli_course.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-护理伦理学.xlsx",
+   "originSha256": "40df5113d0ecd56633e6f7233e012d2c5288b0f567d225ba9c55011d86168c67"
+  }
  },
  "counts": {
   "chapters": 18,

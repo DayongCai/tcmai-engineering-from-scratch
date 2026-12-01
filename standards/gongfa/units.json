@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-推拿功法学.xlsx",
-  "sha256": "cba29a1bc409544b959c0926f69ae9ff5328dfa6b8349988f79d4afbe1aac22b",
-  "script": "scripts/build_gongfa_text.py"
+  "file": "standards/gongfa/底本.json",
+  "sha256": "06b24b46612ef0591c3bb7d02e4ab1ebd537a2c7823b2ed7689916d759b8eaef",
+  "script": "scripts/build_gongfa_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-推拿功法学.xlsx",
+   "originSha256": "cba29a1bc409544b959c0926f69ae9ff5328dfa6b8349988f79d4afbe1aac22b"
+  }
  },
  "counts": {
   "chapters": 12,

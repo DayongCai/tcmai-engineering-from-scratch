@@ -497,5 +497,10 @@
    "hanzi": 487,
    "source": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/08-e48/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/04-yanke-guangxue-yanguang/底本.json",
+  "sha256": "6f2edb5d4bf59d9a13c8598121370f82cd2a4f0bbccae1ff8cac7101200cb541",
+  "label": "底本"
+ }
 }

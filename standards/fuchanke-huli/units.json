@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-妇产科护理学.xlsx",
-  "sha256": "293203c0a9b92b5a84219b0412b403bd5b760aded5a4ed4e0dfac6d526651664",
-  "script": "scripts/build_huli_course.py"
+  "file": "standards/fuchanke-huli/底本.json",
+  "sha256": "8b515c271de2c9395a5d37e0694b2a5ca94b0d0319aeea52298ebfaa7c3f3e1b",
+  "script": "scripts/build_huli_course.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-妇产科护理学.xlsx",
+   "originSha256": "293203c0a9b92b5a84219b0412b403bd5b760aded5a4ed4e0dfac6d526651664"
+  }
  },
  "counts": {
   "chapters": 18,

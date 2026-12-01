@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-实验针灸学.xlsx",
-  "sha256": "ac96328b8da0ac7cda0c5b6f4e15f8c6063d1517538e3f51e72c8a9efa4a474c",
-  "script": "scripts/build_shiyan_zhenjiu_text.py"
+  "file": "standards/shiyan-zhenjiu/底本.json",
+  "sha256": "b5be08d6a4d54faed08b2927e626725400aa3cdf7c2ea73e9a5f08c5723ae91d",
+  "script": "scripts/build_shiyan_zhenjiu_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-实验针灸学.xlsx",
+   "originSha256": "ac96328b8da0ac7cda0c5b6f4e15f8c6063d1517538e3f51e72c8a9efa4a474c"
+  }
  },
  "counts": {
   "chapters": 13,

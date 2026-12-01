@@ -497,5 +497,10 @@
    "hanzi": 541,
    "source": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/08-pinggu-suifang/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/14-kangfu-gongcheng-zhiju/底本.json",
+  "sha256": "b73bb34af4792bbd5e8fa2e01a787a827b782e05c2515295215aa48d01c80b0a",
+  "label": "底本"
+ }
 }

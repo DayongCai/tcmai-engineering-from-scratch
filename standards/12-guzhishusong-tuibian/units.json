@@ -497,5 +497,10 @@
    "hanzi": 720,
    "source": "departments/04-gushang/12-guzhishusong-tuibian/chapters/08-changqi-guanli/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/12-guzhishusong-tuibian/底本.json",
+  "sha256": "cab39bf478ee80ae1b653ed4847ee083464dab1ce2c9d14d3be650ad6144128a",
+  "label": "底本"
+ }
 }

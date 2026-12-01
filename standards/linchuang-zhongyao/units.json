@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-临床中药学.xlsx",
-  "sha256": "8a7b19c666c1ea6e4572f41e3e2d92d56b2e512a7cd84eb647588fabb9360956",
-  "script": "scripts/build_linchuang_zhongyao_text.py"
+  "file": "standards/linchuang-zhongyao/底本.json",
+  "sha256": "87ae51dc2b31b33777bf7b82f1b7ae3b17b3c0f5a2f512a5115b5fa2f8b041ae",
+  "script": "scripts/build_linchuang_zhongyao_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-临床中药学.xlsx",
+   "originSha256": "8a7b19c666c1ea6e4572f41e3e2d92d56b2e512a7cd84eb647588fabb9360956"
+  }
  },
  "counts": {
   "chapters": 15,

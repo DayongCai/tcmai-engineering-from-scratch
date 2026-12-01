@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-护理综合技能.xlsx",
-  "sha256": "6345da26cd78f411b077b319253151f198f39c25cea938742b4ae71f6f94b013",
-  "script": "scripts/build_jichu_huli_text.py"
+  "file": "standards/jichu-huli/底本.json",
+  "sha256": "d2d1a8fef9f0658b94258bcfdbb75607edabf1f077c8c00b37176a50f99ffd7f",
+  "script": "scripts/build_jichu_huli_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-护理综合技能.xlsx",
+   "originSha256": "6345da26cd78f411b077b319253151f198f39c25cea938742b4ae71f6f94b013"
+  }
  },
  "counts": {
   "chapters": 18,

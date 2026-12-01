@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医心理学.xlsx",
-  "sha256": "8d340dce016adf44cfbb467d71bb58ca3dfa2389d9b74df5a0cbd55a022ee7ed",
-  "script": "scripts/build_huli_course.py"
+  "file": "standards/zhongyi-xinli-xue/底本.json",
+  "sha256": "c67c5f53e6d585130fb9c50fbc9f84b51456c05f8ec4e35aa921aa8ccbdaea3d",
+  "script": "scripts/build_huli_course.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医心理学.xlsx",
+   "originSha256": "8d340dce016adf44cfbb467d71bb58ca3dfa2389d9b74df5a0cbd55a022ee7ed"
+  }
  },
  "counts": {
   "chapters": 12,

@@ -530,5 +530,10 @@
    "hanzi": 374,
    "source": "departments/04-gushang/04-chuangshang-jijiu-xue/chapters/08-zainan-zhuanyun/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/04-chuangshang-jijiu-xue/底本.json",
+  "sha256": "41918567953c5f186e0f89180e68a1b1fc6e4fdc8aecbaa1927384503aaa47cb",
+  "label": "底本"
+ }
 }

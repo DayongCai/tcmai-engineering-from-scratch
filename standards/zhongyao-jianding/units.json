@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中药鉴定学.xlsx",
-  "sha256": "5ca0527a429b295a0eba44a8d740bf61b9dac1d01274383851db157de8dcf51f",
-  "script": "scripts/build_zhongyao_jianding_text.py"
+  "file": "standards/zhongyao-jianding/底本.json",
+  "sha256": "0ec80ee1a5184e2ec2f6f654d6ae6ba993ca16f84dc6358e9022b00e5f0094cf",
+  "script": "scripts/build_zhongyao_jianding_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中药鉴定学.xlsx",
+   "originSha256": "5ca0527a429b295a0eba44a8d740bf61b9dac1d01274383851db157de8dcf51f"
+  }
  },
  "counts": {
   "chapters": 12,

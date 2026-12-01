@@ -619,5 +619,10 @@
    "hanzi": 365,
    "source": "departments/04-gushang/11-guanjie-bing-xue/chapters/10-jixing-kangfu/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/11-guanjie-bing-xue/底本.json",
+  "sha256": "174b195c89744c36f85b69df8c385173a7aba26aae34a11fc49f90e41413ee41",
+  "label": "底本"
+ }
 }

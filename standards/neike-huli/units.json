@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-内科护理学.xlsx",
-  "sha256": "a37c4cdb8709f3899c0c47b69780438be5a93092bfc031326c2e0662b70ff095",
-  "script": "scripts/build_neike_huli_text.py"
+  "file": "standards/neike-huli/底本.json",
+  "sha256": "e98b353bb17c1bfdc42e73acc0c290e34fc711eb48506025c915cc6a280c76eb",
+  "script": "scripts/build_neike_huli_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-内科护理学.xlsx",
+   "originSha256": "a37c4cdb8709f3899c0c47b69780438be5a93092bfc031326c2e0662b70ff095"
+  }
  },
  "counts": {
   "chapters": 18,

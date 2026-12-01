@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-各家针灸学说.xlsx",
-  "sha256": "be0785693b6febbafef577a69f58a2805bc57ec8e7df212229dee82955f0f11a",
-  "script": "scripts/build_zjgejia_text.py"
+  "file": "standards/zhenjiu-gejia/底本.json",
+  "sha256": "eb912b015e808d98f4e8068354d211e6c2584de716f03e4613fd4f619acbb846",
+  "script": "scripts/build_zjgejia_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-各家针灸学说.xlsx",
+   "originSha256": "be0785693b6febbafef577a69f58a2805bc57ec8e7df212229dee82955f0f11a"
+  }
  },
  "counts": {
   "chapters": 12,

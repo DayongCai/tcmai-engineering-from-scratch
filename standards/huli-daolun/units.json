@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-护理学导论.xlsx",
-  "sha256": "c3cb03fb6187abea93a0884943d5d1bd3176776f03491a6490373506b6489a84",
-  "script": "scripts/build_huli_daolun_text.py"
+  "file": "standards/huli-daolun/底本.json",
+  "sha256": "4a513c74aadc9a05239768f36a47983765e58c242470180ad6c7ea39f0373e58",
+  "script": "scripts/build_huli_daolun_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-护理学导论.xlsx",
+   "originSha256": "c3cb03fb6187abea93a0884943d5d1bd3176776f03491a6490373506b6489a84"
+  }
  },
  "counts": {
   "chapters": 18,

@@ -2383,5 +2383,10 @@
    "hanzi": 38,
    "source": "qhzy-中医智能仪器与可穿戴设备.xlsx:教材·第26章·26.5.2"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/zhongyi-zhineng-shebei/底本.json",
+  "sha256": "947dd7999498750071a0247a6535cf1d293f1d003c07a1f17bee550136e56f6e",
+  "label": "底本"
+ }
 }

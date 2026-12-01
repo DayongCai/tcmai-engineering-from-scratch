@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-推拿手法学.xlsx",
-  "sha256": "8f39481af1f14b1871f1dd7710fe1dea2871c1dcc0197fbc8d50a43d6f438c7d",
-  "script": "scripts/build_shoufa_text.py"
+  "file": "standards/shoufa/底本.json",
+  "sha256": "79496fbaefa6b8b97a5862072ef54eeea970cdd140cb1c577c9f454aceeb1c55",
+  "script": "scripts/build_shoufa_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-推拿手法学.xlsx",
+   "originSha256": "8f39481af1f14b1871f1dd7710fe1dea2871c1dcc0197fbc8d50a43d6f438c7d"
+  }
  },
  "counts": {
   "chapters": 12,

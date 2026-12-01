@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中药学.xlsx",
-  "sha256": "6934bcebc856a70f0025f7935a4db1bff0ccd0074df94ad308293dbacb09b657",
-  "script": "scripts/build_zhongyao_xue_text.py"
+  "file": "standards/zhongyao-xue/底本.json",
+  "sha256": "1544e23fc98ab87e0e5b5f3c7048e382212e908dab3aa9af692abbf0af82e40f",
+  "script": "scripts/build_zhongyao_xue_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中药学.xlsx",
+   "originSha256": "6934bcebc856a70f0025f7935a4db1bff0ccd0074df94ad308293dbacb09b657"
+  }
  },
  "counts": {
   "chapters": 30,

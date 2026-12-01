@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-急救护理学.xlsx",
-  "sha256": "0f65560ff59e87dca5f77be713b56e260ce32fd14c44b5b46cb4c5e55a614058",
-  "script": "scripts/build_huli_course.py"
+  "file": "standards/jijiu-huli/底本.json",
+  "sha256": "90819f2109e4bb687ebf66f59daf4899d852c9052980d91bf8af19b6c9e6f64b",
+  "script": "scripts/build_huli_course.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-急救护理学.xlsx",
+   "originSha256": "0f65560ff59e87dca5f77be713b56e260ce32fd14c44b5b46cb4c5e55a614058"
+  }
  },
  "counts": {
   "chapters": 18,

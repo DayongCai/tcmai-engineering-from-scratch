@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医护理学.xlsx",
-  "sha256": "44d856f82ea881ac4f194ce1b85f8c901c3497b24c85c29a183a230ae4d7f968",
-  "script": "scripts/build_zhongyi_huli_text.py"
+  "file": "standards/zhongyi-huli/底本.json",
+  "sha256": "e489dff048a782150a5222d40c5a7e26447bd13333a74607677e3d2d665cb43d",
+  "script": "scripts/build_zhongyi_huli_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医护理学.xlsx",
+   "originSha256": "44d856f82ea881ac4f194ce1b85f8c901c3497b24c85c29a183a230ae4d7f968"
+  }
  },
  "counts": {
   "chapters": 18,

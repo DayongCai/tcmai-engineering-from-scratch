@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医精神病学.xlsx",
-  "sha256": "a725ec9c4a9487d4b422e31ab54ec6da7789db6552774ff19a219bba0f21e4f6",
-  "script": "scripts/build_jingshen_text.py"
+  "file": "standards/jingshen/底本.json",
+  "sha256": "8cc167d147efe7a34b8ec4ad65fe23f4009fdb5762b709b06a4c171812011706",
+  "script": "scripts/build_jingshen_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医精神病学.xlsx",
+   "originSha256": "a725ec9c4a9487d4b422e31ab54ec6da7789db6552774ff19a219bba0f21e4f6"
+  }
  },
  "counts": {
   "chapters": 12,

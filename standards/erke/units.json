@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医儿科学.xlsx",
-  "sha256": "bd3252bdee9abc245c3fbc9fdc467ee0106d3647a3797788b8660a59357d3149",
-  "script": "scripts/build_erke_text.py"
+  "file": "standards/erke/底本.json",
+  "sha256": "01d01d24d7b054317c1afa59c3238b7e4d9005c81b5ae3da223e80e8f905359e",
+  "script": "scripts/build_erke_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医儿科学.xlsx",
+   "originSha256": "bd3252bdee9abc245c3fbc9fdc467ee0106d3647a3797788b8660a59357d3149"
+  }
  },
  "counts": {
   "chapters": 14,

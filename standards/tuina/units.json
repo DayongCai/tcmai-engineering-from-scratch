@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-推拿学.xlsx",
-  "sha256": "cc97c26b1e24540f5f759bf6ed3093936bd5dbf6a41f24c03dc8093b5ba74b2d",
-  "script": "scripts/build_tuina_text.py"
+  "file": "standards/tuina/底本.json",
+  "sha256": "224d6bed855658577f3d4acfaab501c7226057f168159b81ed67b252234045ec",
+  "script": "scripts/build_tuina_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-推拿学.xlsx",
+   "originSha256": "cc97c26b1e24540f5f759bf6ed3093936bd5dbf6a41f24c03dc8093b5ba74b2d"
+  }
  },
  "counts": {
   "chapters": 12,

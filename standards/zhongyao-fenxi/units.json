@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中药分析.xlsx",
-  "sha256": "bd1bb1c9e413d20ba9177cf1b5992f4dda9ad3cc2131b2379f6fc1d544423749",
-  "script": "scripts/build_zhongyao_fenxi_text.py"
+  "file": "standards/zhongyao-fenxi/底本.json",
+  "sha256": "2fd43dadb9d59a1d4ff4ea453b845fd7effb2330f2c84d92afc6188d090eea9e",
+  "script": "scripts/build_zhongyao_fenxi_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中药分析.xlsx",
+   "originSha256": "bd1bb1c9e413d20ba9177cf1b5992f4dda9ad3cc2131b2379f6fc1d544423749"
+  }
  },
  "counts": {
   "chapters": 12,

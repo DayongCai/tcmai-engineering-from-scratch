@@ -1,8 +1,13 @@
 {
  "source": {
-  "file": "qhzy-中医妇科学.xlsx",
-  "sha256": "f70db53fb365b8a09c4a3451b4cea6067d0f35c273e258f3d702684af23bb696",
-  "script": "scripts/build_fuke_text.py"
+  "file": "standards/fuke/底本.json",
+  "sha256": "8d7c732cb6c4fdd3f3bee3c9263954e5d31e9ee589bc37c4381297abc843ee30",
+  "script": "scripts/build_fuke_text.py",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "qhzy-中医妇科学.xlsx",
+   "originSha256": "f70db53fb365b8a09c4a3451b4cea6067d0f35c273e258f3d702684af23bb696"
+  }
  },
  "counts": {
   "chapters": 13,

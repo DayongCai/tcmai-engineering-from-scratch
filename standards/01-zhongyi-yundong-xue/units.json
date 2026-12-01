@@ -508,5 +508,10 @@
    "hanzi": 470,
    "source": "departments/04-gushang/01-zhongyi-yundong-xue/chapters/08-shanghai-yufang/docs/zh.md"
   }
- ]
+ ],
+ "source": {
+  "file": "standards/01-zhongyi-yundong-xue/底本.json",
+  "sha256": "59cb38f7cc6d40b508e1bc643fbd85ffae4aef243de3d9c09ada83ac5828f3c9",
+  "label": "底本"
+ }
 }
