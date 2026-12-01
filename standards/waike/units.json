@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/waike/底本.json",
-  "sha256": "84a76940a26facac189c255b8ff18ee7190e5a3a4eec74cc21439dac631ab308",
+  "sha256": "6adeb15ea025b43322c84de290f87eac67887f3d7422543837354074f2c1c6b5",
   "script": "scripts/build_waike_text.py",
   "label": "底本",
   "dibenSource": {

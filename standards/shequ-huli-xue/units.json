@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/shequ-huli-xue/底本.json",
-  "sha256": "2c2127deb994a8403185511a20ea91e148d6d2ec699da79a31ae73e9d4104281",
+  "sha256": "7848f3c4f9b571d0b79c63550bde5e027da1c3712ae986347765f7a287720613",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

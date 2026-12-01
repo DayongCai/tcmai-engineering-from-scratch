@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhongyi-yangsheng-xue/底本.json",
-  "sha256": "b95d3c6126f8c123ac14528b5bcfe94914fb34f1aba85cc92b6a89f19e775a3d",
+  "sha256": "5377ab286cbc159c0f0c7a9de245717bacd91d4b39757da2fe387b7d8f36e4d7",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

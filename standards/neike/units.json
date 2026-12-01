@@ -2,11 +2,16 @@
  "subject": "10-zhongyi-neike-xue",
  "title": "中医内科学",
  "source": {
-  "file": "E:/textbooks/qhzy-中医内科学.xlsx",
-  "sha256": "c26bde74b9c0647b75172eb036178181180c1ac262f2102fa0c281eb69f0f733",
+  "file": "standards/neike/底本.json",
+  "sha256": "099d0d25db397f58f472226de5bd64b47f2c6cf7f1d769b5777de052ed88ee76",
   "bytes": 642006,
   "title": "中医内科学（qhzy-中医内科学.xlsx · 12 章）",
-  "note": "段序号=1 是条目标题（4.1.1.1），段序号=11 是正文；小节 4.1.1 下 2–3 个条目。"
+  "note": "段序号=1 是条目标题（4.1.1.1），段序号=11 是正文；小节 4.1.1 下 2–3 个条目。",
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "E:/textbooks/qhzy-中医内科学.xlsx",
+   "originSha256": "c26bde74b9c0647b75172eb036178181180c1ac262f2102fa0c281eb69f0f733"
+  }
  },
  "counts": {
   "chapters": 12,

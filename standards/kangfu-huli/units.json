@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/kangfu-huli/底本.json",
-  "sha256": "93c101816c2d170ab7b23be8e34cb0c6b8a51deccb40544f2fb0a19afdbb3213",
+  "sha256": "e27f59b301dbc503a7d6ef16288bae35c0c8cd571f868764ae2e1ddc22b60313",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

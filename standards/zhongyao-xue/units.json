@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhongyao-xue/底本.json",
-  "sha256": "1544e23fc98ab87e0e5b5f3c7048e382212e908dab3aa9af692abbf0af82e40f",
+  "sha256": "b236b5afacdd6f9cd274a5fa680737c42e978a96620f025664c1f0c77e89f34e",
   "script": "scripts/build_zhongyao_xue_text.py",
   "label": "底本",
   "dibenSource": {

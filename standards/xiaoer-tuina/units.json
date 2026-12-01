@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/xiaoer-tuina/底本.json",
-  "sha256": "293ca08d470f99d9a667c46fd7a3463c8bf132ce8795678032c4d9ff5753a05c",
+  "sha256": "13866d0137c8cc0040cc754b38358f33b62cca6f1b685403fc31d86bd57dfd0f",
   "script": "scripts/build_xiaoer_tuina_text.py",
   "label": "底本",
   "dibenSource": {

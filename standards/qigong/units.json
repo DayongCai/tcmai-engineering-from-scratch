@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/qigong/底本.json",
-  "sha256": "3d3734a62583050789860c9f70605aa70565961dbe91b9f7fc9b35753d749e7d",
+  "sha256": "479c9c7e1ff5618a81fcb0642f6feeeded4a70c770edbdacdc1c929186678f7c",
   "script": "scripts/build_shiyan_zhenjiu_text.py",
   "label": "底本",
   "dibenSource": {

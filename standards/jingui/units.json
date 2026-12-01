@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/jingui/底本.json",
-  "sha256": "e66d1d0577e01297a5f71765e730ea34814bc6e65c2163dab2b0f28e36e3c2ec",
+  "sha256": "ebbdcd70882da422e21865eaf34da7f444905f47f7f3227ca433f246588d3cfc",
   "script": "scripts/build_classics_units.py",
   "label": "底本",
   "provider": "jicheng",

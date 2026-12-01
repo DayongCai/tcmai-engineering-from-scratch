@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/tuina/底本.json",
-  "sha256": "224d6bed855658577f3d4acfaab501c7226057f168159b81ed67b252234045ec",
+  "sha256": "5b863ee00c03458ebdb42a00d83946b9013b514da9523794e0d355497211e903",
   "script": "scripts/build_tuina_text.py",
   "label": "底本",
   "dibenSource": {

@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/linchuang-zhongyao/底本.json",
-  "sha256": "87ae51dc2b31b33777bf7b82f1b7ae3b17b3c0f5a2f512a5115b5fa2f8b041ae",
+  "sha256": "a0ee1fae1a8a274c5b21eec94d86da96cffc944229aec72cea2c9979bf9891c2",
   "script": "scripts/build_linchuang_zhongyao_text.py",
   "label": "底本",
   "dibenSource": {

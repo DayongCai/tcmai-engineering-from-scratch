@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhongyao-paozhi/底本.json",
-  "sha256": "a778bac87c821c190be09dbd06a69746d77f7c1a3158f4660f2535afc57a6f65",
+  "sha256": "f11e8fb370837dd16c8aa83d442cacd38b9e89cab4f2c3373641c1db5effcdf6",
   "script": "scripts/build_zhongyao_paozhi_text.py",
   "label": "底本",
   "dibenSource": {

@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/jingluo/底本.json",
-  "sha256": "4421b2e8bdd142b9019296d7a0c2385fd1e84d069e450a876ba9932dcf656325",
+  "sha256": "ef77feb66ce2aef8c3fe787ef18531737684b14851a32d632a12f4e1124c2215",
   "script": "scripts/build_jingluo_text.py",
   "label": "底本",
   "dibenSource": {

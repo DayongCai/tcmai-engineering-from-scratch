@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/jijiu-huli/底本.json",
-  "sha256": "90819f2109e4bb687ebf66f59daf4899d852c9052980d91bf8af19b6c9e6f64b",
+  "sha256": "80acfbba758d5522834fe77cf7b6986fdffe2b6f7b812add07671674a1e7f3f0",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

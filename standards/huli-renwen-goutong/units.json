@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/huli-renwen-goutong/底本.json",
-  "sha256": "625b436fea1124630a1c4b5ada94caebe89a8cb40f2e48fa7eba01f825289848",
+  "sha256": "58a7ee0fb6775a39bbc8b639e8e1fa4c06bbec69542d557202ae454e7a13b38b",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

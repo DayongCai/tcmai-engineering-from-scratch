@@ -1,8 +1,8 @@
 {
  "source": {
-  "file": "E:\\textbooks\\qhzy-生理学.xlsx",
+  "file": "standards/shengli/底本.json",
   "bytes": 411687,
-  "sha256": "283daac82059f91c56432572c8770c392be84d4ffacfdbaaf2f42f825d667cc2",
+  "sha256": "9a2bd26a33629e1739d72c550e8db1dfc75324ef94c0356e06a888a74153dcb3",
   "sheets": 27,
   "contentSheets": 11,
   "platformSheets": [
@@ -22,7 +22,12 @@
    "可复用Skills",
    "平台支撑完整性",
    "平台度量"
-  ]
+  ],
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "E:\\textbooks\\qhzy-生理学.xlsx",
+   "originSha256": "283daac82059f91c56432572c8770c392be84d4ffacfdbaaf2f42f825d667cc2"
+  }
  },
  "counts": {
   "units": 132,

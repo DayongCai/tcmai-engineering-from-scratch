@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/fuchanke-huli/底本.json",
-  "sha256": "8b515c271de2c9395a5d37e0694b2a5ca94b0d0319aeea52298ebfaa7c3f3e1b",
+  "sha256": "23d342ac5e7158582262306699c7115519651f8d3cea3ab7778e563305cde2d3",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

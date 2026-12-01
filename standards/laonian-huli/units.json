@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/laonian-huli/底本.json",
-  "sha256": "f081bdae87f37b756085fc9d965b54140dfe7445c26ae27dc6e42df032fc4389",
+  "sha256": "b2405a7704d8b09392545dcc485a2e39582dab46d83a22634ed7164571f8fad6",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

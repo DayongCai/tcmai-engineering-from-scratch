@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/waike-huli/底本.json",
-  "sha256": "89fb110dd73a81704955f2bcc005886c511cc524f5b3aeedeb577389fdb9502d",
+  "sha256": "b8839a3fdd577e59b79ac159ff5df49844871d640a93a526d17af18fe12f471d",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

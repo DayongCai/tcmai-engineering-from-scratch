@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhongyao-jianding/底本.json",
-  "sha256": "0ec80ee1a5184e2ec2f6f654d6ae6ba993ca16f84dc6358e9022b00e5f0094cf",
+  "sha256": "6c697cb084533b76bb59e8d0aa7726a69d6628ebfd12f9e9817c9ff1f1d0ea9f",
   "script": "scripts/build_zhongyao_jianding_text.py",
   "label": "底本",
   "dibenSource": {

@@ -11,11 +11,14 @@
 
 三条判据：
   1. 有指纹的：source.file 的当前 sha256 必须等于 source.sha256（源改了没重出 → 红）
-  2. source.file 指向的文件必须存在（路径失效 → 红）
+  2. source.file 指向的库内文件必须存在（路径失效 → 红）
   3. counts.units 必须等于 units 数组长度（自洽 → 红）
 
 没登记指纹的不报错，只计入「未登记」—— 那是待补清单，不是错误；但会让覆盖率一栏变小，
 逼着补指纹而不是假装全覆盖。
+
+行尾归一：指纹按 LF 归一后计算。Windows 本地写出的文件是 CRLF，git checkout 到 Linux 是 LF，
+直接哈希原始 bytes 会让同一份内容在两边算出不同指纹 —— 这正是 CI 曾判「源已变」的根因。
 
 用法：
   python scripts/check_units_fingerprint.py
@@ -28,23 +31,36 @@ import hashlib
 import io
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STD = os.path.join(ROOT, "standards")
+WIN_ABS = re.compile(r"^[A-Za-z]:[\\/]")
 
 
-def sha256_of(path):
-    h = hashlib.sha256()
+def sha256_of(path: str) -> str:
+    """按 LF 归一化后取指纹（见模块说明的「行尾归一」）。"""
     with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
+        data = f.read().replace(b"\r\n", b"\n")
+    return hashlib.sha256(data).hexdigest()
 
 
-def main():
+def classify_missing(rel: str) -> str:
+    """源文件找不到时分两类：库内路径失效（真错）与源在库外（CI 上正常）。"""
+    if rel.startswith("standards/"):
+        return "broken"
+    if WIN_ABS.match(rel):
+        return "external"
+    if os.sep in rel and not os.path.isabs(rel):
+        return "broken"
+    return "external"
+
+
+def main() -> int:
     strict = "--strict" in sys.argv
     checked, nofp, broken, stale, selfbad, external = 0, [], [], [], [], []
+
     for p in sorted(glob.glob(os.path.join(STD, "*", "units.json"))):
         name = os.path.basename(os.path.dirname(p))
         if name.startswith("_"):
@@ -54,6 +70,7 @@ def main():
         except Exception as e:
             selfbad.append((name, f"JSON 解析失败：{e}"))
             continue
+
         units = d.get("units") or d.get("items") or []
         cnt = (d.get("counts") or {}).get("units")
         if cnt is not None and int(cnt) != len(units):
@@ -64,46 +81,41 @@ def main():
         if not (rel and sha):
             nofp.append(name)
             continue
+
         abs_path = rel if os.path.isabs(rel) else os.path.join(ROOT, rel.replace("/", os.sep))
         if not os.path.exists(abs_path):
-            # 两种「找不到」要分开：
-            #   库内路径（standards/…）失效 → 真错，红
-            #   库外母本（裸文件名 qhzy-*.xlsx / 绝对路径 / 「派生：…」说明）→ CI 上必然没有，不算错
-            # Windows 绝对路径（E:/textbooks/…）在 Linux runner 上不是 os.path.isabs，
-            # 必须单独认出来，否则会被误判成「库内路径失效」
-            win_abs = bool(__import__("re").match(r"^[A-Za-z]:[\/]", rel))
-            if rel.startswith("standards/") or (os.sep in rel and not os.path.isabs(rel) and not win_abs):
-                broken.append((name, rel))
-            else:
-                external.append((name, rel))
+            (broken if classify_missing(rel) == "broken" else external).append((name, rel))
             continue
+
         checked += 1
         if sha256_of(abs_path) != sha:
             stale.append((name, rel))
 
     total = checked + len(nofp) + len(broken) + len(external)
-    print(f"底本单元层 {total} 份：库内可校验 {checked} · 源在库外 {len(external)} · 未登记指纹 {len(nofp)} · 库内路径失效 {len(broken)}")
+    print(f"底本单元层 {total} 份：库内可校验 {checked} · 源在库外 {len(external)} · "
+          f"未登记指纹 {len(nofp)} · 库内路径失效 {len(broken)}")
     print(f"自洽性（counts vs 条数）异常 {len(selfbad)}")
 
-    for tag, rows, fmt in [
-        ("✗ 源已变（units 未重出）", stale, lambda t: f"  · {t[0]} ← {t[1]}"),
-        ("✗ 源文件路径失效", broken, lambda t: f"  · {t[0]} → {t[1]}"),
-        ("✗ 自洽性问题", selfbad, lambda t: f"  · {t[0]}：{t[1]}"),
+    for tag, rows in [
+        ("✗ 源已变（units 未重出）", stale),
+        ("✗ 源文件路径失效", broken),
+        ("✗ 自洽性问题", selfbad),
     ]:
         if rows:
             print(tag)
-            for r in rows[:20]:
-                print(fmt(r))
+            for n, x in rows[:20]:
+                print(f"  · {n} → {x}")
             if len(rows) > 20:
                 print(f"  …另 {len(rows) - 20} 条")
 
     if external:
-        print(f"（源在库外 {len(external)} 门，CI 无法校验：{('、'.join(sorted(n for n, _ in external)[:8]))}{'…' if len(external) > 8 else ''}）")
+        names = "、".join(sorted(n for n, _ in external)[:8])
+        print(f"（源在库外 {len(external)} 门，CI 无法校验：{names}{'…' if len(external) > 8 else ''}）")
     if nofp:
-        print(f"（未登记指纹 {len(nofp)} 门：{('、'.join(sorted(nofp)[:8]))}{'…' if len(nofp) > 8 else ''}）")
+        names = "、".join(sorted(nofp)[:8])
+        print(f"（未登记指纹 {len(nofp)} 门：{names}{'…' if len(nofp) > 8 else ''}）")
 
-    fail = stale or broken or selfbad or (strict and nofp)
-    if fail:
+    if stale or broken or selfbad or (strict and nofp):
         print("\n✗ 底本单元层与源不一致")
         return 1
     print("✓ 底本单元层与源一致")

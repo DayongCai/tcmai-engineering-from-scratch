@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/shiyan-zhenjiu/底本.json",
-  "sha256": "b5be08d6a4d54faed08b2927e626725400aa3cdf7c2ea73e9a5f08c5723ae91d",
+  "sha256": "14052f1248e3ed5ffec4f1f68e6115b84f42f43d329f8337b2a9b8d4c48c4516",
   "script": "scripts/build_shiyan_zhenjiu_text.py",
   "label": "底本",
   "dibenSource": {

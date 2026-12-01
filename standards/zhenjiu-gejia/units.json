@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhenjiu-gejia/底本.json",
-  "sha256": "eb912b015e808d98f4e8068354d211e6c2584de716f03e4613fd4f619acbb846",
+  "sha256": "7569786b7519e9f43e31921c0cca3a7e13da2702f4ca5c5f8ee4fbb7e7038dd1",
   "script": "scripts/build_zjgejia_text.py",
   "label": "底本",
   "dibenSource": {

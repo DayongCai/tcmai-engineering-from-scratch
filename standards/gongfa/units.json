@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/gongfa/底本.json",
-  "sha256": "06b24b46612ef0591c3bb7d02e4ab1ebd537a2c7823b2ed7689916d759b8eaef",
+  "sha256": "86304d55ea4c52459962b02f50c0d5f9e128098360b55620f99e810302922613",
   "script": "scripts/build_gongfa_text.py",
   "label": "底本",
   "dibenSource": {

@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/gubing/底本.json",
-  "sha256": "671dd06bd54cb5e2f76d9f3aa975ec2a607955d36c7c1af2866ab63a3194c39e",
+  "sha256": "721260642ce05691747903901a355749b8b793fc5fb2502c04095ca9fd53f532",
   "script": "scripts/build_gubing_text.py",
   "label": "底本",
   "dibenSource": {

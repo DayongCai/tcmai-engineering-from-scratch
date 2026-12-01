@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhongyao-fenxi/底本.json",
-  "sha256": "2fd43dadb9d59a1d4ff4ea453b845fd7effb2330f2c84d92afc6188d090eea9e",
+  "sha256": "7734d2171becb961a52ec00f6d9378f373dc517f664c744d04c3611fd4fe1530",
   "script": "scripts/build_zhongyao_fenxi_text.py",
   "label": "底本",
   "dibenSource": {

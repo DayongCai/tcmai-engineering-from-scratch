@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/jingshen/底本.json",
-  "sha256": "8cc167d147efe7a34b8ec4ad65fe23f4009fdb5762b709b06a4c171812011706",
+  "sha256": "88d0bd7dfa21f5c147c5b7e6cf375de7c5645df515a87eee6f239d8404c39079",
   "script": "scripts/build_jingshen_text.py",
   "label": "底本",
   "dibenSource": {

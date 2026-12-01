@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhongyi-huli/底本.json",
-  "sha256": "e489dff048a782150a5222d40c5a7e26447bd13333a74607677e3d2d665cb43d",
+  "sha256": "43d439d9b82a5bdf39de17857024293f66a25be12a85b314a1075328b374409c",
   "script": "scripts/build_zhongyi_huli_text.py",
   "label": "底本",
   "dibenSource": {

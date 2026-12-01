@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhenjiu-zhiliao/底本.json",
-  "sha256": "7bd88053283061e1f35488b8c9988f2a03880238a23a06604666d8587165ea01",
+  "sha256": "d15d33926640b9340bb6801e11fe5ca9663175ddca2ce5d99d2ac140ae63623b",
   "script": "scripts/build_zhenjiu_zhiliao_text.py",
   "label": "底本",
   "dibenSource": {

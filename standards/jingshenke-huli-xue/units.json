@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/jingshenke-huli-xue/底本.json",
-  "sha256": "4faf8eeb2977214a06da939b48bb367b1c92b26a3af195f0fa373f60c3395256",
+  "sha256": "7e799e02c23f354d796091b54f090b34e772aca71da753401f5a4b0482fd402c",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

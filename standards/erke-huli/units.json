@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/erke-huli/底本.json",
-  "sha256": "096f9aa6c62853502c443d9bb59d8b996317fbdfe7cfce0dd9fb0d917f22eac6",
+  "sha256": "b79313b5eb0adea55403226bd06fecca7f0da914c8d7d02be3adf7cda8294501",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

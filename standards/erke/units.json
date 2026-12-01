@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/erke/底本.json",
-  "sha256": "01d01d24d7b054317c1afa59c3238b7e4d9005c81b5ae3da223e80e8f905359e",
+  "sha256": "7db55957f4f57a55a5cc7ccf75a2e74c2a55c531b22bb8b84e4ea03680b8620e",
   "script": "scripts/build_erke_text.py",
   "label": "底本",
   "dibenSource": {

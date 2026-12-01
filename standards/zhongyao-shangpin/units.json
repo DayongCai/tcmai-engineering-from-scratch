@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhongyao-shangpin/底本.json",
-  "sha256": "0ba39811ebba5220ce410847c024442dba4a21148d42a56c2b5ba5861691edd3",
+  "sha256": "7176208f98396765994c5a461fb842ac6e80067d18b564a6d87925efcd7a3033",
   "script": "scripts/build_zhongyao_shangpin_text.py",
   "label": "底本",
   "dibenSource": {

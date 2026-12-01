@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/neike-huli/底本.json",
-  "sha256": "e98b353bb17c1bfdc42e73acc0c290e34fc711eb48506025c915cc6a280c76eb",
+  "sha256": "d2a6e8fada059aaab3a4c16490b640b76871445ada59ba6d5b880dcec64fe270",
   "script": "scripts/build_neike_huli_text.py",
   "label": "底本",
   "dibenSource": {

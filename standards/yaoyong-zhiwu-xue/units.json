@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/yaoyong-zhiwu-xue/底本.json",
-  "sha256": "2bb5e50a3b1b7dd9a84bd40d5ddda4a0c9890ed78989501bc5a76c8a934f1c69",
+  "sha256": "3d56f62e97432c99864b0405c982fe03f86b52acecf39324fe5b745b31ae1082",
   "script": "scripts/build_yaoyong_zhiwu_text.py",
   "label": "底本",
   "dibenSource": {

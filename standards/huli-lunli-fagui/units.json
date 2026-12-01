@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/huli-lunli-fagui/底本.json",
-  "sha256": "68a31970bf370b1c4fad00f0e667e96af842d64104c73968650eceaefdcebb1d",
+  "sha256": "2d98026f0eccee50bc9c5061c78a278d127a0c985c0b160cb65931628a176732",
   "script": "scripts/build_huli_course.py",
   "label": "底本",
   "dibenSource": {

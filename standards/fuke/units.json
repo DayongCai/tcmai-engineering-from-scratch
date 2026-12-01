@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/fuke/底本.json",
-  "sha256": "8d7c732cb6c4fdd3f3bee3c9263954e5d31e9ee589bc37c4381297abc843ee30",
+  "sha256": "f8e58855e2bd2eed9d86d91757ecf53957b2a44ea490b2eb75275a1728c66c7b",
   "script": "scripts/build_fuke_text.py",
   "label": "底本",
   "dibenSource": {

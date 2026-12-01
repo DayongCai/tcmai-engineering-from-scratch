@@ -1,8 +1,8 @@
 {
  "source": {
-  "file": "E:\\textbooks\\qhzy-疾病学基础.xlsx",
+  "file": "standards/binglishengli/底本.json",
   "bytes": 562560,
-  "sha256": "4a8952ac9155c1e78821e19b5de813a40832657dc825a9afeda8afdfd0b66f36",
+  "sha256": "3b4880fa3756e0edb27719458ecdd95383a026f552521ee4568472d2e4c66133",
   "sheets": 34,
   "contentSheets": 18,
   "platformSheets": [
@@ -22,7 +22,12 @@
    "可复用Skills",
    "平台支撑完整性",
    "平台度量"
-  ]
+  ],
+  "label": "底本",
+  "dibenSource": {
+   "originFile": "E:\\textbooks\\qhzy-疾病学基础.xlsx",
+   "originSha256": "4a8952ac9155c1e78821e19b5de813a40832657dc825a9afeda8afdfd0b66f36"
+  }
  },
  "counts": {
   "units": 216,

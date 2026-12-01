@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/cifa-jiufa/底本.json",
-  "sha256": "d4c48d559b06bb346c2e2489f4c7b900f4a0f938cb2a823ac8a09ad84e982b11",
+  "sha256": "2d5dd9f19a4cc9ab6e965ab3c996290cdb5f1ebaff7570d8320d83c3b138f9f3",
   "script": "scripts/build_shiyan_zhenjiu_text.py",
   "label": "底本",
   "dibenSource": {

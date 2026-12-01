@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/huli-daolun/底本.json",
-  "sha256": "4a513c74aadc9a05239768f36a47983765e58c242470180ad6c7ea39f0373e58",
+  "sha256": "271fbfd02b41bdfa788540010b7b420a1c11126a62c3911255880a641d873ff1",
   "script": "scripts/build_huli_daolun_text.py",
   "label": "底本",
   "dibenSource": {

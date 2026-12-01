@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/shoufa/底本.json",
-  "sha256": "79496fbaefa6b8b97a5862072ef54eeea970cdd140cb1c577c9f454aceeb1c55",
+  "sha256": "52dd4a2300ff1096e34db370f5632e24a052d011dca2105b3fc15c45793c1918",
   "script": "scripts/build_shoufa_text.py",
   "label": "底本",
   "dibenSource": {

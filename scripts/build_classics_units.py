@@ -97,11 +97,11 @@ def cn2int(s: str) -> int | None:
 
 
 def sha256_of(path: str) -> str:
-    h = hashlib.sha256()
+    """按 LF 归一后取指纹 —— 同一份内容在 Windows(CRLF) 与 Linux(LF) 必须同值，
+    否则 CI 上会用不同指纹判「源已变」（本仓踩过：units.json 的 source.sha256）。"""
     with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
+        data = f.read().replace(b"\r\n", b"\n")
+    return hashlib.sha256(data).hexdigest()
 
 
 def count(s: str) -> dict:

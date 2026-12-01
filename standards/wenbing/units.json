@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/wenbing/底本.json",
-  "sha256": "9e2c6ed26eea7aed0320060917df63b786341c9073f778d1137a7271e8a9bddd",
+  "sha256": "7b5c9956b01aeadd84c23bc1bdc982a7a39def24101309d0722dcc88ceda019d",
   "script": "scripts/build_classics_units.py",
   "label": "底本",
   "provider": "jicheng",

@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/laonian/底本.json",
-  "sha256": "5b164d6c5814aeaed1c7642741f3d7a917e34e475acba517fe51aeeaf71f3a1d",
+  "sha256": "793cfca1652fa975f60de5b63c2f38f3d4f96a98e57899fa915d491669ed40ec",
   "script": "scripts/build_laonian_text.py",
   "label": "底本",
   "dibenSource": {
