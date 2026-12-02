@@ -441,9 +441,9 @@
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [医学人工智能导论](departments/07-zhineng/01-yixue-rengong-zhineng-daolun/) | 3 | Core | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 02 | [中医软件架构学](departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/) | 4 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
-| 03 | [中医智能设备与可穿戴设备](departments/07-zhineng/03-zhongyi-zhineng-shebei/) | 4 | Build | 72 | 6/6 | 0 | 12224 字 | ✅ |
+| 03 | [中医智能设备与可穿戴设备](departments/07-zhineng/03-zhongyi-zhineng-shebei/) | 4 | Build | 72 | 6/6 | 0 | 112960 字 | ✅ |
 | 04 | [中医自然语言处理](departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/) | 5 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
-| 05 | [中医知识树](departments/07-zhineng/05-zhongyi-zhishi-tupu/) | 5 | Build | 72 | 6/6 | 0 | 11351 字 | ✅ |
+| 05 | [中医知识树](departments/07-zhineng/05-zhongyi-zhishi-tupu/) | 5 | Build | 72 | 6/6 | 0 | 43671 字 | ✅ |
 | 06 | [中医智能辨证系统](departments/07-zhineng/06-zhongyi-zhineng-bianzheng/) | 6 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 07 | [医学图像处理与舌诊客观化](departments/07-zhineng/07-yixue-tuxiang-shezhen/) | 6 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 08 | [脉诊客观化与信号处理](departments/07-zhineng/08-maizhen-keguanhua/) | 6 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
@@ -474,7 +474,7 @@
 | 09 | [口腔内科学](departments/08-wuguan/09-kouqiang-neike-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 52658 字 | ✅ |
 | 10 | [眼科影像与检查技术](departments/08-wuguan/10-yanke-yingxiang-jiancha/) | 6 | Build | 54 | 8/8 | 0 | 50672 字 | ✅ |
 | 11 | [口腔颌面外科学](departments/08-wuguan/11-kouqiang-hemian-waike/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
-| 12 | [口腔修复学](departments/08-wuguan/12-kouqiang-xiufu-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 37023 字 | ✅ |
+| 12 | [口腔修复学](departments/08-wuguan/12-kouqiang-xiufu-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 43610 字 | ✅ |
 | 13 | [口腔正畸学](departments/08-wuguan/13-kouqiang-zhengji-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 43015 字 | ✅ |
 | 14 | [中医嗓音医学](departments/08-wuguan/14-zhongyi-sangyin-yixue/) | 7 | Build | 54 | 8/8 | 0 | 42209 字 | ✅ |
 | 15 | [中医美容与皮肤治疗学](departments/08-wuguan/15-zhongyi-meirong-pifu/) | 8 | Build | 54 | 8/8 | 0 | 39080 字 | ✅ |

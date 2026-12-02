@@ -7170,7 +7170,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei",
             "chaptersWritten": 26,
-            "words": 12224,
+            "words": 112960,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#中医智能仪器与可穿戴设备",
@@ -7243,7 +7243,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu",
             "chaptersWritten": 10,
-            "words": 11351,
+            "words": 43671,
             "status": "wip",
             "layer": "manual-rewrite",
             "source": "standards/materials/textbooks-batch/registry.json#中医知识树",
@@ -8248,7 +8248,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/08-wuguan/12-kouqiang-xiufu-xue",
             "chaptersWritten": 10,
-            "words": 37023,
+            "words": 43610,
             "status": "wip"
           }
         },
