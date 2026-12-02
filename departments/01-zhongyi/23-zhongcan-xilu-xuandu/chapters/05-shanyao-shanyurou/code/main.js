@@ -54,7 +54,7 @@ function quotes() {
       i += 1;
     }
     i -= 1;
-    const m = buf.join('').match(/「(.+?)」\s*——《([^》]+)》/);
+    const m = buf.join('').match(/「(.+?)」\s*(?:——|\*\*【出处】\*\*)\s*《([^》]+)》/);
     if (!m) continue;
     const unit = BY_LOC.get(m[2]);
     out.push({

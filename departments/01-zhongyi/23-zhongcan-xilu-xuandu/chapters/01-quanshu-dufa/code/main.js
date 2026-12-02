@@ -70,7 +70,7 @@ function quotes() {
     }
     i -= 1;
     const block = buf.join('');
-    const m = block.match(/「(.+?)」\s*——《([^》]+)》/);
+    const m = block.match(/「(.+?)」\s*(?:——|\*\*【出处】\*\*)\s*《([^》]+)》/);
     if (!m) continue;
     const locator = m[2];
     const unit = BY_LOC.get(locator);
