@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 41889893,
+    "baseNonWs": 42050000,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 34746389,
-    "nonWs": 42593493,
-    "metaWords": 34903573,
+    "hanzi": 34876129,
+    "nonWs": 42753600,
+    "metaWords": 34886414,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -589,10 +589,10 @@
             "dir": "textbooks/01-zhongyi/09-wenbing-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 196908,
-            "nonWs": 236599,
+            "hanzi": 226359,
+            "nonWs": 274001,
             "metaChapters": 12,
-            "metaWords": 231982,
+            "metaWords": 226359,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -619,7 +619,9 @@
             "depth": 3,
             "order": 10
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -639,10 +641,10 @@
             "dir": "textbooks/01-zhongyi/10-zhongyi-neike-xue",
             "exists": true,
             "chapters": 14,
-            "hanzi": 387174,
-            "nonWs": 480456,
+            "hanzi": 380927,
+            "nonWs": 472477,
             "metaChapters": 14,
-            "metaWords": 387174,
+            "metaWords": 380927,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1001,10 +1003,10 @@
             "dir": "textbooks/01-zhongyi/17-zhongyi-jizhen-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 154542,
-            "nonWs": 184465,
+            "hanzi": 179082,
+            "nonWs": 214634,
             "metaChapters": 12,
-            "metaWords": 179742,
+            "metaWords": 179082,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1034,7 +1036,9 @@
             "depth": 5,
             "order": 21
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1054,10 +1058,10 @@
             "dir": "textbooks/01-zhongyi/18-zhongyi-gubing-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 153078,
-            "nonWs": 184482,
+            "hanzi": 180001,
+            "nonWs": 217323,
             "metaChapters": 12,
-            "metaWords": 179266,
+            "metaWords": 180001,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1087,7 +1091,9 @@
             "depth": 4,
             "order": 18
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1107,10 +1113,10 @@
             "dir": "textbooks/01-zhongyi/19-zhongyi-laonianbing-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 191119,
-            "nonWs": 232303,
+            "hanzi": 218451,
+            "nonWs": 265908,
             "metaChapters": 12,
-            "metaWords": 227188,
+            "metaWords": 218451,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1139,7 +1145,9 @@
             "depth": 4,
             "order": 16
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1159,10 +1167,10 @@
             "dir": "textbooks/01-zhongyi/20-zhongyi-jingshenbing-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 157327,
-            "nonWs": 186434,
+            "hanzi": 185068,
+            "nonWs": 220503,
             "metaChapters": 12,
-            "metaWords": 181695,
+            "metaWords": 185068,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1192,7 +1200,9 @@
             "depth": 4,
             "order": 19
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1800,10 +1810,10 @@
             "dir": "textbooks/01-zhongyi/09-wenbing-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 196908,
-            "nonWs": 236599,
+            "hanzi": 226359,
+            "nonWs": 274001,
             "metaChapters": 12,
-            "metaWords": 231982,
+            "metaWords": 226359,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1830,7 +1840,9 @@
             "depth": 3,
             "order": 10
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1850,10 +1862,10 @@
             "dir": "textbooks/01-zhongyi/10-zhongyi-neike-xue",
             "exists": true,
             "chapters": 14,
-            "hanzi": 387174,
-            "nonWs": 480456,
+            "hanzi": 380927,
+            "nonWs": 472477,
             "metaChapters": 14,
-            "metaWords": 387174,
+            "metaWords": 380927,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -2111,10 +2123,10 @@
             "dir": "textbooks/01-zhongyi/19-zhongyi-laonianbing-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 191119,
-            "nonWs": 232303,
+            "hanzi": 218451,
+            "nonWs": 265908,
             "metaChapters": 12,
-            "metaWords": 227188,
+            "metaWords": 218451,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -2143,7 +2155,9 @@
             "depth": 4,
             "order": 16
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -2210,10 +2224,10 @@
             "dir": "textbooks/01-zhongyi/18-zhongyi-gubing-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 153078,
-            "nonWs": 184482,
+            "hanzi": 180001,
+            "nonWs": 217323,
             "metaChapters": 12,
-            "metaWords": 179266,
+            "metaWords": 180001,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -2243,7 +2257,9 @@
             "depth": 4,
             "order": 18
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -2263,10 +2279,10 @@
             "dir": "textbooks/01-zhongyi/20-zhongyi-jingshenbing-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 157327,
-            "nonWs": 186434,
+            "hanzi": 185068,
+            "nonWs": 220503,
             "metaChapters": 12,
-            "metaWords": 181695,
+            "metaWords": 185068,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -2296,7 +2312,9 @@
             "depth": 4,
             "order": 19
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -2365,10 +2383,10 @@
             "dir": "textbooks/01-zhongyi/17-zhongyi-jizhen-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 154542,
-            "nonWs": 184465,
+            "hanzi": 179082,
+            "nonWs": 214634,
             "metaChapters": 12,
-            "metaWords": 179742,
+            "metaWords": 179082,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -2398,7 +2416,9 @@
             "depth": 5,
             "order": 21
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -3040,14 +3060,14 @@
         "baseChapters": 285,
         "extChapters": 0,
         "hbChapters": 34,
-        "baseNonWs": 9226848,
+        "baseNonWs": 9386955,
         "extNonWs": 0,
         "hbNonWs": 53873,
         "coverageBaseHours": 87.7,
         "textbookHours": 1458,
         "chapters": 319,
-        "hanzi": 6879977,
-        "nonWs": 9280721,
+        "hanzi": 7009717,
+        "nonWs": 9440828,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "1–10",
@@ -23129,13 +23149,21 @@
       "detail": "源表 10 章 → 磁盘 12 章（+2）；meta 10 章 ≠ 磁盘 12 章"
     },
     {
+      "slug": "01-zhongyi/09-wenbing-xue",
+      "title": "温病学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 231,982 字 → meta 226,359 字（-5,623）"
+    },
+    {
       "slug": "01-zhongyi/10-zhongyi-neike-xue",
       "title": "中医内科学",
       "flags": [
         "registry-disk-chapters",
         "registry-meta-chars"
       ],
-      "detail": "源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 387,174 字（-18,406）"
+      "detail": "源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 380,927 字（-24,653）"
     },
     {
       "slug": "01-zhongyi/11-zhongyi-waike-xue",
@@ -23176,6 +23204,38 @@
         "registry-meta-chars"
       ],
       "detail": "源表 29,208 字 → meta 45,312 字（+16,104）"
+    },
+    {
+      "slug": "01-zhongyi/17-zhongyi-jizhen-xue",
+      "title": "中医急诊学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 179,742 字 → meta 179,082 字（-660）"
+    },
+    {
+      "slug": "01-zhongyi/18-zhongyi-gubing-xue",
+      "title": "中医骨病学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 179,266 字 → meta 180,001 字（+735）"
+    },
+    {
+      "slug": "01-zhongyi/19-zhongyi-laonianbing-xue",
+      "title": "中医老年病学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 227,188 字 → meta 218,451 字（-8,737）"
+    },
+    {
+      "slug": "01-zhongyi/20-zhongyi-jingshenbing-xue",
+      "title": "中医精神病学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 181,695 字 → meta 185,068 字（+3,373）"
     },
     {
       "slug": "01-zhongyi/23-zhongcan-xilu-xuandu",
@@ -23616,7 +23676,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 34746389,
+    "diskHanzi": 34876129,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []

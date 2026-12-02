@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2190,
+  "linkedLectures": 2191,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -6287,8 +6287,8 @@
    "textbookChapters": 12,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 6,
-   "unlinkedLectures": 4,
+   "linkedLectures": 7,
+   "unlinkedLectures": 3,
    "rows": [
     {
      "lectureNo": 1,
@@ -6450,9 +6450,15 @@
       "no": 9,
       "title": "温病书里用得最多的不是清热药，是人参：34 方 / 19.1%"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "暑温",
+       "file": "textbooks/01-zhongyi/09-wenbing-xue/09-第9章-暑温.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "是人参",
      "unitEvidence": null
     },
     {
