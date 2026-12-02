@@ -115,7 +115,7 @@ window.TCMAI_DATA = {
     "subjectsWip": 0,
     "subjectsPlanned": 0,
     "videos": 0,
-    "textbookChapters": 2158
+    "textbookChapters": 2067
   },
   "semesterPlan": [
     {
@@ -7876,8 +7876,8 @@ window.TCMAI_DATA = {
           "textbook": {
             "id": "textbooks",
             "path": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen",
-            "chaptersWritten": 101,
-            "words": 227039,
+            "chaptersWritten": 10,
+            "words": 236781,
             "status": "wip",
             "layer": "external-source",
             "origin": "external",

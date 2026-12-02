@@ -465,7 +465,7 @@
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [耳鼻喉解剖生理学](departments/08-wuguan/01-erbihou-jiepou-shengli/) | 4 | Core | 54 | 8/8 | 0 | 45104 字 | ✅ |
 | 02 | [口腔解剖生理学](departments/08-wuguan/02-kouqiang-jiepou-shengli/) | 4 | Core | 54 | 8/8 | 0 | 43187 字 | ✅ |
-| 03 | [中医面部望诊学](departments/08-wuguan/03-zhongyi-mianbu-wangzhen/) | 5 | Build | 54 | 8/8 | 0 | 227039 字 | ✅ |
+| 03 | [中医面部望诊学](departments/08-wuguan/03-zhongyi-mianbu-wangzhen/) | 5 | Build | 54 | 8/8 | 0 | 236781 字 | ✅ |
 | 04 | [眼科光学与验光](departments/08-wuguan/04-yanke-guangxue-yanguang/) | 5 | Build | 54 | 8/8 | 0 | 38695 字 | ✅ |
 | 05 | [中医五官科经典选读](departments/08-wuguan/05-zhongyi-wuguan-jingdian/) | 5 | Reference | 36 | 6/6 | 0 | 130681 字 | ✅ |
 | 06 | [中医眼科学](departments/08-wuguan/06-zhongyi-yanke-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 171982 字 | ✅ |
