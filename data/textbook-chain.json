@@ -10,14 +10,14 @@
   "units": 18544,
   "withVideo": 189,
   "lectures": 2447,
-  "linkedLectures": 2178,
+  "linkedLectures": 2182,
   "videoHours": 367.3,
   "textbookBase": 150,
   "external": 3,
   "derived": 15,
   "synthetic": 1,
   "unregistered": 0,
-  "complete": 108,
+  "complete": 109,
   "noVideo": 0
  },
  "departments": [
@@ -150,12 +150,12 @@
    "units": 1166,
    "withVideo": 17,
    "lectures": 144,
-   "linked": 129,
+   "linked": 133,
    "textbookBase": 15,
    "external": 1,
    "derived": 0,
    "unregistered": 0,
-   "complete": 12
+   "complete": 13
   },
   {
    "dept": "09-jichu",
@@ -3371,10 +3371,10 @@
    "单元汉字": 88503,
    "视频讲数": 6,
    "视频时长秒": 3199.2,
-   "对齐讲数": 2,
-   "未对齐讲数": 4,
-   "链条状态": "待补",
-   "问题": "视频 4 讲未对齐教材"
+   "对齐讲数": 6,
+   "未对齐讲数": 0,
+   "链条状态": "完整（教材+视频对齐）",
+   "问题": ""
   },
   {
    "院系": "五官口腔系",

@@ -5,8 +5,8 @@
  "totals": {
   "courses": 189,
   "lectures": 2447,
-  "linkedCourses": 141,
-  "linkedLectures": 2178,
+  "linkedCourses": 142,
+  "linkedLectures": 2182,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -42634,11 +42634,11 @@
    "videoStatus": "platform",
    "lectures": 6,
    "teachingChapters": 6,
-   "textbookChapters": 37,
-   "mappedBy": null,
-   "status": "partial",
-   "linkedLectures": 2,
-   "unlinkedLectures": 4,
+   "textbookChapters": 6,
+   "mappedBy": "teaching=textbook 序号",
+   "status": "linked",
+   "linkedLectures": 6,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -42650,8 +42650,14 @@
       "no": 1,
       "title": "五官科的「经典」不是一个书架，而是五条各有源流的谱系"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "目痛、赤痒与肿胀：眼部症候的入口",
+       "file": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian/01-第1章-目痛、赤痒与肿胀：眼部症候的入口.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -42667,13 +42673,13 @@
      },
      "textbook": [
       {
-       "no": 34,
-       "title": "目泪",
-       "file": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian/34-第34章-目泪.md"
+       "no": 2,
+       "title": "外障与胞睑：翳膜、疡、疣、漏睛",
+       "file": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian/02-第2章-外障与胞睑：翳膜、疡、疣、漏睛.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "不是「",
+     "linkedBy": "order",
+     "keyword": null,
      "unitEvidence": null
     },
     {
@@ -42686,8 +42692,14 @@
       "no": 3,
       "title": "「肾开窍于耳」是起点，不是答案"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "因他病而及目：脾病、妊娠、痘疹与小儿",
+       "file": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian/03-第3章-因他病而及目：脾病、妊娠、痘疹与小儿.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -42701,8 +42713,14 @@
       "no": 4,
       "title": "咽与喉在经典里是两个东西，合成一个词之后辨证就变粗了"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "内障三篇：昏、妄见与根源",
+       "file": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian/04-第4章-内障三篇：昏、妄见与根源.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -42716,8 +42734,14 @@
       "no": 5,
       "title": "病名是「当时看得见的东西」的名字，改名时丢的是判据"
      },
-     "textbook": [],
-     "linkedBy": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "视瞻异常、手法与金针",
+       "file": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian/05-第5章-视瞻异常、手法与金针.md"
+      }
+     ],
+     "linkedBy": "order",
      "keyword": null,
      "unitEvidence": null
     },
@@ -42733,13 +42757,13 @@
      },
      "textbook": [
       {
-       "no": 23,
-       "title": "目晴𥆧动",
-       "file": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian/23-第23章-目晴𥆧动.md"
+       "no": 6,
+       "title": "泪、风沿、诸因与针灸要穴",
+       "file": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian/06-第6章-泪、风沿、诸因与针灸要穴.md"
       }
      ],
-     "linkedBy": "keyword",
-     "keyword": "是判据",
+     "linkedBy": "order",
+     "keyword": null,
      "unitEvidence": null
     }
    ]
