@@ -16,9 +16,9 @@
       "title": "研发路径与证据链",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 2172,
-        "citations": 4,
-        "quotes": 1
+        "hanzi": 4313,
+        "citations": 2,
+        "quotes": 2
       },
       "bases": [
         {
@@ -40,7 +40,7 @@
       "title": "药材源头-GACP与可持续供应",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1896,
+        "hanzi": 4240,
         "citations": 5,
         "quotes": 1
       },
@@ -64,7 +64,7 @@
       "title": "生产-GMP与关键控制点",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1922,
+        "hanzi": 4274,
         "citations": 5,
         "quotes": 1
       },
@@ -88,7 +88,7 @@
       "title": "质量控制-标志物与指纹图谱",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1873,
+        "hanzi": 4315,
         "citations": 3,
         "quotes": 1
       },
@@ -112,8 +112,8 @@
       "title": "污染物与残留",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1894,
-        "citations": 5,
+        "hanzi": 4205,
+        "citations": 6,
         "quotes": 1
       },
       "bases": [
@@ -136,9 +136,9 @@
       "title": "上市后安全性监测与药物警戒",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1917,
-        "citations": 10,
-        "quotes": 1
+        "hanzi": 4240,
+        "citations": 1,
+        "quotes": 2
       },
       "bases": [
         {
@@ -160,8 +160,8 @@
       "title": "注册资料",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 2047,
-        "citations": 5,
+        "hanzi": 4287,
+        "citations": 0,
         "quotes": 1
       },
       "bases": [
@@ -184,8 +184,8 @@
       "title": "产业化与知识移交",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1857,
-        "citations": 3,
+        "hanzi": 4260,
+        "citations": 1,
         "quotes": 1
       },
       "bases": [

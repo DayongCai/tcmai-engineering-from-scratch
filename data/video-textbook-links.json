@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 141,
-  "linkedLectures": 2173,
+  "linkedLectures": 2176,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -10550,8 +10550,8 @@
    "textbookChapters": 30,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 4,
-   "unlinkedLectures": 10,
+   "linkedLectures": 5,
+   "unlinkedLectures": 9,
    "rows": [
     {
      "lectureNo": 1,
@@ -10680,9 +10680,15 @@
       "no": 8,
       "title": "化痰与止咳是两套轴：温寒对半，平性只剩两味"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "中药的性能",
+       "file": "textbooks/02-zhongyao/01-zhongyaoxue/05-第5章-中药的性能.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "平性只",
      "unitEvidence": null
     },
     {
@@ -42619,8 +42625,8 @@
    "textbookChapters": 37,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 0,
-   "unlinkedLectures": 6,
+   "linkedLectures": 2,
+   "unlinkedLectures": 4,
    "rows": [
     {
      "lectureNo": 1,
@@ -42647,9 +42653,15 @@
       "no": 2,
       "title": "五轮回答的是「病在哪一轮」，不是「病因为何」"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 34,
+       "title": "目泪",
+       "file": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian/34-第34章-目泪.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是「",
      "unitEvidence": null
     },
     {
@@ -42707,9 +42719,15 @@
       "no": 6,
       "title": "对接不是「古方治今病」，是判据到判据的翻译"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 23,
+       "title": "目晴𥆧动",
+       "file": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian/23-第23章-目晴𥆧动.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "是判据",
      "unitEvidence": null
     }
    ]

@@ -23,7 +23,7 @@
     "id": "textbooks",
     "path": "textbooks/02-zhongyao/01-zhongyaoxue",
     "chaptersWritten": 30,
-    "words": 76577,
+    "words": 145781,
     "status": "wip",
     "layer": "source-body",
     "source": "standards/materials/textbooks-batch/registry.json#中药学",

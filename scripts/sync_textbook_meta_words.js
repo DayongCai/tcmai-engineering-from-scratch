@@ -1,0 +1,58 @@
+#!/usr/bin/env node
+/**
+ * scripts/sync_textbook_meta_words.js —— 按磁盘实测回写某门课的 `meta.json → textbook.words / chaptersWritten`
+ *
+ * 为什么需要它：教材章一改（补判断层、加厚），meta 里这两个数就过期；`build_book.js --check`
+ * 的收尾也提示「必须用实测字数填写」，但没有脚本负责写。
+ *
+ * 为什么不做 --all：实测 189 门里 163 门的 `textbook.words` 与教材汉字对不上，而且口径不止一种
+ * （撰写层/外判层记汉字，导入层记源表字符或含标点的字符数，比值 1.0–4.0 都有）。
+ * 全量重写会把不同来源的数字抹成一种口径，属于「用工具改历史」，不是修错。
+ * 所以只接受点名的学科，一次一门或几门，写在改动说明里。
+ *
+ * 用法：
+ *   node scripts/sync_textbook_meta_words.js --check 08-wuguan/13-kouqiang-zhengji-xue
+ *   node scripts/sync_textbook_meta_words.js --write 08-wuguan/13-kouqiang-zhengji-xue [...]
+ */
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const ROOT = path.resolve(__dirname, '..');
+const args = process.argv.slice(2);
+const WRITE = args.includes('--write');
+const CHECK = args.includes('--check') || !WRITE;
+const CJK = /[\u4e00-\u9fa5]/g;
+const keys = args.filter((a) => a.includes('/') && !a.startsWith('--'));
+if (!keys.length) {
+  console.error('用法：--check|--write <dept>/<slug> [...]   （不接受 --all，理由见文件头）');
+  process.exit(2);
+}
+
+let drift = 0;
+for (const key of keys) {
+  const [d, s] = key.split('/');
+  const metaP = path.join(ROOT, 'departments', d, s, 'meta.json');
+  const dir = path.join(ROOT, 'textbooks', d, s);
+  if (!fs.existsSync(metaP) || !fs.existsSync(dir)) {
+    console.error(`✗ ${key} 缺 meta.json 或教材目录`);
+    continue;
+  }
+  const files = fs.readdirSync(dir).filter((f) => /^\d+-第\d+章-.*\.md$/.test(f));
+  let hanzi = 0;
+  for (const f of files) hanzi += (fs.readFileSync(path.join(dir, f), 'utf8').match(CJK) || []).length;
+  const raw = fs.readFileSync(metaP, 'utf8');
+  const meta = JSON.parse(raw);
+  if (!meta.textbook) { console.error(`✗ ${key} meta 无 textbook 块`); continue; }
+  const oldW = meta.textbook.words;
+  const oldC = meta.textbook.chaptersWritten;
+  if (oldW === hanzi && oldC === files.length) { console.log(`= ${key} 已一致（${hanzi} 字 / ${files.length} 章）`); continue; }
+  drift += 1;
+  console.log(`${CHECK ? '~' : '✓'} ${key} · words ${oldW} → ${hanzi} · 章 ${oldC} → ${files.length}`);
+  if (WRITE) {
+    fs.writeFileSync(metaP, raw
+      .replace(/("chaptersWritten":\s*)\d+/, `$1${files.length}`)
+      .replace(/("words":\s*)\d+/, `$1${hanzi}`));
+  }
+}
+console.log(`\n${CHECK ? '[check] ' : ''}点名 ${keys.length} 门 · 需同步 ${drift}`);
+process.exit(CHECK && drift ? 1 : 0);

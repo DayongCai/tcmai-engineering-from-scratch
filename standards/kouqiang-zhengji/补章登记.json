@@ -16,8 +16,8 @@
       "teachingTitle": "隐形矫治的对象与从业要求",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 2093,
-        "citations": 7,
+        "hanzi": 4231,
+        "citations": 10,
         "quotes": 1
       },
       "bases": [
@@ -46,7 +46,7 @@
       "teachingTitle": "治疗风险：依从性、移动偏差与并发症",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 2042,
+        "hanzi": 4227,
         "citations": 9,
         "quotes": 1
       },
@@ -76,9 +76,9 @@
       "teachingTitle": "适应证与可预测性分级",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1978,
+        "hanzi": 4235,
         "citations": 8,
-        "quotes": 1
+        "quotes": 2
       },
       "bases": [
         {
@@ -106,7 +106,7 @@
       "teachingTitle": "资料采集：影像与数字模型",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1910,
+        "hanzi": 4360,
         "citations": 5,
         "quotes": 0
       },
@@ -136,7 +136,7 @@
       "teachingTitle": "方案设计流程：目标、虚拟排牙、顺序与附件",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1891,
+        "hanzi": 4387,
         "citations": 7,
         "quotes": 1
       },
@@ -166,9 +166,9 @@
       "teachingTitle": "推磨牙向远中：适应证、禁忌与设计",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1986,
+        "hanzi": 4261,
         "citations": 7,
-        "quotes": 1
+        "quotes": 2
       },
       "bases": [
         {
@@ -196,9 +196,9 @@
       "teachingTitle": "邻面去釉：适应证、禁忌与操作规范",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1931,
+        "hanzi": 4343,
         "citations": 6,
-        "quotes": 1
+        "quotes": 2
       },
       "bases": [
         {
@@ -226,9 +226,9 @@
       "teachingTitle": "分步移动：为什么不能一次到位",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1842,
-        "citations": 7,
-        "quotes": 1
+        "hanzi": 4273,
+        "citations": 9,
+        "quotes": 3
       },
       "bases": [
         {
@@ -256,9 +256,9 @@
       "teachingTitle": "儿童间隙管理：五类保持器与选择",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1869,
+        "hanzi": 4327,
         "citations": 9,
-        "quotes": 1
+        "quotes": 2
       },
       "bases": [
         {
@@ -286,9 +286,9 @@
       "teachingTitle": "异位萌出与唇腭裂序列中的正畸",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 2102,
-        "citations": 11,
-        "quotes": 2
+        "hanzi": 4371,
+        "citations": 5,
+        "quotes": 4
       },
       "bases": [
         {
