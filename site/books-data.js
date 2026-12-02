@@ -5,7 +5,7 @@ window.TCMAI_BOOKS = {
   "totals": {
     "volumes": 5,
     "chapters": 2161,
-    "words": 37381368,
+    "words": 37384452,
     "epub": 5,
     "epubOnDisk": 5,
     "pdfOnDisk": 5
@@ -25,25 +25,25 @@ window.TCMAI_BOOKS = {
       "audience": "中医药专业低年级学生 + 有编程基础想入门中医者",
       "focus": "阴阳五行藏象的诊断学翻译，从八纲到四诊的形式化",
       "chapters": 814,
-      "words": 13740897,
+      "words": 13744590,
       "epub": {
         "path": "textbooks/build/volume-1-sheng.epub",
-        "bytes": 16231859,
+        "bytes": 16233366,
         "ok": true
       },
       "pdf": {
         "path": "textbooks/build/volume-1-sheng.pdf",
-        "bytes": 33652934,
+        "bytes": 33651907,
         "ok": true
       },
       "html": {
         "path": "textbooks/build/volume-1-sheng.html",
-        "bytes": 48696389,
+        "bytes": 49600351,
         "ok": true
       },
       "md": {
         "path": "textbooks/build/volume-1-sheng.md",
-        "bytes": 41132249,
+        "bytes": 41724087,
         "ok": true
       },
       "release": [
@@ -73,25 +73,25 @@ window.TCMAI_BOOKS = {
       "audience": "已能读写基础代码的中医药学生",
       "focus": "伤寒金匮温病的状态建模、中药方剂的嵌入表示、专科辨证",
       "chapters": 808,
-      "words": 12206397,
+      "words": 12205949,
       "epub": {
         "path": "textbooks/build/volume-2-zhang.epub",
-        "bytes": 14268134,
+        "bytes": 14262604,
         "ok": true
       },
       "pdf": {
         "path": "textbooks/build/volume-2-zhang.pdf",
-        "bytes": 29937237,
+        "bytes": 29926918,
         "ok": true
       },
       "html": {
         "path": "textbooks/build/volume-2-zhang.html",
-        "bytes": 39306231,
+        "bytes": 39296063,
         "ok": true
       },
       "md": {
         "path": "textbooks/build/volume-2-zhang.md",
-        "bytes": 36405764,
+        "bytes": 36395596,
         "ok": true
       },
       "release": [
@@ -121,25 +121,25 @@ window.TCMAI_BOOKS = {
       "audience": "具备完整工程能力的四年级学生",
       "focus": "大模型与智能体、多模态融合、知识图谱、设备与机器人、治理与伦理",
       "chapters": 409,
-      "words": 11197714,
+      "words": 11197553,
       "epub": {
         "path": "textbooks/build/volume-3-zhuang.epub",
-        "bytes": 12925152,
+        "bytes": 12922847,
         "ok": true
       },
       "pdf": {
         "path": "textbooks/build/volume-3-zhuang.pdf",
-        "bytes": 28435736,
+        "bytes": 28432022,
         "ok": true
       },
       "html": {
         "path": "textbooks/build/volume-3-zhuang.html",
-        "bytes": 37280893,
+        "bytes": 37278314,
         "ok": true
       },
       "md": {
         "path": "textbooks/build/volume-3-zhuang.md",
-        "bytes": 33424365,
+        "bytes": 33421786,
         "ok": true
       },
       "release": [
@@ -171,12 +171,12 @@ window.TCMAI_BOOKS = {
       "words": 101841,
       "epub": {
         "path": "textbooks/build/volume-4-lao.epub",
-        "bytes": 338827,
+        "bytes": 338824,
         "ok": true
       },
       "pdf": {
         "path": "textbooks/build/volume-4-lao.pdf",
-        "bytes": 668806,
+        "bytes": 668809,
         "ok": true
       },
       "html": {
@@ -218,12 +218,12 @@ window.TCMAI_BOOKS = {
       "words": 134519,
       "epub": {
         "path": "textbooks/build/volume-5-yi.epub",
-        "bytes": 404954,
+        "bytes": 404951,
         "ok": true
       },
       "pdf": {
         "path": "textbooks/build/volume-5-yi.pdf",
-        "bytes": 729960,
+        "bytes": 729964,
         "ok": true
       },
       "html": {

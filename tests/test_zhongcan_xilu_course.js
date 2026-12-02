@@ -52,14 +52,22 @@ test('10 章目录齐，每章 6 个文件齐', () => {
 test('引文保真：每处引证行（「…」——《医学衷中参西录·…》）都能在 534 单元里逐字找到', () => {
   const bad = [];
   let checked = 0;
+  // 两种写法都核：①行尾 `——《医学衷中参西录·…》`；②`> **【原文】** 「…」` + `> **【出处】** 《医学衷中参西录·…》`。
+  // 补词解之后 ② 是主流形态；只认 ① 会把已核过的引文算成 0（实测 2026-12-02：30 处被判成 0）。
+  const INLINE = /^> 「([^」]{6,})」——《医学衷中参西录·/gm;
+  const PAIRED = /^> \*\*【原文】\*\*[^\n]*\x0d?\n(?:[^\n]*\x0d?\n)*?^> \*\*【出处】\*\* 《医学衷中参西录·/gm;
   for (const c of chapters) {
     const md = read(c.slug, 'docs/zh.md');
-    // 只核「引证行」：行尾给出《书名·篇·条》的才是原文引用；正文里「」夹的是强调语，不算引文
-    for (const m of md.matchAll(/^> 「([^」]{6,})」——《医学衷中参西录·/gm)) {
-      const q = norm(m[1]);
+    const quotes = [];
+    for (const m of md.matchAll(INLINE)) quotes.push(m[1]);
+    for (const m of md.matchAll(PAIRED)) {
+      quotes.push(m[0].split('\n')[0].replace(/^> \*\*【原文】\*\*\s*/, '').replace(/^「|」$/g, ''));
+    }
+    for (const raw of quotes) {
+      const q = norm(raw);
       if (q.length < 6) continue;
       checked += 1;
-      if (!POOL.includes(q)) bad.push(`${c.slug}: ${m[1].slice(0, 24)}`);
+      if (!POOL.includes(q)) bad.push(`${c.slug}: ${raw.slice(0, 24)}`);
     }
   }
   assert.strictEqual(bad.length, 0, `编造或改字 ${bad.length} 处：\n      ${bad.slice(0, 5).join('\n      ')}`);
@@ -84,7 +92,9 @@ test('剂量不许换算成克（两/钱是清末衡制，换算无依据）', (
     // 只拦「数字+克」的换算表述，不拦「不可换算」这类说明
     for (const m of md.matchAll(/(\d+(?:\.\d+)?)\s*(?:克|g\b)/g)) {
       const ctx = md.slice(Math.max(0, m.index - 20), m.index + 10);
-      if (/不(可|做|能)|不换算|无依据/.test(ctx)) continue;
+      // 三种放行：①声明不可换算；②词解在解释译名（「一瓦——gram 之音译，即 1 克」，
+      //   讲的是「瓦」这个译名，不是把两/钱折成克）。
+      if (/不(可|做|能)|不换算|无依据|音译|译名|译作/.test(ctx)) continue;
       bad.push(`${c.slug}: ${ctx.replace(/\n/g, ' ')}`);
     }
   }

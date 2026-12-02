@@ -2742,8 +2742,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 书名不是纲领：「衷中参西」是一次排序，不是一次合并 · 提示词 | — | 925 | [`prompt-quanshu-dufa.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/01-quanshu-dufa/outputs/prompt-quanshu-dufa.md) |
-| skill | 书名不是纲领：「衷中参西」是一次排序，不是一次合并 | 书名不是纲领：「衷中参西」是一次排序，不是一次合并——按「先看这本书长什么样 → 「参西」在正文里有三种，性质完全不同 → 他给西说设了三道门槛 → 「衷中」不是保守，是清理」走一遍本章判据 | 811 | [`skill-quanshu-dufa.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/01-quanshu-dufa/outputs/skill-quanshu-dufa.md) |
+| prompt | 书名不是纲领：「衷中参西」是一次排序，不是一次合并 · 提示词 | — | 944 | [`prompt-quanshu-dufa.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/01-quanshu-dufa/outputs/prompt-quanshu-dufa.md) |
+| skill | 书名不是纲领：「衷中参西」是一次排序，不是一次合并 | 书名不是纲领：「衷中参西」是一次排序，不是一次合并——按「先看这本书长什么样 → 「参西」在正文里有三种，性质完全不同 → 他给西说设了三道门槛 → 「衷中」不是保守，是清理」走一遍本章判据 | 830 | [`skill-quanshu-dufa.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/01-quanshu-dufa/outputs/skill-quanshu-dufa.md) |
 
 #### 第 2 章 · 大气下陷：先有临床，后有名字
 
@@ -2760,8 +2760,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 石膏：被误读的不是剂量，是三个动作 · 提示词 | — | 893 | [`prompt-shigao.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/03-shigao/outputs/prompt-shigao.md) |
-| skill | 石膏：被误读的不是剂量，是三个动作 | 石膏：被误读的不是剂量，是三个动作——按「他的靶子是「煅」，不是「少」 → 生用的根据：一层该弃的解释，一层该留的操作 → 多煎徐服：他自己叫「以小心行其放胆」 → 剂量不是自变量」走一遍本章判据 | 781 | [`skill-shigao.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/03-shigao/outputs/skill-shigao.md) |
+| prompt | 石膏：被误读的不是剂量，是三个动作 · 提示词 | — | 957 | [`prompt-shigao.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/03-shigao/outputs/prompt-shigao.md) |
+| skill | 石膏：被误读的不是剂量，是三个动作 | 石膏：被误读的不是剂量，是三个动作——按「他的靶子是「煅」，不是「少」 → 生用的根据：一层该弃的解释，一层该留的操作 → 多煎徐服：他自己叫「以小心行其放胆」 → 剂量不是自变量」走一遍本章判据 | 845 | [`skill-shigao.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/03-shigao/outputs/skill-shigao.md) |
 
 #### 第 4 章 · 赭石的六条特长里，只有一条是「重」
 
@@ -2769,8 +2769,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 赭石的六条特长里，只有一条是「重」 · 提示词 | — | 922 | [`prompt-zheshi.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/04-zheshi/outputs/prompt-zheshi.md) |
-| skill | 赭石的六条特长里，只有一条是「重」 | 赭石的六条特长里，只有一条是「重」——按「六条拆开看：降逆是一个复合动作 → 为什么必须生用、不煅 → 剂量：一条原则，几个具体数 → 四个场景，四种配伍」走一遍本章判据 | 810 | [`skill-zheshi.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/04-zheshi/outputs/skill-zheshi.md) |
+| prompt | 赭石的六条特长里，只有一条是「重」 · 提示词 | — | 934 | [`prompt-zheshi.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/04-zheshi/outputs/prompt-zheshi.md) |
+| skill | 赭石的六条特长里，只有一条是「重」 | 赭石的六条特长里，只有一条是「重」——按「六条拆开看：降逆是一个复合动作 → 为什么必须生用、不煅 → 剂量：一条原则，几个具体数 → 四个场景，四种配伍」走一遍本章判据 | 822 | [`skill-zheshi.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/04-zheshi/outputs/skill-zheshi.md) |
 
 #### 第 5 章 · 山药管「久」，山萸肉管「急」
 
@@ -2778,8 +2778,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 山药管「久」，山萸肉管「急」 · 提示词 | — | 863 | [`prompt-shanyao-shanyurou.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/05-shanyao-shanyurou/outputs/prompt-shanyao-shanyurou.md) |
-| skill | 山药管「久」，山萸肉管「急」 | 山药管「久」，山萸肉管「急」——按「山药：为什么它敢一日四两、当茶喝 → 变饮为粥：一个剂型的理由 → 山萸肉：几分钟内的事 → 两味药不可互换的三处」走一遍本章判据 | 765 | [`skill-shanyao-shanyurou.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/05-shanyao-shanyurou/outputs/skill-shanyao-shanyurou.md) |
+| prompt | 山药管「久」，山萸肉管「急」 · 提示词 | — | 880 | [`prompt-shanyao-shanyurou.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/05-shanyao-shanyurou/outputs/prompt-shanyao-shanyurou.md) |
+| skill | 山药管「久」，山萸肉管「急」 | 山药管「久」，山萸肉管「急」——按「山药：为什么它敢一日四两、当茶喝 → 变饮为粥：一个剂型的理由 → 山萸肉：几分钟内的事 → 两味药不可互换的三处」走一遍本章判据 | 782 | [`skill-shanyao-shanyurou.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/05-shanyao-shanyurou/outputs/skill-shanyao-shanyurou.md) |
 
 #### 第 6 章 · 资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路
 
@@ -2787,8 +2787,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路 · 提示词 | — | 895 | [`prompt-yinxu-laore.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/06-yinxu-laore/outputs/prompt-yinxu-laore.md) |
-| skill | 资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路 | 资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路——按「两句适应证，逐字对读 → 资生汤：从《内经》一句话推出一条治法 → 十全育真汤：把「瘀」写进补方 → 醴泉饮：第三个入口在「咳喘」」走一遍本章判据 | 777 | [`skill-yinxu-laore.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/06-yinxu-laore/outputs/skill-yinxu-laore.md) |
+| prompt | 资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路 · 提示词 | — | 914 | [`prompt-yinxu-laore.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/06-yinxu-laore/outputs/prompt-yinxu-laore.md) |
+| skill | 资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路 | 资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路——按「两句适应证，逐字对读 → 资生汤：从《内经》一句话推出一条治法 → 十全育真汤：把「瘀」写进补方 → 醴泉饮：第三个入口在「咳喘」」走一遍本章判据 | 796 | [`skill-yinxu-laore.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/06-yinxu-laore/outputs/skill-yinxu-laore.md) |
 
 #### 第 7 章 · 吐衄不是三条路，是一个主轴加四个岔口
 
@@ -2796,8 +2796,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 吐衄不是三条路，是一个主轴加四个岔口 · 提示词 | — | 873 | [`prompt-tube-xuezheng.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/07-tube-xuezheng/outputs/prompt-tube-xuezheng.md) |
-| skill | 吐衄不是三条路，是一个主轴加四个岔口 | 吐衄不是三条路，是一个主轴加四个岔口——按「主轴：为什么所有方都重用赭石 → 七个方，六个岔口 → 为什么「三」这个说法会出现 → 两条禁忌比七个方更重要」走一遍本章判据 | 767 | [`skill-tube-xuezheng.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/07-tube-xuezheng/outputs/skill-tube-xuezheng.md) |
+| prompt | 吐衄不是三条路，是一个主轴加四个岔口 · 提示词 | — | 929 | [`prompt-tube-xuezheng.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/07-tube-xuezheng/outputs/prompt-tube-xuezheng.md) |
+| skill | 吐衄不是三条路，是一个主轴加四个岔口 | 吐衄不是三条路，是一个主轴加四个岔口——按「主轴：为什么所有方都重用赭石 → 七个方，六个岔口 → 为什么「三」这个说法会出现 → 两条禁忌比七个方更重要」走一遍本章判据 | 823 | [`skill-tube-xuezheng.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/07-tube-xuezheng/outputs/skill-tube-xuezheng.md) |
 
 #### 第 8 章 · 脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处
 
@@ -2805,8 +2805,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处 · 提示词 | — | 871 | [`prompt-naochongxue.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/08-naochongxue/outputs/prompt-naochongxue.md) |
-| skill | 脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处 | 脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处——按「证名的构造：西人的名 + 《内经》的机 → 五条朕兆：全书最好的一张筛查清单 → 建瓴汤与镇肝熄风汤：一张偏预防，一张偏已病 → 血压计：一次真实的外部核对，和一个不祥的结局」走一遍本章判据 | 754 | [`skill-naochongxue.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/08-naochongxue/outputs/skill-naochongxue.md) |
+| prompt | 脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处 · 提示词 | — | 886 | [`prompt-naochongxue.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/08-naochongxue/outputs/prompt-naochongxue.md) |
+| skill | 脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处 | 脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处——按「证名的构造：西人的名 + 《内经》的机 → 五条朕兆：全书最好的一张筛查清单 → 建瓴汤与镇肝熄风汤：一张偏预防，一张偏已病 → 血压计：一次真实的外部核对，和一个不祥的结局」走一遍本章判据 | 769 | [`skill-naochongxue.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/08-naochongxue/outputs/skill-naochongxue.md) |
 
 #### 第 9 章 · 医案的五段式：一张能被反驳的表
 
@@ -2814,8 +2814,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 医案的五段式：一张能被反驳的表 · 提示词 | — | 865 | [`prompt-yian-dufa.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/09-yian-dufa/outputs/prompt-yian-dufa.md) |
-| skill | 医案的五段式：一张能被反驳的表 | 医案的五段式：一张能被反驳的表——按「先看体例：字段是可数的 → 病因段：不是背景，是机制的输入 → 证候段：原始数据，别跳过去 → 诊断段：一段推理，不是一句结论」走一遍本章判据 | 758 | [`skill-yian-dufa.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/09-yian-dufa/outputs/skill-yian-dufa.md) |
+| prompt | 医案的五段式：一张能被反驳的表 · 提示词 | — | 879 | [`prompt-yian-dufa.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/09-yian-dufa/outputs/prompt-yian-dufa.md) |
+| skill | 医案的五段式：一张能被反驳的表 | 医案的五段式：一张能被反驳的表——按「先看体例：字段是可数的 → 病因段：不是背景，是机制的输入 → 证候段：原始数据，别跳过去 → 诊断段：一段推理，不是一句结论」走一遍本章判据 | 772 | [`skill-yian-dufa.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/09-yian-dufa/outputs/skill-yian-dufa.md) |
 
 #### 第 10 章 · 参西的边界：能借病名与验证，不能借解释与因果
 
@@ -2823,8 +2823,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 参西的边界：能借病名与验证，不能借解释与因果 · 提示词 | — | 888 | [`prompt-canxi-bianjie.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/10-canxi-bianjie/outputs/prompt-canxi-bianjie.md) |
-| skill | 参西的边界：能借病名与验证，不能借解释与因果 | 参西的边界：能借病名与验证，不能借解释与因果——按「五层：一张可以逐条对照的表 → 逐层看几个例子 → 最见功力的一处：他区分了「剖验得知」与「读书会心」 → 他明确拒绝的三件事」走一遍本章判据 | 777 | [`skill-canxi-bianjie.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/10-canxi-bianjie/outputs/skill-canxi-bianjie.md) |
+| prompt | 参西的边界：能借病名与验证，不能借解释与因果 · 提示词 | — | 914 | [`prompt-canxi-bianjie.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/10-canxi-bianjie/outputs/prompt-canxi-bianjie.md) |
+| skill | 参西的边界：能借病名与验证，不能借解释与因果 | 参西的边界：能借病名与验证，不能借解释与因果——按「五层：一张可以逐条对照的表 → 逐层看几个例子 → 最见功力的一处：他区分了「剖验得知」与「读书会心」 → 他明确拒绝的三件事」走一遍本章判据 | 803 | [`skill-canxi-bianjie.md`](../departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/10-canxi-bianjie/outputs/skill-canxi-bianjie.md) |
 
 ### 中医临床轮转
 

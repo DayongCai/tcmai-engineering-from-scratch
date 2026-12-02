@@ -263,6 +263,10 @@ def build():
         'axisTotals': {ax: sum(u['measure']['views'][ax] for u in units) for ax, _ in AXES},
         'fullCompare': compare_full(units),
     }
+    # 源指纹口径（与 scripts/relink_units_source.py 一致，见 dd9013b17）：units.json 的 source
+    # 指向库内 `standards/neijing-xuandu/底本.json`，原 xlsx 的 path/archive/bytes 保留作溯证；
+    # 底本.json 自己仍记 xlsx 的 sha（归档件校核要用它）。不这么分，本脚本的 --check
+    # 与 relink 后的 units.json 会永久 DRIFT（实测 2026-12-02）。
     ben = {
         'book': BOOK,
         'source': {
@@ -299,6 +303,15 @@ def build():
         'note': '一篇一单元（素问 81 + 灵枢 81）；大段段落见 units[i].paras，教材注释见 units[i].notes',
         'units': units,
     }
+    # units.json 的 source 按 relink 口径指向库内底本（与 check_units_fingerprint 同一策略）；
+    # 底本.json 保持不变，仍记 xlsx 指纹。键序须与磁盘文件一致：path/archive/sha256/bytes/file/label。
+    diben_path = os.path.join(OUT_DIR, '底本.json')
+    if os.path.exists(diben_path):
+        _raw = io.open(diben_path, 'rb').read().replace(b'\r\n', b'\n')
+        unitsdoc['source'] = dict(ben['source'])
+        unitsdoc['source']['sha256'] = hashlib.sha256(_raw).hexdigest()
+        unitsdoc['source']['file'] = 'standards/neijing-xuandu/底本.json'
+        unitsdoc['source']['label'] = '底本'
     md = build_md(ben)
     readme = build_readme(ben)
     return ben, unitsdoc, md, readme

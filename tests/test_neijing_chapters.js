@@ -92,9 +92,21 @@ test('docs 的引文一条都不落空（落空＝标错篇名或改了字）', 
 });
 
 test('docs 引文条数与 chapter-map.json 一致（两处不许各说各话）', () => {
+  // 两种写法都算：①`> 「…」——《素问·篇》`（含 MOTTO）；②`> **【原文】** 「…」` + `> **【出处】** 《…素问·篇…》`。
+  // ② 是补词解之后的主流形态；只认 ① 会把已核过的引文算成 0（实测 2026-12-02：24 条被判成 10 条）。
+  const countQuotes = (md) => {
+    let n = (md.match(/^>\s*(?:\*\*MOTTO:\*\*\s*)?.+?——《(?:素问|灵枢)·[^》]+》/gm) || []).length;
+    const re = /^> \*\*【原文】\*\*[^\n]*\r?\n(?:[^\n]*\r?\n)*?^> \*\*【出处】\*\*\s*《[^》]*?(?:素问|灵枢)·([^》（]+)/gm;
+    for (const m of md.matchAll(re)) {
+      const src = m[0].split('\n')[0].replace(/^> \*\*【原文】\*\*\s*/, '');
+      const segs = src.replace(/^「|」$/g, '').split(/…+/).map(norm).filter((s) => [...s].length >= 4);
+      if (segs.length) n += 1;
+    }
+    return n;
+  };
   for (const c of MAP.chapters) {
     const md = read(c.slug, 'docs/zh.md');
-    const quoted = (md.match(/^>\s*(?:\*\*MOTTO:\*\*\s*)?.+?——《(?:素问|灵枢)·[^》]+》/gm) || []).length;
+    const quoted = countQuotes(md);
     assert.strictEqual(quoted, c.quotes.lines, `${c.slug}: docs 引文 ${quoted} 条 ≠ map ${c.quotes.lines} 条`);
     const block = md.slice(md.indexOf('<!-- neijing:begin -->'), md.indexOf('<!-- neijing:end -->'));
     assert.ok(block.includes(`全文篇内逐字命中 ${c.quotes.hitFull} 条`), `${c.slug}: 块内命中数与 map 不一致`);

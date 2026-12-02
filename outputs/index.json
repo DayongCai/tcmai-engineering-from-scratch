@@ -6643,14 +6643,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/01-quanshu-dufa/outputs/prompt-quanshu-dufa.md",
                   "title": "书名不是纲领：「衷中参西」是一次排序，不是一次合并 · 提示词",
                   "description": null,
-                  "chars": 925
+                  "chars": 944
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/01-quanshu-dufa/outputs/skill-quanshu-dufa.md",
                   "title": "书名不是纲领：「衷中参西」是一次排序，不是一次合并",
                   "description": "书名不是纲领：「衷中参西」是一次排序，不是一次合并——按「先看这本书长什么样 → 「参西」在正文里有三种，性质完全不同 → 他给西说设了三道门槛 → 「衷中」不是保守，是清理」走一遍本章判据",
-                  "chars": 811
+                  "chars": 830
                 }
               ]
             },
@@ -6683,14 +6683,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/03-shigao/outputs/prompt-shigao.md",
                   "title": "石膏：被误读的不是剂量，是三个动作 · 提示词",
                   "description": null,
-                  "chars": 893
+                  "chars": 957
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/03-shigao/outputs/skill-shigao.md",
                   "title": "石膏：被误读的不是剂量，是三个动作",
                   "description": "石膏：被误读的不是剂量，是三个动作——按「他的靶子是「煅」，不是「少」 → 生用的根据：一层该弃的解释，一层该留的操作 → 多煎徐服：他自己叫「以小心行其放胆」 → 剂量不是自变量」走一遍本章判据",
-                  "chars": 781
+                  "chars": 845
                 }
               ]
             },
@@ -6703,14 +6703,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/04-zheshi/outputs/prompt-zheshi.md",
                   "title": "赭石的六条特长里，只有一条是「重」 · 提示词",
                   "description": null,
-                  "chars": 922
+                  "chars": 934
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/04-zheshi/outputs/skill-zheshi.md",
                   "title": "赭石的六条特长里，只有一条是「重」",
                   "description": "赭石的六条特长里，只有一条是「重」——按「六条拆开看：降逆是一个复合动作 → 为什么必须生用、不煅 → 剂量：一条原则，几个具体数 → 四个场景，四种配伍」走一遍本章判据",
-                  "chars": 810
+                  "chars": 822
                 }
               ]
             },
@@ -6723,14 +6723,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/05-shanyao-shanyurou/outputs/prompt-shanyao-shanyurou.md",
                   "title": "山药管「久」，山萸肉管「急」 · 提示词",
                   "description": null,
-                  "chars": 863
+                  "chars": 880
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/05-shanyao-shanyurou/outputs/skill-shanyao-shanyurou.md",
                   "title": "山药管「久」，山萸肉管「急」",
                   "description": "山药管「久」，山萸肉管「急」——按「山药：为什么它敢一日四两、当茶喝 → 变饮为粥：一个剂型的理由 → 山萸肉：几分钟内的事 → 两味药不可互换的三处」走一遍本章判据",
-                  "chars": 765
+                  "chars": 782
                 }
               ]
             },
@@ -6743,14 +6743,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/06-yinxu-laore/outputs/prompt-yinxu-laore.md",
                   "title": "资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路 · 提示词",
                   "description": null,
-                  "chars": 895
+                  "chars": 914
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/06-yinxu-laore/outputs/skill-yinxu-laore.md",
                   "title": "资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路",
                   "description": "资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路——按「两句适应证，逐字对读 → 资生汤：从《内经》一句话推出一条治法 → 十全育真汤：把「瘀」写进补方 → 醴泉饮：第三个入口在「咳喘」」走一遍本章判据",
-                  "chars": 777
+                  "chars": 796
                 }
               ]
             },
@@ -6763,14 +6763,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/07-tube-xuezheng/outputs/prompt-tube-xuezheng.md",
                   "title": "吐衄不是三条路，是一个主轴加四个岔口 · 提示词",
                   "description": null,
-                  "chars": 873
+                  "chars": 929
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/07-tube-xuezheng/outputs/skill-tube-xuezheng.md",
                   "title": "吐衄不是三条路，是一个主轴加四个岔口",
                   "description": "吐衄不是三条路，是一个主轴加四个岔口——按「主轴：为什么所有方都重用赭石 → 七个方，六个岔口 → 为什么「三」这个说法会出现 → 两条禁忌比七个方更重要」走一遍本章判据",
-                  "chars": 767
+                  "chars": 823
                 }
               ]
             },
@@ -6783,14 +6783,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/08-naochongxue/outputs/prompt-naochongxue.md",
                   "title": "脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处 · 提示词",
                   "description": null,
-                  "chars": 871
+                  "chars": 886
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/08-naochongxue/outputs/skill-naochongxue.md",
                   "title": "脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处",
                   "description": "脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处——按「证名的构造：西人的名 + 《内经》的机 → 五条朕兆：全书最好的一张筛查清单 → 建瓴汤与镇肝熄风汤：一张偏预防，一张偏已病 → 血压计：一次真实的外部核对，和一个不祥的结局」走一遍本章判据",
-                  "chars": 754
+                  "chars": 769
                 }
               ]
             },
@@ -6803,14 +6803,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/09-yian-dufa/outputs/prompt-yian-dufa.md",
                   "title": "医案的五段式：一张能被反驳的表 · 提示词",
                   "description": null,
-                  "chars": 865
+                  "chars": 879
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/09-yian-dufa/outputs/skill-yian-dufa.md",
                   "title": "医案的五段式：一张能被反驳的表",
                   "description": "医案的五段式：一张能被反驳的表——按「先看体例：字段是可数的 → 病因段：不是背景，是机制的输入 → 证候段：原始数据，别跳过去 → 诊断段：一段推理，不是一句结论」走一遍本章判据",
-                  "chars": 758
+                  "chars": 772
                 }
               ]
             },
@@ -6823,14 +6823,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/10-canxi-bianjie/outputs/prompt-canxi-bianjie.md",
                   "title": "参西的边界：能借病名与验证，不能借解释与因果 · 提示词",
                   "description": null,
-                  "chars": 888
+                  "chars": 914
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/10-canxi-bianjie/outputs/skill-canxi-bianjie.md",
                   "title": "参西的边界：能借病名与验证，不能借解释与因果",
                   "description": "参西的边界：能借病名与验证，不能借解释与因果——按「五层：一张可以逐条对照的表 → 逐层看几个例子 → 最见功力的一处：他区分了「剖验得知」与「读书会心」 → 他明确拒绝的三件事」走一遍本章判据",
-                  "chars": 777
+                  "chars": 803
                 }
               ]
             }
@@ -63155,7 +63155,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 925
+      "chars": 944
     },
     {
       "dept": "中医系",
@@ -63170,7 +63170,7 @@
       "name": "quanshu-dufa",
       "description": "书名不是纲领：「衷中参西」是一次排序，不是一次合并——按「先看这本书长什么样 → 「参西」在正文里有三种，性质完全不同 → 他给西说设了三道门槛 → 「衷中」不是保守，是清理」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 811
+      "chars": 830
     },
     {
       "dept": "中医系",
@@ -63215,7 +63215,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 893
+      "chars": 957
     },
     {
       "dept": "中医系",
@@ -63230,7 +63230,7 @@
       "name": "shigao",
       "description": "石膏：被误读的不是剂量，是三个动作——按「他的靶子是「煅」，不是「少」 → 生用的根据：一层该弃的解释，一层该留的操作 → 多煎徐服：他自己叫「以小心行其放胆」 → 剂量不是自变量」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 781
+      "chars": 845
     },
     {
       "dept": "中医系",
@@ -63245,7 +63245,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 922
+      "chars": 934
     },
     {
       "dept": "中医系",
@@ -63260,7 +63260,7 @@
       "name": "zheshi",
       "description": "赭石的六条特长里，只有一条是「重」——按「六条拆开看：降逆是一个复合动作 → 为什么必须生用、不煅 → 剂量：一条原则，几个具体数 → 四个场景，四种配伍」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 810
+      "chars": 822
     },
     {
       "dept": "中医系",
@@ -63275,7 +63275,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 863
+      "chars": 880
     },
     {
       "dept": "中医系",
@@ -63290,7 +63290,7 @@
       "name": "shanyao-shanyurou",
       "description": "山药管「久」，山萸肉管「急」——按「山药：为什么它敢一日四两、当茶喝 → 变饮为粥：一个剂型的理由 → 山萸肉：几分钟内的事 → 两味药不可互换的三处」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 765
+      "chars": 782
     },
     {
       "dept": "中医系",
@@ -63305,7 +63305,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 895
+      "chars": 914
     },
     {
       "dept": "中医系",
@@ -63320,7 +63320,7 @@
       "name": "yinxu-laore",
       "description": "资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路——按「两句适应证，逐字对读 → 资生汤：从《内经》一句话推出一条治法 → 十全育真汤：把「瘀」写进补方 → 醴泉饮：第三个入口在「咳喘」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 777
+      "chars": 796
     },
     {
       "dept": "中医系",
@@ -63335,7 +63335,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 873
+      "chars": 929
     },
     {
       "dept": "中医系",
@@ -63350,7 +63350,7 @@
       "name": "tube-xuezheng",
       "description": "吐衄不是三条路，是一个主轴加四个岔口——按「主轴：为什么所有方都重用赭石 → 七个方，六个岔口 → 为什么「三」这个说法会出现 → 两条禁忌比七个方更重要」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 767
+      "chars": 823
     },
     {
       "dept": "中医系",
@@ -63365,7 +63365,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 871
+      "chars": 886
     },
     {
       "dept": "中医系",
@@ -63380,7 +63380,7 @@
       "name": "naochongxue",
       "description": "脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处——按「证名的构造：西人的名 + 《内经》的机 → 五条朕兆：全书最好的一张筛查清单 → 建瓴汤与镇肝熄风汤：一张偏预防，一张偏已病 → 血压计：一次真实的外部核对，和一个不祥的结局」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 754
+      "chars": 769
     },
     {
       "dept": "中医系",
@@ -63395,7 +63395,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 865
+      "chars": 879
     },
     {
       "dept": "中医系",
@@ -63410,7 +63410,7 @@
       "name": "yian-dufa",
       "description": "医案的五段式：一张能被反驳的表——按「先看体例：字段是可数的 → 病因段：不是背景，是机制的输入 → 证候段：原始数据，别跳过去 → 诊断段：一段推理，不是一句结论」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 758
+      "chars": 772
     },
     {
       "dept": "中医系",
@@ -63425,7 +63425,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 888
+      "chars": 914
     },
     {
       "dept": "中医系",
@@ -63440,7 +63440,7 @@
       "name": "canxi-bianjie",
       "description": "参西的边界：能借病名与验证，不能借解释与因果——按「五层：一张可以逐条对照的表 → 逐层看几个例子 → 最见功力的一处：他区分了「剖验得知」与「读书会心」 → 他明确拒绝的三件事」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 777
+      "chars": 803
     },
     {
       "dept": "中药系",

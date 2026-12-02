@@ -48,8 +48,11 @@ function auditChapter(file) {
   if (!/^##+\s*[^\n]*代价与边界/m.test(md)) issues.push('缺「代价与边界」小节');
   if (!/免责声明/.test(md)) issues.push('缺免责声明');
 
-  const secs = (md.match(/^##\s+/gm) || []).length;
-  if (secs < 4 || secs > 8) issues.push(`二级小节 ${secs} 个（要求 4–8）`);
+  // 二级小节只数「实质小节」：`## 资料来源（主要参考）` 是引证尾部，不是内容节。
+  // 口径与 `scripts/build_chapter_outputs.js` 的 SKIP（"资料来源/主要参考 同样是结构性尾部，
+  // 不数进去，否则产物比正文多 1 节"）保持一致；两处若不同口径，同一章会出现"门说 8 节、产物说 7 节"。
+  const secs = (md.match(/^##\s+(?!(?:资料来源|主要参考))/gm) || []).length;
+  if (secs < 4 || secs > 8) issues.push(`二级小节 ${secs} 个（要求 4–8，不含「资料来源」尾部）`);
 
   return { hz, secs, issues, h1 };
 }

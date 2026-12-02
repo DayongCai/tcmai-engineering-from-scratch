@@ -95,6 +95,11 @@ def load():
 
 
 QUOTE = re.compile(r'^>\s*(?:\*\*MOTTO:\*\*\s*)?(.+?)——\s*《(?:素问|灵枢)·([^》]+)》', re.M)
+# 引文层的第二种写法（补词解之后的主流形态）：`> **【原文】** 「…」` 后跟 `> **【出处】** 《黄帝内经·素问·篇（素问第N篇）》`。
+# 只认成对出现的块——有原文无出处的照旧不算，避免把「自造引语」当成可核引文。
+BLOCK_QUOTE = re.compile(
+    r'^> \*\*【原文】\*\*\s*(.+?)\n(?:.*\n)*?^> \*\*【出处】\*\*\s*《[^》]*?(?:素问|灵枢)·([^》（]+)',
+    re.M)
 
 
 def chapter_stats(slug, xuandu, full, alias):
@@ -124,15 +129,18 @@ def chapter_stats(slug, xuandu, full, alias):
 
 
 def quotes_of(slug):
-    """引文行 = 以「——」收尾给出《书名·篇名》的整行；「……」表示节引，按段分别核。"""
+    """引文行 = 以「——」收尾给出《书名·篇名》的整行；「……」表示节引，按段分别核。
+    另有成对写法：`> **【原文】** 「…」` + `> **【出处】** 《…·素问·篇…》`，一并计入。"""
     md = io.open(os.path.join(CHDIR, slug, 'docs', 'zh.md'), encoding='utf-8').read()
     out = []
-    for m in QUOTE.finditer(md):
+    seen = set()
+    for m in list(QUOTE.finditer(md)) + list(BLOCK_QUOTE.finditer(md)):
         text, pian = m.group(1).strip(), m.group(2).strip()
         t = re.sub(r'^「|」$', '', text).strip()
         segs = [norm(x) for x in re.split(r'…+', t)]
         segs = [x for x in segs if len(x) >= 4]
-        if segs:
+        if segs and ''.join(segs) not in seen:
+            seen.add(''.join(segs))
             out.append({'pian': pian, 'segs': segs, 'text': ''.join(segs)})
     return out
 

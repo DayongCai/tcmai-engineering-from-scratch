@@ -114,7 +114,7 @@ window.TCMAI_DATA = {
     "subjectsDone": 189,
     "subjectsWip": 0,
     "subjectsPlanned": 0,
-    "videos": 0,
+    "videos": 2169,
     "textbookChapters": 2158
   },
   "semesterPlan": [
