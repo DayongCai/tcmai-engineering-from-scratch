@@ -115,7 +115,7 @@ window.TCMAI_DATA = {
     "subjectsWip": 0,
     "subjectsPlanned": 0,
     "videos": 0,
-    "textbookChapters": 2067
+    "textbookChapters": 2036
   },
   "semesterPlan": [
     {
@@ -7962,8 +7962,8 @@ window.TCMAI_DATA = {
           "textbook": {
             "id": "textbooks",
             "path": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian",
-            "chaptersWritten": 37,
-            "words": 130681,
+            "chaptersWritten": 6,
+            "words": 139012,
             "status": "wip",
             "layer": "external-source",
             "origin": "external",
