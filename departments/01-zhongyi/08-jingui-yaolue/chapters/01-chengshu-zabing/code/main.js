@@ -72,7 +72,8 @@ function stats(doc) {
     subsections: (doc.match(/^### /gm) || []).length,
     tables: ts.length,
     tableRows: ts.reduce((a, t) => a + t.rows.length, 0),
-    quoteLines: lines.filter((l) => /^>/.test(l)).length,
+    quoteLines: lines.filter((l) => /^>/.test(l) && l.trim() !== '>' &&
+      !/【词解】|【按】|【出处】/.test(l)).length,
     tiaoCodes: tiaoCodes.size,
     attach: {
       stated: attachStated ? Number(attachStated[1]) : null,

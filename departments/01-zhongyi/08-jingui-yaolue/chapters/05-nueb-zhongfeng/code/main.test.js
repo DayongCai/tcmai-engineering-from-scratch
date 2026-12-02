@@ -11,13 +11,13 @@ const { analyze, QUIZ } = require('./main.js');
 const r = analyze();
 
 test('正文规模钉死：汉字 / 节 / 表 / 行 / 引文', () => {
-  assert.strictEqual(r.stats.hanzi, 5619);
-  assert.strictEqual(r.stats.bodyHanzi, 3571);
+  assert.strictEqual(r.stats.hanzi, 5673);
+  assert.strictEqual(r.stats.bodyHanzi, 3625);
   assert.strictEqual(r.stats.sections, 7);
   assert.strictEqual(r.stats.subsections, 8);
   assert.strictEqual(r.stats.tables, 6);
   assert.strictEqual(r.stats.tableRows, 37);
-  assert.strictEqual(r.stats.quoteLines, 10);
+  assert.strictEqual(r.stats.quoteLines, 8);
 });
 
 test('正文写下的每条算式都成立（共 8 条）', () => {

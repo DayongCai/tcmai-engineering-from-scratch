@@ -17,7 +17,7 @@ test('正文规模钉死：汉字 / 节 / 表 / 行 / 引文', () => {
   assert.strictEqual(r.stats.subsections, 10);
   assert.strictEqual(r.stats.tables, 6);
   assert.strictEqual(r.stats.tableRows, 34);
-  assert.strictEqual(r.stats.quoteLines, 8);
+  assert.strictEqual(r.stats.quoteLines, 6);
 });
 
 test('正文写下的每条算式都成立（共 7 条）', () => {
