@@ -173,7 +173,24 @@ def main():
                         if lc in hit:
                             continue
                         m = re.search(r"教材·第\s*(\d+)\s*章·([\d.]+)", lc)
-                        if m and m.group(1) in ch_nums and m.group(2) in sec_seen:
+                        if m:
+                            if m.group(1) in ch_nums and m.group(2) in sec_seen:
+                                hit.add(lc)
+                            continue
+                        # 经典课的 locator 是「篇名式」：黄帝内经·素问·上古天真论 / 金匮要略·…第一·1.1
+                        # 正文若提到该篇名，就算引用到了这一篇。
+                        # 篇名式：金匮/内经的 locator 是「书名·篇名·条号」，正文常写
+                        # 「《金匮要略·百合病狐惑阴阳毒病脉证并治第三》第 1 条」——
+                        # 篇名里「并治/脉证/第X」这些词会有出入，取前 6 字做包含判断。
+                        parts = [x for x in lc.split("·") if x]
+                        ptitle = ""
+                        for x in parts:
+                            if re.search(r"[\u4e00-\u9fff]", x) and not re.match(r"^[0-9．.]+$", x):
+                                ptitle = x
+                        core = re.sub(r"第[一二三四五六七八九十百零\d]+$", "", ptitle)
+                        core = re.sub(r"脉证并治|病脉证|并治", "", core)
+                        core = re.sub(r"^[0-9０-９．.、\s]+", "", core).strip()
+                        if len(core) >= 4 and core[:6] in body:
                             hit.add(lc)
                     covered = (len(hit), len(locs))
                     # 章级：正文出现「第 N 章」（允许「第 3 章」这种带空格的写法）

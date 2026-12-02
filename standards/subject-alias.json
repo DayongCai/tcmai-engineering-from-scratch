@@ -11,6 +11,10 @@
    "units": "zhenduan",
    "evidence": "书名「中医诊断学」对课程名「中医诊断学」"
   },
+  "08-jingui-yaolue": {
+   "units": "jingui",
+   "evidence": "底本 底本.json 书名「金匱要略方論」，课程名「金匮要略」——**繁体书名对简体课程名**，生成器的字符串判据（含/等）必然失败，这是繁简而非同源问题。旁证：standards/jingui/units.json 402 条按 26 篇切分，课程 24 章覆盖同一批篇目。"
+  },
   "10-zhongyi-neike-xue": {
    "units": "neike",
    "evidence": "书名「中医内科学」对课程名「中医内科学」"
@@ -42,6 +46,10 @@
   "20-zhongyi-jingshenbing-xue": {
    "units": "jingshen",
    "evidence": "书名「中医精神病学」对课程名「中医精神病学」"
+  },
+  "23-zhongcan-xilu-xuandu": {
+   "units": "zhongcan-xilu",
+   "evidence": "底本书名「醫學衷中參西錄」，课程名「医学衷中参西录选读」——同为繁简差异。standards/zhongcan-xilu/units.json 534 篇 459,728 字，课程 10 章为选读。"
   },
   "01-zhongyaoxue": {
    "units": "linchuang-zhongyao",
@@ -197,8 +205,8 @@
   }
  },
  "stats": {
-  "alias": 48,
+  "alias": 50,
   "own": 112,
-  "unmatched": 29
+  "unmatched": 27
  }
 }

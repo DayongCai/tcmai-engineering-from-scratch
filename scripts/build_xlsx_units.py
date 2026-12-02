@@ -119,6 +119,12 @@ def parse_workbook(path):
                 cur_sub = {"no": no_sub, "title": text, "paras": [], "items": []}
                 cur_sec["subs"].append(cur_sub)
                 continue
+            # 卷制工作簿没有「小节」列：正文行直接挂在节下，这里合成一个小节
+            if no_par and cur_sub is None and cur_sec is not None:
+                seq = len(cur_sec["subs"]) + 1
+                sub_no = f"{cur_sec['no'] or ch['no']}.{seq}"
+                cur_sub = {"no": sub_no, "title": cur_sec["title"] or text[:20], "paras": [], "items": []}
+                cur_sec["subs"].append(cur_sub)
             if no_par:
                 if cur_sub is None:
                     if cur_sec is None:
@@ -183,16 +189,18 @@ def units_from_diben(diben):
     """从底本.json 重算 units（不读 xlsx）—— CI 上没有母本工作簿时靠它校验。"""
     units = []
     for c in diben["chapters"]:
-        for s in c["secs"]:
-            for u in s["subs"]:
+        for si, s in enumerate(c["secs"], 1):
+            for ui, u in enumerate(s["subs"], 1):
                 body = unit_body(u)
+                # locator 必须唯一且可回查：卷制工作簿的小节列是空的，用「节序号.小节序号」补齐
+                sub_no = u["no"] or f"{s['no'] or si}.{ui}"
                 units.append({
                     "chapter": c["no"],
                     "chapterTitle": f"第{c['no']}章 {c['title']}",
                     "sec": s["title"],
-                    "sub": u["no"],
+                    "sub": sub_no,
                     "title": u["title"],
-                    "locator": f"教材·第{c['no']}章·{u['no']}" if u["no"] else f"教材·第{c['no']}章·{s['no']}",
+                    "locator": f"教材·第{c['no']}章·{sub_no}",
                     "body": body,
                     "hanzi": len(HANZI.findall(body)),
                 })
