@@ -115,7 +115,7 @@ window.TCMAI_DATA = {
     "subjectsWip": 0,
     "subjectsPlanned": 0,
     "videos": 0,
-    "textbookChapters": 2038
+    "textbookChapters": 2040
   },
   "semesterPlan": [
     {
@@ -2181,8 +2181,8 @@ window.TCMAI_DATA = {
           "textbook": {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/07-shanghanlun",
-            "chaptersWritten": 10,
-            "words": 118973,
+            "chaptersWritten": 12,
+            "words": 124942,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#伤寒论讲义",
@@ -2267,7 +2267,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/09-wenbing-xue",
             "chaptersWritten": 12,
-            "words": 226359,
+            "words": 227816,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#温病学",
@@ -2512,7 +2512,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/15-zhongyi-gejia-xueshuo",
             "chaptersWritten": 14,
-            "words": 397230,
+            "words": 385313,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#中医各家学说",
