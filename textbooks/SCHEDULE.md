@@ -41,7 +41,7 @@
 
 聚焦：理法方药的内核：基础理论、经典、临床各科
 
-学时覆盖：底本 87.7% → 含外源/手册 100% · 章 319（底本 285 + 外源 0）· 正文 909.7 万 · 占用学期 1–10 · 峰值周学时 14（第 5 学期）
+学时覆盖：底本 87.7% → 含外源/手册 100% · 章 319（底本 285 + 外源 0）· 正文 928.1 万 · 占用学期 1–10 · 峰值周学时 14（第 5 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -446,7 +446,10 @@
 | 中国医学史 `01-zhongyi/03-zhongguo-yixue-shi` | `registry-meta-chars` | 源表 113,628 字 → meta 132,319 字（+18,691） |
 | 内经选读 `01-zhongyi/06-neijing-xuandu` | `registry-meta-chars` | 源表 214,136 字 → meta 268,243 字（+54,107） |
 | 伤寒论 `01-zhongyi/07-shanghanlun` | `meta-disk-mismatch`, `registry-disk-chapters` | 源表 10 章 → 磁盘 12 章（+2）；meta 10 章 ≠ 磁盘 12 章 |
-| 中医内科学 `01-zhongyi/10-zhongyi-neike-xue` | `meta-disk-mismatch`, `registry-disk-chapters` | 源表 12 章 → 磁盘 14 章（+2）；meta 12 章 ≠ 磁盘 14 章 |
+| 中医内科学 `01-zhongyi/10-zhongyi-neike-xue` | `registry-disk-chapters`, `registry-meta-chars` | 源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 387,174 字（-18,406） |
+| 中医外科学 `01-zhongyi/11-zhongyi-waike-xue` | `registry-meta-chars` | 源表 298,235 字 → meta 279,933 字（-18,302） |
+| 中医妇科学 `01-zhongyi/12-zhongyi-fuke-xue` | `registry-meta-chars` | 源表 288,344 字 → meta 276,571 字（-11,773） |
+| 中医儿科学 `01-zhongyi/13-zhongyi-erke-xue` | `registry-meta-chars` | 源表 275,093 字 → meta 266,011 字（-9,082） |
 | 中医证候学 `01-zhongyi/14-zhongyi-zhenghou-xue` | `chapters-short` | 教材 12 章 < 教学计划 27 章 |
 | 中医哲学史 `01-zhongyi/16-zhongyi-zhexue-shi` | `registry-meta-chars` | 源表 29,208 字 → meta 45,312 字（+16,104） |
 | 医学衷中参西录选读 `01-zhongyi/23-zhongcan-xilu-xuandu` | `meta-disk-mismatch` | meta 10 章 ≠ 磁盘 11 章 |

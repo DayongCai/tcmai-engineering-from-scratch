@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**41 门 / 709 章**
-- 待写：**59 门 / 930 章 / 1856 段**（预计 **241.3 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**45 门 / 763 章**
+- 待写：**55 门 / 876 章 / 1752 段**（预计 **227.8 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -18,7 +18,7 @@
 
 | 系 | 门 | 章 | 缺口段 | 预计汉字 |
 |---|--:|--:|--:|--:|
-| 01-zhongyi | 11 | 140 | 276 | 35.9 万 |
+| 01-zhongyi | 7 | 86 | 172 | 22.4 万 |
 | 02-zhongyao | 4 | 51 | 102 | 13.3 万 |
 | 03-zhenjiu | 7 | 86 | 172 | 22.4 万 |
 | 04-gushang | 2 | 28 | 56 | 7.3 万 |
@@ -28,21 +28,17 @@
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
 | 09-jichu | 5 | 85 | 170 | 22.1 万 |
 
-## 01-zhongyi（11 门 / 140 章 / 276 段 / 约 35.9 万汉字）
+## 01-zhongyi（7 门 / 86 章 / 172 段 / 约 22.4 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
-| 中医各家学说（15-zhongyi-gejia-xueshuo） | `standards/?（无 plan）` | 14 | 24215 | 28 | 3.64 万 | 无 plan |
-| 中医儿科学（13-zhongyi-erke-xue） | `standards/erke` | 14 | — | 28 | 3.64 万 | 草稿 14/14 N.3 |
-| 中医内科学（10-zhongyi-neike-xue） | `standards/neike` | 14 | — | 28 | 3.64 万 | 草稿 14/14 N.3 |
-| 中医妇科学（12-zhongyi-fuke-xue） | `standards/fuke` | 13 | — | 26 | 3.38 万 | 草稿 13/13 N.3 |
-| 中医外科学（11-zhongyi-waike-xue） | `standards/waike` | 13 | — | 26 | 3.38 万 | 草稿 13/13 N.3 |
+| 中医各家学说（15-zhongyi-gejia-xueshuo） | `standards/zhongyi-gejia` | 14 | — | 28 | 3.64 万 | 草稿 0/14 N.3 |
 | 中医骨病学（18-zhongyi-gubing-xue） | `standards/gubing` | 12 | — | 24 | 3.12 万 | 草稿 9/12 N.3 |
 | 中医精神病学（20-zhongyi-jingshenbing-xue） | `standards/jingshen` | 12 | — | 24 | 3.12 万 | 草稿 7/12 N.3 |
 | 中医急诊学（17-zhongyi-jizhen-xue） | `standards/jizhen` | 12 | — | 24 | 3.12 万 | 草稿 10/12 N.3 |
 | 中医老年病学（19-zhongyi-laonianbing-xue） | `standards/laonian` | 12 | — | 24 | 3.12 万 | 草稿 4/12 N.3 |
+| 伤寒论（07-shanghanlun） | `standards/shanghanlun` | 12 | — | 24 | 3.12 万 | 草稿 0/12 N.3 |
 | 温病学（09-wenbing-xue） | `standards/wenbing` | 12 | — | 24 | 3.12 万 | 草稿 10/12 N.3 |
-| 伤寒论（07-shanghanlun） | `standards/?（无 plan）` | 12 | 8319 | 20 | 2.60 万 | 无 plan |
 
 ## 02-zhongyao（4 门 / 51 章 / 102 段 / 约 13.3 万汉字）
 

@@ -48,6 +48,12 @@ if (fs.existsSync(partsDir)) {
       const n = Number(ch.n);
       if (!n) { errs.push(`${f} 有元素缺 n`); continue; }
       if (byN.has(n)) errs.push(`${f} 与其它片段重复写了第 ${n} 章`);
+      // 分片只该写判断层（n2/n5/n4）。question 与 n3 是 plan 里已有的成品，
+      // 分片若写得更短，就是覆盖掉原有内容——取较长者，宁可留旧的，不可丢字。
+      const base = plan.chapters.find((c) => Number(c.n) === n) || {};
+      for (const k of ['question', 'n3']) {
+        if (base[k] && hanzi(base[k]) > hanzi(ch[k])) ch[k] = base[k];
+      }
       byN.set(n, ch);
       for (const k of FIELDS) {
         // 门槛与官方门（tests/test_rewrite_blocks.js）对齐：N.2/N.5 ≥200 汉字。

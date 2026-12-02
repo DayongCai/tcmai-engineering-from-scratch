@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 41706210,
+    "baseNonWs": 41889893,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 34597475,
-    "nonWs": 42409810,
-    "metaWords": 34961136,
+    "hanzi": 34746389,
+    "nonWs": 42593493,
+    "metaWords": 34903573,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -639,10 +639,10 @@
             "dir": "textbooks/01-zhongyi/10-zhongyi-neike-xue",
             "exists": true,
             "chapters": 14,
-            "hanzi": 339461,
-            "nonWs": 421710,
-            "metaChapters": 12,
-            "metaWords": 405580,
+            "hanzi": 387174,
+            "nonWs": 480456,
+            "metaChapters": 14,
+            "metaWords": 387174,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -672,8 +672,8 @@
             "order": 11
           },
           "flags": [
-            "meta-disk-mismatch",
-            "registry-disk-chapters"
+            "registry-disk-chapters",
+            "registry-meta-chars"
           ]
         },
         {
@@ -694,10 +694,10 @@
             "dir": "textbooks/01-zhongyi/11-zhongyi-waike-xue",
             "exists": true,
             "chapters": 13,
-            "hanzi": 249720,
-            "nonWs": 306293,
+            "hanzi": 279933,
+            "nonWs": 343096,
             "metaChapters": 13,
-            "metaWords": 298235,
+            "metaWords": 279933,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -724,7 +724,9 @@
             "depth": 4,
             "order": 13
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -744,10 +746,10 @@
             "dir": "textbooks/01-zhongyi/12-zhongyi-fuke-xue",
             "exists": true,
             "chapters": 13,
-            "hanzi": 240955,
-            "nonWs": 296223,
+            "hanzi": 276571,
+            "nonWs": 339939,
             "metaChapters": 13,
-            "metaWords": 288344,
+            "metaWords": 276571,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -774,7 +776,9 @@
             "depth": 4,
             "order": 14
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -794,10 +798,10 @@
             "dir": "textbooks/01-zhongyi/13-zhongyi-erke-xue",
             "exists": true,
             "chapters": 14,
-            "hanzi": 230639,
-            "nonWs": 282794,
+            "hanzi": 266011,
+            "nonWs": 327212,
             "metaChapters": 14,
-            "metaWords": 275093,
+            "metaWords": 266011,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -824,7 +828,9 @@
             "depth": 4,
             "order": 12
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1844,10 +1850,10 @@
             "dir": "textbooks/01-zhongyi/10-zhongyi-neike-xue",
             "exists": true,
             "chapters": 14,
-            "hanzi": 339461,
-            "nonWs": 421710,
-            "metaChapters": 12,
-            "metaWords": 405580,
+            "hanzi": 387174,
+            "nonWs": 480456,
+            "metaChapters": 14,
+            "metaWords": 387174,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1877,8 +1883,8 @@
             "order": 11
           },
           "flags": [
-            "meta-disk-mismatch",
-            "registry-disk-chapters"
+            "registry-disk-chapters",
+            "registry-meta-chars"
           ]
         },
         {
@@ -1899,10 +1905,10 @@
             "dir": "textbooks/01-zhongyi/13-zhongyi-erke-xue",
             "exists": true,
             "chapters": 14,
-            "hanzi": 230639,
-            "nonWs": 282794,
+            "hanzi": 266011,
+            "nonWs": 327212,
             "metaChapters": 14,
-            "metaWords": 275093,
+            "metaWords": 266011,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1929,7 +1935,9 @@
             "depth": 4,
             "order": 12
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1949,10 +1957,10 @@
             "dir": "textbooks/01-zhongyi/11-zhongyi-waike-xue",
             "exists": true,
             "chapters": 13,
-            "hanzi": 249720,
-            "nonWs": 306293,
+            "hanzi": 279933,
+            "nonWs": 343096,
             "metaChapters": 13,
-            "metaWords": 298235,
+            "metaWords": 279933,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1979,7 +1987,9 @@
             "depth": 4,
             "order": 13
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1999,10 +2009,10 @@
             "dir": "textbooks/01-zhongyi/12-zhongyi-fuke-xue",
             "exists": true,
             "chapters": 13,
-            "hanzi": 240955,
-            "nonWs": 296223,
+            "hanzi": 276571,
+            "nonWs": 339939,
             "metaChapters": 13,
-            "metaWords": 288344,
+            "metaWords": 276571,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -2029,7 +2039,9 @@
             "depth": 4,
             "order": 14
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -3028,14 +3040,14 @@
         "baseChapters": 285,
         "extChapters": 0,
         "hbChapters": 34,
-        "baseNonWs": 9043165,
+        "baseNonWs": 9226848,
         "extNonWs": 0,
         "hbNonWs": 53873,
         "coverageBaseHours": 87.7,
         "textbookHours": 1458,
         "chapters": 319,
-        "hanzi": 6731063,
-        "nonWs": 9097038,
+        "hanzi": 6879977,
+        "nonWs": 9280721,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "1–10",
@@ -23120,10 +23132,34 @@
       "slug": "01-zhongyi/10-zhongyi-neike-xue",
       "title": "中医内科学",
       "flags": [
-        "meta-disk-mismatch",
-        "registry-disk-chapters"
+        "registry-disk-chapters",
+        "registry-meta-chars"
       ],
-      "detail": "源表 12 章 → 磁盘 14 章（+2）；meta 12 章 ≠ 磁盘 14 章"
+      "detail": "源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 387,174 字（-18,406）"
+    },
+    {
+      "slug": "01-zhongyi/11-zhongyi-waike-xue",
+      "title": "中医外科学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 298,235 字 → meta 279,933 字（-18,302）"
+    },
+    {
+      "slug": "01-zhongyi/12-zhongyi-fuke-xue",
+      "title": "中医妇科学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 288,344 字 → meta 276,571 字（-11,773）"
+    },
+    {
+      "slug": "01-zhongyi/13-zhongyi-erke-xue",
+      "title": "中医儿科学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 275,093 字 → meta 266,011 字（-9,082）"
     },
     {
       "slug": "01-zhongyi/14-zhongyi-zhenghou-xue",
@@ -23580,7 +23616,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 34597475,
+    "diskHanzi": 34746389,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []
