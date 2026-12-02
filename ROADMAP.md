@@ -274,11 +274,11 @@
 | # | 学科 | 学期 | 类型 | 学时 | 章节 | 视频 [tcmP] | 教材 [textbooks] | 状态 |
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [中医基础理论](departments/01-zhongyi/01-zhongyi-jichu-lilun/) | 1 | Core | 72 | 10/10 | 0 | 51091 字 | ✅ |
-| 02 | [医古文](departments/01-zhongyi/02-yi-gu-wen/) | 1 | Core | 54 | 8/8 | 0 | 172023 字 | ✅ |
-| 03 | [中国医学史](departments/01-zhongyi/03-zhongguo-yixue-shi/) | 1 | Reference | 36 | 8/8 | 0 | 113628 字 | ✅ |
+| 02 | [医古文](departments/01-zhongyi/02-yi-gu-wen/) | 1 | Core | 54 | 8/8 | 0 | 161179 字 | ✅ |
+| 03 | [中国医学史](departments/01-zhongyi/03-zhongguo-yixue-shi/) | 1 | Reference | 36 | 8/8 | 0 | 132319 字 | ✅ |
 | 04 | [中医体质学](departments/01-zhongyi/04-zhongyi-tizhi-xue/) | 4 | Core | 54 | 8/8 | 0 | 25293 字 | ✅ |
 | 05 | [中医诊断学](departments/01-zhongyi/05-zhongyi-zhen-duan-xue/) | 3 | Core | 90 | 12/12 | 0 | 27465 字 | ✅ |
-| 06 | [内经选读](departments/01-zhongyi/06-neijing-xuandu/) | 3 | Core | 72 | 10/10 | 0 | 214136 字 | ✅ |
+| 06 | [内经选读](departments/01-zhongyi/06-neijing-xuandu/) | 3 | Core | 72 | 10/10 | 0 | 268243 字 | ✅ |
 | 07 | [伤寒论](departments/01-zhongyi/07-shanghanlun/) | 4 | Core | 90 | 12/12 | 0 | 118973 字 | ✅ |
 | 08 | [金匮要略](departments/01-zhongyi/08-jingui-yaolue/) | 5 | Core | 72 | 24/24 | 24 | 704250 字 | ✅ |
 | 09 | [温病学](departments/01-zhongyi/09-wenbing-xue/) | 5 | Core | 72 | 10/10 | 0 | 231982 字 | ✅ |
@@ -327,14 +327,14 @@
 
 | # | 学科 | 学期 | 类型 | 学时 | 章节 | 视频 [tcmP] | 教材 [textbooks] | 状态 |
 |---|---|------|------|------|------|-----------|---------------|------|
-| 01 | [经络学](departments/03-zhenjiu/01-jingluo-xue/) | 2 | Core | 72 | 10/10 | 0 | 137091 字 | ✅ |
-| 02 | [腧穴学](departments/03-zhenjiu/02-shuxue-xue/) | 3 | Core | 90 | 12/12 | 0 | 129572 字 | ✅ |
+| 01 | [经络学](departments/03-zhenjiu/01-jingluo-xue/) | 2 | Core | 72 | 10/10 | 0 | 166169 字 | ✅ |
+| 02 | [腧穴学](departments/03-zhenjiu/02-shuxue-xue/) | 3 | Core | 90 | 12/12 | 0 | 150463 字 | ✅ |
 | 03 | [针灸医籍选](departments/03-zhenjiu/03-zhenjiu-yiji-xuan/) | 3 | Reference | 54 | 8/8 | 0 | 208975 字 | ✅ |
 | 04 | [中医气功学](departments/03-zhenjiu/04-qigong-xue/) | 3 | Reference | 36 | 7/7 | 0 | 234816 字 | ✅ |
 | 05 | [推拿学](departments/03-zhenjiu/05-tuina-xue/) | 4 | Clinic | 72 | 10/10 | 0 | 236476 字 | ✅ |
 | 06 | [推拿手法学](departments/03-zhenjiu/06-tuina-shoufa-xue/) | 4 | Build | 54 | 8/8 | 0 | 294823 字 | ✅ |
 | 07 | [刺法灸法学](departments/03-zhenjiu/07-cifa-jiufa-xue/) | 4 | Core | 72 | 10/10 | 0 | 234469 字 | ✅ |
-| 08 | [针灸治疗学](departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/) | 5 | Clinic | 90 | 12/12 | 0 | 187992 字 | ✅ |
+| 08 | [针灸治疗学](departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/) | 5 | Clinic | 90 | 12/12 | 0 | 196173 字 | ✅ |
 | 09 | [康复医学基础](departments/03-zhenjiu/09-kangfu-yixue-jichu/) | 5 | Core | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 10 | [实验针灸学](departments/03-zhenjiu/10-shiyan-zhenjiu-xue/) | 6 | Build | 72 | 11/11 | 0 | 229401 字 | ✅ |
 | 11 | [物理治疗与运动康复](departments/03-zhenjiu/11-wuli-zhiliao/) | 6 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
