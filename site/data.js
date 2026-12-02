@@ -3618,7 +3618,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/02-zhongyao/21-zhongyao-du-li-xue",
             "chaptersWritten": 10,
-            "words": 31593,
+            "words": 47316,
             "status": "wip"
           }
         }
@@ -5221,7 +5221,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/05-huli/03-jiankang-pinggu",
             "chaptersWritten": 8,
-            "words": 23474,
+            "words": 38904,
             "status": "wip"
           }
         },
@@ -7877,7 +7877,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen",
             "chaptersWritten": 101,
-            "words": 75637,
+            "words": 227039,
             "status": "wip",
             "layer": "external-source",
             "origin": "external",

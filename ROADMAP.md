@@ -321,7 +321,7 @@
 | 18 | [药事管理学](departments/02-zhongyao/18-yaoshi-guanli-xue/) | 7 | Reference | 36 | 28/28 | 0 | 414676 字 | ✅ |
 | 19 | [中药专业实践](departments/02-zhongyao/19-zhongyao-zhuanye-shijian/) | 9 | Clinic | 108 | 6/6 | 0 | 8349 字 | ✅ |
 | 20 | [中药毕业设计与知识移交](departments/02-zhongyao/20-zhongyao-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 7157 字 | ✅ |
-| 21 | [中药毒理学](departments/02-zhongyao/21-zhongyao-du-li-xue/) | 6 | Core | 54 | 10/10 | 0 | 31593 字 | ✅ |
+| 21 | [中药毒理学](departments/02-zhongyao/21-zhongyao-du-li-xue/) | 6 | Core | 54 | 10/10 | 0 | 47316 字 | ✅ |
 
 ### 🪡 针灸系 — ✅（228/228 章 · 1386 学时）
 
@@ -378,7 +378,7 @@
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [中医护理学基础](departments/05-huli/01-zhongyi-huli-jichu/) | 2 | Core | 72 | 12/12 | 0 | 358220 字 | ✅ |
 | 02 | [基础护理学](departments/05-huli/02-jichu-huli-xue/) | 2 | Core | 72 | 14/14 | 0 | 0 字 | ✅ |
-| 03 | [健康评估](departments/05-huli/03-jiankang-pinggu/) | 3 | Core | 54 | 8/8 | 0 | 23474 字 | ✅ |
+| 03 | [健康评估](departments/05-huli/03-jiankang-pinggu/) | 3 | Core | 54 | 8/8 | 0 | 38904 字 | ✅ |
 | 04 | [中医护理技术](departments/05-huli/04-zhongyi-huli-jishu/) | 3 | Build | 54 | 14/14 | 0 | 408020 字 | ✅ |
 | 05 | [中医养生学](departments/05-huli/05-zhongyi-yangsheng-xue/) | 3 | Core | 54 | 8/8 | 0 | 265935 字 | ✅ |
 | 06 | [中医心理学](departments/05-huli/06-zhongyi-xinli-xue/) | 4 | Core | 54 | 8/8 | 0 | 180894 字 | ✅ |
@@ -465,7 +465,7 @@
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [耳鼻喉解剖生理学](departments/08-wuguan/01-erbihou-jiepou-shengli/) | 4 | Core | 54 | 8/8 | 0 | 45104 字 | ✅ |
 | 02 | [口腔解剖生理学](departments/08-wuguan/02-kouqiang-jiepou-shengli/) | 4 | Core | 54 | 8/8 | 0 | 43187 字 | ✅ |
-| 03 | [中医面部望诊学](departments/08-wuguan/03-zhongyi-mianbu-wangzhen/) | 5 | Build | 54 | 8/8 | 0 | 75637 字 | ✅ |
+| 03 | [中医面部望诊学](departments/08-wuguan/03-zhongyi-mianbu-wangzhen/) | 5 | Build | 54 | 8/8 | 0 | 227039 字 | ✅ |
 | 04 | [眼科光学与验光](departments/08-wuguan/04-yanke-guangxue-yanguang/) | 5 | Build | 54 | 8/8 | 0 | 38695 字 | ✅ |
 | 05 | [中医五官科经典选读](departments/08-wuguan/05-zhongyi-wuguan-jingdian/) | 5 | Reference | 36 | 6/6 | 0 | 78905 字 | ✅ |
 | 06 | [中医眼科学](departments/08-wuguan/06-zhongyi-yanke-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 171982 字 | ✅ |
