@@ -199,6 +199,16 @@ def main():
                               for c in ul if re.search(r"第\s*(\d+)\s*章", c.get("chapterTitle") or "")}
                     ch_hit = len(ch_seen & ch_all)
 
+            # 引文形态（E 维）：引文块与【原文】【出处】【词解】【按】四项的配比
+            q_old = len(re.findall(r"^> 「", body, re.M))
+            q_new = len(re.findall(r"【原文】", body))
+            quote_block = {
+                "quotes": q_old + q_new,
+                "src": len(re.findall(r"【出处】|——《", body)),
+                "gloss": len(re.findall(r"【词解】", body)),
+                "note": len(re.findall(r"【按】", body)),
+            }
+
             kind = course_kind(d["slug"], title, slug)
             # 口腔修复/正畸属于「修复设计」范式，套「辨证—治法」是错的口径
             oral_prosthetic = bool(re.search(r"kouqiang-(xiufu|zhengji)", slug))
@@ -238,7 +248,7 @@ def main():
                 "min_ch": min(per) if per else 0, "max_ch": max(per) if per else 0,
                 "avg_ch": round(hz / len(per)) if per else 0,
                 "units_dir": units_dir, "units": nu,
-                "covered": covered, "ch_hit": ch_hit,
+                "covered": covered, "ch_hit": ch_hit, "quote_block": quote_block,
                 "ch_all": len({c.get("chapterTitle") for c in ul}) if ul else 0,
                 "elems": elems,
             })
@@ -295,6 +305,28 @@ def main():
                 print(f"（{('、'.join(r['title'] for r in zero[:4]))}{'…' if len(zero) > 4 else ''}）")
             else:
                 print()
+
+    # ── E 引文形态 ──
+    print("\n【E 引文形态】")
+    qc = [r for r in rows if r["quote_block"]["quotes"] >= 3]
+    if not qc:
+        print("  （无引文块）")
+    else:
+        tq = sum(r["quote_block"]["quotes"] for r in qc)
+        ts = sum(r["quote_block"]["src"] for r in qc)
+        tg = sum(r["quote_block"]["gloss"] for r in qc)
+        tn = sum(r["quote_block"]["note"] for r in qc)
+        print(f"  有引文的课 {len(qc)} 门 · 引文 {tq} 处")
+        print(f"    带出处 {ts}（{round(100 * ts / max(1, tq))}%）· "
+              f"带词解 {tg}（{round(100 * tg / max(1, tq))}%）· "
+              f"带按语 {tn}（{round(100 * tn / max(1, tq))}%）")
+        full = [r for r in qc if r["quote_block"]["gloss"] and r["quote_block"]["src"]]
+        print(f"    四项齐备（有出处+有词解）的课：{len(full)} 门"
+              + (f"（{'、'.join(r['title'] for r in full[:5])}）" if full else ""))
+        # 这是本次教训的落点：有引文但零词解 = 读者拿不到术语解释，等于只有骨架
+        bare = [r for r in qc if r["quote_block"]["quotes"] >= 5 and not r["quote_block"]["gloss"]]
+        print(f"    引文 ≥5 但零词解：{len(bare)} 门" +
+              (f"（{'、'.join(r['title'] for r in bare[:6])}{'…' if len(bare) > 6 else ''}）" if bare else ""))
 
     # ── D 缺口汇总 ──
     print("\n【D 缺口清单】")
