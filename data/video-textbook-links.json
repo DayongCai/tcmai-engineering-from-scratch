@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 141,
-  "linkedLectures": 2177,
+  "linkedLectures": 2178,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -42284,11 +42284,11 @@
    "videoStatus": "platform",
    "lectures": 8,
    "teachingChapters": 8,
-   "textbookChapters": 101,
+   "textbookChapters": 10,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 4,
-   "unlinkedLectures": 4,
+   "linkedLectures": 5,
+   "unlinkedLectures": 3,
    "rows": [
     {
      "lectureNo": 1,
@@ -42303,12 +42303,12 @@
      "textbook": [
       {
        "no": 1,
-       "title": "诊法常以平旦",
-       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/01-第1章-诊法常以平旦.md"
+       "title": "诊法总则与明堂部位",
+       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/01-第1章-诊法总则与明堂部位.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "望诊的第一",
+     "keyword": "望诊的",
      "unitEvidence": null
     },
     {
@@ -42323,9 +42323,9 @@
      },
      "textbook": [
       {
-       "no": 22,
-       "title": "色以润泽为本",
-       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/22-第22章-色以润泽为本.md"
+       "no": 3,
+       "title": "平人常态与诸法合参",
+       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/03-第3章-平人常态与诸法合参.md"
       }
      ],
      "linkedBy": "keyword",
@@ -42359,9 +42359,9 @@
      },
      "textbook": [
       {
-       "no": 61,
-       "title": "诊鼻形容条目",
-       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/61-第61章-诊鼻形容条目.md"
+       "no": 7,
+       "title": "鼻、耳、眉发与头面形容",
+       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/07-第7章-鼻、耳、眉发与头面形容.md"
       }
      ],
      "linkedBy": "keyword",
@@ -42380,9 +42380,9 @@
      },
      "textbook": [
       {
-       "no": 34,
-       "title": "青色主病条目",
-       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/34-第34章-青色主病条目.md"
+       "no": 4,
+       "title": "五色主病条目",
+       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/04-第4章-五色主病条目.md"
       }
      ],
      "linkedBy": "keyword",
@@ -42399,9 +42399,15 @@
       "no": 6,
       "title": "咽喉：一百零一篇里，唯一没有专章的部位"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "身形仪态与行止动静",
+       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/10-第10章-身形仪态与行止动静.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "一百零一",
      "unitEvidence": null
     },
     {

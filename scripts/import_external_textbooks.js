@@ -240,20 +240,37 @@ if (MODE_CHECK) {
         continue;
       }
       const existing = fs.existsSync(abs(dir)) ? fs.readdirSync(abs(dir)).filter((f) => /^\d+-第\d+章.*\.md$/.test(f)) : [];
-      if (existing.length !== plan.chapters.length) {
-        console.error(`✗ ${sub.dept}/${sub.slug} 章文件 ${existing.length} ≠ 留档可切 ${plan.chapters.length}`);
-        bad += 1;
-        continue;
+      const merged = existing.length !== plan.chapters.length;
+      if (merged) {
+        // 并章是允许的体例改造：章数可变，但「篇」一篇不能少。
+        // 篇在文件里写作 `## N.M 篇名`，导论/小结是 `## N.0` / `## N.9`，不计。
+        let pieces = 0;
+        for (const f of existing) {
+          const s = fs.readFileSync(path.join(abs(dir), f), 'utf8');
+          pieces += (s.match(/^## \d+\.\d+ .+$/gm) || []).filter((h) => !/本章导论|本章小结/.test(h)).length;
+        }
+        if (pieces !== plan.chapters.length) {
+          console.error(`✗ ${sub.dept}/${sub.slug} 章文件 ${existing.length}，篇 ${pieces} ≠ 留档可切 ${plan.chapters.length}`);
+          bad += 1;
+          continue;
+        }
+        console.log(`  ⤵ ${sub.dept}/${sub.slug} 并章：${existing.length} 章 / ${pieces} 篇（留档可切 ${plan.chapters.length}，篇数一致）`);
       }
       const first = plan.chapters[0];
       const f = existing.slice().sort()[0];
       const body = fs.readFileSync(abs(path.join(dir, f)), 'utf8');
       const want = plan.titles[0];
-      if (!body.includes(`# 第 1 章 · ${want}`)) {
+      if (merged) {
+        if (!body.includes(` ${want}`)) {
+          console.error(`✗ ${sub.dept}/${sub.slug} 并章后第 1 篇标题不一致（期望「${want}」）`);
+          bad += 1;
+        }
+      } else if (!body.includes(`# 第 1 章 · ${want}`)) {
         console.error(`✗ ${sub.dept}/${sub.slug} 第 1 章标题不一致（期望「${want}」）`);
         bad += 1;
       }
-      if (!body.includes(plan.reg.sha256.slice(0, 16))) {
+      const allBody = existing.map((x) => fs.readFileSync(path.join(abs(dir), x), 'utf8')).join('\n');
+      if (!allBody.includes(plan.reg.sha256.slice(0, 16))) {
         console.error(`✗ ${sub.dept}/${sub.slug} 章首缺 sha256 指纹`);
         bad += 1;
       }
@@ -263,7 +280,7 @@ if (MODE_CHECK) {
     console.error(`\n外源教材：${bad} 处与留档不一致。`);
     process.exit(1);
   }
-  console.log(`✓ 外源教材 ${manifest.sources.length} 部 × 学科，章数/标题/指纹与留档一致`);
+  console.log(`✓ 外源教材 ${manifest.sources.length} 部 × 学科，章/篇数、标题、指纹与留档一致`);
   process.exit(0);
 }
 
