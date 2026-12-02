@@ -23,7 +23,7 @@
     "id": "textbooks",
     "path": "textbooks/01-zhongyi/02-yi-gu-wen",
     "chaptersWritten": 12,
-    "words": 172023,
+    "words": 161179,
     "status": "wip",
     "layer": "source-body",
     "source": "standards/materials/textbooks-batch/registry.json#医古文",

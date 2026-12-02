@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2182,
+  "linkedLectures": 2190,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -1101,8 +1101,8 @@
    "textbookChapters": 31,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 181,
-   "unlinkedLectures": 25,
+   "linkedLectures": 185,
+   "unlinkedLectures": 21,
    "rows": [
     {
      "lectureNo": 1,
@@ -1141,9 +1141,15 @@
      "cues": 0,
      "source": "platform",
      "teaching": null,
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 20,
+       "title": "灵枢·经脉经别",
+       "file": "textbooks/01-zhongyi/06-neijing-xuandu/20-第20章-灵枢·经脉经别.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是一",
      "unitEvidence": null
     },
     {
@@ -1183,9 +1189,15 @@
      "cues": 0,
      "source": "platform",
      "teaching": null,
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "素问·养生总纲",
+       "file": "textbooks/01-zhongyi/06-neijing-xuandu/01-第1章-素问·养生总纲.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是「",
      "unitEvidence": null
     },
     {
@@ -1195,9 +1207,15 @@
      "cues": 0,
      "source": "platform",
      "teaching": null,
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 20,
+       "title": "灵枢·经脉经别",
+       "file": "textbooks/01-zhongyi/06-neijing-xuandu/20-第20章-灵枢·经脉经别.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "治则是",
      "unitEvidence": null
     },
     {
@@ -1225,9 +1243,15 @@
      "cues": 0,
      "source": "platform",
      "teaching": null,
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 18,
+       "title": "灵枢·针道原穴",
+       "file": "textbooks/01-zhongyi/06-neijing-xuandu/18-第18章-灵枢·针道原穴.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "九针是",
      "unitEvidence": null
     },
     {
@@ -15635,8 +15659,8 @@
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 7,
-   "unlinkedLectures": 3,
+   "linkedLectures": 8,
+   "unlinkedLectures": 2,
    "rows": [
     {
      "lectureNo": 1,
@@ -15804,9 +15828,15 @@
       "no": 9,
       "title": "「找不到对应结构」是一个研究状态，不是一句结论"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "经络腧穴理论的形成及学术发展",
+       "file": "textbooks/03-zhenjiu/01-jingluo-xue/02-第3章-经络腧穴理论的形成及学术发展.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是一",
      "unitEvidence": null
     },
     {
@@ -17008,8 +17038,8 @@
    "textbookChapters": 14,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 5,
-   "unlinkedLectures": 7,
+   "linkedLectures": 8,
+   "unlinkedLectures": 4,
    "rows": [
     {
      "lectureNo": 1,
@@ -17036,9 +17066,15 @@
       "no": 2,
       "title": "处方不是穴名清单，而是「辨经—选穴—刺灸法」三列必须自洽"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "针灸处方",
+       "file": "textbooks/03-zhenjiu/08-zhenjiu-zhiliao-xue/04-第4章-针灸处方.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "处方不",
      "unitEvidence": null
     },
     {
@@ -17072,9 +17108,15 @@
       "no": 4,
       "title": "痛证处方的骨架是「局部穴 ＋ 一条经的远端 ＋ 一个动作」"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "针灸临床诊治特点",
+       "file": "textbooks/03-zhenjiu/08-zhenjiu-zhiliao-xue/03-第3章-针灸临床诊治特点.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "一条经",
      "unitEvidence": null
     },
     {
@@ -17195,9 +17237,15 @@
       "no": 11,
       "title": "时间针法算得出坐标，算不出疗效"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 13,
+       "title": "子午流注针法与灵龟八法",
+       "file": "textbooks/03-zhenjiu/08-zhenjiu-zhiliao-xue/13-第13章-子午流注针法与灵龟八法.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "时间针法",
      "unitEvidence": null
     },
     {

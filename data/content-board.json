@@ -1,6 +1,6 @@
 {
  "$generated": "node scripts/build_content_board.js",
- "generatedAt": "2026-12-02",
+ "generatedAt": "2026-12-03",
  "rules": {
   "structure": "dist/catalog.json（SSOT）",
   "chapters": "catalog.chaptersBuilt + 盘上 departments/*/*/chapters/* 目录核对",
@@ -17,8 +17,8 @@
   "chaptersPct": 100,
   "textbookSubjects": 189,
   "textbookChapters": 2454,
-  "hanzi": 34304286,
-  "nonWs": 42041867,
+  "hanzi": 34597475,
+  "nonWs": 42409810,
   "syndromes": 97,
   "syndromeUnits": 104,
   "shanghanTiao": 398,
@@ -123,7 +123,7 @@
   },
   {
    "kind": "教材过薄",
-   "n": 79,
+   "n": 76,
    "detail": [
     "管理实习与实践 1253 字/章",
     "科研实训与实验设计 1257 字/章",
@@ -181,8 +181,8 @@
    "chaptersTarget": 291,
    "chaptersBuilt": 291,
    "textbookSubjects": 23,
-   "hanzi": 6576592,
-   "thin": 5,
+   "hanzi": 6731063,
+   "thin": 4,
    "noBook": 0,
    "videos": 24
   },
@@ -207,8 +207,8 @@
    "chaptersTarget": 228,
    "chaptersBuilt": 228,
    "textbookSubjects": 22,
-   "hanzi": 2806671,
-   "thin": 8,
+   "hanzi": 2945389,
+   "thin": 6,
    "noBook": 0,
    "videos": 0
   },

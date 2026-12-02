@@ -1,7 +1,7 @@
 # 院系内课程教学进度（[textbooks] 教材 × [curriculum] 排课）
 
 > 本文件由 `node scripts/build_textbook_board.js` 生成，**勿手改**。
-> 生成日期 2026-12-02 · 口径：18 教学周（16 讲授 + 1 复习 + 1 考核）· 周学时 = 学时 ÷ 18。
+> 生成日期 2026-12-03 · 口径：18 教学周（16 讲授 + 1 复习 + 1 考核）· 周学时 = 学时 ÷ 18。
 
 ## 排课规则（先立规则，再排表）
 
@@ -41,7 +41,7 @@
 
 聚焦：理法方药的内核：基础理论、经典、临床各科
 
-学时覆盖：底本 87.7% → 含外源/手册 100% · 章 319（底本 285 + 外源 0）· 正文 890.1 万 · 占用学期 1–10 · 峰值周学时 14（第 5 学期）
+学时覆盖：底本 87.7% → 含外源/手册 100% · 章 319（底本 285 + 外源 0）· 正文 909.7 万 · 占用学期 1–10 · 峰值周学时 14（第 5 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -122,7 +122,7 @@
 
 聚焦：经络腧穴—刺法灸法—针灸治疗 与推拿康复的完整链条
 
-学时覆盖：底本 87% → 含外源/手册 100% · 章 260（底本 248 + 外源 0）· 正文 346.5 万 · 占用学期 2–10 · 峰值周学时 14（第 4 学期）
+学时覆盖：底本 87% → 含外源/手册 100% · 章 260（底本 248 + 外源 0）· 正文 363.6 万 · 占用学期 2–10 · 峰值周学时 14（第 4 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -442,6 +442,9 @@
 | 学科 | 标记 | 说明 |
 |------|------|------|
 | 中医基础理论 `01-zhongyi/01-zhongyi-jichu-lilun` | `meta-disk-mismatch`, `registry-disk-chapters` | 源表 12 章 → 磁盘 13 章（+1）；meta 12 章 ≠ 磁盘 13 章 |
+| 医古文 `01-zhongyi/02-yi-gu-wen` | `registry-meta-chars` | 源表 172,023 字 → meta 161,179 字（-10,844） |
+| 中国医学史 `01-zhongyi/03-zhongguo-yixue-shi` | `registry-meta-chars` | 源表 113,628 字 → meta 132,319 字（+18,691） |
+| 内经选读 `01-zhongyi/06-neijing-xuandu` | `registry-meta-chars` | 源表 214,136 字 → meta 268,243 字（+54,107） |
 | 伤寒论 `01-zhongyi/07-shanghanlun` | `meta-disk-mismatch`, `registry-disk-chapters` | 源表 10 章 → 磁盘 12 章（+2）；meta 10 章 ≠ 磁盘 12 章 |
 | 中医内科学 `01-zhongyi/10-zhongyi-neike-xue` | `meta-disk-mismatch`, `registry-disk-chapters` | 源表 12 章 → 磁盘 14 章（+2）；meta 12 章 ≠ 磁盘 14 章 |
 | 中医证候学 `01-zhongyi/14-zhongyi-zhenghou-xue` | `chapters-short` | 教材 12 章 < 教学计划 27 章 |
@@ -453,6 +456,9 @@
 | 中成药与临床用药 `02-zhongyao/13-zhongchengyao-linchuang` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 中药配伍与禁忌 `02-zhongyao/14-peiwu-yu-jinji` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 药事管理学 `02-zhongyao/18-yaoshi-guanli-xue` | `chapters-short-decided` | 教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存） |
+| 经络学 `03-zhenjiu/01-jingluo-xue` | `registry-meta-chars` | 源表 137,091 字 → meta 166,169 字（+29,078） |
+| 腧穴学 `03-zhenjiu/02-shuxue-xue` | `registry-meta-chars` | 源表 129,572 字 → meta 150,463 字（+20,891） |
+| 针灸治疗学 `03-zhenjiu/08-zhenjiu-zhiliao-xue` | `registry-meta-chars` | 源表 187,992 字 → meta 196,173 字（+8,181） |
 | 康复医学基础 `03-zhenjiu/09-kangfu-yixue-jichu` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 物理治疗与运动康复 `03-zhenjiu/11-wuli-zhiliao` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 耳穴诊治学 `03-zhenjiu/12-erxue-zhenduan-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |

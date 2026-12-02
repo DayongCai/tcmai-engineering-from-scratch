@@ -1,6 +1,6 @@
 {
   "$generated": "node scripts/build_textbook_board.js",
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "rules": {
     "weeks": 18,
     "teachWeeks": 16,
@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 41338267,
+    "baseNonWs": 41706210,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 34304286,
-    "nonWs": 42041867,
-    "metaWords": 34841032,
+    "hanzi": 34597475,
+    "nonWs": 42409810,
+    "metaWords": 34961136,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -245,10 +245,10 @@
             "dir": "textbooks/01-zhongyi/02-yi-gu-wen",
             "exists": true,
             "chapters": 12,
-            "hanzi": 133953,
-            "nonWs": 176651,
+            "hanzi": 161179,
+            "nonWs": 212110,
             "metaChapters": 12,
-            "metaWords": 172023,
+            "metaWords": 161179,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -272,7 +272,9 @@
             "depth": 0,
             "order": 2
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -292,10 +294,10 @@
             "dir": "textbooks/01-zhongyi/03-zhongguo-yixue-shi",
             "exists": true,
             "chapters": 12,
-            "hanzi": 97468,
-            "nonWs": 118454,
+            "hanzi": 132319,
+            "nonWs": 162346,
             "metaChapters": 12,
-            "metaWords": 113628,
+            "metaWords": 132319,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -322,7 +324,9 @@
             "depth": 0,
             "order": 3
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -435,10 +439,10 @@
             "dir": "textbooks/01-zhongyi/06-neijing-xuandu",
             "exists": true,
             "chapters": 31,
-            "hanzi": 175849,
-            "nonWs": 226087,
+            "hanzi": 268243,
+            "nonWs": 342933,
             "metaChapters": 31,
-            "metaWords": 214136,
+            "metaWords": 268243,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -465,7 +469,9 @@
             "depth": 1,
             "order": 6
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1390,10 +1396,10 @@
             "dir": "textbooks/01-zhongyi/02-yi-gu-wen",
             "exists": true,
             "chapters": 12,
-            "hanzi": 133953,
-            "nonWs": 176651,
+            "hanzi": 161179,
+            "nonWs": 212110,
             "metaChapters": 12,
-            "metaWords": 172023,
+            "metaWords": 161179,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1417,7 +1423,9 @@
             "depth": 0,
             "order": 2
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1437,10 +1445,10 @@
             "dir": "textbooks/01-zhongyi/03-zhongguo-yixue-shi",
             "exists": true,
             "chapters": 12,
-            "hanzi": 97468,
-            "nonWs": 118454,
+            "hanzi": 132319,
+            "nonWs": 162346,
             "metaChapters": 12,
-            "metaWords": 113628,
+            "metaWords": 132319,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1467,7 +1475,9 @@
             "depth": 0,
             "order": 3
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1590,10 +1600,10 @@
             "dir": "textbooks/01-zhongyi/06-neijing-xuandu",
             "exists": true,
             "chapters": 31,
-            "hanzi": 175849,
-            "nonWs": 226087,
+            "hanzi": 268243,
+            "nonWs": 342933,
             "metaChapters": 31,
-            "metaWords": 214136,
+            "metaWords": 268243,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1620,7 +1630,9 @@
             "depth": 1,
             "order": 6
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -3016,14 +3028,14 @@
         "baseChapters": 285,
         "extChapters": 0,
         "hbChapters": 34,
-        "baseNonWs": 8846968,
+        "baseNonWs": 9043165,
         "extNonWs": 0,
         "hbNonWs": 53873,
         "coverageBaseHours": 87.7,
         "textbookHours": 1458,
         "chapters": 319,
-        "hanzi": 6576592,
-        "nonWs": 8900841,
+        "hanzi": 6731063,
+        "nonWs": 9097038,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "1–10",
@@ -5617,10 +5629,10 @@
             "dir": "textbooks/03-zhenjiu/01-jingluo-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 117329,
-            "nonWs": 145391,
+            "hanzi": 166169,
+            "nonWs": 204235,
             "metaChapters": 18,
-            "metaWords": 137091,
+            "metaWords": 166169,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -5646,7 +5658,9 @@
             "depth": 1,
             "order": 1
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -5666,10 +5680,10 @@
             "dir": "textbooks/03-zhenjiu/02-shuxue-xue",
             "exists": true,
             "chapters": 16,
-            "hanzi": 104949,
-            "nonWs": 135863,
+            "hanzi": 150463,
+            "nonWs": 194226,
             "metaChapters": 16,
-            "metaWords": 129572,
+            "metaWords": 150463,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -5696,7 +5710,9 @@
             "depth": 2,
             "order": 4
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -5965,10 +5981,10 @@
             "dir": "textbooks/03-zhenjiu/08-zhenjiu-zhiliao-xue",
             "exists": true,
             "chapters": 14,
-            "hanzi": 151809,
-            "nonWs": 193134,
+            "hanzi": 196173,
+            "nonWs": 247673,
             "metaChapters": 14,
-            "metaWords": 187992,
+            "metaWords": 196173,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -5996,7 +6012,9 @@
             "depth": 4,
             "order": 11
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -6685,10 +6703,10 @@
             "dir": "textbooks/03-zhenjiu/01-jingluo-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 117329,
-            "nonWs": 145391,
+            "hanzi": 166169,
+            "nonWs": 204235,
             "metaChapters": 18,
-            "metaWords": 137091,
+            "metaWords": 166169,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -6714,7 +6732,9 @@
             "depth": 1,
             "order": 1
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -6835,10 +6855,10 @@
             "dir": "textbooks/03-zhenjiu/02-shuxue-xue",
             "exists": true,
             "chapters": 16,
-            "hanzi": 104949,
-            "nonWs": 135863,
+            "hanzi": 150463,
+            "nonWs": 194226,
             "metaChapters": 16,
-            "metaWords": 129572,
+            "metaWords": 150463,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -6865,7 +6885,9 @@
             "depth": 2,
             "order": 4
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -7178,10 +7200,10 @@
             "dir": "textbooks/03-zhenjiu/08-zhenjiu-zhiliao-xue",
             "exists": true,
             "chapters": 14,
-            "hanzi": 151809,
-            "nonWs": 193134,
+            "hanzi": 196173,
+            "nonWs": 247673,
             "metaChapters": 14,
-            "metaWords": 187992,
+            "metaWords": 196173,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -7209,7 +7231,9 @@
             "depth": 4,
             "order": 11
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -8243,14 +8267,14 @@
         "baseChapters": 248,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 3440950,
+        "baseNonWs": 3612696,
         "extNonWs": 0,
         "hbNonWs": 23789,
         "coverageBaseHours": 87,
         "textbookHours": 1386,
         "chapters": 260,
-        "hanzi": 2806671,
-        "nonWs": 3464739,
+        "hanzi": 2945389,
+        "nonWs": 3636485,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "2–10",
@@ -23060,6 +23084,30 @@
       "detail": "源表 12 章 → 磁盘 13 章（+1）；meta 12 章 ≠ 磁盘 13 章"
     },
     {
+      "slug": "01-zhongyi/02-yi-gu-wen",
+      "title": "医古文",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 172,023 字 → meta 161,179 字（-10,844）"
+    },
+    {
+      "slug": "01-zhongyi/03-zhongguo-yixue-shi",
+      "title": "中国医学史",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 113,628 字 → meta 132,319 字（+18,691）"
+    },
+    {
+      "slug": "01-zhongyi/06-neijing-xuandu",
+      "title": "内经选读",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 214,136 字 → meta 268,243 字（+54,107）"
+    },
+    {
       "slug": "01-zhongyi/07-shanghanlun",
       "title": "伤寒论",
       "flags": [
@@ -23148,6 +23196,30 @@
         "chapters-short-decided"
       ],
       "detail": "教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存）"
+    },
+    {
+      "slug": "03-zhenjiu/01-jingluo-xue",
+      "title": "经络学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 137,091 字 → meta 166,169 字（+29,078）"
+    },
+    {
+      "slug": "03-zhenjiu/02-shuxue-xue",
+      "title": "腧穴学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 129,572 字 → meta 150,463 字（+20,891）"
+    },
+    {
+      "slug": "03-zhenjiu/08-zhenjiu-zhiliao-xue",
+      "title": "针灸治疗学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 187,992 字 → meta 196,173 字（+8,181）"
     },
     {
       "slug": "03-zhenjiu/09-kangfu-yixue-jichu",
@@ -23508,7 +23580,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 34304286,
+    "diskHanzi": 34597475,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []

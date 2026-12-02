@@ -35,7 +35,15 @@ if (fs.existsSync(partsDir)) {
     let arr;
     try { arr = JSON.parse(fs.readFileSync(path.join(partsDir, f), 'utf8')); }
     catch (e) { errs.push(`${f} 不是合法 JSON：${e.message}`); continue; }
-    if (!Array.isArray(arr)) { errs.push(`${f} 顶层不是数组`); continue; }
+    if (Array.isArray(arr)) {
+      // 标准形态
+    } else if (arr && typeof arr === 'object') {
+      // 也接受「按章号做键」的写法：{"1": {...}, "2": {...}}
+      arr = Object.keys(arr).map((k) => ({ n: Number(k), ...arr[k] }));
+    } else {
+      errs.push(`${f} 顶层既不是数组也不是对象`);
+      continue;
+    }
     for (const ch of arr) {
       const n = Number(ch.n);
       if (!n) { errs.push(`${f} 有元素缺 n`); continue; }
