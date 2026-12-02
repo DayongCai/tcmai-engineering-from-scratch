@@ -288,7 +288,7 @@
 | 13 | [中医儿科学](departments/01-zhongyi/13-zhongyi-erke-xue/) | 6 | Clinic | 72 | 14/14 | 0 | 275093 字 | ✅ |
 | 14 | [中医证候学](departments/01-zhongyi/14-zhongyi-zhenghou-xue/) | 7 | Build | 72 | 27/27 | 0 | 2533179 字 | ✅ |
 | 15 | [中医各家学说](departments/01-zhongyi/15-zhongyi-gejia-xueshuo/) | 7 | Reference | 54 | 8/8 | 0 | 397230 字 | ✅ |
-| 16 | [中医哲学史](departments/01-zhongyi/16-zhongyi-zhexue-shi/) | 2 | Reference | 36 | 8/8 | 0 | 29208 字 | ✅ |
+| 16 | [中医哲学史](departments/01-zhongyi/16-zhongyi-zhexue-shi/) | 2 | Reference | 36 | 8/8 | 0 | 45312 字 | ✅ |
 | 17 | [中医急诊学](departments/01-zhongyi/17-zhongyi-jizhen-xue/) | 8 | Reference | 36 | 12/12 | 0 | 179742 字 | ✅ |
 | 18 | [中医骨病学](departments/01-zhongyi/18-zhongyi-gubing-xue/) | 8 | Reference | 36 | 12/12 | 0 | 179266 字 | ✅ |
 | 19 | [中医老年病学](departments/01-zhongyi/19-zhongyi-laonianbing-xue/) | 7 | Reference | 36 | 12/12 | 0 | 227188 字 | ✅ |
@@ -301,7 +301,7 @@
 
 | # | 学科 | 学期 | 类型 | 学时 | 章节 | 视频 [tcmP] | 教材 [textbooks] | 状态 |
 |---|---|------|------|------|------|-----------|---------------|------|
-| 01 | [中药学](departments/02-zhongyao/01-zhongyaoxue/) | 2 | Core | 90 | 14/14 | 0 | 76577 字 | ✅ |
+| 01 | [中药学](departments/02-zhongyao/01-zhongyaoxue/) | 2 | Core | 90 | 14/14 | 0 | 145781 字 | ✅ |
 | 02 | [药用植物学](departments/02-zhongyao/02-yaoyong-zhiwu-xue/) | 2 | Core | 54 | 9/9 | 0 | 216378 字 | ✅ |
 | 03 | [方剂学](departments/02-zhongyao/03-fangjixue/) | 3 | Core | 90 | 15/15 | 0 | 435341 字 | ✅ |
 | 04 | [中药资源学](departments/02-zhongyao/04-zhongyao-ziyuan-xue/) | 3 | Reference | 54 | 8/8 | 0 | 180284 字 | ✅ |
@@ -315,7 +315,7 @@
 | 12 | [道地药材与产地加工](departments/02-zhongyao/12-daodi-yaocai/) | 6 | Reference | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 13 | [中成药与临床用药](departments/02-zhongyao/13-zhongchengyao-linchuang/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 14 | [中药配伍与禁忌](departments/02-zhongyao/14-peiwu-yu-jinji/) | 7 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
-| 15 | [中药新药研发](departments/02-zhongyao/15-zhongyao-xinyao-yanfa/) | 8 | Build | 72 | 8/8 | 0 | 25330 字 | ✅ |
+| 15 | [中药新药研发](departments/02-zhongyao/15-zhongyao-xinyao-yanfa/) | 8 | Build | 72 | 8/8 | 0 | 34134 字 | ✅ |
 | 16 | [临床中药学](departments/02-zhongyao/16-linchuang-zhongyaoxue/) | 7 | Reference | 36 | 15/15 | 0 | 384621 字 | ✅ |
 | 17 | [中药商品学](departments/02-zhongyao/17-zhongyao-shangpin-xue/) | 8 | Reference | 36 | 18/18 | 0 | 229367 字 | ✅ |
 | 18 | [药事管理学](departments/02-zhongyao/18-yaoshi-guanli-xue/) | 7 | Reference | 36 | 28/28 | 0 | 414676 字 | ✅ |
@@ -390,7 +390,7 @@
 | 12 | [急危重症护理学](departments/05-huli/12-jiwei-zhengzheng-huli/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 13 | [护理管理学](departments/05-huli/13-huli-guanli-xue/) | 7 | Reference | 36 | 6/6 | 0 | 390551 字 | ✅ |
 | 14 | [护理伦理与法规](departments/05-huli/14-huli-lunli-fagui/) | 7 | Reference | 36 | 6/6 | 0 | 409469 字 | ✅ |
-| 15 | [护理研究与循证护理](departments/05-huli/15-huli-yanjiu-zhengxun/) | 8 | Build | 54 | 8/8 | 0 | 27847 字 | ✅ |
+| 15 | [护理研究与循证护理](departments/05-huli/15-huli-yanjiu-zhengxun/) | 8 | Build | 54 | 8/8 | 0 | 35756 字 | ✅ |
 | 16 | [护理学导论](departments/05-huli/16-huli-xue-daolun/) | 2 | Core | 36 | 18/18 | 0 | 361064 字 | ✅ |
 | 17 | [护理心理学](departments/05-huli/17-huli-xinli-xue/) | 3 | Core | 36 | 18/18 | 0 | 375879 字 | ✅ |
 | 18 | [护理综合技能](departments/05-huli/18-huli-zonghe-jineng/) | 4 | Build | 54 | 18/18 | 0 | 400474 字 | ✅ |
@@ -467,7 +467,7 @@
 | 02 | [口腔解剖生理学](departments/08-wuguan/02-kouqiang-jiepou-shengli/) | 4 | Core | 54 | 8/8 | 0 | 43187 字 | ✅ |
 | 03 | [中医面部望诊学](departments/08-wuguan/03-zhongyi-mianbu-wangzhen/) | 5 | Build | 54 | 8/8 | 0 | 227039 字 | ✅ |
 | 04 | [眼科光学与验光](departments/08-wuguan/04-yanke-guangxue-yanguang/) | 5 | Build | 54 | 8/8 | 0 | 38695 字 | ✅ |
-| 05 | [中医五官科经典选读](departments/08-wuguan/05-zhongyi-wuguan-jingdian/) | 5 | Reference | 36 | 6/6 | 0 | 78905 字 | ✅ |
+| 05 | [中医五官科经典选读](departments/08-wuguan/05-zhongyi-wuguan-jingdian/) | 5 | Reference | 36 | 6/6 | 0 | 130681 字 | ✅ |
 | 06 | [中医眼科学](departments/08-wuguan/06-zhongyi-yanke-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 171982 字 | ✅ |
 | 07 | [中医耳鼻喉科学](departments/08-wuguan/07-zhongyi-erbihou-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 225114 字 | ✅ |
 | 08 | [中医口腔科学](departments/08-wuguan/08-zhongyi-kouqiang-kexue/) | 6 | Clinic | 72 | 10/10 | 0 | 48854 字 | ✅ |
@@ -475,7 +475,7 @@
 | 10 | [眼科影像与检查技术](departments/08-wuguan/10-yanke-yingxiang-jiancha/) | 6 | Build | 54 | 8/8 | 0 | 50672 字 | ✅ |
 | 11 | [口腔颌面外科学](departments/08-wuguan/11-kouqiang-hemian-waike/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 12 | [口腔修复学](departments/08-wuguan/12-kouqiang-xiufu-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 37023 字 | ✅ |
-| 13 | [口腔正畸学](departments/08-wuguan/13-kouqiang-zhengji-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 30882 字 | ✅ |
+| 13 | [口腔正畸学](departments/08-wuguan/13-kouqiang-zhengji-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 43015 字 | ✅ |
 | 14 | [中医嗓音医学](departments/08-wuguan/14-zhongyi-sangyin-yixue/) | 7 | Build | 54 | 8/8 | 0 | 42209 字 | ✅ |
 | 15 | [中医美容与皮肤治疗学](departments/08-wuguan/15-zhongyi-meirong-pifu/) | 8 | Build | 54 | 8/8 | 0 | 39080 字 | ✅ |
 | 16 | [五官口腔临床轮转](departments/08-wuguan/16-wuguan-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 7598 字 | ✅ |

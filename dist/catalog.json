@@ -7790,7 +7790,7 @@
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/16-zhongyi-zhexue-shi",
             "chaptersWritten": 8,
-            "words": 29208,
+            "words": 45312,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#东方哲学概论",
@@ -8110,7 +8110,7 @@
             "id": "textbooks",
             "path": "textbooks/02-zhongyao/01-zhongyaoxue",
             "chaptersWritten": 30,
-            "words": 76577,
+            "words": 145781,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#中药学",
@@ -8631,7 +8631,7 @@
             "id": "textbooks",
             "path": "textbooks/02-zhongyao/15-zhongyao-xinyao-yanfa",
             "chaptersWritten": 8,
-            "words": 25330,
+            "words": 34134,
             "status": "wip"
           }
         },
@@ -10903,7 +10903,7 @@
             "id": "textbooks",
             "path": "textbooks/05-huli/15-huli-yanjiu-zhengxun",
             "chaptersWritten": 8,
-            "words": 27847,
+            "words": 35756,
             "status": "wip"
           }
         },
@@ -13204,7 +13204,7 @@
             "id": "textbooks",
             "path": "textbooks/08-wuguan/05-zhongyi-wuguan-jingdian",
             "chaptersWritten": 37,
-            "words": 78905,
+            "words": 130681,
             "status": "wip",
             "layer": "external-source",
             "origin": "external",
@@ -13523,7 +13523,7 @@
             "id": "textbooks",
             "path": "textbooks/08-wuguan/13-kouqiang-zhengji-xue",
             "chaptersWritten": 10,
-            "words": 30882,
+            "words": 43015,
             "status": "wip"
           }
         },
