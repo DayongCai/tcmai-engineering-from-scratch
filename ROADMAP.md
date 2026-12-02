@@ -282,10 +282,10 @@
 | 07 | [伤寒论](departments/01-zhongyi/07-shanghanlun/) | 4 | Core | 90 | 12/12 | 0 | 118973 字 | ✅ |
 | 08 | [金匮要略](departments/01-zhongyi/08-jingui-yaolue/) | 5 | Core | 72 | 24/24 | 24 | 704250 字 | ✅ |
 | 09 | [温病学](departments/01-zhongyi/09-wenbing-xue/) | 5 | Core | 72 | 10/10 | 0 | 231982 字 | ✅ |
-| 10 | [中医内科学](departments/01-zhongyi/10-zhongyi-neike-xue/) | 5 | Clinic | 108 | 14/14 | 0 | 405580 字 | ✅ |
-| 11 | [中医外科学](departments/01-zhongyi/11-zhongyi-waike-xue/) | 6 | Clinic | 72 | 13/13 | 0 | 298235 字 | ✅ |
-| 12 | [中医妇科学](departments/01-zhongyi/12-zhongyi-fuke-xue/) | 6 | Clinic | 72 | 13/13 | 0 | 288344 字 | ✅ |
-| 13 | [中医儿科学](departments/01-zhongyi/13-zhongyi-erke-xue/) | 6 | Clinic | 72 | 14/14 | 0 | 275093 字 | ✅ |
+| 10 | [中医内科学](departments/01-zhongyi/10-zhongyi-neike-xue/) | 5 | Clinic | 108 | 14/14 | 0 | 387174 字 | ✅ |
+| 11 | [中医外科学](departments/01-zhongyi/11-zhongyi-waike-xue/) | 6 | Clinic | 72 | 13/13 | 0 | 279933 字 | ✅ |
+| 12 | [中医妇科学](departments/01-zhongyi/12-zhongyi-fuke-xue/) | 6 | Clinic | 72 | 13/13 | 0 | 276571 字 | ✅ |
+| 13 | [中医儿科学](departments/01-zhongyi/13-zhongyi-erke-xue/) | 6 | Clinic | 72 | 14/14 | 0 | 266011 字 | ✅ |
 | 14 | [中医证候学](departments/01-zhongyi/14-zhongyi-zhenghou-xue/) | 7 | Build | 72 | 27/27 | 0 | 2533179 字 | ✅ |
 | 15 | [中医各家学说](departments/01-zhongyi/15-zhongyi-gejia-xueshuo/) | 7 | Reference | 54 | 8/8 | 0 | 397230 字 | ✅ |
 | 16 | [中医哲学史](departments/01-zhongyi/16-zhongyi-zhexue-shi/) | 2 | Reference | 36 | 8/8 | 0 | 45312 字 | ✅ |

@@ -115,7 +115,7 @@ window.TCMAI_DATA = {
     "subjectsWip": 0,
     "subjectsPlanned": 0,
     "videos": 0,
-    "textbookChapters": 2036
+    "textbookChapters": 2038
   },
   "semesterPlan": [
     {
@@ -2313,8 +2313,8 @@ window.TCMAI_DATA = {
           "textbook": {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/10-zhongyi-neike-xue",
-            "chaptersWritten": 12,
-            "words": 405580,
+            "chaptersWritten": 14,
+            "words": 387174,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#中医内科学",
@@ -2352,7 +2352,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/11-zhongyi-waike-xue",
             "chaptersWritten": 13,
-            "words": 298235,
+            "words": 279933,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#中医外科学",
@@ -2391,7 +2391,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/12-zhongyi-fuke-xue",
             "chaptersWritten": 13,
-            "words": 288344,
+            "words": 276571,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#中医妇科学",
@@ -2429,7 +2429,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/13-zhongyi-erke-xue",
             "chaptersWritten": 14,
-            "words": 275093,
+            "words": 266011,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#中医儿科学",
