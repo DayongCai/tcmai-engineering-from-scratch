@@ -10,7 +10,7 @@
   "units": 18544,
   "withVideo": 189,
   "lectures": 2447,
-  "linkedLectures": 2176,
+  "linkedLectures": 2177,
   "videoHours": 367.3,
   "textbookBase": 150,
   "external": 3,
@@ -133,7 +133,7 @@
    "units": 2578,
    "withVideo": 19,
    "lectures": 195,
-   "linked": 166,
+   "linked": 167,
    "textbookBase": 18,
    "external": 0,
    "derived": 0,
@@ -2991,10 +2991,10 @@
    "单元汉字": 5114,
    "视频讲数": 6,
    "视频时长秒": 291.2,
-   "对齐讲数": 2,
-   "未对齐讲数": 4,
+   "对齐讲数": 3,
+   "未对齐讲数": 3,
    "链条状态": "待补",
-   "问题": "视频 4 讲未对齐教材"
+   "问题": "视频 3 讲未对齐教材"
   },
   {
    "院系": "智能系",

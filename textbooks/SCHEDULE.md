@@ -282,7 +282,7 @@
 
 聚焦：中医 x 人工智能：架构、数据、模型、设备与治理（本项目的工程引擎）
 
-学时覆盖：底本 85.7% → 含外源/手册 100% · 章 218（底本 206 + 外源 0）· 正文 146.3 万 · 占用学期 3–10 · 峰值周学时 17（第 6 学期）
+学时覆盖：底本 85.7% → 含外源/手册 100% · 章 218（底本 206 + 外源 0）· 正文 155.7 万 · 占用学期 3–10 · 峰值周学时 17（第 6 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -318,7 +318,7 @@
 
 聚焦：眼、耳鼻喉、口腔三科的经典辨证与现代诊疗技术
 
-学时覆盖：底本 75.4% → 含外源/手册 100% · 章 272（底本 122 + 外源 138）· 正文 154.4 万 · 占用学期 4–10 · 峰值周学时 19（第 6 学期）
+学时覆盖：底本 75.4% → 含外源/手册 100% · 章 272（底本 122 + 外源 138）· 正文 157.2 万 · 占用学期 4–10 · 峰值周学时 19（第 6 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -482,8 +482,9 @@
 | 中医国际教育与传播 `06-guanli/15-zhongyi-guojijiaoyu` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 6 章 |
 | 医学人工智能导论 `07-zhineng/01-yixue-rengong-zhineng-daolun` | `meta-disk-mismatch`, `registry-disk-chapters` | 源表 0 章 → 磁盘 8 章（+8）；meta 0 章 ≠ 磁盘 8 章 |
 | 中医软件架构学 `07-zhineng/02-zhongyi-ruanjian-jiagou-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
+| 中医智能设备与可穿戴设备 `07-zhineng/03-zhongyi-zhineng-shebei` | `registry-meta-chars` | 源表 12,224 字 → meta 112,960 字（+100,736） |
 | 中医自然语言处理 `07-zhineng/04-zhongyi-ziran-yuyan-chuli` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
-| 中医知识树 `07-zhineng/05-zhongyi-zhishi-tupu` | `manual-source` | registry status=manual：人工整理层，非纯抽取 |
+| 中医知识树 `07-zhineng/05-zhongyi-zhishi-tupu` | `registry-meta-chars`, `manual-source` | 源表 11,351 字 → meta 43,671 字（+32,320）；registry status=manual：人工整理层，非纯抽取 |
 | 中医智能辨证系统 `07-zhineng/06-zhongyi-zhineng-bianzheng` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 医学图像处理与舌诊客观化 `07-zhineng/07-yixue-tuxiang-shezhen` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 脉诊客观化与信号处理 `07-zhineng/08-maizhen-keguanhua` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |

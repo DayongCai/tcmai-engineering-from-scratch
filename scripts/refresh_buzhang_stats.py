@@ -29,14 +29,19 @@ QUO = re.compile(r'^>\s*「', re.M)
 HAN = re.compile(r'[\u4e00-\u9fa5]')
 
 
-def counts(path: str) -> dict:
+def counts(path: str, hanzi_only: bool = False) -> dict:
     s = io.open(path, encoding='utf-8').read()
-    return {'hanzi': len(HAN.findall(s)), 'citations': len(CIT.findall(s)), 'quotes': len(QUO.findall(s))}
+    out = {'hanzi': len(HAN.findall(s))}
+    if not hanzi_only:
+        out['citations'] = len(CIT.findall(s))
+        out['quotes'] = len(QUO.findall(s))
+    return out
 
 
 def main() -> int:
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     check = '--check' in sys.argv
+    hanzi_only = '--hanzi-only' in sys.argv
     if not args:
         print(__doc__)
         return 2
@@ -54,12 +59,15 @@ def main() -> int:
             if not ch.get('file') or not os.path.exists(f):
                 print(f'!! {slug} 第 {ch.get("no")} 章文件不存在，跳过')
                 continue
-            new = counts(f)
-            if ch.get('stats') != new:
+            new = counts(f, hanzi_only=hanzi_only)
+            old = ch.get('stats') or {}
+            merged = dict(old)
+            merged.update(new)
+            if old != merged:
                 changed += 1
                 if check:
-                    print(f'  ~ {slug} 第 {ch.get("no")} 章 {ch.get("stats")} → {new}')
-                ch['stats'] = new
+                    print(f'  ~ {slug} 第 {ch.get("no")} 章 {old} → {merged}')
+                ch['stats'] = merged
         if changed and not check:
             io.open(p, 'w', encoding='utf-8', newline='\n').write(
                 json.dumps(d, ensure_ascii=False, indent=2) + '\n')

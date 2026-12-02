@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 141,
-  "linkedLectures": 2176,
+  "linkedLectures": 2177,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -38584,13 +38584,13 @@
      },
      "textbook": [
       {
-       "no": 11,
-       "title": "中医药通用六快：吃 · 喝 · 拉 · 撒 · 睡 · 警觉安全",
-       "file": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei/11-第11章-中医药通用六快：吃 · 喝 · 拉 · 撒 · 睡 · 警觉安全.md"
+       "no": 7,
+       "title": "信号质量与设备质控",
+       "file": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei/07-第7章-信号质量与设备质控.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "不是替代",
+     "keyword": "不是替",
      "unitEvidence": null
     },
     {
@@ -38647,7 +38647,7 @@
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "「诊法",
+     "keyword": "条件不",
      "unitEvidence": null
     },
     {
@@ -38925,8 +38925,8 @@
    "textbookChapters": 10,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 2,
-   "unlinkedLectures": 4,
+   "linkedLectures": 3,
+   "unlinkedLectures": 3,
    "rows": [
     {
      "lectureNo": 1,
@@ -39004,9 +39004,15 @@
       "no": 5,
       "title": "「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "叶层：章节知识点与病证单元",
+       "file": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu/05-第5章-叶层：章节知识点与病证单元.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "三个名字",
      "unitEvidence": null
     },
     {
@@ -39021,13 +39027,13 @@
      },
      "textbook": [
       {
-       "no": 6,
-       "title": "跨枝经脉：五行与经络、六经",
-       "file": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu/06-第6章-跨枝经脉：五行与经络、六经.md"
+       "no": 1,
+       "title": "绪论——从知识图谱到中医知识树",
+       "file": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu/01-第1章-绪论——从知识图谱到中医知识树.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "「恶寒",
+     "keyword": "只有一",
      "unitEvidence": null
     }
    ]
