@@ -40,6 +40,7 @@ const MODE_LIST = has('--list');
 const MODE_CHECK = has('--check');
 const ONLY = val('--only');
 const ALL = has('--all');
+const FORCE = has('--force');
 
 const TODAY = (() => {
   const d = new Date();
@@ -267,7 +268,7 @@ if (MODE_CHECK) {
 }
 
 if (!ALL && !ONLY) {
-  console.error('用法：--all | --only <id> | --list | --check');
+  console.error('用法：--all | --only <id> | --list | --check   （已含判断层的科目默认跳过，要覆盖加 --force）');
   process.exit(2);
 }
 
@@ -288,6 +289,18 @@ for (const src of targets) {
       continue;
     }
     const dir = path.join(TB, sub.dept, sub.slug);
+    // 已补判断层的课让路：本脚本整篇重写章文件，跑一次就把 N.1–N.5 抹掉
+    // （2026-12-02 面部望诊 101 篇实测：判断层 14.8 万汉字会被整篇覆盖）。
+    // 判据落在磁盘——任一章已含「## N.1」即视为人工改写层，跳过；确要重切加 --force。
+    if (!FORCE && fs.existsSync(abs(dir))) {
+      const judged = fs.readdirSync(abs(dir))
+        .filter((f) => /^\d+-第\d+章.*\.md$/.test(f))
+        .some((f) => fs.readFileSync(abs(path.join(dir, f)), 'utf8').includes('## N.1'));
+      if (judged) {
+        console.log(`  ⤵ ${sub.dept}/${sub.slug} 已有判断层（N.1–N.5），跳过重切（要覆盖加 --force）`);
+        continue;
+      }
+    }
     fs.mkdirSync(abs(dir), { recursive: true });
 
     const chapterFiles = [];
