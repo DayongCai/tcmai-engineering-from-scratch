@@ -21,8 +21,8 @@ test('章号、章名与正文首行一致', () => {
 
 test('正文规模与实测一致（段落、汉字、平均）', () => {
   assert.strictEqual(r.paras, 29, `段落数 ${r.paras}`);
-  assert.strictEqual(r.docHanzi, 3011, `汉字数 ${r.docHanzi}`);
-  assert.strictEqual(r.avgPara, 104, `平均每段 ${r.avgPara}`);
+  assert.strictEqual(r.docHanzi, 3041, `汉字数 ${r.docHanzi}`);
+  assert.strictEqual(r.avgPara, 105, `平均每段 ${r.avgPara}`);
   assert.ok(r.paraHanzi.every((x) => x > 0), '有段落不含汉字');
 });
 
