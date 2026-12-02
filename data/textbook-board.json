@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 42050000,
+    "baseNonWs": 42142244,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 34876129,
-    "nonWs": 42753600,
-    "metaWords": 34886414,
+    "hanzi": 34948996,
+    "nonWs": 42845844,
+    "metaWords": 34881923,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -491,10 +491,10 @@
             "dir": "textbooks/01-zhongyi/07-shanghanlun",
             "exists": true,
             "chapters": 12,
-            "hanzi": 99829,
-            "nonWs": 129165,
-            "metaChapters": 10,
-            "metaWords": 118973,
+            "hanzi": 124942,
+            "nonWs": 162305,
+            "metaChapters": 12,
+            "metaWords": 124942,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -523,8 +523,8 @@
             "order": 7
           },
           "flags": [
-            "meta-disk-mismatch",
-            "registry-disk-chapters"
+            "registry-disk-chapters",
+            "registry-meta-chars"
           ]
         },
         {
@@ -589,10 +589,10 @@
             "dir": "textbooks/01-zhongyi/09-wenbing-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 226359,
-            "nonWs": 274001,
+            "hanzi": 227816,
+            "nonWs": 275481,
             "metaChapters": 12,
-            "metaWords": 226359,
+            "metaWords": 227816,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -899,10 +899,10 @@
             "dir": "textbooks/01-zhongyi/15-zhongyi-gejia-xueshuo",
             "exists": true,
             "chapters": 14,
-            "hanzi": 339016,
-            "nonWs": 403234,
+            "hanzi": 385313,
+            "nonWs": 460858,
             "metaChapters": 14,
-            "metaWords": 397230,
+            "metaWords": 385313,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -929,7 +929,9 @@
             "depth": 3,
             "order": 15
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1668,10 +1670,10 @@
             "dir": "textbooks/01-zhongyi/07-shanghanlun",
             "exists": true,
             "chapters": 12,
-            "hanzi": 99829,
-            "nonWs": 129165,
-            "metaChapters": 10,
-            "metaWords": 118973,
+            "hanzi": 124942,
+            "nonWs": 162305,
+            "metaChapters": 12,
+            "metaWords": 124942,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1700,8 +1702,8 @@
             "order": 7
           },
           "flags": [
-            "meta-disk-mismatch",
-            "registry-disk-chapters"
+            "registry-disk-chapters",
+            "registry-meta-chars"
           ]
         },
         {
@@ -1810,10 +1812,10 @@
             "dir": "textbooks/01-zhongyi/09-wenbing-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 226359,
-            "nonWs": 274001,
+            "hanzi": 227816,
+            "nonWs": 275481,
             "metaChapters": 12,
-            "metaWords": 226359,
+            "metaWords": 227816,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -2073,10 +2075,10 @@
             "dir": "textbooks/01-zhongyi/15-zhongyi-gejia-xueshuo",
             "exists": true,
             "chapters": 14,
-            "hanzi": 339016,
-            "nonWs": 403234,
+            "hanzi": 385313,
+            "nonWs": 460858,
             "metaChapters": 14,
-            "metaWords": 397230,
+            "metaWords": 385313,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -2103,7 +2105,9 @@
             "depth": 3,
             "order": 15
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -3060,14 +3064,14 @@
         "baseChapters": 285,
         "extChapters": 0,
         "hbChapters": 34,
-        "baseNonWs": 9386955,
+        "baseNonWs": 9479199,
         "extNonWs": 0,
         "hbNonWs": 53873,
         "coverageBaseHours": 87.7,
         "textbookHours": 1458,
         "chapters": 319,
-        "hanzi": 7009717,
-        "nonWs": 9440828,
+        "hanzi": 7082584,
+        "nonWs": 9533072,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "1–10",
@@ -23143,10 +23147,10 @@
       "slug": "01-zhongyi/07-shanghanlun",
       "title": "伤寒论",
       "flags": [
-        "meta-disk-mismatch",
-        "registry-disk-chapters"
+        "registry-disk-chapters",
+        "registry-meta-chars"
       ],
-      "detail": "源表 10 章 → 磁盘 12 章（+2）；meta 10 章 ≠ 磁盘 12 章"
+      "detail": "源表 10 章 → 磁盘 12 章（+2）；源表 118,973 字 → meta 124,942 字（+5,969）"
     },
     {
       "slug": "01-zhongyi/09-wenbing-xue",
@@ -23154,7 +23158,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 231,982 字 → meta 226,359 字（-5,623）"
+      "detail": "源表 231,982 字 → meta 227,816 字（-4,166）"
     },
     {
       "slug": "01-zhongyi/10-zhongyi-neike-xue",
@@ -23196,6 +23200,14 @@
         "chapters-short"
       ],
       "detail": "教材 12 章 < 教学计划 27 章"
+    },
+    {
+      "slug": "01-zhongyi/15-zhongyi-gejia-xueshuo",
+      "title": "中医各家学说",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 397,230 字 → meta 385,313 字（-11,917）"
     },
     {
       "slug": "01-zhongyi/16-zhongyi-zhexue-shi",
@@ -23676,7 +23688,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 34876129,
+    "diskHanzi": 34948996,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []
