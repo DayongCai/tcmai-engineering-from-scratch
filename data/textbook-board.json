@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 42142244,
+    "baseNonWs": 42278105,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 34948996,
-    "nonWs": 42845844,
-    "metaWords": 34881923,
+    "hanzi": 35059450,
+    "nonWs": 42981705,
+    "metaWords": 34900176,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -5869,10 +5869,10 @@
             "dir": "textbooks/03-zhenjiu/05-tuina-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 205101,
-            "nonWs": 241550,
+            "hanzi": 232665,
+            "nonWs": 276139,
             "metaChapters": 12,
-            "metaWords": 236476,
+            "metaWords": 232665,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -5899,7 +5899,9 @@
             "depth": 3,
             "order": 8
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -5919,10 +5921,10 @@
             "dir": "textbooks/03-zhenjiu/06-tuina-shoufa-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 258260,
-            "nonWs": 299600,
+            "hanzi": 289453,
+            "nonWs": 337945,
             "metaChapters": 12,
-            "metaWords": 294823,
+            "metaWords": 289453,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -5948,7 +5950,9 @@
             "depth": 2,
             "order": 6
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -6115,10 +6119,10 @@
             "dir": "textbooks/03-zhenjiu/10-shiyan-zhenjiu-xue",
             "exists": true,
             "chapters": 13,
-            "hanzi": 208671,
-            "nonWs": 234884,
+            "hanzi": 246124,
+            "nonWs": 281411,
             "metaChapters": 13,
-            "metaWords": 229401,
+            "metaWords": 246124,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -6145,7 +6149,9 @@
             "depth": 5,
             "order": 14
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -6497,10 +6503,10 @@
             "dir": "textbooks/03-zhenjiu/18-tuina-gongfa-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 108360,
-            "nonWs": 130906,
+            "hanzi": 122604,
+            "nonWs": 147306,
             "metaChapters": 12,
-            "metaWords": 111893,
+            "metaWords": 122604,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -6526,7 +6532,9 @@
             "depth": 2,
             "order": 5
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -6943,10 +6951,10 @@
             "dir": "textbooks/03-zhenjiu/18-tuina-gongfa-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 108360,
-            "nonWs": 130906,
+            "hanzi": 122604,
+            "nonWs": 147306,
             "metaChapters": 12,
-            "metaWords": 111893,
+            "metaWords": 122604,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -6972,7 +6980,9 @@
             "depth": 2,
             "order": 5
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -6992,10 +7002,10 @@
             "dir": "textbooks/03-zhenjiu/06-tuina-shoufa-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 258260,
-            "nonWs": 299600,
+            "hanzi": 289453,
+            "nonWs": 337945,
             "metaChapters": 12,
-            "metaWords": 294823,
+            "metaWords": 289453,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -7021,7 +7031,9 @@
             "depth": 2,
             "order": 6
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -7090,10 +7102,10 @@
             "dir": "textbooks/03-zhenjiu/05-tuina-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 205101,
-            "nonWs": 241550,
+            "hanzi": 232665,
+            "nonWs": 276139,
             "metaChapters": 12,
-            "metaWords": 236476,
+            "metaWords": 232665,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -7120,7 +7132,9 @@
             "depth": 3,
             "order": 8
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -7386,10 +7400,10 @@
             "dir": "textbooks/03-zhenjiu/10-shiyan-zhenjiu-xue",
             "exists": true,
             "chapters": 13,
-            "hanzi": 208671,
-            "nonWs": 234884,
+            "hanzi": 246124,
+            "nonWs": 281411,
             "metaChapters": 13,
-            "metaWords": 229401,
+            "metaWords": 246124,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -7416,7 +7430,9 @@
             "depth": 5,
             "order": 14
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -8303,14 +8319,14 @@
         "baseChapters": 248,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 3612696,
+        "baseNonWs": 3748557,
         "extNonWs": 0,
         "hbNonWs": 23789,
         "coverageBaseHours": 87,
         "textbookHours": 1386,
         "chapters": 260,
-        "hanzi": 2945389,
-        "nonWs": 3636485,
+        "hanzi": 3055843,
+        "nonWs": 3772346,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "2–10",
@@ -23322,6 +23338,22 @@
       "detail": "源表 129,572 字 → meta 150,463 字（+20,891）"
     },
     {
+      "slug": "03-zhenjiu/05-tuina-xue",
+      "title": "推拿学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 236,476 字 → meta 232,665 字（-3,811）"
+    },
+    {
+      "slug": "03-zhenjiu/06-tuina-shoufa-xue",
+      "title": "推拿手法学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 294,823 字 → meta 289,453 字（-5,370）"
+    },
+    {
       "slug": "03-zhenjiu/08-zhenjiu-zhiliao-xue",
       "title": "针灸治疗学",
       "flags": [
@@ -23336,6 +23368,14 @@
         "meta-disk-mismatch"
       ],
       "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "03-zhenjiu/10-shiyan-zhenjiu-xue",
+      "title": "实验针灸学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 229,401 字 → meta 246,124 字（+16,723）"
     },
     {
       "slug": "03-zhenjiu/11-wuli-zhiliao",
@@ -23376,6 +23416,14 @@
         "meta-disk-mismatch"
       ],
       "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "03-zhenjiu/18-tuina-gongfa-xue",
+      "title": "推拿功法学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 111,893 字 → meta 122,604 字（+10,711）"
     },
     {
       "slug": "04-gushang/01-zhongyi-yundong-xue",
@@ -23688,7 +23736,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 34948996,
+    "diskHanzi": 35059450,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []

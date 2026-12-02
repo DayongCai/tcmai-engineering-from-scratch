@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2191,
+  "linkedLectures": 2193,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -16700,8 +16700,8 @@
    "textbookChapters": 12,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 3,
-   "unlinkedLectures": 5,
+   "linkedLectures": 4,
+   "unlinkedLectures": 4,
    "rows": [
     {
      "lectureNo": 1,
@@ -16749,9 +16749,15 @@
       "no": 3,
       "title": "同一个「推」字，在两类手法里是两个动作"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "摆动类手法",
+       "file": "textbooks/03-zhenjiu/06-tuina-shoufa-xue/05-第5章-摆动类手法.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "同一个",
      "unitEvidence": null
     },
     {
@@ -17472,8 +17478,8 @@
    "textbookChapters": 13,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 5,
-   "unlinkedLectures": 6,
+   "linkedLectures": 6,
+   "unlinkedLectures": 5,
    "rows": [
     {
      "lectureNo": 1,
@@ -17620,9 +17626,15 @@
       "no": 8,
       "title": "三个系统共用一条判读纪律，比各自记住一串指标更有用"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "针灸对循环、呼吸、消化系统的调节",
+       "file": "textbooks/03-zhenjiu/10-shiyan-zhenjiu-xue/08-第8章-针灸对循环、呼吸、消化系统的调节.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "三个系统",
      "unitEvidence": null
     },
     {
