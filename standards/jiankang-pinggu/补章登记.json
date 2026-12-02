@@ -17,8 +17,8 @@
       "teachingTitle": "四域适应框架与「从容长寿」基线",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1818,
-        "citations": 6,
+        "hanzi": 4973,
+        "citations": 7,
         "quotes": 1
       },
       "bases": [
@@ -42,8 +42,8 @@
       "teachingTitle": "生理适应能力：生命体征与一般状态的判读",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1837,
-        "citations": 3,
+        "hanzi": 5094,
+        "citations": 5,
         "quotes": 1
       },
       "bases": [
@@ -67,7 +67,7 @@
       "teachingTitle": "心理适应能力：尊严、自主与情绪的判读",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1861,
+        "hanzi": 5089,
         "citations": 2,
         "quotes": 1
       },
@@ -92,8 +92,8 @@
       "teachingTitle": "社会适应能力：角色、家庭与支持的判读",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1875,
-        "citations": 3,
+        "hanzi": 5169,
+        "citations": 4,
         "quotes": 1
       },
       "bases": [
@@ -117,7 +117,7 @@
       "teachingTitle": "环境生态适应能力：场所、季节与可达性的判读",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1837,
+        "hanzi": 4774,
         "citations": 3,
         "quotes": 1
       },
@@ -142,8 +142,8 @@
       "teachingTitle": "四域整合判断与量表的使用",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1832,
-        "citations": 4,
+        "hanzi": 4538,
+        "citations": 9,
         "quotes": 1
       },
       "bases": [
@@ -167,7 +167,7 @@
       "teachingTitle": "评估结果的记录与沟通",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1917,
+        "hanzi": 4473,
         "citations": 5,
         "quotes": 1
       },
@@ -192,7 +192,7 @@
       "teachingTitle": "评估偏差、过度检查与质量治理",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1900,
+        "hanzi": 4794,
         "citations": 4,
         "quotes": 1
       },
@@ -212,5 +212,5 @@
     }
   ],
   "planned": [],
-  "note": "8 章已全部写完（2026-11-16）。社会域与环境域无国际量表入库，评估用结构化问诊与 CDC 清单，已在正文标注为本项目做法。"
+  "note": "8 章已全部写完（2026-11-16）。社会域与环境域无国际量表入库，评估用结构化问诊与 CDC 清单，已在正文标注为本项目做法。 2026-12-02：教材章按「薄章加厚」扩写，stats 已按磁盘实测逐条复算（hanzi/citations/quotes 口径与 2026-11-16 首次登记一致）。"
 }

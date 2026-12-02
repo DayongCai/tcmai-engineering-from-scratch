@@ -16,7 +16,7 @@
       "teachingTitle": "毒理学的对象：剂量、分级与安全窗",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1908,
+        "hanzi": 5155,
         "citations": 4,
         "quotes": 1
       },
@@ -41,8 +41,8 @@
       "teachingTitle": "毒性物质基础：成分类型与矿物药",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 2011,
-        "citations": 6,
+        "hanzi": 4902,
+        "citations": 0,
         "quotes": 1
       },
       "bases": [
@@ -66,7 +66,7 @@
       "teachingTitle": "肝毒性：为什么肝最先受损",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1955,
+        "hanzi": 4712,
         "citations": 7,
         "quotes": 1
       },
@@ -91,7 +91,7 @@
       "teachingTitle": "肾毒性：马兜铃酸的教训",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1928,
+        "hanzi": 4492,
         "citations": 8,
         "quotes": 1
       },
@@ -116,8 +116,8 @@
       "teachingTitle": "心与神经毒性：乌头碱的半小时",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1879,
-        "citations": 10,
+        "hanzi": 4663,
+        "citations": 11,
         "quotes": 1
       },
       "bases": [
@@ -141,9 +141,9 @@
       "teachingTitle": "生殖与遗传毒性：妊娠禁忌的分级",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1911,
-        "citations": 8,
-        "quotes": 1
+        "hanzi": 5182,
+        "citations": 14,
+        "quotes": 7
       },
       "bases": [
         {
@@ -166,9 +166,9 @@
       "teachingTitle": "配伍与炮制减毒：十八反十九畏怎么读",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1810,
-        "citations": 13,
-        "quotes": 1
+        "hanzi": 4592,
+        "citations": 17,
+        "quotes": 4
       },
       "bases": [
         {
@@ -191,9 +191,9 @@
       "teachingTitle": "不良反应监测与安全边界",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1917,
-        "citations": 5,
-        "quotes": 1
+        "hanzi": 4655,
+        "citations": 0,
+        "quotes": 3
       },
       "bases": [
         {
@@ -216,9 +216,9 @@
       "teachingTitle": "毒理实验与安全评价：LD50、亚慢性、遗传毒性与 GLP",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1955,
-        "citations": 8,
-        "quotes": 1
+        "hanzi": 4534,
+        "citations": 10,
+        "quotes": 5
       },
       "bases": [
         {
@@ -241,9 +241,9 @@
       "teachingTitle": "致癌性与长期暴露：从「中毒」到「肿瘤」的终点",
       "layer": "本库撰写层",
       "stats": {
-        "hanzi": 1820,
-        "citations": 6,
-        "quotes": 1
+        "hanzi": 4429,
+        "citations": 10,
+        "quotes": 5
       },
       "bases": [
         {
@@ -261,5 +261,5 @@
     }
   ],
   "planned": [],
-  "note": "10 章已全部写完（2026-11-16）。机制章（3/4/5/7）依据的是第四批补源的文本快照；条文条号为本库按摘句顺序编的序号，非原文条号，已在 sources.note 注明。"
+  "note": "10 章已全部写完（2026-11-16）。机制章（3/4/5/7）依据的是第四批补源的文本快照；条文条号为本库按摘句顺序编的序号，非原文条号，已在 sources.note 注明。 2026-12-02：教材章按「薄章加厚」扩写，stats 已按磁盘实测逐条复算（hanzi/citations/quotes 口径与 2026-11-16 首次登记一致）。"
 }

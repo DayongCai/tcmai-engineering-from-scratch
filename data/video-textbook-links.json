@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 141,
-  "linkedLectures": 2167,
+  "linkedLectures": 2173,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -857,8 +857,8 @@
    "textbookChapters": 14,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 4,
-   "unlinkedLectures": 8,
+   "linkedLectures": 8,
+   "unlinkedLectures": 4,
    "rows": [
     {
      "lectureNo": 1,
@@ -915,9 +915,15 @@
       "no": 4,
       "title": "闻诊：一半内容（嗅）没有量表，所以它只有 855 字"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "望诊",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/02-第2章-望诊.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "没有量",
      "unitEvidence": null
     },
     {
@@ -930,9 +936,15 @@
       "no": 5,
       "title": "问诊：标题写「十问歌」，实际只列了八节"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 14,
+       "title": "AI时代诊断学教学平台与评价",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/14-第14章-AI时代诊断学教学平台与评价.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "实际只",
      "unitEvidence": null
     },
     {
@@ -1004,9 +1016,9 @@
      },
      "textbook": [
       {
-       "no": 13,
-       "title": "诊断思路与病案",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/13-第13章-诊断思路与病案.md"
+       "no": 8,
+       "title": "脏腑辨证",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/08-第8章-脏腑辨证.md"
       }
      ],
      "linkedBy": "keyword",
@@ -1023,9 +1035,15 @@
       "no": 10,
       "title": "六经与卫气营血：三套坐标，13 个节点，1,767 字"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 13,
+       "title": "诊断思路与病案",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/13-第13章-诊断思路与病案.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "六经与",
      "unitEvidence": null
     },
     {
@@ -1059,9 +1077,15 @@
       "no": 12,
       "title": "诊断推理的误差来源：教材给了四条来源，没给一个百分比"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "问诊",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/04-第4章-问诊.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "教材给",
      "unitEvidence": null
     }
    ]
@@ -42251,8 +42275,8 @@
    "textbookChapters": 101,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 2,
-   "unlinkedLectures": 6,
+   "linkedLectures": 4,
+   "unlinkedLectures": 4,
    "rows": [
     {
      "lectureNo": 1,
@@ -42264,9 +42288,15 @@
       "no": 1,
       "title": "明堂：望诊的第一件事不是看颜色，是立坐标"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "诊法常以平旦",
+       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/01-第1章-诊法常以平旦.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "望诊的第一",
      "unitEvidence": null
     },
     {
@@ -42281,13 +42311,13 @@
      },
      "textbook": [
       {
-       "no": 53,
-       "title": "诊口形容条目",
-       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/53-第53章-诊口形容条目.md"
+       "no": 22,
+       "title": "色以润泽为本",
+       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/22-第22章-色以润泽为本.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "不能合",
+     "keyword": "气与色",
      "unitEvidence": null
     },
     {
@@ -42317,9 +42347,9 @@
      },
      "textbook": [
       {
-       "no": 5,
-       "title": "面貌分应脏腑",
-       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/05-第5章-面貌分应脏腑.md"
+       "no": 61,
+       "title": "诊鼻形容条目",
+       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/61-第61章-诊鼻形容条目.md"
       }
      ],
      "linkedBy": "keyword",
@@ -42336,9 +42366,15 @@
       "no": 5,
       "title": "唇：最饱和的那块颜色，恰恰不该拿来测"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 34,
+       "title": "青色主病条目",
+       "file": "textbooks/08-wuguan/03-zhongyi-mianbu-wangzhen/34-第34章-青色主病条目.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "恰恰不",
      "unitEvidence": null
     },
     {
