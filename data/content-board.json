@@ -17,8 +17,8 @@
   "chaptersPct": 100,
   "textbookSubjects": 189,
   "textbookChapters": 2454,
-  "hanzi": 36576325,
-  "nonWs": 44850095,
+  "hanzi": 36666654,
+  "nonWs": 44957106,
   "syndromes": 97,
   "syndromeUnits": 104,
   "shanghanTiao": 398,
@@ -181,7 +181,7 @@
    "chaptersTarget": 291,
    "chaptersBuilt": 291,
    "textbookSubjects": 23,
-   "hanzi": 7082685,
+   "hanzi": 7126704,
    "thin": 4,
    "noBook": 0,
    "videos": 24
@@ -220,7 +220,7 @@
    "chaptersTarget": 150,
    "chaptersBuilt": 150,
    "textbookSubjects": 17,
-   "hanzi": 1215903,
+   "hanzi": 1239247,
    "thin": 12,
    "noBook": 0,
    "videos": 0
@@ -246,7 +246,7 @@
    "chaptersTarget": 292,
    "chaptersBuilt": 292,
    "textbookSubjects": 26,
-   "hanzi": 5529126,
+   "hanzi": 5552092,
    "thin": 9,
    "noBook": 0,
    "videos": 0

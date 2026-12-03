@@ -1465,6 +1465,39 @@ def render_appendix_e(struct, tensor):
 
 # ─────────────────────────── 7. 渲染：课程层（12 章 = 12 门） ───────────────────────────
 
+DISCLAIM_TEXT = "> **免责**：本章为教学整理，不构成诊断或治疗建议；具体处置须由具备资质的人员依规范作出。"
+
+_JUDGMENT = {}
+
+
+def load_judgment():
+    """判断层（N.1–N.5 + 思考题）。这门课的教材由本脚本独占生成，所以判断层不能走
+    apply_rewrite_block 注入，只能在生成时追加；数据仍旧取自 standards/zhenghou/rewrite-plan.json。"""
+    p = os.path.join(ROOT, "standards", "zhenghou", "rewrite-plan.json")
+    if not os.path.exists(p):
+        return {}
+    plan = json.load(open(p, encoding="utf-8"))
+    return {int(c["n"]): c for c in plan.get("chapters", []) if c.get("n")}
+
+
+def append_judgment(n, text):
+    ch = _JUDGMENT.get(int(n))
+    if not ch:
+        return text
+    L = [text.rstrip(), "", "## N.1 概念与出处", "",
+         "底本：《中医证候学》第 %d 章。正文由 `scripts/build_zhenghou_cidian.py` 依证候辞典生成，"
+         "本节只补判断层，不改正文。" % int(n), "",
+         "## N.2 为什么可以这样翻译", "", (ch.get("n2") or "").strip(), "",
+         "## N.3 这个翻译丢掉了什么", "", (ch.get("n3") or "").strip(), "",
+         "## N.4 与相邻学科的接口", "", (ch.get("n4") or "").strip(), "",
+         "## N.5 争议与本项目立场", "", (ch.get("n5") or "").strip(), "",
+         DISCLAIM_TEXT, "", "## 思考题", ""]
+    for i, q in enumerate(ch.get("check") or [], 1):
+        L.append("%d. %s" % (i, q))
+    L.append("")
+    return "\n".join(L)
+
+
 def chapter_slug(m):
     return "%02d-%s-men" % (m["n"], PINYIN[m["code"]])
 
@@ -2470,9 +2503,11 @@ def main():
 
     index_all(struct)
     out.append((os.path.join(TB, "00-凡例与使用.md"), render_vol0(struct, tensor, men)))
+    _JUDGMENT.clear()
+    _JUDGMENT.update(load_judgment())
     for m in men:
         out.append((os.path.join(TB, "%02d-第%d章-%s.md" % (m["n"], m["n"], SLUG_ZH[m["code"]])),
-                    render_men(m, tm1names)))
+                    append_judgment(m["n"], render_men(m, tm1names))))
     out.append((os.path.join(TB, "附录A-位性态总表.md"), render_appendix_a(struct, tensor, men)))
     out.append((os.path.join(TB, "附录B-ICD11命名原则对照.md"), render_appendix_b(struct, tensor, men, tm1names)))
     out.append((os.path.join(TB, "附录C-数据与接口.md"), render_appendix_c(struct, tensor)))

@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**69 门 / 1112 章**
-- 待写：**31 门 / 523 章 / 1046 段**（预计 **136.0 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**73 门 / 1165 章**
+- 待写：**27 门 / 470 章 / 940 段**（预计 **122.2 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -18,21 +18,19 @@
 
 | 系 | 门 | 章 | 缺口段 | 预计汉字 |
 |---|--:|--:|--:|--:|
-| 01-zhongyi | 3 | 48 | 96 | 12.5 万 |
+| 01-zhongyi | 1 | 24 | 48 | 6.2 万 |
 | 02-zhongyao | 5 | 71 | 142 | 18.5 万 |
-| 04-gushang | 3 | 39 | 78 | 10.1 万 |
-| 06-guanli | 10 | 180 | 360 | 46.8 万 |
+| 04-gushang | 2 | 28 | 56 | 7.3 万 |
+| 06-guanli | 9 | 162 | 324 | 42.1 万 |
 | 07-zhineng | 3 | 76 | 152 | 19.8 万 |
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
 | 09-jichu | 5 | 85 | 170 | 22.1 万 |
 
-## 01-zhongyi（3 门 / 48 章 / 96 段 / 约 12.5 万汉字）
+## 01-zhongyi（1 门 / 24 章 / 48 段 / 约 6.2 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
 | 金匮要略（08-jingui-yaolue） | `standards/jingui` | 24 | — | 48 | 6.24 万 | 薄 · n2 中位 454 |
-| 医古文（02-yi-gu-wen） | `standards/yiguwen` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 589 |
-| 中医证候学（14-zhongyi-zhenghou-xue） | `standards/zhenghou` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 411 |
 
 ## 02-zhongyao（5 门 / 71 章 / 142 段 / 约 18.5 万汉字）
 
@@ -44,21 +42,19 @@
 | 中药药剂学（09-zhongyao-yaoji-xue） | `standards/zhongyao-yaoji` | 12 | — | 24 | 3.12 万 | 草稿 0/12 N.3 |
 | 中药资源学（04-zhongyao-ziyuan-xue） | `standards/zhongyao-ziyuan` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
 
-## 04-gushang（3 门 / 39 章 / 78 段 / 约 10.1 万汉字）
+## 04-gushang（2 门 / 28 章 / 56 段 / 约 7.3 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
 | 中医正骨学（06-zhongyi-zhenggu-xue） | `standards/zhenggu` | 15 | — | 30 | 3.90 万 | 草稿 15/15 N.3 |
 | 骨科影像诊断学（09-guke-yingxiang-zhenduan） | `standards/gushang-yingxiang` | 13 | — | 26 | 3.38 万 | 草稿 13/13 N.3 |
-| 中医骨伤科学基础（03-gushang-kexue-jichu） | `standards/gushang-jichu` | 11 | — | 22 | 2.86 万 | 薄 · n2 中位 246 |
 
-## 06-guanli（10 门 / 180 章 / 360 段 / 约 46.8 万汉字）
+## 06-guanli（9 门 / 162 章 / 324 段 / 约 42.1 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
 | 医疗保险与卫生经济（09-yiliao-baoxian-jingji） | `standards/09-yiliao-baoxian-jingji` | 18 | — | 36 | 4.68 万 | 草稿 8/18 N.3 |
 | 医学信息管理（10-yixue-xinxi-guanli） | `standards/10-yixue-xinxi-guanli` | 18 | — | 36 | 4.68 万 | 草稿 8/18 N.3 |
-| 公共管理学（16-gonggong-guanli-xue） | `standards/16-gonggong-guanli-xue` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 357 |
 | 管理学基础（17-guanli-xue-jichu） | `standards/17-guanli-xue-jichu` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 | 管理心理学（18-guanli-xinli-xue） | `standards/18-guanli-xinli-xue` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 | 社会医学（19-shehui-yixue） | `standards/19-shehui-yixue` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |

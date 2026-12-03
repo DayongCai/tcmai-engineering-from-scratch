@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2207,
+  "linkedLectures": 2213,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -7693,8 +7693,8 @@
    "textbookChapters": 12,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 13,
-   "unlinkedLectures": 14,
+   "linkedLectures": 17,
+   "unlinkedLectures": 10,
    "rows": [
     {
      "lectureNo": 1,
@@ -7706,9 +7706,15 @@
       "no": 1,
       "title": "病是全程、证是阶段、候是当下的一步，三级混称一次就丢一层"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "风证门",
+       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/01-第1章-风证门.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "病是全程",
      "unitEvidence": null
     },
     {
@@ -7796,9 +7802,15 @@
       "no": 7,
       "title": "内生九因没有季节可依，只能靠病机形态认"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "暑证门",
+       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/03-第3章-暑证门.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "只能靠",
      "unitEvidence": null
     },
     {
@@ -7841,9 +7853,15 @@
       "no": 10,
       "title": "证名只是标帜，治法定的是隐性的那一半"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "寒证门",
+       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/02-第2章-寒证门.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "证名只",
      "unitEvidence": null
     },
     {
@@ -7888,13 +7906,13 @@
      },
      "textbook": [
       {
-       "no": 1,
-       "title": "风证门",
-       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/01-第1章-风证门.md"
+       "no": 11,
+       "title": "食证门",
+       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/11-第11章-食证门.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "风证门",
+     "keyword": "判据词",
      "unitEvidence": null
     },
     {
@@ -7957,7 +7975,7 @@
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "湿证门",
+     "keyword": "湿热一",
      "unitEvidence": null
     },
     {
@@ -7993,9 +8011,9 @@
      },
      "textbook": [
       {
-       "no": 1,
-       "title": "风证门",
-       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/01-第1章-风证门.md"
+       "no": 5,
+       "title": "燥证门",
+       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/05-第5章-燥证门.md"
       }
      ],
      "linkedBy": "keyword",
@@ -8035,13 +8053,13 @@
      },
      "textbook": [
       {
-       "no": 8,
-       "title": "瘀证门",
-       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/08-第8章-瘀证门.md"
+       "no": 5,
+       "title": "燥证门",
+       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/05-第5章-燥证门.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "瘀证门",
+     "keyword": "判据是",
      "unitEvidence": null
     },
     {
@@ -8056,13 +8074,13 @@
      },
      "textbook": [
       {
-       "no": 9,
-       "title": "痰证门",
-       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/09-第9章-痰证门.md"
+       "no": 5,
+       "title": "燥证门",
+       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/05-第5章-燥证门.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "痰证门",
+     "keyword": "判据是",
      "unitEvidence": null
     },
     {
@@ -8119,9 +8137,9 @@
      },
      "textbook": [
       {
-       "no": 12,
-       "title": "虚证门",
-       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/12-第12章-虚证门.md"
+       "no": 7,
+       "title": "气证门",
+       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/07-第7章-气证门.md"
       }
      ],
      "linkedBy": "keyword",
@@ -8140,13 +8158,13 @@
      },
      "textbook": [
       {
-       "no": 6,
-       "title": "火证门",
-       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/06-第6章-火证门.md"
+       "no": 1,
+       "title": "风证门",
+       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/01-第1章-风证门.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "单位病",
+     "keyword": "合法格",
      "unitEvidence": null
     },
     {
@@ -8159,9 +8177,15 @@
       "no": 26,
       "title": "危候与顺逆：词面判据能做与不能做的事"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "风证门",
+       "file": "textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/01-第1章-风证门.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "词面判据",
      "unitEvidence": null
     },
     {
@@ -21069,8 +21093,8 @@
    "textbookChapters": 11,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 7,
-   "unlinkedLectures": 3,
+   "linkedLectures": 9,
+   "unlinkedLectures": 1,
    "rows": [
     {
      "lectureNo": 1,
@@ -21097,9 +21121,15 @@
       "no": 2,
       "title": "影像能看见骨折线，看不见病人是怎么伤的"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "内伤",
+       "file": "textbooks/04-gushang/03-gushang-kexue-jichu/09-第9章-内伤.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "看不见",
      "unitEvidence": null
     },
     {
@@ -21198,9 +21228,9 @@
      },
      "textbook": [
       {
-       "no": 6,
-       "title": "骨折",
-       "file": "textbooks/04-gushang/03-gushang-kexue-jichu/06-第6章-骨折.md"
+       "no": 7,
+       "title": "脱位",
+       "file": "textbooks/04-gushang/03-gushang-kexue-jichu/07-第7章-脱位.md"
       }
      ],
      "linkedBy": "keyword",
@@ -21238,9 +21268,15 @@
       "no": 9,
       "title": "内伤看不见伤口，骨病不总是外伤"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "内伤",
+       "file": "textbooks/04-gushang/03-gushang-kexue-jichu/09-第9章-内伤.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "内伤看不见伤口",
      "unitEvidence": null
     },
     {
