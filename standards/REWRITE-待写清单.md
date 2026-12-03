@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**51 门 / 799 章**
-- 待写：**49 门 / 836 章 / 1672 段**（预计 **217.4 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**54 门 / 841 章**
+- 待写：**46 门 / 794 章 / 1588 段**（预计 **206.4 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -19,10 +19,9 @@
 | 系 | 门 | 章 | 缺口段 | 预计汉字 |
 |---|--:|--:|--:|--:|
 | 01-zhongyi | 3 | 48 | 96 | 12.5 万 |
-| 02-zhongyao | 12 | 173 | 346 | 45.0 万 |
+| 02-zhongyao | 10 | 149 | 298 | 38.7 万 |
 | 03-zhenjiu | 3 | 52 | 104 | 13.5 万 |
 | 04-gushang | 3 | 39 | 78 | 10.1 万 |
-| 05-huli | 1 | 18 | 36 | 4.7 万 |
 | 06-guanli | 10 | 180 | 360 | 46.8 万 |
 | 07-zhineng | 3 | 76 | 152 | 19.8 万 |
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
@@ -36,7 +35,7 @@
 | 医古文（02-yi-gu-wen） | `standards/yiguwen` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 589 |
 | 中医证候学（14-zhongyi-zhenghou-xue） | `standards/zhenghou` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 411 |
 
-## 02-zhongyao（12 门 / 173 章 / 346 段 / 约 45.0 万汉字）
+## 02-zhongyao（10 门 / 149 章 / 298 段 / 约 38.7 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
@@ -47,10 +46,8 @@
 | 药用植物学（02-yaoyong-zhiwu-xue） | `standards/yaoyong-zhiwu-xue` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
 | 中药分析学（10-zhongyao-fenxi-xue） | `standards/zhongyao-fenxi` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 258 |
 | 中药化学（06-zhongyao-huaxue） | `standards/zhongyao-huaxue` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 226 |
-| 中药鉴定学（05-zhongyao-jianding-xue） | `standards/zhongyao-jianding` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 222 |
 | 中药炮制学（08-zhongyao-paozhi-xue） | `standards/zhongyao-paozhi` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 239 |
 | 中药药剂学（09-zhongyao-yaoji-xue） | `standards/zhongyao-yaoji` | 12 | — | 24 | 3.12 万 | 草稿 0/12 N.3 |
-| 中药药理学（07-zhongyao-yaoli-xue） | `standards/zhongyao-yaoli` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 223 |
 | 中药资源学（04-zhongyao-ziyuan-xue） | `standards/zhongyao-ziyuan` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
 
 ## 03-zhenjiu（3 门 / 52 章 / 104 段 / 约 13.5 万汉字）
@@ -68,12 +65,6 @@
 | 中医正骨学（06-zhongyi-zhenggu-xue） | `standards/zhenggu` | 15 | — | 30 | 3.90 万 | 草稿 15/15 N.3 |
 | 骨科影像诊断学（09-guke-yingxiang-zhenduan） | `standards/gushang-yingxiang` | 13 | — | 26 | 3.38 万 | 草稿 13/13 N.3 |
 | 中医骨伤科学基础（03-gushang-kexue-jichu） | `standards/gushang-jichu` | 11 | — | 22 | 2.86 万 | 薄 · n2 中位 246 |
-
-## 05-huli（1 门 / 18 章 / 36 段 / 约 4.7 万汉字）
-
-| 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
-|---|---|--:|--:|--:|--:|---|
-| 内科护理学（07-neike-huli-xue） | `standards/neike-huli` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 579 |
 
 ## 06-guanli（10 门 / 180 章 / 360 段 / 约 46.8 万汉字）
 

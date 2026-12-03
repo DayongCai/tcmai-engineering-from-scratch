@@ -10,7 +10,7 @@
   "units": 18544,
   "withVideo": 189,
   "lectures": 2447,
-  "linkedLectures": 2207,
+  "linkedLectures": 2206,
   "videoHours": 367.3,
   "textbookBase": 150,
   "external": 3,
@@ -48,7 +48,7 @@
    "units": 1239,
    "withVideo": 21,
    "lectures": 235,
-   "linked": 204,
+   "linked": 203,
    "textbookBase": 12,
    "external": 1,
    "derived": 5,
@@ -731,10 +731,10 @@
    "单元汉字": 155909,
    "视频讲数": 10,
    "视频时长秒": 5341.2,
-   "对齐讲数": 6,
-   "未对齐讲数": 4,
+   "对齐讲数": 5,
+   "未对齐讲数": 5,
    "链条状态": "待补",
-   "问题": "视频 4 讲未对齐教材"
+   "问题": "视频 5 讲未对齐教材"
   },
   {
    "院系": "中药系",

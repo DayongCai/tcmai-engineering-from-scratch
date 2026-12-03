@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2207,
+  "linkedLectures": 2206,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -11508,8 +11508,8 @@
    "textbookChapters": 12,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 6,
-   "unlinkedLectures": 4,
+   "linkedLectures": 5,
+   "unlinkedLectures": 5,
    "rows": [
     {
      "lectureNo": 1,
@@ -11572,15 +11572,9 @@
       "no": 4,
       "title": "显微报告里没有标定值，就等于没有数字"
      },
-     "textbook": [
-      {
-       "no": 11,
-       "title": "茎木皮叶花果实种子类药材鉴定",
-       "file": "textbooks/02-zhongyao/05-zhongyao-jianding-xue/11-第11章-茎木皮叶花果实种子类药材鉴定.md"
-      }
-     ],
-     "linkedBy": "keyword",
-     "keyword": "就等于",
+     "textbook": [],
+     "linkedBy": null,
+     "keyword": null,
      "unitEvidence": null
     },
     {
@@ -12093,15 +12087,9 @@
       "no": 7,
       "title": "痰与神都没有化验单，这一章只能靠替代终点说话"
      },
-     "textbook": [
-      {
-       "no": 12,
-       "title": "收涩药·其他类中药与现代研究",
-       "file": "textbooks/02-zhongyao/07-zhongyao-yaoli-xue/12-第12章-收涩药·其他类中药与现代研究.md"
-      }
-     ],
-     "linkedBy": "keyword",
-     "keyword": "这一章",
+     "textbook": [],
+     "linkedBy": null,
+     "keyword": null,
      "unitEvidence": null
     },
     {
@@ -12135,9 +12123,15 @@
       "no": 9,
       "title": "配伍改的不是药效的强弱，是有效成分进到血里的量"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "活血化瘀药",
+       "file": "textbooks/02-zhongyao/07-zhongyao-yaoli-xue/09-第9章-活血化瘀药.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "配伍改",
      "unitEvidence": null
     },
     {
@@ -12167,13 +12161,13 @@
      },
      "textbook": [
       {
-       "no": 11,
-       "title": "补虚药",
-       "file": "textbooks/02-zhongyao/07-zhongyao-yaoli-xue/11-第11章-补虚药.md"
+       "no": 1,
+       "title": "绪论",
+       "file": "textbooks/02-zhongyao/07-zhongyao-yaoli-xue/01-第1章-绪论.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "一条药理",
+     "keyword": "一条药",
      "unitEvidence": null
     }
    ]
