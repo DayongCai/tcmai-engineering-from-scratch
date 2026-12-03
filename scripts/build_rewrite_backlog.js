@@ -42,9 +42,14 @@ for (const d of fs.readdirSync(STD)) {
   // ③ 已经注入了、但判断层只是「过门线」的课：n2 每章 200–600 汉字，
   // 读起来像三条结论而不是一节判断。这类课时报表会算「已完工」，
   // 但拿它当判断层是自欺，所以单列一档，按每章补 n2+n5 计。
+  // hand 属主：教材由 build_textbook_from_units 从 standards/<dir>/textbook-hand.json 生成，
+  // 判断层不在 plan 里。这类课的 plan 可能是空的（甚至是后补的），不能按 plan 判「待写」。
+  const handP = [path.join(STD, d, 'textbook-hand.json'), path.join(STD, plan.subject || '', 'textbook-hand.json')]
+    .some((x) => fs.existsSync(x));
   const n2s = chs.map((c) => hanzi(c.n2)).filter((x) => x > 0).sort((a, b) => a - b);
   const n2med = n2s.length ? n2s[Math.floor(n2s.length / 2)] : 0;
   let thin = false;
+  if (handP) need = 0;
   if (need === 0 && n2med > 0 && n2med < 650) { thin = true; need = chs.length * 2; }
   rows.push({
     dept: plan.dept || '', dir: d, book: plan.book || plan.subject || d,
