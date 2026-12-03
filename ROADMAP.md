@@ -359,10 +359,10 @@
 | 03 | [中医骨伤科学基础](departments/04-gushang/03-gushang-kexue-jichu/) | 5 | Core | 72 | 10/10 | 0 | 350831 字 | ✅ |
 | 04 | [创伤急救学](departments/04-gushang/04-chuangshang-jijiu-xue/) | 5 | Clinic | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 05 | [运动医学与损伤防护](departments/04-gushang/05-yundong-yixue/) | 5 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
-| 06 | [中医正骨学](departments/04-gushang/06-zhongyi-zhenggu-xue/) | 6 | Clinic | 90 | 12/12 | 0 | 271237 字 | ✅ |
+| 06 | [中医正骨学](departments/04-gushang/06-zhongyi-zhenggu-xue/) | 6 | Clinic | 90 | 12/12 | 0 | 289623 字 | ✅ |
 | 07 | [中医筋伤学](departments/04-gushang/07-zhongyi-jinshang-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 47974 字 | ✅ |
 | 08 | [骨伤科手法治疗学](departments/04-gushang/08-gushang-shoufa-zhiliao/) | 6 | Build | 72 | 10/10 | 0 | 51887 字 | ✅ |
-| 09 | [骨科影像诊断学](departments/04-gushang/09-guke-yingxiang-zhenduan/) | 6 | Build | 72 | 10/10 | 0 | 188315 字 | ✅ |
+| 09 | [骨科影像诊断学](departments/04-gushang/09-guke-yingxiang-zhenduan/) | 6 | Build | 72 | 10/10 | 0 | 205806 字 | ✅ |
 | 10 | [脊柱病学](departments/04-gushang/10-jizhu-bing-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 11 | [关节病学](departments/04-gushang/11-guanjie-bing-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 12 | [骨质疏松与退行性疾病](departments/04-gushang/12-guzhishusong-tuibian/) | 7 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
@@ -454,7 +454,7 @@
 | 13 | [中医多模态数据融合](departments/07-zhineng/13-zhongyi-duomotai-ronghe/) | 7 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 14 | [医学数据安全与隐私保护](departments/07-zhineng/14-yixue-shuju-anquan-yinsi/) | 8 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 15 | [中医AI伦理与治理](departments/07-zhineng/15-zhongyi-ai-lunli-zhili/) | 8 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
-| 16 | [机器学习](departments/07-zhineng/16-jiqi-xuexi/) | 4 | Build | 54 | 16/16 | 0 | 216088 字 | ✅ |
+| 16 | [机器学习](departments/07-zhineng/16-jiqi-xuexi/) | 4 | Build | 54 | 16/16 | 0 | 100558 字 | ✅ |
 | 17 | [中医信息学](departments/07-zhineng/17-zhongyi-xinxi-xue/) | 6 | Reference | 36 | 6/6 | 0 | 19545 字 | ✅ |
 | 18 | [工程实践与系统交付](departments/07-zhineng/18-zhineng-gongcheng-shijian/) | 9 | Build | 108 | 6/6 | 0 | 7714 字 | ✅ |
 | 19 | [智能系毕业设计与知识移交](departments/07-zhineng/19-zhineng-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 8826 字 | ✅ |
@@ -468,8 +468,8 @@
 | 03 | [中医面部望诊学](departments/08-wuguan/03-zhongyi-mianbu-wangzhen/) | 5 | Build | 54 | 8/8 | 0 | 236983 字 | ✅ |
 | 04 | [眼科光学与验光](departments/08-wuguan/04-yanke-guangxue-yanguang/) | 5 | Build | 54 | 8/8 | 0 | 38695 字 | ✅ |
 | 05 | [中医五官科经典选读](departments/08-wuguan/05-zhongyi-wuguan-jingdian/) | 5 | Reference | 36 | 6/6 | 0 | 139368 字 | ✅ |
-| 06 | [中医眼科学](departments/08-wuguan/06-zhongyi-yanke-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 171982 字 | ✅ |
-| 07 | [中医耳鼻喉科学](departments/08-wuguan/07-zhongyi-erbihou-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 225114 字 | ✅ |
+| 06 | [中医眼科学](departments/08-wuguan/06-zhongyi-yanke-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 178602 字 | ✅ |
+| 07 | [中医耳鼻喉科学](departments/08-wuguan/07-zhongyi-erbihou-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 223390 字 | ✅ |
 | 08 | [中医口腔科学](departments/08-wuguan/08-zhongyi-kouqiang-kexue/) | 6 | Clinic | 72 | 10/10 | 0 | 48854 字 | ✅ |
 | 09 | [口腔内科学](departments/08-wuguan/09-kouqiang-neike-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 52658 字 | ✅ |
 | 10 | [眼科影像与检查技术](departments/08-wuguan/10-yanke-yingxiang-jiancha/) | 6 | Build | 54 | 8/8 | 0 | 50672 字 | ✅ |
@@ -497,7 +497,7 @@
 | 10 | [病理学](departments/09-jichu/10-bingli-xue/) | 3 | Core | 72 | 21/21 | 0 | 509241 字 | ✅ |
 | 11 | [病理生理学](departments/09-jichu/11-bingli-shengli-xue/) | 4 | Core | 54 | 53/53 | 0 | 416461 字 | ✅ |
 | 12 | [药理学](departments/09-jichu/12-yaoli-xue/) | 4 | Core | 72 | 49/49 | 0 | 1217485 字 | ✅ |
-| 13 | [免疫学基础与病原生物学](departments/09-jichu/13-mianyi-bingyuan-shengwu/) | 4 | Core | 54 | 15/15 | 0 | 355768 字 | ✅ |
+| 13 | [免疫学基础与病原生物学](departments/09-jichu/13-mianyi-bingyuan-shengwu/) | 4 | Core | 54 | 15/15 | 0 | 383210 字 | ✅ |
 | 14 | [疾病学基础](departments/09-jichu/14-jibing-xue-jichu/) | 4 | Core | 54 | 18/18 | 0 | 422990 字 | ✅ |
 | 15 | [流行病学](departments/09-jichu/15-liuxingbing-xue/) | 5 | Core | 45 | 18/18 | 0 | 382809 字 | ✅ |
 | 16 | [科研实训与实验设计](departments/09-jichu/16-jichu-keyan-shixun/) | 9 | Build | 108 | 6/6 | 0 | 7544 字 | ✅ |
