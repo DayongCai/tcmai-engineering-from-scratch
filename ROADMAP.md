@@ -408,12 +408,12 @@
 
 | # | 学科 | 学期 | 类型 | 学时 | 章节 | 视频 [tcmP] | 教材 [textbooks] | 状态 |
 |---|---|------|------|------|------|-----------|---------------|------|
-| 01 | [医学统计学](departments/06-guanli/01-yixue-tongjixue/) | 4 | Core | 72 | 10/10 | 0 | 367273 字 | ✅ |
+| 01 | [医学统计学](departments/06-guanli/01-yixue-tongjixue/) | 4 | Core | 72 | 10/10 | 0 | 358630 字 | ✅ |
 | 02 | [中医药政策与法规](departments/06-guanli/02-zhongyiyao-zhengce-fagui/) | 4 | Core | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 03 | [中医管理学](departments/06-guanli/03-zhongyi-guanli-xue/) | 5 | Core | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 04 | [卫生事业管理](departments/06-guanli/04-weisheng-shiye-guanli/) | 5 | Core | 54 | 8/8 | 0 | 278578 字 | ✅ |
 | 05 | [中医文化传播学](departments/06-guanli/05-zhongyi-wenhua-chuanbo/) | 5 | Reference | 36 | 6/6 | 0 | 0 字 | ✅ |
-| 06 | [医院管理学](departments/06-guanli/06-yiyuan-guanli-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 514109 字 | ✅ |
+| 06 | [医院管理学](departments/06-guanli/06-yiyuan-guanli-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 495628 字 | ✅ |
 | 07 | [中医教育学](departments/06-guanli/07-zhongyi-jiaoyu-xue/) | 6 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 08 | [健康服务与管理](departments/06-guanli/08-jiankang-fuwu-guanli/) | 6 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 09 | [医疗保险与卫生经济](departments/06-guanli/09-yiliao-baoxian-jingji/) | 6 | Reference | 54 | 8/8 | 0 | 383885 字 | ✅ |
