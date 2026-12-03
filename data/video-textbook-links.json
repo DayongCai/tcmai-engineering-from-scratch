@@ -6,9 +6,10 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2215,
+  "linkedLectures": 2219,
   "needsSegmentation": [
-   "07-shanghanlun"
+   "07-shanghanlun",
+   "06-zhongyi-zhenggu-xue"
   ],
   "noTextbook": []
  },
@@ -21686,9 +21687,9 @@
    "teachingChapters": 12,
    "textbookChapters": 15,
    "mappedBy": null,
-   "status": "partial",
-   "linkedLectures": 8,
-   "unlinkedLectures": 4,
+   "status": "needs-segmentation",
+   "linkedLectures": 10,
+   "unlinkedLectures": 2,
    "rows": [
     {
      "lectureNo": 1,
@@ -21700,9 +21701,15 @@
       "no": 1,
       "title": "正骨是一门判断的学问，不是一套手法的目录"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "骨折各论·上肢",
+       "file": "textbooks/04-gushang/06-zhongyi-zhenggu-xue/06-第6章-骨折各论·上肢.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是一",
      "unitEvidence": null
     },
     {
@@ -21852,9 +21859,9 @@
      },
      "textbook": [
       {
-       "no": 7,
-       "title": "骨折各论·下肢",
-       "file": "textbooks/04-gushang/06-zhongyi-zhenggu-xue/07-第7章-骨折各论·下肢.md"
+       "no": 6,
+       "title": "骨折各论·上肢",
+       "file": "textbooks/04-gushang/06-zhongyi-zhenggu-xue/06-第6章-骨折各论·上肢.md"
       }
      ],
      "linkedBy": "keyword",
@@ -21913,9 +21920,15 @@
       "no": 12,
       "title": "康复从受伤那天开始，不是治疗结束之后"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "中医正骨学的理论基础",
+       "file": "textbooks/04-gushang/06-zhongyi-zhenggu-xue/02-第2章-中医正骨学的理论基础.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是治疗结",
      "unitEvidence": null
     }
    ]
@@ -43185,8 +43198,8 @@
    "textbookChapters": 12,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 5,
-   "unlinkedLectures": 5,
+   "linkedLectures": 7,
+   "unlinkedLectures": 3,
    "rows": [
     {
      "lectureNo": 1,
@@ -43240,9 +43253,15 @@
       "no": 3,
       "title": "鼻塞三个月：一个症状，三条完全不同的路"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "耳科疾病",
+       "file": "textbooks/08-wuguan/07-zhongyi-erbihou-xue/05-第5章-耳科疾病.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "一个症状",
      "unitEvidence": null
     },
     {
@@ -43363,9 +43382,15 @@
       "no": 10,
       "title": "说不出「好了多少」，就等于没治：量表与疗效的刻度"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 11,
+       "title": "耳鼻咽喉疾病的预防调护与康复",
+       "file": "textbooks/08-wuguan/07-zhongyi-erbihou-xue/11-第11章-耳鼻咽喉疾病的预防调护与康复.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "就等于没",
      "unitEvidence": null
     }
    ]

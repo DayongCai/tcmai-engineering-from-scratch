@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 45464211,
+    "baseNonWs": 45756378,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 37655765,
-    "nonWs": 46167811,
-    "metaWords": 35595690,
+    "hanzi": 37895036,
+    "nonWs": 46459978,
+    "metaWords": 35548375,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -8641,10 +8641,10 @@
             "dir": "textbooks/04-gushang/06-zhongyi-zhenggu-xue",
             "exists": true,
             "chapters": 15,
-            "hanzi": 240080,
-            "nonWs": 277571,
+            "hanzi": 289623,
+            "nonWs": 339766,
             "metaChapters": 15,
-            "metaWords": 271237,
+            "metaWords": 289623,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -8671,7 +8671,9 @@
             "depth": 3,
             "order": 8
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "04-gushang",
@@ -8793,10 +8795,10 @@
             "dir": "textbooks/04-gushang/09-guke-yingxiang-zhenduan",
             "exists": true,
             "chapters": 13,
-            "hanzi": 162574,
-            "nonWs": 193796,
+            "hanzi": 205806,
+            "nonWs": 246394,
             "metaChapters": 13,
-            "metaWords": 188315,
+            "metaWords": 205806,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -8822,7 +8824,9 @@
             "depth": 2,
             "order": 6
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "04-gushang",
@@ -9444,10 +9448,10 @@
             "dir": "textbooks/04-gushang/09-guke-yingxiang-zhenduan",
             "exists": true,
             "chapters": 13,
-            "hanzi": 162574,
-            "nonWs": 193796,
+            "hanzi": 205806,
+            "nonWs": 246394,
             "metaChapters": 13,
-            "metaWords": 188315,
+            "metaWords": 205806,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -9473,7 +9477,9 @@
             "depth": 2,
             "order": 6
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "04-gushang",
@@ -9544,10 +9550,10 @@
             "dir": "textbooks/04-gushang/06-zhongyi-zhenggu-xue",
             "exists": true,
             "chapters": 15,
-            "hanzi": 240080,
-            "nonWs": 277571,
+            "hanzi": 289623,
+            "nonWs": 339766,
             "metaChapters": 15,
-            "metaWords": 271237,
+            "metaWords": 289623,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -9574,7 +9580,9 @@
             "depth": 3,
             "order": 8
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "04-gushang",
@@ -10384,14 +10392,14 @@
         "baseChapters": 145,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 1559834,
+        "baseNonWs": 1674627,
         "extNonWs": 0,
         "hbNonWs": 23153,
         "coverageBaseHours": 84.4,
         "textbookHours": 1152,
         "chapters": 157,
-        "hanzi": 1239247,
-        "nonWs": 1582987,
+        "hanzi": 1332022,
+        "nonWs": 1697780,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "4–10",
@@ -17640,10 +17648,10 @@
             "dir": "textbooks/07-zhineng/16-jiqi-xuexi",
             "exists": true,
             "chapters": 16,
-            "hanzi": 72712,
-            "nonWs": 132202,
+            "hanzi": 100558,
+            "nonWs": 167382,
             "metaChapters": 16,
-            "metaWords": 216088,
+            "metaWords": 100558,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -17669,7 +17677,9 @@
             "depth": 1,
             "order": 2
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "07-zhineng",
@@ -17881,10 +17891,10 @@
             "dir": "textbooks/07-zhineng/16-jiqi-xuexi",
             "exists": true,
             "chapters": 16,
-            "hanzi": 72712,
-            "nonWs": 132202,
+            "hanzi": 100558,
+            "nonWs": 167382,
             "metaChapters": 16,
-            "metaWords": 216088,
+            "metaWords": 100558,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -17910,7 +17920,9 @@
             "depth": 1,
             "order": 2
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "07-zhineng",
@@ -19147,14 +19159,14 @@
         "baseChapters": 206,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 1534175,
+        "baseNonWs": 1569355,
         "extNonWs": 0,
         "hbNonWs": 22580,
         "coverageBaseHours": 85.7,
         "textbookHours": 1260,
         "chapters": 218,
-        "hanzi": 1024352,
-        "nonWs": 1556755,
+        "hanzi": 1052198,
+        "nonWs": 1591935,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "3–10",
@@ -19426,10 +19438,10 @@
             "dir": "textbooks/08-wuguan/06-zhongyi-yanke-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 145954,
-            "nonWs": 176642,
+            "hanzi": 178602,
+            "nonWs": 217789,
             "metaChapters": 12,
-            "metaWords": 171982,
+            "metaWords": 178602,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -19456,7 +19468,9 @@
             "depth": 3,
             "order": 10
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "08-wuguan",
@@ -19476,10 +19490,10 @@
             "dir": "textbooks/08-wuguan/07-zhongyi-erbihou-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 190909,
-            "nonWs": 230306,
+            "hanzi": 223390,
+            "nonWs": 269346,
             "metaChapters": 12,
-            "metaWords": 225114,
+            "metaWords": 223390,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -19506,7 +19520,9 @@
             "depth": 2,
             "order": 6
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "08-wuguan",
@@ -20225,10 +20241,10 @@
             "dir": "textbooks/08-wuguan/07-zhongyi-erbihou-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 190909,
-            "nonWs": 230306,
+            "hanzi": 223390,
+            "nonWs": 269346,
             "metaChapters": 12,
-            "metaWords": 225114,
+            "metaWords": 223390,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -20255,7 +20271,9 @@
             "depth": 2,
             "order": 6
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "08-wuguan",
@@ -20411,10 +20429,10 @@
             "dir": "textbooks/08-wuguan/06-zhongyi-yanke-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 145954,
-            "nonWs": 176642,
+            "hanzi": 178602,
+            "nonWs": 217789,
             "metaChapters": 12,
-            "metaWords": 171982,
+            "metaWords": 178602,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -20441,7 +20459,9 @@
             "depth": 3,
             "order": 10
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "08-wuguan",
@@ -21158,14 +21178,14 @@
         "baseChapters": 122,
         "extChapters": 16,
         "hbChapters": 12,
-        "baseNonWs": 1084517,
+        "baseNonWs": 1164704,
         "extNonWs": 467240,
         "hbNonWs": 22578,
         "coverageBaseHours": 75.4,
         "textbookHours": 1098,
         "chapters": 150,
-        "hanzi": 1221192,
-        "nonWs": 1574335,
+        "hanzi": 1286321,
+        "nonWs": 1654522,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "4–10",
@@ -21800,10 +21820,10 @@
             "dir": "textbooks/09-jichu/13-mianyi-bingyuan-shengwu",
             "exists": true,
             "chapters": 15,
-            "hanzi": 329689,
-            "nonWs": 361999,
+            "hanzi": 383210,
+            "nonWs": 424006,
             "metaChapters": 15,
-            "metaWords": 355768,
+            "metaWords": 383210,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -21830,7 +21850,9 @@
             "depth": 2,
             "order": 11
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22552,10 +22574,10 @@
             "dir": "textbooks/09-jichu/13-mianyi-bingyuan-shengwu",
             "exists": true,
             "chapters": 15,
-            "hanzi": 329689,
-            "nonWs": 361999,
+            "hanzi": 383210,
+            "nonWs": 424006,
             "metaChapters": 15,
-            "metaWords": 355768,
+            "metaWords": 383210,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -22582,7 +22604,9 @@
             "depth": 2,
             "order": 11
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -23279,14 +23303,14 @@
         "baseChapters": 303,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 6796507,
+        "baseNonWs": 6858514,
         "extNonWs": 0,
         "hbNonWs": 23038,
         "coverageBaseHours": 82.6,
         "textbookHours": 1035,
         "chapters": 315,
-        "hanzi": 5959738,
-        "nonWs": 6819545,
+        "hanzi": 6013259,
+        "nonWs": 6881552,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "1–10",
@@ -23779,6 +23803,22 @@
         "meta-disk-mismatch"
       ],
       "detail": "meta 0 章 ≠ 磁盘 8 章"
+    },
+    {
+      "slug": "04-gushang/06-zhongyi-zhenggu-xue",
+      "title": "中医正骨学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 271,237 字 → meta 289,623 字（+18,386）"
+    },
+    {
+      "slug": "04-gushang/09-guke-yingxiang-zhenduan",
+      "title": "骨科影像诊断学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 188,315 字 → meta 205,806 字（+17,491）"
     },
     {
       "slug": "04-gushang/10-jizhu-bing-xue",
@@ -24303,6 +24343,30 @@
       "detail": "meta 0 章 ≠ 磁盘 8 章"
     },
     {
+      "slug": "07-zhineng/16-jiqi-xuexi",
+      "title": "机器学习",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 216,088 字 → meta 100,558 字（-115,530）"
+    },
+    {
+      "slug": "08-wuguan/06-zhongyi-yanke-xue",
+      "title": "中医眼科学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 171,982 字 → meta 178,602 字（+6,620）"
+    },
+    {
+      "slug": "08-wuguan/07-zhongyi-erbihou-xue",
+      "title": "中医耳鼻喉科学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 225,114 字 → meta 223,390 字（-1,724）"
+    },
+    {
       "slug": "08-wuguan/11-kouqiang-hemian-waike",
       "title": "口腔颌面外科学",
       "flags": [
@@ -24391,6 +24455,14 @@
       "detail": "源表 1,169,707 字 → meta 1,217,485 字（+47,778）"
     },
     {
+      "slug": "09-jichu/13-mianyi-bingyuan-shengwu",
+      "title": "免疫学基础与病原生物学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 355,768 字 → meta 383,210 字（+27,442）"
+    },
+    {
       "slug": "09-jichu/14-jibing-xue-jichu",
       "title": "疾病学基础",
       "flags": [
@@ -24411,7 +24483,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 37655765,
+    "diskHanzi": 37895036,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []
