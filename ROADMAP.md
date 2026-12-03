@@ -329,11 +329,11 @@
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [经络学](departments/03-zhenjiu/01-jingluo-xue/) | 2 | Core | 72 | 10/10 | 0 | 166169 字 | ✅ |
 | 02 | [腧穴学](departments/03-zhenjiu/02-shuxue-xue/) | 3 | Core | 90 | 12/12 | 0 | 150463 字 | ✅ |
-| 03 | [针灸医籍选](departments/03-zhenjiu/03-zhenjiu-yiji-xuan/) | 3 | Reference | 54 | 8/8 | 0 | 208975 字 | ✅ |
+| 03 | [针灸医籍选](departments/03-zhenjiu/03-zhenjiu-yiji-xuan/) | 3 | Reference | 54 | 8/8 | 0 | 202375 字 | ✅ |
 | 04 | [中医气功学](departments/03-zhenjiu/04-qigong-xue/) | 3 | Reference | 36 | 7/7 | 0 | 246032 字 | ✅ |
 | 05 | [推拿学](departments/03-zhenjiu/05-tuina-xue/) | 4 | Clinic | 72 | 10/10 | 0 | 232665 字 | ✅ |
 | 06 | [推拿手法学](departments/03-zhenjiu/06-tuina-shoufa-xue/) | 4 | Build | 54 | 8/8 | 0 | 289453 字 | ✅ |
-| 07 | [刺法灸法学](departments/03-zhenjiu/07-cifa-jiufa-xue/) | 4 | Core | 72 | 10/10 | 0 | 234469 字 | ✅ |
+| 07 | [刺法灸法学](departments/03-zhenjiu/07-cifa-jiufa-xue/) | 4 | Core | 72 | 10/10 | 0 | 236205 字 | ✅ |
 | 08 | [针灸治疗学](departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/) | 5 | Clinic | 90 | 12/12 | 0 | 196173 字 | ✅ |
 | 09 | [康复医学基础](departments/03-zhenjiu/09-kangfu-yixue-jichu/) | 5 | Core | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 10 | [实验针灸学](departments/03-zhenjiu/10-shiyan-zhenjiu-xue/) | 6 | Build | 72 | 11/11 | 0 | 246124 字 | ✅ |
@@ -342,7 +342,7 @@
 | 13 | [针刀医学](departments/03-zhenjiu/13-zhendao-yixue/) | 7 | Clinic | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 14 | [针灸镇痛与麻醉](departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/) | 7 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 15 | [中医康复学](departments/03-zhenjiu/15-zhongyi-kangfu-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
-| 16 | [针灸学](departments/03-zhenjiu/16-zhenjiu-xue/) | 5 | Core | 72 | 30/30 | 0 | 342303 字 | ✅ |
+| 16 | [针灸学](departments/03-zhenjiu/16-zhenjiu-xue/) | 5 | Core | 72 | 30/30 | 0 | 371136 字 | ✅ |
 | 17 | [各家针灸学说](departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/) | 6 | Reference | 36 | 12/12 | 0 | 183338 字 | ✅ |
 | 18 | [推拿功法学](departments/03-zhenjiu/18-tuina-gongfa-xue/) | 4 | Build | 54 | 12/12 | 0 | 122604 字 | ✅ |
 | 19 | [推拿治疗学](departments/03-zhenjiu/19-tuina-zhiliao-xue/) | 7 | Clinic | 54 | 12/12 | 0 | 189672 字 | ✅ |
@@ -485,18 +485,18 @@
 
 | # | 学科 | 学期 | 类型 | 学时 | 章节 | 视频 [tcmP] | 教材 [textbooks] | 状态 |
 |---|---|------|------|------|------|-----------|---------------|------|
-| 01 | [人体解剖学](departments/09-jichu/01-renti-jiepou-xue/) | 1 | Core | 72 | 10/10 | 0 | 228077 字 | ✅ |
-| 02 | [组织学与胚胎学](departments/09-jichu/02-zuzhi-peitai-xue/) | 1 | Core | 54 | 20/20 | 0 | 454084 字 | ✅ |
+| 01 | [人体解剖学](departments/09-jichu/01-renti-jiepou-xue/) | 1 | Core | 72 | 10/10 | 0 | 240502 字 | ✅ |
+| 02 | [组织学与胚胎学](departments/09-jichu/02-zuzhi-peitai-xue/) | 1 | Core | 54 | 20/20 | 0 | 487739 字 | ✅ |
 | 03 | [医学细胞生物学](departments/09-jichu/03-yixue-xibao-shengwu-xue/) | 1 | Core | 36 | 12/12 | 0 | 205699 字 | ✅ |
 | 04 | [医学生物学](departments/09-jichu/04-yixue-shengwu-xue/) | 2 | Core | 36 | 16/16 | 0 | 365868 字 | ✅ |
 | 05 | [正常人体学](departments/09-jichu/05-zhengchang-renti-xue/) | 2 | Core | 72 | 18/18 | 0 | 406942 字 | ✅ |
-| 06 | [生理学](departments/09-jichu/06-shengli-xue/) | 2 | Core | 72 | 11/11 | 0 | 252809 字 | ✅ |
-| 07 | [生物化学](departments/09-jichu/07-shenghua-xue/) | 2 | Core | 72 | 21/21 | 0 | 478262 字 | ✅ |
-| 08 | [局部解剖学](departments/09-jichu/08-jubu-jiepou-xue/) | 3 | Core | 54 | 9/9 | 0 | 212583 字 | ✅ |
+| 06 | [生理学](departments/09-jichu/06-shengli-xue/) | 2 | Core | 72 | 11/11 | 0 | 271109 字 | ✅ |
+| 07 | [生物化学](departments/09-jichu/07-shenghua-xue/) | 2 | Core | 72 | 21/21 | 0 | 513241 字 | ✅ |
+| 08 | [局部解剖学](departments/09-jichu/08-jubu-jiepou-xue/) | 3 | Core | 54 | 9/9 | 0 | 224498 字 | ✅ |
 | 09 | [医学遗传学](departments/09-jichu/09-yixue-yichuan-xue/) | 3 | Core | 36 | 12/12 | 0 | 0 字 | ✅ |
-| 10 | [病理学](departments/09-jichu/10-bingli-xue/) | 3 | Core | 72 | 21/21 | 0 | 477254 字 | ✅ |
+| 10 | [病理学](departments/09-jichu/10-bingli-xue/) | 3 | Core | 72 | 21/21 | 0 | 509241 字 | ✅ |
 | 11 | [病理生理学](departments/09-jichu/11-bingli-shengli-xue/) | 4 | Core | 54 | 53/53 | 0 | 416461 字 | ✅ |
-| 12 | [药理学](departments/09-jichu/12-yaoli-xue/) | 4 | Core | 72 | 49/49 | 0 | 1169707 字 | ✅ |
+| 12 | [药理学](departments/09-jichu/12-yaoli-xue/) | 4 | Core | 72 | 49/49 | 0 | 1217485 字 | ✅ |
 | 13 | [免疫学基础与病原生物学](departments/09-jichu/13-mianyi-bingyuan-shengwu/) | 4 | Core | 54 | 15/15 | 0 | 355768 字 | ✅ |
 | 14 | [疾病学基础](departments/09-jichu/14-jibing-xue-jichu/) | 4 | Core | 54 | 18/18 | 0 | 403040 字 | ✅ |
 | 15 | [流行病学](departments/09-jichu/15-liuxingbing-xue/) | 5 | Core | 45 | 18/18 | 0 | 363370 字 | ✅ |
