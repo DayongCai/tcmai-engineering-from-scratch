@@ -64,7 +64,7 @@
 <div class="kpi"><div class="k">有教材学科</div><div class="v">189</div><div class="n">底本 169 + 外源 2 + 手册 18</div></div>
 <div class="kpi"><div class="k">学时覆盖</div><div class="v">100%</div><div class="n">底本 85.2% · 11,547/11,547 学时</div></div>
 <div class="kpi"><div class="k">教材章数</div><div class="v">2,454</div><div class="n">底本 2,308 + 外源 16</div></div>
-<div class="kpi"><div class="k">正文规模</div><div class="v">4506.2 万</div><div class="n">非空白字符 · 汉字 3675.4 万</div></div>
+<div class="kpi"><div class="k">正文规模</div><div class="v">4590.9 万</div><div class="n">非空白字符 · 汉字 3744.1 万</div></div>
 <div class="kpi"><div class="k">源工作簿</div><div class="v">100 份</div><div class="n">101 条学科映射 · sha256 已登记</div></div>
 <div class="kpi"><div class="k">学期 / 卷</div><div class="v">10 / 5</div><div class="n">18 教学周制</div></div>
 <div class="kpi"><div class="k">排课峰值</div><div class="v">20 周学时</div><div class="n">管理系 · 第 7 学期</div></div>
@@ -79,10 +79,10 @@
 <tr><td>有教材学科</td><td>`textbooks/&lt;dept&gt;/&lt;subject&gt;/` 下存在章文件；按 `meta.json` 的 `layer` 分底本 / 外源</td><td>文件系统 + `meta.json`</td><td class="num">189（底本 169 + 外源 2）</td></tr>
 <tr><td>外源补录</td><td>`external-registry.json` 中 `status=fetched` 的条数；sha256 = 原始页面字节</td><td>`standards/materials/textbooks-batch/external-registry.json`</td><td class="num">2 部 → 2 学科 / 467,240 字符</td></tr>
 <tr><td>教材章数</td><td>匹配 `^d+-第d+章.*.md` 的文件计数（不含 00-前言），底本 / 外源分列</td><td>`textbooks/**`</td><td class="num">2,454（底本 2,308 + 外源 16）</td></tr>
-<tr><td>正文汉字</td><td>上述文件 `[\u4e00-\u9fa5]` 字符数（纯汉字，不含标点）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">36,753,845</td></tr>
-<tr><td>正文规模</td><td>上述文件去掉空白的字符数（与 `textbooks/README.md` 的「万字」同口径）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">45,062,423</td></tr>
+<tr><td>正文汉字</td><td>上述文件 `[\u4e00-\u9fa5]` 字符数（纯汉字，不含标点）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">37,440,915</td></tr>
+<tr><td>正文规模</td><td>上述文件去掉空白的字符数（与 `textbooks/README.md` 的「万字」同口径）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">45,909,465</td></tr>
 <tr><td>源表字数</td><td>`registry.json` 每条的 `chars` 求和（解析源工作簿所得，含标点）</td><td>`standards/materials/textbooks-batch/registry.json`</td><td class="num">28,596,788</td></tr>
-<tr><td>meta.words</td><td>`departments/**/meta.json` 的 `textbook.words` 求和（导入时写死）</td><td>`meta.json`</td><td class="num">35,307,616</td></tr>
+<tr><td>meta.words</td><td>`departments/**/meta.json` 的 `textbook.words` 求和（导入时写死）</td><td>`meta.json`</td><td class="num">35,502,619</td></tr>
 <tr><td>源工作簿份数</td><td>`registry.json` 中 `file` 去重计数（经络腧穴学一份源件拆两门）</td><td>`registry.json` · `sourceDir`</td><td class="num">100</td></tr>
 <tr><td>学科映射条目</td><td>`registry.json` 中带 `subject` 的条目数</td><td>`registry.json`</td><td class="num">101</td></tr>
 <tr><td>源表章表数</td><td>同一批条目 `chapters` 求和（手工整理/合并章节会与磁盘不等）</td><td>`registry.json`</td><td class="num">1,621</td></tr>
@@ -106,15 +106,15 @@
 <h2>九院系分布</h2>
 <table><thead><tr><th>#</th><th>院系</th><th>学科</th><th>学时</th><th>有教材</th><th>学时覆盖</th><th>教材章</th><th>正文</th><th>学期跨度</th><th>峰值周学时</th></tr></thead><tbody>
 <tr><td class="num">1</td><td>☯️ 中医系<br><span class="meta">理法方药的内核：基础理论、经典、临床各科</span></td><td class="num">23<br><span class="meta">18+5</span></td><td class="num">1,458</td><td class="num">23<br><span class="meta">底21+外0+手2</span></td><td class="num">87.7% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">319</td><td class="num">965.9 万</td><td class="num">1–10</td><td class="num">14<br><span class="meta">第 5 学期</span></td></tr>
-<tr><td class="num">2</td><td>🌾 中药系<br><span class="meta">本草、方剂与中药全产业链：资源—鉴定—化学—药理—制剂</span></td><td class="num">21<br><span class="meta">18+3</span></td><td class="num">1,368</td><td class="num">21<br><span class="meta">底19+外0+手2</span></td><td class="num">86.8% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">267</td><td class="num">421.1 万</td><td class="num">2–10</td><td class="num">13<br><span class="meta">第 6 学期</span></td></tr>
+<tr><td class="num">2</td><td>🌾 中药系<br><span class="meta">本草、方剂与中药全产业链：资源—鉴定—化学—药理—制剂</span></td><td class="num">21<br><span class="meta">18+3</span></td><td class="num">1,368</td><td class="num">21<br><span class="meta">底19+外0+手2</span></td><td class="num">86.8% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">267</td><td class="num">442.4 万</td><td class="num">2–10</td><td class="num">13<br><span class="meta">第 6 学期</span></td></tr>
 <tr><td class="num">3</td><td>🪡 针灸系<br><span class="meta">经络腧穴—刺法灸法—针灸治疗 与推拿康复的完整链条</span></td><td class="num">22<br><span class="meta">22+0</span></td><td class="num">1,386</td><td class="num">22<br><span class="meta">底20+外0+手2</span></td><td class="num">87% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">260</td><td class="num">403.8 万</td><td class="num">2–10</td><td class="num">14<br><span class="meta">第 4 学期</span></td></tr>
 <tr><td class="num">4</td><td>🦴 骨伤系<br><span class="meta">正骨理筋—骨病退变—运动损伤与康复工程</span></td><td class="num">17<br><span class="meta">17+0</span></td><td class="num">1,152</td><td class="num">17<br><span class="meta">底15+外0+手2</span></td><td class="num">84.4% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">157</td><td class="num">158.3 万</td><td class="num">4–10</td><td class="num">17<br><span class="meta">第 6 学期</span></td></tr>
 <tr><td class="num">5</td><td>🩺 护理系<br><span class="meta">中医护理特色技术 + 现代护理全科能力</span></td><td class="num">27<br><span class="meta">27+0</span></td><td class="num">1,494</td><td class="num">27<br><span class="meta">底25+外0+手2</span></td><td class="num">88% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">418</td><td class="num">923.6 万</td><td class="num">2–10</td><td class="num">15<br><span class="meta">第 5 学期</span></td></tr>
-<tr><td class="num">6</td><td>📊 管理系<br><span class="meta">中医药治理、政策、教育与卫生经济、卫生信息化</span></td><td class="num">26<br><span class="meta">17+9</span></td><td class="num">1,296</td><td class="num">26<br><span class="meta">底24+外0+手2</span></td><td class="num">86.1% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">350</td><td class="num">664.4 万</td><td class="num">4–10</td><td class="num">20<br><span class="meta">第 7 学期</span></td></tr>
+<tr><td class="num">6</td><td>📊 管理系<br><span class="meta">中医药治理、政策、教育与卫生经济、卫生信息化</span></td><td class="num">26<br><span class="meta">17+9</span></td><td class="num">1,296</td><td class="num">26<br><span class="meta">底24+外0+手2</span></td><td class="num">86.1% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">350</td><td class="num">727.8 万</td><td class="num">4–10</td><td class="num">20<br><span class="meta">第 7 学期</span></td></tr>
 <tr><td class="num">7</td><td>🤖 智能系<br><span class="meta">中医 x 人工智能：架构、数据、模型、设备与治理（本项目的工程引擎）</span></td><td class="num">19<br><span class="meta">18+1</span></td><td class="num">1,260</td><td class="num">19<br><span class="meta">底17+外0+手2</span></td><td class="num">85.7% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">218</td><td class="num">155.7 万</td><td class="num">3–10</td><td class="num">17<br><span class="meta">第 6 学期</span></td></tr>
 <tr><td class="num">8</td><td>👁️ 五官口腔系<br><span class="meta">眼、耳鼻喉、口腔三科的经典辨证与现代诊疗技术</span></td><td class="num">17<br><span class="meta">17+0</span></td><td class="num">1,098</td><td class="num">17<br><span class="meta">底13+外2+手2</span></td><td class="num">75.4% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">150</td><td class="num">157.4 万</td><td class="num">4–10</td><td class="num">19<br><span class="meta">第 6 学期</span></td></tr>
 <tr><td class="num">9</td><td>🧬 基础医学院<br><span class="meta">形态 · 功能 · 病理 · 药理四条基线：中医概念落地前必须先有的正常与异常人体图景</span></td><td class="num">17<br><span class="meta">17+0</span></td><td class="num">1,035</td><td class="num">17<br><span class="meta">底15+外0+手2</span></td><td class="num">82.6% → 100%<br><span class="bar"><span style="width:100%;background:var(--jade)"></span></span></td><td class="num">315</td><td class="num">656.1 万</td><td class="num">1–10</td><td class="num">14<br><span class="meta">第 2 学期</span></td></tr>
-<tr><td></td><td><b>合计</b></td><td class="num">189</td><td class="num">11,547</td><td class="num">189<br><span class="meta">底169+外2+手18</span></td><td class="num">85.2% → 100%</td><td class="num">2,454</td><td class="num">4506.2 万</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td></td><td><b>合计</b></td><td class="num">189</td><td class="num">11,547</td><td class="num">189<br><span class="meta">底169+外2+手18</span></td><td class="num">85.2% → 100%</td><td class="num">2,454</td><td class="num">4590.9 万</td><td class="num">—</td><td class="num">—</td></tr>
 </tbody></table>
 <h2>外源补录：公有领域古籍（与底本分账）</h2>
 <div class="note">五官口腔系与骨伤系有 25 门学科在底本（桌面 <code>qhzy-*.xlsx</code>）里<b>根本没有源件</b> —— 不是抽取失败。其中 7 门有对口的公有领域古籍，按「先立约定、再落正文」补录：源件只读留档 + sha256，章首标「外源·笈成」，<b>不并入底本统计</b>。另 18 门是现代学科（口腔正畸/修复、颌面外科、眼科验光、解剖生理…），古籍支撑不了，<b>不补、不编</b>。</div>
@@ -180,7 +180,7 @@
 </div></div>
 <div class="card">
 <h4>🌾 中药系</h4>
-<div class="meta">21 门 · 1,368 学时 · 教材 21/21（底本 19 + 外源 0 + 手册 2 · 学时覆盖 底本 86.8% → 100%）· 章 267 · 正文 421.1 万</div>
+<div class="meta">21 门 · 1,368 学时 · 教材 21/21（底本 19 + 外源 0 + 手册 2 · 学时覆盖 底本 86.8% → 100%）· 章 267 · 正文 442.4 万</div>
 <div class="flow">
 <div class="sem"><span class="sn">第2学期</span><span class="c">药用植物学 <span class="cw">3×18</span> <br>中药学 <span class="cw">5×18</span><span class="cw">←1/d1</span> </span><span class="cw">2门 · 144h · 周8</span></div>
 <div class="sem"><span class="sn">第3学期</span><span class="c">中药资源学 <span class="cw">3×18</span><span class="cw">←1/d1</span> <br>方剂学 <span class="cw">5×18</span><span class="cw">←2/d2</span> </span><span class="cw">2门 · 144h · 周8</span></div>
@@ -234,7 +234,7 @@
 </div></div>
 <div class="card">
 <h4>📊 管理系</h4>
-<div class="meta">26 门 · 1,296 学时 · 教材 26/26（底本 24 + 外源 0 + 手册 2 · 学时覆盖 底本 86.1% → 100%）· 章 350 · 正文 664.4 万</div>
+<div class="meta">26 门 · 1,296 学时 · 教材 26/26（底本 24 + 外源 0 + 手册 2 · 学时覆盖 底本 86.1% → 100%）· 章 350 · 正文 727.8 万</div>
 <div class="flow">
 <div class="sem"><span class="sn">第4学期</span><span class="c">医学统计学 <span class="cw">4×18</span> <br>中医药政策与法规 <span class="cw">3×18</span> </span><span class="cw">2门 · 126h · 周7</span></div>
 <div class="sem"><span class="sn">第5学期</span><span class="c">中医管理学 <span class="cw">3×18</span><span class="cw">←1/d1</span> <br>卫生事业管理 <span class="cw">3×18</span><span class="cw">←1/d1</span> <br>中医文化传播学 <span class="cw">2×18（或1–9周×4）</span><span class="cw">←2/d1</span> </span><span class="cw">3门 · 144h · 周8</span></div>
@@ -316,7 +316,7 @@
 <li><b>先修图的两类弱点</b>：① 已把「空 prereq」的两种含义分开 —— 真根课须在 <code>data/prereq-roots.json</code> 登记理由（17 条），未登记的空 prereq 会被审计报成「漏声明」（现 0 门）；但「登记了理由」仍是作者判断，不是教务处文件。② 改边须同时改 <code>scripts/migrate_prereq.js</code> 的表并重跑（幂等），直接手改 <code>curriculum.json</code> 会在下一次迁移被覆盖。</li>
 <li><b>第 9/10 学期有课、无教材无视频</b>：18 门轮转/毕设课已进 <code>curriculum.json</code> 并落了目录与章节知识结构，但教材（0 章）与课程文档（0 章）都还没写，`textbooks/build_book.js --volume 4/5` 仍是空卷 —— 空的原因是没稿子，不是没课。</li>
 <li><b>源件不在仓库</b>：100 份 `qhzy-*.xlsx`（约 51 MB）留在桌面，入库的只有 `sha256` + 章表 + 字数；改源件后必须重跑 `node scripts/import_textbooks.js`。</li>
-<li><b>三种字数口径并存</b>：磁盘汉字 36,753,845 / 去空白字符 45,062,423（= README 的「万字」口径）/ 源表 chars 28,596,788。三者在同一仓库里不矛盾，但引用时须说明用的是哪一个。</li>
+<li><b>三种字数口径并存</b>：磁盘汉字 37,440,915 / 去空白字符 45,909,465（= README 的「万字」口径）/ 源表 chars 28,596,788。三者在同一仓库里不矛盾，但引用时须说明用的是哪一个。</li>
 </ul></div></div>
 <h2>对账例外（教材 ≠ 源表）</h2>
 <table><thead><tr><th>学科</th><th>标记</th><th>说明</th></tr></thead><tbody>
@@ -339,11 +339,15 @@
 <tr><td>中医精神病学<br><span class="meta">`01-zhongyi/20-zhongyi-jingshenbing-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 181,695 字 → meta 185,068 字（+3,373）</td></tr>
 <tr><td>医学衷中参西录选读<br><span class="meta">`01-zhongyi/23-zhongcan-xilu-xuandu`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 10 章 ≠ 磁盘 11 章</td></tr>
 <tr><td>中药学<br><span class="meta">`02-zhongyao/01-zhongyaoxue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 76,577 字 → meta 145,781 字（+69,204）</td></tr>
+<tr><td>药用植物学<br><span class="meta">`02-zhongyao/02-yaoyong-zhiwu-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 216,378 字 → meta 227,166 字（+10,788）</td></tr>
+<tr><td>中药资源学<br><span class="meta">`02-zhongyao/04-zhongyao-ziyuan-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 180,284 字 → meta 212,306 字（+32,022）</td></tr>
+<tr><td>中药药剂学<br><span class="meta">`02-zhongyao/09-zhongyao-yaoji-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 237,388 字 → meta 242,265 字（+4,877）</td></tr>
 <tr><td>中药药代动力学<br><span class="meta">`02-zhongyao/11-zhongyao-yaodai-donglixue`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>道地药材与产地加工<br><span class="meta">`02-zhongyao/12-daodi-yaocai`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>中成药与临床用药<br><span class="meta">`02-zhongyao/13-zhongchengyao-linchuang`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>
 <tr><td>中药配伍与禁忌<br><span class="meta">`02-zhongyao/14-peiwu-yu-jinji`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
-<tr><td>药事管理学<br><span class="meta">`02-zhongyao/18-yaoshi-guanli-xue`</span></td><td><span class="pill s-wip">chapters-short-decided</span></td><td>教材 20 章 &lt; 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存）</td></tr>
+<tr><td>临床中药学<br><span class="meta">`02-zhongyao/16-linchuang-zhongyaoxue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 384,621 字 → meta 369,432 字（-15,189）</td></tr>
+<tr><td>药事管理学<br><span class="meta">`02-zhongyao/18-yaoshi-guanli-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span> <span class="pill s-wip">chapters-short-decided</span></td><td>源表 414,676 字 → meta 429,647 字（+14,971）；教材 20 章 &lt; 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存）</td></tr>
 <tr><td>经络学<br><span class="meta">`03-zhenjiu/01-jingluo-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 137,091 字 → meta 166,169 字（+29,078）</td></tr>
 <tr><td>腧穴学<br><span class="meta">`03-zhenjiu/02-shuxue-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 129,572 字 → meta 150,463 字（+20,891）</td></tr>
 <tr><td>针灸医籍选<br><span class="meta">`03-zhenjiu/03-zhenjiu-yiji-xuan`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 208,975 字 → meta 202,375 字（-6,600）</td></tr>
@@ -405,11 +409,20 @@
 <tr><td>医院管理学<br><span class="meta">`06-guanli/06-yiyuan-guanli-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 514,109 字 → meta 495,628 字（-18,481）</td></tr>
 <tr><td>中医教育学<br><span class="meta">`06-guanli/07-zhongyi-jiaoyu-xue`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>健康服务与管理<br><span class="meta">`06-guanli/08-jiankang-fuwu-guanli`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
+<tr><td>医疗保险与卫生经济<br><span class="meta">`06-guanli/09-yiliao-baoxian-jingji`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 383,885 字 → meta 384,268 字（+383）</td></tr>
+<tr><td>医学信息管理<br><span class="meta">`06-guanli/10-yixue-xinxi-guanli`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 362,306 字 → meta 378,866 字（+16,560）</td></tr>
 <tr><td>医院信息化与病案管理<br><span class="meta">`06-guanli/11-yiyuan-xinxihua-bingan`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 18 章</td></tr>
 <tr><td>中医药标准化<br><span class="meta">`06-guanli/12-zhongyiyao-biaozhunhua`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>中医药知识产权与成果转化<br><span class="meta">`06-guanli/14-zhishichanquan-zhuanhua`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 6 章</td></tr>
 <tr><td>中医国际教育与传播<br><span class="meta">`06-guanli/15-zhongyi-guojijiaoyu`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 6 章</td></tr>
 <tr><td>公共管理学<br><span class="meta">`06-guanli/16-gonggong-guanli-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 324,189 字 → meta 328,696 字（+4,507）</td></tr>
+<tr><td>管理学基础<br><span class="meta">`06-guanli/17-guanli-xue-jichu`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 371,850 字 → meta 364,211 字（-7,639）</td></tr>
+<tr><td>管理心理学<br><span class="meta">`06-guanli/18-guanli-xinli-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 291,606 字 → meta 305,168 字（+13,562）</td></tr>
+<tr><td>社会医学<br><span class="meta">`06-guanli/19-shehui-yixue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 359,453 字 → meta 400,371 字（+40,918）</td></tr>
+<tr><td>医学伦理学<br><span class="meta">`06-guanli/21-yixue-lunli-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 353,510 字 → meta 377,954 字（+24,444）</td></tr>
+<tr><td>医药人力资源管理<br><span class="meta">`06-guanli/22-yiyao-renli-ziyuan`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 242,267 字 → meta 265,284 字（+23,017）</td></tr>
+<tr><td>医院会计与财务管理<br><span class="meta">`06-guanli/23-yiyuan-kuaiji-caiwu`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 368,449 字 → meta 386,784 字（+18,335）</td></tr>
+<tr><td>中医健康管理<br><span class="meta">`06-guanli/24-zhongyi-jiankang-guanli`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 361,730 字 → meta 379,684 字（+17,954）</td></tr>
 <tr><td>医学人工智能导论<br><span class="meta">`07-zhineng/01-yixue-rengong-zhineng-daolun`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span> <span class="pill s-wip">registry-disk-chapters</span></td><td>源表 0 章 → 磁盘 8 章（+8）；meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>中医软件架构学<br><span class="meta">`07-zhineng/02-zhongyi-ruanjian-jiagou-xue`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>
 <tr><td>中医智能设备与可穿戴设备<br><span class="meta">`07-zhineng/03-zhongyi-zhineng-shebei`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 12,224 字 → meta 112,960 字（+100,736）</td></tr>

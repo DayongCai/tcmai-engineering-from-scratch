@@ -83,7 +83,7 @@
 
 聚焦：本草、方剂与中药全产业链：资源—鉴定—化学—药理—制剂
 
-学时覆盖：底本 86.8% → 含外源/手册 100% · 章 267（底本 255 + 外源 0）· 正文 421.1 万 · 占用学期 2–10 · 峰值周学时 13（第 6 学期）
+学时覆盖：底本 86.8% → 含外源/手册 100% · 章 267（底本 255 + 外源 0）· 正文 442.4 万 · 占用学期 2–10 · 峰值周学时 13（第 6 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -240,7 +240,7 @@
 
 聚焦：中医药治理、政策、教育与卫生经济、卫生信息化
 
-学时覆盖：底本 86.1% → 含外源/手册 100% · 章 350（底本 338 + 外源 0）· 正文 664.4 万 · 占用学期 4–10 · 峰值周学时 20（第 7 学期）
+学时覆盖：底本 86.1% → 含外源/手册 100% · 章 350（底本 338 + 外源 0）· 正文 727.8 万 · 占用学期 4–10 · 峰值周学时 20（第 7 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -460,11 +460,15 @@
 | 中医精神病学 `01-zhongyi/20-zhongyi-jingshenbing-xue` | `registry-meta-chars` | 源表 181,695 字 → meta 185,068 字（+3,373） |
 | 医学衷中参西录选读 `01-zhongyi/23-zhongcan-xilu-xuandu` | `meta-disk-mismatch` | meta 10 章 ≠ 磁盘 11 章 |
 | 中药学 `02-zhongyao/01-zhongyaoxue` | `registry-meta-chars` | 源表 76,577 字 → meta 145,781 字（+69,204） |
+| 药用植物学 `02-zhongyao/02-yaoyong-zhiwu-xue` | `registry-meta-chars` | 源表 216,378 字 → meta 227,166 字（+10,788） |
+| 中药资源学 `02-zhongyao/04-zhongyao-ziyuan-xue` | `registry-meta-chars` | 源表 180,284 字 → meta 212,306 字（+32,022） |
+| 中药药剂学 `02-zhongyao/09-zhongyao-yaoji-xue` | `registry-meta-chars` | 源表 237,388 字 → meta 242,265 字（+4,877） |
 | 中药药代动力学 `02-zhongyao/11-zhongyao-yaodai-donglixue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 道地药材与产地加工 `02-zhongyao/12-daodi-yaocai` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中成药与临床用药 `02-zhongyao/13-zhongchengyao-linchuang` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 中药配伍与禁忌 `02-zhongyao/14-peiwu-yu-jinji` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
-| 药事管理学 `02-zhongyao/18-yaoshi-guanli-xue` | `chapters-short-decided` | 教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存） |
+| 临床中药学 `02-zhongyao/16-linchuang-zhongyaoxue` | `registry-meta-chars` | 源表 384,621 字 → meta 369,432 字（-15,189） |
+| 药事管理学 `02-zhongyao/18-yaoshi-guanli-xue` | `registry-meta-chars`, `chapters-short-decided` | 源表 414,676 字 → meta 429,647 字（+14,971）；教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存） |
 | 经络学 `03-zhenjiu/01-jingluo-xue` | `registry-meta-chars` | 源表 137,091 字 → meta 166,169 字（+29,078） |
 | 腧穴学 `03-zhenjiu/02-shuxue-xue` | `registry-meta-chars` | 源表 129,572 字 → meta 150,463 字（+20,891） |
 | 针灸医籍选 `03-zhenjiu/03-zhenjiu-yiji-xuan` | `registry-meta-chars` | 源表 208,975 字 → meta 202,375 字（-6,600） |
@@ -526,11 +530,20 @@
 | 医院管理学 `06-guanli/06-yiyuan-guanli-xue` | `registry-meta-chars` | 源表 514,109 字 → meta 495,628 字（-18,481） |
 | 中医教育学 `06-guanli/07-zhongyi-jiaoyu-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 健康服务与管理 `06-guanli/08-jiankang-fuwu-guanli` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
+| 医疗保险与卫生经济 `06-guanli/09-yiliao-baoxian-jingji` | `registry-meta-chars` | 源表 383,885 字 → meta 384,268 字（+383） |
+| 医学信息管理 `06-guanli/10-yixue-xinxi-guanli` | `registry-meta-chars` | 源表 362,306 字 → meta 378,866 字（+16,560） |
 | 医院信息化与病案管理 `06-guanli/11-yiyuan-xinxihua-bingan` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 18 章 |
 | 中医药标准化 `06-guanli/12-zhongyiyao-biaozhunhua` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医药知识产权与成果转化 `06-guanli/14-zhishichanquan-zhuanhua` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 6 章 |
 | 中医国际教育与传播 `06-guanli/15-zhongyi-guojijiaoyu` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 6 章 |
 | 公共管理学 `06-guanli/16-gonggong-guanli-xue` | `registry-meta-chars` | 源表 324,189 字 → meta 328,696 字（+4,507） |
+| 管理学基础 `06-guanli/17-guanli-xue-jichu` | `registry-meta-chars` | 源表 371,850 字 → meta 364,211 字（-7,639） |
+| 管理心理学 `06-guanli/18-guanli-xinli-xue` | `registry-meta-chars` | 源表 291,606 字 → meta 305,168 字（+13,562） |
+| 社会医学 `06-guanli/19-shehui-yixue` | `registry-meta-chars` | 源表 359,453 字 → meta 400,371 字（+40,918） |
+| 医学伦理学 `06-guanli/21-yixue-lunli-xue` | `registry-meta-chars` | 源表 353,510 字 → meta 377,954 字（+24,444） |
+| 医药人力资源管理 `06-guanli/22-yiyao-renli-ziyuan` | `registry-meta-chars` | 源表 242,267 字 → meta 265,284 字（+23,017） |
+| 医院会计与财务管理 `06-guanli/23-yiyuan-kuaiji-caiwu` | `registry-meta-chars` | 源表 368,449 字 → meta 386,784 字（+18,335） |
+| 中医健康管理 `06-guanli/24-zhongyi-jiankang-guanli` | `registry-meta-chars` | 源表 361,730 字 → meta 379,684 字（+17,954） |
 | 医学人工智能导论 `07-zhineng/01-yixue-rengong-zhineng-daolun` | `meta-disk-mismatch`, `registry-disk-chapters` | 源表 0 章 → 磁盘 8 章（+8）；meta 0 章 ≠ 磁盘 8 章 |
 | 中医软件架构学 `07-zhineng/02-zhongyi-ruanjian-jiagou-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 中医智能设备与可穿戴设备 `07-zhineng/03-zhongyi-zhineng-shebei` | `registry-meta-chars` | 源表 12,224 字 → meta 112,960 字（+100,736） |

@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**75 门 / 1209 章**
-- 待写：**25 门 / 426 章 / 852 段**（预计 **110.8 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**88 门 / 1422 章**
+- 待写：**12 门 / 213 章 / 426 段**（预计 **55.4 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -18,21 +18,10 @@
 
 | 系 | 门 | 章 | 缺口段 | 预计汉字 |
 |---|--:|--:|--:|--:|
-| 02-zhongyao | 4 | 51 | 102 | 13.3 万 |
 | 04-gushang | 2 | 28 | 56 | 7.3 万 |
-| 06-guanli | 9 | 162 | 324 | 42.1 万 |
 | 07-zhineng | 3 | 76 | 152 | 19.8 万 |
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
 | 09-jichu | 5 | 85 | 170 | 22.1 万 |
-
-## 02-zhongyao（4 门 / 51 章 / 102 段 / 约 13.3 万汉字）
-
-| 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
-|---|---|--:|--:|--:|--:|---|
-| 临床中药学（16-linchuang-zhongyaoxue） | `standards/linchuang-zhongyao` | 15 | — | 30 | 3.90 万 | 草稿 0/15 N.3 |
-| 药用植物学（02-yaoyong-zhiwu-xue） | `standards/yaoyong-zhiwu-xue` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
-| 中药药剂学（09-zhongyao-yaoji-xue） | `standards/zhongyao-yaoji` | 12 | — | 24 | 3.12 万 | 草稿 0/12 N.3 |
-| 中药资源学（04-zhongyao-ziyuan-xue） | `standards/zhongyao-ziyuan` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
 
 ## 04-gushang（2 门 / 28 章 / 56 段 / 约 7.3 万汉字）
 
@@ -40,20 +29,6 @@
 |---|---|--:|--:|--:|--:|---|
 | 中医正骨学（06-zhongyi-zhenggu-xue） | `standards/zhenggu` | 15 | — | 30 | 3.90 万 | 草稿 15/15 N.3 |
 | 骨科影像诊断学（09-guke-yingxiang-zhenduan） | `standards/gushang-yingxiang` | 13 | — | 26 | 3.38 万 | 草稿 13/13 N.3 |
-
-## 06-guanli（9 门 / 162 章 / 324 段 / 约 42.1 万汉字）
-
-| 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
-|---|---|--:|--:|--:|--:|---|
-| 医疗保险与卫生经济（09-yiliao-baoxian-jingji） | `standards/09-yiliao-baoxian-jingji` | 18 | — | 36 | 4.68 万 | 草稿 8/18 N.3 |
-| 医学信息管理（10-yixue-xinxi-guanli） | `standards/10-yixue-xinxi-guanli` | 18 | — | 36 | 4.68 万 | 草稿 8/18 N.3 |
-| 管理学基础（17-guanli-xue-jichu） | `standards/17-guanli-xue-jichu` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 管理心理学（18-guanli-xinli-xue） | `standards/18-guanli-xinli-xue` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 社会医学（19-shehui-yixue） | `standards/19-shehui-yixue` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 医学伦理学（21-yixue-lunli-xue） | `standards/21-yixue-lunli-xue` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 医药人力资源管理（22-yiyao-renli-ziyuan） | `standards/22-yiyao-renli-ziyuan` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 医院会计与财务管理（23-yiyuan-kuaiji-caiwu） | `standards/23-yiyuan-kuaiji-caiwu` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 中医健康管理（24-zhongyi-jiankang-guanli） | `standards/24-zhongyi-jiankang-guanli` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 
 ## 07-zhineng（3 门 / 76 章 / 152 段 / 约 19.8 万汉字）
 

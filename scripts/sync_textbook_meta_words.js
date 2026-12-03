@@ -13,6 +13,13 @@
  * 用法：
  *   node scripts/sync_textbook_meta_words.js --check 08-wuguan/13-kouqiang-zhengji-xue
  *   node scripts/sync_textbook_meta_words.js --write 08-wuguan/13-kouqiang-zhengji-xue [...]
+ *
+ *   # 按 standards/<slug>/rewrite-plan.json 里的 dept/subject 解析路径（不再猜科目编号）：
+ *   node scripts/sync_textbook_meta_words.js --write --from-plan zhongyao-yaoji [...]
+ *
+ * 为什么加 --from-plan：科目编号各系不同名（生化是 07-shenghua-xue、针灸学是 16-zhenjiu-xue、
+ * 药事管理学在中药系），按 slug 猜目录编号十次错五次，且错误的 key 会被静默跳过——
+ * meta 里留着旧数、看板与 README 对不上，却不报红。plan 里的 dept/subject 才是权威。
  */
 'use strict';
 const fs = require('node:fs');
@@ -22,7 +29,25 @@ const args = process.argv.slice(2);
 const WRITE = args.includes('--write');
 const CHECK = args.includes('--check') || !WRITE;
 const CJK = /[\u4e00-\u9fa5]/g;
-const keys = args.filter((a) => a.includes('/') && !a.startsWith('--'));
+const FROM_PLAN = args.includes('--from-plan');
+let keys = args.filter((a) => a.includes('/') && !a.startsWith('--'));
+if (FROM_PLAN) {
+  const slugs = args.filter((a) => !a.startsWith('--') && !a.includes('/'));
+  keys = [];
+  for (const slug of slugs) {
+    const p = path.join(ROOT, 'standards', slug, 'rewrite-plan.json');
+    if (!fs.existsSync(p)) {
+      console.error(`✗ standards/${slug}/rewrite-plan.json 不存在`);
+      continue;
+    }
+    const plan = JSON.parse(fs.readFileSync(p, 'utf8'));
+    if (!plan.dept || !plan.subject) {
+      console.error(`✗ ${slug} 的 plan 缺 dept/subject`);
+      continue;
+    }
+    keys.push(`${plan.dept}/${plan.subject}`);
+  }
+}
 if (!keys.length) {
   console.error('用法：--check|--write <dept>/<slug> [...]   （不接受 --all，理由见文件头）');
   process.exit(2);

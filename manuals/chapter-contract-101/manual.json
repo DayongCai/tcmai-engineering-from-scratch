@@ -72,6 +72,6 @@
   ],
   "capture": "node manuals/chapter-contract-101/capture.js",
   "captured_at": "2026-12-03",
-  "captured_commit": "c4056812b",
+  "captured_commit": "b406008c7",
   "captured_version": "1.44.0"
 }

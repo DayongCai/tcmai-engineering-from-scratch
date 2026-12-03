@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2213,
+  "linkedLectures": 2215,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -10860,8 +10860,8 @@
    "textbookChapters": 12,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 6,
-   "unlinkedLectures": 3,
+   "linkedLectures": 7,
+   "unlinkedLectures": 2,
    "rows": [
     {
      "lectureNo": 1,
@@ -11029,9 +11029,15 @@
       "no": 9,
       "title": "从野外一株到一份基原结论，缺一环就全链失效"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 8,
+       "title": "苔藓植物与蕨类植物",
+       "file": "textbooks/02-zhongyao/02-yaoyong-zhiwu-xue/08-第8章-苔藓植物与蕨类植物.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "缺一环",
      "unitEvidence": null
     }
    ]
@@ -32969,8 +32975,8 @@
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 5,
-   "unlinkedLectures": 3,
+   "linkedLectures": 6,
+   "unlinkedLectures": 2,
    "rows": [
     {
      "lectureNo": 1,
@@ -33117,9 +33123,15 @@
       "no": 8,
       "title": "控费的最后一步不是省钱，是把钱从低价值处搬到高价值处"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "卫生经济学导论",
+       "file": "textbooks/06-guanli/09-yiliao-baoxian-jingji/01-第1章-卫生经济学导论.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "控费的",
      "unitEvidence": null
     }
    ]

@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 44358823,
+    "baseNonWs": 45205865,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 36753845,
-    "nonWs": 45062423,
-    "metaWords": 35307616,
+    "hanzi": 37440915,
+    "nonWs": 45909465,
+    "metaWords": 35502619,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -3156,10 +3156,10 @@
             "dir": "textbooks/02-zhongyao/02-yaoyong-zhiwu-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 191008,
-            "nonWs": 221397,
+            "hanzi": 227166,
+            "nonWs": 264591,
             "metaChapters": 12,
-            "metaWords": 216378,
+            "metaWords": 227166,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -3183,7 +3183,9 @@
             "depth": 0,
             "order": 1
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "02-zhongyao",
@@ -3253,10 +3255,10 @@
             "dir": "textbooks/02-zhongyao/04-zhongyao-ziyuan-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 161894,
-            "nonWs": 185105,
+            "hanzi": 212306,
+            "nonWs": 247553,
             "metaChapters": 12,
-            "metaWords": 180284,
+            "metaWords": 212306,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -3282,7 +3284,9 @@
             "depth": 1,
             "order": 3
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "02-zhongyao",
@@ -3501,10 +3505,10 @@
             "dir": "textbooks/02-zhongyao/09-zhongyao-yaoji-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 206295,
-            "nonWs": 242051,
+            "hanzi": 242265,
+            "nonWs": 289560,
             "metaChapters": 12,
-            "metaWords": 237388,
+            "metaWords": 242265,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -3530,7 +3534,9 @@
             "depth": 3,
             "order": 7
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "02-zhongyao",
@@ -3829,10 +3835,10 @@
             "dir": "textbooks/02-zhongyao/16-linchuang-zhongyaoxue",
             "exists": true,
             "chapters": 15,
-            "hanzi": 323941,
-            "nonWs": 391260,
+            "hanzi": 369432,
+            "nonWs": 451071,
             "metaChapters": 15,
-            "metaWords": 384621,
+            "metaWords": 369432,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -3862,7 +3868,9 @@
             "depth": 5,
             "order": 17
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "02-zhongyao",
@@ -3937,7 +3945,7 @@
             "hanzi": 429647,
             "nonWs": 507762,
             "metaChapters": 20,
-            "metaWords": 414676,
+            "metaWords": 429647,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -3967,6 +3975,7 @@
             "order": 14
           },
           "flags": [
+            "registry-meta-chars",
             "chapters-short-decided"
           ],
           "decision": {
@@ -4128,10 +4137,10 @@
             "dir": "textbooks/02-zhongyao/02-yaoyong-zhiwu-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 191008,
-            "nonWs": 221397,
+            "hanzi": 227166,
+            "nonWs": 264591,
             "metaChapters": 12,
-            "metaWords": 216378,
+            "metaWords": 227166,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -4155,7 +4164,9 @@
             "depth": 0,
             "order": 1
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "02-zhongyao",
@@ -4226,10 +4237,10 @@
             "dir": "textbooks/02-zhongyao/04-zhongyao-ziyuan-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 161894,
-            "nonWs": 185105,
+            "hanzi": 212306,
+            "nonWs": 247553,
             "metaChapters": 12,
-            "metaWords": 180284,
+            "metaWords": 212306,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -4255,7 +4266,9 @@
             "depth": 1,
             "order": 3
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "02-zhongyao",
@@ -4424,10 +4437,10 @@
             "dir": "textbooks/02-zhongyao/09-zhongyao-yaoji-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 206295,
-            "nonWs": 242051,
+            "hanzi": 242265,
+            "nonWs": 289560,
             "metaChapters": 12,
-            "metaWords": 237388,
+            "metaWords": 242265,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -4453,7 +4466,9 @@
             "depth": 3,
             "order": 7
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "02-zhongyao",
@@ -4762,7 +4777,7 @@
             "hanzi": 429647,
             "nonWs": 507762,
             "metaChapters": 20,
-            "metaWords": 414676,
+            "metaWords": 429647,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -4792,6 +4807,7 @@
             "order": 14
           },
           "flags": [
+            "registry-meta-chars",
             "chapters-short-decided"
           ],
           "decision": {
@@ -4911,10 +4927,10 @@
             "dir": "textbooks/02-zhongyao/16-linchuang-zhongyaoxue",
             "exists": true,
             "chapters": 15,
-            "hanzi": 323941,
-            "nonWs": 391260,
+            "hanzi": 369432,
+            "nonWs": 451071,
             "metaChapters": 15,
-            "metaWords": 384621,
+            "metaWords": 369432,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -4944,7 +4960,9 @@
             "depth": 5,
             "order": 17
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "02-zhongyao",
@@ -5624,14 +5642,14 @@
         "baseChapters": 255,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 4188966,
+        "baseNonWs": 4401928,
         "extNonWs": 0,
         "hbNonWs": 21774,
         "coverageBaseHours": 86.8,
         "textbookHours": 1368,
         "chapters": 267,
-        "hanzi": 3444937,
-        "nonWs": 4210740,
+        "hanzi": 3612968,
+        "nonWs": 4423702,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "2–10",
@@ -14142,10 +14160,10 @@
             "dir": "textbooks/06-guanli/09-yiliao-baoxian-jingji",
             "exists": true,
             "chapters": 18,
-            "hanzi": 331997,
-            "nonWs": 391352,
+            "hanzi": 384268,
+            "nonWs": 455174,
             "metaChapters": 18,
-            "metaWords": 383885,
+            "metaWords": 384268,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -14172,7 +14190,9 @@
             "depth": 2,
             "order": 12
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -14192,10 +14212,10 @@
             "dir": "textbooks/06-guanli/10-yixue-xinxi-guanli",
             "exists": true,
             "chapters": 18,
-            "hanzi": 326753,
-            "nonWs": 369769,
+            "hanzi": 378866,
+            "nonWs": 433913,
             "metaChapters": 18,
-            "metaWords": 362306,
+            "metaWords": 378866,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -14221,7 +14241,9 @@
             "depth": 1,
             "order": 14
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -14522,10 +14544,10 @@
             "dir": "textbooks/06-guanli/17-guanli-xue-jichu",
             "exists": true,
             "chapters": 18,
-            "hanzi": 312996,
-            "nonWs": 380037,
+            "hanzi": 364211,
+            "nonWs": 443879,
             "metaChapters": 18,
-            "metaWords": 371850,
+            "metaWords": 364211,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -14552,7 +14574,9 @@
             "depth": 0,
             "order": 7
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -14572,10 +14596,10 @@
             "dir": "textbooks/06-guanli/18-guanli-xinli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 232723,
-            "nonWs": 299907,
+            "hanzi": 305168,
+            "nonWs": 387695,
             "metaChapters": 18,
-            "metaWords": 291606,
+            "metaWords": 305168,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -14602,7 +14626,9 @@
             "depth": 0,
             "order": 8
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -14622,10 +14648,10 @@
             "dir": "textbooks/06-guanli/19-shehui-yixue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 326422,
-            "nonWs": 366814,
+            "hanzi": 400371,
+            "nonWs": 454793,
             "metaChapters": 18,
-            "metaWords": 359453,
+            "metaWords": 400371,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -14654,7 +14680,9 @@
             "depth": 2,
             "order": 20
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -14726,10 +14754,10 @@
             "dir": "textbooks/06-guanli/21-yixue-lunli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 319017,
-            "nonWs": 360943,
+            "hanzi": 377954,
+            "nonWs": 430573,
             "metaChapters": 18,
-            "metaWords": 353510,
+            "metaWords": 377954,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -14756,7 +14784,9 @@
             "depth": 0,
             "order": 13
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -14776,10 +14806,10 @@
             "dir": "textbooks/06-guanli/22-yiyao-renli-ziyuan",
             "exists": true,
             "chapters": 18,
-            "hanzi": 210415,
-            "nonWs": 249881,
+            "hanzi": 265284,
+            "nonWs": 316771,
             "metaChapters": 18,
-            "metaWords": 242267,
+            "metaWords": 265284,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -14808,7 +14838,9 @@
             "depth": 1,
             "order": 19
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -14828,10 +14860,10 @@
             "dir": "textbooks/06-guanli/23-yiyuan-kuaiji-caiwu",
             "exists": true,
             "chapters": 18,
-            "hanzi": 333803,
-            "nonWs": 376074,
+            "hanzi": 386784,
+            "nonWs": 442081,
             "metaChapters": 18,
-            "metaWords": 368449,
+            "metaWords": 386784,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -14860,7 +14892,9 @@
             "depth": 3,
             "order": 22
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -14880,10 +14914,10 @@
             "dir": "textbooks/06-guanli/24-zhongyi-jiankang-guanli",
             "exists": true,
             "chapters": 18,
-            "hanzi": 329425,
-            "nonWs": 369213,
+            "hanzi": 379684,
+            "nonWs": 433191,
             "metaChapters": 18,
-            "metaWords": 361730,
+            "metaWords": 379684,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -14912,7 +14946,9 @@
             "depth": 3,
             "order": 23
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -15310,10 +15346,10 @@
             "dir": "textbooks/06-guanli/17-guanli-xue-jichu",
             "exists": true,
             "chapters": 18,
-            "hanzi": 312996,
-            "nonWs": 380037,
+            "hanzi": 364211,
+            "nonWs": 443879,
             "metaChapters": 18,
-            "metaWords": 371850,
+            "metaWords": 364211,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -15340,7 +15376,9 @@
             "depth": 0,
             "order": 7
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -15360,10 +15398,10 @@
             "dir": "textbooks/06-guanli/18-guanli-xinli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 232723,
-            "nonWs": 299907,
+            "hanzi": 305168,
+            "nonWs": 387695,
             "metaChapters": 18,
-            "metaWords": 291606,
+            "metaWords": 305168,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -15390,7 +15428,9 @@
             "depth": 0,
             "order": 8
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -15551,10 +15591,10 @@
             "dir": "textbooks/06-guanli/09-yiliao-baoxian-jingji",
             "exists": true,
             "chapters": 18,
-            "hanzi": 331997,
-            "nonWs": 391352,
+            "hanzi": 384268,
+            "nonWs": 455174,
             "metaChapters": 18,
-            "metaWords": 383885,
+            "metaWords": 384268,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -15581,7 +15621,9 @@
             "depth": 2,
             "order": 12
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -15601,10 +15643,10 @@
             "dir": "textbooks/06-guanli/21-yixue-lunli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 319017,
-            "nonWs": 360943,
+            "hanzi": 377954,
+            "nonWs": 430573,
             "metaChapters": 18,
-            "metaWords": 353510,
+            "metaWords": 377954,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -15631,7 +15673,9 @@
             "depth": 0,
             "order": 13
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -15651,10 +15695,10 @@
             "dir": "textbooks/06-guanli/10-yixue-xinxi-guanli",
             "exists": true,
             "chapters": 18,
-            "hanzi": 326753,
-            "nonWs": 369769,
+            "hanzi": 378866,
+            "nonWs": 433913,
             "metaChapters": 18,
-            "metaWords": 362306,
+            "metaWords": 378866,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -15680,7 +15724,9 @@
             "depth": 1,
             "order": 14
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -15885,10 +15931,10 @@
             "dir": "textbooks/06-guanli/22-yiyao-renli-ziyuan",
             "exists": true,
             "chapters": 18,
-            "hanzi": 210415,
-            "nonWs": 249881,
+            "hanzi": 265284,
+            "nonWs": 316771,
             "metaChapters": 18,
-            "metaWords": 242267,
+            "metaWords": 265284,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -15917,7 +15963,9 @@
             "depth": 1,
             "order": 19
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -15937,10 +15985,10 @@
             "dir": "textbooks/06-guanli/19-shehui-yixue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 326422,
-            "nonWs": 366814,
+            "hanzi": 400371,
+            "nonWs": 454793,
             "metaChapters": 18,
-            "metaWords": 359453,
+            "metaWords": 400371,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -15969,7 +16017,9 @@
             "depth": 2,
             "order": 20
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -16037,10 +16087,10 @@
             "dir": "textbooks/06-guanli/23-yiyuan-kuaiji-caiwu",
             "exists": true,
             "chapters": 18,
-            "hanzi": 333803,
-            "nonWs": 376074,
+            "hanzi": 386784,
+            "nonWs": 442081,
             "metaChapters": 18,
-            "metaWords": 368449,
+            "metaWords": 386784,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -16069,7 +16119,9 @@
             "depth": 3,
             "order": 22
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -16089,10 +16141,10 @@
             "dir": "textbooks/06-guanli/24-zhongyi-jiankang-guanli",
             "exists": true,
             "chapters": 18,
-            "hanzi": 329425,
-            "nonWs": 369213,
+            "hanzi": 379684,
+            "nonWs": 433191,
             "metaChapters": 18,
-            "metaWords": 361730,
+            "metaWords": 379684,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -16121,7 +16173,9 @@
             "depth": 3,
             "order": 23
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -16841,14 +16895,14 @@
         "baseChapters": 338,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 6621339,
+        "baseNonWs": 7255419,
         "extNonWs": 0,
         "hbNonWs": 22516,
         "coverageBaseHours": 86.1,
         "textbookHours": 1296,
         "chapters": 350,
-        "hanzi": 5552092,
-        "nonWs": 6643855,
+        "hanzi": 6071131,
+        "nonWs": 7277935,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "4–10",
@@ -23438,6 +23492,30 @@
       "detail": "源表 76,577 字 → meta 145,781 字（+69,204）"
     },
     {
+      "slug": "02-zhongyao/02-yaoyong-zhiwu-xue",
+      "title": "药用植物学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 216,378 字 → meta 227,166 字（+10,788）"
+    },
+    {
+      "slug": "02-zhongyao/04-zhongyao-ziyuan-xue",
+      "title": "中药资源学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 180,284 字 → meta 212,306 字（+32,022）"
+    },
+    {
+      "slug": "02-zhongyao/09-zhongyao-yaoji-xue",
+      "title": "中药药剂学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 237,388 字 → meta 242,265 字（+4,877）"
+    },
+    {
       "slug": "02-zhongyao/11-zhongyao-yaodai-donglixue",
       "title": "中药药代动力学",
       "flags": [
@@ -23470,12 +23548,21 @@
       "detail": "meta 0 章 ≠ 磁盘 8 章"
     },
     {
+      "slug": "02-zhongyao/16-linchuang-zhongyaoxue",
+      "title": "临床中药学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 384,621 字 → meta 369,432 字（-15,189）"
+    },
+    {
       "slug": "02-zhongyao/18-yaoshi-guanli-xue",
       "title": "药事管理学",
       "flags": [
+        "registry-meta-chars",
         "chapters-short-decided"
       ],
-      "detail": "教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存）"
+      "detail": "源表 414,676 字 → meta 429,647 字（+14,971）；教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存）"
     },
     {
       "slug": "03-zhenjiu/01-jingluo-xue",
@@ -23966,6 +24053,22 @@
       "detail": "meta 0 章 ≠ 磁盘 8 章"
     },
     {
+      "slug": "06-guanli/09-yiliao-baoxian-jingji",
+      "title": "医疗保险与卫生经济",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 383,885 字 → meta 384,268 字（+383）"
+    },
+    {
+      "slug": "06-guanli/10-yixue-xinxi-guanli",
+      "title": "医学信息管理",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 362,306 字 → meta 378,866 字（+16,560）"
+    },
+    {
       "slug": "06-guanli/11-yiyuan-xinxihua-bingan",
       "title": "医院信息化与病案管理",
       "flags": [
@@ -24004,6 +24107,62 @@
         "registry-meta-chars"
       ],
       "detail": "源表 324,189 字 → meta 328,696 字（+4,507）"
+    },
+    {
+      "slug": "06-guanli/17-guanli-xue-jichu",
+      "title": "管理学基础",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 371,850 字 → meta 364,211 字（-7,639）"
+    },
+    {
+      "slug": "06-guanli/18-guanli-xinli-xue",
+      "title": "管理心理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 291,606 字 → meta 305,168 字（+13,562）"
+    },
+    {
+      "slug": "06-guanli/19-shehui-yixue",
+      "title": "社会医学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 359,453 字 → meta 400,371 字（+40,918）"
+    },
+    {
+      "slug": "06-guanli/21-yixue-lunli-xue",
+      "title": "医学伦理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 353,510 字 → meta 377,954 字（+24,444）"
+    },
+    {
+      "slug": "06-guanli/22-yiyao-renli-ziyuan",
+      "title": "医药人力资源管理",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 242,267 字 → meta 265,284 字（+23,017）"
+    },
+    {
+      "slug": "06-guanli/23-yiyuan-kuaiji-caiwu",
+      "title": "医院会计与财务管理",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 368,449 字 → meta 386,784 字（+18,335）"
+    },
+    {
+      "slug": "06-guanli/24-zhongyi-jiankang-guanli",
+      "title": "中医健康管理",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 361,730 字 → meta 379,684 字（+17,954）"
     },
     {
       "slug": "07-zhineng/01-yixue-rengong-zhineng-daolun",
@@ -24204,7 +24363,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 36753845,
+    "diskHanzi": 37440915,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []
