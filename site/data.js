@@ -2267,7 +2267,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/09-wenbing-xue",
             "chaptersWritten": 12,
-            "words": 227816,
+            "words": 227917,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#温病学",
