@@ -382,10 +382,10 @@
 | 04 | [中医护理技术](departments/05-huli/04-zhongyi-huli-jishu/) | 3 | Build | 54 | 14/14 | 0 | 408020 字 | ✅ |
 | 05 | [中医养生学](departments/05-huli/05-zhongyi-yangsheng-xue/) | 3 | Core | 54 | 8/8 | 0 | 265935 字 | ✅ |
 | 06 | [中医心理学](departments/05-huli/06-zhongyi-xinli-xue/) | 4 | Core | 54 | 8/8 | 0 | 180894 字 | ✅ |
-| 07 | [内科护理学](departments/05-huli/07-neike-huli-xue/) | 5 | Clinic | 90 | 14/14 | 0 | 357136 字 | ✅ |
-| 08 | [外科护理学](departments/05-huli/08-waike-huli-xue/) | 5 | Clinic | 72 | 13/13 | 0 | 352325 字 | ✅ |
-| 09 | [妇产科护理学](departments/05-huli/09-fuchanke-huli-xue/) | 6 | Clinic | 54 | 16/16 | 0 | 357483 字 | ✅ |
-| 10 | [儿科护理学](departments/05-huli/10-erke-huli-xue/) | 6 | Clinic | 54 | 15/15 | 0 | 380810 字 | ✅ |
+| 07 | [内科护理学](departments/05-huli/07-neike-huli-xue/) | 5 | Clinic | 90 | 14/14 | 0 | 359819 字 | ✅ |
+| 08 | [外科护理学](departments/05-huli/08-waike-huli-xue/) | 5 | Clinic | 72 | 13/13 | 0 | 363720 字 | ✅ |
+| 09 | [妇产科护理学](departments/05-huli/09-fuchanke-huli-xue/) | 6 | Clinic | 54 | 16/16 | 0 | 365949 字 | ✅ |
+| 10 | [儿科护理学](departments/05-huli/10-erke-huli-xue/) | 6 | Clinic | 54 | 15/15 | 0 | 392306 字 | ✅ |
 | 11 | [社区护理学](departments/05-huli/11-shequ-huli-xue/) | 6 | Build | 54 | 8/8 | 0 | 394362 字 | ✅ |
 | 12 | [急危重症护理学](departments/05-huli/12-jiwei-zhengzheng-huli/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 13 | [护理管理学](departments/05-huli/13-huli-guanli-xue/) | 7 | Reference | 36 | 6/6 | 0 | 390551 字 | ✅ |
