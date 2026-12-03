@@ -2777,13 +2777,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/21-zhongyi-linchuang-lunzhuan",
             "chaptersWritten": 6,
-            "words": 9408,
+            "words": 20102,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         },
         {
@@ -2817,13 +2817,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/22-zhongyi-biye-sheji",
             "chaptersWritten": 28,
-            "words": 28060,
+            "words": 94489,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         }
       ]
@@ -3538,13 +3538,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/02-zhongyao/19-zhongyao-zhuanye-shijian",
             "chaptersWritten": 6,
-            "words": 8349,
+            "words": 20844,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         },
         {
@@ -3578,13 +3578,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/02-zhongyao/20-zhongyao-biye-sheji",
             "chaptersWritten": 6,
-            "words": 7157,
+            "words": 20468,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         },
         {
@@ -4404,13 +4404,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/03-zhenjiu/21-zhenjiu-linchuang-lunzhuan",
             "chaptersWritten": 6,
-            "words": 8503,
+            "words": 20526,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         },
         {
@@ -4444,13 +4444,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/03-zhenjiu/22-zhenjiu-biye-sheji",
             "chaptersWritten": 6,
-            "words": 8847,
+            "words": 20013,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         }
       ]
@@ -5059,13 +5059,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/04-gushang/16-gushang-linchuang-lunzhuan",
             "chaptersWritten": 6,
-            "words": 8125,
+            "words": 20769,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         },
         {
@@ -5099,13 +5099,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/04-gushang/17-gushang-biye-sheji",
             "chaptersWritten": 6,
-            "words": 8918,
+            "words": 20539,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         }
       ]
@@ -6068,13 +6068,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/05-huli/26-huli-linchuang-lunzhuan",
             "chaptersWritten": 6,
-            "words": 8144,
+            "words": 22739,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         },
         {
@@ -6108,13 +6108,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/05-huli/27-huli-biye-sheji",
             "chaptersWritten": 6,
-            "words": 8725,
+            "words": 20977,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         }
       ]
@@ -7012,13 +7012,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/06-guanli/25-guanli-shixi-shijian",
             "chaptersWritten": 6,
-            "words": 7516,
+            "words": 20637,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         },
         {
@@ -7052,13 +7052,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/06-guanli/26-guanli-biye-sheji",
             "chaptersWritten": 6,
-            "words": 8959,
+            "words": 20353,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         }
       ]
@@ -7704,13 +7704,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/07-zhineng/18-zhineng-gongcheng-shijian",
             "chaptersWritten": 6,
-            "words": 7714,
+            "words": 23073,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         },
         {
@@ -7744,13 +7744,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/07-zhineng/19-zhineng-biye-sheji",
             "chaptersWritten": 6,
-            "words": 8826,
+            "words": 21680,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         }
       ]
@@ -8416,13 +8416,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/08-wuguan/16-wuguan-linchuang-lunzhuan",
             "chaptersWritten": 6,
-            "words": 7598,
+            "words": 23210,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         },
         {
@@ -8456,13 +8456,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/08-wuguan/17-wuguan-biye-sheji",
             "chaptersWritten": 6,
-            "words": 9084,
+            "words": 21024,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         }
       ]
@@ -9084,13 +9084,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/09-jichu/16-jichu-keyan-shixun",
             "chaptersWritten": 6,
-            "words": 7544,
+            "words": 23387,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         },
         {
@@ -9124,13 +9124,13 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/09-jichu/17-jichu-biye-sheji",
             "chaptersWritten": 6,
-            "words": 9337,
+            "words": 21981,
             "status": "wip",
             "layer": "handbook",
             "contract": "handbook-v1",
             "origin": "handbook",
             "source": "scripts/build_handbook_textbooks.js ← data/handbook/",
-            "extractedAt": "2026-11-20"
+            "extractedAt": "2026-12-03"
           }
         }
       ]

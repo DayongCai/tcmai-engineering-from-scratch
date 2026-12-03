@@ -294,8 +294,8 @@
 | 19 | [中医老年病学](departments/01-zhongyi/19-zhongyi-laonianbing-xue/) | 7 | Reference | 36 | 12/12 | 0 | 218451 字 | ✅ |
 | 20 | [中医精神病学](departments/01-zhongyi/20-zhongyi-jingshenbing-xue/) | 8 | Reference | 36 | 12/12 | 0 | 185068 字 | ✅ |
 | 21 | [医学衷中参西录选读](departments/01-zhongyi/23-zhongcan-xilu-xuandu/) | 8 | Reference | 36 | 10/10 | 0 | 459728 字 | ✅ |
-| 22 | [中医临床轮转](departments/01-zhongyi/21-zhongyi-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 9408 字 | ✅ |
-| 23 | [中医毕业设计与知识移交](departments/01-zhongyi/22-zhongyi-biye-sheji/) | 10 | Build | 72 | 28/28 | 0 | 28060 字 | ✅ |
+| 22 | [中医临床轮转](departments/01-zhongyi/21-zhongyi-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 20102 字 | ✅ |
+| 23 | [中医毕业设计与知识移交](departments/01-zhongyi/22-zhongyi-biye-sheji/) | 10 | Build | 72 | 28/28 | 0 | 94489 字 | ✅ |
 
 ### 🌾 中药系 — ✅（235/235 章 · 1368 学时）
 
@@ -319,8 +319,8 @@
 | 16 | [临床中药学](departments/02-zhongyao/16-linchuang-zhongyaoxue/) | 7 | Reference | 36 | 15/15 | 0 | 369432 字 | ✅ |
 | 17 | [中药商品学](departments/02-zhongyao/17-zhongyao-shangpin-xue/) | 8 | Reference | 36 | 18/18 | 0 | 229367 字 | ✅ |
 | 18 | [药事管理学](departments/02-zhongyao/18-yaoshi-guanli-xue/) | 7 | Reference | 36 | 28/28 | 0 | 429647 字 | ✅ |
-| 19 | [中药专业实践](departments/02-zhongyao/19-zhongyao-zhuanye-shijian/) | 9 | Clinic | 108 | 6/6 | 0 | 8349 字 | ✅ |
-| 20 | [中药毕业设计与知识移交](departments/02-zhongyao/20-zhongyao-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 7157 字 | ✅ |
+| 19 | [中药专业实践](departments/02-zhongyao/19-zhongyao-zhuanye-shijian/) | 9 | Clinic | 108 | 6/6 | 0 | 20844 字 | ✅ |
+| 20 | [中药毕业设计与知识移交](departments/02-zhongyao/20-zhongyao-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 20468 字 | ✅ |
 | 21 | [中药毒理学](departments/02-zhongyao/21-zhongyao-du-li-xue/) | 6 | Core | 54 | 10/10 | 0 | 47316 字 | ✅ |
 
 ### 🪡 针灸系 — ✅（228/228 章 · 1386 学时）
@@ -347,8 +347,8 @@
 | 18 | [推拿功法学](departments/03-zhenjiu/18-tuina-gongfa-xue/) | 4 | Build | 54 | 12/12 | 0 | 122604 字 | ✅ |
 | 19 | [推拿治疗学](departments/03-zhenjiu/19-tuina-zhiliao-xue/) | 7 | Clinic | 54 | 12/12 | 0 | 189672 字 | ✅ |
 | 20 | [小儿推拿学](departments/03-zhenjiu/20-xiaoer-tuina-xue/) | 8 | Clinic | 36 | 12/12 | 0 | 173747 字 | ✅ |
-| 21 | [针灸临床轮转](departments/03-zhenjiu/21-zhenjiu-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 8503 字 | ✅ |
-| 22 | [针灸毕业设计与知识移交](departments/03-zhenjiu/22-zhenjiu-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 8847 字 | ✅ |
+| 21 | [针灸临床轮转](departments/03-zhenjiu/21-zhenjiu-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 20526 字 | ✅ |
+| 22 | [针灸毕业设计与知识移交](departments/03-zhenjiu/22-zhenjiu-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 20013 字 | ✅ |
 
 ### 🦴 骨伤系 — ✅（150/150 章 · 1152 学时）
 
@@ -369,8 +369,8 @@
 | 13 | [中医整脊学](departments/04-gushang/13-zhongyi-zhengji-xue/) | 7 | Clinic | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 14 | [康复工程与支具学](departments/04-gushang/14-kangfu-gongcheng-zhiju/) | 8 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 15 | [骨伤康复评定](departments/04-gushang/15-gushang-kangfu-pingding/) | 8 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
-| 16 | [骨伤临床轮转](departments/04-gushang/16-gushang-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 8125 字 | ✅ |
-| 17 | [骨伤毕业设计与知识移交](departments/04-gushang/17-gushang-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 8918 字 | ✅ |
+| 16 | [骨伤临床轮转](departments/04-gushang/16-gushang-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 20769 字 | ✅ |
+| 17 | [骨伤毕业设计与知识移交](departments/04-gushang/17-gushang-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 20539 字 | ✅ |
 
 ### 🩺 护理系 — ✅（348/348 章 · 1494 学时）
 
@@ -401,8 +401,8 @@
 | 23 | [精神科护理学](departments/05-huli/23-jingshenke-huli-xue/) | 7 | Clinic | 36 | 18/18 | 0 | 413279 字 | ✅ |
 | 24 | [中医护理学](departments/05-huli/24-zhongyi-huli-xue/) | 5 | Core | 54 | 18/18 | 0 | 370119 字 | ✅ |
 | 25 | [中医临床护理学](departments/05-huli/25-zhongyi-linchuang-huli/) | 8 | Clinic | 54 | 18/18 | 0 | 381690 字 | ✅ |
-| 26 | [护理临床轮转](departments/05-huli/26-huli-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 8144 字 | ✅ |
-| 27 | [护理毕业设计与知识移交](departments/05-huli/27-huli-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 8725 字 | ✅ |
+| 26 | [护理临床轮转](departments/05-huli/26-huli-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 22739 字 | ✅ |
+| 27 | [护理毕业设计与知识移交](departments/05-huli/27-huli-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 20977 字 | ✅ |
 
 ### 📊 管理系 — ✅（292/292 章 · 1296 学时）
 
@@ -432,8 +432,8 @@
 | 22 | [医药人力资源管理](departments/06-guanli/22-yiyao-renli-ziyuan/) | 7 | Reference | 36 | 18/18 | 0 | 265284 字 | ✅ |
 | 23 | [医院会计与财务管理](departments/06-guanli/23-yiyuan-kuaiji-caiwu/) | 8 | Reference | 36 | 18/18 | 0 | 386784 字 | ✅ |
 | 24 | [中医健康管理](departments/06-guanli/24-zhongyi-jiankang-guanli/) | 8 | Reference | 36 | 18/18 | 0 | 379684 字 | ✅ |
-| 25 | [管理实习与实践](departments/06-guanli/25-guanli-shixi-shijian/) | 9 | Clinic | 108 | 6/6 | 0 | 7516 字 | ✅ |
-| 26 | [管理毕业设计与知识移交](departments/06-guanli/26-guanli-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 8959 字 | ✅ |
+| 25 | [管理实习与实践](departments/06-guanli/25-guanli-shixi-shijian/) | 9 | Clinic | 108 | 6/6 | 0 | 20637 字 | ✅ |
+| 26 | [管理毕业设计与知识移交](departments/06-guanli/26-guanli-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 20353 字 | ✅ |
 
 ### 🤖 智能系 — ✅（166/166 章 · 1260 学时）
 
@@ -456,8 +456,8 @@
 | 15 | [中医AI伦理与治理](departments/07-zhineng/15-zhongyi-ai-lunli-zhili/) | 8 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 16 | [机器学习](departments/07-zhineng/16-jiqi-xuexi/) | 4 | Build | 54 | 16/16 | 0 | 100558 字 | ✅ |
 | 17 | [中医信息学](departments/07-zhineng/17-zhongyi-xinxi-xue/) | 6 | Reference | 36 | 6/6 | 0 | 19545 字 | ✅ |
-| 18 | [工程实践与系统交付](departments/07-zhineng/18-zhineng-gongcheng-shijian/) | 9 | Build | 108 | 6/6 | 0 | 7714 字 | ✅ |
-| 19 | [智能系毕业设计与知识移交](departments/07-zhineng/19-zhineng-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 8826 字 | ✅ |
+| 18 | [工程实践与系统交付](departments/07-zhineng/18-zhineng-gongcheng-shijian/) | 9 | Build | 108 | 6/6 | 0 | 23073 字 | ✅ |
+| 19 | [智能系毕业设计与知识移交](departments/07-zhineng/19-zhineng-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 21680 字 | ✅ |
 
 ### 👁️ 五官口腔系 — ✅（144/144 章 · 1098 学时）
 
@@ -478,8 +478,8 @@
 | 13 | [口腔正畸学](departments/08-wuguan/13-kouqiang-zhengji-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 43015 字 | ✅ |
 | 14 | [中医嗓音医学](departments/08-wuguan/14-zhongyi-sangyin-yixue/) | 7 | Build | 54 | 8/8 | 0 | 42209 字 | ✅ |
 | 15 | [中医美容与皮肤治疗学](departments/08-wuguan/15-zhongyi-meirong-pifu/) | 8 | Build | 54 | 8/8 | 0 | 39080 字 | ✅ |
-| 16 | [五官口腔临床轮转](departments/08-wuguan/16-wuguan-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 7598 字 | ✅ |
-| 17 | [五官口腔毕业设计与知识移交](departments/08-wuguan/17-wuguan-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 9084 字 | ✅ |
+| 16 | [五官口腔临床轮转](departments/08-wuguan/16-wuguan-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 23210 字 | ✅ |
+| 17 | [五官口腔毕业设计与知识移交](departments/08-wuguan/17-wuguan-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 21024 字 | ✅ |
 
 ### 🧬 基础医学院 — ✅（315/315 章 · 1035 学时）
 
@@ -500,8 +500,8 @@
 | 13 | [免疫学基础与病原生物学](departments/09-jichu/13-mianyi-bingyuan-shengwu/) | 4 | Core | 54 | 15/15 | 0 | 383210 字 | ✅ |
 | 14 | [疾病学基础](departments/09-jichu/14-jibing-xue-jichu/) | 4 | Core | 54 | 18/18 | 0 | 422990 字 | ✅ |
 | 15 | [流行病学](departments/09-jichu/15-liuxingbing-xue/) | 5 | Core | 45 | 18/18 | 0 | 382809 字 | ✅ |
-| 16 | [科研实训与实验设计](departments/09-jichu/16-jichu-keyan-shixun/) | 9 | Build | 108 | 6/6 | 0 | 7544 字 | ✅ |
-| 17 | [基础医学毕业设计与知识移交](departments/09-jichu/17-jichu-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 9337 字 | ✅ |
+| 16 | [科研实训与实验设计](departments/09-jichu/16-jichu-keyan-shixun/) | 9 | Build | 108 | 6/6 | 0 | 23387 字 | ✅ |
+| 17 | [基础医学毕业设计与知识移交](departments/09-jichu/17-jichu-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 21981 字 | ✅ |
 
 ## 下一步（按学期推进）
 
