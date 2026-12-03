@@ -330,7 +330,7 @@
 | 01 | [经络学](departments/03-zhenjiu/01-jingluo-xue/) | 2 | Core | 72 | 10/10 | 0 | 166169 字 | ✅ |
 | 02 | [腧穴学](departments/03-zhenjiu/02-shuxue-xue/) | 3 | Core | 90 | 12/12 | 0 | 150463 字 | ✅ |
 | 03 | [针灸医籍选](departments/03-zhenjiu/03-zhenjiu-yiji-xuan/) | 3 | Reference | 54 | 8/8 | 0 | 208975 字 | ✅ |
-| 04 | [中医气功学](departments/03-zhenjiu/04-qigong-xue/) | 3 | Reference | 36 | 7/7 | 0 | 234816 字 | ✅ |
+| 04 | [中医气功学](departments/03-zhenjiu/04-qigong-xue/) | 3 | Reference | 36 | 7/7 | 0 | 246032 字 | ✅ |
 | 05 | [推拿学](departments/03-zhenjiu/05-tuina-xue/) | 4 | Clinic | 72 | 10/10 | 0 | 232665 字 | ✅ |
 | 06 | [推拿手法学](departments/03-zhenjiu/06-tuina-shoufa-xue/) | 4 | Build | 54 | 8/8 | 0 | 289453 字 | ✅ |
 | 07 | [刺法灸法学](departments/03-zhenjiu/07-cifa-jiufa-xue/) | 4 | Core | 72 | 10/10 | 0 | 234469 字 | ✅ |
@@ -343,10 +343,10 @@
 | 14 | [针灸镇痛与麻醉](departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/) | 7 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 15 | [中医康复学](departments/03-zhenjiu/15-zhongyi-kangfu-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 16 | [针灸学](departments/03-zhenjiu/16-zhenjiu-xue/) | 5 | Core | 72 | 30/30 | 0 | 342303 字 | ✅ |
-| 17 | [各家针灸学说](departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/) | 6 | Reference | 36 | 12/12 | 0 | 167166 字 | ✅ |
+| 17 | [各家针灸学说](departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/) | 6 | Reference | 36 | 12/12 | 0 | 183338 字 | ✅ |
 | 18 | [推拿功法学](departments/03-zhenjiu/18-tuina-gongfa-xue/) | 4 | Build | 54 | 12/12 | 0 | 122604 字 | ✅ |
-| 19 | [推拿治疗学](departments/03-zhenjiu/19-tuina-zhiliao-xue/) | 7 | Clinic | 54 | 12/12 | 0 | 176070 字 | ✅ |
-| 20 | [小儿推拿学](departments/03-zhenjiu/20-xiaoer-tuina-xue/) | 8 | Clinic | 36 | 12/12 | 0 | 173455 字 | ✅ |
+| 19 | [推拿治疗学](departments/03-zhenjiu/19-tuina-zhiliao-xue/) | 7 | Clinic | 54 | 12/12 | 0 | 189672 字 | ✅ |
+| 20 | [小儿推拿学](departments/03-zhenjiu/20-xiaoer-tuina-xue/) | 8 | Clinic | 36 | 12/12 | 0 | 173747 字 | ✅ |
 | 21 | [针灸临床轮转](departments/03-zhenjiu/21-zhenjiu-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 8503 字 | ✅ |
 | 22 | [针灸毕业设计与知识移交](departments/03-zhenjiu/22-zhenjiu-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 8847 字 | ✅ |
 
