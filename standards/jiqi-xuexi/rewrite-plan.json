@@ -4,7 +4,7 @@
   "book": "机器学习",
   "baseline": "见章首「源」行（import_textbooks 抽取的底本工作簿）",
   "status": "complete",
-  "note": "草稿：src / n3 / n4 / check 已从仓库现有材料取到；N.2 与 N.5 必须人写（各 ≥200 汉字），写完把 status 改成 complete。",
+  "note": "判断层以 textbook-hand.json 为准：本课教材由 build_textbook_from_units 从 hand 渲染，plan.chapters 不再参与生成，保留仅为可溯源与将来比对。改判断层请改 hand。",
   "chapters": [
     {
       "n": 1,
@@ -266,5 +266,7 @@
   "mergedAt": "2026-12-03T12:17:44.526Z",
   "mergedFrom": [
     "p1.json"
-  ]
+  ],
+  "authority": "hand",
+  "supersededBy": "standards/jiqi-xuexi/textbook-hand.json"
 }

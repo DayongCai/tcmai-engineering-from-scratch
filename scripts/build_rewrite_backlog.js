@@ -54,6 +54,7 @@ for (const d of fs.readdirSync(STD)) {
   rows.push({
     dept: plan.dept || '', dir: d, book: plan.book || plan.subject || d,
     subject: plan.subject || d, chapters: chs.length, need, thin, n2med,
+    authority: plan.authority || 'plan',
     status: plan.status || 'complete', noPlan: false,
     n3given: chs.filter((c) => hanzi(c.n3) >= 60).length,
     quiz: chs.filter((c) => (c.check || []).length > 0).length,
@@ -119,6 +120,11 @@ L.push('本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 
 L.push('教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。');
 L.push('');
 L.push(`- 已完工：**${done.length} 门 / ${sum(done, (r) => r.chapters)} 章**`);
+const handOwned = rows.filter((r) => r.authority === 'hand');
+if (handOwned.length) {
+  L.push(`- hand 属主：**${handOwned.length} 门**（判断层在 \`textbook-hand.json\`，教材由 build_textbook_from_units 渲染；` +
+    `plan 里的 chapters 仅存副本，标注 authority=hand）：${handOwned.map((r) => r.book).join('、')}`);
+}
 L.push(`- 待写：**${todo.length} 门 / ${sum(todo, (r) => r.chapters)} 章 / ${sum(todo, (r) => r.need)} 段**` +
   `（预计 **${(sum(todo, est) / 10000).toFixed(1)} 万汉字**，按判断层 ${PER_CHAPTER} 汉字/章估）`);
 L.push('');
@@ -146,7 +152,7 @@ for (const d of byDept) {
   L.push('| 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |');
   L.push('|---|---|--:|--:|--:|--:|---|');
   for (const r of rs) {
-    L.push(`| ${r.book}${r.book === r.subject ? '' : `（${r.subject}）`} | \`${r.noPlan ? 'standards/?（无 plan）' : `standards/${r.dir}`}\` | ${r.chapters} | ${r.per || '—'} | ${r.need} | ${(est(r) / 10000).toFixed(2)} 万 | ${r.noPlan ? '无 plan' : r.thin ? `薄 · n2 中位 ${r.n2med}` : `草稿 ${r.n3given}/${r.chapters} N.3`} |`);
+    L.push(`| ${r.book}${r.book === r.subject ? '' : `（${r.subject}）`} | \`${r.noPlan ? 'standards/?（无 plan）' : `standards/${r.dir}`}\` | ${r.chapters} | ${r.per || '—'} | ${r.need} | ${(est(r) / 10000).toFixed(2)} 万 | ${r.noPlan ? '无 plan' : r.authority === 'hand' ? 'hand 属主（判断层在 textbook-hand.json）' : r.thin ? `薄 · n2 中位 ${r.n2med}` : `草稿 ${r.n3given}/${r.chapters} N.3`} |`);
   }
   L.push('');
 }
