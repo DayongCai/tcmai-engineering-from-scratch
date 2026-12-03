@@ -274,7 +274,7 @@
 | # | 学科 | 学期 | 类型 | 学时 | 章节 | 视频 [tcmP] | 教材 [textbooks] | 状态 |
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [中医基础理论](departments/01-zhongyi/01-zhongyi-jichu-lilun/) | 1 | Core | 72 | 10/10 | 0 | 51091 字 | ✅ |
-| 02 | [医古文](departments/01-zhongyi/02-yi-gu-wen/) | 1 | Core | 54 | 8/8 | 0 | 161179 字 | ✅ |
+| 02 | [医古文](departments/01-zhongyi/02-yi-gu-wen/) | 1 | Core | 54 | 8/8 | 0 | 169340 字 | ✅ |
 | 03 | [中国医学史](departments/01-zhongyi/03-zhongguo-yixue-shi/) | 1 | Reference | 36 | 8/8 | 0 | 132319 字 | ✅ |
 | 04 | [中医体质学](departments/01-zhongyi/04-zhongyi-tizhi-xue/) | 4 | Core | 54 | 8/8 | 0 | 25293 字 | ✅ |
 | 05 | [中医诊断学](departments/01-zhongyi/05-zhongyi-zhen-duan-xue/) | 3 | Core | 90 | 12/12 | 0 | 27465 字 | ✅ |
@@ -286,7 +286,7 @@
 | 11 | [中医外科学](departments/01-zhongyi/11-zhongyi-waike-xue/) | 6 | Clinic | 72 | 13/13 | 0 | 279933 字 | ✅ |
 | 12 | [中医妇科学](departments/01-zhongyi/12-zhongyi-fuke-xue/) | 6 | Clinic | 72 | 13/13 | 0 | 276571 字 | ✅ |
 | 13 | [中医儿科学](departments/01-zhongyi/13-zhongyi-erke-xue/) | 6 | Clinic | 72 | 14/14 | 0 | 266011 字 | ✅ |
-| 14 | [中医证候学](departments/01-zhongyi/14-zhongyi-zhenghou-xue/) | 7 | Build | 72 | 27/27 | 0 | 2533179 字 | ✅ |
+| 14 | [中医证候学](departments/01-zhongyi/14-zhongyi-zhenghou-xue/) | 7 | Build | 72 | 27/27 | 0 | 2532365 字 | ✅ |
 | 15 | [中医各家学说](departments/01-zhongyi/15-zhongyi-gejia-xueshuo/) | 7 | Reference | 54 | 8/8 | 0 | 385313 字 | ✅ |
 | 16 | [中医哲学史](departments/01-zhongyi/16-zhongyi-zhexue-shi/) | 2 | Reference | 36 | 8/8 | 0 | 45312 字 | ✅ |
 | 17 | [中医急诊学](departments/01-zhongyi/17-zhongyi-jizhen-xue/) | 8 | Reference | 36 | 12/12 | 0 | 179082 字 | ✅ |
@@ -423,7 +423,7 @@
 | 13 | [临床科研方法学](departments/06-guanli/13-linchuang-keyan-fangfa/) | 7 | Build | 54 | 8/8 | 0 | 431050 字 | ✅ |
 | 14 | [中医药知识产权与成果转化](departments/06-guanli/14-zhishichanquan-zhuanhua/) | 8 | Reference | 36 | 6/6 | 0 | 0 字 | ✅ |
 | 15 | [中医国际教育与传播](departments/06-guanli/15-zhongyi-guojijiaoyu/) | 8 | Reference | 36 | 6/6 | 0 | 0 字 | ✅ |
-| 16 | [公共管理学](departments/06-guanli/16-gonggong-guanli-xue/) | 6 | Reference | 36 | 18/18 | 0 | 324189 字 | ✅ |
+| 16 | [公共管理学](departments/06-guanli/16-gonggong-guanli-xue/) | 6 | Reference | 36 | 18/18 | 0 | 328696 字 | ✅ |
 | 17 | [管理学基础](departments/06-guanli/17-guanli-xue-jichu/) | 6 | Reference | 36 | 18/18 | 0 | 371850 字 | ✅ |
 | 18 | [管理心理学](departments/06-guanli/18-guanli-xinli-xue/) | 6 | Reference | 36 | 18/18 | 0 | 291606 字 | ✅ |
 | 19 | [社会医学](departments/06-guanli/19-shehui-yixue/) | 7 | Reference | 36 | 18/18 | 0 | 359453 字 | ✅ |
