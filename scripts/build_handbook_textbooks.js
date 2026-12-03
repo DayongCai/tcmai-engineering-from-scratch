@@ -145,7 +145,11 @@ function renderChapter(sub, c, total) {
   L.push('');
   L.push('## H.6 常见失效与处置');
   L.push('');
-  for (const f of c.failure) L.push(`- ${Array.isArray(f) ? `**${f[0]}** → ${f[1]}` : f}`);
+  for (const f of c.failure) {
+    if (Array.isArray(f) && f.length >= 4) L.push(`- **${f[0]}** → ${f[1]}；当场识别：${f[2]}；纠正：${f[3]}`);
+    else if (Array.isArray(f)) L.push(`- **${f[0]}** → ${f[1]}`);
+    else L.push(`- ${f}`);
+  }
   L.push('');
   L.push(`## H.7 ${isRotation ? '出科考核' : '中期检查与答辩要点'}`);
   L.push('');

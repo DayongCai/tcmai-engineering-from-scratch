@@ -17,8 +17,8 @@
   "chaptersPct": 100,
   "textbookSubjects": 189,
   "textbookChapters": 2454,
-  "hanzi": 37895036,
-  "nonWs": 46459978,
+  "hanzi": 38181033,
+  "nonWs": 46806449,
   "syndromes": 97,
   "syndromeUnits": 104,
   "shanghanTiao": 398,
@@ -125,17 +125,17 @@
    "kind": "教材过薄",
    "n": 76,
    "detail": [
-    "管理实习与实践 1253 字/章",
-    "科研实训与实验设计 1257 字/章",
-    "工程实践与系统交付 1286 字/章",
-    "中药专业实践 1392 字/章",
+    "管理实习与实践 3440 字/章",
+    "中药专业实践 3474 字/章",
     "基础护理学 3798 字/章",
+    "工程实践与系统交付 3846 字/章",
+    "科研实训与实验设计 3898 字/章",
     "脊柱病学 3916 字/章",
     "中医体质学 3967 字/章",
     "运动医学与损伤防护 3994 字/章",
     "急危重症护理学 4029 字/章",
     "中医信息学 4030 字/章",
-    "另有 14 个结课类学科（毕业设计/知识移交）单章 1002/1193/1266/1354/1357/1417/1454/1471/1475/1486/1493/1514/1556/1568 字，属体例例外"
+    "另有 14 个结课类学科（毕业设计/知识移交）单章 3336/3350/3375/3392/3411/3421/3423/3462/3496/3504/3613/3664/3790/3868 字，属体例例外"
    ],
    "fix": "正文类学科低于 8,000 字/章的优先补写（本科教材单章通常 1–1.5 万字）；结课类不计入"
   },
@@ -181,7 +181,7 @@
    "chaptersTarget": 291,
    "chaptersBuilt": 291,
    "textbookSubjects": 23,
-   "hanzi": 7185353,
+   "hanzi": 7262476,
    "thin": 4,
    "noBook": 0,
    "videos": 24
@@ -194,7 +194,7 @@
    "chaptersTarget": 235,
    "chaptersBuilt": 235,
    "textbookSubjects": 21,
-   "hanzi": 3612968,
+   "hanzi": 3638774,
    "thin": 8,
    "noBook": 0,
    "videos": 0
@@ -207,7 +207,7 @@
    "chaptersTarget": 228,
    "chaptersBuilt": 228,
    "textbookSubjects": 22,
-   "hanzi": 3271834,
+   "hanzi": 3295023,
    "thin": 6,
    "noBook": 0,
    "videos": 0
@@ -220,7 +220,7 @@
    "chaptersTarget": 150,
    "chaptersBuilt": 150,
    "textbookSubjects": 17,
-   "hanzi": 1332022,
+   "hanzi": 1356287,
    "thin": 12,
    "noBook": 0,
    "videos": 0
@@ -233,7 +233,7 @@
    "chaptersTarget": 348,
    "chaptersBuilt": 348,
    "textbookSubjects": 27,
-   "hanzi": 8069950,
+   "hanzi": 8096797,
    "thin": 4,
    "noBook": 0,
    "videos": 0
@@ -246,7 +246,7 @@
    "chaptersTarget": 292,
    "chaptersBuilt": 292,
    "textbookSubjects": 26,
-   "hanzi": 6071131,
+   "hanzi": 6095646,
    "thin": 9,
    "noBook": 0,
    "videos": 0
@@ -259,7 +259,7 @@
    "chaptersTarget": 166,
    "chaptersBuilt": 166,
    "textbookSubjects": 19,
-   "hanzi": 1052198,
+   "hanzi": 1080411,
    "thin": 18,
    "noBook": 0,
    "videos": 0
@@ -272,7 +272,7 @@
    "chaptersTarget": 144,
    "chaptersBuilt": 144,
    "textbookSubjects": 17,
-   "hanzi": 1286321,
+   "hanzi": 1313873,
    "thin": 11,
    "noBook": 0,
    "videos": 0
@@ -285,7 +285,7 @@
    "chaptersTarget": 315,
    "chaptersBuilt": 315,
    "textbookSubjects": 17,
-   "hanzi": 6013259,
+   "hanzi": 6041746,
    "thin": 4,
    "noBook": 0,
    "videos": 0
