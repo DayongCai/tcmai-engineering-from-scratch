@@ -38,10 +38,17 @@ for (const d of fs.readdirSync(STD)) {
   const chs = plan.chapters || [];
   const n2done = chs.filter((c) => hanzi(c.n2) >= 200).length;
   const n5done = chs.filter((c) => hanzi(c.n5) >= 200).length;
-  const need = (chs.length - n2done) + (chs.length - n5done);
+  let need = (chs.length - n2done) + (chs.length - n5done);
+  // ③ 已经注入了、但判断层只是「过门线」的课：n2 每章 200–600 汉字，
+  // 读起来像三条结论而不是一节判断。这类课时报表会算「已完工」，
+  // 但拿它当判断层是自欺，所以单列一档，按每章补 n2+n5 计。
+  const n2s = chs.map((c) => hanzi(c.n2)).filter((x) => x > 0).sort((a, b) => a - b);
+  const n2med = n2s.length ? n2s[Math.floor(n2s.length / 2)] : 0;
+  let thin = false;
+  if (need === 0 && n2med > 0 && n2med < 650) { thin = true; need = chs.length * 2; }
   rows.push({
     dept: plan.dept || '', dir: d, book: plan.book || plan.subject || d,
-    subject: plan.subject || d, chapters: chs.length, need,
+    subject: plan.subject || d, chapters: chs.length, need, thin, n2med,
     status: plan.status || 'complete', noPlan: false,
     n3given: chs.filter((c) => hanzi(c.n3) >= 60).length,
     quiz: chs.filter((c) => (c.check || []).length > 0).length,
@@ -134,7 +141,7 @@ for (const d of byDept) {
   L.push('| 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |');
   L.push('|---|---|--:|--:|--:|--:|---|');
   for (const r of rs) {
-    L.push(`| ${r.book}${r.book === r.subject ? '' : `（${r.subject}）`} | \`${r.noPlan ? 'standards/?（无 plan）' : `standards/${r.dir}`}\` | ${r.chapters} | ${r.per || '—'} | ${r.need} | ${(est(r) / 10000).toFixed(2)} 万 | ${r.noPlan ? '无 plan' : `草稿 ${r.n3given}/${r.chapters} N.3`} |`);
+    L.push(`| ${r.book}${r.book === r.subject ? '' : `（${r.subject}）`} | \`${r.noPlan ? 'standards/?（无 plan）' : `standards/${r.dir}`}\` | ${r.chapters} | ${r.per || '—'} | ${r.need} | ${(est(r) / 10000).toFixed(2)} 万 | ${r.noPlan ? '无 plan' : r.thin ? `薄 · n2 中位 ${r.n2med}` : `草稿 ${r.n3given}/${r.chapters} N.3`} |`);
   }
   L.push('');
 }
