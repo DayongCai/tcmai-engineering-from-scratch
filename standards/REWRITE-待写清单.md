@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**48 门 / 745 章**
-- 待写：**52 门 / 890 章 / 1780 段**（预计 **231.4 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**51 门 / 799 章**
+- 待写：**49 门 / 836 章 / 1672 段**（预计 **217.4 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -22,7 +22,7 @@
 | 02-zhongyao | 12 | 173 | 346 | 45.0 万 |
 | 03-zhenjiu | 3 | 52 | 104 | 13.5 万 |
 | 04-gushang | 3 | 39 | 78 | 10.1 万 |
-| 05-huli | 4 | 72 | 144 | 18.7 万 |
+| 05-huli | 1 | 18 | 36 | 4.7 万 |
 | 06-guanli | 10 | 180 | 360 | 46.8 万 |
 | 07-zhineng | 3 | 76 | 152 | 19.8 万 |
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
@@ -69,13 +69,10 @@
 | 骨科影像诊断学（09-guke-yingxiang-zhenduan） | `standards/gushang-yingxiang` | 13 | — | 26 | 3.38 万 | 草稿 13/13 N.3 |
 | 中医骨伤科学基础（03-gushang-kexue-jichu） | `standards/gushang-jichu` | 11 | — | 22 | 2.86 万 | 薄 · n2 中位 246 |
 
-## 05-huli（4 门 / 72 章 / 144 段 / 约 18.7 万汉字）
+## 05-huli（1 门 / 18 章 / 36 段 / 约 4.7 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
-| 护理学导论（16-huli-xue-daolun） | `standards/huli-daolun` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 398 |
-| 急救护理学（20-jijiu-huli-xue） | `standards/jijiu-huli` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 424 |
-| 精神科护理学（23-jingshenke-huli-xue） | `standards/jingshenke-huli-xue` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 389 |
 | 内科护理学（07-neike-huli-xue） | `standards/neike-huli` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 579 |
 
 ## 06-guanli（10 门 / 180 章 / 360 段 / 约 46.8 万汉字）

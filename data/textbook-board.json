@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 43493460,
+    "baseNonWs": 43573129,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 36035077,
-    "nonWs": 44197060,
-    "metaWords": 35146609,
+    "hanzi": 36104666,
+    "nonWs": 44276729,
+    "metaWords": 35212944,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -11136,10 +11136,10 @@
             "dir": "textbooks/05-huli/16-huli-xue-daolun",
             "exists": true,
             "chapters": 18,
-            "hanzi": 359373,
-            "nonWs": 408155,
+            "hanzi": 382048,
+            "nonWs": 433287,
             "metaChapters": 18,
-            "metaWords": 361064,
+            "metaWords": 382048,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -11166,7 +11166,9 @@
             "depth": 0,
             "order": 1
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -11345,10 +11347,10 @@
             "dir": "textbooks/05-huli/20-jijiu-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 356973,
-            "nonWs": 406080,
+            "hanzi": 381523,
+            "nonWs": 434772,
             "metaChapters": 18,
-            "metaWords": 356613,
+            "metaWords": 381523,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -11374,7 +11376,9 @@
             "depth": 1,
             "order": 11
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -11502,10 +11506,10 @@
             "dir": "textbooks/05-huli/23-jingshenke-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 390915,
-            "nonWs": 438721,
+            "hanzi": 413279,
+            "nonWs": 464566,
             "metaChapters": 18,
-            "metaWords": 392838,
+            "metaWords": 413279,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -11534,7 +11538,9 @@
             "depth": 2,
             "order": 21
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -11749,10 +11755,10 @@
             "dir": "textbooks/05-huli/16-huli-xue-daolun",
             "exists": true,
             "chapters": 18,
-            "hanzi": 359373,
-            "nonWs": 408155,
+            "hanzi": 382048,
+            "nonWs": 433287,
             "metaChapters": 18,
-            "metaWords": 361064,
+            "metaWords": 382048,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -11779,7 +11785,9 @@
             "depth": 0,
             "order": 1
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -12250,10 +12258,10 @@
             "dir": "textbooks/05-huli/20-jijiu-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 356973,
-            "nonWs": 406080,
+            "hanzi": 381523,
+            "nonWs": 434772,
             "metaChapters": 18,
-            "metaWords": 356613,
+            "metaWords": 381523,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -12279,7 +12287,9 @@
             "depth": 1,
             "order": 11
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -12769,10 +12779,10 @@
             "dir": "textbooks/05-huli/23-jingshenke-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 390915,
-            "nonWs": 438721,
+            "hanzi": 413279,
+            "nonWs": 464566,
             "metaChapters": 18,
-            "metaWords": 392838,
+            "metaWords": 413279,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -12801,7 +12811,9 @@
             "depth": 2,
             "order": 21
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -13697,14 +13709,14 @@
         "baseChapters": 406,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 9119912,
+        "baseNonWs": 9199581,
         "extNonWs": 0,
         "hbNonWs": 23059,
         "coverageBaseHours": 88,
         "textbookHours": 1494,
         "chapters": 418,
-        "hanzi": 7988052,
-        "nonWs": 9142971,
+        "hanzi": 8057641,
+        "nonWs": 9222640,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "2–10",
@@ -23738,6 +23750,14 @@
       "detail": "源表 409,469 字 → meta 422,761 字（+13,292）"
     },
     {
+      "slug": "05-huli/16-huli-xue-daolun",
+      "title": "护理学导论",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 361,064 字 → meta 382,048 字（+20,984）"
+    },
+    {
       "slug": "05-huli/17-huli-xinli-xue",
       "title": "护理心理学",
       "flags": [
@@ -23762,6 +23782,14 @@
       "detail": "源表 409,261 字 → meta 422,748 字（+13,487）"
     },
     {
+      "slug": "05-huli/20-jijiu-huli-xue",
+      "title": "急救护理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 356,613 字 → meta 381,523 字（+24,910）"
+    },
+    {
       "slug": "05-huli/21-laonian-huli-xue",
       "title": "老年护理学",
       "flags": [
@@ -23776,6 +23804,14 @@
         "registry-meta-chars"
       ],
       "detail": "源表 349,892 字 → meta 372,039 字（+22,147）"
+    },
+    {
+      "slug": "05-huli/23-jingshenke-huli-xue",
+      "title": "精神科护理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 392,838 字 → meta 413,279 字（+20,441）"
     },
     {
       "slug": "05-huli/24-zhongyi-huli-xue",
@@ -24024,7 +24060,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 36035077,
+    "diskHanzi": 36104666,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []

@@ -195,7 +195,7 @@
 
 聚焦：中医护理特色技术 + 现代护理全科能力
 
-学时覆盖：底本 88% → 含外源/手册 100% · 章 418（底本 406 + 外源 0）· 正文 914.3 万 · 占用学期 2–10 · 峰值周学时 15（第 5 学期）
+学时覆盖：底本 88% → 含外源/手册 100% · 章 418（底本 406 + 外源 0）· 正文 922.3 万 · 占用学期 2–10 · 峰值周学时 15（第 5 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -505,11 +505,14 @@
 | 急危重症护理学 `05-huli/12-jiwei-zhengzheng-huli` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 护理管理学 `05-huli/13-huli-guanli-xue` | `registry-meta-chars` | 源表 390,551 字 → meta 395,839 字（+5,288） |
 | 护理伦理与法规 `05-huli/14-huli-lunli-fagui` | `registry-meta-chars` | 源表 409,469 字 → meta 422,761 字（+13,292） |
+| 护理学导论 `05-huli/16-huli-xue-daolun` | `registry-meta-chars` | 源表 361,064 字 → meta 382,048 字（+20,984） |
 | 护理心理学 `05-huli/17-huli-xinli-xue` | `registry-meta-chars` | 源表 375,879 字 → meta 403,061 字（+27,182） |
 | 护理综合技能 `05-huli/18-huli-zonghe-jineng` | `registry-meta-chars` | 源表 400,474 字 → meta 424,929 字（+24,455） |
 | 护理人文修养与沟通 `05-huli/19-huli-renwen-goutong` | `registry-meta-chars` | 源表 409,261 字 → meta 422,748 字（+13,487） |
+| 急救护理学 `05-huli/20-jijiu-huli-xue` | `registry-meta-chars` | 源表 356,613 字 → meta 381,523 字（+24,910） |
 | 老年护理学 `05-huli/21-laonian-huli-xue` | `registry-meta-chars` | 源表 354,724 字 → meta 377,468 字（+22,744） |
 | 康复护理学 `05-huli/22-kangfu-huli-xue` | `registry-meta-chars` | 源表 349,892 字 → meta 372,039 字（+22,147） |
+| 精神科护理学 `05-huli/23-jingshenke-huli-xue` | `registry-meta-chars` | 源表 392,838 字 → meta 413,279 字（+20,441） |
 | 中医护理学 `05-huli/24-zhongyi-huli-xue` | `registry-meta-chars` | 源表 354,798 字 → meta 370,119 字（+15,321） |
 | 中医临床护理学 `05-huli/25-zhongyi-linchuang-huli` | `registry-meta-chars` | 源表 363,392 字 → meta 381,690 字（+18,298） |
 | 医学统计学 `06-guanli/01-yixue-tongjixue` | `registry-meta-chars` | 源表 367,273 字 → meta 358,630 字（-8,643） |
