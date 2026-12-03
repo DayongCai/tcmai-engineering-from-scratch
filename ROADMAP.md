@@ -488,8 +488,8 @@
 | 01 | [人体解剖学](departments/09-jichu/01-renti-jiepou-xue/) | 1 | Core | 72 | 10/10 | 0 | 240502 字 | ✅ |
 | 02 | [组织学与胚胎学](departments/09-jichu/02-zuzhi-peitai-xue/) | 1 | Core | 54 | 20/20 | 0 | 487739 字 | ✅ |
 | 03 | [医学细胞生物学](departments/09-jichu/03-yixue-xibao-shengwu-xue/) | 1 | Core | 36 | 12/12 | 0 | 205699 字 | ✅ |
-| 04 | [医学生物学](departments/09-jichu/04-yixue-shengwu-xue/) | 2 | Core | 36 | 16/16 | 0 | 365868 字 | ✅ |
-| 05 | [正常人体学](departments/09-jichu/05-zhengchang-renti-xue/) | 2 | Core | 72 | 18/18 | 0 | 406942 字 | ✅ |
+| 04 | [医学生物学](departments/09-jichu/04-yixue-shengwu-xue/) | 2 | Core | 36 | 16/16 | 0 | 397576 字 | ✅ |
+| 05 | [正常人体学](departments/09-jichu/05-zhengchang-renti-xue/) | 2 | Core | 72 | 18/18 | 0 | 428916 字 | ✅ |
 | 06 | [生理学](departments/09-jichu/06-shengli-xue/) | 2 | Core | 72 | 11/11 | 0 | 271109 字 | ✅ |
 | 07 | [生物化学](departments/09-jichu/07-shenghua-xue/) | 2 | Core | 72 | 21/21 | 0 | 513241 字 | ✅ |
 | 08 | [局部解剖学](departments/09-jichu/08-jubu-jiepou-xue/) | 3 | Core | 54 | 9/9 | 0 | 224498 字 | ✅ |
@@ -498,8 +498,8 @@
 | 11 | [病理生理学](departments/09-jichu/11-bingli-shengli-xue/) | 4 | Core | 54 | 53/53 | 0 | 416461 字 | ✅ |
 | 12 | [药理学](departments/09-jichu/12-yaoli-xue/) | 4 | Core | 72 | 49/49 | 0 | 1217485 字 | ✅ |
 | 13 | [免疫学基础与病原生物学](departments/09-jichu/13-mianyi-bingyuan-shengwu/) | 4 | Core | 54 | 15/15 | 0 | 355768 字 | ✅ |
-| 14 | [疾病学基础](departments/09-jichu/14-jibing-xue-jichu/) | 4 | Core | 54 | 18/18 | 0 | 403040 字 | ✅ |
-| 15 | [流行病学](departments/09-jichu/15-liuxingbing-xue/) | 5 | Core | 45 | 18/18 | 0 | 363370 字 | ✅ |
+| 14 | [疾病学基础](departments/09-jichu/14-jibing-xue-jichu/) | 4 | Core | 54 | 18/18 | 0 | 422990 字 | ✅ |
+| 15 | [流行病学](departments/09-jichu/15-liuxingbing-xue/) | 5 | Core | 45 | 18/18 | 0 | 382809 字 | ✅ |
 | 16 | [科研实训与实验设计](departments/09-jichu/16-jichu-keyan-shixun/) | 9 | Build | 108 | 6/6 | 0 | 7544 字 | ✅ |
 | 17 | [基础医学毕业设计与知识移交](departments/09-jichu/17-jichu-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 9337 字 | ✅ |
 
