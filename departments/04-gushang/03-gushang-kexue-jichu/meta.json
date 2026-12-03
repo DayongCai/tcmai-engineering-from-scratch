@@ -23,7 +23,7 @@
     "id": "textbooks",
     "path": "textbooks/04-gushang/03-gushang-kexue-jichu",
     "chaptersWritten": 11,
-    "words": 370455,
+    "words": 350831,
     "status": "wip",
     "layer": "source+rewrite",
     "source": "standards/materials/textbooks-batch/registry.json#中医骨伤科学",

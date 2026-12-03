@@ -273,7 +273,17 @@ def render_tables(st: dict) -> list:
 
 
 def render_chapter(n: int) -> str:
-    b = next(c for c in CHAPTERS if c["n"] == n)
+    b = dict(next(c for c in CHAPTERS if c["n"] == n))
+    # 判断层（N.2–N.5）以 standards/jingui/rewrite-plan.json 为准：那份是可评审、可复算的数据，
+    # 本模块里的论述是它早年的薄版本。plan 在就拿 plan，不在就回落到模块原文。
+    _p = os.path.join(ROOT, "standards", "jingui", "rewrite-plan.json")
+    if os.path.exists(_p):
+        _plan = json.load(open(_p, encoding="utf-8"))
+        _ch = next((c for c in _plan.get("chapters", []) if int(c.get("n", 0)) == n), None)
+        if _ch:
+            for k_src, k_dst in (("n2", "n2"), ("n3", "n3"), ("n4", "n4"), ("n5", "n5")):
+                if _ch.get(k_src):
+                    b[k_dst] = _ch[k_src]
     st = stats(n)
     title = CH[n]["title"]
     lines = []
