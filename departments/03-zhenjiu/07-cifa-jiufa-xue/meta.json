@@ -23,7 +23,7 @@
     "id": "textbooks",
     "path": "textbooks/03-zhenjiu/07-cifa-jiufa-xue",
     "chaptersWritten": 12,
-    "words": 234469,
+    "words": 236205,
     "status": "wip",
     "layer": "source+rewrite",
     "source": "standards/materials/textbooks-batch/registry.json#针法灸法学",

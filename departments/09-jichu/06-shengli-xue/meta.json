@@ -23,7 +23,7 @@
     "id": "textbooks",
     "path": "textbooks/09-jichu/06-shengli-xue",
     "chaptersWritten": 11,
-    "words": 252809,
+    "words": 271109,
     "status": "wip",
     "layer": "source+rewrite",
     "source": "standards/materials/textbooks-batch/registry.json#生理学",

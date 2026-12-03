@@ -23,7 +23,7 @@
     "id": "textbooks",
     "path": "textbooks/09-jichu/08-jubu-jiepou-xue",
     "chaptersWritten": 9,
-    "words": 212583,
+    "words": 224498,
     "status": "wip",
     "layer": "source+rewrite",
     "source": "standards/materials/textbooks-batch/registry.json#局部解剖学",

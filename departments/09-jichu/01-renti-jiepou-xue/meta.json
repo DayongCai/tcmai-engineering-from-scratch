@@ -23,7 +23,7 @@
     "id": "textbooks",
     "path": "textbooks/09-jichu/01-renti-jiepou-xue",
     "chaptersWritten": 10,
-    "words": 228077,
+    "words": 240502,
     "status": "wip",
     "layer": "source+rewrite",
     "source": "standards/materials/textbooks-batch/registry.json#人体解剖学",

@@ -122,7 +122,7 @@
 
 聚焦：经络腧穴—刺法灸法—针灸治疗 与推拿康复的完整链条
 
-学时覆盖：底本 87% → 含外源/手册 100% · 章 260（底本 248 + 外源 0）· 正文 395.1 万 · 占用学期 2–10 · 峰值周学时 14（第 4 学期）
+学时覆盖：底本 87% → 含外源/手册 100% · 章 260（底本 248 + 外源 0）· 正文 403.8 万 · 占用学期 2–10 · 峰值周学时 14（第 4 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -351,7 +351,7 @@
 
 聚焦：形态 · 功能 · 病理 · 药理四条基线：中医概念落地前必须先有的正常与异常人体图景
 
-学时覆盖：底本 82.6% → 含外源/手册 100% · 章 315（底本 303 + 外源 0）· 正文 636.5 万 · 占用学期 1–10 · 峰值周学时 14（第 2 学期）
+学时覆盖：底本 82.6% → 含外源/手册 100% · 章 315（底本 303 + 外源 0）· 正文 656.1 万 · 占用学期 1–10 · 峰值周学时 14（第 2 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -467,9 +467,11 @@
 | 药事管理学 `02-zhongyao/18-yaoshi-guanli-xue` | `chapters-short-decided` | 教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存） |
 | 经络学 `03-zhenjiu/01-jingluo-xue` | `registry-meta-chars` | 源表 137,091 字 → meta 166,169 字（+29,078） |
 | 腧穴学 `03-zhenjiu/02-shuxue-xue` | `registry-meta-chars` | 源表 129,572 字 → meta 150,463 字（+20,891） |
+| 针灸医籍选 `03-zhenjiu/03-zhenjiu-yiji-xuan` | `registry-meta-chars` | 源表 208,975 字 → meta 202,375 字（-6,600） |
 | 中医气功学 `03-zhenjiu/04-qigong-xue` | `registry-meta-chars` | 源表 234,816 字 → meta 246,032 字（+11,216） |
 | 推拿学 `03-zhenjiu/05-tuina-xue` | `registry-meta-chars` | 源表 236,476 字 → meta 232,665 字（-3,811） |
 | 推拿手法学 `03-zhenjiu/06-tuina-shoufa-xue` | `registry-meta-chars` | 源表 294,823 字 → meta 289,453 字（-5,370） |
+| 刺法灸法学 `03-zhenjiu/07-cifa-jiufa-xue` | `registry-meta-chars` | 源表 234,469 字 → meta 236,205 字（+1,736） |
 | 针灸治疗学 `03-zhenjiu/08-zhenjiu-zhiliao-xue` | `registry-meta-chars` | 源表 187,992 字 → meta 196,173 字（+8,181） |
 | 康复医学基础 `03-zhenjiu/09-kangfu-yixue-jichu` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 实验针灸学 `03-zhenjiu/10-shiyan-zhenjiu-xue` | `registry-meta-chars` | 源表 229,401 字 → meta 246,124 字（+16,723） |
@@ -478,6 +480,7 @@
 | 针刀医学 `03-zhenjiu/13-zhendao-yixue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 针灸镇痛与麻醉 `03-zhenjiu/14-zhenjiu-zhentong-mazui` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医康复学 `03-zhenjiu/15-zhongyi-kangfu-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
+| 针灸学 `03-zhenjiu/16-zhenjiu-xue` | `registry-meta-chars` | 源表 342,303 字 → meta 371,136 字（+28,833） |
 | 各家针灸学说 `03-zhenjiu/17-gejia-zhenjiu-xueshuo` | `registry-meta-chars` | 源表 167,166 字 → meta 183,338 字（+16,172） |
 | 推拿功法学 `03-zhenjiu/18-tuina-gongfa-xue` | `registry-meta-chars` | 源表 111,893 字 → meta 122,604 字（+10,711） |
 | 推拿治疗学 `03-zhenjiu/19-tuina-zhiliao-xue` | `registry-meta-chars` | 源表 176,070 字 → meta 189,672 字（+13,602） |
@@ -542,7 +545,14 @@
 | 医学数据安全与隐私保护 `07-zhineng/14-yixue-shuju-anquan-yinsi` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医AI伦理与治理 `07-zhineng/15-zhongyi-ai-lunli-zhili` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 口腔颌面外科学 `08-wuguan/11-kouqiang-hemian-waike` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
+| 人体解剖学 `09-jichu/01-renti-jiepou-xue` | `registry-meta-chars` | 源表 228,077 字 → meta 240,502 字（+12,425） |
+| 组织学与胚胎学 `09-jichu/02-zuzhi-peitai-xue` | `registry-meta-chars` | 源表 454,084 字 → meta 487,739 字（+33,655） |
+| 生理学 `09-jichu/06-shengli-xue` | `registry-meta-chars` | 源表 252,809 字 → meta 271,109 字（+18,300） |
+| 生物化学 `09-jichu/07-shenghua-xue` | `registry-meta-chars` | 源表 478,262 字 → meta 513,241 字（+34,979） |
+| 局部解剖学 `09-jichu/08-jubu-jiepou-xue` | `registry-meta-chars` | 源表 212,583 字 → meta 224,498 字（+11,915） |
 | 医学遗传学 `09-jichu/09-yixue-yichuan-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 12 章 |
+| 病理学 `09-jichu/10-bingli-xue` | `registry-meta-chars` | 源表 477,254 字 → meta 509,241 字（+31,987） |
+| 药理学 `09-jichu/12-yaoli-xue` | `registry-meta-chars` | 源表 1,169,707 字 → meta 1,217,485 字（+47,778） |
 
 ## 复核
 

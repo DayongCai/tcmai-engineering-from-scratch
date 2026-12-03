@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 43863551,
+    "baseNonWs": 44146495,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 36338425,
-    "nonWs": 44567151,
-    "metaWords": 35225253,
+    "hanzi": 36576325,
+    "nonWs": 44850095,
+    "metaWords": 35440261,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -5768,10 +5768,10 @@
             "dir": "textbooks/03-zhenjiu/03-zhenjiu-yiji-xuan",
             "exists": true,
             "chapters": 10,
-            "hanzi": 185206,
-            "nonWs": 228747,
+            "hanzi": 202375,
+            "nonWs": 250020,
             "metaChapters": 10,
-            "metaWords": 208975,
+            "metaWords": 202375,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -5797,7 +5797,9 @@
             "depth": 1,
             "order": 2
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -5974,10 +5976,10 @@
             "dir": "textbooks/03-zhenjiu/07-cifa-jiufa-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 216315,
-            "nonWs": 258435,
+            "hanzi": 236205,
+            "nonWs": 282923,
             "metaChapters": 12,
-            "metaWords": 234469,
+            "metaWords": 236205,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -6003,7 +6005,9 @@
             "depth": 3,
             "order": 7
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -6402,10 +6406,10 @@
             "dir": "textbooks/03-zhenjiu/16-zhenjiu-xue",
             "exists": true,
             "chapters": 30,
-            "hanzi": 336137,
-            "nonWs": 423719,
+            "hanzi": 371136,
+            "nonWs": 464445,
             "metaChapters": 30,
-            "metaWords": 342303,
+            "metaWords": 371136,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -6433,7 +6437,9 @@
             "depth": 4,
             "order": 10
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -6806,10 +6812,10 @@
             "dir": "textbooks/03-zhenjiu/03-zhenjiu-yiji-xuan",
             "exists": true,
             "chapters": 10,
-            "hanzi": 185206,
-            "nonWs": 228747,
+            "hanzi": 202375,
+            "nonWs": 250020,
             "metaChapters": 10,
-            "metaWords": 208975,
+            "metaWords": 202375,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -6835,7 +6841,9 @@
             "depth": 1,
             "order": 2
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -7063,10 +7071,10 @@
             "dir": "textbooks/03-zhenjiu/07-cifa-jiufa-xue",
             "exists": true,
             "chapters": 12,
-            "hanzi": 216315,
-            "nonWs": 258435,
+            "hanzi": 236205,
+            "nonWs": 282923,
             "metaChapters": 12,
-            "metaWords": 234469,
+            "metaWords": 236205,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -7092,7 +7100,9 @@
             "depth": 3,
             "order": 7
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -7209,10 +7219,10 @@
             "dir": "textbooks/03-zhenjiu/16-zhenjiu-xue",
             "exists": true,
             "chapters": 30,
-            "hanzi": 336137,
-            "nonWs": 423719,
+            "hanzi": 371136,
+            "nonWs": 464445,
             "metaChapters": 30,
-            "metaWords": 342303,
+            "metaWords": 371136,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -7240,7 +7250,9 @@
             "depth": 4,
             "order": 10
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "03-zhenjiu",
@@ -8335,14 +8347,14 @@
         "baseChapters": 248,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 3927489,
+        "baseNonWs": 4013976,
         "extNonWs": 0,
         "hbNonWs": 23789,
         "coverageBaseHours": 87,
         "textbookHours": 1386,
         "chapters": 260,
-        "hanzi": 3199776,
-        "nonWs": 3951278,
+        "hanzi": 3271834,
+        "nonWs": 4037765,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "2–10",
@@ -21125,10 +21137,10 @@
             "dir": "textbooks/09-jichu/01-renti-jiepou-xue",
             "exists": true,
             "chapters": 10,
-            "hanzi": 224457,
-            "nonWs": 247558,
+            "hanzi": 240502,
+            "nonWs": 267201,
             "metaChapters": 10,
-            "metaWords": 228077,
+            "metaWords": 240502,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -21152,7 +21164,9 @@
             "depth": 0,
             "order": 3
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -21172,10 +21186,10 @@
             "dir": "textbooks/09-jichu/02-zuzhi-peitai-xue",
             "exists": true,
             "chapters": 20,
-            "hanzi": 463834,
-            "nonWs": 507779,
+            "hanzi": 487739,
+            "nonWs": 535203,
             "metaChapters": 20,
-            "metaWords": 454084,
+            "metaWords": 487739,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -21199,7 +21213,9 @@
             "depth": 0,
             "order": 1
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -21368,7 +21384,7 @@
             "hanzi": 271109,
             "nonWs": 297156,
             "metaChapters": 11,
-            "metaWords": 252809,
+            "metaWords": 271109,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -21395,7 +21411,9 @@
             "depth": 1,
             "order": 7
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -21415,10 +21433,10 @@
             "dir": "textbooks/09-jichu/07-shenghua-xue",
             "exists": true,
             "chapters": 21,
-            "hanzi": 485304,
-            "nonWs": 532147,
+            "hanzi": 513241,
+            "nonWs": 564590,
             "metaChapters": 21,
-            "metaWords": 478262,
+            "metaWords": 513241,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -21444,7 +21462,9 @@
             "depth": 1,
             "order": 4
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -21464,10 +21484,10 @@
             "dir": "textbooks/09-jichu/08-jubu-jiepou-xue",
             "exists": true,
             "chapters": 9,
-            "hanzi": 206436,
-            "nonWs": 230130,
+            "hanzi": 224498,
+            "nonWs": 251395,
             "metaChapters": 9,
-            "metaWords": 212583,
+            "metaWords": 224498,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -21494,7 +21514,9 @@
             "depth": 2,
             "order": 10
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -21563,10 +21585,10 @@
             "dir": "textbooks/09-jichu/10-bingli-xue",
             "exists": true,
             "chapters": 21,
-            "hanzi": 483096,
-            "nonWs": 531485,
+            "hanzi": 509241,
+            "nonWs": 564189,
             "metaChapters": 21,
-            "metaWords": 477254,
+            "metaWords": 509241,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -21594,7 +21616,9 @@
             "depth": 2,
             "order": 8
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -21658,10 +21682,10 @@
             "dir": "textbooks/09-jichu/12-yaoli-xue",
             "exists": true,
             "chapters": 49,
-            "hanzi": 1163737,
-            "nonWs": 1301709,
+            "hanzi": 1217485,
+            "nonWs": 1364687,
             "metaChapters": 49,
-            "metaWords": 1169707,
+            "metaWords": 1217485,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -21688,7 +21712,9 @@
             "depth": 3,
             "order": 13
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -21951,10 +21977,10 @@
             "dir": "textbooks/09-jichu/02-zuzhi-peitai-xue",
             "exists": true,
             "chapters": 20,
-            "hanzi": 463834,
-            "nonWs": 507779,
+            "hanzi": 487739,
+            "nonWs": 535203,
             "metaChapters": 20,
-            "metaWords": 454084,
+            "metaWords": 487739,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -21978,7 +22004,9 @@
             "depth": 0,
             "order": 1
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22042,10 +22070,10 @@
             "dir": "textbooks/09-jichu/01-renti-jiepou-xue",
             "exists": true,
             "chapters": 10,
-            "hanzi": 224457,
-            "nonWs": 247558,
+            "hanzi": 240502,
+            "nonWs": 267201,
             "metaChapters": 10,
-            "metaWords": 228077,
+            "metaWords": 240502,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -22069,7 +22097,9 @@
             "depth": 0,
             "order": 3
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22089,10 +22119,10 @@
             "dir": "textbooks/09-jichu/07-shenghua-xue",
             "exists": true,
             "chapters": 21,
-            "hanzi": 485304,
-            "nonWs": 532147,
+            "hanzi": 513241,
+            "nonWs": 564590,
             "metaChapters": 21,
-            "metaWords": 478262,
+            "metaWords": 513241,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -22118,7 +22148,9 @@
             "depth": 1,
             "order": 4
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22243,7 +22275,7 @@
             "hanzi": 271109,
             "nonWs": 297156,
             "metaChapters": 11,
-            "metaWords": 252809,
+            "metaWords": 271109,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -22270,7 +22302,9 @@
             "depth": 1,
             "order": 7
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22290,10 +22324,10 @@
             "dir": "textbooks/09-jichu/10-bingli-xue",
             "exists": true,
             "chapters": 21,
-            "hanzi": 483096,
-            "nonWs": 531485,
+            "hanzi": 509241,
+            "nonWs": 564189,
             "metaChapters": 21,
-            "metaWords": 477254,
+            "metaWords": 509241,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -22321,7 +22355,9 @@
             "depth": 2,
             "order": 8
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22390,10 +22426,10 @@
             "dir": "textbooks/09-jichu/08-jubu-jiepou-xue",
             "exists": true,
             "chapters": 9,
-            "hanzi": 206436,
-            "nonWs": 230130,
+            "hanzi": 224498,
+            "nonWs": 251395,
             "metaChapters": 9,
-            "metaWords": 212583,
+            "metaWords": 224498,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -22420,7 +22456,9 @@
             "depth": 2,
             "order": 10
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22534,10 +22572,10 @@
             "dir": "textbooks/09-jichu/12-yaoli-xue",
             "exists": true,
             "chapters": 49,
-            "hanzi": 1163737,
-            "nonWs": 1301709,
+            "hanzi": 1217485,
+            "nonWs": 1364687,
             "metaChapters": 49,
-            "metaWords": 1169707,
+            "metaWords": 1217485,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -22564,7 +22602,9 @@
             "depth": 3,
             "order": 13
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -23161,14 +23201,14 @@
         "baseChapters": 303,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 6341704,
+        "baseNonWs": 6538161,
         "extNonWs": 0,
         "hbNonWs": 23038,
         "coverageBaseHours": 82.6,
         "textbookHours": 1035,
         "chapters": 315,
-        "hanzi": 5579046,
-        "nonWs": 6364742,
+        "hanzi": 5744888,
+        "nonWs": 6561199,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "1–10",
@@ -23446,6 +23486,14 @@
       "detail": "源表 129,572 字 → meta 150,463 字（+20,891）"
     },
     {
+      "slug": "03-zhenjiu/03-zhenjiu-yiji-xuan",
+      "title": "针灸医籍选",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 208,975 字 → meta 202,375 字（-6,600）"
+    },
+    {
       "slug": "03-zhenjiu/04-qigong-xue",
       "title": "中医气功学",
       "flags": [
@@ -23468,6 +23516,14 @@
         "registry-meta-chars"
       ],
       "detail": "源表 294,823 字 → meta 289,453 字（-5,370）"
+    },
+    {
+      "slug": "03-zhenjiu/07-cifa-jiufa-xue",
+      "title": "刺法灸法学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 234,469 字 → meta 236,205 字（+1,736）"
     },
     {
       "slug": "03-zhenjiu/08-zhenjiu-zhiliao-xue",
@@ -23532,6 +23588,14 @@
         "meta-disk-mismatch"
       ],
       "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "03-zhenjiu/16-zhenjiu-xue",
+      "title": "针灸学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 342,303 字 → meta 371,136 字（+28,833）"
     },
     {
       "slug": "03-zhenjiu/17-gejia-zhenjiu-xueshuo",
@@ -24048,19 +24112,75 @@
       "detail": "meta 0 章 ≠ 磁盘 10 章"
     },
     {
+      "slug": "09-jichu/01-renti-jiepou-xue",
+      "title": "人体解剖学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 228,077 字 → meta 240,502 字（+12,425）"
+    },
+    {
+      "slug": "09-jichu/02-zuzhi-peitai-xue",
+      "title": "组织学与胚胎学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 454,084 字 → meta 487,739 字（+33,655）"
+    },
+    {
+      "slug": "09-jichu/06-shengli-xue",
+      "title": "生理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 252,809 字 → meta 271,109 字（+18,300）"
+    },
+    {
+      "slug": "09-jichu/07-shenghua-xue",
+      "title": "生物化学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 478,262 字 → meta 513,241 字（+34,979）"
+    },
+    {
+      "slug": "09-jichu/08-jubu-jiepou-xue",
+      "title": "局部解剖学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 212,583 字 → meta 224,498 字（+11,915）"
+    },
+    {
       "slug": "09-jichu/09-yixue-yichuan-xue",
       "title": "医学遗传学",
       "flags": [
         "meta-disk-mismatch"
       ],
       "detail": "meta 0 章 ≠ 磁盘 12 章"
+    },
+    {
+      "slug": "09-jichu/10-bingli-xue",
+      "title": "病理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 477,254 字 → meta 509,241 字（+31,987）"
+    },
+    {
+      "slug": "09-jichu/12-yaoli-xue",
+      "title": "药理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 1,169,707 字 → meta 1,217,485 字（+47,778）"
     }
   ],
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 36338425,
+    "diskHanzi": 36576325,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []

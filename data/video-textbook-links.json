@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2206,
+  "linkedLectures": 2207,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -16181,8 +16181,8 @@
    "textbookChapters": 10,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 4,
-   "unlinkedLectures": 4,
+   "linkedLectures": 5,
+   "unlinkedLectures": 3,
    "rows": [
     {
      "lectureNo": 1,
@@ -16308,9 +16308,15 @@
       "no": 7,
       "title": "医案留下的是一条决策链，不是一个成功率"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "《难经》选读",
+       "file": "textbooks/03-zhenjiu/03-zhenjiu-yiji-xuan/03-第3章-《难经》选读.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是一",
      "unitEvidence": null
     },
     {
