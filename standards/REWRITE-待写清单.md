@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**40 门 / 599 章**
-- 待写：**60 门 / 1036 章 / 2072 段**（预计 **269.4 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**42 门 / 637 章**
+- 待写：**58 门 / 998 章 / 1996 段**（预计 **259.5 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -23,7 +23,7 @@
 | 03-zhenjiu | 3 | 52 | 104 | 13.5 万 |
 | 04-gushang | 3 | 39 | 78 | 10.1 万 |
 | 05-huli | 10 | 180 | 360 | 46.8 万 |
-| 06-guanli | 12 | 218 | 436 | 56.7 万 |
+| 06-guanli | 10 | 180 | 360 | 46.8 万 |
 | 07-zhineng | 3 | 76 | 152 | 19.8 万 |
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
 | 09-jichu | 12 | 226 | 452 | 58.8 万 |
@@ -84,12 +84,10 @@
 | 中医护理学（24-zhongyi-huli-xue） | `standards/zhongyi-huli` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 350 |
 | 中医临床护理学（25-zhongyi-linchuang-huli） | `standards/zhongyi-linchuang` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 368 |
 
-## 06-guanli（12 门 / 218 章 / 436 段 / 约 56.7 万汉字）
+## 06-guanli（10 门 / 180 章 / 360 段 / 约 46.8 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
-| 医院管理学（06-yiyuan-guanli-xue） | `standards/06-yiyuan-guanli-xue` | 20 | — | 40 | 5.20 万 | 草稿 10/20 N.3 |
-| 医学统计学（01-yixue-tongjixue） | `standards/01-yixue-tongjixue` | 18 | — | 36 | 4.68 万 | 草稿 10/18 N.3 |
 | 医疗保险与卫生经济（09-yiliao-baoxian-jingji） | `standards/09-yiliao-baoxian-jingji` | 18 | — | 36 | 4.68 万 | 草稿 8/18 N.3 |
 | 医学信息管理（10-yixue-xinxi-guanli） | `standards/10-yixue-xinxi-guanli` | 18 | — | 36 | 4.68 万 | 草稿 8/18 N.3 |
 | 公共管理学（16-gonggong-guanli-xue） | `standards/16-gonggong-guanli-xue` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 357 |

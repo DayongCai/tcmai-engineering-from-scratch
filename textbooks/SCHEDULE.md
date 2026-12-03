@@ -240,7 +240,7 @@
 
 聚焦：中医药治理、政策、教育与卫生经济、卫生信息化
 
-学时覆盖：底本 86.1% → 含外源/手册 100% · 章 350（底本 338 + 外源 0）· 正文 637.6 万 · 占用学期 4–10 · 峰值周学时 20（第 7 学期）
+学时覆盖：底本 86.1% → 含外源/手册 100% · 章 350（底本 338 + 外源 0）· 正文 661.7 万 · 占用学期 4–10 · 峰值周学时 20（第 7 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -506,9 +506,11 @@
 | 护理管理学 `05-huli/13-huli-guanli-xue` | `registry-meta-chars` | 源表 390,551 字 → meta 395,839 字（+5,288） |
 | 护理伦理与法规 `05-huli/14-huli-lunli-fagui` | `registry-meta-chars` | 源表 409,469 字 → meta 422,761 字（+13,292） |
 | 护理人文修养与沟通 `05-huli/19-huli-renwen-goutong` | `registry-meta-chars` | 源表 409,261 字 → meta 422,748 字（+13,487） |
+| 医学统计学 `06-guanli/01-yixue-tongjixue` | `registry-meta-chars` | 源表 367,273 字 → meta 358,630 字（-8,643） |
 | 中医药政策与法规 `06-guanli/02-zhongyiyao-zhengce-fagui` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医管理学 `06-guanli/03-zhongyi-guanli-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医文化传播学 `06-guanli/05-zhongyi-wenhua-chuanbo` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 6 章 |
+| 医院管理学 `06-guanli/06-yiyuan-guanli-xue` | `registry-meta-chars` | 源表 514,109 字 → meta 495,628 字（-18,481） |
 | 中医教育学 `06-guanli/07-zhongyi-jiaoyu-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 健康服务与管理 `06-guanli/08-jiankang-fuwu-guanli` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 医院信息化与病案管理 `06-guanli/11-yiyuan-xinxihua-bingan` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 18 章 |

@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 43082430,
+    "baseNonWs": 43323393,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 35704350,
-    "nonWs": 43786030,
-    "metaWords": 35043586,
+    "hanzi": 35894091,
+    "nonWs": 44026993,
+    "metaWords": 35016462,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -13714,10 +13714,10 @@
             "dir": "textbooks/06-guanli/01-yixue-tongjixue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 313038,
-            "nonWs": 374714,
+            "hanzi": 358630,
+            "nonWs": 434104,
             "metaChapters": 18,
-            "metaWords": 367273,
+            "metaWords": 358630,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -13741,7 +13741,9 @@
             "depth": 0,
             "order": 1
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -13849,8 +13851,8 @@
             "dir": "textbooks/06-guanli/04-weisheng-shiye-guanli",
             "exists": true,
             "chapters": 18,
-            "hanzi": 236807,
-            "nonWs": 286832,
+            "hanzi": 282906,
+            "nonWs": 346303,
             "metaChapters": 18,
             "metaWords": 278578,
             "status": "wip",
@@ -13947,10 +13949,10 @@
             "dir": "textbooks/06-guanli/06-yiyuan-guanli-xue",
             "exists": true,
             "chapters": 20,
-            "hanzi": 440907,
-            "nonWs": 522884,
+            "hanzi": 495628,
+            "nonWs": 589850,
             "metaChapters": 20,
-            "metaWords": 514109,
+            "metaWords": 495628,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -13976,7 +13978,9 @@
             "depth": 2,
             "order": 11
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -14616,8 +14620,8 @@
             "dir": "textbooks/06-guanli/20-weisheng-fa-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 315307,
-            "nonWs": 363267,
+            "hanzi": 358636,
+            "nonWs": 418403,
             "metaChapters": 18,
             "metaWords": 355790,
             "status": "wip",
@@ -14965,10 +14969,10 @@
             "dir": "textbooks/06-guanli/01-yixue-tongjixue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 313038,
-            "nonWs": 374714,
+            "hanzi": 358630,
+            "nonWs": 434104,
             "metaChapters": 18,
-            "metaWords": 367273,
+            "metaWords": 358630,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -14992,7 +14996,9 @@
             "depth": 0,
             "order": 1
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -15100,8 +15106,8 @@
             "dir": "textbooks/06-guanli/04-weisheng-shiye-guanli",
             "exists": true,
             "chapters": 18,
-            "hanzi": 236807,
-            "nonWs": 286832,
+            "hanzi": 282906,
+            "nonWs": 346303,
             "metaChapters": 18,
             "metaWords": 278578,
             "status": "wip",
@@ -15438,10 +15444,10 @@
             "dir": "textbooks/06-guanli/06-yiyuan-guanli-xue",
             "exists": true,
             "chapters": 20,
-            "hanzi": 440907,
-            "nonWs": 522884,
+            "hanzi": 495628,
+            "nonWs": 589850,
             "metaChapters": 20,
-            "metaWords": 514109,
+            "metaWords": 495628,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -15467,7 +15473,9 @@
             "depth": 2,
             "order": 11
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "06-guanli",
@@ -15769,8 +15777,8 @@
             "dir": "textbooks/06-guanli/20-weisheng-fa-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 315307,
-            "nonWs": 363267,
+            "hanzi": 358636,
+            "nonWs": 418403,
             "metaChapters": 18,
             "metaWords": 355790,
             "status": "wip",
@@ -16777,14 +16785,14 @@
         "baseChapters": 338,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 6353842,
+        "baseNonWs": 6594805,
         "extNonWs": 0,
         "hbNonWs": 22516,
         "coverageBaseHours": 86.1,
         "textbookHours": 1296,
         "chapters": 350,
-        "hanzi": 5339385,
-        "nonWs": 6376358,
+        "hanzi": 5529126,
+        "nonWs": 6617321,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "4–10",
@@ -23714,6 +23722,14 @@
       "detail": "源表 409,261 字 → meta 422,748 字（+13,487）"
     },
     {
+      "slug": "06-guanli/01-yixue-tongjixue",
+      "title": "医学统计学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 367,273 字 → meta 358,630 字（-8,643）"
+    },
+    {
       "slug": "06-guanli/02-zhongyiyao-zhengce-fagui",
       "title": "中医药政策与法规",
       "flags": [
@@ -23736,6 +23752,14 @@
         "meta-disk-mismatch"
       ],
       "detail": "meta 0 章 ≠ 磁盘 6 章"
+    },
+    {
+      "slug": "06-guanli/06-yiyuan-guanli-xue",
+      "title": "医院管理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 514,109 字 → meta 495,628 字（-18,481）"
     },
     {
       "slug": "06-guanli/07-zhongyi-jiaoyu-xue",
@@ -23928,7 +23952,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 35704350,
+    "diskHanzi": 35894091,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []

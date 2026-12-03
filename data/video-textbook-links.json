@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2205,
+  "linkedLectures": 2207,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -31455,8 +31455,8 @@
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 6,
-   "unlinkedLectures": 4,
+   "linkedLectures": 7,
+   "unlinkedLectures": 3,
    "rows": [
     {
      "lectureNo": 1,
@@ -31525,9 +31525,15 @@
       "no": 4,
       "title": "p 值量的是「差得够不够稳」，不是「差得够不够大」"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "数据的搜集、整理与统计图表",
+       "file": "textbooks/06-guanli/01-yixue-tongjixue/02-第2章-数据的搜集、整理与统计图表.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是「",
      "unitEvidence": null
     },
     {
@@ -32345,8 +32351,8 @@
    "textbookChapters": 20,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 7,
-   "unlinkedLectures": 3,
+   "linkedLectures": 8,
+   "unlinkedLectures": 2,
    "rows": [
     {
      "lectureNo": 1,
@@ -32379,9 +32385,15 @@
       "no": 2,
       "title": "组织图画的不是权力，是签字与担责的错位"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "医院组织管理",
+       "file": "textbooks/06-guanli/06-yiyuan-guanli-xue/03-第3章-医院组织管理.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "组织图",
      "unitEvidence": null
     },
     {
