@@ -55,6 +55,7 @@ learning-paths/*.json      # 学分路径
 glossary/                  # 中医术语 + AI 术语 + 对照
 templates/                 # 学科模板 / 章节模板 / quiz schema
 scripts/                   # Node 工具链
+mcp/                       # MCP 服务（pocket-manual：手册/证候/方症做成就问的工具）
 site/                      # [tcmP] 静态站点
 platform/                  # [tcmP] 课程与视频生产
 textbooks/                 # [textbooks] 教材与出版流水线

@@ -51,6 +51,8 @@ const ALLOW = new Set([
   // 内容与代码
   'assets', 'data', 'departments', 'docs', 'glossary', 'learning-paths', 'outputs',
   'platform', 'scripts', 'site', 'sources', 'standards', 'templates', 'tests', 'textbooks',
+  // MCP 服务（把仓内数据做成随身工具，见 mcp/pocket-manual/README.md）
+  'mcp',
   // 工程手册（一本一目录，见 manuals/README.md；生成页落 site/)
   'manuals',
   // 本机目录（.gitignore 已排除，但会出现在磁盘上）
