@@ -382,7 +382,7 @@
 | 04 | [中医护理技术](departments/05-huli/04-zhongyi-huli-jishu/) | 3 | Build | 54 | 14/14 | 0 | 423481 字 | ✅ |
 | 05 | [中医养生学](departments/05-huli/05-zhongyi-yangsheng-xue/) | 3 | Core | 54 | 8/8 | 0 | 260057 字 | ✅ |
 | 06 | [中医心理学](departments/05-huli/06-zhongyi-xinli-xue/) | 4 | Core | 54 | 8/8 | 0 | 190318 字 | ✅ |
-| 07 | [内科护理学](departments/05-huli/07-neike-huli-xue/) | 5 | Clinic | 90 | 14/14 | 0 | 359819 字 | ✅ |
+| 07 | [内科护理学](departments/05-huli/07-neike-huli-xue/) | 5 | Clinic | 90 | 14/14 | 0 | 372128 字 | ✅ |
 | 08 | [外科护理学](departments/05-huli/08-waike-huli-xue/) | 5 | Clinic | 72 | 13/13 | 0 | 363720 字 | ✅ |
 | 09 | [妇产科护理学](departments/05-huli/09-fuchanke-huli-xue/) | 6 | Clinic | 54 | 16/16 | 0 | 365949 字 | ✅ |
 | 10 | [儿科护理学](departments/05-huli/10-erke-huli-xue/) | 6 | Clinic | 54 | 15/15 | 0 | 392306 字 | ✅ |

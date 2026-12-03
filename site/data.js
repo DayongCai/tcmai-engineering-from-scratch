@@ -5369,7 +5369,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/05-huli/07-neike-huli-xue",
             "chaptersWritten": 18,
-            "words": 359819,
+            "words": 372128,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#内科护理学",
