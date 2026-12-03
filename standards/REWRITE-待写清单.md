@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**55 门 / 882 章**
-- 待写：**45 门 / 753 章 / 1506 段**（预计 **195.8 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**59 门 / 931 章**
+- 待写：**41 门 / 704 章 / 1408 段**（预计 **183.0 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -19,7 +19,6 @@
 | 系 | 门 | 章 | 缺口段 | 预计汉字 |
 |---|--:|--:|--:|--:|
 | 02-zhongyao | 4 | 51 | 102 | 13.3 万 |
-| 03-zhenjiu | 4 | 49 | 98 | 12.7 万 |
 | 04-gushang | 2 | 28 | 56 | 7.3 万 |
 | 05-huli | 12 | 204 | 408 | 53.0 万 |
 | 06-guanli | 13 | 236 | 472 | 61.4 万 |
@@ -35,15 +34,6 @@
 | 药用植物学（02-yaoyong-zhiwu-xue） | `standards/yaoyong-zhiwu-xue` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
 | 中药药剂学（09-zhongyao-yaoji-xue） | `standards/zhongyao-yaoji` | 12 | — | 24 | 3.12 万 | 草稿 0/12 N.3 |
 | 中药资源学（04-zhongyao-ziyuan-xue） | `standards/zhongyao-ziyuan` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
-
-## 03-zhenjiu（4 门 / 49 章 / 98 段 / 约 12.7 万汉字）
-
-| 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
-|---|---|--:|--:|--:|--:|---|
-| 中医气功学（04-qigong-xue） | `standards/qigong` | 13 | — | 26 | 3.38 万 | 草稿 13/13 N.3 |
-| 小儿推拿学（20-xiaoer-tuina-xue） | `standards/xiaoer-tuina` | 12 | — | 24 | 3.12 万 | 草稿 0/12 N.3 |
-| 各家针灸学说（17-gejia-zhenjiu-xueshuo） | `standards/zhenjiu-gejia` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
-| 推拿治疗学（19-tuina-zhiliao-xue） | `standards/zhiliao` | 12 | — | 24 | 3.12 万 | 草稿 0/12 N.3 |
 
 ## 04-gushang（2 门 / 28 章 / 56 段 / 约 7.3 万汉字）
 

@@ -122,7 +122,7 @@
 
 聚焦：经络腧穴—刺法灸法—针灸治疗 与推拿康复的完整链条
 
-学时覆盖：底本 87% → 含外源/手册 100% · 章 260（底本 248 + 外源 0）· 正文 377.2 万 · 占用学期 2–10 · 峰值周学时 14（第 4 学期）
+学时覆盖：底本 87% → 含外源/手册 100% · 章 260（底本 248 + 外源 0）· 正文 395.1 万 · 占用学期 2–10 · 峰值周学时 14（第 4 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -467,6 +467,7 @@
 | 药事管理学 `02-zhongyao/18-yaoshi-guanli-xue` | `chapters-short-decided` | 教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存） |
 | 经络学 `03-zhenjiu/01-jingluo-xue` | `registry-meta-chars` | 源表 137,091 字 → meta 166,169 字（+29,078） |
 | 腧穴学 `03-zhenjiu/02-shuxue-xue` | `registry-meta-chars` | 源表 129,572 字 → meta 150,463 字（+20,891） |
+| 中医气功学 `03-zhenjiu/04-qigong-xue` | `registry-meta-chars` | 源表 234,816 字 → meta 246,032 字（+11,216） |
 | 推拿学 `03-zhenjiu/05-tuina-xue` | `registry-meta-chars` | 源表 236,476 字 → meta 232,665 字（-3,811） |
 | 推拿手法学 `03-zhenjiu/06-tuina-shoufa-xue` | `registry-meta-chars` | 源表 294,823 字 → meta 289,453 字（-5,370） |
 | 针灸治疗学 `03-zhenjiu/08-zhenjiu-zhiliao-xue` | `registry-meta-chars` | 源表 187,992 字 → meta 196,173 字（+8,181） |
@@ -477,7 +478,10 @@
 | 针刀医学 `03-zhenjiu/13-zhendao-yixue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 针灸镇痛与麻醉 `03-zhenjiu/14-zhenjiu-zhentong-mazui` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医康复学 `03-zhenjiu/15-zhongyi-kangfu-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
+| 各家针灸学说 `03-zhenjiu/17-gejia-zhenjiu-xueshuo` | `registry-meta-chars` | 源表 167,166 字 → meta 183,338 字（+16,172） |
 | 推拿功法学 `03-zhenjiu/18-tuina-gongfa-xue` | `registry-meta-chars` | 源表 111,893 字 → meta 122,604 字（+10,711） |
+| 推拿治疗学 `03-zhenjiu/19-tuina-zhiliao-xue` | `registry-meta-chars` | 源表 176,070 字 → meta 189,672 字（+13,602） |
+| 小儿推拿学 `03-zhenjiu/20-xiaoer-tuina-xue` | `registry-meta-chars` | 源表 173,455 字 → meta 173,747 字（+292） |
 | 中医运动学 `04-gushang/01-zhongyi-yundong-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 骨伤解剖学 `04-gushang/02-yao-shang-jiepou` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 创伤急救学 `04-gushang/04-chuangshang-jijiu-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
