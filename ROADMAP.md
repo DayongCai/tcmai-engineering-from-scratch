@@ -380,8 +380,8 @@
 | 02 | [基础护理学](departments/05-huli/02-jichu-huli-xue/) | 2 | Core | 72 | 14/14 | 0 | 0 字 | ✅ |
 | 03 | [健康评估](departments/05-huli/03-jiankang-pinggu/) | 3 | Core | 54 | 8/8 | 0 | 38904 字 | ✅ |
 | 04 | [中医护理技术](departments/05-huli/04-zhongyi-huli-jishu/) | 3 | Build | 54 | 14/14 | 0 | 423481 字 | ✅ |
-| 05 | [中医养生学](departments/05-huli/05-zhongyi-yangsheng-xue/) | 3 | Core | 54 | 8/8 | 0 | 265935 字 | ✅ |
-| 06 | [中医心理学](departments/05-huli/06-zhongyi-xinli-xue/) | 4 | Core | 54 | 8/8 | 0 | 180894 字 | ✅ |
+| 05 | [中医养生学](departments/05-huli/05-zhongyi-yangsheng-xue/) | 3 | Core | 54 | 8/8 | 0 | 260057 字 | ✅ |
+| 06 | [中医心理学](departments/05-huli/06-zhongyi-xinli-xue/) | 4 | Core | 54 | 8/8 | 0 | 190318 字 | ✅ |
 | 07 | [内科护理学](departments/05-huli/07-neike-huli-xue/) | 5 | Clinic | 90 | 14/14 | 0 | 359819 字 | ✅ |
 | 08 | [外科护理学](departments/05-huli/08-waike-huli-xue/) | 5 | Clinic | 72 | 13/13 | 0 | 363720 字 | ✅ |
 | 09 | [妇产科护理学](departments/05-huli/09-fuchanke-huli-xue/) | 6 | Clinic | 54 | 16/16 | 0 | 365949 字 | ✅ |
@@ -389,12 +389,12 @@
 | 11 | [社区护理学](departments/05-huli/11-shequ-huli-xue/) | 6 | Build | 54 | 8/8 | 0 | 402388 字 | ✅ |
 | 12 | [急危重症护理学](departments/05-huli/12-jiwei-zhengzheng-huli/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 13 | [护理管理学](departments/05-huli/13-huli-guanli-xue/) | 7 | Reference | 36 | 6/6 | 0 | 395839 字 | ✅ |
-| 14 | [护理伦理与法规](departments/05-huli/14-huli-lunli-fagui/) | 7 | Reference | 36 | 6/6 | 0 | 409469 字 | ✅ |
+| 14 | [护理伦理与法规](departments/05-huli/14-huli-lunli-fagui/) | 7 | Reference | 36 | 6/6 | 0 | 422761 字 | ✅ |
 | 15 | [护理研究与循证护理](departments/05-huli/15-huli-yanjiu-zhengxun/) | 8 | Build | 54 | 8/8 | 0 | 35756 字 | ✅ |
 | 16 | [护理学导论](departments/05-huli/16-huli-xue-daolun/) | 2 | Core | 36 | 18/18 | 0 | 361064 字 | ✅ |
 | 17 | [护理心理学](departments/05-huli/17-huli-xinli-xue/) | 3 | Core | 36 | 18/18 | 0 | 375879 字 | ✅ |
 | 18 | [护理综合技能](departments/05-huli/18-huli-zonghe-jineng/) | 4 | Build | 54 | 18/18 | 0 | 400474 字 | ✅ |
-| 19 | [护理人文修养与沟通](departments/05-huli/19-huli-renwen-goutong/) | 3 | Reference | 36 | 14/14 | 0 | 409261 字 | ✅ |
+| 19 | [护理人文修养与沟通](departments/05-huli/19-huli-renwen-goutong/) | 3 | Reference | 36 | 14/14 | 0 | 422748 字 | ✅ |
 | 20 | [急救护理学](departments/05-huli/20-jijiu-huli-xue/) | 5 | Clinic | 54 | 18/18 | 0 | 356613 字 | ✅ |
 | 21 | [老年护理学](departments/05-huli/21-laonian-huli-xue/) | 6 | Clinic | 36 | 18/18 | 0 | 354724 字 | ✅ |
 | 22 | [康复护理学](departments/05-huli/22-kangfu-huli-xue/) | 6 | Clinic | 36 | 18/18 | 0 | 349892 字 | ✅ |
