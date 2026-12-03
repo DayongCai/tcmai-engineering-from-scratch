@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**88 门 / 1422 章**
-- 待写：**12 门 / 213 章 / 426 段**（预计 **55.4 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**92 门 / 1492 章**
+- 待写：**8 门 / 143 章 / 286 段**（预计 **37.2 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -21,7 +21,7 @@
 | 04-gushang | 2 | 28 | 56 | 7.3 万 |
 | 07-zhineng | 3 | 76 | 152 | 19.8 万 |
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
-| 09-jichu | 5 | 85 | 170 | 22.1 万 |
+| 09-jichu | 1 | 15 | 30 | 3.9 万 |
 
 ## 04-gushang（2 门 / 28 章 / 56 段 / 约 7.3 万汉字）
 
@@ -45,14 +45,10 @@
 | 中医耳鼻喉科学（07-zhongyi-erbihou-xue） | `standards/zhongyi-erbihou-xue` | 12 | — | 24 | 3.12 万 | 草稿 10/12 N.3 |
 | 中医眼科学（06-zhongyi-yanke-xue） | `standards/zhongyi-yanke-xue` | 12 | — | 24 | 3.12 万 | 草稿 10/12 N.3 |
 
-## 09-jichu（5 门 / 85 章 / 170 段 / 约 22.1 万汉字）
+## 09-jichu（1 门 / 15 章 / 30 段 / 约 3.9 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
-| 疾病学基础（14-jibing-xue-jichu） | `standards/jibing-xue-jichu` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 流行病学（15-liuxingbing-xue） | `standards/liuxingbing-xue` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 正常人体学（05-zhengchang-renti-xue） | `standards/zhengchang-renti-xue` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 医学生物学（04-yixue-shengwu-xue） | `standards/yixue-shengwu-xue` | 16 | — | 32 | 4.16 万 | 草稿 16/16 N.3 |
 | 免疫学基础与病原生物学（13-mianyi-bingyuan-shengwu） | `standards/mianyi-bingyuan-shengwu` | 15 | — | 30 | 3.90 万 | 草稿 15/15 N.3 |
 
 ## 怎么补

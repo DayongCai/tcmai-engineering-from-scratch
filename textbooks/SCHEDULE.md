@@ -351,7 +351,7 @@
 
 聚焦：形态 · 功能 · 病理 · 药理四条基线：中医概念落地前必须先有的正常与异常人体图景
 
-学时覆盖：底本 82.6% → 含外源/手册 100% · 章 315（底本 303 + 外源 0）· 正文 656.1 万 · 占用学期 1–10 · 峰值周学时 14（第 2 学期）
+学时覆盖：底本 82.6% → 含外源/手册 100% · 章 315（底本 303 + 外源 0）· 正文 682 万 · 占用学期 1–10 · 峰值周学时 14（第 2 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -562,12 +562,16 @@
 | 口腔颌面外科学 `08-wuguan/11-kouqiang-hemian-waike` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 人体解剖学 `09-jichu/01-renti-jiepou-xue` | `registry-meta-chars` | 源表 228,077 字 → meta 240,502 字（+12,425） |
 | 组织学与胚胎学 `09-jichu/02-zuzhi-peitai-xue` | `registry-meta-chars` | 源表 454,084 字 → meta 487,739 字（+33,655） |
+| 医学生物学 `09-jichu/04-yixue-shengwu-xue` | `registry-meta-chars` | 源表 365,868 字 → meta 397,576 字（+31,708） |
+| 正常人体学 `09-jichu/05-zhengchang-renti-xue` | `registry-meta-chars` | 源表 406,942 字 → meta 428,916 字（+21,974） |
 | 生理学 `09-jichu/06-shengli-xue` | `registry-meta-chars` | 源表 252,809 字 → meta 271,109 字（+18,300） |
 | 生物化学 `09-jichu/07-shenghua-xue` | `registry-meta-chars` | 源表 478,262 字 → meta 513,241 字（+34,979） |
 | 局部解剖学 `09-jichu/08-jubu-jiepou-xue` | `registry-meta-chars` | 源表 212,583 字 → meta 224,498 字（+11,915） |
 | 医学遗传学 `09-jichu/09-yixue-yichuan-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 12 章 |
 | 病理学 `09-jichu/10-bingli-xue` | `registry-meta-chars` | 源表 477,254 字 → meta 509,241 字（+31,987） |
 | 药理学 `09-jichu/12-yaoli-xue` | `registry-meta-chars` | 源表 1,169,707 字 → meta 1,217,485 字（+47,778） |
+| 疾病学基础 `09-jichu/14-jibing-xue-jichu` | `registry-meta-chars` | 源表 403,040 字 → meta 422,990 字（+19,950） |
+| 流行病学 `09-jichu/15-liuxingbing-xue` | `registry-meta-chars` | 源表 363,370 字 → meta 382,809 字（+19,439） |
 
 ## 复核
 

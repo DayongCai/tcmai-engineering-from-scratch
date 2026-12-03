@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 45205865,
+    "baseNonWs": 45464211,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 37440915,
-    "nonWs": 45909465,
-    "metaWords": 35502619,
+    "hanzi": 37655765,
+    "nonWs": 46167811,
+    "metaWords": 35595690,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -21341,10 +21341,10 @@
             "dir": "textbooks/09-jichu/04-yixue-shengwu-xue",
             "exists": true,
             "chapters": 16,
-            "hanzi": 343110,
-            "nonWs": 372379,
+            "hanzi": 397576,
+            "nonWs": 436931,
             "metaChapters": 16,
-            "metaWords": 365868,
+            "metaWords": 397576,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -21373,7 +21373,9 @@
             "depth": 1,
             "order": 6
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -21393,10 +21395,10 @@
             "dir": "textbooks/09-jichu/05-zhengchang-renti-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 377252,
-            "nonWs": 414287,
+            "hanzi": 428916,
+            "nonWs": 478333,
             "metaChapters": 18,
-            "metaWords": 406942,
+            "metaWords": 428916,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -21423,7 +21425,9 @@
             "depth": 1,
             "order": 5
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -21846,10 +21850,10 @@
             "dir": "textbooks/09-jichu/14-jibing-xue-jichu",
             "exists": true,
             "chapters": 18,
-            "hanzi": 371943,
-            "nonWs": 410419,
+            "hanzi": 422990,
+            "nonWs": 470185,
             "metaChapters": 18,
-            "metaWords": 403040,
+            "metaWords": 422990,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -21875,7 +21879,9 @@
             "depth": 3,
             "order": 14
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -21895,10 +21901,10 @@
             "dir": "textbooks/09-jichu/15-liuxingbing-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 325136,
-            "nonWs": 370727,
+            "hanzi": 382809,
+            "nonWs": 440709,
             "metaChapters": 18,
-            "metaWords": 363370,
+            "metaWords": 382809,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -21928,7 +21934,9 @@
             "depth": 3,
             "order": 15
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22232,10 +22240,10 @@
             "dir": "textbooks/09-jichu/05-zhengchang-renti-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 377252,
-            "nonWs": 414287,
+            "hanzi": 428916,
+            "nonWs": 478333,
             "metaChapters": 18,
-            "metaWords": 406942,
+            "metaWords": 428916,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -22262,7 +22270,9 @@
             "depth": 1,
             "order": 5
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22282,10 +22292,10 @@
             "dir": "textbooks/09-jichu/04-yixue-shengwu-xue",
             "exists": true,
             "chapters": 16,
-            "hanzi": 343110,
-            "nonWs": 372379,
+            "hanzi": 397576,
+            "nonWs": 436931,
             "metaChapters": 16,
-            "metaWords": 365868,
+            "metaWords": 397576,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -22314,7 +22324,9 @@
             "depth": 1,
             "order": 6
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22686,10 +22698,10 @@
             "dir": "textbooks/09-jichu/14-jibing-xue-jichu",
             "exists": true,
             "chapters": 18,
-            "hanzi": 371943,
-            "nonWs": 410419,
+            "hanzi": 422990,
+            "nonWs": 470185,
             "metaChapters": 18,
-            "metaWords": 403040,
+            "metaWords": 422990,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -22715,7 +22727,9 @@
             "depth": 3,
             "order": 14
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -22735,10 +22749,10 @@
             "dir": "textbooks/09-jichu/15-liuxingbing-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 325136,
-            "nonWs": 370727,
+            "hanzi": 382809,
+            "nonWs": 440709,
             "metaChapters": 18,
-            "metaWords": 363370,
+            "metaWords": 382809,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -22768,7 +22782,9 @@
             "depth": 3,
             "order": 15
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "09-jichu",
@@ -23263,14 +23279,14 @@
         "baseChapters": 303,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 6538161,
+        "baseNonWs": 6796507,
         "extNonWs": 0,
         "hbNonWs": 23038,
         "coverageBaseHours": 82.6,
         "textbookHours": 1035,
         "chapters": 315,
-        "hanzi": 5744888,
-        "nonWs": 6561199,
+        "hanzi": 5959738,
+        "nonWs": 6819545,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "1–10",
@@ -24311,6 +24327,22 @@
       "detail": "源表 454,084 字 → meta 487,739 字（+33,655）"
     },
     {
+      "slug": "09-jichu/04-yixue-shengwu-xue",
+      "title": "医学生物学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 365,868 字 → meta 397,576 字（+31,708）"
+    },
+    {
+      "slug": "09-jichu/05-zhengchang-renti-xue",
+      "title": "正常人体学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 406,942 字 → meta 428,916 字（+21,974）"
+    },
+    {
       "slug": "09-jichu/06-shengli-xue",
       "title": "生理学",
       "flags": [
@@ -24357,13 +24389,29 @@
         "registry-meta-chars"
       ],
       "detail": "源表 1,169,707 字 → meta 1,217,485 字（+47,778）"
+    },
+    {
+      "slug": "09-jichu/14-jibing-xue-jichu",
+      "title": "疾病学基础",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 403,040 字 → meta 422,990 字（+19,950）"
+    },
+    {
+      "slug": "09-jichu/15-liuxingbing-xue",
+      "title": "流行病学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 363,370 字 → meta 382,809 字（+19,439）"
     }
   ],
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 37440915,
+    "diskHanzi": 37655765,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []
