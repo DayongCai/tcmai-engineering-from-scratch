@@ -66,6 +66,6 @@
   ],
   "capture": "node manuals/textbook-standards-101/capture.js",
   "captured_at": "2026-12-03",
-  "captured_commit": "da010f2e0",
+  "captured_commit": "2b762d889",
   "captured_version": "1.44.0"
 }

@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**42 门 / 637 章**
-- 待写：**58 门 / 998 章 / 1996 段**（预计 **259.5 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**44 门 / 673 章**
+- 待写：**56 门 / 962 章 / 1924 段**（预计 **250.1 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -22,7 +22,7 @@
 | 02-zhongyao | 12 | 173 | 346 | 45.0 万 |
 | 03-zhenjiu | 3 | 52 | 104 | 13.5 万 |
 | 04-gushang | 3 | 39 | 78 | 10.1 万 |
-| 05-huli | 10 | 180 | 360 | 46.8 万 |
+| 05-huli | 8 | 144 | 288 | 37.4 万 |
 | 06-guanli | 10 | 180 | 360 | 46.8 万 |
 | 07-zhineng | 3 | 76 | 152 | 19.8 万 |
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
@@ -69,19 +69,17 @@
 | 骨科影像诊断学（09-guke-yingxiang-zhenduan） | `standards/gushang-yingxiang` | 13 | — | 26 | 3.38 万 | 草稿 13/13 N.3 |
 | 中医骨伤科学基础（03-gushang-kexue-jichu） | `standards/gushang-jichu` | 11 | — | 22 | 2.86 万 | 薄 · n2 中位 246 |
 
-## 05-huli（10 门 / 180 章 / 360 段 / 约 46.8 万汉字）
+## 05-huli（8 门 / 144 章 / 288 段 / 约 37.4 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
 | 护理学导论（16-huli-xue-daolun） | `standards/huli-daolun` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 398 |
-| 护理心理学（17-huli-xinli-xue） | `standards/huli-xinli-xue` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 340 |
 | 护理综合技能（18-huli-zonghe-jineng） | `standards/huli-zonghe-jineng` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 351 |
 | 急救护理学（20-jijiu-huli-xue） | `standards/jijiu-huli` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 424 |
 | 精神科护理学（23-jingshenke-huli-xue） | `standards/jingshenke-huli-xue` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 389 |
 | 康复护理学（22-kangfu-huli-xue） | `standards/kangfu-huli` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 372 |
 | 老年护理学（21-laonian-huli-xue） | `standards/laonian-huli` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 351 |
 | 内科护理学（07-neike-huli-xue） | `standards/neike-huli` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 579 |
-| 中医护理学（24-zhongyi-huli-xue） | `standards/zhongyi-huli` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 350 |
 | 中医临床护理学（25-zhongyi-linchuang-huli） | `standards/zhongyi-linchuang` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 368 |
 
 ## 06-guanli（10 门 / 180 章 / 360 段 / 约 46.8 万汉字）

@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 43323393,
+    "baseNonWs": 43384089,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 35894091,
-    "nonWs": 44026993,
-    "metaWords": 35016462,
+    "hanzi": 35941845,
+    "nonWs": 44087689,
+    "metaWords": 35058965,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -11186,10 +11186,10 @@
             "dir": "textbooks/05-huli/17-huli-xinli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 379495,
-            "nonWs": 422325,
+            "hanzi": 403061,
+            "nonWs": 452348,
             "metaChapters": 18,
-            "metaWords": 375879,
+            "metaWords": 403061,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -11218,7 +11218,9 @@
             "depth": 1,
             "order": 4
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -11546,10 +11548,10 @@
             "dir": "textbooks/05-huli/24-zhongyi-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 345931,
-            "nonWs": 398194,
+            "hanzi": 370119,
+            "nonWs": 428867,
             "metaChapters": 18,
-            "metaWords": 354798,
+            "metaWords": 370119,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -11576,7 +11578,9 @@
             "depth": 3,
             "order": 12
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -11881,10 +11885,10 @@
             "dir": "textbooks/05-huli/17-huli-xinli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 379495,
-            "nonWs": 422325,
+            "hanzi": 403061,
+            "nonWs": 452348,
             "metaChapters": 18,
-            "metaWords": 375879,
+            "metaWords": 403061,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -11913,7 +11917,9 @@
             "depth": 1,
             "order": 4
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -12283,10 +12289,10 @@
             "dir": "textbooks/05-huli/24-zhongyi-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 345931,
-            "nonWs": 398194,
+            "hanzi": 370119,
+            "nonWs": 428867,
             "metaChapters": 18,
-            "metaWords": 354798,
+            "metaWords": 370119,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -12313,7 +12319,9 @@
             "depth": 3,
             "order": 12
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -13673,14 +13681,14 @@
         "baseChapters": 406,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 8949845,
+        "baseNonWs": 9010541,
         "extNonWs": 0,
         "hbNonWs": 23059,
         "coverageBaseHours": 88,
         "textbookHours": 1494,
         "chapters": 418,
-        "hanzi": 7847066,
-        "nonWs": 8972904,
+        "hanzi": 7894820,
+        "nonWs": 9033600,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "2–10",
@@ -23714,12 +23722,28 @@
       "detail": "源表 409,469 字 → meta 422,761 字（+13,292）"
     },
     {
+      "slug": "05-huli/17-huli-xinli-xue",
+      "title": "护理心理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 375,879 字 → meta 403,061 字（+27,182）"
+    },
+    {
       "slug": "05-huli/19-huli-renwen-goutong",
       "title": "护理人文修养与沟通",
       "flags": [
         "registry-meta-chars"
       ],
       "detail": "源表 409,261 字 → meta 422,748 字（+13,487）"
+    },
+    {
+      "slug": "05-huli/24-zhongyi-huli-xue",
+      "title": "中医护理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 354,798 字 → meta 370,119 字（+15,321）"
     },
     {
       "slug": "06-guanli/01-yixue-tongjixue",
@@ -23952,7 +23976,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 35894091,
+    "diskHanzi": 35941845,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []
