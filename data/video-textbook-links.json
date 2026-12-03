@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2193,
+  "linkedLectures": 2197,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -25335,8 +25335,8 @@
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 7,
-   "unlinkedLectures": 7,
+   "linkedLectures": 8,
+   "unlinkedLectures": 6,
    "rows": [
     {
      "lectureNo": 1,
@@ -25585,9 +25585,15 @@
       "no": 14,
       "title": "传染、质量、平台三件事，共用一条「先防住、再留痕」的次序"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "内科常用护理技术与安全",
+       "file": "textbooks/05-huli/07-neike-huli-xue/04-第4章-内科常用护理技术与安全.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "共用一",
      "unitEvidence": null
     }
    ]
@@ -25862,8 +25868,8 @@
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 8,
-   "unlinkedLectures": 8,
+   "linkedLectures": 10,
+   "unlinkedLectures": 6,
    "rows": [
     {
      "lectureNo": 1,
@@ -25932,9 +25938,15 @@
       "no": 4,
       "title": "产房里最贵的东西不是设备，是\"有人在看着\"的那几分钟"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "新生儿与围产期护理",
+       "file": "textbooks/05-huli/09-fuchanke-huli-xue/09-第9章-新生儿与围产期护理.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "产房里",
      "unitEvidence": null
     },
     {
@@ -25947,9 +25959,15 @@
       "no": 5,
       "title": "产后的\"正常\"是一条趋势，不是一句写在出院小结上的话"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "分娩期护理",
+       "file": "textbooks/05-huli/09-fuchanke-huli-xue/05-第5章-分娩期护理.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "产后的",
      "unitEvidence": null
     },
     {
@@ -26166,8 +26184,8 @@
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 5,
-   "unlinkedLectures": 10,
+   "linkedLectures": 6,
+   "unlinkedLectures": 9,
    "rows": [
     {
      "lectureNo": 1,
@@ -26230,9 +26248,15 @@
       "no": 4,
       "title": "新生儿的「不对劲」只差半度，靠的是他自己那条基线"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "泌尿与神经系统疾病的护理",
+       "file": "textbooks/05-huli/10-erke-huli-xue/10-第10章-泌尿与神经系统疾病的护理.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "靠的是",
      "unitEvidence": null
     },
     {

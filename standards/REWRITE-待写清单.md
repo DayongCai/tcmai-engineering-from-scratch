@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**59 门 / 931 章**
-- 待写：**41 门 / 704 章 / 1408 段**（预计 **183.0 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**63 门 / 1003 章**
+- 待写：**37 门 / 632 章 / 1264 段**（预计 **164.3 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -20,7 +20,7 @@
 |---|--:|--:|--:|--:|
 | 02-zhongyao | 4 | 51 | 102 | 13.3 万 |
 | 04-gushang | 2 | 28 | 56 | 7.3 万 |
-| 05-huli | 12 | 204 | 408 | 53.0 万 |
+| 05-huli | 8 | 132 | 264 | 34.3 万 |
 | 06-guanli | 13 | 236 | 472 | 61.4 万 |
 | 07-zhineng | 3 | 76 | 152 | 19.8 万 |
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
@@ -42,18 +42,14 @@
 | 中医正骨学（06-zhongyi-zhenggu-xue） | `standards/zhenggu` | 15 | — | 30 | 3.90 万 | 草稿 15/15 N.3 |
 | 骨科影像诊断学（09-guke-yingxiang-zhenduan） | `standards/gushang-yingxiang` | 13 | — | 26 | 3.38 万 | 草稿 13/13 N.3 |
 
-## 05-huli（12 门 / 204 章 / 408 段 / 约 53.0 万汉字）
+## 05-huli（8 门 / 132 章 / 264 段 / 约 34.3 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
-| 儿科护理学（10-erke-huli-xue） | `standards/erke-huli` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 妇产科护理学（09-fuchanke-huli-xue） | `standards/fuchanke-huli` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 | 护理管理学（13-huli-guanli-xue） | `standards/huli-guanli-xue` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 | 护理伦理与法规（14-huli-lunli-fagui） | `standards/huli-lunli-fagui` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 | 护理人文修养与沟通（19-huli-renwen-goutong） | `standards/huli-renwen-goutong` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 内科护理学（07-neike-huli-xue） | `standards/neike-huli` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 | 社区护理学（11-shequ-huli-xue） | `standards/shequ-huli-xue` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 外科护理学（08-waike-huli-xue） | `standards/waike-huli` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 | 中医护理学基础（01-zhongyi-huli-jichu） | `standards/zhongyi-huli-jichu` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 | 中医护理技术（04-zhongyi-huli-jishu） | `standards/zhongyi-huli-jishu` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 | 中医心理学（06-zhongyi-xinli-xue） | `standards/zhongyi-xinli-xue` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |

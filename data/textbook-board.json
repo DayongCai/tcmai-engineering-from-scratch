@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 42457141,
+    "baseNonWs": 42669822,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 35203484,
-    "nonWs": 43160741,
-    "metaWords": 34941559,
+    "hanzi": 35374828,
+    "nonWs": 43373422,
+    "metaWords": 34975599,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -10675,10 +10675,10 @@
             "dir": "textbooks/05-huli/07-neike-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 322549,
-            "nonWs": 364597,
+            "hanzi": 359819,
+            "nonWs": 412645,
             "metaChapters": 18,
-            "metaWords": 357136,
+            "metaWords": 359819,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -10706,7 +10706,9 @@
             "depth": 4,
             "order": 14
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -10726,10 +10728,10 @@
             "dir": "textbooks/05-huli/08-waike-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 318427,
-            "nonWs": 359756,
+            "hanzi": 363720,
+            "nonWs": 413606,
             "metaChapters": 18,
-            "metaWords": 352325,
+            "metaWords": 363720,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -10756,7 +10758,9 @@
             "depth": 3,
             "order": 13
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -10776,10 +10780,10 @@
             "dir": "textbooks/05-huli/09-fuchanke-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 322942,
-            "nonWs": 364938,
+            "hanzi": 365949,
+            "nonWs": 418186,
             "metaChapters": 18,
-            "metaWords": 357483,
+            "metaWords": 365949,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -10805,7 +10809,9 @@
             "depth": 5,
             "order": 18
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -10825,10 +10831,10 @@
             "dir": "textbooks/05-huli/10-erke-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 346532,
-            "nonWs": 388293,
+            "hanzi": 392306,
+            "nonWs": 445828,
             "metaChapters": 18,
-            "metaWords": 380810,
+            "metaWords": 392306,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -10854,7 +10860,9 @@
             "depth": 5,
             "order": 19
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -12299,10 +12307,10 @@
             "dir": "textbooks/05-huli/08-waike-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 318427,
-            "nonWs": 359756,
+            "hanzi": 363720,
+            "nonWs": 413606,
             "metaChapters": 18,
-            "metaWords": 352325,
+            "metaWords": 363720,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -12329,7 +12337,9 @@
             "depth": 3,
             "order": 13
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -12349,10 +12359,10 @@
             "dir": "textbooks/05-huli/07-neike-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 322549,
-            "nonWs": 364597,
+            "hanzi": 359819,
+            "nonWs": 412645,
             "metaChapters": 18,
-            "metaWords": 357136,
+            "metaWords": 359819,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -12380,7 +12390,9 @@
             "depth": 4,
             "order": 14
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -12553,10 +12565,10 @@
             "dir": "textbooks/05-huli/09-fuchanke-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 322942,
-            "nonWs": 364938,
+            "hanzi": 365949,
+            "nonWs": 418186,
             "metaChapters": 18,
-            "metaWords": 357483,
+            "metaWords": 365949,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -12582,7 +12594,9 @@
             "depth": 5,
             "order": 18
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -12602,10 +12616,10 @@
             "dir": "textbooks/05-huli/10-erke-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 346532,
-            "nonWs": 388293,
+            "hanzi": 392306,
+            "nonWs": 445828,
             "metaChapters": 18,
-            "metaWords": 380810,
+            "metaWords": 392306,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -12631,7 +12645,9 @@
             "depth": 5,
             "order": 19
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -13625,14 +13641,14 @@
         "baseChapters": 406,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 8324556,
+        "baseNonWs": 8537237,
         "extNonWs": 0,
         "hbNonWs": 23059,
         "coverageBaseHours": 88,
         "textbookHours": 1494,
         "chapters": 418,
-        "hanzi": 7346200,
-        "nonWs": 8347615,
+        "hanzi": 7517544,
+        "nonWs": 8560296,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "2–10",
@@ -23562,6 +23578,38 @@
       "detail": "meta 0 章 ≠ 磁盘 14 章"
     },
     {
+      "slug": "05-huli/07-neike-huli-xue",
+      "title": "内科护理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 357,136 字 → meta 359,819 字（+2,683）"
+    },
+    {
+      "slug": "05-huli/08-waike-huli-xue",
+      "title": "外科护理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 352,325 字 → meta 363,720 字（+11,395）"
+    },
+    {
+      "slug": "05-huli/09-fuchanke-huli-xue",
+      "title": "妇产科护理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 357,483 字 → meta 365,949 字（+8,466）"
+    },
+    {
+      "slug": "05-huli/10-erke-huli-xue",
+      "title": "儿科护理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 380,810 字 → meta 392,306 字（+11,496）"
+    },
+    {
       "slug": "05-huli/12-jiwei-zhengzheng-huli",
       "title": "急危重症护理学",
       "flags": [
@@ -23784,7 +23832,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 35203484,
+    "diskHanzi": 35374828,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []
