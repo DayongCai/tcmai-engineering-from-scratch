@@ -128,6 +128,11 @@ textbooks/
 |---|---|---|---|
 | 学术型（默认） | 讲授型学科（1–8 学期） | N.1 概念与出处 → N.5 争议与立场 | `textbooks/README.md` 本页 + 人工审读 |
 | **操作型 `handbook-v1`** | 轮转 / 实践 / 毕设（9–10 学期） | **H.1 问题 → H.2 目标 → H.3 流程 → H.4 清单 → H.5 模板 → H.6 失效 → H.7 考核** | `node scripts/check_handbook_contract.js` |
+| **操作型 `handbook-v2`**（判断层） | 同上 18 门，v1 之上的加厚 | 七节不变，每节须答一个判断问题：H.1 最容易判错什么 → H.7 过与不过的分界 | `node scripts/check_handbook_depth.js` |
+
+v1 管「七节在不在」，v2 管「每节的判断够不够」——**两门都要绿**。体例见
+[`standards/实践类判断层体例.md`](../standards/实践类判断层体例.md)，铺开计划见
+[`standards/实践类判断层铺开计划.md`](../standards/实践类判断层铺开计划.md)。
 
 判定字段：`departments/<dept>/<subject>/meta.json` 的 `textbook.contract`（`handbook-v1` 或省略）。
 操作型章的硬要求：七节齐全 · 流程步骤 ≥4 · 清单 ≥6（`- [ ]`）· 失效 ≥3 · 考核 ≥3 · 模板 ≥4 个字段 ·
