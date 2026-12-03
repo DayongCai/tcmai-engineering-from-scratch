@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**54 门 / 841 章**
-- 待写：**46 门 / 794 章 / 1588 段**（预计 **206.4 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**60 门 / 930 章**
+- 待写：**40 门 / 705 章 / 1410 段**（预计 **183.3 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -19,13 +19,13 @@
 | 系 | 门 | 章 | 缺口段 | 预计汉字 |
 |---|--:|--:|--:|--:|
 | 01-zhongyi | 3 | 48 | 96 | 12.5 万 |
-| 02-zhongyao | 10 | 149 | 298 | 38.7 万 |
+| 02-zhongyao | 5 | 71 | 142 | 18.5 万 |
 | 03-zhenjiu | 3 | 52 | 104 | 13.5 万 |
 | 04-gushang | 3 | 39 | 78 | 10.1 万 |
 | 06-guanli | 10 | 180 | 360 | 46.8 万 |
 | 07-zhineng | 3 | 76 | 152 | 19.8 万 |
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
-| 09-jichu | 12 | 226 | 452 | 58.8 万 |
+| 09-jichu | 11 | 215 | 430 | 55.9 万 |
 
 ## 01-zhongyi（3 门 / 48 章 / 96 段 / 约 12.5 万汉字）
 
@@ -35,18 +35,13 @@
 | 医古文（02-yi-gu-wen） | `standards/yiguwen` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 589 |
 | 中医证候学（14-zhongyi-zhenghou-xue） | `standards/zhenghou` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 411 |
 
-## 02-zhongyao（10 门 / 149 章 / 298 段 / 约 38.7 万汉字）
+## 02-zhongyao（5 门 / 71 章 / 142 段 / 约 18.5 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
-| 方剂学（03-fangjixue） | `standards/fangji` | 24 | — | 48 | 6.24 万 | 薄 · n2 中位 223 |
 | 药事管理学（18-yaoshi-guanli-xue） | `standards/yaoshi-guanli` | 20 | — | 40 | 5.20 万 | 薄 · n2 中位 491 |
-| 中药商品学（17-zhongyao-shangpin-xue） | `standards/zhongyao-shangpin` | 18 | — | 36 | 4.68 万 | 薄 · n2 中位 478 |
 | 临床中药学（16-linchuang-zhongyaoxue） | `standards/linchuang-zhongyao` | 15 | — | 30 | 3.90 万 | 草稿 0/15 N.3 |
 | 药用植物学（02-yaoyong-zhiwu-xue） | `standards/yaoyong-zhiwu-xue` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
-| 中药分析学（10-zhongyao-fenxi-xue） | `standards/zhongyao-fenxi` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 258 |
-| 中药化学（06-zhongyao-huaxue） | `standards/zhongyao-huaxue` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 226 |
-| 中药炮制学（08-zhongyao-paozhi-xue） | `standards/zhongyao-paozhi` | 12 | — | 24 | 3.12 万 | 薄 · n2 中位 239 |
 | 中药药剂学（09-zhongyao-yaoji-xue） | `standards/zhongyao-yaoji` | 12 | — | 24 | 3.12 万 | 草稿 0/12 N.3 |
 | 中药资源学（04-zhongyao-ziyuan-xue） | `standards/zhongyao-ziyuan` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
 
@@ -96,7 +91,7 @@
 | 中医耳鼻喉科学（07-zhongyi-erbihou-xue） | `standards/zhongyi-erbihou-xue` | 12 | — | 24 | 3.12 万 | 草稿 10/12 N.3 |
 | 中医眼科学（06-zhongyi-yanke-xue） | `standards/zhongyi-yanke-xue` | 12 | — | 24 | 3.12 万 | 草稿 10/12 N.3 |
 
-## 09-jichu（12 门 / 226 章 / 452 段 / 约 58.8 万汉字）
+## 09-jichu（11 门 / 215 章 / 430 段 / 约 55.9 万汉字）
 
 | 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
 |---|---|--:|--:|--:|--:|---|
@@ -109,7 +104,6 @@
 | 正常人体学（05-zhengchang-renti-xue） | `standards/zhengchang-renti-xue` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
 | 医学生物学（04-yixue-shengwu-xue） | `standards/yixue-shengwu-xue` | 16 | — | 32 | 4.16 万 | 草稿 16/16 N.3 |
 | 免疫学基础与病原生物学（13-mianyi-bingyuan-shengwu） | `standards/mianyi-bingyuan-shengwu` | 15 | — | 30 | 3.90 万 | 草稿 15/15 N.3 |
-| 生理学（06-shengli-xue） | `standards/shengli` | 11 | — | 22 | 2.86 万 | 薄 · n2 中位 231 |
 | 人体解剖学（01-renti-jiepou-xue） | `standards/renti-jiepou-xue` | 10 | — | 20 | 2.60 万 | 薄 · n2 中位 263 |
 | 局部解剖学（08-jubu-jiepou-xue） | `standards/jubu-jiepou-xue` | 9 | — | 18 | 2.34 万 | 薄 · n2 中位 261 |
 
