@@ -195,7 +195,7 @@
 
 聚焦：中医护理特色技术 + 现代护理全科能力
 
-学时覆盖：底本 88% → 含外源/手册 100% · 章 418（底本 406 + 外源 0）· 正文 856 万 · 占用学期 2–10 · 峰值周学时 15（第 5 学期）
+学时覆盖：底本 88% → 含外源/手册 100% · 章 418（底本 406 + 外源 0）· 正文 878.4 万 · 占用学期 2–10 · 峰值周学时 15（第 5 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -492,12 +492,16 @@
 | 中医整脊学 `04-gushang/13-zhongyi-zhengji-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 康复工程与支具学 `04-gushang/14-kangfu-gongcheng-zhiju` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 骨伤康复评定 `04-gushang/15-gushang-kangfu-pingding` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
+| 中医护理学基础 `05-huli/01-zhongyi-huli-jichu` | `registry-meta-chars` | 源表 358,220 字 → meta 367,107 字（+8,887） |
 | 基础护理学 `05-huli/02-jichu-huli-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 14 章 |
+| 中医护理技术 `05-huli/04-zhongyi-huli-jishu` | `registry-meta-chars` | 源表 408,020 字 → meta 423,481 字（+15,461） |
 | 内科护理学 `05-huli/07-neike-huli-xue` | `registry-meta-chars` | 源表 357,136 字 → meta 359,819 字（+2,683） |
 | 外科护理学 `05-huli/08-waike-huli-xue` | `registry-meta-chars` | 源表 352,325 字 → meta 363,720 字（+11,395） |
 | 妇产科护理学 `05-huli/09-fuchanke-huli-xue` | `registry-meta-chars` | 源表 357,483 字 → meta 365,949 字（+8,466） |
 | 儿科护理学 `05-huli/10-erke-huli-xue` | `registry-meta-chars` | 源表 380,810 字 → meta 392,306 字（+11,496） |
+| 社区护理学 `05-huli/11-shequ-huli-xue` | `registry-meta-chars` | 源表 394,362 字 → meta 402,388 字（+8,026） |
 | 急危重症护理学 `05-huli/12-jiwei-zhengzheng-huli` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
+| 护理管理学 `05-huli/13-huli-guanli-xue` | `registry-meta-chars` | 源表 390,551 字 → meta 395,839 字（+5,288） |
 | 中医药政策与法规 `06-guanli/02-zhongyiyao-zhengce-fagui` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医管理学 `06-guanli/03-zhongyi-guanli-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医文化传播学 `06-guanli/05-zhongyi-wenhua-chuanbo` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 6 章 |

@@ -29,7 +29,7 @@ standards/ 底本层：222 个课程目录
   materials        19 套
   单元合计       21,964 条
   汉字合计    37,339,686
-  无 units.json    15 个（01-zhongyi-jichu-lilun、03-zhongguo-yixue-shi、25-guanli-shixi-shijian、26-guanli-biye-sheji、endpoints、external-books、icd11、knowledge-structure、leijing-tuyi、semtensor、shanghanlun、shequ-huli、zhenghou-cidian、zhongyao、zhongyi-gejia）
+  无 units.json    15 个（01-zhongyi-jichu-lilun、03-zhongguo-yixue-shi、25-guanli-shixi-shijian、26-guanli-biye-sheji、endpoints、external-books、icd11、knowledge-structure、leijing-tuyi、semtensor、shanghanlun、yangsheng、zhenghou-cidian、zhongyao、zhongyi-gejia）
                   —— 多为无母本课程（正文自写/手册线）或共享数据目录（zhongyao 有底本无 units）
 ```
 

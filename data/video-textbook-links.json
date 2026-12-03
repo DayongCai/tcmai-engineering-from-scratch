@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2197,
+  "linkedLectures": 2203,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -24027,8 +24027,8 @@
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 7,
-   "unlinkedLectures": 5,
+   "linkedLectures": 8,
+   "unlinkedLectures": 4,
    "rows": [
     {
      "lectureNo": 1,
@@ -24175,9 +24175,15 @@
       "no": 8,
       "title": "观察的产出是一条可交接的变化，不是「看了一眼」"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中医护理学基础概述",
+       "file": "textbooks/05-huli/01-zhongyi-huli-jichu/01-第1章-中医护理学基础概述.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是「",
      "unitEvidence": null
     },
     {
@@ -24759,8 +24765,8 @@
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 2,
-   "unlinkedLectures": 12,
+   "linkedLectures": 6,
+   "unlinkedLectures": 8,
    "rows": [
     {
      "lectureNo": 1,
@@ -24772,9 +24778,15 @@
       "no": 1,
       "title": "「适宜」指的是资源可及，不是风险低"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "中医护理适宜技术概述",
+       "file": "textbooks/05-huli/04-zhongyi-huli-jishu/01-第1章-中医护理适宜技术概述.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "「适宜」",
      "unitEvidence": null
     },
     {
@@ -24817,9 +24829,15 @@
       "no": 4,
       "title": "轻手法不是低风险，是低信号"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "腧穴按压与穴位贴敷",
+       "file": "textbooks/05-huli/04-zhongyi-huli-jishu/05-第5章-腧穴按压与穴位贴敷.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "轻手法",
      "unitEvidence": null
     },
     {
@@ -24913,9 +24931,15 @@
       "no": 10,
       "title": "这一章不动手，所以更没有「做到位」这回事"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 14,
+       "title": "实施过程中的观察与记录",
+       "file": "textbooks/05-huli/04-zhongyi-huli-jishu/14-第14章-实施过程中的观察与记录.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "这一章",
      "unitEvidence": null
     },
     {
@@ -24979,9 +25003,15 @@
       "no": 14,
       "title": "能复制出去的是过程，不是手感"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "适宜技术的特点与应用原则",
+       "file": "textbooks/05-huli/04-zhongyi-huli-jishu/02-第2章-适宜技术的特点与应用原则.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是手",
      "unitEvidence": null
     }
    ]
@@ -26835,8 +26865,8 @@
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 4,
-   "unlinkedLectures": 2,
+   "linkedLectures": 5,
+   "unlinkedLectures": 1,
    "rows": [
     {
      "lectureNo": 1,
@@ -26890,9 +26920,15 @@
       "no": 3,
       "title": "指标没有分母与口径，就只是一个数字"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "护理管理的计划职能",
+       "file": "textbooks/05-huli/13-huli-guanli-xue/04-第4章-护理管理的计划职能.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "就只是",
      "unitEvidence": null
     },
     {

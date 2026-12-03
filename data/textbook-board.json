@@ -36,16 +36,16 @@
     "baseChapters": 2308,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 42669822,
+    "baseNonWs": 42893508,
     "extNonWs": 467240,
     "hbNonWs": 236360,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
     "chapters": 2454,
-    "hanzi": 35374828,
-    "nonWs": 43373422,
-    "metaWords": 34975599,
+    "hanzi": 35551861,
+    "nonWs": 43597108,
+    "metaWords": 35013261,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -10391,10 +10391,10 @@
             "dir": "textbooks/05-huli/01-zhongyi-huli-jichu",
             "exists": true,
             "chapters": 18,
-            "hanzi": 323898,
-            "nonWs": 365781,
+            "hanzi": 367107,
+            "nonWs": 421395,
             "metaChapters": 18,
-            "metaWords": 358220,
+            "metaWords": 367107,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -10420,7 +10420,9 @@
             "depth": 1,
             "order": 3
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -10527,10 +10529,10 @@
             "dir": "textbooks/05-huli/04-zhongyi-huli-jishu",
             "exists": true,
             "chapters": 18,
-            "hanzi": 377117,
-            "nonWs": 415537,
+            "hanzi": 423481,
+            "nonWs": 474111,
             "metaChapters": 18,
-            "metaWords": 408020,
+            "metaWords": 423481,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -10556,7 +10558,9 @@
             "depth": 2,
             "order": 8
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -10882,10 +10886,10 @@
             "dir": "textbooks/05-huli/11-shequ-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 358690,
-            "nonWs": 401867,
+            "hanzi": 402388,
+            "nonWs": 456239,
             "metaChapters": 18,
-            "metaWords": 394362,
+            "metaWords": 402388,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -10911,7 +10915,9 @@
             "depth": 3,
             "order": 15
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -10977,10 +10983,10 @@
             "dir": "textbooks/05-huli/13-huli-guanli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 352077,
-            "nonWs": 398012,
+            "hanzi": 395839,
+            "nonWs": 453138,
             "metaChapters": 18,
-            "metaWords": 390551,
+            "metaWords": 395839,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -11009,7 +11015,9 @@
             "depth": 2,
             "order": 22
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -11814,10 +11822,10 @@
             "dir": "textbooks/05-huli/01-zhongyi-huli-jichu",
             "exists": true,
             "chapters": 18,
-            "hanzi": 323898,
-            "nonWs": 365781,
+            "hanzi": 367107,
+            "nonWs": 421395,
             "metaChapters": 18,
-            "metaWords": 358220,
+            "metaWords": 367107,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -11843,7 +11851,9 @@
             "depth": 1,
             "order": 3
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -12060,10 +12070,10 @@
             "dir": "textbooks/05-huli/04-zhongyi-huli-jishu",
             "exists": true,
             "chapters": 18,
-            "hanzi": 377117,
-            "nonWs": 415537,
+            "hanzi": 423481,
+            "nonWs": 474111,
             "metaChapters": 18,
-            "metaWords": 408020,
+            "metaWords": 423481,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -12089,7 +12099,9 @@
             "depth": 2,
             "order": 8
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -12412,10 +12424,10 @@
             "dir": "textbooks/05-huli/11-shequ-huli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 358690,
-            "nonWs": 401867,
+            "hanzi": 402388,
+            "nonWs": 456239,
             "metaChapters": 18,
-            "metaWords": 394362,
+            "metaWords": 402388,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -12441,7 +12453,9 @@
             "depth": 3,
             "order": 15
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -12769,10 +12783,10 @@
             "dir": "textbooks/05-huli/13-huli-guanli-xue",
             "exists": true,
             "chapters": 18,
-            "hanzi": 352077,
-            "nonWs": 398012,
+            "hanzi": 395839,
+            "nonWs": 453138,
             "metaChapters": 18,
-            "metaWords": 390551,
+            "metaWords": 395839,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -12801,7 +12815,9 @@
             "depth": 2,
             "order": 22
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "05-huli",
@@ -13641,14 +13657,14 @@
         "baseChapters": 406,
         "extChapters": 0,
         "hbChapters": 12,
-        "baseNonWs": 8537237,
+        "baseNonWs": 8760923,
         "extNonWs": 0,
         "hbNonWs": 23059,
         "coverageBaseHours": 88,
         "textbookHours": 1494,
         "chapters": 418,
-        "hanzi": 7517544,
-        "nonWs": 8560296,
+        "hanzi": 7694577,
+        "nonWs": 8783982,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "2–10",
@@ -23570,12 +23586,28 @@
       "detail": "meta 0 章 ≠ 磁盘 8 章"
     },
     {
+      "slug": "05-huli/01-zhongyi-huli-jichu",
+      "title": "中医护理学基础",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 358,220 字 → meta 367,107 字（+8,887）"
+    },
+    {
       "slug": "05-huli/02-jichu-huli-xue",
       "title": "基础护理学",
       "flags": [
         "meta-disk-mismatch"
       ],
       "detail": "meta 0 章 ≠ 磁盘 14 章"
+    },
+    {
+      "slug": "05-huli/04-zhongyi-huli-jishu",
+      "title": "中医护理技术",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 408,020 字 → meta 423,481 字（+15,461）"
     },
     {
       "slug": "05-huli/07-neike-huli-xue",
@@ -23610,12 +23642,28 @@
       "detail": "源表 380,810 字 → meta 392,306 字（+11,496）"
     },
     {
+      "slug": "05-huli/11-shequ-huli-xue",
+      "title": "社区护理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 394,362 字 → meta 402,388 字（+8,026）"
+    },
+    {
       "slug": "05-huli/12-jiwei-zhengzheng-huli",
       "title": "急危重症护理学",
       "flags": [
         "meta-disk-mismatch"
       ],
       "detail": "meta 0 章 ≠ 磁盘 10 章"
+    },
+    {
+      "slug": "05-huli/13-huli-guanli-xue",
+      "title": "护理管理学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 390,551 字 → meta 395,839 字（+5,288）"
     },
     {
       "slug": "06-guanli/02-zhongyiyao-zhengce-fagui",
@@ -23832,7 +23880,7 @@
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
     "diskChapters": 2454,
-    "diskHanzi": 35374828,
+    "diskHanzi": 35551861,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []
