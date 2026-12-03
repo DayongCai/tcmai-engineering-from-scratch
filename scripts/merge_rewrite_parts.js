@@ -54,9 +54,11 @@ if (fs.existsSync(partsDir)) {
       // 分片只该写判断层（n2/n5/n4）。question 与 n3 是 plan 里已有的成品，
       // 分片若写得更短，就是覆盖掉原有内容——取较长者，宁可留旧的，不可丢字。
       const base = plan.chapters.find((c) => Number(c.n) === n) || {};
-      for (const k of ['question', 'n3']) {
-        if (base[k] && hanzi(base[k]) > hanzi(ch[k])) ch[k] = base[k];
-      }
+      // n3 是「丢掉了什么」，plan 里可能是成品 → 取较长者，宁可留旧的，不可丢字。
+      // question 相反：plan 的题干常有错位（温病 2/4/6/8 章问的是别的章），分片写的就是修正版 →
+      // 只要分片给了非空 question，就用分片的。
+      if (base.n3 && hanzi(base.n3) > hanzi(ch.n3)) ch.n3 = base.n3;
+      if (!String(ch.question || '').trim()) ch.question = base.question;
       byN.set(n, ch);
       for (const k of FIELDS) {
         // 硬门只认官方门（tests/test_rewrite_blocks.js）要的东西：N.2/N.5 ≥200 汉字。

@@ -446,7 +446,7 @@
 | 中国医学史 `01-zhongyi/03-zhongguo-yixue-shi` | `registry-meta-chars` | 源表 113,628 字 → meta 132,319 字（+18,691） |
 | 内经选读 `01-zhongyi/06-neijing-xuandu` | `registry-meta-chars` | 源表 214,136 字 → meta 268,243 字（+54,107） |
 | 伤寒论 `01-zhongyi/07-shanghanlun` | `registry-disk-chapters`, `registry-meta-chars` | 源表 10 章 → 磁盘 12 章（+2）；源表 118,973 字 → meta 124,942 字（+5,969） |
-| 温病学 `01-zhongyi/09-wenbing-xue` | `registry-meta-chars` | 源表 231,982 字 → meta 227,816 字（-4,166） |
+| 温病学 `01-zhongyi/09-wenbing-xue` | `registry-meta-chars` | 源表 231,982 字 → meta 227,917 字（-4,065） |
 | 中医内科学 `01-zhongyi/10-zhongyi-neike-xue` | `registry-disk-chapters`, `registry-meta-chars` | 源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 380,927 字（-24,653） |
 | 中医外科学 `01-zhongyi/11-zhongyi-waike-xue` | `registry-meta-chars` | 源表 298,235 字 → meta 279,933 字（-18,302） |
 | 中医妇科学 `01-zhongyi/12-zhongyi-fuke-xue` | `registry-meta-chars` | 源表 288,344 字 → meta 276,571 字（-11,773） |
