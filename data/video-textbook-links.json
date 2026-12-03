@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2203,
+  "linkedLectures": 2205,
   "needsSegmentation": [
    "07-shanghanlun"
   ],
@@ -25199,8 +25199,8 @@
    "textbookChapters": 12,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 5,
-   "unlinkedLectures": 3,
+   "linkedLectures": 6,
+   "unlinkedLectures": 2,
    "rows": [
     {
      "lectureNo": 1,
@@ -25332,9 +25332,15 @@
       "no": 7,
       "title": "量表能给一个数字，给不了这个数字的意思"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "中医心理诊断",
+       "file": "textbooks/05-huli/06-zhongyi-xinli-xue/04-第4章-中医心理诊断.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "量表能给",
      "unitEvidence": null
     },
     {
@@ -28503,8 +28509,8 @@
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 11,
-   "unlinkedLectures": 3,
+   "linkedLectures": 12,
+   "unlinkedLectures": 2,
    "rows": [
     {
      "lectureNo": 1,
@@ -28615,9 +28621,15 @@
       "no": 6,
       "title": "坏消息先说人话，冲突先降级再说理"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 3,
+       "title": "文化与文化差异",
+       "file": "textbooks/05-huli/19-huli-renwen-goutong/03-第3章-文化与文化差异.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "坏消息",
      "unitEvidence": null
     },
     {

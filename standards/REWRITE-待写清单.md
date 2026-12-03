@@ -3,8 +3,8 @@
 本清单由 `node scripts/build_rewrite_backlog.js` 生成，判据与 `scripts/report_textbook_depth.js` 相同：
 教材章里既无 `## N.x` 注入块、也无章首块/按语的，才进「待写」。
 
-- 已完工：**67 门 / 1075 章**
-- 待写：**33 门 / 560 章 / 1120 段**（预计 **145.6 万汉字**，按判断层 2600 汉字/章估）
+- 已完工：**71 门 / 1135 章**
+- 待写：**29 门 / 500 章 / 1000 段**（预计 **130.0 万汉字**，按判断层 2600 汉字/章估）
 
 口径说明：
 
@@ -20,7 +20,6 @@
 |---|--:|--:|--:|--:|
 | 02-zhongyao | 4 | 51 | 102 | 13.3 万 |
 | 04-gushang | 2 | 28 | 56 | 7.3 万 |
-| 05-huli | 4 | 60 | 120 | 15.6 万 |
 | 06-guanli | 13 | 236 | 472 | 61.4 万 |
 | 07-zhineng | 3 | 76 | 152 | 19.8 万 |
 | 08-wuguan | 2 | 24 | 48 | 6.2 万 |
@@ -41,15 +40,6 @@
 |---|---|--:|--:|--:|--:|---|
 | 中医正骨学（06-zhongyi-zhenggu-xue） | `standards/zhenggu` | 15 | — | 30 | 3.90 万 | 草稿 15/15 N.3 |
 | 骨科影像诊断学（09-guke-yingxiang-zhenduan） | `standards/gushang-yingxiang` | 13 | — | 26 | 3.38 万 | 草稿 13/13 N.3 |
-
-## 05-huli（4 门 / 60 章 / 120 段 / 约 15.6 万汉字）
-
-| 课 | 目录 | 章 | 字/章 | 缺口段 | 预计汉字 | 状态 |
-|---|---|--:|--:|--:|--:|---|
-| 护理伦理与法规（14-huli-lunli-fagui） | `standards/huli-lunli-fagui` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 护理人文修养与沟通（19-huli-renwen-goutong） | `standards/huli-renwen-goutong` | 18 | — | 36 | 4.68 万 | 草稿 18/18 N.3 |
-| 中医心理学（06-zhongyi-xinli-xue） | `standards/zhongyi-xinli-xue` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
-| 中医养生学（05-zhongyi-yangsheng-xue） | `standards/zhongyi-yangsheng-xue` | 12 | — | 24 | 3.12 万 | 草稿 12/12 N.3 |
 
 ## 06-guanli（13 门 / 236 章 / 472 段 / 约 61.4 万汉字）
 

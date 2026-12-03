@@ -49,7 +49,7 @@
 <p class="no-print"><a href="manuals.html">← 全部手册</a> · <a href="manuals-pdf/textbook-standards-101.pdf">下载 PDF</a></p>
 <h1>教材底本 101</h1>
 <p class="muted">standards/ 那一层：数据从哪来，改了什么要重跑什么</p>
-<p class="doc-ver">standards/ 底本层 + sources/ 原件 + data/handbook 手册线 · v1.44.0 · 4e4ac7d71 · 2026-12-03 · 2026.11 · 8 parts · 16 sections · 2 captured</p>
+<p class="doc-ver">standards/ 底本层 + sources/ 原件 + data/handbook 手册线 · v1.44.0 · bd25a5a10 · 2026-12-03 · 2026.11 · 8 parts · 16 sections · 2 captured</p>
 <h1 id="教材底本-101">教材底本 101</h1>
 <p>前两本讲「门怎么判」和「人怎么交」，这本讲<strong>数据从哪来</strong>：<code>standards/</code> 那一层里，哪些是母本教材派生的、
 哪些是正文自算的、哪些是共享数据；<code>units.json</code> 与 <code>底本.json</code> 各记什么；改了底本要跑哪四道校验。</p>
@@ -60,13 +60,13 @@
 <div class="table-wrap"><table><thead><tr><th>角色</th><th>例子</th><th>特征</th></tr></thead><tbody><tr><td>课程底本</td><td><code>standards/24-zhongyi-jiankang-guanli/units.json</code></td><td>一门课一套，单元带出处与汉字数</td></tr><tr><td>共享数据</td><td><code>standards/zhongyao/{drugs,gates,pairing}.json</code></td><td>跨课共用，有 <code>底本.json</code> 但没有 <code>units.json</code></td></tr><tr><td>外源索引</td><td><code>standards/external-books/</code></td><td>外部书目的检索与摘录</td></tr><tr><td>服务定义</td><td><code>standards/icd11/</code>、<code>standards/semtensor/</code></td><td>检索栈与嵌入层，不是课程内容</td></tr></tbody></table></div>
 <p>所以「standards 里有多少数据」这个问题，得先问是哪个角色——这正是报表脚本存在的原因。</p>
 <h3 id="1-2-一张报表看清现状">1.2 一张报表看清现状</h3>
-<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">standards/ 底本层：222 个课程目录
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">standards/ 底本层：221 个课程目录
   有 units.json   207 门
   有 底本.json     88 门
   materials        19 套
   单元合计       21,964 条
   汉字合计    37,339,686
-  无 units.json    15 个（01-zhongyi-jichu-lilun、03-zhongguo-yixue-shi、25-guanli-shixi-shijian、26-guanli-biye-sheji、endpoints、external-books、icd11、knowledge-structure、leijing-tuyi、semtensor、shanghanlun、yangsheng、zhenghou-cidian、zhongyao、zhongyi-gejia）
+  无 units.json    14 个（01-zhongyi-jichu-lilun、03-zhongguo-yixue-shi、25-guanli-shixi-shijian、26-guanli-biye-sheji、endpoints、external-books、icd11、knowledge-structure、leijing-tuyi、semtensor、shanghanlun、zhenghou-cidian、zhongyao、zhongyi-gejia）
                   —— 多为无母本课程（正文自写/手册线）或共享数据目录（zhongyao 有底本无 units）</code></pre></div>
 <p>读法：<code>有 units.json</code> 的课数是底本层的主干；<code>底本.json</code> 只 88 门有，因为它是<strong>骨架摘要</strong>，
 不是每门课都需要（见第四节）；<code>materials</code> 是外源语料库（见第六节）。</p>
