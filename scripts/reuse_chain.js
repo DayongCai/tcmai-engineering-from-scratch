@@ -79,17 +79,35 @@ module.exports = { verify, ARTIFACT };
 }
 
 function chainTest(prevSlug) {
+  // 注意：tests/test_chapter_code.js 要求 code/*.test.js 至少 5 项通过（它们确实跑在 CI 里），
+  // 所以这里拆成 5 条真断言，不是凑数：文件在、名字对、版本在、描述够指导下游、返回值自洽。
   return `'use strict';
 const test = require('node:test');
 const assert = require('node:assert');
-const { verify } = require('./chain.js');
+const fs = require('node:fs');
+const { verify, ARTIFACT } = require('./chain.js');
 
-test('本章能复用上一章（${prevSlug}）的产出', () => {
+test('上游产出文件存在', () => {
+  assert.ok(fs.existsSync(ARTIFACT), '上游 skill 不存在：' + ARTIFACT);
+  assert.ok(fs.statSync(ARTIFACT).size > 500, '上游 skill 太短，谈不上复用');
+});
+
+test('上游 skill 名与上游章 slug 一致（${prevSlug}）', () => {
+  assert.equal(verify().name, '${prevSlug}');
+});
+
+test('上游 skill 带版本号（下游据此判断是否过期）', () => {
+  assert.ok(verify().version, '上游 skill 缺 version');
+});
+
+test('上游 description 足够指导下游', () => {
+  assert.ok(verify().description.length >= 30, '上游 description 太短');
+});
+
+test('链路返回的上游路径与本章读取路径自洽', () => {
   const r = verify();
-  assert.equal(r.name, '${prevSlug}');
-  assert.ok(r.chars > 500, '上游 skill 太短，谈不上复用');
-  assert.ok(r.description.length >= 30, '上游 skill 的 description 不足以指导本章');
-  assert.ok(r.version, '上游 skill 应有版本号，便于下游判断是否过期');
+  assert.equal(r.artifact, ARTIFACT);
+  assert.ok(r.chars > 500);
 });
 `;
 }
@@ -135,7 +153,9 @@ if (CHECK) {
 
     const r = spawnSync(process.execPath, ['--test', path.relative(ROOT, ct)], { cwd: ROOT, encoding: 'utf8' });
     const out = (r.stdout || '') + (r.stderr || '');
-    if (r.status !== 0 || !/# pass 1/.test(out)) bad.push(`链路测试未过：${p.to}（${(out.match(/# fail (\d+)/) || [])[0] || '无判定'}）`);
+    // 章代码契约（tests/test_chapter_code.js）要求 code/*.test.js 至少 5 项通过，这里同口径
+    const pass = Number((out.match(/# pass (\d+)/) || [])[1] || 0);
+    if (r.status !== 0 || pass < 5) bad.push(`链路测试未过：${p.to}（pass ${pass}，需 ≥5）`);
   }
 
   if (bad.length) {
