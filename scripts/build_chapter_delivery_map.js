@@ -38,6 +38,60 @@ function depts() {
   return out;
 }
 
+// ── 收紧判据一：单测必须接地（测里得有本章正文的事实） ─────────────
+// 事实 = 本章正文里的四字中文词，或「≥2 位数字/小数」。判据：≥3 个词重合，或 ≥1 个显著数字重合。
+// 为什么不用「≥1 个数字」：单测里 0/1/2 这类常量满天飞，按它判等于不判（实测 98.9% 都过）。
+function grams(t, n = 4) {
+  const set = new Set();
+  for (const seg of String(t).match(/[\u4e00-\u9fa5]+/g) || []) {
+    for (let i = 0; i + n <= seg.length; i += 1) set.add(seg.slice(i, i + n));
+  }
+  return set;
+}
+function bigNumbers(t) {
+  const set = new Set();
+  const re = /(?<!\d)(\d{2,}(?:\.\d+)?)(?!\d)|(?<!\d)(\d+\.\d+)(?!\d)/g;
+  let m;
+  while ((m = re.exec(String(t))) !== null) set.add(m[1] || m[2]);
+  return set;
+}
+
+// ── 收紧判据二：产出物必须被「非本目录、非自动索引」的外部文件引用 ────
+// 排除 site/（自动索引把所有文件都列了一遍，实测会造成 100% 假复用）与生成物 json。
+const REF_SCAN = ['departments', 'tests', 'scripts'];
+function walkRefs(dir, out) {
+  let ents;
+  try { ents = fs.readdirSync(dir, { withFileTypes: true }); } catch (e) { return; }
+  for (const e of ents) {
+    if (['node_modules', '.git', 'dist', 'snapshot', '.cache'].includes(e.name)) continue;
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) walkRefs(p, out);
+    else if (e.name.endsWith('.md') || e.name.endsWith('.js') || e.name.endsWith('.py')) out.push(p);
+  }
+}
+const refs = new Map();
+{
+  const files = [];
+  for (const b of REF_SCAN) walkRefs(path.join(ROOT, b), files);
+  // 只认「路径式引用」：同一行里既出现 outputs/、又出现产出文件名，才算真有人拿它当文件用。
+  // 只提个文件名不算复用——实测按「提到」会得出 13 章假复用，其中一半来自 CONTRIBUTING/FORKING 的示范路径。
+  const nameRe = /([\w\u4e00-\u9fa5.\-]+\.md)/g;
+  for (const f of files) {
+    let t;
+    try { t = fs.readFileSync(f, 'utf8'); } catch (e) { continue; }
+    const rel = path.relative(ROOT, f).split(path.sep).join('/');
+    for (const line of t.split('\n')) {
+      if (!line.includes('outputs/')) continue;
+      nameRe.lastIndex = 0;
+      let m;
+      while ((m = nameRe.exec(line)) !== null) {
+        if (!refs.has(m[1])) refs.set(m[1], new Set());
+        refs.get(m[1]).add(rel);
+      }
+    }
+  }
+}
+
 const rows = [];
 for (const { dept, subject } of depts()) {
   const chDir = path.join(ROOT, 'departments', dept, subject, 'chapters');
@@ -59,10 +113,28 @@ for (const { dept, subject } of depts()) {
     const tests = test ? (test.match(/\btest\s*\(/g) || []).length : 0;
     const docPath = path.join(base, 'docs', 'zh.md');
     const doc = rd(docPath);
+    // 接地：测试文件里有没有本章正文的事实
+    const g = doc && test ? grams(doc) : new Set();
+    const tGrams = test ? grams(test) : new Set();
+    const shared = [...tGrams].filter((x) => g.has(x)).length;
+    const sharedNums = doc && test ? [...bigNumbers(test)].filter((x) => bigNumbers(doc).has(x)).length : 0;
+    // 复用：产出物被本目录之外、非自动索引的文件引用过几次
+    const chapRel = `departments/${dept}/${subject}/chapters/${d}`;
+    let reuseRefs = 0;
+    const reuseBy = [];
+    for (const f of outputs) {
+      for (const r of refs.get(f) || []) {
+        if (r === chapRel || r.startsWith(chapRel + '/')) continue;
+        reuseRefs += 1;
+        if (reuseBy.length < 3) reuseBy.push(r);
+      }
+    }
     const st = {
       code: code && code.length >= 300 ? 'ok' : (code ? 'thin' : 'missing'),
       test: test && tests >= 3 ? 'ok' : (test ? 'thin' : 'missing'),
+      testText: shared >= 3 || sharedNums >= 1 ? 'ok' : 'weak',
       output: outputs.length ? 'ok' : 'missing',
+      reuse: reuseRefs > 0 ? 'ok' : 'none',
       // 官方门 check_chapter_exercises 的口径是「≥5 题 + stage 覆盖 + 每题 4 选项 + 接地」，不是恰好 6 题
       quiz: quizN === null ? 'missing' : (quizN >= 5 ? 'ok' : 'bad'),
     };
@@ -73,7 +145,9 @@ for (const { dept, subject } of depts()) {
       deliver: {
         code: { path: `departments/${dept}/${subject}/chapters/${d}/code/main.js`, chars: code ? code.length : 0, gate: 'node <path> 语法可跑 + code/main.test.js 覆盖' },
         test: { path: `departments/${dept}/${subject}/chapters/${d}/code/main.test.js`, cases: tests, gate: `node --test ${`departments/${dept}/${subject}/chapters/${d}/code/main.test.js`}` },
-        output: { path: `departments/${dept}/${subject}/chapters/${d}/outputs/`, files: outputs.length, gate: 'outputs/ 至少一件非空，且文件名可读' },
+        testText: { sharedTerms: shared, sharedNumbers: sharedNums, gate: '测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数' },
+        output: { path: `departments/${dept}/${subject}/chapters/${d}/outputs/`, files: outputs.length, gate: 'outputs/ 至少一件非空' },
+        reuse: { refs: reuseRefs, by: reuseBy, gate: '被本目录之外、非自动索引的文件引用（site/ 与生成物不计）' },
         quiz: { path: `departments/${dept}/${subject}/chapters/${d}/quiz.json`, items: quizN, gate: 'quiz ≥5 题 + stage 覆盖 + 4 选项 + 接地（check_chapter_exercises）' },
       },
       status: st,
@@ -81,12 +155,17 @@ for (const { dept, subject } of depts()) {
   }
 }
 
-const okAll = rows.filter((r) => Object.values(r.status).every((v) => v === 'ok')).length;
+const okAll = rows.filter((r) => ['code', 'test', 'output', 'quiz'].every((k) => r.status[k] === 'ok')).length;
 const tally = (k) => rows.filter((r) => r.status[k] === 'ok').length;
 const payload = {
   generated: 'node scripts/build_chapter_delivery_map.js',
   why: '每一章要交什么、拿什么判，一章一行；状态只判静态可判的四件，不评价好坏。',
-  counts: { chapters: rows.length, allOk: okAll, code: tally('code'), test: tally('test'), output: tally('output'), quiz: tally('quiz') },
+  counts: {
+    chapters: rows.length, allOk: okAll,
+    code: tally('code'), test: tally('test'), testText: tally('testText'),
+    output: tally('output'), reuse: tally('reuse'), quiz: tally('quiz'),
+    strict: rows.filter((r) => Object.values(r.status).every((v) => v === 'ok')).length,
+  },
   rows,
 };
 
@@ -108,10 +187,10 @@ code{color:#cfc4b2;font-size:12px}
 <div class="bar"><input id="q" placeholder="搜课程/章题（如 内科、晕针、辨证）">
 <select id="st"><option value="">全部状态</option><option value="ok">四件齐全</option><option value="gap">有缺项</option></select>
 <select id="dept"><option value="">全部院系</option></select></div>
-<table><thead><tr><th>#</th><th>课程 / 章</th><th>代码</th><th>单测</th><th>产出物</th><th>quiz</th></tr></thead><tbody id="tb"></tbody></table>
+<table><thead><tr><th>#</th><th>课程 / 章</th><th>代码</th><th>单测</th><th>接地</th><th>产出物</th><th>复用</th><th>quiz</th></tr></thead><tbody id="tb"></tbody></table>
 <script>
 const D=${JSON.stringify(data)};
-document.getElementById('meta').textContent='共 '+D.counts.chapters+' 章 · 四件齐全 '+D.counts.allOk+' · code '+D.counts.code+' / test '+D.counts.test+' / outputs '+D.counts.output+' / quiz '+D.counts.quiz+' · 由 '+D.generated+' 生成';
+document.getElementById('meta').textContent='共 '+D.counts.chapters+' 章 · 旧四件全齐 '+D.counts.allOk+' · 单测接地 '+D.counts.testText+' · 产出被复用 '+D.counts.reuse+' · 六件全过 '+D.counts.strict+' · 由 '+D.generated+' 生成';
 const depts=[...new Set(D.rows.map(r=>r.dept))].sort();
 const sd=document.getElementById('dept');depts.forEach(d=>{const o=document.createElement('option');o.value=d;o.textContent=d;sd.appendChild(o)});
 const cls=v=>v==='ok'?'ok':'missing';
@@ -122,7 +201,9 @@ function render(){
  document.getElementById('tb').innerHTML=rows.slice(0,400).map(r=>'<tr><td class="n">'+r.n+'</td><td>'+r.course+'<br><code>'+r.title.slice(0,38)+'</code></td>'+
   '<td>'+badge(r.status.code,r.deliver.code.chars+'字')+'</td>'+
   '<td>'+badge(r.status.test,r.deliver.test.cases+'例')+'</td>'+
+  '<td>'+badge(r.status.testText,(r.deliver.testText.sharedTerms||0)+'词/'+(r.deliver.testText.sharedNumbers||0)+'数')+'</td>'+
   '<td>'+badge(r.status.output,r.deliver.output.files+'件')+'</td>'+
+  '<td>'+badge(r.status.reuse,(r.deliver.reuse.refs||0)+'处')+'</td>'+
   '<td>'+badge(r.status.quiz,r.deliver.quiz.items===null?'—':r.deliver.quiz.items+'题')+'</td></tr>').join('');
 }
 ['q','st','dept'].forEach(id=>document.getElementById(id).addEventListener('input',render));
@@ -184,8 +265,8 @@ if (CHECK) {
   }
   if (FALSE_OK.length) bad.push(`${FALSE_OK.length} 处「报 ok 但文件不在」`);
   if (bad.length) { console.error('✗ 交付映射门未通过：\n  ' + bad.join('\n  ')); process.exit(1); }
-  console.log(`✓ 交付映射一致：${payload.counts.chapters} 章 · 四件齐全 ${payload.counts.allOk} · code/test/outputs/quiz = ` +
-    `${payload.counts.code}/${payload.counts.test}/${payload.counts.output}/${payload.counts.quiz}`);
+  console.log(`✓ 交付映射一致：${payload.counts.chapters} 章 · 旧四件 ${payload.counts.allOk} · ` +
+    `单测接地 ${payload.counts.testText} · 产出被复用 ${payload.counts.reuse} · 六件全过 ${payload.counts.strict}`);
 } else {
   fs.writeFileSync(OUT, JSON.stringify(payload, null, 2) + '\n', 'utf8');
   fs.writeFileSync(PAGE, renderPage(payload), 'utf8');
