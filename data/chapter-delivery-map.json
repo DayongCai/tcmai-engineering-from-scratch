@@ -8,9 +8,9 @@
     "test": 2169,
     "testText": 1707,
     "output": 2169,
-    "reuse": 0,
+    "reuse": 10,
     "quiz": 2169,
-    "strict": 0
+    "strict": 10
   },
   "rows": [
     {
@@ -82216,8 +82216,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82231,7 +82233,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82265,8 +82267,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82280,7 +82284,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82314,8 +82318,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82329,7 +82335,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82363,8 +82369,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82378,7 +82386,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82412,8 +82420,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82427,7 +82437,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82461,8 +82471,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82476,7 +82488,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82510,8 +82522,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82525,7 +82539,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82559,8 +82573,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82574,7 +82590,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82608,8 +82624,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82623,7 +82641,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82657,8 +82675,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82672,7 +82692,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },

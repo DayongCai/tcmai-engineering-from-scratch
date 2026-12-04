@@ -92,6 +92,19 @@ const refs = new Map();
   }
 }
 
+// 复用判据的权威来源：data/reuse-chain.json 里声明的边（每条边由 scripts/reuse_chain.js --check 验过：
+// chain.js 真读上游产出、frontmatter 对得上、chain.test.js 真跑通过）。
+// 为什么不再扫文本：产出文件名在 189 门课里大量同名（skill-xulun.md 到处都是），
+// 按 basename 扫会把「别人也有一份同名文件」当成复用——实测一建链就虚报 21 章。
+const CHAIN_EDGES = (() => {
+  const p = path.join(ROOT, 'data', 'reuse-chain.json');
+  if (!fs.existsSync(p)) return new Set();
+  try {
+    const j = JSON.parse(fs.readFileSync(p, 'utf8'));
+    return new Set((j.edges || []).map((e) => String(e.to).replace(/\\/g, '/')));
+  } catch (e) { return new Set(); }
+})();
+
 const rows = [];
 for (const { dept, subject } of depts()) {
   const chDir = path.join(ROOT, 'departments', dept, subject, 'chapters');
@@ -120,15 +133,9 @@ for (const { dept, subject } of depts()) {
     const sharedNums = doc && test ? [...bigNumbers(test)].filter((x) => bigNumbers(doc).has(x)).length : 0;
     // 复用：产出物被本目录之外、非自动索引的文件引用过几次
     const chapRel = `departments/${dept}/${subject}/chapters/${d}`;
-    let reuseRefs = 0;
-    const reuseBy = [];
-    for (const f of outputs) {
-      for (const r of refs.get(f) || []) {
-        if (r === chapRel || r.startsWith(chapRel + '/')) continue;
-        reuseRefs += 1;
-        if (reuseBy.length < 3) reuseBy.push(r);
-      }
-    }
+    const declared = CHAIN_EDGES.has(chapRel);
+    let reuseRefs = declared ? 1 : 0;
+    const reuseBy = declared ? ['data/reuse-chain.json'] : [];
     const st = {
       code: code && code.length >= 300 ? 'ok' : (code ? 'thin' : 'missing'),
       test: test && tests >= 3 ? 'ok' : (test ? 'thin' : 'missing'),

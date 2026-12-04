@@ -1,0 +1,56 @@
+{
+  "why": "下一章必须引用上一章的产出；端口只做 10 条边，跑通再谈全库",
+  "course": "departments/07-zhineng/16-jiqi-xuexi",
+  "edges": [
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze/outputs/skill-moxing-pinggu-yu-xuanze.md"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/outputs/skill-xianxing-moxing.md"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu/outputs/skill-juece-shu.md"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo/outputs/skill-shenjing-wangluo.md"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji/outputs/skill-zhichi-xiangliang-ji.md"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/skill-beiyesi-fenleiqiu.md"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/outputs/skill-jicheng-xuexi.md"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei/outputs/skill-julei.md"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/skill-jiangwei-yu-duliang.md"
+    }
+  ]
+}
