@@ -155,6 +155,38 @@ if (WRITE) {
   console.log(`✓ 已写入 ${readings.length} 条承接边（每条判据逐字入本章正文）`);
 }
 
+const PROVE = process.argv.includes('--prove');
+
+if (PROVE) {
+  // 逐条给可核证据，两行一条：上游第几行的原文 == 判据；本章正文第几行逐字含「判据」并有承接句。
+  const crypto = require('crypto');
+  const lines = (f) => fs.readFileSync(f, 'utf8').split('\n');
+  const sha = (t) => crypto.createHash('sha256').update(t, 'utf8').digest('hex').slice(0, 10);
+  let bad = 0;
+  for (const r of readings) {
+    const upFile = path.join(ROOT, r.artifact);
+    const docFile = path.join(ROOT, r.to, 'docs', 'zh.md');
+    const upLines = lines(upFile);
+    const upIdx = upLines.findIndex((l) => l.replace(/^-\s*/, '').trim() === r.criterion);
+    const docLines = lines(docFile);
+    const docIdx = docLines.findIndex((l) => l.includes(`「${r.criterion}」`));
+    const useIdx = docLines.findIndex((l) => l.includes(r.use));
+    const ct = path.join(ROOT, r.to, 'code', 'chain.test.js');
+    const out = spawnSync(process.execPath, ['--test', path.relative(ROOT, ct)], { cwd: ROOT, encoding: 'utf8' });
+    const pass = Number((((out.stdout || '') + (out.stderr || '')).match(/# pass (\d+)/) || [])[1] || 0);
+    const ok = upIdx >= 0 && docIdx >= 0 && useIdx >= 0 && pass >= 5 && out.status === 0;
+    if (!ok) bad += 1;
+    const name = r.to.split('/').pop();
+    console.log(`${ok ? '✓' : '✗'} ${name}`);
+    console.log(`   上游 ${r.artifact.split('/').slice(-3).join('/')}:${upIdx >= 0 ? upIdx + 1 : '—'}  sha ${sha(r.criterion)}  「${r.criterion.slice(0, 40)}${r.criterion.length > 40 ? '…' : ''}」`);
+    console.log(`   本章 docs/zh.md:${docIdx >= 0 ? docIdx + 1 : '—'} ${docIdx >= 0 ? '逐字含该判据 ✓' : '找不到该判据 ✗'}；承接句 ${useIdx >= 0 ? 'L' + (useIdx + 1) : '—'}；chain.test.js ${pass} 项 pass`);
+  }
+  console.log(`\n证明：${readings.length - bad}/${readings.length} 条边满足「上游判据原文 == 本章正文逐字引用」；`);
+  console.log('判据来源是上游 skill 的「## 核心判据」节；chain.js 里 frontmatter 解析出现次数 = ' +
+    String(readings.reduce((n, r) => n + (fs.readFileSync(path.join(ROOT, r.to, 'code', 'chain.js'), 'utf8').match(/frontmatter/g) || []).length, 0)));
+  process.exit(bad ? 1 : 0);
+}
+
 if (CHECK) {
   const bad = [];
   if (!fs.existsSync(MANIFEST)) bad.push('缺 data/reuse-chain.json');
