@@ -165,7 +165,15 @@ if (AUDIT) {
   // 之前试过「后文衔接」「判据实词」，前者对文末小节恒为 0、后者按词块比对过严，
   // 结果 10 条全被标「需人读」——那种筛子等于没有，已删。
   const han = (t) => (String(t).match(/[\u4e00-\u9fa5]/g) || []).length;
-  const bigrams = (t) => new Set((String(t).match(/[\u4e00-\u9fa5]{2}/g) || []));
+  // 滑动窗口二元组。原来用 String.match(/[\u4e00-\u9fa5]{2}/g) 是**非重叠**切分，
+  // 「凸二次规划」会被切成 凸二/次规/划，共享词因此严重偏低——实测把 5 条好句子误判成「无共享词」。
+  const bigrams = (t) => {
+    const out = new Set();
+    for (const seg of String(t).match(/[\u4e00-\u9fa5]+/g) || []) {
+      for (let i = 0; i + 1 < seg.length; i += 1) out.add(seg.slice(i, i + 2));
+    }
+    return out;
+  };
   const review = fs.existsSync(REVIEW) ? JSON.parse(fs.readFileSync(REVIEW, 'utf8')) : { reviews: [] };
   const vmap = new Map((review.reviews || []).map((r) => [r.edge, r]));
   let flagged = 0;
