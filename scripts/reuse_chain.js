@@ -231,6 +231,18 @@ if (CHECK) {
     });
   }
 
+  // 人工判定必须齐全：机器验不了「承接句是否成立」，但可以验「有没有人签过字」。
+  // 判定本身对不对由人负责；缺判定就不许合入——否则「人读」永远只是句口号。
+  const review = fs.existsSync(REVIEW) ? JSON.parse(fs.readFileSync(REVIEW, 'utf8')) : { reviews: [] };
+  const vmap = new Map((review.reviews || []).map((x) => [x.edge, x]));
+  const OKV = new Set(['成立', '已改']);
+  for (const r of readings) {
+    const v = vmap.get(r.to);
+    if (!v) bad.push(`缺人工判定：${r.to.split('/').pop()}`);
+    else if (!OKV.has(v.verdict)) bad.push(`人工判定取值非法（${v.verdict}）：${r.to.split('/').pop()}`);
+    else if (!['直承', '对照', '类比'].includes(v.type)) bad.push(`判定类型非法（${v.type}）：${r.to.split('/').pop()}`);
+  }
+
   for (const r of readings) {
     const doc = fs.readFileSync(path.join(ROOT, r.to, 'docs', 'zh.md'), 'utf8');
     if (!doc.includes(r.criterion)) bad.push(`本章正文缺承接判据：${r.to}`);
@@ -247,5 +259,5 @@ if (CHECK) {
     console.error('✗ 承接闭环未通过：\n  ' + bad.join('\n  '));
     process.exit(1);
   }
-  console.log(`✓ 承接闭环 ${readings.length}/${readings.length} 条边全通：判据逐字来自上游、逐字入本章正文、chain.test.js 真跑`);
+  console.log(`✓ 承接闭环 ${readings.length}/${readings.length} 条边全通：判据逐字来自上游、逐字入本章正文、chain.test.js 真跑、人工判定 ${readings.length}/${readings.length} 已签`);
 }
