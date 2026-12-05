@@ -1,6 +1,9 @@
 {
-  "why": "下一章必须承接上一章一条核心判据（逐字入正文 + 承接说明），端口 10 条边",
-  "course": "departments/07-zhineng/16-jiqi-xuexi",
+  "why": "下一章必须承接上一章一条核心判据（逐字入正文 + 承接说明），人工判定齐全才许合入",
+  "courses": [
+    "departments/07-zhineng/16-jiqi-xuexi",
+    "departments/01-zhongyi/07-shanghanlun"
+  ],
   "edges": [
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun",
@@ -91,6 +94,72 @@
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi/outputs/skill-guize-xuexi.md",
       "criterion": "修剪比生长更重要"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/01-chengshu-banben",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/01-chengshu-banben/outputs/skill-chengshu-banben.md",
+      "criterion": "含有旁证的记录，必须另有一项来自底本原文的字段"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia/outputs/skill-liujing-kuangjia.md",
+      "criterion": "把这句话回底本检索，命中唯一才落行；命中 0 条就落「缺」，不许落「义近」"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao/outputs/skill-taiyang-biao.md",
+      "criterion": "分水岭（能当依据）"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li/outputs/skill-yangming-li.md",
+      "criterion": "方名不是铁值，是带版本的值"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao/outputs/skill-shaoyang-banbiao.md",
+      "criterion": "检索层的漏，往往落在最关键的论证句上"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan/outputs/skill-taiyin-xuhan.md",
+      "criterion": "能用的太阴条文只有 1 条提纲"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/08-jueyin-hanre",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang/outputs/skill-shaoyin-xuyang.md",
+      "criterion": "外源能用来教结构，不能用来做字句的定本"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/08-jueyin-hanre",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/08-jueyin-hanre/outputs/skill-jueyin-hanre.md",
+      "criterion": "底本的篇界在少阴、厥阴之间是错位的"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing/outputs/skill-hebing-bingbing.md",
+      "criterion": "条文处数：14"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying/outputs/skill-fangzheng-duiying.md",
+      "criterion": "排序对不对，取决于你输入了什么"
+    },
+    {
+      "from": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo",
+      "to": "departments/01-zhongyi/07-shanghanlun/chapters/12-jiliang-zhesuan",
+      "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo/outputs/skill-tiaowen-jiansuo.md",
+      "criterion": "阈值不是一个数，是一个带口径的结论"
     }
   ]
 }

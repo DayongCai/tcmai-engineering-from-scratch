@@ -8,9 +8,9 @@
     "test": 2169,
     "testText": 1707,
     "output": 2169,
-    "reuse": 15,
+    "reuse": 26,
     "quiz": 2169,
-    "strict": 15
+    "strict": 26
   },
   "rows": [
     {
@@ -2813,7 +2813,7 @@
       "n": 2,
       "slug": "liujing-kuangjia",
       "title": "第 2 章 · 六经辨证的框架：五条提纲，一条失踪",
-      "hanzi": 3006,
+      "hanzi": 3094,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia/code/main.js",
@@ -2836,8 +2836,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -2851,7 +2853,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -2862,7 +2864,7 @@
       "n": 3,
       "slug": "taiyang-biao",
       "title": "第 3 章 · 太阳病表证：有汗与无汗之外，还有 129 条「发热」被写成了异体字",
-      "hanzi": 3168,
+      "hanzi": 3257,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao/code/main.js",
@@ -2885,8 +2887,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -2900,7 +2904,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -2911,7 +2915,7 @@
       "n": 4,
       "slug": "yangming-li",
       "title": "第 4 章 · 阳明病里实证：三承气不是三档火力，是三道门槛",
-      "hanzi": 3085,
+      "hanzi": 3148,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li/code/main.js",
@@ -2934,8 +2938,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -2949,7 +2955,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -2960,7 +2966,7 @@
       "n": 5,
       "slug": "shaoyang-banbiao",
       "title": "第 5 章 · 少阳病半表半里：一条把「与」改成「或」的规则",
-      "hanzi": 3035,
+      "hanzi": 3105,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao/code/main.js",
@@ -2983,8 +2989,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -2998,7 +3006,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -3009,7 +3017,7 @@
       "n": 6,
       "slug": "taiyin-xuhan",
       "title": "第 6 章 · 太阴病：一条提纲撑起的一章，理中丸不在这一篇",
-      "hanzi": 3081,
+      "hanzi": 3165,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan/code/main.js",
@@ -3032,8 +3040,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -3047,7 +3057,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -3058,7 +3068,7 @@
       "n": 7,
       "slug": "shaoyin-xuyang",
       "title": "第 7 章 · 少阴病：45 条里 13 条在讲预后，不是讲方",
-      "hanzi": 3000,
+      "hanzi": 3071,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang/code/main.js",
@@ -3081,8 +3091,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -3096,7 +3108,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -3107,7 +3119,7 @@
       "n": 8,
       "slug": "jueyin-hanre",
       "title": "第 8 章 · 厥阴病：30 条，乌梅丸一次也没出现",
-      "hanzi": 3037,
+      "hanzi": 3111,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/08-jueyin-hanre/code/main.js",
@@ -3130,8 +3142,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -3145,7 +3159,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -3156,7 +3170,7 @@
       "n": 9,
       "slug": "hebing-bingbing",
       "title": "第 9 章 · 合病与并病：两经同时病，还是一个没走一个又来",
-      "hanzi": 3030,
+      "hanzi": 3112,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing/code/main.js",
@@ -3179,8 +3193,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -3194,7 +3210,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -3205,7 +3221,7 @@
       "n": 10,
       "slug": "fangzheng-duiying",
       "title": "第 10 章 · 方证对应：症状群 → 方剂，为什么前三版排序都是错的",
-      "hanzi": 3039,
+      "hanzi": 3102,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying/code/main.js",
@@ -3228,8 +3244,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -3243,7 +3261,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -3254,7 +3272,7 @@
       "n": 11,
       "slug": "tiaowen-jiansuo",
       "title": "第 11 章 · 条文检索：MRR 满分不算过关，说不清「库里没有」才是问题",
-      "hanzi": 3056,
+      "hanzi": 3127,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo/code/main.js",
@@ -3277,8 +3295,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -3292,7 +3312,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -3303,7 +3323,7 @@
       "n": 12,
       "slug": "jiliang-zhesuan",
       "title": "第 12 章 · 经方剂量：桂枝三两是 41 克、47 克，还是 9 克",
-      "hanzi": 3039,
+      "hanzi": 3116,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/12-jiliang-zhesuan/code/main.js",
@@ -3326,8 +3346,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -3341,7 +3363,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },

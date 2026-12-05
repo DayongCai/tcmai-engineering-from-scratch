@@ -1,6 +1,6 @@
 'use strict';
 /**
- * chain.js —— 本章对上一章判据的承接（试点闭环，见 scripts/reuse_chain.js）
+ * chain.js —— 本章对上一章判据的承接（见 scripts/reuse_chain.js）
  *
  * 不是「读一下文件」，是「把上一章的一条核心判据逐字接过来，并在本章正文里落地」。
  * 上游改一个字、本章删掉承接段，chain.test.js 都会红。

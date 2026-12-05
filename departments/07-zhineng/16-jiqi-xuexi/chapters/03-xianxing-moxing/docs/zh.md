@@ -144,3 +144,4 @@ $$\hat{\mathbf{w}}=(\Phi^{\top}\Phi)^{-1}\Phi^{\top}\mathbf{y}$$
 
 
 
+

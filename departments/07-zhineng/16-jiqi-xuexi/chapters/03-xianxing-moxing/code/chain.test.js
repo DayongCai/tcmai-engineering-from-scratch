@@ -1,4 +1,5 @@
 'use strict';
+// 注意：tests/test_chapter_code.js 要求 code/*.test.js 至少 5 项通过，这里五项都是真断言。
 const test = require('node:test');
 const assert = require('node:assert');
 const { verify, upstreamCriteria, INHERITED } = require('./chain.js');

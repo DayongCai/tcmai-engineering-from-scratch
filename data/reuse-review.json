@@ -96,6 +96,72 @@
       "verdict": "成立",
       "type": "类比",
       "note": "「修剪比生长重要」与「奖励设计错了算法再好也没用」都是「减法/目标层比加法/算法层更决定结果」，属同类经验。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章的「依据/旁证」两级是记录层的分级；本章把它直接延伸到框架层（提纲条=依据、篇域标签=旁证），对象扩了，判据没变。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "沿用上一章的落行规则（命中唯一才落行、0 命中落「缺」）逐条判 129 条异体字「发热」，同一规则同一动作。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章的「分水岭/佐证词」分层被本章原样沿用，用来把三承气判成三道门槛。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "「方名不是铁值、是带版本的值」这一敏感度平移到短语层：一字之差（与→或）改掉整个规则，判据同一条。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "上一章讲检索漏在最关键论证句，本章是证据链中间的漏（太阴只剩一条提纲）。同属「漏在哪」，但对象从检索层换到证据层。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "沿用同一动作：先清点某篇到底有多少条可用条文，再谈证治；本章数少阴 45 条（13 条讲预后）。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/08-jueyin-hanre",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章的「外源教结构、不做定本」被本章写成三列（篇内原文/全库旁证/0 命中），同一分层换了落点。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章发现篇界错位，本章接上这条线处理它的后果——同三条内容在三篇各抄一遍。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "上一章是合病/并病的分布计数，本章是支持度与覆盖的口径问题；同属「计数会骗人」，但对象不同。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "「排序对不对取决于输入了什么」被本章变成可判评测：有答案看排名，无答案看弃答。"
+    },
+    {
+      "edge": "departments/01-zhongyi/07-shanghanlun/chapters/12-jiliang-zhesuan",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "「阈值不是一个数是带口径的结论」这条原则被用到剂量上：克数必须带前提。同一原则，对象从阈值换到剂量。"
     }
   ]
 }
