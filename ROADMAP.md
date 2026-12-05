@@ -454,7 +454,7 @@
 | 13 | [中医多模态数据融合](departments/07-zhineng/13-zhongyi-duomotai-ronghe/) | 7 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 14 | [医学数据安全与隐私保护](departments/07-zhineng/14-yixue-shuju-anquan-yinsi/) | 8 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 15 | [中医AI伦理与治理](departments/07-zhineng/15-zhongyi-ai-lunli-zhili/) | 8 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
-| 16 | [机器学习](departments/07-zhineng/16-jiqi-xuexi/) | 4 | Build | 54 | 16/16 | 0 | 101241 字 | ✅ |
+| 16 | [机器学习](departments/07-zhineng/16-jiqi-xuexi/) | 4 | Build | 54 | 16/16 | 0 | 101647 字 | ✅ |
 | 17 | [中医信息学](departments/07-zhineng/17-zhongyi-xinxi-xue/) | 6 | Reference | 36 | 6/6 | 0 | 19545 字 | ✅ |
 | 18 | [工程实践与系统交付](departments/07-zhineng/18-zhineng-gongcheng-shijian/) | 9 | Build | 108 | 6/6 | 0 | 23073 字 | ✅ |
 | 19 | [智能系毕业设计与知识移交](departments/07-zhineng/19-zhineng-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 21680 字 | ✅ |
