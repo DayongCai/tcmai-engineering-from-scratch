@@ -1,6 +1,6 @@
 {
  "$generated": "node scripts/build_content_board.js",
- "generatedAt": "2026-12-03",
+ "generatedAt": "2026-12-05",
  "rules": {
   "structure": "dist/catalog.json（SSOT）",
   "chapters": "catalog.chaptersBuilt + 盘上 departments/*/*/chapters/* 目录核对",
@@ -17,8 +17,8 @@
   "chaptersPct": 100,
   "textbookSubjects": 189,
   "textbookChapters": 2454,
-  "hanzi": 38181033,
-  "nonWs": 46806449,
+  "hanzi": 38181662,
+  "nonWs": 46807384,
   "syndromes": 97,
   "syndromeUnits": 104,
   "shanghanTiao": 398,
@@ -259,7 +259,7 @@
    "chaptersTarget": 166,
    "chaptersBuilt": 166,
    "textbookSubjects": 19,
-   "hanzi": 1080411,
+   "hanzi": 1081040,
    "thin": 18,
    "noBook": 0,
    "videos": 0

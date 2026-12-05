@@ -82193,7 +82193,7 @@
       "n": 2,
       "slug": "moxing-pinggu-yu-xuanze",
       "title": "第 2 章 · 你报的那个数字，可能只是抽样噪声的形状",
-      "hanzi": 3100,
+      "hanzi": 3159,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze/code/main.js",
@@ -82244,7 +82244,7 @@
       "n": 3,
       "slug": "xianxing-moxing",
       "title": "第 3 章 · 一条直线的全部本事，在于你把什么变量交给它",
-      "hanzi": 2780,
+      "hanzi": 2841,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/code/main.js",
@@ -82295,7 +82295,7 @@
       "n": 4,
       "slug": "juece-shu",
       "title": "第 4 章 · 树的好坏不在深度，在你切的那一刀问的是什么问题",
-      "hanzi": 2693,
+      "hanzi": 2770,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu/code/main.js",
@@ -82346,7 +82346,7 @@
       "n": 5,
       "slug": "shenjing-wangluo",
       "title": "第 5 章 · 深度不是层数，是每层都在换一次坐标",
-      "hanzi": 2752,
+      "hanzi": 2815,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo/code/main.js",
@@ -82397,7 +82397,7 @@
       "n": 6,
       "slug": "zhichi-xiangliang-ji",
       "title": "第 6 章 · 间隔是几何，不是分数",
-      "hanzi": 2712,
+      "hanzi": 2777,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji/code/main.js",
@@ -82448,7 +82448,7 @@
       "n": 7,
       "slug": "beiyesi-fenleiqiu",
       "title": "第 7 章 · 先验不是偏见，是还没看到数据时你唯一能拿出的东西",
-      "hanzi": 2999,
+      "hanzi": 3060,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/code/main.js",
@@ -82499,7 +82499,7 @@
       "n": 8,
       "slug": "jicheng-xuexi",
       "title": "第 8 章 · 弱学习器不是凑数，是要它们错得不一样",
-      "hanzi": 2746,
+      "hanzi": 2812,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/code/main.js",
@@ -82550,7 +82550,7 @@
       "n": 9,
       "slug": "julei",
       "title": "第 9 章 · 没有标签的时候，「相似」是你唯一还能定义的东西",
-      "hanzi": 2724,
+      "hanzi": 2784,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei/code/main.js",
@@ -82601,7 +82601,7 @@
       "n": 10,
       "slug": "jiangwei-yu-duliang",
       "title": "第 10 章 · 降维不是丢信息，是换一组能算距离的坐标",
-      "hanzi": 2695,
+      "hanzi": 2759,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/code/main.js",
@@ -82652,7 +82652,7 @@
       "n": 11,
       "slug": "tezheng-xuanze-yu-xishu",
       "title": "第 11 章 · 稀疏不是省参数，是把「不重要」变成可检验的零",
-      "hanzi": 2855,
+      "hanzi": 2908,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu/code/main.js",

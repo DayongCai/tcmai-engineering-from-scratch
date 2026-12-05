@@ -1,56 +1,66 @@
 {
-  "why": "下一章必须引用上一章的产出；端口只做 10 条边，跑通再谈全库",
+  "why": "下一章必须承接上一章一条核心判据（逐字入正文 + 承接说明），端口 10 条边",
   "course": "departments/07-zhineng/16-jiqi-xuexi",
   "edges": [
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze",
-      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md"
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md",
+      "criterion": "任何只看训练集的指标都无法区分它们"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing",
-      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze/outputs/skill-moxing-pinggu-yu-xuanze.md"
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze/outputs/skill-moxing-pinggu-yu-xuanze.md",
+      "criterion": "特征工程在全量数据上做完再切分"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu",
-      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/outputs/skill-xianxing-moxing.md"
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/outputs/skill-xianxing-moxing.md",
+      "criterion": "线性模型的外推是线性外推，这句话应当刻在每个用它做预测的人桌上"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo",
-      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu/outputs/skill-juece-shu.md"
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu/outputs/skill-juece-shu.md",
+      "criterion": "三者选哪个，对最终形状的影响远小于「树深与剪枝」的影响"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji",
-      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo/outputs/skill-shenjing-wangluo.md"
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo/outputs/skill-shenjing-wangluo.md",
+      "criterion": "线性模型的假设空间太小，小到连这么简单的一条规律都装不下"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu",
-      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji/outputs/skill-zhichi-xiangliang-ji.md"
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji/outputs/skill-zhichi-xiangliang-ji.md",
+      "criterion": "这是一个凸二次规划，有唯一全局最优解"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi",
-      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/skill-beiyesi-fenleiqiu.md"
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/skill-beiyesi-fenleiqiu.md",
+      "criterion": "在给定类别的条件下，各属性相互独立"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei",
-      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/outputs/skill-jicheng-xuexi.md"
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/outputs/skill-jicheng-xuexi.md",
+      "criterion": "$\\rho$ 由数据与算法决定，不由数量决定"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang",
-      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei/outputs/skill-julei.md"
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei/outputs/skill-julei.md",
+      "criterion": "它们奖励「球形、等大小、分离清楚」的结构"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu",
-      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/skill-jiangwei-yu-duliang.md"
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/skill-jiangwei-yu-duliang.md",
+      "criterion": "保留尽可能多的方差"
     }
   ]
 }

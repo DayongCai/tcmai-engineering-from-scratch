@@ -1,27 +1,41 @@
 'use strict';
 /**
- * chain.js —— 本章对上一章产出的复用（试点闭环，见 scripts/reuse_chain.js）
+ * chain.js —— 本章对上一章判据的承接（试点闭环，见 scripts/reuse_chain.js）
  *
- * 为什么要有这个文件：上一章交出的 skill 如果没人用，它就只是「作业痕迹」。
- * 这里把上游 skill 的 frontmatter 读进来、校验过、再导出给本章用——
- * 引用一旦断了，chain.test.js 会红，交付门也看得见。
+ * 不是「读一下文件」，是「把上一章的一条核心判据逐字接过来，并在本章正文里落地」。
+ * 上游改一个字、本章删掉承接段，chain.test.js 都会红。
  */
 const fs = require('fs');
 const path = require('path');
 
 const ARTIFACT = path.resolve(__dirname, '../../08-jicheng-xuexi/outputs/skill-jicheng-xuexi.md');
+const DOC = path.resolve(__dirname, '../docs/zh.md');
 
-function verify() {
+// 上一章（jicheng-xuexi）的核心判据，逐字
+const INHERITED = {
+  "criterion": "$\\rho$ 由数据与算法决定，不由数量决定",
+  "use": "本章的簇数由数据结构决定，不由算法决定，与「数量不决定结构」同一口径。"
+};
+
+function upstreamCriteria() {
   const raw = fs.readFileSync(ARTIFACT, 'utf8');
-  const fm = raw.match(/^---\n([\s\S]*?)\n---/);
-  if (!fm) throw new Error('上游产出缺 frontmatter：' + ARTIFACT);
-  const name = (fm[1].match(/^name:\s*(.+)$/m) || [])[1];
-  const version = (fm[1].match(/^version:\s*(.+)$/m) || [])[1];
-  const description = (fm[1].match(/^description:\s*(.+)$/m) || [])[1];
-  if (!name || name.trim() !== 'jicheng-xuexi') throw new Error('上游 skill 名不符：' + name);
-  if (!version) throw new Error('上游 skill 缺 version');
-  if (!description || description.length < 30) throw new Error('上游 skill 的 description 太短，无法复用');
-  return { artifact: ARTIFACT, name: name.trim(), version: version.trim(), chars: raw.length, description: description.trim() };
+  const m = raw.match(/##\s*核心判据\s*\n([\s\S]*?)(?=\n##\s|$)/);
+  if (!m) throw new Error('上游 skill 缺「核心判据」节：' + ARTIFACT);
+  return m[1].split('\n').map((l) => l.replace(/^-\s*/, '').trim()).filter(Boolean);
 }
 
-module.exports = { verify, ARTIFACT };
+function verify() {
+  const criteria = upstreamCriteria();
+  const doc = fs.readFileSync(DOC, 'utf8');
+  return {
+    artifact: ARTIFACT,
+    criteriaCount: criteria.length,
+    criterion: INHERITED.criterion,
+    upstreamHasIt: criteria.includes(INHERITED.criterion),
+    docHasIt: doc.includes(INHERITED.criterion),
+    docHasUse: doc.includes(INHERITED.use),
+    docHasSection: /##\s*承接上一章/.test(doc),
+  };
+}
+
+module.exports = { verify, upstreamCriteria, INHERITED, ARTIFACT, DOC };

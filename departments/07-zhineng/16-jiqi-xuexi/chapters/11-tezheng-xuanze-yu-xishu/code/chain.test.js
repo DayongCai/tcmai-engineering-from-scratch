@@ -1,28 +1,25 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert');
-const fs = require('node:fs');
-const { verify, ARTIFACT } = require('./chain.js');
+const { verify, upstreamCriteria, INHERITED } = require('./chain.js');
 
-test('上游产出文件存在', () => {
-  assert.ok(fs.existsSync(ARTIFACT), '上游 skill 不存在：' + ARTIFACT);
-  assert.ok(fs.statSync(ARTIFACT).size > 500, '上游 skill 太短，谈不上复用');
+test('上游 skill 有「核心判据」节且不少于 3 条', () => {
+  const cs = upstreamCriteria();
+  assert.ok(cs.length >= 3, '上游判据只有 ' + cs.length + ' 条');
 });
 
-test('上游 skill 名与上游章 slug 一致（jiangwei-yu-duliang）', () => {
-  assert.equal(verify().name, 'jiangwei-yu-duliang');
+test('本章承接的判据逐字来自上一章（jiangwei-yu-duliang）', () => {
+  assert.ok(verify().upstreamHasIt, '上游已无这条判据，承接失效：' + INHERITED.criterion);
 });
 
-test('上游 skill 带版本号（下游据此判断是否过期）', () => {
-  assert.ok(verify().version, '上游 skill 缺 version');
+test('本章正文逐字写着这条判据', () => {
+  assert.ok(verify().docHasIt, '本章 docs/zh.md 里找不到承接的判据原文');
 });
 
-test('上游 description 足够指导下游', () => {
-  assert.ok(verify().description.length >= 30, '上游 description 太短');
+test('本章写明如何承接', () => {
+  assert.ok(verify().docHasUse, '本章 docs/zh.md 里找不到承接说明');
 });
 
-test('链路返回的上游路径与本章读取路径自洽', () => {
-  const r = verify();
-  assert.equal(r.artifact, ARTIFACT);
-  assert.ok(r.chars > 500);
+test('本章有「承接上一章」一节', () => {
+  assert.ok(verify().docHasSection, '本章 docs/zh.md 缺「## 承接上一章」');
 });
