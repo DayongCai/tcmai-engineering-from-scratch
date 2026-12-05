@@ -128,3 +128,4 @@ $$\text{err}\le \hat{\text{err}}_\rho+\tilde{O}\!\left(\sqrt{\frac{R^2/\rho^2}{m
 上一章（`shenjing-wangluo`）的核心判据之一是：「线性模型的假设空间太小，小到连这么简单的一条规律都装不下」。本章的核技巧正是把「假设空间太小」换个坐标系解决。
 
 
+

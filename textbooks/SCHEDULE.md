@@ -1,7 +1,7 @@
 # 院系内课程教学进度（[textbooks] 教材 × [curriculum] 排课）
 
 > 本文件由 `node scripts/build_textbook_board.js` 生成，**勿手改**。
-> 生成日期 2026-12-05 · 口径：18 教学周（16 讲授 + 1 复习 + 1 考核）· 周学时 = 学时 ÷ 18。
+> 生成日期 2026-12-06 · 口径：18 教学周（16 讲授 + 1 复习 + 1 考核）· 周学时 = 学时 ÷ 18。
 
 ## 排课规则（先立规则，再排表）
 
@@ -561,7 +561,7 @@
 | 中医多模态数据融合 `07-zhineng/13-zhongyi-duomotai-ronghe` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 医学数据安全与隐私保护 `07-zhineng/14-yixue-shuju-anquan-yinsi` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医AI伦理与治理 `07-zhineng/15-zhongyi-ai-lunli-zhili` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
-| 机器学习 `07-zhineng/16-jiqi-xuexi` | `registry-meta-chars` | 源表 216,088 字 → meta 101,241 字（-114,847） |
+| 机器学习 `07-zhineng/16-jiqi-xuexi` | `registry-meta-chars` | 源表 216,088 字 → meta 101,647 字（-114,441） |
 | 中医眼科学 `08-wuguan/06-zhongyi-yanke-xue` | `registry-meta-chars` | 源表 171,982 字 → meta 178,602 字（+6,620） |
 | 中医耳鼻喉科学 `08-wuguan/07-zhongyi-erbihou-xue` | `registry-meta-chars` | 源表 225,114 字 → meta 223,390 字（-1,724） |
 | 口腔颌面外科学 `08-wuguan/11-kouqiang-hemian-waike` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |

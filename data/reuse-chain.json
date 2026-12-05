@@ -61,6 +61,36 @@
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/skill-jiangwei-yu-duliang.md",
       "criterion": "保留尽可能多的方差"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu/outputs/skill-tezheng-xuanze-yu-xishu.md",
+      "criterion": "逐个评估、忽略组合"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun/outputs/skill-jisuan-xuexi-lilun.md",
+      "criterion": "指数级扩大假设空间，代价是线性的"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi/outputs/skill-banyou-jian-xuexi.md",
+      "criterion": "未标注数据放大了模型错误，而不是纠正它"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing/outputs/skill-gailv-tu-moxing.md",
+      "criterion": "推断的难度不由变量数决定，由图的连通密度决定"
+    },
+    {
+      "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi",
+      "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi",
+      "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi/outputs/skill-guize-xuexi.md",
+      "criterion": "修剪比生长更重要"
     }
   ]
 }

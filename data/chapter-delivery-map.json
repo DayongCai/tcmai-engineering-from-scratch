@@ -8,9 +8,9 @@
     "test": 2169,
     "testText": 1707,
     "output": 2169,
-    "reuse": 10,
+    "reuse": 15,
     "quiz": 2169,
-    "strict": 10
+    "strict": 15
   },
   "rows": [
     {
@@ -82703,7 +82703,7 @@
       "n": 12,
       "slug": "jisuan-xuexi-lilun",
       "title": "第 12 章 · 泛化界不是承诺，是最坏情况下你还剩多少",
-      "hanzi": 2942,
+      "hanzi": 3019,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun/code/main.js",
@@ -82726,8 +82726,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82741,7 +82743,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82752,7 +82754,7 @@
       "n": 13,
       "slug": "banyou-jian-xuexi",
       "title": "第 13 章 · 未标注数据不是免费的，它买的是「流形假设」",
-      "hanzi": 2997,
+      "hanzi": 3078,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi/code/main.js",
@@ -82775,8 +82777,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82790,7 +82794,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82801,7 +82805,7 @@
       "n": 14,
       "slug": "gailv-tu-moxing",
       "title": "第 14 章 · 图不是画给人看的，是用来读条件独立的",
-      "hanzi": 2728,
+      "hanzi": 2817,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing/code/main.js",
@@ -82824,8 +82828,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82839,7 +82845,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82850,7 +82856,7 @@
       "n": 15,
       "slug": "guize-xuexi",
       "title": "第 15 章 · 规则的代价不是条数，是它覆盖了多少不该覆盖的",
-      "hanzi": 2878,
+      "hanzi": 2964,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi/code/main.js",
@@ -82873,8 +82879,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82888,7 +82896,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -82899,7 +82907,7 @@
       "n": 16,
       "slug": "qianghua-xuexi",
       "title": "第 16 章 · 回报不是奖励的累加，是折现后的和",
-      "hanzi": 2996,
+      "hanzi": 3069,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi/code/main.js",
@@ -82922,8 +82930,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -82937,7 +82947,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },

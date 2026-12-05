@@ -133,3 +133,4 @@ $$\frac{P(c=1\mid\mathbf{x})}{P(c=0\mid\mathbf{x})}\Big|_{\text{新}}=\frac{P(c=
 上一章（`zhichi-xiangliang-ji`）的核心判据之一是：「这是一个凸二次规划，有唯一全局最优解」。与凸二次规划的唯一解不同，本章的后验取决于先验，没有唯一答案。
 
 
+

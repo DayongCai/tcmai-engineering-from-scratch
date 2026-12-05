@@ -66,6 +66,36 @@
       "verdict": "成立",
       "type": "对照",
       "note": "降维求保真（尽量多留方差），选择求有用（只留对目标有用的），对照干净。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "「逐个评估、忽略组合」与本章的假设空间规模是同一个量：组合有多少种，就决定了泛化界有多松。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi",
+      "verdict": "成立",
+      "type": "对照",
+      "note": "上一章讲扩大假设空间只付线性代价，本章用未标注数据收紧约束而非扩大空间——方向相反，代价形式也不同。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "「未标注数据放大错误」与「结构画错放大偏差」是同类风险，但对象不同（数据 vs 图结构），故记类比。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "连通密度决定推断难度，与覆盖/冲突决定规则集复杂度同构；「修剪比生长重要」是同构的推论，不是同一命题。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "「修剪比生长重要」与「奖励设计错了算法再好也没用」都是「减法/目标层比加法/算法层更决定结果」，属同类经验。"
     }
   ]
 }
