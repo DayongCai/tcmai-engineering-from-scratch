@@ -82244,7 +82244,7 @@
       "n": 3,
       "slug": "xianxing-moxing",
       "title": "第 3 章 · 一条直线的全部本事，在于你把什么变量交给它",
-      "hanzi": 2841,
+      "hanzi": 2848,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/code/main.js",
@@ -82499,7 +82499,7 @@
       "n": 8,
       "slug": "jicheng-xuexi",
       "title": "第 8 章 · 弱学习器不是凑数，是要它们错得不一样",
-      "hanzi": 2812,
+      "hanzi": 2831,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/code/main.js",
@@ -82550,7 +82550,7 @@
       "n": 9,
       "slug": "julei",
       "title": "第 9 章 · 没有标签的时候，「相似」是你唯一还能定义的东西",
-      "hanzi": 2784,
+      "hanzi": 2796,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei/code/main.js",
@@ -82601,7 +82601,7 @@
       "n": 10,
       "slug": "jiangwei-yu-duliang",
       "title": "第 10 章 · 降维不是丢信息，是换一组能算距离的坐标",
-      "hanzi": 2759,
+      "hanzi": 2775,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/code/main.js",

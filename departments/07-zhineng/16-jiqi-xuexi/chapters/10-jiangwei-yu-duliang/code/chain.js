@@ -14,7 +14,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 // 上一章（julei）的核心判据，逐字
 const INHERITED = {
   "criterion": "它们奖励「球形、等大小、分离清楚」的结构",
-  "use": "本章的主成分同样偏好方差大的方向，是上一章「球形、等大小」偏好的线性版本。"
+  "use": "上一章提醒聚类指标偏好某种几何形状；本章的 PCA 同样是一种偏好——只找方差最大的线性方向，对非线性结构视而不见。"
 };
 
 function upstreamCriteria() {

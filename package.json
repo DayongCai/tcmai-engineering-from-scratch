@@ -46,6 +46,7 @@
     "deliver:map": "node scripts/build_chapter_delivery_map.js",
     "reuse:check": "node scripts/reuse_chain.js --check",
     "reuse:prove": "node scripts/reuse_chain.js --prove",
+    "reuse:audit": "node scripts/reuse_chain.js --audit",
     "reuse:write": "node scripts/reuse_chain.js --write",
     "mcp:pocket": "node mcp/pocket-manual/server.js",
     "mcp:pocket:selftest": "node mcp/pocket-manual/server.js --selftest",

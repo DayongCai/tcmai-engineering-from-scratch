@@ -1,0 +1,71 @@
+{
+  "why": "「承接句是否成立」机器判不了，这里是人读过的判定与依据；机器只负责筛（reuse_chain --audit）。",
+  "reviewer": "人工审读（2026-12-03，逐条对照上游判据与本章正文）",
+  "types": {
+    "直承": "本章直接沿用上一章那条判据的方法或结论",
+    "对照": "本章与上一章那条判据形成对照，并说明差异",
+    "类比": "结构同构但对象不同，只能算同类思路，不能算同一命题"
+  },
+  "reviews": [
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "留出法/交叉验证给出的就是训练集之外的估计，正是那条判据要求的量。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing",
+      "verdict": "已改",
+      "type": "直承",
+      "note": "原句把「正则化」混进来（正则化本就在训练集上做，不涉及全量拟合）；改为「需要拟合的预处理」，边界才准。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu",
+      "verdict": "成立",
+      "type": "对照",
+      "note": "树输出分段常数，区间外没有定义，与线性外推构成干净对照。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "「容量（层数/宽度）比细节选择（激活函数）更决定形状」与「树深剪枝比三种划分准则更决定形状」同构，但不是同一命题，故记类比。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "核技巧就是换坐标系把线性不可分变可分，是对「假设空间太小」的直接回应。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu",
+      "verdict": "成立",
+      "type": "对照",
+      "note": "凸二次规划有唯一全局最优；贝叶斯后验随先验变，没有唯一答案——对照成立，但这是「解的唯一性」层面的对照，不涉及优化算法。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi",
+      "verdict": "已改",
+      "type": "类比",
+      "note": "原句说「是一件事的两面」过强：朴素贝叶斯说的是特征之间独立，集成说的是基学习器误差之间不相关。改后点明「独立的对象不同」，只留「独立性越强合并越准」这层同构。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei",
+      "verdict": "已改",
+      "type": "类比",
+      "note": "原句把「数量」偷换成簇数 k，而 k 恰恰是人给的数量，逻辑倒置。改后承认差异：ρ 不由模型数量决定；k 也不是越多越好，选 k 要回到数据结构。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang",
+      "verdict": "已改",
+      "type": "类比",
+      "note": "原句「是上一章偏好的线性版本」含糊；聚类指标偏好的是几何形状（球形/等大小），PCA 偏好的是方差方向，两者只是「都隐含某种结构偏好」，改后写明这一点，并指出 PCA 对非线性结构视而不见。"
+    },
+    {
+      "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu",
+      "verdict": "成立",
+      "type": "对照",
+      "note": "降维求保真（尽量多留方差），选择求有用（只留对目标有用的），对照干净。"
+    }
+  ]
+}

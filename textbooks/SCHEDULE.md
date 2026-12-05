@@ -561,7 +561,7 @@
 | 中医多模态数据融合 `07-zhineng/13-zhongyi-duomotai-ronghe` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 医学数据安全与隐私保护 `07-zhineng/14-yixue-shuju-anquan-yinsi` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医AI伦理与治理 `07-zhineng/15-zhongyi-ai-lunli-zhili` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
-| 机器学习 `07-zhineng/16-jiqi-xuexi` | `registry-meta-chars` | 源表 216,088 字 → meta 101,187 字（-114,901） |
+| 机器学习 `07-zhineng/16-jiqi-xuexi` | `registry-meta-chars` | 源表 216,088 字 → meta 101,241 字（-114,847） |
 | 中医眼科学 `08-wuguan/06-zhongyi-yanke-xue` | `registry-meta-chars` | 源表 171,982 字 → meta 178,602 字（+6,620） |
 | 中医耳鼻喉科学 `08-wuguan/07-zhongyi-erbihou-xue` | `registry-meta-chars` | 源表 225,114 字 → meta 223,390 字（-1,724） |
 | 口腔颌面外科学 `08-wuguan/11-kouqiang-hemian-waike` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |

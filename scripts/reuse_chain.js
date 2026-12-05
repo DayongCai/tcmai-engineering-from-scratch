@@ -27,14 +27,14 @@ const CHECK = process.argv.includes('--check');
 // 每条边：取上一章核心判据的第几条（0 基），以及本章承接句（人写，不做自动推断）
 const PLAN = [
   { idx: 4, use: '本章的划分、交叉验证与留出法，正是为了给出「训练集之外的数」。' },
-  { idx: 1, use: '本章在做标准化与正则化之前先切分，避免在全量数据上拟合任何参数。' },
+  { idx: 1, use: '本章在做标准化这类需要拟合的预处理之前先切分，避免把全量数据的参数带进训练集。' },
   { idx: 1, use: '本章把「树能不能外推」摆到台面上：树给的是分段常数，外推到新区间不成立。' },
   { idx: 4, use: '本章把容量控制落在层数与宽度上，而不是换激活函数。' },
   { idx: 2, use: '本章的核技巧正是把「假设空间太小」换个坐标系解决。' },
   { idx: 2, use: '与凸二次规划的唯一解不同，本章的后验取决于先验，没有唯一答案。' },
-  { idx: 1, use: '本章对多样性的要求与上一章的独立性假设是一件事的两面：越独立，合并越有效。' },
-  { idx: 2, use: '本章的簇数由数据结构决定，不由算法决定，与「数量不决定结构」同一口径。' },
-  { idx: 1, use: '本章的主成分同样偏好方差大的方向，是上一章「球形、等大小」偏好的线性版本。' },
+  { idx: 1, use: '与朴素贝叶斯把特征当独立不同，本章要求基学习器的误差不相关：两者都是「独立性越强，合起来越准」的思路，但独立的对象不同。' },
+  { idx: 2, use: '上一章的 ρ 不由模型数量决定；本章的簇数 k 也不是越多越好，选 k 要回到数据结构的判据，而不是靠数量堆。' },
+  { idx: 1, use: '上一章提醒聚类指标偏好某种几何形状；本章的 PCA 同样是一种偏好——只找方差最大的线性方向，对非线性结构视而不见。' },
   { idx: 3, use: '本章的特征选择只保留对目标有用的特征：降维求保真，选择求有用。' },
 ];
 
@@ -153,6 +153,39 @@ if (WRITE) {
     edges: readings.map((r) => ({ from: r.from, to: r.to, artifact: r.artifact, criterion: r.criterion })),
   }, null, 2) + '\n', 'utf8');
   console.log(`✓ 已写入 ${readings.length} 条承接边（每条判据逐字入本章正文）`);
+}
+
+const AUDIT = process.argv.includes('--audit');
+const REVIEW = path.join(ROOT, 'data', 'reuse-review.json');
+
+if (AUDIT) {
+  // 「承接句是否成立」机器判不了。这里只留两条**能站住**的机器信号，其余交人读：
+  //   ① 长度 ≥18 汉字（排除空话）
+  //   ② 与上游判据共享 ≥1 个二字实词（排除「毫无关联」）
+  // 之前试过「后文衔接」「判据实词」，前者对文末小节恒为 0、后者按词块比对过严，
+  // 结果 10 条全被标「需人读」——那种筛子等于没有，已删。
+  const han = (t) => (String(t).match(/[\u4e00-\u9fa5]/g) || []).length;
+  const bigrams = (t) => new Set((String(t).match(/[\u4e00-\u9fa5]{2}/g) || []));
+  const review = fs.existsSync(REVIEW) ? JSON.parse(fs.readFileSync(REVIEW, 'utf8')) : { reviews: [] };
+  const vmap = new Map((review.reviews || []).map((r) => [r.edge, r]));
+  let flagged = 0;
+  for (const r of readings) {
+    const b1 = bigrams(r.use);
+    const b2 = bigrams(r.criterion);
+    const shared = [...b1].filter((x) => b2.has(x)).length;
+    const long = han(r.use) >= 18;
+    const signal = long && shared > 0;
+    if (!signal) flagged += 1;
+    const v = vmap.get(r.to);
+    console.log(
+      `${signal ? '·' : '⚑'} ${r.to.split('/').pop().padEnd(24)} ${String(han(r.use)).padStart(3)}字 与判据共享词 ${String(shared).padStart(2)}  ` +
+      `${v ? `人判：${v.verdict}（${v.type}）` : '人判：—'}`,
+    );
+  }
+  const reviewed = (review.reviews || []).length;
+  console.log(`\n机器信号：${readings.length - flagged}/${readings.length} 条通过（长度≥18字 且 与判据有共享词）；⚑ = 需人读。`);
+  console.log(`人读记录：${reviewed}/${readings.length} 条已判（data/reuse-review.json），判定类型：直承 / 对照 / 类比。`);
+  process.exit(0);
 }
 
 const PROVE = process.argv.includes('--prove');

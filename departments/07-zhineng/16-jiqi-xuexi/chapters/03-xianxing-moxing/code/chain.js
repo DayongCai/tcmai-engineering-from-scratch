@@ -14,7 +14,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 // 上一章（moxing-pinggu-yu-xuanze）的核心判据，逐字
 const INHERITED = {
   "criterion": "特征工程在全量数据上做完再切分",
-  "use": "本章在做标准化与正则化之前先切分，避免在全量数据上拟合任何参数。"
+  "use": "本章在做标准化这类需要拟合的预处理之前先切分，避免把全量数据的参数带进训练集。"
 };
 
 function upstreamCriteria() {

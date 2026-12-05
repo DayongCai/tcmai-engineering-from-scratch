@@ -79,10 +79,10 @@
 <tr><td>有教材学科</td><td>`textbooks/&lt;dept&gt;/&lt;subject&gt;/` 下存在章文件；按 `meta.json` 的 `layer` 分底本 / 外源</td><td>文件系统 + `meta.json`</td><td class="num">189（底本 169 + 外源 2）</td></tr>
 <tr><td>外源补录</td><td>`external-registry.json` 中 `status=fetched` 的条数；sha256 = 原始页面字节</td><td>`standards/materials/textbooks-batch/external-registry.json`</td><td class="num">2 部 → 2 学科 / 467,240 字符</td></tr>
 <tr><td>教材章数</td><td>匹配 `^d+-第d+章.*.md` 的文件计数（不含 00-前言），底本 / 外源分列</td><td>`textbooks/**`</td><td class="num">2,454（底本 2,308 + 外源 16）</td></tr>
-<tr><td>正文汉字</td><td>上述文件 `[\u4e00-\u9fa5]` 字符数（纯汉字，不含标点）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">38,181,662</td></tr>
-<tr><td>正文规模</td><td>上述文件去掉空白的字符数（与 `textbooks/README.md` 的「万字」同口径）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">46,807,384</td></tr>
+<tr><td>正文汉字</td><td>上述文件 `[\u4e00-\u9fa5]` 字符数（纯汉字，不含标点）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">38,181,716</td></tr>
+<tr><td>正文规模</td><td>上述文件去掉空白的字符数（与 `textbooks/README.md` 的「万字」同口径）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">46,807,447</td></tr>
 <tr><td>源表字数</td><td>`registry.json` 每条的 `chars` 求和（解析源工作簿所得，含标点）</td><td>`standards/materials/textbooks-batch/registry.json`</td><td class="num">28,596,788</td></tr>
-<tr><td>meta.words</td><td>`departments/**/meta.json` 的 `textbook.words` 求和（导入时写死）</td><td>`meta.json`</td><td class="num">35,835,001</td></tr>
+<tr><td>meta.words</td><td>`departments/**/meta.json` 的 `textbook.words` 求和（导入时写死）</td><td>`meta.json`</td><td class="num">35,835,055</td></tr>
 <tr><td>源工作簿份数</td><td>`registry.json` 中 `file` 去重计数（经络腧穴学一份源件拆两门）</td><td>`registry.json` · `sourceDir`</td><td class="num">100</td></tr>
 <tr><td>学科映射条目</td><td>`registry.json` 中带 `subject` 的条目数</td><td>`registry.json`</td><td class="num">101</td></tr>
 <tr><td>源表章表数</td><td>同一批条目 `chapters` 求和（手工整理/合并章节会与磁盘不等）</td><td>`registry.json`</td><td class="num">1,621</td></tr>
@@ -316,7 +316,7 @@
 <li><b>先修图的两类弱点</b>：① 已把「空 prereq」的两种含义分开 —— 真根课须在 <code>data/prereq-roots.json</code> 登记理由（17 条），未登记的空 prereq 会被审计报成「漏声明」（现 0 门）；但「登记了理由」仍是作者判断，不是教务处文件。② 改边须同时改 <code>scripts/migrate_prereq.js</code> 的表并重跑（幂等），直接手改 <code>curriculum.json</code> 会在下一次迁移被覆盖。</li>
 <li><b>第 9/10 学期有课、无教材无视频</b>：18 门轮转/毕设课已进 <code>curriculum.json</code> 并落了目录与章节知识结构，但教材（0 章）与课程文档（0 章）都还没写，`textbooks/build_book.js --volume 4/5` 仍是空卷 —— 空的原因是没稿子，不是没课。</li>
 <li><b>源件不在仓库</b>：100 份 `qhzy-*.xlsx`（约 51 MB）留在桌面，入库的只有 `sha256` + 章表 + 字数；改源件后必须重跑 `node scripts/import_textbooks.js`。</li>
-<li><b>三种字数口径并存</b>：磁盘汉字 38,181,662 / 去空白字符 46,807,384（= README 的「万字」口径）/ 源表 chars 28,596,788。三者在同一仓库里不矛盾，但引用时须说明用的是哪一个。</li>
+<li><b>三种字数口径并存</b>：磁盘汉字 38,181,716 / 去空白字符 46,807,447（= README 的「万字」口径）/ 源表 chars 28,596,788。三者在同一仓库里不矛盾，但引用时须说明用的是哪一个。</li>
 </ul></div></div>
 <h2>对账例外（教材 ≠ 源表）</h2>
 <table><thead><tr><th>学科</th><th>标记</th><th>说明</th></tr></thead><tbody>
@@ -440,7 +440,7 @@
 <tr><td>中医多模态数据融合<br><span class="meta">`07-zhineng/13-zhongyi-duomotai-ronghe`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>
 <tr><td>医学数据安全与隐私保护<br><span class="meta">`07-zhineng/14-yixue-shuju-anquan-yinsi`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>中医AI伦理与治理<br><span class="meta">`07-zhineng/15-zhongyi-ai-lunli-zhili`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
-<tr><td>机器学习<br><span class="meta">`07-zhineng/16-jiqi-xuexi`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 216,088 字 → meta 101,187 字（-114,901）</td></tr>
+<tr><td>机器学习<br><span class="meta">`07-zhineng/16-jiqi-xuexi`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 216,088 字 → meta 101,241 字（-114,847）</td></tr>
 <tr><td>中医眼科学<br><span class="meta">`08-wuguan/06-zhongyi-yanke-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 171,982 字 → meta 178,602 字（+6,620）</td></tr>
 <tr><td>中医耳鼻喉科学<br><span class="meta">`08-wuguan/07-zhongyi-erbihou-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 225,114 字 → meta 223,390 字（-1,724）</td></tr>
 <tr><td>口腔颌面外科学<br><span class="meta">`08-wuguan/11-kouqiang-hemian-waike`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>

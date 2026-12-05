@@ -14,7 +14,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 // 上一章（beiyesi-fenleiqiu）的核心判据，逐字
 const INHERITED = {
   "criterion": "在给定类别的条件下，各属性相互独立",
-  "use": "本章对多样性的要求与上一章的独立性假设是一件事的两面：越独立，合并越有效。"
+  "use": "与朴素贝叶斯把特征当独立不同，本章要求基学习器的误差不相关：两者都是「独立性越强，合起来越准」的思路，但独立的对象不同。"
 };
 
 function upstreamCriteria() {

@@ -14,7 +14,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 // 上一章（jicheng-xuexi）的核心判据，逐字
 const INHERITED = {
   "criterion": "$\\rho$ 由数据与算法决定，不由数量决定",
-  "use": "本章的簇数由数据结构决定，不由算法决定，与「数量不决定结构」同一口径。"
+  "use": "上一章的 ρ 不由模型数量决定；本章的簇数 k 也不是越多越好，选 k 要回到数据结构的判据，而不是靠数量堆。"
 };
 
 function upstreamCriteria() {
