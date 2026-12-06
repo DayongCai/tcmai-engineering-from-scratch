@@ -69,21 +69,37 @@ function problem(md) {
   return m ? m[1].trim() : '';
 }
 
-/** 正文里的加粗判断句（排除表格行与标题），取前 n 条 */
+/** 正文里的加粗短语 → 取它所在的整句（逐字来自正文，去掉 `**` 标记），取前 n 条。
+ *  从「加粗短语」改成「成句」的原因：正文常写成 `**受纳**出问题…是**胃痛**`，
+ *  旧实现用 `\*\*([^*]{6,40})\*\*` 会把闭合的 `**` 和下一个开头的 `**` 配成一对，
+ *  取出「出问题，是胃的事…是」这样的断句残片（中医内科学第 6 章实测，全库 1,695/1,704 章受影响）。 */
 function judgments(md, n = 6) {
   const out = [];
   const seen = new Set();
+  const SKIP = /^(MOTTO|PROBLEM|双根因定位|免责声明|边界声明|教材出处|出处)/;
   for (const line of md.split('\n')) {
     if (/^\s*[|#>]/.test(line)) continue;
-    for (const m of line.matchAll(/\*\*([^*]{6,40})\*\*/g)) {
-      const s = m[1].trim().replace(/[：:，,。；;]$/, '');
-      if (hz(s) < 4) continue;
-      if (/^(MOTTO|PROBLEM|双根因定位|免责声明|边界声明|教材出处)/.test(s)) continue;
-      if (seen.has(s)) continue;
+    const parts = line.split('**');
+    if (parts.length < 3 || parts.length % 2 === 0) continue; // 没有成对的加粗
+    const bold = [];
+    for (let i = 1; i < parts.length; i += 2) bold.push(parts[i].trim());
+    if (bold.some((b) => SKIP.test(b))) continue;
+    const plain = parts.join('').trim().replace(/^[-*+]\s+/, '');
+    const chunks = plain.split(/(?<=[。！？])/);
+    chunks.forEach((raw, ci) => {
+      const s = raw.trim();
+      if (!s) return;
+      if (!bold.some((b) => b.length >= 2 && s.includes(b))) return;
+      const h = hz(s);
+      if (h < 12 || h > 90) return;                 // 太短不成判断，太长是整段
+      // 行末那句可能没有句号（正文常这样断行），但它仍是完整一句；行中缺句号的「…说得很准：」不算。
+      const terminal = /[。！？]$/.test(s) || ci === chunks.length - 1;
+      if (!terminal) return;
+      if (seen.has(s)) return;
       seen.add(s);
       out.push(s);
-      if (out.length >= n) return out;
-    }
+    });
+    if (out.length >= n) return out.slice(0, n);
   }
   // 兜底：正文没有加粗判断句时（例如整章用叙述句写成），改取段落首句原文。
   // 必须是原文逐字片段，否则 outputs 门「首 12 字须在正文里」会判红。

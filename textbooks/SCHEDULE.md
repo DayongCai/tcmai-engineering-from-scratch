@@ -282,7 +282,7 @@
 
 聚焦：中医 x 人工智能：架构、数据、模型、设备与治理（本项目的工程引擎）
 
-学时覆盖：底本 85.7% → 含外源/手册 100% · 章 218（底本 206 + 外源 0）· 正文 162.7 万 · 占用学期 3–10 · 峰值周学时 17（第 6 学期）
+学时覆盖：底本 85.7% → 含外源/手册 100% · 章 218（底本 206 + 外源 0）· 正文 162.8 万 · 占用学期 3–10 · 峰值周学时 17（第 6 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -561,7 +561,7 @@
 | 中医多模态数据融合 `07-zhineng/13-zhongyi-duomotai-ronghe` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 医学数据安全与隐私保护 `07-zhineng/14-yixue-shuju-anquan-yinsi` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医AI伦理与治理 `07-zhineng/15-zhongyi-ai-lunli-zhili` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
-| 机器学习 `07-zhineng/16-jiqi-xuexi` | `registry-meta-chars` | 源表 216,088 字 → meta 101,647 字（-114,441） |
+| 机器学习 `07-zhineng/16-jiqi-xuexi` | `registry-meta-chars` | 源表 216,088 字 → meta 101,848 字（-114,240） |
 | 中医眼科学 `08-wuguan/06-zhongyi-yanke-xue` | `registry-meta-chars` | 源表 171,982 字 → meta 178,602 字（+6,620） |
 | 中医耳鼻喉科学 `08-wuguan/07-zhongyi-erbihou-xue` | `registry-meta-chars` | 源表 225,114 字 → meta 223,390 字（-1,724） |
 | 口腔颌面外科学 `08-wuguan/11-kouqiang-hemian-waike` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |

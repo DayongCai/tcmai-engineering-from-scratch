@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（xulun）的核心判据，逐字
 const INHERITED = {
-  "criterion": "任何只看训练集的指标都无法区分它们",
+  "criterion": "目标不是让 $f$ 在 $D$ 上正确，而是让 $f$ 在没见过的点上正确。",
   "use": "本章的划分、交叉验证与留出法，正是为了给出「训练集之外的数」。"
 };
 

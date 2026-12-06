@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（xianxing-moxing）的核心判据，逐字
 const INHERITED = {
-  "criterion": "线性模型的外推是线性外推，这句话应当刻在每个用它做预测的人桌上",
+  "criterion": "线性模型的外推是线性外推，这句话应当刻在每个用它做预测的人桌上。",
   "use": "本章把「树能不能外推」摆到台面上：树给的是分段常数，外推到新区间不成立。"
 };
 

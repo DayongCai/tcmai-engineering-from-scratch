@@ -13,8 +13,8 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（jueyin-hanre）的核心判据，逐字
 const INHERITED = {
-  "criterion": "底本的篇界在少阴、厥阴之间是错位的",
-  "use": "上一章发现底本篇界在少阴、厥阴之间错位；本章接上这条线处理篇界不清带来的重复——同三条内容在三篇里各抄了一遍。"
+  "criterion": "能当旁证（全库其他篇）：消渴 5 条、吐蛔 4 条、厥 45 条里的大量条目。",
+  "use": "上一章把厥阴条文分成篇内原文与全库旁证两列；本章处理两列叠加后的重复——同三条内容在三篇里各抄了一遍。"
 };
 
 function upstreamCriteria() {

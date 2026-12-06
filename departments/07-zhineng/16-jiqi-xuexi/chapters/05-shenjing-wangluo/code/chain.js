@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（juece-shu）的核心判据，逐字
 const INHERITED = {
-  "criterion": "三者选哪个，对最终形状的影响远小于「树深与剪枝」的影响",
+  "criterion": "三者选哪个，对最终形状的影响远小于「树深与剪枝」的影响——这是被高估的一个选择。",
   "use": "本章把容量控制落在层数与宽度上，而不是换激活函数。"
 };
 

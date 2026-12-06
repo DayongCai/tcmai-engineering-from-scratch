@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（shaoyin-xuyang）的核心判据，逐字
 const INHERITED = {
-  "criterion": "外源能用来教结构，不能用来做字句的定本",
+  "criterion": "外源能用来教结构，不能用来做字句的定本。",
   "use": "上一章说外源能用来教结构、不能做定本；本章把同一分层写成三列：篇内原文、全库旁证、底本 0 命中。"
 };
 

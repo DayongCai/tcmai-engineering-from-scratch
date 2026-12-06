@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（shenjing-wangluo）的核心判据，逐字
 const INHERITED = {
-  "criterion": "线性模型的假设空间太小，小到连这么简单的一条规律都装不下",
+  "criterion": "它的教训不是「感知机没用」，而是：线性模型的假设空间太小，小到连这么简单的一条规律都装不下。",
   "use": "本章的核技巧正是把「假设空间太小」换个坐标系解决。"
 };
 

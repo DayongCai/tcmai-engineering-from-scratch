@@ -13,8 +13,8 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（banyou-jian-xuexi）的核心判据，逐字
 const INHERITED = {
-  "criterion": "未标注数据放大了模型错误，而不是纠正它",
-  "use": "上一章说未标注数据会放大模型的错误；本章把同一风险落到结构上：图的边画错，局部马尔可夫假设就会把错误放大成系统性偏差。"
+  "criterion": "假设越弱，方法越安全但收益越小——这是选择方法时的第一条判据。",
+  "use": "上一章的第一条判据是「假设越弱，方法越安全但收益越小」；本章的概率图正是把结构假设写成显式的边——边画错，越安全的假设反而把错误锁进推理。"
 };
 
 function upstreamCriteria() {

@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（fangzheng-duiying）的核心判据，逐字
 const INHERITED = {
-  "criterion": "排序对不对，取决于你输入了什么",
+  "criterion": "排序对不对，取决于你输入了什么。",
   "use": "上一章指出排序对不对取决于输入了什么；本章把它变成可判的评测：有答案看排名，无答案看弃答。"
 };
 

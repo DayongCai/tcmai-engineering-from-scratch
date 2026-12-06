@@ -2813,7 +2813,7 @@
       "n": 2,
       "slug": "liujing-kuangjia",
       "title": "第 2 章 · 六经辨证的框架：五条提纲，一条失踪",
-      "hanzi": 3094,
+      "hanzi": 3092,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia/code/main.js",
@@ -2864,7 +2864,7 @@
       "n": 3,
       "slug": "taiyang-biao",
       "title": "第 3 章 · 太阳病表证：有汗与无汗之外，还有 129 条「发热」被写成了异体字",
-      "hanzi": 3257,
+      "hanzi": 3270,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao/code/main.js",
@@ -2915,7 +2915,7 @@
       "n": 4,
       "slug": "yangming-li",
       "title": "第 4 章 · 阳明病里实证：三承气不是三档火力，是三道门槛",
-      "hanzi": 3148,
+      "hanzi": 3153,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li/code/main.js",
@@ -2966,7 +2966,7 @@
       "n": 5,
       "slug": "shaoyang-banbiao",
       "title": "第 5 章 · 少阳病半表半里：一条把「与」改成「或」的规则",
-      "hanzi": 3105,
+      "hanzi": 3130,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao/code/main.js",
@@ -3017,7 +3017,7 @@
       "n": 6,
       "slug": "taiyin-xuhan",
       "title": "第 6 章 · 太阴病：一条提纲撑起的一章，理中丸不在这一篇",
-      "hanzi": 3165,
+      "hanzi": 3175,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan/code/main.js",
@@ -3068,7 +3068,7 @@
       "n": 7,
       "slug": "shaoyin-xuyang",
       "title": "第 7 章 · 少阴病：45 条里 13 条在讲预后，不是讲方",
-      "hanzi": 3071,
+      "hanzi": 3081,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang/code/main.js",
@@ -3170,7 +3170,7 @@
       "n": 9,
       "slug": "hebing-bingbing",
       "title": "第 9 章 · 合病与并病：两经同时病，还是一个没走一个又来",
-      "hanzi": 3112,
+      "hanzi": 3116,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing/code/main.js",
@@ -3221,7 +3221,7 @@
       "n": 10,
       "slug": "fangzheng-duiying",
       "title": "第 10 章 · 方证对应：症状群 → 方剂，为什么前三版排序都是错的",
-      "hanzi": 3102,
+      "hanzi": 3126,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying/code/main.js",
@@ -3323,7 +3323,7 @@
       "n": 12,
       "slug": "jiliang-zhesuan",
       "title": "第 12 章 · 经方剂量：桂枝三两是 41 克、47 克，还是 9 克",
-      "hanzi": 3116,
+      "hanzi": 3146,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/07-shanghanlun/chapters/12-jiliang-zhesuan/code/main.js",
@@ -82215,7 +82215,7 @@
       "n": 2,
       "slug": "moxing-pinggu-yu-xuanze",
       "title": "第 2 章 · 你报的那个数字，可能只是抽样噪声的形状",
-      "hanzi": 3159,
+      "hanzi": 3163,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze/code/main.js",
@@ -82266,7 +82266,7 @@
       "n": 3,
       "slug": "xianxing-moxing",
       "title": "第 3 章 · 一条直线的全部本事，在于你把什么变量交给它",
-      "hanzi": 2848,
+      "hanzi": 2858,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/code/main.js",
@@ -82368,7 +82368,7 @@
       "n": 5,
       "slug": "shenjing-wangluo",
       "title": "第 5 章 · 深度不是层数，是每层都在换一次坐标",
-      "hanzi": 2815,
+      "hanzi": 2825,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo/code/main.js",
@@ -82419,7 +82419,7 @@
       "n": 6,
       "slug": "zhichi-xiangliang-ji",
       "title": "第 6 章 · 间隔是几何，不是分数",
-      "hanzi": 2777,
+      "hanzi": 2790,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji/code/main.js",
@@ -82470,7 +82470,7 @@
       "n": 7,
       "slug": "beiyesi-fenleiqiu",
       "title": "第 7 章 · 先验不是偏见，是还没看到数据时你唯一能拿出的东西",
-      "hanzi": 3060,
+      "hanzi": 3075,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/code/main.js",
@@ -82521,7 +82521,7 @@
       "n": 8,
       "slug": "jicheng-xuexi",
       "title": "第 8 章 · 弱学习器不是凑数，是要它们错得不一样",
-      "hanzi": 2831,
+      "hanzi": 2838,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/code/main.js",
@@ -82623,7 +82623,7 @@
       "n": 10,
       "slug": "jiangwei-yu-duliang",
       "title": "第 10 章 · 降维不是丢信息，是换一组能算距离的坐标",
-      "hanzi": 2775,
+      "hanzi": 2801,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/code/main.js",
@@ -82674,7 +82674,7 @@
       "n": 11,
       "slug": "tezheng-xuanze-yu-xishu",
       "title": "第 11 章 · 稀疏不是省参数，是把「不重要」变成可检验的零",
-      "hanzi": 2908,
+      "hanzi": 2931,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu/code/main.js",
@@ -82725,7 +82725,7 @@
       "n": 12,
       "slug": "jisuan-xuexi-lilun",
       "title": "第 12 章 · 泛化界不是承诺，是最坏情况下你还剩多少",
-      "hanzi": 3019,
+      "hanzi": 3008,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun/code/main.js",
@@ -82776,7 +82776,7 @@
       "n": 13,
       "slug": "banyou-jian-xuexi",
       "title": "第 13 章 · 未标注数据不是免费的，它买的是「流形假设」",
-      "hanzi": 3078,
+      "hanzi": 3113,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi/code/main.js",
@@ -82827,7 +82827,7 @@
       "n": 14,
       "slug": "gailv-tu-moxing",
       "title": "第 14 章 · 图不是画给人看的，是用来读条件独立的",
-      "hanzi": 2817,
+      "hanzi": 2832,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing/code/main.js",
@@ -82878,7 +82878,7 @@
       "n": 15,
       "slug": "guize-xuexi",
       "title": "第 15 章 · 规则的代价不是条数，是它覆盖了多少不该覆盖的",
-      "hanzi": 2964,
+      "hanzi": 2982,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi/code/main.js",
@@ -82929,7 +82929,7 @@
       "n": 16,
       "slug": "qianghua-xuexi",
       "title": "第 16 章 · 回报不是奖励的累加，是折现后的和",
-      "hanzi": 3069,
+      "hanzi": 3105,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi/code/main.js",

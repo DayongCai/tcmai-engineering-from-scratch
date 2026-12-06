@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（chengshu-banben）的核心判据，逐字
 const INHERITED = {
-  "criterion": "含有旁证的记录，必须另有一项来自底本原文的字段",
+  "criterion": "只能当旁证（更弱）：自序里「合十六卷」这类成书信息。",
   "use": "上一章把记录分成「能当依据」与「只能当旁证」两级；本章把同一分级搬到六经框架上：提纲条能当依据，篇域标签只能当旁证。"
 };
 

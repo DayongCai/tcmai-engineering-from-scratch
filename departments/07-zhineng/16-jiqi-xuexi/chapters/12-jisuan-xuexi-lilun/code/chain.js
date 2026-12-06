@@ -13,8 +13,8 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（tezheng-xuanze-yu-xishu）的核心判据，逐字
 const INHERITED = {
-  "criterion": "逐个评估、忽略组合",
-  "use": "上一章提醒逐个评估会忽略组合；本章的假设空间规模说的正是「组合有多少种」——组合越多，泛化界越松，这条线在两章是同一个量。"
+  "criterion": "过滤式的根本缺陷是逐个评估、忽略组合。",
+  "use": "上一章提醒逐个评估会忽略组合；本章的假设空间规模说的正是「组合有多少种」。"
 };
 
 function upstreamCriteria() {

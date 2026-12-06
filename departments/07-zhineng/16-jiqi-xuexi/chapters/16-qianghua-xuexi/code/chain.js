@@ -13,8 +13,8 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（guize-xuexi）的核心判据，逐字
 const INHERITED = {
-  "criterion": "修剪比生长更重要",
-  "use": "上一章说修剪比生长重要；本章把同一条经验挪到目标函数上：奖励设计错了，再好的算法也只是把错的目标学得更准。"
+  "criterion": "加一个合取项，覆盖一定不增、精度一般不降；去掉一个合取项，覆盖增、精度降。",
+  "use": "上一章说加一个合取项是「覆盖不增、精度不降」、取舍靠修剪；本章把同一条经验挪到目标函数上：奖励设计错了，再好的算法也只是把错的目标学得更准。"
 };
 
 function upstreamCriteria() {

@@ -90,11 +90,13 @@ function main() {
       if (!mName || mName[1] !== slug) v.push(`${c}: skill name ${mName ? mName[1] : '缺失'} ≠ ${slug}`);
 
       // 至少引用一条正文原句（判据或边界）
+      // 判据是「成句」而非加粗短语之后，引用句里的 `**` 已被去掉，因此两种正文都比对一次。
+      const mdPlain = md.replace(/\*\*/g, '');
       const quoted = skill.match(/^-\s+(.{8,120})$/gm) || [];
       const hit = quoted.some((line) => {
         const s = line.replace(/^-\s+/, '').replace(/\*\*/g, '').trim();
         const core = s.slice(0, 12);
-        return core && md.includes(core);
+        return core && (md.includes(core) || mdPlain.includes(core));
       });
       if (!hit) v.push(`${c}: skill 未引用正文原句（判据/边界）`);
     }

@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（taiyang-biao）的核心判据，逐字
 const INHERITED = {
-  "criterion": "分水岭（能当依据）",
+  "criterion": "分水岭（能当依据）：有汗与无汗。",
   "use": "上一章把条文分成「分水岭」与「佐证词」；本章沿用同一分层，把三承气判成三道门槛，而不是三档火力。"
 };
 

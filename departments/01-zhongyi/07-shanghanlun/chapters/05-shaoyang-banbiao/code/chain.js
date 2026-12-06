@@ -13,8 +13,8 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（yangming-li）的核心判据，逐字
 const INHERITED = {
-  "criterion": "方名不是铁值，是带版本的值",
-  "use": "上一章说方名不是铁值、是带版本的值；本章把同一敏感度挪到短语上——「与」与「或」一字之差，规则整个改掉。"
+  "criterion": "注意三个层次：「微硬」可与（不是必与）、「恐有燥屎」先与小承气试探、「不转失气」则不可攻。",
+  "use": "上一章把三承气判成三道门槛；本章把同一份「不是必与」的谨慎挪到短语上——「与」与「或」一字之差，立证规则整个改掉。"
 };
 
 function upstreamCriteria() {

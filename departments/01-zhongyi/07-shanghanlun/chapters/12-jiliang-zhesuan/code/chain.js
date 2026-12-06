@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（tiaowen-jiansuo）的核心判据，逐字
 const INHERITED = {
-  "criterion": "阈值不是一个数，是一个带口径的结论",
+  "criterion": "阈值不是一个数，是一个带口径的结论：报阈值必须同时报负样本是怎么来的、桶里有没有混进「其实有答案」的条。",
   "use": "上一章说阈值不是一个数、是带口径的结论；本章把同一原则用到剂量上：克数必须带前提，拒绝给数也是结论。"
 };
 

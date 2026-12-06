@@ -9,157 +9,157 @@
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md",
-      "criterion": "任何只看训练集的指标都无法区分它们"
+      "criterion": "目标不是让 $f$ 在 $D$ 上正确，而是让 $f$ 在没见过的点上正确。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze/outputs/skill-moxing-pinggu-yu-xuanze.md",
-      "criterion": "特征工程在全量数据上做完再切分"
+      "criterion": "还有一个更隐蔽的泄漏：特征工程在全量数据上做完再切分。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/outputs/skill-xianxing-moxing.md",
-      "criterion": "线性模型的外推是线性外推，这句话应当刻在每个用它做预测的人桌上"
+      "criterion": "线性模型的外推是线性外推，这句话应当刻在每个用它做预测的人桌上。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu/outputs/skill-juece-shu.md",
-      "criterion": "三者选哪个，对最终形状的影响远小于「树深与剪枝」的影响"
+      "criterion": "三者选哪个，对最终形状的影响远小于「树深与剪枝」的影响——这是被高估的一个选择。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo/outputs/skill-shenjing-wangluo.md",
-      "criterion": "线性模型的假设空间太小，小到连这么简单的一条规律都装不下"
+      "criterion": "它的教训不是「感知机没用」，而是：线性模型的假设空间太小，小到连这么简单的一条规律都装不下。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji/outputs/skill-zhichi-xiangliang-ji.md",
-      "criterion": "这是一个凸二次规划，有唯一全局最优解"
+      "criterion": "目标函数是凸二次的，约束是线性的——这是一个凸二次规划，有唯一全局最优解。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/skill-beiyesi-fenleiqiu.md",
-      "criterion": "在给定类别的条件下，各属性相互独立"
+      "criterion": "朴素贝叶斯假设：在给定类别的条件下，各属性相互独立。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/outputs/skill-jicheng-xuexi.md",
-      "criterion": "$\\rho$ 由数据与算法决定，不由数量决定"
+      "criterion": "3. $\\rho$ 由数据与算法决定，不由数量决定。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei/outputs/skill-julei.md",
-      "criterion": "它们奖励「球形、等大小、分离清楚」的结构"
+      "criterion": "内部指标有一个致命局限：它们奖励「球形、等大小、分离清楚」的结构，因为它们的定义里就带着欧氏几何。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/skill-jiangwei-yu-duliang.md",
-      "criterion": "保留尽可能多的方差"
+      "criterion": "PCA 的目标是找一个低维线性子空间，把数据投影上去之后保留尽可能多的方差。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu/outputs/skill-tezheng-xuanze-yu-xishu.md",
-      "criterion": "逐个评估、忽略组合"
+      "criterion": "过滤式的根本缺陷是逐个评估、忽略组合。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun/outputs/skill-jisuan-xuexi-lilun.md",
-      "criterion": "指数级扩大假设空间，代价是线性的"
+      "criterion": "界对 $|\\mathcal{H}|$ 极不敏感，这是它的第一个好消息，也是它最大的无力之处：当 $|\\mathcal{H}|$ 是无穷时（任何连续参数的模型），这个式子根本写不出来。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi/outputs/skill-banyou-jian-xuexi.md",
-      "criterion": "未标注数据放大了模型错误，而不是纠正它"
+      "criterion": "假设越弱，方法越安全但收益越小——这是选择方法时的第一条判据。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing/outputs/skill-gailv-tu-moxing.md",
-      "criterion": "推断的难度不由变量数决定，由图的连通密度决定"
+      "criterion": "它编码的核心是局部马尔可夫性：给定父节点，一个变量与其非后代条件独立。"
     },
     {
       "from": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi",
       "to": "departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi",
       "artifact": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi/outputs/skill-guize-xuexi.md",
-      "criterion": "修剪比生长更重要"
+      "criterion": "加一个合取项，覆盖一定不增、精度一般不降；去掉一个合取项，覆盖增、精度降。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/01-chengshu-banben",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/01-chengshu-banben/outputs/skill-chengshu-banben.md",
-      "criterion": "含有旁证的记录，必须另有一项来自底本原文的字段"
+      "criterion": "只能当旁证（更弱）：自序里「合十六卷」这类成书信息。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia/outputs/skill-liujing-kuangjia.md",
-      "criterion": "把这句话回底本检索，命中唯一才落行；命中 0 条就落「缺」，不许落「义近」"
+      "criterion": "也就是说，「辨少阴病脉证并治第十一」这个篇名在底本里只以目录行的形式出现，正文未收。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao/outputs/skill-taiyang-biao.md",
-      "criterion": "分水岭（能当依据）"
+      "criterion": "分水岭（能当依据）：有汗与无汗。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li/outputs/skill-yangming-li.md",
-      "criterion": "方名不是铁值，是带版本的值"
+      "criterion": "注意三个层次：「微硬」可与（不是必与）、「恐有燥屎」先与小承气试探、「不转失气」则不可攻。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao/outputs/skill-shaoyang-banbiao.md",
-      "criterion": "检索层的漏，往往落在最关键的论证句上"
+      "criterion": "工程上的含义很直接：判定输出不能只有「该用什么」，还要有「不该用什么」。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan/outputs/skill-taiyin-xuhan.md",
-      "criterion": "能用的太阴条文只有 1 条提纲"
+      "criterion": "能用的太阴条文只有 1 条提纲，其余是目录残片与混编。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/08-jueyin-hanre",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang/outputs/skill-shaoyin-xuyang.md",
-      "criterion": "外源能用来教结构，不能用来做字句的定本"
+      "criterion": "外源能用来教结构，不能用来做字句的定本。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/08-jueyin-hanre",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/08-jueyin-hanre/outputs/skill-jueyin-hanre.md",
-      "criterion": "底本的篇界在少阴、厥阴之间是错位的"
+      "criterion": "能当旁证（全库其他篇）：消渴 5 条、吐蛔 4 条、厥 45 条里的大量条目。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing/outputs/skill-hebing-bingbing.md",
-      "criterion": "条文处数：14"
+      "criterion": "两个明显偏斜：合病最常出现在太阳+阳明（14/29），并病最常出现在太阳+少阳（7/16）。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying/outputs/skill-fangzheng-duiying.md",
-      "criterion": "排序对不对，取决于你输入了什么"
+      "criterion": "排序对不对，取决于你输入了什么。"
     },
     {
       "from": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo",
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/12-jiliang-zhesuan",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo/outputs/skill-tiaowen-jiansuo.md",
-      "criterion": "阈值不是一个数，是一个带口径的结论"
+      "criterion": "阈值不是一个数，是一个带口径的结论：报阈值必须同时报负样本是怎么来的、桶里有没有混进「其实有答案」的条。"
     }
   ]
 }

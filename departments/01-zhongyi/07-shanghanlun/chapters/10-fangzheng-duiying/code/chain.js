@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（hebing-bingbing）的核心判据，逐字
 const INHERITED = {
-  "criterion": "条文处数：14",
+  "criterion": "两个明显偏斜：合病最常出现在太阳+阳明（14/29），并病最常出现在太阳+少阳（7/16）。",
   "use": "上一章数出合病 29、并病 16 的极不均分布；本章继续在计数口径上做文章：支持度越高画像越糊，平均掩盖覆盖。"
 };
 

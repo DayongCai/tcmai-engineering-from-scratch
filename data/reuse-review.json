@@ -77,25 +77,29 @@
       "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi",
       "verdict": "成立",
       "type": "对照",
-      "note": "上一章讲扩大假设空间只付线性代价，本章用未标注数据收紧约束而非扩大空间——方向相反，代价形式也不同。"
+      "note": "本章引的是上一章「泛化界对假设空间大小极不敏感」；半监督不靠加假设，靠收紧假设——两者方向相反，故列对照。",
+      "criterionRewritten": true
     },
     {
       "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing",
       "verdict": "成立",
-      "type": "类比",
-      "note": "「未标注数据放大错误」与「结构画错放大偏差」是同类风险，但对象不同（数据 vs 图结构），故记类比。"
+      "type": "直承",
+      "note": "上一章的选法判据（假设越弱越安全）被本章落到结构上：局部马尔可夫性就是把结构假设写成显式的边。",
+      "criterionRewritten": true
     },
     {
       "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi",
       "verdict": "成立",
       "type": "类比",
-      "note": "连通密度决定推断难度，与覆盖/冲突决定规则集复杂度同构；「修剪比生长重要」是同构的推论，不是同一命题。"
+      "note": "上一章说局部马尔可夫性靠「给定父节点」切开依赖，本章靠加合取项切分；都是「加条件换精度」，对象不同。",
+      "criterionRewritten": true
     },
     {
       "edge": "departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi",
       "verdict": "成立",
       "type": "类比",
-      "note": "「修剪比生长重要」与「奖励设计错了算法再好也没用」都是「减法/目标层比加法/算法层更决定结果」，属同类经验。"
+      "note": "上一章讲覆盖与精度的取舍靠修剪，本章把同一取舍挪到奖励设计上；结构同构。",
+      "criterionRewritten": true
     },
     {
       "edge": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia",
@@ -106,8 +110,9 @@
     {
       "edge": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao",
       "verdict": "成立",
-      "type": "直承",
-      "note": "沿用上一章的落行规则（命中唯一才落行、0 命中落「缺」）逐条判 129 条异体字「发热」，同一规则同一动作。"
+      "type": "类比",
+      "note": "上一章讲篇名只在目录行出现、正文未收；本章讲字表第三条判据是回检。同属「缺证据时怎么判」，对象从篇名换到字形。",
+      "criterionRewritten": true
     },
     {
       "edge": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li",
@@ -124,8 +129,9 @@
     {
       "edge": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan",
       "verdict": "成立",
-      "type": "类比",
-      "note": "上一章讲检索漏在最关键论证句，本章是证据链中间的漏（太阴只剩一条提纲）。同属「漏在哪」，但对象从检索层换到证据层。"
+      "type": "直承",
+      "note": "上一章要求判定输出也给出「不该用什么」；本章是同一要求的极端情形——太阴能用的只有一条提纲。",
+      "criterionRewritten": true
     },
     {
       "edge": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang",
@@ -143,7 +149,8 @@
       "edge": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing",
       "verdict": "成立",
       "type": "直承",
-      "note": "上一章发现篇界错位，本章接上这条线处理它的后果——同三条内容在三篇各抄一遍。"
+      "note": "上一章把厥阴条文分成篇内原文与全库旁证两列，本章处理两列叠加的重复（同三条内容三篇各抄一遍）。",
+      "criterionRewritten": true
     },
     {
       "edge": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying",

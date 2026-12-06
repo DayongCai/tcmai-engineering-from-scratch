@@ -13,8 +13,8 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（jisuan-xuexi-lilun）的核心判据，逐字
 const INHERITED = {
-  "criterion": "指数级扩大假设空间，代价是线性的",
-  "use": "上一章说扩大假设空间只付线性代价；本章用未标注数据换的不是空间，而是对空间的约束，代价是那三条假设必须成立。"
+  "criterion": "界对 $|\\mathcal{H}|$ 极不敏感，这是它的第一个好消息，也是它最大的无力之处：当 $|\\mathcal{H}|$ 是无穷时（任何连续参数的模型），这个式子根本写不出来。",
+  "use": "上一章说假设空间是组合数；本章补一条更冷的判断：泛化界对假设空间大小极不敏感，多给假设并不自动换来更紧的界。"
 };
 
 function upstreamCriteria() {

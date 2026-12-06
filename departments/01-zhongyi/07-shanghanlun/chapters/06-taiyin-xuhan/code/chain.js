@@ -13,8 +13,8 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（shaoyang-banbiao）的核心判据，逐字
 const INHERITED = {
-  "criterion": "检索层的漏，往往落在最关键的论证句上",
-  "use": "上一章说检索的漏往往落在最关键的论证句上；本章正是一例：太阴只剩一条提纲可用，其余靠跨篇拼合，漏就漏在链条中间。"
+  "criterion": "工程上的含义很直接：判定输出不能只有「该用什么」，还要有「不该用什么」。",
+  "use": "上一章要求判定输出也给出「不该用什么」；本章是它的极端情形：太阴能用的只有一条提纲，其余全是「不该当依据」的残片。"
 };
 
 function upstreamCriteria() {

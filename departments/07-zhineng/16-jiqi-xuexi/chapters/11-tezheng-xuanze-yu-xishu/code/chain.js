@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（jiangwei-yu-duliang）的核心判据，逐字
 const INHERITED = {
-  "criterion": "保留尽可能多的方差",
+  "criterion": "PCA 的目标是找一个低维线性子空间，把数据投影上去之后保留尽可能多的方差。",
   "use": "本章的特征选择只保留对目标有用的特征：降维求保真，选择求有用。"
 };
 

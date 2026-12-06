@@ -13,8 +13,8 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（gailv-tu-moxing）的核心判据，逐字
 const INHERITED = {
-  "criterion": "推断的难度不由变量数决定，由图的连通密度决定",
-  "use": "上一章说推断难度由连通密度决定；本章同理——规则集的复杂度不由条数决定，由覆盖与冲突决定，所以修剪比生长重要。"
+  "criterion": "它编码的核心是局部马尔可夫性：给定父节点，一个变量与其非后代条件独立。",
+  "use": "上一章说局部马尔可夫性靠「给定父节点」切开依赖；本章的规则学习靠加条件切分：加一个合取项就是加一个条件，覆盖与精度因此互换。"
 };
 
 function upstreamCriteria() {

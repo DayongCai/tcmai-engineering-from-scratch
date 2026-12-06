@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（zhichi-xiangliang-ji）的核心判据，逐字
 const INHERITED = {
-  "criterion": "这是一个凸二次规划，有唯一全局最优解",
+  "criterion": "目标函数是凸二次的，约束是线性的——这是一个凸二次规划，有唯一全局最优解。",
   "use": "与凸二次规划的唯一解不同，本章的后验取决于先验，没有唯一答案。"
 };
 

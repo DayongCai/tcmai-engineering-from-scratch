@@ -13,7 +13,7 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（taiyin-xuhan）的核心判据，逐字
 const INHERITED = {
-  "criterion": "能用的太阴条文只有 1 条提纲",
+  "criterion": "能用的太阴条文只有 1 条提纲，其余是目录残片与混编。",
   "use": "上一章先清点太阴到底有几条可用条文；本章沿用同一动作，先把少阴 45 条的构成数清——13 条讲预后，不是讲方。"
 };
 
