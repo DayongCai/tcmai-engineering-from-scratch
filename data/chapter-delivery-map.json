@@ -8,9 +8,9 @@
     "test": 2169,
     "testText": 1707,
     "output": 2169,
-    "reuse": 39,
+    "reuse": 49,
     "quiz": 2169,
-    "strict": 31
+    "strict": 38
   },
   "rows": [
     {
@@ -94717,7 +94717,7 @@
       "n": 2,
       "slug": "xibao-jiben-gongneng",
       "title": "第 2 章 · 细胞的基本功能：一条从膜到肌丝的链",
-      "hanzi": 8841,
+      "hanzi": 8917,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/06-shengli-xue/chapters/02-xibao-jiben-gongneng/code/main.js",
@@ -94740,8 +94740,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -94755,7 +94757,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -94766,7 +94768,7 @@
       "n": 3,
       "slug": "xueye",
       "title": "第 3 章 · 血液：用三张图替掉一张数字表",
-      "hanzi": 10010,
+      "hanzi": 10111,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/06-shengli-xue/chapters/03-xueye/code/main.js",
@@ -94789,8 +94791,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -94804,7 +94808,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -94815,7 +94819,7 @@
       "n": 4,
       "slug": "xueye-xunhuan",
       "title": "第 4 章 · 血液循环：泵血·血管·调节·器官循环",
-      "hanzi": 11814,
+      "hanzi": 11899,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/06-shengli-xue/chapters/04-xueye-xunhuan/code/main.js",
@@ -94838,8 +94842,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -94853,7 +94859,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -94864,7 +94870,7 @@
       "n": 5,
       "slug": "huxi",
       "title": "第 5 章 · 呼吸：通气·换气·气体运输·呼吸调节",
-      "hanzi": 11733,
+      "hanzi": 11822,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/06-shengli-xue/chapters/05-huxi/code/main.js",
@@ -94887,8 +94893,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -94902,7 +94910,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -94913,7 +94921,7 @@
       "n": 6,
       "slug": "xiaohua-xishou",
       "title": "第 6 章 · 消化和吸收：分泌·运动·吸收与调节",
-      "hanzi": 13216,
+      "hanzi": 13306,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/06-shengli-xue/chapters/06-xiaohua-xishou/code/main.js",
@@ -94936,8 +94944,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -94951,7 +94961,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -94962,7 +94972,7 @@
       "n": 7,
       "slug": "nengliang-tiwen",
       "title": "第 7 章 · 能量代谢与体温：产与散的两本账",
-      "hanzi": 10082,
+      "hanzi": 10160,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/06-shengli-xue/chapters/07-nengliang-tiwen/code/main.js",
@@ -94985,8 +94995,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -95000,7 +95012,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -95011,7 +95023,7 @@
       "n": 8,
       "slug": "shenzang-paixie",
       "title": "第 8 章 · 肾脏的排泄功能：一条流水线，三个方向",
-      "hanzi": 10037,
+      "hanzi": 10152,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/06-shengli-xue/chapters/08-shenzang-paixie/code/main.js",
@@ -95034,8 +95046,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -95049,7 +95063,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -95060,7 +95074,7 @@
       "n": 9,
       "slug": "neifenmi",
       "title": "第 9 章 · 内分泌：谁作用于谁，而不是多少",
-      "hanzi": 9900,
+      "hanzi": 9973,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/06-shengli-xue/chapters/09-neifenmi/code/main.js",
@@ -95083,8 +95097,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -95098,7 +95114,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -95109,7 +95125,7 @@
       "n": 10,
       "slug": "shenjing-xitong",
       "title": "第 10 章 · 神经系统：全章最密的一节不是电，是抑制",
-      "hanzi": 9370,
+      "hanzi": 9448,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/06-shengli-xue/chapters/10-shenjing-xitong/code/main.js",
@@ -95132,8 +95148,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -95147,7 +95165,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -95158,7 +95176,7 @@
       "n": 11,
       "slug": "ganjue-qiguan",
       "title": "第 11 章 · 感觉器官：全书最容易被写成参数表的一章，给了最多的「不给值」",
-      "hanzi": 9328,
+      "hanzi": 9414,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/06-shengli-xue/chapters/11-ganjue-qiguan/code/main.js",
@@ -95181,8 +95199,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -95196,7 +95216,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },

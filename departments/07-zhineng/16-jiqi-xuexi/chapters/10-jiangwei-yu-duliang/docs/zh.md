@@ -124,3 +124,4 @@ $\mathbf{M}=\mathbf{I}$ 时退化为欧氏距离；$\mathbf{M}=\mathbf{L}^{\top}
 
 
 
+

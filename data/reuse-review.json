@@ -247,6 +247,66 @@
       "verdict": "成立",
       "type": "直承",
       "note": "上一章说链条终点是药不是效，本章再退一步：连「病」这一层在标准里也被压平。"
+    },
+    {
+      "edge": "departments/09-jichu/06-shengli-xue/chapters/02-xibao-jiben-gongneng",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章的三步走法（结构→功能→怎么实现）被本章从膜到肌丝逐环落实。"
+    },
+    {
+      "edge": "departments/09-jichu/06-shengli-xue/chapters/03-xueye",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章把功能写成可追问的链，本章把血液拆成四段并逐段问「断了怎样」。"
+    },
+    {
+      "edge": "departments/09-jichu/06-shengli-xue/chapters/04-xueye-xunhuan",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章「稳定靠造与毁相等」，本章的循环稳态同样靠压差与阻力的平衡，不是更强的泵。"
+    },
+    {
+      "edge": "departments/09-jichu/06-shengli-xue/chapters/05-huxi",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章的判据「先问改的是压差还是阻力」被本章换成同句式：先问差值还是面积与距离。"
+    },
+    {
+      "edge": "departments/09-jichu/06-shengli-xue/chapters/06-xiaohua-xishou",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章把呼吸归到「驱动力是差值」，本章分泌、运动、吸收同问差值在哪端。"
+    },
+    {
+      "edge": "departments/09-jichu/06-shengli-xue/chapters/07-nengliang-tiwen",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "上一章讲机械与化学互推，本章是产热与散热两本账；同属「一进一出」，对象不同。"
+    },
+    {
+      "edge": "departments/09-jichu/06-shengli-xue/chapters/08-shenzang-paixie",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "上一章把调节说成「比较」而非「读数」，本章借这个说法讲滤过/重吸收/分泌三项之差；对象从调定点换到肾。"
+    },
+    {
+      "edge": "departments/09-jichu/06-shengli-xue/chapters/09-neifenmi",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "上一章纠正一个加法，本章纠正「谁作用于谁≠多少」；同类纠错，主题不同。"
+    },
+    {
+      "edge": "departments/09-jichu/06-shengli-xue/chapters/10-shenjing-xitong",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章「位置决定中介、中介决定时程」，本章用突触延搁落实同一因果。"
+    },
+    {
+      "edge": "departments/09-jichu/06-shengli-xue/chapters/11-ganjue-qiguan",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章重申「不给值」的声明纪律，本章在参数表最容易出现的章节沿用同一条。"
     }
   ]
 }

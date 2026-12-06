@@ -138,3 +138,4 @@ $$\frac{P(c=1\mid\mathbf{x})}{P(c=0\mid\mathbf{x})}\Big|_{\text{新}}=\frac{P(c=
 
 
 
+

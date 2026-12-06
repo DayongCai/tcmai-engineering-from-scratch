@@ -328,3 +328,7 @@ cd /e/tcmai-engineering-from-scratch && node scripts/check_shengli_chapter.js 07
 - 底本：生理学。
 - 体例与校验：章节映射见本课 `chapters.json`，正文可逐条核对到 `chapters/<slug>/docs/zh.md`。
 - 开源说明：本资料为人类共同知识财产的整理与再表述，不等于原著；引用只为溯源，不代表任何个人或机构审阅、认可或背书。全篇不署个人姓名与职务。
+
+## 承接上一章
+
+上一章（`xiaohua-xishou`）的核心判据之一是：「所以不是「两者并列」，而是一条推动另一条、再被另一条推回来。」。上一章把机械与化学写成互推；本章的产热与散热是一进一出两条账，先问失衡在哪一头。

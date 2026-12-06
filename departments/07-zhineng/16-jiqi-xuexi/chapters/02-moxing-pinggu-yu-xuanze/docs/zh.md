@@ -141,3 +141,4 @@ $$\mathbb{E}_D\big[(y-f_D(\mathbf{x}))^2\big]=\underbrace{\sigma^2}_{\text{å™ªå£
 
 
 
+

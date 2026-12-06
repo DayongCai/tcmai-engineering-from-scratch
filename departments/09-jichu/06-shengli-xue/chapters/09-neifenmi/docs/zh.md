@@ -343,3 +343,7 @@ cd /e/tcmai-engineering-from-scratch && node scripts/check_shengli_chapter.js 09
 - 底本：生理学。
 - 体例与校验：章节映射见本课 `chapters.json`，正文可逐条核对到 `chapters/<slug>/docs/zh.md`。
 - 开源说明：本资料为人类共同知识财产的整理与再表述，不等于原著；引用只为溯源，不代表任何个人或机构审阅、认可或背书。全篇不署个人姓名与职务。
+
+## 承接上一章
+
+上一章（`shenzang-paixie`）的核心判据之一是：「这里有个容易记错的加法：排泄 = 滤过 + 分泌，不含重吸收。」。上一章纠正了一个加法（排泄不含重吸收）；本章纠正另一类错：把「谁作用于谁」记成「多少」。
