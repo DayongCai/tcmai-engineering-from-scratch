@@ -303,7 +303,7 @@
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [中药学](departments/02-zhongyao/01-zhongyaoxue/) | 2 | Core | 90 | 14/14 | 0 | 145781 字 | ✅ |
 | 02 | [药用植物学](departments/02-zhongyao/02-yaoyong-zhiwu-xue/) | 2 | Core | 54 | 9/9 | 0 | 227166 字 | ✅ |
-| 03 | [方剂学](departments/02-zhongyao/03-fangjixue/) | 3 | Core | 90 | 15/15 | 0 | 435341 字 | ✅ |
+| 03 | [方剂学](departments/02-zhongyao/03-fangjixue/) | 3 | Core | 90 | 15/15 | 0 | 437035 字 | ✅ |
 | 04 | [中药资源学](departments/02-zhongyao/04-zhongyao-ziyuan-xue/) | 3 | Reference | 54 | 8/8 | 0 | 212306 字 | ✅ |
 | 05 | [中药鉴定学](departments/02-zhongyao/05-zhongyao-jianding-xue/) | 4 | Build | 72 | 10/10 | 0 | 186359 字 | ✅ |
 | 06 | [中药化学](departments/02-zhongyao/06-zhongyao-huaxue/) | 4 | Core | 90 | 12/12 | 0 | 233962 字 | ✅ |

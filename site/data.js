@@ -2942,7 +2942,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/02-zhongyao/03-fangjixue",
             "chaptersWritten": 24,
-            "words": 435341,
+            "words": 437035,
             "status": "wip",
             "layer": "source+rewrite",
             "source": "standards/materials/textbooks-batch/registry.json#方剂学",
