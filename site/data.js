@@ -7629,7 +7629,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/07-zhineng/16-jiqi-xuexi",
             "chaptersWritten": 16,
-            "words": 101647,
+            "words": 101848,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#机器学习",
