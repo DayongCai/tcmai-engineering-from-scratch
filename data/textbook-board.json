@@ -45,7 +45,7 @@
     "chapters": 2454,
     "hanzi": 38182323,
     "nonWs": 46808314,
-    "metaWords": 35835662,
+    "metaWords": 35837356,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -3208,7 +3208,7 @@
             "hanzi": 437035,
             "nonWs": 535295,
             "metaChapters": 24,
-            "metaWords": 435341,
+            "metaWords": 437035,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -3235,7 +3235,9 @@
             "depth": 2,
             "order": 4
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "02-zhongyao",
@@ -4291,7 +4293,7 @@
             "hanzi": 437035,
             "nonWs": 535295,
             "metaChapters": 24,
-            "metaWords": 435341,
+            "metaWords": 437035,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -4318,7 +4320,9 @@
             "depth": 2,
             "order": 4
           },
-          "flags": []
+          "flags": [
+            "registry-meta-chars"
+          ]
         },
         {
           "dept": "02-zhongyao",
@@ -23538,6 +23542,14 @@
         "registry-meta-chars"
       ],
       "detail": "源表 216,378 字 → meta 227,166 字（+10,788）"
+    },
+    {
+      "slug": "02-zhongyao/03-fangjixue",
+      "title": "方剂学",
+      "flags": [
+        "registry-meta-chars"
+      ],
+      "detail": "源表 435,341 字 → meta 437,035 字（+1,694）"
     },
     {
       "slug": "02-zhongyao/04-zhongyao-ziyuan-xue",

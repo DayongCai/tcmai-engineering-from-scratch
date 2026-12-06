@@ -238,33 +238,12 @@
     },
     {
       "subject": "02-zhongyao/03-fangjixue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 15,
       "total": 24,
-      "covered": 4,
-      "uncovered": [
-        4,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24
-      ],
-      "unmapped": 12
+      "covered": 24,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
@@ -1278,15 +1257,12 @@
     },
     {
       "subject": "09-jichu/06-shengli-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 11,
       "total": 11,
-      "covered": 9,
-      "uncovered": [
-        10,
-        11
-      ],
-      "unmapped": 2
+      "covered": 11,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "09-jichu/07-shenghua-xue",

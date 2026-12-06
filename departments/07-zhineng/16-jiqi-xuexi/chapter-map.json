@@ -12,6 +12,7 @@
       "chapter": "01-xulun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2799,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-moxing-pinggu-yu-xuanze",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3163,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-xianxing-moxing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2858,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-juece-shu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2770,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-shenjing-wangluo",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2825,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-zhichi-xiangliang-ji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2790,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-beiyesi-fenleiqiu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3075,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-jicheng-xuexi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2838,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-julei",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2796,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-jiangwei-yu-duliang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2801,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-tezheng-xuanze-yu-xishu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2931,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-jisuan-xuexi-lilun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3008,
       "citation": ""
     },
@@ -96,6 +108,7 @@
       "chapter": "13-banyou-jian-xuexi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3113,
       "citation": ""
     },
@@ -103,6 +116,7 @@
       "chapter": "14-gailv-tu-moxing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2832,
       "citation": ""
     },
@@ -110,6 +124,7 @@
       "chapter": "15-guize-xuexi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2982,
       "citation": ""
     },
@@ -117,6 +132,7 @@
       "chapter": "16-qianghua-xuexi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3105,
       "citation": ""
     }

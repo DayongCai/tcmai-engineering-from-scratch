@@ -12,6 +12,7 @@
       "chapter": "01-xuepai-xingcheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3171,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-liuwansu-huore",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3550,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-zhangcongzheng-gongxie",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3250,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-ligao-piwei",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3280,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-zhuzhenheng-ziyin",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3370,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-zhangjingyue-wenbu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3641,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-yetianshi-wenbing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3573,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-duibi-jiegouhua",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3539,
       "citation": ""
     }

@@ -12,6 +12,7 @@
       "chapter": "01-shoufa-jichu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3629,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-zhenggu-bafa",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3715,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-ruanzuzhi-shoufa",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2960,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-zhenggu-shoufa",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3134,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-jingjian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3244,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-yaotui",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3124,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-guanjie-songdong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2946,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-xiaoer-shoufa",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2983,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-fengxian-jinji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3187,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-pingjia",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2918,
       "citation": ""
     }

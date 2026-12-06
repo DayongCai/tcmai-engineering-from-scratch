@@ -12,6 +12,7 @@
       "chapter": "01-shechuanchuang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3289,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-shichuang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3423,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-yinzhen",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3312,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-baipi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3505,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-youfeng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3735,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-fenci",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3758,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-jiuzhabi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3629,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-yaodu-jiechuang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4170,
       "citation": ""
     }

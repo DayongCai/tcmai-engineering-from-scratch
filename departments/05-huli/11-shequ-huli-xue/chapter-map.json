@@ -12,6 +12,7 @@
       "chapter": "01-duixiang-moshi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3150,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-fangshi-dangan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3014,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-manxing-guanli",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2954,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-chuanran-yimiao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2964,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-laonian-zhaohu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2952,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-jiankang-jiaoyu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2971,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-weisheng-xinxihua",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2943,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-zhiliang-kejixing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2947,
       "citation": ""
     }

@@ -12,6 +12,7 @@
       "chapter": "01-introduction",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9266,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-pharmacodynamics",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9839,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-pharmacokinetics",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 10454,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-factors-affecting-drug-response",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 11235,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-autonomic-nervous-system-overview",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 11555,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-cholinergic-agonists",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8534,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-organophosphates-and-cholinesterase-reactivating-agents",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8551,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-cholinergic-antagonists",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9638,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-adrenergic-agonists",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 7877,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-adrenergic-antagonists",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9109,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-local-anesthetics",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8658,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-general-anesthetics",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8402,
       "citation": ""
     },
@@ -96,6 +108,7 @@
       "chapter": "13-sedative-hypnotics",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8070,
       "citation": ""
     },
@@ -103,6 +116,7 @@
       "chapter": "14-antiepileptic-and-anticonvulsant-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8969,
       "citation": ""
     },
@@ -110,6 +124,7 @@
       "chapter": "15-antipsychotic-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 7813,
       "citation": ""
     },
@@ -117,6 +132,7 @@
       "chapter": "16-drugs-for-neurodegenerative-diseases",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8277,
       "citation": ""
     },
@@ -124,6 +140,7 @@
       "chapter": "17-antipyretic-analgesic-and-anti-inflammatory-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 10304,
       "citation": ""
     },
@@ -131,6 +148,7 @@
       "chapter": "18-opioid-analgesics",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9758,
       "citation": ""
     },
@@ -138,6 +156,7 @@
       "chapter": "19-central-nervous-system-stimulants",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 10111,
       "citation": ""
     },
@@ -145,6 +164,7 @@
       "chapter": "20-histamine-and-antihistamines",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9017,
       "citation": ""
     },
@@ -152,6 +172,7 @@
       "chapter": "21-other-autacoid-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9759,
       "citation": ""
     },
@@ -159,6 +180,7 @@
       "chapter": "22-drugs-acting-on-cardiovascular-ion-channels",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9136,
       "citation": ""
     },
@@ -166,6 +188,7 @@
       "chapter": "23-drugs-for-chronic-heart-failure",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 10024,
       "citation": ""
     },
@@ -173,6 +196,7 @@
       "chapter": "24-antihypertensive-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 11576,
       "citation": ""
     },
@@ -180,6 +204,7 @@
       "chapter": "25-antianginal-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 7896,
       "citation": ""
     },
@@ -187,6 +212,7 @@
       "chapter": "26-antiarrhythmic-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8591,
       "citation": ""
     },
@@ -194,6 +220,7 @@
       "chapter": "27-antiatherosclerotic-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9130,
       "citation": ""
     },
@@ -201,6 +228,7 @@
       "chapter": "28-diuretics-and-dehydrating-agents",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8505,
       "citation": ""
     },
@@ -208,6 +236,7 @@
       "chapter": "29-gastrointestinal-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9425,
       "citation": ""
     },
@@ -215,6 +244,7 @@
       "chapter": "30-respiratory-system-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 7520,
       "citation": ""
     },
@@ -222,6 +252,7 @@
       "chapter": "31-uterine-stimulants",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 7962,
       "citation": ""
     },
@@ -229,6 +260,7 @@
       "chapter": "32-antianemic-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 7689,
       "citation": ""
     },
@@ -236,6 +268,7 @@
       "chapter": "33-drugs-affecting-coagulation",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 7831,
       "citation": ""
     },
@@ -243,6 +276,7 @@
       "chapter": "34-adrenocortical-hormones",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9525,
       "citation": ""
     },
@@ -250,6 +284,7 @@
       "chapter": "35-thyroid-hormones-and-antithyroid-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 10462,
       "citation": ""
     },
@@ -257,6 +292,7 @@
       "chapter": "36-antihyperglycemic-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 11106,
       "citation": ""
     },
@@ -264,6 +300,7 @@
       "chapter": "37-sex-hormones-and-contraceptives",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 11641,
       "citation": ""
     },
@@ -271,6 +308,7 @@
       "chapter": "38-antimicrobial-drugs-overview",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 11832,
       "citation": ""
     },
@@ -278,6 +316,7 @@
       "chapter": "39-synthetic-antibacterial-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 11908,
       "citation": ""
     },
@@ -285,6 +324,7 @@
       "chapter": "40-beta-lactam-antibiotics",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9075,
       "citation": ""
     },
@@ -292,6 +332,7 @@
       "chapter": "41-macrolides-lincosamides-and-polypeptide-antibiotics",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8337,
       "citation": ""
     },
@@ -299,6 +340,7 @@
       "chapter": "42-aminoglycoside-antibiotics",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9354,
       "citation": ""
     },
@@ -306,6 +348,7 @@
       "chapter": "43-tetracyclines-and-chloramphenicol",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 9774,
       "citation": ""
     },
@@ -313,6 +356,7 @@
       "chapter": "44-antifungal-and-antiviral-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 11602,
       "citation": ""
     },
@@ -320,6 +364,7 @@
       "chapter": "45-antituberculosis-and-antileprosy-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8241,
       "citation": ""
     },
@@ -327,6 +372,7 @@
       "chapter": "46-antiparasitic-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 8801,
       "citation": ""
     },
@@ -334,6 +380,7 @@
       "chapter": "47-anticancer-drugs",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 10655,
       "citation": ""
     },
@@ -341,6 +388,7 @@
       "chapter": "48-immunosuppressants",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 10940,
       "citation": ""
     },
@@ -348,6 +396,7 @@
       "chapter": "49-immunostimulants",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 11377,
       "citation": ""
     }

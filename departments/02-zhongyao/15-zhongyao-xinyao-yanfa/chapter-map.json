@@ -12,6 +12,7 @@
       "chapter": "01-lujing-zhiku",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3574,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-gacp-yaocai",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3529,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-gmp-shengchan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3268,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-zhiliang-biaozhiwu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3318,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-wuranwu-canyu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3342,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-shangshi-jiankong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3035,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-zhuce-ziliao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3165,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-chanye-jiaofu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3495,
       "citation": ""
     }

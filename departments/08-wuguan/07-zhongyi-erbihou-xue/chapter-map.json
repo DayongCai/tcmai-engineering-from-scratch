@@ -12,6 +12,7 @@
       "chapter": "01-zangfu-jingluo",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3144,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-erbing-tiaoming",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3054,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-bibing-biyuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2898,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-yanhou-bing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2733,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-sangyin-shengdai",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2741,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-bianyingxing-biyan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2927,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-zhongeryan-gumo",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2808,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-waizhi-xuewei",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2935,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-neijing-shuhou",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2804,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-liangbiao-pingjia",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3073,
       "citation": ""
     }

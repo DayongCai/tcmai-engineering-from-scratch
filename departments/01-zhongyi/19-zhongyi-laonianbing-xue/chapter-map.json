@@ -12,6 +12,7 @@
       "chapter": "01-xulun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3022,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-fazhan-jianshi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3049,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-shengli-bingli-tedian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3094,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-bingyin-bingji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3028,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-zhenfa-bianzheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3060,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-zhiliao-yuanze-tiaohu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3065,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-changjian-zhengzhuang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3022,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-xinnao-xueguan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2957,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-feixi-bingzheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3001,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-piwei-gandan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2946,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-shenxi-guguanjie",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3031,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-duobing-gongcun-zhihui-yanglao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3041,
       "citation": ""
     }

@@ -12,6 +12,7 @@
       "chapter": "01-g1",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3152,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-g2",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2981,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-g3",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2903,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-g4",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2887,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-g5",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2846,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-g6",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2800,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-g7",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2934,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-g8",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2940,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-g9",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3091,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-g10",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2921,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-g11",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2848,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-g12",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2794,
       "citation": ""
     },
@@ -96,6 +108,7 @@
       "chapter": "13-g13",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2816,
       "citation": ""
     },
@@ -103,6 +116,7 @@
       "chapter": "14-g14",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2746,
       "citation": ""
     },
@@ -110,6 +124,7 @@
       "chapter": "15-g15",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2844,
       "citation": ""
     },
@@ -117,6 +132,7 @@
       "chapter": "16-g16",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2774,
       "citation": ""
     },
@@ -124,6 +140,7 @@
       "chapter": "17-g17",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2734,
       "citation": ""
     },
@@ -131,6 +148,7 @@
       "chapter": "18-g18",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2814,
       "citation": ""
     }

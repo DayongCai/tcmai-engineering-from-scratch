@@ -15748,7 +15748,7 @@
       "n": 7,
       "slug": "guse-anshen",
       "title": "第 7 章 · 固涩剂与安神剂：收与镇，两道相反的闸门",
-      "hanzi": 3693,
+      "hanzi": 3707,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/07-guse-anshen/code/main.js",
@@ -15761,7 +15761,7 @@
           "gate": "node --test departments/02-zhongyao/03-fangjixue/chapters/07-guse-anshen/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 36,
+          "sharedTerms": 37,
           "sharedNumbers": 4,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -15797,7 +15797,7 @@
       "n": 8,
       "slug": "liqi-lixue",
       "title": "第 8 章 · 理气剂与理血剂：气为血帅，血为气母",
-      "hanzi": 3197,
+      "hanzi": 3211,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/08-liqi-lixue/code/main.js",
@@ -15810,7 +15810,7 @@
           "gate": "node --test departments/02-zhongyao/03-fangjixue/chapters/08-liqi-lixue/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 33,
+          "sharedTerms": 34,
           "sharedNumbers": 5,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -15846,7 +15846,7 @@
       "n": 9,
       "slug": "zhifeng-zhizao",
       "title": "第 9 章 · 治风剂与治燥剂：外邪与内伤的两条线",
-      "hanzi": 4149,
+      "hanzi": 4163,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/09-zhifeng-zhizao/code/main.js",
@@ -15859,7 +15859,7 @@
           "gate": "node --test departments/02-zhongyao/03-fangjixue/chapters/09-zhifeng-zhizao/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 40,
+          "sharedTerms": 41,
           "sharedNumbers": 5,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -94833,7 +94833,7 @@
         },
         "testText": {
           "sharedTerms": 35,
-          "sharedNumbers": 8,
+          "sharedNumbers": 5,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -94935,7 +94935,7 @@
         },
         "testText": {
           "sharedTerms": 33,
-          "sharedNumbers": 8,
+          "sharedNumbers": 7,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -94986,7 +94986,7 @@
         },
         "testText": {
           "sharedTerms": 48,
-          "sharedNumbers": 7,
+          "sharedNumbers": 5,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -95037,7 +95037,7 @@
         },
         "testText": {
           "sharedTerms": 62,
-          "sharedNumbers": 9,
+          "sharedNumbers": 7,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {

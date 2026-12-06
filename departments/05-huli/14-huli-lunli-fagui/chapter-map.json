@@ -12,6 +12,7 @@
       "chapter": "01-yuanze-kunjing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3427,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-zhiqing-tongyi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3374,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-yinsi-xinxi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3138,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-chacuo-faze",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3258,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-anning-shengming",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3205,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-fagui-zhifan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3258,
       "citation": ""
     }

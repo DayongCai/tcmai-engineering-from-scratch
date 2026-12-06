@@ -12,6 +12,7 @@
       "chapter": "01-xulun-jichu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3121,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-xibao-zuzhi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2977,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-gen-jing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2993,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-ye",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3001,
       "citation": ""
     },
@@ -46,6 +50,7 @@
         5
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3429,
       "citation": "教材·第5章·5.1.1–5.3.1（花、果实与种子）；本章只标「第X章·X.Y.Z」，不引页码。"
     },
@@ -61,6 +66,7 @@
         7
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3567,
       "citation": "教材·第6章·6.1.1–6.3.1 与 第7章·7.1.1–7.3.1（分类等级与命名法规、分类方法与分类证据、植物界的分门、药用植物的主要类群、分类学方法的应用；藻类、菌类、地衣）。本章只标「第X章·X.Y.Z」，不引页码。"
     },
@@ -78,6 +84,7 @@
         9
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3564,
       "citation": "教材·第8章·8.1.1–8.2.3（苔藓的特征与分类、药用苔藓、蕨类的主要特征、分类与药用、资源与保护）与 第9章·9.1.1–9.2.2（裸子植物的主要特征、分类类群、重要科属与药用植物、药材的鉴别与利用）。本章只标「第X章·X.Y.Z」，不引页码。"
     },
@@ -97,6 +104,7 @@
         11
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3568,
       "citation": "教材·第10章·10.1.1–10.3.1 与 第11章·11.1.1–11.2.2（被子植物的主要特征、系统演化与分类系统、各科特征与药用植物、伞形科、合瓣花类与单子叶植物各科）。本章只标「第X章·X.Y.Z」，不引页码。"
     },
@@ -117,6 +125,7 @@
         12
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3570,
       "citation": "教材·第12章·12.1.1–12.4.1（资源调查方法、地理分布与道地药材、引种驯化与规范化栽培、采收加工与贮藏、濒危现状与保护措施、相关法规与国际公约、分子鉴定技术）。本章只标「第X章·X.Y.Z」，不引页码。"
     }

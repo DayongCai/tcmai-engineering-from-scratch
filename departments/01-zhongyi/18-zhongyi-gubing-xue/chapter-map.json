@@ -12,6 +12,7 @@
       "chapter": "01-gaishu-yuanliu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2991,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-fenlei-bingyin-bingji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3064,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-linchuang-zhencha",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3001,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-zhiliao-fangfa",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3061,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-huaxing-guisuiyan-guanjieyan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3039,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-gu-guanjie-jiehe",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2955,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-gu-zhongliu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2942,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-gu-daixie",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2981,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-gu-quexue-xingsi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3040,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-tuixing-mianyixing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3021,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-gu-jixing-ruangu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3122,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-kangfu-shuzihua",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2952,
       "citation": ""
     }

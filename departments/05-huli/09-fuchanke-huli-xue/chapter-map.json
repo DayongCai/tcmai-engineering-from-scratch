@@ -12,6 +12,7 @@
       "chapter": "01-gaishu-moshi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3642,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-pinggu-zhidao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3132,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-renshen-qi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3032,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-fenmian-qi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3179,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-chanru-qi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3151,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-gaowei-renshen",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3031,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-fenmian-bingfazheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3015,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-xinshenger-weichan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3059,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-chanke-shoushu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3049,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-fuke-jibing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2962,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-fuke-zhongliu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3106,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-fuke-shoushu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3007,
       "citation": ""
     },
@@ -96,6 +108,7 @@
       "chapter": "13-shengzhi-neifenmi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3004,
       "citation": ""
     },
@@ -103,6 +116,7 @@
       "chapter": "14-jihua-shengzhi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2956,
       "citation": ""
     },
@@ -110,6 +124,7 @@
       "chapter": "15-funv-baojian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3022,
       "citation": ""
     },
@@ -117,6 +132,7 @@
       "chapter": "16-zhiliang-pingtai",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3053,
       "citation": ""
     }

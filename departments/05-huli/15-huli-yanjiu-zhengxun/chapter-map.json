@@ -12,6 +12,7 @@
       "chapter": "01-xuanti-wentihua",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3501,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-liangxing-sheji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3541,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-zhixing-fangtan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3381,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-liangbiao-xinxiao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3326,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-xunzheng-fenji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3266,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-jiansuo-xitong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3181,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-zhuanhua-shijian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3105,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-lunli-shencha",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3580,
       "citation": ""
     }

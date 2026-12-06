@@ -12,6 +12,7 @@
       "chapter": "01-fanchou-lun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3147,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-qi-dao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3012,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-yinyang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2960,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-wuxing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2942,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-tianren",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2984,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-xingshen",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2945,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-changbian-quanheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2967,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-jiegouhua",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2949,
       "citation": ""
     }

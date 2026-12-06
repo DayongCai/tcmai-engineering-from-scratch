@@ -12,6 +12,7 @@
       "chapter": "01-jiben-yuanze",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3099,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-sishi-yangsheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2975,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-yinshi-tizhi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2969,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-qingzhi-yangsheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2956,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-yundong-gongfa",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3002,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-qiju-shuimian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2993,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-zhiweibing-jiankang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2991,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-xiaoguo-celiang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2967,
       "citation": ""
     }

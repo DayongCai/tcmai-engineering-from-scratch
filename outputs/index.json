@@ -8086,14 +8086,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/01-fangfa-ducong/outputs/prompt-fangfa-ducong.md",
                   "title": "方剂与治法：方从法出 · 提示词",
                   "description": null,
-                  "chars": 962
+                  "chars": 985
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/01-fangfa-ducong/outputs/skill-fangfa-ducong.md",
                   "title": "方剂与治法：方从法出",
                   "description": "方剂与治法：方从法出——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
-                  "chars": 870
+                  "chars": 889
                 }
               ]
             },
@@ -8106,14 +8106,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/02-junchen-zuoshi/outputs/prompt-junchen-zuoshi.md",
                   "title": "君臣佐使：组方的角色结构 · 提示词",
                   "description": null,
-                  "chars": 948
+                  "chars": 969
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/02-junchen-zuoshi/outputs/skill-junchen-zuoshi.md",
                   "title": "君臣佐使：组方的角色结构",
                   "description": "君臣佐使：组方的角色结构——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
-                  "chars": 855
+                  "chars": 872
                 }
               ]
             },
@@ -8126,14 +8126,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/03-jiebiaoji/outputs/prompt-jiebiaoji.md",
                   "title": "解表剂：辛温与辛凉的分野 · 提示词",
                   "description": null,
-                  "chars": 1044
+                  "chars": 1065
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/03-jiebiaoji/outputs/skill-jiebiaoji.md",
                   "title": "解表剂：辛温与辛凉的分野",
                   "description": "解表剂：辛温与辛凉的分野——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
-                  "chars": 946
+                  "chars": 963
                 }
               ]
             },
@@ -8146,14 +8146,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/04-xiexia-hejie/outputs/prompt-xiexia-hejie.md",
                   "title": "泻下剂与和解剂：下与和，方向相反的两个「通」 · 提示词",
                   "description": null,
-                  "chars": 1218
+                  "chars": 1241
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/04-xiexia-hejie/outputs/skill-xiexia-hejie.md",
                   "title": "泻下剂与和解剂：下与和，方向相反的两个「通」",
                   "description": "泻下剂与和解剂：下与和，方向相反的两个「通」——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据",
-                  "chars": 1113
+                  "chars": 1132
                 }
               ]
             },
@@ -8166,14 +8166,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/05-qingre-qushu/outputs/prompt-qingre-qushu.md",
                   "title": "清热剂与祛暑剂：热在哪一层 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 974
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/05-qingre-qushu/outputs/skill-qingre-qushu.md",
                   "title": "清热剂与祛暑剂：热在哪一层",
                   "description": "清热剂与祛暑剂：热在哪一层——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据",
-                  "chars": 855
+                  "chars": 874
                 }
               ]
             },
@@ -8186,14 +8186,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/prompt-wenli-buyi.md",
                   "title": "温里剂与补益剂：温与补，只差一味 · 提示词",
                   "description": null,
-                  "chars": 976
+                  "chars": 1001
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/skill-wenli-buyi.md",
                   "title": "温里剂与补益剂：温与补，只差一味",
                   "description": "温里剂与补益剂：温与补，只差一味——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据",
-                  "chars": 875
+                  "chars": 896
                 }
               ]
             },
@@ -8206,14 +8206,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/07-guse-anshen/outputs/prompt-guse-anshen.md",
                   "title": "固涩剂与安神剂：收与镇，两道相反的闸门 · 提示词",
                   "description": null,
-                  "chars": 1207
+                  "chars": 1232
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/07-guse-anshen/outputs/skill-guse-anshen.md",
                   "title": "固涩剂与安神剂：收与镇，两道相反的闸门",
                   "description": "固涩剂与安神剂：收与镇，两道相反的闸门——按「规模：27,100 字怎么摊到九首方 → 六段模板：九首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据",
-                  "chars": 1104
+                  "chars": 1125
                 }
               ]
             },
@@ -8226,14 +8226,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/08-liqi-lixue/outputs/prompt-liqi-lixue.md",
                   "title": "理气剂与理血剂：气为血帅，血为气母 · 提示词",
                   "description": null,
-                  "chars": 1073
+                  "chars": 1098
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/08-liqi-lixue/outputs/skill-liqi-lixue.md",
                   "title": "理气剂与理血剂：气为血帅，血为气母",
                   "description": "理气剂与理血剂：气为血帅，血为气母——按「规模：34,084 字，大在方数不在难度 → 六段/方：十六首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据",
-                  "chars": 971
+                  "chars": 992
                 }
               ]
             },
@@ -8246,14 +8246,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/09-zhifeng-zhizao/outputs/prompt-zhifeng-zhizao.md",
                   "title": "治风剂与治燥剂：外邪与内伤的两条线 · 提示词",
                   "description": null,
-                  "chars": 1093
+                  "chars": 1118
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/09-zhifeng-zhizao/outputs/skill-zhifeng-zhizao.md",
                   "title": "治风剂与治燥剂：外邪与内伤的两条线",
                   "description": "治风剂与治燥剂：外邪与内伤的两条线——按「规模：27,766 字，两章每方字数几乎相同 → 六段/方：十一首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据",
-                  "chars": 995
+                  "chars": 1016
                 }
               ]
             },
@@ -8266,14 +8266,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/10-qushi-qutan/outputs/prompt-qushi-qutan.md",
                   "title": "祛湿剂与祛痰剂：湿与痰是两条路，不是两级 · 提示词",
                   "description": null,
-                  "chars": 1003
+                  "chars": 1028
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/10-qushi-qutan/outputs/skill-qushi-qutan.md",
                   "title": "祛湿剂与祛痰剂：湿与痰是两条路，不是两级",
                   "description": "祛湿剂与祛痰剂：湿与痰是两条路，不是两级——按「学习目标 → 正文一：教材给的十六首方是骨架 → 正文二：痰的四种，由一味半夏串起来 → 正文三：数据看见的重叠与留白」走一遍本章判据",
-                  "chars": 898
+                  "chars": 919
                 }
               ]
             },
@@ -8286,14 +8286,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/11-xiaoshi-quchong/outputs/prompt-xiaoshi-quchong.md",
                   "title": "消食、驱虫、涌吐：三种\"去邪\"的力度与风险 · 提示词",
                   "description": null,
-                  "chars": 892
+                  "chars": 917
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/11-xiaoshi-quchong/outputs/skill-xiaoshi-quchong.md",
                   "title": "消食、驱虫、涌吐：三种\"去邪\"的力度与风险",
                   "description": "消食、驱虫、涌吐：三种\"去邪\"的力度与风险——按「学习目标 → 正文一：五方四节，13,358 字的全部家当 → 正文二：消食的两型，分界在\"脾虚不虚\" → 正文三：驱虫与涌吐，两端的风险」走一遍本章判据",
-                  "chars": 790
+                  "chars": 811
                 }
               ]
             },
@@ -8306,14 +8306,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/12-peiwu-gongxian/outputs/prompt-peiwu-gongxian.md",
                   "title": "方剂配伍的数据化：药物共现网络 · 提示词",
                   "description": null,
-                  "chars": 1124
+                  "chars": 1144
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/12-peiwu-gongxian/outputs/skill-peiwu-gongxian.md",
                   "title": "方剂配伍的数据化：药物共现网络",
                   "description": "方剂配伍的数据化：药物共现网络——按「学习目标 → 正文一：836 不是\"821 加 15\"，是五处缺陷被修好了 → 正文二：一张图能说什么 → 正文三：八法的边界与未修完的那一层」走一遍本章判据",
-                  "chars": 1027
+                  "chars": 1043
                 }
               ]
             },
@@ -8326,14 +8326,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/13-jixing-jianfu/outputs/prompt-jixing-jianfu.md",
                   "title": "剂型与煎服法：方剂的物理形态 · 提示词",
                   "description": null,
-                  "chars": 1162
+                  "chars": 1183
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/13-jixing-jianfu/outputs/skill-jixing-jianfu.md",
                   "title": "剂型与煎服法：方剂的物理形态",
                   "description": "剂型与煎服法：方剂的物理形态——按「学习目标 → 正文一：剂型不是包装，是释药速度 → 正文二：114 首的剂型分布，与\"名不副实\"的六首 → 正文三：剂型谱的残缺，与剂量的口径」走一遍本章判据",
-                  "chars": 1065
+                  "chars": 1082
                 }
               ]
             },
@@ -8346,14 +8346,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/14-biaoli-yongyang/outputs/prompt-biaoli-yongyang.md",
                   "title": "表里双解与治痈疡：六首方的两个方向 · 提示词",
                   "description": null,
-                  "chars": 1263
+                  "chars": 1288
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/14-biaoli-yongyang/outputs/skill-biaoli-yongyang.md",
                   "title": "表里双解与治痈疡：六首方的两个方向",
                   "description": "表里双解与治痈疡：六首方的两个方向——按「学习目标 → 正文一：两章为什么合成一章——先看结构，再看方 → 正文二：表里双解——同一首方里，汗与下凭什么共存 → 正文三：数据层能说与不能说」走一遍本章判据",
-                  "chars": 1165
+                  "chars": 1186
                 }
               ]
             },
@@ -8366,14 +8366,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/15-fangzheng-ai/outputs/prompt-fangzheng-ai.md",
                   "title": "方证对应与 AI：第24章的四个层次 · 提示词",
                   "description": null,
-                  "chars": 1355
+                  "chars": 1377
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/15-fangzheng-ai/outputs/skill-fangzheng-ai.md",
                   "title": "方证对应与 AI：第24章的四个层次",
                   "description": "方证对应与 AI：第24章的四个层次——按「学习目标 → 正文一：24.1 抓主症定主方——先量「一个主症圈多大」 → 正文二：三层推导——图谱、评价、平台 → 运行与验证」走一遍本章判据",
-                  "chars": 1254
+                  "chars": 1272
                 }
               ]
             }
@@ -64145,7 +64145,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 962
+      "chars": 985
     },
     {
       "dept": "中药系",
@@ -64160,7 +64160,7 @@
       "name": "fangfa-ducong",
       "description": "方剂与治法：方从法出——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 870
+      "chars": 889
     },
     {
       "dept": "中药系",
@@ -64175,7 +64175,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 948
+      "chars": 969
     },
     {
       "dept": "中药系",
@@ -64190,7 +64190,7 @@
       "name": "junchen-zuoshi",
       "description": "君臣佐使：组方的角色结构——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 855
+      "chars": 872
     },
     {
       "dept": "中药系",
@@ -64205,7 +64205,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1044
+      "chars": 1065
     },
     {
       "dept": "中药系",
@@ -64220,7 +64220,7 @@
       "name": "jiebiaoji",
       "description": "解表剂：辛温与辛凉的分野——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 946
+      "chars": 963
     },
     {
       "dept": "中药系",
@@ -64235,7 +64235,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1218
+      "chars": 1241
     },
     {
       "dept": "中药系",
@@ -64250,7 +64250,7 @@
       "name": "xiexia-hejie",
       "description": "泻下剂与和解剂：下与和，方向相反的两个「通」——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1113
+      "chars": 1132
     },
     {
       "dept": "中药系",
@@ -64265,7 +64265,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 951
+      "chars": 974
     },
     {
       "dept": "中药系",
@@ -64280,7 +64280,7 @@
       "name": "qingre-qushu",
       "description": "清热剂与祛暑剂：热在哪一层——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 855
+      "chars": 874
     },
     {
       "dept": "中药系",
@@ -64295,7 +64295,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 976
+      "chars": 1001
     },
     {
       "dept": "中药系",
@@ -64310,7 +64310,7 @@
       "name": "wenli-buyi",
       "description": "温里剂与补益剂：温与补，只差一味——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 875
+      "chars": 896
     },
     {
       "dept": "中药系",
@@ -64325,7 +64325,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1207
+      "chars": 1232
     },
     {
       "dept": "中药系",
@@ -64340,7 +64340,7 @@
       "name": "guse-anshen",
       "description": "固涩剂与安神剂：收与镇，两道相反的闸门——按「规模：27,100 字怎么摊到九首方 → 六段模板：九首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1104
+      "chars": 1125
     },
     {
       "dept": "中药系",
@@ -64355,7 +64355,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1073
+      "chars": 1098
     },
     {
       "dept": "中药系",
@@ -64370,7 +64370,7 @@
       "name": "liqi-lixue",
       "description": "理气剂与理血剂：气为血帅，血为气母——按「规模：34,084 字，大在方数不在难度 → 六段/方：十六首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 971
+      "chars": 992
     },
     {
       "dept": "中药系",
@@ -64385,7 +64385,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1093
+      "chars": 1118
     },
     {
       "dept": "中药系",
@@ -64400,7 +64400,7 @@
       "name": "zhifeng-zhizao",
       "description": "治风剂与治燥剂：外邪与内伤的两条线——按「规模：27,766 字，两章每方字数几乎相同 → 六段/方：十一首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 995
+      "chars": 1016
     },
     {
       "dept": "中药系",
@@ -64415,7 +64415,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1003
+      "chars": 1028
     },
     {
       "dept": "中药系",
@@ -64430,7 +64430,7 @@
       "name": "qushi-qutan",
       "description": "祛湿剂与祛痰剂：湿与痰是两条路，不是两级——按「学习目标 → 正文一：教材给的十六首方是骨架 → 正文二：痰的四种，由一味半夏串起来 → 正文三：数据看见的重叠与留白」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 898
+      "chars": 919
     },
     {
       "dept": "中药系",
@@ -64445,7 +64445,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 892
+      "chars": 917
     },
     {
       "dept": "中药系",
@@ -64460,7 +64460,7 @@
       "name": "xiaoshi-quchong",
       "description": "消食、驱虫、涌吐：三种\"去邪\"的力度与风险——按「学习目标 → 正文一：五方四节，13,358 字的全部家当 → 正文二：消食的两型，分界在\"脾虚不虚\" → 正文三：驱虫与涌吐，两端的风险」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 790
+      "chars": 811
     },
     {
       "dept": "中药系",
@@ -64475,7 +64475,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1124
+      "chars": 1144
     },
     {
       "dept": "中药系",
@@ -64490,7 +64490,7 @@
       "name": "peiwu-gongxian",
       "description": "方剂配伍的数据化：药物共现网络——按「学习目标 → 正文一：836 不是\"821 加 15\"，是五处缺陷被修好了 → 正文二：一张图能说什么 → 正文三：八法的边界与未修完的那一层」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1027
+      "chars": 1043
     },
     {
       "dept": "中药系",
@@ -64505,7 +64505,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1162
+      "chars": 1183
     },
     {
       "dept": "中药系",
@@ -64520,7 +64520,7 @@
       "name": "jixing-jianfu",
       "description": "剂型与煎服法：方剂的物理形态——按「学习目标 → 正文一：剂型不是包装，是释药速度 → 正文二：114 首的剂型分布，与\"名不副实\"的六首 → 正文三：剂型谱的残缺，与剂量的口径」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1065
+      "chars": 1082
     },
     {
       "dept": "中药系",
@@ -64535,7 +64535,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1263
+      "chars": 1288
     },
     {
       "dept": "中药系",
@@ -64550,7 +64550,7 @@
       "name": "biaoli-yongyang",
       "description": "表里双解与治痈疡：六首方的两个方向——按「学习目标 → 正文一：两章为什么合成一章——先看结构，再看方 → 正文二：表里双解——同一首方里，汗与下凭什么共存 → 正文三：数据层能说与不能说」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1165
+      "chars": 1186
     },
     {
       "dept": "中药系",
@@ -64565,7 +64565,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1355
+      "chars": 1377
     },
     {
       "dept": "中药系",
@@ -64580,7 +64580,7 @@
       "name": "fangzheng-ai",
       "description": "方证对应与 AI：第24章的四个层次——按「学习目标 → 正文一：24.1 抓主症定主方——先量「一个主症圈多大」 → 正文二：三层推导——图谱、评价、平台 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1254
+      "chars": 1272
     },
     {
       "dept": "中药系",

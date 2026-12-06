@@ -12,6 +12,7 @@
       "chapter": "01-wulun-bakuo",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2988,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-sizhen-shili",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2681,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-waizhang-yanbing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2703,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-neizhang-yanbing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2831,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-jinshi-pilao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2703,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-ganyan-jianbanxian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2721,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-qingguangyan-shishenjing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2702,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-dichuxue-tangwang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2712,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-waizhi-yonganquan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2820,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-liaoxiao-suifang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2683,
       "citation": ""
     }

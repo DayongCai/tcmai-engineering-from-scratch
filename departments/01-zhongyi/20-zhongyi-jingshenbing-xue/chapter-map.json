@@ -12,6 +12,7 @@
       "chapter": "01-xulun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3157,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-lilun-jichu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2973,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-bingyin-bingji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3073,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-zhenduan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3223,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-zhiliao-yuanze",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3181,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-dianzheng-kuangzheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3080,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-yubing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3249,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-bumian-jiaolv",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3255,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-xianzheng-fazuoxing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3195,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-chidai-zhanwang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3643,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-qita-zhangai",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3561,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-jiehe-kangfu-shuzihua",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3641,
       "citation": ""
     }

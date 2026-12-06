@@ -12,6 +12,7 @@
       "chapter": "01-gaishu-gongjushu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3429,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-hanzi-cihui",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3184,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-yufa",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3211,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-duanju-jinyi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3423,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-zhuanji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3134,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-yijing-yilun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3173,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-xuwen-yian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3571,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-shuzi-renwen",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3037,
       "citation": ""
     }

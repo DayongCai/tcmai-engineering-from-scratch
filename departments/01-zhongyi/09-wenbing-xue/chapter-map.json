@@ -12,6 +12,7 @@
       "chapter": "01-wenbing-fanwei",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3551,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-weiqi-yingxue",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3797,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-sanjiao-bianzheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3979,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-fengwen-chunwen",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3474,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-shuwen-shiwen",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4015,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-qiuzzao-fushu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3601,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-wenbing-shezhen",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3394,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-qingre-yangyin",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3907,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-tiaobian-fangji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3313,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-yibing-gongwei",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3803,
       "citation": ""
     }

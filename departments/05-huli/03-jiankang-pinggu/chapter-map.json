@@ -12,6 +12,7 @@
       "chapter": "01-sishiying-kuangjia",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3101,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-shengli-shiying",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3160,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-xinli-shiying",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2999,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-shehui-shiying",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2980,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-huanjing-shiying",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3044,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-zonghe-panduan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2963,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-jilu-goutong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2956,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-piancha-zhili",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2977,
       "citation": ""
     }

@@ -12,6 +12,7 @@
       "chapter": "01-juese-shujuleixing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2958,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-miaoshu-fenbu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2732,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-gailv-chouyang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2752,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-jiashe-pzhi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2863,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-t-fangcha",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2725,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-kaifang-liebiao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2813,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-xiangguan-huigui",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2796,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-logistic-shengcun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2668,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-duochong-jiaoyan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2723,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-baogao-kefuxian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2885,
       "citation": ""
     }

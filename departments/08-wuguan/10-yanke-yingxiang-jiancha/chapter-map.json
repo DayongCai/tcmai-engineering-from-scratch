@@ -15,6 +15,7 @@
         5
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3656,
       "citation": "教材·第3章·3.1.1（五轮学说）；教材·第5章·5.1.2（望诊与辨内外障）"
     },
@@ -24,6 +25,7 @@
         2
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4050,
       "citation": "教材·第2章·2.1.1（眼球解剖）；教材·第2章·2.2.1（视觉功能）"
     },
@@ -35,6 +37,7 @@
       "outOfRange": [
         9
       ],
+      "noTextbookCounterpart": false,
       "chars": 4172,
       "citation": "教材·第8章·8.2.2（赤脉传睛与窝肉攀睛）；教材·第9章·9.2.3（白睛病变证）"
     },
@@ -46,6 +49,7 @@
       "outOfRange": [
         11
       ],
+      "noTextbookCounterpart": false,
       "chars": 4142,
       "citation": "教材·第5章·5.2.1（眼科器械检查）；教材·第11章·11.2.2（圆翳内障）"
     },
@@ -55,6 +59,7 @@
       "outOfRange": [
         11
       ],
+      "noTextbookCounterpart": false,
       "chars": 4169,
       "citation": "教材·第11章·11.2.1（瞳神紧小与绿风内障）"
     },
@@ -64,6 +69,7 @@
       "outOfRange": [
         11
       ],
+      "noTextbookCounterpart": false,
       "chars": 4174,
       "citation": "教材·第11章·11.2.3（眼底病）；教材·第11章·11.2.4（眼底病证治）"
     },
@@ -73,6 +79,7 @@
       "outOfRange": [
         11
       ],
+      "noTextbookCounterpart": false,
       "chars": 4148,
       "citation": "教材·第11章·11.2.4（眼底病证治）；教材·第11章·11.1.1（概述与病因病机）"
     },
@@ -82,6 +89,7 @@
         8
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4166,
       "citation": "教材·卫生信息管理·第8章·8.2.2（数据加密与脱敏）；8.2.3（审计与留痕）"
     }

@@ -12,6 +12,7 @@
       "chapter": "01-xulun-lilun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3001,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-shoufa-gailun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3139,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-zhenggu-bafa",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2940,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-guzhe-zonglun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3218,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-shangzhi-guzhe",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3127,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-xiazhi-guzhe",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2839,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-qugan-guzhe",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2794,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-guanjie-tuowei",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2781,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-jinshang-zonglun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2721,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-jingjian-yaotui",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2810,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-sizhi-xiaoer",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2714,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-gubing-kangfu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2778,
       "citation": ""
     }

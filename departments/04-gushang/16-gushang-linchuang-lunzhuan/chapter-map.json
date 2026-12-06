@@ -12,6 +12,7 @@
       "chapter": "01-zhenggu-lunzhuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2985,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-jinshang-lunzhuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2815,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-jizhu-lunzhuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2678,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-guanjie-lunzhuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2834,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-jizhen-chuangshang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2722,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-chuke-kaohe",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2699,
       "citation": ""
     }

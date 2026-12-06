@@ -12,6 +12,7 @@
       "chapter": "01-gaishu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3202,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-renwen-jingshen",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3010,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-wenhua-chayi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2985,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-goutong-yuanli",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2949,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-huhuan-goutong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2975,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-teshu-qingjing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3087,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-tuandui-goutong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2950,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-liyi-xingxiang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2950,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-tongli-zhichi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2956,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-renwen-shijian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2991,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-lunli-juece",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2955,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-jiaoyu-fansi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2949,
       "citation": ""
     },
@@ -96,6 +108,7 @@
       "chapter": "13-zhiye-fazhan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2959,
       "citation": ""
     },
@@ -103,6 +116,7 @@
       "chapter": "14-zhiliang-pingtai",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2964,
       "citation": ""
     }

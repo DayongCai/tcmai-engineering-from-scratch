@@ -12,6 +12,7 @@
       "chapter": "01-gaishu-moshi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3114,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-weishoushu-jichu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3635,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-pinggu-jishu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3291,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-ganran-yeti",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3230,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-bingfazheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3294,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-puwai",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3055,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-shenwai",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3134,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-xiongwai",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2946,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-miniao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2945,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-guke",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2973,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-xueguan-shaoshang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3035,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-shoushushi-mazui",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3060,
       "citation": ""
     },
@@ -96,6 +108,7 @@
       "chapter": "13-zhiliang-pingtai",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3065,
       "citation": ""
     }

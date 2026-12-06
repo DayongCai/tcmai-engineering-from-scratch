@@ -14,6 +14,7 @@
         1
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2905,
       "citation": "教材·第1章·1.1.2（中药商品学的研究任务）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 1 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -23,6 +24,7 @@
         2
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4170,
       "citation": "母题为教材第 2 章 2.1.2，单元层见 `standards/zhongyao-shangpin/units.json`（chapter 为 2，12,260 汉字）。本章按章题重写，史实与年代均取自该段原文，未作增补。"
     },
@@ -32,6 +34,7 @@
         3
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4111,
       "citation": "母题为教材第 3 章 3.1.2，单元层见 `standards/zhongyao-shangpin/units.json`（chapter 为 3，10,921 汉字）；标准号、法规名与术语均取自该段原文。"
     },
@@ -41,6 +44,7 @@
         4
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4451,
       "citation": "母题为教材第 4 章 4.1.2，单元层见 `standards/zhongyao-shangpin/units.json`（chapter 为 4，9,078 汉字）。本章按章题重写；所有产区、品种与性状表述均取自该段原文，本章不含任何产量、价格与市场份额数字。"
     },
@@ -50,6 +54,7 @@
         5
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4924,
       "citation": "母题为教材第 5 章 5.1.2，单元层见 `standards/zhongyao-shangpin/units.json`（chapter 为 5，8,545 汉字）。本章按章题重写；标准号、公告号、施行日期与机构名称均取自该段原文，未作增补。"
     },
@@ -59,6 +64,7 @@
         6
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 5031,
       "citation": "母题为教材第 6 章 6.1.2，单元层见 `standards/zhongyao-shangpin/units.json`（chapter 为 6，10,044 汉字）。本章按章题重写；通则名称、程序与判据均取自该段原文，不展开按品种的系统鉴别内容。"
     },
@@ -68,6 +74,7 @@
         7
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2880,
       "citation": "教材·第7章·7.1.2（划分的依据）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 7 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -77,6 +84,7 @@
         8
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3176,
       "citation": "教材·第8章·8.1.2（炮制规范与标准）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 8 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -86,6 +94,7 @@
         9
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2775,
       "citation": "教材·第9章·9.1.2（中成药的剂型分类）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 9 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -95,6 +104,7 @@
         10
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2828,
       "citation": "教材·第10章·10.1.2（包装材料与形式）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 10 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -104,6 +114,7 @@
         11
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2727,
       "citation": "教材·第11章·11.1.2（人员与设施要求）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 11 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -113,6 +124,7 @@
         12
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3036,
       "citation": "教材·第12章·12.1.2（价格的市场波动特征）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 12 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -122,6 +134,7 @@
         13
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 5077,
       "citation": "教材·第13章·13.1.2（品牌的构成与市场价值、老字号、地理标志、知识产权与风险管理）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 13 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -131,6 +144,7 @@
         14
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4147,
       "citation": "教材·第14章·14.1.2（管理的基本原则、三类对象、专管专储专账、法律责任、毒性中药、麻醉与精神药品、濒危物种与 CITES）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 14 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -140,6 +154,7 @@
         15
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4137,
       "citation": "教材·第15章·15.1.2（贸易方式与主体、出口管理、进口国技术要求、技术性贸易壁垒、区域市场、跨境电商）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 15 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -149,6 +164,7 @@
         16
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 5209,
       "citation": "教材·第16章·16.1.2（监管体制、法律依据、中药特殊安排、抽检与公告、监督检查、不合格处置、信用监管、社会共治、企业合规）；单元正文见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 16 的条目，`chapter-map.json` 记录章与单元的对应关系。"
     },
@@ -158,6 +174,7 @@
         17
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4168,
       "citation": "教材·第17章·17.1.2（质量风险分类、源头性风险、加工与流通风险、掺伪类型与检验对策、全过程质量控制、检验与放行、追溯体系与召回）。本章底本仅 1 个单元，全章正文即该单元；见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 17 的条目。"
     },
@@ -167,6 +184,7 @@
         18
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4168,
       "citation": "教材·第18章·18.1.2（课程知识组织与四级编码、中药商品单元库 ZYU 的要素与字段契约、术语与编码统一命名 T01—T15、智能辅助教学与鉴别实训、数字人教学、数据门禁 E1、智能识别的适用性与局限、三级门禁 G1/G2/G3 与多智能体协同、三卡双交付物、能力目标与职业发展）。本章底本仅 1 个单元，全章正文即该单元；见 `standards/zhongyao-shangpin/units.json` 中 chapter 为 18 的条目。"
     }

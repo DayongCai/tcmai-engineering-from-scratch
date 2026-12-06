@@ -12,6 +12,7 @@
       "chapter": "01-zuzhi-gangwei",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3541,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-renli-paiban",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3495,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-zhiliang-gaijin",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3292,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-buliang-genyin",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3521,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-jixiao-chengben",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3349,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-xinxihua-zhili",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3043,
       "citation": ""
     }

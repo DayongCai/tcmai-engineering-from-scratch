@@ -12,6 +12,7 @@
       "chapter": "01-xuqiu-hegui",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3637,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-jiagou-jiekou",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2949,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-xunlian-pingce",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3022,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-bushu-huidu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3008,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-yunwei-fupan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3062,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-yanshou-wendang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2993,
       "citation": ""
     }

@@ -12,6 +12,7 @@
       "chapter": "01-xulun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3071,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-lilun-jichu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2934,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-zhengzhuang-jianbie",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2897,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-jijiu-jishu-fangyao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2994,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-waigan-rebing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2987,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-xinnao-jizheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2904,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-feixi-jizheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2934,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-piwei-gandan-jizheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2928,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-shenxi-zhongdu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3013,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-xuezheng-chuangshang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2955,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-zhongzheng-jianhu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2994,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-shuzihua-yujing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3013,
       "citation": ""
     }

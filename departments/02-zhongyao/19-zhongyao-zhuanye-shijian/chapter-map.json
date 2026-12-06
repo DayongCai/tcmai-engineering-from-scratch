@@ -12,6 +12,7 @@
       "chapter": "01-changdi-diaoyan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3579,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-jianding-shijian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3220,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-paozhi-chejian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4129,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-zhiji-zhongshi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3490,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-yaofang-suifang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3977,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-shijian-baogao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4031,
       "citation": ""
     }

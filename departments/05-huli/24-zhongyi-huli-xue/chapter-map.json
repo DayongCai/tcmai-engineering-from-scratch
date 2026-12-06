@@ -12,6 +12,7 @@
       "chapter": "01-gaishu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3370,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-lilun-jichu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3189,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-pinggu-fangfa",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3158,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-tizhi-shihu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3321,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-zhenghou-shihu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3057,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-neike-shihu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3448,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-waike-fuke",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2982,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-erke-laonian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3013,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-jishu-zonglun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3004,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-jiu-baguan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3239,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-guasha-tuina",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2942,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-waizhi-xunxi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3014,
       "citation": ""
     },
@@ -96,6 +108,7 @@
       "chapter": "13-yinshi-qingzhi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3006,
       "citation": ""
     },
@@ -103,6 +116,7 @@
       "chapter": "14-wenshu-jilu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2999,
       "citation": ""
     },
@@ -110,6 +124,7 @@
       "chapter": "15-anquan-zhiliang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2955,
       "citation": ""
     },
@@ -117,6 +132,7 @@
       "chapter": "16-shequ-jujia",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3043,
       "citation": ""
     },
@@ -124,6 +140,7 @@
       "chapter": "17-pingtai-duijie",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3184,
       "citation": ""
     },
@@ -131,6 +148,7 @@
       "chapter": "18-shixun-kaohe",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2977,
       "citation": ""
     }

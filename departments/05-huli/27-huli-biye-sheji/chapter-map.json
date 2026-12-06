@@ -12,6 +12,7 @@
       "chapter": "01-xuan-ti",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2982,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-zhengju-chaxun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3091,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-ganyu-shixian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2985,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-jieju-pingjia",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2954,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-lunwen-dabian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2984,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-zhishi-yijiao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2969,
       "citation": ""
     }

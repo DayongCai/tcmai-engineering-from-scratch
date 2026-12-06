@@ -12,6 +12,7 @@
       "chapter": "01-sizhen-zonglun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3385,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-wangzhen-shense",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3180,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-shezhen-tese",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2993,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-wenzhen-shengyin",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3006,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-wenzhen-wenjuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3433,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-qiezhen-maixiang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2962,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-bagang-bianzheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3489,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-zangfu-bianzheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3513,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-qixue-bianzheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3407,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-liujing-weifen",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3541,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-zhenghou-guifan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2944,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-zhenduan-wucha",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3299,
       "citation": ""
     }

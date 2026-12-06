@@ -82,7 +82,7 @@
 <tr><td>正文汉字</td><td>上述文件 `[\u4e00-\u9fa5]` 字符数（纯汉字，不含标点）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">38,182,323</td></tr>
 <tr><td>正文规模</td><td>上述文件去掉空白的字符数（与 `textbooks/README.md` 的「万字」同口径）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">46,808,314</td></tr>
 <tr><td>源表字数</td><td>`registry.json` 每条的 `chars` 求和（解析源工作簿所得，含标点）</td><td>`standards/materials/textbooks-batch/registry.json`</td><td class="num">28,596,788</td></tr>
-<tr><td>meta.words</td><td>`departments/**/meta.json` 的 `textbook.words` 求和（导入时写死）</td><td>`meta.json`</td><td class="num">35,835,662</td></tr>
+<tr><td>meta.words</td><td>`departments/**/meta.json` 的 `textbook.words` 求和（导入时写死）</td><td>`meta.json`</td><td class="num">35,837,356</td></tr>
 <tr><td>源工作簿份数</td><td>`registry.json` 中 `file` 去重计数（经络腧穴学一份源件拆两门）</td><td>`registry.json` · `sourceDir`</td><td class="num">100</td></tr>
 <tr><td>学科映射条目</td><td>`registry.json` 中带 `subject` 的条目数</td><td>`registry.json`</td><td class="num">101</td></tr>
 <tr><td>源表章表数</td><td>同一批条目 `chapters` 求和（手工整理/合并章节会与磁盘不等）</td><td>`registry.json`</td><td class="num">1,621</td></tr>
@@ -340,6 +340,7 @@
 <tr><td>医学衷中参西录选读<br><span class="meta">`01-zhongyi/23-zhongcan-xilu-xuandu`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 10 章 ≠ 磁盘 11 章</td></tr>
 <tr><td>中药学<br><span class="meta">`02-zhongyao/01-zhongyaoxue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 76,577 字 → meta 145,781 字（+69,204）</td></tr>
 <tr><td>药用植物学<br><span class="meta">`02-zhongyao/02-yaoyong-zhiwu-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 216,378 字 → meta 227,166 字（+10,788）</td></tr>
+<tr><td>方剂学<br><span class="meta">`02-zhongyao/03-fangjixue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 435,341 字 → meta 437,035 字（+1,694）</td></tr>
 <tr><td>中药资源学<br><span class="meta">`02-zhongyao/04-zhongyao-ziyuan-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 180,284 字 → meta 212,306 字（+32,022）</td></tr>
 <tr><td>中药药剂学<br><span class="meta">`02-zhongyao/09-zhongyao-yaoji-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 237,388 字 → meta 242,265 字（+4,877）</td></tr>
 <tr><td>中药药代动力学<br><span class="meta">`02-zhongyao/11-zhongyao-yaodai-donglixue`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>

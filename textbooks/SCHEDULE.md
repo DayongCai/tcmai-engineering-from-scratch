@@ -461,6 +461,7 @@
 | 医学衷中参西录选读 `01-zhongyi/23-zhongcan-xilu-xuandu` | `meta-disk-mismatch` | meta 10 章 ≠ 磁盘 11 章 |
 | 中药学 `02-zhongyao/01-zhongyaoxue` | `registry-meta-chars` | 源表 76,577 字 → meta 145,781 字（+69,204） |
 | 药用植物学 `02-zhongyao/02-yaoyong-zhiwu-xue` | `registry-meta-chars` | 源表 216,378 字 → meta 227,166 字（+10,788） |
+| 方剂学 `02-zhongyao/03-fangjixue` | `registry-meta-chars` | 源表 435,341 字 → meta 437,035 字（+1,694） |
 | 中药资源学 `02-zhongyao/04-zhongyao-ziyuan-xue` | `registry-meta-chars` | 源表 180,284 字 → meta 212,306 字（+32,022） |
 | 中药药剂学 `02-zhongyao/09-zhongyao-yaoji-xue` | `registry-meta-chars` | 源表 237,388 字 → meta 242,265 字（+4,877） |
 | 中药药代动力学 `02-zhongyao/11-zhongyao-yaodai-donglixue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |

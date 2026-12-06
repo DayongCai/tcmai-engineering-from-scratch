@@ -12,6 +12,7 @@
       "chapter": "01-xibao-shengwuxue-gailun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2980,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-xibaomo-yu-kuamo-yunshu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3079,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-xibao-lianjie-yu-nianfu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2906,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-xibao-waijizhi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3024,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-xibao-gujia-yu-yundong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3167,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-shenjingyuan-xinxi-chuandi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2908,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-xibaohe-yu-ransezhi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2976,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-jiyin-biaoda-tiaokong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3240,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-xibao-zhouqi-yu-dna-fuzhi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2820,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-danbaizhi-hecheng-yu-xibao-gongneng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2935,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-xibao-fenhua-yu-qiguan-fasheng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3204,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-xibao-yu-fenzi-jishu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3081,
       "citation": ""
     }

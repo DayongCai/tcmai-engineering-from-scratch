@@ -12,6 +12,7 @@
       "chapter": "01-chengshu-zabing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2961,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-zangfu-chuanbian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4980,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-jing-shi-ye",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 5031,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-baihe-huhuo",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 5254,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-nueb-zhongfeng",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 5666,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-pibai-xulao",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4788,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-tanyin-kesou",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 5084,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-xiaoke-linbing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4182,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-furen-sanpian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 6894,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-zabing-peiwu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 5198,
       "citation": ""
     },
@@ -82,6 +92,7 @@
       "chapter": "11-pian7-feiwei-feiyong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4417,
       "citation": ""
     },
@@ -89,6 +100,7 @@
       "chapter": "12-pian8-bentun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3400,
       "citation": ""
     },
@@ -96,6 +108,7 @@
       "chapter": "13-pian9-xiongbi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3714,
       "citation": ""
     },
@@ -103,6 +116,7 @@
       "chapter": "14-pian10-fuman-shanjia",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4537,
       "citation": ""
     },
@@ -110,6 +124,7 @@
       "chapter": "15-pian11-zangfu-jiju",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4205,
       "citation": ""
     },
@@ -117,6 +132,7 @@
       "chapter": "16-pian14-shuiqi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 5661,
       "citation": ""
     },
@@ -124,6 +140,7 @@
       "chapter": "17-pian15-huangdan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4174,
       "citation": ""
     },
@@ -131,6 +148,7 @@
       "chapter": "18-pian16-jingji-tunv",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3844,
       "citation": ""
     },
@@ -138,6 +156,7 @@
       "chapter": "19-pian17-outu-yueli",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 5500,
       "citation": ""
     },
@@ -145,6 +164,7 @@
       "chapter": "20-pian18-chuangyong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3698,
       "citation": ""
     },
@@ -152,6 +172,7 @@
       "chapter": "21-pian19-fujue-shanchong",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3589,
       "citation": ""
     },
@@ -159,6 +180,7 @@
       "chapter": "22-pian23-zaliaofang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4560,
       "citation": ""
     },
@@ -166,6 +188,7 @@
       "chapter": "23-pian24-qinshou-jinji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4998,
       "citation": ""
     },
@@ -173,6 +196,7 @@
       "chapter": "24-pian25-guoshi-jinji",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4456,
       "citation": ""
     }

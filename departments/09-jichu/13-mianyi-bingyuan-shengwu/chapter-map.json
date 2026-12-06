@@ -14,6 +14,7 @@
         1
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4177,
       "citation": "教材·第1章·1.1"
     },
@@ -23,6 +24,7 @@
         2
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4120,
       "citation": "教材·第2章·2.1"
     },
@@ -32,6 +34,7 @@
         3
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4160,
       "citation": "教材·第3章·3.1"
     },
@@ -41,6 +44,7 @@
         4
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4176,
       "citation": "教材·第4章·4.1"
     },
@@ -50,6 +54,7 @@
         5
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4095,
       "citation": "教材·第5章·5.1"
     },
@@ -59,6 +64,7 @@
         6
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3986,
       "citation": "教材·第6章·6.1"
     },
@@ -68,6 +74,7 @@
         7
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4175,
       "citation": "教材·第7章·7.1"
     },
@@ -77,6 +84,7 @@
         8
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4071,
       "citation": "教材·第8章·8.1"
     },
@@ -86,6 +94,7 @@
         9
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 4175,
       "citation": "教材·第9章·9.1"
     },
@@ -95,6 +104,7 @@
         10
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3936,
       "citation": "教材·第10章·10.1"
     },
@@ -104,6 +114,7 @@
         11
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3609,
       "citation": "教材·第11章·11.1"
     },
@@ -113,6 +124,7 @@
         12
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3599,
       "citation": "教材·第12章·12.1"
     },
@@ -122,6 +134,7 @@
         13
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3250,
       "citation": "教材·第13章·13.1"
     },
@@ -131,6 +144,7 @@
         14
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3386,
       "citation": "教材·第14章·14.1"
     },
@@ -140,6 +154,7 @@
         15
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3696,
       "citation": "教材·第15章·15.1"
     }

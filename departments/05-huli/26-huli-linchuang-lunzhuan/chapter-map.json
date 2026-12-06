@@ -12,6 +12,7 @@
       "chapter": "01-neike-huli",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3616,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-waike-huli",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3295,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-fuer-huli",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3087,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-jiwei-huli",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3006,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-zhongyi-huli-jishu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2986,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-chuke-kaohe",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3076,
       "citation": ""
     }

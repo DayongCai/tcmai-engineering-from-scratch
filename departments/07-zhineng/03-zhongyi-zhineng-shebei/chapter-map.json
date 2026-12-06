@@ -12,6 +12,7 @@
       "chapter": "01-q1",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2942,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-q2",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3398,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-q3",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3164,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-q4",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3338,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-q5",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3216,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-q6",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2945,
       "citation": ""
     }

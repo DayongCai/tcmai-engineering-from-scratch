@@ -14,6 +14,7 @@
         3
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3543,
       "citation": "教材·第3章·3.1.1"
     },
@@ -23,6 +24,7 @@
         3
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3136,
       "citation": "教材·第3章·3.2.1"
     },
@@ -32,6 +34,7 @@
         5
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3103,
       "citation": "教材·第5章·5.2.1"
     },
@@ -41,6 +44,7 @@
         5
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3093,
       "citation": "教材·第5章·5.2.2"
     },
@@ -50,6 +54,7 @@
         6
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3133,
       "citation": "教材·第6章·6.2.1"
     },
@@ -59,6 +64,7 @@
       "outOfRange": [
         9
       ],
+      "noTextbookCounterpart": false,
       "chars": 3227,
       "citation": "教材·第9章·9.1.1"
     },
@@ -68,6 +74,7 @@
         6
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3201,
       "citation": "教材·第6章·6.2.2"
     },
@@ -77,6 +84,7 @@
         5
       ],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3097,
       "citation": "教材·第5章·5.1.1"
     }

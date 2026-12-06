@@ -12,6 +12,7 @@
       "chapter": "01-xinbing-lunzhuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3206,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-feibing-lunzhuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3002,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-piwei-lunzhuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2989,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-shenbing-lunzhuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2963,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-naobing-lunzhuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3018,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-chuke-kaohe",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2954,
       "citation": ""
     }

@@ -12,6 +12,7 @@
       "chapter": "01-jianshi-bingyin",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3325,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-linchuang-zhencha",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2933,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-zhiliao-fangfa",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2973,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-chuangshang-jijiu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2928,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-guzhe-yi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3065,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-guzhe-er",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2952,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-tuowei",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3111,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-jinshang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3102,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-neishang-gubing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2967,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-kangfu-shuzihua",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3248,
       "citation": ""
     }

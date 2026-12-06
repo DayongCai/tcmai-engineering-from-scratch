@@ -3375,8 +3375,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 方剂与治法：方从法出 · 提示词 | — | 962 | [`prompt-fangfa-ducong.md`](../departments/02-zhongyao/03-fangjixue/chapters/01-fangfa-ducong/outputs/prompt-fangfa-ducong.md) |
-| skill | 方剂与治法：方从法出 | 方剂与治法：方从法出——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 870 | [`skill-fangfa-ducong.md`](../departments/02-zhongyao/03-fangjixue/chapters/01-fangfa-ducong/outputs/skill-fangfa-ducong.md) |
+| prompt | 方剂与治法：方从法出 · 提示词 | — | 985 | [`prompt-fangfa-ducong.md`](../departments/02-zhongyao/03-fangjixue/chapters/01-fangfa-ducong/outputs/prompt-fangfa-ducong.md) |
+| skill | 方剂与治法：方从法出 | 方剂与治法：方从法出——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 889 | [`skill-fangfa-ducong.md`](../departments/02-zhongyao/03-fangjixue/chapters/01-fangfa-ducong/outputs/skill-fangfa-ducong.md) |
 
 #### 第 2 章 · 君臣佐使：组方的角色结构
 
@@ -3384,8 +3384,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 君臣佐使：组方的角色结构 · 提示词 | — | 948 | [`prompt-junchen-zuoshi.md`](../departments/02-zhongyao/03-fangjixue/chapters/02-junchen-zuoshi/outputs/prompt-junchen-zuoshi.md) |
-| skill | 君臣佐使：组方的角色结构 | 君臣佐使：组方的角色结构——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 855 | [`skill-junchen-zuoshi.md`](../departments/02-zhongyao/03-fangjixue/chapters/02-junchen-zuoshi/outputs/skill-junchen-zuoshi.md) |
+| prompt | 君臣佐使：组方的角色结构 · 提示词 | — | 969 | [`prompt-junchen-zuoshi.md`](../departments/02-zhongyao/03-fangjixue/chapters/02-junchen-zuoshi/outputs/prompt-junchen-zuoshi.md) |
+| skill | 君臣佐使：组方的角色结构 | 君臣佐使：组方的角色结构——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 872 | [`skill-junchen-zuoshi.md`](../departments/02-zhongyao/03-fangjixue/chapters/02-junchen-zuoshi/outputs/skill-junchen-zuoshi.md) |
 
 #### 第 3 章 · 解表剂：辛温与辛凉的分野
 
@@ -3393,8 +3393,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 解表剂：辛温与辛凉的分野 · 提示词 | — | 1044 | [`prompt-jiebiaoji.md`](../departments/02-zhongyao/03-fangjixue/chapters/03-jiebiaoji/outputs/prompt-jiebiaoji.md) |
-| skill | 解表剂：辛温与辛凉的分野 | 解表剂：辛温与辛凉的分野——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 946 | [`skill-jiebiaoji.md`](../departments/02-zhongyao/03-fangjixue/chapters/03-jiebiaoji/outputs/skill-jiebiaoji.md) |
+| prompt | 解表剂：辛温与辛凉的分野 · 提示词 | — | 1065 | [`prompt-jiebiaoji.md`](../departments/02-zhongyao/03-fangjixue/chapters/03-jiebiaoji/outputs/prompt-jiebiaoji.md) |
+| skill | 解表剂：辛温与辛凉的分野 | 解表剂：辛温与辛凉的分野——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 963 | [`skill-jiebiaoji.md`](../departments/02-zhongyao/03-fangjixue/chapters/03-jiebiaoji/outputs/skill-jiebiaoji.md) |
 
 #### 第 4 章 · 泻下剂与和解剂：下与和，方向相反的两个「通」
 
@@ -3402,8 +3402,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 泻下剂与和解剂：下与和，方向相反的两个「通」 · 提示词 | — | 1218 | [`prompt-xiexia-hejie.md`](../departments/02-zhongyao/03-fangjixue/chapters/04-xiexia-hejie/outputs/prompt-xiexia-hejie.md) |
-| skill | 泻下剂与和解剂：下与和，方向相反的两个「通」 | 泻下剂与和解剂：下与和，方向相反的两个「通」——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据 | 1113 | [`skill-xiexia-hejie.md`](../departments/02-zhongyao/03-fangjixue/chapters/04-xiexia-hejie/outputs/skill-xiexia-hejie.md) |
+| prompt | 泻下剂与和解剂：下与和，方向相反的两个「通」 · 提示词 | — | 1241 | [`prompt-xiexia-hejie.md`](../departments/02-zhongyao/03-fangjixue/chapters/04-xiexia-hejie/outputs/prompt-xiexia-hejie.md) |
+| skill | 泻下剂与和解剂：下与和，方向相反的两个「通」 | 泻下剂与和解剂：下与和，方向相反的两个「通」——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据 | 1132 | [`skill-xiexia-hejie.md`](../departments/02-zhongyao/03-fangjixue/chapters/04-xiexia-hejie/outputs/skill-xiexia-hejie.md) |
 
 #### 第 5 章 · 清热剂与祛暑剂：热在哪一层
 
@@ -3411,8 +3411,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 清热剂与祛暑剂：热在哪一层 · 提示词 | — | 951 | [`prompt-qingre-qushu.md`](../departments/02-zhongyao/03-fangjixue/chapters/05-qingre-qushu/outputs/prompt-qingre-qushu.md) |
-| skill | 清热剂与祛暑剂：热在哪一层 | 清热剂与祛暑剂：热在哪一层——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据 | 855 | [`skill-qingre-qushu.md`](../departments/02-zhongyao/03-fangjixue/chapters/05-qingre-qushu/outputs/skill-qingre-qushu.md) |
+| prompt | 清热剂与祛暑剂：热在哪一层 · 提示词 | — | 974 | [`prompt-qingre-qushu.md`](../departments/02-zhongyao/03-fangjixue/chapters/05-qingre-qushu/outputs/prompt-qingre-qushu.md) |
+| skill | 清热剂与祛暑剂：热在哪一层 | 清热剂与祛暑剂：热在哪一层——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据 | 874 | [`skill-qingre-qushu.md`](../departments/02-zhongyao/03-fangjixue/chapters/05-qingre-qushu/outputs/skill-qingre-qushu.md) |
 
 #### 第 6 章 · 温里剂与补益剂：温与补，只差一味
 
@@ -3420,8 +3420,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 温里剂与补益剂：温与补，只差一味 · 提示词 | — | 976 | [`prompt-wenli-buyi.md`](../departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/prompt-wenli-buyi.md) |
-| skill | 温里剂与补益剂：温与补，只差一味 | 温里剂与补益剂：温与补，只差一味——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据 | 875 | [`skill-wenli-buyi.md`](../departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/skill-wenli-buyi.md) |
+| prompt | 温里剂与补益剂：温与补，只差一味 · 提示词 | — | 1001 | [`prompt-wenli-buyi.md`](../departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/prompt-wenli-buyi.md) |
+| skill | 温里剂与补益剂：温与补，只差一味 | 温里剂与补益剂：温与补，只差一味——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据 | 896 | [`skill-wenli-buyi.md`](../departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/skill-wenli-buyi.md) |
 
 #### 第 7 章 · 固涩剂与安神剂：收与镇，两道相反的闸门
 
@@ -3429,8 +3429,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 固涩剂与安神剂：收与镇，两道相反的闸门 · 提示词 | — | 1207 | [`prompt-guse-anshen.md`](../departments/02-zhongyao/03-fangjixue/chapters/07-guse-anshen/outputs/prompt-guse-anshen.md) |
-| skill | 固涩剂与安神剂：收与镇，两道相反的闸门 | 固涩剂与安神剂：收与镇，两道相反的闸门——按「规模：27,100 字怎么摊到九首方 → 六段模板：九首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据 | 1104 | [`skill-guse-anshen.md`](../departments/02-zhongyao/03-fangjixue/chapters/07-guse-anshen/outputs/skill-guse-anshen.md) |
+| prompt | 固涩剂与安神剂：收与镇，两道相反的闸门 · 提示词 | — | 1232 | [`prompt-guse-anshen.md`](../departments/02-zhongyao/03-fangjixue/chapters/07-guse-anshen/outputs/prompt-guse-anshen.md) |
+| skill | 固涩剂与安神剂：收与镇，两道相反的闸门 | 固涩剂与安神剂：收与镇，两道相反的闸门——按「规模：27,100 字怎么摊到九首方 → 六段模板：九首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据 | 1125 | [`skill-guse-anshen.md`](../departments/02-zhongyao/03-fangjixue/chapters/07-guse-anshen/outputs/skill-guse-anshen.md) |
 
 #### 第 8 章 · 理气剂与理血剂：气为血帅，血为气母
 
@@ -3438,8 +3438,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 理气剂与理血剂：气为血帅，血为气母 · 提示词 | — | 1073 | [`prompt-liqi-lixue.md`](../departments/02-zhongyao/03-fangjixue/chapters/08-liqi-lixue/outputs/prompt-liqi-lixue.md) |
-| skill | 理气剂与理血剂：气为血帅，血为气母 | 理气剂与理血剂：气为血帅，血为气母——按「规模：34,084 字，大在方数不在难度 → 六段/方：十六首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据 | 971 | [`skill-liqi-lixue.md`](../departments/02-zhongyao/03-fangjixue/chapters/08-liqi-lixue/outputs/skill-liqi-lixue.md) |
+| prompt | 理气剂与理血剂：气为血帅，血为气母 · 提示词 | — | 1098 | [`prompt-liqi-lixue.md`](../departments/02-zhongyao/03-fangjixue/chapters/08-liqi-lixue/outputs/prompt-liqi-lixue.md) |
+| skill | 理气剂与理血剂：气为血帅，血为气母 | 理气剂与理血剂：气为血帅，血为气母——按「规模：34,084 字，大在方数不在难度 → 六段/方：十六首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据 | 992 | [`skill-liqi-lixue.md`](../departments/02-zhongyao/03-fangjixue/chapters/08-liqi-lixue/outputs/skill-liqi-lixue.md) |
 
 #### 第 9 章 · 治风剂与治燥剂：外邪与内伤的两条线
 
@@ -3447,8 +3447,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 治风剂与治燥剂：外邪与内伤的两条线 · 提示词 | — | 1093 | [`prompt-zhifeng-zhizao.md`](../departments/02-zhongyao/03-fangjixue/chapters/09-zhifeng-zhizao/outputs/prompt-zhifeng-zhizao.md) |
-| skill | 治风剂与治燥剂：外邪与内伤的两条线 | 治风剂与治燥剂：外邪与内伤的两条线——按「规模：27,766 字，两章每方字数几乎相同 → 六段/方：十一首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据 | 995 | [`skill-zhifeng-zhizao.md`](../departments/02-zhongyao/03-fangjixue/chapters/09-zhifeng-zhizao/outputs/skill-zhifeng-zhizao.md) |
+| prompt | 治风剂与治燥剂：外邪与内伤的两条线 · 提示词 | — | 1118 | [`prompt-zhifeng-zhizao.md`](../departments/02-zhongyao/03-fangjixue/chapters/09-zhifeng-zhizao/outputs/prompt-zhifeng-zhizao.md) |
+| skill | 治风剂与治燥剂：外邪与内伤的两条线 | 治风剂与治燥剂：外邪与内伤的两条线——按「规模：27,766 字，两章每方字数几乎相同 → 六段/方：十一首方无一例外 → 组成与回查 → 君臣佐使与可回查的引文」走一遍本章判据 | 1016 | [`skill-zhifeng-zhizao.md`](../departments/02-zhongyao/03-fangjixue/chapters/09-zhifeng-zhizao/outputs/skill-zhifeng-zhizao.md) |
 
 #### 第 10 章 · 祛湿剂与祛痰剂：湿与痰是两条路，不是两级
 
@@ -3456,8 +3456,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 祛湿剂与祛痰剂：湿与痰是两条路，不是两级 · 提示词 | — | 1003 | [`prompt-qushi-qutan.md`](../departments/02-zhongyao/03-fangjixue/chapters/10-qushi-qutan/outputs/prompt-qushi-qutan.md) |
-| skill | 祛湿剂与祛痰剂：湿与痰是两条路，不是两级 | 祛湿剂与祛痰剂：湿与痰是两条路，不是两级——按「学习目标 → 正文一：教材给的十六首方是骨架 → 正文二：痰的四种，由一味半夏串起来 → 正文三：数据看见的重叠与留白」走一遍本章判据 | 898 | [`skill-qushi-qutan.md`](../departments/02-zhongyao/03-fangjixue/chapters/10-qushi-qutan/outputs/skill-qushi-qutan.md) |
+| prompt | 祛湿剂与祛痰剂：湿与痰是两条路，不是两级 · 提示词 | — | 1028 | [`prompt-qushi-qutan.md`](../departments/02-zhongyao/03-fangjixue/chapters/10-qushi-qutan/outputs/prompt-qushi-qutan.md) |
+| skill | 祛湿剂与祛痰剂：湿与痰是两条路，不是两级 | 祛湿剂与祛痰剂：湿与痰是两条路，不是两级——按「学习目标 → 正文一：教材给的十六首方是骨架 → 正文二：痰的四种，由一味半夏串起来 → 正文三：数据看见的重叠与留白」走一遍本章判据 | 919 | [`skill-qushi-qutan.md`](../departments/02-zhongyao/03-fangjixue/chapters/10-qushi-qutan/outputs/skill-qushi-qutan.md) |
 
 #### 第 11 章 · 消食、驱虫、涌吐：三种"去邪"的力度与风险
 
@@ -3465,8 +3465,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 消食、驱虫、涌吐：三种"去邪"的力度与风险 · 提示词 | — | 892 | [`prompt-xiaoshi-quchong.md`](../departments/02-zhongyao/03-fangjixue/chapters/11-xiaoshi-quchong/outputs/prompt-xiaoshi-quchong.md) |
-| skill | 消食、驱虫、涌吐：三种"去邪"的力度与风险 | 消食、驱虫、涌吐：三种"去邪"的力度与风险——按「学习目标 → 正文一：五方四节，13,358 字的全部家当 → 正文二：消食的两型，分界在"脾虚不虚" → 正文三：驱虫与涌吐，两端的风险」走一遍本章判据 | 790 | [`skill-xiaoshi-quchong.md`](../departments/02-zhongyao/03-fangjixue/chapters/11-xiaoshi-quchong/outputs/skill-xiaoshi-quchong.md) |
+| prompt | 消食、驱虫、涌吐：三种"去邪"的力度与风险 · 提示词 | — | 917 | [`prompt-xiaoshi-quchong.md`](../departments/02-zhongyao/03-fangjixue/chapters/11-xiaoshi-quchong/outputs/prompt-xiaoshi-quchong.md) |
+| skill | 消食、驱虫、涌吐：三种"去邪"的力度与风险 | 消食、驱虫、涌吐：三种"去邪"的力度与风险——按「学习目标 → 正文一：五方四节，13,358 字的全部家当 → 正文二：消食的两型，分界在"脾虚不虚" → 正文三：驱虫与涌吐，两端的风险」走一遍本章判据 | 811 | [`skill-xiaoshi-quchong.md`](../departments/02-zhongyao/03-fangjixue/chapters/11-xiaoshi-quchong/outputs/skill-xiaoshi-quchong.md) |
 
 #### 第 12 章 · 方剂配伍的数据化：药物共现网络
 
@@ -3474,8 +3474,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 方剂配伍的数据化：药物共现网络 · 提示词 | — | 1124 | [`prompt-peiwu-gongxian.md`](../departments/02-zhongyao/03-fangjixue/chapters/12-peiwu-gongxian/outputs/prompt-peiwu-gongxian.md) |
-| skill | 方剂配伍的数据化：药物共现网络 | 方剂配伍的数据化：药物共现网络——按「学习目标 → 正文一：836 不是"821 加 15"，是五处缺陷被修好了 → 正文二：一张图能说什么 → 正文三：八法的边界与未修完的那一层」走一遍本章判据 | 1027 | [`skill-peiwu-gongxian.md`](../departments/02-zhongyao/03-fangjixue/chapters/12-peiwu-gongxian/outputs/skill-peiwu-gongxian.md) |
+| prompt | 方剂配伍的数据化：药物共现网络 · 提示词 | — | 1144 | [`prompt-peiwu-gongxian.md`](../departments/02-zhongyao/03-fangjixue/chapters/12-peiwu-gongxian/outputs/prompt-peiwu-gongxian.md) |
+| skill | 方剂配伍的数据化：药物共现网络 | 方剂配伍的数据化：药物共现网络——按「学习目标 → 正文一：836 不是"821 加 15"，是五处缺陷被修好了 → 正文二：一张图能说什么 → 正文三：八法的边界与未修完的那一层」走一遍本章判据 | 1043 | [`skill-peiwu-gongxian.md`](../departments/02-zhongyao/03-fangjixue/chapters/12-peiwu-gongxian/outputs/skill-peiwu-gongxian.md) |
 
 #### 第 13 章 · 剂型与煎服法：方剂的物理形态
 
@@ -3483,8 +3483,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 剂型与煎服法：方剂的物理形态 · 提示词 | — | 1162 | [`prompt-jixing-jianfu.md`](../departments/02-zhongyao/03-fangjixue/chapters/13-jixing-jianfu/outputs/prompt-jixing-jianfu.md) |
-| skill | 剂型与煎服法：方剂的物理形态 | 剂型与煎服法：方剂的物理形态——按「学习目标 → 正文一：剂型不是包装，是释药速度 → 正文二：114 首的剂型分布，与"名不副实"的六首 → 正文三：剂型谱的残缺，与剂量的口径」走一遍本章判据 | 1065 | [`skill-jixing-jianfu.md`](../departments/02-zhongyao/03-fangjixue/chapters/13-jixing-jianfu/outputs/skill-jixing-jianfu.md) |
+| prompt | 剂型与煎服法：方剂的物理形态 · 提示词 | — | 1183 | [`prompt-jixing-jianfu.md`](../departments/02-zhongyao/03-fangjixue/chapters/13-jixing-jianfu/outputs/prompt-jixing-jianfu.md) |
+| skill | 剂型与煎服法：方剂的物理形态 | 剂型与煎服法：方剂的物理形态——按「学习目标 → 正文一：剂型不是包装，是释药速度 → 正文二：114 首的剂型分布，与"名不副实"的六首 → 正文三：剂型谱的残缺，与剂量的口径」走一遍本章判据 | 1082 | [`skill-jixing-jianfu.md`](../departments/02-zhongyao/03-fangjixue/chapters/13-jixing-jianfu/outputs/skill-jixing-jianfu.md) |
 
 #### 第 14 章 · 表里双解与治痈疡：六首方的两个方向
 
@@ -3492,8 +3492,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 表里双解与治痈疡：六首方的两个方向 · 提示词 | — | 1263 | [`prompt-biaoli-yongyang.md`](../departments/02-zhongyao/03-fangjixue/chapters/14-biaoli-yongyang/outputs/prompt-biaoli-yongyang.md) |
-| skill | 表里双解与治痈疡：六首方的两个方向 | 表里双解与治痈疡：六首方的两个方向——按「学习目标 → 正文一：两章为什么合成一章——先看结构，再看方 → 正文二：表里双解——同一首方里，汗与下凭什么共存 → 正文三：数据层能说与不能说」走一遍本章判据 | 1165 | [`skill-biaoli-yongyang.md`](../departments/02-zhongyao/03-fangjixue/chapters/14-biaoli-yongyang/outputs/skill-biaoli-yongyang.md) |
+| prompt | 表里双解与治痈疡：六首方的两个方向 · 提示词 | — | 1288 | [`prompt-biaoli-yongyang.md`](../departments/02-zhongyao/03-fangjixue/chapters/14-biaoli-yongyang/outputs/prompt-biaoli-yongyang.md) |
+| skill | 表里双解与治痈疡：六首方的两个方向 | 表里双解与治痈疡：六首方的两个方向——按「学习目标 → 正文一：两章为什么合成一章——先看结构，再看方 → 正文二：表里双解——同一首方里，汗与下凭什么共存 → 正文三：数据层能说与不能说」走一遍本章判据 | 1186 | [`skill-biaoli-yongyang.md`](../departments/02-zhongyao/03-fangjixue/chapters/14-biaoli-yongyang/outputs/skill-biaoli-yongyang.md) |
 
 #### 第 15 章 · 方证对应与 AI：第24章的四个层次
 
@@ -3501,8 +3501,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 方证对应与 AI：第24章的四个层次 · 提示词 | — | 1355 | [`prompt-fangzheng-ai.md`](../departments/02-zhongyao/03-fangjixue/chapters/15-fangzheng-ai/outputs/prompt-fangzheng-ai.md) |
-| skill | 方证对应与 AI：第24章的四个层次 | 方证对应与 AI：第24章的四个层次——按「学习目标 → 正文一：24.1 抓主症定主方——先量「一个主症圈多大」 → 正文二：三层推导——图谱、评价、平台 → 运行与验证」走一遍本章判据 | 1254 | [`skill-fangzheng-ai.md`](../departments/02-zhongyao/03-fangjixue/chapters/15-fangzheng-ai/outputs/skill-fangzheng-ai.md) |
+| prompt | 方证对应与 AI：第24章的四个层次 · 提示词 | — | 1377 | [`prompt-fangzheng-ai.md`](../departments/02-zhongyao/03-fangjixue/chapters/15-fangzheng-ai/outputs/prompt-fangzheng-ai.md) |
+| skill | 方证对应与 AI：第24章的四个层次 | 方证对应与 AI：第24章的四个层次——按「学习目标 → 正文一：24.1 抓主症定主方——先量「一个主症圈多大」 → 正文二：三层推导——图谱、评价、平台 → 运行与验证」走一遍本章判据 | 1272 | [`skill-fangzheng-ai.md`](../departments/02-zhongyao/03-fangjixue/chapters/15-fangzheng-ai/outputs/skill-fangzheng-ai.md) |
 
 ### 中药资源学
 

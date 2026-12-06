@@ -45,7 +45,11 @@ function chapterNumbers(line) {
 
 const sourceLine = (doc) => {
   const m = doc.match(/\*\*教材出处:\*\*\s*([^\n]+)/);
-  return m ? m[1].trim() : '';
+  if (m) return m[1].trim();
+  // 不少章把出处写在章首表里：| 覆盖教材 | 第 6 章泻下剂 + 第 7 章和解剂 |
+  // 键名见过四种：覆盖教材 / 引文出处 / 教材来源 / 教材底章。
+  const row = doc.match(/^\|\s*(覆盖教材|引文出处|教材来源|教材底章)\s*\|\s*([^\n]+?)\s*\|\s*$/m);
+  return row ? row[2].trim() : '';
 };
 
 function buildCourse(dept, slug) {
@@ -61,15 +65,22 @@ function buildCourse(dept, slug) {
     if (!fs.existsSync(docPath)) continue;
     const doc = fs.readFileSync(docPath, 'utf8');
     const line = sourceLine(doc);
-    const all = chapterNumbers(line);
+    // 「计算章，无对应教材章」是合法状态：不是缺口，也不把文中提到的第 24 章算成覆盖。
+    const noCounterpart = /无对应教材章|无对应底本/.test(line);
+    const all = noCounterpart ? [] : chapterNumbers(line);
     // 出处行写的章号可能越界（教材只有 6 章却写「第10章」）——单独记，不并进覆盖数。
     const valid = all.filter((n) => n >= 1 && n <= total);
     const over = all.filter((n) => n < 1 || n > total);
-    rows.push({ chapter: c, textbookChapters: valid, outOfRange: over, chars: hanzi(doc), citation: line });
+    rows.push({
+      chapter: c, textbookChapters: valid, outOfRange: over, noTextbookCounterpart: noCounterpart,
+      chars: hanzi(doc), citation: line,
+    });
   }
   const covered = new Set();
   rows.forEach((r) => r.textbookChapters.forEach((n) => covered.add(n)));
-  const unmapped = rows.filter((r) => r.textbookChapters.length === 0 && !(r.outOfRange || []).length).map((r) => r.chapter);
+  const unmapped = rows
+    .filter((r) => r.textbookChapters.length === 0 && !(r.outOfRange || []).length && !r.noTextbookCounterpart)
+    .map((r) => r.chapter);
   const outOfRange = rows.filter((r) => (r.outOfRange || []).length)
     .map((r) => ({ chapter: r.chapter, numbers: r.outOfRange, citation: r.citation }));
   const uncovered = [];

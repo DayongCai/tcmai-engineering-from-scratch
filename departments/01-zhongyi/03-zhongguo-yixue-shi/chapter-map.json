@@ -12,6 +12,7 @@
       "chapter": "01-xulun",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3162,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-qiyuan-yu-zaoqi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3269,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-chunqiu-qinhan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3118,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-weijin-suitang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2974,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-songjinyuan",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2984,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-mingqing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3060,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-jindai-dangdai",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3319,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-shaoshu-jiaoliu-shuzi",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3281,
       "citation": ""
     }

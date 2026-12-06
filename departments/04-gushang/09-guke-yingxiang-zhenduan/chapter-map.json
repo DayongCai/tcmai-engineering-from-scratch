@@ -12,6 +12,7 @@
       "chapter": "01-xulun-jishu",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3137,
       "citation": ""
     },
@@ -19,6 +20,7 @@
       "chapter": "02-zhengchang-jiepou",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2772,
       "citation": ""
     },
@@ -26,6 +28,7 @@
       "chapter": "03-jiben-bingbian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2767,
       "citation": ""
     },
@@ -33,6 +36,7 @@
       "chapter": "04-guzhe-tuowei",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 3012,
       "citation": ""
     },
@@ -40,6 +44,7 @@
       "chapter": "05-guanjie-chuangshang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2724,
       "citation": ""
     },
@@ -47,6 +52,7 @@
       "chapter": "06-jizhu-sunshang",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2683,
       "citation": ""
     },
@@ -54,6 +60,7 @@
       "chapter": "07-jizhu-tuibian",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2774,
       "citation": ""
     },
@@ -61,6 +68,7 @@
       "chapter": "08-ganran-yanxing",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2738,
       "citation": ""
     },
@@ -68,6 +76,7 @@
       "chapter": "09-guhuaisi-daixie",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2735,
       "citation": ""
     },
@@ -75,6 +84,7 @@
       "chapter": "10-zhongliu-ertong-jieru",
       "textbookChapters": [],
       "outOfRange": [],
+      "noTextbookCounterpart": false,
       "chars": 2915,
       "citation": ""
     }
