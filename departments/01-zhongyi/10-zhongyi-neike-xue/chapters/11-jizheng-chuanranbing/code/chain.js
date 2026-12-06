@@ -13,8 +13,8 @@ const DOC = path.resolve(__dirname, '../docs/zh.md');
 
 // 上一章（zhiti-jingluo-bingzheng）的核心判据，逐字
 const INHERITED = {
-  "criterion": "五个谓词分别是：痛（痹）、无力（痿）、不自主摇动（颤）、强急抽搐（痉）、部位痛（腰痛）。",
-  "use": "上一章用五个谓词把五节骨架撑起来；本章的两类知识挂了同一个字段名，槽位同名而语义不同。"
+  "criterion": "一个列表里串了两条轴，前四证并列，后两证递进。",
+  "use": "上一章说一个列表里串了两条轴；本章是同一问题的另一面——两类知识挂了同一个字段名，槽位同名而语义不同。"
 };
 
 function upstreamCriteria() {

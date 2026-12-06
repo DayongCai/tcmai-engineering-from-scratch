@@ -76,7 +76,7 @@ function problem(md) {
 function judgments(md, n = 6) {
   const out = [];
   const seen = new Set();
-  const SKIP = /^(MOTTO|PROBLEM|双根因定位|免责声明|边界声明|教材出处|出处|底本定位|课程信息|本章要解决的问题|本章的答法)/;
+  const SKIP = /^(MOTTO|PROBLEM|双根因定位|免责声明|边界声明|教材出处|出处|底本定位|底本状态|课程信息|本章要解决的问题|本章的答法|本章说明|数据来源|尺寸)/;
   for (const line of md.split('\n')) {
     if (/^\s*[|#>]/.test(line)) continue;
     const parts = line.split('**');
@@ -92,6 +92,8 @@ function judgments(md, n = 6) {
       if (!bold.some((b) => b.length >= 2 && s.includes(b))) return;
       const h = hz(s);
       if (h < 12 || h > 90) return;                 // 太短不成判断，太长是整段
+      if ((s.match(/、/g) || []).length >= 4) return;  // 证候/症状清单（「风寒：咽微痛、红肿不著…」）不是判断
+      if (/^[」』）】》]/.test(s)) return;              // 断行留下的半个引号，不是一句完整判断
       // 行末那句可能没有句号（正文常这样断行），但它仍是完整一句；行中缺句号的「…说得很准：」不算。
       const terminal = /[。！？]$/.test(s) || ci === chunks.length - 1;
       if (!terminal) return;
@@ -118,6 +120,7 @@ function judgments(md, n = 6) {
         const h = hz(s);
         if (h < 12 || h > 90) continue;
         if (!/[。！？]$/.test(s)) continue;
+        if (/^[」』）】》]/.test(s)) continue;
         if (!MARK.test(s)) continue;
         if (s.includes('*')) continue;
         if (seen.has(s)) continue;
