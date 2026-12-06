@@ -1,0 +1,139 @@
+{
+  "subject": "03-zhenjiu/20-xiaoer-tuina-xue",
+  "status": "partial",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-fazhan-jianshi",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "chars": 3783,
+      "citation": "教材《小儿推拿学》第 1 章「小儿推拿学发展简史」，4 个单元（1.1.1 明清以前、1.1.2 明清时期、1.2.1 学术流派、1.2.2 近现代发展），合计 8,422 字。底本为教材内容表的机器可读层 `standards/xiaoer-tuina/units.json`，课程章与教材单元的映射见 `standards/xiaoer-tuina/chapter-map.json`；本章每个规模数、引书数、数值命中数都由 `code/main.js` 从单元层现算。"
+    },
+    {
+      "chapter": "02-jichu-zhishi",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "chars": 4069,
+      "citation": "教材《小儿推拿学》第 2 章「小儿推拿基础知识」，4 个单元（2.1.1 生理特点、2.1.2 病理特点、2.2.1 望闻问切四诊、2.2.2 小儿辨证特点），合计 8,142 字。底本为 `standards/xiaoer-tuina/units.json`，映射见 `standards/xiaoer-tuina/chapter-map.json`；本章的字数、引书数、数值命中数由 `code/main.js` 现算。"
+    },
+    {
+      "chapter": "03-zhiliao-gaiyao",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "chars": 4096,
+      "citation": "教材《小儿推拿学》第 3 章「小儿推拿治疗概要」，5 个单元（3.1.1 治疗原则、3.2.1 操作前准备、3.2.2 操作要求、3.3.1 适应证与禁忌证、3.3.2 注意事项），合计 11,745 字。底本为 `standards/xiaoer-tuina/units.json`，映射见 `standards/xiaoer-tuina/chapter-map.json`；本章规模数与数值命中数由 `code/main.js` 现算。"
+    },
+    {
+      "chapter": "04-changyong-shoufa",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "chars": 3961,
+      "citation": "教材《小儿推拿学》第 4 章「小儿推拿常用手法」，7 个单元（4.1.1 推法揉法、4.1.2 按法摩法、4.1.3 捏法拿法、4.1.4 运法掐法、4.1.5 搓法摇法与其他、4.2.1 与 4.2.2 常用复式手法），合计 18,716 字。底本为 `standards/xiaoer-tuina/units.json`，映射见 `standards/xiaoer-tuina/chapter-map.json`；本章规模数与数值命中数由 `code/main.js` 现算。"
+    },
+    {
+      "chapter": "05-teding-xue",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "outOfRange": [],
+      "chars": 3793,
+      "citation": "教材《小儿推拿学》第 5 章「小儿推拿特定穴」，9 个单元（5.1.1—5.1.2 头面、5.2.1—5.2.2 胸腹、5.3.1 腰背、5.4.1—5.4.3 上肢、5.5.1 下肢），合计 17,693 字。底本为 `standards/xiaoer-tuina/units.json`，映射见 `standards/xiaoer-tuina/chapter-map.json`；本章规模数、数值命中数、各位点数由 `code/main.js` 现算。"
+    },
+    {
+      "chapter": "06-feixi-bingzheng",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "chars": 4106,
+      "citation": "教材《小儿推拿学》第 6 章「肺系病证」，4 个单元（6.1.1 感冒、6.2.1 咳嗽、6.3.1 哮喘、6.3.2 肺炎喘嗽），合计 13,136 字。底本为 `standards/xiaoer-tuina/units.json`，映射见 `standards/xiaoer-tuina/chapter-map.json`；本章规模数与数值命中数由 `code/main.js` 现算。"
+    },
+    {
+      "chapter": "07-pixi-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4145,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xinganxi-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4185,
+      "citation": ""
+    },
+    {
+      "chapter": "09-shenxi-wuguan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4304,
+      "citation": ""
+    },
+    {
+      "chapter": "10-xinshenger-zabing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3908,
+      "citation": ""
+    },
+    {
+      "chapter": "11-baojian-tuina",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3737,
+      "citation": ""
+    },
+    {
+      "chapter": "12-anquan-shuzihua",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4210,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "uncoveredTextbookChapters": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "unmappedCourseChapters": [
+      "07-pixi-bingzheng",
+      "08-xinganxi-bingzheng",
+      "09-shenxi-wuguan",
+      "10-xinshenger-zabing",
+      "11-baojian-tuina",
+      "12-anquan-shuzihua"
+    ],
+    "outOfRangeCitations": []
+  }
+}

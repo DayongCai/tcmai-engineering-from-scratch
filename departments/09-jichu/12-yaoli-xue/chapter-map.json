@@ -1,0 +1,411 @@
+{
+  "subject": "09-jichu/12-yaoli-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 49,
+  "chapters": [
+    {
+      "chapter": "01-introduction",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9266,
+      "citation": ""
+    },
+    {
+      "chapter": "02-pharmacodynamics",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9839,
+      "citation": ""
+    },
+    {
+      "chapter": "03-pharmacokinetics",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 10454,
+      "citation": ""
+    },
+    {
+      "chapter": "04-factors-affecting-drug-response",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 11235,
+      "citation": ""
+    },
+    {
+      "chapter": "05-autonomic-nervous-system-overview",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 11555,
+      "citation": ""
+    },
+    {
+      "chapter": "06-cholinergic-agonists",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8534,
+      "citation": ""
+    },
+    {
+      "chapter": "07-organophosphates-and-cholinesterase-reactivating-agents",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8551,
+      "citation": ""
+    },
+    {
+      "chapter": "08-cholinergic-antagonists",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9638,
+      "citation": ""
+    },
+    {
+      "chapter": "09-adrenergic-agonists",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7877,
+      "citation": ""
+    },
+    {
+      "chapter": "10-adrenergic-antagonists",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9109,
+      "citation": ""
+    },
+    {
+      "chapter": "11-local-anesthetics",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8658,
+      "citation": ""
+    },
+    {
+      "chapter": "12-general-anesthetics",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8402,
+      "citation": ""
+    },
+    {
+      "chapter": "13-sedative-hypnotics",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8070,
+      "citation": ""
+    },
+    {
+      "chapter": "14-antiepileptic-and-anticonvulsant-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8969,
+      "citation": ""
+    },
+    {
+      "chapter": "15-antipsychotic-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7813,
+      "citation": ""
+    },
+    {
+      "chapter": "16-drugs-for-neurodegenerative-diseases",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8277,
+      "citation": ""
+    },
+    {
+      "chapter": "17-antipyretic-analgesic-and-anti-inflammatory-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 10304,
+      "citation": ""
+    },
+    {
+      "chapter": "18-opioid-analgesics",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9758,
+      "citation": ""
+    },
+    {
+      "chapter": "19-central-nervous-system-stimulants",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 10111,
+      "citation": ""
+    },
+    {
+      "chapter": "20-histamine-and-antihistamines",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9017,
+      "citation": ""
+    },
+    {
+      "chapter": "21-other-autacoid-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9759,
+      "citation": ""
+    },
+    {
+      "chapter": "22-drugs-acting-on-cardiovascular-ion-channels",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9136,
+      "citation": ""
+    },
+    {
+      "chapter": "23-drugs-for-chronic-heart-failure",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 10024,
+      "citation": ""
+    },
+    {
+      "chapter": "24-antihypertensive-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 11576,
+      "citation": ""
+    },
+    {
+      "chapter": "25-antianginal-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7896,
+      "citation": ""
+    },
+    {
+      "chapter": "26-antiarrhythmic-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8591,
+      "citation": ""
+    },
+    {
+      "chapter": "27-antiatherosclerotic-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9130,
+      "citation": ""
+    },
+    {
+      "chapter": "28-diuretics-and-dehydrating-agents",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8505,
+      "citation": ""
+    },
+    {
+      "chapter": "29-gastrointestinal-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9425,
+      "citation": ""
+    },
+    {
+      "chapter": "30-respiratory-system-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7520,
+      "citation": ""
+    },
+    {
+      "chapter": "31-uterine-stimulants",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7962,
+      "citation": ""
+    },
+    {
+      "chapter": "32-antianemic-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7689,
+      "citation": ""
+    },
+    {
+      "chapter": "33-drugs-affecting-coagulation",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7831,
+      "citation": ""
+    },
+    {
+      "chapter": "34-adrenocortical-hormones",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9525,
+      "citation": ""
+    },
+    {
+      "chapter": "35-thyroid-hormones-and-antithyroid-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 10462,
+      "citation": ""
+    },
+    {
+      "chapter": "36-antihyperglycemic-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 11106,
+      "citation": ""
+    },
+    {
+      "chapter": "37-sex-hormones-and-contraceptives",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 11641,
+      "citation": ""
+    },
+    {
+      "chapter": "38-antimicrobial-drugs-overview",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 11832,
+      "citation": ""
+    },
+    {
+      "chapter": "39-synthetic-antibacterial-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 11908,
+      "citation": ""
+    },
+    {
+      "chapter": "40-beta-lactam-antibiotics",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9075,
+      "citation": ""
+    },
+    {
+      "chapter": "41-macrolides-lincosamides-and-polypeptide-antibiotics",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8337,
+      "citation": ""
+    },
+    {
+      "chapter": "42-aminoglycoside-antibiotics",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9354,
+      "citation": ""
+    },
+    {
+      "chapter": "43-tetracyclines-and-chloramphenicol",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9774,
+      "citation": ""
+    },
+    {
+      "chapter": "44-antifungal-and-antiviral-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 11602,
+      "citation": ""
+    },
+    {
+      "chapter": "45-antituberculosis-and-antileprosy-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8241,
+      "citation": ""
+    },
+    {
+      "chapter": "46-antiparasitic-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8801,
+      "citation": ""
+    },
+    {
+      "chapter": "47-anticancer-drugs",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 10655,
+      "citation": ""
+    },
+    {
+      "chapter": "48-immunosuppressants",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 10940,
+      "citation": ""
+    },
+    {
+      "chapter": "49-immunostimulants",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 11377,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-introduction",
+      "02-pharmacodynamics",
+      "03-pharmacokinetics",
+      "04-factors-affecting-drug-response",
+      "05-autonomic-nervous-system-overview",
+      "06-cholinergic-agonists",
+      "07-organophosphates-and-cholinesterase-reactivating-agents",
+      "08-cholinergic-antagonists",
+      "09-adrenergic-agonists",
+      "10-adrenergic-antagonists",
+      "11-local-anesthetics",
+      "12-general-anesthetics",
+      "13-sedative-hypnotics",
+      "14-antiepileptic-and-anticonvulsant-drugs",
+      "15-antipsychotic-drugs",
+      "16-drugs-for-neurodegenerative-diseases",
+      "17-antipyretic-analgesic-and-anti-inflammatory-drugs",
+      "18-opioid-analgesics",
+      "19-central-nervous-system-stimulants",
+      "20-histamine-and-antihistamines",
+      "21-other-autacoid-drugs",
+      "22-drugs-acting-on-cardiovascular-ion-channels",
+      "23-drugs-for-chronic-heart-failure",
+      "24-antihypertensive-drugs",
+      "25-antianginal-drugs",
+      "26-antiarrhythmic-drugs",
+      "27-antiatherosclerotic-drugs",
+      "28-diuretics-and-dehydrating-agents",
+      "29-gastrointestinal-drugs",
+      "30-respiratory-system-drugs",
+      "31-uterine-stimulants",
+      "32-antianemic-drugs",
+      "33-drugs-affecting-coagulation",
+      "34-adrenocortical-hormones",
+      "35-thyroid-hormones-and-antithyroid-drugs",
+      "36-antihyperglycemic-drugs",
+      "37-sex-hormones-and-contraceptives",
+      "38-antimicrobial-drugs-overview",
+      "39-synthetic-antibacterial-drugs",
+      "40-beta-lactam-antibiotics",
+      "41-macrolides-lincosamides-and-polypeptide-antibiotics",
+      "42-aminoglycoside-antibiotics",
+      "43-tetracyclines-and-chloramphenicol",
+      "44-antifungal-and-antiviral-drugs",
+      "45-antituberculosis-and-antileprosy-drugs",
+      "46-antiparasitic-drugs",
+      "47-anticancer-drugs",
+      "48-immunosuppressants",
+      "49-immunostimulants"
+    ],
+    "outOfRangeCitations": []
+  }
+}

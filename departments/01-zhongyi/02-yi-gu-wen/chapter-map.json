@@ -1,0 +1,83 @@
+{
+  "subject": "01-zhongyi/02-yi-gu-wen",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-gaishu-gongjushu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3429,
+      "citation": ""
+    },
+    {
+      "chapter": "02-hanzi-cihui",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3184,
+      "citation": ""
+    },
+    {
+      "chapter": "03-yufa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3211,
+      "citation": ""
+    },
+    {
+      "chapter": "04-duanju-jinyi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3423,
+      "citation": ""
+    },
+    {
+      "chapter": "05-zhuanji",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3134,
+      "citation": ""
+    },
+    {
+      "chapter": "06-yijing-yilun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3173,
+      "citation": ""
+    },
+    {
+      "chapter": "07-xuwen-yian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3571,
+      "citation": ""
+    },
+    {
+      "chapter": "08-shuzi-renwen",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3037,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-gaishu-gongjushu",
+      "02-hanzi-cihui",
+      "03-yufa",
+      "04-duanju-jinyi",
+      "05-zhuanji",
+      "06-yijing-yilun",
+      "07-xuwen-yian",
+      "08-shuzi-renwen"
+    ],
+    "outOfRangeCitations": []
+  }
+}

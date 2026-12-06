@@ -1,0 +1,211 @@
+{
+  "subject": "01-zhongyi/08-jingui-yaolue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 24,
+  "chapters": [
+    {
+      "chapter": "01-chengshu-zabing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2961,
+      "citation": ""
+    },
+    {
+      "chapter": "02-zangfu-chuanbian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4980,
+      "citation": ""
+    },
+    {
+      "chapter": "03-jing-shi-ye",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5031,
+      "citation": ""
+    },
+    {
+      "chapter": "04-baihe-huhuo",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5254,
+      "citation": ""
+    },
+    {
+      "chapter": "05-nueb-zhongfeng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5666,
+      "citation": ""
+    },
+    {
+      "chapter": "06-pibai-xulao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4788,
+      "citation": ""
+    },
+    {
+      "chapter": "07-tanyin-kesou",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5084,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xiaoke-linbing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4182,
+      "citation": ""
+    },
+    {
+      "chapter": "09-furen-sanpian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6894,
+      "citation": ""
+    },
+    {
+      "chapter": "10-zabing-peiwu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5198,
+      "citation": ""
+    },
+    {
+      "chapter": "11-pian7-feiwei-feiyong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4417,
+      "citation": ""
+    },
+    {
+      "chapter": "12-pian8-bentun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3400,
+      "citation": ""
+    },
+    {
+      "chapter": "13-pian9-xiongbi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3714,
+      "citation": ""
+    },
+    {
+      "chapter": "14-pian10-fuman-shanjia",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4537,
+      "citation": ""
+    },
+    {
+      "chapter": "15-pian11-zangfu-jiju",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4205,
+      "citation": ""
+    },
+    {
+      "chapter": "16-pian14-shuiqi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5661,
+      "citation": ""
+    },
+    {
+      "chapter": "17-pian15-huangdan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4174,
+      "citation": ""
+    },
+    {
+      "chapter": "18-pian16-jingji-tunv",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3844,
+      "citation": ""
+    },
+    {
+      "chapter": "19-pian17-outu-yueli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5500,
+      "citation": ""
+    },
+    {
+      "chapter": "20-pian18-chuangyong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3698,
+      "citation": ""
+    },
+    {
+      "chapter": "21-pian19-fujue-shanchong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3589,
+      "citation": ""
+    },
+    {
+      "chapter": "22-pian23-zaliaofang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4560,
+      "citation": ""
+    },
+    {
+      "chapter": "23-pian24-qinshou-jinji",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4998,
+      "citation": ""
+    },
+    {
+      "chapter": "24-pian25-guoshi-jinji",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4456,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-chengshu-zabing",
+      "02-zangfu-chuanbian",
+      "03-jing-shi-ye",
+      "04-baihe-huhuo",
+      "05-nueb-zhongfeng",
+      "06-pibai-xulao",
+      "07-tanyin-kesou",
+      "08-xiaoke-linbing",
+      "09-furen-sanpian",
+      "10-zabing-peiwu",
+      "11-pian7-feiwei-feiyong",
+      "12-pian8-bentun",
+      "13-pian9-xiongbi",
+      "14-pian10-fuman-shanjia",
+      "15-pian11-zangfu-jiju",
+      "16-pian14-shuiqi",
+      "17-pian15-huangdan",
+      "18-pian16-jingji-tunv",
+      "19-pian17-outu-yueli",
+      "20-pian18-chuangyong",
+      "21-pian19-fujue-shanchong",
+      "22-pian23-zaliaofang",
+      "23-pian24-qinshou-jinji",
+      "24-pian25-guoshi-jinji"
+    ],
+    "outOfRangeCitations": []
+  }
+}

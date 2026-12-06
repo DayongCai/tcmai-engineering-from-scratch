@@ -1,0 +1,115 @@
+{
+  "subject": "01-zhongyi/20-zhongyi-jingshenbing-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-xulun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3157,
+      "citation": ""
+    },
+    {
+      "chapter": "02-lilun-jichu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2973,
+      "citation": ""
+    },
+    {
+      "chapter": "03-bingyin-bingji",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3073,
+      "citation": ""
+    },
+    {
+      "chapter": "04-zhenduan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3223,
+      "citation": ""
+    },
+    {
+      "chapter": "05-zhiliao-yuanze",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3181,
+      "citation": ""
+    },
+    {
+      "chapter": "06-dianzheng-kuangzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3080,
+      "citation": ""
+    },
+    {
+      "chapter": "07-yubing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3249,
+      "citation": ""
+    },
+    {
+      "chapter": "08-bumian-jiaolv",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3255,
+      "citation": ""
+    },
+    {
+      "chapter": "09-xianzheng-fazuoxing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3195,
+      "citation": ""
+    },
+    {
+      "chapter": "10-chidai-zhanwang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3643,
+      "citation": ""
+    },
+    {
+      "chapter": "11-qita-zhangai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3561,
+      "citation": ""
+    },
+    {
+      "chapter": "12-jiehe-kangfu-shuzihua",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3641,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xulun",
+      "02-lilun-jichu",
+      "03-bingyin-bingji",
+      "04-zhenduan",
+      "05-zhiliao-yuanze",
+      "06-dianzheng-kuangzheng",
+      "07-yubing",
+      "08-bumian-jiaolv",
+      "09-xianzheng-fazuoxing",
+      "10-chidai-zhanwang",
+      "11-qita-zhangai",
+      "12-jiehe-kangfu-shuzihua"
+    ],
+    "outOfRangeCitations": []
+  }
+}

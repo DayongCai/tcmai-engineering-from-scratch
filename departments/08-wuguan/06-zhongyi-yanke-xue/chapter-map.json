@@ -1,0 +1,99 @@
+{
+  "subject": "08-wuguan/06-zhongyi-yanke-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-wulun-bakuo",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2988,
+      "citation": ""
+    },
+    {
+      "chapter": "02-sizhen-shili",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2681,
+      "citation": ""
+    },
+    {
+      "chapter": "03-waizhang-yanbing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2703,
+      "citation": ""
+    },
+    {
+      "chapter": "04-neizhang-yanbing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2831,
+      "citation": ""
+    },
+    {
+      "chapter": "05-jinshi-pilao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2703,
+      "citation": ""
+    },
+    {
+      "chapter": "06-ganyan-jianbanxian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2721,
+      "citation": ""
+    },
+    {
+      "chapter": "07-qingguangyan-shishenjing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2702,
+      "citation": ""
+    },
+    {
+      "chapter": "08-dichuxue-tangwang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2712,
+      "citation": ""
+    },
+    {
+      "chapter": "09-waizhi-yonganquan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2820,
+      "citation": ""
+    },
+    {
+      "chapter": "10-liaoxiao-suifang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2683,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-wulun-bakuo",
+      "02-sizhen-shili",
+      "03-waizhang-yanbing",
+      "04-neizhang-yanbing",
+      "05-jinshi-pilao",
+      "06-ganyan-jianbanxian",
+      "07-qingguangyan-shishenjing",
+      "08-dichuxue-tangwang",
+      "09-waizhi-yonganquan",
+      "10-liaoxiao-suifang"
+    ],
+    "outOfRangeCitations": []
+  }
+}

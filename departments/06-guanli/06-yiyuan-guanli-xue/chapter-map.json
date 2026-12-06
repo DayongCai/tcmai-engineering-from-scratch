@@ -1,0 +1,99 @@
+{
+  "subject": "06-guanli/06-yiyuan-guanli-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 20,
+  "chapters": [
+    {
+      "chapter": "01-y1",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2890,
+      "citation": ""
+    },
+    {
+      "chapter": "02-y2",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2978,
+      "citation": ""
+    },
+    {
+      "chapter": "03-y3",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3041,
+      "citation": ""
+    },
+    {
+      "chapter": "04-y4",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3044,
+      "citation": ""
+    },
+    {
+      "chapter": "05-y5",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2826,
+      "citation": ""
+    },
+    {
+      "chapter": "06-y6",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2851,
+      "citation": ""
+    },
+    {
+      "chapter": "07-y7",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2888,
+      "citation": ""
+    },
+    {
+      "chapter": "08-y8",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2897,
+      "citation": ""
+    },
+    {
+      "chapter": "09-y9",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3135,
+      "citation": ""
+    },
+    {
+      "chapter": "10-y10",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3164,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-y1",
+      "02-y2",
+      "03-y3",
+      "04-y4",
+      "05-y5",
+      "06-y6",
+      "07-y7",
+      "08-y8",
+      "09-y9",
+      "10-y10"
+    ],
+    "outOfRangeCitations": []
+  }
+}

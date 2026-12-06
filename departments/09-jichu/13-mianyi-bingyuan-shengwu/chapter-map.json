@@ -1,0 +1,169 @@
+{
+  "subject": "09-jichu/13-mianyi-bingyuan-shengwu",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 15,
+  "chapters": [
+    {
+      "chapter": "01-mianyi-xulun",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "chars": 4177,
+      "citation": "教材·第1章·1.1"
+    },
+    {
+      "chapter": "02-kangyuan",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "chars": 4120,
+      "citation": "教材·第2章·2.1"
+    },
+    {
+      "chapter": "03-mianyi-fenzi",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "chars": 4160,
+      "citation": "教材·第3章·3.1"
+    },
+    {
+      "chapter": "04-mianyi-xibao",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "chars": 4176,
+      "citation": "教材·第4章·4.1"
+    },
+    {
+      "chapter": "05-mianyi-yingda",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "chars": 4095,
+      "citation": "教材·第5章·5.1"
+    },
+    {
+      "chapter": "06-chaomin-fanying",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "chars": 3986,
+      "citation": "教材·第6章·6.1"
+    },
+    {
+      "chapter": "07-mianyi-yingyong",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [],
+      "chars": 4175,
+      "citation": "教材·第7章·7.1"
+    },
+    {
+      "chapter": "08-bingyuan-xulun",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "chars": 4071,
+      "citation": "教材·第8章·8.1"
+    },
+    {
+      "chapter": "09-xijun-zonglun",
+      "textbookChapters": [
+        9
+      ],
+      "outOfRange": [],
+      "chars": 4175,
+      "citation": "教材·第9章·9.1"
+    },
+    {
+      "chapter": "10-changjian-xijun",
+      "textbookChapters": [
+        10
+      ],
+      "outOfRange": [],
+      "chars": 3936,
+      "citation": "教材·第10章·10.1"
+    },
+    {
+      "chapter": "11-bingdu-zonglun",
+      "textbookChapters": [
+        11
+      ],
+      "outOfRange": [],
+      "chars": 3609,
+      "citation": "教材·第11章·11.1"
+    },
+    {
+      "chapter": "12-changjian-bingdu",
+      "textbookChapters": [
+        12
+      ],
+      "outOfRange": [],
+      "chars": 3599,
+      "citation": "教材·第12章·12.1"
+    },
+    {
+      "chapter": "13-zhenjunxue",
+      "textbookChapters": [
+        13
+      ],
+      "outOfRange": [],
+      "chars": 3250,
+      "citation": "教材·第13章·13.1"
+    },
+    {
+      "chapter": "14-jishengchong-gaishu",
+      "textbookChapters": [
+        14
+      ],
+      "outOfRange": [],
+      "chars": 3386,
+      "citation": "教材·第14章·14.1"
+    },
+    {
+      "chapter": "15-changjian-jishengchong",
+      "textbookChapters": [
+        15
+      ],
+      "outOfRange": [],
+      "chars": 3696,
+      "citation": "教材·第15章·15.1"
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": []
+  }
+}

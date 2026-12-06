@@ -1,0 +1,67 @@
+{
+  "subject": "02-zhongyao/19-zhongyao-zhuanye-shijian",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 6,
+  "chapters": [
+    {
+      "chapter": "01-changdi-diaoyan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3579,
+      "citation": ""
+    },
+    {
+      "chapter": "02-jianding-shijian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3220,
+      "citation": ""
+    },
+    {
+      "chapter": "03-paozhi-chejian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4129,
+      "citation": ""
+    },
+    {
+      "chapter": "04-zhiji-zhongshi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3490,
+      "citation": ""
+    },
+    {
+      "chapter": "05-yaofang-suifang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3977,
+      "citation": ""
+    },
+    {
+      "chapter": "06-shijian-baogao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4031,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-changdi-diaoyan",
+      "02-jianding-shijian",
+      "03-paozhi-chejian",
+      "04-zhiji-zhongshi",
+      "05-yaofang-suifang",
+      "06-shijian-baogao"
+    ],
+    "outOfRangeCitations": []
+  }
+}

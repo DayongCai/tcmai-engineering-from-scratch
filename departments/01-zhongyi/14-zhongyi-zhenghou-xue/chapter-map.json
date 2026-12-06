@@ -1,0 +1,235 @@
+{
+  "subject": "01-zhongyi/14-zhongyi-zhenghou-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-s01-bing-zheng-hou",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3227,
+      "citation": ""
+    },
+    {
+      "chapter": "02-s02-zheng-de-neirong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3143,
+      "citation": ""
+    },
+    {
+      "chapter": "03-s03-mingming-yu-fenlei",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3125,
+      "citation": ""
+    },
+    {
+      "chapter": "04-s04-neihan-waiyan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3149,
+      "citation": ""
+    },
+    {
+      "chapter": "05-s05-chuanbian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3075,
+      "citation": ""
+    },
+    {
+      "chapter": "06-s06-qiuyin-shang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3109,
+      "citation": ""
+    },
+    {
+      "chapter": "07-s07-qiuyin-xia",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3047,
+      "citation": ""
+    },
+    {
+      "chapter": "08-s08-sheny-in-dingwei",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3033,
+      "citation": ""
+    },
+    {
+      "chapter": "09-s09-jianbie-quishe",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3090,
+      "citation": ""
+    },
+    {
+      "chapter": "10-s10-lunzhi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3127,
+      "citation": ""
+    },
+    {
+      "chapter": "11-s11-cidian-caozuo",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3281,
+      "citation": ""
+    },
+    {
+      "chapter": "12-s12-zonghe-shicao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3166,
+      "citation": ""
+    },
+    {
+      "chapter": "13-m01-feng-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2975,
+      "citation": ""
+    },
+    {
+      "chapter": "14-m02-han-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2961,
+      "citation": ""
+    },
+    {
+      "chapter": "15-m03-shu-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2979,
+      "citation": ""
+    },
+    {
+      "chapter": "16-m04-shi-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2986,
+      "citation": ""
+    },
+    {
+      "chapter": "17-m05-zao-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3034,
+      "citation": ""
+    },
+    {
+      "chapter": "18-m06-huo-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2967,
+      "citation": ""
+    },
+    {
+      "chapter": "19-m07-qi-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2966,
+      "citation": ""
+    },
+    {
+      "chapter": "20-m08-yu-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2982,
+      "citation": ""
+    },
+    {
+      "chapter": "21-m09-tan-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3034,
+      "citation": ""
+    },
+    {
+      "chapter": "22-m10-yin-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2957,
+      "citation": ""
+    },
+    {
+      "chapter": "23-m11-shiji-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2962,
+      "citation": ""
+    },
+    {
+      "chapter": "24-m12-xu-men",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3020,
+      "citation": ""
+    },
+    {
+      "chapter": "25-s13-zhengxiang-xue",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3025,
+      "citation": ""
+    },
+    {
+      "chapter": "26-s14-weihou-shunni",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2980,
+      "citation": ""
+    },
+    {
+      "chapter": "27-s15-zheng-fa-fang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3014,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-s01-bing-zheng-hou",
+      "02-s02-zheng-de-neirong",
+      "03-s03-mingming-yu-fenlei",
+      "04-s04-neihan-waiyan",
+      "05-s05-chuanbian",
+      "06-s06-qiuyin-shang",
+      "07-s07-qiuyin-xia",
+      "08-s08-sheny-in-dingwei",
+      "09-s09-jianbie-quishe",
+      "10-s10-lunzhi",
+      "11-s11-cidian-caozuo",
+      "12-s12-zonghe-shicao",
+      "13-m01-feng-men",
+      "14-m02-han-men",
+      "15-m03-shu-men",
+      "16-m04-shi-men",
+      "17-m05-zao-men",
+      "18-m06-huo-men",
+      "19-m07-qi-men",
+      "20-m08-yu-men",
+      "21-m09-tan-men",
+      "22-m10-yin-men",
+      "23-m11-shiji-men",
+      "24-m12-xu-men",
+      "25-s13-zhengxiang-xue",
+      "26-s14-weihou-shunni",
+      "27-s15-zheng-fa-fang"
+    ],
+    "outOfRangeCitations": []
+  }
+}

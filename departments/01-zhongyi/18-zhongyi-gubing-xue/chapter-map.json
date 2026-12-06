@@ -1,0 +1,115 @@
+{
+  "subject": "01-zhongyi/18-zhongyi-gubing-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-gaishu-yuanliu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2991,
+      "citation": ""
+    },
+    {
+      "chapter": "02-fenlei-bingyin-bingji",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3064,
+      "citation": ""
+    },
+    {
+      "chapter": "03-linchuang-zhencha",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3001,
+      "citation": ""
+    },
+    {
+      "chapter": "04-zhiliao-fangfa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3061,
+      "citation": ""
+    },
+    {
+      "chapter": "05-huaxing-guisuiyan-guanjieyan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3039,
+      "citation": ""
+    },
+    {
+      "chapter": "06-gu-guanjie-jiehe",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2955,
+      "citation": ""
+    },
+    {
+      "chapter": "07-gu-zhongliu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2942,
+      "citation": ""
+    },
+    {
+      "chapter": "08-gu-daixie",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2981,
+      "citation": ""
+    },
+    {
+      "chapter": "09-gu-quexue-xingsi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3040,
+      "citation": ""
+    },
+    {
+      "chapter": "10-tuixing-mianyixing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3021,
+      "citation": ""
+    },
+    {
+      "chapter": "11-gu-jixing-ruangu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3122,
+      "citation": ""
+    },
+    {
+      "chapter": "12-kangfu-shuzihua",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2952,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-gaishu-yuanliu",
+      "02-fenlei-bingyin-bingji",
+      "03-linchuang-zhencha",
+      "04-zhiliao-fangfa",
+      "05-huaxing-guisuiyan-guanjieyan",
+      "06-gu-guanjie-jiehe",
+      "07-gu-zhongliu",
+      "08-gu-daixie",
+      "09-gu-quexue-xingsi",
+      "10-tuixing-mianyixing",
+      "11-gu-jixing-ruangu",
+      "12-kangfu-shuzihua"
+    ],
+    "outOfRangeCitations": []
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "subject": "05-huli/03-jiankang-pinggu",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-sishiying-kuangjia",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3101,
+      "citation": ""
+    },
+    {
+      "chapter": "02-shengli-shiying",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3160,
+      "citation": ""
+    },
+    {
+      "chapter": "03-xinli-shiying",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2999,
+      "citation": ""
+    },
+    {
+      "chapter": "04-shehui-shiying",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2980,
+      "citation": ""
+    },
+    {
+      "chapter": "05-huanjing-shiying",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3044,
+      "citation": ""
+    },
+    {
+      "chapter": "06-zonghe-panduan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2963,
+      "citation": ""
+    },
+    {
+      "chapter": "07-jilu-goutong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2956,
+      "citation": ""
+    },
+    {
+      "chapter": "08-piancha-zhili",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2977,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-sishiying-kuangjia",
+      "02-shengli-shiying",
+      "03-xinli-shiying",
+      "04-shehui-shiying",
+      "05-huanjing-shiying",
+      "06-zonghe-panduan",
+      "07-jilu-goutong",
+      "08-piancha-zhili"
+    ],
+    "outOfRangeCitations": []
+  }
+}

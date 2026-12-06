@@ -1,0 +1,199 @@
+{
+  "subject": "09-jichu/14-jibing-xue-jichu",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-gaishu-jibing-gainian",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "chars": 3289,
+      "citation": "教材·第1章·1.1–1.4（12 个单元，19,998 汉字）。本章的框架表与验收题为**教学设定**，用于课堂演练，不是诊断标准。"
+    },
+    {
+      "chapter": "02-sunshang-yu-shiying",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "chars": 2847,
+      "citation": "教材·第2章·2.1–2.4（12 个单元，20,020 汉字）。本章的对照表与验收题为**教学设定**，用于课堂演练。"
+    },
+    {
+      "chapter": "03-yanzheng-yu-xiufu",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "chars": 2778,
+      "citation": "教材·第3章·3.1–3.4（12 个单元，19,824 汉字）。本章的配比表与验收题为**教学设定**，用于课堂演练。"
+    },
+    {
+      "chapter": "04-xunhuan-zhangai",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "chars": 2886,
+      "citation": "教材·第4章·4.1–4.4（12 个单元，20,411 汉字）。本章的方向表与验收题为**教学设定**，用于课堂演练。"
+    },
+    {
+      "chapter": "05-shuidianjie-suojian-wenluan",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "chars": 2996,
+      "citation": "教材·第5章·5.1–5.4（12 个单元，20,102 汉字）。本章的三维表与验收题为**教学设定**，用于课堂演练。"
+    },
+    {
+      "chapter": "06-queyang-yu-fare",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "chars": 2777,
+      "citation": "教材·第6章·6.1–6.4（12 个单元，20,060 汉字）。本章的对照表与验收题为**教学设定**，用于课堂演练。"
+    },
+    {
+      "chapter": "07-xiuke-yu-yingji",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [],
+      "chars": 3440,
+      "citation": "教材·第7章·7.1–7.4（12 个单元）。本章的分期对照表与演练题为**教学设定**，用于课堂推演，不是处置流程。"
+    },
+    {
+      "chapter": "08-zhongliu",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "chars": 3214,
+      "citation": "教材·第8章·8.1–8.4（12 个单元）。本章的对照表与改写题为**教学设定**，用于课堂演练，不是判定标准。"
+    },
+    {
+      "chapter": "09-xinxueguan-jibing",
+      "textbookChapters": [
+        9
+      ],
+      "outOfRange": [],
+      "chars": 3281,
+      "citation": "教材·第9章·9.1–9.4（12 个单元）。本章的环节对照表与演练题为**教学设定**，用于课堂推演，不是诊疗口径。"
+    },
+    {
+      "chapter": "10-huxi-xitong-jibing",
+      "textbookChapters": [
+        10
+      ],
+      "outOfRange": [],
+      "chars": 3245,
+      "citation": "教材·第10章·10.1–10.4（12 个单元）。本章的环节分类表与演练题为**教学设定**，用于课堂演练，不是临床口径。"
+    },
+    {
+      "chapter": "11-xiaohua-miniao-jibing",
+      "textbookChapters": [
+        11
+      ],
+      "outOfRange": [],
+      "chars": 3145,
+      "citation": "教材·第11章·11.1–11.4（12 个单元）。本章的层次对照表与演练题为**教学设定**，用于课堂演练，不是判定标准。"
+    },
+    {
+      "chapter": "12-mianyi-bingyuan-jibing",
+      "textbookChapters": [
+        12
+      ],
+      "outOfRange": [],
+      "chars": 3517,
+      "citation": "教材·第12章·12.1–12.4（12 个单元）。本章的环节对照表与演练题为**教学设定**，用于课堂演练，不是检验口径。"
+    },
+    {
+      "chapter": "13-yaowu-zuoyong-jichu",
+      "textbookChapters": [
+        13
+      ],
+      "outOfRange": [],
+      "chars": 3269,
+      "citation": "教材·第13章·13.1–13.4（12 个单元）。本章的核对表、观察时点与演练题均为**教学设定**，用于课堂演练，不是操作规程。"
+    },
+    {
+      "chapter": "14-kangganran-kangyan",
+      "textbookChapters": [
+        14
+      ],
+      "outOfRange": [],
+      "chars": 2865,
+      "citation": "教材·第14章·14.1–14.4（12 个单元）。本章的核对表与演练题为**教学设定**。"
+    },
+    {
+      "chapter": "15-zhongliu-manxingbing-zhiliao",
+      "textbookChapters": [
+        15
+      ],
+      "outOfRange": [],
+      "chars": 2842,
+      "citation": "教材·第15章·15.1–15.4（12 个单元）。本章的话术对照表与演练题为**教学设定**。"
+    },
+    {
+      "chapter": "16-jibing-fangzhi-kangfu",
+      "textbookChapters": [
+        16
+      ],
+      "outOfRange": [],
+      "chars": 2879,
+      "citation": "教材·第16章·16.1–16.4（12 个单元）。本章的时点表与闭环检查为**教学设定**。"
+    },
+    {
+      "chapter": "17-lunli-yu-goutong",
+      "textbookChapters": [
+        17
+      ],
+      "outOfRange": [],
+      "chars": 2816,
+      "citation": "教材·第17章·17.1–17.4（12 个单元）。本章的告知清单与文本替换表为**教学设定**。"
+    },
+    {
+      "chapter": "18-pingtai-lianjie",
+      "textbookChapters": [
+        18
+      ],
+      "outOfRange": [],
+      "chars": 2848,
+      "citation": "教材·第18章·18.1–18.4（12 个单元）；单元总量、章数与各章字数按 `standards/jibing-xue-jichu/units.json` 现算。课程侧的目录映射与校验命令为**教学设定**，随仓库结构变化而变。"
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": []
+  }
+}

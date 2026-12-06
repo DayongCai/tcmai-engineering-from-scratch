@@ -1,0 +1,243 @@
+{
+  "subject": "01-zhongyi/22-zhongyi-biye-sheji",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 28,
+  "chapters": [
+    {
+      "chapter": "01-tongyong-liucheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3183,
+      "citation": ""
+    },
+    {
+      "chapter": "02-zhongyi-zhenghou-paisheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3166,
+      "citation": ""
+    },
+    {
+      "chapter": "03-zhongyi-xuepai-cibiao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2981,
+      "citation": ""
+    },
+    {
+      "chapter": "04-zhongyi-zhexue-fanchou",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3127,
+      "citation": ""
+    },
+    {
+      "chapter": "05-zhongyao-xingzhuang-jiexi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3122,
+      "citation": ""
+    },
+    {
+      "chapter": "06-zhongyao-fangji-yaowei",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3020,
+      "citation": ""
+    },
+    {
+      "chapter": "07-zhongyao-yaoli-nandu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2988,
+      "citation": ""
+    },
+    {
+      "chapter": "08-zhenjiu-jingluo-diben",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3046,
+      "citation": ""
+    },
+    {
+      "chapter": "09-zhenjiu-shuxue-guishu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3142,
+      "citation": ""
+    },
+    {
+      "chapter": "10-zhenjiu-zhishishu-guadian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2960,
+      "citation": ""
+    },
+    {
+      "chapter": "11-gushang-gubing-qianyi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3082,
+      "citation": ""
+    },
+    {
+      "chapter": "12-gushang-chuangshang-shijianchuang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3009,
+      "citation": ""
+    },
+    {
+      "chapter": "13-gushang-kangfu-pingding",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3049,
+      "citation": ""
+    },
+    {
+      "chapter": "14-huli-pinggu-diben",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2976,
+      "citation": ""
+    },
+    {
+      "chapter": "15-huli-jiaoban-sbar",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3124,
+      "citation": ""
+    },
+    {
+      "chapter": "16-huli-yangsheng-fangan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3036,
+      "citation": ""
+    },
+    {
+      "chapter": "17-guanli-tongji-diben",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3006,
+      "citation": ""
+    },
+    {
+      "chapter": "18-guanli-fugaidu-baobiao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2981,
+      "citation": ""
+    },
+    {
+      "chapter": "19-guanli-zhengce-guadian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2963,
+      "citation": ""
+    },
+    {
+      "chapter": "20-zhineng-icd-jiansuo",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3072,
+      "citation": ""
+    },
+    {
+      "chapter": "21-zhineng-yuyi-zhangliang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3007,
+      "citation": ""
+    },
+    {
+      "chapter": "22-zhineng-zhibiao-shibai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3001,
+      "citation": ""
+    },
+    {
+      "chapter": "23-wuguan-mianbu-wangzhen",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3048,
+      "citation": ""
+    },
+    {
+      "chapter": "24-wuguan-fangji-shai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2984,
+      "citation": ""
+    },
+    {
+      "chapter": "25-wuguan-guangxue-canliang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2989,
+      "citation": ""
+    },
+    {
+      "chapter": "26-jichu-bingli-diben",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3016,
+      "citation": ""
+    },
+    {
+      "chapter": "27-jichu-bingsheng-jiuzhou",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3010,
+      "citation": ""
+    },
+    {
+      "chapter": "28-jichu-shengli-zhengchangzhi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2983,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-tongyong-liucheng",
+      "02-zhongyi-zhenghou-paisheng",
+      "03-zhongyi-xuepai-cibiao",
+      "04-zhongyi-zhexue-fanchou",
+      "05-zhongyao-xingzhuang-jiexi",
+      "06-zhongyao-fangji-yaowei",
+      "07-zhongyao-yaoli-nandu",
+      "08-zhenjiu-jingluo-diben",
+      "09-zhenjiu-shuxue-guishu",
+      "10-zhenjiu-zhishishu-guadian",
+      "11-gushang-gubing-qianyi",
+      "12-gushang-chuangshang-shijianchuang",
+      "13-gushang-kangfu-pingding",
+      "14-huli-pinggu-diben",
+      "15-huli-jiaoban-sbar",
+      "16-huli-yangsheng-fangan",
+      "17-guanli-tongji-diben",
+      "18-guanli-fugaidu-baobiao",
+      "19-guanli-zhengce-guadian",
+      "20-zhineng-icd-jiansuo",
+      "21-zhineng-yuyi-zhangliang",
+      "22-zhineng-zhibiao-shibai",
+      "23-wuguan-mianbu-wangzhen",
+      "24-wuguan-fangji-shai",
+      "25-wuguan-guangxue-canliang",
+      "26-jichu-bingli-diben",
+      "27-jichu-bingsheng-jiuzhou",
+      "28-jichu-shengli-zhengchangzhi"
+    ],
+    "outOfRangeCitations": []
+  }
+}

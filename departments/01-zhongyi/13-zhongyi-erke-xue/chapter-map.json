@@ -1,0 +1,131 @@
+{
+  "subject": "01-zhongyi/13-zhongyi-erke-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 14,
+  "chapters": [
+    {
+      "chapter": "01-fazhan-gaishu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3461,
+      "citation": ""
+    },
+    {
+      "chapter": "02-shengli-bingli-tedian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3342,
+      "citation": ""
+    },
+    {
+      "chapter": "03-shengzhang-yangyu-baojian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3123,
+      "citation": ""
+    },
+    {
+      "chapter": "04-erke-sizhen",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3149,
+      "citation": ""
+    },
+    {
+      "chapter": "05-bianzheng-zhifa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2946,
+      "citation": ""
+    },
+    {
+      "chapter": "06-feixi-jibing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3134,
+      "citation": ""
+    },
+    {
+      "chapter": "07-pixi-jibing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3043,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xingan-jibing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3171,
+      "citation": ""
+    },
+    {
+      "chapter": "09-shenxi-jibing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3020,
+      "citation": ""
+    },
+    {
+      "chapter": "10-chuanranbing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2958,
+      "citation": ""
+    },
+    {
+      "chapter": "11-chongzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3033,
+      "citation": ""
+    },
+    {
+      "chapter": "12-xinshenger-jibing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3048,
+      "citation": ""
+    },
+    {
+      "chapter": "13-qita-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3043,
+      "citation": ""
+    },
+    {
+      "chapter": "14-jizhen-shuzihua",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3503,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-fazhan-gaishu",
+      "02-shengli-bingli-tedian",
+      "03-shengzhang-yangyu-baojian",
+      "04-erke-sizhen",
+      "05-bianzheng-zhifa",
+      "06-feixi-jibing",
+      "07-pixi-jibing",
+      "08-xingan-jibing",
+      "09-shenxi-jibing",
+      "10-chuanranbing",
+      "11-chongzheng",
+      "12-xinshenger-jibing",
+      "13-qita-bingzheng",
+      "14-jizhen-shuzihua"
+    ],
+    "outOfRangeCitations": []
+  }
+}

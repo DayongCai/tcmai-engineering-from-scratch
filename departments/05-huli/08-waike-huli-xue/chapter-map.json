@@ -1,0 +1,123 @@
+{
+  "subject": "05-huli/08-waike-huli-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-gaishu-moshi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3114,
+      "citation": ""
+    },
+    {
+      "chapter": "02-weishoushu-jichu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3635,
+      "citation": ""
+    },
+    {
+      "chapter": "03-pinggu-jishu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3291,
+      "citation": ""
+    },
+    {
+      "chapter": "04-ganran-yeti",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3230,
+      "citation": ""
+    },
+    {
+      "chapter": "05-bingfazheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3294,
+      "citation": ""
+    },
+    {
+      "chapter": "06-puwai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3055,
+      "citation": ""
+    },
+    {
+      "chapter": "07-shenwai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3134,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xiongwai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2946,
+      "citation": ""
+    },
+    {
+      "chapter": "09-miniao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2945,
+      "citation": ""
+    },
+    {
+      "chapter": "10-guke",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2973,
+      "citation": ""
+    },
+    {
+      "chapter": "11-xueguan-shaoshang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3035,
+      "citation": ""
+    },
+    {
+      "chapter": "12-shoushushi-mazui",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3060,
+      "citation": ""
+    },
+    {
+      "chapter": "13-zhiliang-pingtai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3065,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-gaishu-moshi",
+      "02-weishoushu-jichu",
+      "03-pinggu-jishu",
+      "04-ganran-yeti",
+      "05-bingfazheng",
+      "06-puwai",
+      "07-shenwai",
+      "08-xiongwai",
+      "09-miniao",
+      "10-guke",
+      "11-xueguan-shaoshang",
+      "12-shoushushi-mazui",
+      "13-zhiliang-pingtai"
+    ],
+    "outOfRangeCitations": []
+  }
+}

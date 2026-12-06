@@ -1,0 +1,141 @@
+{
+  "subject": "08-wuguan/10-yanke-yingxiang-jiancha",
+  "status": "partial",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-e101",
+      "textbookChapters": [
+        3,
+        5
+      ],
+      "outOfRange": [],
+      "chars": 3656,
+      "citation": "教材·第3章·3.1.1（五轮学说）；教材·第5章·5.1.2（望诊与辨内外障）"
+    },
+    {
+      "chapter": "02-e102",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "chars": 4050,
+      "citation": "教材·第2章·2.1.1（眼球解剖）；教材·第2章·2.2.1（视觉功能）"
+    },
+    {
+      "chapter": "03-e103",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [
+        9
+      ],
+      "chars": 4172,
+      "citation": "教材·第8章·8.2.2（赤脉传睛与窝肉攀睛）；教材·第9章·9.2.3（白睛病变证）"
+    },
+    {
+      "chapter": "04-e104",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [
+        11
+      ],
+      "chars": 4142,
+      "citation": "教材·第5章·5.2.1（眼科器械检查）；教材·第11章·11.2.2（圆翳内障）"
+    },
+    {
+      "chapter": "05-e105",
+      "textbookChapters": [],
+      "outOfRange": [
+        11
+      ],
+      "chars": 4169,
+      "citation": "教材·第11章·11.2.1（瞳神紧小与绿风内障）"
+    },
+    {
+      "chapter": "06-e106",
+      "textbookChapters": [],
+      "outOfRange": [
+        11
+      ],
+      "chars": 4174,
+      "citation": "教材·第11章·11.2.3（眼底病）；教材·第11章·11.2.4（眼底病证治）"
+    },
+    {
+      "chapter": "07-e107",
+      "textbookChapters": [],
+      "outOfRange": [
+        11
+      ],
+      "chars": 4148,
+      "citation": "教材·第11章·11.2.4（眼底病证治）；教材·第11章·11.1.1（概述与病因病机）"
+    },
+    {
+      "chapter": "08-e108",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "chars": 4166,
+      "citation": "教材·卫生信息管理·第8章·8.2.2（数据加密与脱敏）；8.2.3（审计与留痕）"
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      2,
+      3,
+      5,
+      8
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      4,
+      6,
+      7
+    ],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "03-e103",
+        "numbers": [
+          9
+        ],
+        "citation": "教材·第8章·8.2.2（赤脉传睛与窝肉攀睛）；教材·第9章·9.2.3（白睛病变证）"
+      },
+      {
+        "chapter": "04-e104",
+        "numbers": [
+          11
+        ],
+        "citation": "教材·第5章·5.2.1（眼科器械检查）；教材·第11章·11.2.2（圆翳内障）"
+      },
+      {
+        "chapter": "05-e105",
+        "numbers": [
+          11
+        ],
+        "citation": "教材·第11章·11.2.1（瞳神紧小与绿风内障）"
+      },
+      {
+        "chapter": "06-e106",
+        "numbers": [
+          11
+        ],
+        "citation": "教材·第11章·11.2.3（眼底病）；教材·第11章·11.2.4（眼底病证治）"
+      },
+      {
+        "chapter": "07-e107",
+        "numbers": [
+          11
+        ],
+        "citation": "教材·第11章·11.2.4（眼底病证治）；教材·第11章·11.1.1（概述与病因病机）"
+      }
+    ]
+  }
+}

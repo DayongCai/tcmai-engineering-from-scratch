@@ -1,0 +1,83 @@
+{
+  "subject": "05-huli/11-shequ-huli-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-duixiang-moshi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3150,
+      "citation": ""
+    },
+    {
+      "chapter": "02-fangshi-dangan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3014,
+      "citation": ""
+    },
+    {
+      "chapter": "03-manxing-guanli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2954,
+      "citation": ""
+    },
+    {
+      "chapter": "04-chuanran-yimiao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2964,
+      "citation": ""
+    },
+    {
+      "chapter": "05-laonian-zhaohu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2952,
+      "citation": ""
+    },
+    {
+      "chapter": "06-jiankang-jiaoyu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2971,
+      "citation": ""
+    },
+    {
+      "chapter": "07-weisheng-xinxihua",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2943,
+      "citation": ""
+    },
+    {
+      "chapter": "08-zhiliang-kejixing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2947,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-duixiang-moshi",
+      "02-fangshi-dangan",
+      "03-manxing-guanli",
+      "04-chuanran-yimiao",
+      "05-laonian-zhaohu",
+      "06-jiankang-jiaoyu",
+      "07-weisheng-xinxihua",
+      "08-zhiliang-kejixing"
+    ],
+    "outOfRangeCitations": []
+  }
+}

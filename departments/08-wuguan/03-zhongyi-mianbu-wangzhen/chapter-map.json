@@ -1,0 +1,83 @@
+{
+  "subject": "08-wuguan/03-zhongyi-mianbu-wangzhen",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 10,
+  "chapters": [
+    {
+      "chapter": "01-e31",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2958,
+      "citation": ""
+    },
+    {
+      "chapter": "02-e32",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2978,
+      "citation": ""
+    },
+    {
+      "chapter": "03-e33",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2870,
+      "citation": ""
+    },
+    {
+      "chapter": "04-e34",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2983,
+      "citation": ""
+    },
+    {
+      "chapter": "05-e35",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3028,
+      "citation": ""
+    },
+    {
+      "chapter": "06-e36",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3002,
+      "citation": ""
+    },
+    {
+      "chapter": "07-e37",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3056,
+      "citation": ""
+    },
+    {
+      "chapter": "08-e38",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3000,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-e31",
+      "02-e32",
+      "03-e33",
+      "04-e34",
+      "05-e35",
+      "06-e36",
+      "07-e37",
+      "08-e38"
+    ],
+    "outOfRangeCitations": []
+  }
+}

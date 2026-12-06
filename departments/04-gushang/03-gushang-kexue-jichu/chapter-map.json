@@ -1,0 +1,99 @@
+{
+  "subject": "04-gushang/03-gushang-kexue-jichu",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 11,
+  "chapters": [
+    {
+      "chapter": "01-jianshi-bingyin",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3325,
+      "citation": ""
+    },
+    {
+      "chapter": "02-linchuang-zhencha",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2933,
+      "citation": ""
+    },
+    {
+      "chapter": "03-zhiliao-fangfa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2973,
+      "citation": ""
+    },
+    {
+      "chapter": "04-chuangshang-jijiu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2928,
+      "citation": ""
+    },
+    {
+      "chapter": "05-guzhe-yi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3065,
+      "citation": ""
+    },
+    {
+      "chapter": "06-guzhe-er",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2952,
+      "citation": ""
+    },
+    {
+      "chapter": "07-tuowei",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3111,
+      "citation": ""
+    },
+    {
+      "chapter": "08-jinshang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3102,
+      "citation": ""
+    },
+    {
+      "chapter": "09-neishang-gubing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2967,
+      "citation": ""
+    },
+    {
+      "chapter": "10-kangfu-shuzihua",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3248,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-jianshi-bingyin",
+      "02-linchuang-zhencha",
+      "03-zhiliao-fangfa",
+      "04-chuangshang-jijiu",
+      "05-guzhe-yi",
+      "06-guzhe-er",
+      "07-tuowei",
+      "08-jinshang",
+      "09-neishang-gubing",
+      "10-kangfu-shuzihua"
+    ],
+    "outOfRangeCitations": []
+  }
+}

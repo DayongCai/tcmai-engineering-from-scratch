@@ -1,0 +1,83 @@
+{
+  "subject": "08-wuguan/14-zhongyi-sangyin-yixue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-e141",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3428,
+      "citation": ""
+    },
+    {
+      "chapter": "02-e142",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2899,
+      "citation": ""
+    },
+    {
+      "chapter": "03-e143",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3118,
+      "citation": ""
+    },
+    {
+      "chapter": "04-e144",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3134,
+      "citation": ""
+    },
+    {
+      "chapter": "05-e145",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3647,
+      "citation": ""
+    },
+    {
+      "chapter": "06-e146",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3150,
+      "citation": ""
+    },
+    {
+      "chapter": "07-e147",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3557,
+      "citation": ""
+    },
+    {
+      "chapter": "08-e148",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3582,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-e141",
+      "02-e142",
+      "03-e143",
+      "04-e144",
+      "05-e145",
+      "06-e146",
+      "07-e147",
+      "08-e148"
+    ],
+    "outOfRangeCitations": []
+  }
+}

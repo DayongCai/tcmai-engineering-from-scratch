@@ -1,0 +1,83 @@
+{
+  "subject": "05-huli/05-zhongyi-yangsheng-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-jiben-yuanze",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3099,
+      "citation": ""
+    },
+    {
+      "chapter": "02-sishi-yangsheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2975,
+      "citation": ""
+    },
+    {
+      "chapter": "03-yinshi-tizhi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2969,
+      "citation": ""
+    },
+    {
+      "chapter": "04-qingzhi-yangsheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2956,
+      "citation": ""
+    },
+    {
+      "chapter": "05-yundong-gongfa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3002,
+      "citation": ""
+    },
+    {
+      "chapter": "06-qiju-shuimian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2993,
+      "citation": ""
+    },
+    {
+      "chapter": "07-zhiweibing-jiankang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2991,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xiaoguo-celiang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2967,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-jiben-yuanze",
+      "02-sishi-yangsheng",
+      "03-yinshi-tizhi",
+      "04-qingzhi-yangsheng",
+      "05-yundong-gongfa",
+      "06-qiju-shuimian",
+      "07-zhiweibing-jiankang",
+      "08-xiaoguo-celiang"
+    ],
+    "outOfRangeCitations": []
+  }
+}

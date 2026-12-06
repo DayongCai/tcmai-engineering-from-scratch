@@ -1,0 +1,83 @@
+{
+  "subject": "06-guanli/09-yiliao-baoxian-jingji",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-e1",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2767,
+      "citation": ""
+    },
+    {
+      "chapter": "02-e2",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2771,
+      "citation": ""
+    },
+    {
+      "chapter": "03-e3",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2788,
+      "citation": ""
+    },
+    {
+      "chapter": "04-e4",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2910,
+      "citation": ""
+    },
+    {
+      "chapter": "05-e5",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2781,
+      "citation": ""
+    },
+    {
+      "chapter": "06-e6",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3148,
+      "citation": ""
+    },
+    {
+      "chapter": "07-e7",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2809,
+      "citation": ""
+    },
+    {
+      "chapter": "08-e8",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3079,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-e1",
+      "02-e2",
+      "03-e3",
+      "04-e4",
+      "05-e5",
+      "06-e6",
+      "07-e7",
+      "08-e8"
+    ],
+    "outOfRangeCitations": []
+  }
+}

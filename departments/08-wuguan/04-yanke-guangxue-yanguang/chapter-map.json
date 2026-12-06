@@ -1,0 +1,108 @@
+{
+  "subject": "08-wuguan/04-yanke-guangxue-yanguang",
+  "status": "partial",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-e41",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "chars": 3543,
+      "citation": "教材·第3章·3.1.1"
+    },
+    {
+      "chapter": "02-e42",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "chars": 3136,
+      "citation": "教材·第3章·3.2.1"
+    },
+    {
+      "chapter": "03-e43",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "chars": 3103,
+      "citation": "教材·第5章·5.2.1"
+    },
+    {
+      "chapter": "04-e44",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "chars": 3093,
+      "citation": "教材·第5章·5.2.2"
+    },
+    {
+      "chapter": "05-e45",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "chars": 3133,
+      "citation": "教材·第6章·6.2.1"
+    },
+    {
+      "chapter": "06-e46",
+      "textbookChapters": [],
+      "outOfRange": [
+        9
+      ],
+      "chars": 3227,
+      "citation": "教材·第9章·9.1.1"
+    },
+    {
+      "chapter": "07-e47",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "chars": 3201,
+      "citation": "教材·第6章·6.2.2"
+    },
+    {
+      "chapter": "08-e48",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "chars": 3097,
+      "citation": "教材·第5章·5.1.1"
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      3,
+      5,
+      6
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      4,
+      7,
+      8
+    ],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "06-e46",
+        "numbers": [
+          9
+        ],
+        "citation": "教材·第9章·9.1.1"
+      }
+    ]
+  }
+}

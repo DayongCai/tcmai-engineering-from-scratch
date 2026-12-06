@@ -1,0 +1,1384 @@
+{
+  "generatedBy": "scripts/build_chapter_map.js",
+  "why": "判定教材章是否被课程章覆盖；章数差本身不是缺口，未登记也不等于未覆盖",
+  "courses": [
+    {
+      "subject": "01-zhongyi/01-zhongyi-jichu-lilun",
+      "status": "partial",
+      "chapters": 10,
+      "total": 12,
+      "covered": 8,
+      "uncovered": [
+        6,
+        8,
+        9,
+        11
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "01-zhongyi/02-yi-gu-wen",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "01-zhongyi/04-zhongyi-tizhi-xue",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 8,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
+      "status": "unregistered",
+      "chapters": 12,
+      "total": 14,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 12
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 31,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "01-zhongyi/07-shanghanlun",
+      "status": "unregistered",
+      "chapters": 12,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 12
+    },
+    {
+      "subject": "01-zhongyi/08-jingui-yaolue",
+      "status": "unregistered",
+      "chapters": 24,
+      "total": 24,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 24
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "01-zhongyi/10-zhongyi-neike-xue",
+      "status": "unregistered",
+      "chapters": 14,
+      "total": 14,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 14
+    },
+    {
+      "subject": "01-zhongyi/11-zhongyi-waike-xue",
+      "status": "mapped",
+      "chapters": 13,
+      "total": 13,
+      "covered": 13,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "01-zhongyi/12-zhongyi-fuke-xue",
+      "status": "mapped",
+      "chapters": 13,
+      "total": 13,
+      "covered": 13,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "01-zhongyi/13-zhongyi-erke-xue",
+      "status": "unregistered",
+      "chapters": 14,
+      "total": 14,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 14
+    },
+    {
+      "subject": "01-zhongyi/14-zhongyi-zhenghou-xue",
+      "status": "unregistered",
+      "chapters": 27,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 27
+    },
+    {
+      "subject": "01-zhongyi/15-zhongyi-gejia-xueshuo",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 14,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "01-zhongyi/16-zhongyi-zhexue-shi",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 8,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "01-zhongyi/17-zhongyi-jizhen-xue",
+      "status": "unregistered",
+      "chapters": 12,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 12
+    },
+    {
+      "subject": "01-zhongyi/18-zhongyi-gubing-xue",
+      "status": "unregistered",
+      "chapters": 12,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 12
+    },
+    {
+      "subject": "01-zhongyi/19-zhongyi-laonianbing-xue",
+      "status": "unregistered",
+      "chapters": 12,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 12
+    },
+    {
+      "subject": "01-zhongyi/20-zhongyi-jingshenbing-xue",
+      "status": "unregistered",
+      "chapters": 12,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 12
+    },
+    {
+      "subject": "01-zhongyi/21-zhongyi-linchuang-lunzhuan",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "01-zhongyi/22-zhongyi-biye-sheji",
+      "status": "unregistered",
+      "chapters": 28,
+      "total": 28,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 28
+    },
+    {
+      "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 10,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "02-zhongyao/01-zhongyaoxue",
+      "status": "partial",
+      "chapters": 14,
+      "total": 30,
+      "covered": 27,
+      "uncovered": [
+        1,
+        2,
+        30
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "02-zhongyao/02-yaoyong-zhiwu-xue",
+      "status": "partial",
+      "chapters": 9,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 4
+    },
+    {
+      "subject": "02-zhongyao/03-fangjixue",
+      "status": "partial",
+      "chapters": 15,
+      "total": 24,
+      "covered": 4,
+      "uncovered": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "unmapped": 12
+    },
+    {
+      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
+      "status": "partial",
+      "chapters": 8,
+      "total": 12,
+      "covered": 7,
+      "uncovered": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unmapped": 6
+    },
+    {
+      "subject": "02-zhongyao/05-zhongyao-jianding-xue",
+      "status": "partial",
+      "chapters": 10,
+      "total": 12,
+      "covered": 10,
+      "uncovered": [
+        1,
+        11
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "02-zhongyao/06-zhongyao-huaxue",
+      "status": "mapped",
+      "chapters": 12,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "02-zhongyao/07-zhongyao-yaoli-xue",
+      "status": "mapped",
+      "chapters": 11,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "02-zhongyao/08-zhongyao-paozhi-xue",
+      "status": "partial",
+      "chapters": 9,
+      "total": 12,
+      "covered": 11,
+      "uncovered": [
+        2
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "02-zhongyao/09-zhongyao-yaoji-xue",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "02-zhongyao/10-zhongyao-fenxi-xue",
+      "status": "mapped",
+      "chapters": 12,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "02-zhongyao/15-zhongyao-xinyao-yanfa",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 8,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "02-zhongyao/16-linchuang-zhongyaoxue",
+      "status": "mapped",
+      "chapters": 15,
+      "total": 15,
+      "covered": 15,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "02-zhongyao/17-zhongyao-shangpin-xue",
+      "status": "mapped",
+      "chapters": 18,
+      "total": 18,
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "02-zhongyao/18-yaoshi-guanli-xue",
+      "status": "mapped",
+      "chapters": 28,
+      "total": 20,
+      "covered": 20,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "02-zhongyao/19-zhongyao-zhuanye-shijian",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "02-zhongyao/20-zhongyao-biye-sheji",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "02-zhongyao/21-zhongyao-du-li-xue",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "status": "partial",
+      "chapters": 10,
+      "total": 18,
+      "covered": 17,
+      "uncovered": [
+        3
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/02-shuxue-xue",
+      "status": "partial",
+      "chapters": 12,
+      "total": 16,
+      "covered": 15,
+      "uncovered": [
+        1
+      ],
+      "unmapped": 4
+    },
+    {
+      "subject": "03-zhenjiu/03-zhenjiu-yiji-xuan",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/04-qigong-xue",
+      "status": "partial",
+      "chapters": 7,
+      "total": 13,
+      "covered": 10,
+      "uncovered": [
+        9,
+        11,
+        12
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/05-tuina-xue",
+      "status": "partial",
+      "chapters": 10,
+      "total": 12,
+      "covered": 11,
+      "uncovered": [
+        11
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/06-tuina-shoufa-xue",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/07-cifa-jiufa-xue",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/08-zhenjiu-zhiliao-xue",
+      "status": "mapped",
+      "chapters": 12,
+      "total": 14,
+      "covered": 14,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/10-shiyan-zhenjiu-xue",
+      "status": "mapped",
+      "chapters": 11,
+      "total": 13,
+      "covered": 13,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/16-zhenjiu-xue",
+      "status": "partial",
+      "chapters": 30,
+      "total": 30,
+      "covered": 25,
+      "uncovered": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "unmapped": 10
+    },
+    {
+      "subject": "03-zhenjiu/17-gejia-zhenjiu-xueshuo",
+      "status": "mapped",
+      "chapters": 12,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/18-tuina-gongfa-xue",
+      "status": "mapped",
+      "chapters": 12,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/19-tuina-zhiliao-xue",
+      "status": "mapped",
+      "chapters": 12,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "03-zhenjiu/20-xiaoer-tuina-xue",
+      "status": "partial",
+      "chapters": 12,
+      "total": 12,
+      "covered": 6,
+      "uncovered": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unmapped": 6
+    },
+    {
+      "subject": "03-zhenjiu/21-zhenjiu-linchuang-lunzhuan",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "03-zhenjiu/22-zhenjiu-biye-sheji",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "04-gushang/03-gushang-kexue-jichu",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 11,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
+      "status": "unregistered",
+      "chapters": 12,
+      "total": 15,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 12
+    },
+    {
+      "subject": "04-gushang/07-zhongyi-jinshang-xue",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 10,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "04-gushang/08-gushang-shoufa-zhiliao",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 10,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 13,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "04-gushang/16-gushang-linchuang-lunzhuan",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "04-gushang/17-gushang-biye-sheji",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "status": "unregistered",
+      "chapters": 12,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 12
+    },
+    {
+      "subject": "05-huli/03-jiankang-pinggu",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 8,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "status": "unregistered",
+      "chapters": 14,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 14
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "05-huli/07-neike-huli-xue",
+      "status": "unregistered",
+      "chapters": 14,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 14
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "status": "unregistered",
+      "chapters": 13,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 13
+    },
+    {
+      "subject": "05-huli/09-fuchanke-huli-xue",
+      "status": "unregistered",
+      "chapters": 16,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 16
+    },
+    {
+      "subject": "05-huli/10-erke-huli-xue",
+      "status": "unregistered",
+      "chapters": 15,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 15
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "05-huli/13-huli-guanli-xue",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "05-huli/15-huli-yanjiu-zhengxun",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 8,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "05-huli/16-huli-xue-daolun",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "05-huli/17-huli-xinli-xue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "05-huli/18-huli-zonghe-jineng",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "status": "unregistered",
+      "chapters": 14,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 14
+    },
+    {
+      "subject": "05-huli/20-jijiu-huli-xue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "05-huli/21-laonian-huli-xue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "05-huli/22-kangfu-huli-xue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "05-huli/23-jingshenke-huli-xue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "05-huli/25-zhongyi-linchuang-huli",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "05-huli/26-huli-linchuang-lunzhuan",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "05-huli/27-huli-biye-sheji",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "06-guanli/01-yixue-tongjixue",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 20,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "06-guanli/13-linchuang-keyan-fangfa",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 8,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "06-guanli/16-gonggong-guanli-xue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "06-guanli/17-guanli-xue-jichu",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "06-guanli/18-guanli-xinli-xue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "06-guanli/19-shehui-yixue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "06-guanli/20-weisheng-fa-xue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "06-guanli/21-yixue-lunli-xue",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "06-guanli/22-yiyao-renli-ziyuan",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "06-guanli/23-yiyuan-kuaiji-caiwu",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "06-guanli/24-zhongyi-jiankang-guanli",
+      "status": "unregistered",
+      "chapters": 18,
+      "total": 18,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 18
+    },
+    {
+      "subject": "06-guanli/25-guanli-shixi-shijian",
+      "status": "mapped",
+      "chapters": 6,
+      "total": 6,
+      "covered": 6,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "06-guanli/26-guanli-biye-sheji",
+      "status": "partial",
+      "chapters": 6,
+      "total": 6,
+      "covered": 4,
+      "uncovered": [
+        5,
+        6
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 26,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "07-zhineng/05-zhongyi-zhishi-tupu",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 10,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "07-zhineng/16-jiqi-xuexi",
+      "status": "unregistered",
+      "chapters": 16,
+      "total": 16,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 16
+    },
+    {
+      "subject": "07-zhineng/17-zhongyi-xinxi-xue",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 34,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "07-zhineng/18-zhineng-gongcheng-shijian",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "07-zhineng/19-zhineng-biye-sheji",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "08-wuguan/01-erbihou-jiepou-shengli",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 8,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "08-wuguan/02-kouqiang-jiepou-shengli",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 8,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "08-wuguan/03-zhongyi-mianbu-wangzhen",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 10,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "08-wuguan/04-yanke-guangxue-yanguang",
+      "status": "partial",
+      "chapters": 8,
+      "total": 8,
+      "covered": 3,
+      "uncovered": [
+        1,
+        2,
+        4,
+        7,
+        8
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "08-wuguan/05-zhongyi-wuguan-jingdian",
+      "status": "unregistered",
+      "chapters": 6,
+      "total": 6,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 6
+    },
+    {
+      "subject": "08-wuguan/06-zhongyi-yanke-xue",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "08-wuguan/07-zhongyi-erbihou-xue",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "08-wuguan/08-zhongyi-kouqiang-kexue",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 10,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "08-wuguan/09-kouqiang-neike-xue",
+      "status": "unregistered",
+      "chapters": 10,
+      "total": 10,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 10
+    },
+    {
+      "subject": "08-wuguan/10-yanke-yingxiang-jiancha",
+      "status": "partial",
+      "chapters": 8,
+      "total": 8,
+      "covered": 4,
+      "uncovered": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "08-wuguan/12-kouqiang-xiufu-xue",
+      "status": "partial",
+      "chapters": 10,
+      "total": 10,
+      "covered": 8,
+      "uncovered": [
+        1,
+        6
+      ],
+      "unmapped": 3
+    },
+    {
+      "subject": "08-wuguan/13-kouqiang-zhengji-xue",
+      "status": "partial",
+      "chapters": 10,
+      "total": 10,
+      "covered": 6,
+      "uncovered": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "unmapped": 4
+    },
+    {
+      "subject": "08-wuguan/14-zhongyi-sangyin-yixue",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 8,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "08-wuguan/15-zhongyi-meirong-pifu",
+      "status": "unregistered",
+      "chapters": 8,
+      "total": 8,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 8
+    },
+    {
+      "subject": "08-wuguan/16-wuguan-linchuang-lunzhuan",
+      "status": "mapped",
+      "chapters": 6,
+      "total": 6,
+      "covered": 6,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "08-wuguan/17-wuguan-biye-sheji",
+      "status": "mapped",
+      "chapters": 6,
+      "total": 6,
+      "covered": 6,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/01-renti-jiepou-xue",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/02-zuzhi-peitai-xue",
+      "status": "mapped",
+      "chapters": 20,
+      "total": 20,
+      "covered": 20,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
+      "status": "unregistered",
+      "chapters": 12,
+      "total": 12,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 12
+    },
+    {
+      "subject": "09-jichu/04-yixue-shengwu-xue",
+      "status": "unregistered",
+      "chapters": 16,
+      "total": 16,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 16
+    },
+    {
+      "subject": "09-jichu/05-zhengchang-renti-xue",
+      "status": "mapped",
+      "chapters": 18,
+      "total": 18,
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/06-shengli-xue",
+      "status": "partial",
+      "chapters": 11,
+      "total": 11,
+      "covered": 9,
+      "uncovered": [
+        10,
+        11
+      ],
+      "unmapped": 2
+    },
+    {
+      "subject": "09-jichu/07-shenghua-xue",
+      "status": "mapped",
+      "chapters": 21,
+      "total": 21,
+      "covered": 21,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/08-jubu-jiepou-xue",
+      "status": "mapped",
+      "chapters": 9,
+      "total": 9,
+      "covered": 9,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/10-bingli-xue",
+      "status": "mapped",
+      "chapters": 21,
+      "total": 21,
+      "covered": 21,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/11-bingli-shengli-xue",
+      "status": "unregistered",
+      "chapters": 53,
+      "total": 53,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 53
+    },
+    {
+      "subject": "09-jichu/12-yaoli-xue",
+      "status": "unregistered",
+      "chapters": 49,
+      "total": 49,
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 49
+    },
+    {
+      "subject": "09-jichu/13-mianyi-bingyuan-shengwu",
+      "status": "mapped",
+      "chapters": 15,
+      "total": 15,
+      "covered": 15,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/14-jibing-xue-jichu",
+      "status": "mapped",
+      "chapters": 18,
+      "total": 18,
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/15-liuxingbing-xue",
+      "status": "partial",
+      "chapters": 18,
+      "total": 18,
+      "covered": 17,
+      "uncovered": [
+        18
+      ],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/16-jichu-keyan-shixun",
+      "status": "mapped",
+      "chapters": 6,
+      "total": 6,
+      "covered": 6,
+      "uncovered": [],
+      "unmapped": 0
+    },
+    {
+      "subject": "09-jichu/17-jichu-biye-sheji",
+      "status": "mapped",
+      "chapters": 6,
+      "total": 6,
+      "covered": 6,
+      "uncovered": [],
+      "unmapped": 0
+    }
+  ]
+}

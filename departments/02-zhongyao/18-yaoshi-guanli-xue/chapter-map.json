@@ -1,0 +1,348 @@
+{
+  "subject": "02-zhongyao/18-yaoshi-guanli-xue",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 20,
+  "chapters": [
+    {
+      "chapter": "01-dingyi-fenlei",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "chars": 3285,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（药品管理法、药品注册管理办法、实施条例、药物警戒质量管理规范、药品生产质量管理规范、药品经营质量管理规范六份原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 1 章（1 单元，1,278 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "02-shenqingren",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "chars": 3146,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 2 章（1 单元，1,062 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "03-shangshi-qian",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "chars": 3057,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 3 章（1 单元，1,069 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "04-linchuang-shiji",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "chars": 2809,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 4 章（1 单元，1,107 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "05-anquan-biangeng",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "chars": 3164,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 5 章（1 单元，1,650 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "06-shenping",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "chars": 2930,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 6 章（1 单元，1,062 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "07-hecha-jianyan",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [],
+      "chars": 3458,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 7 章（1 单元，1,039 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "08-jiakuai",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "chars": 3292,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 8 章（1 单元，1,112 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "09-shangshi-hou",
+      "textbookChapters": [
+        9
+      ],
+      "outOfRange": [],
+      "chars": 3281,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 9 章（1 单元，1,031 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "10-zhongyao-tese",
+      "textbookChapters": [
+        10
+      ],
+      "outOfRange": [],
+      "chars": 3671,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，含 2020 年第 68 号通告）；单元底本为 `standards/yaoshi-guanli/units.json` 第 10 章（1 单元，2,909 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "11-dingyi-shiyong",
+      "textbookChapters": [
+        11
+      ],
+      "outOfRange": [],
+      "chars": 3204,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 11 章（1 单元，1,108 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "12-chiyouren",
+      "textbookChapters": [
+        12
+      ],
+      "outOfRange": [],
+      "chars": 3287,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 12 章（1 单元，1,110 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "13-zhuisu",
+      "textbookChapters": [
+        13
+      ],
+      "outOfRange": [],
+      "chars": 2802,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 13 章（1 单元，1,071 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "14-shengchan",
+      "textbookChapters": [
+        14
+      ],
+      "outOfRange": [],
+      "chars": 2925,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 14 章（1 单元，1,049 汉字）。本章不引教材页码，条文含义以 2010 年版《药品生产质量管理规范》与法律原文为准。"
+    },
+    {
+      "chapter": "15-jingying",
+      "textbookChapters": [
+        15
+      ],
+      "outOfRange": [],
+      "chars": 2707,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 15 章（1 单元，1,125 汉字）。本章不引教材页码，条文含义以 2016 年版《药品经营质量管理规范》与法律原文为准。"
+    },
+    {
+      "chapter": "16-fenlei-wangluo-guanggao",
+      "textbookChapters": [
+        16
+      ],
+      "outOfRange": [],
+      "chars": 2897,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 16 章（1 单元，1,178 汉字）。本章不引教材页码，条文含义以法律原文为准。"
+    },
+    {
+      "chapter": "17-yiliaojigou",
+      "textbookChapters": [
+        17
+      ],
+      "outOfRange": [],
+      "chars": 2887,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 17 章（1 单元，1,072 汉字）。本章不引教材页码，条文含义以法律原文为准。"
+    },
+    {
+      "chapter": "18-shangshihou-jiancha",
+      "textbookChapters": [
+        18
+      ],
+      "outOfRange": [],
+      "chars": 2770,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 18 章（1 单元，1,053 汉字）。本章不引教材页码，条文含义以法律原文为准。"
+    },
+    {
+      "chapter": "19-jialieyao",
+      "textbookChapters": [
+        19
+      ],
+      "outOfRange": [],
+      "chars": 2796,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 19 章（1 单元，1,007 汉字）。本章不引教材页码，条文含义以法律原文为准。"
+    },
+    {
+      "chapter": "20-falv-zeren-chubei",
+      "textbookChapters": [
+        20
+      ],
+      "outOfRange": [],
+      "chars": 2662,
+      "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 20 章（1 单元，1,104 汉字）。本章不引教材页码，条文含义以法律原文为准。"
+    },
+    {
+      "chapter": "21-jialie-jianyan-huomian",
+      "textbookChapters": [],
+      "outOfRange": [
+        21
+      ],
+      "chars": 4095,
+      "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 21 章（1 单元，1,564 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "22-shishitiao-zengliang",
+      "textbookChapters": [],
+      "outOfRange": [
+        22
+      ],
+      "chars": 3767,
+      "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 22 章（1 单元，2,759 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "23-yaojing-tixi",
+      "textbookChapters": [],
+      "outOfRange": [
+        23
+      ],
+      "chars": 3554,
+      "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 23 章（1 单元，1,657 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "24-geren-xinhao-fengxian",
+      "textbookChapters": [],
+      "outOfRange": [
+        24
+      ],
+      "chars": 3587,
+      "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 24 章（1 单元，2,616 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "25-gmp-tixi-rendyuan",
+      "textbookChapters": [],
+      "outOfRange": [
+        25
+      ],
+      "chars": 3957,
+      "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 25 章（1 单元，2,238 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "26-gmp-sigen-zhizhu",
+      "textbookChapters": [],
+      "outOfRange": [
+        26
+      ],
+      "chars": 3821,
+      "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 26 章（1 单元，2,964 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "27-gsp-zuzhi",
+      "textbookChapters": [],
+      "outOfRange": [
+        27
+      ],
+      "chars": 3554,
+      "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 27 章（1 单元，2,435 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    },
+    {
+      "chapter": "28-gsp-sizhizhu",
+      "textbookChapters": [],
+      "outOfRange": [
+        28
+      ],
+      "chars": 3859,
+      "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 28 章（1 单元，2,619 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "21-jialie-jianyan-huomian",
+        "numbers": [
+          21
+        ],
+        "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 21 章（1 单元，1,564 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+      },
+      {
+        "chapter": "22-shishitiao-zengliang",
+        "numbers": [
+          22
+        ],
+        "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 22 章（1 单元，2,759 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+      },
+      {
+        "chapter": "23-yaojing-tixi",
+        "numbers": [
+          23
+        ],
+        "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 23 章（1 单元，1,657 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+      },
+      {
+        "chapter": "24-geren-xinhao-fengxian",
+        "numbers": [
+          24
+        ],
+        "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 24 章（1 单元，2,616 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+      },
+      {
+        "chapter": "25-gmp-tixi-rendyuan",
+        "numbers": [
+          25
+        ],
+        "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 25 章（1 单元，2,238 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+      },
+      {
+        "chapter": "26-gmp-sigen-zhizhu",
+        "numbers": [
+          26
+        ],
+        "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 26 章（1 单元，2,964 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+      },
+      {
+        "chapter": "27-gsp-zuzhi",
+        "numbers": [
+          27
+        ],
+        "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 27 章（1 单元，2,435 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+      },
+      {
+        "chapter": "28-gsp-sizhizhu",
+        "numbers": [
+          28
+        ],
+        "citation": "外源课（无教材）。条文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件，共 92 条）；单元底本为 `standards/yaoshi-guanli/units.json` 第 28 章（1 单元，2,619 汉字）。本章不引教材页码，条文含义以现行法规原文为准。"
+      }
+    ]
+  }
+}

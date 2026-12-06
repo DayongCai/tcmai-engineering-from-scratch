@@ -1,0 +1,115 @@
+{
+  "subject": "01-zhongyi/19-zhongyi-laonianbing-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-xulun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3022,
+      "citation": ""
+    },
+    {
+      "chapter": "02-fazhan-jianshi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3049,
+      "citation": ""
+    },
+    {
+      "chapter": "03-shengli-bingli-tedian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3094,
+      "citation": ""
+    },
+    {
+      "chapter": "04-bingyin-bingji",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3028,
+      "citation": ""
+    },
+    {
+      "chapter": "05-zhenfa-bianzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3060,
+      "citation": ""
+    },
+    {
+      "chapter": "06-zhiliao-yuanze-tiaohu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3065,
+      "citation": ""
+    },
+    {
+      "chapter": "07-changjian-zhengzhuang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3022,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xinnao-xueguan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2957,
+      "citation": ""
+    },
+    {
+      "chapter": "09-feixi-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3001,
+      "citation": ""
+    },
+    {
+      "chapter": "10-piwei-gandan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2946,
+      "citation": ""
+    },
+    {
+      "chapter": "11-shenxi-guguanjie",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3031,
+      "citation": ""
+    },
+    {
+      "chapter": "12-duobing-gongcun-zhihui-yanglao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3041,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xulun",
+      "02-fazhan-jianshi",
+      "03-shengli-bingli-tedian",
+      "04-bingyin-bingji",
+      "05-zhenfa-bianzheng",
+      "06-zhiliao-yuanze-tiaohu",
+      "07-changjian-zhengzhuang",
+      "08-xinnao-xueguan",
+      "09-feixi-bingzheng",
+      "10-piwei-gandan",
+      "11-shenxi-guguanjie",
+      "12-duobing-gongcun-zhihui-yanglao"
+    ],
+    "outOfRangeCitations": []
+  }
+}

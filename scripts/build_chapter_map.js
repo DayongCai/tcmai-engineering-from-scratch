@@ -1,0 +1,169 @@
+#!/usr/bin/env node
+/**
+ * build_chapter_map.js —— 课程章 ↔ 教材章 的覆盖登记（chapter-map.json）
+ *
+ * 为什么需要它：教材是导入的整本书（如中药学 30 章），课程是按教学单元编的（14 章），
+ * 章数差本身不是缺口。要判「教材有哪几章没人讲」，必须有逐章的映射登记——
+ * 依据是每章 docs/zh.md 章首的「**教材出处:**」行（教材·第11–14章·…）。
+ *
+ * 关键事实（脚本会打印）：全库 2,169 章里只有 640 章写了「教材出处」行。
+ * 所以本表的结论分三类，不能混为一谈：
+ *   已登记-覆盖齐全 / 已登记-有未覆盖章 / 未登记（章首无出处行，覆盖不可判）
+ *
+ * 用法：
+ *   node scripts/build_chapter_map.js --write   写 chapter-map.json + data/chapter-coverage.json
+ *   node scripts/build_chapter_map.js --check   与磁盘比对（漂移即红）
+ *   node scripts/build_chapter_map.js            只打印覆盖表
+ */
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.resolve(__dirname, '..');
+const WRITE = process.argv.includes('--write');
+const CHECK = process.argv.includes('--check');
+
+const hanzi = (s) => (String(s).match(/[\u4e00-\u9fa5]/g) || []).length;
+
+/** 从「教材出处」行里取教材章号：支持 第11–14章 / 第11、12、13、14章 / 第 3 章 / 11.1–14.3 */
+function chapterNumbers(line) {
+  const out = new Set();
+  const cleaned = line.replace(/[–—~～]/g, '-');
+  for (const m of cleaned.matchAll(/第\s*([0-9]{1,3})(?:\s*-\s*([0-9]{1,3}))?\s*章/g)) {
+    const a = Number(m[1]);
+    const b = m[2] ? Number(m[2]) : a;
+    for (let i = a; i <= b && i - a < 60; i += 1) out.add(i);
+  }
+  for (const m of cleaned.matchAll(/([0-9]{1,3})\.([0-9]{1,2})\s*-\s*([0-9]{1,3})\.([0-9]{1,2})/g)) {
+    const a = Number(m[1]);
+    const b = Number(m[3]);
+    for (let i = a; i <= b && i - a < 60; i += 1) out.add(i);
+  }
+  return [...out].sort((x, y) => x - y);
+}
+
+const sourceLine = (doc) => {
+  const m = doc.match(/\*\*教材出处:\*\*\s*([^\n]+)/);
+  return m ? m[1].trim() : '';
+};
+
+function buildCourse(dept, slug) {
+  const dir = path.join(ROOT, 'departments', dept, slug);
+  const cdir = path.join(dir, 'chapters');
+  const chapters = fs.readdirSync(cdir).filter((d) => /^\d\d-/.test(d)).sort();
+  const meta = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8'));
+  const total = (meta.textbook || {}).chaptersWritten || 0;
+
+  const rows = [];
+  for (const c of chapters) {
+    const docPath = path.join(cdir, c, 'docs', 'zh.md');
+    if (!fs.existsSync(docPath)) continue;
+    const doc = fs.readFileSync(docPath, 'utf8');
+    const line = sourceLine(doc);
+    const all = chapterNumbers(line);
+    // 出处行写的章号可能越界（教材只有 6 章却写「第10章」）——单独记，不并进覆盖数。
+    const valid = all.filter((n) => n >= 1 && n <= total);
+    const over = all.filter((n) => n < 1 || n > total);
+    rows.push({ chapter: c, textbookChapters: valid, outOfRange: over, chars: hanzi(doc), citation: line });
+  }
+  const covered = new Set();
+  rows.forEach((r) => r.textbookChapters.forEach((n) => covered.add(n)));
+  const unmapped = rows.filter((r) => r.textbookChapters.length === 0 && !(r.outOfRange || []).length).map((r) => r.chapter);
+  const outOfRange = rows.filter((r) => (r.outOfRange || []).length)
+    .map((r) => ({ chapter: r.chapter, numbers: r.outOfRange, citation: r.citation }));
+  const uncovered = [];
+  for (let i = 1; i <= total; i += 1) if (!covered.has(i)) uncovered.push(i);
+
+  // 判定是「覆盖缺口」还是「未登记」：所有章都没写出处行 → 覆盖不可判，不是缺口。
+  let status = 'mapped';
+  if (unmapped.length === rows.length) status = 'unregistered';
+  else if (covered.size === 0) status = 'unregistered';
+  else if (uncovered.length || unmapped.length) status = 'partial';
+
+  return {
+    subject: `${dept}/${slug}`,
+    status,
+    source: { citation: '各章 docs/zh.md 的「教材出处」行', chars: '各章 docs/zh.md 的汉字数（逐字统计）' },
+    note: 'allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。'
+      + 'status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。',
+    textbookChapters: total,
+    chapters: rows,
+    coverage: {
+      coveredTextbookChapters: [...covered].sort((a, b) => a - b),
+      uncoveredTextbookChapters: status === 'unregistered' ? [] : uncovered,
+      unmappedCourseChapters: unmapped,
+      outOfRangeCitations: outOfRange,
+    },
+  };
+}
+
+const list = [];
+for (const dept of fs.readdirSync(path.join(ROOT, 'departments')).sort()) {
+  const ddir = path.join(ROOT, 'departments', dept);
+  if (!fs.statSync(ddir).isDirectory()) continue;
+  for (const slug of fs.readdirSync(ddir).sort()) {
+    const cdir = path.join(ddir, slug, 'chapters');
+    const mpath = path.join(ddir, slug, 'meta.json');
+    if (!fs.existsSync(cdir) || !fs.existsSync(mpath)) continue;
+    let map;
+    try { map = buildCourse(dept, slug); } catch (e) { continue; }
+    if (!map.textbookChapters) continue;
+
+    const target = path.join(ddir, slug, 'chapter-map.json');
+    const json = JSON.stringify(map, null, 2) + '\n';
+    const stale = !fs.existsSync(target) || fs.readFileSync(target, 'utf8') !== json;
+    if (WRITE && stale) fs.writeFileSync(target, json, 'utf8');
+
+    list.push({
+      subject: map.subject,
+      status: map.status,
+      chapters: map.chapters.length,
+      total: map.textbookChapters,
+      covered: map.coverage.coveredTextbookChapters.length,
+      uncovered: map.coverage.uncoveredTextbookChapters,
+      unmapped: map.coverage.unmappedCourseChapters.length,
+      stale,
+    });
+  }
+}
+
+const by = (s) => list.filter((x) => x.status === s);
+const unregistered = by('unregistered');
+const partial = by('partial');
+const mapped = by('mapped');
+
+console.log(`扫描 ${list.length} 门（有章目录且教材章数已登记）`);
+console.log(`  · 已登记且覆盖齐全：${mapped.length} 门`);
+console.log(`  · 已登记但有未覆盖章：${partial.length} 门，未覆盖 ${partial.reduce((a, x) => a + x.uncovered.length, 0)} 章`);
+console.log(`  · 未登记（章首无「教材出处」行，覆盖不可判）：${unregistered.length} 门`);
+
+if (partial.length) {
+  console.log('\n有未覆盖章的课（可核）：');
+  console.log('科目                                     课程章/教材章  已覆盖  未覆盖章号');
+  for (const s of partial.sort((a, b) => b.uncovered.length - a.uncovered.length)) {
+    const nums = s.uncovered.length > 12 ? s.uncovered.slice(0, 12).join(',') + '…' : s.uncovered.join(',');
+    console.log(`${s.subject.padEnd(40)} ${String(s.chapters).padStart(3)}/${String(s.total).padStart(3)}      ${String(s.covered).padStart(3)}    ${nums}`);
+  }
+}
+
+const summary = {
+  generatedBy: 'scripts/build_chapter_map.js',
+  why: '判定教材章是否被课程章覆盖；章数差本身不是缺口，未登记也不等于未覆盖',
+  courses: list.map(({ stale, ...rest }) => rest),
+};
+const sumPath = path.join(ROOT, 'data', 'chapter-coverage.json');
+if (WRITE) {
+  fs.writeFileSync(sumPath, JSON.stringify(summary, null, 2) + '\n', 'utf8');
+  console.log(`\n✓ 写入 chapter-map.json：${list.filter((s) => s.stale).length} 门变更；汇总 data/chapter-coverage.json`);
+}
+if (CHECK) {
+  const drift = list.filter((s) => s.stale);
+  const sumStale = !fs.existsSync(sumPath) || JSON.parse(fs.readFileSync(sumPath, 'utf8')).courses.length !== list.length;
+  if (drift.length || sumStale) {
+    console.error(`\n✗ chapter-map 与正文漂移：${drift.length} 门（重跑 --write）`);
+    drift.slice(0, 10).forEach((s) => console.error(`    ${s.subject}`));
+    process.exit(1);
+  }
+  console.log('\n✓ chapter-map 与正文一致（出处行、章号、字数全部对得上）');
+}

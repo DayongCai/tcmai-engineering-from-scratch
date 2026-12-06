@@ -1,0 +1,99 @@
+{
+  "subject": "04-gushang/09-guke-yingxiang-zhenduan",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 13,
+  "chapters": [
+    {
+      "chapter": "01-xulun-jishu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3137,
+      "citation": ""
+    },
+    {
+      "chapter": "02-zhengchang-jiepou",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2772,
+      "citation": ""
+    },
+    {
+      "chapter": "03-jiben-bingbian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2767,
+      "citation": ""
+    },
+    {
+      "chapter": "04-guzhe-tuowei",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3012,
+      "citation": ""
+    },
+    {
+      "chapter": "05-guanjie-chuangshang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2724,
+      "citation": ""
+    },
+    {
+      "chapter": "06-jizhu-sunshang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2683,
+      "citation": ""
+    },
+    {
+      "chapter": "07-jizhu-tuibian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2774,
+      "citation": ""
+    },
+    {
+      "chapter": "08-ganran-yanxing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2738,
+      "citation": ""
+    },
+    {
+      "chapter": "09-guhuaisi-daixie",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2735,
+      "citation": ""
+    },
+    {
+      "chapter": "10-zhongliu-ertong-jieru",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2915,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xulun-jishu",
+      "02-zhengchang-jiepou",
+      "03-jiben-bingbian",
+      "04-guzhe-tuowei",
+      "05-guanjie-chuangshang",
+      "06-jizhu-sunshang",
+      "07-jizhu-tuibian",
+      "08-ganran-yanxing",
+      "09-guhuaisi-daixie",
+      "10-zhongliu-ertong-jieru"
+    ],
+    "outOfRangeCitations": []
+  }
+}

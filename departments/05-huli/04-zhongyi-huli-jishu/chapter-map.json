@@ -1,0 +1,131 @@
+{
+  "subject": "05-huli/04-zhongyi-huli-jishu",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-gaishu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2954,
+      "citation": ""
+    },
+    {
+      "chapter": "02-qiandu-pinggu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2965,
+      "citation": ""
+    },
+    {
+      "chapter": "03-shuxue-jingluo",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2987,
+      "citation": ""
+    },
+    {
+      "chapter": "04-anmo-tiefu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2958,
+      "citation": ""
+    },
+    {
+      "chapter": "05-aijiu-baguan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3430,
+      "citation": ""
+    },
+    {
+      "chapter": "06-guasha-reyun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2948,
+      "citation": ""
+    },
+    {
+      "chapter": "07-erxue-ciji",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3011,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xunxi-waifu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3011,
+      "citation": ""
+    },
+    {
+      "chapter": "09-yaoshan-yinshi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3095,
+      "citation": ""
+    },
+    {
+      "chapter": "10-qingzhi-yangsheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3144,
+      "citation": ""
+    },
+    {
+      "chapter": "11-chuantong-yundong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2984,
+      "citation": ""
+    },
+    {
+      "chapter": "12-zhengzhuang-yingyong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3040,
+      "citation": ""
+    },
+    {
+      "chapter": "13-guancha-anquan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3018,
+      "citation": ""
+    },
+    {
+      "chapter": "14-tuiguang-pingtai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3408,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-gaishu",
+      "02-qiandu-pinggu",
+      "03-shuxue-jingluo",
+      "04-anmo-tiefu",
+      "05-aijiu-baguan",
+      "06-guasha-reyun",
+      "07-erxue-ciji",
+      "08-xunxi-waifu",
+      "09-yaoshan-yinshi",
+      "10-qingzhi-yangsheng",
+      "11-chuantong-yundong",
+      "12-zhengzhuang-yingyong",
+      "13-guancha-anquan",
+      "14-tuiguang-pingtai"
+    ],
+    "outOfRangeCitations": []
+  }
+}

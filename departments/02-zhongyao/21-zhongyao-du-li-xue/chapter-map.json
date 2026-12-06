@@ -1,0 +1,119 @@
+{
+  "subject": "02-zhongyao/21-zhongyao-du-li-xue",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 10,
+  "chapters": [
+    {
+      "chapter": "01-du-xing-gainian",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "chars": 3237,
+      "citation": "母本 `standards/zhongyao-du-li/units.json` 第 1 章（14 个单元，2,118 汉字）；毒理学框架取自 `sources/du-li-ppt/`——`01绪论final.txt`（206 行 / 2,670 汉字）、`02药物毒效学final.txt`（343 行 / 6,787 汉字）、`08急性毒性试验8.txt`（1,107 行 / 14,457 汉字），三份均由 `scratch/ppt_text.py` 从课程原始 .ppt 抽取，未改字。"
+    },
+    {
+      "chapter": "02-du-xing-wuzhi",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "chars": 3313,
+      "citation": "母本 `standards/zhongyao-du-li/units.json` 第 2 章（13 个单元，2,082 汉字）；机制与构效部分取自 `sources/du-li-ppt/04药物毒性的作用机制8.txt`（352 行 / 6,827 汉字）与 `05药毒影响因素8.txt`（120 行 / 3,488 汉字），两份均由 `scratch/ppt_text.py` 从课程原始 .ppt 抽取。"
+    },
+    {
+      "chapter": "03-gan-du-xing",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "chars": 2704,
+      "citation": "母本 `standards/zhongyao-du-li/units.json` 第 3 章（14 个单元，2,258 汉字）；首过效应取自 `sources/du-li-ppt/03药物毒代学final.txt`（421 行 / 7,117 汉字），代谢活化与肝细胞坏死取自 `04药物毒性的作用机制8.txt`（352 行 / 6,827 汉字），血清酶学判据取自 `09长期毒性试验8.txt`（1,226 行 / 18,041 汉字）。"
+    },
+    {
+      "chapter": "04-shen-du-xing",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "chars": 2885,
+      "citation": "母本 `standards/zhongyao-du-li/units.json` 第 4 章（14 个单元，1,962 汉字）；转运与排泄机制取自 `sources/du-li-ppt/03药物毒代学final.txt`（421 行 / 7,117 汉字）；顺铂致肾小管坏死取自 `04药物毒性的作用机制8.txt`（352 行 / 6,827 汉字）；肾功能判据取自 `09长期毒性试验8.txt`（1,226 行 / 18,041 汉字）。"
+    },
+    {
+      "chapter": "05-xin-shen-jing-du-xing",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "chars": 2825,
+      "citation": "母本 `standards/zhongyao-du-li/units.json` 第 5 章（14 个单元，2,205 汉字）；时效关系取自 `sources/du-li-ppt/02药物毒效学final.txt`（343 行 / 6,787 汉字），血脑屏障取自 `03药物毒代学final.txt`（421 行 / 7,117 汉字），心肌标志物取自 `09长期毒性试验8.txt`（1,226 行 / 18,041 汉字），急性死亡过程的三个分期取自 `08急性毒性试验8.txt`（1,107 行 / 14,457 汉字）。"
+    },
+    {
+      "chapter": "06-shengzhi-du-xing",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "chars": 2774,
+      "citation": "母本 `standards/zhongyao-du-li/units.json` 第 6 章（14 个单元，2,039 汉字）；三段试验、致畸指数与反应停案例取自 `sources/du-li-ppt/12 生殖毒性试验8.txt`（280 行 / 7,962 汉字）；遗传毒性部分取自 `11致突变试验8.txt`（519 行 / 15,542 汉字）。"
+    },
+    {
+      "chapter": "07-peiwu-paozhi-jian-du",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [],
+      "chars": 3170,
+      "citation": "母本 `standards/zhongyao-du-li/units.json` 第 7 章（14 个单元，2,460 汉字）；联合用药与剂型溶媒取自 `sources/du-li-ppt/05药毒影响因素8.txt`（120 行 / 3,488 汉字）；代谢性相互作用取自 `03药物毒代学final.txt`（421 行 / 7,117 汉字）。"
+    },
+    {
+      "chapter": "08-jian-ce-anquan-bianjie",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "chars": 2802,
+      "citation": "母本 `standards/zhongyao-du-li/units.json` 第 8 章（14 个单元，1,952 汉字）；正常值、对照设计与基准转化取自 `sources/du-li-ppt/02药物毒效学final.txt`（343 行 / 6,787 汉字）；分级与最大耐受量取自 `08急性毒性试验8.txt`（1,107 行 / 14,457 汉字）；新药审批与监测的制度背景取自 `01绪论final.txt`（206 行 / 2,670 汉字）。"
+    },
+    {
+      "chapter": "09-shiyan-anquan-pingjia",
+      "textbookChapters": [
+        9
+      ],
+      "outOfRange": [],
+      "chars": 3407,
+      "citation": "母本 `standards/zhongyao-du-li/units.json` 第 9 章（20 个单元，1,930 汉字；其中 13 个来自 OECD 测试指南、7 个来自国内技术指导原则，OECD 部分的单元正文保留英文原文）；试验参数取自 `sources/du-li-ppt/08急性毒性试验8.txt`（1,107 行 / 14,457 汉字）、`09长期毒性试验8.txt`（1,226 行 / 18,041 汉字）、`10局毒试验.txt`（257 行 / 7,913 汉字）、`11致突变试验8.txt`（519 行 / 15,542 汉字）。"
+    },
+    {
+      "chapter": "10-zhiyanxing-changqi",
+      "textbookChapters": [
+        10
+      ],
+      "outOfRange": [],
+      "chars": 3063,
+      "citation": "母本 `standards/zhongyao-du-li/units.json` 第 10 章（7 个单元，781 汉字，全部为长期毒性与致癌试验的指导原则条款）；致癌机制、8 种致癌性医药与乙烯雌酚案例取自 `sources/du-li-ppt/13致癌性试验8.txt`（118 行 / 8,290 汉字）；依赖部分取自 `14药物依赖.txt`（102 行 / 2,688 汉字）。"
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": []
+  }
+}

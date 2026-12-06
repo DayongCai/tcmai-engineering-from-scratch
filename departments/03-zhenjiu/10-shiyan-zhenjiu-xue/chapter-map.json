@@ -1,0 +1,188 @@
+{
+  "subject": "03-zhenjiu/10-shiyan-zhenjiu-xue",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 13,
+  "chapters": [
+    {
+      "chapter": "01-xulun-dingwei",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "chars": 3168,
+      "citation": "教材·第1章·1.1.1–1.2.2（4 单元 / 10,519 汉字）"
+    },
+    {
+      "chapter": "02-shuxue-xingtai",
+      "textbookChapters": [
+        1,
+        2
+      ],
+      "outOfRange": [],
+      "chars": 3953,
+      "citation": "教材·第2章·2.1.1–2.2.2（4 单元 / 16,780 汉字）"
+    },
+    {
+      "chapter": "03-jingluo-xianxiang",
+      "textbookChapters": [
+        1,
+        2,
+        3
+      ],
+      "outOfRange": [],
+      "chars": 4170,
+      "citation": "教材·第3章·3.1.1–3.2.2（4 单元 / 12,566 汉字）"
+    },
+    {
+      "chapter": "04-xiaoying-tedian",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "outOfRange": [],
+      "chars": 4289,
+      "citation": "教材·第4章·4.1.1–4.2.2（4 单元 / 16,714 汉字）"
+    },
+    {
+      "chapter": "05-zhentong-jizhi",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "outOfRange": [],
+      "chars": 4177,
+      "citation": "教材·第5章·5.1.1–5.3.2（6 单元 / 20,208 汉字）"
+    },
+    {
+      "chapter": "06-shenjing-tiaojie",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "outOfRange": [],
+      "chars": 4157,
+      "citation": "教材·第6章·6.1.1–6.3.1（5 单元 / 15,560 汉字）"
+    },
+    {
+      "chapter": "07-neifen-mianyi",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "outOfRange": [],
+      "chars": 4240,
+      "citation": "教材·第7章·7.1.1–7.2.2（4 单元 / 14,257 汉字）"
+    },
+    {
+      "chapter": "08-xunhuan-huxi-xiaohua",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "outOfRange": [],
+      "chars": 4209,
+      "citation": "教材·第8章·8.1.1–8.4.1（4 单元 / 19,535 汉字）"
+    },
+    {
+      "chapter": "09-miniao-shengzhi-yundong",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "outOfRange": [],
+      "chars": 4308,
+      "citation": "教材·第9章·9.1.1–9.4.1（4 单元 / 14,661 汉字）"
+    },
+    {
+      "chapter": "10-fangfa-moxing",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "outOfRange": [],
+      "chars": 4186,
+      "citation": "教材·第10章·10.1.1–10.5.1（5 单元 / 22,060 汉字）"
+    },
+    {
+      "chapter": "11-xunzheng-qianyan",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "outOfRange": [],
+      "chars": 4171,
+      "citation": "教材·第12章·12.1.1–12.2.2 与 教材·第13章·13.1.1–13.2.2（7 单元 / 24,643 汉字）"
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": []
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "subject": "02-zhongyao/15-zhongyao-xinyao-yanfa",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-lujing-zhiku",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3574,
+      "citation": ""
+    },
+    {
+      "chapter": "02-gacp-yaocai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3529,
+      "citation": ""
+    },
+    {
+      "chapter": "03-gmp-shengchan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3268,
+      "citation": ""
+    },
+    {
+      "chapter": "04-zhiliang-biaozhiwu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3318,
+      "citation": ""
+    },
+    {
+      "chapter": "05-wuranwu-canyu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3342,
+      "citation": ""
+    },
+    {
+      "chapter": "06-shangshi-jiankong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3035,
+      "citation": ""
+    },
+    {
+      "chapter": "07-zhuce-ziliao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3165,
+      "citation": ""
+    },
+    {
+      "chapter": "08-chanye-jiaofu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3495,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-lujing-zhiku",
+      "02-gacp-yaocai",
+      "03-gmp-shengchan",
+      "04-zhiliang-biaozhiwu",
+      "05-wuranwu-canyu",
+      "06-shangshi-jiankong",
+      "07-zhuce-ziliao",
+      "08-chanye-jiaofu"
+    ],
+    "outOfRangeCitations": []
+  }
+}

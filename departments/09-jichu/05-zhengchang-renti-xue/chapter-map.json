@@ -1,0 +1,316 @@
+{
+  "subject": "09-jichu/05-zhengchang-renti-xue",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-gaishu-yu-cengci",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "chars": 4091,
+      "citation": "教材·第1章·1.1"
+    },
+    {
+      "chapter": "02-xibao-yu-jiben-zuzhi",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "chars": 4060,
+      "citation": "教材·第2章·2.1"
+    },
+    {
+      "chapter": "03-fasheng-yu-fayu-gaishu",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "chars": 2882,
+      "citation": "教材·第3章·3.1"
+    },
+    {
+      "chapter": "04-yundong-xitong",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "chars": 3698,
+      "citation": "教材·第4章·4.1"
+    },
+    {
+      "chapter": "05-xiaohua-xitong",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "chars": 3457,
+      "citation": "教材·第5章·5.1"
+    },
+    {
+      "chapter": "06-huxi-xitong",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "chars": 3251,
+      "citation": "教材·第6章·6.1"
+    },
+    {
+      "chapter": "07-miniao-xitong",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [],
+      "chars": 3132,
+      "citation": "教材·第7章·7.1"
+    },
+    {
+      "chapter": "08-shengzhi-xitong",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "chars": 3107,
+      "citation": "教材·第8章·8.1"
+    },
+    {
+      "chapter": "09-maiguan-xitong",
+      "textbookChapters": [
+        9
+      ],
+      "outOfRange": [],
+      "chars": 3218,
+      "citation": "教材·第9章·9.1"
+    },
+    {
+      "chapter": "10-ganjue-qiguan",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "outOfRange": [],
+      "chars": 3483,
+      "citation": "教材·第10章·10.1.1–10.3.3（视器、前庭蜗器、皮肤与其它感受器的结构）与 10.4.1–10.4.3（感受器一般生理、感觉信息传递、结构与功能的关系表述）。五列对照表与「界面计数」为**教学设定**，教材给的是分部与构成，未给这张表。"
+    },
+    {
+      "chapter": "11-shenjing-xitong",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "outOfRange": [],
+      "chars": 3764,
+      "citation": "教材·第11章·11.1.1–11.1.3（中枢与周围组成、神经元与胶质）、11.2.1–11.2.3（脊髓、脑干与小脑、大脑）、11.3.1–11.3.3（脑神经、脊神经、内脏神经）、11.4.1–11.4.3（感觉与运动传导通路、高级功能）。「三数字记通路」与坐标表为**教学设定**。"
+    },
+    {
+      "chapter": "12-neifenmi-xitong",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "outOfRange": [],
+      "chars": 4035,
+      "citation": "教材·第12章·12.1.1–12.2.3（内分泌腺与内分泌组织的结构）、12.3.1–12.3.3（激素作用方式、调节环节、神经与内分泌联系）、12.4.1–12.4.3（轴系、反馈、整体联系）。六线图与「异常定位三问」为**教学设定**。"
+    },
+    {
+      "chapter": "13-xueye-yu-neihuanjing",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "outOfRange": [],
+      "chars": 2952,
+      "citation": "教材·第13章·13.1.1–13.1.3（血液组成、血细胞形态与功能、血液功能）、13.2.1–13.2.3（理化特性、凝固环节、血型）、13.3.1–13.3.3（内环境、稳态、稳态调节环节）、13.4.1–13.4.3（运输与联系、调节功能与结构、表述边界）。「四个守恒」的归纳为**教学设定**。"
+    },
+    {
+      "chapter": "14-xunhuan-huxi-tiaojie",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "outOfRange": [],
+      "chars": 3928,
+      "citation": "教材·第14章·14.1.1–14.1.3（心肌功能、心动周期、心功能评价）、14.2.1–14.2.3（血流与血压、微循环、循环调节）、14.3.1–14.3.3（肺通气、气体交换与运输、呼吸调节）、14.4.1–14.4.3（协同、运动与应激、整体联系表述）。四段链与三段定位为**教学设定**。"
+    },
+    {
+      "chapter": "15-xiaohua-nengliang-daixie",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "outOfRange": [],
+      "chars": 3587,
+      "citation": "教材·第15章·15.1.1–15.1.3（机械性消化、化学性消化、胃肠运动）、15.2.1–15.2.3（吸收部位、各类营养物质的吸收途径、吸收与结构的关系）、15.3.1–15.3.3（能量来源与去路、影响因素、基础状态）、15.4.1–15.4.3（神经调节、体液调节、整体联系）。「三个结构条件」与「四去路」的归纳为**教学设定**。"
+    },
+    {
+      "chapter": "16-paixie-tiwen-tiye",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "outOfRange": [],
+      "chars": 4094,
+      "citation": "教材·第16章·16.1.1–16.1.3（肾、呼吸道与消化道、皮肤的排泄）、16.2.1–16.2.3（体液分布、电解质平衡、水平衡）、16.3.1–16.3.3（体温类别与部位差异、产热与散热、体温调节）、16.4.1–16.4.3（环节梳理、系统协同、表述要求）。「一本账」与四类关系为**教学设定**。"
+    },
+    {
+      "chapter": "17-zhengti-tiaojie-baohu",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "outOfRange": [],
+      "chars": 3443,
+      "citation": "教材·第17章·17.1.1–17.1.3（神经、体液、自身调节）、17.2.1–17.2.3（应激、内环境稳定、系统配合）、17.3.1–17.3.3（体表与器官保护、姿势与用力、作息与节律）、17.4.1–17.4.3（不作医疗建议、涉个体差异、转介与咨询）。「中枢是否发指令」这条判据与四段闭环为**教学设定**。"
+    },
+    {
+      "chapter": "18-pingtai-lianjie",
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "outOfRange": [],
+      "chars": 3938,
+      "citation": "教材·第18章·18.1.1–18.1.3（单元编码与结构、依据与边界两列、单元与章节映射）、18.2.1–18.2.3（人体图像与标本合规、敏感个人信息、脱敏与去标识化）、18.3.1–18.3.3（辅助定位与提示、不替代、人工复核与留痕）、18.4.1–18.4.3（双交付物、平台表与契约、教学与平台协同）。编码与计数均取自本章所述，可回原文核对。"
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "subject": "07-zhineng/05-zhongyi-zhishi-tupu",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 10,
+  "chapters": [
+    {
+      "chapter": "01-j1",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2864,
+      "citation": ""
+    },
+    {
+      "chapter": "02-j2",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3032,
+      "citation": ""
+    },
+    {
+      "chapter": "03-j3",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2914,
+      "citation": ""
+    },
+    {
+      "chapter": "04-j4",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2765,
+      "citation": ""
+    },
+    {
+      "chapter": "05-j5",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2854,
+      "citation": ""
+    },
+    {
+      "chapter": "06-j6",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2929,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-j1",
+      "02-j2",
+      "03-j3",
+      "04-j4",
+      "05-j5",
+      "06-j6"
+    ],
+    "outOfRangeCitations": []
+  }
+}

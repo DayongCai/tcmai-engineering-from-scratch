@@ -1,0 +1,131 @@
+{
+  "subject": "01-zhongyi/10-zhongyi-neike-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 14,
+  "chapters": [
+    {
+      "chapter": "01-xulun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6624,
+      "citation": ""
+    },
+    {
+      "chapter": "02-bianzheng-silu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8517,
+      "citation": ""
+    },
+    {
+      "chapter": "03-zangfu-bianzheng-gangyao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7768,
+      "citation": ""
+    },
+    {
+      "chapter": "04-feixi-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8945,
+      "citation": ""
+    },
+    {
+      "chapter": "05-xinxi-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 12191,
+      "citation": ""
+    },
+    {
+      "chapter": "06-piwei-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 11563,
+      "citation": ""
+    },
+    {
+      "chapter": "07-ganxi-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 12584,
+      "citation": ""
+    },
+    {
+      "chapter": "08-shenxi-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9678,
+      "citation": ""
+    },
+    {
+      "chapter": "09-qixue-jinye-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5889,
+      "citation": ""
+    },
+    {
+      "chapter": "10-zhiti-jingluo-bingzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6127,
+      "citation": ""
+    },
+    {
+      "chapter": "11-jizheng-chuanranbing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6004,
+      "citation": ""
+    },
+    {
+      "chapter": "12-shuzihua-ai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6283,
+      "citation": ""
+    },
+    {
+      "chapter": "13-zhengfang-liaoxiao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8370,
+      "citation": ""
+    },
+    {
+      "chapter": "14-fenxing-icd11",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7218,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xulun",
+      "02-bianzheng-silu",
+      "03-zangfu-bianzheng-gangyao",
+      "04-feixi-bingzheng",
+      "05-xinxi-bingzheng",
+      "06-piwei-bingzheng",
+      "07-ganxi-bingzheng",
+      "08-shenxi-bingzheng",
+      "09-qixue-jinye-bingzheng",
+      "10-zhiti-jingluo-bingzheng",
+      "11-jizheng-chuanranbing",
+      "12-shuzihua-ai",
+      "13-zhengfang-liaoxiao",
+      "14-fenxing-icd11"
+    ],
+    "outOfRangeCitations": []
+  }
+}

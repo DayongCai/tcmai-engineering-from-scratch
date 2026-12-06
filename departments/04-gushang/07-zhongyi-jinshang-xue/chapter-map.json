@@ -1,0 +1,99 @@
+{
+  "subject": "04-gushang/07-zhongyi-jinshang-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 10,
+  "chapters": [
+    {
+      "chapter": "01-jinshang-zonglun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3471,
+      "citation": ""
+    },
+    {
+      "chapter": "02-bingli-fenqi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2971,
+      "citation": ""
+    },
+    {
+      "chapter": "03-zhencha",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3054,
+      "citation": ""
+    },
+    {
+      "chapter": "04-shoufa-guding",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3425,
+      "citation": ""
+    },
+    {
+      "chapter": "05-jingbu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4030,
+      "citation": ""
+    },
+    {
+      "chapter": "06-jianbu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3642,
+      "citation": ""
+    },
+    {
+      "chapter": "07-yaobei",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3525,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xihuai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3508,
+      "citation": ""
+    },
+    {
+      "chapter": "09-qita",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3339,
+      "citation": ""
+    },
+    {
+      "chapter": "10-kangfu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3034,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-jinshang-zonglun",
+      "02-bingli-fenqi",
+      "03-zhencha",
+      "04-shoufa-guding",
+      "05-jingbu",
+      "06-jianbu",
+      "07-yaobei",
+      "08-xihuai",
+      "09-qita",
+      "10-kangfu"
+    ],
+    "outOfRangeCitations": []
+  }
+}

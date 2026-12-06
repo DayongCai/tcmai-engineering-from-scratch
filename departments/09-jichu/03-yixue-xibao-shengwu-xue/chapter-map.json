@@ -1,0 +1,115 @@
+{
+  "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-xibao-shengwuxue-gailun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2980,
+      "citation": ""
+    },
+    {
+      "chapter": "02-xibaomo-yu-kuamo-yunshu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3079,
+      "citation": ""
+    },
+    {
+      "chapter": "03-xibao-lianjie-yu-nianfu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2906,
+      "citation": ""
+    },
+    {
+      "chapter": "04-xibao-waijizhi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3024,
+      "citation": ""
+    },
+    {
+      "chapter": "05-xibao-gujia-yu-yundong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3167,
+      "citation": ""
+    },
+    {
+      "chapter": "06-shenjingyuan-xinxi-chuandi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2908,
+      "citation": ""
+    },
+    {
+      "chapter": "07-xibaohe-yu-ransezhi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2976,
+      "citation": ""
+    },
+    {
+      "chapter": "08-jiyin-biaoda-tiaokong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3240,
+      "citation": ""
+    },
+    {
+      "chapter": "09-xibao-zhouqi-yu-dna-fuzhi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2820,
+      "citation": ""
+    },
+    {
+      "chapter": "10-danbaizhi-hecheng-yu-xibao-gongneng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2935,
+      "citation": ""
+    },
+    {
+      "chapter": "11-xibao-fenhua-yu-qiguan-fasheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3204,
+      "citation": ""
+    },
+    {
+      "chapter": "12-xibao-yu-fenzi-jishu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3081,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xibao-shengwuxue-gailun",
+      "02-xibaomo-yu-kuamo-yunshu",
+      "03-xibao-lianjie-yu-nianfu",
+      "04-xibao-waijizhi",
+      "05-xibao-gujia-yu-yundong",
+      "06-shenjingyuan-xinxi-chuandi",
+      "07-xibaohe-yu-ransezhi",
+      "08-jiyin-biaoda-tiaokong",
+      "09-xibao-zhouqi-yu-dna-fuzhi",
+      "10-danbaizhi-hecheng-yu-xibao-gongneng",
+      "11-xibao-fenhua-yu-qiguan-fasheng",
+      "12-xibao-yu-fenzi-jishu"
+    ],
+    "outOfRangeCitations": []
+  }
+}

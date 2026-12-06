@@ -1,0 +1,147 @@
+{
+  "subject": "09-jichu/04-yixue-shengwu-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 16,
+  "chapters": [
+    {
+      "chapter": "01-xulun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2775,
+      "citation": ""
+    },
+    {
+      "chapter": "02-yixue-xibao-shengwuxue-gailun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3014,
+      "citation": ""
+    },
+    {
+      "chapter": "03-xibao-gaishu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2900,
+      "citation": ""
+    },
+    {
+      "chapter": "04-xibaomo",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3025,
+      "citation": ""
+    },
+    {
+      "chapter": "05-xibao-zhi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2895,
+      "citation": ""
+    },
+    {
+      "chapter": "06-xibao-he",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2972,
+      "citation": ""
+    },
+    {
+      "chapter": "07-zengzhi-fenhua-shuailao-siwang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2941,
+      "citation": ""
+    },
+    {
+      "chapter": "08-ganxibao-yu-xibao-gongcheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2843,
+      "citation": ""
+    },
+    {
+      "chapter": "09-yixue-yichuanxue-gailun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2861,
+      "citation": ""
+    },
+    {
+      "chapter": "10-jiyin-ji-jiyin-tubian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2857,
+      "citation": ""
+    },
+    {
+      "chapter": "11-dan-jiyin-yichuan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2793,
+      "citation": ""
+    },
+    {
+      "chapter": "12-duo-jiyin-yichuan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2851,
+      "citation": ""
+    },
+    {
+      "chapter": "13-renlei-ranse-ti-yu-ranse-ti-bing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2768,
+      "citation": ""
+    },
+    {
+      "chapter": "14-qunti-yichuan-xue",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2747,
+      "citation": ""
+    },
+    {
+      "chapter": "15-linchuang-yichuan-xue",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2773,
+      "citation": ""
+    },
+    {
+      "chapter": "16-zhongyi-yichuan-xue",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2889,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xulun",
+      "02-yixue-xibao-shengwuxue-gailun",
+      "03-xibao-gaishu",
+      "04-xibaomo",
+      "05-xibao-zhi",
+      "06-xibao-he",
+      "07-zengzhi-fenhua-shuailao-siwang",
+      "08-ganxibao-yu-xibao-gongcheng",
+      "09-yixue-yichuanxue-gailun",
+      "10-jiyin-ji-jiyin-tubian",
+      "11-dan-jiyin-yichuan",
+      "12-duo-jiyin-yichuan",
+      "13-renlei-ranse-ti-yu-ranse-ti-bing",
+      "14-qunti-yichuan-xue",
+      "15-linchuang-yichuan-xue",
+      "16-zhongyi-yichuan-xue"
+    ],
+    "outOfRangeCitations": []
+  }
+}

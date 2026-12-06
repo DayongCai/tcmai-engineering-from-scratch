@@ -1,0 +1,83 @@
+{
+  "subject": "01-zhongyi/03-zhongguo-yixue-shi",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-xulun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3162,
+      "citation": ""
+    },
+    {
+      "chapter": "02-qiyuan-yu-zaoqi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3269,
+      "citation": ""
+    },
+    {
+      "chapter": "03-chunqiu-qinhan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3118,
+      "citation": ""
+    },
+    {
+      "chapter": "04-weijin-suitang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2974,
+      "citation": ""
+    },
+    {
+      "chapter": "05-songjinyuan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2984,
+      "citation": ""
+    },
+    {
+      "chapter": "06-mingqing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3060,
+      "citation": ""
+    },
+    {
+      "chapter": "07-jindai-dangdai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3319,
+      "citation": ""
+    },
+    {
+      "chapter": "08-shaoshu-jiaoliu-shuzi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3281,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xulun",
+      "02-qiyuan-yu-zaoqi",
+      "03-chunqiu-qinhan",
+      "04-weijin-suitang",
+      "05-songjinyuan",
+      "06-mingqing",
+      "07-jindai-dangdai",
+      "08-shaoshu-jiaoliu-shuzi"
+    ],
+    "outOfRangeCitations": []
+  }
+}

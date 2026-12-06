@@ -1,0 +1,163 @@
+{
+  "subject": "05-huli/17-huli-xinli-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-ch01",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3462,
+      "citation": ""
+    },
+    {
+      "chapter": "02-ch02",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3054,
+      "citation": ""
+    },
+    {
+      "chapter": "03-ch03",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3511,
+      "citation": ""
+    },
+    {
+      "chapter": "04-ch04",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3027,
+      "citation": ""
+    },
+    {
+      "chapter": "05-ch05",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3041,
+      "citation": ""
+    },
+    {
+      "chapter": "06-ch06",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3132,
+      "citation": ""
+    },
+    {
+      "chapter": "07-ch07",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3129,
+      "citation": ""
+    },
+    {
+      "chapter": "08-ch08",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2955,
+      "citation": ""
+    },
+    {
+      "chapter": "09-ch09",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3011,
+      "citation": ""
+    },
+    {
+      "chapter": "10-ch10",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2999,
+      "citation": ""
+    },
+    {
+      "chapter": "11-ch11",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3022,
+      "citation": ""
+    },
+    {
+      "chapter": "12-ch12",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2981,
+      "citation": ""
+    },
+    {
+      "chapter": "13-ch13",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3004,
+      "citation": ""
+    },
+    {
+      "chapter": "14-ch14",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3072,
+      "citation": ""
+    },
+    {
+      "chapter": "15-ch15",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3136,
+      "citation": ""
+    },
+    {
+      "chapter": "16-ch16",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3016,
+      "citation": ""
+    },
+    {
+      "chapter": "17-ch17",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3057,
+      "citation": ""
+    },
+    {
+      "chapter": "18-ch18",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3058,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-ch01",
+      "02-ch02",
+      "03-ch03",
+      "04-ch04",
+      "05-ch05",
+      "06-ch06",
+      "07-ch07",
+      "08-ch08",
+      "09-ch09",
+      "10-ch10",
+      "11-ch11",
+      "12-ch12",
+      "13-ch13",
+      "14-ch14",
+      "15-ch15",
+      "16-ch16",
+      "17-ch17",
+      "18-ch18"
+    ],
+    "outOfRangeCitations": []
+  }
+}

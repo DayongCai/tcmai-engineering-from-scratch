@@ -1,0 +1,99 @@
+{
+  "subject": "08-wuguan/09-kouqiang-neike-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 10,
+  "chapters": [
+    {
+      "chapter": "01-e91",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3711,
+      "citation": ""
+    },
+    {
+      "chapter": "02-e92",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3664,
+      "citation": ""
+    },
+    {
+      "chapter": "03-e93",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3210,
+      "citation": ""
+    },
+    {
+      "chapter": "04-e94",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3323,
+      "citation": ""
+    },
+    {
+      "chapter": "05-e95",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3730,
+      "citation": ""
+    },
+    {
+      "chapter": "06-e96",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3905,
+      "citation": ""
+    },
+    {
+      "chapter": "07-e97",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3841,
+      "citation": ""
+    },
+    {
+      "chapter": "08-e98",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3780,
+      "citation": ""
+    },
+    {
+      "chapter": "09-e99",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3210,
+      "citation": ""
+    },
+    {
+      "chapter": "10-e910",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3347,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-e91",
+      "02-e92",
+      "03-e93",
+      "04-e94",
+      "05-e95",
+      "06-e96",
+      "07-e97",
+      "08-e98",
+      "09-e99",
+      "10-e910"
+    ],
+    "outOfRangeCitations": []
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "subject": "01-zhongyi/04-zhongyi-tizhi-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-tizhi-gainian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3373,
+      "citation": ""
+    },
+    {
+      "chapter": "02-tizhi-chengyin",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3419,
+      "citation": ""
+    },
+    {
+      "chapter": "03-tizhi-liangbiao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3102,
+      "citation": ""
+    },
+    {
+      "chapter": "04-tizhi-zhenghou",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3207,
+      "citation": ""
+    },
+    {
+      "chapter": "05-tizhi-tezheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3040,
+      "citation": ""
+    },
+    {
+      "chapter": "06-tizhi-liuxing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3091,
+      "citation": ""
+    },
+    {
+      "chapter": "07-tizhi-tiaoli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3016,
+      "citation": ""
+    },
+    {
+      "chapter": "08-tizhi-wucha",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3024,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-tizhi-gainian",
+      "02-tizhi-chengyin",
+      "03-tizhi-liangbiao",
+      "04-tizhi-zhenghou",
+      "05-tizhi-tezheng",
+      "06-tizhi-liuxing",
+      "07-tizhi-tiaoli",
+      "08-tizhi-wucha"
+    ],
+    "outOfRangeCitations": []
+  }
+}

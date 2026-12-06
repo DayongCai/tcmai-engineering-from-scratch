@@ -1,0 +1,169 @@
+{
+  "subject": "02-zhongyao/03-fangjixue",
+  "status": "partial",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 24,
+  "chapters": [
+    {
+      "chapter": "01-fangfa-ducong",
+      "textbookChapters": [
+        1,
+        2
+      ],
+      "outOfRange": [],
+      "chars": 3256,
+      "citation": "教材·第2章·2.1（方从法出、法随证立）与 2.2（医门八法）为主，合第1章绪论；本章出现的全部数字都能从 `standards/fangji` 复算，正文里不手打、不估读。"
+    },
+    {
+      "chapter": "02-junchen-zuoshi",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "chars": 3936,
+      "citation": "教材·第3章·3.1（组方原则：君臣佐使的含义与临床意义）与 3.2（方剂的组成变化）；涉及方剂原文时引各论对应小节。本章全部数字由 `standards/fangji/formulas.json` 现算。"
+    },
+    {
+      "chapter": "03-jiebiaoji",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "chars": 3458,
+      "citation": "教材·第5章（5.1 辛温解表剂、5.2 辛凉解表剂、5.3 扶正解表剂），全章 16,563 字、8 首正方。本章数字由 `standards/fangji/formulas.json` 现算。"
+    },
+    {
+      "chapter": "04-xiexia-hejie",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3209,
+      "citation": ""
+    },
+    {
+      "chapter": "05-qingre-qushu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3525,
+      "citation": ""
+    },
+    {
+      "chapter": "06-wenli-buyi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3965,
+      "citation": ""
+    },
+    {
+      "chapter": "07-guse-anshen",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3693,
+      "citation": ""
+    },
+    {
+      "chapter": "08-liqi-lixue",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3197,
+      "citation": ""
+    },
+    {
+      "chapter": "09-zhifeng-zhizao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4149,
+      "citation": ""
+    },
+    {
+      "chapter": "10-qushi-qutan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3533,
+      "citation": ""
+    },
+    {
+      "chapter": "11-xiaoshi-quchong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3497,
+      "citation": ""
+    },
+    {
+      "chapter": "12-peiwu-gongxian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5454,
+      "citation": ""
+    },
+    {
+      "chapter": "13-jixing-jianfu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6286,
+      "citation": ""
+    },
+    {
+      "chapter": "14-biaoli-yongyang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6265,
+      "citation": ""
+    },
+    {
+      "chapter": "15-fangzheng-ai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7848,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "uncoveredTextbookChapters": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "unmappedCourseChapters": [
+      "04-xiexia-hejie",
+      "05-qingre-qushu",
+      "06-wenli-buyi",
+      "07-guse-anshen",
+      "08-liqi-lixue",
+      "09-zhifeng-zhizao",
+      "10-qushi-qutan",
+      "11-xiaoshi-quchong",
+      "12-peiwu-gongxian",
+      "13-jixing-jianfu",
+      "14-biaoli-yongyang",
+      "15-fangzheng-ai"
+    ],
+    "outOfRangeCitations": []
+  }
+}

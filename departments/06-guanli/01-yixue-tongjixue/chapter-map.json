@@ -1,0 +1,99 @@
+{
+  "subject": "06-guanli/01-yixue-tongjixue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-juese-shujuleixing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2958,
+      "citation": ""
+    },
+    {
+      "chapter": "02-miaoshu-fenbu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2732,
+      "citation": ""
+    },
+    {
+      "chapter": "03-gailv-chouyang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2752,
+      "citation": ""
+    },
+    {
+      "chapter": "04-jiashe-pzhi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2863,
+      "citation": ""
+    },
+    {
+      "chapter": "05-t-fangcha",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2725,
+      "citation": ""
+    },
+    {
+      "chapter": "06-kaifang-liebiao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2813,
+      "citation": ""
+    },
+    {
+      "chapter": "07-xiangguan-huigui",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2796,
+      "citation": ""
+    },
+    {
+      "chapter": "08-logistic-shengcun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2668,
+      "citation": ""
+    },
+    {
+      "chapter": "09-duochong-jiaoyan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2723,
+      "citation": ""
+    },
+    {
+      "chapter": "10-baogao-kefuxian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2885,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-juese-shujuleixing",
+      "02-miaoshu-fenbu",
+      "03-gailv-chouyang",
+      "04-jiashe-pzhi",
+      "05-t-fangcha",
+      "06-kaifang-liebiao",
+      "07-xiangguan-huigui",
+      "08-logistic-shengcun",
+      "09-duochong-jiaoyan",
+      "10-baogao-kefuxian"
+    ],
+    "outOfRangeCitations": []
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "subject": "05-huli/10-erke-huli-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-gaishu-moshi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3541,
+      "citation": ""
+    },
+    {
+      "chapter": "02-pinggu-jiankang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3387,
+      "citation": ""
+    },
+    {
+      "chapter": "03-baojian-shengzhang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3635,
+      "citation": ""
+    },
+    {
+      "chapter": "04-xinshenger",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3342,
+      "citation": ""
+    },
+    {
+      "chapter": "05-yingyang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3241,
+      "citation": ""
+    },
+    {
+      "chapter": "06-huxi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3261,
+      "citation": ""
+    },
+    {
+      "chapter": "07-xiaohua",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3323,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xunhuan-xueye",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3017,
+      "citation": ""
+    },
+    {
+      "chapter": "09-miniao-shenjing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3139,
+      "citation": ""
+    },
+    {
+      "chapter": "10-chuanran",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3212,
+      "citation": ""
+    },
+    {
+      "chapter": "11-jizheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3103,
+      "citation": ""
+    },
+    {
+      "chapter": "12-waike",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3187,
+      "citation": ""
+    },
+    {
+      "chapter": "13-zhengzhuang-tengtong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3167,
+      "citation": ""
+    },
+    {
+      "chapter": "14-teshu-manbing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2954,
+      "citation": ""
+    },
+    {
+      "chapter": "15-baohu-zhiliang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3641,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-gaishu-moshi",
+      "02-pinggu-jiankang",
+      "03-baojian-shengzhang",
+      "04-xinshenger",
+      "05-yingyang",
+      "06-huxi",
+      "07-xiaohua",
+      "08-xunhuan-xueye",
+      "09-miniao-shenjing",
+      "10-chuanran",
+      "11-jizheng",
+      "12-waike",
+      "13-zhengzhuang-tengtong",
+      "14-teshu-manbing",
+      "15-baohu-zhiliang"
+    ],
+    "outOfRangeCitations": []
+  }
+}

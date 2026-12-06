@@ -1,0 +1,115 @@
+{
+  "subject": "01-zhongyi/17-zhongyi-jizhen-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-xulun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3071,
+      "citation": ""
+    },
+    {
+      "chapter": "02-lilun-jichu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2934,
+      "citation": ""
+    },
+    {
+      "chapter": "03-zhengzhuang-jianbie",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2897,
+      "citation": ""
+    },
+    {
+      "chapter": "04-jijiu-jishu-fangyao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2994,
+      "citation": ""
+    },
+    {
+      "chapter": "05-waigan-rebing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2987,
+      "citation": ""
+    },
+    {
+      "chapter": "06-xinnao-jizheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2904,
+      "citation": ""
+    },
+    {
+      "chapter": "07-feixi-jizheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2934,
+      "citation": ""
+    },
+    {
+      "chapter": "08-piwei-gandan-jizheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2928,
+      "citation": ""
+    },
+    {
+      "chapter": "09-shenxi-zhongdu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3013,
+      "citation": ""
+    },
+    {
+      "chapter": "10-xuezheng-chuangshang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2955,
+      "citation": ""
+    },
+    {
+      "chapter": "11-zhongzheng-jianhu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2994,
+      "citation": ""
+    },
+    {
+      "chapter": "12-shuzihua-yujing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3013,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xulun",
+      "02-lilun-jichu",
+      "03-zhengzhuang-jianbie",
+      "04-jijiu-jishu-fangyao",
+      "05-waigan-rebing",
+      "06-xinnao-jizheng",
+      "07-feixi-jizheng",
+      "08-piwei-gandan-jizheng",
+      "09-shenxi-zhongdu",
+      "10-xuezheng-chuangshang",
+      "11-zhongzheng-jianhu",
+      "12-shuzihua-yujing"
+    ],
+    "outOfRangeCitations": []
+  }
+}

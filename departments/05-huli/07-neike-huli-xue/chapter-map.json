@@ -1,0 +1,131 @@
+{
+  "subject": "05-huli/07-neike-huli-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-gaishu-lilun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3287,
+      "citation": ""
+    },
+    {
+      "chapter": "02-pinggu-guancha",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3560,
+      "citation": ""
+    },
+    {
+      "chapter": "03-jishu-anquan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3180,
+      "citation": ""
+    },
+    {
+      "chapter": "04-zhengzhuang-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3485,
+      "citation": ""
+    },
+    {
+      "chapter": "05-yaowu-jingmai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3537,
+      "citation": ""
+    },
+    {
+      "chapter": "06-yingyang-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3194,
+      "citation": ""
+    },
+    {
+      "chapter": "07-huxi-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3118,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xunhuan-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2991,
+      "citation": ""
+    },
+    {
+      "chapter": "09-xiaohua-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3095,
+      "citation": ""
+    },
+    {
+      "chapter": "10-miniao-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2978,
+      "citation": ""
+    },
+    {
+      "chapter": "11-xueye-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3021,
+      "citation": ""
+    },
+    {
+      "chapter": "12-neifenmi-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3006,
+      "citation": ""
+    },
+    {
+      "chapter": "13-fengshi-shenjing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3010,
+      "citation": ""
+    },
+    {
+      "chapter": "14-chuanran-zhiliang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3339,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-gaishu-lilun",
+      "02-pinggu-guancha",
+      "03-jishu-anquan",
+      "04-zhengzhuang-huli",
+      "05-yaowu-jingmai",
+      "06-yingyang-huli",
+      "07-huxi-huli",
+      "08-xunhuan-huli",
+      "09-xiaohua-huli",
+      "10-miniao-huli",
+      "11-xueye-huli",
+      "12-neifenmi-huli",
+      "13-fengshi-shenjing",
+      "14-chuanran-zhiliang"
+    ],
+    "outOfRangeCitations": []
+  }
+}

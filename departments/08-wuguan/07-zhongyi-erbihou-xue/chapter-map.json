@@ -1,0 +1,99 @@
+{
+  "subject": "08-wuguan/07-zhongyi-erbihou-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-zangfu-jingluo",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3144,
+      "citation": ""
+    },
+    {
+      "chapter": "02-erbing-tiaoming",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3054,
+      "citation": ""
+    },
+    {
+      "chapter": "03-bibing-biyuan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2898,
+      "citation": ""
+    },
+    {
+      "chapter": "04-yanhou-bing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2733,
+      "citation": ""
+    },
+    {
+      "chapter": "05-sangyin-shengdai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2741,
+      "citation": ""
+    },
+    {
+      "chapter": "06-bianyingxing-biyan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2927,
+      "citation": ""
+    },
+    {
+      "chapter": "07-zhongeryan-gumo",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2808,
+      "citation": ""
+    },
+    {
+      "chapter": "08-waizhi-xuewei",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2935,
+      "citation": ""
+    },
+    {
+      "chapter": "09-neijing-shuhou",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2804,
+      "citation": ""
+    },
+    {
+      "chapter": "10-liangbiao-pingjia",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3073,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-zangfu-jingluo",
+      "02-erbing-tiaoming",
+      "03-bibing-biyuan",
+      "04-yanhou-bing",
+      "05-sangyin-shengdai",
+      "06-bianyingxing-biyan",
+      "07-zhongeryan-gumo",
+      "08-waizhi-xuewei",
+      "09-neijing-shuhou",
+      "10-liangbiao-pingjia"
+    ],
+    "outOfRangeCitations": []
+  }
+}

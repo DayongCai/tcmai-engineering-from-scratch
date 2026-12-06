@@ -1,0 +1,83 @@
+{
+  "subject": "06-guanli/10-yixue-xinxi-guanli",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-i1",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2831,
+      "citation": ""
+    },
+    {
+      "chapter": "02-i2",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3172,
+      "citation": ""
+    },
+    {
+      "chapter": "03-i3",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2908,
+      "citation": ""
+    },
+    {
+      "chapter": "04-i4",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2904,
+      "citation": ""
+    },
+    {
+      "chapter": "05-i5",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2780,
+      "citation": ""
+    },
+    {
+      "chapter": "06-i6",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2922,
+      "citation": ""
+    },
+    {
+      "chapter": "07-i7",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2877,
+      "citation": ""
+    },
+    {
+      "chapter": "08-i8",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2829,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-i1",
+      "02-i2",
+      "03-i3",
+      "04-i4",
+      "05-i5",
+      "06-i6",
+      "07-i7",
+      "08-i8"
+    ],
+    "outOfRangeCitations": []
+  }
+}

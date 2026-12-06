@@ -1,0 +1,99 @@
+{
+  "subject": "04-gushang/08-gushang-shoufa-zhiliao",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 10,
+  "chapters": [
+    {
+      "chapter": "01-shoufa-jichu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3629,
+      "citation": ""
+    },
+    {
+      "chapter": "02-zhenggu-bafa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3715,
+      "citation": ""
+    },
+    {
+      "chapter": "03-ruanzuzhi-shoufa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2960,
+      "citation": ""
+    },
+    {
+      "chapter": "04-zhenggu-shoufa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3134,
+      "citation": ""
+    },
+    {
+      "chapter": "05-jingjian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3244,
+      "citation": ""
+    },
+    {
+      "chapter": "06-yaotui",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3124,
+      "citation": ""
+    },
+    {
+      "chapter": "07-guanjie-songdong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2946,
+      "citation": ""
+    },
+    {
+      "chapter": "08-xiaoer-shoufa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2983,
+      "citation": ""
+    },
+    {
+      "chapter": "09-fengxian-jinji",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3187,
+      "citation": ""
+    },
+    {
+      "chapter": "10-pingjia",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2918,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-shoufa-jichu",
+      "02-zhenggu-bafa",
+      "03-ruanzuzhi-shoufa",
+      "04-zhenggu-shoufa",
+      "05-jingjian",
+      "06-yaotui",
+      "07-guanjie-songdong",
+      "08-xiaoer-shoufa",
+      "09-fengxian-jinji",
+      "10-pingjia"
+    ],
+    "outOfRangeCitations": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "subject": "01-zhongyi/06-neijing-xuandu",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 31,
+  "chapters": [
+    {
+      "chapter": "01-suwen-chengshu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3480,
+      "citation": ""
+    },
+    {
+      "chapter": "02-yinyang-yingxiang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3598,
+      "citation": ""
+    },
+    {
+      "chapter": "03-zangxiang-xitong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3525,
+      "citation": ""
+    },
+    {
+      "chapter": "04-jingmai-bielun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3656,
+      "citation": ""
+    },
+    {
+      "chapter": "05-bingji-shijiu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3520,
+      "citation": ""
+    },
+    {
+      "chapter": "06-zhenfa-maiyao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3590,
+      "citation": ""
+    },
+    {
+      "chapter": "07-zhize-biaoben",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3949,
+      "citation": ""
+    },
+    {
+      "chapter": "08-lunqi-qipian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3667,
+      "citation": ""
+    },
+    {
+      "chapter": "09-lingshu-jiuzhen",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3512,
+      "citation": ""
+    },
+    {
+      "chapter": "10-neijing-lianghua",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3123,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-suwen-chengshu",
+      "02-yinyang-yingxiang",
+      "03-zangxiang-xitong",
+      "04-jingmai-bielun",
+      "05-bingji-shijiu",
+      "06-zhenfa-maiyao",
+      "07-zhize-biaoben",
+      "08-lunqi-qipian",
+      "09-lingshu-jiuzhen",
+      "10-neijing-lianghua"
+    ],
+    "outOfRangeCitations": []
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "subject": "06-guanli/04-weisheng-shiye-guanli",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-w1",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3372,
+      "citation": ""
+    },
+    {
+      "chapter": "02-w2",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3111,
+      "citation": ""
+    },
+    {
+      "chapter": "03-w3",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3110,
+      "citation": ""
+    },
+    {
+      "chapter": "04-w4",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3010,
+      "citation": ""
+    },
+    {
+      "chapter": "05-w5",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2883,
+      "citation": ""
+    },
+    {
+      "chapter": "06-w6",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3068,
+      "citation": ""
+    },
+    {
+      "chapter": "07-w7",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2817,
+      "citation": ""
+    },
+    {
+      "chapter": "08-w8",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3259,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-w1",
+      "02-w2",
+      "03-w3",
+      "04-w4",
+      "05-w5",
+      "06-w6",
+      "07-w7",
+      "08-w8"
+    ],
+    "outOfRangeCitations": []
+  }
+}

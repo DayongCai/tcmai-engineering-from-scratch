@@ -1,0 +1,163 @@
+{
+  "subject": "05-huli/21-laonian-huli-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-gaishu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3112,
+      "citation": ""
+    },
+    {
+      "chapter": "02-shengli-xinli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3334,
+      "citation": ""
+    },
+    {
+      "chapter": "03-lunli-goutong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2996,
+      "citation": ""
+    },
+    {
+      "chapter": "04-zonghe-pinggu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3057,
+      "citation": ""
+    },
+    {
+      "chapter": "05-jiankang-cujin",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2988,
+      "citation": ""
+    },
+    {
+      "chapter": "06-manbing-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2984,
+      "citation": ""
+    },
+    {
+      "chapter": "07-laonian-zonghezheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2988,
+      "citation": ""
+    },
+    {
+      "chapter": "08-renzhi-zhangai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3069,
+      "citation": ""
+    },
+    {
+      "chapter": "09-jizheng-guancha",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3031,
+      "citation": ""
+    },
+    {
+      "chapter": "10-kangfu-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2958,
+      "citation": ""
+    },
+    {
+      "chapter": "11-yingyang-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3003,
+      "citation": ""
+    },
+    {
+      "chapter": "12-xinli-qingzhi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2998,
+      "citation": ""
+    },
+    {
+      "chapter": "13-changqi-zhaohu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2956,
+      "citation": ""
+    },
+    {
+      "chapter": "14-anquan-fengxian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2949,
+      "citation": ""
+    },
+    {
+      "chapter": "15-anning-liaohu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2947,
+      "citation": ""
+    },
+    {
+      "chapter": "16-zhiliang-tuandui",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2959,
+      "citation": ""
+    },
+    {
+      "chapter": "17-zhihui-yanglao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2942,
+      "citation": ""
+    },
+    {
+      "chapter": "18-pingtai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2991,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-gaishu",
+      "02-shengli-xinli",
+      "03-lunli-goutong",
+      "04-zonghe-pinggu",
+      "05-jiankang-cujin",
+      "06-manbing-huli",
+      "07-laonian-zonghezheng",
+      "08-renzhi-zhangai",
+      "09-jizheng-guancha",
+      "10-kangfu-huli",
+      "11-yingyang-huli",
+      "12-xinli-qingzhi",
+      "13-changqi-zhaohu",
+      "14-anquan-fengxian",
+      "15-anning-liaohu",
+      "16-zhiliang-tuandui",
+      "17-zhihui-yanglao",
+      "18-pingtai"
+    ],
+    "outOfRangeCitations": []
+  }
+}

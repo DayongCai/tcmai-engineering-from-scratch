@@ -1,0 +1,163 @@
+{
+  "subject": "05-huli/23-jingshenke-huli-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-gaishu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3054,
+      "citation": ""
+    },
+    {
+      "chapter": "02-bingyin-zhengzhuang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3059,
+      "citation": ""
+    },
+    {
+      "chapter": "03-jiben-jineng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3287,
+      "citation": ""
+    },
+    {
+      "chapter": "04-jixing-weiji",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3081,
+      "citation": ""
+    },
+    {
+      "chapter": "05-jingshen-fenlie",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3084,
+      "citation": ""
+    },
+    {
+      "chapter": "06-yiyu-shuangxiang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3071,
+      "citation": ""
+    },
+    {
+      "chapter": "07-jiaolv-yingji",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3025,
+      "citation": ""
+    },
+    {
+      "chapter": "08-qiangpo-tixing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3041,
+      "citation": ""
+    },
+    {
+      "chapter": "09-qizhi-laonian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3023,
+      "citation": ""
+    },
+    {
+      "chapter": "10-wuzhi-yila",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3063,
+      "citation": ""
+    },
+    {
+      "chapter": "11-erke-qingshaonian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3063,
+      "citation": ""
+    },
+    {
+      "chapter": "12-jinshi-shuimian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3022,
+      "citation": ""
+    },
+    {
+      "chapter": "13-kangfu-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3024,
+      "citation": ""
+    },
+    {
+      "chapter": "14-anquan-fengxian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3031,
+      "citation": ""
+    },
+    {
+      "chapter": "15-renji-goutong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3251,
+      "citation": ""
+    },
+    {
+      "chapter": "16-falv-lunli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3215,
+      "citation": ""
+    },
+    {
+      "chapter": "17-shequ-jingshen",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3014,
+      "citation": ""
+    },
+    {
+      "chapter": "18-pingtai",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3013,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-gaishu",
+      "02-bingyin-zhengzhuang",
+      "03-jiben-jineng",
+      "04-jixing-weiji",
+      "05-jingshen-fenlie",
+      "06-yiyu-shuangxiang",
+      "07-jiaolv-yingji",
+      "08-qiangpo-tixing",
+      "09-qizhi-laonian",
+      "10-wuzhi-yila",
+      "11-erke-qingshaonian",
+      "12-jinshi-shuimian",
+      "13-kangfu-huli",
+      "14-anquan-fengxian",
+      "15-renji-goutong",
+      "16-falv-lunli",
+      "17-shequ-jingshen",
+      "18-pingtai"
+    ],
+    "outOfRangeCitations": []
+  }
+}

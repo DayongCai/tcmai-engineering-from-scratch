@@ -1,0 +1,99 @@
+{
+  "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 10,
+  "chapters": [
+    {
+      "chapter": "01-quanshu-dufa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4333,
+      "citation": ""
+    },
+    {
+      "chapter": "02-daqi-xiaxian",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4835,
+      "citation": ""
+    },
+    {
+      "chapter": "03-shigao",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4192,
+      "citation": ""
+    },
+    {
+      "chapter": "04-zheshi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3705,
+      "citation": ""
+    },
+    {
+      "chapter": "05-shanyao-shanyurou",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3891,
+      "citation": ""
+    },
+    {
+      "chapter": "06-yinxu-laore",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4277,
+      "citation": ""
+    },
+    {
+      "chapter": "07-tube-xuezheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3893,
+      "citation": ""
+    },
+    {
+      "chapter": "08-naochongxue",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 4497,
+      "citation": ""
+    },
+    {
+      "chapter": "09-yian-dufa",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3885,
+      "citation": ""
+    },
+    {
+      "chapter": "10-canxi-bianjie",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3933,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-quanshu-dufa",
+      "02-daqi-xiaxian",
+      "03-shigao",
+      "04-zheshi",
+      "05-shanyao-shanyurou",
+      "06-yinxu-laore",
+      "07-tube-xuezheng",
+      "08-naochongxue",
+      "09-yian-dufa",
+      "10-canxi-bianjie"
+    ],
+    "outOfRangeCitations": []
+  }
+}

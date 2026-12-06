@@ -1,0 +1,67 @@
+{
+  "subject": "07-zhineng/18-zhineng-gongcheng-shijian",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 6,
+  "chapters": [
+    {
+      "chapter": "01-xuqiu-hegui",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3637,
+      "citation": ""
+    },
+    {
+      "chapter": "02-jiagou-jiekou",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2949,
+      "citation": ""
+    },
+    {
+      "chapter": "03-xunlian-pingce",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3022,
+      "citation": ""
+    },
+    {
+      "chapter": "04-bushu-huidu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3008,
+      "citation": ""
+    },
+    {
+      "chapter": "05-yunwei-fupan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3062,
+      "citation": ""
+    },
+    {
+      "chapter": "06-yanshou-wendang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2993,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xuqiu-hegui",
+      "02-jiagou-jiekou",
+      "03-xunlian-pingce",
+      "04-bushu-huidu",
+      "05-yunwei-fupan",
+      "06-yanshou-wendang"
+    ],
+    "outOfRangeCitations": []
+  }
+}

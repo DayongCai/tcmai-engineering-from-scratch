@@ -1,0 +1,67 @@
+{
+  "subject": "08-wuguan/05-zhongyi-wuguan-jingdian",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 6,
+  "chapters": [
+    {
+      "chapter": "01-e51",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3149,
+      "citation": ""
+    },
+    {
+      "chapter": "02-e52",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3005,
+      "citation": ""
+    },
+    {
+      "chapter": "03-e53",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2816,
+      "citation": ""
+    },
+    {
+      "chapter": "04-e54",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2868,
+      "citation": ""
+    },
+    {
+      "chapter": "05-e55",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2985,
+      "citation": ""
+    },
+    {
+      "chapter": "06-e56",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3029,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-e51",
+      "02-e52",
+      "03-e53",
+      "04-e54",
+      "05-e55",
+      "06-e56"
+    ],
+    "outOfRangeCitations": []
+  }
+}

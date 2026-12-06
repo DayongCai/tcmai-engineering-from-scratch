@@ -1,0 +1,83 @@
+{
+  "subject": "01-zhongyi/15-zhongyi-gejia-xueshuo",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 14,
+  "chapters": [
+    {
+      "chapter": "01-xuepai-xingcheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3171,
+      "citation": ""
+    },
+    {
+      "chapter": "02-liuwansu-huore",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3550,
+      "citation": ""
+    },
+    {
+      "chapter": "03-zhangcongzheng-gongxie",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3250,
+      "citation": ""
+    },
+    {
+      "chapter": "04-ligao-piwei",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3280,
+      "citation": ""
+    },
+    {
+      "chapter": "05-zhuzhenheng-ziyin",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3370,
+      "citation": ""
+    },
+    {
+      "chapter": "06-zhangjingyue-wenbu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3641,
+      "citation": ""
+    },
+    {
+      "chapter": "07-yetianshi-wenbing",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3573,
+      "citation": ""
+    },
+    {
+      "chapter": "08-duibi-jiegouhua",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3539,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xuepai-xingcheng",
+      "02-liuwansu-huore",
+      "03-zhangcongzheng-gongxie",
+      "04-ligao-piwei",
+      "05-zhuzhenheng-ziyin",
+      "06-zhangjingyue-wenbu",
+      "07-yetianshi-wenbing",
+      "08-duibi-jiegouhua"
+    ],
+    "outOfRangeCitations": []
+  }
+}

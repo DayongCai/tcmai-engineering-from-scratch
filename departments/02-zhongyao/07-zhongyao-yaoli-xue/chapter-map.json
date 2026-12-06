@@ -1,0 +1,137 @@
+{
+  "subject": "02-zhongyao/07-zhongyao-yaoli-xue",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-yanjiu-fanshi",
+      "textbookChapters": [
+        1,
+        2
+      ],
+      "outOfRange": [],
+      "chars": 2966,
+      "citation": "教材·第1章·1.1–1.2（研究对象、学科地位、古代源流、现代发展）；教材·第2章·2.1（四气、五味）"
+    },
+    {
+      "chapter": "02-yaoxiaoxue",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "chars": 3508,
+      "citation": "教材·第3章·3.1（整体性与多效性、双向调节与量效关系）、3.2（药物因素、机体与环境因素）"
+    },
+    {
+      "chapter": "03-jiebiao-yaoli",
+      "textbookChapters": [
+        5,
+        6
+      ],
+      "outOfRange": [],
+      "chars": 3614,
+      "citation": "教材·第5章·5.1–5.2（解表药概述、辛温解表药、辛凉解表药）；教材·第6章·6.1–6.2（清热药概述与分类）"
+    },
+    {
+      "chapter": "04-xiexia-qushi-wenli",
+      "textbookChapters": [
+        7,
+        8,
+        12
+      ],
+      "outOfRange": [],
+      "chars": 4095,
+      "citation": "教材·第7章·7.1–7.2（泻下药、祛风湿药）；教材·第8章·8.1–8.2（利水渗湿药、温里药、理气药）；教材·第12章·12.1（收涩药）"
+    },
+    {
+      "chapter": "05-huoxue-yaoli",
+      "textbookChapters": [
+        9
+      ],
+      "outOfRange": [],
+      "chars": 3529,
+      "citation": "教材·第9章·9.1–9.2（活血化瘀药概述与共性药理、活血止痛药、活血调经药、活血疗伤与破血药）"
+    },
+    {
+      "chapter": "06-buxu-mianyi",
+      "textbookChapters": [
+        11
+      ],
+      "outOfRange": [],
+      "chars": 3381,
+      "citation": "教材·第11章·11.1–11.2（补虚药概述与共性药理、补气药、补血药、补阳药与补阴药）"
+    },
+    {
+      "chapter": "07-huatan-anshen",
+      "textbookChapters": [
+        10
+      ],
+      "outOfRange": [],
+      "chars": 3920,
+      "citation": "教材·第10章·10.1–10.2（化痰止咳平喘药概述与共性药理、常用药药理、常用安神药药理、常用平肝息风药药理）"
+    },
+    {
+      "chapter": "08-duxing-anquan",
+      "textbookChapters": [
+        2,
+        12
+      ],
+      "outOfRange": [],
+      "chars": 4096,
+      "citation": "教材·第2章·2.2（升降浮沉与毒性）；教材·第12章·12.2（外用药与有毒中药的安全警示）"
+    },
+    {
+      "chapter": "09-yaodai-peiwu",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "chars": 3707,
+      "citation": "教材·第4章·4.1（中药配伍的药理研究：七情、君臣佐使）与 4.2（中药复方的药理研究：整体调节、拆方、药效物质基础）"
+    },
+    {
+      "chapter": "10-zhengxing-moxing",
+      "textbookChapters": [
+        3,
+        12
+      ],
+      "outOfRange": [],
+      "chars": 3694,
+      "citation": "教材·第3章·3.2.2（机体与环境因素：体质、年龄、证候药理学、时辰药理学）与 第12章·12.2.1（中药药理研究新技术）"
+    },
+    {
+      "chapter": "11-zhengju-fenji",
+      "textbookChapters": [
+        3,
+        12
+      ],
+      "outOfRange": [],
+      "chars": 3788,
+      "citation": "教材·第3章·3.2.1（药物因素：品种、产地、采收、炮制、贮藏、剂型、剂量、煎服法）与 第12章·12.2.2（中药药理数据与数字化）"
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": []
+  }
+}

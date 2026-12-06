@@ -1,0 +1,443 @@
+{
+  "subject": "09-jichu/11-bingli-shengli-xue",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 53,
+  "chapters": [
+    {
+      "chapter": "01-introduction-to-pathophysiology",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7868,
+      "citation": ""
+    },
+    {
+      "chapter": "02-homeostasis-allostasis-and-adaptive-responses-to-stressors",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7349,
+      "citation": ""
+    },
+    {
+      "chapter": "03-cell-structure-and-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5914,
+      "citation": ""
+    },
+    {
+      "chapter": "04-cell-injury-aging-and-death",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6345,
+      "citation": ""
+    },
+    {
+      "chapter": "05-genome-structure-regulation-and-tissue-differentiation",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5540,
+      "citation": ""
+    },
+    {
+      "chapter": "06-genetic-and-developmental-disorders",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6756,
+      "citation": ""
+    },
+    {
+      "chapter": "07-neoplasia",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6473,
+      "citation": ""
+    },
+    {
+      "chapter": "08-infectious-processes",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6705,
+      "citation": ""
+    },
+    {
+      "chapter": "09-inflammation-and-immunity",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6937,
+      "citation": ""
+    },
+    {
+      "chapter": "10-alterations-in-immune-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7208,
+      "citation": ""
+    },
+    {
+      "chapter": "11-malignant-disorders-of-white-blood-cells",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6521,
+      "citation": ""
+    },
+    {
+      "chapter": "12-hiv-disease-and-aids",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6859,
+      "citation": ""
+    },
+    {
+      "chapter": "13-alterations-in-oxygen-transport",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7162,
+      "citation": ""
+    },
+    {
+      "chapter": "14-alterations-in-hemostasis-and-blood-coagulation",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7188,
+      "citation": ""
+    },
+    {
+      "chapter": "15-alterations-in-blood-flow",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6588,
+      "citation": ""
+    },
+    {
+      "chapter": "16-alterations-in-blood-pressure",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6424,
+      "citation": ""
+    },
+    {
+      "chapter": "17-cardiac-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7333,
+      "citation": ""
+    },
+    {
+      "chapter": "18-alterations-in-cardiac-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6539,
+      "citation": ""
+    },
+    {
+      "chapter": "19-heart-failure-and-dysrhythmias",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7322,
+      "citation": ""
+    },
+    {
+      "chapter": "20-shock",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7093,
+      "citation": ""
+    },
+    {
+      "chapter": "21-respiratory-function-and-alterations-in-gas-exchange",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8346,
+      "citation": ""
+    },
+    {
+      "chapter": "22-obstructive-pulmonary-disorders",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8492,
+      "citation": ""
+    },
+    {
+      "chapter": "23-restrictive-pulmonary-disorders",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7053,
+      "citation": ""
+    },
+    {
+      "chapter": "24-fluid-and-electrolyte-homeostasis-and-imbalances",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7899,
+      "citation": ""
+    },
+    {
+      "chapter": "25-acid-base-homeostasis-and-imbalances",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6963,
+      "citation": ""
+    },
+    {
+      "chapter": "26-renal-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7797,
+      "citation": ""
+    },
+    {
+      "chapter": "27-intrarenal-disorders",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 5844,
+      "citation": ""
+    },
+    {
+      "chapter": "28-acute-kidney-injury-and-chronic-kidney-disease",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6259,
+      "citation": ""
+    },
+    {
+      "chapter": "29-disorders-of-the-lower-urinary-tract",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6472,
+      "citation": ""
+    },
+    {
+      "chapter": "30-male-genital-and-reproductive-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7067,
+      "citation": ""
+    },
+    {
+      "chapter": "31-alterations-in-male-genital-and-reproductive-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6288,
+      "citation": ""
+    },
+    {
+      "chapter": "32-female-genital-and-reproductive-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6318,
+      "citation": ""
+    },
+    {
+      "chapter": "33-alterations-in-female-genital-and-reproductive-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7080,
+      "citation": ""
+    },
+    {
+      "chapter": "34-sexually-transmitted-infections",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6627,
+      "citation": ""
+    },
+    {
+      "chapter": "35-gastrointestinal-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6380,
+      "citation": ""
+    },
+    {
+      "chapter": "36-gastrointestinal-disorders",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7308,
+      "citation": ""
+    },
+    {
+      "chapter": "37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6189,
+      "citation": ""
+    },
+    {
+      "chapter": "38-liver-diseases",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6840,
+      "citation": ""
+    },
+    {
+      "chapter": "39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7487,
+      "citation": ""
+    },
+    {
+      "chapter": "40-disorders-of-endocrine-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7149,
+      "citation": ""
+    },
+    {
+      "chapter": "41-diabetes-mellitus",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7861,
+      "citation": ""
+    },
+    {
+      "chapter": "42-alterations-in-metabolism-and-nutrition",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7751,
+      "citation": ""
+    },
+    {
+      "chapter": "43-structure-and-function-of-the-nervous-system",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6610,
+      "citation": ""
+    },
+    {
+      "chapter": "44-acute-disorders-of-brain-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6704,
+      "citation": ""
+    },
+    {
+      "chapter": "45-chronic-disorders-of-neurologic-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6599,
+      "citation": ""
+    },
+    {
+      "chapter": "46-alterations-in-special-sensory-function",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 7011,
+      "citation": ""
+    },
+    {
+      "chapter": "47-pain",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 6962,
+      "citation": ""
+    },
+    {
+      "chapter": "48-mental-health-disorders",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 10545,
+      "citation": ""
+    },
+    {
+      "chapter": "49-structure-and-function-of-the-musculoskeletal-system",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8151,
+      "citation": ""
+    },
+    {
+      "chapter": "50-alterations-in-musculoskeletal-function-trauma-infection-and-disease",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 9054,
+      "citation": ""
+    },
+    {
+      "chapter": "51-alterations-in-musculoskeletal-function-rheumatic-disorders",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8363,
+      "citation": ""
+    },
+    {
+      "chapter": "52-alterations-in-the-integumentary-system",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8314,
+      "citation": ""
+    },
+    {
+      "chapter": "53-burn-injuries",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 8375,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-introduction-to-pathophysiology",
+      "02-homeostasis-allostasis-and-adaptive-responses-to-stressors",
+      "03-cell-structure-and-function",
+      "04-cell-injury-aging-and-death",
+      "05-genome-structure-regulation-and-tissue-differentiation",
+      "06-genetic-and-developmental-disorders",
+      "07-neoplasia",
+      "08-infectious-processes",
+      "09-inflammation-and-immunity",
+      "10-alterations-in-immune-function",
+      "11-malignant-disorders-of-white-blood-cells",
+      "12-hiv-disease-and-aids",
+      "13-alterations-in-oxygen-transport",
+      "14-alterations-in-hemostasis-and-blood-coagulation",
+      "15-alterations-in-blood-flow",
+      "16-alterations-in-blood-pressure",
+      "17-cardiac-function",
+      "18-alterations-in-cardiac-function",
+      "19-heart-failure-and-dysrhythmias",
+      "20-shock",
+      "21-respiratory-function-and-alterations-in-gas-exchange",
+      "22-obstructive-pulmonary-disorders",
+      "23-restrictive-pulmonary-disorders",
+      "24-fluid-and-electrolyte-homeostasis-and-imbalances",
+      "25-acid-base-homeostasis-and-imbalances",
+      "26-renal-function",
+      "27-intrarenal-disorders",
+      "28-acute-kidney-injury-and-chronic-kidney-disease",
+      "29-disorders-of-the-lower-urinary-tract",
+      "30-male-genital-and-reproductive-function",
+      "31-alterations-in-male-genital-and-reproductive-function",
+      "32-female-genital-and-reproductive-function",
+      "33-alterations-in-female-genital-and-reproductive-function",
+      "34-sexually-transmitted-infections",
+      "35-gastrointestinal-function",
+      "36-gastrointestinal-disorders",
+      "37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas",
+      "38-liver-diseases",
+      "39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation",
+      "40-disorders-of-endocrine-function",
+      "41-diabetes-mellitus",
+      "42-alterations-in-metabolism-and-nutrition",
+      "43-structure-and-function-of-the-nervous-system",
+      "44-acute-disorders-of-brain-function",
+      "45-chronic-disorders-of-neurologic-function",
+      "46-alterations-in-special-sensory-function",
+      "47-pain",
+      "48-mental-health-disorders",
+      "49-structure-and-function-of-the-musculoskeletal-system",
+      "50-alterations-in-musculoskeletal-function-trauma-infection-and-disease",
+      "51-alterations-in-musculoskeletal-function-rheumatic-disorders",
+      "52-alterations-in-the-integumentary-system",
+      "53-burn-injuries"
+    ],
+    "outOfRangeCitations": []
+  }
+}

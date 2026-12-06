@@ -1,0 +1,115 @@
+{
+  "subject": "05-huli/01-zhongyi-huli-jichu",
+  "status": "unregistered",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-yuanliu-zhengti",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3453,
+      "citation": ""
+    },
+    {
+      "chapter": "02-lilun-yingyong",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3145,
+      "citation": ""
+    },
+    {
+      "chapter": "03-sizhen-bianzheng",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3224,
+      "citation": ""
+    },
+    {
+      "chapter": "04-jishu-zonglun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3200,
+      "citation": ""
+    },
+    {
+      "chapter": "05-jishu-er",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3024,
+      "citation": ""
+    },
+    {
+      "chapter": "06-yinshi-qingzhi",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3342,
+      "citation": ""
+    },
+    {
+      "chapter": "07-chengxu",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3082,
+      "citation": ""
+    },
+    {
+      "chapter": "08-guancha-anquan",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3043,
+      "citation": ""
+    },
+    {
+      "chapter": "09-zhengzhuang-huli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3161,
+      "citation": ""
+    },
+    {
+      "chapter": "10-teshu-renqun",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 2960,
+      "citation": ""
+    },
+    {
+      "chapter": "11-wenshu-lunli",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3077,
+      "citation": ""
+    },
+    {
+      "chapter": "12-jiankang-jiaoyu-zhiliang",
+      "textbookChapters": [],
+      "outOfRange": [],
+      "chars": 3048,
+      "citation": ""
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-yuanliu-zhengti",
+      "02-lilun-yingyong",
+      "03-sizhen-bianzheng",
+      "04-jishu-zonglun",
+      "05-jishu-er",
+      "06-yinshi-qingzhi",
+      "07-chengxu",
+      "08-guancha-anquan",
+      "09-zhengzhuang-huli",
+      "10-teshu-renqun",
+      "11-wenshu-lunli",
+      "12-jiankang-jiaoyu-zhiliang"
+    ],
+    "outOfRangeCitations": []
+  }
+}
