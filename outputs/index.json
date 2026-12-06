@@ -2583,14 +2583,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu/outputs/prompt-bianzheng-silu.md",
                   "title": "辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空 · 提示词",
                   "description": null,
-                  "chars": 956
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu/outputs/skill-bianzheng-silu.md",
                   "title": "辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空",
-                  "description": "辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空——按「正文：从主症到治法的七个环节 → 十七个小节：逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 833
+                  "description": "辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空——按「正文：从主症到治法的七个环节 → 十七个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 839
                 }
               ]
             },
@@ -2603,14 +2603,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao/outputs/prompt-zangfu-bianzheng-gangyao.md",
                   "title": "脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁 · 提示词",
                   "description": null,
-                  "chars": 1025
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao/outputs/skill-zangfu-bianzheng-gangyao.md",
                   "title": "脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁",
-                  "description": "脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁——按「正文：六份模板、两个补丁与三套外感辨证 → 二十五个小节：逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 918
+                  "description": "脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁——按「正文：六份模板、两个补丁与三套外感辨证 → 二十五个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 924
                 }
               ]
             },
@@ -2623,14 +2623,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng/outputs/prompt-feixi-bingzheng.md",
                   "title": "肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开 · 提示词",
                   "description": null,
-                  "chars": 1017
+                  "chars": 1023
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng/outputs/skill-feixi-bingzheng.md",
                   "title": "肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开",
-                  "description": "肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开——按「正文：八个病名、一套模板与一张鉴别网 → 四十个小节：逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 905
+                  "description": "肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开——按「正文：八个病名、一套模板与一张鉴别网 → 四十个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 911
                 }
               ]
             },
@@ -2643,14 +2643,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng/outputs/prompt-xinxi-bingzheng.md",
                   "title": "心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表 · 提示词",
                   "description": null,
-                  "chars": 1062
+                  "chars": 1068
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng/outputs/skill-xinxi-bingzheng.md",
                   "title": "心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表",
-                  "description": "心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表——按「正文：九病一条轴与四十七个证型 → 四十五个小节：逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 949
+                  "description": "心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表——按「正文：九病一条轴与四十七个证型 → 四十五个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 955
                 }
               ]
             },
@@ -2663,14 +2663,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng/outputs/prompt-piwei-bingzheng.md",
                   "title": "脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因 · 提示词",
                   "description": null,
-                  "chars": 1053
+                  "chars": 1059
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng/outputs/skill-piwei-bingzheng.md",
                   "title": "脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因",
-                  "description": "脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因——按「正文：九病一条通道与五十四证 → 四十五个小节：逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 941
+                  "description": "脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因——按「正文：九病一条通道与五十四证 → 四十五个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 947
                 }
               ]
             },
@@ -2683,14 +2683,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng/outputs/prompt-ganxi-bingzheng.md",
                   "title": "肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外 · 提示词",
                   "description": null,
-                  "chars": 1069
+                  "chars": 1075
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng/outputs/skill-ganxi-bingzheng.md",
                   "title": "肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外",
-                  "description": "肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外——按「正文：九病四层归位与五十二证 → 四十八个小节：逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 955
+                  "description": "肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外——按「正文：九病四层归位与五十二证 → 四十八个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 961
                 }
               ]
             },
@@ -2703,14 +2703,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng/outputs/prompt-shenxi-bingzheng.md",
                   "title": "肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病 · 提示词",
                   "description": null,
-                  "chars": 1055
+                  "chars": 1061
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng/outputs/skill-shenxi-bingzheng.md",
                   "title": "肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病",
-                  "description": "肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病——按「正文：水溺精三条通道与三十证 → 三十个小节：逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 937
+                  "description": "肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病——按「正文：水溺精三条通道与三十证 → 三十个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 943
                 }
               ]
             },
@@ -2723,14 +2723,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng/outputs/prompt-qixue-jinye-bingzheng.md",
                   "title": "气血津液病证：55 个小节装不下 71 个证 · 提示词",
                   "description": null,
-                  "chars": 719
+                  "chars": 725
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng/outputs/skill-qixue-jinye-bingzheng.md",
                   "title": "气血津液病证：55 个小节装不下 71 个证",
-                  "description": "气血津液病证：55 个小节装不下 71 个证——按「正文：数据来源、可枚举单位与分型轴 → 逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 633
+                  "description": "气血津液病证：55 个小节装不下 71 个证——按「正文：数据来源、可枚举单位与分型轴 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 639
                 }
               ]
             },
@@ -2743,14 +2743,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng/outputs/prompt-zhiti-jingluo-bingzheng.md",
                   "title": "肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方 · 提示词",
                   "description": null,
-                  "chars": 786
+                  "chars": 792
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng/outputs/skill-zhiti-jingluo-bingzheng.md",
                   "title": "肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方",
-                  "description": "肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方——按「正文：五格骨架、二十五个证与五条轴 → 逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 692
+                  "description": "肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方——按「正文：五格骨架、二十五个证与五条轴 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 698
                 }
               ]
             },
@@ -2763,14 +2763,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing/outputs/prompt-jizheng-chuanranbing.md",
                   "title": "常见急症与传染病：同一个槽位名，两种语义 · 提示词",
                   "description": null,
-                  "chars": 684
+                  "chars": 690
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing/outputs/skill-jizheng-chuanranbing.md",
                   "title": "常见急症与传染病：同一个槽位名，两种语义",
-                  "description": "常见急症与传染病：同一个槽位名，两种语义——按「正文：两种语义与两类槽位 → 逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 595
+                  "description": "常见急症与传染病：同一个槽位名，两种语义——按「正文：两种语义与两类槽位 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 601
                 }
               ]
             },
@@ -2783,14 +2783,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/prompt-shuzihua-ai.md",
                   "title": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 · 提示词",
                   "description": null,
-                  "chars": 738
+                  "chars": 744
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md",
                   "title": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去",
-                  "description": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 632
+                  "description": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 638
                 },
                 {
                   "kind": "prompt",
@@ -2831,14 +2831,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao/outputs/prompt-zhengfang-liaoxiao.md",
                   "title": "证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 963
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao/outputs/skill-zhengfang-liaoxiao.md",
                   "title": "证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段",
-                  "description": "证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段——按「正文：证候—治法—方剂—疗效的四段链 → 运行与验证」走一遍本章判据",
-                  "chars": 846
+                  "description": "证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段——按「正文：证候—治法—方剂—疗效的四段链 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 852
                 }
               ]
             },
@@ -2851,14 +2851,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/14-fenxing-icd11/outputs/prompt-fenxing-icd11.md",
                   "title": "内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了 · 提示词",
                   "description": null,
-                  "chars": 1076
+                  "chars": 1082
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/14-fenxing-icd11/outputs/skill-fenxing-icd11.md",
                   "title": "内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了",
-                  "description": "内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了——按「正文：病名与证型的对齐 → 运行与验证」走一遍本章判据",
-                  "chars": 958
+                  "description": "内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了——按「正文：病名与证型的对齐 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 964
                 }
               ]
             }
@@ -17075,14 +17075,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/prompt-shuzihua-ai.md",
                   "title": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 · 提示词",
                   "description": null,
-                  "chars": 738
+                  "chars": 744
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md",
                   "title": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去",
-                  "description": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 632
+                  "description": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 638
                 },
                 {
                   "kind": "prompt",
@@ -17683,14 +17683,14 @@
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/prompt-shuzihua-ai.md",
                   "title": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 · 提示词",
                   "description": null,
-                  "chars": 738
+                  "chars": 744
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md",
                   "title": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去",
-                  "description": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证」走一遍本章判据",
-                  "chars": 632
+                  "description": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
+                  "chars": 638
                 },
                 {
                   "kind": "prompt",
@@ -57815,7 +57815,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 956
+      "chars": 962
     },
     {
       "dept": "中医系",
@@ -57828,9 +57828,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu/outputs/skill-bianzheng-silu.md",
       "title": "辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空",
       "name": "bianzheng-silu",
-      "description": "辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空——按「正文：从主症到治法的七个环节 → 十七个小节：逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空——按「正文：从主症到治法的七个环节 → 十七个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 833
+      "chars": 839
     },
     {
       "dept": "中医系",
@@ -57845,7 +57845,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1025
+      "chars": 1031
     },
     {
       "dept": "中医系",
@@ -57858,9 +57858,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao/outputs/skill-zangfu-bianzheng-gangyao.md",
       "title": "脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁",
       "name": "zangfu-bianzheng-gangyao",
-      "description": "脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁——按「正文：六份模板、两个补丁与三套外感辨证 → 二十五个小节：逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁——按「正文：六份模板、两个补丁与三套外感辨证 → 二十五个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 918
+      "chars": 924
     },
     {
       "dept": "中医系",
@@ -57875,7 +57875,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1017
+      "chars": 1023
     },
     {
       "dept": "中医系",
@@ -57888,9 +57888,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng/outputs/skill-feixi-bingzheng.md",
       "title": "肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开",
       "name": "feixi-bingzheng",
-      "description": "肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开——按「正文：八个病名、一套模板与一张鉴别网 → 四十个小节：逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开——按「正文：八个病名、一套模板与一张鉴别网 → 四十个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 905
+      "chars": 911
     },
     {
       "dept": "中医系",
@@ -57905,7 +57905,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1062
+      "chars": 1068
     },
     {
       "dept": "中医系",
@@ -57918,9 +57918,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng/outputs/skill-xinxi-bingzheng.md",
       "title": "心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表",
       "name": "xinxi-bingzheng",
-      "description": "心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表——按「正文：九病一条轴与四十七个证型 → 四十五个小节：逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表——按「正文：九病一条轴与四十七个证型 → 四十五个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 949
+      "chars": 955
     },
     {
       "dept": "中医系",
@@ -57935,7 +57935,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1053
+      "chars": 1059
     },
     {
       "dept": "中医系",
@@ -57948,9 +57948,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng/outputs/skill-piwei-bingzheng.md",
       "title": "脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因",
       "name": "piwei-bingzheng",
-      "description": "脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因——按「正文：九病一条通道与五十四证 → 四十五个小节：逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因——按「正文：九病一条通道与五十四证 → 四十五个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 941
+      "chars": 947
     },
     {
       "dept": "中医系",
@@ -57965,7 +57965,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1069
+      "chars": 1075
     },
     {
       "dept": "中医系",
@@ -57978,9 +57978,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng/outputs/skill-ganxi-bingzheng.md",
       "title": "肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外",
       "name": "ganxi-bingzheng",
-      "description": "肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外——按「正文：九病四层归位与五十二证 → 四十八个小节：逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外——按「正文：九病四层归位与五十二证 → 四十八个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 955
+      "chars": 961
     },
     {
       "dept": "中医系",
@@ -57995,7 +57995,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1055
+      "chars": 1061
     },
     {
       "dept": "中医系",
@@ -58008,9 +58008,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng/outputs/skill-shenxi-bingzheng.md",
       "title": "肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病",
       "name": "shenxi-bingzheng",
-      "description": "肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病——按「正文：水溺精三条通道与三十证 → 三十个小节：逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病——按「正文：水溺精三条通道与三十证 → 三十个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 937
+      "chars": 943
     },
     {
       "dept": "中医系",
@@ -58025,7 +58025,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 719
+      "chars": 725
     },
     {
       "dept": "中医系",
@@ -58038,9 +58038,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng/outputs/skill-qixue-jinye-bingzheng.md",
       "title": "气血津液病证：55 个小节装不下 71 个证",
       "name": "qixue-jinye-bingzheng",
-      "description": "气血津液病证：55 个小节装不下 71 个证——按「正文：数据来源、可枚举单位与分型轴 → 逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "气血津液病证：55 个小节装不下 71 个证——按「正文：数据来源、可枚举单位与分型轴 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 633
+      "chars": 639
     },
     {
       "dept": "中医系",
@@ -58055,7 +58055,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 786
+      "chars": 792
     },
     {
       "dept": "中医系",
@@ -58068,9 +58068,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng/outputs/skill-zhiti-jingluo-bingzheng.md",
       "title": "肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方",
       "name": "zhiti-jingluo-bingzheng",
-      "description": "肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方——按「正文：五格骨架、二十五个证与五条轴 → 逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方——按「正文：五格骨架、二十五个证与五条轴 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 692
+      "chars": 698
     },
     {
       "dept": "中医系",
@@ -58085,7 +58085,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 684
+      "chars": 690
     },
     {
       "dept": "中医系",
@@ -58098,9 +58098,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing/outputs/skill-jizheng-chuanranbing.md",
       "title": "常见急症与传染病：同一个槽位名，两种语义",
       "name": "jizheng-chuanranbing",
-      "description": "常见急症与传染病：同一个槽位名，两种语义——按「正文：两种语义与两类槽位 → 逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "常见急症与传染病：同一个槽位名，两种语义——按「正文：两种语义与两类槽位 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 595
+      "chars": 601
     },
     {
       "dept": "中医系",
@@ -58115,7 +58115,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 738
+      "chars": 744
     },
     {
       "dept": "中医系",
@@ -58128,9 +58128,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md",
       "title": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去",
       "name": "shuzihua-ai",
-      "description": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证」走一遍本章判据",
+      "description": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 632
+      "chars": 638
     },
     {
       "dept": "中医系",
@@ -58145,7 +58145,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 957
+      "chars": 963
     },
     {
       "dept": "中医系",
@@ -58158,9 +58158,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao/outputs/skill-zhengfang-liaoxiao.md",
       "title": "证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段",
       "name": "zhengfang-liaoxiao",
-      "description": "证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段——按「正文：证候—治法—方剂—疗效的四段链 → 运行与验证」走一遍本章判据",
+      "description": "证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段——按「正文：证候—治法—方剂—疗效的四段链 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 846
+      "chars": 852
     },
     {
       "dept": "中医系",
@@ -58175,7 +58175,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1076
+      "chars": 1082
     },
     {
       "dept": "中医系",
@@ -58188,9 +58188,9 @@
       "file": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/14-fenxing-icd11/outputs/skill-fenxing-icd11.md",
       "title": "内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了",
       "name": "fenxing-icd11",
-      "description": "内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了——按「正文：病名与证型的对齐 → 运行与验证」走一遍本章判据",
+      "description": "内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了——按「正文：病名与证型的对齐 → 运行与验证 → 承接上一章」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 958
+      "chars": 964
     },
     {
       "dept": "中医系",

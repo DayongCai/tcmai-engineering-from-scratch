@@ -169,6 +169,84 @@
       "verdict": "成立",
       "type": "类比",
       "note": "「阈值不是一个数是带口径的结论」这条原则被用到剂量上：克数必须带前提。同一原则，对象从阈值换到剂量。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章把病、证、症定成三个不能互相替代的层次，本章的七环节顺序直接按这个分层排。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章「病位是骨架、病性是填充」被本章落成六份脏腑模板，先定位再填性。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章给肺系定的纲是「恢复一个功能（宣降）」，本章八个病全部按这条纲展开。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章说病名靠非症状的维度区分，本章九病同轴靠的正是病机刻度。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "上一章是同一模板的九次填写，本章换成一条通道上的九个卡点；同构，对象从模板换成位置。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "上一章按通道卡点归位，本章按气血水风四层归位；同一思路，轴不同。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "上一章讲病与病「走不走得通」，本章用水溺精三条通道表达同一种分界；对象不同。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "上一章是三个病在同一线的刻度，本章是 71 个证不并列；同为「不是清单」的论证，对象从病换到证。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng",
+      "verdict": "成立",
+      "type": "对照",
+      "note": "上一章把键定成（病，证）二元组，本章的结构假设与它相反：一套抽取器不可能两章都写好。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing",
+      "verdict": "成立",
+      "type": "类比",
+      "note": "上一章用五个谓词撑骨架，本章指出两类知识挂了同一个字段名；同属「同名不同义」，对象从谓词换成槽位。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章说两类知识挂了同一个字段名，本章把它变成「病位 × 病性」的可枚举组合。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章说三元组该写到多细，本章把三元组抽出来并交代 312 是下界。"
+    },
+    {
+      "edge": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/14-fenxing-icd11",
+      "verdict": "成立",
+      "type": "直承",
+      "note": "上一章说链条终点是药不是效，本章再退一步：连「病」这一层在标准里也被压平。"
     }
   ]
 }

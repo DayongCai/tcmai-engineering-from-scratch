@@ -1246,8 +1246,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空 · 提示词 | — | 956 | [`prompt-bianzheng-silu.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu/outputs/prompt-bianzheng-silu.md) |
-| skill | 辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空 | 辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空——按「正文：从主症到治法的七个环节 → 十七个小节：逐条落位 → 运行与验证」走一遍本章判据 | 833 | [`skill-bianzheng-silu.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu/outputs/skill-bianzheng-silu.md) |
+| prompt | 辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空 · 提示词 | — | 962 | [`prompt-bianzheng-silu.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu/outputs/prompt-bianzheng-silu.md) |
+| skill | 辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空 | 辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空——按「正文：从主症到治法的七个环节 → 十七个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 839 | [`skill-bianzheng-silu.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu/outputs/skill-bianzheng-silu.md) |
 
 #### 第 3 章 · 脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁
 
@@ -1255,8 +1255,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁 · 提示词 | — | 1025 | [`prompt-zangfu-bianzheng-gangyao.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao/outputs/prompt-zangfu-bianzheng-gangyao.md) |
-| skill | 脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁 | 脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁——按「正文：六份模板、两个补丁与三套外感辨证 → 二十五个小节：逐条落位 → 运行与验证」走一遍本章判据 | 918 | [`skill-zangfu-bianzheng-gangyao.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao/outputs/skill-zangfu-bianzheng-gangyao.md) |
+| prompt | 脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁 · 提示词 | — | 1031 | [`prompt-zangfu-bianzheng-gangyao.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao/outputs/prompt-zangfu-bianzheng-gangyao.md) |
+| skill | 脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁 | 脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁——按「正文：六份模板、两个补丁与三套外感辨证 → 二十五个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 924 | [`skill-zangfu-bianzheng-gangyao.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao/outputs/skill-zangfu-bianzheng-gangyao.md) |
 
 #### 第 4 章 · 肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开
 
@@ -1264,8 +1264,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开 · 提示词 | — | 1017 | [`prompt-feixi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng/outputs/prompt-feixi-bingzheng.md) |
-| skill | 肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开 | 肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开——按「正文：八个病名、一套模板与一张鉴别网 → 四十个小节：逐条落位 → 运行与验证」走一遍本章判据 | 905 | [`skill-feixi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng/outputs/skill-feixi-bingzheng.md) |
+| prompt | 肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开 · 提示词 | — | 1023 | [`prompt-feixi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng/outputs/prompt-feixi-bingzheng.md) |
+| skill | 肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开 | 肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开——按「正文：八个病名、一套模板与一张鉴别网 → 四十个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 911 | [`skill-feixi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng/outputs/skill-feixi-bingzheng.md) |
 
 #### 第 5 章 · 心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表
 
@@ -1273,8 +1273,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表 · 提示词 | — | 1062 | [`prompt-xinxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng/outputs/prompt-xinxi-bingzheng.md) |
-| skill | 心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表 | 心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表——按「正文：九病一条轴与四十七个证型 → 四十五个小节：逐条落位 → 运行与验证」走一遍本章判据 | 949 | [`skill-xinxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng/outputs/skill-xinxi-bingzheng.md) |
+| prompt | 心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表 · 提示词 | — | 1068 | [`prompt-xinxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng/outputs/prompt-xinxi-bingzheng.md) |
+| skill | 心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表 | 心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表——按「正文：九病一条轴与四十七个证型 → 四十五个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 955 | [`skill-xinxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng/outputs/skill-xinxi-bingzheng.md) |
 
 #### 第 6 章 · 脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因
 
@@ -1282,8 +1282,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因 · 提示词 | — | 1053 | [`prompt-piwei-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng/outputs/prompt-piwei-bingzheng.md) |
-| skill | 脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因 | 脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因——按「正文：九病一条通道与五十四证 → 四十五个小节：逐条落位 → 运行与验证」走一遍本章判据 | 941 | [`skill-piwei-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng/outputs/skill-piwei-bingzheng.md) |
+| prompt | 脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因 · 提示词 | — | 1059 | [`prompt-piwei-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng/outputs/prompt-piwei-bingzheng.md) |
+| skill | 脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因 | 脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因——按「正文：九病一条通道与五十四证 → 四十五个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 947 | [`skill-piwei-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng/outputs/skill-piwei-bingzheng.md) |
 
 #### 第 7 章 · 肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外
 
@@ -1291,8 +1291,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外 · 提示词 | — | 1069 | [`prompt-ganxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng/outputs/prompt-ganxi-bingzheng.md) |
-| skill | 肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外 | 肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外——按「正文：九病四层归位与五十二证 → 四十八个小节：逐条落位 → 运行与验证」走一遍本章判据 | 955 | [`skill-ganxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng/outputs/skill-ganxi-bingzheng.md) |
+| prompt | 肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外 · 提示词 | — | 1075 | [`prompt-ganxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng/outputs/prompt-ganxi-bingzheng.md) |
+| skill | 肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外 | 肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外——按「正文：九病四层归位与五十二证 → 四十八个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 961 | [`skill-ganxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng/outputs/skill-ganxi-bingzheng.md) |
 
 #### 第 8 章 · 肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病
 
@@ -1300,8 +1300,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病 · 提示词 | — | 1055 | [`prompt-shenxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng/outputs/prompt-shenxi-bingzheng.md) |
-| skill | 肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病 | 肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病——按「正文：水溺精三条通道与三十证 → 三十个小节：逐条落位 → 运行与验证」走一遍本章判据 | 937 | [`skill-shenxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng/outputs/skill-shenxi-bingzheng.md) |
+| prompt | 肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病 · 提示词 | — | 1061 | [`prompt-shenxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng/outputs/prompt-shenxi-bingzheng.md) |
+| skill | 肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病 | 肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病——按「正文：水溺精三条通道与三十证 → 三十个小节：逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 943 | [`skill-shenxi-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng/outputs/skill-shenxi-bingzheng.md) |
 
 #### 第 9 章 · 气血津液病证：55 个小节装不下 71 个证
 
@@ -1309,8 +1309,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 气血津液病证：55 个小节装不下 71 个证 · 提示词 | — | 719 | [`prompt-qixue-jinye-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng/outputs/prompt-qixue-jinye-bingzheng.md) |
-| skill | 气血津液病证：55 个小节装不下 71 个证 | 气血津液病证：55 个小节装不下 71 个证——按「正文：数据来源、可枚举单位与分型轴 → 逐条落位 → 运行与验证」走一遍本章判据 | 633 | [`skill-qixue-jinye-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng/outputs/skill-qixue-jinye-bingzheng.md) |
+| prompt | 气血津液病证：55 个小节装不下 71 个证 · 提示词 | — | 725 | [`prompt-qixue-jinye-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng/outputs/prompt-qixue-jinye-bingzheng.md) |
+| skill | 气血津液病证：55 个小节装不下 71 个证 | 气血津液病证：55 个小节装不下 71 个证——按「正文：数据来源、可枚举单位与分型轴 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 639 | [`skill-qixue-jinye-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng/outputs/skill-qixue-jinye-bingzheng.md) |
 
 #### 第 10 章 · 肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方
 
@@ -1318,8 +1318,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方 · 提示词 | — | 786 | [`prompt-zhiti-jingluo-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng/outputs/prompt-zhiti-jingluo-bingzheng.md) |
-| skill | 肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方 | 肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方——按「正文：五格骨架、二十五个证与五条轴 → 逐条落位 → 运行与验证」走一遍本章判据 | 692 | [`skill-zhiti-jingluo-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng/outputs/skill-zhiti-jingluo-bingzheng.md) |
+| prompt | 肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方 · 提示词 | — | 792 | [`prompt-zhiti-jingluo-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng/outputs/prompt-zhiti-jingluo-bingzheng.md) |
+| skill | 肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方 | 肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方——按「正文：五格骨架、二十五个证与五条轴 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 698 | [`skill-zhiti-jingluo-bingzheng.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng/outputs/skill-zhiti-jingluo-bingzheng.md) |
 
 #### 第 11 章 · 常见急症与传染病：同一个槽位名，两种语义
 
@@ -1327,8 +1327,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 常见急症与传染病：同一个槽位名，两种语义 · 提示词 | — | 684 | [`prompt-jizheng-chuanranbing.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing/outputs/prompt-jizheng-chuanranbing.md) |
-| skill | 常见急症与传染病：同一个槽位名，两种语义 | 常见急症与传染病：同一个槽位名，两种语义——按「正文：两种语义与两类槽位 → 逐条落位 → 运行与验证」走一遍本章判据 | 595 | [`skill-jizheng-chuanranbing.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing/outputs/skill-jizheng-chuanranbing.md) |
+| prompt | 常见急症与传染病：同一个槽位名，两种语义 · 提示词 | — | 690 | [`prompt-jizheng-chuanranbing.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing/outputs/prompt-jizheng-chuanranbing.md) |
+| skill | 常见急症与传染病：同一个槽位名，两种语义 | 常见急症与传染病：同一个槽位名，两种语义——按「正文：两种语义与两类槽位 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 601 | [`skill-jizheng-chuanranbing.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing/outputs/skill-jizheng-chuanranbing.md) |
 
 #### 第 12 章 · 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去
 
@@ -1336,8 +1336,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 · 提示词 | — | 738 | [`prompt-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/prompt-shuzihua-ai.md) |
-| skill | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证」走一遍本章判据 | 632 | [`skill-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md) |
+| prompt | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 · 提示词 | — | 744 | [`prompt-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/prompt-shuzihua-ai.md) |
+| skill | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 638 | [`skill-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md) |
 | prompt | 谈数据的一章，引书最少，可计量的数值为零 · 提示词 | — | 879 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
 | skill | 谈数据的一章，引书最少，可计量的数值为零 | 谈数据的一章，引书最少，可计量的数值为零——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 771 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
 | prompt | 设备能把手法变成数字，不能把数字变成判断 · 提示词 | — | 884 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
@@ -1349,8 +1349,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段 · 提示词 | — | 957 | [`prompt-zhengfang-liaoxiao.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao/outputs/prompt-zhengfang-liaoxiao.md) |
-| skill | 证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段 | 证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段——按「正文：证候—治法—方剂—疗效的四段链 → 运行与验证」走一遍本章判据 | 846 | [`skill-zhengfang-liaoxiao.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao/outputs/skill-zhengfang-liaoxiao.md) |
+| prompt | 证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段 · 提示词 | — | 963 | [`prompt-zhengfang-liaoxiao.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao/outputs/prompt-zhengfang-liaoxiao.md) |
+| skill | 证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段 | 证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段——按「正文：证候—治法—方剂—疗效的四段链 → 运行与验证 → 承接上一章」走一遍本章判据 | 852 | [`skill-zhengfang-liaoxiao.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao/outputs/skill-zhengfang-liaoxiao.md) |
 
 #### 第 14 章 · 内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了
 
@@ -1358,8 +1358,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了 · 提示词 | — | 1076 | [`prompt-fenxing-icd11.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/14-fenxing-icd11/outputs/prompt-fenxing-icd11.md) |
-| skill | 内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了 | 内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了——按「正文：病名与证型的对齐 → 运行与验证」走一遍本章判据 | 958 | [`skill-fenxing-icd11.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/14-fenxing-icd11/outputs/skill-fenxing-icd11.md) |
+| prompt | 内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了 · 提示词 | — | 1082 | [`prompt-fenxing-icd11.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/14-fenxing-icd11/outputs/prompt-fenxing-icd11.md) |
+| skill | 内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了 | 内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了——按「正文：病名与证型的对齐 → 运行与验证 → 承接上一章」走一遍本章判据 | 964 | [`skill-fenxing-icd11.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/14-fenxing-icd11/outputs/skill-fenxing-icd11.md) |
 
 ### 中医外科学
 
@@ -7162,8 +7162,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 · 提示词 | — | 738 | [`prompt-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/prompt-shuzihua-ai.md) |
-| skill | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证」走一遍本章判据 | 632 | [`skill-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md) |
+| prompt | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 · 提示词 | — | 744 | [`prompt-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/prompt-shuzihua-ai.md) |
+| skill | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 638 | [`skill-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md) |
 | prompt | 谈数据的一章，引书最少，可计量的数值为零 · 提示词 | — | 879 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
 | skill | 谈数据的一章，引书最少，可计量的数值为零 | 谈数据的一章，引书最少，可计量的数值为零——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 771 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
 | prompt | 设备能把手法变成数字，不能把数字变成判断 · 提示词 | — | 884 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
@@ -7402,8 +7402,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 · 提示词 | — | 738 | [`prompt-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/prompt-shuzihua-ai.md) |
-| skill | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证」走一遍本章判据 | 632 | [`skill-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md) |
+| prompt | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 · 提示词 | — | 744 | [`prompt-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/prompt-shuzihua-ai.md) |
+| skill | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 638 | [`skill-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md) |
 | prompt | 谈数据的一章，引书最少，可计量的数值为零 · 提示词 | — | 879 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
 | skill | 谈数据的一章，引书最少，可计量的数值为零 | 谈数据的一章，引书最少，可计量的数值为零——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 771 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
 | prompt | 设备能把手法变成数字，不能把数字变成判断 · 提示词 | — | 884 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |

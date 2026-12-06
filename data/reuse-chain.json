@@ -2,7 +2,8 @@
   "why": "下一章必须承接上一章一条核心判据（逐字入正文 + 承接说明），人工判定齐全才许合入",
   "courses": [
     "departments/07-zhineng/16-jiqi-xuexi",
-    "departments/01-zhongyi/07-shanghanlun"
+    "departments/01-zhongyi/07-shanghanlun",
+    "departments/01-zhongyi/10-zhongyi-neike-xue"
   ],
   "edges": [
     {
@@ -160,6 +161,84 @@
       "to": "departments/01-zhongyi/07-shanghanlun/chapters/12-jiliang-zhesuan",
       "artifact": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo/outputs/skill-tiaowen-jiansuo.md",
       "criterion": "阈值不是一个数，是一个带口径的结论：报阈值必须同时报负样本是怎么来的、桶里有没有混进「其实有答案」的条。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md",
+      "criterion": "病证症相互结合说明三个层次不能互相替代：病是全程，证是阶段，症是当下的表现。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu/outputs/skill-bianzheng-silu.md",
+      "criterion": "这个安排本身是判断——病位是骨架，病性是填充；先把位置定住，性质才有落处。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao/outputs/skill-zangfu-bianzheng-gangyao.md",
+      "criterion": "注意这句与前一句的差别：肺系的纲是恢复一个功能（宣降），心系的纲是判断虚实再决定补泻。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng/outputs/skill-feixi-bingzheng.md",
+      "criterion": "这就是为什么八个病的症状会重叠而病名不会重叠——每一句定义都额外绑了一个非症状的维度。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng/outputs/skill-xinxi-bingzheng.md",
+      "criterion": "这个整齐本身是一条信息——教材把九病当成同一个模板的九次填写，模板固定，填的内容不同。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng/outputs/skill-piwei-bingzheng.md",
+      "criterion": "受纳太过而腐熟不及，是胃痛与痞满；受纳之物不能下行而上逆，是呕吐与呃逆；受纳的通路本身被阻，是噎膈。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng/outputs/skill-ganxi-bingzheng.md",
+      "criterion": "同一个病人可以从胁痛走到积聚、再走到鼓胀，但不会从胁痛走到中风：前者是沿着「用」的链条加深，后者要走「体」的另一条通道。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng/outputs/skill-shenxi-bingzheng.md",
+      "criterion": "故本章六个病里，有三个是同一条线的三个刻度，位置越靠后，预后越差。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng/outputs/skill-qixue-jinye-bingzheng.md",
+      "criterion": "这意味着「证名」这个字段既不能当唯一键，也不能当外键——键必须是（病，证）二元组，而「同证异方」说明连二元组也不足以解释选方：齿衄的阴虚火旺要凉血止血，汗证的阴虚火旺要滋阴降火兼固表，病位不同，方随位变。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng/outputs/skill-zhiti-jingluo-bingzheng.md",
+      "criterion": "五个谓词分别是：痛（痹）、无力（痿）、不自主摇动（颤）、强急抽搐（痉）、部位痛（腰痛）。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing/outputs/skill-jizheng-chuanranbing.md",
+      "criterion": "这不是文风差异，是两类知识挂了同一个字段名。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md",
+      "criterion": "这六个样板的价值不在内容，在粒度：它示范了三元组该写到多细。"
+    },
+    {
+      "from": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao",
+      "to": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/14-fenxing-icd11",
+      "artifact": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao/outputs/skill-zhengfang-liaoxiao.md",
+      "criterion": "请注意这句话的落点：完整链条的终点是「药」，不是「效」。"
     }
   ]
 }

@@ -8,9 +8,9 @@
     "test": 2169,
     "testText": 1707,
     "output": 2169,
-    "reuse": 26,
+    "reuse": 39,
     "quiz": 2169,
-    "strict": 26
+    "strict": 31
   },
   "rows": [
     {
@@ -5089,7 +5089,7 @@
       "n": 2,
       "slug": "bianzheng-silu",
       "title": "第 2 章 · 辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空",
-      "hanzi": 8426,
+      "hanzi": 8517,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu/code/main.js",
@@ -5112,8 +5112,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5127,7 +5129,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5138,7 +5140,7 @@
       "n": 3,
       "slug": "zangfu-bianzheng-gangyao",
       "title": "第 3 章 · 脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁",
-      "hanzi": 7681,
+      "hanzi": 7768,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao/code/main.js",
@@ -5161,8 +5163,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5176,7 +5180,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5187,7 +5191,7 @@
       "n": 4,
       "slug": "feixi-bingzheng",
       "title": "第 4 章 · 肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开",
-      "hanzi": 8850,
+      "hanzi": 8945,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng/code/main.js",
@@ -5210,8 +5214,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5225,7 +5231,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5236,7 +5242,7 @@
       "n": 5,
       "slug": "xinxi-bingzheng",
       "title": "第 5 章 · 心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表",
-      "hanzi": 12099,
+      "hanzi": 12191,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng/code/main.js",
@@ -5259,8 +5265,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5274,7 +5282,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5285,7 +5293,7 @@
       "n": 6,
       "slug": "piwei-bingzheng",
       "title": "第 6 章 · 脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因",
-      "hanzi": 11471,
+      "hanzi": 11563,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng/code/main.js",
@@ -5308,8 +5316,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5323,7 +5333,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5334,7 +5344,7 @@
       "n": 7,
       "slug": "ganxi-bingzheng",
       "title": "第 7 章 · 肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外",
-      "hanzi": 12484,
+      "hanzi": 12584,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng/code/main.js",
@@ -5357,8 +5367,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5372,7 +5384,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5383,7 +5395,7 @@
       "n": 8,
       "slug": "shenxi-bingzheng",
       "title": "第 8 章 · 肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病",
-      "hanzi": 9575,
+      "hanzi": 9678,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng/code/main.js",
@@ -5406,8 +5418,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5421,7 +5435,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5432,7 +5446,7 @@
       "n": 9,
       "slug": "qixue-jinye-bingzheng",
       "title": "第 9 章 · 气血津液病证：55 个小节装不下 71 个证",
-      "hanzi": 5807,
+      "hanzi": 5889,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng/code/main.js",
@@ -5455,8 +5469,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5470,7 +5486,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5481,7 +5497,7 @@
       "n": 10,
       "slug": "zhiti-jingluo-bingzheng",
       "title": "第 10 章 · 肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方",
-      "hanzi": 5989,
+      "hanzi": 6127,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng/code/main.js",
@@ -5504,8 +5520,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5519,7 +5537,7 @@
         "test": "ok",
         "testText": "weak",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5530,7 +5548,7 @@
       "n": 11,
       "slug": "jizheng-chuanranbing",
       "title": "第 11 章 · 常见急症与传染病：同一个槽位名，两种语义",
-      "hanzi": 5922,
+      "hanzi": 6006,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing/code/main.js",
@@ -5553,8 +5571,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5568,7 +5588,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5579,7 +5599,7 @@
       "n": 12,
       "slug": "shuzihua-ai",
       "title": "第 12 章 · 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去",
-      "hanzi": 6206,
+      "hanzi": 6283,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/code/main.js",
@@ -5602,8 +5622,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5617,7 +5639,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5628,7 +5650,7 @@
       "n": 13,
       "slug": "zhengfang-liaoxiao",
       "title": "第 13 章 · 证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段",
-      "hanzi": 8289,
+      "hanzi": 8370,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/13-zhengfang-liaoxiao/code/main.js",
@@ -5651,8 +5673,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5666,7 +5690,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
@@ -5677,7 +5701,7 @@
       "n": 14,
       "slug": "fenxing-icd11",
       "title": "第 14 章 · 内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了",
-      "hanzi": 7147,
+      "hanzi": 7218,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/14-fenxing-icd11/code/main.js",
@@ -5700,8 +5724,10 @@
           "gate": "outputs/ 至少一件非空"
         },
         "reuse": {
-          "refs": 0,
-          "by": [],
+          "refs": 1,
+          "by": [
+            "data/reuse-chain.json"
+          ],
           "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
         },
         "quiz": {
@@ -5715,7 +5741,7 @@
         "test": "ok",
         "testText": "ok",
         "output": "ok",
-        "reuse": "none",
+        "reuse": "ok",
         "quiz": "ok"
       }
     },
