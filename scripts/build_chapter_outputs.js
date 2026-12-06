@@ -76,7 +76,7 @@ function problem(md) {
 function judgments(md, n = 6) {
   const out = [];
   const seen = new Set();
-  const SKIP = /^(MOTTO|PROBLEM|双根因定位|免责声明|边界声明|教材出处|出处)/;
+  const SKIP = /^(MOTTO|PROBLEM|双根因定位|免责声明|边界声明|教材出处|出处|底本定位|课程信息|本章要解决的问题|本章的答法)/;
   for (const line of md.split('\n')) {
     if (/^\s*[|#>]/.test(line)) continue;
     const parts = line.split('**');
@@ -101,17 +101,30 @@ function judgments(md, n = 6) {
     });
     if (out.length >= n) return out.slice(0, n);
   }
-  // 兜底：正文没有加粗判断句时（例如整章用叙述句写成），改取段落首句原文。
-  // 必须是原文逐字片段，否则 outputs 门「首 12 字须在正文里」会判红。
-  if (out.length < 2) {
+  // 补齐：加粗句不足 n 条时（很多章只标了 2 处加粗），从正文散文中取「判断句式」的整句补足。
+  // 判据是「本章下判断的地方」，所以要求句子里带判断标记（是/不是/应当/必须/不能/只有/凡是/越/等于/决定）。
+  // 仍然逐字来自原文，不生成新内容。
+  if (out.length < n) {
+    const MARK = /(不是|而是|应当|必须|不能|只有|凡是|一旦|等于|决定|越|是)/;
+    const META = /^(底本定位|教材出处|出处|课程信息|边界声明|免责声明|MOTTO|PROBLEM|双根因定位)/;
     for (const line of md.split('\n')) {
       const l = line.trim();
       if (!l || /^[|#>\-*\d]/.test(l)) continue;
-      const first = l.split(/[。！？]/)[0];
-      if (hz(first) < 12 || seen.has(first)) continue;
-      seen.add(first);
-      out.push(first);
-      if (out.length >= n) break;
+      if (l.includes('**')) continue;                 // 含粗体的行已由上一轮处理，避免出现半截 `**`
+      if (META.test(l)) continue;                     // 章首元数据行（底本定位/教材出处…）不是判据
+      if (/^(表|图)\s*\d|^\s*(表|图)[一二三四五六七八九十]/.test(l)) continue;  // 「表 1 是…」这类指引句不是判据
+      for (const raw of l.split(/(?<=[。！？])/)) {
+        const s = raw.trim();
+        const h = hz(s);
+        if (h < 12 || h > 90) continue;
+        if (!/[。！？]$/.test(s)) continue;
+        if (!MARK.test(s)) continue;
+        if (s.includes('*')) continue;
+        if (seen.has(s)) continue;
+        seen.add(s);
+        out.push(s);
+        if (out.length >= n) return out;
+      }
     }
   }
   return out;
