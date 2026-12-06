@@ -33,15 +33,15 @@ const {
 const md = read();
 const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
 
-test('正文规模：8675 汉字 / 7 个二级 / 9 个三级 / 12 个四级 / 41 行表格 / 53 段', () => {
+test('正文规模：8751 汉字 / 9 个二级 / 9 个三级 / 12 个四级 / 41 行表格 / 54 段', () => {
   const s = shape(md);
-  assert.strictEqual(s.hanzi, 8675);
+  assert.strictEqual(s.hanzi, 8751);
   assert.strictEqual(s.h1, 1);
-  assert.strictEqual(s.h2, 8);
+  assert.strictEqual(s.h2, 9);
   assert.strictEqual(s.h3, 9);
   assert.strictEqual(s.h4, 12);
   assert.strictEqual(s.tables, 41);
-  assert.strictEqual(s.paras, 53);
+  assert.strictEqual(s.paras, 54);
 });
 
 test('引文 5 条、加粗判断句 28 条，引文全部落在教材第 2 章的 4 个小节', () => {
@@ -54,13 +54,13 @@ test('引文 5 条、加粗判断句 28 条，引文全部落在教材第 2 章�
   assert.strictEqual(judgments(md).length, 28);
 });
 
-test('关键词命中：收缩 44 / 通道 37 / 受体 33 / 钙 16 / 动作电位 13', () => {
+test('关键词命中：动作电位 13 / 受体 33 / 钙 16 / 通道 37 / 收缩 44', () => {
   assert.deepStrictEqual(keywords(md), {
-    收缩: 44,
-    通道: 37,
+    动作电位: 13,
     受体: 33,
     钙: 16,
-    动作电位: 13,
+    通道: 37,
+    收缩: 44,
   });
   assert.deepStrictEqual(KEYWORDS, ['动作电位', '受体', '钙', '通道', '收缩']);
 });
@@ -135,6 +135,6 @@ test('quiz 接地：check 题正确项与正文共享 4 字词组（≥2 道）'
 
 test('main() 返回的规模与实测一致', () => {
   const r = main();
-  assert.strictEqual(r.shape.hanzi, 8675);
+  assert.strictEqual(r.shape.hanzi, 8751);
   assert.strictEqual(r.coupling, 3);
 });

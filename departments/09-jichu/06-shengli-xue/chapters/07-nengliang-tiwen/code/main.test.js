@@ -34,15 +34,15 @@ const {
 const md = read();
 const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
 
-test('正文规模：9871 汉字 / 8 个二级 / 10 个三级 / 12 个四级 / 47 行表格 / 55 段', () => {
+test('正文规模：9949 汉字 / 10 个二级 / 10 个三级 / 12 个四级 / 47 行表格 / 56 段', () => {
   const s = shape(md);
-  assert.strictEqual(s.hanzi, 9871);
+  assert.strictEqual(s.hanzi, 9949);
   assert.strictEqual(s.h1, 1);
-  assert.strictEqual(s.h2, 9);
+  assert.strictEqual(s.h2, 10);
   assert.strictEqual(s.h3, 10);
   assert.strictEqual(s.h4, 12);
   assert.strictEqual(s.tables, 47);
-  assert.strictEqual(s.paras, 55);
+  assert.strictEqual(s.paras, 56);
 });
 
 test('引文 1 条（篇名级）、加粗判断句 20 条', () => {
@@ -53,13 +53,13 @@ test('引文 1 条（篇名级）、加粗判断句 20 条', () => {
   assert.strictEqual(judgments(md).length, 20);
 });
 
-test('关键词命中：产热 43 / 散热 41 / 基础代谢 9 / 蒸发 8 / 调定点 4', () => {
+test('关键词命中：产热 44 / 散热 42 / 调定点 4 / 基础代谢 9 / 蒸发 8', () => {
   assert.deepStrictEqual(keywords(md), {
-    产热: 43,
-    散热: 41,
+    产热: 44,
+    散热: 42,
+    调定点: 4,
     基础代谢: 9,
     蒸发: 8,
-    调定点: 4,
   });
   assert.deepStrictEqual(KEYWORDS, ['产热', '散热', '调定点', '基础代谢', '蒸发']);
 });
@@ -133,6 +133,6 @@ test('quiz 接地：check 题正确项与正文共享 4 字词组（≥2 道）'
 
 test('main() 返回的规模与实测一致', () => {
   const r = main();
-  assert.strictEqual(r.shape.hanzi, 9871);
+  assert.strictEqual(r.shape.hanzi, 9949);
   assert.strictEqual(r.ways, 4);
 });

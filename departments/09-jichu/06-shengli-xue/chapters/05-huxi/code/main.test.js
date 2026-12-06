@@ -33,15 +33,15 @@ const {
 const md = read();
 const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
 
-test('正文规模：11579 汉字 / 9 个二级 / 9 个三级 / 12 个四级 / 42 行表格 / 62 段', () => {
+test('正文规模：11668 汉字 / 10 个二级 / 9 个三级 / 12 个四级 / 42 行表格 / 63 段', () => {
   const s = shape(md);
-  assert.strictEqual(s.hanzi, 11579);
+  assert.strictEqual(s.hanzi, 11668);
   assert.strictEqual(s.h1, 1);
-  assert.strictEqual(s.h2, 9);
+  assert.strictEqual(s.h2, 10);
   assert.strictEqual(s.h3, 9);
   assert.strictEqual(s.h4, 12);
   assert.strictEqual(s.tables, 42);
-  assert.strictEqual(s.paras, 62);
+  assert.strictEqual(s.paras, 63);
 });
 
 test('引文 11 条、加粗判断句 52 条，引文到篇名级', () => {
@@ -54,13 +54,13 @@ test('引文 11 条、加粗判断句 52 条，引文到篇名级', () => {
   assert.strictEqual(judgments(md).length, 52);
 });
 
-test('关键词命中：通气 61 / 肺泡 41 / 分压差 21 / 无效腔 20 / 换气 14', () => {
+test('关键词命中：分压差 21 / 通气 61 / 换气 14 / 无效腔 20 / 肺泡 41', () => {
   assert.deepStrictEqual(keywords(md), {
-    通气: 61,
-    肺泡: 41,
     分压差: 21,
-    无效腔: 20,
+    通气: 61,
     换气: 14,
+    无效腔: 20,
+    肺泡: 41,
   });
   assert.deepStrictEqual(KEYWORDS, ['分压差', '通气', '换气', '无效腔', '肺泡']);
 });
@@ -131,6 +131,6 @@ test('quiz 接地：check 题正确项与正文共享 4 字词组（≥2 道）'
 
 test('main() 返回的规模与实测一致', () => {
   const r = main();
-  assert.strictEqual(r.shape.hanzi, 11579);
+  assert.strictEqual(r.shape.hanzi, 11668);
   assert.strictEqual(r.chain, 4);
 });

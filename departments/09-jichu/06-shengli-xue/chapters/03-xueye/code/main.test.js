@@ -35,15 +35,15 @@ const {
 const md = read();
 const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
 
-test('正文规模：9867 汉字 / 7 个二级 / 9 个三级 / 12 个四级 / 83 行表格 / 52 段', () => {
+test('正文规模：9968 汉字 / 9 个二级 / 9 个三级 / 12 个四级 / 83 行表格 / 53 段', () => {
   const s = shape(md);
-  assert.strictEqual(s.hanzi, 9867);
+  assert.strictEqual(s.hanzi, 9968);
   assert.strictEqual(s.h1, 1);
-  assert.strictEqual(s.h2, 8);
+  assert.strictEqual(s.h2, 9);
   assert.strictEqual(s.h3, 9);
   assert.strictEqual(s.h4, 12);
   assert.strictEqual(s.tables, 83);
-  assert.strictEqual(s.paras, 52);
+  assert.strictEqual(s.paras, 53);
 });
 
 test('引文 7 条、加粗判断句 23 条，引文都到篇名级', () => {
@@ -56,13 +56,13 @@ test('引文 7 条、加粗判断句 23 条，引文都到篇名级', () => {
   assert.strictEqual(judgments(md).length, 23);
 });
 
-test('关键词命中：血浆 40 / 红细胞 33 / 纤维蛋白 27 / 凝集 20 / 凝固 8', () => {
+test('关键词命中：凝集 20 / 凝固 8 / 纤维蛋白 27 / 血浆 40 / 红细胞 33', () => {
   assert.deepStrictEqual(keywords(md), {
-    血浆: 40,
-    红细胞: 33,
-    纤维蛋白: 27,
     凝集: 20,
     凝固: 8,
+    纤维蛋白: 27,
+    血浆: 40,
+    红细胞: 33,
   });
   assert.deepStrictEqual(KEYWORDS, ['凝集', '凝固', '纤维蛋白', '血浆', '红细胞']);
 });
@@ -145,6 +145,6 @@ test('quiz 接地：check 题正确项与正文共享 4 字词组（≥2 道）'
 
 test('main() 返回的规模与实测一致', () => {
   const r = main();
-  assert.strictEqual(r.shape.hanzi, 9867);
+  assert.strictEqual(r.shape.hanzi, 9968);
   assert.strictEqual(r.hemostasis, 3);
 });

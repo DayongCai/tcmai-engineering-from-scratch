@@ -35,15 +35,15 @@ const {
 const md = read();
 const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
 
-test('正文规模：13088 汉字 / 8 个二级 / 9 个三级 / 12 个四级 / 68 行表格 / 71 段', () => {
+test('正文规模：13178 汉字 / 10 个二级 / 9 个三级 / 12 个四级 / 68 行表格 / 72 段', () => {
   const s = shape(md);
-  assert.strictEqual(s.hanzi, 13088);
+  assert.strictEqual(s.hanzi, 13178);
   assert.strictEqual(s.h1, 1);
-  assert.strictEqual(s.h2, 9);
+  assert.strictEqual(s.h2, 10);
   assert.strictEqual(s.h3, 9);
   assert.strictEqual(s.h4, 12);
   assert.strictEqual(s.tables, 68);
-  assert.strictEqual(s.paras, 71);
+  assert.strictEqual(s.paras, 72);
 });
 
 test('引文 10 条、加粗判断句 58 条，引文到篇名级', () => {
@@ -56,13 +56,13 @@ test('引文 10 条、加粗判断句 58 条，引文到篇名级', () => {
   assert.strictEqual(judgments(md).length, 58);
 });
 
-test('关键词命中：吸收 65 / 排空 25 / 酶原 23 / 平滑肌 22 / 胆盐 10', () => {
+test('关键词命中：酶原 23 / 胆盐 10 / 排空 25 / 吸收 66 / 平滑肌 22', () => {
   assert.deepStrictEqual(keywords(md), {
-    吸收: 65,
-    排空: 25,
     酶原: 23,
-    平滑肌: 22,
     胆盐: 10,
+    排空: 25,
+    吸收: 66,
+    平滑肌: 22,
   });
   assert.deepStrictEqual(KEYWORDS, ['酶原', '胆盐', '排空', '吸收', '平滑肌']);
 });
@@ -135,6 +135,6 @@ test('quiz 接地：check 题正确项与正文共享 4 字词组（≥2 道）'
 
 test('main() 返回的规模与实测一致', () => {
   const r = main();
-  assert.strictEqual(r.shape.hanzi, 13088);
+  assert.strictEqual(r.shape.hanzi, 13178);
   assert.strictEqual(r.order, 4);
 });
