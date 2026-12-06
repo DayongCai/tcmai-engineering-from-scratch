@@ -15811,7 +15811,7 @@
         },
         "testText": {
           "sharedTerms": 34,
-          "sharedNumbers": 5,
+          "sharedNumbers": 4,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
