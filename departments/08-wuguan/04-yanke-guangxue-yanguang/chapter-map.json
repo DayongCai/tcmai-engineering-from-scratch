@@ -71,36 +71,38 @@
     {
       "chapter": "07-e47",
       "textbookChapters": [
-        6
+        6,
+        7
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3201,
-      "citation": "教材·第6章·6.2.2"
+      "chars": 3212,
+      "citation": "教材·第6章·6.2.2；章级对应教材·第7章（同名章）"
     },
     {
       "chapter": "08-e48",
       "textbookChapters": [
-        5
+        5,
+        8
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3097,
-      "citation": "教材·第5章·5.1.1"
+      "chars": 3108,
+      "citation": "教材·第5章·5.1.1；章级对应教材·第8章（同名章）"
     }
   ],
   "coverage": {
     "coveredTextbookChapters": [
       3,
       5,
-      6
+      6,
+      7,
+      8
     ],
     "uncoveredTextbookChapters": [
       1,
       2,
-      4,
-      7,
-      8
+      4
     ],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [

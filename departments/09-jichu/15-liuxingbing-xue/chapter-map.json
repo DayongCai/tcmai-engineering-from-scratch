@@ -191,27 +191,9 @@
     },
     {
       "chapter": "18-pingtai-lianjie",
-      "textbookChapters": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17
-      ],
+      "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": false,
+      "noTextbookCounterpart": true,
       "chars": 2679,
       "citation": "本章为课程侧延展（教材第 1–17 章之后），不含教材单元；方法学部分回指教材·第13章（现场质控与留痕）与第14章（口径一致、可追溯性）。"
     }

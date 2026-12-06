@@ -17739,14 +17739,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/01-fazhan-jianshi/outputs/prompt-01-fazhan-jianshi.md",
                   "title": "小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问 · 提示词",
                   "description": null,
-                  "chars": 1172
+                  "chars": 1193
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/01-fazhan-jianshi/outputs/skill-01-fazhan-jianshi.md",
                   "title": "小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问",
                   "description": "小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
-                  "chars": 1062
+                  "chars": 1079
                 }
               ]
             },
@@ -17759,14 +17759,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/02-jichu-zhishi/outputs/prompt-02-jichu-zhishi.md",
                   "title": "小儿的生理决定手法上限，病理决定干预窗口 · 提示词",
                   "description": null,
-                  "chars": 1090
+                  "chars": 1111
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/02-jichu-zhishi/outputs/skill-02-jichu-zhishi.md",
                   "title": "小儿的生理决定手法上限，病理决定干预窗口",
                   "description": "小儿的生理决定手法上限，病理决定干预窗口——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
-                  "chars": 985
+                  "chars": 1002
                 }
               ]
             },
@@ -17779,14 +17779,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/03-zhiliao-gaiyao/outputs/prompt-03-zhiliao-gaiyao.md",
                   "title": "「轻快柔和」不是形容词，是一组可以交给学生的参数 · 提示词",
                   "description": null,
-                  "chars": 982
+                  "chars": 1003
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/03-zhiliao-gaiyao/outputs/skill-03-zhiliao-gaiyao.md",
                   "title": "「轻快柔和」不是形容词，是一组可以交给学生的参数",
                   "description": "「轻快柔和」不是形容词，是一组可以交给学生的参数——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
-                  "chars": 875
+                  "chars": 892
                 }
               ]
             },
@@ -17799,14 +17799,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/04-changyong-shoufa/outputs/prompt-04-changyong-shoufa.md",
                   "title": "八法的分界不在动作，而在「吸定点是否带动皮下」 · 提示词",
                   "description": null,
-                  "chars": 1092
+                  "chars": 1113
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/04-changyong-shoufa/outputs/skill-04-changyong-shoufa.md",
                   "title": "八法的分界不在动作，而在「吸定点是否带动皮下」",
                   "description": "八法的分界不在动作，而在「吸定点是否带动皮下」——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
-                  "chars": 988
+                  "chars": 1005
                 }
               ]
             },
@@ -17819,14 +17819,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/05-teding-xue/outputs/prompt-05-teding-xue.md",
                   "title": "特定穴的权威不来自引文，来自可复现的定位与次数 · 提示词",
                   "description": null,
-                  "chars": 1086
+                  "chars": 1115
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/05-teding-xue/outputs/skill-05-teding-xue.md",
                   "title": "特定穴的权威不来自引文，来自可复现的定位与次数",
                   "description": "特定穴的权威不来自引文，来自可复现的定位与次数——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
-                  "chars": 976
+                  "chars": 1001
                 }
               ]
             },
@@ -17839,14 +17839,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/06-feixi-bingzheng/outputs/prompt-06-feixi-bingzheng.md",
                   "title": "肺系四病共用一个处方骨架，差别在「什么时候停」 · 提示词",
                   "description": null,
-                  "chars": 1097
+                  "chars": 1118
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/06-feixi-bingzheng/outputs/skill-06-feixi-bingzheng.md",
                   "title": "肺系四病共用一个处方骨架，差别在「什么时候停」",
                   "description": "肺系四病共用一个处方骨架，差别在「什么时候停」——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
-                  "chars": 992
+                  "chars": 1009
                 }
               ]
             },
@@ -17859,14 +17859,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/07-pixi-bingzheng/outputs/prompt-07-pixi-bingzheng.md",
                   "title": "脾系六病是同一副脾胃的六个出口，补泻只差一个方向 · 提示词",
                   "description": null,
-                  "chars": 1011
+                  "chars": 1032
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/07-pixi-bingzheng/outputs/skill-07-pixi-bingzheng.md",
                   "title": "脾系六病是同一副脾胃的六个出口，补泻只差一个方向",
                   "description": "脾系六病是同一副脾胃的六个出口，补泻只差一个方向——按「正文：六个出口与一条方向轴 → 运行与验证」走一遍本章判据",
-                  "chars": 904
+                  "chars": 921
                 }
               ]
             },
@@ -17879,14 +17879,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/08-xinganxi-bingzheng/outputs/prompt-08-xinganxi-bingzheng.md",
                   "title": "心肝系三病先排除再辨证，抽搐是唯一不能等的信号 · 提示词",
                   "description": null,
-                  "chars": 1042
+                  "chars": 1063
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/08-xinganxi-bingzheng/outputs/skill-08-xinganxi-bingzheng.md",
                   "title": "心肝系三病先排除再辨证，抽搐是唯一不能等的信号",
                   "description": "心肝系三病先排除再辨证，抽搐是唯一不能等的信号——按「正文：一刀、两道排除、一组穴 → 运行与验证」走一遍本章判据",
-                  "chars": 940
+                  "chars": 957
                 }
               ]
             },
@@ -17899,14 +17899,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/09-shenxi-wuguan/outputs/prompt-09-shenxi-wuguan.md",
                   "title": "肾系与五官六病都卡在时间上，判的是到点没到点 · 提示词",
                   "description": null,
-                  "chars": 959
+                  "chars": 980
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/09-shenxi-wuguan/outputs/skill-09-shenxi-wuguan.md",
                   "title": "肾系与五官六病都卡在时间上，判的是到点没到点",
                   "description": "肾系与五官六病都卡在时间上，判的是到点没到点——按「正文：六病一把尺 → 运行与验证」走一遍本章判据",
-                  "chars": 853
+                  "chars": 870
                 }
               ]
             },
@@ -17919,14 +17919,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/10-xinshenger-zabing/outputs/prompt-10-xinshenger-zabing.md",
                   "title": "新生儿不是小一号的小儿，这一层先讲禁再讲法 · 提示词",
                   "description": null,
-                  "chars": 1000
+                  "chars": 1022
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/10-xinshenger-zabing/outputs/skill-10-xinshenger-zabing.md",
                   "title": "新生儿不是小一号的小儿，这一层先讲禁再讲法",
                   "description": "新生儿不是小一号的小儿，这一层先讲禁再讲法——按「正文：一半讲禁，一半讲找 → 运行与验证」走一遍本章判据",
-                  "chars": 898
+                  "chars": 916
                 }
               ]
             },
@@ -17939,14 +17939,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/11-baojian-tuina/outputs/prompt-11-baojian-tuina.md",
                   "title": "保健推拿不辨证，它判的是今天能不能做 · 提示词",
                   "description": null,
-                  "chars": 981
+                  "chars": 1003
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/11-baojian-tuina/outputs/skill-11-baojian-tuina.md",
                   "title": "保健推拿不辨证，它判的是今天能不能做",
                   "description": "保健推拿不辨证，它判的是今天能不能做——按「正文：四套程序，一层底座，五条停手线 → 运行与验证」走一遍本章判据",
-                  "chars": 878
+                  "chars": 896
                 }
               ]
             },
@@ -17959,14 +17959,14 @@
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/12-anquan-shuzihua/outputs/prompt-12-anquan-shuzihua.md",
                   "title": "安全章一个次数都不给，它给的是红线与复核 · 提示词",
                   "description": null,
-                  "chars": 1090
+                  "chars": 1112
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/12-anquan-shuzihua/outputs/skill-12-anquan-shuzihua.md",
                   "title": "安全章一个次数都不给，它给的是红线与复核",
                   "description": "安全章一个次数都不给，它给的是红线与复核——按「正文：零数值、六类禁、九条红线、四次重复 → 运行与验证」走一遍本章判据",
-                  "chars": 987
+                  "chars": 1005
                 }
               ]
             }
@@ -43486,14 +43486,14 @@
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/01-e41/outputs/prompt-01-e41.md",
                   "title": "眼的光学结构：屈光力来自折射率的跃变，不来自透明 · 提示词",
                   "description": null,
-                  "chars": 843
+                  "chars": 864
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/01-e41/outputs/skill-e41.md",
                   "title": "眼的光学结构：屈光力来自折射率的跃变，不来自透明",
                   "description": "眼的光学结构：屈光力来自折射率的跃变，不来自透明——按「透明的组织不产生屈光力，台阶才产生 → 模型眼：把活眼按住，只让一个参数动 → 调节与眼轴：只有这两个量能改变结局 → 接口：五轮分成五格，光学压成三行」走一遍本章判据",
-                  "chars": 732
+                  "chars": 749
                 }
               ]
             },
@@ -43506,14 +43506,14 @@
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/02-e42/outputs/prompt-02-e42.md",
                   "title": "屈光不正的类型：先问「哪条路径」，再问「多少度」 · 提示词",
                   "description": null,
-                  "chars": 818
+                  "chars": 839
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/02-e42/outputs/skill-e42.md",
                   "title": "屈光不正的类型：先问「哪条路径」，再问「多少度」",
                   "description": "屈光不正的类型：先问「哪条路径」，再问「多少度」——按「四个词不在同一层 → 路径一：眼轴 → 路径二：屈光力，以及散光的两个来源 → 接口：能近怯远是症状名，不是机制名」走一遍本章判据",
-                  "chars": 707
+                  "chars": 724
                 }
               ]
             },
@@ -43526,14 +43526,14 @@
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/outputs/prompt-03-e43.md",
                   "title": "视力与对比敏感度：1.0 测的是曲线的尾巴 · 提示词",
                   "description": null,
-                  "chars": 664
+                  "chars": 685
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/outputs/skill-e43.md",
                   "title": "视力与对比敏感度：1.0 测的是曲线的尾巴",
                   "description": "视力与对比敏感度：1.0 测的是曲线的尾巴——按「视力表的刻度是视角 → 0 只是曲线上的一点 → 为什么 1.0 的人仍说看不清 → 接口：问视力之缓急，是眼科问诊第一问」走一遍本章判据",
-                  "chars": 557
+                  "chars": 574
                 }
               ]
             },
@@ -43546,14 +43546,14 @@
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/04-e44/outputs/prompt-04-e44.md",
                   "title": "验光原理：三个度数都是真的，只有一个是基准 · 提示词",
                   "description": null,
-                  "chars": 723
+                  "chars": 744
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/04-e44/outputs/skill-e44.md",
                   "title": "验光原理：三个度数都是真的，只有一个是基准",
                   "description": "验光原理：三个度数都是真的，只有一个是基准——按「三个数，三种测量对象 → 检影：在中和点上停下来 → 主觉：让患者回答，但别让他做主 → 接口：目者，心之使也」走一遍本章判据",
-                  "chars": 615
+                  "chars": 632
                 }
               ]
             },
@@ -43566,14 +43566,14 @@
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/outputs/prompt-05-e45.md",
                   "title": "镜片与矫正：改的是入射光，不是眼 · 提示词",
                   "description": null,
-                  "chars": 834
+                  "chars": 855
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/outputs/skill-e45.md",
                   "title": "镜片与矫正：改的是入射光，不是眼",
                   "description": "镜片与矫正：改的是入射光，不是眼——按「镜片只做一件事：改入射光的聚散度 → 球柱镜：一个面，两条子午线 → 顶点距离、放大率与棱镜效应 → 接口：外治诸法，治的是「外」」走一遍本章判据",
-                  "chars": 731
+                  "chars": 748
                 }
               ]
             },
@@ -43586,14 +43586,14 @@
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/06-e46/outputs/prompt-06-e46.md",
                   "title": "儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事 · 提示词",
                   "description": null,
-                  "chars": 826
+                  "chars": 846
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/06-e46/outputs/skill-e46.md",
                   "title": "儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事",
                   "description": "儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事——按「关键期：视觉系统还在长 → 两类机制：剥夺与竞争 → 筛查与转诊：查什么，什么时候必须转 → 接口：小儿问诊，问的是陪护之人」走一遍本章判据",
-                  "chars": 713
+                  "chars": 729
                 }
               ]
             },
@@ -43606,14 +43606,14 @@
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/07-e47/outputs/prompt-07-e47.md",
                   "title": "屈光手术与边界：这一章教的是什么时候不做 · 提示词",
                   "description": null,
-                  "chars": 779
+                  "chars": 802
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/07-e47/outputs/skill-e47.md",
                   "title": "屈光手术与边界：这一章教的是什么时候不做",
                   "description": "屈光手术与边界：这一章教的是什么时候不做——按「手术改的是哪一层 → 适应证不是度数，是条件 → 术后的代价：四类问题 → 接口：手术与现代治疗，仍属「治其外」」走一遍本章判据",
-                  "chars": 672
+                  "chars": 691
                 }
               ]
             },
@@ -43626,14 +43626,14 @@
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/08-e48/outputs/prompt-08-e48.md",
                   "title": "验光记录与安全：记录不是数据，是判断链 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 774
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/08-e48/outputs/skill-e48.md",
                   "title": "验光记录与安全：记录不是数据，是判断链",
                   "description": "验光记录与安全：记录不是数据，是判断链——按「四行是数据，一条链才是记录 → 字段：哪些不能空 → 安全：五类纠纷与三种抗辩力 → 接口：问诊记录，是病案的第一段」走一遍本章判据",
-                  "chars": 645
+                  "chars": 664
                 }
               ]
             }
@@ -76625,7 +76625,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1172
+      "chars": 1193
     },
     {
       "dept": "针灸系",
@@ -76640,7 +76640,7 @@
       "name": "fazhan-jianshi",
       "description": "小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1062
+      "chars": 1079
     },
     {
       "dept": "针灸系",
@@ -76655,7 +76655,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1090
+      "chars": 1111
     },
     {
       "dept": "针灸系",
@@ -76670,7 +76670,7 @@
       "name": "jichu-zhishi",
       "description": "小儿的生理决定手法上限，病理决定干预窗口——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 985
+      "chars": 1002
     },
     {
       "dept": "针灸系",
@@ -76685,7 +76685,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 982
+      "chars": 1003
     },
     {
       "dept": "针灸系",
@@ -76700,7 +76700,7 @@
       "name": "zhiliao-gaiyao",
       "description": "「轻快柔和」不是形容词，是一组可以交给学生的参数——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 875
+      "chars": 892
     },
     {
       "dept": "针灸系",
@@ -76715,7 +76715,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1092
+      "chars": 1113
     },
     {
       "dept": "针灸系",
@@ -76730,7 +76730,7 @@
       "name": "changyong-shoufa",
       "description": "八法的分界不在动作，而在「吸定点是否带动皮下」——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 988
+      "chars": 1005
     },
     {
       "dept": "针灸系",
@@ -76745,7 +76745,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1086
+      "chars": 1115
     },
     {
       "dept": "针灸系",
@@ -76760,7 +76760,7 @@
       "name": "teding-xue",
       "description": "特定穴的权威不来自引文，来自可复现的定位与次数——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 976
+      "chars": 1001
     },
     {
       "dept": "针灸系",
@@ -76775,7 +76775,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1097
+      "chars": 1118
     },
     {
       "dept": "针灸系",
@@ -76790,7 +76790,7 @@
       "name": "feixi-bingzheng",
       "description": "肺系四病共用一个处方骨架，差别在「什么时候停」——按「学习目标 → 正文 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 992
+      "chars": 1009
     },
     {
       "dept": "针灸系",
@@ -76805,7 +76805,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1011
+      "chars": 1032
     },
     {
       "dept": "针灸系",
@@ -76820,7 +76820,7 @@
       "name": "pixi-bingzheng",
       "description": "脾系六病是同一副脾胃的六个出口，补泻只差一个方向——按「正文：六个出口与一条方向轴 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 904
+      "chars": 921
     },
     {
       "dept": "针灸系",
@@ -76835,7 +76835,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1042
+      "chars": 1063
     },
     {
       "dept": "针灸系",
@@ -76850,7 +76850,7 @@
       "name": "xinganxi-bingzheng",
       "description": "心肝系三病先排除再辨证，抽搐是唯一不能等的信号——按「正文：一刀、两道排除、一组穴 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 940
+      "chars": 957
     },
     {
       "dept": "针灸系",
@@ -76865,7 +76865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 959
+      "chars": 980
     },
     {
       "dept": "针灸系",
@@ -76880,7 +76880,7 @@
       "name": "shenxi-wuguan",
       "description": "肾系与五官六病都卡在时间上，判的是到点没到点——按「正文：六病一把尺 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 853
+      "chars": 870
     },
     {
       "dept": "针灸系",
@@ -76895,7 +76895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1000
+      "chars": 1022
     },
     {
       "dept": "针灸系",
@@ -76910,7 +76910,7 @@
       "name": "xinshenger-zabing",
       "description": "新生儿不是小一号的小儿，这一层先讲禁再讲法——按「正文：一半讲禁，一半讲找 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 898
+      "chars": 916
     },
     {
       "dept": "针灸系",
@@ -76925,7 +76925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 981
+      "chars": 1003
     },
     {
       "dept": "针灸系",
@@ -76940,7 +76940,7 @@
       "name": "baojian-tuina",
       "description": "保健推拿不辨证，它判的是今天能不能做——按「正文：四套程序，一层底座，五条停手线 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 878
+      "chars": 896
     },
     {
       "dept": "针灸系",
@@ -76955,7 +76955,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1090
+      "chars": 1112
     },
     {
       "dept": "针灸系",
@@ -76970,7 +76970,7 @@
       "name": "anquan-shuzihua",
       "description": "安全章一个次数都不给，它给的是红线与复核——按「正文：零数值、六类禁、九条红线、四次重复 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 987
+      "chars": 1005
     },
     {
       "dept": "针灸系",
@@ -106745,7 +106745,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 843
+      "chars": 864
     },
     {
       "dept": "五官口腔系",
@@ -106760,7 +106760,7 @@
       "name": "e41",
       "description": "眼的光学结构：屈光力来自折射率的跃变，不来自透明——按「透明的组织不产生屈光力，台阶才产生 → 模型眼：把活眼按住，只让一个参数动 → 调节与眼轴：只有这两个量能改变结局 → 接口：五轮分成五格，光学压成三行」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 732
+      "chars": 749
     },
     {
       "dept": "五官口腔系",
@@ -106775,7 +106775,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 818
+      "chars": 839
     },
     {
       "dept": "五官口腔系",
@@ -106790,7 +106790,7 @@
       "name": "e42",
       "description": "屈光不正的类型：先问「哪条路径」，再问「多少度」——按「四个词不在同一层 → 路径一：眼轴 → 路径二：屈光力，以及散光的两个来源 → 接口：能近怯远是症状名，不是机制名」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 707
+      "chars": 724
     },
     {
       "dept": "五官口腔系",
@@ -106805,7 +106805,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 664
+      "chars": 685
     },
     {
       "dept": "五官口腔系",
@@ -106820,7 +106820,7 @@
       "name": "e43",
       "description": "视力与对比敏感度：1.0 测的是曲线的尾巴——按「视力表的刻度是视角 → 0 只是曲线上的一点 → 为什么 1.0 的人仍说看不清 → 接口：问视力之缓急，是眼科问诊第一问」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 557
+      "chars": 574
     },
     {
       "dept": "五官口腔系",
@@ -106835,7 +106835,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 723
+      "chars": 744
     },
     {
       "dept": "五官口腔系",
@@ -106850,7 +106850,7 @@
       "name": "e44",
       "description": "验光原理：三个度数都是真的，只有一个是基准——按「三个数，三种测量对象 → 检影：在中和点上停下来 → 主觉：让患者回答，但别让他做主 → 接口：目者，心之使也」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 615
+      "chars": 632
     },
     {
       "dept": "五官口腔系",
@@ -106865,7 +106865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 834
+      "chars": 855
     },
     {
       "dept": "五官口腔系",
@@ -106880,7 +106880,7 @@
       "name": "e45",
       "description": "镜片与矫正：改的是入射光，不是眼——按「镜片只做一件事：改入射光的聚散度 → 球柱镜：一个面，两条子午线 → 顶点距离、放大率与棱镜效应 → 接口：外治诸法，治的是「外」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 731
+      "chars": 748
     },
     {
       "dept": "五官口腔系",
@@ -106895,7 +106895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 826
+      "chars": 846
     },
     {
       "dept": "五官口腔系",
@@ -106910,7 +106910,7 @@
       "name": "e46",
       "description": "儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事——按「关键期：视觉系统还在长 → 两类机制：剥夺与竞争 → 筛查与转诊：查什么，什么时候必须转 → 接口：小儿问诊，问的是陪护之人」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 713
+      "chars": 729
     },
     {
       "dept": "五官口腔系",
@@ -106925,7 +106925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 779
+      "chars": 802
     },
     {
       "dept": "五官口腔系",
@@ -106940,7 +106940,7 @@
       "name": "e47",
       "description": "屈光手术与边界：这一章教的是什么时候不做——按「手术改的是哪一层 → 适应证不是度数，是条件 → 术后的代价：四类问题 → 接口：手术与现代治疗，仍属「治其外」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 672
+      "chars": 691
     },
     {
       "dept": "五官口腔系",
@@ -106955,7 +106955,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 751
+      "chars": 774
     },
     {
       "dept": "五官口腔系",
@@ -106970,7 +106970,7 @@
       "name": "e48",
       "description": "验光记录与安全：记录不是数据，是判断链——按「四行是数据，一条链才是记录 → 字段：哪些不能空 → 安全：五类纠纷与三种抗辩力 → 接口：问诊记录，是病案的第一段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 645
+      "chars": 664
     },
     {
       "dept": "五官口腔系",

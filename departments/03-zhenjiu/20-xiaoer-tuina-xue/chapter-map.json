@@ -1,6 +1,6 @@
 {
   "subject": "03-zhenjiu/20-xiaoer-tuina-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -74,51 +74,63 @@
     },
     {
       "chapter": "07-pixi-bingzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4145,
-      "citation": ""
+      "chars": 4164,
+      "citation": "教材·第7章（章级对应：本章主题即该章）"
     },
     {
       "chapter": "08-xinganxi-bingzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4185,
-      "citation": ""
+      "chars": 4204,
+      "citation": "教材·第8章（章级对应：本章主题即该章）"
     },
     {
       "chapter": "09-shenxi-wuguan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4304,
-      "citation": ""
+      "chars": 4323,
+      "citation": "教材·第9章（章级对应：本章主题即该章）"
     },
     {
       "chapter": "10-xinshenger-zabing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3908,
-      "citation": ""
+      "chars": 3927,
+      "citation": "教材·第10章（章级对应：本章主题即该章）"
     },
     {
       "chapter": "11-baojian-tuina",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3737,
-      "citation": ""
+      "chars": 3756,
+      "citation": "教材·第11章（章级对应：本章主题即该章）"
     },
     {
       "chapter": "12-anquan-shuzihua",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4210,
-      "citation": ""
+      "chars": 4229,
+      "citation": "教材·第12章（章级对应：本章主题即该章）"
     }
   ],
   "coverage": {
@@ -128,9 +140,7 @@
       3,
       4,
       5,
-      6
-    ],
-    "uncoveredTextbookChapters": [
+      6,
       7,
       8,
       9,
@@ -138,14 +148,8 @@
       11,
       12
     ],
-    "unmappedCourseChapters": [
-      "07-pixi-bingzheng",
-      "08-xinganxi-bingzheng",
-      "09-shenxi-wuguan",
-      "10-xinshenger-zabing",
-      "11-baojian-tuina",
-      "12-anquan-shuzihua"
-    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

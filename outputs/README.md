@@ -7419,8 +7419,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问 · 提示词 | — | 1172 | [`prompt-01-fazhan-jianshi.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/01-fazhan-jianshi/outputs/prompt-01-fazhan-jianshi.md) |
-| skill | 小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问 | 小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1062 | [`skill-01-fazhan-jianshi.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/01-fazhan-jianshi/outputs/skill-01-fazhan-jianshi.md) |
+| prompt | 小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问 · 提示词 | — | 1193 | [`prompt-01-fazhan-jianshi.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/01-fazhan-jianshi/outputs/prompt-01-fazhan-jianshi.md) |
+| skill | 小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问 | 小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1079 | [`skill-01-fazhan-jianshi.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/01-fazhan-jianshi/outputs/skill-01-fazhan-jianshi.md) |
 
 #### 第 2 章 · 小儿的生理决定手法上限，病理决定干预窗口
 
@@ -7428,8 +7428,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 小儿的生理决定手法上限，病理决定干预窗口 · 提示词 | — | 1090 | [`prompt-02-jichu-zhishi.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/02-jichu-zhishi/outputs/prompt-02-jichu-zhishi.md) |
-| skill | 小儿的生理决定手法上限，病理决定干预窗口 | 小儿的生理决定手法上限，病理决定干预窗口——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 985 | [`skill-02-jichu-zhishi.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/02-jichu-zhishi/outputs/skill-02-jichu-zhishi.md) |
+| prompt | 小儿的生理决定手法上限，病理决定干预窗口 · 提示词 | — | 1111 | [`prompt-02-jichu-zhishi.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/02-jichu-zhishi/outputs/prompt-02-jichu-zhishi.md) |
+| skill | 小儿的生理决定手法上限，病理决定干预窗口 | 小儿的生理决定手法上限，病理决定干预窗口——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1002 | [`skill-02-jichu-zhishi.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/02-jichu-zhishi/outputs/skill-02-jichu-zhishi.md) |
 
 #### 第 3 章 · 「轻快柔和」不是形容词，是一组可以交给学生的参数
 
@@ -7437,8 +7437,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「轻快柔和」不是形容词，是一组可以交给学生的参数 · 提示词 | — | 982 | [`prompt-03-zhiliao-gaiyao.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/03-zhiliao-gaiyao/outputs/prompt-03-zhiliao-gaiyao.md) |
-| skill | 「轻快柔和」不是形容词，是一组可以交给学生的参数 | 「轻快柔和」不是形容词，是一组可以交给学生的参数——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 875 | [`skill-03-zhiliao-gaiyao.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/03-zhiliao-gaiyao/outputs/skill-03-zhiliao-gaiyao.md) |
+| prompt | 「轻快柔和」不是形容词，是一组可以交给学生的参数 · 提示词 | — | 1003 | [`prompt-03-zhiliao-gaiyao.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/03-zhiliao-gaiyao/outputs/prompt-03-zhiliao-gaiyao.md) |
+| skill | 「轻快柔和」不是形容词，是一组可以交给学生的参数 | 「轻快柔和」不是形容词，是一组可以交给学生的参数——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 892 | [`skill-03-zhiliao-gaiyao.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/03-zhiliao-gaiyao/outputs/skill-03-zhiliao-gaiyao.md) |
 
 #### 第 4 章 · 八法的分界不在动作，而在「吸定点是否带动皮下」
 
@@ -7446,8 +7446,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 八法的分界不在动作，而在「吸定点是否带动皮下」 · 提示词 | — | 1092 | [`prompt-04-changyong-shoufa.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/04-changyong-shoufa/outputs/prompt-04-changyong-shoufa.md) |
-| skill | 八法的分界不在动作，而在「吸定点是否带动皮下」 | 八法的分界不在动作，而在「吸定点是否带动皮下」——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 988 | [`skill-04-changyong-shoufa.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/04-changyong-shoufa/outputs/skill-04-changyong-shoufa.md) |
+| prompt | 八法的分界不在动作，而在「吸定点是否带动皮下」 · 提示词 | — | 1113 | [`prompt-04-changyong-shoufa.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/04-changyong-shoufa/outputs/prompt-04-changyong-shoufa.md) |
+| skill | 八法的分界不在动作，而在「吸定点是否带动皮下」 | 八法的分界不在动作，而在「吸定点是否带动皮下」——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1005 | [`skill-04-changyong-shoufa.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/04-changyong-shoufa/outputs/skill-04-changyong-shoufa.md) |
 
 #### 第 5 章 · 特定穴的权威不来自引文，来自可复现的定位与次数
 
@@ -7455,8 +7455,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 特定穴的权威不来自引文，来自可复现的定位与次数 · 提示词 | — | 1086 | [`prompt-05-teding-xue.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/05-teding-xue/outputs/prompt-05-teding-xue.md) |
-| skill | 特定穴的权威不来自引文，来自可复现的定位与次数 | 特定穴的权威不来自引文，来自可复现的定位与次数——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 976 | [`skill-05-teding-xue.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/05-teding-xue/outputs/skill-05-teding-xue.md) |
+| prompt | 特定穴的权威不来自引文，来自可复现的定位与次数 · 提示词 | — | 1115 | [`prompt-05-teding-xue.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/05-teding-xue/outputs/prompt-05-teding-xue.md) |
+| skill | 特定穴的权威不来自引文，来自可复现的定位与次数 | 特定穴的权威不来自引文，来自可复现的定位与次数——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1001 | [`skill-05-teding-xue.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/05-teding-xue/outputs/skill-05-teding-xue.md) |
 
 #### 第 6 章 · 肺系四病共用一个处方骨架，差别在「什么时候停」
 
@@ -7464,8 +7464,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肺系四病共用一个处方骨架，差别在「什么时候停」 · 提示词 | — | 1097 | [`prompt-06-feixi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/06-feixi-bingzheng/outputs/prompt-06-feixi-bingzheng.md) |
-| skill | 肺系四病共用一个处方骨架，差别在「什么时候停」 | 肺系四病共用一个处方骨架，差别在「什么时候停」——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 992 | [`skill-06-feixi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/06-feixi-bingzheng/outputs/skill-06-feixi-bingzheng.md) |
+| prompt | 肺系四病共用一个处方骨架，差别在「什么时候停」 · 提示词 | — | 1118 | [`prompt-06-feixi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/06-feixi-bingzheng/outputs/prompt-06-feixi-bingzheng.md) |
+| skill | 肺系四病共用一个处方骨架，差别在「什么时候停」 | 肺系四病共用一个处方骨架，差别在「什么时候停」——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1009 | [`skill-06-feixi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/06-feixi-bingzheng/outputs/skill-06-feixi-bingzheng.md) |
 
 #### 第 7 章 · 脾系六病是同一副脾胃的六个出口，补泻只差一个方向
 
@@ -7473,8 +7473,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脾系六病是同一副脾胃的六个出口，补泻只差一个方向 · 提示词 | — | 1011 | [`prompt-07-pixi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/07-pixi-bingzheng/outputs/prompt-07-pixi-bingzheng.md) |
-| skill | 脾系六病是同一副脾胃的六个出口，补泻只差一个方向 | 脾系六病是同一副脾胃的六个出口，补泻只差一个方向——按「正文：六个出口与一条方向轴 → 运行与验证」走一遍本章判据 | 904 | [`skill-07-pixi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/07-pixi-bingzheng/outputs/skill-07-pixi-bingzheng.md) |
+| prompt | 脾系六病是同一副脾胃的六个出口，补泻只差一个方向 · 提示词 | — | 1032 | [`prompt-07-pixi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/07-pixi-bingzheng/outputs/prompt-07-pixi-bingzheng.md) |
+| skill | 脾系六病是同一副脾胃的六个出口，补泻只差一个方向 | 脾系六病是同一副脾胃的六个出口，补泻只差一个方向——按「正文：六个出口与一条方向轴 → 运行与验证」走一遍本章判据 | 921 | [`skill-07-pixi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/07-pixi-bingzheng/outputs/skill-07-pixi-bingzheng.md) |
 
 #### 第 8 章 · 心肝系三病先排除再辨证，抽搐是唯一不能等的信号
 
@@ -7482,8 +7482,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 心肝系三病先排除再辨证，抽搐是唯一不能等的信号 · 提示词 | — | 1042 | [`prompt-08-xinganxi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/08-xinganxi-bingzheng/outputs/prompt-08-xinganxi-bingzheng.md) |
-| skill | 心肝系三病先排除再辨证，抽搐是唯一不能等的信号 | 心肝系三病先排除再辨证，抽搐是唯一不能等的信号——按「正文：一刀、两道排除、一组穴 → 运行与验证」走一遍本章判据 | 940 | [`skill-08-xinganxi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/08-xinganxi-bingzheng/outputs/skill-08-xinganxi-bingzheng.md) |
+| prompt | 心肝系三病先排除再辨证，抽搐是唯一不能等的信号 · 提示词 | — | 1063 | [`prompt-08-xinganxi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/08-xinganxi-bingzheng/outputs/prompt-08-xinganxi-bingzheng.md) |
+| skill | 心肝系三病先排除再辨证，抽搐是唯一不能等的信号 | 心肝系三病先排除再辨证，抽搐是唯一不能等的信号——按「正文：一刀、两道排除、一组穴 → 运行与验证」走一遍本章判据 | 957 | [`skill-08-xinganxi-bingzheng.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/08-xinganxi-bingzheng/outputs/skill-08-xinganxi-bingzheng.md) |
 
 #### 第 9 章 · 肾系与五官六病都卡在时间上，判的是到点没到点
 
@@ -7491,8 +7491,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肾系与五官六病都卡在时间上，判的是到点没到点 · 提示词 | — | 959 | [`prompt-09-shenxi-wuguan.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/09-shenxi-wuguan/outputs/prompt-09-shenxi-wuguan.md) |
-| skill | 肾系与五官六病都卡在时间上，判的是到点没到点 | 肾系与五官六病都卡在时间上，判的是到点没到点——按「正文：六病一把尺 → 运行与验证」走一遍本章判据 | 853 | [`skill-09-shenxi-wuguan.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/09-shenxi-wuguan/outputs/skill-09-shenxi-wuguan.md) |
+| prompt | 肾系与五官六病都卡在时间上，判的是到点没到点 · 提示词 | — | 980 | [`prompt-09-shenxi-wuguan.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/09-shenxi-wuguan/outputs/prompt-09-shenxi-wuguan.md) |
+| skill | 肾系与五官六病都卡在时间上，判的是到点没到点 | 肾系与五官六病都卡在时间上，判的是到点没到点——按「正文：六病一把尺 → 运行与验证」走一遍本章判据 | 870 | [`skill-09-shenxi-wuguan.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/09-shenxi-wuguan/outputs/skill-09-shenxi-wuguan.md) |
 
 #### 第 10 章 · 新生儿不是小一号的小儿，这一层先讲禁再讲法
 
@@ -7500,8 +7500,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 新生儿不是小一号的小儿，这一层先讲禁再讲法 · 提示词 | — | 1000 | [`prompt-10-xinshenger-zabing.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/10-xinshenger-zabing/outputs/prompt-10-xinshenger-zabing.md) |
-| skill | 新生儿不是小一号的小儿，这一层先讲禁再讲法 | 新生儿不是小一号的小儿，这一层先讲禁再讲法——按「正文：一半讲禁，一半讲找 → 运行与验证」走一遍本章判据 | 898 | [`skill-10-xinshenger-zabing.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/10-xinshenger-zabing/outputs/skill-10-xinshenger-zabing.md) |
+| prompt | 新生儿不是小一号的小儿，这一层先讲禁再讲法 · 提示词 | — | 1022 | [`prompt-10-xinshenger-zabing.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/10-xinshenger-zabing/outputs/prompt-10-xinshenger-zabing.md) |
+| skill | 新生儿不是小一号的小儿，这一层先讲禁再讲法 | 新生儿不是小一号的小儿，这一层先讲禁再讲法——按「正文：一半讲禁，一半讲找 → 运行与验证」走一遍本章判据 | 916 | [`skill-10-xinshenger-zabing.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/10-xinshenger-zabing/outputs/skill-10-xinshenger-zabing.md) |
 
 #### 第 11 章 · 保健推拿不辨证，它判的是今天能不能做
 
@@ -7509,8 +7509,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 保健推拿不辨证，它判的是今天能不能做 · 提示词 | — | 981 | [`prompt-11-baojian-tuina.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/11-baojian-tuina/outputs/prompt-11-baojian-tuina.md) |
-| skill | 保健推拿不辨证，它判的是今天能不能做 | 保健推拿不辨证，它判的是今天能不能做——按「正文：四套程序，一层底座，五条停手线 → 运行与验证」走一遍本章判据 | 878 | [`skill-11-baojian-tuina.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/11-baojian-tuina/outputs/skill-11-baojian-tuina.md) |
+| prompt | 保健推拿不辨证，它判的是今天能不能做 · 提示词 | — | 1003 | [`prompt-11-baojian-tuina.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/11-baojian-tuina/outputs/prompt-11-baojian-tuina.md) |
+| skill | 保健推拿不辨证，它判的是今天能不能做 | 保健推拿不辨证，它判的是今天能不能做——按「正文：四套程序，一层底座，五条停手线 → 运行与验证」走一遍本章判据 | 896 | [`skill-11-baojian-tuina.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/11-baojian-tuina/outputs/skill-11-baojian-tuina.md) |
 
 #### 第 12 章 · 安全章一个次数都不给，它给的是红线与复核
 
@@ -7518,8 +7518,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 安全章一个次数都不给，它给的是红线与复核 · 提示词 | — | 1090 | [`prompt-12-anquan-shuzihua.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/12-anquan-shuzihua/outputs/prompt-12-anquan-shuzihua.md) |
-| skill | 安全章一个次数都不给，它给的是红线与复核 | 安全章一个次数都不给，它给的是红线与复核——按「正文：零数值、六类禁、九条红线、四次重复 → 运行与验证」走一遍本章判据 | 987 | [`skill-12-anquan-shuzihua.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/12-anquan-shuzihua/outputs/skill-12-anquan-shuzihua.md) |
+| prompt | 安全章一个次数都不给，它给的是红线与复核 · 提示词 | — | 1112 | [`prompt-12-anquan-shuzihua.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/12-anquan-shuzihua/outputs/prompt-12-anquan-shuzihua.md) |
+| skill | 安全章一个次数都不给，它给的是红线与复核 | 安全章一个次数都不给，它给的是红线与复核——按「正文：零数值、六类禁、九条红线、四次重复 → 运行与验证」走一遍本章判据 | 1005 | [`skill-12-anquan-shuzihua.md`](../departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/12-anquan-shuzihua/outputs/skill-12-anquan-shuzihua.md) |
 
 ### 针灸临床轮转
 
@@ -17541,8 +17541,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 眼的光学结构：屈光力来自折射率的跃变，不来自透明 · 提示词 | — | 843 | [`prompt-01-e41.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/01-e41/outputs/prompt-01-e41.md) |
-| skill | 眼的光学结构：屈光力来自折射率的跃变，不来自透明 | 眼的光学结构：屈光力来自折射率的跃变，不来自透明——按「透明的组织不产生屈光力，台阶才产生 → 模型眼：把活眼按住，只让一个参数动 → 调节与眼轴：只有这两个量能改变结局 → 接口：五轮分成五格，光学压成三行」走一遍本章判据 | 732 | [`skill-e41.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/01-e41/outputs/skill-e41.md) |
+| prompt | 眼的光学结构：屈光力来自折射率的跃变，不来自透明 · 提示词 | — | 864 | [`prompt-01-e41.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/01-e41/outputs/prompt-01-e41.md) |
+| skill | 眼的光学结构：屈光力来自折射率的跃变，不来自透明 | 眼的光学结构：屈光力来自折射率的跃变，不来自透明——按「透明的组织不产生屈光力，台阶才产生 → 模型眼：把活眼按住，只让一个参数动 → 调节与眼轴：只有这两个量能改变结局 → 接口：五轮分成五格，光学压成三行」走一遍本章判据 | 749 | [`skill-e41.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/01-e41/outputs/skill-e41.md) |
 
 #### 第 2 章 · 屈光不正的类型：先问「哪条路径」，再问「多少度」
 
@@ -17550,8 +17550,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 屈光不正的类型：先问「哪条路径」，再问「多少度」 · 提示词 | — | 818 | [`prompt-02-e42.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/02-e42/outputs/prompt-02-e42.md) |
-| skill | 屈光不正的类型：先问「哪条路径」，再问「多少度」 | 屈光不正的类型：先问「哪条路径」，再问「多少度」——按「四个词不在同一层 → 路径一：眼轴 → 路径二：屈光力，以及散光的两个来源 → 接口：能近怯远是症状名，不是机制名」走一遍本章判据 | 707 | [`skill-e42.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/02-e42/outputs/skill-e42.md) |
+| prompt | 屈光不正的类型：先问「哪条路径」，再问「多少度」 · 提示词 | — | 839 | [`prompt-02-e42.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/02-e42/outputs/prompt-02-e42.md) |
+| skill | 屈光不正的类型：先问「哪条路径」，再问「多少度」 | 屈光不正的类型：先问「哪条路径」，再问「多少度」——按「四个词不在同一层 → 路径一：眼轴 → 路径二：屈光力，以及散光的两个来源 → 接口：能近怯远是症状名，不是机制名」走一遍本章判据 | 724 | [`skill-e42.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/02-e42/outputs/skill-e42.md) |
 
 #### 第 3 章 · 视力与对比敏感度：1.0 测的是曲线的尾巴
 
@@ -17559,8 +17559,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 视力与对比敏感度：1.0 测的是曲线的尾巴 · 提示词 | — | 664 | [`prompt-03-e43.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/outputs/prompt-03-e43.md) |
-| skill | 视力与对比敏感度：1.0 测的是曲线的尾巴 | 视力与对比敏感度：1.0 测的是曲线的尾巴——按「视力表的刻度是视角 → 0 只是曲线上的一点 → 为什么 1.0 的人仍说看不清 → 接口：问视力之缓急，是眼科问诊第一问」走一遍本章判据 | 557 | [`skill-e43.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/outputs/skill-e43.md) |
+| prompt | 视力与对比敏感度：1.0 测的是曲线的尾巴 · 提示词 | — | 685 | [`prompt-03-e43.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/outputs/prompt-03-e43.md) |
+| skill | 视力与对比敏感度：1.0 测的是曲线的尾巴 | 视力与对比敏感度：1.0 测的是曲线的尾巴——按「视力表的刻度是视角 → 0 只是曲线上的一点 → 为什么 1.0 的人仍说看不清 → 接口：问视力之缓急，是眼科问诊第一问」走一遍本章判据 | 574 | [`skill-e43.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/outputs/skill-e43.md) |
 
 #### 第 4 章 · 验光原理：三个度数都是真的，只有一个是基准
 
@@ -17568,8 +17568,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 验光原理：三个度数都是真的，只有一个是基准 · 提示词 | — | 723 | [`prompt-04-e44.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/04-e44/outputs/prompt-04-e44.md) |
-| skill | 验光原理：三个度数都是真的，只有一个是基准 | 验光原理：三个度数都是真的，只有一个是基准——按「三个数，三种测量对象 → 检影：在中和点上停下来 → 主觉：让患者回答，但别让他做主 → 接口：目者，心之使也」走一遍本章判据 | 615 | [`skill-e44.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/04-e44/outputs/skill-e44.md) |
+| prompt | 验光原理：三个度数都是真的，只有一个是基准 · 提示词 | — | 744 | [`prompt-04-e44.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/04-e44/outputs/prompt-04-e44.md) |
+| skill | 验光原理：三个度数都是真的，只有一个是基准 | 验光原理：三个度数都是真的，只有一个是基准——按「三个数，三种测量对象 → 检影：在中和点上停下来 → 主觉：让患者回答，但别让他做主 → 接口：目者，心之使也」走一遍本章判据 | 632 | [`skill-e44.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/04-e44/outputs/skill-e44.md) |
 
 #### 第 5 章 · 镜片与矫正：改的是入射光，不是眼
 
@@ -17577,8 +17577,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 镜片与矫正：改的是入射光，不是眼 · 提示词 | — | 834 | [`prompt-05-e45.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/outputs/prompt-05-e45.md) |
-| skill | 镜片与矫正：改的是入射光，不是眼 | 镜片与矫正：改的是入射光，不是眼——按「镜片只做一件事：改入射光的聚散度 → 球柱镜：一个面，两条子午线 → 顶点距离、放大率与棱镜效应 → 接口：外治诸法，治的是「外」」走一遍本章判据 | 731 | [`skill-e45.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/outputs/skill-e45.md) |
+| prompt | 镜片与矫正：改的是入射光，不是眼 · 提示词 | — | 855 | [`prompt-05-e45.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/outputs/prompt-05-e45.md) |
+| skill | 镜片与矫正：改的是入射光，不是眼 | 镜片与矫正：改的是入射光，不是眼——按「镜片只做一件事：改入射光的聚散度 → 球柱镜：一个面，两条子午线 → 顶点距离、放大率与棱镜效应 → 接口：外治诸法，治的是「外」」走一遍本章判据 | 748 | [`skill-e45.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/outputs/skill-e45.md) |
 
 #### 第 6 章 · 儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事
 
@@ -17586,8 +17586,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事 · 提示词 | — | 826 | [`prompt-06-e46.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/06-e46/outputs/prompt-06-e46.md) |
-| skill | 儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事 | 儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事——按「关键期：视觉系统还在长 → 两类机制：剥夺与竞争 → 筛查与转诊：查什么，什么时候必须转 → 接口：小儿问诊，问的是陪护之人」走一遍本章判据 | 713 | [`skill-e46.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/06-e46/outputs/skill-e46.md) |
+| prompt | 儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事 · 提示词 | — | 846 | [`prompt-06-e46.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/06-e46/outputs/prompt-06-e46.md) |
+| skill | 儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事 | 儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事——按「关键期：视觉系统还在长 → 两类机制：剥夺与竞争 → 筛查与转诊：查什么，什么时候必须转 → 接口：小儿问诊，问的是陪护之人」走一遍本章判据 | 729 | [`skill-e46.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/06-e46/outputs/skill-e46.md) |
 
 #### 第 7 章 · 屈光手术与边界：这一章教的是什么时候不做
 
@@ -17595,8 +17595,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 屈光手术与边界：这一章教的是什么时候不做 · 提示词 | — | 779 | [`prompt-07-e47.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/07-e47/outputs/prompt-07-e47.md) |
-| skill | 屈光手术与边界：这一章教的是什么时候不做 | 屈光手术与边界：这一章教的是什么时候不做——按「手术改的是哪一层 → 适应证不是度数，是条件 → 术后的代价：四类问题 → 接口：手术与现代治疗，仍属「治其外」」走一遍本章判据 | 672 | [`skill-e47.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/07-e47/outputs/skill-e47.md) |
+| prompt | 屈光手术与边界：这一章教的是什么时候不做 · 提示词 | — | 802 | [`prompt-07-e47.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/07-e47/outputs/prompt-07-e47.md) |
+| skill | 屈光手术与边界：这一章教的是什么时候不做 | 屈光手术与边界：这一章教的是什么时候不做——按「手术改的是哪一层 → 适应证不是度数，是条件 → 术后的代价：四类问题 → 接口：手术与现代治疗，仍属「治其外」」走一遍本章判据 | 691 | [`skill-e47.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/07-e47/outputs/skill-e47.md) |
 
 #### 第 8 章 · 验光记录与安全：记录不是数据，是判断链
 
@@ -17604,8 +17604,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 验光记录与安全：记录不是数据，是判断链 · 提示词 | — | 751 | [`prompt-08-e48.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/08-e48/outputs/prompt-08-e48.md) |
-| skill | 验光记录与安全：记录不是数据，是判断链 | 验光记录与安全：记录不是数据，是判断链——按「四行是数据，一条链才是记录 → 字段：哪些不能空 → 安全：五类纠纷与三种抗辩力 → 接口：问诊记录，是病案的第一段」走一遍本章判据 | 645 | [`skill-e48.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/08-e48/outputs/skill-e48.md) |
+| prompt | 验光记录与安全：记录不是数据，是判断链 · 提示词 | — | 774 | [`prompt-08-e48.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/08-e48/outputs/prompt-08-e48.md) |
+| skill | 验光记录与安全：记录不是数据，是判断链 | 验光记录与安全：记录不是数据，是判断链——按「四行是数据，一条链才是记录 → 字段：哪些不能空 → 安全：五类纠纷与三种抗辩力 → 接口：问诊记录，是病案的第一段」走一遍本章判据 | 664 | [`skill-e48.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/08-e48/outputs/skill-e48.md) |
 
 ### 中医五官科经典选读
 

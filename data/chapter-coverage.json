@@ -348,10 +348,10 @@
     },
     {
       "subject": "02-zhongyao/18-yaoshi-guanli-xue",
-      "status": "mapped",
+      "status": "no-textbook",
       "chapters": 28,
       "total": 20,
-      "covered": 20,
+      "covered": 0,
       "uncovered": [],
       "unmapped": 0
     },
@@ -475,18 +475,12 @@
     },
     {
       "subject": "03-zhenjiu/16-zhenjiu-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 30,
       "total": 30,
-      "covered": 25,
-      "uncovered": [
-        26,
-        27,
-        28,
-        29,
-        30
-      ],
-      "unmapped": 10
+      "covered": 30,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "03-zhenjiu/17-gejia-zhenjiu-xueshuo",
@@ -517,37 +511,32 @@
     },
     {
       "subject": "03-zhenjiu/20-xiaoer-tuina-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 12,
       "total": 12,
-      "covered": 6,
-      "uncovered": [
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "unmapped": 6
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "03-zhenjiu/21-zhenjiu-linchuang-lunzhuan",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 6
+      "covered": 5,
+      "uncovered": [
+        4
+      ],
+      "unmapped": 0
     },
     {
       "subject": "03-zhenjiu/22-zhenjiu-biye-sheji",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
+      "covered": 6,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 0
     },
     {
       "subject": "04-gushang/03-gushang-kexue-jichu",
@@ -569,7 +558,7 @@
     },
     {
       "subject": "04-gushang/07-zhongyi-jinshang-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 10,
       "covered": 0,
@@ -1079,13 +1068,11 @@
       "status": "partial",
       "chapters": 8,
       "total": 8,
-      "covered": 3,
+      "covered": 5,
       "uncovered": [
         1,
         2,
-        4,
-        7,
-        8
+        4
       ],
       "unmapped": 0
     },
@@ -1150,29 +1137,21 @@
     },
     {
       "subject": "08-wuguan/12-kouqiang-xiufu-xue",
-      "status": "partial",
+      "status": "no-textbook",
       "chapters": 10,
       "total": 10,
-      "covered": 8,
-      "uncovered": [
-        1,
-        6
-      ],
-      "unmapped": 3
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/13-kouqiang-zhengji-xue",
-      "status": "partial",
+      "status": "no-textbook",
       "chapters": 10,
       "total": 10,
-      "covered": 6,
-      "uncovered": [
-        7,
-        8,
-        9,
-        10
-      ],
-      "unmapped": 4
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/14-zhongyi-sangyin-yixue",

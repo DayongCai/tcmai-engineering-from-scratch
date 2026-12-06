@@ -1,6 +1,6 @@
 {
   "subject": "03-zhenjiu/21-zhenjiu-linchuang-lunzhuan",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,64 +10,95 @@
   "chapters": [
     {
       "chapter": "01-menzhen-lunzhuan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3238,
-      "citation": ""
+      "citation": "本课无针灸轮转教材。本章 15 节取自 `standards/zhenjiu-lunzhuan2/units.json` 的 1.1–1.15（派生自 zhiliao 第 3、4 章），章→节的映射写在同一目录的 `chapter-map.json`。文中的病种数、字数、占比与词频，由 `code/main.js` 或文末复算命令从该文件现算，不手打。"
     },
     {
       "chapter": "02-zhongfeng-kangfu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2,
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3195,
-      "citation": ""
+      "citation": "本课无针灸轮转教材。本章 8 节取自 `standards/zhenjiu-lunzhuan2/units.json` 的 2.1–2.8（派生自 zhiliao 第 5 章），映射见同目录 `chapter-map.json`。**底本这一组没有\"中风\"专节**，这一层缺口在文末边界里如实写明；正文只用八节实有的判据，不补写底本没有的康复分期与训练量。"
     },
     {
       "chapter": "03-mian-tan",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        8
+      ],
       "noTextbookCounterpart": false,
       "chars": 3199,
-      "citation": ""
+      "citation": "本课无针灸轮转教材。本章 2 节取自 `standards/zhenjiu-lunzhuan2/units.json` 的 3.1、3.2（派生自 zhiliao 第 8 章「五官与其他病证」）。**面瘫一节在底本属内科病证那一组的 2.7（2,664 字）**，本章只取其中的分期判据，取穴与鉴别不在此重复；两处合并读的理由与限度写在文末边界。"
     },
     {
       "chapter": "04-jiu-baguan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3119,
-      "citation": ""
+      "citation": "本课无针灸轮转教材。本章 1 节取自 `standards/zhenjiu-lunzhuan2/units.json` 的 4.1（派生自 zhongyi-huli-jishu 第 5 章，题作「贴敷方法类别」）。**底本这一节讲的是腧穴按压与贴敷的类别、边界、观察与记录，没有灸法与拔罐的专节**；本章据\"同属体表刺激类操作、同一套边界与留痕要求\"取用，凡属灸罐特有的操作参数与意外处置技术，本课不给，写在文末边界。"
     },
     {
       "chapter": "05-tuina-lunzhuan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3,
+        5,
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3236,
-      "citation": ""
+      "citation": "本课无针灸轮转教材。本章 17 节取自 `standards/zhenjiu-lunzhuan2/units.json` 的 5.1–5.17（派生自 tuina 第 6 章与 shoufa 第 3 章），映射见同目录 `chapter-map.json`。文中的节数、字数、占比与词频由文末复算命令从该文件现算。"
     },
     {
       "chapter": "06-chuke-kaohe",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        14
+      ],
       "noTextbookCounterpart": false,
       "chars": 3002,
-      "citation": ""
+      "citation": "本课无针灸轮转教材。本章 1 节取自 `standards/zhenjiu-lunzhuan2/units.json` 的 6.1（派生自 jichu-huli 第 14 章，题作「考核内容的结构类别」）。**底本对考核的口径是\"不设分值、不作等级、不作排名\"**，本章沿用同一口径；凡底本不提供的评分表、合格线、分值权重，本课一律不给，写在文末边界。"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-menzhen-lunzhuan",
-      "02-zhongfeng-kangfu",
-      "03-mian-tan",
-      "04-jiu-baguan",
-      "05-tuina-lunzhuan",
-      "06-chuke-kaohe"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      5,
+      6
     ],
-    "outOfRangeCitations": []
+    "uncoveredTextbookChapters": [
+      4
+    ],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "03-mian-tan",
+        "numbers": [
+          8
+        ],
+        "citation": "本课无针灸轮转教材。本章 2 节取自 `standards/zhenjiu-lunzhuan2/units.json` 的 3.1、3.2（派生自 zhiliao 第 8 章「五官与其他病证」）。**面瘫一节在底本属内科病证那一组的 2.7（2,664 字）**，本章只取其中的分期判据，取穴与鉴别不在此重复；两处合并读的理由与限度写在文末边界。"
+      },
+      {
+        "chapter": "06-chuke-kaohe",
+        "numbers": [
+          14
+        ],
+        "citation": "本课无针灸轮转教材。本章 1 节取自 `standards/zhenjiu-lunzhuan2/units.json` 的 6.1（派生自 jichu-huli 第 14 章，题作「考核内容的结构类别」）。**底本对考核的口径是\"不设分值、不作等级、不作排名\"**，本章沿用同一口径；凡底本不提供的评分表、合格线、分值权重，本课一律不给，写在文末边界。"
+      }
+    ]
   }
 }

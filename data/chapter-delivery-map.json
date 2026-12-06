@@ -36132,7 +36132,7 @@
       "n": 7,
       "slug": "pixi-bingzheng",
       "title": "第 7 章 · 脾系六病是同一副脾胃的六个出口，补泻只差一个方向",
-      "hanzi": 4145,
+      "hanzi": 4164,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/07-pixi-bingzheng/code/main.js",
@@ -36181,7 +36181,7 @@
       "n": 8,
       "slug": "xinganxi-bingzheng",
       "title": "第 8 章 · 心肝系三病先排除再辨证，抽搐是唯一不能等的信号",
-      "hanzi": 4185,
+      "hanzi": 4204,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/08-xinganxi-bingzheng/code/main.js",
@@ -36230,7 +36230,7 @@
       "n": 9,
       "slug": "shenxi-wuguan",
       "title": "第 9 章 · 肾系与五官六病都卡在时间上，判的是到点没到点",
-      "hanzi": 4304,
+      "hanzi": 4323,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/09-shenxi-wuguan/code/main.js",
@@ -36279,7 +36279,7 @@
       "n": 10,
       "slug": "xinshenger-zabing",
       "title": "第 10 章 · 新生儿不是小一号的小儿，这一层先讲禁再讲法",
-      "hanzi": 3908,
+      "hanzi": 3927,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/10-xinshenger-zabing/code/main.js",
@@ -36328,7 +36328,7 @@
       "n": 11,
       "slug": "baojian-tuina",
       "title": "第 11 章 · 保健推拿不辨证，它判的是今天能不能做",
-      "hanzi": 3737,
+      "hanzi": 3756,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/11-baojian-tuina/code/main.js",
@@ -36377,7 +36377,7 @@
       "n": 12,
       "slug": "anquan-shuzihua",
       "title": "第 12 章 · 安全章一个次数都不给，它给的是红线与复核",
-      "hanzi": 4210,
+      "hanzi": 4229,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/12-anquan-shuzihua/code/main.js",
@@ -85358,7 +85358,7 @@
       "n": 7,
       "slug": "e47",
       "title": "第 7 章 · 屈光手术与边界：这一章教的是什么时候不做",
-      "hanzi": 3201,
+      "hanzi": 3212,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/07-e47/code/main.js",
@@ -85407,7 +85407,7 @@
       "n": 8,
       "slug": "e48",
       "title": "第 8 章 · 验光记录与安全：记录不是数据，是判断链",
-      "hanzi": 3097,
+      "hanzi": 3108,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/08-e48/code/main.js",

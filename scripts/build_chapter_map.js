@@ -44,7 +44,8 @@ function chapterNumbers(line) {
 }
 
 const sourceLine = (doc) => {
-  const m = doc.match(/\*\*教材出处:\*\*\s*([^\n]+)/);
+  // 冒号有半角/全角两种写法（32 章只写了全角「：」），漏一种就等于这 32 章没登记。
+  const m = doc.match(/\*\*教材出处[:：]\*\*\s*([^\n]+)/);
   if (m) return m[1].trim();
   // 不少章把出处写在章首表里：| 覆盖教材 | 第 6 章泻下剂 + 第 7 章和解剂 |
   // 键名见过四种：覆盖教材 / 引文出处 / 教材来源 / 教材底章。
@@ -66,7 +67,8 @@ function buildCourse(dept, slug) {
     const doc = fs.readFileSync(docPath, 'utf8');
     const line = sourceLine(doc);
     // 「计算章，无对应教材章」是合法状态：不是缺口，也不把文中提到的第 24 章算成覆盖。
-    const noCounterpart = /无对应教材章|无对应底本/.test(line);
+    // 外源标准（T/CHSA 等）、课程侧延展、明确写「无教材」的章，都不是缺口。
+    const noCounterpart = /无对应教材章|无对应底本|无教材|外源|不含教材单元/.test(line);
     const all = noCounterpart ? [] : chapterNumbers(line);
     // 出处行写的章号可能越界（教材只有 6 章却写「第10章」）——单独记，不并进覆盖数。
     const valid = all.filter((n) => n >= 1 && n <= total);
@@ -85,11 +87,19 @@ function buildCourse(dept, slug) {
     .map((r) => ({ chapter: r.chapter, numbers: r.outOfRange, citation: r.citation }));
   const uncovered = [];
   for (let i = 1; i <= total; i += 1) if (!covered.has(i)) uncovered.push(i);
+  // 一章都没覆盖到（出处行只给节号、或指的是另一本书）时，「未覆盖 1..N」是假结论，按「未映射」处理。
+  if (covered.size === 0) uncovered.length = 0;
 
   // 判定是「覆盖缺口」还是「未登记」：所有章都没写出处行 → 覆盖不可判，不是缺口。
+  // 状态只看「有没有可判的登记」：一章都没登记才是未登记；
+  // 全章都是 noCounterpart（外源标准/课程延展）的课单列 no-textbook，未覆盖数按 0 算，不能算成缺口。
   let status = 'mapped';
-  if (unmapped.length === rows.length) status = 'unregistered';
-  else if (covered.size === 0) status = 'unregistered';
+  const allNoCounterpart = rows.length > 0 && rows.every((r) => r.noTextbookCounterpart);
+  const anyCited = rows.some((r) => r.citation || r.noTextbookCounterpart);
+  if (allNoCounterpart) {
+    status = 'no-textbook';
+    uncovered.length = 0;
+  } else if (!anyCited) status = 'unregistered';
   else if (uncovered.length || unmapped.length) status = 'partial';
 
   return {
