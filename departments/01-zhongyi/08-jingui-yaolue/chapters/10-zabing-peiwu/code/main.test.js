@@ -11,8 +11,8 @@ const { analyze, QUIZ } = require('./main.js');
 const r = analyze();
 
 test('正文规模钉死：汉字 / 节 / 表 / 行 / 引文', () => {
-  assert.strictEqual(r.stats.hanzi, 5202);
-  assert.strictEqual(r.stats.bodyHanzi, 5202);
+  assert.strictEqual(r.stats.hanzi, 5219);
+  assert.strictEqual(r.stats.bodyHanzi, 5219);
   assert.strictEqual(r.stats.sections, 9);
   assert.strictEqual(r.stats.subsections, 6);
   assert.strictEqual(r.stats.tables, 8);

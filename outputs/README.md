@@ -893,8 +893,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 《金匮要略》不是「杂病方书」，是一部 402 条的筛选器 · 提示词 | — | 1009 | [`prompt-chengshu-zabing.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/01-chengshu-zabing/outputs/prompt-chengshu-zabing.md) |
-| skill | 《金匮要略》不是「杂病方书」，是一部 402 条的筛选器 | 《金匮要略》不是「杂病方书」，是一部 402 条的筛选器——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 902 | [`skill-chengshu-zabing.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/01-chengshu-zabing/outputs/skill-chengshu-zabing.md) |
+| prompt | 《金匮要略》不是「杂病方书」，是一部 402 条的筛选器 · 提示词 | — | 1030 | [`prompt-chengshu-zabing.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/01-chengshu-zabing/outputs/prompt-chengshu-zabing.md) |
+| skill | 《金匮要略》不是「杂病方书」，是一部 402 条的筛选器 | 《金匮要略》不是「杂病方书」，是一部 402 条的筛选器——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 919 | [`skill-chengshu-zabing.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/01-chengshu-zabing/outputs/skill-chengshu-zabing.md) |
 
 #### 第 2 章 · 十七句话，把「治病」改成「预判」
 
@@ -902,8 +902,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 十七句话，把「治病」改成「预判」 · 提示词 | — | 1087 | [`prompt-zangfu-chuanbian.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/02-zangfu-chuanbian/outputs/prompt-zangfu-chuanbian.md) |
-| skill | 十七句话，把「治病」改成「预判」 | 十七句话，把「治病」改成「预判」——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 991 | [`skill-zangfu-chuanbian.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/02-zangfu-chuanbian/outputs/skill-zangfu-chuanbian.md) |
+| prompt | 十七句话，把「治病」改成「预判」 · 提示词 | — | 1108 | [`prompt-zangfu-chuanbian.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/02-zangfu-chuanbian/outputs/prompt-zangfu-chuanbian.md) |
+| skill | 十七句话，把「治病」改成「预判」 | 十七句话，把「治病」改成「预判」——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 1008 | [`skill-zangfu-chuanbian.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/02-zangfu-chuanbian/outputs/skill-zangfu-chuanbian.md) |
 
 #### 第 3 章 · 痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单
 
@@ -911,8 +911,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单 · 提示词 | — | 1249 | [`prompt-jing-shi-ye.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/03-jing-shi-ye/outputs/prompt-jing-shi-ye.md) |
-| skill | 痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单 | 痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 1139 | [`skill-jing-shi-ye.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/03-jing-shi-ye/outputs/skill-jing-shi-ye.md) |
+| prompt | 痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单 · 提示词 | — | 1270 | [`prompt-jing-shi-ye.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/03-jing-shi-ye/outputs/prompt-jing-shi-ye.md) |
+| skill | 痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单 | 痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 1156 | [`skill-jing-shi-ye.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/03-jing-shi-ye/outputs/skill-jing-shi-ye.md) |
 
 #### 第 4 章 · 少见病不是罕见病，是必须先排除才敢下诊断的病
 
@@ -920,8 +920,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 少见病不是罕见病，是必须先排除才敢下诊断的病 · 提示词 | — | 1054 | [`prompt-baihe-huhuo.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/04-baihe-huhuo/outputs/prompt-baihe-huhuo.md) |
-| skill | 少见病不是罕见病，是必须先排除才敢下诊断的病 | 少见病不是罕见病，是必须先排除才敢下诊断的病——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 947 | [`skill-baihe-huhuo.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/04-baihe-huhuo/outputs/skill-baihe-huhuo.md) |
+| prompt | 少见病不是罕见病，是必须先排除才敢下诊断的病 · 提示词 | — | 1075 | [`prompt-baihe-huhuo.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/04-baihe-huhuo/outputs/prompt-baihe-huhuo.md) |
+| skill | 少见病不是罕见病，是必须先排除才敢下诊断的病 | 少见病不是罕见病，是必须先排除才敢下诊断的病——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 964 | [`skill-baihe-huhuo.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/04-baihe-huhuo/outputs/skill-baihe-huhuo.md) |
 
 #### 第 5 章 · 疟的节律与中风的痹阻：两篇「判据极短」的病
 
@@ -929,8 +929,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 疟的节律与中风的痹阻：两篇「判据极短」的病 · 提示词 | — | 1113 | [`prompt-nueb-zhongfeng.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/05-nueb-zhongfeng/outputs/prompt-nueb-zhongfeng.md) |
-| skill | 疟的节律与中风的痹阻：两篇「判据极短」的病 | 疟的节律与中风的痹阻：两篇「判据极短」的病——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 1010 | [`skill-nueb-zhongfeng.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/05-nueb-zhongfeng/outputs/skill-nueb-zhongfeng.md) |
+| prompt | 疟的节律与中风的痹阻：两篇「判据极短」的病 · 提示词 | — | 1134 | [`prompt-nueb-zhongfeng.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/05-nueb-zhongfeng/outputs/prompt-nueb-zhongfeng.md) |
+| skill | 疟的节律与中风的痹阻：两篇「判据极短」的病 | 疟的节律与中风的痹阻：两篇「判据极短」的病——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 1027 | [`skill-nueb-zhongfeng.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/05-nueb-zhongfeng/outputs/skill-nueb-zhongfeng.md) |
 
 #### 第 6 章 · 血痹虚劳：虚损不是一种病，是五个深度
 
@@ -938,8 +938,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 血痹虚劳：虚损不是一种病，是五个深度 · 提示词 | — | 1020 | [`prompt-pibai-xulao.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/06-pibai-xulao/outputs/prompt-pibai-xulao.md) |
-| skill | 血痹虚劳：虚损不是一种病，是五个深度 | 血痹虚劳：虚损不是一种病，是五个深度——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 917 | [`skill-pibai-xulao.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/06-pibai-xulao/outputs/skill-pibai-xulao.md) |
+| prompt | 血痹虚劳：虚损不是一种病，是五个深度 · 提示词 | — | 1041 | [`prompt-pibai-xulao.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/06-pibai-xulao/outputs/prompt-pibai-xulao.md) |
+| skill | 血痹虚劳：虚损不是一种病，是五个深度 | 血痹虚劳：虚损不是一种病，是五个深度——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 934 | [`skill-pibai-xulao.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/06-pibai-xulao/outputs/skill-pibai-xulao.md) |
 
 #### 第 7 章 · 痰饮咳嗽：水液代谢的失效
 
@@ -947,8 +947,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 痰饮咳嗽：水液代谢的失效 · 提示词 | — | 1068 | [`prompt-tanyin-kesou.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/07-tanyin-kesou/outputs/prompt-tanyin-kesou.md) |
-| skill | 痰饮咳嗽：水液代谢的失效 | 痰饮咳嗽：水液代谢的失效——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 972 | [`skill-tanyin-kesou.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/07-tanyin-kesou/outputs/skill-tanyin-kesou.md) |
+| prompt | 痰饮咳嗽：水液代谢的失效 · 提示词 | — | 1089 | [`prompt-tanyin-kesou.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/07-tanyin-kesou/outputs/prompt-tanyin-kesou.md) |
+| skill | 痰饮咳嗽：水液代谢的失效 | 痰饮咳嗽：水液代谢的失效——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 989 | [`skill-tanyin-kesou.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/07-tanyin-kesou/outputs/skill-tanyin-kesou.md) |
 
 #### 第 8 章 · 消渴与淋病：把「喝进去的」与「排出来的」对上账
 
@@ -956,8 +956,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 消渴与淋病：把「喝进去的」与「排出来的」对上账 · 提示词 | — | 1035 | [`prompt-xiaoke-linbing.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/08-xiaoke-linbing/outputs/prompt-xiaoke-linbing.md) |
-| skill | 消渴与淋病：把「喝进去的」与「排出来的」对上账 | 消渴与淋病：把「喝进去的」与「排出来的」对上账——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 930 | [`skill-xiaoke-linbing.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/08-xiaoke-linbing/outputs/skill-xiaoke-linbing.md) |
+| prompt | 消渴与淋病：把「喝进去的」与「排出来的」对上账 · 提示词 | — | 1056 | [`prompt-xiaoke-linbing.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/08-xiaoke-linbing/outputs/prompt-xiaoke-linbing.md) |
+| skill | 消渴与淋病：把「喝进去的」与「排出来的」对上账 | 消渴与淋病：把「喝进去的」与「排出来的」对上账——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 947 | [`skill-xiaoke-linbing.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/08-xiaoke-linbing/outputs/skill-xiaoke-linbing.md) |
 
 #### 第 9 章 · 妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段
 
@@ -965,8 +965,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段 · 提示词 | — | 1197 | [`prompt-furen-sanpian.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/09-furen-sanpian/outputs/prompt-furen-sanpian.md) |
-| skill | 妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段 | 妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 1089 | [`skill-furen-sanpian.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/09-furen-sanpian/outputs/skill-furen-sanpian.md) |
+| prompt | 妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段 · 提示词 | — | 1218 | [`prompt-furen-sanpian.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/09-furen-sanpian/outputs/prompt-furen-sanpian.md) |
+| skill | 妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段 | 妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据 | 1106 | [`skill-furen-sanpian.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/09-furen-sanpian/outputs/skill-furen-sanpian.md) |
 
 #### 第 10 章 · 174 个方里，只有 165 个能算配伍
 
@@ -974,8 +974,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 174 个方里，只有 165 个能算配伍 · 提示词 | — | 1036 | [`prompt-zabing-peiwu.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/10-zabing-peiwu/outputs/prompt-zabing-peiwu.md) |
-| skill | 174 个方里，只有 165 个能算配伍 | 174 个方里，只有 165 个能算配伍——按「先讲清口径：174 不是统计总体 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 934 | [`skill-zabing-peiwu.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/10-zabing-peiwu/outputs/skill-zabing-peiwu.md) |
+| prompt | 174 个方里，只有 165 个能算配伍 · 提示词 | — | 1058 | [`prompt-zabing-peiwu.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/10-zabing-peiwu/outputs/prompt-zabing-peiwu.md) |
+| skill | 174 个方里，只有 165 个能算配伍 | 174 个方里，只有 165 个能算配伍——按「先讲清口径：174 不是统计总体 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 952 | [`skill-zabing-peiwu.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/10-zabing-peiwu/outputs/skill-zabing-peiwu.md) |
 
 #### 第 11 章 · 肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实
 
@@ -983,8 +983,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实 · 提示词 | — | 988 | [`prompt-pian7-feiwei-feiyong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/11-pian7-feiwei-feiyong/outputs/prompt-pian7-feiwei-feiyong.md) |
-| skill | 肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实 | 肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实——按「规模与来源：15 条 · 10 方 · 1643 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 888 | [`skill-pian7-feiwei-feiyong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/11-pian7-feiwei-feiyong/outputs/skill-pian7-feiwei-feiyong.md) |
+| prompt | 肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实 · 提示词 | — | 1010 | [`prompt-pian7-feiwei-feiyong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/11-pian7-feiwei-feiyong/outputs/prompt-pian7-feiwei-feiyong.md) |
+| skill | 肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实 | 肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实——按「规模与来源：15 条 · 10 方 · 1643 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 906 | [`skill-pian7-feiwei-feiyong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/11-pian7-feiwei-feiyong/outputs/skill-pian7-feiwei-feiyong.md) |
 
 #### 第 12 章 · 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开
 
@@ -992,8 +992,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开 · 提示词 | — | 910 | [`prompt-pian8-bentun.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/12-pian8-bentun/outputs/prompt-pian8-bentun.md) |
-| skill | 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开 | 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开——按「规模与来源：4 条 · 3 方 · 379 字，全书最短 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 797 | [`skill-pian8-bentun.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/12-pian8-bentun/outputs/skill-pian8-bentun.md) |
+| prompt | 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开 · 提示词 | — | 932 | [`prompt-pian8-bentun.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/12-pian8-bentun/outputs/prompt-pian8-bentun.md) |
+| skill | 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开 | 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开——按「规模与来源：4 条 · 3 方 · 379 字，全书最短 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 815 | [`skill-pian8-bentun.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/12-pian8-bentun/outputs/skill-pian8-bentun.md) |
 
 #### 第 13 章 · 胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的
 
@@ -1001,8 +1001,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的 · 提示词 | — | 968 | [`prompt-pian9-xiongbi.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/13-pian9-xiongbi/outputs/prompt-pian9-xiongbi.md) |
-| skill | 胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的 | 胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的——按「规模与来源：9 条 · 9 方 · 794 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 856 | [`skill-pian9-xiongbi.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/13-pian9-xiongbi/outputs/skill-pian9-xiongbi.md) |
+| prompt | 胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的 · 提示词 | — | 990 | [`prompt-pian9-xiongbi.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/13-pian9-xiongbi/outputs/prompt-pian9-xiongbi.md) |
+| skill | 胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的 | 胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的——按「规模与来源：9 条 · 9 方 · 794 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 874 | [`skill-pian9-xiongbi.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/13-pian9-xiongbi/outputs/skill-pian9-xiongbi.md) |
 
 #### 第 14 章 · 腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开
 
@@ -1010,8 +1010,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开 · 提示词 | — | 1060 | [`prompt-pian10-fuman-shanjia.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/14-pian10-fuman-shanjia/outputs/prompt-pian10-fuman-shanjia.md) |
-| skill | 腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开 | 腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开——按「规模与来源：26 条 · 13 方 · 1758 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 954 | [`skill-pian10-fuman-shanjia.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/14-pian10-fuman-shanjia/outputs/skill-pian10-fuman-shanjia.md) |
+| prompt | 腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开 · 提示词 | — | 1082 | [`prompt-pian10-fuman-shanjia.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/14-pian10-fuman-shanjia/outputs/prompt-pian10-fuman-shanjia.md) |
+| skill | 腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开 | 腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开——按「规模与来源：26 条 · 13 方 · 1758 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 972 | [`skill-pian10-fuman-shanjia.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/14-pian10-fuman-shanjia/outputs/skill-pian10-fuman-shanjia.md) |
 
 #### 第 15 章 · 二十条只出三方，这一篇交付的是五脏定位表而不是方剂
 
@@ -1019,8 +1019,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 二十条只出三方，这一篇交付的是五脏定位表而不是方剂 · 提示词 | — | 906 | [`prompt-pian11-zangfu-jiju.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/15-pian11-zangfu-jiju/outputs/prompt-pian11-zangfu-jiju.md) |
-| skill | 二十条只出三方，这一篇交付的是五脏定位表而不是方剂 | 二十条只出三方，这一篇交付的是五脏定位表而不是方剂——按「规模与来源：20 条 · 3 方 · 1015 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 802 | [`skill-pian11-zangfu-jiju.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/15-pian11-zangfu-jiju/outputs/skill-pian11-zangfu-jiju.md) |
+| prompt | 二十条只出三方，这一篇交付的是五脏定位表而不是方剂 · 提示词 | — | 928 | [`prompt-pian11-zangfu-jiju.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/15-pian11-zangfu-jiju/outputs/prompt-pian11-zangfu-jiju.md) |
+| skill | 二十条只出三方，这一篇交付的是五脏定位表而不是方剂 | 二十条只出三方，这一篇交付的是五脏定位表而不是方剂——按「规模与来源：20 条 · 3 方 · 1015 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 820 | [`skill-pian11-zangfu-jiju.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/15-pian11-zangfu-jiju/outputs/skill-pian11-zangfu-jiju.md) |
 
 #### 第 16 章 · 全书最长的一篇水气，用四套分类切同一批病而不互相替代
 
@@ -1028,8 +1028,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 全书最长的一篇水气，用四套分类切同一批病而不互相替代 · 提示词 | — | 976 | [`prompt-pian14-shuiqi.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/16-pian14-shuiqi/outputs/prompt-pian14-shuiqi.md) |
-| skill | 全书最长的一篇水气，用四套分类切同一批病而不互相替代 | 全书最长的一篇水气，用四套分类切同一批病而不互相替代——按「规模与来源：32 条 · 9 方 · 2617 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 866 | [`skill-pian14-shuiqi.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/16-pian14-shuiqi/outputs/skill-pian14-shuiqi.md) |
+| prompt | 全书最长的一篇水气，用四套分类切同一批病而不互相替代 · 提示词 | — | 998 | [`prompt-pian14-shuiqi.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/16-pian14-shuiqi/outputs/prompt-pian14-shuiqi.md) |
+| skill | 全书最长的一篇水气，用四套分类切同一批病而不互相替代 | 全书最长的一篇水气，用四套分类切同一批病而不互相替代——按「规模与来源：32 条 · 9 方 · 2617 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 884 | [`skill-pian14-shuiqi.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/16-pian14-shuiqi/outputs/skill-pian14-shuiqi.md) |
 
 #### 第 17 章 · 黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话
 
@@ -1037,8 +1037,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话 · 提示词 | — | 1022 | [`prompt-pian15-huangdan.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/17-pian15-huangdan/outputs/prompt-pian15-huangdan.md) |
-| skill | 黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话 | 黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话——按「规模与来源：22 条 · 6 方 · 1208 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 912 | [`skill-pian15-huangdan.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/17-pian15-huangdan/outputs/skill-pian15-huangdan.md) |
+| prompt | 黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话 · 提示词 | — | 1044 | [`prompt-pian15-huangdan.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/17-pian15-huangdan/outputs/prompt-pian15-huangdan.md) |
+| skill | 黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话 | 黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话——按「规模与来源：22 条 · 6 方 · 1208 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 930 | [`skill-pian15-huangdan.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/17-pian15-huangdan/outputs/skill-pian15-huangdan.md) |
 
 #### 第 18 章 · 十七条里十条在辨「这是不是血的问题」，方只留给后六条
 
@@ -1046,8 +1046,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 十七条里十条在辨「这是不是血的问题」，方只留给后六条 · 提示词 | — | 921 | [`prompt-pian16-jingji-tunv.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/18-pian16-jingji-tunv/outputs/prompt-pian16-jingji-tunv.md) |
-| skill | 十七条里十条在辨「这是不是血的问题」，方只留给后六条 | 十七条里十条在辨「这是不是血的问题」，方只留给后六条——按「规模与来源：17 条 · 5 方 · 674 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 816 | [`skill-pian16-jingji-tunv.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/18-pian16-jingji-tunv/outputs/skill-pian16-jingji-tunv.md) |
+| prompt | 十七条里十条在辨「这是不是血的问题」，方只留给后六条 · 提示词 | — | 943 | [`prompt-pian16-jingji-tunv.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/18-pian16-jingji-tunv/outputs/prompt-pian16-jingji-tunv.md) |
+| skill | 十七条里十条在辨「这是不是血的问题」，方只留给后六条 | 十七条里十条在辨「这是不是血的问题」，方只留给后六条——按「规模与来源：17 条 · 5 方 · 674 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 834 | [`skill-pian16-jingji-tunv.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/18-pian16-jingji-tunv/outputs/skill-pian16-jingji-tunv.md) |
 
 #### 第 19 章 · 四十七条切成呕哕与下利两半，两半的节奏完全不同
 
@@ -1055,8 +1055,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四十七条切成呕哕与下利两半，两半的节奏完全不同 · 提示词 | — | 938 | [`prompt-pian17-outu-yueli.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/19-pian17-outu-yueli/outputs/prompt-pian17-outu-yueli.md) |
-| skill | 四十七条切成呕哕与下利两半，两半的节奏完全不同 | 四十七条切成呕哕与下利两半，两半的节奏完全不同——按「规模与来源：47 条 · 23 方 · 2456 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 835 | [`skill-pian17-outu-yueli.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/19-pian17-outu-yueli/outputs/skill-pian17-outu-yueli.md) |
+| prompt | 四十七条切成呕哕与下利两半，两半的节奏完全不同 · 提示词 | — | 960 | [`prompt-pian17-outu-yueli.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/19-pian17-outu-yueli/outputs/prompt-pian17-outu-yueli.md) |
+| skill | 四十七条切成呕哕与下利两半，两半的节奏完全不同 | 四十七条切成呕哕与下利两半，两半的节奏完全不同——按「规模与来源：47 条 · 23 方 · 2456 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 853 | [`skill-pian17-outu-yueli.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/19-pian17-outu-yueli/outputs/skill-pian17-outu-yueli.md) |
 
 #### 第 20 章 · 八条里出现六个方名，而「方数」只算三个——三层差在哪里
 
@@ -1064,8 +1064,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 八条里出现六个方名，而「方数」只算三个——三层差在哪里 · 提示词 | — | 931 | [`prompt-pian18-chuangyong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/20-pian18-chuangyong/outputs/prompt-pian18-chuangyong.md) |
-| skill | 八条里出现六个方名，而「方数」只算三个——三层差在哪里 | 八条里出现六个方名，而「方数」只算三个——三层差在哪里——按「规模与来源：8 条 · 3 方 · 622 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 824 | [`skill-pian18-chuangyong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/20-pian18-chuangyong/outputs/skill-pian18-chuangyong.md) |
+| prompt | 八条里出现六个方名，而「方数」只算三个——三层差在哪里 · 提示词 | — | 953 | [`prompt-pian18-chuangyong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/20-pian18-chuangyong/outputs/prompt-pian18-chuangyong.md) |
+| skill | 八条里出现六个方名，而「方数」只算三个——三层差在哪里 | 八条里出现六个方名，而「方数」只算三个——三层差在哪里——按「规模与来源：8 条 · 3 方 · 622 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 842 | [`skill-pian18-chuangyong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/20-pian18-chuangyong/outputs/skill-pian18-chuangyong.md) |
 
 #### 第 21 章 · 八个互不相关的小病串成一篇，每个病自带一条治法
 
@@ -1073,8 +1073,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 八个互不相关的小病串成一篇，每个病自带一条治法 · 提示词 | — | 907 | [`prompt-pian19-fujue-shanchong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/21-pian19-fujue-shanchong/outputs/prompt-pian19-fujue-shanchong.md) |
-| skill | 八个互不相关的小病串成一篇，每个病自带一条治法 | 八个互不相关的小病串成一篇，每个病自带一条治法——按「规模与来源：8 条 · 5 方 · 519 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 809 | [`skill-pian19-fujue-shanchong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/21-pian19-fujue-shanchong/outputs/skill-pian19-fujue-shanchong.md) |
+| prompt | 八个互不相关的小病串成一篇，每个病自带一条治法 · 提示词 | — | 929 | [`prompt-pian19-fujue-shanchong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/21-pian19-fujue-shanchong/outputs/prompt-pian19-fujue-shanchong.md) |
+| skill | 八个互不相关的小病串成一篇，每个病自带一条治法 | 八个互不相关的小病串成一篇，每个病自带一条治法——按「规模与来源：8 条 · 5 方 · 519 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据 | 827 | [`skill-pian19-fujue-shanchong.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/21-pian19-fujue-shanchong/outputs/skill-pian19-fujue-shanchong.md) |
 
 #### 第 22 章 · 底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条
 
@@ -1082,8 +1082,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条 · 提示词 | — | 959 | [`prompt-pian23-zaliaofang.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/22-pian23-zaliaofang/outputs/prompt-pian23-zaliaofang.md) |
-| skill | 底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条 | 底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条——按「规模与来源：1 条 · 0 方 · 1566 字 → 段级核对表 → 判据分层：附篇没有判据层，只有「场景层」 → 读法与引用动作」走一遍本章判据 | 849 | [`skill-pian23-zaliaofang.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/22-pian23-zaliaofang/outputs/skill-pian23-zaliaofang.md) |
+| prompt | 底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条 · 提示词 | — | 981 | [`prompt-pian23-zaliaofang.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/22-pian23-zaliaofang/outputs/prompt-pian23-zaliaofang.md) |
+| skill | 底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条 | 底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条——按「规模与来源：1 条 · 0 方 · 1566 字 → 段级核对表 → 判据分层：附篇没有判据层，只有「场景层」 → 读法与引用动作」走一遍本章判据 | 867 | [`skill-pian23-zaliaofang.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/22-pian23-zaliaofang/outputs/skill-pian23-zaliaofang.md) |
 
 #### 第 23 章 · 一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表
 
@@ -1091,8 +1091,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表 · 提示词 | — | 925 | [`prompt-pian24-qinshou-jinji.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/23-pian24-qinshou-jinji/outputs/prompt-pian24-qinshou-jinji.md) |
-| skill | 一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表 | 一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表——按「规模与来源：1 条 · 0 方 · 2357 字 → 段级核对表 → 判据分层：附篇只有「三栏」，没有判据层 → 读法与引用动作」走一遍本章判据 | 812 | [`skill-pian24-qinshou-jinji.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/23-pian24-qinshou-jinji/outputs/skill-pian24-qinshou-jinji.md) |
+| prompt | 一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表 · 提示词 | — | 947 | [`prompt-pian24-qinshou-jinji.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/23-pian24-qinshou-jinji/outputs/prompt-pian24-qinshou-jinji.md) |
+| skill | 一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表 | 一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表——按「规模与来源：1 条 · 0 方 · 2357 字 → 段级核对表 → 判据分层：附篇只有「三栏」，没有判据层 → 读法与引用动作」走一遍本章判据 | 830 | [`skill-pian24-qinshou-jinji.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/23-pian24-qinshou-jinji/outputs/skill-pian24-qinshou-jinji.md) |
 
 #### 第 24 章 · 本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着
 
@@ -1100,8 +1100,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着 · 提示词 | — | 915 | [`prompt-pian25-guoshi-jinji.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/24-pian25-guoshi-jinji/outputs/prompt-pian25-guoshi-jinji.md) |
-| skill | 本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着 | 本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着——按「规模与来源：1 条 · 0 方 · 1726 字 → 段级核对表 → 判据分层：附篇只有「三栏 + 一个兜底」 → 读法与引用动作」走一遍本章判据 | 809 | [`skill-pian25-guoshi-jinji.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/24-pian25-guoshi-jinji/outputs/skill-pian25-guoshi-jinji.md) |
+| prompt | 本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着 · 提示词 | — | 937 | [`prompt-pian25-guoshi-jinji.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/24-pian25-guoshi-jinji/outputs/prompt-pian25-guoshi-jinji.md) |
+| skill | 本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着 | 本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着——按「规模与来源：1 条 · 0 方 · 1726 字 → 段级核对表 → 判据分层：附篇只有「三栏 + 一个兜底」 → 读法与引用动作」走一遍本章判据 | 827 | [`skill-pian25-guoshi-jinji.md`](../departments/01-zhongyi/08-jingui-yaolue/chapters/24-pian25-guoshi-jinji/outputs/skill-pian25-guoshi-jinji.md) |
 
 ### 温病学
 
@@ -18485,8 +18485,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 蛇串疮：皮疹是过程，疼痛才是结局 · 提示词 | — | 981 | [`prompt-shechuanchuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/prompt-shechuanchuang.md) |
-| skill | 蛇串疮：皮疹是过程，疼痛才是结局 | 蛇串疮：皮疹是过程，疼痛才是结局——按「三个词把病位钉在经络上 → 时间轴：病性在三段里换了三次 → 三证的判据，摊开对照 → 外治的分寸，全在「破没破」」走一遍本章判据 | 877 | [`skill-shechuanchuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/skill-shechuanchuang.md) |
+| prompt | 蛇串疮：皮疹是过程，疼痛才是结局 · 提示词 | — | 1002 | [`prompt-shechuanchuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/prompt-shechuanchuang.md) |
+| skill | 蛇串疮：皮疹是过程，疼痛才是结局 | 蛇串疮：皮疹是过程，疼痛才是结局——按「三个词把病位钉在经络上 → 时间轴：病性在三段里换了三次 → 三证的判据，摊开对照 → 外治的分寸，全在「破没破」」走一遍本章判据 | 894 | [`skill-shechuanchuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/skill-shechuanchuang.md) |
 
 #### 第 2 章 · 湿疮：辨证辨得再准，剂型用错也白搭
 
@@ -18494,8 +18494,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 湿疮：辨证辨得再准，剂型用错也白搭 · 提示词 | — | 995 | [`prompt-shichuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/02-shichuang/outputs/prompt-shichuang.md) |
-| skill | 湿疮：辨证辨得再准，剂型用错也白搭 | 湿疮：辨证辨得再准，剂型用错也白搭——按「多形性：一个病有四张脸 → 分期的判据不是时间，是「出不出水」 → 三证与「脾」的位置 → 外治的剂型阶梯」走一遍本章判据 | 885 | [`skill-shichuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/02-shichuang/outputs/skill-shichuang.md) |
+| prompt | 湿疮：辨证辨得再准，剂型用错也白搭 · 提示词 | — | 1016 | [`prompt-shichuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/02-shichuang/outputs/prompt-shichuang.md) |
+| skill | 湿疮：辨证辨得再准，剂型用错也白搭 | 湿疮：辨证辨得再准，剂型用错也白搭——按「多形性：一个病有四张脸 → 分期的判据不是时间，是「出不出水」 → 三证与「脾」的位置 → 外治的剂型阶梯」走一遍本章判据 | 902 | [`skill-shichuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/02-shichuang/outputs/skill-shichuang.md) |
 
 #### 第 3 章 · 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上
 
@@ -18503,8 +18503,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上 · 提示词 | — | 934 | [`prompt-yinzhen.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/outputs/prompt-yinzhen.md) |
-| skill | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上 | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上——按「三个特征合起来，就是「风」的定义 → 寒热虚实：四个证，四条判据 → 6 周这条线，把问题换了一次 → 外治与针灸：位置对了才有用」走一遍本章判据 | 817 | [`skill-yinzhen.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/outputs/skill-yinzhen.md) |
+| prompt | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上 · 提示词 | — | 955 | [`prompt-yinzhen.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/outputs/prompt-yinzhen.md) |
+| skill | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上 | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上——按「三个特征合起来，就是「风」的定义 → 寒热虚实：四个证，四条判据 → 6 周这条线，把问题换了一次 → 外治与针灸：位置对了才有用」走一遍本章判据 | 834 | [`skill-yinzhen.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/outputs/skill-yinzhen.md) |
 
 #### 第 4 章 · 白疕：越用力去治的那块皮，长得越厚
 
@@ -18512,8 +18512,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 白疕：越用力去治的那块皮，长得越厚 · 提示词 | — | 929 | [`prompt-baipi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/outputs/prompt-baipi.md) |
-| skill | 白疕：越用力去治的那块皮，长得越厚 | 白疕：越用力去治的那块皮，长得越厚——按「三个体征：把望诊变成可复核的观察 → 血热、血燥、血瘀：一条线的三段 → 外治：这一章最需要克制的地方 → 四个类型，四种层级」走一遍本章判据 | 815 | [`skill-baipi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/outputs/skill-baipi.md) |
+| prompt | 白疕：越用力去治的那块皮，长得越厚 · 提示词 | — | 950 | [`prompt-baipi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/outputs/prompt-baipi.md) |
+| skill | 白疕：越用力去治的那块皮，长得越厚 | 白疕：越用力去治的那块皮，长得越厚——按「三个体征：把望诊变成可复核的观察 → 血热、血燥、血瘀：一条线的三段 → 外治：这一章最需要克制的地方 → 四个类型，四种层级」走一遍本章判据 | 832 | [`skill-baipi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/outputs/skill-baipi.md) |
 
 #### 第 5 章 · 油风：先确认毛囊还在，再谈补肝肾
 
@@ -18521,8 +18521,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 油风：先确认毛囊还在，再谈补肝肾 · 提示词 | — | 935 | [`prompt-youfeng.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/outputs/prompt-youfeng.md) |
-| skill | 油风：先确认毛囊还在，再谈补肝肾 | 油风：先确认毛囊还在，再谈补肝肾——按「望诊的三句话，决定这个病能不能治 → 三证：一个病、三种时相、三种体质 → 外治：梅花针的分寸在哪里 → 会伪装成斑秃的五个病」走一遍本章判据 | 824 | [`skill-youfeng.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/outputs/skill-youfeng.md) |
+| prompt | 油风：先确认毛囊还在，再谈补肝肾 · 提示词 | — | 956 | [`prompt-youfeng.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/outputs/prompt-youfeng.md) |
+| skill | 油风：先确认毛囊还在，再谈补肝肾 | 油风：先确认毛囊还在，再谈补肝肾——按「望诊的三句话，决定这个病能不能治 → 三证：一个病、三种时相、三种体质 → 外治：梅花针的分寸在哪里 → 会伪装成斑秃的五个病」走一遍本章判据 | 841 | [`skill-youfeng.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/outputs/skill-youfeng.md) |
 
 #### 第 6 章 · 粉刺：会不会留疤，多半取决于谁在挤它
 
@@ -18530,8 +18530,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 粉刺：会不会留疤，多半取决于谁在挤它 · 提示词 | — | 959 | [`prompt-fenci.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/06-fenci/outputs/prompt-fenci.md) |
-| skill | 粉刺：会不会留疤，多半取决于谁在挤它 | 粉刺：会不会留疤，多半取决于谁在挤它——按「皮损的形态就是病的深浅 → 挤：两种结局，一个动作 → 外治：三样东西，三种适应证 → 内治：苦寒是一条有尽头的路」走一遍本章判据 | 844 | [`skill-fenci.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/06-fenci/outputs/skill-fenci.md) |
+| prompt | 粉刺：会不会留疤，多半取决于谁在挤它 · 提示词 | — | 980 | [`prompt-fenci.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/06-fenci/outputs/prompt-fenci.md) |
+| skill | 粉刺：会不会留疤，多半取决于谁在挤它 | 粉刺：会不会留疤，多半取决于谁在挤它——按「皮损的形态就是病的深浅 → 挤：两种结局，一个动作 → 外治：三样东西，三种适应证 → 内治：苦寒是一条有尽头的路」走一遍本章判据 | 861 | [`skill-fenci.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/06-fenci/outputs/skill-fenci.md) |
 
 #### 第 7 章 · 酒齄鼻：一张遇热就红的脸，先改环境，再改方子
 
@@ -18539,8 +18539,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 酒齄鼻：一张遇热就红的脸，先改环境，再改方子 · 提示词 | — | 982 | [`prompt-jiuzhabi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/07-jiuzhabi/outputs/prompt-jiuzhabi.md) |
-| skill | 酒齄鼻：一张遇热就红的脸，先改环境，再改方子 | 酒齄鼻：一张遇热就红的脸，先改环境，再改方子——按「「红」有两种性质，这是分期的关键 → 三证：热、毒、瘀 → 诱因：这一章最有效的一节 → 外治：温和是唯一的原则」走一遍本章判据 | 866 | [`skill-jiuzhabi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/07-jiuzhabi/outputs/skill-jiuzhabi.md) |
+| prompt | 酒齄鼻：一张遇热就红的脸，先改环境，再改方子 · 提示词 | — | 1003 | [`prompt-jiuzhabi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/07-jiuzhabi/outputs/prompt-jiuzhabi.md) |
+| skill | 酒齄鼻：一张遇热就红的脸，先改环境，再改方子 | 酒齄鼻：一张遇热就红的脸，先改环境，再改方子——按「「红」有两种性质，这是分期的关键 → 三证：热、毒、瘀 → 诱因：这一章最有效的一节 → 外治：温和是唯一的原则」走一遍本章判据 | 883 | [`skill-jiuzhabi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/07-jiuzhabi/outputs/skill-jiuzhabi.md) |
 
 #### 第 8 章 · 药毒与疥疮：这两件事的第一步处置，都不是开方
 
@@ -18548,8 +18548,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 药毒与疥疮：这两件事的第一步处置，都不是开方 · 提示词 | — | 990 | [`prompt-yaodu-jiechuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/08-yaodu-jiechuang/outputs/prompt-yaodu-jiechuang.md) |
-| skill | 药毒与疥疮：这两件事的第一步处置，都不是开方 | 药毒与疥疮：这两件事的第一步处置，都不是开方——按「为什么把这两个病放在一章 → 药毒：诊断靠病史，辨证靠深浅 → 重症药毒：四个信号，一个动作 → 疥疮：三个物证」走一遍本章判据 | 881 | [`skill-yaodu-jiechuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/08-yaodu-jiechuang/outputs/skill-yaodu-jiechuang.md) |
+| prompt | 药毒与疥疮：这两件事的第一步处置，都不是开方 · 提示词 | — | 1011 | [`prompt-yaodu-jiechuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/08-yaodu-jiechuang/outputs/prompt-yaodu-jiechuang.md) |
+| skill | 药毒与疥疮：这两件事的第一步处置，都不是开方 | 药毒与疥疮：这两件事的第一步处置，都不是开方——按「为什么把这两个病放在一章 → 药毒：诊断靠病史，辨证靠深浅 → 重症药毒：四个信号，一个动作 → 疥疮：三个物证」走一遍本章判据 | 898 | [`skill-yaodu-jiechuang.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/08-yaodu-jiechuang/outputs/skill-yaodu-jiechuang.md) |
 
 ### 五官口腔临床轮转
 

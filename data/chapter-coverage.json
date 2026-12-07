@@ -73,12 +73,12 @@
     },
     {
       "subject": "01-zhongyi/08-jingui-yaolue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 24,
       "total": 24,
-      "covered": 0,
+      "covered": 24,
       "uncovered": [],
-      "unmapped": 24
+      "unmapped": 0
     },
     {
       "subject": "01-zhongyi/09-wenbing-xue",
@@ -1193,12 +1193,12 @@
     },
     {
       "subject": "08-wuguan/15-zhongyi-meirong-pifu",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 0,
+      "covered": 8,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/16-wuguan-linchuang-lunzhuan",

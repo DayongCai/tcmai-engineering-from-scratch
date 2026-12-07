@@ -1657,14 +1657,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/01-chengshu-zabing/outputs/prompt-chengshu-zabing.md",
                   "title": "《金匮要略》不是「杂病方书」，是一部 402 条的筛选器 · 提示词",
                   "description": null,
-                  "chars": 1009
+                  "chars": 1030
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/01-chengshu-zabing/outputs/skill-chengshu-zabing.md",
                   "title": "《金匮要略》不是「杂病方书」，是一部 402 条的筛选器",
                   "description": "《金匮要略》不是「杂病方书」，是一部 402 条的筛选器——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
-                  "chars": 902
+                  "chars": 919
                 }
               ]
             },
@@ -1677,14 +1677,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/02-zangfu-chuanbian/outputs/prompt-zangfu-chuanbian.md",
                   "title": "十七句话，把「治病」改成「预判」 · 提示词",
                   "description": null,
-                  "chars": 1087
+                  "chars": 1108
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/02-zangfu-chuanbian/outputs/skill-zangfu-chuanbian.md",
                   "title": "十七句话，把「治病」改成「预判」",
                   "description": "十七句话，把「治病」改成「预判」——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
-                  "chars": 991
+                  "chars": 1008
                 }
               ]
             },
@@ -1697,14 +1697,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/03-jing-shi-ye/outputs/prompt-jing-shi-ye.md",
                   "title": "痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单 · 提示词",
                   "description": null,
-                  "chars": 1249
+                  "chars": 1270
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/03-jing-shi-ye/outputs/skill-jing-shi-ye.md",
                   "title": "痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单",
                   "description": "痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
-                  "chars": 1139
+                  "chars": 1156
                 }
               ]
             },
@@ -1717,14 +1717,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/04-baihe-huhuo/outputs/prompt-baihe-huhuo.md",
                   "title": "少见病不是罕见病，是必须先排除才敢下诊断的病 · 提示词",
                   "description": null,
-                  "chars": 1054
+                  "chars": 1075
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/04-baihe-huhuo/outputs/skill-baihe-huhuo.md",
                   "title": "少见病不是罕见病，是必须先排除才敢下诊断的病",
                   "description": "少见病不是罕见病，是必须先排除才敢下诊断的病——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
-                  "chars": 947
+                  "chars": 964
                 }
               ]
             },
@@ -1737,14 +1737,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/05-nueb-zhongfeng/outputs/prompt-nueb-zhongfeng.md",
                   "title": "疟的节律与中风的痹阻：两篇「判据极短」的病 · 提示词",
                   "description": null,
-                  "chars": 1113
+                  "chars": 1134
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/05-nueb-zhongfeng/outputs/skill-nueb-zhongfeng.md",
                   "title": "疟的节律与中风的痹阻：两篇「判据极短」的病",
                   "description": "疟的节律与中风的痹阻：两篇「判据极短」的病——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
-                  "chars": 1010
+                  "chars": 1027
                 }
               ]
             },
@@ -1757,14 +1757,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/06-pibai-xulao/outputs/prompt-pibai-xulao.md",
                   "title": "血痹虚劳：虚损不是一种病，是五个深度 · 提示词",
                   "description": null,
-                  "chars": 1020
+                  "chars": 1041
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/06-pibai-xulao/outputs/skill-pibai-xulao.md",
                   "title": "血痹虚劳：虚损不是一种病，是五个深度",
                   "description": "血痹虚劳：虚损不是一种病，是五个深度——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
-                  "chars": 917
+                  "chars": 934
                 }
               ]
             },
@@ -1777,14 +1777,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/07-tanyin-kesou/outputs/prompt-tanyin-kesou.md",
                   "title": "痰饮咳嗽：水液代谢的失效 · 提示词",
                   "description": null,
-                  "chars": 1068
+                  "chars": 1089
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/07-tanyin-kesou/outputs/skill-tanyin-kesou.md",
                   "title": "痰饮咳嗽：水液代谢的失效",
                   "description": "痰饮咳嗽：水液代谢的失效——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
-                  "chars": 972
+                  "chars": 989
                 }
               ]
             },
@@ -1797,14 +1797,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/08-xiaoke-linbing/outputs/prompt-xiaoke-linbing.md",
                   "title": "消渴与淋病：把「喝进去的」与「排出来的」对上账 · 提示词",
                   "description": null,
-                  "chars": 1035
+                  "chars": 1056
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/08-xiaoke-linbing/outputs/skill-xiaoke-linbing.md",
                   "title": "消渴与淋病：把「喝进去的」与「排出来的」对上账",
                   "description": "消渴与淋病：把「喝进去的」与「排出来的」对上账——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
-                  "chars": 930
+                  "chars": 947
                 }
               ]
             },
@@ -1817,14 +1817,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/09-furen-sanpian/outputs/prompt-furen-sanpian.md",
                   "title": "妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段 · 提示词",
                   "description": null,
-                  "chars": 1197
+                  "chars": 1218
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/09-furen-sanpian/outputs/skill-furen-sanpian.md",
                   "title": "妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段",
                   "description": "妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
-                  "chars": 1089
+                  "chars": 1106
                 }
               ]
             },
@@ -1837,14 +1837,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/10-zabing-peiwu/outputs/prompt-zabing-peiwu.md",
                   "title": "174 个方里，只有 165 个能算配伍 · 提示词",
                   "description": null,
-                  "chars": 1036
+                  "chars": 1058
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/10-zabing-peiwu/outputs/skill-zabing-peiwu.md",
                   "title": "174 个方里，只有 165 个能算配伍",
                   "description": "174 个方里，只有 165 个能算配伍——按「先讲清口径：174 不是统计总体 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 934
+                  "chars": 952
                 }
               ]
             },
@@ -1857,14 +1857,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/11-pian7-feiwei-feiyong/outputs/prompt-pian7-feiwei-feiyong.md",
                   "title": "肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实 · 提示词",
                   "description": null,
-                  "chars": 988
+                  "chars": 1010
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/11-pian7-feiwei-feiyong/outputs/skill-pian7-feiwei-feiyong.md",
                   "title": "肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实",
                   "description": "肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实——按「规模与来源：15 条 · 10 方 · 1643 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 888
+                  "chars": 906
                 }
               ]
             },
@@ -1877,14 +1877,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/12-pian8-bentun/outputs/prompt-pian8-bentun.md",
                   "title": "同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开 · 提示词",
                   "description": null,
-                  "chars": 910
+                  "chars": 932
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/12-pian8-bentun/outputs/skill-pian8-bentun.md",
                   "title": "同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开",
                   "description": "同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开——按「规模与来源：4 条 · 3 方 · 379 字，全书最短 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 797
+                  "chars": 815
                 }
               ]
             },
@@ -1897,14 +1897,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/13-pian9-xiongbi/outputs/prompt-pian9-xiongbi.md",
                   "title": "胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的 · 提示词",
                   "description": null,
-                  "chars": 968
+                  "chars": 990
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/13-pian9-xiongbi/outputs/skill-pian9-xiongbi.md",
                   "title": "胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的",
                   "description": "胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的——按「规模与来源：9 条 · 9 方 · 794 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 856
+                  "chars": 874
                 }
               ]
             },
@@ -1917,14 +1917,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/14-pian10-fuman-shanjia/outputs/prompt-pian10-fuman-shanjia.md",
                   "title": "腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开 · 提示词",
                   "description": null,
-                  "chars": 1060
+                  "chars": 1082
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/14-pian10-fuman-shanjia/outputs/skill-pian10-fuman-shanjia.md",
                   "title": "腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开",
                   "description": "腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开——按「规模与来源：26 条 · 13 方 · 1758 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 954
+                  "chars": 972
                 }
               ]
             },
@@ -1937,14 +1937,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/15-pian11-zangfu-jiju/outputs/prompt-pian11-zangfu-jiju.md",
                   "title": "二十条只出三方，这一篇交付的是五脏定位表而不是方剂 · 提示词",
                   "description": null,
-                  "chars": 906
+                  "chars": 928
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/15-pian11-zangfu-jiju/outputs/skill-pian11-zangfu-jiju.md",
                   "title": "二十条只出三方，这一篇交付的是五脏定位表而不是方剂",
                   "description": "二十条只出三方，这一篇交付的是五脏定位表而不是方剂——按「规模与来源：20 条 · 3 方 · 1015 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 802
+                  "chars": 820
                 }
               ]
             },
@@ -1957,14 +1957,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/16-pian14-shuiqi/outputs/prompt-pian14-shuiqi.md",
                   "title": "全书最长的一篇水气，用四套分类切同一批病而不互相替代 · 提示词",
                   "description": null,
-                  "chars": 976
+                  "chars": 998
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/16-pian14-shuiqi/outputs/skill-pian14-shuiqi.md",
                   "title": "全书最长的一篇水气，用四套分类切同一批病而不互相替代",
                   "description": "全书最长的一篇水气，用四套分类切同一批病而不互相替代——按「规模与来源：32 条 · 9 方 · 2617 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 866
+                  "chars": 884
                 }
               ]
             },
@@ -1977,14 +1977,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/17-pian15-huangdan/outputs/prompt-pian15-huangdan.md",
                   "title": "黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话 · 提示词",
                   "description": null,
-                  "chars": 1022
+                  "chars": 1044
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/17-pian15-huangdan/outputs/skill-pian15-huangdan.md",
                   "title": "黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话",
                   "description": "黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话——按「规模与来源：22 条 · 6 方 · 1208 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 912
+                  "chars": 930
                 }
               ]
             },
@@ -1997,14 +1997,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/18-pian16-jingji-tunv/outputs/prompt-pian16-jingji-tunv.md",
                   "title": "十七条里十条在辨「这是不是血的问题」，方只留给后六条 · 提示词",
                   "description": null,
-                  "chars": 921
+                  "chars": 943
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/18-pian16-jingji-tunv/outputs/skill-pian16-jingji-tunv.md",
                   "title": "十七条里十条在辨「这是不是血的问题」，方只留给后六条",
                   "description": "十七条里十条在辨「这是不是血的问题」，方只留给后六条——按「规模与来源：17 条 · 5 方 · 674 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 816
+                  "chars": 834
                 }
               ]
             },
@@ -2017,14 +2017,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/19-pian17-outu-yueli/outputs/prompt-pian17-outu-yueli.md",
                   "title": "四十七条切成呕哕与下利两半，两半的节奏完全不同 · 提示词",
                   "description": null,
-                  "chars": 938
+                  "chars": 960
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/19-pian17-outu-yueli/outputs/skill-pian17-outu-yueli.md",
                   "title": "四十七条切成呕哕与下利两半，两半的节奏完全不同",
                   "description": "四十七条切成呕哕与下利两半，两半的节奏完全不同——按「规模与来源：47 条 · 23 方 · 2456 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 835
+                  "chars": 853
                 }
               ]
             },
@@ -2037,14 +2037,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/20-pian18-chuangyong/outputs/prompt-pian18-chuangyong.md",
                   "title": "八条里出现六个方名，而「方数」只算三个——三层差在哪里 · 提示词",
                   "description": null,
-                  "chars": 931
+                  "chars": 953
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/20-pian18-chuangyong/outputs/skill-pian18-chuangyong.md",
                   "title": "八条里出现六个方名，而「方数」只算三个——三层差在哪里",
                   "description": "八条里出现六个方名，而「方数」只算三个——三层差在哪里——按「规模与来源：8 条 · 3 方 · 622 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 824
+                  "chars": 842
                 }
               ]
             },
@@ -2057,14 +2057,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/21-pian19-fujue-shanchong/outputs/prompt-pian19-fujue-shanchong.md",
                   "title": "八个互不相关的小病串成一篇，每个病自带一条治法 · 提示词",
                   "description": null,
-                  "chars": 907
+                  "chars": 929
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/21-pian19-fujue-shanchong/outputs/skill-pian19-fujue-shanchong.md",
                   "title": "八个互不相关的小病串成一篇，每个病自带一条治法",
                   "description": "八个互不相关的小病串成一篇，每个病自带一条治法——按「规模与来源：8 条 · 5 方 · 519 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
-                  "chars": 809
+                  "chars": 827
                 }
               ]
             },
@@ -2077,14 +2077,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/22-pian23-zaliaofang/outputs/prompt-pian23-zaliaofang.md",
                   "title": "底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条 · 提示词",
                   "description": null,
-                  "chars": 959
+                  "chars": 981
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/22-pian23-zaliaofang/outputs/skill-pian23-zaliaofang.md",
                   "title": "底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条",
                   "description": "底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条——按「规模与来源：1 条 · 0 方 · 1566 字 → 段级核对表 → 判据分层：附篇没有判据层，只有「场景层」 → 读法与引用动作」走一遍本章判据",
-                  "chars": 849
+                  "chars": 867
                 }
               ]
             },
@@ -2097,14 +2097,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/23-pian24-qinshou-jinji/outputs/prompt-pian24-qinshou-jinji.md",
                   "title": "一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表 · 提示词",
                   "description": null,
-                  "chars": 925
+                  "chars": 947
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/23-pian24-qinshou-jinji/outputs/skill-pian24-qinshou-jinji.md",
                   "title": "一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表",
                   "description": "一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表——按「规模与来源：1 条 · 0 方 · 2357 字 → 段级核对表 → 判据分层：附篇只有「三栏」，没有判据层 → 读法与引用动作」走一遍本章判据",
-                  "chars": 812
+                  "chars": 830
                 }
               ]
             },
@@ -2117,14 +2117,14 @@
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/24-pian25-guoshi-jinji/outputs/prompt-pian25-guoshi-jinji.md",
                   "title": "本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着 · 提示词",
                   "description": null,
-                  "chars": 915
+                  "chars": 937
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/08-jingui-yaolue/chapters/24-pian25-guoshi-jinji/outputs/skill-pian25-guoshi-jinji.md",
                   "title": "本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着",
                   "description": "本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着——按「规模与来源：1 条 · 0 方 · 1726 字 → 段级核对表 → 判据分层：附篇只有「三栏 + 一个兜底」 → 读法与引用动作」走一遍本章判据",
-                  "chars": 809
+                  "chars": 827
                 }
               ]
             }
@@ -45574,14 +45574,14 @@
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/prompt-shechuanchuang.md",
                   "title": "蛇串疮：皮疹是过程，疼痛才是结局 · 提示词",
                   "description": null,
-                  "chars": 981
+                  "chars": 1002
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/outputs/skill-shechuanchuang.md",
                   "title": "蛇串疮：皮疹是过程，疼痛才是结局",
                   "description": "蛇串疮：皮疹是过程，疼痛才是结局——按「三个词把病位钉在经络上 → 时间轴：病性在三段里换了三次 → 三证的判据，摊开对照 → 外治的分寸，全在「破没破」」走一遍本章判据",
-                  "chars": 877
+                  "chars": 894
                 }
               ]
             },
@@ -45594,14 +45594,14 @@
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/02-shichuang/outputs/prompt-shichuang.md",
                   "title": "湿疮：辨证辨得再准，剂型用错也白搭 · 提示词",
                   "description": null,
-                  "chars": 995
+                  "chars": 1016
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/02-shichuang/outputs/skill-shichuang.md",
                   "title": "湿疮：辨证辨得再准，剂型用错也白搭",
                   "description": "湿疮：辨证辨得再准，剂型用错也白搭——按「多形性：一个病有四张脸 → 分期的判据不是时间，是「出不出水」 → 三证与「脾」的位置 → 外治的剂型阶梯」走一遍本章判据",
-                  "chars": 885
+                  "chars": 902
                 }
               ]
             },
@@ -45614,14 +45614,14 @@
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/outputs/prompt-yinzhen.md",
                   "title": "瘾疹：几小时就消失的皮疹，说明战场不在皮肤上 · 提示词",
                   "description": null,
-                  "chars": 934
+                  "chars": 955
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/outputs/skill-yinzhen.md",
                   "title": "瘾疹：几小时就消失的皮疹，说明战场不在皮肤上",
                   "description": "瘾疹：几小时就消失的皮疹，说明战场不在皮肤上——按「三个特征合起来，就是「风」的定义 → 寒热虚实：四个证，四条判据 → 6 周这条线，把问题换了一次 → 外治与针灸：位置对了才有用」走一遍本章判据",
-                  "chars": 817
+                  "chars": 834
                 }
               ]
             },
@@ -45634,14 +45634,14 @@
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/outputs/prompt-baipi.md",
                   "title": "白疕：越用力去治的那块皮，长得越厚 · 提示词",
                   "description": null,
-                  "chars": 929
+                  "chars": 950
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/outputs/skill-baipi.md",
                   "title": "白疕：越用力去治的那块皮，长得越厚",
                   "description": "白疕：越用力去治的那块皮，长得越厚——按「三个体征：把望诊变成可复核的观察 → 血热、血燥、血瘀：一条线的三段 → 外治：这一章最需要克制的地方 → 四个类型，四种层级」走一遍本章判据",
-                  "chars": 815
+                  "chars": 832
                 }
               ]
             },
@@ -45654,14 +45654,14 @@
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/outputs/prompt-youfeng.md",
                   "title": "油风：先确认毛囊还在，再谈补肝肾 · 提示词",
                   "description": null,
-                  "chars": 935
+                  "chars": 956
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/outputs/skill-youfeng.md",
                   "title": "油风：先确认毛囊还在，再谈补肝肾",
                   "description": "油风：先确认毛囊还在，再谈补肝肾——按「望诊的三句话，决定这个病能不能治 → 三证：一个病、三种时相、三种体质 → 外治：梅花针的分寸在哪里 → 会伪装成斑秃的五个病」走一遍本章判据",
-                  "chars": 824
+                  "chars": 841
                 }
               ]
             },
@@ -45674,14 +45674,14 @@
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/06-fenci/outputs/prompt-fenci.md",
                   "title": "粉刺：会不会留疤，多半取决于谁在挤它 · 提示词",
                   "description": null,
-                  "chars": 959
+                  "chars": 980
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/06-fenci/outputs/skill-fenci.md",
                   "title": "粉刺：会不会留疤，多半取决于谁在挤它",
                   "description": "粉刺：会不会留疤，多半取决于谁在挤它——按「皮损的形态就是病的深浅 → 挤：两种结局，一个动作 → 外治：三样东西，三种适应证 → 内治：苦寒是一条有尽头的路」走一遍本章判据",
-                  "chars": 844
+                  "chars": 861
                 }
               ]
             },
@@ -45694,14 +45694,14 @@
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/07-jiuzhabi/outputs/prompt-jiuzhabi.md",
                   "title": "酒齄鼻：一张遇热就红的脸，先改环境，再改方子 · 提示词",
                   "description": null,
-                  "chars": 982
+                  "chars": 1003
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/07-jiuzhabi/outputs/skill-jiuzhabi.md",
                   "title": "酒齄鼻：一张遇热就红的脸，先改环境，再改方子",
                   "description": "酒齄鼻：一张遇热就红的脸，先改环境，再改方子——按「「红」有两种性质，这是分期的关键 → 三证：热、毒、瘀 → 诱因：这一章最有效的一节 → 外治：温和是唯一的原则」走一遍本章判据",
-                  "chars": 866
+                  "chars": 883
                 }
               ]
             },
@@ -45714,14 +45714,14 @@
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/08-yaodu-jiechuang/outputs/prompt-yaodu-jiechuang.md",
                   "title": "药毒与疥疮：这两件事的第一步处置，都不是开方 · 提示词",
                   "description": null,
-                  "chars": 990
+                  "chars": 1011
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/08-yaodu-jiechuang/outputs/skill-yaodu-jiechuang.md",
                   "title": "药毒与疥疮：这两件事的第一步处置，都不是开方",
                   "description": "药毒与疥疮：这两件事的第一步处置，都不是开方——按「为什么把这两个病放在一章 → 药毒：诊断靠病史，辨证靠深浅 → 重症药毒：四个信号，一个动作 → 疥疮：三个物证」走一遍本章判据",
-                  "chars": 881
+                  "chars": 898
                 }
               ]
             }
@@ -56765,7 +56765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1009
+      "chars": 1030
     },
     {
       "dept": "中医系",
@@ -56780,7 +56780,7 @@
       "name": "chengshu-zabing",
       "description": "《金匮要略》不是「杂病方书」，是一部 402 条的筛选器——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 902
+      "chars": 919
     },
     {
       "dept": "中医系",
@@ -56795,7 +56795,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1087
+      "chars": 1108
     },
     {
       "dept": "中医系",
@@ -56810,7 +56810,7 @@
       "name": "zangfu-chuanbian",
       "description": "十七句话，把「治病」改成「预判」——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 991
+      "chars": 1008
     },
     {
       "dept": "中医系",
@@ -56825,7 +56825,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1249
+      "chars": 1270
     },
     {
       "dept": "中医系",
@@ -56840,7 +56840,7 @@
       "name": "jing-shi-ye",
       "description": "痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1139
+      "chars": 1156
     },
     {
       "dept": "中医系",
@@ -56855,7 +56855,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1054
+      "chars": 1075
     },
     {
       "dept": "中医系",
@@ -56870,7 +56870,7 @@
       "name": "baihe-huhuo",
       "description": "少见病不是罕见病，是必须先排除才敢下诊断的病——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 947
+      "chars": 964
     },
     {
       "dept": "中医系",
@@ -56885,7 +56885,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1113
+      "chars": 1134
     },
     {
       "dept": "中医系",
@@ -56900,7 +56900,7 @@
       "name": "nueb-zhongfeng",
       "description": "疟的节律与中风的痹阻：两篇「判据极短」的病——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1010
+      "chars": 1027
     },
     {
       "dept": "中医系",
@@ -56915,7 +56915,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1020
+      "chars": 1041
     },
     {
       "dept": "中医系",
@@ -56930,7 +56930,7 @@
       "name": "pibai-xulao",
       "description": "血痹虚劳：虚损不是一种病，是五个深度——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 917
+      "chars": 934
     },
     {
       "dept": "中医系",
@@ -56945,7 +56945,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1068
+      "chars": 1089
     },
     {
       "dept": "中医系",
@@ -56960,7 +56960,7 @@
       "name": "tanyin-kesou",
       "description": "痰饮咳嗽：水液代谢的失效——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 972
+      "chars": 989
     },
     {
       "dept": "中医系",
@@ -56975,7 +56975,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1035
+      "chars": 1056
     },
     {
       "dept": "中医系",
@@ -56990,7 +56990,7 @@
       "name": "xiaoke-linbing",
       "description": "消渴与淋病：把「喝进去的」与「排出来的」对上账——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 930
+      "chars": 947
     },
     {
       "dept": "中医系",
@@ -57005,7 +57005,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1197
+      "chars": 1218
     },
     {
       "dept": "中医系",
@@ -57020,7 +57020,7 @@
       "name": "furen-sanpian",
       "description": "妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段——按「核心概念 → BUILD IT：从零实现 → 考核项 → 附：本篇原文全录（逐条，主见证）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1089
+      "chars": 1106
     },
     {
       "dept": "中医系",
@@ -57035,7 +57035,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1036
+      "chars": 1058
     },
     {
       "dept": "中医系",
@@ -57050,7 +57050,7 @@
       "name": "zabing-peiwu",
       "description": "174 个方里，只有 165 个能算配伍——按「先讲清口径：174 不是统计总体 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 934
+      "chars": 952
     },
     {
       "dept": "中医系",
@@ -57065,7 +57065,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 988
+      "chars": 1010
     },
     {
       "dept": "中医系",
@@ -57080,7 +57080,7 @@
       "name": "pian7-feiwei-feiyong",
       "description": "肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实——按「规模与来源：15 条 · 10 方 · 1643 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 888
+      "chars": 906
     },
     {
       "dept": "中医系",
@@ -57095,7 +57095,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 910
+      "chars": 932
     },
     {
       "dept": "中医系",
@@ -57110,7 +57110,7 @@
       "name": "pian8-bentun",
       "description": "同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开——按「规模与来源：4 条 · 3 方 · 379 字，全书最短 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 797
+      "chars": 815
     },
     {
       "dept": "中医系",
@@ -57125,7 +57125,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 968
+      "chars": 990
     },
     {
       "dept": "中医系",
@@ -57140,7 +57140,7 @@
       "name": "pian9-xiongbi",
       "description": "胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的——按「规模与来源：9 条 · 9 方 · 794 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 856
+      "chars": 874
     },
     {
       "dept": "中医系",
@@ -57155,7 +57155,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1060
+      "chars": 1082
     },
     {
       "dept": "中医系",
@@ -57170,7 +57170,7 @@
       "name": "pian10-fuman-shanjia",
       "description": "腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开——按「规模与来源：26 条 · 13 方 · 1758 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 954
+      "chars": 972
     },
     {
       "dept": "中医系",
@@ -57185,7 +57185,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 906
+      "chars": 928
     },
     {
       "dept": "中医系",
@@ -57200,7 +57200,7 @@
       "name": "pian11-zangfu-jiju",
       "description": "二十条只出三方，这一篇交付的是五脏定位表而不是方剂——按「规模与来源：20 条 · 3 方 · 1015 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 802
+      "chars": 820
     },
     {
       "dept": "中医系",
@@ -57215,7 +57215,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 976
+      "chars": 998
     },
     {
       "dept": "中医系",
@@ -57230,7 +57230,7 @@
       "name": "pian14-shuiqi",
       "description": "全书最长的一篇水气，用四套分类切同一批病而不互相替代——按「规模与来源：32 条 · 9 方 · 2617 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 866
+      "chars": 884
     },
     {
       "dept": "中医系",
@@ -57245,7 +57245,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1022
+      "chars": 1044
     },
     {
       "dept": "中医系",
@@ -57260,7 +57260,7 @@
       "name": "pian15-huangdan",
       "description": "黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话——按「规模与来源：22 条 · 6 方 · 1208 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 912
+      "chars": 930
     },
     {
       "dept": "中医系",
@@ -57275,7 +57275,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 921
+      "chars": 943
     },
     {
       "dept": "中医系",
@@ -57290,7 +57290,7 @@
       "name": "pian16-jingji-tunv",
       "description": "十七条里十条在辨「这是不是血的问题」，方只留给后六条——按「规模与来源：17 条 · 5 方 · 674 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 816
+      "chars": 834
     },
     {
       "dept": "中医系",
@@ -57305,7 +57305,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 938
+      "chars": 960
     },
     {
       "dept": "中医系",
@@ -57320,7 +57320,7 @@
       "name": "pian17-outu-yueli",
       "description": "四十七条切成呕哕与下利两半，两半的节奏完全不同——按「规模与来源：47 条 · 23 方 · 2456 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 835
+      "chars": 853
     },
     {
       "dept": "中医系",
@@ -57335,7 +57335,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 931
+      "chars": 953
     },
     {
       "dept": "中医系",
@@ -57350,7 +57350,7 @@
       "name": "pian18-chuangyong",
       "description": "八条里出现六个方名，而「方数」只算三个——三层差在哪里——按「规模与来源：8 条 · 3 方 · 622 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 824
+      "chars": 842
     },
     {
       "dept": "中医系",
@@ -57365,7 +57365,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 907
+      "chars": 929
     },
     {
       "dept": "中医系",
@@ -57380,7 +57380,7 @@
       "name": "pian19-fujue-shanchong",
       "description": "八个互不相关的小病串成一篇，每个病自带一条治法——按「规模与来源：8 条 · 5 方 · 519 字 → 条文与方证核对表 → 读法与引用动作 → 失效模式：四种错法，本篇各有具体入口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 809
+      "chars": 827
     },
     {
       "dept": "中医系",
@@ -57395,7 +57395,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 959
+      "chars": 981
     },
     {
       "dept": "中医系",
@@ -57410,7 +57410,7 @@
       "name": "pian23-zaliaofang",
       "description": "底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条——按「规模与来源：1 条 · 0 方 · 1566 字 → 段级核对表 → 判据分层：附篇没有判据层，只有「场景层」 → 读法与引用动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 849
+      "chars": 867
     },
     {
       "dept": "中医系",
@@ -57425,7 +57425,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 925
+      "chars": 947
     },
     {
       "dept": "中医系",
@@ -57440,7 +57440,7 @@
       "name": "pian24-qinshou-jinji",
       "description": "一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表——按「规模与来源：1 条 · 0 方 · 2357 字 → 段级核对表 → 判据分层：附篇只有「三栏」，没有判据层 → 读法与引用动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 812
+      "chars": 830
     },
     {
       "dept": "中医系",
@@ -57455,7 +57455,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 915
+      "chars": 937
     },
     {
       "dept": "中医系",
@@ -57470,7 +57470,7 @@
       "name": "pian25-guoshi-jinji",
       "description": "本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着——按「规模与来源：1 条 · 0 方 · 1726 字 → 段级核对表 → 判据分层：附篇只有「三栏 + 一个兜底」 → 读法与引用动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 809
+      "chars": 827
     },
     {
       "dept": "中医系",
@@ -109745,7 +109745,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 981
+      "chars": 1002
     },
     {
       "dept": "五官口腔系",
@@ -109760,7 +109760,7 @@
       "name": "shechuanchuang",
       "description": "蛇串疮：皮疹是过程，疼痛才是结局——按「三个词把病位钉在经络上 → 时间轴：病性在三段里换了三次 → 三证的判据，摊开对照 → 外治的分寸，全在「破没破」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 877
+      "chars": 894
     },
     {
       "dept": "五官口腔系",
@@ -109775,7 +109775,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 995
+      "chars": 1016
     },
     {
       "dept": "五官口腔系",
@@ -109790,7 +109790,7 @@
       "name": "shichuang",
       "description": "湿疮：辨证辨得再准，剂型用错也白搭——按「多形性：一个病有四张脸 → 分期的判据不是时间，是「出不出水」 → 三证与「脾」的位置 → 外治的剂型阶梯」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 885
+      "chars": 902
     },
     {
       "dept": "五官口腔系",
@@ -109805,7 +109805,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 934
+      "chars": 955
     },
     {
       "dept": "五官口腔系",
@@ -109820,7 +109820,7 @@
       "name": "yinzhen",
       "description": "瘾疹：几小时就消失的皮疹，说明战场不在皮肤上——按「三个特征合起来，就是「风」的定义 → 寒热虚实：四个证，四条判据 → 6 周这条线，把问题换了一次 → 外治与针灸：位置对了才有用」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 817
+      "chars": 834
     },
     {
       "dept": "五官口腔系",
@@ -109835,7 +109835,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 929
+      "chars": 950
     },
     {
       "dept": "五官口腔系",
@@ -109850,7 +109850,7 @@
       "name": "baipi",
       "description": "白疕：越用力去治的那块皮，长得越厚——按「三个体征：把望诊变成可复核的观察 → 血热、血燥、血瘀：一条线的三段 → 外治：这一章最需要克制的地方 → 四个类型，四种层级」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 815
+      "chars": 832
     },
     {
       "dept": "五官口腔系",
@@ -109865,7 +109865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 935
+      "chars": 956
     },
     {
       "dept": "五官口腔系",
@@ -109880,7 +109880,7 @@
       "name": "youfeng",
       "description": "油风：先确认毛囊还在，再谈补肝肾——按「望诊的三句话，决定这个病能不能治 → 三证：一个病、三种时相、三种体质 → 外治：梅花针的分寸在哪里 → 会伪装成斑秃的五个病」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 824
+      "chars": 841
     },
     {
       "dept": "五官口腔系",
@@ -109895,7 +109895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 959
+      "chars": 980
     },
     {
       "dept": "五官口腔系",
@@ -109910,7 +109910,7 @@
       "name": "fenci",
       "description": "粉刺：会不会留疤，多半取决于谁在挤它——按「皮损的形态就是病的深浅 → 挤：两种结局，一个动作 → 外治：三样东西，三种适应证 → 内治：苦寒是一条有尽头的路」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 844
+      "chars": 861
     },
     {
       "dept": "五官口腔系",
@@ -109925,7 +109925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 982
+      "chars": 1003
     },
     {
       "dept": "五官口腔系",
@@ -109940,7 +109940,7 @@
       "name": "jiuzhabi",
       "description": "酒齄鼻：一张遇热就红的脸，先改环境，再改方子——按「「红」有两种性质，这是分期的关键 → 三证：热、毒、瘀 → 诱因：这一章最有效的一节 → 外治：温和是唯一的原则」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 866
+      "chars": 883
     },
     {
       "dept": "五官口腔系",
@@ -109955,7 +109955,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 990
+      "chars": 1011
     },
     {
       "dept": "五官口腔系",
@@ -109970,7 +109970,7 @@
       "name": "yaodu-jiechuang",
       "description": "药毒与疥疮：这两件事的第一步处置，都不是开方——按「为什么把这两个病放在一章 → 药毒：诊断靠病史，辨证靠深浅 → 重症药毒：四个信号，一个动作 → 疥疮：三个物证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 881
+      "chars": 898
     },
     {
       "dept": "五官口腔系",

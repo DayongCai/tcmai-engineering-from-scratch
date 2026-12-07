@@ -3374,7 +3374,7 @@
       "n": 1,
       "slug": "chengshu-zabing",
       "title": "第 1 章 · 《金匮要略》不是「杂病方书」，是一部 402 条的筛选器",
-      "hanzi": 2961,
+      "hanzi": 2978,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/01-chengshu-zabing/code/main.js",
@@ -3423,7 +3423,7 @@
       "n": 2,
       "slug": "zangfu-chuanbian",
       "title": "第 2 章 · 十七句话，把「治病」改成「预判」",
-      "hanzi": 4980,
+      "hanzi": 4997,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/02-zangfu-chuanbian/code/main.js",
@@ -3472,7 +3472,7 @@
       "n": 3,
       "slug": "jing-shi-ye",
       "title": "第 3 章 · 痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单",
-      "hanzi": 5031,
+      "hanzi": 5048,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/03-jing-shi-ye/code/main.js",
@@ -3521,7 +3521,7 @@
       "n": 4,
       "slug": "baihe-huhuo",
       "title": "第 4 章 · 少见病不是罕见病，是必须先排除才敢下诊断的病",
-      "hanzi": 5254,
+      "hanzi": 5271,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/04-baihe-huhuo/code/main.js",
@@ -3570,7 +3570,7 @@
       "n": 5,
       "slug": "nueb-zhongfeng",
       "title": "第 5 章 · 疟的节律与中风的痹阻：两篇「判据极短」的病",
-      "hanzi": 5666,
+      "hanzi": 5683,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/05-nueb-zhongfeng/code/main.js",
@@ -3619,7 +3619,7 @@
       "n": 6,
       "slug": "pibai-xulao",
       "title": "第 6 章 · 血痹虚劳：虚损不是一种病，是五个深度",
-      "hanzi": 4788,
+      "hanzi": 4805,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/06-pibai-xulao/code/main.js",
@@ -3668,7 +3668,7 @@
       "n": 7,
       "slug": "tanyin-kesou",
       "title": "第 7 章 · 痰饮咳嗽：水液代谢的失效",
-      "hanzi": 5084,
+      "hanzi": 5101,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/07-tanyin-kesou/code/main.js",
@@ -3717,7 +3717,7 @@
       "n": 8,
       "slug": "xiaoke-linbing",
       "title": "第 8 章 · 消渴与淋病：把「喝进去的」与「排出来的」对上账",
-      "hanzi": 4182,
+      "hanzi": 4199,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/08-xiaoke-linbing/code/main.js",
@@ -3766,7 +3766,7 @@
       "n": 9,
       "slug": "furen-sanpian",
       "title": "第 9 章 · 妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段",
-      "hanzi": 6894,
+      "hanzi": 6911,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/09-furen-sanpian/code/main.js",
@@ -3815,7 +3815,7 @@
       "n": 10,
       "slug": "zabing-peiwu",
       "title": "第 10 章 · 174 个方里，只有 165 个能算配伍",
-      "hanzi": 5198,
+      "hanzi": 5215,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/10-zabing-peiwu/code/main.js",
@@ -3864,7 +3864,7 @@
       "n": 11,
       "slug": "pian7-feiwei-feiyong",
       "title": "第 11 章 · 肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实",
-      "hanzi": 4417,
+      "hanzi": 4434,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/11-pian7-feiwei-feiyong/code/main.js",
@@ -3913,7 +3913,7 @@
       "n": 12,
       "slug": "pian8-bentun",
       "title": "第 12 章 · 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开",
-      "hanzi": 3400,
+      "hanzi": 3417,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/12-pian8-bentun/code/main.js",
@@ -3962,7 +3962,7 @@
       "n": 13,
       "slug": "pian9-xiongbi",
       "title": "第 13 章 · 胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的",
-      "hanzi": 3714,
+      "hanzi": 3731,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/13-pian9-xiongbi/code/main.js",
@@ -4011,7 +4011,7 @@
       "n": 14,
       "slug": "pian10-fuman-shanjia",
       "title": "第 14 章 · 腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开",
-      "hanzi": 4537,
+      "hanzi": 4554,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/14-pian10-fuman-shanjia/code/main.js",
@@ -4060,7 +4060,7 @@
       "n": 15,
       "slug": "pian11-zangfu-jiju",
       "title": "第 15 章 · 二十条只出三方，这一篇交付的是五脏定位表而不是方剂",
-      "hanzi": 4205,
+      "hanzi": 4222,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/15-pian11-zangfu-jiju/code/main.js",
@@ -4109,7 +4109,7 @@
       "n": 16,
       "slug": "pian14-shuiqi",
       "title": "第 16 章 · 全书最长的一篇水气，用四套分类切同一批病而不互相替代",
-      "hanzi": 5661,
+      "hanzi": 5678,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/16-pian14-shuiqi/code/main.js",
@@ -4158,7 +4158,7 @@
       "n": 17,
       "slug": "pian15-huangdan",
       "title": "第 17 章 · 黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话",
-      "hanzi": 4174,
+      "hanzi": 4191,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/17-pian15-huangdan/code/main.js",
@@ -4207,7 +4207,7 @@
       "n": 18,
       "slug": "pian16-jingji-tunv",
       "title": "第 18 章 · 十七条里十条在辨「这是不是血的问题」，方只留给后六条",
-      "hanzi": 3844,
+      "hanzi": 3861,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/18-pian16-jingji-tunv/code/main.js",
@@ -4256,7 +4256,7 @@
       "n": 19,
       "slug": "pian17-outu-yueli",
       "title": "第 19 章 · 四十七条切成呕哕与下利两半，两半的节奏完全不同",
-      "hanzi": 5500,
+      "hanzi": 5517,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/19-pian17-outu-yueli/code/main.js",
@@ -4305,7 +4305,7 @@
       "n": 20,
       "slug": "pian18-chuangyong",
       "title": "第 20 章 · 八条里出现六个方名，而「方数」只算三个——三层差在哪里",
-      "hanzi": 3698,
+      "hanzi": 3715,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/20-pian18-chuangyong/code/main.js",
@@ -4354,7 +4354,7 @@
       "n": 21,
       "slug": "pian19-fujue-shanchong",
       "title": "第 21 章 · 八个互不相关的小病串成一篇，每个病自带一条治法",
-      "hanzi": 3589,
+      "hanzi": 3606,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/21-pian19-fujue-shanchong/code/main.js",
@@ -4403,7 +4403,7 @@
       "n": 22,
       "slug": "pian23-zaliaofang",
       "title": "第 22 章 · 底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条",
-      "hanzi": 4560,
+      "hanzi": 4577,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/22-pian23-zaliaofang/code/main.js",
@@ -4452,7 +4452,7 @@
       "n": 23,
       "slug": "pian24-qinshou-jinji",
       "title": "第 23 章 · 一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表",
-      "hanzi": 4998,
+      "hanzi": 5015,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/23-pian24-qinshou-jinji/code/main.js",
@@ -4501,7 +4501,7 @@
       "n": 24,
       "slug": "pian25-guoshi-jinji",
       "title": "第 24 章 · 本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着",
-      "hanzi": 4456,
+      "hanzi": 4473,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/08-jingui-yaolue/chapters/24-pian25-guoshi-jinji/code/main.js",
@@ -89964,7 +89964,7 @@
       "n": 1,
       "slug": "shechuanchuang",
       "title": "第 1 章 · 蛇串疮：皮疹是过程，疼痛才是结局",
-      "hanzi": 3289,
+      "hanzi": 3306,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/01-shechuanchuang/code/main.js",
@@ -90013,7 +90013,7 @@
       "n": 2,
       "slug": "shichuang",
       "title": "第 2 章 · 湿疮：辨证辨得再准，剂型用错也白搭",
-      "hanzi": 3423,
+      "hanzi": 3440,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/02-shichuang/code/main.js",
@@ -90062,7 +90062,7 @@
       "n": 3,
       "slug": "yinzhen",
       "title": "第 3 章 · 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上",
-      "hanzi": 3312,
+      "hanzi": 3329,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/code/main.js",
@@ -90111,7 +90111,7 @@
       "n": 4,
       "slug": "baipi",
       "title": "第 4 章 · 白疕：越用力去治的那块皮，长得越厚",
-      "hanzi": 3505,
+      "hanzi": 3522,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/code/main.js",
@@ -90160,7 +90160,7 @@
       "n": 5,
       "slug": "youfeng",
       "title": "第 5 章 · 油风：先确认毛囊还在，再谈补肝肾",
-      "hanzi": 3735,
+      "hanzi": 3752,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/code/main.js",
@@ -90209,7 +90209,7 @@
       "n": 6,
       "slug": "fenci",
       "title": "第 6 章 · 粉刺：会不会留疤，多半取决于谁在挤它",
-      "hanzi": 3758,
+      "hanzi": 3775,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/06-fenci/code/main.js",
@@ -90258,7 +90258,7 @@
       "n": 7,
       "slug": "jiuzhabi",
       "title": "第 7 章 · 酒齄鼻：一张遇热就红的脸，先改环境，再改方子",
-      "hanzi": 3629,
+      "hanzi": 3646,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/07-jiuzhabi/code/main.js",
@@ -90307,7 +90307,7 @@
       "n": 8,
       "slug": "yaodu-jiechuang",
       "title": "第 8 章 · 药毒与疥疮：这两件事的第一步处置，都不是开方",
-      "hanzi": 4170,
+      "hanzi": 4187,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/08-yaodu-jiechuang/code/main.js",

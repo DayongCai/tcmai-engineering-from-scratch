@@ -1,6 +1,6 @@
 {
   "subject": "08-wuguan/15-zhongyi-meirong-pifu",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,82 +10,98 @@
   "chapters": [
     {
       "chapter": "01-shechuanchuang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3289,
-      "citation": ""
+      "chars": 3306,
+      "citation": "教材·第1章（章题与教材逐字一致）"
     },
     {
       "chapter": "02-shichuang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3423,
-      "citation": ""
+      "chars": 3440,
+      "citation": "教材·第2章（章题与教材逐字一致）"
     },
     {
       "chapter": "03-yinzhen",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3312,
-      "citation": ""
+      "chars": 3329,
+      "citation": "教材·第3章（章题与教材逐字一致）"
     },
     {
       "chapter": "04-baipi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3505,
-      "citation": ""
+      "chars": 3522,
+      "citation": "教材·第4章（章题与教材逐字一致）"
     },
     {
       "chapter": "05-youfeng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3735,
-      "citation": ""
+      "chars": 3752,
+      "citation": "教材·第5章（章题与教材逐字一致）"
     },
     {
       "chapter": "06-fenci",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3758,
-      "citation": ""
+      "chars": 3775,
+      "citation": "教材·第6章（章题与教材逐字一致）"
     },
     {
       "chapter": "07-jiuzhabi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3629,
-      "citation": ""
+      "chars": 3646,
+      "citation": "教材·第7章（章题与教材逐字一致）"
     },
     {
       "chapter": "08-yaodu-jiechuang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4170,
-      "citation": ""
+      "chars": 4187,
+      "citation": "教材·第8章（章题与教材逐字一致）"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-shechuanchuang",
-      "02-shichuang",
-      "03-yinzhen",
-      "04-baipi",
-      "05-youfeng",
-      "06-fenci",
-      "07-jiuzhabi",
-      "08-yaodu-jiechuang"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }
