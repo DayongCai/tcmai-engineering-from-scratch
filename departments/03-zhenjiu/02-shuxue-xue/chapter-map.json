@@ -16,7 +16,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2743,
-      "citation": "教材·第2章·2.1.1（腧穴的概念）、2.1.2（腧穴的分类）、2.2.1（命名方法）"
+      "citation": "教材·第2章·2.1.1（腧穴的概念）、2.1.2（腧穴的分类）、2.2.1（命名方法）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "02-gudu-fencun",
@@ -26,7 +27,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2910,
-      "citation": "教材·第2章·2.3.1（骨度分寸法）、2.3.2（体表解剖标志法）、2.3.3（手指同身寸法）、2.3.4（简便取穴法）"
+      "citation": "教材·第2章·2.3.1（骨度分寸法）、2.3.2（体表解剖标志法）、2.3.3（手指同身寸法）、2.3.4（简便取穴法）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "03-shou-san-yin",
@@ -38,7 +40,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2775,
-      "citation": "教材·第4章·4.3.1（手太阴肺经）、第8章·8.3.1（手少阴心经）、第12章·12.3.1（手厥阴心包经）"
+      "citation": "教材·第4章·4.3.1（手太阴肺经）、第8章·8.3.1（手少阴心经）、第12章·12.3.1（手厥阴心包经）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "04-shou-san-yang",
@@ -50,7 +53,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3195,
-      "citation": "教材·第5章·5.3.1（手阳明大肠经）、第9章·9.3.1（手太阳小肠经）、第13章·13.3.1（手少阳三焦经）"
+      "citation": "教材·第5章·5.3.1（手阳明大肠经）、第9章·9.3.1（手太阳小肠经）、第13章·13.3.1（手少阳三焦经）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "05-zu-san-yang",
@@ -71,7 +75,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3138,
-      "citation": "教材·第6章·6.3.1～6.3.3（足阳明胃经）、第10章·10.3.1～10.3.2（足太阳膀胱经）、第14章·14.3.1～14.3.2（足少阳胆经）"
+      "citation": "教材·第6章·6.3.1～6.3.3（足阳明胃经）、第10章·10.3.1～10.3.2（足太阳膀胱经）、第14章·14.3.1～14.3.2（足少阳胆经）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "06-zu-san-yin",
@@ -90,7 +95,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3041,
-      "citation": "教材·第7章·7.3.1（足太阴脾经）、第11章·11.3.1～11.3.2（足少阴肾经）、第15章·15.3.1（足厥阴肝经）"
+      "citation": "教材·第7章·7.3.1（足太阴脾经）、第11章·11.3.1～11.3.2（足少阴肾经）、第15章·15.3.1（足厥阴肝经）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "07-ren-du-xue",
@@ -100,7 +106,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2996,
-      "citation": "教材·第16章·16.2.2（督脉常用腧穴）、16.3.2（任脉常用腧穴）"
+      "citation": "教材·第16章·16.2.2（督脉常用腧穴）、16.3.2（任脉常用腧穴）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "08-jingwai-qixue",
@@ -110,7 +117,8 @@
       ],
       "noTextbookCounterpart": false,
       "chars": 3008,
-      "citation": "教材·第17章·17.1.1（头颈部奇穴）、17.2.1（躯干四肢部奇穴）"
+      "citation": "教材·第17章·17.1.1（头颈部奇穴）、17.2.1（躯干四肢部奇穴）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "09-teding-xue",
@@ -118,7 +126,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3649,
-      "citation": "教材·2.5.1（五输穴/原穴/络穴）、2.5.2（背俞穴与募穴）、2.5.3（八会穴/郄穴/下合穴/八脉交会穴/交会穴）"
+      "citation": "教材·2.5.1（五输穴/原穴/络穴）、2.5.2（背俞穴与募穴）、2.5.3（八会穴/郄穴/下合穴/八脉交会穴/交会穴）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "10-zhuzhi-guilv",
@@ -126,7 +135,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3122,
-      "citation": "教材·2.4.1（近治作用）、2.4.2（远治作用）、2.4.3（特殊作用）"
+      "citation": "教材·2.4.1（近治作用）、2.4.2（远治作用）、2.4.3（特殊作用）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "11-weixian-shendu",
@@ -134,7 +144,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3038,
-      "citation": "教材·4.3.1、6.3.1、8.3.1、10.3.1、12.3.1、14.3.1（各经重点穴的刺灸与安全红线）"
+      "citation": "教材·4.3.1、6.3.1、8.3.1、10.3.1、12.3.1、14.3.1（各经重点穴的刺灸与安全红线）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "12-dingwei-sanwei",
@@ -142,7 +153,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3512,
-      "citation": "教材·19.4.1（经络腧穴知识图谱与三维经络）、19.4.2（仿真针刺与AI取穴辅助）"
+      "citation": "教材·19.4.1（经络腧穴知识图谱与三维经络）、19.4.2（仿真针刺与AI取穴辅助）",
+      "sourceType": "chapter-header"
     }
   ],
   "coverage": {

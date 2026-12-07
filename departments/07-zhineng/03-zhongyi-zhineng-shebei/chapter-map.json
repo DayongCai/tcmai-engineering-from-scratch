@@ -1,6 +1,6 @@
 {
   "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,64 +10,109 @@
   "chapters": [
     {
       "chapter": "01-q1",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2942,
-      "citation": ""
+      "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-zhineng-yiqi"
     },
     {
       "chapter": "02-q2",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3398,
-      "citation": ""
+      "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-zhineng-yiqi"
     },
     {
       "chapter": "03-q3",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3164,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-zhineng-yiqi"
     },
     {
       "chapter": "04-q4",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3338,
-      "citation": ""
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-zhineng-yiqi"
     },
     {
       "chapter": "05-q5",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3216,
-      "citation": ""
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-zhineng-yiqi"
     },
     {
       "chapter": "06-q6",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2945,
-      "citation": ""
+      "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-zhineng-yiqi"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-q1",
-      "02-q2",
-      "03-q3",
-      "04-q4",
-      "05-q5",
-      "06-q6"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
     ],
+    "uncoveredTextbookChapters": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

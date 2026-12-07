@@ -16,7 +16,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8837,
-      "citation": "教材·第1章（1.1 研究内容、1.2 基本特征与内环境、1.3 调节、1.4 自动控制与学习要求，共 4 节 12 单元）。课程第 1 章与教材第 1 章一一对应。本章出现的每个数字都由 `code/main.js` 读 `standards/shengli/units.json` 现算，不手打、不估读。"
+      "citation": "教材·第1章（1.1 研究内容、1.2 基本特征与内环境、1.3 调节、1.4 自动控制与学习要求，共 4 节 12 单元）。课程第 1 章与教材第 1 章一一对应。本章出现的每个数字都由 `code/main.js` 读 `standards/shengli/units.json` 现算，不手打、不估读。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "02-xibao-jiben-gongneng",
@@ -26,7 +27,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8917,
-      "citation": "教材·第2章（2.1 膜结构与跨膜转运、2.2 跨膜信号转导、2.3 兴奋性与生物电、2.4 肌细胞收缩，共 4 节 12 单元）。课程第 2 章与教材第 2 章一一对应。本章所有数字由 `code/main.js` 读 `standards/shengli/units.json` 现算。"
+      "citation": "教材·第2章（2.1 膜结构与跨膜转运、2.2 跨膜信号转导、2.3 兴奋性与生物电、2.4 肌细胞收缩，共 4 节 12 单元）。课程第 2 章与教材第 2 章一一对应。本章所有数字由 `code/main.js` 读 `standards/shengli/units.json` 现算。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "03-xueye",
@@ -36,7 +38,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 10111,
-      "citation": "教材·第3章（3.1 组成与理化特性、3.2 血细胞、3.3 凝血与抗凝与纤维蛋白溶解、3.4 血型与输血，共 4 节 12 单元）。课程第 3 章与教材第 3 章一一对应。本章所有数字由 `code/main.js` 读 `standards/shengli/units.json` 现算。"
+      "citation": "教材·第3章（3.1 组成与理化特性、3.2 血细胞、3.3 凝血与抗凝与纤维蛋白溶解、3.4 血型与输血，共 4 节 12 单元）。课程第 3 章与教材第 3 章一一对应。本章所有数字由 `code/main.js` 读 `standards/shengli/units.json` 现算。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "04-xueye-xunhuan",
@@ -46,7 +49,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11899,
-      "citation": "教材·第4章（4.1 心脏的泵血功能 / 4.2 心肌细胞的生物电现象与生理特性 / 4.3 血管生理与心音心电图 / 4.4 心血管活动的调节与器官循环），全章 21,230 字、十二个知识单元。本章所有计数由 `standards/shengli/units.json` 现算，不手打、不估读。"
+      "citation": "教材·第4章（4.1 心脏的泵血功能 / 4.2 心肌细胞的生物电现象与生理特性 / 4.3 血管生理与心音心电图 / 4.4 心血管活动的调节与器官循环），全章 21,230 字、十二个知识单元。本章所有计数由 `standards/shengli/units.json` 现算，不手打、不估读。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "05-huxi",
@@ -56,7 +60,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11822,
-      "citation": "教材·第5章（5.1 肺通气 / 5.2 呼吸气体的交换 / 5.3 气体在血液中的运输 / 5.4 呼吸运动的调节），全章 20,789 字、十二个知识单元。本章所有计数由 `standards/shengli/units.json` 现算。"
+      "citation": "教材·第5章（5.1 肺通气 / 5.2 呼吸气体的交换 / 5.3 气体在血液中的运输 / 5.4 呼吸运动的调节），全章 20,789 字、十二个知识单元。本章所有计数由 `standards/shengli/units.json` 现算。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "06-xiaohua-xishou",
@@ -66,7 +71,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 13306,
-      "citation": "教材·第6章（6.1 概述 / 6.2 口腔内消化与胃内消化 / 6.3 小肠内消化与大肠内消化 / 6.4 吸收与消化活动的调节），全章 21,123 字、十二个知识单元。本章所有计数由 `standards/shengli/units.json` 现算。"
+      "citation": "教材·第6章（6.1 概述 / 6.2 口腔内消化与胃内消化 / 6.3 小肠内消化与大肠内消化 / 6.4 吸收与消化活动的调节），全章 21,123 字、十二个知识单元。本章所有计数由 `standards/shengli/units.json` 现算。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "07-nengliang-tiwen",
@@ -76,7 +82,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 10160,
-      "citation": "教材·第7章·7.1–7.4（能量的来源与利用、能量代谢的测定与影响因素、体温及其生理变动、产热与散热、体温调节、观察与记录口径）；本章的单元数、字数、视角与层级计数、数值核验结果，全部由 `standards/shengli/units.json` 现算，不手打、不估读。"
+      "citation": "教材·第7章·7.1–7.4（能量的来源与利用、能量代谢的测定与影响因素、体温及其生理变动、产热与散热、体温调节、观察与记录口径）；本章的单元数、字数、视角与层级计数、数值核验结果，全部由 `standards/shengli/units.json` 现算，不手打、不估读。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "08-shenzang-paixie",
@@ -86,7 +93,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 10152,
-      "citation": "教材·第8章·8.1–8.4（肾脏的结构与血流、滤过、重吸收与分泌、浓缩与稀释、尿生成调节、血浆清除率与排尿活动）；本章的单元数、字数、视角与层级计数、数值核验结果，全部由 `standards/shengli/units.json` 现算。"
+      "citation": "教材·第8章·8.1–8.4（肾脏的结构与血流、滤过、重吸收与分泌、浓缩与稀释、尿生成调节、血浆清除率与排尿活动）；本章的单元数、字数、视角与层级计数、数值核验结果，全部由 `standards/shengli/units.json` 现算。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "09-neifenmi",
@@ -96,7 +104,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9973,
-      "citation": "教材·第9章·9.1–9.4（激素的分类与作用特征与作用机制、下丘脑与腺垂体与神经垂体、甲状腺与甲状旁腺与肾上腺、胰岛与松果体与性腺）；本章的单元数、字数、视角与层级计数、数值核验结果，全部由 `standards/shengli/units.json` 现算。"
+      "citation": "教材·第9章·9.1–9.4（激素的分类与作用特征与作用机制、下丘脑与腺垂体与神经垂体、甲状腺与甲状旁腺与肾上腺、胰岛与松果体与性腺）；本章的单元数、字数、视角与层级计数、数值核验结果，全部由 `standards/shengli/units.json` 现算。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "10-shenjing-xitong",
@@ -106,7 +115,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9448,
-      "citation": "第10章 神经系统（**20,576 字**）"
+      "citation": "第10章 神经系统（**20,576 字**）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "11-ganjue-qiguan",
@@ -116,7 +126,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9414,
-      "citation": "第11章 感觉器官（**20,527 字**）"
+      "citation": "第11章 感觉器官（**20,527 字**）",
+      "sourceType": "chapter-header"
     }
   ],
   "coverage": {

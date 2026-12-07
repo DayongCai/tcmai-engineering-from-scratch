@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/27-huli-biye-sheji",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,7 +14,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2982,
-      "citation": ""
+      "citation": "教材·第huli-daolun#5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-biye"
     },
     {
       "chapter": "02-zhengju-chaxun",
@@ -22,7 +24,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3091,
-      "citation": ""
+      "citation": "教材·第huli-lunli-fagui#13、jiankang-pinggu#6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-biye"
     },
     {
       "chapter": "03-ganyu-shixian",
@@ -30,7 +34,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2985,
-      "citation": ""
+      "citation": "教材·第huli-lunli-fagui#5、huli-lunli-fagui#6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-biye"
     },
     {
       "chapter": "04-jieju-pingjia",
@@ -38,7 +44,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2954,
-      "citation": ""
+      "citation": "教材·第huli-guanli-xue#10、huli-guanli-xue#12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-biye"
     },
     {
       "chapter": "05-lunwen-dabian",
@@ -46,7 +54,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2984,
-      "citation": ""
+      "citation": "教材·第huli-guanli-xue#17、jiankang-pinggu#8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-biye"
     },
     {
       "chapter": "06-zhishi-yijiao",
@@ -54,7 +64,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2969,
-      "citation": ""
+      "citation": "教材·第huli-guanli-xue#14、huli-daolun#8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-biye"
     }
   ],
   "coverage": {

@@ -16,7 +16,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2978,
-      "citation": "教材·第1章（章题与教材逐字一致）"
+      "citation": "教材·第1章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "02-zangfu-chuanbian",
@@ -26,7 +27,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4997,
-      "citation": "教材·第2章（章题与教材逐字一致）"
+      "citation": "教材·第2章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "03-jing-shi-ye",
@@ -36,7 +38,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 5048,
-      "citation": "教材·第3章（章题与教材逐字一致）"
+      "citation": "教材·第3章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "04-baihe-huhuo",
@@ -46,7 +49,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 5271,
-      "citation": "教材·第4章（章题与教材逐字一致）"
+      "citation": "教材·第4章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "05-nueb-zhongfeng",
@@ -56,7 +60,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 5683,
-      "citation": "教材·第5章（章题与教材逐字一致）"
+      "citation": "教材·第5章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "06-pibai-xulao",
@@ -66,7 +71,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4805,
-      "citation": "教材·第6章（章题与教材逐字一致）"
+      "citation": "教材·第6章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "07-tanyin-kesou",
@@ -76,7 +82,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 5101,
-      "citation": "教材·第7章（章题与教材逐字一致）"
+      "citation": "教材·第7章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "08-xiaoke-linbing",
@@ -86,7 +93,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4199,
-      "citation": "教材·第8章（章题与教材逐字一致）"
+      "citation": "教材·第8章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "09-furen-sanpian",
@@ -96,7 +104,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6911,
-      "citation": "教材·第9章（章题与教材逐字一致）"
+      "citation": "教材·第9章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "10-zabing-peiwu",
@@ -106,7 +115,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 5215,
-      "citation": "教材·第10章（章题与教材逐字一致）"
+      "citation": "教材·第10章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "11-pian7-feiwei-feiyong",
@@ -116,7 +126,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4434,
-      "citation": "教材·第11章（章题与教材逐字一致）"
+      "citation": "教材·第11章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "12-pian8-bentun",
@@ -126,7 +137,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3417,
-      "citation": "教材·第12章（章题与教材逐字一致）"
+      "citation": "教材·第12章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "13-pian9-xiongbi",
@@ -136,7 +148,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3731,
-      "citation": "教材·第13章（章题与教材逐字一致）"
+      "citation": "教材·第13章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "14-pian10-fuman-shanjia",
@@ -146,7 +159,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4554,
-      "citation": "教材·第14章（章题与教材逐字一致）"
+      "citation": "教材·第14章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "15-pian11-zangfu-jiju",
@@ -156,7 +170,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4222,
-      "citation": "教材·第15章（章题与教材逐字一致）"
+      "citation": "教材·第15章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "16-pian14-shuiqi",
@@ -166,7 +181,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 5678,
-      "citation": "教材·第16章（章题与教材逐字一致）"
+      "citation": "教材·第16章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "17-pian15-huangdan",
@@ -176,7 +192,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4191,
-      "citation": "教材·第17章（章题与教材逐字一致）"
+      "citation": "教材·第17章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "18-pian16-jingji-tunv",
@@ -186,7 +203,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3861,
-      "citation": "教材·第18章（章题与教材逐字一致）"
+      "citation": "教材·第18章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "19-pian17-outu-yueli",
@@ -196,7 +214,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 5517,
-      "citation": "教材·第19章（章题与教材逐字一致）"
+      "citation": "教材·第19章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "20-pian18-chuangyong",
@@ -206,7 +225,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3715,
-      "citation": "教材·第20章（章题与教材逐字一致）"
+      "citation": "教材·第20章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "21-pian19-fujue-shanchong",
@@ -216,7 +236,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3606,
-      "citation": "教材·第21章（章题与教材逐字一致）"
+      "citation": "教材·第21章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "22-pian23-zaliaofang",
@@ -226,7 +247,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4577,
-      "citation": "教材·第22章（章题与教材逐字一致）"
+      "citation": "教材·第22章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "23-pian24-qinshou-jinji",
@@ -236,7 +258,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 5015,
-      "citation": "教材·第23章（章题与教材逐字一致）"
+      "citation": "教材·第23章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "24-pian25-guoshi-jinji",
@@ -246,7 +269,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4473,
-      "citation": "教材·第24章（章题与教材逐字一致）"
+      "citation": "教材·第24章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     }
   ],
   "coverage": {

@@ -1,6 +1,6 @@
 {
   "subject": "04-gushang/09-guke-yingxiang-zhenduan",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,71 +14,105 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3137,
-      "citation": ""
+      "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-yingxiang"
     },
     {
       "chapter": "02-zhengchang-jiepou",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2772,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-yingxiang"
     },
     {
       "chapter": "03-jiben-bingbian",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2767,
-      "citation": ""
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-yingxiang"
     },
     {
       "chapter": "04-guzhe-tuowei",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3012,
-      "citation": ""
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-yingxiang"
     },
     {
       "chapter": "05-guanjie-chuangshang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2724,
-      "citation": ""
+      "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-yingxiang"
     },
     {
       "chapter": "06-jizhu-sunshang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2683,
-      "citation": ""
+      "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-yingxiang"
     },
     {
       "chapter": "07-jizhu-tuibian",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2774,
-      "citation": ""
+      "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-yingxiang"
     },
     {
       "chapter": "08-ganran-yanxing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2738,
-      "citation": ""
+      "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-yingxiang"
     },
     {
       "chapter": "09-guhuaisi-daixie",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2735,
-      "citation": ""
+      "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-yingxiang"
     },
     {
       "chapter": "10-zhongliu-ertong-jieru",
@@ -86,22 +120,31 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2915,
-      "citation": ""
+      "citation": "教材·第11、12、13章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-yingxiang"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      11,
+      12,
+      13
+    ],
     "unmappedCourseChapters": [
       "01-xulun-jishu",
-      "02-zhengchang-jiepou",
-      "03-jiben-bingbian",
-      "04-guzhe-tuowei",
-      "05-guanjie-chuangshang",
-      "06-jizhu-sunshang",
-      "07-jizhu-tuibian",
-      "08-ganran-yanxing",
-      "09-guhuaisi-daixie",
       "10-zhongliu-ertong-jieru"
     ],
     "outOfRangeCitations": []

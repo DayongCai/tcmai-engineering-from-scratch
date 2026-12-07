@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/09-fuchanke-huli-xue",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,119 +14,177 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3642,
-      "citation": ""
+      "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "02-pinggu-zhidao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3132,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "03-renshen-qi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3032,
-      "citation": ""
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "04-fenmian-qi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3179,
-      "citation": ""
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "05-chanru-qi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3151,
-      "citation": ""
+      "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "06-gaowei-renshen",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3031,
-      "citation": ""
+      "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "07-fenmian-bingfazheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3015,
-      "citation": ""
+      "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "08-xinshenger-weichan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3059,
-      "citation": ""
+      "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "09-chanke-shoushu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3049,
-      "citation": ""
+      "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "10-fuke-jibing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2962,
-      "citation": ""
+      "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "11-fuke-zhongliu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3106,
-      "citation": ""
+      "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "12-fuke-shoushu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3007,
-      "citation": ""
+      "citation": "教材·第13章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "13-shengzhi-neifenmi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        14
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3004,
-      "citation": ""
+      "citation": "教材·第14章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "14-jihua-shengzhi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        15
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2956,
-      "citation": ""
+      "citation": "教材·第15章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "15-funv-baojian",
-      "textbookChapters": [],
+      "textbookChapters": [
+        16
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3022,
-      "citation": ""
+      "citation": "教材·第16章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     },
     {
       "chapter": "16-zhiliang-pingtai",
@@ -134,28 +192,36 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3053,
-      "citation": ""
+      "citation": "教材·第17、18章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "fuchanke-huli"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      17,
+      18
+    ],
     "unmappedCourseChapters": [
       "01-gaishu-moshi",
-      "02-pinggu-zhidao",
-      "03-renshen-qi",
-      "04-fenmian-qi",
-      "05-chanru-qi",
-      "06-gaowei-renshen",
-      "07-fenmian-bingfazheng",
-      "08-xinshenger-weichan",
-      "09-chanke-shoushu",
-      "10-fuke-jibing",
-      "11-fuke-zhongliu",
-      "12-fuke-shoushu",
-      "13-shengzhi-neifenmi",
-      "14-jihua-shengzhi",
-      "15-funv-baojian",
       "16-zhiliang-pingtai"
     ],
     "outOfRangeCitations": []

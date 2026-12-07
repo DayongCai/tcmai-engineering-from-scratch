@@ -16,7 +16,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9288,
-      "citation": "教材·第1章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第1章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "02-pharmacodynamics",
@@ -26,7 +27,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9861,
-      "citation": "教材·第2章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第2章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "03-pharmacokinetics",
@@ -36,7 +38,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 10476,
-      "citation": "教材·第3章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第3章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "04-factors-affecting-drug-response",
@@ -46,7 +49,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11257,
-      "citation": "教材·第4章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第4章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "05-autonomic-nervous-system-overview",
@@ -56,7 +60,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11577,
-      "citation": "教材·第5章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第5章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "06-cholinergic-agonists",
@@ -66,7 +71,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8556,
-      "citation": "教材·第6章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第6章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "07-organophosphates-and-cholinesterase-reactivating-agents",
@@ -76,7 +82,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8573,
-      "citation": "教材·第7章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第7章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "08-cholinergic-antagonists",
@@ -86,7 +93,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9660,
-      "citation": "教材·第8章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第8章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "09-adrenergic-agonists",
@@ -96,7 +104,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7899,
-      "citation": "教材·第9章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第9章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "10-adrenergic-antagonists",
@@ -106,7 +115,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9131,
-      "citation": "教材·第10章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第10章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "11-local-anesthetics",
@@ -116,7 +126,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8680,
-      "citation": "教材·第11章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第11章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "12-general-anesthetics",
@@ -126,7 +137,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8424,
-      "citation": "教材·第12章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第12章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "13-sedative-hypnotics",
@@ -136,7 +148,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8092,
-      "citation": "教材·第13章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第13章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "14-antiepileptic-and-anticonvulsant-drugs",
@@ -146,7 +159,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8991,
-      "citation": "教材·第14章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第14章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "15-antipsychotic-drugs",
@@ -156,7 +170,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7835,
-      "citation": "教材·第15章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第15章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "16-drugs-for-neurodegenerative-diseases",
@@ -166,7 +181,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8299,
-      "citation": "教材·第16章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第16章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "17-antipyretic-analgesic-and-anti-inflammatory-drugs",
@@ -176,7 +192,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 10326,
-      "citation": "教材·第17章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第17章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "18-opioid-analgesics",
@@ -186,7 +203,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9780,
-      "citation": "教材·第18章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第18章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "19-central-nervous-system-stimulants",
@@ -196,7 +214,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 10133,
-      "citation": "教材·第19章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第19章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "20-histamine-and-antihistamines",
@@ -206,7 +225,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9039,
-      "citation": "教材·第20章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第20章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "21-other-autacoid-drugs",
@@ -216,7 +236,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9781,
-      "citation": "教材·第21章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第21章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "22-drugs-acting-on-cardiovascular-ion-channels",
@@ -226,7 +247,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9158,
-      "citation": "教材·第22章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第22章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "23-drugs-for-chronic-heart-failure",
@@ -236,7 +258,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 10046,
-      "citation": "教材·第23章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第23章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "24-antihypertensive-drugs",
@@ -246,7 +269,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11598,
-      "citation": "教材·第24章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第24章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "25-antianginal-drugs",
@@ -256,7 +280,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7918,
-      "citation": "教材·第25章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第25章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "26-antiarrhythmic-drugs",
@@ -266,7 +291,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8613,
-      "citation": "教材·第26章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第26章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "27-antiatherosclerotic-drugs",
@@ -276,7 +302,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9152,
-      "citation": "教材·第27章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第27章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "28-diuretics-and-dehydrating-agents",
@@ -286,7 +313,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8527,
-      "citation": "教材·第28章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第28章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "29-gastrointestinal-drugs",
@@ -296,7 +324,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9447,
-      "citation": "教材·第29章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第29章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "30-respiratory-system-drugs",
@@ -306,7 +335,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7542,
-      "citation": "教材·第30章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第30章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "31-uterine-stimulants",
@@ -316,7 +346,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7984,
-      "citation": "教材·第31章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第31章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "32-antianemic-drugs",
@@ -326,7 +357,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7711,
-      "citation": "教材·第32章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第32章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "33-drugs-affecting-coagulation",
@@ -336,7 +368,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7853,
-      "citation": "教材·第33章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第33章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "34-adrenocortical-hormones",
@@ -346,7 +379,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9547,
-      "citation": "教材·第34章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第34章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "35-thyroid-hormones-and-antithyroid-drugs",
@@ -356,7 +390,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 10484,
-      "citation": "教材·第35章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第35章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "36-antihyperglycemic-drugs",
@@ -366,7 +401,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11128,
-      "citation": "教材·第36章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第36章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "37-sex-hormones-and-contraceptives",
@@ -376,7 +412,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11663,
-      "citation": "教材·第37章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第37章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "38-antimicrobial-drugs-overview",
@@ -386,7 +423,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11854,
-      "citation": "教材·第38章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第38章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "39-synthetic-antibacterial-drugs",
@@ -396,7 +434,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11930,
-      "citation": "教材·第39章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第39章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "40-beta-lactam-antibiotics",
@@ -406,7 +445,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9097,
-      "citation": "教材·第40章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第40章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "41-macrolides-lincosamides-and-polypeptide-antibiotics",
@@ -416,7 +456,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8359,
-      "citation": "教材·第41章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第41章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "42-aminoglycoside-antibiotics",
@@ -426,7 +467,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9376,
-      "citation": "教材·第42章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第42章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "43-tetracyclines-and-chloramphenicol",
@@ -436,7 +478,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9796,
-      "citation": "教材·第43章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第43章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "44-antifungal-and-antiviral-drugs",
@@ -446,7 +489,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11624,
-      "citation": "教材·第44章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第44章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "45-antituberculosis-and-antileprosy-drugs",
@@ -456,7 +500,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8263,
-      "citation": "教材·第45章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第45章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "46-antiparasitic-drugs",
@@ -466,7 +511,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8823,
-      "citation": "教材·第46章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第46章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "47-anticancer-drugs",
@@ -476,7 +522,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 10677,
-      "citation": "教材·第47章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第47章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "48-immunosuppressants",
@@ -486,7 +533,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 10962,
-      "citation": "教材·第48章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第48章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "49-immunostimulants",
@@ -496,7 +544,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11399,
-      "citation": "教材·第49章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第49章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     }
   ],
   "coverage": {

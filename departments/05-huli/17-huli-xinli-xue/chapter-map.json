@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/17-huli-xinli-xue",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,172 +10,244 @@
   "chapters": [
     {
       "chapter": "01-ch01",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3462,
-      "citation": ""
+      "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "02-ch02",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3054,
-      "citation": ""
+      "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "03-ch03",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3511,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "04-ch04",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3027,
-      "citation": ""
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "05-ch05",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3041,
-      "citation": ""
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "06-ch06",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3132,
-      "citation": ""
+      "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "07-ch07",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3129,
-      "citation": ""
+      "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "08-ch08",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2955,
-      "citation": ""
+      "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "09-ch09",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3011,
-      "citation": ""
+      "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "10-ch10",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2999,
-      "citation": ""
+      "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "11-ch11",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3022,
-      "citation": ""
+      "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "12-ch12",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2981,
-      "citation": ""
+      "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "13-ch13",
-      "textbookChapters": [],
+      "textbookChapters": [
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3004,
-      "citation": ""
+      "citation": "教材·第13章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "14-ch14",
-      "textbookChapters": [],
+      "textbookChapters": [
+        14
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3072,
-      "citation": ""
+      "citation": "教材·第14章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "15-ch15",
-      "textbookChapters": [],
+      "textbookChapters": [
+        15
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3136,
-      "citation": ""
+      "citation": "教材·第15章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "16-ch16",
-      "textbookChapters": [],
+      "textbookChapters": [
+        16
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3016,
-      "citation": ""
+      "citation": "教材·第16章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "17-ch17",
-      "textbookChapters": [],
+      "textbookChapters": [
+        17
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3057,
-      "citation": ""
+      "citation": "教材·第17章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     },
     {
       "chapter": "18-ch18",
-      "textbookChapters": [],
+      "textbookChapters": [
+        18
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3058,
-      "citation": ""
+      "citation": "教材·第18章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-xinli-xue"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-ch01",
-      "02-ch02",
-      "03-ch03",
-      "04-ch04",
-      "05-ch05",
-      "06-ch06",
-      "07-ch07",
-      "08-ch08",
-      "09-ch09",
-      "10-ch10",
-      "11-ch11",
-      "12-ch12",
-      "13-ch13",
-      "14-ch14",
-      "15-ch15",
-      "16-ch16",
-      "17-ch17",
-      "18-ch18"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

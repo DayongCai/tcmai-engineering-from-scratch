@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/15-huli-yanjiu-zhengxun",
-  "status": "unregistered",
+  "status": "no-textbook",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -12,80 +12,87 @@
       "chapter": "01-xuanti-wentihua",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": false,
+      "noTextbookCounterpart": true,
       "chars": 3501,
-      "citation": ""
+      "citation": "教材·第外源#P02,P03,P04,W03章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-yanjiu-zhengxun"
     },
     {
       "chapter": "02-liangxing-sheji",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": false,
+      "noTextbookCounterpart": true,
       "chars": 3541,
-      "citation": ""
+      "citation": "教材·第外源#P05,P10,P11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-yanjiu-zhengxun"
     },
     {
       "chapter": "03-zhixing-fangtan",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": false,
+      "noTextbookCounterpart": true,
       "chars": 3381,
-      "citation": ""
+      "citation": "教材·第外源#P05,P08,P09章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-yanjiu-zhengxun"
     },
     {
       "chapter": "04-liangbiao-xinxiao",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": false,
+      "noTextbookCounterpart": true,
       "chars": 3326,
-      "citation": ""
+      "citation": "教材·第外源#P13,P14章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-yanjiu-zhengxun"
     },
     {
       "chapter": "05-xunzheng-fenji",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": false,
+      "noTextbookCounterpart": true,
       "chars": 3266,
-      "citation": ""
+      "citation": "教材·第外源#W01,W02,M01,P13,W05章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-yanjiu-zhengxun"
     },
     {
       "chapter": "06-jiansuo-xitong",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": false,
+      "noTextbookCounterpart": true,
       "chars": 3181,
-      "citation": ""
+      "citation": "教材·第外源#P01,P06,P07,P08,M03,P17章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-yanjiu-zhengxun"
     },
     {
       "chapter": "07-zhuanhua-shijian",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": false,
+      "noTextbookCounterpart": true,
       "chars": 3105,
-      "citation": ""
+      "citation": "教材·第外源#W06,W07,W08,P15,P16章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-yanjiu-zhengxun"
     },
     {
       "chapter": "08-lunli-shencha",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": false,
+      "noTextbookCounterpart": true,
       "chars": 3580,
-      "citation": ""
+      "citation": "教材·第外源#P17,P16,P18,M02章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "huli-yanjiu-zhengxun"
     }
   ],
   "coverage": {
     "coveredTextbookChapters": [],
     "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-xuanti-wentihua",
-      "02-liangxing-sheji",
-      "03-zhixing-fangtan",
-      "04-liangbiao-xinxiao",
-      "05-xunzheng-fenji",
-      "06-jiansuo-xitong",
-      "07-zhuanhua-shijian",
-      "08-lunli-shencha"
-    ],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

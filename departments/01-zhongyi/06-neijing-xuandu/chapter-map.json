@@ -14,7 +14,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3480,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "02-yinyang-yingxiang",
@@ -22,7 +23,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3598,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "03-zangxiang-xitong",
@@ -30,7 +32,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3525,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "04-jingmai-bielun",
@@ -38,7 +41,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3656,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "05-bingji-shijiu",
@@ -46,7 +50,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3520,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "06-zhenfa-maiyao",
@@ -54,7 +59,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3590,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "07-zhize-biaoben",
@@ -62,7 +68,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3949,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "08-lunqi-qipian",
@@ -70,7 +77,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3667,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "09-lingshu-jiuzhen",
@@ -78,7 +86,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3512,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "10-neijing-lianghua",
@@ -86,7 +95,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3123,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     }
   ],
   "coverage": {

@@ -1,6 +1,6 @@
 {
   "subject": "02-zhongyao/20-zhongyao-biye-sheji",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,7 +14,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3165,
-      "citation": ""
+      "citation": "教材·第zhongyao-fenxi#10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-biye"
     },
     {
       "chapter": "02-yangpin-zhunbei",
@@ -22,7 +24,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3209,
-      "citation": ""
+      "citation": "教材·第zhongyao-fenxi#2、zhongyao-fenxi#7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-biye"
     },
     {
       "chapter": "03-shiyan-shixian",
@@ -30,7 +34,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3040,
-      "citation": ""
+      "citation": "教材·第zhongyao-huaxue#2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-biye"
     },
     {
       "chapter": "04-fangfaxue-yanzheng",
@@ -38,7 +44,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3076,
-      "citation": ""
+      "citation": "教材·第zhongyao-fenxi#11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-biye"
     },
     {
       "chapter": "05-lunwen-dabian",
@@ -46,7 +54,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3060,
-      "citation": ""
+      "citation": "教材·第zhongyao-fenxi#1章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-biye"
     },
     {
       "chapter": "06-zhishi-yijiao",
@@ -54,7 +64,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3001,
-      "citation": ""
+      "citation": "教材·第zhongyao-yaoji#12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-biye"
     }
   ],
   "coverage": {

@@ -16,7 +16,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3306,
-      "citation": "教材·第1章（章题与教材逐字一致）"
+      "citation": "教材·第1章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "02-shichuang",
@@ -26,7 +27,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3440,
-      "citation": "教材·第2章（章题与教材逐字一致）"
+      "citation": "教材·第2章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "03-yinzhen",
@@ -36,7 +38,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3329,
-      "citation": "教材·第3章（章题与教材逐字一致）"
+      "citation": "教材·第3章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "04-baipi",
@@ -46,7 +49,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3522,
-      "citation": "教材·第4章（章题与教材逐字一致）"
+      "citation": "教材·第4章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "05-youfeng",
@@ -56,7 +60,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3752,
-      "citation": "教材·第5章（章题与教材逐字一致）"
+      "citation": "教材·第5章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "06-fenci",
@@ -66,7 +71,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3775,
-      "citation": "教材·第6章（章题与教材逐字一致）"
+      "citation": "教材·第6章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "07-jiuzhabi",
@@ -76,7 +82,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3646,
-      "citation": "教材·第7章（章题与教材逐字一致）"
+      "citation": "教材·第7章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "08-yaodu-jiechuang",
@@ -86,7 +93,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4187,
-      "citation": "教材·第8章（章题与教材逐字一致）"
+      "citation": "教材·第8章（章题与教材逐字一致）",
+      "sourceType": "chapter-header"
     }
   ],
   "coverage": {

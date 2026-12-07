@@ -1,6 +1,6 @@
 {
   "subject": "06-guanli/20-weisheng-fa-xue",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,172 +10,244 @@
   "chapters": [
     {
       "chapter": "01-f1",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3769,
-      "citation": ""
+      "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "02-f2",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3238,
-      "citation": ""
+      "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "03-f3",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3511,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "04-f4",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3539,
-      "citation": ""
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "05-f5",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3203,
-      "citation": ""
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "06-f6",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3490,
-      "citation": ""
+      "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "07-f7",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3369,
-      "citation": ""
+      "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "08-f8",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3492,
-      "citation": ""
+      "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "09-f9",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3187,
-      "citation": ""
+      "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "10-f10",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3702,
-      "citation": ""
+      "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "11-f11",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3677,
-      "citation": ""
+      "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "12-f12",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3755,
-      "citation": ""
+      "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "13-f13",
-      "textbookChapters": [],
+      "textbookChapters": [
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3484,
-      "citation": ""
+      "citation": "教材·第13章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "14-f14",
-      "textbookChapters": [],
+      "textbookChapters": [
+        14
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3592,
-      "citation": ""
+      "citation": "教材·第14章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "15-f15",
-      "textbookChapters": [],
+      "textbookChapters": [
+        15
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3489,
-      "citation": ""
+      "citation": "教材·第15章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "16-f16",
-      "textbookChapters": [],
+      "textbookChapters": [
+        16
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3851,
-      "citation": ""
+      "citation": "教材·第16章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "17-f17",
-      "textbookChapters": [],
+      "textbookChapters": [
+        17
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3247,
-      "citation": ""
+      "citation": "教材·第17章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     },
     {
       "chapter": "18-f18",
-      "textbookChapters": [],
+      "textbookChapters": [
+        18
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3517,
-      "citation": ""
+      "citation": "教材·第18章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "20-weisheng-fa-xue"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-f1",
-      "02-f2",
-      "03-f3",
-      "04-f4",
-      "05-f5",
-      "06-f6",
-      "07-f7",
-      "08-f8",
-      "09-f9",
-      "10-f10",
-      "11-f11",
-      "12-f12",
-      "13-f13",
-      "14-f14",
-      "15-f15",
-      "16-f16",
-      "17-f17",
-      "18-f18"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

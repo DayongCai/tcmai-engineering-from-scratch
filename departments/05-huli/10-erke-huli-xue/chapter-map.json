@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/10-erke-huli-xue",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,111 +14,165 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3541,
-      "citation": ""
+      "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "02-pinggu-jiankang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3387,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "03-baojian-shengzhang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3635,
-      "citation": ""
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "04-xinshenger",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3342,
-      "citation": ""
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "05-yingyang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3241,
-      "citation": ""
+      "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "06-huxi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3261,
-      "citation": ""
+      "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "07-xiaohua",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3323,
-      "citation": ""
+      "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "08-xunhuan-xueye",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3017,
-      "citation": ""
+      "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "09-miniao-shenjing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3139,
-      "citation": ""
+      "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "10-chuanran",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3212,
-      "citation": ""
+      "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "11-jizheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3103,
-      "citation": ""
+      "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "12-waike",
-      "textbookChapters": [],
+      "textbookChapters": [
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3187,
-      "citation": ""
+      "citation": "教材·第13章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "13-zhengzhuang-tengtong",
-      "textbookChapters": [],
+      "textbookChapters": [
+        14
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3167,
-      "citation": ""
+      "citation": "教材·第14章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "14-teshu-manbing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        15
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2954,
-      "citation": ""
+      "citation": "教材·第15章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     },
     {
       "chapter": "15-baohu-zhiliang",
@@ -126,27 +180,36 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3641,
-      "citation": ""
+      "citation": "教材·第16、17、18章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "erke-huli"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      16,
+      17,
+      18
+    ],
     "unmappedCourseChapters": [
       "01-gaishu-moshi",
-      "02-pinggu-jiankang",
-      "03-baojian-shengzhang",
-      "04-xinshenger",
-      "05-yingyang",
-      "06-huxi",
-      "07-xiaohua",
-      "08-xunhuan-xueye",
-      "09-miniao-shenjing",
-      "10-chuanran",
-      "11-jizheng",
-      "12-waike",
-      "13-zhengzhuang-tengtong",
-      "14-teshu-manbing",
       "15-baohu-zhiliang"
     ],
     "outOfRangeCitations": []

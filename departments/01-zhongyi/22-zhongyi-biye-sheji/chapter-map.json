@@ -14,7 +14,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3183,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "02-zhongyi-zhenghou-paisheng",
@@ -22,7 +23,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3166,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "03-zhongyi-xuepai-cibiao",
@@ -30,7 +32,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2981,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "04-zhongyi-zhexue-fanchou",
@@ -38,7 +41,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3127,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "05-zhongyao-xingzhuang-jiexi",
@@ -46,7 +50,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3122,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "06-zhongyao-fangji-yaowei",
@@ -54,7 +59,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3020,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "07-zhongyao-yaoli-nandu",
@@ -62,7 +68,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2988,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "08-zhenjiu-jingluo-diben",
@@ -70,7 +77,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3046,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "09-zhenjiu-shuxue-guishu",
@@ -78,7 +86,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3142,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "10-zhenjiu-zhishishu-guadian",
@@ -86,7 +95,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2960,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "11-gushang-gubing-qianyi",
@@ -94,7 +104,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3082,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "12-gushang-chuangshang-shijianchuang",
@@ -102,7 +113,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3009,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "13-gushang-kangfu-pingding",
@@ -110,7 +122,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3049,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "14-huli-pinggu-diben",
@@ -118,7 +131,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2976,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "15-huli-jiaoban-sbar",
@@ -126,7 +140,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3124,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "16-huli-yangsheng-fangan",
@@ -134,7 +149,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3036,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "17-guanli-tongji-diben",
@@ -142,7 +158,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3006,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "18-guanli-fugaidu-baobiao",
@@ -150,7 +167,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2981,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "19-guanli-zhengce-guadian",
@@ -158,7 +176,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2963,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "20-zhineng-icd-jiansuo",
@@ -166,7 +185,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3072,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "21-zhineng-yuyi-zhangliang",
@@ -174,7 +194,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3007,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "22-zhineng-zhibiao-shibai",
@@ -182,7 +203,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3001,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "23-wuguan-mianbu-wangzhen",
@@ -190,7 +212,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3048,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "24-wuguan-fangji-shai",
@@ -198,7 +221,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2984,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "25-wuguan-guangxue-canliang",
@@ -206,7 +230,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2989,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "26-jichu-bingli-diben",
@@ -214,7 +239,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3016,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "27-jichu-bingsheng-jiuzhou",
@@ -222,7 +248,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3010,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "28-jichu-shengli-zhengchangzhi",
@@ -230,7 +257,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2983,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     }
   ],
   "coverage": {

@@ -14,7 +14,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3024,
-      "citation": ""
+      "citation": "教材·第1、2、8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-ziyuan"
     },
     {
       "chapter": "02-daodi-xingcheng",
@@ -22,7 +24,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2952,
-      "citation": ""
+      "citation": "教材·第6、4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-ziyuan"
     },
     {
       "chapter": "03-yewai-diaocha",
@@ -36,7 +40,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3026,
-      "citation": "教材第 3 章 3.1.1–3.2.2（调查类型、样方法、访问与遥感、调查内容、成果与档案）与第 5 章 5.1.1–5.2.2（群落、演替、光温水与土壤因子）；单元层 `standards/zhongyao-ziyuan/units.json`。"
+      "citation": "教材第 3 章 3.1.1–3.2.2（调查类型、样方法、访问与遥感、调查内容、成果与档案）与第 5 章 5.1.1–5.2.2（群落、演替、光温水与土壤因子）；单元层 `standards/zhongyao-ziyuan/units.json`。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "04-zaipei-gap",
@@ -52,39 +57,56 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2881,
-      "citation": "教材第 7 章 7.1.1–7.2.2（生长发育、栽培技术、育种方法、中药材生产质量管理规范）；单元层 `standards/zhongyao-ziyuan/units.json`。"
+      "citation": "教材第 7 章 7.1.1–7.2.2（生长发育、栽培技术、育种方法、中药材生产质量管理规范）；单元层 `standards/zhongyao-ziyuan/units.json`。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "05-kaifa-liyong",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3655,
-      "citation": ""
+      "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-ziyuan"
     },
     {
       "chapter": "06-binwei-baohu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3547,
-      "citation": ""
+      "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-ziyuan"
     },
     {
       "chapter": "07-pucha-shujuku",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3066,
-      "citation": ""
+      "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-ziyuan"
     },
     {
       "chapter": "08-gongxu-moxing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3497,
-      "citation": ""
+      "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-ziyuan"
     }
   ],
   "coverage": {
@@ -95,22 +117,18 @@
       4,
       5,
       6,
-      7
-    ],
-    "uncoveredTextbookChapters": [
-      8,
+      7,
       9,
       10,
       11,
       12
     ],
+    "uncoveredTextbookChapters": [
+      8
+    ],
     "unmappedCourseChapters": [
       "01-fenbu-quhua",
-      "02-daodi-xingcheng",
-      "05-kaifa-liyong",
-      "06-binwei-baohu",
-      "07-pucha-shujuku",
-      "08-gongxu-moxing"
+      "02-daodi-xingcheng"
     ],
     "outOfRangeCitations": []
   }

@@ -17,21 +17,39 @@
     },
     {
       "subject": "01-zhongyi/02-yi-gu-wen",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 12,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8
+      "covered": 4,
+      "uncovered": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        10,
+        11
+      ],
+      "unmapped": 4
     },
     {
       "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 12,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8
+      "covered": 4,
+      "uncovered": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unmapped": 4
     },
     {
       "subject": "01-zhongyi/04-zhongyi-tizhi-xue",
@@ -223,7 +241,7 @@
     },
     {
       "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 10,
       "covered": 0,
@@ -245,12 +263,12 @@
     },
     {
       "subject": "02-zhongyao/02-yaoyong-zhiwu-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 9,
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 4
+      "unmapped": 0
     },
     {
       "subject": "02-zhongyao/03-fangjixue",
@@ -266,15 +284,11 @@
       "status": "partial",
       "chapters": 8,
       "total": 12,
-      "covered": 7,
+      "covered": 11,
       "uncovered": [
-        8,
-        9,
-        10,
-        11,
-        12
+        8
       ],
-      "unmapped": 6
+      "unmapped": 2
     },
     {
       "subject": "02-zhongyao/05-zhongyao-jianding-xue",
@@ -337,12 +351,12 @@
     },
     {
       "subject": "02-zhongyao/15-zhongyao-xinyao-yanfa",
-      "status": "unregistered",
+      "status": "no-textbook",
       "chapters": 8,
       "total": 8,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 0
     },
     {
       "subject": "02-zhongyao/16-linchuang-zhongyaoxue",
@@ -373,7 +387,7 @@
     },
     {
       "subject": "02-zhongyao/19-zhongyao-zhuanye-shijian",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 6,
       "total": 6,
       "covered": 0,
@@ -382,7 +396,7 @@
     },
     {
       "subject": "02-zhongyao/20-zhongyao-biye-sheji",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 6,
       "total": 6,
       "covered": 0,
@@ -556,21 +570,34 @@
     },
     {
       "subject": "04-gushang/03-gushang-kexue-jichu",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 11,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 10
+      "covered": 6,
+      "uncovered": [
+        1,
+        2,
+        6,
+        9,
+        10
+      ],
+      "unmapped": 4
     },
     {
       "subject": "04-gushang/06-zhongyi-zhenggu-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 12,
       "total": 15,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 12
+      "covered": 9,
+      "uncovered": [
+        1,
+        2,
+        12,
+        13,
+        14,
+        15
+      ],
+      "unmapped": 3
     },
     {
       "subject": "04-gushang/07-zhongyi-jinshang-xue",
@@ -583,7 +610,7 @@
     },
     {
       "subject": "04-gushang/08-gushang-shoufa-zhiliao",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 10,
       "covered": 0,
@@ -592,12 +619,18 @@
     },
     {
       "subject": "04-gushang/09-guke-yingxiang-zhenduan",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 13,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 10
+      "covered": 8,
+      "uncovered": [
+        1,
+        2,
+        11,
+        12,
+        13
+      ],
+      "unmapped": 2
     },
     {
       "subject": "04-gushang/16-gushang-linchuang-lunzhuan",
@@ -610,7 +643,7 @@
     },
     {
       "subject": "04-gushang/17-gushang-biye-sheji",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 6,
       "total": 6,
       "covered": 0,
@@ -619,16 +652,28 @@
     },
     {
       "subject": "05-huli/01-zhongyi-huli-jichu",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 12,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 12
+      "covered": 7,
+      "uncovered": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "unmapped": 5
     },
     {
       "subject": "05-huli/03-jiankang-pinggu",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 8,
       "covered": 0,
@@ -637,30 +682,56 @@
     },
     {
       "subject": "05-huli/04-zhongyi-huli-jishu",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 14,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 14
+      "covered": 11,
+      "uncovered": [
+        1,
+        2,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "unmapped": 3
     },
     {
       "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 12,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8
+      "covered": 5,
+      "uncovered": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "unmapped": 2
     },
     {
       "subject": "05-huli/06-zhongyi-xinli-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 12,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8
+      "covered": 3,
+      "uncovered": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "unmapped": 4
     },
     {
       "subject": "05-huli/07-neike-huli-xue",
@@ -673,39 +744,79 @@
     },
     {
       "subject": "05-huli/08-waike-huli-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 13,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 13
+      "covered": 8,
+      "uncovered": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        15,
+        16,
+        17,
+        18
+      ],
+      "unmapped": 5
     },
     {
       "subject": "05-huli/09-fuchanke-huli-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 16,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 16
+      "covered": 14,
+      "uncovered": [
+        1,
+        2,
+        17,
+        18
+      ],
+      "unmapped": 2
     },
     {
       "subject": "05-huli/10-erke-huli-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 15,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 15
+      "covered": 13,
+      "uncovered": [
+        1,
+        2,
+        16,
+        17,
+        18
+      ],
+      "unmapped": 2
     },
     {
       "subject": "05-huli/11-shequ-huli-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8
+      "covered": 1,
+      "uncovered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "unmapped": 7
     },
     {
       "subject": "05-huli/13-huli-guanli-xue",
@@ -727,12 +838,12 @@
     },
     {
       "subject": "05-huli/15-huli-yanjiu-zhengxun",
-      "status": "unregistered",
+      "status": "no-textbook",
       "chapters": 8,
       "total": 8,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 0
     },
     {
       "subject": "05-huli/16-huli-xue-daolun",
@@ -745,12 +856,12 @@
     },
     {
       "subject": "05-huli/17-huli-xinli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "05-huli/18-huli-zonghe-jineng",
@@ -763,12 +874,21 @@
     },
     {
       "subject": "05-huli/19-huli-renwen-goutong",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 14,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 14
+      "covered": 10,
+      "uncovered": [
+        7,
+        9,
+        10,
+        12,
+        13,
+        14,
+        17,
+        18
+      ],
+      "unmapped": 4
     },
     {
       "subject": "05-huli/20-jijiu-huli-xue",
@@ -781,30 +901,30 @@
     },
     {
       "subject": "05-huli/21-laonian-huli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "05-huli/22-kangfu-huli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "05-huli/23-jingshenke-huli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "05-huli/24-zhongyi-huli-xue",
@@ -834,16 +954,16 @@
     },
     {
       "subject": "05-huli/25-zhongyi-linchuang-huli",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "05-huli/26-huli-linchuang-lunzhuan",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 6,
       "total": 6,
       "covered": 0,
@@ -852,7 +972,7 @@
     },
     {
       "subject": "05-huli/27-huli-biye-sheji",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 6,
       "total": 6,
       "covered": 0,
@@ -861,138 +981,191 @@
     },
     {
       "subject": "06-guanli/01-yixue-tongjixue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 10
+      "covered": 10,
+      "uncovered": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/04-weisheng-shiye-guanli",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8
+      "covered": 8,
+      "uncovered": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/06-yiyuan-guanli-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 20,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 10
+      "covered": 10,
+      "uncovered": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/09-yiliao-baoxian-jingji",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8
+      "covered": 8,
+      "uncovered": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8
+      "covered": 8,
+      "uncovered": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/13-linchuang-keyan-fangfa",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 0,
+      "covered": 8,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/16-gonggong-guanli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/17-guanli-xue-jichu",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/18-guanli-xinli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/19-shehui-yixue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/20-weisheng-fa-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/21-yixue-lunli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/22-yiyao-renli-ziyuan",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/23-yiyuan-kuaiji-caiwu",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/24-zhongyi-jiankang-guanli",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "06-guanli/25-guanli-shixi-shijian",
@@ -1016,30 +1189,56 @@
     },
     {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 6,
       "total": 26,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 6
+      "covered": 6,
+      "uncovered": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "unmapped": 0
     },
     {
       "subject": "07-zhineng/05-zhongyi-zhishi-tupu",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 6,
       "total": 10,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 6
+      "covered": 6,
+      "uncovered": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "unmapped": 0
     },
     {
       "subject": "07-zhineng/16-jiqi-xuexi",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 16,
       "total": 16,
-      "covered": 0,
+      "covered": 16,
       "uncovered": [],
-      "unmapped": 16
+      "unmapped": 0
     },
     {
       "subject": "07-zhineng/17-zhongyi-xinxi-xue",
@@ -1052,48 +1251,51 @@
     },
     {
       "subject": "07-zhineng/18-zhineng-gongcheng-shijian",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
+      "covered": 6,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 0
     },
     {
       "subject": "07-zhineng/19-zhineng-biye-sheji",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
+      "covered": 6,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/01-erbihou-jiepou-shengli",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 0,
+      "covered": 8,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/02-kouqiang-jiepou-shengli",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 0,
+      "covered": 8,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/03-zhongyi-mianbu-wangzhen",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 10,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8
+      "covered": 8,
+      "uncovered": [
+        9,
+        10
+      ],
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/04-yanke-guangxue-yanguang",
@@ -1110,48 +1312,54 @@
     },
     {
       "subject": "08-wuguan/05-zhongyi-wuguan-jingdian",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
+      "covered": 6,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/06-zhongyi-yanke-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 12,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 10
+      "covered": 10,
+      "uncovered": [
+        11,
+        12
+      ],
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/07-zhongyi-erbihou-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 12,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 10
+      "covered": 10,
+      "uncovered": [
+        11,
+        12
+      ],
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/08-zhongyi-kouqiang-kexue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 10,
       "total": 10,
-      "covered": 0,
+      "covered": 10,
       "uncovered": [],
-      "unmapped": 10
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/09-kouqiang-neike-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 10,
       "total": 10,
-      "covered": 0,
+      "covered": 10,
       "uncovered": [],
-      "unmapped": 10
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/10-yanke-yingxiang-jiancha",
@@ -1184,12 +1392,12 @@
     },
     {
       "subject": "08-wuguan/14-zhongyi-sangyin-yixue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 0,
+      "covered": 8,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 0
     },
     {
       "subject": "08-wuguan/15-zhongyi-meirong-pifu",
@@ -1238,21 +1446,29 @@
     },
     {
       "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 12,
       "total": 12,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 12
+      "covered": 5,
+      "uncovered": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unmapped": 0
     },
     {
       "subject": "09-jichu/04-yixue-shengwu-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 16,
       "total": 16,
-      "covered": 0,
+      "covered": 16,
       "uncovered": [],
-      "unmapped": 16
+      "unmapped": 0
     },
     {
       "subject": "09-jichu/05-zhengchang-renti-xue",
@@ -1388,6 +1604,134 @@
       "title": "防治原则",
       "nearestCourseChapter": "04-xulun",
       "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/02-yi-gu-wen",
+      "textbookChapter": 1,
+      "title": "医古文概论与学习门径",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/02-yi-gu-wen",
+      "textbookChapter": 2,
+      "title": "工具书与查检",
+      "nearestCourseChapter": "01-gaishu-gongjushu",
+      "nearestHits": 10,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/02-yi-gu-wen",
+      "textbookChapter": 3,
+      "title": "汉字与医古文",
+      "nearestCourseChapter": "01-gaishu-gongjushu",
+      "nearestHits": 7,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/02-yi-gu-wen",
+      "textbookChapter": 4,
+      "title": "词义与词汇",
+      "nearestCourseChapter": "02-hanzi-cihui",
+      "nearestHits": 6,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/02-yi-gu-wen",
+      "textbookChapter": 6,
+      "title": "断句与标点",
+      "nearestCourseChapter": "04-duanju-jinyi",
+      "nearestHits": 30,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/02-yi-gu-wen",
+      "textbookChapter": 7,
+      "title": "今译",
+      "nearestCourseChapter": "04-duanju-jinyi",
+      "nearestHits": 8,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/02-yi-gu-wen",
+      "textbookChapter": 10,
+      "title": "方书本草序文选",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/02-yi-gu-wen",
+      "textbookChapter": 11,
+      "title": "医话医案与文体文化常识",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
+      "textbookChapter": 3,
+      "title": "春秋战国时期的医学",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
+      "textbookChapter": 4,
+      "title": "秦汉时期的医学",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
+      "textbookChapter": 5,
+      "title": "魏晋南北朝时期的医学",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
+      "textbookChapter": 6,
+      "title": "隋唐五代时期的医学",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
+      "textbookChapter": 9,
+      "title": "近代医学（1840-1949）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
+      "textbookChapter": 10,
+      "title": "当代中医药事业（1949年至今）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
+      "textbookChapter": 11,
+      "title": "少数民族医学与中外医学交流",
+      "nearestCourseChapter": "08-shaoshu-jiaoliu-shuzi",
+      "nearestHits": 10,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
+      "textbookChapter": 12,
+      "title": "中国医学史数字化与AI时代",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
       "verdict": "待核"
     },
     {
@@ -1535,38 +1879,6 @@
       "verdict": "待核"
     },
     {
-      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
-      "textbookChapter": 9,
-      "title": "中药资源保护",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "verdict": "待核"
-    },
-    {
-      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
-      "textbookChapter": 10,
-      "title": "中药资源开发利用",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "verdict": "待核"
-    },
-    {
-      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
-      "textbookChapter": 11,
-      "title": "中药资源经济与管理",
-      "nearestCourseChapter": "08-gongxu-moxing",
-      "nearestHits": 11,
-      "verdict": "待核"
-    },
-    {
-      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
-      "textbookChapter": 12,
-      "title": "中药资源数字化与智能化",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "verdict": "待核"
-    },
-    {
       "subject": "02-zhongyao/05-zhongyao-jianding-xue",
       "textbookChapter": 1,
       "title": "绪论",
@@ -1644,6 +1956,758 @@
       "title": "灸法与拔罐的适应证与意外处置",
       "nearestCourseChapter": "04-jiu-baguan",
       "nearestHits": 6,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/03-gushang-kexue-jichu",
+      "textbookChapter": 1,
+      "title": "中医骨伤科发展简史",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/03-gushang-kexue-jichu",
+      "textbookChapter": 2,
+      "title": "骨伤病的分类和病因病机",
+      "nearestCourseChapter": "01-jianshi-bingyin",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/03-gushang-kexue-jichu",
+      "textbookChapter": 6,
+      "title": "骨折",
+      "nearestCourseChapter": "05-guzhe-yi",
+      "nearestHits": 46,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/03-gushang-kexue-jichu",
+      "textbookChapter": 9,
+      "title": "内伤",
+      "nearestCourseChapter": "09-neishang-gubing",
+      "nearestHits": 14,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/03-gushang-kexue-jichu",
+      "textbookChapter": 10,
+      "title": "骨病",
+      "nearestCourseChapter": "09-neishang-gubing",
+      "nearestHits": 14,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
+      "textbookChapter": 1,
+      "title": "绪论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
+      "textbookChapter": 2,
+      "title": "中医正骨学的理论基础",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
+      "textbookChapter": 12,
+      "title": "筋伤各论·四肢关节",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
+      "textbookChapter": 13,
+      "title": "骨病",
+      "nearestCourseChapter": "12-gubing-kangfu",
+      "nearestHits": 8,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
+      "textbookChapter": 14,
+      "title": "小儿骨伤与先天畸形",
+      "nearestCourseChapter": "11-sizhi-xiaoer",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
+      "textbookChapter": 15,
+      "title": "骨伤康复与功能锻炼",
+      "nearestCourseChapter": "12-gubing-kangfu",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
+      "textbookChapter": 1,
+      "title": "绪论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
+      "textbookChapter": 2,
+      "title": "影像学技术的原理与检查选择",
+      "nearestCourseChapter": "05-guanjie-chuangshang",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
+      "textbookChapter": 11,
+      "title": "骨与软组织肿瘤的影像诊断",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
+      "textbookChapter": 12,
+      "title": "儿童与青少年骨关节的影像诊断",
+      "nearestCourseChapter": "10-zhongliu-ertong-jieru",
+      "nearestHits": 22,
+      "verdict": "待核"
+    },
+    {
+      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
+      "textbookChapter": 13,
+      "title": "介入与影像引导技术在骨伤科的应用",
+      "nearestCourseChapter": "10-zhongliu-ertong-jieru",
+      "nearestHits": 5,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 1,
+      "title": "中医护理学基础概述",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 2,
+      "title": "中医护理的基本特点与原则",
+      "nearestCourseChapter": "11-wenshu-lunli",
+      "nearestHits": 5,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 4,
+      "title": "四诊在护理中的应用基础",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 5,
+      "title": "辨证方法基础与护理问题",
+      "nearestCourseChapter": "07-chengxu",
+      "nearestHits": 9,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 6,
+      "title": "中医护理基本技术总论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 7,
+      "title": "常用中医护理技术（一）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 14,
+      "title": "中医护理文书基础",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 15,
+      "title": "中医护理伦理与依法执业基础",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 16,
+      "title": "健康教育与康复护理基础",
+      "nearestCourseChapter": "12-jiankang-jiaoyu-zhiliang",
+      "nearestHits": 6,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 17,
+      "title": "中医护理安全与质量管理基础",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 18,
+      "title": "中医护理学基础与 tcmP 平台",
+      "nearestCourseChapter": "01-yuanliu-zhengti",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "textbookChapter": 1,
+      "title": "中医护理适宜技术概述",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "textbookChapter": 2,
+      "title": "适宜技术的特点与应用原则",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "textbookChapter": 14,
+      "title": "实施过程中的观察与记录",
+      "nearestCourseChapter": "13-guancha-anquan",
+      "nearestHits": 33,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "textbookChapter": 15,
+      "title": "安全与风险防范",
+      "nearestCourseChapter": "01-gaishu",
+      "nearestHits": 4,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "textbookChapter": 16,
+      "title": "效果评价与沟通要求",
+      "nearestCourseChapter": "13-guancha-anquan",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "textbookChapter": 17,
+      "title": "技术推广与质量管理要求",
+      "nearestCourseChapter": "14-tuiguang-pingtai",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "textbookChapter": 18,
+      "title": "中医护理适宜技术与 tcmP 平台",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "textbookChapter": 1,
+      "title": "绪论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "textbookChapter": 2,
+      "title": "中医养生学发展简史",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "textbookChapter": 3,
+      "title": "中医养生的理论基础",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "textbookChapter": 4,
+      "title": "养生基本原则",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "textbookChapter": 6,
+      "title": "饮食养生",
+      "nearestCourseChapter": "03-yinshi-tizhi",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "textbookChapter": 9,
+      "title": "体质养生",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "textbookChapter": 10,
+      "title": "药食同源与药物养生",
+      "nearestCourseChapter": "03-yinshi-tizhi",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "textbookChapter": 1,
+      "title": "绪论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "textbookChapter": 2,
+      "title": "中医心理学的理论基础",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "textbookChapter": 5,
+      "title": "中医心理治疗原则与方法总论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "textbookChapter": 6,
+      "title": "情志相胜疗法",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "textbookChapter": 7,
+      "title": "其他中医心理疗法",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "textbookChapter": 8,
+      "title": "常见情志病辨证治疗",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "textbookChapter": 9,
+      "title": "心身疾病与心理障碍",
+      "nearestCourseChapter": "06-shenxin-ganyu",
+      "nearestHits": 9,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "textbookChapter": 10,
+      "title": "中医心理养生与调护",
+      "nearestCourseChapter": "06-shenxin-ganyu",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "textbookChapter": 11,
+      "title": "中医心理学的现代研究",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "textbookChapter": 1,
+      "title": "外科护理学概述",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "textbookChapter": 2,
+      "title": "外科护理工作模式与团队协作",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "textbookChapter": 4,
+      "title": "外科护理评估与记录",
+      "nearestCourseChapter": "03-pinggu-jishu",
+      "nearestHits": 40,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "textbookChapter": 5,
+      "title": "外科常用护理技术与安全",
+      "nearestCourseChapter": "10-guke",
+      "nearestHits": 7,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "textbookChapter": 6,
+      "title": "外科感染防控与无菌技术",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "textbookChapter": 7,
+      "title": "外科液体治疗与管路护理",
+      "nearestCourseChapter": "04-ganran-yeti",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "textbookChapter": 15,
+      "title": "手术室护理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "textbookChapter": 16,
+      "title": "麻醉护理与复苏期护理",
+      "nearestCourseChapter": "12-shoushushi-mazui",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "textbookChapter": 17,
+      "title": "外科护理质量与风险管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/08-waike-huli-xue",
+      "textbookChapter": 18,
+      "title": "外科护理学与 tcmP 平台",
+      "nearestCourseChapter": "13-zhiliang-pingtai",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/09-fuchanke-huli-xue",
+      "textbookChapter": 1,
+      "title": "妇产科护理学概述",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/09-fuchanke-huli-xue",
+      "textbookChapter": 2,
+      "title": "妇产科护理的工作模式与团队协作",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/09-fuchanke-huli-xue",
+      "textbookChapter": 17,
+      "title": "妇产科护理质量与风险管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/09-fuchanke-huli-xue",
+      "textbookChapter": 18,
+      "title": "妇产科护理学与 tcmP 平台",
+      "nearestCourseChapter": "01-gaishu-moshi",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/10-erke-huli-xue",
+      "textbookChapter": 1,
+      "title": "儿科护理学概述",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/10-erke-huli-xue",
+      "textbookChapter": 2,
+      "title": "儿科护理的工作模式与团队协作",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/10-erke-huli-xue",
+      "textbookChapter": 16,
+      "title": "儿童保护与心理社会护理",
+      "nearestCourseChapter": "15-baohu-zhiliang",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/10-erke-huli-xue",
+      "textbookChapter": 17,
+      "title": "儿科护理质量与风险管理",
+      "nearestCourseChapter": "15-baohu-zhiliang",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/10-erke-huli-xue",
+      "textbookChapter": 18,
+      "title": "儿科护理学与 tcmP 平台",
+      "nearestCourseChapter": "01-gaishu-moshi",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 1,
+      "title": "社区护理学概述",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 2,
+      "title": "社区护理的工作模式与团队协作",
+      "nearestCourseChapter": "01-duixiang-moshi",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 3,
+      "title": "社区护理评估与健康档案",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 4,
+      "title": "社区健康教育与健康促进",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 5,
+      "title": "社区预防保健与免疫规划服务",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 7,
+      "title": "社区老年人的护理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 8,
+      "title": "社区母婴与儿童青少年护理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 9,
+      "title": "社区精神卫生与心理护理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 10,
+      "title": "社区康复与残疾人护理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 11,
+      "title": "社区传染病防控与突发公共卫生事件应对",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 12,
+      "title": "社区急救与家庭安全",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 13,
+      "title": "社区安宁疗护与临终关怀",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 14,
+      "title": "社区护理中的家庭访视与居家照护",
+      "nearestCourseChapter": "05-laonian-zhaohu",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 15,
+      "title": "社区重点人群与社会支持",
+      "nearestCourseChapter": "03-manxing-guanli",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 16,
+      "title": "社区护理质量与风险管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 17,
+      "title": "社区护理信息化与智慧社区健康服务",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 18,
+      "title": "社区护理学与 tcmP 平台",
+      "nearestCourseChapter": "01-duixiang-moshi",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "textbookChapter": 7,
+      "title": "团队沟通与协作",
+      "nearestCourseChapter": "07-tuandui-goutong",
+      "nearestHits": 7,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "textbookChapter": 9,
+      "title": "人际关系的类别与调节",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "textbookChapter": 10,
+      "title": "同理心与情感支持",
+      "nearestCourseChapter": "09-tongli-zhichi",
+      "nearestHits": 6,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "textbookChapter": 12,
+      "title": "心理社会支持的要求",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "textbookChapter": 13,
+      "title": "伦理与法律的修养要求",
+      "nearestCourseChapter": "11-lunli-juece",
+      "nearestHits": 19,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "textbookChapter": 14,
+      "title": "道德困境与人文决策",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "textbookChapter": 17,
+      "title": "人文修养与护理实践的质量",
+      "nearestCourseChapter": "01-gaishu",
+      "nearestHits": 5,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "textbookChapter": 18,
+      "title": "护理人文修养与沟通与 tcmP 平台",
+      "nearestCourseChapter": "05-huhuan-goutong",
+      "nearestHits": 18,
       "verdict": "待核"
     },
     {
@@ -1775,11 +2839,603 @@
       "verdict": "待核"
     },
     {
+      "subject": "06-guanli/01-yixue-tongjixue",
+      "textbookChapter": 11,
+      "title": "多重线性回归与logistic回归",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/01-yixue-tongjixue",
+      "textbookChapter": 12,
+      "title": "生存分析与Cox回归",
+      "nearestCourseChapter": "08-logistic-shengcun",
+      "nearestHits": 6,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/01-yixue-tongjixue",
+      "textbookChapter": 13,
+      "title": "实验设计与临床研究设计",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/01-yixue-tongjixue",
+      "textbookChapter": 14,
+      "title": "诊断试验与循证医学中的统计方法",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/01-yixue-tongjixue",
+      "textbookChapter": 15,
+      "title": "卫生服务与健康统计",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/01-yixue-tongjixue",
+      "textbookChapter": 16,
+      "title": "生命统计与疾病统计",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/01-yixue-tongjixue",
+      "textbookChapter": 17,
+      "title": "中医药研究中的统计方法",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/01-yixue-tongjixue",
+      "textbookChapter": 18,
+      "title": "统计软件与智能分析",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "textbookChapter": 9,
+      "title": "卫生人力资源管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "textbookChapter": 10,
+      "title": "卫生财务管理与经济管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "textbookChapter": 11,
+      "title": "医疗保障管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "textbookChapter": 12,
+      "title": "药品与医疗器械管理",
+      "nearestCourseChapter": "05-w5",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "textbookChapter": 13,
+      "title": "卫生信息管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "textbookChapter": 14,
+      "title": "卫生绩效管理与评价",
+      "nearestCourseChapter": "07-w7",
+      "nearestHits": 7,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "textbookChapter": 15,
+      "title": "卫生监督与行业治理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "textbookChapter": 16,
+      "title": "中医药管理（中医专题）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "textbookChapter": 17,
+      "title": "卫生管理的国际比较与改革",
+      "nearestCourseChapter": "05-w5",
+      "nearestHits": 4,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/04-weisheng-shiye-guanli",
+      "textbookChapter": 18,
+      "title": "卫生管理学与AI教学平台",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "textbookChapter": 11,
+      "title": "医院绩效管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "textbookChapter": 12,
+      "title": "医院信息与智慧医院",
+      "nearestCourseChapter": "06-y6",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "textbookChapter": 13,
+      "title": "医院后勤与设备管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "textbookChapter": 14,
+      "title": "医院科教管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "textbookChapter": 15,
+      "title": "医院战略与学科建设",
+      "nearestCourseChapter": "06-y6",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "textbookChapter": 16,
+      "title": "医院风险与安全管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "textbookChapter": 17,
+      "title": "医院文化与医德医风",
+      "nearestCourseChapter": "09-y9",
+      "nearestHits": 5,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "textbookChapter": 18,
+      "title": "中医医院管理",
+      "nearestCourseChapter": "09-y9",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "textbookChapter": 19,
+      "title": "社区卫生服务与分级诊疗",
+      "nearestCourseChapter": "10-y10",
+      "nearestHits": 8,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/06-yiyuan-guanli-xue",
+      "textbookChapter": 20,
+      "title": "数字医院与医保支付改革",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "textbookChapter": 9,
+      "title": "卫生经济学评价：成本-效果与成本-效用分析",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "textbookChapter": 10,
+      "title": "卫生经济学评价：成本-效益分析与决策应用",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "textbookChapter": 11,
+      "title": "药物经济学评价",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "textbookChapter": 12,
+      "title": "卫生资源配置与规划",
+      "nearestCourseChapter": "01-e1",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "textbookChapter": 13,
+      "title": "卫生人力资源经济学",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "textbookChapter": 14,
+      "title": "卫生经济政策与改革",
+      "nearestCourseChapter": "08-e8",
+      "nearestHits": 4,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "textbookChapter": 15,
+      "title": "公共卫生与预防的经济学",
+      "nearestCourseChapter": "03-e3",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "textbookChapter": 16,
+      "title": "中医药卫生经济",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "textbookChapter": 17,
+      "title": "卫生经济研究方法、数据与智能应用",
+      "nearestCourseChapter": "08-e8",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/09-yiliao-baoxian-jingji",
+      "textbookChapter": 18,
+      "title": "卫生经济学与 tcmP 智能教学平台",
+      "nearestCourseChapter": "01-e1",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "textbookChapter": 9,
+      "title": "信息技术基础与新兴技术",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "textbookChapter": 10,
+      "title": "卫生信息资源的组织与检索",
+      "nearestCourseChapter": "05-i5",
+      "nearestHits": 44,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "textbookChapter": 11,
+      "title": "卫生统计与数据分析应用",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "textbookChapter": 12,
+      "title": "病案与医疗数据管理",
+      "nearestCourseChapter": "06-i6",
+      "nearestHits": 9,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "textbookChapter": 13,
+      "title": "卫生信息项目管理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "textbookChapter": 14,
+      "title": "卫生信息分析与决策支持",
+      "nearestCourseChapter": "07-i7",
+      "nearestHits": 5,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "textbookChapter": 15,
+      "title": "卫生信息化规划与建设",
+      "nearestCourseChapter": "08-i8",
+      "nearestHits": 4,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "textbookChapter": 16,
+      "title": "中医药信息化",
+      "nearestCourseChapter": "08-i8",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "textbookChapter": 17,
+      "title": "智慧医疗与数字健康",
+      "nearestCourseChapter": "08-i8",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/10-yixue-xinxi-guanli",
+      "textbookChapter": 18,
+      "title": "卫生信息管理与 tcmP 平台",
+      "nearestCourseChapter": "01-i1",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
       "subject": "06-guanli/26-guanli-biye-sheji",
       "textbookChapter": 6,
       "title": "知识移交：制度文件与交接",
       "nearestCourseChapter": "01-xuan-ti",
       "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 7,
+      "title": "信号质量与设备质控",
+      "nearestCourseChapter": "02-q2",
+      "nearestHits": 4,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 8,
+      "title": "Holter 心律检测与 HRV 分析",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 9,
+      "title": "脉象与舌象的客观化",
+      "nearestCourseChapter": "02-q2",
+      "nearestHits": 4,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 10,
+      "title": "多模态融合与四诊合参",
+      "nearestCourseChapter": "02-q2",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 11,
+      "title": "中医药通用六快：吃 · 喝 · 拉 · 撒 · 睡 · 警觉安全",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 12,
+      "title": "健康自动评价：从可穿戴数据到评分",
+      "nearestCourseChapter": "03-q3",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 13,
+      "title": "临床应用与可穿戴场景",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 14,
+      "title": "智能中医学：概念与「象—素—候—证」框架",
+      "nearestCourseChapter": "01-q1",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 15,
+      "title": "智能四诊数据采集（与四元 · 六快衔接）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 16,
+      "title": "智能中医诊疗标准化：数据 · 过程 · 疗效",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 17,
+      "title": "典型应用：中医慢性疼痛智能诊疗",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 18,
+      "title": "智慧中医学：内涵、任务与教材体系",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 19,
+      "title": "智慧中医伦理要求与基本条件",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 20,
+      "title": "智能装备 · 扩展现实 · 生成式人工智能",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 21,
+      "title": "智慧中医综合实训：设备清单与改进方法",
+      "nearestCourseChapter": "05-q5",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 22,
+      "title": "伦理、安全与展望（含实验）",
+      "nearestCourseChapter": "05-q5",
+      "nearestHits": 8,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 23,
+      "title": "光遗传学与神经调控（2026 诺贝尔生理学或医学奖）",
+      "nearestCourseChapter": "05-q5",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 24,
+      "title": "科技布局与未来（含实验）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 25,
+      "title": "发展前景与展望（含实验）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
+      "textbookChapter": 26,
+      "title": "实验（扩展：四元捕获 · 六快评价 · 光遗传学辨析）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/05-zhongyi-zhishi-tupu",
+      "textbookChapter": 7,
+      "title": "病证桥接与 ICD-11 编码",
+      "nearestCourseChapter": "05-j5",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/05-zhongyi-zhishi-tupu",
+      "textbookChapter": 8,
+      "title": "构建管线与工程实现",
+      "nearestCourseChapter": "04-j4",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/05-zhongyi-zhishi-tupu",
+      "textbookChapter": 9,
+      "title": "知识树的应用",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "07-zhineng/05-zhongyi-zhishi-tupu",
+      "textbookChapter": 10,
+      "title": "实验",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "08-wuguan/03-zhongyi-mianbu-wangzhen",
+      "textbookChapter": 9,
+      "title": "二阴、汗血痰便溺与月经",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "08-wuguan/03-zhongyi-mianbu-wangzhen",
+      "textbookChapter": 10,
+      "title": "身形仪态与行止动静",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
       "verdict": "待核"
     },
     {
@@ -1807,11 +3463,99 @@
       "verdict": "待核"
     },
     {
+      "subject": "08-wuguan/06-zhongyi-yanke-xue",
+      "textbookChapter": 11,
+      "title": "瞳神疾病",
+      "nearestCourseChapter": "01-wulun-bakuo",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "08-wuguan/06-zhongyi-yanke-xue",
+      "textbookChapter": 12,
+      "title": "眼外伤与其他眼病",
+      "nearestCourseChapter": "09-waizhi-yonganquan",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "08-wuguan/07-zhongyi-erbihou-xue",
+      "textbookChapter": 11,
+      "title": "耳鼻咽喉疾病的预防调护与康复",
+      "nearestCourseChapter": "09-neijing-shuhou",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "08-wuguan/07-zhongyi-erbihou-xue",
+      "textbookChapter": 12,
+      "title": "中医耳鼻喉科学数字化与AI时代",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
       "subject": "08-wuguan/10-yanke-yingxiang-jiancha",
       "textbookChapter": 1,
       "title": "影像在眼科的位置（从四诊到仪器）",
       "nearestCourseChapter": null,
       "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
+      "textbookChapter": 6,
+      "title": "神经元与细胞间信息传递",
+      "nearestCourseChapter": "06-shenjingyuan-xinxi-chuandi",
+      "nearestHits": 6,
+      "verdict": "待核"
+    },
+    {
+      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
+      "textbookChapter": 7,
+      "title": "细胞核与染色质",
+      "nearestCourseChapter": "07-xibaohe-yu-ransezhi",
+      "nearestHits": 17,
+      "verdict": "待核"
+    },
+    {
+      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
+      "textbookChapter": 8,
+      "title": "基因表达调控",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
+      "textbookChapter": 9,
+      "title": "细胞周期与 DNA 复制",
+      "nearestCourseChapter": "09-xibao-zhouqi-yu-dna-fuzhi",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
+      "textbookChapter": 10,
+      "title": "蛋白质合成与细胞功能",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
+      "textbookChapter": 11,
+      "title": "细胞分化与器官发生",
+      "nearestCourseChapter": "11-xibao-fenhua-yu-qiguan-fasheng",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
+      "textbookChapter": 12,
+      "title": "细胞与分子常用技术",
+      "nearestCourseChapter": "11-xibao-fenhua-yu-qiguan-fasheng",
+      "nearestHits": 70,
       "verdict": "待核"
     },
     {

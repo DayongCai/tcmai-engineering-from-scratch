@@ -1,6 +1,6 @@
 {
   "subject": "04-gushang/17-gushang-biye-sheji",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,7 +14,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3532,
-      "citation": ""
+      "citation": "教材·第jingluo#2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhenjiu-biye"
     },
     {
       "chapter": "02-yingxiang-shuju",
@@ -22,7 +24,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3412,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "03-shoufa-zhiju",
@@ -30,7 +33,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3509,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "04-liaoxiao-pingjia",
@@ -38,7 +42,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3481,
-      "citation": ""
+      "citation": "教材·第huli-yanjiu-zhengxun#2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhenjiu-biye"
     },
     {
       "chapter": "05-lunwen-dabian",
@@ -46,7 +52,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3552,
-      "citation": ""
+      "citation": "教材·第jingluo#20章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhenjiu-biye"
     },
     {
       "chapter": "06-zhishi-yijiao",
@@ -54,7 +62,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3262,
-      "citation": ""
+      "citation": "教材·第jingluo#3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhenjiu-biye"
     }
   ],
   "coverage": {

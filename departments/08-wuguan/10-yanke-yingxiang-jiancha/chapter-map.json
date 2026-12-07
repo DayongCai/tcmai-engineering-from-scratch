@@ -17,7 +17,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3656,
-      "citation": "教材·第3章·3.1.1（五轮学说）；教材·第5章·5.1.2（望诊与辨内外障）"
+      "citation": "教材·第3章·3.1.1（五轮学说）；教材·第5章·5.1.2（望诊与辨内外障）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "02-e102",
@@ -27,7 +28,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4050,
-      "citation": "教材·第2章·2.1.1（眼球解剖）；教材·第2章·2.2.1（视觉功能）"
+      "citation": "教材·第2章·2.1.1（眼球解剖）；教材·第2章·2.2.1（视觉功能）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "03-e103",
@@ -39,7 +41,8 @@
       ],
       "noTextbookCounterpart": false,
       "chars": 4172,
-      "citation": "教材·第8章·8.2.2（赤脉传睛与窝肉攀睛）；教材·第9章·9.2.3（白睛病变证）"
+      "citation": "教材·第8章·8.2.2（赤脉传睛与窝肉攀睛）；教材·第9章·9.2.3（白睛病变证）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "04-e104",
@@ -52,7 +55,8 @@
       ],
       "noTextbookCounterpart": false,
       "chars": 4153,
-      "citation": "教材·第5章·5.2.1（眼科器械检查）；教材·第11章·11.2.2（圆翳内障）；章级对应教材·第4章（同名章）"
+      "citation": "教材·第5章·5.2.1（眼科器械检查）；教材·第11章·11.2.2（圆翳内障）；章级对应教材·第4章（同名章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "05-e105",
@@ -62,7 +66,8 @@
       ],
       "noTextbookCounterpart": false,
       "chars": 4169,
-      "citation": "教材·第11章·11.2.1（瞳神紧小与绿风内障）"
+      "citation": "教材·第11章·11.2.1（瞳神紧小与绿风内障）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "06-e106",
@@ -74,7 +79,8 @@
       ],
       "noTextbookCounterpart": false,
       "chars": 4185,
-      "citation": "教材·第11章·11.2.3（眼底病）；教材·第11章·11.2.4（眼底病证治）；章级对应教材·第6章（同名章）"
+      "citation": "教材·第11章·11.2.3（眼底病）；教材·第11章·11.2.4（眼底病证治）；章级对应教材·第6章（同名章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "07-e107",
@@ -86,7 +92,8 @@
       ],
       "noTextbookCounterpart": false,
       "chars": 4159,
-      "citation": "教材·第11章·11.2.4（眼底病证治）；教材·第11章·11.1.1（概述与病因病机）；章级对应教材·第7章（同名章）"
+      "citation": "教材·第11章·11.2.4（眼底病证治）；教材·第11章·11.1.1（概述与病因病机）；章级对应教材·第7章（同名章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "08-e108",
@@ -96,7 +103,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4166,
-      "citation": "教材·卫生信息管理·第8章·8.2.2（数据加密与脱敏）；8.2.3（审计与留痕）"
+      "citation": "教材·卫生信息管理·第8章·8.2.2（数据加密与脱敏）；8.2.3（审计与留痕）",
+      "sourceType": "chapter-header"
     }
   ],
   "coverage": {

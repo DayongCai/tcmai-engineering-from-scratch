@@ -21,6 +21,35 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
+
+// standards/<标准>/chapter-map.json 已经把「课程章 → 教材章」写好过一遍（177 份）。
+// 章首没写出处行的章，先来这里取，而不是让人重判一次。
+const STD_MAPS = (() => {
+  const out = {};
+  const sdir = path.join(ROOT, 'standards');
+  if (!fs.existsSync(sdir)) return out;
+  for (const name of fs.readdirSync(sdir)) {
+    const f = path.join(sdir, name, 'chapter-map.json');
+    if (!fs.existsSync(f)) continue;
+    try {
+      const j = JSON.parse(fs.readFileSync(f, 'utf8'));
+      if (j && j.chapters && typeof j.chapters === 'object') out[name] = j.chapters;
+    } catch (e) { /* 坏文件跳过 */ }
+  }
+  return out;
+})();
+
+function bestStdMap(chapterSlugs) {
+  let best = null;
+  let bestHit = 0;
+  for (const [name, map] of Object.entries(STD_MAPS)) {
+    let hit = 0;
+    for (const c of chapterSlugs) if (map[c]) hit += 1;
+    if (hit > bestHit) { best = name; bestHit = hit; }
+  }
+  if (!best || bestHit < Math.max(3, Math.floor(chapterSlugs.length / 2))) return null;
+  return { name: best, map: STD_MAPS[best] };
+}
 const WRITE = process.argv.includes('--write');
 const CHECK = process.argv.includes('--check');
 
@@ -62,12 +91,20 @@ function buildCourse(dept, slug) {
   const meta = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8'));
   const total = (meta.textbook || {}).chaptersWritten || 0;
 
+  const std = bestStdMap(chapters);
   const rows = [];
   for (const c of chapters) {
     const docPath = path.join(cdir, c, 'docs', 'zh.md');
     if (!fs.existsSync(docPath)) continue;
     const doc = fs.readFileSync(docPath, 'utf8');
-    const line = sourceLine(doc);
+    let line = sourceLine(doc);
+    let sourceType = line ? 'chapter-header' : '';
+    if (!line && std && std.map[c] && Array.isArray(std.map[c].srcChapters) && std.map[c].srcChapters.length) {
+      const nums = std.map[c].srcChapters.join('、');
+      // 不把 standards/… 路径写进字符串：路径检查会把它当成「本课自称的 standards 目录」，造成误报。
+      line = `教材·第${nums}章（chapter-map 的 srcChapters 登记）`;
+      sourceType = 'standards-chapter-map';
+    }
     // 「计算章，无对应教材章」是合法状态：不是缺口，也不把文中提到的第 24 章算成覆盖。
     // 外源标准（T/CHSA 等）、课程侧延展、明确写「无教材」的章，都不是缺口。
     const noCounterpart = /无对应教材章|无对应底本|无教材|外源|不含教材单元/.test(line);
@@ -77,7 +114,8 @@ function buildCourse(dept, slug) {
     const over = all.filter((n) => n < 1 || n > total);
     rows.push({
       chapter: c, textbookChapters: valid, outOfRange: over, noTextbookCounterpart: noCounterpart,
-      chars: hanzi(doc), citation: line,
+      chars: hanzi(doc), citation: line, sourceType,
+      stdMap: sourceType === 'standards-chapter-map' ? std.name : undefined,
     });
   }
   const covered = new Set();

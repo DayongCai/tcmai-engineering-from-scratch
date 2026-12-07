@@ -1,6 +1,6 @@
 {
   "subject": "04-gushang/03-gushang-kexue-jichu",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,31 +14,45 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3325,
-      "citation": ""
+      "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-jichu"
     },
     {
       "chapter": "02-linchuang-zhencha",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2933,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-jichu"
     },
     {
       "chapter": "03-zhiliao-fangfa",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2973,
-      "citation": ""
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-jichu"
     },
     {
       "chapter": "04-chuangshang-jijiu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2928,
-      "citation": ""
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-jichu"
     },
     {
       "chapter": "05-guzhe-yi",
@@ -46,7 +60,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3065,
-      "citation": ""
+      "citation": "教材·第6a章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-jichu"
     },
     {
       "chapter": "06-guzhe-er",
@@ -54,23 +70,33 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2952,
-      "citation": ""
+      "citation": "教材·第6b章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-jichu"
     },
     {
       "chapter": "07-tuowei",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3111,
-      "citation": ""
+      "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-jichu"
     },
     {
       "chapter": "08-jinshang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3102,
-      "citation": ""
+      "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-jichu"
     },
     {
       "chapter": "09-neishang-gubing",
@@ -78,31 +104,44 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2967,
-      "citation": ""
+      "citation": "教材·第9、10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-jichu"
     },
     {
       "chapter": "10-kangfu-shuzihua",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3248,
-      "citation": ""
+      "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-jichu"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      11
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      6,
+      9,
+      10
+    ],
     "unmappedCourseChapters": [
       "01-jianshi-bingyin",
-      "02-linchuang-zhencha",
-      "03-zhiliao-fangfa",
-      "04-chuangshang-jijiu",
       "05-guzhe-yi",
       "06-guzhe-er",
-      "07-tuowei",
-      "08-jinshang",
-      "09-neishang-gubing",
-      "10-kangfu-shuzihua"
+      "09-neishang-gubing"
     ],
     "outOfRangeCitations": []
   }

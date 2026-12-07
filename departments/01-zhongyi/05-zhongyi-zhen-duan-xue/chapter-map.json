@@ -20,7 +20,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3385,
-      "citation": "教材·第1章（1,922 字）给原理与原则，教材·第2–5章给四诊条目。本章只做一件事：把这五章压成一张可执行的四诊采集单。凡引原文只到「教材·第N章·N.M」级。"
+      "citation": "教材·第1章（1,922 字）给原理与原则，教材·第2–5章给四诊条目。本章只做一件事：把这五章压成一张可执行的四诊采集单。凡引原文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "02-wangzhen-shense",
@@ -31,7 +32,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3180,
-      "citation": "教材·第2章（2,812 字）。望神、望色、形体姿态、局部、舌、排出物、小儿指纹七块，按先整体后局部、先静态后动态的顺序重排为一条采集路线；舌诊只给接口，细节归第 3 章。"
+      "citation": "教材·第2章（2,812 字）。望神、望色、形体姿态、局部、舌、排出物、小儿指纹七块，按先整体后局部、先静态后动态的顺序重排为一条采集路线；舌诊只给接口，细节归第 3 章。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "03-shezhen-tese",
@@ -41,7 +43,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2993,
-      "citation": "教材·第2章·2.3（舌诊四小节，1,249 字），本章只处理「怎么采、怎么拆、怎么记」。舌象与病机的关系按教材 2.3.4 的表述转述，不外推。"
+      "citation": "教材·第2章·2.3（舌诊四小节，1,249 字），本章只处理「怎么采、怎么拆、怎么记」。舌象与病机的关系按教材 2.3.4 的表述转述，不外推。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "04-wenzhen-shengyin",
@@ -51,7 +54,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3006,
-      "citation": "教材·第3章（855 字），两节五小节。本章只处理采集顺序、成对判据与记录口径；所有「主某证」按教材口径转述。"
+      "citation": "教材·第3章（855 字），两节五小节。本章只处理采集顺序、成对判据与记录口径；所有「主某证」按教材口径转述。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "05-wenzhen-wenjuan",
@@ -61,7 +65,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3433,
-      "citation": "教材·第4章（2,281 字）：4.1 意义方法与一般情况（439 字）、4.2 问现在症（1,842 字）。本章只做问诊的采集顺序、成组判据与记录字段，不涉治法。"
+      "citation": "教材·第4章（2,281 字）：4.1 意义方法与一般情况（439 字）、4.2 问现在症（1,842 字）。本章只做问诊的采集顺序、成组判据与记录字段，不涉治法。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "06-qiezhen-maixiang",
@@ -75,7 +80,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2962,
-      "citation": "教材·第5章（2,030 字）：脉诊 1,545 字（5.1.1–5.1.4）、按诊 485 字（5.2.1–5.2.2）。本章只处理采集步骤、判据成组与记录字段；脉名与主病的对应按教材 5.1.2 转述。"
+      "citation": "教材·第5章（2,030 字）：脉诊 1,545 字（5.1.1–5.1.4）、按诊 485 字（5.2.1–5.2.2）。本章只处理采集步骤、判据成组与记录字段；脉名与主病的对应按教材 5.1.2 转述。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "07-bagang-bianzheng",
@@ -85,7 +91,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3489,
-      "citation": "教材·第6章（1,823 字）：表里 412、寒热 408、虚实 385、阴阳 332、关系 286。本章只做四轴判定与记录，不涉治法；16 格表是本课程据 6.1–6.4 拼的，不称教材原表。"
+      "citation": "教材·第6章（1,823 字）：表里 412、寒热 408、虚实 385、阴阳 332、关系 286。本章只做四轴判定与记录，不涉治法；16 格表是本课程据 6.1–6.4 拼的，不称教材原表。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "08-zangfu-bianzheng",
@@ -95,7 +102,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3513,
-      "citation": "教材·第8章（2,735 字）：心与小肠 581、肺与大肠 385、脾与胃 401、肝与胆 568、肾与膀胱 310、兼病 490。本章给的是**规则表**，所有阈值均标【教学设定】；教材未给权重，本章不冒充教材。"
+      "citation": "教材·第8章（2,735 字）：心与小肠 581、肺与大肠 385、脾与胃 401、肝与胆 568、肾与膀胱 310、兼病 490。本章给的是**规则表**，所有阈值均标【教学设定】；教材未给权重，本章不冒充教材。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "09-qixue-bianzheng",
@@ -105,7 +113,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3407,
-      "citation": "教材·第7章（1,945 字）。本章按气血津液三列 × 病因四行的交叉表重排，证名依教材 7.4、7.5 原样，病因行依 7.1–7.3；不引治法方药。"
+      "citation": "教材·第7章（1,945 字）。本章按气血津液三列 × 病因四行的交叉表重排，证名依教材 7.4、7.5 原样，病因行依 7.1–7.3；不引治法方药。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "10-liujing-weifen",
@@ -117,7 +126,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3541,
-      "citation": "教材·第10章（799 字，六经）、第11章（612 字，卫气营血）、第12章（356 字，三焦）。本章只用三套坐标做定位与记录，不涉方药；传变规律依 10.2、11.2、12.2 转述。"
+      "citation": "教材·第10章（799 字，六经）、第11章（612 字，卫气营血）、第12章（356 字，三焦）。本章只用三套坐标做定位与记录，不涉方药；传变规律依 10.2、11.2、12.2 转述。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "11-zhenghou-guifan",
@@ -128,7 +138,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2944,
-      "citation": "教材·第13章（1,307 字，诊断思路与病案）与教材·第14章（2,139 字，AI 时代平台与评价）。命名与编码数据取自仓库内的病证单元表与 ICD 对账结果，本章只做可复算的计数，不引页码。"
+      "citation": "教材·第13章（1,307 字，诊断思路与病案）与教材·第14章（2,139 字，AI 时代平台与评价）。命名与编码数据取自仓库内的病证单元表与 ICD 对账结果，本章只做可复算的计数，不引页码。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "12-zhenduan-wucha",
@@ -139,7 +150,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3299,
-      "citation": "教材·第13章（1,307 字，诊断思路与病案）+ 教材·第14章（2,139 字，平台与评价）。四条来源是本课程对教材的**重构**，不是教材原有编排；每条都标了出处，读者据以复核时应回节号，而不是记住这四个名字。"
+      "citation": "教材·第13章（1,307 字，诊断思路与病案）+ 教材·第14章（2,139 字，平台与评价）。四条来源是本课程对教材的**重构**，不是教材原有编排；每条都标了出处，读者据以复核时应回节号，而不是记住这四个名字。",
+      "sourceType": "chapter-header"
     }
   ],
   "coverage": {

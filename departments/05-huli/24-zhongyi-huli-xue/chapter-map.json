@@ -16,7 +16,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3392,
-      "citation": "教材·第1章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第1章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "02-lilun-jichu",
@@ -24,7 +25,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3189,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "03-pinggu-fangfa",
@@ -32,7 +34,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3158,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "04-tizhi-shihu",
@@ -40,7 +43,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3321,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "05-zhenghou-shihu",
@@ -48,7 +52,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3057,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "06-neike-shihu",
@@ -56,7 +61,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3448,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "07-waike-fuke",
@@ -64,7 +70,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2982,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "08-erke-laonian",
@@ -72,7 +79,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3013,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "09-jishu-zonglun",
@@ -80,7 +88,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3004,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "10-jiu-baguan",
@@ -90,7 +99,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3261,
-      "citation": "教材·第10章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第10章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "11-guasha-tuina",
@@ -98,7 +108,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2942,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "12-waizhi-xunxi",
@@ -106,7 +117,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3014,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "13-yinshi-qingzhi",
@@ -114,7 +126,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3006,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "14-wenshu-jilu",
@@ -122,7 +135,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2999,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "15-anquan-zhiliang",
@@ -130,7 +144,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2955,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "16-shequ-jujia",
@@ -138,7 +153,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3043,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "17-pingtai-duijie",
@@ -146,7 +162,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3184,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "18-shixun-kaohe",
@@ -154,7 +171,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2977,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     }
   ],
   "coverage": {

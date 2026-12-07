@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/11-shequ-huli-xue",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,7 +14,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3150,
-      "citation": ""
+      "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "shequ-huli-xue"
     },
     {
       "chapter": "02-fangshi-dangan",
@@ -22,15 +24,21 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3014,
-      "citation": ""
+      "citation": "教材·第3、14章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "shequ-huli-xue"
     },
     {
       "chapter": "03-manxing-guanli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2954,
-      "citation": ""
+      "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "shequ-huli-xue"
     },
     {
       "chapter": "04-chuanran-yimiao",
@@ -38,7 +46,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2964,
-      "citation": ""
+      "citation": "教材·第5、11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "shequ-huli-xue"
     },
     {
       "chapter": "05-laonian-zhaohu",
@@ -46,7 +56,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2952,
-      "citation": ""
+      "citation": "教材·第7、9、13章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "shequ-huli-xue"
     },
     {
       "chapter": "06-jiankang-jiaoyu",
@@ -54,7 +66,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2971,
-      "citation": ""
+      "citation": "教材·第4、8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "shequ-huli-xue"
     },
     {
       "chapter": "07-weisheng-xinxihua",
@@ -62,7 +76,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2943,
-      "citation": ""
+      "citation": "教材·第17、12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "shequ-huli-xue"
     },
     {
       "chapter": "08-zhiliang-kejixing",
@@ -70,16 +86,37 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2947,
-      "citation": ""
+      "citation": "教材·第16、18、10、15章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "shequ-huli-xue"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      6
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
     "unmappedCourseChapters": [
       "01-duixiang-moshi",
       "02-fangshi-dangan",
-      "03-manxing-guanli",
       "04-chuanran-yimiao",
       "05-laonian-zhaohu",
       "06-jiankang-jiaoyu",

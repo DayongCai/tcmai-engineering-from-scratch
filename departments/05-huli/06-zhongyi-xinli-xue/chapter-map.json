@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/06-zhongyi-xinli-xue",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,31 +14,45 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3347,
-      "citation": ""
+      "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-xinli-xue"
     },
     {
       "chapter": "02-qiqing-zhizhi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3153,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-xinli-xue"
     },
     {
       "chapter": "03-wuzhi-zangfu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3069,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-xinli-xue"
     },
     {
       "chapter": "04-qingzhibing-pinggu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2963,
-      "citation": ""
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-xinli-xue"
     },
     {
       "chapter": "05-shudao-xiangsheng",
@@ -46,7 +60,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2952,
-      "citation": ""
+      "citation": "教材·第5、6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-xinli-xue"
     },
     {
       "chapter": "06-shenxin-ganyu",
@@ -54,7 +70,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2984,
-      "citation": ""
+      "citation": "教材·第7、9、10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-xinli-xue"
     },
     {
       "chapter": "07-liangbiao-juxian",
@@ -62,29 +80,45 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3031,
-      "citation": ""
+      "citation": "教材·第8、11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-xinli-xue"
     },
     {
       "chapter": "08-duizhao-sheji",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3071,
-      "citation": ""
+      "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-xinli-xue"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      3,
+      4,
+      12
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
     "unmappedCourseChapters": [
       "01-lilun-kuangjia",
-      "02-qiqing-zhizhi",
-      "03-wuzhi-zangfu",
-      "04-qingzhibing-pinggu",
       "05-shudao-xiangsheng",
       "06-shenxin-ganyu",
-      "07-liangbiao-juxian",
-      "08-duizhao-sheji"
+      "07-liangbiao-juxian"
     ],
     "outOfRangeCitations": []
   }

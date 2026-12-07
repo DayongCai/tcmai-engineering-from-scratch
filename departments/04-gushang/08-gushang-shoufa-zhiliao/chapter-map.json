@@ -1,6 +1,6 @@
 {
   "subject": "04-gushang/08-gushang-shoufa-zhiliao",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,7 +14,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3629,
-      "citation": ""
+      "citation": "教材·第派生#1章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-shoufa-zhiliao"
     },
     {
       "chapter": "02-zhenggu-bafa",
@@ -22,7 +24,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3715,
-      "citation": ""
+      "citation": "教材·第派生#2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-shoufa-zhiliao"
     },
     {
       "chapter": "03-ruanzuzhi-shoufa",
@@ -30,7 +34,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2960,
-      "citation": ""
+      "citation": "教材·第派生#3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-shoufa-zhiliao"
     },
     {
       "chapter": "04-zhenggu-shoufa",
@@ -38,7 +44,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3134,
-      "citation": ""
+      "citation": "教材·第派生#4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-shoufa-zhiliao"
     },
     {
       "chapter": "05-jingjian",
@@ -46,7 +54,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3244,
-      "citation": ""
+      "citation": "教材·第派生#5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-shoufa-zhiliao"
     },
     {
       "chapter": "06-yaotui",
@@ -54,7 +64,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3124,
-      "citation": ""
+      "citation": "教材·第派生#6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-shoufa-zhiliao"
     },
     {
       "chapter": "07-guanjie-songdong",
@@ -62,7 +74,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2946,
-      "citation": ""
+      "citation": "教材·第派生#7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-shoufa-zhiliao"
     },
     {
       "chapter": "08-xiaoer-shoufa",
@@ -70,7 +84,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2983,
-      "citation": ""
+      "citation": "教材·第派生#8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-shoufa-zhiliao"
     },
     {
       "chapter": "09-fengxian-jinji",
@@ -78,7 +94,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3187,
-      "citation": ""
+      "citation": "教材·第派生#9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-shoufa-zhiliao"
     },
     {
       "chapter": "10-pingjia",
@@ -86,7 +104,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2918,
-      "citation": ""
+      "citation": "教材·第派生#10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "gushang-shoufa-zhiliao"
     }
   ],
   "coverage": {

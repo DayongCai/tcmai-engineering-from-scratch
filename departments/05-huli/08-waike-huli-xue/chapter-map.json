@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/08-waike-huli-xue",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,15 +14,21 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3114,
-      "citation": ""
+      "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "02-weishoushu-jichu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3635,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "03-pinggu-jishu",
@@ -30,7 +36,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3291,
-      "citation": ""
+      "citation": "教材·第4、5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "04-ganran-yeti",
@@ -38,63 +46,93 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3230,
-      "citation": ""
+      "citation": "教材·第6、7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "05-bingfazheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3294,
-      "citation": ""
+      "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "06-puwai",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3055,
-      "citation": ""
+      "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "07-shenwai",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3134,
-      "citation": ""
+      "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "08-xiongwai",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2946,
-      "citation": ""
+      "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "09-miniao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2945,
-      "citation": ""
+      "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "10-guke",
-      "textbookChapters": [],
+      "textbookChapters": [
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2973,
-      "citation": ""
+      "citation": "教材·第13章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "11-xueguan-shaoshang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        14
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3035,
-      "citation": ""
+      "citation": "教材·第14章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "12-shoushushi-mazui",
@@ -102,7 +140,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3060,
-      "citation": ""
+      "citation": "教材·第15、16章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     },
     {
       "chapter": "13-zhiliang-pingtai",
@@ -110,24 +150,38 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3065,
-      "citation": ""
+      "citation": "教材·第17、18章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "waike-huli"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      3,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      15,
+      16,
+      17,
+      18
+    ],
     "unmappedCourseChapters": [
       "01-gaishu-moshi",
-      "02-weishoushu-jichu",
       "03-pinggu-jishu",
       "04-ganran-yeti",
-      "05-bingfazheng",
-      "06-puwai",
-      "07-shenwai",
-      "08-xiongwai",
-      "09-miniao",
-      "10-guke",
-      "11-xueguan-shaoshang",
       "12-shoushushi-mazui",
       "13-zhiliang-pingtai"
     ],

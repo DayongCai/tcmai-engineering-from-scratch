@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/02-yi-gu-wen",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,7 +14,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3429,
-      "citation": ""
+      "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "yiguwen"
     },
     {
       "chapter": "02-hanzi-cihui",
@@ -22,15 +24,21 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3184,
-      "citation": ""
+      "citation": "教材·第3、4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "yiguwen"
     },
     {
       "chapter": "03-yufa",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3211,
-      "citation": ""
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "yiguwen"
     },
     {
       "chapter": "04-duanju-jinyi",
@@ -38,23 +46,33 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3423,
-      "citation": ""
+      "citation": "教材·第6、7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "yiguwen"
     },
     {
       "chapter": "05-zhuanji",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3134,
-      "citation": ""
+      "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "yiguwen"
     },
     {
       "chapter": "06-yijing-yilun",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3173,
-      "citation": ""
+      "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "yiguwen"
     },
     {
       "chapter": "07-xuwen-yian",
@@ -62,29 +80,45 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3571,
-      "citation": ""
+      "citation": "教材·第10、11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "yiguwen"
     },
     {
       "chapter": "08-shuzi-renwen",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3037,
-      "citation": ""
+      "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "yiguwen"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      5,
+      8,
+      9,
+      12
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      10,
+      11
+    ],
     "unmappedCourseChapters": [
       "01-gaishu-gongjushu",
       "02-hanzi-cihui",
-      "03-yufa",
       "04-duanju-jinyi",
-      "05-zhuanji",
-      "06-yijing-yilun",
-      "07-xuwen-yian",
-      "08-shuzi-renwen"
+      "07-xuwen-yian"
     ],
     "outOfRangeCitations": []
   }

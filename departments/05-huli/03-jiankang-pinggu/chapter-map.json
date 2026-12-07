@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/03-jiankang-pinggu",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,7 +14,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3101,
-      "citation": ""
+      "citation": "教材·第neike-huli#3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "jiankang-pinggu"
     },
     {
       "chapter": "02-shengli-shiying",
@@ -22,7 +24,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3160,
-      "citation": ""
+      "citation": "教材·第jichu-huli#4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "jiankang-pinggu"
     },
     {
       "chapter": "03-xinli-shiying",
@@ -30,7 +34,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2999,
-      "citation": ""
+      "citation": "教材·第jichu-huli#3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "jiankang-pinggu"
     },
     {
       "chapter": "04-shehui-shiying",
@@ -38,7 +44,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2980,
-      "citation": ""
+      "citation": "教材·第laonian-huli#4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "jiankang-pinggu"
     },
     {
       "chapter": "05-huanjing-shiying",
@@ -46,7 +54,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3044,
-      "citation": ""
+      "citation": "教材·第waike-huli#4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "jiankang-pinggu"
     },
     {
       "chapter": "06-zonghe-panduan",
@@ -54,7 +64,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2963,
-      "citation": ""
+      "citation": "教材·第jichu-huli#14章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "jiankang-pinggu"
     },
     {
       "chapter": "07-jilu-goutong",
@@ -62,7 +74,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2956,
-      "citation": ""
+      "citation": "教材·第neike-huli#5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "jiankang-pinggu"
     },
     {
       "chapter": "08-piancha-zhili",
@@ -70,7 +84,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2977,
-      "citation": ""
+      "citation": "教材·第neike-huli#17章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "jiankang-pinggu"
     }
   ],
   "coverage": {

@@ -1,6 +1,6 @@
 {
   "subject": "02-zhongyao/19-zhongyao-zhuanye-shijian",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,7 +14,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3579,
-      "citation": ""
+      "citation": "教材·第zhongyao-shangpin#4、zhongyao-shangpin#7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-shijian"
     },
     {
       "chapter": "02-jianding-shijian",
@@ -22,7 +24,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3220,
-      "citation": ""
+      "citation": "教材·第zhongyao-jianding#5、zhongyao-jianding#6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-shijian"
     },
     {
       "chapter": "03-paozhi-chejian",
@@ -30,7 +34,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4129,
-      "citation": ""
+      "citation": "教材·第zhongyao-paozhi#5、zhongyao-paozhi#8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-shijian"
     },
     {
       "chapter": "04-zhiji-zhongshi",
@@ -38,7 +44,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3490,
-      "citation": ""
+      "citation": "教材·第zhongyao-yaoji#4、zhongyao-yaoji#7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-shijian"
     },
     {
       "chapter": "05-yaofang-suifang",
@@ -46,7 +54,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3977,
-      "citation": ""
+      "citation": "教材·第linchuang-zhongyao#4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-shijian"
     },
     {
       "chapter": "06-shijian-baogao",
@@ -54,7 +64,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4031,
-      "citation": ""
+      "citation": "教材·第zhongyao-ziyuan#3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyao-shijian"
     }
   ],
   "coverage": {

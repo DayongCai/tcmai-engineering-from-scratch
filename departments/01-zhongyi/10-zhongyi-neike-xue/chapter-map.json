@@ -16,7 +16,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6646,
-      "citation": "教材·第1章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第1章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "02-bianzheng-silu",
@@ -26,7 +27,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8539,
-      "citation": "教材·第2章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第2章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "03-zangfu-bianzheng-gangyao",
@@ -36,7 +38,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7790,
-      "citation": "教材·第3章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第3章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "04-feixi-bingzheng",
@@ -46,7 +49,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8967,
-      "citation": "教材·第4章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第4章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "05-xinxi-bingzheng",
@@ -56,7 +60,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 12213,
-      "citation": "教材·第5章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第5章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "06-piwei-bingzheng",
@@ -66,7 +71,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 11585,
-      "citation": "教材·第6章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第6章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "07-ganxi-bingzheng",
@@ -76,7 +82,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 12606,
-      "citation": "教材·第7章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第7章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "08-shenxi-bingzheng",
@@ -86,7 +93,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 9700,
-      "citation": "教材·第8章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第8章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "09-qixue-jinye-bingzheng",
@@ -96,7 +104,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 5911,
-      "citation": "教材·第9章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第9章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "10-zhiti-jingluo-bingzheng",
@@ -106,7 +115,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6149,
-      "citation": "教材·第10章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第10章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "11-jizheng-chuanranbing",
@@ -116,7 +126,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6026,
-      "citation": "教材·第11章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第11章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "12-shuzihua-ai",
@@ -126,7 +137,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6305,
-      "citation": "教材·第12章（章级对应：本章正文逐条引自该章）"
+      "citation": "教材·第12章（章级对应：本章正文逐条引自该章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "13-zhengfang-liaoxiao",
@@ -134,7 +146,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 8370,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     },
     {
       "chapter": "14-fenxing-icd11",
@@ -142,7 +155,8 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7218,
-      "citation": ""
+      "citation": "",
+      "sourceType": ""
     }
   ],
   "coverage": {

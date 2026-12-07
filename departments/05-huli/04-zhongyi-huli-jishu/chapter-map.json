@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/04-zhongyi-huli-jishu",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,95 +14,141 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2954,
-      "citation": ""
+      "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "02-qiandu-pinggu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2965,
-      "citation": ""
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "03-shuxue-jingluo",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2987,
-      "citation": ""
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "04-anmo-tiefu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2958,
-      "citation": ""
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "05-aijiu-baguan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3430,
-      "citation": ""
+      "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "06-guasha-reyun",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2948,
-      "citation": ""
+      "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "07-erxue-ciji",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3011,
-      "citation": ""
+      "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "08-xunxi-waifu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3011,
-      "citation": ""
+      "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "09-yaoshan-yinshi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3095,
-      "citation": ""
+      "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "10-qingzhi-yangsheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3144,
-      "citation": ""
+      "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "11-chuantong-yundong",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2984,
-      "citation": ""
+      "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "12-zhengzhuang-yingyong",
-      "textbookChapters": [],
+      "textbookChapters": [
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3040,
-      "citation": ""
+      "citation": "教材·第13章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "13-guancha-anquan",
@@ -110,7 +156,9 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3018,
-      "citation": ""
+      "citation": "教材·第14、15、16章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     },
     {
       "chapter": "14-tuiguang-pingtai",
@@ -118,25 +166,36 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3408,
-      "citation": ""
+      "citation": "教材·第17、18章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "zhongyi-huli-jishu"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
     "unmappedCourseChapters": [
       "01-gaishu",
-      "02-qiandu-pinggu",
-      "03-shuxue-jingluo",
-      "04-anmo-tiefu",
-      "05-aijiu-baguan",
-      "06-guasha-reyun",
-      "07-erxue-ciji",
-      "08-xunxi-waifu",
-      "09-yaoshan-yinshi",
-      "10-qingzhi-yangsheng",
-      "11-chuantong-yundong",
-      "12-zhengzhuang-yingyong",
       "13-guancha-anquan",
       "14-tuiguang-pingtai"
     ],
