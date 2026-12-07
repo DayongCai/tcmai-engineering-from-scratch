@@ -32,7 +32,7 @@ function shingles(text, n = 4) {
 const body = shingles(doc);
 
 test('正文规模实测：9064 汉字', () => {
-  assert.strictEqual(hanzi(doc), 9064);
+  assert.strictEqual(hanzi(doc), 9086);
 });
 
 test('分节实测：8 个二级节', () => {
@@ -58,12 +58,12 @@ test('逐节占比合计约等于一百，且每节非空', () => {
 
 test('本章算术自洽：倍差与密度可复算', () => {
   const a = arithmetic();
-  assert.strictEqual(a.body, 9064);
+  assert.strictEqual(a.body, 9086);
   assert.strictEqual(a.sections, 7);
   assert.strictEqual(a.avg, 1181);
   assert.strictEqual(a.ratio, 32.38);
   assert.strictEqual(a.hits, 113);
-  assert.strictEqual(a.density, 12.5);
+  assert.strictEqual(a.density, 12.4);
 });
 
 test('关键词全部在正文出现，且分布可定位', () => {

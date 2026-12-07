@@ -1,133 +1,93 @@
 #!/usr/bin/env node
 /**
- * check_chapter_code_pins.js —— 章节单测里「钉住的实测值」是否还跟正文对得上
+ * check_chapter_code_pins.js —— 逐章跑 code/main.test.js，替 CI 提前抓「钉值过期」
  *
- * 为什么要它：每章 code/main.test.js 钉着从 docs/zh.md 现算的数（正文规模、引文数、
- * 判断句数、关键词命中，或整块 EXPECT）。正文一改（例如插入「承接上一章」），钉值就过期，
- * 而 CI 的 tests/test_chapter_code.js 才会红——本地 npm run check 不含这一项，
- * 于是「本地全绿、CI 红」。本脚本只比钉值、不跑全部断言，4 秒扫完全库。
+ * 为什么不再靠正则比对：全库至少四种写法（s.hanzi / EXPECT 块 / hanzi(doc) / 聚合对象 a.hits），
+ * 每补一种就漏下一种，门自己会假绿（已经假绿过两次，都是 CI 红了才发现）。
+ * 这里直接跑测试，谁也别猜；8 并发把 2,169 章压到分钟级。
  *
- * 两种写法都认：
- *   ① shape/read 派：assert.strictEqual(s.hanzi, N) / c.length / keywords(md)
- *   ② analyze/EXPECT 派：const EXPECT = { hanzi: N, ... }（方剂学、儿科护理学、中药资源学 31 章）
- *
- * 用法：node scripts/check_chapter_code_pins.js [--report]
+ * 用法：
+ *   node scripts/check_chapter_code_pins.js            全库
+ *   node scripts/check_chapter_code_pins.js departments/09-jichu/12-yaoli-xue   只跑一门
  */
 'use strict';
 
 const fs = require('fs');
 const path = require('path');
+const { spawn } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
-const REPORT = process.argv.includes('--report');
-const FIELDS = ['hanzi', 'h1', 'h2', 'h3', 'h4', 'tables', 'paras'];
-const EXPECT_RE = /const EXPECT = (\{[\s\S]*?[\r\n]\};?)/;
+const only = process.argv[2] && !process.argv[2].startsWith('--') ? process.argv[2] : null;
+const WORKERS = 8;
 
-const bad = [];
-let scanned = 0;
-
-function evalExpect(src) {
-  const m = String(src).match(EXPECT_RE);
-  if (!m) return null;
-  const body = m[1].replace(/;\s*$/, '');
-  try { return Function(`return (${body});`)(); } catch (e) { return null; }
+function collect(dir, out) {
+  if (!fs.existsSync(dir)) return out;
+  const chapters = path.join(dir, 'chapters');
+  if (fs.existsSync(chapters)) {
+    for (const d of fs.readdirSync(chapters).sort()) {
+      if (!/^\d\d-/.test(d)) continue;
+      const t = path.join(chapters, d, 'code', 'main.test.js');
+      if (fs.existsSync(t)) out.push(t);
+    }
+    return out;
+  }
+  // 系目录：逐个课程进去
+  for (const d of fs.readdirSync(dir).sort()) {
+    const sub = path.join(dir, d);
+    if (!fs.statSync(sub).isDirectory()) continue;
+    collect(sub, out);
+  }
+  return out;
 }
 
-for (const dept of fs.readdirSync(path.join(ROOT, 'departments')).sort()) {
-  const ddir = path.join(ROOT, 'departments', dept);
-  if (!fs.statSync(ddir).isDirectory()) continue;
-  for (const slug of fs.readdirSync(ddir).sort()) {
-    const cdir = path.join(ddir, slug, 'chapters');
-    if (!fs.existsSync(cdir)) continue;
-    for (const c of fs.readdirSync(cdir).sort()) {
-      if (!/^\d\d-/.test(c)) continue;
-      const dir = path.join(cdir, c);
-      const mainPath = path.join(dir, 'code', 'main.js');
-      const testPath = path.join(dir, 'code', 'main.test.js');
-      if (!fs.existsSync(mainPath) || !fs.existsSync(testPath)) continue;
-      scanned += 1;
-      const label = `${dept}/${slug}/${c}`;
+function runOne(file) {
+  return new Promise((resolve) => {
+    const cwd = path.dirname(path.dirname(file));          // 章目录
+    const rel = path.relative(cwd, file).split(path.sep).join('/');   // code/main.test.js
+    const p = spawn(process.execPath, ['--test', rel], { cwd, stdio: ['ignore', 'pipe', 'pipe'] });
+    let out = '';
+    p.stdout.on('data', (d) => { out += d; });
+    p.stderr.on('data', (d) => { out += d; });
+    p.on('close', (code) => resolve({ file, code, out }));
+  });
+}
 
-      let mod;
-      const origLog = console.log;
-      try {
-        delete require.cache[require.resolve(mainPath)];
-        console.log = () => {};
-        mod = require(mainPath);
-      } catch (e) {
-        console.log = origLog;
-        bad.push(`${label}: main.js 加载失败（${e.message.split('\n')[0]}）`);
-        continue;
-      } finally {
-        console.log = origLog;
+(async () => {
+  const scope = only ? path.resolve(ROOT, only) : path.join(ROOT, 'departments');
+  const files = collect(fs.existsSync(scope) ? scope : path.join(ROOT, 'departments'), []);
+  if (!files.length) {
+    console.error(`✗ 没找到可跑的 main.test.js（范围：${scope}）`);
+    process.exit(2);
+  }
+
+  const bad = [];
+  let i = 0;
+  async function worker() {
+    while (i < files.length) {
+      const f = files[i++];
+      const r = await runOne(f);
+      if (r.code !== 0) {
+        const fail = (r.out.match(/# fail (\d+)/) || [])[1] || '?';
+        const first = (r.out.match(/^not ok \d+ - (.+)$/m) || [])[1] || '';
+        const exp = (r.out.match(/expected: ([\d.]+)/) || [])[1];
+        const act = (r.out.match(/actual: ([\d.]+)/) || [])[1];
+        bad.push({
+          rel: path.relative(ROOT, f).split(path.sep).join('/'),
+          fail, first: first.slice(0, 40), exp, act,
+        });
       }
-
-      const test = fs.readFileSync(testPath, 'utf8');
-      const diffs = [];
-      let checked = false;
-
-      if (mod.shape && mod.read) {
-        const md = mod.read();
-        const s = mod.shape(md);
-        checked = true;
-        for (const k of FIELDS) {
-          const m = test.match(new RegExp(`assert\\.strictEqual\\(s\\.${k},\\s*(\\d+)\\)`));
-          if (m && Number(m[1]) !== s[k]) diffs.push(`s.${k}: 钉 ${m[1]} ≠ 实 ${s[k]}`);
-        }
-        if (mod.citations) {
-          const m = test.match(/assert\.strictEqual\(c\.length,\s*(\d+)\)/);
-          const n = mod.citations(md).length;
-          if (m && Number(m[1]) !== n) diffs.push(`citations: 钉 ${m[1]} ≠ 实 ${n}`);
-        }
-        if (mod.judgments) {
-          const m = test.match(/assert\.strictEqual\(judgments\(md\)\.length,\s*(\d+)\)/);
-          const n = mod.judgments(md).length;
-          if (m && Number(m[1]) !== n) diffs.push(`judgments: 钉 ${m[1]} ≠ 实 ${n}`);
-        }
-        if (mod.keywords && mod.KEYWORDS) {
-          const kw = mod.keywords(md);
-          const block = test.match(/assert\.deepStrictEqual\(keywords\(md\),\s*\{([\s\S]*?)\n\s*\}\)/);
-          if (block) {
-            for (const mm of block[1].matchAll(/(\S+?):\s*(\d+)/g)) {
-              if (Number(mm[2]) !== kw[mm[1]]) diffs.push(`keywords.${mm[1]}: 钉 ${mm[2]} ≠ 实 ${kw[mm[1]]}`);
-            }
-          }
-        }
-      }
-
-      if (mod.analyze) {
-        const exp = evalExpect(test);
-        if (exp) {
-          checked = true;
-          const A = mod.analyze();
-          for (const [k, v] of Object.entries(exp)) {
-            const a = A[k];
-            // EXPECT 里的 tables 是紧凑写法 [[cols,rows],…]，analyze() 给的是富对象——按紧凑形比。
-            if (k === 'tables' && Array.isArray(v) && Array.isArray(a)) {
-              const compact = a.map((t) => [t.cols, t.rows]);
-              if (JSON.stringify(v) !== JSON.stringify(compact)) {
-                diffs.push(`EXPECT.tables: 钉 ${JSON.stringify(v)} ≠ 实 ${JSON.stringify(compact)}`);
-              }
-              continue;
-            }
-            if (typeof v === 'number' && typeof a === 'number' && v !== a) diffs.push(`EXPECT.${k}: 钉 ${v} ≠ 实 ${a}`);
-            else if (Array.isArray(v) && Array.isArray(a) && JSON.stringify(v) !== JSON.stringify(a)) {
-              diffs.push(`EXPECT.${k}: 钉 ${JSON.stringify(v)} ≠ 实 ${JSON.stringify(a)}`);
-            }
-          }
-        }
-      }
-
-      if (!checked) continue;
-      if (diffs.length) bad.push(`${label}:\n    ${diffs.join('\n    ')}`);
     }
   }
-}
+  await Promise.all(Array.from({ length: WORKERS }, worker));
 
-if (bad.length) {
-  console.error(`✗ ${bad.length}/${scanned} 章的单元测试钉值与正文不一致（跑 npm run code:repin <课程目录>）`);
-  (REPORT ? bad : bad.slice(0, 8)).forEach((b) => console.error(`  ${b}`));
-  if (!REPORT && bad.length > 8) console.error(`  …其余 ${bad.length - 8} 章加 --report 查看`);
-  process.exit(1);
-}
-console.log(`✓ 章节单测钉值与正文一致（扫描 ${scanned} 章）`);
+  if (bad.length) {
+    console.error(`✗ ${bad.length}/${files.length} 章的单元测试未通过（先跑 npm run code:repin <课程目录>）`);
+    for (const b of bad.slice(0, 10)) {
+      console.error(`  ${b.rel}`);
+      console.error(`    失败 ${b.fail} 项：${b.first}${b.exp ? `　钉 ${b.exp} ≠ 实 ${b.act}` : ''}`);
+    }
+    if (bad.length > 10) console.error(`  …其余 ${bad.length - 10} 章`);
+    process.exit(1);
+  }
+  console.log(`✓ 章节单元测试全过（${files.length} 章，${WORKERS} 并发）`);
+})();
