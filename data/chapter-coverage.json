@@ -7,10 +7,9 @@
       "status": "partial",
       "chapters": 10,
       "total": 12,
-      "covered": 8,
+      "covered": 9,
       "uncovered": [
         6,
-        8,
         9,
         11
       ],
@@ -1009,9 +1008,8 @@
       "status": "partial",
       "chapters": 6,
       "total": 6,
-      "covered": 4,
+      "covered": 5,
       "uncovered": [
-        5,
         6
       ],
       "unmapped": 0
@@ -1160,12 +1158,9 @@
       "status": "partial",
       "chapters": 8,
       "total": 8,
-      "covered": 4,
+      "covered": 7,
       "uncovered": [
-        1,
-        4,
-        6,
-        7
+        1
       ],
       "unmapped": 0
     },
@@ -1368,6 +1363,464 @@
       "covered": 6,
       "uncovered": [],
       "unmapped": 0
+    }
+  ],
+  "gaps": [
+    {
+      "subject": "01-zhongyi/01-zhongyi-jichu-lilun",
+      "textbookChapter": 6,
+      "title": "经络系统",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/01-zhongyi-jichu-lilun",
+      "textbookChapter": 9,
+      "title": "发病",
+      "nearestCourseChapter": "07-bingyin-bingji",
+      "nearestHits": 5,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/01-zhongyi-jichu-lilun",
+      "textbookChapter": 11,
+      "title": "防治原则",
+      "nearestCourseChapter": "04-xulun",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
+      "textbookChapter": 9,
+      "title": "经络辨证",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 1,
+      "title": "温病学发展简史",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 2,
+      "title": "温病的概念与特点",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 3,
+      "title": "温病的病因与发病",
+      "nearestCourseChapter": "06-qiuzzao-fushu",
+      "nearestHits": 4,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 5,
+      "title": "温病的诊法",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 6,
+      "title": "温病的治疗",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 7,
+      "title": "风温",
+      "nearestCourseChapter": "04-fengwen-chunwen",
+      "nearestHits": 11,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 8,
+      "title": "春温",
+      "nearestCourseChapter": "04-fengwen-chunwen",
+      "nearestHits": 15,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 9,
+      "title": "暑温",
+      "nearestCourseChapter": "05-shuwen-shiwen",
+      "nearestHits": 23,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 10,
+      "title": "湿温",
+      "nearestCourseChapter": "05-shuwen-shiwen",
+      "nearestHits": 38,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 11,
+      "title": "伏暑与秋燥",
+      "nearestCourseChapter": "06-qiuzzao-fushu",
+      "nearestHits": 57,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/09-wenbing-xue",
+      "textbookChapter": 12,
+      "title": "温疫类病证与现代研究",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/10-zhongyi-neike-xue",
+      "textbookChapter": 13,
+      "title": "证候方剂疗效的因果边界",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "01-zhongyi/10-zhongyi-neike-xue",
+      "textbookChapter": 14,
+      "title": "内科分型与ICD-11映射",
+      "nearestCourseChapter": "14-fenxing-icd11",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/01-zhongyaoxue",
+      "textbookChapter": 1,
+      "title": "中药学绪论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/01-zhongyaoxue",
+      "textbookChapter": 2,
+      "title": "中药学发展简史",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/01-zhongyaoxue",
+      "textbookChapter": 30,
+      "title": "临床中药学应用与AI教学平台",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
+      "textbookChapter": 8,
+      "title": "药用动物资源与矿物资源",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
+      "textbookChapter": 9,
+      "title": "中药资源保护",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
+      "textbookChapter": 10,
+      "title": "中药资源开发利用",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
+      "textbookChapter": 11,
+      "title": "中药资源经济与管理",
+      "nearestCourseChapter": "08-gongxu-moxing",
+      "nearestHits": 11,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
+      "textbookChapter": 12,
+      "title": "中药资源数字化与智能化",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/05-zhongyao-jianding-xue",
+      "textbookChapter": 1,
+      "title": "绪论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/05-zhongyao-jianding-xue",
+      "textbookChapter": 11,
+      "title": "茎木皮叶花果实种子类药材鉴定",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "02-zhongyao/08-zhongyao-paozhi-xue",
+      "textbookChapter": 2,
+      "title": "中药炮制与临床疗效",
+      "nearestCourseChapter": "01-mudi-yuanliu",
+      "nearestHits": 5,
+      "verdict": "待核"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 3,
+      "title": "经络腧穴理论的形成及学术发展",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "03-zhenjiu/02-shuxue-xue",
+      "textbookChapter": 1,
+      "title": "",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "03-zhenjiu/04-qigong-xue",
+      "textbookChapter": 9,
+      "title": "健身气功与当代常用功法",
+      "nearestCourseChapter": "03-fanying-piancha",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "03-zhenjiu/04-qigong-xue",
+      "textbookChapter": 11,
+      "title": "中医气功在内科与妇科的应用",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "03-zhenjiu/04-qigong-xue",
+      "textbookChapter": 12,
+      "title": "中医气功在骨伤与康复科的应用",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "03-zhenjiu/05-tuina-xue",
+      "textbookChapter": 11,
+      "title": "推拿康复与养生保健",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "03-zhenjiu/21-zhenjiu-linchuang-lunzhuan",
+      "textbookChapter": 4,
+      "title": "灸法与拔罐的适应证与意外处置",
+      "nearestCourseChapter": "04-jiu-baguan",
+      "nearestHits": 6,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 2,
+      "title": "中医护理的理论基础",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 3,
+      "title": "中医护理的评估方法",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 4,
+      "title": "辨体质与施护",
+      "nearestCourseChapter": "05-zhenghou-shihu",
+      "nearestHits": 12,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 5,
+      "title": "常见证候的辨证施护",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 6,
+      "title": "内科常见病证的辨证施护",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 7,
+      "title": "外科与妇科病证的辨证施护",
+      "nearestCourseChapter": "07-waike-fuke",
+      "nearestHits": 9,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 8,
+      "title": "儿科与老年病证的辨证施护",
+      "nearestCourseChapter": "08-erke-laonian",
+      "nearestHits": 16,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 9,
+      "title": "中医护理技术总论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 11,
+      "title": "刮痧、推拿与穴位技术",
+      "nearestCourseChapter": "11-guasha-tuina",
+      "nearestHits": 34,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 12,
+      "title": "中药外治与熏洗技术",
+      "nearestCourseChapter": "09-jishu-zonglun",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 13,
+      "title": "饮食与情志护理",
+      "nearestCourseChapter": "13-yinshi-qingzhi",
+      "nearestHits": 28,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 14,
+      "title": "中医护理文书与记录",
+      "nearestCourseChapter": "14-wenshu-jilu",
+      "nearestHits": 54,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 15,
+      "title": "中医护理安全与质量",
+      "nearestCourseChapter": "15-anquan-zhiliang",
+      "nearestHits": 2,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 16,
+      "title": "社区与居家中医护理",
+      "nearestCourseChapter": "16-shequ-jujia",
+      "nearestHits": 6,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 17,
+      "title": "中医护理学与 tcmP 平台",
+      "nearestCourseChapter": "01-gaishu",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "05-huli/24-zhongyi-huli-xue",
+      "textbookChapter": 18,
+      "title": "中医护理技术实训与考核导引",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "06-guanli/26-guanli-biye-sheji",
+      "textbookChapter": 6,
+      "title": "知识移交：制度文件与交接",
+      "nearestCourseChapter": "01-xuan-ti",
+      "nearestHits": 1,
+      "verdict": "待核"
+    },
+    {
+      "subject": "08-wuguan/04-yanke-guangxue-yanguang",
+      "textbookChapter": 1,
+      "title": "眼的光学结构：屈光力来自折射率的跃变，不来自透明",
+      "nearestCourseChapter": "01-e41",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "08-wuguan/04-yanke-guangxue-yanguang",
+      "textbookChapter": 2,
+      "title": "屈光不正的类型：先问「哪条路径」，再问「多少度」",
+      "nearestCourseChapter": "02-e42",
+      "nearestHits": 3,
+      "verdict": "待核"
+    },
+    {
+      "subject": "08-wuguan/04-yanke-guangxue-yanguang",
+      "textbookChapter": 4,
+      "title": "验光原理：三个度数都是真的，只有一个是基准",
+      "nearestCourseChapter": "04-e44",
+      "nearestHits": 5,
+      "verdict": "待核"
+    },
+    {
+      "subject": "08-wuguan/10-yanke-yingxiang-jiancha",
+      "textbookChapter": 1,
+      "title": "影像在眼科的位置（从四诊到仪器）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "verdict": "待核"
+    },
+    {
+      "subject": "09-jichu/15-liuxingbing-xue",
+      "textbookChapter": 18,
+      "title": "流行病学与 tcmP 平台",
+      "nearestCourseChapter": "01-xulun",
+      "nearestHits": 15,
+      "verdict": "待核"
     }
   ]
 }

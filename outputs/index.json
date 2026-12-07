@@ -151,14 +151,14 @@
                   "file": "departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/07-bingyin-bingji/outputs/prompt-bingyin-bingji.md",
                   "title": "病因不是一份清单，而是一台从症状倒推的反向机器 · 提示词",
                   "description": null,
-                  "chars": 984
+                  "chars": 986
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/07-bingyin-bingji/outputs/skill-bingyin-bingji.md",
                   "title": "病因不是一份清单，而是一台从症状倒推的反向机器",
                   "description": "病因不是一份清单，而是一台从症状倒推的反向机器——按「定义与采集项：三类病因，两种求因方向 → 成组判据与「不成立」的四种情形 → 落到临床：三个动作与三条边界 → 记录字段与四类失效」走一遍本章判据",
-                  "chars": 873
+                  "chars": 875
                 }
               ]
             },
@@ -211,14 +211,14 @@
                   "file": "departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/10-siwei-fangfa/outputs/prompt-siwei-fangfa.md",
                   "title": "象思维的第一步不是联想，是说清这个象排除了哪些解释 · 提示词",
                   "description": null,
-                  "chars": 1001
+                  "chars": 1003
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/10-siwei-fangfa/outputs/skill-siwei-fangfa.md",
                   "title": "象思维的第一步不是联想，是说清这个象排除了哪些解释",
                   "description": "象思维的第一步不是联想，是说清这个象排除了哪些解释——按「定义与采集项：取象、比类、排他、可验 → 成组判据与「不成立」的四种情形 → 落到临床：三个动作与三条边界 → 记录字段与四类失效」走一遍本章判据",
-                  "chars": 885
+                  "chars": 887
                 }
               ]
             }
@@ -12450,14 +12450,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪 · 提示词",
                   "description": null,
-                  "chars": 1137
+                  "chars": 1164
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪",
                   "description": "选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据",
-                  "chars": 1015
+                  "chars": 1038
                 },
                 {
                   "kind": "prompt",
@@ -12628,14 +12628,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/prompt-05-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件 · 提示词",
                   "description": null,
-                  "chars": 1099
+                  "chars": 1128
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/skill-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件",
                   "description": "答辩不是复述结论，而是当场交代结论的适用条件——按「一段可用的论证，结构上像一条能执行的条文 → 事实判断与价值判断必须分开写 → 枚举与限定：把「等」字写实 → 答辩现场的五个追问与应答」走一遍本章判据",
-                  "chars": 987
+                  "chars": 1012
                 },
                 {
                   "kind": "prompt",
@@ -12746,14 +12746,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/prompt-06-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」 · 提示词",
                   "description": null,
-                  "chars": 1054
+                  "chars": 1081
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/skill-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」",
                   "description": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」——按「移交的三类资产：制度、数据、人 → 主数据与字典：一物多码会让三年数据接不上 → 权限、脱敏与审批：去标识化不等于匿名化 → 运维与升级：服务级别、回退条件、迁移校验」走一遍本章判据",
-                  "chars": 937
+                  "chars": 960
                 },
                 {
                   "kind": "prompt",
@@ -18227,14 +18227,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪 · 提示词",
                   "description": null,
-                  "chars": 1137
+                  "chars": 1164
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪",
                   "description": "选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据",
-                  "chars": 1015
+                  "chars": 1038
                 },
                 {
                   "kind": "prompt",
@@ -18433,14 +18433,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/prompt-05-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件 · 提示词",
                   "description": null,
-                  "chars": 1099
+                  "chars": 1128
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/skill-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件",
                   "description": "答辩不是复述结论，而是当场交代结论的适用条件——按「一段可用的论证，结构上像一条能执行的条文 → 事实判断与价值判断必须分开写 → 枚举与限定：把「等」字写实 → 答辩现场的五个追问与应答」走一遍本章判据",
-                  "chars": 987
+                  "chars": 1012
                 },
                 {
                   "kind": "prompt",
@@ -18551,14 +18551,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/prompt-06-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」 · 提示词",
                   "description": null,
-                  "chars": 1054
+                  "chars": 1081
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/skill-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」",
                   "description": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」——按「移交的三类资产：制度、数据、人 → 主数据与字典：一物多码会让三年数据接不上 → 权限、脱敏与审批：去标识化不等于匿名化 → 运维与升级：服务级别、回退条件、迁移校验」走一遍本章判据",
-                  "chars": 937
+                  "chars": 960
                 },
                 {
                   "kind": "prompt",
@@ -21958,14 +21958,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪 · 提示词",
                   "description": null,
-                  "chars": 1137
+                  "chars": 1164
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪",
                   "description": "选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据",
-                  "chars": 1015
+                  "chars": 1038
                 },
                 {
                   "kind": "prompt",
@@ -22150,14 +22150,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/prompt-05-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件 · 提示词",
                   "description": null,
-                  "chars": 1099
+                  "chars": 1128
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/skill-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件",
                   "description": "答辩不是复述结论，而是当场交代结论的适用条件——按「一段可用的论证，结构上像一条能执行的条文 → 事实判断与价值判断必须分开写 → 枚举与限定：把「等」字写实 → 答辩现场的五个追问与应答」走一遍本章判据",
-                  "chars": 987
+                  "chars": 1012
                 },
                 {
                   "kind": "prompt",
@@ -22268,14 +22268,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/prompt-06-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」 · 提示词",
                   "description": null,
-                  "chars": 1054
+                  "chars": 1081
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/skill-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」",
                   "description": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」——按「移交的三类资产：制度、数据、人 → 主数据与字典：一物多码会让三年数据接不上 → 权限、脱敏与审批：去标识化不等于匿名化 → 运维与升级：服务级别、回退条件、迁移校验」走一遍本章判据",
-                  "chars": 937
+                  "chars": 960
                 },
                 {
                   "kind": "prompt",
@@ -31367,14 +31367,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪 · 提示词",
                   "description": null,
-                  "chars": 1137
+                  "chars": 1164
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪",
                   "description": "选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据",
-                  "chars": 1015
+                  "chars": 1038
                 },
                 {
                   "kind": "prompt",
@@ -31545,14 +31545,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/prompt-05-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件 · 提示词",
                   "description": null,
-                  "chars": 1099
+                  "chars": 1128
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/skill-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件",
                   "description": "答辩不是复述结论，而是当场交代结论的适用条件——按「一段可用的论证，结构上像一条能执行的条文 → 事实判断与价值判断必须分开写 → 枚举与限定：把「等」字写实 → 答辩现场的五个追问与应答」走一遍本章判据",
-                  "chars": 987
+                  "chars": 1012
                 },
                 {
                   "kind": "prompt",
@@ -31663,14 +31663,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/prompt-06-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」 · 提示词",
                   "description": null,
-                  "chars": 1054
+                  "chars": 1081
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/skill-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」",
                   "description": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」——按「移交的三类资产：制度、数据、人 → 主数据与字典：一物多码会让三年数据接不上 → 权限、脱敏与审批：去标识化不等于匿名化 → 运维与升级：服务级别、回退条件、迁移校验」走一遍本章判据",
-                  "chars": 937
+                  "chars": 960
                 },
                 {
                   "kind": "prompt",
@@ -38178,14 +38178,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪 · 提示词",
                   "description": null,
-                  "chars": 1137
+                  "chars": 1164
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪",
                   "description": "选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据",
-                  "chars": 1015
+                  "chars": 1038
                 },
                 {
                   "kind": "prompt",
@@ -38240,14 +38240,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/02-shuju-zhibiao/outputs/prompt-02-shuju-zhibiao.md",
                   "title": "指标不写清分子与分母，后面每个分析都在自证 · 提示词",
                   "description": null,
-                  "chars": 1075
+                  "chars": 1102
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/02-shuju-zhibiao/outputs/skill-shuju-zhibiao.md",
                   "title": "指标不写清分子与分母，后面每个分析都在自证",
                   "description": "指标不写清分子与分母，后面每个分析都在自证——按「二手数据的三道检验：口径、覆盖、可比 → 抽样：概率与非概率的分野 → 核查四法与异常值的双判据 → 频数分布：五步编表与三个特征」走一遍本章判据",
-                  "chars": 964
+                  "chars": 987
                 }
               ]
             },
@@ -38260,14 +38260,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/03-fangan-shixian/outputs/prompt-03-fangan-shixian.md",
                   "title": "选方法不是选结果好看的，是选资料允许的那一个 · 提示词",
                   "description": null,
-                  "chars": 1116
+                  "chars": 1143
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/03-fangan-shixian/outputs/skill-fangan-shixian.md",
                   "title": "选方法不是选结果好看的，是选资料允许的那一个",
                   "description": "选方法不是选结果好看的，是选资料允许的那一个——按「参数与非参数：三条判据 → 编秩的三条硬规则 → 相关与回归：r 与 b 的分工 → 相关不等于因果：四种来源与四条排除」走一遍本章判据",
-                  "chars": 1005
+                  "chars": 1028
                 }
               ]
             },
@@ -38280,14 +38280,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/04-xiaoguo-pingjia/outputs/prompt-04-xiaoguo-pingjia.md",
                   "title": "效果评价的分水岭在视角：站错立场，同一措施会得出相反结论 · 提示词",
                   "description": null,
-                  "chars": 1002
+                  "chars": 1029
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/04-xiaoguo-pingjia/outputs/skill-xiaoguo-pingjia.md",
                   "title": "效果评价的分水岭在视角：站错立场，同一措施会得出相反结论",
                   "description": "效果评价的分水岭在视角：站错立场，同一措施会得出相反结论——按「五步流程：先定视角，再算成本 → 成本识别四类与两条原则 → ICER：比值只说相对 → QALY 与效用：把质量折进时间」走一遍本章判据",
-                  "chars": 886
+                  "chars": 909
                 }
               ]
             },
@@ -38356,14 +38356,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/prompt-05-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件 · 提示词",
                   "description": null,
-                  "chars": 1099
+                  "chars": 1128
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/skill-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件",
                   "description": "答辩不是复述结论，而是当场交代结论的适用条件——按「一段可用的论证，结构上像一条能执行的条文 → 事实判断与价值判断必须分开写 → 枚举与限定：把「等」字写实 → 答辩现场的五个追问与应答」走一遍本章判据",
-                  "chars": 987
+                  "chars": 1012
                 },
                 {
                   "kind": "prompt",
@@ -38474,14 +38474,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/prompt-06-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」 · 提示词",
                   "description": null,
-                  "chars": 1054
+                  "chars": 1081
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/skill-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」",
                   "description": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」——按「移交的三类资产：制度、数据、人 → 主数据与字典：一物多码会让三年数据接不上 → 权限、脱敏与审批：去标识化不等于匿名化 → 运维与升级：服务级别、回退条件、迁移校验」走一遍本章判据",
-                  "chars": 937
+                  "chars": 960
                 },
                 {
                   "kind": "prompt",
@@ -42609,14 +42609,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪 · 提示词",
                   "description": null,
-                  "chars": 1137
+                  "chars": 1164
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪",
                   "description": "选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据",
-                  "chars": 1015
+                  "chars": 1038
                 },
                 {
                   "kind": "prompt",
@@ -42787,14 +42787,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/prompt-05-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件 · 提示词",
                   "description": null,
-                  "chars": 1099
+                  "chars": 1128
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/skill-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件",
                   "description": "答辩不是复述结论，而是当场交代结论的适用条件——按「一段可用的论证，结构上像一条能执行的条文 → 事实判断与价值判断必须分开写 → 枚举与限定：把「等」字写实 → 答辩现场的五个追问与应答」走一遍本章判据",
-                  "chars": 987
+                  "chars": 1012
                 },
                 {
                   "kind": "prompt",
@@ -42905,14 +42905,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/prompt-06-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」 · 提示词",
                   "description": null,
-                  "chars": 1054
+                  "chars": 1081
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/skill-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」",
                   "description": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」——按「移交的三类资产：制度、数据、人 → 主数据与字典：一物多码会让三年数据接不上 → 权限、脱敏与审批：去标识化不等于匿名化 → 运维与升级：服务级别、回退条件、迁移校验」走一遍本章判据",
-                  "chars": 937
+                  "chars": 960
                 },
                 {
                   "kind": "prompt",
@@ -44614,14 +44614,14 @@
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/prompt-01-e101.md",
                   "title": "仪器不是四诊的升级版，它只补了人眼进不去的那一层 · 提示词",
                   "description": null,
-                  "chars": 829
+                  "chars": 852
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/skill-e101.md",
                   "title": "仪器不是四诊的升级版，它只补了人眼进不去的那一层",
                   "description": "仪器不是四诊的升级版，它只补了人眼进不去的那一层——按「结构与功能是两类信息，不能互相折算 → 四区的可及性差得很远，只有一区必须靠窗口 → 影像能答五问，答不了六问 → 闸门是四问，不是三问」走一遍本章判据",
-                  "chars": 717
+                  "chars": 736
                 }
               ]
             },
@@ -44634,14 +44634,14 @@
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/02-e102/outputs/prompt-02-e102.md",
                   "title": "解剖基线不是一张数值表，是一组对应关系 · 提示词",
                   "description": null,
-                  "chars": 807
+                  "chars": 828
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/02-e102/outputs/skill-e102.md",
                   "title": "解剖基线不是一张数值表，是一组对应关系",
                   "description": "解剖基线不是一张数值表，是一组对应关系——按「看断面，第一句话必须是「这是哪一层」 → 介质是门槛，不是背景 → 两套血管，决定缺血的归属 → 视路的交叉规则：形状即定位」走一遍本章判据",
-                  "chars": 700
+                  "chars": 717
                 }
               ]
             },
@@ -44654,14 +44654,14 @@
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/03-e103/outputs/prompt-03-e103.md",
                   "title": "外障一望即知，影像在这里只做记录，不做诊断 · 提示词",
                   "description": null,
-                  "chars": 878
+                  "chars": 899
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/03-e103/outputs/skill-e103.md",
                   "title": "外障一望即知，影像在这里只做记录，不做诊断",
                   "description": "外障一望即知，影像在这里只做记录，不做诊断——按「三层观察里，影像只占第三层 → 五条加分，三种不加分 → 照相只做三件事，四种手段各守边界 → 形态记录的最小集是五格，另有三项哨兵」走一遍本章判据",
-                  "chars": 769
+                  "chars": 786
                 }
               ]
             },
@@ -44674,14 +44674,14 @@
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/04-e104/outputs/prompt-04-e104.md",
                   "title": "浑浊时读断面，读到的不是「看不清」，是「看起来像缺了一层」 · 提示词",
                   "description": null,
-                  "chars": 747
+                  "chars": 770
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/04-e104/outputs/skill-e104.md",
                   "title": "浑浊时读断面，读到的不是「看不清」，是「看起来像缺了一层」",
                   "description": "浑浊时读断面，读到的不是「看不清」，是「看起来像缺了一层」——按「通路通不通，决定后面三步用哪套手段 → 四类手段，四句话，三条组合规则 → 断面的四层判断：连续·厚度·反射·界面 → 造影只回答三件事」走一遍本章判据",
-                  "chars": 630
+                  "chars": 649
                 }
               ]
             },
@@ -44694,14 +44694,14 @@
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/05-e105/outputs/prompt-05-e105.md",
                   "title": "杯盘比可以记，不能单独承担判读 · 提示词",
                   "description": null,
-                  "chars": 690
+                  "chars": 710
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/05-e105/outputs/skill-e105.md",
                   "title": "杯盘比可以记，不能单独承担判读",
                   "description": "杯盘比可以记，不能单独承担判读——按「双轨：结构与功能测的不是同一个对象 → 结构侧不是「拍一张照」，是三组记录 → 视野是序列，趋势要三根柱子 → 结构—功能不一致时，先问是哪一种」走一遍本章判据",
-                  "chars": 587
+                  "chars": 603
                 }
               ]
             },
@@ -44714,14 +44714,14 @@
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/06-e106/outputs/prompt-06-e106.md",
                   "title": "出血的层次携带病程信息，面积不携带 · 提示词",
                   "description": null,
-                  "chars": 663
+                  "chars": 684
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/06-e106/outputs/skill-e106.md",
                   "title": "出血的层次携带病程信息，面积不携带",
                   "description": "出血的层次携带病程信息，面积不携带——按「形态决定层次，层次决定威胁 → 三层最小集与三句固定句式 → 量与程：三个相对标尺，三条时程线索 → 复查间隔由四件事决定，不给天数」走一遍本章判据",
-                  "chars": 558
+                  "chars": 575
                 }
               ]
             },
@@ -44734,14 +44734,14 @@
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/07-e107/outputs/prompt-07-e107.md",
                   "title": "报告的好坏不在信息多少，在三段的分工 · 提示词",
                   "description": null,
-                  "chars": 804
+                  "chars": 825
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/07-e107/outputs/skill-e107.md",
                   "title": "报告的好坏不在信息多少，在三段的分工",
                   "description": "报告的好坏不在信息多少，在三段的分工——按「三段式：三段各自对不同的读者负责 → 建议只有三档，强度必须由所见推出 → 复查项由主诉加首诊所见决定，不由套餐决定 → 四类情形必须提前复查，第五类必须立即联系」走一遍本章判据",
-                  "chars": 698
+                  "chars": 715
                 }
               ]
             },
@@ -44754,14 +44754,14 @@
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/08-e108/outputs/prompt-08-e108.md",
                   "title": "密码泄露了可以改，虹膜泄露了不能换 · 提示词",
                   "description": null,
-                  "chars": 758
+                  "chars": 779
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/08-e108/outputs/skill-e108.md",
                   "title": "密码泄露了可以改，虹膜泄露了不能换",
                   "description": "密码泄露了可以改，虹膜泄露了不能换——按「三条来路：可识别、生物特征、内容与身份耦合 → 采集端的三条规则，第三条最难 → 去标识的边界要按字段定，不按感觉定 → 借阅与二次使用：三种情形，义务不同」走一遍本章判据",
-                  "chars": 653
+                  "chars": 670
                 }
               ]
             }
@@ -45982,14 +45982,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪 · 提示词",
                   "description": null,
-                  "chars": 1137
+                  "chars": 1164
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪",
                   "description": "选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据",
-                  "chars": 1015
+                  "chars": 1038
                 },
                 {
                   "kind": "prompt",
@@ -46174,14 +46174,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/prompt-05-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件 · 提示词",
                   "description": null,
-                  "chars": 1099
+                  "chars": 1128
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/skill-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件",
                   "description": "答辩不是复述结论，而是当场交代结论的适用条件——按「一段可用的论证，结构上像一条能执行的条文 → 事实判断与价值判断必须分开写 → 枚举与限定：把「等」字写实 → 答辩现场的五个追问与应答」走一遍本章判据",
-                  "chars": 987
+                  "chars": 1012
                 },
                 {
                   "kind": "prompt",
@@ -46292,14 +46292,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/prompt-06-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」 · 提示词",
                   "description": null,
-                  "chars": 1054
+                  "chars": 1081
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/skill-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」",
                   "description": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」——按「移交的三类资产：制度、数据、人 → 主数据与字典：一物多码会让三年数据接不上 → 权限、脱敏与审批：去标识化不等于匿名化 → 运维与升级：服务级别、回退条件、迁移校验」走一遍本章判据",
-                  "chars": 937
+                  "chars": 960
                 },
                 {
                   "kind": "prompt",
@@ -54357,14 +54357,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪 · 提示词",
                   "description": null,
-                  "chars": 1137
+                  "chars": 1164
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题的标准不是「有意义」，而是能否在一个学期内被证伪",
                   "description": "选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据",
-                  "chars": 1015
+                  "chars": 1038
                 },
                 {
                   "kind": "prompt",
@@ -54535,14 +54535,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/prompt-05-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件 · 提示词",
                   "description": null,
-                  "chars": 1099
+                  "chars": 1128
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/outputs/skill-lunwen-dabian.md",
                   "title": "答辩不是复述结论，而是当场交代结论的适用条件",
                   "description": "答辩不是复述结论，而是当场交代结论的适用条件——按「一段可用的论证，结构上像一条能执行的条文 → 事实判断与价值判断必须分开写 → 枚举与限定：把「等」字写实 → 答辩现场的五个追问与应答」走一遍本章判据",
-                  "chars": 987
+                  "chars": 1012
                 },
                 {
                   "kind": "prompt",
@@ -54653,14 +54653,14 @@
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/prompt-06-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」 · 提示词",
                   "description": null,
-                  "chars": 1054
+                  "chars": 1081
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/26-guanli-biye-sheji/chapters/06-zhishi-yijiao/outputs/skill-zhishi-yijiao.md",
                   "title": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」",
                   "description": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」——按「移交的三类资产：制度、数据、人 → 主数据与字典：一物多码会让三年数据接不上 → 权限、脱敏与审批：去标识化不等于匿名化 → 运维与升级：服务级别、回退条件、迁移校验」走一遍本章判据",
-                  "chars": 937
+                  "chars": 960
                 },
                 {
                   "kind": "prompt",
@@ -54905,7 +54905,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 984
+      "chars": 986
     },
     {
       "dept": "中医系",
@@ -54920,7 +54920,7 @@
       "name": "bingyin-bingji",
       "description": "病因不是一份清单，而是一台从症状倒推的反向机器——按「定义与采集项：三类病因，两种求因方向 → 成组判据与「不成立」的四种情形 → 落到临床：三个动作与三条边界 → 记录字段与四类失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 873
+      "chars": 875
     },
     {
       "dept": "中医系",
@@ -54995,7 +54995,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1001
+      "chars": 1003
     },
     {
       "dept": "中医系",
@@ -55010,7 +55010,7 @@
       "name": "siwei-fangfa",
       "description": "象思维的第一步不是联想，是说清这个象排除了哪些解释——按「定义与采集项：取象、比类、排他、可验 → 成组判据与「不成立」的四种情形 → 落到临床：三个动作与三条边界 → 记录字段与四类失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 885
+      "chars": 887
     },
     {
       "dept": "中医系",
@@ -100865,7 +100865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1137
+      "chars": 1164
     },
     {
       "dept": "管理系",
@@ -100880,7 +100880,7 @@
       "name": "xuan-ti",
       "description": "选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1015
+      "chars": 1038
     },
     {
       "dept": "管理系",
@@ -100895,7 +100895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1075
+      "chars": 1102
     },
     {
       "dept": "管理系",
@@ -100910,7 +100910,7 @@
       "name": "shuju-zhibiao",
       "description": "指标不写清分子与分母，后面每个分析都在自证——按「二手数据的三道检验：口径、覆盖、可比 → 抽样：概率与非概率的分野 → 核查四法与异常值的双判据 → 频数分布：五步编表与三个特征」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 964
+      "chars": 987
     },
     {
       "dept": "管理系",
@@ -100925,7 +100925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1116
+      "chars": 1143
     },
     {
       "dept": "管理系",
@@ -100940,7 +100940,7 @@
       "name": "fangan-shixian",
       "description": "选方法不是选结果好看的，是选资料允许的那一个——按「参数与非参数：三条判据 → 编秩的三条硬规则 → 相关与回归：r 与 b 的分工 → 相关不等于因果：四种来源与四条排除」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1005
+      "chars": 1028
     },
     {
       "dept": "管理系",
@@ -100955,7 +100955,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1002
+      "chars": 1029
     },
     {
       "dept": "管理系",
@@ -100970,7 +100970,7 @@
       "name": "xiaoguo-pingjia",
       "description": "效果评价的分水岭在视角：站错立场，同一措施会得出相反结论——按「五步流程：先定视角，再算成本 → 成本识别四类与两条原则 → ICER：比值只说相对 → QALY 与效用：把质量折进时间」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 886
+      "chars": 909
     },
     {
       "dept": "管理系",
@@ -100985,7 +100985,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1099
+      "chars": 1128
     },
     {
       "dept": "管理系",
@@ -101000,7 +101000,7 @@
       "name": "lunwen-dabian",
       "description": "答辩不是复述结论，而是当场交代结论的适用条件——按「一段可用的论证，结构上像一条能执行的条文 → 事实判断与价值判断必须分开写 → 枚举与限定：把「等」字写实 → 答辩现场的五个追问与应答」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 987
+      "chars": 1012
     },
     {
       "dept": "管理系",
@@ -101015,7 +101015,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1054
+      "chars": 1081
     },
     {
       "dept": "管理系",
@@ -101030,7 +101030,7 @@
       "name": "zhishi-yijiao",
       "description": "移交的验收标准是「人走了系统还在转」，不是「文档齐了」——按「移交的三类资产：制度、数据、人 → 主数据与字典：一物多码会让三年数据接不上 → 权限、脱敏与审批：去标识化不等于匿名化 → 运维与升级：服务级别、回退条件、迁移校验」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 937
+      "chars": 960
     },
     {
       "dept": "智能系",
@@ -108365,7 +108365,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 829
+      "chars": 852
     },
     {
       "dept": "五官口腔系",
@@ -108380,7 +108380,7 @@
       "name": "e101",
       "description": "仪器不是四诊的升级版，它只补了人眼进不去的那一层——按「结构与功能是两类信息，不能互相折算 → 四区的可及性差得很远，只有一区必须靠窗口 → 影像能答五问，答不了六问 → 闸门是四问，不是三问」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 717
+      "chars": 736
     },
     {
       "dept": "五官口腔系",
@@ -108395,7 +108395,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 807
+      "chars": 828
     },
     {
       "dept": "五官口腔系",
@@ -108410,7 +108410,7 @@
       "name": "e102",
       "description": "解剖基线不是一张数值表，是一组对应关系——按「看断面，第一句话必须是「这是哪一层」 → 介质是门槛，不是背景 → 两套血管，决定缺血的归属 → 视路的交叉规则：形状即定位」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 700
+      "chars": 717
     },
     {
       "dept": "五官口腔系",
@@ -108425,7 +108425,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 878
+      "chars": 899
     },
     {
       "dept": "五官口腔系",
@@ -108440,7 +108440,7 @@
       "name": "e103",
       "description": "外障一望即知，影像在这里只做记录，不做诊断——按「三层观察里，影像只占第三层 → 五条加分，三种不加分 → 照相只做三件事，四种手段各守边界 → 形态记录的最小集是五格，另有三项哨兵」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 769
+      "chars": 786
     },
     {
       "dept": "五官口腔系",
@@ -108455,7 +108455,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 747
+      "chars": 770
     },
     {
       "dept": "五官口腔系",
@@ -108470,7 +108470,7 @@
       "name": "e104",
       "description": "浑浊时读断面，读到的不是「看不清」，是「看起来像缺了一层」——按「通路通不通，决定后面三步用哪套手段 → 四类手段，四句话，三条组合规则 → 断面的四层判断：连续·厚度·反射·界面 → 造影只回答三件事」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 630
+      "chars": 649
     },
     {
       "dept": "五官口腔系",
@@ -108485,7 +108485,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 690
+      "chars": 710
     },
     {
       "dept": "五官口腔系",
@@ -108500,7 +108500,7 @@
       "name": "e105",
       "description": "杯盘比可以记，不能单独承担判读——按「双轨：结构与功能测的不是同一个对象 → 结构侧不是「拍一张照」，是三组记录 → 视野是序列，趋势要三根柱子 → 结构—功能不一致时，先问是哪一种」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 587
+      "chars": 603
     },
     {
       "dept": "五官口腔系",
@@ -108515,7 +108515,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 663
+      "chars": 684
     },
     {
       "dept": "五官口腔系",
@@ -108530,7 +108530,7 @@
       "name": "e106",
       "description": "出血的层次携带病程信息，面积不携带——按「形态决定层次，层次决定威胁 → 三层最小集与三句固定句式 → 量与程：三个相对标尺，三条时程线索 → 复查间隔由四件事决定，不给天数」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 558
+      "chars": 575
     },
     {
       "dept": "五官口腔系",
@@ -108545,7 +108545,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 804
+      "chars": 825
     },
     {
       "dept": "五官口腔系",
@@ -108560,7 +108560,7 @@
       "name": "e107",
       "description": "报告的好坏不在信息多少，在三段的分工——按「三段式：三段各自对不同的读者负责 → 建议只有三档，强度必须由所见推出 → 复查项由主诉加首诊所见决定，不由套餐决定 → 四类情形必须提前复查，第五类必须立即联系」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 698
+      "chars": 715
     },
     {
       "dept": "五官口腔系",
@@ -108575,7 +108575,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 758
+      "chars": 779
     },
     {
       "dept": "五官口腔系",
@@ -108590,7 +108590,7 @@
       "name": "e108",
       "description": "密码泄露了可以改，虹膜泄露了不能换——按「三条来路：可识别、生物特征、内容与身份耦合 → 采集端的三条规则，第三条最难 → 去标识的边界要按字段定，不按感觉定 → 借阅与二次使用：三种情形，义务不同」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 653
+      "chars": 670
     },
     {
       "dept": "五官口腔系",

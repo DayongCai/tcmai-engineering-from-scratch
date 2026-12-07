@@ -44,14 +44,15 @@
     {
       "chapter": "04-e104",
       "textbookChapters": [
+        4,
         5
       ],
       "outOfRange": [
         11
       ],
       "noTextbookCounterpart": false,
-      "chars": 4142,
-      "citation": "教材·第5章·5.2.1（眼科器械检查）；教材·第11章·11.2.2（圆翳内障）"
+      "chars": 4153,
+      "citation": "教材·第5章·5.2.1（眼科器械检查）；教材·第11章·11.2.2（圆翳内障）；章级对应教材·第4章（同名章）"
     },
     {
       "chapter": "05-e105",
@@ -65,23 +66,27 @@
     },
     {
       "chapter": "06-e106",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [
         11
       ],
       "noTextbookCounterpart": false,
-      "chars": 4174,
-      "citation": "教材·第11章·11.2.3（眼底病）；教材·第11章·11.2.4（眼底病证治）"
+      "chars": 4185,
+      "citation": "教材·第11章·11.2.3（眼底病）；教材·第11章·11.2.4（眼底病证治）；章级对应教材·第6章（同名章）"
     },
     {
       "chapter": "07-e107",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [
         11
       ],
       "noTextbookCounterpart": false,
-      "chars": 4148,
-      "citation": "教材·第11章·11.2.4（眼底病证治）；教材·第11章·11.1.1（概述与病因病机）"
+      "chars": 4159,
+      "citation": "教材·第11章·11.2.4（眼底病证治）；教材·第11章·11.1.1（概述与病因病机）；章级对应教材·第7章（同名章）"
     },
     {
       "chapter": "08-e108",
@@ -98,14 +103,14 @@
     "coveredTextbookChapters": [
       2,
       3,
+      4,
       5,
+      6,
+      7,
       8
     ],
     "uncoveredTextbookChapters": [
-      1,
-      4,
-      6,
-      7
+      1
     ],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [
@@ -121,7 +126,7 @@
         "numbers": [
           11
         ],
-        "citation": "教材·第5章·5.2.1（眼科器械检查）；教材·第11章·11.2.2（圆翳内障）"
+        "citation": "教材·第5章·5.2.1（眼科器械检查）；教材·第11章·11.2.2（圆翳内障）；章级对应教材·第4章（同名章）"
       },
       {
         "chapter": "05-e105",
@@ -135,14 +140,14 @@
         "numbers": [
           11
         ],
-        "citation": "教材·第11章·11.2.3（眼底病）；教材·第11章·11.2.4（眼底病证治）"
+        "citation": "教材·第11章·11.2.3（眼底病）；教材·第11章·11.2.4（眼底病证治）；章级对应教材·第6章（同名章）"
       },
       {
         "chapter": "07-e107",
         "numbers": [
           11
         ],
-        "citation": "教材·第11章·11.2.4（眼底病证治）；教材·第11章·11.1.1（概述与病因病机）"
+        "citation": "教材·第11章·11.2.4（眼底病证治）；教材·第11章·11.1.1（概述与病因病机）；章级对应教材·第7章（同名章）"
       }
     ]
   }

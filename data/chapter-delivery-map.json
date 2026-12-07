@@ -314,7 +314,7 @@
       "n": 7,
       "slug": "bingyin-bingji",
       "title": "第 7 章 · 病因不是一份清单，而是一台从症状倒推的反向机器",
-      "hanzi": 3436,
+      "hanzi": 3447,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/07-bingyin-bingji/code/main.js",
@@ -75626,7 +75626,7 @@
       "n": 5,
       "slug": "lunwen-dabian",
       "title": "第 5 章 · 答辩不是复述结论，而是当场交代结论的适用条件",
-      "hanzi": 3009,
+      "hanzi": 3020,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/26-guanli-biye-sheji/chapters/05-lunwen-dabian/code/main.js",
@@ -87857,7 +87857,7 @@
       "n": 4,
       "slug": "e104",
       "title": "第 4 章 · 浑浊时读断面，读到的不是「看不清」，是「看起来像缺了一层」",
-      "hanzi": 4142,
+      "hanzi": 4153,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/04-e104/code/main.js",
@@ -87955,7 +87955,7 @@
       "n": 6,
       "slug": "e106",
       "title": "第 6 章 · 出血的层次携带病程信息，面积不携带",
-      "hanzi": 4174,
+      "hanzi": 4185,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/06-e106/code/main.js",
@@ -88004,7 +88004,7 @@
       "n": 7,
       "slug": "e107",
       "title": "第 7 章 · 报告的好坏不在信息多少，在三段的分工",
-      "hanzi": 4148,
+      "hanzi": 4159,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/07-e107/code/main.js",

@@ -170,10 +170,51 @@ if (partial.length) {
   }
 }
 
+// 缺口台账：每个未覆盖的教材章记一条，附「课程里最像的那一章」作为下一步核对的入口。
+function textbookTitles(dept, slug) {
+  const td = path.join(ROOT, 'textbooks', dept, slug);
+  const out = {};
+  if (!fs.existsSync(td)) return out;
+  for (const f of fs.readdirSync(td)) {
+    const m = f.match(/^\d\d-第(\d+)章-(.+)\.md$/);
+    if (m) out[Number(m[1])] = m[2];
+  }
+  return out;
+}
+
+const gaps = [];
+for (const item of list.filter((x) => x.uncovered.length)) {
+  const [dept, slug] = item.subject.split('/');
+  const titles = textbookTitles(dept, slug);
+  const cdir = path.join(ROOT, 'departments', dept, slug, 'chapters');
+  const docs = {};
+  for (const c of fs.readdirSync(cdir)) {
+    const f = path.join(cdir, c, 'docs', 'zh.md');
+    if (/^\d\d-/.test(c) && fs.existsSync(f)) docs[c] = fs.readFileSync(f, 'utf8');
+  }
+  for (const n of item.uncovered) {
+    const title = titles[n] || '';
+    const terms = title.split(/[与和及、：:，,]/).filter((w) => w.length >= 2).slice(0, 3);
+    let best = null;
+    for (const [c, d] of Object.entries(docs)) {
+      const hits = terms.reduce((a, w) => a + (d.split(w).length - 1), 0);
+      if (hits > 0 && (!best || hits > best.hits)) best = { chapter: c, hits };
+    }
+    gaps.push({
+      subject: item.subject, textbookChapter: n, title,
+      nearestCourseChapter: best ? best.chapter : null,
+      nearestHits: best ? best.hits : 0,
+      // 判定只给「待核」，不给「真缺」：真缺要人读过才能下结论。
+      verdict: '待核',
+    });
+  }
+}
+
 const summary = {
   generatedBy: 'scripts/build_chapter_map.js',
   why: '判定教材章是否被课程章覆盖；章数差本身不是缺口，未登记也不等于未覆盖',
   courses: list.map(({ stale, ...rest }) => rest),
+  gaps,
 };
 const sumPath = path.join(ROOT, 'data', 'chapter-coverage.json');
 if (WRITE) {
