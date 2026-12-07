@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/13-huli-guanli-xue",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,64 +10,100 @@
   "chapters": [
     {
       "chapter": "01-zuzhi-gangwei",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3541,
-      "citation": ""
+      "citation": "第 1 章·1.1.2（管理者的角色与职责类别）、第 2 章·2.1.2（一般管理理论与行政组织理论）、第 3 章·3.1.2（护理管理中的伦理问题类别）、第 4 章·4.1.2（计划的类型与层次）、第 5 章·5.1.2（组织设计的原则）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。"
     },
     {
       "chapter": "02-renli-paiban",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6,
+        7,
+        8,
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3495,
-      "citation": ""
+      "citation": "第 6 章·6.1.2（需求评估的方法类别）、第 7 章·7.1.2（培训计划的内容与审批要求）、第 8 章·8.1.2（领导理论的主要内容类别）、第 9 章·9.1.2（管理沟通的渠道类别）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。"
     },
     {
       "chapter": "03-zhiliang-gaijin",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10,
+        17
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3292,
-      "citation": ""
+      "citation": "第 10 章·10.1.2（护理质量的维度与要素类别）、第 17 章·17.1.2（数字化管理的流程要求）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。"
     },
     {
       "chapter": "04-buliang-genyin",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11,
+        15,
+        16
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3521,
-      "citation": ""
+      "citation": "第 11 章·11.1.2（患者安全目标的落实要求）、第 15 章·15.1.2（安全文化的构成要素类别）、第 16 章·16.1.2（应对的基本原则）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。"
     },
     {
       "chapter": "05-jixiao-chengben",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12,
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3349,
-      "citation": ""
+      "citation": "第 12 章·12.1.2（绩效评价的目的与原则）、第 13 章·13.1.2（成本的构成类别）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。"
     },
     {
       "chapter": "06-xinxihua-zhili",
-      "textbookChapters": [],
+      "textbookChapters": [
+        14,
+        18
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3043,
-      "citation": ""
+      "citation": "第 14 章·14.1.2（护理信息系统的功能模块类别）、第 18 章·18.1.2（单元库的构成与使用要求）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-zuzhi-gangwei",
-      "02-renli-paiban",
-      "03-zhiliang-gaijin",
-      "04-buliang-genyin",
-      "05-jixiao-chengben",
-      "06-xinxihua-zhili"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

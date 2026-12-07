@@ -45,12 +45,14 @@
     },
     {
       "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 12,
       "total": 14,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 12
+      "covered": 13,
+      "uncovered": [
+        9
+      ],
+      "unmapped": 0
     },
     {
       "subject": "01-zhongyi/06-neijing-xuandu",
@@ -81,21 +83,36 @@
     },
     {
       "subject": "01-zhongyi/09-wenbing-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 12,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 10
+      "covered": 1,
+      "uncovered": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unmapped": 9
     },
     {
       "subject": "01-zhongyi/10-zhongyi-neike-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 14,
       "total": 14,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 14
+      "covered": 12,
+      "uncovered": [
+        13,
+        14
+      ],
+      "unmapped": 2
     },
     {
       "subject": "01-zhongyi/11-zhongyi-waike-xue",
@@ -117,16 +134,16 @@
     },
     {
       "subject": "01-zhongyi/13-zhongyi-erke-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 14,
       "total": 14,
-      "covered": 0,
+      "covered": 14,
       "uncovered": [],
-      "unmapped": 14
+      "unmapped": 0
     },
     {
       "subject": "01-zhongyi/14-zhongyi-zhenghou-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 27,
       "total": 12,
       "covered": 0,
@@ -648,12 +665,12 @@
     },
     {
       "subject": "05-huli/07-neike-huli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 14,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 14
+      "unmapped": 0
     },
     {
       "subject": "05-huli/08-waike-huli-xue",
@@ -693,21 +710,21 @@
     },
     {
       "subject": "05-huli/13-huli-guanli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 6,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 0
     },
     {
       "subject": "05-huli/14-huli-lunli-fagui",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 6,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 0
     },
     {
       "subject": "05-huli/15-huli-yanjiu-zhengxun",
@@ -738,12 +755,12 @@
     },
     {
       "subject": "05-huli/18-huli-zonghe-jineng",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "05-huli/19-huli-renwen-goutong",
@@ -756,12 +773,12 @@
     },
     {
       "subject": "05-huli/20-jijiu-huli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "05-huli/21-laonian-huli-xue",
@@ -792,12 +809,29 @@
     },
     {
       "subject": "05-huli/24-zhongyi-huli-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 18
+      "covered": 2,
+      "uncovered": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "unmapped": 16
     },
     {
       "subject": "05-huli/25-zhongyi-linchuang-huli",
@@ -1272,21 +1306,21 @@
     },
     {
       "subject": "09-jichu/11-bingli-shengli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 53,
       "total": 53,
-      "covered": 0,
+      "covered": 53,
       "uncovered": [],
-      "unmapped": 53
+      "unmapped": 0
     },
     {
       "subject": "09-jichu/12-yaoli-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 49,
       "total": 49,
-      "covered": 0,
+      "covered": 49,
       "uncovered": [],
-      "unmapped": 49
+      "unmapped": 0
     },
     {
       "subject": "09-jichu/13-mianyi-bingyuan-shengwu",

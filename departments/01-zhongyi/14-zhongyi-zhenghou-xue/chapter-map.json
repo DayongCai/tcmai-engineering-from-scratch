@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/14-zhongyi-zhenghou-xue",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -14,7 +14,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3227,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第一至三节（证的含义、证的内容、证的表现形式）。计数取自 `standards/zhenghou-cidian/结构.json` 与 `standards/zhenghou/units.json`（概论 51 单元 / 27,241 汉字）。"
     },
     {
       "chapter": "02-s02-zheng-de-neirong",
@@ -22,7 +22,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3143,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第二节（证的内容）、第四节（证的结构）。证象格数取自 `standards/zhenghou-cidian/证象学.json`，张量取自 `张量.json`（shape 22×45×108）。"
     },
     {
       "chapter": "03-s03-mingming-yu-fenlei",
@@ -30,7 +30,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3125,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第五节（证的命名）、第六节（证的分类）。门类证计数取自 `standards/zhenghou-cidian/结构.json`，病位表取自同书表 1。"
     },
     {
       "chapter": "04-s04-neihan-waiyan",
@@ -38,7 +38,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3149,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第七节（证的内涵和外延）、第三节（证的表现形式）。类名计数取自 `standards/zhenghou-cidian/结构.json`；外延链与病位外延组取自第七节原文。"
     },
     {
       "chapter": "05-s05-chuanbian",
@@ -46,7 +46,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3075,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第八节（证的传变，13 单元 / 2,881 汉字）。原文层 `standards/zhenghou-cidian/正文-概论.json`，单元层 `standards/zhenghou/units.json`。"
     },
     {
       "chapter": "06-s06-qiuyin-shang",
@@ -54,7 +54,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3109,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第九节·一（辨证求因，风至燥六目）。字数取自 `standards/zhenghou/units.json`（三级单元逐条），候数取自 `standards/zhenghou-cidian/结构.json`。"
     },
     {
       "chapter": "07-s07-qiuyin-xia",
@@ -62,7 +62,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3047,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第九节·一（辨证求因，火至虚九目）。字数取自 `standards/zhenghou/units.json`，候数取自 `standards/zhenghou-cidian/结构.json`。"
     },
     {
       "chapter": "08-s08-sheny-in-dingwei",
@@ -70,7 +70,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3033,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第九节·二（审因定位，十二目）。字数取自 `standards/zhenghou/units.json`，位名计数取自 `standards/zhenghou-cidian/结构.json`（`wei` 字段去重）。"
     },
     {
       "chapter": "09-s09-jianbie-quishe",
@@ -78,7 +78,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3090,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第七节（内涵外延）与第十节（论治中的隐性因位），并参 `standards/zhenghou-cidian/危候判据.json`、`结构.json` 的 `校对` 字段。"
     },
     {
       "chapter": "10-s10-lunzhi",
@@ -86,7 +86,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3127,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第十节（证的论治，964 汉字 / 1 单元）。方症计数取自 `standards/zhenghou-cidian/方症索引.json`。"
     },
     {
       "chapter": "11-s11-cidian-caozuo",
@@ -94,7 +94,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3281,
-      "citation": ""
+      "citation": "结构与计数取自 `standards/zhenghou-cidian/结构.json`（含 `校对` 字段）；证象标签统计取自 `证象学.json`；方症与危候计数取自 `方症索引.json`、`危候判据.json`。"
     },
     {
       "chapter": "12-s12-zonghe-shicao",
@@ -102,7 +102,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3166,
-      "citation": ""
+      "citation": "综合运用《中医证候学》第一章 病证概论 第一至十节，并参 `standards/zhenghou-cidian/结构.json`、`方症索引.json`、`危候判据.json` 的计数。"
     },
     {
       "chapter": "13-m01-feng-men",
@@ -110,7 +110,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2975,
-      "citation": ""
+      "citation": "《中医证候学》第二章 风证门。四类十九证一百五十二候。"
     },
     {
       "chapter": "14-m02-han-men",
@@ -118,7 +118,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2961,
-      "citation": ""
+      "citation": "《中医证候学》第三章 寒证门。三类十五证一百一十二候。"
     },
     {
       "chapter": "15-m03-shu-men",
@@ -126,7 +126,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2979,
-      "citation": ""
+      "citation": "《中医证候学》第四章 暑证门。二类七证六十七候。"
     },
     {
       "chapter": "16-m04-shi-men",
@@ -134,7 +134,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2986,
-      "citation": ""
+      "citation": "《中医证候学》第五章 湿证门。三类二十五证二百五十候。"
     },
     {
       "chapter": "17-m05-zao-men",
@@ -142,7 +142,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3034,
-      "citation": ""
+      "citation": "《中医证候学》第六章 燥证门。五类十七证一百一十九候。"
     },
     {
       "chapter": "18-m06-huo-men",
@@ -150,7 +150,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2967,
-      "citation": ""
+      "citation": "《中医证候学》第七章 火证门。六类六十证三百一十三候。"
     },
     {
       "chapter": "19-m07-qi-men",
@@ -158,7 +158,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2966,
-      "citation": ""
+      "citation": "《中医证候学》第八章 气证门。四类二十四证九十八候。"
     },
     {
       "chapter": "20-m08-yu-men",
@@ -166,7 +166,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2982,
-      "citation": ""
+      "citation": "《中医证候学》第九章 瘀证门。三类二十二证一百二十六候。"
     },
     {
       "chapter": "21-m09-tan-men",
@@ -174,7 +174,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3034,
-      "citation": ""
+      "citation": "《中医证候学》第十章 痰证门。五类二十七证一百五十九候。"
     },
     {
       "chapter": "22-m10-yin-men",
@@ -182,7 +182,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2957,
-      "citation": ""
+      "citation": "《中医证候学》第十一章 饮证门。三类二十一证一百零三候。"
     },
     {
       "chapter": "23-m11-shiji-men",
@@ -190,7 +190,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2962,
-      "citation": ""
+      "citation": "《中医证候学》第十二章 食证门。三类十证六十四候。"
     },
     {
       "chapter": "24-m12-xu-men",
@@ -198,7 +198,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3020,
-      "citation": ""
+      "citation": "《中医证候学》第十三章 虚证门。四类四十四证三百零七候。"
     },
     {
       "chapter": "25-s13-zhengxiang-xue",
@@ -206,7 +206,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3025,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第二节 证的内容、第四节 证的结构。原文层 `standards/zhenghou-cidian/正文-概论.json`（OCR 逐字，校勘见其 `校勘` 字段）；单元层 `standards/zhenghou/units.json`（51 单元）。本章数字由 `code/main.js` 现算。"
     },
     {
       "chapter": "26-s14-weihou-shunni",
@@ -214,7 +214,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2980,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第八节 证的传变、第十节 证的论治。原文层 `standards/zhenghou-cidian/正文-概论.json`（OCR 逐字，校勘见其 `校勘` 字段）；单元层 `standards/zhenghou/units.json`（51 单元）。本章数字由 `code/main.js` 现算。"
     },
     {
       "chapter": "27-s15-zheng-fa-fang",
@@ -222,7 +222,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3014,
-      "citation": ""
+      "citation": "《中医证候学》第一章 病证概论 第四节 证的结构、第十节 证的论治。原文层 `standards/zhenghou-cidian/正文-概论.json`（OCR 逐字，校勘见其 `校勘` 字段）；单元层 `standards/zhenghou/units.json`（51 单元）。本章数字由 `code/main.js` 现算。"
     }
   ],
   "coverage": {

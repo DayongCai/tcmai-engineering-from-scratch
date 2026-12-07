@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/24-zhongyi-huli-xue",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,11 +10,13 @@
   "chapters": [
     {
       "chapter": "01-gaishu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3370,
-      "citation": ""
+      "chars": 3392,
+      "citation": "教材·第1章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "02-lilun-jichu",
@@ -82,11 +84,13 @@
     },
     {
       "chapter": "10-jiu-baguan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3239,
-      "citation": ""
+      "chars": 3261,
+      "citation": "教材·第10章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "11-guasha-tuina",
@@ -154,10 +158,29 @@
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      1,
+      10
+    ],
+    "uncoveredTextbookChapters": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
     "unmappedCourseChapters": [
-      "01-gaishu",
       "02-lilun-jichu",
       "03-pinggu-fangfa",
       "04-tizhi-shihu",
@@ -166,7 +189,6 @@
       "07-waike-fuke",
       "08-erke-laonian",
       "09-jishu-zonglun",
-      "10-jiu-baguan",
       "11-guasha-tuina",
       "12-waizhi-xunxi",
       "13-yinshi-qingzhi",

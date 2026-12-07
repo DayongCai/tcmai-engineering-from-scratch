@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/09-wenbing-xue",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -34,11 +34,13 @@
     },
     {
       "chapter": "04-fengwen-chunwen",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3474,
-      "citation": ""
+      "chars": 3496,
+      "citation": "教材·第4章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "05-shuwen-shiwen",
@@ -90,13 +92,26 @@
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      4
+    ],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
     "unmappedCourseChapters": [
       "01-wenbing-fanwei",
       "02-weiqi-yingxue",
       "03-sanjiao-bianzheng",
-      "04-fengwen-chunwen",
       "05-shuwen-shiwen",
       "06-qiuzzao-fushu",
       "07-wenbing-shezhen",

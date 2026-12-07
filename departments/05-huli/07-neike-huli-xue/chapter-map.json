@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/07-neike-huli-xue",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,136 +10,185 @@
   "chapters": [
     {
       "chapter": "01-gaishu-lilun",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1,
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3287,
-      "citation": ""
+      "citation": "教材·第 1 章·1.1.2 与 教材·第 2 章·2.1.2（课程第 1 章，母本两章合章）。段数、汉字数与下方各词段落数均由 `standards/neike-huli/units.json` 现算，可按同一段脚本复算。带【教学设定】标记的档位、分钟档与比例是课堂演练口径，不是机构实测值，也不作为任何机构的标准。"
     },
     {
       "chapter": "02-pinggu-guancha",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2,
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3560,
-      "citation": ""
+      "citation": "教材·第 3 章·3.1.2（课程第 2 章）。段数、汉字数与各词段落数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的分钟档、比例与档位是课堂演练口径，不是机构实测值。"
     },
     {
       "chapter": "03-jishu-anquan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3,
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3180,
-      "citation": ""
+      "citation": "教材·第 4 章·4.1.2（课程第 3 章）。段数、汉字数与各词段落数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的分钟档、档位与比例是课堂演练口径，不是机构实测值；本章不写任何操作参数（流量、浓度、速度、负压、规格）的具体数值，此类内容一律以现行规范与机构制度为准。"
     },
     {
       "chapter": "04-zhengzhuang-huli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4,
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3485,
-      "citation": ""
+      "citation": "教材·第 5 章·5.1.2（课程第 4 章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的档位、分钟档与比例是课堂演练口径，不是机构实测值；本章不写药物名称与给药的具体安排，也不写评分分值与阈值。"
     },
     {
       "chapter": "05-yaowu-jingmai",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5,
+        6,
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3537,
-      "citation": ""
+      "citation": "教材·第 6 章·6.1.2 与 教材·第 7 章·7.1.2（课程第 5 章，母本两章合章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的分钟档、档位与比例是课堂演练口径，不是机构实测值；本章不写药物名称、给药的安排与输注参数。"
     },
     {
       "chapter": "06-yingyang-huli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6,
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3194,
-      "citation": ""
+      "citation": "教材·第 8 章·8.1.2（课程第 6 章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的档位、分钟档与比例为课堂演练口径，不是机构实测值；本章不写具体食谱、热量数值与营养制剂名称。"
     },
     {
       "chapter": "07-huxi-huli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7,
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3118,
-      "citation": ""
+      "citation": "教材·第 9 章·9.1.2（课程第 7 章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的档位、分钟档与比例为课堂演练口径，不是机构实测值；本章不写氧流量、浓度、雾化量与频次等操作参数。"
     },
     {
       "chapter": "08-xunhuan-huli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8,
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2991,
-      "citation": ""
+      "citation": "教材·第 10 章·10.1.2（课程第 8 章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的档位、分钟档与比例为课堂演练口径，不是机构实测值；本章不写血药浓度、输注速度、监测阈值与出入量数值标准。"
     },
     {
       "chapter": "09-xiaohua-huli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9,
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3095,
-      "citation": ""
+      "citation": "教材·第 11 章·11.1.2（课程第 9 章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的档位、分钟档与比例为课堂演练口径，不是机构实测值；本章不写药物名称、止血措施与饮食具体内容。"
     },
     {
       "chapter": "10-miniao-huli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10,
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2978,
-      "citation": ""
+      "citation": "教材·第 12 章·12.1.2（课程第 10 章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的档位、分钟档与比例为课堂演练口径，不是机构实测值；本章不写检验数值、正常范围、透析参数与导尿器材规格。"
     },
     {
       "chapter": "11-xueye-huli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11,
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3021,
-      "citation": ""
+      "citation": "教材·第 13 章·13.1.2（课程第 11 章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的档位、分钟档与比例为课堂演练口径，不是机构实测值；本章不写检验数值、阈值、药物名称与输血参数。"
     },
     {
       "chapter": "12-neifenmi-huli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12,
+        14
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3006,
-      "citation": ""
+      "citation": "教材·第 14 章·14.1.2（课程第 12 章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的档位、分钟档与比例为课堂演练口径，不是机构实测值；本章不写血糖数值、控制目标、药物名称与用药安排。"
     },
     {
       "chapter": "13-fengshi-shenjing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        13,
+        15
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3010,
-      "citation": ""
+      "citation": "教材·第 15 章·15.1.2（课程第 13 章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的档位、分钟档与比例为课堂演练口径，不是机构实测值；本章不写药物名称与检查数值。"
     },
     {
       "chapter": "14-chuanran-zhiliang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        14,
+        16,
+        17,
+        18
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3339,
-      "citation": ""
+      "citation": "教材·第 16 章·16.1.2、第 17 章·17.1.2、第 18 章·18.1.2（课程第 14 章，母本三章合章）。段数与汉字数由 `standards/neike-huli/units.json` 现算。带【教学设定】标记的档位、分钟档与比例为课堂演练口径，不是机构实测值；本章不写消毒剂名称与浓度、隔离期限、指标阈值与达标线。"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-gaishu-lilun",
-      "02-pinggu-guancha",
-      "03-jishu-anquan",
-      "04-zhengzhuang-huli",
-      "05-yaowu-jingmai",
-      "06-yingyang-huli",
-      "07-huxi-huli",
-      "08-xunhuan-huli",
-      "09-xiaohua-huli",
-      "10-miniao-huli",
-      "11-xueye-huli",
-      "12-neifenmi-huli",
-      "13-fengshi-shenjing",
-      "14-chuanran-zhiliang"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

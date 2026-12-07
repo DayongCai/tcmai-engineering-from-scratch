@@ -4697,7 +4697,7 @@
       "n": 4,
       "slug": "fengwen-chunwen",
       "title": "第 4 章 · 「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证",
-      "hanzi": 3474,
+      "hanzi": 3496,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/04-fengwen-chunwen/code/main.js",
@@ -5040,7 +5040,7 @@
       "n": 1,
       "slug": "xulun",
       "title": "第 1 章 · 绪论：三节是三层递进的地界，不是三份并列的名单",
-      "hanzi": 6624,
+      "hanzi": 6646,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/code/main.js",
@@ -5089,7 +5089,7 @@
       "n": 2,
       "slug": "bianzheng-silu",
       "title": "第 2 章 · 辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空",
-      "hanzi": 8517,
+      "hanzi": 8539,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/02-bianzheng-silu/code/main.js",
@@ -5140,7 +5140,7 @@
       "n": 3,
       "slug": "zangfu-bianzheng-gangyao",
       "title": "第 3 章 · 脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁",
-      "hanzi": 7768,
+      "hanzi": 7790,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/03-zangfu-bianzheng-gangyao/code/main.js",
@@ -5191,7 +5191,7 @@
       "n": 4,
       "slug": "feixi-bingzheng",
       "title": "第 4 章 · 肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开",
-      "hanzi": 8945,
+      "hanzi": 8967,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/04-feixi-bingzheng/code/main.js",
@@ -5242,7 +5242,7 @@
       "n": 5,
       "slug": "xinxi-bingzheng",
       "title": "第 5 章 · 心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表",
-      "hanzi": 12191,
+      "hanzi": 12213,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/05-xinxi-bingzheng/code/main.js",
@@ -5293,7 +5293,7 @@
       "n": 6,
       "slug": "piwei-bingzheng",
       "title": "第 6 章 · 脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因",
-      "hanzi": 11563,
+      "hanzi": 11585,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/06-piwei-bingzheng/code/main.js",
@@ -5344,7 +5344,7 @@
       "n": 7,
       "slug": "ganxi-bingzheng",
       "title": "第 7 章 · 肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外",
-      "hanzi": 12584,
+      "hanzi": 12606,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/07-ganxi-bingzheng/code/main.js",
@@ -5395,7 +5395,7 @@
       "n": 8,
       "slug": "shenxi-bingzheng",
       "title": "第 8 章 · 肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病",
-      "hanzi": 9678,
+      "hanzi": 9700,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/08-shenxi-bingzheng/code/main.js",
@@ -5446,7 +5446,7 @@
       "n": 9,
       "slug": "qixue-jinye-bingzheng",
       "title": "第 9 章 · 气血津液病证：55 个小节装不下 71 个证",
-      "hanzi": 5889,
+      "hanzi": 5911,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/09-qixue-jinye-bingzheng/code/main.js",
@@ -5497,7 +5497,7 @@
       "n": 10,
       "slug": "zhiti-jingluo-bingzheng",
       "title": "第 10 章 · 肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方",
-      "hanzi": 6127,
+      "hanzi": 6149,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/10-zhiti-jingluo-bingzheng/code/main.js",
@@ -5548,7 +5548,7 @@
       "n": 11,
       "slug": "jizheng-chuanranbing",
       "title": "第 11 章 · 常见急症与传染病：同一个槽位名，两种语义",
-      "hanzi": 6004,
+      "hanzi": 6026,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/11-jizheng-chuanranbing/code/main.js",
@@ -5599,7 +5599,7 @@
       "n": 12,
       "slug": "shuzihua-ai",
       "title": "第 12 章 · 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去",
-      "hanzi": 6283,
+      "hanzi": 6305,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/code/main.js",
@@ -59064,7 +59064,7 @@
       "n": 1,
       "slug": "gaishu",
       "title": "第 1 章 · 中医护理的第一步不是操作，是把证说清楚",
-      "hanzi": 3370,
+      "hanzi": 3392,
       "deliver": {
         "code": {
           "path": "departments/05-huli/24-zhongyi-huli-xue/chapters/01-gaishu/code/main.js",
@@ -59505,7 +59505,7 @@
       "n": 10,
       "slug": "jiu-baguan",
       "title": "第 10 章 · 灸与罐的第一道关不是手法，是这个人此刻能不能做",
-      "hanzi": 3239,
+      "hanzi": 3261,
       "deliver": {
         "code": {
           "path": "departments/05-huli/24-zhongyi-huli-xue/chapters/10-jiu-baguan/code/main.js",
@@ -100911,7 +100911,7 @@
       "n": 1,
       "slug": "introduction",
       "title": "第 1 章 · 药理学先立的是提问方式，药物改机体与机体处置药物的两个方向决定全书分工",
-      "hanzi": 9266,
+      "hanzi": 9288,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/01-introduction/code/main.js",
@@ -100960,7 +100960,7 @@
       "n": 2,
       "slug": "pharmacodynamics",
       "title": "第 2 章 · 药物作用与药理效应分属分子事件与整体表现，两套语言混用就说不清机制",
-      "hanzi": 9839,
+      "hanzi": 9861,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/02-pharmacodynamics/code/main.js",
@@ -101009,7 +101009,7 @@
       "n": 3,
       "slug": "pharmacokinetics",
       "title": "第 3 章 · 房室模型只是拟合曲线的工具，拟合得上不等于机制成立",
-      "hanzi": 10454,
+      "hanzi": 10476,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/03-pharmacokinetics/code/main.js",
@@ -101058,7 +101058,7 @@
       "n": 4,
       "slug": "factors-affecting-drug-response",
       "title": "第 4 章 · 效应差异先问落在过程端还是反应性端，答不出就等于还没有分析",
-      "hanzi": 11235,
+      "hanzi": 11257,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/04-factors-affecting-drug-response/code/main.js",
@@ -101107,7 +101107,7 @@
       "n": 5,
       "slug": "autonomic-nervous-system-overview",
       "title": "第 5 章 · 以受体为主纲不是编排习惯，而是解剖、递质与临床应用共同给出的答案",
-      "hanzi": 11555,
+      "hanzi": 11577,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/05-autonomic-nervous-system-overview/code/main.js",
@@ -101156,7 +101156,7 @@
       "n": 6,
       "slug": "cholinergic-agonists",
       "title": "第 6 章 · 抗胆碱酯酶药不碰受体，它的效应完全依赖已被释放的乙酰胆碱",
-      "hanzi": 8534,
+      "hanzi": 8556,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/06-cholinergic-agonists/code/main.js",
@@ -101205,7 +101205,7 @@
       "n": 7,
       "slug": "organophosphates-and-cholinesterase-reactivating-agents",
       "title": "第 7 章 · 磷酰化写定了中毒的时间表，老化一旦发生，复活药就失去作用位点",
-      "hanzi": 8551,
+      "hanzi": 8573,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/07-organophosphates-and-cholinesterase-reactivating-agents/code/main.js",
@@ -101254,7 +101254,7 @@
       "n": 8,
       "slug": "cholinergic-antagonists",
       "title": "第 8 章 · 抗胆碱药本身不产生效应，它显示的只是原有张力的对比",
-      "hanzi": 9638,
+      "hanzi": 9660,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/08-cholinergic-antagonists/code/main.js",
@@ -101303,7 +101303,7 @@
       "n": 9,
       "slug": "adrenergic-agonists",
       "title": "第 9 章 · 拟肾上腺素药的作用来自受体在组织中的分布，而不是药物自身的独特性质",
-      "hanzi": 7877,
+      "hanzi": 7899,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/09-adrenergic-agonists/code/main.js",
@@ -101352,7 +101352,7 @@
       "n": 10,
       "slug": "adrenergic-antagonists",
       "title": "第 10 章 · 阻断药只取消一层驱动，α1 与 α2 的效应方向相反不是强弱之分",
-      "hanzi": 9109,
+      "hanzi": 9131,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/10-adrenergic-antagonists/code/main.js",
@@ -101401,7 +101401,7 @@
       "n": 11,
       "slug": "local-anesthetics",
       "title": "第 11 章 · 碱基型负责穿膜、阳离子型负责结合，感觉先于运动的顺序决定了观察表分栏",
-      "hanzi": 8658,
+      "hanzi": 8680,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/11-local-anesthetics/code/main.js",
@@ -101450,7 +101450,7 @@
       "n": 12,
       "slug": "general-anesthetics",
       "title": "第 12 章 · 全身麻醉药的分类只给坐标不给名次，机制是网络而不是一把锁",
-      "hanzi": 8402,
+      "hanzi": 8424,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/12-general-anesthetics/code/main.js",
@@ -101499,7 +101499,7 @@
       "n": 13,
       "slug": "sedative-hypnotics",
       "title": "第 13 章 · 镇静与催眠是同一机制上的剂量档位，不是一个管入睡、一个管维持",
-      "hanzi": 8070,
+      "hanzi": 8092,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/13-sedative-hypnotics/code/main.js",
@@ -101548,7 +101548,7 @@
       "n": 14,
       "slug": "antiepileptic-and-anticonvulsant-drugs",
       "title": "第 14 章 · 抗癫痫药的全部难点在选择性：压低异常放电，又不许压掉正常神经功能",
-      "hanzi": 8969,
+      "hanzi": 8991,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/14-antiepileptic-and-anticonvulsant-drugs/code/main.js",
@@ -101597,7 +101597,7 @@
       "n": 15,
       "slug": "antipsychotic-drugs",
       "title": "第 15 章 · 抗精神病药的治疗作用与不良反应出自同一条受体通路，分开讲就讲不通",
-      "hanzi": 7813,
+      "hanzi": 7835,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/15-antipsychotic-drugs/code/main.js",
@@ -101646,7 +101646,7 @@
       "n": 16,
       "slug": "drugs-for-neurodegenerative-diseases",
       "title": "第 16 章 · 现有药物只补偿递质、不阻止神经元丢失，效应的上限由残存神经元决定",
-      "hanzi": 8277,
+      "hanzi": 8299,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/16-drugs-for-neurodegenerative-diseases/code/main.js",
@@ -101695,7 +101695,7 @@
       "n": 17,
       "slug": "antipyretic-analgesic-and-anti-inflammatory-drugs",
       "title": "第 17 章 · 解热、镇痛、抗炎不是三套机制，而是同一条前列腺素线在三处的分配",
-      "hanzi": 10304,
+      "hanzi": 10326,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/17-antipyretic-analgesic-and-anti-inflammatory-drugs/code/main.js",
@@ -101744,7 +101744,7 @@
       "n": 18,
       "slug": "opioid-analgesics",
       "title": "第 18 章 · 镇痛药的选择性在于保住意识，它与解热镇痛药、局麻药分处三个环节",
-      "hanzi": 9758,
+      "hanzi": 9780,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/18-opioid-analgesics/code/main.js",
@@ -101793,7 +101793,7 @@
       "n": 19,
       "slug": "central-nervous-system-stimulants",
       "title": "第 19 章 · 中枢兴奋药的危险不在兴奋不足，而在脊髓层被削弱的抑制",
-      "hanzi": 10111,
+      "hanzi": 10133,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/19-central-nervous-system-stimulants/code/main.js",
@@ -101842,7 +101842,7 @@
       "n": 20,
       "slug": "histamine-and-antihistamines",
       "title": "第 20 章 · 两代 H1 抗组胺药的分野不在强弱，而在能不能进入中枢",
-      "hanzi": 9017,
+      "hanzi": 9039,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/20-histamine-and-antihistamines/code/main.js",
@@ -101891,7 +101891,7 @@
       "n": 21,
       "slug": "other-autacoid-drugs",
       "title": "第 21 章 · 同一自体活性物质能给出相反效应，差别在受体亚型分布而不在物质本身",
-      "hanzi": 9759,
+      "hanzi": 9781,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/21-other-autacoid-drugs/code/main.js",
@@ -101940,7 +101940,7 @@
       "n": 22,
       "slug": "drugs-acting-on-cardiovascular-ion-channels",
       "title": "第 22 章 · 离子通道药的效应取决于通道处于什么状态，而不只取决于阻滞哪种离子",
-      "hanzi": 9136,
+      "hanzi": 9158,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/22-drugs-acting-on-cardiovascular-ion-channels/code/main.js",
@@ -101989,7 +101989,7 @@
       "n": 23,
       "slug": "drugs-for-chronic-heart-failure",
       "title": "第 23 章 · 慢性心衰的中心环节是重构与神经内分泌激活，不是「泵弱了」这一个直觉",
-      "hanzi": 10024,
+      "hanzi": 10046,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/23-drugs-for-chronic-heart-failure/code/main.js",
@@ -102038,7 +102038,7 @@
       "n": 24,
       "slug": "antihypertensive-drugs",
       "title": "第 24 章 · 降压的终点不是把数字降下来，而是让覆盖撑过整个给药间隔",
-      "hanzi": 11576,
+      "hanzi": 11598,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/24-antihypertensive-drugs/code/main.js",
@@ -102087,7 +102087,7 @@
       "n": 25,
       "slug": "antianginal-drugs",
       "title": "第 25 章 · 抗心绞痛药争的是耗氧与灌注的平衡，β 阻断药不扩血管也算一种解法",
-      "hanzi": 7896,
+      "hanzi": 7918,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/25-antianginal-drugs/code/main.js",
@@ -102136,7 +102136,7 @@
       "n": 26,
       "slug": "antiarrhythmic-drugs",
       "title": "第 26 章 · 抗心律失常药既能治心律失常也能致心律失常，因为动的是同一台电生理机器",
-      "hanzi": 8591,
+      "hanzi": 8613,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/26-antiarrhythmic-drugs/code/main.js",
@@ -102185,7 +102185,7 @@
       "n": 27,
       "slug": "antiatherosclerotic-drugs",
       "title": "第 27 章 · 抗动脉粥样硬化药分四类靠的是卡在事件链的哪一步，不是药效强弱",
-      "hanzi": 9130,
+      "hanzi": 9152,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/27-antiatherosclerotic-drugs/code/main.js",
@@ -102234,7 +102234,7 @@
       "n": 28,
       "slug": "diuretics-and-dehydrating-agents",
       "title": "第 28 章 · 利尿药动的是管腔侧转运体，脱水药靠的是血管侧渗透压，两者不在同一侧发力",
-      "hanzi": 8505,
+      "hanzi": 8527,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/28-diuretics-and-dehydrating-agents/code/main.js",
@@ -102283,7 +102283,7 @@
       "n": 29,
       "slug": "gastrointestinal-drugs",
       "title": "第 29 章 · 抗溃疡药的三条路径互相制约，所以分类不能按化学结构切",
-      "hanzi": 9425,
+      "hanzi": 9447,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/29-gastrointestinal-drugs/code/main.js",
@@ -102332,7 +102332,7 @@
       "n": 30,
       "slug": "respiratory-system-drugs",
       "title": "第 30 章 · 呼吸系统药的分节依据是症状出现的时相，不是化学结构或作用强弱",
-      "hanzi": 7520,
+      "hanzi": 7542,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/30-respiratory-system-drugs/code/main.js",
@@ -102381,7 +102381,7 @@
       "n": 31,
       "slug": "uterine-stimulants",
       "title": "第 31 章 · 子宫兴奋药的选择性越低，需要跟上的观察密度就越高",
-      "hanzi": 7962,
+      "hanzi": 7984,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/31-uterine-stimulants/code/main.js",
@@ -102430,7 +102430,7 @@
       "n": 32,
       "slug": "antianemic-drugs",
       "title": "第 32 章 · 抗贫血药补的是三个不同层次，血象恢复的先后次序本身就是观察项目",
-      "hanzi": 7689,
+      "hanzi": 7711,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/32-antianemic-drugs/code/main.js",
@@ -102479,7 +102479,7 @@
       "n": 33,
       "slug": "drugs-affecting-coagulation",
       "title": "第 33 章 · 抗凝与溶栓不是强弱两档，而是一个管「不再长」、一个管「已经长的」",
-      "hanzi": 7831,
+      "hanzi": 7853,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/33-drugs-affecting-coagulation/code/main.js",
@@ -102528,7 +102528,7 @@
       "n": 34,
       "slug": "adrenocortical-hormones",
       "title": "第 34 章 · 糖皮质激素的一个受体给出两套效应，剂量与疗程因此是分类的一列而非附注",
-      "hanzi": 9525,
+      "hanzi": 9547,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/34-adrenocortical-hormones/code/main.js",
@@ -102577,7 +102577,7 @@
       "n": 35,
       "slug": "thyroid-hormones-and-antithyroid-drugs",
       "title": "第 35 章 · T3 与 T4 的差别是一个碘原子，含量多少不等于活性强弱",
-      "hanzi": 10462,
+      "hanzi": 10484,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/35-thyroid-hormones-and-antithyroid-drugs/code/main.js",
@@ -102626,7 +102626,7 @@
       "n": 36,
       "slug": "antihyperglycemic-drugs",
       "title": "第 36 章 · 降血糖药先按途径分两支、再按环节分组，化学结构排不进第一层",
-      "hanzi": 11106,
+      "hanzi": 11128,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/36-antihyperglycemic-drugs/code/main.js",
@@ -102675,7 +102675,7 @@
       "n": 37,
       "slug": "sex-hormones-and-contraceptives",
       "title": "第 37 章 · 性激素类药的结构先决定它能不能口服，首过效应比活性强弱更早一步筛药",
-      "hanzi": 11641,
+      "hanzi": 11663,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/37-sex-hormones-and-contraceptives/code/main.js",
@@ -102724,7 +102724,7 @@
       "n": 38,
       "slug": "antimicrobial-drugs-overview",
       "title": "第 38 章 · 抗微生物治疗的地基是选择性毒性，离开「只伤病原体」这一步就没有化疗",
-      "hanzi": 11832,
+      "hanzi": 11854,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/38-antimicrobial-drugs-overview/code/main.js",
@@ -102773,7 +102773,7 @@
       "n": 39,
       "slug": "synthetic-antibacterial-drugs",
       "title": "第 39 章 · 人工合成抗菌药的共同点只在出身，四条靶点线彼此并不通用",
-      "hanzi": 11908,
+      "hanzi": 11930,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/39-synthetic-antibacterial-drugs/code/main.js",
@@ -102822,7 +102822,7 @@
       "n": 40,
       "slug": "beta-lactam-antibiotics",
       "title": "第 40 章 · β-内酰胺类的共同点只是那个四元环，环在不在决定药还有没有效",
-      "hanzi": 9075,
+      "hanzi": 9097,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/40-beta-lactam-antibiotics/code/main.js",
@@ -102871,7 +102871,7 @@
       "n": 41,
       "slug": "macrolides-lincosamides-and-polypeptide-antibiotics",
       "title": "第 41 章 · 同一个五十S 靶点上的药未必能合用，位点重叠反而会互相抢位",
-      "hanzi": 8337,
+      "hanzi": 8359,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/41-macrolides-lincosamides-and-polypeptide-antibiotics/code/main.js",
@@ -102920,7 +102920,7 @@
       "n": 42,
       "slug": "aminoglycoside-antibiotics",
       "title": "第 42 章 · 氨基糖苷类的抗菌谱由转运决定，毒性则由药物蓄积在哪一处决定",
-      "hanzi": 9354,
+      "hanzi": 9376,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/42-aminoglycoside-antibiotics/code/main.js",
@@ -102969,7 +102969,7 @@
       "n": 43,
       "slug": "tetracyclines-and-chloramphenicol",
       "title": "第 43 章 · 四环素类与氯霉素类编在一章不是因为同构，而是同一种「宽谱的代价」",
-      "hanzi": 9774,
+      "hanzi": 9796,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/43-tetracyclines-and-chloramphenicol/code/main.js",
@@ -103018,7 +103018,7 @@
       "n": 44,
       "slug": "antifungal-and-antiviral-drugs",
       "title": "第 44 章 · 抗真菌药的选择性只剩一步之差，靶点长在「真菌有、人没有」处才成立",
-      "hanzi": 11602,
+      "hanzi": 11624,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/44-antifungal-and-antiviral-drugs/code/main.js",
@@ -103067,7 +103067,7 @@
       "n": 45,
       "slug": "antituberculosis-and-antileprosy-drugs",
       "title": "第 45 章 · 结核菌群不同步，一种药治到底在机制上就不可能覆盖全部菌群",
-      "hanzi": 8241,
+      "hanzi": 8263,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/45-antituberculosis-and-antileprosy-drugs/code/main.js",
@@ -103116,7 +103116,7 @@
       "n": 46,
       "slug": "antiparasitic-drugs",
       "title": "第 46 章 · 抗寄生虫药的共同点不是「杀虫」，而是在生活史的某一阶段找到宿主与虫体的差别",
-      "hanzi": 8801,
+      "hanzi": 8823,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/46-antiparasitic-drugs/code/main.js",
@@ -103165,7 +103165,7 @@
       "n": 47,
       "slug": "anticancer-drugs",
       "title": "第 47 章 · 抗肿瘤药的选择性只能是相对的，给药间隔要靠动力学算而不是靠经验",
-      "hanzi": 10655,
+      "hanzi": 10677,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/47-anticancer-drugs/code/main.js",
@@ -103214,7 +103214,7 @@
       "n": 48,
       "slug": "immunosuppressants",
       "title": "第 48 章 · 免疫抑制药作用在哪一环，就欠哪一方面的防御，抑制越广欠账越多",
-      "hanzi": 10940,
+      "hanzi": 10962,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/48-immunosuppressants/code/main.js",
@@ -103263,7 +103263,7 @@
       "n": 49,
       "slug": "immunostimulants",
       "title": "第 49 章 · 免疫增强药与抑制药方向相反但道理相同，佐剂离开抗原就只剩局部炎症",
-      "hanzi": 11377,
+      "hanzi": 11399,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/12-yaoli-xue/chapters/49-immunostimulants/code/main.js",

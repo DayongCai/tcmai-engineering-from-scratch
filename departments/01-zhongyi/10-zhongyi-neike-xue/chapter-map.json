@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/10-zhongyi-neike-xue",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,99 +10,123 @@
   "chapters": [
     {
       "chapter": "01-xulun",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6624,
-      "citation": ""
+      "chars": 6646,
+      "citation": "教材·第1章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "02-bianzheng-silu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 8517,
-      "citation": ""
+      "chars": 8539,
+      "citation": "教材·第2章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "03-zangfu-bianzheng-gangyao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7768,
-      "citation": ""
+      "chars": 7790,
+      "citation": "教材·第3章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "04-feixi-bingzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 8945,
-      "citation": ""
+      "chars": 8967,
+      "citation": "教材·第4章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "05-xinxi-bingzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 12191,
-      "citation": ""
+      "chars": 12213,
+      "citation": "教材·第5章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "06-piwei-bingzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 11563,
-      "citation": ""
+      "chars": 11585,
+      "citation": "教材·第6章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "07-ganxi-bingzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 12584,
-      "citation": ""
+      "chars": 12606,
+      "citation": "教材·第7章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "08-shenxi-bingzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 9678,
-      "citation": ""
+      "chars": 9700,
+      "citation": "教材·第8章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "09-qixue-jinye-bingzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 5889,
-      "citation": ""
+      "chars": 5911,
+      "citation": "教材·第9章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "10-zhiti-jingluo-bingzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6127,
-      "citation": ""
+      "chars": 6149,
+      "citation": "教材·第10章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "11-jizheng-chuanranbing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6004,
-      "citation": ""
+      "chars": 6026,
+      "citation": "教材·第11章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "12-shuzihua-ai",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6283,
-      "citation": ""
+      "chars": 6305,
+      "citation": "教材·第12章（章级对应：本章正文逐条引自该章）"
     },
     {
       "chapter": "13-zhengfang-liaoxiao",
@@ -122,21 +146,25 @@
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "uncoveredTextbookChapters": [
+      13,
+      14
+    ],
     "unmappedCourseChapters": [
-      "01-xulun",
-      "02-bianzheng-silu",
-      "03-zangfu-bianzheng-gangyao",
-      "04-feixi-bingzheng",
-      "05-xinxi-bingzheng",
-      "06-piwei-bingzheng",
-      "07-ganxi-bingzheng",
-      "08-shenxi-bingzheng",
-      "09-qixue-jinye-bingzheng",
-      "10-zhiti-jingluo-bingzheng",
-      "11-jizheng-chuanranbing",
-      "12-shuzihua-ai",
       "13-zhengfang-liaoxiao",
       "14-fenxing-icd11"
     ],
