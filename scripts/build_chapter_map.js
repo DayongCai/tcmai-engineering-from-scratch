@@ -232,18 +232,53 @@ for (const item of list.filter((x) => x.uncovered.length)) {
   }
   for (const n of item.uncovered) {
     const title = titles[n] || '';
+    // 底本正文：写新章时要照着它写，不是凭印象写。字数与开头一并记进台账。
+    let tbChars = 0;
+    let tbExcerpt = '';
+    const td = path.join(ROOT, 'textbooks', dept, slug);
+    if (fs.existsSync(td)) {
+      const prefix = `${String(n).padStart(2, '0')}-第${n}章-`;
+      const f = fs.readdirSync(td).find((x) => x.startsWith(prefix));
+      if (f) {
+        const raw = fs.readFileSync(path.join(td, f), 'utf8')
+          .replace(/^#[^\r\n]*[\r\n]/, '')
+          .replace(/^>.*$/gm, '')
+          .replace(/\s+/g, ' ')
+          .trim();
+        tbChars = (raw.match(/[一-龥]/g) || []).length;
+        tbExcerpt = raw.slice(0, 80);
+      }
+    }
     const terms = title.split(/[与和及、：:，,]/).filter((w) => w.length >= 2).slice(0, 3);
     let best = null;
     for (const [c, d] of Object.entries(docs)) {
       const hits = terms.reduce((a, w) => a + (d.split(w).length - 1), 0);
       if (hits > 0 && (!best || hits > best.hits)) best = { chapter: c, hits };
     }
+    // 分档只按可核的两种信号：课程正文里对该章标题词的字面命中，以及底本章本身有多厚。
+    // 命中高＝本课确实在讲这个话题（缺的只是一章）；零命中＋薄章＝可能不属本课范围。
+    const hits = best ? best.hits : 0;
+    let verdict = '待核';
+    let reason = '';
+    if (hits >= 5) {
+      verdict = '真缺';
+      reason = `课程正文提到该章主题 ${hits} 次，但没有一章专门讲它`;
+    } else if (hits === 0 && tbChars > 0 && tbChars < 1500) {
+      verdict = '范围外';
+      reason = `底本该章只有 ${tbChars} 汉字（薄章），课程正文零提及，可能是背景章`;
+    } else if (hits === 0) {
+      verdict = '待核';
+      reason = '课程正文零字面命中，需人读底本章确认是否属本课范围';
+    } else {
+      verdict = '待核';
+      reason = `仅 ${hits} 次字面提及，证据不足`;
+    }
     gaps.push({
       subject: item.subject, textbookChapter: n, title,
       nearestCourseChapter: best ? best.chapter : null,
-      nearestHits: best ? best.hits : 0,
-      // 判定只给「待核」，不给「真缺」：真缺要人读过才能下结论。
-      verdict: '待核',
+      nearestHits: hits,
+      textbookChars: tbChars, textbookExcerpt: tbExcerpt,
+      verdict, reason,
     });
   }
 }
