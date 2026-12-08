@@ -106,11 +106,11 @@ window.TCMAI_DATA = {
   "counts": {
     "departments": 9,
     "subjects": 189,
-    "chapters": 2169,
+    "chapters": 2170,
     "hours": 11547,
     "semesters": 10,
     "stages": 5,
-    "chaptersBuilt": 2169,
+    "chaptersBuilt": 2170,
     "subjectsDone": 189,
     "subjectsWip": 0,
     "subjectsPlanned": 0,
@@ -668,7 +668,7 @@ window.TCMAI_DATA = {
       "stageTitle": "长",
       "years": "大三",
       "hours": 1593,
-      "chapters": 295,
+      "chapters": 296,
       "subjects": [
         {
           "slug": "08-jingui-yaolue",
@@ -1930,7 +1930,7 @@ window.TCMAI_DATA = {
       "focus": "理法方药的内核：基础理论、经典、临床各科",
       "path": "departments/01-zhongyi",
       "hours": 1458,
-      "chapters": 291,
+      "chapters": 292,
       "subjects": [
         {
           "n": 1,
@@ -2246,8 +2246,8 @@ window.TCMAI_DATA = {
           "semester": 5,
           "stage": "zhang",
           "hours": 72,
-          "chaptersTarget": 10,
-          "chaptersBuilt": 10,
+          "chaptersTarget": 11,
+          "chaptersBuilt": 11,
           "pct": 100,
           "status": "done",
           "glyph": "✅",
@@ -9764,6 +9764,12 @@ window.TCMAI_DATA = {
         "n": 10,
         "slug": "10-yibing-gongwei",
         "title": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型",
+        "status": "🚧"
+      },
+      {
+        "n": 11,
+        "slug": "11-wenbing-shigang",
+        "title": "温病学的历史不是人名表，是四次「入口」的更换",
         "status": "🚧"
       }
     ],

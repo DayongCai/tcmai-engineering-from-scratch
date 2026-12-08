@@ -6,8 +6,8 @@
 |------|------|
 | 学科数 | 23（必修 18 + 选修 5） |
 | 总学时 | 1458 |
-| 章节目标 | 291 |
-| 已建章节 | 291 |
+| 章节目标 | 292 |
+| 已建章节 | 292 |
 | 涉及学期 | 第1, 第2, 第3, 第4, 第5, 第6, 第7, 第8, 第9, 第10 |
 
 ## 学科清单
@@ -22,7 +22,7 @@
 | 06 | [内经选读](06-neijing-xuandu/) | Selected Readings from Huangdi Neijing | Core | 3 | 72 | 10/10 | 原文→语料库 / 条文检索→向量检索 | ✅ |
 | 07 | [伤寒论](07-shanghanlun/) | Treatise on Cold Damage | Core | 4 | 90 | 12/12 | 六经→状态机 / 方证→条件概率 | ✅ |
 | 08 | [金匮要略](08-jingui-yaolue/) | Synopsis of the Golden Chamber | Core | 5 | 72 | 24/24 | 杂病→规则库 / 方证对应→检索增强 | ✅ |
-| 09 | [温病学](09-wenbing-xue/) | Warm Disease Theory | Core | 5 | 72 | 10/10 | 卫气营血→分层状态机 / 传变→时序模型 | ✅ |
+| 09 | [温病学](09-wenbing-xue/) | Warm Disease Theory | Core | 5 | 72 | 11/11 | 卫气营血→分层状态机 / 传变→时序模型 | ✅ |
 | 10 | [中医内科学](10-zhongyi-neike-xue/) | TCM Internal Medicine | Clinic | 5 | 108 | 14/14 | 脏腑辨证→决策树 / 证型→集成分类 | ✅ |
 | 11 | [中医外科学](11-zhongyi-waike-xue/) | TCM External Medicine | Clinic | 6 | 72 | 13/13 | 外科辨证→图像特征 / 疮疡分期→序列标注 | ✅ |
 | 12 | [中医妇科学](12-zhongyi-fuke-xue/) | TCM Gynecology | Clinic | 6 | 72 | 13/13 | 月经周期→周期序列模型 / 妇科辨证→智能体 | ✅ |
