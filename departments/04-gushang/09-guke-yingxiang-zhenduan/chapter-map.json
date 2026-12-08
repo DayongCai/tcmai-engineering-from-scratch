@@ -19,7 +19,8 @@
       "chars": 3137,
       "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-yingxiang"
+      "stdMap": "gushang-yingxiang",
+      "headerDrops": []
     },
     {
       "chapter": "02-zhengchang-jiepou",
@@ -31,7 +32,8 @@
       "chars": 2772,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-yingxiang"
+      "stdMap": "gushang-yingxiang",
+      "headerDrops": []
     },
     {
       "chapter": "03-jiben-bingbian",
@@ -43,7 +45,8 @@
       "chars": 2767,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-yingxiang"
+      "stdMap": "gushang-yingxiang",
+      "headerDrops": []
     },
     {
       "chapter": "04-guzhe-tuowei",
@@ -55,7 +58,8 @@
       "chars": 3012,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-yingxiang"
+      "stdMap": "gushang-yingxiang",
+      "headerDrops": []
     },
     {
       "chapter": "05-guanjie-chuangshang",
@@ -67,7 +71,8 @@
       "chars": 2724,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-yingxiang"
+      "stdMap": "gushang-yingxiang",
+      "headerDrops": []
     },
     {
       "chapter": "06-jizhu-sunshang",
@@ -79,7 +84,8 @@
       "chars": 2683,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-yingxiang"
+      "stdMap": "gushang-yingxiang",
+      "headerDrops": []
     },
     {
       "chapter": "07-jizhu-tuibian",
@@ -91,7 +97,8 @@
       "chars": 2774,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-yingxiang"
+      "stdMap": "gushang-yingxiang",
+      "headerDrops": []
     },
     {
       "chapter": "08-ganran-yanxing",
@@ -103,7 +110,8 @@
       "chars": 2738,
       "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-yingxiang"
+      "stdMap": "gushang-yingxiang",
+      "headerDrops": []
     },
     {
       "chapter": "09-guhuaisi-daixie",
@@ -115,7 +123,8 @@
       "chars": 2735,
       "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-yingxiang"
+      "stdMap": "gushang-yingxiang",
+      "headerDrops": []
     },
     {
       "chapter": "10-zhongliu-ertong-jieru",
@@ -129,7 +138,8 @@
       "chars": 2915,
       "citation": "教材·第11、12、13章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-yingxiang"
+      "stdMap": "gushang-yingxiang",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -150,6 +160,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

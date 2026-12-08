@@ -18,7 +18,8 @@
       "noTextbookCounterpart": false,
       "chars": 3451,
       "citation": "教材·第1–2章（按本章小节与教材章题逐条对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-hanzi-cihui",
@@ -30,7 +31,8 @@
       "noTextbookCounterpart": false,
       "chars": 3206,
       "citation": "教材·第3–4章（按本章小节与教材章题逐条对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-yufa",
@@ -41,7 +43,8 @@
       "noTextbookCounterpart": false,
       "chars": 3233,
       "citation": "教材·第5章（按本章小节与教材章题逐条对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-duanju-jinyi",
@@ -53,7 +56,8 @@
       "noTextbookCounterpart": false,
       "chars": 3445,
       "citation": "教材·第6–7章（按本章小节与教材章题逐条对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-zhuanji",
@@ -64,7 +68,8 @@
       "noTextbookCounterpart": false,
       "chars": 3156,
       "citation": "教材·第8章（按本章小节与教材章题逐条对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-yijing-yilun",
@@ -75,7 +80,8 @@
       "noTextbookCounterpart": false,
       "chars": 3195,
       "citation": "教材·第9章（按本章小节与教材章题逐条对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-xuwen-yian",
@@ -87,7 +93,8 @@
       "noTextbookCounterpart": false,
       "chars": 3593,
       "citation": "教材·第10–11章（按本章小节与教材章题逐条对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-shuzi-renwen",
@@ -98,7 +105,8 @@
       "noTextbookCounterpart": false,
       "chars": 3059,
       "citation": "教材·第12章（按本章小节与教材章题逐条对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -118,6 +126,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

@@ -16,7 +16,8 @@
       "chars": 3629,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-shoufa-zhiliao"
+      "stdMap": "gushang-shoufa-zhiliao",
+      "headerDrops": []
     },
     {
       "chapter": "02-zhenggu-bafa",
@@ -26,7 +27,8 @@
       "chars": 3715,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-shoufa-zhiliao"
+      "stdMap": "gushang-shoufa-zhiliao",
+      "headerDrops": []
     },
     {
       "chapter": "03-ruanzuzhi-shoufa",
@@ -36,7 +38,8 @@
       "chars": 2960,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-shoufa-zhiliao"
+      "stdMap": "gushang-shoufa-zhiliao",
+      "headerDrops": []
     },
     {
       "chapter": "04-zhenggu-shoufa",
@@ -46,7 +49,8 @@
       "chars": 3134,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-shoufa-zhiliao"
+      "stdMap": "gushang-shoufa-zhiliao",
+      "headerDrops": []
     },
     {
       "chapter": "05-jingjian",
@@ -56,7 +60,8 @@
       "chars": 3244,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-shoufa-zhiliao"
+      "stdMap": "gushang-shoufa-zhiliao",
+      "headerDrops": []
     },
     {
       "chapter": "06-yaotui",
@@ -66,7 +71,8 @@
       "chars": 3124,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-shoufa-zhiliao"
+      "stdMap": "gushang-shoufa-zhiliao",
+      "headerDrops": []
     },
     {
       "chapter": "07-guanjie-songdong",
@@ -76,7 +82,8 @@
       "chars": 2946,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-shoufa-zhiliao"
+      "stdMap": "gushang-shoufa-zhiliao",
+      "headerDrops": []
     },
     {
       "chapter": "08-xiaoer-shoufa",
@@ -86,7 +93,8 @@
       "chars": 2983,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-shoufa-zhiliao"
+      "stdMap": "gushang-shoufa-zhiliao",
+      "headerDrops": []
     },
     {
       "chapter": "09-fengxian-jinji",
@@ -96,7 +104,8 @@
       "chars": 3187,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-shoufa-zhiliao"
+      "stdMap": "gushang-shoufa-zhiliao",
+      "headerDrops": []
     },
     {
       "chapter": "10-pingjia",
@@ -106,7 +115,8 @@
       "chars": 2918,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-shoufa-zhiliao"
+      "stdMap": "gushang-shoufa-zhiliao",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -124,6 +134,7 @@
       "09-fengxian-jinji",
       "10-pingjia"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

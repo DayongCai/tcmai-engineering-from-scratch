@@ -16,7 +16,8 @@
       "chars": 2982,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye"
+      "stdMap": "huli-biye",
+      "headerDrops": []
     },
     {
       "chapter": "02-zhengju-chaxun",
@@ -26,7 +27,8 @@
       "chars": 3091,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye"
+      "stdMap": "huli-biye",
+      "headerDrops": []
     },
     {
       "chapter": "03-ganyu-shixian",
@@ -36,7 +38,8 @@
       "chars": 2985,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye"
+      "stdMap": "huli-biye",
+      "headerDrops": []
     },
     {
       "chapter": "04-jieju-pingjia",
@@ -46,7 +49,8 @@
       "chars": 2954,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye"
+      "stdMap": "huli-biye",
+      "headerDrops": []
     },
     {
       "chapter": "05-lunwen-dabian",
@@ -56,7 +60,8 @@
       "chars": 2984,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye"
+      "stdMap": "huli-biye",
+      "headerDrops": []
     },
     {
       "chapter": "06-zhishi-yijiao",
@@ -66,7 +71,8 @@
       "chars": 2969,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye"
+      "stdMap": "huli-biye",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -80,6 +86,7 @@
       "05-lunwen-dabian",
       "06-zhishi-yijiao"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

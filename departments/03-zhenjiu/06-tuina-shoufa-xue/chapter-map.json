@@ -19,7 +19,8 @@
       "noTextbookCounterpart": false,
       "chars": 3356,
       "citation": "教材《推拿手法学》第 1 章（1.1.1 起源、1.1.2 发展、1.2.1 一指禅、1.2.2 滚法、1.2.3 内功推拿）、第 2 章（2.1.1 按动作形态分类、2.1.2 按作用部位与补泻分类）、第 3 章（3.1.1 持久有力均匀柔和、3.1.2 体位与介质、3.1.3 补泻与刺激量），共 10 个单元。机器可读层 `standards/shoufa/units.json`，课程章↔教材单元的映射见 `standards/shoufa/chapter-map.json`；本章出现的每个规模数都由 `code/main.js` 从单元层现算，正文不手打。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-baidong-yizhichan",
@@ -30,7 +31,8 @@
       "noTextbookCounterpart": false,
       "chars": 3124,
       "citation": "教材《推拿手法学》第 5 章 5.1.1 一指禅推法、5.2.1 㨰法、5.3.1 揉法，三个单元合计 35,147 字。机器可读层 `standards/shoufa/units.json`，映射见 `standards/shoufa/chapter-map.json`；本章每个规模数由 `code/main.js` 现算。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-moca-jiya",
@@ -42,7 +44,8 @@
       "noTextbookCounterpart": false,
       "chars": 3476,
       "citation": "教材《推拿手法学》第 6 章 6.1.1 摩法、6.1.2 擦法、6.2.1 推法、6.2.2 搓法与抹法；第 8 章 8.1.1 按法、8.1.2 点法、8.2.1 捏法与拿法、8.2.2 捻法与踩跷法。机器可读层 `standards/shoufa/units.json`，映射见 `standards/shoufa/chapter-map.json`。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-zhendong-kouji",
@@ -54,7 +57,8 @@
       "noTextbookCounterpart": false,
       "chars": 3510,
       "citation": "教材《推拿手法学》第 7 章 7.1.1 抖法、7.1.2 振法；第 9 章 9.1.1 拍法、9.1.2 击法与弹法。机器可读层 `standards/shoufa/units.json`，映射见 `standards/shoufa/chapter-map.json`。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-yundong-guanjie",
@@ -65,7 +69,8 @@
       "noTextbookCounterpart": false,
       "chars": 4096,
       "citation": "教材《推拿手法学》第 10 章 10.1.1 摇法、10.2.1 扳法、10.3.1 拔伸法；3 个单元 35,539 汉字。机器可读层 `standards/shoufa/units.json`，映射见 `standards/shoufa/chapter-map.json`。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-lixue-canshu",
@@ -77,7 +82,8 @@
       "noTextbookCounterpart": false,
       "chars": 3698,
       "citation": "教材《推拿手法学》第 2 章 2.2.1 中医作用原理、2.2.2 现代作用机制；第 12 章 12.2.1 手法量化技术；3 个单元 16,041 汉字。机器可读层 `standards/shoufa/units.json`，映射见 `standards/shoufa/chapter-map.json`。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-xunlian-pingjia",
@@ -89,7 +95,8 @@
       "noTextbookCounterpart": false,
       "chars": 3834,
       "citation": "教材《推拿手法学》第 4 章 4.1.1 易筋经、4.1.2 少林内功与内功推拿、4.2.1 指力与腕力训练、4.2.2 手法的规范化训练；第 12 章 12.2.2 推拿机器人与教学平台；5 个单元 20,449 汉字。机器可读层 `standards/shoufa/units.json`，映射见 `standards/shoufa/chapter-map.json`。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-biaozhun-guifan",
@@ -102,7 +109,8 @@
       "noTextbookCounterpart": false,
       "chars": 4083,
       "citation": "教材《推拿手法学》第 3 章 3.2.1 操作程序、3.2.2 临床操作要点；第 11 章 11.1.1 辨证选法、11.1.2 手法组合、11.2.1 伤科应用、11.2.2 内妇科与儿科应用；第 12 章 12.1.1 手法安全总则、12.1.2 异常情况处理；8 个单元 38,292 汉字。机器可读层 `standards/shoufa/units.json`，映射见 `standards/shoufa/chapter-map.json`。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -122,6 +130,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

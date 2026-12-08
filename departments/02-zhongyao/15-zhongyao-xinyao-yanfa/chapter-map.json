@@ -16,7 +16,8 @@
       "chars": 3574,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-xinyao"
+      "stdMap": "zhongyao-xinyao",
+      "headerDrops": []
     },
     {
       "chapter": "02-gacp-yaocai",
@@ -26,7 +27,8 @@
       "chars": 3529,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-xinyao"
+      "stdMap": "zhongyao-xinyao",
+      "headerDrops": []
     },
     {
       "chapter": "03-gmp-shengchan",
@@ -36,7 +38,8 @@
       "chars": 3268,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-xinyao"
+      "stdMap": "zhongyao-xinyao",
+      "headerDrops": []
     },
     {
       "chapter": "04-zhiliang-biaozhiwu",
@@ -46,7 +49,8 @@
       "chars": 3318,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-xinyao"
+      "stdMap": "zhongyao-xinyao",
+      "headerDrops": []
     },
     {
       "chapter": "05-wuranwu-canyu",
@@ -56,7 +60,8 @@
       "chars": 3342,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-xinyao"
+      "stdMap": "zhongyao-xinyao",
+      "headerDrops": []
     },
     {
       "chapter": "06-shangshi-jiankong",
@@ -66,7 +71,8 @@
       "chars": 3035,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-xinyao"
+      "stdMap": "zhongyao-xinyao",
+      "headerDrops": []
     },
     {
       "chapter": "07-zhuce-ziliao",
@@ -76,7 +82,8 @@
       "chars": 3165,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-xinyao"
+      "stdMap": "zhongyao-xinyao",
+      "headerDrops": []
     },
     {
       "chapter": "08-chanye-jiaofu",
@@ -86,7 +93,8 @@
       "chars": 3495,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-xinyao"
+      "stdMap": "zhongyao-xinyao",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -102,6 +110,7 @@
       "07-zhuce-ziliao",
       "08-chanye-jiaofu"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

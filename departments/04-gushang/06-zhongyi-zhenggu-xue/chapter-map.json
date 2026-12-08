@@ -19,7 +19,8 @@
       "chars": 3001,
       "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "02-shoufa-gailun",
@@ -31,7 +32,8 @@
       "chars": 3139,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "03-zhenggu-bafa",
@@ -43,7 +45,8 @@
       "chars": 2940,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "04-guzhe-zonglun",
@@ -55,7 +58,8 @@
       "chars": 3218,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "05-shangzhi-guzhe",
@@ -67,7 +71,8 @@
       "chars": 3127,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "06-xiazhi-guzhe",
@@ -79,7 +84,8 @@
       "chars": 2839,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "07-qugan-guzhe",
@@ -91,7 +97,8 @@
       "chars": 2794,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "08-guanjie-tuowei",
@@ -103,7 +110,8 @@
       "chars": 2781,
       "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "09-jinshang-zonglun",
@@ -115,7 +123,8 @@
       "chars": 2721,
       "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "10-jingjian-yaotui",
@@ -127,7 +136,8 @@
       "chars": 2810,
       "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "11-sizhi-xiaoer",
@@ -140,7 +150,8 @@
       "chars": 2714,
       "citation": "教材·第12、14章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     },
     {
       "chapter": "12-gubing-kangfu",
@@ -153,7 +164,8 @@
       "chars": 2778,
       "citation": "教材·第13、15章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenggu"
+      "stdMap": "zhenggu",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -176,6 +188,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

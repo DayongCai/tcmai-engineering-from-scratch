@@ -38141,7 +38141,7 @@
       "n": 5,
       "slug": "guzhe-yi",
       "title": "第 5 章 · 上肢骨折的难点不在接骨，在功能",
-      "hanzi": 3065,
+      "hanzi": 3089,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/03-gushang-kexue-jichu/chapters/05-guzhe-yi/code/main.js",
@@ -38190,7 +38190,7 @@
       "n": 6,
       "slug": "guzhe-er",
       "title": "第 6 章 · 下肢骨折先算血，再算骨",
-      "hanzi": 2952,
+      "hanzi": 2976,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/03-gushang-kexue-jichu/chapters/06-guzhe-er/code/main.js",
@@ -44952,7 +44952,7 @@
       "n": 12,
       "slug": "jiankang-jiaoyu-zhiliang",
       "title": "第 12 章 · 健康教育的成果是患者做对，不是我们讲过",
-      "hanzi": 3721,
+      "hanzi": 3736,
       "deliver": {
         "code": {
           "path": "departments/05-huli/01-zhongyi-huli-jichu/chapters/12-jiankang-jiaoyu-zhiliang/code/main.js",
@@ -46765,7 +46765,7 @@
       "n": 1,
       "slug": "jiben-yuanze",
       "title": "第 1 章 · 养生的第一判断不是做什么，而是此刻该顺着什么",
-      "hanzi": 3658,
+      "hanzi": 3669,
       "deliver": {
         "code": {
           "path": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/01-jiben-yuanze/code/main.js",
@@ -50587,7 +50587,7 @@
       "n": 5,
       "slug": "laonian-zhaohu",
       "title": "第 5 章 · 照护失能老人，先算清「哪几件事他做不了」，再谈人力",
-      "hanzi": 3725,
+      "hanzi": 3738,
       "deliver": {
         "code": {
           "path": "departments/05-huli/11-shequ-huli-xue/chapters/05-laonian-zhaohu/code/main.js",

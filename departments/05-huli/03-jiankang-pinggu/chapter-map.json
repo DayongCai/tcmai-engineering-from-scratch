@@ -16,7 +16,8 @@
       "chars": 3101,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "jiankang-pinggu"
+      "stdMap": "jiankang-pinggu",
+      "headerDrops": []
     },
     {
       "chapter": "02-shengli-shiying",
@@ -26,7 +27,8 @@
       "chars": 3160,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "jiankang-pinggu"
+      "stdMap": "jiankang-pinggu",
+      "headerDrops": []
     },
     {
       "chapter": "03-xinli-shiying",
@@ -36,7 +38,8 @@
       "chars": 2999,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "jiankang-pinggu"
+      "stdMap": "jiankang-pinggu",
+      "headerDrops": []
     },
     {
       "chapter": "04-shehui-shiying",
@@ -46,7 +49,8 @@
       "chars": 2980,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "jiankang-pinggu"
+      "stdMap": "jiankang-pinggu",
+      "headerDrops": []
     },
     {
       "chapter": "05-huanjing-shiying",
@@ -56,7 +60,8 @@
       "chars": 3044,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "jiankang-pinggu"
+      "stdMap": "jiankang-pinggu",
+      "headerDrops": []
     },
     {
       "chapter": "06-zonghe-panduan",
@@ -66,7 +71,8 @@
       "chars": 2963,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "jiankang-pinggu"
+      "stdMap": "jiankang-pinggu",
+      "headerDrops": []
     },
     {
       "chapter": "07-jilu-goutong",
@@ -76,7 +82,8 @@
       "chars": 2956,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "jiankang-pinggu"
+      "stdMap": "jiankang-pinggu",
+      "headerDrops": []
     },
     {
       "chapter": "08-piancha-zhili",
@@ -86,7 +93,8 @@
       "chars": 2977,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "jiankang-pinggu"
+      "stdMap": "jiankang-pinggu",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -102,6 +110,7 @@
       "07-jilu-goutong",
       "08-piancha-zhili"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

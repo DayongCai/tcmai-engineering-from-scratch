@@ -15,7 +15,8 @@
       "noTextbookCounterpart": false,
       "chars": 3059,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "02-d2",
@@ -24,7 +25,8 @@
       "noTextbookCounterpart": false,
       "chars": 3045,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "03-d3",
@@ -33,7 +35,8 @@
       "noTextbookCounterpart": false,
       "chars": 3190,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "04-d4",
@@ -42,7 +45,8 @@
       "noTextbookCounterpart": false,
       "chars": 2918,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "05-d5",
@@ -51,7 +55,8 @@
       "noTextbookCounterpart": false,
       "chars": 3081,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "06-d6",
@@ -60,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 3313,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -74,6 +80,7 @@
       "05-d5",
       "06-d6"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

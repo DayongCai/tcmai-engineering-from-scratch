@@ -17,7 +17,8 @@
       "noTextbookCounterpart": false,
       "chars": 3172,
       "citation": "教材·第 1 章·1.1.2。章内段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档与比例均为课堂演练口径，不是任何机构的实测值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-moshi-tuandui",
@@ -28,7 +29,8 @@
       "noTextbookCounterpart": false,
       "chars": 3020,
       "citation": "教材·第 2 章·2.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档、人数与比例为课堂演练口径，非机构实测值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-pinggu-fenzhen",
@@ -39,7 +41,8 @@
       "noTextbookCounterpart": false,
       "chars": 3170,
       "citation": "教材·第 3 章·3.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与比例均为课堂演练口径，非机构实测值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-jishu-peihe",
@@ -50,7 +53,8 @@
       "noTextbookCounterpart": false,
       "chars": 3019,
       "citation": "教材·第 4 章·4.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与站位角度均为课堂演练口径，非机构实测值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-xinbo-junting",
@@ -61,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 3018,
       "citation": "教材·第 5 章·5.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档与人数配置均为课堂演练口径，非机构实测值，也不代表任何机构的结局数据。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-xiuke-guomin",
@@ -72,7 +77,8 @@
       "noTextbookCounterpart": false,
       "chars": 3027,
       "citation": "教材·第 6 章·6.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档、复评间隔与分级均为课堂演练口径，非机构实测值；本章不写任何药物名称与剂量。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-huxi-jizheng",
@@ -83,7 +89,8 @@
       "noTextbookCounterpart": false,
       "chars": 2985,
       "citation": "教材·第 7 章·7.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分级均为课堂演练口径，非机构实测值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-xiongton-futong",
@@ -94,7 +101,8 @@
       "noTextbookCounterpart": false,
       "chars": 3099,
       "citation": "教材·第 8 章·8.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档与分级均为课堂演练口径，非机构实测值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "09-yishi-chouchu",
@@ -105,7 +113,8 @@
       "noTextbookCounterpart": false,
       "chars": 3269,
       "citation": "教材·第 9 章·9.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分级均为课堂演练口径，非机构实测值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "10-zhongdu-yiwai",
@@ -116,7 +125,8 @@
       "noTextbookCounterpart": false,
       "chars": 3317,
       "citation": "教材·第 10 章·10.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分级均为课堂演练口径，非机构实测值；全章不写任何药物名称、剂量与解毒方案。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "11-chuangshang",
@@ -127,7 +137,8 @@
       "noTextbookCounterpart": false,
       "chars": 3295,
       "citation": "教材·第 11 章·11.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分级均为课堂演练口径，非机构实测值；全章不写固定器材规格与操作参数。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "12-huanjing-liliao",
@@ -138,7 +149,8 @@
       "noTextbookCounterpart": false,
       "chars": 3201,
       "citation": "教材·第 12 章·12.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分级均为课堂演练口径，非机构实测值；全章不写降温目标数值与复温参数。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "13-fuchanke",
@@ -149,7 +161,8 @@
       "noTextbookCounterpart": false,
       "chars": 3311,
       "citation": "教材·第 13 章·13.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档、分级与体位选择均为课堂演练口径，非机构实测值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "14-erke",
@@ -160,7 +173,8 @@
       "noTextbookCounterpart": false,
       "chars": 3127,
       "citation": "教材·第 14 章·14.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档、分级与观察项均为课堂演练口径，非机构实测值；全章不写药物剂量与设备规格。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "15-laonian-teshu",
@@ -171,7 +185,8 @@
       "noTextbookCounterpart": false,
       "chars": 3282,
       "citation": "教材·第 15 章·15.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档、分级与观察项均为课堂演练口径，非机构实测值；全章不写药物名称与剂量。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "16-zainan-qunti",
@@ -182,7 +197,8 @@
       "noTextbookCounterpart": false,
       "chars": 3145,
       "citation": "教材·第 16 章·16.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分区比例均为课堂演练口径，非机构实测值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "17-zhiliang-fengxian",
@@ -193,7 +209,8 @@
       "noTextbookCounterpart": false,
       "chars": 3019,
       "citation": "教材·第 17 章·17.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的时限档与分级均为课堂演练口径，非机构实测值；本章不作任何机构排名与优劣断言。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "18-pingtai",
@@ -204,7 +221,8 @@
       "noTextbookCounterpart": false,
       "chars": 3357,
       "citation": "教材·第 18 章·18.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的时限档与比例均为课堂演练口径，非机构实测值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -230,6 +248,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

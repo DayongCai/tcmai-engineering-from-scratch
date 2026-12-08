@@ -18,7 +18,8 @@
       "chars": 3162,
       "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongguo-yixue-shi"
+      "stdMap": "zhongguo-yixue-shi",
+      "headerDrops": []
     },
     {
       "chapter": "02-qiyuan-yu-zaoqi",
@@ -30,7 +31,8 @@
       "chars": 3269,
       "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongguo-yixue-shi"
+      "stdMap": "zhongguo-yixue-shi",
+      "headerDrops": []
     },
     {
       "chapter": "03-chunqiu-qinhan",
@@ -43,7 +45,8 @@
       "chars": 3118,
       "citation": "教材·第3、4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongguo-yixue-shi"
+      "stdMap": "zhongguo-yixue-shi",
+      "headerDrops": []
     },
     {
       "chapter": "04-weijin-suitang",
@@ -56,7 +59,8 @@
       "chars": 2974,
       "citation": "教材·第5、6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongguo-yixue-shi"
+      "stdMap": "zhongguo-yixue-shi",
+      "headerDrops": []
     },
     {
       "chapter": "05-songjinyuan",
@@ -68,7 +72,8 @@
       "chars": 2984,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongguo-yixue-shi"
+      "stdMap": "zhongguo-yixue-shi",
+      "headerDrops": []
     },
     {
       "chapter": "06-mingqing",
@@ -80,7 +85,8 @@
       "chars": 3060,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongguo-yixue-shi"
+      "stdMap": "zhongguo-yixue-shi",
+      "headerDrops": []
     },
     {
       "chapter": "07-jindai-dangdai",
@@ -93,7 +99,8 @@
       "chars": 3319,
       "citation": "教材·第9、10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongguo-yixue-shi"
+      "stdMap": "zhongguo-yixue-shi",
+      "headerDrops": []
     },
     {
       "chapter": "08-shaoshu-jiaoliu-shuzi",
@@ -106,7 +113,8 @@
       "chars": 3281,
       "citation": "教材·第11、12章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongguo-yixue-shi"
+      "stdMap": "zhongguo-yixue-shi",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -126,6 +134,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

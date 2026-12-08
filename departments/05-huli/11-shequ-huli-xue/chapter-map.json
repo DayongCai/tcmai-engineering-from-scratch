@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/11-shequ-huli-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -19,7 +19,8 @@
       "chars": 3150,
       "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "shequ-huli-xue"
+      "stdMap": "shequ-huli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "02-fangshi-dangan",
@@ -32,7 +33,8 @@
       "chars": 3014,
       "citation": "教材·第3、14章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "shequ-huli-xue"
+      "stdMap": "shequ-huli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "03-manxing-guanli",
@@ -44,7 +46,8 @@
       "chars": 2954,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "shequ-huli-xue"
+      "stdMap": "shequ-huli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "04-chuanran-yimiao",
@@ -57,18 +60,22 @@
       "chars": 2964,
       "citation": "教材·第5、11章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "shequ-huli-xue"
+      "stdMap": "shequ-huli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "05-laonian-zhaohu",
       "textbookChapters": [
+        7,
+        9,
         13
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3725,
-      "citation": "教材·第13章（社区安宁疗护与临终关怀，合章并入本章）",
-      "sourceType": "chapter-header"
+      "chars": 3738,
+      "citation": "教材·第7、9、13章（社区老年人的护理；社区精神卫生与心理护理；社区安宁疗护与临终关怀）",
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-jiankang-jiaoyu",
@@ -81,7 +88,8 @@
       "chars": 2971,
       "citation": "教材·第4、8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "shequ-huli-xue"
+      "stdMap": "shequ-huli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "07-weisheng-xinxihua",
@@ -94,7 +102,8 @@
       "chars": 2943,
       "citation": "教材·第17、12章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "shequ-huli-xue"
+      "stdMap": "shequ-huli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "08-zhiliang-kejixing",
@@ -109,7 +118,8 @@
       "chars": 2947,
       "citation": "教材·第16、18、10、15章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "shequ-huli-xue"
+      "stdMap": "shequ-huli-xue",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -120,7 +130,9 @@
       4,
       5,
       6,
+      7,
       8,
+      9,
       10,
       11,
       12,
@@ -131,11 +143,9 @@
       17,
       18
     ],
-    "uncoveredTextbookChapters": [
-      7,
-      9
-    ],
+    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

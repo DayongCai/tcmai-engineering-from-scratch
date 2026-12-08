@@ -15,7 +15,8 @@
       "noTextbookCounterpart": false,
       "chars": 3147,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "02-qi-dao",
@@ -24,7 +25,8 @@
       "noTextbookCounterpart": false,
       "chars": 3012,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "03-yinyang",
@@ -33,7 +35,8 @@
       "noTextbookCounterpart": false,
       "chars": 2960,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "04-wuxing",
@@ -42,7 +45,8 @@
       "noTextbookCounterpart": false,
       "chars": 2942,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "05-tianren",
@@ -51,7 +55,8 @@
       "noTextbookCounterpart": false,
       "chars": 2984,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "06-xingshen",
@@ -60,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 2945,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "07-changbian-quanheng",
@@ -69,7 +75,8 @@
       "noTextbookCounterpart": false,
       "chars": 2967,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "08-jiegouhua",
@@ -78,7 +85,8 @@
       "noTextbookCounterpart": false,
       "chars": 2949,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -94,6 +102,7 @@
       "07-changbian-quanheng",
       "08-jiegouhua"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

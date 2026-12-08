@@ -17,7 +17,8 @@
       "noTextbookCounterpart": false,
       "chars": 3198,
       "citation": "教材·第5章（中药的性能：四气、五味、升降浮沉、归经、毒性）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-jiebiaoyao-fengh",
@@ -28,7 +29,8 @@
       "noTextbookCounterpart": false,
       "chars": 3015,
       "citation": "教材·第9章·9.1／9.2",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-qingreyao-fenlei",
@@ -39,7 +41,8 @@
       "noTextbookCounterpart": false,
       "chars": 3175,
       "citation": "教材·第10章·10.1–10.5",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-xiexia-qushi",
@@ -53,7 +56,8 @@
       "noTextbookCounterpart": false,
       "chars": 2981,
       "citation": "教材·第11–14章·11.1–14.3",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-wenli-liqi",
@@ -65,7 +69,8 @@
       "noTextbookCounterpart": false,
       "chars": 2986,
       "citation": "教材·第15–16章·15.1／16.1",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-xiaoshi-zhixue",
@@ -78,7 +83,8 @@
       "noTextbookCounterpart": false,
       "chars": 3257,
       "citation": "教材·第17–19章·17.1／18.1／19.1–19.4",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-huoxue-huayu",
@@ -89,7 +95,8 @@
       "noTextbookCounterpart": false,
       "chars": 3348,
       "citation": "教材·第20章·20.1–20.4",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-huatan-kesou",
@@ -100,7 +107,8 @@
       "noTextbookCounterpart": false,
       "chars": 3297,
       "citation": "教材·第21章·21.1–21.3",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "09-anshen-pinggan",
@@ -113,7 +121,8 @@
       "noTextbookCounterpart": false,
       "chars": 3475,
       "citation": "教材·第22–24章·22.1–22.2／23.1–23.2／24.1",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "10-buxuyao-fenlei",
@@ -124,7 +133,8 @@
       "noTextbookCounterpart": false,
       "chars": 3758,
       "citation": "教材·第25章·25.1–25.4",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "11-shouse-yongtu",
@@ -136,7 +146,8 @@
       "noTextbookCounterpart": false,
       "chars": 3425,
       "citation": "教材·第26–27章·26.1–26.3／27.1",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "12-xingneng-bianma",
@@ -150,7 +161,8 @@
       "noTextbookCounterpart": false,
       "chars": 3874,
       "citation": "教材·第5–8章·5.1–5.5／6.1–6.2／7.1–7.3／8.1–8.2",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "13-caiyao-zhijian",
@@ -165,7 +177,8 @@
       "noTextbookCounterpart": false,
       "chars": 3595,
       "citation": "教材·第3章·3.1–3.3／第4章·4.1–4.3／第6章·6.1–6.2／第7章·7.1–7.3／第8章·8.1–8.2",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "14-gongdu-badu",
@@ -177,7 +190,8 @@
       "noTextbookCounterpart": false,
       "chars": 3997,
       "citation": "教材·第28–29章·28.1／29.1",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -216,6 +230,7 @@
       30
     ],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

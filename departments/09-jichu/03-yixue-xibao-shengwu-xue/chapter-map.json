@@ -16,7 +16,8 @@
       "chars": 2980,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "02-xibaomo-yu-kuamo-yunshu",
@@ -26,7 +27,8 @@
       "chars": 3079,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "03-xibao-lianjie-yu-nianfu",
@@ -36,7 +38,8 @@
       "chars": 2906,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "04-xibao-waijizhi",
@@ -46,7 +49,8 @@
       "chars": 3024,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "05-xibao-gujia-yu-yundong",
@@ -56,7 +60,8 @@
       "chars": 3167,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "06-shenjingyuan-xinxi-chuandi",
@@ -66,7 +71,8 @@
       "chars": 2908,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "07-xibaohe-yu-ransezhi",
@@ -76,7 +82,8 @@
       "chars": 2976,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "08-jiyin-biaoda-tiaokong",
@@ -86,7 +93,8 @@
       "chars": 3240,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "09-xibao-zhouqi-yu-dna-fuzhi",
@@ -96,7 +104,8 @@
       "chars": 2820,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "10-danbaizhi-hecheng-yu-xibao-gongneng",
@@ -106,7 +115,8 @@
       "chars": 2935,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "11-xibao-fenhua-yu-qiguan-fasheng",
@@ -116,7 +126,8 @@
       "chars": 3204,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     },
     {
       "chapter": "12-xibao-yu-fenzi-jishu",
@@ -126,7 +137,8 @@
       "chars": 3081,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue"
+      "stdMap": "yixue-xibao-shengwu-xue",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -146,6 +158,7 @@
       "11-xibao-fenhua-yu-qiguan-fasheng",
       "12-xibao-yu-fenzi-jishu"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

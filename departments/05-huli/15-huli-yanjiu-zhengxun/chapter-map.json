@@ -16,7 +16,8 @@
       "chars": 3501,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-yanjiu-zhengxun"
+      "stdMap": "huli-yanjiu-zhengxun",
+      "headerDrops": []
     },
     {
       "chapter": "02-liangxing-sheji",
@@ -26,7 +27,8 @@
       "chars": 3541,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-yanjiu-zhengxun"
+      "stdMap": "huli-yanjiu-zhengxun",
+      "headerDrops": []
     },
     {
       "chapter": "03-zhixing-fangtan",
@@ -36,7 +38,8 @@
       "chars": 3381,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-yanjiu-zhengxun"
+      "stdMap": "huli-yanjiu-zhengxun",
+      "headerDrops": []
     },
     {
       "chapter": "04-liangbiao-xinxiao",
@@ -46,7 +49,8 @@
       "chars": 3326,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-yanjiu-zhengxun"
+      "stdMap": "huli-yanjiu-zhengxun",
+      "headerDrops": []
     },
     {
       "chapter": "05-xunzheng-fenji",
@@ -56,7 +60,8 @@
       "chars": 3266,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-yanjiu-zhengxun"
+      "stdMap": "huli-yanjiu-zhengxun",
+      "headerDrops": []
     },
     {
       "chapter": "06-jiansuo-xitong",
@@ -66,7 +71,8 @@
       "chars": 3181,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-yanjiu-zhengxun"
+      "stdMap": "huli-yanjiu-zhengxun",
+      "headerDrops": []
     },
     {
       "chapter": "07-zhuanhua-shijian",
@@ -76,7 +82,8 @@
       "chars": 3105,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-yanjiu-zhengxun"
+      "stdMap": "huli-yanjiu-zhengxun",
+      "headerDrops": []
     },
     {
       "chapter": "08-lunli-shencha",
@@ -86,7 +93,8 @@
       "chars": 3580,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "huli-yanjiu-zhengxun"
+      "stdMap": "huli-yanjiu-zhengxun",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -102,6 +110,7 @@
       "07-zhuanhua-shijian",
       "08-lunli-shencha"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

@@ -129,10 +129,14 @@ function buildCourse(dept, slug) {
     // 出处行写的章号可能越界（教材只有 6 章却写「第10章」）——单独记，不并进覆盖数。
     const valid = all.filter((n) => n >= 1 && n <= total);
     const over = all.filter((n) => n < 1 || n > total);
+    // 章首出处行会覆盖 standards 映射。若出处行漏写了映射里的章号，覆盖会「静默变少」——
+    // 这类不是缺口，是登记退步（护理人文沟通、社区护理学都踩过），必须单独报出来。
+    const headerDrops = line && stdNums.length ? stdNums.filter((n) => n <= total && !all.includes(n)) : [];
     rows.push({
       chapter: c, textbookChapters: valid, outOfRange: over, noTextbookCounterpart: noCounterpart,
       chars: hanzi(doc), citation: line, sourceType,
       stdMap: sourceType === 'standards-chapter-map' ? std.name : undefined,
+      headerDrops,
     });
   }
   const covered = new Set();
@@ -172,6 +176,8 @@ function buildCourse(dept, slug) {
       uncoveredTextbookChapters: status === 'unregistered' ? [] : uncovered,
       unmappedCourseChapters: unmapped,
       outOfRangeCitations: outOfRange,
+      headerDrops: rows.filter((r) => (r.headerDrops || []).length)
+        .map((r) => ({ chapter: r.chapter, missing: r.headerDrops })),
     },
   };
 }
@@ -201,6 +207,7 @@ for (const dept of fs.readdirSync(path.join(ROOT, 'departments')).sort()) {
       covered: map.coverage.coveredTextbookChapters.length,
       uncovered: map.coverage.uncoveredTextbookChapters,
       unmapped: map.coverage.unmappedCourseChapters.length,
+      headerDrops: map.coverage.headerDrops,
       stale,
     });
   }
@@ -215,6 +222,15 @@ console.log(`扫描 ${list.length} 门（有章目录且教材章数已登记）
 console.log(`  · 已登记且覆盖齐全：${mapped.length} 门`);
 console.log(`  · 已登记但有未覆盖章：${partial.length} 门，未覆盖 ${partial.reduce((a, x) => a + x.uncovered.length, 0)} 章`);
 console.log(`  · 未登记（章首无「教材出处」行，覆盖不可判）：${unregistered.length} 门`);
+
+const drops = list.filter((x) => (x.headerDrops || []).length);
+if (drops.length) {
+  console.log(`
+⚠ 章首出处行漏写了映射里的章号（覆盖会静默变少）：${drops.length} 门`);
+  for (const d of drops) {
+    for (const h of d.headerDrops) console.log(`   - ${d.subject} ${h.chapter} 缺 第${h.missing.join('、')}章`);
+  }
+}
 
 if (partial.length) {
   console.log('\n有未覆盖章的课（可核）：');
@@ -312,6 +328,13 @@ if (WRITE) {
   console.log(`\n✓ 写入 chapter-map.json：${list.filter((s) => s.stale).length} 门变更；汇总 data/chapter-coverage.json`);
 }
 if (CHECK) {
+  // 只警告不判红：出处行与映射谁对，得逐门看正文，机器判不了。
+  // 但必须每次打印，否则「覆盖静默变少」会像护理人文沟通那样藏几轮。
+  if (drops.length) {
+    console.warn(`
+⚠ 章首出处行比映射少写章号：${drops.length} 门（覆盖被静默减少，需人核）`);
+    for (const d of drops) for (const h of d.headerDrops) console.warn(`    ${d.subject} ${h.chapter} 缺 第${h.missing.join('、')}章`);
+  }
   const drift = list.filter((s) => s.stale);
   const sumStale = !fs.existsSync(sumPath) || JSON.parse(fs.readFileSync(sumPath, 'utf8')).courses.length !== list.length;
   if (drift.length || sumStale) {

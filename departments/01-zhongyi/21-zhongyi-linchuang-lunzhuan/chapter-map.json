@@ -15,7 +15,8 @@
       "noTextbookCounterpart": false,
       "chars": 3206,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "02-feibing-lunzhuan",
@@ -24,7 +25,8 @@
       "noTextbookCounterpart": false,
       "chars": 3002,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "03-piwei-lunzhuan",
@@ -33,7 +35,8 @@
       "noTextbookCounterpart": false,
       "chars": 2989,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "04-shenbing-lunzhuan",
@@ -42,7 +45,8 @@
       "noTextbookCounterpart": false,
       "chars": 2963,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "05-naobing-lunzhuan",
@@ -51,7 +55,8 @@
       "noTextbookCounterpart": false,
       "chars": 3018,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "06-chuke-kaohe",
@@ -60,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 2954,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -74,6 +80,7 @@
       "05-naobing-lunzhuan",
       "06-chuke-kaohe"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

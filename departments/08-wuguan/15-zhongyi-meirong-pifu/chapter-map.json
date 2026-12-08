@@ -17,7 +17,8 @@
       "noTextbookCounterpart": false,
       "chars": 3306,
       "citation": "教材·第1章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-shichuang",
@@ -28,7 +29,8 @@
       "noTextbookCounterpart": false,
       "chars": 3440,
       "citation": "教材·第2章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-yinzhen",
@@ -39,7 +41,8 @@
       "noTextbookCounterpart": false,
       "chars": 3329,
       "citation": "教材·第3章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-baipi",
@@ -50,7 +53,8 @@
       "noTextbookCounterpart": false,
       "chars": 3522,
       "citation": "教材·第4章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-youfeng",
@@ -61,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 3752,
       "citation": "教材·第5章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-fenci",
@@ -72,7 +77,8 @@
       "noTextbookCounterpart": false,
       "chars": 3775,
       "citation": "教材·第6章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-jiuzhabi",
@@ -83,7 +89,8 @@
       "noTextbookCounterpart": false,
       "chars": 3646,
       "citation": "教材·第7章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-yaodu-jiechuang",
@@ -94,7 +101,8 @@
       "noTextbookCounterpart": false,
       "chars": 4187,
       "citation": "教材·第8章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -110,6 +118,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

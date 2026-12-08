@@ -17,7 +17,8 @@
       "noTextbookCounterpart": false,
       "chars": 2858,
       "citation": "教材·第1章·1.1（砭刺与针法的起源）、1.2（九针的形成与发展）、1.3（针法理论的发展）、1.4（灸法与拔罐法的起源）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-haozhen-cifa",
@@ -28,7 +29,8 @@
       "noTextbookCounterpart": false,
       "chars": 3166,
       "citation": "教材·第2章·2.1（毫针结构与规格）、2.2（练针、体位、定穴消毒）、2.3（进针、角度深度、基本与辅助手法、治神得气、留针出针）、2.4（针刺宜忌与异常情况）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-neijing-nanjing",
@@ -39,7 +41,8 @@
       "noTextbookCounterpart": false,
       "chars": 3075,
       "citation": "教材·第3章·3.1（《内经》论针法：原则、依据、营卫、得气）、3.2（《难经》论针法：双手行针、营卫补泻、迎随调气、五输与原俞募、四时刺法）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-jinzhenfu-dacheng",
@@ -50,7 +53,8 @@
       "noTextbookCounterpart": false,
       "chars": 3054,
       "citation": "教材·第4章·4.1（《金针赋》针法：调气运气、飞经走气四法、治病八法）、4.2（《针灸大成》针法：十二字与下手八法、杨氏针法、补泻大小、透穴）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-jiufa",
@@ -61,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 3296,
       "citation": "教材·第5章·5.1（灸法的特点与作用、灸用材料、艾绒制作法）、5.2（艾炷灸、艾条灸、温针灸、温灸器灸、天灸、灯火灸）、5.3（施灸禁忌、施灸注意事项）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-tezhong-zhenfa",
@@ -72,7 +77,8 @@
       "noTextbookCounterpart": false,
       "chars": 3609,
       "citation": "教材·第6章·6.1（三棱针：用具、操作方法、适应范围、注意事项）、6.2（皮肤针：针具与术前准备、叩刺方法、针刺部位、适应范围与注意事项）、6.3（火针：用具、操作方法、适应范围、注意事项）、6.4（挑刺：用具、部位选择、挑刺方法、适应范围与注意事项）、6.5（芒针：用具、操作方法、适应范围、注意事项）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-weizhen-xitong",
@@ -83,7 +89,8 @@
       "noTextbookCounterpart": false,
       "chars": 4080,
       "citation": "教材·第7章·7.1（耳廓与耳穴、耳穴的应用、操作方法）、7.2（头针与线的来源、刺激区的定位及主治、操作方法）、7.3（分区与主治、进针点及其适应证、操作方法）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-dianzhen-zhushe",
@@ -101,7 +108,8 @@
       "noTextbookCounterpart": false,
       "chars": 3640,
       "citation": "`textbooks/03-zhenjiu/07-cifa-jiufa-xue/08-第8章-电针、穴位注射.md`（底本源文 19,331 字 / 9 单元）；单元层 `standards/cifa-jiufa/units.json`（8.1.1–8.2.4）。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "09-mailiao-ciliao",
@@ -121,7 +129,8 @@
       "noTextbookCounterpart": false,
       "chars": 3961,
       "citation": "`textbooks/03-zhenjiu/07-cifa-jiufa-xue/09-第9章-穴位埋线、穴位磁疗.md`（底本源文 12,947 字）与 `10-第10章-激光穴位照射与针法灸法研究进展.md`（13,076 字）；单元层 `standards/cifa-jiufa/units.json`（9.1.1–10.2.2）。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "10-anquan-shuzihua",
@@ -143,7 +152,8 @@
       "noTextbookCounterpart": false,
       "chars": 4094,
       "citation": "`textbooks/03-zhenjiu/07-cifa-jiufa-xue/11-第11章-针法灸法安全与临床运用.md`（底本源文 13,006 字）与 `12-第12章-针法灸法与数字化AI时代.md`（13,401 字）；单元层 `standards/cifa-jiufa/units.json`（11.1.1–12.3.2）。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -163,6 +173,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

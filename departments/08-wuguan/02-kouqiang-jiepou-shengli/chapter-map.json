@@ -18,7 +18,8 @@
       "chars": 3934,
       "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-jiepou-shengli"
+      "stdMap": "kouqiang-jiepou-shengli",
+      "headerDrops": []
     },
     {
       "chapter": "02-e22",
@@ -30,7 +31,8 @@
       "chars": 4164,
       "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-jiepou-shengli"
+      "stdMap": "kouqiang-jiepou-shengli",
+      "headerDrops": []
     },
     {
       "chapter": "03-e23",
@@ -42,7 +44,8 @@
       "chars": 4177,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-jiepou-shengli"
+      "stdMap": "kouqiang-jiepou-shengli",
+      "headerDrops": []
     },
     {
       "chapter": "04-e24",
@@ -54,7 +57,8 @@
       "chars": 3273,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-jiepou-shengli"
+      "stdMap": "kouqiang-jiepou-shengli",
+      "headerDrops": []
     },
     {
       "chapter": "05-e25",
@@ -66,7 +70,8 @@
       "chars": 3643,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-jiepou-shengli"
+      "stdMap": "kouqiang-jiepou-shengli",
+      "headerDrops": []
     },
     {
       "chapter": "06-e26",
@@ -78,7 +83,8 @@
       "chars": 3157,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-jiepou-shengli"
+      "stdMap": "kouqiang-jiepou-shengli",
+      "headerDrops": []
     },
     {
       "chapter": "07-e27",
@@ -90,7 +96,8 @@
       "chars": 3313,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-jiepou-shengli"
+      "stdMap": "kouqiang-jiepou-shengli",
+      "headerDrops": []
     },
     {
       "chapter": "08-e28",
@@ -102,7 +109,8 @@
       "chars": 3208,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-jiepou-shengli"
+      "stdMap": "kouqiang-jiepou-shengli",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -118,6 +126,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

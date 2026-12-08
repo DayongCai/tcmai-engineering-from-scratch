@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/01-zhongyi-huli-jichu",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -19,7 +19,8 @@
       "chars": 3453,
       "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "02-lilun-yingyong",
@@ -31,7 +32,8 @@
       "chars": 3145,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "03-sizhen-bianzheng",
@@ -44,7 +46,8 @@
       "chars": 3224,
       "citation": "教材·第4、5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "04-jishu-zonglun",
@@ -57,7 +60,8 @@
       "chars": 3200,
       "citation": "教材·第6、7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "05-jishu-er",
@@ -69,7 +73,8 @@
       "chars": 3024,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "06-yinshi-qingzhi",
@@ -81,7 +86,8 @@
       "chars": 3342,
       "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "07-chengxu",
@@ -93,7 +99,8 @@
       "chars": 3082,
       "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "08-guancha-anquan",
@@ -105,7 +112,8 @@
       "chars": 3043,
       "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "09-zhengzhuang-huli",
@@ -117,7 +125,8 @@
       "chars": 3161,
       "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "10-teshu-renqun",
@@ -129,7 +138,8 @@
       "chars": 2960,
       "citation": "教材·第13章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "11-wenshu-lunli",
@@ -142,18 +152,22 @@
       "chars": 3077,
       "citation": "教材·第14、15章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "stdMap": "zhongyi-huli-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "12-jiankang-jiaoyu-zhiliang",
       "textbookChapters": [
-        17
+        16,
+        17,
+        18
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3721,
-      "citation": "教材·第17章（中医护理安全与质量管理基础，合章并入本章）",
-      "sourceType": "chapter-header"
+      "chars": 3736,
+      "citation": "教材·第16、17、18章（健康教育与康复护理基础；中医护理安全与质量管理基础；中医护理学基础与 tcmP 平台）",
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -173,13 +187,13 @@
       13,
       14,
       15,
-      17
-    ],
-    "uncoveredTextbookChapters": [
       16,
+      17,
       18
     ],
+    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

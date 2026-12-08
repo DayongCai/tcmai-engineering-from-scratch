@@ -16,7 +16,8 @@
       "chars": 3532,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenjiu-biye"
+      "stdMap": "zhenjiu-biye",
+      "headerDrops": []
     },
     {
       "chapter": "02-yingxiang-shuju",
@@ -25,7 +26,8 @@
       "noTextbookCounterpart": false,
       "chars": 3412,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "03-shoufa-zhiju",
@@ -34,7 +36,8 @@
       "noTextbookCounterpart": false,
       "chars": 3509,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "04-liaoxiao-pingjia",
@@ -44,7 +47,8 @@
       "chars": 3481,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenjiu-biye"
+      "stdMap": "zhenjiu-biye",
+      "headerDrops": []
     },
     {
       "chapter": "05-lunwen-dabian",
@@ -54,7 +58,8 @@
       "chars": 3552,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenjiu-biye"
+      "stdMap": "zhenjiu-biye",
+      "headerDrops": []
     },
     {
       "chapter": "06-zhishi-yijiao",
@@ -64,7 +69,8 @@
       "chars": 3262,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhenjiu-biye"
+      "stdMap": "zhenjiu-biye",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -78,6 +84,7 @@
       "05-lunwen-dabian",
       "06-zhishi-yijiao"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

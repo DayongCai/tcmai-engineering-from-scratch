@@ -7892,8 +7892,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 正骨先有程序，才有流派 · 提示词 | — | 952 | [`prompt-01-jianshi-bingyin.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/01-jianshi-bingyin/outputs/prompt-01-jianshi-bingyin.md) |
-| skill | 正骨先有程序，才有流派 | 正骨先有程序，才有流派——按「分科是被病例逼出来的 → 《内经》给的三块地基 → 蔺道人：第一部把骨折写成流程的书 → 八法与「筋骨并重」」走一遍本章判据 | 856 | [`skill-jianshi-bingyin.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/01-jianshi-bingyin/outputs/skill-jianshi-bingyin.md) |
+| prompt | 正骨先有程序，才有流派 · 提示词 | — | 975 | [`prompt-01-jianshi-bingyin.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/01-jianshi-bingyin/outputs/prompt-01-jianshi-bingyin.md) |
+| skill | 正骨先有程序，才有流派 | 正骨先有程序，才有流派——按「分科是被病例逼出来的 → 《内经》给的三块地基 → 蔺道人：第一部把骨折写成流程的书 → 八法与「筋骨并重」」走一遍本章判据 | 875 | [`skill-jianshi-bingyin.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/01-jianshi-bingyin/outputs/skill-jianshi-bingyin.md) |
 
 #### 第 2 章 · 影像能看见骨折线，看不见病人是怎么伤的
 
@@ -7901,8 +7901,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 影像能看见骨折线，看不见病人是怎么伤的 · 提示词 | — | 918 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
-| skill | 影像能看见骨折线，看不见病人是怎么伤的 | 影像能看见骨折线，看不见病人是怎么伤的——按「问诊：把暴力还原成一个向量 → 望诊：先退后一步看整体 → 切诊与量诊：手是最早的影像 → 特殊检查：每个动作只回答一个问题」走一遍本章判据 | 816 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
+| prompt | 影像能看见骨折线，看不见病人是怎么伤的 · 提示词 | — | 939 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
+| skill | 影像能看见骨折线，看不见病人是怎么伤的 | 影像能看见骨折线，看不见病人是怎么伤的——按「问诊：把暴力还原成一个向量 → 望诊：先退后一步看整体 → 切诊与量诊：手是最早的影像 → 特殊检查：每个动作只回答一个问题」走一遍本章判据 | 833 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
 | prompt | 关节病的体征长得很慢，判据必须写在流程里 · 提示词 | — | 943 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
 | skill | 关节病的体征长得很慢，判据必须写在流程里 | 关节病的体征长得很慢，判据必须写在流程里——按「问诊：时间轴比部位更早给出答案 → 望诊与触诊：分清「骨性」与「滑膜性」 → 量化的最小集合：五件事，每次一样 → 中医四诊在这一科的落点」走一遍本章判据 | 844 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
 
@@ -7912,8 +7912,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 治疗的次序比方法清单重要 · 提示词 | — | 1021 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
-| skill | 治疗的次序比方法清单重要 | 治疗的次序比方法清单重要——按「八法：先治骨，再治筋 → 复位：标准是「够用」，不是「对得齐」 → 固定：五种工具，五种代价 → 药物：三期辨证，先辨虚实」走一遍本章判据 | 923 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
+| prompt | 治疗的次序比方法清单重要 · 提示词 | — | 1042 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
+| skill | 治疗的次序比方法清单重要 | 治疗的次序比方法清单重要——按「八法：先治骨，再治筋 → 复位：标准是「够用」，不是「对得齐」 → 固定：五种工具，五种代价 → 药物：三期辨证，先辨虚实」走一遍本章判据 | 940 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
 | prompt | 治疗不是选项的堆叠，是先分层、再分期、后选法 · 提示词 | — | 974 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
 | skill | 治疗不是选项的堆叠，是先分层、再分期、后选法 | 治疗不是选项的堆叠，是先分层、再分期、后选法——按「三层与三期：先决定「治哪一层」 → 内治：方从法出，法从证出，但别把内治当全部 → 外治：它作用在皮、筋、络，不在骨 → 关节镜与置换：适应证窄，边界清楚」走一遍本章判据 | 870 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
 
@@ -7923,8 +7923,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 急救的第一个动作不是接骨 · 提示词 | — | 1029 | [`prompt-04-chuangshang-jijiu.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/04-chuangshang-jijiu/outputs/prompt-04-chuangshang-jijiu.md) |
-| skill | 急救的第一个动作不是接骨 | 急救的第一个动作不是接骨——按「现场评估：先保己，再保人 → 大出血与休克：先止血，再谈别的 → 开放伤：不要在现场探查 → 固定与搬运：固定的目的是「不再动」」走一遍本章判据 | 934 | [`skill-chuangshang-jijiu.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/04-chuangshang-jijiu/outputs/skill-chuangshang-jijiu.md) |
+| prompt | 急救的第一个动作不是接骨 · 提示词 | — | 1050 | [`prompt-04-chuangshang-jijiu.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/04-chuangshang-jijiu/outputs/prompt-04-chuangshang-jijiu.md) |
+| skill | 急救的第一个动作不是接骨 | 急救的第一个动作不是接骨——按「现场评估：先保己，再保人 → 大出血与休克：先止血，再谈别的 → 开放伤：不要在现场探查 → 固定与搬运：固定的目的是「不再动」」走一遍本章判据 | 951 | [`skill-chuangshang-jijiu.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/04-chuangshang-jijiu/outputs/skill-chuangshang-jijiu.md) |
 
 #### 第 5 章 · 上肢骨折的难点不在接骨，在功能
 
@@ -7932,8 +7932,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 上肢骨折的难点不在接骨，在功能 · 提示词 | — | 1002 | [`prompt-05-guzhe-yi.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/05-guzhe-yi/outputs/prompt-05-guzhe-yi.md) |
-| skill | 上肢骨折的难点不在接骨，在功能 | 上肢骨折的难点不在接骨，在功能——按「先立总论：四条通用规律 → 锁骨与肩带：先查合并伤，再谈对线 → 肱骨：三段的三种麻烦 → 前臂与腕：把尺桡骨当一个环看」走一遍本章判据 | 895 | [`skill-guzhe-yi.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/05-guzhe-yi/outputs/skill-guzhe-yi.md) |
+| prompt | 上肢骨折的难点不在接骨，在功能 · 提示词 | — | 1023 | [`prompt-05-guzhe-yi.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/05-guzhe-yi/outputs/prompt-05-guzhe-yi.md) |
+| skill | 上肢骨折的难点不在接骨，在功能 | 上肢骨折的难点不在接骨，在功能——按「先立总论：四条通用规律 → 锁骨与肩带：先查合并伤，再谈对线 → 肱骨：三段的三种麻烦 → 前臂与腕：把尺桡骨当一个环看」走一遍本章判据 | 912 | [`skill-guzhe-yi.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/05-guzhe-yi/outputs/skill-guzhe-yi.md) |
 
 #### 第 6 章 · 下肢骨折先算血，再算骨
 
@@ -7941,8 +7941,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 下肢骨折先算血，再算骨 · 提示词 | — | 998 | [`prompt-06-guzhe-er.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/06-guzhe-er/outputs/prompt-06-guzhe-er.md) |
-| skill | 下肢骨折先算血，再算骨 | 下肢骨折先算血，再算骨——按「下肢的目标：负重、力线、长度 → 髋部：两种骨折，两套逻辑 → 股骨干与膝：失血、栓塞、关节面 → 小腿与踝：软组织决定方案」走一遍本章判据 | 895 | [`skill-guzhe-er.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/06-guzhe-er/outputs/skill-guzhe-er.md) |
+| prompt | 下肢骨折先算血，再算骨 · 提示词 | — | 1019 | [`prompt-06-guzhe-er.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/06-guzhe-er/outputs/prompt-06-guzhe-er.md) |
+| skill | 下肢骨折先算血，再算骨 | 下肢骨折先算血，再算骨——按「下肢的目标：负重、力线、长度 → 髋部：两种骨折，两套逻辑 → 股骨干与膝：失血、栓塞、关节面 → 小腿与踝：软组织决定方案」走一遍本章判据 | 912 | [`skill-guzhe-er.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/06-guzhe-er/outputs/skill-guzhe-er.md) |
 
 #### 第 7 章 · 脱位是关节的事，后果常在关节外
 
@@ -7950,8 +7950,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脱位是关节的事，后果常在关节外 · 提示词 | — | 875 | [`prompt-07-tuowei.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/07-tuowei/outputs/prompt-07-tuowei.md) |
-| skill | 脱位是关节的事，后果常在关节外 | 脱位是关节的事，后果常在关节外——按「定义、分类与病理 → 复位的一般原则：松弛、牵引、顺着路径回去 → 肩与肘：两个最常见的部位 → 髋、膝、踝与颞下颌」走一遍本章判据 | 766 | [`skill-tuowei.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/07-tuowei/outputs/skill-tuowei.md) |
+| prompt | 脱位是关节的事，后果常在关节外 · 提示词 | — | 896 | [`prompt-07-tuowei.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/07-tuowei/outputs/prompt-07-tuowei.md) |
+| skill | 脱位是关节的事，后果常在关节外 | 脱位是关节的事，后果常在关节外——按「定义、分类与病理 → 复位的一般原则：松弛、牵引、顺着路径回去 → 肩与肘：两个最常见的部位 → 髋、膝、踝与颞下颌」走一遍本章判据 | 783 | [`skill-tuowei.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/07-tuowei/outputs/skill-tuowei.md) |
 
 #### 第 8 章 · 筋伤的病人大多不需要手术，但都需要诊断
 
@@ -7959,8 +7959,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 筋伤的病人大多不需要手术，但都需要诊断 · 提示词 | — | 887 | [`prompt-08-jinshang.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/08-jinshang/outputs/prompt-08-jinshang.md) |
-| skill | 筋伤的病人大多不需要手术，但都需要诊断 | 筋伤的病人大多不需要手术，但都需要诊断——按「范围与病机：筋是什么 → 诊断：先把定位做出来 → 颈肩肘腕：四个高频部位 → 腰与下肢：红旗先摆出来」走一遍本章判据 | 776 | [`skill-jinshang.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/08-jinshang/outputs/skill-jinshang.md) |
+| prompt | 筋伤的病人大多不需要手术，但都需要诊断 · 提示词 | — | 908 | [`prompt-08-jinshang.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/08-jinshang/outputs/prompt-08-jinshang.md) |
+| skill | 筋伤的病人大多不需要手术，但都需要诊断 | 筋伤的病人大多不需要手术，但都需要诊断——按「范围与病机：筋是什么 → 诊断：先把定位做出来 → 颈肩肘腕：四个高频部位 → 腰与下肢：红旗先摆出来」走一遍本章判据 | 793 | [`skill-jinshang.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/08-jinshang/outputs/skill-jinshang.md) |
 
 #### 第 9 章 · 内伤看不见伤口，骨病不总是外伤
 
@@ -7968,8 +7968,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内伤看不见伤口，骨病不总是外伤 · 提示词 | — | 949 | [`prompt-09-neishang-gubing.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/09-neishang-gubing/outputs/prompt-09-neishang-gubing.md) |
-| skill | 内伤看不见伤口，骨病不总是外伤 | 内伤看不见伤口，骨病不总是外伤——按「内伤的范围与病机 → 头与胸：两个最容易「看着还好」的部位 → 腹与骨盆：反复查体，一次正常不算数 → 骨痈疽与骨痨：两类「不是外伤」的骨病」走一遍本章判据 | 849 | [`skill-neishang-gubing.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/09-neishang-gubing/outputs/skill-neishang-gubing.md) |
+| prompt | 内伤看不见伤口，骨病不总是外伤 · 提示词 | — | 973 | [`prompt-09-neishang-gubing.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/09-neishang-gubing/outputs/prompt-09-neishang-gubing.md) |
+| skill | 内伤看不见伤口，骨病不总是外伤 | 内伤看不见伤口，骨病不总是外伤——按「内伤的范围与病机 → 头与胸：两个最容易「看着还好」的部位 → 腹与骨盆：反复查体，一次正常不算数 → 骨痈疽与骨痨：两类「不是外伤」的骨病」走一遍本章判据 | 869 | [`skill-neishang-gubing.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/09-neishang-gubing/outputs/skill-neishang-gubing.md) |
 
 #### 第 10 章 · 康复不是治疗之后，是治疗的一部分
 
@@ -7977,8 +7977,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 康复不是治疗之后，是治疗的一部分 · 提示词 | — | 911 | [`prompt-10-kangfu-shuzihua.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/10-kangfu-shuzihua/outputs/prompt-10-kangfu-shuzihua.md) |
-| skill | 康复不是治疗之后，是治疗的一部分 | 康复不是治疗之后，是治疗的一部分——按「目标与评定：先有基线，才谈进步 → 分期康复：与愈合同步，而不是与日历同步 → 中医手段：导引、推拿、针灸、外治 → 转介与协作：康复不是一个人的活」走一遍本章判据 | 809 | [`skill-kangfu-shuzihua.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/10-kangfu-shuzihua/outputs/skill-kangfu-shuzihua.md) |
+| prompt | 康复不是治疗之后，是治疗的一部分 · 提示词 | — | 933 | [`prompt-10-kangfu-shuzihua.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/10-kangfu-shuzihua/outputs/prompt-10-kangfu-shuzihua.md) |
+| skill | 康复不是治疗之后，是治疗的一部分 | 康复不是治疗之后，是治疗的一部分——按「目标与评定：先有基线，才谈进步 → 分期康复：与愈合同步，而不是与日历同步 → 中医手段：导引、推拿、针灸、外治 → 转介与协作：康复不是一个人的活」走一遍本章判据 | 827 | [`skill-kangfu-shuzihua.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/10-kangfu-shuzihua/outputs/skill-kangfu-shuzihua.md) |
 
 ### 创伤急救学
 
@@ -8647,8 +8647,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 影像能看见骨折线，看不见病人是怎么伤的 · 提示词 | — | 918 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
-| skill | 影像能看见骨折线，看不见病人是怎么伤的 | 影像能看见骨折线，看不见病人是怎么伤的——按「问诊：把暴力还原成一个向量 → 望诊：先退后一步看整体 → 切诊与量诊：手是最早的影像 → 特殊检查：每个动作只回答一个问题」走一遍本章判据 | 816 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
+| prompt | 影像能看见骨折线，看不见病人是怎么伤的 · 提示词 | — | 939 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
+| skill | 影像能看见骨折线，看不见病人是怎么伤的 | 影像能看见骨折线，看不见病人是怎么伤的——按「问诊：把暴力还原成一个向量 → 望诊：先退后一步看整体 → 切诊与量诊：手是最早的影像 → 特殊检查：每个动作只回答一个问题」走一遍本章判据 | 833 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
 | prompt | 关节病的体征长得很慢，判据必须写在流程里 · 提示词 | — | 943 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
 | skill | 关节病的体征长得很慢，判据必须写在流程里 | 关节病的体征长得很慢，判据必须写在流程里——按「问诊：时间轴比部位更早给出答案 → 望诊与触诊：分清「骨性」与「滑膜性」 → 量化的最小集合：五件事，每次一样 → 中医四诊在这一科的落点」走一遍本章判据 | 844 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
 
@@ -8658,8 +8658,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 治疗的次序比方法清单重要 · 提示词 | — | 1021 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
-| skill | 治疗的次序比方法清单重要 | 治疗的次序比方法清单重要——按「八法：先治骨，再治筋 → 复位：标准是「够用」，不是「对得齐」 → 固定：五种工具，五种代价 → 药物：三期辨证，先辨虚实」走一遍本章判据 | 923 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
+| prompt | 治疗的次序比方法清单重要 · 提示词 | — | 1042 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
+| skill | 治疗的次序比方法清单重要 | 治疗的次序比方法清单重要——按「八法：先治骨，再治筋 → 复位：标准是「够用」，不是「对得齐」 → 固定：五种工具，五种代价 → 药物：三期辨证，先辨虚实」走一遍本章判据 | 940 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
 | prompt | 治疗不是选项的堆叠，是先分层、再分期、后选法 · 提示词 | — | 974 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
 | skill | 治疗不是选项的堆叠，是先分层、再分期、后选法 | 治疗不是选项的堆叠，是先分层、再分期、后选法——按「三层与三期：先决定「治哪一层」 → 内治：方从法出，法从证出，但别把内治当全部 → 外治：它作用在皮、筋、络，不在骨 → 关节镜与置换：适应证窄，边界清楚」走一遍本章判据 | 870 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
 
@@ -9313,8 +9313,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 健康教育的成果是患者做对，不是我们讲过 · 提示词 | — | 780 | [`prompt-12-jiankang-jiaoyu-zhiliang.md`](../departments/05-huli/01-zhongyi-huli-jichu/chapters/12-jiankang-jiaoyu-zhiliang/outputs/prompt-12-jiankang-jiaoyu-zhiliang.md) |
-| skill | 健康教育的成果是患者做对，不是我们讲过 | 健康教育的成果是患者做对，不是我们讲过——按「教育的证据是「做对一次」 → 采集项与记录写法 → 成组判据：三件事各有各的组合 → 动作与边界」走一遍本章判据 | 690 | [`skill-jiankang-jiaoyu-zhiliang.md`](../departments/05-huli/01-zhongyi-huli-jichu/chapters/12-jiankang-jiaoyu-zhiliang/outputs/skill-jiankang-jiaoyu-zhiliang.md) |
+| prompt | 健康教育的成果是患者做对，不是我们讲过 · 提示词 | — | 786 | [`prompt-12-jiankang-jiaoyu-zhiliang.md`](../departments/05-huli/01-zhongyi-huli-jichu/chapters/12-jiankang-jiaoyu-zhiliang/outputs/prompt-12-jiankang-jiaoyu-zhiliang.md) |
+| skill | 健康教育的成果是患者做对，不是我们讲过 | 健康教育的成果是患者做对，不是我们讲过——按「教育的证据是「做对一次」 → 采集项与记录写法 → 成组判据：三件事各有各的组合 → 动作与边界」走一遍本章判据 | 696 | [`skill-jiankang-jiaoyu-zhiliang.md`](../departments/05-huli/01-zhongyi-huli-jichu/chapters/12-jiankang-jiaoyu-zhiliang/outputs/skill-jiankang-jiaoyu-zhiliang.md) |
 
 ### 基础护理学
 

@@ -17,7 +17,8 @@
       "noTextbookCounterpart": false,
       "chars": 2978,
       "citation": "教材·第1章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-zangfu-chuanbian",
@@ -28,7 +29,8 @@
       "noTextbookCounterpart": false,
       "chars": 4997,
       "citation": "教材·第2章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-jing-shi-ye",
@@ -39,7 +41,8 @@
       "noTextbookCounterpart": false,
       "chars": 5048,
       "citation": "教材·第3章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-baihe-huhuo",
@@ -50,7 +53,8 @@
       "noTextbookCounterpart": false,
       "chars": 5271,
       "citation": "教材·第4章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-nueb-zhongfeng",
@@ -61,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 5683,
       "citation": "教材·第5章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-pibai-xulao",
@@ -72,7 +77,8 @@
       "noTextbookCounterpart": false,
       "chars": 4805,
       "citation": "教材·第6章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-tanyin-kesou",
@@ -83,7 +89,8 @@
       "noTextbookCounterpart": false,
       "chars": 5101,
       "citation": "教材·第7章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-xiaoke-linbing",
@@ -94,7 +101,8 @@
       "noTextbookCounterpart": false,
       "chars": 4199,
       "citation": "教材·第8章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "09-furen-sanpian",
@@ -105,7 +113,8 @@
       "noTextbookCounterpart": false,
       "chars": 6911,
       "citation": "教材·第9章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "10-zabing-peiwu",
@@ -116,7 +125,8 @@
       "noTextbookCounterpart": false,
       "chars": 5215,
       "citation": "教材·第10章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "11-pian7-feiwei-feiyong",
@@ -127,7 +137,8 @@
       "noTextbookCounterpart": false,
       "chars": 4434,
       "citation": "教材·第11章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "12-pian8-bentun",
@@ -138,7 +149,8 @@
       "noTextbookCounterpart": false,
       "chars": 3417,
       "citation": "教材·第12章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "13-pian9-xiongbi",
@@ -149,7 +161,8 @@
       "noTextbookCounterpart": false,
       "chars": 3731,
       "citation": "教材·第13章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "14-pian10-fuman-shanjia",
@@ -160,7 +173,8 @@
       "noTextbookCounterpart": false,
       "chars": 4554,
       "citation": "教材·第14章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "15-pian11-zangfu-jiju",
@@ -171,7 +185,8 @@
       "noTextbookCounterpart": false,
       "chars": 4222,
       "citation": "教材·第15章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "16-pian14-shuiqi",
@@ -182,7 +197,8 @@
       "noTextbookCounterpart": false,
       "chars": 5678,
       "citation": "教材·第16章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "17-pian15-huangdan",
@@ -193,7 +209,8 @@
       "noTextbookCounterpart": false,
       "chars": 4191,
       "citation": "教材·第17章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "18-pian16-jingji-tunv",
@@ -204,7 +221,8 @@
       "noTextbookCounterpart": false,
       "chars": 3861,
       "citation": "教材·第18章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "19-pian17-outu-yueli",
@@ -215,7 +233,8 @@
       "noTextbookCounterpart": false,
       "chars": 5517,
       "citation": "教材·第19章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "20-pian18-chuangyong",
@@ -226,7 +245,8 @@
       "noTextbookCounterpart": false,
       "chars": 3715,
       "citation": "教材·第20章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "21-pian19-fujue-shanchong",
@@ -237,7 +257,8 @@
       "noTextbookCounterpart": false,
       "chars": 3606,
       "citation": "教材·第21章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "22-pian23-zaliaofang",
@@ -248,7 +269,8 @@
       "noTextbookCounterpart": false,
       "chars": 4577,
       "citation": "教材·第22章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "23-pian24-qinshou-jinji",
@@ -259,7 +281,8 @@
       "noTextbookCounterpart": false,
       "chars": 5015,
       "citation": "教材·第23章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "24-pian25-guoshi-jinji",
@@ -270,7 +293,8 @@
       "noTextbookCounterpart": false,
       "chars": 4473,
       "citation": "教材·第24章（章题与教材逐字一致）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -302,6 +326,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

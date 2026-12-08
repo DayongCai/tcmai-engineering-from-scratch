@@ -19,7 +19,8 @@
       "chars": 2954,
       "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "02-qiandu-pinggu",
@@ -31,7 +32,8 @@
       "chars": 2965,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "03-shuxue-jingluo",
@@ -43,7 +45,8 @@
       "chars": 2987,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "04-anmo-tiefu",
@@ -55,7 +58,8 @@
       "chars": 2958,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "05-aijiu-baguan",
@@ -67,7 +71,8 @@
       "chars": 3430,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "06-guasha-reyun",
@@ -79,7 +84,8 @@
       "chars": 2948,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "07-erxue-ciji",
@@ -91,7 +97,8 @@
       "chars": 3011,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "08-xunxi-waifu",
@@ -103,7 +110,8 @@
       "chars": 3011,
       "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "09-yaoshan-yinshi",
@@ -115,7 +123,8 @@
       "chars": 3095,
       "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "10-qingzhi-yangsheng",
@@ -127,7 +136,8 @@
       "chars": 3144,
       "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "11-chuantong-yundong",
@@ -139,7 +149,8 @@
       "chars": 2984,
       "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "12-zhengzhuang-yingyong",
@@ -151,7 +162,8 @@
       "chars": 3040,
       "citation": "教材·第13章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "13-guancha-anquan",
@@ -165,7 +177,8 @@
       "chars": 3018,
       "citation": "教材·第14、15、16章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     },
     {
       "chapter": "14-tuiguang-pingtai",
@@ -178,7 +191,8 @@
       "chars": 3408,
       "citation": "教材·第17、18章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jishu"
+      "stdMap": "zhongyi-huli-jishu",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -204,6 +218,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

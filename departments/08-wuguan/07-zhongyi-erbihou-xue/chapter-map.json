@@ -18,7 +18,8 @@
       "chars": 3144,
       "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-erbihou-xue"
+      "stdMap": "zhongyi-erbihou-xue",
+      "headerDrops": []
     },
     {
       "chapter": "02-erbing-tiaoming",
@@ -30,7 +31,8 @@
       "chars": 3054,
       "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-erbihou-xue"
+      "stdMap": "zhongyi-erbihou-xue",
+      "headerDrops": []
     },
     {
       "chapter": "03-bibing-biyuan",
@@ -42,7 +44,8 @@
       "chars": 2898,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-erbihou-xue"
+      "stdMap": "zhongyi-erbihou-xue",
+      "headerDrops": []
     },
     {
       "chapter": "04-yanhou-bing",
@@ -54,7 +57,8 @@
       "chars": 2733,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-erbihou-xue"
+      "stdMap": "zhongyi-erbihou-xue",
+      "headerDrops": []
     },
     {
       "chapter": "05-sangyin-shengdai",
@@ -66,7 +70,8 @@
       "chars": 2741,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-erbihou-xue"
+      "stdMap": "zhongyi-erbihou-xue",
+      "headerDrops": []
     },
     {
       "chapter": "06-bianyingxing-biyan",
@@ -78,7 +83,8 @@
       "chars": 2927,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-erbihou-xue"
+      "stdMap": "zhongyi-erbihou-xue",
+      "headerDrops": []
     },
     {
       "chapter": "07-zhongeryan-gumo",
@@ -90,7 +96,8 @@
       "chars": 2808,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-erbihou-xue"
+      "stdMap": "zhongyi-erbihou-xue",
+      "headerDrops": []
     },
     {
       "chapter": "08-waizhi-xuewei",
@@ -102,7 +109,8 @@
       "chars": 2935,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-erbihou-xue"
+      "stdMap": "zhongyi-erbihou-xue",
+      "headerDrops": []
     },
     {
       "chapter": "09-neijing-shuhou",
@@ -114,7 +122,8 @@
       "chars": 2804,
       "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-erbihou-xue"
+      "stdMap": "zhongyi-erbihou-xue",
+      "headerDrops": []
     },
     {
       "chapter": "10-liangbiao-pingjia",
@@ -126,7 +135,8 @@
       "chars": 3073,
       "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-erbihou-xue"
+      "stdMap": "zhongyi-erbihou-xue",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -147,6 +157,7 @@
       12
     ],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

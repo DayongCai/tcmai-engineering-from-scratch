@@ -18,7 +18,8 @@
       "chars": 3020,
       "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "13-linchuang-keyan-fangfa"
+      "stdMap": "13-linchuang-keyan-fangfa",
+      "headerDrops": []
     },
     {
       "chapter": "02-z132",
@@ -30,7 +31,8 @@
       "chars": 2916,
       "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "13-linchuang-keyan-fangfa"
+      "stdMap": "13-linchuang-keyan-fangfa",
+      "headerDrops": []
     },
     {
       "chapter": "03-z133",
@@ -42,7 +44,8 @@
       "chars": 2762,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "13-linchuang-keyan-fangfa"
+      "stdMap": "13-linchuang-keyan-fangfa",
+      "headerDrops": []
     },
     {
       "chapter": "04-z134",
@@ -54,7 +57,8 @@
       "chars": 2821,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "13-linchuang-keyan-fangfa"
+      "stdMap": "13-linchuang-keyan-fangfa",
+      "headerDrops": []
     },
     {
       "chapter": "05-z135",
@@ -66,7 +70,8 @@
       "chars": 2805,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "13-linchuang-keyan-fangfa"
+      "stdMap": "13-linchuang-keyan-fangfa",
+      "headerDrops": []
     },
     {
       "chapter": "06-z136",
@@ -78,7 +83,8 @@
       "chars": 2802,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "13-linchuang-keyan-fangfa"
+      "stdMap": "13-linchuang-keyan-fangfa",
+      "headerDrops": []
     },
     {
       "chapter": "07-z137",
@@ -90,7 +96,8 @@
       "chars": 2781,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "13-linchuang-keyan-fangfa"
+      "stdMap": "13-linchuang-keyan-fangfa",
+      "headerDrops": []
     },
     {
       "chapter": "08-z138",
@@ -102,7 +109,8 @@
       "chars": 2793,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "13-linchuang-keyan-fangfa"
+      "stdMap": "13-linchuang-keyan-fangfa",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -118,6 +126,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

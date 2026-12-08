@@ -17,7 +17,10 @@
       "noTextbookCounterpart": false,
       "chars": 3543,
       "citation": "教材·第3章·3.1.1",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        1
+      ]
     },
     {
       "chapter": "02-e42",
@@ -28,7 +31,10 @@
       "noTextbookCounterpart": false,
       "chars": 3136,
       "citation": "教材·第3章·3.2.1",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        2
+      ]
     },
     {
       "chapter": "03-e43",
@@ -39,7 +45,10 @@
       "noTextbookCounterpart": false,
       "chars": 3103,
       "citation": "教材·第5章·5.2.1",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        3
+      ]
     },
     {
       "chapter": "04-e44",
@@ -50,7 +59,10 @@
       "noTextbookCounterpart": false,
       "chars": 3093,
       "citation": "教材·第5章·5.2.2",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        4
+      ]
     },
     {
       "chapter": "05-e45",
@@ -61,7 +73,10 @@
       "noTextbookCounterpart": false,
       "chars": 3133,
       "citation": "教材·第6章·6.2.1",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        5
+      ]
     },
     {
       "chapter": "06-e46",
@@ -72,7 +87,10 @@
       "noTextbookCounterpart": false,
       "chars": 3227,
       "citation": "教材·第9章·9.1.1",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        6
+      ]
     },
     {
       "chapter": "07-e47",
@@ -84,7 +102,8 @@
       "noTextbookCounterpart": false,
       "chars": 3212,
       "citation": "教材·第6章·6.2.2；章级对应教材·第7章（同名章）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-e48",
@@ -96,7 +115,8 @@
       "noTextbookCounterpart": false,
       "chars": 3108,
       "citation": "教材·第5章·5.1.1；章级对应教材·第8章（同名章）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -120,6 +140,44 @@
           9
         ],
         "citation": "教材·第9章·9.1.1"
+      }
+    ],
+    "headerDrops": [
+      {
+        "chapter": "01-e41",
+        "missing": [
+          1
+        ]
+      },
+      {
+        "chapter": "02-e42",
+        "missing": [
+          2
+        ]
+      },
+      {
+        "chapter": "03-e43",
+        "missing": [
+          3
+        ]
+      },
+      {
+        "chapter": "04-e44",
+        "missing": [
+          4
+        ]
+      },
+      {
+        "chapter": "05-e45",
+        "missing": [
+          5
+        ]
+      },
+      {
+        "chapter": "06-e46",
+        "missing": [
+          6
+        ]
       }
     ]
   }

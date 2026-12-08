@@ -15,7 +15,8 @@
       "noTextbookCounterpart": true,
       "chars": 2845,
       "citation": "外源底本 T/CHSA 003—2021《口腔正畸无托槽隐形矫治技术指南》·第 1 条 范围、4.2 从业者要求（`units.json` 单元 `1.1`，条文编号 `Z01`–`Z03`）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-zhiliao-fengxian",
@@ -24,7 +25,8 @@
       "noTextbookCounterpart": true,
       "chars": 3023,
       "citation": "外源底本 T/CHSA 003—2021《口腔正畸无托槽隐形矫治技术指南》·4.3 开展无托槽隐形矫治技术的治疗风险（`units.json` 单元 `2.1`，条文编号 `Z04`）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-shiyingzheng",
@@ -33,7 +35,8 @@
       "noTextbookCounterpart": true,
       "chars": 2947,
       "citation": "外源底本 T/CHSA 003—2021《口腔正畸无托槽隐形矫治技术指南》·5.1.1–5.1.4 适应证与可预测性分级（`units.json` 单元 `3.1`，条文编号 `Z05`）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-ziliao-caiji",
@@ -42,7 +45,8 @@
       "noTextbookCounterpart": true,
       "chars": 3110,
       "citation": "外源底本 T/CHSA 003—2021《口腔正畸无托槽隐形矫治技术指南》·5.2.2 影像资料的采集、5.2.3 数字化模型的获取（`units.json` 单元 `4.1`，条文编号 `Z06`–`Z07`）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-fangan-sheji",
@@ -51,7 +55,8 @@
       "noTextbookCounterpart": true,
       "chars": 2946,
       "citation": "外源底本 T/CHSA 003—2021《口腔正畸无托槽隐形矫治技术指南》·5.3.1–5.3.6 矫治方案的设计流程（`units.json` 单元 `5.1`，条文编号 `Z08`）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-tui-moya",
@@ -60,7 +65,8 @@
       "noTextbookCounterpart": true,
       "chars": 2815,
       "citation": "外源底本 T/CHSA 003—2021《口腔正畸无托槽隐形矫治技术指南》·6.1.1–6.1.3 推磨牙向远中（`units.json` 单元 `6.1`，条文编号 `Z09`–`Z12`）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-linmian-quyou",
@@ -69,7 +75,8 @@
       "noTextbookCounterpart": true,
       "chars": 2801,
       "citation": "外源底本 T/CHSA 003—2021《口腔正畸无托槽隐形矫治技术指南》·6.2.1–6.2.3 邻面去釉（`units.json` 单元 `7.1`，条文编号 `Z13`–`Z16`）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-fenbu-yidong",
@@ -78,7 +85,8 @@
       "noTextbookCounterpart": true,
       "chars": 2993,
       "citation": "外源底本 T/CHSA 003—2021《口腔正畸无托槽隐形矫治技术指南》·6.3.1–6.3.3 牙齿分步移动（`units.json` 单元 `8.1`，条文编号 `Z17`–`Z19`）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "09-jianxi-baochi",
@@ -87,7 +95,8 @@
       "noTextbookCounterpart": true,
       "chars": 3602,
       "citation": "外源底本 T/CHSA 010-2022《儿童间隙保持器临床应用专家共识》·4.1–4.4、5.1–5.5、第 6 条（`units.json` 单元 `9.1`，条文编号 `J01`–`J07`）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "10-yiwei-chuneilie",
@@ -96,13 +105,15 @@
       "noTextbookCounterpart": true,
       "chars": 3832,
       "citation": "外源底本 T/CHSA 005—2022《上颌第一恒磨牙异位萌出临床诊疗专家共识》·4–7 条、T/CHSA 001-2022《唇腭裂序列治疗指南》·4、7、8 条（`units.json` 单元 `10.1`，条文编号 `Y01`–`Y04`、`L01`–`L03`）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
     "coveredTextbookChapters": [],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

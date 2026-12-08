@@ -15,7 +15,8 @@
       "noTextbookCounterpart": false,
       "chars": 3091,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "02-liujing-kuangjia",
@@ -24,7 +25,8 @@
       "noTextbookCounterpart": false,
       "chars": 3092,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "03-taiyang-biao",
@@ -33,7 +35,8 @@
       "noTextbookCounterpart": false,
       "chars": 3270,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "04-yangming-li",
@@ -42,7 +45,8 @@
       "noTextbookCounterpart": false,
       "chars": 3153,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "05-shaoyang-banbiao",
@@ -51,7 +55,8 @@
       "noTextbookCounterpart": false,
       "chars": 3130,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "06-taiyin-xuhan",
@@ -60,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 3175,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "07-shaoyin-xuyang",
@@ -69,7 +75,8 @@
       "noTextbookCounterpart": false,
       "chars": 3081,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "08-jueyin-hanre",
@@ -78,7 +85,8 @@
       "noTextbookCounterpart": false,
       "chars": 3111,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "09-hebing-bingbing",
@@ -87,7 +95,8 @@
       "noTextbookCounterpart": false,
       "chars": 3116,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "10-fangzheng-duiying",
@@ -96,7 +105,8 @@
       "noTextbookCounterpart": false,
       "chars": 3126,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "11-tiaowen-jiansuo",
@@ -105,7 +115,8 @@
       "noTextbookCounterpart": false,
       "chars": 3127,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "12-jiliang-zhesuan",
@@ -114,7 +125,8 @@
       "noTextbookCounterpart": false,
       "chars": 3146,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -134,6 +146,7 @@
       "11-tiaowen-jiansuo",
       "12-jiliang-zhesuan"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

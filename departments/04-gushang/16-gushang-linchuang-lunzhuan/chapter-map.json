@@ -15,7 +15,8 @@
       "noTextbookCounterpart": false,
       "chars": 2985,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "02-jinshang-lunzhuan",
@@ -24,7 +25,8 @@
       "noTextbookCounterpart": false,
       "chars": 2815,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "03-jizhu-lunzhuan",
@@ -33,7 +35,8 @@
       "noTextbookCounterpart": false,
       "chars": 2678,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "04-guanjie-lunzhuan",
@@ -42,7 +45,8 @@
       "noTextbookCounterpart": false,
       "chars": 2834,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "05-jizhen-chuangshang",
@@ -51,7 +55,8 @@
       "noTextbookCounterpart": false,
       "chars": 2722,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "06-chuke-kaohe",
@@ -60,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 2699,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -74,6 +80,7 @@
       "05-jizhen-chuangshang",
       "06-chuke-kaohe"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

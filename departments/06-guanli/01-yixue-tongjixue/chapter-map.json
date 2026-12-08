@@ -18,7 +18,8 @@
       "chars": 2958,
       "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "01-yixue-tongjixue"
+      "stdMap": "01-yixue-tongjixue",
+      "headerDrops": []
     },
     {
       "chapter": "02-miaoshu-fenbu",
@@ -30,7 +31,8 @@
       "chars": 2732,
       "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "01-yixue-tongjixue"
+      "stdMap": "01-yixue-tongjixue",
+      "headerDrops": []
     },
     {
       "chapter": "03-gailv-chouyang",
@@ -42,7 +44,8 @@
       "chars": 2752,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "01-yixue-tongjixue"
+      "stdMap": "01-yixue-tongjixue",
+      "headerDrops": []
     },
     {
       "chapter": "04-jiashe-pzhi",
@@ -54,7 +57,8 @@
       "chars": 2863,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "01-yixue-tongjixue"
+      "stdMap": "01-yixue-tongjixue",
+      "headerDrops": []
     },
     {
       "chapter": "05-t-fangcha",
@@ -66,7 +70,8 @@
       "chars": 2725,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "01-yixue-tongjixue"
+      "stdMap": "01-yixue-tongjixue",
+      "headerDrops": []
     },
     {
       "chapter": "06-kaifang-liebiao",
@@ -78,7 +83,8 @@
       "chars": 2813,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "01-yixue-tongjixue"
+      "stdMap": "01-yixue-tongjixue",
+      "headerDrops": []
     },
     {
       "chapter": "07-xiangguan-huigui",
@@ -90,7 +96,8 @@
       "chars": 2796,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "01-yixue-tongjixue"
+      "stdMap": "01-yixue-tongjixue",
+      "headerDrops": []
     },
     {
       "chapter": "08-logistic-shengcun",
@@ -102,7 +109,8 @@
       "chars": 2668,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "01-yixue-tongjixue"
+      "stdMap": "01-yixue-tongjixue",
+      "headerDrops": []
     },
     {
       "chapter": "09-duochong-jiaoyan",
@@ -114,7 +122,8 @@
       "chars": 2723,
       "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "01-yixue-tongjixue"
+      "stdMap": "01-yixue-tongjixue",
+      "headerDrops": []
     },
     {
       "chapter": "10-baogao-kefuxian",
@@ -126,7 +135,8 @@
       "chars": 2885,
       "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "01-yixue-tongjixue"
+      "stdMap": "01-yixue-tongjixue",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -153,6 +163,7 @@
       18
     ],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

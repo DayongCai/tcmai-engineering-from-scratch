@@ -15,7 +15,8 @@
       "noTextbookCounterpart": false,
       "chars": 3480,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "02-yinyang-yingxiang",
@@ -24,7 +25,8 @@
       "noTextbookCounterpart": false,
       "chars": 3598,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "03-zangxiang-xitong",
@@ -33,7 +35,8 @@
       "noTextbookCounterpart": false,
       "chars": 3525,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "04-jingmai-bielun",
@@ -42,7 +45,8 @@
       "noTextbookCounterpart": false,
       "chars": 3656,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "05-bingji-shijiu",
@@ -51,7 +55,8 @@
       "noTextbookCounterpart": false,
       "chars": 3520,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "06-zhenfa-maiyao",
@@ -60,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 3590,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "07-zhize-biaoben",
@@ -69,7 +75,8 @@
       "noTextbookCounterpart": false,
       "chars": 3949,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "08-lunqi-qipian",
@@ -78,7 +85,8 @@
       "noTextbookCounterpart": false,
       "chars": 3667,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "09-lingshu-jiuzhen",
@@ -87,7 +95,8 @@
       "noTextbookCounterpart": false,
       "chars": 3512,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "10-neijing-lianghua",
@@ -96,7 +105,8 @@
       "noTextbookCounterpart": false,
       "chars": 3123,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -114,6 +124,7 @@
       "09-lingshu-jiuzhen",
       "10-neijing-lianghua"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

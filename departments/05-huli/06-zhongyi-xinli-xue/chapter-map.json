@@ -19,7 +19,8 @@
       "chars": 3347,
       "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-xinli-xue"
+      "stdMap": "zhongyi-xinli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "02-qiqing-zhizhi",
@@ -31,7 +32,8 @@
       "chars": 3153,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-xinli-xue"
+      "stdMap": "zhongyi-xinli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "03-wuzhi-zangfu",
@@ -43,7 +45,8 @@
       "chars": 3069,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-xinli-xue"
+      "stdMap": "zhongyi-xinli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "04-qingzhibing-pinggu",
@@ -55,7 +58,8 @@
       "chars": 2963,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-xinli-xue"
+      "stdMap": "zhongyi-xinli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "05-shudao-xiangsheng",
@@ -68,7 +72,8 @@
       "chars": 2952,
       "citation": "教材·第5、6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-xinli-xue"
+      "stdMap": "zhongyi-xinli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "06-shenxin-ganyu",
@@ -82,7 +87,8 @@
       "chars": 2984,
       "citation": "教材·第7、9、10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-xinli-xue"
+      "stdMap": "zhongyi-xinli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "07-liangbiao-juxian",
@@ -95,7 +101,8 @@
       "chars": 3031,
       "citation": "教材·第8、11章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-xinli-xue"
+      "stdMap": "zhongyi-xinli-xue",
+      "headerDrops": []
     },
     {
       "chapter": "08-duizhao-sheji",
@@ -107,7 +114,8 @@
       "chars": 3071,
       "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-xinli-xue"
+      "stdMap": "zhongyi-xinli-xue",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -127,6 +135,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

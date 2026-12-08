@@ -13,7 +13,8 @@
         9,
         11
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/02-yi-gu-wen",
@@ -22,7 +23,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/03-zhongguo-yixue-shi",
@@ -31,7 +33,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/04-zhongyi-tizhi-xue",
@@ -40,7 +43,8 @@
       "total": 8,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 8,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
@@ -51,7 +55,8 @@
       "uncovered": [
         9
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/06-neijing-xuandu",
@@ -60,7 +65,8 @@
       "total": 31,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 10
+      "unmapped": 10,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/07-shanghanlun",
@@ -69,7 +75,8 @@
       "total": 12,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 12
+      "unmapped": 12,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/08-jingui-yaolue",
@@ -78,7 +85,8 @@
       "total": 24,
       "covered": 24,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/09-wenbing-xue",
@@ -87,7 +95,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/10-zhongyi-neike-xue",
@@ -99,7 +108,8 @@
         13,
         14
       ],
-      "unmapped": 2
+      "unmapped": 2,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/11-zhongyi-waike-xue",
@@ -108,7 +118,8 @@
       "total": 13,
       "covered": 13,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/12-zhongyi-fuke-xue",
@@ -117,7 +128,8 @@
       "total": 13,
       "covered": 13,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/13-zhongyi-erke-xue",
@@ -126,7 +138,8 @@
       "total": 14,
       "covered": 14,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/14-zhongyi-zhenghou-xue",
@@ -135,7 +148,8 @@
       "total": 12,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 27
+      "unmapped": 27,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/15-zhongyi-gejia-xueshuo",
@@ -144,7 +158,8 @@
       "total": 14,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 8,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/16-zhongyi-zhexue-shi",
@@ -153,7 +168,8 @@
       "total": 8,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 8,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/17-zhongyi-jizhen-xue",
@@ -162,7 +178,8 @@
       "total": 12,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 12
+      "unmapped": 12,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/18-zhongyi-gubing-xue",
@@ -171,7 +188,8 @@
       "total": 12,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 12
+      "unmapped": 12,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/19-zhongyi-laonianbing-xue",
@@ -180,7 +198,8 @@
       "total": 12,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 12
+      "unmapped": 12,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/20-zhongyi-jingshenbing-xue",
@@ -189,7 +208,8 @@
       "total": 12,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 12
+      "unmapped": 12,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/21-zhongyi-linchuang-lunzhuan",
@@ -198,7 +218,8 @@
       "total": 6,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 6,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/22-zhongyi-biye-sheji",
@@ -207,7 +228,8 @@
       "total": 28,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 28
+      "unmapped": 28,
+      "headerDrops": []
     },
     {
       "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
@@ -222,7 +244,8 @@
         9,
         10
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/01-zhongyaoxue",
@@ -235,7 +258,8 @@
         2,
         30
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/02-yaoyong-zhiwu-xue",
@@ -244,7 +268,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/03-fangjixue",
@@ -253,7 +278,8 @@
       "total": 24,
       "covered": 24,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
@@ -262,7 +288,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/05-zhongyao-jianding-xue",
@@ -274,7 +301,33 @@
         1,
         11
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "01-jianding-yiju",
+          "missing": [
+            1
+          ]
+        },
+        {
+          "chapter": "02-laiyuan-jianding",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "06-weipin-jianbie",
+          "missing": [
+            9
+          ]
+        },
+        {
+          "chapter": "07-guizhong-zhenwei",
+          "missing": [
+            10
+          ]
+        }
+      ]
     },
     {
       "subject": "02-zhongyao/06-zhongyao-huaxue",
@@ -283,7 +336,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/07-zhongyao-yaoli-xue",
@@ -292,7 +346,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/08-zhongyao-paozhi-xue",
@@ -303,7 +358,15 @@
       "uncovered": [
         2
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "01-mudi-yuanliu",
+          "missing": [
+            2
+          ]
+        }
+      ]
     },
     {
       "subject": "02-zhongyao/09-zhongyao-yaoji-xue",
@@ -312,7 +375,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/10-zhongyao-fenxi-xue",
@@ -321,7 +385,21 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "06-gc-ms",
+          "missing": [
+            12
+          ]
+        },
+        {
+          "chapter": "12-shuju-xin-jishu",
+          "missing": [
+            1
+          ]
+        }
+      ]
     },
     {
       "subject": "02-zhongyao/15-zhongyao-xinyao-yanfa",
@@ -330,7 +408,8 @@
       "total": 8,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 8,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/16-linchuang-zhongyaoxue",
@@ -339,7 +418,8 @@
       "total": 15,
       "covered": 15,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/17-zhongyao-shangpin-xue",
@@ -348,7 +428,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/18-yaoshi-guanli-xue",
@@ -357,7 +438,8 @@
       "total": 20,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/19-zhongyao-zhuanye-shijian",
@@ -366,7 +448,8 @@
       "total": 6,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 6,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/20-zhongyao-biye-sheji",
@@ -375,7 +458,8 @@
       "total": 6,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 6,
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/21-zhongyao-du-li-xue",
@@ -384,7 +468,8 @@
       "total": 10,
       "covered": 10,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/01-jingluo-xue",
@@ -395,7 +480,26 @@
       "uncovered": [
         3
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "06-bingli-fanying",
+          "missing": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
     },
     {
       "subject": "03-zhenjiu/02-shuxue-xue",
@@ -406,7 +510,8 @@
       "uncovered": [
         1
       ],
-      "unmapped": 4
+      "unmapped": 4,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/03-zhenjiu-yiji-xuan",
@@ -415,7 +520,8 @@
       "total": 10,
       "covered": 10,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/04-qigong-xue",
@@ -428,7 +534,22 @@
         11,
         12
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "05-taiji-jianshen",
+          "missing": [
+            9
+          ]
+        },
+        {
+          "chapter": "06-bianzheng-shigong",
+          "missing": [
+            11,
+            12
+          ]
+        }
+      ]
     },
     {
       "subject": "03-zhenjiu/05-tuina-xue",
@@ -439,7 +560,16 @@
       "uncovered": [
         11
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "02-shiyingzheng-fengxian",
+          "missing": [
+            4,
+            10
+          ]
+        }
+      ]
     },
     {
       "subject": "03-zhenjiu/06-tuina-shoufa-xue",
@@ -448,7 +578,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/07-cifa-jiufa-xue",
@@ -457,7 +588,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/08-zhenjiu-zhiliao-xue",
@@ -466,7 +598,8 @@
       "total": 14,
       "covered": 14,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/10-shiyan-zhenjiu-xue",
@@ -475,7 +608,15 @@
       "total": 13,
       "covered": 13,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "10-fangfa-moxing",
+          "missing": [
+            11
+          ]
+        }
+      ]
     },
     {
       "subject": "03-zhenjiu/16-zhenjiu-xue",
@@ -484,7 +625,8 @@
       "total": 30,
       "covered": 30,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/17-gejia-zhenjiu-xueshuo",
@@ -493,7 +635,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/18-tuina-gongfa-xue",
@@ -502,7 +645,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/19-tuina-zhiliao-xue",
@@ -511,7 +655,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/20-xiaoer-tuina-xue",
@@ -520,7 +665,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/21-zhenjiu-linchuang-lunzhuan",
@@ -529,7 +675,8 @@
       "total": 6,
       "covered": 6,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/22-zhenjiu-biye-sheji",
@@ -538,18 +685,18 @@
       "total": 6,
       "covered": 6,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "04-gushang/03-gushang-kexue-jichu",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 10,
       "total": 11,
-      "covered": 10,
-      "uncovered": [
-        6
-      ],
-      "unmapped": 2
+      "covered": 11,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "04-gushang/06-zhongyi-zhenggu-xue",
@@ -558,7 +705,8 @@
       "total": 15,
       "covered": 15,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "04-gushang/07-zhongyi-jinshang-xue",
@@ -567,7 +715,8 @@
       "total": 10,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 10
+      "unmapped": 10,
+      "headerDrops": []
     },
     {
       "subject": "04-gushang/08-gushang-shoufa-zhiliao",
@@ -576,7 +725,8 @@
       "total": 10,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 10
+      "unmapped": 10,
+      "headerDrops": []
     },
     {
       "subject": "04-gushang/09-guke-yingxiang-zhenduan",
@@ -585,7 +735,8 @@
       "total": 13,
       "covered": 13,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "04-gushang/16-gushang-linchuang-lunzhuan",
@@ -594,7 +745,8 @@
       "total": 6,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 6,
+      "headerDrops": []
     },
     {
       "subject": "04-gushang/17-gushang-biye-sheji",
@@ -603,19 +755,18 @@
       "total": 6,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 6,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/01-zhongyi-huli-jichu",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 12,
       "total": 18,
-      "covered": 16,
-      "uncovered": [
-        16,
-        18
-      ],
-      "unmapped": 0
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/03-jiankang-pinggu",
@@ -624,7 +775,8 @@
       "total": 8,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 8,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/04-zhongyi-huli-jishu",
@@ -633,20 +785,18 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 12,
-      "covered": 9,
-      "uncovered": [
-        1,
-        3,
-        4
-      ],
-      "unmapped": 0
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/06-zhongyi-xinli-xue",
@@ -655,7 +805,8 @@
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/07-neike-huli-xue",
@@ -664,7 +815,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/08-waike-huli-xue",
@@ -673,7 +825,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/09-fuchanke-huli-xue",
@@ -682,7 +835,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/10-erke-huli-xue",
@@ -691,19 +845,18 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/11-shequ-huli-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 18,
-      "covered": 16,
-      "uncovered": [
-        7,
-        9
-      ],
-      "unmapped": 0
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/13-huli-guanli-xue",
@@ -712,7 +865,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/14-huli-lunli-fagui",
@@ -721,7 +875,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/15-huli-yanjiu-zhengxun",
@@ -730,7 +885,8 @@
       "total": 8,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 8
+      "unmapped": 8,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/16-huli-xue-daolun",
@@ -739,7 +895,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/17-huli-xinli-xue",
@@ -748,7 +905,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/18-huli-zonghe-jineng",
@@ -757,7 +915,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/19-huli-renwen-goutong",
@@ -766,7 +925,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/20-jijiu-huli-xue",
@@ -775,7 +935,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/21-laonian-huli-xue",
@@ -784,7 +945,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/22-kangfu-huli-xue",
@@ -793,7 +955,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/23-jingshenke-huli-xue",
@@ -802,7 +965,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/24-zhongyi-huli-xue",
@@ -811,7 +975,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/25-zhongyi-linchuang-huli",
@@ -820,7 +985,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/26-huli-linchuang-lunzhuan",
@@ -829,7 +995,8 @@
       "total": 6,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 6,
+      "headerDrops": []
     },
     {
       "subject": "05-huli/27-huli-biye-sheji",
@@ -838,7 +1005,8 @@
       "total": 6,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 6,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/01-yixue-tongjixue",
@@ -856,7 +1024,8 @@
         17,
         18
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/04-weisheng-shiye-guanli",
@@ -876,7 +1045,8 @@
         17,
         18
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/06-yiyuan-guanli-xue",
@@ -896,7 +1066,8 @@
         19,
         20
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/09-yiliao-baoxian-jingji",
@@ -916,7 +1087,8 @@
         17,
         18
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/10-yixue-xinxi-guanli",
@@ -936,7 +1108,8 @@
         17,
         18
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/13-linchuang-keyan-fangfa",
@@ -945,7 +1118,8 @@
       "total": 8,
       "covered": 8,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/16-gonggong-guanli-xue",
@@ -954,7 +1128,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/17-guanli-xue-jichu",
@@ -963,7 +1138,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/18-guanli-xinli-xue",
@@ -972,7 +1148,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/19-shehui-yixue",
@@ -981,7 +1158,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/20-weisheng-fa-xue",
@@ -990,7 +1168,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/21-yixue-lunli-xue",
@@ -999,7 +1178,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/22-yiyao-renli-ziyuan",
@@ -1008,7 +1188,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/23-yiyuan-kuaiji-caiwu",
@@ -1017,7 +1198,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/24-zhongyi-jiankang-guanli",
@@ -1026,7 +1208,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/25-guanli-shixi-shijian",
@@ -1035,7 +1218,8 @@
       "total": 6,
       "covered": 6,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "06-guanli/26-guanli-biye-sheji",
@@ -1046,7 +1230,8 @@
       "uncovered": [
         6
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
@@ -1076,7 +1261,8 @@
         25,
         26
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "07-zhineng/05-zhongyi-zhishi-tupu",
@@ -1090,7 +1276,8 @@
         9,
         10
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "07-zhineng/16-jiqi-xuexi",
@@ -1099,7 +1286,8 @@
       "total": 16,
       "covered": 16,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "07-zhineng/17-zhongyi-xinxi-xue",
@@ -1108,7 +1296,8 @@
       "total": 34,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 6
+      "unmapped": 6,
+      "headerDrops": []
     },
     {
       "subject": "07-zhineng/18-zhineng-gongcheng-shijian",
@@ -1117,7 +1306,8 @@
       "total": 6,
       "covered": 6,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "07-zhineng/19-zhineng-biye-sheji",
@@ -1126,7 +1316,8 @@
       "total": 6,
       "covered": 6,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/01-erbihou-jiepou-shengli",
@@ -1135,7 +1326,8 @@
       "total": 8,
       "covered": 8,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/02-kouqiang-jiepou-shengli",
@@ -1144,7 +1336,8 @@
       "total": 8,
       "covered": 8,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/03-zhongyi-mianbu-wangzhen",
@@ -1156,7 +1349,8 @@
         9,
         10
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/04-yanke-guangxue-yanguang",
@@ -1169,7 +1363,45 @@
         2,
         4
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "01-e41",
+          "missing": [
+            1
+          ]
+        },
+        {
+          "chapter": "02-e42",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "03-e43",
+          "missing": [
+            3
+          ]
+        },
+        {
+          "chapter": "04-e44",
+          "missing": [
+            4
+          ]
+        },
+        {
+          "chapter": "05-e45",
+          "missing": [
+            5
+          ]
+        },
+        {
+          "chapter": "06-e46",
+          "missing": [
+            6
+          ]
+        }
+      ]
     },
     {
       "subject": "08-wuguan/05-zhongyi-wuguan-jingdian",
@@ -1178,7 +1410,8 @@
       "total": 6,
       "covered": 6,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/06-zhongyi-yanke-xue",
@@ -1190,7 +1423,8 @@
         11,
         12
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/07-zhongyi-erbihou-xue",
@@ -1202,7 +1436,8 @@
         11,
         12
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/08-zhongyi-kouqiang-kexue",
@@ -1211,7 +1446,8 @@
       "total": 10,
       "covered": 10,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/09-kouqiang-neike-xue",
@@ -1220,7 +1456,8 @@
       "total": 10,
       "covered": 10,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/10-yanke-yingxiang-jiancha",
@@ -1231,7 +1468,27 @@
       "uncovered": [
         1
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "01-e101",
+          "missing": [
+            1
+          ]
+        },
+        {
+          "chapter": "03-e103",
+          "missing": [
+            3
+          ]
+        },
+        {
+          "chapter": "05-e105",
+          "missing": [
+            5
+          ]
+        }
+      ]
     },
     {
       "subject": "08-wuguan/12-kouqiang-xiufu-xue",
@@ -1240,7 +1497,8 @@
       "total": 10,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/13-kouqiang-zhengji-xue",
@@ -1249,7 +1507,8 @@
       "total": 10,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/14-zhongyi-sangyin-yixue",
@@ -1258,7 +1517,8 @@
       "total": 8,
       "covered": 8,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/15-zhongyi-meirong-pifu",
@@ -1267,7 +1527,8 @@
       "total": 8,
       "covered": 8,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/16-wuguan-linchuang-lunzhuan",
@@ -1276,7 +1537,33 @@
       "total": 6,
       "covered": 6,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "01-yanke-lunzhuan",
+          "missing": [
+            1
+          ]
+        },
+        {
+          "chapter": "03-kouqiang-neike",
+          "missing": [
+            3
+          ]
+        },
+        {
+          "chapter": "04-hemian-waike",
+          "missing": [
+            4
+          ]
+        },
+        {
+          "chapter": "06-chuke-kaohe",
+          "missing": [
+            6
+          ]
+        }
+      ]
     },
     {
       "subject": "08-wuguan/17-wuguan-biye-sheji",
@@ -1285,7 +1572,39 @@
       "total": 6,
       "covered": 6,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "01-xuan-ti",
+          "missing": [
+            1
+          ]
+        },
+        {
+          "chapter": "02-jiancha-shuju",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "03-fangfa-shixian",
+          "missing": [
+            3
+          ]
+        },
+        {
+          "chapter": "05-lunwen-dabian",
+          "missing": [
+            5
+          ]
+        },
+        {
+          "chapter": "06-zhishi-yijiao",
+          "missing": [
+            6
+          ]
+        }
+      ]
     },
     {
       "subject": "09-jichu/01-renti-jiepou-xue",
@@ -1294,7 +1613,8 @@
       "total": 10,
       "covered": 10,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/02-zuzhi-peitai-xue",
@@ -1303,7 +1623,8 @@
       "total": 20,
       "covered": 20,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
@@ -1312,7 +1633,8 @@
       "total": 12,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 12
+      "unmapped": 12,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/04-yixue-shengwu-xue",
@@ -1321,7 +1643,8 @@
       "total": 16,
       "covered": 16,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/05-zhengchang-renti-xue",
@@ -1330,7 +1653,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/06-shengli-xue",
@@ -1339,7 +1663,8 @@
       "total": 11,
       "covered": 11,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/07-shenghua-xue",
@@ -1348,7 +1673,8 @@
       "total": 21,
       "covered": 21,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/08-jubu-jiepou-xue",
@@ -1357,7 +1683,8 @@
       "total": 9,
       "covered": 9,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/10-bingli-xue",
@@ -1366,7 +1693,8 @@
       "total": 21,
       "covered": 21,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/11-bingli-shengli-xue",
@@ -1375,7 +1703,8 @@
       "total": 53,
       "covered": 53,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/12-yaoli-xue",
@@ -1384,7 +1713,8 @@
       "total": 49,
       "covered": 49,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/13-mianyi-bingyuan-shengwu",
@@ -1393,7 +1723,8 @@
       "total": 15,
       "covered": 15,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/14-jibing-xue-jichu",
@@ -1402,7 +1733,8 @@
       "total": 18,
       "covered": 18,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/15-liuxingbing-xue",
@@ -1413,7 +1745,15 @@
       "uncovered": [
         18
       ],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "18-pingtai-lianjie",
+          "missing": [
+            18
+          ]
+        }
+      ]
     },
     {
       "subject": "09-jichu/16-jichu-keyan-shixun",
@@ -1422,7 +1762,8 @@
       "total": 6,
       "covered": 6,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/17-jichu-biye-sheji",
@@ -1431,7 +1772,8 @@
       "total": 6,
       "covered": 6,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 0,
+      "headerDrops": []
     }
   ],
   "gaps": [
@@ -1685,94 +2027,6 @@
       "nearestHits": 0,
       "textbookChars": 13949,
       "textbookExcerpt": "--- 11.1 11.1.1 #### 11.1.1.1 骨折后期康复推拿 骨折后期康复推拿是骨伤康复推拿的重要组成部分，主要适用于骨折已达临床愈合而肢体功能",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "04-gushang/03-gushang-kexue-jichu",
-      "textbookChapter": 6,
-      "title": "骨折",
-      "nearestCourseChapter": "05-guzhe-yi",
-      "nearestHits": 46,
-      "textbookChars": 79735,
-      "textbookExcerpt": "--- 骨折概论 6.1.1 #### 6.1.1.1 概念与源流 骨折是指骨的完整性或连续性发生中断的损伤，是骨伤科最常见的疾病之一。中医学对骨折的认识源远流",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 46 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 16,
-      "title": "健康教育与康复护理基础",
-      "nearestCourseChapter": "12-jiankang-jiaoyu-zhiliang",
-      "nearestHits": 7,
-      "textbookChars": 21056,
-      "textbookExcerpt": "--- ## 16.1 健康教育的基本方法 ### 16.1.1 健康教育的内容类别 健康教育的内容类别（只写类别） 【学习目标】 1．说明健康教育（healt",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 18,
-      "title": "中医护理学基础与 tcmP 平台",
-      "nearestCourseChapter": "01-yuanliu-zhengti",
-      "nearestHits": 1,
-      "textbookChars": 20052,
-      "textbookExcerpt": "--- ## 18.1 课程知识组织与单元库 ### 18.1.1 知识组织方式与编码 知识组织方式与编码（只写平台口径与边界） 【学习目标】学完本章，应当能够",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "textbookChapter": 1,
-      "title": "绪论",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 12070,
-      "textbookExcerpt": "--- 绪论 中医养生学的概念与学科性质 养生与中医养生学的概念 #### 1.1.1.1 养生与中医养生学的源流 养生一词，古称摄生、道生、养性、卫生、保生等",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "textbookChapter": 3,
-      "title": "中医养生的理论基础",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 19598,
-      "textbookExcerpt": "--- 中医养生的理论基础 生命观与天人相应 中医的生命观 #### 3.1.1.1 精气神生命三宝 中医养生学从生命的整体观出发，认为构成并维持人体生命活动的",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "textbookChapter": 4,
-      "title": "养生基本原则",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 18048,
-      "textbookExcerpt": "--- 养生基本原则 顺应自然与三因制宜 顺应自然原则 #### 4.1.1.1 天人相应与因时制宜 【原文】「夫四时阴阳者，万物之根本也。所以圣人春夏养阳，秋",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 7,
-      "title": "社区老年人的护理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 21786,
-      "textbookExcerpt": "--- ## 7.1 老年健康评估的配合要点类别 ### 7.1.1 老年综合健康评估的配合要点类别 老年综合健康评估的配合要点类别（只写要求与边界） 【学习目",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 9,
-      "title": "社区精神卫生与心理护理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 21171,
-      "textbookExcerpt": "--- ## 9.1 心理社会问题的识别与支持要求 ### 9.1.1 常见心理社会问题的识别要点类别 常见心理社会问题的识别要点类别（只写要求与边界） 【学习",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },

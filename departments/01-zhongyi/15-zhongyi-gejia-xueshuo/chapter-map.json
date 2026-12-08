@@ -15,7 +15,8 @@
       "noTextbookCounterpart": false,
       "chars": 3171,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "02-liuwansu-huore",
@@ -24,7 +25,8 @@
       "noTextbookCounterpart": false,
       "chars": 3550,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "03-zhangcongzheng-gongxie",
@@ -33,7 +35,8 @@
       "noTextbookCounterpart": false,
       "chars": 3250,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "04-ligao-piwei",
@@ -42,7 +45,8 @@
       "noTextbookCounterpart": false,
       "chars": 3280,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "05-zhuzhenheng-ziyin",
@@ -51,7 +55,8 @@
       "noTextbookCounterpart": false,
       "chars": 3370,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "06-zhangjingyue-wenbu",
@@ -60,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 3641,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "07-yetianshi-wenbing",
@@ -69,7 +75,8 @@
       "noTextbookCounterpart": false,
       "chars": 3573,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "08-duibi-jiegouhua",
@@ -78,7 +85,8 @@
       "noTextbookCounterpart": false,
       "chars": 3539,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -94,6 +102,7 @@
       "07-yetianshi-wenbing",
       "08-duibi-jiegouhua"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

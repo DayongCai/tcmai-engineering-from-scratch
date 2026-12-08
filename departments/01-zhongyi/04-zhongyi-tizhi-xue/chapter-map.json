@@ -15,7 +15,8 @@
       "noTextbookCounterpart": false,
       "chars": 3373,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "02-tizhi-chengyin",
@@ -24,7 +25,8 @@
       "noTextbookCounterpart": false,
       "chars": 3419,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "03-tizhi-liangbiao",
@@ -33,7 +35,8 @@
       "noTextbookCounterpart": false,
       "chars": 3102,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "04-tizhi-zhenghou",
@@ -42,7 +45,8 @@
       "noTextbookCounterpart": false,
       "chars": 3207,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "05-tizhi-tezheng",
@@ -51,7 +55,8 @@
       "noTextbookCounterpart": false,
       "chars": 3040,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "06-tizhi-liuxing",
@@ -60,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 3091,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "07-tizhi-tiaoli",
@@ -69,7 +75,8 @@
       "noTextbookCounterpart": false,
       "chars": 3016,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "08-tizhi-wucha",
@@ -78,7 +85,8 @@
       "noTextbookCounterpart": false,
       "chars": 3024,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -94,6 +102,7 @@
       "07-tizhi-tiaoli",
       "08-tizhi-wucha"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

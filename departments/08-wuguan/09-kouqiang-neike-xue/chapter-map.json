@@ -18,7 +18,8 @@
       "chars": 3711,
       "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-neike-xue"
+      "stdMap": "kouqiang-neike-xue",
+      "headerDrops": []
     },
     {
       "chapter": "02-e92",
@@ -30,7 +31,8 @@
       "chars": 3664,
       "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-neike-xue"
+      "stdMap": "kouqiang-neike-xue",
+      "headerDrops": []
     },
     {
       "chapter": "03-e93",
@@ -42,7 +44,8 @@
       "chars": 3210,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-neike-xue"
+      "stdMap": "kouqiang-neike-xue",
+      "headerDrops": []
     },
     {
       "chapter": "04-e94",
@@ -54,7 +57,8 @@
       "chars": 3323,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-neike-xue"
+      "stdMap": "kouqiang-neike-xue",
+      "headerDrops": []
     },
     {
       "chapter": "05-e95",
@@ -66,7 +70,8 @@
       "chars": 3730,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-neike-xue"
+      "stdMap": "kouqiang-neike-xue",
+      "headerDrops": []
     },
     {
       "chapter": "06-e96",
@@ -78,7 +83,8 @@
       "chars": 3905,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-neike-xue"
+      "stdMap": "kouqiang-neike-xue",
+      "headerDrops": []
     },
     {
       "chapter": "07-e97",
@@ -90,7 +96,8 @@
       "chars": 3841,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-neike-xue"
+      "stdMap": "kouqiang-neike-xue",
+      "headerDrops": []
     },
     {
       "chapter": "08-e98",
@@ -102,7 +109,8 @@
       "chars": 3780,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-neike-xue"
+      "stdMap": "kouqiang-neike-xue",
+      "headerDrops": []
     },
     {
       "chapter": "09-e99",
@@ -114,7 +122,8 @@
       "chars": 3210,
       "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-neike-xue"
+      "stdMap": "kouqiang-neike-xue",
+      "headerDrops": []
     },
     {
       "chapter": "10-e910",
@@ -126,7 +135,8 @@
       "chars": 3347,
       "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "kouqiang-neike-xue"
+      "stdMap": "kouqiang-neike-xue",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -144,6 +154,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

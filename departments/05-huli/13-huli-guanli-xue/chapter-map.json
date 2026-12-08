@@ -21,7 +21,8 @@
       "noTextbookCounterpart": false,
       "chars": 3541,
       "citation": "第 1 章·1.1.2（管理者的角色与职责类别）、第 2 章·2.1.2（一般管理理论与行政组织理论）、第 3 章·3.1.2（护理管理中的伦理问题类别）、第 4 章·4.1.2（计划的类型与层次）、第 5 章·5.1.2（组织设计的原则）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-renli-paiban",
@@ -35,7 +36,8 @@
       "noTextbookCounterpart": false,
       "chars": 3495,
       "citation": "第 6 章·6.1.2（需求评估的方法类别）、第 7 章·7.1.2（培训计划的内容与审批要求）、第 8 章·8.1.2（领导理论的主要内容类别）、第 9 章·9.1.2（管理沟通的渠道类别）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-zhiliang-gaijin",
@@ -47,7 +49,8 @@
       "noTextbookCounterpart": false,
       "chars": 3292,
       "citation": "第 10 章·10.1.2（护理质量的维度与要素类别）、第 17 章·17.1.2（数字化管理的流程要求）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-buliang-genyin",
@@ -60,7 +63,8 @@
       "noTextbookCounterpart": false,
       "chars": 3521,
       "citation": "第 11 章·11.1.2（患者安全目标的落实要求）、第 15 章·15.1.2（安全文化的构成要素类别）、第 16 章·16.1.2（应对的基本原则）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-jixiao-chengben",
@@ -72,7 +76,8 @@
       "noTextbookCounterpart": false,
       "chars": 3349,
       "citation": "第 12 章·12.1.2（绩效评价的目的与原则）、第 13 章·13.1.2（成本的构成类别）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-xinxihua-zhili",
@@ -84,7 +89,8 @@
       "noTextbookCounterpart": false,
       "chars": 3043,
       "citation": "第 14 章·14.1.2（护理信息系统的功能模块类别）、第 18 章·18.1.2（单元库的构成与使用要求）。本章只取判断框架、口径与要求类别，引用至「第X章·第Y节」级，不引页码、不引具体数值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -110,6 +116,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

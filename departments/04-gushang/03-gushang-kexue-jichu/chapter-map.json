@@ -1,6 +1,6 @@
 {
   "subject": "04-gushang/03-gushang-kexue-jichu",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -19,7 +19,8 @@
       "chars": 3325,
       "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-jichu"
+      "stdMap": "gushang-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "02-linchuang-zhencha",
@@ -31,7 +32,8 @@
       "chars": 2933,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-jichu"
+      "stdMap": "gushang-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "03-zhiliao-fangfa",
@@ -43,7 +45,8 @@
       "chars": 2973,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-jichu"
+      "stdMap": "gushang-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "04-chuangshang-jijiu",
@@ -55,27 +58,32 @@
       "chars": 2928,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-jichu"
+      "stdMap": "gushang-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "05-guzhe-yi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3065,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-jichu"
+      "chars": 3089,
+      "citation": "教材·第6章（骨折·总论与上肢，按解剖拆章的上一半）",
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-guzhe-er",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2952,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-jichu"
+      "chars": 2976,
+      "citation": "教材·第6章（骨折·下肢与躯干，按解剖拆章的下一半）",
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-tuowei",
@@ -87,7 +95,8 @@
       "chars": 3111,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-jichu"
+      "stdMap": "gushang-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "08-jinshang",
@@ -99,7 +108,8 @@
       "chars": 3102,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-jichu"
+      "stdMap": "gushang-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "09-neishang-gubing",
@@ -112,7 +122,8 @@
       "chars": 2967,
       "citation": "教材·第9、10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-jichu"
+      "stdMap": "gushang-jichu",
+      "headerDrops": []
     },
     {
       "chapter": "10-kangfu-shuzihua",
@@ -124,7 +135,8 @@
       "chars": 3248,
       "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "gushang-jichu"
+      "stdMap": "gushang-jichu",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -134,19 +146,16 @@
       3,
       4,
       5,
+      6,
       7,
       8,
       9,
       10,
       11
     ],
-    "uncoveredTextbookChapters": [
-      6
-    ],
-    "unmappedCourseChapters": [
-      "05-guzhe-yi",
-      "06-guzhe-er"
-    ],
-    "outOfRangeCitations": []
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

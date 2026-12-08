@@ -17,7 +17,8 @@
       "noTextbookCounterpart": false,
       "chars": 3826,
       "citation": "教材·第1章·1.1.1、1.1.2、1.1.3、1.2.1、1.2.2、1.2.3、1.3.1、1.3.2、1.3.3、1.4.1、1.4.2、1.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-jibing-fenbu-miaoshu",
@@ -28,7 +29,8 @@
       "noTextbookCounterpart": false,
       "chars": 3427,
       "citation": "教材·第2章·2.1.1、2.1.2、2.1.3、2.2.1、2.2.2、2.2.3、2.3.1、2.3.2、2.3.3、2.4.1、2.4.2、2.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-xiankuang-shaijian",
@@ -39,7 +41,8 @@
       "noTextbookCounterpart": false,
       "chars": 3967,
       "citation": "教材·第3章·3.1.1、3.1.2、3.1.3、3.2.1、3.2.2、3.2.3、3.3.1、3.3.2、3.3.3、3.4.1、3.4.2、3.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-bingli-duizhao",
@@ -50,7 +53,8 @@
       "noTextbookCounterpart": false,
       "chars": 4396,
       "citation": "教材·第4章·4.1.1、4.1.2、4.1.3、4.2.1、4.2.2、4.2.3、4.3.1、4.3.2、4.3.3、4.4.1、4.4.2、4.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-duilie",
@@ -61,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 3885,
       "citation": "教材·第5章·5.1.1、5.1.2、5.1.3、5.2.1、5.2.2、5.2.3、5.3.1、5.3.2、5.3.3、5.4.1、5.4.2、5.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-shiyan-liuxingbingxue",
@@ -72,7 +77,8 @@
       "noTextbookCounterpart": false,
       "chars": 4094,
       "citation": "教材·第6章·6.1.1、6.1.2、6.1.3、6.2.1、6.2.2、6.2.3、6.3.1、6.3.2、6.3.3、6.4.1、6.4.2、6.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-bingyin-yinguo",
@@ -83,7 +89,8 @@
       "noTextbookCounterpart": false,
       "chars": 4089,
       "citation": "教材·第7章·7.1.1、7.1.2、7.1.3、7.2.1、7.2.2、7.2.3、7.3.1、7.3.2、7.3.3、7.4.1、7.4.2、7.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-chuanranbing",
@@ -94,7 +101,8 @@
       "noTextbookCounterpart": false,
       "chars": 3770,
       "citation": "教材·第8章·8.1.1、8.1.2、8.1.3、8.2.1、8.2.2、8.2.3、8.3.1、8.3.2、8.3.3、8.4.1、8.4.2、8.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "09-manxingbing-shanghai",
@@ -105,7 +113,8 @@
       "noTextbookCounterpart": false,
       "chars": 4096,
       "citation": "教材·第9章·9.1.1、9.1.2、9.1.3、9.2.1、9.2.2、9.2.3、9.3.1、9.3.2、9.3.3、9.4.1、9.4.2、9.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "10-yanjiu-sheji",
@@ -116,7 +125,8 @@
       "noTextbookCounterpart": false,
       "chars": 4402,
       "citation": "教材·第10章·10.1",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "11-shuju-zhengli-fenxi",
@@ -127,7 +137,8 @@
       "noTextbookCounterpart": false,
       "chars": 4088,
       "citation": "教材·第11章·11.1.1、11.1.2、11.1.3、11.2.1、11.2.2、11.2.3、11.3.1、11.3.2、11.3.3、11.4.1、11.4.2、11.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "12-pianyi-hunza",
@@ -149,7 +160,8 @@
       "noTextbookCounterpart": false,
       "chars": 4146,
       "citation": "教材·第12章·12.1.1–12.1.3、12.2.1–12.2.3、12.3.1–12.3.3、12.4.1–12.4.3（4 节 × 3 单元 = 12 单元）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "13-xianchang-diaocha-zhikong",
@@ -160,7 +172,8 @@
       "noTextbookCounterpart": false,
       "chars": 3693,
       "citation": "教材·第13章·13.1（13.1.1 调查表的结构、13.1.2 问题的设计、13.1.3 预调查与修订）、13.2（13.2.1 组织与人员培训、13.2.2 实施流程与进度管理、13.2.3 沟通与知情同意）、13.3（13.3.1 质量控制环节、13.3.2 数据核查方法、13.3.3 记录与留痕）、13.4（13.4.1 伦理审查、13.4.2 隐私保护、13.4.3 数据使用与共享）。本章的示例数值与场景均为教学设定，教材未给出具体机构、样本量与时限。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "14-jibing-jiance-gongwei",
@@ -171,7 +184,8 @@
       "noTextbookCounterpart": false,
       "chars": 3577,
       "citation": "教材·第14章·14.1（14.1.1 监测的目的与类型、14.1.2 监测的方式、14.1.3 监测系统的评价）、14.2（14.2.1 监测资料的分析、14.2.2 报告与通报、14.2.3 数据质量与口径）、14.3（14.3.1 事件的识别与报告、14.3.2 现场处置的组织、14.3.3 风险沟通）、14.4（14.4.1 监测数据的二次利用、14.4.2 监测与研究设计的结合、14.4.3 数据的规范使用）。本章示例与频次口径均为教学设定；教材明确不给具体时间限值与判断阈值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "15-fenzi-yichuan",
@@ -182,7 +196,8 @@
       "noTextbookCounterpart": false,
       "chars": 3646,
       "citation": "教材·第15章·15.1（15.1.1 生物标志物的类别、15.1.2 研究设计与应用、15.1.3 应用与边界）、15.2（15.2.1 遗传因素的研究思路、15.2.2 常用研究设计、15.2.3 结果的解释边界）、15.3（15.3.1 交互作用的研究思路、15.3.2 研究中的方法学问题、15.3.3 应用与伦理）、15.4（15.4.1 研究问题的提出、15.4.2 设计上的注意点、15.4.3 结论表述的边界）。本章示例为教学设定；教材不给任何效应量、样本量与判定阈值。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "16-xunzheng-yixue",
@@ -193,7 +208,8 @@
       "noTextbookCounterpart": false,
       "chars": 3402,
       "citation": "教材·第16章·16.1（16.1.1 循证医学的含义、16.1.2 证据分级与推荐、16.1.3 证据的应用）、16.2（16.2.1 系统评价的步骤、16.2.2 文献检索与筛选、16.2.3 偏倚风险评价）、16.3（16.3.1 定量综合的适用条件、16.3.2 结果呈现与解释、16.3.3 异质性与敏感性分析）、16.4（16.4.1 循证实践的实施、16.4.2 报告规范、16.4.3 循证与中医药）。本章示例为教学设定；教材不给具体分级细则与推荐条目。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "17-zhongyi-yao-yanjiu",
@@ -204,7 +220,8 @@
       "noTextbookCounterpart": false,
       "chars": 3334,
       "citation": "教材·第17章·17.1（17.1.1 研究问题的提出、17.1.2 设计类型的适配、17.1.3 辨证论治与标准化）、17.2（17.2.1 对照与随机、17.2.2 结局指标的选择、17.2.3 安慰剂与盲法）、17.3（17.3.1 数据来源与特点、17.3.2 设计与分析方法、17.3.3 结果解释的边界）、17.4（17.4.1 研究注册与伦理、17.4.2 报告的完整性、17.4.3 证据转化）。本章示例与情景均为教学设定；教材不对任何干预的疗效作出断言。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "18-pingtai-lianjie",
@@ -213,7 +230,10 @@
       "noTextbookCounterpart": true,
       "chars": 2679,
       "citation": "本章为课程侧延展（教材第 1–17 章之后），不含教材单元；方法学部分回指教材·第13章（现场质控与留痕）与第14章（口径一致、可追溯性）。",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        18
+      ]
     }
   ],
   "coverage": {
@@ -240,6 +260,14 @@
       18
     ],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": [
+      {
+        "chapter": "18-pingtai-lianjie",
+        "missing": [
+          18
+        ]
+      }
+    ]
   }
 }

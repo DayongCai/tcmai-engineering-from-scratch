@@ -19,7 +19,8 @@
       "chars": 3114,
       "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "02-weishoushu-jichu",
@@ -31,7 +32,8 @@
       "chars": 3635,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "03-pinggu-jishu",
@@ -44,7 +46,8 @@
       "chars": 3291,
       "citation": "教材·第4、5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "04-ganran-yeti",
@@ -57,7 +60,8 @@
       "chars": 3230,
       "citation": "教材·第6、7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "05-bingfazheng",
@@ -69,7 +73,8 @@
       "chars": 3294,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "06-puwai",
@@ -81,7 +86,8 @@
       "chars": 3055,
       "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "07-shenwai",
@@ -93,7 +99,8 @@
       "chars": 3134,
       "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "08-xiongwai",
@@ -105,7 +112,8 @@
       "chars": 2946,
       "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "09-miniao",
@@ -117,7 +125,8 @@
       "chars": 2945,
       "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "10-guke",
@@ -129,7 +138,8 @@
       "chars": 2973,
       "citation": "教材·第13章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "11-xueguan-shaoshang",
@@ -141,7 +151,8 @@
       "chars": 3035,
       "citation": "教材·第14章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "12-shoushushi-mazui",
@@ -154,7 +165,8 @@
       "chars": 3060,
       "citation": "教材·第15、16章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     },
     {
       "chapter": "13-zhiliang-pingtai",
@@ -167,7 +179,8 @@
       "chars": 3065,
       "citation": "教材·第17、18章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "waike-huli"
+      "stdMap": "waike-huli",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -193,6 +206,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

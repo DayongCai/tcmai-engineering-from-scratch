@@ -16,7 +16,8 @@
       "chars": 3579,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-shijian"
+      "stdMap": "zhongyao-shijian",
+      "headerDrops": []
     },
     {
       "chapter": "02-jianding-shijian",
@@ -26,7 +27,8 @@
       "chars": 3220,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-shijian"
+      "stdMap": "zhongyao-shijian",
+      "headerDrops": []
     },
     {
       "chapter": "03-paozhi-chejian",
@@ -36,7 +38,8 @@
       "chars": 4129,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-shijian"
+      "stdMap": "zhongyao-shijian",
+      "headerDrops": []
     },
     {
       "chapter": "04-zhiji-zhongshi",
@@ -46,7 +49,8 @@
       "chars": 3490,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-shijian"
+      "stdMap": "zhongyao-shijian",
+      "headerDrops": []
     },
     {
       "chapter": "05-yaofang-suifang",
@@ -56,7 +60,8 @@
       "chars": 3977,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-shijian"
+      "stdMap": "zhongyao-shijian",
+      "headerDrops": []
     },
     {
       "chapter": "06-shijian-baogao",
@@ -66,7 +71,8 @@
       "chars": 4031,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-shijian"
+      "stdMap": "zhongyao-shijian",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -80,6 +86,7 @@
       "05-yaofang-suifang",
       "06-shijian-baogao"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

@@ -18,7 +18,8 @@
       "chars": 3149,
       "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-wuguan-jingdian"
+      "stdMap": "zhongyi-wuguan-jingdian",
+      "headerDrops": []
     },
     {
       "chapter": "02-e52",
@@ -30,7 +31,8 @@
       "chars": 3005,
       "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-wuguan-jingdian"
+      "stdMap": "zhongyi-wuguan-jingdian",
+      "headerDrops": []
     },
     {
       "chapter": "03-e53",
@@ -42,7 +44,8 @@
       "chars": 2816,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-wuguan-jingdian"
+      "stdMap": "zhongyi-wuguan-jingdian",
+      "headerDrops": []
     },
     {
       "chapter": "04-e54",
@@ -54,7 +57,8 @@
       "chars": 2868,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-wuguan-jingdian"
+      "stdMap": "zhongyi-wuguan-jingdian",
+      "headerDrops": []
     },
     {
       "chapter": "05-e55",
@@ -66,7 +70,8 @@
       "chars": 2985,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-wuguan-jingdian"
+      "stdMap": "zhongyi-wuguan-jingdian",
+      "headerDrops": []
     },
     {
       "chapter": "06-e56",
@@ -78,7 +83,8 @@
       "chars": 3029,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-wuguan-jingdian"
+      "stdMap": "zhongyi-wuguan-jingdian",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -92,6 +98,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

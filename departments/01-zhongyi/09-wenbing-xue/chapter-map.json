@@ -17,7 +17,8 @@
       "noTextbookCounterpart": false,
       "chars": 3571,
       "citation": "教材·第2章（按本章内容与教材章题对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-weiqi-yingxue",
@@ -28,7 +29,8 @@
       "noTextbookCounterpart": false,
       "chars": 3817,
       "citation": "教材·第4章（按本章内容与教材章题对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "03-sanjiao-bianzheng",
@@ -39,7 +41,8 @@
       "noTextbookCounterpart": false,
       "chars": 3999,
       "citation": "教材·第4章（按本章内容与教材章题对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "04-fengwen-chunwen",
@@ -52,7 +55,8 @@
       "noTextbookCounterpart": false,
       "chars": 3495,
       "citation": "教材·第3、7、8章（新感/伏邪与病因发病，风温、春温）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "05-shuwen-shiwen",
@@ -64,7 +68,8 @@
       "noTextbookCounterpart": false,
       "chars": 4035,
       "citation": "教材·第9、10章（按本章内容与教材章题对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "06-qiuzzao-fushu",
@@ -75,7 +80,8 @@
       "noTextbookCounterpart": false,
       "chars": 3621,
       "citation": "教材·第11章（按本章内容与教材章题对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-wenbing-shezhen",
@@ -86,7 +92,8 @@
       "noTextbookCounterpart": false,
       "chars": 3414,
       "citation": "教材·第5章（按本章内容与教材章题对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "08-qingre-yangyin",
@@ -97,7 +104,8 @@
       "noTextbookCounterpart": false,
       "chars": 3927,
       "citation": "教材·第6章（按本章内容与教材章题对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "09-tiaobian-fangji",
@@ -108,7 +116,8 @@
       "noTextbookCounterpart": false,
       "chars": 3333,
       "citation": "教材·第6章（按本章内容与教材章题对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "10-yibing-gongwei",
@@ -119,7 +128,8 @@
       "noTextbookCounterpart": false,
       "chars": 3823,
       "citation": "教材·第12章（按本章内容与教材章题对应）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "11-wenbing-shigang",
@@ -130,7 +140,8 @@
       "noTextbookCounterpart": false,
       "chars": 3173,
       "citation": "教材·第1章（本章按教材史纲章撰写，但放在课程最后读：先把辨证与病种跑完，再回头看这套东西是怎么长出来的）",
-      "sourceType": "chapter-header"
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -150,6 +161,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

@@ -19,7 +19,8 @@
       "chars": 3541,
       "citation": "教材·第1、2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "02-pinggu-jiankang",
@@ -31,7 +32,8 @@
       "chars": 3387,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "03-baojian-shengzhang",
@@ -43,7 +45,8 @@
       "chars": 3635,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "04-xinshenger",
@@ -55,7 +58,8 @@
       "chars": 3342,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "05-yingyang",
@@ -67,7 +71,8 @@
       "chars": 3241,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "06-huxi",
@@ -79,7 +84,8 @@
       "chars": 3261,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "07-xiaohua",
@@ -91,7 +97,8 @@
       "chars": 3323,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "08-xunhuan-xueye",
@@ -103,7 +110,8 @@
       "chars": 3017,
       "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "09-miniao-shenjing",
@@ -115,7 +123,8 @@
       "chars": 3139,
       "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "10-chuanran",
@@ -127,7 +136,8 @@
       "chars": 3212,
       "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "11-jizheng",
@@ -139,7 +149,8 @@
       "chars": 3103,
       "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "12-waike",
@@ -151,7 +162,8 @@
       "chars": 3187,
       "citation": "教材·第13章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "13-zhengzhuang-tengtong",
@@ -163,7 +175,8 @@
       "chars": 3167,
       "citation": "教材·第14章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "14-teshu-manbing",
@@ -175,7 +188,8 @@
       "chars": 2954,
       "citation": "教材·第15章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     },
     {
       "chapter": "15-baohu-zhiliang",
@@ -189,7 +203,8 @@
       "chars": 3641,
       "citation": "教材·第16、17、18章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "erke-huli"
+      "stdMap": "erke-huli",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -215,6 +230,7 @@
     ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

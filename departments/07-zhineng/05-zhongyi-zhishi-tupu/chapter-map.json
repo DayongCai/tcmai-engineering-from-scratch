@@ -18,7 +18,8 @@
       "chars": 2864,
       "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "24-zhongyi-jiankang-guanli"
+      "stdMap": "24-zhongyi-jiankang-guanli",
+      "headerDrops": []
     },
     {
       "chapter": "02-j2",
@@ -30,7 +31,8 @@
       "chars": 3032,
       "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "24-zhongyi-jiankang-guanli"
+      "stdMap": "24-zhongyi-jiankang-guanli",
+      "headerDrops": []
     },
     {
       "chapter": "03-j3",
@@ -42,7 +44,8 @@
       "chars": 2914,
       "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "24-zhongyi-jiankang-guanli"
+      "stdMap": "24-zhongyi-jiankang-guanli",
+      "headerDrops": []
     },
     {
       "chapter": "04-j4",
@@ -54,7 +57,8 @@
       "chars": 2765,
       "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "24-zhongyi-jiankang-guanli"
+      "stdMap": "24-zhongyi-jiankang-guanli",
+      "headerDrops": []
     },
     {
       "chapter": "05-j5",
@@ -66,7 +70,8 @@
       "chars": 2854,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "24-zhongyi-jiankang-guanli"
+      "stdMap": "24-zhongyi-jiankang-guanli",
+      "headerDrops": []
     },
     {
       "chapter": "06-j6",
@@ -78,7 +83,8 @@
       "chars": 2929,
       "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "24-zhongyi-jiankang-guanli"
+      "stdMap": "24-zhongyi-jiankang-guanli",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -97,6 +103,7 @@
       10
     ],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

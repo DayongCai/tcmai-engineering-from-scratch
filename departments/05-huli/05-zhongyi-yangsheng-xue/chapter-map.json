@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/05-zhongyi-yangsheng-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -11,13 +11,17 @@
     {
       "chapter": "01-jiben-yuanze",
       "textbookChapters": [
-        2
+        1,
+        2,
+        3,
+        4
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3658,
-      "citation": "教材·第2章（中医养生学发展简史，合章并入本章）",
-      "sourceType": "chapter-header"
+      "chars": 3669,
+      "citation": "教材·第1、2、3、4章（绪论；中医养生学发展简史；中医养生的理论基础；养生基本原则）",
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "02-sishi-yangsheng",
@@ -29,7 +33,8 @@
       "chars": 2975,
       "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-yangsheng-xue"
+      "stdMap": "zhongyi-yangsheng-xue",
+      "headerDrops": []
     },
     {
       "chapter": "03-yinshi-tizhi",
@@ -43,7 +48,8 @@
       "chars": 2969,
       "citation": "教材·第6、9、10章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-yangsheng-xue"
+      "stdMap": "zhongyi-yangsheng-xue",
+      "headerDrops": []
     },
     {
       "chapter": "04-qingzhi-yangsheng",
@@ -55,7 +61,8 @@
       "chars": 2956,
       "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-yangsheng-xue"
+      "stdMap": "zhongyi-yangsheng-xue",
+      "headerDrops": []
     },
     {
       "chapter": "05-yundong-gongfa",
@@ -67,7 +74,8 @@
       "chars": 3002,
       "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-yangsheng-xue"
+      "stdMap": "zhongyi-yangsheng-xue",
+      "headerDrops": []
     },
     {
       "chapter": "06-qiju-shuimian",
@@ -79,7 +87,8 @@
       "chars": 2993,
       "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-yangsheng-xue"
+      "stdMap": "zhongyi-yangsheng-xue",
+      "headerDrops": []
     },
     {
       "chapter": "07-zhiweibing-jiankang",
@@ -91,7 +100,8 @@
       "chars": 2991,
       "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-yangsheng-xue"
+      "stdMap": "zhongyi-yangsheng-xue",
+      "headerDrops": []
     },
     {
       "chapter": "08-xiaoguo-celiang",
@@ -103,12 +113,16 @@
       "chars": 2967,
       "citation": "教材·第12章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-yangsheng-xue"
+      "stdMap": "zhongyi-yangsheng-xue",
+      "headerDrops": []
     }
   ],
   "coverage": {
     "coveredTextbookChapters": [
+      1,
       2,
+      3,
+      4,
       5,
       6,
       7,
@@ -118,12 +132,9 @@
       11,
       12
     ],
-    "uncoveredTextbookChapters": [
-      1,
-      3,
-      4
-    ],
+    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

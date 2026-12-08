@@ -16,7 +16,8 @@
       "chars": 3165,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-biye"
+      "stdMap": "zhongyao-biye",
+      "headerDrops": []
     },
     {
       "chapter": "02-yangpin-zhunbei",
@@ -26,7 +27,8 @@
       "chars": 3209,
       "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-biye"
+      "stdMap": "zhongyao-biye",
+      "headerDrops": []
     },
     {
       "chapter": "03-shiyan-shixian",
@@ -36,7 +38,8 @@
       "chars": 3040,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-biye"
+      "stdMap": "zhongyao-biye",
+      "headerDrops": []
     },
     {
       "chapter": "04-fangfaxue-yanzheng",
@@ -46,7 +49,8 @@
       "chars": 3076,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-biye"
+      "stdMap": "zhongyao-biye",
+      "headerDrops": []
     },
     {
       "chapter": "05-lunwen-dabian",
@@ -56,7 +60,8 @@
       "chars": 3060,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-biye"
+      "stdMap": "zhongyao-biye",
+      "headerDrops": []
     },
     {
       "chapter": "06-zhishi-yijiao",
@@ -66,7 +71,8 @@
       "chars": 3001,
       "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyao-biye"
+      "stdMap": "zhongyao-biye",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -80,6 +86,7 @@
       "05-lunwen-dabian",
       "06-zhishi-yijiao"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }

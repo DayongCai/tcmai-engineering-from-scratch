@@ -15,7 +15,8 @@
       "noTextbookCounterpart": false,
       "chars": 2991,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "02-fenlei-bingyin-bingji",
@@ -24,7 +25,8 @@
       "noTextbookCounterpart": false,
       "chars": 3064,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "03-linchuang-zhencha",
@@ -33,7 +35,8 @@
       "noTextbookCounterpart": false,
       "chars": 3001,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "04-zhiliao-fangfa",
@@ -42,7 +45,8 @@
       "noTextbookCounterpart": false,
       "chars": 3061,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "05-huaxing-guisuiyan-guanjieyan",
@@ -51,7 +55,8 @@
       "noTextbookCounterpart": false,
       "chars": 3039,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "06-gu-guanjie-jiehe",
@@ -60,7 +65,8 @@
       "noTextbookCounterpart": false,
       "chars": 2955,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "07-gu-zhongliu",
@@ -69,7 +75,8 @@
       "noTextbookCounterpart": false,
       "chars": 2942,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "08-gu-daixie",
@@ -78,7 +85,8 @@
       "noTextbookCounterpart": false,
       "chars": 2981,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "09-gu-quexue-xingsi",
@@ -87,7 +95,8 @@
       "noTextbookCounterpart": false,
       "chars": 3040,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "10-tuixing-mianyixing",
@@ -96,7 +105,8 @@
       "noTextbookCounterpart": false,
       "chars": 3021,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "11-gu-jixing-ruangu",
@@ -105,7 +115,8 @@
       "noTextbookCounterpart": false,
       "chars": 3122,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     },
     {
       "chapter": "12-kangfu-shuzihua",
@@ -114,7 +125,8 @@
       "noTextbookCounterpart": false,
       "chars": 2952,
       "citation": "",
-      "sourceType": ""
+      "sourceType": "",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -134,6 +146,7 @@
       "11-gu-jixing-ruangu",
       "12-kangfu-shuzihua"
     ],
-    "outOfRangeCitations": []
+    "outOfRangeCitations": [],
+    "headerDrops": []
   }
 }
