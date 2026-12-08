@@ -82,6 +82,7 @@ function main() {
   console.log(`四家关键词：${Object.entries(fam).map(([k, n]) => `${k} ${n}`).join(' / ')}`);
   console.log(`判断：${v}`);
   console.log(`三条判据表：${Object.entries(t).map(([k, ok]) => `${k}${ok ? '✓' : '✗'}`).join(' ')}`);
+  console.log('边界：本章为温病学史的结构分析（入口/分层/治法顺序），引文只到篇名与句级，不构成诊疗依据。');
   return { shape: s, families: fam, verdict: v, criteria: t };
 }
 

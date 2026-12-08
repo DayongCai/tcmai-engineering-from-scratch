@@ -5044,7 +5044,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/code/main.js",
-          "chars": 2522,
+          "chars": 2587,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {

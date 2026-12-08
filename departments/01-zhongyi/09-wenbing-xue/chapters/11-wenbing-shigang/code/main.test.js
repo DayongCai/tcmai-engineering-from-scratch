@@ -18,7 +18,7 @@ const { read, shape, families, verdict, criteriaTable, FAMILIES } = require('./m
 const md = read();
 const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
 
-test('正文规模：3069 汉字 / 12 个二级 / 24 行表格 / 20 段', () => {
+test('正文规模：3133 汉字 / 12 个二级 / 24 行表格 / 20 段', () => {
   const s = shape(md);
   assert.strictEqual(s.hanzi, 3133);
   assert.strictEqual(s.h2, 12);
