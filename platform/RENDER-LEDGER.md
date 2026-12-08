@@ -6,10 +6,10 @@
 | 指标 | 值 |
 |---|---|
 | 课程（有 course.yaml） | 189 |
-| 章 | 2169 |
+| 章 | 2170 |
 | 成片齐（rendered） | **2169** |
 | 部分（partial） | 0 |
-| 无（missing） | 0 |
+| 无（missing） | 1 |
 | 实测时长合计 | 253:58（254.0 小时） |
 | 成片字节合计 | 22.78 GB |
 
@@ -25,7 +25,7 @@
 | 内经选读 `01-zhongyi/06-neijing-xuandu` | 01-zhongyi | 3 | 10 | 10 | 0 | 0 | 0:39 | 55 MB |
 | 伤寒论 `01-zhongyi/07-shanghanlun` | 01-zhongyi | 4 | 12 | 12 | 0 | 0 | 0:45 | 60 MB |
 | 金匮要略 `01-zhongyi/08-jingui-yaolue` | 01-zhongyi | 5 | 24 | 24 | 0 | 0 | 5:44 | 488 MB |
-| 温病学 `01-zhongyi/09-wenbing-xue` | 01-zhongyi | 5 | 10 | 10 | 0 | 0 | 0:60 | 90 MB |
+| 温病学 `01-zhongyi/09-wenbing-xue` | 01-zhongyi | 5 | 11 | 10 | 0 | 1 | 0:60 | 90 MB |
 | 中医内科学 `01-zhongyi/10-zhongyi-neike-xue` | 01-zhongyi | 5 | 14 | 14 | 0 | 0 | 4:38 | 431 MB |
 | 中医外科学 `01-zhongyi/11-zhongyi-waike-xue` | 01-zhongyi | 6 | 13 | 13 | 0 | 0 | 0:19 | 23 MB |
 | 中医妇科学 `01-zhongyi/12-zhongyi-fuke-xue` | 01-zhongyi | 6 | 13 | 13 | 0 | 0 | 0:18 | 21 MB |

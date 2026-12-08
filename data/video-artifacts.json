@@ -4,10 +4,10 @@
   "note": "成片实物台账：rendered 必须有 mp4（ffprobe 实测时长）+ 字幕 + 帧 + 配音 + 分镜。无生成时间戳，避免每日自报漂移。",
   "totals": {
     "courses": 189,
-    "chapters": 2169,
+    "chapters": 2170,
     "rendered": 2169,
     "partial": 0,
-    "missing": 0,
+    "missing": 1,
     "durationSec": 914250.77,
     "bytes": 24454816610
   },
@@ -1417,10 +1417,10 @@
       "title": "温病学",
       "dept": "01-zhongyi",
       "semester": 5,
-      "chapters": 10,
+      "chapters": 11,
       "rendered": 10,
       "partial": 0,
-      "missing": 0,
+      "missing": 1,
       "durationSec": 3585.18,
       "bytes": 94892922,
       "items": [
@@ -1563,6 +1563,12 @@
           "durationSec": 527.92,
           "bytes": 14934462,
           "status": "rendered"
+        },
+        {
+          "slug": "11-wenbing-shigang",
+          "title": "温病学的历史不是人名表，是四次「入口」的更换",
+          "claimed": "planned",
+          "status": "missing"
         }
       ]
     },

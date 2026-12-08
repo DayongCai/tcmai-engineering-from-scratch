@@ -87,3 +87,8 @@ chapters:
     video: rendered
     estimate_minutes: 9.23      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 8.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+
+  - slug: 11-wenbing-shigang
+    title: 温病学的历史不是人名表，是四次「入口」的更换
+    video: planned
+    segments: 0

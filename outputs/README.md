@@ -2,7 +2,7 @@
 
 > 本章节由 `scripts/build_outputs_index.js` **生成**，请勿手改；重跑脚本同步。
 
-> **4338** 件产出物 · 覆盖 **2169** 个章节 · prompt 2169 · skill 2169
+> **4340** 件产出物 · 覆盖 **2170** 个章节 · prompt 2170 · skill 2170
 
 ## 这是什么
 
@@ -29,7 +29,7 @@
 | ☯️ 中医系 | 内经选读 | 10 | 20 |
 | ☯️ 中医系 | 伤寒论 | 12 | 24 |
 | ☯️ 中医系 | 金匮要略 | 24 | 48 |
-| ☯️ 中医系 | 温病学 | 10 | 20 |
+| ☯️ 中医系 | 温病学 | 11 | 22 |
 | ☯️ 中医系 | 中医内科学 | 14 | 62 |
 | ☯️ 中医系 | 中医外科学 | 13 | 28 |
 | ☯️ 中医系 | 中医妇科学 | 13 | 58 |
@@ -1105,7 +1105,7 @@
 
 ### 温病学
 
-> Core · 第 5 学期 · 已产出 10 章
+> Core · 第 5 学期 · 已产出 11 章
 
 #### 第 1 章 · 温病不是「另一类伤寒」，是一套换了入口的病
 
@@ -1196,6 +1196,15 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型 · 提示词 | — | 1094 | [`prompt-yibing-gongwei.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/10-yibing-gongwei/outputs/prompt-yibing-gongwei.md) |
 | skill | 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型 | 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 977 | [`skill-yibing-gongwei.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/10-yibing-gongwei/outputs/skill-yibing-gongwei.md) |
+
+#### 第 11 章 · 温病学的历史不是人名表，是四次「入口」的更换
+
+`09-wenbing-xue/chapters/11-wenbing-shigang/`
+
+| 类型 | 标题 | 说明 | 字数 | 文件 |
+| --- | --- | --- | :-: | --- |
+| prompt | 温病学的历史不是人名表，是四次「入口」的更换 · 提示词 | — | 970 | [`prompt-11-wenbing-shigang.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/prompt-11-wenbing-shigang.md) |
+| skill | 温病学的历史不是人名表，是四次「入口」的更换 | 温病学的历史不是人名表，是四次「入口」的更换——按「先讲清数据来源 → 四个节点，各自换掉的是哪一样东西 → 用三条判据，判断「这次是沿革还是断裂」 → BUILD IT：用词频验证「四家各管一段」」走一遍本章判据 | 863 | [`skill-wenbing-shigang.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/skill-wenbing-shigang.md) |
 
 ### 中医内科学
 

@@ -71,7 +71,7 @@
     }
   ],
   "capture": "node manuals/gates-101/capture.js",
-  "captured_at": "2026-12-03",
-  "captured_commit": "b2beab6bf",
+  "captured_at": "2026-12-08",
+  "captured_commit": "a4e498023",
   "captured_version": "1.44.0"
 }

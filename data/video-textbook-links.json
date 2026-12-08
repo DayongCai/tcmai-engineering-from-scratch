@@ -6284,7 +6284,7 @@
    "semester": 5,
    "videoStatus": "platform",
    "lectures": 10,
-   "teachingChapters": 10,
+   "teachingChapters": 11,
    "textbookChapters": 12,
    "mappedBy": null,
    "status": "partial",
@@ -6297,10 +6297,7 @@
      "durationSec": 556,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 1,
-      "title": "温病不是「另一类伤寒」，是一套换了入口的病"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 9,
@@ -6318,10 +6315,7 @@
      "durationSec": 655,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 2,
-      "title": "卫气营血不是四个格子，是一条四级的治法阶梯"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 4,
@@ -6339,10 +6333,7 @@
      "durationSec": 161,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 3,
-      "title": "三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝"
-     },
+     "teaching": null,
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -6354,10 +6345,7 @@
      "durationSec": 219,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 4,
-      "title": "「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证"
-     },
+     "teaching": null,
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -6369,10 +6357,7 @@
      "durationSec": 679,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 5,
-      "title": "暑温与湿温：不是两种病，是「暑兼湿热」的两端"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 9,
@@ -6390,10 +6375,7 @@
      "durationSec": 214,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 6,
-      "title": "凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论"
-     },
+     "teaching": null,
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -6405,10 +6387,7 @@
      "durationSec": 200,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 7,
-      "title": "温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 4,
@@ -6426,10 +6405,7 @@
      "durationSec": 166,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 8,
-      "title": "治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 2,
@@ -6447,10 +6423,7 @@
      "durationSec": 208,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 9,
-      "title": "温病书里用得最多的不是清热药，是人参：34 方 / 19.1%"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 9,
@@ -6468,10 +6441,7 @@
      "durationSec": 528,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 10,
-      "title": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 4,

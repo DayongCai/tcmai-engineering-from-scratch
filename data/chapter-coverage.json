@@ -82,13 +82,11 @@
     },
     {
       "subject": "01-zhongyi/09-wenbing-xue",
-      "status": "partial",
-      "chapters": 10,
+      "status": "mapped",
+      "chapters": 11,
       "total": 12,
-      "covered": 11,
-      "uncovered": [
-        1
-      ],
+      "covered": 12,
+      "uncovered": [],
       "unmapped": 0
     },
     {
@@ -1468,17 +1466,6 @@
       "nearestHits": 0,
       "textbookChars": 4175,
       "textbookExcerpt": "--- ## 9.1 十二经脉病证 ### 9.1.1 手三阴经病证 #### 9.1.1.1 手太阴肺经、手厥阴心包经、手少阴心经病证 手太阴肺经病证：咳喘、",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 1,
-      "title": "温病学发展简史",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 13023,
-      "textbookExcerpt": "--- 温病学理论的形成 1.1.1 #### 1.1.1.1 内经伏邪与温病萌芽 《黄帝内经》（简称《内经》）成书于战国至秦汉时期，是我国现存最早的医学典籍，",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },

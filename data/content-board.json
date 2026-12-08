@@ -12,8 +12,8 @@
   "departments": 9,
   "subjects": 189,
   "hours": 11547,
-  "chaptersTarget": 2169,
-  "chaptersBuilt": 2169,
+  "chaptersTarget": 2170,
+  "chaptersBuilt": 2170,
   "chaptersPct": 100,
   "textbookSubjects": 189,
   "textbookChapters": 2454,
@@ -117,7 +117,7 @@
    "kind": "章节未建",
    "n": 0,
    "detail": [
-    "189 学科目标 2169 章，已建 2169"
+    "189 学科目标 2170 章，已建 2170"
    ],
    "fix": "按学科整科推满（内经/伤寒已满科），而不是全库平均铺开"
   },
@@ -178,8 +178,8 @@
    "slug": "01-zhongyi",
    "title": "中医系",
    "subjects": 23,
-   "chaptersTarget": 291,
-   "chaptersBuilt": 291,
+   "chaptersTarget": 292,
+   "chaptersBuilt": 292,
    "textbookSubjects": 23,
    "hanzi": 7262476,
    "thin": 4,
@@ -292,10 +292,10 @@
   }
  ],
  "disk": {
-  "dirs": 2169,
-  "withDocs": 2169,
-  "withQuiz": 2169,
-  "withOutputs": 2169,
+  "dirs": 2170,
+  "withDocs": 2170,
+  "withQuiz": 2170,
+  "withOutputs": 2170,
   "mismatched": []
  },
  "syndromeDetail": {

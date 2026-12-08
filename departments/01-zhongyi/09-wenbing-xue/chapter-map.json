@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/09-wenbing-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -120,10 +120,22 @@
       "chars": 3823,
       "citation": "教材·第12章（按本章内容与教材章题对应）",
       "sourceType": "chapter-header"
+    },
+    {
+      "chapter": "11-wenbing-shigang",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 3173,
+      "citation": "教材·第1章（本章按教材史纲章撰写，但放在课程最后读：先把辨证与病种跑完，再回头看这套东西是怎么长出来的）",
+      "sourceType": "chapter-header"
     }
   ],
   "coverage": {
     "coveredTextbookChapters": [
+      1,
       2,
       3,
       4,
@@ -136,9 +148,7 @@
       11,
       12
     ],
-    "uncoveredTextbookChapters": [
-      1
-    ],
+    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }

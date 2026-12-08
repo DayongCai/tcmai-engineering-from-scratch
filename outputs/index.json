@@ -2,11 +2,11 @@
   "$generated": "node scripts/build_outputs_index.js",
   "note": "可复用产出物的根级索引。契约见 CONTRIBUTING.md；每章的产物是生成物，索引是它们的生成物。",
   "counts": {
-    "items": 4338,
-    "chaptersWithOutputs": 2169,
+    "items": 4340,
+    "chaptersWithOutputs": 2170,
     "byKind": {
-      "prompt": 2169,
-      "skill": 2169
+      "prompt": 2170,
+      "skill": 2170
     },
     "gaps": 0
   },
@@ -2333,6 +2333,26 @@
                   "title": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型",
                   "description": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
                   "chars": 977
+                }
+              ]
+            },
+            {
+              "chapter": "11-wenbing-shigang",
+              "title": "第 11 章 · 温病学的历史不是人名表，是四次「入口」的更换",
+              "outputs": [
+                {
+                  "kind": "prompt",
+                  "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/prompt-11-wenbing-shigang.md",
+                  "title": "温病学的历史不是人名表，是四次「入口」的更换 · 提示词",
+                  "description": null,
+                  "chars": 970
+                },
+                {
+                  "kind": "skill",
+                  "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/skill-wenbing-shigang.md",
+                  "title": "温病学的历史不是人名表，是四次「入口」的更换",
+                  "description": "温病学的历史不是人名表，是四次「入口」的更换——按「先讲清数据来源 → 四个节点，各自换掉的是哪一样东西 → 用三条判据，判断「这次是沿革还是断裂」 → BUILD IT：用词频验证「四家各管一段」」走一遍本章判据",
+                  "chars": 863
                 }
               ]
             }
@@ -57771,6 +57791,36 @@
       "description": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
       "chars": 977
+    },
+    {
+      "dept": "中医系",
+      "deptSlug": "01-zhongyi",
+      "subject": "温病学",
+      "subjectSlug": "09-wenbing-xue",
+      "chapter": "11-wenbing-shigang",
+      "chapterTitle": "第 11 章 · 温病学的历史不是人名表，是四次「入口」的更换",
+      "kind": "prompt",
+      "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/prompt-11-wenbing-shigang.md",
+      "title": "温病学的历史不是人名表，是四次「入口」的更换 · 提示词",
+      "name": null,
+      "description": null,
+      "version": null,
+      "chars": 970
+    },
+    {
+      "dept": "中医系",
+      "deptSlug": "01-zhongyi",
+      "subject": "温病学",
+      "subjectSlug": "09-wenbing-xue",
+      "chapter": "11-wenbing-shigang",
+      "chapterTitle": "第 11 章 · 温病学的历史不是人名表，是四次「入口」的更换",
+      "kind": "skill",
+      "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/skill-wenbing-shigang.md",
+      "title": "温病学的历史不是人名表，是四次「入口」的更换",
+      "name": "wenbing-shigang",
+      "description": "温病学的历史不是人名表，是四次「入口」的更换——按「先讲清数据来源 → 四个节点，各自换掉的是哪一样东西 → 用三条判据，判断「这次是沿革还是断裂」 → BUILD IT：用词频验证「四家各管一段」」走一遍本章判据",
+      "version": "2.0.0",
+      "chars": 863
     },
     {
       "dept": "中医系",
