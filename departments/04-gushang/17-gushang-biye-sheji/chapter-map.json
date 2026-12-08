@@ -10,11 +10,13 @@
   "chapters": [
     {
       "chapter": "01-xuan-ti",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3532,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhenjiu-biye",
       "headerDrops": []
@@ -41,11 +43,13 @@
     },
     {
       "chapter": "04-liaoxiao-pingjia",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3481,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhenjiu-biye",
       "headerDrops": []
@@ -53,38 +57,54 @@
     {
       "chapter": "05-lunwen-dabian",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        20
+      ],
       "noTextbookCounterpart": false,
       "chars": 3552,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第20章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhenjiu-biye",
       "headerDrops": []
     },
     {
       "chapter": "06-zhishi-yijiao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3262,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhenjiu-biye",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-xuan-ti",
-      "02-yingxiang-shuju",
-      "03-shoufa-zhiju",
-      "04-liaoxiao-pingjia",
-      "05-lunwen-dabian",
-      "06-zhishi-yijiao"
+    "coveredTextbookChapters": [
+      2,
+      3
     ],
-    "outOfRangeCitations": [],
+    "uncoveredTextbookChapters": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "unmappedCourseChapters": [
+      "02-yingxiang-shuju",
+      "03-shoufa-zhiju"
+    ],
+    "outOfRangeCitations": [
+      {
+        "chapter": "05-lunwen-dabian",
+        "numbers": [
+          20
+        ],
+        "citation": "教材·第20章（chapter-map 的 srcChapters 登记）"
+      }
+    ],
     "headerDrops": []
   }
 }

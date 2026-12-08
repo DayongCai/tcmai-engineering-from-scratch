@@ -18,7 +18,9 @@
       "chars": 3219,
       "citation": "本课为派生课，无独立教材。六章底本是 `textbooks/03-zhenjiu/22-zhenjiu-biye-sheji/01-第1章-选题：从配穴方案到可检验命题.md`（操作型章手册，体例 H.1–H.7：1,560 汉字、12 步流程、12 项现场清单、10 行模板、6 条常见失效、4 项考核，权重 35／30／20／15，合计 100%）。机器可读层是 `standards/zhenjiu-biye/units.json`，本章对应 1.1–1.13 共 13 单元 17,763 汉字，章→节映射写在 `standards/zhenjiu-biye/chapter-map.json`。两层的分工要说清：手册给流程与清单，单元层给\"这一环节要处理的对象的既有知识\"。但单元层的 13 节是腧穴学的内容（概念、分类、命名、四种定位法、三类作用、特定穴），与\"选题\"只做锚点式对应，不是同一件事的两种写法；本章的判据不从那 17,763 字里长出来，是从\"命题必须能被否证\"这条要求里长出来的。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        2
+      ]
     },
     {
       "chapter": "02-shuju-zhunbei",
@@ -30,7 +32,9 @@
       "chars": 2901,
       "citation": "本课为派生课，无独立教材。六章底本是 `textbooks/03-zhenjiu/22-zhenjiu-biye-sheji/02-第2章-数据准备：病例、经穴坐标、刺激参数.md`（操作型章手册，1,489 汉字、12 步流程、12 项现场清单、10 行模板、6 条常见失效、4 项考核，权重 30／25／25／20）。机器可读层 `standards/zhenjiu-biye/units.json` 的 2.1–2.13 共 13 单元 24,091 汉字，章→节映射在 `standards/zhenjiu-biye/chapter-map.json`。要说清两层的分工：手册给\"该记哪些字段\"，单元层给\"这些字段指向的对象是什么\"。单元层里讲定位的部分其实在第一章，本章的 13 节是经络学说（根结、标本、气街、四海、经络概念与组成、分布规律、走向交接、表里、奇经、生理功能、临床应用），所以本章的表必须借第一章的定位法才填得满——这不是两个章重复，是一张表要跨两章的底本。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        1
+      ]
     },
     {
       "chapter": "03-fangfa-shixian",
@@ -54,7 +58,9 @@
       "chars": 3192,
       "citation": "本课为派生课，无独立教材。六章底本是 `textbooks/03-zhenjiu/22-zhenjiu-biye-sheji/04-第4章-疗效评价与盲法设计.md`（操作型章手册，1,455 汉字、12 步流程、12 项现场清单、9 行模板、6 条常见失效、4 项考核，权重 30／30／20／20）。机器可读层本章只有 4.1 一节 1,041 汉字（`standards/zhenjiu-biye/units.json`，章→节映射在 `chapter-map.json`），其来源是研究方法学一章的\"量性研究与设计类型\"。这一节的出身要点明：它讲的是护理与临床研究通用的设计判据（纳入标准即边界、偏倚在设计阶段控、效应量与结局类型匹配、结局须患者可感知），例子也是护理场景的；\"针刺\"这个具体对象不在其中。这不是缺陷，是分工——本章要做的正是把通用判据落到针刺上，而落到针刺上多出来的那一段（假针刺怎么做、盲法怎么查），底本一个字都没有。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        2
+      ]
     },
     {
       "chapter": "05-lunwen-dabian",
@@ -78,7 +84,9 @@
       "chars": 2915,
       "citation": "本课为派生课，无独立教材。六章底本是 `textbooks/03-zhenjiu/22-zhenjiu-biye-sheji/06-第6章-知识移交：方案手册与交接.md`（操作型章手册，1,450 汉字、12 步流程、12 项现场清单、10 行模板、6 条常见失效、4 项考核，权重 30／25／25／20）。机器可读层 `standards/zhenjiu-biye/units.json` 的 6.1–6.4 共 4 单元 5,768 汉字（早期文献与帛书、《黄帝内经》与《难经》、历代发展、近现代标准化），章→节映射在 `standards/zhenjiu-biye/chapter-map.json`。这四节在本章的位置很特别：它们不讲怎么交接，讲的是\"要交接的这套知识是怎么长出来的\"。硬把它们当流程读会失望，但少它们，手册就会缺一页——\"版本与依据\"。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        3
+      ]
     }
   ],
   "coverage": {
@@ -93,6 +101,31 @@
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
-    "headerDrops": []
+    "headerDrops": [
+      {
+        "chapter": "01-xuan-ti",
+        "missing": [
+          2
+        ]
+      },
+      {
+        "chapter": "02-shuju-zhunbei",
+        "missing": [
+          1
+        ]
+      },
+      {
+        "chapter": "04-liaoxiao-pingjia",
+        "missing": [
+          2
+        ]
+      },
+      {
+        "chapter": "06-zhishi-yijiao",
+        "missing": [
+          3
+        ]
+      }
+    ]
   }
 }

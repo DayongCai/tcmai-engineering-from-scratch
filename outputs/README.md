@@ -19054,8 +19054,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」 · 提示词 | — | 1152 | [`prompt-01-xibao-shengwuxue-gailun.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/01-xibao-shengwuxue-gailun/outputs/prompt-01-xibao-shengwuxue-gailun.md) |
-| skill | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」 | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」——按「细胞学说三句话，最硬的是第三句 → 四个隔间，一条能量主线 → 分辨率决定你能断言什么 → 细胞的五种「坏法」，就是后面十一章的目录」走一遍本章判据 | 1050 | [`skill-xibao-shengwuxue-gailun.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/01-xibao-shengwuxue-gailun/outputs/skill-xibao-shengwuxue-gailun.md) |
+| prompt | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」 · 提示词 | — | 1173 | [`prompt-01-xibao-shengwuxue-gailun.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/01-xibao-shengwuxue-gailun/outputs/prompt-01-xibao-shengwuxue-gailun.md) |
+| skill | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」 | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」——按「细胞学说三句话，最硬的是第三句 → 四个隔间，一条能量主线 → 分辨率决定你能断言什么 → 细胞的五种「坏法」，就是后面十一章的目录」走一遍本章判据 | 1067 | [`skill-xibao-shengwuxue-gailun.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/01-xibao-shengwuxue-gailun/outputs/skill-xibao-shengwuxue-gailun.md) |
 
 #### 第 2 章 · 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」
 
@@ -19063,8 +19063,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」 · 提示词 | — | 1093 | [`prompt-02-xibaomo-yu-kuamo-yunshu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/02-xibaomo-yu-kuamo-yunshu/outputs/prompt-02-xibaomo-yu-kuamo-yunshu.md) |
-| skill | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」 | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」——按「脂双层与三类转运蛋白：一条有排序的障碍，三道门 → 梯度怎么花：进门、导电、保体积 → 上皮的极性：同一个细胞，两个方向 → 水：跟着溶质走，但有专用通道」走一遍本章判据 | 987 | [`skill-xibaomo-yu-kuamo-yunshu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/02-xibaomo-yu-kuamo-yunshu/outputs/skill-xibaomo-yu-kuamo-yunshu.md) |
+| prompt | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」 · 提示词 | — | 1114 | [`prompt-02-xibaomo-yu-kuamo-yunshu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/02-xibaomo-yu-kuamo-yunshu/outputs/prompt-02-xibaomo-yu-kuamo-yunshu.md) |
+| skill | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」 | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」——按「脂双层与三类转运蛋白：一条有排序的障碍，三道门 → 梯度怎么花：进门、导电、保体积 → 上皮的极性：同一个细胞，两个方向 → 水：跟着溶质走，但有专用通道」走一遍本章判据 | 1004 | [`skill-xibaomo-yu-kuamo-yunshu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/02-xibaomo-yu-kuamo-yunshu/outputs/skill-xibaomo-yu-kuamo-yunshu.md) |
 
 #### 第 3 章 · 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体
 
@@ -19072,8 +19072,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体 · 提示词 | — | 1037 | [`prompt-03-xibao-lianjie-yu-nianfu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/03-xibao-lianjie-yu-nianfu/outputs/prompt-03-xibao-lianjie-yu-nianfu.md) |
-| skill | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体 | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体——按「四类连接：先分清「隔」「锚」「通」 → 两类跨膜黏附分子：钙黏蛋白与整合素 → 间隙连接：不经过胞外的第二条通路 → 白细胞外渗：一套按顺序拨动的开关」走一遍本章判据 | 933 | [`skill-xibao-lianjie-yu-nianfu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/03-xibao-lianjie-yu-nianfu/outputs/skill-xibao-lianjie-yu-nianfu.md) |
+| prompt | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体 · 提示词 | — | 1058 | [`prompt-03-xibao-lianjie-yu-nianfu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/03-xibao-lianjie-yu-nianfu/outputs/prompt-03-xibao-lianjie-yu-nianfu.md) |
+| skill | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体 | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体——按「四类连接：先分清「隔」「锚」「通」 → 两类跨膜黏附分子：钙黏蛋白与整合素 → 间隙连接：不经过胞外的第二条通路 → 白细胞外渗：一套按顺序拨动的开关」走一遍本章判据 | 950 | [`skill-xibao-lianjie-yu-nianfu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/03-xibao-lianjie-yu-nianfu/outputs/skill-xibao-lianjie-yu-nianfu.md) |
 
 #### 第 4 章 · 基质不是填充物，是细胞每天在读的一份说明书
 
@@ -19081,8 +19081,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 基质不是填充物，是细胞每天在读的一份说明书 · 提示词 | — | 1066 | [`prompt-04-xibao-waijizhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/04-xibao-waijizhi/outputs/prompt-04-xibao-waijizhi.md) |
-| skill | 基质不是填充物，是细胞每天在读的一份说明书 | 基质不是填充物，是细胞每天在读的一份说明书——按「四类大分子，四种力学任务 → 基底膜：极薄的一层，决定极性 → 力学信号怎么走进细胞核 → 基质是动态的：合成、降解、交联，以及三维与二维的差别」走一遍本章判据 | 960 | [`skill-xibao-waijizhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/04-xibao-waijizhi/outputs/skill-xibao-waijizhi.md) |
+| prompt | 基质不是填充物，是细胞每天在读的一份说明书 · 提示词 | — | 1087 | [`prompt-04-xibao-waijizhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/04-xibao-waijizhi/outputs/prompt-04-xibao-waijizhi.md) |
+| skill | 基质不是填充物，是细胞每天在读的一份说明书 | 基质不是填充物，是细胞每天在读的一份说明书——按「四类大分子，四种力学任务 → 基底膜：极薄的一层，决定极性 → 力学信号怎么走进细胞核 → 基质是动态的：合成、降解、交联，以及三维与二维的差别」走一遍本章判据 | 977 | [`skill-xibao-waijizhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/04-xibao-waijizhi/outputs/skill-xibao-waijizhi.md) |
 
 #### 第 5 章 · 骨架不是骨头，是一套会自己拆了重装的轨道
 
@@ -19090,8 +19090,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨架不是骨头，是一套会自己拆了重装的轨道 · 提示词 | — | 964 | [`prompt-05-xibao-gujia-yu-yundong.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/05-xibao-gujia-yu-yundong/outputs/prompt-05-xibao-gujia-yu-yundong.md) |
-| skill | 骨架不是骨头，是一套会自己拆了重装的轨道 | 骨架不是骨头，是一套会自己拆了重装的轨道——按「三种纤维，三种经济 → 微丝与微管：两套动态系统，两种轨道 → 中间丝：不运输，只管扛 → 迁移：四步，一个循环」走一遍本章判据 | 867 | [`skill-xibao-gujia-yu-yundong.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/05-xibao-gujia-yu-yundong/outputs/skill-xibao-gujia-yu-yundong.md) |
+| prompt | 骨架不是骨头，是一套会自己拆了重装的轨道 · 提示词 | — | 985 | [`prompt-05-xibao-gujia-yu-yundong.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/05-xibao-gujia-yu-yundong/outputs/prompt-05-xibao-gujia-yu-yundong.md) |
+| skill | 骨架不是骨头，是一套会自己拆了重装的轨道 | 骨架不是骨头，是一套会自己拆了重装的轨道——按「三种纤维，三种经济 → 微丝与微管：两套动态系统，两种轨道 → 中间丝：不运输，只管扛 → 迁移：四步，一个循环」走一遍本章判据 | 884 | [`skill-xibao-gujia-yu-yundong.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/05-xibao-gujia-yu-yundong/outputs/skill-xibao-gujia-yu-yundong.md) |
 
 #### 第 6 章 · 信号不是一路跑到底，是每一小段都重新发一次
 
@@ -19099,8 +19099,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 信号不是一路跑到底，是每一小段都重新发一次 · 提示词 | — | 941 | [`prompt-06-shenjingyuan-xinxi-chuandi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/06-shenjingyuan-xinxi-chuandi/outputs/prompt-06-shenjingyuan-xinxi-chuandi.md) |
-| skill | 信号不是一路跑到底，是每一小段都重新发一次 | 信号不是一路跑到底，是每一小段都重新发一次——按「极性：一个细胞，三个功能区 → 静息电位：三条成因，一条判据 → 动作电位：正反馈、全或无、不应期 → 突触：把电变回化学，再把化学变回电」走一遍本章判据 | 847 | [`skill-shenjingyuan-xinxi-chuandi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/06-shenjingyuan-xinxi-chuandi/outputs/skill-shenjingyuan-xinxi-chuandi.md) |
+| prompt | 信号不是一路跑到底，是每一小段都重新发一次 · 提示词 | — | 962 | [`prompt-06-shenjingyuan-xinxi-chuandi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/06-shenjingyuan-xinxi-chuandi/outputs/prompt-06-shenjingyuan-xinxi-chuandi.md) |
+| skill | 信号不是一路跑到底，是每一小段都重新发一次 | 信号不是一路跑到底，是每一小段都重新发一次——按「极性：一个细胞，三个功能区 → 静息电位：三条成因，一条判据 → 动作电位：正反馈、全或无、不应期 → 突触：把电变回化学，再把化学变回电」走一遍本章判据 | 864 | [`skill-shenjingyuan-xinxi-chuandi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/06-shenjingyuan-xinxi-chuandi/outputs/skill-shenjingyuan-xinxi-chuandi.md) |
 
 #### 第 7 章 · 染色质不是打包好的档案，是一份随时被翻开的活页
 
@@ -19108,8 +19108,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 染色质不是打包好的档案，是一份随时被翻开的活页 · 提示词 | — | 906 | [`prompt-07-xibaohe-yu-ransezhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/07-xibaohe-yu-ransezhi/outputs/prompt-07-xibaohe-yu-ransezhi.md) |
-| skill | 染色质不是打包好的档案，是一份随时被翻开的活页 | 染色质不是打包好的档案，是一份随时被翻开的活页——按「核的结构与核孔：分区，门禁 → 染色质的三级折叠 → 常染色质与异染色质：两种「关法」 → 核内的空间组织：位置也是信息」走一遍本章判据 | 803 | [`skill-xibaohe-yu-ransezhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/07-xibaohe-yu-ransezhi/outputs/skill-xibaohe-yu-ransezhi.md) |
+| prompt | 染色质不是打包好的档案，是一份随时被翻开的活页 · 提示词 | — | 927 | [`prompt-07-xibaohe-yu-ransezhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/07-xibaohe-yu-ransezhi/outputs/prompt-07-xibaohe-yu-ransezhi.md) |
+| skill | 染色质不是打包好的档案，是一份随时被翻开的活页 | 染色质不是打包好的档案，是一份随时被翻开的活页——按「核的结构与核孔：分区，门禁 → 染色质的三级折叠 → 常染色质与异染色质：两种「关法」 → 核内的空间组织：位置也是信息」走一遍本章判据 | 820 | [`skill-xibaohe-yu-ransezhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/07-xibaohe-yu-ransezhi/outputs/skill-xibaohe-yu-ransezhi.md) |
 
 #### 第 8 章 · 调控的答案不在「开或关」，在「多少、何时、在哪」
 
@@ -19117,8 +19117,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 调控的答案不在「开或关」，在「多少、何时、在哪」 · 提示词 | — | 988 | [`prompt-08-jiyin-biaoda-tiaokong.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/08-jiyin-biaoda-tiaokong/outputs/prompt-08-jiyin-biaoda-tiaokong.md) |
-| skill | 调控的答案不在「开或关」，在「多少、何时、在哪」 | 调控的答案不在「开或关」，在「多少、何时、在哪」——按「中心法则的修订版：五个可调点 → 转录层：组合码，而不是单一开关 → 染色质层：先决定「能不能碰到」 → 转录后与翻译层：放大与衰减的四个把手」走一遍本章判据 | 886 | [`skill-jiyin-biaoda-tiaokong.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/08-jiyin-biaoda-tiaokong/outputs/skill-jiyin-biaoda-tiaokong.md) |
+| prompt | 调控的答案不在「开或关」，在「多少、何时、在哪」 · 提示词 | — | 1009 | [`prompt-08-jiyin-biaoda-tiaokong.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/08-jiyin-biaoda-tiaokong/outputs/prompt-08-jiyin-biaoda-tiaokong.md) |
+| skill | 调控的答案不在「开或关」，在「多少、何时、在哪」 | 调控的答案不在「开或关」，在「多少、何时、在哪」——按「中心法则的修订版：五个可调点 → 转录层：组合码，而不是单一开关 → 染色质层：先决定「能不能碰到」 → 转录后与翻译层：放大与衰减的四个把手」走一遍本章判据 | 903 | [`skill-jiyin-biaoda-tiaokong.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/08-jiyin-biaoda-tiaokong/outputs/skill-jiyin-biaoda-tiaokong.md) |
 
 #### 第 9 章 · 细胞周期不是四个阶段，是三道闸门加一套计时器
 
@@ -19126,8 +19126,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 细胞周期不是四个阶段，是三道闸门加一套计时器 · 提示词 | — | 1023 | [`prompt-09-xibao-zhouqi-yu-dna-fuzhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/09-xibao-zhouqi-yu-dna-fuzhi/outputs/prompt-09-xibao-zhouqi-yu-dna-fuzhi.md) |
-| skill | 细胞周期不是四个阶段，是三道闸门加一套计时器 | 细胞周期不是四个阶段，是三道闸门加一套计时器——按「四个时期与一套计时器 → 三道闸门：每一道问一个不同的问题 → 复制：半保留，双向，两条链不一样 → 有丝分裂：把两套基因组分开的机械过程」走一遍本章判据 | 927 | [`skill-xibao-zhouqi-yu-dna-fuzhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/09-xibao-zhouqi-yu-dna-fuzhi/outputs/skill-xibao-zhouqi-yu-dna-fuzhi.md) |
+| prompt | 细胞周期不是四个阶段，是三道闸门加一套计时器 · 提示词 | — | 1044 | [`prompt-09-xibao-zhouqi-yu-dna-fuzhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/09-xibao-zhouqi-yu-dna-fuzhi/outputs/prompt-09-xibao-zhouqi-yu-dna-fuzhi.md) |
+| skill | 细胞周期不是四个阶段，是三道闸门加一套计时器 | 细胞周期不是四个阶段，是三道闸门加一套计时器——按「四个时期与一套计时器 → 三道闸门：每一道问一个不同的问题 → 复制：半保留，双向，两条链不一样 → 有丝分裂：把两套基因组分开的机械过程」走一遍本章判据 | 944 | [`skill-xibao-zhouqi-yu-dna-fuzhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/09-xibao-zhouqi-yu-dna-fuzhi/outputs/skill-xibao-zhouqi-yu-dna-fuzhi.md) |
 
 #### 第 10 章 · 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」
 
@@ -19135,8 +19135,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」 · 提示词 | — | 1042 | [`prompt-10-danbaizhi-hecheng-yu-xibao-gongneng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/10-danbaizhi-hecheng-yu-xibao-gongneng/outputs/prompt-10-danbaizhi-hecheng-yu-xibao-gongneng.md) |
-| skill | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」 | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」——按「密码、适配器与核糖体 → 共翻译折叠与质检：肽链一出核糖体就开始的检查 → 分选：地址写在序列里，不写在包装上 → 降解与折叠病：两种尺度上的「错」」走一遍本章判据 | 951 | [`skill-danbaizhi-hecheng-yu-xibao-gongneng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/10-danbaizhi-hecheng-yu-xibao-gongneng/outputs/skill-danbaizhi-hecheng-yu-xibao-gongneng.md) |
+| prompt | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」 · 提示词 | — | 1064 | [`prompt-10-danbaizhi-hecheng-yu-xibao-gongneng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/10-danbaizhi-hecheng-yu-xibao-gongneng/outputs/prompt-10-danbaizhi-hecheng-yu-xibao-gongneng.md) |
+| skill | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」 | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」——按「密码、适配器与核糖体 → 共翻译折叠与质检：肽链一出核糖体就开始的检查 → 分选：地址写在序列里，不写在包装上 → 降解与折叠病：两种尺度上的「错」」走一遍本章判据 | 969 | [`skill-danbaizhi-hecheng-yu-xibao-gongneng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/10-danbaizhi-hecheng-yu-xibao-gongneng/outputs/skill-danbaizhi-hecheng-yu-xibao-gongneng.md) |
 
 #### 第 11 章 · 分化不是学会新本事，是把已有的本事关掉大部分
 
@@ -19144,8 +19144,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分化不是学会新本事，是把已有的本事关掉大部分 · 提示词 | — | 1011 | [`prompt-11-xibao-fenhua-yu-qiguan-fasheng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/11-xibao-fenhua-yu-qiguan-fasheng/outputs/prompt-11-xibao-fenhua-yu-qiguan-fasheng.md) |
-| skill | 分化不是学会新本事，是把已有的本事关掉大部分 | 分化不是学会新本事，是把已有的本事关掉大部分——按「潜能的层级与分化的三个判据 → 表观遗传锁定：关掉容易，打开难 → 干细胞：三种来源，一条有争议的路 → 位置信息与器官发生」走一遍本章判据 | 919 | [`skill-xibao-fenhua-yu-qiguan-fasheng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/11-xibao-fenhua-yu-qiguan-fasheng/outputs/skill-xibao-fenhua-yu-qiguan-fasheng.md) |
+| prompt | 分化不是学会新本事，是把已有的本事关掉大部分 · 提示词 | — | 1033 | [`prompt-11-xibao-fenhua-yu-qiguan-fasheng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/11-xibao-fenhua-yu-qiguan-fasheng/outputs/prompt-11-xibao-fenhua-yu-qiguan-fasheng.md) |
+| skill | 分化不是学会新本事，是把已有的本事关掉大部分 | 分化不是学会新本事，是把已有的本事关掉大部分——按「潜能的层级与分化的三个判据 → 表观遗传锁定：关掉容易，打开难 → 干细胞：三种来源，一条有争议的路 → 位置信息与器官发生」走一遍本章判据 | 937 | [`skill-xibao-fenhua-yu-qiguan-fasheng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/11-xibao-fenhua-yu-qiguan-fasheng/outputs/skill-xibao-fenhua-yu-qiguan-fasheng.md) |
 
 #### 第 12 章 · 方法的可信度不由仪器决定，由对照决定
 
@@ -19153,8 +19153,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 方法的可信度不由仪器决定，由对照决定 · 提示词 | — | 931 | [`prompt-12-xibao-yu-fenzi-jishu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/12-xibao-yu-fenzi-jishu/outputs/prompt-12-xibao-yu-fenzi-jishu.md) |
-| skill | 方法的可信度不由仪器决定，由对照决定 | 方法的可信度不由仪器决定，由对照决定——按「成像与分离：看见，与拆开 → 分子三条线：DNA、RNA、蛋白 → 组学与单细胞：数据量大不等于结论强 → 模型系统：每一层都换掉一点真实性」走一遍本章判据 | 833 | [`skill-xibao-yu-fenzi-jishu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/12-xibao-yu-fenzi-jishu/outputs/skill-xibao-yu-fenzi-jishu.md) |
+| prompt | 方法的可信度不由仪器决定，由对照决定 · 提示词 | — | 953 | [`prompt-12-xibao-yu-fenzi-jishu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/12-xibao-yu-fenzi-jishu/outputs/prompt-12-xibao-yu-fenzi-jishu.md) |
+| skill | 方法的可信度不由仪器决定，由对照决定 | 方法的可信度不由仪器决定，由对照决定——按「成像与分离：看见，与拆开 → 分子三条线：DNA、RNA、蛋白 → 组学与单细胞：数据量大不等于结论强 → 模型系统：每一层都换掉一点真实性」走一遍本章判据 | 851 | [`skill-xibao-yu-fenzi-jishu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/12-xibao-yu-fenzi-jishu/outputs/skill-xibao-yu-fenzi-jishu.md) |
 
 ### 医学生物学
 

@@ -14,7 +14,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3574,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第10204章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao",
       "headerDrops": []
@@ -25,7 +25,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3529,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第60708章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao",
       "headerDrops": []
@@ -33,10 +33,12 @@
     {
       "chapter": "03-gmp-shengchan",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        305
+      ],
       "noTextbookCounterpart": false,
       "chars": 3268,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第305章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao",
       "headerDrops": []
@@ -44,10 +46,12 @@
     {
       "chapter": "04-zhiliang-biaozhiwu",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        105
+      ],
       "noTextbookCounterpart": false,
       "chars": 3318,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第105章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao",
       "headerDrops": []
@@ -58,7 +62,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3342,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第20304章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao",
       "headerDrops": []
@@ -69,7 +73,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3035,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第1020304章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao",
       "headerDrops": []
@@ -80,7 +84,7 @@
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3165,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第20405章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao",
       "headerDrops": []
@@ -88,10 +92,12 @@
     {
       "chapter": "08-chanye-jiaofu",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        703
+      ],
       "noTextbookCounterpart": false,
       "chars": 3495,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第703章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao",
       "headerDrops": []
@@ -103,14 +109,33 @@
     "unmappedCourseChapters": [
       "01-lujing-zhiku",
       "02-gacp-yaocai",
-      "03-gmp-shengchan",
-      "04-zhiliang-biaozhiwu",
       "05-wuranwu-canyu",
       "06-shangshi-jiankong",
-      "07-zhuce-ziliao",
-      "08-chanye-jiaofu"
+      "07-zhuce-ziliao"
     ],
-    "outOfRangeCitations": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "03-gmp-shengchan",
+        "numbers": [
+          305
+        ],
+        "citation": "教材·第305章（chapter-map 的 srcChapters 登记）"
+      },
+      {
+        "chapter": "04-zhiliang-biaozhiwu",
+        "numbers": [
+          105
+        ],
+        "citation": "教材·第105章（chapter-map 的 srcChapters 登记）"
+      },
+      {
+        "chapter": "08-chanye-jiaofu",
+        "numbers": [
+          703
+        ],
+        "citation": "教材·第703章（chapter-map 的 srcChapters 登记）"
+      }
+    ],
     "headerDrops": []
   }
 }

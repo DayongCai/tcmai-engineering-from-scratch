@@ -92463,7 +92463,7 @@
       "n": 1,
       "slug": "xibao-shengwuxue-gailun",
       "title": "第 1 章 · 细胞学说真正的断言不是「小」，是「一切账都记在膜内」",
-      "hanzi": 2980,
+      "hanzi": 2995,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/01-xibao-shengwuxue-gailun/code/main.js",
@@ -92512,7 +92512,7 @@
       "n": 2,
       "slug": "xibaomo-yu-kuamo-yunshu",
       "title": "第 2 章 · 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」",
-      "hanzi": 3079,
+      "hanzi": 3095,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/02-xibaomo-yu-kuamo-yunshu/code/main.js",
@@ -92561,7 +92561,7 @@
       "n": 3,
       "slug": "xibao-lianjie-yu-nianfu",
       "title": "第 3 章 · 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体",
-      "hanzi": 2906,
+      "hanzi": 2923,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/03-xibao-lianjie-yu-nianfu/code/main.js",
@@ -92610,7 +92610,7 @@
       "n": 4,
       "slug": "xibao-waijizhi",
       "title": "第 4 章 · 基质不是填充物，是细胞每天在读的一份说明书",
-      "hanzi": 3024,
+      "hanzi": 3043,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/04-xibao-waijizhi/code/main.js",
@@ -92659,7 +92659,7 @@
       "n": 5,
       "slug": "xibao-gujia-yu-yundong",
       "title": "第 5 章 · 骨架不是骨头，是一套会自己拆了重装的轨道",
-      "hanzi": 3167,
+      "hanzi": 3184,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/05-xibao-gujia-yu-yundong/code/main.js",
@@ -92708,7 +92708,7 @@
       "n": 6,
       "slug": "shenjingyuan-xinxi-chuandi",
       "title": "第 6 章 · 信号不是一路跑到底，是每一小段都重新发一次",
-      "hanzi": 2908,
+      "hanzi": 2927,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/06-shenjingyuan-xinxi-chuandi/code/main.js",
@@ -92757,7 +92757,7 @@
       "n": 7,
       "slug": "xibaohe-yu-ransezhi",
       "title": "第 7 章 · 染色质不是打包好的档案，是一份随时被翻开的活页",
-      "hanzi": 2976,
+      "hanzi": 2991,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/07-xibaohe-yu-ransezhi/code/main.js",
@@ -92806,7 +92806,7 @@
       "n": 8,
       "slug": "jiyin-biaoda-tiaokong",
       "title": "第 8 章 · 调控的答案不在「开或关」，在「多少、何时、在哪」",
-      "hanzi": 3240,
+      "hanzi": 3254,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/08-jiyin-biaoda-tiaokong/code/main.js",
@@ -92855,7 +92855,7 @@
       "n": 9,
       "slug": "xibao-zhouqi-yu-dna-fuzhi",
       "title": "第 9 章 · 细胞周期不是四个阶段，是三道闸门加一套计时器",
-      "hanzi": 2820,
+      "hanzi": 2835,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/09-xibao-zhouqi-yu-dna-fuzhi/code/main.js",
@@ -92904,7 +92904,7 @@
       "n": 10,
       "slug": "danbaizhi-hecheng-yu-xibao-gongneng",
       "title": "第 10 章 · 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」",
-      "hanzi": 2935,
+      "hanzi": 2953,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/10-danbaizhi-hecheng-yu-xibao-gongneng/code/main.js",
@@ -92953,7 +92953,7 @@
       "n": 11,
       "slug": "xibao-fenhua-yu-qiguan-fasheng",
       "title": "第 11 章 · 分化不是学会新本事，是把已有的本事关掉大部分",
-      "hanzi": 3204,
+      "hanzi": 3221,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/11-xibao-fenhua-yu-qiguan-fasheng/code/main.js",
@@ -93002,7 +93002,7 @@
       "n": 12,
       "slug": "xibao-yu-fenzi-jishu",
       "title": "第 12 章 · 方法的可信度不由仪器决定，由对照决定",
-      "hanzi": 3081,
+      "hanzi": 3098,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/12-xibao-yu-fenzi-jishu/code/main.js",

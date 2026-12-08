@@ -1,6 +1,6 @@
 {
   "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,155 +10,208 @@
   "chapters": [
     {
       "chapter": "01-xibao-shengwuxue-gailun",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2980,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
+      "chars": 2995,
+      "citation": "教材·第1章（细胞生物学概论）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-xibaomo-yu-kuamo-yunshu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3079,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
+      "chars": 3095,
+      "citation": "教材·第2章（细胞膜与跨膜运输）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "03-xibao-lianjie-yu-nianfu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2906,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
-      "headerDrops": []
+      "chars": 2923,
+      "citation": "教材·第3章（细胞连接与细胞黏附）",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        2
+      ]
     },
     {
       "chapter": "04-xibao-waijizhi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3024,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
-      "headerDrops": []
+      "chars": 3043,
+      "citation": "教材·第4章（细胞外基质与细胞微环境）",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        3
+      ]
     },
     {
       "chapter": "05-xibao-gujia-yu-yundong",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3167,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
-      "headerDrops": []
+      "chars": 3184,
+      "citation": "教材·第5章（细胞骨架与细胞运动）",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        4
+      ]
     },
     {
       "chapter": "06-shenjingyuan-xinxi-chuandi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2908,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
-      "headerDrops": []
+      "chars": 2927,
+      "citation": "教材·第6章（神经元与细胞间信息传递）",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        5
+      ]
     },
     {
       "chapter": "07-xibaohe-yu-ransezhi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2976,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
-      "headerDrops": []
+      "chars": 2991,
+      "citation": "教材·第7章（细胞核与染色质）",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        5
+      ]
     },
     {
       "chapter": "08-jiyin-biaoda-tiaokong",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3240,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
+      "chars": 3254,
+      "citation": "教材·第8章（基因表达调控）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "09-xibao-zhouqi-yu-dna-fuzhi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2820,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
+      "chars": 2835,
+      "citation": "教材·第9章（细胞周期与 DNA 复制）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "10-danbaizhi-hecheng-yu-xibao-gongneng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2935,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
+      "chars": 2953,
+      "citation": "教材·第10章（蛋白质合成与细胞功能）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "11-xibao-fenhua-yu-qiguan-fasheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3204,
-      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
+      "chars": 3221,
+      "citation": "教材·第11章（细胞分化与器官发生）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "12-xibao-yu-fenzi-jishu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3081,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "yixue-xibao-shengwu-xue",
+      "chars": 3098,
+      "citation": "教材·第12章（细胞与分子常用技术）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-xibao-shengwuxue-gailun",
-      "02-xibaomo-yu-kuamo-yunshu",
-      "03-xibao-lianjie-yu-nianfu",
-      "04-xibao-waijizhi",
-      "05-xibao-gujia-yu-yundong",
-      "06-shenjingyuan-xinxi-chuandi",
-      "07-xibaohe-yu-ransezhi",
-      "08-jiyin-biaoda-tiaokong",
-      "09-xibao-zhouqi-yu-dna-fuzhi",
-      "10-danbaizhi-hecheng-yu-xibao-gongneng",
-      "11-xibao-fenhua-yu-qiguan-fasheng",
-      "12-xibao-yu-fenzi-jishu"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
-    "headerDrops": []
+    "headerDrops": [
+      {
+        "chapter": "03-xibao-lianjie-yu-nianfu",
+        "missing": [
+          2
+        ]
+      },
+      {
+        "chapter": "04-xibao-waijizhi",
+        "missing": [
+          3
+        ]
+      },
+      {
+        "chapter": "05-xibao-gujia-yu-yundong",
+        "missing": [
+          4
+        ]
+      },
+      {
+        "chapter": "06-shenjingyuan-xinxi-chuandi",
+        "missing": [
+          5
+        ]
+      },
+      {
+        "chapter": "07-xibaohe-yu-ransezhi",
+        "missing": [
+          5
+        ]
+      }
+    ]
   }
 }

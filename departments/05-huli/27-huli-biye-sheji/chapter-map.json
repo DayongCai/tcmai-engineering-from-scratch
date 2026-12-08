@@ -10,33 +10,42 @@
   "chapters": [
     {
       "chapter": "01-xuan-ti",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2982,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "huli-biye",
       "headerDrops": []
     },
     {
       "chapter": "02-zhengju-chaxun",
-      "textbookChapters": [],
-      "outOfRange": [],
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [
+        13
+      ],
       "noTextbookCounterpart": false,
       "chars": 3091,
-      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第13、6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "huli-biye",
       "headerDrops": []
     },
     {
       "chapter": "03-ganyu-shixian",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5,
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2985,
-      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第5、6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "huli-biye",
       "headerDrops": []
@@ -44,10 +53,13 @@
     {
       "chapter": "04-jieju-pingjia",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        10,
+        12
+      ],
       "noTextbookCounterpart": false,
       "chars": 2954,
-      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第10、12章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "huli-biye",
       "headerDrops": []
@@ -55,10 +67,13 @@
     {
       "chapter": "05-lunwen-dabian",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        8,
+        17
+      ],
       "noTextbookCounterpart": false,
       "chars": 2984,
-      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第17、8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "huli-biye",
       "headerDrops": []
@@ -66,27 +81,63 @@
     {
       "chapter": "06-zhishi-yijiao",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        8,
+        14
+      ],
       "noTextbookCounterpart": false,
       "chars": 2969,
-      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第14、8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "huli-biye",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-xuan-ti",
-      "02-zhengju-chaxun",
-      "03-ganyu-shixian",
-      "04-jieju-pingjia",
-      "05-lunwen-dabian",
-      "06-zhishi-yijiao"
+    "coveredTextbookChapters": [
+      5,
+      6
     ],
-    "outOfRangeCitations": [],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "02-zhengju-chaxun",
+        "numbers": [
+          13
+        ],
+        "citation": "教材·第13、6章（chapter-map 的 srcChapters 登记）"
+      },
+      {
+        "chapter": "04-jieju-pingjia",
+        "numbers": [
+          10,
+          12
+        ],
+        "citation": "教材·第10、12章（chapter-map 的 srcChapters 登记）"
+      },
+      {
+        "chapter": "05-lunwen-dabian",
+        "numbers": [
+          8,
+          17
+        ],
+        "citation": "教材·第17、8章（chapter-map 的 srcChapters 登记）"
+      },
+      {
+        "chapter": "06-zhishi-yijiao",
+        "numbers": [
+          8,
+          14
+        ],
+        "citation": "教材·第14、8章（chapter-map 的 srcChapters 登记）"
+      }
+    ],
     "headerDrops": []
   }
 }

@@ -129,8 +129,12 @@ function buildCourse(dept, slug) {
     let stdNums = [];
     if (std && std.map[c]) {
       const e = std.map[c];
-      if (Array.isArray(e.srcChapters) && e.srcChapters.length) stdNums = e.srcChapters.map(Number);
-      else if (Array.isArray(e.units) && e.units.length) {
+      // srcChapters 可能是跨书标签（如「组织学与胚胎学第1章」「生理学第2章」），Number() 会变 NaN，
+      // 印出来就是「第NaN章」。非数字一律丢弃，退回按 units 前缀推章号。
+      if (Array.isArray(e.srcChapters) && e.srcChapters.length) {
+        stdNums = e.srcChapters.map((x) => Number(String(x).replace(/[^0-9]/g, ''))).filter((x) => Number.isFinite(x) && x > 0);
+      }
+      if (!stdNums.length && Array.isArray(e.units) && e.units.length) {
         stdNums = [...new Set(e.units.map((u) => parseInt(String(u).split('.')[0], 10)).filter((x) => x > 0))];
       }
     }

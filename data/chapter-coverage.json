@@ -393,7 +393,7 @@
       "total": 8,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 8,
+      "unmapped": 5,
       "headerDrops": []
     },
     {
@@ -424,16 +424,62 @@
       "covered": 0,
       "uncovered": [],
       "unmapped": 0,
-      "headerDrops": []
+      "headerDrops": [
+        {
+          "chapter": "02-shenqingren",
+          "missing": [
+            4
+          ]
+        },
+        {
+          "chapter": "13-zhuisu",
+          "missing": [
+            5
+          ]
+        },
+        {
+          "chapter": "14-shengchan",
+          "missing": [
+            6
+          ]
+        },
+        {
+          "chapter": "15-jingying",
+          "missing": [
+            7
+          ]
+        },
+        {
+          "chapter": "17-yiliaojigou",
+          "missing": [
+            10
+          ]
+        },
+        {
+          "chapter": "18-shangshihou-jiancha",
+          "missing": [
+            11
+          ]
+        },
+        {
+          "chapter": "19-jialieyao",
+          "missing": [
+            13
+          ]
+        }
+      ]
     },
     {
       "subject": "02-zhongyao/19-zhongyao-zhuanye-shijian",
       "status": "partial",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 6,
+      "covered": 4,
+      "uncovered": [
+        1,
+        2
+      ],
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -441,9 +487,14 @@
       "status": "partial",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 6,
+      "covered": 2,
+      "uncovered": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -645,7 +696,32 @@
       "covered": 6,
       "uncovered": [],
       "unmapped": 0,
-      "headerDrops": []
+      "headerDrops": [
+        {
+          "chapter": "01-xuan-ti",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "02-shuju-zhunbei",
+          "missing": [
+            1
+          ]
+        },
+        {
+          "chapter": "04-liaoxiao-pingjia",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "06-zhishi-yijiao",
+          "missing": [
+            3
+          ]
+        }
+      ]
     },
     {
       "subject": "04-gushang/03-gushang-kexue-jichu",
@@ -675,16 +751,77 @@
       "covered": 0,
       "uncovered": [],
       "unmapped": 10,
-      "headerDrops": []
+      "headerDrops": [
+        {
+          "chapter": "01-jinshang-zonglun",
+          "missing": [
+            1
+          ]
+        },
+        {
+          "chapter": "02-bingli-fenqi",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "03-zhencha",
+          "missing": [
+            3
+          ]
+        },
+        {
+          "chapter": "04-shoufa-guding",
+          "missing": [
+            4
+          ]
+        },
+        {
+          "chapter": "05-jingbu",
+          "missing": [
+            5
+          ]
+        },
+        {
+          "chapter": "06-jianbu",
+          "missing": [
+            6
+          ]
+        },
+        {
+          "chapter": "07-yaobei",
+          "missing": [
+            7
+          ]
+        },
+        {
+          "chapter": "08-xihuai",
+          "missing": [
+            8
+          ]
+        },
+        {
+          "chapter": "09-qita",
+          "missing": [
+            9
+          ]
+        },
+        {
+          "chapter": "10-kangfu",
+          "missing": [
+            10
+          ]
+        }
+      ]
     },
     {
       "subject": "04-gushang/08-gushang-shoufa-zhiliao",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 10,
       "total": 10,
-      "covered": 0,
+      "covered": 10,
       "uncovered": [],
-      "unmapped": 10,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -712,9 +849,14 @@
       "status": "partial",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 6,
+      "covered": 2,
+      "uncovered": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "unmapped": 2,
       "headerDrops": []
     },
     {
@@ -732,9 +874,15 @@
       "status": "partial",
       "chapters": 8,
       "total": 8,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8,
+      "covered": 3,
+      "uncovered": [
+        1,
+        2,
+        6,
+        7,
+        8
+      ],
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -952,9 +1100,11 @@
       "status": "partial",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 6,
+      "covered": 5,
+      "uncovered": [
+        6
+      ],
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -962,9 +1112,14 @@
       "status": "partial",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 6,
+      "covered": 2,
+      "uncovered": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -1179,7 +1334,14 @@
         6
       ],
       "unmapped": 0,
-      "headerDrops": []
+      "headerDrops": [
+        {
+          "chapter": "01-xuan-ti",
+          "missing": [
+            5
+          ]
+        }
+      ]
     },
     {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
@@ -1394,7 +1556,26 @@
       "covered": 0,
       "uncovered": [],
       "unmapped": 0,
-      "headerDrops": []
+      "headerDrops": [
+        {
+          "chapter": "02-zhiliao-fengxian",
+          "missing": [
+            4
+          ]
+        },
+        {
+          "chapter": "03-shiyingzheng",
+          "missing": [
+            5
+          ]
+        },
+        {
+          "chapter": "05-fangan-sheji",
+          "missing": [
+            8
+          ]
+        }
+      ]
     },
     {
       "subject": "08-wuguan/14-zhongyi-sangyin-yixue",
@@ -1458,13 +1639,44 @@
     },
     {
       "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 12,
       "total": 12,
-      "covered": 0,
+      "covered": 12,
       "uncovered": [],
-      "unmapped": 12,
-      "headerDrops": []
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "03-xibao-lianjie-yu-nianfu",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "04-xibao-waijizhi",
+          "missing": [
+            3
+          ]
+        },
+        {
+          "chapter": "05-xibao-gujia-yu-yundong",
+          "missing": [
+            4
+          ]
+        },
+        {
+          "chapter": "06-shenjingyuan-xinxi-chuandi",
+          "missing": [
+            5
+          ]
+        },
+        {
+          "chapter": "07-xibaohe-yu-ransezhi",
+          "missing": [
+            5
+          ]
+        }
+      ]
     },
     {
       "subject": "09-jichu/04-yixue-shengwu-xue",
@@ -1775,6 +1987,72 @@
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
+      "subject": "02-zhongyao/19-zhongyao-zhuanye-shijian",
+      "textbookChapter": 1,
+      "title": "药材市场与产地调研：道地性与商品规格",
+      "nearestCourseChapter": "01-changdi-diaoyan",
+      "nearestHits": 4,
+      "textbookChars": 3242,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 同一味黄芪，三个摊位报 38、52、70 元每公斤，新手第一反应是「行情乱」，实际上价差由四件事分开：产地（甘肃、内蒙古",
+      "verdict": "待核",
+      "reason": "仅 4 次字面提及，证据不足"
+    },
+    {
+      "subject": "02-zhongyao/19-zhongyao-zhuanye-shijian",
+      "textbookChapter": 2,
+      "title": "鉴定实验室实践：性状与显微鉴定",
+      "nearestCourseChapter": "02-jianding-shijian",
+      "nearestHits": 13,
+      "textbookChars": 3259,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 鉴定最常见的错误不是不会看，而是看得太快：拿到样品先有结论，再回头找支持结论的特征，于是混伪品被看成正品，而且记录上看起",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 13 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "02-zhongyao/20-zhongyao-biye-sheji",
+      "textbookChapter": 3,
+      "title": "实验与建模实现",
+      "nearestCourseChapter": "03-shiyan-shixian",
+      "nearestHits": 16,
+      "textbookChars": 3216,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 毕设最容易失控的阶段是「做实验」：平行样做到一半发现对照品不够，数据处理时才想起没记柱温，图谱跑完发现质控针一次没插。这",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 16 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "02-zhongyao/20-zhongyao-biye-sheji",
+      "textbookChapter": 4,
+      "title": "质量一致性与方法学验证",
+      "nearestCourseChapter": "04-fangfaxue-yanzheng",
+      "nearestHits": 4,
+      "textbookChars": 3182,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 「我的方法能测出来」与「我的方法可以被别人重复」是两件事。前者只要仪器能出峰就成立，后者要用一组固定实验去回答：专属性够",
+      "verdict": "待核",
+      "reason": "仅 4 次字面提及，证据不足"
+    },
+    {
+      "subject": "02-zhongyao/20-zhongyao-biye-sheji",
+      "textbookChapter": 5,
+      "title": "论文写作与答辩",
+      "nearestCourseChapter": "05-lunwen-dabian",
+      "nearestHits": 15,
+      "textbookChars": 3236,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 论文不是把实验日志誊清，而是把「问题、方法、证据、边界」串成一条外人能检验的链。答辩考的也不是你做了多少实验，而是你能不",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 15 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "02-zhongyao/20-zhongyao-biye-sheji",
+      "textbookChapter": 6,
+      "title": "知识移交：实验记录与交接",
+      "nearestCourseChapter": "06-zhishi-yijiao",
+      "nearestHits": 21,
+      "textbookChars": 3173,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 毕设的最后一道题不是答辩，而是移交：下一届学生能不能接着你的数据做下去。实验室里最常见的浪费是「上一个人的原始数据找不到",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 21 次，但没有一章专门讲它"
+    },
+    {
       "subject": "03-zhenjiu/01-jingluo-xue",
       "textbookChapter": 3,
       "title": "经络腧穴理论的形成及学术发展",
@@ -1839,6 +2117,160 @@
       "textbookExcerpt": "--- 11.1 11.1.1 #### 11.1.1.1 骨折后期康复推拿 骨折后期康复推拿是骨伤康复推拿的重要组成部分，主要适用于骨折已达临床愈合而肢体功能",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "04-gushang/17-gushang-biye-sheji",
+      "textbookChapter": 1,
+      "title": "选题：从复位方案到可量化命题",
+      "nearestCourseChapter": "01-xuan-ti",
+      "nearestHits": 10,
+      "textbookChars": 3232,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 「手法复位效果好」不是命题。好可以指角度恢复，可以指功能恢复，也可以指并发症少，三者不等价，有时方向相反：复位漂亮而关节",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 10 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "04-gushang/17-gushang-biye-sheji",
+      "textbookChapter": 4,
+      "title": "疗效与并发症评价",
+      "nearestCourseChapter": "04-liaoxiao-pingjia",
+      "nearestHits": 7,
+      "textbookChars": 3184,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 骨伤评价最常见的偏差是只看骨折愈合。片子愈合而关节僵硬、皮肤压疮、复位再丢失，病人并不认为治好了。三类结局必须同时报：影",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "04-gushang/17-gushang-biye-sheji",
+      "textbookChapter": 5,
+      "title": "论文写作与答辩",
+      "nearestCourseChapter": "05-lunwen-dabian",
+      "nearestHits": 6,
+      "textbookChars": 3225,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 骨伤答辩的提问高度集中：这个角度是谁量的、怎么量的；随访怎么保证没漏；对照组凭什么可比。三问都指向方法学，而不是结果好不",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "04-gushang/17-gushang-biye-sheji",
+      "textbookChapter": 6,
+      "title": "知识移交：操作规范与交接",
+      "nearestCourseChapter": "06-zhishi-yijiao",
+      "nearestHits": 15,
+      "textbookChars": 3185,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 骨伤的手艺性在毕业设计里最重：手法靠手感，支具靠试戴。这类知识一旦只留在个人身上，下一届就要从头摸一遍，摸出来的未必是同",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 15 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "05-huli/03-jiankang-pinggu",
+      "textbookChapter": 1,
+      "title": "四域适应框架与从容长寿基线",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 4781,
+      "textbookExcerpt": "## 本章要回答的问题 老年健康评估的第一件事不是「查什么」，而是**先确定看世界的坐标系**。WHO 给的坐标系是「内在能力 + 功能发挥」两段：前者是个人能",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "05-huli/03-jiankang-pinggu",
+      "textbookChapter": 2,
+      "title": "生理适应能力",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 4923,
+      "textbookExcerpt": "## 本章要回答的问题 生理域的评估看起来最「标准化」——量体温、测血压、称体重。但老年评估的难点不在测量，而在**判读**：同样的 36.2 ℃，在年轻人是正",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "05-huli/03-jiankang-pinggu",
+      "textbookChapter": 6,
+      "title": "四域整合判断与量表的使用",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 4381,
+      "textbookExcerpt": "## 本章要回答的问题 四域分开评完，最后要合成**一句话的判断**：这位老人现在最该先解决什么。合成不是加权求和——四域权重依情境变，且「最弱的域」往往决定整",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "05-huli/03-jiankang-pinggu",
+      "textbookChapter": 7,
+      "title": "评估结果的记录与沟通",
+      "nearestCourseChapter": "07-jilu-goutong",
+      "nearestHits": 15,
+      "textbookChars": 4307,
+      "textbookExcerpt": "## 本章要回答的问题 评估做完，价值全在记录与沟通上：**记录决定谁能接续照护，沟通决定老人是否愿意配合**。本章讲三件事：一条记录该有哪四段、分数与判断怎么",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 15 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "05-huli/03-jiankang-pinggu",
+      "textbookChapter": 8,
+      "title": "评估偏差过度检查与质量治理",
+      "nearestCourseChapter": "08-piancha-zhili",
+      "nearestHits": 3,
+      "textbookChars": 4639,
+      "textbookExcerpt": "## 本章要回答的问题 评估的质量问题有两种相反的方向：**做得太少**（用「年纪大了」一句话带过）和**做得太多**（人人都筛、项目越加越多）。本章用三条条文",
+      "verdict": "待核",
+      "reason": "仅 3 次字面提及，证据不足"
+    },
+    {
+      "subject": "05-huli/26-huli-linchuang-lunzhuan",
+      "textbookChapter": 6,
+      "title": "出科考核与护理个案复盘",
+      "nearestCourseChapter": "06-chuke-kaohe",
+      "nearestHits": 3,
+      "textbookChars": 3304,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 护理出科的证明不是「做过多少操作」，而是一个能讲完整的护理个案：你评估了什么、发现了什么风险、做了什么、结果如何、下一班",
+      "verdict": "待核",
+      "reason": "仅 3 次字面提及，证据不足"
+    },
+    {
+      "subject": "05-huli/27-huli-biye-sheji",
+      "textbookChapter": 1,
+      "title": "选题：从护理问题到可评价方案",
+      "nearestCourseChapter": "01-xuan-ti",
+      "nearestHits": 11,
+      "textbookChars": 3380,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 「加强健康教育能提高依从性」是方向不是命题：教育讲什么、讲几次、谁来讲、讲到什么程度算完成、依从性用什么测，全都没定，做",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 11 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "05-huli/27-huli-biye-sheji",
+      "textbookChapter": 2,
+      "title": "证据检索与循证方案设计",
+      "nearestCourseChapter": "02-zhengju-chaxun",
+      "nearestHits": 1,
+      "textbookChars": 3359,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 循证设计最容易被跳过的一步是「查过什么」。没有检索日志，方案就成了拍脑袋：为什么选这个频次、为什么不加那个环节、为什么用",
+      "verdict": "待核",
+      "reason": "仅 1 次字面提及，证据不足"
+    },
+    {
+      "subject": "05-huli/27-huli-biye-sheji",
+      "textbookChapter": 3,
+      "title": "干预实现与伦理审查",
+      "nearestCourseChapter": "03-ganyu-shixian",
+      "nearestHits": 6,
+      "textbookChars": 3228,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 护理干预的执行者是人，最容易出现「同一个人对两组做法不同」：白班做得细、夜班图省事，家属代做、代班顶替，最后两组互相学到",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "05-huli/27-huli-biye-sheji",
+      "textbookChapter": 4,
+      "title": "指标与结局评价",
+      "nearestCourseChapter": "04-jieju-pingjia",
+      "nearestHits": 34,
+      "textbookChars": 3190,
+      "textbookExcerpt": "--- ## H.1 本章要解决的问题 护理结局评价最怕「指标一大堆，每个只测一次」：跌倒率、满意度、自护能力、住院日全报一遍，结果每个都说不清。结局评价要先把",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 34 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/01-yixue-tongjixue",

@@ -10,83 +10,125 @@
   "chapters": [
     {
       "chapter": "01-changdi-diaoyan",
-      "textbookChapters": [],
-      "outOfRange": [],
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [
+        7
+      ],
       "noTextbookCounterpart": false,
       "chars": 3579,
-      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第4、7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-shijian",
       "headerDrops": []
     },
     {
       "chapter": "02-jianding-shijian",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5,
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3220,
-      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第5、6章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-shijian",
       "headerDrops": []
     },
     {
       "chapter": "03-paozhi-chejian",
-      "textbookChapters": [],
-      "outOfRange": [],
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [
+        8
+      ],
       "noTextbookCounterpart": false,
       "chars": 4129,
-      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第5、8章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-shijian",
       "headerDrops": []
     },
     {
       "chapter": "04-zhiji-zhongshi",
-      "textbookChapters": [],
-      "outOfRange": [],
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [
+        7
+      ],
       "noTextbookCounterpart": false,
       "chars": 3490,
-      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第4、7章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-shijian",
       "headerDrops": []
     },
     {
       "chapter": "05-yaofang-suifang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3977,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-shijian",
       "headerDrops": []
     },
     {
       "chapter": "06-shijian-baogao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 4031,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-shijian",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-changdi-diaoyan",
-      "02-jianding-shijian",
-      "03-paozhi-chejian",
-      "04-zhiji-zhongshi",
-      "05-yaofang-suifang",
-      "06-shijian-baogao"
+    "coveredTextbookChapters": [
+      3,
+      4,
+      5,
+      6
     ],
-    "outOfRangeCitations": [],
+    "uncoveredTextbookChapters": [
+      1,
+      2
+    ],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "01-changdi-diaoyan",
+        "numbers": [
+          7
+        ],
+        "citation": "教材·第4、7章（chapter-map 的 srcChapters 登记）"
+      },
+      {
+        "chapter": "03-paozhi-chejian",
+        "numbers": [
+          8
+        ],
+        "citation": "教材·第5、8章（chapter-map 的 srcChapters 登记）"
+      },
+      {
+        "chapter": "04-zhiji-zhongshi",
+        "numbers": [
+          7
+        ],
+        "citation": "教材·第4、7章（chapter-map 的 srcChapters 登记）"
+      }
+    ],
     "headerDrops": []
   }
 }

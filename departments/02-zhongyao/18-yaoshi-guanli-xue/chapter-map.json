@@ -26,7 +26,9 @@
       "chars": 3146,
       "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 2 章（1 单元，1,062 汉字）。本章不引教材页码，条文含义以现行法规原文为准。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        4
+      ]
     },
     {
       "chapter": "03-shangshi-qian",
@@ -136,7 +138,9 @@
       "chars": 2802,
       "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 13 章（1 单元，1,071 汉字）。本章不引教材页码，条文含义以现行法规原文为准。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        5
+      ]
     },
     {
       "chapter": "14-shengchan",
@@ -146,7 +150,9 @@
       "chars": 2925,
       "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 14 章（1 单元，1,049 汉字）。本章不引教材页码，条文含义以 2010 年版《药品生产质量管理规范》与法律原文为准。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        6
+      ]
     },
     {
       "chapter": "15-jingying",
@@ -156,7 +162,9 @@
       "chars": 2707,
       "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 15 章（1 单元，1,125 汉字）。本章不引教材页码，条文含义以 2016 年版《药品经营质量管理规范》与法律原文为准。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        7
+      ]
     },
     {
       "chapter": "16-fenlei-wangluo-guanggao",
@@ -176,7 +184,9 @@
       "chars": 2887,
       "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 17 章（1 单元，1,072 汉字）。本章不引教材页码，条文含义以法律原文为准。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        10
+      ]
     },
     {
       "chapter": "18-shangshihou-jiancha",
@@ -186,7 +196,9 @@
       "chars": 2770,
       "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 18 章（1 单元，1,053 汉字）。本章不引教材页码，条文含义以法律原文为准。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        11
+      ]
     },
     {
       "chapter": "19-jialieyao",
@@ -196,7 +208,9 @@
       "chars": 2796,
       "citation": "外源课（无教材）。条文原文逐字校录自 `standards/yaoshi-guanli/sources/`（六份规范原件）；单元底本为 `standards/yaoshi-guanli/units.json` 第 19 章（1 单元，1,007 汉字）。本章不引教材页码，条文含义以法律原文为准。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        13
+      ]
     },
     {
       "chapter": "20-falv-zeren-chubei",
@@ -294,6 +308,49 @@
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
-    "headerDrops": []
+    "headerDrops": [
+      {
+        "chapter": "02-shenqingren",
+        "missing": [
+          4
+        ]
+      },
+      {
+        "chapter": "13-zhuisu",
+        "missing": [
+          5
+        ]
+      },
+      {
+        "chapter": "14-shengchan",
+        "missing": [
+          6
+        ]
+      },
+      {
+        "chapter": "15-jingying",
+        "missing": [
+          7
+        ]
+      },
+      {
+        "chapter": "17-yiliaojigou",
+        "missing": [
+          10
+        ]
+      },
+      {
+        "chapter": "18-shangshihou-jiancha",
+        "missing": [
+          11
+        ]
+      },
+      {
+        "chapter": "19-jialieyao",
+        "missing": [
+          13
+        ]
+      }
+    ]
   }
 }

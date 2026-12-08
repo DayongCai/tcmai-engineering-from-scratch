@@ -10,55 +10,65 @@
   "chapters": [
     {
       "chapter": "01-sishiying-kuangjia",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3101,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "jiankang-pinggu",
       "headerDrops": []
     },
     {
       "chapter": "02-shengli-shiying",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3160,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "jiankang-pinggu",
       "headerDrops": []
     },
     {
       "chapter": "03-xinli-shiying",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2999,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "jiankang-pinggu",
       "headerDrops": []
     },
     {
       "chapter": "04-shehui-shiying",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2980,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "jiankang-pinggu",
       "headerDrops": []
     },
     {
       "chapter": "05-huanjing-shiying",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3044,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "jiankang-pinggu",
       "headerDrops": []
@@ -66,21 +76,25 @@
     {
       "chapter": "06-zonghe-panduan",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        14
+      ],
       "noTextbookCounterpart": false,
       "chars": 2963,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第14章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "jiankang-pinggu",
       "headerDrops": []
     },
     {
       "chapter": "07-jilu-goutong",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2956,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "jiankang-pinggu",
       "headerDrops": []
@@ -88,29 +102,47 @@
     {
       "chapter": "08-piancha-zhili",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        17
+      ],
       "noTextbookCounterpart": false,
       "chars": 2977,
-      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第17章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "jiankang-pinggu",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-sishiying-kuangjia",
-      "02-shengli-shiying",
-      "03-xinli-shiying",
-      "04-shehui-shiying",
-      "05-huanjing-shiying",
-      "06-zonghe-panduan",
-      "07-jilu-goutong",
-      "08-piancha-zhili"
+    "coveredTextbookChapters": [
+      3,
+      4,
+      5
     ],
-    "outOfRangeCitations": [],
+    "uncoveredTextbookChapters": [
+      1,
+      2,
+      6,
+      7,
+      8
+    ],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "06-zonghe-panduan",
+        "numbers": [
+          14
+        ],
+        "citation": "教材·第14章（chapter-map 的 srcChapters 登记）"
+      },
+      {
+        "chapter": "08-piancha-zhili",
+        "numbers": [
+          17
+        ],
+        "citation": "教材·第17章（chapter-map 的 srcChapters 登记）"
+      }
+    ],
     "headerDrops": []
   }
 }
