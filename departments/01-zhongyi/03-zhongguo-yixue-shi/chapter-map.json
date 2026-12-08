@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -34,7 +34,10 @@
     },
     {
       "chapter": "03-chunqiu-qinhan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3,
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3118,
@@ -44,7 +47,10 @@
     },
     {
       "chapter": "04-weijin-suitang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5,
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2974,
@@ -78,7 +84,10 @@
     },
     {
       "chapter": "07-jindai-dangdai",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9,
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3319,
@@ -88,7 +97,10 @@
     },
     {
       "chapter": "08-shaoshu-jiaoliu-shuzi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11,
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3281,
@@ -101,25 +113,19 @@
     "coveredTextbookChapters": [
       1,
       2,
-      7,
-      8
-    ],
-    "uncoveredTextbookChapters": [
       3,
       4,
       5,
       6,
+      7,
+      8,
       9,
       10,
       11,
       12
     ],
-    "unmappedCourseChapters": [
-      "03-chunqiu-qinhan",
-      "04-weijin-suitang",
-      "07-jindai-dangdai",
-      "08-shaoshu-jiaoliu-shuzi"
-    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

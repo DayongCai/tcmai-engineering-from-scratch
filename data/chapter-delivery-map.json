@@ -4550,7 +4550,7 @@
       "n": 1,
       "slug": "wenbing-fanwei",
       "title": "第 1 章 · 温病不是「另一类伤寒」，是一套换了入口的病",
-      "hanzi": 3551,
+      "hanzi": 3571,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/01-wenbing-fanwei/code/main.js",
@@ -4599,7 +4599,7 @@
       "n": 2,
       "slug": "weiqi-yingxue",
       "title": "第 2 章 · 卫气营血不是四个格子，是一条四级的治法阶梯",
-      "hanzi": 3797,
+      "hanzi": 3817,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/02-weiqi-yingxue/code/main.js",
@@ -4648,7 +4648,7 @@
       "n": 3,
       "slug": "sanjiao-bianzheng",
       "title": "第 3 章 · 三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝",
-      "hanzi": 3979,
+      "hanzi": 3999,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/03-sanjiao-bianzheng/code/main.js",
@@ -4697,7 +4697,7 @@
       "n": 4,
       "slug": "fengwen-chunwen",
       "title": "第 4 章 · 「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证",
-      "hanzi": 3496,
+      "hanzi": 3495,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/04-fengwen-chunwen/code/main.js",
@@ -4746,7 +4746,7 @@
       "n": 5,
       "slug": "shuwen-shiwen",
       "title": "第 5 章 · 暑温与湿温：不是两种病，是「暑兼湿热」的两端",
-      "hanzi": 4015,
+      "hanzi": 4035,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/05-shuwen-shiwen/code/main.js",
@@ -4795,7 +4795,7 @@
       "n": 6,
       "slug": "qiuzzao-fushu",
       "title": "第 6 章 · 凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论",
-      "hanzi": 3601,
+      "hanzi": 3621,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/06-qiuzzao-fushu/code/main.js",
@@ -4844,7 +4844,7 @@
       "n": 7,
       "slug": "wenbing-shezhen",
       "title": "第 7 章 · 温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度",
-      "hanzi": 3394,
+      "hanzi": 3414,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/07-wenbing-shezhen/code/main.js",
@@ -4893,7 +4893,7 @@
       "n": 8,
       "slug": "qingre-yangyin",
       "title": "第 8 章 · 治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例",
-      "hanzi": 3907,
+      "hanzi": 3927,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/08-qingre-yangyin/code/main.js",
@@ -4942,7 +4942,7 @@
       "n": 9,
       "slug": "tiaobian-fangji",
       "title": "第 9 章 · 温病书里用得最多的不是清热药，是人参：34 方 / 19.1%",
-      "hanzi": 3313,
+      "hanzi": 3333,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/09-tiaobian-fangji/code/main.js",
@@ -4991,7 +4991,7 @@
       "n": 10,
       "slug": "yibing-gongwei",
       "title": "第 10 章 · 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型",
-      "hanzi": 3803,
+      "hanzi": 3823,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/09-wenbing-xue/chapters/10-yibing-gongwei/code/main.js",

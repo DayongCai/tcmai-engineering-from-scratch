@@ -26,21 +26,12 @@
     },
     {
       "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 12,
-      "covered": 4,
-      "uncovered": [
-        3,
-        4,
-        5,
-        6,
-        9,
-        10,
-        11,
-        12
-      ],
-      "unmapped": 4
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "01-zhongyi/04-zhongyi-tizhi-xue",
@@ -94,21 +85,11 @@
       "status": "partial",
       "chapters": 10,
       "total": 12,
-      "covered": 1,
+      "covered": 11,
       "uncovered": [
-        1,
-        2,
-        3,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
+        1
       ],
-      "unmapped": 9
+      "unmapped": 0
     },
     {
       "subject": "01-zhongyi/10-zhongyi-neike-xue",
@@ -235,9 +216,15 @@
       "status": "partial",
       "chapters": 10,
       "total": 10,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 10
+      "covered": 5,
+      "uncovered": [
+        4,
+        6,
+        8,
+        9,
+        10
+      ],
+      "unmapped": 0
     },
     {
       "subject": "02-zhongyao/01-zhongyaoxue",
@@ -272,14 +259,12 @@
     },
     {
       "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 12,
-      "covered": 11,
-      "uncovered": [
-        8
-      ],
-      "unmapped": 2
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "02-zhongyao/05-zhongyao-jianding-xue",
@@ -541,13 +526,11 @@
     },
     {
       "subject": "03-zhenjiu/21-zhenjiu-linchuang-lunzhuan",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 5,
-      "uncovered": [
-        4
-      ],
+      "covered": 6,
+      "uncovered": [],
       "unmapped": 0
     },
     {
@@ -564,31 +547,20 @@
       "status": "partial",
       "chapters": 10,
       "total": 11,
-      "covered": 6,
+      "covered": 10,
       "uncovered": [
-        1,
-        2,
-        6,
-        9,
-        10
+        6
       ],
-      "unmapped": 4
+      "unmapped": 2
     },
     {
       "subject": "04-gushang/06-zhongyi-zhenggu-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 12,
       "total": 15,
-      "covered": 9,
-      "uncovered": [
-        1,
-        2,
-        12,
-        13,
-        14,
-        15
-      ],
-      "unmapped": 3
+      "covered": 15,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "04-gushang/07-zhongyi-jinshang-xue",
@@ -610,18 +582,12 @@
     },
     {
       "subject": "04-gushang/09-guke-yingxiang-zhenduan",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 10,
       "total": 13,
-      "covered": 8,
-      "uncovered": [
-        1,
-        2,
-        11,
-        12,
-        13
-      ],
-      "unmapped": 2
+      "covered": 13,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "04-gushang/16-gushang-linchuang-lunzhuan",
@@ -643,24 +609,12 @@
     },
     {
       "subject": "05-huli/01-zhongyi-huli-jichu",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 12,
       "total": 18,
-      "covered": 7,
-      "uncovered": [
-        1,
-        2,
-        4,
-        5,
-        6,
-        7,
-        14,
-        15,
-        16,
-        17,
-        18
-      ],
-      "unmapped": 5
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "05-huli/03-jiankang-pinggu",
@@ -673,56 +627,30 @@
     },
     {
       "subject": "05-huli/04-zhongyi-huli-jishu",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 14,
       "total": 18,
-      "covered": 11,
-      "uncovered": [
-        1,
-        2,
-        14,
-        15,
-        16,
-        17,
-        18
-      ],
-      "unmapped": 3
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 12,
-      "covered": 5,
-      "uncovered": [
-        1,
-        2,
-        3,
-        4,
-        6,
-        9,
-        10
-      ],
-      "unmapped": 2
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "05-huli/06-zhongyi-xinli-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 12,
-      "covered": 3,
-      "uncovered": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "unmapped": 4
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "05-huli/07-neike-huli-xue",
@@ -735,79 +663,39 @@
     },
     {
       "subject": "05-huli/08-waike-huli-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 13,
       "total": 18,
-      "covered": 8,
-      "uncovered": [
-        1,
-        2,
-        4,
-        5,
-        6,
-        7,
-        15,
-        16,
-        17,
-        18
-      ],
-      "unmapped": 5
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "05-huli/09-fuchanke-huli-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 16,
       "total": 18,
-      "covered": 14,
-      "uncovered": [
-        1,
-        2,
-        17,
-        18
-      ],
-      "unmapped": 2
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "05-huli/10-erke-huli-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 15,
       "total": 18,
-      "covered": 13,
-      "uncovered": [
-        1,
-        2,
-        16,
-        17,
-        18
-      ],
-      "unmapped": 2
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "05-huli/11-shequ-huli-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 18,
-      "covered": 1,
-      "uncovered": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18
-      ],
-      "unmapped": 7
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "05-huli/13-huli-guanli-xue",
@@ -865,21 +753,12 @@
     },
     {
       "subject": "05-huli/19-huli-renwen-goutong",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 14,
       "total": 18,
-      "covered": 10,
-      "uncovered": [
-        7,
-        9,
-        10,
-        12,
-        13,
-        14,
-        17,
-        18
-      ],
-      "unmapped": 4
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "05-huli/20-jijiu-huli-xue",
@@ -1582,94 +1461,6 @@
       "reason": "仅 1 次字面提及，证据不足"
     },
     {
-      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-      "textbookChapter": 3,
-      "title": "春秋战国时期的医学",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 10282,
-      "textbookExcerpt": "--- 医经学派与医家 扁鹊与医缓医和 #### 3.1.1.1 扁鹊（秦越人） 春秋战国之际，王室衰微，礼崩乐坏，士阶层崛起，学术下移，医学亦在这一历史进程中",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-      "textbookChapter": 4,
-      "title": "秦汉时期的医学",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 13336,
-      "textbookExcerpt": "--- 医经体系的建立 4.1.1 #### 4.1.1.1 黄帝内经的成书与内容 公元前221年，秦灭六国，建立起统一的中央集权封建王朝；继而两汉绵延四百余年",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-      "textbookChapter": 5,
-      "title": "魏晋南北朝时期的医学",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 10638,
-      "textbookExcerpt": "--- 脉学与针灸 5.1.1 #### 5.1.1.1 王叔和与脉经 魏晋南北朝时期（公元220—589年），上承秦汉，下启隋唐，是中国历史上政权更迭最为频繁",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-      "textbookChapter": 6,
-      "title": "隋唐五代时期的医学",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 14264,
-      "textbookExcerpt": "--- 医事制度与医学教育 6.1.1 #### 6.1.1.1 隋唐太医署的建立 隋朝于开皇元年（581年）代周而立，开皇九年（589年）灭陈，结束了自西晋末",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-      "textbookChapter": 9,
-      "title": "近代医学（1840-1949）",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 10835,
-      "textbookExcerpt": "--- 西医传入与中西医汇通 9.1.1 #### 9.1.1.1 明末清初与近代西医传入 近代西医的传入，上承明末清初的西学东渐，其途径主要有教会医疗、西医教",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-      "textbookChapter": 10,
-      "title": "当代中医药事业（1949年至今）",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 10845,
-      "textbookExcerpt": "--- 中医药事业发展 10.1.1 #### 10.1.1.1 中医研究院与中国中医科学院 中华人民共和国成立后，中国共产党和人民政府把团结中西医、发展中医药",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-      "textbookChapter": 11,
-      "title": "少数民族医学与中外医学交流",
-      "nearestCourseChapter": "08-shaoshu-jiaoliu-shuzi",
-      "nearestHits": 10,
-      "textbookChars": 7967,
-      "textbookExcerpt": "--- 少数民族医学 藏蒙维傣壮医学 #### 11.1.1.1 藏医学（四部医典）与蒙医学 藏医学是藏族人民在青藏高原特定的地理环境与生活条件下，经过长期医疗",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 10 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "01-zhongyi/03-zhongguo-yixue-shi",
-      "textbookChapter": 12,
-      "title": "中国医学史数字化与AI时代",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 8358,
-      "textbookExcerpt": "--- 医史数字化 医史数据库与文献数字化 #### 12.1.1.1 医史文献数据库建设（可辅助参考） 医学史研究以文献为根基。历代医家医著、医事制度、疫病流",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
       "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
       "textbookChapter": 9,
       "title": "经络辨证",
@@ -1688,116 +1479,6 @@
       "nearestHits": 0,
       "textbookChars": 13023,
       "textbookExcerpt": "--- 温病学理论的形成 1.1.1 #### 1.1.1.1 内经伏邪与温病萌芽 《黄帝内经》（简称《内经》）成书于战国至秦汉时期，是我国现存最早的医学典籍，",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 2,
-      "title": "温病的概念与特点",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 13797,
-      "textbookExcerpt": "--- 温病的概念 2.1.1 #### 2.1.1.1 温病的定义与范围 温病是感受温邪引起的、以发热为主症、易化燥伤阴、具有季节性和不同程度传染性的一类急性",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 3,
-      "title": "温病的病因与发病",
-      "nearestCourseChapter": "06-qiuzzao-fushu",
-      "nearestHits": 4,
-      "textbookChars": 16019,
-      "textbookExcerpt": "--- 温病的病因 3.1.1 #### 3.1.1.1 风热/暑热/湿热/燥热病邪 温病之病因，为外感温邪。温邪，即具有温热性质的外感病邪之总称，包括风热病邪",
-      "verdict": "待核",
-      "reason": "仅 4 次字面提及，证据不足"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 5,
-      "title": "温病的诊法",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 18549,
-      "textbookExcerpt": "--- 辨舌验齿 5.1.1 #### 5.1.1.1 舌质舌苔辨察（温热类） 舌诊是温病诊法中最重要的内容之一，为温病辨证论治之关键。舌为心之苗，又为脾之外候",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 6,
-      "title": "温病的治疗",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 18389,
-      "textbookExcerpt": "--- 温病治则与治法 6.1.1 #### 6.1.1.1 清热养阴为纲 温病是感受温邪引起的以发热为主症、易化燥伤阴的急性外感热病。温邪属阳，其性温热，侵袭",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 7,
-      "title": "风温",
-      "nearestCourseChapter": "04-fengwen-chunwen",
-      "nearestHits": 11,
-      "textbookChars": 24773,
-      "textbookExcerpt": "--- 风温概说 概述与病因病机 #### 7.1.1.1 风温的定义与特点 风温是感受风热病邪所引起的急性外感热病，以肺卫表证为特征，初起即见发热、微恶风寒、",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 11 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 8,
-      "title": "春温",
-      "nearestCourseChapter": "04-fengwen-chunwen",
-      "nearestHits": 15,
-      "textbookChars": 18476,
-      "textbookExcerpt": "--- 春温概说 概述与病因病机 #### 8.1.1.1 春温的定义与特点（伏邪温病） 春温是感受春季温热病邪所引起的急性外感热病，以初起即见发热、口渴、心烦",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 15 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 9,
-      "title": "暑温",
-      "nearestCourseChapter": "05-shuwen-shiwen",
-      "nearestHits": 23,
-      "textbookChars": 18606,
-      "textbookExcerpt": "--- 暑温概说 概述与病因病机 #### 9.1.1.1 暑温的定义与特点 暑温是感受暑热病邪而引起的一种急性外感热病，属于四时温病中发于夏季的一类。本病具有",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 23 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 10,
-      "title": "湿温",
-      "nearestCourseChapter": "05-shuwen-shiwen",
-      "nearestHits": 38,
-      "textbookChars": 24304,
-      "textbookExcerpt": "--- 10.1 概述与病因病机 #### 10.1.1.1 湿温的定义与特点 湿温是由湿热病邪（湿热之邪）引起的急性外感热病，以身热不扬、头身重痛、胸闷脘痞、",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 38 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 11,
-      "title": "伏暑与秋燥",
-      "nearestCourseChapter": "06-qiuzzao-fushu",
-      "nearestHits": 57,
-      "textbookChars": 15846,
-      "textbookExcerpt": "--- 11.1 概述与辨证论治 #### 11.1.1.1 伏暑的定义与特点 伏暑是感受暑湿病邪，伏藏体内，逾时而发，发于秋冬季节的一种急性外感热病。本病具有",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 57 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "01-zhongyi/09-wenbing-xue",
-      "textbookChapter": 12,
-      "title": "温疫类病证与现代研究",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 19265,
-      "textbookExcerpt": "--- 温疫类病证 大头瘟与烂喉痧 #### 12.1.1.1 大头瘟的辨证论治（普济消毒饮） 大头瘟是感受风热时毒所致，以头面焮赤肿痛、憎寒壮热为主要特征的急",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
@@ -1822,6 +1503,61 @@
       "textbookExcerpt": "--- ## 本章要回答的问题 教材第 12 章给了一个很舒服的印象：中医病证进了 ICD-11，一病一码、一证一码，编码一填，数据就能跨机构比较。真去做映射的",
       "verdict": "待核",
       "reason": "仅 2 次字面提及，证据不足"
+    },
+    {
+      "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
+      "textbookChapter": 4,
+      "title": "赭石：镇逆不是一个症状，是一条轴",
+      "nearestCourseChapter": "04-zheshi",
+      "nearestHits": 40,
+      "textbookChars": 18866,
+      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 4.1 一、医方·（十四）治膈食",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 40 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
+      "textbookChapter": 6,
+      "title": "阴虚劳热：一方一法，不立总方",
+      "nearestCourseChapter": "06-yinxu-laore",
+      "nearestHits": 15,
+      "textbookChars": 36246,
+      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 6.1 一、医方·（一）治阴虚劳",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 15 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
+      "textbookChapter": 8,
+      "title": "脑充血：借来的病名，换掉的治法",
+      "nearestCourseChapter": "08-naochongxue",
+      "nearestHits": 34,
+      "textbookChars": 30088,
+      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 8.1 一、医方·（十二）治内外",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 34 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
+      "textbookChapter": 9,
+      "title": "医案：他把「治好了」写成可复核的步骤",
+      "nearestCourseChapter": "09-yian-dufa",
+      "nearestHits": 12,
+      "textbookChars": 75971,
+      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 9.1 五、医案·（二）气病门 ",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 12 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
+      "textbookChapter": 10,
+      "title": "参西的边界：能借病名与验证，不能借解释与因果",
+      "nearestCourseChapter": "10-canxi-bianjie",
+      "nearestHits": 7,
+      "textbookChars": 15859,
+      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 10.1 三、医论 ### 10",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
     },
     {
       "subject": "02-zhongyao/01-zhongyaoxue",
@@ -1853,17 +1589,6 @@
       "nearestHits": 0,
       "textbookChars": 4626,
       "textbookExcerpt": "--- ## 30.1 病证结合用药思维 ### 30.1.1 同病异治与异病同治 #### 30.1.1.1 药证对应的临床应用 临床用药的灵魂是'药证对应'",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "02-zhongyao/04-zhongyao-ziyuan-xue",
-      "textbookChapter": 8,
-      "title": "药用动物资源与矿物资源",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 15810,
-      "textbookExcerpt": "--- 药用动物资源与矿物资源 药用动物资源 药用动物资源概况 #### 8.1.1.1 药用动物的种类 药用动物是指动物体（整体、部分器官、生理产物、病理产物",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
@@ -1967,39 +1692,6 @@
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
-      "subject": "03-zhenjiu/21-zhenjiu-linchuang-lunzhuan",
-      "textbookChapter": 4,
-      "title": "灸法与拔罐的适应证与意外处置",
-      "nearestCourseChapter": "04-jiu-baguan",
-      "nearestHits": 6,
-      "textbookChars": 3132,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 灸法与拔罐看起来最安全，却是门诊烫伤与晕厥的主要来源：艾灰掉落、留罐过久起水泡、空腹或疲劳状态下晕灸、罐口有裂纹划伤皮肤",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "04-gushang/03-gushang-kexue-jichu",
-      "textbookChapter": 1,
-      "title": "中医骨伤科发展简史",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 10598,
-      "textbookExcerpt": "--- 中医骨伤科的起源 1.1.1 #### 1.1.1.1 远古至氏族社会（骨伤萌芽） 中医骨伤科源远流长，其历史可上溯至远古时期。原始人类在狩猎、采集和部",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "04-gushang/03-gushang-kexue-jichu",
-      "textbookChapter": 2,
-      "title": "骨伤病的分类和病因病机",
-      "nearestCourseChapter": "01-jianshi-bingyin",
-      "nearestHits": 3,
-      "textbookChars": 11767,
-      "textbookExcerpt": "--- 骨伤病的分类 2.1.1 #### 2.1.1.1 按受伤部位与性质分类 损伤的分类是认识骨伤病、确立诊疗思路的基础。按受伤部位，可分为颅脑损伤、胸胁损",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
       "subject": "04-gushang/03-gushang-kexue-jichu",
       "textbookChapter": 6,
       "title": "骨折",
@@ -2009,1007 +1701,6 @@
       "textbookExcerpt": "--- 骨折概论 6.1.1 #### 6.1.1.1 概念与源流 骨折是指骨的完整性或连续性发生中断的损伤，是骨伤科最常见的疾病之一。中医学对骨折的认识源远流",
       "verdict": "真缺",
       "reason": "课程正文提到该章主题 46 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "04-gushang/03-gushang-kexue-jichu",
-      "textbookChapter": 9,
-      "title": "内伤",
-      "nearestCourseChapter": "09-neishang-gubing",
-      "nearestHits": 14,
-      "textbookChars": 16574,
-      "textbookExcerpt": "--- 内伤概论 9.1.1 #### 9.1.1.1 概念与源流 内伤，又称内损，是指外力作用于人体，引起体内气血、经络、脏腑损伤的一类病证，与皮肉筋骨之外伤",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 14 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "04-gushang/03-gushang-kexue-jichu",
-      "textbookChapter": 10,
-      "title": "骨病",
-      "nearestCourseChapter": "09-neishang-gubing",
-      "nearestHits": 14,
-      "textbookChars": 30738,
-      "textbookExcerpt": "--- 化脓性骨髓炎 10.1.1 #### 10.1.1.1 概述（概念与源流、范围与发病特点） 化脓性骨髓炎是骨组织（包括骨髓、骨皮质和骨膜）的化脓性细菌感",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 14 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
-      "textbookChapter": 1,
-      "title": "绪论",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 11014,
-      "textbookExcerpt": "--- 绪论 中医正骨学的概念与源流 中医正骨学的定义与研究范畴 #### 1.1.1.1 中医正骨学的定义与研究范畴 中医正骨学是中医骨伤科学的核心临床课程，",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
-      "textbookChapter": 2,
-      "title": "中医正骨学的理论基础",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20806,
-      "textbookExcerpt": "--- 中医正骨学的理论基础 中医正骨理论的学术内核 筋骨并重与筋骨关系理论 #### 2.1.1.1 筋与骨的概念及生理关系 「筋」与「骨」是中医骨伤科用以概",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
-      "textbookChapter": 12,
-      "title": "筋伤各论·四肢关节",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 17481,
-      "textbookExcerpt": "--- 筋伤各论·四肢关节 12.1 肱骨外上髁炎与肱骨内上髁炎 #### 12.1.1.1 肱骨外上髁炎的诊断与治疗 肱骨外上髁炎是指前臂伸肌总腱（含桡侧腕短",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
-      "textbookChapter": 13,
-      "title": "骨病",
-      "nearestCourseChapter": "12-gubing-kangfu",
-      "nearestHits": 8,
-      "textbookChars": 20747,
-      "textbookExcerpt": "--- 13 骨关节退行性疾病 13.1.1 #### 13.1.1.1 骨关节炎的病因病机与分型 骨关节炎是一种以关节软骨退变与丧失、软骨下骨硬化与囊性变、骨",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 8 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
-      "textbookChapter": 14,
-      "title": "小儿骨伤与先天畸形",
-      "nearestCourseChapter": "11-sizhi-xiaoer",
-      "nearestHits": 2,
-      "textbookChars": 16749,
-      "textbookExcerpt": "--- 小儿骨伤与先天畸形 小儿骨伤的特点与骨折 小儿骨与骨骺的解剖特点 #### 14.1.1.1 小儿骨与骨骺的解剖与生理特点 小儿骨伤是指发生在骨骼发育成",
-      "verdict": "待核",
-      "reason": "仅 2 次字面提及，证据不足"
-    },
-    {
-      "subject": "04-gushang/06-zhongyi-zhenggu-xue",
-      "textbookChapter": 15,
-      "title": "骨伤康复与功能锻炼",
-      "nearestCourseChapter": "12-gubing-kangfu",
-      "nearestHits": 1,
-      "textbookChars": 12557,
-      "textbookExcerpt": "--- 骨伤康复与功能锻炼 骨伤康复概论 骨伤康复的目标与评定 #### 15.1.1.1 骨伤康复的目标与基本原则 骨伤康复是指在骨折、脱位、筋伤、骨病及其手",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
-      "textbookChapter": 1,
-      "title": "绪论",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 14590,
-      "textbookExcerpt": "--- 绪论 骨伤影像学的概念与学科地位 骨伤影像学的定义与研究对象 #### 1.1.1.1 骨伤影像学的定义与研究范畴 骨伤影像学可定义为：运用医学影像学的",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
-      "textbookChapter": 2,
-      "title": "影像学技术的原理与检查选择",
-      "nearestCourseChapter": "05-guanjie-chuangshang",
-      "nearestHits": 1,
-      "textbookChars": 16171,
-      "textbookExcerpt": "--- 影像学技术的原理与检查选择 常用影像学技术 X线与数字摄影技术 #### 2.1.1.1 X线成像原理与数字摄影技术 X线由高速电子撞击靶面产生，属波长",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
-      "textbookChapter": 11,
-      "title": "骨与软组织肿瘤的影像诊断",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 13294,
-      "textbookExcerpt": "--- 骨与软组织肿瘤的影像诊断 骨肿瘤的影像诊断总论 骨肿瘤的分类与诊断原则 #### 11.1.1.1 骨肿瘤的分类与影像诊断原则 骨肿瘤与肿瘤样病变种类繁",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
-      "textbookChapter": 12,
-      "title": "儿童与青少年骨关节的影像诊断",
-      "nearestCourseChapter": "10-zhongliu-ertong-jieru",
-      "nearestHits": 22,
-      "textbookChars": 12231,
-      "textbookExcerpt": "--- 儿童与青少年骨关节的影像诊断 儿童骨关节的影像特点 儿童骨的发育与正常变异 #### 12.1.1.1 儿童骨发育的影像特点与正常变异 【骨化中心出现与",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 22 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "04-gushang/09-guke-yingxiang-zhenduan",
-      "textbookChapter": 13,
-      "title": "介入与影像引导技术在骨伤科的应用",
-      "nearestCourseChapter": "10-zhongliu-ertong-jieru",
-      "nearestHits": 5,
-      "textbookChars": 12742,
-      "textbookExcerpt": "--- 介入与影像引导技术在骨伤科的应用 影像引导介入技术 影像引导穿刺与活检 #### 13.1.1.1 影像引导穿刺与活检技术 影像引导穿刺与活检是指在透视",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 5 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 1,
-      "title": "中医护理学基础概述",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20338,
-      "textbookExcerpt": "--- ## 1.1 学科性质与内容 ### 1.1.1 中医护理学基础的概念与定位 中医护理学基础的概念与定位（只写概念与范围） 【学习目标】学完本章，应当能",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 2,
-      "title": "中医护理的基本特点与原则",
-      "nearestCourseChapter": "11-wenshu-lunli",
-      "nearestHits": 5,
-      "textbookChars": 20284,
-      "textbookExcerpt": "--- ## 2.1 整体观念在护理中的应用 ### 2.1.1 整体观念的基本内涵 整体观念的基本内涵（只写概念与范围） 【学习目标】学完本章，应当能够： 1",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 5 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 4,
-      "title": "四诊在护理中的应用基础",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 21363,
-      "textbookExcerpt": "--- ## 4.1 望诊的应用基础 ### 4.1.1 望诊的基本要求与注意事项 望诊的基本要求与注意事项（只写要求类别） 【学习目标】学完本章，读者应当能够",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 5,
-      "title": "辨证方法基础与护理问题",
-      "nearestCourseChapter": "07-chengxu",
-      "nearestHits": 9,
-      "textbookChars": 19455,
-      "textbookExcerpt": "--- ## 5.1 八纲辨证的应用基础 ### 5.1.1 表里辨证的要点 表里辨证的要点（只写类别与要求） 【学习目标】学完本章，应当能够： 一、说出八纲辨",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 9 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 6,
-      "title": "中医护理基本技术总论",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20361,
-      "textbookExcerpt": "--- ## 6.1 技术分类与适用范围 ### 6.1.1 技术类别的划分方式 技术类别的划分方式（只写类别） 【学习目标】学完本章，应当能够：一、说出中医护",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 7,
-      "title": "常用中医护理技术（一）",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 19824,
-      "textbookExcerpt": "--- ## 7.1 腧穴与定位基础 ### 7.1.1 腧穴的分类与主治特点 腧穴的分类与主治特点（只写类别） 【学习目标】 1. 能说出腧穴（acupoin",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 14,
-      "title": "中医护理文书基础",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20054,
-      "textbookExcerpt": "--- ## 14.1 护理文书的类型与作用 ### 14.1.1 文书的基本类型划分 文书的基本类型划分（只写类别） 【学习目标】 ① 掌握中医护理文书（nu",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 15,
-      "title": "中医护理伦理与依法执业基础",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20448,
-      "textbookExcerpt": "--- ## 15.1 护理伦理基本原则 ### 15.1.1 尊重原则与要求 尊重原则与要求（只写要求类别） 【学习目标】 1. 说出护理伦理（nursing",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 16,
-      "title": "健康教育与康复护理基础",
-      "nearestCourseChapter": "12-jiankang-jiaoyu-zhiliang",
-      "nearestHits": 6,
-      "textbookChars": 21056,
-      "textbookExcerpt": "--- ## 16.1 健康教育的基本方法 ### 16.1.1 健康教育的内容类别 健康教育的内容类别（只写类别） 【学习目标】 1．说明健康教育（healt",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 17,
-      "title": "中医护理安全与质量管理基础",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20722,
-      "textbookExcerpt": "--- ## 17.1 护理安全与风险防范 ### 17.1.1 常见护理安全风险类型 常见护理安全风险类型（只写类别） 【学习目标】 一、说出护理安全与患者安",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/01-zhongyi-huli-jichu",
-      "textbookChapter": 18,
-      "title": "中医护理学基础与 tcmP 平台",
-      "nearestCourseChapter": "01-yuanliu-zhengti",
-      "nearestHits": 1,
-      "textbookChars": 20052,
-      "textbookExcerpt": "--- ## 18.1 课程知识组织与单元库 ### 18.1.1 知识组织方式与编码 知识组织方式与编码（只写平台口径与边界） 【学习目标】学完本章，应当能够",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/04-zhongyi-huli-jishu",
-      "textbookChapter": 1,
-      "title": "中医护理适宜技术概述",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 23045,
-      "textbookExcerpt": "--- ## 1.1 概念与范围的类别 ### 1.1.1 适宜技术的概念类别 适宜技术的概念类别（只写方法与要求类别与边界，不写操作参数，不作诊断与疗效断言）",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/04-zhongyi-huli-jishu",
-      "textbookChapter": 2,
-      "title": "适宜技术的特点与应用原则",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 23482,
-      "textbookExcerpt": "--- ## 2.1 技术特点的类别认识 ### 2.1.1 简的类别表现 简的类别表现（只写方法与要求类别与边界，不写操作参数，不作诊断与疗效断言） 【学习目",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/04-zhongyi-huli-jishu",
-      "textbookChapter": 14,
-      "title": "实施过程中的观察与记录",
-      "nearestCourseChapter": "13-guancha-anquan",
-      "nearestHits": 33,
-      "textbookChars": 23428,
-      "textbookExcerpt": "--- ## 14.1 观察要点的类别 ### 14.1.1 局部观察要点类别 局部观察要点类别（只写方法与要求类别与边界，不写操作参数，不作诊断与疗效断言） ",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 33 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/04-zhongyi-huli-jishu",
-      "textbookChapter": 15,
-      "title": "安全与风险防范",
-      "nearestCourseChapter": "01-gaishu",
-      "nearestHits": 4,
-      "textbookChars": 23769,
-      "textbookExcerpt": "--- ## 15.1 风险的类别 ### 15.1.1 操作风险类别 操作风险类别（只写方法与要求类别与边界，不写操作参数，不作诊断与疗效断言） 【学习目标】",
-      "verdict": "待核",
-      "reason": "仅 4 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/04-zhongyi-huli-jishu",
-      "textbookChapter": 16,
-      "title": "效果评价与沟通要求",
-      "nearestCourseChapter": "13-guancha-anquan",
-      "nearestHits": 1,
-      "textbookChars": 23362,
-      "textbookExcerpt": "--- ## 16.1 评价维度的类别 ### 16.1.1 主观感受维度类别 主观感受维度类别（只写方法与要求类别与边界，不写操作参数，不作诊断与疗效断言） ",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/04-zhongyi-huli-jishu",
-      "textbookChapter": 17,
-      "title": "技术推广与质量管理要求",
-      "nearestCourseChapter": "14-tuiguang-pingtai",
-      "nearestHits": 2,
-      "textbookChars": 23167,
-      "textbookExcerpt": "--- ## 17.1 推广途径的类别 ### 17.1.1 培训途径类别 培训途径类别（只写方法与要求类别与边界，不写操作参数，不作诊断与疗效断言） 【学习目",
-      "verdict": "待核",
-      "reason": "仅 2 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/04-zhongyi-huli-jishu",
-      "textbookChapter": 18,
-      "title": "中医护理适宜技术与 tcmP 平台",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22903,
-      "textbookExcerpt": "--- ## 18.1 知识组织与单元库 ### 18.1.1 适宜技术单元的编码与结构 适宜技术单元的编码与结构（只写方法与要求类别与边界，不写操作参数，不作",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "textbookChapter": 1,
-      "title": "绪论",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 12070,
-      "textbookExcerpt": "--- 绪论 中医养生学的概念与学科性质 养生与中医养生学的概念 #### 1.1.1.1 养生与中医养生学的源流 养生一词，古称摄生、道生、养性、卫生、保生等",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "textbookChapter": 2,
-      "title": "中医养生学发展简史",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20054,
-      "textbookExcerpt": "--- 中医养生学发展简史 先秦时期养生思想的萌芽 远古至先秦的养生实践与思想 #### 2.1.1.1 远古养生实践与火的应用 中医养生学的历史，可以追溯到远",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "textbookChapter": 3,
-      "title": "中医养生的理论基础",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 19598,
-      "textbookExcerpt": "--- 中医养生的理论基础 生命观与天人相应 中医的生命观 #### 3.1.1.1 精气神生命三宝 中医养生学从生命的整体观出发，认为构成并维持人体生命活动的",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "textbookChapter": 4,
-      "title": "养生基本原则",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 18048,
-      "textbookExcerpt": "--- 养生基本原则 顺应自然与三因制宜 顺应自然原则 #### 4.1.1.1 天人相应与因时制宜 【原文】「夫四时阴阳者，万物之根本也。所以圣人春夏养阳，秋",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "textbookChapter": 6,
-      "title": "饮食养生",
-      "nearestCourseChapter": "03-yinshi-tizhi",
-      "nearestHits": 3,
-      "textbookChars": 17369,
-      "textbookExcerpt": "--- 饮食养生 饮食养生的理论基础 6.1.1 #### 6.1.1.1 脾胃为后天之本 脾胃同居中焦，为人体受纳腐熟水谷、转输精微的核心脏腑，历代养生家皆以",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "textbookChapter": 9,
-      "title": "体质养生",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20574,
-      "textbookExcerpt": "--- 体质养生 体质学说概述 体质的形成与分类 #### 9.1.1.1 体质的形成因素 【原文】「人之生也，有刚有柔，有弱有强，有短有长，有阴有阳。」（灵枢",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "textbookChapter": 10,
-      "title": "药食同源与药物养生",
-      "nearestCourseChapter": "03-yinshi-tizhi",
-      "nearestHits": 3,
-      "textbookChars": 21987,
-      "textbookExcerpt": "--- 药食同源与药物养生 药物养生的理论基础 10.1.1 #### 10.1.1.1 药食同源的源流与内涵 「药食同源」又称「食药两用」「药食同用」，其基本",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/06-zhongyi-xinli-xue",
-      "textbookChapter": 1,
-      "title": "绪论",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 12732,
-      "textbookExcerpt": "--- 绪论 中医心理学的概念与任务 中医心理学的概念 #### 1.1.1.1 中医心理学的定义 中医心理学是运用中医理论体系研究人的心理活动及其与人体健康、",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/06-zhongyi-xinli-xue",
-      "textbookChapter": 2,
-      "title": "中医心理学的理论基础",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 13897,
-      "textbookExcerpt": "--- 中医心理学的理论基础 形神合一论 形与神的关系 #### 2.1.1.1 形为神之体 形与神是中医学说明生命现象、指导疾病诊疗的一对核心范畴，也是中医心",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/06-zhongyi-xinli-xue",
-      "textbookChapter": 5,
-      "title": "中医心理治疗原则与方法总论",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 13951,
-      "textbookExcerpt": "--- 中医心理治疗原则与方法总论 中医心理治疗的原则 治疗基本原则 #### 5.1.1.1 调神为先的原则 中医心理治疗，是指在中医理论指导下，运用中医心理",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/06-zhongyi-xinli-xue",
-      "textbookChapter": 6,
-      "title": "情志相胜疗法",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 14175,
-      "textbookExcerpt": "--- 情志相胜疗法 情志相胜的理论基础 五行相胜理论 #### 6.1.1.1 五行配属与相胜 情志相胜疗法，又称以情胜情疗法，是依据五行相胜规律，有意识地利",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/06-zhongyi-xinli-xue",
-      "textbookChapter": 7,
-      "title": "其他中医心理疗法",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 17246,
-      "textbookExcerpt": "--- 其他中医心理疗法 言语与认知类疗法 言语开导疗法 #### 7.1.1.1 开导劝慰的原理 言语开导疗法，又称说理开导、劝说开导疗法，是医者运用语言，通",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/06-zhongyi-xinli-xue",
-      "textbookChapter": 8,
-      "title": "常见情志病辨证治疗",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 19198,
-      "textbookExcerpt": "--- 常见情志病辨证治疗 郁证与不寐 8.1.1 #### 8.1.1.1 郁证的辨证分型 郁证是因情志不舒、气机郁滞所引起的一类病证的总称，以心情抑郁、情绪",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/06-zhongyi-xinli-xue",
-      "textbookChapter": 9,
-      "title": "心身疾病与心理障碍",
-      "nearestCourseChapter": "06-shenxin-ganyu",
-      "nearestHits": 9,
-      "textbookChars": 16902,
-      "textbookExcerpt": "--- 心身疾病与心理障碍 心身疾病 心身疾病概述 #### 9.1.1.1 心身疾病的概念与范围 心身疾病是心理社会因素（尤其是情志因素）在疾病的发生、发展、",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 9 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/06-zhongyi-xinli-xue",
-      "textbookChapter": 10,
-      "title": "中医心理养生与调护",
-      "nearestCourseChapter": "06-shenxin-ganyu",
-      "nearestHits": 3,
-      "textbookChars": 14371,
-      "textbookExcerpt": "--- 中医心理养生与调护 情志调摄养生 调摄情志的原则 #### 10.1.1.1 和喜怒与去忧悲 情志调摄，是指人通过主动调节和控制自己的情绪、情感活动，使",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/06-zhongyi-xinli-xue",
-      "textbookChapter": 11,
-      "title": "中医心理学的现代研究",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 16925,
-      "textbookExcerpt": "--- 中医心理学的现代研究 情志与心身研究 情志与神经内分泌免疫 #### 11.1.1.1 情志与神经递质 情志活动是人体对外界刺激的主观体验与反应，中医学",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/08-waike-huli-xue",
-      "textbookChapter": 1,
-      "title": "外科护理学概述",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20714,
-      "textbookExcerpt": "--- ## 1.1 外科护理学的概念与范畴 ### 1.1.1 学科概念与研究对象 学科概念与研究对象（只写概念与范围） 【学习目标】 1. 掌握外科护理学的",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/08-waike-huli-xue",
-      "textbookChapter": 2,
-      "title": "外科护理工作模式与团队协作",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20222,
-      "textbookExcerpt": "--- ## 2.1 外科护理工作模式与流程 ### 2.1.1 工作模式的主要类型类别 工作模式的主要类型类别（只写类别） 【学习目标】学完本章，应当能够： ",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/08-waike-huli-xue",
-      "textbookChapter": 4,
-      "title": "外科护理评估与记录",
-      "nearestCourseChapter": "03-pinggu-jishu",
-      "nearestHits": 40,
-      "textbookChars": 20648,
-      "textbookExcerpt": "--- ## 4.1 外科护理评估的内容与维度 ### 4.1.1 评估内容与维度类别 评估内容与维度类别（只写类别） 【学习目标】一、说出外科护理评估的概念、",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 40 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/08-waike-huli-xue",
-      "textbookChapter": 5,
-      "title": "外科常用护理技术与安全",
-      "nearestCourseChapter": "10-guke",
-      "nearestHits": 7,
-      "textbookChars": 20338,
-      "textbookExcerpt": "--- ## 5.1 外科常用体位与转运技术 ### 5.1.1 体位安置的照护类别与要求 体位安置的照护类别与要求（只写类别） 【学习目标】 一、说出外科常用",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/08-waike-huli-xue",
-      "textbookChapter": 6,
-      "title": "外科感染防控与无菌技术",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20026,
-      "textbookExcerpt": "--- ## 6.1 外科感染防控的基本原则 ### 6.1.1 感染防控的原则类别 感染防控的原则类别（只写原则与类别要求） 【学习目标】 一、说明外科感染防",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/08-waike-huli-xue",
-      "textbookChapter": 7,
-      "title": "外科液体治疗与管路护理",
-      "nearestCourseChapter": "04-ganran-yeti",
-      "nearestHits": 1,
-      "textbookChars": 19888,
-      "textbookExcerpt": "--- ## 7.1 外科液体的出入量观察 ### 7.1.1 出入量观察的要素类别 出入量观察的要素类别（只写观察与报告要求） 【学习目标】 一、能说出外科液",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/08-waike-huli-xue",
-      "textbookChapter": 15,
-      "title": "手术室护理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 19931,
-      "textbookExcerpt": "--- ## 15.1 手术室工作流程与职责 ### 15.1.1 手术室工作流程环节类别 手术室工作流程环节类别（只写护理配合与观察要求，操作由具备资质人员实",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/08-waike-huli-xue",
-      "textbookChapter": 16,
-      "title": "麻醉护理与复苏期护理",
-      "nearestCourseChapter": "12-shoushushi-mazui",
-      "nearestHits": 2,
-      "textbookChars": 20444,
-      "textbookExcerpt": "--- ## 16.1 麻醉护理配合要点类别 ### 16.1.1 麻醉前准备与核查配合要求 麻醉前准备与核查配合要求（只写护理配合与观察要求，操作由具备资质人",
-      "verdict": "待核",
-      "reason": "仅 2 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/08-waike-huli-xue",
-      "textbookChapter": 17,
-      "title": "外科护理质量与风险管理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 19911,
-      "textbookExcerpt": "--- ## 17.1 外科护理质量评价维度与口径 ### 17.1.1 质量评价维度类别 质量评价维度类别（只写类别） 【学习目标】 一、能说出外科护理质量评",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/08-waike-huli-xue",
-      "textbookChapter": 18,
-      "title": "外科护理学与 tcmP 平台",
-      "nearestCourseChapter": "13-zhiliang-pingtai",
-      "nearestHits": 2,
-      "textbookChars": 19258,
-      "textbookExcerpt": "--- ## 18.1 外科护理知识组织与单元库 ### 18.1.1 知识组织的层级与单元库类别 知识组织的层级与单元库类别（只写类别） 【学习目标】 一、说",
-      "verdict": "待核",
-      "reason": "仅 2 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/09-fuchanke-huli-xue",
-      "textbookChapter": 1,
-      "title": "妇产科护理学概述",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 21756,
-      "textbookExcerpt": "--- ## 1.1 妇产科护理学的概念与范畴 ### 1.1.1 学科概念与研究对象 学科概念与研究对象（只写要求与边界） 【学习目标】 1. 能说明妇产科护",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/09-fuchanke-huli-xue",
-      "textbookChapter": 2,
-      "title": "妇产科护理的工作模式与团队协作",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20040,
-      "textbookExcerpt": "--- ## 2.1 妇产科护理的工作模式与流程 ### 2.1.1 工作模式与门诊病房流程环节类别 工作模式与门诊病房流程环节类别（只写要求与边界） 【学习目",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/09-fuchanke-huli-xue",
-      "textbookChapter": 17,
-      "title": "妇产科护理质量与风险管理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 19748,
-      "textbookExcerpt": "--- ## 17.1 护理质量管理的维度与口径 ### 17.1.1 质量维度与评价口径要求 质量维度与评价口径要求（只写要求与边界） 【学习目标】 1. 说",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/09-fuchanke-huli-xue",
-      "textbookChapter": 18,
-      "title": "妇产科护理学与 tcmP 平台",
-      "nearestCourseChapter": "01-gaishu-moshi",
-      "nearestHits": 1,
-      "textbookChars": 19987,
-      "textbookExcerpt": "--- ## 18.1 妇产科护理知识组织与单元库 ### 18.1.1 知识组织方式与单元编码要求 知识组织方式与单元编码要求（只写要求与边界） 【学习目标】",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/10-erke-huli-xue",
-      "textbookChapter": 1,
-      "title": "儿科护理学概述",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22374,
-      "textbookExcerpt": "--- ## 1.1 儿科护理学的概念与范畴 ### 1.1.1 学科概念与研究对象 学科概念与研究对象（只写要求与边界） 【学习目标】 1. 说明儿科护理（p",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/10-erke-huli-xue",
-      "textbookChapter": 2,
-      "title": "儿科护理的工作模式与团队协作",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22303,
-      "textbookExcerpt": "--- ## 2.1 儿科护理的工作模式与流程 ### 2.1.1 门诊与病房的工作模式 门诊与病房的工作模式（只写要求与边界） 【学习目标】 1. 说出儿科护",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/10-erke-huli-xue",
-      "textbookChapter": 16,
-      "title": "儿童保护与心理社会护理",
-      "nearestCourseChapter": "15-baohu-zhiliang",
-      "nearestHits": 2,
-      "textbookChars": 22207,
-      "textbookExcerpt": "--- ## 16.1 儿童保护信号的识别类别 ### 16.1.1 身体与行为信号的识别类别 身体与行为信号的识别类别（只写要求与边界） 【学习目标】 1. ",
-      "verdict": "待核",
-      "reason": "仅 2 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/10-erke-huli-xue",
-      "textbookChapter": 17,
-      "title": "儿科护理质量与风险管理",
-      "nearestCourseChapter": "15-baohu-zhiliang",
-      "nearestHits": 1,
-      "textbookChars": 22064,
-      "textbookExcerpt": "--- ## 17.1 质量管理的维度与口径 ### 17.1.1 质量维度与评价口径要求 质量维度与评价口径要求（只写要求与边界） 【学习目标】 1. 复述儿",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/10-erke-huli-xue",
-      "textbookChapter": 18,
-      "title": "儿科护理学与 tcmP 平台",
-      "nearestCourseChapter": "01-gaishu-moshi",
-      "nearestHits": 1,
-      "textbookChars": 20722,
-      "textbookExcerpt": "--- ## 18.1 儿科护理知识组织与单元库 ### 18.1.1 知识组织方式与单元编码要求 知识组织方式与单元编码要求（只写要求与边界） 【学习目标】 ",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 1,
-      "title": "社区护理学概述",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 23158,
-      "textbookExcerpt": "--- ## 1.1 社区护理学的概念与范畴 ### 1.1.1 学科概念与研究对象 学科概念与研究对象（只写要求与边界） 【学习目标】 1. 说出社区护理（c",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 2,
-      "title": "社区护理的工作模式与团队协作",
-      "nearestCourseChapter": "01-duixiang-moshi",
-      "nearestHits": 1,
-      "textbookChars": 23091,
-      "textbookExcerpt": "--- ## 2.1 社区护理的工作模式与服务流程 ### 2.1.1 工作模式与组织形式类别 工作模式与组织形式类别（只写要求与边界） 【学习目标】 1. 说",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 3,
-      "title": "社区护理评估与健康档案",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20962,
-      "textbookExcerpt": "--- ## 3.1 社区与家庭评估的内容与维度 ### 3.1.1 社区评估的内容与维度类别 社区评估的内容与维度类别（只写要求与边界） 【学习目标】 1. ",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 4,
-      "title": "社区健康教育与健康促进",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22309,
-      "textbookExcerpt": "--- ## 4.1 健康教育的内容与形式类别 ### 4.1.1 健康教育内容类别 健康教育内容类别（只写要求与边界） 【学习目标】 1. 理解社区健康教育的",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 5,
-      "title": "社区预防保健与免疫规划服务",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22385,
-      "textbookExcerpt": "--- ## 5.1 预防接种的社区组织与配合要求 ### 5.1.1 社区预防接种的组织与配合要求类别 社区预防接种的组织与配合要求类别（只写要求与边界） 【",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 7,
-      "title": "社区老年人的护理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 21786,
-      "textbookExcerpt": "--- ## 7.1 老年健康评估的配合要点类别 ### 7.1.1 老年综合健康评估的配合要点类别 老年综合健康评估的配合要点类别（只写要求与边界） 【学习目",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 8,
-      "title": "社区母婴与儿童青少年护理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 21167,
-      "textbookExcerpt": "--- ## 8.1 孕产妇社区保健指导类别 ### 8.1.1 孕期保健指导类别 孕期保健指导类别（只写要求与边界） 【学习目标】 1. 说出社区孕期保健指导",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 9,
-      "title": "社区精神卫生与心理护理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 21171,
-      "textbookExcerpt": "--- ## 9.1 心理社会问题的识别与支持要求 ### 9.1.1 常见心理社会问题的识别要点类别 常见心理社会问题的识别要点类别（只写要求与边界） 【学习",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 10,
-      "title": "社区康复与残疾人护理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22254,
-      "textbookExcerpt": "--- ## 10.1 康复照护要点类别 ### 10.1.1 社区康复照护要点类别 社区康复照护要点类别（只写要求与边界） 【学习目标】 1. 说明社区康复（",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 11,
-      "title": "社区传染病防控与突发公共卫生事件应对",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22117,
-      "textbookExcerpt": "--- ## 11.1 传染病防控的社区要求类别 ### 11.1.1 社区防控的组织与配合要求类别 社区防控的组织与配合要求类别（只写要求与边界） 【学习目标",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 12,
-      "title": "社区急救与家庭安全",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22165,
-      "textbookExcerpt": "--- ## 12.1 常见急症的识别与呼救要求 ### 12.1.1 家庭与社区常见急症的识别要点类别 家庭与社区常见急症的识别要点类别（只写要求与边界） 【",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 13,
-      "title": "社区安宁疗护与临终关怀",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22911,
-      "textbookExcerpt": "--- ## 13.1 症状观察与舒适照护类别 ### 13.1.1 症状观察要点类别 症状观察要点类别（只写要求与边界） 【学习目标】 1. 说出社区安宁疗护",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 14,
-      "title": "社区护理中的家庭访视与居家照护",
-      "nearestCourseChapter": "05-laonian-zhaohu",
-      "nearestHits": 3,
-      "textbookChars": 22928,
-      "textbookExcerpt": "--- ## 14.1 访视准备与告知同意要求 ### 14.1.1 访视前的准备与信息核对要求 访视前的准备与信息核对要求（只写要求与边界） 【学习目标】 1",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 15,
-      "title": "社区重点人群与社会支持",
-      "nearestCourseChapter": "03-manxing-guanli",
-      "nearestHits": 1,
-      "textbookChars": 22784,
-      "textbookExcerpt": "--- ## 15.1 重点人群健康服务的公平可及要求 ### 15.1.1 健康服务公平可及要求类别 健康服务公平可及要求类别（只写要求与边界） 【学习目标】",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 16,
-      "title": "社区护理质量与风险管理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 21754,
-      "textbookExcerpt": "--- ## 16.1 质量维度与评价口径要求 ### 16.1.1 质量维度与评价口径要求 质量维度与评价口径要求（只写要求与边界） 【学习目标】 1. 说出",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 17,
-      "title": "社区护理信息化与智慧社区健康服务",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22410,
-      "textbookExcerpt": "--- ## 17.1 健康档案信息化管理要求 ### 17.1.1 健康档案信息化的管理要求 健康档案信息化的管理要求（只写要求与边界） 【学习目标】 1. ",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/11-shequ-huli-xue",
-      "textbookChapter": 18,
-      "title": "社区护理学与 tcmP 平台",
-      "nearestCourseChapter": "01-duixiang-moshi",
-      "nearestHits": 1,
-      "textbookChars": 20682,
-      "textbookExcerpt": "--- ## 18.1 社区护理知识组织与单元库 ### 18.1.1 知识组织方式与单元编码要求 知识组织方式与单元编码要求（只写要求与边界） 【学习目标】 ",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/19-huli-renwen-goutong",
-      "textbookChapter": 7,
-      "title": "团队沟通与协作",
-      "nearestCourseChapter": "07-tuandui-goutong",
-      "nearestHits": 7,
-      "textbookChars": 23726,
-      "textbookExcerpt": "--- ## 7.1 团队沟通的渠道类别 ### 7.1.1 正式渠道类别 正式渠道类别（只写要求类别与原则与关系，不作道德评判与人格评价） 【学习目标】 1.",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/19-huli-renwen-goutong",
-      "textbookChapter": 9,
-      "title": "人际关系的类别与调节",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 23238,
-      "textbookExcerpt": "--- ## 9.1 护患关系类别的特点 ### 9.1.1 关系性质类别 关系性质类别（只写要求类别与原则与关系，不作道德评判与人格评价） 【学习目标】 1.",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/19-huli-renwen-goutong",
-      "textbookChapter": 10,
-      "title": "同理心与情感支持",
-      "nearestCourseChapter": "09-tongli-zhichi",
-      "nearestHits": 6,
-      "textbookChars": 23303,
-      "textbookExcerpt": "--- ## 10.1 同理心的认识类别 ### 10.1.1 同理心的内涵类别 同理心的内涵类别（只写要求类别与原则与关系，不作道德评判与人格评价） 【学习目",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/19-huli-renwen-goutong",
-      "textbookChapter": 12,
-      "title": "心理社会支持的要求",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 22878,
-      "textbookExcerpt": "--- ## 12.1 心理社会需求类别的识别 ### 12.1.1 情绪需求类别 情绪需求类别（只写要求类别与原则与关系，不作道德评判与人格评价） 【学习目标",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/19-huli-renwen-goutong",
-      "textbookChapter": 13,
-      "title": "伦理与法律的修养要求",
-      "nearestCourseChapter": "11-lunli-juece",
-      "nearestHits": 19,
-      "textbookChars": 23341,
-      "textbookExcerpt": "--- ## 13.1 伦理原则的类别认识 ### 13.1.1 尊重原则类别 尊重原则类别（只写要求类别与原则与关系，不作道德评判与人格评价） 【学习目标】 ",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 19 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/19-huli-renwen-goutong",
-      "textbookChapter": 14,
-      "title": "道德困境与人文决策",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 23001,
-      "textbookExcerpt": "--- ## 14.1 道德困境的类别认识 ### 14.1.1 价值冲突类别 价值冲突类别（只写要求类别与原则与关系，不作道德评判与人格评价） 【学习目标】学",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/19-huli-renwen-goutong",
-      "textbookChapter": 17,
-      "title": "人文修养与护理实践的质量",
-      "nearestCourseChapter": "01-gaishu",
-      "nearestHits": 5,
-      "textbookChars": 23169,
-      "textbookExcerpt": "--- ## 17.1 人文与质量的关系类别 ### 17.1.1 人文与质量的关系表述 人文与质量的关系表述（只写要求类别与原则与关系，不作道德评判与人格评价",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 5 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/19-huli-renwen-goutong",
-      "textbookChapter": 18,
-      "title": "护理人文修养与沟通与 tcmP 平台",
-      "nearestCourseChapter": "05-huhuan-goutong",
-      "nearestHits": 18,
-      "textbookChars": 23429,
-      "textbookExcerpt": "--- ## 18.1 知识组织与单元库 ### 18.1.1 护理人文单元的编码与结构 护理人文单元的编码与结构（只写要求类别与原则与关系，不作道德评判与人格",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 18 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/01-yixue-tongjixue",

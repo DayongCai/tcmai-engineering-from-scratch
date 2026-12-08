@@ -2145,14 +2145,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/01-wenbing-fanwei/outputs/prompt-wenbing-fanwei.md",
                   "title": "温病不是「另一类伤寒」，是一套换了入口的病 · 提示词",
                   "description": null,
-                  "chars": 1072
+                  "chars": 1073
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/01-wenbing-fanwei/outputs/skill-wenbing-fanwei.md",
                   "title": "温病不是「另一类伤寒」，是一套换了入口的病",
                   "description": "温病不是「另一类伤寒」，是一套换了入口的病——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 966
+                  "chars": 967
                 }
               ]
             },
@@ -2165,14 +2165,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/02-weiqi-yingxue/outputs/prompt-weiqi-yingxue.md",
                   "title": "卫气营血不是四个格子，是一条四级的治法阶梯 · 提示词",
                   "description": null,
-                  "chars": 1162
+                  "chars": 1163
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/02-weiqi-yingxue/outputs/skill-weiqi-yingxue.md",
                   "title": "卫气营血不是四个格子，是一条四级的治法阶梯",
                   "description": "卫气营血不是四个格子，是一条四级的治法阶梯——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 1055
+                  "chars": 1056
                 }
               ]
             },
@@ -2185,14 +2185,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/03-sanjiao-bianzheng/outputs/prompt-sanjiao-bianzheng.md",
                   "title": "三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝 · 提示词",
                   "description": null,
-                  "chars": 1084
+                  "chars": 1085
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/03-sanjiao-bianzheng/outputs/skill-sanjiao-bianzheng.md",
                   "title": "三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝",
                   "description": "三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 975
+                  "chars": 976
                 }
               ]
             },
@@ -2205,14 +2205,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/04-fengwen-chunwen/outputs/prompt-fengwen-chunwen.md",
                   "title": "「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证 · 提示词",
                   "description": null,
-                  "chars": 1125
+                  "chars": 1129
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/04-fengwen-chunwen/outputs/skill-fengwen-chunwen.md",
                   "title": "「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证",
                   "description": "「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 1010
+                  "chars": 1014
                 }
               ]
             },
@@ -2225,14 +2225,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/05-shuwen-shiwen/outputs/prompt-shuwen-shiwen.md",
                   "title": "暑温与湿温：不是两种病，是「暑兼湿热」的两端 · 提示词",
                   "description": null,
-                  "chars": 1130
+                  "chars": 1134
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/05-shuwen-shiwen/outputs/skill-shuwen-shiwen.md",
                   "title": "暑温与湿温：不是两种病，是「暑兼湿热」的两端",
                   "description": "暑温与湿温：不是两种病，是「暑兼湿热」的两端——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 1022
+                  "chars": 1026
                 }
               ]
             },
@@ -2245,14 +2245,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/06-qiuzzao-fushu/outputs/prompt-qiuzzao-fushu.md",
                   "title": "凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论 · 提示词",
                   "description": null,
-                  "chars": 1021
+                  "chars": 1023
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/06-qiuzzao-fushu/outputs/skill-qiuzzao-fushu.md",
                   "title": "凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论",
                   "description": "凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 907
+                  "chars": 909
                 }
               ]
             },
@@ -2265,14 +2265,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/07-wenbing-shezhen/outputs/prompt-wenbing-shezhen.md",
                   "title": "温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度 · 提示词",
                   "description": null,
-                  "chars": 946
+                  "chars": 947
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/07-wenbing-shezhen/outputs/skill-wenbing-shezhen.md",
                   "title": "温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度",
                   "description": "温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 831
+                  "chars": 832
                 }
               ]
             },
@@ -2285,14 +2285,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/08-qingre-yangyin/outputs/prompt-qingre-yangyin.md",
                   "title": "治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例 · 提示词",
                   "description": null,
-                  "chars": 998
+                  "chars": 999
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/08-qingre-yangyin/outputs/skill-qingre-yangyin.md",
                   "title": "治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例",
                   "description": "治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 886
+                  "chars": 887
                 }
               ]
             },
@@ -2305,14 +2305,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/09-tiaobian-fangji/outputs/prompt-tiaobian-fangji.md",
                   "title": "温病书里用得最多的不是清热药，是人参：34 方 / 19.1% · 提示词",
                   "description": null,
-                  "chars": 1006
+                  "chars": 1007
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/09-tiaobian-fangji/outputs/skill-tiaobian-fangji.md",
                   "title": "温病书里用得最多的不是清热药，是人参：34 方 / 19.1%",
                   "description": "温病书里用得最多的不是清热药，是人参：34 方 / 19.1%——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 894
+                  "chars": 895
                 }
               ]
             },
@@ -2325,14 +2325,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/10-yibing-gongwei/outputs/prompt-yibing-gongwei.md",
                   "title": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型 · 提示词",
                   "description": null,
-                  "chars": 1092
+                  "chars": 1094
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/10-yibing-gongwei/outputs/skill-yibing-gongwei.md",
                   "title": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型",
                   "description": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
-                  "chars": 975
+                  "chars": 977
                 }
               ]
             }
@@ -57485,7 +57485,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1072
+      "chars": 1073
     },
     {
       "dept": "中医系",
@@ -57500,7 +57500,7 @@
       "name": "wenbing-fanwei",
       "description": "温病不是「另一类伤寒」，是一套换了入口的病——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 966
+      "chars": 967
     },
     {
       "dept": "中医系",
@@ -57515,7 +57515,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1162
+      "chars": 1163
     },
     {
       "dept": "中医系",
@@ -57530,7 +57530,7 @@
       "name": "weiqi-yingxue",
       "description": "卫气营血不是四个格子，是一条四级的治法阶梯——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1055
+      "chars": 1056
     },
     {
       "dept": "中医系",
@@ -57545,7 +57545,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1084
+      "chars": 1085
     },
     {
       "dept": "中医系",
@@ -57560,7 +57560,7 @@
       "name": "sanjiao-bianzheng",
       "description": "三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 975
+      "chars": 976
     },
     {
       "dept": "中医系",
@@ -57575,7 +57575,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1125
+      "chars": 1129
     },
     {
       "dept": "中医系",
@@ -57590,7 +57590,7 @@
       "name": "fengwen-chunwen",
       "description": "「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1010
+      "chars": 1014
     },
     {
       "dept": "中医系",
@@ -57605,7 +57605,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1130
+      "chars": 1134
     },
     {
       "dept": "中医系",
@@ -57620,7 +57620,7 @@
       "name": "shuwen-shiwen",
       "description": "暑温与湿温：不是两种病，是「暑兼湿热」的两端——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1022
+      "chars": 1026
     },
     {
       "dept": "中医系",
@@ -57635,7 +57635,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1021
+      "chars": 1023
     },
     {
       "dept": "中医系",
@@ -57650,7 +57650,7 @@
       "name": "qiuzzao-fushu",
       "description": "凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 907
+      "chars": 909
     },
     {
       "dept": "中医系",
@@ -57665,7 +57665,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 946
+      "chars": 947
     },
     {
       "dept": "中医系",
@@ -57680,7 +57680,7 @@
       "name": "wenbing-shezhen",
       "description": "温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 831
+      "chars": 832
     },
     {
       "dept": "中医系",
@@ -57695,7 +57695,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 998
+      "chars": 999
     },
     {
       "dept": "中医系",
@@ -57710,7 +57710,7 @@
       "name": "qingre-yangyin",
       "description": "治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 886
+      "chars": 887
     },
     {
       "dept": "中医系",
@@ -57725,7 +57725,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1006
+      "chars": 1007
     },
     {
       "dept": "中医系",
@@ -57740,7 +57740,7 @@
       "name": "tiaobian-fangji",
       "description": "温病书里用得最多的不是清热药，是人参：34 方 / 19.1%——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 894
+      "chars": 895
     },
     {
       "dept": "中医系",
@@ -57755,7 +57755,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1092
+      "chars": 1094
     },
     {
       "dept": "中医系",
@@ -57770,7 +57770,7 @@
       "name": "yibing-gongwei",
       "description": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 975
+      "chars": 977
     },
     {
       "dept": "中医系",

@@ -10,105 +10,123 @@
   "chapters": [
     {
       "chapter": "01-wenbing-fanwei",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3551,
-      "citation": "",
-      "sourceType": ""
+      "chars": 3571,
+      "citation": "教材·第2章（按本章内容与教材章题对应）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "02-weiqi-yingxue",
-      "textbookChapters": [],
-      "outOfRange": [],
-      "noTextbookCounterpart": false,
-      "chars": 3797,
-      "citation": "",
-      "sourceType": ""
-    },
-    {
-      "chapter": "03-sanjiao-bianzheng",
-      "textbookChapters": [],
-      "outOfRange": [],
-      "noTextbookCounterpart": false,
-      "chars": 3979,
-      "citation": "",
-      "sourceType": ""
-    },
-    {
-      "chapter": "04-fengwen-chunwen",
       "textbookChapters": [
         4
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3496,
-      "citation": "教材·第4章（章级对应：本章正文逐条引自该章）",
+      "chars": 3817,
+      "citation": "教材·第4章（按本章内容与教材章题对应）",
+      "sourceType": "chapter-header"
+    },
+    {
+      "chapter": "03-sanjiao-bianzheng",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 3999,
+      "citation": "教材·第4章（按本章内容与教材章题对应）",
+      "sourceType": "chapter-header"
+    },
+    {
+      "chapter": "04-fengwen-chunwen",
+      "textbookChapters": [
+        3,
+        7,
+        8
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 3495,
+      "citation": "教材·第3、7、8章（新感/伏邪与病因发病，风温、春温）",
       "sourceType": "chapter-header"
     },
     {
       "chapter": "05-shuwen-shiwen",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9,
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4015,
-      "citation": "",
-      "sourceType": ""
+      "chars": 4035,
+      "citation": "教材·第9、10章（按本章内容与教材章题对应）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "06-qiuzzao-fushu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3601,
-      "citation": "",
-      "sourceType": ""
+      "chars": 3621,
+      "citation": "教材·第11章（按本章内容与教材章题对应）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "07-wenbing-shezhen",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3394,
-      "citation": "",
-      "sourceType": ""
+      "chars": 3414,
+      "citation": "教材·第5章（按本章内容与教材章题对应）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "08-qingre-yangyin",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3907,
-      "citation": "",
-      "sourceType": ""
+      "chars": 3927,
+      "citation": "教材·第6章（按本章内容与教材章题对应）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "09-tiaobian-fangji",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3313,
-      "citation": "",
-      "sourceType": ""
+      "chars": 3333,
+      "citation": "教材·第6章（按本章内容与教材章题对应）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "10-yibing-gongwei",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3803,
-      "citation": "",
-      "sourceType": ""
+      "chars": 3823,
+      "citation": "教材·第12章（按本章内容与教材章题对应）",
+      "sourceType": "chapter-header"
     }
   ],
   "coverage": {
     "coveredTextbookChapters": [
-      4
-    ],
-    "uncoveredTextbookChapters": [
-      1,
       2,
       3,
+      4,
       5,
       6,
       7,
@@ -118,17 +136,10 @@
       11,
       12
     ],
-    "unmappedCourseChapters": [
-      "01-wenbing-fanwei",
-      "02-weiqi-yingxue",
-      "03-sanjiao-bianzheng",
-      "05-shuwen-shiwen",
-      "06-qiuzzao-fushu",
-      "07-wenbing-shezhen",
-      "08-qingre-yangyin",
-      "09-tiaobian-fangji",
-      "10-yibing-gongwei"
+    "uncoveredTextbookChapters": [
+      1
     ],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

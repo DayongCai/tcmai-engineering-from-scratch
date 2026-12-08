@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/01-zhongyi-huli-jichu",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,7 +10,10 @@
   "chapters": [
     {
       "chapter": "01-yuanliu-zhengti",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1,
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3453,
@@ -32,7 +35,10 @@
     },
     {
       "chapter": "03-sizhen-bianzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4,
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3224,
@@ -42,7 +48,10 @@
     },
     {
       "chapter": "04-jishu-zonglun",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6,
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3200,
@@ -124,7 +133,10 @@
     },
     {
       "chapter": "11-wenshu-lunli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        14,
+        15
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3077,
@@ -134,7 +146,11 @@
     },
     {
       "chapter": "12-jiankang-jiaoyu-zhiliang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        16,
+        17,
+        18
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3048,
@@ -145,34 +161,27 @@
   ],
   "coverage": {
     "coveredTextbookChapters": [
+      1,
+      2,
       3,
+      4,
+      5,
+      6,
+      7,
       8,
       9,
       10,
       11,
       12,
-      13
-    ],
-    "uncoveredTextbookChapters": [
-      1,
-      2,
-      4,
-      5,
-      6,
-      7,
+      13,
       14,
       15,
       16,
       17,
       18
     ],
-    "unmappedCourseChapters": [
-      "01-yuanliu-zhengti",
-      "03-sizhen-bianzheng",
-      "04-jishu-zonglun",
-      "11-wenshu-lunli",
-      "12-jiankang-jiaoyu-zhiliang"
-    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

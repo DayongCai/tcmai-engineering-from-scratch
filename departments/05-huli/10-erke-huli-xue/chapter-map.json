@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/10-erke-huli-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,7 +10,10 @@
   "chapters": [
     {
       "chapter": "01-gaishu-moshi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1,
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3541,
@@ -176,7 +179,11 @@
     },
     {
       "chapter": "15-baohu-zhiliang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        16,
+        17,
+        18
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3641,
@@ -187,6 +194,8 @@
   ],
   "coverage": {
     "coveredTextbookChapters": [
+      1,
+      2,
       3,
       4,
       5,
@@ -199,19 +208,13 @@
       12,
       13,
       14,
-      15
-    ],
-    "uncoveredTextbookChapters": [
-      1,
-      2,
+      15,
       16,
       17,
       18
     ],
-    "unmappedCourseChapters": [
-      "01-gaishu-moshi",
-      "15-baohu-zhiliang"
-    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

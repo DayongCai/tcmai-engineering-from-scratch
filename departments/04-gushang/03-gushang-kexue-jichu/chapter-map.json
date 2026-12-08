@@ -10,7 +10,10 @@
   "chapters": [
     {
       "chapter": "01-jianshi-bingyin",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1,
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3325,
@@ -100,7 +103,10 @@
     },
     {
       "chapter": "09-neishang-gubing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9,
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2967,
@@ -123,25 +129,23 @@
   ],
   "coverage": {
     "coveredTextbookChapters": [
+      1,
+      2,
       3,
       4,
       5,
       7,
       8,
+      9,
+      10,
       11
     ],
     "uncoveredTextbookChapters": [
-      1,
-      2,
-      6,
-      9,
-      10
+      6
     ],
     "unmappedCourseChapters": [
-      "01-jianshi-bingyin",
       "05-guzhe-yi",
-      "06-guzhe-er",
-      "09-neishang-gubing"
+      "06-guzhe-er"
     ],
     "outOfRangeCitations": []
   }

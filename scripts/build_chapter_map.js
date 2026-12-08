@@ -59,6 +59,13 @@ const hanzi = (s) => (String(s).match(/[\u4e00-\u9fa5]/g) || []).length;
 function chapterNumbers(line) {
   const out = new Set();
   const cleaned = line.replace(/[–—~～]/g, '-');
+  // 「第3、7、8章」这种顿号列表：先整体取出，再逐段解析（否则只认第一个数字）。
+  for (const m of cleaned.matchAll(/第\s*([0-9]{1,3}(?:\s*[、,，]\s*[0-9]{1,3})*)\s*章/g)) {
+    for (const part of m[1].split(/[、,，]/)) {
+      const v = Number(String(part).trim());
+      if (v > 0) out.add(v);
+    }
+  }
   for (const m of cleaned.matchAll(/第\s*([0-9]{1,3})(?:\s*-\s*([0-9]{1,3}))?\s*章/g)) {
     const a = Number(m[1]);
     const b = m[2] ? Number(m[2]) : a;

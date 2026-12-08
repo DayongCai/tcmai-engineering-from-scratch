@@ -1,6 +1,6 @@
 {
   "subject": "04-gushang/09-guke-yingxiang-zhenduan",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,7 +10,10 @@
   "chapters": [
     {
       "chapter": "01-xulun-jishu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1,
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3137,
@@ -116,7 +119,11 @@
     },
     {
       "chapter": "10-zhongliu-ertong-jieru",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11,
+        12,
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2915,
@@ -127,6 +134,8 @@
   ],
   "coverage": {
     "coveredTextbookChapters": [
+      1,
+      2,
       3,
       4,
       5,
@@ -134,19 +143,13 @@
       7,
       8,
       9,
-      10
-    ],
-    "uncoveredTextbookChapters": [
-      1,
-      2,
+      10,
       11,
       12,
       13
     ],
-    "unmappedCourseChapters": [
-      "01-xulun-jishu",
-      "10-zhongliu-ertong-jieru"
-    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }
 }

@@ -1113,8 +1113,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 温病不是「另一类伤寒」，是一套换了入口的病 · 提示词 | — | 1072 | [`prompt-wenbing-fanwei.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/01-wenbing-fanwei/outputs/prompt-wenbing-fanwei.md) |
-| skill | 温病不是「另一类伤寒」，是一套换了入口的病 | 温病不是「另一类伤寒」，是一套换了入口的病——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 966 | [`skill-wenbing-fanwei.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/01-wenbing-fanwei/outputs/skill-wenbing-fanwei.md) |
+| prompt | 温病不是「另一类伤寒」，是一套换了入口的病 · 提示词 | — | 1073 | [`prompt-wenbing-fanwei.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/01-wenbing-fanwei/outputs/prompt-wenbing-fanwei.md) |
+| skill | 温病不是「另一类伤寒」，是一套换了入口的病 | 温病不是「另一类伤寒」，是一套换了入口的病——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 967 | [`skill-wenbing-fanwei.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/01-wenbing-fanwei/outputs/skill-wenbing-fanwei.md) |
 
 #### 第 2 章 · 卫气营血不是四个格子，是一条四级的治法阶梯
 
@@ -1122,8 +1122,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 卫气营血不是四个格子，是一条四级的治法阶梯 · 提示词 | — | 1162 | [`prompt-weiqi-yingxue.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/02-weiqi-yingxue/outputs/prompt-weiqi-yingxue.md) |
-| skill | 卫气营血不是四个格子，是一条四级的治法阶梯 | 卫气营血不是四个格子，是一条四级的治法阶梯——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 1055 | [`skill-weiqi-yingxue.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/02-weiqi-yingxue/outputs/skill-weiqi-yingxue.md) |
+| prompt | 卫气营血不是四个格子，是一条四级的治法阶梯 · 提示词 | — | 1163 | [`prompt-weiqi-yingxue.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/02-weiqi-yingxue/outputs/prompt-weiqi-yingxue.md) |
+| skill | 卫气营血不是四个格子，是一条四级的治法阶梯 | 卫气营血不是四个格子，是一条四级的治法阶梯——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 1056 | [`skill-weiqi-yingxue.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/02-weiqi-yingxue/outputs/skill-weiqi-yingxue.md) |
 
 #### 第 3 章 · 三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝
 
@@ -1131,8 +1131,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝 · 提示词 | — | 1084 | [`prompt-sanjiao-bianzheng.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/03-sanjiao-bianzheng/outputs/prompt-sanjiao-bianzheng.md) |
-| skill | 三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝 | 三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 975 | [`skill-sanjiao-bianzheng.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/03-sanjiao-bianzheng/outputs/skill-sanjiao-bianzheng.md) |
+| prompt | 三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝 · 提示词 | — | 1085 | [`prompt-sanjiao-bianzheng.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/03-sanjiao-bianzheng/outputs/prompt-sanjiao-bianzheng.md) |
+| skill | 三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝 | 三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 976 | [`skill-sanjiao-bianzheng.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/03-sanjiao-bianzheng/outputs/skill-sanjiao-bianzheng.md) |
 
 #### 第 4 章 · 「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证
 
@@ -1140,8 +1140,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证 · 提示词 | — | 1125 | [`prompt-fengwen-chunwen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/04-fengwen-chunwen/outputs/prompt-fengwen-chunwen.md) |
-| skill | 「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证 | 「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 1010 | [`skill-fengwen-chunwen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/04-fengwen-chunwen/outputs/skill-fengwen-chunwen.md) |
+| prompt | 「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证 · 提示词 | — | 1129 | [`prompt-fengwen-chunwen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/04-fengwen-chunwen/outputs/prompt-fengwen-chunwen.md) |
+| skill | 「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证 | 「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 1014 | [`skill-fengwen-chunwen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/04-fengwen-chunwen/outputs/skill-fengwen-chunwen.md) |
 
 #### 第 5 章 · 暑温与湿温：不是两种病，是「暑兼湿热」的两端
 
@@ -1149,8 +1149,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 暑温与湿温：不是两种病，是「暑兼湿热」的两端 · 提示词 | — | 1130 | [`prompt-shuwen-shiwen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/05-shuwen-shiwen/outputs/prompt-shuwen-shiwen.md) |
-| skill | 暑温与湿温：不是两种病，是「暑兼湿热」的两端 | 暑温与湿温：不是两种病，是「暑兼湿热」的两端——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 1022 | [`skill-shuwen-shiwen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/05-shuwen-shiwen/outputs/skill-shuwen-shiwen.md) |
+| prompt | 暑温与湿温：不是两种病，是「暑兼湿热」的两端 · 提示词 | — | 1134 | [`prompt-shuwen-shiwen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/05-shuwen-shiwen/outputs/prompt-shuwen-shiwen.md) |
+| skill | 暑温与湿温：不是两种病，是「暑兼湿热」的两端 | 暑温与湿温：不是两种病，是「暑兼湿热」的两端——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 1026 | [`skill-shuwen-shiwen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/05-shuwen-shiwen/outputs/skill-shuwen-shiwen.md) |
 
 #### 第 6 章 · 凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论
 
@@ -1158,8 +1158,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论 · 提示词 | — | 1021 | [`prompt-qiuzzao-fushu.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/06-qiuzzao-fushu/outputs/prompt-qiuzzao-fushu.md) |
-| skill | 凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论 | 凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 907 | [`skill-qiuzzao-fushu.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/06-qiuzzao-fushu/outputs/skill-qiuzzao-fushu.md) |
+| prompt | 凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论 · 提示词 | — | 1023 | [`prompt-qiuzzao-fushu.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/06-qiuzzao-fushu/outputs/prompt-qiuzzao-fushu.md) |
+| skill | 凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论 | 凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 909 | [`skill-qiuzzao-fushu.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/06-qiuzzao-fushu/outputs/skill-qiuzzao-fushu.md) |
 
 #### 第 7 章 · 温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度
 
@@ -1167,8 +1167,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度 · 提示词 | — | 946 | [`prompt-wenbing-shezhen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/07-wenbing-shezhen/outputs/prompt-wenbing-shezhen.md) |
-| skill | 温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度 | 温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 831 | [`skill-wenbing-shezhen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/07-wenbing-shezhen/outputs/skill-wenbing-shezhen.md) |
+| prompt | 温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度 · 提示词 | — | 947 | [`prompt-wenbing-shezhen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/07-wenbing-shezhen/outputs/prompt-wenbing-shezhen.md) |
+| skill | 温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度 | 温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 832 | [`skill-wenbing-shezhen.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/07-wenbing-shezhen/outputs/skill-wenbing-shezhen.md) |
 
 #### 第 8 章 · 治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例
 
@@ -1176,8 +1176,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例 · 提示词 | — | 998 | [`prompt-qingre-yangyin.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/08-qingre-yangyin/outputs/prompt-qingre-yangyin.md) |
-| skill | 治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例 | 治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 886 | [`skill-qingre-yangyin.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/08-qingre-yangyin/outputs/skill-qingre-yangyin.md) |
+| prompt | 治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例 · 提示词 | — | 999 | [`prompt-qingre-yangyin.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/08-qingre-yangyin/outputs/prompt-qingre-yangyin.md) |
+| skill | 治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例 | 治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 887 | [`skill-qingre-yangyin.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/08-qingre-yangyin/outputs/skill-qingre-yangyin.md) |
 
 #### 第 9 章 · 温病书里用得最多的不是清热药，是人参：34 方 / 19.1%
 
@@ -1185,8 +1185,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 温病书里用得最多的不是清热药，是人参：34 方 / 19.1% · 提示词 | — | 1006 | [`prompt-tiaobian-fangji.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/09-tiaobian-fangji/outputs/prompt-tiaobian-fangji.md) |
-| skill | 温病书里用得最多的不是清热药，是人参：34 方 / 19.1% | 温病书里用得最多的不是清热药，是人参：34 方 / 19.1%——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 894 | [`skill-tiaobian-fangji.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/09-tiaobian-fangji/outputs/skill-tiaobian-fangji.md) |
+| prompt | 温病书里用得最多的不是清热药，是人参：34 方 / 19.1% · 提示词 | — | 1007 | [`prompt-tiaobian-fangji.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/09-tiaobian-fangji/outputs/prompt-tiaobian-fangji.md) |
+| skill | 温病书里用得最多的不是清热药，是人参：34 方 / 19.1% | 温病书里用得最多的不是清热药，是人参：34 方 / 19.1%——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 895 | [`skill-tiaobian-fangji.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/09-tiaobian-fangji/outputs/skill-tiaobian-fangji.md) |
 
 #### 第 10 章 · 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型
 
@@ -1194,8 +1194,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型 · 提示词 | — | 1092 | [`prompt-yibing-gongwei.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/10-yibing-gongwei/outputs/prompt-yibing-gongwei.md) |
-| skill | 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型 | 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 975 | [`skill-yibing-gongwei.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/10-yibing-gongwei/outputs/skill-yibing-gongwei.md) |
+| prompt | 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型 · 提示词 | — | 1094 | [`prompt-yibing-gongwei.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/10-yibing-gongwei/outputs/prompt-yibing-gongwei.md) |
+| skill | 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型 | 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 977 | [`skill-yibing-gongwei.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/10-yibing-gongwei/outputs/skill-yibing-gongwei.md) |
 
 ### 中医内科学
 
