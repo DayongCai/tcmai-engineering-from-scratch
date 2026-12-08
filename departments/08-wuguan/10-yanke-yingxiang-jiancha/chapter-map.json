@@ -1,6 +1,6 @@
 {
   "subject": "08-wuguan/10-yanke-yingxiang-jiancha",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -11,17 +11,16 @@
     {
       "chapter": "01-e101",
       "textbookChapters": [
+        1,
         3,
         5
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3656,
-      "citation": "教材·第3章·3.1.1（五轮学说）；教材·第5章·5.1.2（望诊与辨内外障）",
+      "chars": 3677,
+      "citation": "教材·第3章·3.1.1（五轮学说）；教材·第5章·5.1.2（望诊与辨内外障）；另对应教材·第1章（影像在眼科的位置：从四诊到仪器）",
       "sourceType": "chapter-header",
-      "headerDrops": [
-        1
-      ]
+      "headerDrops": []
     },
     {
       "chapter": "02-e102",
@@ -122,6 +121,7 @@
   ],
   "coverage": {
     "coveredTextbookChapters": [
+      1,
       2,
       3,
       4,
@@ -130,9 +130,7 @@
       7,
       8
     ],
-    "uncoveredTextbookChapters": [
-      1
-    ],
+    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [
       {
@@ -171,13 +169,6 @@
         "citation": "教材·第11章·11.2.4（眼底病证治）；教材·第11章·11.1.1（概述与病因病机）；章级对应教材·第7章（同名章）"
       }
     ],
-    "headerDrops": [
-      {
-        "chapter": "01-e101",
-        "missing": [
-          1
-        ]
-      }
-    ]
+    "headerDrops": []
   }
 }

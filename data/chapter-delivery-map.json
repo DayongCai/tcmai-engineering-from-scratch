@@ -87759,7 +87759,7 @@
       "n": 1,
       "slug": "e101",
       "title": "第 1 章 · 仪器不是四诊的升级版，它只补了人眼进不去的那一层",
-      "hanzi": 3656,
+      "hanzi": 3677,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/code/main.js",
@@ -90405,7 +90405,7 @@
       "n": 1,
       "slug": "yanke-lunzhuan",
       "title": "第 1 章 · 眼科门诊的接诊质量，取决于问诊与器械检查的先后次序",
-      "hanzi": 3554,
+      "hanzi": 3567,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/01-yanke-lunzhuan/code/main.js",
@@ -90503,7 +90503,7 @@
       "n": 3,
       "slug": "kouqiang-neike",
       "title": "第 3 章 · 牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时",
-      "hanzi": 3655,
+      "hanzi": 3668,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/03-kouqiang-neike/code/main.js",
@@ -90699,7 +90699,7 @@
       "n": 1,
       "slug": "xuan-ti",
       "title": "第 1 章 · 选题不是挑一个病名，是把一句主诉压到可测的指标上",
-      "hanzi": 3055,
+      "hanzi": 3046,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/code/main.js",
@@ -90797,7 +90797,7 @@
       "n": 3,
       "slug": "fangfa-shixian",
       "title": "第 3 章 · 系统上线前要能回答一句：这条建议错了，谁负责",
-      "hanzi": 3614,
+      "hanzi": 3628,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/code/main.js",
@@ -105811,7 +105811,7 @@
       "n": 18,
       "slug": "pingtai-lianjie",
       "title": "第 18 章 · 视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据",
-      "hanzi": 2693,
+      "hanzi": 2701,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/code/main.js",

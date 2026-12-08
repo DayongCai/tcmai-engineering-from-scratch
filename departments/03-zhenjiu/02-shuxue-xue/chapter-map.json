@@ -130,7 +130,9 @@
     },
     {
       "chapter": "09-teding-xue",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3649,
@@ -140,7 +142,9 @@
     },
     {
       "chapter": "10-zhuzhi-guilv",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3122,
@@ -150,7 +154,14 @@
     },
     {
       "chapter": "11-weixian-shendu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3038,
@@ -161,7 +172,9 @@
     {
       "chapter": "12-dingwei-sanwei",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        19
+      ],
       "noTextbookCounterpart": false,
       "chars": 3512,
       "citation": "教材·19.4.1（经络腧穴知识图谱与三维经络）、19.4.2（仿真针刺与AI取穴辅助）",
@@ -190,12 +203,7 @@
     "uncoveredTextbookChapters": [
       1
     ],
-    "unmappedCourseChapters": [
-      "09-teding-xue",
-      "10-zhuzhi-guilv",
-      "11-weixian-shendu",
-      "12-dingwei-sanwei"
-    ],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [
       {
         "chapter": "08-jingwai-qixue",
@@ -203,6 +211,13 @@
           17
         ],
         "citation": "教材·第17章·17.1.1（头颈部奇穴）、17.2.1（躯干四肢部奇穴）"
+      },
+      {
+        "chapter": "12-dingwei-sanwei",
+        "numbers": [
+          19
+        ],
+        "citation": "教材·19.4.1（经络腧穴知识图谱与三维经络）、19.4.2（仿真针刺与AI取穴辅助）"
       }
     ],
     "headerDrops": []

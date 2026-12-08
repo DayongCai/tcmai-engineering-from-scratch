@@ -5264,8 +5264,8 @@
 | skill | 选题的标准不是「有意义」，而是能否在一个学期内被证伪 | 选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据 | 1038 | [`skill-xuan-ti.md`](../departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 · 提示词 | — | 758 | [`prompt-01-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验——按「三条判据：可复现、可对照、可接手 → 四步降维：从中医问题到实验对象 → 三种能交出去的题目形态 → 里程碑与交付物」走一遍本章判据 | 641 | [`skill-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
-| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 711 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
-| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 594 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
+| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 713 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
+| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 596 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 好选题是在证据缺口上开出的可检验问题 · 提示词 | — | 801 | [`prompt-01-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 好选题是在证据缺口上开出的可检验问题 | 好选题是在证据缺口上开出的可检验问题——按「把「想研究什么」压成四件可核的东西 → 先查缺口，再提假设 → 证据分级与定量综合：判断这个缺口值不值得填 → 运行与验证」走一遍本章判据 | 694 | [`skill-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 
@@ -7618,8 +7618,8 @@
 | skill | 选题的标准不是「有意义」，而是能否在一个学期内被证伪 | 选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据 | 1038 | [`skill-xuan-ti.md`](../departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 · 提示词 | — | 758 | [`prompt-01-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验——按「三条判据：可复现、可对照、可接手 → 四步降维：从中医问题到实验对象 → 三种能交出去的题目形态 → 里程碑与交付物」走一遍本章判据 | 641 | [`skill-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
-| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 711 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
-| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 594 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
+| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 713 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
+| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 596 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 好选题是在证据缺口上开出的可检验问题 · 提示词 | — | 801 | [`prompt-01-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 好选题是在证据缺口上开出的可检验问题 | 好选题是在证据缺口上开出的可检验问题——按「把「想研究什么」压成四件可核的东西 → 先查缺口，再提假设 → 证据分级与定量综合：判断这个缺口值不值得填 → 运行与验证」走一遍本章判据 | 694 | [`skill-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 
@@ -7640,8 +7640,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 采集工具只做四件事，多做的每一件都要从招募窗口里扣时间 · 提示词 | — | 1135 | [`prompt-03-fangfa-shixian.md`](../departments/03-zhenjiu/22-zhenjiu-biye-sheji/chapters/03-fangfa-shixian/outputs/prompt-03-fangfa-shixian.md) |
 | skill | 采集工具只做四件事，多做的每一件都要从招募窗口里扣时间 | 采集工具只做四件事，多做的每一件都要从招募窗口里扣时间——按「底本七节示范的其实是"口径"，不是"系统" → 功能清单只留四项，其余写进不做 → 字段映射与四项校验：错误在这一步拦下，不然要等到分析 → 兜底、备份与留痕：三种故障，各写一页纸」走一遍本章判据 | 1019 | [`skill-fangfa-shixian.md`](../departments/03-zhenjiu/22-zhenjiu-biye-sheji/chapters/03-fangfa-shixian/outputs/skill-fangfa-shixian.md) |
-| prompt | 系统上线前要能回答一句：这条建议错了，谁负责 · 提示词 | — | 808 | [`prompt-03-fangfa-shixian.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/prompt-03-fangfa-shixian.md) |
-| skill | 系统上线前要能回答一句：这条建议错了，谁负责 | 系统上线前要能回答一句：这条建议错了，谁负责——按「先写状态机，再写功能 → 模块清单：五个，不多不少 → 辨证引擎：结构可自动，权衡不可 → AI 的位置：三个接入点，四条禁令」走一遍本章判据 | 700 | [`skill-fangfa-shixian.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/skill-fangfa-shixian.md) |
+| prompt | 系统上线前要能回答一句：这条建议错了，谁负责 · 提示词 | — | 809 | [`prompt-03-fangfa-shixian.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/prompt-03-fangfa-shixian.md) |
+| skill | 系统上线前要能回答一句：这条建议错了，谁负责 | 系统上线前要能回答一句：这条建议错了，谁负责——按「先写状态机，再写功能 → 模块清单：五个，不多不少 → 辨证引擎：结构可自动，权衡不可 → AI 的位置：三个接入点，四条禁令」走一遍本章判据 | 701 | [`skill-fangfa-shixian.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/skill-fangfa-shixian.md) |
 
 #### 第 4 章 · 针刺盲不了全部，把盲了几层写清比宣称双盲更值钱
 
@@ -9122,8 +9122,8 @@
 | skill | 选题的标准不是「有意义」，而是能否在一个学期内被证伪 | 选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据 | 1038 | [`skill-xuan-ti.md`](../departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 · 提示词 | — | 758 | [`prompt-01-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验——按「三条判据：可复现、可对照、可接手 → 四步降维：从中医问题到实验对象 → 三种能交出去的题目形态 → 里程碑与交付物」走一遍本章判据 | 641 | [`skill-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
-| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 711 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
-| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 594 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
+| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 713 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
+| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 596 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 好选题是在证据缺口上开出的可检验问题 · 提示词 | — | 801 | [`prompt-01-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 好选题是在证据缺口上开出的可检验问题 | 好选题是在证据缺口上开出的可检验问题——按「把「想研究什么」压成四件可核的东西 → 先查缺口，再提假设 → 证据分级与定量综合：判断这个缺口值不值得填 → 运行与验证」走一遍本章判据 | 694 | [`skill-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 
@@ -12682,8 +12682,8 @@
 | skill | 选题的标准不是「有意义」，而是能否在一个学期内被证伪 | 选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据 | 1038 | [`skill-xuan-ti.md`](../departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 · 提示词 | — | 758 | [`prompt-01-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验——按「三条判据：可复现、可对照、可接手 → 四步降维：从中医问题到实验对象 → 三种能交出去的题目形态 → 里程碑与交付物」走一遍本章判据 | 641 | [`skill-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
-| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 711 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
-| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 594 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
+| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 713 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
+| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 596 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 好选题是在证据缺口上开出的可检验问题 · 提示词 | — | 801 | [`prompt-01-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 好选题是在证据缺口上开出的可检验问题 | 好选题是在证据缺口上开出的可检验问题——按「把「想研究什么」压成四件可核的东西 → 先查缺口，再提假设 → 证据分级与定量综合：判断这个缺口值不值得填 → 运行与验证」走一遍本章判据 | 694 | [`skill-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 
@@ -15524,8 +15524,8 @@
 | skill | 选题的标准不是「有意义」，而是能否在一个学期内被证伪 | 选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据 | 1038 | [`skill-xuan-ti.md`](../departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 · 提示词 | — | 758 | [`prompt-01-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验——按「三条判据：可复现、可对照、可接手 → 四步降维：从中医问题到实验对象 → 三种能交出去的题目形态 → 里程碑与交付物」走一遍本章判据 | 641 | [`skill-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
-| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 711 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
-| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 594 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
+| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 713 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
+| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 596 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 好选题是在证据缺口上开出的可检验问题 · 提示词 | — | 801 | [`prompt-01-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 好选题是在证据缺口上开出的可检验问题 | 好选题是在证据缺口上开出的可检验问题——按「把「想研究什么」压成四件可核的东西 → 先查缺口，再提假设 → 证据分级与定量综合：判断这个缺口值不值得填 → 运行与验证」走一遍本章判据 | 694 | [`skill-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 
@@ -17232,8 +17232,8 @@
 | skill | 选题的标准不是「有意义」，而是能否在一个学期内被证伪 | 选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据 | 1038 | [`skill-xuan-ti.md`](../departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 · 提示词 | — | 758 | [`prompt-01-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验——按「三条判据：可复现、可对照、可接手 → 四步降维：从中医问题到实验对象 → 三种能交出去的题目形态 → 里程碑与交付物」走一遍本章判据 | 641 | [`skill-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
-| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 711 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
-| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 594 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
+| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 713 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
+| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 596 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 好选题是在证据缺口上开出的可检验问题 · 提示词 | — | 801 | [`prompt-01-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 好选题是在证据缺口上开出的可检验问题 | 好选题是在证据缺口上开出的可检验问题——按「把「想研究什么」压成四件可核的东西 → 先查缺口，再提假设 → 证据分级与定量综合：判断这个缺口值不值得填 → 运行与验证」走一遍本章判据 | 694 | [`skill-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 
@@ -18060,8 +18060,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 仪器不是四诊的升级版，它只补了人眼进不去的那一层 · 提示词 | — | 852 | [`prompt-01-e101.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/prompt-01-e101.md) |
-| skill | 仪器不是四诊的升级版，它只补了人眼进不去的那一层 | 仪器不是四诊的升级版，它只补了人眼进不去的那一层——按「结构与功能是两类信息，不能互相折算 → 四区的可及性差得很远，只有一区必须靠窗口 → 影像能答五问，答不了六问 → 闸门是四问，不是三问」走一遍本章判据 | 736 | [`skill-e101.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/skill-e101.md) |
+| prompt | 仪器不是四诊的升级版，它只补了人眼进不去的那一层 · 提示词 | — | 854 | [`prompt-01-e101.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/prompt-01-e101.md) |
+| skill | 仪器不是四诊的升级版，它只补了人眼进不去的那一层 | 仪器不是四诊的升级版，它只补了人眼进不去的那一层——按「结构与功能是两类信息，不能互相折算 → 四区的可及性差得很远，只有一区必须靠窗口 → 影像能答五问，答不了六问 → 闸门是四问，不是三问」走一遍本章判据 | 738 | [`skill-e101.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/skill-e101.md) |
 
 #### 第 2 章 · 解剖基线不是一张数值表，是一组对应关系
 
@@ -18570,8 +18570,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 眼科门诊的接诊质量，取决于问诊与器械检查的先后次序 · 提示词 | — | 835 | [`prompt-01-yanke-lunzhuan.md`](../departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/01-yanke-lunzhuan/outputs/prompt-01-yanke-lunzhuan.md) |
-| skill | 眼科门诊的接诊质量，取决于问诊与器械检查的先后次序 | 眼科门诊的接诊质量，取决于问诊与器械检查的先后次序——按「四步接诊：问、望、器、辨 → 问诊的四组必问与两条红线 → 器械检查：把「看见」变成「可比较」 → 辨内外障：把体征落到病位深浅」走一遍本章判据 | 729 | [`skill-yanke-lunzhuan.md`](../departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/01-yanke-lunzhuan/outputs/skill-yanke-lunzhuan.md) |
+| prompt | 眼科门诊的接诊质量，取决于问诊与器械检查的先后次序 · 提示词 | — | 837 | [`prompt-01-yanke-lunzhuan.md`](../departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/01-yanke-lunzhuan/outputs/prompt-01-yanke-lunzhuan.md) |
+| skill | 眼科门诊的接诊质量，取决于问诊与器械检查的先后次序 | 眼科门诊的接诊质量，取决于问诊与器械检查的先后次序——按「四步接诊：问、望、器、辨 → 问诊的四组必问与两条红线 → 器械检查：把「看见」变成「可比较」 → 辨内外障：把体征落到病位深浅」走一遍本章判据 | 731 | [`skill-yanke-lunzhuan.md`](../departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/01-yanke-lunzhuan/outputs/skill-yanke-lunzhuan.md) |
 
 #### 第 2 章 · 耳鼻喉门诊的本事，是把局部所见换算成脏腑，再换算成一条治法
 
@@ -18588,8 +18588,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时 · 提示词 | — | 753 | [`prompt-03-kouqiang-neike.md`](../departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/03-kouqiang-neike/outputs/prompt-03-kouqiang-neike.md) |
-| skill | 牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时 | 牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时——按「牙痛的第一步不是分虚实，是分能不能治 → 火的三种来源与两条补法 → 牙宣：四个证据与一条病程线 → 门诊能做的与必须转的」走一遍本章判据 | 647 | [`skill-kouqiang-neike.md`](../departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/03-kouqiang-neike/outputs/skill-kouqiang-neike.md) |
+| prompt | 牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时 · 提示词 | — | 754 | [`prompt-03-kouqiang-neike.md`](../departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/03-kouqiang-neike/outputs/prompt-03-kouqiang-neike.md) |
+| skill | 牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时 | 牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时——按「牙痛的第一步不是分虚实，是分能不能治 → 火的三种来源与两条补法 → 牙宣：四个证据与一条病程线 → 门诊能做的与必须转的」走一遍本章判据 | 648 | [`skill-kouqiang-neike.md`](../departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/03-kouqiang-neike/outputs/skill-kouqiang-neike.md) |
 
 #### 第 4 章 · 唇部的糜烂与唇部的硬结，在门诊是两条不能混的路
 
@@ -18648,8 +18648,8 @@
 | skill | 选题的标准不是「有意义」，而是能否在一个学期内被证伪 | 选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据 | 1038 | [`skill-xuan-ti.md`](../departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 · 提示词 | — | 758 | [`prompt-01-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验——按「三条判据：可复现、可对照、可接手 → 四步降维：从中医问题到实验对象 → 三种能交出去的题目形态 → 里程碑与交付物」走一遍本章判据 | 641 | [`skill-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
-| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 711 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
-| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 594 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
+| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 713 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
+| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 596 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 好选题是在证据缺口上开出的可检验问题 · 提示词 | — | 801 | [`prompt-01-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 好选题是在证据缺口上开出的可检验问题 | 好选题是在证据缺口上开出的可检验问题——按「把「想研究什么」压成四件可核的东西 → 先查缺口，再提假设 → 证据分级与定量综合：判断这个缺口值不值得填 → 运行与验证」走一遍本章判据 | 694 | [`skill-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 
@@ -18670,8 +18670,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 采集工具只做四件事，多做的每一件都要从招募窗口里扣时间 · 提示词 | — | 1135 | [`prompt-03-fangfa-shixian.md`](../departments/03-zhenjiu/22-zhenjiu-biye-sheji/chapters/03-fangfa-shixian/outputs/prompt-03-fangfa-shixian.md) |
 | skill | 采集工具只做四件事，多做的每一件都要从招募窗口里扣时间 | 采集工具只做四件事，多做的每一件都要从招募窗口里扣时间——按「底本七节示范的其实是"口径"，不是"系统" → 功能清单只留四项，其余写进不做 → 字段映射与四项校验：错误在这一步拦下，不然要等到分析 → 兜底、备份与留痕：三种故障，各写一页纸」走一遍本章判据 | 1019 | [`skill-fangfa-shixian.md`](../departments/03-zhenjiu/22-zhenjiu-biye-sheji/chapters/03-fangfa-shixian/outputs/skill-fangfa-shixian.md) |
-| prompt | 系统上线前要能回答一句：这条建议错了，谁负责 · 提示词 | — | 808 | [`prompt-03-fangfa-shixian.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/prompt-03-fangfa-shixian.md) |
-| skill | 系统上线前要能回答一句：这条建议错了，谁负责 | 系统上线前要能回答一句：这条建议错了，谁负责——按「先写状态机，再写功能 → 模块清单：五个，不多不少 → 辨证引擎：结构可自动，权衡不可 → AI 的位置：三个接入点，四条禁令」走一遍本章判据 | 700 | [`skill-fangfa-shixian.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/skill-fangfa-shixian.md) |
+| prompt | 系统上线前要能回答一句：这条建议错了，谁负责 · 提示词 | — | 809 | [`prompt-03-fangfa-shixian.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/prompt-03-fangfa-shixian.md) |
+| skill | 系统上线前要能回答一句：这条建议错了，谁负责 | 系统上线前要能回答一句：这条建议错了，谁负责——按「先写状态机，再写功能 → 模块清单：五个，不多不少 → 辨证引擎：结构可自动，权衡不可 → AI 的位置：三个接入点，四条禁令」走一遍本章判据 | 701 | [`skill-fangfa-shixian.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/skill-fangfa-shixian.md) |
 
 #### 第 4 章 · 疗效评价的诚实度，取决于安全指标有没有和疗效指标一起报
 
@@ -19501,8 +19501,8 @@
 | skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1090 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 968 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 857 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
-| prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1013 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
-| skill | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据 | 907 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
+| prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1022 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
+| skill | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据 | 916 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 
 ### 生理学
 
@@ -21546,8 +21546,8 @@
 | skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1090 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 968 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 857 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
-| prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1013 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
-| skill | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据 | 907 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
+| prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1022 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
+| skill | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据 | 916 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 
 ### 流行病学
 
@@ -21746,8 +21746,8 @@
 | skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1090 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 968 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 857 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
-| prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1013 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
-| skill | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据 | 907 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
+| prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1022 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
+| skill | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据 | 916 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 
 ### 科研实训与实验设计
 
@@ -21829,8 +21829,8 @@
 | skill | 选题的标准不是「有意义」，而是能否在一个学期内被证伪 | 选题的标准不是「有意义」，而是能否在一个学期内被证伪——按「「有意义」是评审语，「可证伪」是设计语 → 四步收缩：从管理问题到可测量命题 → 变量类型先定，方法才有得选 → 设计的四个要素与三种常见缺陷」走一遍本章判据 | 1038 | [`skill-xuan-ti.md`](../departments/06-guanli/26-guanli-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 · 提示词 | — | 758 | [`prompt-01-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 | 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验——按「三条判据：可复现、可对照、可接手 → 四步降维：从中医问题到实验对象 → 三种能交出去的题目形态 → 里程碑与交付物」走一遍本章判据 | 641 | [`skill-xuan-ti.md`](../departments/07-zhineng/19-zhineng-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
-| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 711 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
-| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 594 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
+| prompt | 选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词 | — | 713 | [`prompt-01-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
+| skill | 选题不是挑一个病名，是把一句主诉压到可测的指标上 | 选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据 | 596 | [`skill-xuan-ti.md`](../departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 | prompt | 好选题是在证据缺口上开出的可检验问题 · 提示词 | — | 801 | [`prompt-01-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md) |
 | skill | 好选题是在证据缺口上开出的可检验问题 | 好选题是在证据缺口上开出的可检验问题——按「把「想研究什么」压成四件可核的东西 → 先查缺口，再提假设 → 证据分级与定量综合：判断这个缺口值不值得填 → 运行与验证」走一遍本章判据 | 694 | [`skill-xuan-ti.md`](../departments/09-jichu/17-jichu-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md) |
 

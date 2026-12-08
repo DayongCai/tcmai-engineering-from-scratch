@@ -379,12 +379,6 @@
       "unmapped": 0,
       "headerDrops": [
         {
-          "chapter": "06-gc-ms",
-          "missing": [
-            12
-          ]
-        },
-        {
           "chapter": "12-shuju-xin-jishu",
           "missing": [
             1
@@ -483,7 +477,7 @@
       "uncovered": [
         1
       ],
-      "unmapped": 4,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -1374,22 +1368,13 @@
     },
     {
       "subject": "08-wuguan/10-yanke-yingxiang-jiancha",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 7,
-      "uncovered": [
-        1
-      ],
+      "covered": 8,
+      "uncovered": [],
       "unmapped": 0,
-      "headerDrops": [
-        {
-          "chapter": "01-e101",
-          "missing": [
-            1
-          ]
-        }
-      ]
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/12-kouqiang-xiufu-xue",
@@ -1439,20 +1424,7 @@
       "covered": 6,
       "uncovered": [],
       "unmapped": 0,
-      "headerDrops": [
-        {
-          "chapter": "01-yanke-lunzhuan",
-          "missing": [
-            1
-          ]
-        },
-        {
-          "chapter": "03-kouqiang-neike",
-          "missing": [
-            3
-          ]
-        }
-      ]
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/17-wuguan-biye-sheji",
@@ -1462,20 +1434,7 @@
       "covered": 6,
       "uncovered": [],
       "unmapped": 0,
-      "headerDrops": [
-        {
-          "chapter": "01-xuan-ti",
-          "missing": [
-            1
-          ]
-        },
-        {
-          "chapter": "03-fangfa-shixian",
-          "missing": [
-            3
-          ]
-        }
-      ]
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/01-renti-jiepou-xue",
@@ -1609,22 +1568,13 @@
     },
     {
       "subject": "09-jichu/15-liuxingbing-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 17,
-      "uncovered": [
-        18
-      ],
+      "covered": 18,
+      "uncovered": [],
       "unmapped": 0,
-      "headerDrops": [
-        {
-          "chapter": "18-pingtai-lianjie",
-          "missing": [
-            18
-          ]
-        }
-      ]
+      "headerDrops": []
     },
     {
       "subject": "09-jichu/16-jichu-keyan-shixun",
@@ -2648,28 +2598,6 @@
       "textbookExcerpt": "--- ## 12.1 现代检查技术与中医辨证结合 ### 12.1.1 耳科检查 耳内镜与听力学检查 现代耳科检查技术的进步，为中医耳鼻喉科学辨证提供了更为客",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "08-wuguan/10-yanke-yingxiang-jiancha",
-      "textbookChapter": 1,
-      "title": "影像在眼科的位置（从四诊到仪器）",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 6112,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章只用七个概念，每个给两处出处：左侧是本课程的真源，右侧是参考教材的章目（只到章名）。不重合处以课程为准。 | 概念 | 课",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "09-jichu/15-liuxingbing-xue",
-      "textbookChapter": 18,
-      "title": "流行病学与 tcmP 平台",
-      "nearestCourseChapter": "01-xulun",
-      "nearestHits": 15,
-      "textbookChars": 20737,
-      "textbookExcerpt": "--- ## 18.1 课程知识组织与平台单元库 ### 18.1.1 四级编码与知识组织 章-节-小节-段的四级编码；每章 41 行、正文行 c4=段序+10",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 15 次，但没有一章专门讲它"
     }
   ]
 }

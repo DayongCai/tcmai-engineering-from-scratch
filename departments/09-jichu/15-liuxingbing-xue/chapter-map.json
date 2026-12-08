@@ -1,6 +1,6 @@
 {
   "subject": "09-jichu/15-liuxingbing-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -225,15 +225,17 @@
     },
     {
       "chapter": "18-pingtai-lianjie",
-      "textbookChapters": [],
-      "outOfRange": [],
-      "noTextbookCounterpart": true,
-      "chars": 2693,
-      "citation": "本章为课程侧延展（教材第 1–17 章之后），不含教材单元；方法学部分回指教材·第13章（现场质控与留痕）与第14章（口径一致、可追溯性）；另对应教材·第18章（流行病学与 tcmP 平台）",
-      "sourceType": "chapter-header",
-      "headerDrops": [
+      "textbookChapters": [
+        13,
+        14,
         18
-      ]
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 2701,
+      "citation": "教材·第18章（流行病学与 tcmP 平台：课程知识组织、数据契约与合规）；方法学部分回指教材·第13章（现场质控与留痕）、第14章（口径一致、可追溯性）；本章的平台结构与门判据取自本仓实测，属教学设定",
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {
@@ -254,20 +256,12 @@
       14,
       15,
       16,
-      17
-    ],
-    "uncoveredTextbookChapters": [
+      17,
       18
     ],
+    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
-    "headerDrops": [
-      {
-        "chapter": "18-pingtai-lianjie",
-        "missing": [
-          18
-        ]
-      }
-    ]
+    "headerDrops": []
   }
 }

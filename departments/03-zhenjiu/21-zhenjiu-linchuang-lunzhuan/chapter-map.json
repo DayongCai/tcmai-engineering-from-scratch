@@ -37,7 +37,10 @@
     },
     {
       "chapter": "03-mian-tan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2,
+        3
+      ],
       "outOfRange": [
         8
       ],
@@ -50,6 +53,7 @@
     {
       "chapter": "04-jiu-baguan",
       "textbookChapters": [
+        4,
         5
       ],
       "outOfRange": [],
@@ -75,7 +79,9 @@
     },
     {
       "chapter": "06-chuke-kaohe",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [
         14
       ],

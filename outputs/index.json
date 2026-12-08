@@ -12498,14 +12498,14 @@
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词",
                   "description": null,
-                  "chars": 711
+                  "chars": 713
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上",
                   "description": "选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据",
-                  "chars": 594
+                  "chars": 596
                 },
                 {
                   "kind": "prompt",
@@ -18275,14 +18275,14 @@
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词",
                   "description": null,
-                  "chars": 711
+                  "chars": 713
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上",
                   "description": "选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据",
-                  "chars": 594
+                  "chars": 596
                 },
                 {
                   "kind": "prompt",
@@ -18343,14 +18343,14 @@
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/prompt-03-fangfa-shixian.md",
                   "title": "系统上线前要能回答一句：这条建议错了，谁负责 · 提示词",
                   "description": null,
-                  "chars": 808
+                  "chars": 809
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/skill-fangfa-shixian.md",
                   "title": "系统上线前要能回答一句：这条建议错了，谁负责",
                   "description": "系统上线前要能回答一句：这条建议错了，谁负责——按「先写状态机，再写功能 → 模块清单：五个，不多不少 → 辨证引擎：结构可自动，权衡不可 → AI 的位置：三个接入点，四条禁令」走一遍本章判据",
-                  "chars": 700
+                  "chars": 701
                 }
               ]
             },
@@ -22006,14 +22006,14 @@
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词",
                   "description": null,
-                  "chars": 711
+                  "chars": 713
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上",
                   "description": "选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据",
-                  "chars": 594
+                  "chars": 596
                 },
                 {
                   "kind": "prompt",
@@ -31415,14 +31415,14 @@
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词",
                   "description": null,
-                  "chars": 711
+                  "chars": 713
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上",
                   "description": "选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据",
-                  "chars": 594
+                  "chars": 596
                 },
                 {
                   "kind": "prompt",
@@ -38226,14 +38226,14 @@
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词",
                   "description": null,
-                  "chars": 711
+                  "chars": 713
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上",
                   "description": "选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据",
-                  "chars": 594
+                  "chars": 596
                 },
                 {
                   "kind": "prompt",
@@ -42657,14 +42657,14 @@
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词",
                   "description": null,
-                  "chars": 711
+                  "chars": 713
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上",
                   "description": "选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据",
-                  "chars": 594
+                  "chars": 596
                 },
                 {
                   "kind": "prompt",
@@ -44634,14 +44634,14 @@
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/prompt-01-e101.md",
                   "title": "仪器不是四诊的升级版，它只补了人眼进不去的那一层 · 提示词",
                   "description": null,
-                  "chars": 852
+                  "chars": 854
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/skill-e101.md",
                   "title": "仪器不是四诊的升级版，它只补了人眼进不去的那一层",
                   "description": "仪器不是四诊的升级版，它只补了人眼进不去的那一层——按「结构与功能是两类信息，不能互相折算 → 四区的可及性差得很远，只有一区必须靠窗口 → 影像能答五问，答不了六问 → 闸门是四问，不是三问」走一遍本章判据",
-                  "chars": 736
+                  "chars": 738
                 }
               ]
             },
@@ -45762,14 +45762,14 @@
                   "file": "departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/01-yanke-lunzhuan/outputs/prompt-01-yanke-lunzhuan.md",
                   "title": "眼科门诊的接诊质量，取决于问诊与器械检查的先后次序 · 提示词",
                   "description": null,
-                  "chars": 835
+                  "chars": 837
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/01-yanke-lunzhuan/outputs/skill-yanke-lunzhuan.md",
                   "title": "眼科门诊的接诊质量，取决于问诊与器械检查的先后次序",
                   "description": "眼科门诊的接诊质量，取决于问诊与器械检查的先后次序——按「四步接诊：问、望、器、辨 → 问诊的四组必问与两条红线 → 器械检查：把「看见」变成「可比较」 → 辨内外障：把体征落到病位深浅」走一遍本章判据",
-                  "chars": 729
+                  "chars": 731
                 }
               ]
             },
@@ -45802,14 +45802,14 @@
                   "file": "departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/03-kouqiang-neike/outputs/prompt-03-kouqiang-neike.md",
                   "title": "牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时 · 提示词",
                   "description": null,
-                  "chars": 753
+                  "chars": 754
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/03-kouqiang-neike/outputs/skill-kouqiang-neike.md",
                   "title": "牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时",
                   "description": "牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时——按「牙痛的第一步不是分虚实，是分能不能治 → 火的三种来源与两条补法 → 牙宣：四个证据与一条病程线 → 门诊能做的与必须转的」走一遍本章判据",
-                  "chars": 647
+                  "chars": 648
                 }
               ]
             },
@@ -46030,14 +46030,14 @@
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词",
                   "description": null,
-                  "chars": 711
+                  "chars": 713
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上",
                   "description": "选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据",
-                  "chars": 594
+                  "chars": 596
                 },
                 {
                   "kind": "prompt",
@@ -46098,14 +46098,14 @@
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/prompt-03-fangfa-shixian.md",
                   "title": "系统上线前要能回答一句：这条建议错了，谁负责 · 提示词",
                   "description": null,
-                  "chars": 808
+                  "chars": 809
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/03-fangfa-shixian/outputs/skill-fangfa-shixian.md",
                   "title": "系统上线前要能回答一句：这条建议错了，谁负责",
                   "description": "系统上线前要能回答一句：这条建议错了，谁负责——按「先写状态机，再写功能 → 模块清单：五个，不多不少 → 辨证引擎：结构可自动，权衡不可 → AI 的位置：三个接入点，四条禁令」走一遍本章判据",
-                  "chars": 700
+                  "chars": 701
                 }
               ]
             },
@@ -48411,14 +48411,14 @@
                   "file": "departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md",
                   "title": "视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据 · 提示词",
                   "description": null,
-                  "chars": 1013
+                  "chars": 1022
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md",
                   "title": "视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据",
                   "description": "视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据",
-                  "chars": 907
+                  "chars": 916
                 }
               ]
             }
@@ -53559,14 +53559,14 @@
                   "file": "departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md",
                   "title": "视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据 · 提示词",
                   "description": null,
-                  "chars": 1013
+                  "chars": 1022
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md",
                   "title": "视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据",
                   "description": "视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据",
-                  "chars": 907
+                  "chars": 916
                 }
               ]
             }
@@ -54165,14 +54165,14 @@
                   "file": "departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md",
                   "title": "视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据 · 提示词",
                   "description": null,
-                  "chars": 1013
+                  "chars": 1022
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md",
                   "title": "视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据",
                   "description": "视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据",
-                  "chars": 907
+                  "chars": 916
                 }
               ]
             }
@@ -54405,14 +54405,14 @@
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/prompt-01-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上 · 提示词",
                   "description": null,
-                  "chars": 711
+                  "chars": 713
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/01-xuan-ti/outputs/skill-xuan-ti.md",
                   "title": "选题不是挑一个病名，是把一句主诉压到可测的指标上",
                   "description": "选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据",
-                  "chars": 594
+                  "chars": 596
                 },
                 {
                   "kind": "prompt",
@@ -108415,7 +108415,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 852
+      "chars": 854
     },
     {
       "dept": "五官口腔系",
@@ -108430,7 +108430,7 @@
       "name": "e101",
       "description": "仪器不是四诊的升级版，它只补了人眼进不去的那一层——按「结构与功能是两类信息，不能互相折算 → 四区的可及性差得很远，只有一区必须靠窗口 → 影像能答五问，答不了六问 → 闸门是四问，不是三问」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 736
+      "chars": 738
     },
     {
       "dept": "五官口腔系",
@@ -110035,7 +110035,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 835
+      "chars": 837
     },
     {
       "dept": "五官口腔系",
@@ -110050,7 +110050,7 @@
       "name": "yanke-lunzhuan",
       "description": "眼科门诊的接诊质量，取决于问诊与器械检查的先后次序——按「四步接诊：问、望、器、辨 → 问诊的四组必问与两条红线 → 器械检查：把「看见」变成「可比较」 → 辨内外障：把体征落到病位深浅」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 729
+      "chars": 731
     },
     {
       "dept": "五官口腔系",
@@ -110095,7 +110095,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 753
+      "chars": 754
     },
     {
       "dept": "五官口腔系",
@@ -110110,7 +110110,7 @@
       "name": "kouqiang-neike",
       "description": "牙痛分虚实只是起点，能不能保住牙取决于转诊是否及时——按「牙痛的第一步不是分虚实，是分能不能治 → 火的三种来源与两条补法 → 牙宣：四个证据与一条病程线 → 门诊能做的与必须转的」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 647
+      "chars": 648
     },
     {
       "dept": "五官口腔系",
@@ -110215,7 +110215,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 711
+      "chars": 713
     },
     {
       "dept": "五官口腔系",
@@ -110230,7 +110230,7 @@
       "name": "xuan-ti",
       "description": "选题不是挑一个病名，是把一句主诉压到可测的指标上——按「四步压缩：从一句话到一个可验证命题 → 从诊法文本里捞指标 → 三种规格：描述、关联、干预 → 可行性：三关」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 594
+      "chars": 596
     },
     {
       "dept": "五官口腔系",
@@ -110275,7 +110275,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 808
+      "chars": 809
     },
     {
       "dept": "五官口腔系",
@@ -110290,7 +110290,7 @@
       "name": "fangfa-shixian",
       "description": "系统上线前要能回答一句：这条建议错了，谁负责——按「先写状态机，再写功能 → 模块清单：五个，不多不少 → 辨证引擎：结构可自动，权衡不可 → AI 的位置：三个接入点，四条禁令」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 700
+      "chars": 701
     },
     {
       "dept": "五官口腔系",
@@ -119455,7 +119455,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1013
+      "chars": 1022
     },
     {
       "dept": "基础医学院",
@@ -119470,7 +119470,7 @@
       "name": "pingtai-lianjie",
       "description": "视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 907
+      "chars": 916
     },
     {
       "dept": "基础医学院",

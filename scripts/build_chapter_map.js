@@ -81,6 +81,14 @@ function chapterNumbers(line) {
     const b = m[2] ? Number(m[2]) : a;
     for (let i = a; i <= b && i - a < 60; i += 1) out.add(i);
   }
+  // 只写节号不写章号（如「12.1.2（UPLC/Q-TOF-MS）」）时，按节号首段推章号。
+  // 例：中药分析 06-gc-ms 引「12.1.2」，旧解析器读不到 12，被判「出处行漏写第12章」。
+  if (/第|教材/.test(cleaned)) {
+    for (const m of cleaned.matchAll(/(?:^|[^0-9.])([0-9]{1,3})\.[0-9]{1,2}(?:\.[0-9]{1,2})?/g)) {
+      const v = Number(m[1]);
+      if (v > 0) out.add(v);
+    }
+  }
   for (const m of cleaned.matchAll(/([0-9]{1,3})\.([0-9]{1,2})\s*-\s*([0-9]{1,3})\.([0-9]{1,2})/g)) {
     const a = Number(m[1]);
     const b = Number(m[3]);
