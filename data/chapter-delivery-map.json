@@ -65287,7 +65287,7 @@
       "n": 5,
       "slug": "i5",
       "title": "第 5 章 · 技术与资源检索：检索能力决定你能看见多少证据",
-      "hanzi": 3367,
+      "hanzi": 3858,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/code/main.js",
@@ -65336,7 +65336,7 @@
       "n": 6,
       "slug": "i6",
       "title": "第 6 章 · 统计分析与病案：首页是一张会被结算和评审同时读的表",
-      "hanzi": 3529,
+      "hanzi": 3540,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/code/main.js",
@@ -65385,7 +65385,7 @@
       "n": 7,
       "slug": "i7",
       "title": "第 7 章 · 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音",
-      "hanzi": 3398,
+      "hanzi": 3406,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/code/main.js",
@@ -65434,7 +65434,7 @@
       "n": 8,
       "slug": "i8",
       "title": "第 8 章 · 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在",
-      "hanzi": 2829,
+      "hanzi": 3388,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/code/main.js",

@@ -13526,8 +13526,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 技术与资源检索：检索能力决定你能看见多少证据 · 提示词 | — | 905 | [`prompt-05-i5.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/prompt-05-i5.md) |
-| skill | 技术与资源检索：检索能力决定你能看见多少证据 | 技术与资源检索：检索能力决定你能看见多少证据——按「检索式的四个变量 → 查全与查准：两个可以算的数 → 院内资源：先组织，再检索 → 技术选型：先划责任边界，再谈先进」走一遍本章判据 | 783 | [`skill-i5.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/skill-i5.md) |
+| prompt | 技术与资源检索：检索能力决定你能看见多少证据 · 提示词 | — | 907 | [`prompt-05-i5.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/prompt-05-i5.md) |
+| skill | 技术与资源检索：检索能力决定你能看见多少证据 | 技术与资源检索：检索能力决定你能看见多少证据——按「检索式的四个变量 → 查全与查准：两个可以算的数 → 院内资源：先组织，再检索 → 技术选型：先划责任边界，再谈先进」走一遍本章判据 | 785 | [`skill-i5.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/skill-i5.md) |
 
 #### 第 6 章 · 统计分析与病案：首页是一张会被结算和评审同时读的表
 
@@ -13535,8 +13535,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 统计分析与病案：首页是一张会被结算和评审同时读的表 · 提示词 | — | 997 | [`prompt-06-i6.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/prompt-06-i6.md) |
-| skill | 统计分析与病案：首页是一张会被结算和评审同时读的表 | 统计分析与病案：首页是一张会被结算和评审同时读的表——按「一张首页，三种读法 → 主要诊断：三条规则与三个反例 → DRG 入组：要素、失败类型与可查的证据 → 统计指标：分母定义决定结论」走一遍本章判据 | 872 | [`skill-i6.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/skill-i6.md) |
+| prompt | 统计分析与病案：首页是一张会被结算和评审同时读的表 · 提示词 | — | 1000 | [`prompt-06-i6.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/prompt-06-i6.md) |
+| skill | 统计分析与病案：首页是一张会被结算和评审同时读的表 | 统计分析与病案：首页是一张会被结算和评审同时读的表——按「一张首页，三种读法 → 主要诊断：三条规则与三个反例 → DRG 入组：要素、失败类型与可查的证据 → 统计指标：分母定义决定结论」走一遍本章判据 | 875 | [`skill-i6.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/skill-i6.md) |
 
 #### 第 7 章 · 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音
 
@@ -13544,8 +13544,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 · 提示词 | — | 1026 | [`prompt-07-i7.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/prompt-07-i7.md) |
-| skill | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音——按「项目输在立项，不在上线 → 需求规格：把形容词换成可执行的句子 → 采购与合同：五条必须写进去的条款 → CDS 的五个接入点」走一遍本章判据 | 897 | [`skill-i7.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/skill-i7.md) |
+| prompt | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 · 提示词 | — | 1029 | [`prompt-07-i7.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/prompt-07-i7.md) |
+| skill | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音——按「项目输在立项，不在上线 → 需求规格：把形容词换成可执行的句子 → 采购与合同：五条必须写进去的条款 → CDS 的五个接入点」走一遍本章判据 | 900 | [`skill-i7.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/skill-i7.md) |
 
 #### 第 8 章 · 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在
 
@@ -13553,8 +13553,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 · 提示词 | — | 961 | [`prompt-08-i8.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/prompt-08-i8.md) |
-| skill | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在——按「规划的四步，第一步最容易糊弄 → 互联互通：四级台阶与「点对点之债」 → 中医信息化：个体化与标准化的张力 → 智慧医疗、智慧服务、智慧管理：三条线不要混」走一遍本章判据 | 833 | [`skill-i8.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/skill-i8.md) |
+| prompt | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 · 提示词 | — | 973 | [`prompt-08-i8.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/prompt-08-i8.md) |
+| skill | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在——按「规划的四步，第一步最容易糊弄 → 互联互通：四级台阶与「点对点之债」 → 中医信息化：个体化与标准化的张力 → 智慧医疗、智慧服务、智慧管理：三条线不要混」走一遍本章判据 | 845 | [`skill-i8.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/skill-i8.md) |
 
 ### 医院信息化与病案管理
 

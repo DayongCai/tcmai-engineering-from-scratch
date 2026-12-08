@@ -33504,14 +33504,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/prompt-05-i5.md",
                   "title": "技术与资源检索：检索能力决定你能看见多少证据 · 提示词",
                   "description": null,
-                  "chars": 905
+                  "chars": 907
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/skill-i5.md",
                   "title": "技术与资源检索：检索能力决定你能看见多少证据",
                   "description": "技术与资源检索：检索能力决定你能看见多少证据——按「检索式的四个变量 → 查全与查准：两个可以算的数 → 院内资源：先组织，再检索 → 技术选型：先划责任边界，再谈先进」走一遍本章判据",
-                  "chars": 783
+                  "chars": 785
                 }
               ]
             },
@@ -33524,14 +33524,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/prompt-06-i6.md",
                   "title": "统计分析与病案：首页是一张会被结算和评审同时读的表 · 提示词",
                   "description": null,
-                  "chars": 997
+                  "chars": 1000
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/skill-i6.md",
                   "title": "统计分析与病案：首页是一张会被结算和评审同时读的表",
                   "description": "统计分析与病案：首页是一张会被结算和评审同时读的表——按「一张首页，三种读法 → 主要诊断：三条规则与三个反例 → DRG 入组：要素、失败类型与可查的证据 → 统计指标：分母定义决定结论」走一遍本章判据",
-                  "chars": 872
+                  "chars": 875
                 }
               ]
             },
@@ -33544,14 +33544,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/prompt-07-i7.md",
                   "title": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 · 提示词",
                   "description": null,
-                  "chars": 1026
+                  "chars": 1029
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/skill-i7.md",
                   "title": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音",
                   "description": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音——按「项目输在立项，不在上线 → 需求规格：把形容词换成可执行的句子 → 采购与合同：五条必须写进去的条款 → CDS 的五个接入点」走一遍本章判据",
-                  "chars": 897
+                  "chars": 900
                 }
               ]
             },
@@ -33564,14 +33564,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/prompt-08-i8.md",
                   "title": "规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 · 提示词",
                   "description": null,
-                  "chars": 961
+                  "chars": 973
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/skill-i8.md",
                   "title": "规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在",
                   "description": "规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在——按「规划的四步，第一步最容易糊弄 → 互联互通：四级台阶与「点对点之债」 → 中医信息化：个体化与标准化的张力 → 智慧医疗、智慧服务、智慧管理：三条线不要混」走一遍本章判据",
-                  "chars": 833
+                  "chars": 845
                 }
               ]
             }
@@ -94675,7 +94675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 905
+      "chars": 907
     },
     {
       "dept": "管理系",
@@ -94690,7 +94690,7 @@
       "name": "i5",
       "description": "技术与资源检索：检索能力决定你能看见多少证据——按「检索式的四个变量 → 查全与查准：两个可以算的数 → 院内资源：先组织，再检索 → 技术选型：先划责任边界，再谈先进」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 783
+      "chars": 785
     },
     {
       "dept": "管理系",
@@ -94705,7 +94705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 997
+      "chars": 1000
     },
     {
       "dept": "管理系",
@@ -94720,7 +94720,7 @@
       "name": "i6",
       "description": "统计分析与病案：首页是一张会被结算和评审同时读的表——按「一张首页，三种读法 → 主要诊断：三条规则与三个反例 → DRG 入组：要素、失败类型与可查的证据 → 统计指标：分母定义决定结论」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 872
+      "chars": 875
     },
     {
       "dept": "管理系",
@@ -94735,7 +94735,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1026
+      "chars": 1029
     },
     {
       "dept": "管理系",
@@ -94750,7 +94750,7 @@
       "name": "i7",
       "description": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音——按「项目输在立项，不在上线 → 需求规格：把形容词换成可执行的句子 → 采购与合同：五条必须写进去的条款 → CDS 的五个接入点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 897
+      "chars": 900
     },
     {
       "dept": "管理系",
@@ -94765,7 +94765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 961
+      "chars": 973
     },
     {
       "dept": "管理系",
@@ -94780,7 +94780,7 @@
       "name": "i8",
       "description": "规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在——按「规划的四步，第一步最容易糊弄 → 互联互通：四级台阶与「点对点之债」 → 中医信息化：个体化与标准化的张力 → 智慧医疗、智慧服务、智慧管理：三条线不要混」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 833
+      "chars": 845
     },
     {
       "dept": "管理系",

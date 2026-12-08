@@ -1057,19 +1057,11 @@
     },
     {
       "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 18,
-      "covered": 11,
-      "uncovered": [
-        9,
-        11,
-        13,
-        15,
-        16,
-        17,
-        18
-      ],
+      "covered": 18,
+      "uncovered": [],
       "unmapped": 0,
       "headerDrops": []
     },
@@ -2315,83 +2307,6 @@
       "textbookExcerpt": "--- ## 18.1 课程知识组织与单元库 ### 18.1.1 知识组织与四级编码 章-节-小节-段的四级编码；正文行段序规则；知识组织的可解析性 【学习目",
       "verdict": "待核",
       "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
-      "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "textbookChapter": 9,
-      "title": "信息技术基础与新兴技术",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20747,
-      "textbookExcerpt": "--- ## 9.1 数据库与网络基础 ### 9.1.1 数据库的基本概念 关系数据模型的基本思想；主键与外键的作用 【学习目标】学完本章，读者应当能够：说明",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "textbookChapter": 11,
-      "title": "卫生统计与数据分析应用",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 21158,
-      "textbookExcerpt": "--- ## 11.1 卫生统计报表与指标 ### 11.1.1 统计报表制度 报表的种类与报送流程；数据的审核与汇总 【学习目标】学完本章，应当能够：①说明卫",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "textbookChapter": 13,
-      "title": "卫生信息项目管理",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20591,
-      "textbookExcerpt": "--- ## 13.1 项目立项与需求分析 ### 13.1.1 项目立项的基本流程 需求提出、可行性分析与立项审批 【学习目标】学完本章，应当能够：①说明卫生",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "textbookChapter": 15,
-      "title": "卫生信息化规划与建设",
-      "nearestCourseChapter": "08-i8",
-      "nearestHits": 4,
-      "textbookChars": 21260,
-      "textbookExcerpt": "--- ## 15.1 信息化规划编制 ### 15.1.1 规划的定位与依据 规划的层次；与国家与区域信息化要求的衔接 【学习目标】学完本章，应当能够：①说明",
-      "verdict": "待核",
-      "reason": "仅 4 次字面提及，证据不足"
-    },
-    {
-      "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "textbookChapter": 16,
-      "title": "中医药信息化",
-      "nearestCourseChapter": "08-i8",
-      "nearestHits": 1,
-      "textbookChars": 21215,
-      "textbookExcerpt": "--- ## 16.1 中医药信息标准 ### 16.1.1 中医药信息标准体系 标准体系的构成与分类（只写类别与方向） 【学习目标】学完本章，应当能够：①说明",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "textbookChapter": 17,
-      "title": "智慧医疗与数字健康",
-      "nearestCourseChapter": "08-i8",
-      "nearestHits": 3,
-      "textbookChars": 21448,
-      "textbookExcerpt": "--- ## 17.1 互联网与远程医疗服务 ### 17.1.1 互联网诊疗的信息管理 线上诊疗的信息流程与管理要求（引《互联网诊疗管理办法（试行）》等名称，",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
-      "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "textbookChapter": 18,
-      "title": "卫生信息管理与 tcmP 平台",
-      "nearestCourseChapter": "01-i1",
-      "nearestHits": 1,
-      "textbookChars": 20732,
-      "textbookExcerpt": "--- ## 18.1 课程知识组织与单元库 ### 18.1.1 知识组织与四级编码 章-节-小节-段四级编码；正文行 c4 = 段序 + 10 【学习目标】",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
     },
     {
       "subject": "06-guanli/26-guanli-biye-sheji",
