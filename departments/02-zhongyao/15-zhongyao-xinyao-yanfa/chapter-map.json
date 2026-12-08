@@ -1,6 +1,6 @@
 {
   "subject": "02-zhongyao/15-zhongyao-xinyao-yanfa",
-  "status": "no-textbook",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -12,9 +12,9 @@
       "chapter": "01-lujing-zhiku",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": true,
+      "noTextbookCounterpart": false,
       "chars": 3574,
-      "citation": "教材·第外源#W01,W02,W04章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao"
     },
@@ -22,9 +22,9 @@
       "chapter": "02-gacp-yaocai",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": true,
+      "noTextbookCounterpart": false,
       "chars": 3529,
-      "citation": "教材·第外源#W06,W07,W08章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao"
     },
@@ -32,9 +32,9 @@
       "chapter": "03-gmp-shengchan",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": true,
+      "noTextbookCounterpart": false,
       "chars": 3268,
-      "citation": "教材·第外源#W03,W05章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao"
     },
@@ -42,9 +42,9 @@
       "chapter": "04-zhiliang-biaozhiwu",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": true,
+      "noTextbookCounterpart": false,
       "chars": 3318,
-      "citation": "教材·第外源#Q01,Q05章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao"
     },
@@ -52,9 +52,9 @@
       "chapter": "05-wuranwu-canyu",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": true,
+      "noTextbookCounterpart": false,
       "chars": 3342,
-      "citation": "教材·第外源#Q02,Q03,Q04章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao"
     },
@@ -62,9 +62,9 @@
       "chapter": "06-shangshi-jiankong",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": true,
+      "noTextbookCounterpart": false,
       "chars": 3035,
-      "citation": "教材·第外源#S01,S02,S03,S04章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao"
     },
@@ -72,9 +72,9 @@
       "chapter": "07-zhuce-ziliao",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": true,
+      "noTextbookCounterpart": false,
       "chars": 3165,
-      "citation": "教材·第外源#W02,Q04,W05章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao"
     },
@@ -82,9 +82,9 @@
       "chapter": "08-chanye-jiaofu",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": true,
+      "noTextbookCounterpart": false,
       "chars": 3495,
-      "citation": "教材·第外源#W07,S03章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "zhongyao-xinyao"
     }
@@ -92,7 +92,16 @@
   "coverage": {
     "coveredTextbookChapters": [],
     "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [],
+    "unmappedCourseChapters": [
+      "01-lujing-zhiku",
+      "02-gacp-yaocai",
+      "03-gmp-shengchan",
+      "04-zhiliang-biaozhiwu",
+      "05-wuranwu-canyu",
+      "06-shangshi-jiankong",
+      "07-zhuce-ziliao",
+      "08-chanye-jiaofu"
+    ],
     "outOfRangeCitations": []
   }
 }

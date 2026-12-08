@@ -99,8 +99,18 @@ function buildCourse(dept, slug) {
     const doc = fs.readFileSync(docPath, 'utf8');
     let line = sourceLine(doc);
     let sourceType = line ? 'chapter-header' : '';
-    if (!line && std && std.map[c] && Array.isArray(std.map[c].srcChapters) && std.map[c].srcChapters.length) {
-      const nums = std.map[c].srcChapters.join('、');
+    // standards 的章表有两种写法：srcChapters 直接给章号，或只给 units（4.1.2 这类）——
+    // 只给 units 的按小节号前缀推章号（177 份里多数是这种，中医护理学 18 章全是）。
+    let stdNums = [];
+    if (std && std.map[c]) {
+      const e = std.map[c];
+      if (Array.isArray(e.srcChapters) && e.srcChapters.length) stdNums = e.srcChapters.map(Number);
+      else if (Array.isArray(e.units) && e.units.length) {
+        stdNums = [...new Set(e.units.map((u) => parseInt(String(u).split('.')[0], 10)).filter((x) => x > 0))];
+      }
+    }
+    if (!line && stdNums.length) {
+      const nums = stdNums.join('、');
       // 不把 standards/… 路径写进字符串：路径检查会把它当成「本课自称的 standards 目录」，造成误报。
       line = `教材·第${nums}章（chapter-map 的 srcChapters 登记）`;
       sourceType = 'standards-chapter-map';

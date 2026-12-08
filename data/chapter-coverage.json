@@ -351,12 +351,12 @@
     },
     {
       "subject": "02-zhongyao/15-zhongyao-xinyao-yanfa",
-      "status": "no-textbook",
+      "status": "partial",
       "chapters": 8,
       "total": 8,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 8
     },
     {
       "subject": "02-zhongyao/16-linchuang-zhongyaoxue",
@@ -838,21 +838,21 @@
     },
     {
       "subject": "05-huli/15-huli-yanjiu-zhengxun",
-      "status": "no-textbook",
+      "status": "partial",
       "chapters": 8,
       "total": 8,
       "covered": 0,
       "uncovered": [],
-      "unmapped": 0
+      "unmapped": 8
     },
     {
       "subject": "05-huli/16-huli-xue-daolun",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 0,
+      "covered": 18,
       "uncovered": [],
-      "unmapped": 18
+      "unmapped": 0
     },
     {
       "subject": "05-huli/17-huli-xinli-xue",
@@ -928,29 +928,12 @@
     },
     {
       "subject": "05-huli/24-zhongyi-huli-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 18,
       "total": 18,
-      "covered": 2,
-      "uncovered": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18
-      ],
-      "unmapped": 16
+      "covered": 18,
+      "uncovered": [],
+      "unmapped": 0
     },
     {
       "subject": "05-huli/25-zhongyi-linchuang-huli",
@@ -1449,17 +1432,9 @@
       "status": "partial",
       "chapters": 12,
       "total": 12,
-      "covered": 5,
-      "uncovered": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "unmapped": 0
+      "covered": 0,
+      "uncovered": [],
+      "unmapped": 12
     },
     {
       "subject": "09-jichu/04-yixue-shengwu-xue",
@@ -3134,182 +3109,6 @@
       "reason": "课程正文提到该章主题 18 次，但没有一章专门讲它"
     },
     {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 2,
-      "title": "中医护理的理论基础",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20510,
-      "textbookExcerpt": "--- ## 2.1 阴阳五行学说与护理 ### 2.1.1 阴阳学说的基本内容 阴阳概念与相互关系（只写概念） 【学习目标】学完本章，应当能够： 1. 说出阴",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 3,
-      "title": "中医护理的评估方法",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20607,
-      "textbookExcerpt": "--- ## 3.1 四诊要点与护理评估 ### 3.1.1 望诊要点 观察内容的类别（只写要点类别，不写诊断标准） 【学习目标】学完本章，应当能够：一是说明中",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 4,
-      "title": "辨体质与施护",
-      "nearestCourseChapter": "05-zhenghou-shihu",
-      "nearestHits": 12,
-      "textbookChars": 20759,
-      "textbookExcerpt": "--- ## 4.1 体质的基本认识 ### 4.1.1 体质的含义与形成 体质含义与形成因素类别（只写概念） 【学习目标】学完本章，应当能够： （1）说明体质",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 12 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 5,
-      "title": "常见证候的辨证施护",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 19316,
-      "textbookExcerpt": "--- ## 5.1 气血津液证候的施护 ### 5.1.1 气虚与血虚证候的施护 施护原则与观察要点类别（不作证候诊断结论） 【学习目标】学完本章，应能：说明",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 6,
-      "title": "内科常见病证的辨证施护",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20165,
-      "textbookExcerpt": "--- ## 6.1 肺系病证的辨证施护 ### 6.1.1 常见肺系病证的施护原则 施护原则与观察要点类别（不作诊断与治疗建议） 【学习目标】学完本章，应当能",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 7,
-      "title": "外科与妇科病证的辨证施护",
-      "nearestCourseChapter": "07-waike-fuke",
-      "nearestHits": 9,
-      "textbookChars": 20004,
-      "textbookExcerpt": "--- ## 7.1 疮疡与皮肤相关病证的施护 ### 7.1.1 疮疡类病证的施护原则 施护原则与观察要点类别（不作诊断与用药建议） 【学习目标】学完本章，应",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 9 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 8,
-      "title": "儿科与老年病证的辨证施护",
-      "nearestCourseChapter": "08-erke-laonian",
-      "nearestHits": 16,
-      "textbookChars": 20575,
-      "textbookExcerpt": "--- ## 8.1 小儿生理病理特点与施护 ### 8.1.1 小儿生理与病理特点 特点类别（只写类别） 【学习目标】学完本章，应当能够：说明小儿生理与病理特",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 16 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 9,
-      "title": "中医护理技术总论",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20295,
-      "textbookExcerpt": "--- ## 9.1 技术的分类与特点 ### 9.1.1 常用技术的分类 技术分类类别（只写类别与用途） 【学习目标】学完本章，应当能够：说明中医护理技术的概",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 11,
-      "title": "刮痧、推拿与穴位技术",
-      "nearestCourseChapter": "11-guasha-tuina",
-      "nearestHits": 34,
-      "textbookChars": 19465,
-      "textbookExcerpt": "--- ## 11.1 刮痧技术 ### 11.1.1 刮痧的分类与特点 分类与特点类别 【学习目标】学完本章，应能：说明刮痧、推拿与穴位类技术的基本分类与特点",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 34 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 12,
-      "title": "中药外治与熏洗技术",
-      "nearestCourseChapter": "09-jishu-zonglun",
-      "nearestHits": 1,
-      "textbookChars": 19945,
-      "textbookExcerpt": "--- ## 12.1 中药外治技术 ### 12.1.1 外治技术的分类 分类类别（只写类别与用途） 【学习目标】学完本章，应当能够：说明中药外治与熏洗技术的",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 13,
-      "title": "饮食与情志护理",
-      "nearestCourseChapter": "13-yinshi-qingzhi",
-      "nearestHits": 28,
-      "textbookChars": 20757,
-      "textbookExcerpt": "--- ## 13.1 饮食护理的原则 ### 13.1.1 饮食护理的基本要求 饮食护理要求与宜忌原则类别（零配方与用量） 【学习目标】学完本章，应当能够：说",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 28 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 14,
-      "title": "中医护理文书与记录",
-      "nearestCourseChapter": "14-wenshu-jilu",
-      "nearestHits": 54,
-      "textbookChars": 21691,
-      "textbookExcerpt": "--- ## 14.1 护理文书的基本要求 ### 14.1.1 文书的类型与作用 类型与作用类别（只写类别） 【学习目标】学完本章，应当能够：说明中医护理文书",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 54 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 15,
-      "title": "中医护理安全与质量",
-      "nearestCourseChapter": "15-anquan-zhiliang",
-      "nearestHits": 2,
-      "textbookChars": 20644,
-      "textbookExcerpt": "--- ## 15.1 护理风险的识别 ### 15.1.1 常见风险类型 风险类型类别（只写类别） 【学习目标】学完本章，应当能够：说明中医护理安全与质量的基",
-      "verdict": "待核",
-      "reason": "仅 2 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 16,
-      "title": "社区与居家中医护理",
-      "nearestCourseChapter": "16-shequ-jujia",
-      "nearestHits": 6,
-      "textbookChars": 21515,
-      "textbookExcerpt": "--- ## 16.1 社区中医护理的功能 ### 16.1.1 社区中医护理的定位 定位与功能类别（只写类别） 【学习目标】学完本章，应当能够： （1）说明社",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 17,
-      "title": "中医护理学与 tcmP 平台",
-      "nearestCourseChapter": "01-gaishu",
-      "nearestHits": 1,
-      "textbookChars": 20033,
-      "textbookExcerpt": "--- ## 17.1 课程知识组织与单元库 ### 17.1.1 知识组织方式 知识组织与四级编码方式（仅作教学性描述） 【学习目标】学完本章，应当能够：说明",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/24-zhongyi-huli-xue",
-      "textbookChapter": 18,
-      "title": "中医护理技术实训与考核导引",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 20240,
-      "textbookExcerpt": "--- ## 18.1 实训的组织与要求 ### 18.1.1 实训的目标与内容类别 目标与内容类别（只写类别） 【学习目标】学完本章，应当能够：说明中医护理技",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
       "subject": "06-guanli/01-yixue-tongjixue",
       "textbookChapter": 11,
       "title": "多重线性回归与logistic回归",
@@ -4221,83 +4020,6 @@
       "textbookExcerpt": "--- ## N.1 概念与出处 本章只用七个概念，每个给两处出处：左侧是本课程的真源，右侧是参考教材的章目（只到章名）。不重合处以课程为准。 | 概念 | 课",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
-      "textbookChapter": 6,
-      "title": "神经元与细胞间信息传递",
-      "nearestCourseChapter": "06-shenjingyuan-xinxi-chuandi",
-      "nearestHits": 6,
-      "textbookChars": 3827,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 形式为 `派生·第N章·X.Y`：**它不是某本书的第几章，而是本库证候层聚合出的单元编号",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
-      "textbookChapter": 7,
-      "title": "细胞核与染色质",
-      "nearestCourseChapter": "07-xibaohe-yu-ransezhi",
-      "nearestHits": 17,
-      "textbookChars": 3774,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 形式为 `派生·第N章·X.Y`：**它不是某本书的第几章，而是本库证候层聚合出的单元编号",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 17 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
-      "textbookChapter": 8,
-      "title": "基因表达调控",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 4071,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 形式为 `派生·第N章·X.Y`：**它不是某本书的第几章，而是本库证候层聚合出的单元编号",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
-      "textbookChapter": 9,
-      "title": "细胞周期与 DNA 复制",
-      "nearestCourseChapter": "09-xibao-zhouqi-yu-dna-fuzhi",
-      "nearestHits": 3,
-      "textbookChars": 3627,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 形式为 `派生·第N章·X.Y`：**它不是某本书的第几章，而是本库证候层聚合出的单元编号",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
-      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
-      "textbookChapter": 10,
-      "title": "蛋白质合成与细胞功能",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 3736,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 形式为 `派生·第N章·X.Y`：**它不是某本书的第几章，而是本库证候层聚合出的单元编号",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
-      "textbookChapter": 11,
-      "title": "细胞分化与器官发生",
-      "nearestCourseChapter": "11-xibao-fenhua-yu-qiguan-fasheng",
-      "nearestHits": 2,
-      "textbookChars": 4154,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 形式为 `派生·第N章·X.Y`：**它不是某本书的第几章，而是本库证候层聚合出的单元编号",
-      "verdict": "待核",
-      "reason": "仅 2 次字面提及，证据不足"
-    },
-    {
-      "subject": "09-jichu/03-yixue-xibao-shengwu-xue",
-      "textbookChapter": 12,
-      "title": "细胞与分子常用技术",
-      "nearestCourseChapter": "11-xibao-fenhua-yu-qiguan-fasheng",
-      "nearestHits": 70,
-      "textbookChars": 3937,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 形式为 `派生·第N章·X.Y`：**它不是某本书的第几章，而是本库证候层聚合出的单元编号",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 70 次，但没有一章专门讲它"
     },
     {
       "subject": "09-jichu/15-liuxingbing-xue",

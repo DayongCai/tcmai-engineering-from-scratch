@@ -10,205 +10,142 @@
   "chapters": [
     {
       "chapter": "01-xibao-shengwuxue-gailun",
-      "textbookChapters": [
-        1
-      ],
+      "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2980,
-      "citation": "教材·第组织学与胚胎学第1章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "02-xibaomo-yu-kuamo-yunshu",
-      "textbookChapters": [
-        2
-      ],
+      "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3079,
-      "citation": "教材·第生理学第2章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "03-xibao-lianjie-yu-nianfu",
-      "textbookChapters": [
-        2
-      ],
+      "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2906,
-      "citation": "教材·第组织学与胚胎学第2章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "04-xibao-waijizhi",
-      "textbookChapters": [
-        3
-      ],
+      "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3024,
-      "citation": "教材·第组织学与胚胎学第3章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "05-xibao-gujia-yu-yundong",
-      "textbookChapters": [
-        4
-      ],
+      "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3167,
-      "citation": "教材·第组织学与胚胎学第4章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "06-shenjingyuan-xinxi-chuandi",
-      "textbookChapters": [
-        5
-      ],
+      "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2908,
-      "citation": "教材·第组织学与胚胎学第5章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "07-xibaohe-yu-ransezhi",
-      "textbookChapters": [
-        5
-      ],
+      "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2976,
-      "citation": "教材·第生物化学第5章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "08-jiyin-biaoda-tiaokong",
       "textbookChapters": [],
-      "outOfRange": [
-        20
-      ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3240,
-      "citation": "教材·第生物化学第20章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "09-xibao-zhouqi-yu-dna-fuzhi",
       "textbookChapters": [],
-      "outOfRange": [
-        17
-      ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2820,
-      "citation": "教材·第生物化学第17章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "10-danbaizhi-hecheng-yu-xibao-gongneng",
       "textbookChapters": [],
-      "outOfRange": [
-        19
-      ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2935,
-      "citation": "教材·第生物化学第19章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "11-xibao-fenhua-yu-qiguan-fasheng",
       "textbookChapters": [],
-      "outOfRange": [
-        18,
-        19
-      ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3204,
-      "citation": "教材·第组织学与胚胎学第18章、组织学与胚胎学第19章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN、NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     },
     {
       "chapter": "12-xibao-yu-fenzi-jishu",
       "textbookChapters": [],
-      "outOfRange": [
-        21
-      ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 3081,
-      "citation": "教材·第生物化学第21章章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第NaN章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "yixue-xibao-shengwu-xue"
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [
-      1,
-      2,
-      3,
-      4,
-      5
+    "coveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [
+      "01-xibao-shengwuxue-gailun",
+      "02-xibaomo-yu-kuamo-yunshu",
+      "03-xibao-lianjie-yu-nianfu",
+      "04-xibao-waijizhi",
+      "05-xibao-gujia-yu-yundong",
+      "06-shenjingyuan-xinxi-chuandi",
+      "07-xibaohe-yu-ransezhi",
+      "08-jiyin-biaoda-tiaokong",
+      "09-xibao-zhouqi-yu-dna-fuzhi",
+      "10-danbaizhi-hecheng-yu-xibao-gongneng",
+      "11-xibao-fenhua-yu-qiguan-fasheng",
+      "12-xibao-yu-fenzi-jishu"
     ],
-    "uncoveredTextbookChapters": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-    ],
-    "unmappedCourseChapters": [],
-    "outOfRangeCitations": [
-      {
-        "chapter": "08-jiyin-biaoda-tiaokong",
-        "numbers": [
-          20
-        ],
-        "citation": "教材·第生物化学第20章章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "09-xibao-zhouqi-yu-dna-fuzhi",
-        "numbers": [
-          17
-        ],
-        "citation": "教材·第生物化学第17章章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "10-danbaizhi-hecheng-yu-xibao-gongneng",
-        "numbers": [
-          19
-        ],
-        "citation": "教材·第生物化学第19章章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "11-xibao-fenhua-yu-qiguan-fasheng",
-        "numbers": [
-          18,
-          19
-        ],
-        "citation": "教材·第组织学与胚胎学第18章、组织学与胚胎学第19章章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "12-xibao-yu-fenzi-jishu",
-        "numbers": [
-          21
-        ],
-        "citation": "教材·第生物化学第21章章（chapter-map 的 srcChapters 登记）"
-      }
-    ]
+    "outOfRangeCitations": []
   }
 }
