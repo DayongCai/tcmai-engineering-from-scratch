@@ -351,22 +351,13 @@
     },
     {
       "subject": "02-zhongyao/08-zhongyao-paozhi-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 9,
       "total": 12,
-      "covered": 11,
-      "uncovered": [
-        2
-      ],
+      "covered": 12,
+      "uncovered": [],
       "unmapped": 0,
-      "headerDrops": [
-        {
-          "chapter": "01-mudi-yuanliu",
-          "missing": [
-            2
-          ]
-        }
-      ]
+      "headerDrops": []
     },
     {
       "subject": "02-zhongyao/09-zhongyao-yaoji-xue",
@@ -481,25 +472,7 @@
         3
       ],
       "unmapped": 0,
-      "headerDrops": [
-        {
-          "chapter": "06-bingli-fanying",
-          "missing": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15
-          ]
-        }
-      ]
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/02-shuxue-xue",
@@ -565,7 +538,6 @@
         {
           "chapter": "02-shiyingzheng-fengxian",
           "missing": [
-            4,
             10
           ]
         }
@@ -609,14 +581,7 @@
       "covered": 13,
       "uncovered": [],
       "unmapped": 0,
-      "headerDrops": [
-        {
-          "chapter": "10-fangfa-moxing",
-          "missing": [
-            11
-          ]
-        }
-      ]
+      "headerDrops": []
     },
     {
       "subject": "03-zhenjiu/16-zhenjiu-xue",
@@ -1351,54 +1316,13 @@
     },
     {
       "subject": "08-wuguan/04-yanke-guangxue-yanguang",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 5,
-      "uncovered": [
-        1,
-        2,
-        4
-      ],
+      "covered": 8,
+      "uncovered": [],
       "unmapped": 0,
-      "headerDrops": [
-        {
-          "chapter": "01-e41",
-          "missing": [
-            1
-          ]
-        },
-        {
-          "chapter": "02-e42",
-          "missing": [
-            2
-          ]
-        },
-        {
-          "chapter": "03-e43",
-          "missing": [
-            3
-          ]
-        },
-        {
-          "chapter": "04-e44",
-          "missing": [
-            4
-          ]
-        },
-        {
-          "chapter": "05-e45",
-          "missing": [
-            5
-          ]
-        },
-        {
-          "chapter": "06-e46",
-          "missing": [
-            6
-          ]
-        }
-      ]
+      "headerDrops": []
     },
     {
       "subject": "08-wuguan/05-zhongyi-wuguan-jingdian",
@@ -1472,18 +1396,6 @@
           "missing": [
             1
           ]
-        },
-        {
-          "chapter": "03-e103",
-          "missing": [
-            3
-          ]
-        },
-        {
-          "chapter": "05-e105",
-          "missing": [
-            5
-          ]
         }
       ]
     },
@@ -1547,18 +1459,6 @@
           "missing": [
             3
           ]
-        },
-        {
-          "chapter": "04-hemian-waike",
-          "missing": [
-            4
-          ]
-        },
-        {
-          "chapter": "06-chuke-kaohe",
-          "missing": [
-            6
-          ]
         }
       ]
     },
@@ -1578,27 +1478,9 @@
           ]
         },
         {
-          "chapter": "02-jiancha-shuju",
-          "missing": [
-            2
-          ]
-        },
-        {
           "chapter": "03-fangfa-shixian",
           "missing": [
             3
-          ]
-        },
-        {
-          "chapter": "05-lunwen-dabian",
-          "missing": [
-            5
-          ]
-        },
-        {
-          "chapter": "06-zhishi-yijiao",
-          "missing": [
-            6
           ]
         }
       ]
@@ -1949,17 +1831,6 @@
       "textbookExcerpt": "--- 茎木皮叶花果实种子类药材鉴定 茎木类与皮类药材鉴定 11.1.1 #### 11.1.1.1 茎木类药材鉴定要点 茎木类药材是以木本植物的茎或茎的某一部",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "02-zhongyao/08-zhongyao-paozhi-xue",
-      "textbookChapter": 2,
-      "title": "中药炮制与临床疗效",
-      "nearestCourseChapter": "01-mudi-yuanliu",
-      "nearestHits": 5,
-      "textbookChars": 14505,
-      "textbookExcerpt": "--- 炮制对临床疗效的影响 炮制与临床用药 #### 2.1.1.1 炮制对临床疗效的影响（增效减毒） 中药饮片是中医临床用药的基本形式，炮制是保证饮片质量、",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 5 次，但没有一章专门讲它"
     },
     {
       "subject": "03-zhenjiu/01-jingluo-xue",
@@ -2818,39 +2689,6 @@
       "textbookExcerpt": "--- ## 10.0 本章导论：最后一组讲的是「怎么看人」，它为什么被放在全书末尾，而不是开篇？ 九十三至一百零一，九篇，放在全书末尾。以“望诊的边角料”看这",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "08-wuguan/04-yanke-guangxue-yanguang",
-      "textbookChapter": 1,
-      "title": "眼的光学结构：屈光力来自折射率的跃变，不来自透明",
-      "nearestCourseChapter": "01-e41",
-      "nearestHits": 3,
-      "textbookChars": 4514,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章 5 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
-      "subject": "08-wuguan/04-yanke-guangxue-yanguang",
-      "textbookChapter": 2,
-      "title": "屈光不正的类型：先问「哪条路径」，再问「多少度」",
-      "nearestCourseChapter": "02-e42",
-      "nearestHits": 3,
-      "textbookChars": 4145,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章 5 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
-      "subject": "08-wuguan/04-yanke-guangxue-yanguang",
-      "textbookChapter": 4,
-      "title": "验光原理：三个度数都是真的，只有一个是基准",
-      "nearestCourseChapter": "04-e44",
-      "nearestHits": 5,
-      "textbookChars": 4102,
-      "textbookExcerpt": "--- ## N.1 概念与出处 本章 5 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 5 次，但没有一章专门讲它"
     },
     {
       "subject": "08-wuguan/06-zhongyi-yanke-xue",

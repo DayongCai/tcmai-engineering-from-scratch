@@ -164,16 +164,15 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4186,
-      "citation": "教材·第10章·10.1.1–10.5.1（5 单元 / 22,060 汉字）",
+      "chars": 4207,
+      "citation": "教材·第10章·10.1.1–10.5.1（5 单元 / 22,060 汉字）；另对应教材·第11章（针灸研究的动物模型与实验设计）",
       "sourceType": "chapter-header",
-      "headerDrops": [
-        11
-      ]
+      "headerDrops": []
     },
     {
       "chapter": "11-xunzheng-qianyan",
@@ -219,13 +218,6 @@
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
-    "headerDrops": [
-      {
-        "chapter": "10-fangfa-moxing",
-        "missing": [
-          11
-        ]
-      }
-    ]
+    "headerDrops": []
   }
 }

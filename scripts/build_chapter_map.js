@@ -66,6 +66,16 @@ function chapterNumbers(line) {
       if (v > 0) out.add(v);
     }
   }
+  for (const m of cleaned.matchAll(/第\s*([0-9]{1,3})\s*(?:至|到)\s*([0-9]{1,3})\s*章/g)) {
+    const a = Number(m[1]);
+    const b = Number(m[2]);
+    for (let i = a; i <= b && i - a < 60; i += 1) out.add(i);
+  }
+  for (const m of cleaned.matchAll(/第\s*([0-9]{1,3})\s*章\s*(?:至|到)\s*第?\s*([0-9]{1,3})\s*章/g)) {
+    const a = Number(m[1]);
+    const b = Number(m[2]);
+    for (let i = a; i <= b && i - a < 60; i += 1) out.add(i);
+  }
   for (const m of cleaned.matchAll(/第\s*([0-9]{1,3})(?:\s*-\s*([0-9]{1,3}))?\s*章/g)) {
     const a = Number(m[1]);
     const b = m[2] ? Number(m[2]) : a;

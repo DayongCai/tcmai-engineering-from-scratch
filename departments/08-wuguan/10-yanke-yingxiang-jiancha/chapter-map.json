@@ -38,18 +38,17 @@
     {
       "chapter": "03-e103",
       "textbookChapters": [
+        3,
         8
       ],
       "outOfRange": [
         9
       ],
       "noTextbookCounterpart": false,
-      "chars": 4172,
-      "citation": "教材·第8章·8.2.2（赤脉传睛与窝肉攀睛）；教材·第9章·9.2.3（白睛病变证）",
+      "chars": 4186,
+      "citation": "教材·第8章·8.2.2（赤脉传睛与窝肉攀睛）；教材·第9章·9.2.3（白睛病变证）；另对应教材·第3章（外障的影像辅助）",
       "sourceType": "chapter-header",
-      "headerDrops": [
-        3
-      ]
+      "headerDrops": []
     },
     {
       "chapter": "04-e104",
@@ -68,17 +67,17 @@
     },
     {
       "chapter": "05-e105",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [
         11
       ],
       "noTextbookCounterpart": false,
-      "chars": 4169,
-      "citation": "教材·第11章·11.2.1（瞳神紧小与绿风内障）",
+      "chars": 4185,
+      "citation": "教材·第11章·11.2.1（瞳神紧小与绿风内障）；另对应教材·第5章（青光眼与视神经线索）",
       "sourceType": "chapter-header",
-      "headerDrops": [
-        5
-      ]
+      "headerDrops": []
     },
     {
       "chapter": "06-e106",
@@ -141,7 +140,7 @@
         "numbers": [
           9
         ],
-        "citation": "教材·第8章·8.2.2（赤脉传睛与窝肉攀睛）；教材·第9章·9.2.3（白睛病变证）"
+        "citation": "教材·第8章·8.2.2（赤脉传睛与窝肉攀睛）；教材·第9章·9.2.3（白睛病变证）；另对应教材·第3章（外障的影像辅助）"
       },
       {
         "chapter": "04-e104",
@@ -155,7 +154,7 @@
         "numbers": [
           11
         ],
-        "citation": "教材·第11章·11.2.1（瞳神紧小与绿风内障）"
+        "citation": "教材·第11章·11.2.1（瞳神紧小与绿风内障）；另对应教材·第5章（青光眼与视神经线索）"
       },
       {
         "chapter": "06-e106",
@@ -177,18 +176,6 @@
         "chapter": "01-e101",
         "missing": [
           1
-        ]
-      },
-      {
-        "chapter": "03-e103",
-        "missing": [
-          3
-        ]
-      },
-      {
-        "chapter": "05-e105",
-        "missing": [
-          5
         ]
       }
     ]

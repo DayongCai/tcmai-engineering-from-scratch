@@ -18247,7 +18247,7 @@
       "n": 1,
       "slug": "mudi-yuanliu",
       "title": "第 1 章 · 炮制不是一道加工工序，而是药材变成药的那一步",
-      "hanzi": 3220,
+      "hanzi": 3236,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/08-zhongyao-paozhi-xue/chapters/01-mudi-yuanliu/code/main.js",
@@ -27753,7 +27753,7 @@
       "n": 2,
       "slug": "shiyingzheng-fengxian",
       "title": "第 2 章 · 推拿能治什么，取决于它的作用落在哪一层",
-      "hanzi": 3135,
+      "hanzi": 3152,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/02-shiyingzheng-fengxian/code/main.js",
@@ -30497,7 +30497,7 @@
       "n": 10,
       "slug": "fangfa-moxing",
       "title": "第 10 章 · 技术章的价值不在会做，而在知道它会在哪里骗你",
-      "hanzi": 4186,
+      "hanzi": 4207,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/10-fangfa-moxing/code/main.js",
@@ -85113,7 +85113,7 @@
       "n": 1,
       "slug": "e41",
       "title": "第 1 章 · 眼的光学结构：屈光力来自折射率的跃变，不来自透明",
-      "hanzi": 3543,
+      "hanzi": 3572,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/01-e41/code/main.js",
@@ -85162,7 +85162,7 @@
       "n": 2,
       "slug": "e42",
       "title": "第 2 章 · 屈光不正的类型：先问「哪条路径」，再问「多少度」",
-      "hanzi": 3136,
+      "hanzi": 3161,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/02-e42/code/main.js",
@@ -85211,7 +85211,7 @@
       "n": 3,
       "slug": "e43",
       "title": "第 3 章 · 视力与对比敏感度：1.0 测的是曲线的尾巴",
-      "hanzi": 3103,
+      "hanzi": 3126,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/code/main.js",
@@ -85260,7 +85260,7 @@
       "n": 4,
       "slug": "e44",
       "title": "第 4 章 · 验光原理：三个度数都是真的，只有一个是基准",
-      "hanzi": 3093,
+      "hanzi": 3119,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/04-e44/code/main.js",
@@ -85309,7 +85309,7 @@
       "n": 5,
       "slug": "e45",
       "title": "第 5 章 · 镜片与矫正：改的是入射光，不是眼",
-      "hanzi": 3133,
+      "hanzi": 3154,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/code/main.js",
@@ -85358,7 +85358,7 @@
       "n": 6,
       "slug": "e46",
       "title": "第 6 章 · 儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事",
-      "hanzi": 3227,
+      "hanzi": 3258,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/06-e46/code/main.js",
@@ -87857,7 +87857,7 @@
       "n": 3,
       "slug": "e103",
       "title": "第 3 章 · 外障一望即知，影像在这里只做记录，不做诊断",
-      "hanzi": 4172,
+      "hanzi": 4186,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/03-e103/code/main.js",
@@ -87955,7 +87955,7 @@
       "n": 5,
       "slug": "e105",
       "title": "第 5 章 · 杯盘比可以记，不能单独承担判读",
-      "hanzi": 4169,
+      "hanzi": 4185,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/05-e105/code/main.js",
@@ -90552,7 +90552,7 @@
       "n": 4,
       "slug": "hemian-waike",
       "title": "第 4 章 · 唇部的糜烂与唇部的硬结，在门诊是两条不能混的路",
-      "hanzi": 3638,
+      "hanzi": 3653,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/04-hemian-waike/code/main.js",
@@ -90650,7 +90650,7 @@
       "n": 6,
       "slug": "chuke-kaohe",
       "title": "第 6 章 · 出科考的判据不是背得出辨证，是三分钟内说出该转还是该治",
-      "hanzi": 3953,
+      "hanzi": 3969,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/16-wuguan-linchuang-lunzhuan/chapters/06-chuke-kaohe/code/main.js",
@@ -90748,7 +90748,7 @@
       "n": 2,
       "slug": "jiancha-shuju",
       "title": "第 2 章 · 数据准备的第一件事，是给「轮位」定一套不打架的编码",
-      "hanzi": 3591,
+      "hanzi": 3609,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/02-jiancha-shuju/code/main.js",
@@ -90895,7 +90895,7 @@
       "n": 5,
       "slug": "lunwen-dabian",
       "title": "第 5 章 · 综述里每一句「历代认为」，都要能落到一本具体的书",
-      "hanzi": 3135,
+      "hanzi": 3149,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/05-lunwen-dabian/code/main.js",
@@ -90944,7 +90944,7 @@
       "n": 6,
       "slug": "zhishi-yijiao",
       "title": "第 6 章 · 移交的不是结论，是「哪条解剖标志对应哪条经」的对照表",
-      "hanzi": 3266,
+      "hanzi": 3284,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/17-wuguan-biye-sheji/chapters/06-zhishi-yijiao/code/main.js",
@@ -105811,7 +105811,7 @@
       "n": 18,
       "slug": "pingtai-lianjie",
       "title": "第 18 章 · 视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据",
-      "hanzi": 2679,
+      "hanzi": 2693,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/code/main.js",

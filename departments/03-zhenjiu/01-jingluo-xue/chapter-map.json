@@ -95,15 +95,7 @@
     },
     {
       "chapter": "06-bingli-fanying",
-      "textbookChapters": [],
-      "outOfRange": [
-        19
-      ],
-      "noTextbookCounterpart": false,
-      "chars": 3868,
-      "citation": "教材·第 4 至 15 章各「主要病候」一节（12 节）＋第 19 章 19.1.1「经络现象与循经感传」，共 13 个小节 / 18,047 汉字",
-      "sourceType": "chapter-header",
-      "headerDrops": [
+      "textbookChapters": [
         4,
         5,
         6,
@@ -116,7 +108,15 @@
         13,
         14,
         15
-      ]
+      ],
+      "outOfRange": [
+        19
+      ],
+      "noTextbookCounterpart": false,
+      "chars": 3868,
+      "citation": "教材·第 4 至 15 章各「主要病候」一节（12 节）＋第 19 章 19.1.1「经络现象与循经感传」，共 13 个小节 / 18,047 汉字",
+      "sourceType": "chapter-header",
+      "headerDrops": []
     },
     {
       "chapter": "07-jingluo-kongjian",
@@ -219,24 +219,6 @@
         "citation": "教材·第 17 章 17.1.1、17.2.1「常用奇穴」，第 19 章 19.4.1「经络腧穴知识图谱与三维经络」、19.4.2「仿真针刺与 AI 取穴辅助」，第 20 章 20.1.1「常用歌赋选录」、20.2.1「帛书脉学文献」（6 个小节 / 16,788 汉字）"
       }
     ],
-    "headerDrops": [
-      {
-        "chapter": "06-bingli-fanying",
-        "missing": [
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
-        ]
-      }
-    ]
+    "headerDrops": []
   }
 }

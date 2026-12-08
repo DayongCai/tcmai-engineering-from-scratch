@@ -1,6 +1,6 @@
 {
   "subject": "02-zhongyao/08-zhongyao-paozhi-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -12,16 +12,15 @@
       "chapter": "01-mudi-yuanliu",
       "textbookChapters": [
         1,
+        2,
         3
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3220,
-      "citation": "教材·第1章（绪论，4 单元 7,693 汉字）＋ 教材·第3章·3.1（炮制目的，2 单元）；单元层 `standards/zhongyao-paozhi/units.json`",
+      "chars": 3236,
+      "citation": "教材·第1章（绪论，4 单元 7,693 汉字）＋ 教材·第3章·3.1（炮制目的，2 单元）；单元层 `standards/zhongyao-paozhi/units.json`；另对应教材·第2章（中药炮制与临床疗效）",
       "sourceType": "chapter-header",
-      "headerDrops": [
-        2
-      ]
+      "headerDrops": []
     },
     {
       "chapter": "02-jingzhi-qiezhi",
@@ -128,6 +127,7 @@
   "coverage": {
     "coveredTextbookChapters": [
       1,
+      2,
       3,
       4,
       5,
@@ -139,18 +139,9 @@
       11,
       12
     ],
-    "uncoveredTextbookChapters": [
-      2
-    ],
+    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
-    "headerDrops": [
-      {
-        "chapter": "01-mudi-yuanliu",
-        "missing": [
-          2
-        ]
-      }
-    ]
+    "headerDrops": []
   }
 }
