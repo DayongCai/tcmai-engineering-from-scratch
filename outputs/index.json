@@ -23083,14 +23083,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 772
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作",
                   "description": "人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据",
-                  "chars": 645
+                  "chars": 662
                 },
                 {
                   "kind": "prompt",
@@ -27531,14 +27531,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 772
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作",
                   "description": "人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据",
-                  "chars": 645
+                  "chars": 662
                 },
                 {
                   "kind": "prompt",
@@ -27635,14 +27635,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/02-renwen-jingshen/outputs/prompt-02-renwen-jingshen.md",
                   "title": "价值观不挂在墙上，挂在你如何处理一个难缠的人 · 提示词",
                   "description": null,
-                  "chars": 787
+                  "chars": 808
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/02-renwen-jingshen/outputs/skill-renwen-jingshen.md",
                   "title": "价值观不挂在墙上，挂在你如何处理一个难缠的人",
                   "description": "价值观不挂在墙上，挂在你如何处理一个难缠的人——按「价值观的三种可观察形态 → 开口之前：先把自己的排序写出来 → 判据分档：价值冲突时能不能继续 → 话术、动作与时限」走一遍本章判据",
-                  "chars": 688
+                  "chars": 705
                 }
               ]
             },
@@ -27655,14 +27655,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/03-wenhua-chayi/outputs/prompt-03-wenhua-chayi.md",
                   "title": "文化差异不在风俗清单，在谁有资格先开口 · 提示词",
                   "description": null,
-                  "chars": 707
+                  "chars": 728
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/03-wenhua-chayi/outputs/skill-wenhua-chayi.md",
                   "title": "文化差异不在风俗清单，在谁有资格先开口",
                   "description": "文化差异不在风俗清单，在谁有资格先开口——按「文化的三层：习俗、规则、假设 → 开口之前：问禁、问俗、问讳 → 判据分档：是误解、是冲突，还是越界 → 话术、动作与时限」走一遍本章判据",
-                  "chars": 608
+                  "chars": 625
                 }
               ]
             },
@@ -27675,14 +27675,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/04-goutong-yuanli/outputs/prompt-04-goutong-yuanli.md",
                   "title": "沟通的原理是控制信息的落差，不是把话说漂亮 · 提示词",
                   "description": null,
-                  "chars": 761
+                  "chars": 782
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/04-goutong-yuanli/outputs/skill-goutong-yuanli.md",
                   "title": "沟通的原理是控制信息的落差，不是把话说漂亮",
                   "description": "沟通的原理是控制信息的落差，不是把话说漂亮——按「六个环节与三处必然的漏 → 开口之前：定目标、定对象、定渠道 → 判据分档：他到底懂没懂 → 话术、动作与时限」走一遍本章判据",
-                  "chars": 662
+                  "chars": 679
                 }
               ]
             },
@@ -27695,14 +27695,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/05-huhuan-goutong/outputs/prompt-05-huhuan-goutong.md",
                   "title": "护患沟通的成败，一半在入院那十分钟就定了 · 提示词",
                   "description": null,
-                  "chars": 650
+                  "chars": 671
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/05-huhuan-goutong/outputs/skill-huhuan-goutong.md",
                   "title": "护患沟通的成败，一半在入院那十分钟就定了",
                   "description": "护患沟通的成败，一半在入院那十分钟就定了——按「六个环节，各只有一个任务 → 开口之前：入院前十分钟做什么 → 判据分档：环节能不能往下推进 → 话术、动作与时限」走一遍本章判据",
-                  "chars": 552
+                  "chars": 569
                 }
               ]
             },
@@ -27715,14 +27715,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/06-teshu-qingjing/outputs/prompt-06-teshu-qingjing.md",
                   "title": "坏消息先说人话，冲突先降级再说理 · 提示词",
                   "description": null,
-                  "chars": 791
+                  "chars": 812
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/06-teshu-qingjing/outputs/skill-teshu-qingjing.md",
                   "title": "坏消息先说人话，冲突先降级再说理",
                   "description": "坏消息先说人话，冲突先降级再说理——按「四类情境，各自的第一件事 → 开口之前：场地、在场人、开场句 → 判据分档：能不能继续谈 → 话术、动作与时限」走一遍本章判据",
-                  "chars": 697
+                  "chars": 714
                 }
               ]
             },
@@ -27735,14 +27735,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/07-tuandui-goutong/outputs/prompt-07-tuandui-goutong.md",
                   "title": "团队沟通的成本不在开会，在交接的那三句话 · 提示词",
                   "description": null,
-                  "chars": 662
+                  "chars": 667
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/07-tuandui-goutong/outputs/skill-tuandui-goutong.md",
                   "title": "团队沟通的成本不在开会，在交接的那三句话",
-                  "description": "团队沟通的成本不在开会，在交接的那三句话——按「三种场景，三种判据 → 开口之前：交接前的五分钟 → 判据分档：交接、求助、冲突 → 话术、动作与时限」走一遍本章判据",
-                  "chars": 565
+                  "description": "团队沟通的成本不在开会，在交接的那三句话——按「三种场景，三种判据 → 开口之前：交接前的五分钟 → 关系类别先定，话才定：护患、护际、家属 → 判据分档：交接、求助、冲突」走一遍本章判据",
+                  "chars": 566
                 }
               ]
             },
@@ -27755,14 +27755,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/08-liyi-xingxiang/outputs/prompt-08-liyi-xingxiang.md",
                   "title": "礼仪不是微笑，是让对方不用猜你的下一步 · 提示词",
                   "description": null,
-                  "chars": 729
+                  "chars": 750
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/08-liyi-xingxiang/outputs/skill-liyi-xingxiang.md",
                   "title": "礼仪不是微笑，是让对方不用猜你的下一步",
                   "description": "礼仪不是微笑，是让对方不用猜你的下一步——按「礼仪的三个功能 → 开口之前：进门前三十秒 → 判据分档：形象失分到什么程度 → 话术、动作与时限」走一遍本章判据",
-                  "chars": 632
+                  "chars": 649
                 }
               ]
             },
@@ -27775,14 +27775,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/09-tongli-zhichi/outputs/prompt-09-tongli-zhichi.md",
                   "title": "同理心不是替人难过，是准确说出他难在哪里 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 727
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/09-tongli-zhichi/outputs/skill-tongli-zhichi.md",
                   "title": "同理心不是替人难过，是准确说出他难在哪里",
-                  "description": "同理心不是替人难过，是准确说出他难在哪里——按「四个动作与三层深度 → 开口之前：先分清情绪与诉求 → 判据分档：情感支持到什么程度 → 话术、动作与时限」走一遍本章判据",
-                  "chars": 652
+                  "description": "同理心不是替人难过，是准确说出他难在哪里——按「四个动作与三层深度 → 开口之前：先分清情绪与诉求 → 心理社会支持：需求 → 资源 → 方式 → 转介 → 判据分档：情感支持到什么程度」走一遍本章判据",
+                  "chars": 624
                 }
               ]
             },
@@ -27795,14 +27795,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/10-renwen-shijian/outputs/prompt-10-renwen-shijian.md",
                   "title": "关怀要落到能被看见、能被记录的动作上 · 提示词",
                   "description": null,
-                  "chars": 790
+                  "chars": 812
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/10-renwen-shijian/outputs/skill-renwen-shijian.md",
                   "title": "关怀要落到能被看见、能被记录的动作上",
                   "description": "关怀要落到能被看见、能被记录的动作上——按「四个维度与八个可观察动作 → 开口之前：先解决三类不适 → 判据分档：关怀做到什么程度 → 话术、动作与时限」走一遍本章判据",
-                  "chars": 693
+                  "chars": 711
                 }
               ]
             },
@@ -27815,14 +27815,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/11-lunli-juece/outputs/prompt-11-lunli-juece.md",
                   "title": "伦理困境不靠高尚解决，靠把选项摆全再排序 · 提示词",
                   "description": null,
-                  "chars": 809
+                  "chars": 834
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/11-lunli-juece/outputs/skill-lunli-juece.md",
                   "title": "伦理困境不靠高尚解决，靠把选项摆全再排序",
                   "description": "伦理困境不靠高尚解决，靠把选项摆全再排序——按「四原则与它们必然的冲突 → 开口之前：把事实、价值、程序分开 → 判据分档：谁能决定，走到哪一步 → 话术、动作与时限」走一遍本章判据",
-                  "chars": 707
+                  "chars": 728
                 }
               ]
             },
@@ -27835,14 +27835,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/12-jiaoyu-fansi/outputs/prompt-12-jiaoyu-fansi.md",
                   "title": "反思不是写感想，是把一次失误拆成可改的动作 · 提示词",
                   "description": null,
-                  "chars": 744
+                  "chars": 766
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/12-jiaoyu-fansi/outputs/skill-jiaoyu-fansi.md",
                   "title": "反思不是写感想，是把一次失误拆成可改的动作",
                   "description": "反思不是写感想，是把一次失误拆成可改的动作——按「反思与感想的分界线 → 开口之前：先攒素材 → 判据分档：反思做到什么深度 → 方法、动作与时限」走一遍本章判据",
-                  "chars": 642
+                  "chars": 660
                 }
               ]
             },
@@ -27855,14 +27855,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/13-zhiye-fazhan/outputs/prompt-13-zhiye-fazhan.md",
                   "title": "人文修养是长期竞争力，因为它最难被替代 · 提示词",
                   "description": null,
-                  "chars": 705
+                  "chars": 727
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/13-zhiye-fazhan/outputs/skill-zhiye-fazhan.md",
                   "title": "人文修养是长期竞争力，因为它最难被替代",
                   "description": "人文修养是长期竞争力，因为它最难被替代——按「三个台阶与六格能力 → 开口之前：先做一次能力盘点 → 判据分档：什么时候该换方向 → 动作与时限」走一遍本章判据",
-                  "chars": 605
+                  "chars": 623
                 }
               ]
             },
@@ -27875,14 +27875,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/14-zhiliang-pingtai/outputs/prompt-14-zhiliang-pingtai.md",
                   "title": "人文要被评价，先得变成可统计的记录字段 · 提示词",
                   "description": null,
-                  "chars": 778
+                  "chars": 803
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/14-zhiliang-pingtai/outputs/skill-zhiliang-pingtai.md",
                   "title": "人文要被评价，先得变成可统计的记录字段",
                   "description": "人文要被评价，先得变成可统计的记录字段——按「三层指标与人文的位置 → 开口之前：先定评什么、为什么评 → 判据分档：这份数据能不能用来评价 → 动作与时限」走一遍本章判据",
-                  "chars": 682
+                  "chars": 703
                 }
               ]
             }
@@ -27917,14 +27917,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 772
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作",
                   "description": "人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据",
-                  "chars": 645
+                  "chars": 662
                 },
                 {
                   "kind": "prompt",
@@ -28453,14 +28453,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 772
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作",
                   "description": "人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据",
-                  "chars": 645
+                  "chars": 662
                 },
                 {
                   "kind": "prompt",
@@ -28989,14 +28989,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 772
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作",
                   "description": "人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据",
-                  "chars": 645
+                  "chars": 662
                 },
                 {
                   "kind": "prompt",
@@ -29539,14 +29539,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 772
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作",
                   "description": "人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据",
-                  "chars": 645
+                  "chars": 662
                 },
                 {
                   "kind": "prompt",
@@ -30075,14 +30075,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 772
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作",
                   "description": "人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据",
-                  "chars": 645
+                  "chars": 662
                 },
                 {
                   "kind": "prompt",
@@ -30625,14 +30625,14 @@
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 772
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md",
                   "title": "人文修养的底子是「把人当人」的可核对动作",
                   "description": "人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据",
-                  "chars": 645
+                  "chars": 662
                 },
                 {
                   "kind": "prompt",
@@ -88315,7 +88315,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 751
+      "chars": 772
     },
     {
       "dept": "护理系",
@@ -88330,7 +88330,7 @@
       "name": "gaishu",
       "description": "人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 645
+      "chars": 662
     },
     {
       "dept": "护理系",
@@ -88345,7 +88345,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 787
+      "chars": 808
     },
     {
       "dept": "护理系",
@@ -88360,7 +88360,7 @@
       "name": "renwen-jingshen",
       "description": "价值观不挂在墙上，挂在你如何处理一个难缠的人——按「价值观的三种可观察形态 → 开口之前：先把自己的排序写出来 → 判据分档：价值冲突时能不能继续 → 话术、动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 688
+      "chars": 705
     },
     {
       "dept": "护理系",
@@ -88375,7 +88375,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 707
+      "chars": 728
     },
     {
       "dept": "护理系",
@@ -88390,7 +88390,7 @@
       "name": "wenhua-chayi",
       "description": "文化差异不在风俗清单，在谁有资格先开口——按「文化的三层：习俗、规则、假设 → 开口之前：问禁、问俗、问讳 → 判据分档：是误解、是冲突，还是越界 → 话术、动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 608
+      "chars": 625
     },
     {
       "dept": "护理系",
@@ -88405,7 +88405,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 761
+      "chars": 782
     },
     {
       "dept": "护理系",
@@ -88420,7 +88420,7 @@
       "name": "goutong-yuanli",
       "description": "沟通的原理是控制信息的落差，不是把话说漂亮——按「六个环节与三处必然的漏 → 开口之前：定目标、定对象、定渠道 → 判据分档：他到底懂没懂 → 话术、动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 662
+      "chars": 679
     },
     {
       "dept": "护理系",
@@ -88435,7 +88435,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 650
+      "chars": 671
     },
     {
       "dept": "护理系",
@@ -88450,7 +88450,7 @@
       "name": "huhuan-goutong",
       "description": "护患沟通的成败，一半在入院那十分钟就定了——按「六个环节，各只有一个任务 → 开口之前：入院前十分钟做什么 → 判据分档：环节能不能往下推进 → 话术、动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 552
+      "chars": 569
     },
     {
       "dept": "护理系",
@@ -88465,7 +88465,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 791
+      "chars": 812
     },
     {
       "dept": "护理系",
@@ -88480,7 +88480,7 @@
       "name": "teshu-qingjing",
       "description": "坏消息先说人话，冲突先降级再说理——按「四类情境，各自的第一件事 → 开口之前：场地、在场人、开场句 → 判据分档：能不能继续谈 → 话术、动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 697
+      "chars": 714
     },
     {
       "dept": "护理系",
@@ -88495,7 +88495,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 662
+      "chars": 667
     },
     {
       "dept": "护理系",
@@ -88508,9 +88508,9 @@
       "file": "departments/05-huli/19-huli-renwen-goutong/chapters/07-tuandui-goutong/outputs/skill-tuandui-goutong.md",
       "title": "团队沟通的成本不在开会，在交接的那三句话",
       "name": "tuandui-goutong",
-      "description": "团队沟通的成本不在开会，在交接的那三句话——按「三种场景，三种判据 → 开口之前：交接前的五分钟 → 判据分档：交接、求助、冲突 → 话术、动作与时限」走一遍本章判据",
+      "description": "团队沟通的成本不在开会，在交接的那三句话——按「三种场景，三种判据 → 开口之前：交接前的五分钟 → 关系类别先定，话才定：护患、护际、家属 → 判据分档：交接、求助、冲突」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 565
+      "chars": 566
     },
     {
       "dept": "护理系",
@@ -88525,7 +88525,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 729
+      "chars": 750
     },
     {
       "dept": "护理系",
@@ -88540,7 +88540,7 @@
       "name": "liyi-xingxiang",
       "description": "礼仪不是微笑，是让对方不用猜你的下一步——按「礼仪的三个功能 → 开口之前：进门前三十秒 → 判据分档：形象失分到什么程度 → 话术、动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 632
+      "chars": 649
     },
     {
       "dept": "护理系",
@@ -88555,7 +88555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 751
+      "chars": 727
     },
     {
       "dept": "护理系",
@@ -88568,9 +88568,9 @@
       "file": "departments/05-huli/19-huli-renwen-goutong/chapters/09-tongli-zhichi/outputs/skill-tongli-zhichi.md",
       "title": "同理心不是替人难过，是准确说出他难在哪里",
       "name": "tongli-zhichi",
-      "description": "同理心不是替人难过，是准确说出他难在哪里——按「四个动作与三层深度 → 开口之前：先分清情绪与诉求 → 判据分档：情感支持到什么程度 → 话术、动作与时限」走一遍本章判据",
+      "description": "同理心不是替人难过，是准确说出他难在哪里——按「四个动作与三层深度 → 开口之前：先分清情绪与诉求 → 心理社会支持：需求 → 资源 → 方式 → 转介 → 判据分档：情感支持到什么程度」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 652
+      "chars": 624
     },
     {
       "dept": "护理系",
@@ -88585,7 +88585,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 790
+      "chars": 812
     },
     {
       "dept": "护理系",
@@ -88600,7 +88600,7 @@
       "name": "renwen-shijian",
       "description": "关怀要落到能被看见、能被记录的动作上——按「四个维度与八个可观察动作 → 开口之前：先解决三类不适 → 判据分档：关怀做到什么程度 → 话术、动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 693
+      "chars": 711
     },
     {
       "dept": "护理系",
@@ -88615,7 +88615,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 809
+      "chars": 834
     },
     {
       "dept": "护理系",
@@ -88630,7 +88630,7 @@
       "name": "lunli-juece",
       "description": "伦理困境不靠高尚解决，靠把选项摆全再排序——按「四原则与它们必然的冲突 → 开口之前：把事实、价值、程序分开 → 判据分档：谁能决定，走到哪一步 → 话术、动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 707
+      "chars": 728
     },
     {
       "dept": "护理系",
@@ -88645,7 +88645,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 744
+      "chars": 766
     },
     {
       "dept": "护理系",
@@ -88660,7 +88660,7 @@
       "name": "jiaoyu-fansi",
       "description": "反思不是写感想，是把一次失误拆成可改的动作——按「反思与感想的分界线 → 开口之前：先攒素材 → 判据分档：反思做到什么深度 → 方法、动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 642
+      "chars": 660
     },
     {
       "dept": "护理系",
@@ -88675,7 +88675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 705
+      "chars": 727
     },
     {
       "dept": "护理系",
@@ -88690,7 +88690,7 @@
       "name": "zhiye-fazhan",
       "description": "人文修养是长期竞争力，因为它最难被替代——按「三个台阶与六格能力 → 开口之前：先做一次能力盘点 → 判据分档：什么时候该换方向 → 动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 605
+      "chars": 623
     },
     {
       "dept": "护理系",
@@ -88705,7 +88705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 778
+      "chars": 803
     },
     {
       "dept": "护理系",
@@ -88720,7 +88720,7 @@
       "name": "zhiliang-pingtai",
       "description": "人文要被评价，先得变成可统计的记录字段——按「三层指标与人文的位置 → 开口之前：先定评什么、为什么评 → 判据分档：这份数据能不能用来评价 → 动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 682
+      "chars": 703
     },
     {
       "dept": "护理系",

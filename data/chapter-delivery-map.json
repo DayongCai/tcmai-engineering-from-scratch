@@ -55193,7 +55193,7 @@
       "n": 7,
       "slug": "tuandui-goutong",
       "title": "第 7 章 · 团队沟通的成本不在开会，在交接的那三句话",
-      "hanzi": 2950,
+      "hanzi": 3837,
       "deliver": {
         "code": {
           "path": "departments/05-huli/19-huli-renwen-goutong/chapters/07-tuandui-goutong/code/main.js",
@@ -55291,7 +55291,7 @@
       "n": 9,
       "slug": "tongli-zhichi",
       "title": "第 9 章 · 同理心不是替人难过，是准确说出他难在哪里",
-      "hanzi": 2956,
+      "hanzi": 3679,
       "deliver": {
         "code": {
           "path": "departments/05-huli/19-huli-renwen-goutong/chapters/09-tongli-zhichi/code/main.js",
@@ -55305,7 +55305,7 @@
         },
         "testText": {
           "sharedTerms": 0,
-          "sharedNumbers": 2,
+          "sharedNumbers": 3,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {

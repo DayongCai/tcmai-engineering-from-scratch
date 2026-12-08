@@ -9534,8 +9534,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「适宜」指的是资源可及，不是风险低 · 提示词 | — | 740 | [`prompt-01-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 「适宜」指的是资源可及，不是风险低 | 「适宜」指的是资源可及，不是风险低——按「先把「适宜」两个字拆开 → 术前核对：禁忌排在适应证前面 → 四类技术的作用路径不同，观察的落点也不同 → 记录字段与三种失效模式」走一遍本章判据 | 640 | [`skill-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/skill-gaishu.md) |
-| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 751 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
-| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 645 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
+| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 772 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
+| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 662 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 急救护理学的起点是把不可逆点往前推 · 提示词 | — | 806 | [`prompt-01-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 急救护理学的起点是把不可逆点往前推 | 急救护理学的起点是把不可逆点往前推——按「体系的价值在切段，不在分类 → 分诊判据：先看会不会死，再看多久会变 → 时间窗与站位：把「尽快」换算成分钟 → 记录字段与失效模式」走一遍本章判据 | 707 | [`skill-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 老年护理的边界由功能决定，不由年龄决定 · 提示词 | — | 823 | [`prompt-01-gaishu.md`](../departments/05-huli/21-laonian-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
@@ -11318,8 +11318,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「适宜」指的是资源可及，不是风险低 · 提示词 | — | 740 | [`prompt-01-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 「适宜」指的是资源可及，不是风险低 | 「适宜」指的是资源可及，不是风险低——按「先把「适宜」两个字拆开 → 术前核对：禁忌排在适应证前面 → 四类技术的作用路径不同，观察的落点也不同 → 记录字段与三种失效模式」走一遍本章判据 | 640 | [`skill-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/skill-gaishu.md) |
-| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 751 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
-| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 645 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
+| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 772 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
+| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 662 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 急救护理学的起点是把不可逆点往前推 · 提示词 | — | 806 | [`prompt-01-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 急救护理学的起点是把不可逆点往前推 | 急救护理学的起点是把不可逆点往前推——按「体系的价值在切段，不在分类 → 分诊判据：先看会不会死，再看多久会变 → 时间窗与站位：把「尽快」换算成分钟 → 记录字段与失效模式」走一遍本章判据 | 707 | [`skill-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 老年护理的边界由功能决定，不由年龄决定 · 提示词 | — | 823 | [`prompt-01-gaishu.md`](../departments/05-huli/21-laonian-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
@@ -11339,8 +11339,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 价值观不挂在墙上，挂在你如何处理一个难缠的人 · 提示词 | — | 787 | [`prompt-02-renwen-jingshen.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/02-renwen-jingshen/outputs/prompt-02-renwen-jingshen.md) |
-| skill | 价值观不挂在墙上，挂在你如何处理一个难缠的人 | 价值观不挂在墙上，挂在你如何处理一个难缠的人——按「价值观的三种可观察形态 → 开口之前：先把自己的排序写出来 → 判据分档：价值冲突时能不能继续 → 话术、动作与时限」走一遍本章判据 | 688 | [`skill-renwen-jingshen.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/02-renwen-jingshen/outputs/skill-renwen-jingshen.md) |
+| prompt | 价值观不挂在墙上，挂在你如何处理一个难缠的人 · 提示词 | — | 808 | [`prompt-02-renwen-jingshen.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/02-renwen-jingshen/outputs/prompt-02-renwen-jingshen.md) |
+| skill | 价值观不挂在墙上，挂在你如何处理一个难缠的人 | 价值观不挂在墙上，挂在你如何处理一个难缠的人——按「价值观的三种可观察形态 → 开口之前：先把自己的排序写出来 → 判据分档：价值冲突时能不能继续 → 话术、动作与时限」走一遍本章判据 | 705 | [`skill-renwen-jingshen.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/02-renwen-jingshen/outputs/skill-renwen-jingshen.md) |
 
 #### 第 3 章 · 文化差异不在风俗清单，在谁有资格先开口
 
@@ -11348,8 +11348,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 文化差异不在风俗清单，在谁有资格先开口 · 提示词 | — | 707 | [`prompt-03-wenhua-chayi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/03-wenhua-chayi/outputs/prompt-03-wenhua-chayi.md) |
-| skill | 文化差异不在风俗清单，在谁有资格先开口 | 文化差异不在风俗清单，在谁有资格先开口——按「文化的三层：习俗、规则、假设 → 开口之前：问禁、问俗、问讳 → 判据分档：是误解、是冲突，还是越界 → 话术、动作与时限」走一遍本章判据 | 608 | [`skill-wenhua-chayi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/03-wenhua-chayi/outputs/skill-wenhua-chayi.md) |
+| prompt | 文化差异不在风俗清单，在谁有资格先开口 · 提示词 | — | 728 | [`prompt-03-wenhua-chayi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/03-wenhua-chayi/outputs/prompt-03-wenhua-chayi.md) |
+| skill | 文化差异不在风俗清单，在谁有资格先开口 | 文化差异不在风俗清单，在谁有资格先开口——按「文化的三层：习俗、规则、假设 → 开口之前：问禁、问俗、问讳 → 判据分档：是误解、是冲突，还是越界 → 话术、动作与时限」走一遍本章判据 | 625 | [`skill-wenhua-chayi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/03-wenhua-chayi/outputs/skill-wenhua-chayi.md) |
 
 #### 第 4 章 · 沟通的原理是控制信息的落差，不是把话说漂亮
 
@@ -11357,8 +11357,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 沟通的原理是控制信息的落差，不是把话说漂亮 · 提示词 | — | 761 | [`prompt-04-goutong-yuanli.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/04-goutong-yuanli/outputs/prompt-04-goutong-yuanli.md) |
-| skill | 沟通的原理是控制信息的落差，不是把话说漂亮 | 沟通的原理是控制信息的落差，不是把话说漂亮——按「六个环节与三处必然的漏 → 开口之前：定目标、定对象、定渠道 → 判据分档：他到底懂没懂 → 话术、动作与时限」走一遍本章判据 | 662 | [`skill-goutong-yuanli.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/04-goutong-yuanli/outputs/skill-goutong-yuanli.md) |
+| prompt | 沟通的原理是控制信息的落差，不是把话说漂亮 · 提示词 | — | 782 | [`prompt-04-goutong-yuanli.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/04-goutong-yuanli/outputs/prompt-04-goutong-yuanli.md) |
+| skill | 沟通的原理是控制信息的落差，不是把话说漂亮 | 沟通的原理是控制信息的落差，不是把话说漂亮——按「六个环节与三处必然的漏 → 开口之前：定目标、定对象、定渠道 → 判据分档：他到底懂没懂 → 话术、动作与时限」走一遍本章判据 | 679 | [`skill-goutong-yuanli.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/04-goutong-yuanli/outputs/skill-goutong-yuanli.md) |
 
 #### 第 5 章 · 护患沟通的成败，一半在入院那十分钟就定了
 
@@ -11366,8 +11366,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 护患沟通的成败，一半在入院那十分钟就定了 · 提示词 | — | 650 | [`prompt-05-huhuan-goutong.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/05-huhuan-goutong/outputs/prompt-05-huhuan-goutong.md) |
-| skill | 护患沟通的成败，一半在入院那十分钟就定了 | 护患沟通的成败，一半在入院那十分钟就定了——按「六个环节，各只有一个任务 → 开口之前：入院前十分钟做什么 → 判据分档：环节能不能往下推进 → 话术、动作与时限」走一遍本章判据 | 552 | [`skill-huhuan-goutong.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/05-huhuan-goutong/outputs/skill-huhuan-goutong.md) |
+| prompt | 护患沟通的成败，一半在入院那十分钟就定了 · 提示词 | — | 671 | [`prompt-05-huhuan-goutong.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/05-huhuan-goutong/outputs/prompt-05-huhuan-goutong.md) |
+| skill | 护患沟通的成败，一半在入院那十分钟就定了 | 护患沟通的成败，一半在入院那十分钟就定了——按「六个环节，各只有一个任务 → 开口之前：入院前十分钟做什么 → 判据分档：环节能不能往下推进 → 话术、动作与时限」走一遍本章判据 | 569 | [`skill-huhuan-goutong.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/05-huhuan-goutong/outputs/skill-huhuan-goutong.md) |
 
 #### 第 6 章 · 坏消息先说人话，冲突先降级再说理
 
@@ -11375,8 +11375,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 坏消息先说人话，冲突先降级再说理 · 提示词 | — | 791 | [`prompt-06-teshu-qingjing.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/06-teshu-qingjing/outputs/prompt-06-teshu-qingjing.md) |
-| skill | 坏消息先说人话，冲突先降级再说理 | 坏消息先说人话，冲突先降级再说理——按「四类情境，各自的第一件事 → 开口之前：场地、在场人、开场句 → 判据分档：能不能继续谈 → 话术、动作与时限」走一遍本章判据 | 697 | [`skill-teshu-qingjing.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/06-teshu-qingjing/outputs/skill-teshu-qingjing.md) |
+| prompt | 坏消息先说人话，冲突先降级再说理 · 提示词 | — | 812 | [`prompt-06-teshu-qingjing.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/06-teshu-qingjing/outputs/prompt-06-teshu-qingjing.md) |
+| skill | 坏消息先说人话，冲突先降级再说理 | 坏消息先说人话，冲突先降级再说理——按「四类情境，各自的第一件事 → 开口之前：场地、在场人、开场句 → 判据分档：能不能继续谈 → 话术、动作与时限」走一遍本章判据 | 714 | [`skill-teshu-qingjing.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/06-teshu-qingjing/outputs/skill-teshu-qingjing.md) |
 
 #### 第 7 章 · 团队沟通的成本不在开会，在交接的那三句话
 
@@ -11384,8 +11384,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 团队沟通的成本不在开会，在交接的那三句话 · 提示词 | — | 662 | [`prompt-07-tuandui-goutong.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/07-tuandui-goutong/outputs/prompt-07-tuandui-goutong.md) |
-| skill | 团队沟通的成本不在开会，在交接的那三句话 | 团队沟通的成本不在开会，在交接的那三句话——按「三种场景，三种判据 → 开口之前：交接前的五分钟 → 判据分档：交接、求助、冲突 → 话术、动作与时限」走一遍本章判据 | 565 | [`skill-tuandui-goutong.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/07-tuandui-goutong/outputs/skill-tuandui-goutong.md) |
+| prompt | 团队沟通的成本不在开会，在交接的那三句话 · 提示词 | — | 667 | [`prompt-07-tuandui-goutong.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/07-tuandui-goutong/outputs/prompt-07-tuandui-goutong.md) |
+| skill | 团队沟通的成本不在开会，在交接的那三句话 | 团队沟通的成本不在开会，在交接的那三句话——按「三种场景，三种判据 → 开口之前：交接前的五分钟 → 关系类别先定，话才定：护患、护际、家属 → 判据分档：交接、求助、冲突」走一遍本章判据 | 566 | [`skill-tuandui-goutong.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/07-tuandui-goutong/outputs/skill-tuandui-goutong.md) |
 
 #### 第 8 章 · 礼仪不是微笑，是让对方不用猜你的下一步
 
@@ -11393,8 +11393,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 礼仪不是微笑，是让对方不用猜你的下一步 · 提示词 | — | 729 | [`prompt-08-liyi-xingxiang.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/08-liyi-xingxiang/outputs/prompt-08-liyi-xingxiang.md) |
-| skill | 礼仪不是微笑，是让对方不用猜你的下一步 | 礼仪不是微笑，是让对方不用猜你的下一步——按「礼仪的三个功能 → 开口之前：进门前三十秒 → 判据分档：形象失分到什么程度 → 话术、动作与时限」走一遍本章判据 | 632 | [`skill-liyi-xingxiang.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/08-liyi-xingxiang/outputs/skill-liyi-xingxiang.md) |
+| prompt | 礼仪不是微笑，是让对方不用猜你的下一步 · 提示词 | — | 750 | [`prompt-08-liyi-xingxiang.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/08-liyi-xingxiang/outputs/prompt-08-liyi-xingxiang.md) |
+| skill | 礼仪不是微笑，是让对方不用猜你的下一步 | 礼仪不是微笑，是让对方不用猜你的下一步——按「礼仪的三个功能 → 开口之前：进门前三十秒 → 判据分档：形象失分到什么程度 → 话术、动作与时限」走一遍本章判据 | 649 | [`skill-liyi-xingxiang.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/08-liyi-xingxiang/outputs/skill-liyi-xingxiang.md) |
 
 #### 第 9 章 · 同理心不是替人难过，是准确说出他难在哪里
 
@@ -11402,8 +11402,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 同理心不是替人难过，是准确说出他难在哪里 · 提示词 | — | 751 | [`prompt-09-tongli-zhichi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/09-tongli-zhichi/outputs/prompt-09-tongli-zhichi.md) |
-| skill | 同理心不是替人难过，是准确说出他难在哪里 | 同理心不是替人难过，是准确说出他难在哪里——按「四个动作与三层深度 → 开口之前：先分清情绪与诉求 → 判据分档：情感支持到什么程度 → 话术、动作与时限」走一遍本章判据 | 652 | [`skill-tongli-zhichi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/09-tongli-zhichi/outputs/skill-tongli-zhichi.md) |
+| prompt | 同理心不是替人难过，是准确说出他难在哪里 · 提示词 | — | 727 | [`prompt-09-tongli-zhichi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/09-tongli-zhichi/outputs/prompt-09-tongli-zhichi.md) |
+| skill | 同理心不是替人难过，是准确说出他难在哪里 | 同理心不是替人难过，是准确说出他难在哪里——按「四个动作与三层深度 → 开口之前：先分清情绪与诉求 → 心理社会支持：需求 → 资源 → 方式 → 转介 → 判据分档：情感支持到什么程度」走一遍本章判据 | 624 | [`skill-tongli-zhichi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/09-tongli-zhichi/outputs/skill-tongli-zhichi.md) |
 
 #### 第 10 章 · 关怀要落到能被看见、能被记录的动作上
 
@@ -11411,8 +11411,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 关怀要落到能被看见、能被记录的动作上 · 提示词 | — | 790 | [`prompt-10-renwen-shijian.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/10-renwen-shijian/outputs/prompt-10-renwen-shijian.md) |
-| skill | 关怀要落到能被看见、能被记录的动作上 | 关怀要落到能被看见、能被记录的动作上——按「四个维度与八个可观察动作 → 开口之前：先解决三类不适 → 判据分档：关怀做到什么程度 → 话术、动作与时限」走一遍本章判据 | 693 | [`skill-renwen-shijian.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/10-renwen-shijian/outputs/skill-renwen-shijian.md) |
+| prompt | 关怀要落到能被看见、能被记录的动作上 · 提示词 | — | 812 | [`prompt-10-renwen-shijian.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/10-renwen-shijian/outputs/prompt-10-renwen-shijian.md) |
+| skill | 关怀要落到能被看见、能被记录的动作上 | 关怀要落到能被看见、能被记录的动作上——按「四个维度与八个可观察动作 → 开口之前：先解决三类不适 → 判据分档：关怀做到什么程度 → 话术、动作与时限」走一遍本章判据 | 711 | [`skill-renwen-shijian.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/10-renwen-shijian/outputs/skill-renwen-shijian.md) |
 
 #### 第 11 章 · 伦理困境不靠高尚解决，靠把选项摆全再排序
 
@@ -11420,8 +11420,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 伦理困境不靠高尚解决，靠把选项摆全再排序 · 提示词 | — | 809 | [`prompt-11-lunli-juece.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/11-lunli-juece/outputs/prompt-11-lunli-juece.md) |
-| skill | 伦理困境不靠高尚解决，靠把选项摆全再排序 | 伦理困境不靠高尚解决，靠把选项摆全再排序——按「四原则与它们必然的冲突 → 开口之前：把事实、价值、程序分开 → 判据分档：谁能决定，走到哪一步 → 话术、动作与时限」走一遍本章判据 | 707 | [`skill-lunli-juece.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/11-lunli-juece/outputs/skill-lunli-juece.md) |
+| prompt | 伦理困境不靠高尚解决，靠把选项摆全再排序 · 提示词 | — | 834 | [`prompt-11-lunli-juece.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/11-lunli-juece/outputs/prompt-11-lunli-juece.md) |
+| skill | 伦理困境不靠高尚解决，靠把选项摆全再排序 | 伦理困境不靠高尚解决，靠把选项摆全再排序——按「四原则与它们必然的冲突 → 开口之前：把事实、价值、程序分开 → 判据分档：谁能决定，走到哪一步 → 话术、动作与时限」走一遍本章判据 | 728 | [`skill-lunli-juece.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/11-lunli-juece/outputs/skill-lunli-juece.md) |
 
 #### 第 12 章 · 反思不是写感想，是把一次失误拆成可改的动作
 
@@ -11429,8 +11429,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 反思不是写感想，是把一次失误拆成可改的动作 · 提示词 | — | 744 | [`prompt-12-jiaoyu-fansi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/12-jiaoyu-fansi/outputs/prompt-12-jiaoyu-fansi.md) |
-| skill | 反思不是写感想，是把一次失误拆成可改的动作 | 反思不是写感想，是把一次失误拆成可改的动作——按「反思与感想的分界线 → 开口之前：先攒素材 → 判据分档：反思做到什么深度 → 方法、动作与时限」走一遍本章判据 | 642 | [`skill-jiaoyu-fansi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/12-jiaoyu-fansi/outputs/skill-jiaoyu-fansi.md) |
+| prompt | 反思不是写感想，是把一次失误拆成可改的动作 · 提示词 | — | 766 | [`prompt-12-jiaoyu-fansi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/12-jiaoyu-fansi/outputs/prompt-12-jiaoyu-fansi.md) |
+| skill | 反思不是写感想，是把一次失误拆成可改的动作 | 反思不是写感想，是把一次失误拆成可改的动作——按「反思与感想的分界线 → 开口之前：先攒素材 → 判据分档：反思做到什么深度 → 方法、动作与时限」走一遍本章判据 | 660 | [`skill-jiaoyu-fansi.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/12-jiaoyu-fansi/outputs/skill-jiaoyu-fansi.md) |
 
 #### 第 13 章 · 人文修养是长期竞争力，因为它最难被替代
 
@@ -11438,8 +11438,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 人文修养是长期竞争力，因为它最难被替代 · 提示词 | — | 705 | [`prompt-13-zhiye-fazhan.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/13-zhiye-fazhan/outputs/prompt-13-zhiye-fazhan.md) |
-| skill | 人文修养是长期竞争力，因为它最难被替代 | 人文修养是长期竞争力，因为它最难被替代——按「三个台阶与六格能力 → 开口之前：先做一次能力盘点 → 判据分档：什么时候该换方向 → 动作与时限」走一遍本章判据 | 605 | [`skill-zhiye-fazhan.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/13-zhiye-fazhan/outputs/skill-zhiye-fazhan.md) |
+| prompt | 人文修养是长期竞争力，因为它最难被替代 · 提示词 | — | 727 | [`prompt-13-zhiye-fazhan.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/13-zhiye-fazhan/outputs/prompt-13-zhiye-fazhan.md) |
+| skill | 人文修养是长期竞争力，因为它最难被替代 | 人文修养是长期竞争力，因为它最难被替代——按「三个台阶与六格能力 → 开口之前：先做一次能力盘点 → 判据分档：什么时候该换方向 → 动作与时限」走一遍本章判据 | 623 | [`skill-zhiye-fazhan.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/13-zhiye-fazhan/outputs/skill-zhiye-fazhan.md) |
 
 #### 第 14 章 · 人文要被评价，先得变成可统计的记录字段
 
@@ -11447,8 +11447,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 人文要被评价，先得变成可统计的记录字段 · 提示词 | — | 778 | [`prompt-14-zhiliang-pingtai.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/14-zhiliang-pingtai/outputs/prompt-14-zhiliang-pingtai.md) |
-| skill | 人文要被评价，先得变成可统计的记录字段 | 人文要被评价，先得变成可统计的记录字段——按「三层指标与人文的位置 → 开口之前：先定评什么、为什么评 → 判据分档：这份数据能不能用来评价 → 动作与时限」走一遍本章判据 | 682 | [`skill-zhiliang-pingtai.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/14-zhiliang-pingtai/outputs/skill-zhiliang-pingtai.md) |
+| prompt | 人文要被评价，先得变成可统计的记录字段 · 提示词 | — | 803 | [`prompt-14-zhiliang-pingtai.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/14-zhiliang-pingtai/outputs/prompt-14-zhiliang-pingtai.md) |
+| skill | 人文要被评价，先得变成可统计的记录字段 | 人文要被评价，先得变成可统计的记录字段——按「三层指标与人文的位置 → 开口之前：先定评什么、为什么评 → 判据分档：这份数据能不能用来评价 → 动作与时限」走一遍本章判据 | 703 | [`skill-zhiliang-pingtai.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/14-zhiliang-pingtai/outputs/skill-zhiliang-pingtai.md) |
 
 ### 急救护理学
 
@@ -11462,8 +11462,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「适宜」指的是资源可及，不是风险低 · 提示词 | — | 740 | [`prompt-01-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 「适宜」指的是资源可及，不是风险低 | 「适宜」指的是资源可及，不是风险低——按「先把「适宜」两个字拆开 → 术前核对：禁忌排在适应证前面 → 四类技术的作用路径不同，观察的落点也不同 → 记录字段与三种失效模式」走一遍本章判据 | 640 | [`skill-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/skill-gaishu.md) |
-| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 751 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
-| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 645 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
+| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 772 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
+| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 662 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 急救护理学的起点是把不可逆点往前推 · 提示词 | — | 806 | [`prompt-01-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 急救护理学的起点是把不可逆点往前推 | 急救护理学的起点是把不可逆点往前推——按「体系的价值在切段，不在分类 → 分诊判据：先看会不会死，再看多久会变 → 时间窗与站位：把「尽快」换算成分钟 → 记录字段与失效模式」走一遍本章判据 | 707 | [`skill-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 老年护理的边界由功能决定，不由年龄决定 · 提示词 | — | 823 | [`prompt-01-gaishu.md`](../departments/05-huli/21-laonian-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
@@ -11652,8 +11652,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「适宜」指的是资源可及，不是风险低 · 提示词 | — | 740 | [`prompt-01-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 「适宜」指的是资源可及，不是风险低 | 「适宜」指的是资源可及，不是风险低——按「先把「适宜」两个字拆开 → 术前核对：禁忌排在适应证前面 → 四类技术的作用路径不同，观察的落点也不同 → 记录字段与三种失效模式」走一遍本章判据 | 640 | [`skill-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/skill-gaishu.md) |
-| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 751 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
-| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 645 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
+| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 772 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
+| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 662 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 急救护理学的起点是把不可逆点往前推 · 提示词 | — | 806 | [`prompt-01-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 急救护理学的起点是把不可逆点往前推 | 急救护理学的起点是把不可逆点往前推——按「体系的价值在切段，不在分类 → 分诊判据：先看会不会死，再看多久会变 → 时间窗与站位：把「尽快」换算成分钟 → 记录字段与失效模式」走一遍本章判据 | 707 | [`skill-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 老年护理的边界由功能决定，不由年龄决定 · 提示词 | — | 823 | [`prompt-01-gaishu.md`](../departments/05-huli/21-laonian-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
@@ -11842,8 +11842,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「适宜」指的是资源可及，不是风险低 · 提示词 | — | 740 | [`prompt-01-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 「适宜」指的是资源可及，不是风险低 | 「适宜」指的是资源可及，不是风险低——按「先把「适宜」两个字拆开 → 术前核对：禁忌排在适应证前面 → 四类技术的作用路径不同，观察的落点也不同 → 记录字段与三种失效模式」走一遍本章判据 | 640 | [`skill-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/skill-gaishu.md) |
-| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 751 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
-| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 645 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
+| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 772 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
+| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 662 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 急救护理学的起点是把不可逆点往前推 · 提示词 | — | 806 | [`prompt-01-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 急救护理学的起点是把不可逆点往前推 | 急救护理学的起点是把不可逆点往前推——按「体系的价值在切段，不在分类 → 分诊判据：先看会不会死，再看多久会变 → 时间窗与站位：把「尽快」换算成分钟 → 记录字段与失效模式」走一遍本章判据 | 707 | [`skill-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 老年护理的边界由功能决定，不由年龄决定 · 提示词 | — | 823 | [`prompt-01-gaishu.md`](../departments/05-huli/21-laonian-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
@@ -12034,8 +12034,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「适宜」指的是资源可及，不是风险低 · 提示词 | — | 740 | [`prompt-01-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 「适宜」指的是资源可及，不是风险低 | 「适宜」指的是资源可及，不是风险低——按「先把「适宜」两个字拆开 → 术前核对：禁忌排在适应证前面 → 四类技术的作用路径不同，观察的落点也不同 → 记录字段与三种失效模式」走一遍本章判据 | 640 | [`skill-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/skill-gaishu.md) |
-| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 751 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
-| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 645 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
+| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 772 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
+| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 662 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 急救护理学的起点是把不可逆点往前推 · 提示词 | — | 806 | [`prompt-01-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 急救护理学的起点是把不可逆点往前推 | 急救护理学的起点是把不可逆点往前推——按「体系的价值在切段，不在分类 → 分诊判据：先看会不会死，再看多久会变 → 时间窗与站位：把「尽快」换算成分钟 → 记录字段与失效模式」走一遍本章判据 | 707 | [`skill-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 老年护理的边界由功能决定，不由年龄决定 · 提示词 | — | 823 | [`prompt-01-gaishu.md`](../departments/05-huli/21-laonian-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
@@ -12224,8 +12224,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「适宜」指的是资源可及，不是风险低 · 提示词 | — | 740 | [`prompt-01-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 「适宜」指的是资源可及，不是风险低 | 「适宜」指的是资源可及，不是风险低——按「先把「适宜」两个字拆开 → 术前核对：禁忌排在适应证前面 → 四类技术的作用路径不同，观察的落点也不同 → 记录字段与三种失效模式」走一遍本章判据 | 640 | [`skill-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/skill-gaishu.md) |
-| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 751 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
-| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 645 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
+| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 772 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
+| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 662 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 急救护理学的起点是把不可逆点往前推 · 提示词 | — | 806 | [`prompt-01-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 急救护理学的起点是把不可逆点往前推 | 急救护理学的起点是把不可逆点往前推——按「体系的价值在切段，不在分类 → 分诊判据：先看会不会死，再看多久会变 → 时间窗与站位：把「尽快」换算成分钟 → 记录字段与失效模式」走一遍本章判据 | 707 | [`skill-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 老年护理的边界由功能决定，不由年龄决定 · 提示词 | — | 823 | [`prompt-01-gaishu.md`](../departments/05-huli/21-laonian-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
@@ -12416,8 +12416,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「适宜」指的是资源可及，不是风险低 · 提示词 | — | 740 | [`prompt-01-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 「适宜」指的是资源可及，不是风险低 | 「适宜」指的是资源可及，不是风险低——按「先把「适宜」两个字拆开 → 术前核对：禁忌排在适应证前面 → 四类技术的作用路径不同，观察的落点也不同 → 记录字段与三种失效模式」走一遍本章判据 | 640 | [`skill-gaishu.md`](../departments/05-huli/04-zhongyi-huli-jishu/chapters/01-gaishu/outputs/skill-gaishu.md) |
-| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 751 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
-| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 645 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
+| prompt | 人文修养的底子是「把人当人」的可核对动作 · 提示词 | — | 772 | [`prompt-01-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
+| skill | 人文修养的底子是「把人当人」的可核对动作 | 人文修养的底子是「把人当人」的可核对动作——按「人文的三个层次，只有最外层能被看见 → 开口之前：三样东西必须先知道 → 判据分档：什么时候可以继续，什么时候必须停 → 六个动作与各自的时限」走一遍本章判据 | 662 | [`skill-gaishu.md`](../departments/05-huli/19-huli-renwen-goutong/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 急救护理学的起点是把不可逆点往前推 · 提示词 | — | 806 | [`prompt-01-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |
 | skill | 急救护理学的起点是把不可逆点往前推 | 急救护理学的起点是把不可逆点往前推——按「体系的价值在切段，不在分类 → 分诊判据：先看会不会死，再看多久会变 → 时间窗与站位：把「尽快」换算成分钟 → 记录字段与失效模式」走一遍本章判据 | 707 | [`skill-gaishu.md`](../departments/05-huli/20-jijiu-huli-xue/chapters/01-gaishu/outputs/skill-gaishu.md) |
 | prompt | 老年护理的边界由功能决定，不由年龄决定 · 提示词 | — | 823 | [`prompt-01-gaishu.md`](../departments/05-huli/21-laonian-huli-xue/chapters/01-gaishu/outputs/prompt-01-gaishu.md) |

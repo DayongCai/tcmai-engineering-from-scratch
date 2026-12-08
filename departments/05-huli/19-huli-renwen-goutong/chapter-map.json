@@ -88,10 +88,9 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2950,
-      "citation": "教材·第7、9章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-renwen-goutong"
+      "chars": 3837,
+      "citation": "教材·第7章（团队沟通与协作）+ 教材·第9章（人际关系的类别与调节，合章并入本章）｜ **参考件状态：** 教材源正文层在 `textbooks/05-huli/19-huli-renwen-goutong/`，引用只到章、节，不引原文。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "08-liyi-xingxiang",
@@ -113,10 +112,9 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2956,
-      "citation": "教材·第10、12章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-renwen-goutong"
+      "chars": 3679,
+      "citation": "教材·第10章（同理心与情感支持）+ 教材·第12章（心理社会支持的要求，合章并入本章）｜ **参考件状态：** 教材源正文层在 `textbooks/05-huli/19-huli-renwen-goutong/`，引用只到章、节；心理问题的识别与转介，以所在机构流程与专业人员判断为准。",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "10-renwen-shijian",
