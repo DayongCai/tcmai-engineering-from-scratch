@@ -510,7 +510,7 @@
       "n": 1,
       "slug": "gaishu-gongjushu",
       "title": "第 1 章 · 查得到不等于引得对：工具书是取证链的第一环",
-      "hanzi": 3429,
+      "hanzi": 3451,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/02-yi-gu-wen/chapters/01-gaishu-gongjushu/code/main.js",
@@ -559,7 +559,7 @@
       "n": 2,
       "slug": "hanzi-cihui",
       "title": "第 2 章 · 用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据",
-      "hanzi": 3184,
+      "hanzi": 3206,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/02-yi-gu-wen/chapters/02-hanzi-cihui/code/main.js",
@@ -608,7 +608,7 @@
       "n": 3,
       "slug": "yufa",
       "title": "第 3 章 · 语法不是贴标签：它是给歧义句定出唯一读法的手续",
-      "hanzi": 3211,
+      "hanzi": 3233,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/02-yi-gu-wen/chapters/03-yufa/code/main.js",
@@ -657,7 +657,7 @@
       "n": 4,
       "slug": "duanju-jinyi",
       "title": "第 4 章 · 断句不是加标点：一处断错，病位与治法一起改写",
-      "hanzi": 3423,
+      "hanzi": 3445,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/02-yi-gu-wen/chapters/04-duanju-jinyi/code/main.js",
@@ -706,7 +706,7 @@
       "n": 5,
       "slug": "zhuanji",
       "title": "第 5 章 · 读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据",
-      "hanzi": 3134,
+      "hanzi": 3156,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/02-yi-gu-wen/chapters/05-zhuanji/code/main.js",
@@ -755,7 +755,7 @@
       "n": 6,
       "slug": "yijing-yilun",
       "title": "第 6 章 · 医论读的是论证，不是警句：一句名言脱离上下文就不能引用",
-      "hanzi": 3173,
+      "hanzi": 3195,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/02-yi-gu-wen/chapters/06-yijing-yilun/code/main.js",
@@ -804,7 +804,7 @@
       "n": 7,
       "slug": "xuwen-yian",
       "title": "第 7 章 · 序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单",
-      "hanzi": 3571,
+      "hanzi": 3593,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/02-yi-gu-wen/chapters/07-xuwen-yian/code/main.js",
@@ -853,7 +853,7 @@
       "n": 8,
       "slug": "shuzi-renwen",
       "title": "第 8 章 · 检索不是回答：词频给出的是候选，不是结论",
-      "hanzi": 3037,
+      "hanzi": 3059,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/02-yi-gu-wen/chapters/08-shuzi-renwen/code/main.js",

@@ -317,8 +317,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 查得到不等于引得对：工具书是取证链的第一环 · 提示词 | — | 904 | [`prompt-01-gaishu-gongjushu.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/01-gaishu-gongjushu/outputs/prompt-01-gaishu-gongjushu.md) |
-| skill | 查得到不等于引得对：工具书是取证链的第一环 | 查得到不等于引得对：工具书是取证链的第一环——按「三种字书不在同一层：形、义、音各有其司 → 部首数从 540 到 214 再到 201：查检法本身就是一部学术史 → 一次查检要留下六个字段 → 三种失效模式与一条共同的判据」走一遍本章判据 | 804 | [`skill-gaishu-gongjushu.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/01-gaishu-gongjushu/outputs/skill-gaishu-gongjushu.md) |
+| prompt | 查得到不等于引得对：工具书是取证链的第一环 · 提示词 | — | 927 | [`prompt-01-gaishu-gongjushu.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/01-gaishu-gongjushu/outputs/prompt-01-gaishu-gongjushu.md) |
+| skill | 查得到不等于引得对：工具书是取证链的第一环 | 查得到不等于引得对：工具书是取证链的第一环——按「三种字书不在同一层：形、义、音各有其司 → 部首数从 540 到 214 再到 201：查检法本身就是一部学术史 → 一次查检要留下六个字段 → 三种失效模式与一条共同的判据」走一遍本章判据 | 823 | [`skill-gaishu-gongjushu.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/01-gaishu-gongjushu/outputs/skill-gaishu-gongjushu.md) |
 
 #### 第 2 章 · 用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据
 
@@ -326,8 +326,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据 · 提示词 | — | 971 | [`prompt-02-hanzi-cihui.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/02-hanzi-cihui/outputs/prompt-02-hanzi-cihui.md) |
-| skill | 用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据 | 用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据——按「四类关系，四张不同的证据单 → 词义的三条移动路线，与一类不能拆的词 → 训诂三法各证到哪一层 → 一次辨字的记录字段，与校勘四法」走一遍本章判据 | 855 | [`skill-hanzi-cihui.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/02-hanzi-cihui/outputs/skill-hanzi-cihui.md) |
+| prompt | 用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据 · 提示词 | — | 994 | [`prompt-02-hanzi-cihui.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/02-hanzi-cihui/outputs/prompt-02-hanzi-cihui.md) |
+| skill | 用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据 | 用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据——按「四类关系，四张不同的证据单 → 词义的三条移动路线，与一类不能拆的词 → 训诂三法各证到哪一层 → 一次辨字的记录字段，与校勘四法」走一遍本章判据 | 874 | [`skill-hanzi-cihui.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/02-hanzi-cihui/outputs/skill-hanzi-cihui.md) |
 
 #### 第 3 章 · 语法不是贴标签：它是给歧义句定出唯一读法的手续
 
@@ -335,8 +335,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 语法不是贴标签：它是给歧义句定出唯一读法的手续 · 提示词 | — | 957 | [`prompt-03-yufa.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/03-yufa/outputs/prompt-03-yufa.md) |
-| skill | 语法不是贴标签：它是给歧义句定出唯一读法的手续 | 语法不是贴标签：它是给歧义句定出唯一读法的手续——按「判断句：五种形式，一条判据 → 被动句：「于」字最险，施受关系说了算 → 语序与省略：前置有三条件，补足有上限 → 一次析句的记录格式与三种失效」走一遍本章判据 | 843 | [`skill-yufa.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/03-yufa/outputs/skill-yufa.md) |
+| prompt | 语法不是贴标签：它是给歧义句定出唯一读法的手续 · 提示词 | — | 978 | [`prompt-03-yufa.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/03-yufa/outputs/prompt-03-yufa.md) |
+| skill | 语法不是贴标签：它是给歧义句定出唯一读法的手续 | 语法不是贴标签：它是给歧义句定出唯一读法的手续——按「判断句：五种形式，一条判据 → 被动句：「于」字最险，施受关系说了算 → 语序与省略：前置有三条件，补足有上限 → 一次析句的记录格式与三种失效」走一遍本章判据 | 860 | [`skill-yufa.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/03-yufa/outputs/skill-yufa.md) |
 
 #### 第 4 章 · 断句不是加标点：一处断错，病位与治法一起改写
 
@@ -344,8 +344,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 断句不是加标点：一处断错，病位与治法一起改写 · 提示词 | — | 907 | [`prompt-04-duanju-jinyi.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/04-duanju-jinyi/outputs/prompt-04-duanju-jinyi.md) |
-| skill | 断句不是加标点：一处断错，病位与治法一起改写 | 断句不是加标点：一处断错，病位与治法一起改写——按「六类误断，其实只有一条根 → 辨正四步：疑点、版本、训诂、文意 → 今译四法：对译为主，其余三法各有上限 → 一份单子：断句与今译共用」走一遍本章判据 | 802 | [`skill-duanju-jinyi.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/04-duanju-jinyi/outputs/skill-duanju-jinyi.md) |
+| prompt | 断句不是加标点：一处断错，病位与治法一起改写 · 提示词 | — | 930 | [`prompt-04-duanju-jinyi.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/04-duanju-jinyi/outputs/prompt-04-duanju-jinyi.md) |
+| skill | 断句不是加标点：一处断错，病位与治法一起改写 | 断句不是加标点：一处断错，病位与治法一起改写——按「六类误断，其实只有一条根 → 辨正四步：疑点、版本、训诂、文意 → 今译四法：对译为主，其余三法各有上限 → 一份单子：断句与今译共用」走一遍本章判据 | 821 | [`skill-duanju-jinyi.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/04-duanju-jinyi/outputs/skill-duanju-jinyi.md) |
 
 #### 第 5 章 · 读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据
 
@@ -353,8 +353,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据 · 提示词 | — | 955 | [`prompt-05-zhuanji.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/05-zhuanji/outputs/prompt-05-zhuanji.md) |
-| skill | 读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据 | 读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据——按「传记要读的六个字段 → 一个「郑」字牵出一串注：异文是传记的第一道关 → 把神异情节降一级：传说不是不能读，是不能当史料 → 记录字段与三种失效」走一遍本章判据 | 838 | [`skill-zhuanji.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/05-zhuanji/outputs/skill-zhuanji.md) |
+| prompt | 读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据 · 提示词 | — | 976 | [`prompt-05-zhuanji.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/05-zhuanji/outputs/prompt-05-zhuanji.md) |
+| skill | 读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据 | 读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据——按「传记要读的六个字段 → 一个「郑」字牵出一串注：异文是传记的第一道关 → 把神异情节降一级：传说不是不能读，是不能当史料 → 记录字段与三种失效」走一遍本章判据 | 855 | [`skill-zhuanji.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/05-zhuanji/outputs/skill-zhuanji.md) |
 
 #### 第 6 章 · 医论读的是论证，不是警句：一句名言脱离上下文就不能引用
 
@@ -362,8 +362,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 医论读的是论证，不是警句：一句名言脱离上下文就不能引用 · 提示词 | — | 904 | [`prompt-06-yijing-yilun.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/06-yijing-yilun/outputs/prompt-06-yijing-yilun.md) |
-| skill | 医论读的是论证，不是警句：一句名言脱离上下文就不能引用 | 医论读的是论证，不是警句：一句名言脱离上下文就不能引用——按「说理文的骨架：现状、病因、后果、对策 → 引用一个动作，要交代四件事 → 注家异说怎么排：一条「佩」字的教训 → 记录字段与三种失效」走一遍本章判据 | 794 | [`skill-yijing-yilun.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/06-yijing-yilun/outputs/skill-yijing-yilun.md) |
+| prompt | 医论读的是论证，不是警句：一句名言脱离上下文就不能引用 · 提示词 | — | 925 | [`prompt-06-yijing-yilun.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/06-yijing-yilun/outputs/prompt-06-yijing-yilun.md) |
+| skill | 医论读的是论证，不是警句：一句名言脱离上下文就不能引用 | 医论读的是论证，不是警句：一句名言脱离上下文就不能引用——按「说理文的骨架：现状、病因、后果、对策 → 引用一个动作，要交代四件事 → 注家异说怎么排：一条「佩」字的教训 → 记录字段与三种失效」走一遍本章判据 | 811 | [`skill-yijing-yilun.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/06-yijing-yilun/outputs/skill-yijing-yilun.md) |
 
 #### 第 7 章 · 序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单
 
@@ -371,8 +371,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单 · 提示词 | — | 884 | [`prompt-07-xuwen-yian.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/07-xuwen-yian/outputs/prompt-07-xuwen-yian.md) |
-| skill | 序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单 | 序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单——按「序文：一部书的六个必答项 → 医案：从「议病式」到一份可核的案 → 文体与纪年：庚寅是哪一年，古方一升是多少 → 记录字段与三种失效」走一遍本章判据 | 769 | [`skill-xuwen-yian.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/07-xuwen-yian/outputs/skill-xuwen-yian.md) |
+| prompt | 序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单 · 提示词 | — | 909 | [`prompt-07-xuwen-yian.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/07-xuwen-yian/outputs/prompt-07-xuwen-yian.md) |
+| skill | 序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单 | 序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单——按「序文：一部书的六个必答项 → 医案：从「议病式」到一份可核的案 → 文体与纪年：庚寅是哪一年，古方一升是多少 → 记录字段与三种失效」走一遍本章判据 | 790 | [`skill-xuwen-yian.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/07-xuwen-yian/outputs/skill-xuwen-yian.md) |
 
 #### 第 8 章 · 检索不是回答：词频给出的是候选，不是结论
 
@@ -380,8 +380,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 检索不是回答：词频给出的是候选，不是结论 · 提示词 | — | 867 | [`prompt-08-shuzi-renwen.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/08-shuzi-renwen/outputs/prompt-08-shuzi-renwen.md) |
-| skill | 检索不是回答：词频给出的是候选，不是结论 | 检索不是回答：词频给出的是候选，不是结论——按「数字化的三级，失真各有其形 → 一次检索要报三个数 → 语料库的三种失败：分词、通假、异文 → 记录字段与三种失效」走一遍本章判据 | 764 | [`skill-shuzi-renwen.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/08-shuzi-renwen/outputs/skill-shuzi-renwen.md) |
+| prompt | 检索不是回答：词频给出的是候选，不是结论 · 提示词 | — | 889 | [`prompt-08-shuzi-renwen.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/08-shuzi-renwen/outputs/prompt-08-shuzi-renwen.md) |
+| skill | 检索不是回答：词频给出的是候选，不是结论 | 检索不是回答：词频给出的是候选，不是结论——按「数字化的三级，失真各有其形 → 一次检索要报三个数 → 语料库的三种失败：分词、通假、异文 → 记录字段与三种失效」走一遍本章判据 | 782 | [`skill-shuzi-renwen.md`](../departments/01-zhongyi/02-yi-gu-wen/chapters/08-shuzi-renwen/outputs/skill-shuzi-renwen.md) |
 
 ### 中国医学史
 

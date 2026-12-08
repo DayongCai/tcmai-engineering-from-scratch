@@ -239,14 +239,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/01-gaishu-gongjushu/outputs/prompt-01-gaishu-gongjushu.md",
                   "title": "查得到不等于引得对：工具书是取证链的第一环 · 提示词",
                   "description": null,
-                  "chars": 904
+                  "chars": 927
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/01-gaishu-gongjushu/outputs/skill-gaishu-gongjushu.md",
                   "title": "查得到不等于引得对：工具书是取证链的第一环",
                   "description": "查得到不等于引得对：工具书是取证链的第一环——按「三种字书不在同一层：形、义、音各有其司 → 部首数从 540 到 214 再到 201：查检法本身就是一部学术史 → 一次查检要留下六个字段 → 三种失效模式与一条共同的判据」走一遍本章判据",
-                  "chars": 804
+                  "chars": 823
                 }
               ]
             },
@@ -259,14 +259,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/02-hanzi-cihui/outputs/prompt-02-hanzi-cihui.md",
                   "title": "用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据 · 提示词",
                   "description": null,
-                  "chars": 971
+                  "chars": 994
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/02-hanzi-cihui/outputs/skill-hanzi-cihui.md",
                   "title": "用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据",
                   "description": "用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据——按「四类关系，四张不同的证据单 → 词义的三条移动路线，与一类不能拆的词 → 训诂三法各证到哪一层 → 一次辨字的记录字段，与校勘四法」走一遍本章判据",
-                  "chars": 855
+                  "chars": 874
                 }
               ]
             },
@@ -279,14 +279,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/03-yufa/outputs/prompt-03-yufa.md",
                   "title": "语法不是贴标签：它是给歧义句定出唯一读法的手续 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 978
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/03-yufa/outputs/skill-yufa.md",
                   "title": "语法不是贴标签：它是给歧义句定出唯一读法的手续",
                   "description": "语法不是贴标签：它是给歧义句定出唯一读法的手续——按「判断句：五种形式，一条判据 → 被动句：「于」字最险，施受关系说了算 → 语序与省略：前置有三条件，补足有上限 → 一次析句的记录格式与三种失效」走一遍本章判据",
-                  "chars": 843
+                  "chars": 860
                 }
               ]
             },
@@ -299,14 +299,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/04-duanju-jinyi/outputs/prompt-04-duanju-jinyi.md",
                   "title": "断句不是加标点：一处断错，病位与治法一起改写 · 提示词",
                   "description": null,
-                  "chars": 907
+                  "chars": 930
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/04-duanju-jinyi/outputs/skill-duanju-jinyi.md",
                   "title": "断句不是加标点：一处断错，病位与治法一起改写",
                   "description": "断句不是加标点：一处断错，病位与治法一起改写——按「六类误断，其实只有一条根 → 辨正四步：疑点、版本、训诂、文意 → 今译四法：对译为主，其余三法各有上限 → 一份单子：断句与今译共用」走一遍本章判据",
-                  "chars": 802
+                  "chars": 821
                 }
               ]
             },
@@ -319,14 +319,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/05-zhuanji/outputs/prompt-05-zhuanji.md",
                   "title": "读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据 · 提示词",
                   "description": null,
-                  "chars": 955
+                  "chars": 976
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/05-zhuanji/outputs/skill-zhuanji.md",
                   "title": "读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据",
                   "description": "读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据——按「传记要读的六个字段 → 一个「郑」字牵出一串注：异文是传记的第一道关 → 把神异情节降一级：传说不是不能读，是不能当史料 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 838
+                  "chars": 855
                 }
               ]
             },
@@ -339,14 +339,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/06-yijing-yilun/outputs/prompt-06-yijing-yilun.md",
                   "title": "医论读的是论证，不是警句：一句名言脱离上下文就不能引用 · 提示词",
                   "description": null,
-                  "chars": 904
+                  "chars": 925
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/06-yijing-yilun/outputs/skill-yijing-yilun.md",
                   "title": "医论读的是论证，不是警句：一句名言脱离上下文就不能引用",
                   "description": "医论读的是论证，不是警句：一句名言脱离上下文就不能引用——按「说理文的骨架：现状、病因、后果、对策 → 引用一个动作，要交代四件事 → 注家异说怎么排：一条「佩」字的教训 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 794
+                  "chars": 811
                 }
               ]
             },
@@ -359,14 +359,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/07-xuwen-yian/outputs/prompt-07-xuwen-yian.md",
                   "title": "序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单 · 提示词",
                   "description": null,
-                  "chars": 884
+                  "chars": 909
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/07-xuwen-yian/outputs/skill-xuwen-yian.md",
                   "title": "序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单",
                   "description": "序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单——按「序文：一部书的六个必答项 → 医案：从「议病式」到一份可核的案 → 文体与纪年：庚寅是哪一年，古方一升是多少 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 769
+                  "chars": 790
                 }
               ]
             },
@@ -379,14 +379,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/08-shuzi-renwen/outputs/prompt-08-shuzi-renwen.md",
                   "title": "检索不是回答：词频给出的是候选，不是结论 · 提示词",
                   "description": null,
-                  "chars": 867
+                  "chars": 889
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/08-shuzi-renwen/outputs/skill-shuzi-renwen.md",
                   "title": "检索不是回答：词频给出的是候选，不是结论",
                   "description": "检索不是回答：词频给出的是候选，不是结论——按「数字化的三级，失真各有其形 → 一次检索要报三个数 → 语料库的三种失败：分词、通假、异文 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 764
+                  "chars": 782
                 }
               ]
             }
@@ -55025,7 +55025,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 904
+      "chars": 927
     },
     {
       "dept": "中医系",
@@ -55040,7 +55040,7 @@
       "name": "gaishu-gongjushu",
       "description": "查得到不等于引得对：工具书是取证链的第一环——按「三种字书不在同一层：形、义、音各有其司 → 部首数从 540 到 214 再到 201：查检法本身就是一部学术史 → 一次查检要留下六个字段 → 三种失效模式与一条共同的判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 804
+      "chars": 823
     },
     {
       "dept": "中医系",
@@ -55055,7 +55055,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 971
+      "chars": 994
     },
     {
       "dept": "中医系",
@@ -55070,7 +55070,7 @@
       "name": "hanzi-cihui",
       "description": "用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据——按「四类关系，四张不同的证据单 → 词义的三条移动路线，与一类不能拆的词 → 训诂三法各证到哪一层 → 一次辨字的记录字段，与校勘四法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 855
+      "chars": 874
     },
     {
       "dept": "中医系",
@@ -55085,7 +55085,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 957
+      "chars": 978
     },
     {
       "dept": "中医系",
@@ -55100,7 +55100,7 @@
       "name": "yufa",
       "description": "语法不是贴标签：它是给歧义句定出唯一读法的手续——按「判断句：五种形式，一条判据 → 被动句：「于」字最险，施受关系说了算 → 语序与省略：前置有三条件，补足有上限 → 一次析句的记录格式与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 843
+      "chars": 860
     },
     {
       "dept": "中医系",
@@ -55115,7 +55115,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 907
+      "chars": 930
     },
     {
       "dept": "中医系",
@@ -55130,7 +55130,7 @@
       "name": "duanju-jinyi",
       "description": "断句不是加标点：一处断错，病位与治法一起改写——按「六类误断，其实只有一条根 → 辨正四步：疑点、版本、训诂、文意 → 今译四法：对译为主，其余三法各有上限 → 一份单子：断句与今译共用」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 802
+      "chars": 821
     },
     {
       "dept": "中医系",
@@ -55145,7 +55145,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 955
+      "chars": 976
     },
     {
       "dept": "中医系",
@@ -55160,7 +55160,7 @@
       "name": "zhuanji",
       "description": "读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据——按「传记要读的六个字段 → 一个「郑」字牵出一串注：异文是传记的第一道关 → 把神异情节降一级：传说不是不能读，是不能当史料 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 838
+      "chars": 855
     },
     {
       "dept": "中医系",
@@ -55175,7 +55175,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 904
+      "chars": 925
     },
     {
       "dept": "中医系",
@@ -55190,7 +55190,7 @@
       "name": "yijing-yilun",
       "description": "医论读的是论证，不是警句：一句名言脱离上下文就不能引用——按「说理文的骨架：现状、病因、后果、对策 → 引用一个动作，要交代四件事 → 注家异说怎么排：一条「佩」字的教训 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 794
+      "chars": 811
     },
     {
       "dept": "中医系",
@@ -55205,7 +55205,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 884
+      "chars": 909
     },
     {
       "dept": "中医系",
@@ -55220,7 +55220,7 @@
       "name": "xuwen-yian",
       "description": "序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单——按「序文：一部书的六个必答项 → 医案：从「议病式」到一份可核的案 → 文体与纪年：庚寅是哪一年，古方一升是多少 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 769
+      "chars": 790
     },
     {
       "dept": "中医系",
@@ -55235,7 +55235,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 867
+      "chars": 889
     },
     {
       "dept": "中医系",
@@ -55250,7 +55250,7 @@
       "name": "shuzi-renwen",
       "description": "检索不是回答：词频给出的是候选，不是结论——按「数字化的三级，失真各有其形 → 一次检索要报三个数 → 语料库的三种失败：分词、通假、异文 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 764
+      "chars": 782
     },
     {
       "dept": "中医系",
