@@ -607,11 +607,14 @@
     },
     {
       "subject": "05-huli/01-zhongyi-huli-jichu",
-      "status": "mapped",
+      "status": "partial",
       "chapters": 12,
       "total": 18,
-      "covered": 18,
-      "uncovered": [],
+      "covered": 16,
+      "uncovered": [
+        16,
+        18
+      ],
       "unmapped": 0
     },
     {
@@ -634,11 +637,15 @@
     },
     {
       "subject": "05-huli/05-zhongyi-yangsheng-xue",
-      "status": "mapped",
+      "status": "partial",
       "chapters": 8,
       "total": 12,
-      "covered": 12,
-      "uncovered": [],
+      "covered": 9,
+      "uncovered": [
+        1,
+        3,
+        4
+      ],
       "unmapped": 0
     },
     {
@@ -688,11 +695,14 @@
     },
     {
       "subject": "05-huli/11-shequ-huli-xue",
-      "status": "mapped",
+      "status": "partial",
       "chapters": 8,
       "total": 18,
-      "covered": 18,
-      "uncovered": [],
+      "covered": 16,
+      "uncovered": [
+        7,
+        9
+      ],
       "unmapped": 0
     },
     {
@@ -1688,6 +1698,83 @@
       "textbookExcerpt": "--- 骨折概论 6.1.1 #### 6.1.1.1 概念与源流 骨折是指骨的完整性或连续性发生中断的损伤，是骨伤科最常见的疾病之一。中医学对骨折的认识源远流",
       "verdict": "真缺",
       "reason": "课程正文提到该章主题 46 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 16,
+      "title": "健康教育与康复护理基础",
+      "nearestCourseChapter": "12-jiankang-jiaoyu-zhiliang",
+      "nearestHits": 7,
+      "textbookChars": 21056,
+      "textbookExcerpt": "--- ## 16.1 健康教育的基本方法 ### 16.1.1 健康教育的内容类别 健康教育的内容类别（只写类别） 【学习目标】 1．说明健康教育（healt",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
+    },
+    {
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "textbookChapter": 18,
+      "title": "中医护理学基础与 tcmP 平台",
+      "nearestCourseChapter": "01-yuanliu-zhengti",
+      "nearestHits": 1,
+      "textbookChars": 20052,
+      "textbookExcerpt": "--- ## 18.1 课程知识组织与单元库 ### 18.1.1 知识组织方式与编码 知识组织方式与编码（只写平台口径与边界） 【学习目标】学完本章，应当能够",
+      "verdict": "待核",
+      "reason": "仅 1 次字面提及，证据不足"
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "textbookChapter": 1,
+      "title": "绪论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 12070,
+      "textbookExcerpt": "--- 绪论 中医养生学的概念与学科性质 养生与中医养生学的概念 #### 1.1.1.1 养生与中医养生学的源流 养生一词，古称摄生、道生、养性、卫生、保生等",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "textbookChapter": 3,
+      "title": "中医养生的理论基础",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 19598,
+      "textbookExcerpt": "--- 中医养生的理论基础 生命观与天人相应 中医的生命观 #### 3.1.1.1 精气神生命三宝 中医养生学从生命的整体观出发，认为构成并维持人体生命活动的",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "textbookChapter": 4,
+      "title": "养生基本原则",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 18048,
+      "textbookExcerpt": "--- 养生基本原则 顺应自然与三因制宜 顺应自然原则 #### 4.1.1.1 天人相应与因时制宜 【原文】「夫四时阴阳者，万物之根本也。所以圣人春夏养阳，秋",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 7,
+      "title": "社区老年人的护理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 21786,
+      "textbookExcerpt": "--- ## 7.1 老年健康评估的配合要点类别 ### 7.1.1 老年综合健康评估的配合要点类别 老年综合健康评估的配合要点类别（只写要求与边界） 【学习目",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "05-huli/11-shequ-huli-xue",
+      "textbookChapter": 9,
+      "title": "社区精神卫生与心理护理",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 21171,
+      "textbookExcerpt": "--- ## 9.1 心理社会问题的识别与支持要求 ### 9.1.1 常见心理社会问题的识别要点类别 常见心理社会问题的识别要点类别（只写要求与边界） 【学习",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
       "subject": "06-guanli/01-yixue-tongjixue",

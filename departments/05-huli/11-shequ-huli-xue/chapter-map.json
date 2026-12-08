@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/11-shequ-huli-xue",
-  "status": "mapped",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -62,16 +62,13 @@
     {
       "chapter": "05-laonian-zhaohu",
       "textbookChapters": [
-        7,
-        9,
         13
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2952,
-      "citation": "教材·第7、9、13章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "shequ-huli-xue"
+      "chars": 3725,
+      "citation": "教材·第13章（社区安宁疗护与临终关怀，合章并入本章）",
+      "sourceType": "chapter-header"
     },
     {
       "chapter": "06-jiankang-jiaoyu",
@@ -123,9 +120,7 @@
       4,
       5,
       6,
-      7,
       8,
-      9,
       10,
       11,
       12,
@@ -136,7 +131,10 @@
       17,
       18
     ],
-    "uncoveredTextbookChapters": [],
+    "uncoveredTextbookChapters": [
+      7,
+      9
+    ],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }

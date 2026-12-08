@@ -1,0 +1,1124 @@
+{
+  "generatedBy": "scripts/check_merge_coverage.js",
+  "rows": [
+    {
+      "key": "05-huli/01-zhongyi-huli-jichu|04-jishu-zonglun|7",
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "slug": "04-jishu-zonglun",
+      "textbookChapter": 7,
+      "title": "常用中医护理技术（一）",
+      "coarse": [
+        "常用中医护理技术一"
+      ],
+      "fine": [
+        "术一",
+        "技术一"
+      ],
+      "coarseHits": 0,
+      "fineHits": 0,
+      "status": "hollow"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|01-zuzhi-gangwei|2",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "01-zuzhi-gangwei",
+      "textbookChapter": 2,
+      "title": "护理管理的理论基础",
+      "coarse": [
+        "护理管理",
+        "理论基础"
+      ],
+      "fine": [
+        "理管理",
+        "论基础"
+      ],
+      "coarseHits": 8,
+      "fineHits": 8,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|01-zuzhi-gangwei|3",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "01-zuzhi-gangwei",
+      "textbookChapter": 3,
+      "title": "护理管理的伦理与法律环境",
+      "coarse": [
+        "护理管理",
+        "伦理",
+        "法律环境"
+      ],
+      "fine": [
+        "理管理",
+        "环境",
+        "律环境"
+      ],
+      "coarseHits": 9,
+      "fineHits": 9,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|01-zuzhi-gangwei|4",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "01-zuzhi-gangwei",
+      "textbookChapter": 4,
+      "title": "护理管理的计划职能",
+      "coarse": [
+        "护理管理",
+        "计划职能"
+      ],
+      "fine": [
+        "理管理",
+        "职能",
+        "划职能"
+      ],
+      "coarseHits": 8,
+      "fineHits": 11,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|01-zuzhi-gangwei|5",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "01-zuzhi-gangwei",
+      "textbookChapter": 5,
+      "title": "护理组织管理与组织结构",
+      "coarse": [
+        "护理组织管理",
+        "组织结构"
+      ],
+      "fine": [
+        "织管理",
+        "结构",
+        "织结构"
+      ],
+      "coarseHits": 0,
+      "fineHits": 3,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|02-renli-paiban|7",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "02-renli-paiban",
+      "textbookChapter": 7,
+      "title": "护理人员培训与继续教育",
+      "coarse": [
+        "护理人员培训",
+        "继续教育"
+      ],
+      "fine": [
+        "培训",
+        "员培训",
+        "教育",
+        "续教育"
+      ],
+      "coarseHits": 0,
+      "fineHits": 13,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|02-renli-paiban|8",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "02-renli-paiban",
+      "textbookChapter": 8,
+      "title": "护理领导与团队建设",
+      "coarse": [
+        "护理领导",
+        "团队建设"
+      ],
+      "fine": [
+        "领导",
+        "理领导",
+        "建设",
+        "队建设"
+      ],
+      "coarseHits": 0,
+      "fineHits": 1,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/01-zhongyi-huli-jichu|01-yuanliu-zhengti|2",
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "slug": "01-yuanliu-zhengti",
+      "textbookChapter": 2,
+      "title": "中医护理的基本特点与原则",
+      "coarse": [
+        "中医护理",
+        "基本特点",
+        "原则"
+      ],
+      "fine": [
+        "护理",
+        "医护理",
+        "本特点"
+      ],
+      "coarseHits": 5,
+      "fineHits": 16,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/01-zhongyi-huli-jichu|03-sizhen-bianzheng|5",
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "slug": "03-sizhen-bianzheng",
+      "textbookChapter": 5,
+      "title": "辨证方法基础与护理问题",
+      "coarse": [
+        "辨证方法基础",
+        "护理问题"
+      ],
+      "fine": [
+        "法基础",
+        "问题",
+        "理问题"
+      ],
+      "coarseHits": 7,
+      "fineHits": 16,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/01-zhongyi-huli-jichu|12-jiankang-jiaoyu-zhiliang|17",
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "slug": "12-jiankang-jiaoyu-zhiliang",
+      "textbookChapter": 17,
+      "title": "中医护理安全与质量管理基础",
+      "coarse": [
+        "中医护理安全",
+        "质量管理基础"
+      ],
+      "fine": [
+        "安全",
+        "理安全",
+        "理基础"
+      ],
+      "coarseHits": 3,
+      "fineHits": 7,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/01-zhongyi-huli-jichu|12-jiankang-jiaoyu-zhiliang|18",
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "slug": "12-jiankang-jiaoyu-zhiliang",
+      "textbookChapter": 18,
+      "title": "中医护理学基础与 tcmP 平台",
+      "coarse": [
+        "中医护理学基础",
+        " tcmP 平台"
+      ],
+      "fine": [
+        "学基础",
+        "平台",
+        " 平台"
+      ],
+      "coarseHits": 1,
+      "fineHits": 6,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/04-zhongyi-huli-jishu|01-gaishu|2",
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "slug": "01-gaishu",
+      "textbookChapter": 2,
+      "title": "适宜技术的特点与应用原则",
+      "coarse": [
+        "适宜技术",
+        "应用原则"
+      ],
+      "fine": [
+        "技术",
+        "宜技术",
+        "原则",
+        "用原则"
+      ],
+      "coarseHits": 1,
+      "fineHits": 14,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/05-zhongyi-yangsheng-xue|01-jiben-yuanze|3",
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "slug": "01-jiben-yuanze",
+      "textbookChapter": 3,
+      "title": "中医养生的理论基础",
+      "coarse": [
+        "中医养生",
+        "理论基础"
+      ],
+      "fine": [
+        "养生",
+        "医养生",
+        "论基础"
+      ],
+      "coarseHits": 2,
+      "fineHits": 22,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/05-zhongyi-yangsheng-xue|03-yinshi-tizhi|10",
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "slug": "03-yinshi-tizhi",
+      "textbookChapter": 10,
+      "title": "药食同源与药物养生",
+      "coarse": [
+        "药食同源",
+        "药物养生"
+      ],
+      "fine": [
+        "同源",
+        "食同源",
+        "养生",
+        "物养生"
+      ],
+      "coarseHits": 3,
+      "fineHits": 10,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/06-zhongyi-xinli-xue|07-liangbiao-juxian|11",
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "slug": "07-liangbiao-juxian",
+      "textbookChapter": 11,
+      "title": "中医心理学的现代研究",
+      "coarse": [
+        "中医心理学",
+        "现代研究"
+      ],
+      "fine": [
+        "理学",
+        "心理学",
+        "研究",
+        "代研究"
+      ],
+      "coarseHits": 1,
+      "fineHits": 2,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/11-shequ-huli-xue|01-duixiang-moshi|2",
+      "subject": "05-huli/11-shequ-huli-xue",
+      "slug": "01-duixiang-moshi",
+      "textbookChapter": 2,
+      "title": "社区护理的工作模式与团队协作",
+      "coarse": [
+        "社区护理",
+        "工作模式",
+        "团队协作"
+      ],
+      "fine": [
+        "护理",
+        "区护理",
+        "模式",
+        "作模式",
+        "协作",
+        "队协作"
+      ],
+      "coarseHits": 6,
+      "fineHits": 19,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/11-shequ-huli-xue|02-fangshi-dangan|14",
+      "subject": "05-huli/11-shequ-huli-xue",
+      "slug": "02-fangshi-dangan",
+      "textbookChapter": 14,
+      "title": "社区护理中的家庭访视与居家照护",
+      "coarse": [
+        "社区护理中",
+        "家庭访视",
+        "居家照护"
+      ],
+      "fine": [
+        "理中",
+        "护理中",
+        "访视",
+        "庭访视",
+        "照护",
+        "家照护"
+      ],
+      "coarseHits": 1,
+      "fineHits": 30,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/11-shequ-huli-xue|05-laonian-zhaohu|13",
+      "subject": "05-huli/11-shequ-huli-xue",
+      "slug": "05-laonian-zhaohu",
+      "textbookChapter": 13,
+      "title": "社区安宁疗护与临终关怀",
+      "coarse": [
+        "社区安宁疗护",
+        "临终关怀"
+      ],
+      "fine": [
+        "疗护",
+        "宁疗护",
+        "关怀",
+        "终关怀"
+      ],
+      "coarseHits": 2,
+      "fineHits": 4,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|02-renli-paiban|9",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "02-renli-paiban",
+      "textbookChapter": 9,
+      "title": "护理管理中的沟通与协调",
+      "coarse": [
+        "护理管理中",
+        "沟通",
+        "协调"
+      ],
+      "fine": [
+        "理中",
+        "管理中"
+      ],
+      "coarseHits": 3,
+      "fineHits": 0,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|03-zhiliang-gaijin|17",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "03-zhiliang-gaijin",
+      "textbookChapter": 17,
+      "title": "护理管理的智慧化与数据驱动",
+      "coarse": [
+        "护理管理",
+        "智慧化",
+        "数据驱动"
+      ],
+      "fine": [
+        "理管理",
+        "慧化",
+        "智慧化",
+        "驱动",
+        "据驱动"
+      ],
+      "coarseHits": 1,
+      "fineHits": 1,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/04-zhongyi-huli-jishu|14-tuiguang-pingtai|18",
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "slug": "14-tuiguang-pingtai",
+      "textbookChapter": 18,
+      "title": "中医护理适宜技术与 tcmP 平台",
+      "coarse": [
+        "中医护理适宜技术",
+        " tcmP 平台"
+      ],
+      "fine": [
+        "技术",
+        "宜技术",
+        "平台",
+        " 平台"
+      ],
+      "coarseHits": 0,
+      "fineHits": 24,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/05-zhongyi-yangsheng-xue|01-jiben-yuanze|4",
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "slug": "01-jiben-yuanze",
+      "textbookChapter": 4,
+      "title": "养生基本原则",
+      "coarse": [
+        "养生基本原则"
+      ],
+      "fine": [
+        "原则",
+        "本原则"
+      ],
+      "coarseHits": 0,
+      "fineHits": 2,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/05-zhongyi-yangsheng-xue|03-yinshi-tizhi|9",
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "slug": "03-yinshi-tizhi",
+      "textbookChapter": 9,
+      "title": "体质养生",
+      "coarse": [
+        "体质养生"
+      ],
+      "fine": [
+        "养生",
+        "质养生"
+      ],
+      "coarseHits": 0,
+      "fineHits": 4,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/06-zhongyi-xinli-xue|05-shudao-xiangsheng|6",
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "slug": "05-shudao-xiangsheng",
+      "textbookChapter": 6,
+      "title": "情志相胜疗法",
+      "coarse": [
+        "情志相胜疗法"
+      ],
+      "fine": [
+        "疗法",
+        "胜疗法"
+      ],
+      "coarseHits": 0,
+      "fineHits": 1,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|04-buliang-genyin|15",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "04-buliang-genyin",
+      "textbookChapter": 15,
+      "title": "护理安全文化与不良事件管理",
+      "coarse": [
+        "护理安全文化",
+        "不良事件管理"
+      ],
+      "fine": [
+        "文化",
+        "全文化",
+        "件管理"
+      ],
+      "coarseHits": 0,
+      "fineHits": 7,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/04-zhongyi-huli-jishu|13-guancha-anquan|16",
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "slug": "13-guancha-anquan",
+      "textbookChapter": 16,
+      "title": "效果评价与沟通要求",
+      "coarse": [
+        "效果评价",
+        "沟通要求"
+      ],
+      "fine": [
+        "评价",
+        "果评价",
+        "通要求"
+      ],
+      "coarseHits": 1,
+      "fineHits": 13,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/11-shequ-huli-xue|08-zhiliang-kejixing|18",
+      "subject": "05-huli/11-shequ-huli-xue",
+      "slug": "08-zhiliang-kejixing",
+      "textbookChapter": 18,
+      "title": "社区护理学与 tcmP 平台",
+      "coarse": [
+        "社区护理学",
+        " tcmP 平台"
+      ],
+      "fine": [
+        "理学",
+        "护理学",
+        "平台",
+        " 平台"
+      ],
+      "coarseHits": 1,
+      "fineHits": 2,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|04-buliang-genyin|16",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "04-buliang-genyin",
+      "textbookChapter": 16,
+      "title": "护理管理与投诉纠纷处理",
+      "coarse": [
+        "护理管理",
+        "投诉纠纷处理"
+      ],
+      "fine": [
+        "理管理",
+        "处理",
+        "纷处理"
+      ],
+      "coarseHits": 1,
+      "fineHits": 6,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|05-jixiao-chengben|13",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "05-jixiao-chengben",
+      "textbookChapter": 13,
+      "title": "护理经济管理与成本管理",
+      "coarse": [
+        "护理经济管理",
+        "成本管理"
+      ],
+      "fine": [
+        "济管理",
+        "本管理"
+      ],
+      "coarseHits": 2,
+      "fineHits": 2,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/13-huli-guanli-xue|06-xinxihua-zhili|18",
+      "subject": "05-huli/13-huli-guanli-xue",
+      "slug": "06-xinxihua-zhili",
+      "textbookChapter": 18,
+      "title": "护理管理学与 tcmP 平台",
+      "coarse": [
+        "护理管理学",
+        " tcmP 平台"
+      ],
+      "fine": [
+        "理学",
+        "管理学",
+        "平台",
+        " 平台"
+      ],
+      "coarseHits": 1,
+      "fineHits": 2,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|01-yuanze-kunjing|2",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "01-yuanze-kunjing",
+      "textbookChapter": 2,
+      "title": "伦理学基本理论",
+      "coarse": [
+        "伦理学基本理论"
+      ],
+      "fine": [
+        "理论",
+        "本理论"
+      ],
+      "coarseHits": 0,
+      "fineHits": 6,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|01-yuanze-kunjing|11",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "01-yuanze-kunjing",
+      "textbookChapter": 11,
+      "title": "资源分配与公正",
+      "coarse": [
+        "资源分配",
+        "公正"
+      ],
+      "fine": [
+        "分配",
+        "源分配"
+      ],
+      "coarseHits": 5,
+      "fineHits": 1,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|01-yuanze-kunjing|15",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "01-yuanze-kunjing",
+      "textbookChapter": 15,
+      "title": "伦理决策与困境处理",
+      "coarse": [
+        "伦理决策",
+        "困境处理"
+      ],
+      "fine": [
+        "决策",
+        "理决策",
+        "处理",
+        "境处理"
+      ],
+      "coarseHits": 1,
+      "fineHits": 10,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|01-yuanze-kunjing|3",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "01-yuanze-kunjing",
+      "textbookChapter": 3,
+      "title": "伦理原则与规范",
+      "coarse": [
+        "伦理原则",
+        "规范"
+      ],
+      "fine": [
+        "原则",
+        "理原则"
+      ],
+      "coarseHits": 5,
+      "fineHits": 26,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|02-zhiqing-tongyi|7",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "02-zhiqing-tongyi",
+      "textbookChapter": 7,
+      "title": "生命起始的伦理议题",
+      "coarse": [
+        "生命起始",
+        "伦理议题"
+      ],
+      "fine": [
+        "起始",
+        "命起始",
+        "议题",
+        "理议题"
+      ],
+      "coarseHits": 3,
+      "fineHits": 10,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/01-zhongyi-huli-jichu|11-wenshu-lunli|15",
+      "subject": "05-huli/01-zhongyi-huli-jichu",
+      "slug": "11-wenshu-lunli",
+      "textbookChapter": 15,
+      "title": "中医护理伦理与依法执业基础",
+      "coarse": [
+        "中医护理伦理",
+        "依法执业基础"
+      ],
+      "fine": [
+        "伦理",
+        "理伦理",
+        "业基础"
+      ],
+      "coarseHits": 0,
+      "fineHits": 4,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/11-shequ-huli-xue|04-chuanran-yimiao|11",
+      "subject": "05-huli/11-shequ-huli-xue",
+      "slug": "04-chuanran-yimiao",
+      "textbookChapter": 11,
+      "title": "社区传染病防控与突发公共卫生事件应对",
+      "coarse": [
+        "社区传染病防控",
+        "突发公共卫生事件应对"
+      ],
+      "fine": [
+        "防控",
+        "病防控",
+        "应对",
+        "件应对"
+      ],
+      "coarseHits": 0,
+      "fineHits": 2,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/11-shequ-huli-xue|06-jiankang-jiaoyu|8",
+      "subject": "05-huli/11-shequ-huli-xue",
+      "slug": "06-jiankang-jiaoyu",
+      "textbookChapter": 8,
+      "title": "社区母婴与儿童青少年护理",
+      "coarse": [
+        "社区母婴",
+        "儿童青少年护理"
+      ],
+      "fine": [
+        "母婴",
+        "区母婴",
+        "护理",
+        "年护理"
+      ],
+      "coarseHits": 0,
+      "fineHits": 1,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/11-shequ-huli-xue|07-weisheng-xinxihua|12",
+      "subject": "05-huli/11-shequ-huli-xue",
+      "slug": "07-weisheng-xinxihua",
+      "textbookChapter": 12,
+      "title": "社区急救与家庭安全",
+      "coarse": [
+        "社区急救",
+        "家庭安全"
+      ],
+      "fine": [
+        "急救",
+        "区急救",
+        "安全",
+        "庭安全"
+      ],
+      "coarseHits": 0,
+      "fineHits": 17,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|03-yinsi-xinxi|13",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "03-yinsi-xinxi",
+      "textbookChapter": 13,
+      "title": "护理科研伦理",
+      "coarse": [
+        "护理科研伦理"
+      ],
+      "fine": [
+        "伦理",
+        "研伦理"
+      ],
+      "coarseHits": 0,
+      "fineHits": 6,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/04-zhongyi-huli-jishu|13-guancha-anquan|15",
+      "subject": "05-huli/04-zhongyi-huli-jishu",
+      "slug": "13-guancha-anquan",
+      "textbookChapter": 15,
+      "title": "安全与风险防范",
+      "coarse": [
+        "安全",
+        "风险防范"
+      ],
+      "fine": [
+        "防范",
+        "险防范"
+      ],
+      "coarseHits": 3,
+      "fineHits": 0,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/05-zhongyi-yangsheng-xue|01-jiben-yuanze|2",
+      "subject": "05-huli/05-zhongyi-yangsheng-xue",
+      "slug": "01-jiben-yuanze",
+      "textbookChapter": 2,
+      "title": "中医养生学发展简史",
+      "coarse": [
+        "中医养生学发展简史"
+      ],
+      "fine": [
+        "简史",
+        "展简史"
+      ],
+      "coarseHits": 1,
+      "fineHits": 4,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/06-zhongyi-xinli-xue|01-lilun-kuangjia|2",
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "slug": "01-lilun-kuangjia",
+      "textbookChapter": 2,
+      "title": "中医心理学的理论基础",
+      "coarse": [
+        "中医心理学",
+        "理论基础"
+      ],
+      "fine": [
+        "理学",
+        "心理学",
+        "论基础"
+      ],
+      "coarseHits": 3,
+      "fineHits": 6,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/06-zhongyi-xinli-xue|06-shenxin-ganyu|10",
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "slug": "06-shenxin-ganyu",
+      "textbookChapter": 10,
+      "title": "中医心理养生与调护",
+      "coarse": [
+        "中医心理养生",
+        "调护"
+      ],
+      "fine": [
+        "养生",
+        "理养生"
+      ],
+      "coarseHits": 3,
+      "fineHits": 1,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/06-zhongyi-xinli-xue|06-shenxin-ganyu|9",
+      "subject": "05-huli/06-zhongyi-xinli-xue",
+      "slug": "06-shenxin-ganyu",
+      "textbookChapter": 9,
+      "title": "心身疾病与心理障碍",
+      "coarse": [
+        "心身疾病",
+        "心理障碍"
+      ],
+      "fine": [
+        "疾病",
+        "身疾病",
+        "障碍",
+        "理障碍"
+      ],
+      "coarseHits": 9,
+      "fineHits": 24,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|04-chacuo-faze|10",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "04-chacuo-faze",
+      "textbookChapter": 10,
+      "title": "团队协作中的伦理",
+      "coarse": [
+        "团队协作中",
+        "伦理"
+      ],
+      "fine": [
+        "作中",
+        "协作中"
+      ],
+      "coarseHits": 9,
+      "fineHits": 0,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|04-chacuo-faze|12",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "04-chacuo-faze",
+      "textbookChapter": 12,
+      "title": "特殊人群的伦理照护",
+      "coarse": [
+        "特殊人群",
+        "伦理照护"
+      ],
+      "fine": [
+        "人群",
+        "殊人群",
+        "照护",
+        "理照护"
+      ],
+      "coarseHits": 2,
+      "fineHits": 11,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|06-fagui-zhifan|14",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "06-fagui-zhifan",
+      "textbookChapter": 14,
+      "title": "教学与带教伦理",
+      "coarse": [
+        "教学",
+        "带教伦理"
+      ],
+      "fine": [
+        "伦理",
+        "教伦理"
+      ],
+      "coarseHits": 7,
+      "fineHits": 20,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/11-shequ-huli-xue|08-zhiliang-kejixing|15",
+      "subject": "05-huli/11-shequ-huli-xue",
+      "slug": "08-zhiliang-kejixing",
+      "textbookChapter": 15,
+      "title": "社区重点人群与社会支持",
+      "coarse": [
+        "社区重点人群",
+        "社会支持"
+      ],
+      "fine": [
+        "人群",
+        "点人群",
+        "支持",
+        "会支持"
+      ],
+      "coarseHits": 0,
+      "fineHits": 5,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|06-fagui-zhifan|16",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "06-fagui-zhifan",
+      "textbookChapter": 16,
+      "title": "伦理修养与职业精神",
+      "coarse": [
+        "伦理修养",
+        "职业精神"
+      ],
+      "fine": [
+        "修养",
+        "理修养",
+        "精神",
+        "业精神"
+      ],
+      "coarseHits": 0,
+      "fineHits": 1,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|06-fagui-zhifan|17",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "06-fagui-zhifan",
+      "textbookChapter": 17,
+      "title": "伦理实践的质量与改进",
+      "coarse": [
+        "伦理实践",
+        "质量",
+        "改进"
+      ],
+      "fine": [
+        "实践",
+        "理实践"
+      ],
+      "coarseHits": 5,
+      "fineHits": 0,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/14-huli-lunli-fagui|06-fagui-zhifan|18",
+      "subject": "05-huli/14-huli-lunli-fagui",
+      "slug": "06-fagui-zhifan",
+      "textbookChapter": 18,
+      "title": "护理伦理学与 tcmP 平台",
+      "coarse": [
+        "护理伦理学",
+        " tcmP 平台"
+      ],
+      "fine": [
+        "理学",
+        "伦理学",
+        "平台",
+        " 平台"
+      ],
+      "coarseHits": 0,
+      "fineHits": 6,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/19-huli-renwen-goutong|07-tuandui-goutong|9",
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "slug": "07-tuandui-goutong",
+      "textbookChapter": 9,
+      "title": "人际关系的类别与调节",
+      "coarse": [
+        "人际关系",
+        "调节"
+      ],
+      "fine": [
+        "关系",
+        "际关系"
+      ],
+      "coarseHits": 3,
+      "fineHits": 32,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/19-huli-renwen-goutong|09-tongli-zhichi|12",
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "slug": "09-tongli-zhichi",
+      "textbookChapter": 12,
+      "title": "心理社会支持的要求",
+      "coarse": [
+        "心理社会支持"
+      ],
+      "fine": [
+        "支持",
+        "会支持"
+      ],
+      "coarseHits": 4,
+      "fineHits": 27,
+      "status": "ok"
+    },
+    {
+      "key": "05-huli/11-shequ-huli-xue|05-laonian-zhaohu|9",
+      "subject": "05-huli/11-shequ-huli-xue",
+      "slug": "05-laonian-zhaohu",
+      "textbookChapter": 9,
+      "title": "社区精神卫生与心理护理",
+      "coarse": [
+        "社区精神卫生",
+        "心理护理"
+      ],
+      "fine": [
+        "卫生",
+        "神卫生",
+        "护理",
+        "理护理"
+      ],
+      "coarseHits": 0,
+      "fineHits": 2,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/11-shequ-huli-xue|08-zhiliang-kejixing|10",
+      "subject": "05-huli/11-shequ-huli-xue",
+      "slug": "08-zhiliang-kejixing",
+      "textbookChapter": 10,
+      "title": "社区康复与残疾人护理",
+      "coarse": [
+        "社区康复",
+        "残疾人护理"
+      ],
+      "fine": [
+        "康复",
+        "区康复",
+        "护理",
+        "人护理"
+      ],
+      "coarseHits": 0,
+      "fineHits": 1,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/19-huli-renwen-goutong|11-lunli-juece|14",
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "slug": "11-lunli-juece",
+      "textbookChapter": 14,
+      "title": "道德困境与人文决策",
+      "coarse": [
+        "道德困境",
+        "人文决策"
+      ],
+      "fine": [
+        "困境",
+        "德困境",
+        "决策",
+        "文决策"
+      ],
+      "coarseHits": 0,
+      "fineHits": 7,
+      "status": "weak"
+    },
+    {
+      "key": "05-huli/19-huli-renwen-goutong|14-zhiliang-pingtai|18",
+      "subject": "05-huli/19-huli-renwen-goutong",
+      "slug": "14-zhiliang-pingtai",
+      "textbookChapter": 18,
+      "title": "护理人文修养与沟通与 tcmP 平台",
+      "coarse": [
+        "护理人文修养",
+        "沟通",
+        " tcmP 平台"
+      ],
+      "fine": [
+        "修养",
+        "文修养",
+        "平台",
+        " 平台"
+      ],
+      "coarseHits": 13,
+      "fineHits": 5,
+      "status": "ok"
+    }
+  ],
+  "summary": {
+    "hollow": 1,
+    "weak": 20,
+    "ok": 37
+  }
+}

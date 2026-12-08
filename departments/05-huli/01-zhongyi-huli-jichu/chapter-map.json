@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/01-zhongyi-huli-jichu",
-  "status": "mapped",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -147,16 +147,13 @@
     {
       "chapter": "12-jiankang-jiaoyu-zhiliang",
       "textbookChapters": [
-        16,
-        17,
-        18
+        17
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3048,
-      "citation": "教材·第16、17、18章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongyi-huli-jichu"
+      "chars": 3721,
+      "citation": "教材·第17章（中医护理安全与质量管理基础，合章并入本章）",
+      "sourceType": "chapter-header"
     }
   ],
   "coverage": {
@@ -176,11 +173,12 @@
       13,
       14,
       15,
+      17
+    ],
+    "uncoveredTextbookChapters": [
       16,
-      17,
       18
     ],
-    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": []
   }

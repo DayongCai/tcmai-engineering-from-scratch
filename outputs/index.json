@@ -22365,14 +22365,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/01-yuanliu-zhengti/outputs/prompt-01-yuanliu-zhengti.md",
                   "title": "中医护理的起点是「先看人、再动手」的顺序 · 提示词",
                   "description": null,
-                  "chars": 788
+                  "chars": 811
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/01-yuanliu-zhengti/outputs/skill-yuanliu-zhengti.md",
                   "title": "中医护理的起点是「先看人、再动手」的顺序",
                   "description": "中医护理的起点是「先看人、再动手」的顺序——按「顺序是一条规范，不是一句口号 → 采集项：把「整体」拆成能填的格子 → 成组判据：三到四项同现才算一组 → 动作与边界：什么时候动手，什么时候停」走一遍本章判据",
-                  "chars": 693
+                  "chars": 712
                 }
               ]
             },
@@ -22385,14 +22385,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/02-lilun-yingyong/outputs/prompt-02-lilun-yingyong.md",
                   "title": "基础理论给的不是证名，是「哪一头偏了」的方向 · 提示词",
                   "description": null,
-                  "chars": 803
+                  "chars": 824
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/02-lilun-yingyong/outputs/skill-lilun-yingyong.md",
                   "title": "基础理论给的不是证名，是「哪一头偏了」的方向",
                   "description": "基础理论给的不是证名，是「哪一头偏了」的方向——按「理论进护理，解决的是「同症不同人」 → 采集项：四个系统各自问什么 → 成组判据：两轴四组，缺项即停 → 动作与边界：扶正祛邪落到具体安排」走一遍本章判据",
-                  "chars": 705
+                  "chars": 722
                 }
               ]
             },
@@ -22405,14 +22405,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/03-sizhen-bianzheng/outputs/prompt-03-sizhen-bianzheng.md",
                   "title": "四诊的分量在互相对得上，不在看得多 · 提示词",
                   "description": null,
-                  "chars": 826
+                  "chars": 849
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/03-sizhen-bianzheng/outputs/skill-sizhen-bianzheng.md",
                   "title": "四诊的分量在互相对得上，不在看得多",
                   "description": "四诊的分量在互相对得上，不在看得多——按「四诊是一条链，不是四项检查 → 采集项与记录写法 → 成组判据：四轴互参，两轴同向才算一组 → 从判断到护理问题：表述、边界与交接」走一遍本章判据",
-                  "chars": 735
+                  "chars": 754
                 }
               ]
             },
@@ -22425,14 +22425,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/04-jishu-zonglun/outputs/prompt-04-jishu-zonglun.md",
                   "title": "技术的第一道关是禁忌，不是手法 · 提示词",
                   "description": null,
-                  "chars": 773
+                  "chars": 796
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/04-jishu-zonglun/outputs/skill-jishu-zonglun.md",
                   "title": "技术的第一道关是禁忌，不是手法",
                   "description": "技术的第一道关是禁忌，不是手法——按「六要素闭环：技术不是一次动作 → 实施前评估：五个必查项 → 成组判据：能做的条件也是成组的 → 四类技术的动作与边界」走一遍本章判据",
-                  "chars": 681
+                  "chars": 700
                 }
               ]
             },
@@ -22445,14 +22445,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/05-jishu-er/outputs/prompt-05-jishu-er.md",
                   "title": "外治的效力与风险同源，差的只是边界清不清 · 提示词",
                   "description": null,
-                  "chars": 696
+                  "chars": 717
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/05-jishu-er/outputs/skill-jishu-er.md",
                   "title": "外治的效力与风险同源，差的只是边界清不清",
                   "description": "外治的效力与风险同源，差的只是边界清不清——按「外治的四条通路与两个变量 → 实施前评估：外治特有的五项 → 成组判据：适应证与禁忌都是成组的 → 五类技术的动作与边界」走一遍本章判据",
-                  "chars": 594
+                  "chars": 611
                 }
               ]
             },
@@ -22465,14 +22465,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/06-yinshi-qingzhi/outputs/prompt-06-yinshi-qingzhi.md",
                   "title": "日常调护的量在节律，不在「吃点好的」 · 提示词",
                   "description": null,
-                  "chars": 840
+                  "chars": 861
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/06-yinshi-qingzhi/outputs/skill-yinshi-qingzhi.md",
                   "title": "日常调护的量在节律，不在「吃点好的」",
                   "description": "日常调护的量在节律，不在「吃点好的」——按「日常调护的对象是「一天」 → 采集项与记录写法 → 成组判据：四联同看，才谈「状态好坏」 → 动作与边界」走一遍本章判据",
-                  "chars": 746
+                  "chars": 763
                 }
               ]
             },
@@ -22485,14 +22485,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/07-chengxu/outputs/prompt-07-chengxu.md",
                   "title": "护理程序把「我看出来了」变成「别人能接上」 · 提示词",
                   "description": null,
-                  "chars": 796
+                  "chars": 818
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/07-chengxu/outputs/skill-chengxu.md",
                   "title": "护理程序把「我看出来了」变成「别人能接上」",
                   "description": "护理程序把「我看出来了」变成「别人能接上」——按「程序的作用是让判断留下痕迹 → 评估：来源、核实与记录写法 → 归纳与优先级：护理问题要成组写 → 计划与评价：目标要能被第三个人判定」走一遍本章判据",
-                  "chars": 692
+                  "chars": 710
                 }
               ]
             },
@@ -22505,14 +22505,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/08-guancha-anquan/outputs/prompt-08-guancha-anquan.md",
                   "title": "观察的产出是一条可交接的变化，不是「看了一眼」 · 提示词",
                   "description": null,
-                  "chars": 785
+                  "chars": 807
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/08-guancha-anquan/outputs/skill-guancha-anquan.md",
                   "title": "观察的产出是一条可交接的变化，不是「看了一眼」",
                   "description": "观察的产出是一条可交接的变化，不是「看了一眼」——按「观察的单位是「变化」 → 采集项与记录写法 → 成组判据：风险靠组合识别 → 动作与边界：报告与转介的分界」走一遍本章判据",
-                  "chars": 686
+                  "chars": 704
                 }
               ]
             },
@@ -22525,14 +22525,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/09-zhengzhuang-huli/outputs/prompt-09-zhengzhuang-huli.md",
                   "title": "症状护理的第一步是把症状问成可比较的量 · 提示词",
                   "description": null,
-                  "chars": 866
+                  "chars": 888
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/09-zhengzhuang-huli/outputs/skill-zhengzhuang-huli.md",
                   "title": "症状护理的第一步是把症状问成可比较的量",
                   "description": "症状护理的第一步是把症状问成可比较的量——按「不可比较的描述不可照护 → 采集项与记录写法 → 成组判据：症状群比单症状有用 → 动作与边界」走一遍本章判据",
-                  "chars": 773
+                  "chars": 791
                 }
               ]
             },
@@ -22545,14 +22545,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/10-teshu-renqun/outputs/prompt-10-teshu-renqun.md",
                   "title": "特殊人群的差别在「同一动作要改哪几处」 · 提示词",
                   "description": null,
-                  "chars": 832
+                  "chars": 854
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/10-teshu-renqun/outputs/skill-teshu-renqun.md",
                   "title": "特殊人群的差别在「同一动作要改哪几处」",
                   "description": "特殊人群的差别在「同一动作要改哪几处」——按「三类人的「改哪几处」 → 采集项与记录写法 → 成组判据：储备不足与代偿失衡的识别 → 动作与边界」走一遍本章判据",
-                  "chars": 734
+                  "chars": 752
                 }
               ]
             },
@@ -22565,14 +22565,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/11-wenshu-lunli/outputs/prompt-11-wenshu-lunli.md",
                   "title": "记录既是照护的痕迹，也是执业的证据 · 提示词",
                   "description": null,
-                  "chars": 829
+                  "chars": 854
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/11-wenshu-lunli/outputs/skill-wenshu-lunli.md",
                   "title": "记录既是照护的痕迹，也是执业的证据",
                   "description": "记录既是照护的痕迹，也是执业的证据——按「记录的读者不是你 → 采集项与记录写法 → 成组判据：一份合格记录的六项同现 → 动作与边界：知情同意、拒绝与执业范围」走一遍本章判据",
-                  "chars": 733
+                  "chars": 754
                 }
               ]
             },
@@ -22585,14 +22585,14 @@
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/12-jiankang-jiaoyu-zhiliang/outputs/prompt-12-jiankang-jiaoyu-zhiliang.md",
                   "title": "健康教育的成果是患者做对，不是我们讲过 · 提示词",
                   "description": null,
-                  "chars": 758
+                  "chars": 780
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/01-zhongyi-huli-jichu/chapters/12-jiankang-jiaoyu-zhiliang/outputs/skill-jiankang-jiaoyu-zhiliang.md",
                   "title": "健康教育的成果是患者做对，不是我们讲过",
                   "description": "健康教育的成果是患者做对，不是我们讲过——按「教育的证据是「做对一次」 → 采集项与记录写法 → 成组判据：三件事各有各的组合 → 动作与边界」走一遍本章判据",
-                  "chars": 672
+                  "chars": 690
                 }
               ]
             }
@@ -23455,14 +23455,14 @@
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/01-jiben-yuanze/outputs/prompt-01-jiben-yuanze.md",
                   "title": "养生的第一判断不是做什么，而是此刻该顺着什么 · 提示词",
                   "description": null,
-                  "chars": 727
+                  "chars": 709
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/01-jiben-yuanze/outputs/skill-jiben-yuanze.md",
                   "title": "养生的第一判断不是做什么，而是此刻该顺着什么",
                   "description": "养生的第一判断不是做什么，而是此刻该顺着什么——按「天人相应在判断什么 → 四项评估：每次判断先看这四栏 → 判据与分档：顺、偏、逆 → 动作、边界与记录」走一遍本章判据",
-                  "chars": 629
+                  "chars": 607
                 }
               ]
             },
@@ -23475,14 +23475,14 @@
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/02-sishi-yangsheng/outputs/prompt-02-sishi-yangsheng.md",
                   "title": "节气不是日历装饰，它决定这一周该加还是该减 · 提示词",
                   "description": null,
-                  "chars": 669
+                  "chars": 691
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/02-sishi-yangsheng/outputs/skill-sishi-yangsheng.md",
                   "title": "节气不是日历装饰，它决定这一周该加还是该减",
                   "description": "节气不是日历装饰，它决定这一周该加还是该减——按「四时判断的对象是「方向」，不是「温度」 → 四季的操作面：四栏各改什么 → 判据与分档：提前、守住、按住 → 动作、停止条件与记录」走一遍本章判据",
-                  "chars": 575
+                  "chars": 593
                 }
               ]
             },
@@ -23495,14 +23495,14 @@
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/03-yinshi-tizhi/outputs/prompt-03-yinshi-tizhi.md",
                   "title": "吃什么由体质和当下状态定，不由食物排行榜定 · 提示词",
                   "description": null,
-                  "chars": 800
+                  "chars": 826
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/03-yinshi-tizhi/outputs/skill-yinshi-tizhi.md",
                   "title": "吃什么由体质和当下状态定，不由食物排行榜定",
                   "description": "吃什么由体质和当下状态定，不由食物排行榜定——按「判断单位是「这一餐对这个人」 → 四项评估：下筷之前看什么 → 判据与分档：九种体质的配膳方向 → 动作、边界与记录」走一遍本章判据",
-                  "chars": 703
+                  "chars": 725
                 }
               ]
             },
@@ -23515,14 +23515,14 @@
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/04-qingzhi-yangsheng/outputs/prompt-04-qingzhi-yangsheng.md",
                   "title": "情绪不是要消灭的敌人，是要按时疏通的管道 · 提示词",
                   "description": null,
-                  "chars": 739
+                  "chars": 760
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/04-qingzhi-yangsheng/outputs/skill-qingzhi-yangsheng.md",
                   "title": "情绪不是要消灭的敌人，是要按时疏通的管道",
                   "description": "情绪不是要消灭的敌人，是要按时疏通的管道——按「情志养生的对象是气机，不是「心情」 → 四项评估：一次情绪事件要看四层 → 判据与分档：调畅、郁结、失序 → 动作、边界与记录」走一遍本章判据",
-                  "chars": 648
+                  "chars": 665
                 }
               ]
             },
@@ -23535,14 +23535,14 @@
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/05-yundong-gongfa/outputs/prompt-05-yundong-gongfa.md",
                   "title": "功法的效果不在动作多难，在能不能天天做到不受伤 · 提示词",
                   "description": null,
-                  "chars": 718
+                  "chars": 739
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/05-yundong-gongfa/outputs/skill-yundong-gongfa.md",
                   "title": "功法的效果不在动作多难，在能不能天天做到不受伤",
                   "description": "功法的效果不在动作多难，在能不能天天做到不受伤——按「判断对象是「运动量与耐受」，不是「功法高低」 → 四项评估：开练之前先看四栏 → 判据与分档：可练、减量、禁练 → 功法选择、动作边界与记录」走一遍本章判据",
-                  "chars": 621
+                  "chars": 638
                 }
               ]
             },
@@ -23555,14 +23555,14 @@
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/06-qiju-shuimian/outputs/prompt-06-qiju-shuimian.md",
                   "title": "作息是最便宜的养生手段，也是最难坚持的那一个 · 提示词",
                   "description": null,
-                  "chars": 615
+                  "chars": 636
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/06-qiju-shuimian/outputs/skill-qiju-shuimian.md",
                   "title": "作息是最便宜的养生手段，也是最难坚持的那一个",
                   "description": "作息是最便宜的养生手段，也是最难坚持的那一个——按「判断对象是「时点」，不是「时长」 → 四项评估：一夜睡眠看四段 → 判据与分档：规律、漂移、失序 → 动作与边界」走一遍本章判据",
-                  "chars": 518
+                  "chars": 535
                 }
               ]
             },
@@ -23575,14 +23575,14 @@
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/07-zhiweibing-jiankang/outputs/prompt-07-zhiweibing-jiankang.md",
                   "title": "治未病不是多查几项，而是把风险变成可跟踪的条目 · 提示词",
                   "description": null,
-                  "chars": 754
+                  "chars": 776
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/07-zhiweibing-jiankang/outputs/skill-zhiweibing-jiankang.md",
                   "title": "治未病不是多查几项，而是把风险变成可跟踪的条目",
                   "description": "治未病不是多查几项，而是把风险变成可跟踪的条目——按「判断单位是「风险条目」，不是「套餐」 → 四项评估：建档时先收四组信息 → 判据与分档：低、中、高与转介线 → 人群分层与动作」走一遍本章判据",
-                  "chars": 662
+                  "chars": 680
                 }
               ]
             },
@@ -23595,14 +23595,14 @@
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/08-xiaoguo-celiang/outputs/prompt-08-xiaoguo-celiang.md",
                   "title": "养生有没有效，要看同一把尺子量了两次 · 提示词",
                   "description": null,
-                  "chars": 695
+                  "chars": 717
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/05-zhongyi-yangsheng-xue/chapters/08-xiaoguo-celiang/outputs/skill-xiaoguo-celiang.md",
                   "title": "养生有没有效，要看同一把尺子量了两次",
                   "description": "养生有没有效，要看同一把尺子量了两次——按「测量的对象是「变化」，不是「状态」 → 四类指标：各自测什么、各自骗人在哪 → 判据与分档：改善、稳定、恶化 → 动作与边界：怎么把测量做实」走一遍本章判据",
-                  "chars": 604
+                  "chars": 622
                 }
               ]
             }
@@ -25081,14 +25081,14 @@
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/01-duixiang-moshi/outputs/prompt-01-duixiang-moshi.md",
                   "title": "社区护理的对象不是「辖区居民」，是一张按风险叠起来的分层名单 · 提示词",
                   "description": null,
-                  "chars": 750
+                  "chars": 773
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/01-duixiang-moshi/outputs/skill-duixiang-moshi.md",
                   "title": "社区护理的对象不是「辖区居民」，是一张按风险叠起来的分层名单",
                   "description": "社区护理的对象不是「辖区居民」，是一张按风险叠起来的分层名单——按「对象的三层：全人群、重点人群、个案 → 分层判据与动作时限 → 服务模式与责任边界 → 记录字段与隐私」走一遍本章判据",
-                  "chars": 646
+                  "chars": 665
                 }
               ]
             },
@@ -25101,14 +25101,14 @@
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/02-fangshi-dangan/outputs/prompt-02-fangshi-dangan.md",
                   "title": "访视不是串门：没有记录的走访，只是去过 · 提示词",
                   "description": null,
-                  "chars": 743
+                  "chars": 767
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/02-fangshi-dangan/outputs/skill-fangshi-dangan.md",
                   "title": "访视不是串门：没有记录的走访，只是去过",
                   "description": "访视不是串门：没有记录的走访，只是去过——按「访视的四段：每一段都有它的失败方式 → 访视动作与时限 → 档案：建、用、更、管 → 三种失效」走一遍本章判据",
-                  "chars": 650
+                  "chars": 670
                 }
               ]
             },
@@ -25121,14 +25121,14 @@
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/03-manxing-guanli/outputs/prompt-03-manxing-guanli.md",
                   "title": "慢病管理的产出不是「随访次数」，是「他自己能处理的那几步」 · 提示词",
                   "description": null,
-                  "chars": 836
+                  "chars": 857
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/03-manxing-guanli/outputs/skill-manxing-guanli.md",
                   "title": "慢病管理的产出不是「随访次数」，是「他自己能处理的那几步」",
                   "description": "慢病管理的产出不是「随访次数」，是「他自己能处理的那几步」——按「把「管理」重新定义：谁能做决定，就管到谁 → 分层、随访内容与转介条件 → 自我管理支持：教三步，不教一套 → 记录字段」走一遍本章判据",
-                  "chars": 733
+                  "chars": 750
                 }
               ]
             },
@@ -25141,14 +25141,14 @@
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/04-chuanran-yimiao/outputs/prompt-04-chuanran-yimiao.md",
                   "title": "防疫的成败在报得早与说得少：报告要快，议论要停 · 提示词",
                   "description": null,
-                  "chars": 833
+                  "chars": 857
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/04-chuanran-yimiao/outputs/skill-chuanran-yimiao.md",
                   "title": "防疫的成败在报得早与说得少：报告要快，议论要停",
                   "description": "防疫的成败在报得早与说得少：报告要快，议论要停——按「三条线，各自的责任人与时限 → 环节、动作、时限与转介 → 隐私：从流程上防，不靠自觉 → 三种失效」走一遍本章判据",
-                  "chars": 737
+                  "chars": 757
                 }
               ]
             },
@@ -25161,14 +25161,14 @@
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/05-laonian-zhaohu/outputs/prompt-05-laonian-zhaohu.md",
                   "title": "照护失能老人，先算清「哪几件事他做不了」，再谈人力 · 提示词",
                   "description": null,
-                  "chars": 714
+                  "chars": 740
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/05-laonian-zhaohu/outputs/skill-laonian-zhaohu.md",
                   "title": "照护失能老人，先算清「哪几件事他做不了」，再谈人力",
                   "description": "照护失能老人，先算清「哪几件事他做不了」，再谈人力——按「分层与「三种介入」 → 观察什么：五个最容易出事的地方 → 记录字段与尊严 → 三种失效」走一遍本章判据",
-                  "chars": 615
+                  "chars": 637
                 }
               ]
             },
@@ -25181,14 +25181,14 @@
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/06-jiankang-jiaoyu/outputs/prompt-06-jiankang-jiaoyu.md",
                   "title": "健康教育的产出不是「讲了几场」，是「他回去改了哪一步」 · 提示词",
                   "description": null,
-                  "chars": 737
+                  "chars": 760
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/06-jiankang-jiaoyu/outputs/skill-jiankang-jiaoyu.md",
                   "title": "健康教育的产出不是「讲了几场」，是「他回去改了哪一步」",
                   "description": "健康教育的产出不是「讲了几场」，是「他回去改了哪一步」——按「四段链条：知道不等于做到 → 设计：一个目标、三次接触、一个动作 → 评价：三类指标，一个禁区 → 记录字段与隐私」走一遍本章判据",
-                  "chars": 637
+                  "chars": 656
                 },
                 {
                   "kind": "prompt",
@@ -25215,14 +25215,14 @@
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/07-weisheng-xinxihua/outputs/prompt-07-weisheng-xinxihua.md",
                   "title": "系统能替你提醒，替不了你判断；电话能替你呼救，替不了你先动手 · 提示词",
                   "description": null,
-                  "chars": 713
+                  "chars": 738
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/07-weisheng-xinxihua/outputs/skill-weisheng-xinxihua.md",
                   "title": "系统能替你提醒，替不了你判断；电话能替你呼救，替不了你先动手",
                   "description": "系统能替你提醒，替不了你判断；电话能替你呼救，替不了你先动手——按「数据：先可信，再自动 → 急救：先识别，再呼救，再处置 → 记录字段 → 三种失效」走一遍本章判据",
-                  "chars": 612
+                  "chars": 633
                 }
               ]
             },
@@ -25235,14 +25235,14 @@
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/08-zhiliang-kejixing/outputs/prompt-08-zhiliang-kejixing.md",
                   "title": "可及性不是「有没有服务」，是「他能不能用得上」 · 提示词",
                   "description": null,
-                  "chars": 704
+                  "chars": 735
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/08-zhiliang-kejixing/outputs/skill-zhiliang-kejixing.md",
                   "title": "可及性不是「有没有服务」，是「他能不能用得上」",
                   "description": "可及性不是「有没有服务」，是「他能不能用得上」——按「质量三层：结构、过程、结果 → 口径：没有口径的指标不是指标 → 可及性四维：把人挡在门外的四种方式 → 公平、报告与改进」走一遍本章判据",
-                  "chars": 610
+                  "chars": 637
                 }
               ]
             }
@@ -25995,14 +25995,14 @@
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/06-jiankang-jiaoyu/outputs/prompt-06-jiankang-jiaoyu.md",
                   "title": "健康教育的产出不是「讲了几场」，是「他回去改了哪一步」 · 提示词",
                   "description": null,
-                  "chars": 737
+                  "chars": 760
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/11-shequ-huli-xue/chapters/06-jiankang-jiaoyu/outputs/skill-jiankang-jiaoyu.md",
                   "title": "健康教育的产出不是「讲了几场」，是「他回去改了哪一步」",
                   "description": "健康教育的产出不是「讲了几场」，是「他回去改了哪一步」——按「四段链条：知道不等于做到 → 设计：一个目标、三次接触、一个动作 → 评价：三类指标，一个禁区 → 记录字段与隐私」走一遍本章判据",
-                  "chars": 637
+                  "chars": 656
                 },
                 {
                   "kind": "prompt",
@@ -81895,7 +81895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 788
+      "chars": 811
     },
     {
       "dept": "护理系",
@@ -81910,7 +81910,7 @@
       "name": "yuanliu-zhengti",
       "description": "中医护理的起点是「先看人、再动手」的顺序——按「顺序是一条规范，不是一句口号 → 采集项：把「整体」拆成能填的格子 → 成组判据：三到四项同现才算一组 → 动作与边界：什么时候动手，什么时候停」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 693
+      "chars": 712
     },
     {
       "dept": "护理系",
@@ -81925,7 +81925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 803
+      "chars": 824
     },
     {
       "dept": "护理系",
@@ -81940,7 +81940,7 @@
       "name": "lilun-yingyong",
       "description": "基础理论给的不是证名，是「哪一头偏了」的方向——按「理论进护理，解决的是「同症不同人」 → 采集项：四个系统各自问什么 → 成组判据：两轴四组，缺项即停 → 动作与边界：扶正祛邪落到具体安排」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 705
+      "chars": 722
     },
     {
       "dept": "护理系",
@@ -81955,7 +81955,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 826
+      "chars": 849
     },
     {
       "dept": "护理系",
@@ -81970,7 +81970,7 @@
       "name": "sizhen-bianzheng",
       "description": "四诊的分量在互相对得上，不在看得多——按「四诊是一条链，不是四项检查 → 采集项与记录写法 → 成组判据：四轴互参，两轴同向才算一组 → 从判断到护理问题：表述、边界与交接」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 735
+      "chars": 754
     },
     {
       "dept": "护理系",
@@ -81985,7 +81985,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 773
+      "chars": 796
     },
     {
       "dept": "护理系",
@@ -82000,7 +82000,7 @@
       "name": "jishu-zonglun",
       "description": "技术的第一道关是禁忌，不是手法——按「六要素闭环：技术不是一次动作 → 实施前评估：五个必查项 → 成组判据：能做的条件也是成组的 → 四类技术的动作与边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 681
+      "chars": 700
     },
     {
       "dept": "护理系",
@@ -82015,7 +82015,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 696
+      "chars": 717
     },
     {
       "dept": "护理系",
@@ -82030,7 +82030,7 @@
       "name": "jishu-er",
       "description": "外治的效力与风险同源，差的只是边界清不清——按「外治的四条通路与两个变量 → 实施前评估：外治特有的五项 → 成组判据：适应证与禁忌都是成组的 → 五类技术的动作与边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 594
+      "chars": 611
     },
     {
       "dept": "护理系",
@@ -82045,7 +82045,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 840
+      "chars": 861
     },
     {
       "dept": "护理系",
@@ -82060,7 +82060,7 @@
       "name": "yinshi-qingzhi",
       "description": "日常调护的量在节律，不在「吃点好的」——按「日常调护的对象是「一天」 → 采集项与记录写法 → 成组判据：四联同看，才谈「状态好坏」 → 动作与边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 746
+      "chars": 763
     },
     {
       "dept": "护理系",
@@ -82075,7 +82075,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 796
+      "chars": 818
     },
     {
       "dept": "护理系",
@@ -82090,7 +82090,7 @@
       "name": "chengxu",
       "description": "护理程序把「我看出来了」变成「别人能接上」——按「程序的作用是让判断留下痕迹 → 评估：来源、核实与记录写法 → 归纳与优先级：护理问题要成组写 → 计划与评价：目标要能被第三个人判定」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 692
+      "chars": 710
     },
     {
       "dept": "护理系",
@@ -82105,7 +82105,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 785
+      "chars": 807
     },
     {
       "dept": "护理系",
@@ -82120,7 +82120,7 @@
       "name": "guancha-anquan",
       "description": "观察的产出是一条可交接的变化，不是「看了一眼」——按「观察的单位是「变化」 → 采集项与记录写法 → 成组判据：风险靠组合识别 → 动作与边界：报告与转介的分界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 686
+      "chars": 704
     },
     {
       "dept": "护理系",
@@ -82135,7 +82135,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 866
+      "chars": 888
     },
     {
       "dept": "护理系",
@@ -82150,7 +82150,7 @@
       "name": "zhengzhuang-huli",
       "description": "症状护理的第一步是把症状问成可比较的量——按「不可比较的描述不可照护 → 采集项与记录写法 → 成组判据：症状群比单症状有用 → 动作与边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 773
+      "chars": 791
     },
     {
       "dept": "护理系",
@@ -82165,7 +82165,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 832
+      "chars": 854
     },
     {
       "dept": "护理系",
@@ -82180,7 +82180,7 @@
       "name": "teshu-renqun",
       "description": "特殊人群的差别在「同一动作要改哪几处」——按「三类人的「改哪几处」 → 采集项与记录写法 → 成组判据：储备不足与代偿失衡的识别 → 动作与边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 734
+      "chars": 752
     },
     {
       "dept": "护理系",
@@ -82195,7 +82195,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 829
+      "chars": 854
     },
     {
       "dept": "护理系",
@@ -82210,7 +82210,7 @@
       "name": "wenshu-lunli",
       "description": "记录既是照护的痕迹，也是执业的证据——按「记录的读者不是你 → 采集项与记录写法 → 成组判据：一份合格记录的六项同现 → 动作与边界：知情同意、拒绝与执业范围」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 733
+      "chars": 754
     },
     {
       "dept": "护理系",
@@ -82225,7 +82225,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 758
+      "chars": 780
     },
     {
       "dept": "护理系",
@@ -82240,7 +82240,7 @@
       "name": "jiankang-jiaoyu-zhiliang",
       "description": "健康教育的成果是患者做对，不是我们讲过——按「教育的证据是「做对一次」 → 采集项与记录写法 → 成组判据：三件事各有各的组合 → 动作与边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 672
+      "chars": 690
     },
     {
       "dept": "护理系",
@@ -83335,7 +83335,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 727
+      "chars": 709
     },
     {
       "dept": "护理系",
@@ -83350,7 +83350,7 @@
       "name": "jiben-yuanze",
       "description": "养生的第一判断不是做什么，而是此刻该顺着什么——按「天人相应在判断什么 → 四项评估：每次判断先看这四栏 → 判据与分档：顺、偏、逆 → 动作、边界与记录」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 629
+      "chars": 607
     },
     {
       "dept": "护理系",
@@ -83365,7 +83365,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 669
+      "chars": 691
     },
     {
       "dept": "护理系",
@@ -83380,7 +83380,7 @@
       "name": "sishi-yangsheng",
       "description": "节气不是日历装饰，它决定这一周该加还是该减——按「四时判断的对象是「方向」，不是「温度」 → 四季的操作面：四栏各改什么 → 判据与分档：提前、守住、按住 → 动作、停止条件与记录」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 575
+      "chars": 593
     },
     {
       "dept": "护理系",
@@ -83395,7 +83395,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 800
+      "chars": 826
     },
     {
       "dept": "护理系",
@@ -83410,7 +83410,7 @@
       "name": "yinshi-tizhi",
       "description": "吃什么由体质和当下状态定，不由食物排行榜定——按「判断单位是「这一餐对这个人」 → 四项评估：下筷之前看什么 → 判据与分档：九种体质的配膳方向 → 动作、边界与记录」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 703
+      "chars": 725
     },
     {
       "dept": "护理系",
@@ -83425,7 +83425,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 739
+      "chars": 760
     },
     {
       "dept": "护理系",
@@ -83440,7 +83440,7 @@
       "name": "qingzhi-yangsheng",
       "description": "情绪不是要消灭的敌人，是要按时疏通的管道——按「情志养生的对象是气机，不是「心情」 → 四项评估：一次情绪事件要看四层 → 判据与分档：调畅、郁结、失序 → 动作、边界与记录」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 648
+      "chars": 665
     },
     {
       "dept": "护理系",
@@ -83455,7 +83455,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 718
+      "chars": 739
     },
     {
       "dept": "护理系",
@@ -83470,7 +83470,7 @@
       "name": "yundong-gongfa",
       "description": "功法的效果不在动作多难，在能不能天天做到不受伤——按「判断对象是「运动量与耐受」，不是「功法高低」 → 四项评估：开练之前先看四栏 → 判据与分档：可练、减量、禁练 → 功法选择、动作边界与记录」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 621
+      "chars": 638
     },
     {
       "dept": "护理系",
@@ -83485,7 +83485,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 615
+      "chars": 636
     },
     {
       "dept": "护理系",
@@ -83500,7 +83500,7 @@
       "name": "qiju-shuimian",
       "description": "作息是最便宜的养生手段，也是最难坚持的那一个——按「判断对象是「时点」，不是「时长」 → 四项评估：一夜睡眠看四段 → 判据与分档：规律、漂移、失序 → 动作与边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 518
+      "chars": 535
     },
     {
       "dept": "护理系",
@@ -83515,7 +83515,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 754
+      "chars": 776
     },
     {
       "dept": "护理系",
@@ -83530,7 +83530,7 @@
       "name": "zhiweibing-jiankang",
       "description": "治未病不是多查几项，而是把风险变成可跟踪的条目——按「判断单位是「风险条目」，不是「套餐」 → 四项评估：建档时先收四组信息 → 判据与分档：低、中、高与转介线 → 人群分层与动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 662
+      "chars": 680
     },
     {
       "dept": "护理系",
@@ -83545,7 +83545,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 695
+      "chars": 717
     },
     {
       "dept": "护理系",
@@ -83560,7 +83560,7 @@
       "name": "xiaoguo-celiang",
       "description": "养生有没有效，要看同一把尺子量了两次——按「测量的对象是「变化」，不是「状态」 → 四类指标：各自测什么、各自骗人在哪 → 判据与分档：改善、稳定、恶化 → 动作与边界：怎么把测量做实」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 604
+      "chars": 622
     },
     {
       "dept": "护理系",
@@ -85555,7 +85555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 750
+      "chars": 773
     },
     {
       "dept": "护理系",
@@ -85570,7 +85570,7 @@
       "name": "duixiang-moshi",
       "description": "社区护理的对象不是「辖区居民」，是一张按风险叠起来的分层名单——按「对象的三层：全人群、重点人群、个案 → 分层判据与动作时限 → 服务模式与责任边界 → 记录字段与隐私」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 646
+      "chars": 665
     },
     {
       "dept": "护理系",
@@ -85585,7 +85585,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 743
+      "chars": 767
     },
     {
       "dept": "护理系",
@@ -85600,7 +85600,7 @@
       "name": "fangshi-dangan",
       "description": "访视不是串门：没有记录的走访，只是去过——按「访视的四段：每一段都有它的失败方式 → 访视动作与时限 → 档案：建、用、更、管 → 三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 650
+      "chars": 670
     },
     {
       "dept": "护理系",
@@ -85615,7 +85615,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 836
+      "chars": 857
     },
     {
       "dept": "护理系",
@@ -85630,7 +85630,7 @@
       "name": "manxing-guanli",
       "description": "慢病管理的产出不是「随访次数」，是「他自己能处理的那几步」——按「把「管理」重新定义：谁能做决定，就管到谁 → 分层、随访内容与转介条件 → 自我管理支持：教三步，不教一套 → 记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 733
+      "chars": 750
     },
     {
       "dept": "护理系",
@@ -85645,7 +85645,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 833
+      "chars": 857
     },
     {
       "dept": "护理系",
@@ -85660,7 +85660,7 @@
       "name": "chuanran-yimiao",
       "description": "防疫的成败在报得早与说得少：报告要快，议论要停——按「三条线，各自的责任人与时限 → 环节、动作、时限与转介 → 隐私：从流程上防，不靠自觉 → 三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 737
+      "chars": 757
     },
     {
       "dept": "护理系",
@@ -85675,7 +85675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 714
+      "chars": 740
     },
     {
       "dept": "护理系",
@@ -85690,7 +85690,7 @@
       "name": "laonian-zhaohu",
       "description": "照护失能老人，先算清「哪几件事他做不了」，再谈人力——按「分层与「三种介入」 → 观察什么：五个最容易出事的地方 → 记录字段与尊严 → 三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 615
+      "chars": 637
     },
     {
       "dept": "护理系",
@@ -85705,7 +85705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 737
+      "chars": 760
     },
     {
       "dept": "护理系",
@@ -85720,7 +85720,7 @@
       "name": "jiankang-jiaoyu",
       "description": "健康教育的产出不是「讲了几场」，是「他回去改了哪一步」——按「四段链条：知道不等于做到 → 设计：一个目标、三次接触、一个动作 → 评价：三类指标，一个禁区 → 记录字段与隐私」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 637
+      "chars": 656
     },
     {
       "dept": "护理系",
@@ -85735,7 +85735,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 713
+      "chars": 738
     },
     {
       "dept": "护理系",
@@ -85750,7 +85750,7 @@
       "name": "weisheng-xinxihua",
       "description": "系统能替你提醒，替不了你判断；电话能替你呼救，替不了你先动手——按「数据：先可信，再自动 → 急救：先识别，再呼救，再处置 → 记录字段 → 三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 612
+      "chars": 633
     },
     {
       "dept": "护理系",
@@ -85765,7 +85765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 704
+      "chars": 735
     },
     {
       "dept": "护理系",
@@ -85780,7 +85780,7 @@
       "name": "zhiliang-kejixing",
       "description": "可及性不是「有没有服务」，是「他能不能用得上」——按「质量三层：结构、过程、结果 → 口径：没有口径的指标不是指标 → 可及性四维：把人挡在门外的四种方式 → 公平、报告与改进」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 610
+      "chars": 637
     },
     {
       "dept": "护理系",
