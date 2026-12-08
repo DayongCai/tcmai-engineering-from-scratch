@@ -13490,8 +13490,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 导论与数据资源：数据不是资产，被追责的数据才是 · 提示词 | — | 850 | [`prompt-01-i1.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/01-i1/outputs/prompt-01-i1.md) |
-| skill | 导论与数据资源：数据不是资产，被追责的数据才是 | 导论与数据资源：数据不是资产，被追责的数据才是——按「记录、摘要、知识：三层不能混着谈 → 四类资源，四种责任人 → 生命周期：每一站都有一种固定的坏法 → 质量六维：每一维都要有分母」走一遍本章判据 | 731 | [`skill-i1.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/01-i1/outputs/skill-i1.md) |
+| prompt | 导论与数据资源：数据不是资产，被追责的数据才是 · 提示词 | — | 871 | [`prompt-01-i1.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/01-i1/outputs/prompt-01-i1.md) |
+| skill | 导论与数据资源：数据不是资产，被追责的数据才是 | 导论与数据资源：数据不是资产，被追责的数据才是——按「记录、摘要、知识：三层不能混着谈 → 四类资源，四种责任人 → 生命周期：每一站都有一种固定的坏法 → 质量六维：每一维都要有分母」走一遍本章判据 | 748 | [`skill-i1.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/01-i1/outputs/skill-i1.md) |
 
 #### 第 2 章 · 标准编码与法规伦理：编码错一位，统计算的是另一个病人
 
@@ -13499,8 +13499,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 标准编码与法规伦理：编码错一位，统计算的是另一个病人 · 提示词 | — | 939 | [`prompt-02-i2.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/02-i2/outputs/prompt-02-i2.md) |
-| skill | 标准编码与法规伦理：编码错一位，统计算的是另一个病人 | 标准编码与法规伦理：编码错一位，统计算的是另一个病人——按「标准体系分四层，缺一层就落不了地 → 分类是有轴心的，轴心决定你数的是谁 → 编码质量：五种错法，三个可算的数 → 互操作：传得通不等于读得懂」走一遍本章判据 | 817 | [`skill-i2.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/02-i2/outputs/skill-i2.md) |
+| prompt | 标准编码与法规伦理：编码错一位，统计算的是另一个病人 · 提示词 | — | 960 | [`prompt-02-i2.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/02-i2/outputs/prompt-02-i2.md) |
+| skill | 标准编码与法规伦理：编码错一位，统计算的是另一个病人 | 标准编码与法规伦理：编码错一位，统计算的是另一个病人——按「标准体系分四层，缺一层就落不了地 → 分类是有轴心的，轴心决定你数的是谁 → 编码质量：五种错法，三个可算的数 → 互操作：传得通不等于读得懂」走一遍本章判据 | 834 | [`skill-i2.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/02-i2/outputs/skill-i2.md) |
 
 #### 第 3 章 · 系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链
 
@@ -13508,8 +13508,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链 · 提示词 | — | 985 | [`prompt-03-i3.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/03-i3/outputs/prompt-03-i3.md) |
-| skill | 系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链 | 系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链——按「职责边界：每张表只有一个权威来源 → 集成：从点到点，到消息，到资源 → 电子病历：法律效力来自可归因，不来自扫描件 → 患者主索引：脏数据的总源头」走一遍本章判据 | 857 | [`skill-i3.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/03-i3/outputs/skill-i3.md) |
+| prompt | 系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链 · 提示词 | — | 1006 | [`prompt-03-i3.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/03-i3/outputs/prompt-03-i3.md) |
+| skill | 系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链 | 系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链——按「职责边界：每张表只有一个权威来源 → 集成：从点到点，到消息，到资源 → 电子病历：法律效力来自可归因，不来自扫描件 → 患者主索引：脏数据的总源头」走一遍本章判据 | 874 | [`skill-i3.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/03-i3/outputs/skill-i3.md) |
 
 #### 第 4 章 · 信息安全管理：权限不是一张表，是一条能被审计的证据链
 
@@ -13517,8 +13517,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 信息安全管理：权限不是一张表，是一条能被审计的证据链 · 提示词 | — | 1002 | [`prompt-04-i4.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/04-i4/outputs/prompt-04-i4.md) |
-| skill | 信息安全管理：权限不是一张表，是一条能被审计的证据链 | 信息安全管理：权限不是一张表，是一条能被审计的证据链——按「风险管理的起点是承认残余 → 身份与权限：四个能被检查的判据 → 加密与脱敏：三种手段，三种失效方式 → 审计：日志的五个要素与一条链」走一遍本章判据 | 880 | [`skill-i4.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/04-i4/outputs/skill-i4.md) |
+| prompt | 信息安全管理：权限不是一张表，是一条能被审计的证据链 · 提示词 | — | 1023 | [`prompt-04-i4.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/04-i4/outputs/prompt-04-i4.md) |
+| skill | 信息安全管理：权限不是一张表，是一条能被审计的证据链 | 信息安全管理：权限不是一张表，是一条能被审计的证据链——按「风险管理的起点是承认残余 → 身份与权限：四个能被检查的判据 → 加密与脱敏：三种手段，三种失效方式 → 审计：日志的五个要素与一条链」走一遍本章判据 | 897 | [`skill-i4.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/04-i4/outputs/skill-i4.md) |
 
 #### 第 5 章 · 技术与资源检索：检索能力决定你能看见多少证据
 
@@ -13526,8 +13526,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 技术与资源检索：检索能力决定你能看见多少证据 · 提示词 | — | 881 | [`prompt-05-i5.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/prompt-05-i5.md) |
-| skill | 技术与资源检索：检索能力决定你能看见多少证据 | 技术与资源检索：检索能力决定你能看见多少证据——按「检索式的四个变量 → 查全与查准：两个可以算的数 → 院内资源：先组织，再检索 → 技术选型：先划责任边界，再谈先进」走一遍本章判据 | 763 | [`skill-i5.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/skill-i5.md) |
+| prompt | 技术与资源检索：检索能力决定你能看见多少证据 · 提示词 | — | 905 | [`prompt-05-i5.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/prompt-05-i5.md) |
+| skill | 技术与资源检索：检索能力决定你能看见多少证据 | 技术与资源检索：检索能力决定你能看见多少证据——按「检索式的四个变量 → 查全与查准：两个可以算的数 → 院内资源：先组织，再检索 → 技术选型：先划责任边界，再谈先进」走一遍本章判据 | 783 | [`skill-i5.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/skill-i5.md) |
 
 #### 第 6 章 · 统计分析与病案：首页是一张会被结算和评审同时读的表
 
@@ -13535,8 +13535,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 统计分析与病案：首页是一张会被结算和评审同时读的表 · 提示词 | — | 973 | [`prompt-06-i6.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/prompt-06-i6.md) |
-| skill | 统计分析与病案：首页是一张会被结算和评审同时读的表 | 统计分析与病案：首页是一张会被结算和评审同时读的表——按「一张首页，三种读法 → 主要诊断：三条规则与三个反例 → DRG 入组：要素、失败类型与可查的证据 → 统计指标：分母定义决定结论」走一遍本章判据 | 852 | [`skill-i6.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/skill-i6.md) |
+| prompt | 统计分析与病案：首页是一张会被结算和评审同时读的表 · 提示词 | — | 997 | [`prompt-06-i6.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/prompt-06-i6.md) |
+| skill | 统计分析与病案：首页是一张会被结算和评审同时读的表 | 统计分析与病案：首页是一张会被结算和评审同时读的表——按「一张首页，三种读法 → 主要诊断：三条规则与三个反例 → DRG 入组：要素、失败类型与可查的证据 → 统计指标：分母定义决定结论」走一遍本章判据 | 872 | [`skill-i6.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/skill-i6.md) |
 
 #### 第 7 章 · 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音
 
@@ -13544,8 +13544,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 · 提示词 | — | 1002 | [`prompt-07-i7.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/prompt-07-i7.md) |
-| skill | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音——按「项目输在立项，不在上线 → 需求规格：把形容词换成可执行的句子 → 采购与合同：五条必须写进去的条款 → CDS 的五个接入点」走一遍本章判据 | 877 | [`skill-i7.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/skill-i7.md) |
+| prompt | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 · 提示词 | — | 1026 | [`prompt-07-i7.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/prompt-07-i7.md) |
+| skill | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 | 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音——按「项目输在立项，不在上线 → 需求规格：把形容词换成可执行的句子 → 采购与合同：五条必须写进去的条款 → CDS 的五个接入点」走一遍本章判据 | 897 | [`skill-i7.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/skill-i7.md) |
 
 #### 第 8 章 · 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在
 
@@ -13553,8 +13553,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 · 提示词 | — | 940 | [`prompt-08-i8.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/prompt-08-i8.md) |
-| skill | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在——按「规划的四步，第一步最容易糊弄 → 互联互通：四级台阶与「点对点之债」 → 中医信息化：个体化与标准化的张力 → 智慧医疗、智慧服务、智慧管理：三条线不要混」走一遍本章判据 | 816 | [`skill-i8.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/skill-i8.md) |
+| prompt | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 · 提示词 | — | 961 | [`prompt-08-i8.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/prompt-08-i8.md) |
+| skill | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 | 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在——按「规划的四步，第一步最容易糊弄 → 互联互通：四级台阶与「点对点之债」 → 中医信息化：个体化与标准化的张力 → 智慧医疗、智慧服务、智慧管理：三条线不要混」走一遍本章判据 | 833 | [`skill-i8.md`](../departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/skill-i8.md) |
 
 ### 医院信息化与病案管理
 

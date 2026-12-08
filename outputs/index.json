@@ -33424,14 +33424,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/01-i1/outputs/prompt-01-i1.md",
                   "title": "导论与数据资源：数据不是资产，被追责的数据才是 · 提示词",
                   "description": null,
-                  "chars": 850
+                  "chars": 871
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/01-i1/outputs/skill-i1.md",
                   "title": "导论与数据资源：数据不是资产，被追责的数据才是",
                   "description": "导论与数据资源：数据不是资产，被追责的数据才是——按「记录、摘要、知识：三层不能混着谈 → 四类资源，四种责任人 → 生命周期：每一站都有一种固定的坏法 → 质量六维：每一维都要有分母」走一遍本章判据",
-                  "chars": 731
+                  "chars": 748
                 }
               ]
             },
@@ -33444,14 +33444,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/02-i2/outputs/prompt-02-i2.md",
                   "title": "标准编码与法规伦理：编码错一位，统计算的是另一个病人 · 提示词",
                   "description": null,
-                  "chars": 939
+                  "chars": 960
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/02-i2/outputs/skill-i2.md",
                   "title": "标准编码与法规伦理：编码错一位，统计算的是另一个病人",
                   "description": "标准编码与法规伦理：编码错一位，统计算的是另一个病人——按「标准体系分四层，缺一层就落不了地 → 分类是有轴心的，轴心决定你数的是谁 → 编码质量：五种错法，三个可算的数 → 互操作：传得通不等于读得懂」走一遍本章判据",
-                  "chars": 817
+                  "chars": 834
                 }
               ]
             },
@@ -33464,14 +33464,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/03-i3/outputs/prompt-03-i3.md",
                   "title": "系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链 · 提示词",
                   "description": null,
-                  "chars": 985
+                  "chars": 1006
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/03-i3/outputs/skill-i3.md",
                   "title": "系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链",
                   "description": "系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链——按「职责边界：每张表只有一个权威来源 → 集成：从点到点，到消息，到资源 → 电子病历：法律效力来自可归因，不来自扫描件 → 患者主索引：脏数据的总源头」走一遍本章判据",
-                  "chars": 857
+                  "chars": 874
                 }
               ]
             },
@@ -33484,14 +33484,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/04-i4/outputs/prompt-04-i4.md",
                   "title": "信息安全管理：权限不是一张表，是一条能被审计的证据链 · 提示词",
                   "description": null,
-                  "chars": 1002
+                  "chars": 1023
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/04-i4/outputs/skill-i4.md",
                   "title": "信息安全管理：权限不是一张表，是一条能被审计的证据链",
                   "description": "信息安全管理：权限不是一张表，是一条能被审计的证据链——按「风险管理的起点是承认残余 → 身份与权限：四个能被检查的判据 → 加密与脱敏：三种手段，三种失效方式 → 审计：日志的五个要素与一条链」走一遍本章判据",
-                  "chars": 880
+                  "chars": 897
                 }
               ]
             },
@@ -33504,14 +33504,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/prompt-05-i5.md",
                   "title": "技术与资源检索：检索能力决定你能看见多少证据 · 提示词",
                   "description": null,
-                  "chars": 881
+                  "chars": 905
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/skill-i5.md",
                   "title": "技术与资源检索：检索能力决定你能看见多少证据",
                   "description": "技术与资源检索：检索能力决定你能看见多少证据——按「检索式的四个变量 → 查全与查准：两个可以算的数 → 院内资源：先组织，再检索 → 技术选型：先划责任边界，再谈先进」走一遍本章判据",
-                  "chars": 763
+                  "chars": 783
                 }
               ]
             },
@@ -33524,14 +33524,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/prompt-06-i6.md",
                   "title": "统计分析与病案：首页是一张会被结算和评审同时读的表 · 提示词",
                   "description": null,
-                  "chars": 973
+                  "chars": 997
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/skill-i6.md",
                   "title": "统计分析与病案：首页是一张会被结算和评审同时读的表",
                   "description": "统计分析与病案：首页是一张会被结算和评审同时读的表——按「一张首页，三种读法 → 主要诊断：三条规则与三个反例 → DRG 入组：要素、失败类型与可查的证据 → 统计指标：分母定义决定结论」走一遍本章判据",
-                  "chars": 852
+                  "chars": 872
                 }
               ]
             },
@@ -33544,14 +33544,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/prompt-07-i7.md",
                   "title": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 · 提示词",
                   "description": null,
-                  "chars": 1002
+                  "chars": 1026
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/skill-i7.md",
                   "title": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音",
                   "description": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音——按「项目输在立项，不在上线 → 需求规格：把形容词换成可执行的句子 → 采购与合同：五条必须写进去的条款 → CDS 的五个接入点」走一遍本章判据",
-                  "chars": 877
+                  "chars": 897
                 }
               ]
             },
@@ -33564,14 +33564,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/prompt-08-i8.md",
                   "title": "规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 · 提示词",
                   "description": null,
-                  "chars": 940
+                  "chars": 961
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/outputs/skill-i8.md",
                   "title": "规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在",
                   "description": "规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在——按「规划的四步，第一步最容易糊弄 → 互联互通：四级台阶与「点对点之债」 → 中医信息化：个体化与标准化的张力 → 智慧医疗、智慧服务、智慧管理：三条线不要混」走一遍本章判据",
-                  "chars": 816
+                  "chars": 833
                 }
               ]
             }
@@ -94555,7 +94555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 850
+      "chars": 871
     },
     {
       "dept": "管理系",
@@ -94570,7 +94570,7 @@
       "name": "i1",
       "description": "导论与数据资源：数据不是资产，被追责的数据才是——按「记录、摘要、知识：三层不能混着谈 → 四类资源，四种责任人 → 生命周期：每一站都有一种固定的坏法 → 质量六维：每一维都要有分母」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 731
+      "chars": 748
     },
     {
       "dept": "管理系",
@@ -94585,7 +94585,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 939
+      "chars": 960
     },
     {
       "dept": "管理系",
@@ -94600,7 +94600,7 @@
       "name": "i2",
       "description": "标准编码与法规伦理：编码错一位，统计算的是另一个病人——按「标准体系分四层，缺一层就落不了地 → 分类是有轴心的，轴心决定你数的是谁 → 编码质量：五种错法，三个可算的数 → 互操作：传得通不等于读得懂」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 817
+      "chars": 834
     },
     {
       "dept": "管理系",
@@ -94615,7 +94615,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 985
+      "chars": 1006
     },
     {
       "dept": "管理系",
@@ -94630,7 +94630,7 @@
       "name": "i3",
       "description": "系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链——按「职责边界：每张表只有一个权威来源 → 集成：从点到点，到消息，到资源 → 电子病历：法律效力来自可归因，不来自扫描件 → 患者主索引：脏数据的总源头」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 857
+      "chars": 874
     },
     {
       "dept": "管理系",
@@ -94645,7 +94645,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1002
+      "chars": 1023
     },
     {
       "dept": "管理系",
@@ -94660,7 +94660,7 @@
       "name": "i4",
       "description": "信息安全管理：权限不是一张表，是一条能被审计的证据链——按「风险管理的起点是承认残余 → 身份与权限：四个能被检查的判据 → 加密与脱敏：三种手段，三种失效方式 → 审计：日志的五个要素与一条链」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 880
+      "chars": 897
     },
     {
       "dept": "管理系",
@@ -94675,7 +94675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 881
+      "chars": 905
     },
     {
       "dept": "管理系",
@@ -94690,7 +94690,7 @@
       "name": "i5",
       "description": "技术与资源检索：检索能力决定你能看见多少证据——按「检索式的四个变量 → 查全与查准：两个可以算的数 → 院内资源：先组织，再检索 → 技术选型：先划责任边界，再谈先进」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 763
+      "chars": 783
     },
     {
       "dept": "管理系",
@@ -94705,7 +94705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 973
+      "chars": 997
     },
     {
       "dept": "管理系",
@@ -94720,7 +94720,7 @@
       "name": "i6",
       "description": "统计分析与病案：首页是一张会被结算和评审同时读的表——按「一张首页，三种读法 → 主要诊断：三条规则与三个反例 → DRG 入组：要素、失败类型与可查的证据 → 统计指标：分母定义决定结论」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 852
+      "chars": 872
     },
     {
       "dept": "管理系",
@@ -94735,7 +94735,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1002
+      "chars": 1026
     },
     {
       "dept": "管理系",
@@ -94750,7 +94750,7 @@
       "name": "i7",
       "description": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音——按「项目输在立项，不在上线 → 需求规格：把形容词换成可执行的句子 → 采购与合同：五条必须写进去的条款 → CDS 的五个接入点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 877
+      "chars": 897
     },
     {
       "dept": "管理系",
@@ -94765,7 +94765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 940
+      "chars": 961
     },
     {
       "dept": "管理系",
@@ -94780,7 +94780,7 @@
       "name": "i8",
       "description": "规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在——按「规划的四步，第一步最容易糊弄 → 互联互通：四级台阶与「点对点之债」 → 中医信息化：个体化与标准化的张力 → 智慧医疗、智慧服务、智慧管理：三条线不要混」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 816
+      "chars": 833
     },
     {
       "dept": "管理系",

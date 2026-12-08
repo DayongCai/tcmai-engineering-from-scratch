@@ -1095,14 +1095,11 @@
       "status": "partial",
       "chapters": 8,
       "total": 18,
-      "covered": 8,
+      "covered": 11,
       "uncovered": [
         9,
-        10,
         11,
-        12,
         13,
-        14,
         15,
         16,
         17,
@@ -2461,17 +2458,6 @@
     },
     {
       "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "textbookChapter": 10,
-      "title": "卫生信息资源的组织与检索",
-      "nearestCourseChapter": "05-i5",
-      "nearestHits": 44,
-      "textbookChars": 19892,
-      "textbookExcerpt": "--- ## 10.1 信息组织的基本方法 ### 10.1.1 信息的描述与标引 元数据的作用；主题标引与分类标引的区别 【学习目标】学完本章，应当能够：①说",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 44 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "06-guanli/10-yixue-xinxi-guanli",
       "textbookChapter": 11,
       "title": "卫生统计与数据分析应用",
       "nearestCourseChapter": null,
@@ -2483,17 +2469,6 @@
     },
     {
       "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "textbookChapter": 12,
-      "title": "病案与医疗数据管理",
-      "nearestCourseChapter": "06-i6",
-      "nearestHits": 9,
-      "textbookChars": 20467,
-      "textbookExcerpt": "--- ## 12.1 病案管理 ### 12.1.1 病案管理的任务与流程 病案的收集、整理、装订、归档与保管 【学习目标】学完本章，应当能够：①说明病案管理",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 9 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "06-guanli/10-yixue-xinxi-guanli",
       "textbookChapter": 13,
       "title": "卫生信息项目管理",
       "nearestCourseChapter": null,
@@ -2502,17 +2477,6 @@
       "textbookExcerpt": "--- ## 13.1 项目立项与需求分析 ### 13.1.1 项目立项的基本流程 需求提出、可行性分析与立项审批 【学习目标】学完本章，应当能够：①说明卫生",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "06-guanli/10-yixue-xinxi-guanli",
-      "textbookChapter": 14,
-      "title": "卫生信息分析与决策支持",
-      "nearestCourseChapter": "07-i7",
-      "nearestHits": 5,
-      "textbookChars": 21773,
-      "textbookExcerpt": "--- ## 14.1 数据挖掘与知识发现 ### 14.1.1 数据挖掘的基本任务 分类、聚类、关联与预测等任务类型 【学习目标】学完本章，应当能够：①说明数",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 5 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/10-yixue-xinxi-guanli",

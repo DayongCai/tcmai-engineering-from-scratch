@@ -63,40 +63,40 @@
     {
       "chapter": "05-i5",
       "textbookChapters": [
-        5
+        5,
+        10
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2780,
-      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "10-yixue-xinxi-guanli",
+      "chars": 3367,
+      "citation": "教材·第5、10章（卫生信息系统概论；卫生信息资源的组织与检索）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-i6",
       "textbookChapters": [
-        6
+        6,
+        12
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2922,
-      "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "10-yixue-xinxi-guanli",
+      "chars": 3529,
+      "citation": "教材·第6、12章（电子病历与临床信息系统；病案与医疗数据管理）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "07-i7",
       "textbookChapters": [
-        7
+        7,
+        14
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2877,
-      "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "10-yixue-xinxi-guanli",
+      "chars": 3398,
+      "citation": "教材·第7、14章（公共卫生信息系统；卫生信息分析与决策支持）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
@@ -122,15 +122,15 @@
       5,
       6,
       7,
-      8
+      8,
+      10,
+      12,
+      14
     ],
     "uncoveredTextbookChapters": [
       9,
-      10,
       11,
-      12,
       13,
-      14,
       15,
       16,
       17,
