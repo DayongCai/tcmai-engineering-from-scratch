@@ -19512,14 +19512,14 @@
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/prompt-01-gailun.md",
                   "title": "支具不治病，它改变的是力的分配 · 提示词",
                   "description": null,
-                  "chars": 1014
+                  "chars": 1024
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/skill-gailun.md",
                   "title": "支具不治病，它改变的是力的分配",
                   "description": "支具不治病，它改变的是力的分配——按「康复工程解决的是功能差，不是病灶 → 四种作用：限制、替代、矫正，以及最常被漏掉的代偿 → 三点固定：所有外固定的共同几何 → 约束度：支具的「剂量」」走一遍本章判据",
-                  "chars": 905
+                  "chars": 915
                 }
               ]
             },
@@ -21442,14 +21442,14 @@
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/prompt-01-gailun.md",
                   "title": "支具不治病，它改变的是力的分配 · 提示词",
                   "description": null,
-                  "chars": 1014
+                  "chars": 1024
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/skill-gailun.md",
                   "title": "支具不治病，它改变的是力的分配",
                   "description": "支具不治病，它改变的是力的分配——按「康复工程解决的是功能差，不是病灶 → 四种作用：限制、替代、矫正，以及最常被漏掉的代偿 → 三点固定：所有外固定的共同几何 → 约束度：支具的「剂量」」走一遍本章判据",
-                  "chars": 905
+                  "chars": 915
                 }
               ]
             },
@@ -21462,14 +21462,14 @@
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/02-fenlei-cailiao/outputs/prompt-02-fenlei-cailiao.md",
                   "title": "分类看约束的方向，材料看它能撑多久 · 提示词",
                   "description": null,
-                  "chars": 1058
+                  "chars": 1042
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/02-fenlei-cailiao/outputs/skill-fenlei-cailiao.md",
                   "title": "分类看约束的方向，材料看它能撑多久",
                   "description": "分类看约束的方向，材料看它能撑多久——按「分类的第一刀：不是部位，是约束的方向 → 静态、动态、静态渐进：三种力学思路 → 约束方向：单平面、双平面、三平面 → 材料：四个维度上的权衡，没有全面优胜」走一遍本章判据",
-                  "chars": 955
+                  "chars": 939
                 }
               ]
             },
@@ -21482,14 +21482,14 @@
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/03-jizhu-zhiju/outputs/prompt-03-jizhu-zhiju.md",
                   "title": "脊柱支具靠三点力，不靠把躯干裹紧 · 提示词",
                   "description": null,
-                  "chars": 885
+                  "chars": 879
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/03-jizhu-zhiju/outputs/skill-jizhu-zhiju.md",
                   "title": "脊柱支具靠三点力，不靠把躯干裹紧",
                   "description": "脊柱支具靠三点力，不靠把躯干裹紧——按「分节结构决定了支具的一切难处 → 三点力是基础，旋转要靠四点 → 颈、胸、腰骶：三段各有各的目标 → 约束度：脊柱支具的「剂量」比四肢更难拿捏」走一遍本章判据",
-                  "chars": 780
+                  "chars": 774
                 }
               ]
             },
@@ -21502,14 +21502,14 @@
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/04-shangzhi-zhiju/outputs/prompt-04-shangzhi-zhiju.md",
                   "title": "手部支具的目标是滑动，不是固定 · 提示词",
                   "description": null,
-                  "chars": 879
+                  "chars": 987
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/04-shangzhi-zhiju/outputs/skill-shangzhi-zhiju.md",
                   "title": "手部支具的目标是滑动，不是固定",
                   "description": "手部支具的目标是滑动，不是固定——按「手的价值在滑动，不在抓握 → 两个位置：功能位与安全位 → 静态支具：把关节放在能长好的位置 → 动态支具：用弹性元件替代肌肉」走一遍本章判据",
-                  "chars": 778
+                  "chars": 886
                 }
               ]
             },
@@ -21522,14 +21522,14 @@
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/05-xiazhi-zhiju/outputs/prompt-05-xiazhi-zhiju.md",
                   "title": "下肢支具先回答负重，再回答步态 · 提示词",
                   "description": null,
-                  "chars": 949
+                  "chars": 978
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/05-xiazhi-zhiju/outputs/skill-xiazhi-zhiju.md",
                   "title": "下肢支具先回答负重，再回答步态",
                   "description": "下肢支具先回答负重，再回答步态——按「两个问题与一个次序 → 足下垂是摆动期的病 → 膝：铰链管方向，锁管稳定 → 髋与坐骨承重：把力从骨盆传下去」走一遍本章判据",
-                  "chars": 846
+                  "chars": 875
                 }
               ]
             },
@@ -21542,14 +21542,14 @@
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/06-zuxie-yali/outputs/prompt-06-zuxie-yali.md",
                   "title": "鞋垫改变力矩，压力衣改变梯度 · 提示词",
                   "description": null,
-                  "chars": 855
+                  "chars": 866
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/06-zuxie-yali/outputs/skill-zuxie-yali.md",
                   "title": "鞋垫改变力矩，压力衣改变梯度",
                   "description": "鞋垫改变力矩，压力衣改变梯度——按「足是三点负重的拱 → 鞋垫：改变的是力矩与压力分布 → 鞋：三个比鞋垫更重要的变量 → 压力治疗：控制的是梯度，不是压力」走一遍本章判据",
-                  "chars": 751
+                  "chars": 762
                 }
               ]
             },
@@ -21562,14 +21562,14 @@
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/07-zhuxing-fuzhu/outputs/prompt-07-zhuxing-fuzhu.md",
                   "title": "辅具的第一判据是使用者能不能自己用 · 提示词",
                   "description": null,
-                  "chars": 952
+                  "chars": 944
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/07-zhuxing-fuzhu/outputs/skill-zhuxing-fuzhu.md",
                   "title": "辅具的第一判据是使用者能不能自己用",
                   "description": "辅具的第一判据是使用者能不能自己用——按「辅具是桥，判据是「独立可用」 → 助行器：稳定性与灵活性的连续谱 → 轮椅：处方不只是尺寸 → 转移：方法决定照护者的腰」走一遍本章判据",
-                  "chars": 848
+                  "chars": 840
                 }
               ]
             },
@@ -21610,14 +21610,14 @@
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/01-pingding-gailun/outputs/prompt-01-pingding-gailun.md",
                   "title": "评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」 · 提示词",
                   "description": null,
-                  "chars": 1023
+                  "chars": 998
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/01-pingding-gailun/outputs/skill-pingding-gailun.md",
                   "title": "评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」",
                   "description": "评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」——按「评定的产出是一句话，不是一组数 → 三层结构：结构、功能、参与 → 同一件事，三层可以给出三个答案 → 频率与时点：评定是一条曲线，不是一个点」走一遍本章判据",
-                  "chars": 908
+                  "chars": 883
                 }
               ]
             },
@@ -21630,14 +21630,14 @@
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/02-guanjie-jili/outputs/prompt-02-guanjie-jili.md",
                   "title": "角度量得出来，力量量得出来，「够不够用」量不出来 · 提示词",
                   "description": null,
-                  "chars": 909
+                  "chars": 973
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/02-guanjie-jili/outputs/skill-guanjie-jili.md",
                   "title": "角度量得出来，力量量得出来，「够不够用」量不出来",
                   "description": "角度量得出来，力量量得出来，「够不够用」量不出来——按「先分清量的是关节还是人 → 测量误差比多数人以为的大 → 终末感：比角度更有信息量的那一下 → 肌力：徒手分级的天花板在哪里」走一遍本章判据",
-                  "chars": 799
+                  "chars": 863
                 }
               ]
             },
@@ -21650,14 +21650,14 @@
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/03-pingheng-butai/outputs/prompt-03-pingheng-butai.md",
                   "title": "平衡不好的人不是站不住，是他不知道自己正在站不住 · 提示词",
                   "description": null,
-                  "chars": 1012
+                  "chars": 1052
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/03-pingheng-butai/outputs/skill-pingheng-butai.md",
                   "title": "平衡不好的人不是站不住，是他不知道自己正在站不住",
                   "description": "平衡不好的人不是站不住，是他不知道自己正在站不住——按「平衡不是一项能力，是三路信息在协商 → 三级平衡：静态、动态、反应性 → 步态：先看分期，再看参数 → 不要只测「能走多快」，还要测「走的时候在做什么」」走一遍本章判据",
-                  "chars": 904
+                  "chars": 944
                 }
               ]
             },
@@ -21670,14 +21670,14 @@
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/04-adl-shenghuo/outputs/prompt-04-adl-shenghuo.md",
                   "title": "ADL 满分的人，可以完全回不到原来的生活 · 提示词",
                   "description": null,
-                  "chars": 984
+                  "chars": 976
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/04-adl-shenghuo/outputs/skill-adl-shenghuo.md",
                   "title": "ADL 满分的人，可以完全回不到原来的生活",
                   "description": "ADL 满分的人，可以完全回不到原来的生活——按「四层，不是一层 → 天花板效应：为什么 ADL 在高功能人群里失效 → 工具的选择取决于他要回到哪里 → 生活质量：测的是他的评价，不是你的观察」走一遍本章判据",
-                  "chars": 878
+                  "chars": 870
                 }
               ]
             },
@@ -21690,14 +21690,14 @@
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/05-tengtong-xinli/outputs/prompt-05-tengtong-xinli.md",
                   "title": "疼痛评分是他给你的一个数，不是他承受的那个量 · 提示词",
                   "description": null,
-                  "chars": 998
+                  "chars": 977
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/05-tengtong-xinli/outputs/skill-tengtong-xinli.md",
                   "title": "疼痛评分是他给你的一个数，不是他承受的那个量",
                   "description": "疼痛评分是他给你的一个数，不是他承受的那个量——按「疼痛至少是四维的 → 强度量表：三种工具，各自的陷阱 → 性质与机制线索：比分数更能改变处理 → 恐惧与灾难化：预测结局的能力强于强度」走一遍本章判据",
-                  "chars": 892
+                  "chars": 871
                 }
               ]
             },
@@ -21730,14 +21730,14 @@
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/07-liangbiao/outputs/prompt-07-liangbiao.md",
                   "title": "量表不是越全越好，是能测出变化才算有用 · 提示词",
                   "description": null,
-                  "chars": 893
+                  "chars": 913
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/07-liangbiao/outputs/skill-liangbiao.md",
                   "title": "量表不是越全越好，是能测出变化才算有用",
                   "description": "量表不是越全越好，是能测出变化才算有用——按「四个性质，四个不同的问题 → 信度：三种，别混为一谈 → 效度：四种，逐级递进 → 反应度与最小临床重要差异」走一遍本章判据",
-                  "chars": 785
+                  "chars": 805
                 }
               ]
             },
@@ -21750,14 +21750,14 @@
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/08-baogao-suifang/outputs/prompt-08-baogao-suifang.md",
                   "title": "报告是写给三个月后的自己看的，不是写给今天签字的人看的 · 提示词",
                   "description": null,
-                  "chars": 934
+                  "chars": 958
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/15-gushang-kangfu-pingding/chapters/08-baogao-suifang/outputs/skill-baogao-suifang.md",
                   "title": "报告是写给三个月后的自己看的，不是写给今天签字的人看的",
                   "description": "报告是写给三个月后的自己看的，不是写给今天签字的人看的——按「报告的四段结构 → 随访：时点由变化速度与决策点决定 → 交接：记录要能跨机构读 → 给患者的那一页」走一遍本章判据",
-                  "chars": 823
+                  "chars": 847
                 }
               ]
             }
@@ -34426,14 +34426,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/prompt-01-g1.md",
                   "title": "医学人工智能的边界，写在「谁签字」上 · 提示词",
                   "description": null,
-                  "chars": 1023
+                  "chars": 1027
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/skill-g1.md",
                   "title": "医学人工智能的边界，写在「谁签字」上",
                   "description": "医学人工智能的边界，写在「谁签字」上——按「一个词，四种东西 → 监督学习三要素，和没人算的第四样 → 三条边界：能力、证据、责任 → 监管按用途分级，不按算法分级」走一遍本章判据",
-                  "chars": 907
+                  "chars": 911
                 }
               ]
             },
@@ -34460,14 +34460,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/prompt-02-g2.md",
                   "title": "中医信息化的来路：先有编目，才有编码，最后才有模型 · 提示词",
                   "description": null,
-                  "chars": 1024
+                  "chars": 1028
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/skill-g2.md",
                   "title": "中医信息化的来路：先有编目，才有编码，最后才有模型",
                   "description": "中医信息化的来路：先有编目，才有编码，最后才有模型——按「四代栈：每一代解决了什么，留下了什么债 → 数字化不等于可计算：三道失真 → 标准必须先行，而且只能按一个次序 → 从「能用」到「可训练」：最小可用数据集的五个条件」走一遍本章判据",
-                  "chars": 901
+                  "chars": 905
                 }
               ]
             },
@@ -34494,14 +34494,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/prompt-03-g3.md",
                   "title": "从可穿戴到四诊仪：换的是传感器，不是理论 · 提示词",
                   "description": null,
-                  "chars": 930
+                  "chars": 1024
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/skill-g3.md",
                   "title": "从可穿戴到四诊仪：换的是传感器，不是理论",
                   "description": "从可穿戴到四诊仪：换的是传感器，不是理论——按「客观化做的三件事，与它做不到的一件事 → 采样：先把数据量算出来，再谈模型 → 三类质控：信号、标注、设备 → 设备偏倚：4 个单位的偏移，12 个百分点的错误率」走一遍本章判据",
-                  "chars": 812
+                  "chars": 906
                 }
               ]
             },
@@ -34528,14 +34528,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/prompt-04-g4.md",
                   "title": "系统的形状由写权限决定，不由技术栈决定 · 提示词",
                   "description": null,
-                  "chars": 895
+                  "chars": 918
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/skill-g4.md",
                   "title": "系统的形状由写权限决定，不由技术栈决定",
                   "description": "系统的形状由写权限决定，不由技术栈决定——按「四种形状：按写权限排，不按技术含量排 → 三条集成路径：旁路、嵌入、代理 → 延迟预算：480 秒里只留 3 秒 → 上线之后：三类监测指标」走一遍本章判据",
-                  "chars": 778
+                  "chars": 801
                 }
               ]
             },
@@ -34562,14 +34562,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/prompt-05-g5.md",
                   "title": "知识进机器有四条路，最像捷径的那条最贵 · 提示词",
                   "description": null,
-                  "chars": 981
+                  "chars": 972
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/skill-g5.md",
                   "title": "知识进机器有四条路，最像捷径的那条最贵",
                   "description": "知识进机器有四条路，最像捷径的那条最贵——按「四条路：表达力越强，维护越贵 → 本体构建：先算人日，再决定范围 → 符号与统计怎么分工：一个可复算的组合 → 评价知识库：三个指标，一个抽检」走一遍本章判据",
-                  "chars": 864
+                  "chars": 855
                 }
               ]
             },
@@ -34596,14 +34596,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/prompt-06-g6.md",
                   "title": "敏感性是模型的属性，阳性预测值不是 · 提示词",
                   "description": null,
-                  "chars": 924
+                  "chars": 872
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/skill-g6.md",
                   "title": "敏感性是模型的属性，阳性预测值不是",
                   "description": "敏感性是模型的属性，阳性预测值不是——按「四个率，一张表 → 同一模型，PPV 可以从 1.8% 走到 94.7% → 外部验证：三类，回答三个不同的问题 → 样本量：为什么小样本的敏感性不可比」走一遍本章判据",
-                  "chars": 809
+                  "chars": 757
                 }
               ]
             },
@@ -34664,14 +34664,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/prompt-08-g8.md",
                   "title": "学科地图画的是能力坐标，不是知识目录 · 提示词",
                   "description": null,
-                  "chars": 939
+                  "chars": 919
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/skill-g8.md",
                   "title": "学科地图画的是能力坐标，不是知识目录",
                   "description": "学科地图画的是能力坐标，不是知识目录——按「坐标：四个位面 × 三级能力 → 把「学会」写成动作：每章一个可复算物 → 时间预算：40 小时怎么分，读只占三成 → 四种失败模式，与各自的纠法」走一遍本章判据",
-                  "chars": 823
+                  "chars": 803
                 }
               ]
             },
@@ -38645,14 +38645,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/prompt-01-g1.md",
                   "title": "医学人工智能的边界，写在「谁签字」上 · 提示词",
                   "description": null,
-                  "chars": 1023
+                  "chars": 1027
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/skill-g1.md",
                   "title": "医学人工智能的边界，写在「谁签字」上",
                   "description": "医学人工智能的边界，写在「谁签字」上——按「一个词，四种东西 → 监督学习三要素，和没人算的第四样 → 三条边界：能力、证据、责任 → 监管按用途分级，不按算法分级」走一遍本章判据",
-                  "chars": 907
+                  "chars": 911
                 }
               ]
             },
@@ -38679,14 +38679,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/prompt-02-g2.md",
                   "title": "中医信息化的来路：先有编目，才有编码，最后才有模型 · 提示词",
                   "description": null,
-                  "chars": 1024
+                  "chars": 1028
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/skill-g2.md",
                   "title": "中医信息化的来路：先有编目，才有编码，最后才有模型",
                   "description": "中医信息化的来路：先有编目，才有编码，最后才有模型——按「四代栈：每一代解决了什么，留下了什么债 → 数字化不等于可计算：三道失真 → 标准必须先行，而且只能按一个次序 → 从「能用」到「可训练」：最小可用数据集的五个条件」走一遍本章判据",
-                  "chars": 901
+                  "chars": 905
                 }
               ]
             },
@@ -38713,14 +38713,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/prompt-03-g3.md",
                   "title": "从可穿戴到四诊仪：换的是传感器，不是理论 · 提示词",
                   "description": null,
-                  "chars": 930
+                  "chars": 1024
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/skill-g3.md",
                   "title": "从可穿戴到四诊仪：换的是传感器，不是理论",
                   "description": "从可穿戴到四诊仪：换的是传感器，不是理论——按「客观化做的三件事，与它做不到的一件事 → 采样：先把数据量算出来，再谈模型 → 三类质控：信号、标注、设备 → 设备偏倚：4 个单位的偏移，12 个百分点的错误率」走一遍本章判据",
-                  "chars": 812
+                  "chars": 906
                 }
               ]
             },
@@ -38747,14 +38747,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/prompt-04-g4.md",
                   "title": "系统的形状由写权限决定，不由技术栈决定 · 提示词",
                   "description": null,
-                  "chars": 895
+                  "chars": 918
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/skill-g4.md",
                   "title": "系统的形状由写权限决定，不由技术栈决定",
                   "description": "系统的形状由写权限决定，不由技术栈决定——按「四种形状：按写权限排，不按技术含量排 → 三条集成路径：旁路、嵌入、代理 → 延迟预算：480 秒里只留 3 秒 → 上线之后：三类监测指标」走一遍本章判据",
-                  "chars": 778
+                  "chars": 801
                 }
               ]
             },
@@ -38781,14 +38781,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/prompt-05-g5.md",
                   "title": "知识进机器有四条路，最像捷径的那条最贵 · 提示词",
                   "description": null,
-                  "chars": 981
+                  "chars": 972
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/skill-g5.md",
                   "title": "知识进机器有四条路，最像捷径的那条最贵",
                   "description": "知识进机器有四条路，最像捷径的那条最贵——按「四条路：表达力越强，维护越贵 → 本体构建：先算人日，再决定范围 → 符号与统计怎么分工：一个可复算的组合 → 评价知识库：三个指标，一个抽检」走一遍本章判据",
-                  "chars": 864
+                  "chars": 855
                 }
               ]
             },
@@ -38815,14 +38815,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/prompt-06-g6.md",
                   "title": "敏感性是模型的属性，阳性预测值不是 · 提示词",
                   "description": null,
-                  "chars": 924
+                  "chars": 872
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/skill-g6.md",
                   "title": "敏感性是模型的属性，阳性预测值不是",
                   "description": "敏感性是模型的属性，阳性预测值不是——按「四个率，一张表 → 同一模型，PPV 可以从 1.8% 走到 94.7% → 外部验证：三类，回答三个不同的问题 → 样本量：为什么小样本的敏感性不可比」走一遍本章判据",
-                  "chars": 809
+                  "chars": 757
                 }
               ]
             },
@@ -38883,14 +38883,14 @@
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/prompt-08-g8.md",
                   "title": "学科地图画的是能力坐标，不是知识目录 · 提示词",
                   "description": null,
-                  "chars": 939
+                  "chars": 919
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/skill-g8.md",
                   "title": "学科地图画的是能力坐标，不是知识目录",
                   "description": "学科地图画的是能力坐标，不是知识目录——按「坐标：四个位面 × 三级能力 → 把「学会」写成动作：每章一个可复算物 → 时间预算：40 小时怎么分，读只占三成 → 四种失败模式，与各自的纠法」走一遍本章判据",
-                  "chars": 823
+                  "chars": 803
                 }
               ]
             }
@@ -38911,14 +38911,14 @@
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/01-x1/outputs/prompt-01-x1.md",
                   "title": "架构不是一张图，是一条能被人接手的依赖方向 · 提示词",
                   "description": null,
-                  "chars": 1041
+                  "chars": 1073
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/01-x1/outputs/skill-x1.md",
                   "title": "架构不是一张图，是一条能被人接手的依赖方向",
                   "description": "架构不是一张图，是一条能被人接手的依赖方向——按「分层的目的不是分块，是限制依赖方向 → 边界要能被执行，否则它只是文档里的一句话 → 层不是越多越好，每多一层要付一次跨层成本 → 中医业务落在哪一层：它必须在业务层里有位置」走一遍本章判据",
-                  "chars": 923
+                  "chars": 955
                 }
               ]
             },
@@ -38931,14 +38931,14 @@
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/02-x2/outputs/prompt-02-x2.md",
                   "title": "接口不是函数签名，是一份能单独验收的文档 · 提示词",
                   "description": null,
-                  "chars": 980
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/02-x2/outputs/skill-x2.md",
                   "title": "接口不是函数签名，是一份能单独验收的文档",
                   "description": "接口不是函数签名，是一份能单独验收的文档——按「契约的四个必备条款 → 文档契约与事件契约是两种东西 → 版本兼容的三条硬规则 → 错误与幂等：接口最容易糊过去的一段」走一遍本章判据",
-                  "chars": 863
+                  "chars": 914
                 }
               ]
             },
@@ -38951,14 +38951,14 @@
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/03-x3/outputs/prompt-03-x3.md",
                   "title": "模块按变化频率切，不按组织架构切 · 提示词",
                   "description": null,
-                  "chars": 862
+                  "chars": 908
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/03-x3/outputs/skill-x3.md",
                   "title": "模块按变化频率切，不按组织架构切",
                   "description": "模块按变化频率切，不按组织架构切——按「三种切法，三种传导范围 → 耦合度是可以数的 → 共享什么，不共享什么 → 报告卡：一个必须唯一的实体」走一遍本章判据",
-                  "chars": 749
+                  "chars": 795
                 }
               ]
             },
@@ -38971,14 +38971,14 @@
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/04-x4/outputs/prompt-04-x4.md",
                   "title": "可扩展性不是预留接口，是把变化关进一个盒子 · 提示词",
                   "description": null,
-                  "chars": 931
+                  "chars": 860
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/04-x4/outputs/skill-x4.md",
                   "title": "可扩展性不是预留接口，是把变化关进一个盒子",
                   "description": "可扩展性不是预留接口，是把变化关进一个盒子——按「判据只有一个：改一处，还是改一片 → 三类扩展点，三种机制 → 插件的最小契约 → 热插拔的代价：插件地狱」走一遍本章判据",
-                  "chars": 813
+                  "chars": 742
                 }
               ]
             },
@@ -38991,14 +38991,14 @@
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/05-x5/outputs/prompt-05-x5.md",
                   "title": "数据模型的第一版定不了终身，改动方式才定终身 · 提示词",
                   "description": null,
-                  "chars": 902
+                  "chars": 908
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/05-x5/outputs/skill-x5.md",
                   "title": "数据模型的第一版定不了终身，改动方式才定终身",
                   "description": "数据模型的第一版定不了终身，改动方式才定终身——按「三类变更，三种成本 → 语义版本：同名字段换含义是最贵的一种变更 → 并存期：双写、双读、影子比对 → 历史数据的两种命运」走一遍本章判据",
-                  "chars": 783
+                  "chars": 789
                 }
               ]
             },
@@ -39031,14 +39031,14 @@
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/07-x7/outputs/prompt-07-x7.md",
                   "title": "指标算错不会报错，只会安静地错 · 提示词",
                   "description": null,
-                  "chars": 919
+                  "chars": 897
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/07-x7/outputs/skill-x7.md",
                   "title": "指标算错不会报错，只会安静地错",
                   "description": "指标算错不会报错，只会安静地错——按「指标是一个函数，先把它写成三段 → 金标准用例：十条手算样本 → 回归的三层 → 数据快照：测试要有固定的底座」走一遍本章判据",
-                  "chars": 807
+                  "chars": 785
                 }
               ]
             },
@@ -39051,14 +39051,14 @@
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/08-x8/outputs/prompt-08-x8.md",
                   "title": "上线不是部署的终点，回滚能力才是 · 提示词",
                   "description": null,
-                  "chars": 906
+                  "chars": 900
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/08-x8/outputs/skill-x8.md",
                   "title": "上线不是部署的终点，回滚能力才是",
                   "description": "上线不是部署的终点，回滚能力才是——按「可部署性必须在架构里留位置 → 三种迁移策略，三种失败代价 → 割接检查单 → 回滚不是把脚本反过来执行」走一遍本章判据",
-                  "chars": 793
+                  "chars": 787
                 }
               ]
             },
@@ -39071,14 +39071,14 @@
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/09-x9/outputs/prompt-09-x9.md",
                   "title": "证候不是一个标签，是一次可以拆开的判断 · 提示词",
                   "description": null,
-                  "chars": 983
+                  "chars": 953
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/09-x9/outputs/skill-x9.md",
                   "title": "证候不是一个标签，是一次可以拆开的判断",
                   "description": "证候不是一个标签，是一次可以拆开的判断——按「证候：证素加组合，比证型枚举省得多 → 方剂：方名码与组成码必须分开 → 诊疗路径：是一棵决策树，不是一条直线 → 把三者连起来：一张关系图」走一遍本章判据",
-                  "chars": 867
+                  "chars": 837
                 }
               ]
             },
@@ -39247,14 +39247,14 @@
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/01-nlp1/outputs/prompt-01-nlp1.md",
                   "title": "中医语料不是一种文本，是四种文本挤在同一列 · 提示词",
                   "description": null,
-                  "chars": 1016
+                  "chars": 1024
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/01-nlp1/outputs/skill-nlp1.md",
                   "title": "中医语料不是一种文本，是四种文本挤在同一列",
                   "description": "中医语料不是一种文本，是四种文本挤在同一列——按「四种文体，四个说话人 → 噪声分三级，代价差两个数量级 → 一条语料记录该写什么 → 底本的构成，以及它决定了什么」走一遍本章判据",
-                  "chars": 899
+                  "chars": 907
                 }
               ]
             },
@@ -39267,14 +39267,14 @@
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/02-nlp2/outputs/prompt-02-nlp2.md",
                   "title": "分词切错的不是词，是概念边界 · 提示词",
                   "description": null,
-                  "chars": 879
+                  "chars": 855
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/02-nlp2/outputs/skill-nlp2.md",
                   "title": "分词切错的不是词，是概念边界",
                   "description": "分词切错的不是词，是概念边界——按「古汉语里没有「词」这个单位 → 句读：标点不是数据，是判断 → 异体、通假与避讳：归一到今字，但保留原形 → 三种切法，三种后果」走一遍本章判据",
-                  "chars": 769
+                  "chars": 745
                 }
               ]
             },
@@ -39287,14 +39287,14 @@
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/03-nlp3/outputs/prompt-03-nlp3.md",
                   "title": "n-gram 算得出下一个字，算不出这句话是谁写的 · 提示词",
                   "description": null,
-                  "chars": 937
+                  "chars": 942
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/03-nlp3/outputs/skill-nlp3.md",
                   "title": "n-gram 算得出下一个字，算不出这句话是谁写的",
                   "description": "n-gram 算得出下一个字，算不出这句话是谁写的——按「链式法则：整句概率被拆成一串条件概率 → 稀疏：字符少，组合更少 → 困惑度为什么在混合语体上没有意义 → 状态与序列：HMM 的用处与它的假设错在哪」走一遍本章判据",
-                  "chars": 817
+                  "chars": 822
                 }
               ]
             },
@@ -39307,14 +39307,14 @@
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/04-nlp4/outputs/prompt-04-nlp4.md",
                   "title": "词袋分得开科室，分不开证型 · 提示词",
                   "description": null,
-                  "chars": 914
+                  "chars": 917
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/04-nlp4/outputs/skill-nlp4.md",
                   "title": "词袋分得开科室，分不开证型",
                   "description": "词袋分得开科室，分不开证型——按「四个分类任务，四种标注成本 → 词袋与字符 n-gram：为什么短文本上线性模型还很强 → 类别不平衡与准确率陷阱 → 可解释性：权重表能不能给医生看」走一遍本章判据",
-                  "chars": 805
+                  "chars": 808
                 }
               ]
             },
@@ -39347,14 +39347,14 @@
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/06-nlp6/outputs/prompt-06-nlp6.md",
                   "title": "检索的失败不在召回率，在找回来的那条没有出处 · 提示词",
                   "description": null,
-                  "chars": 899
+                  "chars": 859
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/06-nlp6/outputs/skill-nlp6.md",
                   "title": "检索的失败不在召回率，在找回来的那条没有出处",
                   "description": "检索的失败不在召回率，在找回来的那条没有出处——按「三种检索，三种失效方式 → 索引单位：字、bigram 还是词 → 多路融合：为什么用排名而不用分数 → 排序之上：出处回链」走一遍本章判据",
-                  "chars": 781
+                  "chars": 741
                 }
               ]
             },
@@ -39367,14 +39367,14 @@
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/07-nlp7/outputs/prompt-07-nlp7.md",
                   "title": "抽到「麻黄」，不等于抽到「麻黄汤去麻黄」 · 提示词",
                   "description": null,
-                  "chars": 907
+                  "chars": 928
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/07-nlp7/outputs/skill-nlp7.md",
                   "title": "抽到「麻黄」，不等于抽到「麻黄汤去麻黄」",
                   "description": "抽到「麻黄」，不等于抽到「麻黄汤去麻黄」——按「六类实体，六种麻烦 → 否定、程度、时态：修饰语不是噪声 → 五种关系，以及语气承载的强度 → 剂量与炮制：结构化到哪一层为止」走一遍本章判据",
-                  "chars": 791
+                  "chars": 812
                 }
               ]
             },
@@ -39407,14 +39407,14 @@
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/09-nlp9/outputs/prompt-09-nlp9.md",
                   "title": "F1 高不等于抽得对，可能只是学会了标注员的习惯 · 提示词",
                   "description": null,
-                  "chars": 837
+                  "chars": 868
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/09-nlp9/outputs/skill-nlp9.md",
                   "title": "F1 高不等于抽得对，可能只是学会了标注员的习惯",
                   "description": "F1 高不等于抽得对，可能只是学会了标注员的习惯——按「三个数，一个分母 → 宏平均与微平均：长尾被吃掉 → 标注一致性：模型上限的经验估计 → 小样本的波动与比较」走一遍本章判据",
-                  "chars": 718
+                  "chars": 749
                 }
               ]
             },
@@ -39427,14 +39427,14 @@
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/10-nlp10/outputs/prompt-10-nlp10.md",
                   "title": "抽得出「舌红苔黄」，断不出「此为热证」 · 提示词",
                   "description": null,
-                  "chars": 855
+                  "chars": 848
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/10-nlp10/outputs/skill-nlp10.md",
                   "title": "抽得出「舌红苔黄」，断不出「此为热证」",
                   "description": "抽得出「舌红苔黄」，断不出「此为热证」——按「一条不能越的线：抽取与推断 → 证据链的五个环节 → 四类不该自动化的动作 → 失败模式与降级」走一遍本章判据",
-                  "chars": 740
+                  "chars": 733
                 }
               ]
             }
@@ -39667,14 +39667,14 @@
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/01-xingshihua-guize/outputs/prompt-01-xingshihua-guize.md",
                   "title": "辨证算不出来，多半是「证」先没写清楚 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 982
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/01-xingshihua-guize/outputs/skill-xingshihua-guize.md",
                   "title": "辨证算不出来，多半是「证」先没写清楚",
                   "description": "辨证算不出来，多半是「证」先没写清楚——按「病、证、症不是同一种东西 → 判据有四种句法，不能压成一种 → 四诊变向量，有四处固定丢失 → 从规则到概率：不是升级，是换了一种错法」走一遍本章判据",
-                  "chars": 855
+                  "chars": 880
                 }
               ]
             },
@@ -39687,14 +39687,14 @@
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/02-caiji-xindu/outputs/prompt-02-caiji-xindu.md",
                   "title": "采集界面决定了证候能算到多细 · 提示词",
                   "description": null,
-                  "chars": 936
+                  "chars": 916
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/02-caiji-xindu/outputs/skill-caiji-xindu.md",
                   "title": "采集界面决定了证候能算到多细",
                   "description": "采集界面决定了证候能算到多细——按「问诊是排查，不是检索 → 四值字段：阳性、阴性、未问、不适用 → 界面即量表：锚点、顺序、观察者 → 信度：先测可靠，再谈有效」走一遍本章判据",
-                  "chars": 833
+                  "chars": 813
                 }
               ]
             },
@@ -39707,14 +39707,14 @@
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/03-guize-yinqing/outputs/prompt-03-guize-yinqing.md",
                   "title": "规则引擎的天花板，是它写不出的那条例外 · 提示词",
                   "description": null,
-                  "chars": 941
+                  "chars": 1004
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/03-guize-yinqing/outputs/skill-guize-yinqing.md",
                   "title": "规则引擎的天花板，是它写不出的那条例外",
                   "description": "规则引擎的天花板，是它写不出的那条例外——按「产生式系统的三件套，与它的顺序依赖 → 中医规则的四种形态 → 冲突从哪来：三个真实来源 → 覆盖与空洞：最危险的是沉默」走一遍本章判据",
-                  "chars": 835
+                  "chars": 898
                 }
               ]
             },
@@ -39727,14 +39727,14 @@
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/04-beiyesi-tuili/outputs/prompt-04-beiyesi-tuili.md",
                   "title": "贝叶斯的先验，就是医者没写出来的那部分经验 · 提示词",
                   "description": null,
-                  "chars": 1000
+                  "chars": 1008
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/04-beiyesi-tuili/outputs/skill-beiyesi-tuili.md",
                   "title": "贝叶斯的先验，就是医者没写出来的那部分经验",
                   "description": "贝叶斯的先验，就是医者没写出来的那部分经验——按「为什么是网络，而不是一张大表 → 先验从哪来：三个来源不能混 → 稀疏与平滑：零计数格子的问题 → 三种推理用法，三种失效」走一遍本章判据",
-                  "chars": 892
+                  "chars": 900
                 }
               ]
             },
@@ -39747,14 +39747,14 @@
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/05-qianru-biaoshi/outputs/prompt-05-qianru-biaoshi.md",
                   "title": "向量能算出「像」，算不出「为什么是证」 · 提示词",
                   "description": null,
-                  "chars": 949
+                  "chars": 954
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/05-qianru-biaoshi/outputs/skill-qianru-biaoshi.md",
                   "title": "向量能算出「像」，算不出「为什么是证」",
                   "description": "向量能算出「像」，算不出「为什么是证」——按「三条路线，三种代价 → 语料决定语义，而三种语料各有偏差 → 距离不等于鉴别 → 把结构注入向量」走一遍本章判据",
-                  "chars": 844
+                  "chars": 849
                 }
               ]
             },
@@ -39807,14 +39807,14 @@
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/08-anquan-daijia/outputs/prompt-08-anquan-daijia.md",
                   "title": "漏诊与误诊的代价不对称，阈值就不该对称 · 提示词",
                   "description": null,
-                  "chars": 914
+                  "chars": 938
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/08-anquan-daijia/outputs/skill-anquan-daijia.md",
                   "title": "漏诊与误诊的代价不对称，阈值就不该对称",
                   "description": "漏诊与误诊的代价不对称，阈值就不该对称——按「把代价写成矩阵 → 三类高危错误 → 灵敏度的取舍与提示疲劳 → 失效模式：系统会在哪里错得最惨」走一遍本章判据",
-                  "chars": 808
+                  "chars": 832
                 }
               ]
             },
@@ -39827,14 +39827,14 @@
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/09-jieshi-shuchu/outputs/prompt-09-jieshi-shuchu.md",
                   "title": "解释不是附赠的一段话，是可被反驳的证据链 · 提示词",
                   "description": null,
-                  "chars": 849
+                  "chars": 887
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/09-jieshi-shuchu/outputs/skill-jieshi-shuchu.md",
                   "title": "解释不是附赠的一段话，是可被反驳的证据链",
                   "description": "解释不是附赠的一段话，是可被反驳的证据链——按「三种解释，不要混着给 → 证据链的结构：来源、时间、强度、关系 → 归因方法的失真 → 反事实：更接近医生的思维」走一遍本章判据",
-                  "chars": 742
+                  "chars": 780
                 }
               ]
             },
@@ -39847,14 +39847,14 @@
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/10-shiyong-baogao/outputs/prompt-10-shiyong-baogao.md",
                   "title": "试用不是演示，是事先写好的失败条件 · 提示词",
                   "description": null,
-                  "chars": 912
+                  "chars": 908
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/10-shiyong-baogao/outputs/skill-shiyong-baogao.md",
                   "title": "试用不是演示，是事先写好的失败条件",
                   "description": "试用不是演示，是事先写好的失败条件——按「先写假设，再碰数据 → 对照的四种选择与各自的偏倚 → 盲法：这类系统能做到什么程度 → 样本量与「不劣于」的逻辑」走一遍本章判据",
-                  "chars": 808
+                  "chars": 804
                 }
               ]
             }
@@ -39875,14 +39875,14 @@
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/01-img1/outputs/prompt-01-img1.md",
                   "title": "图像从哪来，决定了你能问什么问题 · 提示词",
                   "description": null,
-                  "chars": 900
+                  "chars": 954
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/01-img1/outputs/skill-img1.md",
                   "title": "图像从哪来，决定了你能问什么问题",
                   "description": "图像从哪来，决定了你能问什么问题——按「三类来源，三种脾气 → 任务形式化：三种标签形状 → 同一张舌象，三个任务三种问法 → 图像能回答什么，不能回答什么」走一遍本章判据",
-                  "chars": 784
+                  "chars": 838
                 }
               ]
             },
@@ -39895,14 +39895,14 @@
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/02-img2/outputs/prompt-02-img2.md",
                   "title": "采集没定，模型只是在背光 · 提示词",
                   "description": null,
-                  "chars": 874
+                  "chars": 914
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/02-img2/outputs/skill-img2.md",
                   "title": "采集没定，模型只是在背光",
                   "description": "采集没定，模型只是在背光——按「先承认：颜色是相对的 → 色卡校正与重复性：把光源和人一起管住 → 预处理：哪些是无害的，哪些在抹掉信号 → 增广：先问它是否与标签可交换」走一遍本章判据",
-                  "chars": 762
+                  "chars": 802
                 }
               ]
             },
@@ -39915,14 +39915,14 @@
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/03-img3/outputs/prompt-03-img3.md",
                   "title": "特征不是越多越好，是越稳越好 · 提示词",
                   "description": null,
-                  "chars": 937
+                  "chars": 957
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/03-img3/outputs/skill-img3.md",
                   "title": "特征不是越多越好，是越稳越好",
                   "description": "特征不是越多越好，是越稳越好——按「三类特征，三种稳定性 → 颜色特征：主力，也是最大的坑 → 纹理：LBP 便宜，GLCM 可解释 → 降维、维度与那个最贵的错误」走一遍本章判据",
-                  "chars": 823
+                  "chars": 843
                 }
               ]
             },
@@ -39935,14 +39935,14 @@
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/04-img4/outputs/prompt-04-img4.md",
                   "title": "卷积不是魔法，是「局部」加「共享」 · 提示词",
                   "description": null,
-                  "chars": 1033
+                  "chars": 983
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/04-img4/outputs/skill-img4.md",
                   "title": "卷积不是魔法，是「局部」加「共享」",
                   "description": "卷积不是魔法，是「局部」加「共享」——按「卷积的三条假设 → 感受野：一层一层算出来 → 分割：U 形结构与 Dice → 迁移学习：能不能借，借多少」走一遍本章判据",
-                  "chars": 916
+                  "chars": 866
                 }
               ]
             },
@@ -39955,14 +39955,14 @@
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/05-img5/outputs/prompt-05-img5.md",
                   "title": "把临床问题写成分类任务，一半的工作在写之前 · 提示词",
                   "description": null,
-                  "chars": 961
+                  "chars": 936
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/05-img5/outputs/skill-img5.md",
                   "title": "把临床问题写成分类任务，一半的工作在写之前",
                   "description": "把临床问题写成分类任务，一半的工作在写之前——按「形式化：五件事必须写下来 → 样本量：先算置信区间，再谈模型 → 标签噪声：模型的天花板在哪 → 划分：按患者，不按图」走一遍本章判据",
-                  "chars": 840
+                  "chars": 815
                 }
               ]
             },
@@ -39975,14 +39975,14 @@
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/06-img6/outputs/prompt-06-img6.md",
                   "title": "不平衡不是数据问题，是决策问题 · 提示词",
                   "description": null,
-                  "chars": 877
+                  "chars": 932
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/06-img6/outputs/skill-img6.md",
                   "title": "不平衡不是数据问题，是决策问题",
                   "description": "不平衡不是数据问题，是决策问题——按「不平衡从哪来，三种来源要分开 → 指标：四个格子与两条曲线 → 阈值：把打分与决策分开 → 重采样与代价敏感：能做什么，不能做什么」走一遍本章判据",
-                  "chars": 762
+                  "chars": 817
                 }
               ]
             },
@@ -39995,14 +39995,14 @@
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/07-img7/outputs/prompt-07-img7.md",
                   "title": "集成降的是方差，不是无知 · 提示词",
                   "description": null,
-                  "chars": 981
+                  "chars": 931
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/07-img7/outputs/skill-img7.md",
                   "title": "集成降的是方差，不是无知",
                   "description": "集成降的是方差，不是无知——按「方差分解：集成到底省了什么 → 三种集成，对应三种误差来源 → 域偏移：三种，脾气不同 → 怎么测：三种划分与两种压力测试」走一遍本章判据",
-                  "chars": 869
+                  "chars": 819
                 }
               ]
             },
@@ -40015,14 +40015,14 @@
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/08-img8/outputs/prompt-08-img8.md",
                   "title": "一致性不是算出来的，是谈出来的 · 提示词",
                   "description": null,
-                  "chars": 998
+                  "chars": 1012
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/08-img8/outputs/skill-img8.md",
                   "title": "一致性不是算出来的，是谈出来的",
                   "description": "一致性不是算出来的，是谈出来的——按「规范要写到「两个人会做同样决定」 → 一致性的三种口径 → kappa 的两个悖论 → 仲裁：金标准是一个可复现的妥协」走一遍本章判据",
-                  "chars": 883
+                  "chars": 897
                 }
               ]
             },
@@ -40035,14 +40035,14 @@
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/09-img9/outputs/prompt-09-img9.md",
                   "title": "热力图讲的是模型在看哪，不是它为什么对 · 提示词",
                   "description": null,
-                  "chars": 857
+                  "chars": 963
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/09-img9/outputs/skill-img9.md",
                   "title": "热力图讲的是模型在看哪，不是它为什么对",
                   "description": "热力图讲的是模型在看哪，不是它为什么对——按「显著性图到底是什么 → 三种典型误读 → 怎么验：三个可执行的检验 → 可解释性的两种用途，别混用」走一遍本章判据",
-                  "chars": 738
+                  "chars": 844
                 }
               ]
             },
@@ -40055,14 +40055,14 @@
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/10-img10/outputs/prompt-10-img10.md",
                   "title": "影像不出院，结论不下诊断 · 提示词",
                   "description": null,
-                  "chars": 943
+                  "chars": 974
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/10-img10/outputs/skill-img10.md",
                   "title": "影像不出院，结论不下诊断",
                   "description": "影像不出院，结论不下诊断——按「部署不是交付，是开始 → 影像不外流：最小化的四条做法 → 结论的边界：提示不是诊断 → 一份可交付的上线清单」走一遍本章判据",
-                  "chars": 831
+                  "chars": 862
                 }
               ]
             }
@@ -41711,14 +41711,14 @@
                   "file": "departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/03-ai3/outputs/prompt-ai3.md",
                   "title": "患者同意的是「被记录」，不是「被训练」 · 提示词",
                   "description": null,
-                  "chars": 778
+                  "chars": 760
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/03-ai3/outputs/skill-ai3.md",
                   "title": "患者同意的是「被记录」，不是「被训练」",
                   "description": "患者同意的是「被记录」，不是「被训练」——按「同意的三个层次：知悉、理解、自愿 → 目的限定为什么在数据上失效 → 伦理审查审什么：不是审表格，是审风险转移给了谁 → 师徒、流派与秘方：同意的另一个盲区」走一遍本章判据",
-                  "chars": 670
+                  "chars": 652
                 }
               ]
             },
@@ -41791,14 +41791,14 @@
                   "file": "departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/07-ai7/outputs/prompt-ai7.md",
                   "title": "可解释不是画热图：审计要的是「这一次依据了哪几条记录」 · 提示词",
                   "description": null,
-                  "chars": 698
+                  "chars": 764
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/07-ai7/outputs/skill-ai7.md",
                   "title": "可解释不是画热图：审计要的是「这一次依据了哪几条记录」",
                   "description": "可解释不是画热图：审计要的是「这一次依据了哪几条记录」——按「三种追溯，三种材料 → 变更管理：版本号之外的「变更理由」 → 解释的层次与对象 → 审计的抽样与定性」走一遍本章判据",
-                  "chars": 582
+                  "chars": 648
                 }
               ]
             },
@@ -81175,7 +81175,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1014
+      "chars": 1024
     },
     {
       "dept": "骨伤系",
@@ -81190,7 +81190,7 @@
       "name": "gailun",
       "description": "支具不治病，它改变的是力的分配——按「康复工程解决的是功能差，不是病灶 → 四种作用：限制、替代、矫正，以及最常被漏掉的代偿 → 三点固定：所有外固定的共同几何 → 约束度：支具的「剂量」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 905
+      "chars": 915
     },
     {
       "dept": "骨伤系",
@@ -81205,7 +81205,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1058
+      "chars": 1042
     },
     {
       "dept": "骨伤系",
@@ -81220,7 +81220,7 @@
       "name": "fenlei-cailiao",
       "description": "分类看约束的方向，材料看它能撑多久——按「分类的第一刀：不是部位，是约束的方向 → 静态、动态、静态渐进：三种力学思路 → 约束方向：单平面、双平面、三平面 → 材料：四个维度上的权衡，没有全面优胜」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 955
+      "chars": 939
     },
     {
       "dept": "骨伤系",
@@ -81235,7 +81235,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 885
+      "chars": 879
     },
     {
       "dept": "骨伤系",
@@ -81250,7 +81250,7 @@
       "name": "jizhu-zhiju",
       "description": "脊柱支具靠三点力，不靠把躯干裹紧——按「分节结构决定了支具的一切难处 → 三点力是基础，旋转要靠四点 → 颈、胸、腰骶：三段各有各的目标 → 约束度：脊柱支具的「剂量」比四肢更难拿捏」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 780
+      "chars": 774
     },
     {
       "dept": "骨伤系",
@@ -81265,7 +81265,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 879
+      "chars": 987
     },
     {
       "dept": "骨伤系",
@@ -81280,7 +81280,7 @@
       "name": "shangzhi-zhiju",
       "description": "手部支具的目标是滑动，不是固定——按「手的价值在滑动，不在抓握 → 两个位置：功能位与安全位 → 静态支具：把关节放在能长好的位置 → 动态支具：用弹性元件替代肌肉」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 778
+      "chars": 886
     },
     {
       "dept": "骨伤系",
@@ -81295,7 +81295,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 949
+      "chars": 978
     },
     {
       "dept": "骨伤系",
@@ -81310,7 +81310,7 @@
       "name": "xiazhi-zhiju",
       "description": "下肢支具先回答负重，再回答步态——按「两个问题与一个次序 → 足下垂是摆动期的病 → 膝：铰链管方向，锁管稳定 → 髋与坐骨承重：把力从骨盆传下去」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 846
+      "chars": 875
     },
     {
       "dept": "骨伤系",
@@ -81325,7 +81325,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 855
+      "chars": 866
     },
     {
       "dept": "骨伤系",
@@ -81340,7 +81340,7 @@
       "name": "zuxie-yali",
       "description": "鞋垫改变力矩，压力衣改变梯度——按「足是三点负重的拱 → 鞋垫：改变的是力矩与压力分布 → 鞋：三个比鞋垫更重要的变量 → 压力治疗：控制的是梯度，不是压力」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 751
+      "chars": 762
     },
     {
       "dept": "骨伤系",
@@ -81355,7 +81355,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 952
+      "chars": 944
     },
     {
       "dept": "骨伤系",
@@ -81370,7 +81370,7 @@
       "name": "zhuxing-fuzhu",
       "description": "辅具的第一判据是使用者能不能自己用——按「辅具是桥，判据是「独立可用」 → 助行器：稳定性与灵活性的连续谱 → 轮椅：处方不只是尺寸 → 转移：方法决定照护者的腰」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 848
+      "chars": 840
     },
     {
       "dept": "骨伤系",
@@ -81415,7 +81415,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1023
+      "chars": 998
     },
     {
       "dept": "骨伤系",
@@ -81430,7 +81430,7 @@
       "name": "pingding-gailun",
       "description": "评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」——按「评定的产出是一句话，不是一组数 → 三层结构：结构、功能、参与 → 同一件事，三层可以给出三个答案 → 频率与时点：评定是一条曲线，不是一个点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 908
+      "chars": 883
     },
     {
       "dept": "骨伤系",
@@ -81445,7 +81445,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 909
+      "chars": 973
     },
     {
       "dept": "骨伤系",
@@ -81460,7 +81460,7 @@
       "name": "guanjie-jili",
       "description": "角度量得出来，力量量得出来，「够不够用」量不出来——按「先分清量的是关节还是人 → 测量误差比多数人以为的大 → 终末感：比角度更有信息量的那一下 → 肌力：徒手分级的天花板在哪里」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 799
+      "chars": 863
     },
     {
       "dept": "骨伤系",
@@ -81475,7 +81475,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1012
+      "chars": 1052
     },
     {
       "dept": "骨伤系",
@@ -81490,7 +81490,7 @@
       "name": "pingheng-butai",
       "description": "平衡不好的人不是站不住，是他不知道自己正在站不住——按「平衡不是一项能力，是三路信息在协商 → 三级平衡：静态、动态、反应性 → 步态：先看分期，再看参数 → 不要只测「能走多快」，还要测「走的时候在做什么」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 904
+      "chars": 944
     },
     {
       "dept": "骨伤系",
@@ -81505,7 +81505,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 984
+      "chars": 976
     },
     {
       "dept": "骨伤系",
@@ -81520,7 +81520,7 @@
       "name": "adl-shenghuo",
       "description": "ADL 满分的人，可以完全回不到原来的生活——按「四层，不是一层 → 天花板效应：为什么 ADL 在高功能人群里失效 → 工具的选择取决于他要回到哪里 → 生活质量：测的是他的评价，不是你的观察」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 878
+      "chars": 870
     },
     {
       "dept": "骨伤系",
@@ -81535,7 +81535,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 998
+      "chars": 977
     },
     {
       "dept": "骨伤系",
@@ -81550,7 +81550,7 @@
       "name": "tengtong-xinli",
       "description": "疼痛评分是他给你的一个数，不是他承受的那个量——按「疼痛至少是四维的 → 强度量表：三种工具，各自的陷阱 → 性质与机制线索：比分数更能改变处理 → 恐惧与灾难化：预测结局的能力强于强度」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 892
+      "chars": 871
     },
     {
       "dept": "骨伤系",
@@ -81595,7 +81595,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 893
+      "chars": 913
     },
     {
       "dept": "骨伤系",
@@ -81610,7 +81610,7 @@
       "name": "liangbiao",
       "description": "量表不是越全越好，是能测出变化才算有用——按「四个性质，四个不同的问题 → 信度：三种，别混为一谈 → 效度：四种，逐级递进 → 反应度与最小临床重要差异」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 785
+      "chars": 805
     },
     {
       "dept": "骨伤系",
@@ -81625,7 +81625,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 934
+      "chars": 958
     },
     {
       "dept": "骨伤系",
@@ -81640,7 +81640,7 @@
       "name": "baogao-suifang",
       "description": "报告是写给三个月后的自己看的，不是写给今天签字的人看的——按「报告的四段结构 → 随访：时点由变化速度与决策点决定 → 交接：记录要能跨机构读 → 给患者的那一页」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 823
+      "chars": 847
     },
     {
       "dept": "骨伤系",
@@ -101245,7 +101245,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1023
+      "chars": 1027
     },
     {
       "dept": "智能系",
@@ -101260,7 +101260,7 @@
       "name": "g1",
       "description": "医学人工智能的边界，写在「谁签字」上——按「一个词，四种东西 → 监督学习三要素，和没人算的第四样 → 三条边界：能力、证据、责任 → 监管按用途分级，不按算法分级」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 907
+      "chars": 911
     },
     {
       "dept": "智能系",
@@ -101275,7 +101275,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1024
+      "chars": 1028
     },
     {
       "dept": "智能系",
@@ -101290,7 +101290,7 @@
       "name": "g2",
       "description": "中医信息化的来路：先有编目，才有编码，最后才有模型——按「四代栈：每一代解决了什么，留下了什么债 → 数字化不等于可计算：三道失真 → 标准必须先行，而且只能按一个次序 → 从「能用」到「可训练」：最小可用数据集的五个条件」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 901
+      "chars": 905
     },
     {
       "dept": "智能系",
@@ -101305,7 +101305,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 930
+      "chars": 1024
     },
     {
       "dept": "智能系",
@@ -101320,7 +101320,7 @@
       "name": "g3",
       "description": "从可穿戴到四诊仪：换的是传感器，不是理论——按「客观化做的三件事，与它做不到的一件事 → 采样：先把数据量算出来，再谈模型 → 三类质控：信号、标注、设备 → 设备偏倚：4 个单位的偏移，12 个百分点的错误率」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 812
+      "chars": 906
     },
     {
       "dept": "智能系",
@@ -101335,7 +101335,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 895
+      "chars": 918
     },
     {
       "dept": "智能系",
@@ -101350,7 +101350,7 @@
       "name": "g4",
       "description": "系统的形状由写权限决定，不由技术栈决定——按「四种形状：按写权限排，不按技术含量排 → 三条集成路径：旁路、嵌入、代理 → 延迟预算：480 秒里只留 3 秒 → 上线之后：三类监测指标」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 778
+      "chars": 801
     },
     {
       "dept": "智能系",
@@ -101365,7 +101365,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 981
+      "chars": 972
     },
     {
       "dept": "智能系",
@@ -101380,7 +101380,7 @@
       "name": "g5",
       "description": "知识进机器有四条路，最像捷径的那条最贵——按「四条路：表达力越强，维护越贵 → 本体构建：先算人日，再决定范围 → 符号与统计怎么分工：一个可复算的组合 → 评价知识库：三个指标，一个抽检」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 864
+      "chars": 855
     },
     {
       "dept": "智能系",
@@ -101395,7 +101395,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 924
+      "chars": 872
     },
     {
       "dept": "智能系",
@@ -101410,7 +101410,7 @@
       "name": "g6",
       "description": "敏感性是模型的属性，阳性预测值不是——按「四个率，一张表 → 同一模型，PPV 可以从 1.8% 走到 94.7% → 外部验证：三类，回答三个不同的问题 → 样本量：为什么小样本的敏感性不可比」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 809
+      "chars": 757
     },
     {
       "dept": "智能系",
@@ -101455,7 +101455,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 939
+      "chars": 919
     },
     {
       "dept": "智能系",
@@ -101470,7 +101470,7 @@
       "name": "g8",
       "description": "学科地图画的是能力坐标，不是知识目录——按「坐标：四个位面 × 三级能力 → 把「学会」写成动作：每章一个可复算物 → 时间预算：40 小时怎么分，读只占三成 → 四种失败模式，与各自的纠法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 823
+      "chars": 803
     },
     {
       "dept": "智能系",
@@ -101485,7 +101485,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1041
+      "chars": 1073
     },
     {
       "dept": "智能系",
@@ -101500,7 +101500,7 @@
       "name": "x1",
       "description": "架构不是一张图，是一条能被人接手的依赖方向——按「分层的目的不是分块，是限制依赖方向 → 边界要能被执行，否则它只是文档里的一句话 → 层不是越多越好，每多一层要付一次跨层成本 → 中医业务落在哪一层：它必须在业务层里有位置」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 923
+      "chars": 955
     },
     {
       "dept": "智能系",
@@ -101515,7 +101515,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 980
+      "chars": 1031
     },
     {
       "dept": "智能系",
@@ -101530,7 +101530,7 @@
       "name": "x2",
       "description": "接口不是函数签名，是一份能单独验收的文档——按「契约的四个必备条款 → 文档契约与事件契约是两种东西 → 版本兼容的三条硬规则 → 错误与幂等：接口最容易糊过去的一段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 863
+      "chars": 914
     },
     {
       "dept": "智能系",
@@ -101545,7 +101545,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 862
+      "chars": 908
     },
     {
       "dept": "智能系",
@@ -101560,7 +101560,7 @@
       "name": "x3",
       "description": "模块按变化频率切，不按组织架构切——按「三种切法，三种传导范围 → 耦合度是可以数的 → 共享什么，不共享什么 → 报告卡：一个必须唯一的实体」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 749
+      "chars": 795
     },
     {
       "dept": "智能系",
@@ -101575,7 +101575,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 931
+      "chars": 860
     },
     {
       "dept": "智能系",
@@ -101590,7 +101590,7 @@
       "name": "x4",
       "description": "可扩展性不是预留接口，是把变化关进一个盒子——按「判据只有一个：改一处，还是改一片 → 三类扩展点，三种机制 → 插件的最小契约 → 热插拔的代价：插件地狱」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 813
+      "chars": 742
     },
     {
       "dept": "智能系",
@@ -101605,7 +101605,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 902
+      "chars": 908
     },
     {
       "dept": "智能系",
@@ -101620,7 +101620,7 @@
       "name": "x5",
       "description": "数据模型的第一版定不了终身，改动方式才定终身——按「三类变更，三种成本 → 语义版本：同名字段换含义是最贵的一种变更 → 并存期：双写、双读、影子比对 → 历史数据的两种命运」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 783
+      "chars": 789
     },
     {
       "dept": "智能系",
@@ -101665,7 +101665,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 919
+      "chars": 897
     },
     {
       "dept": "智能系",
@@ -101680,7 +101680,7 @@
       "name": "x7",
       "description": "指标算错不会报错，只会安静地错——按「指标是一个函数，先把它写成三段 → 金标准用例：十条手算样本 → 回归的三层 → 数据快照：测试要有固定的底座」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 807
+      "chars": 785
     },
     {
       "dept": "智能系",
@@ -101695,7 +101695,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 906
+      "chars": 900
     },
     {
       "dept": "智能系",
@@ -101710,7 +101710,7 @@
       "name": "x8",
       "description": "上线不是部署的终点，回滚能力才是——按「可部署性必须在架构里留位置 → 三种迁移策略，三种失败代价 → 割接检查单 → 回滚不是把脚本反过来执行」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 793
+      "chars": 787
     },
     {
       "dept": "智能系",
@@ -101725,7 +101725,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 983
+      "chars": 953
     },
     {
       "dept": "智能系",
@@ -101740,7 +101740,7 @@
       "name": "x9",
       "description": "证候不是一个标签，是一次可以拆开的判断——按「证候：证素加组合，比证型枚举省得多 → 方剂：方名码与组成码必须分开 → 诊疗路径：是一棵决策树，不是一条直线 → 把三者连起来：一张关系图」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 867
+      "chars": 837
     },
     {
       "dept": "智能系",
@@ -101965,7 +101965,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1016
+      "chars": 1024
     },
     {
       "dept": "智能系",
@@ -101980,7 +101980,7 @@
       "name": "nlp1",
       "description": "中医语料不是一种文本，是四种文本挤在同一列——按「四种文体，四个说话人 → 噪声分三级，代价差两个数量级 → 一条语料记录该写什么 → 底本的构成，以及它决定了什么」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 899
+      "chars": 907
     },
     {
       "dept": "智能系",
@@ -101995,7 +101995,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 879
+      "chars": 855
     },
     {
       "dept": "智能系",
@@ -102010,7 +102010,7 @@
       "name": "nlp2",
       "description": "分词切错的不是词，是概念边界——按「古汉语里没有「词」这个单位 → 句读：标点不是数据，是判断 → 异体、通假与避讳：归一到今字，但保留原形 → 三种切法，三种后果」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 769
+      "chars": 745
     },
     {
       "dept": "智能系",
@@ -102025,7 +102025,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 937
+      "chars": 942
     },
     {
       "dept": "智能系",
@@ -102040,7 +102040,7 @@
       "name": "nlp3",
       "description": "n-gram 算得出下一个字，算不出这句话是谁写的——按「链式法则：整句概率被拆成一串条件概率 → 稀疏：字符少，组合更少 → 困惑度为什么在混合语体上没有意义 → 状态与序列：HMM 的用处与它的假设错在哪」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 817
+      "chars": 822
     },
     {
       "dept": "智能系",
@@ -102055,7 +102055,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 914
+      "chars": 917
     },
     {
       "dept": "智能系",
@@ -102070,7 +102070,7 @@
       "name": "nlp4",
       "description": "词袋分得开科室，分不开证型——按「四个分类任务，四种标注成本 → 词袋与字符 n-gram：为什么短文本上线性模型还很强 → 类别不平衡与准确率陷阱 → 可解释性：权重表能不能给医生看」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 805
+      "chars": 808
     },
     {
       "dept": "智能系",
@@ -102115,7 +102115,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 899
+      "chars": 859
     },
     {
       "dept": "智能系",
@@ -102130,7 +102130,7 @@
       "name": "nlp6",
       "description": "检索的失败不在召回率，在找回来的那条没有出处——按「三种检索，三种失效方式 → 索引单位：字、bigram 还是词 → 多路融合：为什么用排名而不用分数 → 排序之上：出处回链」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 781
+      "chars": 741
     },
     {
       "dept": "智能系",
@@ -102145,7 +102145,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 907
+      "chars": 928
     },
     {
       "dept": "智能系",
@@ -102160,7 +102160,7 @@
       "name": "nlp7",
       "description": "抽到「麻黄」，不等于抽到「麻黄汤去麻黄」——按「六类实体，六种麻烦 → 否定、程度、时态：修饰语不是噪声 → 五种关系，以及语气承载的强度 → 剂量与炮制：结构化到哪一层为止」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 791
+      "chars": 812
     },
     {
       "dept": "智能系",
@@ -102205,7 +102205,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 837
+      "chars": 868
     },
     {
       "dept": "智能系",
@@ -102220,7 +102220,7 @@
       "name": "nlp9",
       "description": "F1 高不等于抽得对，可能只是学会了标注员的习惯——按「三个数，一个分母 → 宏平均与微平均：长尾被吃掉 → 标注一致性：模型上限的经验估计 → 小样本的波动与比较」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 718
+      "chars": 749
     },
     {
       "dept": "智能系",
@@ -102235,7 +102235,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 855
+      "chars": 848
     },
     {
       "dept": "智能系",
@@ -102250,7 +102250,7 @@
       "name": "nlp10",
       "description": "抽得出「舌红苔黄」，断不出「此为热证」——按「一条不能越的线：抽取与推断 → 证据链的五个环节 → 四类不该自动化的动作 → 失败模式与降级」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 740
+      "chars": 733
     },
     {
       "dept": "智能系",
@@ -102445,7 +102445,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 957
+      "chars": 982
     },
     {
       "dept": "智能系",
@@ -102460,7 +102460,7 @@
       "name": "xingshihua-guize",
       "description": "辨证算不出来，多半是「证」先没写清楚——按「病、证、症不是同一种东西 → 判据有四种句法，不能压成一种 → 四诊变向量，有四处固定丢失 → 从规则到概率：不是升级，是换了一种错法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 855
+      "chars": 880
     },
     {
       "dept": "智能系",
@@ -102475,7 +102475,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 936
+      "chars": 916
     },
     {
       "dept": "智能系",
@@ -102490,7 +102490,7 @@
       "name": "caiji-xindu",
       "description": "采集界面决定了证候能算到多细——按「问诊是排查，不是检索 → 四值字段：阳性、阴性、未问、不适用 → 界面即量表：锚点、顺序、观察者 → 信度：先测可靠，再谈有效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 833
+      "chars": 813
     },
     {
       "dept": "智能系",
@@ -102505,7 +102505,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 941
+      "chars": 1004
     },
     {
       "dept": "智能系",
@@ -102520,7 +102520,7 @@
       "name": "guize-yinqing",
       "description": "规则引擎的天花板，是它写不出的那条例外——按「产生式系统的三件套，与它的顺序依赖 → 中医规则的四种形态 → 冲突从哪来：三个真实来源 → 覆盖与空洞：最危险的是沉默」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 835
+      "chars": 898
     },
     {
       "dept": "智能系",
@@ -102535,7 +102535,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1000
+      "chars": 1008
     },
     {
       "dept": "智能系",
@@ -102550,7 +102550,7 @@
       "name": "beiyesi-tuili",
       "description": "贝叶斯的先验，就是医者没写出来的那部分经验——按「为什么是网络，而不是一张大表 → 先验从哪来：三个来源不能混 → 稀疏与平滑：零计数格子的问题 → 三种推理用法，三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 892
+      "chars": 900
     },
     {
       "dept": "智能系",
@@ -102565,7 +102565,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 949
+      "chars": 954
     },
     {
       "dept": "智能系",
@@ -102580,7 +102580,7 @@
       "name": "qianru-biaoshi",
       "description": "向量能算出「像」，算不出「为什么是证」——按「三条路线，三种代价 → 语料决定语义，而三种语料各有偏差 → 距离不等于鉴别 → 把结构注入向量」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 844
+      "chars": 849
     },
     {
       "dept": "智能系",
@@ -102655,7 +102655,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 914
+      "chars": 938
     },
     {
       "dept": "智能系",
@@ -102670,7 +102670,7 @@
       "name": "anquan-daijia",
       "description": "漏诊与误诊的代价不对称，阈值就不该对称——按「把代价写成矩阵 → 三类高危错误 → 灵敏度的取舍与提示疲劳 → 失效模式：系统会在哪里错得最惨」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 808
+      "chars": 832
     },
     {
       "dept": "智能系",
@@ -102685,7 +102685,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 849
+      "chars": 887
     },
     {
       "dept": "智能系",
@@ -102700,7 +102700,7 @@
       "name": "jieshi-shuchu",
       "description": "解释不是附赠的一段话，是可被反驳的证据链——按「三种解释，不要混着给 → 证据链的结构：来源、时间、强度、关系 → 归因方法的失真 → 反事实：更接近医生的思维」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 742
+      "chars": 780
     },
     {
       "dept": "智能系",
@@ -102715,7 +102715,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 912
+      "chars": 908
     },
     {
       "dept": "智能系",
@@ -102730,7 +102730,7 @@
       "name": "shiyong-baogao",
       "description": "试用不是演示，是事先写好的失败条件——按「先写假设，再碰数据 → 对照的四种选择与各自的偏倚 → 盲法：这类系统能做到什么程度 → 样本量与「不劣于」的逻辑」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 808
+      "chars": 804
     },
     {
       "dept": "智能系",
@@ -102745,7 +102745,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 900
+      "chars": 954
     },
     {
       "dept": "智能系",
@@ -102760,7 +102760,7 @@
       "name": "img1",
       "description": "图像从哪来，决定了你能问什么问题——按「三类来源，三种脾气 → 任务形式化：三种标签形状 → 同一张舌象，三个任务三种问法 → 图像能回答什么，不能回答什么」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 784
+      "chars": 838
     },
     {
       "dept": "智能系",
@@ -102775,7 +102775,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 874
+      "chars": 914
     },
     {
       "dept": "智能系",
@@ -102790,7 +102790,7 @@
       "name": "img2",
       "description": "采集没定，模型只是在背光——按「先承认：颜色是相对的 → 色卡校正与重复性：把光源和人一起管住 → 预处理：哪些是无害的，哪些在抹掉信号 → 增广：先问它是否与标签可交换」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 762
+      "chars": 802
     },
     {
       "dept": "智能系",
@@ -102805,7 +102805,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 937
+      "chars": 957
     },
     {
       "dept": "智能系",
@@ -102820,7 +102820,7 @@
       "name": "img3",
       "description": "特征不是越多越好，是越稳越好——按「三类特征，三种稳定性 → 颜色特征：主力，也是最大的坑 → 纹理：LBP 便宜，GLCM 可解释 → 降维、维度与那个最贵的错误」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 823
+      "chars": 843
     },
     {
       "dept": "智能系",
@@ -102835,7 +102835,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1033
+      "chars": 983
     },
     {
       "dept": "智能系",
@@ -102850,7 +102850,7 @@
       "name": "img4",
       "description": "卷积不是魔法，是「局部」加「共享」——按「卷积的三条假设 → 感受野：一层一层算出来 → 分割：U 形结构与 Dice → 迁移学习：能不能借，借多少」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 916
+      "chars": 866
     },
     {
       "dept": "智能系",
@@ -102865,7 +102865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 961
+      "chars": 936
     },
     {
       "dept": "智能系",
@@ -102880,7 +102880,7 @@
       "name": "img5",
       "description": "把临床问题写成分类任务，一半的工作在写之前——按「形式化：五件事必须写下来 → 样本量：先算置信区间，再谈模型 → 标签噪声：模型的天花板在哪 → 划分：按患者，不按图」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 840
+      "chars": 815
     },
     {
       "dept": "智能系",
@@ -102895,7 +102895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 877
+      "chars": 932
     },
     {
       "dept": "智能系",
@@ -102910,7 +102910,7 @@
       "name": "img6",
       "description": "不平衡不是数据问题，是决策问题——按「不平衡从哪来，三种来源要分开 → 指标：四个格子与两条曲线 → 阈值：把打分与决策分开 → 重采样与代价敏感：能做什么，不能做什么」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 762
+      "chars": 817
     },
     {
       "dept": "智能系",
@@ -102925,7 +102925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 981
+      "chars": 931
     },
     {
       "dept": "智能系",
@@ -102940,7 +102940,7 @@
       "name": "img7",
       "description": "集成降的是方差，不是无知——按「方差分解：集成到底省了什么 → 三种集成，对应三种误差来源 → 域偏移：三种，脾气不同 → 怎么测：三种划分与两种压力测试」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 869
+      "chars": 819
     },
     {
       "dept": "智能系",
@@ -102955,7 +102955,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 998
+      "chars": 1012
     },
     {
       "dept": "智能系",
@@ -102970,7 +102970,7 @@
       "name": "img8",
       "description": "一致性不是算出来的，是谈出来的——按「规范要写到「两个人会做同样决定」 → 一致性的三种口径 → kappa 的两个悖论 → 仲裁：金标准是一个可复现的妥协」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 883
+      "chars": 897
     },
     {
       "dept": "智能系",
@@ -102985,7 +102985,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 857
+      "chars": 963
     },
     {
       "dept": "智能系",
@@ -103000,7 +103000,7 @@
       "name": "img9",
       "description": "热力图讲的是模型在看哪，不是它为什么对——按「显著性图到底是什么 → 三种典型误读 → 怎么验：三个可执行的检验 → 可解释性的两种用途，别混用」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 738
+      "chars": 844
     },
     {
       "dept": "智能系",
@@ -103015,7 +103015,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 943
+      "chars": 974
     },
     {
       "dept": "智能系",
@@ -103030,7 +103030,7 @@
       "name": "img10",
       "description": "影像不出院，结论不下诊断——按「部署不是交付，是开始 → 影像不外流：最小化的四条做法 → 结论的边界：提示不是诊断 → 一份可交付的上线清单」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 831
+      "chars": 862
     },
     {
       "dept": "智能系",
@@ -105025,7 +105025,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 778
+      "chars": 760
     },
     {
       "dept": "智能系",
@@ -105040,7 +105040,7 @@
       "name": "ai3",
       "description": "患者同意的是「被记录」，不是「被训练」——按「同意的三个层次：知悉、理解、自愿 → 目的限定为什么在数据上失效 → 伦理审查审什么：不是审表格，是审风险转移给了谁 → 师徒、流派与秘方：同意的另一个盲区」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 670
+      "chars": 652
     },
     {
       "dept": "智能系",
@@ -105145,7 +105145,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 698
+      "chars": 764
     },
     {
       "dept": "智能系",
@@ -105160,7 +105160,7 @@
       "name": "ai7",
       "description": "可解释不是画热图：审计要的是「这一次依据了哪几条记录」——按「三种追溯，三种材料 → 变更管理：版本号之外的「变更理由」 → 解释的层次与对象 → 审计的抽样与定性」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 582
+      "chars": 648
     },
     {
       "dept": "智能系",

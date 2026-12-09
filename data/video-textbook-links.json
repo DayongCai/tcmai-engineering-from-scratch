@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2219,
+  "linkedLectures": 2221,
   "needsSegmentation": [
    "07-shanghanlun",
    "06-zhongyi-zhenggu-xue"
@@ -37911,8 +37911,8 @@
    "textbookChapters": 8,
    "mappedBy": "teaching=textbook 序号",
    "status": "partial",
-   "linkedLectures": 14,
-   "unlinkedLectures": 23,
+   "linkedLectures": 16,
+   "unlinkedLectures": 21,
    "rows": [
     {
      "lectureNo": 1,
@@ -38029,9 +38029,15 @@
      "cues": 0,
      "source": "platform",
      "teaching": null,
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 2,
+       "title": "中医信息化的来路",
+       "file": "textbooks/07-zhineng/01-yixue-rengong-zhineng-daolun/02-第2章-中医信息化的来路.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "就等于",
      "unitEvidence": null
     },
     {
@@ -38329,9 +38335,15 @@
      "cues": 457,
      "source": "video-subtitle",
      "teaching": null,
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "系统的形状：从 HIS 到智能体",
+       "file": "textbooks/07-zhineng/01-yixue-rengong-zhineng-daolun/04-第4章-系统的形状：从 HIS 到智能体.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "提示词",
      "unitEvidence": null
     },
     {
