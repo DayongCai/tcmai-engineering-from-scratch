@@ -37608,14 +37608,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/prompt-01-j1.md",
                   "title": "健康管理卖的不是道理，是一个能被复评的闭环 · 提示词",
                   "description": null,
-                  "chars": 994
+                  "chars": 1015
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/skill-j1.md",
                   "title": "健康管理卖的不是道理，是一个能被复评的闭环",
                   "description": "健康管理卖的不是道理，是一个能被复评的闭环——按「先把四条边界划清 → 闭环的五个环节，各有各的判据 → 为什么「讲道理」不构成服务 → 谁付费，决定服务长什么样」走一遍本章判据",
-                  "chars": 877
+                  "chars": 894
                 },
                 {
                   "kind": "prompt",
@@ -37642,14 +37642,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/prompt-02-j2.md",
                   "title": "理论不能生成分层，就只是修辞 · 提示词",
                   "description": null,
-                  "chars": 955
+                  "chars": 976
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/skill-j2.md",
                   "title": "理论不能生成分层，就只是修辞",
                   "description": "理论不能生成分层，就只是修辞——按「阴阳五行是索引，不是本体 → 脏腑经络：把症状清单压成系统清单 → 体质学说为什么能当抓手 → 形神共养：把「神」变成可观察项」走一遍本章判据",
-                  "chars": 845
+                  "chars": 862
                 },
                 {
                   "kind": "prompt",
@@ -37676,14 +37676,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/prompt-03-j3.md",
                   "title": "辨识能不能用，取决于两个人会不会得出同一个结论 · 提示词",
                   "description": null,
-                  "chars": 909
+                  "chars": 930
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/skill-j3.md",
                   "title": "辨识能不能用，取决于两个人会不会得出同一个结论",
                   "description": "辨识能不能用，取决于两个人会不会得出同一个结论——按「采集首先是条件控制 → 把观察变成字段 → 体质辨识的天花板 → 从状态到风险：分层要两个轴」走一遍本章判据",
-                  "chars": 790
+                  "chars": 807
                 },
                 {
                   "kind": "prompt",
@@ -37710,14 +37710,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/prompt-04-j4.md",
                   "title": "档案的价值不在记得多，在换个人也能接着用 · 提示词",
                   "description": null,
-                  "chars": 1055
+                  "chars": 1076
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/skill-j4.md",
                   "title": "档案的价值不在记得多，在换个人也能接着用",
                   "description": "档案的价值不在记得多，在换个人也能接着用——按「三个测试，决定一份档案合不合格 → 最小数据集：先定「必须有」，再谈「可以多」 → 结构化：中医信息最难的一段 → 生命周期：档案与病历的分水岭」走一遍本章判据",
-                  "chars": 939
+                  "chars": 956
                 },
                 {
                   "kind": "prompt",
@@ -37744,14 +37744,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/prompt-05-j5.md",
                   "title": "干预方案不是最优解，是这个人做得到的那一版 · 提示词",
                   "description": null,
-                  "chars": 1037
+                  "chars": 1058
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/skill-j5.md",
                   "title": "干预方案不是最优解，是这个人做得到的那一版",
                   "description": "干预方案不是最优解，是这个人做得到的那一版——按「三因制宜是三条约束，不是三句口号 → 分层与强度：先决定投多少，再决定做什么 → 方案要素：五件东西，缺一件就会烂尾 → 依从性：换掉，而不是加上」走一遍本章判据",
-                  "chars": 920
+                  "chars": 937
                 },
                 {
                   "kind": "prompt",
@@ -37778,14 +37778,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/prompt-06-j6.md",
                   "title": "食养不看你懂多少，看这套吃法能不能吃满一年 · 提示词",
                   "description": null,
-                  "chars": 1039
+                  "chars": 1060
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/skill-j6.md",
                   "title": "食养不看你懂多少，看这套吃法能不能吃满一年",
                   "description": "食养不看你懂多少，看这套吃法能不能吃满一年——按「性味是分类工具，不是疗效承诺 → 结构先于单品 → 把「宜忌」翻译成替换动作 → 药食同源的边界：三档，别混」走一遍本章判据",
-                  "chars": 922
+                  "chars": 939
                 },
                 {
                   "kind": "prompt",
@@ -37812,14 +37812,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/07-j7/outputs/prompt-07-j7.md",
                   "title": "运动调养的难点在量，风险在禁忌 · 提示词",
                   "description": null,
-                  "chars": 1055
+                  "chars": 1076
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/07-j7/outputs/skill-j7.md",
                   "title": "运动调养的难点在量，风险在禁忌",
                   "description": "运动调养的难点在量，风险在禁忌——按「三个变量：类型、总量、进阶速度 → 导引功法的共同结构 → 经络腧穴保健：定位在辅助，动作不破皮 → 按条件选法：一张对照表」走一遍本章判据",
-                  "chars": 944
+                  "chars": 961
                 }
               ]
             },
@@ -37832,14 +37832,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/08-j8/outputs/prompt-08-j8.md",
                   "title": "这一个领域，红线要比方法先讲 · 提示词",
                   "description": null,
-                  "chars": 1014
+                  "chars": 1035
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/08-j8/outputs/skill-j8.md",
                   "title": "这一个领域，红线要比方法先讲",
                   "description": "这一个领域，红线要比方法先讲——按「五志是气机方向，不是五个情绪标签 → 移情易性：把「想开点」换成动作 → 社会支持：把人放回关系里，但不做家庭治疗 → 睡眠：先排病，再谈养」走一遍本章判据",
-                  "chars": 904
+                  "chars": 921
                 }
               ]
             },
@@ -37852,14 +37852,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/09-j9/outputs/prompt-09-j9.md",
                   "title": "起居是最便宜的干预，也是最难维持的干预 · 提示词",
                   "description": null,
-                  "chars": 1005
+                  "chars": 1026
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/09-j9/outputs/skill-j9.md",
                   "title": "起居是最便宜的干预，也是最难维持的干预",
                   "description": "起居是最便宜的干预，也是最难维持的干预——按「起居只有三个变量 → 四时调摄：把「春夏养阳」落到三件事 → 环境与居住：分清可改与不可改 → 行为改变：从「应该」到「最小可行」」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 }
               ]
             },
@@ -39455,14 +39455,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/prompt-01-j1.md",
                   "title": "健康管理卖的不是道理，是一个能被复评的闭环 · 提示词",
                   "description": null,
-                  "chars": 994
+                  "chars": 1015
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/skill-j1.md",
                   "title": "健康管理卖的不是道理，是一个能被复评的闭环",
                   "description": "健康管理卖的不是道理，是一个能被复评的闭环——按「先把四条边界划清 → 闭环的五个环节，各有各的判据 → 为什么「讲道理」不构成服务 → 谁付费，决定服务长什么样」走一遍本章判据",
-                  "chars": 877
+                  "chars": 894
                 },
                 {
                   "kind": "prompt",
@@ -39489,14 +39489,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/prompt-02-j2.md",
                   "title": "理论不能生成分层，就只是修辞 · 提示词",
                   "description": null,
-                  "chars": 955
+                  "chars": 976
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/skill-j2.md",
                   "title": "理论不能生成分层，就只是修辞",
                   "description": "理论不能生成分层，就只是修辞——按「阴阳五行是索引，不是本体 → 脏腑经络：把症状清单压成系统清单 → 体质学说为什么能当抓手 → 形神共养：把「神」变成可观察项」走一遍本章判据",
-                  "chars": 845
+                  "chars": 862
                 },
                 {
                   "kind": "prompt",
@@ -39523,14 +39523,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/prompt-03-j3.md",
                   "title": "辨识能不能用，取决于两个人会不会得出同一个结论 · 提示词",
                   "description": null,
-                  "chars": 909
+                  "chars": 930
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/skill-j3.md",
                   "title": "辨识能不能用，取决于两个人会不会得出同一个结论",
                   "description": "辨识能不能用，取决于两个人会不会得出同一个结论——按「采集首先是条件控制 → 把观察变成字段 → 体质辨识的天花板 → 从状态到风险：分层要两个轴」走一遍本章判据",
-                  "chars": 790
+                  "chars": 807
                 },
                 {
                   "kind": "prompt",
@@ -39557,14 +39557,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/prompt-04-j4.md",
                   "title": "档案的价值不在记得多，在换个人也能接着用 · 提示词",
                   "description": null,
-                  "chars": 1055
+                  "chars": 1076
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/skill-j4.md",
                   "title": "档案的价值不在记得多，在换个人也能接着用",
                   "description": "档案的价值不在记得多，在换个人也能接着用——按「三个测试，决定一份档案合不合格 → 最小数据集：先定「必须有」，再谈「可以多」 → 结构化：中医信息最难的一段 → 生命周期：档案与病历的分水岭」走一遍本章判据",
-                  "chars": 939
+                  "chars": 956
                 },
                 {
                   "kind": "prompt",
@@ -39591,14 +39591,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/prompt-05-j5.md",
                   "title": "干预方案不是最优解，是这个人做得到的那一版 · 提示词",
                   "description": null,
-                  "chars": 1037
+                  "chars": 1058
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/skill-j5.md",
                   "title": "干预方案不是最优解，是这个人做得到的那一版",
                   "description": "干预方案不是最优解，是这个人做得到的那一版——按「三因制宜是三条约束，不是三句口号 → 分层与强度：先决定投多少，再决定做什么 → 方案要素：五件东西，缺一件就会烂尾 → 依从性：换掉，而不是加上」走一遍本章判据",
-                  "chars": 920
+                  "chars": 937
                 },
                 {
                   "kind": "prompt",
@@ -39625,14 +39625,14 @@
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/prompt-06-j6.md",
                   "title": "食养不看你懂多少，看这套吃法能不能吃满一年 · 提示词",
                   "description": null,
-                  "chars": 1039
+                  "chars": 1060
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/skill-j6.md",
                   "title": "食养不看你懂多少，看这套吃法能不能吃满一年",
                   "description": "食养不看你懂多少，看这套吃法能不能吃满一年——按「性味是分类工具，不是疗效承诺 → 结构先于单品 → 把「宜忌」翻译成替换动作 → 药食同源的边界：三档，别混」走一遍本章判据",
-                  "chars": 922
+                  "chars": 939
                 },
                 {
                   "kind": "prompt",
@@ -100345,7 +100345,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 994
+      "chars": 1015
     },
     {
       "dept": "管理系",
@@ -100360,7 +100360,7 @@
       "name": "j1",
       "description": "健康管理卖的不是道理，是一个能被复评的闭环——按「先把四条边界划清 → 闭环的五个环节，各有各的判据 → 为什么「讲道理」不构成服务 → 谁付费，决定服务长什么样」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 877
+      "chars": 894
     },
     {
       "dept": "管理系",
@@ -100375,7 +100375,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 955
+      "chars": 976
     },
     {
       "dept": "管理系",
@@ -100390,7 +100390,7 @@
       "name": "j2",
       "description": "理论不能生成分层，就只是修辞——按「阴阳五行是索引，不是本体 → 脏腑经络：把症状清单压成系统清单 → 体质学说为什么能当抓手 → 形神共养：把「神」变成可观察项」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 845
+      "chars": 862
     },
     {
       "dept": "管理系",
@@ -100405,7 +100405,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 909
+      "chars": 930
     },
     {
       "dept": "管理系",
@@ -100420,7 +100420,7 @@
       "name": "j3",
       "description": "辨识能不能用，取决于两个人会不会得出同一个结论——按「采集首先是条件控制 → 把观察变成字段 → 体质辨识的天花板 → 从状态到风险：分层要两个轴」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 790
+      "chars": 807
     },
     {
       "dept": "管理系",
@@ -100435,7 +100435,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1055
+      "chars": 1076
     },
     {
       "dept": "管理系",
@@ -100450,7 +100450,7 @@
       "name": "j4",
       "description": "档案的价值不在记得多，在换个人也能接着用——按「三个测试，决定一份档案合不合格 → 最小数据集：先定「必须有」，再谈「可以多」 → 结构化：中医信息最难的一段 → 生命周期：档案与病历的分水岭」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 939
+      "chars": 956
     },
     {
       "dept": "管理系",
@@ -100465,7 +100465,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1037
+      "chars": 1058
     },
     {
       "dept": "管理系",
@@ -100480,7 +100480,7 @@
       "name": "j5",
       "description": "干预方案不是最优解，是这个人做得到的那一版——按「三因制宜是三条约束，不是三句口号 → 分层与强度：先决定投多少，再决定做什么 → 方案要素：五件东西，缺一件就会烂尾 → 依从性：换掉，而不是加上」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 920
+      "chars": 937
     },
     {
       "dept": "管理系",
@@ -100495,7 +100495,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1039
+      "chars": 1060
     },
     {
       "dept": "管理系",
@@ -100510,7 +100510,7 @@
       "name": "j6",
       "description": "食养不看你懂多少，看这套吃法能不能吃满一年——按「性味是分类工具，不是疗效承诺 → 结构先于单品 → 把「宜忌」翻译成替换动作 → 药食同源的边界：三档，别混」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 922
+      "chars": 939
     },
     {
       "dept": "管理系",
@@ -100525,7 +100525,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1055
+      "chars": 1076
     },
     {
       "dept": "管理系",
@@ -100540,7 +100540,7 @@
       "name": "j7",
       "description": "运动调养的难点在量，风险在禁忌——按「三个变量：类型、总量、进阶速度 → 导引功法的共同结构 → 经络腧穴保健：定位在辅助，动作不破皮 → 按条件选法：一张对照表」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 944
+      "chars": 961
     },
     {
       "dept": "管理系",
@@ -100555,7 +100555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1014
+      "chars": 1035
     },
     {
       "dept": "管理系",
@@ -100570,7 +100570,7 @@
       "name": "j8",
       "description": "这一个领域，红线要比方法先讲——按「五志是气机方向，不是五个情绪标签 → 移情易性：把「想开点」换成动作 → 社会支持：把人放回关系里，但不做家庭治疗 → 睡眠：先排病，再谈养」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 904
+      "chars": 921
     },
     {
       "dept": "管理系",
@@ -100585,7 +100585,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1005
+      "chars": 1026
     },
     {
       "dept": "管理系",
@@ -100600,7 +100600,7 @@
       "name": "j9",
       "description": "起居是最便宜的干预，也是最难维持的干预——按「起居只有三个变量 → 四时调摄：把「春夏养阳」落到三件事 → 环境与居住：分清可改与不可改 → 行为改变：从「应该」到「最小可行」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 890
+      "chars": 907
     },
     {
       "dept": "管理系",

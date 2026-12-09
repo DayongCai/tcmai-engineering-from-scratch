@@ -15301,8 +15301,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 健康管理卖的不是道理，是一个能被复评的闭环 · 提示词 | — | 994 | [`prompt-01-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/prompt-01-j1.md) |
-| skill | 健康管理卖的不是道理，是一个能被复评的闭环 | 健康管理卖的不是道理，是一个能被复评的闭环——按「先把四条边界划清 → 闭环的五个环节，各有各的判据 → 为什么「讲道理」不构成服务 → 谁付费，决定服务长什么样」走一遍本章判据 | 877 | [`skill-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/skill-j1.md) |
+| prompt | 健康管理卖的不是道理，是一个能被复评的闭环 · 提示词 | — | 1015 | [`prompt-01-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/prompt-01-j1.md) |
+| skill | 健康管理卖的不是道理，是一个能被复评的闭环 | 健康管理卖的不是道理，是一个能被复评的闭环——按「先把四条边界划清 → 闭环的五个环节，各有各的判据 → 为什么「讲道理」不构成服务 → 谁付费，决定服务长什么样」走一遍本章判据 | 894 | [`skill-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/skill-j1.md) |
 | prompt | 三元组答得出「谁和谁有关」，答不出「先学谁」 · 提示词 | — | 971 | [`prompt-01-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/prompt-01-j1.md) |
 | skill | 三元组答得出「谁和谁有关」，答不出「先学谁」 | 三元组答得出「谁和谁有关」，答不出「先学谁」——按「三元组能答什么，答不了什么 → 两层结构：层次管从属，关系管推理 → 树图一体：叶是唯一的接口 → 五级编码与四级目录：两套坐标，各管一段」走一遍本章判据 | 850 | [`skill-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/skill-j1.md) |
 
@@ -15312,8 +15312,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 理论不能生成分层，就只是修辞 · 提示词 | — | 955 | [`prompt-02-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/prompt-02-j2.md) |
-| skill | 理论不能生成分层，就只是修辞 | 理论不能生成分层，就只是修辞——按「阴阳五行是索引，不是本体 → 脏腑经络：把症状清单压成系统清单 → 体质学说为什么能当抓手 → 形神共养：把「神」变成可观察项」走一遍本章判据 | 845 | [`skill-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/skill-j2.md) |
+| prompt | 理论不能生成分层，就只是修辞 · 提示词 | — | 976 | [`prompt-02-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/prompt-02-j2.md) |
+| skill | 理论不能生成分层，就只是修辞 | 理论不能生成分层，就只是修辞——按「阴阳五行是索引，不是本体 → 脏腑经络：把症状清单压成系统清单 → 体质学说为什么能当抓手 → 形神共养：把「神」变成可观察项」走一遍本章判据 | 862 | [`skill-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/skill-j2.md) |
 | prompt | 本体的最底层不该是「学科」，而该是「共祖」 · 提示词 | — | 1005 | [`prompt-02-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/prompt-02-j2.md) |
 | skill | 本体的最底层不该是「学科」，而该是「共祖」 | 本体的最底层不该是「学科」，而该是「共祖」——按「七步法在中医里怎么落地 → 须层：判据是「不能从任何单一教材导出」 → 根层：四条公理，与两类「非从属」的边 → 干与枝：两个 120 的巧合，和 68 的差额」走一遍本章判据 | 885 | [`skill-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/skill-j2.md) |
 
@@ -15323,8 +15323,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 辨识能不能用，取决于两个人会不会得出同一个结论 · 提示词 | — | 909 | [`prompt-03-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/prompt-03-j3.md) |
-| skill | 辨识能不能用，取决于两个人会不会得出同一个结论 | 辨识能不能用，取决于两个人会不会得出同一个结论——按「采集首先是条件控制 → 把观察变成字段 → 体质辨识的天花板 → 从状态到风险：分层要两个轴」走一遍本章判据 | 790 | [`skill-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/skill-j3.md) |
+| prompt | 辨识能不能用，取决于两个人会不会得出同一个结论 · 提示词 | — | 930 | [`prompt-03-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/prompt-03-j3.md) |
+| skill | 辨识能不能用，取决于两个人会不会得出同一个结论 | 辨识能不能用，取决于两个人会不会得出同一个结论——按「采集首先是条件控制 → 把观察变成字段 → 体质辨识的天花板 → 从状态到风险：分层要两个轴」走一遍本章判据 | 807 | [`skill-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/skill-j3.md) |
 | prompt | 六类边撑起半张中医图，但两套坐标系不能合并 · 提示词 | — | 1078 | [`prompt-03-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/prompt-03-j3.md) |
 | skill | 六类边撑起半张中医图，但两套坐标系不能合并 | 六类边撑起半张中医图，但两套坐标系不能合并——按「五行：不是十个箭头，是一张带符号的有向图 → 经脉与六经：一个环、六对表里，和一条不能合并的平行线 → 病证单元：三条边完成双向锚定 → 证据等级与双通道编码：把「有多可信」写进边里」走一遍本章判据 | 958 | [`skill-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/skill-j3.md) |
 
@@ -15334,8 +15334,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 档案的价值不在记得多，在换个人也能接着用 · 提示词 | — | 1055 | [`prompt-04-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/prompt-04-j4.md) |
-| skill | 档案的价值不在记得多，在换个人也能接着用 | 档案的价值不在记得多，在换个人也能接着用——按「三个测试，决定一份档案合不合格 → 最小数据集：先定「必须有」，再谈「可以多」 → 结构化：中医信息最难的一段 → 生命周期：档案与病历的分水岭」走一遍本章判据 | 939 | [`skill-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/skill-j4.md) |
+| prompt | 档案的价值不在记得多，在换个人也能接着用 · 提示词 | — | 1076 | [`prompt-04-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/prompt-04-j4.md) |
+| skill | 档案的价值不在记得多，在换个人也能接着用 | 档案的价值不在记得多，在换个人也能接着用——按「三个测试，决定一份档案合不合格 → 最小数据集：先定「必须有」，再谈「可以多」 → 结构化：中医信息最难的一段 → 生命周期：档案与病历的分水岭」走一遍本章判据 | 956 | [`skill-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/skill-j4.md) |
 | prompt | 一棵树值不值钱，取决于它能不能被重跑出来 · 提示词 | — | 1015 | [`prompt-04-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/prompt-04-j4.md) |
 | skill | 一棵树值不值钱，取决于它能不能被重跑出来 | 一棵树值不值钱，取决于它能不能被重跑出来——按「单一构建点：生成物不许手改 → 四类源、四种排版：容错解析是主战场 → Schema：把约定写成可校验的东西 → 双向绑定：树给结构，向量给语义」走一遍本章判据 | 896 | [`skill-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/skill-j4.md) |
 
@@ -15345,8 +15345,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 干预方案不是最优解，是这个人做得到的那一版 · 提示词 | — | 1037 | [`prompt-05-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/prompt-05-j5.md) |
-| skill | 干预方案不是最优解，是这个人做得到的那一版 | 干预方案不是最优解，是这个人做得到的那一版——按「三因制宜是三条约束，不是三句口号 → 分层与强度：先决定投多少，再决定做什么 → 方案要素：五件东西，缺一件就会烂尾 → 依从性：换掉，而不是加上」走一遍本章判据 | 920 | [`skill-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/skill-j5.md) |
+| prompt | 干预方案不是最优解，是这个人做得到的那一版 · 提示词 | — | 1058 | [`prompt-05-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/prompt-05-j5.md) |
+| skill | 干预方案不是最优解，是这个人做得到的那一版 | 干预方案不是最优解，是这个人做得到的那一版——按「三因制宜是三条约束，不是三句口号 → 分层与强度：先决定投多少，再决定做什么 → 方案要素：五件东西，缺一件就会烂尾 → 依从性：换掉，而不是加上」走一遍本章判据 | 937 | [`skill-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/skill-j5.md) |
 | prompt | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 · 提示词 | — | 1018 | [`prompt-05-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/prompt-05-j5.md) |
 | skill | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个——按「标准化要解决的是三件事，不是一件 → 等价类：一个类绑定一个语义点 → 四种「不同写法」，不能一律等同 → 双层映射：国际一套，国内一套」走一遍本章判据 | 888 | [`skill-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/skill-j5.md) |
 
@@ -15356,8 +15356,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 食养不看你懂多少，看这套吃法能不能吃满一年 · 提示词 | — | 1039 | [`prompt-06-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/prompt-06-j6.md) |
-| skill | 食养不看你懂多少，看这套吃法能不能吃满一年 | 食养不看你懂多少，看这套吃法能不能吃满一年——按「性味是分类工具，不是疗效承诺 → 结构先于单品 → 把「宜忌」翻译成替换动作 → 药食同源的边界：三档，别混」走一遍本章判据 | 922 | [`skill-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/skill-j6.md) |
+| prompt | 食养不看你懂多少，看这套吃法能不能吃满一年 · 提示词 | — | 1060 | [`prompt-06-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/prompt-06-j6.md) |
+| skill | 食养不看你懂多少，看这套吃法能不能吃满一年 | 食养不看你懂多少，看这套吃法能不能吃满一年——按「性味是分类工具，不是疗效承诺 → 结构先于单品 → 把「宜忌」翻译成替换动作 → 药食同源的边界：三档，别混」走一遍本章判据 | 939 | [`skill-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/skill-j6.md) |
 | prompt | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 · 提示词 | — | 872 | [`prompt-06-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/prompt-06-j6.md) |
 | skill | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算——按「三层表示，与它落到的最小单元 → 向量：从字符 n-gram 起步 → 存在哪：三种存储，各管一段 → 检索怎么评：四个指标，两种口径」走一遍本章判据 | 749 | [`skill-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/skill-j6.md) |
 
@@ -15367,8 +15367,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 运动调养的难点在量，风险在禁忌 · 提示词 | — | 1055 | [`prompt-07-j7.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/07-j7/outputs/prompt-07-j7.md) |
-| skill | 运动调养的难点在量，风险在禁忌 | 运动调养的难点在量，风险在禁忌——按「三个变量：类型、总量、进阶速度 → 导引功法的共同结构 → 经络腧穴保健：定位在辅助，动作不破皮 → 按条件选法：一张对照表」走一遍本章判据 | 944 | [`skill-j7.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/07-j7/outputs/skill-j7.md) |
+| prompt | 运动调养的难点在量，风险在禁忌 · 提示词 | — | 1076 | [`prompt-07-j7.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/07-j7/outputs/prompt-07-j7.md) |
+| skill | 运动调养的难点在量，风险在禁忌 | 运动调养的难点在量，风险在禁忌——按「三个变量：类型、总量、进阶速度 → 导引功法的共同结构 → 经络腧穴保健：定位在辅助，动作不破皮 → 按条件选法：一张对照表」走一遍本章判据 | 961 | [`skill-j7.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/07-j7/outputs/skill-j7.md) |
 
 #### 第 8 章 · 这一个领域，红线要比方法先讲
 
@@ -15376,8 +15376,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 这一个领域，红线要比方法先讲 · 提示词 | — | 1014 | [`prompt-08-j8.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/08-j8/outputs/prompt-08-j8.md) |
-| skill | 这一个领域，红线要比方法先讲 | 这一个领域，红线要比方法先讲——按「五志是气机方向，不是五个情绪标签 → 移情易性：把「想开点」换成动作 → 社会支持：把人放回关系里，但不做家庭治疗 → 睡眠：先排病，再谈养」走一遍本章判据 | 904 | [`skill-j8.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/08-j8/outputs/skill-j8.md) |
+| prompt | 这一个领域，红线要比方法先讲 · 提示词 | — | 1035 | [`prompt-08-j8.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/08-j8/outputs/prompt-08-j8.md) |
+| skill | 这一个领域，红线要比方法先讲 | 这一个领域，红线要比方法先讲——按「五志是气机方向，不是五个情绪标签 → 移情易性：把「想开点」换成动作 → 社会支持：把人放回关系里，但不做家庭治疗 → 睡眠：先排病，再谈养」走一遍本章判据 | 921 | [`skill-j8.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/08-j8/outputs/skill-j8.md) |
 
 #### 第 9 章 · 起居是最便宜的干预，也是最难维持的干预
 
@@ -15385,8 +15385,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 起居是最便宜的干预，也是最难维持的干预 · 提示词 | — | 1005 | [`prompt-09-j9.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/09-j9/outputs/prompt-09-j9.md) |
-| skill | 起居是最便宜的干预，也是最难维持的干预 | 起居是最便宜的干预，也是最难维持的干预——按「起居只有三个变量 → 四时调摄：把「春夏养阳」落到三件事 → 环境与居住：分清可改与不可改 → 行为改变：从「应该」到「最小可行」」走一遍本章判据 | 890 | [`skill-j9.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/09-j9/outputs/skill-j9.md) |
+| prompt | 起居是最便宜的干预，也是最难维持的干预 · 提示词 | — | 1026 | [`prompt-09-j9.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/09-j9/outputs/prompt-09-j9.md) |
+| skill | 起居是最便宜的干预，也是最难维持的干预 | 起居是最便宜的干预，也是最难维持的干预——按「起居只有三个变量 → 四时调摄：把「春夏养阳」落到三件事 → 环境与居住：分清可改与不可改 → 行为改变：从「应该」到「最小可行」」走一遍本章判据 | 907 | [`skill-j9.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/09-j9/outputs/skill-j9.md) |
 
 #### 第 10 章 · 常见健康问题管理的难点不在病种多，在分段
 
@@ -15979,8 +15979,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 健康管理卖的不是道理，是一个能被复评的闭环 · 提示词 | — | 994 | [`prompt-01-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/prompt-01-j1.md) |
-| skill | 健康管理卖的不是道理，是一个能被复评的闭环 | 健康管理卖的不是道理，是一个能被复评的闭环——按「先把四条边界划清 → 闭环的五个环节，各有各的判据 → 为什么「讲道理」不构成服务 → 谁付费，决定服务长什么样」走一遍本章判据 | 877 | [`skill-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/skill-j1.md) |
+| prompt | 健康管理卖的不是道理，是一个能被复评的闭环 · 提示词 | — | 1015 | [`prompt-01-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/prompt-01-j1.md) |
+| skill | 健康管理卖的不是道理，是一个能被复评的闭环 | 健康管理卖的不是道理，是一个能被复评的闭环——按「先把四条边界划清 → 闭环的五个环节，各有各的判据 → 为什么「讲道理」不构成服务 → 谁付费，决定服务长什么样」走一遍本章判据 | 894 | [`skill-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/skill-j1.md) |
 | prompt | 三元组答得出「谁和谁有关」，答不出「先学谁」 · 提示词 | — | 971 | [`prompt-01-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/prompt-01-j1.md) |
 | skill | 三元组答得出「谁和谁有关」，答不出「先学谁」 | 三元组答得出「谁和谁有关」，答不出「先学谁」——按「三元组能答什么，答不了什么 → 两层结构：层次管从属，关系管推理 → 树图一体：叶是唯一的接口 → 五级编码与四级目录：两套坐标，各管一段」走一遍本章判据 | 850 | [`skill-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/skill-j1.md) |
 
@@ -15990,8 +15990,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 理论不能生成分层，就只是修辞 · 提示词 | — | 955 | [`prompt-02-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/prompt-02-j2.md) |
-| skill | 理论不能生成分层，就只是修辞 | 理论不能生成分层，就只是修辞——按「阴阳五行是索引，不是本体 → 脏腑经络：把症状清单压成系统清单 → 体质学说为什么能当抓手 → 形神共养：把「神」变成可观察项」走一遍本章判据 | 845 | [`skill-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/skill-j2.md) |
+| prompt | 理论不能生成分层，就只是修辞 · 提示词 | — | 976 | [`prompt-02-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/prompt-02-j2.md) |
+| skill | 理论不能生成分层，就只是修辞 | 理论不能生成分层，就只是修辞——按「阴阳五行是索引，不是本体 → 脏腑经络：把症状清单压成系统清单 → 体质学说为什么能当抓手 → 形神共养：把「神」变成可观察项」走一遍本章判据 | 862 | [`skill-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/skill-j2.md) |
 | prompt | 本体的最底层不该是「学科」，而该是「共祖」 · 提示词 | — | 1005 | [`prompt-02-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/prompt-02-j2.md) |
 | skill | 本体的最底层不该是「学科」，而该是「共祖」 | 本体的最底层不该是「学科」，而该是「共祖」——按「七步法在中医里怎么落地 → 须层：判据是「不能从任何单一教材导出」 → 根层：四条公理，与两类「非从属」的边 → 干与枝：两个 120 的巧合，和 68 的差额」走一遍本章判据 | 885 | [`skill-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/skill-j2.md) |
 
@@ -16001,8 +16001,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 辨识能不能用，取决于两个人会不会得出同一个结论 · 提示词 | — | 909 | [`prompt-03-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/prompt-03-j3.md) |
-| skill | 辨识能不能用，取决于两个人会不会得出同一个结论 | 辨识能不能用，取决于两个人会不会得出同一个结论——按「采集首先是条件控制 → 把观察变成字段 → 体质辨识的天花板 → 从状态到风险：分层要两个轴」走一遍本章判据 | 790 | [`skill-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/skill-j3.md) |
+| prompt | 辨识能不能用，取决于两个人会不会得出同一个结论 · 提示词 | — | 930 | [`prompt-03-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/prompt-03-j3.md) |
+| skill | 辨识能不能用，取决于两个人会不会得出同一个结论 | 辨识能不能用，取决于两个人会不会得出同一个结论——按「采集首先是条件控制 → 把观察变成字段 → 体质辨识的天花板 → 从状态到风险：分层要两个轴」走一遍本章判据 | 807 | [`skill-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/skill-j3.md) |
 | prompt | 六类边撑起半张中医图，但两套坐标系不能合并 · 提示词 | — | 1078 | [`prompt-03-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/prompt-03-j3.md) |
 | skill | 六类边撑起半张中医图，但两套坐标系不能合并 | 六类边撑起半张中医图，但两套坐标系不能合并——按「五行：不是十个箭头，是一张带符号的有向图 → 经脉与六经：一个环、六对表里，和一条不能合并的平行线 → 病证单元：三条边完成双向锚定 → 证据等级与双通道编码：把「有多可信」写进边里」走一遍本章判据 | 958 | [`skill-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/skill-j3.md) |
 
@@ -16012,8 +16012,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 档案的价值不在记得多，在换个人也能接着用 · 提示词 | — | 1055 | [`prompt-04-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/prompt-04-j4.md) |
-| skill | 档案的价值不在记得多，在换个人也能接着用 | 档案的价值不在记得多，在换个人也能接着用——按「三个测试，决定一份档案合不合格 → 最小数据集：先定「必须有」，再谈「可以多」 → 结构化：中医信息最难的一段 → 生命周期：档案与病历的分水岭」走一遍本章判据 | 939 | [`skill-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/skill-j4.md) |
+| prompt | 档案的价值不在记得多，在换个人也能接着用 · 提示词 | — | 1076 | [`prompt-04-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/prompt-04-j4.md) |
+| skill | 档案的价值不在记得多，在换个人也能接着用 | 档案的价值不在记得多，在换个人也能接着用——按「三个测试，决定一份档案合不合格 → 最小数据集：先定「必须有」，再谈「可以多」 → 结构化：中医信息最难的一段 → 生命周期：档案与病历的分水岭」走一遍本章判据 | 956 | [`skill-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/skill-j4.md) |
 | prompt | 一棵树值不值钱，取决于它能不能被重跑出来 · 提示词 | — | 1015 | [`prompt-04-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/prompt-04-j4.md) |
 | skill | 一棵树值不值钱，取决于它能不能被重跑出来 | 一棵树值不值钱，取决于它能不能被重跑出来——按「单一构建点：生成物不许手改 → 四类源、四种排版：容错解析是主战场 → Schema：把约定写成可校验的东西 → 双向绑定：树给结构，向量给语义」走一遍本章判据 | 896 | [`skill-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/skill-j4.md) |
 
@@ -16023,8 +16023,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 干预方案不是最优解，是这个人做得到的那一版 · 提示词 | — | 1037 | [`prompt-05-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/prompt-05-j5.md) |
-| skill | 干预方案不是最优解，是这个人做得到的那一版 | 干预方案不是最优解，是这个人做得到的那一版——按「三因制宜是三条约束，不是三句口号 → 分层与强度：先决定投多少，再决定做什么 → 方案要素：五件东西，缺一件就会烂尾 → 依从性：换掉，而不是加上」走一遍本章判据 | 920 | [`skill-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/skill-j5.md) |
+| prompt | 干预方案不是最优解，是这个人做得到的那一版 · 提示词 | — | 1058 | [`prompt-05-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/prompt-05-j5.md) |
+| skill | 干预方案不是最优解，是这个人做得到的那一版 | 干预方案不是最优解，是这个人做得到的那一版——按「三因制宜是三条约束，不是三句口号 → 分层与强度：先决定投多少，再决定做什么 → 方案要素：五件东西，缺一件就会烂尾 → 依从性：换掉，而不是加上」走一遍本章判据 | 937 | [`skill-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/skill-j5.md) |
 | prompt | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 · 提示词 | — | 1018 | [`prompt-05-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/prompt-05-j5.md) |
 | skill | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个——按「标准化要解决的是三件事，不是一件 → 等价类：一个类绑定一个语义点 → 四种「不同写法」，不能一律等同 → 双层映射：国际一套，国内一套」走一遍本章判据 | 888 | [`skill-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/skill-j5.md) |
 
@@ -16034,8 +16034,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 食养不看你懂多少，看这套吃法能不能吃满一年 · 提示词 | — | 1039 | [`prompt-06-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/prompt-06-j6.md) |
-| skill | 食养不看你懂多少，看这套吃法能不能吃满一年 | 食养不看你懂多少，看这套吃法能不能吃满一年——按「性味是分类工具，不是疗效承诺 → 结构先于单品 → 把「宜忌」翻译成替换动作 → 药食同源的边界：三档，别混」走一遍本章判据 | 922 | [`skill-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/skill-j6.md) |
+| prompt | 食养不看你懂多少，看这套吃法能不能吃满一年 · 提示词 | — | 1060 | [`prompt-06-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/prompt-06-j6.md) |
+| skill | 食养不看你懂多少，看这套吃法能不能吃满一年 | 食养不看你懂多少，看这套吃法能不能吃满一年——按「性味是分类工具，不是疗效承诺 → 结构先于单品 → 把「宜忌」翻译成替换动作 → 药食同源的边界：三档，别混」走一遍本章判据 | 939 | [`skill-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/skill-j6.md) |
 | prompt | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 · 提示词 | — | 872 | [`prompt-06-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/prompt-06-j6.md) |
 | skill | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算——按「三层表示，与它落到的最小单元 → 向量：从字符 n-gram 起步 → 存在哪：三种存储，各管一段 → 检索怎么评：四个指标，两种口径」走一遍本章判据 | 749 | [`skill-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/skill-j6.md) |
 
