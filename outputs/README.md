@@ -13358,8 +13358,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分级不是排座次，是让每一段服务有人接得住 · 提示词 | — | 1002 | [`prompt-02-z82.md`](../departments/06-guanli/08-jiankang-fuwu-guanli/chapters/02-z82/outputs/prompt-02-z82.md) |
-| skill | 分级不是排座次，是让每一段服务有人接得住 | 分级不是排座次，是让每一段服务有人接得住——按「分级的对象是疾病与能力，不是机构的官阶 → 四句话对应四个接口 → 下转难，难在收益结构与责任归属 → 连续性靠四个条件，不靠一句口号」走一遍本章判据 | 886 | [`skill-z82.md`](../departments/06-guanli/08-jiankang-fuwu-guanli/chapters/02-z82/outputs/skill-z82.md) |
+| prompt | 分级不是排座次，是让每一段服务有人接得住 · 提示词 | — | 965 | [`prompt-02-z82.md`](../departments/06-guanli/08-jiankang-fuwu-guanli/chapters/02-z82/outputs/prompt-02-z82.md) |
+| skill | 分级不是排座次，是让每一段服务有人接得住 | 分级不是排座次，是让每一段服务有人接得住——按「分级的对象是疾病与能力，不是机构的官阶 → 四句话对应四个接口 → 下转难，难在收益结构与责任归属 → 连续性靠四个条件，不靠一句口号」走一遍本章判据 | 849 | [`skill-z82.md`](../departments/06-guanli/08-jiankang-fuwu-guanli/chapters/02-z82/outputs/skill-z82.md) |
 
 #### 第 3 章 · 基层的本事，是把一次就诊变成一段随访
 
@@ -13669,8 +13669,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 标准化的第一刀，切在名词上 · 提示词 | — | 933 | [`prompt-01-z121.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/01-z121/outputs/prompt-01-z121.md) |
-| skill | 标准化的第一刀，切在名词上 | 标准化的第一刀，切在名词上——按「术语条目不是词典条目 → 四种歧义，四种修法 → 术语表落成表结构，才算真的有了标准 → 三个检验，判一条定义合不合格」走一遍本章判据 | 826 | [`skill-z121.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/01-z121/outputs/skill-z121.md) |
+| prompt | 标准化的第一刀，切在名词上 · 提示词 | — | 942 | [`prompt-01-z121.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/01-z121/outputs/prompt-01-z121.md) |
+| skill | 标准化的第一刀，切在名词上 | 标准化的第一刀，切在名词上——按「术语条目不是词典条目 → 四种歧义，四种修法 → 术语表落成表结构，才算真的有了标准 → 三个检验，判一条定义合不合格」走一遍本章判据 | 835 | [`skill-z121.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/01-z121/outputs/skill-z121.md) |
 
 #### 第 2 章 · 标准的分量，取决于它站在哪一层
 
@@ -13687,8 +13687,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 编码错一位，临床上就是另一味药 · 提示词 | — | 1078 | [`prompt-03-z123.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/03-z123/outputs/prompt-03-z123.md) |
-| skill | 编码错一位，临床上就是另一味药 | 编码错一位，临床上就是另一味药——按「分类先于编码，分类错了编码只能错 → 四种编码结构，各有各的失效方式 → 饮片必须单设炮制位，这是安全条款不是洁癖 → 映射不是复制，要记关系类型」走一遍本章判据 | 969 | [`skill-z123.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/03-z123/outputs/skill-z123.md) |
+| prompt | 编码错一位，临床上就是另一味药 · 提示词 | — | 1028 | [`prompt-03-z123.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/03-z123/outputs/prompt-03-z123.md) |
+| skill | 编码错一位，临床上就是另一味药 | 编码错一位，临床上就是另一味药——按「分类先于编码，分类错了编码只能错 → 四种编码结构，各有各的失效方式 → 饮片必须单设炮制位，这是安全条款不是洁癖 → 映射不是复制，要记关系类型」走一遍本章判据 | 919 | [`skill-z123.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/03-z123/outputs/skill-z123.md) |
 
 #### 第 4 章 · 标准能不能用，看它能否被一条检测记录复现
 
@@ -13705,8 +13705,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一张古方的标准，卡在「一两」是多少克 · 提示词 | — | 941 | [`prompt-05-z125.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/05-z125/outputs/prompt-05-z125.md) |
-| skill | 一张古方的标准，卡在「一两」是多少克 | 一张古方的标准，卡在「一两」是多少克——按「标准化的对象是三件，不是一件 → 剂量：三重不确定，三条路线 → 炮制：方中的「半夏」到底是哪一种 → 煎服法：古方里最具体的一段，也最容易被跳过」走一遍本章判据 | 829 | [`skill-z125.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/05-z125/outputs/skill-z125.md) |
+| prompt | 一张古方的标准，卡在「一两」是多少克 · 提示词 | — | 924 | [`prompt-05-z125.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/05-z125/outputs/prompt-05-z125.md) |
+| skill | 一张古方的标准，卡在「一两」是多少克 | 一张古方的标准，卡在「一两」是多少克——按「标准化的对象是三件，不是一件 → 剂量：三重不确定，三条路线 → 炮制：方中的「半夏」到底是哪一种 → 煎服法：古方里最具体的一段，也最容易被跳过」走一遍本章判据 | 812 | [`skill-z125.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/05-z125/outputs/skill-z125.md) |
 
 #### 第 6 章 · 走出国门的标准，先要学会翻译自己
 
@@ -13714,8 +13714,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 走出国门的标准，先要学会翻译自己 · 提示词 | — | 1048 | [`prompt-06-z126.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/06-z126/outputs/prompt-06-z126.md) |
-| skill | 走出国门的标准，先要学会翻译自己 | 走出国门的标准，先要学会翻译自己——按「对接有三种模式，义务完全不同 → 翻译的四类难点，各有不同的解法 → 译名的三条判据 → 定义句的语法：一句话要经得起翻译」走一遍本章判据 | 938 | [`skill-z126.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/06-z126/outputs/skill-z126.md) |
+| prompt | 走出国门的标准，先要学会翻译自己 · 提示词 | — | 1017 | [`prompt-06-z126.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/06-z126/outputs/prompt-06-z126.md) |
+| skill | 走出国门的标准，先要学会翻译自己 | 走出国门的标准，先要学会翻译自己——按「对接有三种模式，义务完全不同 → 翻译的四类难点，各有不同的解法 → 译名的三条判据 → 定义句的语法：一句话要经得起翻译」走一遍本章判据 | 907 | [`skill-z126.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/06-z126/outputs/skill-z126.md) |
 
 #### 第 7 章 · 操作规范写在纸上，扎针的手不会自己变标准
 
@@ -13723,8 +13723,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 操作规范写在纸上，扎针的手不会自己变标准 · 提示词 | — | 1013 | [`prompt-07-z127.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/07-z127/outputs/prompt-07-z127.md) |
-| skill | 操作规范写在纸上，扎针的手不会自己变标准 | 操作规范写在纸上，扎针的手不会自己变标准——按「六要素：缺一件，规范就不可执行 → 可观察化：三级台阶，一级都别跳 → 规范进流程：三个嵌入点 → 培训解决「知道」，符合率靠闭环」走一遍本章判据 | 899 | [`skill-z127.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/07-z127/outputs/skill-z127.md) |
+| prompt | 操作规范写在纸上，扎针的手不会自己变标准 · 提示词 | — | 959 | [`prompt-07-z127.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/07-z127/outputs/prompt-07-z127.md) |
+| skill | 操作规范写在纸上，扎针的手不会自己变标准 | 操作规范写在纸上，扎针的手不会自己变标准——按「六要素：缺一件，规范就不可执行 → 可观察化：三级台阶，一级都别跳 → 规范进流程：三个嵌入点 → 培训解决「知道」，符合率靠闭环」走一遍本章判据 | 845 | [`skill-z127.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/07-z127/outputs/skill-z127.md) |
 
 #### 第 8 章 · 标准发出去不算完，要能算出它有没有用
 
