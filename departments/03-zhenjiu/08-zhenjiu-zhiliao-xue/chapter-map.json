@@ -16,7 +16,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4176,
+      "chars": 6955,
       "citation": "教材·第1章（1.0–1.5：概说、治神守气、补虚泻实、清热温寒、治标治本、三因制宜）与教材·第2章（2.0–2.2：疏通经络、调和气血、调和阴阳）。本章的检查点与考核项为**教学设定**；引文取自教材所引原句，不作改写。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -29,7 +29,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3687,
+      "chars": 6882,
       "citation": "教材·第3章（3.0 辨病诊治、3.1 辨证、3.2 辨经）与教材·第4章（4.0 选穴原则与配穴方法、4.1 刺灸法）。本章的自检表为**教学设定**；引文取自教材所引原句。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -41,7 +41,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3335,
+      "chars": 6892,
       "citation": "教材·第5章（5.1 五输穴、5.2 原穴与络穴、5.3 背俞与募穴、5.4 八脉交会穴、5.5 八会穴、5.6 郄穴、5.7 下合穴、5.8 交会穴）。本章的检索表为**教学设定**；所引原文与穴名均取自教材。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -53,7 +53,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3396,
+      "chars": 6866,
       "citation": "教材·第6章（6.1 头痛、6.2 面痛、6.3 颞下颌关节功能紊乱综合征、6.4 落枕、6.5 漏肩风、6.6 臂丛神经痛、6.7 肘劳、6.8 腰痛、6.9 坐骨神经痛、6.10 痛风）。本章的主穴对照表与三分类为**教学设定**，穴名与治法取自教材。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -65,7 +65,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3698,
+      "chars": 6891,
       "citation": "教材·第7章 7.1–7.21（中风、眩晕、贫血、高血压病、面瘫、痹证、痿证、外伤性截瘫、癫证、狂证、痫证、震颤麻痹、痴呆、郁证、不寐、嗜睡、心悸、感冒、咳嗽、哮喘、疟疾）。本章的分组、计数与检索表为**教学设定**，治法、主穴、证型均取自教材原文。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -77,7 +77,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3356,
+      "chars": 6920,
       "citation": "教材·第7章 7.22–7.42（胃痛、呕吐、呃逆、腹痛、泄泻、痢疾、便秘、肠易激综合征、胁痛、黄疸、水肿、癃闭、淋证、尿失禁、遗精、阳痿、慢性前列腺炎、早泄、不育症、消渴、瘿病）。本章的分组与频次统计为**教学设定**，按教材主穴逐条检索现算；治法与主穴原文取自教材。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -89,7 +89,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3582,
+      "chars": 6911,
       "citation": "教材·第 8 章「妇儿科病证」8.1–8.22；`standards/zhenjiu-zhiliao/units.json` 该章计 **64 单元 / 18,114 汉字**。本章的分组、计数与检索表为**教学设定**（可复算），治法、主穴、配穴、操作与按语均逐条取自该章原文；OCR 讹字按规范穴名书写（如「次醪」作次髎、「中胱」作中脘、「缺孚」作缺乳）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -101,7 +101,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3642,
+      "chars": 6999,
       "citation": "教材·第 9 章「皮外伤科病证」9.1–9.22；`standards/zhenjiu-zhiliao/units.json` 该章计 **66 单元 / 17,152 汉字**。三分法、计数与对照表为**教学设定**（可复算），治法、主穴、配穴、操作与按语逐条取自该章原文；OCR 讹字按规范穴名书写（如「瘗疮」作痤疮、「次醪」作次髎、「中胱」作中脘）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -113,7 +113,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3576,
+      "chars": 7052,
       "citation": "教材·第 10 章「五官科病证」10.1–10.16；`standards/zhenjiu-zhiliao/units.json` 该章计 **47 单元 / 13,282 汉字**。分段、计数与对照表为**教学设定**（可复算），治法、主穴、配穴、操作与按语逐条取自该章原文；OCR 讹字按规范穴名与病名书写（如「眼睑明动」作眼睑瞤动、「鼻凯」作鼻鼽、「口)糜」作口糜）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -126,7 +126,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3403,
+      "chars": 7029,
       "citation": "教材·第11章（11.1–11.11）与教材·第12章（12.1–12.8）。units.json 记第 11 章 32 单元 9,690 汉字、第 12 章 21 单元 6,683 汉字，本章合 53 单元 16,373 汉字。治法、主穴、配穴、证型与按语均取教材原文；本章的分组与穴位数统计为**教学设定**；取穴深度、艾灸壮数、留针时长一律照底本，本章不代填。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -138,7 +138,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3479,
+      "chars": 7133,
       "citation": "教材·第13章（13.1 含义、13.2 理论基础、13.3 源流与组成、13.4 年月日时干支推算、13.5 纳子法与纳甲法、13.6 灵龟八法、13.7 飞腾八法）。units.json 记第 13 章 12 单元 10,235 汉字。本章的推算全部可复算；疗效主张一律标为教材原话，教材未给证据等级；干支表在抽取时有串行，凡只有单一来源的数字注明「底本」。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -151,7 +151,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3052,
+      "chars": 6914,
       "citation": "教材·第14章（14.0 神经系统及精神心理、14.1 痛证、14.2 呼吸、14.3 心血管、14.4 泌尿生殖、14.5 五官、14.6 其他）。units.json 记第 14 章 11 单元 2,733 汉字，占全教材 147,864 汉字的 1.8%。教材未标证据等级（见 `缺口登记.md`），本章只做「怎么读」，不代填等级，也不改写教材给的数字。",
       "sourceType": "chapter-header",
       "headerDrops": []

@@ -15,7 +15,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3732,
+      "chars": 6864,
       "citation": "`standards/zhenjiu-xue/units.json` 第 1 章 · 7 个单元 · 8,018 汉字，分三个二级节：1.1 针灸学的概念与研究范围（2 单元）、1.2 针灸学的发展简史（3 单元）、1.3 针灸学的学习内容与方法（2 单元）。本章的字数、占比与引文计数都由文末命令现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -27,7 +27,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4169,
+      "chars": 6867,
       "citation": "`standards/zhenjiu-xue/units.json` 第 2 章 · 9 个单元 · 13,542 汉字，分四个二级节：2.1 经络系统的组成（2 单元）、2.2 十二经脉（3 单元）、2.3 奇经八脉（2 单元）、2.4 经络学说的临床应用（2 单元）。全章篇名级引文 14 种，其中《灵枢》9 种、《素问》4 种、《难经》1 种——分量几乎全压在《灵枢》上。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -39,7 +39,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3821,
+      "chars": 6877,
       "citation": "`standards/zhenjiu-xue/units.json` 第 3 章 · 13 个单元 · 11,640 汉字，分五个二级节：3.1 腧穴的概念与分类（2 单元）、3.2 腧穴的命名（1 单元）、3.3 腧穴的定位方法（4 单元）、3.4 腧穴的主治规律（3 单元）、3.5 特定穴（3 单元）。本章的字数、占比与引文计数由文末命令现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -51,7 +51,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3698,
+      "chars": 6905,
       "citation": "`standards/zhenjiu-xue/units.json` 第 4 章 · 3 个单元 · 5,801 汉字，分两个二级节：4.1 经脉循行与主治概要（2 单元）、4.2 常用腧穴（1 单元）。全章【原文】标记 8 处，篇名级出处 1 种（《灵枢·经脉》）——一条经的循行，底本只认一段原始出处。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -63,7 +63,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3803,
+      "chars": 6822,
       "citation": "`standards/zhenjiu-xue/units.json` 第 5 章 · 3 个单元 · 5,513 汉字，分两个二级节：5.1 经脉循行与主治概要（2 单元）、5.2 常用腧穴（1 单元）。全章【原文】标记 6 处，篇名级出处 2 种（《灵枢·经脉》《灵枢·九针十二原》）。20 穴全部带国标代号（LI1—LI20），与前一章 11 穴只有 8 个代号形成对照。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -80,7 +80,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3114,
+      "chars": 6871,
       "citation": "`standards/zhenjiu-xue/units.json` 第 6 章·6.1.1—6.2.3（5 单元 / 11,355 汉字，占全书 272,830 汉字的 4.2%）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -92,7 +92,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2873,
+      "chars": 6853,
       "citation": "`standards/zhenjiu-xue/units.json` 第 7 章·7.1.1、7.1.2、7.2.1（3 单元 / 5,575 汉字；7.1.1 记循行与病候，7.1.2 记主治四类，7.2.1 记重点穴）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -104,7 +104,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2973,
+      "chars": 6894,
       "citation": "`standards/zhenjiu-xue/units.json` 第 8 章·8.1.1、8.1.2、8.2.1（3 单元 / 5,536 汉字；8.1.1 记循行与病候，8.1.2 记主治两类，8.2.1 记 9 穴的定位、主治与操作）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -116,7 +116,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3018,
+      "chars": 6881,
       "citation": "`standards/zhenjiu-xue/units.json` 第 9 章·9.1.1、9.1.2、9.2.1（3 单元 / 5,954 汉字；9.1.1 记循行与病候，9.1.2 记主治三类，9.2.1 分三批列 19 穴）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -137,7 +137,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2987,
+      "chars": 6879,
       "citation": "`standards/zhenjiu-xue/units.json` 第 10 章·10.1.1—10.3.3（6 单元 / 10,000 汉字；10.1 记循行与主治，10.2.1 记第一、第二侧线的分布，10.3.1—10.3.3 按头项、背腰骶、下肢分列腧穴）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -159,7 +159,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3450,
+      "chars": 6922,
       "citation": "`standards/zhenjiu-xue/units.json` 第 11 章·11.1.1—11.2.1（3 单元 / 8,237 汉字；11.1.1 记循行、病候与经穴歌，11.1.2 记主治概要，11.2.1 记 27 穴的定位、主治与操作）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -182,7 +182,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3052,
+      "chars": 6919,
       "citation": "`standards/zhenjiu-xue/units.json` 第 12 章·12.1.1—12.2.1（3 单元 / 5,474 汉字；12.1.1 记循行与病候，12.1.2 记主治概要，12.2.1 记 9 穴的定位、主治与操作）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -206,7 +206,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3436,
+      "chars": 6969,
       "citation": "`standards/zhenjiu-xue/units.json` 第 13 章·13.1.1—13.2.1（3 单元 / 5,429 汉字；13.1.1 记循行与病候，13.1.2 记主治概要，13.2.1 记 23 穴的定位、主治与操作）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -231,7 +231,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3576,
+      "chars": 6961,
       "citation": "`standards/zhenjiu-xue/units.json` 第 14 章·14.1.1—14.2.2（4 单元 / 7,883 汉字；14.1.1 记循行、病候与经穴歌，14.1.2 记主治概要，14.2.1 记头面躯干穴，14.2.2 记下肢穴）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -257,7 +257,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3289,
+      "chars": 6968,
       "citation": "`standards/zhenjiu-xue/units.json` 第 15 章·15.1.1—15.2.1（3 单元 / 5,532 汉字；15.1.1 记循行与病候，15.1.2 记主治概要，15.2.1 记 7 个重点穴与 7 穴简表）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -269,7 +269,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3224,
+      "chars": 6979,
       "citation": "`standards/zhenjiu-xue/units.json` 第 16 章·16.1.1、16.1.2、16.2.1、16.2.2（4 单元 / 8,143 汉字；16.1.1 记循行与病候，16.1.2 记主治四类，16.2.1 记头项部穴，16.2.2 记背腰骶部穴）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -281,7 +281,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3078,
+      "chars": 7023,
       "citation": "`standards/zhenjiu-xue/units.json` 第 17 章·17.1.1、17.1.2、17.2.1（3 单元 / 8,420 汉字；17.1.1 记循行与病候，17.1.2 记主治五类，17.2.1 记胸腹部九穴）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -293,7 +293,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2894,
+      "chars": 6967,
       "citation": "`standards/zhenjiu-xue/units.json` 第 18 章·18.1.1、18.2.1（2 单元 / 5,264 汉字；18.1.1 记头颈部与项背腰骶部奇穴，18.2.1 记躯干四肢部奇穴）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -305,7 +305,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3389,
+      "chars": 6943,
       "citation": "`standards/zhenjiu-xue/units.json` 第 19 章·19.1.1、19.1.2、19.2.1、19.2.2、19.2.3、19.3.1、19.3.2（7 单元 / 6,322 汉字；依次记刺法源流、灸法源流、针具选择与消毒、体位选择、定穴与揣穴、针刺禁忌、意外防范总则）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -336,7 +336,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3729,
+      "chars": 6979,
       "citation": "`standards/zhenjiu-xue/units.json` 第 20 章·20.1.1～20.6.3（14 单元 / 18,227 汉字；依次记结构与规格、检查与保养、双手进针、单手与管针及方向角度深度、基本手法、辅助手法、得气、补泻概念、常用补泻、留针、出针、晕针、滞针弯针断针、血肿气胸及刺伤内脏）；源工作簿 `qhzy-针灸学.xlsx`，全 30 章 / 250 单元。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -368,7 +368,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3591,
+      "chars": 7107,
       "citation": "`standards/zhenjiu-xue/units.json` 第 21 章·21.1.1—21.3.2（7 单元 / 8,672 汉字；21.1「灸法的作用与适用范围」、21.2「艾灸方法」、21.3「施灸的注意事项与禁忌」三个节共 7 个三级单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -401,7 +401,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3479,
+      "chars": 7033,
       "citation": "`standards/zhenjiu-xue/units.json` 第 22 章·22.1.1—22.4.2（9 单元 / 14,375 汉字；22.1「拔罐法」2 单元、22.2「三棱针法与皮肤针法」2 单元、22.3「皮内针法／电针法／穴位注射法」3 单元、22.4「耳针与头针」2 单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -435,7 +435,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3729,
+      "chars": 6961,
       "citation": "`standards/zhenjiu-xue/units.json` 第 23 章·23.1.1—23.4.2（10 单元 / 11,746 汉字；23.1「针灸治疗原则」4 单元、23.2「针灸辨证论治」2 单元、23.3「针灸处方与配穴」2 单元、23.4「特定穴的应用」2 单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -470,7 +470,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3574,
+      "chars": 7126,
       "citation": "`standards/zhenjiu-xue/units.json` 第 24 章·24.1.1—24.8.2（16 单元 / 16,997 汉字；24.1 头痛、24.2 面痛、24.3 落枕、24.4 项痹（颈椎病）、24.5 肩痹（漏肩风）、24.6 腰痛、24.7 坐骨神经痛、24.8 痹证，每病两单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -506,7 +506,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3863,
+      "chars": 7113,
       "citation": "`standards/zhenjiu-xue/units.json` 第 25 章·25.1.1—25.18.2（36 单元 / 22,439 汉字；25.1 中风、25.2 眩晕、25.3 面瘫、25.4 痿证、25.5 痫病、25.6 不寐、25.7 郁证、25.8 心悸、25.9 感冒、25.10 咳嗽、25.11 哮喘、25.12 胃痛、25.13 呕吐、25.14 泄泻、25.15 便秘、25.16 癃闭、25.17 遗精与阳痿、25.18 消渴，每病两单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -518,7 +518,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3845,
+      "chars": 6891,
       "citation": "`standards/zhenjiu-xue/units.json` 第 26 章 · 20 个单元 · 10,674 汉字，10 个病证（妇科 5、产科 1、产后 1、儿科 3），每病固定两节：辨证（胎位不正一节作「辨证要点」）+ 治法与处方。本章的字数、处方数与引文计数全部由文末命令现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -530,7 +530,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3592,
+      "chars": 6963,
       "citation": "`standards/zhenjiu-xue/units.json` 第 27 章 · 18 个单元 · 8,203 汉字，9 个病证（皮肤 3、外科感染 3、肛肠 2、伤科 1），每病两节：辨证（扭伤作「辨证要点」）+ 治法与处方。字数、处方数与引文计数由文末命令现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -542,7 +542,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3483,
+      "chars": 6982,
       "citation": "`standards/zhenjiu-xue/units.json` 第 28 章 · 10 个单元 · 5,674 汉字，5 个病证（目、耳、鼻、咽、齿），每病两节：辨证分型 + 治法与处方；耳与咽的治法各含实证、虚证两张方。字数、引文与处方计数由文末命令现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -554,7 +554,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3336,
+      "chars": 6907,
       "citation": "`standards/zhenjiu-xue/units.json` 第 29 章 · 16 个单元 · 5,449 汉字，8 个病证（晕厥、虚脱、高热、抽搐、心绞痛、胆绞痛、肾绞痛、急性吐泻），每个病证固定两节：【概述】+【辨证要点】、【治法】+【处方】+【方义】+【操作】+【按语】。字数、处方与引文计数由文末命令现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -566,7 +566,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3593,
+      "chars": 6938,
       "citation": "`standards/zhenjiu-xue/units.json` 第 30 章 · 7 个单元 · 6,736 汉字，3 个二级节：30.1 实验针灸学与针灸疗效评价（2 单元）、30.2 针灸标准化与国际化（2 单元）、30.3 数字化时代的针灸传承与创新（3 单元）。字数、书名数、年份数与数字计数由文末命令现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
