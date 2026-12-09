@@ -23,7 +23,9 @@ const crypto = require('crypto');
 const ROOT = path.resolve(__dirname, '..');
 const QUIET = process.argv.includes('--quiet');
 
-const TITLE = /([\u4e00-\u9fa5]{2,3})\s*(教授|院士|研究员|主任医师|副主任医师|国医大师|名老中医)/g;
+// 姓名与职称必须同在一行：跨段落的「…再谈评估」+「名老中医的经验方」不是署名
+// （旧式 \s 会跨换行匹配，实测在 06-guanli/14 第1章产生 2 处假阳性）
+const TITLE = /([\u4e00-\u9fa5]{2,3})[ \t\u00a0]*(教授|院士|研究员|主任医师|副主任医师|国医大师|名老中医)/g;
 const TITLE_KIND = {
   教授: '有关学者', 院士: '有关学者', 研究员: '有关研究人员',
   主任医师: '有关临床医师', 副主任医师: '有关临床医师',
