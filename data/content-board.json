@@ -12,8 +12,8 @@
   "departments": 9,
   "subjects": 189,
   "hours": 11547,
-  "chaptersTarget": 2172,
-  "chaptersBuilt": 2172,
+  "chaptersTarget": 2173,
+  "chaptersBuilt": 2173,
   "chaptersPct": 100,
   "textbookSubjects": 189,
   "textbookChapters": 2454,
@@ -117,7 +117,7 @@
    "kind": "章节未建",
    "n": 0,
    "detail": [
-    "189 学科目标 2172 章，已建 2172"
+    "189 学科目标 2173 章，已建 2173"
    ],
    "fix": "按学科整科推满（内经/伤寒已满科），而不是全库平均铺开"
   },
@@ -230,8 +230,8 @@
    "slug": "05-huli",
    "title": "护理系",
    "subjects": 27,
-   "chaptersTarget": 348,
-   "chaptersBuilt": 348,
+   "chaptersTarget": 349,
+   "chaptersBuilt": 349,
    "textbookSubjects": 27,
    "hanzi": 8096797,
    "thin": 4,
@@ -292,10 +292,10 @@
   }
  ],
  "disk": {
-  "dirs": 2172,
-  "withDocs": 2172,
-  "withQuiz": 2172,
-  "withOutputs": 2172,
+  "dirs": 2173,
+  "withDocs": 2173,
+  "withQuiz": 2173,
+  "withOutputs": 2173,
   "mismatched": []
  },
  "syndromeDetail": {

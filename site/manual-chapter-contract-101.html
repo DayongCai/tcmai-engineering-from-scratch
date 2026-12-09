@@ -49,7 +49,7 @@
 <p class="no-print"><a href="manuals.html">← 全部手册</a> · <a href="manuals-pdf/chapter-contract-101.pdf">下载 PDF</a></p>
 <h1>章节契约 101</h1>
 <p class="muted">一章从脚手架到合并，六个文件各自要满足什么</p>
-<p class="doc-ver">所有已建章节（departments/**/chapters/**）的契约与本地校验 · v1.44.0 · 4ae7f58ee · 2026-12-08 · 2026.11 · 8 parts · 16 sections · 3 captured</p>
+<p class="doc-ver">所有已建章节（departments/**/chapters/**）的契约与本地校验 · v1.44.0 · be64ff4c0 · 2026-12-09 · 2026.11 · 8 parts · 16 sections · 3 captured</p>
 <h1 id="章节契约-101">章节契约 101</h1>
 <p>《门禁 101》讲的是「一道门怎么判」，这本讲<strong>人怎么交</strong>：一章从脚手架到合并，六个文件各自要满足什么，
 哪一步该跑哪条命令，红了先改哪里。</p>
@@ -159,13 +159,13 @@ quiz 6 题（pre 1 / check 3 / post 2）· 答案 …
 里面写的数字要能和正文对上、引用要能核。</p>
 <h2 id="七-本地四道门">七、本地四道门</h2>
 <h3 id="7-1-习题与产出物">7.1 习题与产出物</h3>
-<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">扫描已登记科目 189 门 / 2172 章（跳过未登记 10 门）
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">扫描已登记科目 189 门 / 2173 章（跳过未登记 10 门）
 ✅ 习题与正文同源（无脚手架残留、题型齐、解释够长、判据可在正文找到）</code></pre></div>
-<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">扫描已登记科目 189 门 / 2172 章
+<div class="codeblock"><div class="codeblock-lang">console</div><pre><code class="lang-console">扫描已登记科目 189 门 / 2173 章
 ✓ 章节 outputs 与正文同源（无脚手架残留、入口真实、声明数字与实测一致、引用可核）</code></pre></div>
 <p>这两道是秒级的，改完正文、quiz、exercises、outputs 都可以先跑它们。</p>
 <h3 id="7-2-章节代码门">7.2 章节代码门</h3>
-<div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node tests/test_chapter_code.js    # 2172 章逐章跑 main.js + node --test，本机约 11–13 分钟</code></pre></div>
+<div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node tests/test_chapter_code.js    # 2173 章逐章跑 main.js + node --test，本机约 11–13 分钟</code></pre></div>
 <p>它红的时候，<strong>先判断是哪一类</strong>：</p>
 <div class="table-wrap"><table><thead><tr><th>现象</th><th>正确动作</th></tr></thead><tbody><tr><td>只有体量/结构数字不对</td><td><code>npm run repin:chapters</code>，复核 diff</td></tr><tr><td>报「非体量数字断言 → 需人工」</td><td>才是内容问题，看那一条断言在说什么</td></tr><tr><td>一条 test 里连续几条都差</td><td>repin 会转最多 5 圈逐条修；仍不绿就是内容</td></tr><tr><td>整章报 <code>xxx is not a function</code></td><td>契约错配（test 与 main.js 不是一套），别急着改正文</td></tr></tbody></table></div>
 <p>最后一条是真事：25/26 两门实践课的 <code>main.test.js</code> 来自「教材单元层」模板，

@@ -6,10 +6,10 @@
 | 指标 | 值 |
 |---|---|
 | 课程（有 course.yaml） | 189 |
-| 章 | 2172 |
+| 章 | 2173 |
 | 成片齐（rendered） | **2169** |
 | 部分（partial） | 0 |
-| 无（missing） | 3 |
+| 无（missing） | 4 |
 | 实测时长合计 | 253:58（254.0 小时） |
 | 成片字节合计 | 22.78 GB |
 
@@ -107,7 +107,7 @@
 | 中医养生学 `05-huli/05-zhongyi-yangsheng-xue` | 05-huli | 3 | 8 | 8 | 0 | 0 | 0:08 | 9 MB |
 | 中医心理学 `05-huli/06-zhongyi-xinli-xue` | 05-huli | 4 | 8 | 8 | 0 | 0 | 0:08 | 9 MB |
 | 内科护理学 `05-huli/07-neike-huli-xue` | 05-huli | 5 | 14 | 14 | 0 | 0 | 0:15 | 17 MB |
-| 外科护理学 `05-huli/08-waike-huli-xue` | 05-huli | 5 | 13 | 13 | 0 | 0 | 0:13 | 15 MB |
+| 外科护理学 `05-huli/08-waike-huli-xue` | 05-huli | 5 | 14 | 13 | 0 | 1 | 0:13 | 15 MB |
 | 妇产科护理学 `05-huli/09-fuchanke-huli-xue` | 05-huli | 6 | 16 | 16 | 0 | 0 | 0:16 | 18 MB |
 | 儿科护理学 `05-huli/10-erke-huli-xue` | 05-huli | 6 | 15 | 15 | 0 | 0 | 0:15 | 17 MB |
 | 社区护理学 `05-huli/11-shequ-huli-xue` | 05-huli | 6 | 8 | 8 | 0 | 0 | 0:08 | 9 MB |

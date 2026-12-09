@@ -2,7 +2,7 @@
 
 > 本章节由 `scripts/build_outputs_index.js` **生成**，请勿手改；重跑脚本同步。
 
-> **4344** 件产出物 · 覆盖 **2172** 个章节 · prompt 2172 · skill 2172
+> **4346** 件产出物 · 覆盖 **2173** 个章节 · prompt 2173 · skill 2173
 
 ## 这是什么
 
@@ -111,7 +111,7 @@
 | 🩺 护理系 | 中医养生学 | 8 | 16 |
 | 🩺 护理系 | 中医心理学 | 8 | 16 |
 | 🩺 护理系 | 内科护理学 | 14 | 30 |
-| 🩺 护理系 | 外科护理学 | 13 | 30 |
+| 🩺 护理系 | 外科护理学 | 14 | 32 |
 | 🩺 护理系 | 妇产科护理学 | 16 | 36 |
 | 🩺 护理系 | 儿科护理学 | 15 | 34 |
 | 🩺 护理系 | 社区护理学 | 8 | 18 |
@@ -9970,7 +9970,7 @@
 
 ### 外科护理学
 
-> Clinic · 第 5 学期 · 已产出 13 章
+> Clinic · 第 5 学期 · 已产出 14 章
 
 #### 第 1 章 · 外科护理的分界线，划在"谁作决定"而不是"谁做的事多"
 
@@ -9978,8 +9978,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" · 提示词 | — | 779 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
-| skill | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多"——按「三个不一样：对象、时点、责任 → 四种工作模式，各自最容易丢什么 → 围手术期链条上的四个交接点 → 两个不允许"凭印象"的环节」走一遍本章判据 | 676 | [`skill-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/skill-gaishu-moshi.md) |
+| prompt | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" · 提示词 | — | 802 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
+| skill | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多"——按「三个不一样：对象、时点、责任 → 四种工作模式，各自最容易丢什么 → 围手术期链条上的四个交接点 → 两个不允许"凭印象"的环节」走一遍本章判据 | 695 | [`skill-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/skill-gaishu-moshi.md) |
 | prompt | 妇产科护理的分界不在病种，而在一次照护里有两个人 · 提示词 | — | 920 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/09-fuchanke-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
 | skill | 妇产科护理的分界不在病种，而在一次照护里有两个人 | 妇产科护理的分界不在病种，而在一次照护里有两个人——按「两个当事人：这条线决定了后面所有动作 → 四个场景，四套判据 → 责任边界：护理回答"观察到什么" → 什么时候必须上报，什么时候必须转诊」走一遍本章判据 | 810 | [`skill-gaishu-moshi.md`](../departments/05-huli/09-fuchanke-huli-xue/chapters/01-gaishu-moshi/outputs/skill-gaishu-moshi.md) |
 | prompt | 儿童不替自己说话，每条观察都要能被第二个人复核 · 提示词 | — | 745 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/10-erke-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
@@ -9991,8 +9991,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 围手术期不是三段流程，而是一条"基线—偏离—复核"的链 · 提示词 | — | 703 | [`prompt-02-weishoushu-jichu.md`](../departments/05-huli/08-waike-huli-xue/chapters/02-weishoushu-jichu/outputs/prompt-02-weishoushu-jichu.md) |
-| skill | 围手术期不是三段流程，而是一条"基线—偏离—复核"的链 | 围手术期不是三段流程，而是一条"基线—偏离—复核"的链——按「分期的意义：不是时间刻度，是责任刻度 → 术前：评估项与准备项要分开记 → 术中：病房护士要知道的四件事 → 术后：体位、活动与"下床三步"」走一遍本章判据 | 604 | [`skill-weishoushu-jichu.md`](../departments/05-huli/08-waike-huli-xue/chapters/02-weishoushu-jichu/outputs/skill-weishoushu-jichu.md) |
+| prompt | 围手术期不是三段流程，而是一条"基线—偏离—复核"的链 · 提示词 | — | 724 | [`prompt-02-weishoushu-jichu.md`](../departments/05-huli/08-waike-huli-xue/chapters/02-weishoushu-jichu/outputs/prompt-02-weishoushu-jichu.md) |
+| skill | 围手术期不是三段流程，而是一条"基线—偏离—复核"的链 | 围手术期不是三段流程，而是一条"基线—偏离—复核"的链——按「分期的意义：不是时间刻度，是责任刻度 → 术前：评估项与准备项要分开记 → 术中：病房护士要知道的四件事 → 术后：体位、活动与"下床三步"」走一遍本章判据 | 621 | [`skill-weishoushu-jichu.md`](../departments/05-huli/08-waike-huli-xue/chapters/02-weishoushu-jichu/outputs/skill-weishoushu-jichu.md) |
 
 #### 第 3 章 · 记录的用处不在证明做过，而在让别人能重做一遍
 
@@ -10000,8 +10000,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 记录的用处不在证明做过，而在让别人能重做一遍 · 提示词 | — | 785 | [`prompt-03-pinggu-jishu.md`](../departments/05-huli/08-waike-huli-xue/chapters/03-pinggu-jishu/outputs/prompt-03-pinggu-jishu.md) |
-| skill | 记录的用处不在证明做过，而在让别人能重做一遍 | 记录的用处不在证明做过，而在让别人能重做一遍——按「评估的四维与三源：先把信息的成色分清 → 疼痛与舒适：把"难受"拆成可记录的四项 → 体位、转运、换药：三个动作，各自的时限与停止条件 → 切口与引流：五个观察项与脱出后的顺序」走一遍本章判据 | 687 | [`skill-pinggu-jishu.md`](../departments/05-huli/08-waike-huli-xue/chapters/03-pinggu-jishu/outputs/skill-pinggu-jishu.md) |
+| prompt | 记录的用处不在证明做过，而在让别人能重做一遍 · 提示词 | — | 808 | [`prompt-03-pinggu-jishu.md`](../departments/05-huli/08-waike-huli-xue/chapters/03-pinggu-jishu/outputs/prompt-03-pinggu-jishu.md) |
+| skill | 记录的用处不在证明做过，而在让别人能重做一遍 | 记录的用处不在证明做过，而在让别人能重做一遍——按「评估的四维与三源：先把信息的成色分清 → 疼痛与舒适：把"难受"拆成可记录的四项 → 体位、转运、换药：三个动作，各自的时限与停止条件 → 切口与引流：五个观察项与脱出后的顺序」走一遍本章判据 | 706 | [`skill-pinggu-jishu.md`](../departments/05-huli/08-waike-huli-xue/chapters/03-pinggu-jishu/outputs/skill-pinggu-jishu.md) |
 
 #### 第 4 章 · 防控的分水岭不在消毒的浓度，在"这条通路是谁在什么条件下打开的"
 
@@ -10009,8 +10009,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 防控的分水岭不在消毒的浓度，在"这条通路是谁在什么条件下打开的" · 提示词 | — | 785 | [`prompt-04-ganran-yeti.md`](../departments/05-huli/08-waike-huli-xue/chapters/04-ganran-yeti/outputs/prompt-04-ganran-yeti.md) |
-| skill | 防控的分水岭不在消毒的浓度，在"这条通路是谁在什么条件下打开的" | 防控的分水岭不在消毒的浓度，在"这条通路是谁在什么条件下打开的"——按「无菌的三条边界：谁的边界谁守 → 隔离与防护：按传播途径选，不按病名选 → 液体：出入量的四个字段与三步判断 → 管路：四件事与一条失效链」走一遍本章判据 | 676 | [`skill-ganran-yeti.md`](../departments/05-huli/08-waike-huli-xue/chapters/04-ganran-yeti/outputs/skill-ganran-yeti.md) |
+| prompt | 防控的分水岭不在消毒的浓度，在"这条通路是谁在什么条件下打开的" · 提示词 | — | 808 | [`prompt-04-ganran-yeti.md`](../departments/05-huli/08-waike-huli-xue/chapters/04-ganran-yeti/outputs/prompt-04-ganran-yeti.md) |
+| skill | 防控的分水岭不在消毒的浓度，在"这条通路是谁在什么条件下打开的" | 防控的分水岭不在消毒的浓度，在"这条通路是谁在什么条件下打开的"——按「无菌的三条边界：谁的边界谁守 → 隔离与防护：按传播途径选，不按病名选 → 液体：出入量的四个字段与三步判断 → 管路：四件事与一条失效链」走一遍本章判据 | 695 | [`skill-ganran-yeti.md`](../departments/05-huli/08-waike-huli-xue/chapters/04-ganran-yeti/outputs/skill-ganran-yeti.md) |
 
 #### 第 5 章 · 并发症不是"出事了才处理"，是四个每天都在发生的漏项
 
@@ -10018,8 +10018,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 并发症不是"出事了才处理"，是四个每天都在发生的漏项 · 提示词 | — | 736 | [`prompt-05-bingfazheng.md`](../departments/05-huli/08-waike-huli-xue/chapters/05-bingfazheng/outputs/prompt-05-bingfazheng.md) |
-| skill | 并发症不是"出事了才处理"，是四个每天都在发生的漏项 | 并发症不是"出事了才处理"，是四个每天都在发生的漏项——按「切口：三级观察，从敷料看到全身 → 呼吸：不是"多咳嗽"，而是"咳得动" → 血栓：风险识别与"预防漏项"这条失效链 → 压力性损伤：把"翻身"变成可核对的记录」走一遍本章判据 | 633 | [`skill-bingfazheng.md`](../departments/05-huli/08-waike-huli-xue/chapters/05-bingfazheng/outputs/skill-bingfazheng.md) |
+| prompt | 并发症不是"出事了才处理"，是四个每天都在发生的漏项 · 提示词 | — | 757 | [`prompt-05-bingfazheng.md`](../departments/05-huli/08-waike-huli-xue/chapters/05-bingfazheng/outputs/prompt-05-bingfazheng.md) |
+| skill | 并发症不是"出事了才处理"，是四个每天都在发生的漏项 | 并发症不是"出事了才处理"，是四个每天都在发生的漏项——按「切口：三级观察，从敷料看到全身 → 呼吸：不是"多咳嗽"，而是"咳得动" → 血栓：风险识别与"预防漏项"这条失效链 → 压力性损伤：把"翻身"变成可核对的记录」走一遍本章判据 | 650 | [`skill-bingfazheng.md`](../departments/05-huli/08-waike-huli-xue/chapters/05-bingfazheng/outputs/skill-bingfazheng.md) |
 
 #### 第 6 章 · 腹部术后的第一判断不是疼不疼，而是"通没通"
 
@@ -10027,8 +10027,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 腹部术后的第一判断不是疼不疼，而是"通没通" · 提示词 | — | 776 | [`prompt-06-puwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/06-puwai/outputs/prompt-06-puwai.md) |
-| skill | 腹部术后的第一判断不是疼不疼，而是"通没通" | 腹部术后的第一判断不是疼不疼，而是"通没通"——按「腹部四问：通、痛、胀、热 → 腹腔引流：量与性状怎么读 → 肝胆胰：黄疸与营养是两个慢变量 → 甲状腺与乳腺：两个"摸不到"的并发症」走一遍本章判据 | 671 | [`skill-puwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/06-puwai/outputs/skill-puwai.md) |
+| prompt | 腹部术后的第一判断不是疼不疼，而是"通没通" · 提示词 | — | 797 | [`prompt-06-puwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/06-puwai/outputs/prompt-06-puwai.md) |
+| skill | 腹部术后的第一判断不是疼不疼，而是"通没通" | 腹部术后的第一判断不是疼不疼，而是"通没通"——按「腹部四问：通、痛、胀、热 → 腹腔引流：量与性状怎么读 → 肝胆胰：黄疸与营养是两个慢变量 → 甲状腺与乳腺：两个"摸不到"的并发症」走一遍本章判据 | 688 | [`skill-puwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/06-puwai/outputs/skill-puwai.md) |
 
 #### 第 7 章 · 神经外科的观察窗只有几分钟，记录必须能被下一个人接着读
 
@@ -10036,8 +10036,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 神经外科的观察窗只有几分钟，记录必须能被下一个人接着读 · 提示词 | — | 727 | [`prompt-07-shenwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/07-shenwai/outputs/prompt-07-shenwai.md) |
-| skill | 神经外科的观察窗只有几分钟，记录必须能被下一个人接着读 | 神经外科的观察窗只有几分钟，记录必须能被下一个人接着读——按「意识：三档描述，加一句"叫得应不应" → 瞳孔：五个字段，一样都不能省 → 颅内压增高：三类信号与三条体位规则 → 体位、活动与康复衔接：一条"从床到走"的阶梯」走一遍本章判据 | 619 | [`skill-shenwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/07-shenwai/outputs/skill-shenwai.md) |
+| prompt | 神经外科的观察窗只有几分钟，记录必须能被下一个人接着读 · 提示词 | — | 749 | [`prompt-07-shenwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/07-shenwai/outputs/prompt-07-shenwai.md) |
+| skill | 神经外科的观察窗只有几分钟，记录必须能被下一个人接着读 | 神经外科的观察窗只有几分钟，记录必须能被下一个人接着读——按「意识：三档描述，加一句"叫得应不应" → 瞳孔：五个字段，一样都不能省 → 颅内压增高：三类信号与三条体位规则 → 体位、活动与康复衔接：一条"从床到走"的阶梯」走一遍本章判据 | 637 | [`skill-shenwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/07-shenwai/outputs/skill-shenwai.md) |
 
 #### 第 8 章 · 胸科术后，呼吸与循环不是两个系统，而是一件事的两面
 
@@ -10045,8 +10045,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 胸科术后，呼吸与循环不是两个系统，而是一件事的两面 · 提示词 | — | 766 | [`prompt-08-xiongwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/08-xiongwai/outputs/prompt-08-xiongwai.md) |
-| skill | 胸科术后，呼吸与循环不是两个系统，而是一件事的两面 | 胸科术后，呼吸与循环不是两个系统，而是一件事的两面——按「呼吸：看"做功"，不只看"次数" → 循环：五个观察项，重点在"互相解释" → 胸腔引流：先看波动，再看量 → 疼痛与活动：胸科的疼痛是呼吸的敌人」走一遍本章判据 | 661 | [`skill-xiongwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/08-xiongwai/outputs/skill-xiongwai.md) |
+| prompt | 胸科术后，呼吸与循环不是两个系统，而是一件事的两面 · 提示词 | — | 788 | [`prompt-08-xiongwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/08-xiongwai/outputs/prompt-08-xiongwai.md) |
+| skill | 胸科术后，呼吸与循环不是两个系统，而是一件事的两面 | 胸科术后，呼吸与循环不是两个系统，而是一件事的两面——按「呼吸：看"做功"，不只看"次数" → 循环：五个观察项，重点在"互相解释" → 胸腔引流：先看波动，再看量 → 疼痛与活动：胸科的疼痛是呼吸的敌人」走一遍本章判据 | 679 | [`skill-xiongwai.md`](../departments/05-huli/08-waike-huli-xue/chapters/08-xiongwai/outputs/skill-xiongwai.md) |
 
 #### 第 9 章 · 泌尿外科的护理主线，是让"出得来"这件事可被计量
 
@@ -10054,8 +10054,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 泌尿外科的护理主线，是让"出得来"这件事可被计量 · 提示词 | — | 686 | [`prompt-09-miniao.md`](../departments/05-huli/08-waike-huli-xue/chapters/09-miniao/outputs/prompt-09-miniao.md) |
-| skill | 泌尿外科的护理主线，是让"出得来"这件事可被计量 | 泌尿外科的护理主线，是让"出得来"这件事可被计量——按「排尿功能：四项观察与计量的三条纪律 → 造口：三件事，皮肤是长期战场 → 引流管与尿液性状：两根管，两套读法 → 感染：三个入口与一条共同的边界」走一遍本章判据 | 580 | [`skill-miniao.md`](../departments/05-huli/08-waike-huli-xue/chapters/09-miniao/outputs/skill-miniao.md) |
+| prompt | 泌尿外科的护理主线，是让"出得来"这件事可被计量 · 提示词 | — | 708 | [`prompt-09-miniao.md`](../departments/05-huli/08-waike-huli-xue/chapters/09-miniao/outputs/prompt-09-miniao.md) |
+| skill | 泌尿外科的护理主线，是让"出得来"这件事可被计量 | 泌尿外科的护理主线，是让"出得来"这件事可被计量——按「排尿功能：四项观察与计量的三条纪律 → 造口：三件事，皮肤是长期战场 → 引流管与尿液性状：两根管，两套读法 → 感染：三个入口与一条共同的边界」走一遍本章判据 | 598 | [`skill-miniao.md`](../departments/05-huli/08-waike-huli-xue/chapters/09-miniao/outputs/skill-miniao.md) |
 
 #### 第 10 章 · 骨科的两难写在同一个动作里：不动会僵，动早了会移位
 
@@ -10063,8 +10063,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨科的两难写在同一个动作里：不动会僵，动早了会移位 · 提示词 | — | 785 | [`prompt-10-guke.md`](../departments/05-huli/08-waike-huli-xue/chapters/10-guke/outputs/prompt-10-guke.md) |
-| skill | 骨科的两难写在同一个动作里：不动会僵，动早了会移位 | 骨科的两难写在同一个动作里：不动会僵，动早了会移位——按「术后观察：出血与肿胀要看三个位置 → 牵引与外固定：五个观察点，缺一不可 → 神经血管功能：五项观察，与健侧比 → 体位、下床与安全：把"能不能动"拆成阶梯」走一遍本章判据 | 675 | [`skill-guke.md`](../departments/05-huli/08-waike-huli-xue/chapters/10-guke/outputs/skill-guke.md) |
+| prompt | 骨科的两难写在同一个动作里：不动会僵，动早了会移位 · 提示词 | — | 807 | [`prompt-10-guke.md`](../departments/05-huli/08-waike-huli-xue/chapters/10-guke/outputs/prompt-10-guke.md) |
+| skill | 骨科的两难写在同一个动作里：不动会僵，动早了会移位 | 骨科的两难写在同一个动作里：不动会僵，动早了会移位——按「术后观察：出血与肿胀要看三个位置 → 牵引与外固定：五个观察点，缺一不可 → 神经血管功能：五项观察，与健侧比 → 体位、下床与安全：把"能不能动"拆成阶梯」走一遍本章判据 | 693 | [`skill-guke.md`](../departments/05-huli/08-waike-huli-xue/chapters/10-guke/outputs/skill-guke.md) |
 
 #### 第 11 章 · 血管与烧伤共用一个判据：这块组织还有没有血供
 
@@ -10072,8 +10072,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 血管与烧伤共用一个判据：这块组织还有没有血供 · 提示词 | — | 713 | [`prompt-11-xueguan-shaoshang.md`](../departments/05-huli/08-waike-huli-xue/chapters/11-xueguan-shaoshang/outputs/prompt-11-xueguan-shaoshang.md) |
-| skill | 血管与烧伤共用一个判据：这块组织还有没有血供 | 血管与烧伤共用一个判据：这块组织还有没有血供——按「肢体循环：六项观察与"对照法" → 烧伤：先描述，再判断；判断有边界 → 创面与皮瓣：四项观察，一个顺序 → 液体与营养：两个慢变量，两条记录线」走一遍本章判据 | 619 | [`skill-xueguan-shaoshang.md`](../departments/05-huli/08-waike-huli-xue/chapters/11-xueguan-shaoshang/outputs/skill-xueguan-shaoshang.md) |
+| prompt | 血管与烧伤共用一个判据：这块组织还有没有血供 · 提示词 | — | 735 | [`prompt-11-xueguan-shaoshang.md`](../departments/05-huli/08-waike-huli-xue/chapters/11-xueguan-shaoshang/outputs/prompt-11-xueguan-shaoshang.md) |
+| skill | 血管与烧伤共用一个判据：这块组织还有没有血供 | 血管与烧伤共用一个判据：这块组织还有没有血供——按「肢体循环：六项观察与"对照法" → 烧伤：先描述，再判断；判断有边界 → 创面与皮瓣：四项观察，一个顺序 → 液体与营养：两个慢变量，两条记录线」走一遍本章判据 | 637 | [`skill-xueguan-shaoshang.md`](../departments/05-huli/08-waike-huli-xue/chapters/11-xueguan-shaoshang/outputs/skill-xueguan-shaoshang.md) |
 
 #### 第 12 章 · 手术室的安全靠三个时点，复苏期的安全靠每一次比较
 
@@ -10081,8 +10081,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手术室的安全靠三个时点，复苏期的安全靠每一次比较 · 提示词 | — | 782 | [`prompt-12-shoushushi-mazui.md`](../departments/05-huli/08-waike-huli-xue/chapters/12-shoushushi-mazui/outputs/prompt-12-shoushushi-mazui.md) |
-| skill | 手术室的安全靠三个时点，复苏期的安全靠每一次比较 | 手术室的安全靠三个时点，复苏期的安全靠每一次比较——按「三条责任线：谁负责什么，先划清 → 核查：三个时点，各问不同的问题 → 无菌区、器械与标本：三件"不能靠记忆"的事 → 复苏期：四条线，每次都比」走一遍本章判据 | 685 | [`skill-shoushushi-mazui.md`](../departments/05-huli/08-waike-huli-xue/chapters/12-shoushushi-mazui/outputs/skill-shoushushi-mazui.md) |
+| prompt | 手术室的安全靠三个时点，复苏期的安全靠每一次比较 · 提示词 | — | 807 | [`prompt-12-shoushushi-mazui.md`](../departments/05-huli/08-waike-huli-xue/chapters/12-shoushushi-mazui/outputs/prompt-12-shoushushi-mazui.md) |
+| skill | 手术室的安全靠三个时点，复苏期的安全靠每一次比较 | 手术室的安全靠三个时点，复苏期的安全靠每一次比较——按「三条责任线：谁负责什么，先划清 → 核查：三个时点，各问不同的问题 → 无菌区、器械与标本：三件"不能靠记忆"的事 → 复苏期：四条线，每次都比」走一遍本章判据 | 706 | [`skill-shoushushi-mazui.md`](../departments/05-huli/08-waike-huli-xue/chapters/12-shoushushi-mazui/outputs/skill-shoushushi-mazui.md) |
 
 #### 第 13 章 · 质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险
 
@@ -10090,8 +10090,17 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险 · 提示词 | — | 759 | [`prompt-13-zhiliang-pingtai.md`](../departments/05-huli/08-waike-huli-xue/chapters/13-zhiliang-pingtai/outputs/prompt-13-zhiliang-pingtai.md) |
-| skill | 质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险 | 质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险——按「质量评价的四维与口径的三要素 → 不良事件：报告要素与非惩罚原则 → 分析与改进：把"人"换成"条件" → 知识组织与平台：术语、编码、脱敏、人工复核」走一遍本章判据 | 657 | [`skill-zhiliang-pingtai.md`](../departments/05-huli/08-waike-huli-xue/chapters/13-zhiliang-pingtai/outputs/skill-zhiliang-pingtai.md) |
+| prompt | 质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险 · 提示词 | — | 784 | [`prompt-13-zhiliang-pingtai.md`](../departments/05-huli/08-waike-huli-xue/chapters/13-zhiliang-pingtai/outputs/prompt-13-zhiliang-pingtai.md) |
+| skill | 质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险 | 质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险——按「质量评价的四维与口径的三要素 → 不良事件：报告要素与非惩罚原则 → 分析与改进：把"人"换成"条件" → 知识组织与平台：术语、编码、脱敏、人工复核」走一遍本章判据 | 678 | [`skill-zhiliang-pingtai.md`](../departments/05-huli/08-waike-huli-xue/chapters/13-zhiliang-pingtai/outputs/skill-zhiliang-pingtai.md) |
+
+#### 第 14 章 · 技术的对错不在动作漂亮，在边界守没守住
+
+`08-waike-huli-xue/chapters/14-jishu-anquan/`
+
+| 类型 | 标题 | 说明 | 字数 | 文件 |
+| --- | --- | --- | :-: | --- |
+| prompt | 技术的对错不在动作漂亮，在边界守没守住 · 提示词 | — | 910 | [`prompt-14-jishu-anquan.md`](../departments/05-huli/08-waike-huli-xue/chapters/14-jishu-anquan/outputs/prompt-14-jishu-anquan.md) |
+| skill | 技术的对错不在动作漂亮，在边界守没守住 | 技术的对错不在动作漂亮，在边界守没守住——按「无菌技术：三分法与一条边界 → 五项常用技术：各自的停止条件 → 安全四件事：身份、跌倒、压疮、管路 → 转运与交接：技术最容易断的地方」走一遍本章判据 | 801 | [`skill-jishu-anquan.md`](../departments/05-huli/08-waike-huli-xue/chapters/14-jishu-anquan/outputs/skill-jishu-anquan.md) |
 
 ### 妇产科护理学
 
@@ -10103,8 +10112,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" · 提示词 | — | 779 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
-| skill | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多"——按「三个不一样：对象、时点、责任 → 四种工作模式，各自最容易丢什么 → 围手术期链条上的四个交接点 → 两个不允许"凭印象"的环节」走一遍本章判据 | 676 | [`skill-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/skill-gaishu-moshi.md) |
+| prompt | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" · 提示词 | — | 802 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
+| skill | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多"——按「三个不一样：对象、时点、责任 → 四种工作模式，各自最容易丢什么 → 围手术期链条上的四个交接点 → 两个不允许"凭印象"的环节」走一遍本章判据 | 695 | [`skill-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/skill-gaishu-moshi.md) |
 | prompt | 妇产科护理的分界不在病种，而在一次照护里有两个人 · 提示词 | — | 920 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/09-fuchanke-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
 | skill | 妇产科护理的分界不在病种，而在一次照护里有两个人 | 妇产科护理的分界不在病种，而在一次照护里有两个人——按「两个当事人：这条线决定了后面所有动作 → 四个场景，四套判据 → 责任边界：护理回答"观察到什么" → 什么时候必须上报，什么时候必须转诊」走一遍本章判据 | 810 | [`skill-gaishu-moshi.md`](../departments/05-huli/09-fuchanke-huli-xue/chapters/01-gaishu-moshi/outputs/skill-gaishu-moshi.md) |
 | prompt | 儿童不替自己说话，每条观察都要能被第二个人复核 · 提示词 | — | 745 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/10-erke-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
@@ -10255,8 +10264,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" · 提示词 | — | 779 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
-| skill | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多"——按「三个不一样：对象、时点、责任 → 四种工作模式，各自最容易丢什么 → 围手术期链条上的四个交接点 → 两个不允许"凭印象"的环节」走一遍本章判据 | 676 | [`skill-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/skill-gaishu-moshi.md) |
+| prompt | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" · 提示词 | — | 802 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
+| skill | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多" | 外科护理的分界线，划在"谁作决定"而不是"谁做的事多"——按「三个不一样：对象、时点、责任 → 四种工作模式，各自最容易丢什么 → 围手术期链条上的四个交接点 → 两个不允许"凭印象"的环节」走一遍本章判据 | 695 | [`skill-gaishu-moshi.md`](../departments/05-huli/08-waike-huli-xue/chapters/01-gaishu-moshi/outputs/skill-gaishu-moshi.md) |
 | prompt | 妇产科护理的分界不在病种，而在一次照护里有两个人 · 提示词 | — | 920 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/09-fuchanke-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |
 | skill | 妇产科护理的分界不在病种，而在一次照护里有两个人 | 妇产科护理的分界不在病种，而在一次照护里有两个人——按「两个当事人：这条线决定了后面所有动作 → 四个场景，四套判据 → 责任边界：护理回答"观察到什么" → 什么时候必须上报，什么时候必须转诊」走一遍本章判据 | 810 | [`skill-gaishu-moshi.md`](../departments/05-huli/09-fuchanke-huli-xue/chapters/01-gaishu-moshi/outputs/skill-gaishu-moshi.md) |
 | prompt | 儿童不替自己说话，每条观察都要能被第二个人复核 · 提示词 | — | 745 | [`prompt-01-gaishu-moshi.md`](../departments/05-huli/10-erke-huli-xue/chapters/01-gaishu-moshi/outputs/prompt-01-gaishu-moshi.md) |

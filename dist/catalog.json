@@ -107,11 +107,11 @@
   "counts": {
     "departments": 9,
     "subjects": 189,
-    "chapters": 2172,
+    "chapters": 2173,
     "hours": 11547,
     "semesters": 10,
     "stages": 5,
-    "chaptersBuilt": 2172,
+    "chaptersBuilt": 2173,
     "subjectsDone": 189,
     "subjectsWip": 0,
     "subjectsPlanned": 0,
@@ -669,7 +669,7 @@
       "stageTitle": "长",
       "years": "大三",
       "hours": 1593,
-      "chapters": 296,
+      "chapters": 297,
       "subjects": [
         {
           "slug": "08-jingui-yaolue",
@@ -10360,7 +10360,7 @@
       "focus": "中医护理特色技术 + 现代护理全科能力",
       "path": "departments/05-huli",
       "hours": 1494,
-      "chapters": 348,
+      "chapters": 349,
       "subjects": [
         {
           "n": 1,
@@ -10627,8 +10627,8 @@
           "semester": 5,
           "stage": "zhang",
           "hours": 72,
-          "chaptersTarget": 13,
-          "chaptersBuilt": 13,
+          "chaptersTarget": 14,
+          "chaptersBuilt": 14,
           "pct": 100,
           "status": "done",
           "glyph": "✅",

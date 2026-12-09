@@ -105,3 +105,8 @@ chapters:
     video: rendered
     estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 1.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+
+  - slug: 14-jishu-anquan
+    title: 技术的对错不在动作漂亮，在边界守没守住
+    video: planned
+    segments: 0

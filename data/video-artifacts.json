@@ -4,10 +4,10 @@
   "note": "成片实物台账：rendered 必须有 mp4（ffprobe 实测时长）+ 字幕 + 帧 + 配音 + 分镜。无生成时间戳，避免每日自报漂移。",
   "totals": {
     "courses": 189,
-    "chapters": 2172,
+    "chapters": 2173,
     "rendered": 2169,
     "partial": 0,
-    "missing": 3,
+    "missing": 4,
     "durationSec": 914250.77,
     "bytes": 24454816610
   },
@@ -15043,10 +15043,10 @@
       "title": "外科护理学",
       "dept": "05-huli",
       "semester": 5,
-      "chapters": 13,
+      "chapters": 14,
       "rendered": 13,
       "partial": 0,
-      "missing": 0,
+      "missing": 1,
       "durationSec": 785.86,
       "bytes": 15374550,
       "items": [
@@ -15231,6 +15231,12 @@
           "durationSec": 61.52,
           "bytes": 1203814,
           "status": "rendered"
+        },
+        {
+          "slug": "14-jishu-anquan",
+          "title": "技术的对错不在动作漂亮，在边界守没守住",
+          "claimed": "planned",
+          "status": "missing"
         }
       ]
     },

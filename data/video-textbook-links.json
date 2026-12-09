@@ -25636,7 +25636,7 @@
    "semester": 5,
    "videoStatus": "platform",
    "lectures": 13,
-   "teachingChapters": 13,
+   "teachingChapters": 14,
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
@@ -25649,10 +25649,7 @@
      "durationSec": 61,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 1,
-      "title": "外科护理的分界线，划在\"谁作决定\"而不是\"谁做的事多\""
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 1,
@@ -25670,10 +25667,7 @@
      "durationSec": 60,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 2,
-      "title": "围手术期不是三段流程，而是一条\"基线—偏离—复核\"的链"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 1,
@@ -25691,10 +25685,7 @@
      "durationSec": 63,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 3,
-      "title": "记录的用处不在证明做过，而在让别人能重做一遍"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 3,
@@ -25712,10 +25703,7 @@
      "durationSec": 62,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 4,
-      "title": "防控的分水岭不在消毒的浓度，在\"这条通路是谁在什么条件下打开的\""
-     },
+     "teaching": null,
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -25727,10 +25715,7 @@
      "durationSec": 62,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 5,
-      "title": "并发症不是\"出事了才处理\"，是四个每天都在发生的漏项"
-     },
+     "teaching": null,
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -25742,10 +25727,7 @@
      "durationSec": 58,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 6,
-      "title": "腹部术后的第一判断不是疼不疼，而是\"通没通\""
-     },
+     "teaching": null,
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -25757,10 +25739,7 @@
      "durationSec": 59,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 7,
-      "title": "神经外科的观察窗只有几分钟，记录必须能被下一个人接着读"
-     },
+     "teaching": null,
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -25772,10 +25751,7 @@
      "durationSec": 59,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 8,
-      "title": "胸科术后，呼吸与循环不是两个系统，而是一件事的两面"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 5,
@@ -25793,10 +25769,7 @@
      "durationSec": 59,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 9,
-      "title": "泌尿外科的护理主线，是让\"出得来\"这件事可被计量"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 12,
@@ -25814,10 +25787,7 @@
      "durationSec": 58,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 10,
-      "title": "骨科的两难写在同一个动作里：不动会僵，动早了会移位"
-     },
+     "teaching": null,
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -25829,10 +25799,7 @@
      "durationSec": 61,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 11,
-      "title": "血管与烧伤共用一个判据：这块组织还有没有血供"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 13,
@@ -25850,10 +25817,7 @@
      "durationSec": 62,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 12,
-      "title": "手术室的安全靠三个时点，复苏期的安全靠每一次比较"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 1,
@@ -25871,10 +25835,7 @@
      "durationSec": 61,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 13,
-      "title": "质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 1,

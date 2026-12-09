@@ -181,6 +181,18 @@
       "sourceType": "standards-chapter-map",
       "stdMap": "waike-huli",
       "headerDrops": []
+    },
+    {
+      "chapter": "14-jishu-anquan",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 2885,
+      "citation": "教材·第5章（外科常用护理技术与安全）",
+      "sourceType": "chapter-header",
+      "headerDrops": []
     }
   ],
   "coverage": {

@@ -2,14 +2,14 @@
   "generated": "node scripts/build_chapter_delivery_map.js",
   "why": "每一章要交什么、拿什么判，一章一行；状态只判静态可判的四件，不评价好坏。",
   "counts": {
-    "chapters": 2172,
-    "allOk": 2172,
-    "code": 2172,
-    "test": 2172,
+    "chapters": 2173,
+    "allOk": 2173,
+    "code": 2173,
+    "test": 2173,
     "testText": 1710,
-    "output": 2172,
+    "output": 2173,
     "reuse": 49,
-    "quiz": 2172,
+    "quiz": 2173,
     "strict": 38
   },
   "rows": [
@@ -48958,6 +48958,55 @@
         "code": "ok",
         "test": "ok",
         "testText": "ok",
+        "output": "ok",
+        "reuse": "none",
+        "quiz": "ok"
+      }
+    },
+    {
+      "dept": "05-huli",
+      "subject": "08-waike-huli-xue",
+      "course": "外科护理学",
+      "n": 14,
+      "slug": "jishu-anquan",
+      "title": "第 14 章 · 技术的对错不在动作漂亮，在边界守没守住",
+      "hanzi": 2885,
+      "deliver": {
+        "code": {
+          "path": "departments/05-huli/08-waike-huli-xue/chapters/14-jishu-anquan/code/main.js",
+          "chars": 5628,
+          "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
+        },
+        "test": {
+          "path": "departments/05-huli/08-waike-huli-xue/chapters/14-jishu-anquan/code/main.test.js",
+          "cases": 8,
+          "gate": "node --test departments/05-huli/08-waike-huli-xue/chapters/14-jishu-anquan/code/main.test.js"
+        },
+        "testText": {
+          "sharedTerms": 0,
+          "sharedNumbers": 0,
+          "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
+        },
+        "output": {
+          "path": "departments/05-huli/08-waike-huli-xue/chapters/14-jishu-anquan/outputs/",
+          "files": 2,
+          "gate": "outputs/ 至少一件非空"
+        },
+        "reuse": {
+          "refs": 0,
+          "by": [],
+          "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
+        },
+        "quiz": {
+          "path": "departments/05-huli/08-waike-huli-xue/chapters/14-jishu-anquan/quiz.json",
+          "items": 6,
+          "gate": "quiz ≥5 题 + stage 覆盖 + 4 选项 + 接地（check_chapter_exercises）"
+        }
+      },
+      "status": {
+        "code": "ok",
+        "test": "ok",
+        "testText": "weak",
         "output": "ok",
         "reuse": "none",
         "quiz": "ok"
