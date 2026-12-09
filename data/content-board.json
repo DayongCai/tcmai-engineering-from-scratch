@@ -17,8 +17,8 @@
   "chaptersPct": 100,
   "textbookSubjects": 189,
   "textbookChapters": 2454,
-  "hanzi": 39915940,
-  "nonWs": 48863877,
+  "hanzi": 39916591,
+  "nonWs": 48864633,
   "syndromes": 97,
   "syndromeUnits": 104,
   "shanghanTiao": 398,
@@ -123,7 +123,7 @@
   },
   {
    "kind": "教材过薄",
-   "n": 30,
+   "n": 29,
    "detail": [
     "管理实习与实践 3440 字/章",
     "中药专业实践 3474 字/章",
@@ -181,8 +181,8 @@
    "chaptersTarget": 292,
    "chaptersBuilt": 292,
    "textbookSubjects": 23,
-   "hanzi": 7294174,
-   "thin": 4,
+   "hanzi": 7294825,
+   "thin": 3,
    "noBook": 0,
    "videos": 24
   },
