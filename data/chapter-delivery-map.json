@@ -6,7 +6,7 @@
     "allOk": 2173,
     "code": 2173,
     "test": 2173,
-    "testText": 1718,
+    "testText": 1719,
     "output": 2173,
     "reuse": 49,
     "quiz": 2173,
@@ -35152,7 +35152,7 @@
       "n": 10,
       "slug": "zhuanxiang-gongli",
       "title": "第 10 章 · 全书七成的带单位数值压在这一章，因为它练的是器物规格",
-      "hanzi": 5694,
+      "hanzi": 7112,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/10-zhuanxiang-gongli/code/main.js",
@@ -35201,7 +35201,7 @@
       "n": 11,
       "slug": "linchuang-yingyong",
       "title": "第 11 章 · 临床处方章的剂量最密，却一个阿拉伯数字也不用",
-      "hanzi": 4266,
+      "hanzi": 6980,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/11-linchuang-yingyong/code/main.js",
@@ -35250,7 +35250,7 @@
       "n": 12,
       "slug": "xiandai-shuzihua",
       "title": "第 12 章 · 数字化先量出角度与力，最后才轮到那个「意」",
-      "hanzi": 4292,
+      "hanzi": 6995,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/12-xiandai-shuzihua/code/main.js",
@@ -35299,7 +35299,7 @@
       "n": 1,
       "slug": "gaishu-tixi",
       "title": "第 1 章 · 推拿治疗学不是手法目录，是从辨证到疗效评定的一条链",
-      "hanzi": 7011,
+      "hanzi": 7018,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/01-gaishu-tixi/code/main.js",
@@ -35348,7 +35348,7 @@
       "n": 2,
       "slug": "zhiliao-jichu",
       "title": "第 2 章 · 处方里最虚的一格不是穴位，是刺激量",
-      "hanzi": 6841,
+      "hanzi": 6877,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/02-zhiliao-jichu/code/main.js",
@@ -35397,7 +35397,7 @@
       "n": 3,
       "slug": "jizhu-bingzheng",
       "title": "第 3 章 · 脊柱推拿的分水岭不在手法，在分型与禁忌",
-      "hanzi": 6982,
+      "hanzi": 7017,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/03-jizhu-bingzheng/code/main.js",
@@ -35446,7 +35446,7 @@
       "n": 4,
       "slug": "guguanjie-jinshang",
       "title": "第 4 章 · 关节与筋伤靠分期，不靠一次扳到位",
-      "hanzi": 6974,
+      "hanzi": 6984,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/04-guguanjie-jinshang/code/main.js",
@@ -35495,7 +35495,7 @@
       "n": 5,
       "slug": "neike-bingzheng",
       "title": "第 5 章 · 内科推拿卖的是症状缓解，不是治愈承诺",
-      "hanzi": 6968,
+      "hanzi": 6992,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/05-neike-bingzheng/code/main.js",
@@ -35544,7 +35544,7 @@
       "n": 6,
       "slug": "fuke-bingzheng",
       "title": "第 6 章 · 妇科推拿的第一道工序不是通，是排除妊娠",
-      "hanzi": 7030,
+      "hanzi": 7179,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/06-fuke-bingzheng/code/main.js",
@@ -35593,7 +35593,7 @@
       "n": 7,
       "slug": "erke-bingzheng",
       "title": "第 7 章 · 小儿的剂量按次数给，成人的时长表搬不过来",
-      "hanzi": 3089,
+      "hanzi": 7002,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/07-erke-bingzheng/code/main.js",
@@ -35642,7 +35642,7 @@
       "n": 8,
       "slug": "wuguan-qita",
       "title": "第 8 章 · 五官三病，推拿只够得到功能那一层",
-      "hanzi": 3071,
+      "hanzi": 6848,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/08-wuguan-qita/code/main.js",
@@ -35691,7 +35691,7 @@
       "n": 9,
       "slug": "yundong-kangfu",
       "title": "第 9 章 · 运动损伤的手法表只有一张，日期表有四张",
-      "hanzi": 3112,
+      "hanzi": 6884,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/09-yundong-kangfu/code/main.js",
@@ -35705,7 +35705,7 @@
         },
         "testText": {
           "sharedTerms": 1,
-          "sharedNumbers": 0,
+          "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -35727,7 +35727,7 @@
       "status": {
         "code": "ok",
         "test": "ok",
-        "testText": "weak",
+        "testText": "ok",
         "output": "ok",
         "reuse": "none",
         "quiz": "ok"
@@ -35740,7 +35740,7 @@
       "n": 10,
       "slug": "anquan-yichang",
       "title": "第 10 章 · 推拿的安全事故几乎都不是手法问题，而是诊断问题",
-      "hanzi": 3442,
+      "hanzi": 6876,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/10-anquan-yichang/code/main.js",
@@ -35789,7 +35789,7 @@
       "n": 11,
       "slug": "xiandai-yanzheng",
       "title": "第 11 章 · 证据等级不决定推拿有没有效，只决定这句话能说多响",
-      "hanzi": 2957,
+      "hanzi": 6842,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/11-xiandai-yanzheng/code/main.js",
@@ -35838,7 +35838,7 @@
       "n": 12,
       "slug": "shuzihua-ai",
       "title": "第 12 章 · 设备能把手法变成数字，不能把数字变成判断",
-      "hanzi": 3677,
+      "hanzi": 6855,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/code/main.js",
@@ -35887,7 +35887,7 @@
       "n": 1,
       "slug": "fazhan-jianshi",
       "title": "第 1 章 · 小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问",
-      "hanzi": 6595,
+      "hanzi": 7121,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/01-fazhan-jianshi/code/main.js",
@@ -35936,7 +35936,7 @@
       "n": 2,
       "slug": "jichu-zhishi",
       "title": "第 2 章 · 小儿的生理决定手法上限，病理决定干预窗口",
-      "hanzi": 6760,
+      "hanzi": 7218,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/02-jichu-zhishi/code/main.js",
@@ -35985,7 +35985,7 @@
       "n": 3,
       "slug": "zhiliao-gaiyao",
       "title": "第 3 章 · 「轻快柔和」不是形容词，是一组可以交给学生的参数",
-      "hanzi": 6591,
+      "hanzi": 7076,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/03-zhiliao-gaiyao/code/main.js",
@@ -36034,7 +36034,7 @@
       "n": 4,
       "slug": "changyong-shoufa",
       "title": "第 4 章 · 八法的分界不在动作，而在「吸定点是否带动皮下」",
-      "hanzi": 6429,
+      "hanzi": 6958,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/04-changyong-shoufa/code/main.js",
@@ -36083,7 +36083,7 @@
       "n": 5,
       "slug": "teding-xue",
       "title": "第 5 章 · 特定穴的权威不来自引文，来自可复现的定位与次数",
-      "hanzi": 6280,
+      "hanzi": 7030,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/05-teding-xue/code/main.js",
@@ -36132,7 +36132,7 @@
       "n": 6,
       "slug": "feixi-bingzheng",
       "title": "第 6 章 · 肺系四病共用一个处方骨架，差别在「什么时候停」",
-      "hanzi": 6403,
+      "hanzi": 7155,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/06-feixi-bingzheng/code/main.js",
@@ -36181,7 +36181,7 @@
       "n": 7,
       "slug": "pixi-bingzheng",
       "title": "第 7 章 · 脾系六病是同一副脾胃的六个出口，补泻只差一个方向",
-      "hanzi": 6602,
+      "hanzi": 7070,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/07-pixi-bingzheng/code/main.js",
@@ -36230,7 +36230,7 @@
       "n": 8,
       "slug": "xinganxi-bingzheng",
       "title": "第 8 章 · 心肝系三病先排除再辨证，抽搐是唯一不能等的信号",
-      "hanzi": 6391,
+      "hanzi": 7118,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/08-xinganxi-bingzheng/code/main.js",
@@ -36279,7 +36279,7 @@
       "n": 9,
       "slug": "shenxi-wuguan",
       "title": "第 9 章 · 肾系与五官六病都卡在时间上，判的是到点没到点",
-      "hanzi": 6425,
+      "hanzi": 6885,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/09-shenxi-wuguan/code/main.js",
@@ -36328,7 +36328,7 @@
       "n": 10,
       "slug": "xinshenger-zabing",
       "title": "第 10 章 · 新生儿不是小一号的小儿，这一层先讲禁再讲法",
-      "hanzi": 6294,
+      "hanzi": 7145,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/10-xinshenger-zabing/code/main.js",
@@ -36377,7 +36377,7 @@
       "n": 11,
       "slug": "baojian-tuina",
       "title": "第 11 章 · 保健推拿不辨证，它判的是今天能不能做",
-      "hanzi": 6432,
+      "hanzi": 7109,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/11-baojian-tuina/code/main.js",
@@ -36426,7 +36426,7 @@
       "n": 12,
       "slug": "anquan-shuzihua",
       "title": "第 12 章 · 安全章一个次数都不给，它给的是红线与复核",
-      "hanzi": 6137,
+      "hanzi": 6882,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/12-anquan-shuzihua/code/main.js",

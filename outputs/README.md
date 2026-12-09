@@ -1349,8 +1349,8 @@
 | skill | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 646 | [`skill-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md) |
 | prompt | 谈数据的一章，引书最少，可计量的数值为零 · 提示词 | — | 995 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
 | skill | 谈数据的一章，引书最少，可计量的数值为零 | 谈数据的一章，引书最少，可计量的数值为零——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 883 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
-| prompt | 设备能把手法变成数字，不能把数字变成判断 · 提示词 | — | 871 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
-| skill | 设备能把手法变成数字，不能把数字变成判断 | 设备能把手法变成数字，不能把数字变成判断——按「四条路径，替掉的都是「测量」 → VR 与设备：三原则、三层复核、一个身份 → 标准与编码：对齐的是名字，不是疗效 → 数据与伦理：最硬的那条边界」走一遍本章判据 | 773 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
+| prompt | 设备能把手法变成数字，不能把数字变成判断 · 提示词 | — | 893 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
+| skill | 设备能把手法变成数字，不能把数字变成判断 | 设备能把手法变成数字，不能把数字变成判断——按「四条路径，替掉的都是「测量」 → VR 与设备：三原则、三层复核、一个身份 → 标准与编码：对齐的是名字，不是疗效 → 数据与伦理：最硬的那条边界」走一遍本章判据 | 791 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
 
 #### 第 13 章 · 证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段
 
@@ -2232,8 +2232,8 @@
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 799 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 调息写得最多，不等于调息最要紧 | 调息写得最多，不等于调息最要紧——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 915 | [`skill-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
-| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1188 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1084 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1217 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1109 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 运动调的不是肌肉，是气机的升降出入 · 提示词 | — | 1021 | [`prompt-02-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 运动调的不是肌肉，是气机的升降出入 | 运动调的不是肌肉，是气机的升降出入——按「形、气、神：三个层次，三种失败 → 五脏各主一形：分工表与它的边界 → 气血要动，但不能过用 → 经络与关节：为什么「活动关节」等于「行气血」」走一遍本章判据 | 918 | [`skill-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
 | prompt | 阴阳五行不是哲学装饰，是护理观察里最省事的两把尺 · 提示词 | — | 849 | [`prompt-02-lilun-jichu.md`](../departments/05-huli/24-zhongyi-huli-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -2640,8 +2640,8 @@
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 799 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 调息写得最多，不等于调息最要紧 | 调息写得最多，不等于调息最要紧——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 915 | [`skill-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
-| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1188 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1084 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1217 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1109 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 运动调的不是肌肉，是气机的升降出入 · 提示词 | — | 1021 | [`prompt-02-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 运动调的不是肌肉，是气机的升降出入 | 运动调的不是肌肉，是气机的升降出入——按「形、气、神：三个层次，三种失败 → 五脏各主一形：分工表与它的边界 → 气血要动，但不能过用 → 经络与关节：为什么「活动关节」等于「行气血」」走一遍本章判据 | 918 | [`skill-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
 | prompt | 阴阳五行不是哲学装饰，是护理观察里最省事的两把尺 · 提示词 | — | 849 | [`prompt-02-lilun-jichu.md`](../departments/05-huli/24-zhongyi-huli-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -5745,8 +5745,8 @@
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 799 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 调息写得最多，不等于调息最要紧 | 调息写得最多，不等于调息最要紧——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 915 | [`skill-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
-| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1188 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1084 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1217 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1109 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 运动调的不是肌肉，是气机的升降出入 · 提示词 | — | 1021 | [`prompt-02-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 运动调的不是肌肉，是气机的升降出入 | 运动调的不是肌肉，是气机的升降出入——按「形、气、神：三个层次，三种失败 → 五脏各主一形：分工表与它的边界 → 气血要动，但不能过用 → 经络与关节：为什么「活动关节」等于「行气血」」走一遍本章判据 | 918 | [`skill-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
 | prompt | 阴阳五行不是哲学装饰，是护理观察里最省事的两把尺 · 提示词 | — | 849 | [`prompt-02-lilun-jichu.md`](../departments/05-huli/24-zhongyi-huli-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -7072,8 +7072,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 各家针灸学说考的是一套判据，不是一张人名表 · 提示词 | — | 915 | [`prompt-01-gaishu-yanbian.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/01-gaishu-yanbian/outputs/prompt-01-gaishu-yanbian.md) |
 | skill | 各家针灸学说考的是一套判据，不是一张人名表 | 各家针灸学说考的是一套判据，不是一张人名表——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 806 | [`skill-01-gaishu-yanbian.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/01-gaishu-yanbian/outputs/skill-01-gaishu-yanbian.md) |
-| prompt | 功法的历史是把身体写成规矩的历史，写进去的只有规矩 · 提示词 | — | 1209 | [`prompt-01-gaishu-yanbian.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/01-gaishu-yanbian/outputs/prompt-01-gaishu-yanbian.md) |
-| skill | 功法的历史是把身体写成规矩的历史，写进去的只有规矩 | 功法的历史是把身体写成规矩的历史，写进去的只有规矩——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1101 | [`skill-01-gaishu-yanbian.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/01-gaishu-yanbian/outputs/skill-01-gaishu-yanbian.md) |
+| prompt | 功法的历史是把身体写成规矩的历史，写进去的只有规矩 · 提示词 | — | 1225 | [`prompt-01-gaishu-yanbian.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/01-gaishu-yanbian/outputs/prompt-01-gaishu-yanbian.md) |
+| skill | 功法的历史是把身体写成规矩的历史，写进去的只有规矩 | 功法的历史是把身体写成规矩的历史，写进去的只有规矩——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1113 | [`skill-01-gaishu-yanbian.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/01-gaishu-yanbian/outputs/skill-01-gaishu-yanbian.md) |
 
 #### 第 2 章 · 流派的判据是三根柱子，不是一张分类表
 
@@ -7175,8 +7175,8 @@
 | skill | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 646 | [`skill-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md) |
 | prompt | 谈数据的一章，引书最少，可计量的数值为零 · 提示词 | — | 995 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
 | skill | 谈数据的一章，引书最少，可计量的数值为零 | 谈数据的一章，引书最少，可计量的数值为零——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 883 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
-| prompt | 设备能把手法变成数字，不能把数字变成判断 · 提示词 | — | 871 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
-| skill | 设备能把手法变成数字，不能把数字变成判断 | 设备能把手法变成数字，不能把数字变成判断——按「四条路径，替掉的都是「测量」 → VR 与设备：三原则、三层复核、一个身份 → 标准与编码：对齐的是名字，不是疗效 → 数据与伦理：最硬的那条边界」走一遍本章判据 | 773 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
+| prompt | 设备能把手法变成数字，不能把数字变成判断 · 提示词 | — | 893 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
+| skill | 设备能把手法变成数字，不能把数字变成判断 | 设备能把手法变成数字，不能把数字变成判断——按「四条路径，替掉的都是「测量」 → VR 与设备：三原则、三层复核、一个身份 → 标准与编码：对齐的是名字，不是疗效 → 数据与伦理：最硬的那条边界」走一遍本章判据 | 791 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
 
 ### 推拿功法学
 
@@ -7190,8 +7190,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 各家针灸学说考的是一套判据，不是一张人名表 · 提示词 | — | 915 | [`prompt-01-gaishu-yanbian.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/01-gaishu-yanbian/outputs/prompt-01-gaishu-yanbian.md) |
 | skill | 各家针灸学说考的是一套判据，不是一张人名表 | 各家针灸学说考的是一套判据，不是一张人名表——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 806 | [`skill-01-gaishu-yanbian.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/01-gaishu-yanbian/outputs/skill-01-gaishu-yanbian.md) |
-| prompt | 功法的历史是把身体写成规矩的历史，写进去的只有规矩 · 提示词 | — | 1209 | [`prompt-01-gaishu-yanbian.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/01-gaishu-yanbian/outputs/prompt-01-gaishu-yanbian.md) |
-| skill | 功法的历史是把身体写成规矩的历史，写进去的只有规矩 | 功法的历史是把身体写成规矩的历史，写进去的只有规矩——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1101 | [`skill-01-gaishu-yanbian.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/01-gaishu-yanbian/outputs/skill-01-gaishu-yanbian.md) |
+| prompt | 功法的历史是把身体写成规矩的历史，写进去的只有规矩 · 提示词 | — | 1225 | [`prompt-01-gaishu-yanbian.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/01-gaishu-yanbian/outputs/prompt-01-gaishu-yanbian.md) |
+| skill | 功法的历史是把身体写成规矩的历史，写进去的只有规矩 | 功法的历史是把身体写成规矩的历史，写进去的只有规矩——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1113 | [`skill-01-gaishu-yanbian.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/01-gaishu-yanbian/outputs/skill-01-gaishu-yanbian.md) |
 
 #### 第 2 章 · 邪盛正衰不是一句断言，是一条能读出方向的轴
 
@@ -7205,8 +7205,8 @@
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 799 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 调息写得最多，不等于调息最要紧 | 调息写得最多，不等于调息最要紧——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 915 | [`skill-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
-| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1188 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1084 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1217 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1109 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 运动调的不是肌肉，是气机的升降出入 · 提示词 | — | 1021 | [`prompt-02-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 运动调的不是肌肉，是气机的升降出入 | 运动调的不是肌肉，是气机的升降出入——按「形、气、神：三个层次，三种失败 → 五脏各主一形：分工表与它的边界 → 气血要动，但不能过用 → 经络与关节：为什么「活动关节」等于「行气血」」走一遍本章判据 | 918 | [`skill-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
 | prompt | 阴阳五行不是哲学装饰，是护理观察里最省事的两把尺 · 提示词 | — | 849 | [`prompt-02-lilun-jichu.md`](../departments/05-huli/24-zhongyi-huli-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -7218,8 +7218,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 三调是一个环，不是一道先后工序 · 提示词 | — | 1067 | [`prompt-03-jiben-neirong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/03-jiben-neirong/outputs/prompt-03-jiben-neirong.md) |
-| skill | 三调是一个环，不是一道先后工序 | 三调是一个环，不是一道先后工序——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 968 | [`skill-03-jiben-neirong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/03-jiben-neirong/outputs/skill-03-jiben-neirong.md) |
+| prompt | 三调是一个环，不是一道先后工序 · 提示词 | — | 1088 | [`prompt-03-jiben-neirong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/03-jiben-neirong/outputs/prompt-03-jiben-neirong.md) |
+| skill | 三调是一个环，不是一道先后工序 | 三调是一个环，不是一道先后工序——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 985 | [`skill-03-jiben-neirong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/03-jiben-neirong/outputs/skill-03-jiben-neirong.md) |
 
 #### 第 4 章 · 功力不是力气大，是力能一直落在同一个点上
 
@@ -7227,8 +7227,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 功力不是力气大，是力能一直落在同一个点上 · 提示词 | — | 1244 | [`prompt-04-gongli-guanxi.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/04-gongli-guanxi/outputs/prompt-04-gongli-guanxi.md) |
-| skill | 功力不是力气大，是力能一直落在同一个点上 | 功力不是力气大，是力能一直落在同一个点上——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1140 | [`skill-04-gongli-guanxi.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/04-gongli-guanxi/outputs/skill-04-gongli-guanxi.md) |
+| prompt | 功力不是力气大，是力能一直落在同一个点上 · 提示词 | — | 1265 | [`prompt-04-gongli-guanxi.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/04-gongli-guanxi/outputs/prompt-04-gongli-guanxi.md) |
+| skill | 功力不是力气大，是力能一直落在同一个点上 | 功力不是力气大，是力能一直落在同一个点上——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1157 | [`skill-04-gongli-guanxi.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/04-gongli-guanxi/outputs/skill-04-gongli-guanxi.md) |
 
 #### 第 5 章 · 十二势分的是筋的走向，不是动作的花样
 
@@ -7236,8 +7236,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 十二势分的是筋的走向，不是动作的花样 · 提示词 | — | 1051 | [`prompt-05-yijinjing.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/05-yijinjing/outputs/prompt-05-yijinjing.md) |
-| skill | 十二势分的是筋的走向，不是动作的花样 | 十二势分的是筋的走向，不是动作的花样——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 945 | [`skill-05-yijinjing.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/05-yijinjing/outputs/skill-05-yijinjing.md) |
+| prompt | 十二势分的是筋的走向，不是动作的花样 · 提示词 | — | 1072 | [`prompt-05-yijinjing.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/05-yijinjing/outputs/prompt-05-yijinjing.md) |
+| skill | 十二势分的是筋的走向，不是动作的花样 | 十二势分的是筋的走向，不是动作的花样——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 962 | [`skill-05-yijinjing.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/05-yijinjing/outputs/skill-05-yijinjing.md) |
 
 #### 第 6 章 · 少林内功把「力从足起」写成了一份可检查的姿势清单
 
@@ -7245,8 +7245,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 少林内功把「力从足起」写成了一份可检查的姿势清单 · 提示词 | — | 1087 | [`prompt-06-shaolin-neigong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/06-shaolin-neigong/outputs/prompt-06-shaolin-neigong.md) |
-| skill | 少林内功把「力从足起」写成了一份可检查的姿势清单 | 少林内功把「力从足起」写成了一份可检查的姿势清单——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 981 | [`skill-06-shaolin-neigong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/06-shaolin-neigong/outputs/skill-06-shaolin-neigong.md) |
+| prompt | 少林内功把「力从足起」写成了一份可检查的姿势清单 · 提示词 | — | 1108 | [`prompt-06-shaolin-neigong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/06-shaolin-neigong/outputs/prompt-06-shaolin-neigong.md) |
+| skill | 少林内功把「力从足起」写成了一份可检查的姿势清单 | 少林内功把「力从足起」写成了一份可检查的姿势清单——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 998 | [`skill-06-shaolin-neigong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/06-shaolin-neigong/outputs/skill-06-shaolin-neigong.md) |
 
 #### 第 7 章 · 五禽戏的剂量写在一个「汗」字上，不写在分钟数上
 
@@ -7254,8 +7254,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 五禽戏的剂量写在一个「汗」字上，不写在分钟数上 · 提示词 | — | 1132 | [`prompt-07-wuqinxi.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/07-wuqinxi/outputs/prompt-07-wuqinxi.md) |
-| skill | 五禽戏的剂量写在一个「汗」字上，不写在分钟数上 | 五禽戏的剂量写在一个「汗」字上，不写在分钟数上——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1019 | [`skill-07-wuqinxi.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/07-wuqinxi/outputs/skill-07-wuqinxi.md) |
+| prompt | 五禽戏的剂量写在一个「汗」字上，不写在分钟数上 · 提示词 | — | 1153 | [`prompt-07-wuqinxi.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/07-wuqinxi/outputs/prompt-07-wuqinxi.md) |
+| skill | 五禽戏的剂量写在一个「汗」字上，不写在分钟数上 | 五禽戏的剂量写在一个「汗」字上，不写在分钟数上——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1036 | [`skill-07-wuqinxi.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/07-wuqinxi/outputs/skill-07-wuqinxi.md) |
 
 #### 第 8 章 · 八段锦的八句歌诀各给一个功效，没有一句给剂量
 
@@ -7263,8 +7263,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 八段锦的八句歌诀各给一个功效，没有一句给剂量 · 提示词 | — | 1083 | [`prompt-08-baduanjin.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/08-baduanjin/outputs/prompt-08-baduanjin.md) |
-| skill | 八段锦的八句歌诀各给一个功效，没有一句给剂量 | 八段锦的八句歌诀各给一个功效，没有一句给剂量——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 973 | [`skill-08-baduanjin.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/08-baduanjin/outputs/skill-08-baduanjin.md) |
+| prompt | 八段锦的八句歌诀各给一个功效，没有一句给剂量 · 提示词 | — | 1104 | [`prompt-08-baduanjin.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/08-baduanjin/outputs/prompt-08-baduanjin.md) |
+| skill | 八段锦的八句歌诀各给一个功效，没有一句给剂量 | 八段锦的八句歌诀各给一个功效，没有一句给剂量——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 990 | [`skill-08-baduanjin.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/08-baduanjin/outputs/skill-08-baduanjin.md) |
 
 #### 第 9 章 · 六字诀把剂量数成三十六次呼吸，而不是多少分钟
 
@@ -7272,8 +7272,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 六字诀把剂量数成三十六次呼吸，而不是多少分钟 · 提示词 | — | 1062 | [`prompt-09-liuzijue-qita.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/09-liuzijue-qita/outputs/prompt-09-liuzijue-qita.md) |
-| skill | 六字诀把剂量数成三十六次呼吸，而不是多少分钟 | 六字诀把剂量数成三十六次呼吸，而不是多少分钟——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 956 | [`skill-09-liuzijue-qita.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/09-liuzijue-qita/outputs/skill-09-liuzijue-qita.md) |
+| prompt | 六字诀把剂量数成三十六次呼吸，而不是多少分钟 · 提示词 | — | 1083 | [`prompt-09-liuzijue-qita.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/09-liuzijue-qita/outputs/prompt-09-liuzijue-qita.md) |
+| skill | 六字诀把剂量数成三十六次呼吸，而不是多少分钟 | 六字诀把剂量数成三十六次呼吸，而不是多少分钟——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 973 | [`skill-09-liuzijue-qita.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/09-liuzijue-qita/outputs/skill-09-liuzijue-qita.md) |
 
 #### 第 10 章 · 全书七成的带单位数值压在这一章，因为它练的是器物规格
 
@@ -7281,8 +7281,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 全书七成的带单位数值压在这一章，因为它练的是器物规格 · 提示词 | — | 1013 | [`prompt-10-zhuanxiang-gongli.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/10-zhuanxiang-gongli/outputs/prompt-10-zhuanxiang-gongli.md) |
-| skill | 全书七成的带单位数值压在这一章，因为它练的是器物规格 | 全书七成的带单位数值压在这一章，因为它练的是器物规格——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 906 | [`skill-10-zhuanxiang-gongli.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/10-zhuanxiang-gongli/outputs/skill-10-zhuanxiang-gongli.md) |
+| prompt | 全书七成的带单位数值压在这一章，因为它练的是器物规格 · 提示词 | — | 1035 | [`prompt-10-zhuanxiang-gongli.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/10-zhuanxiang-gongli/outputs/prompt-10-zhuanxiang-gongli.md) |
+| skill | 全书七成的带单位数值压在这一章，因为它练的是器物规格 | 全书七成的带单位数值压在这一章，因为它练的是器物规格——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 924 | [`skill-10-zhuanxiang-gongli.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/10-zhuanxiang-gongli/outputs/skill-10-zhuanxiang-gongli.md) |
 
 #### 第 11 章 · 临床处方章的剂量最密，却一个阿拉伯数字也不用
 
@@ -7290,8 +7290,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 临床处方章的剂量最密，却一个阿拉伯数字也不用 · 提示词 | — | 1189 | [`prompt-11-linchuang-yingyong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/11-linchuang-yingyong/outputs/prompt-11-linchuang-yingyong.md) |
-| skill | 临床处方章的剂量最密，却一个阿拉伯数字也不用 | 临床处方章的剂量最密，却一个阿拉伯数字也不用——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1087 | [`skill-11-linchuang-yingyong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/11-linchuang-yingyong/outputs/skill-11-linchuang-yingyong.md) |
+| prompt | 临床处方章的剂量最密，却一个阿拉伯数字也不用 · 提示词 | — | 1211 | [`prompt-11-linchuang-yingyong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/11-linchuang-yingyong/outputs/prompt-11-linchuang-yingyong.md) |
+| skill | 临床处方章的剂量最密，却一个阿拉伯数字也不用 | 临床处方章的剂量最密，却一个阿拉伯数字也不用——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1105 | [`skill-11-linchuang-yingyong.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/11-linchuang-yingyong/outputs/skill-11-linchuang-yingyong.md) |
 
 #### 第 12 章 · 数字化先量出角度与力，最后才轮到那个「意」
 
@@ -7299,8 +7299,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 数字化先量出角度与力，最后才轮到那个「意」 · 提示词 | — | 1079 | [`prompt-12-xiandai-shuzihua.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/12-xiandai-shuzihua/outputs/prompt-12-xiandai-shuzihua.md) |
-| skill | 数字化先量出角度与力，最后才轮到那个「意」 | 数字化先量出角度与力，最后才轮到那个「意」——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 976 | [`skill-12-xiandai-shuzihua.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/12-xiandai-shuzihua/outputs/skill-12-xiandai-shuzihua.md) |
+| prompt | 数字化先量出角度与力，最后才轮到那个「意」 · 提示词 | — | 1101 | [`prompt-12-xiandai-shuzihua.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/12-xiandai-shuzihua/outputs/prompt-12-xiandai-shuzihua.md) |
+| skill | 数字化先量出角度与力，最后才轮到那个「意」 | 数字化先量出角度与力，最后才轮到那个「意」——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 994 | [`skill-12-xiandai-shuzihua.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/12-xiandai-shuzihua/outputs/skill-12-xiandai-shuzihua.md) |
 
 ### 推拿治疗学
 
@@ -7312,8 +7312,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 推拿治疗学不是手法目录，是从辨证到疗效评定的一条链 · 提示词 | — | 764 | [`prompt-01-gaishu-tixi.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/01-gaishu-tixi/outputs/prompt-01-gaishu-tixi.md) |
-| skill | 推拿治疗学不是手法目录，是从辨证到疗效评定的一条链 | 推拿治疗学不是手法目录，是从辨证到疗效评定的一条链——按「三层定位：手法学重「术」，治疗学重「治」 → 治则：把辨证结论翻译成刺激量的语法 → 八法与处方：治法是手法的组合规则 → 作用原理的两层：可追问的因果，与不可证伪的框架」走一遍本章判据 | 662 | [`skill-01-gaishu-tixi.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/01-gaishu-tixi/outputs/skill-01-gaishu-tixi.md) |
+| prompt | 推拿治疗学不是手法目录，是从辨证到疗效评定的一条链 · 提示词 | — | 785 | [`prompt-01-gaishu-tixi.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/01-gaishu-tixi/outputs/prompt-01-gaishu-tixi.md) |
+| skill | 推拿治疗学不是手法目录，是从辨证到疗效评定的一条链 | 推拿治疗学不是手法目录，是从辨证到疗效评定的一条链——按「三层定位：手法学重「术」，治疗学重「治」 → 治则：把辨证结论翻译成刺激量的语法 → 八法与处方：治法是手法的组合规则 → 作用原理的两层：可追问的因果，与不可证伪的框架」走一遍本章判据 | 679 | [`skill-01-gaishu-tixi.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/01-gaishu-tixi/outputs/skill-01-gaishu-tixi.md) |
 
 #### 第 2 章 · 处方里最虚的一格不是穴位，是刺激量
 
@@ -7321,8 +7321,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 处方里最虚的一格不是穴位，是刺激量 · 提示词 | — | 764 | [`prompt-02-zhiliao-jichu.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/02-zhiliao-jichu/outputs/prompt-02-zhiliao-jichu.md) |
-| skill | 处方里最虚的一格不是穴位，是刺激量 | 处方里最虚的一格不是穴位，是刺激量——按「辨证：推拿的四诊重心不在脉，在望形与按诊 → 检查：把「摸得出来」变成「说得出来」 → 处方：七要素、四选穴，与一格空白 → 介质、体位与顺序：把处方排成一条可执行的时间线」走一遍本章判据 | 672 | [`skill-02-zhiliao-jichu.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/02-zhiliao-jichu/outputs/skill-02-zhiliao-jichu.md) |
+| prompt | 处方里最虚的一格不是穴位，是刺激量 · 提示词 | — | 785 | [`prompt-02-zhiliao-jichu.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/02-zhiliao-jichu/outputs/prompt-02-zhiliao-jichu.md) |
+| skill | 处方里最虚的一格不是穴位，是刺激量 | 处方里最虚的一格不是穴位，是刺激量——按「辨证：推拿的四诊重心不在脉，在望形与按诊 → 检查：把「摸得出来」变成「说得出来」 → 处方：七要素、四选穴，与一格空白 → 介质、体位与顺序：把处方排成一条可执行的时间线」走一遍本章判据 | 689 | [`skill-02-zhiliao-jichu.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/02-zhiliao-jichu/outputs/skill-02-zhiliao-jichu.md) |
 
 #### 第 3 章 · 脊柱推拿的分水岭不在手法，在分型与禁忌
 
@@ -7330,8 +7330,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脊柱推拿的分水岭不在手法，在分型与禁忌 · 提示词 | — | 738 | [`prompt-03-jizhu-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/03-jizhu-bingzheng/outputs/prompt-03-jizhu-bingzheng.md) |
-| skill | 脊柱推拿的分水岭不在手法，在分型与禁忌 | 脊柱推拿的分水岭不在手法，在分型与禁忌——按「八个病证，一条分型轴 → 手法骨架：为什么八个病证的手法是同一套 → 整复的三条纪律 → 红线清单：这一章真正的主角」走一遍本章判据 | 646 | [`skill-03-jizhu-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/03-jizhu-bingzheng/outputs/skill-03-jizhu-bingzheng.md) |
+| prompt | 脊柱推拿的分水岭不在手法，在分型与禁忌 · 提示词 | — | 763 | [`prompt-03-jizhu-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/03-jizhu-bingzheng/outputs/prompt-03-jizhu-bingzheng.md) |
+| skill | 脊柱推拿的分水岭不在手法，在分型与禁忌 | 脊柱推拿的分水岭不在手法，在分型与禁忌——按「八个病证，一条分型轴 → 手法骨架：为什么八个病证的手法是同一套 → 整复的三条纪律 → 红线清单：这一章真正的主角」走一遍本章判据 | 667 | [`skill-03-jizhu-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/03-jizhu-bingzheng/outputs/skill-03-jizhu-bingzheng.md) |
 
 #### 第 4 章 · 关节与筋伤靠分期，不靠一次扳到位
 
@@ -7339,8 +7339,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 关节与筋伤靠分期，不靠一次扳到位 · 提示词 | — | 657 | [`prompt-04-guguanjie-jinshang.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/04-guguanjie-jinshang/outputs/prompt-04-guguanjie-jinshang.md) |
-| skill | 关节与筋伤靠分期，不靠一次扳到位 | 关节与筋伤靠分期，不靠一次扳到位——按「七个病证，一条分期轴 → 松解买得到什么，买不到什么 → 急性期的禁令：本章最硬的一段 → 能治与不能治：三个数字划出的边界」走一遍本章判据 | 571 | [`skill-04-guguanjie-jinshang.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/04-guguanjie-jinshang/outputs/skill-04-guguanjie-jinshang.md) |
+| prompt | 关节与筋伤靠分期，不靠一次扳到位 · 提示词 | — | 684 | [`prompt-04-guguanjie-jinshang.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/04-guguanjie-jinshang/outputs/prompt-04-guguanjie-jinshang.md) |
+| skill | 关节与筋伤靠分期，不靠一次扳到位 | 关节与筋伤靠分期，不靠一次扳到位——按「七个病证，一条分期轴 → 松解买得到什么，买不到什么 → 急性期的禁令：本章最硬的一段 → 能治与不能治：三个数字划出的边界」走一遍本章判据 | 594 | [`skill-04-guguanjie-jinshang.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/04-guguanjie-jinshang/outputs/skill-04-guguanjie-jinshang.md) |
 
 #### 第 5 章 · 内科推拿卖的是症状缓解，不是治愈承诺
 
@@ -7348,8 +7348,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内科推拿卖的是症状缓解，不是治愈承诺 · 提示词 | — | 736 | [`prompt-05-neike-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/05-neike-bingzheng/outputs/prompt-05-neike-bingzheng.md) |
-| skill | 内科推拿卖的是症状缓解，不是治愈承诺 | 内科推拿卖的是症状缓解，不是治愈承诺——按「八个病证，一张脏腑—体表映射 → 经典在这一章里的两种用法 → 剂量语法：以内科的方式给量 → 辅助定位与转诊清单」走一遍本章判据 | 645 | [`skill-05-neike-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/05-neike-bingzheng/outputs/skill-05-neike-bingzheng.md) |
+| prompt | 内科推拿卖的是症状缓解，不是治愈承诺 · 提示词 | — | 765 | [`prompt-05-neike-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/05-neike-bingzheng/outputs/prompt-05-neike-bingzheng.md) |
+| skill | 内科推拿卖的是症状缓解，不是治愈承诺 | 内科推拿卖的是症状缓解，不是治愈承诺——按「八个病证，一张脏腑—体表映射 → 经典在这一章里的两种用法 → 剂量语法：以内科的方式给量 → 辅助定位与转诊清单」走一遍本章判据 | 670 | [`skill-05-neike-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/05-neike-bingzheng/outputs/skill-05-neike-bingzheng.md) |
 
 #### 第 6 章 · 妇科推拿的第一道工序不是通，是排除妊娠
 
@@ -7357,8 +7357,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 妇科推拿的第一道工序不是通，是排除妊娠 · 提示词 | — | 680 | [`prompt-06-fuke-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/06-fuke-bingzheng/outputs/prompt-06-fuke-bingzheng.md) |
-| skill | 妇科推拿的第一道工序不是通，是排除妊娠 | 妇科推拿的第一道工序不是通，是排除妊娠——按「四个病证，一条月经周期轴 → 痛经：辨虚实是全部技术前提 → 月经不调：先定类型，再定时窗 → 乳房与哺乳：这一段几乎全是禁令」走一遍本章判据 | 587 | [`skill-06-fuke-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/06-fuke-bingzheng/outputs/skill-06-fuke-bingzheng.md) |
+| prompt | 妇科推拿的第一道工序不是通，是排除妊娠 · 提示词 | — | 711 | [`prompt-06-fuke-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/06-fuke-bingzheng/outputs/prompt-06-fuke-bingzheng.md) |
+| skill | 妇科推拿的第一道工序不是通，是排除妊娠 | 妇科推拿的第一道工序不是通，是排除妊娠——按「四个病证，一条月经周期轴 → 痛经：辨虚实是全部技术前提 → 月经不调：先定类型，再定时窗 → 乳房与哺乳：这一段几乎全是禁令」走一遍本章判据 | 614 | [`skill-06-fuke-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/06-fuke-bingzheng/outputs/skill-06-fuke-bingzheng.md) |
 
 #### 第 7 章 · 小儿的剂量按次数给，成人的时长表搬不过来
 
@@ -7366,8 +7366,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 小儿的剂量按次数给，成人的时长表搬不过来 · 提示词 | — | 793 | [`prompt-07-erke-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/07-erke-bingzheng/outputs/prompt-07-erke-bingzheng.md) |
-| skill | 小儿的剂量按次数给，成人的时长表搬不过来 | 小儿的剂量按次数给，成人的时长表搬不过来——按「量词换了，手法才算换了 → 四张日期表，一条共同的结构 → 力度上限由「脾常不足」定，不由皮肤嫩定 → 三条不能省的前置条件，与一次交付」走一遍本章判据 | 699 | [`skill-07-erke-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/07-erke-bingzheng/outputs/skill-07-erke-bingzheng.md) |
+| prompt | 小儿的剂量按次数给，成人的时长表搬不过来 · 提示词 | — | 814 | [`prompt-07-erke-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/07-erke-bingzheng/outputs/prompt-07-erke-bingzheng.md) |
+| skill | 小儿的剂量按次数给，成人的时长表搬不过来 | 小儿的剂量按次数给，成人的时长表搬不过来——按「量词换了，手法才算换了 → 四张日期表，一条共同的结构 → 力度上限由「脾常不足」定，不由皮肤嫩定 → 三条不能省的前置条件，与一次交付」走一遍本章判据 | 716 | [`skill-07-erke-bingzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/07-erke-bingzheng/outputs/skill-07-erke-bingzheng.md) |
 
 #### 第 8 章 · 五官三病，推拿只够得到功能那一层
 
@@ -7375,8 +7375,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 五官三病，推拿只够得到功能那一层 · 提示词 | — | 779 | [`prompt-08-wuguan-qita.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/08-wuguan-qita/outputs/prompt-08-wuguan-qita.md) |
-| skill | 五官三病，推拿只够得到功能那一层 | 五官三病，推拿只够得到功能那一层——按「三个病，三条「到此为止」的线 → 头面手法：风险低，疗效上限也低 → 近视是这一章的判例：可逆与不可逆的分界 → 耳鸣的难点不在手法，在分诊」走一遍本章判据 | 686 | [`skill-08-wuguan-qita.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/08-wuguan-qita/outputs/skill-08-wuguan-qita.md) |
+| prompt | 五官三病，推拿只够得到功能那一层 · 提示词 | — | 800 | [`prompt-08-wuguan-qita.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/08-wuguan-qita/outputs/prompt-08-wuguan-qita.md) |
+| skill | 五官三病，推拿只够得到功能那一层 | 五官三病，推拿只够得到功能那一层——按「三个病，三条「到此为止」的线 → 头面手法：风险低，疗效上限也低 → 近视是这一章的判例：可逆与不可逆的分界 → 耳鸣的难点不在手法，在分诊」走一遍本章判据 | 703 | [`skill-08-wuguan-qita.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/08-wuguan-qita/outputs/skill-08-wuguan-qita.md) |
 
 #### 第 9 章 · 运动损伤的手法表只有一张，日期表有四张
 
@@ -7384,8 +7384,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 运动损伤的手法表只有一张，日期表有四张 · 提示词 | — | 640 | [`prompt-09-yundong-kangfu.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/09-yundong-kangfu/outputs/prompt-09-yundong-kangfu.md) |
-| skill | 运动损伤的手法表只有一张，日期表有四张 | 运动损伤的手法表只有一张，日期表有四张——按「四张日期表 → 急性期为什么必须空手 → 恢复期的顺序是固定的 → 骨折与卒中：两个闸门，两种耐心」走一遍本章判据 | 547 | [`skill-09-yundong-kangfu.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/09-yundong-kangfu/outputs/skill-09-yundong-kangfu.md) |
+| prompt | 运动损伤的手法表只有一张，日期表有四张 · 提示词 | — | 661 | [`prompt-09-yundong-kangfu.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/09-yundong-kangfu/outputs/prompt-09-yundong-kangfu.md) |
+| skill | 运动损伤的手法表只有一张，日期表有四张 | 运动损伤的手法表只有一张，日期表有四张——按「四张日期表 → 急性期为什么必须空手 → 恢复期的顺序是固定的 → 骨折与卒中：两个闸门，两种耐心」走一遍本章判据 | 564 | [`skill-09-yundong-kangfu.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/09-yundong-kangfu/outputs/skill-09-yundong-kangfu.md) |
 
 #### 第 10 章 · 推拿的安全事故几乎都不是手法问题，而是诊断问题
 
@@ -7393,8 +7393,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 推拿的安全事故几乎都不是手法问题，而是诊断问题 · 提示词 | — | 680 | [`prompt-10-anquan-yichang.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/10-anquan-yichang/outputs/prompt-10-anquan-yichang.md) |
-| skill | 推拿的安全事故几乎都不是手法问题，而是诊断问题 | 推拿的安全事故几乎都不是手法问题，而是诊断问题——按「先排除，后治疗：次序本身就是知识 → 十条转诊红线 → 异常反应的分界：一种是流程，一种是判断 → 脊柱手法红线」走一遍本章判据 | 582 | [`skill-10-anquan-yichang.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/10-anquan-yichang/outputs/skill-10-anquan-yichang.md) |
+| prompt | 推拿的安全事故几乎都不是手法问题，而是诊断问题 · 提示词 | — | 702 | [`prompt-10-anquan-yichang.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/10-anquan-yichang/outputs/prompt-10-anquan-yichang.md) |
+| skill | 推拿的安全事故几乎都不是手法问题，而是诊断问题 | 推拿的安全事故几乎都不是手法问题，而是诊断问题——按「先排除，后治疗：次序本身就是知识 → 十条转诊红线 → 异常反应的分界：一种是流程，一种是判断 → 脊柱手法红线」走一遍本章判据 | 600 | [`skill-10-anquan-yichang.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/10-anquan-yichang/outputs/skill-10-anquan-yichang.md) |
 
 #### 第 11 章 · 证据等级不决定推拿有没有效，只决定这句话能说多响
 
@@ -7402,8 +7402,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 证据等级不决定推拿有没有效，只决定这句话能说多响 · 提示词 | — | 800 | [`prompt-11-xiandai-yanzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/11-xiandai-yanzheng/outputs/prompt-11-xiandai-yanzheng.md) |
-| skill | 证据等级不决定推拿有没有效，只决定这句话能说多响 | 证据等级不决定推拿有没有效，只决定这句话能说多响——按「分级是一把尺子，不是一个奖章 → 底本自己给的四档结论 → 盲法为什么做不了，以及做了之后能说什么 → 能说的话与不能说的话」走一遍本章判据 | 703 | [`skill-11-xiandai-yanzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/11-xiandai-yanzheng/outputs/skill-11-xiandai-yanzheng.md) |
+| prompt | 证据等级不决定推拿有没有效，只决定这句话能说多响 · 提示词 | — | 822 | [`prompt-11-xiandai-yanzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/11-xiandai-yanzheng/outputs/prompt-11-xiandai-yanzheng.md) |
+| skill | 证据等级不决定推拿有没有效，只决定这句话能说多响 | 证据等级不决定推拿有没有效，只决定这句话能说多响——按「分级是一把尺子，不是一个奖章 → 底本自己给的四档结论 → 盲法为什么做不了，以及做了之后能说什么 → 能说的话与不能说的话」走一遍本章判据 | 721 | [`skill-11-xiandai-yanzheng.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/11-xiandai-yanzheng/outputs/skill-11-xiandai-yanzheng.md) |
 
 #### 第 12 章 · 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去
 
@@ -7415,8 +7415,8 @@
 | skill | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去 | 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去——按「正文：可枚举的要素与不可交出的裁量 → 逐条落位 → 运行与验证 → 承接上一章」走一遍本章判据 | 646 | [`skill-shuzihua-ai.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/12-shuzihua-ai/outputs/skill-shuzihua-ai.md) |
 | prompt | 谈数据的一章，引书最少，可计量的数值为零 · 提示词 | — | 995 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
 | skill | 谈数据的一章，引书最少，可计量的数值为零 | 谈数据的一章，引书最少，可计量的数值为零——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 883 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
-| prompt | 设备能把手法变成数字，不能把数字变成判断 · 提示词 | — | 871 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
-| skill | 设备能把手法变成数字，不能把数字变成判断 | 设备能把手法变成数字，不能把数字变成判断——按「四条路径，替掉的都是「测量」 → VR 与设备：三原则、三层复核、一个身份 → 标准与编码：对齐的是名字，不是疗效 → 数据与伦理：最硬的那条边界」走一遍本章判据 | 773 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
+| prompt | 设备能把手法变成数字，不能把数字变成判断 · 提示词 | — | 893 | [`prompt-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/prompt-12-shuzihua-ai.md) |
+| skill | 设备能把手法变成数字，不能把数字变成判断 | 设备能把手法变成数字，不能把数字变成判断——按「四条路径，替掉的都是「测量」 → VR 与设备：三原则、三层复核、一个身份 → 标准与编码：对齐的是名字，不是疗效 → 数据与伦理：最硬的那条边界」走一遍本章判据 | 791 | [`skill-12-shuzihua-ai.md`](../departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/outputs/skill-12-shuzihua-ai.md) |
 
 ### 小儿推拿学
 
@@ -7727,8 +7727,8 @@
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 799 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 调息写得最多，不等于调息最要紧 | 调息写得最多，不等于调息最要紧——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 915 | [`skill-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
-| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1188 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1084 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1217 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1109 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 运动调的不是肌肉，是气机的升降出入 · 提示词 | — | 1021 | [`prompt-02-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 运动调的不是肌肉，是气机的升降出入 | 运动调的不是肌肉，是气机的升降出入——按「形、气、神：三个层次，三种失败 → 五脏各主一形：分工表与它的边界 → 气血要动，但不能过用 → 经络与关节：为什么「活动关节」等于「行气血」」走一遍本章判据 | 918 | [`skill-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
 | prompt | 阴阳五行不是哲学装饰，是护理观察里最省事的两把尺 · 提示词 | — | 849 | [`prompt-02-lilun-jichu.md`](../departments/05-huli/24-zhongyi-huli-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -12278,8 +12278,8 @@
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 799 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 调息写得最多，不等于调息最要紧 | 调息写得最多，不等于调息最要紧——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 915 | [`skill-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
-| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1188 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1084 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 理论给的是练功的说法，不是练功的做法 · 提示词 | — | 1217 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 理论给的是练功的说法，不是练功的做法 | 理论给的是练功的说法，不是练功的做法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 1109 | [`skill-02-lilun-jichu.md`](../departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 运动调的不是肌肉，是气机的升降出入 · 提示词 | — | 1021 | [`prompt-02-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 运动调的不是肌肉，是气机的升降出入 | 运动调的不是肌肉，是气机的升降出入——按「形、气、神：三个层次，三种失败 → 五脏各主一形：分工表与它的边界 → 气血要动，但不能过用 → 经络与关节：为什么「活动关节」等于「行气血」」走一遍本章判据 | 918 | [`skill-lilun-jichu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/02-lilun-jichu/outputs/skill-lilun-jichu.md) |
 | prompt | 阴阳五行不是哲学装饰，是护理观察里最省事的两把尺 · 提示词 | — | 849 | [`prompt-02-lilun-jichu.md`](../departments/05-huli/24-zhongyi-huli-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |

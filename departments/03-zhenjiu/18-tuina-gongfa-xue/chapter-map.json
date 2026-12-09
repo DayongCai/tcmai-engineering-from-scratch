@@ -123,7 +123,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4211,
+      "chars": 7112,
       "citation": "教材《推拿功法学》第 10 章（10.1.1 指力训练、10.1.2 腕力与臂力训练、10.2.1 训练程序、10.2.2 训练安全），4 个单元。机器可读层 `standards/gongfa/units.json`，课程章与教材单元的对应见 `standards/gongfa/chapter-map.json`；本章每个规模数都由 `code/main.js` 从单元层现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -135,7 +135,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4266,
+      "chars": 6980,
       "citation": "教材《推拿功法学》第 11 章（11.1.1 辨证练功、11.1.2 练功处方构成、11.2.1 脊柱病证、11.2.2 内科与亚健康），4 个单元。机器可读层 `standards/gongfa/units.json`，课程章与教材单元的对应见 `standards/gongfa/chapter-map.json`；本章每个规模数都由 `code/main.js` 从单元层现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -147,7 +147,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4292,
+      "chars": 6995,
       "citation": "教材《推拿功法学》第 12 章（12.1.1 生物力学与生理研究、12.2.1 功法量化与数字化、12.2.2 康复工程与智能设备），3 个单元。机器可读层 `standards/gongfa/units.json`，课程章与教材单元的对应见 `standards/gongfa/chapter-map.json`；本章每个规模数都由 `code/main.js` 从单元层现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
