@@ -411,16 +411,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -1234,16 +1234,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -1521,16 +1521,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -2205,16 +2205,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -2471,16 +2471,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -2613,16 +2613,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -4617,16 +4617,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -6784,16 +6784,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -8294,8 +8294,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 颈部的手法，先学会不做 · 提示词 | — | 1049 | [`prompt-05-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/prompt-05-jingbu.md) |
 | skill | 颈部的手法，先学会不做 | 颈部的手法，先学会不做——按「落枕：一个症状名，不是诊断终点 → 扭挫伤：先证明没有骨折 → 颈椎病六型：分型的用处是禁忌 → 椎动脉与脊髓：两条路径，一条红线」走一遍本章判据 | 943 | [`skill-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
-| prompt | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 · 提示词 | — | 1166 | [`prompt-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/prompt-jingbu.md) |
-| skill | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层——按「颈部是一条通道，四类筋膜决定通道怎么隔 → 颈前区四个三角：每个三角都是「三层皮 + 一个底」 → 胸锁乳突肌区与颈根部：一条斜角肌当轴 → 颈外侧区与颈部腧穴：把「浅深」和「前后内外」两套话合起来」走一遍本章判据 | 1048 | [`skill-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
+| prompt | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 · 提示词 | — | 1187 | [`prompt-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/prompt-jingbu.md) |
+| skill | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层——按「颈部是一条通道，四类筋膜决定通道怎么隔 → 颈前区四个三角：每个三角都是「三层皮 + 一个底」 → 胸锁乳突肌区与颈根部：一条斜角肌当轴 → 颈外侧区与颈部腧穴：把「浅深」和「前后内外」两套话合起来」走一遍本章判据 | 1065 | [`skill-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
 
 #### 第 6 章 · 抬不起来的肩，先分关节囊还是肌腱
 
@@ -16971,16 +16971,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -18785,16 +18785,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -18806,8 +18806,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 运动系统不是「一堆骨头的名字」，而是一套受力与杠杆的分工 · 提示词 | — | 1125 | [`prompt-yundong-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/02-yundong-xitong/outputs/prompt-yundong-xitong.md) |
-| skill | 运动系统不是「一堆骨头的名字」，而是一套受力与杠杆的分工 | 运动系统不是「一堆骨头的名字」，而是一套受力与杠杆的分工——按「支架、杠杆、动力：三件套怎么分工 → 骨的形态与构造：形状是被受力决定的 → 骨学各论：中轴、上肢、下肢、颅，四组各有各的受力方式 → 连结与关节：稳固与灵活是一笔交易」走一遍本章判据 | 1014 | [`skill-yundong-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/02-yundong-xitong/outputs/skill-yundong-xitong.md) |
+| prompt | 运动系统不是「一堆骨头的名字」，而是一套受力与杠杆的分工 · 提示词 | — | 1146 | [`prompt-yundong-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/02-yundong-xitong/outputs/prompt-yundong-xitong.md) |
+| skill | 运动系统不是「一堆骨头的名字」，而是一套受力与杠杆的分工 | 运动系统不是「一堆骨头的名字」，而是一套受力与杠杆的分工——按「支架、杠杆、动力：三件套怎么分工 → 骨的形态与构造：形状是被受力决定的 → 骨学各论：中轴、上肢、下肢、颅，四组各有各的受力方式 → 连结与关节：稳固与灵活是一笔交易」走一遍本章判据 | 1031 | [`skill-yundong-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/02-yundong-xitong/outputs/skill-yundong-xitong.md) |
 
 #### 第 3 章 · 消化器官的位置不是背出来的，是被系膜与腹膜挂住的
 
@@ -18815,8 +18815,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 消化器官的位置不是背出来的，是被系膜与腹膜挂住的 · 提示词 | — | 1222 | [`prompt-xiaohua-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/03-xiaohua-xitong/outputs/prompt-xiaohua-xitong.md) |
-| skill | 消化器官的位置不是背出来的，是被系膜与腹膜挂住的 | 消化器官的位置不是背出来的，是被系膜与腹膜挂住的——按「一条管道加两套腺：先分清管壁与导管 → 从口腔到肛管：管腔的形态变化就是功能的分工 → 肝与胆道：一套「入肝—出肝」的双向管道 → 腹膜：器官的「悬挂系统」，决定什么叫内位、间位、外位」走一遍本章判据 | 1115 | [`skill-xiaohua-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/03-xiaohua-xitong/outputs/skill-xiaohua-xitong.md) |
+| prompt | 消化器官的位置不是背出来的，是被系膜与腹膜挂住的 · 提示词 | — | 1178 | [`prompt-xiaohua-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/03-xiaohua-xitong/outputs/prompt-xiaohua-xitong.md) |
+| skill | 消化器官的位置不是背出来的，是被系膜与腹膜挂住的 | 消化器官的位置不是背出来的，是被系膜与腹膜挂住的——按「一条管道加两套腺：先分清管壁与导管 → 从口腔到肛管：管腔的形态变化就是功能的分工 → 肝与胆道：一套「入肝—出肝」的双向管道 → 腹膜：器官的「悬挂系统」，决定什么叫内位、间位、外位」走一遍本章判据 | 1067 | [`skill-xiaohua-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/03-xiaohua-xitong/outputs/skill-xiaohua-xitong.md) |
 
 #### 第 4 章 · 呼吸系统的每一段都在回答同一个问题：气走多远、被什么包住
 
@@ -18824,8 +18824,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 呼吸系统的每一段都在回答同一个问题：气走多远、被什么包住 · 提示词 | — | 1124 | [`prompt-huxi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/04-huxi-xitong/outputs/prompt-huxi-xitong.md) |
-| skill | 呼吸系统的每一段都在回答同一个问题：气走多远、被什么包住 | 呼吸系统的每一段都在回答同一个问题：气走多远、被什么包住——按「上呼吸道：把空气「预处理」的三段 → 气管与主支气管：分叉处的几何决定了后果 → 肺：分叶、肺段与两套血管 → 胸膜与纵隔：两层浆膜围出的负压腔」走一遍本章判据 | 1010 | [`skill-huxi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/04-huxi-xitong/outputs/skill-huxi-xitong.md) |
+| prompt | 呼吸系统的每一段都在回答同一个问题：气走多远、被什么包住 · 提示词 | — | 1145 | [`prompt-huxi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/04-huxi-xitong/outputs/prompt-huxi-xitong.md) |
+| skill | 呼吸系统的每一段都在回答同一个问题：气走多远、被什么包住 | 呼吸系统的每一段都在回答同一个问题：气走多远、被什么包住——按「上呼吸道：把空气「预处理」的三段 → 气管与主支气管：分叉处的几何决定了后果 → 肺：分叶、肺段与两套血管 → 胸膜与纵隔：两层浆膜围出的负压腔」走一遍本章判据 | 1027 | [`skill-huxi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/04-huxi-xitong/outputs/skill-huxi-xitong.md) |
 
 #### 第 5 章 · 排尿通路的难点不在管子本身，而在三处狭窄与两性末段的分野
 
@@ -18833,8 +18833,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 排尿通路的难点不在管子本身，而在三处狭窄与两性末段的分野 · 提示词 | — | 1181 | [`prompt-miniao-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/05-miniao-xitong/outputs/prompt-miniao-xitong.md) |
-| skill | 排尿通路的难点不在管子本身，而在三处狭窄与两性末段的分野 | 排尿通路的难点不在管子本身，而在三处狭窄与两性末段的分野——按「四个器官，一条连续通路 → 输尿管与膀胱：三处狭窄、一个三角 → 尿道：性别差异是一条可以推理的差异 → 观察与表述：先把「在哪一层」写出来」走一遍本章判据 | 1069 | [`skill-miniao-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/05-miniao-xitong/outputs/skill-miniao-xitong.md) |
+| prompt | 排尿通路的难点不在管子本身，而在三处狭窄与两性末段的分野 · 提示词 | — | 1163 | [`prompt-miniao-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/05-miniao-xitong/outputs/prompt-miniao-xitong.md) |
+| skill | 排尿通路的难点不在管子本身，而在三处狭窄与两性末段的分野 | 排尿通路的难点不在管子本身，而在三处狭窄与两性末段的分野——按「四个器官，一条连续通路 → 输尿管与膀胱：三处狭窄、一个三角 → 尿道：性别差异是一条可以推理的差异 → 观察与表述：先把「在哪一层」写出来」走一遍本章判据 | 1047 | [`skill-miniao-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/05-miniao-xitong/outputs/skill-miniao-xitong.md) |
 
 #### 第 6 章 · 生殖器官要按连续通路与同源对应来读，不能按名称逐个背诵
 
@@ -18842,8 +18842,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 生殖器官要按连续通路与同源对应来读，不能按名称逐个背诵 · 提示词 | — | 1328 | [`prompt-shengzhi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/06-shengzhi-xitong/outputs/prompt-shengzhi-xitong.md) |
-| skill | 生殖器官要按连续通路与同源对应来读，不能按名称逐个背诵 | 生殖器官要按连续通路与同源对应来读，不能按名称逐个背诵——按「男性：从睾丸到尿道的一条排精通路 → 女性：卵巢—输卵管—子宫—阴道 → 外生殖器、乳房与会阴：体表标志与盆底分层 → 年龄变化、周期与同源对应」走一遍本章判据 | 1219 | [`skill-shengzhi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/06-shengzhi-xitong/outputs/skill-shengzhi-xitong.md) |
+| prompt | 生殖器官要按连续通路与同源对应来读，不能按名称逐个背诵 · 提示词 | — | 1201 | [`prompt-shengzhi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/06-shengzhi-xitong/outputs/prompt-shengzhi-xitong.md) |
+| skill | 生殖器官要按连续通路与同源对应来读，不能按名称逐个背诵 | 生殖器官要按连续通路与同源对应来读，不能按名称逐个背诵——按「男性：从睾丸到尿道的一条排精通路 → 女性：卵巢—输卵管—子宫—阴道 → 外生殖器、乳房与会阴：体表标志与盆底分层 → 年龄变化、周期与同源对应」走一遍本章判据 | 1088 | [`skill-shengzhi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/06-shengzhi-xitong/outputs/skill-shengzhi-xitong.md) |
 
 #### 第 7 章 · 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走
 
@@ -18851,8 +18851,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 · 提示词 | — | 1158 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
-| skill | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走——按「两条环路与一套管道 → 心：位置、四腔与四组瓣膜 → 动脉：主干、分支规律与全身分布 → 静脉与淋巴：回流方向决定描述顺序」走一遍本章判据 | 1045 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
+| prompt | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 · 提示词 | — | 1179 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
+| skill | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走——按「两条环路与一套管道 → 心：位置、四腔与四组瓣膜 → 动脉：主干、分支规律与全身分布 → 静脉与淋巴：回流方向决定描述顺序」走一遍本章判据 | 1062 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
 | prompt | 管壁三层的厚薄比例，就是一段血管的功能简历 · 提示词 | — | 917 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
 | skill | 管壁三层的厚薄比例，就是一段血管的功能简历 | 管壁三层的厚薄比例，就是一段血管的功能简历——按「心壁三层与一道纤维隔 → 传导系统：三种细胞，一条时间线 → 动脉看中膜，静脉看外膜 → 毛细血管与微循环：交换发生在最薄的地方」走一遍本章判据 | 820 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
 
@@ -18862,8 +18862,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内分泌腺的形态差异，最后都落在「产物怎么进血」这一件事上 · 提示词 | — | 1152 | [`prompt-neifenmi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/08-neifenmi-xitong/outputs/prompt-neifenmi-xitong.md) |
-| skill | 内分泌腺的形态差异，最后都落在「产物怎么进血」这一件事上 | 内分泌腺的形态差异，最后都落在「产物怎么进血」这一件事上——按「三类结构与三条途径 → 六个腺体：位置、被膜与分部 → 结构、产物与血流：三者如何对齐 → 与神经—体液调节及藏象学说的类别对照」走一遍本章判据 | 1042 | [`skill-neifenmi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/08-neifenmi-xitong/outputs/skill-neifenmi-xitong.md) |
+| prompt | 内分泌腺的形态差异，最后都落在「产物怎么进血」这一件事上 · 提示词 | — | 1150 | [`prompt-neifenmi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/08-neifenmi-xitong/outputs/prompt-neifenmi-xitong.md) |
+| skill | 内分泌腺的形态差异，最后都落在「产物怎么进血」这一件事上 | 内分泌腺的形态差异，最后都落在「产物怎么进血」这一件事上——按「三类结构与三条途径 → 六个腺体：位置、被膜与分部 → 结构、产物与血流：三者如何对齐 → 与神经—体液调节及藏象学说的类别对照」走一遍本章判据 | 1036 | [`skill-neifenmi-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/08-neifenmi-xitong/outputs/skill-neifenmi-xitong.md) |
 
 #### 第 9 章 · 感觉器把刺激收进神经通路，辅助装置决定它收得准不准
 
@@ -18871,8 +18871,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 感觉器把刺激收进神经通路，辅助装置决定它收得准不准 · 提示词 | — | 1207 | [`prompt-ganjueqi.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/09-ganjueqi/outputs/prompt-ganjueqi.md) |
-| skill | 感觉器把刺激收进神经通路，辅助装置决定它收得准不准 | 感觉器把刺激收进神经通路，辅助装置决定它收得准不准——按「感觉器与感受器：两件事，不是一件 → 视器：三层壁、三件内容物、四类副器 → 前庭蜗器：外耳收声、中耳传声、内耳感声与感位 → 从感受器到中枢：四条通路与一组比较」走一遍本章判据 | 1093 | [`skill-ganjueqi.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/09-ganjueqi/outputs/skill-ganjueqi.md) |
+| prompt | 感觉器把刺激收进神经通路，辅助装置决定它收得准不准 · 提示词 | — | 1182 | [`prompt-ganjueqi.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/09-ganjueqi/outputs/prompt-ganjueqi.md) |
+| skill | 感觉器把刺激收进神经通路，辅助装置决定它收得准不准 | 感觉器把刺激收进神经通路，辅助装置决定它收得准不准——按「感觉器与感受器：两件事，不是一件 → 视器：三层壁、三件内容物、四类副器 → 前庭蜗器：外耳收声、中耳传声、内耳感声与感位 → 从感受器到中枢：四条通路与一组比较」走一遍本章判据 | 1064 | [`skill-ganjueqi.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/09-ganjueqi/outputs/skill-ganjueqi.md) |
 
 #### 第 10 章 · 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布
 
@@ -18880,8 +18880,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布 · 提示词 | — | 1297 | [`prompt-shenjing-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/10-shenjing-xitong/outputs/prompt-shenjing-xitong.md) |
-| skill | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布 | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布——按「脊髓与脊神经：节段、膨大与前后根 → 脑：脑干、小脑、间脑与大脑 → 传导通路：三级神经元与两处交叉 → 内脏神经、被膜、脑室与血管」走一遍本章判据 | 1186 | [`skill-shenjing-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/10-shenjing-xitong/outputs/skill-shenjing-xitong.md) |
+| prompt | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布 · 提示词 | — | 1232 | [`prompt-shenjing-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/10-shenjing-xitong/outputs/prompt-shenjing-xitong.md) |
+| skill | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布 | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布——按「脊髓与脊神经：节段、膨大与前后根 → 脑：脑干、小脑、间脑与大脑 → 传导通路：三级神经元与两处交叉 → 内脏神经、被膜、脑室与血管」走一遍本章判据 | 1117 | [`skill-shenjing-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/10-shenjing-xitong/outputs/skill-shenjing-xitong.md) |
 | prompt | 神经系统：全章最密的一节不是电，是抑制 · 提示词 | — | 1079 | [`prompt-shenjing-xitong.md`](../departments/09-jichu/06-shengli-xue/chapters/10-shenjing-xitong/outputs/prompt-shenjing-xitong.md) |
 | skill | 神经系统：全章最密的一节不是电，是抑制 | 神经系统：全章最密的一节不是电，是抑制——按「学习目标 → 正文 → 运行与验证 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 975 | [`skill-shenjing-xitong.md`](../departments/09-jichu/06-shengli-xue/chapters/10-shenjing-xitong/outputs/skill-shenjing-xitong.md) |
 
@@ -18949,8 +18949,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 · 提示词 | — | 1158 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
-| skill | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走——按「两条环路与一套管道 → 心：位置、四腔与四组瓣膜 → 动脉：主干、分支规律与全身分布 → 静脉与淋巴：回流方向决定描述顺序」走一遍本章判据 | 1045 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
+| prompt | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 · 提示词 | — | 1179 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
+| skill | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走——按「两条环路与一套管道 → 心：位置、四腔与四组瓣膜 → 动脉：主干、分支规律与全身分布 → 静脉与淋巴：回流方向决定描述顺序」走一遍本章判据 | 1062 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
 | prompt | 管壁三层的厚薄比例，就是一段血管的功能简历 · 提示词 | — | 917 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
 | skill | 管壁三层的厚薄比例，就是一段血管的功能简历 | 管壁三层的厚薄比例，就是一段血管的功能简历——按「心壁三层与一道纤维隔 → 传导系统：三种细胞，一条时间线 → 动脉看中膜，静脉看外膜 → 毛细血管与微循环：交换发生在最薄的地方」走一遍本章判据 | 820 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
 
@@ -19211,16 +19211,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19232,8 +19232,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 这门学科划的不是「细胞」这条线，是「可测的细胞状态」这条线 · 提示词 | — | 1003 | [`prompt-02-yixue-xibao-shengwuxue-gailun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/02-yixue-xibao-shengwuxue-gailun/outputs/prompt-02-yixue-xibao-shengwuxue-gailun.md) |
-| skill | 这门学科划的不是「细胞」这条线，是「可测的细胞状态」这条线 | 这门学科划的不是「细胞」这条线，是「可测的细胞状态」这条线——按「对象不是「细胞」，是「细胞的可测状态」 → 细胞学说的第三句，是一句方法论的承诺 → 三个尺度，三种强度的结论 → 体外模型能替代什么，不能替代什么」走一遍本章判据 | 906 | [`skill-yixue-xibao-shengwuxue-gailun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/02-yixue-xibao-shengwuxue-gailun/outputs/skill-yixue-xibao-shengwuxue-gailun.md) |
+| prompt | 这门学科划的不是「细胞」这条线，是「可测的细胞状态」这条线 · 提示词 | — | 1024 | [`prompt-02-yixue-xibao-shengwuxue-gailun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/02-yixue-xibao-shengwuxue-gailun/outputs/prompt-02-yixue-xibao-shengwuxue-gailun.md) |
+| skill | 这门学科划的不是「细胞」这条线，是「可测的细胞状态」这条线 | 这门学科划的不是「细胞」这条线，是「可测的细胞状态」这条线——按「对象不是「细胞」，是「细胞的可测状态」 → 细胞学说的第三句，是一句方法论的承诺 → 三个尺度，三种强度的结论 → 体外模型能替代什么，不能替代什么」走一遍本章判据 | 923 | [`skill-yixue-xibao-shengwuxue-gailun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/02-yixue-xibao-shengwuxue-gailun/outputs/skill-yixue-xibao-shengwuxue-gailun.md) |
 
 #### 第 3 章 · 细胞的大小不是自由选择，是表面积与体积算出来的一道硬账
 
@@ -19241,8 +19241,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 细胞的大小不是自由选择，是表面积与体积算出来的一道硬账 · 提示词 | — | 975 | [`prompt-03-xibao-gaishu.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/03-xibao-gaishu/outputs/prompt-03-xibao-gaishu.md) |
-| skill | 细胞的大小不是自由选择，是表面积与体积算出来的一道硬账 | 细胞的大小不是自由选择，是表面积与体积算出来的一道硬账——按「划分依据不是「有没有核」，而是「膜内有没有第二个隔间」 → 四种共同装置，一条共同约束 → 大小是被算出来的，不是被选出来的 → 形态是被功能约束出来的」走一遍本章判据 | 863 | [`skill-xibao-gaishu.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/03-xibao-gaishu/outputs/skill-xibao-gaishu.md) |
+| prompt | 细胞的大小不是自由选择，是表面积与体积算出来的一道硬账 · 提示词 | — | 1023 | [`prompt-03-xibao-gaishu.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/03-xibao-gaishu/outputs/prompt-03-xibao-gaishu.md) |
+| skill | 细胞的大小不是自由选择，是表面积与体积算出来的一道硬账 | 细胞的大小不是自由选择，是表面积与体积算出来的一道硬账——按「划分依据不是「有没有核」，而是「膜内有没有第二个隔间」 → 四种共同装置，一条共同约束 → 大小是被算出来的，不是被选出来的 → 形态是被功能约束出来的」走一遍本章判据 | 907 | [`skill-xibao-gaishu.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/03-xibao-gaishu/outputs/skill-xibao-gaishu.md) |
 
 #### 第 4 章 · 膜的本事不是「挡住」，是「让不该过的过得慢，让该过的过得快」
 
@@ -19250,8 +19250,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 膜的本事不是「挡住」，是「让不该过的过得慢，让该过的过得快」 · 提示词 | — | 1059 | [`prompt-04-xibaomo.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/04-xibaomo/outputs/prompt-04-xibaomo.md) |
-| skill | 膜的本事不是「挡住」，是「让不该过的过得慢，让该过的过得快」 | 膜的本事不是「挡住」，是「让不该过的过得慢，让该过的过得快」——按「模型被改过三次，每次都是被证据逼的 → 脂质：三条硬约束，决定了膜的物理性格 → 蛋白：三种结合方式，决定它能不能动 → 通透性：三层筛子叠在一起」走一遍本章判据 | 939 | [`skill-xibaomo.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/04-xibaomo/outputs/skill-xibaomo.md) |
+| prompt | 膜的本事不是「挡住」，是「让不该过的过得慢，让该过的过得快」 · 提示词 | — | 1037 | [`prompt-04-xibaomo.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/04-xibaomo/outputs/prompt-04-xibaomo.md) |
+| skill | 膜的本事不是「挡住」，是「让不该过的过得慢，让该过的过得快」 | 膜的本事不是「挡住」，是「让不该过的过得慢，让该过的过得快」——按「模型被改过三次，每次都是被证据逼的 → 脂质：三条硬约束，决定了膜的物理性格 → 蛋白：三种结合方式，决定它能不能动 → 通透性：三层筛子叠在一起」走一遍本章判据 | 913 | [`skill-xibaomo.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/04-xibaomo/outputs/skill-xibaomo.md) |
 
 #### 第 5 章 · 细胞质不是一锅汤，是一条有方向、有分区、要收费的流水线
 
@@ -19259,8 +19259,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 细胞质不是一锅汤，是一条有方向、有分区、要收费的流水线 · 提示词 | — | 917 | [`prompt-05-xibao-zhi.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/05-xibao-zhi/outputs/prompt-05-xibao-zhi.md) |
-| skill | 细胞质不是一锅汤，是一条有方向、有分区、要收费的流水线 | 细胞质不是一锅汤，是一条有方向、有分区、要收费的流水线——按「细胞质不是溶液：三条反驳「汤」的证据 → 内膜系统：一条从核膜出发的单向流水线 → 线粒体：两个膜、一条电子传递链、一个外来户的身世 → 蛋白的两种命运：共翻译与翻译后」走一遍本章判据 | 802 | [`skill-xibao-zhi.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/05-xibao-zhi/outputs/skill-xibao-zhi.md) |
+| prompt | 细胞质不是一锅汤，是一条有方向、有分区、要收费的流水线 · 提示词 | — | 938 | [`prompt-05-xibao-zhi.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/05-xibao-zhi/outputs/prompt-05-xibao-zhi.md) |
+| skill | 细胞质不是一锅汤，是一条有方向、有分区、要收费的流水线 | 细胞质不是一锅汤，是一条有方向、有分区、要收费的流水线——按「细胞质不是溶液：三条反驳「汤」的证据 → 内膜系统：一条从核膜出发的单向流水线 → 线粒体：两个膜、一条电子传递链、一个外来户的身世 → 蛋白的两种命运：共翻译与翻译后」走一遍本章判据 | 819 | [`skill-xibao-zhi.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/05-xibao-zhi/outputs/skill-xibao-zhi.md) |
 
 #### 第 6 章 · 核的全部本事，是让两米长的信息住进一间六微米的屋子还找得到
 
@@ -19268,8 +19268,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 核的全部本事，是让两米长的信息住进一间六微米的屋子还找得到 · 提示词 | — | 898 | [`prompt-06-xibao-he.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/06-xibao-he/outputs/prompt-06-xibao-he.md) |
-| skill | 核的全部本事，是让两米长的信息住进一间六微米的屋子还找得到 | 核的全部本事，是让两米长的信息住进一间六微米的屋子还找得到——按「核膜不是一道边界，是双向海关 → 两米怎么装进六微米：三级压缩 → 常染色质与异染色质：两种状态，不是两种物质 → 核仁：核里唯一「用显微镜就能看见的工厂」」走一遍本章判据 | 780 | [`skill-xibao-he.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/06-xibao-he/outputs/skill-xibao-he.md) |
+| prompt | 核的全部本事，是让两米长的信息住进一间六微米的屋子还找得到 · 提示词 | — | 955 | [`prompt-06-xibao-he.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/06-xibao-he/outputs/prompt-06-xibao-he.md) |
+| skill | 核的全部本事，是让两米长的信息住进一间六微米的屋子还找得到 | 核的全部本事，是让两米长的信息住进一间六微米的屋子还找得到——按「核膜不是一道边界，是双向海关 → 两米怎么装进六微米：三级压缩 → 常染色质与异染色质：两种状态，不是两种物质 → 核仁：核里唯一「用显微镜就能看见的工厂」」走一遍本章判据 | 833 | [`skill-xibao-he.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/06-xibao-he/outputs/skill-xibao-he.md) |
 
 #### 第 7 章 · 增殖、分化、衰老、死亡不是四件事，是同一个开关的四个位置
 
@@ -19277,8 +19277,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 增殖、分化、衰老、死亡不是四件事，是同一个开关的四个位置 · 提示词 | — | 1014 | [`prompt-07-zengzhi-fenhua-shuailao-siwang.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/07-zengzhi-fenhua-shuailao-siwang/outputs/prompt-07-zengzhi-fenhua-shuailao-siwang.md) |
-| skill | 增殖、分化、衰老、死亡不是四件事，是同一个开关的四个位置 | 增殖、分化、衰老、死亡不是四件事，是同一个开关的四个位置——按「周期不是四段路程，是三道闸 → 增殖要算两笔账：数量与保真 → 分化：不是丢掉基因，是锁住程序 → 衰老：三种计时器同时走」走一遍本章判据 | 919 | [`skill-zengzhi-fenhua-shuailao-siwang.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/07-zengzhi-fenhua-shuailao-siwang/outputs/skill-zengzhi-fenhua-shuailao-siwang.md) |
+| prompt | 增殖、分化、衰老、死亡不是四件事，是同一个开关的四个位置 · 提示词 | — | 1035 | [`prompt-07-zengzhi-fenhua-shuailao-siwang.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/07-zengzhi-fenhua-shuailao-siwang/outputs/prompt-07-zengzhi-fenhua-shuailao-siwang.md) |
+| skill | 增殖、分化、衰老、死亡不是四件事，是同一个开关的四个位置 | 增殖、分化、衰老、死亡不是四件事，是同一个开关的四个位置——按「周期不是四段路程，是三道闸 → 增殖要算两笔账：数量与保真 → 分化：不是丢掉基因，是锁住程序 → 衰老：三种计时器同时走」走一遍本章判据 | 936 | [`skill-zengzhi-fenhua-shuailao-siwang.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/07-zengzhi-fenhua-shuailao-siwang/outputs/skill-zengzhi-fenhua-shuailao-siwang.md) |
 
 #### 第 8 章 · 干细胞的门槛不是「什么都能变」，是「变了还能变回来」
 
@@ -19286,7 +19286,7 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 干细胞的门槛不是「什么都能变」，是「变了还能变回来」 · 提示词 | — | 1017 | [`prompt-08-ganxibao-yu-xibao-gongcheng.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/08-ganxibao-yu-xibao-gongcheng/outputs/prompt-08-ganxibao-yu-xibao-gongcheng.md) |
+| prompt | 干细胞的门槛不是「什么都能变」，是「变了还能变回来」 · 提示词 | — | 1021 | [`prompt-08-ganxibao-yu-xibao-gongcheng.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/08-ganxibao-yu-xibao-gongcheng/outputs/prompt-08-ganxibao-yu-xibao-gongcheng.md) |
 | skill | 干细胞的门槛不是「什么都能变」，是「变了还能变回来」 | 干细胞的门槛不是「什么都能变」，是「变了还能变回来」——按「干细胞的判据是两个可测能力，不是一个形容词 → 潜能的层级：从全能到专能 → 命运不全由细胞自己决定：微环境是另一半 → 重编程：把时钟往回拨的三条路」走一遍本章判据 | 921 | [`skill-ganxibao-yu-xibao-gongcheng.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/08-ganxibao-yu-xibao-gongcheng/outputs/skill-ganxibao-yu-xibao-gongcheng.md) |
 
 #### 第 9 章 · 遗传学研究的不是「病」，是「差异怎么传下去」
@@ -19295,8 +19295,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 遗传学研究的不是「病」，是「差异怎么传下去」 · 提示词 | — | 972 | [`prompt-09-yixue-yichuanxue-gailun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/09-yixue-yichuanxue-gailun/outputs/prompt-09-yixue-yichuanxue-gailun.md) |
-| skill | 遗传学研究的不是「病」，是「差异怎么传下去」 | 遗传学研究的不是「病」，是「差异怎么传下去」——按「从「病」转向「差异」，是一次单位换算 → 变异的三个尺度，各有各的检出方式 → 从变异到表型，中间有四道关 → 检测技术三代，各有各的「看得见」与「看不见」」走一遍本章判据 | 876 | [`skill-yixue-yichuanxue-gailun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/09-yixue-yichuanxue-gailun/outputs/skill-yixue-yichuanxue-gailun.md) |
+| prompt | 遗传学研究的不是「病」，是「差异怎么传下去」 · 提示词 | — | 955 | [`prompt-09-yixue-yichuanxue-gailun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/09-yixue-yichuanxue-gailun/outputs/prompt-09-yixue-yichuanxue-gailun.md) |
+| skill | 遗传学研究的不是「病」，是「差异怎么传下去」 | 遗传学研究的不是「病」，是「差异怎么传下去」——按「从「病」转向「差异」，是一次单位换算 → 变异的三个尺度，各有各的检出方式 → 从变异到表型，中间有四道关 → 检测技术三代，各有各的「看得见」与「看不见」」走一遍本章判据 | 855 | [`skill-yixue-yichuanxue-gailun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/09-yixue-yichuanxue-gailun/outputs/skill-yixue-yichuanxue-gailun.md) |
 
 #### 第 10 章 · 基因不是一段密码，是一段带标点、带批注、还会被剪接的文本
 
@@ -19304,8 +19304,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 基因不是一段密码，是一段带标点、带批注、还会被剪接的文本 · 提示词 | — | 996 | [`prompt-10-jiyin-ji-jiyin-tubian.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/10-jiyin-ji-jiyin-tubian/outputs/prompt-10-jiyin-ji-jiyin-tubian.md) |
-| skill | 基因不是一段密码，是一段带标点、带批注、还会被剪接的文本 | 基因不是一段密码，是一段带标点、带批注、还会被剪接的文本——按「基因的边界不是「一段编码」，是「一段有调控的单元」 → 遗传密码的三条性质，决定了突变的可能后果 → 简并是容错，不是「同义即无害」 → 突变按尺度与后果，各有一套分类」走一遍本章判据 | 891 | [`skill-jiyin-ji-jiyin-tubian.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/10-jiyin-ji-jiyin-tubian/outputs/skill-jiyin-ji-jiyin-tubian.md) |
+| prompt | 基因不是一段密码，是一段带标点、带批注、还会被剪接的文本 · 提示词 | — | 1018 | [`prompt-10-jiyin-ji-jiyin-tubian.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/10-jiyin-ji-jiyin-tubian/outputs/prompt-10-jiyin-ji-jiyin-tubian.md) |
+| skill | 基因不是一段密码，是一段带标点、带批注、还会被剪接的文本 | 基因不是一段密码，是一段带标点、带批注、还会被剪接的文本——按「基因的边界不是「一段编码」，是「一段有调控的单元」 → 遗传密码的三条性质，决定了突变的可能后果 → 简并是容错，不是「同义即无害」 → 突变按尺度与后果，各有一套分类」走一遍本章判据 | 909 | [`skill-jiyin-ji-jiyin-tubian.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/10-jiyin-ji-jiyin-tubian/outputs/skill-jiyin-ji-jiyin-tubian.md) |
 
 #### 第 11 章 · 3∶1 不是疾病的规律，是配子随机结合的算术
 
@@ -19313,8 +19313,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 3∶1 不是疾病的规律，是配子随机结合的算术 · 提示词 | — | 1117 | [`prompt-11-dan-jiyin-yichuan.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/11-dan-jiyin-yichuan/outputs/prompt-11-dan-jiyin-yichuan.md) |
-| skill | 3∶1 不是疾病的规律，是配子随机结合的算术 | 3∶1 不是疾病的规律，是配子随机结合的算术——按「比例来自配子，不来自疾病 → 五种传递方式，一张判别表 → 系谱只给三条线索，不要读出第四条 → 偏离理论比例的六个原因」走一遍本章判据 | 1015 | [`skill-dan-jiyin-yichuan.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/11-dan-jiyin-yichuan/outputs/skill-dan-jiyin-yichuan.md) |
+| prompt | 3∶1 不是疾病的规律，是配子随机结合的算术 · 提示词 | — | 1150 | [`prompt-11-dan-jiyin-yichuan.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/11-dan-jiyin-yichuan/outputs/prompt-11-dan-jiyin-yichuan.md) |
+| skill | 3∶1 不是疾病的规律，是配子随机结合的算术 | 3∶1 不是疾病的规律，是配子随机结合的算术——按「比例来自配子，不来自疾病 → 五种传递方式，一张判别表 → 系谱只给三条线索，不要读出第四条 → 偏离理论比例的六个原因」走一遍本章判据 | 1044 | [`skill-dan-jiyin-yichuan.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/11-dan-jiyin-yichuan/outputs/skill-dan-jiyin-yichuan.md) |
 
 #### 第 12 章 · 多基因病的遗传不是「传下去」，是「分布的一端被推过了线」
 
@@ -19322,8 +19322,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 多基因病的遗传不是「传下去」，是「分布的一端被推过了线」 · 提示词 | — | 972 | [`prompt-12-duo-jiyin-yichuan.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/12-duo-jiyin-yichuan/outputs/prompt-12-duo-jiyin-yichuan.md) |
-| skill | 多基因病的遗传不是「传下去」，是「分布的一端被推过了线」 | 多基因病的遗传不是「传下去」，是「分布的一端被推过了线」——按「连续性状与阈值：把「病」看成分布的一端 → 微效多基因的累加：风险为什么按平方根近似 → 遗传度不是「遗传决定的比例」 → 关联研究能说明什么、不能说明什么」走一遍本章判据 | 863 | [`skill-duo-jiyin-yichuan.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/12-duo-jiyin-yichuan/outputs/skill-duo-jiyin-yichuan.md) |
+| prompt | 多基因病的遗传不是「传下去」，是「分布的一端被推过了线」 · 提示词 | — | 994 | [`prompt-12-duo-jiyin-yichuan.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/12-duo-jiyin-yichuan/outputs/prompt-12-duo-jiyin-yichuan.md) |
+| skill | 多基因病的遗传不是「传下去」，是「分布的一端被推过了线」 | 多基因病的遗传不是「传下去」，是「分布的一端被推过了线」——按「连续性状与阈值：把「病」看成分布的一端 → 微效多基因的累加：风险为什么按平方根近似 → 遗传度不是「遗传决定的比例」 → 关联研究能说明什么、不能说明什么」走一遍本章判据 | 881 | [`skill-duo-jiyin-yichuan.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/12-duo-jiyin-yichuan/outputs/skill-duo-jiyin-yichuan.md) |
 
 #### 第 13 章 · 核型分析做的事，是把一条连续的信息流切成四十六段可数的实物
 
@@ -19331,8 +19331,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 核型分析做的事，是把一条连续的信息流切成四十六段可数的实物 · 提示词 | — | 1158 | [`prompt-13-renlei-ranse-ti-yu-ranse-ti-bing.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/13-renlei-ranse-ti-yu-ranse-ti-bing/outputs/prompt-13-renlei-ranse-ti-yu-ranse-ti-bing.md) |
-| skill | 核型分析做的事，是把一条连续的信息流切成四十六段可数的实物 | 核型分析做的事，是把一条连续的信息流切成四十六段可数的实物——按「核型是一份「可数化」的成果，不是一张照片 → 四十六条的意义不在「数目」，在「配对」 → 数目异常：为什么有的三体能活，有的不能 → 结构异常：平衡与不平衡，是两种完全不同的临床问题」走一遍本章判据 | 1063 | [`skill-renlei-ranse-ti-yu-ranse-ti-bing.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/13-renlei-ranse-ti-yu-ranse-ti-bing/outputs/skill-renlei-ranse-ti-yu-ranse-ti-bing.md) |
+| prompt | 核型分析做的事，是把一条连续的信息流切成四十六段可数的实物 · 提示词 | — | 1074 | [`prompt-13-renlei-ranse-ti-yu-ranse-ti-bing.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/13-renlei-ranse-ti-yu-ranse-ti-bing/outputs/prompt-13-renlei-ranse-ti-yu-ranse-ti-bing.md) |
+| skill | 核型分析做的事，是把一条连续的信息流切成四十六段可数的实物 | 核型分析做的事，是把一条连续的信息流切成四十六段可数的实物——按「核型是一份「可数化」的成果，不是一张照片 → 四十六条的意义不在「数目」，在「配对」 → 数目异常：为什么有的三体能活，有的不能 → 结构异常：平衡与不平衡，是两种完全不同的临床问题」走一遍本章判据 | 975 | [`skill-renlei-ranse-ti-yu-ranse-ti-bing.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/13-renlei-ranse-ti-yu-ranse-ti-bing/outputs/skill-renlei-ranse-ti-yu-ranse-ti-bing.md) |
 
 #### 第 14 章 · 群体遗传学算的不是「谁会病」，是「这个变异在这个人群里能待多久」
 
@@ -19340,8 +19340,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 群体遗传学算的不是「谁会病」，是「这个变异在这个人群里能待多久」 · 提示词 | — | 936 | [`prompt-14-qunti-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/14-qunti-yichuan-xue/outputs/prompt-14-qunti-yichuan-xue.md) |
-| skill | 群体遗传学算的不是「谁会病」，是「这个变异在这个人群里能待多久」 | 群体遗传学算的不是「谁会病」，是「这个变异在这个人群里能待多久」——按「哈迪-温伯格平衡：五个前提，三条推论 → 平衡不是「不变」，是「没有力量时的默认」 → 五种力量，各自改变频率的方式不同 → 携带者为什么远多于患者」走一遍本章判据 | 823 | [`skill-qunti-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/14-qunti-yichuan-xue/outputs/skill-qunti-yichuan-xue.md) |
+| prompt | 群体遗传学算的不是「谁会病」，是「这个变异在这个人群里能待多久」 · 提示词 | — | 958 | [`prompt-14-qunti-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/14-qunti-yichuan-xue/outputs/prompt-14-qunti-yichuan-xue.md) |
+| skill | 群体遗传学算的不是「谁会病」，是「这个变异在这个人群里能待多久」 | 群体遗传学算的不是「谁会病」，是「这个变异在这个人群里能待多久」——按「哈迪-温伯格平衡：五个前提，三条推论 → 平衡不是「不变」，是「没有力量时的默认」 → 五种力量，各自改变频率的方式不同 → 携带者为什么远多于患者」走一遍本章判据 | 841 | [`skill-qunti-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/14-qunti-yichuan-xue/outputs/skill-qunti-yichuan-xue.md) |
 
 #### 第 15 章 · 临床遗传学最难的环节不是测出变异，是把变异说成人话
 
@@ -19350,7 +19350,7 @@
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
 | prompt | 临床遗传学最难的环节不是测出变异，是把变异说成人话 · 提示词 | — | 1123 | [`prompt-15-linchuang-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/15-linchuang-yichuan-xue/outputs/prompt-15-linchuang-yichuan-xue.md) |
-| skill | 临床遗传学最难的环节不是测出变异，是把变异说成人话 | 临床遗传学最难的环节不是测出变异，是把变异说成人话——按「四个动作，次序不能颠倒 → 表型先行：为什么「先测后想」会失败 → 结果只有五档，但每一档都要给证据 → 意义未明变异：不是「再测一次」，是「补证据」」走一遍本章判据 | 1021 | [`skill-linchuang-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/15-linchuang-yichuan-xue/outputs/skill-linchuang-yichuan-xue.md) |
+| skill | 临床遗传学最难的环节不是测出变异，是把变异说成人话 | 临床遗传学最难的环节不是测出变异，是把变异说成人话——按「四个动作，次序不能颠倒 → 表型先行：为什么「先测后想」会失败 → 结果只有五档，但每一档都要给证据 → 意义未明变异：不是「再测一次」，是「补证据」」走一遍本章判据 | 1017 | [`skill-linchuang-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/15-linchuang-yichuan-xue/outputs/skill-linchuang-yichuan-xue.md) |
 
 #### 第 16 章 · 中医讲「禀赋」，讲的不是基因，是「一个人从父母那里带来的起点与限度」
 
@@ -19358,8 +19358,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中医讲「禀赋」，讲的不是基因，是「一个人从父母那里带来的起点与限度」 · 提示词 | — | 1031 | [`prompt-16-zhongyi-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/16-zhongyi-yichuan-xue/outputs/prompt-16-zhongyi-yichuan-xue.md) |
-| skill | 中医讲「禀赋」，讲的不是基因，是「一个人从父母那里带来的起点与限度」 | 中医讲「禀赋」，讲的不是基因，是「一个人从父母那里带来的起点与限度」——按「先立界限：这是两套描述，不是两个版本的理论 → 三个概念，各自的判据与限度 → 古籍里的「遗传」表述，原意是什么 → 可对读的三处，与不可对读的三处」走一遍本章判据 | 918 | [`skill-zhongyi-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/16-zhongyi-yichuan-xue/outputs/skill-zhongyi-yichuan-xue.md) |
+| prompt | 中医讲「禀赋」，讲的不是基因，是「一个人从父母那里带来的起点与限度」 · 提示词 | — | 966 | [`prompt-16-zhongyi-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/16-zhongyi-yichuan-xue/outputs/prompt-16-zhongyi-yichuan-xue.md) |
+| skill | 中医讲「禀赋」，讲的不是基因，是「一个人从父母那里带来的起点与限度」 | 中医讲「禀赋」，讲的不是基因，是「一个人从父母那里带来的起点与限度」——按「先立界限：这是两套描述，不是两个版本的理论 → 三个概念，各自的判据与限度 → 古籍里的「遗传」表述，原意是什么 → 可对读的三处，与不可对读的三处」走一遍本章判据 | 849 | [`skill-zhongyi-yichuan-xue.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/16-zhongyi-yichuan-xue/outputs/skill-zhongyi-yichuan-xue.md) |
 
 ### 正常人体学
 
@@ -19371,8 +19371,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 人体不是零件的堆叠，而是可逐层追问的构造体系 · 提示词 | — | 1070 | [`prompt-01-gaishu-yu-cengci.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/01-gaishu-yu-cengci/outputs/prompt-01-gaishu-yu-cengci.md) |
-| skill | 人体不是零件的堆叠，而是可逐层追问的构造体系 | 人体不是零件的堆叠，而是可逐层追问的构造体系——按「六级台阶：从化学层到整体层，每一级都在回答不同的问题 → 九个系统与八类联系：归并的依据是功能相近，不是位置相邻 → 方位、切面与体表标志：把位置说成别人能够复现的句子 → 观察、记录与标本伦理：描述能力是练出来的，红线是守出来的」走一遍本章判据 | 967 | [`skill-gaishu-yu-cengci.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/01-gaishu-yu-cengci/outputs/skill-gaishu-yu-cengci.md) |
+| prompt | 人体不是零件的堆叠，而是可逐层追问的构造体系 · 提示词 | — | 1091 | [`prompt-01-gaishu-yu-cengci.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/01-gaishu-yu-cengci/outputs/prompt-01-gaishu-yu-cengci.md) |
+| skill | 人体不是零件的堆叠，而是可逐层追问的构造体系 | 人体不是零件的堆叠，而是可逐层追问的构造体系——按「六级台阶：从化学层到整体层，每一级都在回答不同的问题 → 九个系统与八类联系：归并的依据是功能相近，不是位置相邻 → 方位、切面与体表标志：把位置说成别人能够复现的句子 → 观察、记录与标本伦理：描述能力是练出来的，红线是守出来的」走一遍本章判据 | 984 | [`skill-gaishu-yu-cengci.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/01-gaishu-yu-cengci/outputs/skill-gaishu-yu-cengci.md) |
 
 #### 第 2 章 · 四类基本组织不是分类摆件，而是功能的四个前置条件
 
@@ -19380,8 +19380,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四类基本组织不是分类摆件，而是功能的四个前置条件 · 提示词 | — | 1006 | [`prompt-02-xibao-yu-jiben-zuzhi.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/02-xibao-yu-jiben-zuzhi/outputs/prompt-02-xibao-yu-jiben-zuzhi.md) |
-| skill | 四类基本组织不是分类摆件，而是功能的四个前置条件 | 四类基本组织不是分类摆件，而是功能的四个前置条件——按「细胞的三段结构：分隔与交流并存，才是膜的基本特点 → 上皮组织：一道屏障与一条分泌线 → 结缔组织与肌组织：支架、运输与收缩的三套逻辑 → 神经组织与再生修复：方向性、网络与等级差」走一遍本章判据 | 905 | [`skill-xibao-yu-jiben-zuzhi.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/02-xibao-yu-jiben-zuzhi/outputs/skill-xibao-yu-jiben-zuzhi.md) |
+| prompt | 四类基本组织不是分类摆件，而是功能的四个前置条件 · 提示词 | — | 1027 | [`prompt-02-xibao-yu-jiben-zuzhi.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/02-xibao-yu-jiben-zuzhi/outputs/prompt-02-xibao-yu-jiben-zuzhi.md) |
+| skill | 四类基本组织不是分类摆件，而是功能的四个前置条件 | 四类基本组织不是分类摆件，而是功能的四个前置条件——按「细胞的三段结构：分隔与交流并存，才是膜的基本特点 → 上皮组织：一道屏障与一条分泌线 → 结缔组织与肌组织：支架、运输与收缩的三套逻辑 → 神经组织与再生修复：方向性、网络与等级差」走一遍本章判据 | 922 | [`skill-xibao-yu-jiben-zuzhi.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/02-xibao-yu-jiben-zuzhi/outputs/skill-xibao-yu-jiben-zuzhi.md) |
 
 #### 第 3 章 · 发育的每一个阶段都是下一阶段的前提，顺序本身就是知识
 
@@ -19389,8 +19389,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 发育的每一个阶段都是下一阶段的前提，顺序本身就是知识 · 提示词 | — | 1041 | [`prompt-03-fasheng-yu-fayu-gaishu.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/03-fasheng-yu-fayu-gaishu/outputs/prompt-03-fasheng-yu-fayu-gaishu.md) |
-| skill | 发育的每一个阶段都是下一阶段的前提，顺序本身就是知识 | 发育的每一个阶段都是下一阶段的前提，顺序本身就是知识——按「受精到胚泡：三级形态台阶，一级也不能跳 → 双层到三层：原条是那道门，胚层是全章的挂靠点 → 三胚层来源：一条可反查的归属线 → 胎膜、胎盘与发育异常：三条通路与分类的边界」走一遍本章判据 | 940 | [`skill-fasheng-yu-fayu-gaishu.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/03-fasheng-yu-fayu-gaishu/outputs/skill-fasheng-yu-fayu-gaishu.md) |
+| prompt | 发育的每一个阶段都是下一阶段的前提，顺序本身就是知识 · 提示词 | — | 1062 | [`prompt-03-fasheng-yu-fayu-gaishu.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/03-fasheng-yu-fayu-gaishu/outputs/prompt-03-fasheng-yu-fayu-gaishu.md) |
+| skill | 发育的每一个阶段都是下一阶段的前提，顺序本身就是知识 | 发育的每一个阶段都是下一阶段的前提，顺序本身就是知识——按「受精到胚泡：三级形态台阶，一级也不能跳 → 双层到三层：原条是那道门，胚层是全章的挂靠点 → 三胚层来源：一条可反查的归属线 → 胎膜、胎盘与发育异常：三条通路与分类的边界」走一遍本章判据 | 957 | [`skill-fasheng-yu-fayu-gaishu.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/03-fasheng-yu-fayu-gaishu/outputs/skill-fasheng-yu-fayu-gaishu.md) |
 
 #### 第 4 章 · 骨是支架、关节是许可、肌是动力，三者缺一动作就不成立
 
@@ -19398,8 +19398,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨是支架、关节是许可、肌是动力，三者缺一动作就不成立 · 提示词 | — | 1009 | [`prompt-04-yundong-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/04-yundong-xitong/outputs/prompt-04-yundong-xitong.md) |
-| skill | 骨是支架、关节是许可、肌是动力，三者缺一动作就不成立 | 骨是支架、关节是许可、肌是动力，三者缺一动作就不成立——按「骨：四类形态与三层构造，各回答一个问题 → 骨连结：直接与间接两类，关节的三件基本构造 → 肌：形态、构造、辅助结构与分群 → 体表标志、观察要点与功能联系：把结构变成可交接的句子」走一遍本章判据 | 900 | [`skill-yundong-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/04-yundong-xitong/outputs/skill-yundong-xitong.md) |
+| prompt | 骨是支架、关节是许可、肌是动力，三者缺一动作就不成立 · 提示词 | — | 1030 | [`prompt-04-yundong-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/04-yundong-xitong/outputs/prompt-04-yundong-xitong.md) |
+| skill | 骨是支架、关节是许可、肌是动力，三者缺一动作就不成立 | 骨是支架、关节是许可、肌是动力，三者缺一动作就不成立——按「骨：四类形态与三层构造，各回答一个问题 → 骨连结：直接与间接两类，关节的三件基本构造 → 肌：形态、构造、辅助结构与分群 → 体表标志、观察要点与功能联系：把结构变成可交接的句子」走一遍本章判据 | 917 | [`skill-yundong-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/04-yundong-xitong/outputs/skill-yundong-xitong.md) |
 
 #### 第 5 章 · 消化管是一条连续流水线，每一处褶皱都在为吸收记账
 
@@ -19407,8 +19407,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 消化管是一条连续流水线，每一处褶皱都在为吸收记账 · 提示词 | — | 1025 | [`prompt-05-xiaohua-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/05-xiaohua-xitong/outputs/prompt-05-xiaohua-xitong.md) |
-| skill | 消化管是一条连续流水线，每一处褶皱都在为吸收记账 | 消化管是一条连续流水线，每一处褶皱都在为吸收记账——按「一条管道、四层管壁，各段按功能改写形态 → 三套腺体：唾液腺看开口，肝看管道，胰看两系并存 → 腹膜：两层浆膜与它折叠出来的三类结构 → 消化与吸收：两条轴、一个顺序、三层放大」走一遍本章判据 | 918 | [`skill-xiaohua-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/05-xiaohua-xitong/outputs/skill-xiaohua-xitong.md) |
+| prompt | 消化管是一条连续流水线，每一处褶皱都在为吸收记账 · 提示词 | — | 1046 | [`prompt-05-xiaohua-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/05-xiaohua-xitong/outputs/prompt-05-xiaohua-xitong.md) |
+| skill | 消化管是一条连续流水线，每一处褶皱都在为吸收记账 | 消化管是一条连续流水线，每一处褶皱都在为吸收记账——按「一条管道、四层管壁，各段按功能改写形态 → 三套腺体：唾液腺看开口，肝看管道，胰看两系并存 → 腹膜：两层浆膜与它折叠出来的三类结构 → 消化与吸收：两条轴、一个顺序、三层放大」走一遍本章判据 | 935 | [`skill-xiaohua-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/05-xiaohua-xitong/outputs/skill-xiaohua-xitong.md) |
 
 #### 第 6 章 · 呼吸不是把气吸进来，而是把胸腔的一次形变换成一次交换
 
@@ -19416,8 +19416,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 呼吸不是把气吸进来，而是把胸腔的一次形变换成一次交换 · 提示词 | — | 1083 | [`prompt-06-huxi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/06-huxi-xitong/outputs/prompt-06-huxi-xitong.md) |
-| skill | 呼吸不是把气吸进来，而是把胸腔的一次形变换成一次交换 | 呼吸不是把气吸进来，而是把胸腔的一次形变换成一次交换——按「上下呼吸道：支架成分沿路径递减，功能重心随之移动 → 肺：分叶、肺门与肺小叶，三级归属不要混 → 胸膜与纵隔：密闭与负压，是肺能跟着胸廓走的唯一理由 → 通气、换气与调节：三个环节、两类阻力、四条调节通路」走一遍本章判据 | 971 | [`skill-huxi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/06-huxi-xitong/outputs/skill-huxi-xitong.md) |
+| prompt | 呼吸不是把气吸进来，而是把胸腔的一次形变换成一次交换 · 提示词 | — | 1104 | [`prompt-06-huxi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/06-huxi-xitong/outputs/prompt-06-huxi-xitong.md) |
+| skill | 呼吸不是把气吸进来，而是把胸腔的一次形变换成一次交换 | 呼吸不是把气吸进来，而是把胸腔的一次形变换成一次交换——按「上下呼吸道：支架成分沿路径递减，功能重心随之移动 → 肺：分叶、肺门与肺小叶，三级归属不要混 → 胸膜与纵隔：密闭与负压，是肺能跟着胸廓走的唯一理由 → 通气、换气与调节：三个环节、两类阻力、四条调节通路」走一遍本章判据 | 988 | [`skill-huxi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/06-huxi-xitong/outputs/skill-huxi-xitong.md) |
 
 #### 第 7 章 · 尿不是滤出来的，而是滤过之后被逐段改写的结果
 
@@ -19425,8 +19425,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 尿不是滤出来的，而是滤过之后被逐段改写的结果 · 提示词 | — | 999 | [`prompt-07-miniao-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/07-miniao-xitong/outputs/prompt-07-miniao-xitong.md) |
-| skill | 尿不是滤出来的，而是滤过之后被逐段改写的结果 | 尿不是滤出来的，而是滤过之后被逐段改写的结果——按「肾的形态与位置：肾门、肾窦、肾蒂是一套关系 → 剖面与微细：分区是框架，肾单位才是基本单位 → 尿生成三环节：滤过看屏障，重吸收看刷状缘，浓缩看髓袢 → 输尿管道与调节：三处狭窄、一个三角、两类体液因素」走一遍本章判据 | 893 | [`skill-miniao-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/07-miniao-xitong/outputs/skill-miniao-xitong.md) |
+| prompt | 尿不是滤出来的，而是滤过之后被逐段改写的结果 · 提示词 | — | 1020 | [`prompt-07-miniao-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/07-miniao-xitong/outputs/prompt-07-miniao-xitong.md) |
+| skill | 尿不是滤出来的，而是滤过之后被逐段改写的结果 | 尿不是滤出来的，而是滤过之后被逐段改写的结果——按「肾的形态与位置：肾门、肾窦、肾蒂是一套关系 → 剖面与微细：分区是框架，肾单位才是基本单位 → 尿生成三环节：滤过看屏障，重吸收看刷状缘，浓缩看髓袢 → 输尿管道与调节：三处狭窄、一个三角、两类体液因素」走一遍本章判据 | 910 | [`skill-miniao-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/07-miniao-xitong/outputs/skill-miniao-xitong.md) |
 
 #### 第 8 章 · 生殖系统的关键在于一条通路，而不在于器官清单
 
@@ -19434,8 +19434,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 生殖系统的关键在于一条通路，而不在于器官清单 · 提示词 | — | 1029 | [`prompt-08-shengzhi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/08-shengzhi-xitong/outputs/prompt-08-shengzhi-xitong.md) |
-| skill | 生殖系统的关键在于一条通路，而不在于器官清单 | 生殖系统的关键在于一条通路，而不在于器官清单——按「男性生殖器官：生精小管在内，一条管道通到体外 → 女性生殖器官：卵巢是起点，子宫是可改写的容器 → 生殖过程：从细胞发生到着床，四个环节依次衔接 → 乳腺与会阴：两个容易被略过、却最常被问到的结构」走一遍本章判据 | 925 | [`skill-shengzhi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/08-shengzhi-xitong/outputs/skill-shengzhi-xitong.md) |
+| prompt | 生殖系统的关键在于一条通路，而不在于器官清单 · 提示词 | — | 1050 | [`prompt-08-shengzhi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/08-shengzhi-xitong/outputs/prompt-08-shengzhi-xitong.md) |
+| skill | 生殖系统的关键在于一条通路，而不在于器官清单 | 生殖系统的关键在于一条通路，而不在于器官清单——按「男性生殖器官：生精小管在内，一条管道通到体外 → 女性生殖器官：卵巢是起点，子宫是可改写的容器 → 生殖过程：从细胞发生到着床，四个环节依次衔接 → 乳腺与会阴：两个容易被略过、却最常被问到的结构」走一遍本章判据 | 942 | [`skill-shengzhi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/08-shengzhi-xitong/outputs/skill-shengzhi-xitong.md) |
 
 #### 第 9 章 · 两条回路、四道瓣膜、一套传导：心既是泵，也是路由
 
@@ -19443,8 +19443,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 两条回路、四道瓣膜、一套传导：心既是泵，也是路由 · 提示词 | — | 1032 | [`prompt-09-maiguan-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/09-maiguan-xitong/outputs/prompt-09-maiguan-xitong.md) |
-| skill | 两条回路、四道瓣膜、一套传导：心既是泵，也是路由 | 两条回路、四道瓣膜、一套传导：心既是泵，也是路由——按「心：外形、心腔与四道瓣膜，血流只有一个方向 → 心壁、纤维支架与传导系统：起搏点在前，通路在后 → 动脉、静脉与毛细血管：三段血管，三套结构逻辑 → 淋巴与两条回路：从盲端起始，到静脉角闭合」走一遍本章判据 | 925 | [`skill-maiguan-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/09-maiguan-xitong/outputs/skill-maiguan-xitong.md) |
+| prompt | 两条回路、四道瓣膜、一套传导：心既是泵，也是路由 · 提示词 | — | 1053 | [`prompt-09-maiguan-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/09-maiguan-xitong/outputs/prompt-09-maiguan-xitong.md) |
+| skill | 两条回路、四道瓣膜、一套传导：心既是泵，也是路由 | 两条回路、四道瓣膜、一套传导：心既是泵，也是路由——按「心：外形、心腔与四道瓣膜，血流只有一个方向 → 心壁、纤维支架与传导系统：起搏点在前，通路在后 → 动脉、静脉与毛细血管：三段血管，三套结构逻辑 → 淋巴与两条回路：从盲端起始，到静脉角闭合」走一遍本章判据 | 942 | [`skill-maiguan-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/09-maiguan-xitong/outputs/skill-maiguan-xitong.md) |
 
 #### 第 10 章 · 感觉器官要记的不是层数，而是刺激在哪一层变成信号
 
@@ -19452,8 +19452,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 感觉器官要记的不是层数，而是刺激在哪一层变成信号 · 提示词 | — | 1018 | [`prompt-10-ganjue-qiguan.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/10-ganjue-qiguan/outputs/prompt-10-ganjue-qiguan.md) |
-| skill | 感觉器官要记的不是层数，而是刺激在哪一层变成信号 | 感觉器官要记的不是层数，而是刺激在哪一层变成信号——按「三个器官，同一条链：结构先落地，刺激才有落点 → 换能：全章唯一的功能硬核，也是三种器官真正的共同点 → 排成一张表之后，能问出教材没问的四个问题 → 运行与验证」走一遍本章判据 | 909 | [`skill-ganjue-qiguan.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/10-ganjue-qiguan/outputs/skill-ganjue-qiguan.md) |
+| prompt | 感觉器官要记的不是层数，而是刺激在哪一层变成信号 · 提示词 | — | 1076 | [`prompt-10-ganjue-qiguan.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/10-ganjue-qiguan/outputs/prompt-10-ganjue-qiguan.md) |
+| skill | 感觉器官要记的不是层数，而是刺激在哪一层变成信号 | 感觉器官要记的不是层数，而是刺激在哪一层变成信号——按「三个器官，同一条链：结构先落地，刺激才有落点 → 换能：全章唯一的功能硬核，也是三种器官真正的共同点 → 排成一张表之后，能问出教材没问的四个问题 → 三段、三层、一类细胞：感觉器官的判据只有一条链」走一遍本章判据 | 963 | [`skill-ganjue-qiguan.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/10-ganjue-qiguan/outputs/skill-ganjue-qiguan.md) |
 
 #### 第 11 章 · 神经系统的分层不是目录，而是信号必须逐级换手的地方
 
@@ -19461,8 +19461,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 神经系统的分层不是目录，而是信号必须逐级换手的地方 · 提示词 | — | 1094 | [`prompt-11-shenjing-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/11-shenjing-xitong/outputs/prompt-11-shenjing-xitong.md) |
-| skill | 神经系统的分层不是目录，而是信号必须逐级换手的地方 | 神经系统的分层不是目录，而是信号必须逐级换手的地方——按「三种口径，一根纤维的三个名字 → 通路只记三个数字：几级、在哪儿换元、在哪儿交叉 → 从反射到高级功能：结构清单解释不了的那一半 → 运行与验证」走一遍本章判据 | 986 | [`skill-shenjing-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/11-shenjing-xitong/outputs/skill-shenjing-xitong.md) |
+| prompt | 神经系统的分层不是目录，而是信号必须逐级换手的地方 · 提示词 | — | 1153 | [`prompt-11-shenjing-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/11-shenjing-xitong/outputs/prompt-11-shenjing-xitong.md) |
+| skill | 神经系统的分层不是目录，而是信号必须逐级换手的地方 | 神经系统的分层不是目录，而是信号必须逐级换手的地方——按「三种口径，一根纤维的三个名字 → 通路只记三个数字：几级、在哪儿换元、在哪儿交叉 → 从反射到高级功能：结构清单解释不了的那一半 → 三个数字之外还有两条判据：节段与丛、核与束」走一遍本章判据 | 1041 | [`skill-shenjing-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/11-shenjing-xitong/outputs/skill-shenjing-xitong.md) |
 
 #### 第 12 章 · 内分泌的层级不是官阶，而是一条能自己踩刹车的回路
 
@@ -19470,8 +19470,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内分泌的层级不是官阶，而是一条能自己踩刹车的回路 · 提示词 | — | 1121 | [`prompt-12-neifenmi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/12-neifenmi-xitong/outputs/prompt-12-neifenmi-xitong.md) |
-| skill | 内分泌的层级不是官阶，而是一条能自己踩刹车的回路 | 内分泌的层级不是官阶，而是一条能自己踩刹车的回路——按「没有导管，所以慢而久：腺体结构里唯一要紧的那句话 → 激素的两条分岔：溶在什么里，就决定在哪儿受体 → 六级连线：把轴系与反馈画在同一张图上 → 运行与验证」走一遍本章判据 | 1014 | [`skill-neifenmi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/12-neifenmi-xitong/outputs/skill-neifenmi-xitong.md) |
+| prompt | 内分泌的层级不是官阶，而是一条能自己踩刹车的回路 · 提示词 | — | 1182 | [`prompt-12-neifenmi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/12-neifenmi-xitong/outputs/prompt-12-neifenmi-xitong.md) |
+| skill | 内分泌的层级不是官阶，而是一条能自己踩刹车的回路 | 内分泌的层级不是官阶，而是一条能自己踩刹车的回路——按「没有导管，所以慢而久：腺体结构里唯一要紧的那句话 → 激素的两条分岔：溶在什么里，就决定在哪儿受体 → 六级连线：把轴系与反馈画在同一张图上 → 激素不是开关：为什么剂量与反应只能写档位」走一遍本章判据 | 1071 | [`skill-neifenmi-xitong.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/12-neifenmi-xitong/outputs/skill-neifenmi-xitong.md) |
 
 #### 第 13 章 · 稳态不是「不变」，而是一条允许波动的容差带
 
@@ -19479,8 +19479,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 稳态不是「不变」，而是一条允许波动的容差带 · 提示词 | — | 1083 | [`prompt-13-xueye-yu-neihuanjing.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/13-xueye-yu-neihuanjing/outputs/prompt-13-xueye-yu-neihuanjing.md) |
-| skill | 稳态不是「不变」，而是一条允许波动的容差带 | 稳态不是「不变」，而是一条允许波动的容差带——按「血液：唯一被装进管道的细胞外液 → 五项特性，其实归到四个守恒 → 内环境与稳态：三段液体、两个界面、一个闭环 → 运行与验证」走一遍本章判据 | 984 | [`skill-xueye-yu-neihuanjing.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/13-xueye-yu-neihuanjing/outputs/skill-xueye-yu-neihuanjing.md) |
+| prompt | 稳态不是「不变」，而是一条允许波动的容差带 · 提示词 | — | 1151 | [`prompt-13-xueye-yu-neihuanjing.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/13-xueye-yu-neihuanjing/outputs/prompt-13-xueye-yu-neihuanjing.md) |
+| skill | 稳态不是「不变」，而是一条允许波动的容差带 | 稳态不是「不变」，而是一条允许波动的容差带——按「血液：唯一被装进管道的细胞外液 → 五项特性，其实归到四个守恒 → 内环境与稳态：三段液体、两个界面、一个闭环 → 五项特性各自的判据：为什么只能给方向，不能给点」走一遍本章判据 | 1048 | [`skill-xueye-yu-neihuanjing.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/13-xueye-yu-neihuanjing/outputs/skill-xueye-yu-neihuanjing.md) |
 
 #### 第 14 章 · 循环与呼吸不是两个系统，是一条链的两段
 
@@ -19488,8 +19488,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 循环与呼吸不是两个系统，是一条链的两段 · 提示词 | — | 1036 | [`prompt-14-xunhuan-huxi-tiaojie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/14-xunhuan-huxi-tiaojie/outputs/prompt-14-xunhuan-huxi-tiaojie.md) |
-| skill | 循环与呼吸不是两个系统，是一条链的两段 | 循环与呼吸不是两个系统，是一条链的两段——按「心脏：两个泵、一套节律、一条不可颠倒的顺序 → 血管：三段分工，一段做缓冲，一段做阻力，一段做容量 → 呼吸：一次通气要靠三道力学，一次交换只靠一处膜 → 协同：三个交接点，一套四段链」走一遍本章判据 | 939 | [`skill-xunhuan-huxi-tiaojie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/14-xunhuan-huxi-tiaojie/outputs/skill-xunhuan-huxi-tiaojie.md) |
+| prompt | 循环与呼吸不是两个系统，是一条链的两段 · 提示词 | — | 1088 | [`prompt-14-xunhuan-huxi-tiaojie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/14-xunhuan-huxi-tiaojie/outputs/prompt-14-xunhuan-huxi-tiaojie.md) |
+| skill | 循环与呼吸不是两个系统，是一条链的两段 | 循环与呼吸不是两个系统，是一条链的两段——按「心脏：两个泵、一套节律、一条不可颠倒的顺序 → 血管：三段分工，一段做缓冲，一段做阻力，一段做容量 → 呼吸：一次通气要靠三道力学，一次交换只靠一处膜 → 协同：三个交接点，一套四段链」走一遍本章判据 | 987 | [`skill-xunhuan-huxi-tiaojie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/14-xunhuan-huxi-tiaojie/outputs/skill-xunhuan-huxi-tiaojie.md) |
 
 #### 第 15 章 · 吸收的关键不是「吃进去」，而是面积与回流同时到位
 
@@ -19497,8 +19497,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 吸收的关键不是「吃进去」，而是面积与回流同时到位 · 提示词 | — | 909 | [`prompt-15-xiaohua-nengliang-daixie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/15-xiaohua-nengliang-daixie/outputs/prompt-15-xiaohua-nengliang-daixie.md) |
-| skill | 吸收的关键不是「吃进去」，而是面积与回流同时到位 | 吸收的关键不是「吃进去」，而是面积与回流同时到位——按「消化是两条线并行：一条改外形，一条改分子 → 吸收：三个条件同时成立，缺一个都吸不好 → 能量：四条去路，一个必须说清的条件 → 运行与验证」走一遍本章判据 | 811 | [`skill-xiaohua-nengliang-daixie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/15-xiaohua-nengliang-daixie/outputs/skill-xiaohua-nengliang-daixie.md) |
+| prompt | 吸收的关键不是「吃进去」，而是面积与回流同时到位 · 提示词 | — | 983 | [`prompt-15-xiaohua-nengliang-daixie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/15-xiaohua-nengliang-daixie/outputs/prompt-15-xiaohua-nengliang-daixie.md) |
+| skill | 吸收的关键不是「吃进去」，而是面积与回流同时到位 | 吸收的关键不是「吃进去」，而是面积与回流同时到位——按「消化是两条线并行：一条改外形，一条改分子 → 吸收：三个条件同时成立，缺一个都吸不好 → 能量：四条去路，一个必须说清的条件 → 吸收的判据：三个条件各判一件事，不能说「吸收好」」走一遍本章判据 | 881 | [`skill-xiaohua-nengliang-daixie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/15-xiaohua-nengliang-daixie/outputs/skill-xiaohua-nengliang-daixie.md) |
 
 #### 第 16 章 · 排出有四条路，体温只靠四个散热点收尾
 
@@ -19506,8 +19506,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 排出有四条路，体温只靠四个散热点收尾 · 提示词 | — | 955 | [`prompt-16-paixie-tiwen-tiye.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/16-paixie-tiwen-tiye/outputs/prompt-16-paixie-tiwen-tiye.md) |
-| skill | 排出有四条路，体温只靠四个散热点收尾 | 排出有四条路，体温只靠四个散热点收尾——按「肾：五个环节里，只有两个方向 → 体液与电解质：三个房室、三道界面、三个环节 → 体温：产热看状态，散热看环境 → 一本账与四类关系」走一遍本章判据 | 856 | [`skill-paixie-tiwen-tiye.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/16-paixie-tiwen-tiye/outputs/skill-paixie-tiwen-tiye.md) |
+| prompt | 排出有四条路，体温只靠四个散热点收尾 · 提示词 | — | 1013 | [`prompt-16-paixie-tiwen-tiye.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/16-paixie-tiwen-tiye/outputs/prompt-16-paixie-tiwen-tiye.md) |
+| skill | 排出有四条路，体温只靠四个散热点收尾 | 排出有四条路，体温只靠四个散热点收尾——按「肾：五个环节里，只有两个方向 → 体液与电解质：三个房室、三道界面、三个环节 → 体温：产热看状态，散热看环境 → 一本账与四类关系」走一遍本章判据 | 910 | [`skill-paixie-tiwen-tiye.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/16-paixie-tiwen-tiye/outputs/skill-paixie-tiwen-tiye.md) |
 
 #### 第 17 章 · 三种调节的分界不在快慢，而在谁不需要被指挥
 
@@ -19515,8 +19515,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 三种调节的分界不在快慢，而在谁不需要被指挥 · 提示词 | — | 912 | [`prompt-17-zhengti-tiaojie-baohu.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/17-zhengti-tiaojie-baohu/outputs/prompt-17-zhengti-tiaojie-baohu.md) |
-| skill | 三种调节的分界不在快慢，而在谁不需要被指挥 | 三种调节的分界不在快慢，而在谁不需要被指挥——按「三种调节：各有一条不可替代的判据 → 整体调节：三个阶段、一个闭环、两类配合 → 保护与边界：把「要求」写清，才能不越界 → 运行与验证」走一遍本章判据 | 814 | [`skill-zhengti-tiaojie-baohu.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/17-zhengti-tiaojie-baohu/outputs/skill-zhengti-tiaojie-baohu.md) |
+| prompt | 三种调节的分界不在快慢，而在谁不需要被指挥 · 提示词 | — | 983 | [`prompt-17-zhengti-tiaojie-baohu.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/17-zhengti-tiaojie-baohu/outputs/prompt-17-zhengti-tiaojie-baohu.md) |
+| skill | 三种调节的分界不在快慢，而在谁不需要被指挥 | 三种调节的分界不在快慢，而在谁不需要被指挥——按「三种调节：各有一条不可替代的判据 → 整体调节：三个阶段、一个闭环、两类配合 → 保护与边界：把「要求」写清，才能不越界 → 同一现象里的三种调节：怎么分账」走一遍本章判据 | 881 | [`skill-zhengti-tiaojie-baohu.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/17-zhengti-tiaojie-baohu/outputs/skill-zhengti-tiaojie-baohu.md) |
 
 #### 第 18 章 · 知识库的价值不在存了多少条，而在每条都写得出依据与边界
 
@@ -19524,8 +19524,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 · 提示词 | — | 1200 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
-| skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1090 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
+| prompt | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 · 提示词 | — | 1264 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
+| skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1150 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 968 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 857 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1022 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
@@ -19559,16 +19559,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19652,8 +19652,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布 · 提示词 | — | 1297 | [`prompt-shenjing-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/10-shenjing-xitong/outputs/prompt-shenjing-xitong.md) |
-| skill | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布 | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布——按「脊髓与脊神经：节段、膨大与前后根 → 脑：脑干、小脑、间脑与大脑 → 传导通路：三级神经元与两处交叉 → 内脏神经、被膜、脑室与血管」走一遍本章判据 | 1186 | [`skill-shenjing-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/10-shenjing-xitong/outputs/skill-shenjing-xitong.md) |
+| prompt | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布 · 提示词 | — | 1232 | [`prompt-shenjing-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/10-shenjing-xitong/outputs/prompt-shenjing-xitong.md) |
+| skill | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布 | 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布——按「脊髓与脊神经：节段、膨大与前后根 → 脑：脑干、小脑、间脑与大脑 → 传导通路：三级神经元与两处交叉 → 内脏神经、被膜、脑室与血管」走一遍本章判据 | 1117 | [`skill-shenjing-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/10-shenjing-xitong/outputs/skill-shenjing-xitong.md) |
 | prompt | 神经系统：全章最密的一节不是电，是抑制 · 提示词 | — | 1079 | [`prompt-shenjing-xitong.md`](../departments/09-jichu/06-shengli-xue/chapters/10-shenjing-xitong/outputs/prompt-shenjing-xitong.md) |
 | skill | 神经系统：全章最密的一节不是电，是抑制 | 神经系统：全章最密的一节不是电，是抑制——按「学习目标 → 正文 → 运行与验证 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 975 | [`skill-shenjing-xitong.md`](../departments/09-jichu/06-shengli-xue/chapters/10-shenjing-xitong/outputs/skill-shenjing-xitong.md) |
 
@@ -19694,16 +19694,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19715,8 +19715,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 糖的身份由羟基的朝向决定，甜不甜与认不认得是两件事 · 提示词 | — | 859 | [`prompt-tang-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/02-tang-huaxue/outputs/prompt-tang-huaxue.md) |
-| skill | 糖的身份由羟基的朝向决定，甜不甜与认不认得是两件事 | 糖的身份由羟基的朝向决定，甜不甜与认不认得是两件事——按「单糖：一个羰基加若干羟基，手性问题从这里开始 → 环化与端基：α 与 β 决定糖苷键的命运 → 糖苷键：键型与连接位置决定还原性 → 多糖：同一个葡萄糖，三种键型三种材料」走一遍本章判据 | 758 | [`skill-tang-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/02-tang-huaxue/outputs/skill-tang-huaxue.md) |
+| prompt | 糖的身份由羟基的朝向决定，甜不甜与认不认得是两件事 · 提示词 | — | 880 | [`prompt-tang-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/02-tang-huaxue/outputs/prompt-tang-huaxue.md) |
+| skill | 糖的身份由羟基的朝向决定，甜不甜与认不认得是两件事 | 糖的身份由羟基的朝向决定，甜不甜与认不认得是两件事——按「单糖：一个羰基加若干羟基，手性问题从这里开始 → 环化与端基：α 与 β 决定糖苷键的命运 → 糖苷键：键型与连接位置决定还原性 → 多糖：同一个葡萄糖，三种键型三种材料」走一遍本章判据 | 775 | [`skill-tang-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/02-tang-huaxue/outputs/skill-tang-huaxue.md) |
 
 #### 第 3 章 · 脂质不溶于水不是缺陷，是它被选来做膜与储能的原因
 
@@ -19724,8 +19724,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脂质不溶于水不是缺陷，是它被选来做膜与储能的原因 · 提示词 | — | 802 | [`prompt-zhizhi-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/03-zhizhi-huaxue/outputs/prompt-zhizhi-huaxue.md) |
-| skill | 脂质不溶于水不是缺陷，是它被选来做膜与储能的原因 | 脂质不溶于水不是缺陷，是它被选来做膜与储能的原因——按「脂肪酸：碳链长度与双键数目决定一切 → 脂肪：储能密度与两个化工指标 → 磷脂：双亲性产生膜 → 糖脂与胆固醇：一个做识别，一个调流动性」走一遍本章判据 | 704 | [`skill-zhizhi-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/03-zhizhi-huaxue/outputs/skill-zhizhi-huaxue.md) |
+| prompt | 脂质不溶于水不是缺陷，是它被选来做膜与储能的原因 · 提示词 | — | 823 | [`prompt-zhizhi-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/03-zhizhi-huaxue/outputs/prompt-zhizhi-huaxue.md) |
+| skill | 脂质不溶于水不是缺陷，是它被选来做膜与储能的原因 | 脂质不溶于水不是缺陷，是它被选来做膜与储能的原因——按「脂肪酸：碳链长度与双键数目决定一切 → 脂肪：储能密度与两个化工指标 → 磷脂：双亲性产生膜 → 糖脂与胆固醇：一个做识别，一个调流动性」走一遍本章判据 | 721 | [`skill-zhizhi-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/03-zhizhi-huaxue/outputs/skill-zhizhi-huaxue.md) |
 
 #### 第 4 章 · 蛋白质的功能写在序列里，但要等折叠完成才读得出来
 
@@ -19733,8 +19733,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 蛋白质的功能写在序列里，但要等折叠完成才读得出来 · 提示词 | — | 792 | [`prompt-danbaizhi-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/04-danbaizhi-huaxue/outputs/prompt-danbaizhi-huaxue.md) |
-| skill | 蛋白质的功能写在序列里，但要等折叠完成才读得出来 | 蛋白质的功能写在序列里，但要等折叠完成才读得出来——按「二十种氨基酸：侧链决定一切 → 肽键与肽平面：两个自由度 → 一级到四级结构：四个层次，四种信息 → 性质：变性、紫外吸收、等电点」走一遍本章判据 | 697 | [`skill-danbaizhi-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/04-danbaizhi-huaxue/outputs/skill-danbaizhi-huaxue.md) |
+| prompt | 蛋白质的功能写在序列里，但要等折叠完成才读得出来 · 提示词 | — | 813 | [`prompt-danbaizhi-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/04-danbaizhi-huaxue/outputs/prompt-danbaizhi-huaxue.md) |
+| skill | 蛋白质的功能写在序列里，但要等折叠完成才读得出来 | 蛋白质的功能写在序列里，但要等折叠完成才读得出来——按「二十种氨基酸：侧链决定一切 → 肽键与肽平面：两个自由度 → 一级到四级结构：四个层次，四种信息 → 性质：变性、紫外吸收、等电点」走一遍本章判据 | 714 | [`skill-danbaizhi-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/04-danbaizhi-huaxue/outputs/skill-danbaizhi-huaxue.md) |
 
 #### 第 5 章 · 碱基配对只有一种几何解，核酸才能同时做储存与复制
 
@@ -19742,8 +19742,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 碱基配对只有一种几何解，核酸才能同时做储存与复制 · 提示词 | — | 840 | [`prompt-hesuan-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/05-hesuan-huaxue/outputs/prompt-hesuan-huaxue.md) |
-| skill | 碱基配对只有一种几何解，核酸才能同时做储存与复制 | 碱基配对只有一种几何解，核酸才能同时做储存与复制——按「核苷酸：碱基、戊糖、磷酸三件套 → 一级结构：磷酸二酯键与方向 → DNA 二级结构：双螺旋的几何是唯一的 → RNA 的结构类别与折叠」走一遍本章判据 | 742 | [`skill-hesuan-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/05-hesuan-huaxue/outputs/skill-hesuan-huaxue.md) |
+| prompt | 碱基配对只有一种几何解，核酸才能同时做储存与复制 · 提示词 | — | 858 | [`prompt-hesuan-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/05-hesuan-huaxue/outputs/prompt-hesuan-huaxue.md) |
+| skill | 碱基配对只有一种几何解，核酸才能同时做储存与复制 | 碱基配对只有一种几何解，核酸才能同时做储存与复制——按「核苷酸：碱基、戊糖、磷酸三件套 → 一级结构：磷酸二酯键与方向 → DNA 二级结构：双螺旋的几何是唯一的 → RNA 的结构类别与折叠」走一遍本章判据 | 756 | [`skill-hesuan-huaxue.md`](../departments/09-jichu/07-shenghua-xue/chapters/05-hesuan-huaxue/outputs/skill-hesuan-huaxue.md) |
 
 #### 第 6 章 · 酶的高效来自降低活化能，专一来自形状互补
 
@@ -19751,8 +19751,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 酶的高效来自降低活化能，专一来自形状互补 · 提示词 | — | 755 | [`prompt-mei.md`](../departments/09-jichu/07-shenghua-xue/chapters/06-mei/outputs/prompt-mei.md) |
-| skill | 酶的高效来自降低活化能，专一来自形状互补 | 酶的高效来自降低活化能，专一来自形状互补——按「活性中心与辅因子：酶靠一小块地方干活 → 催化机制：四种手段，一个目的 → 动力学：米氏方程能回答什么 → 抑制：三种可逆类型的判据」走一遍本章判据 | 651 | [`skill-mei.md`](../departments/09-jichu/07-shenghua-xue/chapters/06-mei/outputs/skill-mei.md) |
+| prompt | 酶的高效来自降低活化能，专一来自形状互补 · 提示词 | — | 865 | [`prompt-mei.md`](../departments/09-jichu/07-shenghua-xue/chapters/06-mei/outputs/prompt-mei.md) |
+| skill | 酶的高效来自降低活化能，专一来自形状互补 | 酶的高效来自降低活化能，专一来自形状互补——按「活性中心与辅因子：酶靠一小块地方干活 → 催化机制：四种手段，一个目的 → 动力学：米氏方程能回答什么 → 抑制：三种可逆类型的判据」走一遍本章判据 | 757 | [`skill-mei.md`](../departments/09-jichu/07-shenghua-xue/chapters/06-mei/outputs/skill-mei.md) |
 
 #### 第 7 章 · 维生素本身不供能，它的价值在辅酶那一半
 
@@ -19760,8 +19760,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 维生素本身不供能，它的价值在辅酶那一半 · 提示词 | — | 777 | [`prompt-weishengsu-yu-weiliang-yuansu.md`](../departments/09-jichu/07-shenghua-xue/chapters/07-weishengsu-yu-weiliang-yuansu/outputs/prompt-weishengsu-yu-weiliang-yuansu.md) |
-| skill | 维生素本身不供能，它的价值在辅酶那一半 | 维生素本身不供能，它的价值在辅酶那一半——按「水溶性维生素：B 族与辅酶的对照 → 脂溶性维生素：四个方向 → 微量元素：八种元素，三类角色 → 脂溶性与水溶性的差别：四个维度」走一遍本章判据 | 700 | [`skill-weishengsu-yu-weiliang-yuansu.md`](../departments/09-jichu/07-shenghua-xue/chapters/07-weishengsu-yu-weiliang-yuansu/outputs/skill-weishengsu-yu-weiliang-yuansu.md) |
+| prompt | 维生素本身不供能，它的价值在辅酶那一半 · 提示词 | — | 802 | [`prompt-weishengsu-yu-weiliang-yuansu.md`](../departments/09-jichu/07-shenghua-xue/chapters/07-weishengsu-yu-weiliang-yuansu/outputs/prompt-weishengsu-yu-weiliang-yuansu.md) |
+| skill | 维生素本身不供能，它的价值在辅酶那一半 | 维生素本身不供能，它的价值在辅酶那一半——按「水溶性维生素：B 族与辅酶的对照 → 脂溶性维生素：四个方向 → 微量元素：八种元素，三类角色 → 脂溶性与水溶性的差别：四个维度」走一遍本章判据 | 721 | [`skill-weishengsu-yu-weiliang-yuansu.md`](../departments/09-jichu/07-shenghua-xue/chapters/07-weishengsu-yu-weiliang-yuansu/outputs/skill-weishengsu-yu-weiliang-yuansu.md) |
 
 #### 第 8 章 · 呼吸链不是管道，是按氧化还原电位排好的一组能量台阶
 
@@ -19769,8 +19769,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 呼吸链不是管道，是按氧化还原电位排好的一组能量台阶 · 提示词 | — | 874 | [`prompt-shengwu-yanghua-yu-nengliang.md`](../departments/09-jichu/07-shenghua-xue/chapters/08-shengwu-yanghua-yu-nengliang/outputs/prompt-shengwu-yanghua-yu-nengliang.md) |
-| skill | 呼吸链不是管道，是按氧化还原电位排好的一组能量台阶 | 呼吸链不是管道，是按氧化还原电位排好的一组能量台阶——按「生物氧化的特点：与燃烧同终点，不同路径 → 呼吸链：两条路线，四个复合体 → 氧化磷酸化：质子梯度才是中间货币 → 高能化合物与能量货币」走一遍本章判据 | 790 | [`skill-shengwu-yanghua-yu-nengliang.md`](../departments/09-jichu/07-shenghua-xue/chapters/08-shengwu-yanghua-yu-nengliang/outputs/skill-shengwu-yanghua-yu-nengliang.md) |
+| prompt | 呼吸链不是管道，是按氧化还原电位排好的一组能量台阶 · 提示词 | — | 856 | [`prompt-shengwu-yanghua-yu-nengliang.md`](../departments/09-jichu/07-shenghua-xue/chapters/08-shengwu-yanghua-yu-nengliang/outputs/prompt-shengwu-yanghua-yu-nengliang.md) |
+| skill | 呼吸链不是管道，是按氧化还原电位排好的一组能量台阶 | 呼吸链不是管道，是按氧化还原电位排好的一组能量台阶——按「生物氧化的特点：与燃烧同终点，不同路径 → 呼吸链：两条路线，四个复合体 → 氧化磷酸化：质子梯度才是中间货币 → 高能化合物与能量货币」走一遍本章判据 | 768 | [`skill-shengwu-yanghua-yu-nengliang.md`](../departments/09-jichu/07-shenghua-xue/chapters/08-shengwu-yanghua-yu-nengliang/outputs/skill-shengwu-yanghua-yu-nengliang.md) |
 
 #### 第 9 章 · 血糖稳住不靠某一步强，靠三条去路与两条来路互相顶着
 
@@ -19778,8 +19778,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 血糖稳住不靠某一步强，靠三条去路与两条来路互相顶着 · 提示词 | — | 818 | [`prompt-tang-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/09-tang-daixie/outputs/prompt-tang-daixie.md) |
-| skill | 血糖稳住不靠某一步强，靠三条去路与两条来路互相顶着 | 血糖稳住不靠某一步强，靠三条去路与两条来路互相顶着——按「糖酵解：十步、三个不可逆点、净两个 ATP → 丙酮酸的去向：两条路，取决于氧与组织 → 糖异生：绕开三个不可逆点，要四个酶 → 糖原与磷酸戊糖途径：储存与还原力」走一遍本章判据 | 717 | [`skill-tang-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/09-tang-daixie/outputs/skill-tang-daixie.md) |
+| prompt | 血糖稳住不靠某一步强，靠三条去路与两条来路互相顶着 · 提示词 | — | 839 | [`prompt-tang-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/09-tang-daixie/outputs/prompt-tang-daixie.md) |
+| skill | 血糖稳住不靠某一步强，靠三条去路与两条来路互相顶着 | 血糖稳住不靠某一步强，靠三条去路与两条来路互相顶着——按「糖酵解：十步、三个不可逆点、净两个 ATP → 丙酮酸的去向：两条路，取决于氧与组织 → 糖异生：绕开三个不可逆点，要四个酶 → 糖原与磷酸戊糖途径：储存与还原力」走一遍本章判据 | 734 | [`skill-tang-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/09-tang-daixie/outputs/skill-tang-daixie.md) |
 
 #### 第 10 章 · 脂肪是能量的仓库，但仓门由激素与载脂蛋白两把钥匙管着
 
@@ -19787,8 +19787,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脂肪是能量的仓库，但仓门由激素与载脂蛋白两把钥匙管着 · 提示词 | — | 776 | [`prompt-zhizhi-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/10-zhizhi-daixie/outputs/prompt-zhizhi-daixie.md) |
-| skill | 脂肪是能量的仓库，但仓门由激素与载脂蛋白两把钥匙管着 | 脂肪是能量的仓库，但仓门由激素与载脂蛋白两把钥匙管着——按「消化吸收：先分散，再水解，再打包 → 脂肪动员与 β-氧化：四步一轮 → 酮体：肝造不用，脑用来代饭 → 脂肪酸合成：与氧化三处对立」走一遍本章判据 | 675 | [`skill-zhizhi-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/10-zhizhi-daixie/outputs/skill-zhizhi-daixie.md) |
+| prompt | 脂肪是能量的仓库，但仓门由激素与载脂蛋白两把钥匙管着 · 提示词 | — | 822 | [`prompt-zhizhi-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/10-zhizhi-daixie/outputs/prompt-zhizhi-daixie.md) |
+| skill | 脂肪是能量的仓库，但仓门由激素与载脂蛋白两把钥匙管着 | 脂肪是能量的仓库，但仓门由激素与载脂蛋白两把钥匙管着——按「消化吸收：先分散，再水解，再打包 → 脂肪动员与 β-氧化：四步一轮 → 酮体：肝造不用，脑用来代饭 → 脂肪酸合成：与氧化三处对立」走一遍本章判据 | 717 | [`skill-zhizhi-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/10-zhizhi-daixie/outputs/skill-zhizhi-daixie.md) |
 
 #### 第 11 章 · 氨基酸的氮比碳难处理，所以身体把它转成尿素排掉
 
@@ -19796,8 +19796,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 氨基酸的氮比碳难处理，所以身体把它转成尿素排掉 · 提示词 | — | 799 | [`prompt-anjisuan-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/11-anjisuan-daixie/outputs/prompt-anjisuan-daixie.md) |
-| skill | 氨基酸的氮比碳难处理，所以身体把它转成尿素排掉 | 氨基酸的氮比碳难处理，所以身体把它转成尿素排掉——按「营养作用与必需氨基酸 → 消化吸收与氨的来源 → 脱氨基：转氨、氧化脱氨、联合脱氨 → 氨的转运与尿素循环」走一遍本章判据 | 703 | [`skill-anjisuan-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/11-anjisuan-daixie/outputs/skill-anjisuan-daixie.md) |
+| prompt | 氨基酸的氮比碳难处理，所以身体把它转成尿素排掉 · 提示词 | — | 821 | [`prompt-anjisuan-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/11-anjisuan-daixie/outputs/prompt-anjisuan-daixie.md) |
+| skill | 氨基酸的氮比碳难处理，所以身体把它转成尿素排掉 | 氨基酸的氮比碳难处理，所以身体把它转成尿素排掉——按「营养作用与必需氨基酸 → 消化吸收与氨的来源 → 脱氨基：转氨、氧化脱氨、联合脱氨 → 氨的转运与尿素循环」走一遍本章判据 | 721 | [`skill-anjisuan-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/11-anjisuan-daixie/outputs/skill-anjisuan-daixie.md) |
 
 #### 第 12 章 · 碱基环能否被打开，决定了核苷酸代谢的两条终点与两套药理
 
@@ -19805,8 +19805,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 碱基环能否被打开，决定了核苷酸代谢的两条终点与两套药理 · 提示词 | — | 1223 | [`prompt-hegansuan-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/12-hegansuan-daixie/outputs/prompt-hegansuan-daixie.md) |
-| skill | 碱基环能否被打开，决定了核苷酸代谢的两条终点与两套药理 | 碱基环能否被打开，决定了核苷酸代谢的两条终点与两套药理——按「两条终点：一个留环，一个开环 → 从头合成：一个先借糖，一个先成环 → 抗代谢物：不是毒，是「长得像」 → 调节：反馈管住起点，协同管住比例」走一遍本章判据 | 1115 | [`skill-hegansuan-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/12-hegansuan-daixie/outputs/skill-hegansuan-daixie.md) |
+| prompt | 碱基环能否被打开，决定了核苷酸代谢的两条终点与两套药理 · 提示词 | — | 1237 | [`prompt-hegansuan-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/12-hegansuan-daixie/outputs/prompt-hegansuan-daixie.md) |
+| skill | 碱基环能否被打开，决定了核苷酸代谢的两条终点与两套药理 | 碱基环能否被打开，决定了核苷酸代谢的两条终点与两套药理——按「两条终点：一个留环，一个开环 → 从头合成：一个先借糖，一个先成环 → 抗代谢物：不是毒，是「长得像」 → 调节：反馈管住起点，协同管住比例」走一遍本章判据 | 1125 | [`skill-hegansuan-daixie.md`](../departments/09-jichu/07-shenghua-xue/chapters/12-hegansuan-daixie/outputs/skill-hegansuan-daixie.md) |
 
 #### 第 13 章 · 代谢调节的要害不在开关，而在多条途径争夺同一个中间产物池
 
@@ -19814,8 +19814,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 代谢调节的要害不在开关，而在多条途径争夺同一个中间产物池 · 提示词 | — | 964 | [`prompt-daixie-tiaojie.md`](../departments/09-jichu/07-shenghua-xue/chapters/13-daixie-tiaojie/outputs/prompt-daixie-tiaojie.md) |
-| skill | 代谢调节的要害不在开关，而在多条途径争夺同一个中间产物池 | 代谢调节的要害不在开关，而在多条途径争夺同一个中间产物池——按「交汇点与分支点：调节只发生在「抢」的地方 → 区室化：先把相反方向隔开，才谈得上同时进行 → 关键酶：快调与慢调是两套时标 → 级联：信号如何从 1 放大到上万」走一遍本章判据 | 853 | [`skill-daixie-tiaojie.md`](../departments/09-jichu/07-shenghua-xue/chapters/13-daixie-tiaojie/outputs/skill-daixie-tiaojie.md) |
+| prompt | 代谢调节的要害不在开关，而在多条途径争夺同一个中间产物池 · 提示词 | — | 986 | [`prompt-daixie-tiaojie.md`](../departments/09-jichu/07-shenghua-xue/chapters/13-daixie-tiaojie/outputs/prompt-daixie-tiaojie.md) |
+| skill | 代谢调节的要害不在开关，而在多条途径争夺同一个中间产物池 | 代谢调节的要害不在开关，而在多条途径争夺同一个中间产物池——按「交汇点与分支点：调节只发生在「抢」的地方 → 区室化：先把相反方向隔开，才谈得上同时进行 → 关键酶：快调与慢调是两套时标 → 级联：信号如何从 1 放大到上万」走一遍本章判据 | 871 | [`skill-daixie-tiaojie.md`](../departments/09-jichu/07-shenghua-xue/chapters/13-daixie-tiaojie/outputs/skill-daixie-tiaojie.md) |
 
 #### 第 14 章 · 血液把全身代谢摊进一管样本，判读靠的是成分之间的比值
 
@@ -19823,8 +19823,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 血液把全身代谢摊进一管样本，判读靠的是成分之间的比值 · 提示词 | — | 1174 | [`prompt-xueye-shenghua.md`](../departments/09-jichu/07-shenghua-xue/chapters/14-xueye-shenghua/outputs/prompt-xueye-shenghua.md) |
-| skill | 血液把全身代谢摊进一管样本，判读靠的是成分之间的比值 | 血液把全身代谢摊进一管样本，判读靠的是成分之间的比值——按「血浆蛋白：占量最大的那个管的是物理，不是化学 → 非蛋白氮：一张清单，尿素占了半壁 → 红细胞没有线粒体：一切都要从糖酵解算起 → 血红素：两头在骨髓与肝，中间卡在一把酶上」走一遍本章判据 | 1065 | [`skill-xueye-shenghua.md`](../departments/09-jichu/07-shenghua-xue/chapters/14-xueye-shenghua/outputs/skill-xueye-shenghua.md) |
+| prompt | 血液把全身代谢摊进一管样本，判读靠的是成分之间的比值 · 提示词 | — | 1196 | [`prompt-xueye-shenghua.md`](../departments/09-jichu/07-shenghua-xue/chapters/14-xueye-shenghua/outputs/prompt-xueye-shenghua.md) |
+| skill | 血液把全身代谢摊进一管样本，判读靠的是成分之间的比值 | 血液把全身代谢摊进一管样本，判读靠的是成分之间的比值——按「血浆蛋白：占量最大的那个管的是物理，不是化学 → 非蛋白氮：一张清单，尿素占了半壁 → 红细胞没有线粒体：一切都要从糖酵解算起 → 血红素：两头在骨髓与肝，中间卡在一把酶上」走一遍本章判据 | 1083 | [`skill-xueye-shenghua.md`](../departments/09-jichu/07-shenghua-xue/chapters/14-xueye-shenghua/outputs/skill-xueye-shenghua.md) |
 
 #### 第 15 章 · 肝脏把不溶于水的东西改造成溶于水，代价是中间产物可能更毒
 
@@ -19832,8 +19832,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肝脏把不溶于水的东西改造成溶于水，代价是中间产物可能更毒 · 提示词 | — | 1062 | [`prompt-gandan-shenghua.md`](../departments/09-jichu/07-shenghua-xue/chapters/15-gandan-shenghua/outputs/prompt-gandan-shenghua.md) |
-| skill | 肝脏把不溶于水的东西改造成溶于水，代价是中间产物可能更毒 | 肝脏把不溶于水的东西改造成溶于水，代价是中间产物可能更毒——按「双重血供与分区：解剖就是代谢的顺序 → 生物转化：把脂溶性改造成水溶性，两相不是两步 → 代价：第一相可能把无毒变成有毒 → 胆汁酸：胆固醇唯一的批量出口」走一遍本章判据 | 952 | [`skill-gandan-shenghua.md`](../departments/09-jichu/07-shenghua-xue/chapters/15-gandan-shenghua/outputs/skill-gandan-shenghua.md) |
+| prompt | 肝脏把不溶于水的东西改造成溶于水，代价是中间产物可能更毒 · 提示词 | — | 1109 | [`prompt-gandan-shenghua.md`](../departments/09-jichu/07-shenghua-xue/chapters/15-gandan-shenghua/outputs/prompt-gandan-shenghua.md) |
+| skill | 肝脏把不溶于水的东西改造成溶于水，代价是中间产物可能更毒 | 肝脏把不溶于水的东西改造成溶于水，代价是中间产物可能更毒——按「双重血供与分区：解剖就是代谢的顺序 → 生物转化：把脂溶性改造成水溶性，两相不是两步 → 代价：第一相可能把无毒变成有毒 → 胆汁酸：胆固醇唯一的批量出口」走一遍本章判据 | 995 | [`skill-gandan-shenghua.md`](../departments/09-jichu/07-shenghua-xue/chapters/15-gandan-shenghua/outputs/skill-gandan-shenghua.md) |
 
 #### 第 16 章 · 酸碱紊乱的判据不是 pH 落没落在区间里，而是代偿有没有到位
 
@@ -19841,8 +19841,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 酸碱紊乱的判据不是 pH 落没落在区间里，而是代偿有没有到位 · 提示词 | — | 1152 | [`prompt-shuiyan-yu-suanjian-pingheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/16-shuiyan-yu-suanjian-pingheng/outputs/prompt-shuiyan-yu-suanjian-pingheng.md) |
-| skill | 酸碱紊乱的判据不是 pH 落没落在区间里，而是代偿有没有到位 | 酸碱紊乱的判据不是 pH 落没落在区间里，而是代偿有没有到位——按「两套账：容量与浓度，先分清再算 → 水钠：渗透压是主变量，容量是另一个 → 钾：体内总量与血钾不是一回事 → 缓冲对：二十比一这个数是从 pH 与 pKa 算出来的」走一遍本章判据 | 1055 | [`skill-shuiyan-yu-suanjian-pingheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/16-shuiyan-yu-suanjian-pingheng/outputs/skill-shuiyan-yu-suanjian-pingheng.md) |
+| prompt | 酸碱紊乱的判据不是 pH 落没落在区间里，而是代偿有没有到位 · 提示词 | — | 1145 | [`prompt-shuiyan-yu-suanjian-pingheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/16-shuiyan-yu-suanjian-pingheng/outputs/prompt-shuiyan-yu-suanjian-pingheng.md) |
+| skill | 酸碱紊乱的判据不是 pH 落没落在区间里，而是代偿有没有到位 | 酸碱紊乱的判据不是 pH 落没落在区间里，而是代偿有没有到位——按「两套账：容量与浓度，先分清再算 → 水钠：渗透压是主变量，容量是另一个 → 钾：体内总量与血钾不是一回事 → 缓冲对：二十比一这个数是从 pH 与 pKa 算出来的」走一遍本章判据 | 1044 | [`skill-shuiyan-yu-suanjian-pingheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/16-shuiyan-yu-suanjian-pingheng/outputs/skill-shuiyan-yu-suanjian-pingheng.md) |
 
 #### 第 17 章 · DNA 复制的一切别扭，都是聚合酶只会朝一个方向延长逼出来的
 
@@ -19850,8 +19850,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | DNA 复制的一切别扭，都是聚合酶只会朝一个方向延长逼出来的 · 提示词 | — | 1104 | [`prompt-dna-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/17-dna-shengwu-hecheng/outputs/prompt-dna-shengwu-hecheng.md) |
-| skill | DNA 复制的一切别扭，都是聚合酶只会朝一个方向延长逼出来的 | DNA 复制的一切别扭，都是聚合酶只会朝一个方向延长逼出来的——按「一条方向约束，推出全部别扭 → 复制的三件套：模板、引物、dNTP → 忠实性靠三层，不是靠一层 → 真核：多起点、端粒，与被牺牲的那一小段」走一遍本章判据 | 997 | [`skill-dna-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/17-dna-shengwu-hecheng/outputs/skill-dna-shengwu-hecheng.md) |
+| prompt | DNA 复制的一切别扭，都是聚合酶只会朝一个方向延长逼出来的 · 提示词 | — | 1064 | [`prompt-dna-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/17-dna-shengwu-hecheng/outputs/prompt-dna-shengwu-hecheng.md) |
+| skill | DNA 复制的一切别扭，都是聚合酶只会朝一个方向延长逼出来的 | DNA 复制的一切别扭，都是聚合酶只会朝一个方向延长逼出来的——按「一条方向约束，推出全部别扭 → 复制的三件套：模板、引物、dNTP → 忠实性靠三层，不是靠一层 → 真核：多起点、端粒，与被牺牲的那一小段」走一遍本章判据 | 953 | [`skill-dna-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/17-dna-shengwu-hecheng/outputs/skill-dna-shengwu-hecheng.md) |
 
 #### 第 18 章 · 转录的全部调控空间在起点、终点与剪接，抄写本身没有选择余地
 
@@ -19859,8 +19859,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 转录的全部调控空间在起点、终点与剪接，抄写本身没有选择余地 · 提示词 | — | 1131 | [`prompt-rna-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/18-rna-shengwu-hecheng/outputs/prompt-rna-shengwu-hecheng.md) |
-| skill | 转录的全部调控空间在起点、终点与剪接，抄写本身没有选择余地 | 转录的全部调控空间在起点、终点与剪接，抄写本身没有选择余地——按「三种聚合酶，三种产物，一条分工线 → 模板链与编码链：一个必须一次分清的区别 → 起始与终止：调控的全部着力点 → 加工：加帽、加尾、剪接，三处改造」走一遍本章判据 | 1024 | [`skill-rna-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/18-rna-shengwu-hecheng/outputs/skill-rna-shengwu-hecheng.md) |
+| prompt | 转录的全部调控空间在起点、终点与剪接，抄写本身没有选择余地 · 提示词 | — | 1143 | [`prompt-rna-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/18-rna-shengwu-hecheng/outputs/prompt-rna-shengwu-hecheng.md) |
+| skill | 转录的全部调控空间在起点、终点与剪接，抄写本身没有选择余地 | 转录的全部调控空间在起点、终点与剪接，抄写本身没有选择余地——按「三种聚合酶，三种产物，一条分工线 → 模板链与编码链：一个必须一次分清的区别 → 起始与终止：调控的全部着力点 → 加工：加帽、加尾、剪接，三处改造」走一遍本章判据 | 1032 | [`skill-rna-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/18-rna-shengwu-hecheng/outputs/skill-rna-shengwu-hecheng.md) |
 
 #### 第 19 章 · 翻译的准确不靠一条规则，而靠两次校对与四次高能键的预付
 
@@ -19868,8 +19868,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 翻译的准确不靠一条规则，而靠两次校对与四次高能键的预付 · 提示词 | — | 1042 | [`prompt-danbaizhi-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/19-danbaizhi-shengwu-hecheng/outputs/prompt-danbaizhi-shengwu-hecheng.md) |
-| skill | 翻译的准确不靠一条规则，而靠两次校对与四次高能键的预付 | 翻译的准确不靠一条规则，而靠两次校对与四次高能键的预付——按「密码表的三条设计：简并、无重叠、通用 → 两步校对：合成酶管「配对」，核糖体管「对号」 → 能量账：两次 ATP、两次 GTP → 核糖体是核酶：催化中心是 RNA」走一遍本章判据 | 943 | [`skill-danbaizhi-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/19-danbaizhi-shengwu-hecheng/outputs/skill-danbaizhi-shengwu-hecheng.md) |
+| prompt | 翻译的准确不靠一条规则，而靠两次校对与四次高能键的预付 · 提示词 | — | 1064 | [`prompt-danbaizhi-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/19-danbaizhi-shengwu-hecheng/outputs/prompt-danbaizhi-shengwu-hecheng.md) |
+| skill | 翻译的准确不靠一条规则，而靠两次校对与四次高能键的预付 | 翻译的准确不靠一条规则，而靠两次校对与四次高能键的预付——按「密码表的三条设计：简并、无重叠、通用 → 两步校对：合成酶管「配对」，核糖体管「对号」 → 能量账：两次 ATP、两次 GTP → 核糖体是核酶：催化中心是 RNA」走一遍本章判据 | 961 | [`skill-danbaizhi-shengwu-hecheng.md`](../departments/09-jichu/07-shenghua-xue/chapters/19-danbaizhi-shengwu-hecheng/outputs/skill-danbaizhi-shengwu-hecheng.md) |
 
 #### 第 20 章 · 原核用一套操纵子省能量，真核用五层关卡换精细
 
@@ -19877,8 +19877,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 原核用一套操纵子省能量，真核用五层关卡换精细 · 提示词 | — | 1003 | [`prompt-jiyin-biaoda-tiaokong.md`](../departments/09-jichu/07-shenghua-xue/chapters/20-jiyin-biaoda-tiaokong/outputs/prompt-jiyin-biaoda-tiaokong.md) |
-| skill | 原核用一套操纵子省能量，真核用五层关卡换精细 | 原核用一套操纵子省能量，真核用五层关卡换精细——按「表达的基线不是零：组成性、诱导与阻遏 → 操纵子：一个开关管三个基因，省的是调控成本 → 乳糖操纵子的双重控制：诱导 + 分解代谢物阻遏 → 真核的五层关卡：从染色质到翻译后」走一遍本章判据 | 905 | [`skill-jiyin-biaoda-tiaokong.md`](../departments/09-jichu/07-shenghua-xue/chapters/20-jiyin-biaoda-tiaokong/outputs/skill-jiyin-biaoda-tiaokong.md) |
+| prompt | 原核用一套操纵子省能量，真核用五层关卡换精细 · 提示词 | — | 1025 | [`prompt-jiyin-biaoda-tiaokong.md`](../departments/09-jichu/07-shenghua-xue/chapters/20-jiyin-biaoda-tiaokong/outputs/prompt-jiyin-biaoda-tiaokong.md) |
+| skill | 原核用一套操纵子省能量，真核用五层关卡换精细 | 原核用一套操纵子省能量，真核用五层关卡换精细——按「表达的基线不是零：组成性、诱导与阻遏 → 操纵子：一个开关管三个基因，省的是调控成本 → 乳糖操纵子的双重控制：诱导 + 分解代谢物阻遏 → 真核的五层关卡：从染色质到翻译后」走一遍本章判据 | 923 | [`skill-jiyin-biaoda-tiaokong.md`](../departments/09-jichu/07-shenghua-xue/chapters/20-jiyin-biaoda-tiaokong/outputs/skill-jiyin-biaoda-tiaokong.md) |
 
 #### 第 21 章 · 分子技术的选择不看好坏，只看它那个致命假设你的样本能不能满足
 
@@ -19886,8 +19886,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分子技术的选择不看好坏，只看它那个致命假设你的样本能不能满足 · 提示词 | — | 1007 | [`prompt-changyong-jishu.md`](../departments/09-jichu/07-shenghua-xue/chapters/21-changyong-jishu/outputs/prompt-changyong-jishu.md) |
-| skill | 分子技术的选择不看好坏，只看它那个致命假设你的样本能不能满足 | 分子技术的选择不看好坏，只看它那个致命假设你的样本能不能满足——按「分离：三把尺子，三种偏见 → 印迹：把「分离」与「识别」拆成两步 → PCR：指数放大的代价是「必须知道两端」 → 测序：读长与通量的交换」走一遍本章判据 | 895 | [`skill-changyong-jishu.md`](../departments/09-jichu/07-shenghua-xue/chapters/21-changyong-jishu/outputs/skill-changyong-jishu.md) |
+| prompt | 分子技术的选择不看好坏，只看它那个致命假设你的样本能不能满足 · 提示词 | — | 1029 | [`prompt-changyong-jishu.md`](../departments/09-jichu/07-shenghua-xue/chapters/21-changyong-jishu/outputs/prompt-changyong-jishu.md) |
+| skill | 分子技术的选择不看好坏，只看它那个致命假设你的样本能不能满足 | 分子技术的选择不看好坏，只看它那个致命假设你的样本能不能满足——按「分离：三把尺子，三种偏见 → 印迹：把「分离」与「识别」拆成两步 → PCR：指数放大的代价是「必须知道两端」 → 测序：读长与通量的交换」走一遍本章判据 | 913 | [`skill-changyong-jishu.md`](../departments/09-jichu/07-shenghua-xue/chapters/21-changyong-jishu/outputs/skill-changyong-jishu.md) |
 
 ### 局部解剖学
 
@@ -19917,16 +19917,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19938,8 +19938,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 上肢的层次是按通道排的，所以断在哪一段能推出坏在哪一条 · 提示词 | — | 1059 | [`prompt-shangzhi.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/02-shangzhi/outputs/prompt-shangzhi.md) |
-| skill | 上肢的层次是按通道排的，所以断在哪一段能推出坏在哪一条 | 上肢的层次是按通道排的，所以断在哪一段能推出坏在哪一条——按「上肢是一条悬吊链，先定链再定鞘 → 腋腔：一个锥形腔的四个壁与三个门 → 臂与肘：一条内侧沟，两个次序 → 腕与手：次序收窄成一条管，两弓两神经给出最后判据」走一遍本章判据 | 943 | [`skill-shangzhi.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/02-shangzhi/outputs/skill-shangzhi.md) |
+| prompt | 上肢的层次是按通道排的，所以断在哪一段能推出坏在哪一条 · 提示词 | — | 1080 | [`prompt-shangzhi.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/02-shangzhi/outputs/prompt-shangzhi.md) |
+| skill | 上肢的层次是按通道排的，所以断在哪一段能推出坏在哪一条 | 上肢的层次是按通道排的，所以断在哪一段能推出坏在哪一条——按「上肢是一条悬吊链，先定链再定鞘 → 腋腔：一个锥形腔的四个壁与三个门 → 臂与肘：一条内侧沟，两个次序 → 腕与手：次序收窄成一条管，两弓两神经给出最后判据」走一遍本章判据 | 960 | [`skill-shangzhi.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/02-shangzhi/outputs/skill-shangzhi.md) |
 
 #### 第 3 章 · 下肢的难点不在记血管，而在同一个区里叠着两套通道
 
@@ -19947,8 +19947,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 下肢的难点不在记血管，而在同一个区里叠着两套通道 · 提示词 | — | 1103 | [`prompt-xiazhi.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/03-xiazhi/outputs/prompt-xiazhi.md) |
-| skill | 下肢的难点不在记血管，而在同一个区里叠着两套通道 | 下肢的难点不在记血管，而在同一个区里叠着两套通道——按「分区不是切蛋糕，是按「承重」与「摆动」分工划出来的 → 股前内侧区：浅层一条静脉，深层两个通道 → 腘窝：菱形四角，浅中深三层，最深者贴骨 → 踝与足：支持带把通道收成管，足底三间隙给出最后答案」走一遍本章判据 | 988 | [`skill-xiazhi.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/03-xiazhi/outputs/skill-xiazhi.md) |
+| prompt | 下肢的难点不在记血管，而在同一个区里叠着两套通道 · 提示词 | — | 1156 | [`prompt-xiazhi.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/03-xiazhi/outputs/prompt-xiazhi.md) |
+| skill | 下肢的难点不在记血管，而在同一个区里叠着两套通道 | 下肢的难点不在记血管，而在同一个区里叠着两套通道——按「分区不是切蛋糕，是按「承重」与「摆动」分工划出来的 → 股前内侧区：浅层一条静脉，深层两个通道 → 腘窝：菱形四角，浅中深三层，最深者贴骨 → 踝与足：支持带把通道收成管，足底三间隙给出最后答案」走一遍本章判据 | 1037 | [`skill-xiazhi.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/03-xiazhi/outputs/skill-xiazhi.md) |
 
 #### 第 4 章 · 头部的答案在「谁跟谁粘在一起」，不在五层的名字里
 
@@ -19956,8 +19956,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 头部的答案在「谁跟谁粘在一起」，不在五层的名字里 · 提示词 | — | 1035 | [`prompt-toubu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/04-toubu/outputs/prompt-toubu.md) |
-| skill | 头部的答案在「谁跟谁粘在一起」，不在五层的名字里 | 头部的答案在「谁跟谁粘在一起」，不在五层的名字里——按「头部的分界是一圈能摸到的骨点，不是一条画出来的线 → 颅顶五层：真正的信息在「谁跟谁粘在一起」 → 颅底：孔裂就是清单，穿行结构按窝排 → 面部：一层可以整体掀起的浅层，与四个相通的深层间隙」走一遍本章判据 | 919 | [`skill-toubu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/04-toubu/outputs/skill-toubu.md) |
+| prompt | 头部的答案在「谁跟谁粘在一起」，不在五层的名字里 · 提示词 | — | 1056 | [`prompt-toubu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/04-toubu/outputs/prompt-toubu.md) |
+| skill | 头部的答案在「谁跟谁粘在一起」，不在五层的名字里 | 头部的答案在「谁跟谁粘在一起」，不在五层的名字里——按「头部的分界是一圈能摸到的骨点，不是一条画出来的线 → 颅顶五层：真正的信息在「谁跟谁粘在一起」 → 颅底：孔裂就是清单，穿行结构按窝排 → 面部：一层可以整体掀起的浅层，与四个相通的深层间隙」走一遍本章判据 | 936 | [`skill-toubu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/04-toubu/outputs/skill-toubu.md) |
 
 #### 第 5 章 · 颈部的手法，先学会不做
 
@@ -19967,8 +19967,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 颈部的手法，先学会不做 · 提示词 | — | 1049 | [`prompt-05-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/prompt-05-jingbu.md) |
 | skill | 颈部的手法，先学会不做 | 颈部的手法，先学会不做——按「落枕：一个症状名，不是诊断终点 → 扭挫伤：先证明没有骨折 → 颈椎病六型：分型的用处是禁忌 → 椎动脉与脊髓：两条路径，一条红线」走一遍本章判据 | 943 | [`skill-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
-| prompt | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 · 提示词 | — | 1166 | [`prompt-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/prompt-jingbu.md) |
-| skill | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层——按「颈部是一条通道，四类筋膜决定通道怎么隔 → 颈前区四个三角：每个三角都是「三层皮 + 一个底」 → 胸锁乳突肌区与颈根部：一条斜角肌当轴 → 颈外侧区与颈部腧穴：把「浅深」和「前后内外」两套话合起来」走一遍本章判据 | 1048 | [`skill-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
+| prompt | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 · 提示词 | — | 1187 | [`prompt-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/prompt-jingbu.md) |
+| skill | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层——按「颈部是一条通道，四类筋膜决定通道怎么隔 → 颈前区四个三角：每个三角都是「三层皮 + 一个底」 → 胸锁乳突肌区与颈根部：一条斜角肌当轴 → 颈外侧区与颈部腧穴：把「浅深」和「前后内外」两套话合起来」走一遍本章判据 | 1065 | [`skill-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
 
 #### 第 6 章 · 胸部的所有位置都得带参照，因为它的容积一直在变
 
@@ -19976,8 +19976,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 胸部的所有位置都得带参照，因为它的容积一直在变 · 提示词 | — | 1086 | [`prompt-xiongbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/06-xiongbu/outputs/prompt-xiongbu.md) |
-| skill | 胸部的所有位置都得带参照，因为它的容积一直在变 | 胸部的所有位置都得带参照，因为它的容积一直在变——按「胸部是一个会变容积的盒子，参照点只有一个 → 胸壁七层：多出来的两层是什么 → 膈：三个裂孔与一条会变的界线 → 纵隔与肺根：四分法是叙述口径，不是隔膜」走一遍本章判据 | 973 | [`skill-xiongbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/06-xiongbu/outputs/skill-xiongbu.md) |
+| prompt | 胸部的所有位置都得带参照，因为它的容积一直在变 · 提示词 | — | 1107 | [`prompt-xiongbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/06-xiongbu/outputs/prompt-xiongbu.md) |
+| skill | 胸部的所有位置都得带参照，因为它的容积一直在变 | 胸部的所有位置都得带参照，因为它的容积一直在变——按「胸部是一个会变容积的盒子，参照点只有一个 → 胸壁七层：多出来的两层是什么 → 膈：三个裂孔与一条会变的界线 → 纵隔与肺根：四分法是叙述口径，不是隔膜」走一遍本章判据 | 990 | [`skill-xiongbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/06-xiongbu/outputs/skill-xiongbu.md) |
 
 #### 第 7 章 · 腹部先分「被腹膜包了几面」，再谈器官在哪
 
@@ -19985,8 +19985,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 腹部先分「被腹膜包了几面」，再谈器官在哪 · 提示词 | — | 1095 | [`prompt-fubu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/07-fubu/outputs/prompt-fubu.md) |
-| skill | 腹部先分「被腹膜包了几面」，再谈器官在哪 | 腹部先分「被腹膜包了几面」，再谈器官在哪——按「界线是两条连线，分区是两套口径 → 腹前外侧壁：一层腱膜、一个鞘、一条管 → 腹膜：三类被覆决定活动度，间隙决定通连 → 结肠上下区与腹膜后：三个参照系」走一遍本章判据 | 982 | [`skill-fubu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/07-fubu/outputs/skill-fubu.md) |
+| prompt | 腹部先分「被腹膜包了几面」，再谈器官在哪 · 提示词 | — | 1116 | [`prompt-fubu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/07-fubu/outputs/prompt-fubu.md) |
+| skill | 腹部先分「被腹膜包了几面」，再谈器官在哪 | 腹部先分「被腹膜包了几面」，再谈器官在哪——按「界线是两条连线，分区是两套口径 → 腹前外侧壁：一层腱膜、一个鞘、一条管 → 腹膜：三类被覆决定活动度，间隙决定通连 → 结肠上下区与腹膜后：三个参照系」走一遍本章判据 | 999 | [`skill-fubu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/07-fubu/outputs/skill-fubu.md) |
 
 #### 第 8 章 · 骨盆下口靠两个膈封闭，会阴的层次得先说清从哪个方向数
 
@@ -19994,8 +19994,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨盆下口靠两个膈封闭，会阴的层次得先说清从哪个方向数 · 提示词 | — | 1031 | [`prompt-penbu-huiyin.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/08-penbu-huiyin/outputs/prompt-penbu-huiyin.md) |
-| skill | 骨盆下口靠两个膈封闭，会阴的层次得先说清从哪个方向数 | 骨盆下口靠两个膈封闭，会阴的层次得先说清从哪个方向数——按「界限是界面：上口没有隔断，下口有两个膈 → 盆筋膜四个部位：腱弓是共同附着线 → 男女盆腔：以膀胱或子宫为中心的两套反折 → 会阴：一个菱形、两个三角、两个方向」走一遍本章判据 | 920 | [`skill-penbu-huiyin.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/08-penbu-huiyin/outputs/skill-penbu-huiyin.md) |
+| prompt | 骨盆下口靠两个膈封闭，会阴的层次得先说清从哪个方向数 · 提示词 | — | 1052 | [`prompt-penbu-huiyin.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/08-penbu-huiyin/outputs/prompt-penbu-huiyin.md) |
+| skill | 骨盆下口靠两个膈封闭，会阴的层次得先说清从哪个方向数 | 骨盆下口靠两个膈封闭，会阴的层次得先说清从哪个方向数——按「界限是界面：上口没有隔断，下口有两个膈 → 盆筋膜四个部位：腱弓是共同附着线 → 男女盆腔：以膀胱或子宫为中心的两套反折 → 会阴：一个菱形、两个三角、两个方向」走一遍本章判据 | 937 | [`skill-penbu-huiyin.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/08-penbu-huiyin/outputs/skill-penbu-huiyin.md) |
 
 #### 第 9 章 · 脊柱区的所有层次都在为一条管让路，所以答案总在「壁上」
 
@@ -20003,8 +20003,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脊柱区的所有层次都在为一条管让路，所以答案总在「壁上」 · 提示词 | — | 1060 | [`prompt-jizhuqu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/09-jizhuqu/outputs/prompt-jizhuqu.md) |
-| skill | 脊柱区的所有层次都在为一条管让路，所以答案总在「壁上」 | 脊柱区的所有层次都在为一条管让路，所以答案总在「壁上」——按「本章只有一个目的：围出一条管 → 椎管三壁：骨与韧带拼出的管道 → 椎间盘与韧带：三层结构、六组连结，各自只有一个判据 → 脊髓、脊神经根与椎间孔：出孔方向决定一切」走一遍本章判据 | 943 | [`skill-jizhuqu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/09-jizhuqu/outputs/skill-jizhuqu.md) |
+| prompt | 脊柱区的所有层次都在为一条管让路，所以答案总在「壁上」 · 提示词 | — | 1081 | [`prompt-jizhuqu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/09-jizhuqu/outputs/prompt-jizhuqu.md) |
+| skill | 脊柱区的所有层次都在为一条管让路，所以答案总在「壁上」 | 脊柱区的所有层次都在为一条管让路，所以答案总在「壁上」——按「本章只有一个目的：围出一条管 → 椎管三壁：骨与韧带拼出的管道 → 椎间盘与韧带：三层结构、六组连结，各自只有一个判据 → 脊髓、脊神经根与椎间孔：出孔方向决定一切」走一遍本章判据 | 960 | [`skill-jizhuqu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/09-jizhuqu/outputs/skill-jizhuqu.md) |
 
 ### 医学遗传学
 
@@ -20146,16 +20146,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -21569,8 +21569,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 · 提示词 | — | 1200 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
-| skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1090 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
+| prompt | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 · 提示词 | — | 1264 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
+| skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1150 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 968 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 857 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1022 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
@@ -21604,16 +21604,16 @@
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 944 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1214 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1092 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1085 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链——按「这门课真正教的是「分层」，不是「名词」 → 三个判据，构成一条可证伪的链 → 16 章有两次转折，不是十六个抽屉 → 每章只回答四个问题」走一遍本章判据 | 961 | [`skill-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：把「稳态」写成一条可检查的回路 · 提示词 | — | 986 | [`prompt-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：把「稳态」写成一条可检查的回路 | 绪论：把「稳态」写成一条可检查的回路——按「正文 → 运行与验证 → 免责 → 附：本章涉及的中国成人参考值（数据层）」走一遍本章判据 | 874 | [`skill-xulun.md`](../departments/09-jichu/06-shengli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 806 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 699 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1084 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
-| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 964 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 生物化学不背物质清单，它追问的是分子之间那条因果链 · 提示词 | — | 827 | [`prompt-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 生物化学不背物质清单，它追问的是分子之间那条因果链 | 生物化学不背物质清单，它追问的是分子之间那条因果链——按「三个阶段的分界不在年代，在问题换了 → 四类物质、两类工具、一条主线 → 分子层的解释力，以及它解释不了的部分 → 与中医药研究的接口在层次，不在词」走一遍本章判据 | 716 | [`skill-xulun.md`](../departments/09-jichu/07-shenghua-xue/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 · 提示词 | — | 1105 | [`prompt-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
+| skill | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线 | 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线——按「「局部」不是缩小的人，是一段有入口与出口的路线 → 层次不是一串名词，是一组可以停刀的界面 → 间隙与通道：教材真正的信息量在这一层 → 从观察到记录：六要素与三处必留的痕迹」走一遍本章判据 | 981 | [`skill-xulun.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 绪论：一门学科先要学会「怎么描述」 · 提示词 | — | 1098 | [`prompt-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 绪论：一门学科先要学会「怎么描述」 | 绪论：一门学科先要学会「怎么描述」——按「第一句话不是定义，是一份分工 → 四节十二单元的笔墨，与从原因到临床的五类内容 → 发展简史：观察单位一步步下沉 → 三个观察层次：不是三选一，是三段路」走一遍本章判据 | 990 | [`skill-xulun.md`](../departments/09-jichu/10-bingli-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 流行病学先问人群里有多少人发病，再问某个病人为什么病 · 提示词 | — | 1289 | [`prompt-01-xulun.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -21769,8 +21769,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 · 提示词 | — | 1200 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
-| skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1090 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
+| prompt | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 · 提示词 | — | 1264 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
+| skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1150 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 968 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 857 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1022 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
