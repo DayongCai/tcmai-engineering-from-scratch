@@ -126,8 +126,8 @@
    "dept": "01-zhongyi",
    "subject": "16-zhongyi-zhexue-shi",
    "chapters": 8,
-   "words": 22770,
-   "at": "2026-11-23",
+   "words": 53791,
+   "at": "2026-12-09",
    "note": "中医哲学史：观念落成临床动作与界限"
   },
   {
@@ -339,8 +339,8 @@
    "dept": "02-zhongyao",
    "subject": "21-zhongyao-du-li-xue",
    "chapters": 10,
-   "words": 28332,
-   "at": "2026-11-23"
+   "words": 72535,
+   "at": "2026-12-09"
   },
   {
    "dept": "03-zhenjiu",
@@ -652,8 +652,8 @@
    "dept": "05-huli",
    "subject": "03-jiankang-pinggu",
    "chapters": 8,
-   "words": 23052,
-   "at": "2026-11-23",
+   "words": 58974,
+   "at": "2026-12-09",
    "note": "健康评估：四域采集、判据分档与记录字段（units 对读）"
   },
   {
@@ -1090,8 +1090,8 @@
    "dept": "07-zhineng",
    "subject": "05-zhongyi-zhishi-tupu",
    "chapters": 6,
-   "words": 16476,
-   "at": "2026-11-22",
+   "words": 40001,
+   "at": "2026-12-09",
    "note": "中医知识图谱：三元组/本体/六类边/术语归一（117 类 251 成员）/FTS5 双虚表；数字回 standards/knowledge-tree 与 semtensor 实算"
   },
   {
@@ -1178,8 +1178,8 @@
    "dept": "07-zhineng",
    "subject": "16-jiqi-xuexi",
    "chapters": 16,
-   "words": 43140,
-   "at": "2026-11-22",
+   "words": 108949,
+   "at": "2026-12-09",
    "note": "机器学习：16 章；泛化是数据与假设的私下约定·你报的数字可能只是抽样噪声的形状·间隔是几何不是分数·弱学习器要错得不一样·泛化界是最坏情况还剩多少"
   },
   {
@@ -1266,8 +1266,8 @@
    "dept": "08-wuguan",
    "subject": "08-zhongyi-kouqiang-kexue",
    "chapters": 10,
-   "words": 28934,
-   "at": "2026-11-22",
+   "words": 70675,
+   "at": "2026-12-09",
    "note": "中医口腔科学：10 章重写；与教材 10 章章题逐章对齐；方名限公认成方"
   },
   {
