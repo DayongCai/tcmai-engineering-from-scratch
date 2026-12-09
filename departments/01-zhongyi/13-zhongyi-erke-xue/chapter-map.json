@@ -15,7 +15,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3461,
+      "chars": 6816,
       "citation": "教材·第 1 章（1.1 定义与范围、1.2 学术源流、1.3 主要著作、1.4 学习方法，共 4 节 8 单元）。本章与以下各章引用的单元数、字数、引书数均可由 `standards/erke/units.json` 复算；引文出处一律写到「第 X 章·第 Y 节」。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -27,7 +27,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3342,
+      "chars": 6846,
       "citation": "教材·第 2 章（2.1 年龄分期与生理常数、2.2 生理特点、2.3 病理特点、2.4 五脏辨证纲要，共 4 节 8 单元）。本章的常数一律照录教材原值，不改写、不换算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -39,7 +39,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3123,
+      "chars": 6769,
       "citation": "教材·第 3 章（3.1 生长发育、3.2 喂养、3.3 儿童保健，共 3 节 6 单元）。本章常数照录教材原值；凡涉剂量、疗程者一律不给数，只给方向。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -52,7 +52,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3149,
+      "chars": 6716,
       "citation": "教材·第 4 章（4.1 望诊、4.2 闻诊问诊与切诊，共 2 节 5 单元）。本章只讲「怎么取得证据」，判据如何组合成证在第 5 章。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -72,7 +72,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2946,
+      "chars": 6785,
       "citation": "教材·第 5 章（5.1 辨证概要、5.2 内治法、5.3 外治法，共 3 节 6 单元）。本章只讲分工与边界；具体病证的证型在第 6 至 13 章。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -84,7 +84,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3134,
+      "chars": 6772,
       "citation": "教材·第 6 章（6.1 感冒、6.2 咳嗽、6.3 肺炎喘嗽、6.4 哮喘、6.5 反复呼吸道感染，共 5 病证 25 单元）。本章给判据与转诊界线，不给方药剂量；证型与代表方见各节原文。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -96,7 +96,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3043,
+      "chars": 6695,
       "citation": "教材·第 7 章（7.1 至 7.9，共 9 病证 45 单元）。本章只给分界与红线；各病的证型与代表方见原节。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -108,7 +108,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3171,
+      "chars": 6768,
       "citation": "教材·第 8 章（8.1 夜啼、8.2 汗证、8.3 紫癜、8.4 注意力缺陷多动障碍、8.5 抽动障碍、8.6 惊风，共 6 病证 30 单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -120,7 +120,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3020,
+      "chars": 6855,
       "citation": "教材·第 9 章（9.1 急性肾小球肾炎、9.2 肾病综合征、9.3 尿频、9.4 遗尿、9.5 五迟五软、9.6 性早熟，共 6 病证 30 单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -132,7 +132,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2958,
+      "chars": 6724,
       "citation": "教材·第 10 章（10.1 麻疹、10.2 风疹、10.3 幼儿急疹、10.4 水痘、10.5 痄腮、10.6 手足口病、10.7 顿咳、10.8 丹痧，共 8 病证 40 单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -144,7 +144,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3033,
+      "chars": 6795,
       "citation": "教材·第 11 章（11.1 蛔虫病、11.2 蛲虫病，共 2 病证 10 单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -156,7 +156,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3048,
+      "chars": 6908,
       "citation": "教材·第 12 章（12.1 胎黄、12.2 硬肿症、12.3 脐部疾患，共 3 病证 15 单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -168,7 +168,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3043,
+      "chars": 6870,
       "citation": "教材·第 13 章（13.1 夏季热、13.2 病毒性心肌炎、13.3 湿疹，共 3 病证 15 单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -180,7 +180,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3503,
+      "chars": 6792,
       "citation": "教材·第 14 章（14.1 急症总论／高热惊厥／哮喘持续与重度脱水、14.2 病证规范与编码／知识图谱与辨证推理、14.3 视觉 AI 与望诊数字化／大模型辅助与教学平台，共 7 单元）。",
       "sourceType": "chapter-header",
       "headerDrops": []

@@ -11,10 +11,10 @@ const { analyze, QUIZ } = require('./main.js');
 const r = analyze();
 
 test('正文规模钉死：汉字 / 节 / 表 / 行 / 引文', () => {
-  assert.strictEqual(r.stats.hanzi, 5690);
-  assert.strictEqual(r.stats.bodyHanzi, 3642);
+  assert.strictEqual(r.stats.hanzi, 7726);
+  assert.strictEqual(r.stats.bodyHanzi, 5678);
   assert.strictEqual(r.stats.sections, 7);
-  assert.strictEqual(r.stats.subsections, 8);
+  assert.strictEqual(r.stats.subsections, 14);
   assert.strictEqual(r.stats.tables, 6);
   assert.strictEqual(r.stats.tableRows, 37);
   assert.strictEqual(r.stats.quoteLines, 8);

@@ -19,15 +19,15 @@ test('章节号与目录一致', () => {
 });
 
 test('正文规模：汉字 / 节 / 段', () => {
-  assert.strictEqual(s.hanzi, 3255);
+  assert.strictEqual(s.hanzi, 6779);
   assert.strictEqual(s.sectionCount, 7);
-  assert.strictEqual(s.paragraphCount, 26);
+  assert.strictEqual(s.paragraphCount, 65);
   assert.ok(s.hanzi >= 2500, '正文只有 ' + s.hanzi + ' 汉字');
 });
 
 test('表格与表行', () => {
-  assert.strictEqual(s.tableCount, 3);
-  assert.strictEqual(s.tableRows, 14);
+  assert.strictEqual(s.tableCount, 5);
+  assert.strictEqual(s.tableRows, 21);
   for (const t of s.tables) assert.ok(t.cols >= 2, t.firstCell + ' 列数不足');
 });
 

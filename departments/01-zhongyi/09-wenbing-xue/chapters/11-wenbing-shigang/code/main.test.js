@@ -18,17 +18,17 @@ const { read, shape, families, verdict, criteriaTable, FAMILIES } = require('./m
 const md = read();
 const quiz = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'quiz.json'), 'utf8'));
 
-test('正文规模：3133 汉字 / 12 个二级 / 24 行表格 / 20 段', () => {
+test('正文规模：6667 汉字 / 9 个二级 / 30 行表格 / 65 段', () => {
   const s = shape(md);
-  assert.strictEqual(s.hanzi, 3133);
-  assert.strictEqual(s.h2, 12);
-  assert.strictEqual(s.tables, 24);
-  assert.strictEqual(s.paras, 20);
+  assert.strictEqual(s.hanzi, 6667);
+  assert.strictEqual(s.h2, 9);
+  assert.strictEqual(s.tables, 30);
+  assert.strictEqual(s.paras, 65);
 });
 
 test('四组关键词都出现，且数量与钉值一致', () => {
   const fam = families(md);
-  assert.deepStrictEqual(fam, { 戾气: 23, 卫气营血: 9, 三焦: 21, 湿热: 7 });
+  assert.deepStrictEqual(fam, { 戾气: 35, 卫气营血: 39, 三焦: 53, 湿热: 12 });
   assert.deepStrictEqual(Object.keys(FAMILIES), ['戾气', '卫气营血', '三焦', '湿热']);
 });
 

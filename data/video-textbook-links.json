@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2226,
+  "linkedLectures": 2230,
   "needsSegmentation": [
    "07-shanghanlun",
    "06-zhongyi-zhenggu-xue"
@@ -858,8 +858,8 @@
    "textbookChapters": 14,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 8,
-   "unlinkedLectures": 4,
+   "linkedLectures": 10,
+   "unlinkedLectures": 2,
    "rows": [
     {
      "lectureNo": 1,
@@ -901,9 +901,15 @@
       "no": 3,
       "title": "舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "切诊",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/05-第5章-切诊.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "个特征",
      "unitEvidence": null
     },
     {
@@ -918,13 +924,13 @@
      },
      "textbook": [
       {
-       "no": 2,
-       "title": "望诊",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/02-第2章-望诊.md"
+       "no": 1,
+       "title": "绪论与AI时代学习体系",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/01-第1章-绪论与AI时代学习体系.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "没有量",
+     "keyword": "所以它",
      "unitEvidence": null
     },
     {
@@ -958,9 +964,15 @@
       "no": 6,
       "title": "切诊：给了「28 脉」的名号，标题只拼得出 27 个脉名"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 5,
+       "title": "切诊",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/05-第5章-切诊.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "脉」的",
      "unitEvidence": null
     },
     {
@@ -1002,7 +1014,7 @@
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "脏腑辨证",
+     "keyword": "脏腑辨",
      "unitEvidence": null
     },
     {
@@ -1017,9 +1029,9 @@
      },
      "textbook": [
       {
-       "no": 8,
-       "title": "脏腑辨证",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/08-第8章-脏腑辨证.md"
+       "no": 7,
+       "title": "病性辨证",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/07-第7章-病性辨证.md"
       }
      ],
      "linkedBy": "keyword",
@@ -1038,9 +1050,9 @@
      },
      "textbook": [
       {
-       "no": 13,
-       "title": "诊断思路与病案",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/13-第13章-诊断思路与病案.md"
+       "no": 10,
+       "title": "六经辨证",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/10-第10章-六经辨证.md"
       }
      ],
      "linkedBy": "keyword",
@@ -1102,8 +1114,8 @@
    "textbookChapters": 31,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 185,
-   "unlinkedLectures": 21,
+   "linkedLectures": 187,
+   "unlinkedLectures": 19,
    "rows": [
     {
      "lectureNo": 1,
@@ -1144,9 +1156,9 @@
      "teaching": null,
      "textbook": [
       {
-       "no": 20,
-       "title": "灵枢·经脉经别",
-       "file": "textbooks/01-zhongyi/06-neijing-xuandu/20-第20章-灵枢·经脉经别.md"
+       "no": 1,
+       "title": "素问·养生总纲",
+       "file": "textbooks/01-zhongyi/06-neijing-xuandu/01-第1章-素问·养生总纲.md"
       }
      ],
      "linkedBy": "keyword",
@@ -1160,9 +1172,15 @@
      "cues": 0,
      "source": "platform",
      "teaching": null,
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 9,
+       "title": "素问·疟咳论",
+       "file": "textbooks/01-zhongyi/06-neijing-xuandu/09-第9章-素问·疟咳论.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "一条被",
      "unitEvidence": null
     },
     {
@@ -1262,9 +1280,15 @@
      "cues": 0,
      "source": "platform",
      "teaching": null,
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 22,
+       "title": "灵枢·营卫气血",
+       "file": "textbooks/01-zhongyi/06-neijing-xuandu/22-第22章-灵枢·营卫气血.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "测不出",
      "unitEvidence": null
     },
     {
@@ -9744,9 +9768,9 @@
      },
      "textbook": [
       {
-       "no": 4,
-       "title": "赭石：镇逆不是一个症状，是一条轴",
-       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/04-第4章-赭石：镇逆不是一个症状，是一条轴.md"
+       "no": 3,
+       "title": "石膏：用量是这本书最不合时宜的地方",
+       "file": "textbooks/01-zhongyi/23-zhongcan-xilu-xuandu/03-第3章-石膏：用量是这本书最不合时宜的地方.md"
       }
      ],
      "linkedBy": "keyword",

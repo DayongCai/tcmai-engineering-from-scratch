@@ -39,7 +39,7 @@ function analyze() {
     { label: '触发', got: tableByHeader(s.tables, '触发').rows.length, want: 5 },
     { label: '失效模式', got: numberedItems(s.body, '四、记录字段与边界'), want: 3 },
     { label: '二级节', got: s.sections.length, want: 6 },
-    { label: '正文汉字', got: s.hanzi, want: 5705 },
+    { label: '正文汉字', got: s.hanzi, want: 6040 },
   ];
   const quiz = quizSummary(JSON.parse(fs.readFileSync(QUIZ, 'utf8')), s.body);
   return { s, facts, words, quiz, quotes: s.quotes };

@@ -20,9 +20,9 @@ test('章号、章名与正文首行一致', () => {
 });
 
 test('正文规模与实测一致（段落、汉字、平均）', () => {
-  assert.strictEqual(r.paras, 29, `段落数 ${r.paras}`);
-  assert.strictEqual(r.docHanzi, 3140, `汉字数 ${r.docHanzi}`);
-  assert.strictEqual(r.avgPara, 108, `平均每段 ${r.avgPara}`);
+  assert.strictEqual(r.paras, 83, `段落数 ${r.paras}`);
+  assert.strictEqual(r.docHanzi, 7099, `汉字数 ${r.docHanzi}`);
+  assert.strictEqual(r.avgPara, 86, `平均每段 ${r.avgPara}`);
   assert.ok(r.paraHanzi.every((x) => x > 0), '有段落不含汉字');
 });
 
@@ -52,7 +52,7 @@ test('每张表都是齐整的：列数与表头一致，没有空单元格', ()
 });
 
 test('判据词频与正文一致', () => {
-  const want = {"红线":11,"尿潴留":5,"急症":6,"转诊":3,"前列腺":10,"睾丸":12};
+  const want = {"红线":13,"尿潴留":9,"急症":12,"转诊":5,"前列腺":20,"睾丸":23};
   assert.strictEqual(r.terms.length, Object.keys(want).length);
   for (const t of r.terms) assert.strictEqual(t.n, want[t.term], `${t.term}: 现算 ${t.n} ≠ ${want[t.term]}`);
   assert.ok(r.terms.every((t) => t.n > 0), '有判据词在正文里根本没出现');
