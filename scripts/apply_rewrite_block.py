@@ -104,6 +104,13 @@ def build_block(ch, cfg):
     L.append("")
     L.append(ch["n5"].strip())
     L.append("")
+    # N.6 讲义（可选）：给「怎么讲这一章」的判断层。不在 plan 里写 n6 就不出这一节，
+    # 故对已有课程零影响；写入后与其它判断层一样由本脚本独占重算，禁手改。
+    if ch.get("n6"):
+        L.append("## N.6 讲义：本章怎么讲")
+        L.append("")
+        L.append(ch["n6"].strip())
+        L.append("")
     L.append(cfg.get("disclaimer") or DISCLAIM)
     L.append("")
     L.append("## 思考题")
