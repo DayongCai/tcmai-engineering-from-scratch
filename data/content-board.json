@@ -17,8 +17,8 @@
   "chaptersPct": 100,
   "textbookSubjects": 189,
   "textbookChapters": 2454,
-  "hanzi": 39967890,
-  "nonWs": 48926244,
+  "hanzi": 40000636,
+  "nonWs": 48966257,
   "syndromes": 97,
   "syndromeUnits": 104,
   "shanghanTiao": 398,
@@ -130,11 +130,11 @@
     "工程实践与系统交付 3846 字/章",
     "科研实训与实验设计 3898 字/章",
     "中医信息学 4030 字/章",
-    "中药新药研发 4267 字/章",
-    "口腔正畸学 4302 字/章",
     "中医智能设备与可穿戴设备 4345 字/章",
-    "口腔修复学 4361 字/章",
     "中医知识树 4367 字/章",
+    "中医诊断学 4706 字/章",
+    "护理研究与循证护理 4825 字/章",
+    "中药学 4859 字/章",
     "另有 14 个结课类学科（毕业设计/知识移交）单章 3336/3350/3375/3392/3411/3421/3423/3462/3496/3504/3613/3664/3790/3868 字，属体例例外"
    ],
    "fix": "正文类学科低于 8,000 字/章的优先补写（本科教材单章通常 1–1.5 万字）；结课类不计入"
@@ -194,7 +194,7 @@
    "chaptersTarget": 235,
    "chaptersBuilt": 235,
    "textbookSubjects": 21,
-   "hanzi": 3773584,
+   "hanzi": 3783777,
    "thin": 4,
    "noBook": 0,
    "videos": 0
@@ -233,7 +233,7 @@
    "chaptersTarget": 349,
    "chaptersBuilt": 349,
    "textbookSubjects": 27,
-   "hanzi": 8198953,
+   "hanzi": 8207919,
    "thin": 2,
    "noBook": 0,
    "videos": 0
@@ -272,7 +272,7 @@
    "chaptersTarget": 144,
    "chaptersBuilt": 144,
    "textbookSubjects": 17,
-   "hanzi": 1376387,
+   "hanzi": 1389974,
    "thin": 10,
    "noBook": 0,
    "videos": 0
