@@ -9910,14 +9910,14 @@
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/01-adme-gailun/outputs/prompt-01-adme-gailun.md",
                   "title": "药代动力学先问成分能不能被追到 · 提示词",
                   "description": null,
-                  "chars": 1017
+                  "chars": 989
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/01-adme-gailun/outputs/skill-adme-gailun.md",
                   "title": "药代动力学先问成分能不能被追到",
                   "description": "药代动力学先问成分能不能被追到——按「ADME 是四个判据，不是四个名词 → 中药的三重特殊性，逼出了两条路线 → 谁有资格当「代表」：药代标记物的五条门槛 → 三代工具箱，换掉的是问题本身」走一遍本章判据",
-                  "chars": 914
+                  "chars": 886
                 }
               ]
             },
@@ -9930,14 +9930,14 @@
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/02-tinei-guocheng/outputs/prompt-02-tinei-guocheng.md",
                   "title": "生物利用度是剂型与工艺的最终判决 · 提示词",
                   "description": null,
-                  "chars": 934
+                  "chars": 913
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/02-tinei-guocheng/outputs/skill-tinei-guocheng.md",
                   "title": "生物利用度是剂型与工艺的最终判决",
                   "description": "生物利用度是剂型与工艺的最终判决——按「三段乘积：把「进没进去」拆开算 → 绝对与相对：比值两边的三个坑 → 溶出与暴露：谁决定谁 → 中药特有的三个失真源」走一遍本章判据",
-                  "chars": 833
+                  "chars": 812
                 }
               ]
             },
@@ -9970,14 +9970,14 @@
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/04-chengfen-zhuanyun/outputs/prompt-04-chengfen-zhuanyun.md",
                   "title": "进了血的成分是被转运体挑过的 · 提示词",
                   "description": null,
-                  "chars": 983
+                  "chars": 1026
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/04-chengfen-zhuanyun/outputs/skill-chengfen-zhuanyun.md",
                   "title": "进了血的成分是被转运体挑过的",
                   "description": "进了血的成分是被转运体挑过的——按「跨过肠上皮的四条路 → Caco-2 与表观渗透系数：读数怎么判 → 转运体：两个家族，一进一出 → 肠菌是第二道闸」走一遍本章判据",
-                  "chars": 887
+                  "chars": 930
                 }
               ]
             },
@@ -9990,14 +9990,14 @@
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/05-daixie-daixiewu/outputs/prompt-05-daixie-daixiewu.md",
                   "title": "代谢不是减活，是把外来物改成能排出去的形状 · 提示词",
                   "description": null,
-                  "chars": 1142
+                  "chars": 1168
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/05-daixie-daixiewu/outputs/skill-daixie-daixiewu.md",
                   "title": "代谢不是减活，是把外来物改成能排出去的形状",
                   "description": "代谢不是减活，是把外来物改成能排出去的形状——按「相 I 与相 II：先装一个「把手」，再让它溶于水 → 肠道是第一道代谢器官，不只是吸收器官 → 谁在代谢：酶的底物谱与中药成分的三重身份 → 代谢物算不算有效成分：三种情形，三种写法」走一遍本章判据",
-                  "chars": 1037
+                  "chars": 1063
                 }
               ]
             },
@@ -10010,14 +10010,14 @@
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/06-xianghu-zuoyong/outputs/prompt-06-xianghu-zuoyong.md",
                   "title": "相互作用的证据差一级，结论就差一个量级 · 提示词",
                   "description": null,
-                  "chars": 1107
+                  "chars": 1099
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/06-xianghu-zuoyong/outputs/skill-xianghu-zuoyong.md",
                   "title": "相互作用的证据差一级，结论就差一个量级",
                   "description": "相互作用的证据差一级，结论就差一个量级——按「四条机制，四套判据 → 抑制与诱导：方向相反，时间尺度差一个量级 → 证据的四级台阶：从试管到人 → 把「十八反」「十九畏」放回它自己的语言里」走一遍本章判据",
-                  "chars": 1004
+                  "chars": 996
                 }
               ]
             },
@@ -10030,14 +10030,14 @@
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/07-fufang-tedian/outputs/prompt-07-fufang-tedian.md",
                   "title": "复方的暴露是一条谱，不是一个点 · 提示词",
                   "description": null,
-                  "chars": 992
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/07-fufang-tedian/outputs/skill-fufang-tedian.md",
                   "title": "复方的暴露是一条谱，不是一个点",
                   "description": "复方的暴露是一条谱，不是一个点——按「复方给药的三道难题 → 选标志物：三个层次，三种诚实 → 暴露谱：把「一个点」摊成一张图 → 配伍改写暴露的四条路径」走一遍本章判据",
-                  "chars": 891
+                  "chars": 863
                 }
               ]
             },
@@ -10050,14 +10050,14 @@
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/08-fangfaxue-guifan/outputs/prompt-08-fangfaxue-guifan.md",
                   "title": "方法学的门槛不在仪器，在于别人能不能重做一遍 · 提示词",
                   "description": null,
-                  "chars": 1046
+                  "chars": 1016
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/08-fangfaxue-guifan/outputs/skill-fangfaxue-guifan.md",
                   "title": "方法学的门槛不在仪器，在于别人能不能重做一遍",
                   "description": "方法学的门槛不在仪器，在于别人能不能重做一遍——按「一项药代研究必须回答的四个问题 → 生物样品分析的七项验证参数 → 采样设计与模型选择：两件常被混为一谈的事 → 报告的最小信息集」走一遍本章判据",
-                  "chars": 941
+                  "chars": 911
                 }
               ]
             }
@@ -10098,14 +10098,14 @@
                   "file": "departments/02-zhongyao/12-daodi-yaocai/chapters/02-quhua-fenbu/outputs/prompt-02-quhua-fenbu.md",
                   "title": "产区不是地图上的一个点，而是三条地带性叠加出来的一条带 · 提示词",
                   "description": null,
-                  "chars": 819
+                  "chars": 848
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/12-daodi-yaocai/chapters/02-quhua-fenbu/outputs/skill-quhua-fenbu.md",
                   "title": "产区不是地图上的一个点，而是三条地带性叠加出来的一条带",
                   "description": "产区不是地图上的一个点，而是三条地带性叠加出来的一条带——按「先有调查表，才有区划图 → 三条地带性：纬度、经度、垂直 → 七大产区是被自然与历史一起切出来的 → 访问调查：数字之外的那一半」走一遍本章判据",
-                  "chars": 711
+                  "chars": 740
                 }
               ]
             },
@@ -10118,14 +10118,14 @@
                   "file": "departments/02-zhongyao/12-daodi-yaocai/chapters/03-shengtai-pinzhi/outputs/prompt-03-shengtai-pinzhi.md",
                   "title": "品质差异一半写在地里，一半写在采收与加工那几天 · 提示词",
                   "description": null,
-                  "chars": 694
+                  "chars": 708
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/12-daodi-yaocai/chapters/03-shengtai-pinzhi/outputs/skill-shengtai-pinzhi.md",
                   "title": "品质差异一半写在地里，一半写在采收与加工那几天",
                   "description": "品质差异一半写在地里，一半写在采收与加工那几天——按「生态因子清单：六类，不是四类 → 品质的四个来源：两先天，两后天 → 证明差异是真的：提取、分离、检定三步 → 把「道地」翻译成指标时的四个陷阱」走一遍本章判据",
-                  "chars": 594
+                  "chars": 608
                 }
               ]
             },
@@ -10158,14 +10158,14 @@
                   "file": "departments/02-zhongyao/12-daodi-yaocai/chapters/05-zaipei-caishou/outputs/prompt-05-zaipei-caishou.md",
                   "title": "栽培把「找到好药」换成了「每年都做出好药」 · 提示词",
                   "description": null,
-                  "chars": 1082
+                  "chars": 1109
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/12-daodi-yaocai/chapters/05-zaipei-caishou/outputs/skill-zaipei-caishou.md",
                   "title": "栽培把「找到好药」换成了「每年都做出好药」",
                   "description": "栽培把「找到好药」换成了「每年都做出好药」——按「栽培把采集变成了三个可控变量 → 采收期：以成分定时间，不以大小定时间 → 三条路：野生抚育、人工繁育、家种 → GAP：规范能管住什么，管不住什么」走一遍本章判据",
-                  "chars": 974
+                  "chars": 1001
                 }
               ]
             },
@@ -10488,14 +10488,14 @@
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/02-junchenzuoshi/outputs/prompt-02-junchenzuoshi.md",
                   "title": "君臣佐使分的是责任，不是药味的等级 · 提示词",
                   "description": null,
-                  "chars": 928
+                  "chars": 960
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/02-junchenzuoshi/outputs/skill-junchenzuoshi.md",
                   "title": "君臣佐使分的是责任，不是药味的等级",
                   "description": "君臣佐使分的是责任，不是药味的等级——按「位次是责任分工，不是等级与价格 → 四问定君：从目标推到药味 → 剂量是位次的证据，也是位次的约束 → 清单是组方的最后一道闸，不是第一道」走一遍本章判据",
-                  "chars": 825
+                  "chars": 857
                 }
               ]
             },
@@ -10508,14 +10508,14 @@
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/03-shihba-fan/outputs/prompt-03-shihba-fan.md",
                   "title": "十八反十九畏是两张不同性质的清单，不能合并背诵 · 提示词",
                   "description": null,
-                  "chars": 926
+                  "chars": 915
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/03-shihba-fan/outputs/skill-shihba-fan.md",
                   "title": "十八反十九畏是两张不同性质的清单，不能合并背诵",
                   "description": "十八反十九畏是两张不同性质的清单，不能合并背诵——按「两张清单的分野：反是增毒，畏是不敢同用 → 名数与实计：先数一遍，再背 → 逐组对：处置档位的差异 → 三张单味药卡：以药为锚记账」走一遍本章判据",
-                  "chars": 814
+                  "chars": 803
                 }
               ]
             },
@@ -10528,14 +10528,14 @@
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/04-renshen-jinji/outputs/prompt-04-renshen-jinji.md",
                   "title": "妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立 · 提示词",
                   "description": null,
-                  "chars": 1076
+                  "chars": 1087
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/04-renshen-jinji/outputs/skill-renshen-jinji.md",
                   "title": "妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立",
                   "description": "妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立——按「「有故无殒」：两条同时成立才算数 → 禁用四类：按伤胎的缘由分，不按药名背 → 慎用五类，与半夏这一处争议 → 哺乳期与忌口：把「暴露」算进判据」走一遍本章判据",
-                  "chars": 962
+                  "chars": 973
                 }
               ]
             },
@@ -10548,14 +10548,14 @@
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/05-zhenghou-jinji/outputs/prompt-05-zhenghou-jinji.md",
                   "title": "证候禁忌的错法只有一种：把药性当成了药理作用 · 提示词",
                   "description": null,
-                  "chars": 933
+                  "chars": 981
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/05-zhenghou-jinji/outputs/skill-zhenghou-jinji.md",
                   "title": "证候禁忌的错法只有一种：把药性当成了药理作用",
                   "description": "证候禁忌的错法只有一种：把药性当成了药理作用——按「判据是「药性—证性」对撞，不是「病名—药名」配对 → 四组对撞：看见什么，才算对上了 → 功效越正面，越容易被当成保健品 → 病位、出血与特殊人群：三条交叉项」走一遍本章判据",
-                  "chars": 826
+                  "chars": 874
                 }
               ]
             },
@@ -10568,14 +10568,14 @@
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/06-zhongxi-lianyong/outputs/prompt-06-zhongxi-lianyong.md",
                   "title": "中西药联用的风险多半不在成分，而在同一套代谢通道 · 提示词",
                   "description": null,
-                  "chars": 947
+                  "chars": 941
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/06-zhongxi-lianyong/outputs/skill-zhongxi-lianyong.md",
                   "title": "中西药联用的风险多半不在成分，而在同一套代谢通道",
                   "description": "中西药联用的风险多半不在成分，而在同一套代谢通道——按「换语言：七情只管中药之间 → 四层通道逐层对 → 为什么「成分相克」的传说多半靠不住 → 处置：不选边，只排时序与加监测」走一遍本章判据",
-                  "chars": 840
+                  "chars": 834
                 }
               ]
             },
@@ -10588,14 +10588,14 @@
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/07-duyao-peiwu/outputs/prompt-07-duyao-peiwu.md",
                   "title": "毒性药的配伍先算一笔账：减毒抵不抵得过增毒 · 提示词",
                   "description": null,
-                  "chars": 1076
+                  "chars": 1066
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/07-duyao-peiwu/outputs/skill-duyao-peiwu.md",
                   "title": "毒性药的配伍先算一笔账：减毒抵不抵得过增毒",
                   "description": "毒性药的配伍先算一笔账：减毒抵不抵得过增毒——按「先把「毒」分成两个意思 → 减毒三条路径与它们的边界 → 算账：配伍减毒的三种结局 → 清单与红线：反、畏、妊娠、剂量」走一遍本章判据",
-                  "chars": 967
+                  "chars": 957
                 }
               ]
             },
@@ -10608,14 +10608,14 @@
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/08-fangfa-pingjia/outputs/prompt-08-fangfa-pingjia.md",
                   "title": "配伍证据的强弱由设计决定，不由成分数量决定 · 提示词",
                   "description": null,
-                  "chars": 925
+                  "chars": 981
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/14-peiwu-yu-jinji/chapters/08-fangfa-pingjia/outputs/skill-fangfa-pingjia.md",
                   "title": "配伍证据的强弱由设计决定，不由成分数量决定",
                   "description": "配伍证据的强弱由设计决定，不由成分数量决定——按「证据链三段：物质、效应、临床 → 含量测定：指标怎么选，局限在哪 → 方法学验证：把「测得出」变成「测得准」 → 生物活性测定：补化学之短，代价是精密度」走一遍本章判据",
-                  "chars": 819
+                  "chars": 875
                 }
               ]
             }
@@ -22653,14 +22653,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/01-gaishu-gufan/outputs/prompt-01-gaishu-gufan.md",
                   "title": "技能练到能被打断再接着做完，才算练成 · 提示词",
                   "description": null,
-                  "chars": 827
+                  "chars": 871
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/01-gaishu-gufan/outputs/skill-01-gaishu-gufan.md",
                   "title": "技能练到能被打断再接着做完，才算练成",
                   "description": "技能练到能被打断再接着做完，才算练成——按「训练练的其实是三件可观察的事 → 操作前的评估与核对：四个问题定去留 → 一次标准训练的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
-                  "chars": 733
+                  "chars": 777
                 }
               ]
             },
@@ -22673,14 +22673,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/02-anquan-quanyi/outputs/prompt-02-anquan-quanyi.md",
                   "title": "核对不是问一句，是给患者一次纠正你的资格 · 提示词",
                   "description": null,
-                  "chars": 720
+                  "chars": 733
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/02-anquan-quanyi/outputs/skill-02-anquan-quanyi.md",
                   "title": "核对不是问一句，是给患者一次纠正你的资格",
                   "description": "核对不是问一句，是给患者一次纠正你的资格——按「识别的四种方式与其选用次序 → 关键环节的再核对：四个时点 → 告知同意：四要素与留痕 → 拒绝、中止与尊严保护」走一遍本章判据",
-                  "chars": 625
+                  "chars": 638
                 }
               ]
             },
@@ -22693,14 +22693,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/03-shengming-tizheng/outputs/prompt-03-shengming-tizheng.md",
                   "title": "一个测量值的意义，取决于你同时记下的条件 · 提示词",
                   "description": null,
-                  "chars": 763
+                  "chars": 758
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/03-shengming-tizheng/outputs/skill-03-shengming-tizheng.md",
                   "title": "一个测量值的意义，取决于你同时记下的条件",
                   "description": "一个测量值的意义，取决于你同时记下的条件——按「四个数值，其实是四条基线 → 测量前的评估与核对 → 步骤与判据 → 异常发现的报告链与记录字段」走一遍本章判据",
-                  "chars": 672
+                  "chars": 667
                 }
               ]
             },
@@ -22713,14 +22713,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/04-geiyao-jineng/outputs/prompt-04-geiyao-jineng.md",
                   "title": "核对能防给错人，防不了不该给 · 提示词",
                   "description": null,
-                  "chars": 674
+                  "chars": 715
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/04-geiyao-jineng/outputs/skill-04-geiyao-jineng.md",
                   "title": "核对能防给错人，防不了不该给",
                   "description": "核对能防给错人，防不了不该给——按「核对的三个时点 → 给药前的评估：五个问题 → 三类配合的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
-                  "chars": 585
+                  "chars": 626
                 }
               ]
             },
@@ -22733,14 +22733,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/05-wujun-shangkou/outputs/prompt-05-wujun-shangkou.md",
                   "title": "无菌技术的难点不是不碰，是承认自己已经碰了 · 提示词",
                   "description": null,
-                  "chars": 732
+                  "chars": 727
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/05-wujun-shangkou/outputs/skill-05-wujun-shangkou.md",
                   "title": "无菌技术的难点不是不碰，是承认自己已经碰了",
                   "description": "无菌技术的难点不是不碰，是承认自己已经碰了——按「无菌区是一个可以说出位置的空间 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
-                  "chars": 637
+                  "chars": 632
                 }
               ]
             },
@@ -22753,14 +22753,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/06-yangliao-qidao/outputs/prompt-06-yangliao-qidao.md",
                   "title": "给氧是最容易被「顺手打开」的一项技术 · 提示词",
                   "description": null,
-                  "chars": 739
+                  "chars": 728
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/06-yangliao-qidao/outputs/skill-06-yangliao-qidao.md",
                   "title": "给氧是最容易被「顺手打开」的一项技术",
                   "description": "给氧是最容易被「顺手打开」的一项技术——按「判断在动手之前：三件事不属于护理决定 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
-                  "chars": 647
+                  "chars": 636
                 }
               ]
             },
@@ -22773,14 +22773,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/07-paixie-daoniao/outputs/prompt-07-paixie-daoniao.md",
                   "title": "排泄观察的价值在记录，不在处置 · 提示词",
                   "description": null,
-                  "chars": 698
+                  "chars": 730
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/07-paixie-daoniao/outputs/skill-07-paixie-daoniao.md",
                   "title": "排泄观察的价值在记录，不在处置",
                   "description": "排泄观察的价值在记录，不在处置——按「六个维度：观察先于处置 → 操作前的评估与核对 → 协助与导尿配合的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
-                  "chars": 609
+                  "chars": 641
                 }
               ]
             },
@@ -22793,14 +22793,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/08-tiwei-zhuanyun/outputs/prompt-08-tiwei-zhuanyun.md",
                   "title": "翻身的意义不在翻，在翻完之后看了什么 · 提示词",
                   "description": null,
-                  "chars": 707
+                  "chars": 748
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/08-tiwei-zhuanyun/outputs/skill-08-tiwei-zhuanyun.md",
                   "title": "翻身的意义不在翻，在翻完之后看了什么",
                   "description": "翻身的意义不在翻，在翻完之后看了什么——按「四要素：压力、剪切、潮湿、时间 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
-                  "chars": 615
+                  "chars": 656
                 }
               ]
             },
@@ -22813,14 +22813,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/09-jijiu-fuhui/outputs/prompt-09-jijiu-fuhui.md",
                   "title": "复苏配合的关键是知道自己的位置，不是抢着做 · 提示词",
                   "description": null,
-                  "chars": 758
+                  "chars": 747
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/09-jijiu-fuhui/outputs/skill-09-jijiu-fuhui.md",
                   "title": "复苏配合的关键是知道自己的位置，不是抢着做",
                   "description": "复苏配合的关键是知道自己的位置，不是抢着做——按「现场三件事的先后：安全、呼救、评估 → 操作前的准备与核对 → 分工与站位 → 时限、责任人与记录字段」走一遍本章判据",
-                  "chars": 660
+                  "chars": 649
                 }
               ]
             },
@@ -22833,14 +22833,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/10-zhongyi-jineng/outputs/prompt-10-zhongyi-jineng.md",
                   "title": "中医护理技术的门槛不在手法，在什么情况下不做 · 提示词",
                   "description": null,
-                  "chars": 707
+                  "chars": 752
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/10-zhongyi-jineng/outputs/skill-10-zhongyi-jineng.md",
                   "title": "中医护理技术的门槛不在手法，在什么情况下不做",
                   "description": "中医护理技术的门槛不在手法，在什么情况下不做——按「适用范围：五类技术，一套判据 → 操作前的评估与告知 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
-                  "chars": 610
+                  "chars": 655
                 }
               ]
             },
@@ -22853,14 +22853,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/11-weishoushu-xiezuo/outputs/prompt-11-weishoushu-xiezuo.md",
                   "title": "术前准备的每一件事，都是为术后那一次观察留基线 · 提示词",
                   "description": null,
-                  "chars": 716
+                  "chars": 728
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/11-weishoushu-xiezuo/outputs/skill-11-weishoushu-xiezuo.md",
                   "title": "术前准备的每一件事，都是为术后那一次观察留基线",
                   "description": "术前准备的每一件事，都是为术后那一次观察留基线——按「术前的产出不是「做完了」，是「记下来了」 → 操作前的评估与核对 → 术后观察与配合的步骤 → 时限、责任人与记录字段」走一遍本章判据",
-                  "chars": 621
+                  "chars": 633
                 }
               ]
             },
@@ -22873,14 +22873,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/12-monixing-xunlian/outputs/prompt-12-monixing-xunlian.md",
                   "title": "演练的价值不在演得像，在复盘时敢说哪一步没做 · 提示词",
                   "description": null,
-                  "chars": 716
+                  "chars": 746
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/12-monixing-xunlian/outputs/skill-12-monixing-xunlian.md",
                   "title": "演练的价值不在演得像，在复盘时敢说哪一步没做",
                   "description": "演练的价值不在演得像，在复盘时敢说哪一步没做——按「情境设计的四个要素 → 演练前的准备与核对 → 实施步骤与引导判据 → 记录、责任人与复盘产物」走一遍本章判据",
-                  "chars": 621
+                  "chars": 651
                 }
               ]
             },
@@ -22893,14 +22893,14 @@
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/13-kaohe-pingjia/outputs/prompt-13-kaohe-pingjia.md",
                   "title": "考核的成品是一份改进项，不是一个分数 · 提示词",
                   "description": null,
-                  "chars": 686
+                  "chars": 703
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/02-jichu-huli-xue/chapters/13-kaohe-pingjia/outputs/skill-13-kaohe-pingjia.md",
                   "title": "考核的成品是一份改进项，不是一个分数",
                   "description": "考核的成品是一份改进项，不是一个分数——按「考核内容的三层结构与一条底线 → 考核前的准备与核对 → 实施与判据 → 记录、反馈与复评」走一遍本章判据",
-                  "chars": 592
+                  "chars": 609
                 }
               ]
             },
@@ -66865,7 +66865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1017
+      "chars": 989
     },
     {
       "dept": "中药系",
@@ -66880,7 +66880,7 @@
       "name": "adme-gailun",
       "description": "药代动力学先问成分能不能被追到——按「ADME 是四个判据，不是四个名词 → 中药的三重特殊性，逼出了两条路线 → 谁有资格当「代表」：药代标记物的五条门槛 → 三代工具箱，换掉的是问题本身」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 914
+      "chars": 886
     },
     {
       "dept": "中药系",
@@ -66895,7 +66895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 934
+      "chars": 913
     },
     {
       "dept": "中药系",
@@ -66910,7 +66910,7 @@
       "name": "tinei-guocheng",
       "description": "生物利用度是剂型与工艺的最终判决——按「三段乘积：把「进没进去」拆开算 → 绝对与相对：比值两边的三个坑 → 溶出与暴露：谁决定谁 → 中药特有的三个失真源」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 833
+      "chars": 812
     },
     {
       "dept": "中药系",
@@ -66955,7 +66955,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 983
+      "chars": 1026
     },
     {
       "dept": "中药系",
@@ -66970,7 +66970,7 @@
       "name": "chengfen-zhuanyun",
       "description": "进了血的成分是被转运体挑过的——按「跨过肠上皮的四条路 → Caco-2 与表观渗透系数：读数怎么判 → 转运体：两个家族，一进一出 → 肠菌是第二道闸」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 887
+      "chars": 930
     },
     {
       "dept": "中药系",
@@ -66985,7 +66985,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1142
+      "chars": 1168
     },
     {
       "dept": "中药系",
@@ -67000,7 +67000,7 @@
       "name": "daixie-daixiewu",
       "description": "代谢不是减活，是把外来物改成能排出去的形状——按「相 I 与相 II：先装一个「把手」，再让它溶于水 → 肠道是第一道代谢器官，不只是吸收器官 → 谁在代谢：酶的底物谱与中药成分的三重身份 → 代谢物算不算有效成分：三种情形，三种写法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1037
+      "chars": 1063
     },
     {
       "dept": "中药系",
@@ -67015,7 +67015,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1107
+      "chars": 1099
     },
     {
       "dept": "中药系",
@@ -67030,7 +67030,7 @@
       "name": "xianghu-zuoyong",
       "description": "相互作用的证据差一级，结论就差一个量级——按「四条机制，四套判据 → 抑制与诱导：方向相反，时间尺度差一个量级 → 证据的四级台阶：从试管到人 → 把「十八反」「十九畏」放回它自己的语言里」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1004
+      "chars": 996
     },
     {
       "dept": "中药系",
@@ -67045,7 +67045,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 992
+      "chars": 964
     },
     {
       "dept": "中药系",
@@ -67060,7 +67060,7 @@
       "name": "fufang-tedian",
       "description": "复方的暴露是一条谱，不是一个点——按「复方给药的三道难题 → 选标志物：三个层次，三种诚实 → 暴露谱：把「一个点」摊成一张图 → 配伍改写暴露的四条路径」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 891
+      "chars": 863
     },
     {
       "dept": "中药系",
@@ -67075,7 +67075,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1046
+      "chars": 1016
     },
     {
       "dept": "中药系",
@@ -67090,7 +67090,7 @@
       "name": "fangfaxue-guifan",
       "description": "方法学的门槛不在仪器，在于别人能不能重做一遍——按「一项药代研究必须回答的四个问题 → 生物样品分析的七项验证参数 → 采样设计与模型选择：两件常被混为一谈的事 → 报告的最小信息集」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 941
+      "chars": 911
     },
     {
       "dept": "中药系",
@@ -67135,7 +67135,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 819
+      "chars": 848
     },
     {
       "dept": "中药系",
@@ -67150,7 +67150,7 @@
       "name": "quhua-fenbu",
       "description": "产区不是地图上的一个点，而是三条地带性叠加出来的一条带——按「先有调查表，才有区划图 → 三条地带性：纬度、经度、垂直 → 七大产区是被自然与历史一起切出来的 → 访问调查：数字之外的那一半」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 711
+      "chars": 740
     },
     {
       "dept": "中药系",
@@ -67165,7 +67165,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 694
+      "chars": 708
     },
     {
       "dept": "中药系",
@@ -67180,7 +67180,7 @@
       "name": "shengtai-pinzhi",
       "description": "品质差异一半写在地里，一半写在采收与加工那几天——按「生态因子清单：六类，不是四类 → 品质的四个来源：两先天，两后天 → 证明差异是真的：提取、分离、检定三步 → 把「道地」翻译成指标时的四个陷阱」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 594
+      "chars": 608
     },
     {
       "dept": "中药系",
@@ -67225,7 +67225,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1082
+      "chars": 1109
     },
     {
       "dept": "中药系",
@@ -67240,7 +67240,7 @@
       "name": "zaipei-caishou",
       "description": "栽培把「找到好药」换成了「每年都做出好药」——按「栽培把采集变成了三个可控变量 → 采收期：以成分定时间，不以大小定时间 → 三条路：野生抚育、人工繁育、家种 → GAP：规范能管住什么，管不住什么」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 974
+      "chars": 1001
     },
     {
       "dept": "中药系",
@@ -67675,7 +67675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 928
+      "chars": 960
     },
     {
       "dept": "中药系",
@@ -67690,7 +67690,7 @@
       "name": "junchenzuoshi",
       "description": "君臣佐使分的是责任，不是药味的等级——按「位次是责任分工，不是等级与价格 → 四问定君：从目标推到药味 → 剂量是位次的证据，也是位次的约束 → 清单是组方的最后一道闸，不是第一道」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 825
+      "chars": 857
     },
     {
       "dept": "中药系",
@@ -67705,7 +67705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 926
+      "chars": 915
     },
     {
       "dept": "中药系",
@@ -67720,7 +67720,7 @@
       "name": "shihba-fan",
       "description": "十八反十九畏是两张不同性质的清单，不能合并背诵——按「两张清单的分野：反是增毒，畏是不敢同用 → 名数与实计：先数一遍，再背 → 逐组对：处置档位的差异 → 三张单味药卡：以药为锚记账」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 814
+      "chars": 803
     },
     {
       "dept": "中药系",
@@ -67735,7 +67735,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1076
+      "chars": 1087
     },
     {
       "dept": "中药系",
@@ -67750,7 +67750,7 @@
       "name": "renshen-jinji",
       "description": "妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立——按「「有故无殒」：两条同时成立才算数 → 禁用四类：按伤胎的缘由分，不按药名背 → 慎用五类，与半夏这一处争议 → 哺乳期与忌口：把「暴露」算进判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 962
+      "chars": 973
     },
     {
       "dept": "中药系",
@@ -67765,7 +67765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 933
+      "chars": 981
     },
     {
       "dept": "中药系",
@@ -67780,7 +67780,7 @@
       "name": "zhenghou-jinji",
       "description": "证候禁忌的错法只有一种：把药性当成了药理作用——按「判据是「药性—证性」对撞，不是「病名—药名」配对 → 四组对撞：看见什么，才算对上了 → 功效越正面，越容易被当成保健品 → 病位、出血与特殊人群：三条交叉项」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 826
+      "chars": 874
     },
     {
       "dept": "中药系",
@@ -67795,7 +67795,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 947
+      "chars": 941
     },
     {
       "dept": "中药系",
@@ -67810,7 +67810,7 @@
       "name": "zhongxi-lianyong",
       "description": "中西药联用的风险多半不在成分，而在同一套代谢通道——按「换语言：七情只管中药之间 → 四层通道逐层对 → 为什么「成分相克」的传说多半靠不住 → 处置：不选边，只排时序与加监测」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 840
+      "chars": 834
     },
     {
       "dept": "中药系",
@@ -67825,7 +67825,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1076
+      "chars": 1066
     },
     {
       "dept": "中药系",
@@ -67840,7 +67840,7 @@
       "name": "duyao-peiwu",
       "description": "毒性药的配伍先算一笔账：减毒抵不抵得过增毒——按「先把「毒」分成两个意思 → 减毒三条路径与它们的边界 → 算账：配伍减毒的三种结局 → 清单与红线：反、畏、妊娠、剂量」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 967
+      "chars": 957
     },
     {
       "dept": "中药系",
@@ -67855,7 +67855,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 925
+      "chars": 981
     },
     {
       "dept": "中药系",
@@ -67870,7 +67870,7 @@
       "name": "fangfa-pingjia",
       "description": "配伍证据的强弱由设计决定，不由成分数量决定——按「证据链三段：物质、效应、临床 → 含量测定：指标怎么选，局限在哪 → 方法学验证：把「测得出」变成「测得准」 → 生物活性测定：补化学之短，代价是精密度」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 819
+      "chars": 875
     },
     {
       "dept": "中药系",
@@ -82375,7 +82375,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 827
+      "chars": 871
     },
     {
       "dept": "护理系",
@@ -82390,7 +82390,7 @@
       "name": "gaishu-gufan",
       "description": "技能练到能被打断再接着做完，才算练成——按「训练练的其实是三件可观察的事 → 操作前的评估与核对：四个问题定去留 → 一次标准训练的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 733
+      "chars": 777
     },
     {
       "dept": "护理系",
@@ -82405,7 +82405,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 720
+      "chars": 733
     },
     {
       "dept": "护理系",
@@ -82420,7 +82420,7 @@
       "name": "anquan-quanyi",
       "description": "核对不是问一句，是给患者一次纠正你的资格——按「识别的四种方式与其选用次序 → 关键环节的再核对：四个时点 → 告知同意：四要素与留痕 → 拒绝、中止与尊严保护」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 625
+      "chars": 638
     },
     {
       "dept": "护理系",
@@ -82435,7 +82435,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 763
+      "chars": 758
     },
     {
       "dept": "护理系",
@@ -82450,7 +82450,7 @@
       "name": "shengming-tizheng",
       "description": "一个测量值的意义，取决于你同时记下的条件——按「四个数值，其实是四条基线 → 测量前的评估与核对 → 步骤与判据 → 异常发现的报告链与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 672
+      "chars": 667
     },
     {
       "dept": "护理系",
@@ -82465,7 +82465,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 674
+      "chars": 715
     },
     {
       "dept": "护理系",
@@ -82480,7 +82480,7 @@
       "name": "geiyao-jineng",
       "description": "核对能防给错人，防不了不该给——按「核对的三个时点 → 给药前的评估：五个问题 → 三类配合的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 585
+      "chars": 626
     },
     {
       "dept": "护理系",
@@ -82495,7 +82495,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 732
+      "chars": 727
     },
     {
       "dept": "护理系",
@@ -82510,7 +82510,7 @@
       "name": "wujun-shangkou",
       "description": "无菌技术的难点不是不碰，是承认自己已经碰了——按「无菌区是一个可以说出位置的空间 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 637
+      "chars": 632
     },
     {
       "dept": "护理系",
@@ -82525,7 +82525,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 739
+      "chars": 728
     },
     {
       "dept": "护理系",
@@ -82540,7 +82540,7 @@
       "name": "yangliao-qidao",
       "description": "给氧是最容易被「顺手打开」的一项技术——按「判断在动手之前：三件事不属于护理决定 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 647
+      "chars": 636
     },
     {
       "dept": "护理系",
@@ -82555,7 +82555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 698
+      "chars": 730
     },
     {
       "dept": "护理系",
@@ -82570,7 +82570,7 @@
       "name": "paixie-daoniao",
       "description": "排泄观察的价值在记录，不在处置——按「六个维度：观察先于处置 → 操作前的评估与核对 → 协助与导尿配合的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 609
+      "chars": 641
     },
     {
       "dept": "护理系",
@@ -82585,7 +82585,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 707
+      "chars": 748
     },
     {
       "dept": "护理系",
@@ -82600,7 +82600,7 @@
       "name": "tiwei-zhuanyun",
       "description": "翻身的意义不在翻，在翻完之后看了什么——按「四要素：压力、剪切、潮湿、时间 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 615
+      "chars": 656
     },
     {
       "dept": "护理系",
@@ -82615,7 +82615,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 758
+      "chars": 747
     },
     {
       "dept": "护理系",
@@ -82630,7 +82630,7 @@
       "name": "jijiu-fuhui",
       "description": "复苏配合的关键是知道自己的位置，不是抢着做——按「现场三件事的先后：安全、呼救、评估 → 操作前的准备与核对 → 分工与站位 → 时限、责任人与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 660
+      "chars": 649
     },
     {
       "dept": "护理系",
@@ -82645,7 +82645,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 707
+      "chars": 752
     },
     {
       "dept": "护理系",
@@ -82660,7 +82660,7 @@
       "name": "zhongyi-jineng",
       "description": "中医护理技术的门槛不在手法，在什么情况下不做——按「适用范围：五类技术，一套判据 → 操作前的评估与告知 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 610
+      "chars": 655
     },
     {
       "dept": "护理系",
@@ -82675,7 +82675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 716
+      "chars": 728
     },
     {
       "dept": "护理系",
@@ -82690,7 +82690,7 @@
       "name": "weishoushu-xiezuo",
       "description": "术前准备的每一件事，都是为术后那一次观察留基线——按「术前的产出不是「做完了」，是「记下来了」 → 操作前的评估与核对 → 术后观察与配合的步骤 → 时限、责任人与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 621
+      "chars": 633
     },
     {
       "dept": "护理系",
@@ -82705,7 +82705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 716
+      "chars": 746
     },
     {
       "dept": "护理系",
@@ -82720,7 +82720,7 @@
       "name": "monixing-xunlian",
       "description": "演练的价值不在演得像，在复盘时敢说哪一步没做——按「情境设计的四个要素 → 演练前的准备与核对 → 实施步骤与引导判据 → 记录、责任人与复盘产物」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 621
+      "chars": 651
     },
     {
       "dept": "护理系",
@@ -82735,7 +82735,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 686
+      "chars": 703
     },
     {
       "dept": "护理系",
@@ -82750,7 +82750,7 @@
       "name": "kaohe-pingjia",
       "description": "考核的成品是一份改进项，不是一个分数——按「考核内容的三层结构与一条底线 → 考核前的准备与核对 → 实施与判据 → 记录、反馈与复评」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 592
+      "chars": 609
     },
     {
       "dept": "护理系",

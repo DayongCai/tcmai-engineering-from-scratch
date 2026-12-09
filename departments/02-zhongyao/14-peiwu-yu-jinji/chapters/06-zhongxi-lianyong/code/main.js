@@ -81,7 +81,7 @@ function report() {
 
 function checksPass(r) {
   const problems = [];
-  if (r.hanzi < 2800 || r.hanzi > 3400) problems.push(`正文字数 ${r.hanzi} 不在 2800–3400`);
+  if (r.hanzi < 6300 || r.hanzi > 8200) problems.push(`正文字数 ${r.hanzi} 不在 6300–8200`);
   if (r.sections < 4) problems.push(`二级节只有 ${r.sections}`);
   if (r.tables < 0) problems.push(`表格只有 ${r.tables} 张`);
   if (r.questions < 5) problems.push(`习题只有 ${r.questions} 题`);

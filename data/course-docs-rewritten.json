@@ -265,29 +265,29 @@
    "dept": "02-zhongyao",
    "subject": "11-zhongyao-yaodai-donglixue",
    "chapters": 8,
-   "words": 25136,
-   "at": "2026-11-25"
+   "words": 58619,
+   "at": "2026-12-09"
   },
   {
    "dept": "02-zhongyao",
    "subject": "12-daodi-yaocai",
    "chapters": 8,
-   "words": 27338,
-   "at": "2026-11-25"
+   "words": 60644,
+   "at": "2026-12-09"
   },
   {
    "dept": "02-zhongyao",
    "subject": "13-zhongchengyao-linchuang",
    "chapters": 10,
-   "words": 28998,
-   "at": "2026-11-25"
+   "words": 72056,
+   "at": "2026-12-09"
   },
   {
    "dept": "02-zhongyao",
    "subject": "14-peiwu-yu-jinji",
    "chapters": 8,
-   "words": 29252,
-   "at": "2026-11-23",
+   "words": 58352,
+   "at": "2026-12-09",
    "note": "配伍与禁忌：七情成立条件、反畏分辨与整方判断（units 对读）"
   },
   {
@@ -644,8 +644,8 @@
    "dept": "05-huli",
    "subject": "02-jichu-huli-xue",
    "chapters": 14,
-   "words": 40932,
-   "at": "2026-11-23",
+   "words": 103552,
+   "at": "2026-12-09",
    "note": "基础护理学：评估核对、步骤判据与院感失效（units 对读）"
   },
   {
@@ -724,8 +724,8 @@
    "dept": "05-huli",
    "subject": "12-jiwei-zhengzheng-huli",
    "chapters": 10,
-   "words": 30507,
-   "at": "2026-11-23",
+   "words": 74575,
+   "at": "2026-12-09",
    "note": "急危重症护理学：分层评估、升级路径与转运中断（无参考电子件）"
   },
   {
