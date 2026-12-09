@@ -273,7 +273,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6642,
+      "chars": 6648,
       "citation": "《中医证候学》第一章 病证概论 第四节 证的结构、第十节 证的论治。原文层 `standards/zhenghou-cidian/正文-概论.json`（OCR 逐字，校勘见其 `校勘` 字段）；单元层 `standards/zhenghou/units.json`（51 单元）。本章数字由 `code/main.js` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
