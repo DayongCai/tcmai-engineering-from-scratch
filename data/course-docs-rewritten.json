@@ -190,7 +190,7 @@
    "dept": "02-zhongyao",
    "subject": "01-zhongyaoxue",
    "chapters": 14,
-   "words": 93922,
+   "words": 88481,
    "at": "2026-12-09",
    "note": "中药学：287 味药的分类/性味归经与辨药判据（drugs.json 底本）"
   },
@@ -206,8 +206,8 @@
    "dept": "02-zhongyao",
    "subject": "03-fangjixue",
    "chapters": 15,
-   "words": 63846,
-   "at": "2026-11-23",
+   "words": 96444,
+   "at": "2026-12-09",
    "note": "方剂学：MOTTO 篇名级、免责归位、节数收口 + 15 章 quiz/code"
   },
   {
@@ -316,8 +316,8 @@
    "dept": "02-zhongyao",
    "subject": "18-yaoshi-guanli-xue",
    "chapters": 28,
-   "words": 88508,
-   "at": "2026-11-25"
+   "words": 177165,
+   "at": "2026-12-09"
   },
   {
    "dept": "02-zhongyao",

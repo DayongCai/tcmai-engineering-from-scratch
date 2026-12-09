@@ -15013,7 +15013,7 @@
       "n": 14,
       "slug": "gongdu-badu",
       "title": "第 14 章 · 12 味毒药的分界不在毒性等级，在给药途径",
-      "hanzi": 6408,
+      "hanzi": 6947,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/01-zhongyaoxue/chapters/14-gongdu-badu/code/main.js",
@@ -15503,7 +15503,7 @@
       "n": 1,
       "slug": "fangfa-ducong",
       "title": "第 1 章 · 方剂与治法：方从法出",
-      "hanzi": 3256,
+      "hanzi": 6788,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/01-fangfa-ducong/code/main.js",
@@ -15552,7 +15552,7 @@
       "n": 2,
       "slug": "junchen-zuoshi",
       "title": "第 2 章 · 君臣佐使：组方的角色结构",
-      "hanzi": 3936,
+      "hanzi": 6776,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/02-junchen-zuoshi/code/main.js",
@@ -15566,7 +15566,7 @@
         },
         "testText": {
           "sharedTerms": 33,
-          "sharedNumbers": 1,
+          "sharedNumbers": 2,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -15601,7 +15601,7 @@
       "n": 3,
       "slug": "jiebiaoji",
       "title": "第 3 章 · 解表剂：辛温与辛凉的分野",
-      "hanzi": 3458,
+      "hanzi": 6884,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/03-jiebiaoji/code/main.js",
@@ -15650,7 +15650,7 @@
       "n": 4,
       "slug": "xiexia-hejie",
       "title": "第 4 章 · 泻下剂与和解剂：下与和，方向相反的两个「通」",
-      "hanzi": 3209,
+      "hanzi": 6838,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/04-xiexia-hejie/code/main.js",
@@ -15664,7 +15664,7 @@
         },
         "testText": {
           "sharedTerms": 41,
-          "sharedNumbers": 2,
+          "sharedNumbers": 3,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -15699,7 +15699,7 @@
       "n": 5,
       "slug": "qingre-qushu",
       "title": "第 5 章 · 清热剂与祛暑剂：热在哪一层",
-      "hanzi": 3525,
+      "hanzi": 6832,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/05-qingre-qushu/code/main.js",
@@ -15713,7 +15713,7 @@
         },
         "testText": {
           "sharedTerms": 36,
-          "sharedNumbers": 2,
+          "sharedNumbers": 3,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -15748,7 +15748,7 @@
       "n": 6,
       "slug": "wenli-buyi",
       "title": "第 6 章 · 温里剂与补益剂：温与补，只差一味",
-      "hanzi": 3965,
+      "hanzi": 6740,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/code/main.js",
@@ -15762,7 +15762,7 @@
         },
         "testText": {
           "sharedTerms": 35,
-          "sharedNumbers": 3,
+          "sharedNumbers": 4,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -15797,7 +15797,7 @@
       "n": 7,
       "slug": "guse-anshen",
       "title": "第 7 章 · 固涩剂与安神剂：收与镇，两道相反的闸门",
-      "hanzi": 3707,
+      "hanzi": 6778,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/07-guse-anshen/code/main.js",
@@ -15846,7 +15846,7 @@
       "n": 8,
       "slug": "liqi-lixue",
       "title": "第 8 章 · 理气剂与理血剂：气为血帅，血为气母",
-      "hanzi": 3211,
+      "hanzi": 6684,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/08-liqi-lixue/code/main.js",
@@ -15895,7 +15895,7 @@
       "n": 9,
       "slug": "zhifeng-zhizao",
       "title": "第 9 章 · 治风剂与治燥剂：外邪与内伤的两条线",
-      "hanzi": 4163,
+      "hanzi": 7033,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/09-zhifeng-zhizao/code/main.js",
@@ -15944,7 +15944,7 @@
       "n": 10,
       "slug": "qushi-qutan",
       "title": "第 10 章 · 祛湿剂与祛痰剂：湿与痰是两条路，不是两级",
-      "hanzi": 3533,
+      "hanzi": 6611,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/10-qushi-qutan/code/main.js",
@@ -15993,7 +15993,7 @@
       "n": 11,
       "slug": "xiaoshi-quchong",
       "title": "第 11 章 · 消食、驱虫、涌吐：三种\"去邪\"的力度与风险",
-      "hanzi": 3497,
+      "hanzi": 6570,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/11-xiaoshi-quchong/code/main.js",
@@ -16042,7 +16042,7 @@
       "n": 12,
       "slug": "peiwu-gongxian",
       "title": "第 12 章 · 方剂配伍的数据化：药物共现网络",
-      "hanzi": 5454,
+      "hanzi": 7078,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/12-peiwu-gongxian/code/main.js",
@@ -16091,7 +16091,7 @@
       "n": 13,
       "slug": "jixing-jianfu",
       "title": "第 13 章 · 剂型与煎服法：方剂的物理形态",
-      "hanzi": 6286,
+      "hanzi": 7348,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/13-jixing-jianfu/code/main.js",
@@ -16140,7 +16140,7 @@
       "n": 14,
       "slug": "biaoli-yongyang",
       "title": "第 14 章 · 表里双解与治痈疡：六首方的两个方向",
-      "hanzi": 6265,
+      "hanzi": 7528,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/03-fangjixue/chapters/14-biaoli-yongyang/code/main.js",
@@ -23441,7 +23441,7 @@
       "n": 1,
       "slug": "dingyi-fenlei",
       "title": "第 1 章 · 注册不是递材料等批文，而是拿证据换结论的双向程序",
-      "hanzi": 3285,
+      "hanzi": 6765,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/01-dingyi-fenlei/code/main.js",
@@ -23490,7 +23490,7 @@
       "n": 2,
       "slug": "shenqingren",
       "title": "第 2 章 · 申请人资格是责任锚点：担不起责的主体不该出现在申报书上",
-      "hanzi": 3146,
+      "hanzi": 6673,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/02-shenqingren/code/main.js",
@@ -23539,7 +23539,7 @@
       "n": 3,
       "slug": "shangshi-qian",
       "title": "第 3 章 · 上市前的四组证据必须同版，否则每份都对、合起来互不支持",
-      "hanzi": 3057,
+      "hanzi": 6645,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/03-shangshi-qian/code/main.js",
@@ -23588,7 +23588,7 @@
       "n": 4,
       "slug": "linchuang-shiji",
       "title": "第 4 章 · 跳期不是加速，是让某一类问题永远没有答案",
-      "hanzi": 2809,
+      "hanzi": 6653,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/04-linchuang-shiji/code/main.js",
@@ -23637,7 +23637,7 @@
       "n": 5,
       "slug": "anquan-biangeng",
       "title": "第 5 章 · 试验期间的变化必须留下同步记录，否则数据一律被当作来路不明",
-      "hanzi": 3164,
+      "hanzi": 6721,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/05-anquan-biangeng/code/main.js",
@@ -23686,7 +23686,7 @@
       "n": 6,
       "slug": "shenping",
       "title": "第 6 章 · 审评结论要能被换一组人复核，做不到多半是推理链没写出来",
-      "hanzi": 2930,
+      "hanzi": 6635,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/06-shenping/code/main.js",
@@ -23735,7 +23735,7 @@
       "n": 7,
       "slug": "hecha-jianyan",
       "title": "第 7 章 · 核查与检验的价值不在补充材料，而在让纸面证据可被推翻",
-      "hanzi": 3458,
+      "hanzi": 6657,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/07-hecha-jianyan/code/main.js",
@@ -23784,7 +23784,7 @@
       "n": 8,
       "slug": "jiakuai",
       "title": "第 8 章 · 加快通道换的是证据的时间表，不是证据的门槛",
-      "hanzi": 3292,
+      "hanzi": 6725,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/08-jiakuai/code/main.js",
@@ -23833,7 +23833,7 @@
       "n": 9,
       "slug": "shangshi-hou",
       "title": "第 9 章 · 批准只是起点，变更与再注册才是持有人真正的日常",
-      "hanzi": 3281,
+      "hanzi": 6741,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/09-shangshi-hou/code/main.js",
@@ -23882,7 +23882,7 @@
       "n": 10,
       "slug": "zhongyao-tese",
       "title": "第 10 章 · 中药注册的特殊性不在放宽标准，而在证据形态不同",
-      "hanzi": 3671,
+      "hanzi": 6776,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/10-zhongyao-tese/code/main.js",
@@ -23931,7 +23931,7 @@
       "n": 11,
       "slug": "dingyi-shiyong",
       "title": "第 11 章 · 管辖判断在合规动作之前，定错管辖则后面全部白做",
-      "hanzi": 3204,
+      "hanzi": 6684,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/11-dingyi-shiyong/code/main.js",
@@ -23980,7 +23980,7 @@
       "n": 12,
       "slug": "chiyouren",
       "title": "第 12 章 · 责任可以外包作业，不能外包给受托人",
-      "hanzi": 3287,
+      "hanzi": 6667,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/12-chiyouren/code/main.js",
@@ -24029,7 +24029,7 @@
       "n": 13,
       "slug": "zhuisu",
       "title": "第 13 章 · 追溯的判据不是上了系统，是能从患者倒走回投料批",
-      "hanzi": 2802,
+      "hanzi": 6721,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/13-zhuisu/code/main.js",
@@ -24078,7 +24078,7 @@
       "n": 14,
       "slug": "shengchan",
       "title": "第 14 章 · 批检验合格只证明这一批，工艺记录才证明下一批",
-      "hanzi": 2925,
+      "hanzi": 6655,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/14-shengchan/code/main.js",
@@ -24127,7 +24127,7 @@
       "n": 15,
       "slug": "jingying",
       "title": "第 15 章 · 经营的责任不是把药送到，是送到时它还是原来那批药",
-      "hanzi": 2707,
+      "hanzi": 6680,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/15-jingying/code/main.js",
@@ -24176,7 +24176,7 @@
       "n": 16,
       "slug": "fenlei-wangluo-guanggao",
       "title": "第 16 章 · 线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧",
-      "hanzi": 2897,
+      "hanzi": 6638,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/16-fenlei-wangluo-guanggao/code/main.js",
@@ -24189,7 +24189,7 @@
           "gate": "node --test departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/16-fenlei-wangluo-guanggao/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 9,
+          "sharedTerms": 10,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -24225,7 +24225,7 @@
       "n": 17,
       "slug": "yiliaojigou",
       "title": "第 17 章 · 审方的价值不在改处方，在给药之前发现不该发生的错误",
-      "hanzi": 2887,
+      "hanzi": 6642,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/17-yiliaojigou/code/main.js",
@@ -24274,7 +24274,7 @@
       "n": 18,
       "slug": "shangshihou-jiancha",
       "title": "第 18 章 · 监测的成果不是报表数量，是它改过哪一个用药决定",
-      "hanzi": 2770,
+      "hanzi": 6624,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/18-shangshihou-jiancha/code/main.js",
@@ -24323,7 +24323,7 @@
       "n": 19,
       "slug": "jialieyao",
       "title": "第 19 章 · 假药问它是不是那个东西，劣药问它够不够格",
-      "hanzi": 2796,
+      "hanzi": 6629,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/19-jialieyao/code/main.js",
@@ -24372,7 +24372,7 @@
       "n": 20,
       "slug": "falv-zeren-chubei",
       "title": "第 20 章 · 一端罚到人，一端不许缺，两头合起来才叫药事管理",
-      "hanzi": 2662,
+      "hanzi": 6648,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/20-falv-zeren-chubei/code/main.js",
@@ -24385,7 +24385,7 @@
           "gate": "node --test departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/20-falv-zeren-chubei/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 5,
+          "sharedTerms": 6,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -24421,7 +24421,7 @@
       "n": 21,
       "slug": "jialie-jianyan-huomian",
       "title": "第 21 章 · 假劣药的认定靠证据链，检验只是链上的一环",
-      "hanzi": 4095,
+      "hanzi": 6664,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/21-jialie-jianyan-huomian/code/main.js",
@@ -24470,7 +24470,7 @@
       "n": 22,
       "slug": "shishitiao-zengliang",
       "title": "第 22 章 · 条例的增量写在三处：不能做、可以不罚、做了有奖",
-      "hanzi": 3767,
+      "hanzi": 6638,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/22-shishitiao-zengliang/code/main.js",
@@ -24519,7 +24519,7 @@
       "n": 23,
       "slug": "yaojing-tixi",
       "title": "第 23 章 · 药物警戒靠体系运转，不靠某个人的责任心",
-      "hanzi": 3554,
+      "hanzi": 6715,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/23-yaojing-tixi/code/main.js",
@@ -24568,7 +24568,7 @@
       "n": 24,
       "slug": "geren-xinhao-fengxian",
       "title": "第 24 章 · 药物警戒的效率由时钟决定，判断再准也补不回迟到",
-      "hanzi": 3587,
+      "hanzi": 6657,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/24-geren-xinhao-fengxian/code/main.js",
@@ -24617,7 +24617,7 @@
       "n": 25,
       "slug": "gmp-tixi-rendyuan",
       "title": "第 25 章 · GMP 要的是一个能说不的组织，不是一套齐备的文件",
-      "hanzi": 3957,
+      "hanzi": 6637,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/25-gmp-tixi-rendyuan/code/main.js",
@@ -24666,7 +24666,7 @@
       "n": 26,
       "slug": "gmp-sigen-zhizhu",
       "title": "第 26 章 · 一次合格证明不了下一次，合格要靠四根支柱咬合",
-      "hanzi": 3821,
+      "hanzi": 6697,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/26-gmp-sigen-zhizhu/code/main.js",
@@ -24715,7 +24715,7 @@
       "n": 27,
       "slug": "gsp-zuzhi",
       "title": "第 27 章 · GSP 的组织条件要随规模同步长，只扩仓库不扩人",
-      "hanzi": 3554,
+      "hanzi": 6639,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/27-gsp-zuzhi/code/main.js",
@@ -24764,7 +24764,7 @@
       "n": 28,
       "slug": "gsp-sizhizhu",
       "title": "第 28 章 · 经营环节的质量不是造出来的，是四个支点各防一种错",
-      "hanzi": 3859,
+      "hanzi": 6673,
       "deliver": {
         "code": {
           "path": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/28-gsp-sizhizhu/code/main.js",

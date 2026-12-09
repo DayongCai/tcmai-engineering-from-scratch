@@ -33,10 +33,10 @@ function shingles(text, n = 4) {
 const bodyGrams = shingles(BODY);
 
 const EXPECT = {
-  "hanzi": 6265,
-  "paragraphs": 40,
+  "hanzi": 7528,
+  "paragraphs": 51,
   "h2": 8,
-  "h3": 5,
+  "h3": 7,
   "tables": [
     [
       2,

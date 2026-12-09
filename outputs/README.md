@@ -3429,8 +3429,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 温里剂与补益剂：温与补，只差一味 · 提示词 | — | 1001 | [`prompt-wenli-buyi.md`](../departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/prompt-wenli-buyi.md) |
-| skill | 温里剂与补益剂：温与补，只差一味 | 温里剂与补益剂：温与补，只差一味——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据 | 896 | [`skill-wenli-buyi.md`](../departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/skill-wenli-buyi.md) |
+| prompt | 温里剂与补益剂：温与补，只差一味 · 提示词 | — | 998 | [`prompt-wenli-buyi.md`](../departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/prompt-wenli-buyi.md) |
+| skill | 温里剂与补益剂：温与补，只差一味 | 温里剂与补益剂：温与补，只差一味——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据 | 893 | [`skill-wenli-buyi.md`](../departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/skill-wenli-buyi.md) |
 
 #### 第 7 章 · 固涩剂与安神剂：收与镇，两道相反的闸门
 
@@ -4936,8 +4936,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 注册不是递材料等批文，而是拿证据换结论的双向程序 · 提示词 | — | 930 | [`prompt-01-dingyi-fenlei.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/01-dingyi-fenlei/outputs/prompt-01-dingyi-fenlei.md) |
-| skill | 注册不是递材料等批文，而是拿证据换结论的双向程序 | 注册不是递材料等批文，而是拿证据换结论的双向程序——按「定义的两层结构：申请是行为，决定是判断 → 分类是技术路径的分岔，不是行政标签 → 以临床价值为导向：一条价值判断，决定三种取舍 → 三步定位：给一个品种，先答三个问题」走一遍本章判据 | 822 | [`skill-dingyi-fenlei.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/01-dingyi-fenlei/outputs/skill-dingyi-fenlei.md) |
+| prompt | 注册不是递材料等批文，而是拿证据换结论的双向程序 · 提示词 | — | 1034 | [`prompt-01-dingyi-fenlei.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/01-dingyi-fenlei/outputs/prompt-01-dingyi-fenlei.md) |
+| skill | 注册不是递材料等批文，而是拿证据换结论的双向程序 | 注册不是递材料等批文，而是拿证据换结论的双向程序——按「定义的两层结构：申请是行为，决定是判断 → 分类是技术路径的分岔，不是行政标签 → 以临床价值为导向：一条价值判断，决定三种取舍 → 三步定位：给一个品种，先答三个问题」走一遍本章判据 | 921 | [`skill-dingyi-fenlei.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/01-dingyi-fenlei/outputs/skill-dingyi-fenlei.md) |
 
 #### 第 2 章 · 申请人资格是责任锚点：担不起责的主体不该出现在申报书上
 
@@ -4945,8 +4945,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 申请人资格是责任锚点：担不起责的主体不该出现在申报书上 · 提示词 | — | 962 | [`prompt-02-shenqingren.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/02-shenqingren/outputs/prompt-02-shenqingren.md) |
-| skill | 申请人资格是责任锚点：担不起责的主体不该出现在申报书上 | 申请人资格是责任锚点：担不起责的主体不该出现在申报书上——按「资格条款不是程序条款，它是责任体系的锚点 → 责任的三条线：真实性、持续性、变更管理 → 分工与留痕：四类角色和一本版本台账 → 三类责任断点，与立项时的一张表」走一遍本章判据 | 849 | [`skill-shenqingren.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/02-shenqingren/outputs/skill-shenqingren.md) |
+| prompt | 申请人资格是责任锚点：担不起责的主体不该出现在申报书上 · 提示词 | — | 983 | [`prompt-02-shenqingren.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/02-shenqingren/outputs/prompt-02-shenqingren.md) |
+| skill | 申请人资格是责任锚点：担不起责的主体不该出现在申报书上 | 申请人资格是责任锚点：担不起责的主体不该出现在申报书上——按「资格条款不是程序条款，它是责任体系的锚点 → 责任的三条线：真实性、持续性、变更管理 → 分工与留痕：四类角色和一本版本台账 → 三类责任断点，与立项时的一张表」走一遍本章判据 | 865 | [`skill-shenqingren.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/02-shenqingren/outputs/skill-shenqingren.md) |
 
 #### 第 3 章 · 上市前的四组证据必须同版，否则每份都对、合起来互不支持
 
@@ -4954,8 +4954,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 上市前的四组证据必须同版，否则每份都对、合起来互不支持 · 提示词 | — | 910 | [`prompt-03-shangshi-qian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/03-shangshi-qian/outputs/prompt-03-shangshi-qian.md) |
-| skill | 上市前的四组证据必须同版，否则每份都对、合起来互不支持 | 上市前的四组证据必须同版，否则每份都对、合起来互不支持——按「四组研究各回答一个问题，不能互相顶替 → 商业规模验证：最容易跳过，也最难补 → 质量标准的「确定」是用数据确定 → 同版原则：用一条时间线把四组证据钉在一起」走一遍本章判据 | 799 | [`skill-shangshi-qian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/03-shangshi-qian/outputs/skill-shangshi-qian.md) |
+| prompt | 上市前的四组证据必须同版，否则每份都对、合起来互不支持 · 提示词 | — | 1007 | [`prompt-03-shangshi-qian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/03-shangshi-qian/outputs/prompt-03-shangshi-qian.md) |
+| skill | 上市前的四组证据必须同版，否则每份都对、合起来互不支持 | 上市前的四组证据必须同版，否则每份都对、合起来互不支持——按「四组研究各回答一个问题，不能互相顶替 → 商业规模验证：最容易跳过，也最难补 → 质量标准的「确定」是用数据确定 → 同版原则：用一条时间线把四组证据钉在一起」走一遍本章判据 | 891 | [`skill-shangshi-qian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/03-shangshi-qian/outputs/skill-shangshi-qian.md) |
 
 #### 第 4 章 · 跳期不是加速，是让某一类问题永远没有答案
 
@@ -4963,8 +4963,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 跳期不是加速，是让某一类问题永远没有答案 · 提示词 | — | 937 | [`prompt-04-linchuang-shiji.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/04-linchuang-shiji/outputs/prompt-04-linchuang-shiji.md) |
-| skill | 跳期不是加速，是让某一类问题永远没有答案 | 跳期不是加速，是让某一类问题永远没有答案——按「定义里有两个限定，缺一个就不是注册试验 → 四期是四个问题，不是四个等级 → 伦理审查是硬前置，不是盖章 → 两个程序点：机构条件与登记公示」走一遍本章判据 | 835 | [`skill-linchuang-shiji.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/04-linchuang-shiji/outputs/skill-linchuang-shiji.md) |
+| prompt | 跳期不是加速，是让某一类问题永远没有答案 · 提示词 | — | 991 | [`prompt-04-linchuang-shiji.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/04-linchuang-shiji/outputs/prompt-04-linchuang-shiji.md) |
+| skill | 跳期不是加速，是让某一类问题永远没有答案 | 跳期不是加速，是让某一类问题永远没有答案——按「定义里有两个限定，缺一个就不是注册试验 → 四期是四个问题，不是四个等级 → 伦理审查是硬前置，不是盖章 → 两个程序点：机构条件与登记公示」走一遍本章判据 | 884 | [`skill-linchuang-shiji.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/04-linchuang-shiji/outputs/skill-linchuang-shiji.md) |
 
 #### 第 5 章 · 试验期间的变化必须留下同步记录，否则数据一律被当作来路不明
 
@@ -4972,8 +4972,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 试验期间的变化必须留下同步记录，否则数据一律被当作来路不明 · 提示词 | — | 972 | [`prompt-05-anquan-biangeng.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/05-anquan-biangeng/outputs/prompt-05-anquan-biangeng.md) |
-| skill | 试验期间的变化必须留下同步记录，否则数据一律被当作来路不明 | 试验期间的变化必须留下同步记录，否则数据一律被当作来路不明——按「三条常规要求，管的都是「新信息怎么进来」 → 三年时限：证据也有保质期 → 变更控制：先判影响，再定程序 → 八种情形与五步闭环：把「变化」变成可复核的路径」走一遍本章判据 | 861 | [`skill-anquan-biangeng.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/05-anquan-biangeng/outputs/skill-anquan-biangeng.md) |
+| prompt | 试验期间的变化必须留下同步记录，否则数据一律被当作来路不明 · 提示词 | — | 993 | [`prompt-05-anquan-biangeng.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/05-anquan-biangeng/outputs/prompt-05-anquan-biangeng.md) |
+| skill | 试验期间的变化必须留下同步记录，否则数据一律被当作来路不明 | 试验期间的变化必须留下同步记录，否则数据一律被当作来路不明——按「三条常规要求，管的都是「新信息怎么进来」 → 三年时限：证据也有保质期 → 变更控制：先判影响，再定程序 → 八种情形与五步闭环：把「变化」变成可复核的路径」走一遍本章判据 | 877 | [`skill-anquan-biangeng.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/05-anquan-biangeng/outputs/skill-anquan-biangeng.md) |
 
 #### 第 6 章 · 审评结论要能被换一组人复核，做不到多半是推理链没写出来
 
@@ -4981,8 +4981,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 审评结论要能被换一组人复核，做不到多半是推理链没写出来 · 提示词 | — | 911 | [`prompt-06-shenping.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/06-shenping/outputs/prompt-06-shenping.md) |
-| skill | 审评结论要能被换一组人复核，做不到多半是推理链没写出来 | 审评结论要能被换一组人复核，做不到多半是推理链没写出来——按「专业分工加综合判断：为什么没有单一专业能定案 → 二元结论：通过或不通过，没有中间态 → 加快是压缩时间，不是降低证据 → 把标准、时限、程序分开：三件事混谈就会误判」走一遍本章判据 | 795 | [`skill-shenping.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/06-shenping/outputs/skill-shenping.md) |
+| prompt | 审评结论要能被换一组人复核，做不到多半是推理链没写出来 · 提示词 | — | 932 | [`prompt-06-shenping.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/06-shenping/outputs/prompt-06-shenping.md) |
+| skill | 审评结论要能被换一组人复核，做不到多半是推理链没写出来 | 审评结论要能被换一组人复核，做不到多半是推理链没写出来——按「专业分工加综合判断：为什么没有单一专业能定案 → 二元结论：通过或不通过，没有中间态 → 加快是压缩时间，不是降低证据 → 把标准、时限、程序分开：三件事混谈就会误判」走一遍本章判据 | 811 | [`skill-shenping.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/06-shenping/outputs/skill-shenping.md) |
 
 #### 第 7 章 · 核查与检验的价值不在补充材料，而在让纸面证据可被推翻
 
@@ -4990,8 +4990,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 核查与检验的价值不在补充材料，而在让纸面证据可被推翻 · 提示词 | — | 1026 | [`prompt-07-hecha-jianyan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/07-hecha-jianyan/outputs/prompt-07-hecha-jianyan.md) |
-| skill | 核查与检验的价值不在补充材料，而在让纸面证据可被推翻 | 核查与检验的价值不在补充材料，而在让纸面证据可被推翻——按「审评听的是陈述，核查与检验要的是举证 → 核查查四件事，第四件最容易被低估 → 检验的两段：先评尺子，再量样品 → 启动权与实施权分开：一个容易被忽略的制度设计」走一遍本章判据 | 916 | [`skill-hecha-jianyan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/07-hecha-jianyan/outputs/skill-hecha-jianyan.md) |
+| prompt | 核查与检验的价值不在补充材料，而在让纸面证据可被推翻 · 提示词 | — | 1047 | [`prompt-07-hecha-jianyan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/07-hecha-jianyan/outputs/prompt-07-hecha-jianyan.md) |
+| skill | 核查与检验的价值不在补充材料，而在让纸面证据可被推翻 | 核查与检验的价值不在补充材料，而在让纸面证据可被推翻——按「审评听的是陈述，核查与检验要的是举证 → 核查查四件事，第四件最容易被低估 → 检验的两段：先评尺子，再量样品 → 启动权与实施权分开：一个容易被忽略的制度设计」走一遍本章判据 | 932 | [`skill-hecha-jianyan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/07-hecha-jianyan/outputs/skill-hecha-jianyan.md) |
 
 #### 第 8 章 · 加快通道换的是证据的时间表，不是证据的门槛
 
@@ -4999,8 +4999,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 加快通道换的是证据的时间表，不是证据的门槛 · 提示词 | — | 928 | [`prompt-08-jiakuai.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/08-jiakuai/outputs/prompt-08-jiakuai.md) |
-| skill | 加快通道换的是证据的时间表，不是证据的门槛 | 加快通道换的是证据的时间表，不是证据的门槛——按「四种通道的同一个结构：把证据挪到上市之后 → 附条件批准：门槛写在情形里，不在期待里 → 第六十六条：那张欠条的条款 → 判断树：多数品种的答案在「否」的分支上」走一遍本章判据 | 817 | [`skill-jiakuai.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/08-jiakuai/outputs/skill-jiakuai.md) |
+| prompt | 加快通道换的是证据的时间表，不是证据的门槛 · 提示词 | — | 949 | [`prompt-08-jiakuai.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/08-jiakuai/outputs/prompt-08-jiakuai.md) |
+| skill | 加快通道换的是证据的时间表，不是证据的门槛 | 加快通道换的是证据的时间表，不是证据的门槛——按「四种通道的同一个结构：把证据挪到上市之后 → 附条件批准：门槛写在情形里，不在期待里 → 第六十六条：那张欠条的条款 → 判断树：多数品种的答案在「否」的分支上」走一遍本章判据 | 833 | [`skill-jiakuai.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/08-jiakuai/outputs/skill-jiakuai.md) |
 
 #### 第 9 章 · 批准只是起点，变更与再注册才是持有人真正的日常
 
@@ -5008,8 +5008,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 批准只是起点，变更与再注册才是持有人真正的日常 · 提示词 | — | 933 | [`prompt-09-shangshi-hou.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/09-shangshi-hou/outputs/prompt-09-shangshi-hou.md) |
-| skill | 批准只是起点，变更与再注册才是持有人真正的日常 | 批准只是起点，变更与再注册才是持有人真正的日常——按「五年与「持续保证」：两句话合起来才是制度 → 变更三分类：判据只有一条，且不在企业手里 → 把大变更拆成小变更：为什么这条路走不通 → 再注册：审查的是「有没有持续保证」，不是「资料齐不齐」」走一遍本章判据 | 825 | [`skill-shangshi-hou.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/09-shangshi-hou/outputs/skill-shangshi-hou.md) |
+| prompt | 批准只是起点，变更与再注册才是持有人真正的日常 · 提示词 | — | 954 | [`prompt-09-shangshi-hou.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/09-shangshi-hou/outputs/prompt-09-shangshi-hou.md) |
+| skill | 批准只是起点，变更与再注册才是持有人真正的日常 | 批准只是起点，变更与再注册才是持有人真正的日常——按「五年与「持续保证」：两句话合起来才是制度 → 变更三分类：判据只有一条，且不在企业手里 → 把大变更拆成小变更：为什么这条路走不通 → 再注册：审查的是「有没有持续保证」，不是「资料齐不齐」」走一遍本章判据 | 841 | [`skill-shangshi-hou.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/09-shangshi-hou/outputs/skill-shangshi-hou.md) |
 
 #### 第 10 章 · 中药注册的特殊性不在放宽标准，而在证据形态不同
 
@@ -5017,8 +5017,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中药注册的特殊性不在放宽标准，而在证据形态不同 · 提示词 | — | 962 | [`prompt-10-zhongyao-tese.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/10-zhongyao-tese/outputs/prompt-10-zhongyao-tese.md) |
-| skill | 中药注册的特殊性不在放宽标准，而在证据形态不同 | 中药注册的特殊性不在放宽标准，而在证据形态不同——按「分类即评价路径：四类中药与各自的研究负担 → 三个容易搞错的地方 → 申报资料的编号制：空缺等于资料不全 → 人用经验：分层采信，不是全采信或全不采信」走一遍本章判据 | 854 | [`skill-zhongyao-tese.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/10-zhongyao-tese/outputs/skill-zhongyao-tese.md) |
+| prompt | 中药注册的特殊性不在放宽标准，而在证据形态不同 · 提示词 | — | 983 | [`prompt-10-zhongyao-tese.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/10-zhongyao-tese/outputs/prompt-10-zhongyao-tese.md) |
+| skill | 中药注册的特殊性不在放宽标准，而在证据形态不同 | 中药注册的特殊性不在放宽标准，而在证据形态不同——按「分类即评价路径：四类中药与各自的研究负担 → 三个容易搞错的地方 → 申报资料的编号制：空缺等于资料不全 → 人用经验：分层采信，不是全采信或全不采信」走一遍本章判据 | 870 | [`skill-zhongyao-tese.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/10-zhongyao-tese/outputs/skill-zhongyao-tese.md) |
 
 #### 第 11 章 · 管辖判断在合规动作之前，定错管辖则后面全部白做
 
@@ -5026,8 +5026,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 管辖判断在合规动作之前，定错管辖则后面全部白做 · 提示词 | — | 889 | [`prompt-11-dingyi-shiyong.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/11-dingyi-shiyong/outputs/prompt-11-dingyi-shiyong.md) |
-| skill | 管辖判断在合规动作之前，定错管辖则后面全部白做 | 管辖判断在合规动作之前，定错管辖则后面全部白做——按「三个要件：用途、作用、形式，缺一不成立 → 「人的疾病」这条限定有多硬 → 宣称决定管辖：为什么改包装文案不是小事 → 适用范围管的是「活动」，不是「物」」走一遍本章判据 | 782 | [`skill-dingyi-shiyong.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/11-dingyi-shiyong/outputs/skill-dingyi-shiyong.md) |
+| prompt | 管辖判断在合规动作之前，定错管辖则后面全部白做 · 提示词 | — | 910 | [`prompt-11-dingyi-shiyong.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/11-dingyi-shiyong/outputs/prompt-11-dingyi-shiyong.md) |
+| skill | 管辖判断在合规动作之前，定错管辖则后面全部白做 | 管辖判断在合规动作之前，定错管辖则后面全部白做——按「三个要件：用途、作用、形式，缺一不成立 → 「人的疾病」这条限定有多硬 → 宣称决定管辖：为什么改包装文案不是小事 → 适用范围管的是「活动」，不是「物」」走一遍本章判据 | 798 | [`skill-dingyi-shiyong.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/11-dingyi-shiyong/outputs/skill-dingyi-shiyong.md) |
 
 #### 第 12 章 · 责任可以外包作业，不能外包给受托人
 
@@ -5035,8 +5035,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 责任可以外包作业，不能外包给受托人 · 提示词 | — | 944 | [`prompt-12-chiyouren.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/12-chiyouren/outputs/prompt-12-chiyouren.md) |
-| skill | 责任可以外包作业，不能外包给受托人 | 责任可以外包作业，不能外包给受托人——按「制度替换的不是名字，是一条责任分配线 → 委托转移的是作业，不是责任 → 三项性质并列：检验合格只覆盖三分之一 → 四个词对应四类缺陷」走一遍本章判据 | 838 | [`skill-chiyouren.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/12-chiyouren/outputs/skill-chiyouren.md) |
+| prompt | 责任可以外包作业，不能外包给受托人 · 提示词 | — | 965 | [`prompt-12-chiyouren.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/12-chiyouren/outputs/prompt-12-chiyouren.md) |
+| skill | 责任可以外包作业，不能外包给受托人 | 责任可以外包作业，不能外包给受托人——按「制度替换的不是名字，是一条责任分配线 → 委托转移的是作业，不是责任 → 三项性质并列：检验合格只覆盖三分之一 → 四个词对应四类缺陷」走一遍本章判据 | 854 | [`skill-chiyouren.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/12-chiyouren/outputs/skill-chiyouren.md) |
 
 #### 第 13 章 · 追溯的判据不是上了系统，是能从患者倒走回投料批
 
@@ -5044,8 +5044,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 追溯的判据不是上了系统，是能从患者倒走回投料批 · 提示词 | — | 914 | [`prompt-13-zhuisu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/13-zhuisu/outputs/prompt-13-zhuisu.md) |
-| skill | 追溯的判据不是上了系统，是能从患者倒走回投料批 | 追溯的判据不是上了系统，是能从患者倒走回投料批——按「追溯要回答的是四个问题 → 三件事合起来才叫追溯 → 「互通互享」针对的是各自为政 → 追溯的精度决定召回的范围」走一遍本章判据 | 799 | [`skill-zhuisu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/13-zhuisu/outputs/skill-zhuisu.md) |
+| prompt | 追溯的判据不是上了系统，是能从患者倒走回投料批 · 提示词 | — | 935 | [`prompt-13-zhuisu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/13-zhuisu/outputs/prompt-13-zhuisu.md) |
+| skill | 追溯的判据不是上了系统，是能从患者倒走回投料批 | 追溯的判据不是上了系统，是能从患者倒走回投料批——按「追溯要回答的是四个问题 → 三件事合起来才叫追溯 → 「互通互享」针对的是各自为政 → 追溯的精度决定召回的范围」走一遍本章判据 | 815 | [`skill-zhuisu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/13-zhuisu/outputs/skill-zhuisu.md) |
 
 #### 第 14 章 · 批检验合格只证明这一批，工艺记录才证明下一批
 
@@ -5053,8 +5053,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 批检验合格只证明这一批，工艺记录才证明下一批 · 提示词 | — | 912 | [`prompt-14-shengchan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/14-shengchan/outputs/prompt-14-shengchan.md) |
-| skill | 批检验合格只证明这一批，工艺记录才证明下一批 | 批检验合格只证明这一批，工艺记录才证明下一批——按「两道门槛：许可管能力，规范管过程 → 「持续」排除的两种侥幸 → 证据的形态是记录互证，不是文件齐备 → 偏差与变更：两条暗线比成品的数字更早报警」走一遍本章判据 | 801 | [`skill-shengchan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/14-shengchan/outputs/skill-shengchan.md) |
+| prompt | 批检验合格只证明这一批，工艺记录才证明下一批 · 提示词 | — | 933 | [`prompt-14-shengchan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/14-shengchan/outputs/prompt-14-shengchan.md) |
+| skill | 批检验合格只证明这一批，工艺记录才证明下一批 | 批检验合格只证明这一批，工艺记录才证明下一批——按「两道门槛：许可管能力，规范管过程 → 「持续」排除的两种侥幸 → 证据的形态是记录互证，不是文件齐备 → 偏差与变更：两条暗线比成品的数字更早报警」走一遍本章判据 | 817 | [`skill-shengchan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/14-shengchan/outputs/skill-shengchan.md) |
 
 #### 第 15 章 · 经营的责任不是把药送到，是送到时它还是原来那批药
 
@@ -5062,8 +5062,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 经营的责任不是把药送到，是送到时它还是原来那批药 · 提示词 | — | 1010 | [`prompt-15-jingying.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/15-jingying/outputs/prompt-15-jingying.md) |
-| skill | 经营的责任不是把药送到，是送到时它还是原来那批药 | 经营的责任不是把药送到，是送到时它还是原来那批药——按「经营与生产的分工：不变质 → 许可管的是能力与范围 → 四个支点 → 记录为什么是重点」走一遍本章判据 | 896 | [`skill-jingying.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/15-jingying/outputs/skill-jingying.md) |
+| prompt | 经营的责任不是把药送到，是送到时它还是原来那批药 · 提示词 | — | 1030 | [`prompt-15-jingying.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/15-jingying/outputs/prompt-15-jingying.md) |
+| skill | 经营的责任不是把药送到，是送到时它还是原来那批药 | 经营的责任不是把药送到，是送到时它还是原来那批药——按「经营与生产的分工：不变质 → 许可管的是能力与范围 → 四个支点 → 记录为什么是重点」走一遍本章判据 | 912 | [`skill-jingying.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/15-jingying/outputs/skill-jingying.md) |
 
 #### 第 16 章 · 线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧
 
@@ -5071,8 +5071,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧 · 提示词 | — | 989 | [`prompt-16-fenlei-wangluo-guanggao.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/16-fenlei-wangluo-guanggao/outputs/prompt-16-fenlei-wangluo-guanggao.md) |
-| skill | 线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧 | 线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧——按「分类的实质：把专业判断与自我药疗分开 → 网络销售沿用经营规则 → 广告的边界钉在说明书上 → 三条线其实是一条逻辑」走一遍本章判据 | 889 | [`skill-fenlei-wangluo-guanggao.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/16-fenlei-wangluo-guanggao/outputs/skill-fenlei-wangluo-guanggao.md) |
+| prompt | 线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧 · 提示词 | — | 1009 | [`prompt-16-fenlei-wangluo-guanggao.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/16-fenlei-wangluo-guanggao/outputs/prompt-16-fenlei-wangluo-guanggao.md) |
+| skill | 线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧 | 线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧——按「分类的实质：把专业判断与自我药疗分开 → 网络销售沿用经营规则 → 广告的边界钉在说明书上 → 三条线其实是一条逻辑」走一遍本章判据 | 905 | [`skill-fenlei-wangluo-guanggao.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/16-fenlei-wangluo-guanggao/outputs/skill-fenlei-wangluo-guanggao.md) |
 
 #### 第 17 章 · 审方的价值不在改处方，在给药之前发现不该发生的错误
 
@@ -5080,8 +5080,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 审方的价值不在改处方，在给药之前发现不该发生的错误 · 提示词 | — | 1053 | [`prompt-17-yiliaojigou.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/17-yiliaojigou/outputs/prompt-17-yiliaojigou.md) |
-| skill | 审方的价值不在改处方，在给药之前发现不该发生的错误 | 审方的价值不在改处方，在给药之前发现不该发生的错误——按「三个职责里，审核最有干预价值 → 审核的时点比审核的形式更重要 → 三类机构药品风险 → 决策主体不能缺席」走一遍本章判据 | 941 | [`skill-yiliaojigou.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/17-yiliaojigou/outputs/skill-yiliaojigou.md) |
+| prompt | 审方的价值不在改处方，在给药之前发现不该发生的错误 · 提示词 | — | 1073 | [`prompt-17-yiliaojigou.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/17-yiliaojigou/outputs/prompt-17-yiliaojigou.md) |
+| skill | 审方的价值不在改处方，在给药之前发现不该发生的错误 | 审方的价值不在改处方，在给药之前发现不该发生的错误——按「三个职责里，审核最有干预价值 → 审核的时点比审核的形式更重要 → 三类机构药品风险 → 决策主体不能缺席」走一遍本章判据 | 957 | [`skill-yiliaojigou.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/17-yiliaojigou/outputs/skill-yiliaojigou.md) |
 
 #### 第 18 章 · 监测的成果不是报表数量，是它改过哪一个用药决定
 
@@ -5089,8 +5089,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 监测的成果不是报表数量，是它改过哪一个用药决定 · 提示词 | — | 884 | [`prompt-18-shangshihou-jiancha.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/18-shangshihou-jiancha/outputs/prompt-18-shangshihou-jiancha.md) |
-| skill | 监测的成果不是报表数量，是它改过哪一个用药决定 | 监测的成果不是报表数量，是它改过哪一个用药决定——按「Ⅲ期的样本量与时长决定了必须继续取证 → 三项义务：发现、判断、处置 → 「主动收集」排除的是等别人来报 → 风险控制的梯度」走一遍本章判据 | 782 | [`skill-shangshihou-jiancha.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/18-shangshihou-jiancha/outputs/skill-shangshihou-jiancha.md) |
+| prompt | 监测的成果不是报表数量，是它改过哪一个用药决定 · 提示词 | — | 976 | [`prompt-18-shangshihou-jiancha.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/18-shangshihou-jiancha/outputs/prompt-18-shangshihou-jiancha.md) |
+| skill | 监测的成果不是报表数量，是它改过哪一个用药决定 | 监测的成果不是报表数量，是它改过哪一个用药决定——按「Ⅲ期的样本量与时长决定了必须继续取证 → 三项义务：发现、判断、处置 → 「主动收集」排除的是等别人来报 → 风险控制的梯度」走一遍本章判据 | 870 | [`skill-shangshihou-jiancha.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/18-shangshihou-jiancha/outputs/skill-shangshihou-jiancha.md) |
 
 #### 第 19 章 · 假药问它是不是那个东西，劣药问它够不够格
 
@@ -5098,8 +5098,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 假药问它是不是那个东西，劣药问它够不够格 · 提示词 | — | 849 | [`prompt-19-jialieyao.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/19-jialieyao/outputs/prompt-19-jialieyao.md) |
-| skill | 假药问它是不是那个东西，劣药问它够不够格 | 假药问它是不是那个东西，劣药问它够不够格——按「先禁止，再两张清单 → 假药的维度是「本质不符」 → 劣药的维度是「程度不足或状态异常」 → 认定要有证据形态」走一遍本章判据 | 740 | [`skill-jialieyao.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/19-jialieyao/outputs/skill-jialieyao.md) |
+| prompt | 假药问它是不是那个东西，劣药问它够不够格 · 提示词 | — | 905 | [`prompt-19-jialieyao.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/19-jialieyao/outputs/prompt-19-jialieyao.md) |
+| skill | 假药问它是不是那个东西，劣药问它够不够格 | 假药问它是不是那个东西，劣药问它够不够格——按「先禁止，再两张清单 → 假药的维度是「本质不符」 → 劣药的维度是「程度不足或状态异常」 → 认定要有证据形态」走一遍本章判据 | 792 | [`skill-jialieyao.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/19-jialieyao/outputs/skill-jialieyao.md) |
 
 #### 第 20 章 · 一端罚到人，一端不许缺，两头合起来才叫药事管理
 
@@ -5107,8 +5107,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一端罚到人，一端不许缺，两头合起来才叫药事管理 · 提示词 | — | 885 | [`prompt-20-falv-zeren-chubei.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/20-falv-zeren-chubei/outputs/prompt-20-falv-zeren-chubei.md) |
-| skill | 一端罚到人，一端不许缺，两头合起来才叫药事管理 | 一端罚到人，一端不许缺，两头合起来才叫药事管理——按「第一百一十八条的矛头指向人 → 三层责任叠加 → 储备制度是另一套逻辑 → 两件事放在一章的道理」走一遍本章判据 | 781 | [`skill-falv-zeren-chubei.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/20-falv-zeren-chubei/outputs/skill-falv-zeren-chubei.md) |
+| prompt | 一端罚到人，一端不许缺，两头合起来才叫药事管理 · 提示词 | — | 905 | [`prompt-20-falv-zeren-chubei.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/20-falv-zeren-chubei/outputs/prompt-20-falv-zeren-chubei.md) |
+| skill | 一端罚到人，一端不许缺，两头合起来才叫药事管理 | 一端罚到人，一端不许缺，两头合起来才叫药事管理——按「第一百一十八条的矛头指向人 → 三层责任叠加 → 储备制度是另一套逻辑 → 两件事放在一章的道理」走一遍本章判据 | 797 | [`skill-falv-zeren-chubei.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/20-falv-zeren-chubei/outputs/skill-falv-zeren-chubei.md) |
 
 #### 第 21 章 · 假劣药的认定靠证据链，检验只是链上的一环
 
@@ -5116,8 +5116,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 假劣药的认定靠证据链，检验只是链上的一环 · 提示词 | — | 913 | [`prompt-21-jialie-jianyan-huomian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/21-jialie-jianyan-huomian/outputs/prompt-21-jialie-jianyan-huomian.md) |
-| skill | 假劣药的认定靠证据链，检验只是链上的一环 | 假劣药的认定靠证据链，检验只是链上的一环——按「分类与举证是两件事 → 第七十一条：细化不等于扩大 → 第七十二条：三条路径，差别在证据形态 → 第六十九条：标准没写，不等于不能查」走一遍本章判据 | 817 | [`skill-jialie-jianyan-huomian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/21-jialie-jianyan-huomian/outputs/skill-jialie-jianyan-huomian.md) |
+| prompt | 假劣药的认定靠证据链，检验只是链上的一环 · 提示词 | — | 933 | [`prompt-21-jialie-jianyan-huomian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/21-jialie-jianyan-huomian/outputs/prompt-21-jialie-jianyan-huomian.md) |
+| skill | 假劣药的认定靠证据链，检验只是链上的一环 | 假劣药的认定靠证据链，检验只是链上的一环——按「分类与举证是两件事 → 第七十一条：细化不等于扩大 → 第七十二条：三条路径，差别在证据形态 → 第六十九条：标准没写，不等于不能查」走一遍本章判据 | 833 | [`skill-jialie-jianyan-huomian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/21-jialie-jianyan-huomian/outputs/skill-jialie-jianyan-huomian.md) |
 
 #### 第 22 章 · 条例的增量写在三处：不能做、可以不罚、做了有奖
 
@@ -5125,8 +5125,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 条例的增量写在三处：不能做、可以不罚、做了有奖 · 提示词 | — | 899 | [`prompt-22-shishitiao-zengliang.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/22-shishitiao-zengliang/outputs/prompt-22-shishitiao-zengliang.md) |
-| skill | 条例的增量写在三处：不能做、可以不罚、做了有奖 | 条例的增量写在三处：不能做、可以不罚、做了有奖——按「判据先立：什么叫「增量」 → 委托：红线画在「风险集中、追溯困难」处 → 网络销售：不靠解释，靠名单 → 免责：免责于处罚，不免责于损害」走一遍本章判据 | 798 | [`skill-shishitiao-zengliang.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/22-shishitiao-zengliang/outputs/skill-shishitiao-zengliang.md) |
+| prompt | 条例的增量写在三处：不能做、可以不罚、做了有奖 · 提示词 | — | 919 | [`prompt-22-shishitiao-zengliang.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/22-shishitiao-zengliang/outputs/prompt-22-shishitiao-zengliang.md) |
+| skill | 条例的增量写在三处：不能做、可以不罚、做了有奖 | 条例的增量写在三处：不能做、可以不罚、做了有奖——按「判据先立：什么叫「增量」 → 委托：红线画在「风险集中、追溯困难」处 → 网络销售：不靠解释，靠名单 → 免责：免责于处罚，不免责于损害」走一遍本章判据 | 814 | [`skill-shishitiao-zengliang.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/22-shishitiao-zengliang/outputs/skill-shishitiao-zengliang.md) |
 
 #### 第 23 章 · 药物警戒靠体系运转，不靠某个人的责任心
 
@@ -5134,8 +5134,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 药物警戒靠体系运转，不靠某个人的责任心 · 提示词 | — | 966 | [`prompt-23-yaojing-tixi.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/23-yaojing-tixi/outputs/prompt-23-yaojing-tixi.md) |
-| skill | 药物警戒靠体系运转，不靠某个人的责任心 | 药物警戒靠体系运转，不靠某个人的责任心——按「法律给义务，规范给组织条件 → 第三条：体系的用途是四类活动，而不是四个人 → 第十五条：委托转移作业，不转移责任 → 第二十三条：三层责任链，不能压成一个人」走一遍本章判据 | 861 | [`skill-yaojing-tixi.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/23-yaojing-tixi/outputs/skill-yaojing-tixi.md) |
+| prompt | 药物警戒靠体系运转，不靠某个人的责任心 · 提示词 | — | 986 | [`prompt-23-yaojing-tixi.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/23-yaojing-tixi/outputs/prompt-23-yaojing-tixi.md) |
+| skill | 药物警戒靠体系运转，不靠某个人的责任心 | 药物警戒靠体系运转，不靠某个人的责任心——按「法律给义务，规范给组织条件 → 第三条：体系的用途是四类活动，而不是四个人 → 第十五条：委托转移作业，不转移责任 → 第二十三条：三层责任链，不能压成一个人」走一遍本章判据 | 877 | [`skill-yaojing-tixi.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/23-yaojing-tixi/outputs/skill-yaojing-tixi.md) |
 
 #### 第 24 章 · 药物警戒的效率由时钟决定，判断再准也补不回迟到
 
@@ -5143,8 +5143,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 药物警戒的效率由时钟决定，判断再准也补不回迟到 · 提示词 | — | 1000 | [`prompt-24-geren-xinhao-fengxian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/24-geren-xinhao-fengxian/outputs/prompt-24-geren-xinhao-fengxian.md) |
-| skill | 药物警戒的效率由时钟决定，判断再准也补不回迟到 | 药物警戒的效率由时钟决定，判断再准也补不回迟到——按「流水线的七段与两套时钟 → 起算点比时限更容易出错 → 中段：检测与评估是两件事 → 出口：允许先做后报，但顺序不能倒」走一遍本章判据 | 900 | [`skill-geren-xinhao-fengxian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/24-geren-xinhao-fengxian/outputs/skill-geren-xinhao-fengxian.md) |
+| prompt | 药物警戒的效率由时钟决定，判断再准也补不回迟到 · 提示词 | — | 1020 | [`prompt-24-geren-xinhao-fengxian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/24-geren-xinhao-fengxian/outputs/prompt-24-geren-xinhao-fengxian.md) |
+| skill | 药物警戒的效率由时钟决定，判断再准也补不回迟到 | 药物警戒的效率由时钟决定，判断再准也补不回迟到——按「流水线的七段与两套时钟 → 起算点比时限更容易出错 → 中段：检测与评估是两件事 → 出口：允许先做后报，但顺序不能倒」走一遍本章判据 | 916 | [`skill-geren-xinhao-fengxian.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/24-geren-xinhao-fengxian/outputs/skill-geren-xinhao-fengxian.md) |
 
 #### 第 25 章 · GMP 要的是一个能说不的组织，不是一套齐备的文件
 
@@ -5152,8 +5152,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | GMP 要的是一个能说不的组织，不是一套齐备的文件 · 提示词 | — | 1005 | [`prompt-25-gmp-tixi-rendyuan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/25-gmp-tixi-rendyuan/outputs/prompt-25-gmp-tixi-rendyuan.md) |
-| skill | GMP 要的是一个能说不的组织，不是一套齐备的文件 | GMP 要的是一个能说不的组织，不是一套齐备的文件——按「法律说「应当遵守」，规范说要什么 → 总则两条：体系要划界，记录要可信 → 第十六条：质量管理部门必须独立 → 第二十条：四个关键人员，是四个判断位置」走一遍本章判据 | 900 | [`skill-gmp-tixi-rendyuan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/25-gmp-tixi-rendyuan/outputs/skill-gmp-tixi-rendyuan.md) |
+| prompt | GMP 要的是一个能说不的组织，不是一套齐备的文件 · 提示词 | — | 1025 | [`prompt-25-gmp-tixi-rendyuan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/25-gmp-tixi-rendyuan/outputs/prompt-25-gmp-tixi-rendyuan.md) |
+| skill | GMP 要的是一个能说不的组织，不是一套齐备的文件 | GMP 要的是一个能说不的组织，不是一套齐备的文件——按「法律说「应当遵守」，规范说要什么 → 总则两条：体系要划界，记录要可信 → 第十六条：质量管理部门必须独立 → 第二十条：四个关键人员，是四个判断位置」走一遍本章判据 | 916 | [`skill-gmp-tixi-rendyuan.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/25-gmp-tixi-rendyuan/outputs/skill-gmp-tixi-rendyuan.md) |
 
 #### 第 26 章 · 一次合格证明不了下一次，合格要靠四根支柱咬合
 
@@ -5161,8 +5161,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一次合格证明不了下一次，合格要靠四根支柱咬合 · 提示词 | — | 924 | [`prompt-26-gmp-sigen-zhizhu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/26-gmp-sigen-zhizhu/outputs/prompt-26-gmp-sigen-zhizhu.md) |
-| skill | 一次合格证明不了下一次，合格要靠四根支柱咬合 | 一次合格证明不了下一次，合格要靠四根支柱咬合——按「检验的边界，与四根支柱的分工 → 变更：能力为什么还在 → 偏差：计划外发生了什么 → 回顾与连接件：这套东西是否真的在起作用」走一遍本章判据 | 820 | [`skill-gmp-sigen-zhizhu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/26-gmp-sigen-zhizhu/outputs/skill-gmp-sigen-zhizhu.md) |
+| prompt | 一次合格证明不了下一次，合格要靠四根支柱咬合 · 提示词 | — | 944 | [`prompt-26-gmp-sigen-zhizhu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/26-gmp-sigen-zhizhu/outputs/prompt-26-gmp-sigen-zhizhu.md) |
+| skill | 一次合格证明不了下一次，合格要靠四根支柱咬合 | 一次合格证明不了下一次，合格要靠四根支柱咬合——按「检验的边界，与四根支柱的分工 → 变更：能力为什么还在 → 偏差：计划外发生了什么 → 回顾与连接件：这套东西是否真的在起作用」走一遍本章判据 | 836 | [`skill-gmp-sigen-zhizhu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/26-gmp-sigen-zhizhu/outputs/skill-gmp-sigen-zhizhu.md) |
 
 #### 第 27 章 · GSP 的组织条件要随规模同步长，只扩仓库不扩人
 
@@ -5170,8 +5170,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | GSP 的组织条件要随规模同步长，只扩仓库不扩人 · 提示词 | — | 1017 | [`prompt-27-gsp-zuzhi.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/27-gsp-zuzhi/outputs/prompt-27-gsp-zuzhi.md) |
-| skill | GSP 的组织条件要随规模同步长，只扩仓库不扩人 | GSP 的组织条件要随规模同步长，只扩仓库不扩人——按「两个「第五十三条」：法律给义务，规范给内容 → 第五条与第七条：把「相适应」拆成五件可核的东西 → 第十五条：裁决权是独立性的操作化 → 第十六条与第十七条：职责清单与不可代行」走一遍本章判据 | 905 | [`skill-gsp-zuzhi.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/27-gsp-zuzhi/outputs/skill-gsp-zuzhi.md) |
+| prompt | GSP 的组织条件要随规模同步长，只扩仓库不扩人 · 提示词 | — | 1037 | [`prompt-27-gsp-zuzhi.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/27-gsp-zuzhi/outputs/prompt-27-gsp-zuzhi.md) |
+| skill | GSP 的组织条件要随规模同步长，只扩仓库不扩人 | GSP 的组织条件要随规模同步长，只扩仓库不扩人——按「两个「第五十三条」：法律给义务，规范给内容 → 第五条与第七条：把「相适应」拆成五件可核的东西 → 第十五条：裁决权是独立性的操作化 → 第十六条与第十七条：职责清单与不可代行」走一遍本章判据 | 921 | [`skill-gsp-zuzhi.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/27-gsp-zuzhi/outputs/skill-gsp-zuzhi.md) |
 
 #### 第 28 章 · 经营环节的质量不是造出来的，是四个支点各防一种错
 
@@ -5179,8 +5179,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 经营环节的质量不是造出来的，是四个支点各防一种错 · 提示词 | — | 1008 | [`prompt-28-gsp-sizhizhu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/28-gsp-sizhizhu/outputs/prompt-28-gsp-sizhizhu.md) |
-| skill | 经营环节的质量不是造出来的，是四个支点各防一种错 | 经营环节的质量不是造出来的，是四个支点各防一种错——按「四个支点，各防一种错 → 支点一：逐批验收，「逐批」二字排除了抽批的侥幸 → 支点二：储存定条件，养护定持续 → 支点三：记录的价值是让倒查成为可能」走一遍本章判据 | 898 | [`skill-gsp-sizhizhu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/28-gsp-sizhizhu/outputs/skill-gsp-sizhizhu.md) |
+| prompt | 经营环节的质量不是造出来的，是四个支点各防一种错 · 提示词 | — | 1036 | [`prompt-28-gsp-sizhizhu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/28-gsp-sizhizhu/outputs/prompt-28-gsp-sizhizhu.md) |
+| skill | 经营环节的质量不是造出来的，是四个支点各防一种错 | 经营环节的质量不是造出来的，是四个支点各防一种错——按「四个支点，各防一种错 → 支点一：逐批验收，「逐批」二字排除了抽批的侥幸 → 支点二：储存定条件，养护定持续 → 支点三：记录的价值是让倒查成为可能」走一遍本章判据 | 922 | [`skill-gsp-sizhizhu.md`](../departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/28-gsp-sizhizhu/outputs/skill-gsp-sizhizhu.md) |
 
 ### 中药专业实践
 

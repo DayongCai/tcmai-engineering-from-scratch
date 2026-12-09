@@ -8206,14 +8206,14 @@
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/prompt-wenli-buyi.md",
                   "title": "温里剂与补益剂：温与补，只差一味 · 提示词",
                   "description": null,
-                  "chars": 1001
+                  "chars": 998
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/03-fangjixue/chapters/06-wenli-buyi/outputs/skill-wenli-buyi.md",
                   "title": "温里剂与补益剂：温与补，只差一味",
                   "description": "温里剂与补益剂：温与补，只差一味——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据",
-                  "chars": 896
+                  "chars": 893
                 }
               ]
             },
@@ -11704,14 +11704,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/01-dingyi-fenlei/outputs/prompt-01-dingyi-fenlei.md",
                   "title": "注册不是递材料等批文，而是拿证据换结论的双向程序 · 提示词",
                   "description": null,
-                  "chars": 930
+                  "chars": 1034
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/01-dingyi-fenlei/outputs/skill-dingyi-fenlei.md",
                   "title": "注册不是递材料等批文，而是拿证据换结论的双向程序",
                   "description": "注册不是递材料等批文，而是拿证据换结论的双向程序——按「定义的两层结构：申请是行为，决定是判断 → 分类是技术路径的分岔，不是行政标签 → 以临床价值为导向：一条价值判断，决定三种取舍 → 三步定位：给一个品种，先答三个问题」走一遍本章判据",
-                  "chars": 822
+                  "chars": 921
                 }
               ]
             },
@@ -11724,14 +11724,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/02-shenqingren/outputs/prompt-02-shenqingren.md",
                   "title": "申请人资格是责任锚点：担不起责的主体不该出现在申报书上 · 提示词",
                   "description": null,
-                  "chars": 962
+                  "chars": 983
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/02-shenqingren/outputs/skill-shenqingren.md",
                   "title": "申请人资格是责任锚点：担不起责的主体不该出现在申报书上",
                   "description": "申请人资格是责任锚点：担不起责的主体不该出现在申报书上——按「资格条款不是程序条款，它是责任体系的锚点 → 责任的三条线：真实性、持续性、变更管理 → 分工与留痕：四类角色和一本版本台账 → 三类责任断点，与立项时的一张表」走一遍本章判据",
-                  "chars": 849
+                  "chars": 865
                 }
               ]
             },
@@ -11744,14 +11744,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/03-shangshi-qian/outputs/prompt-03-shangshi-qian.md",
                   "title": "上市前的四组证据必须同版，否则每份都对、合起来互不支持 · 提示词",
                   "description": null,
-                  "chars": 910
+                  "chars": 1007
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/03-shangshi-qian/outputs/skill-shangshi-qian.md",
                   "title": "上市前的四组证据必须同版，否则每份都对、合起来互不支持",
                   "description": "上市前的四组证据必须同版，否则每份都对、合起来互不支持——按「四组研究各回答一个问题，不能互相顶替 → 商业规模验证：最容易跳过，也最难补 → 质量标准的「确定」是用数据确定 → 同版原则：用一条时间线把四组证据钉在一起」走一遍本章判据",
-                  "chars": 799
+                  "chars": 891
                 }
               ]
             },
@@ -11764,14 +11764,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/04-linchuang-shiji/outputs/prompt-04-linchuang-shiji.md",
                   "title": "跳期不是加速，是让某一类问题永远没有答案 · 提示词",
                   "description": null,
-                  "chars": 937
+                  "chars": 991
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/04-linchuang-shiji/outputs/skill-linchuang-shiji.md",
                   "title": "跳期不是加速，是让某一类问题永远没有答案",
                   "description": "跳期不是加速，是让某一类问题永远没有答案——按「定义里有两个限定，缺一个就不是注册试验 → 四期是四个问题，不是四个等级 → 伦理审查是硬前置，不是盖章 → 两个程序点：机构条件与登记公示」走一遍本章判据",
-                  "chars": 835
+                  "chars": 884
                 }
               ]
             },
@@ -11784,14 +11784,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/05-anquan-biangeng/outputs/prompt-05-anquan-biangeng.md",
                   "title": "试验期间的变化必须留下同步记录，否则数据一律被当作来路不明 · 提示词",
                   "description": null,
-                  "chars": 972
+                  "chars": 993
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/05-anquan-biangeng/outputs/skill-anquan-biangeng.md",
                   "title": "试验期间的变化必须留下同步记录，否则数据一律被当作来路不明",
                   "description": "试验期间的变化必须留下同步记录，否则数据一律被当作来路不明——按「三条常规要求，管的都是「新信息怎么进来」 → 三年时限：证据也有保质期 → 变更控制：先判影响，再定程序 → 八种情形与五步闭环：把「变化」变成可复核的路径」走一遍本章判据",
-                  "chars": 861
+                  "chars": 877
                 }
               ]
             },
@@ -11804,14 +11804,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/06-shenping/outputs/prompt-06-shenping.md",
                   "title": "审评结论要能被换一组人复核，做不到多半是推理链没写出来 · 提示词",
                   "description": null,
-                  "chars": 911
+                  "chars": 932
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/06-shenping/outputs/skill-shenping.md",
                   "title": "审评结论要能被换一组人复核，做不到多半是推理链没写出来",
                   "description": "审评结论要能被换一组人复核，做不到多半是推理链没写出来——按「专业分工加综合判断：为什么没有单一专业能定案 → 二元结论：通过或不通过，没有中间态 → 加快是压缩时间，不是降低证据 → 把标准、时限、程序分开：三件事混谈就会误判」走一遍本章判据",
-                  "chars": 795
+                  "chars": 811
                 }
               ]
             },
@@ -11824,14 +11824,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/07-hecha-jianyan/outputs/prompt-07-hecha-jianyan.md",
                   "title": "核查与检验的价值不在补充材料，而在让纸面证据可被推翻 · 提示词",
                   "description": null,
-                  "chars": 1026
+                  "chars": 1047
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/07-hecha-jianyan/outputs/skill-hecha-jianyan.md",
                   "title": "核查与检验的价值不在补充材料，而在让纸面证据可被推翻",
                   "description": "核查与检验的价值不在补充材料，而在让纸面证据可被推翻——按「审评听的是陈述，核查与检验要的是举证 → 核查查四件事，第四件最容易被低估 → 检验的两段：先评尺子，再量样品 → 启动权与实施权分开：一个容易被忽略的制度设计」走一遍本章判据",
-                  "chars": 916
+                  "chars": 932
                 }
               ]
             },
@@ -11844,14 +11844,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/08-jiakuai/outputs/prompt-08-jiakuai.md",
                   "title": "加快通道换的是证据的时间表，不是证据的门槛 · 提示词",
                   "description": null,
-                  "chars": 928
+                  "chars": 949
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/08-jiakuai/outputs/skill-jiakuai.md",
                   "title": "加快通道换的是证据的时间表，不是证据的门槛",
                   "description": "加快通道换的是证据的时间表，不是证据的门槛——按「四种通道的同一个结构：把证据挪到上市之后 → 附条件批准：门槛写在情形里，不在期待里 → 第六十六条：那张欠条的条款 → 判断树：多数品种的答案在「否」的分支上」走一遍本章判据",
-                  "chars": 817
+                  "chars": 833
                 }
               ]
             },
@@ -11864,14 +11864,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/09-shangshi-hou/outputs/prompt-09-shangshi-hou.md",
                   "title": "批准只是起点，变更与再注册才是持有人真正的日常 · 提示词",
                   "description": null,
-                  "chars": 933
+                  "chars": 954
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/09-shangshi-hou/outputs/skill-shangshi-hou.md",
                   "title": "批准只是起点，变更与再注册才是持有人真正的日常",
                   "description": "批准只是起点，变更与再注册才是持有人真正的日常——按「五年与「持续保证」：两句话合起来才是制度 → 变更三分类：判据只有一条，且不在企业手里 → 把大变更拆成小变更：为什么这条路走不通 → 再注册：审查的是「有没有持续保证」，不是「资料齐不齐」」走一遍本章判据",
-                  "chars": 825
+                  "chars": 841
                 }
               ]
             },
@@ -11884,14 +11884,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/10-zhongyao-tese/outputs/prompt-10-zhongyao-tese.md",
                   "title": "中药注册的特殊性不在放宽标准，而在证据形态不同 · 提示词",
                   "description": null,
-                  "chars": 962
+                  "chars": 983
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/10-zhongyao-tese/outputs/skill-zhongyao-tese.md",
                   "title": "中药注册的特殊性不在放宽标准，而在证据形态不同",
                   "description": "中药注册的特殊性不在放宽标准，而在证据形态不同——按「分类即评价路径：四类中药与各自的研究负担 → 三个容易搞错的地方 → 申报资料的编号制：空缺等于资料不全 → 人用经验：分层采信，不是全采信或全不采信」走一遍本章判据",
-                  "chars": 854
+                  "chars": 870
                 }
               ]
             },
@@ -11904,14 +11904,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/11-dingyi-shiyong/outputs/prompt-11-dingyi-shiyong.md",
                   "title": "管辖判断在合规动作之前，定错管辖则后面全部白做 · 提示词",
                   "description": null,
-                  "chars": 889
+                  "chars": 910
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/11-dingyi-shiyong/outputs/skill-dingyi-shiyong.md",
                   "title": "管辖判断在合规动作之前，定错管辖则后面全部白做",
                   "description": "管辖判断在合规动作之前，定错管辖则后面全部白做——按「三个要件：用途、作用、形式，缺一不成立 → 「人的疾病」这条限定有多硬 → 宣称决定管辖：为什么改包装文案不是小事 → 适用范围管的是「活动」，不是「物」」走一遍本章判据",
-                  "chars": 782
+                  "chars": 798
                 }
               ]
             },
@@ -11924,14 +11924,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/12-chiyouren/outputs/prompt-12-chiyouren.md",
                   "title": "责任可以外包作业，不能外包给受托人 · 提示词",
                   "description": null,
-                  "chars": 944
+                  "chars": 965
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/12-chiyouren/outputs/skill-chiyouren.md",
                   "title": "责任可以外包作业，不能外包给受托人",
                   "description": "责任可以外包作业，不能外包给受托人——按「制度替换的不是名字，是一条责任分配线 → 委托转移的是作业，不是责任 → 三项性质并列：检验合格只覆盖三分之一 → 四个词对应四类缺陷」走一遍本章判据",
-                  "chars": 838
+                  "chars": 854
                 }
               ]
             },
@@ -11944,14 +11944,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/13-zhuisu/outputs/prompt-13-zhuisu.md",
                   "title": "追溯的判据不是上了系统，是能从患者倒走回投料批 · 提示词",
                   "description": null,
-                  "chars": 914
+                  "chars": 935
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/13-zhuisu/outputs/skill-zhuisu.md",
                   "title": "追溯的判据不是上了系统，是能从患者倒走回投料批",
                   "description": "追溯的判据不是上了系统，是能从患者倒走回投料批——按「追溯要回答的是四个问题 → 三件事合起来才叫追溯 → 「互通互享」针对的是各自为政 → 追溯的精度决定召回的范围」走一遍本章判据",
-                  "chars": 799
+                  "chars": 815
                 }
               ]
             },
@@ -11964,14 +11964,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/14-shengchan/outputs/prompt-14-shengchan.md",
                   "title": "批检验合格只证明这一批，工艺记录才证明下一批 · 提示词",
                   "description": null,
-                  "chars": 912
+                  "chars": 933
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/14-shengchan/outputs/skill-shengchan.md",
                   "title": "批检验合格只证明这一批，工艺记录才证明下一批",
                   "description": "批检验合格只证明这一批，工艺记录才证明下一批——按「两道门槛：许可管能力，规范管过程 → 「持续」排除的两种侥幸 → 证据的形态是记录互证，不是文件齐备 → 偏差与变更：两条暗线比成品的数字更早报警」走一遍本章判据",
-                  "chars": 801
+                  "chars": 817
                 }
               ]
             },
@@ -11984,14 +11984,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/15-jingying/outputs/prompt-15-jingying.md",
                   "title": "经营的责任不是把药送到，是送到时它还是原来那批药 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1030
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/15-jingying/outputs/skill-jingying.md",
                   "title": "经营的责任不是把药送到，是送到时它还是原来那批药",
                   "description": "经营的责任不是把药送到，是送到时它还是原来那批药——按「经营与生产的分工：不变质 → 许可管的是能力与范围 → 四个支点 → 记录为什么是重点」走一遍本章判据",
-                  "chars": 896
+                  "chars": 912
                 }
               ]
             },
@@ -12004,14 +12004,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/16-fenlei-wangluo-guanggao/outputs/prompt-16-fenlei-wangluo-guanggao.md",
                   "title": "线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧 · 提示词",
                   "description": null,
-                  "chars": 989
+                  "chars": 1009
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/16-fenlei-wangluo-guanggao/outputs/skill-fenlei-wangluo-guanggao.md",
                   "title": "线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧",
                   "description": "线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧——按「分类的实质：把专业判断与自我药疗分开 → 网络销售沿用经营规则 → 广告的边界钉在说明书上 → 三条线其实是一条逻辑」走一遍本章判据",
-                  "chars": 889
+                  "chars": 905
                 }
               ]
             },
@@ -12024,14 +12024,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/17-yiliaojigou/outputs/prompt-17-yiliaojigou.md",
                   "title": "审方的价值不在改处方，在给药之前发现不该发生的错误 · 提示词",
                   "description": null,
-                  "chars": 1053
+                  "chars": 1073
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/17-yiliaojigou/outputs/skill-yiliaojigou.md",
                   "title": "审方的价值不在改处方，在给药之前发现不该发生的错误",
                   "description": "审方的价值不在改处方，在给药之前发现不该发生的错误——按「三个职责里，审核最有干预价值 → 审核的时点比审核的形式更重要 → 三类机构药品风险 → 决策主体不能缺席」走一遍本章判据",
-                  "chars": 941
+                  "chars": 957
                 }
               ]
             },
@@ -12044,14 +12044,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/18-shangshihou-jiancha/outputs/prompt-18-shangshihou-jiancha.md",
                   "title": "监测的成果不是报表数量，是它改过哪一个用药决定 · 提示词",
                   "description": null,
-                  "chars": 884
+                  "chars": 976
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/18-shangshihou-jiancha/outputs/skill-shangshihou-jiancha.md",
                   "title": "监测的成果不是报表数量，是它改过哪一个用药决定",
                   "description": "监测的成果不是报表数量，是它改过哪一个用药决定——按「Ⅲ期的样本量与时长决定了必须继续取证 → 三项义务：发现、判断、处置 → 「主动收集」排除的是等别人来报 → 风险控制的梯度」走一遍本章判据",
-                  "chars": 782
+                  "chars": 870
                 }
               ]
             },
@@ -12064,14 +12064,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/19-jialieyao/outputs/prompt-19-jialieyao.md",
                   "title": "假药问它是不是那个东西，劣药问它够不够格 · 提示词",
                   "description": null,
-                  "chars": 849
+                  "chars": 905
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/19-jialieyao/outputs/skill-jialieyao.md",
                   "title": "假药问它是不是那个东西，劣药问它够不够格",
                   "description": "假药问它是不是那个东西，劣药问它够不够格——按「先禁止，再两张清单 → 假药的维度是「本质不符」 → 劣药的维度是「程度不足或状态异常」 → 认定要有证据形态」走一遍本章判据",
-                  "chars": 740
+                  "chars": 792
                 }
               ]
             },
@@ -12084,14 +12084,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/20-falv-zeren-chubei/outputs/prompt-20-falv-zeren-chubei.md",
                   "title": "一端罚到人，一端不许缺，两头合起来才叫药事管理 · 提示词",
                   "description": null,
-                  "chars": 885
+                  "chars": 905
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/20-falv-zeren-chubei/outputs/skill-falv-zeren-chubei.md",
                   "title": "一端罚到人，一端不许缺，两头合起来才叫药事管理",
                   "description": "一端罚到人，一端不许缺，两头合起来才叫药事管理——按「第一百一十八条的矛头指向人 → 三层责任叠加 → 储备制度是另一套逻辑 → 两件事放在一章的道理」走一遍本章判据",
-                  "chars": 781
+                  "chars": 797
                 }
               ]
             },
@@ -12104,14 +12104,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/21-jialie-jianyan-huomian/outputs/prompt-21-jialie-jianyan-huomian.md",
                   "title": "假劣药的认定靠证据链，检验只是链上的一环 · 提示词",
                   "description": null,
-                  "chars": 913
+                  "chars": 933
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/21-jialie-jianyan-huomian/outputs/skill-jialie-jianyan-huomian.md",
                   "title": "假劣药的认定靠证据链，检验只是链上的一环",
                   "description": "假劣药的认定靠证据链，检验只是链上的一环——按「分类与举证是两件事 → 第七十一条：细化不等于扩大 → 第七十二条：三条路径，差别在证据形态 → 第六十九条：标准没写，不等于不能查」走一遍本章判据",
-                  "chars": 817
+                  "chars": 833
                 }
               ]
             },
@@ -12124,14 +12124,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/22-shishitiao-zengliang/outputs/prompt-22-shishitiao-zengliang.md",
                   "title": "条例的增量写在三处：不能做、可以不罚、做了有奖 · 提示词",
                   "description": null,
-                  "chars": 899
+                  "chars": 919
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/22-shishitiao-zengliang/outputs/skill-shishitiao-zengliang.md",
                   "title": "条例的增量写在三处：不能做、可以不罚、做了有奖",
                   "description": "条例的增量写在三处：不能做、可以不罚、做了有奖——按「判据先立：什么叫「增量」 → 委托：红线画在「风险集中、追溯困难」处 → 网络销售：不靠解释，靠名单 → 免责：免责于处罚，不免责于损害」走一遍本章判据",
-                  "chars": 798
+                  "chars": 814
                 }
               ]
             },
@@ -12144,14 +12144,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/23-yaojing-tixi/outputs/prompt-23-yaojing-tixi.md",
                   "title": "药物警戒靠体系运转，不靠某个人的责任心 · 提示词",
                   "description": null,
-                  "chars": 966
+                  "chars": 986
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/23-yaojing-tixi/outputs/skill-yaojing-tixi.md",
                   "title": "药物警戒靠体系运转，不靠某个人的责任心",
                   "description": "药物警戒靠体系运转，不靠某个人的责任心——按「法律给义务，规范给组织条件 → 第三条：体系的用途是四类活动，而不是四个人 → 第十五条：委托转移作业，不转移责任 → 第二十三条：三层责任链，不能压成一个人」走一遍本章判据",
-                  "chars": 861
+                  "chars": 877
                 }
               ]
             },
@@ -12164,14 +12164,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/24-geren-xinhao-fengxian/outputs/prompt-24-geren-xinhao-fengxian.md",
                   "title": "药物警戒的效率由时钟决定，判断再准也补不回迟到 · 提示词",
                   "description": null,
-                  "chars": 1000
+                  "chars": 1020
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/24-geren-xinhao-fengxian/outputs/skill-geren-xinhao-fengxian.md",
                   "title": "药物警戒的效率由时钟决定，判断再准也补不回迟到",
                   "description": "药物警戒的效率由时钟决定，判断再准也补不回迟到——按「流水线的七段与两套时钟 → 起算点比时限更容易出错 → 中段：检测与评估是两件事 → 出口：允许先做后报，但顺序不能倒」走一遍本章判据",
-                  "chars": 900
+                  "chars": 916
                 }
               ]
             },
@@ -12184,14 +12184,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/25-gmp-tixi-rendyuan/outputs/prompt-25-gmp-tixi-rendyuan.md",
                   "title": "GMP 要的是一个能说不的组织，不是一套齐备的文件 · 提示词",
                   "description": null,
-                  "chars": 1005
+                  "chars": 1025
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/25-gmp-tixi-rendyuan/outputs/skill-gmp-tixi-rendyuan.md",
                   "title": "GMP 要的是一个能说不的组织，不是一套齐备的文件",
                   "description": "GMP 要的是一个能说不的组织，不是一套齐备的文件——按「法律说「应当遵守」，规范说要什么 → 总则两条：体系要划界，记录要可信 → 第十六条：质量管理部门必须独立 → 第二十条：四个关键人员，是四个判断位置」走一遍本章判据",
-                  "chars": 900
+                  "chars": 916
                 }
               ]
             },
@@ -12204,14 +12204,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/26-gmp-sigen-zhizhu/outputs/prompt-26-gmp-sigen-zhizhu.md",
                   "title": "一次合格证明不了下一次，合格要靠四根支柱咬合 · 提示词",
                   "description": null,
-                  "chars": 924
+                  "chars": 944
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/26-gmp-sigen-zhizhu/outputs/skill-gmp-sigen-zhizhu.md",
                   "title": "一次合格证明不了下一次，合格要靠四根支柱咬合",
                   "description": "一次合格证明不了下一次，合格要靠四根支柱咬合——按「检验的边界，与四根支柱的分工 → 变更：能力为什么还在 → 偏差：计划外发生了什么 → 回顾与连接件：这套东西是否真的在起作用」走一遍本章判据",
-                  "chars": 820
+                  "chars": 836
                 }
               ]
             },
@@ -12224,14 +12224,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/27-gsp-zuzhi/outputs/prompt-27-gsp-zuzhi.md",
                   "title": "GSP 的组织条件要随规模同步长，只扩仓库不扩人 · 提示词",
                   "description": null,
-                  "chars": 1017
+                  "chars": 1037
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/27-gsp-zuzhi/outputs/skill-gsp-zuzhi.md",
                   "title": "GSP 的组织条件要随规模同步长，只扩仓库不扩人",
                   "description": "GSP 的组织条件要随规模同步长，只扩仓库不扩人——按「两个「第五十三条」：法律给义务，规范给内容 → 第五条与第七条：把「相适应」拆成五件可核的东西 → 第十五条：裁决权是独立性的操作化 → 第十六条与第十七条：职责清单与不可代行」走一遍本章判据",
-                  "chars": 905
+                  "chars": 921
                 }
               ]
             },
@@ -12244,14 +12244,14 @@
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/28-gsp-sizhizhu/outputs/prompt-28-gsp-sizhizhu.md",
                   "title": "经营环节的质量不是造出来的，是四个支点各防一种错 · 提示词",
                   "description": null,
-                  "chars": 1008
+                  "chars": 1036
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/18-yaoshi-guanli-xue/chapters/28-gsp-sizhizhu/outputs/skill-gsp-sizhizhu.md",
                   "title": "经营环节的质量不是造出来的，是四个支点各防一种错",
                   "description": "经营环节的质量不是造出来的，是四个支点各防一种错——按「四个支点，各防一种错 → 支点一：逐批验收，「逐批」二字排除了抽批的侥幸 → 支点二：储存定条件，养护定持续 → 支点三：记录的价值是让倒查成为可能」走一遍本章判据",
-                  "chars": 898
+                  "chars": 922
                 }
               ]
             }
@@ -64405,7 +64405,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1001
+      "chars": 998
     },
     {
       "dept": "中药系",
@@ -64420,7 +64420,7 @@
       "name": "wenli-buyi",
       "description": "温里剂与补益剂：温与补，只差一味——按「学习目标 → 正文 → 对应关系 → BUILD IT：现算，不手打」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 896
+      "chars": 893
     },
     {
       "dept": "中药系",
@@ -69115,7 +69115,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 930
+      "chars": 1034
     },
     {
       "dept": "中药系",
@@ -69130,7 +69130,7 @@
       "name": "dingyi-fenlei",
       "description": "注册不是递材料等批文，而是拿证据换结论的双向程序——按「定义的两层结构：申请是行为，决定是判断 → 分类是技术路径的分岔，不是行政标签 → 以临床价值为导向：一条价值判断，决定三种取舍 → 三步定位：给一个品种，先答三个问题」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 822
+      "chars": 921
     },
     {
       "dept": "中药系",
@@ -69145,7 +69145,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 962
+      "chars": 983
     },
     {
       "dept": "中药系",
@@ -69160,7 +69160,7 @@
       "name": "shenqingren",
       "description": "申请人资格是责任锚点：担不起责的主体不该出现在申报书上——按「资格条款不是程序条款，它是责任体系的锚点 → 责任的三条线：真实性、持续性、变更管理 → 分工与留痕：四类角色和一本版本台账 → 三类责任断点，与立项时的一张表」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 849
+      "chars": 865
     },
     {
       "dept": "中药系",
@@ -69175,7 +69175,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 910
+      "chars": 1007
     },
     {
       "dept": "中药系",
@@ -69190,7 +69190,7 @@
       "name": "shangshi-qian",
       "description": "上市前的四组证据必须同版，否则每份都对、合起来互不支持——按「四组研究各回答一个问题，不能互相顶替 → 商业规模验证：最容易跳过，也最难补 → 质量标准的「确定」是用数据确定 → 同版原则：用一条时间线把四组证据钉在一起」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 799
+      "chars": 891
     },
     {
       "dept": "中药系",
@@ -69205,7 +69205,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 937
+      "chars": 991
     },
     {
       "dept": "中药系",
@@ -69220,7 +69220,7 @@
       "name": "linchuang-shiji",
       "description": "跳期不是加速，是让某一类问题永远没有答案——按「定义里有两个限定，缺一个就不是注册试验 → 四期是四个问题，不是四个等级 → 伦理审查是硬前置，不是盖章 → 两个程序点：机构条件与登记公示」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 835
+      "chars": 884
     },
     {
       "dept": "中药系",
@@ -69235,7 +69235,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 972
+      "chars": 993
     },
     {
       "dept": "中药系",
@@ -69250,7 +69250,7 @@
       "name": "anquan-biangeng",
       "description": "试验期间的变化必须留下同步记录，否则数据一律被当作来路不明——按「三条常规要求，管的都是「新信息怎么进来」 → 三年时限：证据也有保质期 → 变更控制：先判影响，再定程序 → 八种情形与五步闭环：把「变化」变成可复核的路径」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 861
+      "chars": 877
     },
     {
       "dept": "中药系",
@@ -69265,7 +69265,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 911
+      "chars": 932
     },
     {
       "dept": "中药系",
@@ -69280,7 +69280,7 @@
       "name": "shenping",
       "description": "审评结论要能被换一组人复核，做不到多半是推理链没写出来——按「专业分工加综合判断：为什么没有单一专业能定案 → 二元结论：通过或不通过，没有中间态 → 加快是压缩时间，不是降低证据 → 把标准、时限、程序分开：三件事混谈就会误判」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 795
+      "chars": 811
     },
     {
       "dept": "中药系",
@@ -69295,7 +69295,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1026
+      "chars": 1047
     },
     {
       "dept": "中药系",
@@ -69310,7 +69310,7 @@
       "name": "hecha-jianyan",
       "description": "核查与检验的价值不在补充材料，而在让纸面证据可被推翻——按「审评听的是陈述，核查与检验要的是举证 → 核查查四件事，第四件最容易被低估 → 检验的两段：先评尺子，再量样品 → 启动权与实施权分开：一个容易被忽略的制度设计」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 916
+      "chars": 932
     },
     {
       "dept": "中药系",
@@ -69325,7 +69325,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 928
+      "chars": 949
     },
     {
       "dept": "中药系",
@@ -69340,7 +69340,7 @@
       "name": "jiakuai",
       "description": "加快通道换的是证据的时间表，不是证据的门槛——按「四种通道的同一个结构：把证据挪到上市之后 → 附条件批准：门槛写在情形里，不在期待里 → 第六十六条：那张欠条的条款 → 判断树：多数品种的答案在「否」的分支上」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 817
+      "chars": 833
     },
     {
       "dept": "中药系",
@@ -69355,7 +69355,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 933
+      "chars": 954
     },
     {
       "dept": "中药系",
@@ -69370,7 +69370,7 @@
       "name": "shangshi-hou",
       "description": "批准只是起点，变更与再注册才是持有人真正的日常——按「五年与「持续保证」：两句话合起来才是制度 → 变更三分类：判据只有一条，且不在企业手里 → 把大变更拆成小变更：为什么这条路走不通 → 再注册：审查的是「有没有持续保证」，不是「资料齐不齐」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 825
+      "chars": 841
     },
     {
       "dept": "中药系",
@@ -69385,7 +69385,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 962
+      "chars": 983
     },
     {
       "dept": "中药系",
@@ -69400,7 +69400,7 @@
       "name": "zhongyao-tese",
       "description": "中药注册的特殊性不在放宽标准，而在证据形态不同——按「分类即评价路径：四类中药与各自的研究负担 → 三个容易搞错的地方 → 申报资料的编号制：空缺等于资料不全 → 人用经验：分层采信，不是全采信或全不采信」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 854
+      "chars": 870
     },
     {
       "dept": "中药系",
@@ -69415,7 +69415,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 889
+      "chars": 910
     },
     {
       "dept": "中药系",
@@ -69430,7 +69430,7 @@
       "name": "dingyi-shiyong",
       "description": "管辖判断在合规动作之前，定错管辖则后面全部白做——按「三个要件：用途、作用、形式，缺一不成立 → 「人的疾病」这条限定有多硬 → 宣称决定管辖：为什么改包装文案不是小事 → 适用范围管的是「活动」，不是「物」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 782
+      "chars": 798
     },
     {
       "dept": "中药系",
@@ -69445,7 +69445,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 944
+      "chars": 965
     },
     {
       "dept": "中药系",
@@ -69460,7 +69460,7 @@
       "name": "chiyouren",
       "description": "责任可以外包作业，不能外包给受托人——按「制度替换的不是名字，是一条责任分配线 → 委托转移的是作业，不是责任 → 三项性质并列：检验合格只覆盖三分之一 → 四个词对应四类缺陷」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 838
+      "chars": 854
     },
     {
       "dept": "中药系",
@@ -69475,7 +69475,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 914
+      "chars": 935
     },
     {
       "dept": "中药系",
@@ -69490,7 +69490,7 @@
       "name": "zhuisu",
       "description": "追溯的判据不是上了系统，是能从患者倒走回投料批——按「追溯要回答的是四个问题 → 三件事合起来才叫追溯 → 「互通互享」针对的是各自为政 → 追溯的精度决定召回的范围」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 799
+      "chars": 815
     },
     {
       "dept": "中药系",
@@ -69505,7 +69505,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 912
+      "chars": 933
     },
     {
       "dept": "中药系",
@@ -69520,7 +69520,7 @@
       "name": "shengchan",
       "description": "批检验合格只证明这一批，工艺记录才证明下一批——按「两道门槛：许可管能力，规范管过程 → 「持续」排除的两种侥幸 → 证据的形态是记录互证，不是文件齐备 → 偏差与变更：两条暗线比成品的数字更早报警」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 801
+      "chars": 817
     },
     {
       "dept": "中药系",
@@ -69535,7 +69535,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1010
+      "chars": 1030
     },
     {
       "dept": "中药系",
@@ -69550,7 +69550,7 @@
       "name": "jingying",
       "description": "经营的责任不是把药送到，是送到时它还是原来那批药——按「经营与生产的分工：不变质 → 许可管的是能力与范围 → 四个支点 → 记录为什么是重点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 896
+      "chars": 912
     },
     {
       "dept": "中药系",
@@ -69565,7 +69565,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 989
+      "chars": 1009
     },
     {
       "dept": "中药系",
@@ -69580,7 +69580,7 @@
       "name": "fenlei-wangluo-guanggao",
       "description": "线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧——按「分类的实质：把专业判断与自我药疗分开 → 网络销售沿用经营规则 → 广告的边界钉在说明书上 → 三条线其实是一条逻辑」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 889
+      "chars": 905
     },
     {
       "dept": "中药系",
@@ -69595,7 +69595,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1053
+      "chars": 1073
     },
     {
       "dept": "中药系",
@@ -69610,7 +69610,7 @@
       "name": "yiliaojigou",
       "description": "审方的价值不在改处方，在给药之前发现不该发生的错误——按「三个职责里，审核最有干预价值 → 审核的时点比审核的形式更重要 → 三类机构药品风险 → 决策主体不能缺席」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 941
+      "chars": 957
     },
     {
       "dept": "中药系",
@@ -69625,7 +69625,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 884
+      "chars": 976
     },
     {
       "dept": "中药系",
@@ -69640,7 +69640,7 @@
       "name": "shangshihou-jiancha",
       "description": "监测的成果不是报表数量，是它改过哪一个用药决定——按「Ⅲ期的样本量与时长决定了必须继续取证 → 三项义务：发现、判断、处置 → 「主动收集」排除的是等别人来报 → 风险控制的梯度」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 782
+      "chars": 870
     },
     {
       "dept": "中药系",
@@ -69655,7 +69655,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 849
+      "chars": 905
     },
     {
       "dept": "中药系",
@@ -69670,7 +69670,7 @@
       "name": "jialieyao",
       "description": "假药问它是不是那个东西，劣药问它够不够格——按「先禁止，再两张清单 → 假药的维度是「本质不符」 → 劣药的维度是「程度不足或状态异常」 → 认定要有证据形态」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 740
+      "chars": 792
     },
     {
       "dept": "中药系",
@@ -69685,7 +69685,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 885
+      "chars": 905
     },
     {
       "dept": "中药系",
@@ -69700,7 +69700,7 @@
       "name": "falv-zeren-chubei",
       "description": "一端罚到人，一端不许缺，两头合起来才叫药事管理——按「第一百一十八条的矛头指向人 → 三层责任叠加 → 储备制度是另一套逻辑 → 两件事放在一章的道理」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 781
+      "chars": 797
     },
     {
       "dept": "中药系",
@@ -69715,7 +69715,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 913
+      "chars": 933
     },
     {
       "dept": "中药系",
@@ -69730,7 +69730,7 @@
       "name": "jialie-jianyan-huomian",
       "description": "假劣药的认定靠证据链，检验只是链上的一环——按「分类与举证是两件事 → 第七十一条：细化不等于扩大 → 第七十二条：三条路径，差别在证据形态 → 第六十九条：标准没写，不等于不能查」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 817
+      "chars": 833
     },
     {
       "dept": "中药系",
@@ -69745,7 +69745,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 899
+      "chars": 919
     },
     {
       "dept": "中药系",
@@ -69760,7 +69760,7 @@
       "name": "shishitiao-zengliang",
       "description": "条例的增量写在三处：不能做、可以不罚、做了有奖——按「判据先立：什么叫「增量」 → 委托：红线画在「风险集中、追溯困难」处 → 网络销售：不靠解释，靠名单 → 免责：免责于处罚，不免责于损害」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 798
+      "chars": 814
     },
     {
       "dept": "中药系",
@@ -69775,7 +69775,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 966
+      "chars": 986
     },
     {
       "dept": "中药系",
@@ -69790,7 +69790,7 @@
       "name": "yaojing-tixi",
       "description": "药物警戒靠体系运转，不靠某个人的责任心——按「法律给义务，规范给组织条件 → 第三条：体系的用途是四类活动，而不是四个人 → 第十五条：委托转移作业，不转移责任 → 第二十三条：三层责任链，不能压成一个人」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 861
+      "chars": 877
     },
     {
       "dept": "中药系",
@@ -69805,7 +69805,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1000
+      "chars": 1020
     },
     {
       "dept": "中药系",
@@ -69820,7 +69820,7 @@
       "name": "geren-xinhao-fengxian",
       "description": "药物警戒的效率由时钟决定，判断再准也补不回迟到——按「流水线的七段与两套时钟 → 起算点比时限更容易出错 → 中段：检测与评估是两件事 → 出口：允许先做后报，但顺序不能倒」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 900
+      "chars": 916
     },
     {
       "dept": "中药系",
@@ -69835,7 +69835,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1005
+      "chars": 1025
     },
     {
       "dept": "中药系",
@@ -69850,7 +69850,7 @@
       "name": "gmp-tixi-rendyuan",
       "description": "GMP 要的是一个能说不的组织，不是一套齐备的文件——按「法律说「应当遵守」，规范说要什么 → 总则两条：体系要划界，记录要可信 → 第十六条：质量管理部门必须独立 → 第二十条：四个关键人员，是四个判断位置」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 900
+      "chars": 916
     },
     {
       "dept": "中药系",
@@ -69865,7 +69865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 924
+      "chars": 944
     },
     {
       "dept": "中药系",
@@ -69880,7 +69880,7 @@
       "name": "gmp-sigen-zhizhu",
       "description": "一次合格证明不了下一次，合格要靠四根支柱咬合——按「检验的边界，与四根支柱的分工 → 变更：能力为什么还在 → 偏差：计划外发生了什么 → 回顾与连接件：这套东西是否真的在起作用」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 820
+      "chars": 836
     },
     {
       "dept": "中药系",
@@ -69895,7 +69895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1017
+      "chars": 1037
     },
     {
       "dept": "中药系",
@@ -69910,7 +69910,7 @@
       "name": "gsp-zuzhi",
       "description": "GSP 的组织条件要随规模同步长，只扩仓库不扩人——按「两个「第五十三条」：法律给义务，规范给内容 → 第五条与第七条：把「相适应」拆成五件可核的东西 → 第十五条：裁决权是独立性的操作化 → 第十六条与第十七条：职责清单与不可代行」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 905
+      "chars": 921
     },
     {
       "dept": "中药系",
@@ -69925,7 +69925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1008
+      "chars": 1036
     },
     {
       "dept": "中药系",
@@ -69940,7 +69940,7 @@
       "name": "gsp-sizhizhu",
       "description": "经营环节的质量不是造出来的，是四个支点各防一种错——按「四个支点，各防一种错 → 支点一：逐批验收，「逐批」二字排除了抽批的侥幸 → 支点二：储存定条件，养护定持续 → 支点三：记录的价值是让倒查成为可能」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 898
+      "chars": 922
     },
     {
       "dept": "中药系",
