@@ -31820,14 +31820,14 @@
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/01-juese-shujuleixing/outputs/prompt-01-juese-shujuleixing.md",
                   "title": "数据类型定错了，后面每个数字都跟着错 · 提示词",
                   "description": null,
-                  "chars": 1029
+                  "chars": 1035
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/01-juese-shujuleixing/outputs/skill-juese-shujuleixing.md",
                   "title": "数据类型定错了，后面每个数字都跟着错",
                   "description": "数据类型定错了，后面每个数字都跟着错——按「统计在中医研究里只做四件事 → 四种尺度，四张不同的运算许可证 → 等级资料赋分：那段间距是从哪来的 → 四种类型错配，与它们各自的失效信号」走一遍本章判据",
-                  "chars": 932
+                  "chars": 934
                 }
               ]
             },
@@ -31840,14 +31840,14 @@
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/02-miaoshu-fenbu/outputs/prompt-02-miaoshu-fenbu.md",
                   "title": "只报一个均数不叫描述，得报一对 · 提示词",
                   "description": null,
-                  "chars": 992
+                  "chars": 1017
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/02-miaoshu-fenbu/outputs/skill-miaoshu-fenbu.md",
                   "title": "只报一个均数不叫描述，得报一对",
                   "description": "只报一个均数不叫描述，得报一对——按「一个分布有三个特征，缺一项就被误读 → 先看表，再选指标 → 偏态分布该报什么：中位数与四分位数间距 → 离散的三种口径，各回答不同的问题」走一遍本章判据",
-                  "chars": 893
+                  "chars": 914
                 }
               ]
             },
@@ -31860,14 +31860,14 @@
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/03-gailv-chouyang/outputs/prompt-03-gailv-chouyang.md",
                   "title": "样本的「率」是一团会呼吸的数 · 提示词",
                   "description": null,
-                  "chars": 927
+                  "chars": 1071
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/03-gailv-chouyang/outputs/skill-gailv-chouyang.md",
                   "title": "样本的「率」是一团会呼吸的数",
                   "description": "样本的「率」是一团会呼吸的数——按「概率不是「可能」，是可以算的摆动幅度 → 均数的抽样分布：中心极限定理的实用含义 → 置信区间不说的那件事 → 20 例的「率」为什么几乎不可比」走一遍本章判据",
-                  "chars": 830
+                  "chars": 970
                 }
               ]
             },
@@ -31880,14 +31880,14 @@
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/04-jiashe-pzhi/outputs/prompt-04-jiashe-pzhi.md",
                   "title": "p 值量的是「差得够不够稳」，不是「差得够不够大」 · 提示词",
                   "description": null,
-                  "chars": 1000
+                  "chars": 985
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/04-jiashe-pzhi/outputs/skill-jiashe-pzhi.md",
                   "title": "p 值量的是「差得够不够稳」，不是「差得够不够大」",
                   "description": "p 值量的是「差得够不够稳」，不是「差得够不够大」——按「p 值的定义，一句话，但要读三遍 → 四个格子：α、β 与它们各自的代价 → α 不是「显著性水平」，是「你愿意承担的错误率」 → 「无显著差异」不等于「等效」」走一遍本章判据",
-                  "chars": 890
+                  "chars": 871
                 }
               ]
             },
@@ -31900,14 +31900,14 @@
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/05-t-fangcha/outputs/prompt-05-t-fangcha.md",
                   "title": "比较的不是两堆数，是差值除以它自己的抖动 · 提示词",
                   "description": null,
-                  "chars": 1039
+                  "chars": 1027
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/05-t-fangcha/outputs/skill-t-fangcha.md",
                   "title": "比较的不是两堆数，是差值除以它自己的抖动",
                   "description": "比较的不是两堆数，是差值除以它自己的抖动——按「所有 t 检验都是同一个形状 → 配对设计：把个体差异从分母里扣掉 → 方差分析：一次比较三组，靠的是变异分解 → 两两比较：3 次比较就是 3 次机会」走一遍本章判据",
-                  "chars": 931
+                  "chars": 915
                 }
               ]
             },
@@ -31920,14 +31920,14 @@
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/06-kaifang-liebiao/outputs/prompt-06-kaifang-liebiao.md",
                   "title": "率的分母，比率的分子更容易骗人 · 提示词",
                   "description": null,
-                  "chars": 938
+                  "chars": 965
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/06-kaifang-liebiao/outputs/skill-kaifang-liebiao.md",
                   "title": "率的分母，比率的分子更容易骗人",
                   "description": "率的分母，比率的分子更容易骗人——按「三种「比例」，三种分母 → 卡方检验检验的是「独立」，不是「有效」 → 三个效应口径，各有各的失效区 → 小格子、Yates 与配对表」走一遍本章判据",
-                  "chars": 841
+                  "chars": 864
                 }
               ]
             },
@@ -31940,14 +31940,14 @@
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/07-xiangguan-huigui/outputs/prompt-07-xiangguan-huigui.md",
                   "title": "相关系数是斜率被两个标准差除过一遍 · 提示词",
                   "description": null,
-                  "chars": 1059
+                  "chars": 1112
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/07-xiangguan-huigui/outputs/skill-xiangguan-huigui.md",
                   "title": "相关系数是斜率被两个标准差除过一遍",
                   "description": "相关系数是斜率被两个标准差除过一遍——按「r 的构造，决定了它的三种脾气 → r² 与斜率：两个数回答两个问题 → 相关不蕴含因果：三种替代解释 → 回归到均值：为什么「极端组」的第二次测量总在回归」走一遍本章判据",
-                  "chars": 961
+                  "chars": 1010
                 }
               ]
             },
@@ -31960,14 +31960,14 @@
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/08-logistic-shengcun/outputs/prompt-08-logistic-shengcun.md",
                   "title": "时间一进模型，删失就不能当成缺失 · 提示词",
                   "description": null,
-                  "chars": 915
+                  "chars": 909
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/08-logistic-shengcun/outputs/skill-logistic-shengcun.md",
                   "title": "时间一进模型，删失就不能当成缺失",
                   "description": "时间一进模型，删失就不能当成缺失——按「logistic 回归：先把概率搬到一条无界的尺上 → logistic 的三条硬边界 → 生存分析：删失携带信息，缺失不携带 → 两条曲线分得开，检验未必同意」走一遍本章判据",
-                  "chars": 819
+                  "chars": 809
                 }
               ]
             },
@@ -31980,14 +31980,14 @@
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/09-duochong-jiaoyan/outputs/prompt-duochong-jiaoyan.md",
                   "title": "做了 20 个指标，「总有一个显著」是算术，不是运气 · 提示词",
                   "description": null,
-                  "chars": 935
+                  "chars": 940
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/09-duochong-jiaoyan/outputs/skill-duochong-jiaoyan.md",
                   "title": "做了 20 个指标，「总有一个显著」是算术，不是运气",
                   "description": "做了 20 个指标，「总有一个显著」是算术，不是运气——按「多重性从哪来：比较次数，不是样本量 → 两种错误率：FWER 与 FDR → 三种实现：Bonferroni、Holm、BH → 校正救不了的四件事」走一遍本章判据",
-                  "chars": 830
+                  "chars": 831
                 }
               ]
             },
@@ -32000,14 +32000,14 @@
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/10-baogao-kefuxian/outputs/prompt-10-baogao-kefuxian.md",
                   "title": "报告的价值，在于别人能照着重算一遍 · 提示词",
                   "description": null,
-                  "chars": 961
+                  "chars": 973
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/01-yixue-tongjixue/chapters/10-baogao-kefuxian/outputs/skill-baogao-kefuxian.md",
                   "title": "报告的价值，在于别人能照着重算一遍",
                   "description": "报告的价值，在于别人能照着重算一遍——按「样本量：四个输入，一个算式，一处上调 → 一份报告该有的九件事 → 可复现的最小集：五件物件 → 图表：三个最常见的失真点」走一遍本章判据",
-                  "chars": 861
+                  "chars": 869
                 }
               ]
             }
@@ -32371,7 +32371,7 @@
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/01-w1/outputs/skill-w1.md",
                   "title": "谁都能管，等于谁都不管：卫生管理体制的责任链",
                   "description": "谁都能管，等于谁都不管：卫生管理体制的责任链——按「三张名单对不上 → 举办者与监管者坐在同一张桌子旁 → 条与块：看得见的管不着，管得着的看不见 → 钱、权、事：共同事权的算术」走一遍本章判据",
-                  "chars": 913
+                  "chars": 909
                 }
               ]
             },
@@ -32384,14 +32384,14 @@
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/02-w2/outputs/prompt-02-w2.md",
                   "title": "规划不能只写在纸上：资源配置是按规则分，不是按需要给 · 提示词",
                   "description": null,
-                  "chars": 1088
+                  "chars": 1135
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/02-w2/outputs/skill-w2.md",
                   "title": "规划不能只写在纸上：资源配置是按规则分，不是按需要给",
                   "description": "规划不能只写在纸上：资源配置是按规则分，不是按需要给——按「政策落地时被改写了三次 → 需要量、需求、利用：三种算法三个数 → 床位是最容易被当成政绩的指标 → 人的配置是乘法，不是加法」走一遍本章判据",
-                  "chars": 966
+                  "chars": 1009
                 }
               ]
             },
@@ -32404,14 +32404,14 @@
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/03-w3/outputs/prompt-03-w3.md",
                   "title": "分级诊疗不是把病人往下推，是让下面接得住 · 提示词",
                   "description": null,
-                  "chars": 1019
+                  "chars": 1032
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/03-w3/outputs/skill-w3.md",
                   "title": "分级诊疗不是把病人往下推，是让下面接得住",
                   "description": "分级诊疗不是把病人往下推，是让下面接得住——按「三级网的原始设计与它的失效 → 转诊的不对称：上转容易，下转难 → 医联体的三种紧密程度 → 签约服务：签而不约」走一遍本章判据",
-                  "chars": 903
+                  "chars": 912
                 }
               ]
             },
@@ -32424,14 +32424,14 @@
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/04-w4/outputs/prompt-04-w4.md",
                   "title": "公共卫生买的是项目，健康要的是结果 · 提示词",
                   "description": null,
-                  "chars": 948
+                  "chars": 939
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/04-w4/outputs/skill-w4.md",
                   "title": "公共卫生买的是项目，健康要的是结果",
                   "description": "公共卫生买的是项目，健康要的是结果——按「项目制购买的逻辑与它的边界 → 健康档案为什么成了死档 → 疾控与医院之间那堵墙 → 应急：平时看不见，用时来不及」走一遍本章判据",
-                  "chars": 835
+                  "chars": 822
                 }
               ]
             },
@@ -32444,14 +32444,14 @@
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/05-w5/outputs/prompt-05-w5.md",
                   "title": "卫生人力不是缺人，是缺在错的地方 · 提示词",
                   "description": null,
-                  "chars": 975
+                  "chars": 942
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/05-w5/outputs/skill-w5.md",
                   "title": "卫生人力不是缺人，是缺在错的地方",
                   "description": "卫生人力不是缺人，是缺在错的地方——按「三种缺口，三种药方 → 培养管道有多长，漏在哪儿 → 职称把医生逼成论文作者 → 薪酬的来源决定行为」走一遍本章判据",
-                  "chars": 863
+                  "chars": 826
                 }
               ]
             },
@@ -32464,14 +32464,14 @@
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/06-w6/outputs/prompt-06-w6.md",
                   "title": "支付方式是一根杠杆，撬动的是医生的手 · 提示词",
                   "description": null,
-                  "chars": 899
+                  "chars": 986
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/06-w6/outputs/skill-w6.md",
                   "title": "支付方式是一根杠杆，撬动的是医生的手",
                   "description": "支付方式是一根杠杆，撬动的是医生的手——按「钱从三个口袋来，第四只口袋定行为 → 按项目付费：多做一项，多收一份 → 总额与病种：控费如何变成挑病人 → 集采降价的账要算到质量上」走一遍本章判据",
-                  "chars": 785
+                  "chars": 868
                 }
               ]
             },
@@ -32484,7 +32484,7 @@
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/07-w7/outputs/prompt-07-w7.md",
                   "title": "指标测的是能被记录的东西，不是要紧的东西 · 提示词",
                   "description": null,
-                  "chars": 916
+                  "chars": 920
                 },
                 {
                   "kind": "skill",
@@ -32504,14 +32504,14 @@
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/08-w8/outputs/prompt-08-w8.md",
                   "title": "并重写在方针里，落在编制与支付上 · 提示词",
                   "description": null,
-                  "chars": 925
+                  "chars": 932
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/08-w8/outputs/skill-w8.md",
                   "title": "并重写在方针里，落在编制与支付上",
                   "description": "并重写在方针里，落在编制与支付上——按「专门机构与统筹部门：并重的组织学 → 三种筹资模式，三种治理难题 → 比较的口径：同一个指标能得出相反结论 → 制度移植的四道坎」走一遍本章判据",
-                  "chars": 813
+                  "chars": 816
                 }
               ]
             }
@@ -32660,14 +32660,14 @@
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/01-y1/outputs/prompt-01-y1.md",
                   "title": "医院管理的第一道分界，是住院能力而不是招牌 · 提示词",
                   "description": null,
-                  "chars": 994
+                  "chars": 1015
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/01-y1/outputs/skill-y1.md",
                   "title": "医院管理的第一道分界，是住院能力而不是招牌",
                   "description": "医院管理的第一道分界，是住院能力而不是招牌——按「医院之所以是医院：一条 24 小时不断开的责任线 → 公益性与经济性：两条同时生效的硬约束 → 四个职能在医院里的变形 → 为什么单科室的漂亮数据会合成一个难看的医院」走一遍本章判据",
-                  "chars": 878
+                  "chars": 895
                 }
               ]
             },
@@ -32680,14 +32680,14 @@
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/02-y2/outputs/prompt-02-y2.md",
                   "title": "组织图画的不是权力，是签字与担责的错位 · 提示词",
                   "description": null,
-                  "chars": 996
+                  "chars": 1017
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/02-y2/outputs/skill-y2.md",
                   "title": "组织图画的不是权力，是签字与担责的错位",
                   "description": "组织图画的不是权力，是签字与担责的错位——按「四种结构，只有一种矛盾是你能承受的 → 双头指挥：护理垂直管理与科室属地管理 → 决策、执行、监督：三条线不能合成一条 → 人力：编制、岗位与配置的三本账」走一遍本章判据",
-                  "chars": 882
+                  "chars": 899
                 }
               ]
             },
@@ -32700,14 +32700,14 @@
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/03-y3/outputs/prompt-03-y3.md",
                   "title": "门诊的瓶颈不在医生手速，在患者动线的乘法 · 提示词",
                   "description": null,
-                  "chars": 1032
+                  "chars": 1053
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/03-y3/outputs/skill-y3.md",
                   "title": "门诊的瓶颈不在医生手速，在患者动线的乘法",
                   "description": "门诊的瓶颈不在医生手速，在患者动线的乘法——按「门诊：把动线画出来，瓶颈自己会说话 → 急诊：分级不是排序礼貌，是资源分配规则 → 住院与手术：平均住院日是按“等”字算出来的 → 护理单元：责任制的结构含义」走一遍本章判据",
-                  "chars": 917
+                  "chars": 934
                 }
               ]
             },
@@ -32720,14 +32720,14 @@
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/04-y4/outputs/prompt-04-y4.md",
                   "title": "药事管理管的是处方权的边界，不是药房的库存 · 提示词",
                   "description": null,
-                  "chars": 991
+                  "chars": 1012
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/04-y4/outputs/skill-y4.md",
                   "title": "药事管理管的是处方权的边界，不是药房的库存",
                   "description": "药事管理管的是处方权的边界，不是药房的库存——按「药事管理与药物治疗学委员会：价值在否决权 → 处方权：一项被授予、可被暂停的资格 → 中药这条链：饮片、煎药、院内制剂 → 医技：报告的价值在时限与可信度」走一遍本章判据",
-                  "chars": 875
+                  "chars": 892
                 }
               ]
             },
@@ -32740,14 +32740,14 @@
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/05-y5/outputs/prompt-05-y5.md",
                   "title": "质量指标可以修饰，质量成本修饰不了 · 提示词",
                   "description": null,
-                  "chars": 992
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/05-y5/outputs/skill-y5.md",
                   "title": "质量指标可以修饰，质量成本修饰不了",
                   "description": "质量指标可以修饰，质量成本修饰不了——按「三层结构：结果好不等于质量好 → 核心制度：制度是触发条件，不是条目 → 上报率悖论：低上报是坏信号 → 临床路径：变异不是失败，是信息」走一遍本章判据",
-                  "chars": 880
+                  "chars": 897
                 }
               ]
             },
@@ -32760,14 +32760,14 @@
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/06-y6/outputs/prompt-06-y6.md",
                   "title": "绩效方案按收入分配的那天，质量指标就成了成本 · 提示词",
                   "description": null,
-                  "chars": 955
+                  "chars": 976
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/06-y6/outputs/skill-y6.md",
                   "title": "绩效方案按收入分配的那天，质量指标就成了成本",
                   "description": "绩效方案按收入分配的那天，质量指标就成了成本——按「四个环节与三次分配 → 三种工具：各自度量什么 → 红线：三条不能碰的线 → 薪酬结构：固定与变动的比例是政策选择」走一遍本章判据",
-                  "chars": 838
+                  "chars": 855
                 }
               ]
             },
@@ -32780,14 +32780,14 @@
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/07-y7/outputs/prompt-07-y7.md",
                   "title": "设备的账不在买贵了，在用坏了没人认 · 提示词",
                   "description": null,
-                  "chars": 900
+                  "chars": 921
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/07-y7/outputs/skill-y7.md",
                   "title": "设备的账不在买贵了，在用坏了没人认",
                   "description": "设备的账不在买贵了，在用坏了没人认——按「六段生命周期，每一段都有一个失效点 → 效益分析：把“感觉有用”变成可核的数 → 建筑与流程：布局是最贵的制度 → 安全与后勤：外包不等于免责」走一遍本章判据",
-                  "chars": 788
+                  "chars": 805
                 }
               ]
             },
@@ -32800,14 +32800,14 @@
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/08-y8/outputs/prompt-08-y8.md",
                   "title": "风险管理的成败，在于第一个发现异常的人有没有权限喊停 · 提示词",
                   "description": null,
-                  "chars": 939
+                  "chars": 960
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/08-y8/outputs/skill-y8.md",
                   "title": "风险管理的成败，在于第一个发现异常的人有没有权限喊停",
                   "description": "风险管理的成败，在于第一个发现异常的人有没有权限喊停——按「战略：在规划约束下找差异 → 风险识别：从清单到矩阵 → 不良事件：从上报到学习 → 纠纷：预防的成本远低于应对」走一遍本章判据",
-                  "chars": 818
+                  "chars": 835
                 }
               ]
             },
@@ -32820,14 +32820,14 @@
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/09-y9/outputs/prompt-09-y9.md",
                   "title": "中医院的难题不是多挂一块牌子，是让两套疗效判据互相承认 · 提示词",
                   "description": null,
-                  "chars": 964
+                  "chars": 985
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/09-y9/outputs/skill-y9.md",
                   "title": "中医院的难题不是多挂一块牌子，是让两套疗效判据互相承认",
                   "description": "中医院的难题不是多挂一块牌子，是让两套疗效判据互相承认——按「文化的三层：口号停在哪一层 → 医德医风：把准则变成可核查的行为 → 科室设置的双轨：同一个病，两个科 → 优势病种：从“能治”到“可重复”」走一遍本章判据",
-                  "chars": 842
+                  "chars": 859
                 }
               ]
             },
@@ -32840,14 +32840,14 @@
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/10-y10/outputs/prompt-10-y10.md",
                   "title": "分级诊疗的堵点不在基层能力，在向上转诊的那张纸 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 979
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/10-y10/outputs/skill-y10.md",
                   "title": "分级诊疗的堵点不在基层能力，在向上转诊的那张纸",
                   "description": "分级诊疗的堵点不在基层能力，在向上转诊的那张纸——按「社区卫生服务：六位一体的实际含义 → 基层中医药：瓶颈在人和药，不在场地 → 转诊：把“愿意转”变成“转得动” → 医联体：紧密型的三个统一」走一遍本章判据",
-                  "chars": 839
+                  "chars": 857
                 }
               ]
             }
@@ -33204,14 +33204,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/01-e1/outputs/prompt-01-e1.md",
                   "title": "健康是目的，费用是代价：把两者混成一个数，账就永远算不清 · 提示词",
                   "description": null,
-                  "chars": 1043
+                  "chars": 1064
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/01-e1/outputs/skill-e1.md",
                   "title": "健康是目的，费用是代价：把两者混成一个数，账就永远算不清",
                   "description": "健康是目的，费用是代价：把两者混成一个数，账就永远算不清——按「健康是资本，但它的收益常常归别人 → 把「翻倍」拆成四股力 → 成本、效果、比较：三个判据缺一不可 → 增长不全是浪费，浪费也不都在增长里」走一遍本章判据",
-                  "chars": 916
+                  "chars": 933
                 },
                 {
                   "kind": "prompt",
@@ -33238,14 +33238,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/02-e2/outputs/prompt-02-e2.md",
                   "title": "医疗的需求是被供给方写出来的：「物多则贱」在这里失效 · 提示词",
                   "description": null,
-                  "chars": 1053
+                  "chars": 1074
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/02-e2/outputs/skill-e2.md",
                   "title": "医疗的需求是被供给方写出来的：「物多则贱」在这里失效",
                   "description": "医疗的需求是被供给方写出来的：「物多则贱」在这里失效——按「需求是派生的：要的不是胃镜，是「不再疼」 → 价格弹性为什么这么低：三重锁定 → 供给诱导需求：不是道德问题，是激励结构问题 → 供给的硬约束：床位、人、时间都不可储存」走一遍本章判据",
-                  "chars": 928
+                  "chars": 945
                 },
                 {
                   "kind": "prompt",
@@ -33272,14 +33272,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/03-e3/outputs/prompt-03-e3.md",
                   "title": "市场能给服务定价，但不能替社会决定谁先得到 · 提示词",
                   "description": null,
-                  "chars": 1125
+                  "chars": 1146
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/03-e3/outputs/skill-e3.md",
                   "title": "市场能给服务定价，但不能替社会决定谁先得到",
                   "description": "市场能给服务定价，但不能替社会决定谁先得到——按「市场失灵的三处：不是「偶尔出错」，是「定义域之外」 → 政府失灵的三种形态：价格、滞后、指标 → 第三条路：政府购买，而不是政府举办 → 医保作为第三方购买者：把个体议价换成集体议价」走一遍本章判据",
-                  "chars": 1005
+                  "chars": 1022
                 },
                 {
                   "kind": "prompt",
@@ -33306,14 +33306,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/04-e4/outputs/prompt-04-e4.md",
                   "title": "钱从哪里来，决定谁能用：筹资结构比筹资总量更能解释可及性 · 提示词",
                   "description": null,
-                  "chars": 1029
+                  "chars": 1050
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/04-e4/outputs/skill-e4.md",
                   "title": "钱从哪里来，决定谁能用：筹资结构比筹资总量更能解释可及性",
                   "description": "钱从哪里来，决定谁能用：筹资结构比筹资总量更能解释可及性——按「三种筹资渠道，三种累退性 → 口径不能相加，占比不能当绩效 → 风险池的数学：大数法则要真的有大数 → 把自付压下去，钱必须有出处」走一遍本章判据",
-                  "chars": 902
+                  "chars": 919
                 },
                 {
                   "kind": "prompt",
@@ -33340,14 +33340,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/05-e5/outputs/prompt-05-e5.md",
                   "title": "保险卖的是确定性，赔的是激励：逆选择与道德风险是一枚硬币的两面 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/05-e5/outputs/skill-e5.md",
                   "title": "保险卖的是确定性，赔的是激励：逆选择与道德风险是一枚硬币的两面",
                   "description": "保险卖的是确定性，赔的是激励：逆选择与道德风险是一枚硬币的两面——按「保险的本质：用风险溢价把方差换掉 → 逆选择：一条自我实现的螺旋 → 道德风险：两类主体，两套工具 → 保障边界：先保大病，还是先保小病」走一遍本章判据",
-                  "chars": 880
+                  "chars": 897
                 },
                 {
                   "kind": "prompt",
@@ -33374,14 +33374,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/06-e6/outputs/prompt-06-e6.md",
                   "title": "价格不是标价，是行为指令：换个支付方式，同一台手术会有两种做法 · 提示词",
                   "description": null,
-                  "chars": 963
+                  "chars": 984
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/06-e6/outputs/skill-e6.md",
                   "title": "价格不是标价，是行为指令：换个支付方式，同一台手术会有两种做法",
                   "description": "价格不是标价，是行为指令：换个支付方式，同一台手术会有两种做法——按「价格的双重身份：补偿成本，还是发出信号 → 成本核算：平均成本定价会把自己推上死亡螺旋 → 四种支付方式的激励对照 → 每种支付方式都在它压住的地方长出新的规避」走一遍本章判据",
-                  "chars": 833
+                  "chars": 850
                 },
                 {
                   "kind": "prompt",
@@ -33408,14 +33408,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/07-e7/outputs/prompt-07-e7.md",
                   "title": "「值不值」是一个比值加一个预算：成本效果再好，也可能买不起 · 提示词",
                   "description": null,
-                  "chars": 1032
+                  "chars": 1053
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/07-e7/outputs/skill-e7.md",
                   "title": "「值不值」是一个比值加一个预算：成本效果再好，也可能买不起",
                   "description": "「值不值」是一个比值加一个预算：成本效果再好，也可能买不起——按「四种方法：先分清分母是什么 → ICER 与阈值：一个比值，四个象限 → 预算影响：第二个问题，第二个答案 → 贴现与视角：两条最容易被忽略的技术线」走一遍本章判据",
-                  "chars": 904
+                  "chars": 921
                 },
                 {
                   "kind": "prompt",
@@ -33442,14 +33442,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/08-e8/outputs/prompt-08-e8.md",
                   "title": "控费的最后一步不是省钱，是把钱从低价值处搬到高价值处 · 提示词",
                   "description": null,
-                  "chars": 979
+                  "chars": 1000
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/08-e8/outputs/skill-e8.md",
                   "title": "控费的最后一步不是省钱，是把钱从低价值处搬到高价值处",
                   "description": "控费的最后一步不是省钱，是把钱从低价值处搬到高价值处——按「基金平衡的三个层次，别用一个数回答 → 控费工具箱：每一种都有效，每一种都有副作用 → 多层次保障：每一层只干一件事 → 中医的资源配置：支付标准决定技术选择」走一遍本章判据",
-                  "chars": 854
+                  "chars": 871
                 },
                 {
                   "kind": "prompt",
@@ -33484,14 +33484,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/01-i1/outputs/prompt-01-i1.md",
                   "title": "导论与数据资源：数据不是资产，被追责的数据才是 · 提示词",
                   "description": null,
-                  "chars": 871
+                  "chars": 866
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/01-i1/outputs/skill-i1.md",
                   "title": "导论与数据资源：数据不是资产，被追责的数据才是",
                   "description": "导论与数据资源：数据不是资产，被追责的数据才是——按「记录、摘要、知识：三层不能混着谈 → 四类资源，四种责任人 → 生命周期：每一站都有一种固定的坏法 → 质量六维：每一维都要有分母」走一遍本章判据",
-                  "chars": 748
+                  "chars": 743
                 }
               ]
             },
@@ -33504,14 +33504,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/02-i2/outputs/prompt-02-i2.md",
                   "title": "标准编码与法规伦理：编码错一位，统计算的是另一个病人 · 提示词",
                   "description": null,
-                  "chars": 960
+                  "chars": 948
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/02-i2/outputs/skill-i2.md",
                   "title": "标准编码与法规伦理：编码错一位，统计算的是另一个病人",
                   "description": "标准编码与法规伦理：编码错一位，统计算的是另一个病人——按「标准体系分四层，缺一层就落不了地 → 分类是有轴心的，轴心决定你数的是谁 → 编码质量：五种错法，三个可算的数 → 互操作：传得通不等于读得懂」走一遍本章判据",
-                  "chars": 834
+                  "chars": 822
                 }
               ]
             },
@@ -33524,14 +33524,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/03-i3/outputs/prompt-03-i3.md",
                   "title": "系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链 · 提示词",
                   "description": null,
-                  "chars": 1006
+                  "chars": 1058
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/03-i3/outputs/skill-i3.md",
                   "title": "系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链",
                   "description": "系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链——按「职责边界：每张表只有一个权威来源 → 集成：从点到点，到消息，到资源 → 电子病历：法律效力来自可归因，不来自扫描件 → 患者主索引：脏数据的总源头」走一遍本章判据",
-                  "chars": 874
+                  "chars": 926
                 }
               ]
             },
@@ -33544,14 +33544,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/04-i4/outputs/prompt-04-i4.md",
                   "title": "信息安全管理：权限不是一张表，是一条能被审计的证据链 · 提示词",
                   "description": null,
-                  "chars": 1023
+                  "chars": 1078
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/04-i4/outputs/skill-i4.md",
                   "title": "信息安全管理：权限不是一张表，是一条能被审计的证据链",
                   "description": "信息安全管理：权限不是一张表，是一条能被审计的证据链——按「风险管理的起点是承认残余 → 身份与权限：四个能被检查的判据 → 加密与脱敏：三种手段，三种失效方式 → 审计：日志的五个要素与一条链」走一遍本章判据",
-                  "chars": 897
+                  "chars": 952
                 }
               ]
             },
@@ -33564,14 +33564,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/prompt-05-i5.md",
                   "title": "技术与资源检索：检索能力决定你能看见多少证据 · 提示词",
                   "description": null,
-                  "chars": 907
+                  "chars": 959
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/outputs/skill-i5.md",
                   "title": "技术与资源检索：检索能力决定你能看见多少证据",
                   "description": "技术与资源检索：检索能力决定你能看见多少证据——按「检索式的四个变量 → 查全与查准：两个可以算的数 → 院内资源：先组织，再检索 → 技术选型：先划责任边界，再谈先进」走一遍本章判据",
-                  "chars": 785
+                  "chars": 837
                 }
               ]
             },
@@ -33584,14 +33584,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/prompt-06-i6.md",
                   "title": "统计分析与病案：首页是一张会被结算和评审同时读的表 · 提示词",
                   "description": null,
-                  "chars": 1000
+                  "chars": 1059
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/outputs/skill-i6.md",
                   "title": "统计分析与病案：首页是一张会被结算和评审同时读的表",
                   "description": "统计分析与病案：首页是一张会被结算和评审同时读的表——按「一张首页，三种读法 → 主要诊断：三条规则与三个反例 → DRG 入组：要素、失败类型与可查的证据 → 统计指标：分母定义决定结论」走一遍本章判据",
-                  "chars": 875
+                  "chars": 934
                 }
               ]
             },
@@ -33604,14 +33604,14 @@
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/prompt-07-i7.md",
                   "title": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 · 提示词",
                   "description": null,
-                  "chars": 1029
+                  "chars": 1062
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/outputs/skill-i7.md",
                   "title": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音",
                   "description": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音——按「项目输在立项，不在上线 → 需求规格：把形容词换成可执行的句子 → 采购与合同：五条必须写进去的条款 → CDS 的五个接入点」走一遍本章判据",
-                  "chars": 900
+                  "chars": 933
                 }
               ]
             },
@@ -33652,14 +33652,14 @@
                   "file": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/01-z111/outputs/prompt-01-z111.md",
                   "title": "医院信息系统的构成：系统不是模块清单，是记录的分布图 · 提示词",
                   "description": null,
-                  "chars": 963
+                  "chars": 939
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/01-z111/outputs/skill-z111.md",
                   "title": "医院信息系统的构成：系统不是模块清单，是记录的分布图",
                   "description": "医院信息系统的构成：系统不是模块清单，是记录的分布图——按「系统构成的第一张图，是记录的分布图 → 主索引、字典、时间：三个「谁说了算」必须先定 → 接口的成本在口径，不在联通 → 闭环与条码：判据是每个环节都有时间戳和人」走一遍本章判据",
-                  "chars": 839
+                  "chars": 815
                 }
               ]
             },
@@ -33712,14 +33712,14 @@
                   "file": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/04-z114/outputs/prompt-04-z114.md",
                   "title": "病案首页与主诊断：一个诊断选错，整组都错 · 提示词",
                   "description": null,
-                  "chars": 935
+                  "chars": 950
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/04-z114/outputs/skill-z114.md",
                   "title": "病案首页与主诊断：一个诊断选错，整组都错",
                   "description": "病案首页与主诊断：一个诊断选错，整组都错——按「首页是结构化摘要，不是病历的封面 → 主诊断：三条判据与五种选错 → 其他诊断、入院病情与合并症漏填 → 入组失败的四种典型」走一遍本章判据",
-                  "chars": 817
+                  "chars": 832
                 }
               ]
             },
@@ -41391,14 +41391,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/01-e1/outputs/prompt-01-e1.md",
                   "title": "健康是目的，费用是代价：把两者混成一个数，账就永远算不清 · 提示词",
                   "description": null,
-                  "chars": 1043
+                  "chars": 1064
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/01-e1/outputs/skill-e1.md",
                   "title": "健康是目的，费用是代价：把两者混成一个数，账就永远算不清",
                   "description": "健康是目的，费用是代价：把两者混成一个数，账就永远算不清——按「健康是资本，但它的收益常常归别人 → 把「翻倍」拆成四股力 → 成本、效果、比较：三个判据缺一不可 → 增长不全是浪费，浪费也不都在增长里」走一遍本章判据",
-                  "chars": 916
+                  "chars": 933
                 },
                 {
                   "kind": "prompt",
@@ -41425,14 +41425,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/02-e2/outputs/prompt-02-e2.md",
                   "title": "医疗的需求是被供给方写出来的：「物多则贱」在这里失效 · 提示词",
                   "description": null,
-                  "chars": 1053
+                  "chars": 1074
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/02-e2/outputs/skill-e2.md",
                   "title": "医疗的需求是被供给方写出来的：「物多则贱」在这里失效",
                   "description": "医疗的需求是被供给方写出来的：「物多则贱」在这里失效——按「需求是派生的：要的不是胃镜，是「不再疼」 → 价格弹性为什么这么低：三重锁定 → 供给诱导需求：不是道德问题，是激励结构问题 → 供给的硬约束：床位、人、时间都不可储存」走一遍本章判据",
-                  "chars": 928
+                  "chars": 945
                 },
                 {
                   "kind": "prompt",
@@ -41459,14 +41459,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/03-e3/outputs/prompt-03-e3.md",
                   "title": "市场能给服务定价，但不能替社会决定谁先得到 · 提示词",
                   "description": null,
-                  "chars": 1125
+                  "chars": 1146
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/03-e3/outputs/skill-e3.md",
                   "title": "市场能给服务定价，但不能替社会决定谁先得到",
                   "description": "市场能给服务定价，但不能替社会决定谁先得到——按「市场失灵的三处：不是「偶尔出错」，是「定义域之外」 → 政府失灵的三种形态：价格、滞后、指标 → 第三条路：政府购买，而不是政府举办 → 医保作为第三方购买者：把个体议价换成集体议价」走一遍本章判据",
-                  "chars": 1005
+                  "chars": 1022
                 },
                 {
                   "kind": "prompt",
@@ -41493,14 +41493,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/04-e4/outputs/prompt-04-e4.md",
                   "title": "钱从哪里来，决定谁能用：筹资结构比筹资总量更能解释可及性 · 提示词",
                   "description": null,
-                  "chars": 1029
+                  "chars": 1050
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/04-e4/outputs/skill-e4.md",
                   "title": "钱从哪里来，决定谁能用：筹资结构比筹资总量更能解释可及性",
                   "description": "钱从哪里来，决定谁能用：筹资结构比筹资总量更能解释可及性——按「三种筹资渠道，三种累退性 → 口径不能相加，占比不能当绩效 → 风险池的数学：大数法则要真的有大数 → 把自付压下去，钱必须有出处」走一遍本章判据",
-                  "chars": 902
+                  "chars": 919
                 },
                 {
                   "kind": "prompt",
@@ -41527,14 +41527,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/05-e5/outputs/prompt-05-e5.md",
                   "title": "保险卖的是确定性，赔的是激励：逆选择与道德风险是一枚硬币的两面 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/05-e5/outputs/skill-e5.md",
                   "title": "保险卖的是确定性，赔的是激励：逆选择与道德风险是一枚硬币的两面",
                   "description": "保险卖的是确定性，赔的是激励：逆选择与道德风险是一枚硬币的两面——按「保险的本质：用风险溢价把方差换掉 → 逆选择：一条自我实现的螺旋 → 道德风险：两类主体，两套工具 → 保障边界：先保大病，还是先保小病」走一遍本章判据",
-                  "chars": 880
+                  "chars": 897
                 },
                 {
                   "kind": "prompt",
@@ -41561,14 +41561,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/06-e6/outputs/prompt-06-e6.md",
                   "title": "价格不是标价，是行为指令：换个支付方式，同一台手术会有两种做法 · 提示词",
                   "description": null,
-                  "chars": 963
+                  "chars": 984
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/06-e6/outputs/skill-e6.md",
                   "title": "价格不是标价，是行为指令：换个支付方式，同一台手术会有两种做法",
                   "description": "价格不是标价，是行为指令：换个支付方式，同一台手术会有两种做法——按「价格的双重身份：补偿成本，还是发出信号 → 成本核算：平均成本定价会把自己推上死亡螺旋 → 四种支付方式的激励对照 → 每种支付方式都在它压住的地方长出新的规避」走一遍本章判据",
-                  "chars": 833
+                  "chars": 850
                 },
                 {
                   "kind": "prompt",
@@ -41595,14 +41595,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/07-e7/outputs/prompt-07-e7.md",
                   "title": "「值不值」是一个比值加一个预算：成本效果再好，也可能买不起 · 提示词",
                   "description": null,
-                  "chars": 1032
+                  "chars": 1053
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/07-e7/outputs/skill-e7.md",
                   "title": "「值不值」是一个比值加一个预算：成本效果再好，也可能买不起",
                   "description": "「值不值」是一个比值加一个预算：成本效果再好，也可能买不起——按「四种方法：先分清分母是什么 → ICER 与阈值：一个比值，四个象限 → 预算影响：第二个问题，第二个答案 → 贴现与视角：两条最容易被忽略的技术线」走一遍本章判据",
-                  "chars": 904
+                  "chars": 921
                 },
                 {
                   "kind": "prompt",
@@ -41629,14 +41629,14 @@
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/08-e8/outputs/prompt-08-e8.md",
                   "title": "控费的最后一步不是省钱，是把钱从低价值处搬到高价值处 · 提示词",
                   "description": null,
-                  "chars": 979
+                  "chars": 1000
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/08-e8/outputs/skill-e8.md",
                   "title": "控费的最后一步不是省钱，是把钱从低价值处搬到高价值处",
                   "description": "控费的最后一步不是省钱，是把钱从低价值处搬到高价值处——按「基金平衡的三个层次，别用一个数回答 → 控费工具箱：每一种都有效，每一种都有副作用 → 多层次保障：每一层只干一件事 → 中医的资源配置：支付标准决定技术选择」走一遍本章判据",
-                  "chars": 854
+                  "chars": 871
                 },
                 {
                   "kind": "prompt",
@@ -92485,7 +92485,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1029
+      "chars": 1035
     },
     {
       "dept": "管理系",
@@ -92500,7 +92500,7 @@
       "name": "juese-shujuleixing",
       "description": "数据类型定错了，后面每个数字都跟着错——按「统计在中医研究里只做四件事 → 四种尺度，四张不同的运算许可证 → 等级资料赋分：那段间距是从哪来的 → 四种类型错配，与它们各自的失效信号」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 932
+      "chars": 934
     },
     {
       "dept": "管理系",
@@ -92515,7 +92515,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 992
+      "chars": 1017
     },
     {
       "dept": "管理系",
@@ -92530,7 +92530,7 @@
       "name": "miaoshu-fenbu",
       "description": "只报一个均数不叫描述，得报一对——按「一个分布有三个特征，缺一项就被误读 → 先看表，再选指标 → 偏态分布该报什么：中位数与四分位数间距 → 离散的三种口径，各回答不同的问题」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 893
+      "chars": 914
     },
     {
       "dept": "管理系",
@@ -92545,7 +92545,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 927
+      "chars": 1071
     },
     {
       "dept": "管理系",
@@ -92560,7 +92560,7 @@
       "name": "gailv-chouyang",
       "description": "样本的「率」是一团会呼吸的数——按「概率不是「可能」，是可以算的摆动幅度 → 均数的抽样分布：中心极限定理的实用含义 → 置信区间不说的那件事 → 20 例的「率」为什么几乎不可比」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 830
+      "chars": 970
     },
     {
       "dept": "管理系",
@@ -92575,7 +92575,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1000
+      "chars": 985
     },
     {
       "dept": "管理系",
@@ -92590,7 +92590,7 @@
       "name": "jiashe-pzhi",
       "description": "p 值量的是「差得够不够稳」，不是「差得够不够大」——按「p 值的定义，一句话，但要读三遍 → 四个格子：α、β 与它们各自的代价 → α 不是「显著性水平」，是「你愿意承担的错误率」 → 「无显著差异」不等于「等效」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 890
+      "chars": 871
     },
     {
       "dept": "管理系",
@@ -92605,7 +92605,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1039
+      "chars": 1027
     },
     {
       "dept": "管理系",
@@ -92620,7 +92620,7 @@
       "name": "t-fangcha",
       "description": "比较的不是两堆数，是差值除以它自己的抖动——按「所有 t 检验都是同一个形状 → 配对设计：把个体差异从分母里扣掉 → 方差分析：一次比较三组，靠的是变异分解 → 两两比较：3 次比较就是 3 次机会」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 931
+      "chars": 915
     },
     {
       "dept": "管理系",
@@ -92635,7 +92635,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 938
+      "chars": 965
     },
     {
       "dept": "管理系",
@@ -92650,7 +92650,7 @@
       "name": "kaifang-liebiao",
       "description": "率的分母，比率的分子更容易骗人——按「三种「比例」，三种分母 → 卡方检验检验的是「独立」，不是「有效」 → 三个效应口径，各有各的失效区 → 小格子、Yates 与配对表」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 841
+      "chars": 864
     },
     {
       "dept": "管理系",
@@ -92665,7 +92665,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1059
+      "chars": 1112
     },
     {
       "dept": "管理系",
@@ -92680,7 +92680,7 @@
       "name": "xiangguan-huigui",
       "description": "相关系数是斜率被两个标准差除过一遍——按「r 的构造，决定了它的三种脾气 → r² 与斜率：两个数回答两个问题 → 相关不蕴含因果：三种替代解释 → 回归到均值：为什么「极端组」的第二次测量总在回归」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 961
+      "chars": 1010
     },
     {
       "dept": "管理系",
@@ -92695,7 +92695,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 915
+      "chars": 909
     },
     {
       "dept": "管理系",
@@ -92710,7 +92710,7 @@
       "name": "logistic-shengcun",
       "description": "时间一进模型，删失就不能当成缺失——按「logistic 回归：先把概率搬到一条无界的尺上 → logistic 的三条硬边界 → 生存分析：删失携带信息，缺失不携带 → 两条曲线分得开，检验未必同意」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 819
+      "chars": 809
     },
     {
       "dept": "管理系",
@@ -92725,7 +92725,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 935
+      "chars": 940
     },
     {
       "dept": "管理系",
@@ -92740,7 +92740,7 @@
       "name": "duochong-jiaoyan",
       "description": "做了 20 个指标，「总有一个显著」是算术，不是运气——按「多重性从哪来：比较次数，不是样本量 → 两种错误率：FWER 与 FDR → 三种实现：Bonferroni、Holm、BH → 校正救不了的四件事」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 830
+      "chars": 831
     },
     {
       "dept": "管理系",
@@ -92755,7 +92755,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 961
+      "chars": 973
     },
     {
       "dept": "管理系",
@@ -92770,7 +92770,7 @@
       "name": "baogao-kefuxian",
       "description": "报告的价值，在于别人能照着重算一遍——按「样本量：四个输入，一个算式，一处上调 → 一份报告该有的九件事 → 可复现的最小集：五件物件 → 图表：三个最常见的失真点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 861
+      "chars": 869
     },
     {
       "dept": "管理系",
@@ -93280,7 +93280,7 @@
       "name": "w1",
       "description": "谁都能管，等于谁都不管：卫生管理体制的责任链——按「三张名单对不上 → 举办者与监管者坐在同一张桌子旁 → 条与块：看得见的管不着，管得着的看不见 → 钱、权、事：共同事权的算术」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 913
+      "chars": 909
     },
     {
       "dept": "管理系",
@@ -93295,7 +93295,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1088
+      "chars": 1135
     },
     {
       "dept": "管理系",
@@ -93310,7 +93310,7 @@
       "name": "w2",
       "description": "规划不能只写在纸上：资源配置是按规则分，不是按需要给——按「政策落地时被改写了三次 → 需要量、需求、利用：三种算法三个数 → 床位是最容易被当成政绩的指标 → 人的配置是乘法，不是加法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 966
+      "chars": 1009
     },
     {
       "dept": "管理系",
@@ -93325,7 +93325,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1019
+      "chars": 1032
     },
     {
       "dept": "管理系",
@@ -93340,7 +93340,7 @@
       "name": "w3",
       "description": "分级诊疗不是把病人往下推，是让下面接得住——按「三级网的原始设计与它的失效 → 转诊的不对称：上转容易，下转难 → 医联体的三种紧密程度 → 签约服务：签而不约」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 903
+      "chars": 912
     },
     {
       "dept": "管理系",
@@ -93355,7 +93355,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 948
+      "chars": 939
     },
     {
       "dept": "管理系",
@@ -93370,7 +93370,7 @@
       "name": "w4",
       "description": "公共卫生买的是项目，健康要的是结果——按「项目制购买的逻辑与它的边界 → 健康档案为什么成了死档 → 疾控与医院之间那堵墙 → 应急：平时看不见，用时来不及」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 835
+      "chars": 822
     },
     {
       "dept": "管理系",
@@ -93385,7 +93385,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 975
+      "chars": 942
     },
     {
       "dept": "管理系",
@@ -93400,7 +93400,7 @@
       "name": "w5",
       "description": "卫生人力不是缺人，是缺在错的地方——按「三种缺口，三种药方 → 培养管道有多长，漏在哪儿 → 职称把医生逼成论文作者 → 薪酬的来源决定行为」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 863
+      "chars": 826
     },
     {
       "dept": "管理系",
@@ -93415,7 +93415,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 899
+      "chars": 986
     },
     {
       "dept": "管理系",
@@ -93430,7 +93430,7 @@
       "name": "w6",
       "description": "支付方式是一根杠杆，撬动的是医生的手——按「钱从三个口袋来，第四只口袋定行为 → 按项目付费：多做一项，多收一份 → 总额与病种：控费如何变成挑病人 → 集采降价的账要算到质量上」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 785
+      "chars": 868
     },
     {
       "dept": "管理系",
@@ -93445,7 +93445,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 916
+      "chars": 920
     },
     {
       "dept": "管理系",
@@ -93475,7 +93475,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 925
+      "chars": 932
     },
     {
       "dept": "管理系",
@@ -93490,7 +93490,7 @@
       "name": "w8",
       "description": "并重写在方针里，落在编制与支付上——按「专门机构与统筹部门：并重的组织学 → 三种筹资模式，三种治理难题 → 比较的口径：同一个指标能得出相反结论 → 制度移植的四道坎」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 813
+      "chars": 816
     },
     {
       "dept": "管理系",
@@ -93685,7 +93685,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 994
+      "chars": 1015
     },
     {
       "dept": "管理系",
@@ -93700,7 +93700,7 @@
       "name": "y1",
       "description": "医院管理的第一道分界，是住院能力而不是招牌——按「医院之所以是医院：一条 24 小时不断开的责任线 → 公益性与经济性：两条同时生效的硬约束 → 四个职能在医院里的变形 → 为什么单科室的漂亮数据会合成一个难看的医院」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 878
+      "chars": 895
     },
     {
       "dept": "管理系",
@@ -93715,7 +93715,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 996
+      "chars": 1017
     },
     {
       "dept": "管理系",
@@ -93730,7 +93730,7 @@
       "name": "y2",
       "description": "组织图画的不是权力，是签字与担责的错位——按「四种结构，只有一种矛盾是你能承受的 → 双头指挥：护理垂直管理与科室属地管理 → 决策、执行、监督：三条线不能合成一条 → 人力：编制、岗位与配置的三本账」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 882
+      "chars": 899
     },
     {
       "dept": "管理系",
@@ -93745,7 +93745,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1032
+      "chars": 1053
     },
     {
       "dept": "管理系",
@@ -93760,7 +93760,7 @@
       "name": "y3",
       "description": "门诊的瓶颈不在医生手速，在患者动线的乘法——按「门诊：把动线画出来，瓶颈自己会说话 → 急诊：分级不是排序礼貌，是资源分配规则 → 住院与手术：平均住院日是按“等”字算出来的 → 护理单元：责任制的结构含义」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 917
+      "chars": 934
     },
     {
       "dept": "管理系",
@@ -93775,7 +93775,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 991
+      "chars": 1012
     },
     {
       "dept": "管理系",
@@ -93790,7 +93790,7 @@
       "name": "y4",
       "description": "药事管理管的是处方权的边界，不是药房的库存——按「药事管理与药物治疗学委员会：价值在否决权 → 处方权：一项被授予、可被暂停的资格 → 中药这条链：饮片、煎药、院内制剂 → 医技：报告的价值在时限与可信度」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 875
+      "chars": 892
     },
     {
       "dept": "管理系",
@@ -93805,7 +93805,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 992
+      "chars": 1013
     },
     {
       "dept": "管理系",
@@ -93820,7 +93820,7 @@
       "name": "y5",
       "description": "质量指标可以修饰，质量成本修饰不了——按「三层结构：结果好不等于质量好 → 核心制度：制度是触发条件，不是条目 → 上报率悖论：低上报是坏信号 → 临床路径：变异不是失败，是信息」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 880
+      "chars": 897
     },
     {
       "dept": "管理系",
@@ -93835,7 +93835,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 955
+      "chars": 976
     },
     {
       "dept": "管理系",
@@ -93850,7 +93850,7 @@
       "name": "y6",
       "description": "绩效方案按收入分配的那天，质量指标就成了成本——按「四个环节与三次分配 → 三种工具：各自度量什么 → 红线：三条不能碰的线 → 薪酬结构：固定与变动的比例是政策选择」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 838
+      "chars": 855
     },
     {
       "dept": "管理系",
@@ -93865,7 +93865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 900
+      "chars": 921
     },
     {
       "dept": "管理系",
@@ -93880,7 +93880,7 @@
       "name": "y7",
       "description": "设备的账不在买贵了，在用坏了没人认——按「六段生命周期，每一段都有一个失效点 → 效益分析：把“感觉有用”变成可核的数 → 建筑与流程：布局是最贵的制度 → 安全与后勤：外包不等于免责」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 788
+      "chars": 805
     },
     {
       "dept": "管理系",
@@ -93895,7 +93895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 939
+      "chars": 960
     },
     {
       "dept": "管理系",
@@ -93910,7 +93910,7 @@
       "name": "y8",
       "description": "风险管理的成败，在于第一个发现异常的人有没有权限喊停——按「战略：在规划约束下找差异 → 风险识别：从清单到矩阵 → 不良事件：从上报到学习 → 纠纷：预防的成本远低于应对」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 818
+      "chars": 835
     },
     {
       "dept": "管理系",
@@ -93925,7 +93925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 964
+      "chars": 985
     },
     {
       "dept": "管理系",
@@ -93940,7 +93940,7 @@
       "name": "y9",
       "description": "中医院的难题不是多挂一块牌子，是让两套疗效判据互相承认——按「文化的三层：口号停在哪一层 → 医德医风：把准则变成可核查的行为 → 科室设置的双轨：同一个病，两个科 → 优势病种：从“能治”到“可重复”」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 842
+      "chars": 859
     },
     {
       "dept": "管理系",
@@ -93955,7 +93955,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 957
+      "chars": 979
     },
     {
       "dept": "管理系",
@@ -93970,7 +93970,7 @@
       "name": "y10",
       "description": "分级诊疗的堵点不在基层能力，在向上转诊的那张纸——按「社区卫生服务：六位一体的实际含义 → 基层中医药：瓶颈在人和药，不在场地 → 转诊：把“愿意转”变成“转得动” → 医联体：紧密型的三个统一」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 839
+      "chars": 857
     },
     {
       "dept": "管理系",
@@ -94465,7 +94465,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1043
+      "chars": 1064
     },
     {
       "dept": "管理系",
@@ -94480,7 +94480,7 @@
       "name": "e1",
       "description": "健康是目的，费用是代价：把两者混成一个数，账就永远算不清——按「健康是资本，但它的收益常常归别人 → 把「翻倍」拆成四股力 → 成本、效果、比较：三个判据缺一不可 → 增长不全是浪费，浪费也不都在增长里」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 916
+      "chars": 933
     },
     {
       "dept": "管理系",
@@ -94495,7 +94495,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1053
+      "chars": 1074
     },
     {
       "dept": "管理系",
@@ -94510,7 +94510,7 @@
       "name": "e2",
       "description": "医疗的需求是被供给方写出来的：「物多则贱」在这里失效——按「需求是派生的：要的不是胃镜，是「不再疼」 → 价格弹性为什么这么低：三重锁定 → 供给诱导需求：不是道德问题，是激励结构问题 → 供给的硬约束：床位、人、时间都不可储存」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 928
+      "chars": 945
     },
     {
       "dept": "管理系",
@@ -94525,7 +94525,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1125
+      "chars": 1146
     },
     {
       "dept": "管理系",
@@ -94540,7 +94540,7 @@
       "name": "e3",
       "description": "市场能给服务定价，但不能替社会决定谁先得到——按「市场失灵的三处：不是「偶尔出错」，是「定义域之外」 → 政府失灵的三种形态：价格、滞后、指标 → 第三条路：政府购买，而不是政府举办 → 医保作为第三方购买者：把个体议价换成集体议价」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1005
+      "chars": 1022
     },
     {
       "dept": "管理系",
@@ -94555,7 +94555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1029
+      "chars": 1050
     },
     {
       "dept": "管理系",
@@ -94570,7 +94570,7 @@
       "name": "e4",
       "description": "钱从哪里来，决定谁能用：筹资结构比筹资总量更能解释可及性——按「三种筹资渠道，三种累退性 → 口径不能相加，占比不能当绩效 → 风险池的数学：大数法则要真的有大数 → 把自付压下去，钱必须有出处」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 902
+      "chars": 919
     },
     {
       "dept": "管理系",
@@ -94585,7 +94585,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1010
+      "chars": 1031
     },
     {
       "dept": "管理系",
@@ -94600,7 +94600,7 @@
       "name": "e5",
       "description": "保险卖的是确定性，赔的是激励：逆选择与道德风险是一枚硬币的两面——按「保险的本质：用风险溢价把方差换掉 → 逆选择：一条自我实现的螺旋 → 道德风险：两类主体，两套工具 → 保障边界：先保大病，还是先保小病」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 880
+      "chars": 897
     },
     {
       "dept": "管理系",
@@ -94615,7 +94615,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 963
+      "chars": 984
     },
     {
       "dept": "管理系",
@@ -94630,7 +94630,7 @@
       "name": "e6",
       "description": "价格不是标价，是行为指令：换个支付方式，同一台手术会有两种做法——按「价格的双重身份：补偿成本，还是发出信号 → 成本核算：平均成本定价会把自己推上死亡螺旋 → 四种支付方式的激励对照 → 每种支付方式都在它压住的地方长出新的规避」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 833
+      "chars": 850
     },
     {
       "dept": "管理系",
@@ -94645,7 +94645,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1032
+      "chars": 1053
     },
     {
       "dept": "管理系",
@@ -94660,7 +94660,7 @@
       "name": "e7",
       "description": "「值不值」是一个比值加一个预算：成本效果再好，也可能买不起——按「四种方法：先分清分母是什么 → ICER 与阈值：一个比值，四个象限 → 预算影响：第二个问题，第二个答案 → 贴现与视角：两条最容易被忽略的技术线」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 904
+      "chars": 921
     },
     {
       "dept": "管理系",
@@ -94675,7 +94675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 979
+      "chars": 1000
     },
     {
       "dept": "管理系",
@@ -94690,7 +94690,7 @@
       "name": "e8",
       "description": "控费的最后一步不是省钱，是把钱从低价值处搬到高价值处——按「基金平衡的三个层次，别用一个数回答 → 控费工具箱：每一种都有效，每一种都有副作用 → 多层次保障：每一层只干一件事 → 中医的资源配置：支付标准决定技术选择」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 854
+      "chars": 871
     },
     {
       "dept": "管理系",
@@ -94705,7 +94705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 871
+      "chars": 866
     },
     {
       "dept": "管理系",
@@ -94720,7 +94720,7 @@
       "name": "i1",
       "description": "导论与数据资源：数据不是资产，被追责的数据才是——按「记录、摘要、知识：三层不能混着谈 → 四类资源，四种责任人 → 生命周期：每一站都有一种固定的坏法 → 质量六维：每一维都要有分母」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 748
+      "chars": 743
     },
     {
       "dept": "管理系",
@@ -94735,7 +94735,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 960
+      "chars": 948
     },
     {
       "dept": "管理系",
@@ -94750,7 +94750,7 @@
       "name": "i2",
       "description": "标准编码与法规伦理：编码错一位，统计算的是另一个病人——按「标准体系分四层，缺一层就落不了地 → 分类是有轴心的，轴心决定你数的是谁 → 编码质量：五种错法，三个可算的数 → 互操作：传得通不等于读得懂」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 834
+      "chars": 822
     },
     {
       "dept": "管理系",
@@ -94765,7 +94765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1006
+      "chars": 1058
     },
     {
       "dept": "管理系",
@@ -94780,7 +94780,7 @@
       "name": "i3",
       "description": "系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链——按「职责边界：每张表只有一个权威来源 → 集成：从点到点，到消息，到资源 → 电子病历：法律效力来自可归因，不来自扫描件 → 患者主索引：脏数据的总源头」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 874
+      "chars": 926
     },
     {
       "dept": "管理系",
@@ -94795,7 +94795,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1023
+      "chars": 1078
     },
     {
       "dept": "管理系",
@@ -94810,7 +94810,7 @@
       "name": "i4",
       "description": "信息安全管理：权限不是一张表，是一条能被审计的证据链——按「风险管理的起点是承认残余 → 身份与权限：四个能被检查的判据 → 加密与脱敏：三种手段，三种失效方式 → 审计：日志的五个要素与一条链」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 897
+      "chars": 952
     },
     {
       "dept": "管理系",
@@ -94825,7 +94825,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 907
+      "chars": 959
     },
     {
       "dept": "管理系",
@@ -94840,7 +94840,7 @@
       "name": "i5",
       "description": "技术与资源检索：检索能力决定你能看见多少证据——按「检索式的四个变量 → 查全与查准：两个可以算的数 → 院内资源：先组织，再检索 → 技术选型：先划责任边界，再谈先进」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 785
+      "chars": 837
     },
     {
       "dept": "管理系",
@@ -94855,7 +94855,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1000
+      "chars": 1059
     },
     {
       "dept": "管理系",
@@ -94870,7 +94870,7 @@
       "name": "i6",
       "description": "统计分析与病案：首页是一张会被结算和评审同时读的表——按「一张首页，三种读法 → 主要诊断：三条规则与三个反例 → DRG 入组：要素、失败类型与可查的证据 → 统计指标：分母定义决定结论」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 875
+      "chars": 934
     },
     {
       "dept": "管理系",
@@ -94885,7 +94885,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1029
+      "chars": 1062
     },
     {
       "dept": "管理系",
@@ -94900,7 +94900,7 @@
       "name": "i7",
       "description": "项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音——按「项目输在立项，不在上线 → 需求规格：把形容词换成可执行的句子 → 采购与合同：五条必须写进去的条款 → CDS 的五个接入点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 900
+      "chars": 933
     },
     {
       "dept": "管理系",
@@ -94945,7 +94945,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 963
+      "chars": 939
     },
     {
       "dept": "管理系",
@@ -94960,7 +94960,7 @@
       "name": "z111",
       "description": "医院信息系统的构成：系统不是模块清单，是记录的分布图——按「系统构成的第一张图，是记录的分布图 → 主索引、字典、时间：三个「谁说了算」必须先定 → 接口的成本在口径，不在联通 → 闭环与条码：判据是每个环节都有时间戳和人」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 839
+      "chars": 815
     },
     {
       "dept": "管理系",
@@ -95035,7 +95035,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 935
+      "chars": 950
     },
     {
       "dept": "管理系",
@@ -95050,7 +95050,7 @@
       "name": "z114",
       "description": "病案首页与主诊断：一个诊断选错，整组都错——按「首页是结构化摘要，不是病历的封面 → 主诊断：三条判据与五种选错 → 其他诊断、入院病情与合并症漏填 → 入组失败的四种典型」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 817
+      "chars": 832
     },
     {
       "dept": "管理系",

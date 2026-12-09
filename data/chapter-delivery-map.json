@@ -61612,7 +61612,7 @@
       "n": 1,
       "slug": "juese-shujuleixing",
       "title": "第 1 章 · 数据类型定错了，后面每个数字都跟着错",
-      "hanzi": 2958,
+      "hanzi": 6809,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/01-yixue-tongjixue/chapters/01-juese-shujuleixing/code/main.js",
@@ -61661,7 +61661,7 @@
       "n": 2,
       "slug": "miaoshu-fenbu",
       "title": "第 2 章 · 只报一个均数不叫描述，得报一对",
-      "hanzi": 2732,
+      "hanzi": 6730,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/01-yixue-tongjixue/chapters/02-miaoshu-fenbu/code/main.js",
@@ -61710,7 +61710,7 @@
       "n": 3,
       "slug": "gailv-chouyang",
       "title": "第 3 章 · 样本的「率」是一团会呼吸的数",
-      "hanzi": 2752,
+      "hanzi": 6763,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/01-yixue-tongjixue/chapters/03-gailv-chouyang/code/main.js",
@@ -61759,7 +61759,7 @@
       "n": 4,
       "slug": "jiashe-pzhi",
       "title": "第 4 章 · p 值量的是「差得够不够稳」，不是「差得够不够大」",
-      "hanzi": 2863,
+      "hanzi": 7112,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/01-yixue-tongjixue/chapters/04-jiashe-pzhi/code/main.js",
@@ -61772,7 +61772,7 @@
           "gate": "node --test departments/06-guanli/01-yixue-tongjixue/chapters/04-jiashe-pzhi/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 12,
+          "sharedTerms": 14,
           "sharedNumbers": 21,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -61808,7 +61808,7 @@
       "n": 5,
       "slug": "t-fangcha",
       "title": "第 5 章 · 比较的不是两堆数，是差值除以它自己的抖动",
-      "hanzi": 2725,
+      "hanzi": 6750,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/01-yixue-tongjixue/chapters/05-t-fangcha/code/main.js",
@@ -61821,7 +61821,7 @@
           "gate": "node --test departments/06-guanli/01-yixue-tongjixue/chapters/05-t-fangcha/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 10,
+          "sharedTerms": 12,
           "sharedNumbers": 17,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -61857,7 +61857,7 @@
       "n": 6,
       "slug": "kaifang-liebiao",
       "title": "第 6 章 · 率的分母，比率的分子更容易骗人",
-      "hanzi": 2813,
+      "hanzi": 6655,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/01-yixue-tongjixue/chapters/06-kaifang-liebiao/code/main.js",
@@ -61871,7 +61871,7 @@
         },
         "testText": {
           "sharedTerms": 9,
-          "sharedNumbers": 20,
+          "sharedNumbers": 21,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -61906,7 +61906,7 @@
       "n": 7,
       "slug": "xiangguan-huigui",
       "title": "第 7 章 · 相关系数是斜率被两个标准差除过一遍",
-      "hanzi": 2796,
+      "hanzi": 6776,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/01-yixue-tongjixue/chapters/07-xiangguan-huigui/code/main.js",
@@ -61955,7 +61955,7 @@
       "n": 8,
       "slug": "logistic-shengcun",
       "title": "第 8 章 · 时间一进模型，删失就不能当成缺失",
-      "hanzi": 2668,
+      "hanzi": 6937,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/01-yixue-tongjixue/chapters/08-logistic-shengcun/code/main.js",
@@ -62004,7 +62004,7 @@
       "n": 9,
       "slug": "duochong-jiaoyan",
       "title": "第 9 章 · 做了 20 个指标，「总有一个显著」是算术，不是运气",
-      "hanzi": 2723,
+      "hanzi": 7004,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/01-yixue-tongjixue/chapters/09-duochong-jiaoyan/code/main.js",
@@ -62053,7 +62053,7 @@
       "n": 10,
       "slug": "baogao-kefuxian",
       "title": "第 10 章 · 报告的价值，在于别人能照着重算一遍",
-      "hanzi": 2885,
+      "hanzi": 6814,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/01-yixue-tongjixue/chapters/10-baogao-kefuxian/code/main.js",
@@ -62886,7 +62886,7 @@
       "n": 1,
       "slug": "w1",
       "title": "第 1 章 · 谁都能管，等于谁都不管：卫生管理体制的责任链",
-      "hanzi": 3372,
+      "hanzi": 6925,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/01-w1/code/main.js",
@@ -62935,7 +62935,7 @@
       "n": 2,
       "slug": "w2",
       "title": "第 2 章 · 规划不能只写在纸上：资源配置是按规则分，不是按需要给",
-      "hanzi": 3111,
+      "hanzi": 6565,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/02-w2/code/main.js",
@@ -62984,7 +62984,7 @@
       "n": 3,
       "slug": "w3",
       "title": "第 3 章 · 分级诊疗不是把病人往下推，是让下面接得住",
-      "hanzi": 3110,
+      "hanzi": 6611,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/03-w3/code/main.js",
@@ -63033,7 +63033,7 @@
       "n": 4,
       "slug": "w4",
       "title": "第 4 章 · 公共卫生买的是项目，健康要的是结果",
-      "hanzi": 3010,
+      "hanzi": 6546,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/04-w4/code/main.js",
@@ -63046,7 +63046,7 @@
           "gate": "node --test departments/06-guanli/04-weisheng-shiye-guanli/chapters/04-w4/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 55,
+          "sharedTerms": 56,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -63082,7 +63082,7 @@
       "n": 5,
       "slug": "w5",
       "title": "第 5 章 · 卫生人力不是缺人，是缺在错的地方",
-      "hanzi": 2883,
+      "hanzi": 6555,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/05-w5/code/main.js",
@@ -63131,7 +63131,7 @@
       "n": 6,
       "slug": "w6",
       "title": "第 6 章 · 支付方式是一根杠杆，撬动的是医生的手",
-      "hanzi": 3068,
+      "hanzi": 6621,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/06-w6/code/main.js",
@@ -63180,7 +63180,7 @@
       "n": 7,
       "slug": "w7",
       "title": "第 7 章 · 指标测的是能被记录的东西，不是要紧的东西",
-      "hanzi": 2817,
+      "hanzi": 6554,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/07-w7/code/main.js",
@@ -63229,7 +63229,7 @@
       "n": 8,
       "slug": "w8",
       "title": "第 8 章 · 并重写在方针里，落在编制与支付上",
-      "hanzi": 3259,
+      "hanzi": 6538,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/04-weisheng-shiye-guanli/chapters/08-w8/code/main.js",
@@ -63572,7 +63572,7 @@
       "n": 1,
       "slug": "y1",
       "title": "第 1 章 · 医院管理的第一道分界，是住院能力而不是招牌",
-      "hanzi": 2890,
+      "hanzi": 6931,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/01-y1/code/main.js",
@@ -63585,7 +63585,7 @@
           "gate": "node --test departments/06-guanli/06-yiyuan-guanli-xue/chapters/01-y1/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 47,
+          "sharedTerms": 48,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -63621,7 +63621,7 @@
       "n": 2,
       "slug": "y2",
       "title": "第 2 章 · 组织图画的不是权力，是签字与担责的错位",
-      "hanzi": 2978,
+      "hanzi": 7762,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/02-y2/code/main.js",
@@ -63634,7 +63634,7 @@
           "gate": "node --test departments/06-guanli/06-yiyuan-guanli-xue/chapters/02-y2/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 79,
+          "sharedTerms": 80,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -63670,7 +63670,7 @@
       "n": 3,
       "slug": "y3",
       "title": "第 3 章 · 门诊的瓶颈不在医生手速，在患者动线的乘法",
-      "hanzi": 3041,
+      "hanzi": 7480,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/03-y3/code/main.js",
@@ -63719,7 +63719,7 @@
       "n": 4,
       "slug": "y4",
       "title": "第 4 章 · 药事管理管的是处方权的边界，不是药房的库存",
-      "hanzi": 3044,
+      "hanzi": 6872,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/04-y4/code/main.js",
@@ -63732,7 +63732,7 @@
           "gate": "node --test departments/06-guanli/06-yiyuan-guanli-xue/chapters/04-y4/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 77,
+          "sharedTerms": 79,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -63768,7 +63768,7 @@
       "n": 5,
       "slug": "y5",
       "title": "第 5 章 · 质量指标可以修饰，质量成本修饰不了",
-      "hanzi": 2826,
+      "hanzi": 6862,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/05-y5/code/main.js",
@@ -63817,7 +63817,7 @@
       "n": 6,
       "slug": "y6",
       "title": "第 6 章 · 绩效方案按收入分配的那天，质量指标就成了成本",
-      "hanzi": 2851,
+      "hanzi": 7315,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/06-y6/code/main.js",
@@ -63830,7 +63830,7 @@
           "gate": "node --test departments/06-guanli/06-yiyuan-guanli-xue/chapters/06-y6/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 59,
+          "sharedTerms": 60,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -63866,7 +63866,7 @@
       "n": 7,
       "slug": "y7",
       "title": "第 7 章 · 设备的账不在买贵了，在用坏了没人认",
-      "hanzi": 2888,
+      "hanzi": 7439,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/07-y7/code/main.js",
@@ -63915,7 +63915,7 @@
       "n": 8,
       "slug": "y8",
       "title": "第 8 章 · 风险管理的成败，在于第一个发现异常的人有没有权限喊停",
-      "hanzi": 2897,
+      "hanzi": 6742,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/08-y8/code/main.js",
@@ -63964,7 +63964,7 @@
       "n": 9,
       "slug": "y9",
       "title": "第 9 章 · 中医院的难题不是多挂一块牌子，是让两套疗效判据互相承认",
-      "hanzi": 3135,
+      "hanzi": 7199,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/09-y9/code/main.js",
@@ -63977,7 +63977,7 @@
           "gate": "node --test departments/06-guanli/06-yiyuan-guanli-xue/chapters/09-y9/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 65,
+          "sharedTerms": 67,
           "sharedNumbers": 2,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -64013,7 +64013,7 @@
       "n": 10,
       "slug": "y10",
       "title": "第 10 章 · 分级诊疗的堵点不在基层能力，在向上转诊的那张纸",
-      "hanzi": 3164,
+      "hanzi": 7461,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/06-yiyuan-guanli-xue/chapters/10-y10/code/main.js",
@@ -64846,7 +64846,7 @@
       "n": 1,
       "slug": "e1",
       "title": "第 1 章 · 健康是目的，费用是代价：把两者混成一个数，账就永远算不清",
-      "hanzi": 2767,
+      "hanzi": 6804,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/01-e1/code/main.js",
@@ -64895,7 +64895,7 @@
       "n": 2,
       "slug": "e2",
       "title": "第 2 章 · 医疗的需求是被供给方写出来的：「物多则贱」在这里失效",
-      "hanzi": 2771,
+      "hanzi": 6789,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/02-e2/code/main.js",
@@ -64944,7 +64944,7 @@
       "n": 3,
       "slug": "e3",
       "title": "第 3 章 · 市场能给服务定价，但不能替社会决定谁先得到",
-      "hanzi": 2788,
+      "hanzi": 6772,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/03-e3/code/main.js",
@@ -64993,7 +64993,7 @@
       "n": 4,
       "slug": "e4",
       "title": "第 4 章 · 钱从哪里来，决定谁能用：筹资结构比筹资总量更能解释可及性",
-      "hanzi": 2910,
+      "hanzi": 6754,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/04-e4/code/main.js",
@@ -65042,7 +65042,7 @@
       "n": 5,
       "slug": "e5",
       "title": "第 5 章 · 保险卖的是确定性，赔的是激励：逆选择与道德风险是一枚硬币的两面",
-      "hanzi": 2781,
+      "hanzi": 6768,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/05-e5/code/main.js",
@@ -65091,7 +65091,7 @@
       "n": 6,
       "slug": "e6",
       "title": "第 6 章 · 价格不是标价，是行为指令：换个支付方式，同一台手术会有两种做法",
-      "hanzi": 3148,
+      "hanzi": 6778,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/06-e6/code/main.js",
@@ -65140,7 +65140,7 @@
       "n": 7,
       "slug": "e7",
       "title": "第 7 章 · 「值不值」是一个比值加一个预算：成本效果再好，也可能买不起",
-      "hanzi": 2809,
+      "hanzi": 6759,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/07-e7/code/main.js",
@@ -65189,7 +65189,7 @@
       "n": 8,
       "slug": "e8",
       "title": "第 8 章 · 控费的最后一步不是省钱，是把钱从低价值处搬到高价值处",
-      "hanzi": 3079,
+      "hanzi": 6755,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/09-yiliao-baoxian-jingji/chapters/08-e8/code/main.js",
@@ -65238,7 +65238,7 @@
       "n": 1,
       "slug": "i1",
       "title": "第 1 章 · 导论与数据资源：数据不是资产，被追责的数据才是",
-      "hanzi": 2831,
+      "hanzi": 6804,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/01-i1/code/main.js",
@@ -65287,7 +65287,7 @@
       "n": 2,
       "slug": "i2",
       "title": "第 2 章 · 标准编码与法规伦理：编码错一位，统计算的是另一个病人",
-      "hanzi": 3172,
+      "hanzi": 6814,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/02-i2/code/main.js",
@@ -65336,7 +65336,7 @@
       "n": 3,
       "slug": "i3",
       "title": "第 3 章 · 系统与电子病历：HIS、EMR、LIS 不是三套软件，是三条责任链",
-      "hanzi": 2908,
+      "hanzi": 6717,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/03-i3/code/main.js",
@@ -65385,7 +65385,7 @@
       "n": 4,
       "slug": "i4",
       "title": "第 4 章 · 信息安全管理：权限不是一张表，是一条能被审计的证据链",
-      "hanzi": 2904,
+      "hanzi": 6863,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/04-i4/code/main.js",
@@ -65434,7 +65434,7 @@
       "n": 5,
       "slug": "i5",
       "title": "第 5 章 · 技术与资源检索：检索能力决定你能看见多少证据",
-      "hanzi": 3858,
+      "hanzi": 6752,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/05-i5/code/main.js",
@@ -65483,7 +65483,7 @@
       "n": 6,
       "slug": "i6",
       "title": "第 6 章 · 统计分析与病案：首页是一张会被结算和评审同时读的表",
-      "hanzi": 3540,
+      "hanzi": 6788,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/06-i6/code/main.js",
@@ -65532,7 +65532,7 @@
       "n": 7,
       "slug": "i7",
       "title": "第 7 章 · 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音",
-      "hanzi": 3406,
+      "hanzi": 6739,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/07-i7/code/main.js",
@@ -65581,7 +65581,7 @@
       "n": 8,
       "slug": "i8",
       "title": "第 8 章 · 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在",
-      "hanzi": 3388,
+      "hanzi": 6845,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/10-yixue-xinxi-guanli/chapters/08-i8/code/main.js",
@@ -65630,7 +65630,7 @@
       "n": 1,
       "slug": "z111",
       "title": "第 1 章 · 医院信息系统的构成：系统不是模块清单，是记录的分布图",
-      "hanzi": 3149,
+      "hanzi": 6853,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/01-z111/code/main.js",
@@ -65679,7 +65679,7 @@
       "n": 2,
       "slug": "z112",
       "title": "第 2 章 · 标准、编码与互操作：编码少一位，整组就匹配不上",
-      "hanzi": 2967,
+      "hanzi": 6800,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/02-z112/code/main.js",
@@ -65728,7 +65728,7 @@
       "n": 3,
       "slug": "z113",
       "title": "第 3 章 · 电子病历与临床信息系统：写得快不等于写得对，签了名才算写完",
-      "hanzi": 3069,
+      "hanzi": 6958,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/03-z113/code/main.js",
@@ -65777,7 +65777,7 @@
       "n": 4,
       "slug": "z114",
       "title": "第 4 章 · 病案首页与主诊断：一个诊断选错，整组都错",
-      "hanzi": 3276,
+      "hanzi": 6800,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/04-z114/code/main.js",
@@ -65826,7 +65826,7 @@
       "n": 5,
       "slug": "z115",
       "title": "第 5 章 · 数据质量与统计上报：同一个数，三个分母",
-      "hanzi": 2910,
+      "hanzi": 6804,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/05-z115/code/main.js",
@@ -65875,7 +65875,7 @@
       "n": 6,
       "slug": "z116",
       "title": "第 6 章 · 信息安全与权限：能登录的人越多，签名越不值钱",
-      "hanzi": 3016,
+      "hanzi": 6888,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/06-z116/code/main.js",
@@ -65924,7 +65924,7 @@
       "n": 7,
       "slug": "z117",
       "title": "第 7 章 · 项目实施与验收：验收单上不能写「满足临床需要」",
-      "hanzi": 2911,
+      "hanzi": 6858,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/07-z117/code/main.js",
@@ -65973,7 +65973,7 @@
       "n": 8,
       "slug": "z118",
       "title": "第 8 章 · 智慧医院与规划：评级是体检报告，不是成绩单",
-      "hanzi": 2889,
+      "hanzi": 6853,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/11-yiyuan-xinxihua-bingan/chapters/08-z118/code/main.js",
