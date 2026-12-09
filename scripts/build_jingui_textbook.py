@@ -281,7 +281,7 @@ def render_chapter(n: int) -> str:
         _plan = json.load(open(_p, encoding="utf-8"))
         _ch = next((c for c in _plan.get("chapters", []) if int(c.get("n", 0)) == n), None)
         if _ch:
-            for k_src, k_dst in (("n2", "n2"), ("n3", "n3"), ("n4", "n4"), ("n5", "n5")):
+            for k_src, k_dst in (("n2", "n2"), ("n3", "n3"), ("n4", "n4"), ("n5", "n5"), ("n6", "n6")):
                 if _ch.get(k_src):
                     b[k_dst] = _ch[k_src]
     st = stats(n)
@@ -315,6 +315,14 @@ def render_chapter(n: int) -> str:
     lines.append(b["n5"])
     lines.append("")
     lines.extend(render_tables(st))
+    # N.6 讲义（可选）：给「怎么讲这一章」的教学判断层。rewrite-plan 里没写 n6 的章不出这一节，
+    # 故对没有 n6 的书/章输出逐字节不变。放在数据表之后、本章小结之前：数据表是 N.5 的现算子节，
+    # 不插在 N.5 与它之间，否则表会挂到 N.6 名下。
+    if b.get("n6"):
+        lines.append("## N.6 讲义：本章怎么讲")
+        lines.append("")
+        lines.append(b["n6"].strip())
+        lines.append("")
     lines.append("## 本章小结")
     lines.append("")
     lines.append(b["summary"])
