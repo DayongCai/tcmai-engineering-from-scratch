@@ -1,5 +1,6 @@
 %% 图 1 四级编码与 ICD-11 同构
 %% 内容依据：textbooks/01-zhongyi/14-zhongyi-zhenghou-xue/00-凡例与使用.md §2
+%% 简化规则：每格两行以内、每行不超过十字宽；全码折行显示。
 graph LR
   subgraph ICD["ICD-11 MMS"]
     direction TB
@@ -21,7 +22,7 @@ graph LR
   I2 -.->|原书编码不改| B2
   I3 -.->|唯一父链| B3
   I4 -.->|只追加不改父码| B4
-  FULL["全码 M01-L01-Z01-H001"]
+  FULL["全码<br/>M01-L01-Z01-H001"]
   B4 --> FULL
   classDef ben fill:#1a1610,stroke:#c8a05a,color:#f4e8d0
   classDef icd fill:#101820,stroke:#5a8fc8,color:#e6f0ff

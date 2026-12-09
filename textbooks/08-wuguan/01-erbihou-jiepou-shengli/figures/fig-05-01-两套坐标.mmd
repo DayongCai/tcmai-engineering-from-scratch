@@ -4,7 +4,7 @@
 %% §N.1 原文「两套坐标，是牙的四区与舌的界沟」「一腔两部、两套坐标、三条管口」
 %% §N.2 原文「这里的左右是患者的左右，不是观察者的左右」「一个完整的牙位由「区」与「位」两段构成」
 %% §N.3 原文「界沟呈 V 形，尖向后」「轮廓乳头沿界沟前方排成一列 V 形」「沟尖端后方的小凹是舌盲孔」
-%% 简化规则：每格两行以内，只留判据名词；分区与序列的枚举原文见正文 §N.1。
+%% 简化规则：每格两行以内，只留判据名词；舌体感觉与味觉分列两格；分区与序列的枚举原文见正文 §N.1。
 graph TB
     subgraph Q["牙：四区法（三层）"]
         A["一层 · 分区<br/>右上·左上·左下·右下"]
@@ -16,10 +16,12 @@ graph TB
 
     subgraph T["舌：界沟分前后"]
         D["界沟 · V 形尖向后<br/>轮廓乳头沿其前方排列"]
-        E["舌体<br/>感觉归下颌支·味觉归面神经"]
+        E["舌体<br/>感觉：下颌支"]
+        E1["味觉：面神经"]
         F["舌根<br/>感觉与味觉归舌咽"]
         G["盲孔<br/>甲状舌管残余开口"]
         D --> E
+        E --> E1
         D --> F
         D --> G
     end
@@ -31,5 +33,5 @@ graph TB
     classDef tongue fill:#eef2e8,stroke:#4a7c59,stroke-width:1.4px,color:#1f1b16
     classDef rule fill:#fdf1ef,stroke:#b5443a,stroke-width:1.6px,color:#1f1b16
     class A,B,C spec
-    class D,E,F,G tongue
+    class D,E,E1,F,G tongue
     class R rule
