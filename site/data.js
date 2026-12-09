@@ -106,11 +106,11 @@ window.TCMAI_DATA = {
   "counts": {
     "departments": 9,
     "subjects": 189,
-    "chapters": 2170,
+    "chapters": 2172,
     "hours": 11547,
     "semesters": 10,
     "stages": 5,
-    "chaptersBuilt": 2170,
+    "chaptersBuilt": 2172,
     "subjectsDone": 189,
     "subjectsWip": 0,
     "subjectsPlanned": 0,
@@ -903,7 +903,7 @@ window.TCMAI_DATA = {
       "stageTitle": "长",
       "years": "大三",
       "hours": 2196,
-      "chapters": 414,
+      "chapters": 416,
       "subjects": [
         {
           "slug": "11-zhongyi-waike-xue",
@@ -4464,7 +4464,7 @@ window.TCMAI_DATA = {
       "focus": "正骨理筋—骨病退变—运动损伤与康复工程",
       "path": "departments/04-gushang",
       "hours": 1152,
-      "chapters": 150,
+      "chapters": 152,
       "subjects": [
         {
           "n": 1,
@@ -4790,8 +4790,8 @@ window.TCMAI_DATA = {
           "semester": 6,
           "stage": "zhang",
           "hours": 72,
-          "chaptersTarget": 10,
-          "chaptersBuilt": 10,
+          "chaptersTarget": 12,
+          "chaptersBuilt": 12,
           "pct": 100,
           "status": "done",
           "glyph": "✅",
@@ -14330,6 +14330,18 @@ window.TCMAI_DATA = {
         "n": 10,
         "slug": "10-zhongliu-ertong-jieru",
         "title": "儿童不是缩小的成人，肿瘤不是一诊断就手术",
+        "status": "🚧"
+      },
+      {
+        "n": 11,
+        "slug": "11-ertong-guguanjie",
+        "title": "儿童的片子要先问「这块骨头长到哪一步了」",
+        "status": "🚧"
+      },
+      {
+        "n": 12,
+        "slug": "12-jieru-yindao",
+        "title": "介入能做的是「局部控制」，不是「替代诊断」",
         "status": "🚧"
       }
     ],

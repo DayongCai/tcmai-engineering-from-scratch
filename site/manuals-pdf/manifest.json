@@ -1,14 +1,14 @@
 {
   "books": {
     "chapter-contract-101": {
-      "index_md": "a5d02fe56a81fd1632016f46f1cfd47eff1056edeb0788adfedf83e333f8544c",
-      "manual_json": "4f11da2cadb656a02da0c5c94ba5b2decd3289d8eb81371863f7b1865c0e9a58",
-      "bytes": 193003
+      "index_md": "e26865fb21d8579af01e55a298a6435fc9668ca45bf53a03cb429e3c1f27d763",
+      "manual_json": "a9543fa98448f7e663b540ee23c5ee20720abc0e2d0b9f7b7c7d0f8fa444c803",
+      "bytes": 193119
     },
     "gates-101": {
-      "index_md": "b0bcd5ff00af9495b5bc6dca35bf2b62541629c38a4644e9fb4240ed91184603",
-      "manual_json": "3017c30eca6089535712c2a4b33a0625babd0c33228c158a466bd20c4e800256",
-      "bytes": 172618
+      "index_md": "87a02f78fa7c8a95ac45c746ea041113f34a9497242352d2d2a4eca4416b64da",
+      "manual_json": "a8bad60566be7acef281f88c62ea1300240df8a93ddfa904a69a78bdc1a1a42b",
+      "bytes": 172616
     },
     "textbook-standards-101": {
       "index_md": "7d7f773d3318e8e207238d3b36c10499404c6db09cbf15407dcccfbd443f98dc",

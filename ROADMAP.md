@@ -3,7 +3,7 @@
 全部院系、学科、章节的状态追踪。本文件由 `scripts/build_roadmap.js` 从
 `curriculum.json` 与文件系统实测状态生成；**勿手工编辑**。
 
-总计划学时 **11547** 小时 · 章节目标 **2170** · 已建章节 **2170**
+总计划学时 **11547** 小时 · 章节目标 **2172** · 已建章节 **2172**
 
 **图例:** ✅ 完成 &nbsp;·&nbsp; 🚧 进行中 &nbsp;·&nbsp; ⬚ 计划
 
@@ -14,14 +14,14 @@
 | 院系 | — | 9 | — |
 | 学科 | 189 | 189 | 100.0% |
 | 学科（进行中） | 0 | 189 | 0.0% |
-| 章节 | 2170 | 2170 | 100.00% |
+| 章节 | 2172 | 2172 | 100.00% |
 
 ## 阶段视图（生长壮老已）
 
 | 阶段 | 学期 | 学年 | 学科 | 学时 | 章节目标 | 已建章节 | 状态 |
 |------|------|------|------|------|---------|---------|------|
 | 🌱 生·启蒙 | 1, 2, 3, 4 | 大一–大二 | 56 | 3402 | 730 | 730 | ✅ |
-| 🌿 长·积累 | 5, 6 | 大三 | 62 | 3789 | 710 | 710 | ✅ |
+| 🌿 长·积累 | 5, 6 | 大三 | 62 | 3789 | 712 | 712 | ✅ |
 | 🌳 壮·鼎盛 | 7, 8 | 大四 | 53 | 2736 | 600 | 600 | ✅ |
 | 🍂 老·固化 | 9 | 大五上 | 9 | 972 | 54 | 54 | ✅ |
 | 🔄 已·转型 | 10 | 大五下 | 9 | 648 | 76 | 76 | ✅ |
@@ -134,7 +134,7 @@
 | 05 | [中医五官科经典选读](departments/08-wuguan/05-zhongyi-wuguan-jingdian/) | 五官口腔系 | Reference | 36 | 6/6 | ✅ |
 | 15 | [流行病学](departments/09-jichu/15-liuxingbing-xue/) | 基础医学院 | Core | 45 | 18/18 | ✅ |
 
-### 第 6 学期 · 🌿长（37 门 / 2196 学时 / 414 章）
+### 第 6 学期 · 🌿长（37 门 / 2196 学时 / 416 章）
 
 | # | 学科 | 院系 | 类型 | 学时 | 章节 | 状态 |
 |---|---|------|------|------|------|------|
@@ -152,7 +152,7 @@
 | 06 | [中医正骨学](departments/04-gushang/06-zhongyi-zhenggu-xue/) | 骨伤系 | Clinic | 90 | 12/12 | ✅ |
 | 07 | [中医筋伤学](departments/04-gushang/07-zhongyi-jinshang-xue/) | 骨伤系 | Clinic | 72 | 10/10 | ✅ |
 | 08 | [骨伤科手法治疗学](departments/04-gushang/08-gushang-shoufa-zhiliao/) | 骨伤系 | Build | 72 | 10/10 | ✅ |
-| 09 | [骨科影像诊断学](departments/04-gushang/09-guke-yingxiang-zhenduan/) | 骨伤系 | Build | 72 | 10/10 | ✅ |
+| 09 | [骨科影像诊断学](departments/04-gushang/09-guke-yingxiang-zhenduan/) | 骨伤系 | Build | 72 | 12/12 | ✅ |
 | 09 | [妇产科护理学](departments/05-huli/09-fuchanke-huli-xue/) | 护理系 | Clinic | 54 | 16/16 | ✅ |
 | 10 | [儿科护理学](departments/05-huli/10-erke-huli-xue/) | 护理系 | Clinic | 54 | 15/15 | ✅ |
 | 11 | [社区护理学](departments/05-huli/11-shequ-huli-xue/) | 护理系 | Build | 54 | 8/8 | ✅ |
@@ -350,7 +350,7 @@
 | 21 | [针灸临床轮转](departments/03-zhenjiu/21-zhenjiu-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 20526 字 | ✅ |
 | 22 | [针灸毕业设计与知识移交](departments/03-zhenjiu/22-zhenjiu-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 20013 字 | ✅ |
 
-### 🦴 骨伤系 — ✅（150/150 章 · 1152 学时）
+### 🦴 骨伤系 — ✅（152/152 章 · 1152 学时）
 
 | # | 学科 | 学期 | 类型 | 学时 | 章节 | 视频 [tcmP] | 教材 [textbooks] | 状态 |
 |---|---|------|------|------|------|-----------|---------------|------|
@@ -362,7 +362,7 @@
 | 06 | [中医正骨学](departments/04-gushang/06-zhongyi-zhenggu-xue/) | 6 | Clinic | 90 | 12/12 | 0 | 289623 字 | ✅ |
 | 07 | [中医筋伤学](departments/04-gushang/07-zhongyi-jinshang-xue/) | 6 | Clinic | 72 | 10/10 | 0 | 47974 字 | ✅ |
 | 08 | [骨伤科手法治疗学](departments/04-gushang/08-gushang-shoufa-zhiliao/) | 6 | Build | 72 | 10/10 | 0 | 51887 字 | ✅ |
-| 09 | [骨科影像诊断学](departments/04-gushang/09-guke-yingxiang-zhenduan/) | 6 | Build | 72 | 10/10 | 0 | 205806 字 | ✅ |
+| 09 | [骨科影像诊断学](departments/04-gushang/09-guke-yingxiang-zhenduan/) | 6 | Build | 72 | 12/12 | 0 | 205806 字 | ✅ |
 | 10 | [脊柱病学](departments/04-gushang/10-jizhu-bing-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 11 | [关节病学](departments/04-gushang/11-guanjie-bing-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 12 | [骨质疏松与退行性疾病](departments/04-gushang/12-guzhishusong-tuibian/) | 7 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |

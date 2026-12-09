@@ -6,8 +6,8 @@
 |------|------|
 | 学科数 | 17（必修 17） |
 | 总学时 | 1152 |
-| 章节目标 | 150 |
-| 已建章节 | 150 |
+| 章节目标 | 152 |
+| 已建章节 | 152 |
 | 涉及学期 | 第4, 第5, 第6, 第7, 第8, 第9, 第10 |
 
 ## 学科清单
@@ -22,7 +22,7 @@
 | 06 | [中医正骨学](06-zhongyi-zhenggu-xue/) | TCM Bone-setting | Clinic | 6 | 90 | 12/12 | 复位手法→力学仿真 / 骨折分型→图像分类 | ✅ |
 | 07 | [中医筋伤学](07-zhongyi-jinshang-xue/) | TCM Soft-tissue Injury | Clinic | 6 | 72 | 10/10 | 筋伤分期→阶段模型 / 触诊→压力传感阵列 | ✅ |
 | 08 | [骨伤科手法治疗学](08-gushang-shoufa-zhiliao/) | Orthopedic Manual Therapy | Build | 6 | 72 | 10/10 | 手法力学→力反馈控制 / 疗效→纵向数据分析 | ✅ |
-| 09 | [骨科影像诊断学](09-guke-yingxiang-zhenduan/) | Orthopedic Imaging | Build | 6 | 72 | 10/10 | X线/CT/MRI→CNN 分割 / 病灶检测→目标检测 | ✅ |
+| 09 | [骨科影像诊断学](09-guke-yingxiang-zhenduan/) | Orthopedic Imaging | Build | 6 | 72 | 12/12 | X线/CT/MRI→CNN 分割 / 病灶检测→目标检测 | ✅ |
 | 10 | [脊柱病学](10-jizhu-bing-xue/) | Spinal Disorders | Clinic | 7 | 72 | 10/10 | 脊柱曲度→几何测量 / 退变分级→有序回归 | ✅ |
 | 11 | [关节病学](11-guanjie-bing-xue/) | Joint Disorders | Clinic | 7 | 72 | 10/10 | 关节间隙→自动测量 / 炎症活动度→影像组学 | ✅ |
 | 12 | [骨质疏松与退行性疾病](12-guzhishusong-tuibian/) | Osteoporosis & Degenerative Disease | Build | 7 | 54 | 8/8 | 骨密度→回归预测 / 骨折风险→FRAX 类模型 | ✅ |
