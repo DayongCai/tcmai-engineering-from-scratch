@@ -13,7 +13,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3471,
+      "chars": 6965,
       "citation": "《中医筋伤学》第一章·第一节（概念与分类）、第一章·第三节（病因病机与分类）、第一章·第五节（治疗）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
       "headerDrops": [
@@ -25,7 +25,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2971,
+      "chars": 7184,
       "citation": "《中医筋伤学》第一章·第三节（病因病机与分类，病机演变部分）、第一章·第五节（治疗，三期用药）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
       "headerDrops": [
@@ -37,7 +37,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3054,
+      "chars": 7115,
       "citation": "《中医筋伤学》第一章·第四节（诊断：临床表现、检查方法、并发症）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
       "headerDrops": [
@@ -49,7 +49,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3425,
+      "chars": 7152,
       "citation": "《中医筋伤学》第一章·第五节（治疗：治疗原则、手法、固定、练功、药物、其他疗法）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
       "headerDrops": [
@@ -61,7 +61,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4030,
+      "chars": 7056,
       "citation": "《中医筋伤学》第四章·躯干部筋伤（颈部部分）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
       "headerDrops": [
@@ -73,7 +73,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3642,
+      "chars": 7100,
       "citation": "《中医筋伤学》第二章·第一节（肩与上臂部筋伤）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
       "headerDrops": [
@@ -85,7 +85,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3525,
+      "chars": 7089,
       "citation": "《中医筋伤学》第四章·躯干部筋伤（腰背部分）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
       "headerDrops": [
@@ -97,7 +97,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3508,
+      "chars": 7053,
       "citation": "《中医筋伤学》第三章·下肢筋伤（「膝与小腿」「踝与足」两目）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
       "headerDrops": [
@@ -109,7 +109,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3339,
+      "chars": 7028,
       "citation": "《中医筋伤学》第二章·第二节（肘与前臂部筋伤）、第二章·第三节（腕与手部筋伤）、第五章（其他筋伤，周围神经卡压类）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
       "headerDrops": [
@@ -121,7 +121,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3034,
+      "chars": 7083,
       "citation": "《中医筋伤学》第一章·第五节（治疗原则与练功）、第五章（其他筋伤与特殊人群）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
       "headerDrops": [
