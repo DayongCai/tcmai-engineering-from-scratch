@@ -15,7 +15,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3321,
+      "chars": 7168,
       "citation": "教材·第11章·11.1（误差与有效数字、统计学处理）与 11.2（验证参数、验证设计与报告）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -28,7 +28,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4146,
+      "chars": 7956,
       "citation": "教材·第2章·2.1（分析程序概述与要求）、2.2（取样原则与方法、样品登记与留样）与第3章·3.1（粉碎过筛、干燥称量）、3.2（提取方法、净化与富集）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -40,7 +40,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3668,
+      "chars": 7051,
       "citation": "教材·第4章·4.1（性状鉴别、显微鉴别）、4.2（理化鉴别、色谱鉴别）、4.3（光谱鉴别、DNA 分子鉴别）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -52,7 +52,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3919,
+      "chars": 7549,
       "citation": "教材·第5章·5.1（水分、灰分、酸不溶性灰分；浸出物、挥发油、膨胀度）与 5.2（重金属与有害元素；农药残留、黄曲霉毒素、二氧化硫）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -64,7 +64,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3120,
+      "chars": 6954,
       "citation": "教材·第6章·6.2.1（紫外-可见分光光度法）、6.3.1（高效液相色谱法）、6.3.2（气相色谱法与薄层扫描法）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -77,7 +77,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3503,
+      "chars": 6871,
       "citation": "教材·第6章·6.2.2（原子吸收、荧光与红外光谱法）、6.4.1（色谱联用技术）、12.1.2（UPLC/Q-TOF-MS 与质谱成像）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -89,7 +89,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3311,
+      "chars": 6934,
       "citation": "教材·第7章·7.1.1、7.1.2（指纹图谱概念、意义与分类）、7.2.1（建立与方法学考察）、7.2.2（相似度评价与模式识别）、7.3.1（特征图谱）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -102,7 +102,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3389,
+      "chars": 6880,
       "citation": "教材·第6章·6.1.1（含量测定的意义与原则）、6.1.2（指标成分的选择）、6.4.2（生物活性测定）、第7章·7.3.2（一测多评与多组分定量）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -114,7 +114,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3661,
+      "chars": 7373,
       "citation": "教材·第9章·9.1.1（制剂分析的特点与辅料影响）、9.1.2（一般程序）、9.2.1（固体制剂）、9.2.2（液体与半固体制剂）、9.3.1（注射剂）、9.3.2（缓控释与靶向制剂）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -127,7 +127,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3945,
+      "chars": 7827,
       "citation": "教材·第1章·1.2.1、1.2.2（质量标准体系与发展）、第10章·10.1.1（内容与格式）、10.1.2（研究与制定）、10.2.1（标准化体系）、10.2.2（标准物质）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -140,7 +140,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4148,
+      "chars": 7570,
       "citation": "教材·第5章·5.3.1（微生物限度与无菌、热原检查）、第8章·8.1.1、8.1.2（生物活性测定及其与质量控制的关系）、8.2.1（安全性评价内容）、8.2.2（安全风险防控）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -152,7 +152,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3598,
+      "chars": 7143,
       "citation": "教材·第12章·12.1.1（近红外与智能感官）、12.1.2（UPLC/Q-TOF-MS 与质谱成像）、12.2.1（中药制造测量学与过程分析）、12.2.2（人工智能与数字化）。",
       "sourceType": "chapter-header",
       "headerDrops": [

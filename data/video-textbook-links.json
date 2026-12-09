@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2223,
+  "linkedLectures": 2226,
   "needsSegmentation": [
    "07-shanghanlun",
    "06-zhongyi-zhenggu-xue"
@@ -10575,8 +10575,8 @@
    "textbookChapters": 30,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 5,
-   "unlinkedLectures": 9,
+   "linkedLectures": 8,
+   "unlinkedLectures": 6,
    "rows": [
     {
      "lectureNo": 1,
@@ -10588,9 +10588,15 @@
       "no": 1,
       "title": "性能五要素是总论的共用语法，不是任何一味药的取值"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 24,
+       "title": "开窍药",
+       "file": "textbooks/02-zhongyao/01-zhongyaoxue/24-第24章-开窍药.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "不是任何",
      "unitEvidence": null
     },
     {
@@ -10707,13 +10713,13 @@
      },
      "textbook": [
       {
-       "no": 5,
-       "title": "中药的性能",
-       "file": "textbooks/02-zhongyao/01-zhongyaoxue/05-第5章-中药的性能.md"
+       "no": 3,
+       "title": "中药的产地、采集与贮藏",
+       "file": "textbooks/02-zhongyao/01-zhongyaoxue/03-第3章-中药的产地、采集与贮藏.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "平性只",
+     "keyword": "化痰与",
      "unitEvidence": null
     },
     {
@@ -10726,9 +10732,15 @@
       "no": 9,
       "title": "安神、平肝、开窍：26 味药只落在心与肝两条经上"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 10,
+       "title": "清热药",
+       "file": "textbooks/02-zhongyao/01-zhongyaoxue/10-第10章-清热药.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "味药只",
      "unitEvidence": null
     },
     {
@@ -10762,9 +10774,15 @@
       "no": 11,
       "title": "收涩与涌吐编在一起：同一根气机轴，14 味里只有 8 味带涩"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 26,
+       "title": "收涩药",
+       "file": "textbooks/02-zhongyao/01-zhongyaoxue/26-第26章-收涩药.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "收涩与",
      "unitEvidence": null
     },
     {

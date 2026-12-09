@@ -12,7 +12,8 @@
   "sources": 7,
   "clauses": 106,
   "verified": 106,
-  "unverified": 0
+  "unverified": 0,
+  "junkPolluted": 9
  },
  "views": {
   "注册与审评": [

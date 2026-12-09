@@ -16,7 +16,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3256,
+      "chars": 6788,
       "citation": "教材·第2章·2.1（方从法出、法随证立）与 2.2（医门八法）为主，合第1章绪论；本章出现的全部数字都能从 `standards/fangji` 复算，正文里不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -28,7 +28,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3936,
+      "chars": 6776,
       "citation": "教材·第3章·3.1（组方原则：君臣佐使的含义与临床意义）与 3.2（方剂的组成变化）；涉及方剂原文时引各论对应小节。本章全部数字由 `standards/fangji/formulas.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -40,7 +40,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3458,
+      "chars": 6884,
       "citation": "教材·第5章（5.1 辛温解表剂、5.2 辛凉解表剂、5.3 扶正解表剂），全章 16,563 字、8 首正方。本章数字由 `standards/fangji/formulas.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -53,7 +53,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3209,
+      "chars": 6838,
       "citation": "第 6 章泻下剂（6 方）+ 第 7 章和解剂（5 方）",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -66,7 +66,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3525,
+      "chars": 6832,
       "citation": "第 8 章清热剂（13 方）+ 第 9 章祛暑剂（3 方）",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -79,7 +79,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3965,
+      "chars": 6740,
       "citation": "第 10 章温里剂（5 方）+ 第 12 章补益剂（11 方）",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -92,7 +92,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3707,
+      "chars": 6778,
       "citation": "教材·第13–14章（13.1 固涩剂、14.1 安神剂）",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -105,7 +105,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3211,
+      "chars": 6684,
       "citation": "教材·第15–16章（15.1 理气剂、16.1 理血剂）",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -118,7 +118,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4163,
+      "chars": 7033,
       "citation": "教材·第17–18章（17.1 治风剂、18.1 治燥剂）",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -131,7 +131,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3533,
+      "chars": 6611,
       "citation": "第19章 祛湿剂（21,612 字）+ 第20章 祛痰剂（14,605 字）= **36,217 字**",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -144,7 +144,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3497,
+      "chars": 6570,
       "citation": "第21章 消食剂（8,504 字）+ 第22章 驱虫剂与涌吐剂（4,854 字）= **13,358 字**",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -154,7 +154,7 @@
       "textbookChapters": [],
       "outOfRange": [],
       "noTextbookCounterpart": true,
-      "chars": 5454,
+      "chars": 7078,
       "citation": "计算章，无对应教材章；立论与操作规范引自第24章（方剂知识图谱与 AI 辅助学习）",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -166,7 +166,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6286,
+      "chars": 7348,
       "citation": "第4章 方剂的剂型与煎服法（2 节 · 3 小节 · 6 段 · 7,742 字）",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -179,7 +179,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6265,
+      "chars": 7528,
       "citation": "教材第11章 11.1.1、11.1.2；第23章 23.1.1、23.1.2、23.2.1、23.2.2",
       "sourceType": "chapter-header",
       "headerDrops": []

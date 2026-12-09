@@ -15,7 +15,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3079,
+      "chars": 6860,
       "citation": "教材·第1章·1.1.1（研究对象与内容）、1.2.1（化学成分研究的一般程序）为主，合 1.1.2（学科地位）与 1.2.2（质量控制）。教材全 12 章、55 个单元、192,618 汉字，本章取前 4 个单元 11,806 汉字。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -27,7 +27,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3559,
+      "chars": 6951,
       "citation": "教材·第2章·2.1.1（经典提取方法）、2.1.2（现代提取技术与溶剂选择）、2.2.1（经典分离方法）、2.2.2（色谱分离方法）、2.3.1（理化鉴定）。本课程本章取这 5 个单元，共 14,071 汉字；教材第2章原有 6 个单元 16,555 字，其中 2.3.2（波谱分析）归入结构鉴定章，不在本章计。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -39,7 +39,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3825,
+      "chars": 6937,
       "citation": "教材·第10章·10.1.1（定义与分布）、10.1.2（结构与分类）、10.2.1（性状与碱性）、10.2.2（溶解性与沉淀反应）、10.3.1（提取分离）、10.3.2（药效与安全）。第10章 6 个单元、21,498 汉字，是全书字数最多的一章。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -51,7 +51,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3513,
+      "chars": 6921,
       "citation": "教材·第6章·6.1.1（基本结构与分类）、6.1.2（分布与存在形式）、6.2.1（性状与溶解性）、6.2.2（显色反应）、6.3.1（提取分离）。本课程本章取这 5 个单元，共 16,494 汉字；教材第6章原有 6 个单元 20,357 字，其中 6.3.2（结构鉴定与药效）归入结构鉴定章，不在本章计。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -63,7 +63,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3785,
+      "chars": 7096,
       "citation": "教材·第7章·7.1.1（结构与分类）、7.1.2（常见萜类成分）、7.2.1（挥发油的组成与性质）、7.2.2（挥发油的提取与药效）。本课程本章取这 4 个单元，共 20,978 汉字；底本 `standards/zhongyao-huaxue/units.json` 中本章 4 个单元的正文合计即此数，可现算复核。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -76,7 +76,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4073,
+      "chars": 7151,
       "citation": "教材·第8章·8.1.1（结构与分类）、8.1.2（理化性质）、8.2.1（检识反应）、8.2.2（提取分离与药效）；教材·第9章·9.1.1（强心苷结构与分类）、9.2.1（甾体皂苷结构与分类）。本课程本章取这 6 个单元，共 22,082 汉字。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -89,7 +89,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4095,
+      "chars": 7102,
       "citation": "教材·第4章·4.1.1（苯醌与萘醌）、4.1.2（蒽醌类）、4.2.1（理化性质）、4.2.2（检识与提取分离）；教材·第5章·5.1.1（香豆素结构与分类）、5.1.2（理化性质与检识）、5.2.1（木脂素类）。本课程本章取这 7 个单元，共 28,046 汉字。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -102,7 +102,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4093,
+      "chars": 7113,
       "citation": "教材·第3章·3.1.1（单糖与低聚糖）、3.1.2（多糖）；教材·第11章·11.1.1（鞣质结构与分类）、11.2.2（氨基酸·蛋白质·多糖等）。本课程本章取这 4 个单元，共 14,008 汉字。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -116,7 +116,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3874,
+      "chars": 6932,
       "citation": "教材·第2章·2.3.2（波谱分析）；教材·第6章·6.3.2（结构鉴定与药效，黄酮的紫外与位移试剂）；教材·第9章·9.1.2、9.2.2（理化性质与药效，强心苷的显色反应与波谱特征）。本课程本章取这 4 个单元，共 13,637 汉字。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -129,7 +129,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3912,
+      "chars": 6991,
       "citation": "教材·第1章·1.2.2（中药质量控制与化学研究）；教材·第12章·12.1.1（现代分离与鉴定技术）、12.2.1（计算机辅助药物设计）。本课程本章取这 3 个单元，共 6,166 汉字。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -142,7 +142,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4015,
+      "chars": 6929,
       "citation": "教材·第2章·2.2.2（色谱分离方法）、2.3.1（理化鉴定）；教材·第11章·11.1.2（提取分离与药效）。本课程本章取这 3 个单元，共 8,560 汉字。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -154,7 +154,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3781,
+      "chars": 6895,
       "citation": "教材·第12章·12.1.1（现代分离与鉴定技术）、12.2.1（计算机辅助药物设计）、12.2.2（中药新药开发与数字化）。本课程本章取这 3 个单元，共 4,962 汉字。",
       "sourceType": "chapter-header",
       "headerDrops": []
