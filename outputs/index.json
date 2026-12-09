@@ -7750,14 +7750,14 @@
                   "file": "departments/02-zhongyao/01-zhongyaoxue/chapters/07-huoxue-huayu/outputs/prompt-huoxue-huayu.md",
                   "title": "活血化瘀的位置编码在节内，肝经 23 味无一处例外 · 提示词",
                   "description": null,
-                  "chars": 1160
+                  "chars": 1195
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/01-zhongyaoxue/chapters/07-huoxue-huayu/outputs/skill-huoxue-huayu.md",
                   "title": "活血化瘀的位置编码在节内，肝经 23 味无一处例外",
                   "description": "活血化瘀的位置编码在节内，肝经 23 味无一处例外——按「23 味、4 节：编号编在节内，节序就是强度序 → 肝经 23 味无一处例外：全书最集中的一栏 → 气与味：温 10、辛 11，寒只有 2 味 → 剂量与毒：0.03g 到 30g，四味标毒全在后两节」走一遍本章判据",
-                  "chars": 1050
+                  "chars": 1085
                 }
               ]
             },
@@ -7850,14 +7850,14 @@
                   "file": "departments/02-zhongyao/01-zhongyaoxue/chapters/12-xingneng-bianma/outputs/prompt-xingneng-bianma.md",
                   "title": "性味归经编成 21 维：余弦排得出描述邻近，排不出可以替换 · 提示词",
                   "description": null,
-                  "chars": 1232
+                  "chars": 1187
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/01-zhongyaoxue/chapters/12-xingneng-bianma/outputs/skill-xingneng-bianma.md",
                   "title": "性味归经编成 21 维：余弦排得出描述邻近，排不出可以替换",
                   "description": "性味归经编成 21 维：余弦排得出描述邻近，排不出可以替换——按「21 维的构造：气 1 维、味 8 维、归经 12 维 → 287 味的真实分布：肝 139 居首，气分九档 → 余弦的四个读法：人参像人参，当归不像白芍 → 21 维里没有的三件事：剂量、炮制、配伍」走一遍本章判据",
-                  "chars": 1120
+                  "chars": 1075
                 }
               ]
             },
@@ -7870,14 +7870,14 @@
                   "file": "departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/prompt-caiyao-zhijian.md",
                   "title": "五道闸算出 3.341 分：四道是常数，只有炮制在动 · 提示词",
                   "description": null,
-                  "chars": 1220
+                  "chars": 1228
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/skill-caiyao-zhijian.md",
                   "title": "五道闸算出 3.341 分：四道是常数，只有炮制在动",
                   "description": "五道闸算出 3.341 分：四道是常数，只有炮制在动——按「五章 26 节 4,266 字：五道闸都写在「类」上，不写在「味」上 → 五道闸的通过率：0.0%、36.6%、99.3%、99.3%、99.0% → 341 分不是「67% 完成度」：280 味的得分就是「3 加炮制闸」 → 剂量：26 个上界档、0.004g 到 120g，而 76.3% 落在 6–15g」走一遍本章判据",
-                  "chars": 1110
+                  "chars": 1118
                 }
               ]
             },
@@ -10636,14 +10636,14 @@
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/01-lujing-zhiku/outputs/prompt-01-lujing-zhiku.md",
                   "title": "研发失败多数不是做不出药，而是证不出可复现 · 提示词",
                   "description": null,
-                  "chars": 935
+                  "chars": 1033
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/01-lujing-zhiku/outputs/skill-lujing-zhiku.md",
                   "title": "研发失败多数不是做不出药，而是证不出可复现",
                   "description": "研发失败多数不是做不出药，而是证不出可复现——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
-                  "chars": 828
+                  "chars": 922
                 }
               ]
             },
@@ -10656,14 +10656,14 @@
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/02-gacp-yaocai/outputs/prompt-02-gacp-yaocai.md",
                   "title": "源头记录写不到地块，批间一致性就只是这三批的运气 · 提示词",
                   "description": null,
-                  "chars": 986
+                  "chars": 1078
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/02-gacp-yaocai/outputs/skill-gacp-yaocai.md",
                   "title": "源头记录写不到地块，批间一致性就只是这三批的运气",
                   "description": "源头记录写不到地块，批间一致性就只是这三批的运气——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
-                  "chars": 875
+                  "chars": 963
                 }
               ]
             },
@@ -10676,14 +10676,14 @@
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/03-gmp-shengchan/outputs/prompt-03-gmp-shengchan.md",
                   "title": "GMP 的水平不看厂房，看换一个班组能否做出等价的批 · 提示词",
                   "description": null,
-                  "chars": 991
+                  "chars": 1117
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/03-gmp-shengchan/outputs/skill-gmp-shengchan.md",
                   "title": "GMP 的水平不看厂房，看换一个班组能否做出等价的批",
                   "description": "GMP 的水平不看厂房，看换一个班组能否做出等价的批——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
-                  "chars": 881
+                  "chars": 1003
                 }
               ]
             },
@@ -10696,14 +10696,14 @@
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/04-zhiliang-biaozhiwu/outputs/prompt-04-zhiliang-biaozhiwu.md",
                   "title": "标准成熟的标志是别人拿它去检别的批次，结论和你一致 · 提示词",
                   "description": null,
-                  "chars": 1011
+                  "chars": 1065
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/04-zhiliang-biaozhiwu/outputs/skill-zhiliang-biaozhiwu.md",
                   "title": "标准成熟的标志是别人拿它去检别的批次，结论和你一致",
                   "description": "标准成熟的标志是别人拿它去检别的批次，结论和你一致——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
-                  "chars": 906
+                  "chars": 956
                 }
               ]
             },
@@ -10716,14 +10716,14 @@
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/05-wuranwu-canyu/outputs/prompt-05-wuranwu-canyu.md",
                   "title": "污染物的控制成本是反的：源头拦最便宜，成品检最贵 · 提示词",
                   "description": null,
-                  "chars": 1005
+                  "chars": 1054
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/05-wuranwu-canyu/outputs/skill-wuranwu-canyu.md",
                   "title": "污染物的控制成本是反的：源头拦最便宜，成品检最贵",
                   "description": "污染物的控制成本是反的：源头拦最便宜，成品检最贵——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
-                  "chars": 896
+                  "chars": 941
                 }
               ]
             },
@@ -10736,14 +10736,14 @@
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/06-shangshi-jiankong/outputs/prompt-06-shangshi-jiankong.md",
                   "title": "监测的价值不在发现报告，在把信号闭成环 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 977
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/06-shangshi-jiankong/outputs/skill-shangshi-jiankong.md",
                   "title": "监测的价值不在发现报告，在把信号闭成环",
                   "description": "监测的价值不在发现报告，在把信号闭成环——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
-                  "chars": 857
+                  "chars": 873
                 }
               ]
             },
@@ -10756,14 +10756,14 @@
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/07-zhuce-ziliao/outputs/prompt-07-zhuce-ziliao.md",
                   "title": "资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步 · 提示词",
                   "description": null,
-                  "chars": 1017
+                  "chars": 1095
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/07-zhuce-ziliao/outputs/skill-zhuce-ziliao.md",
                   "title": "资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步",
                   "description": "资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
-                  "chars": 904
+                  "chars": 978
                 }
               ]
             },
@@ -10776,14 +10776,14 @@
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/08-chanye-jiaofu/outputs/prompt-08-chanye-jiaofu.md",
                   "title": "移交完成的标志不是签收，是别人独立做出一批合格产品 · 提示词",
                   "description": null,
-                  "chars": 1068
+                  "chars": 1081
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/08-chanye-jiaofu/outputs/skill-chanye-jiaofu.md",
                   "title": "移交完成的标志不是签收，是别人独立做出一批合格产品",
                   "description": "移交完成的标志不是签收，是别人独立做出一批合格产品——按「移交要交出四样东西，少一样就不算交 → 产业化要过三道坎：放大、供应、成本 → 卡点清单：让没参与的人做一次，记下他卡在哪 → 分层披露与单点依赖：能交出去，又不至于失控」走一遍本章判据",
-                  "chars": 958
+                  "chars": 967
                 }
               ]
             }
@@ -19928,14 +19928,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/01-jinshang-zonglun/outputs/prompt-01-jinshang-zonglun.md",
                   "title": "筋伤不是「软组织损伤」的同义词 · 提示词",
                   "description": null,
-                  "chars": 902
+                  "chars": 911
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/01-jinshang-zonglun/outputs/skill-jinshang-zonglun.md",
                   "title": "筋伤不是「软组织损伤」的同义词",
                   "description": "筋伤不是「软组织损伤」的同义词——按「同一个「筋」字，三个观察距离 → 四类范围，四把尺子 → 为什么不能画等号：丢掉的五样东西 → 四条接口，划出边界」走一遍本章判据",
-                  "chars": 806
+                  "chars": 811
                 }
               ]
             },
@@ -19948,14 +19948,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/02-bingli-fenqi/outputs/prompt-02-bingli-fenqi.md",
                   "title": "分期的尺子是肿、痛、活动度，不是日历 · 提示词",
                   "description": null,
-                  "chars": 932
+                  "chars": 952
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/02-bingli-fenqi/outputs/skill-bingli-fenqi.md",
                   "title": "分期的尺子是肿、痛、活动度，不是日历",
                   "description": "分期的尺子是肿、痛、活动度，不是日历——按「五类病理：一条线由轻到重、由实到虚 → 由瘀到虚：一条主线 → 三期：默认时间窗与三条禁令 → 期不等于证」走一遍本章判据",
-                  "chars": 829
+                  "chars": 845
                 }
               ]
             },
@@ -19968,14 +19968,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/03-zhencha/outputs/prompt-03-zhencha.md",
                   "title": "压痛点的位置，比疼了多久更有信息量 · 提示词",
                   "description": null,
-                  "chars": 874
+                  "chars": 894
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/03-zhencha/outputs/skill-zhencha.md",
                   "title": "压痛点的位置，比疼了多久更有信息量",
                   "description": "压痛点的位置，比疼了多久更有信息量——按「四诊在筋伤里的分工 → 三样可量、三样不可量 → 特殊试验：改变概率，不给结论 → 危险信号是一票否决」走一遍本章判据",
-                  "chars": 767
+                  "chars": 783
                 }
               ]
             },
@@ -19988,14 +19988,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/04-shoufa-guding/outputs/prompt-04-shoufa-guding.md",
                   "title": "手法的水平不在力度，在边界 · 提示词",
                   "description": null,
-                  "chars": 901
+                  "chars": 921
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/04-shoufa-guding/outputs/skill-shoufa-guding.md",
                   "title": "手法的水平不在力度，在边界",
                   "description": "手法的水平不在力度，在边界——按「三类分工与四要素 → 四条力的参数 → 固定：三件事与一个对价 → 三栏边界：适应证、慎用、绝对禁忌」走一遍本章判据",
-                  "chars": 804
+                  "chars": 820
                 }
               ]
             },
@@ -20008,14 +20008,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/prompt-05-jingbu.md",
                   "title": "颈部的手法，先学会不做 · 提示词",
                   "description": null,
-                  "chars": 967
+                  "chars": 1049
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/skill-jingbu.md",
                   "title": "颈部的手法，先学会不做",
                   "description": "颈部的手法，先学会不做——按「落枕：一个症状名，不是诊断终点 → 扭挫伤：先证明没有骨折 → 颈椎病六型：分型的用处是禁忌 → 椎动脉与脊髓：两条路径，一条红线」走一遍本章判据",
-                  "chars": 865
+                  "chars": 943
                 },
                 {
                   "kind": "prompt",
@@ -20042,14 +20042,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/06-jianbu/outputs/prompt-06-jianbu.md",
                   "title": "抬不起来的肩，先分关节囊还是肌腱 · 提示词",
                   "description": null,
-                  "chars": 1162
+                  "chars": 1182
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/06-jianbu/outputs/skill-jianbu.md",
                   "title": "抬不起来的肩，先分关节囊还是肌腱",
                   "description": "抬不起来的肩，先分关节囊还是肌腱——按「四种病，一条由轻到重的排列 → 肩周炎：三期与三证 → 肩袖：一条肌腱的三种命运 → 撞击：一个间隙的狭窄；三者两条线分岔」走一遍本章判据",
-                  "chars": 1055
+                  "chars": 1071
                 }
               ]
             },
@@ -20062,14 +20062,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/07-yaobei/outputs/prompt-07-yaobei.md",
                   "title": "「捶着舒服」是一条诊断线索 · 提示词",
                   "description": null,
-                  "chars": 1066
+                  "chars": 1086
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/07-yaobei/outputs/skill-yaobei.md",
                   "title": "「捶着舒服」是一条诊断线索",
                   "description": "「捶着舒服」是一条诊断线索——按「急性腰扭伤：先分清伤了哪一组 → 腰肌劳损：一个「没有体征的病」 → 小关节紊乱：一次「错缝」 → 第三腰椎横突综合征：一个「点」的病」走一遍本章判据",
-                  "chars": 962
+                  "chars": 978
                 }
               ]
             },
@@ -20082,14 +20082,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/08-xihuai/outputs/prompt-08-xihuai.md",
                   "title": "崴脚要分级，不稳比痛更要紧 · 提示词",
                   "description": null,
-                  "chars": 1108
+                  "chars": 1128
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/08-xihuai/outputs/skill-xihuai.md",
                   "title": "崴脚要分级，不稳比痛更要紧",
                   "description": "崴脚要分级，不稳比痛更要紧——按「首诊排除：排骨、排感染、再谈筋 → 侧副韧带：30° 看韧带，0° 看整体 → 交叉韧带：一条「打软腿」的三条线索 → 半月板：交锁是一个硬指征」走一遍本章判据",
-                  "chars": 1004
+                  "chars": 1020
                 }
               ]
             },
@@ -20102,14 +20102,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/09-qita/outputs/prompt-09-qita.md",
                   "title": "小部位靠结构定位，不靠痛点定位 · 提示词",
                   "description": null,
-                  "chars": 931
+                  "chars": 951
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/09-qita/outputs/skill-qita.md",
                   "title": "小部位靠结构定位，不靠痛点定位",
                   "description": "小部位靠结构定位，不靠痛点定位——按「把病名背后那根结构提到前面 → 三问：结构、加载、通道还是炎症 → 麻与木：性质本身有定位价值 → 最容易误判的那一个」走一遍本章判据",
-                  "chars": 823
+                  "chars": 839
                 }
               ]
             },
@@ -20122,14 +20122,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/prompt-10-kangfu.md",
                   "title": "康复是在正确的时间给正确的负荷 · 提示词",
                   "description": null,
-                  "chars": 1058
+                  "chars": 1059
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/skill-kangfu.md",
                   "title": "康复是在正确的时间给正确的负荷",
                   "description": "康复是在正确的时间给正确的负荷——按「三个变量：时间、剂量、反馈 → 三期的判据是肿、痛、活动度，不是天数 → 预防分三级，复发落在第三级 → 宣教：四句话」走一遍本章判据",
-                  "chars": 951
+                  "chars": 948
                 },
                 {
                   "kind": "prompt",
@@ -20164,14 +20164,14 @@
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/01-shoufa-jichu/outputs/prompt-01-shoufa-jichu.md",
                   "title": "手法不是力气活：四个字约束的是一组物理量 · 提示词",
                   "description": null,
-                  "chars": 988
+                  "chars": 1009
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/01-shoufa-jichu/outputs/skill-shoufa-jichu.md",
                   "title": "手法不是力气活：四个字约束的是一组物理量",
                   "description": "手法不是力气活：四个字约束的是一组物理量——按「四个字各管一个量，不是四条并列的美德 → 四对三：多出来的那一格是时间 → 刺激量是三个量的乘积，不是一个数 → 得气是信号，不是指标」走一遍本章判据",
-                  "chars": 880
+                  "chars": 897
                 }
               ]
             },
@@ -20184,14 +20184,14 @@
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/02-zhenggu-bafa/outputs/prompt-02-zhenggu-bafa.md",
                   "title": "八法是六条，而且是一条链：断在「摸」上，后面全错 · 提示词",
                   "description": null,
-                  "chars": 862
+                  "chars": 883
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/02-zhenggu-bafa/outputs/skill-zhenggu-bafa.md",
                   "title": "八法是六条，而且是一条链：断在「摸」上，后面全错",
                   "description": "八法是六条，而且是一条链：断在「摸」上，后面全错——按「六目与八名：计数之争透露的是结构 → 三段链：摸—位置—气血 → 力度与时间随段而变，这条梯度比分类更有用 → 译成三类手法，丢掉了什么」走一遍本章判据",
-                  "chars": 750
+                  "chars": 767
                 }
               ]
             },
@@ -20204,14 +20204,14 @@
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/03-ruanzuzhi-shoufa/outputs/prompt-03-ruanzuzhi-shoufa.md",
                   "title": "「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大 · 提示词",
                   "description": null,
-                  "chars": 1030
+                  "chars": 1051
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/03-ruanzuzhi-shoufa/outputs/skill-ruanzuzhi-shoufa.md",
                   "title": "「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大",
                   "description": "「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大——按「三个变量：着力面、层次、时间 → 痉挛、粘连、挛缩：三种对象，三种解法 → 手法名与手法的分工：几个容易混的地方 → 急性期与恢复期：一条由原文划出的界」走一遍本章判据",
-                  "chars": 915
+                  "chars": 932
                 }
               ]
             },
@@ -20224,14 +20224,14 @@
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/04-zhenggu-shoufa/outputs/prompt-04-zhenggu-shoufa.md",
                   "title": "复位不是「推回去」，是把四个方向的移位逐个消到容差以内 · 提示词",
                   "description": null,
-                  "chars": 936
+                  "chars": 957
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/04-zhenggu-shoufa/outputs/skill-zhenggu-shoufa.md",
                   "title": "复位不是「推回去」，是把四个方向的移位逐个消到容差以内",
                   "description": "复位不是「推回去」，是把四个方向的移位逐个消到容差以内——按「四种移位，四种力学 → 牵引不是手法之一，是前置条件 → 容差表：两种复位标准的差别在「可让步项」 → 上骱：脱位整复是另一类」走一遍本章判据",
-                  "chars": 823
+                  "chars": 840
                 }
               ]
             },
@@ -20244,14 +20244,14 @@
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/05-jingjian/outputs/prompt-05-jingjian.md",
                   "title": "颈肩的风险不在手上，在筛上 · 提示词",
                   "description": null,
-                  "chars": 935
+                  "chars": 956
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/05-jingjian/outputs/skill-jingjian.md",
                   "title": "颈肩的风险不在手上，在筛上",
                   "description": "颈肩的风险不在手上，在筛上——按「三段解剖，一段风险 → 落枕：判据在「没有什么」 → 肩关节周围炎：三期决定手法强弱 → 肩袖损伤与肩峰撞击：鉴别先于手法」走一遍本章判据",
-                  "chars": 830
+                  "chars": 847
                 }
               ]
             },
@@ -20264,14 +20264,14 @@
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/06-yaotui/outputs/prompt-06-yaotui.md",
                   "title": "腰腿痛有一半时间在做鉴别，鉴别没做完就不动手 · 提示词",
                   "description": null,
-                  "chars": 997
+                  "chars": 1018
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/06-yaotui/outputs/skill-yaotui.md",
                   "title": "腰腿痛有一半时间在做鉴别，鉴别没做完就不动手",
                   "description": "腰腿痛有一半时间在做鉴别，鉴别没做完就不动手——按「压痛的位置就是诊断的位置 → 小关节紊乱：整复后即刻缓解的那一类 → 第三腰椎横突综合征：只松不整 → 急性腰扭伤与腰肌劳损：同一个腰，两个相反的方向」走一遍本章判据",
-                  "chars": 881
+                  "chars": 898
                 }
               ]
             },
@@ -20284,14 +20284,14 @@
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/07-guanjie-songdong/outputs/prompt-07-guanjie-songdong.md",
                   "title": "松动不改位置，只改活动度：这条界划错，处方就错 · 提示词",
                   "description": null,
-                  "chars": 950
+                  "chars": 971
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/07-guanjie-songdong/outputs/skill-guanjie-songdong.md",
                   "title": "松动不改位置，只改活动度：这条界划错，处方就错",
                   "description": "松动不改位置，只改活动度：这条界划错，处方就错——按「一条界：落点在活动度，不在位置 → 五级：一把量「力与位移」的尺 → 分级管剂量，摸法管靶点 → 松动的风险与整复不同」走一遍本章判据",
-                  "chars": 843
+                  "chars": 860
                 }
               ]
             },
@@ -20304,14 +20304,14 @@
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/08-xiaoer-shoufa/outputs/prompt-08-xiaoer-shoufa.md",
                   "title": "小儿的手法清单短得多，因为最薄的一层是骺板 · 提示词",
                   "description": null,
-                  "chars": 971
+                  "chars": 992
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/08-xiaoer-shoufa/outputs/skill-xiaoer-shoufa.md",
                   "title": "小儿的手法清单短得多，因为最薄的一层是骺板",
                   "description": "小儿的手法清单短得多，因为最薄的一层是骺板——按「以骨是否成熟划界，不以年龄划界 → 生长板：四层结构，一个最弱的界面 → 五型与两种生长阻滞 → 复位标准里必须有一项是「保护骺板」」走一遍本章判据",
-                  "chars": 863
+                  "chars": 880
                 }
               ]
             },
@@ -20324,14 +20324,14 @@
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/09-fengxian-jinji/outputs/prompt-09-fengxian-jinji.md",
                   "title": "手法是主动加荷：先排危险，再谈手法 · 提示词",
                   "description": null,
-                  "chars": 926
+                  "chars": 947
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/09-fengxian-jinji/outputs/skill-fengxian-jinji.md",
                   "title": "手法是主动加荷：先排危险，再谈手法",
                   "description": "手法是主动加荷：先排危险，再谈手法——按「三层，三种处置 → 顺序：红旗在前，因为它的漏诊代价不可逆 → 相对禁忌的用法：逐格改，不整体降级 → 停手信号：手感先于仪器」走一遍本章判据",
-                  "chars": 823
+                  "chars": 840
                 }
               ]
             },
@@ -20344,14 +20344,14 @@
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/10-pingjia/outputs/prompt-10-pingjia.md",
                   "title": "「好多了」不是结论：没有时点的疗效，等于没有疗效 · 提示词",
                   "description": null,
-                  "chars": 877
+                  "chars": 899
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/10-pingjia/outputs/skill-pingjia.md",
                   "title": "「好多了」不是结论：没有时点的疗效，等于没有疗效",
                   "description": "「好多了」不是结论：没有时点的疗效，等于没有疗效——按「两个终点，一个归因 → 把「有效」拆成三个量 → 指标要分域，不分域就会用一个数代替全部 → 疗程是复评节点，不是承诺的时长」走一遍本章判据",
-                  "chars": 759
+                  "chars": 777
                 }
               ]
             }
@@ -20800,14 +20800,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/prompt-10-kangfu.md",
                   "title": "康复是在正确的时间给正确的负荷 · 提示词",
                   "description": null,
-                  "chars": 1058
+                  "chars": 1059
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/skill-kangfu.md",
                   "title": "康复是在正确的时间给正确的负荷",
                   "description": "康复是在正确的时间给正确的负荷——按「三个变量：时间、剂量、反馈 → 三期的判据是肿、痛、活动度，不是天数 → 预防分三级，复发落在第三级 → 宣教：四句话」走一遍本章判据",
-                  "chars": 951
+                  "chars": 948
                 },
                 {
                   "kind": "prompt",
@@ -25787,14 +25787,14 @@
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/01-xuanti-wentihua/outputs/prompt-01-xuanti-wentihua.md",
                   "title": "好选题不是灵感，是把一句抱怨压成一个能算的缺口 · 提示词",
                   "description": null,
-                  "chars": 740
+                  "chars": 760
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/01-xuanti-wentihua/outputs/skill-xuanti-wentihua.md",
                   "title": "好选题不是灵感，是把一句抱怨压成一个能算的缺口",
                   "description": "好选题不是灵感，是把一句抱怨压成一个能算的缺口——按「抱怨和缺口之间隔着一张四槽位表 → 每个槽位要写到什么颗粒度 → 三条判据决定这个题能不能开 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 640
+                  "chars": 656
                 }
               ]
             },
@@ -25807,14 +25807,14 @@
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/02-liangxing-sheji/outputs/prompt-02-liangxing-sheji.md",
                   "title": "设计类型不是等级表，是你要替哪种错误付账 · 提示词",
                   "description": null,
-                  "chars": 650
+                  "chars": 641
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/02-liangxing-sheji/outputs/skill-liangxing-sheji.md",
                   "title": "设计类型不是等级表，是你要替哪种错误付账",
                   "description": "设计类型不是等级表，是你要替哪种错误付账——按「设计是错误清单，不是难度阶梯 → 四种设计各自挡住什么、放开什么 → 四种偏倚的来路与对应的设计动作 → 三问定档，落地留痕」走一遍本章判据",
-                  "chars": 553
+                  "chars": 540
                 }
               ]
             },
@@ -25827,14 +25827,14 @@
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/03-zhixing-fangtan/outputs/prompt-03-zhixing-fangtan.md",
                   "title": "质性研究不是聊天，是把重复说的话听成结构 · 提示词",
                   "description": null,
-                  "chars": 664
+                  "chars": 684
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/03-zhixing-fangtan/outputs/skill-zhixing-fangtan.md",
                   "title": "质性研究不是聊天，是把重复说的话听成结构",
                   "description": "质性研究不是聊天，是把重复说的话听成结构——按「访谈要问出的是说法的边界，不是答案 → 抽样与饱和的判据 → 从码到主题的三步与留痕 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 567
+                  "chars": 583
                 }
               ]
             },
@@ -25847,14 +25847,14 @@
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/04-liangbiao-xinxiao/outputs/prompt-04-liangbiao-xinxiao.md",
                   "title": "量表不是尺子，是一份带刻度的说法 · 提示词",
                   "description": null,
-                  "chars": 607
+                  "chars": 655
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/04-liangbiao-xinxiao/outputs/skill-liangbiao-xinxiao.md",
                   "title": "量表不是尺子，是一份带刻度的说法",
                   "description": "量表不是尺子，是一份带刻度的说法——按「先问它测的是不是你要测的那件事 → 信度三种、效度五种的最低要求 → 跨文化调适、计分与换算 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 516
+                  "chars": 560
                 }
               ]
             },
@@ -25867,14 +25867,14 @@
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/05-xunzheng-fenji/outputs/prompt-05-xunzheng-fenji.md",
                   "title": "证据等级回答的是有多可信，不是该不该做 · 提示词",
                   "description": null,
-                  "chars": 609
+                  "chars": 629
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/05-xunzheng-fenji/outputs/skill-xunzheng-fenji.md",
                   "title": "证据等级回答的是有多可信，不是该不该做",
                   "description": "证据等级回答的是有多可信，不是该不该做——按「两个维度不能压成一个数 → 确定性因何降级 → 从证据到推荐：三项判断与写入方式 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 512
+                  "chars": 528
                 }
               ]
             },
@@ -25887,14 +25887,14 @@
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/06-jiansuo-xitong/outputs/prompt-06-jiansuo-xitong.md",
                   "title": "检索式写不出来的那一块，就是你没想清的那一块 · 提示词",
                   "description": null,
-                  "chars": 632
+                  "chars": 619
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/06-jiansuo-xitong/outputs/skill-jiansuo-xitong.md",
                   "title": "检索式写不出来的那一块，就是你没想清的那一块",
                   "description": "检索式写不出来的那一块，就是你没想清的那一块——按「检索式的四块积木 → 五个来源与三种补漏 → 两道筛选门与一致性 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 532
+                  "chars": 515
                 }
               ]
             },
@@ -25907,14 +25907,14 @@
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/07-zhuanhua-shijian/outputs/prompt-07-zhuanhua-shijian.md",
                   "title": "证据不会自己走进病房，它要先被改写成一句能执行的指令 · 提示词",
                   "description": null,
-                  "chars": 689
+                  "chars": 677
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/07-zhuanhua-shijian/outputs/skill-zhuanhua-shijian.md",
                   "title": "证据不会自己走进病房，它要先被改写成一句能执行的指令",
                   "description": "证据不会自己走进病房，它要先被改写成一句能执行的指令——按「推荐、动作、留痕：三级改写 → 障碍评估的四类与分档 → 试运行与复盘：判据 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 587
+                  "chars": 571
                 }
               ]
             },
@@ -25927,14 +25927,14 @@
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/08-lunli-shencha/outputs/prompt-08-lunli-shencha.md",
                   "title": "伦理审查不是盖章，是替不能到场的人提问 · 提示词",
                   "description": null,
-                  "chars": 684
+                  "chars": 704
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/15-huli-yanjiu-zhengxun/chapters/08-lunli-shencha/outputs/skill-lunli-shencha.md",
                   "title": "伦理审查不是盖章，是替不能到场的人提问",
                   "description": "伦理审查不是盖章，是替不能到场的人提问——按「审查问的是四个问题 → 同意书要写到什么颗粒度 → 弱势人群与免除知情的边界 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 586
+                  "chars": 602
                 }
               ]
             }
@@ -45486,14 +45486,14 @@
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/01-e141/outputs/prompt-01-e141.md",
                   "title": "咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链 · 提示词",
                   "description": null,
-                  "chars": 1179
+                  "chars": 1200
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/01-e141/outputs/skill-e141.md",
                   "title": "咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链",
                   "description": "咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链——按「咽与喉：六个字分开的两条通道 → 七环：一条链，七种坏法 → 三本：心主、肺门、肾根 → 经络：七条经把咽喉接回脏腑」走一遍本章判据",
-                  "chars": 1056
+                  "chars": 1073
                 }
               ]
             },
@@ -45506,14 +45506,14 @@
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/02-e142/outputs/prompt-02-e142.md",
                   "title": "咽喉病的病因病机：火在末梢，水在源头 · 提示词",
                   "description": null,
-                  "chars": 927
+                  "chars": 988
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/02-e142/outputs/skill-e142.md",
                   "title": "咽喉病的病因病机：火在末梢，水在源头",
                   "description": "咽喉病的病因病机：火在末梢，水在源头——按「三层因：每一层回答一个不同的问题 → 外因四条路：风寒、风热、燥、疫毒 → 内因四条：热、虚、痰瘀、郁 → 病机三字：壅、损、结」走一遍本章判据",
-                  "chars": 815
+                  "chars": 872
                 }
               ]
             },
@@ -45526,14 +45526,14 @@
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/03-e143/outputs/prompt-03-e143.md",
                   "title": "咽喉病的辨证：一个「咽干」可以指三个脏 · 提示词",
                   "description": null,
-                  "chars": 935
+                  "chars": 956
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/03-e143/outputs/skill-e143.md",
                   "title": "咽喉病的辨证：一个「咽干」可以指三个脏",
                   "description": "咽喉病的辨证：一个「咽干」可以指三个脏——按「三层读法，次序不能倒 → 八纲：三问定方向 → 脏腑：四条经，和三个「分不清」 → 把红、肿、白、痰、声读成物」走一遍本章判据",
-                  "chars": 822
+                  "chars": 839
                 }
               ]
             },
@@ -45546,14 +45546,14 @@
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/04-e144/outputs/prompt-04-e144.md",
                   "title": "咽喉病的治法：「内治为主、外治为辅」在急症里会害人 · 提示词",
                   "description": null,
-                  "chars": 868
+                  "chars": 889
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/04-e144/outputs/skill-e144.md",
                   "title": "咽喉病的治法：「内治为主、外治为辅」在急症里会害人",
                   "description": "咽喉病的治法：「内治为主、外治为辅」在急症里会害人——按「内治四条路：每条都要有依据 → 外治三法：面、点、腔 → 针灸与刺血：辅助的位置 → 五道闸门：串行，不是并行」走一遍本章判据",
-                  "chars": 749
+                  "chars": 766
                 }
               ]
             },
@@ -45566,14 +45566,14 @@
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/05-e145/outputs/prompt-05-e145.md",
                   "title": "喉痹与乳蛾：两个被互相替代得最随意的病名 · 提示词",
                   "description": null,
-                  "chars": 987
+                  "chars": 1008
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/05-e145/outputs/skill-e145.md",
                   "title": "喉痹与乳蛾：两个被互相替代得最随意的病名",
                   "description": "喉痹与乳蛾：两个被互相替代得最随意的病名——按「四个病名，先分病位 → 急喉痹：三型，看红、痛、热的配比 → 慢喉痹：三型，看干、痰、虚的偏向 → 乳蛾：急看脓成未成，慢看阴虚脾虚」走一遍本章判据",
-                  "chars": 873
+                  "chars": 890
                 }
               ]
             },
@@ -45586,14 +45586,14 @@
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/06-e146/outputs/prompt-06-e146.md",
                   "title": "喉喑与失音：「开音」是结果，不是一组药 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 944
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/06-e146/outputs/skill-e146.md",
                   "title": "喉喑与失音：「开音」是结果，不是一组药",
                   "description": "喉喑与失音：「开音」是结果，不是一组药——按「先说清刻度，再说清层次 → 金实不鸣：暴喑三型 → 金破不鸣：久喑三型 → 时间是诊断线，不是治疗线」走一遍本章判据",
-                  "chars": 810
+                  "chars": 827
                 }
               ]
             },
@@ -45606,14 +45606,14 @@
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/07-e147/outputs/prompt-07-e147.md",
                   "title": "声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账 · 提示词",
                   "description": null,
-                  "chars": 1082
+                  "chars": 1103
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/07-e147/outputs/skill-e147.md",
                   "title": "声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账",
                   "description": "声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账——按「四种病变：一条链，四个落点 → 中医的对应：六型，和对读里的三个不等号 → 用嗓卫生：四条能自查的规则 → 职业用嗓：三层，不是一张清单」走一遍本章判据",
-                  "chars": 958
+                  "chars": 975
                 }
               ]
             },
@@ -45626,14 +45626,14 @@
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/08-e148/outputs/prompt-08-e148.md",
                   "title": "咽喉急症与调护：先保气道，其余一切后推 · 提示词",
                   "description": null,
-                  "chars": 876
+                  "chars": 897
                 },
                 {
                   "kind": "skill",
                   "file": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/08-e148/outputs/skill-e148.md",
                   "title": "咽喉急症与调护：先保气道，其余一切后推",
                   "description": "咽喉急症与调护：先保气道，其余一切后推——按「病名：急喉风，与它对应的那件事 → 四度：把「急」变成一个能交接的刻度 → 六步与三不做 → 「不行就转」：四档判据与一条反判据」走一遍本章判据",
-                  "chars": 763
+                  "chars": 780
                 }
               ]
             }
@@ -49879,14 +49879,14 @@
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/prompt-05-jingbu.md",
                   "title": "颈部的手法，先学会不做 · 提示词",
                   "description": null,
-                  "chars": 967
+                  "chars": 1049
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/skill-jingbu.md",
                   "title": "颈部的手法，先学会不做",
                   "description": "颈部的手法，先学会不做——按「落枕：一个症状名，不是诊断终点 → 扭挫伤：先证明没有骨折 → 颈椎病六型：分型的用处是禁忌 → 椎动脉与脊髓：两条路径，一条红线」走一遍本章判据",
-                  "chars": 865
+                  "chars": 943
                 },
                 {
                   "kind": "prompt",
@@ -63745,7 +63745,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1160
+      "chars": 1195
     },
     {
       "dept": "中药系",
@@ -63760,7 +63760,7 @@
       "name": "huoxue-huayu",
       "description": "活血化瘀的位置编码在节内，肝经 23 味无一处例外——按「23 味、4 节：编号编在节内，节序就是强度序 → 肝经 23 味无一处例外：全书最集中的一栏 → 气与味：温 10、辛 11，寒只有 2 味 → 剂量与毒：0.03g 到 30g，四味标毒全在后两节」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1050
+      "chars": 1085
     },
     {
       "dept": "中药系",
@@ -63895,7 +63895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1232
+      "chars": 1187
     },
     {
       "dept": "中药系",
@@ -63910,7 +63910,7 @@
       "name": "xingneng-bianma",
       "description": "性味归经编成 21 维：余弦排得出描述邻近，排不出可以替换——按「21 维的构造：气 1 维、味 8 维、归经 12 维 → 287 味的真实分布：肝 139 居首，气分九档 → 余弦的四个读法：人参像人参，当归不像白芍 → 21 维里没有的三件事：剂量、炮制、配伍」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1120
+      "chars": 1075
     },
     {
       "dept": "中药系",
@@ -63925,7 +63925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1220
+      "chars": 1228
     },
     {
       "dept": "中药系",
@@ -63940,7 +63940,7 @@
       "name": "caiyao-zhijian",
       "description": "五道闸算出 3.341 分：四道是常数，只有炮制在动——按「五章 26 节 4,266 字：五道闸都写在「类」上，不写在「味」上 → 五道闸的通过率：0.0%、36.6%、99.3%、99.3%、99.0% → 341 分不是「67% 完成度」：280 味的得分就是「3 加炮制闸」 → 剂量：26 个上界档、0.004g 到 120g，而 76.3% 落在 6–15g」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1110
+      "chars": 1118
     },
     {
       "dept": "中药系",
@@ -67885,7 +67885,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 935
+      "chars": 1033
     },
     {
       "dept": "中药系",
@@ -67900,7 +67900,7 @@
       "name": "lujing-zhiku",
       "description": "研发失败多数不是做不出药，而是证不出可复现——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 828
+      "chars": 922
     },
     {
       "dept": "中药系",
@@ -67915,7 +67915,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 986
+      "chars": 1078
     },
     {
       "dept": "中药系",
@@ -67930,7 +67930,7 @@
       "name": "gacp-yaocai",
       "description": "源头记录写不到地块，批间一致性就只是这三批的运气——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 875
+      "chars": 963
     },
     {
       "dept": "中药系",
@@ -67945,7 +67945,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 991
+      "chars": 1117
     },
     {
       "dept": "中药系",
@@ -67960,7 +67960,7 @@
       "name": "gmp-shengchan",
       "description": "GMP 的水平不看厂房，看换一个班组能否做出等价的批——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 881
+      "chars": 1003
     },
     {
       "dept": "中药系",
@@ -67975,7 +67975,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1011
+      "chars": 1065
     },
     {
       "dept": "中药系",
@@ -67990,7 +67990,7 @@
       "name": "zhiliang-biaozhiwu",
       "description": "标准成熟的标志是别人拿它去检别的批次，结论和你一致——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 906
+      "chars": 956
     },
     {
       "dept": "中药系",
@@ -68005,7 +68005,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1005
+      "chars": 1054
     },
     {
       "dept": "中药系",
@@ -68020,7 +68020,7 @@
       "name": "wuranwu-canyu",
       "description": "污染物的控制成本是反的：源头拦最便宜，成品检最贵——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 896
+      "chars": 941
     },
     {
       "dept": "中药系",
@@ -68035,7 +68035,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 957
+      "chars": 977
     },
     {
       "dept": "中药系",
@@ -68050,7 +68050,7 @@
       "name": "shangshi-jiankong",
       "description": "监测的价值不在发现报告，在把信号闭成环——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 857
+      "chars": 873
     },
     {
       "dept": "中药系",
@@ -68065,7 +68065,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1017
+      "chars": 1095
     },
     {
       "dept": "中药系",
@@ -68080,7 +68080,7 @@
       "name": "zhuce-ziliao",
       "description": "资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 904
+      "chars": 978
     },
     {
       "dept": "中药系",
@@ -68095,7 +68095,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1068
+      "chars": 1081
     },
     {
       "dept": "中药系",
@@ -68110,7 +68110,7 @@
       "name": "chanye-jiaofu",
       "description": "移交完成的标志不是签收，是别人独立做出一批合格产品——按「移交要交出四样东西，少一样就不算交 → 产业化要过三道坎：放大、供应、成本 → 卡点清单：让没参与的人做一次，记下他卡在哪 → 分层披露与单点依赖：能交出去，又不至于失控」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 958
+      "chars": 967
     },
     {
       "dept": "中药系",
@@ -79135,7 +79135,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 902
+      "chars": 911
     },
     {
       "dept": "骨伤系",
@@ -79150,7 +79150,7 @@
       "name": "jinshang-zonglun",
       "description": "筋伤不是「软组织损伤」的同义词——按「同一个「筋」字，三个观察距离 → 四类范围，四把尺子 → 为什么不能画等号：丢掉的五样东西 → 四条接口，划出边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 806
+      "chars": 811
     },
     {
       "dept": "骨伤系",
@@ -79165,7 +79165,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 932
+      "chars": 952
     },
     {
       "dept": "骨伤系",
@@ -79180,7 +79180,7 @@
       "name": "bingli-fenqi",
       "description": "分期的尺子是肿、痛、活动度，不是日历——按「五类病理：一条线由轻到重、由实到虚 → 由瘀到虚：一条主线 → 三期：默认时间窗与三条禁令 → 期不等于证」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 829
+      "chars": 845
     },
     {
       "dept": "骨伤系",
@@ -79195,7 +79195,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 874
+      "chars": 894
     },
     {
       "dept": "骨伤系",
@@ -79210,7 +79210,7 @@
       "name": "zhencha",
       "description": "压痛点的位置，比疼了多久更有信息量——按「四诊在筋伤里的分工 → 三样可量、三样不可量 → 特殊试验：改变概率，不给结论 → 危险信号是一票否决」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 767
+      "chars": 783
     },
     {
       "dept": "骨伤系",
@@ -79225,7 +79225,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 901
+      "chars": 921
     },
     {
       "dept": "骨伤系",
@@ -79240,7 +79240,7 @@
       "name": "shoufa-guding",
       "description": "手法的水平不在力度，在边界——按「三类分工与四要素 → 四条力的参数 → 固定：三件事与一个对价 → 三栏边界：适应证、慎用、绝对禁忌」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 804
+      "chars": 820
     },
     {
       "dept": "骨伤系",
@@ -79255,7 +79255,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 967
+      "chars": 1049
     },
     {
       "dept": "骨伤系",
@@ -79270,7 +79270,7 @@
       "name": "jingbu",
       "description": "颈部的手法，先学会不做——按「落枕：一个症状名，不是诊断终点 → 扭挫伤：先证明没有骨折 → 颈椎病六型：分型的用处是禁忌 → 椎动脉与脊髓：两条路径，一条红线」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 865
+      "chars": 943
     },
     {
       "dept": "骨伤系",
@@ -79285,7 +79285,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1162
+      "chars": 1182
     },
     {
       "dept": "骨伤系",
@@ -79300,7 +79300,7 @@
       "name": "jianbu",
       "description": "抬不起来的肩，先分关节囊还是肌腱——按「四种病，一条由轻到重的排列 → 肩周炎：三期与三证 → 肩袖：一条肌腱的三种命运 → 撞击：一个间隙的狭窄；三者两条线分岔」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1055
+      "chars": 1071
     },
     {
       "dept": "骨伤系",
@@ -79315,7 +79315,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1066
+      "chars": 1086
     },
     {
       "dept": "骨伤系",
@@ -79330,7 +79330,7 @@
       "name": "yaobei",
       "description": "「捶着舒服」是一条诊断线索——按「急性腰扭伤：先分清伤了哪一组 → 腰肌劳损：一个「没有体征的病」 → 小关节紊乱：一次「错缝」 → 第三腰椎横突综合征：一个「点」的病」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 962
+      "chars": 978
     },
     {
       "dept": "骨伤系",
@@ -79345,7 +79345,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1108
+      "chars": 1128
     },
     {
       "dept": "骨伤系",
@@ -79360,7 +79360,7 @@
       "name": "xihuai",
       "description": "崴脚要分级，不稳比痛更要紧——按「首诊排除：排骨、排感染、再谈筋 → 侧副韧带：30° 看韧带，0° 看整体 → 交叉韧带：一条「打软腿」的三条线索 → 半月板：交锁是一个硬指征」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1004
+      "chars": 1020
     },
     {
       "dept": "骨伤系",
@@ -79375,7 +79375,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 931
+      "chars": 951
     },
     {
       "dept": "骨伤系",
@@ -79390,7 +79390,7 @@
       "name": "qita",
       "description": "小部位靠结构定位，不靠痛点定位——按「把病名背后那根结构提到前面 → 三问：结构、加载、通道还是炎症 → 麻与木：性质本身有定位价值 → 最容易误判的那一个」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 823
+      "chars": 839
     },
     {
       "dept": "骨伤系",
@@ -79405,7 +79405,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1058
+      "chars": 1059
     },
     {
       "dept": "骨伤系",
@@ -79420,7 +79420,7 @@
       "name": "kangfu",
       "description": "康复是在正确的时间给正确的负荷——按「三个变量：时间、剂量、反馈 → 三期的判据是肿、痛、活动度，不是天数 → 预防分三级，复发落在第三级 → 宣教：四句话」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 951
+      "chars": 948
     },
     {
       "dept": "骨伤系",
@@ -79435,7 +79435,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 988
+      "chars": 1009
     },
     {
       "dept": "骨伤系",
@@ -79450,7 +79450,7 @@
       "name": "shoufa-jichu",
       "description": "手法不是力气活：四个字约束的是一组物理量——按「四个字各管一个量，不是四条并列的美德 → 四对三：多出来的那一格是时间 → 刺激量是三个量的乘积，不是一个数 → 得气是信号，不是指标」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 880
+      "chars": 897
     },
     {
       "dept": "骨伤系",
@@ -79465,7 +79465,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 862
+      "chars": 883
     },
     {
       "dept": "骨伤系",
@@ -79480,7 +79480,7 @@
       "name": "zhenggu-bafa",
       "description": "八法是六条，而且是一条链：断在「摸」上，后面全错——按「六目与八名：计数之争透露的是结构 → 三段链：摸—位置—气血 → 力度与时间随段而变，这条梯度比分类更有用 → 译成三类手法，丢掉了什么」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 750
+      "chars": 767
     },
     {
       "dept": "骨伤系",
@@ -79495,7 +79495,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1030
+      "chars": 1051
     },
     {
       "dept": "骨伤系",
@@ -79510,7 +79510,7 @@
       "name": "ruanzuzhi-shoufa",
       "description": "「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大——按「三个变量：着力面、层次、时间 → 痉挛、粘连、挛缩：三种对象，三种解法 → 手法名与手法的分工：几个容易混的地方 → 急性期与恢复期：一条由原文划出的界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 915
+      "chars": 932
     },
     {
       "dept": "骨伤系",
@@ -79525,7 +79525,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 936
+      "chars": 957
     },
     {
       "dept": "骨伤系",
@@ -79540,7 +79540,7 @@
       "name": "zhenggu-shoufa",
       "description": "复位不是「推回去」，是把四个方向的移位逐个消到容差以内——按「四种移位，四种力学 → 牵引不是手法之一，是前置条件 → 容差表：两种复位标准的差别在「可让步项」 → 上骱：脱位整复是另一类」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 823
+      "chars": 840
     },
     {
       "dept": "骨伤系",
@@ -79555,7 +79555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 935
+      "chars": 956
     },
     {
       "dept": "骨伤系",
@@ -79570,7 +79570,7 @@
       "name": "jingjian",
       "description": "颈肩的风险不在手上，在筛上——按「三段解剖，一段风险 → 落枕：判据在「没有什么」 → 肩关节周围炎：三期决定手法强弱 → 肩袖损伤与肩峰撞击：鉴别先于手法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 830
+      "chars": 847
     },
     {
       "dept": "骨伤系",
@@ -79585,7 +79585,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 997
+      "chars": 1018
     },
     {
       "dept": "骨伤系",
@@ -79600,7 +79600,7 @@
       "name": "yaotui",
       "description": "腰腿痛有一半时间在做鉴别，鉴别没做完就不动手——按「压痛的位置就是诊断的位置 → 小关节紊乱：整复后即刻缓解的那一类 → 第三腰椎横突综合征：只松不整 → 急性腰扭伤与腰肌劳损：同一个腰，两个相反的方向」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 881
+      "chars": 898
     },
     {
       "dept": "骨伤系",
@@ -79615,7 +79615,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 950
+      "chars": 971
     },
     {
       "dept": "骨伤系",
@@ -79630,7 +79630,7 @@
       "name": "guanjie-songdong",
       "description": "松动不改位置，只改活动度：这条界划错，处方就错——按「一条界：落点在活动度，不在位置 → 五级：一把量「力与位移」的尺 → 分级管剂量，摸法管靶点 → 松动的风险与整复不同」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 843
+      "chars": 860
     },
     {
       "dept": "骨伤系",
@@ -79645,7 +79645,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 971
+      "chars": 992
     },
     {
       "dept": "骨伤系",
@@ -79660,7 +79660,7 @@
       "name": "xiaoer-shoufa",
       "description": "小儿的手法清单短得多，因为最薄的一层是骺板——按「以骨是否成熟划界，不以年龄划界 → 生长板：四层结构，一个最弱的界面 → 五型与两种生长阻滞 → 复位标准里必须有一项是「保护骺板」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 863
+      "chars": 880
     },
     {
       "dept": "骨伤系",
@@ -79675,7 +79675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 926
+      "chars": 947
     },
     {
       "dept": "骨伤系",
@@ -79690,7 +79690,7 @@
       "name": "fengxian-jinji",
       "description": "手法是主动加荷：先排危险，再谈手法——按「三层，三种处置 → 顺序：红旗在前，因为它的漏诊代价不可逆 → 相对禁忌的用法：逐格改，不整体降级 → 停手信号：手感先于仪器」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 823
+      "chars": 840
     },
     {
       "dept": "骨伤系",
@@ -79705,7 +79705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 877
+      "chars": 899
     },
     {
       "dept": "骨伤系",
@@ -79720,7 +79720,7 @@
       "name": "pingjia",
       "description": "「好多了」不是结论：没有时点的疗效，等于没有疗效——按「两个终点，一个归因 → 把「有效」拆成三个量 → 指标要分域，不分域就会用一个数代替全部 → 疗程是复评节点，不是承诺的时长」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 759
+      "chars": 777
     },
     {
       "dept": "骨伤系",
@@ -86605,7 +86605,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 740
+      "chars": 760
     },
     {
       "dept": "护理系",
@@ -86620,7 +86620,7 @@
       "name": "xuanti-wentihua",
       "description": "好选题不是灵感，是把一句抱怨压成一个能算的缺口——按「抱怨和缺口之间隔着一张四槽位表 → 每个槽位要写到什么颗粒度 → 三条判据决定这个题能不能开 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 640
+      "chars": 656
     },
     {
       "dept": "护理系",
@@ -86635,7 +86635,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 650
+      "chars": 641
     },
     {
       "dept": "护理系",
@@ -86650,7 +86650,7 @@
       "name": "liangxing-sheji",
       "description": "设计类型不是等级表，是你要替哪种错误付账——按「设计是错误清单，不是难度阶梯 → 四种设计各自挡住什么、放开什么 → 四种偏倚的来路与对应的设计动作 → 三问定档，落地留痕」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 553
+      "chars": 540
     },
     {
       "dept": "护理系",
@@ -86665,7 +86665,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 664
+      "chars": 684
     },
     {
       "dept": "护理系",
@@ -86680,7 +86680,7 @@
       "name": "zhixing-fangtan",
       "description": "质性研究不是聊天，是把重复说的话听成结构——按「访谈要问出的是说法的边界，不是答案 → 抽样与饱和的判据 → 从码到主题的三步与留痕 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 567
+      "chars": 583
     },
     {
       "dept": "护理系",
@@ -86695,7 +86695,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 607
+      "chars": 655
     },
     {
       "dept": "护理系",
@@ -86710,7 +86710,7 @@
       "name": "liangbiao-xinxiao",
       "description": "量表不是尺子，是一份带刻度的说法——按「先问它测的是不是你要测的那件事 → 信度三种、效度五种的最低要求 → 跨文化调适、计分与换算 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 516
+      "chars": 560
     },
     {
       "dept": "护理系",
@@ -86725,7 +86725,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 609
+      "chars": 629
     },
     {
       "dept": "护理系",
@@ -86740,7 +86740,7 @@
       "name": "xunzheng-fenji",
       "description": "证据等级回答的是有多可信，不是该不该做——按「两个维度不能压成一个数 → 确定性因何降级 → 从证据到推荐：三项判断与写入方式 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 512
+      "chars": 528
     },
     {
       "dept": "护理系",
@@ -86755,7 +86755,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 632
+      "chars": 619
     },
     {
       "dept": "护理系",
@@ -86770,7 +86770,7 @@
       "name": "jiansuo-xitong",
       "description": "检索式写不出来的那一块，就是你没想清的那一块——按「检索式的四块积木 → 五个来源与三种补漏 → 两道筛选门与一致性 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 532
+      "chars": 515
     },
     {
       "dept": "护理系",
@@ -86785,7 +86785,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 689
+      "chars": 677
     },
     {
       "dept": "护理系",
@@ -86800,7 +86800,7 @@
       "name": "zhuanhua-shijian",
       "description": "证据不会自己走进病房，它要先被改写成一句能执行的指令——按「推荐、动作、留痕：三级改写 → 障碍评估的四类与分档 → 试运行与复盘：判据 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 587
+      "chars": 571
     },
     {
       "dept": "护理系",
@@ -86815,7 +86815,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 684
+      "chars": 704
     },
     {
       "dept": "护理系",
@@ -86830,7 +86830,7 @@
       "name": "lunli-shencha",
       "description": "伦理审查不是盖章，是替不能到场的人提问——按「审查问的是四个问题 → 同意书要写到什么颗粒度 → 弱势人群与免除知情的边界 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 586
+      "chars": 602
     },
     {
       "dept": "护理系",
@@ -109705,7 +109705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1179
+      "chars": 1200
     },
     {
       "dept": "五官口腔系",
@@ -109720,7 +109720,7 @@
       "name": "e141",
       "description": "咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链——按「咽与喉：六个字分开的两条通道 → 七环：一条链，七种坏法 → 三本：心主、肺门、肾根 → 经络：七条经把咽喉接回脏腑」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1056
+      "chars": 1073
     },
     {
       "dept": "五官口腔系",
@@ -109735,7 +109735,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 927
+      "chars": 988
     },
     {
       "dept": "五官口腔系",
@@ -109750,7 +109750,7 @@
       "name": "e142",
       "description": "咽喉病的病因病机：火在末梢，水在源头——按「三层因：每一层回答一个不同的问题 → 外因四条路：风寒、风热、燥、疫毒 → 内因四条：热、虚、痰瘀、郁 → 病机三字：壅、损、结」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 815
+      "chars": 872
     },
     {
       "dept": "五官口腔系",
@@ -109765,7 +109765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 935
+      "chars": 956
     },
     {
       "dept": "五官口腔系",
@@ -109780,7 +109780,7 @@
       "name": "e143",
       "description": "咽喉病的辨证：一个「咽干」可以指三个脏——按「三层读法，次序不能倒 → 八纲：三问定方向 → 脏腑：四条经，和三个「分不清」 → 把红、肿、白、痰、声读成物」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 822
+      "chars": 839
     },
     {
       "dept": "五官口腔系",
@@ -109795,7 +109795,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 868
+      "chars": 889
     },
     {
       "dept": "五官口腔系",
@@ -109810,7 +109810,7 @@
       "name": "e144",
       "description": "咽喉病的治法：「内治为主、外治为辅」在急症里会害人——按「内治四条路：每条都要有依据 → 外治三法：面、点、腔 → 针灸与刺血：辅助的位置 → 五道闸门：串行，不是并行」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 749
+      "chars": 766
     },
     {
       "dept": "五官口腔系",
@@ -109825,7 +109825,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 987
+      "chars": 1008
     },
     {
       "dept": "五官口腔系",
@@ -109840,7 +109840,7 @@
       "name": "e145",
       "description": "喉痹与乳蛾：两个被互相替代得最随意的病名——按「四个病名，先分病位 → 急喉痹：三型，看红、痛、热的配比 → 慢喉痹：三型，看干、痰、虚的偏向 → 乳蛾：急看脓成未成，慢看阴虚脾虚」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 873
+      "chars": 890
     },
     {
       "dept": "五官口腔系",
@@ -109855,7 +109855,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 923
+      "chars": 944
     },
     {
       "dept": "五官口腔系",
@@ -109870,7 +109870,7 @@
       "name": "e146",
       "description": "喉喑与失音：「开音」是结果，不是一组药——按「先说清刻度，再说清层次 → 金实不鸣：暴喑三型 → 金破不鸣：久喑三型 → 时间是诊断线，不是治疗线」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 810
+      "chars": 827
     },
     {
       "dept": "五官口腔系",
@@ -109885,7 +109885,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1082
+      "chars": 1103
     },
     {
       "dept": "五官口腔系",
@@ -109900,7 +109900,7 @@
       "name": "e147",
       "description": "声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账——按「四种病变：一条链，四个落点 → 中医的对应：六型，和对读里的三个不等号 → 用嗓卫生：四条能自查的规则 → 职业用嗓：三层，不是一张清单」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 958
+      "chars": 975
     },
     {
       "dept": "五官口腔系",
@@ -109915,7 +109915,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 876
+      "chars": 897
     },
     {
       "dept": "五官口腔系",
@@ -109930,7 +109930,7 @@
       "name": "e148",
       "description": "咽喉急症与调护：先保气道，其余一切后推——按「病名：急喉风，与它对应的那件事 → 四度：把「急」变成一个能交接的刻度 → 六步与三不做 → 「不行就转」：四档判据与一条反判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 763
+      "chars": 780
     },
     {
       "dept": "五官口腔系",
