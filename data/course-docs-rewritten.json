@@ -14,16 +14,16 @@
    "dept": "01-zhongyi",
    "subject": "02-yi-gu-wen",
    "chapters": 8,
-   "words": 24471,
-   "at": "2026-11-23",
+   "words": 51413,
+   "at": "2026-12-10",
    "note": "医古文：训释判据、版本异文核对与读法动作"
   },
   {
    "dept": "01-zhongyi",
    "subject": "03-zhongguo-yixue-shi",
    "chapters": 8,
-   "words": 24031,
-   "at": "2026-11-23",
+   "words": 52499,
+   "at": "2026-12-10",
    "note": "中国医学史：分期判据与史料四级（一手/出土/转述/传说）"
   },
   {
@@ -38,24 +38,24 @@
    "dept": "01-zhongyi",
    "subject": "05-zhongyi-zhen-duan-xue",
    "chapters": 12,
-   "words": 79565,
-   "at": "2026-12-09",
+   "words": 79036,
+   "at": "2026-12-10",
    "note": "中医诊断学：四诊采集项、成组判据与记录字段"
   },
   {
    "dept": "01-zhongyi",
    "subject": "06-neijing-xuandu",
    "chapters": 10,
-   "words": 28820,
-   "at": "2026-11-22",
+   "words": 63132,
+   "at": "2026-12-10",
    "note": "内经选读：10 章；162 篇是丛书合订本·阴阳是一张对照表的两个轴·藏象是职能编制表不是解剖图·十九条是带范围词的映射规则；引文逐字对 standards/materials/neijing-quanwen"
   },
   {
    "dept": "01-zhongyi",
    "subject": "07-shanghanlun",
    "chapters": 12,
-   "words": 34226,
-   "at": "2026-11-23",
+   "words": 75807,
+   "at": "2026-12-10",
    "note": "伤寒论：条文/版本/据条立据的读法正文，六项密度 + 12 章 quiz/code"
   },
   {
@@ -70,8 +70,8 @@
    "dept": "01-zhongyi",
    "subject": "09-wenbing-xue",
    "chapters": 10,
-   "words": 35035,
-   "at": "2026-11-22",
+   "words": 69398,
+   "at": "2026-12-10",
    "note": "温病学：10 章；卫分=上焦在原文无字面依据（全书卫字 0 次）·透热转气/凉血散血/先安未受邪各只出现 1 次·附子 20 方全在湿温寒湿补秋燥、风温三篇 0 方"
   },
   {

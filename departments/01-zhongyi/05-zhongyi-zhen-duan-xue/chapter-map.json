@@ -19,7 +19,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6477,
+      "chars": 6821,
       "citation": "教材·第1章（1,922 字）给原理与原则，教材·第2–5章给四诊条目。本章只做一件事：把这五章压成一张可执行的四诊采集单。凡引原文只到「教材·第N章·N.M」级。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -44,7 +44,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6486,
+      "chars": 6821,
       "citation": "教材·第2章·2.3（舌诊四小节，1,249 字），本章只处理「怎么采、怎么拆、怎么记」。舌象与病机的关系按教材 2.3.4 的表述转述，不外推。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -56,7 +56,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6442,
+      "chars": 6777,
       "citation": "教材·第3章（855 字），两节五小节。本章只处理采集顺序、成对判据与记录口径；所有「主某证」按教材口径转述。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -84,7 +84,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6430,
+      "chars": 6790,
       "citation": "教材·第5章（2,030 字）：脉诊 1,545 字（5.1.1–5.1.4）、按诊 485 字（5.2.1–5.2.2）。本章只处理采集步骤、判据成组与记录字段；脉名与主病的对应按教材 5.1.2 转述。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -96,7 +96,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6497,
+      "chars": 6825,
       "citation": "教材·第6章（1,823 字）：表里 412、寒热 408、虚实 385、阴阳 332、关系 286。本章只做四轴判定与记录，不涉治法；16 格表是本课程据 6.1–6.4 拼的，不称教材原表。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -120,7 +120,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6446,
+      "chars": 6783,
       "citation": "教材·第7章（1,945 字）。本章按气血津液三列 × 病因四行的交叉表重排，证名依教材 7.4、7.5 原样，病因行依 7.1–7.3；不引治法方药。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -147,7 +147,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6404,
+      "chars": 6820,
       "citation": "教材·第13章（1,307 字，诊断思路与病案）与教材·第14章（2,139 字，AI 时代平台与评价）。命名与编码数据取自仓库内的病证单元表与 ICD 对账结果，本章只做可复算的计数，不引页码。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -160,7 +160,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6409,
+      "chars": 6778,
       "citation": "教材·第13章（1,307 字，诊断思路与病案）+ 教材·第14章（2,139 字，平台与评价）。四条来源是本课程对教材的**重构**，不是教材原有编排；每条都标了出处，读者据以复核时应回节号，而不是记住这四个名字。",
       "sourceType": "chapter-header",
       "headerDrops": []

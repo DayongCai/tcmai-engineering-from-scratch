@@ -9,7 +9,7 @@ const { analyze } = require('./main.js');
 const r = analyze();
 
 test('正文骨架：2,019 汉字 / 6 节 / 6 表 / 1 条篇名级引文', () => {
-  assert.strictEqual(r.s.hanzi, 5479);
+  assert.strictEqual(r.s.hanzi, 5895);
   assert.strictEqual(r.s.sections.length, 6);
   assert.strictEqual(r.s.tableCount, 6);
   assert.deepStrictEqual(r.s.quotes, ['论语·子路']);

@@ -239,14 +239,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/01-gaishu-gongjushu/outputs/prompt-01-gaishu-gongjushu.md",
                   "title": "查得到不等于引得对：工具书是取证链的第一环 · 提示词",
                   "description": null,
-                  "chars": 927
+                  "chars": 944
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/01-gaishu-gongjushu/outputs/skill-gaishu-gongjushu.md",
                   "title": "查得到不等于引得对：工具书是取证链的第一环",
                   "description": "查得到不等于引得对：工具书是取证链的第一环——按「三种字书不在同一层：形、义、音各有其司 → 部首数从 540 到 214 再到 201：查检法本身就是一部学术史 → 一次查检要留下六个字段 → 三种失效模式与一条共同的判据」走一遍本章判据",
-                  "chars": 823
+                  "chars": 840
                 }
               ]
             },
@@ -259,14 +259,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/02-hanzi-cihui/outputs/prompt-02-hanzi-cihui.md",
                   "title": "用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据 · 提示词",
                   "description": null,
-                  "chars": 994
+                  "chars": 937
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/02-hanzi-cihui/outputs/skill-hanzi-cihui.md",
                   "title": "用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据",
                   "description": "用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据——按「四类关系，四张不同的证据单 → 词义的三条移动路线，与一类不能拆的词 → 训诂三法各证到哪一层 → 一次辨字的记录字段，与校勘四法」走一遍本章判据",
-                  "chars": 874
+                  "chars": 817
                 }
               ]
             },
@@ -279,14 +279,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/03-yufa/outputs/prompt-03-yufa.md",
                   "title": "语法不是贴标签：它是给歧义句定出唯一读法的手续 · 提示词",
                   "description": null,
-                  "chars": 978
+                  "chars": 880
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/03-yufa/outputs/skill-yufa.md",
                   "title": "语法不是贴标签：它是给歧义句定出唯一读法的手续",
                   "description": "语法不是贴标签：它是给歧义句定出唯一读法的手续——按「判断句：五种形式，一条判据 → 被动句：「于」字最险，施受关系说了算 → 语序与省略：前置有三条件，补足有上限 → 一次析句的记录格式与三种失效」走一遍本章判据",
-                  "chars": 860
+                  "chars": 762
                 }
               ]
             },
@@ -299,14 +299,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/04-duanju-jinyi/outputs/prompt-04-duanju-jinyi.md",
                   "title": "断句不是加标点：一处断错，病位与治法一起改写 · 提示词",
                   "description": null,
-                  "chars": 930
+                  "chars": 948
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/04-duanju-jinyi/outputs/skill-duanju-jinyi.md",
                   "title": "断句不是加标点：一处断错，病位与治法一起改写",
                   "description": "断句不是加标点：一处断错，病位与治法一起改写——按「六类误断，其实只有一条根 → 辨正四步：疑点、版本、训诂、文意 → 今译四法：对译为主，其余三法各有上限 → 一份单子：断句与今译共用」走一遍本章判据",
-                  "chars": 821
+                  "chars": 839
                 }
               ]
             },
@@ -319,14 +319,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/05-zhuanji/outputs/prompt-05-zhuanji.md",
                   "title": "读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据 · 提示词",
                   "description": null,
-                  "chars": 976
+                  "chars": 928
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/05-zhuanji/outputs/skill-zhuanji.md",
                   "title": "读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据",
                   "description": "读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据——按「传记要读的六个字段 → 一个「郑」字牵出一串注：异文是传记的第一道关 → 把神异情节降一级：传说不是不能读，是不能当史料 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 855
+                  "chars": 807
                 }
               ]
             },
@@ -339,14 +339,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/06-yijing-yilun/outputs/prompt-06-yijing-yilun.md",
                   "title": "医论读的是论证，不是警句：一句名言脱离上下文就不能引用 · 提示词",
                   "description": null,
-                  "chars": 925
+                  "chars": 950
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/06-yijing-yilun/outputs/skill-yijing-yilun.md",
                   "title": "医论读的是论证，不是警句：一句名言脱离上下文就不能引用",
                   "description": "医论读的是论证，不是警句：一句名言脱离上下文就不能引用——按「说理文的骨架：现状、病因、后果、对策 → 引用一个动作，要交代四件事 → 注家异说怎么排：一条「佩」字的教训 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 811
+                  "chars": 836
                 }
               ]
             },
@@ -359,14 +359,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/07-xuwen-yian/outputs/prompt-07-xuwen-yian.md",
                   "title": "序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单 · 提示词",
                   "description": null,
-                  "chars": 909
+                  "chars": 906
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/07-xuwen-yian/outputs/skill-xuwen-yian.md",
                   "title": "序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单",
                   "description": "序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单——按「序文：一部书的六个必答项 → 医案：从「议病式」到一份可核的案 → 文体与纪年：庚寅是哪一年，古方一升是多少 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 790
+                  "chars": 787
                 }
               ]
             },
@@ -379,14 +379,14 @@
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/08-shuzi-renwen/outputs/prompt-08-shuzi-renwen.md",
                   "title": "检索不是回答：词频给出的是候选，不是结论 · 提示词",
                   "description": null,
-                  "chars": 889
+                  "chars": 894
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/02-yi-gu-wen/chapters/08-shuzi-renwen/outputs/skill-shuzi-renwen.md",
                   "title": "检索不是回答：词频给出的是候选，不是结论",
                   "description": "检索不是回答：词频给出的是候选，不是结论——按「数字化的三级，失真各有其形 → 一次检索要报三个数 → 语料库的三种失败：分词、通假、异文 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 782
+                  "chars": 787
                 }
               ]
             }
@@ -407,14 +407,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -637,14 +637,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/02-qiyuan-yu-zaoqi/outputs/prompt-02-qiyuan-yu-zaoqi.md",
                   "title": "起源不是某个人的发明：四类证据各只答得上一半 · 提示词",
                   "description": null,
-                  "chars": 997
+                  "chars": 1015
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/02-qiyuan-yu-zaoqi/outputs/skill-qiyuan-yu-zaoqi.md",
                   "title": "起源不是某个人的发明：四类证据各只答得上一半",
                   "description": "起源不是某个人的发明：四类证据各只答得上一半——按「四类证据，四种不同的回答 → 考古给年代，文献给观念：两条线不重合 → 卜辞与《周礼》：最早的制度，与它的释读风险 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 893
+                  "chars": 907
                 }
               ]
             },
@@ -657,14 +657,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/03-chunqiu-qinhan/outputs/prompt-03-chunqiu-qinhan.md",
                   "title": "奠基不是几位圣人写成的：出土文献把「作者」换成了「层积」 · 提示词",
                   "description": null,
-                  "chars": 922
+                  "chars": 945
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/03-chunqiu-qinhan/outputs/skill-chunqiu-qinhan.md",
                   "title": "奠基不是几位圣人写成的：出土文献把「作者」换成了「层积」",
                   "description": "奠基不是几位圣人写成的：出土文献把「作者」换成了「层积」——按「两批简帛，改写了「成书年代」这道题 → 托名与层积：书上的「黄帝」「神农」是什么意思 → 从十一脉到十二脉：一条可复算的演进线 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 811
+                  "chars": 830
                 }
               ]
             },
@@ -677,14 +677,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/04-weijin-suitang/outputs/prompt-04-weijin-suitang.md",
                   "title": "分科不是把病人切开：切的是可以独立传授的那部分知识 · 提示词",
                   "description": null,
-                  "chars": 958
+                  "chars": 981
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/04-weijin-suitang/outputs/skill-weijin-suitang.md",
                   "title": "分科不是把病人切开：切的是可以独立传授的那部分知识",
                   "description": "分科不是把病人切开：切的是可以独立传授的那部分知识——按「十部书，四种「集成」的方式 → 分科的三条线：按病、按人、按术 → 官修与私修：两种史料，两种价值 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 850
+                  "chars": 869
                 }
               ]
             },
@@ -697,14 +697,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/05-songjinyuan/outputs/prompt-05-songjinyuan.md",
                   "title": "争鸣不是意见多：一个新说要能被反驳，还得交出一条转化规则 · 提示词",
                   "description": null,
-                  "chars": 875
+                  "chars": 896
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/05-songjinyuan/outputs/skill-songjinyuan.md",
                   "title": "争鸣不是意见多：一个新说要能被反驳，还得交出一条转化规则",
                   "description": "争鸣不是意见多：一个新说要能被反驳，还得交出一条转化规则——按「建制先于争鸣：统一教材反而造出了争论 → 一个新说的两个条件 → 四家的对手各是谁 → 宋慈与专科：另一条不靠争鸣的线」走一遍本章判据",
-                  "chars": 761
+                  "chars": 778
                 }
               ]
             },
@@ -717,14 +717,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/06-mingqing/outputs/prompt-06-mingqing.md",
                   "title": "温病不是一个人创立的：它的每一层推进都把上一层留着 · 提示词",
                   "description": null,
-                  "chars": 921
+                  "chars": 942
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/06-mingqing/outputs/skill-mingqing.md",
                   "title": "温病不是一个人创立的：它的每一层推进都把上一层留着",
                   "description": "温病不是一个人创立的：它的每一层推进都把上一层留着——按「集成之书：把「全」当成目标 → 温病：一条层层保留的推进线 → 考据与预防：明清的另一半 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 807
+                  "chars": 824
                 }
               ]
             },
@@ -737,14 +737,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/07-jindai-dangdai/outputs/prompt-07-jindai-dangdai.md",
                   "title": "近代史最难的不是材料少，是材料都带着立场 · 提示词",
                   "description": null,
-                  "chars": 891
+                  "chars": 915
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/07-jindai-dangdai/outputs/skill-jindai-dangdai.md",
                   "title": "近代史最难的不是材料少，是材料都带着立场",
                   "description": "近代史最难的不是材料少，是材料都带着立场——按「史料换代：从医籍到报刊、章程与教材 → 汇通与论争：三种立场，三种证据类型 → 制度：学校、团体、期刊三件套 → 当代史的距离问题」走一遍本章判据",
-                  "chars": 788
+                  "chars": 808
                 }
               ]
             },
@@ -757,14 +757,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/08-shaoshu-jiaoliu-shuzi/outputs/prompt-08-shaoshu-jiaoliu-shuzi.md",
                   "title": "少数民族医学史最缺的不是材料，是自我记录 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 982
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/08-shaoshu-jiaoliu-shuzi/outputs/skill-shaoshu-jiaoliu-shuzi.md",
                   "title": "少数民族医学史最缺的不是材料，是自我记录",
                   "description": "少数民族医学史最缺的不是材料，是自我记录——按「三类对象，三种不同的「读不到」 → 五种民族医学，各自的文本形态不同 → 交流史要两侧材料 → 数字化：二次加工的限度」走一遍本章判据",
-                  "chars": 861
+                  "chars": 882
                 }
               ]
             }
@@ -1201,14 +1201,14 @@
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/01-suwen-chengshu/outputs/prompt-suwen-chengshu.md",
                   "title": "162 篇不是一部书，是一部丛书的合订本 · 提示词",
                   "description": null,
-                  "chars": 1044
+                  "chars": 1064
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/01-suwen-chengshu/outputs/skill-suwen-chengshu.md",
                   "title": "162 篇不是一部书，是一部丛书的合订本",
                   "description": "162 篇不是一部书，是一部丛书的合订本——按「两个入口可以现算：体量与篇名 → 教材本与全文：一句话可能不在教材里 → 判据：哪一句能当依据，哪一句只能当参照 → 读法与记录：从选文到引用的六个动作」走一遍本章判据",
-                  "chars": 943
+                  "chars": 959
                 }
               ]
             },
@@ -1221,14 +1221,14 @@
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/02-yinyang-yingxiang/outputs/prompt-yinyang-yingxiang.md",
                   "title": "阴阳不是两个东西，是一张对照表的两个轴 · 提示词",
                   "description": null,
-                  "chars": 989
+                  "chars": 1009
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/02-yinyang-yingxiang/outputs/skill-yinyang-yingxiang.md",
                   "title": "阴阳不是两个东西，是一张对照表的两个轴",
                   "description": "阴阳不是两个东西，是一张对照表的两个轴——按「四条关系与一张映射表 → 三阴三阳是位置命名，不是刻度 → 判据：可测的差异，与两档用法 → 读法与记录：把「阴阳」用出可核的动作」走一遍本章判据",
-                  "chars": 891
+                  "chars": 907
                 }
               ]
             },
@@ -1241,14 +1241,14 @@
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/03-zangxiang-xitong/outputs/prompt-zangxiang-xitong.md",
                   "title": "藏象是一张职能编制表，不是一张解剖图 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 977
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/03-zangxiang-xitong/outputs/skill-zangxiang-xitong.md",
                   "title": "藏象是一张职能编制表，不是一张解剖图",
                   "description": "藏象是一张职能编制表，不是一张解剖图——按「十二官与藏泻：两套编制规则 → 四个字段与五个参数：象与体质 → 判据：哪一句能当依据，哪一句只能当参照 → 读法与记录：把一张表读成可查的四列」走一遍本章判据",
-                  "chars": 859
+                  "chars": 875
                 }
               ]
             },
@@ -1261,14 +1261,14 @@
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/04-jingmai-bielun/outputs/prompt-jingmai-bielun.md",
                   "title": "气血走的是环，不是河：一条被写死的路线 · 提示词",
                   "description": null,
-                  "chars": 1047
+                  "chars": 1067
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/04-jingmai-bielun/outputs/skill-jingmai-bielun.md",
                   "title": "气血走的是环，不是河：一条被写死的路线",
                   "description": "气血走的是环，不是河：一条被写死的路线——按「两条入路，一个必经节点 → 营气十二经环：顺序可核，时辰不可推 → 判据：症状挂在脉上，哪些话只能当解释 → 读法与记录：把路线画成可查的图」走一遍本章判据",
-                  "chars": 946
+                  "chars": 962
                 }
               ]
             },
@@ -1281,14 +1281,14 @@
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/05-bingji-shijiu/outputs/prompt-bingji-shijiu.md",
                   "title": "十九条不是症状清单，是十九条带范围词的映射规则 · 提示词",
                   "description": null,
-                  "chars": 968
+                  "chars": 988
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/05-bingji-shijiu/outputs/skill-bingji-shijiu.md",
                   "title": "十九条不是症状清单，是十九条带范围词的映射规则",
                   "description": "十九条不是症状清单，是十九条带范围词的映射规则——按「十九条的构成：一张分布很不均的表 → 「皆」是范围词，配套还有四条校正 → 判据：三维坐标、两档用法与四种失效 → 读法与记录：把十九条用成检索提示表」走一遍本章判据",
-                  "chars": 862
+                  "chars": 878
                 }
               ]
             },
@@ -1301,14 +1301,14 @@
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/06-zhenfa-maiyao/outputs/prompt-zhenfa-maiyao.md",
                   "title": "诊法是先定条件再读信号，不是「摸一下就知道」 · 提示词",
                   "description": null,
-                  "chars": 845
+                  "chars": 865
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/06-zhenfa-maiyao/outputs/skill-zhenfa-maiyao.md",
                   "title": "诊法是先定条件再读信号，不是「摸一下就知道」",
                   "description": "诊法是先定条件再读信号，不是「摸一下就知道」——按「平旦：一个被写死的采样条件 → 参伍与胃气：互证与三级判读 → 判据：色诊表与经终清单，各自能用到哪 → 读法与记录：把条件写在读数前面」走一遍本章判据",
-                  "chars": 740
+                  "chars": 756
                 }
               ]
             },
@@ -1321,14 +1321,14 @@
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/07-zhize-biaoben/outputs/prompt-zhize-biaoben.md",
                   "title": "治则是排序问题，不是选方问题 · 提示词",
                   "description": null,
-                  "chars": 924
+                  "chars": 944
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/07-zhize-biaoben/outputs/skill-zhize-biaoben.md",
                   "title": "治则是排序问题，不是选方问题",
                   "description": "治则是排序问题，不是选方问题——按「标本：把「治什么」换成「先治什么」 → 正治与反治：不是反着治 → 判据：求其属、条件依赖与四种失效 → 读法与记录：把排序写成可查的次序」走一遍本章判据",
-                  "chars": 827
+                  "chars": 843
                 }
               ]
             },
@@ -1341,14 +1341,14 @@
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/08-lunqi-qipian/outputs/prompt-lunqi-qipian.md",
                   "title": "运气七篇给的不是预言，是一张外部变量的周期表 · 提示词",
                   "description": null,
-                  "chars": 1057
+                  "chars": 1077
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/08-lunqi-qipian/outputs/skill-lunqi-qipian.md",
                   "title": "运气七篇给的不是预言，是一张外部变量的周期表",
                   "description": "运气七篇给的不是预言，是一张外部变量的周期表——按「两套周期怎么叠 → 标记与机制：天符岁会、亢害承制 → 判据：七篇自己划的边界 → 读法与记录：把年份写成可查的坐标」走一遍本章判据",
-                  "chars": 951
+                  "chars": 967
                 }
               ]
             },
@@ -1361,14 +1361,14 @@
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/09-lingshu-jiuzhen/outputs/prompt-lingshu-jiuzhen.md",
                   "title": "九针是一套器材规格表，玄的那一半它管不了 · 提示词",
                   "description": null,
-                  "chars": 978
+                  "chars": 998
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/09-lingshu-jiuzhen/outputs/skill-lingshu-jiuzhen.md",
                   "title": "九针是一套器材规格表，玄的那一半它管不了",
                   "description": "九针是一套器材规格表，玄的那一半它管不了——按「规格表：名、长、形、用 → 官针：把病情配到针上 → 判据：注释层、停止规则与安全边界 → 读法与记录：把器材读到能给规格」走一遍本章判据",
-                  "chars": 877
+                  "chars": 893
                 }
               ]
             },
@@ -1381,14 +1381,14 @@
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/10-neijing-lianghua/outputs/prompt-neijing-lianghua.md",
                   "title": "量化能测《内经》的什么，测不出什么 · 提示词",
                   "description": null,
-                  "chars": 945
+                  "chars": 965
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/06-neijing-xuandu/chapters/10-neijing-lianghua/outputs/skill-neijing-lianghua.md",
                   "title": "量化能测《内经》的什么，测不出什么",
                   "description": "量化能测《内经》的什么，测不出什么——按「先把可测的量列清楚 → 分布与词频：两种最常被误用的统计 → 判据：节选本会让引文失真 → 读法与记录：让每个数都带口径」走一遍本章判据",
-                  "chars": 847
+                  "chars": 863
                 }
               ]
             }
@@ -1409,14 +1409,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/01-chengshu-banben/outputs/prompt-chengshu-banben.md",
                   "title": "《伤寒论》的成书、版本与条文结构：1760 条不是 398 条 · 提示词",
                   "description": null,
-                  "chars": 1014
+                  "chars": 1034
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/01-chengshu-banben/outputs/skill-chengshu-banben.md",
                   "title": "《伤寒论》的成书、版本与条文结构：1760 条不是 398 条",
                   "description": "《伤寒论》的成书、版本与条文结构：1760 条不是 398 条——按「三个数字，三种来路 → 判据：哪些数字能当依据，哪些只能当旁证 → 读法与引用动作：三步定位，不给底本就拒答 → 记录字段与三类失效」走一遍本章判据",
-                  "chars": 906
+                  "chars": 922
                 }
               ]
             },
@@ -1429,14 +1429,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia/outputs/prompt-liujing-kuangjia.md",
                   "title": "六经辨证的框架：五条提纲，一条失踪 · 提示词",
                   "description": null,
-                  "chars": 919
+                  "chars": 939
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/02-liujing-kuangjia/outputs/skill-liujing-kuangjia.md",
                   "title": "六经辨证的框架：五条提纲，一条失踪",
                   "description": "六经辨证的框架：五条提纲，一条失踪——按「五条提纲，逐字与落点 → 少阴：目录里有，正文没有 → 判据：提纲条是入口，不是全部 → 读法与引用动作」走一遍本章判据",
-                  "chars": 823
+                  "chars": 839
                 }
               ]
             },
@@ -1449,14 +1449,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao/outputs/prompt-taiyang-biao.md",
                   "title": "太阳病表证：有汗与无汗之外，还有 129 条「发热」被写成了异体字 · 提示词",
                   "description": null,
-                  "chars": 970
+                  "chars": 990
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/03-taiyang-biao/outputs/skill-taiyang-biao.md",
                   "title": "太阳病表证：有汗与无汗之外，还有 129 条「发热」被写成了异体字",
                   "description": "太阳病表证：有汗与无汗之外，还有 129 条「发热」被写成了异体字——按「两条分支的原文条件 → 129 条「发热」与它的代价 → 判据：哪一条能当依据，哪一条只能当旁证 → 读法与引用动作」走一遍本章判据",
-                  "chars": 856
+                  "chars": 872
                 }
               ]
             },
@@ -1469,14 +1469,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li/outputs/prompt-yangming-li.md",
                   "title": "阳明病里实证：三承气不是三档火力，是三道门槛 · 提示词",
                   "description": null,
-                  "chars": 1013
+                  "chars": 1033
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/04-yangming-li/outputs/skill-yangming-li.md",
                   "title": "阳明病里实证：三承气不是三档火力，是三道门槛",
                   "description": "阳明病里实证：三承气不是三档火力，是三道门槛——按「阳明提纲与「三种阳明」 → 一条原文，两个分支 → 字形与异文：三处会改判的核对项 → 读法与引用动作」走一遍本章判据",
-                  "chars": 907
+                  "chars": 923
                 }
               ]
             },
@@ -1489,14 +1489,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao/outputs/prompt-shaoyang-banbiao.md",
                   "title": "少阳病半表半里：一条把「与」改成「或」的规则 · 提示词",
                   "description": null,
-                  "chars": 954
+                  "chars": 974
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/05-shaoyang-banbiao/outputs/skill-shaoyang-banbiao.md",
                   "title": "少阳病半表半里：一条把「与」改成「或」的规则",
                   "description": "少阳病半表半里：一条把「与」改成「或」的规则——按「提纲三症与柴胡四证，不是同一层 → 把「与」读成「或」：一条规则改掉整个模型 → 两个检索陷阱叠在同一个词上 → 读法与引用动作」走一遍本章判据",
-                  "chars": 853
+                  "chars": 869
                 }
               ]
             },
@@ -1509,14 +1509,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan/outputs/prompt-taiyin-xuhan.md",
                   "title": "太阴病：一条提纲撑起的一章，理中丸不在这一篇 · 提示词",
                   "description": null,
-                  "chars": 971
+                  "chars": 938
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/06-taiyin-xuhan/outputs/skill-taiyin-xuhan.md",
                   "title": "太阴病：一条提纲撑起的一章，理中丸不在这一篇",
                   "description": "太阴病：一条提纲撑起的一章，理中丸不在这一篇——按「底本里的太阴，被切成三块 → 一条提纲，两个版本 → 教材链条断在哪一环 → 读法与引用动作」走一遍本章判据",
-                  "chars": 866
+                  "chars": 829
                 }
               ]
             },
@@ -1529,14 +1529,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang/outputs/prompt-shaoyin-xuyang.md",
                   "title": "少阴病：45 条里 13 条在讲预后，不是讲方 · 提示词",
                   "description": null,
-                  "chars": 900
+                  "chars": 920
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/07-shaoyin-xuyang/outputs/skill-shaoyin-xuyang.md",
                   "title": "少阴病：45 条里 13 条在讲预后，不是讲方",
                   "description": "少阴病：45 条里 13 条在讲预后，不是讲方——按「先把数据来源讲清（本章第一节就是它） → 45 条的构成：三型方证与 3 个「只提名」 → 13 条预后判据（本章的核心） → 读法与引用动作」走一遍本章判据",
-                  "chars": 799
+                  "chars": 815
                 }
               ]
             },
@@ -1549,14 +1549,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/08-jueyin-hanre/outputs/prompt-jueyin-hanre.md",
                   "title": "厥阴病：30 条，乌梅丸一次也没出现 · 提示词",
                   "description": null,
-                  "chars": 970
+                  "chars": 990
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/08-jueyin-hanre/outputs/skill-jueyin-hanre.md",
                   "title": "厥阴病：30 条，乌梅丸一次也没出现",
                   "description": "厥阴病：30 条，乌梅丸一次也没出现——按「提纲六项，其中一句是禁令 → 篇内 30 条的构成 → 篇内与篇外：一张必须分两列的表 → 判据与读法」走一遍本章判据",
-                  "chars": 870
+                  "chars": 886
                 }
               ]
             },
@@ -1569,14 +1569,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing/outputs/prompt-hebing-bingbing.md",
                   "title": "合病与并病：两经同时病，还是一个没走一个又来 · 提示词",
                   "description": null,
-                  "chars": 950
+                  "chars": 970
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/09-hebing-bingbing/outputs/skill-hebing-bingbing.md",
                   "title": "合病与并病：两经同时病，还是一个没走一个又来",
                   "description": "合病与并病：两经同时病，还是一个没走一个又来——按「定义：同时与先后的区别 → 实测：合病 29、并病 16，配对极不均 → 同三条内容，在三篇里各抄了一遍 → 判据与读法」走一遍本章判据",
-                  "chars": 848
+                  "chars": 864
                 }
               ]
             },
@@ -1589,14 +1589,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying/outputs/prompt-fangzheng-duiying.md",
                   "title": "方证对应：症状群 → 方剂，为什么前三版排序都是错的 · 提示词",
                   "description": null,
-                  "chars": 972
+                  "chars": 992
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/10-fangzheng-duiying/outputs/skill-fangzheng-duiying.md",
                   "title": "方证对应：症状群 → 方剂，为什么前三版排序都是错的",
                   "description": "方证对应：症状群 → 方剂，为什么前三版排序都是错的——按「方-症矩阵：支持度越高，画像越糊 → 第一版：Jaccard（重合 / 并集），在第四例上翻车 → 第二版 lift 与第三版「覆盖 × 提升」 → 判据与读法」走一遍本章判据",
-                  "chars": 869
+                  "chars": 885
                 }
               ]
             },
@@ -1609,14 +1609,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo/outputs/prompt-tiaowen-jiansuo.md",
                   "title": "条文检索：MRR 满分不算过关，说不清「库里没有」才是问题 · 提示词",
                   "description": null,
-                  "chars": 1063
+                  "chars": 1083
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/11-tiaowen-jiansuo/outputs/skill-tiaowen-jiansuo.md",
                   "title": "条文检索：MRR 满分不算过关，说不清「库里没有」才是问题",
                   "description": "条文检索：MRR 满分不算过关，说不清「库里没有」才是问题——按「语料与分词：1760 条、平均 79.8 token、词表 13,687 → BM25 只做一件事：数词，不判义 → 评测：有答案看排名，无答案看弃答 → 判据与引用动作：白名单先于排序」走一遍本章判据",
-                  "chars": 954
+                  "chars": 970
                 }
               ]
             },
@@ -1629,14 +1629,14 @@
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/12-jiliang-zhesuan/outputs/prompt-jiliang-zhesuan.md",
                   "title": "经方剂量：桂枝三两是 41 克、47 克，还是 9 克 · 提示词",
                   "description": null,
-                  "chars": 1055
+                  "chars": 1075
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/07-shanghanlun/chapters/12-jiliang-zhesuan/outputs/skill-jiliang-zhesuan.md",
                   "title": "经方剂量：桂枝三两是 41 克、47 克，还是 9 克",
                   "description": "经方剂量：桂枝三两是 41 克、47 克，还是 9 克——按「单位谱系：两 338、升 259、枚 147 → 三档并列：41.25 / 46.88 / 9，倍数 5.21 → 底本自带折算层：宋人已经算过 → 判据与引用动作：克数必须带前提」走一遍本章判据",
-                  "chars": 952
+                  "chars": 968
                 }
               ]
             }
@@ -2345,14 +2345,14 @@
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/prompt-11-wenbing-shigang.md",
                   "title": "温病学的历史不是人名表，是四次「入口」的更换 · 提示词",
                   "description": null,
-                  "chars": 970
+                  "chars": 929
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/skill-wenbing-shigang.md",
                   "title": "温病学的历史不是人名表，是四次「入口」的更换",
-                  "description": "温病学的历史不是人名表，是四次「入口」的更换——按「先讲清数据来源 → 四个节点，各自换掉的是哪一样东西 → 用三条判据，判断「这次是沿革还是断裂」 → BUILD IT：用词频验证「四家各管一段」」走一遍本章判据",
-                  "chars": 863
+                  "description": "温病学的历史不是人名表，是四次「入口」的更换——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
+                  "chars": 822
                 }
               ]
             }
@@ -2373,14 +2373,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -3181,14 +3181,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -4859,14 +4859,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -5649,14 +5649,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -6107,14 +6107,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -10804,14 +10804,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -16043,14 +16043,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -41839,14 +41839,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -46449,14 +46449,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -47565,14 +47565,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -48499,14 +48499,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -48951,14 +48951,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -49589,14 +49589,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -50249,14 +50249,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -53647,14 +53647,14 @@
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事 · 提示词",
                   "description": null,
-                  "chars": 1010
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/03-zhongguo-yixue-shi/chapters/01-xulun/outputs/skill-xulun.md",
                   "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
                   "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
-                  "chars": 890
+                  "chars": 907
                 },
                 {
                   "kind": "prompt",
@@ -55105,7 +55105,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 927
+      "chars": 944
     },
     {
       "dept": "中医系",
@@ -55120,7 +55120,7 @@
       "name": "gaishu-gongjushu",
       "description": "查得到不等于引得对：工具书是取证链的第一环——按「三种字书不在同一层：形、义、音各有其司 → 部首数从 540 到 214 再到 201：查检法本身就是一部学术史 → 一次查检要留下六个字段 → 三种失效模式与一条共同的判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 823
+      "chars": 840
     },
     {
       "dept": "中医系",
@@ -55135,7 +55135,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 994
+      "chars": 937
     },
     {
       "dept": "中医系",
@@ -55150,7 +55150,7 @@
       "name": "hanzi-cihui",
       "description": "用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据——按「四类关系，四张不同的证据单 → 词义的三条移动路线，与一类不能拆的词 → 训诂三法各证到哪一层 → 一次辨字的记录字段，与校勘四法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 874
+      "chars": 817
     },
     {
       "dept": "中医系",
@@ -55165,7 +55165,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 978
+      "chars": 880
     },
     {
       "dept": "中医系",
@@ -55180,7 +55180,7 @@
       "name": "yufa",
       "description": "语法不是贴标签：它是给歧义句定出唯一读法的手续——按「判断句：五种形式，一条判据 → 被动句：「于」字最险，施受关系说了算 → 语序与省略：前置有三条件，补足有上限 → 一次析句的记录格式与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 860
+      "chars": 762
     },
     {
       "dept": "中医系",
@@ -55195,7 +55195,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 930
+      "chars": 948
     },
     {
       "dept": "中医系",
@@ -55210,7 +55210,7 @@
       "name": "duanju-jinyi",
       "description": "断句不是加标点：一处断错，病位与治法一起改写——按「六类误断，其实只有一条根 → 辨正四步：疑点、版本、训诂、文意 → 今译四法：对译为主，其余三法各有上限 → 一份单子：断句与今译共用」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 821
+      "chars": 839
     },
     {
       "dept": "中医系",
@@ -55225,7 +55225,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 976
+      "chars": 928
     },
     {
       "dept": "中医系",
@@ -55240,7 +55240,7 @@
       "name": "zhuanji",
       "description": "读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据——按「传记要读的六个字段 → 一个「郑」字牵出一串注：异文是传记的第一道关 → 把神异情节降一级：传说不是不能读，是不能当史料 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 855
+      "chars": 807
     },
     {
       "dept": "中医系",
@@ -55255,7 +55255,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 925
+      "chars": 950
     },
     {
       "dept": "中医系",
@@ -55270,7 +55270,7 @@
       "name": "yijing-yilun",
       "description": "医论读的是论证，不是警句：一句名言脱离上下文就不能引用——按「说理文的骨架：现状、病因、后果、对策 → 引用一个动作，要交代四件事 → 注家异说怎么排：一条「佩」字的教训 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 811
+      "chars": 836
     },
     {
       "dept": "中医系",
@@ -55285,7 +55285,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 909
+      "chars": 906
     },
     {
       "dept": "中医系",
@@ -55300,7 +55300,7 @@
       "name": "xuwen-yian",
       "description": "序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单——按「序文：一部书的六个必答项 → 医案：从「议病式」到一份可核的案 → 文体与纪年：庚寅是哪一年，古方一升是多少 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 790
+      "chars": 787
     },
     {
       "dept": "中医系",
@@ -55315,7 +55315,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 889
+      "chars": 894
     },
     {
       "dept": "中医系",
@@ -55330,7 +55330,7 @@
       "name": "shuzi-renwen",
       "description": "检索不是回答：词频给出的是候选，不是结论——按「数字化的三级，失真各有其形 → 一次检索要报三个数 → 语料库的三种失败：分词、通假、异文 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 782
+      "chars": 787
     },
     {
       "dept": "中医系",
@@ -55345,7 +55345,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1010
+      "chars": 1031
     },
     {
       "dept": "中医系",
@@ -55360,7 +55360,7 @@
       "name": "xulun",
       "description": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事——按「两套分期对不上，八章只能选一条线 → 史料分四级，级别决定它能证明什么 → 叙事与考证的分界：一句话凭什么进史 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 890
+      "chars": 907
     },
     {
       "dept": "中医系",
@@ -55375,7 +55375,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 997
+      "chars": 1015
     },
     {
       "dept": "中医系",
@@ -55390,7 +55390,7 @@
       "name": "qiyuan-yu-zaoqi",
       "description": "起源不是某个人的发明：四类证据各只答得上一半——按「四类证据，四种不同的回答 → 考古给年代，文献给观念：两条线不重合 → 卜辞与《周礼》：最早的制度，与它的释读风险 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 893
+      "chars": 907
     },
     {
       "dept": "中医系",
@@ -55405,7 +55405,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 922
+      "chars": 945
     },
     {
       "dept": "中医系",
@@ -55420,7 +55420,7 @@
       "name": "chunqiu-qinhan",
       "description": "奠基不是几位圣人写成的：出土文献把「作者」换成了「层积」——按「两批简帛，改写了「成书年代」这道题 → 托名与层积：书上的「黄帝」「神农」是什么意思 → 从十一脉到十二脉：一条可复算的演进线 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 811
+      "chars": 830
     },
     {
       "dept": "中医系",
@@ -55435,7 +55435,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 958
+      "chars": 981
     },
     {
       "dept": "中医系",
@@ -55450,7 +55450,7 @@
       "name": "weijin-suitang",
       "description": "分科不是把病人切开：切的是可以独立传授的那部分知识——按「十部书，四种「集成」的方式 → 分科的三条线：按病、按人、按术 → 官修与私修：两种史料，两种价值 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 850
+      "chars": 869
     },
     {
       "dept": "中医系",
@@ -55465,7 +55465,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 875
+      "chars": 896
     },
     {
       "dept": "中医系",
@@ -55480,7 +55480,7 @@
       "name": "songjinyuan",
       "description": "争鸣不是意见多：一个新说要能被反驳，还得交出一条转化规则——按「建制先于争鸣：统一教材反而造出了争论 → 一个新说的两个条件 → 四家的对手各是谁 → 宋慈与专科：另一条不靠争鸣的线」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 761
+      "chars": 778
     },
     {
       "dept": "中医系",
@@ -55495,7 +55495,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 921
+      "chars": 942
     },
     {
       "dept": "中医系",
@@ -55510,7 +55510,7 @@
       "name": "mingqing",
       "description": "温病不是一个人创立的：它的每一层推进都把上一层留着——按「集成之书：把「全」当成目标 → 温病：一条层层保留的推进线 → 考据与预防：明清的另一半 → 记录字段与三种失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 807
+      "chars": 824
     },
     {
       "dept": "中医系",
@@ -55525,7 +55525,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 891
+      "chars": 915
     },
     {
       "dept": "中医系",
@@ -55540,7 +55540,7 @@
       "name": "jindai-dangdai",
       "description": "近代史最难的不是材料少，是材料都带着立场——按「史料换代：从医籍到报刊、章程与教材 → 汇通与论争：三种立场，三种证据类型 → 制度：学校、团体、期刊三件套 → 当代史的距离问题」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 788
+      "chars": 808
     },
     {
       "dept": "中医系",
@@ -55555,7 +55555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 957
+      "chars": 982
     },
     {
       "dept": "中医系",
@@ -55570,7 +55570,7 @@
       "name": "shaoshu-jiaoliu-shuzi",
       "description": "少数民族医学史最缺的不是材料，是自我记录——按「三类对象，三种不同的「读不到」 → 五种民族医学，各自的文本形态不同 → 交流史要两侧材料 → 数字化：二次加工的限度」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 861
+      "chars": 882
     },
     {
       "dept": "中医系",
@@ -56185,7 +56185,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1044
+      "chars": 1064
     },
     {
       "dept": "中医系",
@@ -56200,7 +56200,7 @@
       "name": "suwen-chengshu",
       "description": "162 篇不是一部书，是一部丛书的合订本——按「两个入口可以现算：体量与篇名 → 教材本与全文：一句话可能不在教材里 → 判据：哪一句能当依据，哪一句只能当参照 → 读法与记录：从选文到引用的六个动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 943
+      "chars": 959
     },
     {
       "dept": "中医系",
@@ -56215,7 +56215,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 989
+      "chars": 1009
     },
     {
       "dept": "中医系",
@@ -56230,7 +56230,7 @@
       "name": "yinyang-yingxiang",
       "description": "阴阳不是两个东西，是一张对照表的两个轴——按「四条关系与一张映射表 → 三阴三阳是位置命名，不是刻度 → 判据：可测的差异，与两档用法 → 读法与记录：把「阴阳」用出可核的动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 891
+      "chars": 907
     },
     {
       "dept": "中医系",
@@ -56245,7 +56245,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 957
+      "chars": 977
     },
     {
       "dept": "中医系",
@@ -56260,7 +56260,7 @@
       "name": "zangxiang-xitong",
       "description": "藏象是一张职能编制表，不是一张解剖图——按「十二官与藏泻：两套编制规则 → 四个字段与五个参数：象与体质 → 判据：哪一句能当依据，哪一句只能当参照 → 读法与记录：把一张表读成可查的四列」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 859
+      "chars": 875
     },
     {
       "dept": "中医系",
@@ -56275,7 +56275,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1047
+      "chars": 1067
     },
     {
       "dept": "中医系",
@@ -56290,7 +56290,7 @@
       "name": "jingmai-bielun",
       "description": "气血走的是环，不是河：一条被写死的路线——按「两条入路，一个必经节点 → 营气十二经环：顺序可核，时辰不可推 → 判据：症状挂在脉上，哪些话只能当解释 → 读法与记录：把路线画成可查的图」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 946
+      "chars": 962
     },
     {
       "dept": "中医系",
@@ -56305,7 +56305,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 968
+      "chars": 988
     },
     {
       "dept": "中医系",
@@ -56320,7 +56320,7 @@
       "name": "bingji-shijiu",
       "description": "十九条不是症状清单，是十九条带范围词的映射规则——按「十九条的构成：一张分布很不均的表 → 「皆」是范围词，配套还有四条校正 → 判据：三维坐标、两档用法与四种失效 → 读法与记录：把十九条用成检索提示表」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 862
+      "chars": 878
     },
     {
       "dept": "中医系",
@@ -56335,7 +56335,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 845
+      "chars": 865
     },
     {
       "dept": "中医系",
@@ -56350,7 +56350,7 @@
       "name": "zhenfa-maiyao",
       "description": "诊法是先定条件再读信号，不是「摸一下就知道」——按「平旦：一个被写死的采样条件 → 参伍与胃气：互证与三级判读 → 判据：色诊表与经终清单，各自能用到哪 → 读法与记录：把条件写在读数前面」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 740
+      "chars": 756
     },
     {
       "dept": "中医系",
@@ -56365,7 +56365,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 924
+      "chars": 944
     },
     {
       "dept": "中医系",
@@ -56380,7 +56380,7 @@
       "name": "zhize-biaoben",
       "description": "治则是排序问题，不是选方问题——按「标本：把「治什么」换成「先治什么」 → 正治与反治：不是反着治 → 判据：求其属、条件依赖与四种失效 → 读法与记录：把排序写成可查的次序」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 827
+      "chars": 843
     },
     {
       "dept": "中医系",
@@ -56395,7 +56395,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1057
+      "chars": 1077
     },
     {
       "dept": "中医系",
@@ -56410,7 +56410,7 @@
       "name": "lunqi-qipian",
       "description": "运气七篇给的不是预言，是一张外部变量的周期表——按「两套周期怎么叠 → 标记与机制：天符岁会、亢害承制 → 判据：七篇自己划的边界 → 读法与记录：把年份写成可查的坐标」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 951
+      "chars": 967
     },
     {
       "dept": "中医系",
@@ -56425,7 +56425,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 978
+      "chars": 998
     },
     {
       "dept": "中医系",
@@ -56440,7 +56440,7 @@
       "name": "lingshu-jiuzhen",
       "description": "九针是一套器材规格表，玄的那一半它管不了——按「规格表：名、长、形、用 → 官针：把病情配到针上 → 判据：注释层、停止规则与安全边界 → 读法与记录：把器材读到能给规格」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 877
+      "chars": 893
     },
     {
       "dept": "中医系",
@@ -56455,7 +56455,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 945
+      "chars": 965
     },
     {
       "dept": "中医系",
@@ -56470,7 +56470,7 @@
       "name": "neijing-lianghua",
       "description": "量化能测《内经》的什么，测不出什么——按「先把可测的量列清楚 → 分布与词频：两种最常被误用的统计 → 判据：节选本会让引文失真 → 读法与记录：让每个数都带口径」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 847
+      "chars": 863
     },
     {
       "dept": "中医系",
@@ -56485,7 +56485,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1014
+      "chars": 1034
     },
     {
       "dept": "中医系",
@@ -56500,7 +56500,7 @@
       "name": "chengshu-banben",
       "description": "《伤寒论》的成书、版本与条文结构：1760 条不是 398 条——按「三个数字，三种来路 → 判据：哪些数字能当依据，哪些只能当旁证 → 读法与引用动作：三步定位，不给底本就拒答 → 记录字段与三类失效」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 906
+      "chars": 922
     },
     {
       "dept": "中医系",
@@ -56515,7 +56515,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 919
+      "chars": 939
     },
     {
       "dept": "中医系",
@@ -56530,7 +56530,7 @@
       "name": "liujing-kuangjia",
       "description": "六经辨证的框架：五条提纲，一条失踪——按「五条提纲，逐字与落点 → 少阴：目录里有，正文没有 → 判据：提纲条是入口，不是全部 → 读法与引用动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 823
+      "chars": 839
     },
     {
       "dept": "中医系",
@@ -56545,7 +56545,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 970
+      "chars": 990
     },
     {
       "dept": "中医系",
@@ -56560,7 +56560,7 @@
       "name": "taiyang-biao",
       "description": "太阳病表证：有汗与无汗之外，还有 129 条「发热」被写成了异体字——按「两条分支的原文条件 → 129 条「发热」与它的代价 → 判据：哪一条能当依据，哪一条只能当旁证 → 读法与引用动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 856
+      "chars": 872
     },
     {
       "dept": "中医系",
@@ -56575,7 +56575,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1013
+      "chars": 1033
     },
     {
       "dept": "中医系",
@@ -56590,7 +56590,7 @@
       "name": "yangming-li",
       "description": "阳明病里实证：三承气不是三档火力，是三道门槛——按「阳明提纲与「三种阳明」 → 一条原文，两个分支 → 字形与异文：三处会改判的核对项 → 读法与引用动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 907
+      "chars": 923
     },
     {
       "dept": "中医系",
@@ -56605,7 +56605,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 954
+      "chars": 974
     },
     {
       "dept": "中医系",
@@ -56620,7 +56620,7 @@
       "name": "shaoyang-banbiao",
       "description": "少阳病半表半里：一条把「与」改成「或」的规则——按「提纲三症与柴胡四证，不是同一层 → 把「与」读成「或」：一条规则改掉整个模型 → 两个检索陷阱叠在同一个词上 → 读法与引用动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 853
+      "chars": 869
     },
     {
       "dept": "中医系",
@@ -56635,7 +56635,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 971
+      "chars": 938
     },
     {
       "dept": "中医系",
@@ -56650,7 +56650,7 @@
       "name": "taiyin-xuhan",
       "description": "太阴病：一条提纲撑起的一章，理中丸不在这一篇——按「底本里的太阴，被切成三块 → 一条提纲，两个版本 → 教材链条断在哪一环 → 读法与引用动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 866
+      "chars": 829
     },
     {
       "dept": "中医系",
@@ -56665,7 +56665,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 900
+      "chars": 920
     },
     {
       "dept": "中医系",
@@ -56680,7 +56680,7 @@
       "name": "shaoyin-xuyang",
       "description": "少阴病：45 条里 13 条在讲预后，不是讲方——按「先把数据来源讲清（本章第一节就是它） → 45 条的构成：三型方证与 3 个「只提名」 → 13 条预后判据（本章的核心） → 读法与引用动作」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 799
+      "chars": 815
     },
     {
       "dept": "中医系",
@@ -56695,7 +56695,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 970
+      "chars": 990
     },
     {
       "dept": "中医系",
@@ -56710,7 +56710,7 @@
       "name": "jueyin-hanre",
       "description": "厥阴病：30 条，乌梅丸一次也没出现——按「提纲六项，其中一句是禁令 → 篇内 30 条的构成 → 篇内与篇外：一张必须分两列的表 → 判据与读法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 870
+      "chars": 886
     },
     {
       "dept": "中医系",
@@ -56725,7 +56725,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 950
+      "chars": 970
     },
     {
       "dept": "中医系",
@@ -56740,7 +56740,7 @@
       "name": "hebing-bingbing",
       "description": "合病与并病：两经同时病，还是一个没走一个又来——按「定义：同时与先后的区别 → 实测：合病 29、并病 16，配对极不均 → 同三条内容，在三篇里各抄了一遍 → 判据与读法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 848
+      "chars": 864
     },
     {
       "dept": "中医系",
@@ -56755,7 +56755,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 972
+      "chars": 992
     },
     {
       "dept": "中医系",
@@ -56770,7 +56770,7 @@
       "name": "fangzheng-duiying",
       "description": "方证对应：症状群 → 方剂，为什么前三版排序都是错的——按「方-症矩阵：支持度越高，画像越糊 → 第一版：Jaccard（重合 / 并集），在第四例上翻车 → 第二版 lift 与第三版「覆盖 × 提升」 → 判据与读法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 869
+      "chars": 885
     },
     {
       "dept": "中医系",
@@ -56785,7 +56785,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1063
+      "chars": 1083
     },
     {
       "dept": "中医系",
@@ -56800,7 +56800,7 @@
       "name": "tiaowen-jiansuo",
       "description": "条文检索：MRR 满分不算过关，说不清「库里没有」才是问题——按「语料与分词：1760 条、平均 79.8 token、词表 13,687 → BM25 只做一件事：数词，不判义 → 评测：有答案看排名，无答案看弃答 → 判据与引用动作：白名单先于排序」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 954
+      "chars": 970
     },
     {
       "dept": "中医系",
@@ -56815,7 +56815,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1055
+      "chars": 1075
     },
     {
       "dept": "中医系",
@@ -56830,7 +56830,7 @@
       "name": "jiliang-zhesuan",
       "description": "经方剂量：桂枝三两是 41 克、47 克，还是 9 克——按「单位谱系：两 338、升 259、枚 147 → 三档并列：41.25 / 46.88 / 9，倍数 5.21 → 底本自带折算层：宋人已经算过 → 判据与引用动作：克数必须带前提」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 952
+      "chars": 968
     },
     {
       "dept": "中医系",
@@ -57865,7 +57865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 970
+      "chars": 929
     },
     {
       "dept": "中医系",
@@ -57878,9 +57878,9 @@
       "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/skill-wenbing-shigang.md",
       "title": "温病学的历史不是人名表，是四次「入口」的更换",
       "name": "wenbing-shigang",
-      "description": "温病学的历史不是人名表，是四次「入口」的更换——按「先讲清数据来源 → 四个节点，各自换掉的是哪一样东西 → 用三条判据，判断「这次是沿革还是断裂」 → BUILD IT：用词频验证「四家各管一段」」走一遍本章判据",
+      "description": "温病学的历史不是人名表，是四次「入口」的更换——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 863
+      "chars": 822
     },
     {
       "dept": "中医系",
