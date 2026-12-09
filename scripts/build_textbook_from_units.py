@@ -250,6 +250,13 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
     L.append("- 本章的边界见 N.3；底本原文见 N.1 的 locator。")
     L.append("")
 
+    # ── N.6（可选）──
+    if hand.get("n6"):
+        L.append("## N.6 讲义：本章怎么讲")
+        L.append("")
+        L.append(hand["n6"].strip())
+        L.append("")
+
     # ── 思考题 ──
     L.append("## 思考题")
     L.append("")

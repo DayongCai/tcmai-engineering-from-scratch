@@ -3,7 +3,7 @@
 """scripts/merge_hand_parts.py —— 把 standards/<std>/hand-parts/*.json 并回 textbook-hand.json
 
 判断层由多名撰写者分片写（p1/p2/…），每片只含它负责的章。此脚本把各片并回母文件，
-保留母文件里未被覆盖的章与 note；字段只认 n2/n5/n4/questions。
+保留母文件里未被覆盖的章与 note；字段只认 n2/n5/n4/n6/questions。
 
 用法：
   python scripts/merge_hand_parts.py --std zhongyi-zhineng-shebei --dry
@@ -20,7 +20,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FIELDS = ('n2', 'n5', 'n4')
+FIELDS = ('n2', 'n5', 'n4', 'n6')
 
 
 def hz(s):

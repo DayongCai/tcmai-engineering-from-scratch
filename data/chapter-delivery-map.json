@@ -1690,7 +1690,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/01-sizhen-zonglun/code/main.js",
-          "chars": 2193,
+          "chars": 2138,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -1739,7 +1739,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/02-wangzhen-shense/code/main.js",
-          "chars": 2438,
+          "chars": 2379,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -1788,7 +1788,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/03-shezhen-tese/code/main.js",
-          "chars": 2849,
+          "chars": 2785,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -1837,7 +1837,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/04-wenzhen-shengyin/code/main.js",
-          "chars": 2682,
+          "chars": 2615,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -1886,7 +1886,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/05-wenzhen-wenjuan/code/main.js",
-          "chars": 2456,
+          "chars": 2396,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -1935,7 +1935,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/06-qiezhen-maixiang/code/main.js",
-          "chars": 2402,
+          "chars": 2343,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -1984,7 +1984,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/07-bagang-bianzheng/code/main.js",
-          "chars": 2394,
+          "chars": 2335,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -2033,7 +2033,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/08-zangfu-bianzheng/code/main.js",
-          "chars": 2774,
+          "chars": 2708,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -2082,7 +2082,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/09-qixue-bianzheng/code/main.js",
-          "chars": 2685,
+          "chars": 2620,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -2131,7 +2131,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/code/main.js",
-          "chars": 2406,
+          "chars": 2347,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -2180,7 +2180,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/11-zhenghou-guifan/code/main.js",
-          "chars": 2876,
+          "chars": 2810,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -2229,7 +2229,7 @@
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/12-zhenduan-wucha/code/main.js",
-          "chars": 2373,
+          "chars": 2316,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -21039,7 +21039,7 @@
       "course": "中药配伍与禁忌",
       "n": 1,
       "slug": "qiqing-lilun",
-      "title": "第 1 章 · 七情不是七条并列的规则，是五个方向的利害判断\r",
+      "title": "第 1 章 · 七情不是七条并列的规则，是五个方向的利害判断",
       "hanzi": 7230,
       "deliver": {
         "code": {
@@ -21088,7 +21088,7 @@
       "course": "中药配伍与禁忌",
       "n": 2,
       "slug": "junchenzuoshi",
-      "title": "第 2 章 · 君臣佐使分的是责任，不是药味的等级\r",
+      "title": "第 2 章 · 君臣佐使分的是责任，不是药味的等级",
       "hanzi": 7314,
       "deliver": {
         "code": {
@@ -21137,7 +21137,7 @@
       "course": "中药配伍与禁忌",
       "n": 3,
       "slug": "shihba-fan",
-      "title": "第 3 章 · 十八反十九畏是两张不同性质的清单，不能合并背诵\r",
+      "title": "第 3 章 · 十八反十九畏是两张不同性质的清单，不能合并背诵",
       "hanzi": 7303,
       "deliver": {
         "code": {
@@ -21186,7 +21186,7 @@
       "course": "中药配伍与禁忌",
       "n": 4,
       "slug": "renshen-jinji",
-      "title": "第 4 章 · 妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立\r",
+      "title": "第 4 章 · 妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立",
       "hanzi": 7273,
       "deliver": {
         "code": {
@@ -21235,7 +21235,7 @@
       "course": "中药配伍与禁忌",
       "n": 5,
       "slug": "zhenghou-jinji",
-      "title": "第 5 章 · 证候禁忌的错法只有一种：把药性当成了药理作用\r",
+      "title": "第 5 章 · 证候禁忌的错法只有一种：把药性当成了药理作用",
       "hanzi": 7263,
       "deliver": {
         "code": {
@@ -21284,7 +21284,7 @@
       "course": "中药配伍与禁忌",
       "n": 6,
       "slug": "zhongxi-lianyong",
-      "title": "第 6 章 · 中西药联用的风险多半不在成分，而在同一套代谢通道\r",
+      "title": "第 6 章 · 中西药联用的风险多半不在成分，而在同一套代谢通道",
       "hanzi": 7319,
       "deliver": {
         "code": {
@@ -21333,7 +21333,7 @@
       "course": "中药配伍与禁忌",
       "n": 7,
       "slug": "duyao-peiwu",
-      "title": "第 7 章 · 毒性药的配伍先算一笔账：减毒抵不抵得过增毒\r",
+      "title": "第 7 章 · 毒性药的配伍先算一笔账：减毒抵不抵得过增毒",
       "hanzi": 7325,
       "deliver": {
         "code": {
@@ -21382,7 +21382,7 @@
       "course": "中药配伍与禁忌",
       "n": 8,
       "slug": "fangfa-pingjia",
-      "title": "第 8 章 · 配伍证据的强弱由设计决定，不由成分数量决定\r",
+      "title": "第 8 章 · 配伍证据的强弱由设计决定，不由成分数量决定",
       "hanzi": 7325,
       "deliver": {
         "code": {
@@ -40296,7 +40296,7 @@
       "course": "骨伤科手法治疗学",
       "n": 1,
       "slug": "shoufa-jichu",
-      "title": "第 1 章 · 手法不是力气活：四个字约束的是一组物理量\r",
+      "title": "第 1 章 · 手法不是力气活：四个字约束的是一组物理量",
       "hanzi": 6697,
       "deliver": {
         "code": {
@@ -40345,7 +40345,7 @@
       "course": "骨伤科手法治疗学",
       "n": 2,
       "slug": "zhenggu-bafa",
-      "title": "第 2 章 · 八法是六条，而且是一条链：断在「摸」上，后面全错\r",
+      "title": "第 2 章 · 八法是六条，而且是一条链：断在「摸」上，后面全错",
       "hanzi": 6723,
       "deliver": {
         "code": {
@@ -40394,7 +40394,7 @@
       "course": "骨伤科手法治疗学",
       "n": 3,
       "slug": "ruanzuzhi-shoufa",
-      "title": "第 3 章 · 「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大\r",
+      "title": "第 3 章 · 「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大",
       "hanzi": 6670,
       "deliver": {
         "code": {
@@ -40443,7 +40443,7 @@
       "course": "骨伤科手法治疗学",
       "n": 4,
       "slug": "zhenggu-shoufa",
-      "title": "第 4 章 · 复位不是「推回去」，是把四个方向的移位逐个消到容差以内\r",
+      "title": "第 4 章 · 复位不是「推回去」，是把四个方向的移位逐个消到容差以内",
       "hanzi": 6765,
       "deliver": {
         "code": {
@@ -40492,7 +40492,7 @@
       "course": "骨伤科手法治疗学",
       "n": 5,
       "slug": "jingjian",
-      "title": "第 5 章 · 颈肩的风险不在手上，在筛上\r",
+      "title": "第 5 章 · 颈肩的风险不在手上，在筛上",
       "hanzi": 6728,
       "deliver": {
         "code": {
@@ -40541,7 +40541,7 @@
       "course": "骨伤科手法治疗学",
       "n": 6,
       "slug": "yaotui",
-      "title": "第 6 章 · 腰腿痛有一半时间在做鉴别，鉴别没做完就不动手\r",
+      "title": "第 6 章 · 腰腿痛有一半时间在做鉴别，鉴别没做完就不动手",
       "hanzi": 6731,
       "deliver": {
         "code": {
@@ -40590,7 +40590,7 @@
       "course": "骨伤科手法治疗学",
       "n": 7,
       "slug": "guanjie-songdong",
-      "title": "第 7 章 · 松动不改位置，只改活动度：这条界划错，处方就错\r",
+      "title": "第 7 章 · 松动不改位置，只改活动度：这条界划错，处方就错",
       "hanzi": 6776,
       "deliver": {
         "code": {
@@ -40639,7 +40639,7 @@
       "course": "骨伤科手法治疗学",
       "n": 8,
       "slug": "xiaoer-shoufa",
-      "title": "第 8 章 · 小儿的手法清单短得多，因为最薄的一层是骺板\r",
+      "title": "第 8 章 · 小儿的手法清单短得多，因为最薄的一层是骺板",
       "hanzi": 6751,
       "deliver": {
         "code": {
@@ -40688,7 +40688,7 @@
       "course": "骨伤科手法治疗学",
       "n": 9,
       "slug": "fengxian-jinji",
-      "title": "第 9 章 · 手法是主动加荷：先排危险，再谈手法\r",
+      "title": "第 9 章 · 手法是主动加荷：先排危险，再谈手法",
       "hanzi": 6740,
       "deliver": {
         "code": {
@@ -40737,7 +40737,7 @@
       "course": "骨伤科手法治疗学",
       "n": 10,
       "slug": "pingjia",
-      "title": "第 10 章 · 「好多了」不是结论：没有时点的疗效，等于没有疗效\r",
+      "title": "第 10 章 · 「好多了」不是结论：没有时点的疗效，等于没有疗效",
       "hanzi": 6688,
       "deliver": {
         "code": {
@@ -81603,7 +81603,7 @@
       "course": "医学数据安全与隐私保护",
       "n": 1,
       "slug": "e1",
-      "title": "第 1 章 · 安全的第一道闸门不在防火墙，在字段定义\r",
+      "title": "第 1 章 · 安全的第一道闸门不在防火墙，在字段定义",
       "hanzi": 8125,
       "deliver": {
         "code": {
@@ -81652,7 +81652,7 @@
       "course": "医学数据安全与隐私保护",
       "n": 2,
       "slug": "e2",
-      "title": "第 2 章 · 标准落地不是文件对照，是把要求变成字段\r",
+      "title": "第 2 章 · 标准落地不是文件对照，是把要求变成字段",
       "hanzi": 7544,
       "deliver": {
         "code": {
@@ -81701,7 +81701,7 @@
       "course": "医学数据安全与隐私保护",
       "n": 3,
       "slug": "e3",
-      "title": "第 3 章 · 合规的底线是分级，不是覆盖率\r",
+      "title": "第 3 章 · 合规的底线是分级，不是覆盖率",
       "hanzi": 7721,
       "deliver": {
         "code": {
@@ -81750,7 +81750,7 @@
       "course": "医学数据安全与隐私保护",
       "n": 4,
       "slug": "e4",
-      "title": "第 4 章 · 同意不是一次签字，是一段可撤回的授权\r",
+      "title": "第 4 章 · 同意不是一次签字，是一段可撤回的授权",
       "hanzi": 7531,
       "deliver": {
         "code": {
@@ -81799,7 +81799,7 @@
       "course": "医学数据安全与隐私保护",
       "n": 5,
       "slug": "e5",
-      "title": "第 5 章 · 风险不是漏洞清单，是可能性乘影响\r",
+      "title": "第 5 章 · 风险不是漏洞清单，是可能性乘影响",
       "hanzi": 7403,
       "deliver": {
         "code": {
@@ -81848,7 +81848,7 @@
       "course": "医学数据安全与隐私保护",
       "n": 6,
       "slug": "e6",
-      "title": "第 6 章 · 权限不是发给岗位的，是发给任务的\r",
+      "title": "第 6 章 · 权限不是发给岗位的，是发给任务的",
       "hanzi": 7426,
       "deliver": {
         "code": {
@@ -81897,7 +81897,7 @@
       "course": "医学数据安全与隐私保护",
       "n": 7,
       "slug": "e7",
-      "title": "第 7 章 · 病案的每一次调阅都应当留下能追问的痕迹\r",
+      "title": "第 7 章 · 病案的每一次调阅都应当留下能追问的痕迹",
       "hanzi": 7334,
       "deliver": {
         "code": {
@@ -81946,7 +81946,7 @@
       "course": "医学数据安全与隐私保护",
       "n": 8,
       "slug": "e8",
-      "title": "第 8 章 · 去标识不是删掉姓名，是让组合失去分辨力\r",
+      "title": "第 8 章 · 去标识不是删掉姓名，是让组合失去分辨力",
       "hanzi": 8286,
       "deliver": {
         "code": {

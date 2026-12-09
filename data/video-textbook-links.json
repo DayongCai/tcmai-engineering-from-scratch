@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2221,
+  "linkedLectures": 2222,
   "needsSegmentation": [
    "07-shanghanlun",
    "06-zhongyi-zhenggu-xue"
@@ -38708,13 +38708,13 @@
      },
      "textbook": [
       {
-       "no": 7,
-       "title": "信号质量与设备质控",
-       "file": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei/07-第7章-信号质量与设备质控.md"
+       "no": 11,
+       "title": "中医药通用六快：吃 · 喝 · 拉 · 撒 · 睡 · 警觉安全",
+       "file": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei/11-第11章-中医药通用六快：吃 · 喝 · 拉 · 撒 · 睡 · 警觉安全.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "不是替",
+     "keyword": "不是替代",
      "unitEvidence": null
     },
     {
@@ -38765,9 +38765,9 @@
      },
      "textbook": [
       {
-       "no": 15,
-       "title": "智能四诊数据采集（与四元 · 六快衔接）",
-       "file": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei/15-第15章-智能四诊数据采集（与四元 · 六快衔接）.md"
+       "no": 9,
+       "title": "脉象与舌象的客观化",
+       "file": "textbooks/07-zhineng/03-zhongyi-zhineng-shebei/09-第9章-脉象与舌象的客观化.md"
       }
      ],
      "linkedBy": "keyword",
@@ -39049,8 +39049,8 @@
    "textbookChapters": 10,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 3,
-   "unlinkedLectures": 3,
+   "linkedLectures": 4,
+   "unlinkedLectures": 2,
    "rows": [
     {
      "lectureNo": 1,
@@ -39062,9 +39062,15 @@
       "no": 1,
       "title": "三元组答得出「谁和谁有关」，答不出「先学谁」"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 6,
+       "title": "跨枝经脉：五行与经络、六经",
+       "file": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu/06-第6章-跨枝经脉：五行与经络、六经.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "答不出",
      "unitEvidence": null
     },
     {
@@ -39130,9 +39136,9 @@
      },
      "textbook": [
       {
-       "no": 5,
-       "title": "叶层：章节知识点与病证单元",
-       "file": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu/05-第5章-叶层：章节知识点与病证单元.md"
+       "no": 9,
+       "title": "知识树的应用",
+       "file": "textbooks/07-zhineng/05-zhongyi-zhishi-tupu/09-第9章-知识树的应用.md"
       }
      ],
      "linkedBy": "keyword",
@@ -41632,13 +41638,13 @@
      },
      "textbook": [
       {
-       "no": 1,
-       "title": "公理 0 · 三为枢纽：信息的三元结构",
-       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/01-第1章-公理 0 · 三为枢纽：信息的三元结构.md"
+       "no": 20,
+       "title": "关联规则挖掘",
+       "file": "textbooks/07-zhineng/17-zhongyi-xinxi-xue/20-第20章-关联规则挖掘.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "三元结构",
+     "keyword": "不是算",
      "unitEvidence": null
     },
     {
