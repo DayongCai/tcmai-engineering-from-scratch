@@ -7,6 +7,7 @@
 %% 本图只画类别与归属，不画循行路线（路线见各经章），不写尺寸与数值。
 %% 每行控制在 10 字内：mermaid 的 htmlLabels:false 模式对全角字符宽度估算偏窄，
 %% 行过长会溢出节点框（见 textbooks/FIGURES.md「三个必须记住的坑」）。
+%% 简化规则：每格 ≤2 行、每行 ≤10 汉字；超出的第三行拆为子节点，不删内容。
 graph TD
     ROOT["经络系统"]
 
@@ -18,8 +19,9 @@ graph TD
     JM --> JM2["奇经八脉<br/>统率调节气血"]
     JM --> JM3["十二经别<br/>离入出合·六合"]
 
-    LM --> LM1["十五络脉<br/>十二经各一·任督<br/>·脾之大络"]
+    LM --> LM1["十五络脉<br/>十二经各一·任督"]
     LM --> LM2["浮络·孙络<br/>遍布全身"]
+    LM1 --> LM1a["脾之大络<br/>第十五条"]
 
     LZ --> LZ1["十二经筋<br/>不入内脏·结聚关节"]
     LZ --> LZ2["十二皮部<br/>卫外屏障"]
@@ -32,4 +34,4 @@ graph TD
     classDef det fill:#fbf8f2,stroke:#b9a992,stroke-width:1px,color:#6b6156
     class ROOT root
     class JM,LM,LZ lv
-    class JM1,JM2,JM3,LM1,LM2,LZ1,LZ2,ZS,QJ det
+    class JM1,JM2,JM3,LM1,LM2,LM1a,LZ1,LZ2,ZS,QJ det
