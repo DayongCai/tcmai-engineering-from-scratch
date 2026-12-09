@@ -62,8 +62,8 @@
    "dept": "01-zhongyi",
    "subject": "08-jingui-yaolue",
    "chapters": 24,
-   "words": 87888,
-   "at": "2026-11-23",
+   "words": 156995,
+   "at": "2026-12-10",
    "note": "金匮要略：23 章重写/结构收口（原文全录由生成器托管）"
   },
   {
@@ -78,32 +78,32 @@
    "dept": "01-zhongyi",
    "subject": "10-zhongyi-neike-xue",
    "chapters": 14,
-   "words": 114996,
-   "at": "2026-11-23",
+   "words": 114703,
+   "at": "2026-12-10",
    "note": "中医内科学：结构收口 + 14 章 quiz/code"
   },
   {
    "dept": "01-zhongyi",
    "subject": "11-zhongyi-waike-xue",
    "chapters": 13,
-   "words": 39103,
-   "at": "2026-11-23",
+   "words": 87097,
+   "at": "2026-12-10",
    "note": "中医外科学：局部四诊、转手术红线与外治停手条件"
   },
   {
    "dept": "01-zhongyi",
    "subject": "12-zhongyi-fuke-xue",
    "chapters": 13,
-   "words": 42261,
-   "at": "2026-11-23",
+   "words": 82722,
+   "at": "2026-12-10",
    "note": "中医妇科学：周期分期、成组判据与必转红线"
   },
   {
    "dept": "01-zhongyi",
    "subject": "13-zhongyi-erke-xue",
    "chapters": 14,
-   "words": 41976,
-   "at": "2026-11-23",
+   "words": 89231,
+   "at": "2026-12-10",
    "note": "中医儿科学：分龄观察、必转红线与家长回述"
   },
   {
