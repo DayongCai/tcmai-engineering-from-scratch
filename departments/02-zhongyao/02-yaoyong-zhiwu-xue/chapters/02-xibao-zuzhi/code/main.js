@@ -85,7 +85,7 @@ function report(s) {
 }
 
 function ok(s) {
-  return s.hanzi >= 2800 && s.hanzi <= 3400
+  return s.hanzi >= 6000
     && s.sections >= 4
     && s.questions >= 5
     && s.stages.pre >= 1 && s.stages.check >= 2 && s.stages.post >= 1
