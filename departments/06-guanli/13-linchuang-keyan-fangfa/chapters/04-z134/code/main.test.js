@@ -33,9 +33,9 @@ test('章号与标题取自本章正文', () => {
 });
 
 test('正文统计可复算：汉字、节、加粗判断', () => {
-  assert.strictEqual(A.hanzi, 2821);
+  assert.strictEqual(A.hanzi, 6793);
   assert.strictEqual(A.sections.length, 7);
-  assert.strictEqual(A.claims, 34);
+  assert.strictEqual(A.claims, 41);
 });
 
 test('辛普森悖论复算：每层 +5 个百分点，合计 −31 个百分点', () => {

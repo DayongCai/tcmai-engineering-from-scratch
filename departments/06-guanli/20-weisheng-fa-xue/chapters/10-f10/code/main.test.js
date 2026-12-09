@@ -25,7 +25,7 @@ test('章号、标题与正文一级标题一致', () => {
 test('汉字数是现算的，与正文逐字重数一致', () => {
   const recount = (TEXT.match(/[\u3400-\u4dbf\u4e00-\u9fff]/g) || []).length;
   assert.strictEqual(A.hanzi, recount);
-  assert.strictEqual(A.hanzi, 3702);
+  assert.strictEqual(A.hanzi, 7244);
 });
 
 test('节、表格、引文数量与正文快照一致', () => {
@@ -49,10 +49,10 @@ test('五个判据词都在正文出现，且与独立重数一致', () => {
     assert.ok(A.terms[t] > 0, `判据词未出现: ${t}`);
   }
     assert.strictEqual(A.terms['分级'], 9);
-  assert.strictEqual(A.terms['注册'], 12);
-  assert.strictEqual(A.terms['备案'], 25);
-  assert.strictEqual(A.terms['临床评价'], 4);
-  assert.strictEqual(A.terms['宣称'], 12);
+  assert.strictEqual(A.terms['注册'], 19);
+  assert.strictEqual(A.terms['备案'], 30);
+  assert.strictEqual(A.terms['临床评价'], 7);
+  assert.strictEqual(A.terms['宣称'], 19);
 });
 
 test('三类句式计数取自正文，且都是非负整数', () => {
@@ -60,7 +60,7 @@ test('三类句式计数取自正文，且都是非负整数', () => {
     assert.ok(Number.isInteger(A.modals[k]), k);
     assert.ok(A.modals[k] >= 0, k);
   }
-  assert.strictEqual(A.modals.义务句, 5);
+  assert.strictEqual(A.modals.义务句, 6);
   assert.strictEqual(A.modals.宣示句, 0);
 });
 

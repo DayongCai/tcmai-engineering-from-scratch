@@ -25,12 +25,12 @@ test('章号、标题与正文一级标题一致', () => {
 test('汉字数是现算的，与正文逐字重数一致', () => {
   const recount = (TEXT.match(/[\u3400-\u4dbf\u4e00-\u9fff]/g) || []).length;
   assert.strictEqual(A.hanzi, recount);
-  assert.strictEqual(A.hanzi, 3511);
+  assert.strictEqual(A.hanzi, 7000);
 });
 
 test('节、表格、引文数量与正文快照一致', () => {
   assert.strictEqual(A.sections.length, 7);
-  assert.strictEqual(A.tables, 0);
+  assert.strictEqual(A.tables, 1);
   assert.strictEqual(A.cites.length, 1);
   assert.deepStrictEqual(A.cites, ['吕氏春秋·察今']);
 });
@@ -48,11 +48,11 @@ test('五个判据词都在正文出现，且与独立重数一致', () => {
     assert.strictEqual(A.terms[t], recount, t);
     assert.ok(A.terms[t] > 0, `判据词未出现: ${t}`);
   }
-    assert.strictEqual(A.terms['权限'], 7);
-  assert.strictEqual(A.terms['备案'], 6);
-  assert.strictEqual(A.terms['试点'], 4);
-  assert.strictEqual(A.terms['指南'], 6);
-  assert.strictEqual(A.terms['授权'], 8);
+    assert.strictEqual(A.terms['权限'], 11);
+  assert.strictEqual(A.terms['备案'], 9);
+  assert.strictEqual(A.terms['试点'], 5);
+  assert.strictEqual(A.terms['指南'], 7);
+  assert.strictEqual(A.terms['授权'], 20);
 });
 
 test('三类句式计数取自正文，且都是非负整数', () => {
@@ -60,7 +60,7 @@ test('三类句式计数取自正文，且都是非负整数', () => {
     assert.ok(Number.isInteger(A.modals[k]), k);
     assert.ok(A.modals[k] >= 0, k);
   }
-  assert.strictEqual(A.modals.义务句, 2);
+  assert.strictEqual(A.modals.义务句, 7);
   assert.strictEqual(A.modals.宣示句, 0);
 });
 

@@ -2288,11 +2288,11 @@
       "textbookChapter": 12,
       "title": "生存分析与Cox回归",
       "nearestCourseChapter": "08-logistic-shengcun",
-      "nearestHits": 6,
+      "nearestHits": 9,
       "textbookChars": 18581,
       "textbookExcerpt": "--- ## 12.1 生存分析的基本概念 ### 12.1.1 生存时间与截尾数据 生存时间的定义；完全数据与截尾数据；截尾的类型 【学习目标】学完本章，应能",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 9 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/01-yixue-tongjixue",
@@ -2353,12 +2353,12 @@
       "subject": "06-guanli/01-yixue-tongjixue",
       "textbookChapter": 18,
       "title": "统计软件与智能分析",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
+      "nearestCourseChapter": "10-baogao-kefuxian",
+      "nearestHits": 1,
       "textbookChars": 20664,
       "textbookExcerpt": "--- ## 18.1 统计软件基础 ### 18.1.1 常用统计软件与适用场合 电子表格、通用统计软件与编程语言的定位与选择 【学习目标】学完本章，应当能够",
       "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+      "reason": "仅 1 次字面提及，证据不足"
     },
     {
       "subject": "06-guanli/04-weisheng-shiye-guanli",
@@ -2397,12 +2397,12 @@
       "subject": "06-guanli/04-weisheng-shiye-guanli",
       "textbookChapter": 12,
       "title": "药品与医疗器械管理",
-      "nearestCourseChapter": "05-w5",
-      "nearestHits": 3,
+      "nearestCourseChapter": "04-w4",
+      "nearestHits": 6,
       "textbookChars": 15967,
       "textbookExcerpt": "--- ## 12.1 药品供应保障 ### 12.1.1 药品供应体系 #### 12.1.1.1 药品供应与基本药物制度 【学习目标】①理解药品供应保障体系",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/04-weisheng-shiye-guanli",
@@ -2420,11 +2420,11 @@
       "textbookChapter": 14,
       "title": "卫生绩效管理与评价",
       "nearestCourseChapter": "07-w7",
-      "nearestHits": 7,
+      "nearestHits": 19,
       "textbookChars": 15752,
       "textbookExcerpt": "--- ## 14.1 绩效管理基础 ### 14.1.1 概念与体系 #### 14.1.1.1 卫生绩效管理的构成 【学习目标】①理解卫生绩效 health",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 19 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/04-weisheng-shiye-guanli",
@@ -2452,12 +2452,12 @@
       "subject": "06-guanli/04-weisheng-shiye-guanli",
       "textbookChapter": 17,
       "title": "卫生管理的国际比较与改革",
-      "nearestCourseChapter": "05-w5",
-      "nearestHits": 4,
+      "nearestCourseChapter": "08-w8",
+      "nearestHits": 9,
       "textbookChars": 15070,
       "textbookExcerpt": "--- ## 17.1 国际卫生体系类型 ### 17.1.1 主要体系模式 #### 17.1.1.1 国家卫生服务、社会保险与市场型 【学习目标】①理解卫生",
-      "verdict": "待核",
-      "reason": "仅 4 次字面提及，证据不足"
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 9 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/04-weisheng-shiye-guanli",
@@ -2518,12 +2518,12 @@
       "subject": "06-guanli/06-yiyuan-guanli-xue",
       "textbookChapter": 15,
       "title": "医院战略与学科建设",
-      "nearestCourseChapter": "06-y6",
-      "nearestHits": 1,
+      "nearestCourseChapter": "07-y7",
+      "nearestHits": 3,
       "textbookChars": 19903,
       "textbookExcerpt": "--- ## 15.1 医院战略管理 ### 15.1.1 战略分析 #### 15.1.1.1 环境分析(SWOT/PEST) 战略（strategy）源于军",
       "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
+      "reason": "仅 3 次字面提及，证据不足"
     },
     {
       "subject": "06-guanli/06-yiyuan-guanli-xue",
@@ -2541,11 +2541,11 @@
       "textbookChapter": 17,
       "title": "医院文化与医德医风",
       "nearestCourseChapter": "09-y9",
-      "nearestHits": 5,
+      "nearestHits": 6,
       "textbookChars": 20460,
       "textbookExcerpt": "--- ## 17.1 医院文化 ### 17.1.1 医院文化的内涵 #### 17.1.1.1 医院文化的构成(精神、制度、物质层) 一、医院文化的概念。文",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 5 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/06-yiyuan-guanli-xue",
@@ -2563,11 +2563,11 @@
       "textbookChapter": 19,
       "title": "社区卫生服务与分级诊疗",
       "nearestCourseChapter": "10-y10",
-      "nearestHits": 8,
+      "nearestHits": 10,
       "textbookChars": 22663,
       "textbookExcerpt": "--- ## 19.1 社区卫生服务体系 ### 19.1.1 社区卫生服务内容 #### 19.1.1.1 社区卫生服务功能(预防、医疗、保健、康复、健康教育",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 8 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 10 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/06-yiyuan-guanli-xue",
@@ -2639,23 +2639,23 @@
       "subject": "06-guanli/09-yiliao-baoxian-jingji",
       "textbookChapter": 14,
       "title": "卫生经济政策与改革",
-      "nearestCourseChapter": "08-e8",
-      "nearestHits": 4,
+      "nearestCourseChapter": "06-e6",
+      "nearestHits": 11,
       "textbookChars": 21454,
       "textbookExcerpt": "--- ## 14.1 我国医药卫生体制改革的经济学分析 ### 14.1.1 改革的背景与目标 改革前的主要问题；改革目标与原则；改革的基本逻辑 【学习目标】",
-      "verdict": "待核",
-      "reason": "仅 4 次字面提及，证据不足"
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 11 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/09-yiliao-baoxian-jingji",
       "textbookChapter": 15,
       "title": "公共卫生与预防的经济学",
       "nearestCourseChapter": "03-e3",
-      "nearestHits": 1,
+      "nearestHits": 2,
       "textbookChars": 21614,
       "textbookExcerpt": "--- ## 15.1 公共卫生的经济学特征 ### 15.1.1 公共品属性与外部性 公共卫生服务的公共品特征；正外部性；供给不足的机理 【学习目标】1．理解",
       "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
+      "reason": "仅 2 次字面提及，证据不足"
     },
     {
       "subject": "06-guanli/09-yiliao-baoxian-jingji",
@@ -2672,23 +2672,23 @@
       "subject": "06-guanli/09-yiliao-baoxian-jingji",
       "textbookChapter": 17,
       "title": "卫生经济研究方法、数据与智能应用",
-      "nearestCourseChapter": "08-e8",
-      "nearestHits": 3,
+      "nearestCourseChapter": "07-e7",
+      "nearestHits": 18,
       "textbookChars": 19588,
       "textbookExcerpt": "--- ## 17.1 卫生经济研究的基本方法 ### 17.1.1 研究类型与设计 描述性研究与分析性研究；定量与定性方法；研究的适用选择 【学习目标】1．理",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 18 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/09-yiliao-baoxian-jingji",
       "textbookChapter": 18,
       "title": "卫生经济学与 tcmP 智能教学平台",
       "nearestCourseChapter": "01-e1",
-      "nearestHits": 3,
+      "nearestHits": 4,
       "textbookChars": 20789,
       "textbookExcerpt": "--- ## 18.1 课程知识组织与单元库 ### 18.1.1 知识组织与四级编码 章-节-小节-段的四级编码；正文行段序规则；知识组织的可解析性 【学习目",
       "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
+      "reason": "仅 4 次字面提及，证据不足"
     },
     {
       "subject": "06-guanli/26-guanli-biye-sheji",
@@ -2707,7 +2707,7 @@
       "title": "信号质量与设备质控",
       "nearestCourseChapter": "02-q2",
       "nearestHits": 10,
-      "textbookChars": 4051,
+      "textbookChars": 8369,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 6 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "真缺",
       "reason": "课程正文提到该章主题 10 次，但没有一章专门讲它"
@@ -2718,7 +2718,7 @@
       "title": "Holter 心律检测与 HRV 分析",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4020,
+      "textbookChars": 8162,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 10 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2729,7 +2729,7 @@
       "title": "脉象与舌象的客观化",
       "nearestCourseChapter": "02-q2",
       "nearestHits": 7,
-      "textbookChars": 4036,
+      "textbookChars": 8361,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 7 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "真缺",
       "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
@@ -2740,7 +2740,7 @@
       "title": "多模态融合与四诊合参",
       "nearestCourseChapter": "02-q2",
       "nearestHits": 2,
-      "textbookChars": 4044,
+      "textbookChars": 8167,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 7 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "仅 2 次字面提及，证据不足"
@@ -2751,7 +2751,7 @@
       "title": "中医药通用六快：吃 · 喝 · 拉 · 撒 · 睡 · 警觉安全",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4050,
+      "textbookChars": 8165,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 6 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2762,7 +2762,7 @@
       "title": "健康自动评价：从可穿戴数据到评分",
       "nearestCourseChapter": "03-q3",
       "nearestHits": 2,
-      "textbookChars": 4018,
+      "textbookChars": 8136,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 10 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
       "verdict": "待核",
       "reason": "仅 2 次字面提及，证据不足"
@@ -2773,7 +2773,7 @@
       "title": "临床应用与可穿戴场景",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4018,
+      "textbookChars": 8141,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 5 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2784,7 +2784,7 @@
       "title": "智能中医学：概念与「象—素—候—证」框架",
       "nearestCourseChapter": "01-q1",
       "nearestHits": 3,
-      "textbookChars": 4209,
+      "textbookChars": 8690,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 11 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
       "verdict": "待核",
       "reason": "仅 3 次字面提及，证据不足"
@@ -2795,7 +2795,7 @@
       "title": "智能四诊数据采集（与四元 · 六快衔接）",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4027,
+      "textbookChars": 8229,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 7 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2806,7 +2806,7 @@
       "title": "智能中医诊疗标准化：数据 · 过程 · 疗效",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4005,
+      "textbookChars": 8194,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 5 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2817,7 +2817,7 @@
       "title": "典型应用：中医慢性疼痛智能诊疗",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 3949,
+      "textbookChars": 8074,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 5 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2828,7 +2828,7 @@
       "title": "智慧中医学：内涵、任务与教材体系",
       "nearestCourseChapter": "06-q6",
       "nearestHits": 1,
-      "textbookChars": 4142,
+      "textbookChars": 8370,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 8 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "仅 1 次字面提及，证据不足"
@@ -2839,7 +2839,7 @@
       "title": "智慧中医伦理要求与基本条件",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 3988,
+      "textbookChars": 8156,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 6 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2850,7 +2850,7 @@
       "title": "智能装备 · 扩展现实 · 生成式人工智能",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 3863,
+      "textbookChars": 8022,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 8 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2861,7 +2861,7 @@
       "title": "智慧中医综合实训：设备清单与改进方法",
       "nearestCourseChapter": "05-q5",
       "nearestHits": 3,
-      "textbookChars": 4171,
+      "textbookChars": 8354,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 9 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "仅 3 次字面提及，证据不足"
@@ -2872,7 +2872,7 @@
       "title": "伦理、安全与展望（含实验）",
       "nearestCourseChapter": "05-q5",
       "nearestHits": 16,
-      "textbookChars": 3949,
+      "textbookChars": 8092,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 9 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "真缺",
       "reason": "课程正文提到该章主题 16 次，但没有一章专门讲它"
@@ -2883,7 +2883,7 @@
       "title": "光遗传学与神经调控（2026 诺贝尔生理学或医学奖）",
       "nearestCourseChapter": "05-q5",
       "nearestHits": 5,
-      "textbookChars": 3911,
+      "textbookChars": 8049,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 7 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "真缺",
       "reason": "课程正文提到该章主题 5 次，但没有一章专门讲它"
@@ -2894,7 +2894,7 @@
       "title": "科技布局与未来（含实验）",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4077,
+      "textbookChars": 8318,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 10 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2905,7 +2905,7 @@
       "title": "发展前景与展望（含实验）",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4244,
+      "textbookChars": 8432,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 11 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2916,7 +2916,7 @@
       "title": "实验（扩展：四元捕获 · 六快评价 · 光遗传学辨析）",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 3966,
+      "textbookChars": 8103,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2927,7 +2927,7 @@
       "title": "病证桥接与 ICD-11 编码",
       "nearestCourseChapter": "05-j5",
       "nearestHits": 2,
-      "textbookChars": 4049,
+      "textbookChars": 8168,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 7 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "仅 2 次字面提及，证据不足"
@@ -2938,7 +2938,7 @@
       "title": "构建管线与工程实现",
       "nearestCourseChapter": "04-j4",
       "nearestHits": 1,
-      "textbookChars": 4150,
+      "textbookChars": 8268,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 9 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "仅 1 次字面提及，证据不足"
@@ -2949,7 +2949,7 @@
       "title": "知识树的应用",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4085,
+      "textbookChars": 8213,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 7 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2960,7 +2960,7 @@
       "title": "实验",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4134,
+      "textbookChars": 8266,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 11 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"

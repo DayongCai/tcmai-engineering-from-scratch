@@ -852,15 +852,15 @@
    "dept": "06-guanli",
    "subject": "01-yixue-tongjixue",
    "chapters": 10,
-   "words": 26495,
-   "at": "2026-11-22",
+   "words": 64329,
+   "at": "2026-12-09",
    "note": "医学统计学：10 章；数据类型/描述一对/p 值含义/多重比较/生存分析/可复现报告；每章一个 scipy 现算主例并标演算"
   },
   {
    "dept": "06-guanli",
    "subject": "02-zhongyiyao-zhengce-fagui",
    "chapters": 8,
-   "words": 58641,
+   "words": 54000,
    "at": "2026-12-09",
    "note": "中医药政策法规：8 章；四级效力与三条冲突规则/执法四道门/准入两轨四路径/注册三通道与经典名方四条限制/并重三落点"
   },
@@ -868,7 +868,7 @@
    "dept": "06-guanli",
    "subject": "03-zhongyi-guanli-xue",
    "chapters": 8,
-   "words": 59611,
+   "words": 55062,
    "at": "2026-12-09",
    "note": "中医管理学：8 章；产出单位错位/规划要决定关哪些科室/名医工作室成本记在号源/中医治疗率的对证问题"
   },
@@ -876,15 +876,15 @@
    "dept": "06-guanli",
    "subject": "04-weisheng-shiye-guanli",
    "chapters": 8,
-   "words": 23486,
-   "at": "2026-11-22",
+   "words": 51475,
+   "at": "2026-12-09",
    "note": "卫生事业管理：8 章；责任链/资源配置按规则分/分级诊疗要接得住/支付方式是杠杆/指标只测可记录的"
   },
   {
    "dept": "06-guanli",
    "subject": "05-zhongyi-wenhua-chuanbo",
    "chapters": 6,
-   "words": 43777,
+   "words": 41171,
    "at": "2026-12-09",
    "note": "中医药文化传播：6 章；三种说话方式/可译性三硬点/奇观叙事三件套/四类跨文化误读/四项可测指标（不填实测值）"
   },
@@ -892,15 +892,15 @@
    "dept": "06-guanli",
    "subject": "06-yiyuan-guanli-xue",
    "chapters": 10,
-   "words": 28294,
-   "at": "2026-11-22",
+   "words": 67907,
+   "at": "2026-12-09",
    "note": "医院管理学：10 章；住院能力分界/签字与担责错位/门诊动线乘法/处方权边界/质量成本/风险喊停权限/两套疗效判据"
   },
   {
    "dept": "06-guanli",
    "subject": "07-zhongyi-jiaoyu-xue",
    "chapters": 8,
-   "words": 59620,
+   "words": 56251,
    "at": "2026-12-09",
    "note": "中医教育学：8 章；五类对象/两本账/课程表是资源分配/师承与院校互补/考什么学什么/认证保底线"
   },
@@ -908,7 +908,7 @@
    "dept": "06-guanli",
    "subject": "08-jiankang-fuwu-guanli",
    "chapters": 8,
-   "words": 57910,
+   "words": 54080,
    "at": "2026-12-09",
    "note": "健康服务管理：8 章；供给分界在责任/分级是分段承接/基层把就诊变随访/公共卫生产出是没发生的事/质量底线是可比重"
   },
@@ -916,31 +916,31 @@
    "dept": "06-guanli",
    "subject": "09-yiliao-baoxian-jingji",
    "chapters": 8,
-   "words": 21885,
-   "at": "2026-11-22",
+   "words": 52266,
+   "at": "2026-12-09",
    "note": "医保经济学：8 章；风险池与逆选择螺旋/四类支付激励对照/辨证论治与打包支付冲突（三证型 120-160-210）/基金滚动缺口"
   },
   {
    "dept": "06-guanli",
    "subject": "10-yixue-xinxi-guanli",
    "chapters": 8,
-   "words": 22079,
-   "at": "2026-11-22",
+   "words": 51430,
+   "at": "2026-12-09",
    "note": "医学信息管理：8 章；数据被追责才是资产/编码错一位即另一病人/HIS-EMR-LIS 三条责任链/权限是证据链/首页同时被结算与评审读"
   },
   {
    "dept": "06-guanli",
    "subject": "11-yiyuan-xinxihua-bingan",
    "chapters": 8,
-   "words": 23011,
-   "at": "2026-11-22",
+   "words": 51242,
+   "at": "2026-12-09",
    "note": "医院信息化与病案：8 章；系统是记录的分布图/编码少一位整组匹配不上/签了名才算写完/主诊断选错整组错/同一数三个分母/贴图签名失效"
   },
   {
    "dept": "06-guanli",
    "subject": "12-zhongyiyao-biaozhunhua",
    "chapters": 8,
-   "words": 58197,
+   "words": 54999,
    "at": "2026-12-09",
    "note": "中医药标准化：8 章；术语第一刀/五层体系/编码错一位即另一味药/标准能否被检测记录复现/「一两」是多少克/国际互认三前提"
   },
@@ -948,15 +948,15 @@
    "dept": "06-guanli",
    "subject": "13-linchuang-keyan-fangfa",
    "chapters": 8,
-   "words": 21545,
-   "at": "2026-11-22",
+   "words": 50976,
+   "at": "2026-12-09",
    "note": "临床科研方法：8 章；好问题要能说出什么结果会让你认输/设计够用即可/偏倚是把每步做对也仍在/结局选错答错题/方案书写在收第一例之前"
   },
   {
    "dept": "06-guanli",
    "subject": "14-zhishichanquan-zhuanhua",
    "chapters": 6,
-   "words": 44397,
+   "words": 41384,
    "at": "2026-12-09",
    "note": "知识产权转化：6 章；排他权≠自用权/五种保护对照/三性在中药的难点/四种转让/算法可专利三步/全面覆盖与等同"
   },
@@ -964,7 +964,7 @@
    "dept": "06-guanli",
    "subject": "15-zhongyi-guojijiaoyu",
    "chapters": 6,
-   "words": 46413,
+   "words": 42994,
    "at": "2026-12-09",
    "note": "中医药国际教育：6 章；接口而非文化/术语三层标准与三种失配/学时压缩先死临床/互认与准入两轨/合作办学四形态"
   },
@@ -972,87 +972,87 @@
    "dept": "06-guanli",
    "subject": "16-gonggong-guanli-xue",
    "chapters": 18,
-   "words": 49269,
-   "at": "2026-11-22",
+   "words": 117263,
+   "at": "2026-12-09",
    "note": "公共管理学：18 章；第一问是授权·能被考核的部分总比重要的部分小·应急能力在平时攒下的余量·基层承载力=被交办事项÷可用的人"
   },
   {
    "dept": "06-guanli",
    "subject": "17-guanli-xue-jichu",
    "chapters": 18,
-   "words": 53380,
-   "at": "2026-11-22",
+   "words": 118597,
+   "at": "2026-12-09",
    "note": "管理学基础：18 章；管理是让同样力气换不同结果·战略是决定不做什么·领导权力五源与权变·激励内容型与过程型完整谱系"
   },
   {
    "dept": "06-guanli",
    "subject": "18-guanli-xinli-xue",
    "chapters": 18,
-   "words": 52264,
-   "at": "2026-11-22",
+   "words": 118012,
+   "at": "2026-12-09",
    "note": "管理心理学：18 章；测的是判断的误差·霍桑证明被观察会改变结果·人性假设是免责声明·团队先生产规范·冲突与谈判·EAP"
   },
   {
    "dept": "06-guanli",
    "subject": "19-shehui-yixue",
    "chapters": 18,
-   "words": 51199,
-   "at": "2026-11-22",
+   "words": 115638,
+   "at": "2026-12-09",
    "note": "社会医学：18 章 / 51199 字；三次卫生革命/彩虹模型/健康公平（可避免差异）/Bradshaw 四种需要/Andersen 模型/政策三源流/基尼-泰尔分解；数值均标演算"
   },
   {
    "dept": "06-guanli",
    "subject": "20-weisheng-fa-xue",
    "chapters": 18,
-   "words": 60574,
-   "at": "2026-11-22",
+   "words": 115623,
+   "at": "2026-12-09",
    "note": "卫生法学：18 章；渊源是顺位·名不正则责不归·同意不是签字·器械分风险·防疫拿自由换时间·救济是发一把能开门的钥匙"
   },
   {
    "dept": "06-guanli",
    "subject": "21-yixue-lunli-xue",
    "chapters": 18,
-   "words": 56904,
-   "at": "2026-11-22",
+   "words": 114912,
+   "at": "2026-12-09",
    "note": "医学伦理学：18 章；伦理判断两次转身·四原则冲突谁让位·同意能力不是诊断书·保密四例外·道歉不是认输·谁先上这台机器·动物 3R·算法三处不可见·大医精诚"
   },
   {
    "dept": "06-guanli",
    "subject": "22-yiyao-renli-ziyuan",
    "chapters": 18,
-   "words": 50627,
-   "at": "2026-11-22",
+   "words": 114532,
+   "at": "2026-12-09",
    "note": "医药人力资源：18 章；三条执业轨道·最小安全班组·岗位说明书是判断标准·夜班补贴承认了什么·跟师没写进考核表·人证岗记录能不能对上"
   },
   {
    "dept": "06-guanli",
    "subject": "23-yiyuan-kuaiji-caiwu",
    "chapters": 18,
-   "words": 52672,
-   "at": "2026-11-22",
+   "words": 116126,
+   "at": "2026-12-09",
    "note": "医院会计财务：18 章；预算是一份签了字的承诺·结余是意见现金流是事实·权重就是政策·整改率不是终点·门禁查得出形式查不出判断"
   },
   {
    "dept": "06-guanli",
    "subject": "24-zhongyi-jiankang-guanli",
    "chapters": 18,
-   "words": 51893,
-   "at": "2026-11-22",
+   "words": 120042,
+   "at": "2026-12-09",
    "note": "中医健康管理：18 章；卖的是能复评的闭环·理论不能分层就只是修辞·辨识看两个人会不会得同一结论·食养看能不能吃满一年；不写剂量疗程"
   },
   {
    "dept": "06-guanli",
    "subject": "25-guanli-shixi-shijian",
    "chapters": 6,
-   "words": 18344,
-   "at": "2026-11-23"
+   "words": 16521,
+   "at": "2026-12-09"
   },
   {
    "dept": "06-guanli",
    "subject": "26-guanli-biye-sheji",
    "chapters": 6,
-   "words": 17794,
-   "at": "2026-11-23"
+   "words": 16148,
+   "at": "2026-12-09"
   },
   {
    "dept": "07-zhineng",
