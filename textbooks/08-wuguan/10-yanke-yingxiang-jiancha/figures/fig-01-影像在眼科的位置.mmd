@@ -6,21 +6,33 @@
 %%   出口是报告字段与签字责任（说「谁负责」）」
 %% 五个轮位（肉轮胞睑属脾／血轮两眦属心／气轮白睛属肺／风轮黑睛属肝／水轮瞳神属肾）
 %%   取 §N.1 表内「五轮」行原文。八廓只作提醒、不入编码与报告，取 §N.1 表内说明。
+%% 简化规则：轮位与纪律各占子格，母格只留名；每格两行以内、每行十字以内。
 graph TB
     subgraph P1["一 · 定位（说「看哪儿」）"]
-        A["五轮<br/>胞睑肉轮·两眦血轮<br/>白睛气轮·黑睛风轮<br/>瞳神水轮"]
-        B["八廓<br/>眼周四隅分八方<br/>只作提醒，不入编码"]
-        C["内外障<br/>以瞳神为界<br/>外障在前·内障在后"]
+        A["五轮"]
+        A --> A1["胞睑肉轮<br/>两眦血轮"]
+        A --> A2["白睛气轮<br/>黑睛风轮"]
+        A --> A3["瞳神水轮"]
+        B["八廓"]
+        B --> B1["眼周四隅<br/>分八方"]
+        B --> B2["只作提醒<br/>不入编码"]
+        C["内外障<br/>以瞳神为界"]
+        C --> C1["外障在前"]
+        C --> C2["内障在后"]
     end
 
     subgraph P2["二 · 取证（说「看到什么」）"]
         D["四诊<br/>望·闻·问·切"]
-        E["影像四窗口<br/>形态·断面<br/>灌注·功能"]
+        E["影像四窗口"]
+        E --> E1["形态·断面"]
+        E --> E2["灌注·功能"]
     end
 
     subgraph P3["三 · 闸门与出口"]
         F["检查前三件事<br/>适应证·禁忌·知情"]
-        G["报告十项与签字<br/>谁读片·谁签字<br/>谁向患者解释"]
+        G["报告十项与签字"]
+        G --> G1["谁读片<br/>谁签字"]
+        G --> G2["谁向患者解释"]
     end
 
     A --> D
@@ -33,6 +45,6 @@ graph TB
     classDef loc fill:#f3ede2,stroke:#8a5a2b,stroke-width:1.4px,color:#1f1b16
     classDef ev fill:#eef2e8,stroke:#4a7c59,stroke-width:1.4px,color:#1f1b16
     classDef gate fill:#fdf1ef,stroke:#b5443a,stroke-width:1.6px,color:#1f1b16
-    class A,B,C loc
-    class D,E ev
-    class F,G gate
+    class A,A1,A2,A3,B,B1,B2,C,C1,C2 loc
+    class D,E,E1,E2 ev
+    class F,G,G1,G2 gate

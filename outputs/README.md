@@ -14121,8 +14121,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 管理不是把事做完，是让同样的力气换出不同的结果 · 提示词 | — | 1062 | [`prompt-01-m1.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/prompt-01-m1.md) |
 | skill | 管理不是把事做完，是让同样的力气换出不同的结果 | 管理不是把事做完，是让同样的力气换出不同的结果——按「两个必须分开的词：效果与效率 → 五项职能不是五个科室 → 管理者做什么：十种角色与三种技能 → 管理学为什么不精确，以及不精确有什么用」走一遍本章判据 | 944 | [`skill-m1.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/skill-m1.md) |
-| prompt | 脉象采集：机器接得住波形，接不住「按到什么程度」 · 提示词 | — | 966 | [`prompt-01-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/prompt-01-m1.md) |
-| skill | 脉象采集：机器接得住波形，接不住「按到什么程度」 | 脉象采集：机器接得住波形，接不住「按到什么程度」——按「脉象落在三个物理量上，不是落在「脉名」上 → 三部位与三候：把指法翻译成坐标 → 四类装置，各有各的盲区 → 信号质控：什么样的脉图不值得分析」走一遍本章判据 | 842 | [`skill-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/skill-m1.md) |
+| prompt | 脉象采集：机器接得住波形，接不住「按到什么程度」 · 提示词 | — | 968 | [`prompt-01-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/prompt-01-m1.md) |
+| skill | 脉象采集：机器接得住波形，接不住「按到什么程度」 | 脉象采集：机器接得住波形，接不住「按到什么程度」——按「脉象落在三个物理量上，不是落在「脉名」上 → 三部位与三候：把指法翻译成坐标 → 四类装置，各有各的盲区 → 信号质控：什么样的脉图不值得分析」走一遍本章判据 | 844 | [`skill-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/skill-m1.md) |
 
 #### 第 2 章 · 每一种"最优解"都是它那个年代的应急方案
 
@@ -14132,8 +14132,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 每一种"最优解"都是它那个年代的应急方案 · 提示词 | — | 1066 | [`prompt-02-m2.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/prompt-02-m2.md) |
 | skill | 每一种"最优解"都是它那个年代的应急方案 | 每一种"最优解"都是它那个年代的应急方案——按「三次转向，各自回答一个不同的问题 → 从"唯一最优"到"视情况而定"：权变的收益与代价 → 理论丛林：学派为什么打不完 → 读任何一个理论，问三句话」走一遍本章判据 | 951 | [`skill-m2.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/skill-m2.md) |
-| prompt | 朴素贝叶斯：先验选错了，后验算得再准也是错的 · 提示词 | — | 970 | [`prompt-02-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/prompt-02-m2.md) |
-| skill | 朴素贝叶斯：先验选错了，后验算得再准也是错的 | 朴素贝叶斯：先验选错了，后验算得再准也是错的——按「公式里的三项，在脉诊里对应三种不同的东西 → 先验：门诊的构成不是世界的构成 → 条件独立：脉象上这个假设必然破 → 三个工程细节决定它能不能用」走一遍本章判据 | 848 | [`skill-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/skill-m2.md) |
+| prompt | 朴素贝叶斯：先验选错了，后验算得再准也是错的 · 提示词 | — | 916 | [`prompt-02-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/prompt-02-m2.md) |
+| skill | 朴素贝叶斯：先验选错了，后验算得再准也是错的 | 朴素贝叶斯：先验选错了，后验算得再准也是错的——按「公式里的三项，在脉诊里对应三种不同的东西 → 先验：门诊的构成不是世界的构成 → 条件独立：脉象上这个假设必然破 → 三个工程细节决定它能不能用」走一遍本章判据 | 794 | [`skill-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/skill-m2.md) |
 
 #### 第 3 章 · 原理用来排除错误做法，方法才用来动手
 
@@ -14143,8 +14143,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 原理用来排除错误做法，方法才用来动手 · 提示词 | — | 1108 | [`prompt-03-m3.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/prompt-03-m3.md) |
 | skill | 原理用来排除错误做法，方法才用来动手 | 原理用来排除错误做法，方法才用来动手——按「四条基本原理，各有各的战场 → 原理与制度的差别：制度可以抄，原理不能 → 五种管理方法，各自的失效条件 → 一次可复算的改进：把收益算出来」走一遍本章判据 | 995 | [`skill-m3.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/skill-m3.md) |
-| prompt | 特征提取：可重复的不是特征，是提取它的那套流程 · 提示词 | — | 903 | [`prompt-03-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/prompt-03-m3.md) |
-| skill | 特征提取：可重复的不是特征，是提取它的那套流程 | 特征提取：可重复的不是特征，是提取它的那套流程——按「四个域，各自对什么敏感 → 可重复性：先问重测，再问区分度 → 维数灾难在脉诊上的具体样子 → 降维的两笔账」走一遍本章判据 | 780 | [`skill-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/skill-m3.md) |
+| prompt | 特征提取：可重复的不是特征，是提取它的那套流程 · 提示词 | — | 866 | [`prompt-03-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/prompt-03-m3.md) |
+| skill | 特征提取：可重复的不是特征，是提取它的那套流程 | 特征提取：可重复的不是特征，是提取它的那套流程——按「四个域，各自对什么敏感 → 可重复性：先问重测，再问区分度 → 维数灾难在脉诊上的具体样子 → 降维的两笔账」走一遍本章判据 | 743 | [`skill-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/skill-m3.md) |
 
 #### 第 4 章 · 决策不是选最好的，是在信息不够时选一个能交代的
 
@@ -14154,8 +14154,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 决策不是选最好的，是在信息不够时选一个能交代的 · 提示词 | — | 1217 | [`prompt-04-m4.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/prompt-04-m4.md) |
 | skill | 决策不是选最好的，是在信息不够时选一个能交代的 | 决策不是选最好的，是在信息不够时选一个能交代的——按「完全理性是一个反事实前提 → 决策有程序，程序的第一步最容易错 → 群体决策：不是人多就对 → 三类偏差，决策者最该防的」走一遍本章判据 | 1099 | [`skill-m4.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/skill-m4.md) |
-| prompt | 浮沉迟数：把一个形容词切成两类，切点就是全部 · 提示词 | — | 1143 | [`prompt-04-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/prompt-04-m4.md) |
-| skill | 浮沉迟数：把一个形容词切成两类，切点就是全部 | 浮沉迟数：把一个形容词切成两类，切点就是全部——按「浮沉不是「深浅」，是压力—幅度曲线上的一段 → 迟数：锚换了，名字留着 → 切点：把敏感度与特异度摆在一张表上 → LDA 的算术：权重为什么不能直读」走一遍本章判据 | 1021 | [`skill-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/skill-m4.md) |
+| prompt | 浮沉迟数：把一个形容词切成两类，切点就是全部 · 提示词 | — | 1103 | [`prompt-04-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/prompt-04-m4.md) |
+| skill | 浮沉迟数：把一个形容词切成两类，切点就是全部 | 浮沉迟数：把一个形容词切成两类，切点就是全部——按「浮沉不是「深浅」，是压力—幅度曲线上的一段 → 迟数：锚换了，名字留着 → 切点：把敏感度与特异度摆在一张表上 → LDA 的算术：权重为什么不能直读」走一遍本章判据 | 981 | [`skill-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/skill-m4.md) |
 
 #### 第 5 章 · 计划不是把目标写下来，是把目标拆到有人签字
 
@@ -14165,8 +14165,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 计划不是把目标写下来，是把目标拆到有人签字 · 提示词 | — | 958 | [`prompt-05-m5.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/prompt-05-m5.md) |
 | skill | 计划不是把目标写下来，是把目标拆到有人签字 | 计划不是把目标写下来，是把目标拆到有人签字——按「计划有层次，层次错位是最常见的病 → 目标分解是乘除，不是加减 → 可验收的目标长什么样 → 计划的方法：滚动、节点与预算」走一遍本章判据 | 842 | [`skill-m5.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/skill-m5.md) |
-| prompt | 决策树：能背下来的规则，才是能进诊室的规则 · 提示词 | — | 897 | [`prompt-05-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/prompt-05-m5.md) |
-| skill | 决策树：能背下来的规则，才是能进诊室的规则 | 决策树：能背下来的规则，才是能进诊室的规则——按「树的形状，正好是脉诀的形状 → 二十四到二十八：类别集合从来没闭合 → 把脉名拆成要素，才谈得上标注 → 树深与可信度：三层能背，七层没人信」走一遍本章判据 | 776 | [`skill-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/skill-m5.md) |
+| prompt | 决策树：能背下来的规则，才是能进诊室的规则 · 提示词 | — | 885 | [`prompt-05-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/prompt-05-m5.md) |
+| skill | 决策树：能背下来的规则，才是能进诊室的规则 | 决策树：能背下来的规则，才是能进诊室的规则——按「树的形状，正好是脉诀的形状 → 二十四到二十八：类别集合从来没闭合 → 把脉名拆成要素，才谈得上标注 → 树深与可信度：三层能背，七层没人信」走一遍本章判据 | 764 | [`skill-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/skill-m5.md) |
 
 #### 第 6 章 · 战略不是决定做什么，是决定不做什么
 
@@ -16239,8 +16239,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 管理不是把事做完，是让同样的力气换出不同的结果 · 提示词 | — | 1062 | [`prompt-01-m1.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/prompt-01-m1.md) |
 | skill | 管理不是把事做完，是让同样的力气换出不同的结果 | 管理不是把事做完，是让同样的力气换出不同的结果——按「两个必须分开的词：效果与效率 → 五项职能不是五个科室 → 管理者做什么：十种角色与三种技能 → 管理学为什么不精确，以及不精确有什么用」走一遍本章判据 | 944 | [`skill-m1.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/skill-m1.md) |
-| prompt | 脉象采集：机器接得住波形，接不住「按到什么程度」 · 提示词 | — | 966 | [`prompt-01-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/prompt-01-m1.md) |
-| skill | 脉象采集：机器接得住波形，接不住「按到什么程度」 | 脉象采集：机器接得住波形，接不住「按到什么程度」——按「脉象落在三个物理量上，不是落在「脉名」上 → 三部位与三候：把指法翻译成坐标 → 四类装置，各有各的盲区 → 信号质控：什么样的脉图不值得分析」走一遍本章判据 | 842 | [`skill-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/skill-m1.md) |
+| prompt | 脉象采集：机器接得住波形，接不住「按到什么程度」 · 提示词 | — | 968 | [`prompt-01-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/prompt-01-m1.md) |
+| skill | 脉象采集：机器接得住波形，接不住「按到什么程度」 | 脉象采集：机器接得住波形，接不住「按到什么程度」——按「脉象落在三个物理量上，不是落在「脉名」上 → 三部位与三候：把指法翻译成坐标 → 四类装置，各有各的盲区 → 信号质控：什么样的脉图不值得分析」走一遍本章判据 | 844 | [`skill-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/skill-m1.md) |
 
 #### 第 2 章 · 每一种"最优解"都是它那个年代的应急方案
 
@@ -16250,8 +16250,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 每一种"最优解"都是它那个年代的应急方案 · 提示词 | — | 1066 | [`prompt-02-m2.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/prompt-02-m2.md) |
 | skill | 每一种"最优解"都是它那个年代的应急方案 | 每一种"最优解"都是它那个年代的应急方案——按「三次转向，各自回答一个不同的问题 → 从"唯一最优"到"视情况而定"：权变的收益与代价 → 理论丛林：学派为什么打不完 → 读任何一个理论，问三句话」走一遍本章判据 | 951 | [`skill-m2.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/skill-m2.md) |
-| prompt | 朴素贝叶斯：先验选错了，后验算得再准也是错的 · 提示词 | — | 970 | [`prompt-02-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/prompt-02-m2.md) |
-| skill | 朴素贝叶斯：先验选错了，后验算得再准也是错的 | 朴素贝叶斯：先验选错了，后验算得再准也是错的——按「公式里的三项，在脉诊里对应三种不同的东西 → 先验：门诊的构成不是世界的构成 → 条件独立：脉象上这个假设必然破 → 三个工程细节决定它能不能用」走一遍本章判据 | 848 | [`skill-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/skill-m2.md) |
+| prompt | 朴素贝叶斯：先验选错了，后验算得再准也是错的 · 提示词 | — | 916 | [`prompt-02-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/prompt-02-m2.md) |
+| skill | 朴素贝叶斯：先验选错了，后验算得再准也是错的 | 朴素贝叶斯：先验选错了，后验算得再准也是错的——按「公式里的三项，在脉诊里对应三种不同的东西 → 先验：门诊的构成不是世界的构成 → 条件独立：脉象上这个假设必然破 → 三个工程细节决定它能不能用」走一遍本章判据 | 794 | [`skill-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/skill-m2.md) |
 
 #### 第 3 章 · 原理用来排除错误做法，方法才用来动手
 
@@ -16261,8 +16261,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 原理用来排除错误做法，方法才用来动手 · 提示词 | — | 1108 | [`prompt-03-m3.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/prompt-03-m3.md) |
 | skill | 原理用来排除错误做法，方法才用来动手 | 原理用来排除错误做法，方法才用来动手——按「四条基本原理，各有各的战场 → 原理与制度的差别：制度可以抄，原理不能 → 五种管理方法，各自的失效条件 → 一次可复算的改进：把收益算出来」走一遍本章判据 | 995 | [`skill-m3.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/skill-m3.md) |
-| prompt | 特征提取：可重复的不是特征，是提取它的那套流程 · 提示词 | — | 903 | [`prompt-03-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/prompt-03-m3.md) |
-| skill | 特征提取：可重复的不是特征，是提取它的那套流程 | 特征提取：可重复的不是特征，是提取它的那套流程——按「四个域，各自对什么敏感 → 可重复性：先问重测，再问区分度 → 维数灾难在脉诊上的具体样子 → 降维的两笔账」走一遍本章判据 | 780 | [`skill-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/skill-m3.md) |
+| prompt | 特征提取：可重复的不是特征，是提取它的那套流程 · 提示词 | — | 866 | [`prompt-03-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/prompt-03-m3.md) |
+| skill | 特征提取：可重复的不是特征，是提取它的那套流程 | 特征提取：可重复的不是特征，是提取它的那套流程——按「四个域，各自对什么敏感 → 可重复性：先问重测，再问区分度 → 维数灾难在脉诊上的具体样子 → 降维的两笔账」走一遍本章判据 | 743 | [`skill-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/skill-m3.md) |
 
 #### 第 4 章 · 决策不是选最好的，是在信息不够时选一个能交代的
 
@@ -16272,8 +16272,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 决策不是选最好的，是在信息不够时选一个能交代的 · 提示词 | — | 1217 | [`prompt-04-m4.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/prompt-04-m4.md) |
 | skill | 决策不是选最好的，是在信息不够时选一个能交代的 | 决策不是选最好的，是在信息不够时选一个能交代的——按「完全理性是一个反事实前提 → 决策有程序，程序的第一步最容易错 → 群体决策：不是人多就对 → 三类偏差，决策者最该防的」走一遍本章判据 | 1099 | [`skill-m4.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/skill-m4.md) |
-| prompt | 浮沉迟数：把一个形容词切成两类，切点就是全部 · 提示词 | — | 1143 | [`prompt-04-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/prompt-04-m4.md) |
-| skill | 浮沉迟数：把一个形容词切成两类，切点就是全部 | 浮沉迟数：把一个形容词切成两类，切点就是全部——按「浮沉不是「深浅」，是压力—幅度曲线上的一段 → 迟数：锚换了，名字留着 → 切点：把敏感度与特异度摆在一张表上 → LDA 的算术：权重为什么不能直读」走一遍本章判据 | 1021 | [`skill-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/skill-m4.md) |
+| prompt | 浮沉迟数：把一个形容词切成两类，切点就是全部 · 提示词 | — | 1103 | [`prompt-04-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/prompt-04-m4.md) |
+| skill | 浮沉迟数：把一个形容词切成两类，切点就是全部 | 浮沉迟数：把一个形容词切成两类，切点就是全部——按「浮沉不是「深浅」，是压力—幅度曲线上的一段 → 迟数：锚换了，名字留着 → 切点：把敏感度与特异度摆在一张表上 → LDA 的算术：权重为什么不能直读」走一遍本章判据 | 981 | [`skill-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/skill-m4.md) |
 
 #### 第 5 章 · 计划不是把目标写下来，是把目标拆到有人签字
 
@@ -16283,8 +16283,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 计划不是把目标写下来，是把目标拆到有人签字 · 提示词 | — | 958 | [`prompt-05-m5.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/prompt-05-m5.md) |
 | skill | 计划不是把目标写下来，是把目标拆到有人签字 | 计划不是把目标写下来，是把目标拆到有人签字——按「计划有层次，层次错位是最常见的病 → 目标分解是乘除，不是加减 → 可验收的目标长什么样 → 计划的方法：滚动、节点与预算」走一遍本章判据 | 842 | [`skill-m5.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/skill-m5.md) |
-| prompt | 决策树：能背下来的规则，才是能进诊室的规则 · 提示词 | — | 897 | [`prompt-05-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/prompt-05-m5.md) |
-| skill | 决策树：能背下来的规则，才是能进诊室的规则 | 决策树：能背下来的规则，才是能进诊室的规则——按「树的形状，正好是脉诀的形状 → 二十四到二十八：类别集合从来没闭合 → 把脉名拆成要素，才谈得上标注 → 树深与可信度：三层能背，七层没人信」走一遍本章判据 | 776 | [`skill-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/skill-m5.md) |
+| prompt | 决策树：能背下来的规则，才是能进诊室的规则 · 提示词 | — | 885 | [`prompt-05-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/prompt-05-m5.md) |
+| skill | 决策树：能背下来的规则，才是能进诊室的规则 | 决策树：能背下来的规则，才是能进诊室的规则——按「树的形状，正好是脉诀的形状 → 二十四到二十八：类别集合从来没闭合 → 把脉名拆成要素，才谈得上标注 → 树深与可信度：三层能背，七层没人信」走一遍本章判据 | 764 | [`skill-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/skill-m5.md) |
 
 #### 第 6 章 · 战略不是决定做什么，是决定不做什么
 
@@ -16351,8 +16351,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 数据不是捡来的，是签过字的 · 提示词 | — | 1002 | [`prompt-01-s1.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/01-s1/outputs/prompt-01-s1.md) |
-| skill | 数据不是捡来的，是签过字的 | 数据不是捡来的，是签过字的——按「四个源，四种缺法 → 抽取：三层，按顺序上 → 整理：三张表定生死 → 图表：先问它要回答什么」走一遍本章判据 | 892 | [`skill-s1.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/01-s1/outputs/skill-s1.md) |
+| prompt | 数据不是捡来的，是签过字的 · 提示词 | — | 953 | [`prompt-01-s1.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/01-s1/outputs/prompt-01-s1.md) |
+| skill | 数据不是捡来的，是签过字的 | 数据不是捡来的，是签过字的——按「四个源，四种缺法 → 抽取：三层，按顺序上 → 整理：三张表定生死 → 图表：先问它要回答什么」走一遍本章判据 | 843 | [`skill-s1.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/01-s1/outputs/skill-s1.md) |
 
 #### 第 2 章 · 平均数是一句没说完的话
 
@@ -16360,8 +16360,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 平均数是一句没说完的话 · 提示词 | — | 867 | [`prompt-02-s2.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/02-s2/outputs/prompt-02-s2.md) |
-| skill | 平均数是一句没说完的话 | 平均数是一句没说完的话——按「三种集中趋势，各答一个问题 → 离散：不给散布的中心是半句话 → 形状：偏度、峰度与两条尾巴 → 正态：它是假设，不是事实」走一遍本章判据 | 759 | [`skill-s2.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/02-s2/outputs/skill-s2.md) |
+| prompt | 平均数是一句没说完的话 · 提示词 | — | 958 | [`prompt-02-s2.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/02-s2/outputs/prompt-02-s2.md) |
+| skill | 平均数是一句没说完的话 | 平均数是一句没说完的话——按「三种集中趋势，各答一个问题 → 离散：不给散布的中心是半句话 → 形状：偏度、峰度与两条尾巴 → 正态：它是假设，不是事实」走一遍本章判据 | 850 | [`skill-s2.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/02-s2/outputs/skill-s2.md) |
 
 #### 第 3 章 · p 值不是有效性的判决书
 
@@ -16369,8 +16369,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | p 值不是有效性的判决书 · 提示词 | — | 909 | [`prompt-03-s3.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/03-s3/outputs/prompt-03-s3.md) |
-| skill | p 值不是有效性的判决书 | p 值不是有效性的判决书——按「抽样框：先问样本能代表谁 → 标准误与区间：把不确定性写在脸上 → 假设检验在做什么 → 非劣效与等效：中医研究真正该问的问题」走一遍本章判据 | 801 | [`skill-s3.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/03-s3/outputs/skill-s3.md) |
+| prompt | p 值不是有效性的判决书 · 提示词 | — | 930 | [`prompt-03-s3.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/03-s3/outputs/prompt-03-s3.md) |
+| skill | p 值不是有效性的判决书 | p 值不是有效性的判决书——按「抽样框：先问样本能代表谁 → 标准误与区间：把不确定性写在脸上 → 假设检验在做什么 → 非劣效与等效：中医研究真正该问的问题」走一遍本章判据 | 822 | [`skill-s3.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/03-s3/outputs/skill-s3.md) |
 
 #### 第 4 章 · 三个检验的名字，不如它们假设的四句话
 
@@ -16378,8 +16378,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 三个检验的名字，不如它们假设的四句话 · 提示词 | — | 1111 | [`prompt-04-s4.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/04-s4/outputs/prompt-04-s4.md) |
-| skill | 三个检验的名字，不如它们假设的四句话 | 三个检验的名字，不如它们假设的四句话——按「$t$ 检验：三种设计，三种公式，三种误用 → ANOVA：为什么不能两两做 $t$ → 卡方：先数格子，再看 $P$ → 辛普森悖论：合并与分层回答不同问题」走一遍本章判据 | 996 | [`skill-s4.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/04-s4/outputs/skill-s4.md) |
+| prompt | 三个检验的名字，不如它们假设的四句话 · 提示词 | — | 1101 | [`prompt-04-s4.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/04-s4/outputs/prompt-04-s4.md) |
+| skill | 三个检验的名字，不如它们假设的四句话 | 三个检验的名字，不如它们假设的四句话——按「$t$ 检验：三种设计，三种公式，三种误用 → ANOVA：为什么不能两两做 $t$ → 卡方：先数格子，再看 $P$ → 辛普森悖论：合并与分层回答不同问题」走一遍本章判据 | 986 | [`skill-s4.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/04-s4/outputs/skill-s4.md) |
 
 #### 第 5 章 · 换成秩，你换掉的是「差多少」
 
@@ -16387,8 +16387,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 换成秩，你换掉的是「差多少」 · 提示词 | — | 1020 | [`prompt-05-s5.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/05-s5/outputs/prompt-05-s5.md) |
-| skill | 换成秩，你换掉的是「差多少」 | 换成秩，你换掉的是「差多少」——按「什么时候必须换秩 → 相关：三种系数，三个不同的问题 → 直线回归：有方向的关联 → 关联规则：三个数缺一不可」走一遍本章判据 | 909 | [`skill-s5.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/05-s5/outputs/skill-s5.md) |
+| prompt | 换成秩，你换掉的是「差多少」 · 提示词 | — | 951 | [`prompt-05-s5.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/05-s5/outputs/prompt-05-s5.md) |
+| skill | 换成秩，你换掉的是「差多少」 | 换成秩，你换掉的是「差多少」——按「什么时候必须换秩 → 相关：三种系数，三个不同的问题 → 直线回归：有方向的关联 → 关联规则：三个数缺一不可」走一遍本章判据 | 840 | [`skill-s5.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/05-s5/outputs/skill-s5.md) |
 
 #### 第 6 章 · 单因素显著、多因素消失，那不是数据变了
 
@@ -16396,8 +16396,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 单因素显著、多因素消失，那不是数据变了 · 提示词 | — | 919 | [`prompt-06-s6.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/06-s6/outputs/prompt-06-s6.md) |
-| skill | 单因素显著、多因素消失，那不是数据变了 | 单因素显著、多因素消失，那不是数据变了——按「回归系数是一句条件句 → 混杂、中介与碰撞：三种「第三个变量」 → 生存分析：删失不是缺失 → 从关联到因果：倾向评分与目标试验」走一遍本章判据 | 803 | [`skill-s6.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/06-s6/outputs/skill-s6.md) |
+| prompt | 单因素显著、多因素消失，那不是数据变了 · 提示词 | — | 875 | [`prompt-06-s6.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/06-s6/outputs/prompt-06-s6.md) |
+| skill | 单因素显著、多因素消失，那不是数据变了 | 单因素显著、多因素消失，那不是数据变了——按「回归系数是一句条件句 → 混杂、中介与碰撞：三种「第三个变量」 → 生存分析：删失不是缺失 → 从关联到因果：倾向评分与目标试验」走一遍本章判据 | 759 | [`skill-s6.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/06-s6/outputs/skill-s6.md) |
 
 #### 第 7 章 · 设计决定你能问什么问题
 
@@ -16405,8 +16405,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 设计决定你能问什么问题 · 提示词 | — | 1015 | [`prompt-07-s7.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/07-s7/outputs/prompt-07-s7.md) |
-| skill | 设计决定你能问什么问题 | 设计决定你能问什么问题——按「四类设计，四种能回答的问题 → 病例谱偏倚：诊断试验的第一杀手 → 诊断试验的算术 → 真实世界数据：能做什么，不能做什么」走一遍本章判据 | 907 | [`skill-s7.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/07-s7/outputs/skill-s7.md) |
+| prompt | 设计决定你能问什么问题 · 提示词 | — | 987 | [`prompt-07-s7.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/07-s7/outputs/prompt-07-s7.md) |
+| skill | 设计决定你能问什么问题 | 设计决定你能问什么问题——按「四类设计，四种能回答的问题 → 病例谱偏倚：诊断试验的第一杀手 → 诊断试验的算术 → 真实世界数据：能做什么，不能做什么」走一遍本章判据 | 879 | [`skill-s7.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/07-s7/outputs/skill-s7.md) |
 
 #### 第 8 章 · 聚类给出的是分组，不是证型
 
@@ -16414,8 +16414,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 聚类给出的是分组，不是证型 · 提示词 | — | 1030 | [`prompt-08-s8.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/08-s8/outputs/prompt-08-s8.md) |
-| skill | 聚类给出的是分组，不是证型 | 聚类给出的是分组，不是证型——按「聚类在做什么，不做什么 → 稳定性：分型能不能成立的入场券 → 可视化：图在替谁说话 → 可重复性：四层，缺一层就断」走一遍本章判据 | 920 | [`skill-s8.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/08-s8/outputs/skill-s8.md) |
+| prompt | 聚类给出的是分组，不是证型 · 提示词 | — | 984 | [`prompt-08-s8.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/08-s8/outputs/prompt-08-s8.md) |
+| skill | 聚类给出的是分组，不是证型 | 聚类给出的是分组，不是证型——按「聚类在做什么，不做什么 → 稳定性：分型能不能成立的入场券 → 可视化：图在替谁说话 → 可重复性：四层，缺一层就断」走一遍本章判据 | 874 | [`skill-s8.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/08-s8/outputs/skill-s8.md) |
 
 ### 大语言模型与中医智能体
 
@@ -16557,8 +16557,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 决策的难点不是选最优，是错一步还能回头 · 提示词 | — | 939 | [`prompt-03-rob3.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/03-rob3/outputs/prompt-03-rob3.md) |
-| skill | 决策的难点不是选最优，是错一步还能回头 | 决策的难点不是选最优，是错一步还能回头——按「把辨证-调方写成序贯决策，五元组各是什么 → 奖励设计的三种典型错误 → 约束的正确写法：可行域内优化 → 一个小到能手算的 Q 学习算例」走一遍本章判据 | 826 | [`skill-rob3.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/03-rob3/outputs/skill-rob3.md) |
+| prompt | 决策的难点不是选最优，是错一步还能回头 · 提示词 | — | 958 | [`prompt-03-rob3.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/03-rob3/outputs/prompt-03-rob3.md) |
+| skill | 决策的难点不是选最优，是错一步还能回头 | 决策的难点不是选最优，是错一步还能回头——按「把辨证-调方写成序贯决策，五元组各是什么 → 奖励设计的三种典型错误 → 约束的正确写法：可行域内优化 → 一个小到能手算的 Q 学习算例」走一遍本章判据 | 845 | [`skill-rob3.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/03-rob3/outputs/skill-rob3.md) |
 
 #### 第 4 章 · 接触式任务的规划，不能只算「怎么过去」，要算「怎么压下去」
 
@@ -16602,8 +16602,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 能交给机器的是「可参数化的部分」，不是「手法」 · 提示词 | — | 1054 | [`prompt-08-rob8.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/08-rob8/outputs/prompt-08-rob8.md) |
-| skill | 能交给机器的是「可参数化的部分」，不是「手法」 | 能交给机器的是「可参数化的部分」，不是「手法」——按「先给判据：三个「可」 → 推拿：手法之间的差别比想象中大 → 灸疗：三个参数里，距离最敏感 → 针刺：三条判据全部不成立」走一遍本章判据 | 937 | [`skill-rob8.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/08-rob8/outputs/skill-rob8.md) |
+| prompt | 能交给机器的是「可参数化的部分」，不是「手法」 · 提示词 | — | 1061 | [`prompt-08-rob8.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/08-rob8/outputs/prompt-08-rob8.md) |
+| skill | 能交给机器的是「可参数化的部分」，不是「手法」 | 能交给机器的是「可参数化的部分」，不是「手法」——按「先给判据：三个「可」 → 推拿：手法之间的差别比想象中大 → 灸疗：三个参数里，距离最敏感 → 针刺：三条判据全部不成立」走一遍本章判据 | 944 | [`skill-rob8.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/08-rob8/outputs/skill-rob8.md) |
 
 ### 数字人体与虚拟仿真
 
@@ -16615,8 +16615,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 人体先被写成可寻址的结构，才谈得上被计算 · 提示词 | — | 1013 | [`prompt-01-dh1.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/01-dh1/outputs/prompt-01-dh1.md) |
-| skill | 人体先被写成可寻址的结构，才谈得上被计算 | 人体先被写成可寻址的结构，才谈得上被计算——按「三种「数字人体」，混着说就什么也说不清 → 来源三条路：切片、影像、图谱 → 判据三条：结构对得上、出处追得到、量算得出 → 为什么全身模型常常不如局部模型好用」走一遍本章判据 | 895 | [`skill-dh1.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/01-dh1/outputs/skill-dh1.md) |
+| prompt | 人体先被写成可寻址的结构，才谈得上被计算 · 提示词 | — | 988 | [`prompt-01-dh1.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/01-dh1/outputs/prompt-01-dh1.md) |
+| skill | 人体先被写成可寻址的结构，才谈得上被计算 | 人体先被写成可寻址的结构，才谈得上被计算——按「三种「数字人体」，混着说就什么也说不清 → 来源三条路：切片、影像、图谱 → 判据三条：结构对得上、出处追得到、量算得出 → 为什么全身模型常常不如局部模型好用」走一遍本章判据 | 870 | [`skill-dh1.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/01-dh1/outputs/skill-dh1.md) |
 
 #### 第 2 章 · 数据不是「采得越细越好」，而是「这一层问题配这一层数据」
 
@@ -16624,8 +16624,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」 · 提示词 | — | 915 | [`prompt-02-dh2.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/02-dh2/outputs/prompt-02-dh2.md) |
-| skill | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」 | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」——按「四类数据源，物理上限各不相同 → 各向异性：三维数据被当二维堆叠用时的系统性偏差 → 重采样：能改变什么，不能改变什么 → 配准：误差在这里被放大，也在这里被掩盖」走一遍本章判据 | 789 | [`skill-dh2.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/02-dh2/outputs/skill-dh2.md) |
+| prompt | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」 · 提示词 | — | 1135 | [`prompt-02-dh2.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/02-dh2/outputs/prompt-02-dh2.md) |
+| skill | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」 | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」——按「四类数据源，物理上限各不相同 → 各向异性：三维数据被当二维堆叠用时的系统性偏差 → 重采样：能改变什么，不能改变什么 → 配准：误差在这里被放大，也在这里被掩盖」走一遍本章判据 | 1009 | [`skill-dh2.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/02-dh2/outputs/skill-dh2.md) |
 
 #### 第 3 章 · 人体不是一棵树，写成一棵树就得付代价
 
@@ -16633,8 +16633,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 人体不是一棵树，写成一棵树就得付代价 · 提示词 | — | 951 | [`prompt-03-dh3.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/03-dh3/outputs/prompt-03-dh3.md) |
-| skill | 人体不是一棵树，写成一棵树就得付代价 | 人体不是一棵树，写成一棵树就得付代价——按「三条关系轴，别混成一条 → 命名：同义词不是麻烦，是必须显式记录的资产 → 可寻址性：ID、路径与变更管理 → 穴位与经络的三维建模：争议在哪里，工程上怎么落地」走一遍本章判据 | 835 | [`skill-dh3.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/03-dh3/outputs/skill-dh3.md) |
+| prompt | 人体不是一棵树，写成一棵树就得付代价 · 提示词 | — | 921 | [`prompt-03-dh3.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/03-dh3/outputs/prompt-03-dh3.md) |
+| skill | 人体不是一棵树，写成一棵树就得付代价 | 人体不是一棵树，写成一棵树就得付代价——按「三条关系轴，别混成一条 → 命名：同义词不是麻烦，是必须显式记录的资产 → 可寻址性：ID、路径与变更管理 → 穴位与经络的三维建模：争议在哪里，工程上怎么落地」走一遍本章判据 | 805 | [`skill-dh3.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/03-dh3/outputs/skill-dh3.md) |
 
 #### 第 4 章 · 建模是选择「忘掉什么」，不是追求「记住一切」
 
@@ -16642,8 +16642,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 建模是选择「忘掉什么」，不是追求「记住一切」 · 提示词 | — | 921 | [`prompt-04-dh4.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/04-dh4/outputs/prompt-04-dh4.md) |
-| skill | 建模是选择「忘掉什么」，不是追求「记住一切」 | 建模是选择「忘掉什么」，不是追求「记住一切」——按「三条建模路径，各有各的遗忘方式 → 降维：样本量先于算法 → 参数化：参数必须能翻译回解剖 → 有限元：材料参数是不可知量，不是待查的常数」走一遍本章判据 | 801 | [`skill-dh4.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/04-dh4/outputs/skill-dh4.md) |
+| prompt | 建模是选择「忘掉什么」，不是追求「记住一切」 · 提示词 | — | 952 | [`prompt-04-dh4.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/04-dh4/outputs/prompt-04-dh4.md) |
+| skill | 建模是选择「忘掉什么」，不是追求「记住一切」 | 建模是选择「忘掉什么」，不是追求「记住一切」——按「三条建模路径，各有各的遗忘方式 → 降维：样本量先于算法 → 参数化：参数必须能翻译回解剖 → 有限元：材料参数是不可知量，不是待查的常数」走一遍本章判据 | 832 | [`skill-dh4.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/04-dh4/outputs/skill-dh4.md) |
 
 #### 第 5 章 · 聚类总能给你几个簇，问题是你敢不敢把它们当分型
 
@@ -16651,8 +16651,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 聚类总能给你几个簇，问题是你敢不敢把它们当分型 · 提示词 | — | 898 | [`prompt-05-dh5.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/05-dh5/outputs/prompt-05-dh5.md) |
-| skill | 聚类总能给你几个簇，问题是你敢不敢把它们当分型 | 聚类总能给你几个簇，问题是你敢不敢把它们当分型——按「先问目的：三种分型，三种选法 → 聚类之前必须先做的四件事 → $k$ 不是发现的，是被指定的 → 分型与分类：一字之差，证据等级差一个量级」走一遍本章判据 | 777 | [`skill-dh5.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/05-dh5/outputs/skill-dh5.md) |
+| prompt | 聚类总能给你几个簇，问题是你敢不敢把它们当分型 · 提示词 | — | 919 | [`prompt-05-dh5.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/05-dh5/outputs/prompt-05-dh5.md) |
+| skill | 聚类总能给你几个簇，问题是你敢不敢把它们当分型 | 聚类总能给你几个簇，问题是你敢不敢把它们当分型——按「先问目的：三种分型，三种选法 → 聚类之前必须先做的四件事 → $k$ 不是发现的，是被指定的 → 分型与分类：一字之差，证据等级差一个量级」走一遍本章判据 | 798 | [`skill-dh5.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/05-dh5/outputs/skill-dh5.md) |
 
 #### 第 6 章 · 收敛只证明方程被解对了，不证明方程是对的
 
@@ -16660,8 +16660,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 收敛只证明方程被解对了，不证明方程是对的 · 提示词 | — | 968 | [`prompt-06-dh6.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/06-dh6/outputs/prompt-06-dh6.md) |
-| skill | 收敛只证明方程被解对了，不证明方程是对的 | 收敛只证明方程被解对了，不证明方程是对的——按「三段论：验证、解验证、确认，不能互相顶替 → 对照从哪来：五类来源，五种效度 → 指标：相关系数不是一致性 → 生理仿真：参数多、观测少、反问题病态」走一遍本章判据 | 850 | [`skill-dh6.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/06-dh6/outputs/skill-dh6.md) |
+| prompt | 收敛只证明方程被解对了，不证明方程是对的 · 提示词 | — | 1023 | [`prompt-06-dh6.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/06-dh6/outputs/prompt-06-dh6.md) |
+| skill | 收敛只证明方程被解对了，不证明方程是对的 | 收敛只证明方程被解对了，不证明方程是对的——按「三段论：验证、解验证、确认，不能互相顶替 → 对照从哪来：五类来源，五种效度 → 指标：相关系数不是一致性 → 生理仿真：参数多、观测少、反问题病态」走一遍本章判据 | 905 | [`skill-dh6.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/06-dh6/outputs/skill-dh6.md) |
 
 #### 第 7 章 · 可视化不是把模型画出来，而是把不确定度摆到台面上
 
@@ -16669,8 +16669,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 可视化不是把模型画出来，而是把不确定度摆到台面上 · 提示词 | — | 927 | [`prompt-07-dh7.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/07-dh7/outputs/prompt-07-dh7.md) |
-| skill | 可视化不是把模型画出来，而是把不确定度摆到台面上 | 可视化不是把模型画出来，而是把不确定度摆到台面上——按「三种目的，三种保真度 → 传递函数是模型的一部分 → 算力预算：先算，再设计 → 交互：视觉 60 Hz，触觉 1 kHz」走一遍本章判据 | 805 | [`skill-dh7.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/07-dh7/outputs/skill-dh7.md) |
+| prompt | 可视化不是把模型画出来，而是把不确定度摆到台面上 · 提示词 | — | 991 | [`prompt-07-dh7.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/07-dh7/outputs/prompt-07-dh7.md) |
+| skill | 可视化不是把模型画出来，而是把不确定度摆到台面上 | 可视化不是把模型画出来，而是把不确定度摆到台面上——按「三种目的，三种保真度 → 传递函数是模型的一部分 → 算力预算：先算，再设计 → 交互：视觉 60 Hz，触觉 1 kHz」走一遍本章判据 | 869 | [`skill-dh7.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/07-dh7/outputs/skill-dh7.md) |
 
 #### 第 8 章 · 去掉了姓名，人体数据仍然是一个人
 
@@ -16678,8 +16678,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 去掉了姓名，人体数据仍然是一个人 · 提示词 | — | 1059 | [`prompt-08-dh8.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/08-dh8/outputs/prompt-08-dh8.md) |
-| skill | 去掉了姓名，人体数据仍然是一个人 | 去掉了姓名，人体数据仍然是一个人——按「三类风险，处理方式完全不同 → 重识别是怎么发生的：一个可复算的例子 → 技术手段：各自的降损与残余 → 治理：比技术更难的一半」走一遍本章判据 | 945 | [`skill-dh8.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/08-dh8/outputs/skill-dh8.md) |
+| prompt | 去掉了姓名，人体数据仍然是一个人 · 提示词 | — | 1063 | [`prompt-08-dh8.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/08-dh8/outputs/prompt-08-dh8.md) |
+| skill | 去掉了姓名，人体数据仍然是一个人 | 去掉了姓名，人体数据仍然是一个人——按「三类风险，处理方式完全不同 → 重识别是怎么发生的：一个可复算的例子 → 技术手段：各自的降损与残余 → 治理：比技术更难的一半」走一遍本章判据 | 949 | [`skill-dh8.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/08-dh8/outputs/skill-dh8.md) |
 
 ### 中医多模态数据融合
 
@@ -16691,8 +16691,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四诊本来就是多模态，缺的不是传感器而是时钟 · 提示词 | — | 983 | [`prompt-01-u1.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/01-u1/outputs/prompt-01-u1.md) |
-| skill | 四诊本来就是多模态，缺的不是传感器而是时钟 | 四诊本来就是多模态，缺的不是传感器而是时钟——按「四诊的四种量纲 → 模态多不等于信息多 → 时间轴要分三层，不要压成一层 → 设备替得掉哪一半，替不掉哪一半」走一遍本章判据 | 863 | [`skill-u1.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/01-u1/outputs/skill-u1.md) |
+| prompt | 四诊本来就是多模态，缺的不是传感器而是时钟 · 提示词 | — | 981 | [`prompt-01-u1.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/01-u1/outputs/prompt-01-u1.md) |
+| skill | 四诊本来就是多模态，缺的不是传感器而是时钟 | 四诊本来就是多模态，缺的不是传感器而是时钟——按「四诊的四种量纲 → 模态多不等于信息多 → 时间轴要分三层，不要压成一层 → 设备替得掉哪一半，替不掉哪一半」走一遍本章判据 | 861 | [`skill-u1.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/01-u1/outputs/skill-u1.md) |
 
 #### 第 2 章 · 采集链上掉一次时钟，融合就少一分可信
 
@@ -16700,8 +16700,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 采集链上掉一次时钟，融合就少一分可信 · 提示词 | — | 905 | [`prompt-02-u2.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/02-u2/outputs/prompt-02-u2.md) |
-| skill | 采集链上掉一次时钟，融合就少一分可信 | 采集链上掉一次时钟，融合就少一分可信——按「六段链路与各自的失效方式 → 同步：三种时钟与一份误差预算 → 质控：五个能在线算的指标 → 受试侧：准备决定上限」走一遍本章判据 | 788 | [`skill-u2.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/02-u2/outputs/skill-u2.md) |
+| prompt | 采集链上掉一次时钟，融合就少一分可信 · 提示词 | — | 957 | [`prompt-02-u2.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/02-u2/outputs/prompt-02-u2.md) |
+| skill | 采集链上掉一次时钟，融合就少一分可信 | 采集链上掉一次时钟，融合就少一分可信——按「六段链路与各自的失效方式 → 同步：三种时钟与一份误差预算 → 质控：五个能在线算的指标 → 受试侧：准备决定上限」走一遍本章判据 | 840 | [`skill-u2.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/02-u2/outputs/skill-u2.md) |
 
 #### 第 3 章 · 预处理不是洗干净，是翻译到同一把尺子上
 
@@ -16718,8 +16718,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 特征是压缩，压缩必须留下判据 · 提示词 | — | 862 | [`prompt-04-u4.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/04-u4/outputs/prompt-04-u4.md) |
-| skill | 特征是压缩，压缩必须留下判据 | 特征是压缩，压缩必须留下判据——按「手工特征有三种语法 → 降维：三种方法回答三个不同问题 → 尺度不齐：三个必须处理的差异 → 特征库：定义、版本、可复算」走一遍本章判据 | 749 | [`skill-u4.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/04-u4/outputs/skill-u4.md) |
+| prompt | 特征是压缩，压缩必须留下判据 · 提示词 | — | 869 | [`prompt-04-u4.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/04-u4/outputs/prompt-04-u4.md) |
+| skill | 特征是压缩，压缩必须留下判据 | 特征是压缩，压缩必须留下判据——按「手工特征有三种语法 → 降维：三种方法回答三个不同问题 → 尺度不齐：三个必须处理的差异 → 特征库：定义、版本、可复算」走一遍本章判据 | 756 | [`skill-u4.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/04-u4/outputs/skill-u4.md) |
 
 #### 第 5 章 · 学到的表征，未必是你想要的那个
 
@@ -16727,8 +16727,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 学到的表征，未必是你想要的那个 · 提示词 | — | 907 | [`prompt-05-u5.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/05-u5/outputs/prompt-05-u5.md) |
-| skill | 学到的表征，未必是你想要的那个 | 学到的表征，未必是你想要的那个——按「编码器该分还是该合 → 对比学习：正对从哪来 → 小样本的正则：三种可用的手段 → 捷径学习：三类最常见的泄漏」走一遍本章判据 | 793 | [`skill-u5.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/05-u5/outputs/skill-u5.md) |
+| prompt | 学到的表征，未必是你想要的那个 · 提示词 | — | 919 | [`prompt-05-u5.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/05-u5/outputs/prompt-05-u5.md) |
+| skill | 学到的表征，未必是你想要的那个 | 学到的表征，未必是你想要的那个——按「编码器该分还是该合 → 对比学习：正对从哪来 → 小样本的正则：三种可用的手段 → 捷径学习：三类最常见的泄漏」走一遍本章判据 | 805 | [`skill-u5.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/05-u5/outputs/skill-u5.md) |
 
 #### 第 6 章 · 融合的难点不在拼，而在对齐
 
@@ -16736,8 +16736,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 融合的难点不在拼，而在对齐 · 提示词 | — | 951 | [`prompt-06-u6.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/06-u6/outputs/prompt-06-u6.md) |
-| skill | 融合的难点不在拼，而在对齐 | 融合的难点不在拼，而在对齐——按「三种融合：信息在哪一层汇合 → 对齐的三层 → 缺失模态：三种策略，三种适用面 → 选择哪条路：一棵决策树」走一遍本章判据 | 839 | [`skill-u6.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/06-u6/outputs/skill-u6.md) |
+| prompt | 融合的难点不在拼，而在对齐 · 提示词 | — | 929 | [`prompt-06-u6.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/06-u6/outputs/prompt-06-u6.md) |
+| skill | 融合的难点不在拼，而在对齐 | 融合的难点不在拼，而在对齐——按「三种融合：信息在哪一层汇合 → 对齐的三层 → 缺失模态：三种策略，三种适用面 → 选择哪条路：一棵决策树」走一遍本章判据 | 817 | [`skill-u6.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/06-u6/outputs/skill-u6.md) |
 
 #### 第 7 章 · 聚类出来的亚型，先问它稳不稳
 
@@ -16754,8 +16754,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 知识不是特征，是约束 · 提示词 | — | 970 | [`prompt-08-u8.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/08-u8/outputs/prompt-08-u8.md) |
-| skill | 知识不是特征，是约束 | 知识不是特征，是约束——按「三条通道 → 本体：先对齐术语，再谈注入 → 先验强度：一个必须调的旋钮 → 知识冲突时谁赢」走一遍本章判据 | 861 | [`skill-u8.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/08-u8/outputs/skill-u8.md) |
+| prompt | 知识不是特征，是约束 · 提示词 | — | 994 | [`prompt-08-u8.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/08-u8/outputs/prompt-08-u8.md) |
+| skill | 知识不是特征，是约束 | 知识不是特征，是约束——按「三条通道 → 本体：先对齐术语，再谈注入 → 先验强度：一个必须调的旋钮 → 知识冲突时谁赢」走一遍本章判据 | 885 | [`skill-u8.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/08-u8/outputs/skill-u8.md) |
 
 #### 第 9 章 · 说多模态更好之前，先让它可被反驳
 

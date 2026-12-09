@@ -10,7 +10,9 @@ graph LR
     S --> E["解释<br/>我判断是什么"]
     E --> R["建议<br/>下一步做什么"]
 
-    S -.-> S1["四条纪律：可定位<br/>可比较·可复核·不夹判断"]
+    S -.-> S1["四条纪律"]
+    S1 --> S1a["可定位·可比较<br/>可复核"]
+    S1 --> S1b["不夹判断"]
     E -.-> E1["三条纪律：排序<br/>置信度·至多两鉴别"]
 
     R --> R1["观察"]
@@ -19,14 +21,15 @@ graph LR
 
     R1 -.-> N1["必须给触发条件"]
     R2 -.-> N2["必须给项目与时点依据"]
-    R3 -.-> N3["三要素：去哪·为什么·带什么"]
+    R3 -.-> N3["三要素"]
+    N3 --> N3a["去哪·为什么<br/>带什么"]
 
     classDef mat fill:#f3ede2,stroke:#8a5a2b,stroke-width:1.5px,color:#1f1b16
     classDef hub fill:#eef2e8,stroke:#4a7c59,stroke-width:2.2px,color:#1f1b16
     classDef item fill:#fbf8f2,stroke:#b9a992,stroke-width:1.1px,color:#1f1b16
     classDef warn fill:#fdf1ef,stroke:#b5443a,stroke-width:1.2px,color:#6b6156
-    class M,S1,E1 mat
+    class M,S1,S1a,S1b,E1 mat
     class S,E item
     class R hub
     class R1,R2,R3 item
-    class N1,N2,N3 warn
+    class N1,N2,N3,N3a warn

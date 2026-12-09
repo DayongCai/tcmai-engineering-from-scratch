@@ -3,6 +3,7 @@
 %% 上排四壁，中排两部（经磨牙后区相通），下排三条管口——管口都落在黏膜面上，不在腺体上。
 %% §N.1 原文「一腔两部，是前庭与固有口腔，靠牙弓分、靠磨牙后区通」「三条管口，是腮腺管开口于颊黏膜、下颌下腺管开口于舌下阜、舌下腺的管开口于舌下阜与舌下襞」
 %% §N.4 原文「舌下阜是「合用口」，舌下襞是「独用口」」「查腮腺要翻颊，查下颌下腺要抬舌」
+%% 简化规则：检查落点拆成「翻颊/抬舌」两格；每格两行以内、每行十字以内。
 graph TB
     subgraph W["四壁"]
         W1["前壁<br/>唇与颊"]
@@ -31,13 +32,15 @@ graph TB
     C2 --> D2
     C2 --> D3
 
-    D1 --> K["检查：查腺先查口<br/>翻颊看腮腺乳头，抬舌看舌下阜与舌下襞"]
+    D1 --> K["检查：查腺先查口"]
     D2 --> K
     D3 --> K
+    K --> K1["翻颊看腮腺乳头"]
+    K --> K2["抬舌看舌下阜舌下襞"]
 
     classDef wall fill:#f3ede2,stroke:#8a5a2b,stroke-width:1.4px,color:#1f1b16
     classDef cavity fill:#eef2e8,stroke:#4a7c59,stroke-width:1.4px,color:#1f1b16
     classDef duct fill:#fdf1ef,stroke:#b5443a,stroke-width:1.6px,color:#1f1b16
     class W1,W2,W3,W4 wall
     class C1,C2 cavity
-    class D1,D2,D3,K duct
+    class D1,D2,D3,K,K1,K2 duct
