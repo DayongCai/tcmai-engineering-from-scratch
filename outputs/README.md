@@ -399,8 +399,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -1222,8 +1222,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -1509,8 +1509,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -2193,8 +2193,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -2226,8 +2226,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 896 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 789 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 916 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 805 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词 | — | 931 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 815 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -2245,8 +2245,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 鉴别的功夫不在排病名，在给每个入口配一条出口 · 提示词 | — | 933 | [`prompt-03-zhengzhuang-jianbie.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/03-zhengzhuang-jianbie/outputs/prompt-03-zhengzhuang-jianbie.md) |
-| skill | 鉴别的功夫不在排病名，在给每个入口配一条出口 | 鉴别的功夫不在排病名，在给每个入口配一条出口——按「五个入口，五条出口 → 每个入口的三个问题 → 判据与升级路径 → 动作与时限：分入口的分钟表」走一遍本章判据 | 833 | [`skill-03-zhengzhuang-jianbie.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/03-zhengzhuang-jianbie/outputs/skill-03-zhengzhuang-jianbie.md) |
+| prompt | 鉴别的功夫不在排病名，在给每个入口配一条出口 · 提示词 | — | 876 | [`prompt-03-zhengzhuang-jianbie.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/03-zhengzhuang-jianbie/outputs/prompt-03-zhengzhuang-jianbie.md) |
+| skill | 鉴别的功夫不在排病名，在给每个入口配一条出口 | 鉴别的功夫不在排病名，在给每个入口配一条出口——按「五个入口，五条出口 → 每个入口的三个问题 → 判据与升级路径 → 动作与时限：分入口的分钟表」走一遍本章判据 | 772 | [`skill-03-zhengzhuang-jianbie.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/03-zhengzhuang-jianbie/outputs/skill-03-zhengzhuang-jianbie.md) |
 
 #### 第 4 章 · 急救先有形，后有名：手上没有动作，辨证只是评语
 
@@ -2254,8 +2254,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 急救先有形，后有名：手上没有动作，辨证只是评语 · 提示词 | — | 886 | [`prompt-04-jijiu-jishu-fangyao.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/04-jijiu-jishu-fangyao/outputs/prompt-04-jijiu-jishu-fangyao.md) |
-| skill | 急救先有形，后有名：手上没有动作，辨证只是评语 | 急救先有形，后有名：手上没有动作，辨证只是评语——按「七类手段与各自的适用窗 → 针与灸：动作要具体到位置、顺序与停止条件 → 外治的四条禁忌线 → 方药的两个班次与给药途径的排序」走一遍本章判据 | 785 | [`skill-04-jijiu-jishu-fangyao.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/04-jijiu-jishu-fangyao/outputs/skill-04-jijiu-jishu-fangyao.md) |
+| prompt | 急救先有形，后有名：手上没有动作，辨证只是评语 · 提示词 | — | 922 | [`prompt-04-jijiu-jishu-fangyao.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/04-jijiu-jishu-fangyao/outputs/prompt-04-jijiu-jishu-fangyao.md) |
+| skill | 急救先有形，后有名：手上没有动作，辨证只是评语 | 急救先有形，后有名：手上没有动作，辨证只是评语——按「七类手段与各自的适用窗 → 针与灸：动作要具体到位置、顺序与停止条件 → 外治的四条禁忌线 → 方药的两个班次与给药途径的排序」走一遍本章判据 | 817 | [`skill-04-jijiu-jishu-fangyao.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/04-jijiu-jishu-fangyao/outputs/skill-04-jijiu-jishu-fangyao.md) |
 
 #### 第 5 章 · 热不是敌人，热伤到的那个器官才是
 
@@ -2263,8 +2263,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 热不是敌人，热伤到的那个器官才是 · 提示词 | — | 849 | [`prompt-05-waigan-rebing.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/05-waigan-rebing/outputs/prompt-05-waigan-rebing.md) |
-| skill | 热不是敌人，热伤到的那个器官才是 | 热不是敌人，热伤到的那个器官才是——按「四道门：从症状走到人群 → 卫气营血不是四个格子，是四段斜坡 → 判据与升级路径 → 动作与时限」走一遍本章判据 | 749 | [`skill-05-waigan-rebing.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/05-waigan-rebing/outputs/skill-05-waigan-rebing.md) |
+| prompt | 热不是敌人，热伤到的那个器官才是 · 提示词 | — | 826 | [`prompt-05-waigan-rebing.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/05-waigan-rebing/outputs/prompt-05-waigan-rebing.md) |
+| skill | 热不是敌人，热伤到的那个器官才是 | 热不是敌人，热伤到的那个器官才是——按「四道门：从症状走到人群 → 卫气营血不是四个格子，是四段斜坡 → 判据与升级路径 → 动作与时限」走一遍本章判据 | 722 | [`skill-05-waigan-rebing.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/05-waigan-rebing/outputs/skill-05-waigan-rebing.md) |
 
 #### 第 6 章 · 心脑急症里，时间窗比证型更硬
 
@@ -2273,7 +2273,7 @@
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
 | prompt | 心脑急症里，时间窗比证型更硬 · 提示词 | — | 835 | [`prompt-06-xinnao-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/06-xinnao-jizheng/outputs/prompt-06-xinnao-jizheng.md) |
-| skill | 心脑急症里，时间窗比证型更硬 | 心脑急症里，时间窗比证型更硬——按「两个窗，一个问法 → 真心痛：三步不可换序 → 中风：证不能先于窗 → 痉与痫：抽搐的时限，以及「停了不等于安全」」走一遍本章判据 | 738 | [`skill-06-xinnao-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/06-xinnao-jizheng/outputs/skill-06-xinnao-jizheng.md) |
+| skill | 心脑急症里，时间窗比证型更硬 | 心脑急症里，时间窗比证型更硬——按「两个窗，一个问法 → 真心痛：三步不可换序 → 中风：证不能先于窗 → 痉与痫：抽搐的时限，以及「停了不等于安全」」走一遍本章判据 | 734 | [`skill-06-xinnao-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/06-xinnao-jizheng/outputs/skill-06-xinnao-jizheng.md) |
 
 #### 第 7 章 · 喘要分三级，咯血要数口数——肺急症的判断都落在「量」上
 
@@ -2281,8 +2281,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 喘要分三级，咯血要数口数——肺急症的判断都落在「量」上 · 提示词 | — | 834 | [`prompt-07-feixi-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/07-feixi-jizheng/outputs/prompt-07-feixi-jizheng.md) |
-| skill | 喘要分三级，咯血要数口数——肺急症的判断都落在「量」上 | 喘要分三级，咯血要数口数——肺急症的判断都落在「量」上——按「喘的三级：看做功，不看自述 → 喘的三条路径：先分肺与心 → 咯血：数口数，不看颜色 → 肺痈：成痈期是唯一可截断的窗口」走一遍本章判据 | 723 | [`skill-07-feixi-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/07-feixi-jizheng/outputs/skill-07-feixi-jizheng.md) |
+| prompt | 喘要分三级，咯血要数口数——肺急症的判断都落在「量」上 · 提示词 | — | 866 | [`prompt-07-feixi-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/07-feixi-jizheng/outputs/prompt-07-feixi-jizheng.md) |
+| skill | 喘要分三级，咯血要数口数——肺急症的判断都落在「量」上 | 喘要分三级，咯血要数口数——肺急症的判断都落在「量」上——按「喘的三级：看做功，不看自述 → 喘的三条路径：先分肺与心 → 咯血：数口数，不看颜色 → 肺痈：成痈期是唯一可截断的窗口」走一遍本章判据 | 751 | [`skill-07-feixi-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/07-feixi-jizheng/outputs/skill-07-feixi-jizheng.md) |
 
 #### 第 8 章 · 吐泻看脱水，腹痛看能不能开刀，急黄看神志
 
@@ -2290,8 +2290,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 吐泻看脱水，腹痛看能不能开刀，急黄看神志 · 提示词 | — | 799 | [`prompt-08-piwei-gandan-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/08-piwei-gandan-jizheng/outputs/prompt-08-piwei-gandan-jizheng.md) |
-| skill | 吐泻看脱水，腹痛看能不能开刀，急黄看神志 | 吐泻看脱水，腹痛看能不能开刀，急黄看神志——按「暴吐暴泻：先看脱水，再看证型 → 急性腹痛：三问定「能不能开刀」 → 急黄：神志是分界线 → 胆道与出血：两条不能等的时间线」走一遍本章判据 | 702 | [`skill-08-piwei-gandan-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/08-piwei-gandan-jizheng/outputs/skill-08-piwei-gandan-jizheng.md) |
+| prompt | 吐泻看脱水，腹痛看能不能开刀，急黄看神志 · 提示词 | — | 819 | [`prompt-08-piwei-gandan-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/08-piwei-gandan-jizheng/outputs/prompt-08-piwei-gandan-jizheng.md) |
+| skill | 吐泻看脱水，腹痛看能不能开刀，急黄看神志 | 吐泻看脱水，腹痛看能不能开刀，急黄看神志——按「暴吐暴泻：先看脱水，再看证型 → 急性腹痛：三问定「能不能开刀」 → 急黄：神志是分界线 → 胆道与出血：两条不能等的时间线」走一遍本章判据 | 718 | [`skill-08-piwei-gandan-jizheng.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/08-piwei-gandan-jizheng/outputs/skill-08-piwei-gandan-jizheng.md) |
 
 #### 第 9 章 · 闭与毒：一个算尿量，一个算时间
 
@@ -2299,8 +2299,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 闭与毒：一个算尿量，一个算时间 · 提示词 | — | 843 | [`prompt-09-shenxi-zhongdu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/09-shenxi-zhongdu/outputs/prompt-09-shenxi-zhongdu.md) |
-| skill | 闭与毒：一个算尿量，一个算时间 | 闭与毒：一个算尿量，一个算时间——按「关格：尿量是唯一硬指标 → 癃闭：先分清「不通」与「不出」 → 中毒：时间轴比症状重要 → 虫蛇伤与其他：部位与时间决定处置」走一遍本章判据 | 745 | [`skill-09-shenxi-zhongdu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/09-shenxi-zhongdu/outputs/skill-09-shenxi-zhongdu.md) |
+| prompt | 闭与毒：一个算尿量，一个算时间 · 提示词 | — | 863 | [`prompt-09-shenxi-zhongdu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/09-shenxi-zhongdu/outputs/prompt-09-shenxi-zhongdu.md) |
+| skill | 闭与毒：一个算尿量，一个算时间 | 闭与毒：一个算尿量，一个算时间——按「关格：尿量是唯一硬指标 → 癃闭：先分清「不通」与「不出」 → 中毒：时间轴比症状重要 → 虫蛇伤与其他：部位与时间决定处置」走一遍本章判据 | 761 | [`skill-09-shenxi-zhongdu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/09-shenxi-zhongdu/outputs/skill-09-shenxi-zhongdu.md) |
 
 #### 第 10 章 · 血往哪里流：看得见的血好算，看不见的血难算
 
@@ -2308,8 +2308,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 血往哪里流：看得见的血好算，看不见的血难算 · 提示词 | — | 846 | [`prompt-10-xuezheng-chuangshang.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/10-xuezheng-chuangshang/outputs/prompt-10-xuezheng-chuangshang.md) |
-| skill | 血往哪里流：看得见的血好算，看不见的血难算 | 血往哪里流：看得见的血好算，看不见的血难算——按「血证的三个问题：部位、量、是否在继续 → 内出血：看不见的那一半 → 创伤：五步的顺序不能跳 → 烧烫伤：面积、深度、吸入三件事」走一遍本章判据 | 747 | [`skill-10-xuezheng-chuangshang.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/10-xuezheng-chuangshang/outputs/skill-10-xuezheng-chuangshang.md) |
+| prompt | 血往哪里流：看得见的血好算，看不见的血难算 · 提示词 | — | 866 | [`prompt-10-xuezheng-chuangshang.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/10-xuezheng-chuangshang/outputs/prompt-10-xuezheng-chuangshang.md) |
+| skill | 血往哪里流：看得见的血好算，看不见的血难算 | 血往哪里流：看得见的血好算，看不见的血难算——按「血证的三个问题：部位、量、是否在继续 → 内出血：看不见的那一半 → 创伤：五步的顺序不能跳 → 烧烫伤：面积、深度、吸入三件事」走一遍本章判据 | 763 | [`skill-10-xuezheng-chuangshang.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/10-xuezheng-chuangshang/outputs/skill-10-xuezheng-chuangshang.md) |
 
 #### 第 11 章 · 分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁
 
@@ -2317,8 +2317,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁 · 提示词 | — | 868 | [`prompt-11-zhongzheng-jianhu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/11-zhongzheng-jianhu/outputs/prompt-11-zhongzheng-jianhu.md) |
-| skill | 分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁 | 分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁——按「脓毒性休克：三个窗口 → 多脏器受累：不是几个器官坏了，是一条链 → 谁能做：一张本院的能力边界表 → 协同的四种形式」走一遍本章判据 | 758 | [`skill-11-zhongzheng-jianhu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/11-zhongzheng-jianhu/outputs/skill-11-zhongzheng-jianhu.md) |
+| prompt | 分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁 · 提示词 | — | 832 | [`prompt-11-zhongzheng-jianhu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/11-zhongzheng-jianhu/outputs/prompt-11-zhongzheng-jianhu.md) |
+| skill | 分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁 | 分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁——按「脓毒性休克：三个窗口 → 多脏器受累：不是几个器官坏了，是一条链 → 谁能做：一张本院的能力边界表 → 协同的四种形式」走一遍本章判据 | 718 | [`skill-11-zhongzheng-jianhu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/11-zhongzheng-jianhu/outputs/skill-11-zhongzheng-jianhu.md) |
 
 #### 第 12 章 · 预警的价值不在早报，在少报错——早半小时要用误报率换
 
@@ -2326,8 +2326,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 预警的价值不在早报，在少报错——早半小时要用误报率换 · 提示词 | — | 831 | [`prompt-12-shuzihua-yujing.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/12-shuzihua-yujing/outputs/prompt-12-shuzihua-yujing.md) |
-| skill | 预警的价值不在早报，在少报错——早半小时要用误报率换 | 预警的价值不在早报，在少报错——早半小时要用误报率换——按「早期预警要什么：四个输入、三个输出、一条底线 → 误报率是设计参数，不是缺陷 → 中医急诊的数据难点 → 伦理与责任：谁能改、谁签字、出错算谁的」走一遍本章判据 | 722 | [`skill-12-shuzihua-yujing.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/12-shuzihua-yujing/outputs/skill-12-shuzihua-yujing.md) |
+| prompt | 预警的价值不在早报，在少报错——早半小时要用误报率换 · 提示词 | — | 841 | [`prompt-12-shuzihua-yujing.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/12-shuzihua-yujing/outputs/prompt-12-shuzihua-yujing.md) |
+| skill | 预警的价值不在早报，在少报错——早半小时要用误报率换 | 预警的价值不在早报，在少报错——早半小时要用误报率换——按「早期预警要什么：四个输入、三个输出、一条底线 → 误报率是设计参数，不是缺陷 → 中医急诊的数据难点 → 伦理与责任：谁能改、谁签字、出错算谁的」走一遍本章判据 | 728 | [`skill-12-shuzihua-yujing.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/12-shuzihua-yujing/outputs/skill-12-shuzihua-yujing.md) |
 
 ### 中医骨病学
 
@@ -2459,8 +2459,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -2601,8 +2601,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -2634,8 +2634,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 896 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 789 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 916 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 805 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词 | — | 931 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 815 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -4605,8 +4605,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -5739,8 +5739,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 896 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 789 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 916 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 805 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词 | — | 931 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 815 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -6772,8 +6772,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -7199,8 +7199,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 896 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 789 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 916 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 805 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词 | — | 931 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 815 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -7721,8 +7721,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 896 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 789 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 916 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 805 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词 | — | 931 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 815 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -12272,8 +12272,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 896 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
-| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 789 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
+| prompt | 邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词 | — | 916 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
+| skill | 邪盛正衰不是一句断言，是一条能读出方向的轴 | 邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据 | 805 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词 | — | 931 | [`prompt-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
 | skill | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」 | 心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据 | 815 | [`skill-02-lilun-jichu.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md) |
 | prompt | 调息写得最多，不等于调息最要紧 · 提示词 | — | 1020 | [`prompt-02-lilun-jichu.md`](../departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md) |
@@ -16959,8 +16959,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -18773,8 +18773,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19199,8 +19199,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19547,8 +19547,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19682,8 +19682,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19905,8 +19905,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -20134,8 +20134,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -21592,8 +21592,8 @@
 | skill | 绪论：三节是三层递进的地界，不是三份并列的名单 | 绪论：三节是三层递进的地界，不是三份并列的名单——按「正文：定义、地界、源流与读法 → 六个小节：逐条落位 → 运行与验证」走一遍本章判据 | 911 | [`skill-xulun.md`](../departments/01-zhongyi/10-zhongyi-neike-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 · 提示词 | — | 815 | [`prompt-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事 | 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事——按「一条链、四类病：全科的骨架 → 问诊与检查项：五问先于一个病名 → 成组判据与必转红线【教学设定】 → 调治动作、记录字段与失效模式」走一遍本章判据 | 699 | [`skill-01-xulun.md`](../departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
-| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 942 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 830 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
+| prompt | 急诊学的对象不是病，是那条还在下坠的曲线 · 提示词 | — | 962 | [`prompt-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 急诊学的对象不是病，是那条还在下坠的曲线 | 急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据 | 846 | [`skill-01-xulun.md`](../departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词 | — | 964 | [`prompt-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论：老年病学研究的不是「病」，是「生了病的人」 | 绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据 | 843 | [`skill-01-xulun.md`](../departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 神志病没有化验单，判据只能从「看和问」里长出来 · 提示词 | — | 1013 | [`prompt-01-xulun.md`](../departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |

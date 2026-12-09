@@ -449,14 +449,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -2415,14 +2415,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -3223,14 +3223,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -4901,14 +4901,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -5089,14 +5089,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词",
                   "description": null,
-                  "chars": 896
+                  "chars": 916
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴",
                   "description": "邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据",
-                  "chars": 789
+                  "chars": 805
                 },
                 {
                   "kind": "prompt",
@@ -5179,14 +5179,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/03-zhengzhuang-jianbie/outputs/prompt-03-zhengzhuang-jianbie.md",
                   "title": "鉴别的功夫不在排病名，在给每个入口配一条出口 · 提示词",
                   "description": null,
-                  "chars": 933
+                  "chars": 876
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/03-zhengzhuang-jianbie/outputs/skill-03-zhengzhuang-jianbie.md",
                   "title": "鉴别的功夫不在排病名，在给每个入口配一条出口",
                   "description": "鉴别的功夫不在排病名，在给每个入口配一条出口——按「五个入口，五条出口 → 每个入口的三个问题 → 判据与升级路径 → 动作与时限：分入口的分钟表」走一遍本章判据",
-                  "chars": 833
+                  "chars": 772
                 }
               ]
             },
@@ -5199,14 +5199,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/04-jijiu-jishu-fangyao/outputs/prompt-04-jijiu-jishu-fangyao.md",
                   "title": "急救先有形，后有名：手上没有动作，辨证只是评语 · 提示词",
                   "description": null,
-                  "chars": 886
+                  "chars": 922
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/04-jijiu-jishu-fangyao/outputs/skill-04-jijiu-jishu-fangyao.md",
                   "title": "急救先有形，后有名：手上没有动作，辨证只是评语",
                   "description": "急救先有形，后有名：手上没有动作，辨证只是评语——按「七类手段与各自的适用窗 → 针与灸：动作要具体到位置、顺序与停止条件 → 外治的四条禁忌线 → 方药的两个班次与给药途径的排序」走一遍本章判据",
-                  "chars": 785
+                  "chars": 817
                 }
               ]
             },
@@ -5219,14 +5219,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/05-waigan-rebing/outputs/prompt-05-waigan-rebing.md",
                   "title": "热不是敌人，热伤到的那个器官才是 · 提示词",
                   "description": null,
-                  "chars": 849
+                  "chars": 826
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/05-waigan-rebing/outputs/skill-05-waigan-rebing.md",
                   "title": "热不是敌人，热伤到的那个器官才是",
                   "description": "热不是敌人，热伤到的那个器官才是——按「四道门：从症状走到人群 → 卫气营血不是四个格子，是四段斜坡 → 判据与升级路径 → 动作与时限」走一遍本章判据",
-                  "chars": 749
+                  "chars": 722
                 }
               ]
             },
@@ -5246,7 +5246,7 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/06-xinnao-jizheng/outputs/skill-06-xinnao-jizheng.md",
                   "title": "心脑急症里，时间窗比证型更硬",
                   "description": "心脑急症里，时间窗比证型更硬——按「两个窗，一个问法 → 真心痛：三步不可换序 → 中风：证不能先于窗 → 痉与痫：抽搐的时限，以及「停了不等于安全」」走一遍本章判据",
-                  "chars": 738
+                  "chars": 734
                 }
               ]
             },
@@ -5259,14 +5259,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/07-feixi-jizheng/outputs/prompt-07-feixi-jizheng.md",
                   "title": "喘要分三级，咯血要数口数——肺急症的判断都落在「量」上 · 提示词",
                   "description": null,
-                  "chars": 834
+                  "chars": 866
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/07-feixi-jizheng/outputs/skill-07-feixi-jizheng.md",
                   "title": "喘要分三级，咯血要数口数——肺急症的判断都落在「量」上",
                   "description": "喘要分三级，咯血要数口数——肺急症的判断都落在「量」上——按「喘的三级：看做功，不看自述 → 喘的三条路径：先分肺与心 → 咯血：数口数，不看颜色 → 肺痈：成痈期是唯一可截断的窗口」走一遍本章判据",
-                  "chars": 723
+                  "chars": 751
                 }
               ]
             },
@@ -5279,14 +5279,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/08-piwei-gandan-jizheng/outputs/prompt-08-piwei-gandan-jizheng.md",
                   "title": "吐泻看脱水，腹痛看能不能开刀，急黄看神志 · 提示词",
                   "description": null,
-                  "chars": 799
+                  "chars": 819
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/08-piwei-gandan-jizheng/outputs/skill-08-piwei-gandan-jizheng.md",
                   "title": "吐泻看脱水，腹痛看能不能开刀，急黄看神志",
                   "description": "吐泻看脱水，腹痛看能不能开刀，急黄看神志——按「暴吐暴泻：先看脱水，再看证型 → 急性腹痛：三问定「能不能开刀」 → 急黄：神志是分界线 → 胆道与出血：两条不能等的时间线」走一遍本章判据",
-                  "chars": 702
+                  "chars": 718
                 }
               ]
             },
@@ -5299,14 +5299,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/09-shenxi-zhongdu/outputs/prompt-09-shenxi-zhongdu.md",
                   "title": "闭与毒：一个算尿量，一个算时间 · 提示词",
                   "description": null,
-                  "chars": 843
+                  "chars": 863
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/09-shenxi-zhongdu/outputs/skill-09-shenxi-zhongdu.md",
                   "title": "闭与毒：一个算尿量，一个算时间",
                   "description": "闭与毒：一个算尿量，一个算时间——按「关格：尿量是唯一硬指标 → 癃闭：先分清「不通」与「不出」 → 中毒：时间轴比症状重要 → 虫蛇伤与其他：部位与时间决定处置」走一遍本章判据",
-                  "chars": 745
+                  "chars": 761
                 }
               ]
             },
@@ -5319,14 +5319,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/10-xuezheng-chuangshang/outputs/prompt-10-xuezheng-chuangshang.md",
                   "title": "血往哪里流：看得见的血好算，看不见的血难算 · 提示词",
                   "description": null,
-                  "chars": 846
+                  "chars": 866
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/10-xuezheng-chuangshang/outputs/skill-10-xuezheng-chuangshang.md",
                   "title": "血往哪里流：看得见的血好算，看不见的血难算",
                   "description": "血往哪里流：看得见的血好算，看不见的血难算——按「血证的三个问题：部位、量、是否在继续 → 内出血：看不见的那一半 → 创伤：五步的顺序不能跳 → 烧烫伤：面积、深度、吸入三件事」走一遍本章判据",
-                  "chars": 747
+                  "chars": 763
                 }
               ]
             },
@@ -5339,14 +5339,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/11-zhongzheng-jianhu/outputs/prompt-11-zhongzheng-jianhu.md",
                   "title": "分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁 · 提示词",
                   "description": null,
-                  "chars": 868
+                  "chars": 832
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/11-zhongzheng-jianhu/outputs/skill-11-zhongzheng-jianhu.md",
                   "title": "分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁",
                   "description": "分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁——按「脓毒性休克：三个窗口 → 多脏器受累：不是几个器官坏了，是一条链 → 谁能做：一张本院的能力边界表 → 协同的四种形式」走一遍本章判据",
-                  "chars": 758
+                  "chars": 718
                 }
               ]
             },
@@ -5359,14 +5359,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/12-shuzihua-yujing/outputs/prompt-12-shuzihua-yujing.md",
                   "title": "预警的价值不在早报，在少报错——早半小时要用误报率换 · 提示词",
                   "description": null,
-                  "chars": 831
+                  "chars": 841
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/12-shuzihua-yujing/outputs/skill-12-shuzihua-yujing.md",
                   "title": "预警的价值不在早报，在少报错——早半小时要用误报率换",
                   "description": "预警的价值不在早报，在少报错——早半小时要用误报率换——按「早期预警要什么：四个输入、三个输出、一条底线 → 误报率是设计参数，不是缺陷 → 中医急诊的数据难点 → 伦理与责任：谁能改、谁签字、出错算谁的」走一遍本章判据",
-                  "chars": 722
+                  "chars": 728
                 }
               ]
             }
@@ -5691,14 +5691,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -6149,14 +6149,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -6337,14 +6337,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词",
                   "description": null,
-                  "chars": 896
+                  "chars": 916
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴",
                   "description": "邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据",
-                  "chars": 789
+                  "chars": 805
                 },
                 {
                   "kind": "prompt",
@@ -10846,14 +10846,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -13695,14 +13695,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词",
                   "description": null,
-                  "chars": 896
+                  "chars": 916
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴",
                   "description": "邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据",
-                  "chars": 789
+                  "chars": 805
                 },
                 {
                   "kind": "prompt",
@@ -16085,14 +16085,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -17185,14 +17185,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词",
                   "description": null,
-                  "chars": 896
+                  "chars": 916
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴",
                   "description": "邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据",
-                  "chars": 789
+                  "chars": 805
                 },
                 {
                   "kind": "prompt",
@@ -18668,14 +18668,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词",
                   "description": null,
-                  "chars": 896
+                  "chars": 916
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴",
                   "description": "邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据",
-                  "chars": 789
+                  "chars": 805
                 },
                 {
                   "kind": "prompt",
@@ -30239,14 +30239,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴 · 提示词",
                   "description": null,
-                  "chars": 896
+                  "chars": 916
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "邪盛正衰不是一句断言，是一条能读出方向的轴",
                   "description": "邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据",
-                  "chars": 789
+                  "chars": 805
                 },
                 {
                   "kind": "prompt",
@@ -41881,14 +41881,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -46491,14 +46491,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -47607,14 +47607,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -48541,14 +48541,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -48993,14 +48993,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -49631,14 +49631,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -50291,14 +50291,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -53689,14 +53689,14 @@
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线 · 提示词",
                   "description": null,
-                  "chars": 942
+                  "chars": 962
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "急诊学的对象不是病，是那条还在下坠的曲线",
                   "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
-                  "chars": 830
+                  "chars": 846
                 },
                 {
                   "kind": "prompt",
@@ -60805,7 +60805,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 942
+      "chars": 962
     },
     {
       "dept": "中医系",
@@ -60820,7 +60820,7 @@
       "name": "xulun",
       "description": "急诊学的对象不是病，是那条还在下坠的曲线——按「分诊的第一步不是分类，是看曲线的斜率 → 危候识别五项：先看会要命的那几处 → 判据与升级路径 → 动作与时限：先做什么，后做什么」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 830
+      "chars": 846
     },
     {
       "dept": "中医系",
@@ -60835,7 +60835,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 896
+      "chars": 916
     },
     {
       "dept": "中医系",
@@ -60850,7 +60850,7 @@
       "name": "lilun-jichu",
       "description": "邪盛正衰不是一句断言，是一条能读出方向的轴——按「病因的四条入口：问「从哪里进来的」，不问「叫什么病」 → 病机：三件事同时发生，闭与脱是同一过程的两端 → 辨证：先分层，再分证 → 治则的排序：急则治标不是口号，是排班」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 789
+      "chars": 805
     },
     {
       "dept": "中医系",
@@ -60865,7 +60865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 933
+      "chars": 876
     },
     {
       "dept": "中医系",
@@ -60880,7 +60880,7 @@
       "name": "zhengzhuang-jianbie",
       "description": "鉴别的功夫不在排病名，在给每个入口配一条出口——按「五个入口，五条出口 → 每个入口的三个问题 → 判据与升级路径 → 动作与时限：分入口的分钟表」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 833
+      "chars": 772
     },
     {
       "dept": "中医系",
@@ -60895,7 +60895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 886
+      "chars": 922
     },
     {
       "dept": "中医系",
@@ -60910,7 +60910,7 @@
       "name": "jijiu-jishu-fangyao",
       "description": "急救先有形，后有名：手上没有动作，辨证只是评语——按「七类手段与各自的适用窗 → 针与灸：动作要具体到位置、顺序与停止条件 → 外治的四条禁忌线 → 方药的两个班次与给药途径的排序」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 785
+      "chars": 817
     },
     {
       "dept": "中医系",
@@ -60925,7 +60925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 849
+      "chars": 826
     },
     {
       "dept": "中医系",
@@ -60940,7 +60940,7 @@
       "name": "waigan-rebing",
       "description": "热不是敌人，热伤到的那个器官才是——按「四道门：从症状走到人群 → 卫气营血不是四个格子，是四段斜坡 → 判据与升级路径 → 动作与时限」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 749
+      "chars": 722
     },
     {
       "dept": "中医系",
@@ -60970,7 +60970,7 @@
       "name": "xinnao-jizheng",
       "description": "心脑急症里，时间窗比证型更硬——按「两个窗，一个问法 → 真心痛：三步不可换序 → 中风：证不能先于窗 → 痉与痫：抽搐的时限，以及「停了不等于安全」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 738
+      "chars": 734
     },
     {
       "dept": "中医系",
@@ -60985,7 +60985,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 834
+      "chars": 866
     },
     {
       "dept": "中医系",
@@ -61000,7 +61000,7 @@
       "name": "feixi-jizheng",
       "description": "喘要分三级，咯血要数口数——肺急症的判断都落在「量」上——按「喘的三级：看做功，不看自述 → 喘的三条路径：先分肺与心 → 咯血：数口数，不看颜色 → 肺痈：成痈期是唯一可截断的窗口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 723
+      "chars": 751
     },
     {
       "dept": "中医系",
@@ -61015,7 +61015,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 799
+      "chars": 819
     },
     {
       "dept": "中医系",
@@ -61030,7 +61030,7 @@
       "name": "piwei-gandan-jizheng",
       "description": "吐泻看脱水，腹痛看能不能开刀，急黄看神志——按「暴吐暴泻：先看脱水，再看证型 → 急性腹痛：三问定「能不能开刀」 → 急黄：神志是分界线 → 胆道与出血：两条不能等的时间线」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 702
+      "chars": 718
     },
     {
       "dept": "中医系",
@@ -61045,7 +61045,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 843
+      "chars": 863
     },
     {
       "dept": "中医系",
@@ -61060,7 +61060,7 @@
       "name": "shenxi-zhongdu",
       "description": "闭与毒：一个算尿量，一个算时间——按「关格：尿量是唯一硬指标 → 癃闭：先分清「不通」与「不出」 → 中毒：时间轴比症状重要 → 虫蛇伤与其他：部位与时间决定处置」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 745
+      "chars": 761
     },
     {
       "dept": "中医系",
@@ -61075,7 +61075,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 846
+      "chars": 866
     },
     {
       "dept": "中医系",
@@ -61090,7 +61090,7 @@
       "name": "xuezheng-chuangshang",
       "description": "血往哪里流：看得见的血好算，看不见的血难算——按「血证的三个问题：部位、量、是否在继续 → 内出血：看不见的那一半 → 创伤：五步的顺序不能跳 → 烧烫伤：面积、深度、吸入三件事」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 747
+      "chars": 763
     },
     {
       "dept": "中医系",
@@ -61105,7 +61105,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 868
+      "chars": 832
     },
     {
       "dept": "中医系",
@@ -61120,7 +61120,7 @@
       "name": "zhongzheng-jianhu",
       "description": "分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁——按「脓毒性休克：三个窗口 → 多脏器受累：不是几个器官坏了，是一条链 → 谁能做：一张本院的能力边界表 → 协同的四种形式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 758
+      "chars": 718
     },
     {
       "dept": "中医系",
@@ -61135,7 +61135,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 831
+      "chars": 841
     },
     {
       "dept": "中医系",
@@ -61150,7 +61150,7 @@
       "name": "shuzihua-yujing",
       "description": "预警的价值不在早报，在少报错——早半小时要用误报率换——按「早期预警要什么：四个输入、三个输出、一条底线 → 误报率是设计参数，不是缺陷 → 中医急诊的数据难点 → 伦理与责任：谁能改、谁签字、出错算谁的」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 722
+      "chars": 728
     },
     {
       "dept": "中医系",
