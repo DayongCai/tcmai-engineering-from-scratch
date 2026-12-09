@@ -17501,8 +17501,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 明堂：望诊的第一件事不是看颜色，是立坐标 · 提示词 | — | 994 | [`prompt-01-e31.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/01-e31/outputs/prompt-01-e31.md) |
-| skill | 明堂：望诊的第一件事不是看颜色，是立坐标 | 明堂：望诊的第一件事不是看颜色，是立坐标——按「明堂不是鼻子，是「被命名的那一面」 → 六部的三个轴：内外、上下、左右 → 把「部」变成「区域」：三步，一步都不能省 → 部位与脏腑的映射是约定，不是解剖」走一遍本章判据 | 878 | [`skill-e31.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/01-e31/outputs/skill-e31.md) |
+| prompt | 明堂：望诊的第一件事不是看颜色，是立坐标 · 提示词 | — | 1016 | [`prompt-01-e31.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/01-e31/outputs/prompt-01-e31.md) |
+| skill | 明堂：望诊的第一件事不是看颜色，是立坐标 | 明堂：望诊的第一件事不是看颜色，是立坐标——按「明堂不是鼻子，是「被命名的那一面」 → 六部的三个轴：内外、上下、左右 → 把「部」变成「区域」：三步，一步都不能省 → 部位与脏腑的映射是约定，不是解剖」走一遍本章判据 | 895 | [`skill-e31.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/01-e31/outputs/skill-e31.md) |
 
 #### 第 2 章 · 气与色：两个词，两条轴，不能合成一个数
 
@@ -17510,8 +17510,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 气与色：两个词，两条轴，不能合成一个数 · 提示词 | — | 929 | [`prompt-02-e32.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/02-e32/outputs/prompt-02-e32.md) |
-| skill | 气与色：两个词，两条轴，不能合成一个数 | 气与色：两个词，两条轴，不能合成一个数——按「五色是类别，十法是刻度 → 润泽为什么是「本」 → 颜色空间：Lab 能做的三件事，和它做不到的三件事 → 光照：最贵的一步，也是最容易被省掉的一步」走一遍本章判据 | 814 | [`skill-e32.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/02-e32/outputs/skill-e32.md) |
+| prompt | 气与色：两个词，两条轴，不能合成一个数 · 提示词 | — | 951 | [`prompt-02-e32.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/02-e32/outputs/prompt-02-e32.md) |
+| skill | 气与色：两个词，两条轴，不能合成一个数 | 气与色：两个词，两条轴，不能合成一个数——按「五色是类别，十法是刻度 → 润泽为什么是「本」 → 颜色空间：Lab 能做的三件事，和它做不到的三件事 → 光照：最贵的一步，也是最容易被省掉的一步」走一遍本章判据 | 831 | [`skill-e32.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/02-e32/outputs/skill-e32.md) |
 
 #### 第 3 章 · 目：古籍底本的作者，亲手否掉了五轮
 
@@ -17519,8 +17519,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 目：古籍底本的作者，亲手否掉了五轮 · 提示词 | — | 887 | [`prompt-03-e33.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/03-e33/outputs/prompt-03-e33.md) |
-| skill | 目：古籍底本的作者，亲手否掉了五轮 | 目：古籍底本的作者，亲手否掉了五轮——按「「视精明」：全书唯一把「神」写成清单的地方 → 四纲与五轮：一套是分区，一套是分量 → 气色三量：明暗、清浊、浅深 → 开阖是时序量，单张照片测不到」走一遍本章判据 | 774 | [`skill-e33.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/03-e33/outputs/skill-e33.md) |
+| prompt | 目：古籍底本的作者，亲手否掉了五轮 · 提示词 | — | 909 | [`prompt-03-e33.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/03-e33/outputs/prompt-03-e33.md) |
+| skill | 目：古籍底本的作者，亲手否掉了五轮 | 目：古籍底本的作者，亲手否掉了五轮——按「「视精明」：全书唯一把「神」写成清单的地方 → 四纲与五轮：一套是分区，一套是分量 → 气色三量：明暗、清浊、浅深 → 开阖是时序量，单张照片测不到」走一遍本章判据 | 791 | [`skill-e33.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/03-e33/outputs/skill-e33.md) |
 
 #### 第 4 章 · 明堂之鼻：一张正面照，只拿得到四成的判据
 
@@ -17528,8 +17528,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 明堂之鼻：一张正面照，只拿得到四成的判据 · 提示词 | — | 965 | [`prompt-04-e34.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/04-e34/outputs/prompt-04-e34.md) |
-| skill | 明堂之鼻：一张正面照，只拿得到四成的判据 | 明堂之鼻：一张正面照，只拿得到四成的判据——按「明堂的地位，来自「居中」而不是「信息量大」 → 色：最小的区域，最油的地方，最容易被读成「脾」 → 形：一半要侧面，一半要视频 → 涕：望诊到不了的地方，古人自己划了界」走一遍本章判据 | 849 | [`skill-e34.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/04-e34/outputs/skill-e34.md) |
+| prompt | 明堂之鼻：一张正面照，只拿得到四成的判据 · 提示词 | — | 987 | [`prompt-04-e34.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/04-e34/outputs/prompt-04-e34.md) |
+| skill | 明堂之鼻：一张正面照，只拿得到四成的判据 | 明堂之鼻：一张正面照，只拿得到四成的判据——按「明堂的地位，来自「居中」而不是「信息量大」 → 色：最小的区域，最油的地方，最容易被读成「脾」 → 形：一半要侧面，一半要视频 → 涕：望诊到不了的地方，古人自己划了界」走一遍本章判据 | 866 | [`skill-e34.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/04-e34/outputs/skill-e34.md) |
 
 #### 第 5 章 · 唇：最饱和的那块颜色，恰恰不该拿来测
 
@@ -17537,8 +17537,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 唇：最饱和的那块颜色，恰恰不该拿来测 · 提示词 | — | 946 | [`prompt-05-e35.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/05-e35/outputs/prompt-05-e35.md) |
-| skill | 唇：最饱和的那块颜色，恰恰不该拿来测 | 唇：最饱和的那块颜色，恰恰不该拿来测——按「唇有两块，古人分得很清楚 → 唇红：最强的特征，也是最假的特征 → 形：十三条变化，位置本身就是信息 → 齿：古籍判的是「忽」，现代研究几乎都在判「是」」走一遍本章判据 | 832 | [`skill-e35.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/05-e35/outputs/skill-e35.md) |
+| prompt | 唇：最饱和的那块颜色，恰恰不该拿来测 · 提示词 | — | 968 | [`prompt-05-e35.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/05-e35/outputs/prompt-05-e35.md) |
+| skill | 唇：最饱和的那块颜色，恰恰不该拿来测 | 唇：最饱和的那块颜色，恰恰不该拿来测——按「唇有两块，古人分得很清楚 → 唇红：最强的特征，也是最假的特征 → 形：十三条变化，位置本身就是信息 → 齿：古籍判的是「忽」，现代研究几乎都在判「是」」走一遍本章判据 | 849 | [`skill-e35.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/05-e35/outputs/skill-e35.md) |
 
 #### 第 6 章 · 咽喉：一百零一篇里，唯一没有专章的部位
 
@@ -17546,8 +17546,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 咽喉：一百零一篇里，唯一没有专章的部位 · 提示词 | — | 893 | [`prompt-06-e36.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/06-e36/outputs/prompt-06-e36.md) |
-| skill | 咽喉：一百零一篇里，唯一没有专章的部位 | 咽喉：一百零一篇里，唯一没有专章的部位——按「五个字的坐标，与一整章的空缺 → 直视之下，判据其实是齐的 → 白喉、会厌炎：两条不能越过的线 → 图像的可能性与不可能」走一遍本章判据 | 778 | [`skill-e36.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/06-e36/outputs/skill-e36.md) |
+| prompt | 咽喉：一百零一篇里，唯一没有专章的部位 · 提示词 | — | 915 | [`prompt-06-e36.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/06-e36/outputs/prompt-06-e36.md) |
+| skill | 咽喉：一百零一篇里，唯一没有专章的部位 | 咽喉：一百零一篇里，唯一没有专章的部位——按「五个字的坐标，与一整章的空缺 → 直视之下，判据其实是齐的 → 白喉、会厌炎：两条不能越过的线 → 图像的可能性与不可能」走一遍本章判据 | 795 | [`skill-e36.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/06-e36/outputs/skill-e36.md) |
 
 #### 第 7 章 · 舌：五法已经把特征分好了，烂的是数据
 
@@ -17555,8 +17555,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 舌：五法已经把特征分好了，烂的是数据 · 提示词 | — | 904 | [`prompt-07-e37.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/07-e37/outputs/prompt-07-e37.md) |
-| skill | 舌：五法已经把特征分好了，烂的是数据 | 舌：五法已经把特征分好了，烂的是数据——按「五法是一份现成的特征分层 → 苔与质必须分开，分割是前置而不是后处理 → 采集协议，古籍里已经写好了 → 三种泄漏，和唯一正确的切分方式」走一遍本章判据 | 790 | [`skill-e37.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/07-e37/outputs/skill-e37.md) |
+| prompt | 舌：五法已经把特征分好了，烂的是数据 · 提示词 | — | 926 | [`prompt-07-e37.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/07-e37/outputs/prompt-07-e37.md) |
+| skill | 舌：五法已经把特征分好了，烂的是数据 | 舌：五法已经把特征分好了，烂的是数据——按「五法是一份现成的特征分层 → 苔与质必须分开，分割是前置而不是后处理 → 采集协议，古籍里已经写好了 → 三种泄漏，和唯一正确的切分方式」走一遍本章判据 | 807 | [`skill-e37.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/07-e37/outputs/skill-e37.md) |
 
 #### 第 8 章 · 记录：把「看到」写成可以被别人核对的东西
 
@@ -17564,8 +17564,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 记录：把「看到」写成可以被别人核对的东西 · 提示词 | — | 925 | [`prompt-08-e38.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/08-e38/outputs/prompt-08-e38.md) |
-| skill | 记录：把「看到」写成可以被别人核对的东西 | 记录：把「看到」写成可以被别人核对的东西——按「最小可记录单位：四段，缺一段就不可复核 → 三层分离：名目层、特征层、判据层 → 复核：双人盲法，和 Kappa 的正确用法 → 四诊合参不是投票」走一遍本章判据 | 809 | [`skill-e38.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/08-e38/outputs/skill-e38.md) |
+| prompt | 记录：把「看到」写成可以被别人核对的东西 · 提示词 | — | 947 | [`prompt-08-e38.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/08-e38/outputs/prompt-08-e38.md) |
+| skill | 记录：把「看到」写成可以被别人核对的东西 | 记录：把「看到」写成可以被别人核对的东西——按「最小可记录单位：四段，缺一段就不可复核 → 三层分离：名目层、特征层、判据层 → 复核：双人盲法，和 Kappa 的正确用法 → 四诊合参不是投票」走一遍本章判据 | 826 | [`skill-e38.md`](../departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/08-e38/outputs/skill-e38.md) |
 
 ### 眼科光学与验光
 
@@ -17653,8 +17653,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 五官科的「经典」不是一个书架，而是五条各有源流的谱系 · 提示词 | — | 904 | [`prompt-01-e51.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/01-e51/outputs/prompt-01-e51.md) |
-| skill | 五官科的「经典」不是一个书架，而是五条各有源流的谱系 | 五官科的「经典」不是一个书架，而是五条各有源流的谱系——按「先看骨架：五条谱系，厚薄不均 → 目：一条能自己走完的谱系 → 咽喉与口齿：专书晚出，一出就是体系 → 托名、辑佚与版本：读古籍的第一道门」走一遍本章判据 | 780 | [`skill-e51.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/01-e51/outputs/skill-e51.md) |
+| prompt | 五官科的「经典」不是一个书架，而是五条各有源流的谱系 · 提示词 | — | 925 | [`prompt-01-e51.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/01-e51/outputs/prompt-01-e51.md) |
+| skill | 五官科的「经典」不是一个书架，而是五条各有源流的谱系 | 五官科的「经典」不是一个书架，而是五条各有源流的谱系——按「先看骨架：五条谱系，厚薄不均 → 目：一条能自己走完的谱系 → 咽喉与口齿：专书晚出，一出就是体系 → 托名、辑佚与版本：读古籍的第一道门」走一遍本章判据 | 797 | [`skill-e51.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/01-e51/outputs/skill-e51.md) |
 
 #### 第 2 章 · 五轮回答的是「病在哪一轮」，不是「病因为何」
 
@@ -17662,8 +17662,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 五轮回答的是「病在哪一轮」，不是「病因为何」 · 提示词 | — | 995 | [`prompt-02-e52.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/02-e52/outputs/prompt-02-e52.md) |
-| skill | 五轮回答的是「病在哪一轮」，不是「病因为何」 | 五轮回答的是「病在哪一轮」，不是「病因为何」——按「原文只说到「精」，还没说到「轮」 → 定位的逻辑：轮位给的是「先看哪里」 → 八廓：知道它为什么存在，也知道为什么不必用它 → 经络：三条主线，一条环路」走一遍本章判据 | 875 | [`skill-e52.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/02-e52/outputs/skill-e52.md) |
+| prompt | 五轮回答的是「病在哪一轮」，不是「病因为何」 · 提示词 | — | 1016 | [`prompt-02-e52.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/02-e52/outputs/prompt-02-e52.md) |
+| skill | 五轮回答的是「病在哪一轮」，不是「病因为何」 | 五轮回答的是「病在哪一轮」，不是「病因为何」——按「原文只说到「精」，还没说到「轮」 → 定位的逻辑：轮位给的是「先看哪里」 → 八廓：知道它为什么存在，也知道为什么不必用它 → 经络：三条主线，一条环路」走一遍本章判据 | 892 | [`skill-e52.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/02-e52/outputs/skill-e52.md) |
 
 #### 第 3 章 · 「肾开窍于耳」是起点，不是答案
 
@@ -17671,8 +17671,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「肾开窍于耳」是起点，不是答案 · 提示词 | — | 914 | [`prompt-03-e53.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/03-e53/outputs/prompt-03-e53.md) |
-| skill | 「肾开窍于耳」是起点，不是答案 | 「肾开窍于耳」是起点，不是答案——按「八条条文，六个方向 → 心与肾：两条线为什么能并存 → 经络：耳为宗脉所聚 → 病名的分层：先分暴与渐，再分鸣与聋」走一遍本章判据 | 801 | [`skill-e53.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/03-e53/outputs/skill-e53.md) |
+| prompt | 「肾开窍于耳」是起点，不是答案 · 提示词 | — | 935 | [`prompt-03-e53.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/03-e53/outputs/prompt-03-e53.md) |
+| skill | 「肾开窍于耳」是起点，不是答案 | 「肾开窍于耳」是起点，不是答案——按「八条条文，六个方向 → 心与肾：两条线为什么能并存 → 经络：耳为宗脉所聚 → 病名的分层：先分暴与渐，再分鸣与聋」走一遍本章判据 | 818 | [`skill-e53.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/03-e53/outputs/skill-e53.md) |
 
 #### 第 4 章 · 咽与喉在经典里是两个东西，合成一个词之后辨证就变粗了
 
@@ -17680,8 +17680,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 咽与喉在经典里是两个东西，合成一个词之后辨证就变粗了 · 提示词 | — | 922 | [`prompt-04-e54.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/04-e54/outputs/prompt-04-e54.md) |
-| skill | 咽与喉在经典里是两个东西，合成一个词之后辨证就变粗了 | 咽与喉在经典里是两个东西，合成一个词之后辨证就变粗了——按「分工：一条通道，两种功能 → 归属：肺胃是主线，不是全部 → 病名谱：六组判据 → 方与证：五组对应，各有边界」走一遍本章判据 | 798 | [`skill-e54.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/04-e54/outputs/skill-e54.md) |
+| prompt | 咽与喉在经典里是两个东西，合成一个词之后辨证就变粗了 · 提示词 | — | 963 | [`prompt-04-e54.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/04-e54/outputs/prompt-04-e54.md) |
+| skill | 咽与喉在经典里是两个东西，合成一个词之后辨证就变粗了 | 咽与喉在经典里是两个东西，合成一个词之后辨证就变粗了——按「分工：一条通道，两种功能 → 归属：肺胃是主线，不是全部 → 病名谱：六组判据 → 方与证：五组对应，各有边界」走一遍本章判据 | 835 | [`skill-e54.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/04-e54/outputs/skill-e54.md) |
 
 #### 第 5 章 · 病名是「当时看得见的东西」的名字，改名时丢的是判据
 
@@ -17689,8 +17689,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 病名是「当时看得见的东西」的名字，改名时丢的是判据 · 提示词 | — | 1012 | [`prompt-05-e55.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/05-e55/outputs/prompt-05-e55.md) |
-| skill | 病名是「当时看得见的东西」的名字，改名时丢的是判据 | 病名是「当时看得见的东西」的名字，改名时丢的是判据——按「三个断代：候、证、症 → 一名多病：一个名字底下藏着几种病 → 一病多名：同一种病在不同书里有几个名字 → 名变则判据变：三次转移」走一遍本章判据 | 889 | [`skill-e55.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/05-e55/outputs/skill-e55.md) |
+| prompt | 病名是「当时看得见的东西」的名字，改名时丢的是判据 · 提示词 | — | 993 | [`prompt-05-e55.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/05-e55/outputs/prompt-05-e55.md) |
+| skill | 病名是「当时看得见的东西」的名字，改名时丢的是判据 | 病名是「当时看得见的东西」的名字，改名时丢的是判据——按「三个断代：候、证、症 → 一名多病：一个名字底下藏着几种病 → 一病多名：同一种病在不同书里有几个名字 → 名变则判据变：三次转移」走一遍本章判据 | 866 | [`skill-e55.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/05-e55/outputs/skill-e55.md) |
 
 #### 第 6 章 · 对接不是「古方治今病」，是判据到判据的翻译
 
@@ -17698,8 +17698,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 对接不是「古方治今病」，是判据到判据的翻译 · 提示词 | — | 863 | [`prompt-06-e56.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/06-e56/outputs/prompt-06-e56.md) |
-| skill | 对接不是「古方治今病」，是判据到判据的翻译 | 对接不是「古方治今病」，是判据到判据的翻译——按「三层对接，先分开 → 病名对接：只到检索为止 → 证候对接：对判据组，不对病名 → 方证对接：读方先读「证的边界」」走一遍本章判据 | 744 | [`skill-e56.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/06-e56/outputs/skill-e56.md) |
+| prompt | 对接不是「古方治今病」，是判据到判据的翻译 · 提示词 | — | 884 | [`prompt-06-e56.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/06-e56/outputs/prompt-06-e56.md) |
+| skill | 对接不是「古方治今病」，是判据到判据的翻译 | 对接不是「古方治今病」，是判据到判据的翻译——按「三层对接，先分开 → 病名对接：只到检索为止 → 证候对接：对判据组，不对病名 → 方证对接：读方先读「证的边界」」走一遍本章判据 | 761 | [`skill-e56.md`](../departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/06-e56/outputs/skill-e56.md) |
 
 ### 中医眼科学
 
@@ -17711,8 +17711,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 五轮八廓：一张比想象中更窄的映射表 · 提示词 | — | 915 | [`prompt-wulun-bakuo.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/01-wulun-bakuo/outputs/prompt-wulun-bakuo.md) |
-| skill | 五轮八廓：一张比想象中更窄的映射表 | 五轮八廓：一张比想象中更窄的映射表——按「五轮做的事，是把眼切成五格 → 它凭什么站得住：三条比解剖学更弱的理由 → 八廓：同一个问题的第二版答案，而且版本互斥 → 正确用法：三步，不许跳步」走一遍本章判据 | 812 | [`skill-wulun-bakuo.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/01-wulun-bakuo/outputs/skill-wulun-bakuo.md) |
+| prompt | 五轮八廓：一张比想象中更窄的映射表 · 提示词 | — | 913 | [`prompt-wulun-bakuo.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/01-wulun-bakuo/outputs/prompt-wulun-bakuo.md) |
+| skill | 五轮八廓：一张比想象中更窄的映射表 | 五轮八廓：一张比想象中更窄的映射表——按「五轮做的事，是把眼切成五格 → 它凭什么站得住：三条比解剖学更弱的理由 → 八廓：同一个问题的第二版答案，而且版本互斥 → 正确用法：三步，不许跳步」走一遍本章判据 | 806 | [`skill-wulun-bakuo.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/01-wulun-bakuo/outputs/skill-wulun-bakuo.md) |
 
 #### 第 2 章 · 四诊：眼科最贵的那五分钟是问出来的
 
@@ -17720,8 +17720,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四诊：眼科最贵的那五分钟是问出来的 · 提示词 | — | 785 | [`prompt-02-sizhen-shili.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/02-sizhen-shili/outputs/prompt-02-sizhen-shili.md) |
-| skill | 四诊：眼科最贵的那五分钟是问出来的 | 四诊：眼科最贵的那五分钟是问出来的——按「第一问不是「哪里不舒服」 → 问视力：六种描述，六个方向 → 望诊：五个区，各看一件事 → 器械是「望」的延长线，不是「辨」的替代」走一遍本章判据 | 683 | [`skill-sizhen-shili.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/02-sizhen-shili/outputs/skill-sizhen-shili.md) |
+| prompt | 四诊：眼科最贵的那五分钟是问出来的 · 提示词 | — | 1021 | [`prompt-02-sizhen-shili.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/02-sizhen-shili/outputs/prompt-02-sizhen-shili.md) |
+| skill | 四诊：眼科最贵的那五分钟是问出来的 | 四诊：眼科最贵的那五分钟是问出来的——按「第一问不是「哪里不舒服」 → 问视力：六种描述，六个方向 → 望诊：五个区，各看一件事 → 器械是「望」的延长线，不是「辨」的替代」走一遍本章判据 | 915 | [`skill-sizhen-shili.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/02-sizhen-shili/outputs/skill-sizhen-shili.md) |
 
 #### 第 3 章 · 外障：五个字定方向，虚实定用药
 
@@ -17729,8 +17729,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 外障：五个字定方向，虚实定用药 · 提示词 | — | 937 | [`prompt-03-waizhang-yanbing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/03-waizhang-yanbing/outputs/prompt-03-waizhang-yanbing.md) |
-| skill | 外障：五个字定方向，虚实定用药 | 外障：五个字定方向，虚实定用药——按「外障的边界：三个区，一条共同的判据 → 五个字：红、肿、痛、眵、泪 → 按轮读：三个区，各有各的陷阱 → 疫毒与常邪：天行赤眼为什么必须单拎出来」走一遍本章判据 | 841 | [`skill-waizhang-yanbing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/03-waizhang-yanbing/outputs/skill-waizhang-yanbing.md) |
+| prompt | 外障：五个字定方向，虚实定用药 · 提示词 | — | 889 | [`prompt-03-waizhang-yanbing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/03-waizhang-yanbing/outputs/prompt-03-waizhang-yanbing.md) |
+| skill | 外障：五个字定方向，虚实定用药 | 外障：五个字定方向，虚实定用药——按「外障的边界：三个区，一条共同的判据 → 五个字：红、肿、痛、眵、泪 → 按轮读：三个区，各有各的陷阱 → 疫毒与常邪：天行赤眼为什么必须单拎出来」走一遍本章判据 | 789 | [`skill-waizhang-yanbing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/03-waizhang-yanbing/outputs/skill-waizhang-yanbing.md) |
 
 #### 第 4 章 · 内障：判据不在表面，所以必须往里找
 
@@ -17738,8 +17738,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内障：判据不在表面，所以必须往里找 · 提示词 | — | 909 | [`prompt-04-neizhang-yanbing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/04-neizhang-yanbing/outputs/prompt-04-neizhang-yanbing.md) |
-| skill | 内障：判据不在表面，所以必须往里找 | 内障：判据不在表面，所以必须往里找——按「内障划到哪里：一层壳，五层里 → 古人的替代方案：用瞳神形色代替眼底 → 今人的替代：检眼镜所见怎么落回中医语言 → 虚实谱：四条主线，各自对应一组眼底」走一遍本章判据 | 811 | [`skill-neizhang-yanbing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/04-neizhang-yanbing/outputs/skill-neizhang-yanbing.md) |
+| prompt | 内障：判据不在表面，所以必须往里找 · 提示词 | — | 896 | [`prompt-04-neizhang-yanbing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/04-neizhang-yanbing/outputs/prompt-04-neizhang-yanbing.md) |
+| skill | 内障：判据不在表面，所以必须往里找 | 内障：判据不在表面，所以必须往里找——按「内障划到哪里：一层壳，五层里 → 古人的替代方案：用瞳神形色代替眼底 → 今人的替代：检眼镜所见怎么落回中医语言 → 虚实谱：四条主线，各自对应一组眼底」走一遍本章判据 | 794 | [`skill-neizhang-yanbing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/04-neizhang-yanbing/outputs/skill-neizhang-yanbing.md) |
 
 #### 第 5 章 · 近视与视疲劳：能防的是进展，不是「治愈」
 
@@ -17747,8 +17747,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 近视与视疲劳：能防的是进展，不是「治愈」 · 提示词 | — | 885 | [`prompt-05-jinshi-pilao.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/05-jinshi-pilao/outputs/prompt-05-jinshi-pilao.md) |
-| skill | 近视与视疲劳：能防的是进展，不是「治愈」 | 近视与视疲劳：能防的是进展，不是「治愈」——按「先把三件事分开 → 久视伤血：一条被屏幕放大的病机 → 辨证：三条不足，一条不通 → 干预的重心在行为，不在药」走一遍本章判据 | 780 | [`skill-jinshi-pilao.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/05-jinshi-pilao/outputs/skill-jinshi-pilao.md) |
+| prompt | 近视与视疲劳：能防的是进展，不是「治愈」 · 提示词 | — | 896 | [`prompt-05-jinshi-pilao.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/05-jinshi-pilao/outputs/prompt-05-jinshi-pilao.md) |
+| skill | 近视与视疲劳：能防的是进展，不是「治愈」 | 近视与视疲劳：能防的是进展，不是「治愈」——按「先把三件事分开 → 久视伤血：一条被屏幕放大的病机 → 辨证：三条不足，一条不通 → 干预的重心在行为，不在药」走一遍本章判据 | 787 | [`skill-jinshi-pilao.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/05-jinshi-pilao/outputs/skill-jinshi-pilao.md) |
 
 #### 第 6 章 · 干眼与睑板腺：三层泪膜里，坏的是哪一层
 
@@ -17756,8 +17756,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 干眼与睑板腺：三层泪膜里，坏的是哪一层 · 提示词 | — | 927 | [`prompt-06-ganyan-jianbanxian.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/06-ganyan-jianbanxian/outputs/prompt-06-ganyan-jianbanxian.md) |
-| skill | 干眼与睑板腺：三层泪膜里，坏的是哪一层 | 干眼与睑板腺：三层泪膜里，坏的是哪一层——按「干眼是一组病，不是一个证 → 三层泪膜，三种失败 → 睑板腺：被忽略的肉轮 → 辨证四条线」走一遍本章判据 | 829 | [`skill-ganyan-jianbanxian.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/06-ganyan-jianbanxian/outputs/skill-ganyan-jianbanxian.md) |
+| prompt | 干眼与睑板腺：三层泪膜里，坏的是哪一层 · 提示词 | — | 854 | [`prompt-06-ganyan-jianbanxian.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/06-ganyan-jianbanxian/outputs/prompt-06-ganyan-jianbanxian.md) |
+| skill | 干眼与睑板腺：三层泪膜里，坏的是哪一层 | 干眼与睑板腺：三层泪膜里，坏的是哪一层——按「干眼是一组病，不是一个证 → 三层泪膜，三种失败 → 睑板腺：被忽略的肉轮 → 辨证四条线」走一遍本章判据 | 752 | [`skill-ganyan-jianbanxian.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/06-ganyan-jianbanxian/outputs/skill-ganyan-jianbanxian.md) |
 
 #### 第 7 章 · 绿风内障与视神经：唯一不能「先辨证再看看」的病
 
@@ -17765,8 +17765,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 绿风内障与视神经：唯一不能「先辨证再看看」的病 · 提示词 | — | 863 | [`prompt-07-qingguangyan-shishenjing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/07-qingguangyan-shishenjing/outputs/prompt-07-qingguangyan-shishenjing.md) |
-| skill | 绿风内障与视神经：唯一不能「先辨证再看看」的病 | 绿风内障与视神经：唯一不能「先辨证再看看」的病——按「绿风内障：名字说的是颜色，病在压力 → 病机核心：玄府闭塞，神水瘀滞 → 发作期：先降压，后辨证 → 缓解期：中医真正的位置在这里」走一遍本章判据 | 767 | [`skill-qingguangyan-shishenjing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/07-qingguangyan-shishenjing/outputs/skill-qingguangyan-shishenjing.md) |
+| prompt | 绿风内障与视神经：唯一不能「先辨证再看看」的病 · 提示词 | — | 967 | [`prompt-07-qingguangyan-shishenjing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/07-qingguangyan-shishenjing/outputs/prompt-07-qingguangyan-shishenjing.md) |
+| skill | 绿风内障与视神经：唯一不能「先辨证再看看」的病 | 绿风内障与视神经：唯一不能「先辨证再看看」的病——按「绿风内障：名字说的是颜色，病在压力 → 病机核心：玄府闭塞，神水瘀滞 → 发作期：先降压，后辨证 → 缓解期：中医真正的位置在这里」走一遍本章判据 | 867 | [`skill-qingguangyan-shishenjing.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/07-qingguangyan-shishenjing/outputs/skill-qingguangyan-shishenjing.md) |
 
 #### 第 8 章 · 眼底出血与消渴目病：血还在不在流，决定先止血还是先化瘀
 
@@ -17774,8 +17774,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 眼底出血与消渴目病：血还在不在流，决定先止血还是先化瘀 · 提示词 | — | 898 | [`prompt-08-dichuxue-tangwang.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/08-dichuxue-tangwang/outputs/prompt-08-dichuxue-tangwang.md) |
-| skill | 眼底出血与消渴目病：血还在不在流，决定先止血还是先化瘀 | 眼底出血与消渴目病：血还在不在流，决定先止血还是先化瘀——按「三种来路，三种止血逻辑 → 分期不是日历，是血的状态 → 消渴目病：气阴两虚为本，瘀血阻络为标 → 治法的次序：止血不忘化瘀，化瘀不忘扶正」走一遍本章判据 | 791 | [`skill-dichuxue-tangwang.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/08-dichuxue-tangwang/outputs/skill-dichuxue-tangwang.md) |
+| prompt | 眼底出血与消渴目病：血还在不在流，决定先止血还是先化瘀 · 提示词 | — | 975 | [`prompt-08-dichuxue-tangwang.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/08-dichuxue-tangwang/outputs/prompt-08-dichuxue-tangwang.md) |
+| skill | 眼底出血与消渴目病：血还在不在流，决定先止血还是先化瘀 | 眼底出血与消渴目病：血还在不在流，决定先止血还是先化瘀——按「三种来路，三种止血逻辑 → 分期不是日历，是血的状态 → 消渴目病：气阴两虚为本，瘀血阻络为标 → 治法的次序：止血不忘化瘀，化瘀不忘扶正」走一遍本章判据 | 864 | [`skill-dichuxue-tangwang.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/08-dichuxue-tangwang/outputs/skill-dichuxue-tangwang.md) |
 
 #### 第 9 章 · 外治与用药安全：眼科是给药窗口最窄的科室
 
@@ -17783,8 +17783,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 外治与用药安全：眼科是给药窗口最窄的科室 · 提示词 | — | 788 | [`prompt-09-waizhi-yonganquan.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/09-waizhi-yonganquan/outputs/prompt-09-waizhi-yonganquan.md) |
-| skill | 外治与用药安全：眼科是给药窗口最窄的科室 | 外治与用药安全：眼科是给药窗口最窄的科室——按「四种形制：点、洗、熏、敷 → 被低估的风险：三条通道 → 针推：眶内穴位的手法边界 → 三条硬线」走一遍本章判据 | 688 | [`skill-waizhi-yonganquan.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/09-waizhi-yonganquan/outputs/skill-waizhi-yonganquan.md) |
+| prompt | 外治与用药安全：眼科是给药窗口最窄的科室 · 提示词 | — | 846 | [`prompt-09-waizhi-yonganquan.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/09-waizhi-yonganquan/outputs/prompt-09-waizhi-yonganquan.md) |
+| skill | 外治与用药安全：眼科是给药窗口最窄的科室 | 外治与用药安全：眼科是给药窗口最窄的科室——按「四种形制：点、洗、熏、敷 → 被低估的风险：三条通道 → 针推：眶内穴位的手法边界 → 三条硬线」走一遍本章判据 | 742 | [`skill-waizhi-yonganquan.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/09-waizhi-yonganquan/outputs/skill-waizhi-yonganquan.md) |
 
 #### 第 10 章 · 疗效评价与随访：先把「有效」写下来，再开始治
 
@@ -17792,8 +17792,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 疗效评价与随访：先把「有效」写下来，再开始治 · 提示词 | — | 820 | [`prompt-10-liaoxiao-suifang.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/10-liaoxiao-suifang/outputs/prompt-10-liaoxiao-suifang.md) |
-| skill | 疗效评价与随访：先把「有效」写下来，再开始治 | 疗效评价与随访：先把「有效」写下来，再开始治——按「视力表测不到的东西 → 三层指标：症状、功能、结构 → 证候积分能算，但未必可比 → 随访的节律由病的自然史决定」走一遍本章判据 | 716 | [`skill-liaoxiao-suifang.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/10-liaoxiao-suifang/outputs/skill-liaoxiao-suifang.md) |
+| prompt | 疗效评价与随访：先把「有效」写下来，再开始治 · 提示词 | — | 865 | [`prompt-10-liaoxiao-suifang.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/10-liaoxiao-suifang/outputs/prompt-10-liaoxiao-suifang.md) |
+| skill | 疗效评价与随访：先把「有效」写下来，再开始治 | 疗效评价与随访：先把「有效」写下来，再开始治——按「视力表测不到的东西 → 三层指标：症状、功能、结构 → 证候积分能算，但未必可比 → 随访的节律由病的自然史决定」走一遍本章判据 | 757 | [`skill-liaoxiao-suifang.md`](../departments/08-wuguan/06-zhongyi-yanke-xue/chapters/10-liaoxiao-suifang/outputs/skill-liaoxiao-suifang.md) |
 
 ### 中医耳鼻喉科学
 
@@ -17805,8 +17805,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 清窍不是四个洞：耳鼻咽喉的病位，先落在经络上 · 提示词 | — | 953 | [`prompt-01-zangfu-jingluo.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/01-zangfu-jingluo/outputs/prompt-01-zangfu-jingluo.md) |
-| skill | 清窍不是四个洞：耳鼻咽喉的病位，先落在经络上 | 清窍不是四个洞：耳鼻咽喉的病位，先落在经络上——按「五官之所以叫「清窍」，是因为它们只收不清洗 → 耳：一个窍，三种「上来的东西」 → 鼻：肺主气，脾胃主升，胆主热 → 咽喉：两条道，一个关口」走一遍本章判据 | 846 | [`skill-zangfu-jingluo.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/01-zangfu-jingluo/outputs/skill-zangfu-jingluo.md) |
+| prompt | 清窍不是四个洞：耳鼻咽喉的病位，先落在经络上 · 提示词 | — | 974 | [`prompt-01-zangfu-jingluo.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/01-zangfu-jingluo/outputs/prompt-01-zangfu-jingluo.md) |
+| skill | 清窍不是四个洞：耳鼻咽喉的病位，先落在经络上 | 清窍不是四个洞：耳鼻咽喉的病位，先落在经络上——按「五官之所以叫「清窍」，是因为它们只收不清洗 → 耳：一个窍，三种「上来的东西」 → 鼻：肺主气，脾胃主升，胆主热 → 咽喉：两条道，一个关口」走一遍本章判据 | 863 | [`skill-zangfu-jingluo.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/01-zangfu-jingluo/outputs/skill-zangfu-jingluo.md) |
 
 #### 第 2 章 · 耳鸣不是耳朵在响：鸣为聋之渐，治的是通与养
 
@@ -17814,8 +17814,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 耳鸣不是耳朵在响：鸣为聋之渐，治的是通与养 · 提示词 | — | 975 | [`prompt-02-erbing-tiaoming.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/02-erbing-tiaoming/outputs/prompt-02-erbing-tiaoming.md) |
-| skill | 耳鸣不是耳朵在响：鸣为聋之渐，治的是通与养 | 耳鸣不是耳朵在响：鸣为聋之渐，治的是通与养——按「三个症状，三张地图 → 耳鸣先分虚实：四条判据与一个反例 → 耳胀耳闭：问题不在耳，在咽鼓管 → 治耳鸣，常常先治睡眠与情绪」走一遍本章判据 | 870 | [`skill-erbing-tiaoming.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/02-erbing-tiaoming/outputs/skill-erbing-tiaoming.md) |
+| prompt | 耳鸣不是耳朵在响：鸣为聋之渐，治的是通与养 · 提示词 | — | 996 | [`prompt-02-erbing-tiaoming.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/02-erbing-tiaoming/outputs/prompt-02-erbing-tiaoming.md) |
+| skill | 耳鸣不是耳朵在响：鸣为聋之渐，治的是通与养 | 耳鸣不是耳朵在响：鸣为聋之渐，治的是通与养——按「三个症状，三张地图 → 耳鸣先分虚实：四条判据与一个反例 → 耳胀耳闭：问题不在耳，在咽鼓管 → 治耳鸣，常常先治睡眠与情绪」走一遍本章判据 | 887 | [`skill-erbing-tiaoming.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/02-erbing-tiaoming/outputs/skill-erbing-tiaoming.md) |
 
 #### 第 3 章 · 鼻塞三个月：一个症状，三条完全不同的路
 
@@ -17823,8 +17823,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 鼻塞三个月：一个症状，三条完全不同的路 · 提示词 | — | 976 | [`prompt-03-bibing-biyuan.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/03-bibing-biyuan/outputs/prompt-03-bibing-biyuan.md) |
-| skill | 鼻塞三个月：一个症状，三条完全不同的路 | 鼻塞三个月：一个症状，三条完全不同的路——按「七病一症：先把「鼻塞」拆成三条路 → 「堵在哪儿」：三个动作，四个判据 → 鼻窒：不是炎症不退，是通气的调节器坏了 → 鼻渊：脓涕要有出口，而出口只有一个」走一遍本章判据 | 871 | [`skill-bibing-biyuan.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/03-bibing-biyuan/outputs/skill-bibing-biyuan.md) |
+| prompt | 鼻塞三个月：一个症状，三条完全不同的路 · 提示词 | — | 997 | [`prompt-03-bibing-biyuan.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/03-bibing-biyuan/outputs/prompt-03-bibing-biyuan.md) |
+| skill | 鼻塞三个月：一个症状，三条完全不同的路 | 鼻塞三个月：一个症状，三条完全不同的路——按「七病一症：先把「鼻塞」拆成三条路 → 「堵在哪儿」：三个动作，四个判据 → 鼻窒：不是炎症不退，是通气的调节器坏了 → 鼻渊：脓涕要有出口，而出口只有一个」走一遍本章判据 | 888 | [`skill-bibing-biyuan.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/03-bibing-biyuan/outputs/skill-bibing-biyuan.md) |
 
 #### 第 4 章 · 咽痛分两种：一种是火，一种是堵住的那口气
 
@@ -17832,8 +17832,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 咽痛分两种：一种是火，一种是堵住的那口气 · 提示词 | — | 909 | [`prompt-04-yanhou-bing.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/04-yanhou-bing/outputs/prompt-04-yanhou-bing.md) |
-| skill | 咽痛分两种：一种是火，一种是堵住的那口气 | 咽痛分两种：一种是火，一种是堵住的那口气——按「四个病，四种时间尺度 → 喉痹：先分表里，再分燥与痰 → 乳蛾：看两件事——有没有脓，一年几次 → 梅核气：咽中如有炙脔，但吃饭不碍」走一遍本章判据 | 801 | [`skill-yanhou-bing.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/04-yanhou-bing/outputs/skill-yanhou-bing.md) |
+| prompt | 咽痛分两种：一种是火，一种是堵住的那口气 · 提示词 | — | 930 | [`prompt-04-yanhou-bing.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/04-yanhou-bing/outputs/prompt-04-yanhou-bing.md) |
+| skill | 咽痛分两种：一种是火，一种是堵住的那口气 | 咽痛分两种：一种是火，一种是堵住的那口气——按「四个病，四种时间尺度 → 喉痹：先分表里，再分燥与痰 → 乳蛾：看两件事——有没有脓，一年几次 → 梅核气：咽中如有炙脔，但吃饭不碍」走一遍本章判据 | 818 | [`skill-yanhou-bing.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/04-yanhou-bing/outputs/skill-yanhou-bing.md) |
 
 #### 第 5 章 · 声音是气过两道门：嘶哑要先问「哪一段坏了」
 
@@ -17841,8 +17841,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 声音是气过两道门：嘶哑要先问「哪一段坏了」 · 提示词 | — | 917 | [`prompt-05-sangyin-shengdai.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/05-sangyin-shengdai/outputs/prompt-05-sangyin-shengdai.md) |
-| skill | 声音是气过两道门：嘶哑要先问「哪一段坏了」 | 声音是气过两道门：嘶哑要先问「哪一段坏了」——按「声音是气过两道门 → 金实不鸣与金破不鸣：虚实之外还有第三类 → 四证与四方 → 嗓音卫生：教材给的六条，比药更管用」走一遍本章判据 | 813 | [`skill-sangyin-shengdai.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/05-sangyin-shengdai/outputs/skill-sangyin-shengdai.md) |
+| prompt | 声音是气过两道门：嘶哑要先问「哪一段坏了」 · 提示词 | — | 938 | [`prompt-05-sangyin-shengdai.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/05-sangyin-shengdai/outputs/prompt-05-sangyin-shengdai.md) |
+| skill | 声音是气过两道门：嘶哑要先问「哪一段坏了」 | 声音是气过两道门：嘶哑要先问「哪一段坏了」——按「声音是气过两道门 → 金实不鸣与金破不鸣：虚实之外还有第三类 → 四证与四方 → 嗓音卫生：教材给的六条，比药更管用」走一遍本章判据 | 830 | [`skill-sangyin-shengdai.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/05-sangyin-shengdai/outputs/skill-sangyin-shengdai.md) |
 
 #### 第 6 章 · 鼻鼽不是「反复感冒」：本虚标实，战场在两次发作之间
 
@@ -17850,8 +17850,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 鼻鼽不是「反复感冒」：本虚标实，战场在两次发作之间 · 提示词 | — | 951 | [`prompt-06-bianyingxing-biyan.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/06-bianyingxing-biyan/outputs/prompt-06-bianyingxing-biyan.md) |
-| skill | 鼻鼽不是「反复感冒」：本虚标实，战场在两次发作之间 | 鼻鼽不是「反复感冒」：本虚标实，战场在两次发作之间——按「三个指纹：发、痒、清 → 本虚标实：为什么缓解期才是主战场 → 四证四方 → 外治与三伏贴：时间窗的价值与限度」走一遍本章判据 | 845 | [`skill-bianyingxing-biyan.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/06-bianyingxing-biyan/outputs/skill-bianyingxing-biyan.md) |
+| prompt | 鼻鼽不是「反复感冒」：本虚标实，战场在两次发作之间 · 提示词 | — | 972 | [`prompt-06-bianyingxing-biyan.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/06-bianyingxing-biyan/outputs/prompt-06-bianyingxing-biyan.md) |
+| skill | 鼻鼽不是「反复感冒」：本虚标实，战场在两次发作之间 | 鼻鼽不是「反复感冒」：本虚标实，战场在两次发作之间——按「三个指纹：发、痒、清 → 本虚标实：为什么缓解期才是主战场 → 四证四方 → 外治与三伏贴：时间窗的价值与限度」走一遍本章判据 | 862 | [`skill-bianyingxing-biyan.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/06-bianyingxing-biyan/outputs/skill-bianyingxing-biyan.md) |
 
 #### 第 7 章 · 耳朵闷住的那口气：一条管子，一种鼓膜结局
 
@@ -17859,8 +17859,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 耳朵闷住的那口气：一条管子，一种鼓膜结局 · 提示词 | — | 913 | [`prompt-07-zhongeryan-gumo.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/07-zhongeryan-gumo/outputs/prompt-07-zhongeryan-gumo.md) |
-| skill | 耳朵闷住的那口气：一条管子，一种鼓膜结局 | 耳朵闷住的那口气：一条管子，一种鼓膜结局——按「耳朵闷住：一条管子决定一个腔 → 三种鼓膜像，对应三种转归 → 三证三方 → 儿童与成人：同一个病，两条不同的检查路径」走一遍本章判据 | 809 | [`skill-zhongeryan-gumo.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/07-zhongeryan-gumo/outputs/skill-zhongeryan-gumo.md) |
+| prompt | 耳朵闷住的那口气：一条管子，一种鼓膜结局 · 提示词 | — | 934 | [`prompt-07-zhongeryan-gumo.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/07-zhongeryan-gumo/outputs/prompt-07-zhongeryan-gumo.md) |
+| skill | 耳朵闷住的那口气：一条管子，一种鼓膜结局 | 耳朵闷住的那口气：一条管子，一种鼓膜结局——按「耳朵闷住：一条管子决定一个腔 → 三种鼓膜像，对应三种转归 → 三证三方 → 儿童与成人：同一个病，两条不同的检查路径」走一遍本章判据 | 826 | [`skill-zhongeryan-gumo.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/07-zhongeryan-gumo/outputs/skill-zhongeryan-gumo.md) |
 
 #### 第 8 章 · 外治不是辅助：药到不了的地方，要靠路走进去
 
@@ -17868,8 +17868,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 外治不是辅助：药到不了的地方，要靠路走进去 · 提示词 | — | 954 | [`prompt-08-waizhi-xuewei.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/08-waizhi-xuewei/outputs/prompt-08-waizhi-xuewei.md) |
-| skill | 外治不是辅助：药到不了的地方，要靠路走进去 | 外治不是辅助：药到不了的地方，要靠路走进去——按「外治的本质是「给药路径」 → 耳：三条路，一条禁忌 → 鼻：四法，先冲洗后给药 → 咽喉：接触时间决定效果」走一遍本章判据 | 847 | [`skill-waizhi-xuewei.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/08-waizhi-xuewei/outputs/skill-waizhi-xuewei.md) |
+| prompt | 外治不是辅助：药到不了的地方，要靠路走进去 · 提示词 | — | 975 | [`prompt-08-waizhi-xuewei.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/08-waizhi-xuewei/outputs/prompt-08-waizhi-xuewei.md) |
+| skill | 外治不是辅助：药到不了的地方，要靠路走进去 | 外治不是辅助：药到不了的地方，要靠路走进去——按「外治的本质是「给药路径」 → 耳：三条路，一条禁忌 → 鼻：四法，先冲洗后给药 → 咽喉：接触时间决定效果」走一遍本章判据 | 864 | [`skill-waizhi-xuewei.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/08-waizhi-xuewei/outputs/skill-waizhi-xuewei.md) |
 
 #### 第 9 章 · 手术做完了，病还没完：术腔里长回来的那层黏膜
 
@@ -17877,8 +17877,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手术做完了，病还没完：术腔里长回来的那层黏膜 · 提示词 | — | 942 | [`prompt-09-neijing-shuhou.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/09-neijing-shuhou/outputs/prompt-09-neijing-shuhou.md) |
-| skill | 手术做完了，病还没完：术腔里长回来的那层黏膜 | 手术做完了，病还没完：术腔里长回来的那层黏膜——按「手术解决通道，黏膜要靠时间 → 术后三期，三种治则 → 中医介入的四条纪律 → 嗅觉与功能：三件可以测的事」走一遍本章判据 | 835 | [`skill-neijing-shuhou.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/09-neijing-shuhou/outputs/skill-neijing-shuhou.md) |
+| prompt | 手术做完了，病还没完：术腔里长回来的那层黏膜 · 提示词 | — | 963 | [`prompt-09-neijing-shuhou.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/09-neijing-shuhou/outputs/prompt-09-neijing-shuhou.md) |
+| skill | 手术做完了，病还没完：术腔里长回来的那层黏膜 | 手术做完了，病还没完：术腔里长回来的那层黏膜——按「手术解决通道，黏膜要靠时间 → 术后三期，三种治则 → 中医介入的四条纪律 → 嗅觉与功能：三件可以测的事」走一遍本章判据 | 852 | [`skill-neijing-shuhou.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/09-neijing-shuhou/outputs/skill-neijing-shuhou.md) |
 
 #### 第 10 章 · 说不出「好了多少」，就等于没治：量表与疗效的刻度
 
@@ -17886,8 +17886,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 说不出「好了多少」，就等于没治：量表与疗效的刻度 · 提示词 | — | 1032 | [`prompt-10-liangbiao-pingjia.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/10-liangbiao-pingjia/outputs/prompt-10-liangbiao-pingjia.md) |
-| skill | 说不出「好了多少」，就等于没治：量表与疗效的刻度 | 说不出「好了多少」，就等于没治：量表与疗效的刻度——按「「好转」不是一个可比较的词 → 三层：症状、功能、生活质量 → 把总分拆开：三种掩盖 → 算术：量表的分辨率有多粗」走一遍本章判据 | 925 | [`skill-liangbiao-pingjia.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/10-liangbiao-pingjia/outputs/skill-liangbiao-pingjia.md) |
+| prompt | 说不出「好了多少」，就等于没治：量表与疗效的刻度 · 提示词 | — | 1058 | [`prompt-10-liangbiao-pingjia.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/10-liangbiao-pingjia/outputs/prompt-10-liangbiao-pingjia.md) |
+| skill | 说不出「好了多少」，就等于没治：量表与疗效的刻度 | 说不出「好了多少」，就等于没治：量表与疗效的刻度——按「「好转」不是一个可比较的词 → 三层：症状、功能、生活质量 → 把总分拆开：三种掩盖 → 算术：量表的分辨率有多粗」走一遍本章判据 | 947 | [`skill-liangbiao-pingjia.md`](../departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/10-liangbiao-pingjia/outputs/skill-liangbiao-pingjia.md) |
 
 ### 中医口腔科学
 
