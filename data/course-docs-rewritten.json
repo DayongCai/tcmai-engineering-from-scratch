@@ -6,8 +6,8 @@
    "dept": "01-zhongyi",
    "subject": "01-zhongyi-jichu-lilun",
    "chapters": 10,
-   "words": 29022,
-   "at": "2026-11-23",
+   "words": 68405,
+   "at": "2026-12-09",
    "note": "中医基础理论：阴阳五行的偏向轴与约束网，落到临床判断"
   },
   {
@@ -30,16 +30,16 @@
    "dept": "01-zhongyi",
    "subject": "04-zhongyi-tizhi-xue",
    "chapters": 8,
-   "words": 24136,
-   "at": "2026-11-23",
+   "words": 57322,
+   "at": "2026-12-09",
    "note": "中医体质学：九质为尺、成组判定与调体目标（units 超薄仅取术语）"
   },
   {
    "dept": "01-zhongyi",
    "subject": "05-zhongyi-zhen-duan-xue",
    "chapters": 12,
-   "words": 37448,
-   "at": "2026-11-23",
+   "words": 79565,
+   "at": "2026-12-09",
    "note": "中医诊断学：四诊采集项、成组判据与记录字段"
   },
   {
@@ -126,8 +126,8 @@
    "dept": "01-zhongyi",
    "subject": "16-zhongyi-zhexue-shi",
    "chapters": 8,
-   "words": 22770,
-   "at": "2026-11-23",
+   "words": 53791,
+   "at": "2026-12-09",
    "note": "中医哲学史：观念落成临床动作与界限"
   },
   {
@@ -190,8 +190,8 @@
    "dept": "02-zhongyao",
    "subject": "01-zhongyaoxue",
    "chapters": 14,
-   "words": 44607,
-   "at": "2026-11-23",
+   "words": 93922,
+   "at": "2026-12-09",
    "note": "中药学：287 味药的分类/性味归经与辨药判据（drugs.json 底本）"
   },
   {
@@ -265,37 +265,37 @@
    "dept": "02-zhongyao",
    "subject": "11-zhongyao-yaodai-donglixue",
    "chapters": 8,
-   "words": 25136,
-   "at": "2026-11-25"
+   "words": 58619,
+   "at": "2026-12-09"
   },
   {
    "dept": "02-zhongyao",
    "subject": "12-daodi-yaocai",
    "chapters": 8,
-   "words": 27338,
-   "at": "2026-11-25"
+   "words": 60644,
+   "at": "2026-12-09"
   },
   {
    "dept": "02-zhongyao",
    "subject": "13-zhongchengyao-linchuang",
    "chapters": 10,
-   "words": 28998,
-   "at": "2026-11-25"
+   "words": 72056,
+   "at": "2026-12-09"
   },
   {
    "dept": "02-zhongyao",
    "subject": "14-peiwu-yu-jinji",
    "chapters": 8,
-   "words": 29252,
-   "at": "2026-11-23",
+   "words": 58352,
+   "at": "2026-12-09",
    "note": "配伍与禁忌：七情成立条件、反畏分辨与整方判断（units 对读）"
   },
   {
    "dept": "02-zhongyao",
    "subject": "15-zhongyao-xinyao-yanfa",
    "chapters": 8,
-   "words": 25835,
-   "at": "2026-11-23",
+   "words": 57268,
+   "at": "2026-12-09",
    "note": "中药新药研发：分阶段交付与门槛判据（薄底本，标无足本）"
   },
   {
@@ -339,8 +339,8 @@
    "dept": "02-zhongyao",
    "subject": "21-zhongyao-du-li-xue",
    "chapters": 10,
-   "words": 28332,
-   "at": "2026-11-23"
+   "words": 72535,
+   "at": "2026-12-09"
   },
   {
    "dept": "03-zhenjiu",
@@ -402,8 +402,8 @@
    "dept": "03-zhenjiu",
    "subject": "09-kangfu-yixue-jichu",
    "chapters": 8,
-   "words": 29399,
-   "at": "2026-11-23"
+   "words": 61911,
+   "at": "2026-12-09"
   },
   {
    "dept": "03-zhenjiu",
@@ -416,36 +416,36 @@
    "dept": "03-zhenjiu",
    "subject": "11-wuli-zhiliao",
    "chapters": 8,
-   "words": 29042,
-   "at": "2026-11-23"
+   "words": 59219,
+   "at": "2026-12-09"
   },
   {
    "dept": "03-zhenjiu",
    "subject": "12-erxue-zhenduan-xue",
    "chapters": 8,
-   "words": 25232,
-   "at": "2026-11-23"
+   "words": 58310,
+   "at": "2026-12-09"
   },
   {
    "dept": "03-zhenjiu",
    "subject": "13-zhendao-yixue",
    "chapters": 8,
-   "words": 30449,
-   "at": "2026-11-23"
+   "words": 61053,
+   "at": "2026-12-09"
   },
   {
    "dept": "03-zhenjiu",
    "subject": "14-zhenjiu-zhentong-mazui",
    "chapters": 8,
-   "words": 25686,
-   "at": "2026-11-23"
+   "words": 58394,
+   "at": "2026-12-09"
   },
   {
    "dept": "03-zhenjiu",
    "subject": "15-zhongyi-kangfu-xue",
    "chapters": 10,
-   "words": 38646,
-   "at": "2026-11-23"
+   "words": 77773,
+   "at": "2026-12-09"
   },
   {
    "dept": "03-zhenjiu",
@@ -500,120 +500,120 @@
    "dept": "04-gushang",
    "subject": "01-zhongyi-yundong-xue",
    "chapters": 8,
-   "words": 22722,
-   "at": "2026-11-22",
+   "words": 56296,
+   "at": "2026-12-09",
    "note": "中医运动学：8 章；导引能进医书靠能被开出方·运动调的是气机升降出入·体能是一条有先后的链·处方完整性看停的条件写没写；不写剂量"
   },
   {
    "dept": "04-gushang",
    "subject": "02-yao-shang-jiepou",
    "chapters": 10,
-   "words": 31190,
-   "at": "2026-11-22",
+   "words": 73663,
+   "at": "2026-12-09",
    "note": "骨伤解剖学（目录名 yao-shang 与内容不符，课名为骨伤解剖）：10 章；骨按受力方向长成·骺板是时间线·关节稳定在骨外四层·神经血管走空隙·下肢力线一偏整副骨架还债"
   },
   {
    "dept": "04-gushang",
    "subject": "03-gushang-kexue-jichu",
    "chapters": 10,
-   "words": 29154,
-   "at": "2026-11-22",
+   "words": 68056,
+   "at": "2026-12-09",
    "note": "骨伤科学基础：10 章；正骨先有程序才有流派·影像看得见骨折线看不见怎么伤的·急救第一个动作不是接骨·下肢先算血再算骨·康复是治疗的一部分"
   },
   {
    "dept": "04-gushang",
    "subject": "04-chuangshang-jijiu-xue",
    "chapters": 8,
-   "words": 23355,
-   "at": "2026-11-22",
+   "words": 58765,
+   "at": "2026-12-09",
    "note": "创伤急救学：8 章；第一分钟不救任何人只做判断·搬运是把断端抬走·止住看得见的血盯住看不见的血·挤压伤的危险在松开的瞬间"
   },
   {
    "dept": "04-gushang",
    "subject": "05-yundong-yixue",
    "chapters": 8,
-   "words": 21548,
-   "at": "2026-11-22",
+   "words": 58330,
+   "at": "2026-12-09",
    "note": "运动医学：8 章；终点是还能不能做回原来那个动作·冰敷退场不是冷不好·过用伤是修复追不上破坏·能上场不是判据"
   },
   {
    "dept": "04-gushang",
    "subject": "06-zhongyi-zhenggu-xue",
    "chapters": 12,
-   "words": 33158,
-   "at": "2026-11-22",
+   "words": 81274,
+   "at": "2026-12-09",
    "note": "中医正骨学：12 章；正骨是判断的学问不是手法目录·八法次序比名目重要·复位标准写在功能里·脱位复位成功那一刻评估才刚开始"
   },
   {
    "dept": "04-gushang",
    "subject": "07-zhongyi-jinshang-xue",
    "chapters": 10,
-   "words": 32579,
-   "at": "2026-11-22",
+   "words": 70825,
+   "at": "2026-12-09",
    "note": "中医筋伤学：10 章；筋伤不是软组织损伤的同义词·分期的尺子是肿痛活动度不是日历·手法的水平在边界·颈部手法先学会不做；引用只到章·节"
   },
   {
    "dept": "04-gushang",
    "subject": "08-gushang-shoufa-zhiliao",
    "chapters": 10,
-   "words": 30390,
-   "at": "2026-11-22",
+   "words": 67269,
+   "at": "2026-12-09",
    "note": "骨伤手法治疗：10 章；手法四字约束一组物理量·八法是六目一条链断在摸上·松与伤差三个变量·颈肩风险不在手上在筛上·没有时点的疗效等于没有疗效"
   },
   {
    "dept": "04-gushang",
    "subject": "09-guke-yingxiang-zhenduan",
-   "chapters": 10,
-   "words": 26817,
-   "at": "2026-11-22",
+   "chapters": 12,
+   "words": 82767,
+   "at": "2026-12-09",
    "note": "骨科影像诊断：10 章；退变是年龄写在片子上的字痛是另一回事·骨坏死最早那步只有 MRI 看得见·片子回答有没有不回答痛不痛"
   },
   {
    "dept": "04-gushang",
    "subject": "10-jizhu-bing-xue",
    "chapters": 10,
-   "words": 26623,
-   "at": "2026-11-22",
+   "words": 71648,
+   "at": "2026-12-09",
    "note": "脊柱病学：10 章；脊柱是一组会互相代偿的关节·颈痛九成不是颈椎病颈椎病九成不必手术·突出是影像诊断腰痛是一个人的生活·手法与手术之间隔着判据"
   },
   {
    "dept": "04-gushang",
    "subject": "11-guanjie-bing-xue",
    "chapters": 10,
-   "words": 31602,
-   "at": "2026-11-22",
+   "words": 73190,
+   "at": "2026-12-09",
    "note": "骨病学（课名为骨病，含结核/肿瘤/代谢/坏死）：10 章；退变是修复失败而非磨损·影像分期≠症状·OA 与 RA 治疗方向相反·一次椎体压缩骨折是下一次的预告"
   },
   {
    "dept": "04-gushang",
    "subject": "12-guzhishusong-tuibian",
    "chapters": 8,
-   "words": 24320,
-   "at": "2026-11-22",
+   "words": 57472,
+   "at": "2026-12-09",
    "note": "骨质疏松与退行性疾病：8 章；骨量峰值三十岁就已写定·一张 T 值报告回答不了他会不会骨折·原发性是排除出来的·骨折疏松多半输在第二年"
   },
   {
    "dept": "04-gushang",
    "subject": "13-zhongyi-zhengji-xue",
    "chapters": 8,
-   "words": 23228,
-   "at": "2026-11-22",
+   "words": 58626,
+   "at": "2026-12-09",
    "note": "中医整脊学：8 章；第一道门槛是什么算有效·脊柱稳定是三种组织在互相欠账·影像的用法是排除禁忌·骨盆地基歪了最容易被滥用·不良事件可分类"
   },
   {
    "dept": "04-gushang",
    "subject": "14-kangfu-gongcheng-zhiju",
    "chapters": 8,
-   "words": 23985,
-   "at": "2026-11-22",
+   "words": 65611,
+   "at": "2026-12-09",
    "note": "康复工程与支具：8 章；支具不治病只改变力的分配·脊柱支具靠三点力不靠裹紧·辅具第一判据是能不能自己用·适配好不好皮肤先说话"
   },
   {
    "dept": "04-gushang",
    "subject": "15-gushang-kangfu-pingding",
    "chapters": 8,
-   "words": 20773,
-   "at": "2026-11-22",
+   "words": 59422,
+   "at": "2026-12-09",
    "note": "骨伤康复评定：8 章；评定是把不能做什么换成下一步做什么·够不够用量不出来·ADL 满分可以回不到原来生活·报告写给三个月后的自己"
   },
   {
@@ -644,16 +644,16 @@
    "dept": "05-huli",
    "subject": "02-jichu-huli-xue",
    "chapters": 14,
-   "words": 40932,
-   "at": "2026-11-23",
+   "words": 103552,
+   "at": "2026-12-09",
    "note": "基础护理学：评估核对、步骤判据与院感失效（units 对读）"
   },
   {
    "dept": "05-huli",
    "subject": "03-jiankang-pinggu",
    "chapters": 8,
-   "words": 23052,
-   "at": "2026-11-23",
+   "words": 58974,
+   "at": "2026-12-09",
    "note": "健康评估：四域采集、判据分档与记录字段（units 对读）"
   },
   {
@@ -724,8 +724,8 @@
    "dept": "05-huli",
    "subject": "12-jiwei-zhengzheng-huli",
    "chapters": 10,
-   "words": 30507,
-   "at": "2026-11-23",
+   "words": 74575,
+   "at": "2026-12-09",
    "note": "急危重症护理学：分层评估、升级路径与转运中断（无参考电子件）"
   },
   {
@@ -748,8 +748,8 @@
    "dept": "05-huli",
    "subject": "15-huli-yanjiu-zhengxun",
    "chapters": 8,
-   "words": 25713,
-   "at": "2026-11-23",
+   "words": 56460,
+   "at": "2026-12-09",
    "note": "护理研究与循证护理：检索式、证据分级与转化（无足本参考件）"
   },
   {
@@ -860,16 +860,16 @@
    "dept": "06-guanli",
    "subject": "02-zhongyiyao-zhengce-fagui",
    "chapters": 8,
-   "words": 24422,
-   "at": "2026-11-22",
+   "words": 58641,
+   "at": "2026-12-09",
    "note": "中医药政策法规：8 章；四级效力与三条冲突规则/执法四道门/准入两轨四路径/注册三通道与经典名方四条限制/并重三落点"
   },
   {
    "dept": "06-guanli",
    "subject": "03-zhongyi-guanli-xue",
    "chapters": 8,
-   "words": 21290,
-   "at": "2026-11-22",
+   "words": 59611,
+   "at": "2026-12-09",
    "note": "中医管理学：8 章；产出单位错位/规划要决定关哪些科室/名医工作室成本记在号源/中医治疗率的对证问题"
   },
   {
@@ -884,8 +884,8 @@
    "dept": "06-guanli",
    "subject": "05-zhongyi-wenhua-chuanbo",
    "chapters": 6,
-   "words": 16775,
-   "at": "2026-11-22",
+   "words": 43777,
+   "at": "2026-12-09",
    "note": "中医药文化传播：6 章；三种说话方式/可译性三硬点/奇观叙事三件套/四类跨文化误读/四项可测指标（不填实测值）"
   },
   {
@@ -900,16 +900,16 @@
    "dept": "06-guanli",
    "subject": "07-zhongyi-jiaoyu-xue",
    "chapters": 8,
-   "words": 23440,
-   "at": "2026-11-22",
+   "words": 59620,
+   "at": "2026-12-09",
    "note": "中医教育学：8 章；五类对象/两本账/课程表是资源分配/师承与院校互补/考什么学什么/认证保底线"
   },
   {
    "dept": "06-guanli",
    "subject": "08-jiankang-fuwu-guanli",
    "chapters": 8,
-   "words": 22053,
-   "at": "2026-11-22",
+   "words": 57910,
+   "at": "2026-12-09",
    "note": "健康服务管理：8 章；供给分界在责任/分级是分段承接/基层把就诊变随访/公共卫生产出是没发生的事/质量底线是可比重"
   },
   {
@@ -940,8 +940,8 @@
    "dept": "06-guanli",
    "subject": "12-zhongyiyao-biaozhunhua",
    "chapters": 8,
-   "words": 21845,
-   "at": "2026-11-22",
+   "words": 58197,
+   "at": "2026-12-09",
    "note": "中医药标准化：8 章；术语第一刀/五层体系/编码错一位即另一味药/标准能否被检测记录复现/「一两」是多少克/国际互认三前提"
   },
   {
@@ -956,16 +956,16 @@
    "dept": "06-guanli",
    "subject": "14-zhishichanquan-zhuanhua",
    "chapters": 6,
-   "words": 19041,
-   "at": "2026-11-22",
+   "words": 44397,
+   "at": "2026-12-09",
    "note": "知识产权转化：6 章；排他权≠自用权/五种保护对照/三性在中药的难点/四种转让/算法可专利三步/全面覆盖与等同"
   },
   {
    "dept": "06-guanli",
    "subject": "15-zhongyi-guojijiaoyu",
    "chapters": 6,
-   "words": 18288,
-   "at": "2026-11-22",
+   "words": 46413,
+   "at": "2026-12-09",
    "note": "中医药国际教育：6 章；接口而非文化/术语三层标准与三种失配/学时压缩先死临床/互认与准入两轨/合作办学四形态"
   },
   {
@@ -1058,136 +1058,136 @@
    "dept": "07-zhineng",
    "subject": "01-yixue-rengong-zhineng-daolun",
    "chapters": 8,
-   "words": 23029,
-   "at": "2026-11-22",
+   "words": 58016,
+   "at": "2026-12-09",
    "note": "医学人工智能导论：8 章；边界写在谁签字上·先有编目才有编码最后才有模型·敏感性是模型的属性 PV 不是·伦理不进日志就等于没进系统·学科地图画的是能力坐标"
   },
   {
    "dept": "07-zhineng",
    "subject": "02-zhongyi-ruanjian-jiagou-xue",
    "chapters": 10,
-   "words": 28886,
-   "at": "2026-11-22",
+   "words": 73455,
+   "at": "2026-12-09",
    "note": "中医软件架构学：10 章；架构是一条能被人接手的依赖方向·接口是一份能单独验收的文档·模块按变化频率切·没写下来的决策等于没做过决策·指标算错只会安静地错·回滚能力才是终点"
   },
   {
    "dept": "07-zhineng",
    "subject": "03-zhongyi-zhineng-shebei",
    "chapters": 6,
-   "words": 18097,
-   "at": "2026-11-22",
+   "words": 44551,
+   "at": "2026-12-09",
    "note": "中医智能设备：四诊采集原理/信号质量与伪差/体质量表/器械注册四道门；删除不可核的「2026 Nobel 光遗传学」框定"
   },
   {
    "dept": "07-zhineng",
    "subject": "04-zhongyi-ziran-yuyan-chuli",
    "chapters": 10,
-   "words": 28021,
-   "at": "2026-11-22",
+   "words": 70643,
+   "at": "2026-12-09",
    "note": "中医 NLP：10 章；古汉语分词/异体通假/语体分层/标注一致性/评测；数字回 units.json 与本机实跑"
   },
   {
    "dept": "07-zhineng",
    "subject": "05-zhongyi-zhishi-tupu",
    "chapters": 6,
-   "words": 16476,
-   "at": "2026-11-22",
+   "words": 40001,
+   "at": "2026-12-09",
    "note": "中医知识图谱：三元组/本体/六类边/术语归一（117 类 251 成员）/FTS5 双虚表；数字回 standards/knowledge-tree 与 semtensor 实算"
   },
   {
    "dept": "07-zhineng",
    "subject": "06-zhongyi-zhineng-bianzheng",
    "chapters": 10,
-   "words": 27433,
-   "at": "2026-11-22",
+   "words": 67950,
+   "at": "2026-12-09",
    "note": "中医智能辨证：10 章；证素分解/规则顺序依赖/先验零计数/合病并病/kappa 噪底/代价矩阵"
   },
   {
    "dept": "07-zhineng",
    "subject": "07-yixue-tuxiang-shezhen",
    "chapters": 10,
-   "words": 27004,
-   "at": "2026-11-22",
+   "words": 75179,
+   "at": "2026-12-09",
    "note": "医学图像识别：10 章；图像从哪来决定你能问什么·颜色是相对量·卷积三假设·PPV 随基础率漂移（0.794→0.155）·显著性=敏感度非因果·热图不能免责"
   },
   {
    "dept": "07-zhineng",
    "subject": "08-maizhen-keguanhua",
    "chapters": 10,
-   "words": 30999,
-   "at": "2026-11-22",
+   "words": 78576,
+   "at": "2026-12-09",
    "note": "脉诊客观化：10 章；机器接得住波形接不住按到什么程度·先验选错后验再准也是错的·切点就是全部·决策树是能背下来的规则·边界由最难分的那几个人决定·聚类总会给你几个簇"
   },
   {
    "dept": "07-zhineng",
    "subject": "09-zhongyi-dashuju-fenxi",
    "chapters": 8,
-   "words": 20564,
-   "at": "2026-11-22",
+   "words": 57111,
+   "at": "2026-12-09",
    "note": "中医大数据分析：8 章；四源治理与三层抽取·辛普森悖论与 MH 手算·关联规则 sup/conf/lift 与频次比·倾向评分与 E-value·t-SNE 不可作证据"
   },
   {
    "dept": "07-zhineng",
    "subject": "10-llm-yu-zhongyi-zhinengti",
    "chapters": 12,
-   "words": 32012,
-   "at": "2026-11-22",
+   "words": 86916,
+   "at": "2026-12-09",
    "note": "LLM 与中医智能体：12 章；三种近要分开·温度=一致性≠正确性·强制引用契约·成功率连乘 0.95^8≈0.66·三不做硬规则与输出四必备件"
   },
   {
    "dept": "07-zhineng",
    "subject": "11-zhongyi-jiqiren-xue",
    "chapters": 8,
-   "words": 21259,
-   "at": "2026-11-22",
+   "words": 63650,
+   "at": "2026-12-09",
    "note": "中医机器人学：8 章；机器人是必须能停下来的执行体（停止距离 v(t_r+t_b)+v²/2a→8.1–137.5mm）·瓶颈在信号到语义那一跳·超调落在人体上是多少牛·能自动化的是可参数化部分（扳法禁自动化）"
   },
   {
    "dept": "07-zhineng",
    "subject": "12-shuzi-renti-xuni-fangzhen",
    "chapters": 8,
-   "words": 23172,
-   "at": "2026-11-22",
+   "words": 57721,
+   "at": "2026-12-09",
    "note": "数字人体与虚拟仿真：8 章；形具而神生·四诊数据无共坐标系·穴位经络三层标注与证据等级·材料参数不可知与均匀化·k 非发现·验证/解验证/确认三段论"
   },
   {
    "dept": "07-zhineng",
    "subject": "13-zhongyi-duomotai-ronghe",
    "chapters": 10,
-   "words": 26455,
-   "at": "2026-11-22",
+   "words": 71368,
+   "at": "2026-12-09",
    "note": "中医多模态融合：10 章；四诊本来就是多模态缺的是时钟·掉一次时钟融合少一分可信·特征是压缩须留下判据·对齐比拼更难·亚型先问稳不稳·知识是约束不是特征"
   },
   {
    "dept": "07-zhineng",
    "subject": "14-yixue-shuju-anquan-yinsi",
    "chapters": 8,
-   "words": 26529,
-   "at": "2026-11-22",
+   "words": 61370,
+   "at": "2026-12-09",
    "note": "医学数据安全与隐私：8 章；第一道闸门在字段定义·合规底线是分级不是覆盖率·同意是可撤回的授权·权限发给任务不是岗位·去标识是让组合失去分辨力（87% 唯一需粗化）"
   },
   {
    "dept": "07-zhineng",
    "subject": "15-zhongyi-ai-lunli-zhili",
    "chapters": 8,
-   "words": 22459,
-   "at": "2026-11-22",
+   "words": 60706,
+   "at": "2026-12-09",
    "note": "中医 AI 伦理与治理：8 章；预期用途先行/同意与训练分离/风险分级与停机责任人/审计追溯"
   },
   {
    "dept": "07-zhineng",
    "subject": "16-jiqi-xuexi",
    "chapters": 16,
-   "words": 43140,
-   "at": "2026-11-22",
+   "words": 109122,
+   "at": "2026-12-09",
    "note": "机器学习：16 章；泛化是数据与假设的私下约定·你报的数字可能只是抽样噪声的形状·间隔是几何不是分数·弱学习器要错得不一样·泛化界是最坏情况还剩多少"
   },
   {
    "dept": "07-zhineng",
    "subject": "17-zhongyi-xinxi-xue",
    "chapters": 6,
-   "words": 17296,
-   "at": "2026-11-22",
+   "words": 40475,
+   "at": "2026-12-09",
    "note": "中医信息学：受控词表四件套/六层编码体系/数据元六属性/挖掘四级判据/临床信息三层分置；单元数字回 units.json 实算"
   },
   {
@@ -1210,16 +1210,16 @@
    "dept": "08-wuguan",
    "subject": "01-erbihou-jiepou-shengli",
    "chapters": 8,
-   "words": 31974,
-   "at": "2026-11-22",
+   "words": 59053,
+   "at": "2026-12-09",
    "note": "耳鼻喉解剖生理：8 章；四区不是四个器官是四个入口·耳看得见的边界在鼓膜就断了·滞留是链不是点·每一个未见异常都得带一个范围"
   },
   {
    "dept": "08-wuguan",
    "subject": "02-kouqiang-jiepou-shengli",
    "chapters": 8,
-   "words": 27445,
-   "at": "2026-11-22",
+   "words": 54656,
+   "at": "2026-12-09",
    "note": "口腔解剖生理：8 章；口腔是两间房加一道门·牙是挂在骨头上的·上颌一层薄壳下颌一条管子·腮腺是面神经的床-咀嚼五相吞咽四道闸门-牙痛说不准位置是解剖问题"
   },
   {
@@ -1234,8 +1234,8 @@
    "dept": "08-wuguan",
    "subject": "04-yanke-guangxue-yanguang",
    "chapters": 8,
-   "words": 25476,
-   "at": "2026-11-22",
+   "words": 56148,
+   "at": "2026-12-09",
    "note": "眼视光学：8 章重写；纠正两处教材算例（−15.00 D/0.3 D、2mm 轴长「抵掉大半」）"
   },
   {
@@ -1266,62 +1266,62 @@
    "dept": "08-wuguan",
    "subject": "08-zhongyi-kouqiang-kexue",
    "chapters": 10,
-   "words": 28934,
-   "at": "2026-11-22",
+   "words": 70675,
+   "at": "2026-12-09",
    "note": "中医口腔科学：10 章重写；与教材 10 章章题逐章对齐；方名限公认成方"
   },
   {
    "dept": "08-wuguan",
    "subject": "09-kouqiang-neike-xue",
    "chapters": 10,
-   "words": 33854,
-   "at": "2026-11-22",
+   "words": 70131,
+   "at": "2026-12-09",
    "note": "口腔内科：10 章重写；阈值/分级/剂量留白，只给可执行观察项"
   },
   {
    "dept": "08-wuguan",
    "subject": "10-yanke-yingxiang-jiancha",
    "chapters": 8,
-   "words": 31237,
-   "at": "2026-11-23",
+   "words": 56652,
+   "at": "2026-12-09",
    "note": "眼科影像检查：8 章；共识值逐条标节（45/35°、OCT ≥40dB、FFA 0–10/10–20/5–15min、B 超 7.5–10MHz、UBM 35–50MHz、9 项基本信息）；杯盘比可记不可单独承担判读"
   },
   {
    "dept": "08-wuguan",
    "subject": "11-kouqiang-hemian-waike",
    "chapters": 10,
-   "words": 34683,
-   "at": "2026-11-22",
+   "words": 73983,
+   "at": "2026-12-09",
    "note": "口腔颌面外科：10 章；科的边界在谁能承担后果·层次是防线间隙是走廊·火毒是结论不是原因·十个病名是一条深度轴（疖到走黄差在脓有没有出路）·急不是病重是窗口短；零剂量零手术参数"
   },
   {
    "dept": "08-wuguan",
    "subject": "12-kouqiang-xiufu-xue",
    "chapters": 10,
-   "words": 28960,
-   "at": "2026-11-23"
+   "words": 68080,
+   "at": "2026-12-09"
   },
   {
    "dept": "08-wuguan",
    "subject": "13-kouqiang-zhengji-xue",
    "chapters": 10,
-   "words": 29737,
-   "at": "2026-11-25"
+   "words": 72301,
+   "at": "2026-12-09"
   },
   {
    "dept": "08-wuguan",
    "subject": "14-zhongyi-sangyin-yixue",
    "chapters": 8,
-   "words": 25099,
-   "at": "2026-11-22",
+   "words": 50755,
+   "at": "2026-12-09",
    "note": "中医嗓音医学：按章题重写并纠正 05–08 主题错位；引《重樓玉鑰》原文（书名·篇名级）；无剂量、无分期阈值"
   },
   {
    "dept": "08-wuguan",
    "subject": "15-zhongyi-meirong-pifu",
    "chapters": 8,
-   "words": 27368,
-   "at": "2026-11-22",
+   "words": 54748,
+   "at": "2026-12-09",
    "note": "中医美容皮肤：8 章；皮疹是过程疼痛才是结局·辨证辨得再准剂型用错也白搭·越用力去治的那块皮长得越厚·会不会留疤取决于谁在挤它；不写剂量不承诺疗效"
   },
   {
@@ -1356,8 +1356,8 @@
    "dept": "09-jichu",
    "subject": "03-yixue-xibao-shengwu-xue",
    "chapters": 12,
-   "words": 34184,
-   "at": "2026-11-22",
+   "words": 86042,
+   "at": "2026-12-09",
    "note": "医学细胞生物学：12 章；四隔间链·通透性排序·三种纤维经济·五可调点与组合码·三道闸门·分选地址与两条降解路·潜能层级与三判据；数值只留结构常量"
   },
   {
@@ -1401,8 +1401,8 @@
    "dept": "09-jichu",
    "subject": "09-yixue-yichuan-xue",
    "chapters": 12,
-   "words": 33889,
-   "at": "2026-11-22",
+   "words": 87862,
+   "at": "2026-12-09",
    "note": "医学遗传学：12 章；筛查后残余风险 1/490·贝叶斯链 1/2→1/11→4.1%·表亲婚配 F=1/16 风险七倍·核型分辨率 5.8Mb·嵌合漏检 0.95²⁰≈36%"
   },
   {

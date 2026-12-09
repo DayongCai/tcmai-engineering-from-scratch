@@ -4,9 +4,14 @@
 %%   三条来路：可识别性（文件头·时间·机构·文件名·面部边缘）、生物特征（虹膜纹理·视网膜血管）、
 %%   健康信息（诊断指向）；后果不对称——生物特征不可重置
 %%   四类义务（依现行规定，只写类别，不引条款号）：目的限定·最小必要·单独同意·更严的访问与留痕
+%% 简化规则：每条来路母格只留名，构成要素下沉为子格；每格两行以内、每行十字以内。
 graph TD
-    A1["可识别性<br/>文件头·时间·机构·文件名·面部边缘"] --> C["敏感个人信息"]
-    A2["生物特征<br/>虹膜纹理·视网膜血管走行"] --> C
+    A1["可识别性"] --> C["敏感个人信息"]
+    A1 --> A1a["文件头·时间<br/>机构·文件名"]
+    A1 --> A1b["面部边缘"]
+    A2["生物特征"] --> C
+    A2 --> A2a["虹膜纹理"]
+    A2 --> A2b["视网膜血管走行"]
     A3["健康信息<br/>诊断指向与随访轨迹"] --> C
 
     C --> O1["目的限定"]
@@ -15,14 +20,18 @@ graph TD
     C --> O4["更严的访问与留痕"]
 
     A2 -.-> X["不可重置：<br/>泄露即永久"]
-    O2 -.-> Y["落点在采集端：<br/>只采所需·标识与内容分离·不落私设备"]
-    O4 -.-> Z["落点在字段：<br/>去标识须逐字段定边界"]
+    O2 -.-> Y["落点在采集端"]
+    Y --> Y1["只采所需"]
+    Y --> Y2["标识与内容分离"]
+    Y --> Y3["不落私设备"]
+    O4 -.-> Z["落点在字段"]
+    Z --> Z1["去标识<br/>逐字段定边界"]
 
     classDef src fill:#f3ede2,stroke:#8a5a2b,stroke-width:1.5px,color:#1f1b16
     classDef hub fill:#eef2e8,stroke:#4a7c59,stroke-width:2.2px,color:#1f1b16
     classDef obj fill:#fbf8f2,stroke:#b9a992,stroke-width:1.1px,color:#1f1b16
     classDef warn fill:#fdf1ef,stroke:#b5443a,stroke-width:1.2px,color:#6b6156
-    class A1,A2,A3 src
+    class A1,A1a,A1b,A2,A2a,A2b,A3 src
     class C hub
     class O1,O2,O3,O4 obj
-    class X,Y,Z warn
+    class X,Y,Y1,Y2,Y3,Z,Z1 warn

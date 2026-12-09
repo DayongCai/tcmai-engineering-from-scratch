@@ -6,13 +6,15 @@
 %%   首诊即定间隔，自然史以天计
 graph LR
     S1["视力渐降，无痛"] --> R1["矫正视力<br/>加黄斑区结构"]
-    S2["视物变形<br/>看直线变弯"] --> R2["黄斑断面层间连续性<br/>加方格表范围"]
+    S2["视物变形<br/>看直线变弯"] --> R2["黄斑断面<br/>层间连续性"]
+    R2 --> R2a["加方格表范围"]
     S3["黑影骤增<br/>伴闪光"] --> R3["散瞳后<br/>周边视网膜"]
     S4["眼胀痛伴虹视"] --> R4["眼压时点分布<br/>加视野范围"]
     S5["眼红痛畏光流泪"] --> R5["前节炎症体征<br/>加眼压"]
     S6["外伤后"] --> R6["前节完整性<br/>加眼底周边"]
 
-    R1 -.-> C["两次之间须可比：<br/>同设备·同范围·同条件"]
+    R1 -.-> C["两次之间须可比"]
+    C --> C1["同设备·同范围<br/>同条件"]
     R2 -.-> C
     R3 -.-> D["间隔在首诊即定"]
     R6 -.-> D
@@ -23,6 +25,6 @@ graph LR
     classDef rule fill:#fbf8f2,stroke:#b9a992,stroke-width:1.1px,color:#1f1b16
     classDef warn fill:#fdf1ef,stroke:#b5443a,stroke-width:1.2px,color:#6b6156
     class S1,S2,S3,S4,S5,S6 sx
-    class R1,R2,R3,R4,R5,R6 chk
-    class C rule
+    class R1,R2,R2a,R3,R4,R5,R6 chk
+    class C,C1 rule
     class D,T warn

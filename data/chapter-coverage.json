@@ -1816,7 +1816,7 @@
       "title": "经络系统",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 5229,
+      "textbookChars": 6452,
       "textbookExcerpt": "--- 【网络校准·2026-08-07】权威目录经络章另含'经络的生理功能'与'经络学说的应用'两节(本版 5.5 已覆盖应用,5.1.1.2 已含生理功能)",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -1826,22 +1826,22 @@
       "textbookChapter": 9,
       "title": "发病",
       "nearestCourseChapter": "07-bingyin-bingji",
-      "nearestHits": 5,
-      "textbookChars": 4840,
+      "nearestHits": 6,
+      "textbookChars": 6112,
       "textbookExcerpt": "--- 【网络校准·2026-08-07】'发病'独立成章与规划教材一致(发病原理/发病因素/发病类型);权威目录部分版本将'发病机理'并入病机章,本版维持独立",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 5 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
     },
     {
       "subject": "01-zhongyi/01-zhongyi-jichu-lilun",
       "textbookChapter": 11,
       "title": "防治原则",
       "nearestCourseChapter": "04-xulun",
-      "nearestHits": 1,
-      "textbookChars": 5230,
+      "nearestHits": 2,
+      "textbookChars": 6510,
       "textbookExcerpt": "--- 【网络校准·2026-08-07】'养生与防治'在权威目录中为合一章(养生/预防/治则);本版拆为第10章防治原则+第11章养生康复,体例差异已在『新目",
       "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
+      "reason": "仅 2 次字面提及，证据不足"
     },
     {
       "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
@@ -2168,7 +2168,7 @@
       "title": "四域适应框架与从容长寿基线",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4781,
+      "textbookChars": 5521,
       "textbookExcerpt": "## 本章要回答的问题 老年健康评估的第一件事不是「查什么」，而是**先确定看世界的坐标系**。WHO 给的坐标系是「内在能力 + 功能发挥」两段：前者是个人能",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2179,7 +2179,7 @@
       "title": "生理适应能力",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4923,
+      "textbookChars": 5740,
       "textbookExcerpt": "## 本章要回答的问题 生理域的评估看起来最「标准化」——量体温、测血压、称体重。但老年评估的难点不在测量，而在**判读**：同样的 36.2 ℃，在年轻人是正",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2190,7 +2190,7 @@
       "title": "四域整合判断与量表的使用",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4381,
+      "textbookChars": 5201,
       "textbookExcerpt": "## 本章要回答的问题 四域分开评完，最后要合成**一句话的判断**：这位老人现在最该先解决什么。合成不是加权求和——四域权重依情境变，且「最弱的域」往往决定整",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -2200,22 +2200,22 @@
       "textbookChapter": 7,
       "title": "评估结果的记录与沟通",
       "nearestCourseChapter": "07-jilu-goutong",
-      "nearestHits": 15,
-      "textbookChars": 4307,
+      "nearestHits": 45,
+      "textbookChars": 4996,
       "textbookExcerpt": "## 本章要回答的问题 评估做完，价值全在记录与沟通上：**记录决定谁能接续照护，沟通决定老人是否愿意配合**。本章讲三件事：一条记录该有哪四段、分数与判断怎么",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 15 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 45 次，但没有一章专门讲它"
     },
     {
       "subject": "05-huli/03-jiankang-pinggu",
       "textbookChapter": 8,
       "title": "评估偏差过度检查与质量治理",
       "nearestCourseChapter": "08-piancha-zhili",
-      "nearestHits": 3,
-      "textbookChars": 4639,
+      "nearestHits": 6,
+      "textbookChars": 5468,
       "textbookExcerpt": "## 本章要回答的问题 评估的质量问题有两种相反的方向：**做得太少**（用「年纪大了」一句话带过）和**做得太多**（人人都筛、项目越加越多）。本章用三条条文",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
     },
     {
       "subject": "05-huli/26-huli-linchuang-lunzhuan",
@@ -2706,11 +2706,11 @@
       "textbookChapter": 7,
       "title": "信号质量与设备质控",
       "nearestCourseChapter": "02-q2",
-      "nearestHits": 4,
+      "nearestHits": 10,
       "textbookChars": 4051,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 6 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
-      "verdict": "待核",
-      "reason": "仅 4 次字面提及，证据不足"
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 10 次，但没有一章专门讲它"
     },
     {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
@@ -2728,11 +2728,11 @@
       "textbookChapter": 9,
       "title": "脉象与舌象的客观化",
       "nearestCourseChapter": "02-q2",
-      "nearestHits": 4,
+      "nearestHits": 7,
       "textbookChars": 4036,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 7 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
-      "verdict": "待核",
-      "reason": "仅 4 次字面提及，证据不足"
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
     },
     {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
@@ -2761,11 +2761,11 @@
       "textbookChapter": 12,
       "title": "健康自动评价：从可穿戴数据到评分",
       "nearestCourseChapter": "03-q3",
-      "nearestHits": 1,
+      "nearestHits": 2,
       "textbookChars": 4018,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 10 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
       "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
+      "reason": "仅 2 次字面提及，证据不足"
     },
     {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
@@ -2783,11 +2783,11 @@
       "textbookChapter": 14,
       "title": "智能中医学：概念与「象—素—候—证」框架",
       "nearestCourseChapter": "01-q1",
-      "nearestHits": 2,
+      "nearestHits": 3,
       "textbookChars": 4209,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 11 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
       "verdict": "待核",
-      "reason": "仅 2 次字面提及，证据不足"
+      "reason": "仅 3 次字面提及，证据不足"
     },
     {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
@@ -2826,12 +2826,12 @@
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
       "textbookChapter": 18,
       "title": "智慧中医学：内涵、任务与教材体系",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
+      "nearestCourseChapter": "06-q6",
+      "nearestHits": 1,
       "textbookChars": 4142,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 8 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+      "reason": "仅 1 次字面提及，证据不足"
     },
     {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
@@ -2871,22 +2871,22 @@
       "textbookChapter": 22,
       "title": "伦理、安全与展望（含实验）",
       "nearestCourseChapter": "05-q5",
-      "nearestHits": 8,
+      "nearestHits": 16,
       "textbookChars": 3949,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 9 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 8 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 16 次，但没有一章专门讲它"
     },
     {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
       "textbookChapter": 23,
       "title": "光遗传学与神经调控（2026 诺贝尔生理学或医学奖）",
       "nearestCourseChapter": "05-q5",
-      "nearestHits": 3,
+      "nearestHits": 5,
       "textbookChars": 3911,
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 7 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 5 次，但没有一章专门讲它"
     },
     {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",

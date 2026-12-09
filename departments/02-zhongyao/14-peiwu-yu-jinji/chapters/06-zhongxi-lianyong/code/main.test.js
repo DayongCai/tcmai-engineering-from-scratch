@@ -33,13 +33,13 @@ test('main.js 退出码为 0 且有实质输出', () => {
 });
 
 test('正文规模与结构（实测值钉死）', () => {
-  assert.strictEqual(hz(doc), 3330, `正文字数 ${hz(doc)}`);
+  assert.strictEqual(hz(doc), 7319, `正文字数 ${hz(doc)}`);
   assert.strictEqual((doc.match(/^## /gm) || []).length, 8, '二级节数');
   assert.strictEqual((doc.match(/^\|[-\s|:]+\|$/gm) || []).length, 0, '表格数');
 });
 
 test('名目在正文里各自成立', () => {
-  const want = {"胃肠道":6,"代谢酶":4,"效应叠加":2,"监测":8};
+  const want = {"胃肠道":6,"代谢酶":6,"效应叠加":2,"监测":12};
   for (const [name, n] of Object.entries(want)) {
     const got = (doc.match(new RegExp(name, 'g')) || []).length;
     assert.strictEqual(got, n, `「${name}」出现 ${got} 次，正文改写后应重算`);

@@ -3,12 +3,22 @@
 %%   原文「去标识不是「把名字涂掉」，而是把「能指认一个人」的所有路径逐条切断」
 %%   三类处置取自 §N.3「字段—处置—理由」表；关联表与残余风险见同节末两段。
 %%   竖排读：自上而下四步，每步只做一件事（原图三分支横排过宽，viewBox 1853 > 1100）
+%% 简化规则：每类处置母格只留名，字段清单下沉为子格；每格两行以内、每行十字宽以内。
 graph TD
-    A["眼科影像的字段"] --> B["必须删除<br/>姓名·证件号·联系方式<br/>病历号·文件名<br/>面部可见区·私有标签"]
-    B --> C["必须泛化<br/>精确日期 → 相对时序<br/>出生日期 → 年龄段<br/>机构·设备序列号 → 删或泛化"]
-    C --> D["可以保留<br/>眼别·诊断大类·检查类型"]
-    D --> E["关联表：加密·单独授权<br/>访问留痕·不与本体同放"]
-    E --> F["残余风险<br/>准标识组合在样本小时<br/>仍可重新识别"]
+    A["眼科影像的字段"] --> B["必须删除"]
+    B --> B1["姓名·证件号<br/>联系方式"]
+    B --> B2["病历号·文件名"]
+    B --> B3["面部可见区<br/>私有标签"]
+    B --> C["必须泛化"]
+    C --> C1["精确日期<br/>→ 相对时序"]
+    C --> C2["出生日期<br/>→ 年龄段"]
+    C --> C3["机构·设备序列号<br/>→ 删或泛化"]
+    C --> D["可以保留<br/>眼别·诊断·检查类型"]
+    D --> E["关联表<br/>加密·单独授权"]
+    E --> E1["访问留痕<br/>不与本体同放"]
+    E --> F["残余风险"]
+    F --> F1["准标识组合<br/>样本小时"]
+    F --> F2["仍可重新识别"]
 
     classDef root fill:#f3ede2,stroke:#8a5a2b,stroke-width:1.6px,color:#1f1b16
     classDef del fill:#fdf1ef,stroke:#b5443a,stroke-width:1.4px,color:#1f1b16
@@ -16,7 +26,7 @@ graph TD
     classDef keep fill:#eef2e8,stroke:#4a7c59,stroke-width:1.4px,color:#1f1b16
     classDef note fill:#f7f3ea,stroke:#8a5a2b,stroke-width:1.1px,color:#6b6156
     class A root
-    class B del
-    class C gen
+    class B,B1,B2,B3 del
+    class C,C1,C2,C3 gen
     class D keep
-    class E,F note
+    class E,E1,F,F1,F2 note

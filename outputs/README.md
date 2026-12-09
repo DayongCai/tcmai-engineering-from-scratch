@@ -232,8 +232,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 五行是一张十根边的约束网，不是一个分成五份的筐 · 提示词 | — | 969 | [`prompt-wu-xing-duo-fenlei.md`](../departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/02-wu-xing-duo-fenlei/outputs/prompt-wu-xing-duo-fenlei.md) |
-| skill | 五行是一张十根边的约束网，不是一个分成五份的筐 | 五行是一张十根边的约束网，不是一个分成五份的筐——按「定义与采集项：五行的两个入口与三条核验 → 成组判据与「不成立」的四种情形 → 落到临床：三个动作与三条边界 → 记录字段与四类失效」走一遍本章判据 | 862 | [`skill-wu-xing-duo-fenlei.md`](../departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/02-wu-xing-duo-fenlei/outputs/skill-wu-xing-duo-fenlei.md) |
+| prompt | 五行是一张十根边的约束网，不是一个分成五份的筐 · 提示词 | — | 975 | [`prompt-wu-xing-duo-fenlei.md`](../departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/02-wu-xing-duo-fenlei/outputs/prompt-wu-xing-duo-fenlei.md) |
+| skill | 五行是一张十根边的约束网，不是一个分成五份的筐 | 五行是一张十根边的约束网，不是一个分成五份的筐——按「定义与采集项：五行的两个入口与三条核验 → 成组判据与「不成立」的四种情形 → 落到临床：三个动作与三条边界 → 记录字段与四类失效」走一遍本章判据 | 868 | [`skill-wu-xing-duo-fenlei.md`](../departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/02-wu-xing-duo-fenlei/outputs/skill-wu-xing-duo-fenlei.md) |
 
 #### 第 3 章 · 藏象是一张「黑箱—输出」对照表，解剖实体只解释了它的一半
 
@@ -277,8 +277,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 病因不是一份清单，而是一台从症状倒推的反向机器 · 提示词 | — | 986 | [`prompt-bingyin-bingji.md`](../departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/07-bingyin-bingji/outputs/prompt-bingyin-bingji.md) |
-| skill | 病因不是一份清单，而是一台从症状倒推的反向机器 | 病因不是一份清单，而是一台从症状倒推的反向机器——按「定义与采集项：三类病因，两种求因方向 → 成组判据与「不成立」的四种情形 → 落到临床：三个动作与三条边界 → 记录字段与四类失效」走一遍本章判据 | 875 | [`skill-bingyin-bingji.md`](../departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/07-bingyin-bingji/outputs/skill-bingyin-bingji.md) |
+| prompt | 病因不是一份清单，而是一台从症状倒推的反向机器 · 提示词 | — | 997 | [`prompt-bingyin-bingji.md`](../departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/07-bingyin-bingji/outputs/prompt-bingyin-bingji.md) |
+| skill | 病因不是一份清单，而是一台从症状倒推的反向机器 | 病因不是一份清单，而是一台从症状倒推的反向机器——按「定义与采集项：三类病因，两种求因方向 → 成组判据与「不成立」的四种情形 → 落到临床：三个动作与三条边界 → 记录字段与四类失效」走一遍本章判据 | 886 | [`skill-bingyin-bingji.md`](../departments/01-zhongyi/01-zhongyi-jichu-lilun/chapters/07-bingyin-bingji/outputs/skill-bingyin-bingji.md) |
 
 #### 第 8 章 · 治则不是八个字的目录，是八条各带「何时不能用」的判据
 
@@ -409,8 +409,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -499,8 +499,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 九种体质是九把尺子，量的是倾向不是病名 · 提示词 | — | 984 | [`prompt-01-tizhi-gainian.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/01-tizhi-gainian/outputs/prompt-01-tizhi-gainian.md) |
-| skill | 九种体质是九把尺子，量的是倾向不是病名 | 九种体质是九把尺子，量的是倾向不是病名——按「四个概念的分界：先看时间尺度，再看可逆性 → 九种体质落在 132 个证候上的实际形状 → 辨识要采什么：问什么，看什么，记成什么 → 成组判据：一条特征不能定体质【教学设定】」走一遍本章判据 | 881 | [`skill-01-tizhi-gainian.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/01-tizhi-gainian/outputs/skill-01-tizhi-gainian.md) |
+| prompt | 九种体质是九把尺子，量的是倾向不是病名 · 提示词 | — | 979 | [`prompt-01-tizhi-gainian.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/01-tizhi-gainian/outputs/prompt-01-tizhi-gainian.md) |
+| skill | 九种体质是九把尺子，量的是倾向不是病名 | 九种体质是九把尺子，量的是倾向不是病名——按「四个概念的分界：先看时间尺度，再看可逆性 → 九种体质落在 132 个证候上的实际形状 → 辨识要采什么：问什么，看什么，记成什么 → 成组判据：一条特征不能定体质【教学设定】」走一遍本章判据 | 872 | [`skill-01-tizhi-gainian.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/01-tizhi-gainian/outputs/skill-01-tizhi-gainian.md) |
 
 #### 第 2 章 · 底板改不了，漂移的方向可以选
 
@@ -508,8 +508,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 底板改不了，漂移的方向可以选 · 提示词 | — | 837 | [`prompt-02-tizhi-chengyin.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/02-tizhi-chengyin/outputs/prompt-02-tizhi-chengyin.md) |
-| skill | 底板改不了，漂移的方向可以选 | 底板改不了，漂移的方向可以选——按「底板：三条几乎不可改的记录 → 漂移的五个推手 → 年龄这一项，本库只能给方向 → 成组判据：把「不可改」与「可改」分开记【教学设定】」走一遍本章判据 | 740 | [`skill-02-tizhi-chengyin.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/02-tizhi-chengyin/outputs/skill-02-tizhi-chengyin.md) |
+| prompt | 底板改不了，漂移的方向可以选 · 提示词 | — | 830 | [`prompt-02-tizhi-chengyin.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/02-tizhi-chengyin/outputs/prompt-02-tizhi-chengyin.md) |
+| skill | 底板改不了，漂移的方向可以选 | 底板改不了，漂移的方向可以选——按「底板：三条几乎不可改的记录 → 漂移的五个推手 → 年龄这一项，本库只能给方向 → 成组判据：把「不可改」与「可改」分开记【教学设定】」走一遍本章判据 | 729 | [`skill-02-tizhi-chengyin.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/02-tizhi-chengyin/outputs/skill-02-tizhi-chengyin.md) |
 
 #### 第 3 章 · 判定要靠两条同向证据，不能靠一条扎眼的特征
 
@@ -517,8 +517,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 判定要靠两条同向证据，不能靠一条扎眼的特征 · 提示词 | — | 908 | [`prompt-03-tizhi-liangbiao.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/03-tizhi-liangbiao/outputs/prompt-03-tizhi-liangbiao.md) |
-| skill | 判定要靠两条同向证据，不能靠一条扎眼的特征 | 判定要靠两条同向证据，不能靠一条扎眼的特征——按「九质的判定要点：每一质都要有支持项、反证项与临界项 → 题目怎么写：可观察、带频次、一题一域 → 成组判据与「不成立」条件【教学设定】 → 记录字段：让判定可以被第二个人复核」走一遍本章判据 | 805 | [`skill-03-tizhi-liangbiao.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/03-tizhi-liangbiao/outputs/skill-03-tizhi-liangbiao.md) |
+| prompt | 判定要靠两条同向证据，不能靠一条扎眼的特征 · 提示词 | — | 884 | [`prompt-03-tizhi-liangbiao.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/03-tizhi-liangbiao/outputs/prompt-03-tizhi-liangbiao.md) |
+| skill | 判定要靠两条同向证据，不能靠一条扎眼的特征 | 判定要靠两条同向证据，不能靠一条扎眼的特征——按「九质的判定要点：每一质都要有支持项、反证项与临界项 → 题目怎么写：可观察、带频次、一题一域 → 成组判据与「不成立」条件【教学设定】 → 记录字段：让判定可以被第二个人复核」走一遍本章判据 | 777 | [`skill-03-tizhi-liangbiao.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/03-tizhi-liangbiao/outputs/skill-03-tizhi-liangbiao.md) |
 
 #### 第 4 章 · 同一个证可以长在不同底子上，处理要分两步走
 
@@ -526,8 +526,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 同一个证可以长在不同底子上，处理要分两步走 · 提示词 | — | 906 | [`prompt-04-tizhi-zhenghou.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/04-tizhi-zhenghou/outputs/prompt-04-tizhi-zhenghou.md) |
-| skill | 同一个证可以长在不同底子上，处理要分两步走 | 同一个证可以长在不同底子上，处理要分两步走——按「两种混淆各有方向，纠正方法也不同 → 同证异质：一个证名，三种底子 → 同质异证：一种底子，三个病程 → 两步时序与调护边界：先治证，后调质【教学设定】」走一遍本章判据 | 802 | [`skill-04-tizhi-zhenghou.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/04-tizhi-zhenghou/outputs/skill-04-tizhi-zhenghou.md) |
+| prompt | 同一个证可以长在不同底子上，处理要分两步走 · 提示词 | — | 871 | [`prompt-04-tizhi-zhenghou.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/04-tizhi-zhenghou/outputs/prompt-04-tizhi-zhenghou.md) |
+| skill | 同一个证可以长在不同底子上，处理要分两步走 | 同一个证可以长在不同底子上，处理要分两步走——按「两种混淆各有方向，纠正方法也不同 → 同证异质：一个证名，三种底子 → 同质异证：一种底子，三个病程 → 两步时序与调护边界：先治证，后调质【教学设定】」走一遍本章判据 | 763 | [`skill-04-tizhi-zhenghou.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/04-tizhi-zhenghou/outputs/skill-04-tizhi-zhenghou.md) |
 
 #### 第 5 章 · 量表算出来的不是一分数，是四组分数
 
@@ -535,8 +535,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 量表算出来的不是一分数，是四组分数 · 提示词 | — | 927 | [`prompt-05-tizhi-tezheng.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/05-tizhi-tezheng/outputs/prompt-05-tizhi-tezheng.md) |
-| skill | 量表算出来的不是一分数，是四组分数 | 量表算出来的不是一分数，是四组分数——按「五步转数：从一张答卷到一组向量 → 四域各自的编码：同一现象，四种形状 → 缺失与未测：三种处理，三种后果 → 合成与加权：关键域优先，兼夹保留【教学设定】」走一遍本章判据 | 826 | [`skill-05-tizhi-tezheng.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/05-tizhi-tezheng/outputs/skill-05-tizhi-tezheng.md) |
+| prompt | 量表算出来的不是一分数，是四组分数 · 提示词 | — | 850 | [`prompt-05-tizhi-tezheng.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/05-tizhi-tezheng/outputs/prompt-05-tizhi-tezheng.md) |
+| skill | 量表算出来的不是一分数，是四组分数 | 量表算出来的不是一分数，是四组分数——按「五步转数：从一张答卷到一组向量 → 四域各自的编码：同一现象，四种形状 → 缺失与未测：三种处理，三种后果 → 合成与加权：关键域优先，兼夹保留【教学设定】」走一遍本章判据 | 745 | [`skill-05-tizhi-tezheng.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/05-tizhi-tezheng/outputs/skill-05-tizhi-tezheng.md) |
 
 #### 第 6 章 · 证候表能算出共现，算不出谁会得病
 
@@ -544,8 +544,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 证候表能算出共现，算不出谁会得病 · 提示词 | — | 911 | [`prompt-06-tizhi-liuxing.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/06-tizhi-liuxing/outputs/prompt-06-tizhi-liuxing.md) |
-| skill | 证候表能算出共现，算不出谁会得病 | 证候表能算出共现，算不出谁会得病——按「三种设计能回答什么，不能回答什么 → 本库能给什么：共现的形状 → 把共现读成因果的四个坑 → 把「易感」翻译成可做的动作【教学设定】」走一遍本章判据 | 811 | [`skill-06-tizhi-liuxing.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/06-tizhi-liuxing/outputs/skill-06-tizhi-liuxing.md) |
+| prompt | 证候表能算出共现，算不出谁会得病 · 提示词 | — | 920 | [`prompt-06-tizhi-liuxing.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/06-tizhi-liuxing/outputs/prompt-06-tizhi-liuxing.md) |
+| skill | 证候表能算出共现，算不出谁会得病 | 证候表能算出共现，算不出谁会得病——按「三种设计能回答什么，不能回答什么 → 本库能给什么：共现的形状 → 把共现读成因果的四个坑 → 把「易感」翻译成可做的动作【教学设定】」走一遍本章判据 | 816 | [`skill-06-tizhi-liuxing.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/06-tizhi-liuxing/outputs/skill-06-tizhi-liuxing.md) |
 
 #### 第 7 章 · 调体质的目标是把偏拉回来，不是把人调成标准件
 
@@ -553,8 +553,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 调体质的目标是把偏拉回来，不是把人调成标准件 · 提示词 | — | 875 | [`prompt-07-tizhi-tiaoli.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/07-tizhi-tiaoli/outputs/prompt-07-tizhi-tiaoli.md) |
-| skill | 调体质的目标是把偏拉回来，不是把人调成标准件 | 调体质的目标是把偏拉回来，不是把人调成标准件——按「「以平为期」的三层含义 → 六类动作与各自的边界 → 何时停：三类停用信号 → 何时转：四类转诊信号【教学设定】」走一遍本章判据 | 768 | [`skill-07-tizhi-tiaoli.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/07-tizhi-tiaoli/outputs/skill-07-tizhi-tiaoli.md) |
+| prompt | 调体质的目标是把偏拉回来，不是把人调成标准件 · 提示词 | — | 864 | [`prompt-07-tizhi-tiaoli.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/07-tizhi-tiaoli/outputs/prompt-07-tizhi-tiaoli.md) |
+| skill | 调体质的目标是把偏拉回来，不是把人调成标准件 | 调体质的目标是把偏拉回来，不是把人调成标准件——按「「以平为期」的三层含义 → 六类动作与各自的边界 → 何时停：三类停用信号 → 何时转：四类转诊信号【教学设定】」走一遍本章判据 | 753 | [`skill-07-tizhi-tiaoli.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/07-tizhi-tiaoli/outputs/skill-07-tizhi-tiaoli.md) |
 
 #### 第 8 章 · 同一个人测出两个体质，先查尺子再查人
 
@@ -562,8 +562,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 同一个人测出两个体质，先查尺子再查人 · 提示词 | — | 907 | [`prompt-08-tizhi-wucha.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/08-tizhi-wucha/outputs/prompt-08-tizhi-wucha.md) |
-| skill | 同一个人测出两个体质，先查尺子再查人 | 同一个人测出两个体质，先查尺子再查人——按「三种误差：同一个人、不同施测者、同一工具 → 重测怎么做：条件比间隔更重要 → 一致性怎么读：三个数各自有盲区 → 判定线附近：给不确定留一个位置【教学设定】」走一遍本章判据 | 803 | [`skill-08-tizhi-wucha.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/08-tizhi-wucha/outputs/skill-08-tizhi-wucha.md) |
+| prompt | 同一个人测出两个体质，先查尺子再查人 · 提示词 | — | 867 | [`prompt-08-tizhi-wucha.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/08-tizhi-wucha/outputs/prompt-08-tizhi-wucha.md) |
+| skill | 同一个人测出两个体质，先查尺子再查人 | 同一个人测出两个体质，先查尺子再查人——按「三种误差：同一个人、不同施测者、同一工具 → 重测怎么做：条件比间隔更重要 → 一致性怎么读：三个数各自有盲区 → 判定线附近：给不确定留一个位置【教学设定】」走一遍本章判据 | 759 | [`skill-08-tizhi-wucha.md`](../departments/01-zhongyi/04-zhongyi-tizhi-xue/chapters/08-tizhi-wucha/outputs/skill-08-tizhi-wucha.md) |
 
 ### 中医诊断学
 
@@ -656,8 +656,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 六经与卫气营血：三套坐标，13 个节点，1,767 字 · 提示词 | — | 972 | [`prompt-liujing-weifen.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/outputs/prompt-liujing-weifen.md) |
-| skill | 六经与卫气营血：三套坐标，13 个节点，1,767 字 | 六经与卫气营血：三套坐标，13 个节点，1,767 字——按「采集：先落主坐标，再补副坐标 → 成组判据：提纲项必具，传变方向可判 → 记录字段：三栏坐标，一栏方向 → 动作与边界：逆传与危候」走一遍本章判据 | 857 | [`skill-liujing-weifen.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/outputs/skill-liujing-weifen.md) |
+| prompt | 六经与卫气营血：三套坐标，13 个节点，1,767 字 · 提示词 | — | 1000 | [`prompt-liujing-weifen.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/outputs/prompt-liujing-weifen.md) |
+| skill | 六经与卫气营血：三套坐标，13 个节点，1,767 字 | 六经与卫气营血：三套坐标，13 个节点，1,767 字——按「采集：先落主坐标，再补副坐标 → 成组判据：提纲项必具，传变方向可判 → 记录字段：三栏坐标，一栏方向 → 动作与边界：逆传与危候」走一遍本章判据 | 885 | [`skill-liujing-weifen.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/outputs/skill-liujing-weifen.md) |
 
 #### 第 11 章 · 证候规范化：38 条命名里，只有 18 条真挂上了 ICD-11
 
@@ -1232,8 +1232,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -1519,8 +1519,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -2111,8 +2111,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 范畴史研究的是词在文本中的用法，不是人物年表 · 提示词 | — | 839 | [`prompt-01-fanchou-lun.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/01-fanchou-lun/outputs/prompt-01-fanchou-lun.md) |
-| skill | 范畴史研究的是词在文本中的用法，不是人物年表 | 范畴史研究的是词在文本中的用法，不是人物年表——按「两种写法的材料门槛不同 → 给「范畴」一个能操作的定义 → 范畴在临床上落成一个动作 → 被误用时的表现与可判断的标志」走一遍本章判据 | 731 | [`skill-01-fanchou-lun.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/01-fanchou-lun/outputs/skill-01-fanchou-lun.md) |
+| prompt | 范畴史研究的是词在文本中的用法，不是人物年表 · 提示词 | — | 913 | [`prompt-01-fanchou-lun.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/01-fanchou-lun/outputs/prompt-01-fanchou-lun.md) |
+| skill | 范畴史研究的是词在文本中的用法，不是人物年表 | 范畴史研究的是词在文本中的用法，不是人物年表——按「两种写法的材料门槛不同 → 给「范畴」一个能操作的定义 → 范畴在临床上落成一个动作 → 被误用时的表现与可判断的标志」走一遍本章判据 | 801 | [`skill-01-fanchou-lun.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/01-fanchou-lun/outputs/skill-01-fanchou-lun.md) |
 
 #### 第 2 章 · 气是内容，道是形式，两个本体词不能互换
 
@@ -2120,8 +2120,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 气是内容，道是形式，两个本体词不能互换 · 提示词 | — | 841 | [`prompt-02-qi-dao.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/02-qi-dao/outputs/prompt-02-qi-dao.md) |
-| skill | 气是内容，道是形式，两个本体词不能互换 | 气是内容，道是形式，两个本体词不能互换——按「气的三义：质料、动力、中介 → 道不是另一种气 → 从本体到动作：四个「气」字对应四个动词 → 被误用时的表现与可判断的标志」走一遍本章判据 | 731 | [`skill-02-qi-dao.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/02-qi-dao/outputs/skill-02-qi-dao.md) |
+| prompt | 气是内容，道是形式，两个本体词不能互换 · 提示词 | — | 884 | [`prompt-02-qi-dao.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/02-qi-dao/outputs/prompt-02-qi-dao.md) |
+| skill | 气是内容，道是形式，两个本体词不能互换 | 气是内容，道是形式，两个本体词不能互换——按「气的三义：质料、动力、中介 → 道不是另一种气 → 从本体到动作：四个「气」字对应四个动词 → 被误用时的表现与可判断的标志」走一遍本章判据 | 770 | [`skill-02-qi-dao.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/02-qi-dao/outputs/skill-02-qi-dao.md) |
 
 #### 第 3 章 · 阴阳是一组关系，不是一个可以计数的实体
 
@@ -2129,8 +2129,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 阴阳是一组关系，不是一个可以计数的实体 · 提示词 | — | 829 | [`prompt-03-yinyang.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/03-yinyang/outputs/prompt-03-yinyang.md) |
-| skill | 阴阳是一组关系，不是一个可以计数的实体 | 阴阳是一组关系，不是一个可以计数的实体——按「从日照向背到两分范畴 → 四组关系，四种读法 → 关系每次使用都要重报「相对于什么」 → 被误用时的表现与可判断的标志」走一遍本章判据 | 720 | [`skill-03-yinyang.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/03-yinyang/outputs/skill-03-yinyang.md) |
+| prompt | 阴阳是一组关系，不是一个可以计数的实体 · 提示词 | — | 982 | [`prompt-03-yinyang.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/03-yinyang/outputs/prompt-03-yinyang.md) |
+| skill | 阴阳是一组关系，不是一个可以计数的实体 | 阴阳是一组关系，不是一个可以计数的实体——按「从日照向背到两分范畴 → 四组关系，四种读法 → 关系每次使用都要重报「相对于什么」 → 被误用时的表现与可判断的标志」走一遍本章判据 | 869 | [`skill-03-yinyang.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/03-yinyang/outputs/skill-03-yinyang.md) |
 
 #### 第 4 章 · 五行在临床上用的是生克传变，不是万物归类
 
@@ -2138,8 +2138,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 五行在临床上用的是生克传变，不是万物归类 · 提示词 | — | 908 | [`prompt-04-wuxing.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/04-wuxing/outputs/prompt-04-wuxing.md) |
-| skill | 五行在临床上用的是生克传变，不是万物归类 | 五行在临床上用的是生克传变，不是万物归类——按「两种读法：分类与生成 → 五行是一张有方向的关系网 → 传变落成「先安未受邪之地」 → 被误用时的表现与可判断的标志」走一遍本章判据 | 797 | [`skill-04-wuxing.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/04-wuxing/outputs/skill-04-wuxing.md) |
+| prompt | 五行在临床上用的是生克传变，不是万物归类 · 提示词 | — | 969 | [`prompt-04-wuxing.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/04-wuxing/outputs/prompt-04-wuxing.md) |
+| skill | 五行在临床上用的是生克传变，不是万物归类 | 五行在临床上用的是生克传变，不是万物归类——按「两种读法：分类与生成 → 五行是一张有方向的关系网 → 传变落成「先安未受邪之地」 → 被误用时的表现与可判断的标志」走一遍本章判据 | 854 | [`skill-04-wuxing.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/04-wuxing/outputs/skill-04-wuxing.md) |
 
 #### 第 5 章 · 天人相应是以天地为参数的关系模型，不是养生口号
 
@@ -2147,8 +2147,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 天人相应是以天地为参数的关系模型，不是养生口号 · 提示词 | — | 859 | [`prompt-05-tianren.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/05-tianren/outputs/prompt-05-tianren.md) |
-| skill | 天人相应是以天地为参数的关系模型，不是养生口号 | 天人相应是以天地为参数的关系模型，不是养生口号——按「三个参数：时、地、人 → 参数怎样进入诊断与治法 → 模型的边界：能解释季节，不能解释个体 → 被误用时的表现与可判断的标志」走一遍本章判据 | 746 | [`skill-05-tianren.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/05-tianren/outputs/skill-05-tianren.md) |
+| prompt | 天人相应是以天地为参数的关系模型，不是养生口号 · 提示词 | — | 927 | [`prompt-05-tianren.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/05-tianren/outputs/prompt-05-tianren.md) |
+| skill | 天人相应是以天地为参数的关系模型，不是养生口号 | 天人相应是以天地为参数的关系模型，不是养生口号——按「三个参数：时、地、人 → 参数怎样进入诊断与治法 → 模型的边界：能解释季节，不能解释个体 → 被误用时的表现与可判断的标志」走一遍本章判据 | 810 | [`skill-05-tianren.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/05-tianren/outputs/skill-05-tianren.md) |
 
 #### 第 6 章 · 神既依赖形又能病形，所以治形与治神都是正治
 
@@ -2156,8 +2156,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 神既依赖形又能病形，所以治形与治神都是正治 · 提示词 | — | 855 | [`prompt-06-xingshen.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/06-xingshen/outputs/prompt-06-xingshen.md) |
-| skill | 神既依赖形又能病形，所以治形与治神都是正治 | 神既依赖形又能病形，所以治形与治神都是正治——按「两句话构成一个双向结构 → 形病及神：治形即所以治神 → 神病及形：治神即所以治形 → 两向都留入口：一个可操作的判断」走一遍本章判据 | 745 | [`skill-06-xingshen.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/06-xingshen/outputs/skill-06-xingshen.md) |
+| prompt | 神既依赖形又能病形，所以治形与治神都是正治 · 提示词 | — | 958 | [`prompt-06-xingshen.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/06-xingshen/outputs/prompt-06-xingshen.md) |
+| skill | 神既依赖形又能病形，所以治形与治神都是正治 | 神既依赖形又能病形，所以治形与治神都是正治——按「两句话构成一个双向结构 → 形病及神：治形即所以治神 → 神病及形：治神即所以治形 → 两向都留入口：一个可操作的判断」走一遍本章判据 | 844 | [`skill-06-xingshen.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/06-xingshen/outputs/skill-06-xingshen.md) |
 
 #### 第 7 章 · 辨证的难点是排序：先常变，再顺逆，后标本
 
@@ -2165,8 +2165,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 辨证的难点是排序：先常变，再顺逆，后标本 · 提示词 | — | 850 | [`prompt-07-changbian-quanheng.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/07-changbian-quanheng/outputs/prompt-07-changbian-quanheng.md) |
-| skill | 辨证的难点是排序：先常变，再顺逆，后标本 | 辨证的难点是排序：先常变，再顺逆，后标本——按「常与变：先判断这是不是常 → 逆与顺：方向错了，药越对越坏 → 标与本：先后与缓急 → 三条规则的排序：为什么是这个次序」走一遍本章判据 | 751 | [`skill-07-changbian-quanheng.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/07-changbian-quanheng/outputs/skill-07-changbian-quanheng.md) |
+| prompt | 辨证的难点是排序：先常变，再顺逆，后标本 · 提示词 | — | 856 | [`prompt-07-changbian-quanheng.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/07-changbian-quanheng/outputs/prompt-07-changbian-quanheng.md) |
+| skill | 辨证的难点是排序：先常变，再顺逆，后标本 | 辨证的难点是排序：先常变，再顺逆，后标本——按「常与变：先判断这是不是常 → 逆与顺：方向错了，药越对越坏 → 标与本：先后与缓急 → 三条规则的排序：为什么是这个次序」走一遍本章判据 | 753 | [`skill-07-changbian-quanheng.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/07-changbian-quanheng/outputs/skill-07-changbian-quanheng.md) |
 
 #### 第 8 章 · 范畴结构化的价值在可检索与可对照，不在判定高下
 
@@ -2174,8 +2174,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 范畴结构化的价值在可检索与可对照，不在判定高下 · 提示词 | — | 874 | [`prompt-08-jiegouhua.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/08-jiegouhua/outputs/prompt-08-jiegouhua.md) |
-| skill | 范畴结构化的价值在可检索与可对照，不在判定高下 | 范畴结构化的价值在可检索与可对照，不在判定高下——按「四个层面：本体、关系、方法、心身 → 结构化能做三件事 → 不能做的三件事 → 结构化的误用与可判断的标志」走一遍本章判据 | 763 | [`skill-08-jiegouhua.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/08-jiegouhua/outputs/skill-08-jiegouhua.md) |
+| prompt | 范畴结构化的价值在可检索与可对照，不在判定高下 · 提示词 | — | 926 | [`prompt-08-jiegouhua.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/08-jiegouhua/outputs/prompt-08-jiegouhua.md) |
+| skill | 范畴结构化的价值在可检索与可对照，不在判定高下 | 范畴结构化的价值在可检索与可对照，不在判定高下——按「四个层面：本体、关系、方法、心身 → 结构化能做三件事 → 不能做的三件事 → 结构化的误用与可判断的标志」走一遍本章判据 | 811 | [`skill-08-jiegouhua.md`](../departments/01-zhongyi/16-zhongyi-zhexue-shi/chapters/08-jiegouhua/outputs/skill-08-jiegouhua.md) |
 
 ### 中医急诊学
 
@@ -2203,8 +2203,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -2469,8 +2469,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -2611,8 +2611,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -3223,8 +3223,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 活血化瘀的位置编码在节内，肝经 23 味无一处例外 · 提示词 | — | 1160 | [`prompt-huoxue-huayu.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/07-huoxue-huayu/outputs/prompt-huoxue-huayu.md) |
-| skill | 活血化瘀的位置编码在节内，肝经 23 味无一处例外 | 活血化瘀的位置编码在节内，肝经 23 味无一处例外——按「23 味、4 节：编号编在节内，节序就是强度序 → 肝经 23 味无一处例外：全书最集中的一栏 → 气与味：温 10、辛 11，寒只有 2 味 → 剂量与毒：0.03g 到 30g，四味标毒全在后两节」走一遍本章判据 | 1050 | [`skill-huoxue-huayu.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/07-huoxue-huayu/outputs/skill-huoxue-huayu.md) |
+| prompt | 活血化瘀的位置编码在节内，肝经 23 味无一处例外 · 提示词 | — | 1195 | [`prompt-huoxue-huayu.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/07-huoxue-huayu/outputs/prompt-huoxue-huayu.md) |
+| skill | 活血化瘀的位置编码在节内，肝经 23 味无一处例外 | 活血化瘀的位置编码在节内，肝经 23 味无一处例外——按「23 味、4 节：编号编在节内，节序就是强度序 → 肝经 23 味无一处例外：全书最集中的一栏 → 气与味：温 10、辛 11，寒只有 2 味 → 剂量与毒：0.03g 到 30g，四味标毒全在后两节」走一遍本章判据 | 1085 | [`skill-huoxue-huayu.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/07-huoxue-huayu/outputs/skill-huoxue-huayu.md) |
 
 #### 第 8 章 · 化痰与止咳是两套轴：温寒对半，平性只剩两味
 
@@ -3268,8 +3268,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 性味归经编成 21 维：余弦排得出描述邻近，排不出可以替换 · 提示词 | — | 1232 | [`prompt-xingneng-bianma.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/12-xingneng-bianma/outputs/prompt-xingneng-bianma.md) |
-| skill | 性味归经编成 21 维：余弦排得出描述邻近，排不出可以替换 | 性味归经编成 21 维：余弦排得出描述邻近，排不出可以替换——按「21 维的构造：气 1 维、味 8 维、归经 12 维 → 287 味的真实分布：肝 139 居首，气分九档 → 余弦的四个读法：人参像人参，当归不像白芍 → 21 维里没有的三件事：剂量、炮制、配伍」走一遍本章判据 | 1120 | [`skill-xingneng-bianma.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/12-xingneng-bianma/outputs/skill-xingneng-bianma.md) |
+| prompt | 性味归经编成 21 维：余弦排得出描述邻近，排不出可以替换 · 提示词 | — | 1187 | [`prompt-xingneng-bianma.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/12-xingneng-bianma/outputs/prompt-xingneng-bianma.md) |
+| skill | 性味归经编成 21 维：余弦排得出描述邻近，排不出可以替换 | 性味归经编成 21 维：余弦排得出描述邻近，排不出可以替换——按「21 维的构造：气 1 维、味 8 维、归经 12 维 → 287 味的真实分布：肝 139 居首，气分九档 → 余弦的四个读法：人参像人参，当归不像白芍 → 21 维里没有的三件事：剂量、炮制、配伍」走一遍本章判据 | 1075 | [`skill-xingneng-bianma.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/12-xingneng-bianma/outputs/skill-xingneng-bianma.md) |
 
 #### 第 13 章 · 五道闸算出 3.341 分：四道是常数，只有炮制在动
 
@@ -3277,8 +3277,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 五道闸算出 3.341 分：四道是常数，只有炮制在动 · 提示词 | — | 1220 | [`prompt-caiyao-zhijian.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/prompt-caiyao-zhijian.md) |
-| skill | 五道闸算出 3.341 分：四道是常数，只有炮制在动 | 五道闸算出 3.341 分：四道是常数，只有炮制在动——按「五章 26 节 4,266 字：五道闸都写在「类」上，不写在「味」上 → 五道闸的通过率：0.0%、36.6%、99.3%、99.3%、99.0% → 341 分不是「67% 完成度」：280 味的得分就是「3 加炮制闸」 → 剂量：26 个上界档、0.004g 到 120g，而 76.3% 落在 6–15g」走一遍本章判据 | 1110 | [`skill-caiyao-zhijian.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/skill-caiyao-zhijian.md) |
+| prompt | 五道闸算出 3.341 分：四道是常数，只有炮制在动 · 提示词 | — | 1228 | [`prompt-caiyao-zhijian.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/prompt-caiyao-zhijian.md) |
+| skill | 五道闸算出 3.341 分：四道是常数，只有炮制在动 | 五道闸算出 3.341 分：四道是常数，只有炮制在动——按「五章 26 节 4,266 字：五道闸都写在「类」上，不写在「味」上 → 五道闸的通过率：0.0%、36.6%、99.3%、99.3%、99.0% → 341 分不是「67% 完成度」：280 味的得分就是「3 加炮制闸」 → 剂量：26 个上界档、0.004g 到 120g，而 76.3% 落在 6–15g」走一遍本章判据 | 1118 | [`skill-caiyao-zhijian.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/skill-caiyao-zhijian.md) |
 
 #### 第 14 章 · 12 味毒药的分界不在毒性等级，在给药途径
 
@@ -4199,8 +4199,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 药代动力学先问成分能不能被追到 · 提示词 | — | 1017 | [`prompt-01-adme-gailun.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/01-adme-gailun/outputs/prompt-01-adme-gailun.md) |
-| skill | 药代动力学先问成分能不能被追到 | 药代动力学先问成分能不能被追到——按「ADME 是四个判据，不是四个名词 → 中药的三重特殊性，逼出了两条路线 → 谁有资格当「代表」：药代标记物的五条门槛 → 三代工具箱，换掉的是问题本身」走一遍本章判据 | 914 | [`skill-adme-gailun.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/01-adme-gailun/outputs/skill-adme-gailun.md) |
+| prompt | 药代动力学先问成分能不能被追到 · 提示词 | — | 989 | [`prompt-01-adme-gailun.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/01-adme-gailun/outputs/prompt-01-adme-gailun.md) |
+| skill | 药代动力学先问成分能不能被追到 | 药代动力学先问成分能不能被追到——按「ADME 是四个判据，不是四个名词 → 中药的三重特殊性，逼出了两条路线 → 谁有资格当「代表」：药代标记物的五条门槛 → 三代工具箱，换掉的是问题本身」走一遍本章判据 | 886 | [`skill-adme-gailun.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/01-adme-gailun/outputs/skill-adme-gailun.md) |
 
 #### 第 2 章 · 生物利用度是剂型与工艺的最终判决
 
@@ -4208,8 +4208,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 生物利用度是剂型与工艺的最终判决 · 提示词 | — | 934 | [`prompt-02-tinei-guocheng.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/02-tinei-guocheng/outputs/prompt-02-tinei-guocheng.md) |
-| skill | 生物利用度是剂型与工艺的最终判决 | 生物利用度是剂型与工艺的最终判决——按「三段乘积：把「进没进去」拆开算 → 绝对与相对：比值两边的三个坑 → 溶出与暴露：谁决定谁 → 中药特有的三个失真源」走一遍本章判据 | 833 | [`skill-tinei-guocheng.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/02-tinei-guocheng/outputs/skill-tinei-guocheng.md) |
+| prompt | 生物利用度是剂型与工艺的最终判决 · 提示词 | — | 913 | [`prompt-02-tinei-guocheng.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/02-tinei-guocheng/outputs/prompt-02-tinei-guocheng.md) |
+| skill | 生物利用度是剂型与工艺的最终判决 | 生物利用度是剂型与工艺的最终判决——按「三段乘积：把「进没进去」拆开算 → 绝对与相对：比值两边的三个坑 → 溶出与暴露：谁决定谁 → 中药特有的三个失真源」走一遍本章判据 | 812 | [`skill-tinei-guocheng.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/02-tinei-guocheng/outputs/skill-tinei-guocheng.md) |
 
 #### 第 3 章 · 参数不是数据，是可比较性的契约
 
@@ -4226,8 +4226,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 进了血的成分是被转运体挑过的 · 提示词 | — | 983 | [`prompt-04-chengfen-zhuanyun.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/04-chengfen-zhuanyun/outputs/prompt-04-chengfen-zhuanyun.md) |
-| skill | 进了血的成分是被转运体挑过的 | 进了血的成分是被转运体挑过的——按「跨过肠上皮的四条路 → Caco-2 与表观渗透系数：读数怎么判 → 转运体：两个家族，一进一出 → 肠菌是第二道闸」走一遍本章判据 | 887 | [`skill-chengfen-zhuanyun.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/04-chengfen-zhuanyun/outputs/skill-chengfen-zhuanyun.md) |
+| prompt | 进了血的成分是被转运体挑过的 · 提示词 | — | 1026 | [`prompt-04-chengfen-zhuanyun.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/04-chengfen-zhuanyun/outputs/prompt-04-chengfen-zhuanyun.md) |
+| skill | 进了血的成分是被转运体挑过的 | 进了血的成分是被转运体挑过的——按「跨过肠上皮的四条路 → Caco-2 与表观渗透系数：读数怎么判 → 转运体：两个家族，一进一出 → 肠菌是第二道闸」走一遍本章判据 | 930 | [`skill-chengfen-zhuanyun.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/04-chengfen-zhuanyun/outputs/skill-chengfen-zhuanyun.md) |
 
 #### 第 5 章 · 代谢不是减活，是把外来物改成能排出去的形状
 
@@ -4235,8 +4235,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 代谢不是减活，是把外来物改成能排出去的形状 · 提示词 | — | 1142 | [`prompt-05-daixie-daixiewu.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/05-daixie-daixiewu/outputs/prompt-05-daixie-daixiewu.md) |
-| skill | 代谢不是减活，是把外来物改成能排出去的形状 | 代谢不是减活，是把外来物改成能排出去的形状——按「相 I 与相 II：先装一个「把手」，再让它溶于水 → 肠道是第一道代谢器官，不只是吸收器官 → 谁在代谢：酶的底物谱与中药成分的三重身份 → 代谢物算不算有效成分：三种情形，三种写法」走一遍本章判据 | 1037 | [`skill-daixie-daixiewu.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/05-daixie-daixiewu/outputs/skill-daixie-daixiewu.md) |
+| prompt | 代谢不是减活，是把外来物改成能排出去的形状 · 提示词 | — | 1168 | [`prompt-05-daixie-daixiewu.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/05-daixie-daixiewu/outputs/prompt-05-daixie-daixiewu.md) |
+| skill | 代谢不是减活，是把外来物改成能排出去的形状 | 代谢不是减活，是把外来物改成能排出去的形状——按「相 I 与相 II：先装一个「把手」，再让它溶于水 → 肠道是第一道代谢器官，不只是吸收器官 → 谁在代谢：酶的底物谱与中药成分的三重身份 → 代谢物算不算有效成分：三种情形，三种写法」走一遍本章判据 | 1063 | [`skill-daixie-daixiewu.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/05-daixie-daixiewu/outputs/skill-daixie-daixiewu.md) |
 
 #### 第 6 章 · 相互作用的证据差一级，结论就差一个量级
 
@@ -4244,8 +4244,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 相互作用的证据差一级，结论就差一个量级 · 提示词 | — | 1107 | [`prompt-06-xianghu-zuoyong.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/06-xianghu-zuoyong/outputs/prompt-06-xianghu-zuoyong.md) |
-| skill | 相互作用的证据差一级，结论就差一个量级 | 相互作用的证据差一级，结论就差一个量级——按「四条机制，四套判据 → 抑制与诱导：方向相反，时间尺度差一个量级 → 证据的四级台阶：从试管到人 → 把「十八反」「十九畏」放回它自己的语言里」走一遍本章判据 | 1004 | [`skill-xianghu-zuoyong.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/06-xianghu-zuoyong/outputs/skill-xianghu-zuoyong.md) |
+| prompt | 相互作用的证据差一级，结论就差一个量级 · 提示词 | — | 1099 | [`prompt-06-xianghu-zuoyong.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/06-xianghu-zuoyong/outputs/prompt-06-xianghu-zuoyong.md) |
+| skill | 相互作用的证据差一级，结论就差一个量级 | 相互作用的证据差一级，结论就差一个量级——按「四条机制，四套判据 → 抑制与诱导：方向相反，时间尺度差一个量级 → 证据的四级台阶：从试管到人 → 把「十八反」「十九畏」放回它自己的语言里」走一遍本章判据 | 996 | [`skill-xianghu-zuoyong.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/06-xianghu-zuoyong/outputs/skill-xianghu-zuoyong.md) |
 
 #### 第 7 章 · 复方的暴露是一条谱，不是一个点
 
@@ -4253,8 +4253,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 复方的暴露是一条谱，不是一个点 · 提示词 | — | 992 | [`prompt-07-fufang-tedian.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/07-fufang-tedian/outputs/prompt-07-fufang-tedian.md) |
-| skill | 复方的暴露是一条谱，不是一个点 | 复方的暴露是一条谱，不是一个点——按「复方给药的三道难题 → 选标志物：三个层次，三种诚实 → 暴露谱：把「一个点」摊成一张图 → 配伍改写暴露的四条路径」走一遍本章判据 | 891 | [`skill-fufang-tedian.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/07-fufang-tedian/outputs/skill-fufang-tedian.md) |
+| prompt | 复方的暴露是一条谱，不是一个点 · 提示词 | — | 964 | [`prompt-07-fufang-tedian.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/07-fufang-tedian/outputs/prompt-07-fufang-tedian.md) |
+| skill | 复方的暴露是一条谱，不是一个点 | 复方的暴露是一条谱，不是一个点——按「复方给药的三道难题 → 选标志物：三个层次，三种诚实 → 暴露谱：把「一个点」摊成一张图 → 配伍改写暴露的四条路径」走一遍本章判据 | 863 | [`skill-fufang-tedian.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/07-fufang-tedian/outputs/skill-fufang-tedian.md) |
 
 #### 第 8 章 · 方法学的门槛不在仪器，在于别人能不能重做一遍
 
@@ -4262,8 +4262,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 方法学的门槛不在仪器，在于别人能不能重做一遍 · 提示词 | — | 1046 | [`prompt-08-fangfaxue-guifan.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/08-fangfaxue-guifan/outputs/prompt-08-fangfaxue-guifan.md) |
-| skill | 方法学的门槛不在仪器，在于别人能不能重做一遍 | 方法学的门槛不在仪器，在于别人能不能重做一遍——按「一项药代研究必须回答的四个问题 → 生物样品分析的七项验证参数 → 采样设计与模型选择：两件常被混为一谈的事 → 报告的最小信息集」走一遍本章判据 | 941 | [`skill-fangfaxue-guifan.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/08-fangfaxue-guifan/outputs/skill-fangfaxue-guifan.md) |
+| prompt | 方法学的门槛不在仪器，在于别人能不能重做一遍 · 提示词 | — | 1016 | [`prompt-08-fangfaxue-guifan.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/08-fangfaxue-guifan/outputs/prompt-08-fangfaxue-guifan.md) |
+| skill | 方法学的门槛不在仪器，在于别人能不能重做一遍 | 方法学的门槛不在仪器，在于别人能不能重做一遍——按「一项药代研究必须回答的四个问题 → 生物样品分析的七项验证参数 → 采样设计与模型选择：两件常被混为一谈的事 → 报告的最小信息集」走一遍本章判据 | 911 | [`skill-fangfaxue-guifan.md`](../departments/02-zhongyao/11-zhongyao-yaodai-donglixue/chapters/08-fangfaxue-guifan/outputs/skill-fangfaxue-guifan.md) |
 
 ### 道地药材与产地加工
 
@@ -4284,8 +4284,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 产区不是地图上的一个点，而是三条地带性叠加出来的一条带 · 提示词 | — | 819 | [`prompt-02-quhua-fenbu.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/02-quhua-fenbu/outputs/prompt-02-quhua-fenbu.md) |
-| skill | 产区不是地图上的一个点，而是三条地带性叠加出来的一条带 | 产区不是地图上的一个点，而是三条地带性叠加出来的一条带——按「先有调查表，才有区划图 → 三条地带性：纬度、经度、垂直 → 七大产区是被自然与历史一起切出来的 → 访问调查：数字之外的那一半」走一遍本章判据 | 711 | [`skill-quhua-fenbu.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/02-quhua-fenbu/outputs/skill-quhua-fenbu.md) |
+| prompt | 产区不是地图上的一个点，而是三条地带性叠加出来的一条带 · 提示词 | — | 848 | [`prompt-02-quhua-fenbu.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/02-quhua-fenbu/outputs/prompt-02-quhua-fenbu.md) |
+| skill | 产区不是地图上的一个点，而是三条地带性叠加出来的一条带 | 产区不是地图上的一个点，而是三条地带性叠加出来的一条带——按「先有调查表，才有区划图 → 三条地带性：纬度、经度、垂直 → 七大产区是被自然与历史一起切出来的 → 访问调查：数字之外的那一半」走一遍本章判据 | 740 | [`skill-quhua-fenbu.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/02-quhua-fenbu/outputs/skill-quhua-fenbu.md) |
 
 #### 第 3 章 · 品质差异一半写在地里，一半写在采收与加工那几天
 
@@ -4293,8 +4293,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 品质差异一半写在地里，一半写在采收与加工那几天 · 提示词 | — | 694 | [`prompt-03-shengtai-pinzhi.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/03-shengtai-pinzhi/outputs/prompt-03-shengtai-pinzhi.md) |
-| skill | 品质差异一半写在地里，一半写在采收与加工那几天 | 品质差异一半写在地里，一半写在采收与加工那几天——按「生态因子清单：六类，不是四类 → 品质的四个来源：两先天，两后天 → 证明差异是真的：提取、分离、检定三步 → 把「道地」翻译成指标时的四个陷阱」走一遍本章判据 | 594 | [`skill-shengtai-pinzhi.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/03-shengtai-pinzhi/outputs/skill-shengtai-pinzhi.md) |
+| prompt | 品质差异一半写在地里，一半写在采收与加工那几天 · 提示词 | — | 708 | [`prompt-03-shengtai-pinzhi.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/03-shengtai-pinzhi/outputs/prompt-03-shengtai-pinzhi.md) |
+| skill | 品质差异一半写在地里，一半写在采收与加工那几天 | 品质差异一半写在地里，一半写在采收与加工那几天——按「生态因子清单：六类，不是四类 → 品质的四个来源：两先天，两后天 → 证明差异是真的：提取、分离、检定三步 → 把「道地」翻译成指标时的四个陷阱」走一遍本章判据 | 608 | [`skill-shengtai-pinzhi.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/03-shengtai-pinzhi/outputs/skill-shengtai-pinzhi.md) |
 
 #### 第 4 章 · 基原错了，后面所有鉴定都只是在给错的东西作证
 
@@ -4311,8 +4311,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 栽培把「找到好药」换成了「每年都做出好药」 · 提示词 | — | 1082 | [`prompt-05-zaipei-caishou.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/05-zaipei-caishou/outputs/prompt-05-zaipei-caishou.md) |
-| skill | 栽培把「找到好药」换成了「每年都做出好药」 | 栽培把「找到好药」换成了「每年都做出好药」——按「栽培把采集变成了三个可控变量 → 采收期：以成分定时间，不以大小定时间 → 三条路：野生抚育、人工繁育、家种 → GAP：规范能管住什么，管不住什么」走一遍本章判据 | 974 | [`skill-zaipei-caishou.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/05-zaipei-caishou/outputs/skill-zaipei-caishou.md) |
+| prompt | 栽培把「找到好药」换成了「每年都做出好药」 · 提示词 | — | 1109 | [`prompt-05-zaipei-caishou.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/05-zaipei-caishou/outputs/prompt-05-zaipei-caishou.md) |
+| skill | 栽培把「找到好药」换成了「每年都做出好药」 | 栽培把「找到好药」换成了「每年都做出好药」——按「栽培把采集变成了三个可控变量 → 采收期：以成分定时间，不以大小定时间 → 三条路：野生抚育、人工繁育、家种 → GAP：规范能管住什么，管不住什么」走一遍本章判据 | 1001 | [`skill-zaipei-caishou.md`](../departments/02-zhongyao/12-daodi-yaocai/chapters/05-zaipei-caishou/outputs/skill-zaipei-caishou.md) |
 
 #### 第 6 章 · 产地加工是把「植物」定成「药材」的那道工序
 
@@ -4456,8 +4456,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 君臣佐使分的是责任，不是药味的等级 · 提示词 | — | 928 | [`prompt-02-junchenzuoshi.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/02-junchenzuoshi/outputs/prompt-02-junchenzuoshi.md) |
-| skill | 君臣佐使分的是责任，不是药味的等级 | 君臣佐使分的是责任，不是药味的等级——按「位次是责任分工，不是等级与价格 → 四问定君：从目标推到药味 → 剂量是位次的证据，也是位次的约束 → 清单是组方的最后一道闸，不是第一道」走一遍本章判据 | 825 | [`skill-junchenzuoshi.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/02-junchenzuoshi/outputs/skill-junchenzuoshi.md) |
+| prompt | 君臣佐使分的是责任，不是药味的等级 · 提示词 | — | 960 | [`prompt-02-junchenzuoshi.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/02-junchenzuoshi/outputs/prompt-02-junchenzuoshi.md) |
+| skill | 君臣佐使分的是责任，不是药味的等级 | 君臣佐使分的是责任，不是药味的等级——按「位次是责任分工，不是等级与价格 → 四问定君：从目标推到药味 → 剂量是位次的证据，也是位次的约束 → 清单是组方的最后一道闸，不是第一道」走一遍本章判据 | 857 | [`skill-junchenzuoshi.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/02-junchenzuoshi/outputs/skill-junchenzuoshi.md) |
 
 #### 第 3 章 · 十八反十九畏是两张不同性质的清单，不能合并背诵
 
@@ -4465,8 +4465,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 十八反十九畏是两张不同性质的清单，不能合并背诵 · 提示词 | — | 926 | [`prompt-03-shihba-fan.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/03-shihba-fan/outputs/prompt-03-shihba-fan.md) |
-| skill | 十八反十九畏是两张不同性质的清单，不能合并背诵 | 十八反十九畏是两张不同性质的清单，不能合并背诵——按「两张清单的分野：反是增毒，畏是不敢同用 → 名数与实计：先数一遍，再背 → 逐组对：处置档位的差异 → 三张单味药卡：以药为锚记账」走一遍本章判据 | 814 | [`skill-shihba-fan.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/03-shihba-fan/outputs/skill-shihba-fan.md) |
+| prompt | 十八反十九畏是两张不同性质的清单，不能合并背诵 · 提示词 | — | 915 | [`prompt-03-shihba-fan.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/03-shihba-fan/outputs/prompt-03-shihba-fan.md) |
+| skill | 十八反十九畏是两张不同性质的清单，不能合并背诵 | 十八反十九畏是两张不同性质的清单，不能合并背诵——按「两张清单的分野：反是增毒，畏是不敢同用 → 名数与实计：先数一遍，再背 → 逐组对：处置档位的差异 → 三张单味药卡：以药为锚记账」走一遍本章判据 | 803 | [`skill-shihba-fan.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/03-shihba-fan/outputs/skill-shihba-fan.md) |
 
 #### 第 4 章 · 妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立
 
@@ -4474,8 +4474,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立 · 提示词 | — | 1076 | [`prompt-04-renshen-jinji.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/04-renshen-jinji/outputs/prompt-04-renshen-jinji.md) |
-| skill | 妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立 | 妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立——按「「有故无殒」：两条同时成立才算数 → 禁用四类：按伤胎的缘由分，不按药名背 → 慎用五类，与半夏这一处争议 → 哺乳期与忌口：把「暴露」算进判据」走一遍本章判据 | 962 | [`skill-renshen-jinji.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/04-renshen-jinji/outputs/skill-renshen-jinji.md) |
+| prompt | 妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立 · 提示词 | — | 1087 | [`prompt-04-renshen-jinji.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/04-renshen-jinji/outputs/prompt-04-renshen-jinji.md) |
+| skill | 妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立 | 妊娠禁忌的判据不是药名，是「有故」与「无损」两条同时成立——按「「有故无殒」：两条同时成立才算数 → 禁用四类：按伤胎的缘由分，不按药名背 → 慎用五类，与半夏这一处争议 → 哺乳期与忌口：把「暴露」算进判据」走一遍本章判据 | 973 | [`skill-renshen-jinji.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/04-renshen-jinji/outputs/skill-renshen-jinji.md) |
 
 #### 第 5 章 · 证候禁忌的错法只有一种：把药性当成了药理作用
 
@@ -4483,8 +4483,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 证候禁忌的错法只有一种：把药性当成了药理作用 · 提示词 | — | 933 | [`prompt-05-zhenghou-jinji.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/05-zhenghou-jinji/outputs/prompt-05-zhenghou-jinji.md) |
-| skill | 证候禁忌的错法只有一种：把药性当成了药理作用 | 证候禁忌的错法只有一种：把药性当成了药理作用——按「判据是「药性—证性」对撞，不是「病名—药名」配对 → 四组对撞：看见什么，才算对上了 → 功效越正面，越容易被当成保健品 → 病位、出血与特殊人群：三条交叉项」走一遍本章判据 | 826 | [`skill-zhenghou-jinji.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/05-zhenghou-jinji/outputs/skill-zhenghou-jinji.md) |
+| prompt | 证候禁忌的错法只有一种：把药性当成了药理作用 · 提示词 | — | 981 | [`prompt-05-zhenghou-jinji.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/05-zhenghou-jinji/outputs/prompt-05-zhenghou-jinji.md) |
+| skill | 证候禁忌的错法只有一种：把药性当成了药理作用 | 证候禁忌的错法只有一种：把药性当成了药理作用——按「判据是「药性—证性」对撞，不是「病名—药名」配对 → 四组对撞：看见什么，才算对上了 → 功效越正面，越容易被当成保健品 → 病位、出血与特殊人群：三条交叉项」走一遍本章判据 | 874 | [`skill-zhenghou-jinji.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/05-zhenghou-jinji/outputs/skill-zhenghou-jinji.md) |
 
 #### 第 6 章 · 中西药联用的风险多半不在成分，而在同一套代谢通道
 
@@ -4492,8 +4492,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中西药联用的风险多半不在成分，而在同一套代谢通道 · 提示词 | — | 947 | [`prompt-06-zhongxi-lianyong.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/06-zhongxi-lianyong/outputs/prompt-06-zhongxi-lianyong.md) |
-| skill | 中西药联用的风险多半不在成分，而在同一套代谢通道 | 中西药联用的风险多半不在成分，而在同一套代谢通道——按「换语言：七情只管中药之间 → 四层通道逐层对 → 为什么「成分相克」的传说多半靠不住 → 处置：不选边，只排时序与加监测」走一遍本章判据 | 840 | [`skill-zhongxi-lianyong.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/06-zhongxi-lianyong/outputs/skill-zhongxi-lianyong.md) |
+| prompt | 中西药联用的风险多半不在成分，而在同一套代谢通道 · 提示词 | — | 941 | [`prompt-06-zhongxi-lianyong.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/06-zhongxi-lianyong/outputs/prompt-06-zhongxi-lianyong.md) |
+| skill | 中西药联用的风险多半不在成分，而在同一套代谢通道 | 中西药联用的风险多半不在成分，而在同一套代谢通道——按「换语言：七情只管中药之间 → 四层通道逐层对 → 为什么「成分相克」的传说多半靠不住 → 处置：不选边，只排时序与加监测」走一遍本章判据 | 834 | [`skill-zhongxi-lianyong.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/06-zhongxi-lianyong/outputs/skill-zhongxi-lianyong.md) |
 
 #### 第 7 章 · 毒性药的配伍先算一笔账：减毒抵不抵得过增毒
 
@@ -4501,8 +4501,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 毒性药的配伍先算一笔账：减毒抵不抵得过增毒 · 提示词 | — | 1076 | [`prompt-07-duyao-peiwu.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/07-duyao-peiwu/outputs/prompt-07-duyao-peiwu.md) |
-| skill | 毒性药的配伍先算一笔账：减毒抵不抵得过增毒 | 毒性药的配伍先算一笔账：减毒抵不抵得过增毒——按「先把「毒」分成两个意思 → 减毒三条路径与它们的边界 → 算账：配伍减毒的三种结局 → 清单与红线：反、畏、妊娠、剂量」走一遍本章判据 | 967 | [`skill-duyao-peiwu.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/07-duyao-peiwu/outputs/skill-duyao-peiwu.md) |
+| prompt | 毒性药的配伍先算一笔账：减毒抵不抵得过增毒 · 提示词 | — | 1066 | [`prompt-07-duyao-peiwu.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/07-duyao-peiwu/outputs/prompt-07-duyao-peiwu.md) |
+| skill | 毒性药的配伍先算一笔账：减毒抵不抵得过增毒 | 毒性药的配伍先算一笔账：减毒抵不抵得过增毒——按「先把「毒」分成两个意思 → 减毒三条路径与它们的边界 → 算账：配伍减毒的三种结局 → 清单与红线：反、畏、妊娠、剂量」走一遍本章判据 | 957 | [`skill-duyao-peiwu.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/07-duyao-peiwu/outputs/skill-duyao-peiwu.md) |
 
 #### 第 8 章 · 配伍证据的强弱由设计决定，不由成分数量决定
 
@@ -4510,8 +4510,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 配伍证据的强弱由设计决定，不由成分数量决定 · 提示词 | — | 925 | [`prompt-08-fangfa-pingjia.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/08-fangfa-pingjia/outputs/prompt-08-fangfa-pingjia.md) |
-| skill | 配伍证据的强弱由设计决定，不由成分数量决定 | 配伍证据的强弱由设计决定，不由成分数量决定——按「证据链三段：物质、效应、临床 → 含量测定：指标怎么选，局限在哪 → 方法学验证：把「测得出」变成「测得准」 → 生物活性测定：补化学之短，代价是精密度」走一遍本章判据 | 819 | [`skill-fangfa-pingjia.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/08-fangfa-pingjia/outputs/skill-fangfa-pingjia.md) |
+| prompt | 配伍证据的强弱由设计决定，不由成分数量决定 · 提示词 | — | 981 | [`prompt-08-fangfa-pingjia.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/08-fangfa-pingjia/outputs/prompt-08-fangfa-pingjia.md) |
+| skill | 配伍证据的强弱由设计决定，不由成分数量决定 | 配伍证据的强弱由设计决定，不由成分数量决定——按「证据链三段：物质、效应、临床 → 含量测定：指标怎么选，局限在哪 → 方法学验证：把「测得出」变成「测得准」 → 生物活性测定：补化学之短，代价是精密度」走一遍本章判据 | 875 | [`skill-fangfa-pingjia.md`](../departments/02-zhongyao/14-peiwu-yu-jinji/chapters/08-fangfa-pingjia/outputs/skill-fangfa-pingjia.md) |
 
 ### 中药新药研发
 
@@ -4523,8 +4523,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 研发失败多数不是做不出药，而是证不出可复现 · 提示词 | — | 935 | [`prompt-01-lujing-zhiku.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/01-lujing-zhiku/outputs/prompt-01-lujing-zhiku.md) |
-| skill | 研发失败多数不是做不出药，而是证不出可复现 | 研发失败多数不是做不出药，而是证不出可复现——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 828 | [`skill-lujing-zhiku.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/01-lujing-zhiku/outputs/skill-lujing-zhiku.md) |
+| prompt | 研发失败多数不是做不出药，而是证不出可复现 · 提示词 | — | 1033 | [`prompt-01-lujing-zhiku.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/01-lujing-zhiku/outputs/prompt-01-lujing-zhiku.md) |
+| skill | 研发失败多数不是做不出药，而是证不出可复现 | 研发失败多数不是做不出药，而是证不出可复现——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 922 | [`skill-lujing-zhiku.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/01-lujing-zhiku/outputs/skill-lujing-zhiku.md) |
 
 #### 第 2 章 · 源头记录写不到地块，批间一致性就只是这三批的运气
 
@@ -4532,8 +4532,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 源头记录写不到地块，批间一致性就只是这三批的运气 · 提示词 | — | 986 | [`prompt-02-gacp-yaocai.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/02-gacp-yaocai/outputs/prompt-02-gacp-yaocai.md) |
-| skill | 源头记录写不到地块，批间一致性就只是这三批的运气 | 源头记录写不到地块，批间一致性就只是这三批的运气——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 875 | [`skill-gacp-yaocai.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/02-gacp-yaocai/outputs/skill-gacp-yaocai.md) |
+| prompt | 源头记录写不到地块，批间一致性就只是这三批的运气 · 提示词 | — | 1078 | [`prompt-02-gacp-yaocai.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/02-gacp-yaocai/outputs/prompt-02-gacp-yaocai.md) |
+| skill | 源头记录写不到地块，批间一致性就只是这三批的运气 | 源头记录写不到地块，批间一致性就只是这三批的运气——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 963 | [`skill-gacp-yaocai.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/02-gacp-yaocai/outputs/skill-gacp-yaocai.md) |
 
 #### 第 3 章 · GMP 的水平不看厂房，看换一个班组能否做出等价的批
 
@@ -4541,8 +4541,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | GMP 的水平不看厂房，看换一个班组能否做出等价的批 · 提示词 | — | 991 | [`prompt-03-gmp-shengchan.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/03-gmp-shengchan/outputs/prompt-03-gmp-shengchan.md) |
-| skill | GMP 的水平不看厂房，看换一个班组能否做出等价的批 | GMP 的水平不看厂房，看换一个班组能否做出等价的批——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 881 | [`skill-gmp-shengchan.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/03-gmp-shengchan/outputs/skill-gmp-shengchan.md) |
+| prompt | GMP 的水平不看厂房，看换一个班组能否做出等价的批 · 提示词 | — | 1117 | [`prompt-03-gmp-shengchan.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/03-gmp-shengchan/outputs/prompt-03-gmp-shengchan.md) |
+| skill | GMP 的水平不看厂房，看换一个班组能否做出等价的批 | GMP 的水平不看厂房，看换一个班组能否做出等价的批——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 1003 | [`skill-gmp-shengchan.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/03-gmp-shengchan/outputs/skill-gmp-shengchan.md) |
 
 #### 第 4 章 · 标准成熟的标志是别人拿它去检别的批次，结论和你一致
 
@@ -4550,8 +4550,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 标准成熟的标志是别人拿它去检别的批次，结论和你一致 · 提示词 | — | 1011 | [`prompt-04-zhiliang-biaozhiwu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/04-zhiliang-biaozhiwu/outputs/prompt-04-zhiliang-biaozhiwu.md) |
-| skill | 标准成熟的标志是别人拿它去检别的批次，结论和你一致 | 标准成熟的标志是别人拿它去检别的批次，结论和你一致——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 906 | [`skill-zhiliang-biaozhiwu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/04-zhiliang-biaozhiwu/outputs/skill-zhiliang-biaozhiwu.md) |
+| prompt | 标准成熟的标志是别人拿它去检别的批次，结论和你一致 · 提示词 | — | 1065 | [`prompt-04-zhiliang-biaozhiwu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/04-zhiliang-biaozhiwu/outputs/prompt-04-zhiliang-biaozhiwu.md) |
+| skill | 标准成熟的标志是别人拿它去检别的批次，结论和你一致 | 标准成熟的标志是别人拿它去检别的批次，结论和你一致——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 956 | [`skill-zhiliang-biaozhiwu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/04-zhiliang-biaozhiwu/outputs/skill-zhiliang-biaozhiwu.md) |
 
 #### 第 5 章 · 污染物的控制成本是反的：源头拦最便宜，成品检最贵
 
@@ -4559,8 +4559,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 污染物的控制成本是反的：源头拦最便宜，成品检最贵 · 提示词 | — | 1005 | [`prompt-05-wuranwu-canyu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/05-wuranwu-canyu/outputs/prompt-05-wuranwu-canyu.md) |
-| skill | 污染物的控制成本是反的：源头拦最便宜，成品检最贵 | 污染物的控制成本是反的：源头拦最便宜，成品检最贵——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 896 | [`skill-wuranwu-canyu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/05-wuranwu-canyu/outputs/skill-wuranwu-canyu.md) |
+| prompt | 污染物的控制成本是反的：源头拦最便宜，成品检最贵 · 提示词 | — | 1054 | [`prompt-05-wuranwu-canyu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/05-wuranwu-canyu/outputs/prompt-05-wuranwu-canyu.md) |
+| skill | 污染物的控制成本是反的：源头拦最便宜，成品检最贵 | 污染物的控制成本是反的：源头拦最便宜，成品检最贵——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 941 | [`skill-wuranwu-canyu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/05-wuranwu-canyu/outputs/skill-wuranwu-canyu.md) |
 
 #### 第 6 章 · 监测的价值不在发现报告，在把信号闭成环
 
@@ -4568,8 +4568,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 监测的价值不在发现报告，在把信号闭成环 · 提示词 | — | 957 | [`prompt-06-shangshi-jiankong.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/06-shangshi-jiankong/outputs/prompt-06-shangshi-jiankong.md) |
-| skill | 监测的价值不在发现报告，在把信号闭成环 | 监测的价值不在发现报告，在把信号闭成环——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 857 | [`skill-shangshi-jiankong.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/06-shangshi-jiankong/outputs/skill-shangshi-jiankong.md) |
+| prompt | 监测的价值不在发现报告，在把信号闭成环 · 提示词 | — | 977 | [`prompt-06-shangshi-jiankong.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/06-shangshi-jiankong/outputs/prompt-06-shangshi-jiankong.md) |
+| skill | 监测的价值不在发现报告，在把信号闭成环 | 监测的价值不在发现报告，在把信号闭成环——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 873 | [`skill-shangshi-jiankong.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/06-shangshi-jiankong/outputs/skill-shangshi-jiankong.md) |
 
 #### 第 7 章 · 资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步
 
@@ -4577,8 +4577,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步 · 提示词 | — | 1017 | [`prompt-07-zhuce-ziliao.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/07-zhuce-ziliao/outputs/prompt-07-zhuce-ziliao.md) |
-| skill | 资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步 | 资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 904 | [`skill-zhuce-ziliao.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/07-zhuce-ziliao/outputs/skill-zhuce-ziliao.md) |
+| prompt | 资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步 · 提示词 | — | 1095 | [`prompt-07-zhuce-ziliao.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/07-zhuce-ziliao/outputs/prompt-07-zhuce-ziliao.md) |
+| skill | 资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步 | 资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步——按「学习目标 → 正文 → 考核与自检 → 运行与验证」走一遍本章判据 | 978 | [`skill-zhuce-ziliao.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/07-zhuce-ziliao/outputs/skill-zhuce-ziliao.md) |
 
 #### 第 8 章 · 移交完成的标志不是签收，是别人独立做出一批合格产品
 
@@ -4586,8 +4586,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 移交完成的标志不是签收，是别人独立做出一批合格产品 · 提示词 | — | 1068 | [`prompt-08-chanye-jiaofu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/08-chanye-jiaofu/outputs/prompt-08-chanye-jiaofu.md) |
-| skill | 移交完成的标志不是签收，是别人独立做出一批合格产品 | 移交完成的标志不是签收，是别人独立做出一批合格产品——按「移交要交出四样东西，少一样就不算交 → 产业化要过三道坎：放大、供应、成本 → 卡点清单：让没参与的人做一次，记下他卡在哪 → 分层披露与单点依赖：能交出去，又不至于失控」走一遍本章判据 | 958 | [`skill-chanye-jiaofu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/08-chanye-jiaofu/outputs/skill-chanye-jiaofu.md) |
+| prompt | 移交完成的标志不是签收，是别人独立做出一批合格产品 · 提示词 | — | 1081 | [`prompt-08-chanye-jiaofu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/08-chanye-jiaofu/outputs/prompt-08-chanye-jiaofu.md) |
+| skill | 移交完成的标志不是签收，是别人独立做出一批合格产品 | 移交完成的标志不是签收，是别人独立做出一批合格产品——按「移交要交出四样东西，少一样就不算交 → 产业化要过三道坎：放大、供应、成本 → 卡点清单：让没参与的人做一次，记下他卡在哪 → 分层披露与单点依赖：能交出去，又不至于失控」走一遍本章判据 | 967 | [`skill-chanye-jiaofu.md`](../departments/02-zhongyao/15-zhongyao-xinyao-yanfa/chapters/08-chanye-jiaofu/outputs/skill-chanye-jiaofu.md) |
 
 ### 临床中药学
 
@@ -4615,8 +4615,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -5352,8 +5352,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 毒性不是标签，是三个剂量与一条曲线共同决定的区间 · 提示词 | — | 1157 | [`prompt-01-du-xing-gainian.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/01-du-xing-gainian/outputs/prompt-01-du-xing-gainian.md) |
-| skill | 毒性不是标签，是三个剂量与一条曲线共同决定的区间 | 毒性不是标签，是三个剂量与一条曲线共同决定的区间——按「三个「剂量」：你写下的那个数，离靶分子还隔着两道门 → 两条量效曲线：一条读个体，一条读群体 → 两套分级：中药三档与毒理学五级，各管各的事 → 安全窗：古人给的是比例，今人给的是端点」走一遍本章判据 | 1051 | [`skill-01-du-xing-gainian.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/01-du-xing-gainian/outputs/skill-01-du-xing-gainian.md) |
+| prompt | 毒性不是标签，是三个剂量与一条曲线共同决定的区间 · 提示词 | — | 1178 | [`prompt-01-du-xing-gainian.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/01-du-xing-gainian/outputs/prompt-01-du-xing-gainian.md) |
+| skill | 毒性不是标签，是三个剂量与一条曲线共同决定的区间 | 毒性不是标签，是三个剂量与一条曲线共同决定的区间——按「三个「剂量」：你写下的那个数，离靶分子还隔着两道门 → 两条量效曲线：一条读个体，一条读群体 → 两套分级：中药三档与毒理学五级，各管各的事 → 安全窗：古人给的是比例，今人给的是端点」走一遍本章判据 | 1068 | [`skill-01-du-xing-gainian.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/01-du-xing-gainian/outputs/skill-01-du-xing-gainian.md) |
 
 #### 第 2 章 · 决定毒性的是代谢产物与靶分子的反应，不是药材的名字
 
@@ -5361,8 +5361,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 决定毒性的是代谢产物与靶分子的反应，不是药材的名字 · 提示词 | — | 1195 | [`prompt-02-du-xing-wuzhi.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/02-du-xing-wuzhi/outputs/prompt-02-du-xing-wuzhi.md) |
-| skill | 决定毒性的是代谢产物与靶分子的反应，不是药材的名字 | 决定毒性的是代谢产物与靶分子的反应，不是药材的名字——按「终毒物：动手的不是你吞下去的那个分子 → 靶分子凭什么被选中：四条属性与一条电荷/半径比 → 结构决定去向：碳数有折点，取代基有方向 → 矿物药：同一元素，三种价态三种命运」走一遍本章判据 | 1086 | [`skill-02-du-xing-wuzhi.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/02-du-xing-wuzhi/outputs/skill-02-du-xing-wuzhi.md) |
+| prompt | 决定毒性的是代谢产物与靶分子的反应，不是药材的名字 · 提示词 | — | 1211 | [`prompt-02-du-xing-wuzhi.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/02-du-xing-wuzhi/outputs/prompt-02-du-xing-wuzhi.md) |
+| skill | 决定毒性的是代谢产物与靶分子的反应，不是药材的名字 | 决定毒性的是代谢产物与靶分子的反应，不是药材的名字——按「终毒物：动手的不是你吞下去的那个分子 → 靶分子凭什么被选中：四条属性与一条电荷/半径比 → 结构决定去向：碳数有折点，取代基有方向 → 矿物药：同一元素，三种价态三种命运」走一遍本章判据 | 1098 | [`skill-02-du-xing-wuzhi.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/02-du-xing-wuzhi/outputs/skill-02-du-xing-wuzhi.md) |
 
 #### 第 3 章 · 肝不是被药毒死的，是被自己的代谢酶改造出的产物毒死的
 
@@ -5370,8 +5370,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肝不是被药毒死的，是被自己的代谢酶改造出的产物毒死的 · 提示词 | — | 1007 | [`prompt-03-gan-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/03-gan-du-xing/outputs/prompt-03-gan-du-xing.md) |
-| skill | 肝不是被药毒死的，是被自己的代谢酶改造出的产物毒死的 | 肝不是被药毒死的，是被自己的代谢酶改造出的产物毒死的——按「首过效应：口服把肝放在第一站 → 两条通路：一条靠氧化，一条靠耗竭 → 判据：ALT 是肝特异的，AST 不是 → 中药案例：生制之别与「有小毒」的位置」走一遍本章判据 | 895 | [`skill-03-gan-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/03-gan-du-xing/outputs/skill-03-gan-du-xing.md) |
+| prompt | 肝不是被药毒死的，是被自己的代谢酶改造出的产物毒死的 · 提示词 | — | 1032 | [`prompt-03-gan-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/03-gan-du-xing/outputs/prompt-03-gan-du-xing.md) |
+| skill | 肝不是被药毒死的，是被自己的代谢酶改造出的产物毒死的 | 肝不是被药毒死的，是被自己的代谢酶改造出的产物毒死的——按「首过效应：口服把肝放在第一站 → 两条通路：一条靠氧化，一条靠耗竭 → 判据：ALT 是肝特异的，AST 不是 → 中药案例：生制之别与「有小毒」的位置」走一遍本章判据 | 916 | [`skill-03-gan-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/03-gan-du-xing/outputs/skill-03-gan-du-xing.md) |
 
 #### 第 4 章 · 肾不是被毒物泡坏的，是被浓缩机制放大的
 
@@ -5379,8 +5379,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肾不是被毒物泡坏的，是被浓缩机制放大的 · 提示词 | — | 1034 | [`prompt-04-shen-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/04-shen-du-xing/outputs/prompt-04-shen-du-xing.md) |
-| skill | 肾不是被毒物泡坏的，是被浓缩机制放大的 | 肾不是被毒物泡坏的，是被浓缩机制放大的——按「三道门：滤过、分泌、重吸收 → 浓缩就是放大：水被收回，毒物留下 → 判据：BUN 先动，肌酐后动 → 马兜铃科的两种身份：木通与细辛」走一遍本章判据 | 930 | [`skill-04-shen-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/04-shen-du-xing/outputs/skill-04-shen-du-xing.md) |
+| prompt | 肾不是被毒物泡坏的，是被浓缩机制放大的 · 提示词 | — | 1129 | [`prompt-04-shen-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/04-shen-du-xing/outputs/prompt-04-shen-du-xing.md) |
+| skill | 肾不是被毒物泡坏的，是被浓缩机制放大的 | 肾不是被毒物泡坏的，是被浓缩机制放大的——按「三道门：滤过、分泌、重吸收 → 浓缩就是放大：水被收回，毒物留下 → 判据：BUN 先动，肌酐后动 → 马兜铃科的两种身份：木通与细辛」走一遍本章判据 | 1021 | [`skill-04-shen-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/04-shen-du-xing/outputs/skill-04-shen-du-xing.md) |
 
 #### 第 5 章 · 心与神经的毒性，按分钟计，而标签按剂计
 
@@ -5388,8 +5388,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 心与神经的毒性，按分钟计，而标签按剂计 · 提示词 | — | 1158 | [`prompt-05-xin-shen-jing-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/05-xin-shen-jing-du-xing/outputs/prompt-05-xin-shen-jing-du-xing.md) |
-| skill | 心与神经的毒性，按分钟计，而标签按剂计 | 心与神经的毒性，按分钟计，而标签按剂计——按「时效关系：潜伏期、持续期、恢复期 → 血脑屏障只挡一半 → 心：CK 是骨骼肌的，肌红蛋白才是心肌的 → 附子与马钱子：两条「炮制减毒」的路径」走一遍本章判据 | 1063 | [`skill-05-xin-shen-jing-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/05-xin-shen-jing-du-xing/outputs/skill-05-xin-shen-jing-du-xing.md) |
+| prompt | 心与神经的毒性，按分钟计，而标签按剂计 · 提示词 | — | 1169 | [`prompt-05-xin-shen-jing-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/05-xin-shen-jing-du-xing/outputs/prompt-05-xin-shen-jing-du-xing.md) |
+| skill | 心与神经的毒性，按分钟计，而标签按剂计 | 心与神经的毒性，按分钟计，而标签按剂计——按「时效关系：潜伏期、持续期、恢复期 → 血脑屏障只挡一半 → 心：CK 是骨骼肌的，肌红蛋白才是心肌的 → 附子与马钱子：两条「炮制减毒」的路径」走一遍本章判据 | 1070 | [`skill-05-xin-shen-jing-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/05-xin-shen-jing-du-xing/outputs/skill-05-xin-shen-jing-du-xing.md) |
 
 #### 第 6 章 · 致畸的窗口不是九个月，是器官形成的那十几天
 
@@ -5397,8 +5397,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 致畸的窗口不是九个月，是器官形成的那十几天 · 提示词 | — | 1154 | [`prompt-06-shengzhi-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/06-shengzhi-du-xing/outputs/prompt-06-shengzhi-du-xing.md) |
-| skill | 致畸的窗口不是九个月，是器官形成的那十几天 | 致畸的窗口不是九个月，是器官形成的那十几天——按「三段试验：每段问的是不同的问题 → 窗口按天算：大鼠 7–11 天，人 35–50 天 → 致畸指数：一个比值，不是一条红线 → 遗传毒性：Ames 与那 60% 的流产」走一遍本章判据 | 1052 | [`skill-06-shengzhi-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/06-shengzhi-du-xing/outputs/skill-06-shengzhi-du-xing.md) |
+| prompt | 致畸的窗口不是九个月，是器官形成的那十几天 · 提示词 | — | 1095 | [`prompt-06-shengzhi-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/06-shengzhi-du-xing/outputs/prompt-06-shengzhi-du-xing.md) |
+| skill | 致畸的窗口不是九个月，是器官形成的那十几天 | 致畸的窗口不是九个月，是器官形成的那十几天——按「三段试验：每段问的是不同的问题 → 窗口按天算：大鼠 7–11 天，人 35–50 天 → 致畸指数：一个比值，不是一条红线 → 遗传毒性：Ames 与那 60% 的流产」走一遍本章判据 | 989 | [`skill-06-shengzhi-du-xing.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/06-shengzhi-du-xing/outputs/skill-06-shengzhi-du-xing.md) |
 
 #### 第 7 章 · 减毒不是把毒药变没毒，是把暴露曲线往左推
 
@@ -5406,8 +5406,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 减毒不是把毒药变没毒，是把暴露曲线往左推 · 提示词 | — | 1069 | [`prompt-07-peiwu-paozhi-jian-du.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/07-peiwu-paozhi-jian-du/outputs/prompt-07-peiwu-paozhi-jian-du.md) |
-| skill | 减毒不是把毒药变没毒，是把暴露曲线往左推 | 减毒不是把毒药变没毒，是把暴露曲线往左推——按「十八反：母本给禁令，底本给机制 → 相畏相杀：一条被写进炮制的配伍 → 炮制：改的是进入体内之前的系数 → 溶媒与剂型：被忽略的第三方」走一遍本章判据 | 972 | [`skill-07-peiwu-paozhi-jian-du.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/07-peiwu-paozhi-jian-du/outputs/skill-07-peiwu-paozhi-jian-du.md) |
+| prompt | 减毒不是把毒药变没毒，是把暴露曲线往左推 · 提示词 | — | 1131 | [`prompt-07-peiwu-paozhi-jian-du.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/07-peiwu-paozhi-jian-du/outputs/prompt-07-peiwu-paozhi-jian-du.md) |
+| skill | 减毒不是把毒药变没毒，是把暴露曲线往左推 | 减毒不是把毒药变没毒，是把暴露曲线往左推——按「十八反：母本给禁令，底本给机制 → 相畏相杀：一条被写进炮制的配伍 → 炮制：改的是进入体内之前的系数 → 溶媒与剂型：被忽略的第三方」走一遍本章判据 | 1030 | [`skill-07-peiwu-paozhi-jian-du.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/07-peiwu-paozhi-jian-du/outputs/skill-07-peiwu-paozhi-jian-du.md) |
 
 #### 第 8 章 · 监测不是等报告，是先定义什么算异常
 
@@ -5415,8 +5415,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 监测不是等报告，是先定义什么算异常 · 提示词 | — | 1053 | [`prompt-08-jian-ce-anquan-bianjie.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/08-jian-ce-anquan-bianjie/outputs/prompt-08-jian-ce-anquan-bianjie.md) |
-| skill | 监测不是等报告，是先定义什么算异常 | 监测不是等报告，是先定义什么算异常——按「正常值：为什么是 95%，以及另外三档 → 对照：四类组别与基准转化 → 分级与兜底：当测不出 LD50 时怎么办 → 监测的现实形态：母本的三句话」走一遍本章判据 | 961 | [`skill-08-jian-ce-anquan-bianjie.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/08-jian-ce-anquan-bianjie/outputs/skill-08-jian-ce-anquan-bianjie.md) |
+| prompt | 监测不是等报告，是先定义什么算异常 · 提示词 | — | 1041 | [`prompt-08-jian-ce-anquan-bianjie.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/08-jian-ce-anquan-bianjie/outputs/prompt-08-jian-ce-anquan-bianjie.md) |
+| skill | 监测不是等报告，是先定义什么算异常 | 监测不是等报告，是先定义什么算异常——按「正常值：为什么是 95%，以及另外三档 → 对照：四类组别与基准转化 → 分级与兜底：当测不出 LD50 时怎么办 → 监测的现实形态：母本的三句话」走一遍本章判据 | 945 | [`skill-08-jian-ce-anquan-bianjie.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/08-jian-ce-anquan-bianjie/outputs/skill-08-jian-ce-anquan-bianjie.md) |
 
 #### 第 9 章 · 试验的样本量，决定了结论能说到哪一步
 
@@ -5424,8 +5424,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 试验的样本量，决定了结论能说到哪一步 · 提示词 | — | 1151 | [`prompt-09-shiyan-anquan-pingjia.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/09-shiyan-anquan-pingjia/outputs/prompt-09-shiyan-anquan-pingjia.md) |
-| skill | 试验的样本量，决定了结论能说到哪一步 | 试验的样本量，决定了结论能说到哪一步——按「急性：两级预试，一次正式 → 长期：剂量按 LD50 折算，分母按天数分档 → 局部：4 只家兔能说明什么，不能说明什么 → 致突变：八种方法与四个菌株」走一遍本章判据 | 1057 | [`skill-09-shiyan-anquan-pingjia.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/09-shiyan-anquan-pingjia/outputs/skill-09-shiyan-anquan-pingjia.md) |
+| prompt | 试验的样本量，决定了结论能说到哪一步 · 提示词 | — | 1172 | [`prompt-09-shiyan-anquan-pingjia.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/09-shiyan-anquan-pingjia/outputs/prompt-09-shiyan-anquan-pingjia.md) |
+| skill | 试验的样本量，决定了结论能说到哪一步 | 试验的样本量，决定了结论能说到哪一步——按「急性：两级预试，一次正式 → 长期：剂量按 LD50 折算，分母按天数分档 → 局部：4 只家兔能说明什么，不能说明什么 → 致突变：八种方法与四个菌株」走一遍本章判据 | 1074 | [`skill-09-shiyan-anquan-pingjia.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/09-shiyan-anquan-pingjia/outputs/skill-09-shiyan-anquan-pingjia.md) |
 
 #### 第 10 章 · 致癌的门槛不是剂量，是潜伏期
 
@@ -5433,8 +5433,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 致癌的门槛不是剂量，是潜伏期 · 提示词 | — | 995 | [`prompt-10-zhiyanxing-changqi.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/10-zhiyanxing-changqi/outputs/prompt-10-zhiyanxing-changqi.md) |
-| skill | 致癌的门槛不是剂量，是潜伏期 | 致癌的门槛不是剂量，是潜伏期——按「三个数字：150、2,400、25–30 → 两阶段：启动、促癌、进展 → 乙烯雌酚：146 与 114 → 依赖：另一种「长期暴露」的终点」走一遍本章判据 | 901 | [`skill-10-zhiyanxing-changqi.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/10-zhiyanxing-changqi/outputs/skill-10-zhiyanxing-changqi.md) |
+| prompt | 致癌的门槛不是剂量，是潜伏期 · 提示词 | — | 1017 | [`prompt-10-zhiyanxing-changqi.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/10-zhiyanxing-changqi/outputs/prompt-10-zhiyanxing-changqi.md) |
+| skill | 致癌的门槛不是剂量，是潜伏期 | 致癌的门槛不是剂量，是潜伏期——按「三个数字：150、2,400、25–30 → 两阶段：启动、促癌、进展 → 乙烯雌酚：146 与 114 → 依赖：另一种「长期暴露」的终点」走一遍本章判据 | 919 | [`skill-10-zhiyanxing-changqi.md`](../departments/02-zhongyao/21-zhongyao-du-li-xue/chapters/10-zhiyanxing-changqi/outputs/skill-10-zhiyanxing-changqi.md) |
 
 ## 🪡 针灸系
 
@@ -6194,8 +6194,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 评定不是打分，是把功能变化变成别人能复核的说法 · 提示词 | — | 915 | [`prompt-02-gongneng-pingding.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/02-gongneng-pingding/outputs/prompt-02-gongneng-pingding.md) |
-| skill | 评定不是打分，是把功能变化变成别人能复核的说法 | 评定不是打分，是把功能变化变成别人能复核的说法——按「评定的产物不是分数，是共识 → 口径三件套：定义、分子、分母 → 时机是类别，不是日程表 → 记录与转介：评定的终点是一个动作」走一遍本章判据 | 820 | [`skill-gongneng-pingding.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/02-gongneng-pingding/outputs/skill-gongneng-pingding.md) |
+| prompt | 评定不是打分，是把功能变化变成别人能复核的说法 · 提示词 | — | 868 | [`prompt-02-gongneng-pingding.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/02-gongneng-pingding/outputs/prompt-02-gongneng-pingding.md) |
+| skill | 评定不是打分，是把功能变化变成别人能复核的说法 | 评定不是打分，是把功能变化变成别人能复核的说法——按「评定的产物不是分数，是共识 → 口径三件套：定义、分子、分母 → 时机是类别，不是日程表 → 记录与转介：评定的终点是一个动作」走一遍本章判据 | 773 | [`skill-gongneng-pingding.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/02-gongneng-pingding/outputs/skill-gongneng-pingding.md) |
 
 #### 第 3 章 · 训练不是加量，是在能承受的范围里换回可控的动作
 
@@ -6212,8 +6212,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 自理能力是康复的终点，替他做得越多他恢复得越少 · 提示词 | — | 951 | [`prompt-04-richeng-shenghuo.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/04-richeng-shenghuo/outputs/prompt-04-richeng-shenghuo.md) |
-| skill | 自理能力是康复的终点，替他做得越多他恢复得越少 | 自理能力是康复的终点，替他做得越多他恢复得越少——按「ADL 是唯一不需要翻译的终点 → 照护的分寸：帮助的三种错法 → 辅助器具改变的是任务，不是人 → 三条观察线：脑卒中、脊髓损伤、认知障碍」走一遍本章判据 | 855 | [`skill-richeng-shenghuo.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/04-richeng-shenghuo/outputs/skill-richeng-shenghuo.md) |
+| prompt | 自理能力是康复的终点，替他做得越多他恢复得越少 · 提示词 | — | 948 | [`prompt-04-richeng-shenghuo.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/04-richeng-shenghuo/outputs/prompt-04-richeng-shenghuo.md) |
+| skill | 自理能力是康复的终点，替他做得越多他恢复得越少 | 自理能力是康复的终点，替他做得越多他恢复得越少——按「ADL 是唯一不需要翻译的终点 → 照护的分寸：帮助的三种错法 → 辅助器具改变的是任务，不是人 → 三条观察线：脑卒中、脊髓损伤、认知障碍」走一遍本章判据 | 852 | [`skill-richeng-shenghuo.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/04-richeng-shenghuo/outputs/skill-richeng-shenghuo.md) |
 
 #### 第 5 章 · 言语、吞咽与认知康复：三块里只有一块按秒计时
 
@@ -6440,10 +6440,10 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 · 提示词 | — | 1149 | [`prompt-01-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
-| skill | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 | 「宗脉所聚」把耳变成一张诊图，而不是一个器官——按「三句经典各管一件事，并排一列就会读出一个并不存在的体系 → 十二条经脉都到耳，但到的方式不对称 → 耳郭分属五脏有五格，耳穴分区有九格，两套坐标不能互相折算 → 倒置胎儿是可以被证伪的：它禁止某些画法」走一遍本章判据 | 1043 | [`skill-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
-| prompt | 整脊的第一道门槛不是手法，是「什么算有效」 · 提示词 | — | 928 | [`prompt-01-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
-| skill | 整脊的第一道门槛不是手法，是「什么算有效」 | 整脊的第一道门槛不是手法，是「什么算有效」——按「源流：一次改名，一次对手法的重新定义 → 「骨错缝、筋出槽」能不能被检验 → 三种「整脊」，三种证据基础 → 本课的三条自律」走一遍本章判据 | 823 | [`skill-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
+| prompt | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 · 提示词 | — | 1170 | [`prompt-01-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
+| skill | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 | 「宗脉所聚」把耳变成一张诊图，而不是一个器官——按「三句经典各管一件事，并排一列就会读出一个并不存在的体系 → 十二条经脉都到耳，但到的方式不对称 → 耳郭分属五脏有五格，耳穴分区有九格，两套坐标不能互相折算 → 倒置胎儿是可以被证伪的：它禁止某些画法」走一遍本章判据 | 1064 | [`skill-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
+| prompt | 整脊的第一道门槛不是手法，是「什么算有效」 · 提示词 | — | 953 | [`prompt-01-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
+| skill | 整脊的第一道门槛不是手法，是「什么算有效」 | 整脊的第一道门槛不是手法，是「什么算有效」——按「源流：一次改名，一次对手法的重新定义 → 「骨错缝、筋出槽」能不能被检验 → 三种「整脊」，三种证据基础 → 本课的三条自律」走一遍本章判据 | 848 | [`skill-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
 
 #### 第 2 章 · 分区是在十三个结构上另划九张网，网眼比结构粗
 
@@ -6451,8 +6451,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分区是在十三个结构上另划九张网，网眼比结构粗 · 提示词 | — | 998 | [`prompt-02-jiepou-fenqu.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/02-jiepou-fenqu/outputs/prompt-02-jiepou-fenqu.md) |
-| skill | 分区是在十三个结构上另划九张网，网眼比结构粗 | 分区是在十三个结构上另划九张网，网眼比结构粗——按「先把地形背下来：底本给了十三个结构名，两处给的不一样 → 九个区：名字比地形粗，粗在什么地方 → 分区之外还有两张看不见的图：厚度与神经 → 底本没给的那部分：区号怎么划、角度多大」走一遍本章判据 | 891 | [`skill-jiepou-fenqu.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/02-jiepou-fenqu/outputs/skill-jiepou-fenqu.md) |
+| prompt | 分区是在十三个结构上另划九张网，网眼比结构粗 · 提示词 | — | 992 | [`prompt-02-jiepou-fenqu.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/02-jiepou-fenqu/outputs/prompt-02-jiepou-fenqu.md) |
+| skill | 分区是在十三个结构上另划九张网，网眼比结构粗 | 分区是在十三个结构上另划九张网，网眼比结构粗——按「先把地形背下来：底本给了十三个结构名，两处给的不一样 → 九个区：名字比地形粗，粗在什么地方 → 分区之外还有两张看不见的图：厚度与神经 → 底本没给的那部分：区号怎么划、角度多大」走一遍本章判据 | 885 | [`skill-jiepou-fenqu.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/02-jiepou-fenqu/outputs/skill-jiepou-fenqu.md) |
 
 #### 第 3 章 · 定位的分歧不在手稳，而在先认地形还是先记穴名
 
@@ -6460,8 +6460,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 定位的分歧不在手稳，而在先认地形还是先记穴名 · 提示词 | — | 1019 | [`prompt-03-dingwei.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/03-dingwei/outputs/prompt-03-dingwei.md) |
-| skill | 定位的分歧不在手稳，而在先认地形还是先记穴名 | 定位的分歧不在手稳，而在先认地形还是先记穴名——按「"耳中"是最早的定位，位置精度与主治宽度绑在一起 → 国家标准把"耳中"切成九十三格，粒度是区不是毫米 → 三个可复用的定位动作，与它们各自的失效点 → 三个标准写法，指向几份文件说不清」走一遍本章判据 | 907 | [`skill-dingwei.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/03-dingwei/outputs/skill-dingwei.md) |
+| prompt | 定位的分歧不在手稳，而在先认地形还是先记穴名 · 提示词 | — | 1072 | [`prompt-03-dingwei.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/03-dingwei/outputs/prompt-03-dingwei.md) |
+| skill | 定位的分歧不在手稳，而在先认地形还是先记穴名 | 定位的分歧不在手稳，而在先认地形还是先记穴名——按「"耳中"是最早的定位，位置精度与主治宽度绑在一起 → 国家标准把"耳中"切成九十三格，粒度是区不是毫米 → 三个可复用的定位动作，与它们各自的失效点 → 三个标准写法，指向几份文件说不清」走一遍本章判据 | 960 | [`skill-dingwei.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/03-dingwei/outputs/skill-dingwei.md) |
 
 #### 第 4 章 · 精神检查是主证，量表只是刻度，不是尺子本身
 
@@ -6480,8 +6480,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层 · 提示词 | — | 1054 | [`prompt-05-zhiliao-fangfa.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/05-zhiliao-fangfa/outputs/prompt-05-zhiliao-fangfa.md) |
-| skill | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层 | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层——按「五种刺激方式，其实是一条「到达层次」的刻度 → 刺激量：底本给了三种可报的量，唯独没给耳穴自己的 → 把「选方法」变成一条四步链 → 手法这件事，耳穴只继承了一半」走一遍本章判据 | 947 | [`skill-zhiliao-fangfa.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/05-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
+| prompt | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层 · 提示词 | — | 1042 | [`prompt-05-zhiliao-fangfa.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/05-zhiliao-fangfa/outputs/prompt-05-zhiliao-fangfa.md) |
+| skill | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层 | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层——按「五种刺激方式，其实是一条「到达层次」的刻度 → 刺激量：底本给了三种可报的量，唯独没给耳穴自己的 → 把「选方法」变成一条四步链 → 手法这件事，耳穴只继承了一半」走一遍本章判据 | 935 | [`skill-zhiliao-fangfa.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/05-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
 
 #### 第 6 章 · 内科应用的可复现性在辨经那一步，不在穴位表上
 
@@ -6489,8 +6489,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内科应用的可复现性在辨经那一步，不在穴位表上 · 提示词 | — | 948 | [`prompt-06-neike-yingyong.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/06-neike-yingyong/outputs/prompt-06-neike-yingyong.md) |
-| skill | 内科应用的可复现性在辨经那一步，不在穴位表上 | 内科应用的可复现性在辨经那一步，不在穴位表上——按「两个病证，一个被拆成三段 → 辨经：把「痛在哪」变成「取哪条经」 → 胃痛：一条完整的链，耳针只占其中一格 → 头痛：耳针的方子与体针的方子不是同一套逻辑」走一遍本章判据 | 843 | [`skill-neike-yingyong.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/06-neike-yingyong/outputs/skill-neike-yingyong.md) |
+| prompt | 内科应用的可复现性在辨经那一步，不在穴位表上 · 提示词 | — | 988 | [`prompt-06-neike-yingyong.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/06-neike-yingyong/outputs/prompt-06-neike-yingyong.md) |
+| skill | 内科应用的可复现性在辨经那一步，不在穴位表上 | 内科应用的可复现性在辨经那一步，不在穴位表上——按「两个病证，一个被拆成三段 → 辨经：把「痛在哪」变成「取哪条经」 → 胃痛：一条完整的链，耳针只占其中一格 → 头痛：耳针的方子与体针的方子不是同一套逻辑」走一遍本章判据 | 883 | [`skill-neike-yingyong.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/06-neike-yingyong/outputs/skill-neike-yingyong.md) |
 
 #### 第 7 章 · 换人群先换禁忌，取穴反倒可以照搬
 
@@ -6498,8 +6498,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 换人群先换禁忌，取穴反倒可以照搬 · 提示词 | — | 952 | [`prompt-07-fuer-wuguan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/07-fuer-wuguan/outputs/prompt-07-fuer-wuguan.md) |
-| skill | 换人群先换禁忌，取穴反倒可以照搬 | 换人群先换禁忌，取穴反倒可以照搬——按「字数倒挂：最薄的两节，是最该厚的地方 → 鼻病两方对照：同一个部位穴，配穴随病机反转 → 耳病两节：缺口是可以点清的 → 妇与儿：底本给了一个病证，儿科是零」走一遍本章判据 | 850 | [`skill-fuer-wuguan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/07-fuer-wuguan/outputs/skill-fuer-wuguan.md) |
+| prompt | 换人群先换禁忌，取穴反倒可以照搬 · 提示词 | — | 959 | [`prompt-07-fuer-wuguan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/07-fuer-wuguan/outputs/prompt-07-fuer-wuguan.md) |
+| skill | 换人群先换禁忌，取穴反倒可以照搬 | 换人群先换禁忌，取穴反倒可以照搬——按「字数倒挂：最薄的两节，是最该厚的地方 → 鼻病两方对照：同一个部位穴，配穴随病机反转 → 耳病两节：缺口是可以点清的 → 妇与儿：底本给了一个病证，儿科是零」走一遍本章判据 | 857 | [`skill-fuer-wuguan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/07-fuer-wuguan/outputs/skill-fuer-wuguan.md) |
 
 #### 第 8 章 · 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集
 
@@ -6507,8 +6507,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集 · 提示词 | — | 1063 | [`prompt-08-anquan-guifan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/08-anquan-guifan/outputs/prompt-08-anquan-guifan.md) |
-| skill | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集 | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集——按「五节五种技术，没有一节讲耳穴 → 四套条款的交集只有四条 → 把交集落成一张清单 → 耳穴独有的那一项，底本只提了一句」走一遍本章判据 | 952 | [`skill-anquan-guifan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/08-anquan-guifan/outputs/skill-anquan-guifan.md) |
+| prompt | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集 · 提示词 | — | 1022 | [`prompt-08-anquan-guifan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/08-anquan-guifan/outputs/prompt-08-anquan-guifan.md) |
+| skill | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集 | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集——按「五节五种技术，没有一节讲耳穴 → 四套条款的交集只有四条 → 把交集落成一张清单 → 耳穴独有的那一项，底本只提了一句」走一遍本章判据 | 911 | [`skill-anquan-guifan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/08-anquan-guifan/outputs/skill-anquan-guifan.md) |
 
 ### 针刀医学
 
@@ -6520,8 +6520,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起 · 提示词 | — | 1007 | [`prompt-01-zhendao-gailun.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/01-zhendao-gailun/outputs/prompt-01-zhendao-gailun.md) |
-| skill | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起 | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起——按「正文：形制、权限与判据链 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 896 | [`skill-zhendao-gailun.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/01-zhendao-gailun/outputs/skill-zhendao-gailun.md) |
+| prompt | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起 · 提示词 | — | 983 | [`prompt-01-zhendao-gailun.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/01-zhendao-gailun/outputs/prompt-01-zhendao-gailun.md) |
+| skill | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起 | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起——按「正文：形制、权限与判据链 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 872 | [`skill-zhendao-gailun.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/01-zhendao-gailun/outputs/skill-zhendao-gailun.md) |
 
 #### 第 2 章 · 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构
 
@@ -6529,8 +6529,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构 · 提示词 | — | 924 | [`prompt-02-qixie-guifan.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/02-qixie-guifan/outputs/prompt-02-qixie-guifan.md) |
-| skill | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构 | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构——按「正文：深浅、方向与三套进针 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 808 | [`skill-qixie-guifan.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/02-qixie-guifan/outputs/skill-qixie-guifan.md) |
+| prompt | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构 · 提示词 | — | 1015 | [`prompt-02-qixie-guifan.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/02-qixie-guifan/outputs/prompt-02-qixie-guifan.md) |
+| skill | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构 | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构——按「正文：深浅、方向与三套进针 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 899 | [`skill-qixie-guifan.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/02-qixie-guifan/outputs/skill-qixie-guifan.md) |
 
 #### 第 3 章 · 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相
 
@@ -6538,8 +6538,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相 · 提示词 | — | 990 | [`prompt-03-ruanzuzhi-bingli.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/03-ruanzuzhi-bingli/outputs/prompt-03-ruanzuzhi-bingli.md) |
-| skill | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相 | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相——按「正文：分肉之间、三种时相与解结的对象 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 883 | [`skill-ruanzuzhi-bingli.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/03-ruanzuzhi-bingli/outputs/skill-ruanzuzhi-bingli.md) |
+| prompt | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相 · 提示词 | — | 997 | [`prompt-03-ruanzuzhi-bingli.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/03-ruanzuzhi-bingli/outputs/prompt-03-ruanzuzhi-bingli.md) |
+| skill | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相 | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相——按「正文：分肉之间、三种时相与解结的对象 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 890 | [`skill-ruanzuzhi-bingli.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/03-ruanzuzhi-bingli/outputs/skill-ruanzuzhi-bingli.md) |
 
 #### 第 4 章 · 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置
 
@@ -6547,8 +6547,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置 · 提示词 | — | 937 | [`prompt-04-jingjian-yaotui.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/04-jingjian-yaotui/outputs/prompt-04-jingjian-yaotui.md) |
-| skill | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置 | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置——按「正文：位置、五个病名与先排除 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 820 | [`skill-jingjian-yaotui.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/04-jingjian-yaotui/outputs/skill-jingjian-yaotui.md) |
+| prompt | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置 · 提示词 | — | 1008 | [`prompt-04-jingjian-yaotui.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/04-jingjian-yaotui/outputs/prompt-04-jingjian-yaotui.md) |
+| skill | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置 | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置——按「正文：位置、五个病名与先排除 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 891 | [`skill-jingjian-yaotui.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/04-jingjian-yaotui/outputs/skill-jingjian-yaotui.md) |
 
 #### 第 5 章 · 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现
 
@@ -6556,8 +6556,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现 · 提示词 | — | 916 | [`prompt-05-guanjie-jianqiao.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/05-guanjie-jianqiao/outputs/prompt-05-guanjie-jianqiao.md) |
-| skill | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现 | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现——按「正文：三个速度、一套检查、一个肘 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 806 | [`skill-guanjie-jianqiao.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/05-guanjie-jianqiao/outputs/skill-guanjie-jianqiao.md) |
+| prompt | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现 · 提示词 | — | 1079 | [`prompt-05-guanjie-jianqiao.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/05-guanjie-jianqiao/outputs/prompt-05-guanjie-jianqiao.md) |
+| skill | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现 | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现——按「正文：三个速度、一套检查、一个肘 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 969 | [`skill-guanjie-jianqiao.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/05-guanjie-jianqiao/outputs/skill-guanjie-jianqiao.md) |
 
 #### 第 6 章 · 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现
 
@@ -6565,8 +6565,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现 · 提示词 | — | 985 | [`prompt-06-shenjing-kaya.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/06-shenjing-kaya/outputs/prompt-06-shenjing-kaya.md) |
-| skill | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现 | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现——按「正文：不仁与不用、根与干、三个跑题的单元 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 869 | [`skill-shenjing-kaya.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/06-shenjing-kaya/outputs/skill-shenjing-kaya.md) |
+| prompt | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现 · 提示词 | — | 1005 | [`prompt-06-shenjing-kaya.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/06-shenjing-kaya/outputs/prompt-06-shenjing-kaya.md) |
+| skill | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现 | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现——按「正文：不仁与不用、根与干、三个跑题的单元 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 889 | [`skill-shenjing-kaya.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/06-shenjing-kaya/outputs/skill-shenjing-kaya.md) |
 
 #### 第 7 章 · 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写
 
@@ -6574,8 +6574,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写 · 提示词 | — | 919 | [`prompt-07-anquan-jinji.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/07-anquan-jinji/outputs/prompt-07-anquan-jinji.md) |
-| skill | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写 | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写——按「正文：两个栏目、五个单元、三条自建 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 809 | [`skill-anquan-jinji.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/07-anquan-jinji/outputs/skill-anquan-jinji.md) |
+| prompt | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写 · 提示词 | — | 974 | [`prompt-07-anquan-jinji.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/07-anquan-jinji/outputs/prompt-07-anquan-jinji.md) |
+| skill | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写 | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写——按「正文：两个栏目、五个单元、三条自建 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 864 | [`skill-anquan-jinji.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/07-anquan-jinji/outputs/skill-anquan-jinji.md) |
 
 #### 第 8 章 · 这一章讲的全是针灸的证据，针刀的证据一条也没有
 
@@ -6583,8 +6583,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 这一章讲的全是针灸的证据，针刀的证据一条也没有 · 提示词 | — | 947 | [`prompt-08-liaoxiao-zhengju.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/08-liaoxiao-zhengju/outputs/prompt-08-liaoxiao-zhengju.md) |
-| skill | 这一章讲的全是针灸的证据，针刀的证据一条也没有 | 这一章讲的全是针灸的证据，针刀的证据一条也没有——按「正文：一句「有效」、三层工具、一张别人的地图 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 844 | [`skill-liaoxiao-zhengju.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/08-liaoxiao-zhengju/outputs/skill-liaoxiao-zhengju.md) |
+| prompt | 这一章讲的全是针灸的证据，针刀的证据一条也没有 · 提示词 | — | 1002 | [`prompt-08-liaoxiao-zhengju.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/08-liaoxiao-zhengju/outputs/prompt-08-liaoxiao-zhengju.md) |
+| skill | 这一章讲的全是针灸的证据，针刀的证据一条也没有 | 这一章讲的全是针灸的证据，针刀的证据一条也没有——按「正文：一句「有效」、三层工具、一张别人的地图 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 899 | [`skill-liaoxiao-zhengju.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/08-liaoxiao-zhengju/outputs/skill-liaoxiao-zhengju.md) |
 
 ### 针灸镇痛与麻醉
 
@@ -6596,8 +6596,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 痛的层次决定评估指标，指标决定针能不能进场 · 提示词 | — | 848 | [`prompt-01-tengtong-shengli.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/01-tengtong-shengli/outputs/prompt-01-tengtong-shengli.md) |
-| skill | 痛的层次决定评估指标，指标决定针能不能进场 | 痛的层次决定评估指标，指标决定针能不能进场——按「先分层，再谈评估 → 评估的最小集：六个位置，一个都不能空 → 底本的证据结构：指标名齐了，读数规则缺席 → 把层翻译成三个决定」走一遍本章判据 | 753 | [`skill-tengtong-shengli.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/01-tengtong-shengli/outputs/skill-tengtong-shengli.md) |
+| prompt | 痛的层次决定评估指标，指标决定针能不能进场 · 提示词 | — | 908 | [`prompt-01-tengtong-shengli.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/01-tengtong-shengli/outputs/prompt-01-tengtong-shengli.md) |
+| skill | 痛的层次决定评估指标，指标决定针能不能进场 | 痛的层次决定评估指标，指标决定针能不能进场——按「先分层，再谈评估 → 评估的最小集：六个位置，一个都不能空 → 底本的证据结构：指标名齐了，读数规则缺席 → 把层翻译成三个决定」走一遍本章判据 | 813 | [`skill-tengtong-shengli.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/01-tengtong-shengli/outputs/skill-tengtong-shengli.md) |
 
 #### 第 2 章 · 机制的用处不在解释痛，而在规定什么算证据
 
@@ -6605,8 +6605,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 机制的用处不在解释痛，而在规定什么算证据 · 提示词 | — | 890 | [`prompt-02-zhentong-jizhi.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/02-zhentong-jizhi/outputs/prompt-02-zhentong-jizhi.md) |
-| skill | 机制的用处不在解释痛，而在规定什么算证据 | 机制的用处不在解释痛，而在规定什么算证据——按「闸门关掉的是一句旧话，不是全部疑问 → 从「参与」走到「必要」，靠的是损毁实验 → 纳洛酮证明「参与」，不证明「专属」 → 机制的三个用法」走一遍本章判据 | 794 | [`skill-zhentong-jizhi.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/02-zhentong-jizhi/outputs/skill-zhentong-jizhi.md) |
+| prompt | 机制的用处不在解释痛，而在规定什么算证据 · 提示词 | — | 884 | [`prompt-02-zhentong-jizhi.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/02-zhentong-jizhi/outputs/prompt-02-zhentong-jizhi.md) |
+| skill | 机制的用处不在解释痛，而在规定什么算证据 | 机制的用处不在解释痛，而在规定什么算证据——按「闸门关掉的是一句旧话，不是全部疑问 → 从「参与」走到「必要」，靠的是损毁实验 → 纳洛酮证明「参与」，不证明「专属」 → 机制的三个用法」走一遍本章判据 | 788 | [`skill-zhentong-jizhi.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/02-zhentong-jizhi/outputs/skill-zhentong-jizhi.md) |
 
 #### 第 3 章 · 电针真正可调的只有两个把手，其余都是刻度换算
 
@@ -6614,8 +6614,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 电针真正可调的只有两个把手，其余都是刻度换算 · 提示词 | — | 755 | [`prompt-03-dianzhen-canshu.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/03-dianzhen-canshu/outputs/prompt-03-dianzhen-canshu.md) |
-| skill | 电针真正可调的只有两个把手，其余都是刻度换算 | 电针真正可调的只有两个把手，其余都是刻度换算——按「三个选择、两个把手、一个时间 → 波形决定作用性质，频率强度只决定多少 → 量效不是单调上升，是一个倒 U → 安全是前置条件，不是注意事项里的一条」走一遍本章判据 | 658 | [`skill-dianzhen-canshu.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/03-dianzhen-canshu/outputs/skill-dianzhen-canshu.md) |
+| prompt | 电针真正可调的只有两个把手，其余都是刻度换算 · 提示词 | — | 759 | [`prompt-03-dianzhen-canshu.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/03-dianzhen-canshu/outputs/prompt-03-dianzhen-canshu.md) |
+| skill | 电针真正可调的只有两个把手，其余都是刻度换算 | 电针真正可调的只有两个把手，其余都是刻度换算——按「三个选择、两个把手、一个时间 → 波形决定作用性质，频率强度只决定多少 → 量效不是单调上升，是一个倒 U → 安全是前置条件，不是注意事项里的一条」走一遍本章判据 | 662 | [`skill-dianzhen-canshu.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/03-dianzhen-canshu/outputs/skill-dianzhen-canshu.md) |
 
 #### 第 4 章 · 急性痛是唯一能在二十四小时内被证伪的场景
 
@@ -6623,8 +6623,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 急性痛是唯一能在二十四小时内被证伪的场景 · 提示词 | — | 859 | [`prompt-04-jixing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/04-jixing-tong/outputs/prompt-04-jixing-tong.md) |
-| skill | 急性痛是唯一能在二十四小时内被证伪的场景 | 急性痛是唯一能在二十四小时内被证伪的场景——按「急与慢的分界不在时长，在时间戳 → 术后为什么是最容易被验证的场景 → 把五条病证线读成急性痛的样本 → 边界：不给剂量，不给深度，不给替代」走一遍本章判据 | 760 | [`skill-jixing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/04-jixing-tong/outputs/skill-jixing-tong.md) |
+| prompt | 急性痛是唯一能在二十四小时内被证伪的场景 · 提示词 | — | 855 | [`prompt-04-jixing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/04-jixing-tong/outputs/prompt-04-jixing-tong.md) |
+| skill | 急性痛是唯一能在二十四小时内被证伪的场景 | 急性痛是唯一能在二十四小时内被证伪的场景——按「急与慢的分界不在时长，在时间戳 → 术后为什么是最容易被验证的场景 → 把五条病证线读成急性痛的样本 → 边界：不给剂量，不给深度，不给替代」走一遍本章判据 | 756 | [`skill-jixing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/04-jixing-tong/outputs/skill-jixing-tong.md) |
 
 #### 第 5 章 · 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写
 
@@ -6632,8 +6632,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写 · 提示词 | — | 993 | [`prompt-05-manxing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/05-manxing-tong/outputs/prompt-05-manxing-tong.md) |
-| skill | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写 | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写——按「慢性痛要过的第一道关，不是时长 → 六个单元按「痛从哪里来」重排 → 定位：把「哪里痛」翻成「哪条经」 → 慢性痛的四条纪律」走一遍本章判据 | 879 | [`skill-manxing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/05-manxing-tong/outputs/skill-manxing-tong.md) |
+| prompt | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写 · 提示词 | — | 1034 | [`prompt-05-manxing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/05-manxing-tong/outputs/prompt-05-manxing-tong.md) |
+| skill | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写 | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写——按「慢性痛要过的第一道关，不是时长 → 六个单元按「痛从哪里来」重排 → 定位：把「哪里痛」翻成「哪条经」 → 慢性痛的四条纪律」走一遍本章判据 | 920 | [`skill-manxing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/05-manxing-tong/outputs/skill-manxing-tong.md) |
 
 #### 第 6 章 · 针麻能减的是药量，减不掉的是麻醉医师的判断
 
@@ -6641,8 +6641,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 针麻能减的是药量，减不掉的是麻醉医师的判断 · 提示词 | — | 949 | [`prompt-06-zhenci-mazui.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/06-zhenci-mazui/outputs/prompt-06-zhenci-mazui.md) |
-| skill | 针麻能减的是药量，减不掉的是麻醉医师的判断 | 针麻能减的是药量，减不掉的是麻醉医师的判断——按「「针麻」一个词盖了三件事 → 电生理给出的上限在哪里 → 麻醉本身是最大的混杂因素 → 把「辅助」写成可核查的条件」走一遍本章判据 | 841 | [`skill-zhenci-mazui.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/06-zhenci-mazui/outputs/skill-zhenci-mazui.md) |
+| prompt | 针麻能减的是药量，减不掉的是麻醉医师的判断 · 提示词 | — | 983 | [`prompt-06-zhenci-mazui.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/06-zhenci-mazui/outputs/prompt-06-zhenci-mazui.md) |
+| skill | 针麻能减的是药量，减不掉的是麻醉医师的判断 | 针麻能减的是药量，减不掉的是麻醉医师的判断——按「「针麻」一个词盖了三件事 → 电生理给出的上限在哪里 → 麻醉本身是最大的混杂因素 → 把「辅助」写成可核查的条件」走一遍本章判据 | 875 | [`skill-zhenci-mazui.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/06-zhenci-mazui/outputs/skill-zhenci-mazui.md) |
 
 #### 第 7 章 · 围手术期的针刺，价值在三个时间窗而不在一套手法
 
@@ -6690,8 +6690,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中药康复只有一条路铺到底：内服 · 提示词 | — | 917 | [`prompt-03-zhongyao-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/03-zhongyao-kangfu/outputs/prompt-03-zhongyao-kangfu.md) |
-| skill | 中药康复只有一条路铺到底：内服 | 中药康复只有一条路铺到底：内服——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 820 | [`skill-zhongyao-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/03-zhongyao-kangfu/outputs/skill-zhongyao-kangfu.md) |
+| prompt | 中药康复只有一条路铺到底：内服 · 提示词 | — | 977 | [`prompt-03-zhongyao-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/03-zhongyao-kangfu/outputs/prompt-03-zhongyao-kangfu.md) |
+| skill | 中药康复只有一条路铺到底：内服 | 中药康复只有一条路铺到底：内服——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 880 | [`skill-zhongyao-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/03-zhongyao-kangfu/outputs/skill-zhongyao-kangfu.md) |
 
 #### 第 4 章 · 名为针灸康复，底本里「灸」是「针」的十一倍
 
@@ -6708,8 +6708,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 推拿康复的处方是六件事的顺序，不是六个手法 · 提示词 | — | 973 | [`prompt-05-tuina-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/05-tuina-kangfu/outputs/prompt-05-tuina-kangfu.md) |
-| skill | 推拿康复的处方是六件事的顺序，不是六个手法 | 推拿康复的处方是六件事的顺序，不是六个手法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 867 | [`skill-tuina-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/05-tuina-kangfu/outputs/skill-tuina-kangfu.md) |
+| prompt | 推拿康复的处方是六件事的顺序，不是六个手法 · 提示词 | — | 997 | [`prompt-05-tuina-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/05-tuina-kangfu/outputs/prompt-05-tuina-kangfu.md) |
+| skill | 推拿康复的处方是六件事的顺序，不是六个手法 | 推拿康复的处方是六件事的顺序，不是六个手法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 891 | [`skill-tuina-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/05-tuina-kangfu/outputs/skill-tuina-kangfu.md) |
 
 #### 第 6 章 · 气功康复教的是把呼吸调慢，不是把气送到某处
 
@@ -6735,8 +6735,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中风康复的底本只有一根针，它把急救写在了康复前面 · 提示词 | — | 976 | [`prompt-08-zhongfeng-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/08-zhongfeng-kangfu/outputs/prompt-08-zhongfeng-kangfu.md) |
-| skill | 中风康复的底本只有一根针，它把急救写在了康复前面 | 中风康复的底本只有一根针，它把急救写在了康复前面——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 871 | [`skill-zhongfeng-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/08-zhongfeng-kangfu/outputs/skill-zhongfeng-kangfu.md) |
+| prompt | 中风康复的底本只有一根针，它把急救写在了康复前面 · 提示词 | — | 956 | [`prompt-08-zhongfeng-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/08-zhongfeng-kangfu/outputs/prompt-08-zhongfeng-kangfu.md) |
+| skill | 中风康复的底本只有一根针，它把急救写在了康复前面 | 中风康复的底本只有一根针，它把急救写在了康复前面——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 851 | [`skill-zhongfeng-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/08-zhongfeng-kangfu/outputs/skill-zhongfeng-kangfu.md) |
 
 #### 第 9 章 · 骨伤与慢病康复的底本只收了颈、腰和落枕三个病
 
@@ -6744,8 +6744,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病 · 提示词 | — | 961 | [`prompt-09-gushang-manbing.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/09-gushang-manbing/outputs/prompt-09-gushang-manbing.md) |
-| skill | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病 | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 857 | [`skill-gushang-manbing.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/09-gushang-manbing/outputs/skill-gushang-manbing.md) |
+| prompt | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病 · 提示词 | — | 948 | [`prompt-09-gushang-manbing.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/09-gushang-manbing/outputs/prompt-09-gushang-manbing.md) |
+| skill | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病 | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 844 | [`skill-gushang-manbing.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/09-gushang-manbing/outputs/skill-gushang-manbing.md) |
 
 #### 第 10 章 · 社区与家庭康复这一章，底本里一个中医词都没有
 
@@ -6782,8 +6782,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -7712,8 +7712,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 导引能进医书，靠的不是古老，是能被开出方 · 提示词 | — | 1020 | [`prompt-01-gailun-yuanliu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/01-gailun-yuanliu/outputs/prompt-01-gailun-yuanliu.md) |
-| skill | 导引能进医书，靠的不是古老，是能被开出方 | 导引能进医书，靠的不是古老，是能被开出方——按「三次转折，把「舞」变成了「方」 → 它与运动医学不是一回事，也不是两回事 → 一条判据：能不能被开出方 → 源流留下的三个包袱」走一遍本章判据 | 917 | [`skill-gailun-yuanliu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/01-gailun-yuanliu/outputs/skill-gailun-yuanliu.md) |
+| prompt | 导引能进医书，靠的不是古老，是能被开出方 · 提示词 | — | 1013 | [`prompt-01-gailun-yuanliu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/01-gailun-yuanliu/outputs/prompt-01-gailun-yuanliu.md) |
+| skill | 导引能进医书，靠的不是古老，是能被开出方 | 导引能进医书，靠的不是古老，是能被开出方——按「三次转折，把「舞」变成了「方」 → 它与运动医学不是一回事，也不是两回事 → 一条判据：能不能被开出方 → 源流留下的三个包袱」走一遍本章判据 | 910 | [`skill-gailun-yuanliu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/01-gailun-yuanliu/outputs/skill-gailun-yuanliu.md) |
 
 #### 第 2 章 · 邪盛正衰不是一句断言，是一条能读出方向的轴
 
@@ -7740,8 +7740,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 体能不是六项指标的并列，是一条有先后的链 · 提示词 | — | 1015 | [`prompt-03-gongneng-suzhi.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/03-gongneng-suzhi/outputs/prompt-03-gongneng-suzhi.md) |
-| skill | 体能不是六项指标的并列，是一条有先后的链 | 体能不是六项指标的并列，是一条有先后的链——按「六项素质与五脏：一张对不齐的表 → 要素之间有先后，顺序错了练的是代偿 → 年龄不是「该少动」的理由，是「换个动法」的依据 → 评估的最小集：三项，五个观察」走一遍本章判据 | 912 | [`skill-gongneng-suzhi.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/03-gongneng-suzhi/outputs/skill-gongneng-suzhi.md) |
+| prompt | 体能不是六项指标的并列，是一条有先后的链 · 提示词 | — | 956 | [`prompt-03-gongneng-suzhi.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/03-gongneng-suzhi/outputs/prompt-03-gongneng-suzhi.md) |
+| skill | 体能不是六项指标的并列，是一条有先后的链 | 体能不是六项指标的并列，是一条有先后的链——按「六项素质与五脏：一张对不齐的表 → 要素之间有先后，顺序错了练的是代偿 → 年龄不是「该少动」的理由，是「换个动法」的依据 → 评估的最小集：三项，五个观察」走一遍本章判据 | 853 | [`skill-gongneng-suzhi.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/03-gongneng-suzhi/outputs/skill-gongneng-suzhi.md) |
 
 #### 第 4 章 · 处方的完整性不在功法选得对不对，在停的条件写没写
 
@@ -7749,8 +7749,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 处方的完整性不在功法选得对不对，在停的条件写没写 · 提示词 | — | 988 | [`prompt-04-daoyin-chufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/04-daoyin-chufang/outputs/prompt-04-daoyin-chufang.md) |
-| skill | 处方的完整性不在功法选得对不对，在停的条件写没写 | 处方的完整性不在功法选得对不对，在停的条件写没写——按「运动处方的六个格，前四格开出去，后两格收得回 → 三套经典功法的动作结构：负荷从哪里来 → 强度怎么定：三个可观察的口径 → 功法的「选」与「改」：降阶比换功法更常用」走一遍本章判据 | 881 | [`skill-daoyin-chufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/04-daoyin-chufang/outputs/skill-daoyin-chufang.md) |
+| prompt | 处方的完整性不在功法选得对不对，在停的条件写没写 · 提示词 | — | 980 | [`prompt-04-daoyin-chufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/04-daoyin-chufang/outputs/prompt-04-daoyin-chufang.md) |
+| skill | 处方的完整性不在功法选得对不对，在停的条件写没写 | 处方的完整性不在功法选得对不对，在停的条件写没写——按「运动处方的六个格，前四格开出去，后两格收得回 → 三套经典功法的动作结构：负荷从哪里来 → 强度怎么定：三个可观察的口径 → 功法的「选」与「改」：降阶比换功法更常用」走一遍本章判据 | 873 | [`skill-daoyin-chufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/04-daoyin-chufang/outputs/skill-daoyin-chufang.md) |
 
 #### 第 5 章 · 柔韧不是拉得越开越好，是关节在该动的地方动、该稳的地方稳
 
@@ -7767,8 +7767,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 力量练的是能不能做，耐力练的是能做多久 · 提示词 | — | 1056 | [`prompt-06-jili-naili.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/06-jili-naili/outputs/prompt-06-jili-naili.md) |
-| skill | 力量练的是能不能做，耐力练的是能做多久 | 力量练的是能不能做，耐力练的是能做多久——按「力量与耐力是两种代价，不能同时拉满 → 肌肉在中医里的位置：脾所主，阳明所养 → 抗阻的五个变量，第五个最常被漏 → 老年人的力量训练：起身就是最好的动作」走一遍本章判据 | 950 | [`skill-jili-naili.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/06-jili-naili/outputs/skill-jili-naili.md) |
+| prompt | 力量练的是能不能做，耐力练的是能做多久 · 提示词 | — | 1055 | [`prompt-06-jili-naili.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/06-jili-naili/outputs/prompt-06-jili-naili.md) |
+| skill | 力量练的是能不能做，耐力练的是能做多久 | 力量练的是能不能做，耐力练的是能做多久——按「力量与耐力是两种代价，不能同时拉满 → 肌肉在中医里的位置：脾所主，阳明所养 → 抗阻的五个变量，第五个最常被漏 → 老年人的力量训练：起身就是最好的动作」走一遍本章判据 | 949 | [`skill-jili-naili.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/06-jili-naili/outputs/skill-jili-naili.md) |
 
 #### 第 7 章 · 跌倒不是意外，是一次没通过的压力测试
 
@@ -7785,8 +7785,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 损伤处理的第一件事不是止痛，是判断这能不能由你处理 · 提示词 | — | 1063 | [`prompt-08-shanghai-yufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/08-shanghai-yufang/outputs/prompt-08-shanghai-yufang.md) |
-| skill | 损伤处理的第一件事不是止痛，是判断这能不能由你处理 | 损伤处理的第一件事不是止痛，是判断这能不能由你处理——按「损伤只有两类成因，处理完全不同 → 预防的四个抓手，热身只是其中之一 → 急性期：两个极端都错 → 康复三段：每一段都有晋级的判据」走一遍本章判据 | 956 | [`skill-shanghai-yufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/08-shanghai-yufang/outputs/skill-shanghai-yufang.md) |
+| prompt | 损伤处理的第一件事不是止痛，是判断这能不能由你处理 · 提示词 | — | 1035 | [`prompt-08-shanghai-yufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/08-shanghai-yufang/outputs/prompt-08-shanghai-yufang.md) |
+| skill | 损伤处理的第一件事不是止痛，是判断这能不能由你处理 | 损伤处理的第一件事不是止痛，是判断这能不能由你处理——按「损伤只有两类成因，处理完全不同 → 预防的四个抓手，热身只是其中之一 → 急性期：两个极端都错 → 康复三段：每一段都有晋级的判据」走一遍本章判据 | 928 | [`skill-shanghai-yufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/08-shanghai-yufang/outputs/skill-shanghai-yufang.md) |
 
 ### 骨伤解剖学
 
@@ -7892,8 +7892,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 正骨先有程序，才有流派 · 提示词 | — | 975 | [`prompt-01-jianshi-bingyin.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/01-jianshi-bingyin/outputs/prompt-01-jianshi-bingyin.md) |
-| skill | 正骨先有程序，才有流派 | 正骨先有程序，才有流派——按「分科是被病例逼出来的 → 《内经》给的三块地基 → 蔺道人：第一部把骨折写成流程的书 → 八法与「筋骨并重」」走一遍本章判据 | 875 | [`skill-jianshi-bingyin.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/01-jianshi-bingyin/outputs/skill-jianshi-bingyin.md) |
+| prompt | 正骨先有程序，才有流派 · 提示词 | — | 994 | [`prompt-01-jianshi-bingyin.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/01-jianshi-bingyin/outputs/prompt-01-jianshi-bingyin.md) |
+| skill | 正骨先有程序，才有流派 | 正骨先有程序，才有流派——按「分科是被病例逼出来的 → 《内经》给的三块地基 → 蔺道人：第一部把骨折写成流程的书 → 八法与「筋骨并重」」走一遍本章判据 | 894 | [`skill-jianshi-bingyin.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/01-jianshi-bingyin/outputs/skill-jianshi-bingyin.md) |
 
 #### 第 2 章 · 影像能看见骨折线，看不见病人是怎么伤的
 
@@ -7901,8 +7901,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 影像能看见骨折线，看不见病人是怎么伤的 · 提示词 | — | 939 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
-| skill | 影像能看见骨折线，看不见病人是怎么伤的 | 影像能看见骨折线，看不见病人是怎么伤的——按「问诊：把暴力还原成一个向量 → 望诊：先退后一步看整体 → 切诊与量诊：手是最早的影像 → 特殊检查：每个动作只回答一个问题」走一遍本章判据 | 833 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
+| prompt | 影像能看见骨折线，看不见病人是怎么伤的 · 提示词 | — | 935 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
+| skill | 影像能看见骨折线，看不见病人是怎么伤的 | 影像能看见骨折线，看不见病人是怎么伤的——按「问诊：把暴力还原成一个向量 → 望诊：先退后一步看整体 → 切诊与量诊：手是最早的影像 → 特殊检查：每个动作只回答一个问题」走一遍本章判据 | 829 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
 | prompt | 关节病的体征长得很慢，判据必须写在流程里 · 提示词 | — | 943 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
 | skill | 关节病的体征长得很慢，判据必须写在流程里 | 关节病的体征长得很慢，判据必须写在流程里——按「问诊：时间轴比部位更早给出答案 → 望诊与触诊：分清「骨性」与「滑膜性」 → 量化的最小集合：五件事，每次一样 → 中医四诊在这一科的落点」走一遍本章判据 | 844 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
 
@@ -7912,8 +7912,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 治疗的次序比方法清单重要 · 提示词 | — | 1042 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
-| skill | 治疗的次序比方法清单重要 | 治疗的次序比方法清单重要——按「八法：先治骨，再治筋 → 复位：标准是「够用」，不是「对得齐」 → 固定：五种工具，五种代价 → 药物：三期辨证，先辨虚实」走一遍本章判据 | 940 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
+| prompt | 治疗的次序比方法清单重要 · 提示词 | — | 991 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
+| skill | 治疗的次序比方法清单重要 | 治疗的次序比方法清单重要——按「八法：先治骨，再治筋 → 复位：标准是「够用」，不是「对得齐」 → 固定：五种工具，五种代价 → 药物：三期辨证，先辨虚实」走一遍本章判据 | 889 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
 | prompt | 治疗不是选项的堆叠，是先分层、再分期、后选法 · 提示词 | — | 974 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
 | skill | 治疗不是选项的堆叠，是先分层、再分期、后选法 | 治疗不是选项的堆叠，是先分层、再分期、后选法——按「三层与三期：先决定「治哪一层」 → 内治：方从法出，法从证出，但别把内治当全部 → 外治：它作用在皮、筋、络，不在骨 → 关节镜与置换：适应证窄，边界清楚」走一遍本章判据 | 870 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
 
@@ -7923,8 +7923,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 急救的第一个动作不是接骨 · 提示词 | — | 1050 | [`prompt-04-chuangshang-jijiu.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/04-chuangshang-jijiu/outputs/prompt-04-chuangshang-jijiu.md) |
-| skill | 急救的第一个动作不是接骨 | 急救的第一个动作不是接骨——按「现场评估：先保己，再保人 → 大出血与休克：先止血，再谈别的 → 开放伤：不要在现场探查 → 固定与搬运：固定的目的是「不再动」」走一遍本章判据 | 951 | [`skill-chuangshang-jijiu.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/04-chuangshang-jijiu/outputs/skill-chuangshang-jijiu.md) |
+| prompt | 急救的第一个动作不是接骨 · 提示词 | — | 952 | [`prompt-04-chuangshang-jijiu.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/04-chuangshang-jijiu/outputs/prompt-04-chuangshang-jijiu.md) |
+| skill | 急救的第一个动作不是接骨 | 急救的第一个动作不是接骨——按「现场评估：先保己，再保人 → 大出血与休克：先止血，再谈别的 → 开放伤：不要在现场探查 → 固定与搬运：固定的目的是「不再动」」走一遍本章判据 | 853 | [`skill-chuangshang-jijiu.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/04-chuangshang-jijiu/outputs/skill-chuangshang-jijiu.md) |
 
 #### 第 5 章 · 上肢骨折的难点不在接骨，在功能
 
@@ -7941,8 +7941,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 下肢骨折先算血，再算骨 · 提示词 | — | 1019 | [`prompt-06-guzhe-er.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/06-guzhe-er/outputs/prompt-06-guzhe-er.md) |
-| skill | 下肢骨折先算血，再算骨 | 下肢骨折先算血，再算骨——按「下肢的目标：负重、力线、长度 → 髋部：两种骨折，两套逻辑 → 股骨干与膝：失血、栓塞、关节面 → 小腿与踝：软组织决定方案」走一遍本章判据 | 912 | [`skill-guzhe-er.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/06-guzhe-er/outputs/skill-guzhe-er.md) |
+| prompt | 下肢骨折先算血，再算骨 · 提示词 | — | 982 | [`prompt-06-guzhe-er.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/06-guzhe-er/outputs/prompt-06-guzhe-er.md) |
+| skill | 下肢骨折先算血，再算骨 | 下肢骨折先算血，再算骨——按「下肢的目标：负重、力线、长度 → 髋部：两种骨折，两套逻辑 → 股骨干与膝：失血、栓塞、关节面 → 小腿与踝：软组织决定方案」走一遍本章判据 | 875 | [`skill-guzhe-er.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/06-guzhe-er/outputs/skill-guzhe-er.md) |
 
 #### 第 7 章 · 脱位是关节的事，后果常在关节外
 
@@ -7950,8 +7950,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脱位是关节的事，后果常在关节外 · 提示词 | — | 896 | [`prompt-07-tuowei.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/07-tuowei/outputs/prompt-07-tuowei.md) |
-| skill | 脱位是关节的事，后果常在关节外 | 脱位是关节的事，后果常在关节外——按「定义、分类与病理 → 复位的一般原则：松弛、牵引、顺着路径回去 → 肩与肘：两个最常见的部位 → 髋、膝、踝与颞下颌」走一遍本章判据 | 783 | [`skill-tuowei.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/07-tuowei/outputs/skill-tuowei.md) |
+| prompt | 脱位是关节的事，后果常在关节外 · 提示词 | — | 868 | [`prompt-07-tuowei.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/07-tuowei/outputs/prompt-07-tuowei.md) |
+| skill | 脱位是关节的事，后果常在关节外 | 脱位是关节的事，后果常在关节外——按「定义、分类与病理 → 复位的一般原则：松弛、牵引、顺着路径回去 → 肩与肘：两个最常见的部位 → 髋、膝、踝与颞下颌」走一遍本章判据 | 755 | [`skill-tuowei.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/07-tuowei/outputs/skill-tuowei.md) |
 
 #### 第 8 章 · 筋伤的病人大多不需要手术，但都需要诊断
 
@@ -7959,8 +7959,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 筋伤的病人大多不需要手术，但都需要诊断 · 提示词 | — | 908 | [`prompt-08-jinshang.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/08-jinshang/outputs/prompt-08-jinshang.md) |
-| skill | 筋伤的病人大多不需要手术，但都需要诊断 | 筋伤的病人大多不需要手术，但都需要诊断——按「范围与病机：筋是什么 → 诊断：先把定位做出来 → 颈肩肘腕：四个高频部位 → 腰与下肢：红旗先摆出来」走一遍本章判据 | 793 | [`skill-jinshang.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/08-jinshang/outputs/skill-jinshang.md) |
+| prompt | 筋伤的病人大多不需要手术，但都需要诊断 · 提示词 | — | 911 | [`prompt-08-jinshang.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/08-jinshang/outputs/prompt-08-jinshang.md) |
+| skill | 筋伤的病人大多不需要手术，但都需要诊断 | 筋伤的病人大多不需要手术，但都需要诊断——按「范围与病机：筋是什么 → 诊断：先把定位做出来 → 颈肩肘腕：四个高频部位 → 腰与下肢：红旗先摆出来」走一遍本章判据 | 796 | [`skill-jinshang.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/08-jinshang/outputs/skill-jinshang.md) |
 
 #### 第 9 章 · 内伤看不见伤口，骨病不总是外伤
 
@@ -7968,8 +7968,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内伤看不见伤口，骨病不总是外伤 · 提示词 | — | 973 | [`prompt-09-neishang-gubing.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/09-neishang-gubing/outputs/prompt-09-neishang-gubing.md) |
-| skill | 内伤看不见伤口，骨病不总是外伤 | 内伤看不见伤口，骨病不总是外伤——按「内伤的范围与病机 → 头与胸：两个最容易「看着还好」的部位 → 腹与骨盆：反复查体，一次正常不算数 → 骨痈疽与骨痨：两类「不是外伤」的骨病」走一遍本章判据 | 869 | [`skill-neishang-gubing.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/09-neishang-gubing/outputs/skill-neishang-gubing.md) |
+| prompt | 内伤看不见伤口，骨病不总是外伤 · 提示词 | — | 957 | [`prompt-09-neishang-gubing.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/09-neishang-gubing/outputs/prompt-09-neishang-gubing.md) |
+| skill | 内伤看不见伤口，骨病不总是外伤 | 内伤看不见伤口，骨病不总是外伤——按「内伤的范围与病机 → 头与胸：两个最容易「看着还好」的部位 → 腹与骨盆：反复查体，一次正常不算数 → 骨痈疽与骨痨：两类「不是外伤」的骨病」走一遍本章判据 | 853 | [`skill-neishang-gubing.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/09-neishang-gubing/outputs/skill-neishang-gubing.md) |
 
 #### 第 10 章 · 康复不是治疗之后，是治疗的一部分
 
@@ -7977,8 +7977,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 康复不是治疗之后，是治疗的一部分 · 提示词 | — | 933 | [`prompt-10-kangfu-shuzihua.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/10-kangfu-shuzihua/outputs/prompt-10-kangfu-shuzihua.md) |
-| skill | 康复不是治疗之后，是治疗的一部分 | 康复不是治疗之后，是治疗的一部分——按「目标与评定：先有基线，才谈进步 → 分期康复：与愈合同步，而不是与日历同步 → 中医手段：导引、推拿、针灸、外治 → 转介与协作：康复不是一个人的活」走一遍本章判据 | 827 | [`skill-kangfu-shuzihua.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/10-kangfu-shuzihua/outputs/skill-kangfu-shuzihua.md) |
+| prompt | 康复不是治疗之后，是治疗的一部分 · 提示词 | — | 983 | [`prompt-10-kangfu-shuzihua.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/10-kangfu-shuzihua/outputs/prompt-10-kangfu-shuzihua.md) |
+| skill | 康复不是治疗之后，是治疗的一部分 | 康复不是治疗之后，是治疗的一部分——按「目标与评定：先有基线，才谈进步 → 分期康复：与愈合同步，而不是与日历同步 → 中医手段：导引、推拿、针灸、外治 → 转介与协作：康复不是一个人的活」走一遍本章判据 | 877 | [`skill-kangfu-shuzihua.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/10-kangfu-shuzihua/outputs/skill-kangfu-shuzihua.md) |
 
 ### 创伤急救学
 
@@ -7990,8 +7990,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 急救的第一分钟不救任何人，只做判断 · 提示词 | — | 924 | [`prompt-01-jijiu-gailun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/01-jijiu-gailun/outputs/prompt-01-jijiu-gailun.md) |
-| skill | 急救的第一分钟不救任何人，只做判断 | 急救的第一分钟不救任何人，只做判断——按「三个死亡高峰，只有两个是现场能碰的 → 评估不是体检，是把人排进一个次序 → 检伤分类：当伤员比资源多，顺序就变成伦理 → 机制优先：三条线索决定送哪里」走一遍本章判据 | 822 | [`skill-jijiu-gailun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/01-jijiu-gailun/outputs/skill-jijiu-gailun.md) |
+| prompt | 急救的第一分钟不救任何人，只做判断 · 提示词 | — | 951 | [`prompt-01-jijiu-gailun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/01-jijiu-gailun/outputs/prompt-01-jijiu-gailun.md) |
+| skill | 急救的第一分钟不救任何人，只做判断 | 急救的第一分钟不救任何人，只做判断——按「三个死亡高峰，只有两个是现场能碰的 → 评估不是体检，是把人排进一个次序 → 检伤分类：当伤员比资源多，顺序就变成伦理 → 机制优先：三条线索决定送哪里」走一遍本章判据 | 849 | [`skill-jijiu-gailun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/01-jijiu-gailun/outputs/skill-jijiu-gailun.md) |
 
 #### 第 2 章 · 搬运不是把人抬走，是把断端抬走
 
@@ -7999,8 +7999,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 搬运不是把人抬走，是把断端抬走 · 提示词 | — | 928 | [`prompt-02-xianchang-huli.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/02-xianchang-huli/outputs/prompt-02-xianchang-huli.md) |
-| skill | 搬运不是把人抬走，是把断端抬走 | 搬运不是把人抬走，是把断端抬走——按「先保己：现场安全是操作的第零步 → 固定：目的只有一个，让断端不再动 → 搬运：体位是治疗的一部分 → 卡困解救：先救人，还是先救腿」走一遍本章判据 | 830 | [`skill-xianchang-huli.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/02-xianchang-huli/outputs/skill-xianchang-huli.md) |
+| prompt | 搬运不是把人抬走，是把断端抬走 · 提示词 | — | 954 | [`prompt-02-xianchang-huli.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/02-xianchang-huli/outputs/prompt-02-xianchang-huli.md) |
+| skill | 搬运不是把人抬走，是把断端抬走 | 搬运不是把人抬走，是把断端抬走——按「先保己：现场安全是操作的第零步 → 固定：目的只有一个，让断端不再动 → 搬运：体位是治疗的一部分 → 卡困解救：先救人，还是先救腿」走一遍本章判据 | 856 | [`skill-xianchang-huli.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/02-xianchang-huli/outputs/skill-xianchang-huli.md) |
 
 #### 第 3 章 · 止住看得见的血，盯住看不见的血
 
@@ -8008,8 +8008,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 止住看得见的血，盯住看不见的血 · 提示词 | — | 944 | [`prompt-03-chuxue-shuke.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/03-chuxue-shuke/outputs/prompt-03-chuxue-shuke.md) |
-| skill | 止住看得见的血，盯住看不见的血 | 止住看得见的血，盯住看不见的血——按「出血分三类，处理逻辑完全不同 → 止血的阶梯：从最简单到最极端 → 休克：识别靠组合，不靠血压 → 五个"看不见"的出血腔」走一遍本章判据 | 844 | [`skill-chuxue-shuke.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/03-chuxue-shuke/outputs/skill-chuxue-shuke.md) |
+| prompt | 止住看得见的血，盯住看不见的血 · 提示词 | — | 900 | [`prompt-03-chuxue-shuke.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/03-chuxue-shuke/outputs/prompt-03-chuxue-shuke.md) |
+| skill | 止住看得见的血，盯住看不见的血 | 止住看得见的血，盯住看不见的血——按「出血分三类，处理逻辑完全不同 → 止血的阶梯：从最简单到最极端 → 休克：识别靠组合，不靠血压 → 五个"看不见"的出血腔」走一遍本章判据 | 800 | [`skill-chuxue-shuke.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/03-chuxue-shuke/outputs/skill-chuxue-shuke.md) |
 
 #### 第 4 章 · 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动"
 
@@ -8017,8 +8017,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动" · 提示词 | — | 1027 | [`prompt-04-lunao-jizhu.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/04-lunao-jizhu/outputs/prompt-04-lunao-jizhu.md) |
-| skill | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动" | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动"——按「意识：绝对值不重要，趋势才重要 → 瞳孔：只做"两次比较" → 颅内压升高：三个动作，一条禁令 → 颅脑伤的分层：三类人，三种去向」走一遍本章判据 | 916 | [`skill-lunao-jizhu.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/04-lunao-jizhu/outputs/skill-lunao-jizhu.md) |
+| prompt | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动" · 提示词 | — | 1082 | [`prompt-04-lunao-jizhu.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/04-lunao-jizhu/outputs/prompt-04-lunao-jizhu.md) |
+| skill | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动" | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动"——按「意识：绝对值不重要，趋势才重要 → 瞳孔：只做"两次比较" → 颅内压升高：三个动作，一条禁令 → 颅脑伤的分层：三类人，三种去向」走一遍本章判据 | 971 | [`skill-lunao-jizhu.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/04-lunao-jizhu/outputs/skill-lunao-jizhu.md) |
 
 #### 第 5 章 · 胸腹伤的死因，多半在体表看不见
 
@@ -8035,8 +8035,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四肢急救的成败，落在"末梢"两个字上 · 提示词 | — | 876 | [`prompt-06-sizhi-guzhe-tuowei.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/06-sizhi-guzhe-tuowei/outputs/prompt-06-sizhi-guzhe-tuowei.md) |
-| skill | 四肢急救的成败，落在"末梢"两个字上 | 四肢急救的成败，落在"末梢"两个字上——按「先看末梢，再谈骨折 → 开放骨折：院前只做三件事 → 脱位：时间就是血管 → 骨筋膜室综合征：痛得"不相称"就是信号」走一遍本章判据 | 779 | [`skill-sizhi-guzhe-tuowei.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/06-sizhi-guzhe-tuowei/outputs/skill-sizhi-guzhe-tuowei.md) |
+| prompt | 四肢急救的成败，落在"末梢"两个字上 · 提示词 | — | 910 | [`prompt-06-sizhi-guzhe-tuowei.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/06-sizhi-guzhe-tuowei/outputs/prompt-06-sizhi-guzhe-tuowei.md) |
+| skill | 四肢急救的成败，落在"末梢"两个字上 | 四肢急救的成败，落在"末梢"两个字上——按「先看末梢，再谈骨折 → 开放骨折：院前只做三件事 → 脱位：时间就是血管 → 骨筋膜室综合征：痛得"不相称"就是信号」走一遍本章判据 | 813 | [`skill-sizhi-guzhe-tuowei.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/06-sizhi-guzhe-tuowei/outputs/skill-sizhi-guzhe-tuowei.md) |
 
 #### 第 7 章 · 挤压伤的危险，在松开的瞬间
 
@@ -8053,8 +8053,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 灾难现场最稀缺的不是技术，是"谁先走"的决定 · 提示词 | — | 1013 | [`prompt-08-zainan-zhuanyun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/08-zainan-zhuanyun/outputs/prompt-08-zainan-zhuanyun.md) |
-| skill | 灾难现场最稀缺的不是技术，是"谁先走"的决定 | 灾难现场最稀缺的不是技术，是"谁先走"的决定——按「灾难的医学定义：需求瞬间超过资源 → 检伤分类：把"谁最重"换成"谁最该先走" → 转运：不是越快越好，是分级与匹配 → 交接：灾难中最容易断裂的一环」走一遍本章判据 | 909 | [`skill-zainan-zhuanyun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/08-zainan-zhuanyun/outputs/skill-zainan-zhuanyun.md) |
+| prompt | 灾难现场最稀缺的不是技术，是"谁先走"的决定 · 提示词 | — | 1025 | [`prompt-08-zainan-zhuanyun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/08-zainan-zhuanyun/outputs/prompt-08-zainan-zhuanyun.md) |
+| skill | 灾难现场最稀缺的不是技术，是"谁先走"的决定 | 灾难现场最稀缺的不是技术，是"谁先走"的决定——按「灾难的医学定义：需求瞬间超过资源 → 检伤分类：把"谁最重"换成"谁最该先走" → 转运：不是越快越好，是分级与匹配 → 交接：灾难中最容易断裂的一环」走一遍本章判据 | 921 | [`skill-zainan-zhuanyun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/08-zainan-zhuanyun/outputs/skill-zainan-zhuanyun.md) |
 
 ### 运动医学与损伤防护
 
@@ -8066,10 +8066,10 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 · 提示词 | — | 968 | [`prompt-01-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/prompt-01-gailun.md) |
-| skill | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作——按「四个传统，四套判据语言 → 损伤是负荷与承受力的一次错配 → 三个时间尺度：即刻、组织、赛季 → 判据要落在可观察的动作上」走一遍本章判据 | 845 | [`skill-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/skill-gailun.md) |
-| prompt | 支具不治病，它改变的是力的分配 · 提示词 | — | 1014 | [`prompt-01-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/prompt-01-gailun.md) |
-| skill | 支具不治病，它改变的是力的分配 | 支具不治病，它改变的是力的分配——按「康复工程解决的是功能差，不是病灶 → 四种作用：限制、替代、矫正，以及最常被漏掉的代偿 → 三点固定：所有外固定的共同几何 → 约束度：支具的「剂量」」走一遍本章判据 | 905 | [`skill-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/skill-gailun.md) |
+| prompt | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 · 提示词 | — | 1035 | [`prompt-01-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/prompt-01-gailun.md) |
+| skill | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作——按「四个传统，四套判据语言 → 损伤是负荷与承受力的一次错配 → 三个时间尺度：即刻、组织、赛季 → 判据要落在可观察的动作上」走一遍本章判据 | 912 | [`skill-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/skill-gailun.md) |
+| prompt | 支具不治病，它改变的是力的分配 · 提示词 | — | 1024 | [`prompt-01-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/prompt-01-gailun.md) |
+| skill | 支具不治病，它改变的是力的分配 | 支具不治病，它改变的是力的分配——按「康复工程解决的是功能差，不是病灶 → 四种作用：限制、替代、矫正，以及最常被漏掉的代偿 → 三点固定：所有外固定的共同几何 → 约束度：支具的「剂量」」走一遍本章判据 | 915 | [`skill-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/skill-gailun.md) |
 
 #### 第 2 章 · 分类的价值不在名字起得准，在这一刀切下去处理方案会跟着变
 
@@ -8086,8 +8086,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替 · 提示词 | — | 942 | [`prompt-03-pinggu-yingxiang.md`](../departments/04-gushang/05-yundong-yixue/chapters/03-pinggu-yingxiang/outputs/prompt-03-pinggu-yingxiang.md) |
-| skill | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替 | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替——按「三条信息线，各有各的盲区 → 机制问诊：五个必须问清的问题 → 查体三段：先排除，再定位，最后定量 → 影像：选它的理由是它会改变处理」走一遍本章判据 | 829 | [`skill-pinggu-yingxiang.md`](../departments/04-gushang/05-yundong-yixue/chapters/03-pinggu-yingxiang/outputs/skill-pinggu-yingxiang.md) |
+| prompt | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替 · 提示词 | — | 943 | [`prompt-03-pinggu-yingxiang.md`](../departments/04-gushang/05-yundong-yixue/chapters/03-pinggu-yingxiang/outputs/prompt-03-pinggu-yingxiang.md) |
+| skill | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替 | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替——按「三条信息线，各有各的盲区 → 机制问诊：五个必须问清的问题 → 查体三段：先排除，再定位，最后定量 → 影像：选它的理由是它会改变处理」走一遍本章判据 | 830 | [`skill-pinggu-yingxiang.md`](../departments/04-gushang/05-yundong-yixue/chapters/03-pinggu-yingxiang/outputs/skill-pinggu-yingxiang.md) |
 
 #### 第 4 章 · 冰敷退场不是因为冷不好，是因为「先消炎」这个前提被换掉了
 
@@ -8122,8 +8122,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍 · 提示词 | — | 960 | [`prompt-07-fanghu-xunlian.md`](../departments/04-gushang/05-yundong-yixue/chapters/07-fanghu-xunlian/outputs/prompt-07-fanghu-xunlian.md) |
-| skill | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍 | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍——按「筛查的目的不是预测受伤，是找出可改变的因素 → 三层筛查：活动度、力量、动作 → 热身的结构：为什么顺序比内容重要 → 力量与神经肌肉控制：练什么才真的减少损伤」走一遍本章判据 | 844 | [`skill-fanghu-xunlian.md`](../departments/04-gushang/05-yundong-yixue/chapters/07-fanghu-xunlian/outputs/skill-fanghu-xunlian.md) |
+| prompt | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍 · 提示词 | — | 961 | [`prompt-07-fanghu-xunlian.md`](../departments/04-gushang/05-yundong-yixue/chapters/07-fanghu-xunlian/outputs/prompt-07-fanghu-xunlian.md) |
+| skill | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍 | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍——按「筛查的目的不是预测受伤，是找出可改变的因素 → 三层筛查：活动度、力量、动作 → 热身的结构：为什么顺序比内容重要 → 力量与神经肌肉控制：练什么才真的减少损伤」走一遍本章判据 | 845 | [`skill-fanghu-xunlian.md`](../departments/04-gushang/05-yundong-yixue/chapters/07-fanghu-xunlian/outputs/skill-fanghu-xunlian.md) |
 
 #### 第 8 章 · 能上场不是判据，能在这个强度下反复出现而不出问题才是
 
@@ -8144,8 +8144,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 正骨是一门判断的学问，不是一套手法的目录 · 提示词 | — | 949 | [`prompt-01-xulun-lilun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/01-xulun-lilun/outputs/prompt-01-xulun-lilun.md) |
-| skill | 正骨是一门判断的学问，不是一套手法的目录 | 正骨是一门判断的学问，不是一套手法的目录——按「把「正骨」还原成三个动作 → 筋与骨是一个问题的两面 → 手法的边界先于手法的技巧 → 「复位漂亮」不是终点」走一遍本章判据 | 843 | [`skill-xulun-lilun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/01-xulun-lilun/outputs/skill-xulun-lilun.md) |
+| prompt | 正骨是一门判断的学问，不是一套手法的目录 · 提示词 | — | 972 | [`prompt-01-xulun-lilun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/01-xulun-lilun/outputs/prompt-01-xulun-lilun.md) |
+| skill | 正骨是一门判断的学问，不是一套手法的目录 | 正骨是一门判断的学问，不是一套手法的目录——按「把「正骨」还原成三个动作 → 筋与骨是一个问题的两面 → 手法的边界先于手法的技巧 → 「复位漂亮」不是终点」走一遍本章判据 | 862 | [`skill-xulun-lilun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/01-xulun-lilun/outputs/skill-xulun-lilun.md) |
 
 #### 第 2 章 · 手法的四个变量：体位、着力点、方向、幅度
 
@@ -8153,8 +8153,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手法的四个变量：体位、着力点、方向、幅度 · 提示词 | — | 946 | [`prompt-02-shoufa-gailun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/02-shoufa-gailun/outputs/prompt-02-shoufa-gailun.md) |
-| skill | 手法的四个变量：体位、着力点、方向、幅度 | 手法的四个变量：体位、着力点、方向、幅度——按「手摸心会：手能拿到片子拿不到的信息 → 四个变量：把手感拆成可以写下来的东西 → 助手不是配角 → 手法分三级，风险也分三级」走一遍本章判据 | 842 | [`skill-shoufa-gailun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/02-shoufa-gailun/outputs/skill-shoufa-gailun.md) |
+| prompt | 手法的四个变量：体位、着力点、方向、幅度 · 提示词 | — | 967 | [`prompt-02-shoufa-gailun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/02-shoufa-gailun/outputs/prompt-02-shoufa-gailun.md) |
+| skill | 手法的四个变量：体位、着力点、方向、幅度 | 手法的四个变量：体位、着力点、方向、幅度——按「手摸心会：手能拿到片子拿不到的信息 → 四个变量：把手感拆成可以写下来的东西 → 助手不是配角 → 手法分三级，风险也分三级」走一遍本章判据 | 859 | [`skill-shoufa-gailun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/02-shoufa-gailun/outputs/skill-shoufa-gailun.md) |
 
 #### 第 3 章 · 八法的次序比八法的名目重要
 
@@ -8162,8 +8162,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 八法的次序比八法的名目重要 · 提示词 | — | 846 | [`prompt-03-zhenggu-bafa.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/03-zhenggu-bafa/outputs/prompt-03-zhenggu-bafa.md) |
-| skill | 八法的次序比八法的名目重要 | 八法的次序比八法的名目重要——按「八法是三组，不是八个并列动词 → 摸法居首，因为信息先于动作 → 接法与「欲合先离，离而复合」 → 端与提，按与摩：两组容易混淆的分工」走一遍本章判据 | 748 | [`skill-zhenggu-bafa.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/03-zhenggu-bafa/outputs/skill-zhenggu-bafa.md) |
+| prompt | 八法的次序比八法的名目重要 · 提示词 | — | 867 | [`prompt-03-zhenggu-bafa.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/03-zhenggu-bafa/outputs/prompt-03-zhenggu-bafa.md) |
+| skill | 八法的次序比八法的名目重要 | 八法的次序比八法的名目重要——按「八法是三组，不是八个并列动词 → 摸法居首，因为信息先于动作 → 接法与「欲合先离，离而复合」 → 端与提，按与摩：两组容易混淆的分工」走一遍本章判据 | 765 | [`skill-zhenggu-bafa.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/03-zhenggu-bafa/outputs/skill-zhenggu-bafa.md) |
 
 #### 第 4 章 · 复位的成功标准写在功能里，不写在片子上
 
@@ -8171,8 +8171,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 复位的成功标准写在功能里，不写在片子上 · 提示词 | — | 810 | [`prompt-04-guzhe-zonglun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/04-guzhe-zonglun/outputs/prompt-04-guzhe-zonglun.md) |
-| skill | 复位的成功标准写在功能里，不写在片子上 | 复位的成功标准写在功能里，不写在片子上——按「两种复位标准，两种目标 → 复位前的四查 → 什么情况下不动手 → 夹缚的原理：不是把肢体绑住」走一遍本章判据 | 707 | [`skill-guzhe-zonglun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/04-guzhe-zonglun/outputs/skill-guzhe-zonglun.md) |
+| prompt | 复位的成功标准写在功能里，不写在片子上 · 提示词 | — | 831 | [`prompt-04-guzhe-zonglun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/04-guzhe-zonglun/outputs/prompt-04-guzhe-zonglun.md) |
+| skill | 复位的成功标准写在功能里，不写在片子上 | 复位的成功标准写在功能里，不写在片子上——按「两种复位标准，两种目标 → 复位前的四查 → 什么情况下不动手 → 夹缚的原理：不是把肢体绑住」走一遍本章判据 | 724 | [`skill-guzhe-zonglun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/04-guzhe-zonglun/outputs/skill-guzhe-zonglun.md) |
 
 #### 第 5 章 · 上肢的目标函数是「手能到该到的地方」
 
@@ -8180,8 +8180,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 上肢的目标函数是「手能到该到的地方」 · 提示词 | — | 813 | [`prompt-05-shangzhi-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/05-shangzhi-guzhe/outputs/prompt-05-shangzhi-guzhe.md) |
-| skill | 上肢的目标函数是「手能到该到的地方」 | 上肢的目标函数是「手能到该到的地方」——按「上肢不负重，所以标准是「到得了」 → 肩胛带与锁骨：先查旁边的结构 → 肱骨：三段，三种麻烦 → 前臂是一个环」走一遍本章判据 | 712 | [`skill-shangzhi-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/05-shangzhi-guzhe/outputs/skill-shangzhi-guzhe.md) |
+| prompt | 上肢的目标函数是「手能到该到的地方」 · 提示词 | — | 834 | [`prompt-05-shangzhi-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/05-shangzhi-guzhe/outputs/prompt-05-shangzhi-guzhe.md) |
+| skill | 上肢的目标函数是「手能到该到的地方」 | 上肢的目标函数是「手能到该到的地方」——按「上肢不负重，所以标准是「到得了」 → 肩胛带与锁骨：先查旁边的结构 → 肱骨：三段，三种麻烦 → 前臂是一个环」走一遍本章判据 | 729 | [`skill-shangzhi-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/05-shangzhi-guzhe/outputs/skill-shangzhi-guzhe.md) |
 
 #### 第 6 章 · 下肢的第一标准是能承重，第二才是对线
 
@@ -8189,8 +8189,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 下肢的第一标准是能承重，第二才是对线 · 提示词 | — | 846 | [`prompt-06-xiazhi-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/06-xiazhi-guzhe/outputs/prompt-06-xiazhi-guzhe.md) |
-| skill | 下肢的第一标准是能承重，第二才是对线 | 下肢的第一标准是能承重，第二才是对线——按「负重改变了一切 → 肌肉是复位的敌人 → 股骨颈与转子间：两种命运 → 股骨干与胫腓骨：出血、压力与开放」走一遍本章判据 | 743 | [`skill-xiazhi-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/06-xiazhi-guzhe/outputs/skill-xiazhi-guzhe.md) |
+| prompt | 下肢的第一标准是能承重，第二才是对线 · 提示词 | — | 867 | [`prompt-06-xiazhi-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/06-xiazhi-guzhe/outputs/prompt-06-xiazhi-guzhe.md) |
+| skill | 下肢的第一标准是能承重，第二才是对线 | 下肢的第一标准是能承重，第二才是对线——按「负重改变了一切 → 肌肉是复位的敌人 → 股骨颈与转子间：两种命运 → 股骨干与胫腓骨：出血、压力与开放」走一遍本章判据 | 760 | [`skill-xiazhi-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/06-xiazhi-guzhe/outputs/skill-xiazhi-guzhe.md) |
 
 #### 第 7 章 · 躯干的正骨，底线是不制造第二个损伤
 
@@ -8198,8 +8198,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 躯干的正骨，底线是不制造第二个损伤 · 提示词 | — | 890 | [`prompt-07-qugan-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/07-qugan-guzhe/outputs/prompt-07-qugan-guzhe.md) |
-| skill | 躯干的正骨，底线是不制造第二个损伤 | 躯干的正骨，底线是不制造第二个损伤——按「脊柱：先分类，再决定能不能碰 → 胸腰段：三种机制，三种形态 → 肋骨与骨盆：合并伤排在骨头前面 → 为什么这一章的手法清单几乎是空的」走一遍本章判据 | 787 | [`skill-qugan-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/07-qugan-guzhe/outputs/skill-qugan-guzhe.md) |
+| prompt | 躯干的正骨，底线是不制造第二个损伤 · 提示词 | — | 911 | [`prompt-07-qugan-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/07-qugan-guzhe/outputs/prompt-07-qugan-guzhe.md) |
+| skill | 躯干的正骨，底线是不制造第二个损伤 | 躯干的正骨，底线是不制造第二个损伤——按「脊柱：先分类，再决定能不能碰 → 胸腰段：三种机制，三种形态 → 肋骨与骨盆：合并伤排在骨头前面 → 为什么这一章的手法清单几乎是空的」走一遍本章判据 | 804 | [`skill-qugan-guzhe.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/07-qugan-guzhe/outputs/skill-qugan-guzhe.md) |
 
 #### 第 8 章 · 脱位复位成功的那一刻，评估才刚开始
 
@@ -8207,8 +8207,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脱位复位成功的那一刻，评估才刚开始 · 提示词 | — | 826 | [`prompt-08-guanjie-tuowei.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/08-guanjie-tuowei/outputs/prompt-08-guanjie-tuowei.md) |
-| skill | 脱位复位成功的那一刻，评估才刚开始 | 脱位复位成功的那一刻，评估才刚开始——按「脱位不只是关节的事 → 复位前的四件事 → 复位的基本原则 → 复位后评什么」走一遍本章判据 | 726 | [`skill-guanjie-tuowei.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/08-guanjie-tuowei/outputs/skill-guanjie-tuowei.md) |
+| prompt | 脱位复位成功的那一刻，评估才刚开始 · 提示词 | — | 847 | [`prompt-08-guanjie-tuowei.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/08-guanjie-tuowei/outputs/prompt-08-guanjie-tuowei.md) |
+| skill | 脱位复位成功的那一刻，评估才刚开始 | 脱位复位成功的那一刻，评估才刚开始——按「脱位不只是关节的事 → 复位前的四件事 → 复位的基本原则 → 复位后评什么」走一遍本章判据 | 743 | [`skill-guanjie-tuowei.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/08-guanjie-tuowei/outputs/skill-guanjie-tuowei.md) |
 
 #### 第 9 章 · 筋伤不是「没有骨折」，是另一类损伤
 
@@ -8216,8 +8216,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 筋伤不是「没有骨折」，是另一类损伤 · 提示词 | — | 844 | [`prompt-09-jinshang-zonglun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/09-jinshang-zonglun/outputs/prompt-09-jinshang-zonglun.md) |
-| skill | 筋伤不是「没有骨折」，是另一类损伤 | 筋伤不是「没有骨折」，是另一类损伤——按「「筋」在今天的含义 → 「筋出槽」与「骨错缝」：两个需要小心使用的词 → 急性筋伤：出血、肿胀与「早动」的边界 → 慢性筋伤：劳损、粘连与代偿」走一遍本章判据 | 746 | [`skill-jinshang-zonglun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/09-jinshang-zonglun/outputs/skill-jinshang-zonglun.md) |
+| prompt | 筋伤不是「没有骨折」，是另一类损伤 · 提示词 | — | 866 | [`prompt-09-jinshang-zonglun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/09-jinshang-zonglun/outputs/prompt-09-jinshang-zonglun.md) |
+| skill | 筋伤不是「没有骨折」，是另一类损伤 | 筋伤不是「没有骨折」，是另一类损伤——按「「筋」在今天的含义 → 「筋出槽」与「骨错缝」：两个需要小心使用的词 → 急性筋伤：出血、肿胀与「早动」的边界 → 慢性筋伤：劳损、粘连与代偿」走一遍本章判据 | 764 | [`skill-jinshang-zonglun.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/09-jinshang-zonglun/outputs/skill-jinshang-zonglun.md) |
 
 #### 第 10 章 · 颈肩腰腿：手法收益最大，风险也最集中
 
@@ -8225,8 +8225,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 颈肩腰腿：手法收益最大，风险也最集中 · 提示词 | — | 809 | [`prompt-10-jingjian-yaotui.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/10-jingjian-yaotui/outputs/prompt-10-jingjian-yaotui.md) |
-| skill | 颈肩腰腿：手法收益最大，风险也最集中 | 颈肩腰腿：手法收益最大，风险也最集中——按「先分三类，再谈手法 → 颈椎：全书风险最高的一节 → 腰椎间盘突出：手法能改变什么 → 肩与膝：粘连、力线与载荷」走一遍本章判据 | 708 | [`skill-jingjian-yaotui.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/10-jingjian-yaotui/outputs/skill-jingjian-yaotui.md) |
+| prompt | 颈肩腰腿：手法收益最大，风险也最集中 · 提示词 | — | 831 | [`prompt-10-jingjian-yaotui.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/10-jingjian-yaotui/outputs/prompt-10-jingjian-yaotui.md) |
+| skill | 颈肩腰腿：手法收益最大，风险也最集中 | 颈肩腰腿：手法收益最大，风险也最集中——按「先分三类，再谈手法 → 颈椎：全书风险最高的一节 → 腰椎间盘突出：手法能改变什么 → 肩与膝：粘连、力线与载荷」走一遍本章判据 | 726 | [`skill-jingjian-yaotui.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/10-jingjian-yaotui/outputs/skill-jingjian-yaotui.md) |
 
 #### 第 11 章 · 儿童不是小一号的成人，老人也不是老一号的成人
 
@@ -8234,8 +8234,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 儿童不是小一号的成人，老人也不是老一号的成人 · 提示词 | — | 853 | [`prompt-11-sizhi-xiaoer.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/11-sizhi-xiaoer/outputs/prompt-11-sizhi-xiaoer.md) |
-| skill | 儿童不是小一号的成人，老人也不是老一号的成人 | 儿童不是小一号的成人，老人也不是老一号的成人——按「骺板：儿童骨骼的第二个结构 → 儿童骨折的四种特殊性 → 桡骨头半脱位：一个十秒能解决的诊断 → 产伤与非意外伤害：两个不能回避的场景」走一遍本章判据 | 745 | [`skill-sizhi-xiaoer.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/11-sizhi-xiaoer/outputs/skill-sizhi-xiaoer.md) |
+| prompt | 儿童不是小一号的成人，老人也不是老一号的成人 · 提示词 | — | 878 | [`prompt-11-sizhi-xiaoer.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/11-sizhi-xiaoer/outputs/prompt-11-sizhi-xiaoer.md) |
+| skill | 儿童不是小一号的成人，老人也不是老一号的成人 | 儿童不是小一号的成人，老人也不是老一号的成人——按「骺板：儿童骨骼的第二个结构 → 儿童骨折的四种特殊性 → 桡骨头半脱位：一个十秒能解决的诊断 → 产伤与非意外伤害：两个不能回避的场景」走一遍本章判据 | 766 | [`skill-sizhi-xiaoer.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/11-sizhi-xiaoer/outputs/skill-sizhi-xiaoer.md) |
 
 #### 第 12 章 · 康复从受伤那天开始，不是治疗结束之后
 
@@ -8243,8 +8243,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 康复从受伤那天开始，不是治疗结束之后 · 提示词 | — | 778 | [`prompt-12-gubing-kangfu.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/12-gubing-kangfu/outputs/prompt-12-gubing-kangfu.md) |
-| skill | 康复从受伤那天开始，不是治疗结束之后 | 康复从受伤那天开始，不是治疗结束之后——按「「动静结合」的正解 → 三期练功的分界 → 关节僵硬：硬在哪里 → 骨病：手法在这里基本无用，且常常有害」走一遍本章判据 | 675 | [`skill-gubing-kangfu.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/12-gubing-kangfu/outputs/skill-gubing-kangfu.md) |
+| prompt | 康复从受伤那天开始，不是治疗结束之后 · 提示词 | — | 803 | [`prompt-12-gubing-kangfu.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/12-gubing-kangfu/outputs/prompt-12-gubing-kangfu.md) |
+| skill | 康复从受伤那天开始，不是治疗结束之后 | 康复从受伤那天开始，不是治疗结束之后——按「「动静结合」的正解 → 三期练功的分界 → 关节僵硬：硬在哪里 → 骨病：手法在这里基本无用，且常常有害」走一遍本章判据 | 696 | [`skill-gubing-kangfu.md`](../departments/04-gushang/06-zhongyi-zhenggu-xue/chapters/12-gubing-kangfu/outputs/skill-gubing-kangfu.md) |
 
 ### 中医筋伤学
 
@@ -8256,8 +8256,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 筋伤不是「软组织损伤」的同义词 · 提示词 | — | 902 | [`prompt-01-jinshang-zonglun.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/01-jinshang-zonglun/outputs/prompt-01-jinshang-zonglun.md) |
-| skill | 筋伤不是「软组织损伤」的同义词 | 筋伤不是「软组织损伤」的同义词——按「同一个「筋」字，三个观察距离 → 四类范围，四把尺子 → 为什么不能画等号：丢掉的五样东西 → 四条接口，划出边界」走一遍本章判据 | 806 | [`skill-jinshang-zonglun.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/01-jinshang-zonglun/outputs/skill-jinshang-zonglun.md) |
+| prompt | 筋伤不是「软组织损伤」的同义词 · 提示词 | — | 911 | [`prompt-01-jinshang-zonglun.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/01-jinshang-zonglun/outputs/prompt-01-jinshang-zonglun.md) |
+| skill | 筋伤不是「软组织损伤」的同义词 | 筋伤不是「软组织损伤」的同义词——按「同一个「筋」字，三个观察距离 → 四类范围，四把尺子 → 为什么不能画等号：丢掉的五样东西 → 四条接口，划出边界」走一遍本章判据 | 811 | [`skill-jinshang-zonglun.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/01-jinshang-zonglun/outputs/skill-jinshang-zonglun.md) |
 
 #### 第 2 章 · 分期的尺子是肿、痛、活动度，不是日历
 
@@ -8265,8 +8265,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分期的尺子是肿、痛、活动度，不是日历 · 提示词 | — | 932 | [`prompt-02-bingli-fenqi.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/02-bingli-fenqi/outputs/prompt-02-bingli-fenqi.md) |
-| skill | 分期的尺子是肿、痛、活动度，不是日历 | 分期的尺子是肿、痛、活动度，不是日历——按「五类病理：一条线由轻到重、由实到虚 → 由瘀到虚：一条主线 → 三期：默认时间窗与三条禁令 → 期不等于证」走一遍本章判据 | 829 | [`skill-bingli-fenqi.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/02-bingli-fenqi/outputs/skill-bingli-fenqi.md) |
+| prompt | 分期的尺子是肿、痛、活动度，不是日历 · 提示词 | — | 952 | [`prompt-02-bingli-fenqi.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/02-bingli-fenqi/outputs/prompt-02-bingli-fenqi.md) |
+| skill | 分期的尺子是肿、痛、活动度，不是日历 | 分期的尺子是肿、痛、活动度，不是日历——按「五类病理：一条线由轻到重、由实到虚 → 由瘀到虚：一条主线 → 三期：默认时间窗与三条禁令 → 期不等于证」走一遍本章判据 | 845 | [`skill-bingli-fenqi.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/02-bingli-fenqi/outputs/skill-bingli-fenqi.md) |
 
 #### 第 3 章 · 压痛点的位置，比疼了多久更有信息量
 
@@ -8274,8 +8274,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 压痛点的位置，比疼了多久更有信息量 · 提示词 | — | 874 | [`prompt-03-zhencha.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/03-zhencha/outputs/prompt-03-zhencha.md) |
-| skill | 压痛点的位置，比疼了多久更有信息量 | 压痛点的位置，比疼了多久更有信息量——按「四诊在筋伤里的分工 → 三样可量、三样不可量 → 特殊试验：改变概率，不给结论 → 危险信号是一票否决」走一遍本章判据 | 767 | [`skill-zhencha.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/03-zhencha/outputs/skill-zhencha.md) |
+| prompt | 压痛点的位置，比疼了多久更有信息量 · 提示词 | — | 894 | [`prompt-03-zhencha.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/03-zhencha/outputs/prompt-03-zhencha.md) |
+| skill | 压痛点的位置，比疼了多久更有信息量 | 压痛点的位置，比疼了多久更有信息量——按「四诊在筋伤里的分工 → 三样可量、三样不可量 → 特殊试验：改变概率，不给结论 → 危险信号是一票否决」走一遍本章判据 | 783 | [`skill-zhencha.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/03-zhencha/outputs/skill-zhencha.md) |
 
 #### 第 4 章 · 手法的水平不在力度，在边界
 
@@ -8283,8 +8283,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手法的水平不在力度，在边界 · 提示词 | — | 901 | [`prompt-04-shoufa-guding.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/04-shoufa-guding/outputs/prompt-04-shoufa-guding.md) |
-| skill | 手法的水平不在力度，在边界 | 手法的水平不在力度，在边界——按「三类分工与四要素 → 四条力的参数 → 固定：三件事与一个对价 → 三栏边界：适应证、慎用、绝对禁忌」走一遍本章判据 | 804 | [`skill-shoufa-guding.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/04-shoufa-guding/outputs/skill-shoufa-guding.md) |
+| prompt | 手法的水平不在力度，在边界 · 提示词 | — | 921 | [`prompt-04-shoufa-guding.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/04-shoufa-guding/outputs/prompt-04-shoufa-guding.md) |
+| skill | 手法的水平不在力度，在边界 | 手法的水平不在力度，在边界——按「三类分工与四要素 → 四条力的参数 → 固定：三件事与一个对价 → 三栏边界：适应证、慎用、绝对禁忌」走一遍本章判据 | 820 | [`skill-shoufa-guding.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/04-shoufa-guding/outputs/skill-shoufa-guding.md) |
 
 #### 第 5 章 · 颈部的手法，先学会不做
 
@@ -8292,8 +8292,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 颈部的手法，先学会不做 · 提示词 | — | 967 | [`prompt-05-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/prompt-05-jingbu.md) |
-| skill | 颈部的手法，先学会不做 | 颈部的手法，先学会不做——按「落枕：一个症状名，不是诊断终点 → 扭挫伤：先证明没有骨折 → 颈椎病六型：分型的用处是禁忌 → 椎动脉与脊髓：两条路径，一条红线」走一遍本章判据 | 865 | [`skill-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
+| prompt | 颈部的手法，先学会不做 · 提示词 | — | 1049 | [`prompt-05-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/prompt-05-jingbu.md) |
+| skill | 颈部的手法，先学会不做 | 颈部的手法，先学会不做——按「落枕：一个症状名，不是诊断终点 → 扭挫伤：先证明没有骨折 → 颈椎病六型：分型的用处是禁忌 → 椎动脉与脊髓：两条路径，一条红线」走一遍本章判据 | 943 | [`skill-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
 | prompt | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 · 提示词 | — | 1166 | [`prompt-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/prompt-jingbu.md) |
 | skill | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层——按「颈部是一条通道，四类筋膜决定通道怎么隔 → 颈前区四个三角：每个三角都是「三层皮 + 一个底」 → 胸锁乳突肌区与颈根部：一条斜角肌当轴 → 颈外侧区与颈部腧穴：把「浅深」和「前后内外」两套话合起来」走一遍本章判据 | 1048 | [`skill-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
 
@@ -8303,8 +8303,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 抬不起来的肩，先分关节囊还是肌腱 · 提示词 | — | 1162 | [`prompt-06-jianbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/06-jianbu/outputs/prompt-06-jianbu.md) |
-| skill | 抬不起来的肩，先分关节囊还是肌腱 | 抬不起来的肩，先分关节囊还是肌腱——按「四种病，一条由轻到重的排列 → 肩周炎：三期与三证 → 肩袖：一条肌腱的三种命运 → 撞击：一个间隙的狭窄；三者两条线分岔」走一遍本章判据 | 1055 | [`skill-jianbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/06-jianbu/outputs/skill-jianbu.md) |
+| prompt | 抬不起来的肩，先分关节囊还是肌腱 · 提示词 | — | 1182 | [`prompt-06-jianbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/06-jianbu/outputs/prompt-06-jianbu.md) |
+| skill | 抬不起来的肩，先分关节囊还是肌腱 | 抬不起来的肩，先分关节囊还是肌腱——按「四种病，一条由轻到重的排列 → 肩周炎：三期与三证 → 肩袖：一条肌腱的三种命运 → 撞击：一个间隙的狭窄；三者两条线分岔」走一遍本章判据 | 1071 | [`skill-jianbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/06-jianbu/outputs/skill-jianbu.md) |
 
 #### 第 7 章 · 「捶着舒服」是一条诊断线索
 
@@ -8312,8 +8312,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「捶着舒服」是一条诊断线索 · 提示词 | — | 1066 | [`prompt-07-yaobei.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/07-yaobei/outputs/prompt-07-yaobei.md) |
-| skill | 「捶着舒服」是一条诊断线索 | 「捶着舒服」是一条诊断线索——按「急性腰扭伤：先分清伤了哪一组 → 腰肌劳损：一个「没有体征的病」 → 小关节紊乱：一次「错缝」 → 第三腰椎横突综合征：一个「点」的病」走一遍本章判据 | 962 | [`skill-yaobei.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/07-yaobei/outputs/skill-yaobei.md) |
+| prompt | 「捶着舒服」是一条诊断线索 · 提示词 | — | 1086 | [`prompt-07-yaobei.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/07-yaobei/outputs/prompt-07-yaobei.md) |
+| skill | 「捶着舒服」是一条诊断线索 | 「捶着舒服」是一条诊断线索——按「急性腰扭伤：先分清伤了哪一组 → 腰肌劳损：一个「没有体征的病」 → 小关节紊乱：一次「错缝」 → 第三腰椎横突综合征：一个「点」的病」走一遍本章判据 | 978 | [`skill-yaobei.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/07-yaobei/outputs/skill-yaobei.md) |
 
 #### 第 8 章 · 崴脚要分级，不稳比痛更要紧
 
@@ -8321,8 +8321,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 崴脚要分级，不稳比痛更要紧 · 提示词 | — | 1108 | [`prompt-08-xihuai.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/08-xihuai/outputs/prompt-08-xihuai.md) |
-| skill | 崴脚要分级，不稳比痛更要紧 | 崴脚要分级，不稳比痛更要紧——按「首诊排除：排骨、排感染、再谈筋 → 侧副韧带：30° 看韧带，0° 看整体 → 交叉韧带：一条「打软腿」的三条线索 → 半月板：交锁是一个硬指征」走一遍本章判据 | 1004 | [`skill-xihuai.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/08-xihuai/outputs/skill-xihuai.md) |
+| prompt | 崴脚要分级，不稳比痛更要紧 · 提示词 | — | 1128 | [`prompt-08-xihuai.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/08-xihuai/outputs/prompt-08-xihuai.md) |
+| skill | 崴脚要分级，不稳比痛更要紧 | 崴脚要分级，不稳比痛更要紧——按「首诊排除：排骨、排感染、再谈筋 → 侧副韧带：30° 看韧带，0° 看整体 → 交叉韧带：一条「打软腿」的三条线索 → 半月板：交锁是一个硬指征」走一遍本章判据 | 1020 | [`skill-xihuai.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/08-xihuai/outputs/skill-xihuai.md) |
 
 #### 第 9 章 · 小部位靠结构定位，不靠痛点定位
 
@@ -8330,8 +8330,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 小部位靠结构定位，不靠痛点定位 · 提示词 | — | 931 | [`prompt-09-qita.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/09-qita/outputs/prompt-09-qita.md) |
-| skill | 小部位靠结构定位，不靠痛点定位 | 小部位靠结构定位，不靠痛点定位——按「把病名背后那根结构提到前面 → 三问：结构、加载、通道还是炎症 → 麻与木：性质本身有定位价值 → 最容易误判的那一个」走一遍本章判据 | 823 | [`skill-qita.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/09-qita/outputs/skill-qita.md) |
+| prompt | 小部位靠结构定位，不靠痛点定位 · 提示词 | — | 951 | [`prompt-09-qita.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/09-qita/outputs/prompt-09-qita.md) |
+| skill | 小部位靠结构定位，不靠痛点定位 | 小部位靠结构定位，不靠痛点定位——按「把病名背后那根结构提到前面 → 三问：结构、加载、通道还是炎症 → 麻与木：性质本身有定位价值 → 最容易误判的那一个」走一遍本章判据 | 839 | [`skill-qita.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/09-qita/outputs/skill-qita.md) |
 
 #### 第 10 章 · 康复是在正确的时间给正确的负荷
 
@@ -8339,8 +8339,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 康复是在正确的时间给正确的负荷 · 提示词 | — | 1058 | [`prompt-10-kangfu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/prompt-10-kangfu.md) |
-| skill | 康复是在正确的时间给正确的负荷 | 康复是在正确的时间给正确的负荷——按「三个变量：时间、剂量、反馈 → 三期的判据是肿、痛、活动度，不是天数 → 预防分三级，复发落在第三级 → 宣教：四句话」走一遍本章判据 | 951 | [`skill-kangfu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/skill-kangfu.md) |
+| prompt | 康复是在正确的时间给正确的负荷 · 提示词 | — | 1059 | [`prompt-10-kangfu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/prompt-10-kangfu.md) |
+| skill | 康复是在正确的时间给正确的负荷 | 康复是在正确的时间给正确的负荷——按「三个变量：时间、剂量、反馈 → 三期的判据是肿、痛、活动度，不是天数 → 预防分三级，复发落在第三级 → 宣教：四句话」走一遍本章判据 | 948 | [`skill-kangfu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/skill-kangfu.md) |
 | prompt | 把「治好」换成「能过」：脊柱的长期管理 · 提示词 | — | 925 | [`prompt-10-kangfu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/10-kangfu/outputs/prompt-10-kangfu.md) |
 | skill | 把「治好」换成「能过」：脊柱的长期管理 | 把「治好」换成「能过」：脊柱的长期管理——按「三个层级的目标：症状、功能、参与 → 运动处方：练什么，比练多少更重要 → 宣教：比手法更持久的那部分 → 工作与生活的改造：把负荷从「意志」交给「设计」」走一遍本章判据 | 815 | [`skill-kangfu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/10-kangfu/outputs/skill-kangfu.md) |
 
@@ -8354,8 +8354,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手法不是力气活：四个字约束的是一组物理量 · 提示词 | — | 988 | [`prompt-01-shoufa-jichu.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/01-shoufa-jichu/outputs/prompt-01-shoufa-jichu.md) |
-| skill | 手法不是力气活：四个字约束的是一组物理量 | 手法不是力气活：四个字约束的是一组物理量——按「四个字各管一个量，不是四条并列的美德 → 四对三：多出来的那一格是时间 → 刺激量是三个量的乘积，不是一个数 → 得气是信号，不是指标」走一遍本章判据 | 880 | [`skill-shoufa-jichu.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/01-shoufa-jichu/outputs/skill-shoufa-jichu.md) |
+| prompt | 手法不是力气活：四个字约束的是一组物理量 · 提示词 | — | 1009 | [`prompt-01-shoufa-jichu.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/01-shoufa-jichu/outputs/prompt-01-shoufa-jichu.md) |
+| skill | 手法不是力气活：四个字约束的是一组物理量 | 手法不是力气活：四个字约束的是一组物理量——按「四个字各管一个量，不是四条并列的美德 → 四对三：多出来的那一格是时间 → 刺激量是三个量的乘积，不是一个数 → 得气是信号，不是指标」走一遍本章判据 | 897 | [`skill-shoufa-jichu.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/01-shoufa-jichu/outputs/skill-shoufa-jichu.md) |
 
 #### 第 2 章 · 八法是六条，而且是一条链：断在「摸」上，后面全错
 
@@ -8363,8 +8363,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 八法是六条，而且是一条链：断在「摸」上，后面全错 · 提示词 | — | 862 | [`prompt-02-zhenggu-bafa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/02-zhenggu-bafa/outputs/prompt-02-zhenggu-bafa.md) |
-| skill | 八法是六条，而且是一条链：断在「摸」上，后面全错 | 八法是六条，而且是一条链：断在「摸」上，后面全错——按「六目与八名：计数之争透露的是结构 → 三段链：摸—位置—气血 → 力度与时间随段而变，这条梯度比分类更有用 → 译成三类手法，丢掉了什么」走一遍本章判据 | 750 | [`skill-zhenggu-bafa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/02-zhenggu-bafa/outputs/skill-zhenggu-bafa.md) |
+| prompt | 八法是六条，而且是一条链：断在「摸」上，后面全错 · 提示词 | — | 883 | [`prompt-02-zhenggu-bafa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/02-zhenggu-bafa/outputs/prompt-02-zhenggu-bafa.md) |
+| skill | 八法是六条，而且是一条链：断在「摸」上，后面全错 | 八法是六条，而且是一条链：断在「摸」上，后面全错——按「六目与八名：计数之争透露的是结构 → 三段链：摸—位置—气血 → 力度与时间随段而变，这条梯度比分类更有用 → 译成三类手法，丢掉了什么」走一遍本章判据 | 767 | [`skill-zhenggu-bafa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/02-zhenggu-bafa/outputs/skill-zhenggu-bafa.md) |
 
 #### 第 3 章 · 「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大
 
@@ -8372,8 +8372,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大 · 提示词 | — | 1030 | [`prompt-03-ruanzuzhi-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/03-ruanzuzhi-shoufa/outputs/prompt-03-ruanzuzhi-shoufa.md) |
-| skill | 「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大 | 「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大——按「三个变量：着力面、层次、时间 → 痉挛、粘连、挛缩：三种对象，三种解法 → 手法名与手法的分工：几个容易混的地方 → 急性期与恢复期：一条由原文划出的界」走一遍本章判据 | 915 | [`skill-ruanzuzhi-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/03-ruanzuzhi-shoufa/outputs/skill-ruanzuzhi-shoufa.md) |
+| prompt | 「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大 · 提示词 | — | 1051 | [`prompt-03-ruanzuzhi-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/03-ruanzuzhi-shoufa/outputs/prompt-03-ruanzuzhi-shoufa.md) |
+| skill | 「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大 | 「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大——按「三个变量：着力面、层次、时间 → 痉挛、粘连、挛缩：三种对象，三种解法 → 手法名与手法的分工：几个容易混的地方 → 急性期与恢复期：一条由原文划出的界」走一遍本章判据 | 932 | [`skill-ruanzuzhi-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/03-ruanzuzhi-shoufa/outputs/skill-ruanzuzhi-shoufa.md) |
 
 #### 第 4 章 · 复位不是「推回去」，是把四个方向的移位逐个消到容差以内
 
@@ -8381,8 +8381,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 复位不是「推回去」，是把四个方向的移位逐个消到容差以内 · 提示词 | — | 936 | [`prompt-04-zhenggu-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/04-zhenggu-shoufa/outputs/prompt-04-zhenggu-shoufa.md) |
-| skill | 复位不是「推回去」，是把四个方向的移位逐个消到容差以内 | 复位不是「推回去」，是把四个方向的移位逐个消到容差以内——按「四种移位，四种力学 → 牵引不是手法之一，是前置条件 → 容差表：两种复位标准的差别在「可让步项」 → 上骱：脱位整复是另一类」走一遍本章判据 | 823 | [`skill-zhenggu-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/04-zhenggu-shoufa/outputs/skill-zhenggu-shoufa.md) |
+| prompt | 复位不是「推回去」，是把四个方向的移位逐个消到容差以内 · 提示词 | — | 957 | [`prompt-04-zhenggu-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/04-zhenggu-shoufa/outputs/prompt-04-zhenggu-shoufa.md) |
+| skill | 复位不是「推回去」，是把四个方向的移位逐个消到容差以内 | 复位不是「推回去」，是把四个方向的移位逐个消到容差以内——按「四种移位，四种力学 → 牵引不是手法之一，是前置条件 → 容差表：两种复位标准的差别在「可让步项」 → 上骱：脱位整复是另一类」走一遍本章判据 | 840 | [`skill-zhenggu-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/04-zhenggu-shoufa/outputs/skill-zhenggu-shoufa.md) |
 
 #### 第 5 章 · 颈肩的风险不在手上，在筛上
 
@@ -8390,8 +8390,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 颈肩的风险不在手上，在筛上 · 提示词 | — | 935 | [`prompt-05-jingjian.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/05-jingjian/outputs/prompt-05-jingjian.md) |
-| skill | 颈肩的风险不在手上，在筛上 | 颈肩的风险不在手上，在筛上——按「三段解剖，一段风险 → 落枕：判据在「没有什么」 → 肩关节周围炎：三期决定手法强弱 → 肩袖损伤与肩峰撞击：鉴别先于手法」走一遍本章判据 | 830 | [`skill-jingjian.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/05-jingjian/outputs/skill-jingjian.md) |
+| prompt | 颈肩的风险不在手上，在筛上 · 提示词 | — | 956 | [`prompt-05-jingjian.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/05-jingjian/outputs/prompt-05-jingjian.md) |
+| skill | 颈肩的风险不在手上，在筛上 | 颈肩的风险不在手上，在筛上——按「三段解剖，一段风险 → 落枕：判据在「没有什么」 → 肩关节周围炎：三期决定手法强弱 → 肩袖损伤与肩峰撞击：鉴别先于手法」走一遍本章判据 | 847 | [`skill-jingjian.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/05-jingjian/outputs/skill-jingjian.md) |
 
 #### 第 6 章 · 腰腿痛有一半时间在做鉴别，鉴别没做完就不动手
 
@@ -8399,8 +8399,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 腰腿痛有一半时间在做鉴别，鉴别没做完就不动手 · 提示词 | — | 997 | [`prompt-06-yaotui.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/06-yaotui/outputs/prompt-06-yaotui.md) |
-| skill | 腰腿痛有一半时间在做鉴别，鉴别没做完就不动手 | 腰腿痛有一半时间在做鉴别，鉴别没做完就不动手——按「压痛的位置就是诊断的位置 → 小关节紊乱：整复后即刻缓解的那一类 → 第三腰椎横突综合征：只松不整 → 急性腰扭伤与腰肌劳损：同一个腰，两个相反的方向」走一遍本章判据 | 881 | [`skill-yaotui.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/06-yaotui/outputs/skill-yaotui.md) |
+| prompt | 腰腿痛有一半时间在做鉴别，鉴别没做完就不动手 · 提示词 | — | 1018 | [`prompt-06-yaotui.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/06-yaotui/outputs/prompt-06-yaotui.md) |
+| skill | 腰腿痛有一半时间在做鉴别，鉴别没做完就不动手 | 腰腿痛有一半时间在做鉴别，鉴别没做完就不动手——按「压痛的位置就是诊断的位置 → 小关节紊乱：整复后即刻缓解的那一类 → 第三腰椎横突综合征：只松不整 → 急性腰扭伤与腰肌劳损：同一个腰，两个相反的方向」走一遍本章判据 | 898 | [`skill-yaotui.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/06-yaotui/outputs/skill-yaotui.md) |
 
 #### 第 7 章 · 松动不改位置，只改活动度：这条界划错，处方就错
 
@@ -8408,8 +8408,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 松动不改位置，只改活动度：这条界划错，处方就错 · 提示词 | — | 950 | [`prompt-07-guanjie-songdong.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/07-guanjie-songdong/outputs/prompt-07-guanjie-songdong.md) |
-| skill | 松动不改位置，只改活动度：这条界划错，处方就错 | 松动不改位置，只改活动度：这条界划错，处方就错——按「一条界：落点在活动度，不在位置 → 五级：一把量「力与位移」的尺 → 分级管剂量，摸法管靶点 → 松动的风险与整复不同」走一遍本章判据 | 843 | [`skill-guanjie-songdong.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/07-guanjie-songdong/outputs/skill-guanjie-songdong.md) |
+| prompt | 松动不改位置，只改活动度：这条界划错，处方就错 · 提示词 | — | 971 | [`prompt-07-guanjie-songdong.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/07-guanjie-songdong/outputs/prompt-07-guanjie-songdong.md) |
+| skill | 松动不改位置，只改活动度：这条界划错，处方就错 | 松动不改位置，只改活动度：这条界划错，处方就错——按「一条界：落点在活动度，不在位置 → 五级：一把量「力与位移」的尺 → 分级管剂量，摸法管靶点 → 松动的风险与整复不同」走一遍本章判据 | 860 | [`skill-guanjie-songdong.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/07-guanjie-songdong/outputs/skill-guanjie-songdong.md) |
 
 #### 第 8 章 · 小儿的手法清单短得多，因为最薄的一层是骺板
 
@@ -8417,8 +8417,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 小儿的手法清单短得多，因为最薄的一层是骺板 · 提示词 | — | 971 | [`prompt-08-xiaoer-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/08-xiaoer-shoufa/outputs/prompt-08-xiaoer-shoufa.md) |
-| skill | 小儿的手法清单短得多，因为最薄的一层是骺板 | 小儿的手法清单短得多，因为最薄的一层是骺板——按「以骨是否成熟划界，不以年龄划界 → 生长板：四层结构，一个最弱的界面 → 五型与两种生长阻滞 → 复位标准里必须有一项是「保护骺板」」走一遍本章判据 | 863 | [`skill-xiaoer-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/08-xiaoer-shoufa/outputs/skill-xiaoer-shoufa.md) |
+| prompt | 小儿的手法清单短得多，因为最薄的一层是骺板 · 提示词 | — | 992 | [`prompt-08-xiaoer-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/08-xiaoer-shoufa/outputs/prompt-08-xiaoer-shoufa.md) |
+| skill | 小儿的手法清单短得多，因为最薄的一层是骺板 | 小儿的手法清单短得多，因为最薄的一层是骺板——按「以骨是否成熟划界，不以年龄划界 → 生长板：四层结构，一个最弱的界面 → 五型与两种生长阻滞 → 复位标准里必须有一项是「保护骺板」」走一遍本章判据 | 880 | [`skill-xiaoer-shoufa.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/08-xiaoer-shoufa/outputs/skill-xiaoer-shoufa.md) |
 
 #### 第 9 章 · 手法是主动加荷：先排危险，再谈手法
 
@@ -8426,8 +8426,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手法是主动加荷：先排危险，再谈手法 · 提示词 | — | 926 | [`prompt-09-fengxian-jinji.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/09-fengxian-jinji/outputs/prompt-09-fengxian-jinji.md) |
-| skill | 手法是主动加荷：先排危险，再谈手法 | 手法是主动加荷：先排危险，再谈手法——按「三层，三种处置 → 顺序：红旗在前，因为它的漏诊代价不可逆 → 相对禁忌的用法：逐格改，不整体降级 → 停手信号：手感先于仪器」走一遍本章判据 | 823 | [`skill-fengxian-jinji.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/09-fengxian-jinji/outputs/skill-fengxian-jinji.md) |
+| prompt | 手法是主动加荷：先排危险，再谈手法 · 提示词 | — | 947 | [`prompt-09-fengxian-jinji.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/09-fengxian-jinji/outputs/prompt-09-fengxian-jinji.md) |
+| skill | 手法是主动加荷：先排危险，再谈手法 | 手法是主动加荷：先排危险，再谈手法——按「三层，三种处置 → 顺序：红旗在前，因为它的漏诊代价不可逆 → 相对禁忌的用法：逐格改，不整体降级 → 停手信号：手感先于仪器」走一遍本章判据 | 840 | [`skill-fengxian-jinji.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/09-fengxian-jinji/outputs/skill-fengxian-jinji.md) |
 
 #### 第 10 章 · 「好多了」不是结论：没有时点的疗效，等于没有疗效
 
@@ -8435,8 +8435,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「好多了」不是结论：没有时点的疗效，等于没有疗效 · 提示词 | — | 877 | [`prompt-10-pingjia.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/10-pingjia/outputs/prompt-10-pingjia.md) |
-| skill | 「好多了」不是结论：没有时点的疗效，等于没有疗效 | 「好多了」不是结论：没有时点的疗效，等于没有疗效——按「两个终点，一个归因 → 把「有效」拆成三个量 → 指标要分域，不分域就会用一个数代替全部 → 疗程是复评节点，不是承诺的时长」走一遍本章判据 | 759 | [`skill-pingjia.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/10-pingjia/outputs/skill-pingjia.md) |
+| prompt | 「好多了」不是结论：没有时点的疗效，等于没有疗效 · 提示词 | — | 899 | [`prompt-10-pingjia.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/10-pingjia/outputs/prompt-10-pingjia.md) |
+| skill | 「好多了」不是结论：没有时点的疗效，等于没有疗效 | 「好多了」不是结论：没有时点的疗效，等于没有疗效——按「两个终点，一个归因 → 把「有效」拆成三个量 → 指标要分域，不分域就会用一个数代替全部 → 疗程是复评节点，不是承诺的时长」走一遍本章判据 | 777 | [`skill-pingjia.md`](../departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/10-pingjia/outputs/skill-pingjia.md) |
 
 ### 骨科影像诊断学
 
@@ -8448,8 +8448,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 先问要回答什么，再决定拍什么 · 提示词 | — | 975 | [`prompt-01-xulun-jishu.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/01-xulun-jishu/outputs/prompt-01-xulun-jishu.md) |
-| skill | 先问要回答什么，再决定拍什么 | 先问要回答什么，再决定拍什么——按「四种影像，回答的是四类问题 → 开单之前的三问 → 平片：起点、基准与随访的尺子 → CT 与 MRI：把"看不见"变成"看得见"的两种代价」走一遍本章判据 | 869 | [`skill-xulun-jishu.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/01-xulun-jishu/outputs/skill-xulun-jishu.md) |
+| prompt | 先问要回答什么，再决定拍什么 · 提示词 | — | 1042 | [`prompt-01-xulun-jishu.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/01-xulun-jishu/outputs/prompt-01-xulun-jishu.md) |
+| skill | 先问要回答什么，再决定拍什么 | 先问要回答什么，再决定拍什么——按「四种影像，回答的是四类问题 → 开单之前的三问 → 平片：起点、基准与随访的尺子 → CT 与 MRI：把"看不见"变成"看得见"的两种代价」走一遍本章判据 | 936 | [`skill-xulun-jishu.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/01-xulun-jishu/outputs/skill-xulun-jishu.md) |
 
 #### 第 2 章 · 正常不是"没有异常"，是知道什么算正常
 
@@ -8466,8 +8466,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 病变不是病名，是几种基本变化的组合 · 提示词 | — | 1044 | [`prompt-03-jiben-bingbian.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/03-jiben-bingbian/outputs/prompt-03-jiben-bingbian.md) |
-| skill | 病变不是病名，是几种基本变化的组合 | 病变不是病名，是几种基本变化的组合——按「七种基本变化 → 破坏的边界，比破坏的大小更有信息 → 骨膜反应是时间的刻度 → 密度的两个方向」走一遍本章判据 | 938 | [`skill-jiben-bingbian.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/03-jiben-bingbian/outputs/skill-jiben-bingbian.md) |
+| prompt | 病变不是病名，是几种基本变化的组合 · 提示词 | — | 976 | [`prompt-03-jiben-bingbian.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/03-jiben-bingbian/outputs/prompt-03-jiben-bingbian.md) |
+| skill | 病变不是病名，是几种基本变化的组合 | 病变不是病名，是几种基本变化的组合——按「七种基本变化 → 破坏的边界，比破坏的大小更有信息 → 骨膜反应是时间的刻度 → 密度的两个方向」走一遍本章判据 | 870 | [`skill-jiben-bingbian.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/03-jiben-bingbian/outputs/skill-jiben-bingbian.md) |
 
 #### 第 4 章 · 骨折的片子，先看片子，再看骨头
 
@@ -8475,8 +8475,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨折的片子，先看片子，再看骨头 · 提示词 | — | 996 | [`prompt-04-guzhe-tuowei.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/04-guzhe-tuowei/outputs/prompt-04-guzhe-tuowei.md) |
-| skill | 骨折的片子，先看片子，再看骨头 | 骨折的片子，先看片子，再看骨头——按「拍片的三条硬规矩 → 六步读片顺序 → 最容易漏的八处 → 脱位与半脱位：看关系，不看间隙」走一遍本章判据 | 890 | [`skill-guzhe-tuowei.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/04-guzhe-tuowei/outputs/skill-guzhe-tuowei.md) |
+| prompt | 骨折的片子，先看片子，再看骨头 · 提示词 | — | 957 | [`prompt-04-guzhe-tuowei.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/04-guzhe-tuowei/outputs/prompt-04-guzhe-tuowei.md) |
+| skill | 骨折的片子，先看片子，再看骨头 | 骨折的片子，先看片子，再看骨头——按「拍片的三条硬规矩 → 六步读片顺序 → 最容易漏的八处 → 脱位与半脱位：看关系，不看间隙」走一遍本章判据 | 851 | [`skill-guzhe-tuowei.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/04-guzhe-tuowei/outputs/skill-guzhe-tuowei.md) |
 
 #### 第 5 章 · 关节的伤，看不见的那一半才是麻烦
 
@@ -8484,8 +8484,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 关节的伤，看不见的那一半才是麻烦 · 提示词 | — | 1079 | [`prompt-05-guanjie-chuangshang.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/05-guanjie-chuangshang/outputs/prompt-05-guanjie-chuangshang.md) |
-| skill | 关节的伤，看不见的那一半才是麻烦 | 关节的伤，看不见的那一半才是麻烦——按「平片在关节伤里的三项任务 → MRI 的信号时间表 → 膝：四种结构，四条判据 → 肩、踝、腕：不稳是共同的主题」走一遍本章判据 | 979 | [`skill-guanjie-chuangshang.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/05-guanjie-chuangshang/outputs/skill-guanjie-chuangshang.md) |
+| prompt | 关节的伤，看不见的那一半才是麻烦 · 提示词 | — | 1010 | [`prompt-05-guanjie-chuangshang.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/05-guanjie-chuangshang/outputs/prompt-05-guanjie-chuangshang.md) |
+| skill | 关节的伤，看不见的那一半才是麻烦 | 关节的伤，看不见的那一半才是麻烦——按「平片在关节伤里的三项任务 → MRI 的信号时间表 → 膝：四种结构，四条判据 → 肩、踝、腕：不稳是共同的主题」走一遍本章判据 | 910 | [`skill-guanjie-chuangshang.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/05-guanjie-chuangshang/outputs/skill-guanjie-chuangshang.md) |
 
 #### 第 6 章 · 脊柱的片子，最危险的不是那条骨折线
 
@@ -8493,8 +8493,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脊柱的片子，最危险的不是那条骨折线 · 提示词 | — | 1173 | [`prompt-06-jizhu-sunshang.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/06-jizhu-sunshang/outputs/prompt-06-jizhu-sunshang.md) |
-| skill | 脊柱的片子，最危险的不是那条骨折线 | 脊柱的片子，最危险的不是那条骨折线——按「先分稳定与不稳定，再谈压缩程度 → CT 骨窗的四个必看 → MRI 看三样东西 → 无骨折脱位型脊髓损伤」走一遍本章判据 | 1067 | [`skill-jizhu-sunshang.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/06-jizhu-sunshang/outputs/skill-jizhu-sunshang.md) |
+| prompt | 脊柱的片子，最危险的不是那条骨折线 · 提示词 | — | 1144 | [`prompt-06-jizhu-sunshang.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/06-jizhu-sunshang/outputs/prompt-06-jizhu-sunshang.md) |
+| skill | 脊柱的片子，最危险的不是那条骨折线 | 脊柱的片子，最危险的不是那条骨折线——按「先分稳定与不稳定，再谈压缩程度 → CT 骨窗的四个必看 → MRI 看三样东西 → 无骨折脱位型脊髓损伤」走一遍本章判据 | 1038 | [`skill-jizhu-sunshang.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/06-jizhu-sunshang/outputs/skill-jizhu-sunshang.md) |
 
 #### 第 7 章 · 退变是年龄写在片子上的字，痛是另一回事
 
@@ -8502,8 +8502,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 退变是年龄写在片子上的字，痛是另一回事 · 提示词 | — | 1112 | [`prompt-07-jizhu-tuibian.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/07-jizhu-tuibian/outputs/prompt-07-jizhu-tuibian.md) |
-| skill | 退变是年龄写在片子上的字，痛是另一回事 | 退变是年龄写在片子上的字，痛是另一回事——按「退变的三件事 → 椎间盘：用词比结论重要 → 椎管与侧隐窝：狭窄的判据 → 终板与 Modic 改变」走一遍本章判据 | 1003 | [`skill-jizhu-tuibian.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/07-jizhu-tuibian/outputs/skill-jizhu-tuibian.md) |
+| prompt | 退变是年龄写在片子上的字，痛是另一回事 · 提示词 | — | 1052 | [`prompt-07-jizhu-tuibian.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/07-jizhu-tuibian/outputs/prompt-07-jizhu-tuibian.md) |
+| skill | 退变是年龄写在片子上的字，痛是另一回事 | 退变是年龄写在片子上的字，痛是另一回事——按「退变的三件事 → 椎间盘：用词比结论重要 → 椎管与侧隐窝：狭窄的判据 → 终板与 Modic 改变」走一遍本章判据 | 943 | [`skill-jizhu-tuibian.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/07-jizhu-tuibian/outputs/skill-jizhu-tuibian.md) |
 
 #### 第 8 章 · 感染与肿瘤在早期长得像，时间是最好的鉴别
 
@@ -8511,8 +8511,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 感染与肿瘤在早期长得像，时间是最好的鉴别 · 提示词 | — | 1124 | [`prompt-08-ganran-yanxing.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/08-ganran-yanxing/outputs/prompt-08-ganran-yanxing.md) |
-| skill | 感染与肿瘤在早期长得像，时间是最好的鉴别 | 感染与肿瘤在早期长得像，时间是最好的鉴别——按「平片为什么总是慢一步 → 骨髓炎：MRI 是早期手段 → 化脓性关节炎与脊柱感染 → 炎性关节病的影像判据」走一遍本章判据 | 1015 | [`skill-ganran-yanxing.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/08-ganran-yanxing/outputs/skill-ganran-yanxing.md) |
+| prompt | 感染与肿瘤在早期长得像，时间是最好的鉴别 · 提示词 | — | 971 | [`prompt-08-ganran-yanxing.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/08-ganran-yanxing/outputs/prompt-08-ganran-yanxing.md) |
+| skill | 感染与肿瘤在早期长得像，时间是最好的鉴别 | 感染与肿瘤在早期长得像，时间是最好的鉴别——按「平片为什么总是慢一步 → 骨髓炎：MRI 是早期手段 → 化脓性关节炎与脊柱感染 → 炎性关节病的影像判据」走一遍本章判据 | 862 | [`skill-ganran-yanxing.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/08-ganran-yanxing/outputs/skill-ganran-yanxing.md) |
 
 #### 第 9 章 · 骨坏死最早的那一步，只有 MRI 看得见
 
@@ -8520,8 +8520,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨坏死最早的那一步，只有 MRI 看得见 · 提示词 | — | 1065 | [`prompt-09-guhuaisi-daixie.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/09-guhuaisi-daixie/outputs/prompt-09-guhuaisi-daixie.md) |
-| skill | 骨坏死最早的那一步，只有 MRI 看得见 | 骨坏死最早的那一步，只有 MRI 看得见——按「骨坏死的部位与血供 → 早期只有 MRI 看得见 → 分期：塌陷是分水岭 → 骨质疏松：平片不能诊断」走一遍本章判据 | 959 | [`skill-guhuaisi-daixie.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/09-guhuaisi-daixie/outputs/skill-guhuaisi-daixie.md) |
+| prompt | 骨坏死最早的那一步，只有 MRI 看得见 · 提示词 | — | 1024 | [`prompt-09-guhuaisi-daixie.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/09-guhuaisi-daixie/outputs/prompt-09-guhuaisi-daixie.md) |
+| skill | 骨坏死最早的那一步，只有 MRI 看得见 | 骨坏死最早的那一步，只有 MRI 看得见——按「骨坏死的部位与血供 → 早期只有 MRI 看得见 → 分期：塌陷是分水岭 → 骨质疏松：平片不能诊断」走一遍本章判据 | 918 | [`skill-guhuaisi-daixie.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/09-guhuaisi-daixie/outputs/skill-guhuaisi-daixie.md) |
 
 #### 第 10 章 · 儿童不是缩小的成人，肿瘤不是一诊断就手术
 
@@ -8529,8 +8529,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 儿童不是缩小的成人，肿瘤不是一诊断就手术 · 提示词 | — | 1068 | [`prompt-10-zhongliu-ertong-jieru.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/10-zhongliu-ertong-jieru/outputs/prompt-10-zhongliu-ertong-jieru.md) |
-| skill | 儿童不是缩小的成人，肿瘤不是一诊断就手术 | 儿童不是缩小的成人，肿瘤不是一诊断就手术——按「良恶性的六条判据 → 成人：转移瘤与骨髓瘤 → 儿童：骺板、生长板与骨龄 → 活检与介入：影像引导的边界」走一遍本章判据 | 965 | [`skill-zhongliu-ertong-jieru.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/10-zhongliu-ertong-jieru/outputs/skill-zhongliu-ertong-jieru.md) |
+| prompt | 儿童不是缩小的成人，肿瘤不是一诊断就手术 · 提示词 | — | 928 | [`prompt-10-zhongliu-ertong-jieru.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/10-zhongliu-ertong-jieru/outputs/prompt-10-zhongliu-ertong-jieru.md) |
+| skill | 儿童不是缩小的成人，肿瘤不是一诊断就手术 | 儿童不是缩小的成人，肿瘤不是一诊断就手术——按「良恶性的六条判据 → 成人：转移瘤与骨髓瘤 → 儿童：骺板、生长板与骨龄 → 活检与介入：影像引导的边界」走一遍本章判据 | 825 | [`skill-zhongliu-ertong-jieru.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/10-zhongliu-ertong-jieru/outputs/skill-zhongliu-ertong-jieru.md) |
 
 #### 第 11 章 · 儿童的片子要先问「这块骨头长到哪一步了」
 
@@ -8538,8 +8538,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 儿童的片子要先问「这块骨头长到哪一步了」 · 提示词 | — | 1008 | [`prompt-11-ertong-guguanjie.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/outputs/prompt-11-ertong-guguanjie.md) |
-| skill | 儿童的片子要先问「这块骨头长到哪一步了」 | 儿童的片子要先问「这块骨头长到哪一步了」——按「三件事决定了儿童片怎么读 → 良性病变的谱系与成人的完全不同 → 儿童感染与儿童肿瘤：靠什么分开 → 辐射与随访：儿童片的另一条判据」走一遍本章判据 | 900 | [`skill-ertong-guguanjie.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/outputs/skill-ertong-guguanjie.md) |
+| prompt | 儿童的片子要先问「这块骨头长到哪一步了」 · 提示词 | — | 868 | [`prompt-11-ertong-guguanjie.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/outputs/prompt-11-ertong-guguanjie.md) |
+| skill | 儿童的片子要先问「这块骨头长到哪一步了」 | 儿童的片子要先问「这块骨头长到哪一步了」——按「三件事决定了儿童片怎么读 → 良性病变的谱系与成人的完全不同 → 儿童感染与儿童肿瘤：靠什么分开 → 辐射与随访：儿童片的另一条判据」走一遍本章判据 | 760 | [`skill-ertong-guguanjie.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/outputs/skill-ertong-guguanjie.md) |
 
 #### 第 12 章 · 介入能做的是「局部控制」，不是「替代诊断」
 
@@ -8547,8 +8547,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 介入能做的是「局部控制」，不是「替代诊断」 · 提示词 | — | 956 | [`prompt-12-jieru-yindao.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/outputs/prompt-12-jieru-yindao.md) |
-| skill | 介入能做的是「局部控制」，不是「替代诊断」 | 介入能做的是「局部控制」，不是「替代诊断」——按「先分目的：三类用途，三套判据 → 活检：一条路径决定了一次手术 → 血管造影与栓塞：适应证与代价 → 椎体成形与消融：两个高频操作的边界」走一遍本章判据 | 843 | [`skill-jieru-yindao.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/outputs/skill-jieru-yindao.md) |
+| prompt | 介入能做的是「局部控制」，不是「替代诊断」 · 提示词 | — | 898 | [`prompt-12-jieru-yindao.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/outputs/prompt-12-jieru-yindao.md) |
+| skill | 介入能做的是「局部控制」，不是「替代诊断」 | 介入能做的是「局部控制」，不是「替代诊断」——按「先分目的：三类用途，三套判据 → 活检：一条路径决定了一次手术 → 血管造影与栓塞：适应证与代价 → 椎体成形与消融：两个高频操作的边界」走一遍本章判据 | 785 | [`skill-jieru-yindao.md`](../departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/outputs/skill-jieru-yindao.md) |
 
 ### 脊柱病学
 
@@ -8569,8 +8569,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 片子回答「有没有」，不回答「痛不痛」 · 提示词 | — | 896 | [`prompt-02-yingxiang-zhenduan.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/02-yingxiang-zhenduan/outputs/prompt-02-yingxiang-zhenduan.md) |
-| skill | 片子回答「有没有」，不回答「痛不痛」 | 片子回答「有没有」，不回答「痛不痛」——按「四种检查，各答一个不同的问题 → 读片的顺序：从大到小，从线到面 → 报告语言里的三个陷阱 → 影像与症状对不上时，信谁」走一遍本章判据 | 800 | [`skill-yingxiang-zhenduan.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/02-yingxiang-zhenduan/outputs/skill-yingxiang-zhenduan.md) |
+| prompt | 片子回答「有没有」，不回答「痛不痛」 · 提示词 | — | 905 | [`prompt-02-yingxiang-zhenduan.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/02-yingxiang-zhenduan/outputs/prompt-02-yingxiang-zhenduan.md) |
+| skill | 片子回答「有没有」，不回答「痛不痛」 | 片子回答「有没有」，不回答「痛不痛」——按「四种检查，各答一个不同的问题 → 读片的顺序：从大到小，从线到面 → 报告语言里的三个陷阱 → 影像与症状对不上时，信谁」走一遍本章判据 | 809 | [`skill-yingxiang-zhenduan.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/02-yingxiang-zhenduan/outputs/skill-yingxiang-zhenduan.md) |
 
 #### 第 3 章 · 颈痛九成不是颈椎病，颈椎病九成不必手术
 
@@ -8632,8 +8632,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手法与手术之间，隔着的不是勇气，是判据 · 提示词 | — | 947 | [`prompt-09-shoufa-shoushu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/09-shoufa-shoushu/outputs/prompt-09-shoufa-shoushu.md) |
-| skill | 手法与手术之间，隔着的不是勇气，是判据 | 手法与手术之间，隔着的不是勇气，是判据——按「五种情形，手法不在选项里 → 手法能改变什么，不能改变什么 → 手术的六条硬线 → 手术不是终点」走一遍本章判据 | 846 | [`skill-shoufa-shoushu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/09-shoufa-shoushu/outputs/skill-shoufa-shoushu.md) |
+| prompt | 手法与手术之间，隔着的不是勇气，是判据 · 提示词 | — | 907 | [`prompt-09-shoufa-shoushu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/09-shoufa-shoushu/outputs/prompt-09-shoufa-shoushu.md) |
+| skill | 手法与手术之间，隔着的不是勇气，是判据 | 手法与手术之间，隔着的不是勇气，是判据——按「五种情形，手法不在选项里 → 手法能改变什么，不能改变什么 → 手术的六条硬线 → 手术不是终点」走一遍本章判据 | 806 | [`skill-shoufa-shoushu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/09-shoufa-shoushu/outputs/skill-shoufa-shoushu.md) |
 
 #### 第 10 章 · 康复是在正确的时间给正确的负荷
 
@@ -8641,8 +8641,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 康复是在正确的时间给正确的负荷 · 提示词 | — | 1058 | [`prompt-10-kangfu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/prompt-10-kangfu.md) |
-| skill | 康复是在正确的时间给正确的负荷 | 康复是在正确的时间给正确的负荷——按「三个变量：时间、剂量、反馈 → 三期的判据是肿、痛、活动度，不是天数 → 预防分三级，复发落在第三级 → 宣教：四句话」走一遍本章判据 | 951 | [`skill-kangfu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/skill-kangfu.md) |
+| prompt | 康复是在正确的时间给正确的负荷 · 提示词 | — | 1059 | [`prompt-10-kangfu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/prompt-10-kangfu.md) |
+| skill | 康复是在正确的时间给正确的负荷 | 康复是在正确的时间给正确的负荷——按「三个变量：时间、剂量、反馈 → 三期的判据是肿、痛、活动度，不是天数 → 预防分三级，复发落在第三级 → 宣教：四句话」走一遍本章判据 | 948 | [`skill-kangfu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/10-kangfu/outputs/skill-kangfu.md) |
 | prompt | 把「治好」换成「能过」：脊柱的长期管理 · 提示词 | — | 925 | [`prompt-10-kangfu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/10-kangfu/outputs/prompt-10-kangfu.md) |
 | skill | 把「治好」换成「能过」：脊柱的长期管理 | 把「治好」换成「能过」：脊柱的长期管理——按「三个层级的目标：症状、功能、参与 → 运动处方：练什么，比练多少更重要 → 宣教：比手法更持久的那部分 → 工作与生活的改造：把负荷从「意志」交给「设计」」走一遍本章判据 | 815 | [`skill-kangfu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/10-kangfu/outputs/skill-kangfu.md) |
 
@@ -8665,8 +8665,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 影像能看见骨折线，看不见病人是怎么伤的 · 提示词 | — | 939 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
-| skill | 影像能看见骨折线，看不见病人是怎么伤的 | 影像能看见骨折线，看不见病人是怎么伤的——按「问诊：把暴力还原成一个向量 → 望诊：先退后一步看整体 → 切诊与量诊：手是最早的影像 → 特殊检查：每个动作只回答一个问题」走一遍本章判据 | 833 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
+| prompt | 影像能看见骨折线，看不见病人是怎么伤的 · 提示词 | — | 935 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
+| skill | 影像能看见骨折线，看不见病人是怎么伤的 | 影像能看见骨折线，看不见病人是怎么伤的——按「问诊：把暴力还原成一个向量 → 望诊：先退后一步看整体 → 切诊与量诊：手是最早的影像 → 特殊检查：每个动作只回答一个问题」走一遍本章判据 | 829 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
 | prompt | 关节病的体征长得很慢，判据必须写在流程里 · 提示词 | — | 943 | [`prompt-02-linchuang-zhencha.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/02-linchuang-zhencha/outputs/prompt-02-linchuang-zhencha.md) |
 | skill | 关节病的体征长得很慢，判据必须写在流程里 | 关节病的体征长得很慢，判据必须写在流程里——按「问诊：时间轴比部位更早给出答案 → 望诊与触诊：分清「骨性」与「滑膜性」 → 量化的最小集合：五件事，每次一样 → 中医四诊在这一科的落点」走一遍本章判据 | 844 | [`skill-linchuang-zhencha.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/02-linchuang-zhencha/outputs/skill-linchuang-zhencha.md) |
 
@@ -8676,8 +8676,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 治疗的次序比方法清单重要 · 提示词 | — | 1042 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
-| skill | 治疗的次序比方法清单重要 | 治疗的次序比方法清单重要——按「八法：先治骨，再治筋 → 复位：标准是「够用」，不是「对得齐」 → 固定：五种工具，五种代价 → 药物：三期辨证，先辨虚实」走一遍本章判据 | 940 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
+| prompt | 治疗的次序比方法清单重要 · 提示词 | — | 991 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
+| skill | 治疗的次序比方法清单重要 | 治疗的次序比方法清单重要——按「八法：先治骨，再治筋 → 复位：标准是「够用」，不是「对得齐」 → 固定：五种工具，五种代价 → 药物：三期辨证，先辨虚实」走一遍本章判据 | 889 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/03-gushang-kexue-jichu/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
 | prompt | 治疗不是选项的堆叠，是先分层、再分期、后选法 · 提示词 | — | 974 | [`prompt-03-zhiliao-fangfa.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/03-zhiliao-fangfa/outputs/prompt-03-zhiliao-fangfa.md) |
 | skill | 治疗不是选项的堆叠，是先分层、再分期、后选法 | 治疗不是选项的堆叠，是先分层、再分期、后选法——按「三层与三期：先决定「治哪一层」 → 内治：方从法出，法从证出，但别把内治当全部 → 外治：它作用在皮、筋、络，不在骨 → 关节镜与置换：适应证窄，边界清楚」走一遍本章判据 | 870 | [`skill-zhiliao-fangfa.md`](../departments/04-gushang/11-guanjie-bing-xue/chapters/03-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
 
@@ -8808,8 +8808,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 跌倒不是意外，是一串可以被算出来的事件 · 提示词 | — | 811 | [`prompt-07-kangfu-diedao.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/07-kangfu-diedao/outputs/prompt-07-kangfu-diedao.md) |
-| skill | 跌倒不是意外，是一串可以被算出来的事件 | 跌倒不是意外，是一串可以被算出来的事件——按「跌倒是一个多因素事件，不是运气 → 先评再练：几个能在社区完成的测试 → 练什么：负重、抗阻、平衡 → 不能练什么：骨质疏松患者的动作禁忌」走一遍本章判据 | 703 | [`skill-kangfu-diedao.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/07-kangfu-diedao/outputs/skill-kangfu-diedao.md) |
+| prompt | 跌倒不是意外，是一串可以被算出来的事件 · 提示词 | — | 818 | [`prompt-07-kangfu-diedao.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/07-kangfu-diedao/outputs/prompt-07-kangfu-diedao.md) |
+| skill | 跌倒不是意外，是一串可以被算出来的事件 | 跌倒不是意外，是一串可以被算出来的事件——按「跌倒是一个多因素事件，不是运气 → 先评再练：几个能在社区完成的测试 → 练什么：负重、抗阻、平衡 → 不能练什么：骨质疏松患者的动作禁忌」走一遍本章判据 | 710 | [`skill-kangfu-diedao.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/07-kangfu-diedao/outputs/skill-kangfu-diedao.md) |
 
 #### 第 8 章 · 骨质疏松的治疗，多半输在第二年
 
@@ -8817,8 +8817,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨质疏松的治疗，多半输在第二年 · 提示词 | — | 870 | [`prompt-08-changqi-guanli.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/08-changqi-guanli/outputs/prompt-08-changqi-guanli.md) |
-| skill | 骨质疏松的治疗，多半输在第二年 | 骨质疏松的治疗，多半输在第二年——按「第一年很好看，第二年就散了 → 骨折联络服务：把一次骨折当成一次入组 → 基层能做什么，不能做什么 → 一年里的几个节点」走一遍本章判据 | 767 | [`skill-changqi-guanli.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/08-changqi-guanli/outputs/skill-changqi-guanli.md) |
+| prompt | 骨质疏松的治疗，多半输在第二年 · 提示词 | — | 943 | [`prompt-08-changqi-guanli.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/08-changqi-guanli/outputs/prompt-08-changqi-guanli.md) |
+| skill | 骨质疏松的治疗，多半输在第二年 | 骨质疏松的治疗，多半输在第二年——按「第一年很好看，第二年就散了 → 骨折联络服务：把一次骨折当成一次入组 → 基层能做什么，不能做什么 → 一年里的几个节点」走一遍本章判据 | 840 | [`skill-changqi-guanli.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/08-changqi-guanli/outputs/skill-changqi-guanli.md) |
 
 ### 中医整脊学
 
@@ -8830,10 +8830,10 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 · 提示词 | — | 1149 | [`prompt-01-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
-| skill | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 | 「宗脉所聚」把耳变成一张诊图，而不是一个器官——按「三句经典各管一件事，并排一列就会读出一个并不存在的体系 → 十二条经脉都到耳，但到的方式不对称 → 耳郭分属五脏有五格，耳穴分区有九格，两套坐标不能互相折算 → 倒置胎儿是可以被证伪的：它禁止某些画法」走一遍本章判据 | 1043 | [`skill-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
-| prompt | 整脊的第一道门槛不是手法，是「什么算有效」 · 提示词 | — | 928 | [`prompt-01-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
-| skill | 整脊的第一道门槛不是手法，是「什么算有效」 | 整脊的第一道门槛不是手法，是「什么算有效」——按「源流：一次改名，一次对手法的重新定义 → 「骨错缝、筋出槽」能不能被检验 → 三种「整脊」，三种证据基础 → 本课的三条自律」走一遍本章判据 | 823 | [`skill-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
+| prompt | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 · 提示词 | — | 1170 | [`prompt-01-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
+| skill | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 | 「宗脉所聚」把耳变成一张诊图，而不是一个器官——按「三句经典各管一件事，并排一列就会读出一个并不存在的体系 → 十二条经脉都到耳，但到的方式不对称 → 耳郭分属五脏有五格，耳穴分区有九格，两套坐标不能互相折算 → 倒置胎儿是可以被证伪的：它禁止某些画法」走一遍本章判据 | 1064 | [`skill-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
+| prompt | 整脊的第一道门槛不是手法，是「什么算有效」 · 提示词 | — | 953 | [`prompt-01-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
+| skill | 整脊的第一道门槛不是手法，是「什么算有效」 | 整脊的第一道门槛不是手法，是「什么算有效」——按「源流：一次改名，一次对手法的重新定义 → 「骨错缝、筋出槽」能不能被检验 → 三种「整脊」，三种证据基础 → 本课的三条自律」走一遍本章判据 | 848 | [`skill-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
 
 #### 第 2 章 · 脊柱的稳定不是骨头撑住的，是三种组织在互相欠账
 
@@ -8850,8 +8850,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 影像的用法是排除禁忌，不是找病因 · 提示词 | — | 881 | [`prompt-03-yingxiang-pinggu.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/03-yingxiang-pinggu/outputs/prompt-03-yingxiang-pinggu.md) |
-| skill | 影像的用法是排除禁忌，不是找病因 | 影像的用法是排除禁忌，不是找病因——按「四种影像，各回答一个问题 → 两个最常被省掉的体位 → 红旗：一张不许跳过的清单 → 片子与人对不上的三种情形」走一遍本章判据 | 784 | [`skill-yingxiang-pinggu.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/03-yingxiang-pinggu/outputs/skill-yingxiang-pinggu.md) |
+| prompt | 影像的用法是排除禁忌，不是找病因 · 提示词 | — | 894 | [`prompt-03-yingxiang-pinggu.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/03-yingxiang-pinggu/outputs/prompt-03-yingxiang-pinggu.md) |
+| skill | 影像的用法是排除禁忌，不是找病因 | 影像的用法是排除禁忌，不是找病因——按「四种影像，各回答一个问题 → 两个最常被省掉的体位 → 红旗：一张不许跳过的清单 → 片子与人对不上的三种情形」走一遍本章判据 | 797 | [`skill-yingxiang-pinggu.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/03-yingxiang-pinggu/outputs/skill-yingxiang-pinggu.md) |
 
 #### 第 4 章 · 手法分三层，风险也分三层，两层必须一一对上
 
@@ -8859,8 +8859,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手法分三层，风险也分三层，两层必须一一对上 · 提示词 | — | 944 | [`prompt-04-shoufa-tixi.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/04-shoufa-tixi/outputs/prompt-04-shoufa-tixi.md) |
-| skill | 手法分三层，风险也分三层，两层必须一一对上 | 手法分三层，风险也分三层，两层必须一一对上——按「三层：筋、关节、骨 → 分级的判据是「越界与否」，不是「力量大小」 → 「响」为什么不能当判据 → 评估—干预—再评估：一次治疗的三段结构」走一遍本章判据 | 837 | [`skill-shoufa-tixi.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/04-shoufa-tixi/outputs/skill-shoufa-tixi.md) |
+| prompt | 手法分三层，风险也分三层，两层必须一一对上 · 提示词 | — | 931 | [`prompt-04-shoufa-tixi.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/04-shoufa-tixi/outputs/prompt-04-shoufa-tixi.md) |
+| skill | 手法分三层，风险也分三层，两层必须一一对上 | 手法分三层，风险也分三层，两层必须一一对上——按「三层：筋、关节、骨 → 分级的判据是「越界与否」，不是「力量大小」 → 「响」为什么不能当判据 → 评估—干预—再评估：一次治疗的三段结构」走一遍本章判据 | 824 | [`skill-shoufa-tixi.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/04-shoufa-tixi/outputs/skill-shoufa-tixi.md) |
 
 #### 第 5 章 · 颈椎不是一段，是两段，风险也在两段之间分
 
@@ -8868,8 +8868,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 颈椎不是一段，是两段，风险也在两段之间分 · 提示词 | — | 978 | [`prompt-05-jingzhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/05-jingzhui/outputs/prompt-05-jingzhui.md) |
-| skill | 颈椎不是一段，是两段，风险也在两段之间分 | 颈椎不是一段，是两段，风险也在两段之间分——按「两套解剖，两套风险 → 序列看趋势，节段看活动 → 五类必须挡在门外的颈椎 → 层次的选择：上段低幅，下段择节」走一遍本章判据 | 869 | [`skill-jingzhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/05-jingzhui/outputs/skill-jingzhui.md) |
+| prompt | 颈椎不是一段，是两段，风险也在两段之间分 · 提示词 | — | 1004 | [`prompt-05-jingzhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/05-jingzhui/outputs/prompt-05-jingzhui.md) |
+| skill | 颈椎不是一段，是两段，风险也在两段之间分 | 颈椎不是一段，是两段，风险也在两段之间分——按「两套解剖，两套风险 → 序列看趋势，节段看活动 → 五类必须挡在门外的颈椎 → 层次的选择：上段低幅，下段择节」走一遍本章判据 | 895 | [`skill-jingzhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/05-jingzhui/outputs/skill-jingzhui.md) |
 
 #### 第 6 章 · 胸腰段的手法失误，多半不是瘫，是折
 
@@ -8877,8 +8877,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 胸腰段的手法失误，多半不是瘫，是折 · 提示词 | — | 931 | [`prompt-06-xiongyaozhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/06-xiongyaozhui/outputs/prompt-06-xiongyaozhui.md) |
-| skill | 胸腰段的手法失误，多半不是瘫，是折 | 胸腰段的手法失误，多半不是瘫，是折——按「胸椎：被胸廓夹住的一段 → 腰椎：关节突决定了它本来就不该转那么多 → 非特异性腰痛：手法在证据里的位置 → 四条必须停的红线」走一遍本章判据 | 829 | [`skill-xiongyaozhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/06-xiongyaozhui/outputs/skill-xiongyaozhui.md) |
+| prompt | 胸腰段的手法失误，多半不是瘫，是折 · 提示词 | — | 875 | [`prompt-06-xiongyaozhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/06-xiongyaozhui/outputs/prompt-06-xiongyaozhui.md) |
+| skill | 胸腰段的手法失误，多半不是瘫，是折 | 胸腰段的手法失误，多半不是瘫，是折——按「胸椎：被胸廓夹住的一段 → 腰椎：关节突决定了它本来就不该转那么多 → 非特异性腰痛：手法在证据里的位置 → 四条必须停的红线」走一遍本章判据 | 773 | [`skill-xiongyaozhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/06-xiongyaozhui/outputs/skill-xiongyaozhui.md) |
 
 #### 第 7 章 · 骨盆是地基，但「地基歪了」是最容易被滥用的一句话
 
@@ -8886,8 +8886,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话 · 提示词 | — | 918 | [`prompt-07-gupen-xiayao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/07-gupen-xiayao/outputs/prompt-07-gupen-xiayao.md) |
-| skill | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话 | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话——按「骶髂关节：能动的幅度比想象的小得多 → 腿长差：真性、功能性，与「量出来的」 → 骨盆倾斜与腰痛：相关性比想象中弱 → 髋—膝—踝是一条链，但链不是因果」走一遍本章判据 | 809 | [`skill-gupen-xiayao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/07-gupen-xiayao/outputs/skill-gupen-xiayao.md) |
+| prompt | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话 · 提示词 | — | 944 | [`prompt-07-gupen-xiayao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/07-gupen-xiayao/outputs/prompt-07-gupen-xiayao.md) |
+| skill | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话 | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话——按「骶髂关节：能动的幅度比想象的小得多 → 腿长差：真性、功能性，与「量出来的」 → 骨盆倾斜与腰痛：相关性比想象中弱 → 髋—膝—踝是一条链，但链不是因果」走一遍本章判据 | 835 | [`skill-gupen-xiayao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/07-gupen-xiayao/outputs/skill-gupen-xiayao.md) |
 
 #### 第 8 章 · 不良事件不是意外，是可以分类的事件
 
@@ -8895,8 +8895,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 不良事件不是意外，是可以分类的事件 · 提示词 | — | 967 | [`prompt-08-fengxian-liaoxiao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/08-fengxian-liaoxiao/outputs/prompt-08-fengxian-liaoxiao.md) |
-| skill | 不良事件不是意外，是可以分类的事件 | 不良事件不是意外，是可以分类的事件——按「三类禁忌：写死、慎用、看时机 → 不良事件：按严重程度分级 → 疗效评价：三个层面，四个陷阱 → 随访：时点、内容与退出规则」走一遍本章判据 | 870 | [`skill-fengxian-liaoxiao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/08-fengxian-liaoxiao/outputs/skill-fengxian-liaoxiao.md) |
+| prompt | 不良事件不是意外，是可以分类的事件 · 提示词 | — | 904 | [`prompt-08-fengxian-liaoxiao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/08-fengxian-liaoxiao/outputs/prompt-08-fengxian-liaoxiao.md) |
+| skill | 不良事件不是意外，是可以分类的事件 | 不良事件不是意外，是可以分类的事件——按「三类禁忌：写死、慎用、看时机 → 不良事件：按严重程度分级 → 疗效评价：三个层面，四个陷阱 → 随访：时点、内容与退出规则」走一遍本章判据 | 807 | [`skill-fengxian-liaoxiao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/08-fengxian-liaoxiao/outputs/skill-fengxian-liaoxiao.md) |
 
 ### 康复工程与支具学
 
@@ -8908,10 +8908,10 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 · 提示词 | — | 968 | [`prompt-01-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/prompt-01-gailun.md) |
-| skill | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作——按「四个传统，四套判据语言 → 损伤是负荷与承受力的一次错配 → 三个时间尺度：即刻、组织、赛季 → 判据要落在可观察的动作上」走一遍本章判据 | 845 | [`skill-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/skill-gailun.md) |
-| prompt | 支具不治病，它改变的是力的分配 · 提示词 | — | 1014 | [`prompt-01-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/prompt-01-gailun.md) |
-| skill | 支具不治病，它改变的是力的分配 | 支具不治病，它改变的是力的分配——按「康复工程解决的是功能差，不是病灶 → 四种作用：限制、替代、矫正，以及最常被漏掉的代偿 → 三点固定：所有外固定的共同几何 → 约束度：支具的「剂量」」走一遍本章判据 | 905 | [`skill-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/skill-gailun.md) |
+| prompt | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 · 提示词 | — | 1035 | [`prompt-01-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/prompt-01-gailun.md) |
+| skill | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作——按「四个传统，四套判据语言 → 损伤是负荷与承受力的一次错配 → 三个时间尺度：即刻、组织、赛季 → 判据要落在可观察的动作上」走一遍本章判据 | 912 | [`skill-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/skill-gailun.md) |
+| prompt | 支具不治病，它改变的是力的分配 · 提示词 | — | 1024 | [`prompt-01-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/prompt-01-gailun.md) |
+| skill | 支具不治病，它改变的是力的分配 | 支具不治病，它改变的是力的分配——按「康复工程解决的是功能差，不是病灶 → 四种作用：限制、替代、矫正，以及最常被漏掉的代偿 → 三点固定：所有外固定的共同几何 → 约束度：支具的「剂量」」走一遍本章判据 | 915 | [`skill-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/skill-gailun.md) |
 
 #### 第 2 章 · 分类看约束的方向，材料看它能撑多久
 
@@ -8919,8 +8919,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分类看约束的方向，材料看它能撑多久 · 提示词 | — | 1058 | [`prompt-02-fenlei-cailiao.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/02-fenlei-cailiao/outputs/prompt-02-fenlei-cailiao.md) |
-| skill | 分类看约束的方向，材料看它能撑多久 | 分类看约束的方向，材料看它能撑多久——按「分类的第一刀：不是部位，是约束的方向 → 静态、动态、静态渐进：三种力学思路 → 约束方向：单平面、双平面、三平面 → 材料：四个维度上的权衡，没有全面优胜」走一遍本章判据 | 955 | [`skill-fenlei-cailiao.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/02-fenlei-cailiao/outputs/skill-fenlei-cailiao.md) |
+| prompt | 分类看约束的方向，材料看它能撑多久 · 提示词 | — | 1042 | [`prompt-02-fenlei-cailiao.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/02-fenlei-cailiao/outputs/prompt-02-fenlei-cailiao.md) |
+| skill | 分类看约束的方向，材料看它能撑多久 | 分类看约束的方向，材料看它能撑多久——按「分类的第一刀：不是部位，是约束的方向 → 静态、动态、静态渐进：三种力学思路 → 约束方向：单平面、双平面、三平面 → 材料：四个维度上的权衡，没有全面优胜」走一遍本章判据 | 939 | [`skill-fenlei-cailiao.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/02-fenlei-cailiao/outputs/skill-fenlei-cailiao.md) |
 
 #### 第 3 章 · 脊柱支具靠三点力，不靠把躯干裹紧
 
@@ -8928,8 +8928,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脊柱支具靠三点力，不靠把躯干裹紧 · 提示词 | — | 885 | [`prompt-03-jizhu-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/03-jizhu-zhiju/outputs/prompt-03-jizhu-zhiju.md) |
-| skill | 脊柱支具靠三点力，不靠把躯干裹紧 | 脊柱支具靠三点力，不靠把躯干裹紧——按「分节结构决定了支具的一切难处 → 三点力是基础，旋转要靠四点 → 颈、胸、腰骶：三段各有各的目标 → 约束度：脊柱支具的「剂量」比四肢更难拿捏」走一遍本章判据 | 780 | [`skill-jizhu-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/03-jizhu-zhiju/outputs/skill-jizhu-zhiju.md) |
+| prompt | 脊柱支具靠三点力，不靠把躯干裹紧 · 提示词 | — | 879 | [`prompt-03-jizhu-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/03-jizhu-zhiju/outputs/prompt-03-jizhu-zhiju.md) |
+| skill | 脊柱支具靠三点力，不靠把躯干裹紧 | 脊柱支具靠三点力，不靠把躯干裹紧——按「分节结构决定了支具的一切难处 → 三点力是基础，旋转要靠四点 → 颈、胸、腰骶：三段各有各的目标 → 约束度：脊柱支具的「剂量」比四肢更难拿捏」走一遍本章判据 | 774 | [`skill-jizhu-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/03-jizhu-zhiju/outputs/skill-jizhu-zhiju.md) |
 
 #### 第 4 章 · 手部支具的目标是滑动，不是固定
 
@@ -8937,8 +8937,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手部支具的目标是滑动，不是固定 · 提示词 | — | 879 | [`prompt-04-shangzhi-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/04-shangzhi-zhiju/outputs/prompt-04-shangzhi-zhiju.md) |
-| skill | 手部支具的目标是滑动，不是固定 | 手部支具的目标是滑动，不是固定——按「手的价值在滑动，不在抓握 → 两个位置：功能位与安全位 → 静态支具：把关节放在能长好的位置 → 动态支具：用弹性元件替代肌肉」走一遍本章判据 | 778 | [`skill-shangzhi-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/04-shangzhi-zhiju/outputs/skill-shangzhi-zhiju.md) |
+| prompt | 手部支具的目标是滑动，不是固定 · 提示词 | — | 987 | [`prompt-04-shangzhi-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/04-shangzhi-zhiju/outputs/prompt-04-shangzhi-zhiju.md) |
+| skill | 手部支具的目标是滑动，不是固定 | 手部支具的目标是滑动，不是固定——按「手的价值在滑动，不在抓握 → 两个位置：功能位与安全位 → 静态支具：把关节放在能长好的位置 → 动态支具：用弹性元件替代肌肉」走一遍本章判据 | 886 | [`skill-shangzhi-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/04-shangzhi-zhiju/outputs/skill-shangzhi-zhiju.md) |
 
 #### 第 5 章 · 下肢支具先回答负重，再回答步态
 
@@ -8946,8 +8946,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 下肢支具先回答负重，再回答步态 · 提示词 | — | 949 | [`prompt-05-xiazhi-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/05-xiazhi-zhiju/outputs/prompt-05-xiazhi-zhiju.md) |
-| skill | 下肢支具先回答负重，再回答步态 | 下肢支具先回答负重，再回答步态——按「两个问题与一个次序 → 足下垂是摆动期的病 → 膝：铰链管方向，锁管稳定 → 髋与坐骨承重：把力从骨盆传下去」走一遍本章判据 | 846 | [`skill-xiazhi-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/05-xiazhi-zhiju/outputs/skill-xiazhi-zhiju.md) |
+| prompt | 下肢支具先回答负重，再回答步态 · 提示词 | — | 978 | [`prompt-05-xiazhi-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/05-xiazhi-zhiju/outputs/prompt-05-xiazhi-zhiju.md) |
+| skill | 下肢支具先回答负重，再回答步态 | 下肢支具先回答负重，再回答步态——按「两个问题与一个次序 → 足下垂是摆动期的病 → 膝：铰链管方向，锁管稳定 → 髋与坐骨承重：把力从骨盆传下去」走一遍本章判据 | 875 | [`skill-xiazhi-zhiju.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/05-xiazhi-zhiju/outputs/skill-xiazhi-zhiju.md) |
 
 #### 第 6 章 · 鞋垫改变力矩，压力衣改变梯度
 
@@ -8955,8 +8955,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 鞋垫改变力矩，压力衣改变梯度 · 提示词 | — | 855 | [`prompt-06-zuxie-yali.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/06-zuxie-yali/outputs/prompt-06-zuxie-yali.md) |
-| skill | 鞋垫改变力矩，压力衣改变梯度 | 鞋垫改变力矩，压力衣改变梯度——按「足是三点负重的拱 → 鞋垫：改变的是力矩与压力分布 → 鞋：三个比鞋垫更重要的变量 → 压力治疗：控制的是梯度，不是压力」走一遍本章判据 | 751 | [`skill-zuxie-yali.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/06-zuxie-yali/outputs/skill-zuxie-yali.md) |
+| prompt | 鞋垫改变力矩，压力衣改变梯度 · 提示词 | — | 866 | [`prompt-06-zuxie-yali.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/06-zuxie-yali/outputs/prompt-06-zuxie-yali.md) |
+| skill | 鞋垫改变力矩，压力衣改变梯度 | 鞋垫改变力矩，压力衣改变梯度——按「足是三点负重的拱 → 鞋垫：改变的是力矩与压力分布 → 鞋：三个比鞋垫更重要的变量 → 压力治疗：控制的是梯度，不是压力」走一遍本章判据 | 762 | [`skill-zuxie-yali.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/06-zuxie-yali/outputs/skill-zuxie-yali.md) |
 
 #### 第 7 章 · 辅具的第一判据是使用者能不能自己用
 
@@ -8964,8 +8964,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 辅具的第一判据是使用者能不能自己用 · 提示词 | — | 952 | [`prompt-07-zhuxing-fuzhu.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/07-zhuxing-fuzhu/outputs/prompt-07-zhuxing-fuzhu.md) |
-| skill | 辅具的第一判据是使用者能不能自己用 | 辅具的第一判据是使用者能不能自己用——按「辅具是桥，判据是「独立可用」 → 助行器：稳定性与灵活性的连续谱 → 轮椅：处方不只是尺寸 → 转移：方法决定照护者的腰」走一遍本章判据 | 848 | [`skill-zhuxing-fuzhu.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/07-zhuxing-fuzhu/outputs/skill-zhuxing-fuzhu.md) |
+| prompt | 辅具的第一判据是使用者能不能自己用 · 提示词 | — | 944 | [`prompt-07-zhuxing-fuzhu.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/07-zhuxing-fuzhu/outputs/prompt-07-zhuxing-fuzhu.md) |
+| skill | 辅具的第一判据是使用者能不能自己用 | 辅具的第一判据是使用者能不能自己用——按「辅具是桥，判据是「独立可用」 → 助行器：稳定性与灵活性的连续谱 → 轮椅：处方不只是尺寸 → 转移：方法决定照护者的腰」走一遍本章判据 | 840 | [`skill-zhuxing-fuzhu.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/07-zhuxing-fuzhu/outputs/skill-zhuxing-fuzhu.md) |
 
 #### 第 8 章 · 适配好不好，皮肤先说话
 
@@ -8986,8 +8986,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」 · 提示词 | — | 1023 | [`prompt-01-pingding-gailun.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/01-pingding-gailun/outputs/prompt-01-pingding-gailun.md) |
-| skill | 评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」 | 评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」——按「评定的产出是一句话，不是一组数 → 三层结构：结构、功能、参与 → 同一件事，三层可以给出三个答案 → 频率与时点：评定是一条曲线，不是一个点」走一遍本章判据 | 908 | [`skill-pingding-gailun.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/01-pingding-gailun/outputs/skill-pingding-gailun.md) |
+| prompt | 评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」 · 提示词 | — | 998 | [`prompt-01-pingding-gailun.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/01-pingding-gailun/outputs/prompt-01-pingding-gailun.md) |
+| skill | 评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」 | 评定不是给功能打分，是把「他现在不能做什么」换成「下一步做什么」——按「评定的产出是一句话，不是一组数 → 三层结构：结构、功能、参与 → 同一件事，三层可以给出三个答案 → 频率与时点：评定是一条曲线，不是一个点」走一遍本章判据 | 883 | [`skill-pingding-gailun.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/01-pingding-gailun/outputs/skill-pingding-gailun.md) |
 
 #### 第 2 章 · 角度量得出来，力量量得出来，「够不够用」量不出来
 
@@ -8995,8 +8995,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 角度量得出来，力量量得出来，「够不够用」量不出来 · 提示词 | — | 909 | [`prompt-02-guanjie-jili.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/02-guanjie-jili/outputs/prompt-02-guanjie-jili.md) |
-| skill | 角度量得出来，力量量得出来，「够不够用」量不出来 | 角度量得出来，力量量得出来，「够不够用」量不出来——按「先分清量的是关节还是人 → 测量误差比多数人以为的大 → 终末感：比角度更有信息量的那一下 → 肌力：徒手分级的天花板在哪里」走一遍本章判据 | 799 | [`skill-guanjie-jili.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/02-guanjie-jili/outputs/skill-guanjie-jili.md) |
+| prompt | 角度量得出来，力量量得出来，「够不够用」量不出来 · 提示词 | — | 973 | [`prompt-02-guanjie-jili.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/02-guanjie-jili/outputs/prompt-02-guanjie-jili.md) |
+| skill | 角度量得出来，力量量得出来，「够不够用」量不出来 | 角度量得出来，力量量得出来，「够不够用」量不出来——按「先分清量的是关节还是人 → 测量误差比多数人以为的大 → 终末感：比角度更有信息量的那一下 → 肌力：徒手分级的天花板在哪里」走一遍本章判据 | 863 | [`skill-guanjie-jili.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/02-guanjie-jili/outputs/skill-guanjie-jili.md) |
 
 #### 第 3 章 · 平衡不好的人不是站不住，是他不知道自己正在站不住
 
@@ -9004,8 +9004,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 平衡不好的人不是站不住，是他不知道自己正在站不住 · 提示词 | — | 1012 | [`prompt-03-pingheng-butai.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/03-pingheng-butai/outputs/prompt-03-pingheng-butai.md) |
-| skill | 平衡不好的人不是站不住，是他不知道自己正在站不住 | 平衡不好的人不是站不住，是他不知道自己正在站不住——按「平衡不是一项能力，是三路信息在协商 → 三级平衡：静态、动态、反应性 → 步态：先看分期，再看参数 → 不要只测「能走多快」，还要测「走的时候在做什么」」走一遍本章判据 | 904 | [`skill-pingheng-butai.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/03-pingheng-butai/outputs/skill-pingheng-butai.md) |
+| prompt | 平衡不好的人不是站不住，是他不知道自己正在站不住 · 提示词 | — | 1052 | [`prompt-03-pingheng-butai.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/03-pingheng-butai/outputs/prompt-03-pingheng-butai.md) |
+| skill | 平衡不好的人不是站不住，是他不知道自己正在站不住 | 平衡不好的人不是站不住，是他不知道自己正在站不住——按「平衡不是一项能力，是三路信息在协商 → 三级平衡：静态、动态、反应性 → 步态：先看分期，再看参数 → 不要只测「能走多快」，还要测「走的时候在做什么」」走一遍本章判据 | 944 | [`skill-pingheng-butai.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/03-pingheng-butai/outputs/skill-pingheng-butai.md) |
 
 #### 第 4 章 · ADL 满分的人，可以完全回不到原来的生活
 
@@ -9013,8 +9013,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | ADL 满分的人，可以完全回不到原来的生活 · 提示词 | — | 984 | [`prompt-04-adl-shenghuo.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/04-adl-shenghuo/outputs/prompt-04-adl-shenghuo.md) |
-| skill | ADL 满分的人，可以完全回不到原来的生活 | ADL 满分的人，可以完全回不到原来的生活——按「四层，不是一层 → 天花板效应：为什么 ADL 在高功能人群里失效 → 工具的选择取决于他要回到哪里 → 生活质量：测的是他的评价，不是你的观察」走一遍本章判据 | 878 | [`skill-adl-shenghuo.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/04-adl-shenghuo/outputs/skill-adl-shenghuo.md) |
+| prompt | ADL 满分的人，可以完全回不到原来的生活 · 提示词 | — | 976 | [`prompt-04-adl-shenghuo.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/04-adl-shenghuo/outputs/prompt-04-adl-shenghuo.md) |
+| skill | ADL 满分的人，可以完全回不到原来的生活 | ADL 满分的人，可以完全回不到原来的生活——按「四层，不是一层 → 天花板效应：为什么 ADL 在高功能人群里失效 → 工具的选择取决于他要回到哪里 → 生活质量：测的是他的评价，不是你的观察」走一遍本章判据 | 870 | [`skill-adl-shenghuo.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/04-adl-shenghuo/outputs/skill-adl-shenghuo.md) |
 
 #### 第 5 章 · 疼痛评分是他给你的一个数，不是他承受的那个量
 
@@ -9022,8 +9022,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 疼痛评分是他给你的一个数，不是他承受的那个量 · 提示词 | — | 998 | [`prompt-05-tengtong-xinli.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/05-tengtong-xinli/outputs/prompt-05-tengtong-xinli.md) |
-| skill | 疼痛评分是他给你的一个数，不是他承受的那个量 | 疼痛评分是他给你的一个数，不是他承受的那个量——按「疼痛至少是四维的 → 强度量表：三种工具，各自的陷阱 → 性质与机制线索：比分数更能改变处理 → 恐惧与灾难化：预测结局的能力强于强度」走一遍本章判据 | 892 | [`skill-tengtong-xinli.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/05-tengtong-xinli/outputs/skill-tengtong-xinli.md) |
+| prompt | 疼痛评分是他给你的一个数，不是他承受的那个量 · 提示词 | — | 977 | [`prompt-05-tengtong-xinli.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/05-tengtong-xinli/outputs/prompt-05-tengtong-xinli.md) |
+| skill | 疼痛评分是他给你的一个数，不是他承受的那个量 | 疼痛评分是他给你的一个数，不是他承受的那个量——按「疼痛至少是四维的 → 强度量表：三种工具，各自的陷阱 → 性质与机制线索：比分数更能改变处理 → 恐惧与灾难化：预测结局的能力强于强度」走一遍本章判据 | 871 | [`skill-tengtong-xinli.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/05-tengtong-xinli/outputs/skill-tengtong-xinli.md) |
 
 #### 第 6 章 · 片子上的愈合有时间表，能不能负重没有
 
@@ -9040,8 +9040,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 量表不是越全越好，是能测出变化才算有用 · 提示词 | — | 893 | [`prompt-07-liangbiao.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/07-liangbiao/outputs/prompt-07-liangbiao.md) |
-| skill | 量表不是越全越好，是能测出变化才算有用 | 量表不是越全越好，是能测出变化才算有用——按「四个性质，四个不同的问题 → 信度：三种，别混为一谈 → 效度：四种，逐级递进 → 反应度与最小临床重要差异」走一遍本章判据 | 785 | [`skill-liangbiao.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/07-liangbiao/outputs/skill-liangbiao.md) |
+| prompt | 量表不是越全越好，是能测出变化才算有用 · 提示词 | — | 913 | [`prompt-07-liangbiao.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/07-liangbiao/outputs/prompt-07-liangbiao.md) |
+| skill | 量表不是越全越好，是能测出变化才算有用 | 量表不是越全越好，是能测出变化才算有用——按「四个性质，四个不同的问题 → 信度：三种，别混为一谈 → 效度：四种，逐级递进 → 反应度与最小临床重要差异」走一遍本章判据 | 805 | [`skill-liangbiao.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/07-liangbiao/outputs/skill-liangbiao.md) |
 
 #### 第 8 章 · 报告是写给三个月后的自己看的，不是写给今天签字的人看的
 
@@ -9049,8 +9049,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 报告是写给三个月后的自己看的，不是写给今天签字的人看的 · 提示词 | — | 934 | [`prompt-08-baogao-suifang.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/08-baogao-suifang/outputs/prompt-08-baogao-suifang.md) |
-| skill | 报告是写给三个月后的自己看的，不是写给今天签字的人看的 | 报告是写给三个月后的自己看的，不是写给今天签字的人看的——按「报告的四段结构 → 随访：时点由变化速度与决策点决定 → 交接：记录要能跨机构读 → 给患者的那一页」走一遍本章判据 | 823 | [`skill-baogao-suifang.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/08-baogao-suifang/outputs/skill-baogao-suifang.md) |
+| prompt | 报告是写给三个月后的自己看的，不是写给今天签字的人看的 · 提示词 | — | 958 | [`prompt-08-baogao-suifang.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/08-baogao-suifang/outputs/prompt-08-baogao-suifang.md) |
+| skill | 报告是写给三个月后的自己看的，不是写给今天签字的人看的 | 报告是写给三个月后的自己看的，不是写给今天签字的人看的——按「报告的四段结构 → 随访：时点由变化速度与决策点决定 → 交接：记录要能跨机构读 → 给患者的那一页」走一遍本章判据 | 847 | [`skill-baogao-suifang.md`](../departments/04-gushang/15-gushang-kangfu-pingding/chapters/08-baogao-suifang/outputs/skill-baogao-suifang.md) |
 
 ### 骨伤临床轮转
 
@@ -9344,8 +9344,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 技能练到能被打断再接着做完，才算练成 · 提示词 | — | 827 | [`prompt-01-gaishu-gufan.md`](../departments/05-huli/02-jichu-huli-xue/chapters/01-gaishu-gufan/outputs/prompt-01-gaishu-gufan.md) |
-| skill | 技能练到能被打断再接着做完，才算练成 | 技能练到能被打断再接着做完，才算练成——按「训练练的其实是三件可观察的事 → 操作前的评估与核对：四个问题定去留 → 一次标准训练的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 733 | [`skill-01-gaishu-gufan.md`](../departments/05-huli/02-jichu-huli-xue/chapters/01-gaishu-gufan/outputs/skill-01-gaishu-gufan.md) |
+| prompt | 技能练到能被打断再接着做完，才算练成 · 提示词 | — | 871 | [`prompt-01-gaishu-gufan.md`](../departments/05-huli/02-jichu-huli-xue/chapters/01-gaishu-gufan/outputs/prompt-01-gaishu-gufan.md) |
+| skill | 技能练到能被打断再接着做完，才算练成 | 技能练到能被打断再接着做完，才算练成——按「训练练的其实是三件可观察的事 → 操作前的评估与核对：四个问题定去留 → 一次标准训练的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 777 | [`skill-01-gaishu-gufan.md`](../departments/05-huli/02-jichu-huli-xue/chapters/01-gaishu-gufan/outputs/skill-01-gaishu-gufan.md) |
 
 #### 第 2 章 · 核对不是问一句，是给患者一次纠正你的资格
 
@@ -9353,8 +9353,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 核对不是问一句，是给患者一次纠正你的资格 · 提示词 | — | 720 | [`prompt-02-anquan-quanyi.md`](../departments/05-huli/02-jichu-huli-xue/chapters/02-anquan-quanyi/outputs/prompt-02-anquan-quanyi.md) |
-| skill | 核对不是问一句，是给患者一次纠正你的资格 | 核对不是问一句，是给患者一次纠正你的资格——按「识别的四种方式与其选用次序 → 关键环节的再核对：四个时点 → 告知同意：四要素与留痕 → 拒绝、中止与尊严保护」走一遍本章判据 | 625 | [`skill-02-anquan-quanyi.md`](../departments/05-huli/02-jichu-huli-xue/chapters/02-anquan-quanyi/outputs/skill-02-anquan-quanyi.md) |
+| prompt | 核对不是问一句，是给患者一次纠正你的资格 · 提示词 | — | 733 | [`prompt-02-anquan-quanyi.md`](../departments/05-huli/02-jichu-huli-xue/chapters/02-anquan-quanyi/outputs/prompt-02-anquan-quanyi.md) |
+| skill | 核对不是问一句，是给患者一次纠正你的资格 | 核对不是问一句，是给患者一次纠正你的资格——按「识别的四种方式与其选用次序 → 关键环节的再核对：四个时点 → 告知同意：四要素与留痕 → 拒绝、中止与尊严保护」走一遍本章判据 | 638 | [`skill-02-anquan-quanyi.md`](../departments/05-huli/02-jichu-huli-xue/chapters/02-anquan-quanyi/outputs/skill-02-anquan-quanyi.md) |
 
 #### 第 3 章 · 一个测量值的意义，取决于你同时记下的条件
 
@@ -9362,8 +9362,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一个测量值的意义，取决于你同时记下的条件 · 提示词 | — | 763 | [`prompt-03-shengming-tizheng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/03-shengming-tizheng/outputs/prompt-03-shengming-tizheng.md) |
-| skill | 一个测量值的意义，取决于你同时记下的条件 | 一个测量值的意义，取决于你同时记下的条件——按「四个数值，其实是四条基线 → 测量前的评估与核对 → 步骤与判据 → 异常发现的报告链与记录字段」走一遍本章判据 | 672 | [`skill-03-shengming-tizheng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/03-shengming-tizheng/outputs/skill-03-shengming-tizheng.md) |
+| prompt | 一个测量值的意义，取决于你同时记下的条件 · 提示词 | — | 758 | [`prompt-03-shengming-tizheng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/03-shengming-tizheng/outputs/prompt-03-shengming-tizheng.md) |
+| skill | 一个测量值的意义，取决于你同时记下的条件 | 一个测量值的意义，取决于你同时记下的条件——按「四个数值，其实是四条基线 → 测量前的评估与核对 → 步骤与判据 → 异常发现的报告链与记录字段」走一遍本章判据 | 667 | [`skill-03-shengming-tizheng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/03-shengming-tizheng/outputs/skill-03-shengming-tizheng.md) |
 
 #### 第 4 章 · 核对能防给错人，防不了不该给
 
@@ -9371,8 +9371,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 核对能防给错人，防不了不该给 · 提示词 | — | 674 | [`prompt-04-geiyao-jineng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/04-geiyao-jineng/outputs/prompt-04-geiyao-jineng.md) |
-| skill | 核对能防给错人，防不了不该给 | 核对能防给错人，防不了不该给——按「核对的三个时点 → 给药前的评估：五个问题 → 三类配合的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 585 | [`skill-04-geiyao-jineng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/04-geiyao-jineng/outputs/skill-04-geiyao-jineng.md) |
+| prompt | 核对能防给错人，防不了不该给 · 提示词 | — | 715 | [`prompt-04-geiyao-jineng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/04-geiyao-jineng/outputs/prompt-04-geiyao-jineng.md) |
+| skill | 核对能防给错人，防不了不该给 | 核对能防给错人，防不了不该给——按「核对的三个时点 → 给药前的评估：五个问题 → 三类配合的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 626 | [`skill-04-geiyao-jineng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/04-geiyao-jineng/outputs/skill-04-geiyao-jineng.md) |
 
 #### 第 5 章 · 无菌技术的难点不是不碰，是承认自己已经碰了
 
@@ -9380,8 +9380,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 无菌技术的难点不是不碰，是承认自己已经碰了 · 提示词 | — | 732 | [`prompt-05-wujun-shangkou.md`](../departments/05-huli/02-jichu-huli-xue/chapters/05-wujun-shangkou/outputs/prompt-05-wujun-shangkou.md) |
-| skill | 无菌技术的难点不是不碰，是承认自己已经碰了 | 无菌技术的难点不是不碰，是承认自己已经碰了——按「无菌区是一个可以说出位置的空间 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 637 | [`skill-05-wujun-shangkou.md`](../departments/05-huli/02-jichu-huli-xue/chapters/05-wujun-shangkou/outputs/skill-05-wujun-shangkou.md) |
+| prompt | 无菌技术的难点不是不碰，是承认自己已经碰了 · 提示词 | — | 727 | [`prompt-05-wujun-shangkou.md`](../departments/05-huli/02-jichu-huli-xue/chapters/05-wujun-shangkou/outputs/prompt-05-wujun-shangkou.md) |
+| skill | 无菌技术的难点不是不碰，是承认自己已经碰了 | 无菌技术的难点不是不碰，是承认自己已经碰了——按「无菌区是一个可以说出位置的空间 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 632 | [`skill-05-wujun-shangkou.md`](../departments/05-huli/02-jichu-huli-xue/chapters/05-wujun-shangkou/outputs/skill-05-wujun-shangkou.md) |
 
 #### 第 6 章 · 给氧是最容易被「顺手打开」的一项技术
 
@@ -9389,8 +9389,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 给氧是最容易被「顺手打开」的一项技术 · 提示词 | — | 739 | [`prompt-06-yangliao-qidao.md`](../departments/05-huli/02-jichu-huli-xue/chapters/06-yangliao-qidao/outputs/prompt-06-yangliao-qidao.md) |
-| skill | 给氧是最容易被「顺手打开」的一项技术 | 给氧是最容易被「顺手打开」的一项技术——按「判断在动手之前：三件事不属于护理决定 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 647 | [`skill-06-yangliao-qidao.md`](../departments/05-huli/02-jichu-huli-xue/chapters/06-yangliao-qidao/outputs/skill-06-yangliao-qidao.md) |
+| prompt | 给氧是最容易被「顺手打开」的一项技术 · 提示词 | — | 728 | [`prompt-06-yangliao-qidao.md`](../departments/05-huli/02-jichu-huli-xue/chapters/06-yangliao-qidao/outputs/prompt-06-yangliao-qidao.md) |
+| skill | 给氧是最容易被「顺手打开」的一项技术 | 给氧是最容易被「顺手打开」的一项技术——按「判断在动手之前：三件事不属于护理决定 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 636 | [`skill-06-yangliao-qidao.md`](../departments/05-huli/02-jichu-huli-xue/chapters/06-yangliao-qidao/outputs/skill-06-yangliao-qidao.md) |
 
 #### 第 7 章 · 排泄观察的价值在记录，不在处置
 
@@ -9398,8 +9398,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 排泄观察的价值在记录，不在处置 · 提示词 | — | 698 | [`prompt-07-paixie-daoniao.md`](../departments/05-huli/02-jichu-huli-xue/chapters/07-paixie-daoniao/outputs/prompt-07-paixie-daoniao.md) |
-| skill | 排泄观察的价值在记录，不在处置 | 排泄观察的价值在记录，不在处置——按「六个维度：观察先于处置 → 操作前的评估与核对 → 协助与导尿配合的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 609 | [`skill-07-paixie-daoniao.md`](../departments/05-huli/02-jichu-huli-xue/chapters/07-paixie-daoniao/outputs/skill-07-paixie-daoniao.md) |
+| prompt | 排泄观察的价值在记录，不在处置 · 提示词 | — | 730 | [`prompt-07-paixie-daoniao.md`](../departments/05-huli/02-jichu-huli-xue/chapters/07-paixie-daoniao/outputs/prompt-07-paixie-daoniao.md) |
+| skill | 排泄观察的价值在记录，不在处置 | 排泄观察的价值在记录，不在处置——按「六个维度：观察先于处置 → 操作前的评估与核对 → 协助与导尿配合的步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 641 | [`skill-07-paixie-daoniao.md`](../departments/05-huli/02-jichu-huli-xue/chapters/07-paixie-daoniao/outputs/skill-07-paixie-daoniao.md) |
 
 #### 第 8 章 · 翻身的意义不在翻，在翻完之后看了什么
 
@@ -9407,8 +9407,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 翻身的意义不在翻，在翻完之后看了什么 · 提示词 | — | 707 | [`prompt-08-tiwei-zhuanyun.md`](../departments/05-huli/02-jichu-huli-xue/chapters/08-tiwei-zhuanyun/outputs/prompt-08-tiwei-zhuanyun.md) |
-| skill | 翻身的意义不在翻，在翻完之后看了什么 | 翻身的意义不在翻，在翻完之后看了什么——按「四要素：压力、剪切、潮湿、时间 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 615 | [`skill-08-tiwei-zhuanyun.md`](../departments/05-huli/02-jichu-huli-xue/chapters/08-tiwei-zhuanyun/outputs/skill-08-tiwei-zhuanyun.md) |
+| prompt | 翻身的意义不在翻，在翻完之后看了什么 · 提示词 | — | 748 | [`prompt-08-tiwei-zhuanyun.md`](../departments/05-huli/02-jichu-huli-xue/chapters/08-tiwei-zhuanyun/outputs/prompt-08-tiwei-zhuanyun.md) |
+| skill | 翻身的意义不在翻，在翻完之后看了什么 | 翻身的意义不在翻，在翻完之后看了什么——按「四要素：压力、剪切、潮湿、时间 → 操作前的评估与核对 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 656 | [`skill-08-tiwei-zhuanyun.md`](../departments/05-huli/02-jichu-huli-xue/chapters/08-tiwei-zhuanyun/outputs/skill-08-tiwei-zhuanyun.md) |
 
 #### 第 9 章 · 复苏配合的关键是知道自己的位置，不是抢着做
 
@@ -9416,8 +9416,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 复苏配合的关键是知道自己的位置，不是抢着做 · 提示词 | — | 758 | [`prompt-09-jijiu-fuhui.md`](../departments/05-huli/02-jichu-huli-xue/chapters/09-jijiu-fuhui/outputs/prompt-09-jijiu-fuhui.md) |
-| skill | 复苏配合的关键是知道自己的位置，不是抢着做 | 复苏配合的关键是知道自己的位置，不是抢着做——按「现场三件事的先后：安全、呼救、评估 → 操作前的准备与核对 → 分工与站位 → 时限、责任人与记录字段」走一遍本章判据 | 660 | [`skill-09-jijiu-fuhui.md`](../departments/05-huli/02-jichu-huli-xue/chapters/09-jijiu-fuhui/outputs/skill-09-jijiu-fuhui.md) |
+| prompt | 复苏配合的关键是知道自己的位置，不是抢着做 · 提示词 | — | 747 | [`prompt-09-jijiu-fuhui.md`](../departments/05-huli/02-jichu-huli-xue/chapters/09-jijiu-fuhui/outputs/prompt-09-jijiu-fuhui.md) |
+| skill | 复苏配合的关键是知道自己的位置，不是抢着做 | 复苏配合的关键是知道自己的位置，不是抢着做——按「现场三件事的先后：安全、呼救、评估 → 操作前的准备与核对 → 分工与站位 → 时限、责任人与记录字段」走一遍本章判据 | 649 | [`skill-09-jijiu-fuhui.md`](../departments/05-huli/02-jichu-huli-xue/chapters/09-jijiu-fuhui/outputs/skill-09-jijiu-fuhui.md) |
 
 #### 第 10 章 · 中医护理技术的门槛不在手法，在什么情况下不做
 
@@ -9425,8 +9425,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中医护理技术的门槛不在手法，在什么情况下不做 · 提示词 | — | 707 | [`prompt-10-zhongyi-jineng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/10-zhongyi-jineng/outputs/prompt-10-zhongyi-jineng.md) |
-| skill | 中医护理技术的门槛不在手法，在什么情况下不做 | 中医护理技术的门槛不在手法，在什么情况下不做——按「适用范围：五类技术，一套判据 → 操作前的评估与告知 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 610 | [`skill-10-zhongyi-jineng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/10-zhongyi-jineng/outputs/skill-10-zhongyi-jineng.md) |
+| prompt | 中医护理技术的门槛不在手法，在什么情况下不做 · 提示词 | — | 752 | [`prompt-10-zhongyi-jineng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/10-zhongyi-jineng/outputs/prompt-10-zhongyi-jineng.md) |
+| skill | 中医护理技术的门槛不在手法，在什么情况下不做 | 中医护理技术的门槛不在手法，在什么情况下不做——按「适用范围：五类技术，一套判据 → 操作前的评估与告知 → 步骤与判据 → 时限、责任人与记录字段」走一遍本章判据 | 655 | [`skill-10-zhongyi-jineng.md`](../departments/05-huli/02-jichu-huli-xue/chapters/10-zhongyi-jineng/outputs/skill-10-zhongyi-jineng.md) |
 
 #### 第 11 章 · 术前准备的每一件事，都是为术后那一次观察留基线
 
@@ -9434,8 +9434,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 术前准备的每一件事，都是为术后那一次观察留基线 · 提示词 | — | 716 | [`prompt-11-weishoushu-xiezuo.md`](../departments/05-huli/02-jichu-huli-xue/chapters/11-weishoushu-xiezuo/outputs/prompt-11-weishoushu-xiezuo.md) |
-| skill | 术前准备的每一件事，都是为术后那一次观察留基线 | 术前准备的每一件事，都是为术后那一次观察留基线——按「术前的产出不是「做完了」，是「记下来了」 → 操作前的评估与核对 → 术后观察与配合的步骤 → 时限、责任人与记录字段」走一遍本章判据 | 621 | [`skill-11-weishoushu-xiezuo.md`](../departments/05-huli/02-jichu-huli-xue/chapters/11-weishoushu-xiezuo/outputs/skill-11-weishoushu-xiezuo.md) |
+| prompt | 术前准备的每一件事，都是为术后那一次观察留基线 · 提示词 | — | 728 | [`prompt-11-weishoushu-xiezuo.md`](../departments/05-huli/02-jichu-huli-xue/chapters/11-weishoushu-xiezuo/outputs/prompt-11-weishoushu-xiezuo.md) |
+| skill | 术前准备的每一件事，都是为术后那一次观察留基线 | 术前准备的每一件事，都是为术后那一次观察留基线——按「术前的产出不是「做完了」，是「记下来了」 → 操作前的评估与核对 → 术后观察与配合的步骤 → 时限、责任人与记录字段」走一遍本章判据 | 633 | [`skill-11-weishoushu-xiezuo.md`](../departments/05-huli/02-jichu-huli-xue/chapters/11-weishoushu-xiezuo/outputs/skill-11-weishoushu-xiezuo.md) |
 
 #### 第 12 章 · 演练的价值不在演得像，在复盘时敢说哪一步没做
 
@@ -9443,8 +9443,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 演练的价值不在演得像，在复盘时敢说哪一步没做 · 提示词 | — | 716 | [`prompt-12-monixing-xunlian.md`](../departments/05-huli/02-jichu-huli-xue/chapters/12-monixing-xunlian/outputs/prompt-12-monixing-xunlian.md) |
-| skill | 演练的价值不在演得像，在复盘时敢说哪一步没做 | 演练的价值不在演得像，在复盘时敢说哪一步没做——按「情境设计的四个要素 → 演练前的准备与核对 → 实施步骤与引导判据 → 记录、责任人与复盘产物」走一遍本章判据 | 621 | [`skill-12-monixing-xunlian.md`](../departments/05-huli/02-jichu-huli-xue/chapters/12-monixing-xunlian/outputs/skill-12-monixing-xunlian.md) |
+| prompt | 演练的价值不在演得像，在复盘时敢说哪一步没做 · 提示词 | — | 746 | [`prompt-12-monixing-xunlian.md`](../departments/05-huli/02-jichu-huli-xue/chapters/12-monixing-xunlian/outputs/prompt-12-monixing-xunlian.md) |
+| skill | 演练的价值不在演得像，在复盘时敢说哪一步没做 | 演练的价值不在演得像，在复盘时敢说哪一步没做——按「情境设计的四个要素 → 演练前的准备与核对 → 实施步骤与引导判据 → 记录、责任人与复盘产物」走一遍本章判据 | 651 | [`skill-12-monixing-xunlian.md`](../departments/05-huli/02-jichu-huli-xue/chapters/12-monixing-xunlian/outputs/skill-12-monixing-xunlian.md) |
 
 #### 第 13 章 · 考核的成品是一份改进项，不是一个分数
 
@@ -9452,8 +9452,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 考核的成品是一份改进项，不是一个分数 · 提示词 | — | 686 | [`prompt-13-kaohe-pingjia.md`](../departments/05-huli/02-jichu-huli-xue/chapters/13-kaohe-pingjia/outputs/prompt-13-kaohe-pingjia.md) |
-| skill | 考核的成品是一份改进项，不是一个分数 | 考核的成品是一份改进项，不是一个分数——按「考核内容的三层结构与一条底线 → 考核前的准备与核对 → 实施与判据 → 记录、反馈与复评」走一遍本章判据 | 592 | [`skill-13-kaohe-pingjia.md`](../departments/05-huli/02-jichu-huli-xue/chapters/13-kaohe-pingjia/outputs/skill-13-kaohe-pingjia.md) |
+| prompt | 考核的成品是一份改进项，不是一个分数 · 提示词 | — | 703 | [`prompt-13-kaohe-pingjia.md`](../departments/05-huli/02-jichu-huli-xue/chapters/13-kaohe-pingjia/outputs/prompt-13-kaohe-pingjia.md) |
+| skill | 考核的成品是一份改进项，不是一个分数 | 考核的成品是一份改进项，不是一个分数——按「考核内容的三层结构与一条底线 → 考核前的准备与核对 → 实施与判据 → 记录、反馈与复评」走一遍本章判据 | 609 | [`skill-13-kaohe-pingjia.md`](../departments/05-huli/02-jichu-huli-xue/chapters/13-kaohe-pingjia/outputs/skill-13-kaohe-pingjia.md) |
 
 #### 第 14 章 · 质量管理的证据在复核，不在报告数量
 
@@ -9474,8 +9474,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 健康不是「有没有病」，而是四域是否同时留在各自的合适区间 · 提示词 | — | 806 | [`prompt-01-sishiying-kuangjia.md`](../departments/05-huli/03-jiankang-pinggu/chapters/01-sishiying-kuangjia/outputs/prompt-01-sishiying-kuangjia.md) |
-| skill | 健康不是「有没有病」，而是四域是否同时留在各自的合适区间 | 健康不是「有没有病」，而是四域是否同时留在各自的合适区间——按「从「有没有病」到「四域是否在合适区间」 → 采集项与判据：先把基线立住 → 记录字段：一份能被接手的基线 → 三种失效」走一遍本章判据 | 709 | [`skill-sishiying-kuangjia.md`](../departments/05-huli/03-jiankang-pinggu/chapters/01-sishiying-kuangjia/outputs/skill-sishiying-kuangjia.md) |
+| prompt | 健康不是「有没有病」，而是四域是否同时留在各自的合适区间 · 提示词 | — | 842 | [`prompt-01-sishiying-kuangjia.md`](../departments/05-huli/03-jiankang-pinggu/chapters/01-sishiying-kuangjia/outputs/prompt-01-sishiying-kuangjia.md) |
+| skill | 健康不是「有没有病」，而是四域是否同时留在各自的合适区间 | 健康不是「有没有病」，而是四域是否同时留在各自的合适区间——按「从「有没有病」到「四域是否在合适区间」 → 采集项与判据：先把基线立住 → 记录字段：一份能被接手的基线 → 三种失效」走一遍本章判据 | 741 | [`skill-sishiying-kuangjia.md`](../departments/05-huli/03-jiankang-pinggu/chapters/01-sishiying-kuangjia/outputs/skill-sishiying-kuangjia.md) |
 
 #### 第 2 章 · 生命体征的价值不在读数，而在它与本人基线之间的那段距离
 
@@ -9483,8 +9483,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 生命体征的价值不在读数，而在它与本人基线之间的那段距离 · 提示词 | — | 873 | [`prompt-02-shengli-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/02-shengli-shiying/outputs/prompt-02-shengli-shiying.md) |
-| skill | 生命体征的价值不在读数，而在它与本人基线之间的那段距离 | 生命体征的价值不在读数，而在它与本人基线之间的那段距离——按「「平人」是分布，不是标准 → 测量前准备与核对：五件事决定读数可不可用 → 读数之外的「一般状态」：能写成动作的才叫所见 → 三种失效」走一遍本章判据 | 774 | [`skill-shengli-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/02-shengli-shiying/outputs/skill-shengli-shiying.md) |
+| prompt | 生命体征的价值不在读数，而在它与本人基线之间的那段距离 · 提示词 | — | 894 | [`prompt-02-shengli-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/02-shengli-shiying/outputs/prompt-02-shengli-shiying.md) |
+| skill | 生命体征的价值不在读数，而在它与本人基线之间的那段距离 | 生命体征的价值不在读数，而在它与本人基线之间的那段距离——按「「平人」是分布，不是标准 → 测量前准备与核对：五件事决定读数可不可用 → 读数之外的「一般状态」：能写成动作的才叫所见 → 三种失效」走一遍本章判据 | 791 | [`skill-shengli-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/02-shengli-shiying/outputs/skill-shengli-shiying.md) |
 
 #### 第 3 章 · 情绪可以问出来，尊严和自主只能被让出来
 
@@ -9492,8 +9492,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 情绪可以问出来，尊严和自主只能被让出来 · 提示词 | — | 852 | [`prompt-03-xinli-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/03-xinli-shiying/outputs/prompt-03-xinli-shiying.md) |
-| skill | 情绪可以问出来，尊严和自主只能被让出来 | 情绪可以问出来，尊严和自主只能被让出来——按「三条线：情绪、认知、意愿 → 采集项与判据 → 记录字段：原话、来源、条件 → 三种失效」走一遍本章判据 | 759 | [`skill-xinli-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/03-xinli-shiying/outputs/skill-xinli-shiying.md) |
+| prompt | 情绪可以问出来，尊严和自主只能被让出来 · 提示词 | — | 832 | [`prompt-03-xinli-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/03-xinli-shiying/outputs/prompt-03-xinli-shiying.md) |
+| skill | 情绪可以问出来，尊严和自主只能被让出来 | 情绪可以问出来，尊严和自主只能被让出来——按「三条线：情绪、认知、意愿 → 采集项与判据 → 记录字段：原话、来源、条件 → 三种失效」走一遍本章判据 | 735 | [`skill-xinli-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/03-xinli-shiying/outputs/skill-xinli-shiying.md) |
 
 #### 第 4 章 · 支持不是「有人陪」，是「出事时谁能在今晚到场」
 
@@ -9501,8 +9501,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 支持不是「有人陪」，是「出事时谁能在今晚到场」 · 提示词 | — | 744 | [`prompt-04-shehui-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/04-shehui-shiying/outputs/prompt-04-shehui-shiying.md) |
-| skill | 支持不是「有人陪」，是「出事时谁能在今晚到场」 | 支持不是「有人陪」，是「出事时谁能在今晚到场」——按「角色：先知道他原来是干什么的 → 采集项与判据 → 记录字段：一张图加三个数 → 三种失效」走一遍本章判据 | 648 | [`skill-shehui-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/04-shehui-shiying/outputs/skill-shehui-shiying.md) |
+| prompt | 支持不是「有人陪」，是「出事时谁能在今晚到场」 · 提示词 | — | 790 | [`prompt-04-shehui-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/04-shehui-shiying/outputs/prompt-04-shehui-shiying.md) |
+| skill | 支持不是「有人陪」，是「出事时谁能在今晚到场」 | 支持不是「有人陪」，是「出事时谁能在今晚到场」——按「角色：先知道他原来是干什么的 → 采集项与判据 → 记录字段：一张图加三个数 → 三种失效」走一遍本章判据 | 690 | [`skill-shehui-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/04-shehui-shiying/outputs/skill-shehui-shiying.md) |
 
 #### 第 5 章 · 环境不是背景，它决定了一件小事要做几步
 
@@ -9511,7 +9511,7 @@
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
 | prompt | 环境不是背景，它决定了一件小事要做几步 · 提示词 | — | 731 | [`prompt-05-huanjing-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/05-huanjing-shiying/outputs/prompt-05-huanjing-shiying.md) |
-| skill | 环境不是背景，它决定了一件小事要做几步 | 环境不是背景，它决定了一件小事要做几步——按「三条线：场所、季节、可达性 → 采集项与判据 → 入户的动作：走一遍、看一遍、问一遍 → 记录字段：路径、清单、三个量」走一遍本章判据 | 641 | [`skill-huanjing-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/05-huanjing-shiying/outputs/skill-huanjing-shiying.md) |
+| skill | 环境不是背景，它决定了一件小事要做几步 | 环境不是背景，它决定了一件小事要做几步——按「三条线：场所、季节、可达性 → 采集项与判据 → 入户的动作：走一遍、看一遍、问一遍 → 记录字段：路径、清单、三个量」走一遍本章判据 | 637 | [`skill-huanjing-shiying.md`](../departments/05-huli/03-jiankang-pinggu/chapters/05-huanjing-shiying/outputs/skill-huanjing-shiying.md) |
 
 #### 第 6 章 · 四域不能相加，只能排序：先定急缓，再定主次
 
@@ -9519,8 +9519,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四域不能相加，只能排序：先定急缓，再定主次 · 提示词 | — | 803 | [`prompt-06-zonghe-panduan.md`](../departments/05-huli/03-jiankang-pinggu/chapters/06-zonghe-panduan/outputs/prompt-06-zonghe-panduan.md) |
-| skill | 四域不能相加，只能排序：先定急缓，再定主次 | 四域不能相加，只能排序：先定急缓，再定主次——按「三条整合规则 → 量表：什么时候用，怎么用 → 整合与量表的记录字段 → 三种失效」走一遍本章判据 | 709 | [`skill-zonghe-panduan.md`](../departments/05-huli/03-jiankang-pinggu/chapters/06-zonghe-panduan/outputs/skill-zonghe-panduan.md) |
+| prompt | 四域不能相加，只能排序：先定急缓，再定主次 · 提示词 | — | 817 | [`prompt-06-zonghe-panduan.md`](../departments/05-huli/03-jiankang-pinggu/chapters/06-zonghe-panduan/outputs/prompt-06-zonghe-panduan.md) |
+| skill | 四域不能相加，只能排序：先定急缓，再定主次 | 四域不能相加，只能排序：先定急缓，再定主次——按「三条整合规则 → 量表：什么时候用，怎么用 → 整合与量表的记录字段 → 三种失效」走一遍本章判据 | 719 | [`skill-zonghe-panduan.md`](../departments/05-huli/03-jiankang-pinggu/chapters/06-zonghe-panduan/outputs/skill-zonghe-panduan.md) |
 
 #### 第 7 章 · 记录是写给下一个人的，沟通是留给这个人的
 
@@ -9528,8 +9528,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 记录是写给下一个人的，沟通是留给这个人的 · 提示词 | — | 719 | [`prompt-07-jilu-goutong.md`](../departments/05-huli/03-jiankang-pinggu/chapters/07-jilu-goutong/outputs/prompt-07-jilu-goutong.md) |
-| skill | 记录是写给下一个人的，沟通是留给这个人的 | 记录是写给下一个人的，沟通是留给这个人的——按「记录的三条硬要求 → 沟通：对谁说，说多少 → 把沟通写进记录 → 三种失效」走一遍本章判据 | 624 | [`skill-jilu-goutong.md`](../departments/05-huli/03-jiankang-pinggu/chapters/07-jilu-goutong/outputs/skill-jilu-goutong.md) |
+| prompt | 记录是写给下一个人的，沟通是留给这个人的 · 提示词 | — | 796 | [`prompt-07-jilu-goutong.md`](../departments/05-huli/03-jiankang-pinggu/chapters/07-jilu-goutong/outputs/prompt-07-jilu-goutong.md) |
+| skill | 记录是写给下一个人的，沟通是留给这个人的 | 记录是写给下一个人的，沟通是留给这个人的——按「记录的三条硬要求 → 沟通：对谁说，说多少 → 把沟通写进记录 → 三种失效」走一遍本章判据 | 697 | [`skill-jilu-goutong.md`](../departments/05-huli/03-jiankang-pinggu/chapters/07-jilu-goutong/outputs/skill-jilu-goutong.md) |
 
 #### 第 8 章 · 偏差不在仪器上，在「这次只看这一次」的习惯里
 
@@ -9537,8 +9537,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 偏差不在仪器上，在「这次只看这一次」的习惯里 · 提示词 | — | 697 | [`prompt-08-piancha-zhili.md`](../departments/05-huli/03-jiankang-pinggu/chapters/08-piancha-zhili/outputs/prompt-08-piancha-zhili.md) |
-| skill | 偏差不在仪器上，在「这次只看这一次」的习惯里 | 偏差不在仪器上，在「这次只看这一次」的习惯里——按「六类偏差，各有各的识别法（分类为【教学设定】的归纳，不是分类学） → 过度检查：三种动机，三种对策 → 质量治理：指标、报告、改进 → 三种失效」走一遍本章判据 | 601 | [`skill-piancha-zhili.md`](../departments/05-huli/03-jiankang-pinggu/chapters/08-piancha-zhili/outputs/skill-piancha-zhili.md) |
+| prompt | 偏差不在仪器上，在「这次只看这一次」的习惯里 · 提示词 | — | 717 | [`prompt-08-piancha-zhili.md`](../departments/05-huli/03-jiankang-pinggu/chapters/08-piancha-zhili/outputs/prompt-08-piancha-zhili.md) |
+| skill | 偏差不在仪器上，在「这次只看这一次」的习惯里 | 偏差不在仪器上，在「这次只看这一次」的习惯里——按「六类偏差，各有各的识别法（分类为【教学设定】的归纳，不是分类学） → 过度检查：三种动机，三种对策 → 质量治理：指标、报告、改进 → 三种失效」走一遍本章判据 | 617 | [`skill-piancha-zhili.md`](../departments/05-huli/03-jiankang-pinggu/chapters/08-piancha-zhili/outputs/skill-piancha-zhili.md) |
 
 ### 中医护理技术
 
@@ -10695,8 +10695,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 好选题不是灵感，是把一句抱怨压成一个能算的缺口 · 提示词 | — | 740 | [`prompt-01-xuanti-wentihua.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/01-xuanti-wentihua/outputs/prompt-01-xuanti-wentihua.md) |
-| skill | 好选题不是灵感，是把一句抱怨压成一个能算的缺口 | 好选题不是灵感，是把一句抱怨压成一个能算的缺口——按「抱怨和缺口之间隔着一张四槽位表 → 每个槽位要写到什么颗粒度 → 三条判据决定这个题能不能开 → 动作、时限与记录字段」走一遍本章判据 | 640 | [`skill-xuanti-wentihua.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/01-xuanti-wentihua/outputs/skill-xuanti-wentihua.md) |
+| prompt | 好选题不是灵感，是把一句抱怨压成一个能算的缺口 · 提示词 | — | 760 | [`prompt-01-xuanti-wentihua.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/01-xuanti-wentihua/outputs/prompt-01-xuanti-wentihua.md) |
+| skill | 好选题不是灵感，是把一句抱怨压成一个能算的缺口 | 好选题不是灵感，是把一句抱怨压成一个能算的缺口——按「抱怨和缺口之间隔着一张四槽位表 → 每个槽位要写到什么颗粒度 → 三条判据决定这个题能不能开 → 动作、时限与记录字段」走一遍本章判据 | 656 | [`skill-xuanti-wentihua.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/01-xuanti-wentihua/outputs/skill-xuanti-wentihua.md) |
 
 #### 第 2 章 · 设计类型不是等级表，是你要替哪种错误付账
 
@@ -10704,8 +10704,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 设计类型不是等级表，是你要替哪种错误付账 · 提示词 | — | 650 | [`prompt-02-liangxing-sheji.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/02-liangxing-sheji/outputs/prompt-02-liangxing-sheji.md) |
-| skill | 设计类型不是等级表，是你要替哪种错误付账 | 设计类型不是等级表，是你要替哪种错误付账——按「设计是错误清单，不是难度阶梯 → 四种设计各自挡住什么、放开什么 → 四种偏倚的来路与对应的设计动作 → 三问定档，落地留痕」走一遍本章判据 | 553 | [`skill-liangxing-sheji.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/02-liangxing-sheji/outputs/skill-liangxing-sheji.md) |
+| prompt | 设计类型不是等级表，是你要替哪种错误付账 · 提示词 | — | 641 | [`prompt-02-liangxing-sheji.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/02-liangxing-sheji/outputs/prompt-02-liangxing-sheji.md) |
+| skill | 设计类型不是等级表，是你要替哪种错误付账 | 设计类型不是等级表，是你要替哪种错误付账——按「设计是错误清单，不是难度阶梯 → 四种设计各自挡住什么、放开什么 → 四种偏倚的来路与对应的设计动作 → 三问定档，落地留痕」走一遍本章判据 | 540 | [`skill-liangxing-sheji.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/02-liangxing-sheji/outputs/skill-liangxing-sheji.md) |
 
 #### 第 3 章 · 质性研究不是聊天，是把重复说的话听成结构
 
@@ -10713,8 +10713,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 质性研究不是聊天，是把重复说的话听成结构 · 提示词 | — | 664 | [`prompt-03-zhixing-fangtan.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/03-zhixing-fangtan/outputs/prompt-03-zhixing-fangtan.md) |
-| skill | 质性研究不是聊天，是把重复说的话听成结构 | 质性研究不是聊天，是把重复说的话听成结构——按「访谈要问出的是说法的边界，不是答案 → 抽样与饱和的判据 → 从码到主题的三步与留痕 → 动作、时限与记录字段」走一遍本章判据 | 567 | [`skill-zhixing-fangtan.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/03-zhixing-fangtan/outputs/skill-zhixing-fangtan.md) |
+| prompt | 质性研究不是聊天，是把重复说的话听成结构 · 提示词 | — | 684 | [`prompt-03-zhixing-fangtan.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/03-zhixing-fangtan/outputs/prompt-03-zhixing-fangtan.md) |
+| skill | 质性研究不是聊天，是把重复说的话听成结构 | 质性研究不是聊天，是把重复说的话听成结构——按「访谈要问出的是说法的边界，不是答案 → 抽样与饱和的判据 → 从码到主题的三步与留痕 → 动作、时限与记录字段」走一遍本章判据 | 583 | [`skill-zhixing-fangtan.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/03-zhixing-fangtan/outputs/skill-zhixing-fangtan.md) |
 
 #### 第 4 章 · 量表不是尺子，是一份带刻度的说法
 
@@ -10722,8 +10722,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 量表不是尺子，是一份带刻度的说法 · 提示词 | — | 607 | [`prompt-04-liangbiao-xinxiao.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/04-liangbiao-xinxiao/outputs/prompt-04-liangbiao-xinxiao.md) |
-| skill | 量表不是尺子，是一份带刻度的说法 | 量表不是尺子，是一份带刻度的说法——按「先问它测的是不是你要测的那件事 → 信度三种、效度五种的最低要求 → 跨文化调适、计分与换算 → 动作、时限与记录字段」走一遍本章判据 | 516 | [`skill-liangbiao-xinxiao.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/04-liangbiao-xinxiao/outputs/skill-liangbiao-xinxiao.md) |
+| prompt | 量表不是尺子，是一份带刻度的说法 · 提示词 | — | 655 | [`prompt-04-liangbiao-xinxiao.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/04-liangbiao-xinxiao/outputs/prompt-04-liangbiao-xinxiao.md) |
+| skill | 量表不是尺子，是一份带刻度的说法 | 量表不是尺子，是一份带刻度的说法——按「先问它测的是不是你要测的那件事 → 信度三种、效度五种的最低要求 → 跨文化调适、计分与换算 → 动作、时限与记录字段」走一遍本章判据 | 560 | [`skill-liangbiao-xinxiao.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/04-liangbiao-xinxiao/outputs/skill-liangbiao-xinxiao.md) |
 
 #### 第 5 章 · 证据等级回答的是有多可信，不是该不该做
 
@@ -10731,8 +10731,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 证据等级回答的是有多可信，不是该不该做 · 提示词 | — | 609 | [`prompt-05-xunzheng-fenji.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/05-xunzheng-fenji/outputs/prompt-05-xunzheng-fenji.md) |
-| skill | 证据等级回答的是有多可信，不是该不该做 | 证据等级回答的是有多可信，不是该不该做——按「两个维度不能压成一个数 → 确定性因何降级 → 从证据到推荐：三项判断与写入方式 → 动作、时限与记录字段」走一遍本章判据 | 512 | [`skill-xunzheng-fenji.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/05-xunzheng-fenji/outputs/skill-xunzheng-fenji.md) |
+| prompt | 证据等级回答的是有多可信，不是该不该做 · 提示词 | — | 629 | [`prompt-05-xunzheng-fenji.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/05-xunzheng-fenji/outputs/prompt-05-xunzheng-fenji.md) |
+| skill | 证据等级回答的是有多可信，不是该不该做 | 证据等级回答的是有多可信，不是该不该做——按「两个维度不能压成一个数 → 确定性因何降级 → 从证据到推荐：三项判断与写入方式 → 动作、时限与记录字段」走一遍本章判据 | 528 | [`skill-xunzheng-fenji.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/05-xunzheng-fenji/outputs/skill-xunzheng-fenji.md) |
 
 #### 第 6 章 · 检索式写不出来的那一块，就是你没想清的那一块
 
@@ -10740,8 +10740,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 检索式写不出来的那一块，就是你没想清的那一块 · 提示词 | — | 632 | [`prompt-06-jiansuo-xitong.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/06-jiansuo-xitong/outputs/prompt-06-jiansuo-xitong.md) |
-| skill | 检索式写不出来的那一块，就是你没想清的那一块 | 检索式写不出来的那一块，就是你没想清的那一块——按「检索式的四块积木 → 五个来源与三种补漏 → 两道筛选门与一致性 → 动作、时限与记录字段」走一遍本章判据 | 532 | [`skill-jiansuo-xitong.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/06-jiansuo-xitong/outputs/skill-jiansuo-xitong.md) |
+| prompt | 检索式写不出来的那一块，就是你没想清的那一块 · 提示词 | — | 619 | [`prompt-06-jiansuo-xitong.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/06-jiansuo-xitong/outputs/prompt-06-jiansuo-xitong.md) |
+| skill | 检索式写不出来的那一块，就是你没想清的那一块 | 检索式写不出来的那一块，就是你没想清的那一块——按「检索式的四块积木 → 五个来源与三种补漏 → 两道筛选门与一致性 → 动作、时限与记录字段」走一遍本章判据 | 515 | [`skill-jiansuo-xitong.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/06-jiansuo-xitong/outputs/skill-jiansuo-xitong.md) |
 
 #### 第 7 章 · 证据不会自己走进病房，它要先被改写成一句能执行的指令
 
@@ -10749,8 +10749,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 证据不会自己走进病房，它要先被改写成一句能执行的指令 · 提示词 | — | 689 | [`prompt-07-zhuanhua-shijian.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/07-zhuanhua-shijian/outputs/prompt-07-zhuanhua-shijian.md) |
-| skill | 证据不会自己走进病房，它要先被改写成一句能执行的指令 | 证据不会自己走进病房，它要先被改写成一句能执行的指令——按「推荐、动作、留痕：三级改写 → 障碍评估的四类与分档 → 试运行与复盘：判据 → 动作、时限与记录字段」走一遍本章判据 | 587 | [`skill-zhuanhua-shijian.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/07-zhuanhua-shijian/outputs/skill-zhuanhua-shijian.md) |
+| prompt | 证据不会自己走进病房，它要先被改写成一句能执行的指令 · 提示词 | — | 677 | [`prompt-07-zhuanhua-shijian.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/07-zhuanhua-shijian/outputs/prompt-07-zhuanhua-shijian.md) |
+| skill | 证据不会自己走进病房，它要先被改写成一句能执行的指令 | 证据不会自己走进病房，它要先被改写成一句能执行的指令——按「推荐、动作、留痕：三级改写 → 障碍评估的四类与分档 → 试运行与复盘：判据 → 动作、时限与记录字段」走一遍本章判据 | 571 | [`skill-zhuanhua-shijian.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/07-zhuanhua-shijian/outputs/skill-zhuanhua-shijian.md) |
 
 #### 第 8 章 · 伦理审查不是盖章，是替不能到场的人提问
 
@@ -10758,8 +10758,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 伦理审查不是盖章，是替不能到场的人提问 · 提示词 | — | 684 | [`prompt-08-lunli-shencha.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/08-lunli-shencha/outputs/prompt-08-lunli-shencha.md) |
-| skill | 伦理审查不是盖章，是替不能到场的人提问 | 伦理审查不是盖章，是替不能到场的人提问——按「审查问的是四个问题 → 同意书要写到什么颗粒度 → 弱势人群与免除知情的边界 → 动作、时限与记录字段」走一遍本章判据 | 586 | [`skill-lunli-shencha.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/08-lunli-shencha/outputs/skill-lunli-shencha.md) |
+| prompt | 伦理审查不是盖章，是替不能到场的人提问 · 提示词 | — | 704 | [`prompt-08-lunli-shencha.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/08-lunli-shencha/outputs/prompt-08-lunli-shencha.md) |
+| skill | 伦理审查不是盖章，是替不能到场的人提问 | 伦理审查不是盖章，是替不能到场的人提问——按「审查问的是四个问题 → 同意书要写到什么颗粒度 → 弱势人群与免除知情的边界 → 动作、时限与记录字段」走一遍本章判据 | 602 | [`skill-lunli-shencha.md`](../departments/05-huli/15-huli-yanjiu-zhengxun/chapters/08-lunli-shencha/outputs/skill-lunli-shencha.md) |
 
 ### 护理学导论
 
@@ -12969,8 +12969,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中医机构的效率，不能按手术台的产出来算 · 提示词 | — | 674 | [`prompt-01-z31.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/01-z31/outputs/prompt-01-z31.md) |
-| skill | 中医机构的效率，不能按手术台的产出来算 | 中医机构的效率，不能按手术台的产出来算——按「一次诊疗的产出，落在三个地方 → 三种效率，三种诱导 → 制度是从外科住院长出来的 → 四条可以拿去核对的判据」走一遍本章判据 | 570 | [`skill-z31.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/01-z31/outputs/skill-z31.md) |
+| prompt | 中医机构的效率，不能按手术台的产出来算 · 提示词 | — | 688 | [`prompt-01-z31.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/01-z31/outputs/prompt-01-z31.md) |
+| skill | 中医机构的效率，不能按手术台的产出来算 | 中医机构的效率，不能按手术台的产出来算——按「一次诊疗的产出，落在三个地方 → 三种效率，三种诱导 → 制度是从外科住院长出来的 → 四条可以拿去核对的判据」走一遍本章判据 | 584 | [`skill-z31.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/01-z31/outputs/skill-z31.md) |
 
 #### 第 2 章 · 规划一家中医机构，真正要决定的是关掉哪些科室
 
@@ -12978,8 +12978,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 规划一家中医机构，真正要决定的是关掉哪些科室 · 提示词 | — | 741 | [`prompt-02-z32.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/02-z32/outputs/prompt-02-z32.md) |
-| skill | 规划一家中医机构，真正要决定的是关掉哪些科室 | 规划一家中医机构，真正要决定的是关掉哪些科室——按「定位三问，先于任何科室表 → 科室的四种角色，四种管法 → 从门诊量到调剂能力：一条必须算完的链 → 计划的三种失败模式」走一遍本章判据 | 634 | [`skill-z32.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/02-z32/outputs/skill-z32.md) |
+| prompt | 规划一家中医机构，真正要决定的是关掉哪些科室 · 提示词 | — | 811 | [`prompt-02-z32.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/02-z32/outputs/prompt-02-z32.md) |
+| skill | 规划一家中医机构，真正要决定的是关掉哪些科室 | 规划一家中医机构，真正要决定的是关掉哪些科室——按「定位三问，先于任何科室表 → 科室的四种角色，四种管法 → 从门诊量到调剂能力：一条必须算完的链 → 计划的三种失败模式」走一遍本章判据 | 704 | [`skill-z32.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/02-z32/outputs/skill-z32.md) |
 
 #### 第 3 章 · 名医工作室的成本，记在导师的号源上
 
@@ -13032,8 +13032,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 医共体的牌子挂上了，中医馆里没有人会开方 · 提示词 | — | 716 | [`prompt-08-z38.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/08-z38/outputs/prompt-08-z38.md) |
-| skill | 医共体的牌子挂上了，中医馆里没有人会开方 | 医共体的牌子挂上了，中医馆里没有人会开方——按「政策的四个抓手，各自改变什么行为 → 医共体的三个组织难题 → 专科联盟的两种形态 → 治理的趋势：从给政策到给接口」走一遍本章判据 | 611 | [`skill-z38.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/08-z38/outputs/skill-z38.md) |
+| prompt | 医共体的牌子挂上了，中医馆里没有人会开方 · 提示词 | — | 708 | [`prompt-08-z38.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/08-z38/outputs/prompt-08-z38.md) |
+| skill | 医共体的牌子挂上了，中医馆里没有人会开方 | 医共体的牌子挂上了，中医馆里没有人会开方——按「政策的四个抓手，各自改变什么行为 → 医共体的三个组织难题 → 专科联盟的两种形态 → 治理的趋势：从给政策到给接口」走一遍本章判据 | 603 | [`skill-z38.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/08-z38/outputs/skill-z38.md) |
 
 ### 卫生事业管理
 
@@ -13139,8 +13139,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 制度化救下的是编制与课表，不是可传播性 · 提示词 | — | 908 | [`prompt-03-z53.md`](../departments/06-guanli/05-zhongyi-wenhua-chuanbo/chapters/03-z53/outputs/prompt-03-z53.md) |
-| skill | 制度化救下的是编制与课表，不是可传播性 | 制度化救下的是编制与课表，不是可传播性——按「三次换载体，三次筛内容 → 汇通派的难题：用对方的词，说自己的事 → 论争的实质：定义权，不是疗效之争 → 制度化之后：标准语让传播提速，也让表达收窄」走一遍本章判据 | 793 | [`skill-z53.md`](../departments/06-guanli/05-zhongyi-wenhua-chuanbo/chapters/03-z53/outputs/skill-z53.md) |
+| prompt | 制度化救下的是编制与课表，不是可传播性 · 提示词 | — | 837 | [`prompt-03-z53.md`](../departments/06-guanli/05-zhongyi-wenhua-chuanbo/chapters/03-z53/outputs/prompt-03-z53.md) |
+| skill | 制度化救下的是编制与课表，不是可传播性 | 制度化救下的是编制与课表，不是可传播性——按「三次换载体，三次筛内容 → 汇通派的难题：用对方的词，说自己的事 → 论争的实质：定义权，不是疗效之争 → 制度化之后：标准语让传播提速，也让表达收窄」走一遍本章判据 | 722 | [`skill-z53.md`](../departments/06-guanli/05-zhongyi-wenhua-chuanbo/chapters/03-z53/outputs/skill-z53.md) |
 
 #### 第 4 章 · 典籍变不成资源，除非先被切成一格一格
 
@@ -13336,8 +13336,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 教育改革的证据链很短：多数「有效」只测了满意度 · 提示词 | — | 1056 | [`prompt-08-e78.md`](../departments/06-guanli/07-zhongyi-jiaoyu-xue/chapters/08-e78/outputs/prompt-08-e78.md) |
-| skill | 教育改革的证据链很短：多数「有效」只测了满意度 | 教育改革的证据链很短：多数「有效」只测了满意度——按「教育研究能问四类问题，各有最低证据 → 五种「有效」的伪证 → 能做真的研究，只要加三样东西 → 四条改革线，各自的真实难点」走一遍本章判据 | 939 | [`skill-e78.md`](../departments/06-guanli/07-zhongyi-jiaoyu-xue/chapters/08-e78/outputs/skill-e78.md) |
+| prompt | 教育改革的证据链很短：多数「有效」只测了满意度 · 提示词 | — | 996 | [`prompt-08-e78.md`](../departments/06-guanli/07-zhongyi-jiaoyu-xue/chapters/08-e78/outputs/prompt-08-e78.md) |
+| skill | 教育改革的证据链很短：多数「有效」只测了满意度 | 教育改革的证据链很短：多数「有效」只测了满意度——按「教育研究能问四类问题，各有最低证据 → 五种「有效」的伪证 → 能做真的研究，只要加三样东西 → 四条改革线，各自的真实难点」走一遍本章判据 | 879 | [`skill-e78.md`](../departments/06-guanli/07-zhongyi-jiaoyu-xue/chapters/08-e78/outputs/skill-e78.md) |
 
 ### 健康服务与管理
 
@@ -13358,8 +13358,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分级不是排座次，是让每一段服务有人接得住 · 提示词 | — | 1002 | [`prompt-02-z82.md`](../departments/06-guanli/08-jiankang-fuwu-guanli/chapters/02-z82/outputs/prompt-02-z82.md) |
-| skill | 分级不是排座次，是让每一段服务有人接得住 | 分级不是排座次，是让每一段服务有人接得住——按「分级的对象是疾病与能力，不是机构的官阶 → 四句话对应四个接口 → 下转难，难在收益结构与责任归属 → 连续性靠四个条件，不靠一句口号」走一遍本章判据 | 886 | [`skill-z82.md`](../departments/06-guanli/08-jiankang-fuwu-guanli/chapters/02-z82/outputs/skill-z82.md) |
+| prompt | 分级不是排座次，是让每一段服务有人接得住 · 提示词 | — | 965 | [`prompt-02-z82.md`](../departments/06-guanli/08-jiankang-fuwu-guanli/chapters/02-z82/outputs/prompt-02-z82.md) |
+| skill | 分级不是排座次，是让每一段服务有人接得住 | 分级不是排座次，是让每一段服务有人接得住——按「分级的对象是疾病与能力，不是机构的官阶 → 四句话对应四个接口 → 下转难，难在收益结构与责任归属 → 连续性靠四个条件，不靠一句口号」走一遍本章判据 | 849 | [`skill-z82.md`](../departments/06-guanli/08-jiankang-fuwu-guanli/chapters/02-z82/outputs/skill-z82.md) |
 
 #### 第 3 章 · 基层的本事，是把一次就诊变成一段随访
 
@@ -13438,8 +13438,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 医疗的需求是被供给方写出来的：「物多则贱」在这里失效 · 提示词 | — | 1053 | [`prompt-02-e2.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/02-e2/outputs/prompt-02-e2.md) |
 | skill | 医疗的需求是被供给方写出来的：「物多则贱」在这里失效 | 医疗的需求是被供给方写出来的：「物多则贱」在这里失效——按「需求是派生的：要的不是胃镜，是「不再疼」 → 价格弹性为什么这么低：三重锁定 → 供给诱导需求：不是道德问题，是激励结构问题 → 供给的硬约束：床位、人、时间都不可储存」走一遍本章判据 | 928 | [`skill-e2.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/02-e2/outputs/skill-e2.md) |
-| prompt | 标准落地不是文件对照，是把要求变成字段 · 提示词 | — | 972 | [`prompt-02-e2.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/02-e2/outputs/prompt-02-e2.md) |
-| skill | 标准落地不是文件对照，是把要求变成字段 | 标准落地不是文件对照，是把要求变成字段——按「数据元：把「应当保护」翻译成一个字段的九个属性 → 数据集与值域：合并、拆分与「其余」这一格 → 信息模型与互操作：交换点是体系里最薄的一层 → 落地的三条路径，与一条验收判据」走一遍本章判据 | 852 | [`skill-e2.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/02-e2/outputs/skill-e2.md) |
+| prompt | 标准落地不是文件对照，是把要求变成字段 · 提示词 | — | 981 | [`prompt-02-e2.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/02-e2/outputs/prompt-02-e2.md) |
+| skill | 标准落地不是文件对照，是把要求变成字段 | 标准落地不是文件对照，是把要求变成字段——按「数据元：把「应当保护」翻译成一个字段的九个属性 → 数据集与值域：合并、拆分与「其余」这一格 → 信息模型与互操作：交换点是体系里最薄的一层 → 落地的三条路径，与一条验收判据」走一遍本章判据 | 861 | [`skill-e2.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/02-e2/outputs/skill-e2.md) |
 
 #### 第 3 章 · 市场能给服务定价，但不能替社会决定谁先得到
 
@@ -13493,8 +13493,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「值不值」是一个比值加一个预算：成本效果再好，也可能买不起 · 提示词 | — | 1032 | [`prompt-07-e7.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/07-e7/outputs/prompt-07-e7.md) |
 | skill | 「值不值」是一个比值加一个预算：成本效果再好，也可能买不起 | 「值不值」是一个比值加一个预算：成本效果再好，也可能买不起——按「四种方法：先分清分母是什么 → ICER 与阈值：一个比值，四个象限 → 预算影响：第二个问题，第二个答案 → 贴现与视角：两条最容易被忽略的技术线」走一遍本章判据 | 904 | [`skill-e7.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/07-e7/outputs/skill-e7.md) |
-| prompt | 病案的每一次调阅都应当留下能追问的痕迹 · 提示词 | — | 1013 | [`prompt-07-e7.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/07-e7/outputs/prompt-07-e7.md) |
-| skill | 病案的每一次调阅都应当留下能追问的痕迹 | 病案的每一次调阅都应当留下能追问的痕迹——按「病案质量与数据质量是同一件事 → 借阅与复制：四个必填项与复印件的去向 → 治理组织与制度：谁批、谁审、谁担 → 患者主索引：重标识的枢纽」走一遍本章判据 | 893 | [`skill-e7.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/07-e7/outputs/skill-e7.md) |
+| prompt | 病案的每一次调阅都应当留下能追问的痕迹 · 提示词 | — | 1037 | [`prompt-07-e7.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/07-e7/outputs/prompt-07-e7.md) |
+| skill | 病案的每一次调阅都应当留下能追问的痕迹 | 病案的每一次调阅都应当留下能追问的痕迹——按「病案质量与数据质量是同一件事 → 借阅与复制：四个必填项与复印件的去向 → 治理组织与制度：谁批、谁审、谁担 → 患者主索引：重标识的枢纽」走一遍本章判据 | 917 | [`skill-e7.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/07-e7/outputs/skill-e7.md) |
 
 #### 第 8 章 · 控费的最后一步不是省钱，是把钱从低价值处搬到高价值处
 
@@ -13504,8 +13504,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 控费的最后一步不是省钱，是把钱从低价值处搬到高价值处 · 提示词 | — | 979 | [`prompt-08-e8.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/08-e8/outputs/prompt-08-e8.md) |
 | skill | 控费的最后一步不是省钱，是把钱从低价值处搬到高价值处 | 控费的最后一步不是省钱，是把钱从低价值处搬到高价值处——按「基金平衡的三个层次，别用一个数回答 → 控费工具箱：每一种都有效，每一种都有副作用 → 多层次保障：每一层只干一件事 → 中医的资源配置：支付标准决定技术选择」走一遍本章判据 | 854 | [`skill-e8.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/08-e8/outputs/skill-e8.md) |
-| prompt | 去标识不是删掉姓名，是让组合失去分辨力 · 提示词 | — | 977 | [`prompt-08-e8.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/08-e8/outputs/prompt-08-e8.md) |
-| skill | 去标识不是删掉姓名，是让组合失去分辨力 | 去标识不是删掉姓名，是让组合失去分辨力——按「三类标识符，与三种强度的去标识 → 组合枚举：87% 是怎么来的，以及粗化到什么程度才够 → k-匿名不够：差分攻击与它的两个补丁 → 差分隐私：ε 是预算，不是参数」走一遍本章判据 | 857 | [`skill-e8.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/08-e8/outputs/skill-e8.md) |
+| prompt | 去标识不是删掉姓名，是让组合失去分辨力 · 提示词 | — | 970 | [`prompt-08-e8.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/08-e8/outputs/prompt-08-e8.md) |
+| skill | 去标识不是删掉姓名，是让组合失去分辨力 | 去标识不是删掉姓名，是让组合失去分辨力——按「三类标识符，与三种强度的去标识 → 组合枚举：87% 是怎么来的，以及粗化到什么程度才够 → k-匿名不够：差分攻击与它的两个补丁 → 差分隐私：ε 是预算，不是参数」走一遍本章判据 | 850 | [`skill-e8.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/08-e8/outputs/skill-e8.md) |
 
 ### 医学信息管理
 
@@ -13669,8 +13669,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 标准化的第一刀，切在名词上 · 提示词 | — | 933 | [`prompt-01-z121.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/01-z121/outputs/prompt-01-z121.md) |
-| skill | 标准化的第一刀，切在名词上 | 标准化的第一刀，切在名词上——按「术语条目不是词典条目 → 四种歧义，四种修法 → 术语表落成表结构，才算真的有了标准 → 三个检验，判一条定义合不合格」走一遍本章判据 | 826 | [`skill-z121.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/01-z121/outputs/skill-z121.md) |
+| prompt | 标准化的第一刀，切在名词上 · 提示词 | — | 942 | [`prompt-01-z121.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/01-z121/outputs/prompt-01-z121.md) |
+| skill | 标准化的第一刀，切在名词上 | 标准化的第一刀，切在名词上——按「术语条目不是词典条目 → 四种歧义，四种修法 → 术语表落成表结构，才算真的有了标准 → 三个检验，判一条定义合不合格」走一遍本章判据 | 835 | [`skill-z121.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/01-z121/outputs/skill-z121.md) |
 
 #### 第 2 章 · 标准的分量，取决于它站在哪一层
 
@@ -13687,8 +13687,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 编码错一位，临床上就是另一味药 · 提示词 | — | 1078 | [`prompt-03-z123.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/03-z123/outputs/prompt-03-z123.md) |
-| skill | 编码错一位，临床上就是另一味药 | 编码错一位，临床上就是另一味药——按「分类先于编码，分类错了编码只能错 → 四种编码结构，各有各的失效方式 → 饮片必须单设炮制位，这是安全条款不是洁癖 → 映射不是复制，要记关系类型」走一遍本章判据 | 969 | [`skill-z123.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/03-z123/outputs/skill-z123.md) |
+| prompt | 编码错一位，临床上就是另一味药 · 提示词 | — | 1028 | [`prompt-03-z123.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/03-z123/outputs/prompt-03-z123.md) |
+| skill | 编码错一位，临床上就是另一味药 | 编码错一位，临床上就是另一味药——按「分类先于编码，分类错了编码只能错 → 四种编码结构，各有各的失效方式 → 饮片必须单设炮制位，这是安全条款不是洁癖 → 映射不是复制，要记关系类型」走一遍本章判据 | 919 | [`skill-z123.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/03-z123/outputs/skill-z123.md) |
 
 #### 第 4 章 · 标准能不能用，看它能否被一条检测记录复现
 
@@ -13705,8 +13705,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一张古方的标准，卡在「一两」是多少克 · 提示词 | — | 941 | [`prompt-05-z125.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/05-z125/outputs/prompt-05-z125.md) |
-| skill | 一张古方的标准，卡在「一两」是多少克 | 一张古方的标准，卡在「一两」是多少克——按「标准化的对象是三件，不是一件 → 剂量：三重不确定，三条路线 → 炮制：方中的「半夏」到底是哪一种 → 煎服法：古方里最具体的一段，也最容易被跳过」走一遍本章判据 | 829 | [`skill-z125.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/05-z125/outputs/skill-z125.md) |
+| prompt | 一张古方的标准，卡在「一两」是多少克 · 提示词 | — | 924 | [`prompt-05-z125.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/05-z125/outputs/prompt-05-z125.md) |
+| skill | 一张古方的标准，卡在「一两」是多少克 | 一张古方的标准，卡在「一两」是多少克——按「标准化的对象是三件，不是一件 → 剂量：三重不确定，三条路线 → 炮制：方中的「半夏」到底是哪一种 → 煎服法：古方里最具体的一段，也最容易被跳过」走一遍本章判据 | 812 | [`skill-z125.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/05-z125/outputs/skill-z125.md) |
 
 #### 第 6 章 · 走出国门的标准，先要学会翻译自己
 
@@ -13714,8 +13714,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 走出国门的标准，先要学会翻译自己 · 提示词 | — | 1048 | [`prompt-06-z126.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/06-z126/outputs/prompt-06-z126.md) |
-| skill | 走出国门的标准，先要学会翻译自己 | 走出国门的标准，先要学会翻译自己——按「对接有三种模式，义务完全不同 → 翻译的四类难点，各有不同的解法 → 译名的三条判据 → 定义句的语法：一句话要经得起翻译」走一遍本章判据 | 938 | [`skill-z126.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/06-z126/outputs/skill-z126.md) |
+| prompt | 走出国门的标准，先要学会翻译自己 · 提示词 | — | 1017 | [`prompt-06-z126.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/06-z126/outputs/prompt-06-z126.md) |
+| skill | 走出国门的标准，先要学会翻译自己 | 走出国门的标准，先要学会翻译自己——按「对接有三种模式，义务完全不同 → 翻译的四类难点，各有不同的解法 → 译名的三条判据 → 定义句的语法：一句话要经得起翻译」走一遍本章判据 | 907 | [`skill-z126.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/06-z126/outputs/skill-z126.md) |
 
 #### 第 7 章 · 操作规范写在纸上，扎针的手不会自己变标准
 
@@ -13723,8 +13723,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 操作规范写在纸上，扎针的手不会自己变标准 · 提示词 | — | 1013 | [`prompt-07-z127.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/07-z127/outputs/prompt-07-z127.md) |
-| skill | 操作规范写在纸上，扎针的手不会自己变标准 | 操作规范写在纸上，扎针的手不会自己变标准——按「六要素：缺一件，规范就不可执行 → 可观察化：三级台阶，一级都别跳 → 规范进流程：三个嵌入点 → 培训解决「知道」，符合率靠闭环」走一遍本章判据 | 899 | [`skill-z127.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/07-z127/outputs/skill-z127.md) |
+| prompt | 操作规范写在纸上，扎针的手不会自己变标准 · 提示词 | — | 959 | [`prompt-07-z127.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/07-z127/outputs/prompt-07-z127.md) |
+| skill | 操作规范写在纸上，扎针的手不会自己变标准 | 操作规范写在纸上，扎针的手不会自己变标准——按「六要素：缺一件，规范就不可执行 → 可观察化：三级台阶，一级都别跳 → 规范进流程：三个嵌入点 → 培训解决「知道」，符合率靠闭环」走一遍本章判据 | 845 | [`skill-z127.md`](../departments/06-guanli/12-zhongyiyao-biaozhunhua/chapters/07-z127/outputs/skill-z127.md) |
 
 #### 第 8 章 · 标准发出去不算完，要能算出它有没有用
 
@@ -13821,8 +13821,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一张方子不是一件财产，它是一束可以分开主张的权利 · 提示词 | — | 986 | [`prompt-01-ip1.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/01-ip1/outputs/prompt-01-ip1.md) |
-| skill | 一张方子不是一件财产，它是一束可以分开主张的权利 | 一张方子不是一件财产，它是一束可以分开主张的权利——按「权利不是对知识的占有，是对他人行为的禁止 → 思想与表达之间：哪一层落得进权利 → 一张方子的六层切分 → 权利束：同一成果上叠几种权利」走一遍本章判据 | 861 | [`skill-ip1.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/01-ip1/outputs/skill-ip1.md) |
+| prompt | 一张方子不是一件财产，它是一束可以分开主张的权利 · 提示词 | — | 988 | [`prompt-01-ip1.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/01-ip1/outputs/prompt-01-ip1.md) |
+| skill | 一张方子不是一件财产，它是一束可以分开主张的权利 | 一张方子不是一件财产，它是一束可以分开主张的权利——按「权利不是对知识的占有，是对他人行为的禁止 → 思想与表达之间：哪一层落得进权利 → 一张方子的六层切分 → 权利束：同一成果上叠几种权利」走一遍本章判据 | 863 | [`skill-ip1.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/01-ip1/outputs/skill-ip1.md) |
 
 #### 第 2 章 · 中药的知识产权不是一个筐，是五种互不替代的保护
 
@@ -13830,8 +13830,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中药的知识产权不是一个筐，是五种互不替代的保护 · 提示词 | — | 954 | [`prompt-02-ip2.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/02-ip2/outputs/prompt-02-ip2.md) |
-| skill | 中药的知识产权不是一个筐，是五种互不替代的保护 | 中药的知识产权不是一个筐，是五种互不替代的保护——按「五种形态并排看 → 专利：三种写法，一条主干 → 商业秘密：保密方的三要件与「保密措施」的落地 → 传统知识保护：不作为财产权的那条路」走一遍本章判据 | 830 | [`skill-ip2.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/02-ip2/outputs/skill-ip2.md) |
+| prompt | 中药的知识产权不是一个筐，是五种互不替代的保护 · 提示词 | — | 1000 | [`prompt-02-ip2.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/02-ip2/outputs/prompt-02-ip2.md) |
+| skill | 中药的知识产权不是一个筐，是五种互不替代的保护 | 中药的知识产权不是一个筐，是五种互不替代的保护——按「五种形态并排看 → 专利：三种写法，一条主干 → 商业秘密：保密方的三要件与「保密措施」的落地 → 传统知识保护：不作为财产权的那条路」走一遍本章判据 | 876 | [`skill-ip2.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/02-ip2/outputs/skill-ip2.md) |
 
 #### 第 3 章 · 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的
 
@@ -13839,8 +13839,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的 · 提示词 | — | 1034 | [`prompt-03-ip3.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/03-ip3/outputs/prompt-03-ip3.md) |
-| skill | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的 | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的——按「三性各自卡在哪里 → 说明书要写到什么程度 → 权利要求怎么写：三层设权 → 从申请到授权：流程与三个关键节点」走一遍本章判据 | 903 | [`skill-ip3.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/03-ip3/outputs/skill-ip3.md) |
+| prompt | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的 · 提示词 | — | 990 | [`prompt-03-ip3.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/03-ip3/outputs/prompt-03-ip3.md) |
+| skill | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的 | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的——按「三性各自卡在哪里 → 说明书要写到什么程度 → 权利要求怎么写：三层设权 → 从申请到授权：流程与三个关键节点」走一遍本章判据 | 859 | [`skill-ip3.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/03-ip3/outputs/skill-ip3.md) |
 
 #### 第 4 章 · 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段
 
@@ -13848,8 +13848,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段 · 提示词 | — | 859 | [`prompt-04-ip4.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/04-ip4/outputs/prompt-04-ip4.md) |
-| skill | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段 | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段——按「四条路径，各卖各的东西 → 先确权，再定价：顺序不能颠倒 → 定价：三种方法各自的假设 → 合同要点：把不确定切成节点」走一遍本章判据 | 729 | [`skill-ip4.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/04-ip4/outputs/skill-ip4.md) |
+| prompt | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段 · 提示词 | — | 898 | [`prompt-04-ip4.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/04-ip4/outputs/prompt-04-ip4.md) |
+| skill | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段 | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段——按「四条路径，各卖各的东西 → 先确权，再定价：顺序不能颠倒 → 定价：三种方法各自的假设 → 合同要点：把不确定切成节点」走一遍本章判据 | 768 | [`skill-ip4.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/04-ip4/outputs/skill-ip4.md) |
 
 #### 第 5 章 · 新技术的麻烦不在能不能申请，在申请下来算谁的
 
@@ -13857,8 +13857,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 新技术的麻烦不在能不能申请，在申请下来算谁的 · 提示词 | — | 951 | [`prompt-05-ip5.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/05-ip5/outputs/prompt-05-ip5.md) |
-| skill | 新技术的麻烦不在能不能申请，在申请下来算谁的 | 新技术的麻烦不在能不能申请，在申请下来算谁的——按「算法与模型：可专利的是方案，不是公式 → 数据：三条合法性，缺一条就断了 → 人类遗传资源与生物样本 → 传统知识的数字化：文献化的悖论」走一遍本章判据 | 828 | [`skill-ip5.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/05-ip5/outputs/skill-ip5.md) |
+| prompt | 新技术的麻烦不在能不能申请，在申请下来算谁的 · 提示词 | — | 1009 | [`prompt-05-ip5.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/05-ip5/outputs/prompt-05-ip5.md) |
+| skill | 新技术的麻烦不在能不能申请，在申请下来算谁的 | 新技术的麻烦不在能不能申请，在申请下来算谁的——按「算法与模型：可专利的是方案，不是公式 → 数据：三条合法性，缺一条就断了 → 人类遗传资源与生物样本 → 传统知识的数字化：文献化的悖论」走一遍本章判据 | 886 | [`skill-ip5.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/05-ip5/outputs/skill-ip5.md) |
 
 #### 第 6 章 · 侵权判定不比两个方子像不像，比权利要求覆盖不覆盖
 
@@ -13939,8 +13939,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 公共管理的第一问不是效率，是授权 · 提示词 | — | 854 | [`prompt-01-g1.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/01-g1/outputs/prompt-01-g1.md) |
 | skill | 公共管理的第一问不是效率，是授权 | 公共管理的第一问不是效率，是授权——按「一个定义要挡得住三种误认 → 三问：谁授权、对谁负责、怎么评 → 公共性是一条谱系，不是一个开关 → 与企业管理的差别，收敛成三条」走一遍本章判据 | 743 | [`skill-g1.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/01-g1/outputs/skill-g1.md) |
-| prompt | 医学人工智能的边界，写在「谁签字」上 · 提示词 | — | 1023 | [`prompt-01-g1.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/prompt-01-g1.md) |
-| skill | 医学人工智能的边界，写在「谁签字」上 | 医学人工智能的边界，写在「谁签字」上——按「一个词，四种东西 → 监督学习三要素，和没人算的第四样 → 三条边界：能力、证据、责任 → 监管按用途分级，不按算法分级」走一遍本章判据 | 907 | [`skill-g1.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/skill-g1.md) |
+| prompt | 医学人工智能的边界，写在「谁签字」上 · 提示词 | — | 1027 | [`prompt-01-g1.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/prompt-01-g1.md) |
+| skill | 医学人工智能的边界，写在「谁签字」上 | 医学人工智能的边界，写在「谁签字」上——按「一个词，四种东西 → 监督学习三要素，和没人算的第四样 → 三条边界：能力、证据、责任 → 监管按用途分级，不按算法分级」走一遍本章判据 | 911 | [`skill-g1.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/skill-g1.md) |
 
 #### 第 2 章 · 每一代理论都在修上一代的偏
 
@@ -13950,8 +13950,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 每一代理论都在修上一代的偏 · 提示词 | — | 1056 | [`prompt-02-g2.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/02-g2/outputs/prompt-02-g2.md) |
 | skill | 每一代理论都在修上一代的偏 | 每一代理论都在修上一代的偏——按「二分：一个有用但不成立的假设 → 官僚制：效率的极致，也是信息的漏斗 → 行为与决策：人不是完全理性的执行器 → 新公共管理：把公民当顾客的收益与代价」走一遍本章判据 | 948 | [`skill-g2.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/02-g2/outputs/skill-g2.md) |
-| prompt | 中医信息化的来路：先有编目，才有编码，最后才有模型 · 提示词 | — | 1024 | [`prompt-02-g2.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/prompt-02-g2.md) |
-| skill | 中医信息化的来路：先有编目，才有编码，最后才有模型 | 中医信息化的来路：先有编目，才有编码，最后才有模型——按「四代栈：每一代解决了什么，留下了什么债 → 数字化不等于可计算：三道失真 → 标准必须先行，而且只能按一个次序 → 从「能用」到「可训练」：最小可用数据集的五个条件」走一遍本章判据 | 901 | [`skill-g2.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/skill-g2.md) |
+| prompt | 中医信息化的来路：先有编目，才有编码，最后才有模型 · 提示词 | — | 1028 | [`prompt-02-g2.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/prompt-02-g2.md) |
+| skill | 中医信息化的来路：先有编目，才有编码，最后才有模型 | 中医信息化的来路：先有编目，才有编码，最后才有模型——按「四代栈：每一代解决了什么，留下了什么债 → 数字化不等于可计算：三道失真 → 标准必须先行，而且只能按一个次序 → 从「能用」到「可训练」：最小可用数据集的五个条件」走一遍本章判据 | 905 | [`skill-g2.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/skill-g2.md) |
 
 #### 第 3 章 · 组织图上是方块，运行中是接口
 
@@ -13961,8 +13961,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 组织图上是方块，运行中是接口 · 提示词 | — | 913 | [`prompt-03-g3.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/03-g3/outputs/prompt-03-g3.md) |
 | skill | 组织图上是方块，运行中是接口 | 组织图上是方块，运行中是接口——按「什么算公共组织：三个判据与四个类型 → 五种结构，五种病 → 条块：中国公共组织的真实运行轴 → 事业单位：一只脚在行政，一只脚在市场」走一遍本章判据 | 804 | [`skill-g3.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/03-g3/outputs/skill-g3.md) |
-| prompt | 从可穿戴到四诊仪：换的是传感器，不是理论 · 提示词 | — | 930 | [`prompt-03-g3.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/prompt-03-g3.md) |
-| skill | 从可穿戴到四诊仪：换的是传感器，不是理论 | 从可穿戴到四诊仪：换的是传感器，不是理论——按「客观化做的三件事，与它做不到的一件事 → 采样：先把数据量算出来，再谈模型 → 三类质控：信号、标注、设备 → 设备偏倚：4 个单位的偏移，12 个百分点的错误率」走一遍本章判据 | 812 | [`skill-g3.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/skill-g3.md) |
+| prompt | 从可穿戴到四诊仪：换的是传感器，不是理论 · 提示词 | — | 1024 | [`prompt-03-g3.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/prompt-03-g3.md) |
+| skill | 从可穿戴到四诊仪：换的是传感器，不是理论 | 从可穿戴到四诊仪：换的是传感器，不是理论——按「客观化做的三件事，与它做不到的一件事 → 采样：先把数据量算出来，再谈模型 → 三类质控：信号、标注、设备 → 设备偏倚：4 个单位的偏移，12 个百分点的错误率」走一遍本章判据 | 906 | [`skill-g3.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/skill-g3.md) |
 
 #### 第 4 章 · 政府的手伸到哪里，取决于失灵在哪里
 
@@ -13972,8 +13972,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 政府的手伸到哪里，取决于失灵在哪里 · 提示词 | — | 1008 | [`prompt-04-g4.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/04-g4/outputs/prompt-04-g4.md) |
 | skill | 政府的手伸到哪里，取决于失灵在哪里 | 政府的手伸到哪里，取决于失灵在哪里——按「市场失灵的五种形态 → 政府失灵：干预的成本很少被计入 → 配工具：强度要与失灵程度匹配 → 职能转变：从全能到有限，从审批到监管」走一遍本章判据 | 896 | [`skill-g4.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/04-g4/outputs/skill-g4.md) |
-| prompt | 系统的形状由写权限决定，不由技术栈决定 · 提示词 | — | 895 | [`prompt-04-g4.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/prompt-04-g4.md) |
-| skill | 系统的形状由写权限决定，不由技术栈决定 | 系统的形状由写权限决定，不由技术栈决定——按「四种形状：按写权限排，不按技术含量排 → 三条集成路径：旁路、嵌入、代理 → 延迟预算：480 秒里只留 3 秒 → 上线之后：三类监测指标」走一遍本章判据 | 778 | [`skill-g4.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/skill-g4.md) |
+| prompt | 系统的形状由写权限决定，不由技术栈决定 · 提示词 | — | 918 | [`prompt-04-g4.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/prompt-04-g4.md) |
+| skill | 系统的形状由写权限决定，不由技术栈决定 | 系统的形状由写权限决定，不由技术栈决定——按「四种形状：按写权限排，不按技术含量排 → 三条集成路径：旁路、嵌入、代理 → 延迟预算：480 秒里只留 3 秒 → 上线之后：三类监测指标」走一遍本章判据 | 801 | [`skill-g4.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/skill-g4.md) |
 
 #### 第 5 章 · 政策分析不是写文件，是把取舍摆上桌
 
@@ -13983,8 +13983,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 政策分析不是写文件，是把取舍摆上桌 · 提示词 | — | 953 | [`prompt-05-g5.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/05-g5/outputs/prompt-05-g5.md) |
 | skill | 政策分析不是写文件，是把取舍摆上桌 | 政策分析不是写文件，是把取舍摆上桌——按「政策是什么：权威性的分配 → 阶段论：有用的地图，危险的地形 → 三种分析工具，各自的适用面 → 决策模型：真实选择是怎么发生的」走一遍本章判据 | 841 | [`skill-g5.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/05-g5/outputs/skill-g5.md) |
-| prompt | 知识进机器有四条路，最像捷径的那条最贵 · 提示词 | — | 981 | [`prompt-05-g5.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/prompt-05-g5.md) |
-| skill | 知识进机器有四条路，最像捷径的那条最贵 | 知识进机器有四条路，最像捷径的那条最贵——按「四条路：表达力越强，维护越贵 → 本体构建：先算人日，再决定范围 → 符号与统计怎么分工：一个可复算的组合 → 评价知识库：三个指标，一个抽检」走一遍本章判据 | 864 | [`skill-g5.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/skill-g5.md) |
+| prompt | 知识进机器有四条路，最像捷径的那条最贵 · 提示词 | — | 972 | [`prompt-05-g5.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/prompt-05-g5.md) |
+| skill | 知识进机器有四条路，最像捷径的那条最贵 | 知识进机器有四条路，最像捷径的那条最贵——按「四条路：表达力越强，维护越贵 → 本体构建：先算人日，再决定范围 → 符号与统计怎么分工：一个可复算的组合 → 评价知识库：三个指标，一个抽检」走一遍本章判据 | 855 | [`skill-g5.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/skill-g5.md) |
 
 #### 第 6 章 · 决策的难处不是选对，是让人相信选得对
 
@@ -13994,8 +13994,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 决策的难处不是选对，是让人相信选得对 · 提示词 | — | 908 | [`prompt-06-g6.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/06-g6/outputs/prompt-06-g6.md) |
 | skill | 决策的难处不是选对，是让人相信选得对 | 决策的难处不是选对，是让人相信选得对——按「公共领导的三个额外约束 → 风格：从特质到情境，再到风险 → 决策的两条腿：科学性与民主性 → 失误的类型与责任的分配」走一遍本章判据 | 795 | [`skill-g6.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/06-g6/outputs/skill-g6.md) |
-| prompt | 敏感性是模型的属性，阳性预测值不是 · 提示词 | — | 924 | [`prompt-06-g6.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/prompt-06-g6.md) |
-| skill | 敏感性是模型的属性，阳性预测值不是 | 敏感性是模型的属性，阳性预测值不是——按「四个率，一张表 → 同一模型，PPV 可以从 1.8% 走到 94.7% → 外部验证：三类，回答三个不同的问题 → 样本量：为什么小样本的敏感性不可比」走一遍本章判据 | 809 | [`skill-g6.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/skill-g6.md) |
+| prompt | 敏感性是模型的属性，阳性预测值不是 · 提示词 | — | 872 | [`prompt-06-g6.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/prompt-06-g6.md) |
+| skill | 敏感性是模型的属性，阳性预测值不是 | 敏感性是模型的属性，阳性预测值不是——按「四个率，一张表 → 同一模型，PPV 可以从 1.8% 走到 94.7% → 外部验证：三类，回答三个不同的问题 → 样本量：为什么小样本的敏感性不可比」走一遍本章判据 | 757 | [`skill-g6.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/skill-g6.md) |
 
 #### 第 7 章 · 编制是硬的，激励是软的，人夹在中间
 
@@ -14016,8 +14016,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 预算是用数字写成的政策 · 提示词 | — | 803 | [`prompt-08-g8.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/08-g8/outputs/prompt-08-g8.md) |
 | skill | 预算是用数字写成的政策 | 预算是用数字写成的政策——按「支出为何只增不减，收入为何总不够用 → 预算的原则与类型 → 过程：为什么钱总在年底花完 → 政府间财政关系：事权、财权与转移支付」走一遍本章判据 | 697 | [`skill-g8.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/08-g8/outputs/skill-g8.md) |
-| prompt | 学科地图画的是能力坐标，不是知识目录 · 提示词 | — | 939 | [`prompt-08-g8.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/prompt-08-g8.md) |
-| skill | 学科地图画的是能力坐标，不是知识目录 | 学科地图画的是能力坐标，不是知识目录——按「坐标：四个位面 × 三级能力 → 把「学会」写成动作：每章一个可复算物 → 时间预算：40 小时怎么分，读只占三成 → 四种失败模式，与各自的纠法」走一遍本章判据 | 823 | [`skill-g8.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/skill-g8.md) |
+| prompt | 学科地图画的是能力坐标，不是知识目录 · 提示词 | — | 919 | [`prompt-08-g8.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/prompt-08-g8.md) |
+| skill | 学科地图画的是能力坐标，不是知识目录 | 学科地图画的是能力坐标，不是知识目录——按「坐标：四个位面 × 三级能力 → 把「学会」写成动作：每章一个可复算物 → 时间预算：40 小时怎么分，读只占三成 → 四种失败模式，与各自的纠法」走一遍本章判据 | 803 | [`skill-g8.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/skill-g8.md) |
 
 #### 第 9 章 · 可及性不是距离，是最后一公里愿不愿意走
 
@@ -14121,8 +14121,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 管理不是把事做完，是让同样的力气换出不同的结果 · 提示词 | — | 1062 | [`prompt-01-m1.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/prompt-01-m1.md) |
 | skill | 管理不是把事做完，是让同样的力气换出不同的结果 | 管理不是把事做完，是让同样的力气换出不同的结果——按「两个必须分开的词：效果与效率 → 五项职能不是五个科室 → 管理者做什么：十种角色与三种技能 → 管理学为什么不精确，以及不精确有什么用」走一遍本章判据 | 944 | [`skill-m1.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/skill-m1.md) |
-| prompt | 脉象采集：机器接得住波形，接不住「按到什么程度」 · 提示词 | — | 966 | [`prompt-01-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/prompt-01-m1.md) |
-| skill | 脉象采集：机器接得住波形，接不住「按到什么程度」 | 脉象采集：机器接得住波形，接不住「按到什么程度」——按「脉象落在三个物理量上，不是落在「脉名」上 → 三部位与三候：把指法翻译成坐标 → 四类装置，各有各的盲区 → 信号质控：什么样的脉图不值得分析」走一遍本章判据 | 842 | [`skill-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/skill-m1.md) |
+| prompt | 脉象采集：机器接得住波形，接不住「按到什么程度」 · 提示词 | — | 968 | [`prompt-01-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/prompt-01-m1.md) |
+| skill | 脉象采集：机器接得住波形，接不住「按到什么程度」 | 脉象采集：机器接得住波形，接不住「按到什么程度」——按「脉象落在三个物理量上，不是落在「脉名」上 → 三部位与三候：把指法翻译成坐标 → 四类装置，各有各的盲区 → 信号质控：什么样的脉图不值得分析」走一遍本章判据 | 844 | [`skill-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/skill-m1.md) |
 
 #### 第 2 章 · 每一种"最优解"都是它那个年代的应急方案
 
@@ -14132,8 +14132,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 每一种"最优解"都是它那个年代的应急方案 · 提示词 | — | 1066 | [`prompt-02-m2.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/prompt-02-m2.md) |
 | skill | 每一种"最优解"都是它那个年代的应急方案 | 每一种"最优解"都是它那个年代的应急方案——按「三次转向，各自回答一个不同的问题 → 从"唯一最优"到"视情况而定"：权变的收益与代价 → 理论丛林：学派为什么打不完 → 读任何一个理论，问三句话」走一遍本章判据 | 951 | [`skill-m2.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/skill-m2.md) |
-| prompt | 朴素贝叶斯：先验选错了，后验算得再准也是错的 · 提示词 | — | 970 | [`prompt-02-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/prompt-02-m2.md) |
-| skill | 朴素贝叶斯：先验选错了，后验算得再准也是错的 | 朴素贝叶斯：先验选错了，后验算得再准也是错的——按「公式里的三项，在脉诊里对应三种不同的东西 → 先验：门诊的构成不是世界的构成 → 条件独立：脉象上这个假设必然破 → 三个工程细节决定它能不能用」走一遍本章判据 | 848 | [`skill-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/skill-m2.md) |
+| prompt | 朴素贝叶斯：先验选错了，后验算得再准也是错的 · 提示词 | — | 916 | [`prompt-02-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/prompt-02-m2.md) |
+| skill | 朴素贝叶斯：先验选错了，后验算得再准也是错的 | 朴素贝叶斯：先验选错了，后验算得再准也是错的——按「公式里的三项，在脉诊里对应三种不同的东西 → 先验：门诊的构成不是世界的构成 → 条件独立：脉象上这个假设必然破 → 三个工程细节决定它能不能用」走一遍本章判据 | 794 | [`skill-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/skill-m2.md) |
 
 #### 第 3 章 · 原理用来排除错误做法，方法才用来动手
 
@@ -14143,8 +14143,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 原理用来排除错误做法，方法才用来动手 · 提示词 | — | 1108 | [`prompt-03-m3.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/prompt-03-m3.md) |
 | skill | 原理用来排除错误做法，方法才用来动手 | 原理用来排除错误做法，方法才用来动手——按「四条基本原理，各有各的战场 → 原理与制度的差别：制度可以抄，原理不能 → 五种管理方法，各自的失效条件 → 一次可复算的改进：把收益算出来」走一遍本章判据 | 995 | [`skill-m3.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/skill-m3.md) |
-| prompt | 特征提取：可重复的不是特征，是提取它的那套流程 · 提示词 | — | 903 | [`prompt-03-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/prompt-03-m3.md) |
-| skill | 特征提取：可重复的不是特征，是提取它的那套流程 | 特征提取：可重复的不是特征，是提取它的那套流程——按「四个域，各自对什么敏感 → 可重复性：先问重测，再问区分度 → 维数灾难在脉诊上的具体样子 → 降维的两笔账」走一遍本章判据 | 780 | [`skill-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/skill-m3.md) |
+| prompt | 特征提取：可重复的不是特征，是提取它的那套流程 · 提示词 | — | 866 | [`prompt-03-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/prompt-03-m3.md) |
+| skill | 特征提取：可重复的不是特征，是提取它的那套流程 | 特征提取：可重复的不是特征，是提取它的那套流程——按「四个域，各自对什么敏感 → 可重复性：先问重测，再问区分度 → 维数灾难在脉诊上的具体样子 → 降维的两笔账」走一遍本章判据 | 743 | [`skill-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/skill-m3.md) |
 
 #### 第 4 章 · 决策不是选最好的，是在信息不够时选一个能交代的
 
@@ -14154,8 +14154,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 决策不是选最好的，是在信息不够时选一个能交代的 · 提示词 | — | 1217 | [`prompt-04-m4.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/prompt-04-m4.md) |
 | skill | 决策不是选最好的，是在信息不够时选一个能交代的 | 决策不是选最好的，是在信息不够时选一个能交代的——按「完全理性是一个反事实前提 → 决策有程序，程序的第一步最容易错 → 群体决策：不是人多就对 → 三类偏差，决策者最该防的」走一遍本章判据 | 1099 | [`skill-m4.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/skill-m4.md) |
-| prompt | 浮沉迟数：把一个形容词切成两类，切点就是全部 · 提示词 | — | 1143 | [`prompt-04-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/prompt-04-m4.md) |
-| skill | 浮沉迟数：把一个形容词切成两类，切点就是全部 | 浮沉迟数：把一个形容词切成两类，切点就是全部——按「浮沉不是「深浅」，是压力—幅度曲线上的一段 → 迟数：锚换了，名字留着 → 切点：把敏感度与特异度摆在一张表上 → LDA 的算术：权重为什么不能直读」走一遍本章判据 | 1021 | [`skill-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/skill-m4.md) |
+| prompt | 浮沉迟数：把一个形容词切成两类，切点就是全部 · 提示词 | — | 1103 | [`prompt-04-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/prompt-04-m4.md) |
+| skill | 浮沉迟数：把一个形容词切成两类，切点就是全部 | 浮沉迟数：把一个形容词切成两类，切点就是全部——按「浮沉不是「深浅」，是压力—幅度曲线上的一段 → 迟数：锚换了，名字留着 → 切点：把敏感度与特异度摆在一张表上 → LDA 的算术：权重为什么不能直读」走一遍本章判据 | 981 | [`skill-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/skill-m4.md) |
 
 #### 第 5 章 · 计划不是把目标写下来，是把目标拆到有人签字
 
@@ -14165,8 +14165,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 计划不是把目标写下来，是把目标拆到有人签字 · 提示词 | — | 958 | [`prompt-05-m5.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/prompt-05-m5.md) |
 | skill | 计划不是把目标写下来，是把目标拆到有人签字 | 计划不是把目标写下来，是把目标拆到有人签字——按「计划有层次，层次错位是最常见的病 → 目标分解是乘除，不是加减 → 可验收的目标长什么样 → 计划的方法：滚动、节点与预算」走一遍本章判据 | 842 | [`skill-m5.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/skill-m5.md) |
-| prompt | 决策树：能背下来的规则，才是能进诊室的规则 · 提示词 | — | 897 | [`prompt-05-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/prompt-05-m5.md) |
-| skill | 决策树：能背下来的规则，才是能进诊室的规则 | 决策树：能背下来的规则，才是能进诊室的规则——按「树的形状，正好是脉诀的形状 → 二十四到二十八：类别集合从来没闭合 → 把脉名拆成要素，才谈得上标注 → 树深与可信度：三层能背，七层没人信」走一遍本章判据 | 776 | [`skill-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/skill-m5.md) |
+| prompt | 决策树：能背下来的规则，才是能进诊室的规则 · 提示词 | — | 885 | [`prompt-05-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/prompt-05-m5.md) |
+| skill | 决策树：能背下来的规则，才是能进诊室的规则 | 决策树：能背下来的规则，才是能进诊室的规则——按「树的形状，正好是脉诀的形状 → 二十四到二十八：类别集合从来没闭合 → 把脉名拆成要素，才谈得上标注 → 树深与可信度：三层能背，七层没人信」走一遍本章判据 | 764 | [`skill-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/skill-m5.md) |
 
 #### 第 6 章 · 战略不是决定做什么，是决定不做什么
 
@@ -15303,8 +15303,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 健康管理卖的不是道理，是一个能被复评的闭环 · 提示词 | — | 994 | [`prompt-01-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/prompt-01-j1.md) |
 | skill | 健康管理卖的不是道理，是一个能被复评的闭环 | 健康管理卖的不是道理，是一个能被复评的闭环——按「先把四条边界划清 → 闭环的五个环节，各有各的判据 → 为什么「讲道理」不构成服务 → 谁付费，决定服务长什么样」走一遍本章判据 | 877 | [`skill-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/skill-j1.md) |
-| prompt | 三元组答得出「谁和谁有关」，答不出「先学谁」 · 提示词 | — | 1071 | [`prompt-01-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/prompt-01-j1.md) |
-| skill | 三元组答得出「谁和谁有关」，答不出「先学谁」 | 三元组答得出「谁和谁有关」，答不出「先学谁」——按「三元组能答什么，答不了什么 → 两层结构：层次管从属，关系管推理 → 树图一体：叶是唯一的接口 → 五级编码与四级目录：两套坐标，各管一段」走一遍本章判据 | 954 | [`skill-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/skill-j1.md) |
+| prompt | 三元组答得出「谁和谁有关」，答不出「先学谁」 · 提示词 | — | 971 | [`prompt-01-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/prompt-01-j1.md) |
+| skill | 三元组答得出「谁和谁有关」，答不出「先学谁」 | 三元组答得出「谁和谁有关」，答不出「先学谁」——按「三元组能答什么，答不了什么 → 两层结构：层次管从属，关系管推理 → 树图一体：叶是唯一的接口 → 五级编码与四级目录：两套坐标，各管一段」走一遍本章判据 | 850 | [`skill-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/skill-j1.md) |
 
 #### 第 2 章 · 理论不能生成分层，就只是修辞
 
@@ -15314,8 +15314,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 理论不能生成分层，就只是修辞 · 提示词 | — | 955 | [`prompt-02-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/prompt-02-j2.md) |
 | skill | 理论不能生成分层，就只是修辞 | 理论不能生成分层，就只是修辞——按「阴阳五行是索引，不是本体 → 脏腑经络：把症状清单压成系统清单 → 体质学说为什么能当抓手 → 形神共养：把「神」变成可观察项」走一遍本章判据 | 845 | [`skill-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/skill-j2.md) |
-| prompt | 本体的最底层不该是「学科」，而该是「共祖」 · 提示词 | — | 973 | [`prompt-02-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/prompt-02-j2.md) |
-| skill | 本体的最底层不该是「学科」，而该是「共祖」 | 本体的最底层不该是「学科」，而该是「共祖」——按「七步法在中医里怎么落地 → 须层：判据是「不能从任何单一教材导出」 → 根层：四条公理，与两类「非从属」的边 → 干与枝：两个 120 的巧合，和 68 的差额」走一遍本章判据 | 857 | [`skill-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/skill-j2.md) |
+| prompt | 本体的最底层不该是「学科」，而该是「共祖」 · 提示词 | — | 1005 | [`prompt-02-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/prompt-02-j2.md) |
+| skill | 本体的最底层不该是「学科」，而该是「共祖」 | 本体的最底层不该是「学科」，而该是「共祖」——按「七步法在中医里怎么落地 → 须层：判据是「不能从任何单一教材导出」 → 根层：四条公理，与两类「非从属」的边 → 干与枝：两个 120 的巧合，和 68 的差额」走一遍本章判据 | 885 | [`skill-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/skill-j2.md) |
 
 #### 第 3 章 · 辨识能不能用，取决于两个人会不会得出同一个结论
 
@@ -15325,8 +15325,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 辨识能不能用，取决于两个人会不会得出同一个结论 · 提示词 | — | 909 | [`prompt-03-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/prompt-03-j3.md) |
 | skill | 辨识能不能用，取决于两个人会不会得出同一个结论 | 辨识能不能用，取决于两个人会不会得出同一个结论——按「采集首先是条件控制 → 把观察变成字段 → 体质辨识的天花板 → 从状态到风险：分层要两个轴」走一遍本章判据 | 790 | [`skill-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/skill-j3.md) |
-| prompt | 六类边撑起半张中医图，但两套坐标系不能合并 · 提示词 | — | 1024 | [`prompt-03-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/prompt-03-j3.md) |
-| skill | 六类边撑起半张中医图，但两套坐标系不能合并 | 六类边撑起半张中医图，但两套坐标系不能合并——按「五行：不是十个箭头，是一张带符号的有向图 → 经脉与六经：一个环、六对表里，和一条不能合并的平行线 → 病证单元：三条边完成双向锚定 → 证据等级与双通道编码：把「有多可信」写进边里」走一遍本章判据 | 908 | [`skill-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/skill-j3.md) |
+| prompt | 六类边撑起半张中医图，但两套坐标系不能合并 · 提示词 | — | 1078 | [`prompt-03-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/prompt-03-j3.md) |
+| skill | 六类边撑起半张中医图，但两套坐标系不能合并 | 六类边撑起半张中医图，但两套坐标系不能合并——按「五行：不是十个箭头，是一张带符号的有向图 → 经脉与六经：一个环、六对表里，和一条不能合并的平行线 → 病证单元：三条边完成双向锚定 → 证据等级与双通道编码：把「有多可信」写进边里」走一遍本章判据 | 958 | [`skill-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/skill-j3.md) |
 
 #### 第 4 章 · 档案的价值不在记得多，在换个人也能接着用
 
@@ -15336,8 +15336,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 档案的价值不在记得多，在换个人也能接着用 · 提示词 | — | 1055 | [`prompt-04-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/prompt-04-j4.md) |
 | skill | 档案的价值不在记得多，在换个人也能接着用 | 档案的价值不在记得多，在换个人也能接着用——按「三个测试，决定一份档案合不合格 → 最小数据集：先定「必须有」，再谈「可以多」 → 结构化：中医信息最难的一段 → 生命周期：档案与病历的分水岭」走一遍本章判据 | 939 | [`skill-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/skill-j4.md) |
-| prompt | 一棵树值不值钱，取决于它能不能被重跑出来 · 提示词 | — | 993 | [`prompt-04-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/prompt-04-j4.md) |
-| skill | 一棵树值不值钱，取决于它能不能被重跑出来 | 一棵树值不值钱，取决于它能不能被重跑出来——按「单一构建点：生成物不许手改 → 四类源、四种排版：容错解析是主战场 → Schema：把约定写成可校验的东西 → 双向绑定：树给结构，向量给语义」走一遍本章判据 | 878 | [`skill-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/skill-j4.md) |
+| prompt | 一棵树值不值钱，取决于它能不能被重跑出来 · 提示词 | — | 1015 | [`prompt-04-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/prompt-04-j4.md) |
+| skill | 一棵树值不值钱，取决于它能不能被重跑出来 | 一棵树值不值钱，取决于它能不能被重跑出来——按「单一构建点：生成物不许手改 → 四类源、四种排版：容错解析是主战场 → Schema：把约定写成可校验的东西 → 双向绑定：树给结构，向量给语义」走一遍本章判据 | 896 | [`skill-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/skill-j4.md) |
 
 #### 第 5 章 · 干预方案不是最优解，是这个人做得到的那一版
 
@@ -15347,8 +15347,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 干预方案不是最优解，是这个人做得到的那一版 · 提示词 | — | 1037 | [`prompt-05-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/prompt-05-j5.md) |
 | skill | 干预方案不是最优解，是这个人做得到的那一版 | 干预方案不是最优解，是这个人做得到的那一版——按「三因制宜是三条约束，不是三句口号 → 分层与强度：先决定投多少，再决定做什么 → 方案要素：五件东西，缺一件就会烂尾 → 依从性：换掉，而不是加上」走一遍本章判据 | 920 | [`skill-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/skill-j5.md) |
-| prompt | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 · 提示词 | — | 1032 | [`prompt-05-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/prompt-05-j5.md) |
-| skill | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个——按「标准化要解决的是三件事，不是一件 → 等价类：一个类绑定一个语义点 → 四种「不同写法」，不能一律等同 → 双层映射：国际一套，国内一套」走一遍本章判据 | 906 | [`skill-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/skill-j5.md) |
+| prompt | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 · 提示词 | — | 1018 | [`prompt-05-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/prompt-05-j5.md) |
+| skill | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个——按「标准化要解决的是三件事，不是一件 → 等价类：一个类绑定一个语义点 → 四种「不同写法」，不能一律等同 → 双层映射：国际一套，国内一套」走一遍本章判据 | 888 | [`skill-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/skill-j5.md) |
 
 #### 第 6 章 · 食养不看你懂多少，看这套吃法能不能吃满一年
 
@@ -15358,8 +15358,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 食养不看你懂多少，看这套吃法能不能吃满一年 · 提示词 | — | 1039 | [`prompt-06-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/prompt-06-j6.md) |
 | skill | 食养不看你懂多少，看这套吃法能不能吃满一年 | 食养不看你懂多少，看这套吃法能不能吃满一年——按「性味是分类工具，不是疗效承诺 → 结构先于单品 → 把「宜忌」翻译成替换动作 → 药食同源的边界：三档，别混」走一遍本章判据 | 922 | [`skill-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/skill-j6.md) |
-| prompt | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 · 提示词 | — | 934 | [`prompt-06-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/prompt-06-j6.md) |
-| skill | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算——按「三层表示，与它落到的最小单元 → 向量：从字符 n-gram 起步 → 存在哪：三种存储，各管一段 → 检索怎么评：四个指标，两种口径」走一遍本章判据 | 815 | [`skill-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/skill-j6.md) |
+| prompt | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 · 提示词 | — | 872 | [`prompt-06-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/prompt-06-j6.md) |
+| skill | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算——按「三层表示，与它落到的最小单元 → 向量：从字符 n-gram 起步 → 存在哪：三种存储，各管一段 → 检索怎么评：四个指标，两种口径」走一遍本章判据 | 749 | [`skill-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/skill-j6.md) |
 
 #### 第 7 章 · 运动调养的难点在量，风险在禁忌
 
@@ -15643,8 +15643,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 公共管理的第一问不是效率，是授权 · 提示词 | — | 854 | [`prompt-01-g1.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/01-g1/outputs/prompt-01-g1.md) |
 | skill | 公共管理的第一问不是效率，是授权 | 公共管理的第一问不是效率，是授权——按「一个定义要挡得住三种误认 → 三问：谁授权、对谁负责、怎么评 → 公共性是一条谱系，不是一个开关 → 与企业管理的差别，收敛成三条」走一遍本章判据 | 743 | [`skill-g1.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/01-g1/outputs/skill-g1.md) |
-| prompt | 医学人工智能的边界，写在「谁签字」上 · 提示词 | — | 1023 | [`prompt-01-g1.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/prompt-01-g1.md) |
-| skill | 医学人工智能的边界，写在「谁签字」上 | 医学人工智能的边界，写在「谁签字」上——按「一个词，四种东西 → 监督学习三要素，和没人算的第四样 → 三条边界：能力、证据、责任 → 监管按用途分级，不按算法分级」走一遍本章判据 | 907 | [`skill-g1.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/skill-g1.md) |
+| prompt | 医学人工智能的边界，写在「谁签字」上 · 提示词 | — | 1027 | [`prompt-01-g1.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/prompt-01-g1.md) |
+| skill | 医学人工智能的边界，写在「谁签字」上 | 医学人工智能的边界，写在「谁签字」上——按「一个词，四种东西 → 监督学习三要素，和没人算的第四样 → 三条边界：能力、证据、责任 → 监管按用途分级，不按算法分级」走一遍本章判据 | 911 | [`skill-g1.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/01-g1/outputs/skill-g1.md) |
 
 #### 第 2 章 · 每一代理论都在修上一代的偏
 
@@ -15654,8 +15654,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 每一代理论都在修上一代的偏 · 提示词 | — | 1056 | [`prompt-02-g2.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/02-g2/outputs/prompt-02-g2.md) |
 | skill | 每一代理论都在修上一代的偏 | 每一代理论都在修上一代的偏——按「二分：一个有用但不成立的假设 → 官僚制：效率的极致，也是信息的漏斗 → 行为与决策：人不是完全理性的执行器 → 新公共管理：把公民当顾客的收益与代价」走一遍本章判据 | 948 | [`skill-g2.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/02-g2/outputs/skill-g2.md) |
-| prompt | 中医信息化的来路：先有编目，才有编码，最后才有模型 · 提示词 | — | 1024 | [`prompt-02-g2.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/prompt-02-g2.md) |
-| skill | 中医信息化的来路：先有编目，才有编码，最后才有模型 | 中医信息化的来路：先有编目，才有编码，最后才有模型——按「四代栈：每一代解决了什么，留下了什么债 → 数字化不等于可计算：三道失真 → 标准必须先行，而且只能按一个次序 → 从「能用」到「可训练」：最小可用数据集的五个条件」走一遍本章判据 | 901 | [`skill-g2.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/skill-g2.md) |
+| prompt | 中医信息化的来路：先有编目，才有编码，最后才有模型 · 提示词 | — | 1028 | [`prompt-02-g2.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/prompt-02-g2.md) |
+| skill | 中医信息化的来路：先有编目，才有编码，最后才有模型 | 中医信息化的来路：先有编目，才有编码，最后才有模型——按「四代栈：每一代解决了什么，留下了什么债 → 数字化不等于可计算：三道失真 → 标准必须先行，而且只能按一个次序 → 从「能用」到「可训练」：最小可用数据集的五个条件」走一遍本章判据 | 905 | [`skill-g2.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/02-g2/outputs/skill-g2.md) |
 
 #### 第 3 章 · 组织图上是方块，运行中是接口
 
@@ -15665,8 +15665,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 组织图上是方块，运行中是接口 · 提示词 | — | 913 | [`prompt-03-g3.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/03-g3/outputs/prompt-03-g3.md) |
 | skill | 组织图上是方块，运行中是接口 | 组织图上是方块，运行中是接口——按「什么算公共组织：三个判据与四个类型 → 五种结构，五种病 → 条块：中国公共组织的真实运行轴 → 事业单位：一只脚在行政，一只脚在市场」走一遍本章判据 | 804 | [`skill-g3.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/03-g3/outputs/skill-g3.md) |
-| prompt | 从可穿戴到四诊仪：换的是传感器，不是理论 · 提示词 | — | 930 | [`prompt-03-g3.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/prompt-03-g3.md) |
-| skill | 从可穿戴到四诊仪：换的是传感器，不是理论 | 从可穿戴到四诊仪：换的是传感器，不是理论——按「客观化做的三件事，与它做不到的一件事 → 采样：先把数据量算出来，再谈模型 → 三类质控：信号、标注、设备 → 设备偏倚：4 个单位的偏移，12 个百分点的错误率」走一遍本章判据 | 812 | [`skill-g3.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/skill-g3.md) |
+| prompt | 从可穿戴到四诊仪：换的是传感器，不是理论 · 提示词 | — | 1024 | [`prompt-03-g3.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/prompt-03-g3.md) |
+| skill | 从可穿戴到四诊仪：换的是传感器，不是理论 | 从可穿戴到四诊仪：换的是传感器，不是理论——按「客观化做的三件事，与它做不到的一件事 → 采样：先把数据量算出来，再谈模型 → 三类质控：信号、标注、设备 → 设备偏倚：4 个单位的偏移，12 个百分点的错误率」走一遍本章判据 | 906 | [`skill-g3.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/03-g3/outputs/skill-g3.md) |
 
 #### 第 4 章 · 政府的手伸到哪里，取决于失灵在哪里
 
@@ -15676,8 +15676,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 政府的手伸到哪里，取决于失灵在哪里 · 提示词 | — | 1008 | [`prompt-04-g4.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/04-g4/outputs/prompt-04-g4.md) |
 | skill | 政府的手伸到哪里，取决于失灵在哪里 | 政府的手伸到哪里，取决于失灵在哪里——按「市场失灵的五种形态 → 政府失灵：干预的成本很少被计入 → 配工具：强度要与失灵程度匹配 → 职能转变：从全能到有限，从审批到监管」走一遍本章判据 | 896 | [`skill-g4.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/04-g4/outputs/skill-g4.md) |
-| prompt | 系统的形状由写权限决定，不由技术栈决定 · 提示词 | — | 895 | [`prompt-04-g4.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/prompt-04-g4.md) |
-| skill | 系统的形状由写权限决定，不由技术栈决定 | 系统的形状由写权限决定，不由技术栈决定——按「四种形状：按写权限排，不按技术含量排 → 三条集成路径：旁路、嵌入、代理 → 延迟预算：480 秒里只留 3 秒 → 上线之后：三类监测指标」走一遍本章判据 | 778 | [`skill-g4.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/skill-g4.md) |
+| prompt | 系统的形状由写权限决定，不由技术栈决定 · 提示词 | — | 918 | [`prompt-04-g4.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/prompt-04-g4.md) |
+| skill | 系统的形状由写权限决定，不由技术栈决定 | 系统的形状由写权限决定，不由技术栈决定——按「四种形状：按写权限排，不按技术含量排 → 三条集成路径：旁路、嵌入、代理 → 延迟预算：480 秒里只留 3 秒 → 上线之后：三类监测指标」走一遍本章判据 | 801 | [`skill-g4.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/04-g4/outputs/skill-g4.md) |
 
 #### 第 5 章 · 政策分析不是写文件，是把取舍摆上桌
 
@@ -15687,8 +15687,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 政策分析不是写文件，是把取舍摆上桌 · 提示词 | — | 953 | [`prompt-05-g5.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/05-g5/outputs/prompt-05-g5.md) |
 | skill | 政策分析不是写文件，是把取舍摆上桌 | 政策分析不是写文件，是把取舍摆上桌——按「政策是什么：权威性的分配 → 阶段论：有用的地图，危险的地形 → 三种分析工具，各自的适用面 → 决策模型：真实选择是怎么发生的」走一遍本章判据 | 841 | [`skill-g5.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/05-g5/outputs/skill-g5.md) |
-| prompt | 知识进机器有四条路，最像捷径的那条最贵 · 提示词 | — | 981 | [`prompt-05-g5.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/prompt-05-g5.md) |
-| skill | 知识进机器有四条路，最像捷径的那条最贵 | 知识进机器有四条路，最像捷径的那条最贵——按「四条路：表达力越强，维护越贵 → 本体构建：先算人日，再决定范围 → 符号与统计怎么分工：一个可复算的组合 → 评价知识库：三个指标，一个抽检」走一遍本章判据 | 864 | [`skill-g5.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/skill-g5.md) |
+| prompt | 知识进机器有四条路，最像捷径的那条最贵 · 提示词 | — | 972 | [`prompt-05-g5.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/prompt-05-g5.md) |
+| skill | 知识进机器有四条路，最像捷径的那条最贵 | 知识进机器有四条路，最像捷径的那条最贵——按「四条路：表达力越强，维护越贵 → 本体构建：先算人日，再决定范围 → 符号与统计怎么分工：一个可复算的组合 → 评价知识库：三个指标，一个抽检」走一遍本章判据 | 855 | [`skill-g5.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/05-g5/outputs/skill-g5.md) |
 
 #### 第 6 章 · 决策的难处不是选对，是让人相信选得对
 
@@ -15698,8 +15698,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 决策的难处不是选对，是让人相信选得对 · 提示词 | — | 908 | [`prompt-06-g6.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/06-g6/outputs/prompt-06-g6.md) |
 | skill | 决策的难处不是选对，是让人相信选得对 | 决策的难处不是选对，是让人相信选得对——按「公共领导的三个额外约束 → 风格：从特质到情境，再到风险 → 决策的两条腿：科学性与民主性 → 失误的类型与责任的分配」走一遍本章判据 | 795 | [`skill-g6.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/06-g6/outputs/skill-g6.md) |
-| prompt | 敏感性是模型的属性，阳性预测值不是 · 提示词 | — | 924 | [`prompt-06-g6.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/prompt-06-g6.md) |
-| skill | 敏感性是模型的属性，阳性预测值不是 | 敏感性是模型的属性，阳性预测值不是——按「四个率，一张表 → 同一模型，PPV 可以从 1.8% 走到 94.7% → 外部验证：三类，回答三个不同的问题 → 样本量：为什么小样本的敏感性不可比」走一遍本章判据 | 809 | [`skill-g6.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/skill-g6.md) |
+| prompt | 敏感性是模型的属性，阳性预测值不是 · 提示词 | — | 872 | [`prompt-06-g6.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/prompt-06-g6.md) |
+| skill | 敏感性是模型的属性，阳性预测值不是 | 敏感性是模型的属性，阳性预测值不是——按「四个率，一张表 → 同一模型，PPV 可以从 1.8% 走到 94.7% → 外部验证：三类，回答三个不同的问题 → 样本量：为什么小样本的敏感性不可比」走一遍本章判据 | 757 | [`skill-g6.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/06-g6/outputs/skill-g6.md) |
 
 #### 第 7 章 · 编制是硬的，激励是软的，人夹在中间
 
@@ -15720,8 +15720,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 预算是用数字写成的政策 · 提示词 | — | 803 | [`prompt-08-g8.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/08-g8/outputs/prompt-08-g8.md) |
 | skill | 预算是用数字写成的政策 | 预算是用数字写成的政策——按「支出为何只增不减，收入为何总不够用 → 预算的原则与类型 → 过程：为什么钱总在年底花完 → 政府间财政关系：事权、财权与转移支付」走一遍本章判据 | 697 | [`skill-g8.md`](../departments/06-guanli/16-gonggong-guanli-xue/chapters/08-g8/outputs/skill-g8.md) |
-| prompt | 学科地图画的是能力坐标，不是知识目录 · 提示词 | — | 939 | [`prompt-08-g8.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/prompt-08-g8.md) |
-| skill | 学科地图画的是能力坐标，不是知识目录 | 学科地图画的是能力坐标，不是知识目录——按「坐标：四个位面 × 三级能力 → 把「学会」写成动作：每章一个可复算物 → 时间预算：40 小时怎么分，读只占三成 → 四种失败模式，与各自的纠法」走一遍本章判据 | 823 | [`skill-g8.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/skill-g8.md) |
+| prompt | 学科地图画的是能力坐标，不是知识目录 · 提示词 | — | 919 | [`prompt-08-g8.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/prompt-08-g8.md) |
+| skill | 学科地图画的是能力坐标，不是知识目录 | 学科地图画的是能力坐标，不是知识目录——按「坐标：四个位面 × 三级能力 → 把「学会」写成动作：每章一个可复算物 → 时间预算：40 小时怎么分，读只占三成 → 四种失败模式，与各自的纠法」走一遍本章判据 | 803 | [`skill-g8.md`](../departments/07-zhineng/01-yixue-rengong-zhineng-daolun/chapters/08-g8/outputs/skill-g8.md) |
 
 ### 中医软件架构学
 
@@ -15733,8 +15733,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 架构不是一张图，是一条能被人接手的依赖方向 · 提示词 | — | 1041 | [`prompt-01-x1.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/01-x1/outputs/prompt-01-x1.md) |
-| skill | 架构不是一张图，是一条能被人接手的依赖方向 | 架构不是一张图，是一条能被人接手的依赖方向——按「分层的目的不是分块，是限制依赖方向 → 边界要能被执行，否则它只是文档里的一句话 → 层不是越多越好，每多一层要付一次跨层成本 → 中医业务落在哪一层：它必须在业务层里有位置」走一遍本章判据 | 923 | [`skill-x1.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/01-x1/outputs/skill-x1.md) |
+| prompt | 架构不是一张图，是一条能被人接手的依赖方向 · 提示词 | — | 1073 | [`prompt-01-x1.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/01-x1/outputs/prompt-01-x1.md) |
+| skill | 架构不是一张图，是一条能被人接手的依赖方向 | 架构不是一张图，是一条能被人接手的依赖方向——按「分层的目的不是分块，是限制依赖方向 → 边界要能被执行，否则它只是文档里的一句话 → 层不是越多越好，每多一层要付一次跨层成本 → 中医业务落在哪一层：它必须在业务层里有位置」走一遍本章判据 | 955 | [`skill-x1.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/01-x1/outputs/skill-x1.md) |
 
 #### 第 2 章 · 接口不是函数签名，是一份能单独验收的文档
 
@@ -15742,8 +15742,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 接口不是函数签名，是一份能单独验收的文档 · 提示词 | — | 980 | [`prompt-02-x2.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/02-x2/outputs/prompt-02-x2.md) |
-| skill | 接口不是函数签名，是一份能单独验收的文档 | 接口不是函数签名，是一份能单独验收的文档——按「契约的四个必备条款 → 文档契约与事件契约是两种东西 → 版本兼容的三条硬规则 → 错误与幂等：接口最容易糊过去的一段」走一遍本章判据 | 863 | [`skill-x2.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/02-x2/outputs/skill-x2.md) |
+| prompt | 接口不是函数签名，是一份能单独验收的文档 · 提示词 | — | 1031 | [`prompt-02-x2.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/02-x2/outputs/prompt-02-x2.md) |
+| skill | 接口不是函数签名，是一份能单独验收的文档 | 接口不是函数签名，是一份能单独验收的文档——按「契约的四个必备条款 → 文档契约与事件契约是两种东西 → 版本兼容的三条硬规则 → 错误与幂等：接口最容易糊过去的一段」走一遍本章判据 | 914 | [`skill-x2.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/02-x2/outputs/skill-x2.md) |
 
 #### 第 3 章 · 模块按变化频率切，不按组织架构切
 
@@ -15751,8 +15751,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 模块按变化频率切，不按组织架构切 · 提示词 | — | 862 | [`prompt-03-x3.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/03-x3/outputs/prompt-03-x3.md) |
-| skill | 模块按变化频率切，不按组织架构切 | 模块按变化频率切，不按组织架构切——按「三种切法，三种传导范围 → 耦合度是可以数的 → 共享什么，不共享什么 → 报告卡：一个必须唯一的实体」走一遍本章判据 | 749 | [`skill-x3.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/03-x3/outputs/skill-x3.md) |
+| prompt | 模块按变化频率切，不按组织架构切 · 提示词 | — | 908 | [`prompt-03-x3.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/03-x3/outputs/prompt-03-x3.md) |
+| skill | 模块按变化频率切，不按组织架构切 | 模块按变化频率切，不按组织架构切——按「三种切法，三种传导范围 → 耦合度是可以数的 → 共享什么，不共享什么 → 报告卡：一个必须唯一的实体」走一遍本章判据 | 795 | [`skill-x3.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/03-x3/outputs/skill-x3.md) |
 
 #### 第 4 章 · 可扩展性不是预留接口，是把变化关进一个盒子
 
@@ -15760,8 +15760,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 可扩展性不是预留接口，是把变化关进一个盒子 · 提示词 | — | 931 | [`prompt-04-x4.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/04-x4/outputs/prompt-04-x4.md) |
-| skill | 可扩展性不是预留接口，是把变化关进一个盒子 | 可扩展性不是预留接口，是把变化关进一个盒子——按「判据只有一个：改一处，还是改一片 → 三类扩展点，三种机制 → 插件的最小契约 → 热插拔的代价：插件地狱」走一遍本章判据 | 813 | [`skill-x4.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/04-x4/outputs/skill-x4.md) |
+| prompt | 可扩展性不是预留接口，是把变化关进一个盒子 · 提示词 | — | 860 | [`prompt-04-x4.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/04-x4/outputs/prompt-04-x4.md) |
+| skill | 可扩展性不是预留接口，是把变化关进一个盒子 | 可扩展性不是预留接口，是把变化关进一个盒子——按「判据只有一个：改一处，还是改一片 → 三类扩展点，三种机制 → 插件的最小契约 → 热插拔的代价：插件地狱」走一遍本章判据 | 742 | [`skill-x4.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/04-x4/outputs/skill-x4.md) |
 
 #### 第 5 章 · 数据模型的第一版定不了终身，改动方式才定终身
 
@@ -15769,8 +15769,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 数据模型的第一版定不了终身，改动方式才定终身 · 提示词 | — | 902 | [`prompt-05-x5.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/05-x5/outputs/prompt-05-x5.md) |
-| skill | 数据模型的第一版定不了终身，改动方式才定终身 | 数据模型的第一版定不了终身，改动方式才定终身——按「三类变更，三种成本 → 语义版本：同名字段换含义是最贵的一种变更 → 并存期：双写、双读、影子比对 → 历史数据的两种命运」走一遍本章判据 | 783 | [`skill-x5.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/05-x5/outputs/skill-x5.md) |
+| prompt | 数据模型的第一版定不了终身，改动方式才定终身 · 提示词 | — | 908 | [`prompt-05-x5.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/05-x5/outputs/prompt-05-x5.md) |
+| skill | 数据模型的第一版定不了终身，改动方式才定终身 | 数据模型的第一版定不了终身，改动方式才定终身——按「三类变更，三种成本 → 语义版本：同名字段换含义是最贵的一种变更 → 并存期：双写、双读、影子比对 → 历史数据的两种命运」走一遍本章判据 | 789 | [`skill-x5.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/05-x5/outputs/skill-x5.md) |
 
 #### 第 6 章 · 没写下来的决策，等于没做过决策
 
@@ -15787,8 +15787,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 指标算错不会报错，只会安静地错 · 提示词 | — | 919 | [`prompt-07-x7.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/07-x7/outputs/prompt-07-x7.md) |
-| skill | 指标算错不会报错，只会安静地错 | 指标算错不会报错，只会安静地错——按「指标是一个函数，先把它写成三段 → 金标准用例：十条手算样本 → 回归的三层 → 数据快照：测试要有固定的底座」走一遍本章判据 | 807 | [`skill-x7.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/07-x7/outputs/skill-x7.md) |
+| prompt | 指标算错不会报错，只会安静地错 · 提示词 | — | 897 | [`prompt-07-x7.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/07-x7/outputs/prompt-07-x7.md) |
+| skill | 指标算错不会报错，只会安静地错 | 指标算错不会报错，只会安静地错——按「指标是一个函数，先把它写成三段 → 金标准用例：十条手算样本 → 回归的三层 → 数据快照：测试要有固定的底座」走一遍本章判据 | 785 | [`skill-x7.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/07-x7/outputs/skill-x7.md) |
 
 #### 第 8 章 · 上线不是部署的终点，回滚能力才是
 
@@ -15796,8 +15796,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 上线不是部署的终点，回滚能力才是 · 提示词 | — | 906 | [`prompt-08-x8.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/08-x8/outputs/prompt-08-x8.md) |
-| skill | 上线不是部署的终点，回滚能力才是 | 上线不是部署的终点，回滚能力才是——按「可部署性必须在架构里留位置 → 三种迁移策略，三种失败代价 → 割接检查单 → 回滚不是把脚本反过来执行」走一遍本章判据 | 793 | [`skill-x8.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/08-x8/outputs/skill-x8.md) |
+| prompt | 上线不是部署的终点，回滚能力才是 · 提示词 | — | 900 | [`prompt-08-x8.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/08-x8/outputs/prompt-08-x8.md) |
+| skill | 上线不是部署的终点，回滚能力才是 | 上线不是部署的终点，回滚能力才是——按「可部署性必须在架构里留位置 → 三种迁移策略，三种失败代价 → 割接检查单 → 回滚不是把脚本反过来执行」走一遍本章判据 | 787 | [`skill-x8.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/08-x8/outputs/skill-x8.md) |
 
 #### 第 9 章 · 证候不是一个标签，是一次可以拆开的判断
 
@@ -15805,8 +15805,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 证候不是一个标签，是一次可以拆开的判断 · 提示词 | — | 983 | [`prompt-09-x9.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/09-x9/outputs/prompt-09-x9.md) |
-| skill | 证候不是一个标签，是一次可以拆开的判断 | 证候不是一个标签，是一次可以拆开的判断——按「证候：证素加组合，比证型枚举省得多 → 方剂：方名码与组成码必须分开 → 诊疗路径：是一棵决策树，不是一条直线 → 把三者连起来：一张关系图」走一遍本章判据 | 867 | [`skill-x9.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/09-x9/outputs/skill-x9.md) |
+| prompt | 证候不是一个标签，是一次可以拆开的判断 · 提示词 | — | 953 | [`prompt-09-x9.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/09-x9/outputs/prompt-09-x9.md) |
+| skill | 证候不是一个标签，是一次可以拆开的判断 | 证候不是一个标签，是一次可以拆开的判断——按「证候：证素加组合，比证型枚举省得多 → 方剂：方名码与组成码必须分开 → 诊疗路径：是一棵决策树，不是一条直线 → 把三者连起来：一张关系图」走一遍本章判据 | 837 | [`skill-x9.md`](../departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/chapters/09-x9/outputs/skill-x9.md) |
 
 #### 第 10 章 · 新能力不是替换旧系统，是先绕过它再说
 
@@ -15827,8 +15827,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「指下难明」不是修辞：仪器要解决的是留证，不是替代手指 · 提示词 | — | 776 | [`prompt-01-q1.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/01-q1/outputs/prompt-01-q1.md) |
-| skill | 「指下难明」不是修辞：仪器要解决的是留证，不是替代手指 | 「指下难明」不是修辞：仪器要解决的是留证，不是替代手指——按「仪器先替代的是「没留下证据」 → 可感测的四元：光、电、力、运动 → 六类器械与三级形态：连续性比精度更值钱 → 这一层的位置：所有算法的原料都从这里出」走一遍本章判据 | 656 | [`skill-q1.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/01-q1/outputs/skill-q1.md) |
+| prompt | 「指下难明」不是修辞：仪器要解决的是留证，不是替代手指 · 提示词 | — | 830 | [`prompt-01-q1.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/01-q1/outputs/prompt-01-q1.md) |
+| skill | 「指下难明」不是修辞：仪器要解决的是留证，不是替代手指 | 「指下难明」不是修辞：仪器要解决的是留证，不是替代手指——按「仪器先替代的是「没留下证据」 → 可感测的四元：光、电、力、运动 → 六类器械与三级形态：连续性比精度更值钱 → 这一层的位置：所有算法的原料都从这里出」走一遍本章判据 | 706 | [`skill-q1.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/01-q1/outputs/skill-q1.md) |
 
 #### 第 2 章 · 结论的上限由信号质量封顶：一次两百倍的压缩，误差不会自己报告
 
@@ -15836,8 +15836,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 结论的上限由信号质量封顶：一次两百倍的压缩，误差不会自己报告 · 提示词 | — | 749 | [`prompt-02-q2.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/02-q2/outputs/prompt-02-q2.md) |
-| skill | 结论的上限由信号质量封顶：一次两百倍的压缩，误差不会自己报告 | 结论的上限由信号质量封顶：一次两百倍的压缩，误差不会自己报告——按「六条通道，各自的采样下限 → 预处理：滤波器也会造假 → 质控分三层，缺一层就断链 → Holter：一条 RR 序列能回答什么，不能回答什么」走一遍本章判据 | 626 | [`skill-q2.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/02-q2/outputs/skill-q2.md) |
+| prompt | 结论的上限由信号质量封顶：一次两百倍的压缩，误差不会自己报告 · 提示词 | — | 770 | [`prompt-02-q2.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/02-q2/outputs/prompt-02-q2.md) |
+| skill | 结论的上限由信号质量封顶：一次两百倍的压缩，误差不会自己报告 | 结论的上限由信号质量封顶：一次两百倍的压缩，误差不会自己报告——按「六条通道，各自的采样下限 → 预处理：滤波器也会造假 → 质控分三层，缺一层就断链 → Holter：一条 RR 序列能回答什么，不能回答什么」走一遍本章判据 | 643 | [`skill-q2.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/02-q2/outputs/skill-q2.md) |
 
 #### 第 3 章 · 十问筛成六快：一次由「可测性」主导的裁剪
 
@@ -15845,8 +15845,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 十问筛成六快：一次由「可测性」主导的裁剪 · 提示词 | — | 823 | [`prompt-03-q3.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/03-q3/outputs/prompt-03-q3.md) |
-| skill | 十问筛成六快：一次由「可测性」主导的裁剪 | 十问筛成六快：一次由「可测性」主导的裁剪——按「六快是从可穿戴反推出来的，不是从十问剪出来的 → 六快 × 四元：一半的格子要靠人填 → 评分口径：三条不能破的规矩 → 从分数到证候：这条链上设备只走到第二步」走一遍本章判据 | 710 | [`skill-q3.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/03-q3/outputs/skill-q3.md) |
+| prompt | 十问筛成六快：一次由「可测性」主导的裁剪 · 提示词 | — | 796 | [`prompt-03-q3.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/03-q3/outputs/prompt-03-q3.md) |
+| skill | 十问筛成六快：一次由「可测性」主导的裁剪 | 十问筛成六快：一次由「可测性」主导的裁剪——按「六快是从可穿戴反推出来的，不是从十问剪出来的 → 六快 × 四元：一半的格子要靠人填 → 评分口径：三条不能破的规矩 → 从分数到证候：这条链上设备只走到第二步」走一遍本章判据 | 679 | [`skill-q3.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/03-q3/outputs/skill-q3.md) |
 
 #### 第 4 章 · 「诊法常以平旦」：条件不写进元数据，这次采集就等于没做
 
@@ -15854,8 +15854,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「诊法常以平旦」：条件不写进元数据，这次采集就等于没做 · 提示词 | — | 757 | [`prompt-04-q4.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/04-q4/outputs/prompt-04-q4.md) |
-| skill | 「诊法常以平旦」：条件不写进元数据，这次采集就等于没做 | 「诊法常以平旦」：条件不写进元数据，这次采集就等于没做——按「把一句话拆成八类可执行约束 → 四条采集链，各自的设备形态与规范要点 → 标准化三层，越往下越难 → 慢性疼痛为什么是第一个落点」走一遍本章判据 | 637 | [`skill-q4.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/04-q4/outputs/skill-q4.md) |
+| prompt | 「诊法常以平旦」：条件不写进元数据，这次采集就等于没做 · 提示词 | — | 778 | [`prompt-04-q4.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/04-q4/outputs/prompt-04-q4.md) |
+| skill | 「诊法常以平旦」：条件不写进元数据，这次采集就等于没做 | 「诊法常以平旦」：条件不写进元数据，这次采集就等于没做——按「把一句话拆成八类可执行约束 → 四条采集链，各自的设备形态与规范要点 → 标准化三层，越往下越难 → 慢性疼痛为什么是第一个落点」走一遍本章判据 | 654 | [`skill-q4.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/04-q4/outputs/skill-q4.md) |
 
 #### 第 5 章 · 从样机到器械：四道门，以及一道不该打开的门
 
@@ -15863,8 +15863,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 从样机到器械：四道门，以及一道不该打开的门 · 提示词 | — | 739 | [`prompt-05-q5.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/05-q5/outputs/prompt-05-q5.md) |
-| skill | 从样机到器械：四道门，以及一道不该打开的门 | 从样机到器械：四道门，以及一道不该打开的门——按「五类技术，先分清它们在哪一层 → 一套能开出课的实训配置 → 设备怎么进诊室：三种集成形态 → 四道门：从样机到器械」走一遍本章判据 | 625 | [`skill-q5.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/05-q5/outputs/skill-q5.md) |
+| prompt | 从样机到器械：四道门，以及一道不该打开的门 · 提示词 | — | 760 | [`prompt-05-q5.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/05-q5/outputs/prompt-05-q5.md) |
+| skill | 从样机到器械：四道门，以及一道不该打开的门 | 从样机到器械：四道门，以及一道不该打开的门——按「五类技术，先分清它们在哪一层 → 一套能开出课的实训配置 → 设备怎么进诊室：三种集成形态 → 四道门：从样机到器械」走一遍本章判据 | 642 | [`skill-q5.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/05-q5/outputs/skill-q5.md) |
 
 #### 第 6 章 · 瓶颈不在传感器上：从「能测」到「能负责」
 
@@ -15872,8 +15872,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 瓶颈不在传感器上：从「能测」到「能负责」 · 提示词 | — | 671 | [`prompt-06-q6.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/06-q6/outputs/prompt-06-q6.md) |
-| skill | 瓶颈不在传感器上：从「能测」到「能负责」 | 瓶颈不在传感器上：从「能测」到「能负责」——按「三层布局，各管一段 → 六条趋势，一个共同分母 → 三组挑战，每组给一条判据 → 四个实验，都能用手边的东西做完」走一遍本章判据 | 558 | [`skill-q6.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/06-q6/outputs/skill-q6.md) |
+| prompt | 瓶颈不在传感器上：从「能测」到「能负责」 · 提示词 | — | 692 | [`prompt-06-q6.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/06-q6/outputs/prompt-06-q6.md) |
+| skill | 瓶颈不在传感器上：从「能测」到「能负责」 | 瓶颈不在传感器上：从「能测」到「能负责」——按「三层布局，各管一段 → 六条趋势，一个共同分母 → 三组挑战，每组给一条判据 → 四个实验，都能用手边的东西做完」走一遍本章判据 | 575 | [`skill-q6.md`](../departments/07-zhineng/03-zhongyi-zhineng-shebei/chapters/06-q6/outputs/skill-q6.md) |
 
 ### 中医自然语言处理
 
@@ -15885,8 +15885,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中医语料不是一种文本，是四种文本挤在同一列 · 提示词 | — | 1016 | [`prompt-01-nlp1.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/01-nlp1/outputs/prompt-01-nlp1.md) |
-| skill | 中医语料不是一种文本，是四种文本挤在同一列 | 中医语料不是一种文本，是四种文本挤在同一列——按「四种文体，四个说话人 → 噪声分三级，代价差两个数量级 → 一条语料记录该写什么 → 底本的构成，以及它决定了什么」走一遍本章判据 | 899 | [`skill-nlp1.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/01-nlp1/outputs/skill-nlp1.md) |
+| prompt | 中医语料不是一种文本，是四种文本挤在同一列 · 提示词 | — | 1024 | [`prompt-01-nlp1.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/01-nlp1/outputs/prompt-01-nlp1.md) |
+| skill | 中医语料不是一种文本，是四种文本挤在同一列 | 中医语料不是一种文本，是四种文本挤在同一列——按「四种文体，四个说话人 → 噪声分三级，代价差两个数量级 → 一条语料记录该写什么 → 底本的构成，以及它决定了什么」走一遍本章判据 | 907 | [`skill-nlp1.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/01-nlp1/outputs/skill-nlp1.md) |
 
 #### 第 2 章 · 分词切错的不是词，是概念边界
 
@@ -15894,8 +15894,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分词切错的不是词，是概念边界 · 提示词 | — | 879 | [`prompt-02-nlp2.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/02-nlp2/outputs/prompt-02-nlp2.md) |
-| skill | 分词切错的不是词，是概念边界 | 分词切错的不是词，是概念边界——按「古汉语里没有「词」这个单位 → 句读：标点不是数据，是判断 → 异体、通假与避讳：归一到今字，但保留原形 → 三种切法，三种后果」走一遍本章判据 | 769 | [`skill-nlp2.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/02-nlp2/outputs/skill-nlp2.md) |
+| prompt | 分词切错的不是词，是概念边界 · 提示词 | — | 855 | [`prompt-02-nlp2.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/02-nlp2/outputs/prompt-02-nlp2.md) |
+| skill | 分词切错的不是词，是概念边界 | 分词切错的不是词，是概念边界——按「古汉语里没有「词」这个单位 → 句读：标点不是数据，是判断 → 异体、通假与避讳：归一到今字，但保留原形 → 三种切法，三种后果」走一遍本章判据 | 745 | [`skill-nlp2.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/02-nlp2/outputs/skill-nlp2.md) |
 
 #### 第 3 章 · n-gram 算得出下一个字，算不出这句话是谁写的
 
@@ -15903,8 +15903,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | n-gram 算得出下一个字，算不出这句话是谁写的 · 提示词 | — | 937 | [`prompt-03-nlp3.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/03-nlp3/outputs/prompt-03-nlp3.md) |
-| skill | n-gram 算得出下一个字，算不出这句话是谁写的 | n-gram 算得出下一个字，算不出这句话是谁写的——按「链式法则：整句概率被拆成一串条件概率 → 稀疏：字符少，组合更少 → 困惑度为什么在混合语体上没有意义 → 状态与序列：HMM 的用处与它的假设错在哪」走一遍本章判据 | 817 | [`skill-nlp3.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/03-nlp3/outputs/skill-nlp3.md) |
+| prompt | n-gram 算得出下一个字，算不出这句话是谁写的 · 提示词 | — | 942 | [`prompt-03-nlp3.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/03-nlp3/outputs/prompt-03-nlp3.md) |
+| skill | n-gram 算得出下一个字，算不出这句话是谁写的 | n-gram 算得出下一个字，算不出这句话是谁写的——按「链式法则：整句概率被拆成一串条件概率 → 稀疏：字符少，组合更少 → 困惑度为什么在混合语体上没有意义 → 状态与序列：HMM 的用处与它的假设错在哪」走一遍本章判据 | 822 | [`skill-nlp3.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/03-nlp3/outputs/skill-nlp3.md) |
 
 #### 第 4 章 · 词袋分得开科室，分不开证型
 
@@ -15912,8 +15912,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 词袋分得开科室，分不开证型 · 提示词 | — | 914 | [`prompt-04-nlp4.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/04-nlp4/outputs/prompt-04-nlp4.md) |
-| skill | 词袋分得开科室，分不开证型 | 词袋分得开科室，分不开证型——按「四个分类任务，四种标注成本 → 词袋与字符 n-gram：为什么短文本上线性模型还很强 → 类别不平衡与准确率陷阱 → 可解释性：权重表能不能给医生看」走一遍本章判据 | 805 | [`skill-nlp4.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/04-nlp4/outputs/skill-nlp4.md) |
+| prompt | 词袋分得开科室，分不开证型 · 提示词 | — | 917 | [`prompt-04-nlp4.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/04-nlp4/outputs/prompt-04-nlp4.md) |
+| skill | 词袋分得开科室，分不开证型 | 词袋分得开科室，分不开证型——按「四个分类任务，四种标注成本 → 词袋与字符 n-gram：为什么短文本上线性模型还很强 → 类别不平衡与准确率陷阱 → 可解释性：权重表能不能给医生看」走一遍本章判据 | 808 | [`skill-nlp4.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/04-nlp4/outputs/skill-nlp4.md) |
 
 #### 第 5 章 · 标注不是把词圈出来，是把边界争议写下来
 
@@ -15930,8 +15930,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 检索的失败不在召回率，在找回来的那条没有出处 · 提示词 | — | 899 | [`prompt-06-nlp6.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/06-nlp6/outputs/prompt-06-nlp6.md) |
-| skill | 检索的失败不在召回率，在找回来的那条没有出处 | 检索的失败不在召回率，在找回来的那条没有出处——按「三种检索，三种失效方式 → 索引单位：字、bigram 还是词 → 多路融合：为什么用排名而不用分数 → 排序之上：出处回链」走一遍本章判据 | 781 | [`skill-nlp6.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/06-nlp6/outputs/skill-nlp6.md) |
+| prompt | 检索的失败不在召回率，在找回来的那条没有出处 · 提示词 | — | 859 | [`prompt-06-nlp6.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/06-nlp6/outputs/prompt-06-nlp6.md) |
+| skill | 检索的失败不在召回率，在找回来的那条没有出处 | 检索的失败不在召回率，在找回来的那条没有出处——按「三种检索，三种失效方式 → 索引单位：字、bigram 还是词 → 多路融合：为什么用排名而不用分数 → 排序之上：出处回链」走一遍本章判据 | 741 | [`skill-nlp6.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/06-nlp6/outputs/skill-nlp6.md) |
 
 #### 第 7 章 · 抽到「麻黄」，不等于抽到「麻黄汤去麻黄」
 
@@ -15939,8 +15939,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 抽到「麻黄」，不等于抽到「麻黄汤去麻黄」 · 提示词 | — | 907 | [`prompt-07-nlp7.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/07-nlp7/outputs/prompt-07-nlp7.md) |
-| skill | 抽到「麻黄」，不等于抽到「麻黄汤去麻黄」 | 抽到「麻黄」，不等于抽到「麻黄汤去麻黄」——按「六类实体，六种麻烦 → 否定、程度、时态：修饰语不是噪声 → 五种关系，以及语气承载的强度 → 剂量与炮制：结构化到哪一层为止」走一遍本章判据 | 791 | [`skill-nlp7.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/07-nlp7/outputs/skill-nlp7.md) |
+| prompt | 抽到「麻黄」，不等于抽到「麻黄汤去麻黄」 · 提示词 | — | 928 | [`prompt-07-nlp7.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/07-nlp7/outputs/prompt-07-nlp7.md) |
+| skill | 抽到「麻黄」，不等于抽到「麻黄汤去麻黄」 | 抽到「麻黄」，不等于抽到「麻黄汤去麻黄」——按「六类实体，六种麻烦 → 否定、程度、时态：修饰语不是噪声 → 五种关系，以及语气承载的强度 → 剂量与炮制：结构化到哪一层为止」走一遍本章判据 | 812 | [`skill-nlp7.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/07-nlp7/outputs/skill-nlp7.md) |
 
 #### 第 8 章 · 规则不是模型的补丁，是模型的天花板
 
@@ -15957,8 +15957,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | F1 高不等于抽得对，可能只是学会了标注员的习惯 · 提示词 | — | 837 | [`prompt-09-nlp9.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/09-nlp9/outputs/prompt-09-nlp9.md) |
-| skill | F1 高不等于抽得对，可能只是学会了标注员的习惯 | F1 高不等于抽得对，可能只是学会了标注员的习惯——按「三个数，一个分母 → 宏平均与微平均：长尾被吃掉 → 标注一致性：模型上限的经验估计 → 小样本的波动与比较」走一遍本章判据 | 718 | [`skill-nlp9.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/09-nlp9/outputs/skill-nlp9.md) |
+| prompt | F1 高不等于抽得对，可能只是学会了标注员的习惯 · 提示词 | — | 868 | [`prompt-09-nlp9.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/09-nlp9/outputs/prompt-09-nlp9.md) |
+| skill | F1 高不等于抽得对，可能只是学会了标注员的习惯 | F1 高不等于抽得对，可能只是学会了标注员的习惯——按「三个数，一个分母 → 宏平均与微平均：长尾被吃掉 → 标注一致性：模型上限的经验估计 → 小样本的波动与比较」走一遍本章判据 | 749 | [`skill-nlp9.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/09-nlp9/outputs/skill-nlp9.md) |
 
 #### 第 10 章 · 抽得出「舌红苔黄」，断不出「此为热证」
 
@@ -15966,8 +15966,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 抽得出「舌红苔黄」，断不出「此为热证」 · 提示词 | — | 855 | [`prompt-10-nlp10.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/10-nlp10/outputs/prompt-10-nlp10.md) |
-| skill | 抽得出「舌红苔黄」，断不出「此为热证」 | 抽得出「舌红苔黄」，断不出「此为热证」——按「一条不能越的线：抽取与推断 → 证据链的五个环节 → 四类不该自动化的动作 → 失败模式与降级」走一遍本章判据 | 740 | [`skill-nlp10.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/10-nlp10/outputs/skill-nlp10.md) |
+| prompt | 抽得出「舌红苔黄」，断不出「此为热证」 · 提示词 | — | 848 | [`prompt-10-nlp10.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/10-nlp10/outputs/prompt-10-nlp10.md) |
+| skill | 抽得出「舌红苔黄」，断不出「此为热证」 | 抽得出「舌红苔黄」，断不出「此为热证」——按「一条不能越的线：抽取与推断 → 证据链的五个环节 → 四类不该自动化的动作 → 失败模式与降级」走一遍本章判据 | 733 | [`skill-nlp10.md`](../departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/chapters/10-nlp10/outputs/skill-nlp10.md) |
 
 ### 中医知识树
 
@@ -15981,8 +15981,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 健康管理卖的不是道理，是一个能被复评的闭环 · 提示词 | — | 994 | [`prompt-01-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/prompt-01-j1.md) |
 | skill | 健康管理卖的不是道理，是一个能被复评的闭环 | 健康管理卖的不是道理，是一个能被复评的闭环——按「先把四条边界划清 → 闭环的五个环节，各有各的判据 → 为什么「讲道理」不构成服务 → 谁付费，决定服务长什么样」走一遍本章判据 | 877 | [`skill-j1.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/01-j1/outputs/skill-j1.md) |
-| prompt | 三元组答得出「谁和谁有关」，答不出「先学谁」 · 提示词 | — | 1071 | [`prompt-01-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/prompt-01-j1.md) |
-| skill | 三元组答得出「谁和谁有关」，答不出「先学谁」 | 三元组答得出「谁和谁有关」，答不出「先学谁」——按「三元组能答什么，答不了什么 → 两层结构：层次管从属，关系管推理 → 树图一体：叶是唯一的接口 → 五级编码与四级目录：两套坐标，各管一段」走一遍本章判据 | 954 | [`skill-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/skill-j1.md) |
+| prompt | 三元组答得出「谁和谁有关」，答不出「先学谁」 · 提示词 | — | 971 | [`prompt-01-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/prompt-01-j1.md) |
+| skill | 三元组答得出「谁和谁有关」，答不出「先学谁」 | 三元组答得出「谁和谁有关」，答不出「先学谁」——按「三元组能答什么，答不了什么 → 两层结构：层次管从属，关系管推理 → 树图一体：叶是唯一的接口 → 五级编码与四级目录：两套坐标，各管一段」走一遍本章判据 | 850 | [`skill-j1.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/01-j1/outputs/skill-j1.md) |
 
 #### 第 2 章 · 理论不能生成分层，就只是修辞
 
@@ -15992,8 +15992,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 理论不能生成分层，就只是修辞 · 提示词 | — | 955 | [`prompt-02-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/prompt-02-j2.md) |
 | skill | 理论不能生成分层，就只是修辞 | 理论不能生成分层，就只是修辞——按「阴阳五行是索引，不是本体 → 脏腑经络：把症状清单压成系统清单 → 体质学说为什么能当抓手 → 形神共养：把「神」变成可观察项」走一遍本章判据 | 845 | [`skill-j2.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/02-j2/outputs/skill-j2.md) |
-| prompt | 本体的最底层不该是「学科」，而该是「共祖」 · 提示词 | — | 973 | [`prompt-02-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/prompt-02-j2.md) |
-| skill | 本体的最底层不该是「学科」，而该是「共祖」 | 本体的最底层不该是「学科」，而该是「共祖」——按「七步法在中医里怎么落地 → 须层：判据是「不能从任何单一教材导出」 → 根层：四条公理，与两类「非从属」的边 → 干与枝：两个 120 的巧合，和 68 的差额」走一遍本章判据 | 857 | [`skill-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/skill-j2.md) |
+| prompt | 本体的最底层不该是「学科」，而该是「共祖」 · 提示词 | — | 1005 | [`prompt-02-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/prompt-02-j2.md) |
+| skill | 本体的最底层不该是「学科」，而该是「共祖」 | 本体的最底层不该是「学科」，而该是「共祖」——按「七步法在中医里怎么落地 → 须层：判据是「不能从任何单一教材导出」 → 根层：四条公理，与两类「非从属」的边 → 干与枝：两个 120 的巧合，和 68 的差额」走一遍本章判据 | 885 | [`skill-j2.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/02-j2/outputs/skill-j2.md) |
 
 #### 第 3 章 · 辨识能不能用，取决于两个人会不会得出同一个结论
 
@@ -16003,8 +16003,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 辨识能不能用，取决于两个人会不会得出同一个结论 · 提示词 | — | 909 | [`prompt-03-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/prompt-03-j3.md) |
 | skill | 辨识能不能用，取决于两个人会不会得出同一个结论 | 辨识能不能用，取决于两个人会不会得出同一个结论——按「采集首先是条件控制 → 把观察变成字段 → 体质辨识的天花板 → 从状态到风险：分层要两个轴」走一遍本章判据 | 790 | [`skill-j3.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/03-j3/outputs/skill-j3.md) |
-| prompt | 六类边撑起半张中医图，但两套坐标系不能合并 · 提示词 | — | 1024 | [`prompt-03-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/prompt-03-j3.md) |
-| skill | 六类边撑起半张中医图，但两套坐标系不能合并 | 六类边撑起半张中医图，但两套坐标系不能合并——按「五行：不是十个箭头，是一张带符号的有向图 → 经脉与六经：一个环、六对表里，和一条不能合并的平行线 → 病证单元：三条边完成双向锚定 → 证据等级与双通道编码：把「有多可信」写进边里」走一遍本章判据 | 908 | [`skill-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/skill-j3.md) |
+| prompt | 六类边撑起半张中医图，但两套坐标系不能合并 · 提示词 | — | 1078 | [`prompt-03-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/prompt-03-j3.md) |
+| skill | 六类边撑起半张中医图，但两套坐标系不能合并 | 六类边撑起半张中医图，但两套坐标系不能合并——按「五行：不是十个箭头，是一张带符号的有向图 → 经脉与六经：一个环、六对表里，和一条不能合并的平行线 → 病证单元：三条边完成双向锚定 → 证据等级与双通道编码：把「有多可信」写进边里」走一遍本章判据 | 958 | [`skill-j3.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/03-j3/outputs/skill-j3.md) |
 
 #### 第 4 章 · 档案的价值不在记得多，在换个人也能接着用
 
@@ -16014,8 +16014,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 档案的价值不在记得多，在换个人也能接着用 · 提示词 | — | 1055 | [`prompt-04-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/prompt-04-j4.md) |
 | skill | 档案的价值不在记得多，在换个人也能接着用 | 档案的价值不在记得多，在换个人也能接着用——按「三个测试，决定一份档案合不合格 → 最小数据集：先定「必须有」，再谈「可以多」 → 结构化：中医信息最难的一段 → 生命周期：档案与病历的分水岭」走一遍本章判据 | 939 | [`skill-j4.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/04-j4/outputs/skill-j4.md) |
-| prompt | 一棵树值不值钱，取决于它能不能被重跑出来 · 提示词 | — | 993 | [`prompt-04-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/prompt-04-j4.md) |
-| skill | 一棵树值不值钱，取决于它能不能被重跑出来 | 一棵树值不值钱，取决于它能不能被重跑出来——按「单一构建点：生成物不许手改 → 四类源、四种排版：容错解析是主战场 → Schema：把约定写成可校验的东西 → 双向绑定：树给结构，向量给语义」走一遍本章判据 | 878 | [`skill-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/skill-j4.md) |
+| prompt | 一棵树值不值钱，取决于它能不能被重跑出来 · 提示词 | — | 1015 | [`prompt-04-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/prompt-04-j4.md) |
+| skill | 一棵树值不值钱，取决于它能不能被重跑出来 | 一棵树值不值钱，取决于它能不能被重跑出来——按「单一构建点：生成物不许手改 → 四类源、四种排版：容错解析是主战场 → Schema：把约定写成可校验的东西 → 双向绑定：树给结构，向量给语义」走一遍本章判据 | 896 | [`skill-j4.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/04-j4/outputs/skill-j4.md) |
 
 #### 第 5 章 · 干预方案不是最优解，是这个人做得到的那一版
 
@@ -16025,8 +16025,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 干预方案不是最优解，是这个人做得到的那一版 · 提示词 | — | 1037 | [`prompt-05-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/prompt-05-j5.md) |
 | skill | 干预方案不是最优解，是这个人做得到的那一版 | 干预方案不是最优解，是这个人做得到的那一版——按「三因制宜是三条约束，不是三句口号 → 分层与强度：先决定投多少，再决定做什么 → 方案要素：五件东西，缺一件就会烂尾 → 依从性：换掉，而不是加上」走一遍本章判据 | 920 | [`skill-j5.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/05-j5/outputs/skill-j5.md) |
-| prompt | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 · 提示词 | — | 1032 | [`prompt-05-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/prompt-05-j5.md) |
-| skill | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个——按「标准化要解决的是三件事，不是一件 → 等价类：一个类绑定一个语义点 → 四种「不同写法」，不能一律等同 → 双层映射：国际一套，国内一套」走一遍本章判据 | 906 | [`skill-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/skill-j5.md) |
+| prompt | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 · 提示词 | — | 1018 | [`prompt-05-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/prompt-05-j5.md) |
+| skill | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个 | 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个——按「标准化要解决的是三件事，不是一件 → 等价类：一个类绑定一个语义点 → 四种「不同写法」，不能一律等同 → 双层映射：国际一套，国内一套」走一遍本章判据 | 888 | [`skill-j5.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/05-j5/outputs/skill-j5.md) |
 
 #### 第 6 章 · 食养不看你懂多少，看这套吃法能不能吃满一年
 
@@ -16036,8 +16036,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 食养不看你懂多少，看这套吃法能不能吃满一年 · 提示词 | — | 1039 | [`prompt-06-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/prompt-06-j6.md) |
 | skill | 食养不看你懂多少，看这套吃法能不能吃满一年 | 食养不看你懂多少，看这套吃法能不能吃满一年——按「性味是分类工具，不是疗效承诺 → 结构先于单品 → 把「宜忌」翻译成替换动作 → 药食同源的边界：三档，别混」走一遍本章判据 | 922 | [`skill-j6.md`](../departments/06-guanli/24-zhongyi-jiankang-guanli/chapters/06-j6/outputs/skill-j6.md) |
-| prompt | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 · 提示词 | — | 934 | [`prompt-06-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/prompt-06-j6.md) |
-| skill | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算——按「三层表示，与它落到的最小单元 → 向量：从字符 n-gram 起步 → 存在哪：三种存储，各管一段 → 检索怎么评：四个指标，两种口径」走一遍本章判据 | 815 | [`skill-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/skill-j6.md) |
+| prompt | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 · 提示词 | — | 872 | [`prompt-06-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/prompt-06-j6.md) |
+| skill | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 | 「恶寒重、发热轻、无汗」有几种存法，只有一种能算——按「三层表示，与它落到的最小单元 → 向量：从字符 n-gram 起步 → 存在哪：三种存储，各管一段 → 检索怎么评：四个指标，两种口径」走一遍本章判据 | 749 | [`skill-j6.md`](../departments/07-zhineng/05-zhongyi-zhishi-tupu/chapters/06-j6/outputs/skill-j6.md) |
 
 ### 中医智能辨证系统
 
@@ -16049,8 +16049,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 辨证算不出来，多半是「证」先没写清楚 · 提示词 | — | 957 | [`prompt-01-xingshihua-guize.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/01-xingshihua-guize/outputs/prompt-01-xingshihua-guize.md) |
-| skill | 辨证算不出来，多半是「证」先没写清楚 | 辨证算不出来，多半是「证」先没写清楚——按「病、证、症不是同一种东西 → 判据有四种句法，不能压成一种 → 四诊变向量，有四处固定丢失 → 从规则到概率：不是升级，是换了一种错法」走一遍本章判据 | 855 | [`skill-xingshihua-guize.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/01-xingshihua-guize/outputs/skill-xingshihua-guize.md) |
+| prompt | 辨证算不出来，多半是「证」先没写清楚 · 提示词 | — | 982 | [`prompt-01-xingshihua-guize.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/01-xingshihua-guize/outputs/prompt-01-xingshihua-guize.md) |
+| skill | 辨证算不出来，多半是「证」先没写清楚 | 辨证算不出来，多半是「证」先没写清楚——按「病、证、症不是同一种东西 → 判据有四种句法，不能压成一种 → 四诊变向量，有四处固定丢失 → 从规则到概率：不是升级，是换了一种错法」走一遍本章判据 | 880 | [`skill-xingshihua-guize.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/01-xingshihua-guize/outputs/skill-xingshihua-guize.md) |
 
 #### 第 2 章 · 采集界面决定了证候能算到多细
 
@@ -16058,8 +16058,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 采集界面决定了证候能算到多细 · 提示词 | — | 936 | [`prompt-02-caiji-xindu.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/02-caiji-xindu/outputs/prompt-02-caiji-xindu.md) |
-| skill | 采集界面决定了证候能算到多细 | 采集界面决定了证候能算到多细——按「问诊是排查，不是检索 → 四值字段：阳性、阴性、未问、不适用 → 界面即量表：锚点、顺序、观察者 → 信度：先测可靠，再谈有效」走一遍本章判据 | 833 | [`skill-caiji-xindu.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/02-caiji-xindu/outputs/skill-caiji-xindu.md) |
+| prompt | 采集界面决定了证候能算到多细 · 提示词 | — | 916 | [`prompt-02-caiji-xindu.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/02-caiji-xindu/outputs/prompt-02-caiji-xindu.md) |
+| skill | 采集界面决定了证候能算到多细 | 采集界面决定了证候能算到多细——按「问诊是排查，不是检索 → 四值字段：阳性、阴性、未问、不适用 → 界面即量表：锚点、顺序、观察者 → 信度：先测可靠，再谈有效」走一遍本章判据 | 813 | [`skill-caiji-xindu.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/02-caiji-xindu/outputs/skill-caiji-xindu.md) |
 
 #### 第 3 章 · 规则引擎的天花板，是它写不出的那条例外
 
@@ -16067,8 +16067,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 规则引擎的天花板，是它写不出的那条例外 · 提示词 | — | 941 | [`prompt-03-guize-yinqing.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/03-guize-yinqing/outputs/prompt-03-guize-yinqing.md) |
-| skill | 规则引擎的天花板，是它写不出的那条例外 | 规则引擎的天花板，是它写不出的那条例外——按「产生式系统的三件套，与它的顺序依赖 → 中医规则的四种形态 → 冲突从哪来：三个真实来源 → 覆盖与空洞：最危险的是沉默」走一遍本章判据 | 835 | [`skill-guize-yinqing.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/03-guize-yinqing/outputs/skill-guize-yinqing.md) |
+| prompt | 规则引擎的天花板，是它写不出的那条例外 · 提示词 | — | 1004 | [`prompt-03-guize-yinqing.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/03-guize-yinqing/outputs/prompt-03-guize-yinqing.md) |
+| skill | 规则引擎的天花板，是它写不出的那条例外 | 规则引擎的天花板，是它写不出的那条例外——按「产生式系统的三件套，与它的顺序依赖 → 中医规则的四种形态 → 冲突从哪来：三个真实来源 → 覆盖与空洞：最危险的是沉默」走一遍本章判据 | 898 | [`skill-guize-yinqing.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/03-guize-yinqing/outputs/skill-guize-yinqing.md) |
 
 #### 第 4 章 · 贝叶斯的先验，就是医者没写出来的那部分经验
 
@@ -16076,8 +16076,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 贝叶斯的先验，就是医者没写出来的那部分经验 · 提示词 | — | 1000 | [`prompt-04-beiyesi-tuili.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/04-beiyesi-tuili/outputs/prompt-04-beiyesi-tuili.md) |
-| skill | 贝叶斯的先验，就是医者没写出来的那部分经验 | 贝叶斯的先验，就是医者没写出来的那部分经验——按「为什么是网络，而不是一张大表 → 先验从哪来：三个来源不能混 → 稀疏与平滑：零计数格子的问题 → 三种推理用法，三种失效」走一遍本章判据 | 892 | [`skill-beiyesi-tuili.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/04-beiyesi-tuili/outputs/skill-beiyesi-tuili.md) |
+| prompt | 贝叶斯的先验，就是医者没写出来的那部分经验 · 提示词 | — | 1008 | [`prompt-04-beiyesi-tuili.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/04-beiyesi-tuili/outputs/prompt-04-beiyesi-tuili.md) |
+| skill | 贝叶斯的先验，就是医者没写出来的那部分经验 | 贝叶斯的先验，就是医者没写出来的那部分经验——按「为什么是网络，而不是一张大表 → 先验从哪来：三个来源不能混 → 稀疏与平滑：零计数格子的问题 → 三种推理用法，三种失效」走一遍本章判据 | 900 | [`skill-beiyesi-tuili.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/04-beiyesi-tuili/outputs/skill-beiyesi-tuili.md) |
 
 #### 第 5 章 · 向量能算出「像」，算不出「为什么是证」
 
@@ -16085,8 +16085,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 向量能算出「像」，算不出「为什么是证」 · 提示词 | — | 949 | [`prompt-05-qianru-biaoshi.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/05-qianru-biaoshi/outputs/prompt-05-qianru-biaoshi.md) |
-| skill | 向量能算出「像」，算不出「为什么是证」 | 向量能算出「像」，算不出「为什么是证」——按「三条路线，三种代价 → 语料决定语义，而三种语料各有偏差 → 距离不等于鉴别 → 把结构注入向量」走一遍本章判据 | 844 | [`skill-qianru-biaoshi.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/05-qianru-biaoshi/outputs/skill-qianru-biaoshi.md) |
+| prompt | 向量能算出「像」，算不出「为什么是证」 · 提示词 | — | 954 | [`prompt-05-qianru-biaoshi.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/05-qianru-biaoshi/outputs/prompt-05-qianru-biaoshi.md) |
+| skill | 向量能算出「像」，算不出「为什么是证」 | 向量能算出「像」，算不出「为什么是证」——按「三条路线，三种代价 → 语料决定语义，而三种语料各有偏差 → 距离不等于鉴别 → 把结构注入向量」走一遍本章判据 | 849 | [`skill-qianru-biaoshi.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/05-qianru-biaoshi/outputs/skill-qianru-biaoshi.md) |
 
 #### 第 6 章 · 证候不是一道单选题，但系统必须给出一个答案
 
@@ -16112,8 +16112,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 漏诊与误诊的代价不对称，阈值就不该对称 · 提示词 | — | 914 | [`prompt-08-anquan-daijia.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/08-anquan-daijia/outputs/prompt-08-anquan-daijia.md) |
-| skill | 漏诊与误诊的代价不对称，阈值就不该对称 | 漏诊与误诊的代价不对称，阈值就不该对称——按「把代价写成矩阵 → 三类高危错误 → 灵敏度的取舍与提示疲劳 → 失效模式：系统会在哪里错得最惨」走一遍本章判据 | 808 | [`skill-anquan-daijia.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/08-anquan-daijia/outputs/skill-anquan-daijia.md) |
+| prompt | 漏诊与误诊的代价不对称，阈值就不该对称 · 提示词 | — | 938 | [`prompt-08-anquan-daijia.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/08-anquan-daijia/outputs/prompt-08-anquan-daijia.md) |
+| skill | 漏诊与误诊的代价不对称，阈值就不该对称 | 漏诊与误诊的代价不对称，阈值就不该对称——按「把代价写成矩阵 → 三类高危错误 → 灵敏度的取舍与提示疲劳 → 失效模式：系统会在哪里错得最惨」走一遍本章判据 | 832 | [`skill-anquan-daijia.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/08-anquan-daijia/outputs/skill-anquan-daijia.md) |
 
 #### 第 9 章 · 解释不是附赠的一段话，是可被反驳的证据链
 
@@ -16121,8 +16121,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 解释不是附赠的一段话，是可被反驳的证据链 · 提示词 | — | 849 | [`prompt-09-jieshi-shuchu.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/09-jieshi-shuchu/outputs/prompt-09-jieshi-shuchu.md) |
-| skill | 解释不是附赠的一段话，是可被反驳的证据链 | 解释不是附赠的一段话，是可被反驳的证据链——按「三种解释，不要混着给 → 证据链的结构：来源、时间、强度、关系 → 归因方法的失真 → 反事实：更接近医生的思维」走一遍本章判据 | 742 | [`skill-jieshi-shuchu.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/09-jieshi-shuchu/outputs/skill-jieshi-shuchu.md) |
+| prompt | 解释不是附赠的一段话，是可被反驳的证据链 · 提示词 | — | 887 | [`prompt-09-jieshi-shuchu.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/09-jieshi-shuchu/outputs/prompt-09-jieshi-shuchu.md) |
+| skill | 解释不是附赠的一段话，是可被反驳的证据链 | 解释不是附赠的一段话，是可被反驳的证据链——按「三种解释，不要混着给 → 证据链的结构：来源、时间、强度、关系 → 归因方法的失真 → 反事实：更接近医生的思维」走一遍本章判据 | 780 | [`skill-jieshi-shuchu.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/09-jieshi-shuchu/outputs/skill-jieshi-shuchu.md) |
 
 #### 第 10 章 · 试用不是演示，是事先写好的失败条件
 
@@ -16130,8 +16130,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 试用不是演示，是事先写好的失败条件 · 提示词 | — | 912 | [`prompt-10-shiyong-baogao.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/10-shiyong-baogao/outputs/prompt-10-shiyong-baogao.md) |
-| skill | 试用不是演示，是事先写好的失败条件 | 试用不是演示，是事先写好的失败条件——按「先写假设，再碰数据 → 对照的四种选择与各自的偏倚 → 盲法：这类系统能做到什么程度 → 样本量与「不劣于」的逻辑」走一遍本章判据 | 808 | [`skill-shiyong-baogao.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/10-shiyong-baogao/outputs/skill-shiyong-baogao.md) |
+| prompt | 试用不是演示，是事先写好的失败条件 · 提示词 | — | 908 | [`prompt-10-shiyong-baogao.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/10-shiyong-baogao/outputs/prompt-10-shiyong-baogao.md) |
+| skill | 试用不是演示，是事先写好的失败条件 | 试用不是演示，是事先写好的失败条件——按「先写假设，再碰数据 → 对照的四种选择与各自的偏倚 → 盲法：这类系统能做到什么程度 → 样本量与「不劣于」的逻辑」走一遍本章判据 | 804 | [`skill-shiyong-baogao.md`](../departments/07-zhineng/06-zhongyi-zhineng-bianzheng/chapters/10-shiyong-baogao/outputs/skill-shiyong-baogao.md) |
 
 ### 医学图像处理与舌诊客观化
 
@@ -16143,8 +16143,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 图像从哪来，决定了你能问什么问题 · 提示词 | — | 900 | [`prompt-01-img1.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/01-img1/outputs/prompt-01-img1.md) |
-| skill | 图像从哪来，决定了你能问什么问题 | 图像从哪来，决定了你能问什么问题——按「三类来源，三种脾气 → 任务形式化：三种标签形状 → 同一张舌象，三个任务三种问法 → 图像能回答什么，不能回答什么」走一遍本章判据 | 784 | [`skill-img1.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/01-img1/outputs/skill-img1.md) |
+| prompt | 图像从哪来，决定了你能问什么问题 · 提示词 | — | 954 | [`prompt-01-img1.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/01-img1/outputs/prompt-01-img1.md) |
+| skill | 图像从哪来，决定了你能问什么问题 | 图像从哪来，决定了你能问什么问题——按「三类来源，三种脾气 → 任务形式化：三种标签形状 → 同一张舌象，三个任务三种问法 → 图像能回答什么，不能回答什么」走一遍本章判据 | 838 | [`skill-img1.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/01-img1/outputs/skill-img1.md) |
 
 #### 第 2 章 · 采集没定，模型只是在背光
 
@@ -16152,8 +16152,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 采集没定，模型只是在背光 · 提示词 | — | 874 | [`prompt-02-img2.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/02-img2/outputs/prompt-02-img2.md) |
-| skill | 采集没定，模型只是在背光 | 采集没定，模型只是在背光——按「先承认：颜色是相对的 → 色卡校正与重复性：把光源和人一起管住 → 预处理：哪些是无害的，哪些在抹掉信号 → 增广：先问它是否与标签可交换」走一遍本章判据 | 762 | [`skill-img2.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/02-img2/outputs/skill-img2.md) |
+| prompt | 采集没定，模型只是在背光 · 提示词 | — | 914 | [`prompt-02-img2.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/02-img2/outputs/prompt-02-img2.md) |
+| skill | 采集没定，模型只是在背光 | 采集没定，模型只是在背光——按「先承认：颜色是相对的 → 色卡校正与重复性：把光源和人一起管住 → 预处理：哪些是无害的，哪些在抹掉信号 → 增广：先问它是否与标签可交换」走一遍本章判据 | 802 | [`skill-img2.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/02-img2/outputs/skill-img2.md) |
 
 #### 第 3 章 · 特征不是越多越好，是越稳越好
 
@@ -16161,8 +16161,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 特征不是越多越好，是越稳越好 · 提示词 | — | 937 | [`prompt-03-img3.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/03-img3/outputs/prompt-03-img3.md) |
-| skill | 特征不是越多越好，是越稳越好 | 特征不是越多越好，是越稳越好——按「三类特征，三种稳定性 → 颜色特征：主力，也是最大的坑 → 纹理：LBP 便宜，GLCM 可解释 → 降维、维度与那个最贵的错误」走一遍本章判据 | 823 | [`skill-img3.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/03-img3/outputs/skill-img3.md) |
+| prompt | 特征不是越多越好，是越稳越好 · 提示词 | — | 957 | [`prompt-03-img3.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/03-img3/outputs/prompt-03-img3.md) |
+| skill | 特征不是越多越好，是越稳越好 | 特征不是越多越好，是越稳越好——按「三类特征，三种稳定性 → 颜色特征：主力，也是最大的坑 → 纹理：LBP 便宜，GLCM 可解释 → 降维、维度与那个最贵的错误」走一遍本章判据 | 843 | [`skill-img3.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/03-img3/outputs/skill-img3.md) |
 
 #### 第 4 章 · 卷积不是魔法，是「局部」加「共享」
 
@@ -16170,8 +16170,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 卷积不是魔法，是「局部」加「共享」 · 提示词 | — | 1033 | [`prompt-04-img4.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/04-img4/outputs/prompt-04-img4.md) |
-| skill | 卷积不是魔法，是「局部」加「共享」 | 卷积不是魔法，是「局部」加「共享」——按「卷积的三条假设 → 感受野：一层一层算出来 → 分割：U 形结构与 Dice → 迁移学习：能不能借，借多少」走一遍本章判据 | 916 | [`skill-img4.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/04-img4/outputs/skill-img4.md) |
+| prompt | 卷积不是魔法，是「局部」加「共享」 · 提示词 | — | 983 | [`prompt-04-img4.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/04-img4/outputs/prompt-04-img4.md) |
+| skill | 卷积不是魔法，是「局部」加「共享」 | 卷积不是魔法，是「局部」加「共享」——按「卷积的三条假设 → 感受野：一层一层算出来 → 分割：U 形结构与 Dice → 迁移学习：能不能借，借多少」走一遍本章判据 | 866 | [`skill-img4.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/04-img4/outputs/skill-img4.md) |
 
 #### 第 5 章 · 把临床问题写成分类任务，一半的工作在写之前
 
@@ -16179,8 +16179,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 把临床问题写成分类任务，一半的工作在写之前 · 提示词 | — | 961 | [`prompt-05-img5.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/05-img5/outputs/prompt-05-img5.md) |
-| skill | 把临床问题写成分类任务，一半的工作在写之前 | 把临床问题写成分类任务，一半的工作在写之前——按「形式化：五件事必须写下来 → 样本量：先算置信区间，再谈模型 → 标签噪声：模型的天花板在哪 → 划分：按患者，不按图」走一遍本章判据 | 840 | [`skill-img5.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/05-img5/outputs/skill-img5.md) |
+| prompt | 把临床问题写成分类任务，一半的工作在写之前 · 提示词 | — | 936 | [`prompt-05-img5.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/05-img5/outputs/prompt-05-img5.md) |
+| skill | 把临床问题写成分类任务，一半的工作在写之前 | 把临床问题写成分类任务，一半的工作在写之前——按「形式化：五件事必须写下来 → 样本量：先算置信区间，再谈模型 → 标签噪声：模型的天花板在哪 → 划分：按患者，不按图」走一遍本章判据 | 815 | [`skill-img5.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/05-img5/outputs/skill-img5.md) |
 
 #### 第 6 章 · 不平衡不是数据问题，是决策问题
 
@@ -16188,8 +16188,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 不平衡不是数据问题，是决策问题 · 提示词 | — | 877 | [`prompt-06-img6.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/06-img6/outputs/prompt-06-img6.md) |
-| skill | 不平衡不是数据问题，是决策问题 | 不平衡不是数据问题，是决策问题——按「不平衡从哪来，三种来源要分开 → 指标：四个格子与两条曲线 → 阈值：把打分与决策分开 → 重采样与代价敏感：能做什么，不能做什么」走一遍本章判据 | 762 | [`skill-img6.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/06-img6/outputs/skill-img6.md) |
+| prompt | 不平衡不是数据问题，是决策问题 · 提示词 | — | 932 | [`prompt-06-img6.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/06-img6/outputs/prompt-06-img6.md) |
+| skill | 不平衡不是数据问题，是决策问题 | 不平衡不是数据问题，是决策问题——按「不平衡从哪来，三种来源要分开 → 指标：四个格子与两条曲线 → 阈值：把打分与决策分开 → 重采样与代价敏感：能做什么，不能做什么」走一遍本章判据 | 817 | [`skill-img6.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/06-img6/outputs/skill-img6.md) |
 
 #### 第 7 章 · 集成降的是方差，不是无知
 
@@ -16197,8 +16197,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 集成降的是方差，不是无知 · 提示词 | — | 981 | [`prompt-07-img7.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/07-img7/outputs/prompt-07-img7.md) |
-| skill | 集成降的是方差，不是无知 | 集成降的是方差，不是无知——按「方差分解：集成到底省了什么 → 三种集成，对应三种误差来源 → 域偏移：三种，脾气不同 → 怎么测：三种划分与两种压力测试」走一遍本章判据 | 869 | [`skill-img7.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/07-img7/outputs/skill-img7.md) |
+| prompt | 集成降的是方差，不是无知 · 提示词 | — | 931 | [`prompt-07-img7.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/07-img7/outputs/prompt-07-img7.md) |
+| skill | 集成降的是方差，不是无知 | 集成降的是方差，不是无知——按「方差分解：集成到底省了什么 → 三种集成，对应三种误差来源 → 域偏移：三种，脾气不同 → 怎么测：三种划分与两种压力测试」走一遍本章判据 | 819 | [`skill-img7.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/07-img7/outputs/skill-img7.md) |
 
 #### 第 8 章 · 一致性不是算出来的，是谈出来的
 
@@ -16206,8 +16206,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一致性不是算出来的，是谈出来的 · 提示词 | — | 998 | [`prompt-08-img8.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/08-img8/outputs/prompt-08-img8.md) |
-| skill | 一致性不是算出来的，是谈出来的 | 一致性不是算出来的，是谈出来的——按「规范要写到「两个人会做同样决定」 → 一致性的三种口径 → kappa 的两个悖论 → 仲裁：金标准是一个可复现的妥协」走一遍本章判据 | 883 | [`skill-img8.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/08-img8/outputs/skill-img8.md) |
+| prompt | 一致性不是算出来的，是谈出来的 · 提示词 | — | 1012 | [`prompt-08-img8.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/08-img8/outputs/prompt-08-img8.md) |
+| skill | 一致性不是算出来的，是谈出来的 | 一致性不是算出来的，是谈出来的——按「规范要写到「两个人会做同样决定」 → 一致性的三种口径 → kappa 的两个悖论 → 仲裁：金标准是一个可复现的妥协」走一遍本章判据 | 897 | [`skill-img8.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/08-img8/outputs/skill-img8.md) |
 
 #### 第 9 章 · 热力图讲的是模型在看哪，不是它为什么对
 
@@ -16215,8 +16215,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 热力图讲的是模型在看哪，不是它为什么对 · 提示词 | — | 857 | [`prompt-09-img9.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/09-img9/outputs/prompt-09-img9.md) |
-| skill | 热力图讲的是模型在看哪，不是它为什么对 | 热力图讲的是模型在看哪，不是它为什么对——按「显著性图到底是什么 → 三种典型误读 → 怎么验：三个可执行的检验 → 可解释性的两种用途，别混用」走一遍本章判据 | 738 | [`skill-img9.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/09-img9/outputs/skill-img9.md) |
+| prompt | 热力图讲的是模型在看哪，不是它为什么对 · 提示词 | — | 963 | [`prompt-09-img9.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/09-img9/outputs/prompt-09-img9.md) |
+| skill | 热力图讲的是模型在看哪，不是它为什么对 | 热力图讲的是模型在看哪，不是它为什么对——按「显著性图到底是什么 → 三种典型误读 → 怎么验：三个可执行的检验 → 可解释性的两种用途，别混用」走一遍本章判据 | 844 | [`skill-img9.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/09-img9/outputs/skill-img9.md) |
 
 #### 第 10 章 · 影像不出院，结论不下诊断
 
@@ -16224,8 +16224,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 影像不出院，结论不下诊断 · 提示词 | — | 943 | [`prompt-10-img10.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/10-img10/outputs/prompt-10-img10.md) |
-| skill | 影像不出院，结论不下诊断 | 影像不出院，结论不下诊断——按「部署不是交付，是开始 → 影像不外流：最小化的四条做法 → 结论的边界：提示不是诊断 → 一份可交付的上线清单」走一遍本章判据 | 831 | [`skill-img10.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/10-img10/outputs/skill-img10.md) |
+| prompt | 影像不出院，结论不下诊断 · 提示词 | — | 974 | [`prompt-10-img10.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/10-img10/outputs/prompt-10-img10.md) |
+| skill | 影像不出院，结论不下诊断 | 影像不出院，结论不下诊断——按「部署不是交付，是开始 → 影像不外流：最小化的四条做法 → 结论的边界：提示不是诊断 → 一份可交付的上线清单」走一遍本章判据 | 862 | [`skill-img10.md`](../departments/07-zhineng/07-yixue-tuxiang-shezhen/chapters/10-img10/outputs/skill-img10.md) |
 
 ### 脉诊客观化与信号处理
 
@@ -16239,8 +16239,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 管理不是把事做完，是让同样的力气换出不同的结果 · 提示词 | — | 1062 | [`prompt-01-m1.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/prompt-01-m1.md) |
 | skill | 管理不是把事做完，是让同样的力气换出不同的结果 | 管理不是把事做完，是让同样的力气换出不同的结果——按「两个必须分开的词：效果与效率 → 五项职能不是五个科室 → 管理者做什么：十种角色与三种技能 → 管理学为什么不精确，以及不精确有什么用」走一遍本章判据 | 944 | [`skill-m1.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/skill-m1.md) |
-| prompt | 脉象采集：机器接得住波形，接不住「按到什么程度」 · 提示词 | — | 966 | [`prompt-01-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/prompt-01-m1.md) |
-| skill | 脉象采集：机器接得住波形，接不住「按到什么程度」 | 脉象采集：机器接得住波形，接不住「按到什么程度」——按「脉象落在三个物理量上，不是落在「脉名」上 → 三部位与三候：把指法翻译成坐标 → 四类装置，各有各的盲区 → 信号质控：什么样的脉图不值得分析」走一遍本章判据 | 842 | [`skill-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/skill-m1.md) |
+| prompt | 脉象采集：机器接得住波形，接不住「按到什么程度」 · 提示词 | — | 968 | [`prompt-01-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/prompt-01-m1.md) |
+| skill | 脉象采集：机器接得住波形，接不住「按到什么程度」 | 脉象采集：机器接得住波形，接不住「按到什么程度」——按「脉象落在三个物理量上，不是落在「脉名」上 → 三部位与三候：把指法翻译成坐标 → 四类装置，各有各的盲区 → 信号质控：什么样的脉图不值得分析」走一遍本章判据 | 844 | [`skill-m1.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/01-m1/outputs/skill-m1.md) |
 
 #### 第 2 章 · 每一种"最优解"都是它那个年代的应急方案
 
@@ -16250,8 +16250,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 每一种"最优解"都是它那个年代的应急方案 · 提示词 | — | 1066 | [`prompt-02-m2.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/prompt-02-m2.md) |
 | skill | 每一种"最优解"都是它那个年代的应急方案 | 每一种"最优解"都是它那个年代的应急方案——按「三次转向，各自回答一个不同的问题 → 从"唯一最优"到"视情况而定"：权变的收益与代价 → 理论丛林：学派为什么打不完 → 读任何一个理论，问三句话」走一遍本章判据 | 951 | [`skill-m2.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/skill-m2.md) |
-| prompt | 朴素贝叶斯：先验选错了，后验算得再准也是错的 · 提示词 | — | 970 | [`prompt-02-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/prompt-02-m2.md) |
-| skill | 朴素贝叶斯：先验选错了，后验算得再准也是错的 | 朴素贝叶斯：先验选错了，后验算得再准也是错的——按「公式里的三项，在脉诊里对应三种不同的东西 → 先验：门诊的构成不是世界的构成 → 条件独立：脉象上这个假设必然破 → 三个工程细节决定它能不能用」走一遍本章判据 | 848 | [`skill-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/skill-m2.md) |
+| prompt | 朴素贝叶斯：先验选错了，后验算得再准也是错的 · 提示词 | — | 916 | [`prompt-02-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/prompt-02-m2.md) |
+| skill | 朴素贝叶斯：先验选错了，后验算得再准也是错的 | 朴素贝叶斯：先验选错了，后验算得再准也是错的——按「公式里的三项，在脉诊里对应三种不同的东西 → 先验：门诊的构成不是世界的构成 → 条件独立：脉象上这个假设必然破 → 三个工程细节决定它能不能用」走一遍本章判据 | 794 | [`skill-m2.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/02-m2/outputs/skill-m2.md) |
 
 #### 第 3 章 · 原理用来排除错误做法，方法才用来动手
 
@@ -16261,8 +16261,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 原理用来排除错误做法，方法才用来动手 · 提示词 | — | 1108 | [`prompt-03-m3.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/prompt-03-m3.md) |
 | skill | 原理用来排除错误做法，方法才用来动手 | 原理用来排除错误做法，方法才用来动手——按「四条基本原理，各有各的战场 → 原理与制度的差别：制度可以抄，原理不能 → 五种管理方法，各自的失效条件 → 一次可复算的改进：把收益算出来」走一遍本章判据 | 995 | [`skill-m3.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/skill-m3.md) |
-| prompt | 特征提取：可重复的不是特征，是提取它的那套流程 · 提示词 | — | 903 | [`prompt-03-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/prompt-03-m3.md) |
-| skill | 特征提取：可重复的不是特征，是提取它的那套流程 | 特征提取：可重复的不是特征，是提取它的那套流程——按「四个域，各自对什么敏感 → 可重复性：先问重测，再问区分度 → 维数灾难在脉诊上的具体样子 → 降维的两笔账」走一遍本章判据 | 780 | [`skill-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/skill-m3.md) |
+| prompt | 特征提取：可重复的不是特征，是提取它的那套流程 · 提示词 | — | 866 | [`prompt-03-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/prompt-03-m3.md) |
+| skill | 特征提取：可重复的不是特征，是提取它的那套流程 | 特征提取：可重复的不是特征，是提取它的那套流程——按「四个域，各自对什么敏感 → 可重复性：先问重测，再问区分度 → 维数灾难在脉诊上的具体样子 → 降维的两笔账」走一遍本章判据 | 743 | [`skill-m3.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/03-m3/outputs/skill-m3.md) |
 
 #### 第 4 章 · 决策不是选最好的，是在信息不够时选一个能交代的
 
@@ -16272,8 +16272,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 决策不是选最好的，是在信息不够时选一个能交代的 · 提示词 | — | 1217 | [`prompt-04-m4.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/prompt-04-m4.md) |
 | skill | 决策不是选最好的，是在信息不够时选一个能交代的 | 决策不是选最好的，是在信息不够时选一个能交代的——按「完全理性是一个反事实前提 → 决策有程序，程序的第一步最容易错 → 群体决策：不是人多就对 → 三类偏差，决策者最该防的」走一遍本章判据 | 1099 | [`skill-m4.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/skill-m4.md) |
-| prompt | 浮沉迟数：把一个形容词切成两类，切点就是全部 · 提示词 | — | 1143 | [`prompt-04-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/prompt-04-m4.md) |
-| skill | 浮沉迟数：把一个形容词切成两类，切点就是全部 | 浮沉迟数：把一个形容词切成两类，切点就是全部——按「浮沉不是「深浅」，是压力—幅度曲线上的一段 → 迟数：锚换了，名字留着 → 切点：把敏感度与特异度摆在一张表上 → LDA 的算术：权重为什么不能直读」走一遍本章判据 | 1021 | [`skill-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/skill-m4.md) |
+| prompt | 浮沉迟数：把一个形容词切成两类，切点就是全部 · 提示词 | — | 1103 | [`prompt-04-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/prompt-04-m4.md) |
+| skill | 浮沉迟数：把一个形容词切成两类，切点就是全部 | 浮沉迟数：把一个形容词切成两类，切点就是全部——按「浮沉不是「深浅」，是压力—幅度曲线上的一段 → 迟数：锚换了，名字留着 → 切点：把敏感度与特异度摆在一张表上 → LDA 的算术：权重为什么不能直读」走一遍本章判据 | 981 | [`skill-m4.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/04-m4/outputs/skill-m4.md) |
 
 #### 第 5 章 · 计划不是把目标写下来，是把目标拆到有人签字
 
@@ -16283,8 +16283,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 计划不是把目标写下来，是把目标拆到有人签字 · 提示词 | — | 958 | [`prompt-05-m5.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/prompt-05-m5.md) |
 | skill | 计划不是把目标写下来，是把目标拆到有人签字 | 计划不是把目标写下来，是把目标拆到有人签字——按「计划有层次，层次错位是最常见的病 → 目标分解是乘除，不是加减 → 可验收的目标长什么样 → 计划的方法：滚动、节点与预算」走一遍本章判据 | 842 | [`skill-m5.md`](../departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/skill-m5.md) |
-| prompt | 决策树：能背下来的规则，才是能进诊室的规则 · 提示词 | — | 897 | [`prompt-05-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/prompt-05-m5.md) |
-| skill | 决策树：能背下来的规则，才是能进诊室的规则 | 决策树：能背下来的规则，才是能进诊室的规则——按「树的形状，正好是脉诀的形状 → 二十四到二十八：类别集合从来没闭合 → 把脉名拆成要素，才谈得上标注 → 树深与可信度：三层能背，七层没人信」走一遍本章判据 | 776 | [`skill-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/skill-m5.md) |
+| prompt | 决策树：能背下来的规则，才是能进诊室的规则 · 提示词 | — | 885 | [`prompt-05-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/prompt-05-m5.md) |
+| skill | 决策树：能背下来的规则，才是能进诊室的规则 | 决策树：能背下来的规则，才是能进诊室的规则——按「树的形状，正好是脉诀的形状 → 二十四到二十八：类别集合从来没闭合 → 把脉名拆成要素，才谈得上标注 → 树深与可信度：三层能背，七层没人信」走一遍本章判据 | 764 | [`skill-m5.md`](../departments/07-zhineng/08-maizhen-keguanhua/chapters/05-m5/outputs/skill-m5.md) |
 
 #### 第 6 章 · 战略不是决定做什么，是决定不做什么
 
@@ -16351,8 +16351,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 数据不是捡来的，是签过字的 · 提示词 | — | 1002 | [`prompt-01-s1.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/01-s1/outputs/prompt-01-s1.md) |
-| skill | 数据不是捡来的，是签过字的 | 数据不是捡来的，是签过字的——按「四个源，四种缺法 → 抽取：三层，按顺序上 → 整理：三张表定生死 → 图表：先问它要回答什么」走一遍本章判据 | 892 | [`skill-s1.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/01-s1/outputs/skill-s1.md) |
+| prompt | 数据不是捡来的，是签过字的 · 提示词 | — | 953 | [`prompt-01-s1.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/01-s1/outputs/prompt-01-s1.md) |
+| skill | 数据不是捡来的，是签过字的 | 数据不是捡来的，是签过字的——按「四个源，四种缺法 → 抽取：三层，按顺序上 → 整理：三张表定生死 → 图表：先问它要回答什么」走一遍本章判据 | 843 | [`skill-s1.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/01-s1/outputs/skill-s1.md) |
 
 #### 第 2 章 · 平均数是一句没说完的话
 
@@ -16360,8 +16360,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 平均数是一句没说完的话 · 提示词 | — | 867 | [`prompt-02-s2.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/02-s2/outputs/prompt-02-s2.md) |
-| skill | 平均数是一句没说完的话 | 平均数是一句没说完的话——按「三种集中趋势，各答一个问题 → 离散：不给散布的中心是半句话 → 形状：偏度、峰度与两条尾巴 → 正态：它是假设，不是事实」走一遍本章判据 | 759 | [`skill-s2.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/02-s2/outputs/skill-s2.md) |
+| prompt | 平均数是一句没说完的话 · 提示词 | — | 958 | [`prompt-02-s2.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/02-s2/outputs/prompt-02-s2.md) |
+| skill | 平均数是一句没说完的话 | 平均数是一句没说完的话——按「三种集中趋势，各答一个问题 → 离散：不给散布的中心是半句话 → 形状：偏度、峰度与两条尾巴 → 正态：它是假设，不是事实」走一遍本章判据 | 850 | [`skill-s2.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/02-s2/outputs/skill-s2.md) |
 
 #### 第 3 章 · p 值不是有效性的判决书
 
@@ -16369,8 +16369,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | p 值不是有效性的判决书 · 提示词 | — | 909 | [`prompt-03-s3.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/03-s3/outputs/prompt-03-s3.md) |
-| skill | p 值不是有效性的判决书 | p 值不是有效性的判决书——按「抽样框：先问样本能代表谁 → 标准误与区间：把不确定性写在脸上 → 假设检验在做什么 → 非劣效与等效：中医研究真正该问的问题」走一遍本章判据 | 801 | [`skill-s3.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/03-s3/outputs/skill-s3.md) |
+| prompt | p 值不是有效性的判决书 · 提示词 | — | 930 | [`prompt-03-s3.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/03-s3/outputs/prompt-03-s3.md) |
+| skill | p 值不是有效性的判决书 | p 值不是有效性的判决书——按「抽样框：先问样本能代表谁 → 标准误与区间：把不确定性写在脸上 → 假设检验在做什么 → 非劣效与等效：中医研究真正该问的问题」走一遍本章判据 | 822 | [`skill-s3.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/03-s3/outputs/skill-s3.md) |
 
 #### 第 4 章 · 三个检验的名字，不如它们假设的四句话
 
@@ -16378,8 +16378,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 三个检验的名字，不如它们假设的四句话 · 提示词 | — | 1111 | [`prompt-04-s4.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/04-s4/outputs/prompt-04-s4.md) |
-| skill | 三个检验的名字，不如它们假设的四句话 | 三个检验的名字，不如它们假设的四句话——按「$t$ 检验：三种设计，三种公式，三种误用 → ANOVA：为什么不能两两做 $t$ → 卡方：先数格子，再看 $P$ → 辛普森悖论：合并与分层回答不同问题」走一遍本章判据 | 996 | [`skill-s4.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/04-s4/outputs/skill-s4.md) |
+| prompt | 三个检验的名字，不如它们假设的四句话 · 提示词 | — | 1101 | [`prompt-04-s4.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/04-s4/outputs/prompt-04-s4.md) |
+| skill | 三个检验的名字，不如它们假设的四句话 | 三个检验的名字，不如它们假设的四句话——按「$t$ 检验：三种设计，三种公式，三种误用 → ANOVA：为什么不能两两做 $t$ → 卡方：先数格子，再看 $P$ → 辛普森悖论：合并与分层回答不同问题」走一遍本章判据 | 986 | [`skill-s4.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/04-s4/outputs/skill-s4.md) |
 
 #### 第 5 章 · 换成秩，你换掉的是「差多少」
 
@@ -16387,8 +16387,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 换成秩，你换掉的是「差多少」 · 提示词 | — | 1020 | [`prompt-05-s5.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/05-s5/outputs/prompt-05-s5.md) |
-| skill | 换成秩，你换掉的是「差多少」 | 换成秩，你换掉的是「差多少」——按「什么时候必须换秩 → 相关：三种系数，三个不同的问题 → 直线回归：有方向的关联 → 关联规则：三个数缺一不可」走一遍本章判据 | 909 | [`skill-s5.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/05-s5/outputs/skill-s5.md) |
+| prompt | 换成秩，你换掉的是「差多少」 · 提示词 | — | 951 | [`prompt-05-s5.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/05-s5/outputs/prompt-05-s5.md) |
+| skill | 换成秩，你换掉的是「差多少」 | 换成秩，你换掉的是「差多少」——按「什么时候必须换秩 → 相关：三种系数，三个不同的问题 → 直线回归：有方向的关联 → 关联规则：三个数缺一不可」走一遍本章判据 | 840 | [`skill-s5.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/05-s5/outputs/skill-s5.md) |
 
 #### 第 6 章 · 单因素显著、多因素消失，那不是数据变了
 
@@ -16396,8 +16396,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 单因素显著、多因素消失，那不是数据变了 · 提示词 | — | 919 | [`prompt-06-s6.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/06-s6/outputs/prompt-06-s6.md) |
-| skill | 单因素显著、多因素消失，那不是数据变了 | 单因素显著、多因素消失，那不是数据变了——按「回归系数是一句条件句 → 混杂、中介与碰撞：三种「第三个变量」 → 生存分析：删失不是缺失 → 从关联到因果：倾向评分与目标试验」走一遍本章判据 | 803 | [`skill-s6.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/06-s6/outputs/skill-s6.md) |
+| prompt | 单因素显著、多因素消失，那不是数据变了 · 提示词 | — | 875 | [`prompt-06-s6.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/06-s6/outputs/prompt-06-s6.md) |
+| skill | 单因素显著、多因素消失，那不是数据变了 | 单因素显著、多因素消失，那不是数据变了——按「回归系数是一句条件句 → 混杂、中介与碰撞：三种「第三个变量」 → 生存分析：删失不是缺失 → 从关联到因果：倾向评分与目标试验」走一遍本章判据 | 759 | [`skill-s6.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/06-s6/outputs/skill-s6.md) |
 
 #### 第 7 章 · 设计决定你能问什么问题
 
@@ -16405,8 +16405,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 设计决定你能问什么问题 · 提示词 | — | 1015 | [`prompt-07-s7.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/07-s7/outputs/prompt-07-s7.md) |
-| skill | 设计决定你能问什么问题 | 设计决定你能问什么问题——按「四类设计，四种能回答的问题 → 病例谱偏倚：诊断试验的第一杀手 → 诊断试验的算术 → 真实世界数据：能做什么，不能做什么」走一遍本章判据 | 907 | [`skill-s7.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/07-s7/outputs/skill-s7.md) |
+| prompt | 设计决定你能问什么问题 · 提示词 | — | 987 | [`prompt-07-s7.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/07-s7/outputs/prompt-07-s7.md) |
+| skill | 设计决定你能问什么问题 | 设计决定你能问什么问题——按「四类设计，四种能回答的问题 → 病例谱偏倚：诊断试验的第一杀手 → 诊断试验的算术 → 真实世界数据：能做什么，不能做什么」走一遍本章判据 | 879 | [`skill-s7.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/07-s7/outputs/skill-s7.md) |
 
 #### 第 8 章 · 聚类给出的是分组，不是证型
 
@@ -16414,8 +16414,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 聚类给出的是分组，不是证型 · 提示词 | — | 1030 | [`prompt-08-s8.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/08-s8/outputs/prompt-08-s8.md) |
-| skill | 聚类给出的是分组，不是证型 | 聚类给出的是分组，不是证型——按「聚类在做什么，不做什么 → 稳定性：分型能不能成立的入场券 → 可视化：图在替谁说话 → 可重复性：四层，缺一层就断」走一遍本章判据 | 920 | [`skill-s8.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/08-s8/outputs/skill-s8.md) |
+| prompt | 聚类给出的是分组，不是证型 · 提示词 | — | 984 | [`prompt-08-s8.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/08-s8/outputs/prompt-08-s8.md) |
+| skill | 聚类给出的是分组，不是证型 | 聚类给出的是分组，不是证型——按「聚类在做什么，不做什么 → 稳定性：分型能不能成立的入场券 → 可视化：图在替谁说话 → 可重复性：四层，缺一层就断」走一遍本章判据 | 874 | [`skill-s8.md`](../departments/07-zhineng/09-zhongyi-dashuju-fenxi/chapters/08-s8/outputs/skill-s8.md) |
 
 ### 大语言模型与中医智能体
 
@@ -16557,8 +16557,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 决策的难点不是选最优，是错一步还能回头 · 提示词 | — | 939 | [`prompt-03-rob3.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/03-rob3/outputs/prompt-03-rob3.md) |
-| skill | 决策的难点不是选最优，是错一步还能回头 | 决策的难点不是选最优，是错一步还能回头——按「把辨证-调方写成序贯决策，五元组各是什么 → 奖励设计的三种典型错误 → 约束的正确写法：可行域内优化 → 一个小到能手算的 Q 学习算例」走一遍本章判据 | 826 | [`skill-rob3.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/03-rob3/outputs/skill-rob3.md) |
+| prompt | 决策的难点不是选最优，是错一步还能回头 · 提示词 | — | 958 | [`prompt-03-rob3.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/03-rob3/outputs/prompt-03-rob3.md) |
+| skill | 决策的难点不是选最优，是错一步还能回头 | 决策的难点不是选最优，是错一步还能回头——按「把辨证-调方写成序贯决策，五元组各是什么 → 奖励设计的三种典型错误 → 约束的正确写法：可行域内优化 → 一个小到能手算的 Q 学习算例」走一遍本章判据 | 845 | [`skill-rob3.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/03-rob3/outputs/skill-rob3.md) |
 
 #### 第 4 章 · 接触式任务的规划，不能只算「怎么过去」，要算「怎么压下去」
 
@@ -16602,8 +16602,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 能交给机器的是「可参数化的部分」，不是「手法」 · 提示词 | — | 1054 | [`prompt-08-rob8.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/08-rob8/outputs/prompt-08-rob8.md) |
-| skill | 能交给机器的是「可参数化的部分」，不是「手法」 | 能交给机器的是「可参数化的部分」，不是「手法」——按「先给判据：三个「可」 → 推拿：手法之间的差别比想象中大 → 灸疗：三个参数里，距离最敏感 → 针刺：三条判据全部不成立」走一遍本章判据 | 937 | [`skill-rob8.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/08-rob8/outputs/skill-rob8.md) |
+| prompt | 能交给机器的是「可参数化的部分」，不是「手法」 · 提示词 | — | 1061 | [`prompt-08-rob8.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/08-rob8/outputs/prompt-08-rob8.md) |
+| skill | 能交给机器的是「可参数化的部分」，不是「手法」 | 能交给机器的是「可参数化的部分」，不是「手法」——按「先给判据：三个「可」 → 推拿：手法之间的差别比想象中大 → 灸疗：三个参数里，距离最敏感 → 针刺：三条判据全部不成立」走一遍本章判据 | 944 | [`skill-rob8.md`](../departments/07-zhineng/11-zhongyi-jiqiren-xue/chapters/08-rob8/outputs/skill-rob8.md) |
 
 ### 数字人体与虚拟仿真
 
@@ -16615,8 +16615,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 人体先被写成可寻址的结构，才谈得上被计算 · 提示词 | — | 1013 | [`prompt-01-dh1.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/01-dh1/outputs/prompt-01-dh1.md) |
-| skill | 人体先被写成可寻址的结构，才谈得上被计算 | 人体先被写成可寻址的结构，才谈得上被计算——按「三种「数字人体」，混着说就什么也说不清 → 来源三条路：切片、影像、图谱 → 判据三条：结构对得上、出处追得到、量算得出 → 为什么全身模型常常不如局部模型好用」走一遍本章判据 | 895 | [`skill-dh1.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/01-dh1/outputs/skill-dh1.md) |
+| prompt | 人体先被写成可寻址的结构，才谈得上被计算 · 提示词 | — | 988 | [`prompt-01-dh1.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/01-dh1/outputs/prompt-01-dh1.md) |
+| skill | 人体先被写成可寻址的结构，才谈得上被计算 | 人体先被写成可寻址的结构，才谈得上被计算——按「三种「数字人体」，混着说就什么也说不清 → 来源三条路：切片、影像、图谱 → 判据三条：结构对得上、出处追得到、量算得出 → 为什么全身模型常常不如局部模型好用」走一遍本章判据 | 870 | [`skill-dh1.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/01-dh1/outputs/skill-dh1.md) |
 
 #### 第 2 章 · 数据不是「采得越细越好」，而是「这一层问题配这一层数据」
 
@@ -16624,8 +16624,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」 · 提示词 | — | 915 | [`prompt-02-dh2.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/02-dh2/outputs/prompt-02-dh2.md) |
-| skill | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」 | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」——按「四类数据源，物理上限各不相同 → 各向异性：三维数据被当二维堆叠用时的系统性偏差 → 重采样：能改变什么，不能改变什么 → 配准：误差在这里被放大，也在这里被掩盖」走一遍本章判据 | 789 | [`skill-dh2.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/02-dh2/outputs/skill-dh2.md) |
+| prompt | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」 · 提示词 | — | 1135 | [`prompt-02-dh2.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/02-dh2/outputs/prompt-02-dh2.md) |
+| skill | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」 | 数据不是「采得越细越好」，而是「这一层问题配这一层数据」——按「四类数据源，物理上限各不相同 → 各向异性：三维数据被当二维堆叠用时的系统性偏差 → 重采样：能改变什么，不能改变什么 → 配准：误差在这里被放大，也在这里被掩盖」走一遍本章判据 | 1009 | [`skill-dh2.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/02-dh2/outputs/skill-dh2.md) |
 
 #### 第 3 章 · 人体不是一棵树，写成一棵树就得付代价
 
@@ -16633,8 +16633,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 人体不是一棵树，写成一棵树就得付代价 · 提示词 | — | 951 | [`prompt-03-dh3.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/03-dh3/outputs/prompt-03-dh3.md) |
-| skill | 人体不是一棵树，写成一棵树就得付代价 | 人体不是一棵树，写成一棵树就得付代价——按「三条关系轴，别混成一条 → 命名：同义词不是麻烦，是必须显式记录的资产 → 可寻址性：ID、路径与变更管理 → 穴位与经络的三维建模：争议在哪里，工程上怎么落地」走一遍本章判据 | 835 | [`skill-dh3.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/03-dh3/outputs/skill-dh3.md) |
+| prompt | 人体不是一棵树，写成一棵树就得付代价 · 提示词 | — | 921 | [`prompt-03-dh3.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/03-dh3/outputs/prompt-03-dh3.md) |
+| skill | 人体不是一棵树，写成一棵树就得付代价 | 人体不是一棵树，写成一棵树就得付代价——按「三条关系轴，别混成一条 → 命名：同义词不是麻烦，是必须显式记录的资产 → 可寻址性：ID、路径与变更管理 → 穴位与经络的三维建模：争议在哪里，工程上怎么落地」走一遍本章判据 | 805 | [`skill-dh3.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/03-dh3/outputs/skill-dh3.md) |
 
 #### 第 4 章 · 建模是选择「忘掉什么」，不是追求「记住一切」
 
@@ -16642,8 +16642,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 建模是选择「忘掉什么」，不是追求「记住一切」 · 提示词 | — | 921 | [`prompt-04-dh4.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/04-dh4/outputs/prompt-04-dh4.md) |
-| skill | 建模是选择「忘掉什么」，不是追求「记住一切」 | 建模是选择「忘掉什么」，不是追求「记住一切」——按「三条建模路径，各有各的遗忘方式 → 降维：样本量先于算法 → 参数化：参数必须能翻译回解剖 → 有限元：材料参数是不可知量，不是待查的常数」走一遍本章判据 | 801 | [`skill-dh4.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/04-dh4/outputs/skill-dh4.md) |
+| prompt | 建模是选择「忘掉什么」，不是追求「记住一切」 · 提示词 | — | 952 | [`prompt-04-dh4.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/04-dh4/outputs/prompt-04-dh4.md) |
+| skill | 建模是选择「忘掉什么」，不是追求「记住一切」 | 建模是选择「忘掉什么」，不是追求「记住一切」——按「三条建模路径，各有各的遗忘方式 → 降维：样本量先于算法 → 参数化：参数必须能翻译回解剖 → 有限元：材料参数是不可知量，不是待查的常数」走一遍本章判据 | 832 | [`skill-dh4.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/04-dh4/outputs/skill-dh4.md) |
 
 #### 第 5 章 · 聚类总能给你几个簇，问题是你敢不敢把它们当分型
 
@@ -16651,8 +16651,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 聚类总能给你几个簇，问题是你敢不敢把它们当分型 · 提示词 | — | 898 | [`prompt-05-dh5.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/05-dh5/outputs/prompt-05-dh5.md) |
-| skill | 聚类总能给你几个簇，问题是你敢不敢把它们当分型 | 聚类总能给你几个簇，问题是你敢不敢把它们当分型——按「先问目的：三种分型，三种选法 → 聚类之前必须先做的四件事 → $k$ 不是发现的，是被指定的 → 分型与分类：一字之差，证据等级差一个量级」走一遍本章判据 | 777 | [`skill-dh5.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/05-dh5/outputs/skill-dh5.md) |
+| prompt | 聚类总能给你几个簇，问题是你敢不敢把它们当分型 · 提示词 | — | 919 | [`prompt-05-dh5.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/05-dh5/outputs/prompt-05-dh5.md) |
+| skill | 聚类总能给你几个簇，问题是你敢不敢把它们当分型 | 聚类总能给你几个簇，问题是你敢不敢把它们当分型——按「先问目的：三种分型，三种选法 → 聚类之前必须先做的四件事 → $k$ 不是发现的，是被指定的 → 分型与分类：一字之差，证据等级差一个量级」走一遍本章判据 | 798 | [`skill-dh5.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/05-dh5/outputs/skill-dh5.md) |
 
 #### 第 6 章 · 收敛只证明方程被解对了，不证明方程是对的
 
@@ -16660,8 +16660,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 收敛只证明方程被解对了，不证明方程是对的 · 提示词 | — | 968 | [`prompt-06-dh6.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/06-dh6/outputs/prompt-06-dh6.md) |
-| skill | 收敛只证明方程被解对了，不证明方程是对的 | 收敛只证明方程被解对了，不证明方程是对的——按「三段论：验证、解验证、确认，不能互相顶替 → 对照从哪来：五类来源，五种效度 → 指标：相关系数不是一致性 → 生理仿真：参数多、观测少、反问题病态」走一遍本章判据 | 850 | [`skill-dh6.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/06-dh6/outputs/skill-dh6.md) |
+| prompt | 收敛只证明方程被解对了，不证明方程是对的 · 提示词 | — | 1023 | [`prompt-06-dh6.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/06-dh6/outputs/prompt-06-dh6.md) |
+| skill | 收敛只证明方程被解对了，不证明方程是对的 | 收敛只证明方程被解对了，不证明方程是对的——按「三段论：验证、解验证、确认，不能互相顶替 → 对照从哪来：五类来源，五种效度 → 指标：相关系数不是一致性 → 生理仿真：参数多、观测少、反问题病态」走一遍本章判据 | 905 | [`skill-dh6.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/06-dh6/outputs/skill-dh6.md) |
 
 #### 第 7 章 · 可视化不是把模型画出来，而是把不确定度摆到台面上
 
@@ -16669,8 +16669,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 可视化不是把模型画出来，而是把不确定度摆到台面上 · 提示词 | — | 927 | [`prompt-07-dh7.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/07-dh7/outputs/prompt-07-dh7.md) |
-| skill | 可视化不是把模型画出来，而是把不确定度摆到台面上 | 可视化不是把模型画出来，而是把不确定度摆到台面上——按「三种目的，三种保真度 → 传递函数是模型的一部分 → 算力预算：先算，再设计 → 交互：视觉 60 Hz，触觉 1 kHz」走一遍本章判据 | 805 | [`skill-dh7.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/07-dh7/outputs/skill-dh7.md) |
+| prompt | 可视化不是把模型画出来，而是把不确定度摆到台面上 · 提示词 | — | 991 | [`prompt-07-dh7.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/07-dh7/outputs/prompt-07-dh7.md) |
+| skill | 可视化不是把模型画出来，而是把不确定度摆到台面上 | 可视化不是把模型画出来，而是把不确定度摆到台面上——按「三种目的，三种保真度 → 传递函数是模型的一部分 → 算力预算：先算，再设计 → 交互：视觉 60 Hz，触觉 1 kHz」走一遍本章判据 | 869 | [`skill-dh7.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/07-dh7/outputs/skill-dh7.md) |
 
 #### 第 8 章 · 去掉了姓名，人体数据仍然是一个人
 
@@ -16678,8 +16678,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 去掉了姓名，人体数据仍然是一个人 · 提示词 | — | 1059 | [`prompt-08-dh8.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/08-dh8/outputs/prompt-08-dh8.md) |
-| skill | 去掉了姓名，人体数据仍然是一个人 | 去掉了姓名，人体数据仍然是一个人——按「三类风险，处理方式完全不同 → 重识别是怎么发生的：一个可复算的例子 → 技术手段：各自的降损与残余 → 治理：比技术更难的一半」走一遍本章判据 | 945 | [`skill-dh8.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/08-dh8/outputs/skill-dh8.md) |
+| prompt | 去掉了姓名，人体数据仍然是一个人 · 提示词 | — | 1063 | [`prompt-08-dh8.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/08-dh8/outputs/prompt-08-dh8.md) |
+| skill | 去掉了姓名，人体数据仍然是一个人 | 去掉了姓名，人体数据仍然是一个人——按「三类风险，处理方式完全不同 → 重识别是怎么发生的：一个可复算的例子 → 技术手段：各自的降损与残余 → 治理：比技术更难的一半」走一遍本章判据 | 949 | [`skill-dh8.md`](../departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/chapters/08-dh8/outputs/skill-dh8.md) |
 
 ### 中医多模态数据融合
 
@@ -16691,8 +16691,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四诊本来就是多模态，缺的不是传感器而是时钟 · 提示词 | — | 983 | [`prompt-01-u1.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/01-u1/outputs/prompt-01-u1.md) |
-| skill | 四诊本来就是多模态，缺的不是传感器而是时钟 | 四诊本来就是多模态，缺的不是传感器而是时钟——按「四诊的四种量纲 → 模态多不等于信息多 → 时间轴要分三层，不要压成一层 → 设备替得掉哪一半，替不掉哪一半」走一遍本章判据 | 863 | [`skill-u1.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/01-u1/outputs/skill-u1.md) |
+| prompt | 四诊本来就是多模态，缺的不是传感器而是时钟 · 提示词 | — | 981 | [`prompt-01-u1.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/01-u1/outputs/prompt-01-u1.md) |
+| skill | 四诊本来就是多模态，缺的不是传感器而是时钟 | 四诊本来就是多模态，缺的不是传感器而是时钟——按「四诊的四种量纲 → 模态多不等于信息多 → 时间轴要分三层，不要压成一层 → 设备替得掉哪一半，替不掉哪一半」走一遍本章判据 | 861 | [`skill-u1.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/01-u1/outputs/skill-u1.md) |
 
 #### 第 2 章 · 采集链上掉一次时钟，融合就少一分可信
 
@@ -16700,8 +16700,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 采集链上掉一次时钟，融合就少一分可信 · 提示词 | — | 905 | [`prompt-02-u2.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/02-u2/outputs/prompt-02-u2.md) |
-| skill | 采集链上掉一次时钟，融合就少一分可信 | 采集链上掉一次时钟，融合就少一分可信——按「六段链路与各自的失效方式 → 同步：三种时钟与一份误差预算 → 质控：五个能在线算的指标 → 受试侧：准备决定上限」走一遍本章判据 | 788 | [`skill-u2.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/02-u2/outputs/skill-u2.md) |
+| prompt | 采集链上掉一次时钟，融合就少一分可信 · 提示词 | — | 957 | [`prompt-02-u2.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/02-u2/outputs/prompt-02-u2.md) |
+| skill | 采集链上掉一次时钟，融合就少一分可信 | 采集链上掉一次时钟，融合就少一分可信——按「六段链路与各自的失效方式 → 同步：三种时钟与一份误差预算 → 质控：五个能在线算的指标 → 受试侧：准备决定上限」走一遍本章判据 | 840 | [`skill-u2.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/02-u2/outputs/skill-u2.md) |
 
 #### 第 3 章 · 预处理不是洗干净，是翻译到同一把尺子上
 
@@ -16718,8 +16718,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 特征是压缩，压缩必须留下判据 · 提示词 | — | 862 | [`prompt-04-u4.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/04-u4/outputs/prompt-04-u4.md) |
-| skill | 特征是压缩，压缩必须留下判据 | 特征是压缩，压缩必须留下判据——按「手工特征有三种语法 → 降维：三种方法回答三个不同问题 → 尺度不齐：三个必须处理的差异 → 特征库：定义、版本、可复算」走一遍本章判据 | 749 | [`skill-u4.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/04-u4/outputs/skill-u4.md) |
+| prompt | 特征是压缩，压缩必须留下判据 · 提示词 | — | 869 | [`prompt-04-u4.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/04-u4/outputs/prompt-04-u4.md) |
+| skill | 特征是压缩，压缩必须留下判据 | 特征是压缩，压缩必须留下判据——按「手工特征有三种语法 → 降维：三种方法回答三个不同问题 → 尺度不齐：三个必须处理的差异 → 特征库：定义、版本、可复算」走一遍本章判据 | 756 | [`skill-u4.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/04-u4/outputs/skill-u4.md) |
 
 #### 第 5 章 · 学到的表征，未必是你想要的那个
 
@@ -16727,8 +16727,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 学到的表征，未必是你想要的那个 · 提示词 | — | 907 | [`prompt-05-u5.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/05-u5/outputs/prompt-05-u5.md) |
-| skill | 学到的表征，未必是你想要的那个 | 学到的表征，未必是你想要的那个——按「编码器该分还是该合 → 对比学习：正对从哪来 → 小样本的正则：三种可用的手段 → 捷径学习：三类最常见的泄漏」走一遍本章判据 | 793 | [`skill-u5.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/05-u5/outputs/skill-u5.md) |
+| prompt | 学到的表征，未必是你想要的那个 · 提示词 | — | 919 | [`prompt-05-u5.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/05-u5/outputs/prompt-05-u5.md) |
+| skill | 学到的表征，未必是你想要的那个 | 学到的表征，未必是你想要的那个——按「编码器该分还是该合 → 对比学习：正对从哪来 → 小样本的正则：三种可用的手段 → 捷径学习：三类最常见的泄漏」走一遍本章判据 | 805 | [`skill-u5.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/05-u5/outputs/skill-u5.md) |
 
 #### 第 6 章 · 融合的难点不在拼，而在对齐
 
@@ -16736,8 +16736,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 融合的难点不在拼，而在对齐 · 提示词 | — | 951 | [`prompt-06-u6.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/06-u6/outputs/prompt-06-u6.md) |
-| skill | 融合的难点不在拼，而在对齐 | 融合的难点不在拼，而在对齐——按「三种融合：信息在哪一层汇合 → 对齐的三层 → 缺失模态：三种策略，三种适用面 → 选择哪条路：一棵决策树」走一遍本章判据 | 839 | [`skill-u6.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/06-u6/outputs/skill-u6.md) |
+| prompt | 融合的难点不在拼，而在对齐 · 提示词 | — | 929 | [`prompt-06-u6.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/06-u6/outputs/prompt-06-u6.md) |
+| skill | 融合的难点不在拼，而在对齐 | 融合的难点不在拼，而在对齐——按「三种融合：信息在哪一层汇合 → 对齐的三层 → 缺失模态：三种策略，三种适用面 → 选择哪条路：一棵决策树」走一遍本章判据 | 817 | [`skill-u6.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/06-u6/outputs/skill-u6.md) |
 
 #### 第 7 章 · 聚类出来的亚型，先问它稳不稳
 
@@ -16754,8 +16754,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 知识不是特征，是约束 · 提示词 | — | 970 | [`prompt-08-u8.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/08-u8/outputs/prompt-08-u8.md) |
-| skill | 知识不是特征，是约束 | 知识不是特征，是约束——按「三条通道 → 本体：先对齐术语，再谈注入 → 先验强度：一个必须调的旋钮 → 知识冲突时谁赢」走一遍本章判据 | 861 | [`skill-u8.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/08-u8/outputs/skill-u8.md) |
+| prompt | 知识不是特征，是约束 · 提示词 | — | 994 | [`prompt-08-u8.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/08-u8/outputs/prompt-08-u8.md) |
+| skill | 知识不是特征，是约束 | 知识不是特征，是约束——按「三条通道 → 本体：先对齐术语，再谈注入 → 先验强度：一个必须调的旋钮 → 知识冲突时谁赢」走一遍本章判据 | 885 | [`skill-u8.md`](../departments/07-zhineng/13-zhongyi-duomotai-ronghe/chapters/08-u8/outputs/skill-u8.md) |
 
 #### 第 9 章 · 说多模态更好之前，先让它可被反驳
 
@@ -16798,8 +16798,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 医疗的需求是被供给方写出来的：「物多则贱」在这里失效 · 提示词 | — | 1053 | [`prompt-02-e2.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/02-e2/outputs/prompt-02-e2.md) |
 | skill | 医疗的需求是被供给方写出来的：「物多则贱」在这里失效 | 医疗的需求是被供给方写出来的：「物多则贱」在这里失效——按「需求是派生的：要的不是胃镜，是「不再疼」 → 价格弹性为什么这么低：三重锁定 → 供给诱导需求：不是道德问题，是激励结构问题 → 供给的硬约束：床位、人、时间都不可储存」走一遍本章判据 | 928 | [`skill-e2.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/02-e2/outputs/skill-e2.md) |
-| prompt | 标准落地不是文件对照，是把要求变成字段 · 提示词 | — | 972 | [`prompt-02-e2.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/02-e2/outputs/prompt-02-e2.md) |
-| skill | 标准落地不是文件对照，是把要求变成字段 | 标准落地不是文件对照，是把要求变成字段——按「数据元：把「应当保护」翻译成一个字段的九个属性 → 数据集与值域：合并、拆分与「其余」这一格 → 信息模型与互操作：交换点是体系里最薄的一层 → 落地的三条路径，与一条验收判据」走一遍本章判据 | 852 | [`skill-e2.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/02-e2/outputs/skill-e2.md) |
+| prompt | 标准落地不是文件对照，是把要求变成字段 · 提示词 | — | 981 | [`prompt-02-e2.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/02-e2/outputs/prompt-02-e2.md) |
+| skill | 标准落地不是文件对照，是把要求变成字段 | 标准落地不是文件对照，是把要求变成字段——按「数据元：把「应当保护」翻译成一个字段的九个属性 → 数据集与值域：合并、拆分与「其余」这一格 → 信息模型与互操作：交换点是体系里最薄的一层 → 落地的三条路径，与一条验收判据」走一遍本章判据 | 861 | [`skill-e2.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/02-e2/outputs/skill-e2.md) |
 
 #### 第 3 章 · 市场能给服务定价，但不能替社会决定谁先得到
 
@@ -16853,8 +16853,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「值不值」是一个比值加一个预算：成本效果再好，也可能买不起 · 提示词 | — | 1032 | [`prompt-07-e7.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/07-e7/outputs/prompt-07-e7.md) |
 | skill | 「值不值」是一个比值加一个预算：成本效果再好，也可能买不起 | 「值不值」是一个比值加一个预算：成本效果再好，也可能买不起——按「四种方法：先分清分母是什么 → ICER 与阈值：一个比值，四个象限 → 预算影响：第二个问题，第二个答案 → 贴现与视角：两条最容易被忽略的技术线」走一遍本章判据 | 904 | [`skill-e7.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/07-e7/outputs/skill-e7.md) |
-| prompt | 病案的每一次调阅都应当留下能追问的痕迹 · 提示词 | — | 1013 | [`prompt-07-e7.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/07-e7/outputs/prompt-07-e7.md) |
-| skill | 病案的每一次调阅都应当留下能追问的痕迹 | 病案的每一次调阅都应当留下能追问的痕迹——按「病案质量与数据质量是同一件事 → 借阅与复制：四个必填项与复印件的去向 → 治理组织与制度：谁批、谁审、谁担 → 患者主索引：重标识的枢纽」走一遍本章判据 | 893 | [`skill-e7.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/07-e7/outputs/skill-e7.md) |
+| prompt | 病案的每一次调阅都应当留下能追问的痕迹 · 提示词 | — | 1037 | [`prompt-07-e7.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/07-e7/outputs/prompt-07-e7.md) |
+| skill | 病案的每一次调阅都应当留下能追问的痕迹 | 病案的每一次调阅都应当留下能追问的痕迹——按「病案质量与数据质量是同一件事 → 借阅与复制：四个必填项与复印件的去向 → 治理组织与制度：谁批、谁审、谁担 → 患者主索引：重标识的枢纽」走一遍本章判据 | 917 | [`skill-e7.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/07-e7/outputs/skill-e7.md) |
 
 #### 第 8 章 · 控费的最后一步不是省钱，是把钱从低价值处搬到高价值处
 
@@ -16864,8 +16864,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 控费的最后一步不是省钱，是把钱从低价值处搬到高价值处 · 提示词 | — | 979 | [`prompt-08-e8.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/08-e8/outputs/prompt-08-e8.md) |
 | skill | 控费的最后一步不是省钱，是把钱从低价值处搬到高价值处 | 控费的最后一步不是省钱，是把钱从低价值处搬到高价值处——按「基金平衡的三个层次，别用一个数回答 → 控费工具箱：每一种都有效，每一种都有副作用 → 多层次保障：每一层只干一件事 → 中医的资源配置：支付标准决定技术选择」走一遍本章判据 | 854 | [`skill-e8.md`](../departments/06-guanli/09-yiliao-baoxian-jingji/chapters/08-e8/outputs/skill-e8.md) |
-| prompt | 去标识不是删掉姓名，是让组合失去分辨力 · 提示词 | — | 977 | [`prompt-08-e8.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/08-e8/outputs/prompt-08-e8.md) |
-| skill | 去标识不是删掉姓名，是让组合失去分辨力 | 去标识不是删掉姓名，是让组合失去分辨力——按「三类标识符，与三种强度的去标识 → 组合枚举：87% 是怎么来的，以及粗化到什么程度才够 → k-匿名不够：差分攻击与它的两个补丁 → 差分隐私：ε 是预算，不是参数」走一遍本章判据 | 857 | [`skill-e8.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/08-e8/outputs/skill-e8.md) |
+| prompt | 去标识不是删掉姓名，是让组合失去分辨力 · 提示词 | — | 970 | [`prompt-08-e8.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/08-e8/outputs/prompt-08-e8.md) |
+| skill | 去标识不是删掉姓名，是让组合失去分辨力 | 去标识不是删掉姓名，是让组合失去分辨力——按「三类标识符，与三种强度的去标识 → 组合枚举：87% 是怎么来的，以及粗化到什么程度才够 → k-匿名不够：差分攻击与它的两个补丁 → 差分隐私：ε 是预算，不是参数」走一遍本章判据 | 850 | [`skill-e8.md`](../departments/07-zhineng/14-yixue-shuju-anquan-yinsi/chapters/08-e8/outputs/skill-e8.md) |
 
 ### 中医AI伦理与治理
 
@@ -16895,8 +16895,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 患者同意的是「被记录」，不是「被训练」 · 提示词 | — | 778 | [`prompt-ai3.md`](../departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/03-ai3/outputs/prompt-ai3.md) |
-| skill | 患者同意的是「被记录」，不是「被训练」 | 患者同意的是「被记录」，不是「被训练」——按「同意的三个层次：知悉、理解、自愿 → 目的限定为什么在数据上失效 → 伦理审查审什么：不是审表格，是审风险转移给了谁 → 师徒、流派与秘方：同意的另一个盲区」走一遍本章判据 | 670 | [`skill-ai3.md`](../departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/03-ai3/outputs/skill-ai3.md) |
+| prompt | 患者同意的是「被记录」，不是「被训练」 · 提示词 | — | 760 | [`prompt-ai3.md`](../departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/03-ai3/outputs/prompt-ai3.md) |
+| skill | 患者同意的是「被记录」，不是「被训练」 | 患者同意的是「被记录」，不是「被训练」——按「同意的三个层次：知悉、理解、自愿 → 目的限定为什么在数据上失效 → 伦理审查审什么：不是审表格，是审风险转移给了谁 → 师徒、流派与秘方：同意的另一个盲区」走一遍本章判据 | 652 | [`skill-ai3.md`](../departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/03-ai3/outputs/skill-ai3.md) |
 
 #### 第 4 章 · 脱敏不是删名字：可识别性藏在方剂与病程里
 
@@ -16931,8 +16931,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 可解释不是画热图：审计要的是「这一次依据了哪几条记录」 · 提示词 | — | 698 | [`prompt-ai7.md`](../departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/07-ai7/outputs/prompt-ai7.md) |
-| skill | 可解释不是画热图：审计要的是「这一次依据了哪几条记录」 | 可解释不是画热图：审计要的是「这一次依据了哪几条记录」——按「三种追溯，三种材料 → 变更管理：版本号之外的「变更理由」 → 解释的层次与对象 → 审计的抽样与定性」走一遍本章判据 | 582 | [`skill-ai7.md`](../departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/07-ai7/outputs/skill-ai7.md) |
+| prompt | 可解释不是画热图：审计要的是「这一次依据了哪几条记录」 · 提示词 | — | 764 | [`prompt-ai7.md`](../departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/07-ai7/outputs/prompt-ai7.md) |
+| skill | 可解释不是画热图：审计要的是「这一次依据了哪几条记录」 | 可解释不是画热图：审计要的是「这一次依据了哪几条记录」——按「三种追溯，三种材料 → 变更管理：版本号之外的「变更理由」 → 解释的层次与对象 → 审计的抽样与定性」走一遍本章判据 | 648 | [`skill-ai7.md`](../departments/07-zhineng/15-zhongyi-ai-lunli-zhili/chapters/07-ai7/outputs/skill-ai7.md) |
 
 #### 第 8 章 · 「系统提示」不是免责声明：责任链的每一环都要有人签字
 
@@ -16969,8 +16969,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -16992,8 +16992,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 你报的那个数字，可能只是抽样噪声的形状 · 提示词 | — | 963 | [`prompt-02-moxing-pinggu-yu-xuanze.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze/outputs/prompt-02-moxing-pinggu-yu-xuanze.md) |
-| skill | 你报的那个数字，可能只是抽样噪声的形状 | 你报的那个数字，可能只是抽样噪声的形状——按「三个集，三条纪律 → 交叉验证：压小切分偏差，压不小方差 → 选择偏差：调参调出来的乐观 → 比较两个模型：别用两个百分点」走一遍本章判据 | 871 | [`skill-moxing-pinggu-yu-xuanze.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze/outputs/skill-moxing-pinggu-yu-xuanze.md) |
+| prompt | 你报的那个数字，可能只是抽样噪声的形状 · 提示词 | — | 966 | [`prompt-02-moxing-pinggu-yu-xuanze.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze/outputs/prompt-02-moxing-pinggu-yu-xuanze.md) |
+| skill | 你报的那个数字，可能只是抽样噪声的形状 | 你报的那个数字，可能只是抽样噪声的形状——按「三个集，三条纪律 → 交叉验证：压小切分偏差，压不小方差 → 选择偏差：调参调出来的乐观 → 比较两个模型：别用两个百分点」走一遍本章判据 | 870 | [`skill-moxing-pinggu-yu-xuanze.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/02-moxing-pinggu-yu-xuanze/outputs/skill-moxing-pinggu-yu-xuanze.md) |
 
 #### 第 3 章 · 一条直线的全部本事，在于你把什么变量交给它
 
@@ -17001,8 +17001,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一条直线的全部本事，在于你把什么变量交给它 · 提示词 | — | 1019 | [`prompt-03-xianxing-moxing.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/outputs/prompt-03-xianxing-moxing.md) |
-| skill | 一条直线的全部本事，在于你把什么变量交给它 | 一条直线的全部本事，在于你把什么变量交给它——按「最小二乘：闭式解与它的几何含义 → 从回归到分类：对数几率 → 多分类：softmax 与它的过度自信 → 正则化：给 $\mathbf{w}$ 系一根绳子」走一遍本章判据 | 917 | [`skill-xianxing-moxing.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/outputs/skill-xianxing-moxing.md) |
+| prompt | 一条直线的全部本事，在于你把什么变量交给它 · 提示词 | — | 1092 | [`prompt-03-xianxing-moxing.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/outputs/prompt-03-xianxing-moxing.md) |
+| skill | 一条直线的全部本事，在于你把什么变量交给它 | 一条直线的全部本事，在于你把什么变量交给它——按「最小二乘：闭式解与它的几何含义 → 从回归到分类：对数几率 → 多分类：softmax 与它的过度自信 → 正则化：给 $\mathbf{w}$ 系一根绳子」走一遍本章判据 | 986 | [`skill-xianxing-moxing.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/03-xianxing-moxing/outputs/skill-xianxing-moxing.md) |
 
 #### 第 4 章 · 树的好坏不在深度，在你切的那一刀问的是什么问题
 
@@ -17010,8 +17010,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 树的好坏不在深度，在你切的那一刀问的是什么问题 · 提示词 | — | 1010 | [`prompt-04-juece-shu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu/outputs/prompt-04-juece-shu.md) |
-| skill | 树的好坏不在深度，在你切的那一刀问的是什么问题 | 树的好坏不在深度，在你切的那一刀问的是什么问题——按「划分准则：三种度量，一个方向 → 连续值与缺失值：两件必须做对的小事 → 剪枝：预剪枝与后剪枝的真实差别 → 树为什么在表格数据上仍然强」走一遍本章判据 | 900 | [`skill-juece-shu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu/outputs/skill-juece-shu.md) |
+| prompt | 树的好坏不在深度，在你切的那一刀问的是什么问题 · 提示词 | — | 1056 | [`prompt-04-juece-shu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu/outputs/prompt-04-juece-shu.md) |
+| skill | 树的好坏不在深度，在你切的那一刀问的是什么问题 | 树的好坏不在深度，在你切的那一刀问的是什么问题——按「划分准则：三种度量，一个方向 → 连续值与缺失值：两件必须做对的小事 → 剪枝：预剪枝与后剪枝的真实差别 → 树为什么在表格数据上仍然强」走一遍本章判据 | 942 | [`skill-juece-shu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/04-juece-shu/outputs/skill-juece-shu.md) |
 
 #### 第 5 章 · 深度不是层数，是每层都在换一次坐标
 
@@ -17019,8 +17019,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 深度不是层数，是每层都在换一次坐标 · 提示词 | — | 982 | [`prompt-05-shenjing-wangluo.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo/outputs/prompt-05-shenjing-wangluo.md) |
-| skill | 深度不是层数，是每层都在换一次坐标 | 深度不是层数，是每层都在换一次坐标——按「感知机与它的天花板 → 隐层做了什么：一次坐标变换 → 反向传播：链式法则的记账 → 为什么训不动：三件工程事」走一遍本章判据 | 885 | [`skill-shenjing-wangluo.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo/outputs/skill-shenjing-wangluo.md) |
+| prompt | 深度不是层数，是每层都在换一次坐标 · 提示词 | — | 967 | [`prompt-05-shenjing-wangluo.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo/outputs/prompt-05-shenjing-wangluo.md) |
+| skill | 深度不是层数，是每层都在换一次坐标 | 深度不是层数，是每层都在换一次坐标——按「感知机与它的天花板 → 隐层做了什么：一次坐标变换 → 反向传播：链式法则的记账 → 为什么训不动：三件工程事」走一遍本章判据 | 866 | [`skill-shenjing-wangluo.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/05-shenjing-wangluo/outputs/skill-shenjing-wangluo.md) |
 
 #### 第 6 章 · 间隔是几何，不是分数
 
@@ -17028,8 +17028,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 间隔是几何，不是分数 · 提示词 | — | 951 | [`prompt-06-zhichi-xiangliang-ji.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji/outputs/prompt-06-zhichi-xiangliang-ji.md) |
-| skill | 间隔是几何，不是分数 | 间隔是几何，不是分数——按「从「分开」到「分得开」 → 对偶：为什么这个形式这么重要 → 核技巧：把内积换掉 → 软间隔：允许错，但要标价」走一遍本章判据 | 865 | [`skill-zhichi-xiangliang-ji.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji/outputs/skill-zhichi-xiangliang-ji.md) |
+| prompt | 间隔是几何，不是分数 · 提示词 | — | 1021 | [`prompt-06-zhichi-xiangliang-ji.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji/outputs/prompt-06-zhichi-xiangliang-ji.md) |
+| skill | 间隔是几何，不是分数 | 间隔是几何，不是分数——按「从「分开」到「分得开」 → 对偶：为什么这个形式这么重要 → 核技巧：把内积换掉 → 软间隔：允许错，但要标价」走一遍本章判据 | 931 | [`skill-zhichi-xiangliang-ji.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/06-zhichi-xiangliang-ji/outputs/skill-zhichi-xiangliang-ji.md) |
 
 #### 第 7 章 · 先验不是偏见，是还没看到数据时你唯一能拿出的东西
 
@@ -17037,8 +17037,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 先验不是偏见，是还没看到数据时你唯一能拿出的东西 · 提示词 | — | 1041 | [`prompt-07-beiyesi-fenleiqiu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/prompt-07-beiyesi-fenleiqiu.md) |
-| skill | 先验不是偏见，是还没看到数据时你唯一能拿出的东西 | 先验不是偏见，是还没看到数据时你唯一能拿出的东西——按「贝叶斯决策：后验最大化 → 朴素贝叶斯：一个错误的假设，为什么好用 → 零概率与平滑 → 放松独立性：半朴素贝叶斯」走一遍本章判据 | 938 | [`skill-beiyesi-fenleiqiu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/skill-beiyesi-fenleiqiu.md) |
+| prompt | 先验不是偏见，是还没看到数据时你唯一能拿出的东西 · 提示词 | — | 1016 | [`prompt-07-beiyesi-fenleiqiu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/prompt-07-beiyesi-fenleiqiu.md) |
+| skill | 先验不是偏见，是还没看到数据时你唯一能拿出的东西 | 先验不是偏见，是还没看到数据时你唯一能拿出的东西——按「贝叶斯决策：后验最大化 → 朴素贝叶斯：一个错误的假设，为什么好用 → 零概率与平滑 → 放松独立性：半朴素贝叶斯」走一遍本章判据 | 909 | [`skill-beiyesi-fenleiqiu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/skill-beiyesi-fenleiqiu.md) |
 
 #### 第 8 章 · 弱学习器不是凑数，是要它们错得不一样
 
@@ -17046,8 +17046,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 弱学习器不是凑数，是要它们错得不一样 · 提示词 | — | 1087 | [`prompt-08-jicheng-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/outputs/prompt-08-jicheng-xuexi.md) |
-| skill | 弱学习器不是凑数，是要它们错得不一样 | 弱学习器不是凑数，是要它们错得不一样——按「误差相关性的算术 → Bagging 与随机森林：降方差 → Boosting：降偏差 → GBDT：把残差当目标」走一遍本章判据 | 986 | [`skill-jicheng-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/outputs/skill-jicheng-xuexi.md) |
+| prompt | 弱学习器不是凑数，是要它们错得不一样 · 提示词 | — | 1009 | [`prompt-08-jicheng-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/outputs/prompt-08-jicheng-xuexi.md) |
+| skill | 弱学习器不是凑数，是要它们错得不一样 | 弱学习器不是凑数，是要它们错得不一样——按「误差相关性的算术 → Bagging 与随机森林：降方差 → Boosting：降偏差 → GBDT：把残差当目标」走一遍本章判据 | 904 | [`skill-jicheng-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/08-jicheng-xuexi/outputs/skill-jicheng-xuexi.md) |
 
 #### 第 9 章 · 没有标签的时候，「相似」是你唯一还能定义的东西
 
@@ -17055,8 +17055,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 没有标签的时候，「相似」是你唯一还能定义的东西 · 提示词 | — | 958 | [`prompt-09-julei.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei/outputs/prompt-09-julei.md) |
-| skill | 没有标签的时候，「相似」是你唯一还能定义的东西 | 没有标签的时候，「相似」是你唯一还能定义的东西——按「性能度量：外部与内部，两套不能混用 → k-means：原型聚类与它的三个假设 → 密度与层次：两种不假设形状的做法 → 高斯混合：软分配的代价与收益」走一遍本章判据 | 844 | [`skill-julei.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei/outputs/skill-julei.md) |
+| prompt | 没有标签的时候，「相似」是你唯一还能定义的东西 · 提示词 | — | 950 | [`prompt-09-julei.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei/outputs/prompt-09-julei.md) |
+| skill | 没有标签的时候，「相似」是你唯一还能定义的东西 | 没有标签的时候，「相似」是你唯一还能定义的东西——按「性能度量：外部与内部，两套不能混用 → k-means：原型聚类与它的三个假设 → 密度与层次：两种不假设形状的做法 → 高斯混合：软分配的代价与收益」走一遍本章判据 | 832 | [`skill-julei.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/09-julei/outputs/skill-julei.md) |
 
 #### 第 10 章 · 降维不是丢信息，是换一组能算距离的坐标
 
@@ -17064,8 +17064,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 降维不是丢信息，是换一组能算距离的坐标 · 提示词 | — | 970 | [`prompt-10-jiangwei-yu-duliang.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/prompt-10-jiangwei-yu-duliang.md) |
-| skill | 降维不是丢信息，是换一组能算距离的坐标 | 降维不是丢信息，是换一组能算距离的坐标——按「维数灾难：距离为什么会失效 → PCA：最大化方差 = 最小化重构误差 → 核化 PCA 与流形学习 → 度量学习：让距离服从任务」走一遍本章判据 | 873 | [`skill-jiangwei-yu-duliang.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/skill-jiangwei-yu-duliang.md) |
+| prompt | 降维不是丢信息，是换一组能算距离的坐标 · 提示词 | — | 981 | [`prompt-10-jiangwei-yu-duliang.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/prompt-10-jiangwei-yu-duliang.md) |
+| skill | 降维不是丢信息，是换一组能算距离的坐标 | 降维不是丢信息，是换一组能算距离的坐标——按「维数灾难：距离为什么会失效 → PCA：最大化方差 = 最小化重构误差 → 核化 PCA 与流形学习 → 度量学习：让距离服从任务」走一遍本章判据 | 880 | [`skill-jiangwei-yu-duliang.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/skill-jiangwei-yu-duliang.md) |
 
 #### 第 11 章 · 稀疏不是省参数，是把「不重要」变成可检验的零
 
@@ -17073,8 +17073,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 稀疏不是省参数，是把「不重要」变成可检验的零 · 提示词 | — | 929 | [`prompt-11-tezheng-xuanze-yu-xishu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu/outputs/prompt-11-tezheng-xuanze-yu-xishu.md) |
-| skill | 稀疏不是省参数，是把「不重要」变成可检验的零 | 稀疏不是省参数，是把「不重要」变成可检验的零——按「三种范式：代价差一个量级 → 为什么 $L_1$ 产生零而 $L_2$ 不产生 → Lasso 的算例与 $\lambda$ 路径 → 稀疏的代价：不稳定性与相关特征组」走一遍本章判据 | 833 | [`skill-tezheng-xuanze-yu-xishu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu/outputs/skill-tezheng-xuanze-yu-xishu.md) |
+| prompt | 稀疏不是省参数，是把「不重要」变成可检验的零 · 提示词 | — | 951 | [`prompt-11-tezheng-xuanze-yu-xishu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu/outputs/prompt-11-tezheng-xuanze-yu-xishu.md) |
+| skill | 稀疏不是省参数，是把「不重要」变成可检验的零 | 稀疏不是省参数，是把「不重要」变成可检验的零——按「三种范式：代价差一个量级 → 为什么 $L_1$ 产生零而 $L_2$ 不产生 → Lasso 的算例与 $\lambda$ 路径 → 稀疏的代价：不稳定性与相关特征组」走一遍本章判据 | 851 | [`skill-tezheng-xuanze-yu-xishu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/11-tezheng-xuanze-yu-xishu/outputs/skill-tezheng-xuanze-yu-xishu.md) |
 
 #### 第 12 章 · 泛化界不是承诺，是最坏情况下你还剩多少
 
@@ -17082,8 +17082,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 泛化界不是承诺，是最坏情况下你还剩多少 · 提示词 | — | 1118 | [`prompt-12-jisuan-xuexi-lilun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun/outputs/prompt-12-jisuan-xuexi-lilun.md) |
-| skill | 泛化界不是承诺，是最坏情况下你还剩多少 | 泛化界不是承诺，是最坏情况下你还剩多少——按「PAC：什么算「学会了」 → 有限假设空间：Hoeffding 加 union bound → VC 维：无限假设空间怎么数 → 界的松紧：为什么理论界用不上」走一遍本章判据 | 1020 | [`skill-jisuan-xuexi-lilun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun/outputs/skill-jisuan-xuexi-lilun.md) |
+| prompt | 泛化界不是承诺，是最坏情况下你还剩多少 · 提示词 | — | 1161 | [`prompt-12-jisuan-xuexi-lilun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun/outputs/prompt-12-jisuan-xuexi-lilun.md) |
+| skill | 泛化界不是承诺，是最坏情况下你还剩多少 | 泛化界不是承诺，是最坏情况下你还剩多少——按「PAC：什么算「学会了」 → 有限假设空间：Hoeffding 加 union bound → VC 维：无限假设空间怎么数 → 界的松紧：为什么理论界用不上」走一遍本章判据 | 1059 | [`skill-jisuan-xuexi-lilun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/12-jisuan-xuexi-lilun/outputs/skill-jisuan-xuexi-lilun.md) |
 
 #### 第 13 章 · 未标注数据不是免费的，它买的是「流形假设」
 
@@ -17091,8 +17091,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 未标注数据不是免费的，它买的是「流形假设」 · 提示词 | — | 981 | [`prompt-13-banyou-jian-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi/outputs/prompt-13-banyou-jian-xuexi.md) |
-| skill | 未标注数据不是免费的，它买的是「流形假设」 | 未标注数据不是免费的，它买的是「流形假设」——按「三个假设：所有半监督方法都建立在这上面 → 生成式方法：把未标注样本当隐变量 → 半监督 SVM 与图方法 → 分歧法：用两个视角互相教」走一遍本章判据 | 880 | [`skill-banyou-jian-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi/outputs/skill-banyou-jian-xuexi.md) |
+| prompt | 未标注数据不是免费的，它买的是「流形假设」 · 提示词 | — | 955 | [`prompt-13-banyou-jian-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi/outputs/prompt-13-banyou-jian-xuexi.md) |
+| skill | 未标注数据不是免费的，它买的是「流形假设」 | 未标注数据不是免费的，它买的是「流形假设」——按「三个假设：所有半监督方法都建立在这上面 → 生成式方法：把未标注样本当隐变量 → 半监督 SVM 与图方法 → 分歧法：用两个视角互相教」走一遍本章判据 | 850 | [`skill-banyou-jian-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/13-banyou-jian-xuexi/outputs/skill-banyou-jian-xuexi.md) |
 
 #### 第 14 章 · 图不是画给人看的，是用来读条件独立的
 
@@ -17100,8 +17100,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 图不是画给人看的，是用来读条件独立的 · 提示词 | — | 1029 | [`prompt-14-gailv-tu-moxing.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing/outputs/prompt-14-gailv-tu-moxing.md) |
-| skill | 图不是画给人看的，是用来读条件独立的 | 图不是画给人看的，是用来读条件独立的——按「有向图：贝叶斯网的分解 → d-分离：在图上读条件独立 → 推断：变量消去与它的代价 → HMM：一条链上的推断」走一遍本章判据 | 929 | [`skill-gailv-tu-moxing.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing/outputs/skill-gailv-tu-moxing.md) |
+| prompt | 图不是画给人看的，是用来读条件独立的 · 提示词 | — | 928 | [`prompt-14-gailv-tu-moxing.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing/outputs/prompt-14-gailv-tu-moxing.md) |
+| skill | 图不是画给人看的，是用来读条件独立的 | 图不是画给人看的，是用来读条件独立的——按「有向图：贝叶斯网的分解 → d-分离：在图上读条件独立 → 推断：变量消去与它的代价 → HMM：一条链上的推断」走一遍本章判据 | 824 | [`skill-gailv-tu-moxing.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/14-gailv-tu-moxing/outputs/skill-gailv-tu-moxing.md) |
 
 #### 第 15 章 · 规则的代价不是条数，是它覆盖了多少不该覆盖的
 
@@ -17109,8 +17109,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 规则的代价不是条数，是它覆盖了多少不该覆盖的 · 提示词 | — | 989 | [`prompt-15-guize-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi/outputs/prompt-15-guize-xuexi.md) |
-| skill | 规则的代价不是条数，是它覆盖了多少不该覆盖的 | 规则的代价不是条数，是它覆盖了多少不该覆盖的——按「规则的四个量 → Learn-One-Rule：从一般到特殊 → 序贯覆盖与 RIPPER 的剪枝 → 一阶规则：FOIL 与 ILP」走一遍本章判据 | 881 | [`skill-guize-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi/outputs/skill-guize-xuexi.md) |
+| prompt | 规则的代价不是条数，是它覆盖了多少不该覆盖的 · 提示词 | — | 1029 | [`prompt-15-guize-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi/outputs/prompt-15-guize-xuexi.md) |
+| skill | 规则的代价不是条数，是它覆盖了多少不该覆盖的 | 规则的代价不是条数，是它覆盖了多少不该覆盖的——按「规则的四个量 → Learn-One-Rule：从一般到特殊 → 序贯覆盖与 RIPPER 的剪枝 → 一阶规则：FOIL 与 ILP」走一遍本章判据 | 917 | [`skill-guize-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/15-guize-xuexi/outputs/skill-guize-xuexi.md) |
 
 #### 第 16 章 · 回报不是奖励的累加，是折现后的和
 
@@ -17118,8 +17118,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 回报不是奖励的累加，是折现后的和 · 提示词 | — | 951 | [`prompt-16-qianghua-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi/outputs/prompt-16-qianghua-xuexi.md) |
-| skill | 回报不是奖励的累加，是折现后的和 | 回报不是奖励的累加，是折现后的和——按「MDP：五个元素把问题钉死 → 值函数与 Bellman 方程 → 值迭代：一个能手算的完整例子 → 无模型：TD 与 Q-learning」走一遍本章判据 | 852 | [`skill-qianghua-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi/outputs/skill-qianghua-xuexi.md) |
+| prompt | 回报不是奖励的累加，是折现后的和 · 提示词 | — | 1007 | [`prompt-16-qianghua-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi/outputs/prompt-16-qianghua-xuexi.md) |
+| skill | 回报不是奖励的累加，是折现后的和 | 回报不是奖励的累加，是折现后的和——按「MDP：五个元素把问题钉死 → 值函数与 Bellman 方程 → 值迭代：一个能手算的完整例子 → 无模型：TD 与 Q-learning」走一遍本章判据 | 904 | [`skill-qianghua-xuexi.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/16-qianghua-xuexi/outputs/skill-qianghua-xuexi.md) |
 
 ### 中医信息学
 
@@ -17131,8 +17131,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 三元结构：中医信息学的第三根支柱是语义，不是算力 · 提示词 | — | 1059 | [`prompt-01-d1.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/01-d1/outputs/prompt-01-d1.md) |
-| skill | 三元结构：中医信息学的第三根支柱是语义，不是算力 | 三元结构：中医信息学的第三根支柱是语义，不是算力——按「两个支点立不住：四种歧义 → 受控词表的四件套 → 三件工具各管一段：分类法、词表、本体 → 词表好不好，用一致性测」走一遍本章判据 | 940 | [`skill-d1.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/01-d1/outputs/skill-d1.md) |
+| prompt | 三元结构：中医信息学的第三根支柱是语义，不是算力 · 提示词 | — | 1051 | [`prompt-01-d1.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/01-d1/outputs/prompt-01-d1.md) |
+| skill | 三元结构：中医信息学的第三根支柱是语义，不是算力 | 三元结构：中医信息学的第三根支柱是语义，不是算力——按「两个支点立不住：四种歧义 → 受控词表的四件套 → 三件工具各管一段：分类法、词表、本体 → 词表好不好，用一致性测」走一遍本章判据 | 928 | [`skill-d1.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/01-d1/outputs/skill-d1.md) |
 
 #### 第 2 章 · 学科定位：研究对象是信息的运动，不是计算机在中医里的用法
 
@@ -17140,8 +17140,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 学科定位：研究对象是信息的运动，不是计算机在中医里的用法 · 提示词 | — | 923 | [`prompt-02-d2.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/02-d2/outputs/prompt-02-d2.md) |
-| skill | 学科定位：研究对象是信息的运动，不是计算机在中医里的用法 | 学科定位：研究对象是信息的运动，不是计算机在中医里的用法——按「定义里有两个关键词，缺一个就跑偏 → 三段分期：产物不一样，判据也不一样 → 信息特征框架：四条特征，四条工程后果 → 方法学主链：四级台阶，四种判据」走一遍本章判据 | 800 | [`skill-d2.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/02-d2/outputs/skill-d2.md) |
+| prompt | 学科定位：研究对象是信息的运动，不是计算机在中医里的用法 · 提示词 | — | 933 | [`prompt-02-d2.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/02-d2/outputs/prompt-02-d2.md) |
+| skill | 学科定位：研究对象是信息的运动，不是计算机在中医里的用法 | 学科定位：研究对象是信息的运动，不是计算机在中医里的用法——按「定义里有两个关键词，缺一个就跑偏 → 三段分期：产物不一样，判据也不一样 → 信息特征框架：四条特征，四条工程后果 → 方法学主链：四级台阶，四种判据」走一遍本章判据 | 806 | [`skill-d2.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/02-d2/outputs/skill-d2.md) |
 
 #### 第 3 章 · 标准化：标准不是一份文档，是代码里的枚举与校验
 
@@ -17149,8 +17149,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 标准化：标准不是一份文档，是代码里的枚举与校验 · 提示词 | — | 1013 | [`prompt-03-d3.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/03-d3/outputs/prompt-03-d3.md) |
-| skill | 标准化：标准不是一份文档，是代码里的枚举与校验 | 标准化：标准不是一份文档，是代码里的枚举与校验——按「「对不上号」分三层，修法各不相同 → 编码体系是分层的，不能指望一套码管到底 → 数据元：把「一个字段」定义到别人能复现 → 表示的三个层次：从字符串到可校验的结构」走一遍本章判据 | 895 | [`skill-d3.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/03-d3/outputs/skill-d3.md) |
+| prompt | 标准化：标准不是一份文档，是代码里的枚举与校验 · 提示词 | — | 1098 | [`prompt-03-d3.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/03-d3/outputs/prompt-03-d3.md) |
+| skill | 标准化：标准不是一份文档，是代码里的枚举与校验 | 标准化：标准不是一份文档，是代码里的枚举与校验——按「「对不上号」分三层，修法各不相同 → 编码体系是分层的，不能指望一套码管到底 → 数据元：把「一个字段」定义到别人能复现 → 表示的三个层次：从字符串到可校验的结构」走一遍本章判据 | 976 | [`skill-d3.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/03-d3/outputs/skill-d3.md) |
 
 #### 第 4 章 · 挖掘：lift = 103 的规则，多半是语料太小的幻觉
 
@@ -17158,8 +17158,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 挖掘：lift = 103 的规则，多半是语料太小的幻觉 · 提示词 | — | 902 | [`prompt-04-d4.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/04-d4/outputs/prompt-04-d4.md) |
-| skill | 挖掘：lift = 103 的规则，多半是语料太小的幻觉 | 挖掘：lift = 103 的规则，多半是语料太小的幻觉——按「四级台阶：先有召回，才谈发现 → 检索三件套：TF-IDF、字符 n-gram、融合排序 → 关联规则：三个量，一个陷阱 → 聚类与降维：稀疏集合要换相似度」走一遍本章判据 | 782 | [`skill-d4.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/04-d4/outputs/skill-d4.md) |
+| prompt | 挖掘：lift = 103 的规则，多半是语料太小的幻觉 · 提示词 | — | 1016 | [`prompt-04-d4.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/04-d4/outputs/prompt-04-d4.md) |
+| skill | 挖掘：lift = 103 的规则，多半是语料太小的幻觉 | 挖掘：lift = 103 的规则，多半是语料太小的幻觉——按「四级台阶：先有召回，才谈发现 → 检索三件套：TF-IDF、字符 n-gram、融合排序 → 关联规则：三个量，一个陷阱 → 聚类与降维：稀疏集合要换相似度」走一遍本章判据 | 892 | [`skill-d4.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/04-d4/outputs/skill-d4.md) |
 
 #### 第 5 章 · 学科建设：先保资源、再做挖掘，这个顺序颠倒就全盘皆输
 
@@ -17167,8 +17167,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 学科建设：先保资源、再做挖掘，这个顺序颠倒就全盘皆输 · 提示词 | — | 858 | [`prompt-05-d5.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/05-d5/outputs/prompt-05-d5.md) |
-| skill | 学科建设：先保资源、再做挖掘，这个顺序颠倒就全盘皆输 | 学科建设：先保资源、再做挖掘，这个顺序颠倒就全盘皆输——按「两个「脱节」是可检验的，不是口号 → 成果清单不是荣誉榜，是路径的证据链 → 底座标准与应用标准：先修哪一层 → 人才：能力清单比头衔清单有用」走一遍本章判据 | 737 | [`skill-d5.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/05-d5/outputs/skill-d5.md) |
+| prompt | 学科建设：先保资源、再做挖掘，这个顺序颠倒就全盘皆输 · 提示词 | — | 903 | [`prompt-05-d5.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/05-d5/outputs/prompt-05-d5.md) |
+| skill | 学科建设：先保资源、再做挖掘，这个顺序颠倒就全盘皆输 | 学科建设：先保资源、再做挖掘，这个顺序颠倒就全盘皆输——按「两个「脱节」是可检验的，不是口号 → 成果清单不是荣誉榜，是路径的证据链 → 底座标准与应用标准：先修哪一层 → 人才：能力清单比头衔清单有用」走一遍本章判据 | 778 | [`skill-d5.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/05-d5/outputs/skill-d5.md) |
 
 #### 第 6 章 · 临床信息：采集负担决定数据质量，其余都是补救
 
@@ -17176,8 +17176,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 临床信息：采集负担决定数据质量，其余都是补救 · 提示词 | — | 941 | [`prompt-06-d6.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/06-d6/outputs/prompt-06-d6.md) |
-| skill | 临床信息：采集负担决定数据质量，其余都是补救 | 临床信息：采集负担决定数据质量，其余都是补救——按「三类结构，与三种「应付式录入」的指纹 → 质量控制分两条线，36 项问题要分级 → 存储与管理：三层分置，主索引为锚 → 整合：四条原则，两条路线」走一遍本章判据 | 824 | [`skill-d6.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/06-d6/outputs/skill-d6.md) |
+| prompt | 临床信息：采集负担决定数据质量，其余都是补救 · 提示词 | — | 930 | [`prompt-06-d6.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/06-d6/outputs/prompt-06-d6.md) |
+| skill | 临床信息：采集负担决定数据质量，其余都是补救 | 临床信息：采集负担决定数据质量，其余都是补救——按「三类结构，与三种「应付式录入」的指纹 → 质量控制分两条线，36 项问题要分级 → 存储与管理：三层分置，主索引为锚 → 整合：四条原则，两条路线」走一遍本章判据 | 809 | [`skill-d6.md`](../departments/07-zhineng/17-zhongyi-xinxi-xue/chapters/06-d6/outputs/skill-d6.md) |
 
 ### 工程实践与系统交付
 
@@ -17349,8 +17349,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四区不是四个器官，是四个入口：一本书凭什么装得下耳鼻咽喉口齿 · 提示词 | — | 984 | [`prompt-01-e11.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/01-e11/outputs/prompt-01-e11.md) |
-| skill | 四区不是四个器官，是四个入口：一本书凭什么装得下耳鼻咽喉口齿 | 四区不是四个器官，是四个入口：一本书凭什么装得下耳鼻咽喉口齿——按「位置：上不过颅底，下不过颈椎 → 共享结构：三种共享，三条病路 → 共享干线：一条病路，三个出口 → 脏腑归属：三条靠管道，一条靠「髓」」走一遍本章判据 | 857 | [`skill-e11.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/01-e11/outputs/skill-e11.md) |
+| prompt | 四区不是四个器官，是四个入口：一本书凭什么装得下耳鼻咽喉口齿 · 提示词 | — | 1000 | [`prompt-01-e11.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/01-e11/outputs/prompt-01-e11.md) |
+| skill | 四区不是四个器官，是四个入口：一本书凭什么装得下耳鼻咽喉口齿 | 四区不是四个器官，是四个入口：一本书凭什么装得下耳鼻咽喉口齿——按「位置：上不过颅底，下不过颈椎 → 共享结构：三种共享，三条病路 → 共享干线：一条病路，三个出口 → 脏腑归属：三条靠管道，一条靠「髓」」走一遍本章判据 | 869 | [`skill-e11.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/01-e11/outputs/skill-e11.md) |
 
 #### 第 2 章 · 耳：三段两层膜，看得见的边界在鼓膜就断了
 
@@ -17358,8 +17358,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 耳：三段两层膜，看得见的边界在鼓膜就断了 · 提示词 | — | 950 | [`prompt-02-e12.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/02-e12/outputs/prompt-02-e12.md) |
-| skill | 耳：三段两层膜，看得见的边界在鼓膜就断了 | 耳：三段两层膜，看得见的边界在鼓膜就断了——按「总纲：三段各做一件事，两个界面各是一层膜 → 外耳：两段、一个弯、两处血供薄弱 → 中耳：六壁是一张并发症的路由表 → 中耳不是一台变压器，它是一个有进有出的腔」走一遍本章判据 | 833 | [`skill-e12.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/02-e12/outputs/skill-e12.md) |
+| prompt | 耳：三段两层膜，看得见的边界在鼓膜就断了 · 提示词 | — | 972 | [`prompt-02-e12.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/02-e12/outputs/prompt-02-e12.md) |
+| skill | 耳：三段两层膜，看得见的边界在鼓膜就断了 | 耳：三段两层膜，看得见的边界在鼓膜就断了——按「总纲：三段各做一件事，两个界面各是一层膜 → 外耳：两段、一个弯、两处血供薄弱 → 中耳：六壁是一张并发症的路由表 → 中耳不是一台变压器，它是一个有进有出的腔」走一遍本章判据 | 851 | [`skill-e12.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/02-e12/outputs/skill-e12.md) |
 
 #### 第 3 章 · 鼻与鼻窦：一条路、四间挂屋，滞留是链不是点
 
@@ -17367,8 +17367,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 鼻与鼻窦：一条路、四间挂屋，滞留是链不是点 · 提示词 | — | 982 | [`prompt-03-e13.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/03-e13/outputs/prompt-03-e13.md) |
-| skill | 鼻与鼻窦：一条路、四间挂屋，滞留是链不是点 | 鼻与鼻窦：一条路、四间挂屋，滞留是链不是点——按「三个腔、两个门户：先把地界划清 → 鼻腔四壁：每一面各有各的危险 → 两片黏膜：一片闻味，一片送痰 → 四组窦与窦口鼻道复合体：滞留是怎么形成的」走一遍本章判据 | 864 | [`skill-e13.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/03-e13/outputs/skill-e13.md) |
+| prompt | 鼻与鼻窦：一条路、四间挂屋，滞留是链不是点 · 提示词 | — | 935 | [`prompt-03-e13.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/03-e13/outputs/prompt-03-e13.md) |
+| skill | 鼻与鼻窦：一条路、四间挂屋，滞留是链不是点 | 鼻与鼻窦：一条路、四间挂屋，滞留是链不是点——按「三个腔、两个门户：先把地界划清 → 鼻腔四壁：每一面各有各的危险 → 两片黏膜：一片闻味，一片送痰 → 四组窦与窦口鼻道复合体：滞留是怎么形成的」走一遍本章判据 | 813 | [`skill-e13.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/03-e13/outputs/skill-e13.md) |
 
 #### 第 4 章 · 咽喉：一条共用的管子，四处分岔与一个不能迟半拍的关门动作
 
@@ -17376,8 +17376,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 咽喉：一条共用的管子，四处分岔与一个不能迟半拍的关门动作 · 提示词 | — | 1035 | [`prompt-04-e14.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/04-e14/outputs/prompt-04-e14.md) |
-| skill | 咽喉：一条共用的管子，四处分岔与一个不能迟半拍的关门动作 | 咽喉：一条共用的管子，四处分岔与一个不能迟半拍的关门动作——按「咽与喉：通道与门房 → 咽壁与三个间隙：管壁之外的三层危险 → 咽淋巴环：把哨卡设在分流口 → 喉的支架与腔：一个可以开合的盒子」走一遍本章判据 | 910 | [`skill-e14.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/04-e14/outputs/skill-e14.md) |
+| prompt | 咽喉：一条共用的管子，四处分岔与一个不能迟半拍的关门动作 · 提示词 | — | 1047 | [`prompt-04-e14.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/04-e14/outputs/prompt-04-e14.md) |
+| skill | 咽喉：一条共用的管子，四处分岔与一个不能迟半拍的关门动作 | 咽喉：一条共用的管子，四处分岔与一个不能迟半拍的关门动作——按「咽与喉：通道与门房 → 咽壁与三个间隙：管壁之外的三层危险 → 咽淋巴环：把哨卡设在分流口 → 喉的支架与腔：一个可以开合的盒子」走一遍本章判据 | 918 | [`skill-e14.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/04-e14/outputs/skill-e14.md) |
 
 #### 第 5 章 · 口腔与涎腺：三套坐标，记不住坐标就只剩「嘴里有个地方」
 
@@ -17385,8 +17385,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 口腔与涎腺：三套坐标，记不住坐标就只剩「嘴里有个地方」 · 提示词 | — | 918 | [`prompt-05-e15.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/05-e15/outputs/prompt-05-e15.md) |
-| skill | 口腔与涎腺：三套坐标，记不住坐标就只剩「嘴里有个地方」 | 口腔与涎腺：三套坐标，记不住坐标就只剩「嘴里有个地方」——按「一腔两部：壁比腔重要 → 牙与牙周：一套能反推的坐标 → 舌与口底：一条界沟，两套支配 → 涎腺：三对腺，三条管口」走一遍本章判据 | 794 | [`skill-e15.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/05-e15/outputs/skill-e15.md) |
+| prompt | 口腔与涎腺：三套坐标，记不住坐标就只剩「嘴里有个地方」 · 提示词 | — | 941 | [`prompt-05-e15.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/05-e15/outputs/prompt-05-e15.md) |
+| skill | 口腔与涎腺：三套坐标，记不住坐标就只剩「嘴里有个地方」 | 口腔与涎腺：三套坐标，记不住坐标就只剩「嘴里有个地方」——按「一腔两部：壁比腔重要 → 牙与牙周：一套能反推的坐标 → 舌与口底：一条界沟，两套支配 → 涎腺：三对腺，三条管口」走一遍本章判据 | 813 | [`skill-e15.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/05-e15/outputs/skill-e15.md) |
 
 #### 第 6 章 · 神经与血管：给一句模糊的症状配一条可追的线
 
@@ -17394,8 +17394,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 神经与血管：给一句模糊的症状配一条可追的线 · 提示词 | — | 1040 | [`prompt-06-e16.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/06-e16/outputs/prompt-06-e16.md) |
-| skill | 神经与血管：给一句模糊的症状配一条可追的线 | 神经与血管：给一句模糊的症状配一条可追的线——按「五条线与一条不能混的界线 → 三叉与面神经：三个孔排成一条垂线，一处核界分开两类面瘫 → 九、十、十二：走法决定命运 → 味觉与分泌：纤维搭车，账要分开记」走一遍本章判据 | 922 | [`skill-e16.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/06-e16/outputs/skill-e16.md) |
+| prompt | 神经与血管：给一句模糊的症状配一条可追的线 · 提示词 | — | 1004 | [`prompt-06-e16.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/06-e16/outputs/prompt-06-e16.md) |
+| skill | 神经与血管：给一句模糊的症状配一条可追的线 | 神经与血管：给一句模糊的症状配一条可追的线——按「五条线与一条不能混的界线 → 三叉与面神经：三个孔排成一条垂线，一处核界分开两类面瘫 → 九、十、十二：走法决定命运 → 味觉与分泌：纤维搭车，账要分开记」走一遍本章判据 | 882 | [`skill-e16.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/06-e16/outputs/skill-e16.md) |
 
 #### 第 7 章 · 生理：功能拆得开，症状才反推得回去
 
@@ -17403,8 +17403,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 生理：功能拆得开，症状才反推得回去 · 提示词 | — | 955 | [`prompt-07-e17.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/07-e17/outputs/prompt-07-e17.md) |
-| skill | 生理：功能拆得开，症状才反推得回去 | 生理：功能拆得开，症状才反推得回去——按「七个词换成七条通路 → 声传导与感音：骨导是一次对照实验 → 平衡：三路输入，三路输出，一份比对 → 鼻：三个动作，一条周期」走一遍本章判据 | 841 | [`skill-e17.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/07-e17/outputs/skill-e17.md) |
+| prompt | 生理：功能拆得开，症状才反推得回去 · 提示词 | — | 893 | [`prompt-07-e17.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/07-e17/outputs/prompt-07-e17.md) |
+| skill | 生理：功能拆得开，症状才反推得回去 | 生理：功能拆得开，症状才反推得回去——按「七个词换成七条通路 → 声传导与感音：骨导是一次对照实验 → 平衡：三路输入，三路输出，一份比对 → 鼻：三个动作，一条周期」走一遍本章判据 | 775 | [`skill-e17.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/07-e17/outputs/skill-e17.md) |
 
 #### 第 8 章 · 检查法：每一个「未见异常」都得带一个范围
 
@@ -17412,8 +17412,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 检查法：每一个「未见异常」都得带一个范围 · 提示词 | — | 950 | [`prompt-08-e18.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/08-e18/outputs/prompt-08-e18.md) |
-| skill | 检查法：每一个「未见异常」都得带一个范围 | 检查法：每一个「未见异常」都得带一个范围——按「五个词：把清单换成问题 → 耳：耳镜看到鼓膜就停 → 听力学三项：测的是三件不同的事 → 鼻与咽喉：器械一换，换的是一层」走一遍本章判据 | 833 | [`skill-e18.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/08-e18/outputs/skill-e18.md) |
+| prompt | 检查法：每一个「未见异常」都得带一个范围 · 提示词 | — | 903 | [`prompt-08-e18.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/08-e18/outputs/prompt-08-e18.md) |
+| skill | 检查法：每一个「未见异常」都得带一个范围 | 检查法：每一个「未见异常」都得带一个范围——按「五个词：把清单换成问题 → 耳：耳镜看到鼓膜就停 → 听力学三项：测的是三件不同的事 → 鼻与咽喉：器械一换，换的是一层」走一遍本章判据 | 782 | [`skill-e18.md`](../departments/08-wuguan/01-erbihou-jiepou-shengli/chapters/08-e18/outputs/skill-e18.md) |
 
 ### 口腔解剖生理学
 
@@ -17425,8 +17425,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 口腔不是一个腔，是两间房加一道门 · 提示词 | — | 989 | [`prompt-01-e21.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/01-e21/outputs/prompt-01-e21.md) |
-| skill | 口腔不是一个腔，是两间房加一道门 | 口腔不是一个腔，是两间房加一道门——按「先划界：四壁、一道门、两间房 → 两间房的意义在引流方向，不在名称 → 四区各留一个定位点 → 两处「危险」与三路入口」走一遍本章判据 | 877 | [`skill-e21.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/01-e21/outputs/skill-e21.md) |
+| prompt | 口腔不是一个腔，是两间房加一道门 · 提示词 | — | 964 | [`prompt-01-e21.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/01-e21/outputs/prompt-01-e21.md) |
+| skill | 口腔不是一个腔，是两间房加一道门 | 口腔不是一个腔，是两间房加一道门——按「先划界：四壁、一道门、两间房 → 两间房的意义在引流方向，不在名称 → 四区各留一个定位点 → 两处「危险」与三路入口」走一遍本章判据 | 848 | [`skill-e21.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/01-e21/outputs/skill-e21.md) |
 
 #### 第 2 章 · 牙不是长在骨头里的，是挂在骨头上的
 
@@ -17434,8 +17434,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 牙不是长在骨头里的，是挂在骨头上的 · 提示词 | — | 985 | [`prompt-02-e22.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/02-e22/outputs/prompt-02-e22.md) |
-| skill | 牙不是长在骨头里的，是挂在骨头上的 | 牙不是长在骨头里的，是挂在骨头上的——按「三部与三个界面 → 四类牙：形态是受力的答案 → 牙位记录：三层逻辑与替牙期的三种状态 → 牙周四件：封套、悬吊、支持、外衣」走一遍本章判据 | 872 | [`skill-e22.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/02-e22/outputs/skill-e22.md) |
+| prompt | 牙不是长在骨头里的，是挂在骨头上的 · 提示词 | — | 1006 | [`prompt-02-e22.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/02-e22/outputs/prompt-02-e22.md) |
+| skill | 牙不是长在骨头里的，是挂在骨头上的 | 牙不是长在骨头里的，是挂在骨头上的——按「三部与三个界面 → 四类牙：形态是受力的答案 → 牙位记录：三层逻辑与替牙期的三种状态 → 牙周四件：封套、悬吊、支持、外衣」走一遍本章判据 | 889 | [`skill-e22.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/02-e22/outputs/skill-e22.md) |
 
 #### 第 3 章 · 上颌是一层薄壳，下颌是一条管子
 
@@ -17443,8 +17443,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 上颌是一层薄壳，下颌是一条管子 · 提示词 | — | 1028 | [`prompt-03-e23.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/03-e23/outputs/prompt-03-e23.md) |
-| skill | 上颌是一层薄壳，下颌是一条管子 | 上颌是一层薄壳，下颌是一条管子——按「上颌骨：一体四突，每一突都通着一个腔 → 窦底与后牙根：一层薄壁，三种结局 → 下颌骨：体、升支与一条管子 → 断在四处：力走向与肌牵引」走一遍本章判据 | 917 | [`skill-e23.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/03-e23/outputs/skill-e23.md) |
+| prompt | 上颌是一层薄壳，下颌是一条管子 · 提示词 | — | 1049 | [`prompt-03-e23.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/03-e23/outputs/prompt-03-e23.md) |
+| skill | 上颌是一层薄壳，下颌是一条管子 | 上颌是一层薄壳，下颌是一条管子——按「上颌骨：一体四突，每一突都通着一个腔 → 窦底与后牙根：一层薄壁，三种结局 → 下颌骨：体、升支与一条管子 → 断在四处：力走向与肌牵引」走一遍本章判据 | 934 | [`skill-e23.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/03-e23/outputs/skill-e23.md) |
 
 #### 第 4 章 · 下颌不是挂在关节窝里，是挂在盘上
 
@@ -17452,8 +17452,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 下颌不是挂在关节窝里，是挂在盘上 · 提示词 | — | 1128 | [`prompt-04-e24.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/04-e24/outputs/prompt-04-e24.md) |
-| skill | 下颌不是挂在关节窝里，是挂在盘上 | 下颌不是挂在关节窝里，是挂在盘上——按「四件套与上下两腔 → 盘髁三种关系：正常、可复、不可复 → 两个「咬到底」：正中关系与正中𬌗 → 运动与引导：谁在前，谁让路」走一遍本章判据 | 1016 | [`skill-e24.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/04-e24/outputs/skill-e24.md) |
+| prompt | 下颌不是挂在关节窝里，是挂在盘上 · 提示词 | — | 1146 | [`prompt-04-e24.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/04-e24/outputs/prompt-04-e24.md) |
+| skill | 下颌不是挂在关节窝里，是挂在盘上 | 下颌不是挂在关节窝里，是挂在盘上——按「四件套与上下两腔 → 盘髁三种关系：正常、可复、不可复 → 两个「咬到底」：正中关系与正中𬌗 → 运动与引导：谁在前，谁让路」走一遍本章判据 | 1030 | [`skill-e24.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/04-e24/outputs/skill-e24.md) |
 
 #### 第 5 章 · 腮腺是面神经的床，不是它的邻居
 
@@ -17461,8 +17461,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 腮腺是面神经的床，不是它的邻居 · 提示词 | — | 1065 | [`prompt-05-e25.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/05-e25/outputs/prompt-05-e25.md) |
-| skill | 腮腺是面神经的床，不是它的邻居 | 腮腺是面神经的床，不是它的邻居——按「三对大腺与四个开口 → 腮腺与面神经：五支与五个区 → 涎石为什么偏爱下颌下腺 → 三叉神经的三支与口内边界」走一遍本章判据 | 954 | [`skill-e25.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/05-e25/outputs/skill-e25.md) |
+| prompt | 腮腺是面神经的床，不是它的邻居 · 提示词 | — | 1086 | [`prompt-05-e25.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/05-e25/outputs/prompt-05-e25.md) |
+| skill | 腮腺是面神经的床，不是它的邻居 | 腮腺是面神经的床，不是它的邻居——按「三对大腺与四个开口 → 腮腺与面神经：五支与五个区 → 涎石为什么偏爱下颌下腺 → 三叉神经的三支与口内边界」走一遍本章判据 | 971 | [`skill-e25.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/05-e25/outputs/skill-e25.md) |
 
 #### 第 6 章 · 咀嚼是同一套五相，吞咽是四道闸门
 
@@ -17470,8 +17470,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 咀嚼是同一套五相，吞咽是四道闸门 · 提示词 | — | 929 | [`prompt-06-e26.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/06-e26/outputs/prompt-06-e26.md) |
-| skill | 咀嚼是同一套五相，吞咽是四道闸门 | 咀嚼是同一套五相，吞咽是四道闸门——按「咀嚼周期的五相 → 咀嚼力与咀嚼效率：三个上限，不是一条曲线 → 吞咽三期与口腔期的交接 → 误吸与四道保护」走一遍本章判据 | 817 | [`skill-e26.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/06-e26/outputs/skill-e26.md) |
+| prompt | 咀嚼是同一套五相，吞咽是四道闸门 · 提示词 | — | 950 | [`prompt-06-e26.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/06-e26/outputs/prompt-06-e26.md) |
+| skill | 咀嚼是同一套五相，吞咽是四道闸门 | 咀嚼是同一套五相，吞咽是四道闸门——按「咀嚼周期的五相 → 咀嚼力与咀嚼效率：三个上限，不是一条曲线 → 吞咽三期与口腔期的交接 → 误吸与四道保护」走一遍本章判据 | 834 | [`skill-e26.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/06-e26/outputs/skill-e26.md) |
 
 #### 第 7 章 · 牙痛说不准位置，不是患者不会说
 
@@ -17479,8 +17479,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 牙痛说不准位置，不是患者不会说 · 提示词 | — | 1005 | [`prompt-07-e27.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/07-e27/outputs/prompt-07-e27.md) |
-| skill | 牙痛说不准位置，不是患者不会说 | 牙痛说不准位置，不是患者不会说——按「四种感觉在口腔里分布不均 → 牙痛为什么定不准 → 味蕾分布与四条通路 → 味觉异常的四类与一处陷阱」走一遍本章判据 | 894 | [`skill-e27.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/07-e27/outputs/skill-e27.md) |
+| prompt | 牙痛说不准位置，不是患者不会说 · 提示词 | — | 1102 | [`prompt-07-e27.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/07-e27/outputs/prompt-07-e27.md) |
+| skill | 牙痛说不准位置，不是患者不会说 | 牙痛说不准位置，不是患者不会说——按「四种感觉在口腔里分布不均 → 牙痛为什么定不准 → 味蕾分布与四条通路 → 味觉异常的四类与一处陷阱」走一遍本章判据 | 987 | [`skill-e27.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/07-e27/outputs/skill-e27.md) |
 
 #### 第 8 章 · 检查不是看一遍，是五个动作各答一问
 
@@ -17488,8 +17488,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 检查不是看一遍，是五个动作各答一问 · 提示词 | — | 1044 | [`prompt-08-e28.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/08-e28/outputs/prompt-08-e28.md) |
-| skill | 检查不是看一遍，是五个动作各答一问 | 检查不是看一遍，是五个动作各答一问——按「五个动作，各答一问 → 张口度与关节：三个动作代替一堆描述 → 记录：从「一句话」到「可复现」 → 三种口径的差异」走一遍本章判据 | 931 | [`skill-e28.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/08-e28/outputs/skill-e28.md) |
+| prompt | 检查不是看一遍，是五个动作各答一问 · 提示词 | — | 1065 | [`prompt-08-e28.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/08-e28/outputs/prompt-08-e28.md) |
+| skill | 检查不是看一遍，是五个动作各答一问 | 检查不是看一遍，是五个动作各答一问——按「五个动作，各答一问 → 张口度与关节：三个动作代替一堆描述 → 记录：从「一句话」到「可复现」 → 三种口径的差异」走一遍本章判据 | 948 | [`skill-e28.md`](../departments/08-wuguan/02-kouqiang-jiepou-shengli/chapters/08-e28/outputs/skill-e28.md) |
 
 ### 中医面部望诊学
 
@@ -17595,8 +17595,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 视力与对比敏感度：1.0 测的是曲线的尾巴 · 提示词 | — | 687 | [`prompt-03-e43.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/outputs/prompt-03-e43.md) |
-| skill | 视力与对比敏感度：1.0 测的是曲线的尾巴 | 视力与对比敏感度：1.0 测的是曲线的尾巴——按「视力表的刻度是视角 → 0 只是曲线上的一点 → 为什么 1.0 的人仍说看不清 → 接口：问视力之缓急，是眼科问诊第一问」走一遍本章判据 | 576 | [`skill-e43.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/outputs/skill-e43.md) |
+| prompt | 视力与对比敏感度：1.0 测的是曲线的尾巴 · 提示词 | — | 689 | [`prompt-03-e43.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/outputs/prompt-03-e43.md) |
+| skill | 视力与对比敏感度：1.0 测的是曲线的尾巴 | 视力与对比敏感度：1.0 测的是曲线的尾巴——按「视力表的刻度是视角 → 0 只是曲线上的一点 → 为什么 1.0 的人仍说看不清 → 接口：问视力之缓急，是眼科问诊第一问」走一遍本章判据 | 578 | [`skill-e43.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/03-e43/outputs/skill-e43.md) |
 
 #### 第 4 章 · 验光原理：三个度数都是真的，只有一个是基准
 
@@ -17613,8 +17613,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 镜片与矫正：改的是入射光，不是眼 · 提示词 | — | 857 | [`prompt-05-e45.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/outputs/prompt-05-e45.md) |
-| skill | 镜片与矫正：改的是入射光，不是眼 | 镜片与矫正：改的是入射光，不是眼——按「镜片只做一件事：改入射光的聚散度 → 球柱镜：一个面，两条子午线 → 顶点距离、放大率与棱镜效应 → 接口：外治诸法，治的是「外」」走一遍本章判据 | 750 | [`skill-e45.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/outputs/skill-e45.md) |
+| prompt | 镜片与矫正：改的是入射光，不是眼 · 提示词 | — | 855 | [`prompt-05-e45.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/outputs/prompt-05-e45.md) |
+| skill | 镜片与矫正：改的是入射光，不是眼 | 镜片与矫正：改的是入射光，不是眼——按「镜片只做一件事：改入射光的聚散度 → 球柱镜：一个面，两条子午线 → 顶点距离、放大率与棱镜效应 → 接口：外治诸法，治的是「外」」走一遍本章判据 | 748 | [`skill-e45.md`](../departments/08-wuguan/04-yanke-guangxue-yanguang/chapters/05-e45/outputs/skill-e45.md) |
 
 #### 第 6 章 · 儿童屈光与弱视：同一个度数，在六岁与十二岁不是一件事
 
@@ -17899,8 +17899,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 口腔不是一条通道，是六扇各有主人的门 · 提示词 | — | 1160 | [`prompt-01-e81.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/01-e81/outputs/prompt-01-e81.md) |
-| skill | 口腔不是一条通道，是六扇各有主人的门 | 口腔不是一条通道，是六扇各有主人的门——按「六个部位，六条归属 → 齿为骨之余：一把带年龄刻度的尺 → 龈为胃之络：上齿下齿分属两经 → 口、舌、唇：三句老话各有三层」走一遍本章判据 | 1047 | [`skill-e81.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/01-e81/outputs/skill-e81.md) |
+| prompt | 口腔不是一条通道，是六扇各有主人的门 · 提示词 | — | 1181 | [`prompt-01-e81.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/01-e81/outputs/prompt-01-e81.md) |
+| skill | 口腔不是一条通道，是六扇各有主人的门 | 口腔不是一条通道，是六扇各有主人的门——按「六个部位，六条归属 → 齿为骨之余：一把带年龄刻度的尺 → 龈为胃之络：上齿下齿分属两经 → 口、舌、唇：三句老话各有三层」走一遍本章判据 | 1064 | [`skill-e81.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/01-e81/outputs/skill-e81.md) |
 
 #### 第 2 章 · 「火」是口齿科最省力的答案，也是最容易错的那一个
 
@@ -17908,8 +17908,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「火」是口齿科最省力的答案，也是最容易错的那一个 · 提示词 | — | 929 | [`prompt-02-e82.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/02-e82/outputs/prompt-02-e82.md) |
-| skill | 「火」是口齿科最省力的答案，也是最容易错的那一个 | 「火」是口齿科最省力的答案，也是最容易错的那一个——按「一张四条路的病因表 → 外因：同一阵风，两条路 → 虫：一个被改了名的病因 → 内因三路：胃火、肾虚、脾虚」走一遍本章判据 | 810 | [`skill-e82.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/02-e82/outputs/skill-e82.md) |
+| prompt | 「火」是口齿科最省力的答案，也是最容易错的那一个 · 提示词 | — | 950 | [`prompt-02-e82.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/02-e82/outputs/prompt-02-e82.md) |
+| skill | 「火」是口齿科最省力的答案，也是最容易错的那一个 | 「火」是口齿科最省力的答案，也是最容易错的那一个——按「一张四条路的病因表 → 外因：同一阵风，两条路 → 虫：一个被改了名的病因 → 内因三路：胃火、肾虚、脾虚」走一遍本章判据 | 827 | [`skill-e82.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/02-e82/outputs/skill-e82.md) |
 
 #### 第 3 章 · 口镜看得见红肿，看不见该不该清
 
@@ -17917,8 +17917,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 口镜看得见红肿，看不见该不该清 · 提示词 | — | 900 | [`prompt-03-e83.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/03-e83/outputs/prompt-03-e83.md) |
-| skill | 口镜看得见红肿，看不见该不该清 | 口镜看得见红肿，看不见该不该清——按「六步次序 → 定位：先分齿、龈、舌、唇、咽 → 定性：虚实以急缓分 → 辨火与辨脓血」走一遍本章判据 | 790 | [`skill-e83.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/03-e83/outputs/skill-e83.md) |
+| prompt | 口镜看得见红肿，看不见该不该清 · 提示词 | — | 921 | [`prompt-03-e83.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/03-e83/outputs/prompt-03-e83.md) |
+| skill | 口镜看得见红肿，看不见该不该清 | 口镜看得见红肿，看不见该不该清——按「六步次序 → 定位：先分齿、龈、舌、唇、咽 → 定性：虚实以急缓分 → 辨火与辨脓血」走一遍本章判据 | 807 | [`skill-e83.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/03-e83/outputs/skill-e83.md) |
 
 #### 第 4 章 · 治法不是一张方剂清单，是五道闸门
 
@@ -17926,8 +17926,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 治法不是一张方剂清单，是五道闸门 · 提示词 | — | 855 | [`prompt-04-e84.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/04-e84/outputs/prompt-04-e84.md) |
-| skill | 治法不是一张方剂清单，是五道闸门 | 治法不是一张方剂清单，是五道闸门——按「内治：四条路加一条岔路 → 外治：四法各有其位 → 刺血与针灸：一处显效，一处禁区 → 五道闸门：次序不能倒」走一遍本章判据 | 744 | [`skill-e84.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/04-e84/outputs/skill-e84.md) |
+| prompt | 治法不是一张方剂清单，是五道闸门 · 提示词 | — | 876 | [`prompt-04-e84.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/04-e84/outputs/prompt-04-e84.md) |
+| skill | 治法不是一张方剂清单，是五道闸门 | 治法不是一张方剂清单，是五道闸门——按「内治：四条路加一条岔路 → 外治：四法各有其位 → 刺血与针灸：一处显效，一处禁区 → 五道闸门：次序不能倒」走一遍本章判据 | 761 | [`skill-e84.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/04-e84/outputs/skill-e84.md) |
 
 #### 第 5 章 · 痛可以用药压下去，洞不会自己长回来
 
@@ -17935,8 +17935,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 痛可以用药压下去，洞不会自己长回来 · 提示词 | — | 980 | [`prompt-05-e85.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/05-e85/outputs/prompt-05-e85.md) |
-| skill | 痛可以用药压下去，洞不会自己长回来 | 痛可以用药压下去，洞不会自己长回来——按「一条主诉，三套坐标 → 实火与虚火：三方各管一段 → 风寒：最容易漏的一型 → 龋：从「虫」到「菌斑」，与五条硬指征」走一遍本章判据 | 868 | [`skill-e85.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/05-e85/outputs/skill-e85.md) |
+| prompt | 痛可以用药压下去，洞不会自己长回来 · 提示词 | — | 1001 | [`prompt-05-e85.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/05-e85/outputs/prompt-05-e85.md) |
+| skill | 痛可以用药压下去，洞不会自己长回来 | 痛可以用药压下去，洞不会自己长回来——按「一条主诉，三套坐标 → 实火与虚火：三方各管一段 → 风寒：最容易漏的一型 → 龋：从「虫」到「菌斑」，与五条硬指征」走一遍本章判据 | 885 | [`skill-e85.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/05-e85/outputs/skill-e85.md) |
 
 #### 第 6 章 · 出血多不等于病重，不出血也不等于好了
 
@@ -17944,8 +17944,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 出血多不等于病重，不出血也不等于好了 · 提示词 | — | 1083 | [`prompt-06-e86.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/06-e86/outputs/prompt-06-e86.md) |
-| skill | 出血多不等于病重，不出血也不等于好了 | 出血多不等于病重，不出血也不等于好了——按「三个词，三段病程 → 齿衄：三型，血色只作参考 → 牙宣：从出血到根露 → 齿动：分级，以及两种完全不同的松动」走一遍本章判据 | 970 | [`skill-e86.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/06-e86/outputs/skill-e86.md) |
+| prompt | 出血多不等于病重，不出血也不等于好了 · 提示词 | — | 1104 | [`prompt-06-e86.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/06-e86/outputs/prompt-06-e86.md) |
+| skill | 出血多不等于病重，不出血也不等于好了 | 出血多不等于病重，不出血也不等于好了——按「三个词，三段病程 → 齿衄：三型，血色只作参考 → 牙宣：从出血到根露 → 齿动：分级，以及两种完全不同的松动」走一遍本章判据 | 987 | [`skill-e86.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/06-e86/outputs/skill-e86.md) |
 
 #### 第 7 章 · 口疮是自限的病，两周不愈就不再是口疮
 
@@ -17953,8 +17953,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 口疮是自限的病，两周不愈就不再是口疮 · 提示词 | — | 1107 | [`prompt-07-e87.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/07-e87/outputs/prompt-07-e87.md) |
-| skill | 口疮是自限的病，两周不愈就不再是口疮 | 口疮是自限的病，两周不愈就不再是口疮——按「口疮与口糜：先把这条界划回来 → 三型，加一个没有名字的第四态 → 四个观察项：把「溃疡」拆成可记录的东西 → 两周红线：必须排查的七条」走一遍本章判据 | 994 | [`skill-e87.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/07-e87/outputs/skill-e87.md) |
+| prompt | 口疮是自限的病，两周不愈就不再是口疮 · 提示词 | — | 1128 | [`prompt-07-e87.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/07-e87/outputs/prompt-07-e87.md) |
+| skill | 口疮是自限的病，两周不愈就不再是口疮 | 口疮是自限的病，两周不愈就不再是口疮——按「口疮与口糜：先把这条界划回来 → 三型，加一个没有名字的第四态 → 四个观察项：把「溃疡」拆成可记录的东西 → 两周红线：必须排查的七条」走一遍本章判据 | 1011 | [`skill-e87.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/07-e87/outputs/skill-e87.md) |
 
 #### 第 8 章 · 口臭的第一嫌疑不在胃，口干的第一嫌疑不在阴虚
 
@@ -17962,8 +17962,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 口臭的第一嫌疑不在胃，口干的第一嫌疑不在阴虚 · 提示词 | — | 1018 | [`prompt-08-e88.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/08-e88/outputs/prompt-08-e88.md) |
-| skill | 口臭的第一嫌疑不在胃，口干的第一嫌疑不在阴虚 | 口臭的第一嫌疑不在胃，口干的第一嫌疑不在阴虚——按「名义：口干不是口渴 → 三条通道：口腔在脏腑图里挂得很满，本章只用三条 → 口臭：底物 × 菌群 × 滞留 → 口干：三本账」走一遍本章判据 | 901 | [`skill-e88.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/08-e88/outputs/skill-e88.md) |
+| prompt | 口臭的第一嫌疑不在胃，口干的第一嫌疑不在阴虚 · 提示词 | — | 1039 | [`prompt-08-e88.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/08-e88/outputs/prompt-08-e88.md) |
+| skill | 口臭的第一嫌疑不在胃，口干的第一嫌疑不在阴虚 | 口臭的第一嫌疑不在胃，口干的第一嫌疑不在阴虚——按「名义：口干不是口渴 → 三条通道：口腔在脏腑图里挂得很满，本章只用三条 → 口臭：底物 × 菌群 × 滞留 → 口干：三本账」走一遍本章判据 | 918 | [`skill-e88.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/08-e88/outputs/skill-e88.md) |
 
 #### 第 9 章 · 急症章的一半功夫，是教人少做五件事
 
@@ -17971,8 +17971,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 急症章的一半功夫，是教人少做五件事 · 提示词 | — | 910 | [`prompt-09-e89.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/09-e89/outputs/prompt-09-e89.md) |
-| skill | 急症章的一半功夫，是教人少做五件事 | 急症章的一半功夫，是教人少做五件事——按「三类急症与一个不能改的顺序 → 牙外伤：分型决定现场做什么 → 全脱位牙：拿、洗、泡、送 → 出血：先分源，再谈止」走一遍本章判据 | 798 | [`skill-e89.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/09-e89/outputs/skill-e89.md) |
+| prompt | 急症章的一半功夫，是教人少做五件事 · 提示词 | — | 931 | [`prompt-09-e89.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/09-e89/outputs/prompt-09-e89.md) |
+| skill | 急症章的一半功夫，是教人少做五件事 | 急症章的一半功夫，是教人少做五件事——按「三类急症与一个不能改的顺序 → 牙外伤：分型决定现场做什么 → 全脱位牙：拿、洗、泡、送 → 出血：先分源，再谈止」走一遍本章判据 | 815 | [`skill-e89.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/09-e89/outputs/skill-e89.md) |
 
 #### 第 10 章 · 「好好刷牙」说了几十年，牙龈还在出血
 
@@ -17980,8 +17980,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「好好刷牙」说了几十年，牙龈还在出血 · 提示词 | — | 990 | [`prompt-10-e810.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/10-e810/outputs/prompt-10-e810.md) |
-| skill | 「好好刷牙」说了几十年，牙龈还在出血 | 「好好刷牙」说了几十年，牙龈还在出血——按「三重含义与三级预防 → 两个界面 → 五条规则，各带判据 → 三句必须反复说的话」走一遍本章判据 | 877 | [`skill-e810.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/10-e810/outputs/skill-e810.md) |
+| prompt | 「好好刷牙」说了几十年，牙龈还在出血 · 提示词 | — | 1012 | [`prompt-10-e810.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/10-e810/outputs/prompt-10-e810.md) |
+| skill | 「好好刷牙」说了几十年，牙龈还在出血 | 「好好刷牙」说了几十年，牙龈还在出血——按「三重含义与三级预防 → 两个界面 → 五条规则，各带判据 → 三句必须反复说的话」走一遍本章判据 | 895 | [`skill-e810.md`](../departments/08-wuguan/08-zhongyi-kouqiang-kexue/chapters/10-e810/outputs/skill-e810.md) |
 
 ### 口腔内科学
 
@@ -17993,8 +17993,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 口腔内科的边界不按器官划，按「能不能不动刀」划 · 提示词 | — | 979 | [`prompt-01-e91.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/01-e91/outputs/prompt-01-e91.md) |
-| skill | 口腔内科的边界不按器官划，按「能不能不动刀」划 | 口腔内科的边界不按器官划，按「能不能不动刀」划——按「范围写在「不能做什么」里 → 六步：次序本身是知识 → 四诊与六步：三条同构，一条止步 → 横断面之外：检查表丢掉的四样东西」走一遍本章判据 | 862 | [`skill-e91.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/01-e91/outputs/skill-e91.md) |
+| prompt | 口腔内科的边界不按器官划，按「能不能不动刀」划 · 提示词 | — | 1000 | [`prompt-01-e91.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/01-e91/outputs/prompt-01-e91.md) |
+| skill | 口腔内科的边界不按器官划，按「能不能不动刀」划 | 口腔内科的边界不按器官划，按「能不能不动刀」划——按「范围写在「不能做什么」里 → 六步：次序本身是知识 → 四诊与六步：三条同构，一条止步 → 横断面之外：检查表丢掉的四样东西」走一遍本章判据 | 879 | [`skill-e91.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/01-e91/outputs/skill-e91.md) |
 
 #### 第 2 章 · 齿属肾说的是来源，络属阳明说的是通路
 
@@ -18002,8 +18002,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 齿属肾说的是来源，络属阳明说的是通路 · 提示词 | — | 919 | [`prompt-02-e92.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/02-e92/outputs/prompt-02-e92.md) |
-| skill | 齿属肾说的是来源，络属阳明说的是通路 | 齿属肾说的是来源，络属阳明说的是通路——按「三种挂法：形质、通路、外候 → 齿为骨之余：一条以肾气为轴的曲线 → 龈为胃之络：上胃下大肠，以及龈的两副面孔 → 脾开窍于口：涎与唾的分家」走一遍本章判据 | 807 | [`skill-e92.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/02-e92/outputs/skill-e92.md) |
+| prompt | 齿属肾说的是来源，络属阳明说的是通路 · 提示词 | — | 940 | [`prompt-02-e92.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/02-e92/outputs/prompt-02-e92.md) |
+| skill | 齿属肾说的是来源，络属阳明说的是通路 | 齿属肾说的是来源，络属阳明说的是通路——按「三种挂法：形质、通路、外候 → 齿为骨之余：一条以肾气为轴的曲线 → 龈为胃之络：上胃下大肠，以及龈的两副面孔 → 脾开窍于口：涎与唾的分家」走一遍本章判据 | 824 | [`skill-e92.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/02-e92/outputs/skill-e92.md) |
 
 #### 第 3 章 · 「火」是一个字，装着三种治法相反的东西
 
@@ -18011,8 +18011,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「火」是一个字，装着三种治法相反的东西 · 提示词 | — | 996 | [`prompt-03-e93.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/03-e93/outputs/prompt-03-e93.md) |
-| skill | 「火」是一个字，装着三种治法相反的东西 | 「火」是一个字，装着三种治法相反的东西——按「火有三源：外来的、内生的、浮上来的 → 火的三条判据，按可靠程度排 → 虚有四层，最难的一层叫阴火 → 齿在质、龈在肉：一句话的分叉」走一遍本章判据 | 883 | [`skill-e93.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/03-e93/outputs/skill-e93.md) |
+| prompt | 「火」是一个字，装着三种治法相反的东西 · 提示词 | — | 1017 | [`prompt-03-e93.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/03-e93/outputs/prompt-03-e93.md) |
+| skill | 「火」是一个字，装着三种治法相反的东西 | 「火」是一个字，装着三种治法相反的东西——按「火有三源：外来的、内生的、浮上来的 → 火的三条判据，按可靠程度排 → 虚有四层，最难的一层叫阴火 → 齿在质、龈在肉：一句话的分叉」走一遍本章判据 | 900 | [`skill-e93.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/03-e93/outputs/skill-e93.md) |
 
 #### 第 4 章 · 证名是结论，不是起点
 
@@ -18020,8 +18020,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 证名是结论，不是起点 · 提示词 | — | 901 | [`prompt-04-e94.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/04-e94/outputs/prompt-04-e94.md) |
-| skill | 证名是结论，不是起点 | 证名是结论，不是起点——按「第一步：定病位 → 第二步：定病性 → 第三步：归脏腑 → 第四步：落记录」走一遍本章判据 | 797 | [`skill-e94.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/04-e94/outputs/skill-e94.md) |
+| prompt | 证名是结论，不是起点 · 提示词 | — | 922 | [`prompt-04-e94.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/04-e94/outputs/prompt-04-e94.md) |
+| skill | 证名是结论，不是起点 | 证名是结论，不是起点——按「第一步：定病位 → 第二步：定病性 → 第三步：归脏腑 → 第四步：落记录」走一遍本章判据 | 814 | [`skill-e94.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/04-e94/outputs/skill-e94.md) |
 
 #### 第 5 章 · 外治的边界，就是药液与器械能触到的边界
 
@@ -18029,8 +18029,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 外治的边界，就是药液与器械能触到的边界 · 提示词 | — | 1082 | [`prompt-05-e95.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/05-e95/outputs/prompt-05-e95.md) |
-| skill | 外治的边界，就是药液与器械能触到的边界 | 外治的边界，就是药液与器械能触到的边界——按「三层词：区别不在中药西药，在能到哪一层 → 内治三法：一条轴上的三个位置 → 外治四类：能到哪一层 → 排序四条规则与三个阶段」走一遍本章判据 | 969 | [`skill-e95.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/05-e95/outputs/skill-e95.md) |
+| prompt | 外治的边界，就是药液与器械能触到的边界 · 提示词 | — | 1103 | [`prompt-05-e95.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/05-e95/outputs/prompt-05-e95.md) |
+| skill | 外治的边界，就是药液与器械能触到的边界 | 外治的边界，就是药液与器械能触到的边界——按「三层词：区别不在中药西药，在能到哪一层 → 内治三法：一条轴上的三个位置 → 外治四类：能到哪一层 → 排序四条规则与三个阶段」走一遍本章判据 | 986 | [`skill-e95.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/05-e95/outputs/skill-e95.md) |
 
 #### 第 6 章 · 牙痛是一条按深度排列的阶梯上的某一点
 
@@ -18038,8 +18038,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 牙痛是一条按深度排列的阶梯上的某一点 · 提示词 | — | 991 | [`prompt-06-e96.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/06-e96/outputs/prompt-06-e96.md) |
-| skill | 牙痛是一条按深度排列的阶梯上的某一点 | 牙痛是一条按深度排列的阶梯上的某一点——按「龋是病，牙痛是症：两个层级不能并列 → 五级阶梯与三处分界 → 痛的程度与深度不平行 → 四问定位与六种「不在牙上」的痛」走一遍本章判据 | 879 | [`skill-e96.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/06-e96/outputs/skill-e96.md) |
+| prompt | 牙痛是一条按深度排列的阶梯上的某一点 · 提示词 | — | 1012 | [`prompt-06-e96.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/06-e96/outputs/prompt-06-e96.md) |
+| skill | 牙痛是一条按深度排列的阶梯上的某一点 | 牙痛是一条按深度排列的阶梯上的某一点——按「龋是病，牙痛是症：两个层级不能并列 → 五级阶梯与三处分界 → 痛的程度与深度不平行 → 四问定位与六种「不在牙上」的痛」走一遍本章判据 | 896 | [`skill-e96.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/06-e96/outputs/skill-e96.md) |
 
 #### 第 7 章 · 牙周病是无声的：四个读数决定谁先动手
 
@@ -18047,8 +18047,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 牙周病是无声的：四个读数决定谁先动手 · 提示词 | — | 1157 | [`prompt-07-e97.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/07-e97/outputs/prompt-07-e97.md) |
-| skill | 牙周病是无声的：四个读数决定谁先动手 | 牙周病是无声的：四个读数决定谁先动手——按「「宣」字里的双相：先肿，后浮，继而退缩 → 四个读数：各答一问 → 两处最易误读 → 出血：先分局部与全身」走一遍本章判据 | 1045 | [`skill-e97.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/07-e97/outputs/skill-e97.md) |
+| prompt | 牙周病是无声的：四个读数决定谁先动手 · 提示词 | — | 1185 | [`prompt-07-e97.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/07-e97/outputs/prompt-07-e97.md) |
+| skill | 牙周病是无声的：四个读数决定谁先动手 | 牙周病是无声的：四个读数决定谁先动手——按「「宣」字里的双相：先肿，后浮，继而退缩 → 四个读数：各答一问 → 两处最易误读 → 出血：先分局部与全身」走一遍本章判据 | 1069 | [`skill-e97.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/07-e97/outputs/skill-e97.md) |
 
 #### 第 8 章 · 黏膜病先分三层，再谈病名
 
@@ -18056,8 +18056,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 黏膜病先分三层，再谈病名 · 提示词 | — | 1220 | [`prompt-08-e98.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/08-e98/outputs/prompt-08-e98.md) |
-| skill | 黏膜病先分三层，再谈病名 | 黏膜病先分三层，再谈病名——按「三个落点：菌层、上皮、上皮下 → 「擦得掉吗」：三个动作 → 三问：哪一层、能不能自限、有没有硬结 → 火有虚实：口疮不都是实火」走一遍本章判据 | 1114 | [`skill-e98.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/08-e98/outputs/skill-e98.md) |
+| prompt | 黏膜病先分三层，再谈病名 · 提示词 | — | 1241 | [`prompt-08-e98.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/08-e98/outputs/prompt-08-e98.md) |
+| skill | 黏膜病先分三层，再谈病名 | 黏膜病先分三层，再谈病名——按「三个落点：菌层、上皮、上皮下 → 「擦得掉吗」：三个动作 → 三问：哪一层、能不能自限、有没有硬结 → 火有虚实：口疮不都是实火」走一遍本章判据 | 1131 | [`skill-e98.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/08-e98/outputs/skill-e98.md) |
 
 #### 第 9 章 · 口气与口干都要先定位，再谈清热与滋阴
 
@@ -18065,8 +18065,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 口气与口干都要先定位，再谈清热与滋阴 · 提示词 | — | 984 | [`prompt-09-e99.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/09-e99/outputs/prompt-09-e99.md) |
-| skill | 口气与口干都要先定位，再谈清热与滋阴 | 口气与口干都要先定位，再谈清热与滋阴——按「口气四层 → 时相比气味更有信息 → 口干三路：先把药数清 → 四个自查与一条下游链」走一遍本章判据 | 872 | [`skill-e99.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/09-e99/outputs/skill-e99.md) |
+| prompt | 口气与口干都要先定位，再谈清热与滋阴 · 提示词 | — | 1005 | [`prompt-09-e99.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/09-e99/outputs/prompt-09-e99.md) |
+| skill | 口气与口干都要先定位，再谈清热与滋阴 | 口气与口干都要先定位，再谈清热与滋阴——按「口气四层 → 时相比气味更有信息 → 口干三路：先把药数清 → 四个自查与一条下游链」走一遍本章判据 | 889 | [`skill-e99.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/09-e99/outputs/skill-e99.md) |
 
 #### 第 10 章 · 「认真刷牙」不是一个方案
 
@@ -18074,8 +18074,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「认真刷牙」不是一个方案 · 提示词 | — | 1118 | [`prompt-10-e910.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/10-e910/outputs/prompt-10-e910.md) |
-| skill | 「认真刷牙」不是一个方案 | 「认真刷牙」不是一个方案——按「四件事：菌斑、氟、糖、唾液 → 方案必须写四栏 → 三个数字与两条最易省的嘱咐 → 古人三件事的位置」走一遍本章判据 | 1012 | [`skill-e910.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/10-e910/outputs/skill-e910.md) |
+| prompt | 「认真刷牙」不是一个方案 · 提示词 | — | 1140 | [`prompt-10-e910.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/10-e910/outputs/prompt-10-e910.md) |
+| skill | 「认真刷牙」不是一个方案 | 「认真刷牙」不是一个方案——按「四件事：菌斑、氟、糖、唾液 → 方案必须写四栏 → 三个数字与两条最易省的嘱咐 → 古人三件事的位置」走一遍本章判据 | 1030 | [`skill-e910.md`](../departments/08-wuguan/09-kouqiang-neike-xue/chapters/10-e910/outputs/skill-e910.md) |
 
 ### 眼科影像与检查技术
 
@@ -18087,8 +18087,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 仪器不是四诊的升级版，它只补了人眼进不去的那一层 · 提示词 | — | 854 | [`prompt-01-e101.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/prompt-01-e101.md) |
-| skill | 仪器不是四诊的升级版，它只补了人眼进不去的那一层 | 仪器不是四诊的升级版，它只补了人眼进不去的那一层——按「结构与功能是两类信息，不能互相折算 → 四区的可及性差得很远，只有一区必须靠窗口 → 影像能答五问，答不了六问 → 闸门是四问，不是三问」走一遍本章判据 | 738 | [`skill-e101.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/skill-e101.md) |
+| prompt | 仪器不是四诊的升级版，它只补了人眼进不去的那一层 · 提示词 | — | 846 | [`prompt-01-e101.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/prompt-01-e101.md) |
+| skill | 仪器不是四诊的升级版，它只补了人眼进不去的那一层 | 仪器不是四诊的升级版，它只补了人眼进不去的那一层——按「结构与功能是两类信息，不能互相折算 → 四区的可及性差得很远，只有一区必须靠窗口 → 影像能答五问，答不了六问 → 闸门是四问，不是三问」走一遍本章判据 | 730 | [`skill-e101.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/01-e101/outputs/skill-e101.md) |
 
 #### 第 2 章 · 解剖基线不是一张数值表，是一组对应关系
 
@@ -18096,8 +18096,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 解剖基线不是一张数值表，是一组对应关系 · 提示词 | — | 828 | [`prompt-02-e102.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/02-e102/outputs/prompt-02-e102.md) |
-| skill | 解剖基线不是一张数值表，是一组对应关系 | 解剖基线不是一张数值表，是一组对应关系——按「看断面，第一句话必须是「这是哪一层」 → 介质是门槛，不是背景 → 两套血管，决定缺血的归属 → 视路的交叉规则：形状即定位」走一遍本章判据 | 717 | [`skill-e102.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/02-e102/outputs/skill-e102.md) |
+| prompt | 解剖基线不是一张数值表，是一组对应关系 · 提示词 | — | 824 | [`prompt-02-e102.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/02-e102/outputs/prompt-02-e102.md) |
+| skill | 解剖基线不是一张数值表，是一组对应关系 | 解剖基线不是一张数值表，是一组对应关系——按「看断面，第一句话必须是「这是哪一层」 → 介质是门槛，不是背景 → 两套血管，决定缺血的归属 → 视路的交叉规则：形状即定位」走一遍本章判据 | 713 | [`skill-e102.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/02-e102/outputs/skill-e102.md) |
 
 #### 第 3 章 · 外障一望即知，影像在这里只做记录，不做诊断
 
@@ -18141,8 +18141,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 报告的好坏不在信息多少，在三段的分工 · 提示词 | — | 825 | [`prompt-07-e107.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/07-e107/outputs/prompt-07-e107.md) |
-| skill | 报告的好坏不在信息多少，在三段的分工 | 报告的好坏不在信息多少，在三段的分工——按「三段式：三段各自对不同的读者负责 → 建议只有三档，强度必须由所见推出 → 复查项由主诉加首诊所见决定，不由套餐决定 → 四类情形必须提前复查，第五类必须立即联系」走一遍本章判据 | 715 | [`skill-e107.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/07-e107/outputs/skill-e107.md) |
+| prompt | 报告的好坏不在信息多少，在三段的分工 · 提示词 | — | 774 | [`prompt-07-e107.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/07-e107/outputs/prompt-07-e107.md) |
+| skill | 报告的好坏不在信息多少，在三段的分工 | 报告的好坏不在信息多少，在三段的分工——按「三段式：三段各自对不同的读者负责 → 建议只有三档，强度必须由所见推出 → 复查项由主诉加首诊所见决定，不由套餐决定 → 四类情形必须提前复查，第五类必须立即联系」走一遍本章判据 | 664 | [`skill-e107.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/07-e107/outputs/skill-e107.md) |
 
 #### 第 8 章 · 密码泄露了可以改，虹膜泄露了不能换
 
@@ -18150,8 +18150,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 密码泄露了可以改，虹膜泄露了不能换 · 提示词 | — | 779 | [`prompt-08-e108.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/08-e108/outputs/prompt-08-e108.md) |
-| skill | 密码泄露了可以改，虹膜泄露了不能换 | 密码泄露了可以改，虹膜泄露了不能换——按「三条来路：可识别、生物特征、内容与身份耦合 → 采集端的三条规则，第三条最难 → 去标识的边界要按字段定，不按感觉定 → 借阅与二次使用：三种情形，义务不同」走一遍本章判据 | 670 | [`skill-e108.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/08-e108/outputs/skill-e108.md) |
+| prompt | 密码泄露了可以改，虹膜泄露了不能换 · 提示词 | — | 729 | [`prompt-08-e108.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/08-e108/outputs/prompt-08-e108.md) |
+| skill | 密码泄露了可以改，虹膜泄露了不能换 | 密码泄露了可以改，虹膜泄露了不能换——按「三条来路：可识别、生物特征、内容与身份耦合 → 采集端的三条规则，第三条最难 → 去标识的边界要按字段定，不按感觉定 → 借阅与二次使用：三种情形，义务不同」走一遍本章判据 | 620 | [`skill-e108.md`](../departments/08-wuguan/10-yanke-yingxiang-jiancha/chapters/08-e108/outputs/skill-e108.md) |
 
 ### 口腔颌面外科学
 
@@ -18163,8 +18163,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一个科的边界不在器官上，在「谁能承担后果」上 · 提示词 | — | 1022 | [`prompt-01-e111.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/01-e111/outputs/prompt-01-e111.md) |
-| skill | 一个科的边界不在器官上，在「谁能承担后果」上 | 一个科的边界不在器官上，在「谁能承担后果」上——按「按器官划界，为什么必然失败 → 真正的边界是五件事 → 接缝一：拔牙与阻生 → 中医外科在这条边界里的位置」走一遍本章判据 | 905 | [`skill-e111.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/01-e111/outputs/skill-e111.md) |
+| prompt | 一个科的边界不在器官上，在「谁能承担后果」上 · 提示词 | — | 1064 | [`prompt-01-e111.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/01-e111/outputs/prompt-01-e111.md) |
+| skill | 一个科的边界不在器官上，在「谁能承担后果」上 | 一个科的边界不在器官上，在「谁能承担后果」上——按「按器官划界，为什么必然失败 → 真正的边界是五件事 → 接缝一：拔牙与阻生 → 中医外科在这条边界里的位置」走一遍本章判据 | 947 | [`skill-e111.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/01-e111/outputs/skill-e111.md) |
 
 #### 第 2 章 · 层次是防线，间隙是走廊
 
@@ -18181,8 +18181,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 火毒是结论，不是原因 · 提示词 | — | 1003 | [`prompt-03-e113.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/03-e113/outputs/prompt-03-e113.md) |
-| skill | 火毒是结论，不是原因 | 火毒是结论，不是原因——按「命名：三层叠起来的一个词 → 六个病因，其实只有两个入口 → 气血凝滞：四个可观察的征 → 邪正盛衰：宿主是可分层的变量」走一遍本章判据 | 898 | [`skill-e113.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/03-e113/outputs/skill-e113.md) |
+| prompt | 火毒是结论，不是原因 · 提示词 | — | 1082 | [`prompt-03-e113.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/03-e113/outputs/prompt-03-e113.md) |
+| skill | 火毒是结论，不是原因 | 火毒是结论，不是原因——按「命名：三层叠起来的一个词 → 六个病因，其实只有两个入口 → 气血凝滞：四个可观察的征 → 邪正盛衰：宿主是可分层的变量」走一遍本章判据 | 977 | [`skill-e113.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/03-e113/outputs/skill-e113.md) |
 
 #### 第 4 章 · 肿、痛、脓：三个词，九种组合，只有一种可以「等」
 
@@ -18190,8 +18190,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肿、痛、脓：三个词，九种组合，只有一种可以「等」 · 提示词 | — | 1008 | [`prompt-04-e114.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/04-e114/outputs/prompt-04-e114.md) |
-| skill | 肿、痛、脓：三个词，九种组合，只有一种可以「等」 | 肿、痛、脓：三个词，九种组合，只有一种可以「等」——按「阴阳是总纲，落到颌面是四项可查的差别 → 辨肿：五个维度，不是一句「肿势高突」 → 辨痛：把「疼」拆成五个问句 → 辨脓：五件事，缺一件就不要说「脓已成」」走一遍本章判据 | 889 | [`skill-e114.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/04-e114/outputs/skill-e114.md) |
+| prompt | 肿、痛、脓：三个词，九种组合，只有一种可以「等」 · 提示词 | — | 1031 | [`prompt-04-e114.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/04-e114/outputs/prompt-04-e114.md) |
+| skill | 肿、痛、脓：三个词，九种组合，只有一种可以「等」 | 肿、痛、脓：三个词，九种组合，只有一种可以「等」——按「阴阳是总纲，落到颌面是四项可查的差别 → 辨肿：五个维度，不是一句「肿势高突」 → 辨痛：把「疼」拆成五个问句 → 辨脓：五件事，缺一件就不要说「脓已成」」走一遍本章判据 | 912 | [`skill-e114.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/04-e114/outputs/skill-e114.md) |
 
 #### 第 5 章 · 消托补管时间，刀管空间：两套手段不能互相代付
 
@@ -18208,8 +18208,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 十个病名是一条深度轴：从疖到走黄，差的是「脓有没有出路」 · 提示词 | — | 1160 | [`prompt-06-e116.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/06-e116/outputs/prompt-06-e116.md) |
-| skill | 十个病名是一条深度轴：从疖到走黄，差的是「脓有没有出路」 | 十个病名是一条深度轴：从疖到走黄，差的是「脓有没有出路」——按「十个病名，其实是三个变量的组合 → 深度的读数：脓头、边界、推之移不移 → 丹毒是另一条线：不化脓的感染 → 走黄与内陷：两种失败方式，一条解剖通路」走一遍本章判据 | 1037 | [`skill-e116.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/06-e116/outputs/skill-e116.md) |
+| prompt | 十个病名是一条深度轴：从疖到走黄，差的是「脓有没有出路」 · 提示词 | — | 1147 | [`prompt-06-e116.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/06-e116/outputs/prompt-06-e116.md) |
+| skill | 十个病名是一条深度轴：从疖到走黄，差的是「脓有没有出路」 | 十个病名是一条深度轴：从疖到走黄，差的是「脓有没有出路」——按「十个病名，其实是三个变量的组合 → 深度的读数：脓头、边界、推之移不移 → 丹毒是另一条线：不化脓的感染 → 走黄与内陷：两种失败方式，一条解剖通路」走一遍本章判据 | 1024 | [`skill-e116.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/06-e116/outputs/skill-e116.md) |
 
 #### 第 7 章 · 急不是病重，是窗口短：八个病证，三种钟
 
@@ -18217,8 +18217,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 急不是病重，是窗口短：八个病证，三种钟 · 提示词 | — | 1090 | [`prompt-07-e117.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/07-e117/outputs/prompt-07-e117.md) |
-| skill | 急不是病重，是窗口短：八个病证，三种钟 | 急不是病重，是窗口短：八个病证，三种钟——按「窗口：把八个病重排一次 → 出血：先定量，再定性 → 气道与异物：位置决定分钟，也决定科室 → 「单侧原则」：三个不急的病，错判最贵」走一遍本章判据 | 976 | [`skill-e117.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/07-e117/outputs/skill-e117.md) |
+| prompt | 急不是病重，是窗口短：八个病证，三种钟 · 提示词 | — | 1097 | [`prompt-07-e117.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/07-e117/outputs/prompt-07-e117.md) |
+| skill | 急不是病重，是窗口短：八个病证，三种钟 | 急不是病重，是窗口短：八个病证，三种钟——按「窗口：把八个病重排一次 → 出血：先定量，再定性 → 气道与异物：位置决定分钟，也决定科室 → 「单侧原则」：三个不急的病，错判最贵」走一遍本章判据 | 983 | [`skill-e117.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/07-e117/outputs/skill-e117.md) |
 
 #### 第 8 章 · 术后调护的第一顺位不是「补」，是三条通道
 
@@ -18226,8 +18226,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 术后调护的第一顺位不是「补」，是三条通道 · 提示词 | — | 990 | [`prompt-08-e118.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/08-e118/outputs/prompt-08-e118.md) |
-| skill | 术后调护的第一顺位不是「补」，是三条通道 | 术后调护的第一顺位不是「补」，是三条通道——按「三条通道：气道、引流、进食 → 肿胀有曲线，「变化」要跟基线比 → 进食与口腔卫生：最容易被「忌口」耽误的两件事 → 功能康复：张口、感觉、语音，三个「不练就回不去」的项」走一遍本章判据 | 875 | [`skill-e118.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/08-e118/outputs/skill-e118.md) |
+| prompt | 术后调护的第一顺位不是「补」，是三条通道 · 提示词 | — | 983 | [`prompt-08-e118.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/08-e118/outputs/prompt-08-e118.md) |
+| skill | 术后调护的第一顺位不是「补」，是三条通道 | 术后调护的第一顺位不是「补」，是三条通道——按「三条通道：气道、引流、进食 → 肿胀有曲线，「变化」要跟基线比 → 进食与口腔卫生：最容易被「忌口」耽误的两件事 → 功能康复：张口、感觉、语音，三个「不练就回不去」的项」走一遍本章判据 | 868 | [`skill-e118.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/08-e118/outputs/skill-e118.md) |
 
 #### 第 9 章 · 识别并发症靠的不是经验，是术前就写好的那张「如果」清单
 
@@ -18235,8 +18235,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 识别并发症靠的不是经验，是术前就写好的那张「如果」清单 · 提示词 | — | 1133 | [`prompt-09-e119.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/09-e119/outputs/prompt-09-e119.md) |
-| skill | 识别并发症靠的不是经验，是术前就写好的那张「如果」清单 | 识别并发症靠的不是经验，是术前就写好的那张「如果」清单——按「按时段排队，比按系统分类有用 → 每条并发症要能答三句话 → 风险沟通的失败多在时间点，不在措辞 → 坏消息的四段式，与三个不许」走一遍本章判据 | 1011 | [`skill-e119.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/09-e119/outputs/skill-e119.md) |
+| prompt | 识别并发症靠的不是经验，是术前就写好的那张「如果」清单 · 提示词 | — | 1120 | [`prompt-09-e119.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/09-e119/outputs/prompt-09-e119.md) |
+| skill | 识别并发症靠的不是经验，是术前就写好的那张「如果」清单 | 识别并发症靠的不是经验，是术前就写好的那张「如果」清单——按「按时段排队，比按系统分类有用 → 每条并发症要能答三句话 → 风险沟通的失败多在时间点，不在措辞 → 坏消息的四段式，与三个不许」走一遍本章判据 | 998 | [`skill-e119.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/09-e119/outputs/skill-e119.md) |
 
 #### 第 10 章 · 病历、同意书、转诊单，写的是同一件事：把判断搬出脑袋
 
@@ -18244,8 +18244,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 病历、同意书、转诊单，写的是同一件事：把判断搬出脑袋 · 提示词 | — | 996 | [`prompt-10-e1110.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/10-e1110/outputs/prompt-10-e1110.md) |
-| skill | 病历、同意书、转诊单，写的是同一件事：把判断搬出脑袋 | 病历、同意书、转诊单，写的是同一件事：把判断搬出脑袋——按「一份病历有三个读者，三个读者要的东西不一样 → 颌面外科病历的六个必写项 → 知情同意：签字之前，患者要能复述三件事 → 转诊：把判断一起送走」走一遍本章判据 | 875 | [`skill-e1110.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/10-e1110/outputs/skill-e1110.md) |
+| prompt | 病历、同意书、转诊单，写的是同一件事：把判断搬出脑袋 · 提示词 | — | 1011 | [`prompt-10-e1110.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/10-e1110/outputs/prompt-10-e1110.md) |
+| skill | 病历、同意书、转诊单，写的是同一件事：把判断搬出脑袋 | 病历、同意书、转诊单，写的是同一件事：把判断搬出脑袋——按「一份病历有三个读者，三个读者要的东西不一样 → 颌面外科病历的六个必写项 → 知情同意：签字之前，患者要能复述三件事 → 转诊：把判断一起送走」走一遍本章判据 | 890 | [`skill-e1110.md`](../departments/08-wuguan/11-kouqiang-hemian-waike/chapters/10-e1110/outputs/skill-e1110.md) |
 
 ### 口腔修复学
 
@@ -18257,8 +18257,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 修复学的第一个动作是分类，不是选材料 · 提示词 | — | 975 | [`prompt-01-duixiang-sanlei.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/01-duixiang-sanlei/outputs/prompt-01-duixiang-sanlei.md) |
-| skill | 修复学的第一个动作是分类，不是选材料 | 修复学的第一个动作是分类，不是选材料——按「三个层级：病变停在牙上、到了牙列、还是到了颌位 → 60 周岁是证据边界，不是礼貌用语 → 「参照」二字：指南不是操作规范 → 运行与验证」走一遍本章判据 | 875 | [`skill-duixiang-sanlei.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/01-duixiang-sanlei/outputs/skill-duixiang-sanlei.md) |
+| prompt | 修复学的第一个动作是分类，不是选材料 · 提示词 | — | 1001 | [`prompt-01-duixiang-sanlei.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/01-duixiang-sanlei/outputs/prompt-01-duixiang-sanlei.md) |
+| skill | 修复学的第一个动作是分类，不是选材料 | 修复学的第一个动作是分类，不是选材料——按「三个层级：病变停在牙上、到了牙列、还是到了颌位 → 60 周岁是证据边界，不是礼貌用语 → 「参照」二字：指南不是操作规范 → 运行与验证」走一遍本章判据 | 897 | [`skill-duixiang-sanlei.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/01-duixiang-sanlei/outputs/skill-duixiang-sanlei.md) |
 
 #### 第 2 章 · 六条原则不是口号，每一条都在削减一种具体的失败
 
@@ -18266,8 +18266,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 六条原则不是口号，每一条都在削减一种具体的失败 · 提示词 | — | 984 | [`prompt-02-zong-yuanze.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/02-zong-yuanze/outputs/prompt-02-zong-yuanze.md) |
-| skill | 六条原则不是口号，每一条都在削减一种具体的失败 | 六条原则不是口号，每一条都在削减一种具体的失败——按「六条原则各自削减哪一种失败 → 冲突时谁让位：一条不可交换的前置条件 → 姑息不是降级，是准入制的减法 → 知情同意的对象是理解，不是签名」走一遍本章判据 | 875 | [`skill-zong-yuanze.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/02-zong-yuanze/outputs/skill-zong-yuanze.md) |
+| prompt | 六条原则不是口号，每一条都在削减一种具体的失败 · 提示词 | — | 1004 | [`prompt-02-zong-yuanze.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/02-zong-yuanze/outputs/prompt-02-zong-yuanze.md) |
+| skill | 六条原则不是口号，每一条都在削减一种具体的失败 | 六条原则不是口号，每一条都在削减一种具体的失败——按「六条原则各自削减哪一种失败 → 冲突时谁让位：一条不可交换的前置条件 → 姑息不是降级，是准入制的减法 → 知情同意的对象是理解，不是签名」走一遍本章判据 | 891 | [`skill-zong-yuanze.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/02-zong-yuanze/outputs/skill-zong-yuanze.md) |
 
 #### 第 3 章 · 修复的第一道门不在口内，在病史里
 
@@ -18275,8 +18275,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 修复的第一道门不在口内，在病史里 · 提示词 | — | 1024 | [`prompt-03-pinggu-quanshen.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/03-pinggu-quanshen/outputs/prompt-03-pinggu-quanshen.md) |
-| skill | 修复的第一道门不在口内，在病史里 | 修复的第一道门不在口内，在病史里——按「患者评估是五项，不是一项 → 七类疾病：七类各有各的卡点 → 四类用药：四种不同的禁忌动作 → 四项全身治疗史与既往修复评价」走一遍本章判据 | 926 | [`skill-pinggu-quanshen.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/03-pinggu-quanshen/outputs/skill-pinggu-quanshen.md) |
+| prompt | 修复的第一道门不在口内，在病史里 · 提示词 | — | 1044 | [`prompt-03-pinggu-quanshen.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/03-pinggu-quanshen/outputs/prompt-03-pinggu-quanshen.md) |
+| skill | 修复的第一道门不在口内，在病史里 | 修复的第一道门不在口内，在病史里——按「患者评估是五项，不是一项 → 七类疾病：七类各有各的卡点 → 四类用药：四种不同的禁忌动作 → 四项全身治疗史与既往修复评价」走一遍本章判据 | 942 | [`skill-pinggu-quanshen.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/03-pinggu-quanshen/outputs/skill-pinggu-quanshen.md) |
 
 #### 第 4 章 · 老年的「正常」和年轻人不是同一套标准
 
@@ -18284,8 +18284,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 老年的「正常」和年轻人不是同一套标准 · 提示词 | — | 908 | [`prompt-04-kouqiang-jiancha.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/04-kouqiang-jiancha/outputs/prompt-04-kouqiang-jiancha.md) |
-| skill | 老年的「正常」和年轻人不是同一套标准 | 老年的「正常」和年轻人不是同一套标准——按「七项增龄变化，分成「改设计」与「改风险」两组 → 影像：按患者条件选片子，而不是按病变选 → 模型与照相：为设计留依据，为争议留基线 → 检查的出口是两个选项，不是一堆描述」走一遍本章判据 | 809 | [`skill-kouqiang-jiancha.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/04-kouqiang-jiancha/outputs/skill-kouqiang-jiancha.md) |
+| prompt | 老年的「正常」和年轻人不是同一套标准 · 提示词 | — | 928 | [`prompt-04-kouqiang-jiancha.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/04-kouqiang-jiancha/outputs/prompt-04-kouqiang-jiancha.md) |
+| skill | 老年的「正常」和年轻人不是同一套标准 | 老年的「正常」和年轻人不是同一套标准——按「七项增龄变化，分成「改设计」与「改风险」两组 → 影像：按患者条件选片子，而不是按病变选 → 模型与照相：为设计留依据，为争议留基线 → 检查的出口是两个选项，不是一堆描述」走一遍本章判据 | 825 | [`skill-kouqiang-jiancha.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/04-kouqiang-jiancha/outputs/skill-kouqiang-jiancha.md) |
 
 #### 第 5 章 · 修复体的寿命上限，在前三段处理时就定死了
 
@@ -18293,8 +18293,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 修复体的寿命上限，在前三段处理时就定死了 · 提示词 | — | 1028 | [`prompt-05-shuqian-chuli.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/05-shuqian-chuli/outputs/prompt-05-shuqian-chuli.md) |
-| skill | 修复体的寿命上限，在前三段处理时就定死了 | 修复体的寿命上限，在前三段处理时就定死了——按「三段处理：控病、口内处理、宣教 → 宣教的对象是「实际执行清洁的人」 → 五种形式：能说出为什么不选另一个 → 操作约束与戴牙后指导」走一遍本章判据 | 924 | [`skill-shuqian-chuli.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/05-shuqian-chuli/outputs/skill-shuqian-chuli.md) |
+| prompt | 修复体的寿命上限，在前三段处理时就定死了 · 提示词 | — | 1044 | [`prompt-05-shuqian-chuli.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/05-shuqian-chuli/outputs/prompt-05-shuqian-chuli.md) |
+| skill | 修复体的寿命上限，在前三段处理时就定死了 | 修复体的寿命上限，在前三段处理时就定死了——按「三段处理：控病、口内处理、宣教 → 宣教的对象是「实际执行清洁的人」 → 五种形式：能说出为什么不选另一个 → 操作约束与戴牙后指导」走一遍本章判据 | 936 | [`skill-shuqian-chuli.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/05-shuqian-chuli/outputs/skill-shuqian-chuli.md) |
 
 #### 第 6 章 · 全口义齿的固位，一半在印模室里就已经决定
 
@@ -18302,8 +18302,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 全口义齿的固位，一半在印模室里就已经决定 · 提示词 | — | 1042 | [`prompt-06-quankou-yinmo.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/06-quankou-yinmo/outputs/prompt-06-quankou-yinmo.md) |
-| skill | 全口义齿的固位，一半在印模室里就已经决定 | 全口义齿的固位，一半在印模室里就已经决定——按「初印模：不求准，只求给出个别托盘的骨架 → 个别托盘：划线、缓冲与 2mm 的均匀厚度 → 边缘整塑：记录的是功能运动下的边界 → 终印模与围模灌制：三次验收的意义」走一遍本章判据 | 938 | [`skill-quankou-yinmo.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/06-quankou-yinmo/outputs/skill-quankou-yinmo.md) |
+| prompt | 全口义齿的固位，一半在印模室里就已经决定 · 提示词 | — | 1062 | [`prompt-06-quankou-yinmo.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/06-quankou-yinmo/outputs/prompt-06-quankou-yinmo.md) |
+| skill | 全口义齿的固位，一半在印模室里就已经决定 | 全口义齿的固位，一半在印模室里就已经决定——按「初印模：不求准，只求给出个别托盘的骨架 → 个别托盘：划线、缓冲与 2mm 的均匀厚度 → 边缘整塑：记录的是功能运动下的边界 → 终印模与围模灌制：三次验收的意义」走一遍本章判据 | 954 | [`skill-quankou-yinmo.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/06-quankou-yinmo/outputs/skill-quankou-yinmo.md) |
 
 #### 第 7 章 · 椅旁修复把加工厂搬进诊室，也把全部误差留在同一天
 
@@ -18311,8 +18311,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 椅旁修复把加工厂搬进诊室，也把全部误差留在同一天 · 提示词 | — | 955 | [`prompt-07-yipang-cadcam.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/07-yipang-cadcam/outputs/prompt-07-yipang-cadcam.md) |
-| skill | 椅旁修复把加工厂搬进诊室，也把全部误差留在同一天 | 椅旁修复把加工厂搬进诊室，也把全部误差留在同一天——按「适应证先于材料：三条路径各自的边界 → 七环链：每一环的输出是下一环的输入 → 预备量由材料最小厚度反推 → 后处理不是打磨，以及失败后的退路」走一遍本章判据 | 847 | [`skill-yipang-cadcam.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/07-yipang-cadcam/outputs/skill-yipang-cadcam.md) |
+| prompt | 椅旁修复把加工厂搬进诊室，也把全部误差留在同一天 · 提示词 | — | 975 | [`prompt-07-yipang-cadcam.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/07-yipang-cadcam/outputs/prompt-07-yipang-cadcam.md) |
+| skill | 椅旁修复把加工厂搬进诊室，也把全部误差留在同一天 | 椅旁修复把加工厂搬进诊室，也把全部误差留在同一天——按「适应证先于材料：三条路径各自的边界 → 七环链：每一环的输出是下一环的输入 → 预备量由材料最小厚度反推 → 后处理不是打磨，以及失败后的退路」走一遍本章判据 | 863 | [`skill-yipang-cadcam.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/07-yipang-cadcam/outputs/skill-yipang-cadcam.md) |
 
 #### 第 8 章 · 粘接失败多半不在粘接剂，而在调和与表面处理那几分钟
 
@@ -18320,8 +18320,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 粘接失败多半不在粘接剂，而在调和与表面处理那几分钟 · 提示词 | — | 1027 | [`prompt-08-cailiao-tiaohe.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/08-cailiao-tiaohe/outputs/prompt-08-cailiao-tiaohe.md) |
-| skill | 粘接失败多半不在粘接剂，而在调和与表面处理那几分钟 | 粘接失败多半不在粘接剂，而在调和与表面处理那几分钟——按「调和的四条硬约束 → 性状是可验收的：三种目标性状 → 贴面粘接链：瓷面四步、基牙两步 → 污染、固化与最致命的那一步」走一遍本章判据 | 919 | [`skill-cailiao-tiaohe.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/08-cailiao-tiaohe/outputs/skill-cailiao-tiaohe.md) |
+| prompt | 粘接失败多半不在粘接剂，而在调和与表面处理那几分钟 · 提示词 | — | 1047 | [`prompt-08-cailiao-tiaohe.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/08-cailiao-tiaohe/outputs/prompt-08-cailiao-tiaohe.md) |
+| skill | 粘接失败多半不在粘接剂，而在调和与表面处理那几分钟 | 粘接失败多半不在粘接剂，而在调和与表面处理那几分钟——按「调和的四条硬约束 → 性状是可验收的：三种目标性状 → 贴面粘接链：瓷面四步、基牙两步 → 污染、固化与最致命的那一步」走一遍本章判据 | 935 | [`skill-cailiao-tiaohe.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/08-cailiao-tiaohe/outputs/skill-cailiao-tiaohe.md) |
 
 #### 第 9 章 · 复查不是看一眼，三条线各自抓到不同的失败
 
@@ -18329,8 +18329,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 复查不是看一眼，三条线各自抓到不同的失败 · 提示词 | — | 1045 | [`prompt-09-citie-fucha.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/09-citie-fucha/outputs/prompt-09-citie-fucha.md) |
-| skill | 复查不是看一眼，三条线各自抓到不同的失败 | 复查不是看一眼，三条线各自抓到不同的失败——按「三条线：每条线有各自的工具 → 四类并发症：四种不同的处置逻辑 → 把并发症追溯到上游 → 复查时点与记录」走一遍本章判据 | 939 | [`skill-citie-fucha.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/09-citie-fucha/outputs/skill-citie-fucha.md) |
+| prompt | 复查不是看一眼，三条线各自抓到不同的失败 · 提示词 | — | 1065 | [`prompt-09-citie-fucha.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/09-citie-fucha/outputs/prompt-09-citie-fucha.md) |
+| skill | 复查不是看一眼，三条线各自抓到不同的失败 | 复查不是看一眼，三条线各自抓到不同的失败——按「三条线：每条线有各自的工具 → 四类并发症：四种不同的处置逻辑 → 把并发症追溯到上游 → 复查时点与记录」走一遍本章判据 | 955 | [`skill-citie-fucha.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/09-citie-fucha/outputs/skill-citie-fucha.md) |
 
 #### 第 10 章 · 漂白是可控的化学损伤，知道它伤什么才敢给谁做
 
@@ -18338,8 +18338,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 漂白是可控的化学损伤，知道它伤什么才敢给谁做 · 提示词 | — | 1060 | [`prompt-10-piaobai.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/10-piaobai/outputs/prompt-10-piaobai.md) |
-| skill | 漂白是可控的化学损伤，知道它伤什么才敢给谁做 | 漂白是可控的化学损伤，知道它伤什么才敢给谁做——按「先分型：着色来自牙面、牙内，还是牙髓与材料 → 两道门：5 项适应证与 8 项非适应证 → 术前三步与四条路径 → 敏感与复色：必须提前说的两件事」走一遍本章判据 | 947 | [`skill-piaobai.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/10-piaobai/outputs/skill-piaobai.md) |
+| prompt | 漂白是可控的化学损伤，知道它伤什么才敢给谁做 · 提示词 | — | 1080 | [`prompt-10-piaobai.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/10-piaobai/outputs/prompt-10-piaobai.md) |
+| skill | 漂白是可控的化学损伤，知道它伤什么才敢给谁做 | 漂白是可控的化学损伤，知道它伤什么才敢给谁做——按「先分型：着色来自牙面、牙内，还是牙髓与材料 → 两道门：5 项适应证与 8 项非适应证 → 术前三步与四条路径 → 敏感与复色：必须提前说的两件事」走一遍本章判据 | 963 | [`skill-piaobai.md`](../departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/10-piaobai/outputs/skill-piaobai.md) |
 
 ### 口腔正畸学
 
@@ -18351,8 +18351,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 隐形矫治是医疗行为，不是软件排牙 · 提示词 | — | 691 | [`prompt-01-duixiang-congye.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/01-duixiang-congye/outputs/prompt-01-duixiang-congye.md) |
-| skill | 隐形矫治是医疗行为，不是软件排牙 | 隐形矫治是医疗行为，不是软件排牙——按「错位发生在接诊的第一分钟 → 范围与缺口：这部指南管六件事，不管三件事 → 从业者要求的三项能力，软件一项都替代不了 → 判据：把「能做」拆成三个可答的问题」走一遍本章判据 | 602 | [`skill-duixiang-congye.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/01-duixiang-congye/outputs/skill-duixiang-congye.md) |
+| prompt | 隐形矫治是医疗行为，不是软件排牙 · 提示词 | — | 711 | [`prompt-01-duixiang-congye.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/01-duixiang-congye/outputs/prompt-01-duixiang-congye.md) |
+| skill | 隐形矫治是医疗行为，不是软件排牙 | 隐形矫治是医疗行为，不是软件排牙——按「错位发生在接诊的第一分钟 → 范围与缺口：这部指南管六件事，不管三件事 → 从业者要求的三项能力，软件一项都替代不了 → 判据：把「能做」拆成三个可答的问题」走一遍本章判据 | 618 | [`skill-duixiang-congye.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/01-duixiang-congye/outputs/skill-duixiang-congye.md) |
 
 #### 第 2 章 · 疗效的一半握在患者手里，医师只能设计另一半
 
@@ -18360,8 +18360,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 疗效的一半握在患者手里，医师只能设计另一半 · 提示词 | — | 842 | [`prompt-02-zhiliao-fengxian.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/02-zhiliao-fengxian/outputs/prompt-02-zhiliao-fengxian.md) |
-| skill | 疗效的一半握在患者手里，医师只能设计另一半 | 疗效的一半握在患者手里，医师只能设计另一半——按「四条风险里，三条不在诊室里发生 → 依从性不是态度问题，是设计问题 → 脱轨不是意外，是系统性偏差 → 并发症与制度风险：一张熟悉的清单，一套不同的触发点」走一遍本章判据 | 749 | [`skill-zhiliao-fengxian.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/02-zhiliao-fengxian/outputs/skill-zhiliao-fengxian.md) |
+| prompt | 疗效的一半握在患者手里，医师只能设计另一半 · 提示词 | — | 862 | [`prompt-02-zhiliao-fengxian.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/02-zhiliao-fengxian/outputs/prompt-02-zhiliao-fengxian.md) |
+| skill | 疗效的一半握在患者手里，医师只能设计另一半 | 疗效的一半握在患者手里，医师只能设计另一半——按「四条风险里，三条不在诊室里发生 → 依从性不是态度问题，是设计问题 → 脱轨不是意外，是系统性偏差 → 并发症与制度风险：一张熟悉的清单，一套不同的触发点」走一遍本章判据 | 765 | [`skill-zhiliao-fengxian.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/02-zhiliao-fengxian/outputs/skill-zhiliao-fengxian.md) |
 
 #### 第 3 章 · 适应证不是一个名单，是三级可预测性
 
@@ -18369,8 +18369,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 适应证不是一个名单，是三级可预测性 · 提示词 | — | 844 | [`prompt-03-shiyingzheng.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/03-shiyingzheng/outputs/prompt-03-shiyingzheng.md) |
-| skill | 适应证不是一个名单，是三级可预测性 | 适应证不是一个名单，是三级可预测性——按「名单式适应证为什么必然失效 → 第一道门在隐形之前：能不能接受正畸治疗 → 三级可预测性：判据是「能不能精确实现模拟目标」 → 分级怎么用：它同时决定三件事」走一遍本章判据 | 751 | [`skill-shiyingzheng.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/03-shiyingzheng/outputs/skill-shiyingzheng.md) |
+| prompt | 适应证不是一个名单，是三级可预测性 · 提示词 | — | 864 | [`prompt-03-shiyingzheng.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/03-shiyingzheng/outputs/prompt-03-shiyingzheng.md) |
+| skill | 适应证不是一个名单，是三级可预测性 | 适应证不是一个名单，是三级可预测性——按「名单式适应证为什么必然失效 → 第一道门在隐形之前：能不能接受正畸治疗 → 三级可预测性：判据是「能不能精确实现模拟目标」 → 分级怎么用：它同时决定三件事」走一遍本章判据 | 767 | [`skill-shiyingzheng.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/03-shiyingzheng/outputs/skill-shiyingzheng.md) |
 
 #### 第 4 章 · 资料不是病历的附件，是方案的原材料
 
@@ -18378,8 +18378,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 资料不是病历的附件，是方案的原材料 · 提示词 | — | 684 | [`prompt-04-ziliao-caiji.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/04-ziliao-caiji/outputs/prompt-04-ziliao-caiji.md) |
-| skill | 资料不是病历的附件，是方案的原材料 | 资料不是病历的附件，是方案的原材料——按「先把定位摆正：资料是原材料，不是存档 → 影像回答「骨与根」，模型回答「冠与咬合」 → 模型质量为什么会在设计阶段被放大 → 6 项印模要求，与 3 类最常见的失败」走一遍本章判据 | 591 | [`skill-ziliao-caiji.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/04-ziliao-caiji/outputs/skill-ziliao-caiji.md) |
+| prompt | 资料不是病历的附件，是方案的原材料 · 提示词 | — | 704 | [`prompt-04-ziliao-caiji.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/04-ziliao-caiji/outputs/prompt-04-ziliao-caiji.md) |
+| skill | 资料不是病历的附件，是方案的原材料 | 资料不是病历的附件，是方案的原材料——按「先把定位摆正：资料是原材料，不是存档 → 影像回答「骨与根」，模型回答「冠与咬合」 → 模型质量为什么会在设计阶段被放大 → 6 项印模要求，与 3 类最常见的失败」走一遍本章判据 | 607 | [`skill-ziliao-caiji.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/04-ziliao-caiji/outputs/skill-ziliao-caiji.md) |
 
 #### 第 5 章 · 隐形矫治是倒着做的：先定终点，再切步骤
 
@@ -18387,8 +18387,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 隐形矫治是倒着做的：先定终点，再切步骤 · 提示词 | — | 702 | [`prompt-05-fangan-sheji.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/05-fangan-sheji/outputs/prompt-05-fangan-sheji.md) |
-| skill | 隐形矫治是倒着做的：先定终点，再切步骤 | 隐形矫治是倒着做的：先定终点，再切步骤——按「前瞻性不是优点，是约束条件 → 定目标：目标是一组指标，不是一个词 → 虚拟过矫正：把「做不到」提前算进去 → 顺序、速度、附件：三个有严格先后的动作」走一遍本章判据 | 607 | [`skill-fangan-sheji.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/05-fangan-sheji/outputs/skill-fangan-sheji.md) |
+| prompt | 隐形矫治是倒着做的：先定终点，再切步骤 · 提示词 | — | 722 | [`prompt-05-fangan-sheji.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/05-fangan-sheji/outputs/prompt-05-fangan-sheji.md) |
+| skill | 隐形矫治是倒着做的：先定终点，再切步骤 | 隐形矫治是倒着做的：先定终点，再切步骤——按「前瞻性不是优点，是约束条件 → 定目标：目标是一组指标，不是一个词 → 虚拟过矫正：把「做不到」提前算进去 → 顺序、速度、附件：三个有严格先后的动作」走一遍本章判据 | 623 | [`skill-fangan-sheji.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/05-fangan-sheji/outputs/skill-fangan-sheji.md) |
 
 #### 第 6 章 · 远移磨牙是用空间换空间，先问牙槽骨答不答应
 
@@ -18396,8 +18396,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 远移磨牙是用空间换空间，先问牙槽骨答不答应 · 提示词 | — | 854 | [`prompt-06-tui-moya.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/06-tui-moya/outputs/prompt-06-tui-moya.md) |
-| skill | 远移磨牙是用空间换空间，先问牙槽骨答不答应 | 远移磨牙是用空间换空间，先问牙槽骨答不答应——按「为什么远移是隐形最有优势、也最容易滥用的动作 → 5 条适应证：三条讲骨，一条讲牙，一条讲侧貌 → 3 条禁忌证：每一条都是同一种否决 → 设计：分步单颗、支抗加固、前牙时机」走一遍本章判据 | 753 | [`skill-tui-moya.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/06-tui-moya/outputs/skill-tui-moya.md) |
+| prompt | 远移磨牙是用空间换空间，先问牙槽骨答不答应 · 提示词 | — | 874 | [`prompt-06-tui-moya.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/06-tui-moya/outputs/prompt-06-tui-moya.md) |
+| skill | 远移磨牙是用空间换空间，先问牙槽骨答不答应 | 远移磨牙是用空间换空间，先问牙槽骨答不答应——按「为什么远移是隐形最有优势、也最容易滥用的动作 → 5 条适应证：三条讲骨，一条讲牙，一条讲侧貌 → 3 条禁忌证：每一条都是同一种否决 → 设计：分步单颗、支抗加固、前牙时机」走一遍本章判据 | 769 | [`skill-tui-moya.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/06-tui-moya/outputs/skill-tui-moya.md) |
 
 #### 第 7 章 · 去釉磨掉的是釉质，那一层不会长回来
 
@@ -18405,8 +18405,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 去釉磨掉的是釉质，那一层不会长回来 · 提示词 | — | 781 | [`prompt-07-linmian-quyou.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/07-linmian-quyou/outputs/prompt-07-linmian-quyou.md) |
-| skill | 去釉磨掉的是釉质，那一层不会长回来 | 去釉磨掉的是釉质，那一层不会长回来——按「它在间隙的四条路里排第三，是因为它不可逆 → 6 条适应证：全部在问「釉质撑不撑得住」 → 5 条禁忌证：把「不可逆」摆到台面上 → 4 条操作规范：计算、操作、防龋、验证」走一遍本章判据 | 689 | [`skill-linmian-quyou.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/07-linmian-quyou/outputs/skill-linmian-quyou.md) |
+| prompt | 去釉磨掉的是釉质，那一层不会长回来 · 提示词 | — | 801 | [`prompt-07-linmian-quyou.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/07-linmian-quyou/outputs/prompt-07-linmian-quyou.md) |
+| skill | 去釉磨掉的是釉质，那一层不会长回来 | 去釉磨掉的是釉质，那一层不会长回来——按「它在间隙的四条路里排第三，是因为它不可逆 → 6 条适应证：全部在问「釉质撑不撑得住」 → 5 条禁忌证：把「不可逆」摆到台面上 → 4 条操作规范：计算、操作、防龋、验证」走一遍本章判据 | 705 | [`skill-linmian-quyou.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/07-linmian-quyou/outputs/skill-linmian-quyou.md) |
 
 #### 第 8 章 · 一次移动多颗牙，等于每颗都不到位
 
@@ -18414,8 +18414,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一次移动多颗牙，等于每颗都不到位 · 提示词 | — | 729 | [`prompt-08-fenbu-yidong.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/08-fenbu-yidong/outputs/prompt-08-fenbu-yidong.md) |
-| skill | 一次移动多颗牙，等于每颗都不到位 | 一次移动多颗牙，等于每颗都不到位——按「刚性不足：分步不是选择，是被迫 → 判据：任何阶段，动的牙都要远少于不动的牙 → 前牙：两个模块，交替推进 → 后牙：从最后一颗开始，逐次向前」走一遍本章判据 | 637 | [`skill-fenbu-yidong.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/08-fenbu-yidong/outputs/skill-fenbu-yidong.md) |
+| prompt | 一次移动多颗牙，等于每颗都不到位 · 提示词 | — | 749 | [`prompt-08-fenbu-yidong.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/08-fenbu-yidong/outputs/prompt-08-fenbu-yidong.md) |
+| skill | 一次移动多颗牙，等于每颗都不到位 | 一次移动多颗牙，等于每颗都不到位——按「刚性不足：分步不是选择，是被迫 → 判据：任何阶段，动的牙都要远少于不动的牙 → 前牙：两个模块，交替推进 → 后牙：从最后一颗开始，逐次向前」走一遍本章判据 | 653 | [`skill-fenbu-yidong.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/08-fenbu-yidong/outputs/skill-fenbu-yidong.md) |
 
 #### 第 9 章 · 乳牙早失丢的不是一颗牙，是后面几颗牙的位置
 
@@ -18423,8 +18423,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 乳牙早失丢的不是一颗牙，是后面几颗牙的位置 · 提示词 | — | 808 | [`prompt-09-jianxi-baochi.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/09-jianxi-baochi/outputs/prompt-09-jianxi-baochi.md) |
-| skill | 乳牙早失丢的不是一颗牙，是后面几颗牙的位置 | 乳牙早失丢的不是一颗牙，是后面几颗牙的位置——按「间隙是怎么丢的：三个方向、一个时间窗 → 9 项因素：把「要不要保持」拆成可答的问题 → 5 类保持器：不是谁更好，是谁适合 → 6 档选择建议：按缺失牙位分档」走一遍本章判据 | 712 | [`skill-jianxi-baochi.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/09-jianxi-baochi/outputs/skill-jianxi-baochi.md) |
+| prompt | 乳牙早失丢的不是一颗牙，是后面几颗牙的位置 · 提示词 | — | 828 | [`prompt-09-jianxi-baochi.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/09-jianxi-baochi/outputs/prompt-09-jianxi-baochi.md) |
+| skill | 乳牙早失丢的不是一颗牙，是后面几颗牙的位置 | 乳牙早失丢的不是一颗牙，是后面几颗牙的位置——按「间隙是怎么丢的：三个方向、一个时间窗 → 9 项因素：把「要不要保持」拆成可答的问题 → 5 类保持器：不是谁更好，是谁适合 → 6 档选择建议：按缺失牙位分档」走一遍本章判据 | 728 | [`skill-jianxi-baochi.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/09-jianxi-baochi/outputs/skill-jianxi-baochi.md) |
 
 #### 第 10 章 · 有些错𬌗不是牙齿的问题，是萌出路径与治疗时序的问题
 
@@ -18432,8 +18432,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 有些错𬌗不是牙齿的问题，是萌出路径与治疗时序的问题 · 提示词 | — | 886 | [`prompt-10-yiwei-chuneilie.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/10-yiwei-chuneilie/outputs/prompt-10-yiwei-chuneilie.md) |
-| skill | 有些错𬌗不是牙齿的问题，是萌出路径与治疗时序的问题 | 有些错𬌗不是牙齿的问题，是萌出路径与治疗时序的问题——按「两个场景，用的是同一种逻辑 → 分型先于治疗：可逆与不可逆 → 4 级吸收与 5 条治疗路径 → 唇腭裂：正畸在序列里的三个时点」走一遍本章判据 | 786 | [`skill-yiwei-chuneilie.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/10-yiwei-chuneilie/outputs/skill-yiwei-chuneilie.md) |
+| prompt | 有些错𬌗不是牙齿的问题，是萌出路径与治疗时序的问题 · 提示词 | — | 906 | [`prompt-10-yiwei-chuneilie.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/10-yiwei-chuneilie/outputs/prompt-10-yiwei-chuneilie.md) |
+| skill | 有些错𬌗不是牙齿的问题，是萌出路径与治疗时序的问题 | 有些错𬌗不是牙齿的问题，是萌出路径与治疗时序的问题——按「两个场景，用的是同一种逻辑 → 分型先于治疗：可逆与不可逆 → 4 级吸收与 5 条治疗路径 → 唇腭裂：正畸在序列里的三个时点」走一遍本章判据 | 802 | [`skill-yiwei-chuneilie.md`](../departments/08-wuguan/13-kouqiang-zhengji-xue/chapters/10-yiwei-chuneilie/outputs/skill-yiwei-chuneilie.md) |
 
 ### 中医嗓音医学
 
@@ -18445,8 +18445,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链 · 提示词 | — | 1179 | [`prompt-01-e141.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/01-e141/outputs/prompt-01-e141.md) |
-| skill | 咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链 | 咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链——按「咽与喉：六个字分开的两条通道 → 七环：一条链，七种坏法 → 三本：心主、肺门、肾根 → 经络：七条经把咽喉接回脏腑」走一遍本章判据 | 1056 | [`skill-e141.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/01-e141/outputs/skill-e141.md) |
+| prompt | 咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链 · 提示词 | — | 1200 | [`prompt-01-e141.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/01-e141/outputs/prompt-01-e141.md) |
+| skill | 咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链 | 咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链——按「咽与喉：六个字分开的两条通道 → 七环：一条链，七种坏法 → 三本：心主、肺门、肾根 → 经络：七条经把咽喉接回脏腑」走一遍本章判据 | 1073 | [`skill-e141.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/01-e141/outputs/skill-e141.md) |
 
 #### 第 2 章 · 咽喉病的病因病机：火在末梢，水在源头
 
@@ -18454,8 +18454,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 咽喉病的病因病机：火在末梢，水在源头 · 提示词 | — | 927 | [`prompt-02-e142.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/02-e142/outputs/prompt-02-e142.md) |
-| skill | 咽喉病的病因病机：火在末梢，水在源头 | 咽喉病的病因病机：火在末梢，水在源头——按「三层因：每一层回答一个不同的问题 → 外因四条路：风寒、风热、燥、疫毒 → 内因四条：热、虚、痰瘀、郁 → 病机三字：壅、损、结」走一遍本章判据 | 815 | [`skill-e142.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/02-e142/outputs/skill-e142.md) |
+| prompt | 咽喉病的病因病机：火在末梢，水在源头 · 提示词 | — | 988 | [`prompt-02-e142.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/02-e142/outputs/prompt-02-e142.md) |
+| skill | 咽喉病的病因病机：火在末梢，水在源头 | 咽喉病的病因病机：火在末梢，水在源头——按「三层因：每一层回答一个不同的问题 → 外因四条路：风寒、风热、燥、疫毒 → 内因四条：热、虚、痰瘀、郁 → 病机三字：壅、损、结」走一遍本章判据 | 872 | [`skill-e142.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/02-e142/outputs/skill-e142.md) |
 
 #### 第 3 章 · 咽喉病的辨证：一个「咽干」可以指三个脏
 
@@ -18463,8 +18463,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 咽喉病的辨证：一个「咽干」可以指三个脏 · 提示词 | — | 935 | [`prompt-03-e143.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/03-e143/outputs/prompt-03-e143.md) |
-| skill | 咽喉病的辨证：一个「咽干」可以指三个脏 | 咽喉病的辨证：一个「咽干」可以指三个脏——按「三层读法，次序不能倒 → 八纲：三问定方向 → 脏腑：四条经，和三个「分不清」 → 把红、肿、白、痰、声读成物」走一遍本章判据 | 822 | [`skill-e143.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/03-e143/outputs/skill-e143.md) |
+| prompt | 咽喉病的辨证：一个「咽干」可以指三个脏 · 提示词 | — | 956 | [`prompt-03-e143.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/03-e143/outputs/prompt-03-e143.md) |
+| skill | 咽喉病的辨证：一个「咽干」可以指三个脏 | 咽喉病的辨证：一个「咽干」可以指三个脏——按「三层读法，次序不能倒 → 八纲：三问定方向 → 脏腑：四条经，和三个「分不清」 → 把红、肿、白、痰、声读成物」走一遍本章判据 | 839 | [`skill-e143.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/03-e143/outputs/skill-e143.md) |
 
 #### 第 4 章 · 咽喉病的治法：「内治为主、外治为辅」在急症里会害人
 
@@ -18472,8 +18472,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 咽喉病的治法：「内治为主、外治为辅」在急症里会害人 · 提示词 | — | 868 | [`prompt-04-e144.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/04-e144/outputs/prompt-04-e144.md) |
-| skill | 咽喉病的治法：「内治为主、外治为辅」在急症里会害人 | 咽喉病的治法：「内治为主、外治为辅」在急症里会害人——按「内治四条路：每条都要有依据 → 外治三法：面、点、腔 → 针灸与刺血：辅助的位置 → 五道闸门：串行，不是并行」走一遍本章判据 | 749 | [`skill-e144.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/04-e144/outputs/skill-e144.md) |
+| prompt | 咽喉病的治法：「内治为主、外治为辅」在急症里会害人 · 提示词 | — | 889 | [`prompt-04-e144.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/04-e144/outputs/prompt-04-e144.md) |
+| skill | 咽喉病的治法：「内治为主、外治为辅」在急症里会害人 | 咽喉病的治法：「内治为主、外治为辅」在急症里会害人——按「内治四条路：每条都要有依据 → 外治三法：面、点、腔 → 针灸与刺血：辅助的位置 → 五道闸门：串行，不是并行」走一遍本章判据 | 766 | [`skill-e144.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/04-e144/outputs/skill-e144.md) |
 
 #### 第 5 章 · 喉痹与乳蛾：两个被互相替代得最随意的病名
 
@@ -18481,8 +18481,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 喉痹与乳蛾：两个被互相替代得最随意的病名 · 提示词 | — | 987 | [`prompt-05-e145.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/05-e145/outputs/prompt-05-e145.md) |
-| skill | 喉痹与乳蛾：两个被互相替代得最随意的病名 | 喉痹与乳蛾：两个被互相替代得最随意的病名——按「四个病名，先分病位 → 急喉痹：三型，看红、痛、热的配比 → 慢喉痹：三型，看干、痰、虚的偏向 → 乳蛾：急看脓成未成，慢看阴虚脾虚」走一遍本章判据 | 873 | [`skill-e145.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/05-e145/outputs/skill-e145.md) |
+| prompt | 喉痹与乳蛾：两个被互相替代得最随意的病名 · 提示词 | — | 1008 | [`prompt-05-e145.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/05-e145/outputs/prompt-05-e145.md) |
+| skill | 喉痹与乳蛾：两个被互相替代得最随意的病名 | 喉痹与乳蛾：两个被互相替代得最随意的病名——按「四个病名，先分病位 → 急喉痹：三型，看红、痛、热的配比 → 慢喉痹：三型，看干、痰、虚的偏向 → 乳蛾：急看脓成未成，慢看阴虚脾虚」走一遍本章判据 | 890 | [`skill-e145.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/05-e145/outputs/skill-e145.md) |
 
 #### 第 6 章 · 喉喑与失音：「开音」是结果，不是一组药
 
@@ -18490,8 +18490,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 喉喑与失音：「开音」是结果，不是一组药 · 提示词 | — | 923 | [`prompt-06-e146.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/06-e146/outputs/prompt-06-e146.md) |
-| skill | 喉喑与失音：「开音」是结果，不是一组药 | 喉喑与失音：「开音」是结果，不是一组药——按「先说清刻度，再说清层次 → 金实不鸣：暴喑三型 → 金破不鸣：久喑三型 → 时间是诊断线，不是治疗线」走一遍本章判据 | 810 | [`skill-e146.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/06-e146/outputs/skill-e146.md) |
+| prompt | 喉喑与失音：「开音」是结果，不是一组药 · 提示词 | — | 944 | [`prompt-06-e146.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/06-e146/outputs/prompt-06-e146.md) |
+| skill | 喉喑与失音：「开音」是结果，不是一组药 | 喉喑与失音：「开音」是结果，不是一组药——按「先说清刻度，再说清层次 → 金实不鸣：暴喑三型 → 金破不鸣：久喑三型 → 时间是诊断线，不是治疗线」走一遍本章判据 | 827 | [`skill-e146.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/06-e146/outputs/skill-e146.md) |
 
 #### 第 7 章 · 声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账
 
@@ -18499,8 +18499,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账 · 提示词 | — | 1082 | [`prompt-07-e147.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/07-e147/outputs/prompt-07-e147.md) |
-| skill | 声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账 | 声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账——按「四种病变：一条链，四个落点 → 中医的对应：六型，和对读里的三个不等号 → 用嗓卫生：四条能自查的规则 → 职业用嗓：三层，不是一张清单」走一遍本章判据 | 958 | [`skill-e147.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/07-e147/outputs/skill-e147.md) |
+| prompt | 声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账 · 提示词 | — | 1103 | [`prompt-07-e147.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/07-e147/outputs/prompt-07-e147.md) |
+| skill | 声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账 | 声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账——按「四种病变：一条链，四个落点 → 中医的对应：六型，和对读里的三个不等号 → 用嗓卫生：四条能自查的规则 → 职业用嗓：三层，不是一张清单」走一遍本章判据 | 975 | [`skill-e147.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/07-e147/outputs/skill-e147.md) |
 
 #### 第 8 章 · 咽喉急症与调护：先保气道，其余一切后推
 
@@ -18508,8 +18508,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 咽喉急症与调护：先保气道，其余一切后推 · 提示词 | — | 876 | [`prompt-08-e148.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/08-e148/outputs/prompt-08-e148.md) |
-| skill | 咽喉急症与调护：先保气道，其余一切后推 | 咽喉急症与调护：先保气道，其余一切后推——按「病名：急喉风，与它对应的那件事 → 四度：把「急」变成一个能交接的刻度 → 六步与三不做 → 「不行就转」：四档判据与一条反判据」走一遍本章判据 | 763 | [`skill-e148.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/08-e148/outputs/skill-e148.md) |
+| prompt | 咽喉急症与调护：先保气道，其余一切后推 · 提示词 | — | 897 | [`prompt-08-e148.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/08-e148/outputs/prompt-08-e148.md) |
+| skill | 咽喉急症与调护：先保气道，其余一切后推 | 咽喉急症与调护：先保气道，其余一切后推——按「病名：急喉风，与它对应的那件事 → 四度：把「急」变成一个能交接的刻度 → 六步与三不做 → 「不行就转」：四档判据与一条反判据」走一遍本章判据 | 780 | [`skill-e148.md`](../departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/08-e148/outputs/skill-e148.md) |
 
 ### 中医美容与皮肤治疗学
 
@@ -18539,8 +18539,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上 · 提示词 | — | 955 | [`prompt-yinzhen.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/outputs/prompt-yinzhen.md) |
-| skill | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上 | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上——按「三个特征合起来，就是「风」的定义 → 寒热虚实：四个证，四条判据 → 6 周这条线，把问题换了一次 → 外治与针灸：位置对了才有用」走一遍本章判据 | 834 | [`skill-yinzhen.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/outputs/skill-yinzhen.md) |
+| prompt | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上 · 提示词 | — | 977 | [`prompt-yinzhen.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/outputs/prompt-yinzhen.md) |
+| skill | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上 | 瘾疹：几小时就消失的皮疹，说明战场不在皮肤上——按「三个特征合起来，就是「风」的定义 → 寒热虚实：四个证，四条判据 → 6 周这条线，把问题换了一次 → 外治与针灸：位置对了才有用」走一遍本章判据 | 856 | [`skill-yinzhen.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/03-yinzhen/outputs/skill-yinzhen.md) |
 
 #### 第 4 章 · 白疕：越用力去治的那块皮，长得越厚
 
@@ -18548,8 +18548,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 白疕：越用力去治的那块皮，长得越厚 · 提示词 | — | 950 | [`prompt-baipi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/outputs/prompt-baipi.md) |
-| skill | 白疕：越用力去治的那块皮，长得越厚 | 白疕：越用力去治的那块皮，长得越厚——按「三个体征：把望诊变成可复核的观察 → 血热、血燥、血瘀：一条线的三段 → 外治：这一章最需要克制的地方 → 四个类型，四种层级」走一遍本章判据 | 832 | [`skill-baipi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/outputs/skill-baipi.md) |
+| prompt | 白疕：越用力去治的那块皮，长得越厚 · 提示词 | — | 967 | [`prompt-baipi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/outputs/prompt-baipi.md) |
+| skill | 白疕：越用力去治的那块皮，长得越厚 | 白疕：越用力去治的那块皮，长得越厚——按「三个体征：把望诊变成可复核的观察 → 血热、血燥、血瘀：一条线的三段 → 外治：这一章最需要克制的地方 → 四个类型，四种层级」走一遍本章判据 | 849 | [`skill-baipi.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/04-baipi/outputs/skill-baipi.md) |
 
 #### 第 5 章 · 油风：先确认毛囊还在，再谈补肝肾
 
@@ -18557,8 +18557,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 油风：先确认毛囊还在，再谈补肝肾 · 提示词 | — | 956 | [`prompt-youfeng.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/outputs/prompt-youfeng.md) |
-| skill | 油风：先确认毛囊还在，再谈补肝肾 | 油风：先确认毛囊还在，再谈补肝肾——按「望诊的三句话，决定这个病能不能治 → 三证：一个病、三种时相、三种体质 → 外治：梅花针的分寸在哪里 → 会伪装成斑秃的五个病」走一遍本章判据 | 841 | [`skill-youfeng.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/outputs/skill-youfeng.md) |
+| prompt | 油风：先确认毛囊还在，再谈补肝肾 · 提示词 | — | 1082 | [`prompt-youfeng.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/outputs/prompt-youfeng.md) |
+| skill | 油风：先确认毛囊还在，再谈补肝肾 | 油风：先确认毛囊还在，再谈补肝肾——按「望诊的三句话，决定这个病能不能治 → 三证：一个病、三种时相、三种体质 → 外治：梅花针的分寸在哪里 → 会伪装成斑秃的五个病」走一遍本章判据 | 967 | [`skill-youfeng.md`](../departments/08-wuguan/15-zhongyi-meirong-pifu/chapters/05-youfeng/outputs/skill-youfeng.md) |
 
 #### 第 6 章 · 粉刺：会不会留疤，多半取决于谁在挤它
 
@@ -18783,8 +18783,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19081,8 +19081,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」 · 提示词 | — | 1173 | [`prompt-01-xibao-shengwuxue-gailun.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/01-xibao-shengwuxue-gailun/outputs/prompt-01-xibao-shengwuxue-gailun.md) |
-| skill | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」 | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」——按「细胞学说三句话，最硬的是第三句 → 四个隔间，一条能量主线 → 分辨率决定你能断言什么 → 细胞的五种「坏法」，就是后面十一章的目录」走一遍本章判据 | 1067 | [`skill-xibao-shengwuxue-gailun.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/01-xibao-shengwuxue-gailun/outputs/skill-xibao-shengwuxue-gailun.md) |
+| prompt | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」 · 提示词 | — | 1122 | [`prompt-01-xibao-shengwuxue-gailun.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/01-xibao-shengwuxue-gailun/outputs/prompt-01-xibao-shengwuxue-gailun.md) |
+| skill | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」 | 细胞学说真正的断言不是「小」，是「一切账都记在膜内」——按「细胞学说三句话，最硬的是第三句 → 四个隔间，一条能量主线 → 分辨率决定你能断言什么 → 细胞的五种「坏法」，就是后面十一章的目录」走一遍本章判据 | 1016 | [`skill-xibao-shengwuxue-gailun.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/01-xibao-shengwuxue-gailun/outputs/skill-xibao-shengwuxue-gailun.md) |
 
 #### 第 2 章 · 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」
 
@@ -19090,8 +19090,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」 · 提示词 | — | 1114 | [`prompt-02-xibaomo-yu-kuamo-yunshu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/02-xibaomo-yu-kuamo-yunshu/outputs/prompt-02-xibaomo-yu-kuamo-yunshu.md) |
-| skill | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」 | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」——按「脂双层与三类转运蛋白：一条有排序的障碍，三道门 → 梯度怎么花：进门、导电、保体积 → 上皮的极性：同一个细胞，两个方向 → 水：跟着溶质走，但有专用通道」走一遍本章判据 | 1004 | [`skill-xibaomo-yu-kuamo-yunshu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/02-xibaomo-yu-kuamo-yunshu/outputs/skill-xibaomo-yu-kuamo-yunshu.md) |
+| prompt | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」 · 提示词 | — | 1106 | [`prompt-02-xibaomo-yu-kuamo-yunshu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/02-xibaomo-yu-kuamo-yunshu/outputs/prompt-02-xibaomo-yu-kuamo-yunshu.md) |
+| skill | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」 | 膜的本事不是「挡住」，是「让该过的过得快，让不该过的过得慢」——按「脂双层与三类转运蛋白：一条有排序的障碍，三道门 → 梯度怎么花：进门、导电、保体积 → 上皮的极性：同一个细胞，两个方向 → 水：跟着溶质走，但有专用通道」走一遍本章判据 | 996 | [`skill-xibaomo-yu-kuamo-yunshu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/02-xibaomo-yu-kuamo-yunshu/outputs/skill-xibaomo-yu-kuamo-yunshu.md) |
 
 #### 第 3 章 · 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体
 
@@ -19099,8 +19099,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体 · 提示词 | — | 1058 | [`prompt-03-xibao-lianjie-yu-nianfu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/03-xibao-lianjie-yu-nianfu/outputs/prompt-03-xibao-lianjie-yu-nianfu.md) |
-| skill | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体 | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体——按「四类连接：先分清「隔」「锚」「通」 → 两类跨膜黏附分子：钙黏蛋白与整合素 → 间隙连接：不经过胞外的第二条通路 → 白细胞外渗：一套按顺序拨动的开关」走一遍本章判据 | 950 | [`skill-xibao-lianjie-yu-nianfu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/03-xibao-lianjie-yu-nianfu/outputs/skill-xibao-lianjie-yu-nianfu.md) |
+| prompt | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体 · 提示词 | — | 1034 | [`prompt-03-xibao-lianjie-yu-nianfu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/03-xibao-lianjie-yu-nianfu/outputs/prompt-03-xibao-lianjie-yu-nianfu.md) |
+| skill | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体 | 连接不是把细胞粘住，是把「这一层」变成一个可以调控的整体——按「四类连接：先分清「隔」「锚」「通」 → 两类跨膜黏附分子：钙黏蛋白与整合素 → 间隙连接：不经过胞外的第二条通路 → 白细胞外渗：一套按顺序拨动的开关」走一遍本章判据 | 926 | [`skill-xibao-lianjie-yu-nianfu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/03-xibao-lianjie-yu-nianfu/outputs/skill-xibao-lianjie-yu-nianfu.md) |
 
 #### 第 4 章 · 基质不是填充物，是细胞每天在读的一份说明书
 
@@ -19108,8 +19108,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 基质不是填充物，是细胞每天在读的一份说明书 · 提示词 | — | 1087 | [`prompt-04-xibao-waijizhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/04-xibao-waijizhi/outputs/prompt-04-xibao-waijizhi.md) |
-| skill | 基质不是填充物，是细胞每天在读的一份说明书 | 基质不是填充物，是细胞每天在读的一份说明书——按「四类大分子，四种力学任务 → 基底膜：极薄的一层，决定极性 → 力学信号怎么走进细胞核 → 基质是动态的：合成、降解、交联，以及三维与二维的差别」走一遍本章判据 | 977 | [`skill-xibao-waijizhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/04-xibao-waijizhi/outputs/skill-xibao-waijizhi.md) |
+| prompt | 基质不是填充物，是细胞每天在读的一份说明书 · 提示词 | — | 1026 | [`prompt-04-xibao-waijizhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/04-xibao-waijizhi/outputs/prompt-04-xibao-waijizhi.md) |
+| skill | 基质不是填充物，是细胞每天在读的一份说明书 | 基质不是填充物，是细胞每天在读的一份说明书——按「四类大分子，四种力学任务 → 基底膜：极薄的一层，决定极性 → 力学信号怎么走进细胞核 → 基质是动态的：合成、降解、交联，以及三维与二维的差别」走一遍本章判据 | 916 | [`skill-xibao-waijizhi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/04-xibao-waijizhi/outputs/skill-xibao-waijizhi.md) |
 
 #### 第 5 章 · 骨架不是骨头，是一套会自己拆了重装的轨道
 
@@ -19126,8 +19126,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 信号不是一路跑到底，是每一小段都重新发一次 · 提示词 | — | 962 | [`prompt-06-shenjingyuan-xinxi-chuandi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/06-shenjingyuan-xinxi-chuandi/outputs/prompt-06-shenjingyuan-xinxi-chuandi.md) |
-| skill | 信号不是一路跑到底，是每一小段都重新发一次 | 信号不是一路跑到底，是每一小段都重新发一次——按「极性：一个细胞，三个功能区 → 静息电位：三条成因，一条判据 → 动作电位：正反馈、全或无、不应期 → 突触：把电变回化学，再把化学变回电」走一遍本章判据 | 864 | [`skill-shenjingyuan-xinxi-chuandi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/06-shenjingyuan-xinxi-chuandi/outputs/skill-shenjingyuan-xinxi-chuandi.md) |
+| prompt | 信号不是一路跑到底，是每一小段都重新发一次 · 提示词 | — | 965 | [`prompt-06-shenjingyuan-xinxi-chuandi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/06-shenjingyuan-xinxi-chuandi/outputs/prompt-06-shenjingyuan-xinxi-chuandi.md) |
+| skill | 信号不是一路跑到底，是每一小段都重新发一次 | 信号不是一路跑到底，是每一小段都重新发一次——按「极性：一个细胞，三个功能区 → 静息电位：三条成因，一条判据 → 动作电位：正反馈、全或无、不应期 → 突触：把电变回化学，再把化学变回电」走一遍本章判据 | 867 | [`skill-shenjingyuan-xinxi-chuandi.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/06-shenjingyuan-xinxi-chuandi/outputs/skill-shenjingyuan-xinxi-chuandi.md) |
 
 #### 第 7 章 · 染色质不是打包好的档案，是一份随时被翻开的活页
 
@@ -19162,8 +19162,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」 · 提示词 | — | 1064 | [`prompt-10-danbaizhi-hecheng-yu-xibao-gongneng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/10-danbaizhi-hecheng-yu-xibao-gongneng/outputs/prompt-10-danbaizhi-hecheng-yu-xibao-gongneng.md) |
-| skill | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」 | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」——按「密码、适配器与核糖体 → 共翻译折叠与质检：肽链一出核糖体就开始的检查 → 分选：地址写在序列里，不写在包装上 → 降解与折叠病：两种尺度上的「错」」走一遍本章判据 | 969 | [`skill-danbaizhi-hecheng-yu-xibao-gongneng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/10-danbaizhi-hecheng-yu-xibao-gongneng/outputs/skill-danbaizhi-hecheng-yu-xibao-gongneng.md) |
+| prompt | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」 · 提示词 | — | 1058 | [`prompt-10-danbaizhi-hecheng-yu-xibao-gongneng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/10-danbaizhi-hecheng-yu-xibao-gongneng/outputs/prompt-10-danbaizhi-hecheng-yu-xibao-gongneng.md) |
+| skill | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」 | 蛋白不是「造出来」的，是「按图纸装配，再一路过安检」——按「密码、适配器与核糖体 → 共翻译折叠与质检：肽链一出核糖体就开始的检查 → 分选：地址写在序列里，不写在包装上 → 降解与折叠病：两种尺度上的「错」」走一遍本章判据 | 963 | [`skill-danbaizhi-hecheng-yu-xibao-gongneng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/10-danbaizhi-hecheng-yu-xibao-gongneng/outputs/skill-danbaizhi-hecheng-yu-xibao-gongneng.md) |
 
 #### 第 11 章 · 分化不是学会新本事，是把已有的本事关掉大部分
 
@@ -19171,8 +19171,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分化不是学会新本事，是把已有的本事关掉大部分 · 提示词 | — | 1033 | [`prompt-11-xibao-fenhua-yu-qiguan-fasheng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/11-xibao-fenhua-yu-qiguan-fasheng/outputs/prompt-11-xibao-fenhua-yu-qiguan-fasheng.md) |
-| skill | 分化不是学会新本事，是把已有的本事关掉大部分 | 分化不是学会新本事，是把已有的本事关掉大部分——按「潜能的层级与分化的三个判据 → 表观遗传锁定：关掉容易，打开难 → 干细胞：三种来源，一条有争议的路 → 位置信息与器官发生」走一遍本章判据 | 937 | [`skill-xibao-fenhua-yu-qiguan-fasheng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/11-xibao-fenhua-yu-qiguan-fasheng/outputs/skill-xibao-fenhua-yu-qiguan-fasheng.md) |
+| prompt | 分化不是学会新本事，是把已有的本事关掉大部分 · 提示词 | — | 1024 | [`prompt-11-xibao-fenhua-yu-qiguan-fasheng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/11-xibao-fenhua-yu-qiguan-fasheng/outputs/prompt-11-xibao-fenhua-yu-qiguan-fasheng.md) |
+| skill | 分化不是学会新本事，是把已有的本事关掉大部分 | 分化不是学会新本事，是把已有的本事关掉大部分——按「潜能的层级与分化的三个判据 → 表观遗传锁定：关掉容易，打开难 → 干细胞：三种来源，一条有争议的路 → 位置信息与器官发生」走一遍本章判据 | 928 | [`skill-xibao-fenhua-yu-qiguan-fasheng.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/11-xibao-fenhua-yu-qiguan-fasheng/outputs/skill-xibao-fenhua-yu-qiguan-fasheng.md) |
 
 #### 第 12 章 · 方法的可信度不由仪器决定，由对照决定
 
@@ -19180,8 +19180,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 方法的可信度不由仪器决定，由对照决定 · 提示词 | — | 953 | [`prompt-12-xibao-yu-fenzi-jishu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/12-xibao-yu-fenzi-jishu/outputs/prompt-12-xibao-yu-fenzi-jishu.md) |
-| skill | 方法的可信度不由仪器决定，由对照决定 | 方法的可信度不由仪器决定，由对照决定——按「成像与分离：看见，与拆开 → 分子三条线：DNA、RNA、蛋白 → 组学与单细胞：数据量大不等于结论强 → 模型系统：每一层都换掉一点真实性」走一遍本章判据 | 851 | [`skill-xibao-yu-fenzi-jishu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/12-xibao-yu-fenzi-jishu/outputs/skill-xibao-yu-fenzi-jishu.md) |
+| prompt | 方法的可信度不由仪器决定，由对照决定 · 提示词 | — | 961 | [`prompt-12-xibao-yu-fenzi-jishu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/12-xibao-yu-fenzi-jishu/outputs/prompt-12-xibao-yu-fenzi-jishu.md) |
+| skill | 方法的可信度不由仪器决定，由对照决定 | 方法的可信度不由仪器决定，由对照决定——按「成像与分离：看见，与拆开 → 分子三条线：DNA、RNA、蛋白 → 组学与单细胞：数据量大不等于结论强 → 模型系统：每一层都换掉一点真实性」走一遍本章判据 | 859 | [`skill-xibao-yu-fenzi-jishu.md`](../departments/09-jichu/03-yixue-xibao-shengwu-xue/chapters/12-xibao-yu-fenzi-jishu/outputs/skill-xibao-yu-fenzi-jishu.md) |
 
 ### 医学生物学
 
@@ -19209,8 +19209,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19557,8 +19557,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19692,8 +19692,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19915,8 +19915,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -19965,8 +19965,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 颈部的手法，先学会不做 · 提示词 | — | 967 | [`prompt-05-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/prompt-05-jingbu.md) |
-| skill | 颈部的手法，先学会不做 | 颈部的手法，先学会不做——按「落枕：一个症状名，不是诊断终点 → 扭挫伤：先证明没有骨折 → 颈椎病六型：分型的用处是禁忌 → 椎动脉与脊髓：两条路径，一条红线」走一遍本章判据 | 865 | [`skill-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
+| prompt | 颈部的手法，先学会不做 · 提示词 | — | 1049 | [`prompt-05-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/prompt-05-jingbu.md) |
+| skill | 颈部的手法，先学会不做 | 颈部的手法，先学会不做——按「落枕：一个症状名，不是诊断终点 → 扭挫伤：先证明没有骨折 → 颈椎病六型：分型的用处是禁忌 → 椎动脉与脊髓：两条路径，一条红线」走一遍本章判据 | 943 | [`skill-jingbu.md`](../departments/04-gushang/07-zhongyi-jinshang-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
 | prompt | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 · 提示词 | — | 1166 | [`prompt-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/prompt-jingbu.md) |
 | skill | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层 | 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层——按「颈部是一条通道，四类筋膜决定通道怎么隔 → 颈前区四个三角：每个三角都是「三层皮 + 一个底」 → 胸锁乳突肌区与颈根部：一条斜角肌当轴 → 颈外侧区与颈部腧穴：把「浅深」和「前后内外」两套话合起来」走一遍本章判据 | 1048 | [`skill-jingbu.md`](../departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/outputs/skill-jingbu.md) |
 
@@ -20016,8 +20016,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 遗传学的医学价值不在「找到那个基因」，在「把个体风险从人群平均里拆出来」 · 提示词 | — | 1189 | [`prompt-yichuanxue-gailun.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/01-yichuanxue-gailun/outputs/prompt-yichuanxue-gailun.md) |
-| skill | 遗传学的医学价值不在「找到那个基因」，在「把个体风险从人群平均里拆出来」 | 遗传学的医学价值不在「找到那个基因」，在「把个体风险从人群平均里拆出来」——按「四本账：遗传病不是一个类别，是四种记账方式 → 家族史不是判据，「能解释家族史的那条传递路径」才是 → 三道换算：把人群频率折成个体概率 → 本课的地图：十二章是一条从「分子」到「床边」的路线」走一遍本章判据 | 1073 | [`skill-yichuanxue-gailun.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/01-yichuanxue-gailun/outputs/skill-yichuanxue-gailun.md) |
+| prompt | 遗传学的医学价值不在「找到那个基因」，在「把个体风险从人群平均里拆出来」 · 提示词 | — | 1139 | [`prompt-yichuanxue-gailun.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/01-yichuanxue-gailun/outputs/prompt-yichuanxue-gailun.md) |
+| skill | 遗传学的医学价值不在「找到那个基因」，在「把个体风险从人群平均里拆出来」 | 遗传学的医学价值不在「找到那个基因」，在「把个体风险从人群平均里拆出来」——按「四本账：遗传病不是一个类别，是四种记账方式 → 家族史不是判据，「能解释家族史的那条传递路径」才是 → 三道换算：把人群频率折成个体概率 → 本课的地图：十二章是一条从「分子」到「床边」的路线」走一遍本章判据 | 1023 | [`skill-yichuanxue-gailun.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/01-yichuanxue-gailun/outputs/skill-yichuanxue-gailun.md) |
 
 #### 第 2 章 · 基因不是「一段编码」，是一套带开关的坐标系
 
@@ -20025,8 +20025,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 基因不是「一段编码」，是一套带开关的坐标系 · 提示词 | — | 1060 | [`prompt-jiyin-de-jiegou-zuzhi.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/02-jiyin-de-jiegou-zuzhi/outputs/prompt-jiyin-de-jiegou-zuzhi.md) |
-| skill | 基因不是「一段编码」，是一套带开关的坐标系 | 基因不是「一段编码」，是一套带开关的坐标系——按「从「一个基因一个蛋白」到「一个位点多种转录本」 → 三层组织：序列、染色质、拓扑 → 非编码区不是「填充」，是三种不同性质的元件 → 算例：一处变异落在哪一格，结论差多少」走一遍本章判据 | 963 | [`skill-jiyin-de-jiegou-zuzhi.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/02-jiyin-de-jiegou-zuzhi/outputs/skill-jiyin-de-jiegou-zuzhi.md) |
+| prompt | 基因不是「一段编码」，是一套带开关的坐标系 · 提示词 | — | 1059 | [`prompt-jiyin-de-jiegou-zuzhi.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/02-jiyin-de-jiegou-zuzhi/outputs/prompt-jiyin-de-jiegou-zuzhi.md) |
+| skill | 基因不是「一段编码」，是一套带开关的坐标系 | 基因不是「一段编码」，是一套带开关的坐标系——按「从「一个基因一个蛋白」到「一个位点多种转录本」 → 三层组织：序列、染色质、拓扑 → 非编码区不是「填充」，是三种不同性质的元件 → 算例：一处变异落在哪一格，结论差多少」走一遍本章判据 | 962 | [`skill-jiyin-de-jiegou-zuzhi.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/02-jiyin-de-jiegou-zuzhi/outputs/skill-jiyin-de-jiegou-zuzhi.md) |
 
 #### 第 3 章 · 突变的后果不取决于它多大，取决于它落在哪一格、以及阅读框还在不在
 
@@ -20034,8 +20034,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 突变的后果不取决于它多大，取决于它落在哪一格、以及阅读框还在不在 · 提示词 | — | 1059 | [`prompt-jiyin-tubian-yu-xiaoying.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/03-jiyin-tubian-yu-xiaoying/outputs/prompt-jiyin-tubian-yu-xiaoying.md) |
-| skill | 突变的后果不取决于它多大，取决于它落在哪一格、以及阅读框还在不在 | 突变的后果不取决于它多大，取决于它落在哪一格、以及阅读框还在不在——按「变异的分类学：按什么分，就得到什么结论 → 密码子层面：四类后果，强弱差别很大 → 蛋白层面：四种功能机制，决定显性与隐性 → 修复：四条通路，四个盲区」走一遍本章判据 | 954 | [`skill-jiyin-tubian-yu-xiaoying.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/03-jiyin-tubian-yu-xiaoying/outputs/skill-jiyin-tubian-yu-xiaoying.md) |
+| prompt | 突变的后果不取决于它多大，取决于它落在哪一格、以及阅读框还在不在 · 提示词 | — | 1078 | [`prompt-jiyin-tubian-yu-xiaoying.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/03-jiyin-tubian-yu-xiaoying/outputs/prompt-jiyin-tubian-yu-xiaoying.md) |
+| skill | 突变的后果不取决于它多大，取决于它落在哪一格、以及阅读框还在不在 | 突变的后果不取决于它多大，取决于它落在哪一格、以及阅读框还在不在——按「变异的分类学：按什么分，就得到什么结论 → 密码子层面：四类后果，强弱差别很大 → 蛋白层面：四种功能机制，决定显性与隐性 → 修复：四条通路，四个盲区」走一遍本章判据 | 973 | [`skill-jiyin-tubian-yu-xiaoying.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/03-jiyin-tubian-yu-xiaoying/outputs/skill-jiyin-tubian-yu-xiaoying.md) |
 
 #### 第 4 章 · 系谱不是「看图猜病」，是一台把家族史折成概率的机器
 
@@ -20043,8 +20043,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 系谱不是「看图猜病」，是一台把家族史折成概率的机器 · 提示词 | — | 1150 | [`prompt-xipu-yu-chuandi-fangshi.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/04-xipu-yu-chuandi-fangshi/outputs/prompt-xipu-yu-chuandi-fangshi.md) |
-| skill | 系谱不是「看图猜病」，是一台把家族史折成概率的机器 | 系谱不是「看图猜病」，是一台把家族史折成概率的机器——按「六种传递方式的判别特征 → 三条硬规则：只有它们能「排除」 → 贝叶斯更新：每一个「正常」都在改动分母 → 近亲婚配：一个系数的算术」走一遍本章判据 | 1051 | [`skill-xipu-yu-chuandi-fangshi.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/04-xipu-yu-chuandi-fangshi/outputs/skill-xipu-yu-chuandi-fangshi.md) |
+| prompt | 系谱不是「看图猜病」，是一台把家族史折成概率的机器 · 提示词 | — | 1066 | [`prompt-xipu-yu-chuandi-fangshi.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/04-xipu-yu-chuandi-fangshi/outputs/prompt-xipu-yu-chuandi-fangshi.md) |
+| skill | 系谱不是「看图猜病」，是一台把家族史折成概率的机器 | 系谱不是「看图猜病」，是一台把家族史折成概率的机器——按「六种传递方式的判别特征 → 三条硬规则：只有它们能「排除」 → 贝叶斯更新：每一个「正常」都在改动分母 → 近亲婚配：一个系数的算术」走一遍本章判据 | 967 | [`skill-xipu-yu-chuandi-fangshi.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/04-xipu-yu-chuandi-fangshi/outputs/skill-xipu-yu-chuandi-fangshi.md) |
 
 #### 第 5 章 · 单基因病的「单」，说的是传递单位，不是病因的单一性
 
@@ -20052,8 +20052,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 单基因病的「单」，说的是传递单位，不是病因的单一性 · 提示词 | — | 1002 | [`prompt-dan-jiyin-yichuanbing.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/05-dan-jiyin-yichuanbing/outputs/prompt-dan-jiyin-yichuanbing.md) |
-| skill | 单基因病的「单」，说的是传递单位，不是病因的单一性 | 单基因病的「单」，说的是传递单位，不是病因的单一性——按「四类传递：把病名挂到比数上 → 三层脱耦：为什么「同一个病」看起来不像同一个病 → 两类分子范式：改结构，与改数量 → 携带者识别：三档信息，三档结论」走一遍本章判据 | 901 | [`skill-dan-jiyin-yichuanbing.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/05-dan-jiyin-yichuanbing/outputs/skill-dan-jiyin-yichuanbing.md) |
+| prompt | 单基因病的「单」，说的是传递单位，不是病因的单一性 · 提示词 | — | 1001 | [`prompt-dan-jiyin-yichuanbing.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/05-dan-jiyin-yichuanbing/outputs/prompt-dan-jiyin-yichuanbing.md) |
+| skill | 单基因病的「单」，说的是传递单位，不是病因的单一性 | 单基因病的「单」，说的是传递单位，不是病因的单一性——按「四类传递：把病名挂到比数上 → 三层脱耦：为什么「同一个病」看起来不像同一个病 → 两类分子范式：改结构，与改数量 → 携带者识别：三档信息，三档结论」走一遍本章判据 | 900 | [`skill-dan-jiyin-yichuanbing.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/05-dan-jiyin-yichuanbing/outputs/skill-dan-jiyin-yichuanbing.md) |
 
 #### 第 6 章 · 多基因病不在某一条染色体上，在「易患性的分布」里
 
@@ -20070,8 +20070,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 再发风险不是一个数字，是一个随每条新信息改动的后验 · 提示词 | — | 1052 | [`prompt-yiganxing-yu-zaifa-fengxian.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/07-yiganxing-yu-zaifa-fengxian/outputs/prompt-yiganxing-yu-zaifa-fengxian.md) |
-| skill | 再发风险不是一个数字，是一个随每条新信息改动的后验 | 再发风险不是一个数字，是一个随每条新信息改动的后验——按「三种口径：同一个词，三件事 → 一条完整的更新链：从 1/2 走到 1/11 → 检验不是答案，是又一次更新 → 染色体病的再发风险：两条完全不同的路」走一遍本章判据 | 957 | [`skill-yiganxing-yu-zaifa-fengxian.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/07-yiganxing-yu-zaifa-fengxian/outputs/skill-yiganxing-yu-zaifa-fengxian.md) |
+| prompt | 再发风险不是一个数字，是一个随每条新信息改动的后验 · 提示词 | — | 1058 | [`prompt-yiganxing-yu-zaifa-fengxian.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/07-yiganxing-yu-zaifa-fengxian/outputs/prompt-yiganxing-yu-zaifa-fengxian.md) |
+| skill | 再发风险不是一个数字，是一个随每条新信息改动的后验 | 再发风险不是一个数字，是一个随每条新信息改动的后验——按「三种口径：同一个词，三件事 → 一条完整的更新链：从 1/2 走到 1/11 → 检验不是答案，是又一次更新 → 染色体病的再发风险：两条完全不同的路」走一遍本章判据 | 963 | [`skill-yiganxing-yu-zaifa-fengxian.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/07-yiganxing-yu-zaifa-fengxian/outputs/skill-yiganxing-yu-zaifa-fengxian.md) |
 
 #### 第 8 章 · 核型是一条「分辨率就是判据」的技术
 
@@ -20079,8 +20079,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 核型是一条「分辨率就是判据」的技术 · 提示词 | — | 993 | [`prompt-heti-yu-ranse-ti-jibian.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/08-heti-yu-ranse-ti-jibian/outputs/prompt-heti-yu-ranse-ti-jibian.md) |
-| skill | 核型是一条「分辨率就是判据」的技术 | 核型是一条「分辨率就是判据」的技术——按「分辨率：一切结论的边界 → 四类畸变：四种不同的发生逻辑 → 命名：一串字母背后的坐标 → 不分离：为什么年龄是最大的一个变量」走一遍本章判据 | 902 | [`skill-heti-yu-ranse-ti-jibian.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/08-heti-yu-ranse-ti-jibian/outputs/skill-heti-yu-ranse-ti-jibian.md) |
+| prompt | 核型是一条「分辨率就是判据」的技术 · 提示词 | — | 980 | [`prompt-heti-yu-ranse-ti-jibian.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/08-heti-yu-ranse-ti-jibian/outputs/prompt-heti-yu-ranse-ti-jibian.md) |
+| skill | 核型是一条「分辨率就是判据」的技术 | 核型是一条「分辨率就是判据」的技术——按「分辨率：一切结论的边界 → 四类畸变：四种不同的发生逻辑 → 命名：一串字母背后的坐标 → 不分离：为什么年龄是最大的一个变量」走一遍本章判据 | 889 | [`skill-heti-yu-ranse-ti-jibian.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/08-heti-yu-ranse-ti-jibian/outputs/skill-heti-yu-ranse-ti-jibian.md) |
 
 #### 第 9 章 · 染色体病的表型不是「某个基因坏了」，是「一整批基因的剂量偏了」
 
@@ -20088,8 +20088,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 染色体病的表型不是「某个基因坏了」，是「一整批基因的剂量偏了」 · 提示词 | — | 1069 | [`prompt-changjian-ranse-ti-bing.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/09-changjian-ranse-ti-bing/outputs/prompt-changjian-ranse-ti-bing.md) |
-| skill | 染色体病的表型不是「某个基因坏了」，是「一整批基因的剂量偏了」 | 染色体病的表型不是「某个基因坏了」，是「一整批基因的剂量偏了」——按「剂量：一条统一的解释线 → 常染色体三体：能活到出生的只是少数 → 性染色体：剂量容忍度的另一端 → 微缺失与微重复：核型看不见的那一类」走一遍本章判据 | 964 | [`skill-changjian-ranse-ti-bing.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/09-changjian-ranse-ti-bing/outputs/skill-changjian-ranse-ti-bing.md) |
+| prompt | 染色体病的表型不是「某个基因坏了」，是「一整批基因的剂量偏了」 · 提示词 | — | 1073 | [`prompt-changjian-ranse-ti-bing.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/09-changjian-ranse-ti-bing/outputs/prompt-changjian-ranse-ti-bing.md) |
+| skill | 染色体病的表型不是「某个基因坏了」，是「一整批基因的剂量偏了」 | 染色体病的表型不是「某个基因坏了」，是「一整批基因的剂量偏了」——按「剂量：一条统一的解释线 → 常染色体三体：能活到出生的只是少数 → 性染色体：剂量容忍度的另一端 → 微缺失与微重复：核型看不见的那一类」走一遍本章判据 | 968 | [`skill-changjian-ranse-ti-bing.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/09-changjian-ranse-ti-bing/outputs/skill-changjian-ranse-ti-bing.md) |
 
 #### 第 10 章 · 遗传平衡不是自然界的常态，是一把用来量「什么力在起作用」的尺子
 
@@ -20097,8 +20097,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 遗传平衡不是自然界的常态，是一把用来量「什么力在起作用」的尺子 · 提示词 | — | 1033 | [`prompt-qunti-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/10-qunti-yichuan-xue/outputs/prompt-qunti-yichuan-xue.md) |
-| skill | 遗传平衡不是自然界的常态，是一把用来量「什么力在起作用」的尺子 | 遗传平衡不是自然界的常态，是一把用来量「什么力在起作用」的尺子——按「平衡的两条等式，与它成立的前提 → 三种用法：从表型倒推基因频率 → 五种扰动力：偏离指认什么 → 为什么「清除致病等位基因」在群体层面不可能」走一遍本章判据 | 921 | [`skill-qunti-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/10-qunti-yichuan-xue/outputs/skill-qunti-yichuan-xue.md) |
+| prompt | 遗传平衡不是自然界的常态，是一把用来量「什么力在起作用」的尺子 · 提示词 | — | 1107 | [`prompt-qunti-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/10-qunti-yichuan-xue/outputs/prompt-qunti-yichuan-xue.md) |
+| skill | 遗传平衡不是自然界的常态，是一把用来量「什么力在起作用」的尺子 | 遗传平衡不是自然界的常态，是一把用来量「什么力在起作用」的尺子——按「平衡的两条等式，与它成立的前提 → 三种用法：从表型倒推基因频率 → 五种扰动力：偏离指认什么 → 为什么「清除致病等位基因」在群体层面不可能」走一遍本章判据 | 995 | [`skill-qunti-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/10-qunti-yichuan-xue/outputs/skill-qunti-yichuan-xue.md) |
 
 #### 第 11 章 · 遗传咨询的产出不是「一个风险数字」，是一份能在几个选项里做决定的框架
 
@@ -20106,8 +20106,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 遗传咨询的产出不是「一个风险数字」，是一份能在几个选项里做决定的框架 · 提示词 | — | 1115 | [`prompt-linchuang-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/11-linchuang-yichuan-xue/outputs/prompt-linchuang-yichuan-xue.md) |
-| skill | 遗传咨询的产出不是「一个风险数字」，是一份能在几个选项里做决定的框架 | 遗传咨询的产出不是「一个风险数字」，是一份能在几个选项里做决定的框架——按「四件事：诊断、咨询、筛查、随访 → 诊断的分层：每一层都在买「更高的确定性，更窄的覆盖」 → 咨询的三类问题，三种同意 → 筛查不是诊断：一次算术」走一遍本章判据 | 1004 | [`skill-linchuang-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/11-linchuang-yichuan-xue/outputs/skill-linchuang-yichuan-xue.md) |
+| prompt | 遗传咨询的产出不是「一个风险数字」，是一份能在几个选项里做决定的框架 · 提示词 | — | 1097 | [`prompt-linchuang-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/11-linchuang-yichuan-xue/outputs/prompt-linchuang-yichuan-xue.md) |
+| skill | 遗传咨询的产出不是「一个风险数字」，是一份能在几个选项里做决定的框架 | 遗传咨询的产出不是「一个风险数字」，是一份能在几个选项里做决定的框架——按「四件事：诊断、咨询、筛查、随访 → 诊断的分层：每一层都在买「更高的确定性，更窄的覆盖」 → 咨询的三类问题，三种同意 → 筛查不是诊断：一次算术」走一遍本章判据 | 986 | [`skill-linchuang-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/11-linchuang-yichuan-xue/outputs/skill-linchuang-yichuan-xue.md) |
 
 #### 第 12 章 · 「禀赋」不是遗传学的同义词，它是一套描述系统，价值在提问而不在术语对接
 
@@ -20115,8 +20115,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「禀赋」不是遗传学的同义词，它是一套描述系统，价值在提问而不在术语对接 · 提示词 | — | 1066 | [`prompt-zhongyi-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/12-zhongyi-yichuan-xue/outputs/prompt-zhongyi-yichuan-xue.md) |
-| skill | 「禀赋」不是遗传学的同义词，它是一套描述系统，价值在提问而不在术语对接 | 「禀赋」不是遗传学的同义词，它是一套描述系统，价值在提问而不在术语对接——按「「禀赋」的三层，各自在说什么 → 三处可对接，三处不可对接 → 交叉研究：三条路径与各自的偏倚 → 「胎养」与发育编程：一次可以对照的对话」走一遍本章判据 | 952 | [`skill-zhongyi-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/12-zhongyi-yichuan-xue/outputs/skill-zhongyi-yichuan-xue.md) |
+| prompt | 「禀赋」不是遗传学的同义词，它是一套描述系统，价值在提问而不在术语对接 · 提示词 | — | 1100 | [`prompt-zhongyi-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/12-zhongyi-yichuan-xue/outputs/prompt-zhongyi-yichuan-xue.md) |
+| skill | 「禀赋」不是遗传学的同义词，它是一套描述系统，价值在提问而不在术语对接 | 「禀赋」不是遗传学的同义词，它是一套描述系统，价值在提问而不在术语对接——按「「禀赋」的三层，各自在说什么 → 三处可对接，三处不可对接 → 交叉研究：三条路径与各自的偏倚 → 「胎养」与发育编程：一次可以对照的对话」走一遍本章判据 | 986 | [`skill-zhongyi-yichuan-xue.md`](../departments/09-jichu/09-yixue-yichuan-xue/chapters/12-zhongyi-yichuan-xue/outputs/skill-zhongyi-yichuan-xue.md) |
 
 ### 病理学
 
@@ -20144,8 +20144,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
@@ -21602,8 +21602,8 @@
 | skill | 临床中药学不是中药学的缩写，而是换了一道题 | 临床中药学不是中药学的缩写，而是换了一道题——按「先分三层实物，再谈一味药的功效 → 「本草」与「中药」：一次术语更替，两种使用场合 → 中药与天然药物的界线：青蒿与青蒿素 → 课程边界：四门相邻学科各管一段」走一遍本章判据 | 1155 | [`skill-01-xulun.md`](../departments/02-zhongyao/16-linchuang-zhongyaoxue/chapters/01-xulun/outputs/skill-01-xulun.md) |
 | prompt | 绪论不是开场白：它划定针灸学的边界、来路与读法 · 提示词 | — | 1277 | [`prompt-01-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |
 | skill | 绪论不是开场白：它划定针灸学的边界、来路与读法 | 绪论不是开场白：它划定针灸学的边界、来路与读法——按「篇幅账：一半给历史，三分之一给定义 → 两个起源各有物证：砭石在石，灸火在火 → 三次奠基与四次校订：书目是校出来的，不是列出来的 → 学什么：三块内容与一条练习链」走一遍本章判据 | 1164 | [`skill-xulun.md`](../departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/outputs/skill-xulun.md) |
-| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 992 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
-| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 880 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
+| prompt | 泛化不是模型的属性，是数据与假设的私下约定 · 提示词 | — | 1023 | [`prompt-01-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/prompt-01-xulun.md) |
+| skill | 泛化不是模型的属性，是数据与假设的私下约定 | 泛化不是模型的属性，是数据与假设的私下约定——按「把一个「学习」问题写成四件东西 → 训练误差与泛化误差：两个不同的量 → 归纳偏好：算法必须偏心，而且偏心要写出来 → NFL 定理：一句被引用得最多、理解得最少的话」走一遍本章判据 | 907 | [`skill-xulun.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 · 提示词 | — | 1193 | [`prompt-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/prompt-xulun.md) |
 | skill | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得 | 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得——按「定义的第一句就带了限制：只写「类别与关系」 → 从细胞到系统：九大系统是一条由支架到支配的链 → 分科与材料：同一批结构的几种看法 → 姿势、轴与面：全书共用的坐标系」走一遍本章判据 | 1075 | [`skill-xulun.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/outputs/skill-xulun.md) |
 | prompt | 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链 · 提示词 | — | 1064 | [`prompt-01-xulun.md`](../departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/outputs/prompt-01-xulun.md) |

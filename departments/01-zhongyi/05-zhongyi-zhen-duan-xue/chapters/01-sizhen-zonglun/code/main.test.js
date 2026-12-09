@@ -9,8 +9,8 @@ const { analyze } = require('./main.js');
 
 const r = analyze();
 
-test('正文骨架：2,008 汉字 / 6 节 / 4 表 / 1 条篇名级引文', () => {
-  assert.strictEqual(r.s.hanzi, 2008);
+test('正文骨架：5,100 汉字 / 6 节 / 4 表 / 1 条篇名级引文', () => {
+  assert.strictEqual(r.s.hanzi, 5100);
   assert.strictEqual(r.s.sections.length, 6);
   assert.strictEqual(r.s.tableCount, 4);
   assert.strictEqual(r.s.quotes.length, 1);

@@ -509,6 +509,29 @@ def build_appendix(cfg, chapters_meta):
     return "\n".join(L)
 
 
+def _resolve_slug(name):
+    """--slug 既接受 standards 目录名，也接受学科名（promote.json 的 subject）。
+
+    `tizhi` 这类短目录名与院系学科名 `04-zhongyi-tizhi-xue` 不同名：传学科名时
+    应解析到对应目录，而不是直接报「promote.json 不存在」。只在目录名不存在时
+    才回退，已有目录名的行为不变。
+    """
+    if os.path.exists(os.path.join(ROOT, "standards", name, "promote.json")):
+        return name
+    base = os.path.join(ROOT, "standards")
+    if os.path.isdir(base):
+        for d in sorted(os.listdir(base)):
+            p = os.path.join(base, d, "promote.json")
+            if not os.path.exists(p):
+                continue
+            try:
+                if read_json(p).get("subject") == name:
+                    return d
+            except (ValueError, OSError):
+                continue
+    return name
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slug")
@@ -526,7 +549,7 @@ def main():
     if not a.slug:
         ap.error("要么 --slug <name>，要么 --all")
 
-    return _run_one(a.slug, a.check)
+    return _run_one(_resolve_slug(a.slug), a.check)
 
 
 def _run_one(slug, check):
