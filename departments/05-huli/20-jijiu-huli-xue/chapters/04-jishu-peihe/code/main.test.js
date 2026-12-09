@@ -24,20 +24,20 @@ test('章号、章名与正文首行一致', () => {
 });
 
 test('正文规模与实测一致（段落、汉字、平均）', () => {
-  assert.strictEqual(r.paras, 20, `段落数 ${r.paras}`);
-  assert.strictEqual(r.docHanzi, 3019, `汉字数 ${r.docHanzi}`);
-  assert.strictEqual(r.avgPara, 151, `平均每段 ${r.avgPara}`);
+  assert.strictEqual(r.paras, 45, `段落数 ${r.paras}`);
+  assert.strictEqual(r.docHanzi, 6941, `汉字数 ${r.docHanzi}`);
+  assert.strictEqual(r.avgPara, 154, `平均每段 ${r.avgPara}`);
   assert.ok(r.paraHanzi.every((x) => x > 0), '有段落不含汉字');
 });
 
 test('六节齐全，节标题不含脚手架名目', () => {
-  assert.strictEqual(r.sections.length, 7, `节数 ${r.sections.length}`);
+  assert.strictEqual(r.sections.length, 9, `节数 ${r.sections.length}`);
   for (const s of r.sections) assert.ok(!/三辨|四位面|单元规模/.test(s), `节标题含脚手架：${s}`);
   assert.ok(r.sections[0].startsWith('一、'), `首节标题是「${r.sections[0]}」`);
 });
 
 test('表格结构逐张钉住（列数、行数、首列）', () => {
-  const want = [{"cols":3,"rows":4,"head":"处置级别 / 情形（教学口径） / 资源占用规则","first":["甲","乙","丙","丁"]},{"cols":4,"rows":4,"head":"组 / 目标动作 / 时间窗 / 卡点","first":["气道配合","呼吸支持配合","循环支持配合","通路与给药配合"]},{"cols":3,"rows":6,"head":"列 / 内容 / 缺了会怎样","first":["时刻","配合项目","递出物与时机","操作者动作","中断与原因","交接或去向"]}];
+  const want = [{"cols":3,"rows":4,"head":"处置级别 / 情形（教学口径） / 资源占用规则","first":["甲","乙","丙","丁"]},{"cols":4,"rows":4,"head":"组 / 目标动作 / 时间窗 / 卡点","first":["气道配合","呼吸支持配合","循环支持配合","通路与给药配合"]},{"cols":3,"rows":6,"head":"列 / 内容 / 缺了会怎样","first":["时刻","配合项目","递出物与时机","操作者动作","中断与原因","交接或去向"]},{"cols":4,"rows":5,"head":"操作者的信号 / 可预判的下一步 / 助手该做的 / 不该做的","first":["手停在气道区不动","躯干转向对侧","语速加快、句子变短","手开始回撤、目光扫向台面","停顿并向后直视助手"]},{"cols":5,"rows":5,"head":"环节 / 开始的判据 / 结束或交接的判据 / 谁宣布 / 配合方要留什么","first":["气道支持","呼吸支持","循环支持","通路与给药","监护与记录"]}];
   assert.strictEqual(r.tables.length, want.length, `表数 ${r.tables.length}`);
   want.forEach((w, i) => {
     assert.strictEqual(r.tables[i].cols, w.cols, `第 ${i + 1} 张表列数`);
@@ -56,7 +56,7 @@ test('每张表都是齐整的：列数与表头一致，没有空单元格', ()
 });
 
 test('判据词频与正文一致', () => {
-  const want = {"递错":5,"递慢":5,"递多":3,"让位":4,"一步四十五度":3,"教学设定":4};
+  const want = {"递错":6,"递慢":5,"递多":3,"让位":9,"一步四十五度":3,"教学设定":5};
   assert.strictEqual(r.terms.length, Object.keys(want).length);
   for (const t of r.terms) assert.strictEqual(t.n, want[t.term], `${t.term}: 现算 ${t.n} ≠ ${want[t.term]}`);
   assert.ok(r.terms.every((t) => t.n > 0), '有判据词在正文里根本没出现');

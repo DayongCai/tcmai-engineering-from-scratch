@@ -22,20 +22,20 @@ test('章号、章名与正文首行一致', () => {
 });
 
 test('正文规模与实测一致（段落、汉字、平均）', () => {
-  assert.strictEqual(r.paras, 17, `段落数 ${r.paras}`);
-  assert.strictEqual(r.docHanzi, 3292, `汉字数 ${r.docHanzi}`);
-  assert.strictEqual(r.avgPara, 194, `平均每段 ${r.avgPara}`);
+  assert.strictEqual(r.paras, 38, `段落数 ${r.paras}`);
+  assert.strictEqual(r.docHanzi, 6919, `汉字数 ${r.docHanzi}`);
+  assert.strictEqual(r.avgPara, 182, `平均每段 ${r.avgPara}`);
   assert.ok(r.paraHanzi.every((x) => x > 0), '有段落不含汉字');
 });
 
 test('六节齐全，节标题不含脚手架名目', () => {
-  assert.strictEqual(r.sections.length, 7, `节数 ${r.sections.length}`);
+  assert.strictEqual(r.sections.length, 9, `节数 ${r.sections.length}`);
   for (const s of r.sections) assert.ok(!/三辨|四位面|单元规模/.test(s), `节标题含脚手架：${s}`);
   assert.ok(r.sections[0].startsWith('一、'), `首节标题是「${r.sections[0]}」`);
 });
 
 test('表格结构逐张钉住（列数、行数、首列）', () => {
-  const want = [{"cols":3,"rows":4,"head":"要素 / 要写清什么 / 缺了会怎样","first":["分子","分母","口径","时点"]}];
+  const want = [{"cols":3,"rows":4,"head":"要素 / 要写清什么 / 缺了会怎样","first":["分子","分母","口径","时点"]},{"cols":4,"rows":3,"head":"层级 / 主要看什么 / 能改什么 / 看错的后果","first":["班次与单元","护理部","机构"]}];
   assert.strictEqual(r.tables.length, want.length, `表数 ${r.tables.length}`);
   want.forEach((w, i) => {
     assert.strictEqual(r.tables[i].cols, w.cols, `第 ${i + 1} 张表列数`);
@@ -55,7 +55,7 @@ test('每张表都是齐整的：列数与表头一致，没有空单元格', ()
 });
 
 test('判据词频与正文一致', () => {
-  const want = {"分母":15,"口径":16,"时点":9,"复测":2,"改进":16,"台账":8};
+  const want = {"分母":18,"口径":25,"时点":10,"复测":10,"改进":33,"台账":8};
   assert.strictEqual(r.terms.length, Object.keys(want).length);
   for (const t of r.terms) assert.strictEqual(t.n, want[t.term], `${t.term}: 现算 ${t.n} ≠ ${want[t.term]}`);
   assert.ok(r.terms.every((t) => t.n > 0), '有判据词在正文里根本没出现');

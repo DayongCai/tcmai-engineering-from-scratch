@@ -15,7 +15,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3172,
+      "chars": 7209,
       "citation": "教材·第 1 章·1.1.2。章内段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档与比例均为课堂演练口径，不是任何机构的实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -27,7 +27,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3020,
+      "chars": 6989,
       "citation": "教材·第 2 章·2.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档、人数与比例为课堂演练口径，非机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -39,7 +39,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3170,
+      "chars": 6969,
       "citation": "教材·第 3 章·3.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与比例均为课堂演练口径，非机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -51,7 +51,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3019,
+      "chars": 6941,
       "citation": "教材·第 4 章·4.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与站位角度均为课堂演练口径，非机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -63,7 +63,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3018,
+      "chars": 6948,
       "citation": "教材·第 5 章·5.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档与人数配置均为课堂演练口径，非机构实测值，也不代表任何机构的结局数据。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -75,7 +75,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3027,
+      "chars": 6937,
       "citation": "教材·第 6 章·6.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档、复评间隔与分级均为课堂演练口径，非机构实测值；本章不写任何药物名称与剂量。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -87,7 +87,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2985,
+      "chars": 6897,
       "citation": "教材·第 7 章·7.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分级均为课堂演练口径，非机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -99,7 +99,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3099,
+      "chars": 6918,
       "citation": "教材·第 8 章·8.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档与分级均为课堂演练口径，非机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -111,7 +111,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3269,
+      "chars": 6910,
       "citation": "教材·第 9 章·9.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分级均为课堂演练口径，非机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -123,7 +123,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3317,
+      "chars": 6944,
       "citation": "教材·第 10 章·10.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分级均为课堂演练口径，非机构实测值；全章不写任何药物名称、剂量与解毒方案。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -135,7 +135,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3295,
+      "chars": 6889,
       "citation": "教材·第 11 章·11.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分级均为课堂演练口径，非机构实测值；全章不写固定器材规格与操作参数。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -147,7 +147,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3201,
+      "chars": 6938,
       "citation": "教材·第 12 章·12.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分级均为课堂演练口径，非机构实测值；全章不写降温目标数值与复温参数。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -159,7 +159,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3311,
+      "chars": 6894,
       "citation": "教材·第 13 章·13.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档、分级与体位选择均为课堂演练口径，非机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -171,7 +171,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3127,
+      "chars": 6876,
       "citation": "教材·第 14 章·14.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档、分级与观察项均为课堂演练口径，非机构实测值；全章不写药物剂量与设备规格。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -183,7 +183,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3282,
+      "chars": 6898,
       "citation": "教材·第 15 章·15.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的分钟档、分级与观察项均为课堂演练口径，非机构实测值；全章不写药物名称与剂量。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -195,7 +195,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3145,
+      "chars": 6936,
       "citation": "教材·第 16 章·16.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的秒档、分钟档与分区比例均为课堂演练口径，非机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -207,7 +207,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3019,
+      "chars": 6879,
       "citation": "教材·第 17 章·17.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的时限档与分级均为课堂演练口径，非机构实测值；本章不作任何机构排名与优劣断言。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -219,7 +219,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3357,
+      "chars": 6910,
       "citation": "教材·第 18 章·18.1.2。段数与汉字量由 `standards/jijiu-huli/units.json` 现算；带【教学设定】标记的时限档与比例均为课堂演练口径，非机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []

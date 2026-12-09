@@ -33,11 +33,11 @@ test('身份钉住：章号与目录名', () => {
 
 test('正文规模钉住：汉字/节/表/段', () => {
   const m = M.measure();
-  assert.strictEqual(m.hanzi, 2950);
+  assert.strictEqual(m.hanzi, 6843);
   assert.strictEqual(m.sections, 7);
   assert.strictEqual(m.tables, 1);
   assert.strictEqual(m.tableRows, 3);
-  assert.strictEqual(m.paragraphs, 33);
+  assert.strictEqual(m.paragraphs, 80);
 });
 
 test('汉字数与正文逐字复核', () => {

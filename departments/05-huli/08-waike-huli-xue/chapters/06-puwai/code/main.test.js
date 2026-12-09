@@ -20,14 +20,14 @@ test('章号、章名与正文首行一致', () => {
 });
 
 test('正文规模与实测一致（段落、汉字、平均）', () => {
-  assert.strictEqual(r.paras, 26, `段落数 ${r.paras}`);
-  assert.strictEqual(r.docHanzi, 3055, `汉字数 ${r.docHanzi}`);
-  assert.strictEqual(r.avgPara, 118, `平均每段 ${r.avgPara}`);
+  assert.strictEqual(r.paras, 65, `段落数 ${r.paras}`);
+  assert.strictEqual(r.docHanzi, 6874, `汉字数 ${r.docHanzi}`);
+  assert.strictEqual(r.avgPara, 106, `平均每段 ${r.avgPara}`);
   assert.ok(r.paraHanzi.every((x) => x > 0), '有段落不含汉字');
 });
 
 test('节齐全，节标题不含脚手架名目', () => {
-  assert.strictEqual(r.sections.length, 7, `节数 ${r.sections.length}`);
+  assert.strictEqual(r.sections.length, 9, `节数 ${r.sections.length}`);
   for (const s of r.sections) assert.ok(!/三辨|四位面|单元规模/.test(s), `节标题含脚手架：${s}`);
   assert.ok(r.sections[0].startsWith('一、'), `首节标题是「${r.sections[0]}」`);
 });
@@ -52,7 +52,7 @@ test('每张表都是齐整的：列数与表头一致，没有空单元格', ()
 });
 
 test('判据词频与正文一致', () => {
-  const want = {"肠鸣音":7,"引流":22,"黄染":2,"甲状腺":6,"急腹症":7,"引流量":4};
+  const want = {"肠鸣音":13,"引流":39,"黄染":3,"甲状腺":7,"急腹症":7,"引流量":5};
   assert.strictEqual(r.terms.length, Object.keys(want).length);
   for (const t of r.terms) assert.strictEqual(t.n, want[t.term], `${t.term}: 现算 ${t.n} ≠ ${want[t.term]}`);
   assert.ok(r.terms.every((t) => t.n > 0), '有判据词在正文里根本没出现');

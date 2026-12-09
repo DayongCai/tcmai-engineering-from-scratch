@@ -31,10 +31,10 @@ test('章号、标题与本章一致', () => {
 
 test('正文规模与结构被钉住', () => {
   const m = measure(readDoc());
-  assert.strictEqual(m.hanzi, 3142);
-  assert.strictEqual(m.sections.length, 7);
-  assert.strictEqual(m.tables, 4);
-  assert.strictEqual(m.tableRows, 23);
+  assert.strictEqual(m.hanzi, 6946);
+  assert.strictEqual(m.sections.length, 9);
+  assert.strictEqual(m.tables, 9);
+  assert.strictEqual(m.tableRows, 46);
 });
 
 test('各探针表格/清单的实测条数', () => {

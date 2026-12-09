@@ -31,10 +31,10 @@ test('章号、标题与本章一致', () => {
 
 test('正文规模与结构被钉住', () => {
   const m = measure(readDoc());
-  assert.strictEqual(m.hanzi, 3149);
-  assert.strictEqual(m.sections.length, 7);
-  assert.strictEqual(m.tables, 6);
-  assert.strictEqual(m.tableRows, 29);
+  assert.strictEqual(m.hanzi, 6804);
+  assert.strictEqual(m.sections.length, 9);
+  assert.strictEqual(m.tables, 7);
+  assert.strictEqual(m.tableRows, 36);
 });
 
 test('各探针表格/清单的实测条数', () => {
@@ -53,7 +53,7 @@ test('正文自称的结构数字与实测一致', () => {
 
 test('关键术语在正文里确有出现', () => {
   const m = measure(readDoc());
-  assert.deepStrictEqual(m.terms, { '比上一班': 3, '瞳孔': 12, '抽搐': 15, '嗜睡': 3, '谵妄': 5 });
+  assert.deepStrictEqual(m.terms, { '比上一班': 4, '瞳孔': 14, '抽搐': 16, '嗜睡': 5, '谵妄': 10 });
 });
 
 test('脚本可运行并打印对账结论与边界声明', () => {

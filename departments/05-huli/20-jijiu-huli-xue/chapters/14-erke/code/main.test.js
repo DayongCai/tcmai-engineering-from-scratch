@@ -24,20 +24,20 @@ test('章号、章名与正文首行一致', () => {
 });
 
 test('正文规模与实测一致（段落、汉字、平均）', () => {
-  assert.strictEqual(r.paras, 21, `段落数 ${r.paras}`);
-  assert.strictEqual(r.docHanzi, 3127, `汉字数 ${r.docHanzi}`);
-  assert.strictEqual(r.avgPara, 149, `平均每段 ${r.avgPara}`);
+  assert.strictEqual(r.paras, 51, `段落数 ${r.paras}`);
+  assert.strictEqual(r.docHanzi, 6876, `汉字数 ${r.docHanzi}`);
+  assert.strictEqual(r.avgPara, 135, `平均每段 ${r.avgPara}`);
   assert.ok(r.paraHanzi.every((x) => x > 0), '有段落不含汉字');
 });
 
 test('六节齐全，节标题不含脚手架名目', () => {
-  assert.strictEqual(r.sections.length, 7, `节数 ${r.sections.length}`);
+  assert.strictEqual(r.sections.length, 9, `节数 ${r.sections.length}`);
   for (const s of r.sections) assert.ok(!/三辨|四位面|单元规模/.test(s), `节标题含脚手架：${s}`);
   assert.ok(r.sections[0].startsWith('一、'), `首节标题是「${r.sections[0]}」`);
 });
 
 test('表格结构逐张钉住（列数、行数、首列）', () => {
-  const want = [{"cols":4,"rows":4,"head":"级别 / 判据组合 / 去向 / 复检间隔","first":["Ⅰ 濒危","Ⅱ 危重","Ⅲ 急症","Ⅳ 非急症"]},{"cols":3,"rows":5,"head":"时段 / 目标 / 完成标志","first":["0–30 秒","30–90 秒","90–180 秒","每 5 分钟","转运前"]},{"cols":4,"rows":4,"head":"位置 / 站位 / 职责 / 禁令","first":["互动位","操作位","家属位","记录位"]},{"cols":3,"rows":8,"head":"列 / 内容 / 特别要求","first":["时刻","年龄","体重来源","互动性","三轴与做功","进食与尿量","已做与家属沟通","报告与去向"]}];
+  const want = [{"cols":4,"rows":4,"head":"级别 / 判据组合 / 去向 / 复检间隔","first":["Ⅰ 濒危","Ⅱ 危重","Ⅲ 急症","Ⅳ 非急症"]},{"cols":3,"rows":5,"head":"时段 / 目标 / 完成标志","first":["0–30 秒","30–90 秒","90–180 秒","每 5 分钟","转运前"]},{"cols":4,"rows":4,"head":"位置 / 站位 / 职责 / 禁令","first":["互动位","操作位","家属位","记录位"]},{"cols":3,"rows":8,"head":"列 / 内容 / 特别要求","first":["时刻","年龄","体重来源","互动性","三轴与做功","进食与尿量","已做与家属沟通","报告与去向"]},{"cols":4,"rows":4,"head":"顺序 / 取什么 / 为什么在这个位置 / 挪后的后果","first":["一 · 互动性","二 · 做功","三 · 家属信息","四 · 数字"]},{"cols":5,"rows":6,"head":"环节 / 开始的判据 / 停止或转交的判据 / 谁宣布 / 护理要交出的事实","first":["互动性观察","体位与安抚","气道与给氧配合","通路与给药配合","监护","转运"]}];
   assert.strictEqual(r.tables.length, want.length, `表数 ${r.tables.length}`);
   want.forEach((w, i) => {
     assert.strictEqual(r.tables[i].cols, w.cols, `第 ${i + 1} 张表列数`);
@@ -56,7 +56,7 @@ test('每张表都是齐整的：列数与表头一致，没有空单元格', ()
 });
 
 test('判据词频与正文一致', () => {
-  const want = {"互动性":14,"体重来源":7,"日龄":4,"上抬":5,"教学设定":4};
+  const want = {"互动性":21,"体重来源":13,"日龄":10,"上抬":8,"教学设定":4};
   assert.strictEqual(r.terms.length, Object.keys(want).length);
   for (const t of r.terms) assert.strictEqual(t.n, want[t.term], `${t.term}: 现算 ${t.n} ≠ ${want[t.term]}`);
   assert.ok(r.terms.every((t) => t.n > 0), '有判据词在正文里根本没出现');
