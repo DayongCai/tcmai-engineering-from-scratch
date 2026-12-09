@@ -46793,14 +46793,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md",
                   "title": "管壁三层的厚薄比例，就是一段血管的功能简历 · 提示词",
                   "description": null,
-                  "chars": 917
+                  "chars": 992
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md",
                   "title": "管壁三层的厚薄比例，就是一段血管的功能简历",
                   "description": "管壁三层的厚薄比例，就是一段血管的功能简历——按「心壁三层与一道纤维隔 → 传导系统：三种细胞，一条时间线 → 动脉看中膜，静脉看外膜 → 毛细血管与微循环：交换发生在最薄的地方」走一遍本章判据",
-                  "chars": 820
+                  "chars": 891
                 }
               ]
             },
@@ -46895,14 +46895,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/01-zuzhixue-xulun/outputs/prompt-zuzhixue-xulun.md",
                   "title": "组织学的功夫在「位置」上，不在名词上 · 提示词",
                   "description": null,
-                  "chars": 929
+                  "chars": 950
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/01-zuzhixue-xulun/outputs/skill-zuzhixue-xulun.md",
                   "title": "组织学的功夫在「位置」上，不在名词上",
                   "description": "组织学的功夫在「位置」上，不在名词上——按「层次是一条可以回退的检查链 → 四类基本组织是判读语法，不是四份要背的清单 → 从取材到封片：每一步都在改写你看到的东西 → 显示与重建：把「看到了什么」变成「能论证什么」」走一遍本章判据",
-                  "chars": 835
+                  "chars": 852
                 }
               ]
             },
@@ -46915,14 +46915,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/02-shangpi-zuzhi/outputs/prompt-shangpi-zuzhi.md",
                   "title": "上皮的极性一看出，功能就已经说出一半 · 提示词",
                   "description": null,
-                  "chars": 841
+                  "chars": 862
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/02-shangpi-zuzhi/outputs/skill-shangpi-zuzhi.md",
                   "title": "上皮的极性一看出，功能就已经说出一半",
                   "description": "上皮的极性一看出，功能就已经说出一半——按「把极性当作第一判据 → 层数是切面的假象，基底面才是判据 → 三个面的特化：同一张膜，三种任务 → 腺：把分泌从覆盖里分出来」走一遍本章判据",
-                  "chars": 746
+                  "chars": 763
                 }
               ]
             },
@@ -46935,14 +46935,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/03-jiedi-zuzhi/outputs/prompt-jiedi-zuzhi.md",
                   "title": "结缔组织不是填充物，而是把全身连成一个力学系统的介质 · 提示词",
                   "description": null,
-                  "chars": 850
+                  "chars": 874
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/03-jiedi-zuzhi/outputs/skill-jiedi-zuzhi.md",
                   "title": "结缔组织不是填充物，而是把全身连成一个力学系统的介质",
                   "description": "结缔组织不是填充物，而是把全身连成一个力学系统的介质——按「细胞少、基质多：一句话定下的判读方式 → 纤维的三种走行，决定了三种力学 → 软骨与骨：同一套基质，两种加固策略 → 血液也是结缔组织：因为基质变成了液态」走一遍本章判据",
-                  "chars": 745
+                  "chars": 765
                 }
               ]
             },
@@ -46955,14 +46955,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/04-ji-zuzhi/outputs/prompt-ji-zuzhi.md",
                   "title": "三型肌组织是同一台滑行机制的三次不同装配 · 提示词",
                   "description": null,
-                  "chars": 788
+                  "chars": 809
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/04-ji-zuzhi/outputs/skill-ji-zuzhi.md",
                   "title": "三型肌组织是同一台滑行机制的三次不同装配",
                   "description": "三型肌组织是同一台滑行机制的三次不同装配——按「三型之分，先看核在哪、横纹有没有 → 肌节：把收缩拆成可核的位置关系 → 管状系统：三联体与二联体的差别不只是名字 → 平滑肌：没有肌节，照样能滑」走一遍本章判据",
-                  "chars": 686
+                  "chars": 703
                 }
               ]
             },
@@ -46975,14 +46975,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/05-shenjing-zuzhi/outputs/prompt-shenjing-zuzhi.md",
                   "title": "神经元的形态差异，是它在回路里位置不同的证据 · 提示词",
                   "description": null,
-                  "chars": 969
+                  "chars": 990
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/05-shenjing-zuzhi/outputs/skill-shenjing-zuzhi.md",
                   "title": "神经元的形态差异，是它在回路里位置不同的证据",
                   "description": "神经元的形态差异，是它在回路里位置不同的证据——按「一条铁律：尼氏体到轴丘为止 → 突触：间隙在哪一侧，就决定了它是什么 → 胶质细胞：不参与「树突／轴突」这套语法 → 神经纤维与末梢：包绕方式决定名称」走一遍本章判据",
-                  "chars": 871
+                  "chars": 888
                 }
               ]
             },
@@ -46995,14 +46995,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/06-shenjing-xitong/outputs/prompt-shenjing-xitong.md",
                   "title": "中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束 · 提示词",
                   "description": null,
-                  "chars": 877
+                  "chars": 914
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/06-shenjing-xitong/outputs/skill-shenjing-xitong.md",
                   "title": "中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束",
                   "description": "中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束——按「灰与白：染色决定分界 → 六层皮质：一条从表面到深部的读片路线 → 小脑、脊髓与神经节：三种更简单的解法 → 被膜、脉络丛、屏障与发生」走一遍本章判据",
-                  "chars": 777
+                  "chars": 810
                 }
               ]
             },
@@ -47029,14 +47029,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md",
                   "title": "管壁三层的厚薄比例，就是一段血管的功能简历 · 提示词",
                   "description": null,
-                  "chars": 917
+                  "chars": 992
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md",
                   "title": "管壁三层的厚薄比例，就是一段血管的功能简历",
                   "description": "管壁三层的厚薄比例，就是一段血管的功能简历——按「心壁三层与一道纤维隔 → 传导系统：三种细胞，一条时间线 → 动脉看中膜，静脉看外膜 → 毛细血管与微循环：交换发生在最薄的地方」走一遍本章判据",
-                  "chars": 820
+                  "chars": 891
                 }
               ]
             },
@@ -47049,14 +47049,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/08-mianyi-xitong/outputs/prompt-mianyi-xitong.md",
                   "title": "免疫系统的判读靠分区：同一个细胞，位置不同任务就不同 · 提示词",
                   "description": null,
-                  "chars": 856
+                  "chars": 900
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/08-mianyi-xitong/outputs/skill-mianyi-xitong.md",
                   "title": "免疫系统的判读靠分区：同一个细胞，位置不同任务就不同",
                   "description": "免疫系统的判读靠分区：同一个细胞，位置不同任务就不同——按「细胞认不全，就先认分区 → 两种组织形态：弥散与小结 → 三个器官，三套分区逻辑 → 中枢与周围：一道「有没有上皮性网状支架」的分界」走一遍本章判据",
-                  "chars": 753
+                  "chars": 793
                 }
               ]
             },
@@ -47069,14 +47069,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/09-xiaohua-xitong/outputs/prompt-xiaohua-xitong.md",
                   "title": "消化管是同一套四层结构被逐段改装的结果 · 提示词",
                   "description": null,
-                  "chars": 914
+                  "chars": 817
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/09-xiaohua-xitong/outputs/skill-xiaohua-xitong.md",
                   "title": "消化管是同一套四层结构被逐段改装的结果",
                   "description": "消化管是同一套四层结构被逐段改装的结果——按「四层是骨架，差异全在黏膜 → 从食管到直肠：一条上皮与皱褶的路线 → 三个大腺：腺泡、胰岛、肝小叶 → 分散的内分泌与免疫：不聚成器官的两套系统」走一遍本章判据",
-                  "chars": 819
+                  "chars": 718
                 }
               ]
             },
@@ -47089,14 +47089,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/10-huxi-xitong/outputs/prompt-huxi-xitong.md",
                   "title": "呼吸道是一条逐级减配、逐级变薄的管道 · 提示词",
                   "description": null,
-                  "chars": 849
+                  "chars": 860
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/10-huxi-xitong/outputs/skill-huxi-xitong.md",
                   "title": "呼吸道是一条逐级减配、逐级变薄的管道",
                   "description": "呼吸道是一条逐级减配、逐级变薄的管道——按「鼻腔三段：一处上皮一种任务 → 气管到终末细支气管：三样东西在逐级消失 → 肺与呼吸部：管壁退到只剩「开口之间的隆起」 → 气血屏障之外：肺的三项非呼吸功能」走一遍本章判据",
-                  "chars": 751
+                  "chars": 758
                 }
               ]
             },
@@ -47109,14 +47109,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/11-miniao-xitong/outputs/prompt-miniao-xitong.md",
                   "title": "肾的两套毛细血管网，让同一份血在一个器官里过两遍 · 提示词",
                   "description": null,
-                  "chars": 1049
+                  "chars": 1071
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/11-miniao-xitong/outputs/skill-miniao-xitong.md",
                   "title": "肾的两套毛细血管网，让同一份血在一个器官里过两遍",
                   "description": "肾的两套毛细血管网，让同一份血在一个器官里过两遍——按「两套毛细血管网：一份血过两遍 → 皮质与髓质：一条连续的分布梯度 → 肾小体：三层筛子，一个进出方向 → 球旁复合体与集合管：滤过之外的两套调节」走一遍本章判据",
-                  "chars": 938
+                  "chars": 956
                 }
               ]
             },
@@ -47129,14 +47129,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/12-pifu/outputs/prompt-pifu.md",
                   "title": "皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货 · 提示词",
                   "description": null,
-                  "chars": 1116
+                  "chars": 1138
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/12-pifu/outputs/skill-pifu.md",
                   "title": "皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货",
                   "description": "皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货——按「五层不是五个抽屉，是同一群细胞的四级刻度 → 表皮里住着四种细胞，只有一种在砌墙 → 角化是一笔收支账，不是一个终点 → 真皮给力学，皮下给缓冲，血管与神经给通路」走一遍本章判据",
-                  "chars": 990
+                  "chars": 1008
                 }
               ]
             },
@@ -47149,14 +47149,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/13-yan-he-er/outputs/prompt-yan-he-er.md",
                   "title": "眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质 · 提示词",
                   "description": null,
-                  "chars": 1146
+                  "chars": 1169
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/13-yan-he-er/outputs/skill-yan-he-er.md",
                   "title": "眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质",
                   "description": "眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质——按「三层眼壁各管一件事：力学、营养、信号 → 视网膜是一张画在分层上的电路图 → 内容物是屈光装置的三段接力 → 耳的三段：收集、传导、换能」走一遍本章判据",
-                  "chars": 1027
+                  "chars": 1046
                 }
               ]
             },
@@ -47169,14 +47169,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/14-neifenmi-xitong/outputs/prompt-neifenmi-xitong.md",
                   "title": "内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上 · 提示词",
                   "description": null,
-                  "chars": 1298
+                  "chars": 1229
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/14-neifenmi-xitong/outputs/skill-neifenmi-xitong.md",
                   "title": "内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上",
                   "description": "内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上——按「判据只有两条：怎么排，存在哪 → 甲状腺：唯一把激素存到细胞外的那一个 → 肾上腺：一条从球状带到网状的排列梯度 → 垂体：两部分、两套原料、两条联系」走一遍本章判据",
-                  "chars": 1182
+                  "chars": 1109
                 }
               ]
             },
@@ -47189,14 +47189,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/15-nanxing-shengzhi-xitong/outputs/prompt-nanxing-shengzhi-xitong.md",
                   "title": "血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账 · 提示词",
                   "description": null,
-                  "chars": 1090
+                  "chars": 1107
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/15-nanxing-shengzhi-xitong/outputs/skill-nanxing-shengzhi-xitong.md",
                   "title": "血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账",
                   "description": "血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账——按「一条小管的四代细胞：时间折叠进空间 → 支持细胞：一个细胞撑起整条上皮 → 间质与界膜：激素和收缩力都在管外 → 管道三段：输送、成熟、贮存各归其位」走一遍本章判据",
-                  "chars": 981
+                  "chars": 994
                 }
               ]
             },
@@ -47209,14 +47209,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/16-nvxing-shengzhi-xitong/outputs/prompt-nvxing-shengzhi-xitong.md",
                   "title": "子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发 · 提示词",
                   "description": null,
-                  "chars": 1137
+                  "chars": 1167
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/16-nvxing-shengzhi-xitong/outputs/skill-nvxing-shengzhi-xitong.md",
                   "title": "子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发",
                   "description": "子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发——按「卵巢：皮质是工地，髓质是通道 → 卵泡四期：判据是细胞层数与腔，不是大小 → 排卵与黄体：同一个卵泡的两次转世 → 输卵管与子宫：同样是三层，差别在皱襞与腺体」走一遍本章判据",
-                  "chars": 1030
+                  "chars": 1056
                 }
               ]
             },
@@ -47229,14 +47229,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/17-peitaixue-xulun/outputs/prompt-peitaixue-xulun.md",
                   "title": "没有人看过自己的发生，胚胎学的时间线是拼接出来的 · 提示词",
                   "description": null,
-                  "chars": 1062
+                  "chars": 1130
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/17-peitaixue-xulun/outputs/skill-peitaixue-xulun.md",
                   "title": "没有人看过自己的发生，胚胎学的时间线是拼接出来的",
                   "description": "没有人看过自己的发生，胚胎学的时间线是拼接出来的——按「发生与发育不是同义词 → 时间线是拼出来的，阶段是工具 → 四个研究取向：方法决定能问什么问题 → 三类方法各有边界」走一遍本章判据",
-                  "chars": 953
+                  "chars": 1017
                 }
               ]
             },
@@ -47249,14 +47249,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/18-zaoqi-fasheng/outputs/prompt-zaoqi-fasheng.md",
                   "title": "早期发生只做了一件事：反复把一分成两半 · 提示词",
                   "description": null,
-                  "chars": 989
+                  "chars": 983
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/18-zaoqi-fasheng/outputs/skill-zaoqi-fasheng.md",
                   "title": "早期发生只做了一件事：反复把一分成两半",
                   "description": "早期发生只做了一件事：反复把一分成两半——按「配子成熟是减半，受精是把两半合回 → 卵裂与胚泡：第一次分两群 → 植入与二胚层：第二次分两面 → 三胚层：第三次分三片，原条定轴」走一遍本章判据",
-                  "chars": 883
+                  "chars": 873
                 }
               ]
             },
@@ -47269,14 +47269,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/19-qiguan-fasheng/outputs/prompt-qiguan-fasheng.md",
                   "title": "器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的 · 提示词",
                   "description": null,
-                  "chars": 1000
+                  "chars": 1022
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/19-qiguan-fasheng/outputs/skill-qiguan-fasheng.md",
                   "title": "器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的",
                   "description": "器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的——按「四个动作，一套模板 → 头颈：鳃器是一套编号系统 → 消化与呼吸：一条管分成两条 → 泌尿与生殖：共用一套管道」走一遍本章判据",
-                  "chars": 886
+                  "chars": 904
                 }
               ]
             },
@@ -47289,14 +47289,14 @@
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/20-xiantianxing-jixing/outputs/prompt-xiantianxing-jixing.md",
                   "title": "畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量 · 提示词",
                   "description": null,
-                  "chars": 999
+                  "chars": 1006
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/20-xiantianxing-jixing/outputs/skill-xiantianxing-jixing.md",
                   "title": "畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量",
                   "description": "畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量——按「原因三类，共同作用是常态 → 时相：唯一决定性的变量 → 机制九类：全都在干扰细胞行为 → 作用特点：九个变量一起看」走一遍本章判据",
-                  "chars": 889
+                  "chars": 892
                 }
               ]
             }
@@ -48457,14 +48457,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md",
                   "title": "平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词",
                   "description": null,
-                  "chars": 968
+                  "chars": 1040
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md",
                   "title": "平台能不能用，取决于每条单元有没有「依据」和「边界」两列",
                   "description": "平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据",
-                  "chars": 857
+                  "chars": 925
                 },
                 {
                   "kind": "prompt",
@@ -50887,14 +50887,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/01-introduction-to-pathophysiology/outputs/prompt-01-introduction-to-pathophysiology.md",
                   "title": "病理生理学导论：四个问题与一套不判定的口径 · 提示词",
                   "description": null,
-                  "chars": 1268
+                  "chars": 1289
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/01-introduction-to-pathophysiology/outputs/skill-01-introduction-to-pathophysiology.md",
                   "title": "病理生理学导论：四个问题与一套不判定的口径",
                   "description": "病理生理学导论：四个问题与一套不判定的口径——按「从定义到机制：三个问题先排顺序（1.1–1.3） → 基本病理过程与四条规律：类别与阶段（1.4–1.5） → 健康与转归：连续谱上的四个位置（1.6–1.7） → 从床边到方法：判断落在哪一层（1.8–1.9）」走一遍本章判据",
-                  "chars": 1181
+                  "chars": 1198
                 }
               ]
             },
@@ -50907,14 +50907,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/02-homeostasis-allostasis-and-adaptive-responses-to-stressors/outputs/prompt-02-homeostasis-allostasis-and-adaptive-responses-to-stressors.md",
                   "title": "稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的 · 提示词",
                   "description": null,
-                  "chars": 1261
+                  "chars": 1317
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/02-homeostasis-allostasis-and-adaptive-responses-to-stressors/outputs/skill-02-homeostasis-allostasis-and-adaptive-responses-to-stressors.md",
                   "title": "稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的",
                   "description": "稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的——按「稳态与调节：设定点、四种方式与三个层次（2.1–2.3） → 应激：从评价到两轴与三阶段（2.4–2.6） → 时间与通路：急性慢性、PNI 与应对（2.7–2.9） → 生命周期与失败：两端变化与三种失法（2.10–2.11）」走一遍本章判据",
-                  "chars": 1194
+                  "chars": 1246
                 }
               ]
             },
@@ -50927,14 +50927,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/03-cell-structure-and-function/outputs/prompt-03-cell-structure-and-function.md",
                   "title": "细胞结构与功能：结构是损伤的受力点清单 · 提示词",
                   "description": null,
-                  "chars": 1214
+                  "chars": 1299
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/03-cell-structure-and-function/outputs/skill-03-cell-structure-and-function.md",
                   "title": "细胞结构与功能：结构是损伤的受力点清单",
                   "description": "细胞结构与功能：结构是损伤的受力点清单——按「边界、细胞器与骨架：结构的第一层对应（3.1–3.5） → 核与能量：信息与动力的两端（3.6–3.7） → 调度与分化：同一份基因组的两种用法（3.8–3.10） → 接回损伤：三条通路（3.11）」走一遍本章判据",
-                  "chars": 1125
+                  "chars": 1206
                 }
               ]
             },
@@ -50947,14 +50947,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/04-cell-injury-aging-and-death/outputs/prompt-04-cell-injury-aging-and-death.md",
                   "title": "细胞损伤、衰老与死亡：一条线、两种死法、一个例外 · 提示词",
                   "description": null,
-                  "chars": 1251
+                  "chars": 1382
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/04-cell-injury-aging-and-death/outputs/skill-04-cell-injury-aging-and-death.md",
                   "title": "细胞损伤、衰老与死亡：一条线、两种死法、一个例外",
                   "description": "细胞损伤、衰老与死亡：一条线、两种死法、一个例外——按「一条阈值线：病因、可逆与不可逆（4.1–4.4） → 死的几种方式：凋亡、程序性坏死与再灌注（4.5–4.8） → 衰老与修复：第三种状态与三种结局（4.9–4.10） → 临床联系：把线放回场景（4.11）」走一遍本章判据",
-                  "chars": 1157
+                  "chars": 1284
                 }
               ]
             },
@@ -50967,14 +50967,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/05-genome-structure-regulation-and-tissue-differentiation/outputs/prompt-05-genome-structure-regulation-and-tissue-differentiation.md",
                   "title": "基因组结构、调控与组织分化：同一份底稿的十种读法 · 提示词",
                   "description": null,
-                  "chars": 1203
+                  "chars": 1292
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/05-genome-structure-regulation-and-tissue-differentiation/outputs/skill-05-genome-structure-regulation-and-tissue-differentiation.md",
                   "title": "基因组结构、调控与组织分化：同一份底稿的十种读法",
                   "description": "基因组结构、调控与组织分化：同一份底稿的十种读法——按「从底稿到产物：结构、转录与加工（5.1–5.4） → 不改序列的改写与身份锁定：表观与分化（5.5–5.7） → 更新账本与调控失常：稳态的两种读法（5.8–5.9） → 检测按层次排（5.10）」走一遍本章判据",
-                  "chars": 1136
+                  "chars": 1221
                 }
               ]
             },
@@ -50987,14 +50987,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/06-genetic-and-developmental-disorders/outputs/prompt-06-genetic-and-developmental-disorders.md",
                   "title": "遗传与发育性疾病：读的是传递的形状，不是概率表 · 提示词",
                   "description": null,
-                  "chars": 1271
+                  "chars": 1436
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/06-genetic-and-developmental-disorders/outputs/skill-06-genetic-and-developmental-disorders.md",
                   "title": "遗传与发育性疾病：读的是传递的形状，不是概率表",
                   "description": "遗传与发育性疾病：读的是传递的形状，不是概率表——按「遗传的形状：突变、三种传递与四种例外（6.1–6.5） → 染色体与咨询：两把刀与一处落地（6.6–6.7） → 发育与致畸：从受精到三个变量（6.8–6.9） → 归位与落地：按系统归类到临床护理（6.10–6.11）」走一遍本章判据",
-                  "chars": 1186
+                  "chars": 1347
                 }
               ]
             },
@@ -51007,14 +51007,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/07-neoplasia/outputs/prompt-07-neoplasia.md",
                   "title": "肿瘤：一串约束被逐条突破的累积 · 提示词",
                   "description": null,
-                  "chars": 1185
+                  "chars": 1206
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/07-neoplasia/outputs/skill-07-neoplasia.md",
                   "title": "肿瘤：一串约束被逐条突破的累积",
                   "description": "肿瘤：一串约束被逐条突破的累积——按「判据与命名：自主性、两把尺子与三类基因（7.1–7.4） → 从起始到扩散：两段可干预与级联七步（7.5–7.6） → 全身效应与免疫编辑：不属于「占位」的那一半（7.7–7.8） → 诊断、预防与临床：两层误读与三级预防（7.9–7.11）」走一遍本章判据",
-                  "chars": 1082
+                  "chars": 1099
                 }
               ]
             },
@@ -51027,14 +51027,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/08-infectious-processes/outputs/prompt-08-infectious-processes.md",
                   "title": "感染过程：从定植到器官功能障碍的一条连续谱 · 提示词",
                   "description": null,
-                  "chars": 1152
+                  "chars": 1173
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/08-infectious-processes/outputs/skill-08-infectious-processes.md",
                   "title": "感染过程：从定植到器官功能障碍的一条连续谱",
                   "description": "感染过程：从定植到器官功能障碍的一条连续谱——按「从防线到传播：定植、感染与六环（8.1–8.3） → 表现与升级：临床类型、发热与脓毒症（8.4–8.6） → 诊断与转归：四问与五种结局（8.7–8.8） → 特殊场景：医疗相关感染与三个群体（8.9–8.10）」走一遍本章判据",
-                  "chars": 1054
+                  "chars": 1071
                 }
               ]
             },
@@ -51047,14 +51047,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/09-inflammation-and-immunity/outputs/prompt-09-inflammation-and-immunity.md",
                   "title": "炎症与免疫：两套系统、三条判据与一个交汇点 · 提示词",
                   "description": null,
-                  "chars": 1195
+                  "chars": 1216
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/09-inflammation-and-immunity/outputs/skill-09-inflammation-and-immunity.md",
                   "title": "炎症与免疫：两套系统、三条判据与一个交汇点",
                   "description": "炎症与免疫：两套系统、三条判据与一个交汇点——按「炎症的三层：界线、血管与细胞（9.1–9.3） → 介质、形态与转归：一套工具的两面（9.4–9.6） → 免疫的两臂：硬件、固有、体液与细胞（9.7–9.10） → 合起来看：三条判据与一个交汇点（9.11）」走一遍本章判据",
-                  "chars": 1102
+                  "chars": 1119
                 }
               ]
             },
@@ -51067,14 +51067,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/10-alterations-in-immune-function/outputs/prompt-10-alterations-in-immune-function.md",
                   "title": "免疫功能异常：三条约束、四型判据与一个「谁在执行」 · 提示词",
                   "description": null,
-                  "chars": 1208
+                  "chars": 1230
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/10-alterations-in-immune-function/outputs/skill-10-alterations-in-immune-function.md",
                   "title": "免疫功能异常：三条约束、四型判据与一个「谁在执行」",
                   "description": "免疫功能异常：三条约束、四型判据与一个「谁在执行」——按「三条约束与四型：谁在识别、谁在执行（10.1–10.5） → 统一读法与耐受缺口：从分型到自身免疫（10.6） → 缺陷、移植与治疗：三个不同的提问（10.7–10.9） → 生命周期：三条线（10.10）」走一遍本章判据",
-                  "chars": 1115
+                  "chars": 1133
                 }
               ]
             },
@@ -51087,14 +51087,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/11-malignant-disorders-of-white-blood-cells/outputs/prompt-11-malignant-disorders-of-white-blood-cells.md",
                   "title": "白细胞恶性肿瘤：四条机制收十个节 · 提示词",
                   "description": null,
-                  "chars": 1239
+                  "chars": 1268
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/11-malignant-disorders-of-white-blood-cells/outputs/skill-11-malignant-disorders-of-white-blood-cells.md",
                   "title": "白细胞恶性肿瘤：四条机制收十个节",
-                  "description": "白细胞恶性肿瘤：四条机制收十个节——按「从造血到命名：分层放大、克隆性与三个坐标轴（11.1–11.3） → 四类疾病：急慢白血病、淋巴瘤与浆细胞病（11.4–11.7） → 机制、诊断与治疗代价：一元论的落点（11.8–11.10） → 把十个节压成一条链」走一遍本章判据",
-                  "chars": 1165
+                  "description": "白细胞恶性肿瘤：四条机制收十个节——按「从造血到命名：分层放大、克隆性与三个坐标轴（11.1–11.3） → 四类疾病：急慢白血病、淋巴瘤与浆细胞病（11.4–11.7） → 机制、诊断与治疗代价：一元论的落点（11.8–11.10） → 分层放大与克隆性：两个坐标的用法」走一遍本章判据",
+                  "chars": 1190
                 }
               ]
             },
@@ -51107,14 +51107,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/12-hiv-disease-and-aids/outputs/prompt-12-hiv-disease-and-aids.md",
                   "title": "HIV 感染与艾滋病：一个受体决定了整条病程 · 提示词",
                   "description": null,
-                  "chars": 1196
+                  "chars": 1268
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/12-hiv-disease-and-aids/outputs/skill-12-hiv-disease-and-aids.md",
                   "title": "HIV 感染与艾滋病：一个受体决定了整条病程",
-                  "description": "HIV 感染与艾滋病：一个受体决定了整条病程——按「从受体到复制：靶细胞、传播与六步（12.1–12.3） → 病程与两条战线：四阶段、机会性感染与慢性激活（12.4–12.6） → 检测、治疗与照护：六项分工与一条边界（12.7–12.10） → 把十个节压成一条链」走一遍本章判据",
-                  "chars": 1097
+                  "description": "HIV 感染与艾滋病：一个受体决定了整条病程——按「从受体到复制：靶细胞、传播与六步（12.1–12.3） → 病程与两条战线：四阶段、机会性感染与慢性激活（12.4–12.6） → 检测、治疗与照护：六项分工与一条边界（12.7–12.10） → 读数与时间的三处错位」走一遍本章判据",
+                  "chars": 1165
                 }
               ]
             },
@@ -51127,14 +51127,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/13-alterations-in-oxygen-transport/outputs/prompt-13-alterations-in-oxygen-transport.md",
                   "title": "氧运输异常：先定哪一段断，再谈缺氧 · 提示词",
                   "description": null,
-                  "chars": 1164
+                  "chars": 1185
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/13-alterations-in-oxygen-transport/outputs/skill-13-alterations-in-oxygen-transport.md",
                   "title": "氧运输异常：先定哪一段断，再谈缺氧",
-                  "description": "氧运输异常：先定哪一段断，再谈缺氧——按「链条与曲线：四个位置、四个概念与一条 S 形（13.1–13.3） → 四种缺氧与鉴别：每一型断在哪一段（13.4–13.8） → 代偿、损伤与边界：四个层面与一条提示（13.9–13.12） → 把十二个节压成一条链」走一遍本章判据",
-                  "chars": 1080
+                  "description": "氧运输异常：先定哪一段断，再谈缺氧——按「链条与曲线：四个位置、四个概念与一条 S 形（13.1–13.3） → 四种缺氧与鉴别：每一型断在哪一段（13.4–13.8） → 代偿、损伤与边界：四个层面与一条提示（13.9–13.12） → 曲线平移的解释边界」走一遍本章判据",
+                  "chars": 1097
                 }
               ]
             },
@@ -51147,14 +51147,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/14-alterations-in-hemostasis-and-blood-coagulation/outputs/prompt-14-alterations-in-hemostasis-and-blood-coagulation.md",
                   "title": "止血与凝血异常：三条线，两种形态，一个终末通路 · 提示词",
                   "description": null,
-                  "chars": 1186
+                  "chars": 1210
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/14-alterations-in-hemostasis-and-blood-coagulation/outputs/skill-14-alterations-in-hemostasis-and-blood-coagulation.md",
                   "title": "止血与凝血异常：三条线，两种形态，一个终末通路",
-                  "description": "止血与凝血异常：三条线，两种形态，一个终末通路——按「三条线同时开动：内皮、级联与四道闸（14.1–14.4） → 出血怎么查：四层、血小板与因子（14.5–14.7） → 血栓与终末通路：三要素、高凝与 DIC（14.8–14.11） → 把十一个节压成一条链」走一遍本章判据",
-                  "chars": 1112
+                  "description": "止血与凝血异常：三条线，两种形态，一个终末通路——按「三条线同时开动：内皮、级联与四道闸（14.1–14.4） → 出血怎么查：四层、血小板与因子（14.5–14.7） → 血栓与终末通路：三要素、高凝与 DIC（14.8–14.11） → 四道闸的顺序与判据的先后」走一遍本章判据",
+                  "chars": 1132
                 }
               ]
             },
@@ -51167,14 +51167,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/15-alterations-in-blood-flow/outputs/prompt-15-alterations-in-blood-flow.md",
                   "title": "血流异常：一个压差、两套阻力与一条时间窗 · 提示词",
                   "description": null,
-                  "chars": 1312
+                  "chars": 1335
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/15-alterations-in-blood-flow/outputs/skill-15-alterations-in-blood-flow.md",
                   "title": "血流异常：一个压差、两套阻力与一条时间窗",
-                  "description": "血流异常：一个压差、两套阻力与一条时间窗——按「先拆三个量：压差、阻力与两极（15.1–15.3） → 一条脱落路径：缺血、淤血、血栓与梗死（15.4–15.7） → 水肿、管道与床旁：四个环节与两条相反方向（15.8–15.10） → 把十节压成一条状态机」走一遍本章判据",
-                  "chars": 1219
+                  "description": "血流异常：一个压差、两套阻力与一条时间窗——按「先拆三个量：压差、阻力与两极（15.1–15.3） → 一条脱落路径：缺血、淤血、血栓与梗死（15.4–15.7） → 水肿、管道与床旁：四个环节与两条相反方向（15.8–15.10） → 三个量的拆法与它的边界」走一遍本章判据",
+                  "chars": 1238
                 }
               ]
             },
@@ -51187,14 +51187,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/16-alterations-in-blood-pressure/outputs/prompt-16-alterations-in-blood-pressure.md",
                   "title": "血压异常：一个讲数字的章节，为何一个数字都不给 · 提示词",
                   "description": null,
-                  "chars": 1177
+                  "chars": 1198
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/16-alterations-in-blood-pressure/outputs/skill-16-alterations-in-blood-pressure.md",
                   "title": "血压异常：一个讲数字的章节，为何一个数字都不给",
-                  "description": "血压异常：一个讲数字的章节，为何一个数字都不给——按「合成与尺度：四个成分、三层时间与高血压（16.1–16.3） → 两个方向与一处局限：靶器官、低血压与休克（16.4–16.6） → 测量与判断：两种假象、四类情形与三步（16.7–16.9） → 把九节压成一条状态机」走一遍本章判据",
-                  "chars": 1085
+                  "description": "血压异常：一个讲数字的章节，为何一个数字都不给——按「合成与尺度：四个成分、三层时间与高血压（16.1–16.3） → 两个方向与一处局限：靶器官、低血压与休克（16.4–16.6） → 测量与判断：两种假象、四类情形与三步（16.7–16.9） → 四个成分与三层时间」走一遍本章判据",
+                  "chars": 1102
                 }
               ]
             },
@@ -51207,14 +51207,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/17-cardiac-function/outputs/prompt-17-cardiac-function.md",
                   "title": "心脏功能：四个旋钮与一条钙的链条 · 提示词",
                   "description": null,
-                  "chars": 1333
+                  "chars": 1358
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/17-cardiac-function/outputs/skill-17-cardiac-function.md",
                   "title": "心脏功能：四个旋钮与一条钙的链条",
-                  "description": "心脏功能：四个旋钮与一条钙的链条——按「结构与周期：双重泵、钙链与压力-容积环（17.1–17.3） → 四个旋钮：前负荷、后负荷、收缩力与心率（17.4–17.8） → 整合与评估：四因素、冠脉与六个方向（17.9–17.12） → 把十二节压成一条状态机」走一遍本章判据",
-                  "chars": 1235
+                  "description": "心脏功能：四个旋钮与一条钙的链条——按「结构与周期：双重泵、钙链与压力-容积环（17.1–17.3） → 四个旋钮：前负荷、后负荷、收缩力与心率（17.4–17.8） → 整合与评估：四因素、冠脉与六个方向（17.9–17.12） → 四个旋钮的读数不是同一把尺子」走一遍本章判据",
+                  "chars": 1256
                 }
               ]
             },
@@ -51227,14 +51227,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/18-alterations-in-cardiac-function/outputs/prompt-18-alterations-in-cardiac-function.md",
                   "title": "心脏功能异常：四类失衡与一张正反馈网络 · 提示词",
                   "description": null,
-                  "chars": 1241
+                  "chars": 1262
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/18-alterations-in-cardiac-function/outputs/skill-18-alterations-in-cardiac-function.md",
                   "title": "心脏功能异常：四类失衡与一张正反馈网络",
-                  "description": "心脏功能异常：四类失衡与一张正反馈网络——按「框架与泵、节律：四类失衡的坐标（18.1–18.4） → 瓣膜与冠脉：压力负荷、容量负荷与两段失衡（18.5–18.8） → 其余入口与相互转化：分流、心包与方向线索（18.9–18.12） → 把十二节压成一张正反馈网络」走一遍本章判据",
-                  "chars": 1155
+                  "description": "心脏功能异常：四类失衡与一张正反馈网络——按「框架与泵、节律：四类失衡的坐标（18.1–18.4） → 瓣膜与冠脉：压力负荷、容量负荷与两段失衡（18.5–18.8） → 其余入口与相互转化：分流、心包与方向线索（18.9–18.12） → 四类失衡的坐标与相互转化」走一遍本章判据",
+                  "chars": 1172
                 }
               ]
             },
@@ -51247,14 +51247,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/19-heart-failure-and-dysrhythmias/outputs/prompt-19-heart-failure-and-dysrhythmias.md",
                   "title": "心力衰竭与心律失常 · 提示词",
                   "description": null,
-                  "chars": 1216
+                  "chars": 1238
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/19-heart-failure-and-dysrhythmias/outputs/skill-19-heart-failure-and-dysrhythmias.md",
                   "title": "心力衰竭与心律失常",
                   "description": "心力衰竭与心律失常——按「定义与三层代偿：几何、神经体液与肥厚（19.1–19.4） → 代偿的反面：账本、重构与三条失代偿路径（19.5–19.7） → 临床表现与全身后果：两条主线与一个综合征（19.8–19.9） → 心律失常与闭环：类别、方向与互为因果（19.10–19.12）」走一遍本章判据",
-                  "chars": 1139
+                  "chars": 1157
                 }
               ]
             },
@@ -51267,14 +51267,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/20-shock/outputs/prompt-20-shock.md",
                   "title": "休克是灌注问题，血压还撑得住并不等于组织没有缺血 · 提示词",
                   "description": null,
-                  "chars": 1292
+                  "chars": 1314
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/20-shock/outputs/skill-20-shock.md",
                   "title": "休克是灌注问题，血压还撑得住并不等于组织没有缺血",
                   "description": "休克是灌注问题，血压还撑得住并不等于组织没有缺血——按「概念与主线：灌注、三要素与环节链（20.1–20.3） → 从组织到微循环：三级后果与一个转折点（20.4–20.6） → 分期与分类：代偿窗口、代价到期与四类入口（20.7–20.9） → 器官与床旁：多器官障碍、拼图与回指（20.10–20.12）」走一遍本章判据",
-                  "chars": 1175
+                  "chars": 1193
                 }
               ]
             },
@@ -51287,14 +51287,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/21-respiratory-function-and-alterations-in-gas-exchange/outputs/prompt-21-respiratory-function-and-alterations-in-gas-exchange.md",
                   "title": "呼吸功能与气体交换异常 · 提示词",
                   "description": null,
-                  "chars": 1225
+                  "chars": 1247
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/21-respiratory-function-and-alterations-in-gas-exchange/outputs/skill-21-respiratory-function-and-alterations-in-gas-exchange.md",
                   "title": "呼吸功能与气体交换异常",
                   "description": "呼吸功能与气体交换异常——按「工序的前四段：通气、张力与两种受限（21.1–21.4） → 交换与匹配：弥散、肺循环与 V/Q 比（21.5–21.7） → 调节与两类失败：感受器、低氧与二氧化碳（21.8–21.10） → 评估与支持：看听测，以及泵、气、路（21.11–21.12）」走一遍本章判据",
-                  "chars": 1168
+                  "chars": 1186
                 }
               ]
             },
@@ -51307,14 +51307,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/22-obstructive-pulmonary-disorders/outputs/prompt-22-obstructive-pulmonary-disorders.md",
                   "title": "阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转 · 提示词",
                   "description": null,
-                  "chars": 1313
+                  "chars": 1335
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/22-obstructive-pulmonary-disorders/outputs/skill-22-obstructive-pulmonary-disorders.md",
                   "title": "阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转",
                   "description": "阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转——按「为什么在呼气相暴露：两条轴与四次方关系（22.1–22.3） → 三种病：哮喘两时相、两个转折与慢阻肺（22.4–22.6） → 结构与清除：等压点、支扩与三个阶段（22.7–22.9） → 汇聚与对照：全身效应、三层评估与阻塞对限制（22.10–22.12）」走一遍本章判据",
-                  "chars": 1219
+                  "chars": 1237
                 }
               ]
             },
@@ -51327,14 +51327,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/23-restrictive-pulmonary-disorders/outputs/prompt-23-restrictive-pulmonary-disorders.md",
                   "title": "限制性肺疾病：装不下的六个位置 · 提示词",
                   "description": null,
-                  "chars": 1299
+                  "chars": 1324
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/23-restrictive-pulmonary-disorders/outputs/skill-23-restrictive-pulmonary-disorders.md",
                   "title": "限制性肺疾病：装不下的六个位置",
-                  "description": "限制性肺疾病：装不下的六个位置——按「六类共用一个结论：先定位置，再谈力学（23.1–23.4） → 腔外与胸膜：平衡被打破，壳与泵（23.5–23.7） → 三层账与床旁：容积、力学、交换（23.8–23.10） → 讲义小节：逐条落位」走一遍本章判据",
-                  "chars": 1217
+                  "description": "限制性肺疾病：装不下的六个位置——按「六类共用一个结论：先定位置，再谈力学（23.1–23.4） → 腔外与胸膜：平衡被打破，壳与泵（23.5–23.7） → 三层账与床旁：容积、力学、交换（23.8–23.10） → 三层账为什么不能互相替代」走一遍本章判据",
+                  "chars": 1238
                 }
               ]
             },
@@ -51347,14 +51347,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/24-fluid-and-electrolyte-homeostasis-and-imbalances/outputs/prompt-24-fluid-and-electrolyte-homeostasis-and-imbalances.md",
                   "title": "水电解质稳态与失衡：两个轴，一条出口 · 提示词",
                   "description": null,
-                  "chars": 1230
+                  "chars": 1252
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/24-fluid-and-electrolyte-homeostasis-and-imbalances/outputs/skill-24-fluid-and-electrolyte-homeostasis-and-imbalances.md",
                   "title": "水电解质稳态与失衡：两个轴，一条出口",
                   "description": "水电解质稳态与失衡：两个轴，一条出口——按「先分腔室与轴：渗透压、两套回路与两个正交轴（24.1–24.4） → 四种失衡的读法：容量、渗透、钾与钙镁（24.5–24.11） → 互作与落地：心肾、四问与生命周期（24.12–24.14） → 讲义小节：逐条落位」走一遍本章判据",
-                  "chars": 1162
+                  "chars": 1180
                 }
               ]
             },
@@ -51367,14 +51367,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/25-acid-base-homeostasis-and-imbalances/outputs/prompt-25-acid-base-homeostasis-and-imbalances.md",
                   "title": "酸碱平衡与失衡：三道防线与一条方向判据 · 提示词",
                   "description": null,
-                  "chars": 1234
+                  "chars": 1260
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/25-acid-base-homeostasis-and-imbalances/outputs/skill-25-acid-base-homeostasis-and-imbalances.md",
                   "title": "酸碱平衡与失衡：三道防线与一条方向判据",
-                  "description": "酸碱平衡与失衡：三道防线与一条方向判据——按「两条线与三道防线：气体走肺、固定酸走肾（25.1–25.5） → 四个单纯型：一张表、两型代谢与两型呼吸（25.6–25.10） → 代偿与混合：方向判据、五步顺序与护理（25.11–25.13） → 讲义小节：逐条落位」走一遍本章判据",
-                  "chars": 1153
+                  "description": "酸碱平衡与失衡：三道防线与一条方向判据——按「两条线与三道防线：气体走肺、固定酸走肾（25.1–25.5） → 四个单纯型：一张表、两型代谢与两型呼吸（25.6–25.10） → 代偿与混合：方向判据、五步顺序与护理（25.11–25.13） → 五步判据的顺序为什么不能省」走一遍本章判据",
+                  "chars": 1175
                 }
               ]
             },
@@ -51387,14 +51387,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/26-renal-function/outputs/prompt-26-renal-function.md",
                   "title": "肾脏功能：一条四环节的链，三组功能 · 提示词",
                   "description": null,
-                  "chars": 1184
+                  "chars": 1206
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/26-renal-function/outputs/skill-26-renal-function.md",
                   "title": "肾脏功能：一条四环节的链，三组功能",
                   "description": "肾脏功能：一条四环节的链，三组功能——按「三组功能与滤过：三层膜、三个压力与自身调节（26.1–26.3） → 转运的四段：两条途径与三个部位（26.4–26.7） → 内分泌、排出与评估：四产物与方向（26.8–26.11） → 讲义小节：逐条落位」走一遍本章判据",
-                  "chars": 1083
+                  "chars": 1101
                 }
               ]
             },
@@ -51407,14 +51407,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/27-intrarenal-disorders/outputs/prompt-27-intrarenal-disorders.md",
                   "title": "肾内疾病：先定部位，再定性质 · 提示词",
                   "description": null,
-                  "chars": 1146
+                  "chars": 1244
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/27-intrarenal-disorders/outputs/skill-27-intrarenal-disorders.md",
                   "title": "肾内疾病：先定部位，再定性质",
-                  "description": "肾内疾病：先定部位，再定性质——按「先定部位：四步、一枚关键词与五种综合征（27.1–27.3） → 两种综合征与一次归组：漏、破损与机制三组（27.4–27.6） → 其余三处与三问：小管间质、肾血管、梗阻（27.7–27.10） → 十章压成一条链」走一遍本章判据",
-                  "chars": 1054
+                  "description": "肾内疾病：先定部位，再定性质——按「先定部位：四步、一枚关键词与五种综合征（27.1–27.3） → 两种综合征与一次归组：漏、破损与机制三组（27.4–27.6） → 其余三处与三问：小管间质、肾血管、梗阻（27.7–27.10） → 四步定位的顺序为什么不能换」走一遍本章判据",
+                  "chars": 1148
                 }
               ]
             },
@@ -51427,14 +51427,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/28-acute-kidney-injury-and-chronic-kidney-disease/outputs/prompt-28-acute-kidney-injury-and-chronic-kidney-disease.md",
                   "title": "急性肾损伤与慢性肾脏病：一条主线，两条时间轴 · 提示词",
                   "description": null,
-                  "chars": 1192
+                  "chars": 1245
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/28-acute-kidney-injury-and-chronic-kidney-disease/outputs/skill-28-acute-kidney-injury-and-chronic-kidney-disease.md",
                   "title": "急性肾损伤与慢性肾脏病：一条主线，两条时间轴",
-                  "description": "急性肾损伤与慢性肾脏病：一条主线，两条时间轴——按「一条主线两条轴：储备、代价与三类急性（28.1–28.3） → 急性段的内部与全身：四层机制、高钾与分期（28.4–28.6） → 慢性段的推进与替代：六条自我推进与三组功能（28.7–28.11） → 十一章压成一条链」走一遍本章判据",
-                  "chars": 1118
+                  "description": "急性肾损伤与慢性肾脏病：一条主线，两条时间轴——按「一条主线两条轴：储备、代价与三类急性（28.1–28.3） → 急性段的内部与全身：四层机制、高钾与分期（28.4–28.6） → 慢性段的推进与替代：六条自我推进与三组功能（28.7–28.11） → 储备与代价：一条主线的两个端点」走一遍本章判据",
+                  "chars": 1167
                 }
               ]
             },
@@ -51447,14 +51447,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/29-disorders-of-the-lower-urinary-tract/outputs/prompt-29-disorders-of-the-lower-urinary-tract.md",
                   "title": "下尿路疾病：一条分界线，三组症状 · 提示词",
                   "description": null,
-                  "chars": 1231
+                  "chars": 1226
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/29-disorders-of-the-lower-urinary-tract/outputs/skill-29-disorders-of-the-lower-urinary-tract.md",
                   "title": "下尿路疾病：一条分界线，三组症状",
-                  "description": "下尿路疾病：一条分界线，三组症状——按「一条分界线与两套开关：三组症状的来源（29.1–29.3） → 梗阻及其后果：位置、BPH、潴留与感染（29.4–29.7） → 结石、神经源性与评估：一个物化框架与损伤平面（29.8–29.11） → 十一章压成一条链」走一遍本章判据",
-                  "chars": 1153
+                  "description": "下尿路疾病：一条分界线，三组症状——按「一条分界线与两套开关：三组症状的来源（29.1–29.3） → 梗阻及其后果：位置、BPH、潴留与感染（29.4–29.7） → 结石、神经源性与评估：一个物化框架与损伤平面（29.8–29.11） → 梗阻的判据顺序：位置先于程度」走一遍本章判据",
+                  "chars": 1144
                 }
               ]
             },
@@ -51467,14 +51467,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/30-male-genital-and-reproductive-function/outputs/prompt-30-male-genital-and-reproductive-function.md",
                   "title": "男性生殖功能：一套解剖，三层调控 · 提示词",
                   "description": null,
-                  "chars": 1105
+                  "chars": 1214
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/30-male-genital-and-reproductive-function/outputs/skill-30-male-genital-and-reproductive-function.md",
                   "title": "男性生殖功能：一套解剖，三层调控",
-                  "description": "男性生殖功能：一套解剖，三层调控——按「结构与发生：四部分、两种驱动与三段（30.1–30.3） → 隔离与调控：血睾屏障、附属腺与三级回路（30.4–30.6） → 效应与输出：慢效应、勃起射精与窗口（30.7–30.10） → 十章压成一条链」走一遍本章判据",
-                  "chars": 1029
+                  "description": "男性生殖功能：一套解剖，三层调控——按「结构与发生：四部分、两种驱动与三段（30.1–30.3） → 隔离与调控：血睾屏障、附属腺与三级回路（30.4–30.6） → 效应与输出：慢效应、勃起射精与窗口（30.7–30.10） → 三级回路的断点与代偿的代价」走一遍本章判据",
+                  "chars": 1134
                 }
               ]
             },
@@ -51487,14 +51487,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/31-alterations-in-male-genital-and-reproductive-function/outputs/prompt-31-alterations-in-male-genital-and-reproductive-function.md",
                   "title": "男性生殖功能异常：先把表现放回六个类别 · 提示词",
                   "description": null,
-                  "chars": 1159
+                  "chars": 1268
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/31-alterations-in-male-genital-and-reproductive-function/outputs/skill-31-alterations-in-male-genital-and-reproductive-function.md",
                   "title": "男性生殖功能异常：先把表现放回六个类别",
-                  "description": "男性生殖功能异常：先把表现放回六个类别——按「先归位：六类、激素轴与两种不足（31.1–31.3） → 梗阻与结构：不育三段、位置与前列腺三病（31.4–31.6） → 肿瘤、功能与感染：三条路径与五个维度（31.7–31.10） → 节级落位：讲义 31.1–31.10」走一遍本章判据",
-                  "chars": 1095
+                  "description": "男性生殖功能异常：先把表现放回六个类别——按「先归位：六类、激素轴与两种不足（31.1–31.3） → 梗阻与结构：不育三段、位置与前列腺三病（31.4–31.6） → 肿瘤、功能与感染：三条路径与五个维度（31.7–31.10） → 两种不足的判据：原发与继发」走一遍本章判据",
+                  "chars": 1200
                 }
               ]
             },
@@ -51507,14 +51507,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/32-female-genital-and-reproductive-function/outputs/prompt-32-female-genital-and-reproductive-function.md",
                   "title": "女性生殖功能：一条周期性轴与它的读出器 · 提示词",
                   "description": null,
-                  "chars": 1151
+                  "chars": 1210
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/32-female-genital-and-reproductive-function/outputs/skill-32-female-genital-and-reproductive-function.md",
                   "title": "女性生殖功能：一条周期性轴与它的读出器",
-                  "description": "女性生殖功能：一条周期性轴与它的读出器——按「组成与卵泡：默认路径、只减不增与两次停滞（32.1–32.3） → 轴与读出器：一条流水线、两个方向与内膜（32.4–32.6） → 从管腔到分娩：三段管道、着床、适应与正反馈（32.7–32.11） → 节级落位：讲义 32.1–32.11」走一遍本章判据",
-                  "chars": 1074
+                  "description": "女性生殖功能：一条周期性轴与它的读出器——按「组成与卵泡：默认路径、只减不增与两次停滞（32.1–32.3） → 轴与读出器：一条流水线、两个方向与内膜（32.4–32.6） → 从管腔到分娩：三段管道、着床、适应与正反馈（32.7–32.11） → 只减不增与两次停滞：卵巢储备的判据」走一遍本章判据",
+                  "chars": 1129
                 }
               ]
             },
@@ -51527,14 +51527,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/33-alterations-in-female-genital-and-reproductive-function/outputs/prompt-33-alterations-in-female-genital-and-reproductive-function.md",
                   "title": "女性生殖功能异常：五层排查、三源激素与一条因果环 · 提示词",
                   "description": null,
-                  "chars": 1163
+                  "chars": 1225
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/33-alterations-in-female-genital-and-reproductive-function/outputs/skill-33-alterations-in-female-genital-and-reproductive-function.md",
                   "title": "女性生殖功能异常：五层排查、三源激素与一条因果环",
-                  "description": "女性生殖功能异常：五层排查、三源激素与一条因果环——按「先分类再排查：六类、闭经五层与雄激素三源（33.1–33.3） → 四处病变：内异症、结构、盆底与四类肿瘤（33.4–33.7） → 妊娠与年龄：四个断点、不孕、围绝经与护理（33.8–33.11） → 节级落位：讲义 33.1–33.11」走一遍本章判据",
-                  "chars": 1096
+                  "description": "女性生殖功能异常：五层排查、三源激素与一条因果环——按「先分类再排查：六类、闭经五层与雄激素三源（33.1–33.3） → 四处病变：内异症、结构、盆底与四类肿瘤（33.4–33.7） → 妊娠与年龄：四个断点、不孕、围绝经与护理（33.8–33.11） → 四个断点的排查顺序」走一遍本章判据",
+                  "chars": 1154
                 }
               ]
             },
@@ -51547,14 +51547,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/34-sexually-transmitted-infections/outputs/prompt-34-sexually-transmitted-infections.md",
                   "title": "性传播感染：四层屏障、一条上行链与六类防控 · 提示词",
                   "description": null,
-                  "chars": 1181
+                  "chars": 1217
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/34-sexually-transmitted-infections/outputs/skill-34-sexually-transmitted-infections.md",
                   "title": "性传播感染：四层屏障、一条上行链与六类防控",
-                  "description": "性传播感染：四层屏障、一条上行链与六类防控——按「词与屏障：四层防线为何会被突破（34.1–34.3） → 上行与长期后果：瘢痕、无症状与再感染（34.4–34.7） → 逃逸、传播与防控：五种策略到六类互补（34.8–34.11） → 节级落位：讲义 34.1–34.11」走一遍本章判据",
-                  "chars": 1093
+                  "description": "性传播感染：四层屏障、一条上行链与六类防控——按「词与屏障：四层防线为何会被突破（34.1–34.3） → 上行与长期后果：瘢痕、无症状与再感染（34.4–34.7） → 逃逸、传播与防控：五种策略到六类互补（34.8–34.11） → 无症状占比为什么改变判据」走一遍本章判据",
+                  "chars": 1125
                 }
               ]
             },
@@ -51567,14 +51567,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/35-gastrointestinal-function/outputs/prompt-35-gastrointestinal-function.md",
                   "title": "胃肠功能：四类功能、一条调控链与从症状反推环节 · 提示词",
                   "description": null,
-                  "chars": 1201
+                  "chars": 1275
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/35-gastrointestinal-function/outputs/skill-35-gastrointestinal-function.md",
                   "title": "胃肠功能：四类功能、一条调控链与从症状反推环节",
-                  "description": "胃肠功能：四类功能、一条调控链与从症状反推环节——按「一条链上的三层：运动、括约肌与四类功能（35.1–35.3） → 分泌与吸收：三促三抑、酶与溶媒体积、吸收地图（35.4–35.6） → 屏障与整合：四层、脑-肠轴与餐后（35.7–35.9） → 节级落位：讲义 35.1–35.10」走一遍本章判据",
-                  "chars": 1105
+                  "description": "胃肠功能：四类功能、一条调控链与从症状反推环节——按「一条链上的三层：运动、括约肌与四类功能（35.1–35.3） → 分泌与吸收：三促三抑、酶与溶媒体积、吸收地图（35.4–35.6） → 屏障与整合：四层、脑-肠轴与餐后（35.7–35.9） → 三层结构为什么按顺序读」走一遍本章判据",
+                  "chars": 1175
                 }
               ]
             },
@@ -51587,14 +51587,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/36-gastrointestinal-disorders/outputs/prompt-36-gastrointestinal-disorders.md",
                   "title": "胃肠疾病：三类机制、一个深度对应与四种分型 · 提示词",
                   "description": null,
-                  "chars": 1196
+                  "chars": 1211
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/36-gastrointestinal-disorders/outputs/skill-36-gastrointestinal-disorders.md",
                   "title": "胃肠疾病：三类机制、一个深度对应与四种分型",
-                  "description": "胃肠疾病：三类机制、一个深度对应与四种分型——按「坐标与深度：三类机制、损伤层次与食管两端（36.1–36.3） → 四处常见病变：溃疡、幽门螺杆菌、IBD 与梗阻（36.4–36.7） → 症状与结局：功能性、吸收、腹泻便秘与出血（36.8–36.12） → 节级落位：讲义 36.1–36.12」走一遍本章判据",
-                  "chars": 1103
+                  "description": "胃肠疾病：三类机制、一个深度对应与四种分型——按「坐标与深度：三类机制、损伤层次与食管两端（36.1–36.3） → 四处常见病变：溃疡、幽门螺杆菌、IBD 与梗阻（36.4–36.7） → 症状与结局：功能性、吸收、腹泻便秘与出血（36.8–36.12） → 损伤层次与症状的对应」走一遍本章判据",
+                  "chars": 1114
                 }
               ]
             },
@@ -51607,14 +51607,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas/outputs/prompt-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md",
                   "title": "胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位 · 提示词",
                   "description": null,
-                  "chars": 1291
+                  "chars": 1305
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas/outputs/skill-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md",
                   "title": "胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位",
-                  "description": "胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位——按「胆汁与成石：三样溶质、一紧一松与三要素（37.1–37.3） → 从绞痛到脓毒症：黄疸定位与三道保险（37.4–37.7） → 后果与线索：四条后果线、纤维化与安静的定位（37.8–37.11） → 节级落位：讲义 37.1–37.11」走一遍本章判据",
-                  "chars": 1227
+                  "description": "胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位——按「胆汁与成石：三样溶质、一紧一松与三要素（37.1–37.3） → 从绞痛到脓毒症：黄疸定位与三道保险（37.4–37.7） → 后果与线索：四条后果线、纤维化与安静的定位（37.8–37.11） → 三样溶质与一紧一松」走一遍本章判据",
+                  "chars": 1237
                 }
               ]
             },
@@ -51627,14 +51627,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/38-liver-diseases/outputs/prompt-38-liver-diseases.md",
                   "title": "肝脏疾病：四条主线、两条后果线与一个可逆窗口 · 提示词",
                   "description": null,
-                  "chars": 1162
+                  "chars": 1247
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/38-liver-diseases/outputs/skill-38-liver-diseases.md",
                   "title": "肝脏疾病：四条主线、两条后果线与一个可逆窗口",
-                  "description": "肝脏疾病：四条主线、两条后果线与一个可逆窗口——按「四条主线：结构、合成、解毒与胆汁（38.1–38.4） → 门脉与共同通路：阻力乘流量与可逆窗口（38.5–38.7） → 两条后果线与叠加因素：门脉高压、脑病与脂肪肝（38.8–38.12） → 节级落位：讲义 38.1–38.12」走一遍本章判据",
-                  "chars": 1056
+                  "description": "肝脏疾病：四条主线、两条后果线与一个可逆窗口——按「四条主线：结构、合成、解毒与胆汁（38.1–38.4） → 门脉与共同通路：阻力乘流量与可逆窗口（38.5–38.7） → 两条后果线与叠加因素：门脉高压、脑病与脂肪肝（38.8–38.12） → 四条主线的代偿次序」走一遍本章判据",
+                  "chars": 1137
                 }
               ]
             },
@@ -51647,14 +51647,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation/outputs/prompt-39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation.md",
                   "title": "内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法 · 提示词",
                   "description": null,
-                  "chars": 1247
+                  "chars": 1269
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation/outputs/skill-39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation.md",
                   "title": "内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法",
                   "description": "内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法——按「两层整合与两类受体：化学主线与一条伏笔（39.1–39.3） → 垂体与轴：门脉、储存式释放与三层反馈（39.4–39.6） → 反馈之外：四个维度、转运清除与反应性（39.7–39.9） → 判读与整合：五种情形、五层评估与三系统（39.10–39.13）」走一遍本章判据",
-                  "chars": 1191
+                  "chars": 1209
                 }
               ]
             },
@@ -51667,14 +51667,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/40-disorders-of-endocrine-function/outputs/prompt-40-disorders-of-endocrine-function.md",
                   "title": "内分泌功能紊乱：四种型态、一张定位表与五种急症 · 提示词",
                   "description": null,
-                  "chars": 1198
+                  "chars": 1216
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/40-disorders-of-endocrine-function/outputs/skill-40-disorders-of-endocrine-function.md",
                   "title": "内分泌功能紊乱：四种型态、一张定位表与五种急症",
-                  "description": "内分泌功能紊乱：四种型态、一张定位表与五种急症——按「四种型态：亢进、减退与被读反的抵抗（40.1–40.4） → 一张定位表落在四个腺体：垂体、甲状腺、肾上腺与钙磷（40.5–40.9） → 应激与评估：双向放大与七条原则（40.10–40.11） → 节级落位：讲义 40.1–40.11」走一遍本章判据",
-                  "chars": 1108
+                  "description": "内分泌功能紊乱：四种型态、一张定位表与五种急症——按「四种型态：亢进、减退与被读反的抵抗（40.1–40.4） → 一张定位表落在四个腺体：垂体、甲状腺、肾上腺与钙磷（40.5–40.9） → 应激与评估：双向放大与七条原则（40.10–40.11） → 定位表的三种型态与一处读反」走一遍本章判据",
+                  "chars": 1122
                 }
               ]
             },
@@ -51687,14 +51687,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/41-diabetes-mellitus/outputs/prompt-41-diabetes-mellitus.md",
                   "title": "糖尿病：一个不对称结构、三条环节与两类血管 · 提示词",
                   "description": null,
-                  "chars": 1269
+                  "chars": 1291
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/41-diabetes-mellitus/outputs/skill-41-diabetes-mellitus.md",
                   "title": "糖尿病：一个不对称结构、三条环节与两类血管",
                   "description": "糖尿病：一个不对称结构、三条环节与两类血管——按「不对称的调控：四促四抑、β 细胞与肠促胰素（41.1–41.4） → 三环节与两种自然史：从分型到两种失代偿（41.5–41.8） → 后果与管理：两类血管、足、低血糖与生命周期（41.9–41.12） → 节级落位：讲义 41.1–41.12」走一遍本章判据",
-                  "chars": 1167
+                  "chars": 1185
                 }
               ]
             },
@@ -51707,14 +51707,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/42-alterations-in-metabolism-and-nutrition/outputs/prompt-42-alterations-in-metabolism-and-nutrition.md",
                   "title": "代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链 · 提示词",
                   "description": null,
-                  "chars": 1187
+                  "chars": 1209
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/42-alterations-in-metabolism-and-nutrition/outputs/skill-42-alterations-in-metabolism-and-nutrition.md",
                   "title": "代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链",
                   "description": "代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链——按「一个会防守的调定点：中枢、肥胖与代谢综合征（42.1–42.4） → 两种代谢模式与再喂养：燃料切换与一个核心（42.5–42.8） → 过剩、评估与干预：一个比值的局限与两个极端（42.9–42.12） → 节级落位：讲义 42.1–42.12」走一遍本章判据",
-                  "chars": 1101
+                  "chars": 1119
                 }
               ]
             },
@@ -51727,14 +51727,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/43-structure-and-function-of-the-nervous-system/outputs/prompt-43-structure-and-function-of-the-nervous-system.md",
                   "title": "神经系统结构与功能：一张由缺损反推部位的定位图 · 提示词",
                   "description": null,
-                  "chars": 1284
+                  "chars": 1311
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/43-structure-and-function-of-the-nervous-system/outputs/skill-43-structure-and-function-of-the-nervous-system.md",
                   "title": "神经系统结构与功能：一张由缺损反推部位的定位图",
-                  "description": "神经系统结构与功能：一张由缺损反推部位的定位图——按「坐标系与信号：两条轴、四个环节与髓鞘（43.1–43.6） → 物理约束与评估：供给、腔室、屏障与骨架（43.7–43.10） → 把十节压成一张图」走一遍本章判据",
-                  "chars": 1207
+                  "description": "神经系统结构与功能：一张由缺损反推部位的定位图——按「坐标系与信号：两条轴、四个环节与髓鞘（43.1–43.6） → 物理约束与评估：供给、腔室、屏障与骨架（43.7–43.10） → 四条物理约束的顺序 → 定位判据的两条轴」走一遍本章判据",
+                  "chars": 1230
                 }
               ]
             },
@@ -51747,14 +51747,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/44-acute-disorders-of-brain-function/outputs/prompt-44-acute-disorders-of-brain-function.md",
                   "title": "脑功能急性疾病：一条链，四个干预点 · 提示词",
                   "description": null,
-                  "chars": 1227
+                  "chars": 1295
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/44-acute-disorders-of-brain-function/outputs/skill-44-acute-disorders-of-brain-function.md",
                   "title": "脑功能急性疾病：一条链，四个干预点",
-                  "description": "脑功能急性疾病：一条链，四个干预点——按「一条链与两个入口：缺血与出血（44.1–44.4） → 压力、感染与落地：三道推力与评估（44.5–44.12） → 把十二节压成一条链」走一遍本章判据",
-                  "chars": 1145
+                  "description": "脑功能急性疾病：一条链，四个干预点——按「一条链与两个入口：缺血与出血（44.1–44.4） → 压力、感染与落地：三道推力与评估（44.5–44.12） → 缺血与出血的共同通路与分界 → 三道推力的先后与代偿的天花板」走一遍本章判据",
+                  "chars": 1209
                 }
               ]
             },
@@ -51767,14 +51767,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/45-chronic-disorders-of-neurologic-function/outputs/prompt-45-chronic-disorders-of-neurologic-function.md",
                   "title": "慢性神经功能障碍：部位与储备，而不是时间与压力 · 提示词",
                   "description": null,
-                  "chars": 1253
+                  "chars": 1331
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/45-chronic-disorders-of-neurologic-function/outputs/skill-45-chronic-disorders-of-neurologic-function.md",
                   "title": "慢性神经功能障碍：部位与储备，而不是时间与压力",
-                  "description": "慢性神经功能障碍：部位与储备，而不是时间与压力——按「换掉变量：变性五处与脱髓鞘（45.1–45.7） → 账与分界：癫痫的兴奋抑制账与继发因素（45.8–45.11） → 把十一节压成一张图」走一遍本章判据",
-                  "chars": 1172
+                  "description": "慢性神经功能障碍：部位与储备，而不是时间与压力——按「换掉变量：变性五处与脱髓鞘（45.1–45.7） → 账与分界：癫痫的兴奋抑制账与继发因素（45.8–45.11） → 变性五处的共同骨架 → 癫痫的兴奋抑制账与继发因素」走一遍本章判据",
+                  "chars": 1246
                 }
               ]
             },
@@ -51787,14 +51787,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/46-alterations-in-special-sensory-function/outputs/prompt-46-alterations-in-special-sensory-function.md",
                   "title": "特殊感觉功能异常：缺损的形状就是定位器 · 提示词",
                   "description": null,
-                  "chars": 1274
+                  "chars": 1334
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/46-alterations-in-special-sensory-function/outputs/skill-46-alterations-in-special-sensory-function.md",
                   "title": "特殊感觉功能异常：缺损的形状就是定位器",
-                  "description": "特殊感觉功能异常：缺损的形状就是定位器——按「共用的骨架与两种距离觉：视觉与听觉（46.1–46.5） → 平衡、化学觉与补偿：前庭、嗅味、剥夺与沟通（46.6–46.10） → 把十节压成一张图」走一遍本章判据",
-                  "chars": 1196
+                  "description": "特殊感觉功能异常：缺损的形状就是定位器——按「共用的骨架与两种距离觉：视觉与听觉（46.1–46.5） → 平衡、化学觉与补偿：前庭、嗅味、剥夺与沟通（46.6–46.10） → 剥夺与补偿的边界 → 把十节压成一张图」走一遍本章判据",
+                  "chars": 1252
                 }
               ]
             },
@@ -51807,14 +51807,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/47-pain/outputs/prompt-47-pain.md",
                   "title": "疼痛：四环节、两级敏化与一条从症状到疾病的转弯 · 提示词",
                   "description": null,
-                  "chars": 1205
+                  "chars": 1232
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/47-pain/outputs/skill-47-pain.md",
                   "title": "疼痛：四环节、两级敏化与一条从症状到疾病的转弯",
-                  "description": "疼痛：四环节、两级敏化与一条从症状到疾病的转弯——按「四环节的前三段：转导、传导与一条背角（47.1–47.3） → 整合与敏化：矩阵、下行闸门与四级改变（47.4–47.6） → 分类、评估与管理：五类、自述与按机制分层（47.7–47.11） → 节级落位：讲义 47.1–47.11」走一遍本章判据",
-                  "chars": 1088
+                  "description": "疼痛：四环节、两级敏化与一条从症状到疾病的转弯——按「四环节的前三段：转导、传导与一条背角（47.1–47.3） → 整合与敏化：矩阵、下行闸门与四级改变（47.4–47.6） → 分类、评估与管理：五类、自述与按机制分层（47.7–47.11） → 按机制分层的顺序」走一遍本章判据",
+                  "chars": 1111
                 }
               ]
             },
@@ -51827,14 +51827,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/48-mental-health-disorders/outputs/prompt-48-mental-health-disorders.md",
                   "title": "精神心理健康障碍：三层整合、五个维度与一条去污名化的边界 · 提示词",
                   "description": null,
-                  "chars": 1197
+                  "chars": 1220
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/48-mental-health-disorders/outputs/skill-48-mental-health-disorders.md",
                   "title": "精神心理健康障碍：三层整合、五个维度与一条去污名化的边界",
                   "description": "精神心理健康障碍：三层整合、五个维度与一条去污名化的边界——按「三层整合与描述优先：五个维度与分类边界（48.1–48.4） → 从易感到底物：阈值、单胺、兴奋抑制与环路（48.5–48.8） → 慢性应激与调节层：轴、可塑性、炎症与睡眠（48.9–48.12） → 三类常见入口：创伤、物质与身心双向（48.13–48.15）」走一遍本章判据",
-                  "chars": 1093
+                  "chars": 1112
                 }
               ]
             },
@@ -51847,14 +51847,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/49-structure-and-function-of-the-musculoskeletal-system/outputs/prompt-49-structure-and-function-of-the-musculoskeletal-system.md",
                   "title": "骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点 · 提示词",
                   "description": null,
-                  "chars": 1225
+                  "chars": 1247
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/49-structure-and-function-of-the-musculoskeletal-system/outputs/skill-49-structure-and-function-of-the-musculoskeletal-system.md",
                   "title": "骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点",
                   "description": "骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点——按「骨：六项功能、两种骨、四类细胞与重建五相（49.1–49.4） → 强度与关节：一条乘法、分层软骨与免疫前哨（49.5–49.7） → 肌肉与控制：肌节、纤维类型、能量与闭环（49.8–49.12） → 节级落位：讲义 49.1–49.12」走一遍本章判据",
-                  "chars": 1151
+                  "chars": 1169
                 }
               ]
             },
@@ -51867,14 +51867,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/50-alterations-in-musculoskeletal-function-trauma-infection-and-disease/outputs/prompt-50-alterations-in-musculoskeletal-function-trauma-infection-and-disease.md",
                   "title": "骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链 · 提示词",
                   "description": null,
-                  "chars": 1205
+                  "chars": 1227
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/50-alterations-in-musculoskeletal-function-trauma-infection-and-disease/outputs/skill-50-alterations-in-musculoskeletal-function-trauma-infection-and-disease.md",
                   "title": "骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链",
                   "description": "骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链——按「损伤与愈合：两条轴线、局部全身反应与三期（50.1–50.3） → 愈合的模式与偏离：力学环境、三种形态与两个循环（50.4–50.7） → 感染、肿瘤与废用：两种时间尺度到康复（50.8–50.12） → 节级落位：讲义 50.1–50.12」走一遍本章判据",
-                  "chars": 1149
+                  "chars": 1167
                 }
               ]
             },
@@ -51887,14 +51887,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/51-alterations-in-musculoskeletal-function-rheumatic-disorders/outputs/prompt-51-alterations-in-musculoskeletal-function-rheumatic-disorders.md",
                   "title": "风湿性疾病：两种范式、一条损伤链与全身代价 · 提示词",
                   "description": null,
-                  "chars": 1176
+                  "chars": 1198
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/51-alterations-in-musculoskeletal-function-rheumatic-disorders/outputs/skill-51-alterations-in-musculoskeletal-function-rheumatic-disorders.md",
                   "title": "风湿性疾病：两种范式、一条损伤链与全身代价",
                   "description": "风湿性疾病：两种范式、一条损伤链与全身代价——按「第一判断与损伤链：两种范式、耐受、滑膜炎与阶梯（51.1–51.4） → 范围与另一范式：关节外、附着点、骨关节炎与晶体（51.5–51.8） → 狼疮、无结构损伤与评估：一副不侵蚀的关节（51.9–51.12） → 节级落位：讲义 51.1–51.12」走一遍本章判据",
-                  "chars": 1116
+                  "chars": 1134
                 }
               ]
             },
@@ -51907,14 +51907,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/52-alterations-in-the-integumentary-system/outputs/prompt-52-alterations-in-the-integumentary-system.md",
                   "title": "皮肤系统异常：五件组件的屏障与四条后果 · 提示词",
                   "description": null,
-                  "chars": 1206
+                  "chars": 1228
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/52-alterations-in-the-integumentary-system/outputs/skill-52-alterations-in-the-integumentary-system.md",
                   "title": "皮肤系统异常：五件组件的屏障与四条后果",
                   "description": "皮肤系统异常：五件组件的屏障与四条后果——按「结构与屏障：三层、四层、砖墙灰浆与四维（52.1–52.4） → 屏障失守的四条后果与修复：感染到瘢痕（52.5–52.9） → 四类皮肤病与描述语言：五因素网络到护理评估（52.10–52.14） → 节级落位：讲义 52.1–52.14」走一遍本章判据",
-                  "chars": 1128
+                  "chars": 1146
                 }
               ]
             },
@@ -51927,14 +51927,14 @@
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/53-burn-injuries/outputs/prompt-53-burn-injuries.md",
                   "title": "烧伤：局部三道带、四路全身反应与一条把两者接起来的链 · 提示词",
                   "description": null,
-                  "chars": 1281
+                  "chars": 1303
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/53-burn-injuries/outputs/skill-53-burn-injuries.md",
                   "title": "烧伤：局部三道带、四路全身反应与一条把两者接起来的链",
                   "description": "烧伤：局部三道带、四路全身反应与一条把两者接起来的链——按「局部：能量、三层带、深度与面积（53.1–53.4） → 全身四路反应：体液、炎症、代谢与免疫（53.5–53.9） → 休克、创面与预后：复苏原则到两道层（53.10–53.14） → 节级落位：讲义 53.1–53.13」走一遍本章判据",
-                  "chars": 1170
+                  "chars": 1188
                 }
               ]
             }
@@ -52943,14 +52943,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/01-mianyi-xulun/outputs/prompt-01-mianyi-xulun.md",
                   "title": "免疫的本质是分清自己与非己的能力 · 提示词",
                   "description": null,
-                  "chars": 1029
+                  "chars": 1050
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/01-mianyi-xulun/outputs/skill-mianyi-xulun.md",
                   "title": "免疫的本质是分清自己与非己的能力",
                   "description": "免疫的本质是分清自己与非己的能力——按「从「免除赋税」到「分清敌我」：概念的三次收紧 → 三类功能是一条链，不是三张标签 → 中枢与外周：分工写在细胞迁移动线上 → 固有与适应性：两套识别，一种时序」走一遍本章判据",
-                  "chars": 922
+                  "chars": 939
                 }
               ]
             },
@@ -52963,14 +52963,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/02-kangyuan/outputs/prompt-02-kangyuan.md",
                   "title": "抗原的分量不在分子大小，而在能否被识别的表位 · 提示词",
                   "description": null,
-                  "chars": 1081
+                  "chars": 1069
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/02-kangyuan/outputs/skill-kangyuan.md",
                   "title": "抗原的分量不在分子大小，而在能否被识别的表位",
                   "description": "抗原的分量不在分子大小，而在能否被识别的表位——按「两种性能可以分离：免疫原性与抗原性 → 表位是唯一的计量单位 → 异物性是差异程度，不是有或无 → 同一抗原，为何在不同宿主与途径下表现迥异」走一遍本章判据",
-                  "chars": 964
+                  "chars": 948
                 }
               ]
             },
@@ -52983,14 +52983,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/03-mianyi-fenzi/outputs/prompt-03-mianyi-fenzi.md",
                   "title": "抗体、补体与细胞因子各司其职，缺一环则识别化为空谈 · 提示词",
                   "description": null,
-                  "chars": 1079
+                  "chars": 1095
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/03-mianyi-fenzi/outputs/skill-mianyi-fenzi.md",
                   "title": "抗体、补体与细胞因子各司其职，缺一环则识别化为空谈",
                   "description": "抗体、补体与细胞因子各司其职，缺一环则识别化为空谈——按「抗体：一个分子，两副面孔 → 五类免疫球蛋白的差别写在重链恒定区 → 补体：三条起跑线，一个终点 → HLA：把细胞内的信息摆到表面」走一遍本章判据",
-                  "chars": 963
+                  "chars": 975
                 }
               ]
             },
@@ -53003,14 +53003,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/04-mianyi-xibao/outputs/prompt-04-mianyi-xibao.md",
                   "title": "免疫细胞的分工，决定了应答在哪一层被改写 · 提示词",
                   "description": null,
-                  "chars": 1040
+                  "chars": 1032
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/04-mianyi-xibao/outputs/skill-mianyi-xibao.md",
                   "title": "免疫细胞的分工，决定了应答在哪一层被改写",
                   "description": "免疫细胞的分工，决定了应答在哪一层被改写——按「吞噬细胞：名字的变化记录着微环境的塑造 → NK 细胞：以「缺失自我」为触发 → 树突状细胞：把摄取、迁移、成熟、提呈连成一条路 → 两条提呈途径决定被激活的是谁」走一遍本章判据",
-                  "chars": 929
+                  "chars": 917
                 }
               ]
             },
@@ -53023,14 +53023,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/05-mianyi-yingda/outputs/prompt-05-mianyi-yingda.md",
                   "title": "免疫应答是按时间表编排的四段接力 · 提示词",
                   "description": null,
-                  "chars": 1015
+                  "chars": 1064
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/05-mianyi-yingda/outputs/skill-mianyi-yingda.md",
                   "title": "免疫应答是按时间表编排的四段接力",
                   "description": "免疫应答是按时间表编排的四段接力——按「固有免疫的时相：即刻、早期、持续 → T 细胞应答：识别被约束在「自己的分子」上 → B 细胞应答：两条路，两种记忆 → 记忆：不是更快，而是少走一段路」走一遍本章判据",
-                  "chars": 909
+                  "chars": 954
                 }
               ]
             },
@@ -53043,14 +53043,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/06-chaomin-fanying/outputs/prompt-06-chaomin-fanying.md",
                   "title": "同一套应答机制，指向错处即为损伤 · 提示词",
                   "description": null,
-                  "chars": 1022
+                  "chars": 1056
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/06-chaomin-fanying/outputs/skill-chaomin-fanying.md",
                   "title": "同一套应答机制，指向错处即为损伤",
                   "description": "同一套应答机制，指向错处即为损伤——按「致敏、激发、效应：三段式的时间骨架 → I 型：受体交联是一切的前提 → II 型与 III 型：靶在细胞表面，还是在血管壁上 → IV 型：T 细胞亲自到场」走一遍本章判据",
-                  "chars": 918
+                  "chars": 948
                 }
               ]
             },
@@ -53063,14 +53063,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/07-mianyi-yingyong/outputs/prompt-07-mianyi-yingyong.md",
                   "title": "免疫学的用处，全在把不可见的识别变成可读的信号 · 提示词",
                   "description": null,
-                  "chars": 999
+                  "chars": 1079
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/07-mianyi-yingyong/outputs/skill-mianyi-yingyong.md",
                   "title": "免疫学的用处，全在把不可见的识别变成可读的信号",
                   "description": "免疫学的用处，全在把不可见的识别变成可读的信号——按「抗原抗体反应：可逆、特异、两段 → 检测的三种问法：有多少、是什么、能做什么 → 人工免疫：四个格子的速度与期限 → 疫苗与实施：抗原以什么形态进入」走一遍本章判据",
-                  "chars": 888
+                  "chars": 964
                 }
               ]
             },
@@ -53083,14 +53083,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/08-bingyuan-xulun/outputs/prompt-08-bingyuan-xulun.md",
                   "title": "病原生物学的核心，是共生关系被打破的那一刻 · 提示词",
                   "description": null,
-                  "chars": 1009
+                  "chars": 997
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/08-bingyuan-xulun/outputs/skill-bingyuan-xulun.md",
                   "title": "病原生物学的核心，是共生关系被打破的那一刻",
                   "description": "病原生物学的核心，是共生关系被打破的那一刻——按「三类病原生物：按细胞结构的完备程度分 → 感染不等于疾病：五种走向 → 寄生与共生：四种宿主，两种生活史 → 微生态系与菌群失调：三道门」走一遍本章判据",
-                  "chars": 899
+                  "chars": 883
                 }
               ]
             },
@@ -53103,14 +53103,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/09-xijun-zonglun/outputs/prompt-09-xijun-zonglun.md",
                   "title": "细菌的致病力写在结构上，也写在生长条件里 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 985
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/09-xijun-zonglun/outputs/skill-xijun-zonglun.md",
                   "title": "细菌的致病力写在结构上，也写在生长条件里",
                   "description": "细菌的致病力写在结构上，也写在生长条件里——按「形态与结构：基本结构共有，特殊结构分管 → 革兰染色：一个反应读两层信息 → 生长繁殖与代谢：鉴定靠差异，不靠能力 → 变异：突变是随机的，保留是有方向的」走一遍本章判据",
-                  "chars": 847
+                  "chars": 871
                 }
               ]
             },
@@ -53123,14 +53123,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/10-changjian-xijun/outputs/prompt-10-changjian-xijun.md",
                   "title": "常见病原菌的辨识，靠毒力因子与染色反应两条线索 · 提示词",
                   "description": null,
-                  "chars": 979
+                  "chars": 1033
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/10-changjian-xijun/outputs/skill-changjian-xijun.md",
                   "title": "常见病原菌的辨识，靠毒力因子与染色反应两条线索",
                   "description": "常见病原菌的辨识，靠毒力因子与染色反应两条线索——按「革兰阳性球菌：一条产酶，一条产毒 → 肠道杆菌与弧菌：附着、产毒、侵袭三步 → 厌氧芽胞梭菌与无芽胞厌氧菌：一个怕氧，一个靠条件 → 结核分枝杆菌：把「抗酸」读成「抗吞噬」」走一遍本章判据",
-                  "chars": 867
+                  "chars": 917
                 }
               ]
             },
@@ -53143,14 +53143,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/11-bingdu-zonglun/outputs/prompt-11-bingdu-zonglun.md",
                   "title": "病毒没有独立代谢，故其致病全凭借宿主之手 · 提示词",
                   "description": null,
-                  "chars": 950
+                  "chars": 1005
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/11-bingdu-zonglun/outputs/skill-bingdu-zonglun.md",
                   "title": "病毒没有独立代谢，故其致病全凭借宿主之手",
                   "description": "病毒没有独立代谢，故其致病全凭借宿主之手——按「结构与分类：三层，两种分法 → 增殖：六步，每一步借一次宿主 → 遗传与变异：漂移是渐变，转换是突变 → 致病机制：细胞损伤与免疫病理两条线」走一遍本章判据",
-                  "chars": 840
+                  "chars": 891
                 }
               ]
             },
@@ -53163,14 +53163,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/12-changjian-bingdu/outputs/prompt-12-changjian-bingdu.md",
                   "title": "常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记 · 提示词",
                   "description": null,
-                  "chars": 973
+                  "chars": 1038
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/12-changjian-bingdu/outputs/skill-changjian-bingdu.md",
                   "title": "常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记",
                   "description": "常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记——按「呼吸道病毒：抗原漂移的代价 → 肠道病毒与胃肠炎病毒：稳定性决定途径 → 肝炎病毒：五条不同的路，一个共同的靶 → 疱疹病毒与反转录病毒：潜伏与整合」走一遍本章判据",
-                  "chars": 859
+                  "chars": 920
                 }
               ]
             },
@@ -53183,14 +53183,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/13-zhenjunxue/outputs/prompt-13-zhenjunxue.md",
                   "title": "真菌致病多不靠毒素，而靠机会与慢性迁延 · 提示词",
                   "description": null,
-                  "chars": 934
+                  "chars": 986
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/13-zhenjunxue/outputs/skill-zhenjunxue.md",
                   "title": "真菌致病多不靠毒素，而靠机会与慢性迁延",
                   "description": "真菌致病多不靠毒素，而靠机会与慢性迁延——按「形态与结构：两种体态，一套壁 → 培养与鉴定：慢是本质属性 → 双相真菌与深部感染：温度这一开关的临床含义 → 感染与免疫：机会性为主，免疫决定结局」走一遍本章判据",
-                  "chars": 821
+                  "chars": 869
                 }
               ]
             },
@@ -53203,14 +53203,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/14-jishengchong-gaishu/outputs/prompt-14-jishengchong-gaishu.md",
                   "title": "寄生虫病的要害，是生活史里那一段离开人体的路程 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 976
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/14-jishengchong-gaishu/outputs/skill-jishengchong-gaishu.md",
                   "title": "寄生虫病的要害，是生活史里那一段离开人体的路程",
                   "description": "寄生虫病的要害，是生活史里那一段离开人体的路程——按「三类形态：蠕虫、原虫、节肢动物 → 生活史：直接与间接，两种「离开」 → 宿主与寄生关系：四种角色 → 损害与免疫：机械、化学、夺取营养」走一遍本章判据",
-                  "chars": 849
+                  "chars": 864
                 }
               ]
             },
@@ -53223,14 +53223,14 @@
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/15-changjian-jishengchong/outputs/prompt-15-changjian-jishengchong.md",
                   "title": "常见寄生虫的辨识，落在虫卵形态与宿主转换上 · 提示词",
                   "description": null,
-                  "chars": 941
+                  "chars": 932
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/15-changjian-jishengchong/outputs/skill-changjian-jishengchong.md",
                   "title": "常见寄生虫的辨识，落在虫卵形态与宿主转换上",
                   "description": "常见寄生虫的辨识，落在虫卵形态与宿主转换上——按「线虫：虫卵是诊断的主角 → 吸虫：两个中间宿主的接力 → 绦虫：头节与孕节，两种鉴定依据 → 原虫：疟原虫的两次宿主转换」走一遍本章判据",
-                  "chars": 838
+                  "chars": 825
                 }
               ]
             }
@@ -53251,14 +53251,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/01-gaishu-jibing-gainian/outputs/prompt-01-gaishu-jibing-gainian.md",
                   "title": "疾病不是一张名录，而是一组可以追问的关系 · 提示词",
                   "description": null,
-                  "chars": 1054
+                  "chars": 1152
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/01-gaishu-jibing-gainian/outputs/skill-gaishu-jibing-gainian.md",
                   "title": "疾病不是一张名录，而是一组可以追问的关系",
                   "description": "疾病不是一张名录，而是一组可以追问的关系——按「健康与疾病：两类状态，一套观察维度 → 病因、条件、诱因：三格分开，讨论才有层次 → 三条一般规律：把过程读成链，而不是点 → 转归两类：恢复不是原样复现」走一遍本章判据",
-                  "chars": 958
+                  "chars": 1052
                 }
               ]
             },
@@ -53271,14 +53271,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/02-sunshang-yu-shiying/outputs/prompt-02-sunshang-yu-shiying.md",
                   "title": "损伤与适应是同一件事的两头，判据在「还能不能回去」 · 提示词",
                   "description": null,
-                  "chars": 1011
+                  "chars": 1057
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/02-sunshang-yu-shiying/outputs/skill-sunshang-yu-shiying.md",
                   "title": "损伤与适应是同一件事的两头，判据在「还能不能回去」",
                   "description": "损伤与适应是同一件事的两头，判据在「还能不能回去」——按「可逆与不可逆：分界线画在「改变能不能回去」 → 适应四型：先改自己，再谈受损 → 两条死亡路径：靠三件事把坏死与凋亡分开 → 修复：再生能力分三档，肉芽长成瘢痕」走一遍本章判据",
-                  "chars": 908
+                  "chars": 950
                 }
               ]
             },
@@ -53291,14 +53291,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/03-yanzheng-yu-xiufu/outputs/prompt-03-yanzheng-yu-xiufu.md",
                   "title": "炎症不是一种病，是三样变化的配比 · 提示词",
                   "description": null,
-                  "chars": 1000
+                  "chars": 1021
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/03-yanzheng-yu-xiufu/outputs/skill-yanzheng-yu-xiufu.md",
                   "title": "炎症不是一种病，是三样变化的配比",
                   "description": "炎症不是一种病，是三样变化的配比——按「三样变化同时在场，比例才是判据 → 三条划分轴：病程、病变、部位 → 修复的三环节：清除、增生、重塑 → 全身账：局部配比决定全身反应的类别」走一遍本章判据",
-                  "chars": 904
+                  "chars": 921
                 }
               ]
             },
@@ -53311,14 +53311,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/04-xunhuan-zhangai/outputs/prompt-04-xunhuan-zhangai.md",
                   "title": "循环障碍不是六种病，是血在管里走错了地方 · 提示词",
                   "description": null,
-                  "chars": 1134
+                  "chars": 1152
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/04-xunhuan-zhangai/outputs/skill-xunhuan-zhangai.md",
                   "title": "循环障碍不是六种病，是血在管里走错了地方",
                   "description": "循环障碍不是六种病，是血在管里走错了地方——按「充血与出血：一字之差，方向相反 → 血栓形成：三个条件，缺一不成 → 栓塞与梗死：栓子走的是路，梗死看的是三件事 → 水肿：四个环节，任何一环都能开口」走一遍本章判据",
-                  "chars": 1032
+                  "chars": 1046
                 }
               ]
             },
@@ -53331,14 +53331,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/05-shuidianjie-suojian-wenluan/outputs/prompt-05-shuidianjie-suojian-wenluan.md",
                   "title": "水、电解质与酸碱是三笔账，混着算就全错 · 提示词",
                   "description": null,
-                  "chars": 1007
+                  "chars": 1005
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/05-shuidianjie-suojian-wenluan/outputs/skill-shuidianjie-suojian-wenluan.md",
                   "title": "水、电解质与酸碱是三笔账，混着算就全错",
                   "description": "水、电解质与酸碱是三笔账，混着算就全错——按「三个维度不能折叠：容量、渗透、钠水平 → 脱水三型：丢的不只是水，是水与钠的比例 → 钾：四个端，三条调节速度 → 酸碱：先定原发环节，再看代偿方向」走一遍本章判据",
-                  "chars": 918
+                  "chars": 912
                 }
               ]
             },
@@ -53351,14 +53351,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/06-queyang-yu-fare/outputs/prompt-06-queyang-yu-fare.md",
                   "title": "缺氧看断在哪一环，发热看调定点挪到哪 · 提示词",
                   "description": null,
-                  "chars": 1026
+                  "chars": 1031
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/06-queyang-yu-fare/outputs/skill-queyang-yu-fare.md",
                   "title": "缺氧看断在哪一环，发热看调定点挪到哪",
                   "description": "缺氧看断在哪一环，发热看调定点挪到哪——按「四种缺氧：一条链上的四个断点 → 缺氧的影响：代偿与损伤用同一套反应 → 发热不是体温升高，是调定点先挪了 → 三期的判据：调定点与体温谁高」走一遍本章判据",
-                  "chars": 926
+                  "chars": 927
                 }
               ]
             },
@@ -53371,14 +53371,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/07-xiuke-yu-yingji/outputs/prompt-07-xiuke-yu-yingji.md",
                   "title": "休克的分期不取决于血压读数，而取决于代偿还剩多少余地 · 提示词",
                   "description": null,
-                  "chars": 1123
+                  "chars": 1150
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/07-xiuke-yu-yingji/outputs/skill-xiuke-yu-yingji.md",
                   "title": "休克的分期不取决于血压读数，而取决于代偿还剩多少余地",
                   "description": "休克的分期不取决于血压读数，而取决于代偿还剩多少余地——按「休克的共同点只有一句：有效灌注不够用 → 三期不是三个台阶，而是同一条链上的三个位置 → 应激的两条通路：快的那条与慢的那条 → 从功能偏离到功能紊乱，中间隔着一条正反馈」走一遍本章判据",
-                  "chars": 1015
+                  "chars": 1038
                 }
               ]
             },
@@ -53391,14 +53391,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/08-zhongliu/outputs/prompt-08-zhongliu.md",
                   "title": "良性与恶性的分界写在界面上，不写在体积上 · 提示词",
                   "description": null,
-                  "chars": 1153
+                  "chars": 1114
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/08-zhongliu/outputs/skill-zhongliu.md",
                   "title": "良性与恶性的分界写在界面上，不写在体积上",
                   "description": "良性与恶性的分界写在界面上，不写在体积上——按「肿瘤是一个调控问题，不是一个肿块问题 → 实质与间质：两本必须分开记的账 → 生长方式与扩散路径是两件事 → 良恶之分：六条对照，全部是「多、常、较」」走一遍本章判据",
-                  "chars": 1044
+                  "chars": 1001
                 }
               ]
             },
@@ -53411,14 +53411,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/09-xinxueguan-jibing/outputs/prompt-09-xinxueguan-jibing.md",
                   "title": "血管壁的改变以十年计，血压只是它最后被看见的那一面 · 提示词",
                   "description": null,
-                  "chars": 1042
+                  "chars": 1038
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/09-xinxueguan-jibing/outputs/skill-xinxueguan-jibing.md",
                   "title": "血管壁的改变以十年计，血压只是它最后被看见的那一面",
                   "description": "血管壁的改变以十年计，血压只是它最后被看见的那一面——按「三层管壁、三种成分：内皮是界面，不是衬里 → 病变进程五个环节：一条可以交错出现的链 → 血压的五个调节环节：那个「高」字落在哪里 → 心功能不全：代偿本身就是要付账的那一项」走一遍本章判据",
-                  "chars": 937
+                  "chars": 929
                 }
               ]
             },
@@ -53431,14 +53431,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/10-huxi-xitong-jibing/outputs/prompt-10-huxi-xitong-jibing.md",
                   "title": "气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界 · 提示词",
                   "description": null,
-                  "chars": 1098
+                  "chars": 1176
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/10-huxi-xitong-jibing/outputs/skill-huxi-xitong-jibing.md",
                   "title": "气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界",
                   "description": "气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界——按「感染：部位、病原、病程，三条线索不许合并 → 肺气肿：先看结构，再看它欠下的功能账 → 气流受限的三条来源：阻力、动力、塌陷 → 通气与换气：两套结构，别用一套问题去问」走一遍本章判据",
-                  "chars": 987
+                  "chars": 1061
                 }
               ]
             },
@@ -53451,14 +53451,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/11-xiaohua-miniao-jibing/outputs/prompt-11-xiaohua-miniao-jibing.md",
                   "title": "同一处病变有两本账：结构写一层，功能写一层，对不上才是常态 · 提示词",
                   "description": null,
-                  "chars": 1141
+                  "chars": 1154
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/11-xiaohua-miniao-jibing/outputs/skill-xiaohua-miniao-jibing.md",
                   "title": "同一处病变有两本账：结构写一层，功能写一层，对不上才是常态",
                   "description": "同一处病变有两本账：结构写一层，功能写一层，对不上才是常态——按「黏膜缺损分两个层次，这一个层次差决定修复方式 → 溃疡：四个维度定类别，四层结构定描述 → 肝：结构一本账，功能一本账 → 肾：四个组成部分，三个功能，两条修复路径」走一遍本章判据",
-                  "chars": 1035
+                  "chars": 1044
                 }
               ]
             },
@@ -53471,14 +53471,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/12-mianyi-bingyuan-jibing/outputs/prompt-12-mianyi-bingyuan-jibing.md",
                   "title": "免疫应答的四个环节，比任何一型超敏反应的名字都更该记住 · 提示词",
                   "description": null,
-                  "chars": 1073
+                  "chars": 1089
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/12-mianyi-bingyuan-jibing/outputs/skill-mianyi-bingyuan-jibing.md",
                   "title": "免疫应答的四个环节，比任何一型超敏反应的名字都更该记住",
                   "description": "免疫应答的四个环节，比任何一型超敏反应的名字都更该记住——按「两条防线：一条快而宽，一条慢而准 → 四个环节：识别、活化、效应、调节 → 超敏反应：按机制分类，不按编号排序 → 缺陷、自身免疫、病原与传播链：四件容易混的事」走一遍本章判据",
-                  "chars": 970
+                  "chars": 982
                 }
               ]
             },
@@ -53491,14 +53491,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/13-yaowu-zuoyong-jichu/outputs/prompt-13-yaowu-zuoyong-jichu.md",
                   "title": "药物作用不是一份用药清单，而是一条可追问的体内过程链 · 提示词",
                   "description": null,
-                  "chars": 1046
+                  "chars": 1055
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/13-yaowu-zuoyong-jichu/outputs/skill-yaowu-zuoyong-jichu.md",
                   "title": "药物作用不是一份用药清单，而是一条可追问的体内过程链",
                   "description": "药物作用不是一份用药清单，而是一条可追问的体内过程链——按「四组对照轴：类别是提问角度，不是四个抽屉 → 四个环节与三组因素：药在体内走的那条路 → 核对、观察、记录、报告：四个动作各自的判据 → 四个常见误读与改写法」走一遍本章判据",
-                  "chars": 941
+                  "chars": 946
                 }
               ]
             },
@@ -53511,14 +53511,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/14-kangganran-kangyan/outputs/prompt-14-kangganran-kangyan.md",
                   "title": "抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」 · 提示词",
                   "description": null,
-                  "chars": 1074
+                  "chars": 1123
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/14-kangganran-kangyan/outputs/skill-kangganran-kangyan.md",
                   "title": "抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」",
                   "description": "抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」——按「抗感染先问三件事：针对什么、凭什么用、何时评估 → 抗炎不是抗感染，免疫调节不是「增强免疫力」 → 用药监护：三个时点、一条报告线、一件不能替人做的事 → 耐药：一个群体现象，不能写成对某个人的判断」走一遍本章判据",
-                  "chars": 962
+                  "chars": 1007
                 }
               ]
             },
@@ -53531,14 +53531,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/15-zhongliu-manxingbing-zhiliao/outputs/prompt-15-zhongliu-manxingbing-zhiliao.md",
                   "title": "肿瘤与慢性病的治疗叙述，先从「不说有效」开始 · 提示词",
                   "description": null,
-                  "chars": 1070
+                  "chars": 1072
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/15-zhongliu-manxingbing-zhiliao/outputs/skill-zhongliu-manxingbing-zhiliao.md",
                   "title": "肿瘤与慢性病的治疗叙述，先从「不说有效」开始",
                   "description": "肿瘤与慢性病的治疗叙述，先从「不说有效」开始——按「局部与全身：两种类别，两套代价 → 治疗反应不等于疗效 → 支持治疗不是「没别的办法了」 → 四条叙述禁令与替换句」走一遍本章判据",
-                  "chars": 978
+                  "chars": 976
                 }
               ]
             },
@@ -53551,14 +53551,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/16-jibing-fangzhi-kangfu/outputs/prompt-16-jibing-fangzhi-kangfu.md",
                   "title": "预防的成败不在口号，而在「谁、在什么时点、做什么」 · 提示词",
                   "description": null,
-                  "chars": 1070
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/16-jibing-fangzhi-kangfu/outputs/skill-jibing-fangzhi-kangfu.md",
                   "title": "预防的成败不在口号，而在「谁、在什么时点、做什么」",
                   "description": "预防的成败不在口号，而在「谁、在什么时点、做什么」——按「三级预防不是三个名词，是三个时点 → 早期发现的三条途径与一条硬约束 → 康复：目标不是「恢复如初」 → 转介与随访：闭环的三个要素」走一遍本章判据",
-                  "chars": 968
+                  "chars": 907
                 }
               ]
             },
@@ -53571,14 +53571,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/17-lunli-yu-goutong/outputs/prompt-17-lunli-yu-goutong.md",
                   "title": "伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线 · 提示词",
                   "description": null,
-                  "chars": 1000
+                  "chars": 1076
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/17-lunli-yu-goutong/outputs/skill-lunli-yu-goutong.md",
                   "title": "伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线",
                   "description": "伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线——按「告知：四类内容、三种方式、一条前置 → 隐私：去标识化与脱敏不是一回事 → 不污名化：三条可操作的改写规则 → 不良事件报告：对事不对人」走一遍本章判据",
-                  "chars": 890
+                  "chars": 962
                 }
               ]
             },
@@ -53605,14 +53605,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md",
                   "title": "平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词",
                   "description": null,
-                  "chars": 968
+                  "chars": 1040
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md",
                   "title": "平台能不能用，取决于每条单元有没有「依据」和「边界」两列",
                   "description": "平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据",
-                  "chars": 857
+                  "chars": 925
                 },
                 {
                   "kind": "prompt",
@@ -54017,14 +54017,14 @@
                   "file": "departments/09-jichu/15-liuxingbing-xue/chapters/09-manxingbing-shanghai/outputs/prompt-09-manxingbing-shanghai.md",
                   "title": "慢病防的是几十年的暴露，伤害防的是那一秒的能量 · 提示词",
                   "description": null,
-                  "chars": 1052
+                  "chars": 1088
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/15-liuxingbing-xue/chapters/09-manxingbing-shanghai/outputs/skill-manxingbing-shanghai.md",
                   "title": "慢病防的是几十年的暴露，伤害防的是那一秒的能量",
                   "description": "慢病防的是几十年的暴露，伤害防的是那一秒的能量——按「六个特点，决定了它不能用治急病的方式防 → 危险因素分四类，可改变的那类才是抓手 → 三级预防：一级最省，三级最贵 → 伤害不是意外：能量、宿主与哈登矩阵」走一遍本章判据",
-                  "chars": 949
+                  "chars": 985
                 }
               ]
             },
@@ -54211,14 +54211,14 @@
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md",
                   "title": "平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词",
                   "description": null,
-                  "chars": 968
+                  "chars": 1040
                 },
                 {
                   "kind": "skill",
                   "file": "departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md",
                   "title": "平台能不能用，取决于每条单元有没有「依据」和「边界」两列",
                   "description": "平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据",
-                  "chars": 857
+                  "chars": 925
                 },
                 {
                   "kind": "prompt",
@@ -110845,7 +110845,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 929
+      "chars": 950
     },
     {
       "dept": "基础医学院",
@@ -110860,7 +110860,7 @@
       "name": "zuzhixue-xulun",
       "description": "组织学的功夫在「位置」上，不在名词上——按「层次是一条可以回退的检查链 → 四类基本组织是判读语法，不是四份要背的清单 → 从取材到封片：每一步都在改写你看到的东西 → 显示与重建：把「看到了什么」变成「能论证什么」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 835
+      "chars": 852
     },
     {
       "dept": "基础医学院",
@@ -110875,7 +110875,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 841
+      "chars": 862
     },
     {
       "dept": "基础医学院",
@@ -110890,7 +110890,7 @@
       "name": "shangpi-zuzhi",
       "description": "上皮的极性一看出，功能就已经说出一半——按「把极性当作第一判据 → 层数是切面的假象，基底面才是判据 → 三个面的特化：同一张膜，三种任务 → 腺：把分泌从覆盖里分出来」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 746
+      "chars": 763
     },
     {
       "dept": "基础医学院",
@@ -110905,7 +110905,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 850
+      "chars": 874
     },
     {
       "dept": "基础医学院",
@@ -110920,7 +110920,7 @@
       "name": "jiedi-zuzhi",
       "description": "结缔组织不是填充物，而是把全身连成一个力学系统的介质——按「细胞少、基质多：一句话定下的判读方式 → 纤维的三种走行，决定了三种力学 → 软骨与骨：同一套基质，两种加固策略 → 血液也是结缔组织：因为基质变成了液态」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 745
+      "chars": 765
     },
     {
       "dept": "基础医学院",
@@ -110935,7 +110935,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 788
+      "chars": 809
     },
     {
       "dept": "基础医学院",
@@ -110950,7 +110950,7 @@
       "name": "ji-zuzhi",
       "description": "三型肌组织是同一台滑行机制的三次不同装配——按「三型之分，先看核在哪、横纹有没有 → 肌节：把收缩拆成可核的位置关系 → 管状系统：三联体与二联体的差别不只是名字 → 平滑肌：没有肌节，照样能滑」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 686
+      "chars": 703
     },
     {
       "dept": "基础医学院",
@@ -110965,7 +110965,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 969
+      "chars": 990
     },
     {
       "dept": "基础医学院",
@@ -110980,7 +110980,7 @@
       "name": "shenjing-zuzhi",
       "description": "神经元的形态差异，是它在回路里位置不同的证据——按「一条铁律：尼氏体到轴丘为止 → 突触：间隙在哪一侧，就决定了它是什么 → 胶质细胞：不参与「树突／轴突」这套语法 → 神经纤维与末梢：包绕方式决定名称」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 871
+      "chars": 888
     },
     {
       "dept": "基础医学院",
@@ -110995,7 +110995,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 877
+      "chars": 914
     },
     {
       "dept": "基础医学院",
@@ -111010,7 +111010,7 @@
       "name": "shenjing-xitong",
       "description": "中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束——按「灰与白：染色决定分界 → 六层皮质：一条从表面到深部的读片路线 → 小脑、脊髓与神经节：三种更简单的解法 → 被膜、脉络丛、屏障与发生」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 777
+      "chars": 810
     },
     {
       "dept": "基础医学院",
@@ -111025,7 +111025,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 917
+      "chars": 992
     },
     {
       "dept": "基础医学院",
@@ -111040,7 +111040,7 @@
       "name": "xunhuan-xitong",
       "description": "管壁三层的厚薄比例，就是一段血管的功能简历——按「心壁三层与一道纤维隔 → 传导系统：三种细胞，一条时间线 → 动脉看中膜，静脉看外膜 → 毛细血管与微循环：交换发生在最薄的地方」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 820
+      "chars": 891
     },
     {
       "dept": "基础医学院",
@@ -111055,7 +111055,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 856
+      "chars": 900
     },
     {
       "dept": "基础医学院",
@@ -111070,7 +111070,7 @@
       "name": "mianyi-xitong",
       "description": "免疫系统的判读靠分区：同一个细胞，位置不同任务就不同——按「细胞认不全，就先认分区 → 两种组织形态：弥散与小结 → 三个器官，三套分区逻辑 → 中枢与周围：一道「有没有上皮性网状支架」的分界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 753
+      "chars": 793
     },
     {
       "dept": "基础医学院",
@@ -111085,7 +111085,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 914
+      "chars": 817
     },
     {
       "dept": "基础医学院",
@@ -111100,7 +111100,7 @@
       "name": "xiaohua-xitong",
       "description": "消化管是同一套四层结构被逐段改装的结果——按「四层是骨架，差异全在黏膜 → 从食管到直肠：一条上皮与皱褶的路线 → 三个大腺：腺泡、胰岛、肝小叶 → 分散的内分泌与免疫：不聚成器官的两套系统」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 819
+      "chars": 718
     },
     {
       "dept": "基础医学院",
@@ -111115,7 +111115,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 849
+      "chars": 860
     },
     {
       "dept": "基础医学院",
@@ -111130,7 +111130,7 @@
       "name": "huxi-xitong",
       "description": "呼吸道是一条逐级减配、逐级变薄的管道——按「鼻腔三段：一处上皮一种任务 → 气管到终末细支气管：三样东西在逐级消失 → 肺与呼吸部：管壁退到只剩「开口之间的隆起」 → 气血屏障之外：肺的三项非呼吸功能」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 751
+      "chars": 758
     },
     {
       "dept": "基础医学院",
@@ -111145,7 +111145,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1049
+      "chars": 1071
     },
     {
       "dept": "基础医学院",
@@ -111160,7 +111160,7 @@
       "name": "miniao-xitong",
       "description": "肾的两套毛细血管网，让同一份血在一个器官里过两遍——按「两套毛细血管网：一份血过两遍 → 皮质与髓质：一条连续的分布梯度 → 肾小体：三层筛子，一个进出方向 → 球旁复合体与集合管：滤过之外的两套调节」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 938
+      "chars": 956
     },
     {
       "dept": "基础医学院",
@@ -111175,7 +111175,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1116
+      "chars": 1138
     },
     {
       "dept": "基础医学院",
@@ -111190,7 +111190,7 @@
       "name": "pifu",
       "description": "皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货——按「五层不是五个抽屉，是同一群细胞的四级刻度 → 表皮里住着四种细胞，只有一种在砌墙 → 角化是一笔收支账，不是一个终点 → 真皮给力学，皮下给缓冲，血管与神经给通路」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 990
+      "chars": 1008
     },
     {
       "dept": "基础医学院",
@@ -111205,7 +111205,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1146
+      "chars": 1169
     },
     {
       "dept": "基础医学院",
@@ -111220,7 +111220,7 @@
       "name": "yan-he-er",
       "description": "眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质——按「三层眼壁各管一件事：力学、营养、信号 → 视网膜是一张画在分层上的电路图 → 内容物是屈光装置的三段接力 → 耳的三段：收集、传导、换能」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1027
+      "chars": 1046
     },
     {
       "dept": "基础医学院",
@@ -111235,7 +111235,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1298
+      "chars": 1229
     },
     {
       "dept": "基础医学院",
@@ -111250,7 +111250,7 @@
       "name": "neifenmi-xitong",
       "description": "内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上——按「判据只有两条：怎么排，存在哪 → 甲状腺：唯一把激素存到细胞外的那一个 → 肾上腺：一条从球状带到网状的排列梯度 → 垂体：两部分、两套原料、两条联系」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1182
+      "chars": 1109
     },
     {
       "dept": "基础医学院",
@@ -111265,7 +111265,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1090
+      "chars": 1107
     },
     {
       "dept": "基础医学院",
@@ -111280,7 +111280,7 @@
       "name": "nanxing-shengzhi-xitong",
       "description": "血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账——按「一条小管的四代细胞：时间折叠进空间 → 支持细胞：一个细胞撑起整条上皮 → 间质与界膜：激素和收缩力都在管外 → 管道三段：输送、成熟、贮存各归其位」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 981
+      "chars": 994
     },
     {
       "dept": "基础医学院",
@@ -111295,7 +111295,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1137
+      "chars": 1167
     },
     {
       "dept": "基础医学院",
@@ -111310,7 +111310,7 @@
       "name": "nvxing-shengzhi-xitong",
       "description": "子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发——按「卵巢：皮质是工地，髓质是通道 → 卵泡四期：判据是细胞层数与腔，不是大小 → 排卵与黄体：同一个卵泡的两次转世 → 输卵管与子宫：同样是三层，差别在皱襞与腺体」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1030
+      "chars": 1056
     },
     {
       "dept": "基础医学院",
@@ -111325,7 +111325,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1062
+      "chars": 1130
     },
     {
       "dept": "基础医学院",
@@ -111340,7 +111340,7 @@
       "name": "peitaixue-xulun",
       "description": "没有人看过自己的发生，胚胎学的时间线是拼接出来的——按「发生与发育不是同义词 → 时间线是拼出来的，阶段是工具 → 四个研究取向：方法决定能问什么问题 → 三类方法各有边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 953
+      "chars": 1017
     },
     {
       "dept": "基础医学院",
@@ -111355,7 +111355,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 989
+      "chars": 983
     },
     {
       "dept": "基础医学院",
@@ -111370,7 +111370,7 @@
       "name": "zaoqi-fasheng",
       "description": "早期发生只做了一件事：反复把一分成两半——按「配子成熟是减半，受精是把两半合回 → 卵裂与胚泡：第一次分两群 → 植入与二胚层：第二次分两面 → 三胚层：第三次分三片，原条定轴」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 883
+      "chars": 873
     },
     {
       "dept": "基础医学院",
@@ -111385,7 +111385,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1000
+      "chars": 1022
     },
     {
       "dept": "基础医学院",
@@ -111400,7 +111400,7 @@
       "name": "qiguan-fasheng",
       "description": "器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的——按「四个动作，一套模板 → 头颈：鳃器是一套编号系统 → 消化与呼吸：一条管分成两条 → 泌尿与生殖：共用一套管道」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 886
+      "chars": 904
     },
     {
       "dept": "基础医学院",
@@ -111415,7 +111415,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 999
+      "chars": 1006
     },
     {
       "dept": "基础医学院",
@@ -111430,7 +111430,7 @@
       "name": "xiantianxing-jixing",
       "description": "畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量——按「原因三类，共同作用是常态 → 时相：唯一决定性的变量 → 机制九类：全都在干扰细胞行为 → 作用特点：九个变量一起看」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 889
+      "chars": 892
     },
     {
       "dept": "基础医学院",
@@ -115045,7 +115045,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1268
+      "chars": 1289
     },
     {
       "dept": "基础医学院",
@@ -115060,7 +115060,7 @@
       "name": "introduction-to-pathophysiology",
       "description": "病理生理学导论：四个问题与一套不判定的口径——按「从定义到机制：三个问题先排顺序（1.1–1.3） → 基本病理过程与四条规律：类别与阶段（1.4–1.5） → 健康与转归：连续谱上的四个位置（1.6–1.7） → 从床边到方法：判断落在哪一层（1.8–1.9）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1181
+      "chars": 1198
     },
     {
       "dept": "基础医学院",
@@ -115075,7 +115075,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1261
+      "chars": 1317
     },
     {
       "dept": "基础医学院",
@@ -115090,7 +115090,7 @@
       "name": "homeostasis-allostasis-and-adaptive-responses-to-stressors",
       "description": "稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的——按「稳态与调节：设定点、四种方式与三个层次（2.1–2.3） → 应激：从评价到两轴与三阶段（2.4–2.6） → 时间与通路：急性慢性、PNI 与应对（2.7–2.9） → 生命周期与失败：两端变化与三种失法（2.10–2.11）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1194
+      "chars": 1246
     },
     {
       "dept": "基础医学院",
@@ -115105,7 +115105,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1214
+      "chars": 1299
     },
     {
       "dept": "基础医学院",
@@ -115120,7 +115120,7 @@
       "name": "cell-structure-and-function",
       "description": "细胞结构与功能：结构是损伤的受力点清单——按「边界、细胞器与骨架：结构的第一层对应（3.1–3.5） → 核与能量：信息与动力的两端（3.6–3.7） → 调度与分化：同一份基因组的两种用法（3.8–3.10） → 接回损伤：三条通路（3.11）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1125
+      "chars": 1206
     },
     {
       "dept": "基础医学院",
@@ -115135,7 +115135,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1251
+      "chars": 1382
     },
     {
       "dept": "基础医学院",
@@ -115150,7 +115150,7 @@
       "name": "cell-injury-aging-and-death",
       "description": "细胞损伤、衰老与死亡：一条线、两种死法、一个例外——按「一条阈值线：病因、可逆与不可逆（4.1–4.4） → 死的几种方式：凋亡、程序性坏死与再灌注（4.5–4.8） → 衰老与修复：第三种状态与三种结局（4.9–4.10） → 临床联系：把线放回场景（4.11）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1157
+      "chars": 1284
     },
     {
       "dept": "基础医学院",
@@ -115165,7 +115165,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1203
+      "chars": 1292
     },
     {
       "dept": "基础医学院",
@@ -115180,7 +115180,7 @@
       "name": "genome-structure-regulation-and-tissue-differentiation",
       "description": "基因组结构、调控与组织分化：同一份底稿的十种读法——按「从底稿到产物：结构、转录与加工（5.1–5.4） → 不改序列的改写与身份锁定：表观与分化（5.5–5.7） → 更新账本与调控失常：稳态的两种读法（5.8–5.9） → 检测按层次排（5.10）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1136
+      "chars": 1221
     },
     {
       "dept": "基础医学院",
@@ -115195,7 +115195,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1271
+      "chars": 1436
     },
     {
       "dept": "基础医学院",
@@ -115210,7 +115210,7 @@
       "name": "genetic-and-developmental-disorders",
       "description": "遗传与发育性疾病：读的是传递的形状，不是概率表——按「遗传的形状：突变、三种传递与四种例外（6.1–6.5） → 染色体与咨询：两把刀与一处落地（6.6–6.7） → 发育与致畸：从受精到三个变量（6.8–6.9） → 归位与落地：按系统归类到临床护理（6.10–6.11）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1186
+      "chars": 1347
     },
     {
       "dept": "基础医学院",
@@ -115225,7 +115225,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1185
+      "chars": 1206
     },
     {
       "dept": "基础医学院",
@@ -115240,7 +115240,7 @@
       "name": "neoplasia",
       "description": "肿瘤：一串约束被逐条突破的累积——按「判据与命名：自主性、两把尺子与三类基因（7.1–7.4） → 从起始到扩散：两段可干预与级联七步（7.5–7.6） → 全身效应与免疫编辑：不属于「占位」的那一半（7.7–7.8） → 诊断、预防与临床：两层误读与三级预防（7.9–7.11）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1082
+      "chars": 1099
     },
     {
       "dept": "基础医学院",
@@ -115255,7 +115255,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1152
+      "chars": 1173
     },
     {
       "dept": "基础医学院",
@@ -115270,7 +115270,7 @@
       "name": "infectious-processes",
       "description": "感染过程：从定植到器官功能障碍的一条连续谱——按「从防线到传播：定植、感染与六环（8.1–8.3） → 表现与升级：临床类型、发热与脓毒症（8.4–8.6） → 诊断与转归：四问与五种结局（8.7–8.8） → 特殊场景：医疗相关感染与三个群体（8.9–8.10）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1054
+      "chars": 1071
     },
     {
       "dept": "基础医学院",
@@ -115285,7 +115285,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1195
+      "chars": 1216
     },
     {
       "dept": "基础医学院",
@@ -115300,7 +115300,7 @@
       "name": "inflammation-and-immunity",
       "description": "炎症与免疫：两套系统、三条判据与一个交汇点——按「炎症的三层：界线、血管与细胞（9.1–9.3） → 介质、形态与转归：一套工具的两面（9.4–9.6） → 免疫的两臂：硬件、固有、体液与细胞（9.7–9.10） → 合起来看：三条判据与一个交汇点（9.11）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1102
+      "chars": 1119
     },
     {
       "dept": "基础医学院",
@@ -115315,7 +115315,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1208
+      "chars": 1230
     },
     {
       "dept": "基础医学院",
@@ -115330,7 +115330,7 @@
       "name": "alterations-in-immune-function",
       "description": "免疫功能异常：三条约束、四型判据与一个「谁在执行」——按「三条约束与四型：谁在识别、谁在执行（10.1–10.5） → 统一读法与耐受缺口：从分型到自身免疫（10.6） → 缺陷、移植与治疗：三个不同的提问（10.7–10.9） → 生命周期：三条线（10.10）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1115
+      "chars": 1133
     },
     {
       "dept": "基础医学院",
@@ -115345,7 +115345,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1239
+      "chars": 1268
     },
     {
       "dept": "基础医学院",
@@ -115358,9 +115358,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/11-malignant-disorders-of-white-blood-cells/outputs/skill-11-malignant-disorders-of-white-blood-cells.md",
       "title": "白细胞恶性肿瘤：四条机制收十个节",
       "name": "malignant-disorders-of-white-blood-cells",
-      "description": "白细胞恶性肿瘤：四条机制收十个节——按「从造血到命名：分层放大、克隆性与三个坐标轴（11.1–11.3） → 四类疾病：急慢白血病、淋巴瘤与浆细胞病（11.4–11.7） → 机制、诊断与治疗代价：一元论的落点（11.8–11.10） → 把十个节压成一条链」走一遍本章判据",
+      "description": "白细胞恶性肿瘤：四条机制收十个节——按「从造血到命名：分层放大、克隆性与三个坐标轴（11.1–11.3） → 四类疾病：急慢白血病、淋巴瘤与浆细胞病（11.4–11.7） → 机制、诊断与治疗代价：一元论的落点（11.8–11.10） → 分层放大与克隆性：两个坐标的用法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1165
+      "chars": 1190
     },
     {
       "dept": "基础医学院",
@@ -115375,7 +115375,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1196
+      "chars": 1268
     },
     {
       "dept": "基础医学院",
@@ -115388,9 +115388,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/12-hiv-disease-and-aids/outputs/skill-12-hiv-disease-and-aids.md",
       "title": "HIV 感染与艾滋病：一个受体决定了整条病程",
       "name": "hiv-disease-and-aids",
-      "description": "HIV 感染与艾滋病：一个受体决定了整条病程——按「从受体到复制：靶细胞、传播与六步（12.1–12.3） → 病程与两条战线：四阶段、机会性感染与慢性激活（12.4–12.6） → 检测、治疗与照护：六项分工与一条边界（12.7–12.10） → 把十个节压成一条链」走一遍本章判据",
+      "description": "HIV 感染与艾滋病：一个受体决定了整条病程——按「从受体到复制：靶细胞、传播与六步（12.1–12.3） → 病程与两条战线：四阶段、机会性感染与慢性激活（12.4–12.6） → 检测、治疗与照护：六项分工与一条边界（12.7–12.10） → 读数与时间的三处错位」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1097
+      "chars": 1165
     },
     {
       "dept": "基础医学院",
@@ -115405,7 +115405,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1164
+      "chars": 1185
     },
     {
       "dept": "基础医学院",
@@ -115418,9 +115418,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/13-alterations-in-oxygen-transport/outputs/skill-13-alterations-in-oxygen-transport.md",
       "title": "氧运输异常：先定哪一段断，再谈缺氧",
       "name": "alterations-in-oxygen-transport",
-      "description": "氧运输异常：先定哪一段断，再谈缺氧——按「链条与曲线：四个位置、四个概念与一条 S 形（13.1–13.3） → 四种缺氧与鉴别：每一型断在哪一段（13.4–13.8） → 代偿、损伤与边界：四个层面与一条提示（13.9–13.12） → 把十二个节压成一条链」走一遍本章判据",
+      "description": "氧运输异常：先定哪一段断，再谈缺氧——按「链条与曲线：四个位置、四个概念与一条 S 形（13.1–13.3） → 四种缺氧与鉴别：每一型断在哪一段（13.4–13.8） → 代偿、损伤与边界：四个层面与一条提示（13.9–13.12） → 曲线平移的解释边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1080
+      "chars": 1097
     },
     {
       "dept": "基础医学院",
@@ -115435,7 +115435,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1186
+      "chars": 1210
     },
     {
       "dept": "基础医学院",
@@ -115448,9 +115448,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/14-alterations-in-hemostasis-and-blood-coagulation/outputs/skill-14-alterations-in-hemostasis-and-blood-coagulation.md",
       "title": "止血与凝血异常：三条线，两种形态，一个终末通路",
       "name": "alterations-in-hemostasis-and-blood-coagulation",
-      "description": "止血与凝血异常：三条线，两种形态，一个终末通路——按「三条线同时开动：内皮、级联与四道闸（14.1–14.4） → 出血怎么查：四层、血小板与因子（14.5–14.7） → 血栓与终末通路：三要素、高凝与 DIC（14.8–14.11） → 把十一个节压成一条链」走一遍本章判据",
+      "description": "止血与凝血异常：三条线，两种形态，一个终末通路——按「三条线同时开动：内皮、级联与四道闸（14.1–14.4） → 出血怎么查：四层、血小板与因子（14.5–14.7） → 血栓与终末通路：三要素、高凝与 DIC（14.8–14.11） → 四道闸的顺序与判据的先后」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1112
+      "chars": 1132
     },
     {
       "dept": "基础医学院",
@@ -115465,7 +115465,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1312
+      "chars": 1335
     },
     {
       "dept": "基础医学院",
@@ -115478,9 +115478,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/15-alterations-in-blood-flow/outputs/skill-15-alterations-in-blood-flow.md",
       "title": "血流异常：一个压差、两套阻力与一条时间窗",
       "name": "alterations-in-blood-flow",
-      "description": "血流异常：一个压差、两套阻力与一条时间窗——按「先拆三个量：压差、阻力与两极（15.1–15.3） → 一条脱落路径：缺血、淤血、血栓与梗死（15.4–15.7） → 水肿、管道与床旁：四个环节与两条相反方向（15.8–15.10） → 把十节压成一条状态机」走一遍本章判据",
+      "description": "血流异常：一个压差、两套阻力与一条时间窗——按「先拆三个量：压差、阻力与两极（15.1–15.3） → 一条脱落路径：缺血、淤血、血栓与梗死（15.4–15.7） → 水肿、管道与床旁：四个环节与两条相反方向（15.8–15.10） → 三个量的拆法与它的边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1219
+      "chars": 1238
     },
     {
       "dept": "基础医学院",
@@ -115495,7 +115495,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1177
+      "chars": 1198
     },
     {
       "dept": "基础医学院",
@@ -115508,9 +115508,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/16-alterations-in-blood-pressure/outputs/skill-16-alterations-in-blood-pressure.md",
       "title": "血压异常：一个讲数字的章节，为何一个数字都不给",
       "name": "alterations-in-blood-pressure",
-      "description": "血压异常：一个讲数字的章节，为何一个数字都不给——按「合成与尺度：四个成分、三层时间与高血压（16.1–16.3） → 两个方向与一处局限：靶器官、低血压与休克（16.4–16.6） → 测量与判断：两种假象、四类情形与三步（16.7–16.9） → 把九节压成一条状态机」走一遍本章判据",
+      "description": "血压异常：一个讲数字的章节，为何一个数字都不给——按「合成与尺度：四个成分、三层时间与高血压（16.1–16.3） → 两个方向与一处局限：靶器官、低血压与休克（16.4–16.6） → 测量与判断：两种假象、四类情形与三步（16.7–16.9） → 四个成分与三层时间」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1085
+      "chars": 1102
     },
     {
       "dept": "基础医学院",
@@ -115525,7 +115525,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1333
+      "chars": 1358
     },
     {
       "dept": "基础医学院",
@@ -115538,9 +115538,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/17-cardiac-function/outputs/skill-17-cardiac-function.md",
       "title": "心脏功能：四个旋钮与一条钙的链条",
       "name": "cardiac-function",
-      "description": "心脏功能：四个旋钮与一条钙的链条——按「结构与周期：双重泵、钙链与压力-容积环（17.1–17.3） → 四个旋钮：前负荷、后负荷、收缩力与心率（17.4–17.8） → 整合与评估：四因素、冠脉与六个方向（17.9–17.12） → 把十二节压成一条状态机」走一遍本章判据",
+      "description": "心脏功能：四个旋钮与一条钙的链条——按「结构与周期：双重泵、钙链与压力-容积环（17.1–17.3） → 四个旋钮：前负荷、后负荷、收缩力与心率（17.4–17.8） → 整合与评估：四因素、冠脉与六个方向（17.9–17.12） → 四个旋钮的读数不是同一把尺子」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1235
+      "chars": 1256
     },
     {
       "dept": "基础医学院",
@@ -115555,7 +115555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1241
+      "chars": 1262
     },
     {
       "dept": "基础医学院",
@@ -115568,9 +115568,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/18-alterations-in-cardiac-function/outputs/skill-18-alterations-in-cardiac-function.md",
       "title": "心脏功能异常：四类失衡与一张正反馈网络",
       "name": "alterations-in-cardiac-function",
-      "description": "心脏功能异常：四类失衡与一张正反馈网络——按「框架与泵、节律：四类失衡的坐标（18.1–18.4） → 瓣膜与冠脉：压力负荷、容量负荷与两段失衡（18.5–18.8） → 其余入口与相互转化：分流、心包与方向线索（18.9–18.12） → 把十二节压成一张正反馈网络」走一遍本章判据",
+      "description": "心脏功能异常：四类失衡与一张正反馈网络——按「框架与泵、节律：四类失衡的坐标（18.1–18.4） → 瓣膜与冠脉：压力负荷、容量负荷与两段失衡（18.5–18.8） → 其余入口与相互转化：分流、心包与方向线索（18.9–18.12） → 四类失衡的坐标与相互转化」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1155
+      "chars": 1172
     },
     {
       "dept": "基础医学院",
@@ -115585,7 +115585,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1216
+      "chars": 1238
     },
     {
       "dept": "基础医学院",
@@ -115600,7 +115600,7 @@
       "name": "heart-failure-and-dysrhythmias",
       "description": "心力衰竭与心律失常——按「定义与三层代偿：几何、神经体液与肥厚（19.1–19.4） → 代偿的反面：账本、重构与三条失代偿路径（19.5–19.7） → 临床表现与全身后果：两条主线与一个综合征（19.8–19.9） → 心律失常与闭环：类别、方向与互为因果（19.10–19.12）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1139
+      "chars": 1157
     },
     {
       "dept": "基础医学院",
@@ -115615,7 +115615,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1292
+      "chars": 1314
     },
     {
       "dept": "基础医学院",
@@ -115630,7 +115630,7 @@
       "name": "shock",
       "description": "休克是灌注问题，血压还撑得住并不等于组织没有缺血——按「概念与主线：灌注、三要素与环节链（20.1–20.3） → 从组织到微循环：三级后果与一个转折点（20.4–20.6） → 分期与分类：代偿窗口、代价到期与四类入口（20.7–20.9） → 器官与床旁：多器官障碍、拼图与回指（20.10–20.12）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1175
+      "chars": 1193
     },
     {
       "dept": "基础医学院",
@@ -115645,7 +115645,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1225
+      "chars": 1247
     },
     {
       "dept": "基础医学院",
@@ -115660,7 +115660,7 @@
       "name": "respiratory-function-and-alterations-in-gas-exchange",
       "description": "呼吸功能与气体交换异常——按「工序的前四段：通气、张力与两种受限（21.1–21.4） → 交换与匹配：弥散、肺循环与 V/Q 比（21.5–21.7） → 调节与两类失败：感受器、低氧与二氧化碳（21.8–21.10） → 评估与支持：看听测，以及泵、气、路（21.11–21.12）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1168
+      "chars": 1186
     },
     {
       "dept": "基础医学院",
@@ -115675,7 +115675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1313
+      "chars": 1335
     },
     {
       "dept": "基础医学院",
@@ -115690,7 +115690,7 @@
       "name": "obstructive-pulmonary-disorders",
       "description": "阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转——按「为什么在呼气相暴露：两条轴与四次方关系（22.1–22.3） → 三种病：哮喘两时相、两个转折与慢阻肺（22.4–22.6） → 结构与清除：等压点、支扩与三个阶段（22.7–22.9） → 汇聚与对照：全身效应、三层评估与阻塞对限制（22.10–22.12）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1219
+      "chars": 1237
     },
     {
       "dept": "基础医学院",
@@ -115705,7 +115705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1299
+      "chars": 1324
     },
     {
       "dept": "基础医学院",
@@ -115718,9 +115718,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/23-restrictive-pulmonary-disorders/outputs/skill-23-restrictive-pulmonary-disorders.md",
       "title": "限制性肺疾病：装不下的六个位置",
       "name": "restrictive-pulmonary-disorders",
-      "description": "限制性肺疾病：装不下的六个位置——按「六类共用一个结论：先定位置，再谈力学（23.1–23.4） → 腔外与胸膜：平衡被打破，壳与泵（23.5–23.7） → 三层账与床旁：容积、力学、交换（23.8–23.10） → 讲义小节：逐条落位」走一遍本章判据",
+      "description": "限制性肺疾病：装不下的六个位置——按「六类共用一个结论：先定位置，再谈力学（23.1–23.4） → 腔外与胸膜：平衡被打破，壳与泵（23.5–23.7） → 三层账与床旁：容积、力学、交换（23.8–23.10） → 三层账为什么不能互相替代」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1217
+      "chars": 1238
     },
     {
       "dept": "基础医学院",
@@ -115735,7 +115735,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1230
+      "chars": 1252
     },
     {
       "dept": "基础医学院",
@@ -115750,7 +115750,7 @@
       "name": "fluid-and-electrolyte-homeostasis-and-imbalances",
       "description": "水电解质稳态与失衡：两个轴，一条出口——按「先分腔室与轴：渗透压、两套回路与两个正交轴（24.1–24.4） → 四种失衡的读法：容量、渗透、钾与钙镁（24.5–24.11） → 互作与落地：心肾、四问与生命周期（24.12–24.14） → 讲义小节：逐条落位」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1162
+      "chars": 1180
     },
     {
       "dept": "基础医学院",
@@ -115765,7 +115765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1234
+      "chars": 1260
     },
     {
       "dept": "基础医学院",
@@ -115778,9 +115778,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/25-acid-base-homeostasis-and-imbalances/outputs/skill-25-acid-base-homeostasis-and-imbalances.md",
       "title": "酸碱平衡与失衡：三道防线与一条方向判据",
       "name": "acid-base-homeostasis-and-imbalances",
-      "description": "酸碱平衡与失衡：三道防线与一条方向判据——按「两条线与三道防线：气体走肺、固定酸走肾（25.1–25.5） → 四个单纯型：一张表、两型代谢与两型呼吸（25.6–25.10） → 代偿与混合：方向判据、五步顺序与护理（25.11–25.13） → 讲义小节：逐条落位」走一遍本章判据",
+      "description": "酸碱平衡与失衡：三道防线与一条方向判据——按「两条线与三道防线：气体走肺、固定酸走肾（25.1–25.5） → 四个单纯型：一张表、两型代谢与两型呼吸（25.6–25.10） → 代偿与混合：方向判据、五步顺序与护理（25.11–25.13） → 五步判据的顺序为什么不能省」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1153
+      "chars": 1175
     },
     {
       "dept": "基础医学院",
@@ -115795,7 +115795,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1184
+      "chars": 1206
     },
     {
       "dept": "基础医学院",
@@ -115810,7 +115810,7 @@
       "name": "renal-function",
       "description": "肾脏功能：一条四环节的链，三组功能——按「三组功能与滤过：三层膜、三个压力与自身调节（26.1–26.3） → 转运的四段：两条途径与三个部位（26.4–26.7） → 内分泌、排出与评估：四产物与方向（26.8–26.11） → 讲义小节：逐条落位」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1083
+      "chars": 1101
     },
     {
       "dept": "基础医学院",
@@ -115825,7 +115825,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1146
+      "chars": 1244
     },
     {
       "dept": "基础医学院",
@@ -115838,9 +115838,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/27-intrarenal-disorders/outputs/skill-27-intrarenal-disorders.md",
       "title": "肾内疾病：先定部位，再定性质",
       "name": "intrarenal-disorders",
-      "description": "肾内疾病：先定部位，再定性质——按「先定部位：四步、一枚关键词与五种综合征（27.1–27.3） → 两种综合征与一次归组：漏、破损与机制三组（27.4–27.6） → 其余三处与三问：小管间质、肾血管、梗阻（27.7–27.10） → 十章压成一条链」走一遍本章判据",
+      "description": "肾内疾病：先定部位，再定性质——按「先定部位：四步、一枚关键词与五种综合征（27.1–27.3） → 两种综合征与一次归组：漏、破损与机制三组（27.4–27.6） → 其余三处与三问：小管间质、肾血管、梗阻（27.7–27.10） → 四步定位的顺序为什么不能换」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1054
+      "chars": 1148
     },
     {
       "dept": "基础医学院",
@@ -115855,7 +115855,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1192
+      "chars": 1245
     },
     {
       "dept": "基础医学院",
@@ -115868,9 +115868,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/28-acute-kidney-injury-and-chronic-kidney-disease/outputs/skill-28-acute-kidney-injury-and-chronic-kidney-disease.md",
       "title": "急性肾损伤与慢性肾脏病：一条主线，两条时间轴",
       "name": "acute-kidney-injury-and-chronic-kidney-disease",
-      "description": "急性肾损伤与慢性肾脏病：一条主线，两条时间轴——按「一条主线两条轴：储备、代价与三类急性（28.1–28.3） → 急性段的内部与全身：四层机制、高钾与分期（28.4–28.6） → 慢性段的推进与替代：六条自我推进与三组功能（28.7–28.11） → 十一章压成一条链」走一遍本章判据",
+      "description": "急性肾损伤与慢性肾脏病：一条主线，两条时间轴——按「一条主线两条轴：储备、代价与三类急性（28.1–28.3） → 急性段的内部与全身：四层机制、高钾与分期（28.4–28.6） → 慢性段的推进与替代：六条自我推进与三组功能（28.7–28.11） → 储备与代价：一条主线的两个端点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1118
+      "chars": 1167
     },
     {
       "dept": "基础医学院",
@@ -115885,7 +115885,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1231
+      "chars": 1226
     },
     {
       "dept": "基础医学院",
@@ -115898,9 +115898,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/29-disorders-of-the-lower-urinary-tract/outputs/skill-29-disorders-of-the-lower-urinary-tract.md",
       "title": "下尿路疾病：一条分界线，三组症状",
       "name": "disorders-of-the-lower-urinary-tract",
-      "description": "下尿路疾病：一条分界线，三组症状——按「一条分界线与两套开关：三组症状的来源（29.1–29.3） → 梗阻及其后果：位置、BPH、潴留与感染（29.4–29.7） → 结石、神经源性与评估：一个物化框架与损伤平面（29.8–29.11） → 十一章压成一条链」走一遍本章判据",
+      "description": "下尿路疾病：一条分界线，三组症状——按「一条分界线与两套开关：三组症状的来源（29.1–29.3） → 梗阻及其后果：位置、BPH、潴留与感染（29.4–29.7） → 结石、神经源性与评估：一个物化框架与损伤平面（29.8–29.11） → 梗阻的判据顺序：位置先于程度」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1153
+      "chars": 1144
     },
     {
       "dept": "基础医学院",
@@ -115915,7 +115915,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1105
+      "chars": 1214
     },
     {
       "dept": "基础医学院",
@@ -115928,9 +115928,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/30-male-genital-and-reproductive-function/outputs/skill-30-male-genital-and-reproductive-function.md",
       "title": "男性生殖功能：一套解剖，三层调控",
       "name": "male-genital-and-reproductive-function",
-      "description": "男性生殖功能：一套解剖，三层调控——按「结构与发生：四部分、两种驱动与三段（30.1–30.3） → 隔离与调控：血睾屏障、附属腺与三级回路（30.4–30.6） → 效应与输出：慢效应、勃起射精与窗口（30.7–30.10） → 十章压成一条链」走一遍本章判据",
+      "description": "男性生殖功能：一套解剖，三层调控——按「结构与发生：四部分、两种驱动与三段（30.1–30.3） → 隔离与调控：血睾屏障、附属腺与三级回路（30.4–30.6） → 效应与输出：慢效应、勃起射精与窗口（30.7–30.10） → 三级回路的断点与代偿的代价」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1029
+      "chars": 1134
     },
     {
       "dept": "基础医学院",
@@ -115945,7 +115945,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1159
+      "chars": 1268
     },
     {
       "dept": "基础医学院",
@@ -115958,9 +115958,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/31-alterations-in-male-genital-and-reproductive-function/outputs/skill-31-alterations-in-male-genital-and-reproductive-function.md",
       "title": "男性生殖功能异常：先把表现放回六个类别",
       "name": "alterations-in-male-genital-and-reproductive-function",
-      "description": "男性生殖功能异常：先把表现放回六个类别——按「先归位：六类、激素轴与两种不足（31.1–31.3） → 梗阻与结构：不育三段、位置与前列腺三病（31.4–31.6） → 肿瘤、功能与感染：三条路径与五个维度（31.7–31.10） → 节级落位：讲义 31.1–31.10」走一遍本章判据",
+      "description": "男性生殖功能异常：先把表现放回六个类别——按「先归位：六类、激素轴与两种不足（31.1–31.3） → 梗阻与结构：不育三段、位置与前列腺三病（31.4–31.6） → 肿瘤、功能与感染：三条路径与五个维度（31.7–31.10） → 两种不足的判据：原发与继发」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1095
+      "chars": 1200
     },
     {
       "dept": "基础医学院",
@@ -115975,7 +115975,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1151
+      "chars": 1210
     },
     {
       "dept": "基础医学院",
@@ -115988,9 +115988,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/32-female-genital-and-reproductive-function/outputs/skill-32-female-genital-and-reproductive-function.md",
       "title": "女性生殖功能：一条周期性轴与它的读出器",
       "name": "female-genital-and-reproductive-function",
-      "description": "女性生殖功能：一条周期性轴与它的读出器——按「组成与卵泡：默认路径、只减不增与两次停滞（32.1–32.3） → 轴与读出器：一条流水线、两个方向与内膜（32.4–32.6） → 从管腔到分娩：三段管道、着床、适应与正反馈（32.7–32.11） → 节级落位：讲义 32.1–32.11」走一遍本章判据",
+      "description": "女性生殖功能：一条周期性轴与它的读出器——按「组成与卵泡：默认路径、只减不增与两次停滞（32.1–32.3） → 轴与读出器：一条流水线、两个方向与内膜（32.4–32.6） → 从管腔到分娩：三段管道、着床、适应与正反馈（32.7–32.11） → 只减不增与两次停滞：卵巢储备的判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1074
+      "chars": 1129
     },
     {
       "dept": "基础医学院",
@@ -116005,7 +116005,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1163
+      "chars": 1225
     },
     {
       "dept": "基础医学院",
@@ -116018,9 +116018,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/33-alterations-in-female-genital-and-reproductive-function/outputs/skill-33-alterations-in-female-genital-and-reproductive-function.md",
       "title": "女性生殖功能异常：五层排查、三源激素与一条因果环",
       "name": "alterations-in-female-genital-and-reproductive-function",
-      "description": "女性生殖功能异常：五层排查、三源激素与一条因果环——按「先分类再排查：六类、闭经五层与雄激素三源（33.1–33.3） → 四处病变：内异症、结构、盆底与四类肿瘤（33.4–33.7） → 妊娠与年龄：四个断点、不孕、围绝经与护理（33.8–33.11） → 节级落位：讲义 33.1–33.11」走一遍本章判据",
+      "description": "女性生殖功能异常：五层排查、三源激素与一条因果环——按「先分类再排查：六类、闭经五层与雄激素三源（33.1–33.3） → 四处病变：内异症、结构、盆底与四类肿瘤（33.4–33.7） → 妊娠与年龄：四个断点、不孕、围绝经与护理（33.8–33.11） → 四个断点的排查顺序」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1096
+      "chars": 1154
     },
     {
       "dept": "基础医学院",
@@ -116035,7 +116035,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1181
+      "chars": 1217
     },
     {
       "dept": "基础医学院",
@@ -116048,9 +116048,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/34-sexually-transmitted-infections/outputs/skill-34-sexually-transmitted-infections.md",
       "title": "性传播感染：四层屏障、一条上行链与六类防控",
       "name": "sexually-transmitted-infections",
-      "description": "性传播感染：四层屏障、一条上行链与六类防控——按「词与屏障：四层防线为何会被突破（34.1–34.3） → 上行与长期后果：瘢痕、无症状与再感染（34.4–34.7） → 逃逸、传播与防控：五种策略到六类互补（34.8–34.11） → 节级落位：讲义 34.1–34.11」走一遍本章判据",
+      "description": "性传播感染：四层屏障、一条上行链与六类防控——按「词与屏障：四层防线为何会被突破（34.1–34.3） → 上行与长期后果：瘢痕、无症状与再感染（34.4–34.7） → 逃逸、传播与防控：五种策略到六类互补（34.8–34.11） → 无症状占比为什么改变判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1093
+      "chars": 1125
     },
     {
       "dept": "基础医学院",
@@ -116065,7 +116065,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1201
+      "chars": 1275
     },
     {
       "dept": "基础医学院",
@@ -116078,9 +116078,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/35-gastrointestinal-function/outputs/skill-35-gastrointestinal-function.md",
       "title": "胃肠功能：四类功能、一条调控链与从症状反推环节",
       "name": "gastrointestinal-function",
-      "description": "胃肠功能：四类功能、一条调控链与从症状反推环节——按「一条链上的三层：运动、括约肌与四类功能（35.1–35.3） → 分泌与吸收：三促三抑、酶与溶媒体积、吸收地图（35.4–35.6） → 屏障与整合：四层、脑-肠轴与餐后（35.7–35.9） → 节级落位：讲义 35.1–35.10」走一遍本章判据",
+      "description": "胃肠功能：四类功能、一条调控链与从症状反推环节——按「一条链上的三层：运动、括约肌与四类功能（35.1–35.3） → 分泌与吸收：三促三抑、酶与溶媒体积、吸收地图（35.4–35.6） → 屏障与整合：四层、脑-肠轴与餐后（35.7–35.9） → 三层结构为什么按顺序读」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1105
+      "chars": 1175
     },
     {
       "dept": "基础医学院",
@@ -116095,7 +116095,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1196
+      "chars": 1211
     },
     {
       "dept": "基础医学院",
@@ -116108,9 +116108,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/36-gastrointestinal-disorders/outputs/skill-36-gastrointestinal-disorders.md",
       "title": "胃肠疾病：三类机制、一个深度对应与四种分型",
       "name": "gastrointestinal-disorders",
-      "description": "胃肠疾病：三类机制、一个深度对应与四种分型——按「坐标与深度：三类机制、损伤层次与食管两端（36.1–36.3） → 四处常见病变：溃疡、幽门螺杆菌、IBD 与梗阻（36.4–36.7） → 症状与结局：功能性、吸收、腹泻便秘与出血（36.8–36.12） → 节级落位：讲义 36.1–36.12」走一遍本章判据",
+      "description": "胃肠疾病：三类机制、一个深度对应与四种分型——按「坐标与深度：三类机制、损伤层次与食管两端（36.1–36.3） → 四处常见病变：溃疡、幽门螺杆菌、IBD 与梗阻（36.4–36.7） → 症状与结局：功能性、吸收、腹泻便秘与出血（36.8–36.12） → 损伤层次与症状的对应」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1103
+      "chars": 1114
     },
     {
       "dept": "基础医学院",
@@ -116125,7 +116125,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1291
+      "chars": 1305
     },
     {
       "dept": "基础医学院",
@@ -116138,9 +116138,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas/outputs/skill-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md",
       "title": "胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位",
       "name": "alterations-in-function-of-the-gallbladder-and-exocrine-pancreas",
-      "description": "胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位——按「胆汁与成石：三样溶质、一紧一松与三要素（37.1–37.3） → 从绞痛到脓毒症：黄疸定位与三道保险（37.4–37.7） → 后果与线索：四条后果线、纤维化与安静的定位（37.8–37.11） → 节级落位：讲义 37.1–37.11」走一遍本章判据",
+      "description": "胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位——按「胆汁与成石：三样溶质、一紧一松与三要素（37.1–37.3） → 从绞痛到脓毒症：黄疸定位与三道保险（37.4–37.7） → 后果与线索：四条后果线、纤维化与安静的定位（37.8–37.11） → 三样溶质与一紧一松」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1227
+      "chars": 1237
     },
     {
       "dept": "基础医学院",
@@ -116155,7 +116155,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1162
+      "chars": 1247
     },
     {
       "dept": "基础医学院",
@@ -116168,9 +116168,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/38-liver-diseases/outputs/skill-38-liver-diseases.md",
       "title": "肝脏疾病：四条主线、两条后果线与一个可逆窗口",
       "name": "liver-diseases",
-      "description": "肝脏疾病：四条主线、两条后果线与一个可逆窗口——按「四条主线：结构、合成、解毒与胆汁（38.1–38.4） → 门脉与共同通路：阻力乘流量与可逆窗口（38.5–38.7） → 两条后果线与叠加因素：门脉高压、脑病与脂肪肝（38.8–38.12） → 节级落位：讲义 38.1–38.12」走一遍本章判据",
+      "description": "肝脏疾病：四条主线、两条后果线与一个可逆窗口——按「四条主线：结构、合成、解毒与胆汁（38.1–38.4） → 门脉与共同通路：阻力乘流量与可逆窗口（38.5–38.7） → 两条后果线与叠加因素：门脉高压、脑病与脂肪肝（38.8–38.12） → 四条主线的代偿次序」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1056
+      "chars": 1137
     },
     {
       "dept": "基础医学院",
@@ -116185,7 +116185,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1247
+      "chars": 1269
     },
     {
       "dept": "基础医学院",
@@ -116200,7 +116200,7 @@
       "name": "endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation",
       "description": "内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法——按「两层整合与两类受体：化学主线与一条伏笔（39.1–39.3） → 垂体与轴：门脉、储存式释放与三层反馈（39.4–39.6） → 反馈之外：四个维度、转运清除与反应性（39.7–39.9） → 判读与整合：五种情形、五层评估与三系统（39.10–39.13）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1191
+      "chars": 1209
     },
     {
       "dept": "基础医学院",
@@ -116215,7 +116215,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1198
+      "chars": 1216
     },
     {
       "dept": "基础医学院",
@@ -116228,9 +116228,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/40-disorders-of-endocrine-function/outputs/skill-40-disorders-of-endocrine-function.md",
       "title": "内分泌功能紊乱：四种型态、一张定位表与五种急症",
       "name": "disorders-of-endocrine-function",
-      "description": "内分泌功能紊乱：四种型态、一张定位表与五种急症——按「四种型态：亢进、减退与被读反的抵抗（40.1–40.4） → 一张定位表落在四个腺体：垂体、甲状腺、肾上腺与钙磷（40.5–40.9） → 应激与评估：双向放大与七条原则（40.10–40.11） → 节级落位：讲义 40.1–40.11」走一遍本章判据",
+      "description": "内分泌功能紊乱：四种型态、一张定位表与五种急症——按「四种型态：亢进、减退与被读反的抵抗（40.1–40.4） → 一张定位表落在四个腺体：垂体、甲状腺、肾上腺与钙磷（40.5–40.9） → 应激与评估：双向放大与七条原则（40.10–40.11） → 定位表的三种型态与一处读反」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1108
+      "chars": 1122
     },
     {
       "dept": "基础医学院",
@@ -116245,7 +116245,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1269
+      "chars": 1291
     },
     {
       "dept": "基础医学院",
@@ -116260,7 +116260,7 @@
       "name": "diabetes-mellitus",
       "description": "糖尿病：一个不对称结构、三条环节与两类血管——按「不对称的调控：四促四抑、β 细胞与肠促胰素（41.1–41.4） → 三环节与两种自然史：从分型到两种失代偿（41.5–41.8） → 后果与管理：两类血管、足、低血糖与生命周期（41.9–41.12） → 节级落位：讲义 41.1–41.12」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1167
+      "chars": 1185
     },
     {
       "dept": "基础医学院",
@@ -116275,7 +116275,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1187
+      "chars": 1209
     },
     {
       "dept": "基础医学院",
@@ -116290,7 +116290,7 @@
       "name": "alterations-in-metabolism-and-nutrition",
       "description": "代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链——按「一个会防守的调定点：中枢、肥胖与代谢综合征（42.1–42.4） → 两种代谢模式与再喂养：燃料切换与一个核心（42.5–42.8） → 过剩、评估与干预：一个比值的局限与两个极端（42.9–42.12） → 节级落位：讲义 42.1–42.12」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1101
+      "chars": 1119
     },
     {
       "dept": "基础医学院",
@@ -116305,7 +116305,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1284
+      "chars": 1311
     },
     {
       "dept": "基础医学院",
@@ -116318,9 +116318,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/43-structure-and-function-of-the-nervous-system/outputs/skill-43-structure-and-function-of-the-nervous-system.md",
       "title": "神经系统结构与功能：一张由缺损反推部位的定位图",
       "name": "structure-and-function-of-the-nervous-system",
-      "description": "神经系统结构与功能：一张由缺损反推部位的定位图——按「坐标系与信号：两条轴、四个环节与髓鞘（43.1–43.6） → 物理约束与评估：供给、腔室、屏障与骨架（43.7–43.10） → 把十节压成一张图」走一遍本章判据",
+      "description": "神经系统结构与功能：一张由缺损反推部位的定位图——按「坐标系与信号：两条轴、四个环节与髓鞘（43.1–43.6） → 物理约束与评估：供给、腔室、屏障与骨架（43.7–43.10） → 四条物理约束的顺序 → 定位判据的两条轴」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1207
+      "chars": 1230
     },
     {
       "dept": "基础医学院",
@@ -116335,7 +116335,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1227
+      "chars": 1295
     },
     {
       "dept": "基础医学院",
@@ -116348,9 +116348,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/44-acute-disorders-of-brain-function/outputs/skill-44-acute-disorders-of-brain-function.md",
       "title": "脑功能急性疾病：一条链，四个干预点",
       "name": "acute-disorders-of-brain-function",
-      "description": "脑功能急性疾病：一条链，四个干预点——按「一条链与两个入口：缺血与出血（44.1–44.4） → 压力、感染与落地：三道推力与评估（44.5–44.12） → 把十二节压成一条链」走一遍本章判据",
+      "description": "脑功能急性疾病：一条链，四个干预点——按「一条链与两个入口：缺血与出血（44.1–44.4） → 压力、感染与落地：三道推力与评估（44.5–44.12） → 缺血与出血的共同通路与分界 → 三道推力的先后与代偿的天花板」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1145
+      "chars": 1209
     },
     {
       "dept": "基础医学院",
@@ -116365,7 +116365,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1253
+      "chars": 1331
     },
     {
       "dept": "基础医学院",
@@ -116378,9 +116378,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/45-chronic-disorders-of-neurologic-function/outputs/skill-45-chronic-disorders-of-neurologic-function.md",
       "title": "慢性神经功能障碍：部位与储备，而不是时间与压力",
       "name": "chronic-disorders-of-neurologic-function",
-      "description": "慢性神经功能障碍：部位与储备，而不是时间与压力——按「换掉变量：变性五处与脱髓鞘（45.1–45.7） → 账与分界：癫痫的兴奋抑制账与继发因素（45.8–45.11） → 把十一节压成一张图」走一遍本章判据",
+      "description": "慢性神经功能障碍：部位与储备，而不是时间与压力——按「换掉变量：变性五处与脱髓鞘（45.1–45.7） → 账与分界：癫痫的兴奋抑制账与继发因素（45.8–45.11） → 变性五处的共同骨架 → 癫痫的兴奋抑制账与继发因素」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1172
+      "chars": 1246
     },
     {
       "dept": "基础医学院",
@@ -116395,7 +116395,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1274
+      "chars": 1334
     },
     {
       "dept": "基础医学院",
@@ -116408,9 +116408,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/46-alterations-in-special-sensory-function/outputs/skill-46-alterations-in-special-sensory-function.md",
       "title": "特殊感觉功能异常：缺损的形状就是定位器",
       "name": "alterations-in-special-sensory-function",
-      "description": "特殊感觉功能异常：缺损的形状就是定位器——按「共用的骨架与两种距离觉：视觉与听觉（46.1–46.5） → 平衡、化学觉与补偿：前庭、嗅味、剥夺与沟通（46.6–46.10） → 把十节压成一张图」走一遍本章判据",
+      "description": "特殊感觉功能异常：缺损的形状就是定位器——按「共用的骨架与两种距离觉：视觉与听觉（46.1–46.5） → 平衡、化学觉与补偿：前庭、嗅味、剥夺与沟通（46.6–46.10） → 剥夺与补偿的边界 → 把十节压成一张图」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1196
+      "chars": 1252
     },
     {
       "dept": "基础医学院",
@@ -116425,7 +116425,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1205
+      "chars": 1232
     },
     {
       "dept": "基础医学院",
@@ -116438,9 +116438,9 @@
       "file": "departments/09-jichu/11-bingli-shengli-xue/chapters/47-pain/outputs/skill-47-pain.md",
       "title": "疼痛：四环节、两级敏化与一条从症状到疾病的转弯",
       "name": "pain",
-      "description": "疼痛：四环节、两级敏化与一条从症状到疾病的转弯——按「四环节的前三段：转导、传导与一条背角（47.1–47.3） → 整合与敏化：矩阵、下行闸门与四级改变（47.4–47.6） → 分类、评估与管理：五类、自述与按机制分层（47.7–47.11） → 节级落位：讲义 47.1–47.11」走一遍本章判据",
+      "description": "疼痛：四环节、两级敏化与一条从症状到疾病的转弯——按「四环节的前三段：转导、传导与一条背角（47.1–47.3） → 整合与敏化：矩阵、下行闸门与四级改变（47.4–47.6） → 分类、评估与管理：五类、自述与按机制分层（47.7–47.11） → 按机制分层的顺序」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1088
+      "chars": 1111
     },
     {
       "dept": "基础医学院",
@@ -116455,7 +116455,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1197
+      "chars": 1220
     },
     {
       "dept": "基础医学院",
@@ -116470,7 +116470,7 @@
       "name": "mental-health-disorders",
       "description": "精神心理健康障碍：三层整合、五个维度与一条去污名化的边界——按「三层整合与描述优先：五个维度与分类边界（48.1–48.4） → 从易感到底物：阈值、单胺、兴奋抑制与环路（48.5–48.8） → 慢性应激与调节层：轴、可塑性、炎症与睡眠（48.9–48.12） → 三类常见入口：创伤、物质与身心双向（48.13–48.15）」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1093
+      "chars": 1112
     },
     {
       "dept": "基础医学院",
@@ -116485,7 +116485,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1225
+      "chars": 1247
     },
     {
       "dept": "基础医学院",
@@ -116500,7 +116500,7 @@
       "name": "structure-and-function-of-the-musculoskeletal-system",
       "description": "骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点——按「骨：六项功能、两种骨、四类细胞与重建五相（49.1–49.4） → 强度与关节：一条乘法、分层软骨与免疫前哨（49.5–49.7） → 肌肉与控制：肌节、纤维类型、能量与闭环（49.8–49.12） → 节级落位：讲义 49.1–49.12」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1151
+      "chars": 1169
     },
     {
       "dept": "基础医学院",
@@ -116515,7 +116515,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1205
+      "chars": 1227
     },
     {
       "dept": "基础医学院",
@@ -116530,7 +116530,7 @@
       "name": "alterations-in-musculoskeletal-function-trauma-infection-and-disease",
       "description": "骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链——按「损伤与愈合：两条轴线、局部全身反应与三期（50.1–50.3） → 愈合的模式与偏离：力学环境、三种形态与两个循环（50.4–50.7） → 感染、肿瘤与废用：两种时间尺度到康复（50.8–50.12） → 节级落位：讲义 50.1–50.12」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1149
+      "chars": 1167
     },
     {
       "dept": "基础医学院",
@@ -116545,7 +116545,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1176
+      "chars": 1198
     },
     {
       "dept": "基础医学院",
@@ -116560,7 +116560,7 @@
       "name": "alterations-in-musculoskeletal-function-rheumatic-disorders",
       "description": "风湿性疾病：两种范式、一条损伤链与全身代价——按「第一判断与损伤链：两种范式、耐受、滑膜炎与阶梯（51.1–51.4） → 范围与另一范式：关节外、附着点、骨关节炎与晶体（51.5–51.8） → 狼疮、无结构损伤与评估：一副不侵蚀的关节（51.9–51.12） → 节级落位：讲义 51.1–51.12」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1116
+      "chars": 1134
     },
     {
       "dept": "基础医学院",
@@ -116575,7 +116575,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1206
+      "chars": 1228
     },
     {
       "dept": "基础医学院",
@@ -116590,7 +116590,7 @@
       "name": "alterations-in-the-integumentary-system",
       "description": "皮肤系统异常：五件组件的屏障与四条后果——按「结构与屏障：三层、四层、砖墙灰浆与四维（52.1–52.4） → 屏障失守的四条后果与修复：感染到瘢痕（52.5–52.9） → 四类皮肤病与描述语言：五因素网络到护理评估（52.10–52.14） → 节级落位：讲义 52.1–52.14」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1128
+      "chars": 1146
     },
     {
       "dept": "基础医学院",
@@ -116605,7 +116605,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1281
+      "chars": 1303
     },
     {
       "dept": "基础医学院",
@@ -116620,7 +116620,7 @@
       "name": "burn-injuries",
       "description": "烧伤：局部三道带、四路全身反应与一条把两者接起来的链——按「局部：能量、三层带、深度与面积（53.1–53.4） → 全身四路反应：体液、炎症、代谢与免疫（53.5–53.9） → 休克、创面与预后：复苏原则到两道层（53.10–53.14） → 节级落位：讲义 53.1–53.13」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1170
+      "chars": 1188
     },
     {
       "dept": "基础医学院",
@@ -118105,7 +118105,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1029
+      "chars": 1050
     },
     {
       "dept": "基础医学院",
@@ -118120,7 +118120,7 @@
       "name": "mianyi-xulun",
       "description": "免疫的本质是分清自己与非己的能力——按「从「免除赋税」到「分清敌我」：概念的三次收紧 → 三类功能是一条链，不是三张标签 → 中枢与外周：分工写在细胞迁移动线上 → 固有与适应性：两套识别，一种时序」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 922
+      "chars": 939
     },
     {
       "dept": "基础医学院",
@@ -118135,7 +118135,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1081
+      "chars": 1069
     },
     {
       "dept": "基础医学院",
@@ -118150,7 +118150,7 @@
       "name": "kangyuan",
       "description": "抗原的分量不在分子大小，而在能否被识别的表位——按「两种性能可以分离：免疫原性与抗原性 → 表位是唯一的计量单位 → 异物性是差异程度，不是有或无 → 同一抗原，为何在不同宿主与途径下表现迥异」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 964
+      "chars": 948
     },
     {
       "dept": "基础医学院",
@@ -118165,7 +118165,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1079
+      "chars": 1095
     },
     {
       "dept": "基础医学院",
@@ -118180,7 +118180,7 @@
       "name": "mianyi-fenzi",
       "description": "抗体、补体与细胞因子各司其职，缺一环则识别化为空谈——按「抗体：一个分子，两副面孔 → 五类免疫球蛋白的差别写在重链恒定区 → 补体：三条起跑线，一个终点 → HLA：把细胞内的信息摆到表面」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 963
+      "chars": 975
     },
     {
       "dept": "基础医学院",
@@ -118195,7 +118195,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1040
+      "chars": 1032
     },
     {
       "dept": "基础医学院",
@@ -118210,7 +118210,7 @@
       "name": "mianyi-xibao",
       "description": "免疫细胞的分工，决定了应答在哪一层被改写——按「吞噬细胞：名字的变化记录着微环境的塑造 → NK 细胞：以「缺失自我」为触发 → 树突状细胞：把摄取、迁移、成熟、提呈连成一条路 → 两条提呈途径决定被激活的是谁」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 929
+      "chars": 917
     },
     {
       "dept": "基础医学院",
@@ -118225,7 +118225,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1015
+      "chars": 1064
     },
     {
       "dept": "基础医学院",
@@ -118240,7 +118240,7 @@
       "name": "mianyi-yingda",
       "description": "免疫应答是按时间表编排的四段接力——按「固有免疫的时相：即刻、早期、持续 → T 细胞应答：识别被约束在「自己的分子」上 → B 细胞应答：两条路，两种记忆 → 记忆：不是更快，而是少走一段路」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 909
+      "chars": 954
     },
     {
       "dept": "基础医学院",
@@ -118255,7 +118255,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1022
+      "chars": 1056
     },
     {
       "dept": "基础医学院",
@@ -118270,7 +118270,7 @@
       "name": "chaomin-fanying",
       "description": "同一套应答机制，指向错处即为损伤——按「致敏、激发、效应：三段式的时间骨架 → I 型：受体交联是一切的前提 → II 型与 III 型：靶在细胞表面，还是在血管壁上 → IV 型：T 细胞亲自到场」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 918
+      "chars": 948
     },
     {
       "dept": "基础医学院",
@@ -118285,7 +118285,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 999
+      "chars": 1079
     },
     {
       "dept": "基础医学院",
@@ -118300,7 +118300,7 @@
       "name": "mianyi-yingyong",
       "description": "免疫学的用处，全在把不可见的识别变成可读的信号——按「抗原抗体反应：可逆、特异、两段 → 检测的三种问法：有多少、是什么、能做什么 → 人工免疫：四个格子的速度与期限 → 疫苗与实施：抗原以什么形态进入」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 888
+      "chars": 964
     },
     {
       "dept": "基础医学院",
@@ -118315,7 +118315,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1009
+      "chars": 997
     },
     {
       "dept": "基础医学院",
@@ -118330,7 +118330,7 @@
       "name": "bingyuan-xulun",
       "description": "病原生物学的核心，是共生关系被打破的那一刻——按「三类病原生物：按细胞结构的完备程度分 → 感染不等于疾病：五种走向 → 寄生与共生：四种宿主，两种生活史 → 微生态系与菌群失调：三道门」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 899
+      "chars": 883
     },
     {
       "dept": "基础医学院",
@@ -118345,7 +118345,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 957
+      "chars": 985
     },
     {
       "dept": "基础医学院",
@@ -118360,7 +118360,7 @@
       "name": "xijun-zonglun",
       "description": "细菌的致病力写在结构上，也写在生长条件里——按「形态与结构：基本结构共有，特殊结构分管 → 革兰染色：一个反应读两层信息 → 生长繁殖与代谢：鉴定靠差异，不靠能力 → 变异：突变是随机的，保留是有方向的」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 847
+      "chars": 871
     },
     {
       "dept": "基础医学院",
@@ -118375,7 +118375,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 979
+      "chars": 1033
     },
     {
       "dept": "基础医学院",
@@ -118390,7 +118390,7 @@
       "name": "changjian-xijun",
       "description": "常见病原菌的辨识，靠毒力因子与染色反应两条线索——按「革兰阳性球菌：一条产酶，一条产毒 → 肠道杆菌与弧菌：附着、产毒、侵袭三步 → 厌氧芽胞梭菌与无芽胞厌氧菌：一个怕氧，一个靠条件 → 结核分枝杆菌：把「抗酸」读成「抗吞噬」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 867
+      "chars": 917
     },
     {
       "dept": "基础医学院",
@@ -118405,7 +118405,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 950
+      "chars": 1005
     },
     {
       "dept": "基础医学院",
@@ -118420,7 +118420,7 @@
       "name": "bingdu-zonglun",
       "description": "病毒没有独立代谢，故其致病全凭借宿主之手——按「结构与分类：三层，两种分法 → 增殖：六步，每一步借一次宿主 → 遗传与变异：漂移是渐变，转换是突变 → 致病机制：细胞损伤与免疫病理两条线」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 840
+      "chars": 891
     },
     {
       "dept": "基础医学院",
@@ -118435,7 +118435,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 973
+      "chars": 1038
     },
     {
       "dept": "基础医学院",
@@ -118450,7 +118450,7 @@
       "name": "changjian-bingdu",
       "description": "常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记——按「呼吸道病毒：抗原漂移的代价 → 肠道病毒与胃肠炎病毒：稳定性决定途径 → 肝炎病毒：五条不同的路，一个共同的靶 → 疱疹病毒与反转录病毒：潜伏与整合」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 859
+      "chars": 920
     },
     {
       "dept": "基础医学院",
@@ -118465,7 +118465,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 934
+      "chars": 986
     },
     {
       "dept": "基础医学院",
@@ -118480,7 +118480,7 @@
       "name": "zhenjunxue",
       "description": "真菌致病多不靠毒素，而靠机会与慢性迁延——按「形态与结构：两种体态，一套壁 → 培养与鉴定：慢是本质属性 → 双相真菌与深部感染：温度这一开关的临床含义 → 感染与免疫：机会性为主，免疫决定结局」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 821
+      "chars": 869
     },
     {
       "dept": "基础医学院",
@@ -118495,7 +118495,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 957
+      "chars": 976
     },
     {
       "dept": "基础医学院",
@@ -118510,7 +118510,7 @@
       "name": "jishengchong-gaishu",
       "description": "寄生虫病的要害，是生活史里那一段离开人体的路程——按「三类形态：蠕虫、原虫、节肢动物 → 生活史：直接与间接，两种「离开」 → 宿主与寄生关系：四种角色 → 损害与免疫：机械、化学、夺取营养」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 849
+      "chars": 864
     },
     {
       "dept": "基础医学院",
@@ -118525,7 +118525,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 941
+      "chars": 932
     },
     {
       "dept": "基础医学院",
@@ -118540,7 +118540,7 @@
       "name": "changjian-jishengchong",
       "description": "常见寄生虫的辨识，落在虫卵形态与宿主转换上——按「线虫：虫卵是诊断的主角 → 吸虫：两个中间宿主的接力 → 绦虫：头节与孕节，两种鉴定依据 → 原虫：疟原虫的两次宿主转换」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 838
+      "chars": 825
     },
     {
       "dept": "基础医学院",
@@ -118555,7 +118555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1054
+      "chars": 1152
     },
     {
       "dept": "基础医学院",
@@ -118570,7 +118570,7 @@
       "name": "gaishu-jibing-gainian",
       "description": "疾病不是一张名录，而是一组可以追问的关系——按「健康与疾病：两类状态，一套观察维度 → 病因、条件、诱因：三格分开，讨论才有层次 → 三条一般规律：把过程读成链，而不是点 → 转归两类：恢复不是原样复现」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 958
+      "chars": 1052
     },
     {
       "dept": "基础医学院",
@@ -118585,7 +118585,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1011
+      "chars": 1057
     },
     {
       "dept": "基础医学院",
@@ -118600,7 +118600,7 @@
       "name": "sunshang-yu-shiying",
       "description": "损伤与适应是同一件事的两头，判据在「还能不能回去」——按「可逆与不可逆：分界线画在「改变能不能回去」 → 适应四型：先改自己，再谈受损 → 两条死亡路径：靠三件事把坏死与凋亡分开 → 修复：再生能力分三档，肉芽长成瘢痕」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 908
+      "chars": 950
     },
     {
       "dept": "基础医学院",
@@ -118615,7 +118615,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1000
+      "chars": 1021
     },
     {
       "dept": "基础医学院",
@@ -118630,7 +118630,7 @@
       "name": "yanzheng-yu-xiufu",
       "description": "炎症不是一种病，是三样变化的配比——按「三样变化同时在场，比例才是判据 → 三条划分轴：病程、病变、部位 → 修复的三环节：清除、增生、重塑 → 全身账：局部配比决定全身反应的类别」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 904
+      "chars": 921
     },
     {
       "dept": "基础医学院",
@@ -118645,7 +118645,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1134
+      "chars": 1152
     },
     {
       "dept": "基础医学院",
@@ -118660,7 +118660,7 @@
       "name": "xunhuan-zhangai",
       "description": "循环障碍不是六种病，是血在管里走错了地方——按「充血与出血：一字之差，方向相反 → 血栓形成：三个条件，缺一不成 → 栓塞与梗死：栓子走的是路，梗死看的是三件事 → 水肿：四个环节，任何一环都能开口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1032
+      "chars": 1046
     },
     {
       "dept": "基础医学院",
@@ -118675,7 +118675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1007
+      "chars": 1005
     },
     {
       "dept": "基础医学院",
@@ -118690,7 +118690,7 @@
       "name": "shuidianjie-suojian-wenluan",
       "description": "水、电解质与酸碱是三笔账，混着算就全错——按「三个维度不能折叠：容量、渗透、钠水平 → 脱水三型：丢的不只是水，是水与钠的比例 → 钾：四个端，三条调节速度 → 酸碱：先定原发环节，再看代偿方向」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 918
+      "chars": 912
     },
     {
       "dept": "基础医学院",
@@ -118705,7 +118705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1026
+      "chars": 1031
     },
     {
       "dept": "基础医学院",
@@ -118720,7 +118720,7 @@
       "name": "queyang-yu-fare",
       "description": "缺氧看断在哪一环，发热看调定点挪到哪——按「四种缺氧：一条链上的四个断点 → 缺氧的影响：代偿与损伤用同一套反应 → 发热不是体温升高，是调定点先挪了 → 三期的判据：调定点与体温谁高」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 926
+      "chars": 927
     },
     {
       "dept": "基础医学院",
@@ -118735,7 +118735,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1123
+      "chars": 1150
     },
     {
       "dept": "基础医学院",
@@ -118750,7 +118750,7 @@
       "name": "xiuke-yu-yingji",
       "description": "休克的分期不取决于血压读数，而取决于代偿还剩多少余地——按「休克的共同点只有一句：有效灌注不够用 → 三期不是三个台阶，而是同一条链上的三个位置 → 应激的两条通路：快的那条与慢的那条 → 从功能偏离到功能紊乱，中间隔着一条正反馈」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1015
+      "chars": 1038
     },
     {
       "dept": "基础医学院",
@@ -118765,7 +118765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1153
+      "chars": 1114
     },
     {
       "dept": "基础医学院",
@@ -118780,7 +118780,7 @@
       "name": "zhongliu",
       "description": "良性与恶性的分界写在界面上，不写在体积上——按「肿瘤是一个调控问题，不是一个肿块问题 → 实质与间质：两本必须分开记的账 → 生长方式与扩散路径是两件事 → 良恶之分：六条对照，全部是「多、常、较」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1044
+      "chars": 1001
     },
     {
       "dept": "基础医学院",
@@ -118795,7 +118795,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1042
+      "chars": 1038
     },
     {
       "dept": "基础医学院",
@@ -118810,7 +118810,7 @@
       "name": "xinxueguan-jibing",
       "description": "血管壁的改变以十年计，血压只是它最后被看见的那一面——按「三层管壁、三种成分：内皮是界面，不是衬里 → 病变进程五个环节：一条可以交错出现的链 → 血压的五个调节环节：那个「高」字落在哪里 → 心功能不全：代偿本身就是要付账的那一项」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 937
+      "chars": 929
     },
     {
       "dept": "基础医学院",
@@ -118825,7 +118825,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1098
+      "chars": 1176
     },
     {
       "dept": "基础医学院",
@@ -118840,7 +118840,7 @@
       "name": "huxi-xitong-jibing",
       "description": "气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界——按「感染：部位、病原、病程，三条线索不许合并 → 肺气肿：先看结构，再看它欠下的功能账 → 气流受限的三条来源：阻力、动力、塌陷 → 通气与换气：两套结构，别用一套问题去问」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 987
+      "chars": 1061
     },
     {
       "dept": "基础医学院",
@@ -118855,7 +118855,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1141
+      "chars": 1154
     },
     {
       "dept": "基础医学院",
@@ -118870,7 +118870,7 @@
       "name": "xiaohua-miniao-jibing",
       "description": "同一处病变有两本账：结构写一层，功能写一层，对不上才是常态——按「黏膜缺损分两个层次，这一个层次差决定修复方式 → 溃疡：四个维度定类别，四层结构定描述 → 肝：结构一本账，功能一本账 → 肾：四个组成部分，三个功能，两条修复路径」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1035
+      "chars": 1044
     },
     {
       "dept": "基础医学院",
@@ -118885,7 +118885,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1073
+      "chars": 1089
     },
     {
       "dept": "基础医学院",
@@ -118900,7 +118900,7 @@
       "name": "mianyi-bingyuan-jibing",
       "description": "免疫应答的四个环节，比任何一型超敏反应的名字都更该记住——按「两条防线：一条快而宽，一条慢而准 → 四个环节：识别、活化、效应、调节 → 超敏反应：按机制分类，不按编号排序 → 缺陷、自身免疫、病原与传播链：四件容易混的事」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 970
+      "chars": 982
     },
     {
       "dept": "基础医学院",
@@ -118915,7 +118915,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1046
+      "chars": 1055
     },
     {
       "dept": "基础医学院",
@@ -118930,7 +118930,7 @@
       "name": "yaowu-zuoyong-jichu",
       "description": "药物作用不是一份用药清单，而是一条可追问的体内过程链——按「四组对照轴：类别是提问角度，不是四个抽屉 → 四个环节与三组因素：药在体内走的那条路 → 核对、观察、记录、报告：四个动作各自的判据 → 四个常见误读与改写法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 941
+      "chars": 946
     },
     {
       "dept": "基础医学院",
@@ -118945,7 +118945,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1074
+      "chars": 1123
     },
     {
       "dept": "基础医学院",
@@ -118960,7 +118960,7 @@
       "name": "kangganran-kangyan",
       "description": "抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」——按「抗感染先问三件事：针对什么、凭什么用、何时评估 → 抗炎不是抗感染，免疫调节不是「增强免疫力」 → 用药监护：三个时点、一条报告线、一件不能替人做的事 → 耐药：一个群体现象，不能写成对某个人的判断」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 962
+      "chars": 1007
     },
     {
       "dept": "基础医学院",
@@ -118975,7 +118975,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1070
+      "chars": 1072
     },
     {
       "dept": "基础医学院",
@@ -118990,7 +118990,7 @@
       "name": "zhongliu-manxingbing-zhiliao",
       "description": "肿瘤与慢性病的治疗叙述，先从「不说有效」开始——按「局部与全身：两种类别，两套代价 → 治疗反应不等于疗效 → 支持治疗不是「没别的办法了」 → 四条叙述禁令与替换句」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 978
+      "chars": 976
     },
     {
       "dept": "基础医学院",
@@ -119005,7 +119005,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1070
+      "chars": 1013
     },
     {
       "dept": "基础医学院",
@@ -119020,7 +119020,7 @@
       "name": "jibing-fangzhi-kangfu",
       "description": "预防的成败不在口号，而在「谁、在什么时点、做什么」——按「三级预防不是三个名词，是三个时点 → 早期发现的三条途径与一条硬约束 → 康复：目标不是「恢复如初」 → 转介与随访：闭环的三个要素」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 968
+      "chars": 907
     },
     {
       "dept": "基础医学院",
@@ -119035,7 +119035,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1000
+      "chars": 1076
     },
     {
       "dept": "基础医学院",
@@ -119050,7 +119050,7 @@
       "name": "lunli-yu-goutong",
       "description": "伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线——按「告知：四类内容、三种方式、一条前置 → 隐私：去标识化与脱敏不是一回事 → 不污名化：三条可操作的改写规则 → 不良事件报告：对事不对人」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 890
+      "chars": 962
     },
     {
       "dept": "基础医学院",
@@ -119065,7 +119065,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 968
+      "chars": 1040
     },
     {
       "dept": "基础医学院",
@@ -119080,7 +119080,7 @@
       "name": "pingtai-lianjie",
       "description": "平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 857
+      "chars": 925
     },
     {
       "dept": "基础医学院",
@@ -119335,7 +119335,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1052
+      "chars": 1088
     },
     {
       "dept": "基础医学院",
@@ -119350,7 +119350,7 @@
       "name": "manxingbing-shanghai",
       "description": "慢病防的是几十年的暴露，伤害防的是那一秒的能量——按「六个特点，决定了它不能用治急病的方式防 → 危险因素分四类，可改变的那类才是抓手 → 三级预防：一级最省，三级最贵 → 伤害不是意外：能量、宿主与哈登矩阵」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 949
+      "chars": 985
     },
     {
       "dept": "基础医学院",

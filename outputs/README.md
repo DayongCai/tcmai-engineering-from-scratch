@@ -18853,8 +18853,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 · 提示词 | — | 1179 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
 | skill | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走——按「两条环路与一套管道 → 心：位置、四腔与四组瓣膜 → 动脉：主干、分支规律与全身分布 → 静脉与淋巴：回流方向决定描述顺序」走一遍本章判据 | 1062 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
-| prompt | 管壁三层的厚薄比例，就是一段血管的功能简历 · 提示词 | — | 917 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
-| skill | 管壁三层的厚薄比例，就是一段血管的功能简历 | 管壁三层的厚薄比例，就是一段血管的功能简历——按「心壁三层与一道纤维隔 → 传导系统：三种细胞，一条时间线 → 动脉看中膜，静脉看外膜 → 毛细血管与微循环：交换发生在最薄的地方」走一遍本章判据 | 820 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
+| prompt | 管壁三层的厚薄比例，就是一段血管的功能简历 · 提示词 | — | 992 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
+| skill | 管壁三层的厚薄比例，就是一段血管的功能简历 | 管壁三层的厚薄比例，就是一段血管的功能简历——按「心壁三层与一道纤维隔 → 传导系统：三种细胞，一条时间线 → 动脉看中膜，静脉看外膜 → 毛细血管与微循环：交换发生在最薄的地方」走一遍本章判据 | 891 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
 
 #### 第 8 章 · 内分泌腺的形态差异，最后都落在「产物怎么进血」这一件事上
 
@@ -18895,8 +18895,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 组织学的功夫在「位置」上，不在名词上 · 提示词 | — | 929 | [`prompt-zuzhixue-xulun.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/01-zuzhixue-xulun/outputs/prompt-zuzhixue-xulun.md) |
-| skill | 组织学的功夫在「位置」上，不在名词上 | 组织学的功夫在「位置」上，不在名词上——按「层次是一条可以回退的检查链 → 四类基本组织是判读语法，不是四份要背的清单 → 从取材到封片：每一步都在改写你看到的东西 → 显示与重建：把「看到了什么」变成「能论证什么」」走一遍本章判据 | 835 | [`skill-zuzhixue-xulun.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/01-zuzhixue-xulun/outputs/skill-zuzhixue-xulun.md) |
+| prompt | 组织学的功夫在「位置」上，不在名词上 · 提示词 | — | 950 | [`prompt-zuzhixue-xulun.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/01-zuzhixue-xulun/outputs/prompt-zuzhixue-xulun.md) |
+| skill | 组织学的功夫在「位置」上，不在名词上 | 组织学的功夫在「位置」上，不在名词上——按「层次是一条可以回退的检查链 → 四类基本组织是判读语法，不是四份要背的清单 → 从取材到封片：每一步都在改写你看到的东西 → 显示与重建：把「看到了什么」变成「能论证什么」」走一遍本章判据 | 852 | [`skill-zuzhixue-xulun.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/01-zuzhixue-xulun/outputs/skill-zuzhixue-xulun.md) |
 
 #### 第 2 章 · 上皮的极性一看出，功能就已经说出一半
 
@@ -18904,8 +18904,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 上皮的极性一看出，功能就已经说出一半 · 提示词 | — | 841 | [`prompt-shangpi-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/02-shangpi-zuzhi/outputs/prompt-shangpi-zuzhi.md) |
-| skill | 上皮的极性一看出，功能就已经说出一半 | 上皮的极性一看出，功能就已经说出一半——按「把极性当作第一判据 → 层数是切面的假象，基底面才是判据 → 三个面的特化：同一张膜，三种任务 → 腺：把分泌从覆盖里分出来」走一遍本章判据 | 746 | [`skill-shangpi-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/02-shangpi-zuzhi/outputs/skill-shangpi-zuzhi.md) |
+| prompt | 上皮的极性一看出，功能就已经说出一半 · 提示词 | — | 862 | [`prompt-shangpi-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/02-shangpi-zuzhi/outputs/prompt-shangpi-zuzhi.md) |
+| skill | 上皮的极性一看出，功能就已经说出一半 | 上皮的极性一看出，功能就已经说出一半——按「把极性当作第一判据 → 层数是切面的假象，基底面才是判据 → 三个面的特化：同一张膜，三种任务 → 腺：把分泌从覆盖里分出来」走一遍本章判据 | 763 | [`skill-shangpi-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/02-shangpi-zuzhi/outputs/skill-shangpi-zuzhi.md) |
 
 #### 第 3 章 · 结缔组织不是填充物，而是把全身连成一个力学系统的介质
 
@@ -18913,8 +18913,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 结缔组织不是填充物，而是把全身连成一个力学系统的介质 · 提示词 | — | 850 | [`prompt-jiedi-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/03-jiedi-zuzhi/outputs/prompt-jiedi-zuzhi.md) |
-| skill | 结缔组织不是填充物，而是把全身连成一个力学系统的介质 | 结缔组织不是填充物，而是把全身连成一个力学系统的介质——按「细胞少、基质多：一句话定下的判读方式 → 纤维的三种走行，决定了三种力学 → 软骨与骨：同一套基质，两种加固策略 → 血液也是结缔组织：因为基质变成了液态」走一遍本章判据 | 745 | [`skill-jiedi-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/03-jiedi-zuzhi/outputs/skill-jiedi-zuzhi.md) |
+| prompt | 结缔组织不是填充物，而是把全身连成一个力学系统的介质 · 提示词 | — | 874 | [`prompt-jiedi-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/03-jiedi-zuzhi/outputs/prompt-jiedi-zuzhi.md) |
+| skill | 结缔组织不是填充物，而是把全身连成一个力学系统的介质 | 结缔组织不是填充物，而是把全身连成一个力学系统的介质——按「细胞少、基质多：一句话定下的判读方式 → 纤维的三种走行，决定了三种力学 → 软骨与骨：同一套基质，两种加固策略 → 血液也是结缔组织：因为基质变成了液态」走一遍本章判据 | 765 | [`skill-jiedi-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/03-jiedi-zuzhi/outputs/skill-jiedi-zuzhi.md) |
 
 #### 第 4 章 · 三型肌组织是同一台滑行机制的三次不同装配
 
@@ -18922,8 +18922,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 三型肌组织是同一台滑行机制的三次不同装配 · 提示词 | — | 788 | [`prompt-ji-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/04-ji-zuzhi/outputs/prompt-ji-zuzhi.md) |
-| skill | 三型肌组织是同一台滑行机制的三次不同装配 | 三型肌组织是同一台滑行机制的三次不同装配——按「三型之分，先看核在哪、横纹有没有 → 肌节：把收缩拆成可核的位置关系 → 管状系统：三联体与二联体的差别不只是名字 → 平滑肌：没有肌节，照样能滑」走一遍本章判据 | 686 | [`skill-ji-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/04-ji-zuzhi/outputs/skill-ji-zuzhi.md) |
+| prompt | 三型肌组织是同一台滑行机制的三次不同装配 · 提示词 | — | 809 | [`prompt-ji-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/04-ji-zuzhi/outputs/prompt-ji-zuzhi.md) |
+| skill | 三型肌组织是同一台滑行机制的三次不同装配 | 三型肌组织是同一台滑行机制的三次不同装配——按「三型之分，先看核在哪、横纹有没有 → 肌节：把收缩拆成可核的位置关系 → 管状系统：三联体与二联体的差别不只是名字 → 平滑肌：没有肌节，照样能滑」走一遍本章判据 | 703 | [`skill-ji-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/04-ji-zuzhi/outputs/skill-ji-zuzhi.md) |
 
 #### 第 5 章 · 神经元的形态差异，是它在回路里位置不同的证据
 
@@ -18931,8 +18931,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 神经元的形态差异，是它在回路里位置不同的证据 · 提示词 | — | 969 | [`prompt-shenjing-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/05-shenjing-zuzhi/outputs/prompt-shenjing-zuzhi.md) |
-| skill | 神经元的形态差异，是它在回路里位置不同的证据 | 神经元的形态差异，是它在回路里位置不同的证据——按「一条铁律：尼氏体到轴丘为止 → 突触：间隙在哪一侧，就决定了它是什么 → 胶质细胞：不参与「树突／轴突」这套语法 → 神经纤维与末梢：包绕方式决定名称」走一遍本章判据 | 871 | [`skill-shenjing-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/05-shenjing-zuzhi/outputs/skill-shenjing-zuzhi.md) |
+| prompt | 神经元的形态差异，是它在回路里位置不同的证据 · 提示词 | — | 990 | [`prompt-shenjing-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/05-shenjing-zuzhi/outputs/prompt-shenjing-zuzhi.md) |
+| skill | 神经元的形态差异，是它在回路里位置不同的证据 | 神经元的形态差异，是它在回路里位置不同的证据——按「一条铁律：尼氏体到轴丘为止 → 突触：间隙在哪一侧，就决定了它是什么 → 胶质细胞：不参与「树突／轴突」这套语法 → 神经纤维与末梢：包绕方式决定名称」走一遍本章判据 | 888 | [`skill-shenjing-zuzhi.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/05-shenjing-zuzhi/outputs/skill-shenjing-zuzhi.md) |
 
 #### 第 6 章 · 中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束
 
@@ -18940,8 +18940,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束 · 提示词 | — | 877 | [`prompt-shenjing-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/06-shenjing-xitong/outputs/prompt-shenjing-xitong.md) |
-| skill | 中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束 | 中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束——按「灰与白：染色决定分界 → 六层皮质：一条从表面到深部的读片路线 → 小脑、脊髓与神经节：三种更简单的解法 → 被膜、脉络丛、屏障与发生」走一遍本章判据 | 777 | [`skill-shenjing-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/06-shenjing-xitong/outputs/skill-shenjing-xitong.md) |
+| prompt | 中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束 · 提示词 | — | 914 | [`prompt-shenjing-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/06-shenjing-xitong/outputs/prompt-shenjing-xitong.md) |
+| skill | 中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束 | 中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束——按「灰与白：染色决定分界 → 六层皮质：一条从表面到深部的读片路线 → 小脑、脊髓与神经节：三种更简单的解法 → 被膜、脉络丛、屏障与发生」走一遍本章判据 | 810 | [`skill-shenjing-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/06-shenjing-xitong/outputs/skill-shenjing-xitong.md) |
 
 #### 第 7 章 · 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走
 
@@ -18951,8 +18951,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 · 提示词 | — | 1179 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
 | skill | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走 | 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走——按「两条环路与一套管道 → 心：位置、四腔与四组瓣膜 → 动脉：主干、分支规律与全身分布 → 静脉与淋巴：回流方向决定描述顺序」走一遍本章判据 | 1062 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
-| prompt | 管壁三层的厚薄比例，就是一段血管的功能简历 · 提示词 | — | 917 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
-| skill | 管壁三层的厚薄比例，就是一段血管的功能简历 | 管壁三层的厚薄比例，就是一段血管的功能简历——按「心壁三层与一道纤维隔 → 传导系统：三种细胞，一条时间线 → 动脉看中膜，静脉看外膜 → 毛细血管与微循环：交换发生在最薄的地方」走一遍本章判据 | 820 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
+| prompt | 管壁三层的厚薄比例，就是一段血管的功能简历 · 提示词 | — | 992 | [`prompt-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/prompt-xunhuan-xitong.md) |
+| skill | 管壁三层的厚薄比例，就是一段血管的功能简历 | 管壁三层的厚薄比例，就是一段血管的功能简历——按「心壁三层与一道纤维隔 → 传导系统：三种细胞，一条时间线 → 动脉看中膜，静脉看外膜 → 毛细血管与微循环：交换发生在最薄的地方」走一遍本章判据 | 891 | [`skill-xunhuan-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/outputs/skill-xunhuan-xitong.md) |
 
 #### 第 8 章 · 免疫系统的判读靠分区：同一个细胞，位置不同任务就不同
 
@@ -18960,8 +18960,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 免疫系统的判读靠分区：同一个细胞，位置不同任务就不同 · 提示词 | — | 856 | [`prompt-mianyi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/08-mianyi-xitong/outputs/prompt-mianyi-xitong.md) |
-| skill | 免疫系统的判读靠分区：同一个细胞，位置不同任务就不同 | 免疫系统的判读靠分区：同一个细胞，位置不同任务就不同——按「细胞认不全，就先认分区 → 两种组织形态：弥散与小结 → 三个器官，三套分区逻辑 → 中枢与周围：一道「有没有上皮性网状支架」的分界」走一遍本章判据 | 753 | [`skill-mianyi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/08-mianyi-xitong/outputs/skill-mianyi-xitong.md) |
+| prompt | 免疫系统的判读靠分区：同一个细胞，位置不同任务就不同 · 提示词 | — | 900 | [`prompt-mianyi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/08-mianyi-xitong/outputs/prompt-mianyi-xitong.md) |
+| skill | 免疫系统的判读靠分区：同一个细胞，位置不同任务就不同 | 免疫系统的判读靠分区：同一个细胞，位置不同任务就不同——按「细胞认不全，就先认分区 → 两种组织形态：弥散与小结 → 三个器官，三套分区逻辑 → 中枢与周围：一道「有没有上皮性网状支架」的分界」走一遍本章判据 | 793 | [`skill-mianyi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/08-mianyi-xitong/outputs/skill-mianyi-xitong.md) |
 
 #### 第 9 章 · 消化管是同一套四层结构被逐段改装的结果
 
@@ -18969,8 +18969,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 消化管是同一套四层结构被逐段改装的结果 · 提示词 | — | 914 | [`prompt-xiaohua-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/09-xiaohua-xitong/outputs/prompt-xiaohua-xitong.md) |
-| skill | 消化管是同一套四层结构被逐段改装的结果 | 消化管是同一套四层结构被逐段改装的结果——按「四层是骨架，差异全在黏膜 → 从食管到直肠：一条上皮与皱褶的路线 → 三个大腺：腺泡、胰岛、肝小叶 → 分散的内分泌与免疫：不聚成器官的两套系统」走一遍本章判据 | 819 | [`skill-xiaohua-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/09-xiaohua-xitong/outputs/skill-xiaohua-xitong.md) |
+| prompt | 消化管是同一套四层结构被逐段改装的结果 · 提示词 | — | 817 | [`prompt-xiaohua-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/09-xiaohua-xitong/outputs/prompt-xiaohua-xitong.md) |
+| skill | 消化管是同一套四层结构被逐段改装的结果 | 消化管是同一套四层结构被逐段改装的结果——按「四层是骨架，差异全在黏膜 → 从食管到直肠：一条上皮与皱褶的路线 → 三个大腺：腺泡、胰岛、肝小叶 → 分散的内分泌与免疫：不聚成器官的两套系统」走一遍本章判据 | 718 | [`skill-xiaohua-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/09-xiaohua-xitong/outputs/skill-xiaohua-xitong.md) |
 
 #### 第 10 章 · 呼吸道是一条逐级减配、逐级变薄的管道
 
@@ -18978,8 +18978,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 呼吸道是一条逐级减配、逐级变薄的管道 · 提示词 | — | 849 | [`prompt-huxi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/10-huxi-xitong/outputs/prompt-huxi-xitong.md) |
-| skill | 呼吸道是一条逐级减配、逐级变薄的管道 | 呼吸道是一条逐级减配、逐级变薄的管道——按「鼻腔三段：一处上皮一种任务 → 气管到终末细支气管：三样东西在逐级消失 → 肺与呼吸部：管壁退到只剩「开口之间的隆起」 → 气血屏障之外：肺的三项非呼吸功能」走一遍本章判据 | 751 | [`skill-huxi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/10-huxi-xitong/outputs/skill-huxi-xitong.md) |
+| prompt | 呼吸道是一条逐级减配、逐级变薄的管道 · 提示词 | — | 860 | [`prompt-huxi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/10-huxi-xitong/outputs/prompt-huxi-xitong.md) |
+| skill | 呼吸道是一条逐级减配、逐级变薄的管道 | 呼吸道是一条逐级减配、逐级变薄的管道——按「鼻腔三段：一处上皮一种任务 → 气管到终末细支气管：三样东西在逐级消失 → 肺与呼吸部：管壁退到只剩「开口之间的隆起」 → 气血屏障之外：肺的三项非呼吸功能」走一遍本章判据 | 758 | [`skill-huxi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/10-huxi-xitong/outputs/skill-huxi-xitong.md) |
 
 #### 第 11 章 · 肾的两套毛细血管网，让同一份血在一个器官里过两遍
 
@@ -18987,8 +18987,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肾的两套毛细血管网，让同一份血在一个器官里过两遍 · 提示词 | — | 1049 | [`prompt-miniao-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/11-miniao-xitong/outputs/prompt-miniao-xitong.md) |
-| skill | 肾的两套毛细血管网，让同一份血在一个器官里过两遍 | 肾的两套毛细血管网，让同一份血在一个器官里过两遍——按「两套毛细血管网：一份血过两遍 → 皮质与髓质：一条连续的分布梯度 → 肾小体：三层筛子，一个进出方向 → 球旁复合体与集合管：滤过之外的两套调节」走一遍本章判据 | 938 | [`skill-miniao-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/11-miniao-xitong/outputs/skill-miniao-xitong.md) |
+| prompt | 肾的两套毛细血管网，让同一份血在一个器官里过两遍 · 提示词 | — | 1071 | [`prompt-miniao-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/11-miniao-xitong/outputs/prompt-miniao-xitong.md) |
+| skill | 肾的两套毛细血管网，让同一份血在一个器官里过两遍 | 肾的两套毛细血管网，让同一份血在一个器官里过两遍——按「两套毛细血管网：一份血过两遍 → 皮质与髓质：一条连续的分布梯度 → 肾小体：三层筛子，一个进出方向 → 球旁复合体与集合管：滤过之外的两套调节」走一遍本章判据 | 956 | [`skill-miniao-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/11-miniao-xitong/outputs/skill-miniao-xitong.md) |
 
 #### 第 12 章 · 皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货
 
@@ -18996,8 +18996,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货 · 提示词 | — | 1116 | [`prompt-pifu.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/12-pifu/outputs/prompt-pifu.md) |
-| skill | 皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货 | 皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货——按「五层不是五个抽屉，是同一群细胞的四级刻度 → 表皮里住着四种细胞，只有一种在砌墙 → 角化是一笔收支账，不是一个终点 → 真皮给力学，皮下给缓冲，血管与神经给通路」走一遍本章判据 | 990 | [`skill-pifu.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/12-pifu/outputs/skill-pifu.md) |
+| prompt | 皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货 · 提示词 | — | 1138 | [`prompt-pifu.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/12-pifu/outputs/prompt-pifu.md) |
+| skill | 皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货 | 皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货——按「五层不是五个抽屉，是同一群细胞的四级刻度 → 表皮里住着四种细胞，只有一种在砌墙 → 角化是一笔收支账，不是一个终点 → 真皮给力学，皮下给缓冲，血管与神经给通路」走一遍本章判据 | 1008 | [`skill-pifu.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/12-pifu/outputs/skill-pifu.md) |
 
 #### 第 13 章 · 眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质
 
@@ -19005,8 +19005,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质 · 提示词 | — | 1146 | [`prompt-yan-he-er.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/13-yan-he-er/outputs/prompt-yan-he-er.md) |
-| skill | 眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质 | 眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质——按「三层眼壁各管一件事：力学、营养、信号 → 视网膜是一张画在分层上的电路图 → 内容物是屈光装置的三段接力 → 耳的三段：收集、传导、换能」走一遍本章判据 | 1027 | [`skill-yan-he-er.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/13-yan-he-er/outputs/skill-yan-he-er.md) |
+| prompt | 眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质 · 提示词 | — | 1169 | [`prompt-yan-he-er.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/13-yan-he-er/outputs/prompt-yan-he-er.md) |
+| skill | 眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质 | 眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质——按「三层眼壁各管一件事：力学、营养、信号 → 视网膜是一张画在分层上的电路图 → 内容物是屈光装置的三段接力 → 耳的三段：收集、传导、换能」走一遍本章判据 | 1046 | [`skill-yan-he-er.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/13-yan-he-er/outputs/skill-yan-he-er.md) |
 
 #### 第 14 章 · 内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上
 
@@ -19014,8 +19014,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上 · 提示词 | — | 1298 | [`prompt-neifenmi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/14-neifenmi-xitong/outputs/prompt-neifenmi-xitong.md) |
-| skill | 内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上 | 内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上——按「判据只有两条：怎么排，存在哪 → 甲状腺：唯一把激素存到细胞外的那一个 → 肾上腺：一条从球状带到网状的排列梯度 → 垂体：两部分、两套原料、两条联系」走一遍本章判据 | 1182 | [`skill-neifenmi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/14-neifenmi-xitong/outputs/skill-neifenmi-xitong.md) |
+| prompt | 内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上 · 提示词 | — | 1229 | [`prompt-neifenmi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/14-neifenmi-xitong/outputs/prompt-neifenmi-xitong.md) |
+| skill | 内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上 | 内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上——按「判据只有两条：怎么排，存在哪 → 甲状腺：唯一把激素存到细胞外的那一个 → 肾上腺：一条从球状带到网状的排列梯度 → 垂体：两部分、两套原料、两条联系」走一遍本章判据 | 1109 | [`skill-neifenmi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/14-neifenmi-xitong/outputs/skill-neifenmi-xitong.md) |
 
 #### 第 15 章 · 血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账
 
@@ -19023,8 +19023,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账 · 提示词 | — | 1090 | [`prompt-nanxing-shengzhi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/15-nanxing-shengzhi-xitong/outputs/prompt-nanxing-shengzhi-xitong.md) |
-| skill | 血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账 | 血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账——按「一条小管的四代细胞：时间折叠进空间 → 支持细胞：一个细胞撑起整条上皮 → 间质与界膜：激素和收缩力都在管外 → 管道三段：输送、成熟、贮存各归其位」走一遍本章判据 | 981 | [`skill-nanxing-shengzhi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/15-nanxing-shengzhi-xitong/outputs/skill-nanxing-shengzhi-xitong.md) |
+| prompt | 血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账 · 提示词 | — | 1107 | [`prompt-nanxing-shengzhi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/15-nanxing-shengzhi-xitong/outputs/prompt-nanxing-shengzhi-xitong.md) |
+| skill | 血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账 | 血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账——按「一条小管的四代细胞：时间折叠进空间 → 支持细胞：一个细胞撑起整条上皮 → 间质与界膜：激素和收缩力都在管外 → 管道三段：输送、成熟、贮存各归其位」走一遍本章判据 | 994 | [`skill-nanxing-shengzhi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/15-nanxing-shengzhi-xitong/outputs/skill-nanxing-shengzhi-xitong.md) |
 
 #### 第 16 章 · 子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发
 
@@ -19032,8 +19032,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发 · 提示词 | — | 1137 | [`prompt-nvxing-shengzhi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/16-nvxing-shengzhi-xitong/outputs/prompt-nvxing-shengzhi-xitong.md) |
-| skill | 子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发 | 子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发——按「卵巢：皮质是工地，髓质是通道 → 卵泡四期：判据是细胞层数与腔，不是大小 → 排卵与黄体：同一个卵泡的两次转世 → 输卵管与子宫：同样是三层，差别在皱襞与腺体」走一遍本章判据 | 1030 | [`skill-nvxing-shengzhi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/16-nvxing-shengzhi-xitong/outputs/skill-nvxing-shengzhi-xitong.md) |
+| prompt | 子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发 · 提示词 | — | 1167 | [`prompt-nvxing-shengzhi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/16-nvxing-shengzhi-xitong/outputs/prompt-nvxing-shengzhi-xitong.md) |
+| skill | 子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发 | 子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发——按「卵巢：皮质是工地，髓质是通道 → 卵泡四期：判据是细胞层数与腔，不是大小 → 排卵与黄体：同一个卵泡的两次转世 → 输卵管与子宫：同样是三层，差别在皱襞与腺体」走一遍本章判据 | 1056 | [`skill-nvxing-shengzhi-xitong.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/16-nvxing-shengzhi-xitong/outputs/skill-nvxing-shengzhi-xitong.md) |
 
 #### 第 17 章 · 没有人看过自己的发生，胚胎学的时间线是拼接出来的
 
@@ -19041,8 +19041,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 没有人看过自己的发生，胚胎学的时间线是拼接出来的 · 提示词 | — | 1062 | [`prompt-peitaixue-xulun.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/17-peitaixue-xulun/outputs/prompt-peitaixue-xulun.md) |
-| skill | 没有人看过自己的发生，胚胎学的时间线是拼接出来的 | 没有人看过自己的发生，胚胎学的时间线是拼接出来的——按「发生与发育不是同义词 → 时间线是拼出来的，阶段是工具 → 四个研究取向：方法决定能问什么问题 → 三类方法各有边界」走一遍本章判据 | 953 | [`skill-peitaixue-xulun.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/17-peitaixue-xulun/outputs/skill-peitaixue-xulun.md) |
+| prompt | 没有人看过自己的发生，胚胎学的时间线是拼接出来的 · 提示词 | — | 1130 | [`prompt-peitaixue-xulun.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/17-peitaixue-xulun/outputs/prompt-peitaixue-xulun.md) |
+| skill | 没有人看过自己的发生，胚胎学的时间线是拼接出来的 | 没有人看过自己的发生，胚胎学的时间线是拼接出来的——按「发生与发育不是同义词 → 时间线是拼出来的，阶段是工具 → 四个研究取向：方法决定能问什么问题 → 三类方法各有边界」走一遍本章判据 | 1017 | [`skill-peitaixue-xulun.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/17-peitaixue-xulun/outputs/skill-peitaixue-xulun.md) |
 
 #### 第 18 章 · 早期发生只做了一件事：反复把一分成两半
 
@@ -19050,8 +19050,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 早期发生只做了一件事：反复把一分成两半 · 提示词 | — | 989 | [`prompt-zaoqi-fasheng.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/18-zaoqi-fasheng/outputs/prompt-zaoqi-fasheng.md) |
-| skill | 早期发生只做了一件事：反复把一分成两半 | 早期发生只做了一件事：反复把一分成两半——按「配子成熟是减半，受精是把两半合回 → 卵裂与胚泡：第一次分两群 → 植入与二胚层：第二次分两面 → 三胚层：第三次分三片，原条定轴」走一遍本章判据 | 883 | [`skill-zaoqi-fasheng.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/18-zaoqi-fasheng/outputs/skill-zaoqi-fasheng.md) |
+| prompt | 早期发生只做了一件事：反复把一分成两半 · 提示词 | — | 983 | [`prompt-zaoqi-fasheng.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/18-zaoqi-fasheng/outputs/prompt-zaoqi-fasheng.md) |
+| skill | 早期发生只做了一件事：反复把一分成两半 | 早期发生只做了一件事：反复把一分成两半——按「配子成熟是减半，受精是把两半合回 → 卵裂与胚泡：第一次分两群 → 植入与二胚层：第二次分两面 → 三胚层：第三次分三片，原条定轴」走一遍本章判据 | 873 | [`skill-zaoqi-fasheng.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/18-zaoqi-fasheng/outputs/skill-zaoqi-fasheng.md) |
 
 #### 第 19 章 · 器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的
 
@@ -19059,8 +19059,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的 · 提示词 | — | 1000 | [`prompt-qiguan-fasheng.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/19-qiguan-fasheng/outputs/prompt-qiguan-fasheng.md) |
-| skill | 器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的 | 器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的——按「四个动作，一套模板 → 头颈：鳃器是一套编号系统 → 消化与呼吸：一条管分成两条 → 泌尿与生殖：共用一套管道」走一遍本章判据 | 886 | [`skill-qiguan-fasheng.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/19-qiguan-fasheng/outputs/skill-qiguan-fasheng.md) |
+| prompt | 器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的 · 提示词 | — | 1022 | [`prompt-qiguan-fasheng.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/19-qiguan-fasheng/outputs/prompt-qiguan-fasheng.md) |
+| skill | 器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的 | 器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的——按「四个动作，一套模板 → 头颈：鳃器是一套编号系统 → 消化与呼吸：一条管分成两条 → 泌尿与生殖：共用一套管道」走一遍本章判据 | 904 | [`skill-qiguan-fasheng.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/19-qiguan-fasheng/outputs/skill-qiguan-fasheng.md) |
 
 #### 第 20 章 · 畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量
 
@@ -19068,8 +19068,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量 · 提示词 | — | 999 | [`prompt-xiantianxing-jixing.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/20-xiantianxing-jixing/outputs/prompt-xiantianxing-jixing.md) |
-| skill | 畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量 | 畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量——按「原因三类，共同作用是常态 → 时相：唯一决定性的变量 → 机制九类：全都在干扰细胞行为 → 作用特点：九个变量一起看」走一遍本章判据 | 889 | [`skill-xiantianxing-jixing.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/20-xiantianxing-jixing/outputs/skill-xiantianxing-jixing.md) |
+| prompt | 畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量 · 提示词 | — | 1006 | [`prompt-xiantianxing-jixing.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/20-xiantianxing-jixing/outputs/prompt-xiantianxing-jixing.md) |
+| skill | 畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量 | 畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量——按「原因三类，共同作用是常态 → 时相：唯一决定性的变量 → 机制九类：全都在干扰细胞行为 → 作用特点：九个变量一起看」走一遍本章判据 | 892 | [`skill-xiantianxing-jixing.md`](../departments/09-jichu/02-zuzhi-peitai-xue/chapters/20-xiantianxing-jixing/outputs/skill-xiantianxing-jixing.md) |
 
 ### 医学细胞生物学
 
@@ -19526,8 +19526,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 · 提示词 | — | 1264 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1150 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
-| prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 968 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
-| skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 857 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
+| prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 1040 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
+| skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 925 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1022 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据 | 916 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 
@@ -20351,8 +20351,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 病理生理学导论：四个问题与一套不判定的口径 · 提示词 | — | 1268 | [`prompt-01-introduction-to-pathophysiology.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/01-introduction-to-pathophysiology/outputs/prompt-01-introduction-to-pathophysiology.md) |
-| skill | 病理生理学导论：四个问题与一套不判定的口径 | 病理生理学导论：四个问题与一套不判定的口径——按「从定义到机制：三个问题先排顺序（1.1–1.3） → 基本病理过程与四条规律：类别与阶段（1.4–1.5） → 健康与转归：连续谱上的四个位置（1.6–1.7） → 从床边到方法：判断落在哪一层（1.8–1.9）」走一遍本章判据 | 1181 | [`skill-01-introduction-to-pathophysiology.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/01-introduction-to-pathophysiology/outputs/skill-01-introduction-to-pathophysiology.md) |
+| prompt | 病理生理学导论：四个问题与一套不判定的口径 · 提示词 | — | 1289 | [`prompt-01-introduction-to-pathophysiology.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/01-introduction-to-pathophysiology/outputs/prompt-01-introduction-to-pathophysiology.md) |
+| skill | 病理生理学导论：四个问题与一套不判定的口径 | 病理生理学导论：四个问题与一套不判定的口径——按「从定义到机制：三个问题先排顺序（1.1–1.3） → 基本病理过程与四条规律：类别与阶段（1.4–1.5） → 健康与转归：连续谱上的四个位置（1.6–1.7） → 从床边到方法：判断落在哪一层（1.8–1.9）」走一遍本章判据 | 1198 | [`skill-01-introduction-to-pathophysiology.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/01-introduction-to-pathophysiology/outputs/skill-01-introduction-to-pathophysiology.md) |
 
 #### 第 2 章 · 稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的
 
@@ -20360,8 +20360,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的 · 提示词 | — | 1261 | [`prompt-02-homeostasis-allostasis-and-adaptive-responses-to-stressors.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/02-homeostasis-allostasis-and-adaptive-responses-to-stressors/outputs/prompt-02-homeostasis-allostasis-and-adaptive-responses-to-stressors.md) |
-| skill | 稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的 | 稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的——按「稳态与调节：设定点、四种方式与三个层次（2.1–2.3） → 应激：从评价到两轴与三阶段（2.4–2.6） → 时间与通路：急性慢性、PNI 与应对（2.7–2.9） → 生命周期与失败：两端变化与三种失法（2.10–2.11）」走一遍本章判据 | 1194 | [`skill-02-homeostasis-allostasis-and-adaptive-responses-to-stressors.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/02-homeostasis-allostasis-and-adaptive-responses-to-stressors/outputs/skill-02-homeostasis-allostasis-and-adaptive-responses-to-stressors.md) |
+| prompt | 稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的 · 提示词 | — | 1317 | [`prompt-02-homeostasis-allostasis-and-adaptive-responses-to-stressors.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/02-homeostasis-allostasis-and-adaptive-responses-to-stressors/outputs/prompt-02-homeostasis-allostasis-and-adaptive-responses-to-stressors.md) |
+| skill | 稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的 | 稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的——按「稳态与调节：设定点、四种方式与三个层次（2.1–2.3） → 应激：从评价到两轴与三阶段（2.4–2.6） → 时间与通路：急性慢性、PNI 与应对（2.7–2.9） → 生命周期与失败：两端变化与三种失法（2.10–2.11）」走一遍本章判据 | 1246 | [`skill-02-homeostasis-allostasis-and-adaptive-responses-to-stressors.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/02-homeostasis-allostasis-and-adaptive-responses-to-stressors/outputs/skill-02-homeostasis-allostasis-and-adaptive-responses-to-stressors.md) |
 
 #### 第 3 章 · 细胞结构与功能：结构是损伤的受力点清单
 
@@ -20369,8 +20369,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 细胞结构与功能：结构是损伤的受力点清单 · 提示词 | — | 1214 | [`prompt-03-cell-structure-and-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/03-cell-structure-and-function/outputs/prompt-03-cell-structure-and-function.md) |
-| skill | 细胞结构与功能：结构是损伤的受力点清单 | 细胞结构与功能：结构是损伤的受力点清单——按「边界、细胞器与骨架：结构的第一层对应（3.1–3.5） → 核与能量：信息与动力的两端（3.6–3.7） → 调度与分化：同一份基因组的两种用法（3.8–3.10） → 接回损伤：三条通路（3.11）」走一遍本章判据 | 1125 | [`skill-03-cell-structure-and-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/03-cell-structure-and-function/outputs/skill-03-cell-structure-and-function.md) |
+| prompt | 细胞结构与功能：结构是损伤的受力点清单 · 提示词 | — | 1299 | [`prompt-03-cell-structure-and-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/03-cell-structure-and-function/outputs/prompt-03-cell-structure-and-function.md) |
+| skill | 细胞结构与功能：结构是损伤的受力点清单 | 细胞结构与功能：结构是损伤的受力点清单——按「边界、细胞器与骨架：结构的第一层对应（3.1–3.5） → 核与能量：信息与动力的两端（3.6–3.7） → 调度与分化：同一份基因组的两种用法（3.8–3.10） → 接回损伤：三条通路（3.11）」走一遍本章判据 | 1206 | [`skill-03-cell-structure-and-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/03-cell-structure-and-function/outputs/skill-03-cell-structure-and-function.md) |
 
 #### 第 4 章 · 细胞损伤、衰老与死亡：一条线、两种死法、一个例外
 
@@ -20378,8 +20378,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 细胞损伤、衰老与死亡：一条线、两种死法、一个例外 · 提示词 | — | 1251 | [`prompt-04-cell-injury-aging-and-death.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/04-cell-injury-aging-and-death/outputs/prompt-04-cell-injury-aging-and-death.md) |
-| skill | 细胞损伤、衰老与死亡：一条线、两种死法、一个例外 | 细胞损伤、衰老与死亡：一条线、两种死法、一个例外——按「一条阈值线：病因、可逆与不可逆（4.1–4.4） → 死的几种方式：凋亡、程序性坏死与再灌注（4.5–4.8） → 衰老与修复：第三种状态与三种结局（4.9–4.10） → 临床联系：把线放回场景（4.11）」走一遍本章判据 | 1157 | [`skill-04-cell-injury-aging-and-death.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/04-cell-injury-aging-and-death/outputs/skill-04-cell-injury-aging-and-death.md) |
+| prompt | 细胞损伤、衰老与死亡：一条线、两种死法、一个例外 · 提示词 | — | 1382 | [`prompt-04-cell-injury-aging-and-death.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/04-cell-injury-aging-and-death/outputs/prompt-04-cell-injury-aging-and-death.md) |
+| skill | 细胞损伤、衰老与死亡：一条线、两种死法、一个例外 | 细胞损伤、衰老与死亡：一条线、两种死法、一个例外——按「一条阈值线：病因、可逆与不可逆（4.1–4.4） → 死的几种方式：凋亡、程序性坏死与再灌注（4.5–4.8） → 衰老与修复：第三种状态与三种结局（4.9–4.10） → 临床联系：把线放回场景（4.11）」走一遍本章判据 | 1284 | [`skill-04-cell-injury-aging-and-death.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/04-cell-injury-aging-and-death/outputs/skill-04-cell-injury-aging-and-death.md) |
 
 #### 第 5 章 · 基因组结构、调控与组织分化：同一份底稿的十种读法
 
@@ -20387,8 +20387,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 基因组结构、调控与组织分化：同一份底稿的十种读法 · 提示词 | — | 1203 | [`prompt-05-genome-structure-regulation-and-tissue-differentiation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/05-genome-structure-regulation-and-tissue-differentiation/outputs/prompt-05-genome-structure-regulation-and-tissue-differentiation.md) |
-| skill | 基因组结构、调控与组织分化：同一份底稿的十种读法 | 基因组结构、调控与组织分化：同一份底稿的十种读法——按「从底稿到产物：结构、转录与加工（5.1–5.4） → 不改序列的改写与身份锁定：表观与分化（5.5–5.7） → 更新账本与调控失常：稳态的两种读法（5.8–5.9） → 检测按层次排（5.10）」走一遍本章判据 | 1136 | [`skill-05-genome-structure-regulation-and-tissue-differentiation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/05-genome-structure-regulation-and-tissue-differentiation/outputs/skill-05-genome-structure-regulation-and-tissue-differentiation.md) |
+| prompt | 基因组结构、调控与组织分化：同一份底稿的十种读法 · 提示词 | — | 1292 | [`prompt-05-genome-structure-regulation-and-tissue-differentiation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/05-genome-structure-regulation-and-tissue-differentiation/outputs/prompt-05-genome-structure-regulation-and-tissue-differentiation.md) |
+| skill | 基因组结构、调控与组织分化：同一份底稿的十种读法 | 基因组结构、调控与组织分化：同一份底稿的十种读法——按「从底稿到产物：结构、转录与加工（5.1–5.4） → 不改序列的改写与身份锁定：表观与分化（5.5–5.7） → 更新账本与调控失常：稳态的两种读法（5.8–5.9） → 检测按层次排（5.10）」走一遍本章判据 | 1221 | [`skill-05-genome-structure-regulation-and-tissue-differentiation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/05-genome-structure-regulation-and-tissue-differentiation/outputs/skill-05-genome-structure-regulation-and-tissue-differentiation.md) |
 
 #### 第 6 章 · 遗传与发育性疾病：读的是传递的形状，不是概率表
 
@@ -20396,8 +20396,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 遗传与发育性疾病：读的是传递的形状，不是概率表 · 提示词 | — | 1271 | [`prompt-06-genetic-and-developmental-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/06-genetic-and-developmental-disorders/outputs/prompt-06-genetic-and-developmental-disorders.md) |
-| skill | 遗传与发育性疾病：读的是传递的形状，不是概率表 | 遗传与发育性疾病：读的是传递的形状，不是概率表——按「遗传的形状：突变、三种传递与四种例外（6.1–6.5） → 染色体与咨询：两把刀与一处落地（6.6–6.7） → 发育与致畸：从受精到三个变量（6.8–6.9） → 归位与落地：按系统归类到临床护理（6.10–6.11）」走一遍本章判据 | 1186 | [`skill-06-genetic-and-developmental-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/06-genetic-and-developmental-disorders/outputs/skill-06-genetic-and-developmental-disorders.md) |
+| prompt | 遗传与发育性疾病：读的是传递的形状，不是概率表 · 提示词 | — | 1436 | [`prompt-06-genetic-and-developmental-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/06-genetic-and-developmental-disorders/outputs/prompt-06-genetic-and-developmental-disorders.md) |
+| skill | 遗传与发育性疾病：读的是传递的形状，不是概率表 | 遗传与发育性疾病：读的是传递的形状，不是概率表——按「遗传的形状：突变、三种传递与四种例外（6.1–6.5） → 染色体与咨询：两把刀与一处落地（6.6–6.7） → 发育与致畸：从受精到三个变量（6.8–6.9） → 归位与落地：按系统归类到临床护理（6.10–6.11）」走一遍本章判据 | 1347 | [`skill-06-genetic-and-developmental-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/06-genetic-and-developmental-disorders/outputs/skill-06-genetic-and-developmental-disorders.md) |
 
 #### 第 7 章 · 肿瘤：一串约束被逐条突破的累积
 
@@ -20405,8 +20405,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肿瘤：一串约束被逐条突破的累积 · 提示词 | — | 1185 | [`prompt-07-neoplasia.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/07-neoplasia/outputs/prompt-07-neoplasia.md) |
-| skill | 肿瘤：一串约束被逐条突破的累积 | 肿瘤：一串约束被逐条突破的累积——按「判据与命名：自主性、两把尺子与三类基因（7.1–7.4） → 从起始到扩散：两段可干预与级联七步（7.5–7.6） → 全身效应与免疫编辑：不属于「占位」的那一半（7.7–7.8） → 诊断、预防与临床：两层误读与三级预防（7.9–7.11）」走一遍本章判据 | 1082 | [`skill-07-neoplasia.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/07-neoplasia/outputs/skill-07-neoplasia.md) |
+| prompt | 肿瘤：一串约束被逐条突破的累积 · 提示词 | — | 1206 | [`prompt-07-neoplasia.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/07-neoplasia/outputs/prompt-07-neoplasia.md) |
+| skill | 肿瘤：一串约束被逐条突破的累积 | 肿瘤：一串约束被逐条突破的累积——按「判据与命名：自主性、两把尺子与三类基因（7.1–7.4） → 从起始到扩散：两段可干预与级联七步（7.5–7.6） → 全身效应与免疫编辑：不属于「占位」的那一半（7.7–7.8） → 诊断、预防与临床：两层误读与三级预防（7.9–7.11）」走一遍本章判据 | 1099 | [`skill-07-neoplasia.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/07-neoplasia/outputs/skill-07-neoplasia.md) |
 
 #### 第 8 章 · 感染过程：从定植到器官功能障碍的一条连续谱
 
@@ -20414,8 +20414,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 感染过程：从定植到器官功能障碍的一条连续谱 · 提示词 | — | 1152 | [`prompt-08-infectious-processes.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/08-infectious-processes/outputs/prompt-08-infectious-processes.md) |
-| skill | 感染过程：从定植到器官功能障碍的一条连续谱 | 感染过程：从定植到器官功能障碍的一条连续谱——按「从防线到传播：定植、感染与六环（8.1–8.3） → 表现与升级：临床类型、发热与脓毒症（8.4–8.6） → 诊断与转归：四问与五种结局（8.7–8.8） → 特殊场景：医疗相关感染与三个群体（8.9–8.10）」走一遍本章判据 | 1054 | [`skill-08-infectious-processes.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/08-infectious-processes/outputs/skill-08-infectious-processes.md) |
+| prompt | 感染过程：从定植到器官功能障碍的一条连续谱 · 提示词 | — | 1173 | [`prompt-08-infectious-processes.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/08-infectious-processes/outputs/prompt-08-infectious-processes.md) |
+| skill | 感染过程：从定植到器官功能障碍的一条连续谱 | 感染过程：从定植到器官功能障碍的一条连续谱——按「从防线到传播：定植、感染与六环（8.1–8.3） → 表现与升级：临床类型、发热与脓毒症（8.4–8.6） → 诊断与转归：四问与五种结局（8.7–8.8） → 特殊场景：医疗相关感染与三个群体（8.9–8.10）」走一遍本章判据 | 1071 | [`skill-08-infectious-processes.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/08-infectious-processes/outputs/skill-08-infectious-processes.md) |
 
 #### 第 9 章 · 炎症与免疫：两套系统、三条判据与一个交汇点
 
@@ -20423,8 +20423,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 炎症与免疫：两套系统、三条判据与一个交汇点 · 提示词 | — | 1195 | [`prompt-09-inflammation-and-immunity.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/09-inflammation-and-immunity/outputs/prompt-09-inflammation-and-immunity.md) |
-| skill | 炎症与免疫：两套系统、三条判据与一个交汇点 | 炎症与免疫：两套系统、三条判据与一个交汇点——按「炎症的三层：界线、血管与细胞（9.1–9.3） → 介质、形态与转归：一套工具的两面（9.4–9.6） → 免疫的两臂：硬件、固有、体液与细胞（9.7–9.10） → 合起来看：三条判据与一个交汇点（9.11）」走一遍本章判据 | 1102 | [`skill-09-inflammation-and-immunity.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/09-inflammation-and-immunity/outputs/skill-09-inflammation-and-immunity.md) |
+| prompt | 炎症与免疫：两套系统、三条判据与一个交汇点 · 提示词 | — | 1216 | [`prompt-09-inflammation-and-immunity.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/09-inflammation-and-immunity/outputs/prompt-09-inflammation-and-immunity.md) |
+| skill | 炎症与免疫：两套系统、三条判据与一个交汇点 | 炎症与免疫：两套系统、三条判据与一个交汇点——按「炎症的三层：界线、血管与细胞（9.1–9.3） → 介质、形态与转归：一套工具的两面（9.4–9.6） → 免疫的两臂：硬件、固有、体液与细胞（9.7–9.10） → 合起来看：三条判据与一个交汇点（9.11）」走一遍本章判据 | 1119 | [`skill-09-inflammation-and-immunity.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/09-inflammation-and-immunity/outputs/skill-09-inflammation-and-immunity.md) |
 
 #### 第 10 章 · 免疫功能异常：三条约束、四型判据与一个「谁在执行」
 
@@ -20432,8 +20432,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 免疫功能异常：三条约束、四型判据与一个「谁在执行」 · 提示词 | — | 1208 | [`prompt-10-alterations-in-immune-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/10-alterations-in-immune-function/outputs/prompt-10-alterations-in-immune-function.md) |
-| skill | 免疫功能异常：三条约束、四型判据与一个「谁在执行」 | 免疫功能异常：三条约束、四型判据与一个「谁在执行」——按「三条约束与四型：谁在识别、谁在执行（10.1–10.5） → 统一读法与耐受缺口：从分型到自身免疫（10.6） → 缺陷、移植与治疗：三个不同的提问（10.7–10.9） → 生命周期：三条线（10.10）」走一遍本章判据 | 1115 | [`skill-10-alterations-in-immune-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/10-alterations-in-immune-function/outputs/skill-10-alterations-in-immune-function.md) |
+| prompt | 免疫功能异常：三条约束、四型判据与一个「谁在执行」 · 提示词 | — | 1230 | [`prompt-10-alterations-in-immune-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/10-alterations-in-immune-function/outputs/prompt-10-alterations-in-immune-function.md) |
+| skill | 免疫功能异常：三条约束、四型判据与一个「谁在执行」 | 免疫功能异常：三条约束、四型判据与一个「谁在执行」——按「三条约束与四型：谁在识别、谁在执行（10.1–10.5） → 统一读法与耐受缺口：从分型到自身免疫（10.6） → 缺陷、移植与治疗：三个不同的提问（10.7–10.9） → 生命周期：三条线（10.10）」走一遍本章判据 | 1133 | [`skill-10-alterations-in-immune-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/10-alterations-in-immune-function/outputs/skill-10-alterations-in-immune-function.md) |
 
 #### 第 11 章 · 白细胞恶性肿瘤：四条机制收十个节
 
@@ -20441,8 +20441,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 白细胞恶性肿瘤：四条机制收十个节 · 提示词 | — | 1239 | [`prompt-11-malignant-disorders-of-white-blood-cells.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/11-malignant-disorders-of-white-blood-cells/outputs/prompt-11-malignant-disorders-of-white-blood-cells.md) |
-| skill | 白细胞恶性肿瘤：四条机制收十个节 | 白细胞恶性肿瘤：四条机制收十个节——按「从造血到命名：分层放大、克隆性与三个坐标轴（11.1–11.3） → 四类疾病：急慢白血病、淋巴瘤与浆细胞病（11.4–11.7） → 机制、诊断与治疗代价：一元论的落点（11.8–11.10） → 把十个节压成一条链」走一遍本章判据 | 1165 | [`skill-11-malignant-disorders-of-white-blood-cells.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/11-malignant-disorders-of-white-blood-cells/outputs/skill-11-malignant-disorders-of-white-blood-cells.md) |
+| prompt | 白细胞恶性肿瘤：四条机制收十个节 · 提示词 | — | 1268 | [`prompt-11-malignant-disorders-of-white-blood-cells.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/11-malignant-disorders-of-white-blood-cells/outputs/prompt-11-malignant-disorders-of-white-blood-cells.md) |
+| skill | 白细胞恶性肿瘤：四条机制收十个节 | 白细胞恶性肿瘤：四条机制收十个节——按「从造血到命名：分层放大、克隆性与三个坐标轴（11.1–11.3） → 四类疾病：急慢白血病、淋巴瘤与浆细胞病（11.4–11.7） → 机制、诊断与治疗代价：一元论的落点（11.8–11.10） → 分层放大与克隆性：两个坐标的用法」走一遍本章判据 | 1190 | [`skill-11-malignant-disorders-of-white-blood-cells.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/11-malignant-disorders-of-white-blood-cells/outputs/skill-11-malignant-disorders-of-white-blood-cells.md) |
 
 #### 第 12 章 · HIV 感染与艾滋病：一个受体决定了整条病程
 
@@ -20450,8 +20450,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | HIV 感染与艾滋病：一个受体决定了整条病程 · 提示词 | — | 1196 | [`prompt-12-hiv-disease-and-aids.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/12-hiv-disease-and-aids/outputs/prompt-12-hiv-disease-and-aids.md) |
-| skill | HIV 感染与艾滋病：一个受体决定了整条病程 | HIV 感染与艾滋病：一个受体决定了整条病程——按「从受体到复制：靶细胞、传播与六步（12.1–12.3） → 病程与两条战线：四阶段、机会性感染与慢性激活（12.4–12.6） → 检测、治疗与照护：六项分工与一条边界（12.7–12.10） → 把十个节压成一条链」走一遍本章判据 | 1097 | [`skill-12-hiv-disease-and-aids.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/12-hiv-disease-and-aids/outputs/skill-12-hiv-disease-and-aids.md) |
+| prompt | HIV 感染与艾滋病：一个受体决定了整条病程 · 提示词 | — | 1268 | [`prompt-12-hiv-disease-and-aids.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/12-hiv-disease-and-aids/outputs/prompt-12-hiv-disease-and-aids.md) |
+| skill | HIV 感染与艾滋病：一个受体决定了整条病程 | HIV 感染与艾滋病：一个受体决定了整条病程——按「从受体到复制：靶细胞、传播与六步（12.1–12.3） → 病程与两条战线：四阶段、机会性感染与慢性激活（12.4–12.6） → 检测、治疗与照护：六项分工与一条边界（12.7–12.10） → 读数与时间的三处错位」走一遍本章判据 | 1165 | [`skill-12-hiv-disease-and-aids.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/12-hiv-disease-and-aids/outputs/skill-12-hiv-disease-and-aids.md) |
 
 #### 第 13 章 · 氧运输异常：先定哪一段断，再谈缺氧
 
@@ -20459,8 +20459,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 氧运输异常：先定哪一段断，再谈缺氧 · 提示词 | — | 1164 | [`prompt-13-alterations-in-oxygen-transport.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/13-alterations-in-oxygen-transport/outputs/prompt-13-alterations-in-oxygen-transport.md) |
-| skill | 氧运输异常：先定哪一段断，再谈缺氧 | 氧运输异常：先定哪一段断，再谈缺氧——按「链条与曲线：四个位置、四个概念与一条 S 形（13.1–13.3） → 四种缺氧与鉴别：每一型断在哪一段（13.4–13.8） → 代偿、损伤与边界：四个层面与一条提示（13.9–13.12） → 把十二个节压成一条链」走一遍本章判据 | 1080 | [`skill-13-alterations-in-oxygen-transport.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/13-alterations-in-oxygen-transport/outputs/skill-13-alterations-in-oxygen-transport.md) |
+| prompt | 氧运输异常：先定哪一段断，再谈缺氧 · 提示词 | — | 1185 | [`prompt-13-alterations-in-oxygen-transport.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/13-alterations-in-oxygen-transport/outputs/prompt-13-alterations-in-oxygen-transport.md) |
+| skill | 氧运输异常：先定哪一段断，再谈缺氧 | 氧运输异常：先定哪一段断，再谈缺氧——按「链条与曲线：四个位置、四个概念与一条 S 形（13.1–13.3） → 四种缺氧与鉴别：每一型断在哪一段（13.4–13.8） → 代偿、损伤与边界：四个层面与一条提示（13.9–13.12） → 曲线平移的解释边界」走一遍本章判据 | 1097 | [`skill-13-alterations-in-oxygen-transport.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/13-alterations-in-oxygen-transport/outputs/skill-13-alterations-in-oxygen-transport.md) |
 
 #### 第 14 章 · 止血与凝血异常：三条线，两种形态，一个终末通路
 
@@ -20468,8 +20468,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 止血与凝血异常：三条线，两种形态，一个终末通路 · 提示词 | — | 1186 | [`prompt-14-alterations-in-hemostasis-and-blood-coagulation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/14-alterations-in-hemostasis-and-blood-coagulation/outputs/prompt-14-alterations-in-hemostasis-and-blood-coagulation.md) |
-| skill | 止血与凝血异常：三条线，两种形态，一个终末通路 | 止血与凝血异常：三条线，两种形态，一个终末通路——按「三条线同时开动：内皮、级联与四道闸（14.1–14.4） → 出血怎么查：四层、血小板与因子（14.5–14.7） → 血栓与终末通路：三要素、高凝与 DIC（14.8–14.11） → 把十一个节压成一条链」走一遍本章判据 | 1112 | [`skill-14-alterations-in-hemostasis-and-blood-coagulation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/14-alterations-in-hemostasis-and-blood-coagulation/outputs/skill-14-alterations-in-hemostasis-and-blood-coagulation.md) |
+| prompt | 止血与凝血异常：三条线，两种形态，一个终末通路 · 提示词 | — | 1210 | [`prompt-14-alterations-in-hemostasis-and-blood-coagulation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/14-alterations-in-hemostasis-and-blood-coagulation/outputs/prompt-14-alterations-in-hemostasis-and-blood-coagulation.md) |
+| skill | 止血与凝血异常：三条线，两种形态，一个终末通路 | 止血与凝血异常：三条线，两种形态，一个终末通路——按「三条线同时开动：内皮、级联与四道闸（14.1–14.4） → 出血怎么查：四层、血小板与因子（14.5–14.7） → 血栓与终末通路：三要素、高凝与 DIC（14.8–14.11） → 四道闸的顺序与判据的先后」走一遍本章判据 | 1132 | [`skill-14-alterations-in-hemostasis-and-blood-coagulation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/14-alterations-in-hemostasis-and-blood-coagulation/outputs/skill-14-alterations-in-hemostasis-and-blood-coagulation.md) |
 
 #### 第 15 章 · 血流异常：一个压差、两套阻力与一条时间窗
 
@@ -20477,8 +20477,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 血流异常：一个压差、两套阻力与一条时间窗 · 提示词 | — | 1312 | [`prompt-15-alterations-in-blood-flow.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/15-alterations-in-blood-flow/outputs/prompt-15-alterations-in-blood-flow.md) |
-| skill | 血流异常：一个压差、两套阻力与一条时间窗 | 血流异常：一个压差、两套阻力与一条时间窗——按「先拆三个量：压差、阻力与两极（15.1–15.3） → 一条脱落路径：缺血、淤血、血栓与梗死（15.4–15.7） → 水肿、管道与床旁：四个环节与两条相反方向（15.8–15.10） → 把十节压成一条状态机」走一遍本章判据 | 1219 | [`skill-15-alterations-in-blood-flow.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/15-alterations-in-blood-flow/outputs/skill-15-alterations-in-blood-flow.md) |
+| prompt | 血流异常：一个压差、两套阻力与一条时间窗 · 提示词 | — | 1335 | [`prompt-15-alterations-in-blood-flow.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/15-alterations-in-blood-flow/outputs/prompt-15-alterations-in-blood-flow.md) |
+| skill | 血流异常：一个压差、两套阻力与一条时间窗 | 血流异常：一个压差、两套阻力与一条时间窗——按「先拆三个量：压差、阻力与两极（15.1–15.3） → 一条脱落路径：缺血、淤血、血栓与梗死（15.4–15.7） → 水肿、管道与床旁：四个环节与两条相反方向（15.8–15.10） → 三个量的拆法与它的边界」走一遍本章判据 | 1238 | [`skill-15-alterations-in-blood-flow.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/15-alterations-in-blood-flow/outputs/skill-15-alterations-in-blood-flow.md) |
 
 #### 第 16 章 · 血压异常：一个讲数字的章节，为何一个数字都不给
 
@@ -20486,8 +20486,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 血压异常：一个讲数字的章节，为何一个数字都不给 · 提示词 | — | 1177 | [`prompt-16-alterations-in-blood-pressure.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/16-alterations-in-blood-pressure/outputs/prompt-16-alterations-in-blood-pressure.md) |
-| skill | 血压异常：一个讲数字的章节，为何一个数字都不给 | 血压异常：一个讲数字的章节，为何一个数字都不给——按「合成与尺度：四个成分、三层时间与高血压（16.1–16.3） → 两个方向与一处局限：靶器官、低血压与休克（16.4–16.6） → 测量与判断：两种假象、四类情形与三步（16.7–16.9） → 把九节压成一条状态机」走一遍本章判据 | 1085 | [`skill-16-alterations-in-blood-pressure.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/16-alterations-in-blood-pressure/outputs/skill-16-alterations-in-blood-pressure.md) |
+| prompt | 血压异常：一个讲数字的章节，为何一个数字都不给 · 提示词 | — | 1198 | [`prompt-16-alterations-in-blood-pressure.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/16-alterations-in-blood-pressure/outputs/prompt-16-alterations-in-blood-pressure.md) |
+| skill | 血压异常：一个讲数字的章节，为何一个数字都不给 | 血压异常：一个讲数字的章节，为何一个数字都不给——按「合成与尺度：四个成分、三层时间与高血压（16.1–16.3） → 两个方向与一处局限：靶器官、低血压与休克（16.4–16.6） → 测量与判断：两种假象、四类情形与三步（16.7–16.9） → 四个成分与三层时间」走一遍本章判据 | 1102 | [`skill-16-alterations-in-blood-pressure.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/16-alterations-in-blood-pressure/outputs/skill-16-alterations-in-blood-pressure.md) |
 
 #### 第 17 章 · 心脏功能：四个旋钮与一条钙的链条
 
@@ -20495,8 +20495,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 心脏功能：四个旋钮与一条钙的链条 · 提示词 | — | 1333 | [`prompt-17-cardiac-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/17-cardiac-function/outputs/prompt-17-cardiac-function.md) |
-| skill | 心脏功能：四个旋钮与一条钙的链条 | 心脏功能：四个旋钮与一条钙的链条——按「结构与周期：双重泵、钙链与压力-容积环（17.1–17.3） → 四个旋钮：前负荷、后负荷、收缩力与心率（17.4–17.8） → 整合与评估：四因素、冠脉与六个方向（17.9–17.12） → 把十二节压成一条状态机」走一遍本章判据 | 1235 | [`skill-17-cardiac-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/17-cardiac-function/outputs/skill-17-cardiac-function.md) |
+| prompt | 心脏功能：四个旋钮与一条钙的链条 · 提示词 | — | 1358 | [`prompt-17-cardiac-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/17-cardiac-function/outputs/prompt-17-cardiac-function.md) |
+| skill | 心脏功能：四个旋钮与一条钙的链条 | 心脏功能：四个旋钮与一条钙的链条——按「结构与周期：双重泵、钙链与压力-容积环（17.1–17.3） → 四个旋钮：前负荷、后负荷、收缩力与心率（17.4–17.8） → 整合与评估：四因素、冠脉与六个方向（17.9–17.12） → 四个旋钮的读数不是同一把尺子」走一遍本章判据 | 1256 | [`skill-17-cardiac-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/17-cardiac-function/outputs/skill-17-cardiac-function.md) |
 
 #### 第 18 章 · 心脏功能异常：四类失衡与一张正反馈网络
 
@@ -20504,8 +20504,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 心脏功能异常：四类失衡与一张正反馈网络 · 提示词 | — | 1241 | [`prompt-18-alterations-in-cardiac-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/18-alterations-in-cardiac-function/outputs/prompt-18-alterations-in-cardiac-function.md) |
-| skill | 心脏功能异常：四类失衡与一张正反馈网络 | 心脏功能异常：四类失衡与一张正反馈网络——按「框架与泵、节律：四类失衡的坐标（18.1–18.4） → 瓣膜与冠脉：压力负荷、容量负荷与两段失衡（18.5–18.8） → 其余入口与相互转化：分流、心包与方向线索（18.9–18.12） → 把十二节压成一张正反馈网络」走一遍本章判据 | 1155 | [`skill-18-alterations-in-cardiac-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/18-alterations-in-cardiac-function/outputs/skill-18-alterations-in-cardiac-function.md) |
+| prompt | 心脏功能异常：四类失衡与一张正反馈网络 · 提示词 | — | 1262 | [`prompt-18-alterations-in-cardiac-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/18-alterations-in-cardiac-function/outputs/prompt-18-alterations-in-cardiac-function.md) |
+| skill | 心脏功能异常：四类失衡与一张正反馈网络 | 心脏功能异常：四类失衡与一张正反馈网络——按「框架与泵、节律：四类失衡的坐标（18.1–18.4） → 瓣膜与冠脉：压力负荷、容量负荷与两段失衡（18.5–18.8） → 其余入口与相互转化：分流、心包与方向线索（18.9–18.12） → 四类失衡的坐标与相互转化」走一遍本章判据 | 1172 | [`skill-18-alterations-in-cardiac-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/18-alterations-in-cardiac-function/outputs/skill-18-alterations-in-cardiac-function.md) |
 
 #### 第 19 章 · 心力衰竭与心律失常
 
@@ -20513,8 +20513,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 心力衰竭与心律失常 · 提示词 | — | 1216 | [`prompt-19-heart-failure-and-dysrhythmias.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/19-heart-failure-and-dysrhythmias/outputs/prompt-19-heart-failure-and-dysrhythmias.md) |
-| skill | 心力衰竭与心律失常 | 心力衰竭与心律失常——按「定义与三层代偿：几何、神经体液与肥厚（19.1–19.4） → 代偿的反面：账本、重构与三条失代偿路径（19.5–19.7） → 临床表现与全身后果：两条主线与一个综合征（19.8–19.9） → 心律失常与闭环：类别、方向与互为因果（19.10–19.12）」走一遍本章判据 | 1139 | [`skill-19-heart-failure-and-dysrhythmias.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/19-heart-failure-and-dysrhythmias/outputs/skill-19-heart-failure-and-dysrhythmias.md) |
+| prompt | 心力衰竭与心律失常 · 提示词 | — | 1238 | [`prompt-19-heart-failure-and-dysrhythmias.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/19-heart-failure-and-dysrhythmias/outputs/prompt-19-heart-failure-and-dysrhythmias.md) |
+| skill | 心力衰竭与心律失常 | 心力衰竭与心律失常——按「定义与三层代偿：几何、神经体液与肥厚（19.1–19.4） → 代偿的反面：账本、重构与三条失代偿路径（19.5–19.7） → 临床表现与全身后果：两条主线与一个综合征（19.8–19.9） → 心律失常与闭环：类别、方向与互为因果（19.10–19.12）」走一遍本章判据 | 1157 | [`skill-19-heart-failure-and-dysrhythmias.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/19-heart-failure-and-dysrhythmias/outputs/skill-19-heart-failure-and-dysrhythmias.md) |
 
 #### 第 20 章 · 休克是灌注问题，血压还撑得住并不等于组织没有缺血
 
@@ -20522,8 +20522,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 休克是灌注问题，血压还撑得住并不等于组织没有缺血 · 提示词 | — | 1292 | [`prompt-20-shock.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/20-shock/outputs/prompt-20-shock.md) |
-| skill | 休克是灌注问题，血压还撑得住并不等于组织没有缺血 | 休克是灌注问题，血压还撑得住并不等于组织没有缺血——按「概念与主线：灌注、三要素与环节链（20.1–20.3） → 从组织到微循环：三级后果与一个转折点（20.4–20.6） → 分期与分类：代偿窗口、代价到期与四类入口（20.7–20.9） → 器官与床旁：多器官障碍、拼图与回指（20.10–20.12）」走一遍本章判据 | 1175 | [`skill-20-shock.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/20-shock/outputs/skill-20-shock.md) |
+| prompt | 休克是灌注问题，血压还撑得住并不等于组织没有缺血 · 提示词 | — | 1314 | [`prompt-20-shock.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/20-shock/outputs/prompt-20-shock.md) |
+| skill | 休克是灌注问题，血压还撑得住并不等于组织没有缺血 | 休克是灌注问题，血压还撑得住并不等于组织没有缺血——按「概念与主线：灌注、三要素与环节链（20.1–20.3） → 从组织到微循环：三级后果与一个转折点（20.4–20.6） → 分期与分类：代偿窗口、代价到期与四类入口（20.7–20.9） → 器官与床旁：多器官障碍、拼图与回指（20.10–20.12）」走一遍本章判据 | 1193 | [`skill-20-shock.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/20-shock/outputs/skill-20-shock.md) |
 
 #### 第 21 章 · 呼吸功能与气体交换异常
 
@@ -20531,8 +20531,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 呼吸功能与气体交换异常 · 提示词 | — | 1225 | [`prompt-21-respiratory-function-and-alterations-in-gas-exchange.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/21-respiratory-function-and-alterations-in-gas-exchange/outputs/prompt-21-respiratory-function-and-alterations-in-gas-exchange.md) |
-| skill | 呼吸功能与气体交换异常 | 呼吸功能与气体交换异常——按「工序的前四段：通气、张力与两种受限（21.1–21.4） → 交换与匹配：弥散、肺循环与 V/Q 比（21.5–21.7） → 调节与两类失败：感受器、低氧与二氧化碳（21.8–21.10） → 评估与支持：看听测，以及泵、气、路（21.11–21.12）」走一遍本章判据 | 1168 | [`skill-21-respiratory-function-and-alterations-in-gas-exchange.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/21-respiratory-function-and-alterations-in-gas-exchange/outputs/skill-21-respiratory-function-and-alterations-in-gas-exchange.md) |
+| prompt | 呼吸功能与气体交换异常 · 提示词 | — | 1247 | [`prompt-21-respiratory-function-and-alterations-in-gas-exchange.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/21-respiratory-function-and-alterations-in-gas-exchange/outputs/prompt-21-respiratory-function-and-alterations-in-gas-exchange.md) |
+| skill | 呼吸功能与气体交换异常 | 呼吸功能与气体交换异常——按「工序的前四段：通气、张力与两种受限（21.1–21.4） → 交换与匹配：弥散、肺循环与 V/Q 比（21.5–21.7） → 调节与两类失败：感受器、低氧与二氧化碳（21.8–21.10） → 评估与支持：看听测，以及泵、气、路（21.11–21.12）」走一遍本章判据 | 1186 | [`skill-21-respiratory-function-and-alterations-in-gas-exchange.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/21-respiratory-function-and-alterations-in-gas-exchange/outputs/skill-21-respiratory-function-and-alterations-in-gas-exchange.md) |
 
 #### 第 22 章 · 阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转
 
@@ -20540,8 +20540,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转 · 提示词 | — | 1313 | [`prompt-22-obstructive-pulmonary-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/22-obstructive-pulmonary-disorders/outputs/prompt-22-obstructive-pulmonary-disorders.md) |
-| skill | 阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转 | 阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转——按「为什么在呼气相暴露：两条轴与四次方关系（22.1–22.3） → 三种病：哮喘两时相、两个转折与慢阻肺（22.4–22.6） → 结构与清除：等压点、支扩与三个阶段（22.7–22.9） → 汇聚与对照：全身效应、三层评估与阻塞对限制（22.10–22.12）」走一遍本章判据 | 1219 | [`skill-22-obstructive-pulmonary-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/22-obstructive-pulmonary-disorders/outputs/skill-22-obstructive-pulmonary-disorders.md) |
+| prompt | 阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转 · 提示词 | — | 1335 | [`prompt-22-obstructive-pulmonary-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/22-obstructive-pulmonary-disorders/outputs/prompt-22-obstructive-pulmonary-disorders.md) |
+| skill | 阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转 | 阻塞性肺疾病：气流受限总在呼气相暴露，喘鸣消失不是好转——按「为什么在呼气相暴露：两条轴与四次方关系（22.1–22.3） → 三种病：哮喘两时相、两个转折与慢阻肺（22.4–22.6） → 结构与清除：等压点、支扩与三个阶段（22.7–22.9） → 汇聚与对照：全身效应、三层评估与阻塞对限制（22.10–22.12）」走一遍本章判据 | 1237 | [`skill-22-obstructive-pulmonary-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/22-obstructive-pulmonary-disorders/outputs/skill-22-obstructive-pulmonary-disorders.md) |
 
 #### 第 23 章 · 限制性肺疾病：装不下的六个位置
 
@@ -20549,8 +20549,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 限制性肺疾病：装不下的六个位置 · 提示词 | — | 1299 | [`prompt-23-restrictive-pulmonary-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/23-restrictive-pulmonary-disorders/outputs/prompt-23-restrictive-pulmonary-disorders.md) |
-| skill | 限制性肺疾病：装不下的六个位置 | 限制性肺疾病：装不下的六个位置——按「六类共用一个结论：先定位置，再谈力学（23.1–23.4） → 腔外与胸膜：平衡被打破，壳与泵（23.5–23.7） → 三层账与床旁：容积、力学、交换（23.8–23.10） → 讲义小节：逐条落位」走一遍本章判据 | 1217 | [`skill-23-restrictive-pulmonary-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/23-restrictive-pulmonary-disorders/outputs/skill-23-restrictive-pulmonary-disorders.md) |
+| prompt | 限制性肺疾病：装不下的六个位置 · 提示词 | — | 1324 | [`prompt-23-restrictive-pulmonary-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/23-restrictive-pulmonary-disorders/outputs/prompt-23-restrictive-pulmonary-disorders.md) |
+| skill | 限制性肺疾病：装不下的六个位置 | 限制性肺疾病：装不下的六个位置——按「六类共用一个结论：先定位置，再谈力学（23.1–23.4） → 腔外与胸膜：平衡被打破，壳与泵（23.5–23.7） → 三层账与床旁：容积、力学、交换（23.8–23.10） → 三层账为什么不能互相替代」走一遍本章判据 | 1238 | [`skill-23-restrictive-pulmonary-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/23-restrictive-pulmonary-disorders/outputs/skill-23-restrictive-pulmonary-disorders.md) |
 
 #### 第 24 章 · 水电解质稳态与失衡：两个轴，一条出口
 
@@ -20558,8 +20558,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 水电解质稳态与失衡：两个轴，一条出口 · 提示词 | — | 1230 | [`prompt-24-fluid-and-electrolyte-homeostasis-and-imbalances.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/24-fluid-and-electrolyte-homeostasis-and-imbalances/outputs/prompt-24-fluid-and-electrolyte-homeostasis-and-imbalances.md) |
-| skill | 水电解质稳态与失衡：两个轴，一条出口 | 水电解质稳态与失衡：两个轴，一条出口——按「先分腔室与轴：渗透压、两套回路与两个正交轴（24.1–24.4） → 四种失衡的读法：容量、渗透、钾与钙镁（24.5–24.11） → 互作与落地：心肾、四问与生命周期（24.12–24.14） → 讲义小节：逐条落位」走一遍本章判据 | 1162 | [`skill-24-fluid-and-electrolyte-homeostasis-and-imbalances.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/24-fluid-and-electrolyte-homeostasis-and-imbalances/outputs/skill-24-fluid-and-electrolyte-homeostasis-and-imbalances.md) |
+| prompt | 水电解质稳态与失衡：两个轴，一条出口 · 提示词 | — | 1252 | [`prompt-24-fluid-and-electrolyte-homeostasis-and-imbalances.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/24-fluid-and-electrolyte-homeostasis-and-imbalances/outputs/prompt-24-fluid-and-electrolyte-homeostasis-and-imbalances.md) |
+| skill | 水电解质稳态与失衡：两个轴，一条出口 | 水电解质稳态与失衡：两个轴，一条出口——按「先分腔室与轴：渗透压、两套回路与两个正交轴（24.1–24.4） → 四种失衡的读法：容量、渗透、钾与钙镁（24.5–24.11） → 互作与落地：心肾、四问与生命周期（24.12–24.14） → 讲义小节：逐条落位」走一遍本章判据 | 1180 | [`skill-24-fluid-and-electrolyte-homeostasis-and-imbalances.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/24-fluid-and-electrolyte-homeostasis-and-imbalances/outputs/skill-24-fluid-and-electrolyte-homeostasis-and-imbalances.md) |
 
 #### 第 25 章 · 酸碱平衡与失衡：三道防线与一条方向判据
 
@@ -20567,8 +20567,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 酸碱平衡与失衡：三道防线与一条方向判据 · 提示词 | — | 1234 | [`prompt-25-acid-base-homeostasis-and-imbalances.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/25-acid-base-homeostasis-and-imbalances/outputs/prompt-25-acid-base-homeostasis-and-imbalances.md) |
-| skill | 酸碱平衡与失衡：三道防线与一条方向判据 | 酸碱平衡与失衡：三道防线与一条方向判据——按「两条线与三道防线：气体走肺、固定酸走肾（25.1–25.5） → 四个单纯型：一张表、两型代谢与两型呼吸（25.6–25.10） → 代偿与混合：方向判据、五步顺序与护理（25.11–25.13） → 讲义小节：逐条落位」走一遍本章判据 | 1153 | [`skill-25-acid-base-homeostasis-and-imbalances.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/25-acid-base-homeostasis-and-imbalances/outputs/skill-25-acid-base-homeostasis-and-imbalances.md) |
+| prompt | 酸碱平衡与失衡：三道防线与一条方向判据 · 提示词 | — | 1260 | [`prompt-25-acid-base-homeostasis-and-imbalances.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/25-acid-base-homeostasis-and-imbalances/outputs/prompt-25-acid-base-homeostasis-and-imbalances.md) |
+| skill | 酸碱平衡与失衡：三道防线与一条方向判据 | 酸碱平衡与失衡：三道防线与一条方向判据——按「两条线与三道防线：气体走肺、固定酸走肾（25.1–25.5） → 四个单纯型：一张表、两型代谢与两型呼吸（25.6–25.10） → 代偿与混合：方向判据、五步顺序与护理（25.11–25.13） → 五步判据的顺序为什么不能省」走一遍本章判据 | 1175 | [`skill-25-acid-base-homeostasis-and-imbalances.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/25-acid-base-homeostasis-and-imbalances/outputs/skill-25-acid-base-homeostasis-and-imbalances.md) |
 
 #### 第 26 章 · 肾脏功能：一条四环节的链，三组功能
 
@@ -20576,8 +20576,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肾脏功能：一条四环节的链，三组功能 · 提示词 | — | 1184 | [`prompt-26-renal-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/26-renal-function/outputs/prompt-26-renal-function.md) |
-| skill | 肾脏功能：一条四环节的链，三组功能 | 肾脏功能：一条四环节的链，三组功能——按「三组功能与滤过：三层膜、三个压力与自身调节（26.1–26.3） → 转运的四段：两条途径与三个部位（26.4–26.7） → 内分泌、排出与评估：四产物与方向（26.8–26.11） → 讲义小节：逐条落位」走一遍本章判据 | 1083 | [`skill-26-renal-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/26-renal-function/outputs/skill-26-renal-function.md) |
+| prompt | 肾脏功能：一条四环节的链，三组功能 · 提示词 | — | 1206 | [`prompt-26-renal-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/26-renal-function/outputs/prompt-26-renal-function.md) |
+| skill | 肾脏功能：一条四环节的链，三组功能 | 肾脏功能：一条四环节的链，三组功能——按「三组功能与滤过：三层膜、三个压力与自身调节（26.1–26.3） → 转运的四段：两条途径与三个部位（26.4–26.7） → 内分泌、排出与评估：四产物与方向（26.8–26.11） → 讲义小节：逐条落位」走一遍本章判据 | 1101 | [`skill-26-renal-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/26-renal-function/outputs/skill-26-renal-function.md) |
 
 #### 第 27 章 · 肾内疾病：先定部位，再定性质
 
@@ -20585,8 +20585,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肾内疾病：先定部位，再定性质 · 提示词 | — | 1146 | [`prompt-27-intrarenal-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/27-intrarenal-disorders/outputs/prompt-27-intrarenal-disorders.md) |
-| skill | 肾内疾病：先定部位，再定性质 | 肾内疾病：先定部位，再定性质——按「先定部位：四步、一枚关键词与五种综合征（27.1–27.3） → 两种综合征与一次归组：漏、破损与机制三组（27.4–27.6） → 其余三处与三问：小管间质、肾血管、梗阻（27.7–27.10） → 十章压成一条链」走一遍本章判据 | 1054 | [`skill-27-intrarenal-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/27-intrarenal-disorders/outputs/skill-27-intrarenal-disorders.md) |
+| prompt | 肾内疾病：先定部位，再定性质 · 提示词 | — | 1244 | [`prompt-27-intrarenal-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/27-intrarenal-disorders/outputs/prompt-27-intrarenal-disorders.md) |
+| skill | 肾内疾病：先定部位，再定性质 | 肾内疾病：先定部位，再定性质——按「先定部位：四步、一枚关键词与五种综合征（27.1–27.3） → 两种综合征与一次归组：漏、破损与机制三组（27.4–27.6） → 其余三处与三问：小管间质、肾血管、梗阻（27.7–27.10） → 四步定位的顺序为什么不能换」走一遍本章判据 | 1148 | [`skill-27-intrarenal-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/27-intrarenal-disorders/outputs/skill-27-intrarenal-disorders.md) |
 
 #### 第 28 章 · 急性肾损伤与慢性肾脏病：一条主线，两条时间轴
 
@@ -20594,8 +20594,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 急性肾损伤与慢性肾脏病：一条主线，两条时间轴 · 提示词 | — | 1192 | [`prompt-28-acute-kidney-injury-and-chronic-kidney-disease.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/28-acute-kidney-injury-and-chronic-kidney-disease/outputs/prompt-28-acute-kidney-injury-and-chronic-kidney-disease.md) |
-| skill | 急性肾损伤与慢性肾脏病：一条主线，两条时间轴 | 急性肾损伤与慢性肾脏病：一条主线，两条时间轴——按「一条主线两条轴：储备、代价与三类急性（28.1–28.3） → 急性段的内部与全身：四层机制、高钾与分期（28.4–28.6） → 慢性段的推进与替代：六条自我推进与三组功能（28.7–28.11） → 十一章压成一条链」走一遍本章判据 | 1118 | [`skill-28-acute-kidney-injury-and-chronic-kidney-disease.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/28-acute-kidney-injury-and-chronic-kidney-disease/outputs/skill-28-acute-kidney-injury-and-chronic-kidney-disease.md) |
+| prompt | 急性肾损伤与慢性肾脏病：一条主线，两条时间轴 · 提示词 | — | 1245 | [`prompt-28-acute-kidney-injury-and-chronic-kidney-disease.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/28-acute-kidney-injury-and-chronic-kidney-disease/outputs/prompt-28-acute-kidney-injury-and-chronic-kidney-disease.md) |
+| skill | 急性肾损伤与慢性肾脏病：一条主线，两条时间轴 | 急性肾损伤与慢性肾脏病：一条主线，两条时间轴——按「一条主线两条轴：储备、代价与三类急性（28.1–28.3） → 急性段的内部与全身：四层机制、高钾与分期（28.4–28.6） → 慢性段的推进与替代：六条自我推进与三组功能（28.7–28.11） → 储备与代价：一条主线的两个端点」走一遍本章判据 | 1167 | [`skill-28-acute-kidney-injury-and-chronic-kidney-disease.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/28-acute-kidney-injury-and-chronic-kidney-disease/outputs/skill-28-acute-kidney-injury-and-chronic-kidney-disease.md) |
 
 #### 第 29 章 · 下尿路疾病：一条分界线，三组症状
 
@@ -20603,8 +20603,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 下尿路疾病：一条分界线，三组症状 · 提示词 | — | 1231 | [`prompt-29-disorders-of-the-lower-urinary-tract.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/29-disorders-of-the-lower-urinary-tract/outputs/prompt-29-disorders-of-the-lower-urinary-tract.md) |
-| skill | 下尿路疾病：一条分界线，三组症状 | 下尿路疾病：一条分界线，三组症状——按「一条分界线与两套开关：三组症状的来源（29.1–29.3） → 梗阻及其后果：位置、BPH、潴留与感染（29.4–29.7） → 结石、神经源性与评估：一个物化框架与损伤平面（29.8–29.11） → 十一章压成一条链」走一遍本章判据 | 1153 | [`skill-29-disorders-of-the-lower-urinary-tract.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/29-disorders-of-the-lower-urinary-tract/outputs/skill-29-disorders-of-the-lower-urinary-tract.md) |
+| prompt | 下尿路疾病：一条分界线，三组症状 · 提示词 | — | 1226 | [`prompt-29-disorders-of-the-lower-urinary-tract.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/29-disorders-of-the-lower-urinary-tract/outputs/prompt-29-disorders-of-the-lower-urinary-tract.md) |
+| skill | 下尿路疾病：一条分界线，三组症状 | 下尿路疾病：一条分界线，三组症状——按「一条分界线与两套开关：三组症状的来源（29.1–29.3） → 梗阻及其后果：位置、BPH、潴留与感染（29.4–29.7） → 结石、神经源性与评估：一个物化框架与损伤平面（29.8–29.11） → 梗阻的判据顺序：位置先于程度」走一遍本章判据 | 1144 | [`skill-29-disorders-of-the-lower-urinary-tract.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/29-disorders-of-the-lower-urinary-tract/outputs/skill-29-disorders-of-the-lower-urinary-tract.md) |
 
 #### 第 30 章 · 男性生殖功能：一套解剖，三层调控
 
@@ -20612,8 +20612,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 男性生殖功能：一套解剖，三层调控 · 提示词 | — | 1105 | [`prompt-30-male-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/30-male-genital-and-reproductive-function/outputs/prompt-30-male-genital-and-reproductive-function.md) |
-| skill | 男性生殖功能：一套解剖，三层调控 | 男性生殖功能：一套解剖，三层调控——按「结构与发生：四部分、两种驱动与三段（30.1–30.3） → 隔离与调控：血睾屏障、附属腺与三级回路（30.4–30.6） → 效应与输出：慢效应、勃起射精与窗口（30.7–30.10） → 十章压成一条链」走一遍本章判据 | 1029 | [`skill-30-male-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/30-male-genital-and-reproductive-function/outputs/skill-30-male-genital-and-reproductive-function.md) |
+| prompt | 男性生殖功能：一套解剖，三层调控 · 提示词 | — | 1214 | [`prompt-30-male-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/30-male-genital-and-reproductive-function/outputs/prompt-30-male-genital-and-reproductive-function.md) |
+| skill | 男性生殖功能：一套解剖，三层调控 | 男性生殖功能：一套解剖，三层调控——按「结构与发生：四部分、两种驱动与三段（30.1–30.3） → 隔离与调控：血睾屏障、附属腺与三级回路（30.4–30.6） → 效应与输出：慢效应、勃起射精与窗口（30.7–30.10） → 三级回路的断点与代偿的代价」走一遍本章判据 | 1134 | [`skill-30-male-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/30-male-genital-and-reproductive-function/outputs/skill-30-male-genital-and-reproductive-function.md) |
 
 #### 第 31 章 · 男性生殖功能异常：先把表现放回六个类别
 
@@ -20621,8 +20621,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 男性生殖功能异常：先把表现放回六个类别 · 提示词 | — | 1159 | [`prompt-31-alterations-in-male-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/31-alterations-in-male-genital-and-reproductive-function/outputs/prompt-31-alterations-in-male-genital-and-reproductive-function.md) |
-| skill | 男性生殖功能异常：先把表现放回六个类别 | 男性生殖功能异常：先把表现放回六个类别——按「先归位：六类、激素轴与两种不足（31.1–31.3） → 梗阻与结构：不育三段、位置与前列腺三病（31.4–31.6） → 肿瘤、功能与感染：三条路径与五个维度（31.7–31.10） → 节级落位：讲义 31.1–31.10」走一遍本章判据 | 1095 | [`skill-31-alterations-in-male-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/31-alterations-in-male-genital-and-reproductive-function/outputs/skill-31-alterations-in-male-genital-and-reproductive-function.md) |
+| prompt | 男性生殖功能异常：先把表现放回六个类别 · 提示词 | — | 1268 | [`prompt-31-alterations-in-male-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/31-alterations-in-male-genital-and-reproductive-function/outputs/prompt-31-alterations-in-male-genital-and-reproductive-function.md) |
+| skill | 男性生殖功能异常：先把表现放回六个类别 | 男性生殖功能异常：先把表现放回六个类别——按「先归位：六类、激素轴与两种不足（31.1–31.3） → 梗阻与结构：不育三段、位置与前列腺三病（31.4–31.6） → 肿瘤、功能与感染：三条路径与五个维度（31.7–31.10） → 两种不足的判据：原发与继发」走一遍本章判据 | 1200 | [`skill-31-alterations-in-male-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/31-alterations-in-male-genital-and-reproductive-function/outputs/skill-31-alterations-in-male-genital-and-reproductive-function.md) |
 
 #### 第 32 章 · 女性生殖功能：一条周期性轴与它的读出器
 
@@ -20630,8 +20630,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 女性生殖功能：一条周期性轴与它的读出器 · 提示词 | — | 1151 | [`prompt-32-female-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/32-female-genital-and-reproductive-function/outputs/prompt-32-female-genital-and-reproductive-function.md) |
-| skill | 女性生殖功能：一条周期性轴与它的读出器 | 女性生殖功能：一条周期性轴与它的读出器——按「组成与卵泡：默认路径、只减不增与两次停滞（32.1–32.3） → 轴与读出器：一条流水线、两个方向与内膜（32.4–32.6） → 从管腔到分娩：三段管道、着床、适应与正反馈（32.7–32.11） → 节级落位：讲义 32.1–32.11」走一遍本章判据 | 1074 | [`skill-32-female-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/32-female-genital-and-reproductive-function/outputs/skill-32-female-genital-and-reproductive-function.md) |
+| prompt | 女性生殖功能：一条周期性轴与它的读出器 · 提示词 | — | 1210 | [`prompt-32-female-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/32-female-genital-and-reproductive-function/outputs/prompt-32-female-genital-and-reproductive-function.md) |
+| skill | 女性生殖功能：一条周期性轴与它的读出器 | 女性生殖功能：一条周期性轴与它的读出器——按「组成与卵泡：默认路径、只减不增与两次停滞（32.1–32.3） → 轴与读出器：一条流水线、两个方向与内膜（32.4–32.6） → 从管腔到分娩：三段管道、着床、适应与正反馈（32.7–32.11） → 只减不增与两次停滞：卵巢储备的判据」走一遍本章判据 | 1129 | [`skill-32-female-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/32-female-genital-and-reproductive-function/outputs/skill-32-female-genital-and-reproductive-function.md) |
 
 #### 第 33 章 · 女性生殖功能异常：五层排查、三源激素与一条因果环
 
@@ -20639,8 +20639,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 女性生殖功能异常：五层排查、三源激素与一条因果环 · 提示词 | — | 1163 | [`prompt-33-alterations-in-female-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/33-alterations-in-female-genital-and-reproductive-function/outputs/prompt-33-alterations-in-female-genital-and-reproductive-function.md) |
-| skill | 女性生殖功能异常：五层排查、三源激素与一条因果环 | 女性生殖功能异常：五层排查、三源激素与一条因果环——按「先分类再排查：六类、闭经五层与雄激素三源（33.1–33.3） → 四处病变：内异症、结构、盆底与四类肿瘤（33.4–33.7） → 妊娠与年龄：四个断点、不孕、围绝经与护理（33.8–33.11） → 节级落位：讲义 33.1–33.11」走一遍本章判据 | 1096 | [`skill-33-alterations-in-female-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/33-alterations-in-female-genital-and-reproductive-function/outputs/skill-33-alterations-in-female-genital-and-reproductive-function.md) |
+| prompt | 女性生殖功能异常：五层排查、三源激素与一条因果环 · 提示词 | — | 1225 | [`prompt-33-alterations-in-female-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/33-alterations-in-female-genital-and-reproductive-function/outputs/prompt-33-alterations-in-female-genital-and-reproductive-function.md) |
+| skill | 女性生殖功能异常：五层排查、三源激素与一条因果环 | 女性生殖功能异常：五层排查、三源激素与一条因果环——按「先分类再排查：六类、闭经五层与雄激素三源（33.1–33.3） → 四处病变：内异症、结构、盆底与四类肿瘤（33.4–33.7） → 妊娠与年龄：四个断点、不孕、围绝经与护理（33.8–33.11） → 四个断点的排查顺序」走一遍本章判据 | 1154 | [`skill-33-alterations-in-female-genital-and-reproductive-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/33-alterations-in-female-genital-and-reproductive-function/outputs/skill-33-alterations-in-female-genital-and-reproductive-function.md) |
 
 #### 第 34 章 · 性传播感染：四层屏障、一条上行链与六类防控
 
@@ -20648,8 +20648,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 性传播感染：四层屏障、一条上行链与六类防控 · 提示词 | — | 1181 | [`prompt-34-sexually-transmitted-infections.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/34-sexually-transmitted-infections/outputs/prompt-34-sexually-transmitted-infections.md) |
-| skill | 性传播感染：四层屏障、一条上行链与六类防控 | 性传播感染：四层屏障、一条上行链与六类防控——按「词与屏障：四层防线为何会被突破（34.1–34.3） → 上行与长期后果：瘢痕、无症状与再感染（34.4–34.7） → 逃逸、传播与防控：五种策略到六类互补（34.8–34.11） → 节级落位：讲义 34.1–34.11」走一遍本章判据 | 1093 | [`skill-34-sexually-transmitted-infections.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/34-sexually-transmitted-infections/outputs/skill-34-sexually-transmitted-infections.md) |
+| prompt | 性传播感染：四层屏障、一条上行链与六类防控 · 提示词 | — | 1217 | [`prompt-34-sexually-transmitted-infections.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/34-sexually-transmitted-infections/outputs/prompt-34-sexually-transmitted-infections.md) |
+| skill | 性传播感染：四层屏障、一条上行链与六类防控 | 性传播感染：四层屏障、一条上行链与六类防控——按「词与屏障：四层防线为何会被突破（34.1–34.3） → 上行与长期后果：瘢痕、无症状与再感染（34.4–34.7） → 逃逸、传播与防控：五种策略到六类互补（34.8–34.11） → 无症状占比为什么改变判据」走一遍本章判据 | 1125 | [`skill-34-sexually-transmitted-infections.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/34-sexually-transmitted-infections/outputs/skill-34-sexually-transmitted-infections.md) |
 
 #### 第 35 章 · 胃肠功能：四类功能、一条调控链与从症状反推环节
 
@@ -20657,8 +20657,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 胃肠功能：四类功能、一条调控链与从症状反推环节 · 提示词 | — | 1201 | [`prompt-35-gastrointestinal-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/35-gastrointestinal-function/outputs/prompt-35-gastrointestinal-function.md) |
-| skill | 胃肠功能：四类功能、一条调控链与从症状反推环节 | 胃肠功能：四类功能、一条调控链与从症状反推环节——按「一条链上的三层：运动、括约肌与四类功能（35.1–35.3） → 分泌与吸收：三促三抑、酶与溶媒体积、吸收地图（35.4–35.6） → 屏障与整合：四层、脑-肠轴与餐后（35.7–35.9） → 节级落位：讲义 35.1–35.10」走一遍本章判据 | 1105 | [`skill-35-gastrointestinal-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/35-gastrointestinal-function/outputs/skill-35-gastrointestinal-function.md) |
+| prompt | 胃肠功能：四类功能、一条调控链与从症状反推环节 · 提示词 | — | 1275 | [`prompt-35-gastrointestinal-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/35-gastrointestinal-function/outputs/prompt-35-gastrointestinal-function.md) |
+| skill | 胃肠功能：四类功能、一条调控链与从症状反推环节 | 胃肠功能：四类功能、一条调控链与从症状反推环节——按「一条链上的三层：运动、括约肌与四类功能（35.1–35.3） → 分泌与吸收：三促三抑、酶与溶媒体积、吸收地图（35.4–35.6） → 屏障与整合：四层、脑-肠轴与餐后（35.7–35.9） → 三层结构为什么按顺序读」走一遍本章判据 | 1175 | [`skill-35-gastrointestinal-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/35-gastrointestinal-function/outputs/skill-35-gastrointestinal-function.md) |
 
 #### 第 36 章 · 胃肠疾病：三类机制、一个深度对应与四种分型
 
@@ -20666,8 +20666,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 胃肠疾病：三类机制、一个深度对应与四种分型 · 提示词 | — | 1196 | [`prompt-36-gastrointestinal-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/36-gastrointestinal-disorders/outputs/prompt-36-gastrointestinal-disorders.md) |
-| skill | 胃肠疾病：三类机制、一个深度对应与四种分型 | 胃肠疾病：三类机制、一个深度对应与四种分型——按「坐标与深度：三类机制、损伤层次与食管两端（36.1–36.3） → 四处常见病变：溃疡、幽门螺杆菌、IBD 与梗阻（36.4–36.7） → 症状与结局：功能性、吸收、腹泻便秘与出血（36.8–36.12） → 节级落位：讲义 36.1–36.12」走一遍本章判据 | 1103 | [`skill-36-gastrointestinal-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/36-gastrointestinal-disorders/outputs/skill-36-gastrointestinal-disorders.md) |
+| prompt | 胃肠疾病：三类机制、一个深度对应与四种分型 · 提示词 | — | 1211 | [`prompt-36-gastrointestinal-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/36-gastrointestinal-disorders/outputs/prompt-36-gastrointestinal-disorders.md) |
+| skill | 胃肠疾病：三类机制、一个深度对应与四种分型 | 胃肠疾病：三类机制、一个深度对应与四种分型——按「坐标与深度：三类机制、损伤层次与食管两端（36.1–36.3） → 四处常见病变：溃疡、幽门螺杆菌、IBD 与梗阻（36.4–36.7） → 症状与结局：功能性、吸收、腹泻便秘与出血（36.8–36.12） → 损伤层次与症状的对应」走一遍本章判据 | 1114 | [`skill-36-gastrointestinal-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/36-gastrointestinal-disorders/outputs/skill-36-gastrointestinal-disorders.md) |
 
 #### 第 37 章 · 胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位
 
@@ -20675,8 +20675,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位 · 提示词 | — | 1291 | [`prompt-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas/outputs/prompt-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md) |
-| skill | 胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位 | 胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位——按「胆汁与成石：三样溶质、一紧一松与三要素（37.1–37.3） → 从绞痛到脓毒症：黄疸定位与三道保险（37.4–37.7） → 后果与线索：四条后果线、纤维化与安静的定位（37.8–37.11） → 节级落位：讲义 37.1–37.11」走一遍本章判据 | 1227 | [`skill-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas/outputs/skill-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md) |
+| prompt | 胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位 · 提示词 | — | 1305 | [`prompt-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas/outputs/prompt-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md) |
+| skill | 胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位 | 胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位——按「胆汁与成石：三样溶质、一紧一松与三要素（37.1–37.3） → 从绞痛到脓毒症：黄疸定位与三道保险（37.4–37.7） → 后果与线索：四条后果线、纤维化与安静的定位（37.8–37.11） → 三样溶质与一紧一松」走一遍本章判据 | 1237 | [`skill-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas/outputs/skill-37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas.md) |
 
 #### 第 38 章 · 肝脏疾病：四条主线、两条后果线与一个可逆窗口
 
@@ -20684,8 +20684,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肝脏疾病：四条主线、两条后果线与一个可逆窗口 · 提示词 | — | 1162 | [`prompt-38-liver-diseases.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/38-liver-diseases/outputs/prompt-38-liver-diseases.md) |
-| skill | 肝脏疾病：四条主线、两条后果线与一个可逆窗口 | 肝脏疾病：四条主线、两条后果线与一个可逆窗口——按「四条主线：结构、合成、解毒与胆汁（38.1–38.4） → 门脉与共同通路：阻力乘流量与可逆窗口（38.5–38.7） → 两条后果线与叠加因素：门脉高压、脑病与脂肪肝（38.8–38.12） → 节级落位：讲义 38.1–38.12」走一遍本章判据 | 1056 | [`skill-38-liver-diseases.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/38-liver-diseases/outputs/skill-38-liver-diseases.md) |
+| prompt | 肝脏疾病：四条主线、两条后果线与一个可逆窗口 · 提示词 | — | 1247 | [`prompt-38-liver-diseases.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/38-liver-diseases/outputs/prompt-38-liver-diseases.md) |
+| skill | 肝脏疾病：四条主线、两条后果线与一个可逆窗口 | 肝脏疾病：四条主线、两条后果线与一个可逆窗口——按「四条主线：结构、合成、解毒与胆汁（38.1–38.4） → 门脉与共同通路：阻力乘流量与可逆窗口（38.5–38.7） → 两条后果线与叠加因素：门脉高压、脑病与脂肪肝（38.8–38.12） → 四条主线的代偿次序」走一遍本章判据 | 1137 | [`skill-38-liver-diseases.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/38-liver-diseases/outputs/skill-38-liver-diseases.md) |
 
 #### 第 39 章 · 内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法
 
@@ -20693,8 +20693,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法 · 提示词 | — | 1247 | [`prompt-39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation/outputs/prompt-39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation.md) |
-| skill | 内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法 | 内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法——按「两层整合与两类受体：化学主线与一条伏笔（39.1–39.3） → 垂体与轴：门脉、储存式释放与三层反馈（39.4–39.6） → 反馈之外：四个维度、转运清除与反应性（39.7–39.9） → 判读与整合：五种情形、五层评估与三系统（39.10–39.13）」走一遍本章判据 | 1191 | [`skill-39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation/outputs/skill-39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation.md) |
+| prompt | 内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法 · 提示词 | — | 1269 | [`prompt-39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation/outputs/prompt-39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation.md) |
+| skill | 内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法 | 内分泌生理与下丘脑-垂体调控机制：两层整合、三级轴与五种读法——按「两层整合与两类受体：化学主线与一条伏笔（39.1–39.3） → 垂体与轴：门脉、储存式释放与三层反馈（39.4–39.6） → 反馈之外：四个维度、转运清除与反应性（39.7–39.9） → 判读与整合：五种情形、五层评估与三系统（39.10–39.13）」走一遍本章判据 | 1209 | [`skill-39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation/outputs/skill-39-endocrine-physiology-and-mechanisms-of-hypothalamic-pituitary-regulation.md) |
 
 #### 第 40 章 · 内分泌功能紊乱：四种型态、一张定位表与五种急症
 
@@ -20702,8 +20702,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内分泌功能紊乱：四种型态、一张定位表与五种急症 · 提示词 | — | 1198 | [`prompt-40-disorders-of-endocrine-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/40-disorders-of-endocrine-function/outputs/prompt-40-disorders-of-endocrine-function.md) |
-| skill | 内分泌功能紊乱：四种型态、一张定位表与五种急症 | 内分泌功能紊乱：四种型态、一张定位表与五种急症——按「四种型态：亢进、减退与被读反的抵抗（40.1–40.4） → 一张定位表落在四个腺体：垂体、甲状腺、肾上腺与钙磷（40.5–40.9） → 应激与评估：双向放大与七条原则（40.10–40.11） → 节级落位：讲义 40.1–40.11」走一遍本章判据 | 1108 | [`skill-40-disorders-of-endocrine-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/40-disorders-of-endocrine-function/outputs/skill-40-disorders-of-endocrine-function.md) |
+| prompt | 内分泌功能紊乱：四种型态、一张定位表与五种急症 · 提示词 | — | 1216 | [`prompt-40-disorders-of-endocrine-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/40-disorders-of-endocrine-function/outputs/prompt-40-disorders-of-endocrine-function.md) |
+| skill | 内分泌功能紊乱：四种型态、一张定位表与五种急症 | 内分泌功能紊乱：四种型态、一张定位表与五种急症——按「四种型态：亢进、减退与被读反的抵抗（40.1–40.4） → 一张定位表落在四个腺体：垂体、甲状腺、肾上腺与钙磷（40.5–40.9） → 应激与评估：双向放大与七条原则（40.10–40.11） → 定位表的三种型态与一处读反」走一遍本章判据 | 1122 | [`skill-40-disorders-of-endocrine-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/40-disorders-of-endocrine-function/outputs/skill-40-disorders-of-endocrine-function.md) |
 
 #### 第 41 章 · 糖尿病：一个不对称结构、三条环节与两类血管
 
@@ -20711,8 +20711,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 糖尿病：一个不对称结构、三条环节与两类血管 · 提示词 | — | 1269 | [`prompt-41-diabetes-mellitus.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/41-diabetes-mellitus/outputs/prompt-41-diabetes-mellitus.md) |
-| skill | 糖尿病：一个不对称结构、三条环节与两类血管 | 糖尿病：一个不对称结构、三条环节与两类血管——按「不对称的调控：四促四抑、β 细胞与肠促胰素（41.1–41.4） → 三环节与两种自然史：从分型到两种失代偿（41.5–41.8） → 后果与管理：两类血管、足、低血糖与生命周期（41.9–41.12） → 节级落位：讲义 41.1–41.12」走一遍本章判据 | 1167 | [`skill-41-diabetes-mellitus.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/41-diabetes-mellitus/outputs/skill-41-diabetes-mellitus.md) |
+| prompt | 糖尿病：一个不对称结构、三条环节与两类血管 · 提示词 | — | 1291 | [`prompt-41-diabetes-mellitus.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/41-diabetes-mellitus/outputs/prompt-41-diabetes-mellitus.md) |
+| skill | 糖尿病：一个不对称结构、三条环节与两类血管 | 糖尿病：一个不对称结构、三条环节与两类血管——按「不对称的调控：四促四抑、β 细胞与肠促胰素（41.1–41.4） → 三环节与两种自然史：从分型到两种失代偿（41.5–41.8） → 后果与管理：两类血管、足、低血糖与生命周期（41.9–41.12） → 节级落位：讲义 41.1–41.12」走一遍本章判据 | 1185 | [`skill-41-diabetes-mellitus.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/41-diabetes-mellitus/outputs/skill-41-diabetes-mellitus.md) |
 
 #### 第 42 章 · 代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链
 
@@ -20720,8 +20720,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链 · 提示词 | — | 1187 | [`prompt-42-alterations-in-metabolism-and-nutrition.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/42-alterations-in-metabolism-and-nutrition/outputs/prompt-42-alterations-in-metabolism-and-nutrition.md) |
-| skill | 代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链 | 代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链——按「一个会防守的调定点：中枢、肥胖与代谢综合征（42.1–42.4） → 两种代谢模式与再喂养：燃料切换与一个核心（42.5–42.8） → 过剩、评估与干预：一个比值的局限与两个极端（42.9–42.12） → 节级落位：讲义 42.1–42.12」走一遍本章判据 | 1101 | [`skill-42-alterations-in-metabolism-and-nutrition.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/42-alterations-in-metabolism-and-nutrition/outputs/skill-42-alterations-in-metabolism-and-nutrition.md) |
+| prompt | 代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链 · 提示词 | — | 1209 | [`prompt-42-alterations-in-metabolism-and-nutrition.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/42-alterations-in-metabolism-and-nutrition/outputs/prompt-42-alterations-in-metabolism-and-nutrition.md) |
+| skill | 代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链 | 代谢与营养异常：一个调定点、两种代谢模式与一条再喂养链——按「一个会防守的调定点：中枢、肥胖与代谢综合征（42.1–42.4） → 两种代谢模式与再喂养：燃料切换与一个核心（42.5–42.8） → 过剩、评估与干预：一个比值的局限与两个极端（42.9–42.12） → 节级落位：讲义 42.1–42.12」走一遍本章判据 | 1119 | [`skill-42-alterations-in-metabolism-and-nutrition.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/42-alterations-in-metabolism-and-nutrition/outputs/skill-42-alterations-in-metabolism-and-nutrition.md) |
 
 #### 第 43 章 · 神经系统结构与功能：一张由缺损反推部位的定位图
 
@@ -20729,8 +20729,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 神经系统结构与功能：一张由缺损反推部位的定位图 · 提示词 | — | 1284 | [`prompt-43-structure-and-function-of-the-nervous-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/43-structure-and-function-of-the-nervous-system/outputs/prompt-43-structure-and-function-of-the-nervous-system.md) |
-| skill | 神经系统结构与功能：一张由缺损反推部位的定位图 | 神经系统结构与功能：一张由缺损反推部位的定位图——按「坐标系与信号：两条轴、四个环节与髓鞘（43.1–43.6） → 物理约束与评估：供给、腔室、屏障与骨架（43.7–43.10） → 把十节压成一张图」走一遍本章判据 | 1207 | [`skill-43-structure-and-function-of-the-nervous-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/43-structure-and-function-of-the-nervous-system/outputs/skill-43-structure-and-function-of-the-nervous-system.md) |
+| prompt | 神经系统结构与功能：一张由缺损反推部位的定位图 · 提示词 | — | 1311 | [`prompt-43-structure-and-function-of-the-nervous-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/43-structure-and-function-of-the-nervous-system/outputs/prompt-43-structure-and-function-of-the-nervous-system.md) |
+| skill | 神经系统结构与功能：一张由缺损反推部位的定位图 | 神经系统结构与功能：一张由缺损反推部位的定位图——按「坐标系与信号：两条轴、四个环节与髓鞘（43.1–43.6） → 物理约束与评估：供给、腔室、屏障与骨架（43.7–43.10） → 四条物理约束的顺序 → 定位判据的两条轴」走一遍本章判据 | 1230 | [`skill-43-structure-and-function-of-the-nervous-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/43-structure-and-function-of-the-nervous-system/outputs/skill-43-structure-and-function-of-the-nervous-system.md) |
 
 #### 第 44 章 · 脑功能急性疾病：一条链，四个干预点
 
@@ -20738,8 +20738,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脑功能急性疾病：一条链，四个干预点 · 提示词 | — | 1227 | [`prompt-44-acute-disorders-of-brain-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/44-acute-disorders-of-brain-function/outputs/prompt-44-acute-disorders-of-brain-function.md) |
-| skill | 脑功能急性疾病：一条链，四个干预点 | 脑功能急性疾病：一条链，四个干预点——按「一条链与两个入口：缺血与出血（44.1–44.4） → 压力、感染与落地：三道推力与评估（44.5–44.12） → 把十二节压成一条链」走一遍本章判据 | 1145 | [`skill-44-acute-disorders-of-brain-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/44-acute-disorders-of-brain-function/outputs/skill-44-acute-disorders-of-brain-function.md) |
+| prompt | 脑功能急性疾病：一条链，四个干预点 · 提示词 | — | 1295 | [`prompt-44-acute-disorders-of-brain-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/44-acute-disorders-of-brain-function/outputs/prompt-44-acute-disorders-of-brain-function.md) |
+| skill | 脑功能急性疾病：一条链，四个干预点 | 脑功能急性疾病：一条链，四个干预点——按「一条链与两个入口：缺血与出血（44.1–44.4） → 压力、感染与落地：三道推力与评估（44.5–44.12） → 缺血与出血的共同通路与分界 → 三道推力的先后与代偿的天花板」走一遍本章判据 | 1209 | [`skill-44-acute-disorders-of-brain-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/44-acute-disorders-of-brain-function/outputs/skill-44-acute-disorders-of-brain-function.md) |
 
 #### 第 45 章 · 慢性神经功能障碍：部位与储备，而不是时间与压力
 
@@ -20747,8 +20747,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 慢性神经功能障碍：部位与储备，而不是时间与压力 · 提示词 | — | 1253 | [`prompt-45-chronic-disorders-of-neurologic-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/45-chronic-disorders-of-neurologic-function/outputs/prompt-45-chronic-disorders-of-neurologic-function.md) |
-| skill | 慢性神经功能障碍：部位与储备，而不是时间与压力 | 慢性神经功能障碍：部位与储备，而不是时间与压力——按「换掉变量：变性五处与脱髓鞘（45.1–45.7） → 账与分界：癫痫的兴奋抑制账与继发因素（45.8–45.11） → 把十一节压成一张图」走一遍本章判据 | 1172 | [`skill-45-chronic-disorders-of-neurologic-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/45-chronic-disorders-of-neurologic-function/outputs/skill-45-chronic-disorders-of-neurologic-function.md) |
+| prompt | 慢性神经功能障碍：部位与储备，而不是时间与压力 · 提示词 | — | 1331 | [`prompt-45-chronic-disorders-of-neurologic-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/45-chronic-disorders-of-neurologic-function/outputs/prompt-45-chronic-disorders-of-neurologic-function.md) |
+| skill | 慢性神经功能障碍：部位与储备，而不是时间与压力 | 慢性神经功能障碍：部位与储备，而不是时间与压力——按「换掉变量：变性五处与脱髓鞘（45.1–45.7） → 账与分界：癫痫的兴奋抑制账与继发因素（45.8–45.11） → 变性五处的共同骨架 → 癫痫的兴奋抑制账与继发因素」走一遍本章判据 | 1246 | [`skill-45-chronic-disorders-of-neurologic-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/45-chronic-disorders-of-neurologic-function/outputs/skill-45-chronic-disorders-of-neurologic-function.md) |
 
 #### 第 46 章 · 特殊感觉功能异常：缺损的形状就是定位器
 
@@ -20756,8 +20756,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 特殊感觉功能异常：缺损的形状就是定位器 · 提示词 | — | 1274 | [`prompt-46-alterations-in-special-sensory-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/46-alterations-in-special-sensory-function/outputs/prompt-46-alterations-in-special-sensory-function.md) |
-| skill | 特殊感觉功能异常：缺损的形状就是定位器 | 特殊感觉功能异常：缺损的形状就是定位器——按「共用的骨架与两种距离觉：视觉与听觉（46.1–46.5） → 平衡、化学觉与补偿：前庭、嗅味、剥夺与沟通（46.6–46.10） → 把十节压成一张图」走一遍本章判据 | 1196 | [`skill-46-alterations-in-special-sensory-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/46-alterations-in-special-sensory-function/outputs/skill-46-alterations-in-special-sensory-function.md) |
+| prompt | 特殊感觉功能异常：缺损的形状就是定位器 · 提示词 | — | 1334 | [`prompt-46-alterations-in-special-sensory-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/46-alterations-in-special-sensory-function/outputs/prompt-46-alterations-in-special-sensory-function.md) |
+| skill | 特殊感觉功能异常：缺损的形状就是定位器 | 特殊感觉功能异常：缺损的形状就是定位器——按「共用的骨架与两种距离觉：视觉与听觉（46.1–46.5） → 平衡、化学觉与补偿：前庭、嗅味、剥夺与沟通（46.6–46.10） → 剥夺与补偿的边界 → 把十节压成一张图」走一遍本章判据 | 1252 | [`skill-46-alterations-in-special-sensory-function.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/46-alterations-in-special-sensory-function/outputs/skill-46-alterations-in-special-sensory-function.md) |
 
 #### 第 47 章 · 疼痛：四环节、两级敏化与一条从症状到疾病的转弯
 
@@ -20765,8 +20765,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 疼痛：四环节、两级敏化与一条从症状到疾病的转弯 · 提示词 | — | 1205 | [`prompt-47-pain.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/47-pain/outputs/prompt-47-pain.md) |
-| skill | 疼痛：四环节、两级敏化与一条从症状到疾病的转弯 | 疼痛：四环节、两级敏化与一条从症状到疾病的转弯——按「四环节的前三段：转导、传导与一条背角（47.1–47.3） → 整合与敏化：矩阵、下行闸门与四级改变（47.4–47.6） → 分类、评估与管理：五类、自述与按机制分层（47.7–47.11） → 节级落位：讲义 47.1–47.11」走一遍本章判据 | 1088 | [`skill-47-pain.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/47-pain/outputs/skill-47-pain.md) |
+| prompt | 疼痛：四环节、两级敏化与一条从症状到疾病的转弯 · 提示词 | — | 1232 | [`prompt-47-pain.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/47-pain/outputs/prompt-47-pain.md) |
+| skill | 疼痛：四环节、两级敏化与一条从症状到疾病的转弯 | 疼痛：四环节、两级敏化与一条从症状到疾病的转弯——按「四环节的前三段：转导、传导与一条背角（47.1–47.3） → 整合与敏化：矩阵、下行闸门与四级改变（47.4–47.6） → 分类、评估与管理：五类、自述与按机制分层（47.7–47.11） → 按机制分层的顺序」走一遍本章判据 | 1111 | [`skill-47-pain.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/47-pain/outputs/skill-47-pain.md) |
 
 #### 第 48 章 · 精神心理健康障碍：三层整合、五个维度与一条去污名化的边界
 
@@ -20774,8 +20774,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 精神心理健康障碍：三层整合、五个维度与一条去污名化的边界 · 提示词 | — | 1197 | [`prompt-48-mental-health-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/48-mental-health-disorders/outputs/prompt-48-mental-health-disorders.md) |
-| skill | 精神心理健康障碍：三层整合、五个维度与一条去污名化的边界 | 精神心理健康障碍：三层整合、五个维度与一条去污名化的边界——按「三层整合与描述优先：五个维度与分类边界（48.1–48.4） → 从易感到底物：阈值、单胺、兴奋抑制与环路（48.5–48.8） → 慢性应激与调节层：轴、可塑性、炎症与睡眠（48.9–48.12） → 三类常见入口：创伤、物质与身心双向（48.13–48.15）」走一遍本章判据 | 1093 | [`skill-48-mental-health-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/48-mental-health-disorders/outputs/skill-48-mental-health-disorders.md) |
+| prompt | 精神心理健康障碍：三层整合、五个维度与一条去污名化的边界 · 提示词 | — | 1220 | [`prompt-48-mental-health-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/48-mental-health-disorders/outputs/prompt-48-mental-health-disorders.md) |
+| skill | 精神心理健康障碍：三层整合、五个维度与一条去污名化的边界 | 精神心理健康障碍：三层整合、五个维度与一条去污名化的边界——按「三层整合与描述优先：五个维度与分类边界（48.1–48.4） → 从易感到底物：阈值、单胺、兴奋抑制与环路（48.5–48.8） → 慢性应激与调节层：轴、可塑性、炎症与睡眠（48.9–48.12） → 三类常见入口：创伤、物质与身心双向（48.13–48.15）」走一遍本章判据 | 1112 | [`skill-48-mental-health-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/48-mental-health-disorders/outputs/skill-48-mental-health-disorders.md) |
 
 #### 第 49 章 · 骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点
 
@@ -20783,8 +20783,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点 · 提示词 | — | 1225 | [`prompt-49-structure-and-function-of-the-musculoskeletal-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/49-structure-and-function-of-the-musculoskeletal-system/outputs/prompt-49-structure-and-function-of-the-musculoskeletal-system.md) |
-| skill | 骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点 | 骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点——按「骨：六项功能、两种骨、四类细胞与重建五相（49.1–49.4） → 强度与关节：一条乘法、分层软骨与免疫前哨（49.5–49.7） → 肌肉与控制：肌节、纤维类型、能量与闭环（49.8–49.12） → 节级落位：讲义 49.1–49.12」走一遍本章判据 | 1151 | [`skill-49-structure-and-function-of-the-musculoskeletal-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/49-structure-and-function-of-the-musculoskeletal-system/outputs/skill-49-structure-and-function-of-the-musculoskeletal-system.md) |
+| prompt | 骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点 · 提示词 | — | 1247 | [`prompt-49-structure-and-function-of-the-musculoskeletal-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/49-structure-and-function-of-the-musculoskeletal-system/outputs/prompt-49-structure-and-function-of-the-musculoskeletal-system.md) |
+| skill | 骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点 | 骨骼肌肉系统结构与功能：六项功能、一条耦联与三处结构弱点——按「骨：六项功能、两种骨、四类细胞与重建五相（49.1–49.4） → 强度与关节：一条乘法、分层软骨与免疫前哨（49.5–49.7） → 肌肉与控制：肌节、纤维类型、能量与闭环（49.8–49.12） → 节级落位：讲义 49.1–49.12」走一遍本章判据 | 1169 | [`skill-49-structure-and-function-of-the-musculoskeletal-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/49-structure-and-function-of-the-musculoskeletal-system/outputs/skill-49-structure-and-function-of-the-musculoskeletal-system.md) |
 
 #### 第 50 章 · 骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链
 
@@ -20792,8 +20792,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链 · 提示词 | — | 1205 | [`prompt-50-alterations-in-musculoskeletal-function-trauma-infection-and-disease.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/50-alterations-in-musculoskeletal-function-trauma-infection-and-disease/outputs/prompt-50-alterations-in-musculoskeletal-function-trauma-infection-and-disease.md) |
-| skill | 骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链 | 骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链——按「损伤与愈合：两条轴线、局部全身反应与三期（50.1–50.3） → 愈合的模式与偏离：力学环境、三种形态与两个循环（50.4–50.7） → 感染、肿瘤与废用：两种时间尺度到康复（50.8–50.12） → 节级落位：讲义 50.1–50.12」走一遍本章判据 | 1149 | [`skill-50-alterations-in-musculoskeletal-function-trauma-infection-and-disease.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/50-alterations-in-musculoskeletal-function-trauma-infection-and-disease/outputs/skill-50-alterations-in-musculoskeletal-function-trauma-infection-and-disease.md) |
+| prompt | 骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链 · 提示词 | — | 1227 | [`prompt-50-alterations-in-musculoskeletal-function-trauma-infection-and-disease.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/50-alterations-in-musculoskeletal-function-trauma-infection-and-disease/outputs/prompt-50-alterations-in-musculoskeletal-function-trauma-infection-and-disease.md) |
+| skill | 骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链 | 骨骼肌肉功能异常：力学环境、两个恶性循环与一条废用链——按「损伤与愈合：两条轴线、局部全身反应与三期（50.1–50.3） → 愈合的模式与偏离：力学环境、三种形态与两个循环（50.4–50.7） → 感染、肿瘤与废用：两种时间尺度到康复（50.8–50.12） → 节级落位：讲义 50.1–50.12」走一遍本章判据 | 1167 | [`skill-50-alterations-in-musculoskeletal-function-trauma-infection-and-disease.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/50-alterations-in-musculoskeletal-function-trauma-infection-and-disease/outputs/skill-50-alterations-in-musculoskeletal-function-trauma-infection-and-disease.md) |
 
 #### 第 51 章 · 风湿性疾病：两种范式、一条损伤链与全身代价
 
@@ -20801,8 +20801,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 风湿性疾病：两种范式、一条损伤链与全身代价 · 提示词 | — | 1176 | [`prompt-51-alterations-in-musculoskeletal-function-rheumatic-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/51-alterations-in-musculoskeletal-function-rheumatic-disorders/outputs/prompt-51-alterations-in-musculoskeletal-function-rheumatic-disorders.md) |
-| skill | 风湿性疾病：两种范式、一条损伤链与全身代价 | 风湿性疾病：两种范式、一条损伤链与全身代价——按「第一判断与损伤链：两种范式、耐受、滑膜炎与阶梯（51.1–51.4） → 范围与另一范式：关节外、附着点、骨关节炎与晶体（51.5–51.8） → 狼疮、无结构损伤与评估：一副不侵蚀的关节（51.9–51.12） → 节级落位：讲义 51.1–51.12」走一遍本章判据 | 1116 | [`skill-51-alterations-in-musculoskeletal-function-rheumatic-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/51-alterations-in-musculoskeletal-function-rheumatic-disorders/outputs/skill-51-alterations-in-musculoskeletal-function-rheumatic-disorders.md) |
+| prompt | 风湿性疾病：两种范式、一条损伤链与全身代价 · 提示词 | — | 1198 | [`prompt-51-alterations-in-musculoskeletal-function-rheumatic-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/51-alterations-in-musculoskeletal-function-rheumatic-disorders/outputs/prompt-51-alterations-in-musculoskeletal-function-rheumatic-disorders.md) |
+| skill | 风湿性疾病：两种范式、一条损伤链与全身代价 | 风湿性疾病：两种范式、一条损伤链与全身代价——按「第一判断与损伤链：两种范式、耐受、滑膜炎与阶梯（51.1–51.4） → 范围与另一范式：关节外、附着点、骨关节炎与晶体（51.5–51.8） → 狼疮、无结构损伤与评估：一副不侵蚀的关节（51.9–51.12） → 节级落位：讲义 51.1–51.12」走一遍本章判据 | 1134 | [`skill-51-alterations-in-musculoskeletal-function-rheumatic-disorders.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/51-alterations-in-musculoskeletal-function-rheumatic-disorders/outputs/skill-51-alterations-in-musculoskeletal-function-rheumatic-disorders.md) |
 
 #### 第 52 章 · 皮肤系统异常：五件组件的屏障与四条后果
 
@@ -20810,8 +20810,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 皮肤系统异常：五件组件的屏障与四条后果 · 提示词 | — | 1206 | [`prompt-52-alterations-in-the-integumentary-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/52-alterations-in-the-integumentary-system/outputs/prompt-52-alterations-in-the-integumentary-system.md) |
-| skill | 皮肤系统异常：五件组件的屏障与四条后果 | 皮肤系统异常：五件组件的屏障与四条后果——按「结构与屏障：三层、四层、砖墙灰浆与四维（52.1–52.4） → 屏障失守的四条后果与修复：感染到瘢痕（52.5–52.9） → 四类皮肤病与描述语言：五因素网络到护理评估（52.10–52.14） → 节级落位：讲义 52.1–52.14」走一遍本章判据 | 1128 | [`skill-52-alterations-in-the-integumentary-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/52-alterations-in-the-integumentary-system/outputs/skill-52-alterations-in-the-integumentary-system.md) |
+| prompt | 皮肤系统异常：五件组件的屏障与四条后果 · 提示词 | — | 1228 | [`prompt-52-alterations-in-the-integumentary-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/52-alterations-in-the-integumentary-system/outputs/prompt-52-alterations-in-the-integumentary-system.md) |
+| skill | 皮肤系统异常：五件组件的屏障与四条后果 | 皮肤系统异常：五件组件的屏障与四条后果——按「结构与屏障：三层、四层、砖墙灰浆与四维（52.1–52.4） → 屏障失守的四条后果与修复：感染到瘢痕（52.5–52.9） → 四类皮肤病与描述语言：五因素网络到护理评估（52.10–52.14） → 节级落位：讲义 52.1–52.14」走一遍本章判据 | 1146 | [`skill-52-alterations-in-the-integumentary-system.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/52-alterations-in-the-integumentary-system/outputs/skill-52-alterations-in-the-integumentary-system.md) |
 
 #### 第 53 章 · 烧伤：局部三道带、四路全身反应与一条把两者接起来的链
 
@@ -20819,8 +20819,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 烧伤：局部三道带、四路全身反应与一条把两者接起来的链 · 提示词 | — | 1281 | [`prompt-53-burn-injuries.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/53-burn-injuries/outputs/prompt-53-burn-injuries.md) |
-| skill | 烧伤：局部三道带、四路全身反应与一条把两者接起来的链 | 烧伤：局部三道带、四路全身反应与一条把两者接起来的链——按「局部：能量、三层带、深度与面积（53.1–53.4） → 全身四路反应：体液、炎症、代谢与免疫（53.5–53.9） → 休克、创面与预后：复苏原则到两道层（53.10–53.14） → 节级落位：讲义 53.1–53.13」走一遍本章判据 | 1170 | [`skill-53-burn-injuries.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/53-burn-injuries/outputs/skill-53-burn-injuries.md) |
+| prompt | 烧伤：局部三道带、四路全身反应与一条把两者接起来的链 · 提示词 | — | 1303 | [`prompt-53-burn-injuries.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/53-burn-injuries/outputs/prompt-53-burn-injuries.md) |
+| skill | 烧伤：局部三道带、四路全身反应与一条把两者接起来的链 | 烧伤：局部三道带、四路全身反应与一条把两者接起来的链——按「局部：能量、三层带、深度与面积（53.1–53.4） → 全身四路反应：体液、炎症、代谢与免疫（53.5–53.9） → 休克、创面与预后：复苏原则到两道层（53.10–53.14） → 节级落位：讲义 53.1–53.13」走一遍本章判据 | 1188 | [`skill-53-burn-injuries.md`](../departments/09-jichu/11-bingli-shengli-xue/chapters/53-burn-injuries/outputs/skill-53-burn-injuries.md) |
 
 ### 药理学
 
@@ -21277,8 +21277,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 免疫的本质是分清自己与非己的能力 · 提示词 | — | 1029 | [`prompt-01-mianyi-xulun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/01-mianyi-xulun/outputs/prompt-01-mianyi-xulun.md) |
-| skill | 免疫的本质是分清自己与非己的能力 | 免疫的本质是分清自己与非己的能力——按「从「免除赋税」到「分清敌我」：概念的三次收紧 → 三类功能是一条链，不是三张标签 → 中枢与外周：分工写在细胞迁移动线上 → 固有与适应性：两套识别，一种时序」走一遍本章判据 | 922 | [`skill-mianyi-xulun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/01-mianyi-xulun/outputs/skill-mianyi-xulun.md) |
+| prompt | 免疫的本质是分清自己与非己的能力 · 提示词 | — | 1050 | [`prompt-01-mianyi-xulun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/01-mianyi-xulun/outputs/prompt-01-mianyi-xulun.md) |
+| skill | 免疫的本质是分清自己与非己的能力 | 免疫的本质是分清自己与非己的能力——按「从「免除赋税」到「分清敌我」：概念的三次收紧 → 三类功能是一条链，不是三张标签 → 中枢与外周：分工写在细胞迁移动线上 → 固有与适应性：两套识别，一种时序」走一遍本章判据 | 939 | [`skill-mianyi-xulun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/01-mianyi-xulun/outputs/skill-mianyi-xulun.md) |
 
 #### 第 2 章 · 抗原的分量不在分子大小，而在能否被识别的表位
 
@@ -21286,8 +21286,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 抗原的分量不在分子大小，而在能否被识别的表位 · 提示词 | — | 1081 | [`prompt-02-kangyuan.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/02-kangyuan/outputs/prompt-02-kangyuan.md) |
-| skill | 抗原的分量不在分子大小，而在能否被识别的表位 | 抗原的分量不在分子大小，而在能否被识别的表位——按「两种性能可以分离：免疫原性与抗原性 → 表位是唯一的计量单位 → 异物性是差异程度，不是有或无 → 同一抗原，为何在不同宿主与途径下表现迥异」走一遍本章判据 | 964 | [`skill-kangyuan.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/02-kangyuan/outputs/skill-kangyuan.md) |
+| prompt | 抗原的分量不在分子大小，而在能否被识别的表位 · 提示词 | — | 1069 | [`prompt-02-kangyuan.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/02-kangyuan/outputs/prompt-02-kangyuan.md) |
+| skill | 抗原的分量不在分子大小，而在能否被识别的表位 | 抗原的分量不在分子大小，而在能否被识别的表位——按「两种性能可以分离：免疫原性与抗原性 → 表位是唯一的计量单位 → 异物性是差异程度，不是有或无 → 同一抗原，为何在不同宿主与途径下表现迥异」走一遍本章判据 | 948 | [`skill-kangyuan.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/02-kangyuan/outputs/skill-kangyuan.md) |
 
 #### 第 3 章 · 抗体、补体与细胞因子各司其职，缺一环则识别化为空谈
 
@@ -21295,8 +21295,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 抗体、补体与细胞因子各司其职，缺一环则识别化为空谈 · 提示词 | — | 1079 | [`prompt-03-mianyi-fenzi.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/03-mianyi-fenzi/outputs/prompt-03-mianyi-fenzi.md) |
-| skill | 抗体、补体与细胞因子各司其职，缺一环则识别化为空谈 | 抗体、补体与细胞因子各司其职，缺一环则识别化为空谈——按「抗体：一个分子，两副面孔 → 五类免疫球蛋白的差别写在重链恒定区 → 补体：三条起跑线，一个终点 → HLA：把细胞内的信息摆到表面」走一遍本章判据 | 963 | [`skill-mianyi-fenzi.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/03-mianyi-fenzi/outputs/skill-mianyi-fenzi.md) |
+| prompt | 抗体、补体与细胞因子各司其职，缺一环则识别化为空谈 · 提示词 | — | 1095 | [`prompt-03-mianyi-fenzi.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/03-mianyi-fenzi/outputs/prompt-03-mianyi-fenzi.md) |
+| skill | 抗体、补体与细胞因子各司其职，缺一环则识别化为空谈 | 抗体、补体与细胞因子各司其职，缺一环则识别化为空谈——按「抗体：一个分子，两副面孔 → 五类免疫球蛋白的差别写在重链恒定区 → 补体：三条起跑线，一个终点 → HLA：把细胞内的信息摆到表面」走一遍本章判据 | 975 | [`skill-mianyi-fenzi.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/03-mianyi-fenzi/outputs/skill-mianyi-fenzi.md) |
 
 #### 第 4 章 · 免疫细胞的分工，决定了应答在哪一层被改写
 
@@ -21304,8 +21304,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 免疫细胞的分工，决定了应答在哪一层被改写 · 提示词 | — | 1040 | [`prompt-04-mianyi-xibao.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/04-mianyi-xibao/outputs/prompt-04-mianyi-xibao.md) |
-| skill | 免疫细胞的分工，决定了应答在哪一层被改写 | 免疫细胞的分工，决定了应答在哪一层被改写——按「吞噬细胞：名字的变化记录着微环境的塑造 → NK 细胞：以「缺失自我」为触发 → 树突状细胞：把摄取、迁移、成熟、提呈连成一条路 → 两条提呈途径决定被激活的是谁」走一遍本章判据 | 929 | [`skill-mianyi-xibao.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/04-mianyi-xibao/outputs/skill-mianyi-xibao.md) |
+| prompt | 免疫细胞的分工，决定了应答在哪一层被改写 · 提示词 | — | 1032 | [`prompt-04-mianyi-xibao.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/04-mianyi-xibao/outputs/prompt-04-mianyi-xibao.md) |
+| skill | 免疫细胞的分工，决定了应答在哪一层被改写 | 免疫细胞的分工，决定了应答在哪一层被改写——按「吞噬细胞：名字的变化记录着微环境的塑造 → NK 细胞：以「缺失自我」为触发 → 树突状细胞：把摄取、迁移、成熟、提呈连成一条路 → 两条提呈途径决定被激活的是谁」走一遍本章判据 | 917 | [`skill-mianyi-xibao.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/04-mianyi-xibao/outputs/skill-mianyi-xibao.md) |
 
 #### 第 5 章 · 免疫应答是按时间表编排的四段接力
 
@@ -21313,8 +21313,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 免疫应答是按时间表编排的四段接力 · 提示词 | — | 1015 | [`prompt-05-mianyi-yingda.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/05-mianyi-yingda/outputs/prompt-05-mianyi-yingda.md) |
-| skill | 免疫应答是按时间表编排的四段接力 | 免疫应答是按时间表编排的四段接力——按「固有免疫的时相：即刻、早期、持续 → T 细胞应答：识别被约束在「自己的分子」上 → B 细胞应答：两条路，两种记忆 → 记忆：不是更快，而是少走一段路」走一遍本章判据 | 909 | [`skill-mianyi-yingda.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/05-mianyi-yingda/outputs/skill-mianyi-yingda.md) |
+| prompt | 免疫应答是按时间表编排的四段接力 · 提示词 | — | 1064 | [`prompt-05-mianyi-yingda.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/05-mianyi-yingda/outputs/prompt-05-mianyi-yingda.md) |
+| skill | 免疫应答是按时间表编排的四段接力 | 免疫应答是按时间表编排的四段接力——按「固有免疫的时相：即刻、早期、持续 → T 细胞应答：识别被约束在「自己的分子」上 → B 细胞应答：两条路，两种记忆 → 记忆：不是更快，而是少走一段路」走一遍本章判据 | 954 | [`skill-mianyi-yingda.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/05-mianyi-yingda/outputs/skill-mianyi-yingda.md) |
 
 #### 第 6 章 · 同一套应答机制，指向错处即为损伤
 
@@ -21322,8 +21322,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 同一套应答机制，指向错处即为损伤 · 提示词 | — | 1022 | [`prompt-06-chaomin-fanying.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/06-chaomin-fanying/outputs/prompt-06-chaomin-fanying.md) |
-| skill | 同一套应答机制，指向错处即为损伤 | 同一套应答机制，指向错处即为损伤——按「致敏、激发、效应：三段式的时间骨架 → I 型：受体交联是一切的前提 → II 型与 III 型：靶在细胞表面，还是在血管壁上 → IV 型：T 细胞亲自到场」走一遍本章判据 | 918 | [`skill-chaomin-fanying.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/06-chaomin-fanying/outputs/skill-chaomin-fanying.md) |
+| prompt | 同一套应答机制，指向错处即为损伤 · 提示词 | — | 1056 | [`prompt-06-chaomin-fanying.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/06-chaomin-fanying/outputs/prompt-06-chaomin-fanying.md) |
+| skill | 同一套应答机制，指向错处即为损伤 | 同一套应答机制，指向错处即为损伤——按「致敏、激发、效应：三段式的时间骨架 → I 型：受体交联是一切的前提 → II 型与 III 型：靶在细胞表面，还是在血管壁上 → IV 型：T 细胞亲自到场」走一遍本章判据 | 948 | [`skill-chaomin-fanying.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/06-chaomin-fanying/outputs/skill-chaomin-fanying.md) |
 
 #### 第 7 章 · 免疫学的用处，全在把不可见的识别变成可读的信号
 
@@ -21331,8 +21331,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 免疫学的用处，全在把不可见的识别变成可读的信号 · 提示词 | — | 999 | [`prompt-07-mianyi-yingyong.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/07-mianyi-yingyong/outputs/prompt-07-mianyi-yingyong.md) |
-| skill | 免疫学的用处，全在把不可见的识别变成可读的信号 | 免疫学的用处，全在把不可见的识别变成可读的信号——按「抗原抗体反应：可逆、特异、两段 → 检测的三种问法：有多少、是什么、能做什么 → 人工免疫：四个格子的速度与期限 → 疫苗与实施：抗原以什么形态进入」走一遍本章判据 | 888 | [`skill-mianyi-yingyong.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/07-mianyi-yingyong/outputs/skill-mianyi-yingyong.md) |
+| prompt | 免疫学的用处，全在把不可见的识别变成可读的信号 · 提示词 | — | 1079 | [`prompt-07-mianyi-yingyong.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/07-mianyi-yingyong/outputs/prompt-07-mianyi-yingyong.md) |
+| skill | 免疫学的用处，全在把不可见的识别变成可读的信号 | 免疫学的用处，全在把不可见的识别变成可读的信号——按「抗原抗体反应：可逆、特异、两段 → 检测的三种问法：有多少、是什么、能做什么 → 人工免疫：四个格子的速度与期限 → 疫苗与实施：抗原以什么形态进入」走一遍本章判据 | 964 | [`skill-mianyi-yingyong.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/07-mianyi-yingyong/outputs/skill-mianyi-yingyong.md) |
 
 #### 第 8 章 · 病原生物学的核心，是共生关系被打破的那一刻
 
@@ -21340,8 +21340,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 病原生物学的核心，是共生关系被打破的那一刻 · 提示词 | — | 1009 | [`prompt-08-bingyuan-xulun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/08-bingyuan-xulun/outputs/prompt-08-bingyuan-xulun.md) |
-| skill | 病原生物学的核心，是共生关系被打破的那一刻 | 病原生物学的核心，是共生关系被打破的那一刻——按「三类病原生物：按细胞结构的完备程度分 → 感染不等于疾病：五种走向 → 寄生与共生：四种宿主，两种生活史 → 微生态系与菌群失调：三道门」走一遍本章判据 | 899 | [`skill-bingyuan-xulun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/08-bingyuan-xulun/outputs/skill-bingyuan-xulun.md) |
+| prompt | 病原生物学的核心，是共生关系被打破的那一刻 · 提示词 | — | 997 | [`prompt-08-bingyuan-xulun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/08-bingyuan-xulun/outputs/prompt-08-bingyuan-xulun.md) |
+| skill | 病原生物学的核心，是共生关系被打破的那一刻 | 病原生物学的核心，是共生关系被打破的那一刻——按「三类病原生物：按细胞结构的完备程度分 → 感染不等于疾病：五种走向 → 寄生与共生：四种宿主，两种生活史 → 微生态系与菌群失调：三道门」走一遍本章判据 | 883 | [`skill-bingyuan-xulun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/08-bingyuan-xulun/outputs/skill-bingyuan-xulun.md) |
 
 #### 第 9 章 · 细菌的致病力写在结构上，也写在生长条件里
 
@@ -21349,8 +21349,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 细菌的致病力写在结构上，也写在生长条件里 · 提示词 | — | 957 | [`prompt-09-xijun-zonglun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/09-xijun-zonglun/outputs/prompt-09-xijun-zonglun.md) |
-| skill | 细菌的致病力写在结构上，也写在生长条件里 | 细菌的致病力写在结构上，也写在生长条件里——按「形态与结构：基本结构共有，特殊结构分管 → 革兰染色：一个反应读两层信息 → 生长繁殖与代谢：鉴定靠差异，不靠能力 → 变异：突变是随机的，保留是有方向的」走一遍本章判据 | 847 | [`skill-xijun-zonglun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/09-xijun-zonglun/outputs/skill-xijun-zonglun.md) |
+| prompt | 细菌的致病力写在结构上，也写在生长条件里 · 提示词 | — | 985 | [`prompt-09-xijun-zonglun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/09-xijun-zonglun/outputs/prompt-09-xijun-zonglun.md) |
+| skill | 细菌的致病力写在结构上，也写在生长条件里 | 细菌的致病力写在结构上，也写在生长条件里——按「形态与结构：基本结构共有，特殊结构分管 → 革兰染色：一个反应读两层信息 → 生长繁殖与代谢：鉴定靠差异，不靠能力 → 变异：突变是随机的，保留是有方向的」走一遍本章判据 | 871 | [`skill-xijun-zonglun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/09-xijun-zonglun/outputs/skill-xijun-zonglun.md) |
 
 #### 第 10 章 · 常见病原菌的辨识，靠毒力因子与染色反应两条线索
 
@@ -21358,8 +21358,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 常见病原菌的辨识，靠毒力因子与染色反应两条线索 · 提示词 | — | 979 | [`prompt-10-changjian-xijun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/10-changjian-xijun/outputs/prompt-10-changjian-xijun.md) |
-| skill | 常见病原菌的辨识，靠毒力因子与染色反应两条线索 | 常见病原菌的辨识，靠毒力因子与染色反应两条线索——按「革兰阳性球菌：一条产酶，一条产毒 → 肠道杆菌与弧菌：附着、产毒、侵袭三步 → 厌氧芽胞梭菌与无芽胞厌氧菌：一个怕氧，一个靠条件 → 结核分枝杆菌：把「抗酸」读成「抗吞噬」」走一遍本章判据 | 867 | [`skill-changjian-xijun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/10-changjian-xijun/outputs/skill-changjian-xijun.md) |
+| prompt | 常见病原菌的辨识，靠毒力因子与染色反应两条线索 · 提示词 | — | 1033 | [`prompt-10-changjian-xijun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/10-changjian-xijun/outputs/prompt-10-changjian-xijun.md) |
+| skill | 常见病原菌的辨识，靠毒力因子与染色反应两条线索 | 常见病原菌的辨识，靠毒力因子与染色反应两条线索——按「革兰阳性球菌：一条产酶，一条产毒 → 肠道杆菌与弧菌：附着、产毒、侵袭三步 → 厌氧芽胞梭菌与无芽胞厌氧菌：一个怕氧，一个靠条件 → 结核分枝杆菌：把「抗酸」读成「抗吞噬」」走一遍本章判据 | 917 | [`skill-changjian-xijun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/10-changjian-xijun/outputs/skill-changjian-xijun.md) |
 
 #### 第 11 章 · 病毒没有独立代谢，故其致病全凭借宿主之手
 
@@ -21367,8 +21367,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 病毒没有独立代谢，故其致病全凭借宿主之手 · 提示词 | — | 950 | [`prompt-11-bingdu-zonglun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/11-bingdu-zonglun/outputs/prompt-11-bingdu-zonglun.md) |
-| skill | 病毒没有独立代谢，故其致病全凭借宿主之手 | 病毒没有独立代谢，故其致病全凭借宿主之手——按「结构与分类：三层，两种分法 → 增殖：六步，每一步借一次宿主 → 遗传与变异：漂移是渐变，转换是突变 → 致病机制：细胞损伤与免疫病理两条线」走一遍本章判据 | 840 | [`skill-bingdu-zonglun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/11-bingdu-zonglun/outputs/skill-bingdu-zonglun.md) |
+| prompt | 病毒没有独立代谢，故其致病全凭借宿主之手 · 提示词 | — | 1005 | [`prompt-11-bingdu-zonglun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/11-bingdu-zonglun/outputs/prompt-11-bingdu-zonglun.md) |
+| skill | 病毒没有独立代谢，故其致病全凭借宿主之手 | 病毒没有独立代谢，故其致病全凭借宿主之手——按「结构与分类：三层，两种分法 → 增殖：六步，每一步借一次宿主 → 遗传与变异：漂移是渐变，转换是突变 → 致病机制：细胞损伤与免疫病理两条线」走一遍本章判据 | 891 | [`skill-bingdu-zonglun.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/11-bingdu-zonglun/outputs/skill-bingdu-zonglun.md) |
 
 #### 第 12 章 · 常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记
 
@@ -21376,8 +21376,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记 · 提示词 | — | 973 | [`prompt-12-changjian-bingdu.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/12-changjian-bingdu/outputs/prompt-12-changjian-bingdu.md) |
-| skill | 常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记 | 常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记——按「呼吸道病毒：抗原漂移的代价 → 肠道病毒与胃肠炎病毒：稳定性决定途径 → 肝炎病毒：五条不同的路，一个共同的靶 → 疱疹病毒与反转录病毒：潜伏与整合」走一遍本章判据 | 859 | [`skill-changjian-bingdu.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/12-changjian-bingdu/outputs/skill-changjian-bingdu.md) |
+| prompt | 常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记 · 提示词 | — | 1038 | [`prompt-12-changjian-bingdu.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/12-changjian-bingdu/outputs/prompt-12-changjian-bingdu.md) |
+| skill | 常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记 | 常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记——按「呼吸道病毒：抗原漂移的代价 → 肠道病毒与胃肠炎病毒：稳定性决定途径 → 肝炎病毒：五条不同的路，一个共同的靶 → 疱疹病毒与反转录病毒：潜伏与整合」走一遍本章判据 | 920 | [`skill-changjian-bingdu.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/12-changjian-bingdu/outputs/skill-changjian-bingdu.md) |
 
 #### 第 13 章 · 真菌致病多不靠毒素，而靠机会与慢性迁延
 
@@ -21385,8 +21385,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 真菌致病多不靠毒素，而靠机会与慢性迁延 · 提示词 | — | 934 | [`prompt-13-zhenjunxue.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/13-zhenjunxue/outputs/prompt-13-zhenjunxue.md) |
-| skill | 真菌致病多不靠毒素，而靠机会与慢性迁延 | 真菌致病多不靠毒素，而靠机会与慢性迁延——按「形态与结构：两种体态，一套壁 → 培养与鉴定：慢是本质属性 → 双相真菌与深部感染：温度这一开关的临床含义 → 感染与免疫：机会性为主，免疫决定结局」走一遍本章判据 | 821 | [`skill-zhenjunxue.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/13-zhenjunxue/outputs/skill-zhenjunxue.md) |
+| prompt | 真菌致病多不靠毒素，而靠机会与慢性迁延 · 提示词 | — | 986 | [`prompt-13-zhenjunxue.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/13-zhenjunxue/outputs/prompt-13-zhenjunxue.md) |
+| skill | 真菌致病多不靠毒素，而靠机会与慢性迁延 | 真菌致病多不靠毒素，而靠机会与慢性迁延——按「形态与结构：两种体态，一套壁 → 培养与鉴定：慢是本质属性 → 双相真菌与深部感染：温度这一开关的临床含义 → 感染与免疫：机会性为主，免疫决定结局」走一遍本章判据 | 869 | [`skill-zhenjunxue.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/13-zhenjunxue/outputs/skill-zhenjunxue.md) |
 
 #### 第 14 章 · 寄生虫病的要害，是生活史里那一段离开人体的路程
 
@@ -21394,8 +21394,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 寄生虫病的要害，是生活史里那一段离开人体的路程 · 提示词 | — | 957 | [`prompt-14-jishengchong-gaishu.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/14-jishengchong-gaishu/outputs/prompt-14-jishengchong-gaishu.md) |
-| skill | 寄生虫病的要害，是生活史里那一段离开人体的路程 | 寄生虫病的要害，是生活史里那一段离开人体的路程——按「三类形态：蠕虫、原虫、节肢动物 → 生活史：直接与间接，两种「离开」 → 宿主与寄生关系：四种角色 → 损害与免疫：机械、化学、夺取营养」走一遍本章判据 | 849 | [`skill-jishengchong-gaishu.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/14-jishengchong-gaishu/outputs/skill-jishengchong-gaishu.md) |
+| prompt | 寄生虫病的要害，是生活史里那一段离开人体的路程 · 提示词 | — | 976 | [`prompt-14-jishengchong-gaishu.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/14-jishengchong-gaishu/outputs/prompt-14-jishengchong-gaishu.md) |
+| skill | 寄生虫病的要害，是生活史里那一段离开人体的路程 | 寄生虫病的要害，是生活史里那一段离开人体的路程——按「三类形态：蠕虫、原虫、节肢动物 → 生活史：直接与间接，两种「离开」 → 宿主与寄生关系：四种角色 → 损害与免疫：机械、化学、夺取营养」走一遍本章判据 | 864 | [`skill-jishengchong-gaishu.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/14-jishengchong-gaishu/outputs/skill-jishengchong-gaishu.md) |
 
 #### 第 15 章 · 常见寄生虫的辨识，落在虫卵形态与宿主转换上
 
@@ -21403,8 +21403,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 常见寄生虫的辨识，落在虫卵形态与宿主转换上 · 提示词 | — | 941 | [`prompt-15-changjian-jishengchong.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/15-changjian-jishengchong/outputs/prompt-15-changjian-jishengchong.md) |
-| skill | 常见寄生虫的辨识，落在虫卵形态与宿主转换上 | 常见寄生虫的辨识，落在虫卵形态与宿主转换上——按「线虫：虫卵是诊断的主角 → 吸虫：两个中间宿主的接力 → 绦虫：头节与孕节，两种鉴定依据 → 原虫：疟原虫的两次宿主转换」走一遍本章判据 | 838 | [`skill-changjian-jishengchong.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/15-changjian-jishengchong/outputs/skill-changjian-jishengchong.md) |
+| prompt | 常见寄生虫的辨识，落在虫卵形态与宿主转换上 · 提示词 | — | 932 | [`prompt-15-changjian-jishengchong.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/15-changjian-jishengchong/outputs/prompt-15-changjian-jishengchong.md) |
+| skill | 常见寄生虫的辨识，落在虫卵形态与宿主转换上 | 常见寄生虫的辨识，落在虫卵形态与宿主转换上——按「线虫：虫卵是诊断的主角 → 吸虫：两个中间宿主的接力 → 绦虫：头节与孕节，两种鉴定依据 → 原虫：疟原虫的两次宿主转换」走一遍本章判据 | 825 | [`skill-changjian-jishengchong.md`](../departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/15-changjian-jishengchong/outputs/skill-changjian-jishengchong.md) |
 
 ### 疾病学基础
 
@@ -21416,8 +21416,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 疾病不是一张名录，而是一组可以追问的关系 · 提示词 | — | 1054 | [`prompt-01-gaishu-jibing-gainian.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/01-gaishu-jibing-gainian/outputs/prompt-01-gaishu-jibing-gainian.md) |
-| skill | 疾病不是一张名录，而是一组可以追问的关系 | 疾病不是一张名录，而是一组可以追问的关系——按「健康与疾病：两类状态，一套观察维度 → 病因、条件、诱因：三格分开，讨论才有层次 → 三条一般规律：把过程读成链，而不是点 → 转归两类：恢复不是原样复现」走一遍本章判据 | 958 | [`skill-gaishu-jibing-gainian.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/01-gaishu-jibing-gainian/outputs/skill-gaishu-jibing-gainian.md) |
+| prompt | 疾病不是一张名录，而是一组可以追问的关系 · 提示词 | — | 1152 | [`prompt-01-gaishu-jibing-gainian.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/01-gaishu-jibing-gainian/outputs/prompt-01-gaishu-jibing-gainian.md) |
+| skill | 疾病不是一张名录，而是一组可以追问的关系 | 疾病不是一张名录，而是一组可以追问的关系——按「健康与疾病：两类状态，一套观察维度 → 病因、条件、诱因：三格分开，讨论才有层次 → 三条一般规律：把过程读成链，而不是点 → 转归两类：恢复不是原样复现」走一遍本章判据 | 1052 | [`skill-gaishu-jibing-gainian.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/01-gaishu-jibing-gainian/outputs/skill-gaishu-jibing-gainian.md) |
 
 #### 第 2 章 · 损伤与适应是同一件事的两头，判据在「还能不能回去」
 
@@ -21425,8 +21425,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 损伤与适应是同一件事的两头，判据在「还能不能回去」 · 提示词 | — | 1011 | [`prompt-02-sunshang-yu-shiying.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/02-sunshang-yu-shiying/outputs/prompt-02-sunshang-yu-shiying.md) |
-| skill | 损伤与适应是同一件事的两头，判据在「还能不能回去」 | 损伤与适应是同一件事的两头，判据在「还能不能回去」——按「可逆与不可逆：分界线画在「改变能不能回去」 → 适应四型：先改自己，再谈受损 → 两条死亡路径：靠三件事把坏死与凋亡分开 → 修复：再生能力分三档，肉芽长成瘢痕」走一遍本章判据 | 908 | [`skill-sunshang-yu-shiying.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/02-sunshang-yu-shiying/outputs/skill-sunshang-yu-shiying.md) |
+| prompt | 损伤与适应是同一件事的两头，判据在「还能不能回去」 · 提示词 | — | 1057 | [`prompt-02-sunshang-yu-shiying.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/02-sunshang-yu-shiying/outputs/prompt-02-sunshang-yu-shiying.md) |
+| skill | 损伤与适应是同一件事的两头，判据在「还能不能回去」 | 损伤与适应是同一件事的两头，判据在「还能不能回去」——按「可逆与不可逆：分界线画在「改变能不能回去」 → 适应四型：先改自己，再谈受损 → 两条死亡路径：靠三件事把坏死与凋亡分开 → 修复：再生能力分三档，肉芽长成瘢痕」走一遍本章判据 | 950 | [`skill-sunshang-yu-shiying.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/02-sunshang-yu-shiying/outputs/skill-sunshang-yu-shiying.md) |
 
 #### 第 3 章 · 炎症不是一种病，是三样变化的配比
 
@@ -21434,8 +21434,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 炎症不是一种病，是三样变化的配比 · 提示词 | — | 1000 | [`prompt-03-yanzheng-yu-xiufu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/03-yanzheng-yu-xiufu/outputs/prompt-03-yanzheng-yu-xiufu.md) |
-| skill | 炎症不是一种病，是三样变化的配比 | 炎症不是一种病，是三样变化的配比——按「三样变化同时在场，比例才是判据 → 三条划分轴：病程、病变、部位 → 修复的三环节：清除、增生、重塑 → 全身账：局部配比决定全身反应的类别」走一遍本章判据 | 904 | [`skill-yanzheng-yu-xiufu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/03-yanzheng-yu-xiufu/outputs/skill-yanzheng-yu-xiufu.md) |
+| prompt | 炎症不是一种病，是三样变化的配比 · 提示词 | — | 1021 | [`prompt-03-yanzheng-yu-xiufu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/03-yanzheng-yu-xiufu/outputs/prompt-03-yanzheng-yu-xiufu.md) |
+| skill | 炎症不是一种病，是三样变化的配比 | 炎症不是一种病，是三样变化的配比——按「三样变化同时在场，比例才是判据 → 三条划分轴：病程、病变、部位 → 修复的三环节：清除、增生、重塑 → 全身账：局部配比决定全身反应的类别」走一遍本章判据 | 921 | [`skill-yanzheng-yu-xiufu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/03-yanzheng-yu-xiufu/outputs/skill-yanzheng-yu-xiufu.md) |
 
 #### 第 4 章 · 循环障碍不是六种病，是血在管里走错了地方
 
@@ -21443,8 +21443,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 循环障碍不是六种病，是血在管里走错了地方 · 提示词 | — | 1134 | [`prompt-04-xunhuan-zhangai.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/04-xunhuan-zhangai/outputs/prompt-04-xunhuan-zhangai.md) |
-| skill | 循环障碍不是六种病，是血在管里走错了地方 | 循环障碍不是六种病，是血在管里走错了地方——按「充血与出血：一字之差，方向相反 → 血栓形成：三个条件，缺一不成 → 栓塞与梗死：栓子走的是路，梗死看的是三件事 → 水肿：四个环节，任何一环都能开口」走一遍本章判据 | 1032 | [`skill-xunhuan-zhangai.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/04-xunhuan-zhangai/outputs/skill-xunhuan-zhangai.md) |
+| prompt | 循环障碍不是六种病，是血在管里走错了地方 · 提示词 | — | 1152 | [`prompt-04-xunhuan-zhangai.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/04-xunhuan-zhangai/outputs/prompt-04-xunhuan-zhangai.md) |
+| skill | 循环障碍不是六种病，是血在管里走错了地方 | 循环障碍不是六种病，是血在管里走错了地方——按「充血与出血：一字之差，方向相反 → 血栓形成：三个条件，缺一不成 → 栓塞与梗死：栓子走的是路，梗死看的是三件事 → 水肿：四个环节，任何一环都能开口」走一遍本章判据 | 1046 | [`skill-xunhuan-zhangai.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/04-xunhuan-zhangai/outputs/skill-xunhuan-zhangai.md) |
 
 #### 第 5 章 · 水、电解质与酸碱是三笔账，混着算就全错
 
@@ -21452,8 +21452,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 水、电解质与酸碱是三笔账，混着算就全错 · 提示词 | — | 1007 | [`prompt-05-shuidianjie-suojian-wenluan.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/05-shuidianjie-suojian-wenluan/outputs/prompt-05-shuidianjie-suojian-wenluan.md) |
-| skill | 水、电解质与酸碱是三笔账，混着算就全错 | 水、电解质与酸碱是三笔账，混着算就全错——按「三个维度不能折叠：容量、渗透、钠水平 → 脱水三型：丢的不只是水，是水与钠的比例 → 钾：四个端，三条调节速度 → 酸碱：先定原发环节，再看代偿方向」走一遍本章判据 | 918 | [`skill-shuidianjie-suojian-wenluan.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/05-shuidianjie-suojian-wenluan/outputs/skill-shuidianjie-suojian-wenluan.md) |
+| prompt | 水、电解质与酸碱是三笔账，混着算就全错 · 提示词 | — | 1005 | [`prompt-05-shuidianjie-suojian-wenluan.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/05-shuidianjie-suojian-wenluan/outputs/prompt-05-shuidianjie-suojian-wenluan.md) |
+| skill | 水、电解质与酸碱是三笔账，混着算就全错 | 水、电解质与酸碱是三笔账，混着算就全错——按「三个维度不能折叠：容量、渗透、钠水平 → 脱水三型：丢的不只是水，是水与钠的比例 → 钾：四个端，三条调节速度 → 酸碱：先定原发环节，再看代偿方向」走一遍本章判据 | 912 | [`skill-shuidianjie-suojian-wenluan.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/05-shuidianjie-suojian-wenluan/outputs/skill-shuidianjie-suojian-wenluan.md) |
 
 #### 第 6 章 · 缺氧看断在哪一环，发热看调定点挪到哪
 
@@ -21461,8 +21461,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 缺氧看断在哪一环，发热看调定点挪到哪 · 提示词 | — | 1026 | [`prompt-06-queyang-yu-fare.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/06-queyang-yu-fare/outputs/prompt-06-queyang-yu-fare.md) |
-| skill | 缺氧看断在哪一环，发热看调定点挪到哪 | 缺氧看断在哪一环，发热看调定点挪到哪——按「四种缺氧：一条链上的四个断点 → 缺氧的影响：代偿与损伤用同一套反应 → 发热不是体温升高，是调定点先挪了 → 三期的判据：调定点与体温谁高」走一遍本章判据 | 926 | [`skill-queyang-yu-fare.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/06-queyang-yu-fare/outputs/skill-queyang-yu-fare.md) |
+| prompt | 缺氧看断在哪一环，发热看调定点挪到哪 · 提示词 | — | 1031 | [`prompt-06-queyang-yu-fare.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/06-queyang-yu-fare/outputs/prompt-06-queyang-yu-fare.md) |
+| skill | 缺氧看断在哪一环，发热看调定点挪到哪 | 缺氧看断在哪一环，发热看调定点挪到哪——按「四种缺氧：一条链上的四个断点 → 缺氧的影响：代偿与损伤用同一套反应 → 发热不是体温升高，是调定点先挪了 → 三期的判据：调定点与体温谁高」走一遍本章判据 | 927 | [`skill-queyang-yu-fare.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/06-queyang-yu-fare/outputs/skill-queyang-yu-fare.md) |
 
 #### 第 7 章 · 休克的分期不取决于血压读数，而取决于代偿还剩多少余地
 
@@ -21470,8 +21470,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 休克的分期不取决于血压读数，而取决于代偿还剩多少余地 · 提示词 | — | 1123 | [`prompt-07-xiuke-yu-yingji.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/07-xiuke-yu-yingji/outputs/prompt-07-xiuke-yu-yingji.md) |
-| skill | 休克的分期不取决于血压读数，而取决于代偿还剩多少余地 | 休克的分期不取决于血压读数，而取决于代偿还剩多少余地——按「休克的共同点只有一句：有效灌注不够用 → 三期不是三个台阶，而是同一条链上的三个位置 → 应激的两条通路：快的那条与慢的那条 → 从功能偏离到功能紊乱，中间隔着一条正反馈」走一遍本章判据 | 1015 | [`skill-xiuke-yu-yingji.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/07-xiuke-yu-yingji/outputs/skill-xiuke-yu-yingji.md) |
+| prompt | 休克的分期不取决于血压读数，而取决于代偿还剩多少余地 · 提示词 | — | 1150 | [`prompt-07-xiuke-yu-yingji.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/07-xiuke-yu-yingji/outputs/prompt-07-xiuke-yu-yingji.md) |
+| skill | 休克的分期不取决于血压读数，而取决于代偿还剩多少余地 | 休克的分期不取决于血压读数，而取决于代偿还剩多少余地——按「休克的共同点只有一句：有效灌注不够用 → 三期不是三个台阶，而是同一条链上的三个位置 → 应激的两条通路：快的那条与慢的那条 → 从功能偏离到功能紊乱，中间隔着一条正反馈」走一遍本章判据 | 1038 | [`skill-xiuke-yu-yingji.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/07-xiuke-yu-yingji/outputs/skill-xiuke-yu-yingji.md) |
 
 #### 第 8 章 · 良性与恶性的分界写在界面上，不写在体积上
 
@@ -21479,8 +21479,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 良性与恶性的分界写在界面上，不写在体积上 · 提示词 | — | 1153 | [`prompt-08-zhongliu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/08-zhongliu/outputs/prompt-08-zhongliu.md) |
-| skill | 良性与恶性的分界写在界面上，不写在体积上 | 良性与恶性的分界写在界面上，不写在体积上——按「肿瘤是一个调控问题，不是一个肿块问题 → 实质与间质：两本必须分开记的账 → 生长方式与扩散路径是两件事 → 良恶之分：六条对照，全部是「多、常、较」」走一遍本章判据 | 1044 | [`skill-zhongliu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/08-zhongliu/outputs/skill-zhongliu.md) |
+| prompt | 良性与恶性的分界写在界面上，不写在体积上 · 提示词 | — | 1114 | [`prompt-08-zhongliu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/08-zhongliu/outputs/prompt-08-zhongliu.md) |
+| skill | 良性与恶性的分界写在界面上，不写在体积上 | 良性与恶性的分界写在界面上，不写在体积上——按「肿瘤是一个调控问题，不是一个肿块问题 → 实质与间质：两本必须分开记的账 → 生长方式与扩散路径是两件事 → 良恶之分：六条对照，全部是「多、常、较」」走一遍本章判据 | 1001 | [`skill-zhongliu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/08-zhongliu/outputs/skill-zhongliu.md) |
 
 #### 第 9 章 · 血管壁的改变以十年计，血压只是它最后被看见的那一面
 
@@ -21488,8 +21488,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 血管壁的改变以十年计，血压只是它最后被看见的那一面 · 提示词 | — | 1042 | [`prompt-09-xinxueguan-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/09-xinxueguan-jibing/outputs/prompt-09-xinxueguan-jibing.md) |
-| skill | 血管壁的改变以十年计，血压只是它最后被看见的那一面 | 血管壁的改变以十年计，血压只是它最后被看见的那一面——按「三层管壁、三种成分：内皮是界面，不是衬里 → 病变进程五个环节：一条可以交错出现的链 → 血压的五个调节环节：那个「高」字落在哪里 → 心功能不全：代偿本身就是要付账的那一项」走一遍本章判据 | 937 | [`skill-xinxueguan-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/09-xinxueguan-jibing/outputs/skill-xinxueguan-jibing.md) |
+| prompt | 血管壁的改变以十年计，血压只是它最后被看见的那一面 · 提示词 | — | 1038 | [`prompt-09-xinxueguan-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/09-xinxueguan-jibing/outputs/prompt-09-xinxueguan-jibing.md) |
+| skill | 血管壁的改变以十年计，血压只是它最后被看见的那一面 | 血管壁的改变以十年计，血压只是它最后被看见的那一面——按「三层管壁、三种成分：内皮是界面，不是衬里 → 病变进程五个环节：一条可以交错出现的链 → 血压的五个调节环节：那个「高」字落在哪里 → 心功能不全：代偿本身就是要付账的那一项」走一遍本章判据 | 929 | [`skill-xinxueguan-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/09-xinxueguan-jibing/outputs/skill-xinxueguan-jibing.md) |
 
 #### 第 10 章 · 气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界
 
@@ -21497,8 +21497,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界 · 提示词 | — | 1098 | [`prompt-10-huxi-xitong-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/10-huxi-xitong-jibing/outputs/prompt-10-huxi-xitong-jibing.md) |
-| skill | 气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界 | 气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界——按「感染：部位、病原、病程，三条线索不许合并 → 肺气肿：先看结构，再看它欠下的功能账 → 气流受限的三条来源：阻力、动力、塌陷 → 通气与换气：两套结构，别用一套问题去问」走一遍本章判据 | 987 | [`skill-huxi-xitong-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/10-huxi-xitong-jibing/outputs/skill-huxi-xitong-jibing.md) |
+| prompt | 气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界 · 提示词 | — | 1176 | [`prompt-10-huxi-xitong-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/10-huxi-xitong-jibing/outputs/prompt-10-huxi-xitong-jibing.md) |
+| skill | 气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界 | 气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界——按「感染：部位、病原、病程，三条线索不许合并 → 肺气肿：先看结构，再看它欠下的功能账 → 气流受限的三条来源：阻力、动力、塌陷 → 通气与换气：两套结构，别用一套问题去问」走一遍本章判据 | 1061 | [`skill-huxi-xitong-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/10-huxi-xitong-jibing/outputs/skill-huxi-xitong-jibing.md) |
 
 #### 第 11 章 · 同一处病变有两本账：结构写一层，功能写一层，对不上才是常态
 
@@ -21506,8 +21506,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 同一处病变有两本账：结构写一层，功能写一层，对不上才是常态 · 提示词 | — | 1141 | [`prompt-11-xiaohua-miniao-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/11-xiaohua-miniao-jibing/outputs/prompt-11-xiaohua-miniao-jibing.md) |
-| skill | 同一处病变有两本账：结构写一层，功能写一层，对不上才是常态 | 同一处病变有两本账：结构写一层，功能写一层，对不上才是常态——按「黏膜缺损分两个层次，这一个层次差决定修复方式 → 溃疡：四个维度定类别，四层结构定描述 → 肝：结构一本账，功能一本账 → 肾：四个组成部分，三个功能，两条修复路径」走一遍本章判据 | 1035 | [`skill-xiaohua-miniao-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/11-xiaohua-miniao-jibing/outputs/skill-xiaohua-miniao-jibing.md) |
+| prompt | 同一处病变有两本账：结构写一层，功能写一层，对不上才是常态 · 提示词 | — | 1154 | [`prompt-11-xiaohua-miniao-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/11-xiaohua-miniao-jibing/outputs/prompt-11-xiaohua-miniao-jibing.md) |
+| skill | 同一处病变有两本账：结构写一层，功能写一层，对不上才是常态 | 同一处病变有两本账：结构写一层，功能写一层，对不上才是常态——按「黏膜缺损分两个层次，这一个层次差决定修复方式 → 溃疡：四个维度定类别，四层结构定描述 → 肝：结构一本账，功能一本账 → 肾：四个组成部分，三个功能，两条修复路径」走一遍本章判据 | 1044 | [`skill-xiaohua-miniao-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/11-xiaohua-miniao-jibing/outputs/skill-xiaohua-miniao-jibing.md) |
 
 #### 第 12 章 · 免疫应答的四个环节，比任何一型超敏反应的名字都更该记住
 
@@ -21515,8 +21515,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 免疫应答的四个环节，比任何一型超敏反应的名字都更该记住 · 提示词 | — | 1073 | [`prompt-12-mianyi-bingyuan-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/12-mianyi-bingyuan-jibing/outputs/prompt-12-mianyi-bingyuan-jibing.md) |
-| skill | 免疫应答的四个环节，比任何一型超敏反应的名字都更该记住 | 免疫应答的四个环节，比任何一型超敏反应的名字都更该记住——按「两条防线：一条快而宽，一条慢而准 → 四个环节：识别、活化、效应、调节 → 超敏反应：按机制分类，不按编号排序 → 缺陷、自身免疫、病原与传播链：四件容易混的事」走一遍本章判据 | 970 | [`skill-mianyi-bingyuan-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/12-mianyi-bingyuan-jibing/outputs/skill-mianyi-bingyuan-jibing.md) |
+| prompt | 免疫应答的四个环节，比任何一型超敏反应的名字都更该记住 · 提示词 | — | 1089 | [`prompt-12-mianyi-bingyuan-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/12-mianyi-bingyuan-jibing/outputs/prompt-12-mianyi-bingyuan-jibing.md) |
+| skill | 免疫应答的四个环节，比任何一型超敏反应的名字都更该记住 | 免疫应答的四个环节，比任何一型超敏反应的名字都更该记住——按「两条防线：一条快而宽，一条慢而准 → 四个环节：识别、活化、效应、调节 → 超敏反应：按机制分类，不按编号排序 → 缺陷、自身免疫、病原与传播链：四件容易混的事」走一遍本章判据 | 982 | [`skill-mianyi-bingyuan-jibing.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/12-mianyi-bingyuan-jibing/outputs/skill-mianyi-bingyuan-jibing.md) |
 
 #### 第 13 章 · 药物作用不是一份用药清单，而是一条可追问的体内过程链
 
@@ -21524,8 +21524,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 药物作用不是一份用药清单，而是一条可追问的体内过程链 · 提示词 | — | 1046 | [`prompt-13-yaowu-zuoyong-jichu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/13-yaowu-zuoyong-jichu/outputs/prompt-13-yaowu-zuoyong-jichu.md) |
-| skill | 药物作用不是一份用药清单，而是一条可追问的体内过程链 | 药物作用不是一份用药清单，而是一条可追问的体内过程链——按「四组对照轴：类别是提问角度，不是四个抽屉 → 四个环节与三组因素：药在体内走的那条路 → 核对、观察、记录、报告：四个动作各自的判据 → 四个常见误读与改写法」走一遍本章判据 | 941 | [`skill-yaowu-zuoyong-jichu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/13-yaowu-zuoyong-jichu/outputs/skill-yaowu-zuoyong-jichu.md) |
+| prompt | 药物作用不是一份用药清单，而是一条可追问的体内过程链 · 提示词 | — | 1055 | [`prompt-13-yaowu-zuoyong-jichu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/13-yaowu-zuoyong-jichu/outputs/prompt-13-yaowu-zuoyong-jichu.md) |
+| skill | 药物作用不是一份用药清单，而是一条可追问的体内过程链 | 药物作用不是一份用药清单，而是一条可追问的体内过程链——按「四组对照轴：类别是提问角度，不是四个抽屉 → 四个环节与三组因素：药在体内走的那条路 → 核对、观察、记录、报告：四个动作各自的判据 → 四个常见误读与改写法」走一遍本章判据 | 946 | [`skill-yaowu-zuoyong-jichu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/13-yaowu-zuoyong-jichu/outputs/skill-yaowu-zuoyong-jichu.md) |
 
 #### 第 14 章 · 抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」
 
@@ -21533,8 +21533,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」 · 提示词 | — | 1074 | [`prompt-14-kangganran-kangyan.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/14-kangganran-kangyan/outputs/prompt-14-kangganran-kangyan.md) |
-| skill | 抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」 | 抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」——按「抗感染先问三件事：针对什么、凭什么用、何时评估 → 抗炎不是抗感染，免疫调节不是「增强免疫力」 → 用药监护：三个时点、一条报告线、一件不能替人做的事 → 耐药：一个群体现象，不能写成对某个人的判断」走一遍本章判据 | 962 | [`skill-kangganran-kangyan.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/14-kangganran-kangyan/outputs/skill-kangganran-kangyan.md) |
+| prompt | 抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」 · 提示词 | — | 1123 | [`prompt-14-kangganran-kangyan.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/14-kangganran-kangyan/outputs/prompt-14-kangganran-kangyan.md) |
+| skill | 抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」 | 抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」——按「抗感染先问三件事：针对什么、凭什么用、何时评估 → 抗炎不是抗感染，免疫调节不是「增强免疫力」 → 用药监护：三个时点、一条报告线、一件不能替人做的事 → 耐药：一个群体现象，不能写成对某个人的判断」走一遍本章判据 | 1007 | [`skill-kangganran-kangyan.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/14-kangganran-kangyan/outputs/skill-kangganran-kangyan.md) |
 
 #### 第 15 章 · 肿瘤与慢性病的治疗叙述，先从「不说有效」开始
 
@@ -21542,8 +21542,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 肿瘤与慢性病的治疗叙述，先从「不说有效」开始 · 提示词 | — | 1070 | [`prompt-15-zhongliu-manxingbing-zhiliao.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/15-zhongliu-manxingbing-zhiliao/outputs/prompt-15-zhongliu-manxingbing-zhiliao.md) |
-| skill | 肿瘤与慢性病的治疗叙述，先从「不说有效」开始 | 肿瘤与慢性病的治疗叙述，先从「不说有效」开始——按「局部与全身：两种类别，两套代价 → 治疗反应不等于疗效 → 支持治疗不是「没别的办法了」 → 四条叙述禁令与替换句」走一遍本章判据 | 978 | [`skill-zhongliu-manxingbing-zhiliao.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/15-zhongliu-manxingbing-zhiliao/outputs/skill-zhongliu-manxingbing-zhiliao.md) |
+| prompt | 肿瘤与慢性病的治疗叙述，先从「不说有效」开始 · 提示词 | — | 1072 | [`prompt-15-zhongliu-manxingbing-zhiliao.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/15-zhongliu-manxingbing-zhiliao/outputs/prompt-15-zhongliu-manxingbing-zhiliao.md) |
+| skill | 肿瘤与慢性病的治疗叙述，先从「不说有效」开始 | 肿瘤与慢性病的治疗叙述，先从「不说有效」开始——按「局部与全身：两种类别，两套代价 → 治疗反应不等于疗效 → 支持治疗不是「没别的办法了」 → 四条叙述禁令与替换句」走一遍本章判据 | 976 | [`skill-zhongliu-manxingbing-zhiliao.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/15-zhongliu-manxingbing-zhiliao/outputs/skill-zhongliu-manxingbing-zhiliao.md) |
 
 #### 第 16 章 · 预防的成败不在口号，而在「谁、在什么时点、做什么」
 
@@ -21551,8 +21551,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 预防的成败不在口号，而在「谁、在什么时点、做什么」 · 提示词 | — | 1070 | [`prompt-16-jibing-fangzhi-kangfu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/16-jibing-fangzhi-kangfu/outputs/prompt-16-jibing-fangzhi-kangfu.md) |
-| skill | 预防的成败不在口号，而在「谁、在什么时点、做什么」 | 预防的成败不在口号，而在「谁、在什么时点、做什么」——按「三级预防不是三个名词，是三个时点 → 早期发现的三条途径与一条硬约束 → 康复：目标不是「恢复如初」 → 转介与随访：闭环的三个要素」走一遍本章判据 | 968 | [`skill-jibing-fangzhi-kangfu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/16-jibing-fangzhi-kangfu/outputs/skill-jibing-fangzhi-kangfu.md) |
+| prompt | 预防的成败不在口号，而在「谁、在什么时点、做什么」 · 提示词 | — | 1013 | [`prompt-16-jibing-fangzhi-kangfu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/16-jibing-fangzhi-kangfu/outputs/prompt-16-jibing-fangzhi-kangfu.md) |
+| skill | 预防的成败不在口号，而在「谁、在什么时点、做什么」 | 预防的成败不在口号，而在「谁、在什么时点、做什么」——按「三级预防不是三个名词，是三个时点 → 早期发现的三条途径与一条硬约束 → 康复：目标不是「恢复如初」 → 转介与随访：闭环的三个要素」走一遍本章判据 | 907 | [`skill-jibing-fangzhi-kangfu.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/16-jibing-fangzhi-kangfu/outputs/skill-jibing-fangzhi-kangfu.md) |
 
 #### 第 17 章 · 伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线
 
@@ -21560,8 +21560,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线 · 提示词 | — | 1000 | [`prompt-17-lunli-yu-goutong.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/17-lunli-yu-goutong/outputs/prompt-17-lunli-yu-goutong.md) |
-| skill | 伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线 | 伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线——按「告知：四类内容、三种方式、一条前置 → 隐私：去标识化与脱敏不是一回事 → 不污名化：三条可操作的改写规则 → 不良事件报告：对事不对人」走一遍本章判据 | 890 | [`skill-lunli-yu-goutong.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/17-lunli-yu-goutong/outputs/skill-lunli-yu-goutong.md) |
+| prompt | 伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线 · 提示词 | — | 1076 | [`prompt-17-lunli-yu-goutong.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/17-lunli-yu-goutong/outputs/prompt-17-lunli-yu-goutong.md) |
+| skill | 伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线 | 伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线——按「告知：四类内容、三种方式、一条前置 → 隐私：去标识化与脱敏不是一回事 → 不污名化：三条可操作的改写规则 → 不良事件报告：对事不对人」走一遍本章判据 | 962 | [`skill-lunli-yu-goutong.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/17-lunli-yu-goutong/outputs/skill-lunli-yu-goutong.md) |
 
 #### 第 18 章 · 知识库的价值不在存了多少条，而在每条都写得出依据与边界
 
@@ -21571,8 +21571,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 · 提示词 | — | 1264 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1150 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
-| prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 968 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
-| skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 857 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
+| prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 1040 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
+| skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 925 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1022 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据 | 916 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 
@@ -21688,8 +21688,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 慢病防的是几十年的暴露，伤害防的是那一秒的能量 · 提示词 | — | 1052 | [`prompt-09-manxingbing-shanghai.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/09-manxingbing-shanghai/outputs/prompt-09-manxingbing-shanghai.md) |
-| skill | 慢病防的是几十年的暴露，伤害防的是那一秒的能量 | 慢病防的是几十年的暴露，伤害防的是那一秒的能量——按「六个特点，决定了它不能用治急病的方式防 → 危险因素分四类，可改变的那类才是抓手 → 三级预防：一级最省，三级最贵 → 伤害不是意外：能量、宿主与哈登矩阵」走一遍本章判据 | 949 | [`skill-manxingbing-shanghai.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/09-manxingbing-shanghai/outputs/skill-manxingbing-shanghai.md) |
+| prompt | 慢病防的是几十年的暴露，伤害防的是那一秒的能量 · 提示词 | — | 1088 | [`prompt-09-manxingbing-shanghai.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/09-manxingbing-shanghai/outputs/prompt-09-manxingbing-shanghai.md) |
+| skill | 慢病防的是几十年的暴露，伤害防的是那一秒的能量 | 慢病防的是几十年的暴露，伤害防的是那一秒的能量——按「六个特点，决定了它不能用治急病的方式防 → 危险因素分四类，可改变的那类才是抓手 → 三级预防：一级最省，三级最贵 → 伤害不是意外：能量、宿主与哈登矩阵」走一遍本章判据 | 985 | [`skill-manxingbing-shanghai.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/09-manxingbing-shanghai/outputs/skill-manxingbing-shanghai.md) |
 
 #### 第 10 章 · 设计不是方法的名字，而是研究能回答什么问题的预算表
 
@@ -21771,8 +21771,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 · 提示词 | — | 1264 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 知识库的价值不在存了多少条，而在每条都写得出依据与边界 | 知识库的价值不在存了多少条，而在每条都写得出依据与边界——按「21 行 × 11 列：只有两列是硬约束 → 合规两道：材料从哪儿来，人能不能被认出来 → 智能辅助：三类定位、四类提示、四条不替代 → 双交付物：把「要求」写成能被脚本核对的东西」走一遍本章判据 | 1150 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
-| prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 968 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
-| skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 857 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
+| prompt | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 · 提示词 | — | 1040 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
+| skill | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列 | 平台能不能用，取决于每条单元有没有「依据」和「边界」两列——按「单元的四段编码：让每条结论都能反查 → 两列硬约束：依据与边界 → 平台表与契约：表给人看，契约给机器判 → 病例与图像、智能辅助：两条不能越的线」走一遍本章判据 | 925 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 | prompt | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 · 提示词 | — | 1022 | [`prompt-18-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/prompt-18-pingtai-lianjie.md) |
 | skill | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据 | 视频课不是"把正文念一遍"，是让每一段旁白都能指回一个判据——按「一门课在平台里的四层形态 → 从正文到讲稿：有字不等于有旁白 → 从讲稿到成片：三段一步都不能跳 → 交付层：没有清单的成片等于不可发现」走一遍本章判据 | 916 | [`skill-pingtai-lianjie.md`](../departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/outputs/skill-pingtai-lianjie.md) |
 
