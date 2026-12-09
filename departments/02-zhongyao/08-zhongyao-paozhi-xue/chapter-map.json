@@ -17,7 +17,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6341,
+      "chars": 7189,
       "citation": "教材·第1章（绪论，4 单元 7,693 汉字）＋ 教材·第3章·3.1（炮制目的，2 单元）；单元层 `standards/zhongyao-paozhi/units.json`；另对应教材·第2章（中药炮制与临床疗效）",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -30,7 +30,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6320,
+      "chars": 7210,
       "citation": "教材·第6章（净制，4 单元 11,114 汉字）＋ 教材·第7章（切制，4 单元 10,865 汉字）；单元层 `standards/zhongyao-paozhi/units.json`",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -42,7 +42,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6370,
+      "chars": 7207,
       "citation": "教材·第8章（炒法，4 单元 16,471 汉字）；单元层 `standards/zhongyao-paozhi/units.json`",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -55,7 +55,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6308,
+      "chars": 7145,
       "citation": "教材·第4章（常用辅料，4 单元 7,662 汉字）＋ 教材·第9章（炙法，4 单元 16,291 汉字）；单元层 `standards/zhongyao-paozhi/units.json`",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -67,7 +67,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6309,
+      "chars": 7267,
       "citation": "教材·第10章·10.1.1、10.1.2（明煅/煅淬、闷煅，2 单元 8,614 汉字）；单元层 standards/zhongyao-paozhi/units.json",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -80,7 +80,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6306,
+      "chars": 7224,
       "citation": "教材·第10章·10.2.1、10.2.2（蒸法、煮法/燀法）＋ 教材·第11章·11.2.1（发酵法），3 单元 11,586 汉字；单元层 standards/zhongyao-paozhi/units.json",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -92,7 +92,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6303,
+      "chars": 7395,
       "citation": "教材·第11章·11.1.1、11.1.2（复制法概述、复制法应用），2 单元 6,716 汉字；单元层 standards/zhongyao-paozhi/units.json",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -105,7 +105,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6328,
+      "chars": 7293,
       "citation": "教材·第3章·3.2.1（炮制对各类成分的影响）、3.2.2（炮制前后物质基础变化）＋ 教材·第12章·12.1.1（炮制机制研究），3 单元 9,519 汉字；单元层 standards/zhongyao-paozhi/units.json",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -118,7 +118,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6326,
+      "chars": 7473,
       "citation": "教材·第5章·5.1.1（饮片质量检验）、5.1.2（饮片质量标准的制定）、5.2.1（饮片贮藏）、5.2.2（饮片养护方法）；教材·第12章·12.1.2（炮制工艺研究）、12.2.1（炮制工程化与在线检测）、12.2.2（数字化与 AI）。本课程本章取这 7 个单元，共 22,142 汉字。",
       "sourceType": "chapter-header",
       "headerDrops": []

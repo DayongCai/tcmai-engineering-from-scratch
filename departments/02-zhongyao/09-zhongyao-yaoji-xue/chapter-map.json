@@ -15,7 +15,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2796,
+      "chars": 6785,
       "citation": "教材·第1章·1.1—1.2（1.1.1 概念与任务、1.1.2 剂型与制剂、1.2.1 发展简史、1.2.2 发展趋势）；本章的单元数与字数可由 `standards/zhongyao-yaoji/units.json` 现算，正文不另抄一份。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -27,7 +27,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2865,
+      "chars": 6784,
       "citation": "教材·第4章·4.1—4.2（4.1.1 浸出原理、4.1.2 浸出方法、4.2.1 汤剂与合剂、4.2.2 糖浆剂与酒剂、酊剂、流浸膏剂）；本章参数均取自该四单元正文，可对照复算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -41,7 +41,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3657,
+      "chars": 6738,
       "citation": "教材·第5章·5.1—5.2（散剂）、第7章·7.1—7.3（片剂）、第8章·8.1—8.2（丸剂），共 14 单元；本章数字均引自这三章的正文，与各品种项下的具体规定须分开读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -54,7 +54,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3062,
+      "chars": 6774,
       "citation": "教材·第6章·6.1—6.2（颗粒剂、胶囊剂）与第3章·3.2（液体制剂概述、溶液型与胶体型、混悬型、乳剂），共 6 单元；本章参数均引自该六单元正文。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -74,7 +74,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3510,
+      "chars": 6888,
       "citation": "教材·第9章·9.1.1—9.2.2（注射剂的特点与分类、溶剂与附加剂、制备工艺、质量）与第2章·2.1.1—2.2.2（微生物污染、灭菌方法、洁净室技术与管理），共 8 单元；本章参数均引自该八单元正文。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -95,7 +95,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3778,
+      "chars": 6817,
       "citation": "教材·第10章·10.1.1—10.2.2（软膏剂、膏药与贴膏剂、栓剂、气雾剂与洗剂搽剂）与第3章·3.1.1—3.1.2（表面活性剂概述与应用），共 6 单元；本章参数均引自该六单元正文。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -117,7 +117,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4004,
+      "chars": 6953,
       "citation": "教材·第11章·11.1.1—11.2.2（环糊精包合与固体分散、微囊化与脂质体、缓控释制剂、靶向制剂与经皮给药），共 4 单元；本章参数均引自该四单元正文。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -140,7 +140,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3388,
+      "chars": 6767,
       "citation": "教材·第12章·12.1.1—12.1.2（制剂质量评价、制剂稳定性），共 2 单元；本章参数均引自该二单元正文。其中 12.1.1 与第 9 章共用，故两章的取数有重叠。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -154,7 +154,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3585,
+      "chars": 6839,
       "citation": "教材·第12章·12.1.1（制剂质量评价体系、生物利用度与溶出度）与 12.2.1（在线质量控制），共 2 单元；本章参数均引自该二单元正文。12.1.1 与第 8 章共用，12.2.1 与第 10 章共用。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -176,7 +176,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3528,
+      "chars": 6814,
       "citation": "教材·第12章·12.2.1—12.2.2（在线质量控制、网络药理学与人工智能），共 2 单元；本章参数均引自该二单元正文。12.2.1 与第 9 章共用。",
       "sourceType": "chapter-header",
       "headerDrops": []
