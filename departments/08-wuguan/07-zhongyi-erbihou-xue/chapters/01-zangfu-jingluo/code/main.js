@@ -22,8 +22,8 @@ const CHAPTER = '1';
 const SLUG = '01-zangfu-jingluo';
 const TITLE = '清窍不是四个洞：耳鼻咽喉的病位，先落在经络上';
 
-/** 本章表格期望的数据行数（不含表头与分隔行）：只有「四条判据」一张表 */
-const TABLE_ROWS = [4];
+/** 本章五张表期望的数据行数（不含表头与分隔行） */
+const TABLE_ROWS = [4, 4, 4, 3, 4];
 
 /** 关键判据词：本章反复使用的术语，是正文与习题同源的最小证据 */
 const TERMS = [

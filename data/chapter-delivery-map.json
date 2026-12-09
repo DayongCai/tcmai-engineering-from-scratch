@@ -84868,11 +84868,11 @@
       "n": 1,
       "slug": "e31",
       "title": "第 1 章 · 明堂：望诊的第一件事不是看颜色，是立坐标",
-      "hanzi": 2958,
+      "hanzi": 6884,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/01-e31/code/main.js",
-          "chars": 6950,
+          "chars": 7035,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -84917,11 +84917,11 @@
       "n": 2,
       "slug": "e32",
       "title": "第 2 章 · 气与色：两个词，两条轴，不能合成一个数",
-      "hanzi": 2978,
+      "hanzi": 7053,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/02-e32/code/main.js",
-          "chars": 7012,
+          "chars": 7094,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -84966,11 +84966,11 @@
       "n": 3,
       "slug": "e33",
       "title": "第 3 章 · 目：古籍底本的作者，亲手否掉了五轮",
-      "hanzi": 2870,
+      "hanzi": 6809,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/03-e33/code/main.js",
-          "chars": 8267,
+          "chars": 8349,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -85015,11 +85015,11 @@
       "n": 4,
       "slug": "e34",
       "title": "第 4 章 · 明堂之鼻：一张正面照，只拿得到四成的判据",
-      "hanzi": 2983,
+      "hanzi": 6905,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/04-e34/code/main.js",
-          "chars": 7803,
+          "chars": 7883,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -85064,11 +85064,11 @@
       "n": 5,
       "slug": "e35",
       "title": "第 5 章 · 唇：最饱和的那块颜色，恰恰不该拿来测",
-      "hanzi": 3028,
+      "hanzi": 6774,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/05-e35/code/main.js",
-          "chars": 8680,
+          "chars": 8773,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -85113,11 +85113,11 @@
       "n": 6,
       "slug": "e36",
       "title": "第 6 章 · 咽喉：一百零一篇里，唯一没有专章的部位",
-      "hanzi": 3002,
+      "hanzi": 6808,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/06-e36/code/main.js",
-          "chars": 8100,
+          "chars": 8192,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -85162,11 +85162,11 @@
       "n": 7,
       "slug": "e37",
       "title": "第 7 章 · 舌：五法已经把特征分好了，烂的是数据",
-      "hanzi": 3056,
+      "hanzi": 7039,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/07-e37/code/main.js",
-          "chars": 7800,
+          "chars": 7897,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -85211,11 +85211,11 @@
       "n": 8,
       "slug": "e38",
       "title": "第 8 章 · 记录：把「看到」写成可以被别人核对的东西",
-      "hanzi": 3000,
+      "hanzi": 6886,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/03-zhongyi-mianbu-wangzhen/chapters/08-e38/code/main.js",
-          "chars": 9234,
+          "chars": 9326,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -85652,7 +85652,7 @@
       "n": 1,
       "slug": "e51",
       "title": "第 1 章 · 五官科的「经典」不是一个书架，而是五条各有源流的谱系",
-      "hanzi": 3149,
+      "hanzi": 6738,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/01-e51/code/main.js",
@@ -85701,7 +85701,7 @@
       "n": 2,
       "slug": "e52",
       "title": "第 2 章 · 五轮回答的是「病在哪一轮」，不是「病因为何」",
-      "hanzi": 3005,
+      "hanzi": 6707,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/02-e52/code/main.js",
@@ -85750,7 +85750,7 @@
       "n": 3,
       "slug": "e53",
       "title": "第 3 章 · 「肾开窍于耳」是起点，不是答案",
-      "hanzi": 2816,
+      "hanzi": 6703,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/03-e53/code/main.js",
@@ -85799,7 +85799,7 @@
       "n": 4,
       "slug": "e54",
       "title": "第 4 章 · 咽与喉在经典里是两个东西，合成一个词之后辨证就变粗了",
-      "hanzi": 2868,
+      "hanzi": 6768,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/04-e54/code/main.js",
@@ -85848,7 +85848,7 @@
       "n": 5,
       "slug": "e55",
       "title": "第 5 章 · 病名是「当时看得见的东西」的名字，改名时丢的是判据",
-      "hanzi": 2985,
+      "hanzi": 6697,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/05-e55/code/main.js",
@@ -85897,7 +85897,7 @@
       "n": 6,
       "slug": "e56",
       "title": "第 6 章 · 对接不是「古方治今病」，是判据到判据的翻译",
-      "hanzi": 3029,
+      "hanzi": 6818,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/05-zhongyi-wuguan-jingdian/chapters/06-e56/code/main.js",
@@ -85946,7 +85946,7 @@
       "n": 1,
       "slug": "wulun-bakuo",
       "title": "第 1 章 · 五轮八廓：一张比想象中更窄的映射表",
-      "hanzi": 2988,
+      "hanzi": 6763,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/06-zhongyi-yanke-xue/chapters/01-wulun-bakuo/code/main.js",
@@ -85995,7 +85995,7 @@
       "n": 2,
       "slug": "sizhen-shili",
       "title": "第 2 章 · 四诊：眼科最贵的那五分钟是问出来的",
-      "hanzi": 2681,
+      "hanzi": 6917,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/06-zhongyi-yanke-xue/chapters/02-sizhen-shili/code/main.js",
@@ -86044,7 +86044,7 @@
       "n": 3,
       "slug": "waizhang-yanbing",
       "title": "第 3 章 · 外障：五个字定方向，虚实定用药",
-      "hanzi": 2703,
+      "hanzi": 6747,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/06-zhongyi-yanke-xue/chapters/03-waizhang-yanbing/code/main.js",
@@ -86093,7 +86093,7 @@
       "n": 4,
       "slug": "neizhang-yanbing",
       "title": "第 4 章 · 内障：判据不在表面，所以必须往里找",
-      "hanzi": 2831,
+      "hanzi": 6717,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/06-zhongyi-yanke-xue/chapters/04-neizhang-yanbing/code/main.js",
@@ -86142,7 +86142,7 @@
       "n": 5,
       "slug": "jinshi-pilao",
       "title": "第 5 章 · 近视与视疲劳：能防的是进展，不是「治愈」",
-      "hanzi": 2703,
+      "hanzi": 6712,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/06-zhongyi-yanke-xue/chapters/05-jinshi-pilao/code/main.js",
@@ -86190,8 +86190,8 @@
       "course": "中医眼科学",
       "n": 6,
       "slug": "ganyan-jianbanxian",
-      "title": "第 6 章 · 干眼与睑板腺：三层泪膜里，坏的是哪一层",
-      "hanzi": 2721,
+      "title": "第 6 章 · 干眼与睑板腺：三层泪膜里，坏的是哪一层\r",
+      "hanzi": 6735,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/06-zhongyi-yanke-xue/chapters/06-ganyan-jianbanxian/code/main.js",
@@ -86240,7 +86240,7 @@
       "n": 7,
       "slug": "qingguangyan-shishenjing",
       "title": "第 7 章 · 绿风内障与视神经：唯一不能「先辨证再看看」的病",
-      "hanzi": 2702,
+      "hanzi": 6692,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/06-zhongyi-yanke-xue/chapters/07-qingguangyan-shishenjing/code/main.js",
@@ -86289,7 +86289,7 @@
       "n": 8,
       "slug": "dichuxue-tangwang",
       "title": "第 8 章 · 眼底出血与消渴目病：血还在不在流，决定先止血还是先化瘀",
-      "hanzi": 2712,
+      "hanzi": 6709,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/06-zhongyi-yanke-xue/chapters/08-dichuxue-tangwang/code/main.js",
@@ -86338,7 +86338,7 @@
       "n": 9,
       "slug": "waizhi-yonganquan",
       "title": "第 9 章 · 外治与用药安全：眼科是给药窗口最窄的科室",
-      "hanzi": 2820,
+      "hanzi": 6686,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/06-zhongyi-yanke-xue/chapters/09-waizhi-yonganquan/code/main.js",
@@ -86387,7 +86387,7 @@
       "n": 10,
       "slug": "liaoxiao-suifang",
       "title": "第 10 章 · 疗效评价与随访：先把「有效」写下来，再开始治",
-      "hanzi": 2683,
+      "hanzi": 6761,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/06-zhongyi-yanke-xue/chapters/10-liaoxiao-suifang/code/main.js",
@@ -86435,12 +86435,12 @@
       "course": "中医耳鼻喉科学",
       "n": 1,
       "slug": "zangfu-jingluo",
-      "title": "第 1 章 · 清窍不是四个洞：耳鼻咽喉的病位，先落在经络上",
-      "hanzi": 3144,
+      "title": "第 1 章 · 清窍不是四个洞：耳鼻咽喉的病位，先落在经络上\r",
+      "hanzi": 7069,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/01-zangfu-jingluo/code/main.js",
-          "chars": 6453,
+          "chars": 6454,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -86484,8 +86484,8 @@
       "course": "中医耳鼻喉科学",
       "n": 2,
       "slug": "erbing-tiaoming",
-      "title": "第 2 章 · 耳鸣不是耳朵在响：鸣为聋之渐，治的是通与养",
-      "hanzi": 3054,
+      "title": "第 2 章 · 耳鸣不是耳朵在响：鸣为聋之渐，治的是通与养\r",
+      "hanzi": 7081,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/02-erbing-tiaoming/code/main.js",
@@ -86533,12 +86533,12 @@
       "course": "中医耳鼻喉科学",
       "n": 3,
       "slug": "bibing-biyuan",
-      "title": "第 3 章 · 鼻塞三个月：一个症状，三条完全不同的路",
-      "hanzi": 2898,
+      "title": "第 3 章 · 鼻塞三个月：一个症状，三条完全不同的路\r",
+      "hanzi": 7072,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/03-bibing-biyuan/code/main.js",
-          "chars": 6918,
+          "chars": 6927,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -86582,8 +86582,8 @@
       "course": "中医耳鼻喉科学",
       "n": 4,
       "slug": "yanhou-bing",
-      "title": "第 4 章 · 咽痛分两种：一种是火，一种是堵住的那口气",
-      "hanzi": 2733,
+      "title": "第 4 章 · 咽痛分两种：一种是火，一种是堵住的那口气\r",
+      "hanzi": 7016,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/04-yanhou-bing/code/main.js",
@@ -86631,12 +86631,12 @@
       "course": "中医耳鼻喉科学",
       "n": 5,
       "slug": "sangyin-shengdai",
-      "title": "第 5 章 · 声音是气过两道门：嘶哑要先问「哪一段坏了」",
-      "hanzi": 2741,
+      "title": "第 5 章 · 声音是气过两道门：嘶哑要先问「哪一段坏了」\r",
+      "hanzi": 7002,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/05-sangyin-shengdai/code/main.js",
-          "chars": 6950,
+          "chars": 6958,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -86680,8 +86680,8 @@
       "course": "中医耳鼻喉科学",
       "n": 6,
       "slug": "bianyingxing-biyan",
-      "title": "第 6 章 · 鼻鼽不是「反复感冒」：本虚标实，战场在两次发作之间",
-      "hanzi": 2927,
+      "title": "第 6 章 · 鼻鼽不是「反复感冒」：本虚标实，战场在两次发作之间\r",
+      "hanzi": 7004,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/06-bianyingxing-biyan/code/main.js",
@@ -86729,8 +86729,8 @@
       "course": "中医耳鼻喉科学",
       "n": 7,
       "slug": "zhongeryan-gumo",
-      "title": "第 7 章 · 耳朵闷住的那口气：一条管子，一种鼓膜结局",
-      "hanzi": 2808,
+      "title": "第 7 章 · 耳朵闷住的那口气：一条管子，一种鼓膜结局\r",
+      "hanzi": 7021,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/07-zhongeryan-gumo/code/main.js",
@@ -86778,12 +86778,12 @@
       "course": "中医耳鼻喉科学",
       "n": 8,
       "slug": "waizhi-xuewei",
-      "title": "第 8 章 · 外治不是辅助：药到不了的地方，要靠路走进去",
-      "hanzi": 2935,
+      "title": "第 8 章 · 外治不是辅助：药到不了的地方，要靠路走进去\r",
+      "hanzi": 7035,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/08-waizhi-xuewei/code/main.js",
-          "chars": 7152,
+          "chars": 7151,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -86827,8 +86827,8 @@
       "course": "中医耳鼻喉科学",
       "n": 9,
       "slug": "neijing-shuhou",
-      "title": "第 9 章 · 手术做完了，病还没完：术腔里长回来的那层黏膜",
-      "hanzi": 2804,
+      "title": "第 9 章 · 手术做完了，病还没完：术腔里长回来的那层黏膜\r",
+      "hanzi": 6979,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/09-neijing-shuhou/code/main.js",
@@ -86876,8 +86876,8 @@
       "course": "中医耳鼻喉科学",
       "n": 10,
       "slug": "liangbiao-pingjia",
-      "title": "第 10 章 · 说不出「好了多少」，就等于没治：量表与疗效的刻度",
-      "hanzi": 3073,
+      "title": "第 10 章 · 说不出「好了多少」，就等于没治：量表与疗效的刻度\r",
+      "hanzi": 7142,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/07-zhongyi-erbihou-xue/chapters/10-liangbiao-pingjia/code/main.js",
@@ -86891,7 +86891,7 @@
         },
         "testText": {
           "sharedTerms": 3,
-          "sharedNumbers": 0,
+          "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -89131,7 +89131,7 @@
       "n": 8,
       "slug": "cailiao-tiaohe",
       "title": "第 8 章 · 粘接失败多半不在粘接剂，而在调和与表面处理那几分钟",
-      "hanzi": 6813,
+      "hanzi": 6940,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/12-kouqiang-xiufu-xue/chapters/08-cailiao-tiaohe/code/main.js",
@@ -89768,7 +89768,7 @@
       "n": 1,
       "slug": "e141",
       "title": "第 1 章 · 咽喉的中医解剖与生理：没有喉镜的人，把发声拆成了一条七环链",
-      "hanzi": 6361,
+      "hanzi": 6828,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/01-e141/code/main.js",
@@ -89817,7 +89817,7 @@
       "n": 2,
       "slug": "e142",
       "title": "第 2 章 · 咽喉病的病因病机：火在末梢，水在源头",
-      "hanzi": 6301,
+      "hanzi": 6755,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/02-e142/code/main.js",
@@ -89866,7 +89866,7 @@
       "n": 3,
       "slug": "e143",
       "title": "第 3 章 · 咽喉病的辨证：一个「咽干」可以指三个脏",
-      "hanzi": 6311,
+      "hanzi": 6821,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/03-e143/code/main.js",
@@ -89915,7 +89915,7 @@
       "n": 4,
       "slug": "e144",
       "title": "第 4 章 · 咽喉病的治法：「内治为主、外治为辅」在急症里会害人",
-      "hanzi": 6301,
+      "hanzi": 6717,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/04-e144/code/main.js",
@@ -89928,7 +89928,7 @@
           "gate": "node --test departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/04-e144/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 39,
+          "sharedTerms": 40,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -89964,7 +89964,7 @@
       "n": 5,
       "slug": "e145",
       "title": "第 5 章 · 喉痹与乳蛾：两个被互相替代得最随意的病名",
-      "hanzi": 6304,
+      "hanzi": 6854,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/05-e145/code/main.js",
@@ -90013,7 +90013,7 @@
       "n": 6,
       "slug": "e146",
       "title": "第 6 章 · 喉喑与失音：「开音」是结果，不是一组药",
-      "hanzi": 6301,
+      "hanzi": 6778,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/06-e146/code/main.js",
@@ -90062,7 +90062,7 @@
       "n": 7,
       "slug": "e147",
       "title": "第 7 章 · 声带疾病与用嗓卫生：那些「长出来的东西」是用嗓方式记的一本账",
-      "hanzi": 6301,
+      "hanzi": 7250,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/07-e147/code/main.js",
@@ -90111,7 +90111,7 @@
       "n": 8,
       "slug": "e148",
       "title": "第 8 章 · 咽喉急症与调护：先保气道，其余一切后推",
-      "hanzi": 6575,
+      "hanzi": 6914,
       "deliver": {
         "code": {
           "path": "departments/08-wuguan/14-zhongyi-sangyin-yixue/chapters/08-e148/code/main.js",
