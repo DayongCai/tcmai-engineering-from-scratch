@@ -6442,8 +6442,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 · 提示词 | — | 1149 | [`prompt-01-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
 | skill | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 | 「宗脉所聚」把耳变成一张诊图，而不是一个器官——按「三句经典各管一件事，并排一列就会读出一个并不存在的体系 → 十二条经脉都到耳，但到的方式不对称 → 耳郭分属五脏有五格，耳穴分区有九格，两套坐标不能互相折算 → 倒置胎儿是可以被证伪的：它禁止某些画法」走一遍本章判据 | 1043 | [`skill-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
-| prompt | 整脊的第一道门槛不是手法，是「什么算有效」 · 提示词 | — | 928 | [`prompt-01-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
-| skill | 整脊的第一道门槛不是手法，是「什么算有效」 | 整脊的第一道门槛不是手法，是「什么算有效」——按「源流：一次改名，一次对手法的重新定义 → 「骨错缝、筋出槽」能不能被检验 → 三种「整脊」，三种证据基础 → 本课的三条自律」走一遍本章判据 | 823 | [`skill-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
+| prompt | 整脊的第一道门槛不是手法，是「什么算有效」 · 提示词 | — | 953 | [`prompt-01-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
+| skill | 整脊的第一道门槛不是手法，是「什么算有效」 | 整脊的第一道门槛不是手法，是「什么算有效」——按「源流：一次改名，一次对手法的重新定义 → 「骨错缝、筋出槽」能不能被检验 → 三种「整脊」，三种证据基础 → 本课的三条自律」走一遍本章判据 | 848 | [`skill-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
 
 #### 第 2 章 · 分区是在十三个结构上另划九张网，网眼比结构粗
 
@@ -7712,8 +7712,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 导引能进医书，靠的不是古老，是能被开出方 · 提示词 | — | 1020 | [`prompt-01-gailun-yuanliu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/01-gailun-yuanliu/outputs/prompt-01-gailun-yuanliu.md) |
-| skill | 导引能进医书，靠的不是古老，是能被开出方 | 导引能进医书，靠的不是古老，是能被开出方——按「三次转折，把「舞」变成了「方」 → 它与运动医学不是一回事，也不是两回事 → 一条判据：能不能被开出方 → 源流留下的三个包袱」走一遍本章判据 | 917 | [`skill-gailun-yuanliu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/01-gailun-yuanliu/outputs/skill-gailun-yuanliu.md) |
+| prompt | 导引能进医书，靠的不是古老，是能被开出方 · 提示词 | — | 1013 | [`prompt-01-gailun-yuanliu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/01-gailun-yuanliu/outputs/prompt-01-gailun-yuanliu.md) |
+| skill | 导引能进医书，靠的不是古老，是能被开出方 | 导引能进医书，靠的不是古老，是能被开出方——按「三次转折，把「舞」变成了「方」 → 它与运动医学不是一回事，也不是两回事 → 一条判据：能不能被开出方 → 源流留下的三个包袱」走一遍本章判据 | 910 | [`skill-gailun-yuanliu.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/01-gailun-yuanliu/outputs/skill-gailun-yuanliu.md) |
 
 #### 第 2 章 · 邪盛正衰不是一句断言，是一条能读出方向的轴
 
@@ -7740,8 +7740,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 体能不是六项指标的并列，是一条有先后的链 · 提示词 | — | 1015 | [`prompt-03-gongneng-suzhi.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/03-gongneng-suzhi/outputs/prompt-03-gongneng-suzhi.md) |
-| skill | 体能不是六项指标的并列，是一条有先后的链 | 体能不是六项指标的并列，是一条有先后的链——按「六项素质与五脏：一张对不齐的表 → 要素之间有先后，顺序错了练的是代偿 → 年龄不是「该少动」的理由，是「换个动法」的依据 → 评估的最小集：三项，五个观察」走一遍本章判据 | 912 | [`skill-gongneng-suzhi.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/03-gongneng-suzhi/outputs/skill-gongneng-suzhi.md) |
+| prompt | 体能不是六项指标的并列，是一条有先后的链 · 提示词 | — | 956 | [`prompt-03-gongneng-suzhi.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/03-gongneng-suzhi/outputs/prompt-03-gongneng-suzhi.md) |
+| skill | 体能不是六项指标的并列，是一条有先后的链 | 体能不是六项指标的并列，是一条有先后的链——按「六项素质与五脏：一张对不齐的表 → 要素之间有先后，顺序错了练的是代偿 → 年龄不是「该少动」的理由，是「换个动法」的依据 → 评估的最小集：三项，五个观察」走一遍本章判据 | 853 | [`skill-gongneng-suzhi.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/03-gongneng-suzhi/outputs/skill-gongneng-suzhi.md) |
 
 #### 第 4 章 · 处方的完整性不在功法选得对不对，在停的条件写没写
 
@@ -7749,8 +7749,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 处方的完整性不在功法选得对不对，在停的条件写没写 · 提示词 | — | 988 | [`prompt-04-daoyin-chufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/04-daoyin-chufang/outputs/prompt-04-daoyin-chufang.md) |
-| skill | 处方的完整性不在功法选得对不对，在停的条件写没写 | 处方的完整性不在功法选得对不对，在停的条件写没写——按「运动处方的六个格，前四格开出去，后两格收得回 → 三套经典功法的动作结构：负荷从哪里来 → 强度怎么定：三个可观察的口径 → 功法的「选」与「改」：降阶比换功法更常用」走一遍本章判据 | 881 | [`skill-daoyin-chufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/04-daoyin-chufang/outputs/skill-daoyin-chufang.md) |
+| prompt | 处方的完整性不在功法选得对不对，在停的条件写没写 · 提示词 | — | 980 | [`prompt-04-daoyin-chufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/04-daoyin-chufang/outputs/prompt-04-daoyin-chufang.md) |
+| skill | 处方的完整性不在功法选得对不对，在停的条件写没写 | 处方的完整性不在功法选得对不对，在停的条件写没写——按「运动处方的六个格，前四格开出去，后两格收得回 → 三套经典功法的动作结构：负荷从哪里来 → 强度怎么定：三个可观察的口径 → 功法的「选」与「改」：降阶比换功法更常用」走一遍本章判据 | 873 | [`skill-daoyin-chufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/04-daoyin-chufang/outputs/skill-daoyin-chufang.md) |
 
 #### 第 5 章 · 柔韧不是拉得越开越好，是关节在该动的地方动、该稳的地方稳
 
@@ -7767,8 +7767,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 力量练的是能不能做，耐力练的是能做多久 · 提示词 | — | 1056 | [`prompt-06-jili-naili.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/06-jili-naili/outputs/prompt-06-jili-naili.md) |
-| skill | 力量练的是能不能做，耐力练的是能做多久 | 力量练的是能不能做，耐力练的是能做多久——按「力量与耐力是两种代价，不能同时拉满 → 肌肉在中医里的位置：脾所主，阳明所养 → 抗阻的五个变量，第五个最常被漏 → 老年人的力量训练：起身就是最好的动作」走一遍本章判据 | 950 | [`skill-jili-naili.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/06-jili-naili/outputs/skill-jili-naili.md) |
+| prompt | 力量练的是能不能做，耐力练的是能做多久 · 提示词 | — | 1055 | [`prompt-06-jili-naili.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/06-jili-naili/outputs/prompt-06-jili-naili.md) |
+| skill | 力量练的是能不能做，耐力练的是能做多久 | 力量练的是能不能做，耐力练的是能做多久——按「力量与耐力是两种代价，不能同时拉满 → 肌肉在中医里的位置：脾所主，阳明所养 → 抗阻的五个变量，第五个最常被漏 → 老年人的力量训练：起身就是最好的动作」走一遍本章判据 | 949 | [`skill-jili-naili.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/06-jili-naili/outputs/skill-jili-naili.md) |
 
 #### 第 7 章 · 跌倒不是意外，是一次没通过的压力测试
 
@@ -7785,8 +7785,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 损伤处理的第一件事不是止痛，是判断这能不能由你处理 · 提示词 | — | 1063 | [`prompt-08-shanghai-yufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/08-shanghai-yufang/outputs/prompt-08-shanghai-yufang.md) |
-| skill | 损伤处理的第一件事不是止痛，是判断这能不能由你处理 | 损伤处理的第一件事不是止痛，是判断这能不能由你处理——按「损伤只有两类成因，处理完全不同 → 预防的四个抓手，热身只是其中之一 → 急性期：两个极端都错 → 康复三段：每一段都有晋级的判据」走一遍本章判据 | 956 | [`skill-shanghai-yufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/08-shanghai-yufang/outputs/skill-shanghai-yufang.md) |
+| prompt | 损伤处理的第一件事不是止痛，是判断这能不能由你处理 · 提示词 | — | 1035 | [`prompt-08-shanghai-yufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/08-shanghai-yufang/outputs/prompt-08-shanghai-yufang.md) |
+| skill | 损伤处理的第一件事不是止痛，是判断这能不能由你处理 | 损伤处理的第一件事不是止痛，是判断这能不能由你处理——按「损伤只有两类成因，处理完全不同 → 预防的四个抓手，热身只是其中之一 → 急性期：两个极端都错 → 康复三段：每一段都有晋级的判据」走一遍本章判据 | 928 | [`skill-shanghai-yufang.md`](../departments/04-gushang/01-zhongyi-yundong-xue/chapters/08-shanghai-yufang/outputs/skill-shanghai-yufang.md) |
 
 ### 骨伤解剖学
 
@@ -7990,8 +7990,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 急救的第一分钟不救任何人，只做判断 · 提示词 | — | 924 | [`prompt-01-jijiu-gailun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/01-jijiu-gailun/outputs/prompt-01-jijiu-gailun.md) |
-| skill | 急救的第一分钟不救任何人，只做判断 | 急救的第一分钟不救任何人，只做判断——按「三个死亡高峰，只有两个是现场能碰的 → 评估不是体检，是把人排进一个次序 → 检伤分类：当伤员比资源多，顺序就变成伦理 → 机制优先：三条线索决定送哪里」走一遍本章判据 | 822 | [`skill-jijiu-gailun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/01-jijiu-gailun/outputs/skill-jijiu-gailun.md) |
+| prompt | 急救的第一分钟不救任何人，只做判断 · 提示词 | — | 951 | [`prompt-01-jijiu-gailun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/01-jijiu-gailun/outputs/prompt-01-jijiu-gailun.md) |
+| skill | 急救的第一分钟不救任何人，只做判断 | 急救的第一分钟不救任何人，只做判断——按「三个死亡高峰，只有两个是现场能碰的 → 评估不是体检，是把人排进一个次序 → 检伤分类：当伤员比资源多，顺序就变成伦理 → 机制优先：三条线索决定送哪里」走一遍本章判据 | 849 | [`skill-jijiu-gailun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/01-jijiu-gailun/outputs/skill-jijiu-gailun.md) |
 
 #### 第 2 章 · 搬运不是把人抬走，是把断端抬走
 
@@ -7999,8 +7999,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 搬运不是把人抬走，是把断端抬走 · 提示词 | — | 928 | [`prompt-02-xianchang-huli.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/02-xianchang-huli/outputs/prompt-02-xianchang-huli.md) |
-| skill | 搬运不是把人抬走，是把断端抬走 | 搬运不是把人抬走，是把断端抬走——按「先保己：现场安全是操作的第零步 → 固定：目的只有一个，让断端不再动 → 搬运：体位是治疗的一部分 → 卡困解救：先救人，还是先救腿」走一遍本章判据 | 830 | [`skill-xianchang-huli.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/02-xianchang-huli/outputs/skill-xianchang-huli.md) |
+| prompt | 搬运不是把人抬走，是把断端抬走 · 提示词 | — | 954 | [`prompt-02-xianchang-huli.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/02-xianchang-huli/outputs/prompt-02-xianchang-huli.md) |
+| skill | 搬运不是把人抬走，是把断端抬走 | 搬运不是把人抬走，是把断端抬走——按「先保己：现场安全是操作的第零步 → 固定：目的只有一个，让断端不再动 → 搬运：体位是治疗的一部分 → 卡困解救：先救人，还是先救腿」走一遍本章判据 | 856 | [`skill-xianchang-huli.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/02-xianchang-huli/outputs/skill-xianchang-huli.md) |
 
 #### 第 3 章 · 止住看得见的血，盯住看不见的血
 
@@ -8008,8 +8008,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 止住看得见的血，盯住看不见的血 · 提示词 | — | 944 | [`prompt-03-chuxue-shuke.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/03-chuxue-shuke/outputs/prompt-03-chuxue-shuke.md) |
-| skill | 止住看得见的血，盯住看不见的血 | 止住看得见的血，盯住看不见的血——按「出血分三类，处理逻辑完全不同 → 止血的阶梯：从最简单到最极端 → 休克：识别靠组合，不靠血压 → 五个"看不见"的出血腔」走一遍本章判据 | 844 | [`skill-chuxue-shuke.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/03-chuxue-shuke/outputs/skill-chuxue-shuke.md) |
+| prompt | 止住看得见的血，盯住看不见的血 · 提示词 | — | 900 | [`prompt-03-chuxue-shuke.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/03-chuxue-shuke/outputs/prompt-03-chuxue-shuke.md) |
+| skill | 止住看得见的血，盯住看不见的血 | 止住看得见的血，盯住看不见的血——按「出血分三类，处理逻辑完全不同 → 止血的阶梯：从最简单到最极端 → 休克：识别靠组合，不靠血压 → 五个"看不见"的出血腔」走一遍本章判据 | 800 | [`skill-chuxue-shuke.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/03-chuxue-shuke/outputs/skill-chuxue-shuke.md) |
 
 #### 第 4 章 · 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动"
 
@@ -8017,8 +8017,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动" · 提示词 | — | 1027 | [`prompt-04-lunao-jizhu.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/04-lunao-jizhu/outputs/prompt-04-lunao-jizhu.md) |
-| skill | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动" | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动"——按「意识：绝对值不重要，趋势才重要 → 瞳孔：只做"两次比较" → 颅内压升高：三个动作，一条禁令 → 颅脑伤的分层：三类人，三种去向」走一遍本章判据 | 916 | [`skill-lunao-jizhu.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/04-lunao-jizhu/outputs/skill-lunao-jizhu.md) |
+| prompt | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动" · 提示词 | — | 1082 | [`prompt-04-lunao-jizhu.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/04-lunao-jizhu/outputs/prompt-04-lunao-jizhu.md) |
+| skill | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动" | 颅脑伤救的是"不再加重"，脊柱伤救的是"不再移动"——按「意识：绝对值不重要，趋势才重要 → 瞳孔：只做"两次比较" → 颅内压升高：三个动作，一条禁令 → 颅脑伤的分层：三类人，三种去向」走一遍本章判据 | 971 | [`skill-lunao-jizhu.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/04-lunao-jizhu/outputs/skill-lunao-jizhu.md) |
 
 #### 第 5 章 · 胸腹伤的死因，多半在体表看不见
 
@@ -8035,8 +8035,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四肢急救的成败，落在"末梢"两个字上 · 提示词 | — | 876 | [`prompt-06-sizhi-guzhe-tuowei.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/06-sizhi-guzhe-tuowei/outputs/prompt-06-sizhi-guzhe-tuowei.md) |
-| skill | 四肢急救的成败，落在"末梢"两个字上 | 四肢急救的成败，落在"末梢"两个字上——按「先看末梢，再谈骨折 → 开放骨折：院前只做三件事 → 脱位：时间就是血管 → 骨筋膜室综合征：痛得"不相称"就是信号」走一遍本章判据 | 779 | [`skill-sizhi-guzhe-tuowei.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/06-sizhi-guzhe-tuowei/outputs/skill-sizhi-guzhe-tuowei.md) |
+| prompt | 四肢急救的成败，落在"末梢"两个字上 · 提示词 | — | 910 | [`prompt-06-sizhi-guzhe-tuowei.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/06-sizhi-guzhe-tuowei/outputs/prompt-06-sizhi-guzhe-tuowei.md) |
+| skill | 四肢急救的成败，落在"末梢"两个字上 | 四肢急救的成败，落在"末梢"两个字上——按「先看末梢，再谈骨折 → 开放骨折：院前只做三件事 → 脱位：时间就是血管 → 骨筋膜室综合征：痛得"不相称"就是信号」走一遍本章判据 | 813 | [`skill-sizhi-guzhe-tuowei.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/06-sizhi-guzhe-tuowei/outputs/skill-sizhi-guzhe-tuowei.md) |
 
 #### 第 7 章 · 挤压伤的危险，在松开的瞬间
 
@@ -8053,8 +8053,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 灾难现场最稀缺的不是技术，是"谁先走"的决定 · 提示词 | — | 1013 | [`prompt-08-zainan-zhuanyun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/08-zainan-zhuanyun/outputs/prompt-08-zainan-zhuanyun.md) |
-| skill | 灾难现场最稀缺的不是技术，是"谁先走"的决定 | 灾难现场最稀缺的不是技术，是"谁先走"的决定——按「灾难的医学定义：需求瞬间超过资源 → 检伤分类：把"谁最重"换成"谁最该先走" → 转运：不是越快越好，是分级与匹配 → 交接：灾难中最容易断裂的一环」走一遍本章判据 | 909 | [`skill-zainan-zhuanyun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/08-zainan-zhuanyun/outputs/skill-zainan-zhuanyun.md) |
+| prompt | 灾难现场最稀缺的不是技术，是"谁先走"的决定 · 提示词 | — | 1025 | [`prompt-08-zainan-zhuanyun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/08-zainan-zhuanyun/outputs/prompt-08-zainan-zhuanyun.md) |
+| skill | 灾难现场最稀缺的不是技术，是"谁先走"的决定 | 灾难现场最稀缺的不是技术，是"谁先走"的决定——按「灾难的医学定义：需求瞬间超过资源 → 检伤分类：把"谁最重"换成"谁最该先走" → 转运：不是越快越好，是分级与匹配 → 交接：灾难中最容易断裂的一环」走一遍本章判据 | 921 | [`skill-zainan-zhuanyun.md`](../departments/04-gushang/04-chuangshang-jijiu-xue/chapters/08-zainan-zhuanyun/outputs/skill-zainan-zhuanyun.md) |
 
 ### 运动医学与损伤防护
 
@@ -8066,8 +8066,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 · 提示词 | — | 968 | [`prompt-01-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/prompt-01-gailun.md) |
-| skill | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作——按「四个传统，四套判据语言 → 损伤是负荷与承受力的一次错配 → 三个时间尺度：即刻、组织、赛季 → 判据要落在可观察的动作上」走一遍本章判据 | 845 | [`skill-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/skill-gailun.md) |
+| prompt | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 · 提示词 | — | 1035 | [`prompt-01-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/prompt-01-gailun.md) |
+| skill | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作——按「四个传统，四套判据语言 → 损伤是负荷与承受力的一次错配 → 三个时间尺度：即刻、组织、赛季 → 判据要落在可观察的动作上」走一遍本章判据 | 912 | [`skill-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/skill-gailun.md) |
 | prompt | 支具不治病，它改变的是力的分配 · 提示词 | — | 1014 | [`prompt-01-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/prompt-01-gailun.md) |
 | skill | 支具不治病，它改变的是力的分配 | 支具不治病，它改变的是力的分配——按「康复工程解决的是功能差，不是病灶 → 四种作用：限制、替代、矫正，以及最常被漏掉的代偿 → 三点固定：所有外固定的共同几何 → 约束度：支具的「剂量」」走一遍本章判据 | 905 | [`skill-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/skill-gailun.md) |
 
@@ -8086,8 +8086,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替 · 提示词 | — | 942 | [`prompt-03-pinggu-yingxiang.md`](../departments/04-gushang/05-yundong-yixue/chapters/03-pinggu-yingxiang/outputs/prompt-03-pinggu-yingxiang.md) |
-| skill | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替 | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替——按「三条信息线，各有各的盲区 → 机制问诊：五个必须问清的问题 → 查体三段：先排除，再定位，最后定量 → 影像：选它的理由是它会改变处理」走一遍本章判据 | 829 | [`skill-pinggu-yingxiang.md`](../departments/04-gushang/05-yundong-yixue/chapters/03-pinggu-yingxiang/outputs/skill-pinggu-yingxiang.md) |
+| prompt | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替 · 提示词 | — | 943 | [`prompt-03-pinggu-yingxiang.md`](../departments/04-gushang/05-yundong-yixue/chapters/03-pinggu-yingxiang/outputs/prompt-03-pinggu-yingxiang.md) |
+| skill | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替 | 影像回答哪里断了，查体回答他还能做什么，两者不能互相代替——按「三条信息线，各有各的盲区 → 机制问诊：五个必须问清的问题 → 查体三段：先排除，再定位，最后定量 → 影像：选它的理由是它会改变处理」走一遍本章判据 | 830 | [`skill-pinggu-yingxiang.md`](../departments/04-gushang/05-yundong-yixue/chapters/03-pinggu-yingxiang/outputs/skill-pinggu-yingxiang.md) |
 
 #### 第 4 章 · 冰敷退场不是因为冷不好，是因为「先消炎」这个前提被换掉了
 
@@ -8122,8 +8122,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍 · 提示词 | — | 960 | [`prompt-07-fanghu-xunlian.md`](../departments/04-gushang/05-yundong-yixue/chapters/07-fanghu-xunlian/outputs/prompt-07-fanghu-xunlian.md) |
-| skill | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍 | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍——按「筛查的目的不是预测受伤，是找出可改变的因素 → 三层筛查：活动度、力量、动作 → 热身的结构：为什么顺序比内容重要 → 力量与神经肌肉控制：练什么才真的减少损伤」走一遍本章判据 | 844 | [`skill-fanghu-xunlian.md`](../departments/04-gushang/05-yundong-yixue/chapters/07-fanghu-xunlian/outputs/skill-fanghu-xunlian.md) |
+| prompt | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍 · 提示词 | — | 961 | [`prompt-07-fanghu-xunlian.md`](../departments/04-gushang/05-yundong-yixue/chapters/07-fanghu-xunlian/outputs/prompt-07-fanghu-xunlian.md) |
+| skill | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍 | 热身不是为了活动开，是为了在第一次发力之前把该查的都查一遍——按「筛查的目的不是预测受伤，是找出可改变的因素 → 三层筛查：活动度、力量、动作 → 热身的结构：为什么顺序比内容重要 → 力量与神经肌肉控制：练什么才真的减少损伤」走一遍本章判据 | 845 | [`skill-fanghu-xunlian.md`](../departments/04-gushang/05-yundong-yixue/chapters/07-fanghu-xunlian/outputs/skill-fanghu-xunlian.md) |
 
 #### 第 8 章 · 能上场不是判据，能在这个强度下反复出现而不出问题才是
 
@@ -8569,8 +8569,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 片子回答「有没有」，不回答「痛不痛」 · 提示词 | — | 896 | [`prompt-02-yingxiang-zhenduan.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/02-yingxiang-zhenduan/outputs/prompt-02-yingxiang-zhenduan.md) |
-| skill | 片子回答「有没有」，不回答「痛不痛」 | 片子回答「有没有」，不回答「痛不痛」——按「四种检查，各答一个不同的问题 → 读片的顺序：从大到小，从线到面 → 报告语言里的三个陷阱 → 影像与症状对不上时，信谁」走一遍本章判据 | 800 | [`skill-yingxiang-zhenduan.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/02-yingxiang-zhenduan/outputs/skill-yingxiang-zhenduan.md) |
+| prompt | 片子回答「有没有」，不回答「痛不痛」 · 提示词 | — | 905 | [`prompt-02-yingxiang-zhenduan.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/02-yingxiang-zhenduan/outputs/prompt-02-yingxiang-zhenduan.md) |
+| skill | 片子回答「有没有」，不回答「痛不痛」 | 片子回答「有没有」，不回答「痛不痛」——按「四种检查，各答一个不同的问题 → 读片的顺序：从大到小，从线到面 → 报告语言里的三个陷阱 → 影像与症状对不上时，信谁」走一遍本章判据 | 809 | [`skill-yingxiang-zhenduan.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/02-yingxiang-zhenduan/outputs/skill-yingxiang-zhenduan.md) |
 
 #### 第 3 章 · 颈痛九成不是颈椎病，颈椎病九成不必手术
 
@@ -8632,8 +8632,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手法与手术之间，隔着的不是勇气，是判据 · 提示词 | — | 947 | [`prompt-09-shoufa-shoushu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/09-shoufa-shoushu/outputs/prompt-09-shoufa-shoushu.md) |
-| skill | 手法与手术之间，隔着的不是勇气，是判据 | 手法与手术之间，隔着的不是勇气，是判据——按「五种情形，手法不在选项里 → 手法能改变什么，不能改变什么 → 手术的六条硬线 → 手术不是终点」走一遍本章判据 | 846 | [`skill-shoufa-shoushu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/09-shoufa-shoushu/outputs/skill-shoufa-shoushu.md) |
+| prompt | 手法与手术之间，隔着的不是勇气，是判据 · 提示词 | — | 907 | [`prompt-09-shoufa-shoushu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/09-shoufa-shoushu/outputs/prompt-09-shoufa-shoushu.md) |
+| skill | 手法与手术之间，隔着的不是勇气，是判据 | 手法与手术之间，隔着的不是勇气，是判据——按「五种情形，手法不在选项里 → 手法能改变什么，不能改变什么 → 手术的六条硬线 → 手术不是终点」走一遍本章判据 | 806 | [`skill-shoufa-shoushu.md`](../departments/04-gushang/10-jizhu-bing-xue/chapters/09-shoufa-shoushu/outputs/skill-shoufa-shoushu.md) |
 
 #### 第 10 章 · 康复是在正确的时间给正确的负荷
 
@@ -8808,8 +8808,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 跌倒不是意外，是一串可以被算出来的事件 · 提示词 | — | 811 | [`prompt-07-kangfu-diedao.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/07-kangfu-diedao/outputs/prompt-07-kangfu-diedao.md) |
-| skill | 跌倒不是意外，是一串可以被算出来的事件 | 跌倒不是意外，是一串可以被算出来的事件——按「跌倒是一个多因素事件，不是运气 → 先评再练：几个能在社区完成的测试 → 练什么：负重、抗阻、平衡 → 不能练什么：骨质疏松患者的动作禁忌」走一遍本章判据 | 703 | [`skill-kangfu-diedao.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/07-kangfu-diedao/outputs/skill-kangfu-diedao.md) |
+| prompt | 跌倒不是意外，是一串可以被算出来的事件 · 提示词 | — | 818 | [`prompt-07-kangfu-diedao.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/07-kangfu-diedao/outputs/prompt-07-kangfu-diedao.md) |
+| skill | 跌倒不是意外，是一串可以被算出来的事件 | 跌倒不是意外，是一串可以被算出来的事件——按「跌倒是一个多因素事件，不是运气 → 先评再练：几个能在社区完成的测试 → 练什么：负重、抗阻、平衡 → 不能练什么：骨质疏松患者的动作禁忌」走一遍本章判据 | 710 | [`skill-kangfu-diedao.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/07-kangfu-diedao/outputs/skill-kangfu-diedao.md) |
 
 #### 第 8 章 · 骨质疏松的治疗，多半输在第二年
 
@@ -8817,8 +8817,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨质疏松的治疗，多半输在第二年 · 提示词 | — | 870 | [`prompt-08-changqi-guanli.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/08-changqi-guanli/outputs/prompt-08-changqi-guanli.md) |
-| skill | 骨质疏松的治疗，多半输在第二年 | 骨质疏松的治疗，多半输在第二年——按「第一年很好看，第二年就散了 → 骨折联络服务：把一次骨折当成一次入组 → 基层能做什么，不能做什么 → 一年里的几个节点」走一遍本章判据 | 767 | [`skill-changqi-guanli.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/08-changqi-guanli/outputs/skill-changqi-guanli.md) |
+| prompt | 骨质疏松的治疗，多半输在第二年 · 提示词 | — | 943 | [`prompt-08-changqi-guanli.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/08-changqi-guanli/outputs/prompt-08-changqi-guanli.md) |
+| skill | 骨质疏松的治疗，多半输在第二年 | 骨质疏松的治疗，多半输在第二年——按「第一年很好看，第二年就散了 → 骨折联络服务：把一次骨折当成一次入组 → 基层能做什么，不能做什么 → 一年里的几个节点」走一遍本章判据 | 840 | [`skill-changqi-guanli.md`](../departments/04-gushang/12-guzhishusong-tuibian/chapters/08-changqi-guanli/outputs/skill-changqi-guanli.md) |
 
 ### 中医整脊学
 
@@ -8832,8 +8832,8 @@
 | --- | --- | --- | :-: | --- |
 | prompt | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 · 提示词 | — | 1149 | [`prompt-01-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
 | skill | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 | 「宗脉所聚」把耳变成一张诊图，而不是一个器官——按「三句经典各管一件事，并排一列就会读出一个并不存在的体系 → 十二条经脉都到耳，但到的方式不对称 → 耳郭分属五脏有五格，耳穴分区有九格，两套坐标不能互相折算 → 倒置胎儿是可以被证伪的：它禁止某些画法」走一遍本章判据 | 1043 | [`skill-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
-| prompt | 整脊的第一道门槛不是手法，是「什么算有效」 · 提示词 | — | 928 | [`prompt-01-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
-| skill | 整脊的第一道门槛不是手法，是「什么算有效」 | 整脊的第一道门槛不是手法，是「什么算有效」——按「源流：一次改名，一次对手法的重新定义 → 「骨错缝、筋出槽」能不能被检验 → 三种「整脊」，三种证据基础 → 本课的三条自律」走一遍本章判据 | 823 | [`skill-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
+| prompt | 整脊的第一道门槛不是手法，是「什么算有效」 · 提示词 | — | 953 | [`prompt-01-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
+| skill | 整脊的第一道门槛不是手法，是「什么算有效」 | 整脊的第一道门槛不是手法，是「什么算有效」——按「源流：一次改名，一次对手法的重新定义 → 「骨错缝、筋出槽」能不能被检验 → 三种「整脊」，三种证据基础 → 本课的三条自律」走一遍本章判据 | 848 | [`skill-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
 
 #### 第 2 章 · 脊柱的稳定不是骨头撑住的，是三种组织在互相欠账
 
@@ -8850,8 +8850,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 影像的用法是排除禁忌，不是找病因 · 提示词 | — | 881 | [`prompt-03-yingxiang-pinggu.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/03-yingxiang-pinggu/outputs/prompt-03-yingxiang-pinggu.md) |
-| skill | 影像的用法是排除禁忌，不是找病因 | 影像的用法是排除禁忌，不是找病因——按「四种影像，各回答一个问题 → 两个最常被省掉的体位 → 红旗：一张不许跳过的清单 → 片子与人对不上的三种情形」走一遍本章判据 | 784 | [`skill-yingxiang-pinggu.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/03-yingxiang-pinggu/outputs/skill-yingxiang-pinggu.md) |
+| prompt | 影像的用法是排除禁忌，不是找病因 · 提示词 | — | 894 | [`prompt-03-yingxiang-pinggu.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/03-yingxiang-pinggu/outputs/prompt-03-yingxiang-pinggu.md) |
+| skill | 影像的用法是排除禁忌，不是找病因 | 影像的用法是排除禁忌，不是找病因——按「四种影像，各回答一个问题 → 两个最常被省掉的体位 → 红旗：一张不许跳过的清单 → 片子与人对不上的三种情形」走一遍本章判据 | 797 | [`skill-yingxiang-pinggu.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/03-yingxiang-pinggu/outputs/skill-yingxiang-pinggu.md) |
 
 #### 第 4 章 · 手法分三层，风险也分三层，两层必须一一对上
 
@@ -8859,8 +8859,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 手法分三层，风险也分三层，两层必须一一对上 · 提示词 | — | 944 | [`prompt-04-shoufa-tixi.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/04-shoufa-tixi/outputs/prompt-04-shoufa-tixi.md) |
-| skill | 手法分三层，风险也分三层，两层必须一一对上 | 手法分三层，风险也分三层，两层必须一一对上——按「三层：筋、关节、骨 → 分级的判据是「越界与否」，不是「力量大小」 → 「响」为什么不能当判据 → 评估—干预—再评估：一次治疗的三段结构」走一遍本章判据 | 837 | [`skill-shoufa-tixi.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/04-shoufa-tixi/outputs/skill-shoufa-tixi.md) |
+| prompt | 手法分三层，风险也分三层，两层必须一一对上 · 提示词 | — | 931 | [`prompt-04-shoufa-tixi.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/04-shoufa-tixi/outputs/prompt-04-shoufa-tixi.md) |
+| skill | 手法分三层，风险也分三层，两层必须一一对上 | 手法分三层，风险也分三层，两层必须一一对上——按「三层：筋、关节、骨 → 分级的判据是「越界与否」，不是「力量大小」 → 「响」为什么不能当判据 → 评估—干预—再评估：一次治疗的三段结构」走一遍本章判据 | 824 | [`skill-shoufa-tixi.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/04-shoufa-tixi/outputs/skill-shoufa-tixi.md) |
 
 #### 第 5 章 · 颈椎不是一段，是两段，风险也在两段之间分
 
@@ -8868,8 +8868,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 颈椎不是一段，是两段，风险也在两段之间分 · 提示词 | — | 978 | [`prompt-05-jingzhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/05-jingzhui/outputs/prompt-05-jingzhui.md) |
-| skill | 颈椎不是一段，是两段，风险也在两段之间分 | 颈椎不是一段，是两段，风险也在两段之间分——按「两套解剖，两套风险 → 序列看趋势，节段看活动 → 五类必须挡在门外的颈椎 → 层次的选择：上段低幅，下段择节」走一遍本章判据 | 869 | [`skill-jingzhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/05-jingzhui/outputs/skill-jingzhui.md) |
+| prompt | 颈椎不是一段，是两段，风险也在两段之间分 · 提示词 | — | 1004 | [`prompt-05-jingzhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/05-jingzhui/outputs/prompt-05-jingzhui.md) |
+| skill | 颈椎不是一段，是两段，风险也在两段之间分 | 颈椎不是一段，是两段，风险也在两段之间分——按「两套解剖，两套风险 → 序列看趋势，节段看活动 → 五类必须挡在门外的颈椎 → 层次的选择：上段低幅，下段择节」走一遍本章判据 | 895 | [`skill-jingzhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/05-jingzhui/outputs/skill-jingzhui.md) |
 
 #### 第 6 章 · 胸腰段的手法失误，多半不是瘫，是折
 
@@ -8877,8 +8877,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 胸腰段的手法失误，多半不是瘫，是折 · 提示词 | — | 931 | [`prompt-06-xiongyaozhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/06-xiongyaozhui/outputs/prompt-06-xiongyaozhui.md) |
-| skill | 胸腰段的手法失误，多半不是瘫，是折 | 胸腰段的手法失误，多半不是瘫，是折——按「胸椎：被胸廓夹住的一段 → 腰椎：关节突决定了它本来就不该转那么多 → 非特异性腰痛：手法在证据里的位置 → 四条必须停的红线」走一遍本章判据 | 829 | [`skill-xiongyaozhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/06-xiongyaozhui/outputs/skill-xiongyaozhui.md) |
+| prompt | 胸腰段的手法失误，多半不是瘫，是折 · 提示词 | — | 875 | [`prompt-06-xiongyaozhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/06-xiongyaozhui/outputs/prompt-06-xiongyaozhui.md) |
+| skill | 胸腰段的手法失误，多半不是瘫，是折 | 胸腰段的手法失误，多半不是瘫，是折——按「胸椎：被胸廓夹住的一段 → 腰椎：关节突决定了它本来就不该转那么多 → 非特异性腰痛：手法在证据里的位置 → 四条必须停的红线」走一遍本章判据 | 773 | [`skill-xiongyaozhui.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/06-xiongyaozhui/outputs/skill-xiongyaozhui.md) |
 
 #### 第 7 章 · 骨盆是地基，但「地基歪了」是最容易被滥用的一句话
 
@@ -8886,8 +8886,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话 · 提示词 | — | 918 | [`prompt-07-gupen-xiayao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/07-gupen-xiayao/outputs/prompt-07-gupen-xiayao.md) |
-| skill | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话 | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话——按「骶髂关节：能动的幅度比想象的小得多 → 腿长差：真性、功能性，与「量出来的」 → 骨盆倾斜与腰痛：相关性比想象中弱 → 髋—膝—踝是一条链，但链不是因果」走一遍本章判据 | 809 | [`skill-gupen-xiayao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/07-gupen-xiayao/outputs/skill-gupen-xiayao.md) |
+| prompt | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话 · 提示词 | — | 944 | [`prompt-07-gupen-xiayao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/07-gupen-xiayao/outputs/prompt-07-gupen-xiayao.md) |
+| skill | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话 | 骨盆是地基，但「地基歪了」是最容易被滥用的一句话——按「骶髂关节：能动的幅度比想象的小得多 → 腿长差：真性、功能性，与「量出来的」 → 骨盆倾斜与腰痛：相关性比想象中弱 → 髋—膝—踝是一条链，但链不是因果」走一遍本章判据 | 835 | [`skill-gupen-xiayao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/07-gupen-xiayao/outputs/skill-gupen-xiayao.md) |
 
 #### 第 8 章 · 不良事件不是意外，是可以分类的事件
 
@@ -8895,8 +8895,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 不良事件不是意外，是可以分类的事件 · 提示词 | — | 967 | [`prompt-08-fengxian-liaoxiao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/08-fengxian-liaoxiao/outputs/prompt-08-fengxian-liaoxiao.md) |
-| skill | 不良事件不是意外，是可以分类的事件 | 不良事件不是意外，是可以分类的事件——按「三类禁忌：写死、慎用、看时机 → 不良事件：按严重程度分级 → 疗效评价：三个层面，四个陷阱 → 随访：时点、内容与退出规则」走一遍本章判据 | 870 | [`skill-fengxian-liaoxiao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/08-fengxian-liaoxiao/outputs/skill-fengxian-liaoxiao.md) |
+| prompt | 不良事件不是意外，是可以分类的事件 · 提示词 | — | 904 | [`prompt-08-fengxian-liaoxiao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/08-fengxian-liaoxiao/outputs/prompt-08-fengxian-liaoxiao.md) |
+| skill | 不良事件不是意外，是可以分类的事件 | 不良事件不是意外，是可以分类的事件——按「三类禁忌：写死、慎用、看时机 → 不良事件：按严重程度分级 → 疗效评价：三个层面，四个陷阱 → 随访：时点、内容与退出规则」走一遍本章判据 | 807 | [`skill-fengxian-liaoxiao.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/08-fengxian-liaoxiao/outputs/skill-fengxian-liaoxiao.md) |
 
 ### 康复工程与支具学
 
@@ -8908,8 +8908,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 · 提示词 | — | 968 | [`prompt-01-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/prompt-01-gailun.md) |
-| skill | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作——按「四个传统，四套判据语言 → 损伤是负荷与承受力的一次错配 → 三个时间尺度：即刻、组织、赛季 → 判据要落在可观察的动作上」走一遍本章判据 | 845 | [`skill-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/skill-gailun.md) |
+| prompt | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 · 提示词 | — | 1035 | [`prompt-01-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/prompt-01-gailun.md) |
+| skill | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作 | 运动医学的终点不是不疼，是这个人还能不能做回原来那个动作——按「四个传统，四套判据语言 → 损伤是负荷与承受力的一次错配 → 三个时间尺度：即刻、组织、赛季 → 判据要落在可观察的动作上」走一遍本章判据 | 912 | [`skill-gailun.md`](../departments/04-gushang/05-yundong-yixue/chapters/01-gailun/outputs/skill-gailun.md) |
 | prompt | 支具不治病，它改变的是力的分配 · 提示词 | — | 1014 | [`prompt-01-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/prompt-01-gailun.md) |
 | skill | 支具不治病，它改变的是力的分配 | 支具不治病，它改变的是力的分配——按「康复工程解决的是功能差，不是病灶 → 四种作用：限制、替代、矫正，以及最常被漏掉的代偿 → 三点固定：所有外固定的共同几何 → 约束度：支具的「剂量」」走一遍本章判据 | 905 | [`skill-gailun.md`](../departments/04-gushang/14-kangfu-gongcheng-zhiju/chapters/01-gailun/outputs/skill-gailun.md) |
 

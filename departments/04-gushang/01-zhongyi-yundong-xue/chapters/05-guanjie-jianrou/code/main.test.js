@@ -19,7 +19,7 @@ test('正文就在本章目录下，章号与标题取自正文', () => {
 });
 
 test('汉字数与正文快照一致', () => {
-  assert.strictEqual(A.hanzi, 2836);
+  assert.strictEqual(A.hanzi, 7316);
 });
 
 test('节数、表格数、引文条数与正文快照一致', () => {
@@ -45,5 +45,5 @@ test('脚本可运行，输出含现算口径与边界声明', () => {
   const out = String(r.stdout || '');
   assert.match(out, /均从本章 docs\/zh\.md 现算/);
   assert.match(out, /不构成诊疗意见/);
-  assert.ok(out.includes('汉字 ' + 2836 + ' 字'), '输出里的汉字数与快照不一致');
+  assert.ok(out.includes('汉字 ' + 7316 + ' 字'), '输出里的汉字数与快照不一致');
 });

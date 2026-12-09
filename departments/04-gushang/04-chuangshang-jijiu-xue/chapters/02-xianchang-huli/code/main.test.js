@@ -34,7 +34,7 @@ test('正文就在本章目录下，章号与标题与正文一致', () => {
 });
 
 test('汉字数与正文现算一致', () => {
-  assert.strictEqual(A.hanzi, 3097);
+  assert.strictEqual(A.hanzi, 7371);
   assert.ok(A.hanzi > 1500, `汉字过少：${A.hanzi}`);
 });
 
@@ -56,7 +56,7 @@ test('引文清单含本章据以立论的古籍', () => {
 });
 
 test('判断词词频与正文现算一致，且每个词都在正文出现过', () => {
-  assert.deepStrictEqual(A.focus, {"断端":3,"末梢":5,"脊柱":12,"保温":4,"固定":32});
+  assert.deepStrictEqual(A.focus, {"断端":11,"末梢":7,"脊柱":23,"保温":6,"固定":52});
   for (const t of FOCUS) assert.ok(A.focus[t] > 0, t + ' 在正文里没出现');
   const sorted = rank(A.focus);
   assert.ok(sorted[0][1] >= sorted[sorted.length - 1][1], '排序口径不一致');
