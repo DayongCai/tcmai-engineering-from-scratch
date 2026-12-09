@@ -40297,7 +40297,7 @@
       "n": 1,
       "slug": "shoufa-jichu",
       "title": "第 1 章 · 手法不是力气活：四个字约束的是一组物理量",
-      "hanzi": 6697,
+      "hanzi": 6871,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/01-shoufa-jichu/code/main.js",
@@ -40346,7 +40346,7 @@
       "n": 2,
       "slug": "zhenggu-bafa",
       "title": "第 2 章 · 八法是六条，而且是一条链：断在「摸」上，后面全错",
-      "hanzi": 6723,
+      "hanzi": 6773,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/02-zhenggu-bafa/code/main.js",
@@ -40395,7 +40395,7 @@
       "n": 3,
       "slug": "ruanzuzhi-shoufa",
       "title": "第 3 章 · 「松」与「伤」只差三个变量：力落在哪一层、停了多久、着力面多大",
-      "hanzi": 6670,
+      "hanzi": 6812,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/03-ruanzuzhi-shoufa/code/main.js",
@@ -40444,7 +40444,7 @@
       "n": 4,
       "slug": "zhenggu-shoufa",
       "title": "第 4 章 · 复位不是「推回去」，是把四个方向的移位逐个消到容差以内",
-      "hanzi": 6765,
+      "hanzi": 6822,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/04-zhenggu-shoufa/code/main.js",
@@ -40493,7 +40493,7 @@
       "n": 5,
       "slug": "jingjian",
       "title": "第 5 章 · 颈肩的风险不在手上，在筛上",
-      "hanzi": 6728,
+      "hanzi": 6782,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/05-jingjian/code/main.js",
@@ -40542,7 +40542,7 @@
       "n": 6,
       "slug": "yaotui",
       "title": "第 6 章 · 腰腿痛有一半时间在做鉴别，鉴别没做完就不动手",
-      "hanzi": 6731,
+      "hanzi": 6795,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/06-yaotui/code/main.js",
@@ -40591,7 +40591,7 @@
       "n": 7,
       "slug": "guanjie-songdong",
       "title": "第 7 章 · 松动不改位置，只改活动度：这条界划错，处方就错",
-      "hanzi": 6776,
+      "hanzi": 6831,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/07-guanjie-songdong/code/main.js",
@@ -40640,7 +40640,7 @@
       "n": 8,
       "slug": "xiaoer-shoufa",
       "title": "第 8 章 · 小儿的手法清单短得多，因为最薄的一层是骺板",
-      "hanzi": 6751,
+      "hanzi": 6811,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/08-xiaoer-shoufa/code/main.js",
@@ -40689,7 +40689,7 @@
       "n": 9,
       "slug": "fengxian-jinji",
       "title": "第 9 章 · 手法是主动加荷：先排危险，再谈手法",
-      "hanzi": 6740,
+      "hanzi": 6798,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/09-fengxian-jinji/code/main.js",
@@ -40738,7 +40738,7 @@
       "n": 10,
       "slug": "pingjia",
       "title": "第 10 章 · 「好多了」不是结论：没有时点的疗效，等于没有疗效",
-      "hanzi": 6688,
+      "hanzi": 6744,
       "deliver": {
         "code": {
           "path": "departments/04-gushang/08-gushang-shoufa-zhiliao/chapters/10-pingjia/code/main.js",
