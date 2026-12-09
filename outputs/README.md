@@ -6194,8 +6194,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 评定不是打分，是把功能变化变成别人能复核的说法 · 提示词 | — | 915 | [`prompt-02-gongneng-pingding.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/02-gongneng-pingding/outputs/prompt-02-gongneng-pingding.md) |
-| skill | 评定不是打分，是把功能变化变成别人能复核的说法 | 评定不是打分，是把功能变化变成别人能复核的说法——按「评定的产物不是分数，是共识 → 口径三件套：定义、分子、分母 → 时机是类别，不是日程表 → 记录与转介：评定的终点是一个动作」走一遍本章判据 | 820 | [`skill-gongneng-pingding.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/02-gongneng-pingding/outputs/skill-gongneng-pingding.md) |
+| prompt | 评定不是打分，是把功能变化变成别人能复核的说法 · 提示词 | — | 868 | [`prompt-02-gongneng-pingding.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/02-gongneng-pingding/outputs/prompt-02-gongneng-pingding.md) |
+| skill | 评定不是打分，是把功能变化变成别人能复核的说法 | 评定不是打分，是把功能变化变成别人能复核的说法——按「评定的产物不是分数，是共识 → 口径三件套：定义、分子、分母 → 时机是类别，不是日程表 → 记录与转介：评定的终点是一个动作」走一遍本章判据 | 773 | [`skill-gongneng-pingding.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/02-gongneng-pingding/outputs/skill-gongneng-pingding.md) |
 
 #### 第 3 章 · 训练不是加量，是在能承受的范围里换回可控的动作
 
@@ -6212,8 +6212,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 自理能力是康复的终点，替他做得越多他恢复得越少 · 提示词 | — | 951 | [`prompt-04-richeng-shenghuo.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/04-richeng-shenghuo/outputs/prompt-04-richeng-shenghuo.md) |
-| skill | 自理能力是康复的终点，替他做得越多他恢复得越少 | 自理能力是康复的终点，替他做得越多他恢复得越少——按「ADL 是唯一不需要翻译的终点 → 照护的分寸：帮助的三种错法 → 辅助器具改变的是任务，不是人 → 三条观察线：脑卒中、脊髓损伤、认知障碍」走一遍本章判据 | 855 | [`skill-richeng-shenghuo.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/04-richeng-shenghuo/outputs/skill-richeng-shenghuo.md) |
+| prompt | 自理能力是康复的终点，替他做得越多他恢复得越少 · 提示词 | — | 948 | [`prompt-04-richeng-shenghuo.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/04-richeng-shenghuo/outputs/prompt-04-richeng-shenghuo.md) |
+| skill | 自理能力是康复的终点，替他做得越多他恢复得越少 | 自理能力是康复的终点，替他做得越多他恢复得越少——按「ADL 是唯一不需要翻译的终点 → 照护的分寸：帮助的三种错法 → 辅助器具改变的是任务，不是人 → 三条观察线：脑卒中、脊髓损伤、认知障碍」走一遍本章判据 | 852 | [`skill-richeng-shenghuo.md`](../departments/03-zhenjiu/09-kangfu-yixue-jichu/chapters/04-richeng-shenghuo/outputs/skill-richeng-shenghuo.md) |
 
 #### 第 5 章 · 言语、吞咽与认知康复：三块里只有一块按秒计时
 
@@ -6440,8 +6440,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 · 提示词 | — | 1149 | [`prompt-01-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
-| skill | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 | 「宗脉所聚」把耳变成一张诊图，而不是一个器官——按「三句经典各管一件事，并排一列就会读出一个并不存在的体系 → 十二条经脉都到耳，但到的方式不对称 → 耳郭分属五脏有五格，耳穴分区有九格，两套坐标不能互相折算 → 倒置胎儿是可以被证伪的：它禁止某些画法」走一遍本章判据 | 1043 | [`skill-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
+| prompt | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 · 提示词 | — | 1170 | [`prompt-01-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
+| skill | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 | 「宗脉所聚」把耳变成一张诊图，而不是一个器官——按「三句经典各管一件事，并排一列就会读出一个并不存在的体系 → 十二条经脉都到耳，但到的方式不对称 → 耳郭分属五脏有五格，耳穴分区有九格，两套坐标不能互相折算 → 倒置胎儿是可以被证伪的：它禁止某些画法」走一遍本章判据 | 1064 | [`skill-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
 | prompt | 整脊的第一道门槛不是手法，是「什么算有效」 · 提示词 | — | 953 | [`prompt-01-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
 | skill | 整脊的第一道门槛不是手法，是「什么算有效」 | 整脊的第一道门槛不是手法，是「什么算有效」——按「源流：一次改名，一次对手法的重新定义 → 「骨错缝、筋出槽」能不能被检验 → 三种「整脊」，三种证据基础 → 本课的三条自律」走一遍本章判据 | 848 | [`skill-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
 
@@ -6451,8 +6451,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 分区是在十三个结构上另划九张网，网眼比结构粗 · 提示词 | — | 998 | [`prompt-02-jiepou-fenqu.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/02-jiepou-fenqu/outputs/prompt-02-jiepou-fenqu.md) |
-| skill | 分区是在十三个结构上另划九张网，网眼比结构粗 | 分区是在十三个结构上另划九张网，网眼比结构粗——按「先把地形背下来：底本给了十三个结构名，两处给的不一样 → 九个区：名字比地形粗，粗在什么地方 → 分区之外还有两张看不见的图：厚度与神经 → 底本没给的那部分：区号怎么划、角度多大」走一遍本章判据 | 891 | [`skill-jiepou-fenqu.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/02-jiepou-fenqu/outputs/skill-jiepou-fenqu.md) |
+| prompt | 分区是在十三个结构上另划九张网，网眼比结构粗 · 提示词 | — | 992 | [`prompt-02-jiepou-fenqu.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/02-jiepou-fenqu/outputs/prompt-02-jiepou-fenqu.md) |
+| skill | 分区是在十三个结构上另划九张网，网眼比结构粗 | 分区是在十三个结构上另划九张网，网眼比结构粗——按「先把地形背下来：底本给了十三个结构名，两处给的不一样 → 九个区：名字比地形粗，粗在什么地方 → 分区之外还有两张看不见的图：厚度与神经 → 底本没给的那部分：区号怎么划、角度多大」走一遍本章判据 | 885 | [`skill-jiepou-fenqu.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/02-jiepou-fenqu/outputs/skill-jiepou-fenqu.md) |
 
 #### 第 3 章 · 定位的分歧不在手稳，而在先认地形还是先记穴名
 
@@ -6460,8 +6460,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 定位的分歧不在手稳，而在先认地形还是先记穴名 · 提示词 | — | 1019 | [`prompt-03-dingwei.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/03-dingwei/outputs/prompt-03-dingwei.md) |
-| skill | 定位的分歧不在手稳，而在先认地形还是先记穴名 | 定位的分歧不在手稳，而在先认地形还是先记穴名——按「"耳中"是最早的定位，位置精度与主治宽度绑在一起 → 国家标准把"耳中"切成九十三格，粒度是区不是毫米 → 三个可复用的定位动作，与它们各自的失效点 → 三个标准写法，指向几份文件说不清」走一遍本章判据 | 907 | [`skill-dingwei.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/03-dingwei/outputs/skill-dingwei.md) |
+| prompt | 定位的分歧不在手稳，而在先认地形还是先记穴名 · 提示词 | — | 1072 | [`prompt-03-dingwei.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/03-dingwei/outputs/prompt-03-dingwei.md) |
+| skill | 定位的分歧不在手稳，而在先认地形还是先记穴名 | 定位的分歧不在手稳，而在先认地形还是先记穴名——按「"耳中"是最早的定位，位置精度与主治宽度绑在一起 → 国家标准把"耳中"切成九十三格，粒度是区不是毫米 → 三个可复用的定位动作，与它们各自的失效点 → 三个标准写法，指向几份文件说不清」走一遍本章判据 | 960 | [`skill-dingwei.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/03-dingwei/outputs/skill-dingwei.md) |
 
 #### 第 4 章 · 精神检查是主证，量表只是刻度，不是尺子本身
 
@@ -6480,8 +6480,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层 · 提示词 | — | 1054 | [`prompt-05-zhiliao-fangfa.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/05-zhiliao-fangfa/outputs/prompt-05-zhiliao-fangfa.md) |
-| skill | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层 | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层——按「五种刺激方式，其实是一条「到达层次」的刻度 → 刺激量：底本给了三种可报的量，唯独没给耳穴自己的 → 把「选方法」变成一条四步链 → 手法这件事，耳穴只继承了一半」走一遍本章判据 | 947 | [`skill-zhiliao-fangfa.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/05-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
+| prompt | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层 · 提示词 | — | 1042 | [`prompt-05-zhiliao-fangfa.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/05-zhiliao-fangfa/outputs/prompt-05-zhiliao-fangfa.md) |
+| skill | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层 | 耳穴治疗的差别不在针，而在把刺激送到耳廓的哪一层——按「五种刺激方式，其实是一条「到达层次」的刻度 → 刺激量：底本给了三种可报的量，唯独没给耳穴自己的 → 把「选方法」变成一条四步链 → 手法这件事，耳穴只继承了一半」走一遍本章判据 | 935 | [`skill-zhiliao-fangfa.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/05-zhiliao-fangfa/outputs/skill-zhiliao-fangfa.md) |
 
 #### 第 6 章 · 内科应用的可复现性在辨经那一步，不在穴位表上
 
@@ -6489,8 +6489,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 内科应用的可复现性在辨经那一步，不在穴位表上 · 提示词 | — | 948 | [`prompt-06-neike-yingyong.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/06-neike-yingyong/outputs/prompt-06-neike-yingyong.md) |
-| skill | 内科应用的可复现性在辨经那一步，不在穴位表上 | 内科应用的可复现性在辨经那一步，不在穴位表上——按「两个病证，一个被拆成三段 → 辨经：把「痛在哪」变成「取哪条经」 → 胃痛：一条完整的链，耳针只占其中一格 → 头痛：耳针的方子与体针的方子不是同一套逻辑」走一遍本章判据 | 843 | [`skill-neike-yingyong.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/06-neike-yingyong/outputs/skill-neike-yingyong.md) |
+| prompt | 内科应用的可复现性在辨经那一步，不在穴位表上 · 提示词 | — | 988 | [`prompt-06-neike-yingyong.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/06-neike-yingyong/outputs/prompt-06-neike-yingyong.md) |
+| skill | 内科应用的可复现性在辨经那一步，不在穴位表上 | 内科应用的可复现性在辨经那一步，不在穴位表上——按「两个病证，一个被拆成三段 → 辨经：把「痛在哪」变成「取哪条经」 → 胃痛：一条完整的链，耳针只占其中一格 → 头痛：耳针的方子与体针的方子不是同一套逻辑」走一遍本章判据 | 883 | [`skill-neike-yingyong.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/06-neike-yingyong/outputs/skill-neike-yingyong.md) |
 
 #### 第 7 章 · 换人群先换禁忌，取穴反倒可以照搬
 
@@ -6498,8 +6498,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 换人群先换禁忌，取穴反倒可以照搬 · 提示词 | — | 952 | [`prompt-07-fuer-wuguan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/07-fuer-wuguan/outputs/prompt-07-fuer-wuguan.md) |
-| skill | 换人群先换禁忌，取穴反倒可以照搬 | 换人群先换禁忌，取穴反倒可以照搬——按「字数倒挂：最薄的两节，是最该厚的地方 → 鼻病两方对照：同一个部位穴，配穴随病机反转 → 耳病两节：缺口是可以点清的 → 妇与儿：底本给了一个病证，儿科是零」走一遍本章判据 | 850 | [`skill-fuer-wuguan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/07-fuer-wuguan/outputs/skill-fuer-wuguan.md) |
+| prompt | 换人群先换禁忌，取穴反倒可以照搬 · 提示词 | — | 959 | [`prompt-07-fuer-wuguan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/07-fuer-wuguan/outputs/prompt-07-fuer-wuguan.md) |
+| skill | 换人群先换禁忌，取穴反倒可以照搬 | 换人群先换禁忌，取穴反倒可以照搬——按「字数倒挂：最薄的两节，是最该厚的地方 → 鼻病两方对照：同一个部位穴，配穴随病机反转 → 耳病两节：缺口是可以点清的 → 妇与儿：底本给了一个病证，儿科是零」走一遍本章判据 | 857 | [`skill-fuer-wuguan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/07-fuer-wuguan/outputs/skill-fuer-wuguan.md) |
 
 #### 第 8 章 · 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集
 
@@ -6507,8 +6507,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集 · 提示词 | — | 1063 | [`prompt-08-anquan-guifan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/08-anquan-guifan/outputs/prompt-08-anquan-guifan.md) |
-| skill | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集 | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集——按「五节五种技术，没有一节讲耳穴 → 四套条款的交集只有四条 → 把交集落成一张清单 → 耳穴独有的那一项，底本只提了一句」走一遍本章判据 | 952 | [`skill-anquan-guifan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/08-anquan-guifan/outputs/skill-anquan-guifan.md) |
+| prompt | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集 · 提示词 | — | 1022 | [`prompt-08-anquan-guifan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/08-anquan-guifan/outputs/prompt-08-anquan-guifan.md) |
+| skill | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集 | 耳穴的安全规范不在底本里，只能从四门技术的条款里取交集——按「五节五种技术，没有一节讲耳穴 → 四套条款的交集只有四条 → 把交集落成一张清单 → 耳穴独有的那一项，底本只提了一句」走一遍本章判据 | 911 | [`skill-anquan-guifan.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/08-anquan-guifan/outputs/skill-anquan-guifan.md) |
 
 ### 针刀医学
 
@@ -6520,8 +6520,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起 · 提示词 | — | 1007 | [`prompt-01-zhendao-gailun.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/01-zhendao-gailun/outputs/prompt-01-zhendao-gailun.md) |
-| skill | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起 | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起——按「正文：形制、权限与判据链 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 896 | [`skill-zhendao-gailun.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/01-zhendao-gailun/outputs/skill-zhendao-gailun.md) |
+| prompt | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起 · 提示词 | — | 983 | [`prompt-01-zhendao-gailun.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/01-zhendao-gailun/outputs/prompt-01-zhendao-gailun.md) |
+| skill | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起 | 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起——按「正文：形制、权限与判据链 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 872 | [`skill-zhendao-gailun.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/01-zhendao-gailun/outputs/skill-zhendao-gailun.md) |
 
 #### 第 2 章 · 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构
 
@@ -6529,8 +6529,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构 · 提示词 | — | 924 | [`prompt-02-qixie-guifan.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/02-qixie-guifan/outputs/prompt-02-qixie-guifan.md) |
-| skill | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构 | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构——按「正文：深浅、方向与三套进针 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 808 | [`skill-qixie-guifan.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/02-qixie-guifan/outputs/skill-qixie-guifan.md) |
+| prompt | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构 · 提示词 | — | 1015 | [`prompt-02-qixie-guifan.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/02-qixie-guifan/outputs/prompt-02-qixie-guifan.md) |
+| skill | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构 | 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构——按「正文：深浅、方向与三套进针 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 899 | [`skill-qixie-guifan.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/02-qixie-guifan/outputs/skill-qixie-guifan.md) |
 
 #### 第 3 章 · 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相
 
@@ -6538,8 +6538,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相 · 提示词 | — | 990 | [`prompt-03-ruanzuzhi-bingli.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/03-ruanzuzhi-bingli/outputs/prompt-03-ruanzuzhi-bingli.md) |
-| skill | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相 | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相——按「正文：分肉之间、三种时相与解结的对象 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 883 | [`skill-ruanzuzhi-bingli.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/03-ruanzuzhi-bingli/outputs/skill-ruanzuzhi-bingli.md) |
+| prompt | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相 · 提示词 | — | 997 | [`prompt-03-ruanzuzhi-bingli.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/03-ruanzuzhi-bingli/outputs/prompt-03-ruanzuzhi-bingli.md) |
+| skill | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相 | 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相——按「正文：分肉之间、三种时相与解结的对象 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 890 | [`skill-ruanzuzhi-bingli.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/03-ruanzuzhi-bingli/outputs/skill-ruanzuzhi-bingli.md) |
 
 #### 第 4 章 · 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置
 
@@ -6547,8 +6547,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置 · 提示词 | — | 937 | [`prompt-04-jingjian-yaotui.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/04-jingjian-yaotui/outputs/prompt-04-jingjian-yaotui.md) |
-| skill | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置 | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置——按「正文：位置、五个病名与先排除 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 820 | [`skill-jingjian-yaotui.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/04-jingjian-yaotui/outputs/skill-jingjian-yaotui.md) |
+| prompt | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置 · 提示词 | — | 1008 | [`prompt-04-jingjian-yaotui.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/04-jingjian-yaotui/outputs/prompt-04-jingjian-yaotui.md) |
+| skill | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置 | 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置——按「正文：位置、五个病名与先排除 → 四个小节各答什么 → 运行与验证」走一遍本章判据 | 891 | [`skill-jingjian-yaotui.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/04-jingjian-yaotui/outputs/skill-jingjian-yaotui.md) |
 
 #### 第 5 章 · 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现
 
@@ -6556,8 +6556,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现 · 提示词 | — | 916 | [`prompt-05-guanjie-jianqiao.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/05-guanjie-jianqiao/outputs/prompt-05-guanjie-jianqiao.md) |
-| skill | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现 | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现——按「正文：三个速度、一套检查、一个肘 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 806 | [`skill-guanjie-jianqiao.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/05-guanjie-jianqiao/outputs/skill-guanjie-jianqiao.md) |
+| prompt | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现 · 提示词 | — | 1079 | [`prompt-05-guanjie-jianqiao.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/05-guanjie-jianqiao/outputs/prompt-05-guanjie-jianqiao.md) |
+| skill | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现 | 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现——按「正文：三个速度、一套检查、一个肘 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 969 | [`skill-guanjie-jianqiao.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/05-guanjie-jianqiao/outputs/skill-guanjie-jianqiao.md) |
 
 #### 第 6 章 · 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现
 
@@ -6565,8 +6565,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现 · 提示词 | — | 985 | [`prompt-06-shenjing-kaya.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/06-shenjing-kaya/outputs/prompt-06-shenjing-kaya.md) |
-| skill | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现 | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现——按「正文：不仁与不用、根与干、三个跑题的单元 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 869 | [`skill-shenjing-kaya.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/06-shenjing-kaya/outputs/skill-shenjing-kaya.md) |
+| prompt | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现 · 提示词 | — | 1005 | [`prompt-06-shenjing-kaya.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/06-shenjing-kaya/outputs/prompt-06-shenjing-kaya.md) |
+| skill | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现 | 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现——按「正文：不仁与不用、根与干、三个跑题的单元 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 889 | [`skill-shenjing-kaya.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/06-shenjing-kaya/outputs/skill-shenjing-kaya.md) |
 
 #### 第 7 章 · 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写
 
@@ -6574,8 +6574,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写 · 提示词 | — | 919 | [`prompt-07-anquan-jinji.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/07-anquan-jinji/outputs/prompt-07-anquan-jinji.md) |
-| skill | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写 | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写——按「正文：两个栏目、五个单元、三条自建 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 809 | [`skill-anquan-jinji.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/07-anquan-jinji/outputs/skill-anquan-jinji.md) |
+| prompt | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写 · 提示词 | — | 974 | [`prompt-07-anquan-jinji.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/07-anquan-jinji/outputs/prompt-07-anquan-jinji.md) |
+| skill | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写 | 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写——按「正文：两个栏目、五个单元、三条自建 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 864 | [`skill-anquan-jinji.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/07-anquan-jinji/outputs/skill-anquan-jinji.md) |
 
 #### 第 8 章 · 这一章讲的全是针灸的证据，针刀的证据一条也没有
 
@@ -6583,8 +6583,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 这一章讲的全是针灸的证据，针刀的证据一条也没有 · 提示词 | — | 947 | [`prompt-08-liaoxiao-zhengju.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/08-liaoxiao-zhengju/outputs/prompt-08-liaoxiao-zhengju.md) |
-| skill | 这一章讲的全是针灸的证据，针刀的证据一条也没有 | 这一章讲的全是针灸的证据，针刀的证据一条也没有——按「正文：一句「有效」、三层工具、一张别人的地图 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 844 | [`skill-liaoxiao-zhengju.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/08-liaoxiao-zhengju/outputs/skill-liaoxiao-zhengju.md) |
+| prompt | 这一章讲的全是针灸的证据，针刀的证据一条也没有 · 提示词 | — | 1002 | [`prompt-08-liaoxiao-zhengju.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/08-liaoxiao-zhengju/outputs/prompt-08-liaoxiao-zhengju.md) |
+| skill | 这一章讲的全是针灸的证据，针刀的证据一条也没有 | 这一章讲的全是针灸的证据，针刀的证据一条也没有——按「正文：一句「有效」、三层工具、一张别人的地图 → 这四节各答什么 → 运行与验证」走一遍本章判据 | 899 | [`skill-liaoxiao-zhengju.md`](../departments/03-zhenjiu/13-zhendao-yixue/chapters/08-liaoxiao-zhengju/outputs/skill-liaoxiao-zhengju.md) |
 
 ### 针灸镇痛与麻醉
 
@@ -6596,8 +6596,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 痛的层次决定评估指标，指标决定针能不能进场 · 提示词 | — | 848 | [`prompt-01-tengtong-shengli.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/01-tengtong-shengli/outputs/prompt-01-tengtong-shengli.md) |
-| skill | 痛的层次决定评估指标，指标决定针能不能进场 | 痛的层次决定评估指标，指标决定针能不能进场——按「先分层，再谈评估 → 评估的最小集：六个位置，一个都不能空 → 底本的证据结构：指标名齐了，读数规则缺席 → 把层翻译成三个决定」走一遍本章判据 | 753 | [`skill-tengtong-shengli.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/01-tengtong-shengli/outputs/skill-tengtong-shengli.md) |
+| prompt | 痛的层次决定评估指标，指标决定针能不能进场 · 提示词 | — | 908 | [`prompt-01-tengtong-shengli.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/01-tengtong-shengli/outputs/prompt-01-tengtong-shengli.md) |
+| skill | 痛的层次决定评估指标，指标决定针能不能进场 | 痛的层次决定评估指标，指标决定针能不能进场——按「先分层，再谈评估 → 评估的最小集：六个位置，一个都不能空 → 底本的证据结构：指标名齐了，读数规则缺席 → 把层翻译成三个决定」走一遍本章判据 | 813 | [`skill-tengtong-shengli.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/01-tengtong-shengli/outputs/skill-tengtong-shengli.md) |
 
 #### 第 2 章 · 机制的用处不在解释痛，而在规定什么算证据
 
@@ -6605,8 +6605,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 机制的用处不在解释痛，而在规定什么算证据 · 提示词 | — | 890 | [`prompt-02-zhentong-jizhi.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/02-zhentong-jizhi/outputs/prompt-02-zhentong-jizhi.md) |
-| skill | 机制的用处不在解释痛，而在规定什么算证据 | 机制的用处不在解释痛，而在规定什么算证据——按「闸门关掉的是一句旧话，不是全部疑问 → 从「参与」走到「必要」，靠的是损毁实验 → 纳洛酮证明「参与」，不证明「专属」 → 机制的三个用法」走一遍本章判据 | 794 | [`skill-zhentong-jizhi.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/02-zhentong-jizhi/outputs/skill-zhentong-jizhi.md) |
+| prompt | 机制的用处不在解释痛，而在规定什么算证据 · 提示词 | — | 884 | [`prompt-02-zhentong-jizhi.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/02-zhentong-jizhi/outputs/prompt-02-zhentong-jizhi.md) |
+| skill | 机制的用处不在解释痛，而在规定什么算证据 | 机制的用处不在解释痛，而在规定什么算证据——按「闸门关掉的是一句旧话，不是全部疑问 → 从「参与」走到「必要」，靠的是损毁实验 → 纳洛酮证明「参与」，不证明「专属」 → 机制的三个用法」走一遍本章判据 | 788 | [`skill-zhentong-jizhi.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/02-zhentong-jizhi/outputs/skill-zhentong-jizhi.md) |
 
 #### 第 3 章 · 电针真正可调的只有两个把手，其余都是刻度换算
 
@@ -6614,8 +6614,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 电针真正可调的只有两个把手，其余都是刻度换算 · 提示词 | — | 755 | [`prompt-03-dianzhen-canshu.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/03-dianzhen-canshu/outputs/prompt-03-dianzhen-canshu.md) |
-| skill | 电针真正可调的只有两个把手，其余都是刻度换算 | 电针真正可调的只有两个把手，其余都是刻度换算——按「三个选择、两个把手、一个时间 → 波形决定作用性质，频率强度只决定多少 → 量效不是单调上升，是一个倒 U → 安全是前置条件，不是注意事项里的一条」走一遍本章判据 | 658 | [`skill-dianzhen-canshu.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/03-dianzhen-canshu/outputs/skill-dianzhen-canshu.md) |
+| prompt | 电针真正可调的只有两个把手，其余都是刻度换算 · 提示词 | — | 759 | [`prompt-03-dianzhen-canshu.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/03-dianzhen-canshu/outputs/prompt-03-dianzhen-canshu.md) |
+| skill | 电针真正可调的只有两个把手，其余都是刻度换算 | 电针真正可调的只有两个把手，其余都是刻度换算——按「三个选择、两个把手、一个时间 → 波形决定作用性质，频率强度只决定多少 → 量效不是单调上升，是一个倒 U → 安全是前置条件，不是注意事项里的一条」走一遍本章判据 | 662 | [`skill-dianzhen-canshu.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/03-dianzhen-canshu/outputs/skill-dianzhen-canshu.md) |
 
 #### 第 4 章 · 急性痛是唯一能在二十四小时内被证伪的场景
 
@@ -6623,8 +6623,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 急性痛是唯一能在二十四小时内被证伪的场景 · 提示词 | — | 859 | [`prompt-04-jixing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/04-jixing-tong/outputs/prompt-04-jixing-tong.md) |
-| skill | 急性痛是唯一能在二十四小时内被证伪的场景 | 急性痛是唯一能在二十四小时内被证伪的场景——按「急与慢的分界不在时长，在时间戳 → 术后为什么是最容易被验证的场景 → 把五条病证线读成急性痛的样本 → 边界：不给剂量，不给深度，不给替代」走一遍本章判据 | 760 | [`skill-jixing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/04-jixing-tong/outputs/skill-jixing-tong.md) |
+| prompt | 急性痛是唯一能在二十四小时内被证伪的场景 · 提示词 | — | 855 | [`prompt-04-jixing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/04-jixing-tong/outputs/prompt-04-jixing-tong.md) |
+| skill | 急性痛是唯一能在二十四小时内被证伪的场景 | 急性痛是唯一能在二十四小时内被证伪的场景——按「急与慢的分界不在时长，在时间戳 → 术后为什么是最容易被验证的场景 → 把五条病证线读成急性痛的样本 → 边界：不给剂量，不给深度，不给替代」走一遍本章判据 | 756 | [`skill-jixing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/04-jixing-tong/outputs/skill-jixing-tong.md) |
 
 #### 第 5 章 · 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写
 
@@ -6632,8 +6632,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写 · 提示词 | — | 993 | [`prompt-05-manxing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/05-manxing-tong/outputs/prompt-05-manxing-tong.md) |
-| skill | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写 | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写——按「慢性痛要过的第一道关，不是时长 → 六个单元按「痛从哪里来」重排 → 定位：把「哪里痛」翻成「哪条经」 → 慢性痛的四条纪律」走一遍本章判据 | 879 | [`skill-manxing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/05-manxing-tong/outputs/skill-manxing-tong.md) |
+| prompt | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写 · 提示词 | — | 1034 | [`prompt-05-manxing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/05-manxing-tong/outputs/prompt-05-manxing-tong.md) |
+| skill | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写 | 慢性痛的分水岭不在痛了多久，而在性质与失能是否已经改写——按「慢性痛要过的第一道关，不是时长 → 六个单元按「痛从哪里来」重排 → 定位：把「哪里痛」翻成「哪条经」 → 慢性痛的四条纪律」走一遍本章判据 | 920 | [`skill-manxing-tong.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/05-manxing-tong/outputs/skill-manxing-tong.md) |
 
 #### 第 6 章 · 针麻能减的是药量，减不掉的是麻醉医师的判断
 
@@ -6641,8 +6641,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 针麻能减的是药量，减不掉的是麻醉医师的判断 · 提示词 | — | 949 | [`prompt-06-zhenci-mazui.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/06-zhenci-mazui/outputs/prompt-06-zhenci-mazui.md) |
-| skill | 针麻能减的是药量，减不掉的是麻醉医师的判断 | 针麻能减的是药量，减不掉的是麻醉医师的判断——按「「针麻」一个词盖了三件事 → 电生理给出的上限在哪里 → 麻醉本身是最大的混杂因素 → 把「辅助」写成可核查的条件」走一遍本章判据 | 841 | [`skill-zhenci-mazui.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/06-zhenci-mazui/outputs/skill-zhenci-mazui.md) |
+| prompt | 针麻能减的是药量，减不掉的是麻醉医师的判断 · 提示词 | — | 983 | [`prompt-06-zhenci-mazui.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/06-zhenci-mazui/outputs/prompt-06-zhenci-mazui.md) |
+| skill | 针麻能减的是药量，减不掉的是麻醉医师的判断 | 针麻能减的是药量，减不掉的是麻醉医师的判断——按「「针麻」一个词盖了三件事 → 电生理给出的上限在哪里 → 麻醉本身是最大的混杂因素 → 把「辅助」写成可核查的条件」走一遍本章判据 | 875 | [`skill-zhenci-mazui.md`](../departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/chapters/06-zhenci-mazui/outputs/skill-zhenci-mazui.md) |
 
 #### 第 7 章 · 围手术期的针刺，价值在三个时间窗而不在一套手法
 
@@ -6690,8 +6690,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中药康复只有一条路铺到底：内服 · 提示词 | — | 917 | [`prompt-03-zhongyao-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/03-zhongyao-kangfu/outputs/prompt-03-zhongyao-kangfu.md) |
-| skill | 中药康复只有一条路铺到底：内服 | 中药康复只有一条路铺到底：内服——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 820 | [`skill-zhongyao-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/03-zhongyao-kangfu/outputs/skill-zhongyao-kangfu.md) |
+| prompt | 中药康复只有一条路铺到底：内服 · 提示词 | — | 977 | [`prompt-03-zhongyao-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/03-zhongyao-kangfu/outputs/prompt-03-zhongyao-kangfu.md) |
+| skill | 中药康复只有一条路铺到底：内服 | 中药康复只有一条路铺到底：内服——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 880 | [`skill-zhongyao-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/03-zhongyao-kangfu/outputs/skill-zhongyao-kangfu.md) |
 
 #### 第 4 章 · 名为针灸康复，底本里「灸」是「针」的十一倍
 
@@ -6708,8 +6708,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 推拿康复的处方是六件事的顺序，不是六个手法 · 提示词 | — | 973 | [`prompt-05-tuina-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/05-tuina-kangfu/outputs/prompt-05-tuina-kangfu.md) |
-| skill | 推拿康复的处方是六件事的顺序，不是六个手法 | 推拿康复的处方是六件事的顺序，不是六个手法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 867 | [`skill-tuina-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/05-tuina-kangfu/outputs/skill-tuina-kangfu.md) |
+| prompt | 推拿康复的处方是六件事的顺序，不是六个手法 · 提示词 | — | 997 | [`prompt-05-tuina-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/05-tuina-kangfu/outputs/prompt-05-tuina-kangfu.md) |
+| skill | 推拿康复的处方是六件事的顺序，不是六个手法 | 推拿康复的处方是六件事的顺序，不是六个手法——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 891 | [`skill-tuina-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/05-tuina-kangfu/outputs/skill-tuina-kangfu.md) |
 
 #### 第 6 章 · 气功康复教的是把呼吸调慢，不是把气送到某处
 
@@ -6735,8 +6735,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中风康复的底本只有一根针，它把急救写在了康复前面 · 提示词 | — | 976 | [`prompt-08-zhongfeng-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/08-zhongfeng-kangfu/outputs/prompt-08-zhongfeng-kangfu.md) |
-| skill | 中风康复的底本只有一根针，它把急救写在了康复前面 | 中风康复的底本只有一根针，它把急救写在了康复前面——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 871 | [`skill-zhongfeng-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/08-zhongfeng-kangfu/outputs/skill-zhongfeng-kangfu.md) |
+| prompt | 中风康复的底本只有一根针，它把急救写在了康复前面 · 提示词 | — | 956 | [`prompt-08-zhongfeng-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/08-zhongfeng-kangfu/outputs/prompt-08-zhongfeng-kangfu.md) |
+| skill | 中风康复的底本只有一根针，它把急救写在了康复前面 | 中风康复的底本只有一根针，它把急救写在了康复前面——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 851 | [`skill-zhongfeng-kangfu.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/08-zhongfeng-kangfu/outputs/skill-zhongfeng-kangfu.md) |
 
 #### 第 9 章 · 骨伤与慢病康复的底本只收了颈、腰和落枕三个病
 
@@ -6744,8 +6744,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病 · 提示词 | — | 961 | [`prompt-09-gushang-manbing.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/09-gushang-manbing/outputs/prompt-09-gushang-manbing.md) |
-| skill | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病 | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 857 | [`skill-gushang-manbing.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/09-gushang-manbing/outputs/skill-gushang-manbing.md) |
+| prompt | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病 · 提示词 | — | 948 | [`prompt-09-gushang-manbing.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/09-gushang-manbing/outputs/prompt-09-gushang-manbing.md) |
+| skill | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病 | 骨伤与慢病康复的底本只收了颈、腰和落枕三个病——按「学习目标 → 正文 → 运行与验证」走一遍本章判据 | 844 | [`skill-gushang-manbing.md`](../departments/03-zhenjiu/15-zhongyi-kangfu-xue/chapters/09-gushang-manbing/outputs/skill-gushang-manbing.md) |
 
 #### 第 10 章 · 社区与家庭康复这一章，底本里一个中医词都没有
 
@@ -8830,8 +8830,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 · 提示词 | — | 1149 | [`prompt-01-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
-| skill | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 | 「宗脉所聚」把耳变成一张诊图，而不是一个器官——按「三句经典各管一件事，并排一列就会读出一个并不存在的体系 → 十二条经脉都到耳，但到的方式不对称 → 耳郭分属五脏有五格，耳穴分区有九格，两套坐标不能互相折算 → 倒置胎儿是可以被证伪的：它禁止某些画法」走一遍本章判据 | 1043 | [`skill-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
+| prompt | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 · 提示词 | — | 1170 | [`prompt-01-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
+| skill | 「宗脉所聚」把耳变成一张诊图，而不是一个器官 | 「宗脉所聚」把耳变成一张诊图，而不是一个器官——按「三句经典各管一件事，并排一列就会读出一个并不存在的体系 → 十二条经脉都到耳，但到的方式不对称 → 耳郭分属五脏有五格，耳穴分区有九格，两套坐标不能互相折算 → 倒置胎儿是可以被证伪的：它禁止某些画法」走一遍本章判据 | 1064 | [`skill-yuanliu-lilun.md`](../departments/03-zhenjiu/12-erxue-zhenduan-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
 | prompt | 整脊的第一道门槛不是手法，是「什么算有效」 · 提示词 | — | 953 | [`prompt-01-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/prompt-01-yuanliu-lilun.md) |
 | skill | 整脊的第一道门槛不是手法，是「什么算有效」 | 整脊的第一道门槛不是手法，是「什么算有效」——按「源流：一次改名，一次对手法的重新定义 → 「骨错缝、筋出槽」能不能被检验 → 三种「整脊」，三种证据基础 → 本课的三条自律」走一遍本章判据 | 848 | [`skill-yuanliu-lilun.md`](../departments/04-gushang/13-zhongyi-zhengji-xue/chapters/01-yuanliu-lilun/outputs/skill-yuanliu-lilun.md) |
 
