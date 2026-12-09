@@ -6288,8 +6288,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 针灸的效应不是一条线，而是一族随状态漂移的曲线 · 提示词 | — | 803 | [`prompt-04-xiaoying-tedian.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/04-xiaoying-tedian/outputs/prompt-04-xiaoying-tedian.md) |
-| skill | 针灸的效应不是一条线，而是一族随状态漂移的曲线 | 针灸的效应不是一条线，而是一族随状态漂移的曲线——按「即时与累积：两把不同的尺子 → 四类因素：穴位、参数、状态、情境 → 参数的三个旋钮与一份报告规范 → 整体性与双向性：一穴何以治相反两病」走一遍本章判据 | 703 | [`skill-xiaoying-tedian.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/04-xiaoying-tedian/outputs/skill-xiaoying-tedian.md) |
+| prompt | 针灸的效应不是一条线，而是一族随状态漂移的曲线 · 提示词 | — | 811 | [`prompt-04-xiaoying-tedian.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/04-xiaoying-tedian/outputs/prompt-04-xiaoying-tedian.md) |
+| skill | 针灸的效应不是一条线，而是一族随状态漂移的曲线 | 针灸的效应不是一条线，而是一族随状态漂移的曲线——按「即时与累积：两把不同的尺子 → 四类因素：穴位、参数、状态、情境 → 参数的三个旋钮与一份报告规范 → 整体性与双向性：一穴何以治相反两病」走一遍本章判据 | 711 | [`skill-xiaoying-tedian.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/04-xiaoying-tedian/outputs/skill-xiaoying-tedian.md) |
 
 #### 第 5 章 · 证据最厚的镇痛方向，恰恰最需要一套降级规则
 
@@ -6297,8 +6297,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 证据最厚的镇痛方向，恰恰最需要一套降级规则 · 提示词 | — | 906 | [`prompt-05-zhentong-jizhi.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/05-zhentong-jizhi/outputs/prompt-05-zhentong-jizhi.md) |
-| skill | 证据最厚的镇痛方向，恰恰最需要一套降级规则 | 证据最厚的镇痛方向，恰恰最需要一套降级规则——按「先读证据的等级差，再读结论 → 闸门在脊髓：节段机制能解释什么，解释不了什么 → 纳洛酮能证明「参与」，不能证明「专属」 → 参数：频率、强度，以及那个倒 U」走一遍本章判据 | 807 | [`skill-zhentong-jizhi.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/05-zhentong-jizhi/outputs/skill-zhentong-jizhi.md) |
+| prompt | 证据最厚的镇痛方向，恰恰最需要一套降级规则 · 提示词 | — | 824 | [`prompt-05-zhentong-jizhi.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/05-zhentong-jizhi/outputs/prompt-05-zhentong-jizhi.md) |
+| skill | 证据最厚的镇痛方向，恰恰最需要一套降级规则 | 证据最厚的镇痛方向，恰恰最需要一套降级规则——按「先读证据的等级差，再读结论 → 闸门在脊髓：节段机制能解释什么，解释不了什么 → 纳洛酮能证明「参与」，不能证明「专属」 → 参数：频率、强度，以及那个倒 U」走一遍本章判据 | 725 | [`skill-zhentong-jizhi.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/05-zhentong-jizhi/outputs/skill-zhentong-jizhi.md) |
 
 #### 第 6 章 · 神经系统研究最难的一步，是把「激活了」读成「起效了」
 
@@ -6315,8 +6315,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四个单元写得一样长，四块证据的分量却差着量级 · 提示词 | — | 907 | [`prompt-07-neifen-mianyi.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/07-neifen-mianyi/outputs/prompt-07-neifen-mianyi.md) |
-| skill | 四个单元写得一样长，四块证据的分量却差着量级 | 四个单元写得一样长，四块证据的分量却差着量级——按「HPA 轴：采血本身就是应激原 → 血糖：为什么阴性结果比阳性更值得读 → 免疫指标：方向、比值与状态依赖 → 胆碱能抗炎通路：一条少见的、有因果链的通路」走一遍本章判据 | 806 | [`skill-neifen-mianyi.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/07-neifen-mianyi/outputs/skill-neifen-mianyi.md) |
+| prompt | 四个单元写得一样长，四块证据的分量却差着量级 · 提示词 | — | 802 | [`prompt-07-neifen-mianyi.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/07-neifen-mianyi/outputs/prompt-07-neifen-mianyi.md) |
+| skill | 四个单元写得一样长，四块证据的分量却差着量级 | 四个单元写得一样长，四块证据的分量却差着量级——按「HPA 轴：采血本身就是应激原 → 血糖：为什么阴性结果比阳性更值得读 → 免疫指标：方向、比值与状态依赖 → 胆碱能抗炎通路：一条少见的、有因果链的通路」走一遍本章判据 | 701 | [`skill-neifen-mianyi.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/07-neifen-mianyi/outputs/skill-neifen-mianyi.md) |
 
 #### 第 8 章 · 三个系统共用一条判读纪律，比各自记住一串指标更有用
 
@@ -6324,8 +6324,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 三个系统共用一条判读纪律，比各自记住一串指标更有用 · 提示词 | — | 881 | [`prompt-08-xunhuan-huxi-xiaohua.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/08-xunhuan-huxi-xiaohua/outputs/prompt-08-xunhuan-huxi-xiaohua.md) |
-| skill | 三个系统共用一条判读纪律，比各自记住一串指标更有用 | 三个系统共用一条判读纪律，比各自记住一串指标更有用——按「同一条纪律：基线、时点、对照 → 心：ST 段与梗死面积能说明什么 → 肺：气道阻力与灌洗液细胞 → 胃肠：双向调节为什么在这里最硬」走一遍本章判据 | 784 | [`skill-xunhuan-huxi-xiaohua.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/08-xunhuan-huxi-xiaohua/outputs/skill-xunhuan-huxi-xiaohua.md) |
+| prompt | 三个系统共用一条判读纪律，比各自记住一串指标更有用 · 提示词 | — | 812 | [`prompt-08-xunhuan-huxi-xiaohua.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/08-xunhuan-huxi-xiaohua/outputs/prompt-08-xunhuan-huxi-xiaohua.md) |
+| skill | 三个系统共用一条判读纪律，比各自记住一串指标更有用 | 三个系统共用一条判读纪律，比各自记住一串指标更有用——按「同一条纪律：基线、时点、对照 → 心：ST 段与梗死面积能说明什么 → 肺：气道阻力与灌洗液细胞 → 胃肠：双向调节为什么在这里最硬」走一遍本章判据 | 715 | [`skill-xunhuan-huxi-xiaohua.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/08-xunhuan-huxi-xiaohua/outputs/skill-xunhuan-huxi-xiaohua.md) |
 
 #### 第 9 章 · 四个系统篇幅几乎相等，证据厚薄却分成四档
 
@@ -6342,8 +6342,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 技术章的价值不在会做，而在知道它会在哪里骗你 · 提示词 | — | 977 | [`prompt-10-fangfa-moxing.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/10-fangfa-moxing/outputs/prompt-10-fangfa-moxing.md) |
-| skill | 技术章的价值不在会做，而在知道它会在哪里骗你 | 技术章的价值不在会做，而在知道它会在哪里骗你——按「四把尺子：毫秒、毫米与浓度 → 电生理：采样率与麻醉，两个先决条件 → 影像：预处理自由度比样本量更能改结论 → 分子与形态：内参与固定，两处最常见的假象」走一遍本章判据 | 875 | [`skill-fangfa-moxing.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/10-fangfa-moxing/outputs/skill-fangfa-moxing.md) |
+| prompt | 技术章的价值不在会做，而在知道它会在哪里骗你 · 提示词 | — | 941 | [`prompt-10-fangfa-moxing.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/10-fangfa-moxing/outputs/prompt-10-fangfa-moxing.md) |
+| skill | 技术章的价值不在会做，而在知道它会在哪里骗你 | 技术章的价值不在会做，而在知道它会在哪里骗你——按「四把尺子：毫秒、毫米与浓度 → 电生理：采样率与麻醉，两个先决条件 → 影像：预处理自由度比样本量更能改结论 → 分子与形态：内参与固定，两处最常见的假象」走一遍本章判据 | 839 | [`skill-fangfa-moxing.md`](../departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/10-fangfa-moxing/outputs/skill-fangfa-moxing.md) |
 
 #### 第 11 章 · 收口的不是知识清单，而是说清每句话能撑多重的证据
 

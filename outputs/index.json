@@ -14967,14 +14967,14 @@
                   "file": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/04-xiaoying-tedian/outputs/prompt-04-xiaoying-tedian.md",
                   "title": "针灸的效应不是一条线，而是一族随状态漂移的曲线 · 提示词",
                   "description": null,
-                  "chars": 803
+                  "chars": 811
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/04-xiaoying-tedian/outputs/skill-xiaoying-tedian.md",
                   "title": "针灸的效应不是一条线，而是一族随状态漂移的曲线",
                   "description": "针灸的效应不是一条线，而是一族随状态漂移的曲线——按「即时与累积：两把不同的尺子 → 四类因素：穴位、参数、状态、情境 → 参数的三个旋钮与一份报告规范 → 整体性与双向性：一穴何以治相反两病」走一遍本章判据",
-                  "chars": 703
+                  "chars": 711
                 }
               ]
             },
@@ -14987,14 +14987,14 @@
                   "file": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/05-zhentong-jizhi/outputs/prompt-05-zhentong-jizhi.md",
                   "title": "证据最厚的镇痛方向，恰恰最需要一套降级规则 · 提示词",
                   "description": null,
-                  "chars": 906
+                  "chars": 824
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/05-zhentong-jizhi/outputs/skill-zhentong-jizhi.md",
                   "title": "证据最厚的镇痛方向，恰恰最需要一套降级规则",
                   "description": "证据最厚的镇痛方向，恰恰最需要一套降级规则——按「先读证据的等级差，再读结论 → 闸门在脊髓：节段机制能解释什么，解释不了什么 → 纳洛酮能证明「参与」，不能证明「专属」 → 参数：频率、强度，以及那个倒 U」走一遍本章判据",
-                  "chars": 807
+                  "chars": 725
                 }
               ]
             },
@@ -15027,14 +15027,14 @@
                   "file": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/07-neifen-mianyi/outputs/prompt-07-neifen-mianyi.md",
                   "title": "四个单元写得一样长，四块证据的分量却差着量级 · 提示词",
                   "description": null,
-                  "chars": 907
+                  "chars": 802
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/07-neifen-mianyi/outputs/skill-neifen-mianyi.md",
                   "title": "四个单元写得一样长，四块证据的分量却差着量级",
                   "description": "四个单元写得一样长，四块证据的分量却差着量级——按「HPA 轴：采血本身就是应激原 → 血糖：为什么阴性结果比阳性更值得读 → 免疫指标：方向、比值与状态依赖 → 胆碱能抗炎通路：一条少见的、有因果链的通路」走一遍本章判据",
-                  "chars": 806
+                  "chars": 701
                 }
               ]
             },
@@ -15047,14 +15047,14 @@
                   "file": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/08-xunhuan-huxi-xiaohua/outputs/prompt-08-xunhuan-huxi-xiaohua.md",
                   "title": "三个系统共用一条判读纪律，比各自记住一串指标更有用 · 提示词",
                   "description": null,
-                  "chars": 881
+                  "chars": 812
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/08-xunhuan-huxi-xiaohua/outputs/skill-xunhuan-huxi-xiaohua.md",
                   "title": "三个系统共用一条判读纪律，比各自记住一串指标更有用",
                   "description": "三个系统共用一条判读纪律，比各自记住一串指标更有用——按「同一条纪律：基线、时点、对照 → 心：ST 段与梗死面积能说明什么 → 肺：气道阻力与灌洗液细胞 → 胃肠：双向调节为什么在这里最硬」走一遍本章判据",
-                  "chars": 784
+                  "chars": 715
                 }
               ]
             },
@@ -15087,14 +15087,14 @@
                   "file": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/10-fangfa-moxing/outputs/prompt-10-fangfa-moxing.md",
                   "title": "技术章的价值不在会做，而在知道它会在哪里骗你 · 提示词",
                   "description": null,
-                  "chars": 977
+                  "chars": 941
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/10-fangfa-moxing/outputs/skill-fangfa-moxing.md",
                   "title": "技术章的价值不在会做，而在知道它会在哪里骗你",
                   "description": "技术章的价值不在会做，而在知道它会在哪里骗你——按「四把尺子：毫秒、毫米与浓度 → 电生理：采样率与麻醉，两个先决条件 → 影像：预处理自由度比样本量更能改结论 → 分子与形态：内参与固定，两处最常见的假象」走一遍本章判据",
-                  "chars": 875
+                  "chars": 839
                 }
               ]
             },
@@ -73255,7 +73255,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 803
+      "chars": 811
     },
     {
       "dept": "针灸系",
@@ -73270,7 +73270,7 @@
       "name": "xiaoying-tedian",
       "description": "针灸的效应不是一条线，而是一族随状态漂移的曲线——按「即时与累积：两把不同的尺子 → 四类因素：穴位、参数、状态、情境 → 参数的三个旋钮与一份报告规范 → 整体性与双向性：一穴何以治相反两病」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 703
+      "chars": 711
     },
     {
       "dept": "针灸系",
@@ -73285,7 +73285,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 906
+      "chars": 824
     },
     {
       "dept": "针灸系",
@@ -73300,7 +73300,7 @@
       "name": "zhentong-jizhi",
       "description": "证据最厚的镇痛方向，恰恰最需要一套降级规则——按「先读证据的等级差，再读结论 → 闸门在脊髓：节段机制能解释什么，解释不了什么 → 纳洛酮能证明「参与」，不能证明「专属」 → 参数：频率、强度，以及那个倒 U」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 807
+      "chars": 725
     },
     {
       "dept": "针灸系",
@@ -73345,7 +73345,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 907
+      "chars": 802
     },
     {
       "dept": "针灸系",
@@ -73360,7 +73360,7 @@
       "name": "neifen-mianyi",
       "description": "四个单元写得一样长，四块证据的分量却差着量级——按「HPA 轴：采血本身就是应激原 → 血糖：为什么阴性结果比阳性更值得读 → 免疫指标：方向、比值与状态依赖 → 胆碱能抗炎通路：一条少见的、有因果链的通路」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 806
+      "chars": 701
     },
     {
       "dept": "针灸系",
@@ -73375,7 +73375,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 881
+      "chars": 812
     },
     {
       "dept": "针灸系",
@@ -73390,7 +73390,7 @@
       "name": "xunhuan-huxi-xiaohua",
       "description": "三个系统共用一条判读纪律，比各自记住一串指标更有用——按「同一条纪律：基线、时点、对照 → 心：ST 段与梗死面积能说明什么 → 肺：气道阻力与灌洗液细胞 → 胃肠：双向调节为什么在这里最硬」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 784
+      "chars": 715
     },
     {
       "dept": "针灸系",
@@ -73435,7 +73435,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 977
+      "chars": 941
     },
     {
       "dept": "针灸系",
@@ -73450,7 +73450,7 @@
       "name": "fangfa-moxing",
       "description": "技术章的价值不在会做，而在知道它会在哪里骗你——按「四把尺子：毫秒、毫米与浓度 → 电生理：采样率与麻醉，两个先决条件 → 影像：预处理自由度比样本量更能改结论 → 分子与形态：内参与固定，两处最常见的假象」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 875
+      "chars": 839
     },
     {
       "dept": "针灸系",
