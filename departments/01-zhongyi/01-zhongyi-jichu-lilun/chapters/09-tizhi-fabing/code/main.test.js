@@ -31,12 +31,12 @@ const grams = (t, n = 4) => {
   return out;
 };
 
-test('正文规模：汉字 2948 / 段 21 / 节 7', () => {
+test('正文规模：汉字 6,813 / 段 45 / 节 7', () => {
   const r = m.analyze();
-  assert.strictEqual(r.docHanzi, 2948);
-  assert.strictEqual(r.paragraphs, 21);
+  assert.strictEqual(r.docHanzi, 6813);
+  assert.strictEqual(r.paragraphs, 45);
   assert.strictEqual(r.sections.length, 7);
-  assert.strictEqual(hanzi(readDoc()), 2948, '汉字口径必须与正文一致');
+  assert.strictEqual(hanzi(readDoc()), 6813, '汉字口径必须与正文一致');
 });
 
 test('表格：2 张，行数 [4,7]', () => {

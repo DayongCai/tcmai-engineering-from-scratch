@@ -6,8 +6,8 @@
    "dept": "01-zhongyi",
    "subject": "01-zhongyi-jichu-lilun",
    "chapters": 10,
-   "words": 29022,
-   "at": "2026-11-23",
+   "words": 68405,
+   "at": "2026-12-09",
    "note": "中医基础理论：阴阳五行的偏向轴与约束网，落到临床判断"
   },
   {
@@ -1210,16 +1210,16 @@
    "dept": "08-wuguan",
    "subject": "01-erbihou-jiepou-shengli",
    "chapters": 8,
-   "words": 31974,
-   "at": "2026-11-22",
+   "words": 59053,
+   "at": "2026-12-09",
    "note": "耳鼻喉解剖生理：8 章；四区不是四个器官是四个入口·耳看得见的边界在鼓膜就断了·滞留是链不是点·每一个未见异常都得带一个范围"
   },
   {
    "dept": "08-wuguan",
    "subject": "02-kouqiang-jiepou-shengli",
    "chapters": 8,
-   "words": 27445,
-   "at": "2026-11-22",
+   "words": 54656,
+   "at": "2026-12-09",
    "note": "口腔解剖生理：8 章；口腔是两间房加一道门·牙是挂在骨头上的·上颌一层薄壳下颌一条管子·腮腺是面神经的床-咀嚼五相吞咽四道闸门-牙痛说不准位置是解剖问题"
   },
   {
@@ -1234,8 +1234,8 @@
    "dept": "08-wuguan",
    "subject": "04-yanke-guangxue-yanguang",
    "chapters": 8,
-   "words": 25476,
-   "at": "2026-11-22",
+   "words": 56148,
+   "at": "2026-12-09",
    "note": "眼视光学：8 章重写；纠正两处教材算例（−15.00 D/0.3 D、2mm 轴长「抵掉大半」）"
   },
   {
@@ -1274,16 +1274,16 @@
    "dept": "08-wuguan",
    "subject": "09-kouqiang-neike-xue",
    "chapters": 10,
-   "words": 33854,
-   "at": "2026-11-22",
+   "words": 70131,
+   "at": "2026-12-09",
    "note": "口腔内科：10 章重写；阈值/分级/剂量留白，只给可执行观察项"
   },
   {
    "dept": "08-wuguan",
    "subject": "10-yanke-yingxiang-jiancha",
    "chapters": 8,
-   "words": 31237,
-   "at": "2026-11-23",
+   "words": 56652,
+   "at": "2026-12-09",
    "note": "眼科影像检查：8 章；共识值逐条标节（45/35°、OCT ≥40dB、FFA 0–10/10–20/5–15min、B 超 7.5–10MHz、UBM 35–50MHz、9 项基本信息）；杯盘比可记不可单独承担判读"
   },
   {
