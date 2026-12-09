@@ -91140,7 +91140,7 @@
       "n": 1,
       "slug": "xulun",
       "title": "第 1 章 · 解剖学先把话说准：说清「在哪一层、与谁相邻」才算认得",
-      "hanzi": 4082,
+      "hanzi": 6948,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/01-renti-jiepou-xue/chapters/01-xulun/code/main.js",
@@ -91189,7 +91189,7 @@
       "n": 2,
       "slug": "yundong-xitong",
       "title": "第 2 章 · 运动系统不是「一堆骨头的名字」，而是一套受力与杠杆的分工",
-      "hanzi": 4108,
+      "hanzi": 7041,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/01-renti-jiepou-xue/chapters/02-yundong-xitong/code/main.js",
@@ -91238,7 +91238,7 @@
       "n": 3,
       "slug": "xiaohua-xitong",
       "title": "第 3 章 · 消化器官的位置不是背出来的，是被系膜与腹膜挂住的",
-      "hanzi": 4072,
+      "hanzi": 7186,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/01-renti-jiepou-xue/chapters/03-xiaohua-xitong/code/main.js",
@@ -91287,7 +91287,7 @@
       "n": 4,
       "slug": "huxi-xitong",
       "title": "第 4 章 · 呼吸系统的每一段都在回答同一个问题：气走多远、被什么包住",
-      "hanzi": 3806,
+      "hanzi": 6936,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/01-renti-jiepou-xue/chapters/04-huxi-xitong/code/main.js",
@@ -91336,7 +91336,7 @@
       "n": 5,
       "slug": "miniao-xitong",
       "title": "第 5 章 · 排尿通路的难点不在管子本身，而在三处狭窄与两性末段的分野",
-      "hanzi": 4155,
+      "hanzi": 7041,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/01-renti-jiepou-xue/chapters/05-miniao-xitong/code/main.js",
@@ -91385,7 +91385,7 @@
       "n": 6,
       "slug": "shengzhi-xitong",
       "title": "第 6 章 · 生殖器官要按连续通路与同源对应来读，不能按名称逐个背诵",
-      "hanzi": 4262,
+      "hanzi": 7124,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/01-renti-jiepou-xue/chapters/06-shengzhi-xitong/code/main.js",
@@ -91434,7 +91434,7 @@
       "n": 7,
       "slug": "xunhuan-xitong",
       "title": "第 7 章 · 循环系统是两条首尾相接的环路，心的瓣膜决定血只能朝一个方向走",
-      "hanzi": 4490,
+      "hanzi": 7311,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/01-renti-jiepou-xue/chapters/07-xunhuan-xitong/code/main.js",
@@ -91483,7 +91483,7 @@
       "n": 8,
       "slug": "neifenmi-xitong",
       "title": "第 8 章 · 内分泌腺的形态差异，最后都落在「产物怎么进血」这一件事上",
-      "hanzi": 4688,
+      "hanzi": 7669,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/01-renti-jiepou-xue/chapters/08-neifenmi-xitong/code/main.js",
@@ -91532,7 +91532,7 @@
       "n": 9,
       "slug": "ganjueqi",
       "title": "第 9 章 · 感觉器把刺激收进神经通路，辅助装置决定它收得准不准",
-      "hanzi": 4819,
+      "hanzi": 8153,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/01-renti-jiepou-xue/chapters/09-ganjueqi/code/main.js",
@@ -91581,7 +91581,7 @@
       "n": 10,
       "slug": "shenjing-xitong",
       "title": "第 10 章 · 神经系统的全部内容，是通路与联系在颅腔与椎管里的具体排布",
-      "hanzi": 6271,
+      "hanzi": 7207,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/01-renti-jiepou-xue/chapters/10-shenjing-xitong/code/main.js",
@@ -91630,7 +91630,7 @@
       "n": 1,
       "slug": "zuzhixue-xulun",
       "title": "第 1 章 · 组织学的功夫在「位置」上，不在名词上",
-      "hanzi": 4069,
+      "hanzi": 7028,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/01-zuzhixue-xulun/code/main.js",
@@ -91679,7 +91679,7 @@
       "n": 2,
       "slug": "shangpi-zuzhi",
       "title": "第 2 章 · 上皮的极性一看出，功能就已经说出一半",
-      "hanzi": 4171,
+      "hanzi": 6959,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/02-shangpi-zuzhi/code/main.js",
@@ -91728,7 +91728,7 @@
       "n": 3,
       "slug": "jiedi-zuzhi",
       "title": "第 3 章 · 结缔组织不是填充物，而是把全身连成一个力学系统的介质",
-      "hanzi": 4173,
+      "hanzi": 7273,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/03-jiedi-zuzhi/code/main.js",
@@ -91777,7 +91777,7 @@
       "n": 4,
       "slug": "ji-zuzhi",
       "title": "第 4 章 · 三型肌组织是同一台滑行机制的三次不同装配",
-      "hanzi": 3841,
+      "hanzi": 6879,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/04-ji-zuzhi/code/main.js",
@@ -91826,7 +91826,7 @@
       "n": 5,
       "slug": "shenjing-zuzhi",
       "title": "第 5 章 · 神经元的形态差异，是它在回路里位置不同的证据",
-      "hanzi": 4100,
+      "hanzi": 6810,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/05-shenjing-zuzhi/code/main.js",
@@ -91875,7 +91875,7 @@
       "n": 6,
       "slug": "shenjing-xitong",
       "title": "第 6 章 · 中枢的构筑只有两条原则：胞体聚成层或团，纤维走成束",
-      "hanzi": 3680,
+      "hanzi": 6783,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/06-shenjing-xitong/code/main.js",
@@ -91924,7 +91924,7 @@
       "n": 7,
       "slug": "xunhuan-xitong",
       "title": "第 7 章 · 管壁三层的厚薄比例，就是一段血管的功能简历",
-      "hanzi": 4097,
+      "hanzi": 7158,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/07-xunhuan-xitong/code/main.js",
@@ -91973,7 +91973,7 @@
       "n": 8,
       "slug": "mianyi-xitong",
       "title": "第 8 章 · 免疫系统的判读靠分区：同一个细胞，位置不同任务就不同",
-      "hanzi": 4168,
+      "hanzi": 6889,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/08-mianyi-xitong/code/main.js",
@@ -92022,7 +92022,7 @@
       "n": 9,
       "slug": "xiaohua-xitong",
       "title": "第 9 章 · 消化管是同一套四层结构被逐段改装的结果",
-      "hanzi": 4094,
+      "hanzi": 6942,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/09-xiaohua-xitong/code/main.js",
@@ -92071,7 +92071,7 @@
       "n": 10,
       "slug": "huxi-xitong",
       "title": "第 10 章 · 呼吸道是一条逐级减配、逐级变薄的管道",
-      "hanzi": 4067,
+      "hanzi": 7252,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/10-huxi-xitong/code/main.js",
@@ -92120,7 +92120,7 @@
       "n": 11,
       "slug": "miniao-xitong",
       "title": "第 11 章 · 肾的两套毛细血管网，让同一份血在一个器官里过两遍",
-      "hanzi": 3776,
+      "hanzi": 6883,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/11-miniao-xitong/code/main.js",
@@ -92169,7 +92169,7 @@
       "n": 12,
       "slug": "pifu",
       "title": "第 12 章 · 皮肤的屏障由已经没有细胞器的细胞撑着，活细胞只负责在下面补货",
-      "hanzi": 4166,
+      "hanzi": 7289,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/12-pifu/code/main.js",
@@ -92218,7 +92218,7 @@
       "n": 13,
       "slug": "yan-he-er",
       "title": "第 13 章 · 眼与耳的共同骨架，是把换能细胞关进腔隙再用中继链送上皮质",
-      "hanzi": 4133,
+      "hanzi": 8839,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/13-yan-he-er/code/main.js",
@@ -92267,7 +92267,7 @@
       "n": 14,
       "slug": "neifenmi-xitong",
       "title": "第 14 章 · 内分泌腺没有导管，于是结构只剩一件事：把腺细胞排到毛细血管边上",
-      "hanzi": 4172,
+      "hanzi": 7767,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/14-neifenmi-xitong/code/main.js",
@@ -92316,7 +92316,7 @@
       "n": 15,
       "slug": "nanxing-shengzhi-xitong",
       "title": "第 15 章 · 血睾屏障把一条小管分成两个世界，免疫隔离是它为有序减数分裂付的账",
-      "hanzi": 4173,
+      "hanzi": 7726,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/15-nanxing-shengzhi-xitong/code/main.js",
@@ -92365,7 +92365,7 @@
       "n": 16,
       "slug": "nvxing-shengzhi-xitong",
       "title": "第 16 章 · 子宫内膜每月拆掉重建一次，施工令由卵巢的卵泡与黄体轮流签发",
-      "hanzi": 4162,
+      "hanzi": 7839,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/16-nvxing-shengzhi-xitong/code/main.js",
@@ -92414,7 +92414,7 @@
       "n": 17,
       "slug": "peitaixue-xulun",
       "title": "第 17 章 · 没有人看过自己的发生，胚胎学的时间线是拼接出来的",
-      "hanzi": 3326,
+      "hanzi": 7597,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/17-peitaixue-xulun/code/main.js",
@@ -92463,7 +92463,7 @@
       "n": 18,
       "slug": "zaoqi-fasheng",
       "title": "第 18 章 · 早期发生只做了一件事：反复把一分成两半",
-      "hanzi": 3688,
+      "hanzi": 7686,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/18-zaoqi-fasheng/code/main.js",
@@ -92512,7 +92512,7 @@
       "n": 19,
       "slug": "qiguan-fasheng",
       "title": "第 19 章 · 器官不是新建的，是三胚层用出芽折叠融合分隔这四招改出来的",
-      "hanzi": 4173,
+      "hanzi": 7945,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/19-qiguan-fasheng/code/main.js",
@@ -92561,7 +92561,7 @@
       "n": 20,
       "slug": "xiantianxing-jixing",
       "title": "第 20 章 · 畸形的后果由时相决定，而时相偏偏是本章唯一不许写数值的变量",
-      "hanzi": 3832,
+      "hanzi": 6913,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/02-zuzhi-peitai-xue/chapters/20-xiantianxing-jixing/code/main.js",
@@ -93198,7 +93198,7 @@
       "n": 1,
       "slug": "xulun",
       "title": "第 1 章 · 这门课不是细胞学与遗传学的拼盘，是一条从结构追到变异的链",
-      "hanzi": 2775,
+      "hanzi": 7183,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/code/main.js",
@@ -93211,7 +93211,7 @@
           "gate": "node --test departments/09-jichu/04-yixue-shengwu-xue/chapters/01-xulun/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 12,
+          "sharedTerms": 14,
           "sharedNumbers": 3,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -93247,7 +93247,7 @@
       "n": 2,
       "slug": "yixue-xibao-shengwuxue-gailun",
       "title": "第 2 章 · 这门学科划的不是「细胞」这条线，是「可测的细胞状态」这条线",
-      "hanzi": 3014,
+      "hanzi": 7059,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/02-yixue-xibao-shengwuxue-gailun/code/main.js",
@@ -93260,7 +93260,7 @@
           "gate": "node --test departments/09-jichu/04-yixue-shengwu-xue/chapters/02-yixue-xibao-shengwuxue-gailun/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 18,
+          "sharedTerms": 20,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -93296,7 +93296,7 @@
       "n": 3,
       "slug": "xibao-gaishu",
       "title": "第 3 章 · 细胞的大小不是自由选择，是表面积与体积算出来的一道硬账",
-      "hanzi": 2900,
+      "hanzi": 7004,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/03-xibao-gaishu/code/main.js",
@@ -93345,7 +93345,7 @@
       "n": 4,
       "slug": "xibaomo",
       "title": "第 4 章 · 膜的本事不是「挡住」，是「让不该过的过得慢，让该过的过得快」",
-      "hanzi": 3025,
+      "hanzi": 7002,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/04-xibaomo/code/main.js",
@@ -93394,7 +93394,7 @@
       "n": 5,
       "slug": "xibao-zhi",
       "title": "第 5 章 · 细胞质不是一锅汤，是一条有方向、有分区、要收费的流水线",
-      "hanzi": 2895,
+      "hanzi": 7036,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/05-xibao-zhi/code/main.js",
@@ -93443,7 +93443,7 @@
       "n": 6,
       "slug": "xibao-he",
       "title": "第 6 章 · 核的全部本事，是让两米长的信息住进一间六微米的屋子还找得到",
-      "hanzi": 2972,
+      "hanzi": 7028,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/06-xibao-he/code/main.js",
@@ -93492,7 +93492,7 @@
       "n": 7,
       "slug": "zengzhi-fenhua-shuailao-siwang",
       "title": "第 7 章 · 增殖、分化、衰老、死亡不是四件事，是同一个开关的四个位置",
-      "hanzi": 2941,
+      "hanzi": 6981,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/07-zengzhi-fenhua-shuailao-siwang/code/main.js",
@@ -93541,7 +93541,7 @@
       "n": 8,
       "slug": "ganxibao-yu-xibao-gongcheng",
       "title": "第 8 章 · 干细胞的门槛不是「什么都能变」，是「变了还能变回来」",
-      "hanzi": 2843,
+      "hanzi": 7047,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/08-ganxibao-yu-xibao-gongcheng/code/main.js",
@@ -93554,7 +93554,7 @@
           "gate": "node --test departments/09-jichu/04-yixue-shengwu-xue/chapters/08-ganxibao-yu-xibao-gongcheng/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 14,
+          "sharedTerms": 16,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -93590,7 +93590,7 @@
       "n": 9,
       "slug": "yixue-yichuanxue-gailun",
       "title": "第 9 章 · 遗传学研究的不是「病」，是「差异怎么传下去」",
-      "hanzi": 2861,
+      "hanzi": 7079,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/09-yixue-yichuanxue-gailun/code/main.js",
@@ -93603,7 +93603,7 @@
           "gate": "node --test departments/09-jichu/04-yixue-shengwu-xue/chapters/09-yixue-yichuanxue-gailun/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 11,
+          "sharedTerms": 12,
           "sharedNumbers": 3,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -93639,7 +93639,7 @@
       "n": 10,
       "slug": "jiyin-ji-jiyin-tubian",
       "title": "第 10 章 · 基因不是一段密码，是一段带标点、带批注、还会被剪接的文本",
-      "hanzi": 2857,
+      "hanzi": 7041,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/10-jiyin-ji-jiyin-tubian/code/main.js",
@@ -93652,7 +93652,7 @@
           "gate": "node --test departments/09-jichu/04-yixue-shengwu-xue/chapters/10-jiyin-ji-jiyin-tubian/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 19,
+          "sharedTerms": 20,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -93688,7 +93688,7 @@
       "n": 11,
       "slug": "dan-jiyin-yichuan",
       "title": "第 11 章 · 3∶1 不是疾病的规律，是配子随机结合的算术",
-      "hanzi": 2793,
+      "hanzi": 7027,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/11-dan-jiyin-yichuan/code/main.js",
@@ -93737,7 +93737,7 @@
       "n": 12,
       "slug": "duo-jiyin-yichuan",
       "title": "第 12 章 · 多基因病的遗传不是「传下去」，是「分布的一端被推过了线」",
-      "hanzi": 2851,
+      "hanzi": 6985,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/12-duo-jiyin-yichuan/code/main.js",
@@ -93750,7 +93750,7 @@
           "gate": "node --test departments/09-jichu/04-yixue-shengwu-xue/chapters/12-duo-jiyin-yichuan/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 18,
+          "sharedTerms": 19,
           "sharedNumbers": 4,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -93786,7 +93786,7 @@
       "n": 13,
       "slug": "renlei-ranse-ti-yu-ranse-ti-bing",
       "title": "第 13 章 · 核型分析做的事，是把一条连续的信息流切成四十六段可数的实物",
-      "hanzi": 2768,
+      "hanzi": 6975,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/13-renlei-ranse-ti-yu-ranse-ti-bing/code/main.js",
@@ -93799,7 +93799,7 @@
           "gate": "node --test departments/09-jichu/04-yixue-shengwu-xue/chapters/13-renlei-ranse-ti-yu-ranse-ti-bing/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 22,
+          "sharedTerms": 23,
           "sharedNumbers": 3,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -93835,7 +93835,7 @@
       "n": 14,
       "slug": "qunti-yichuan-xue",
       "title": "第 14 章 · 群体遗传学算的不是「谁会病」，是「这个变异在这个人群里能待多久」",
-      "hanzi": 2747,
+      "hanzi": 6934,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/14-qunti-yichuan-xue/code/main.js",
@@ -93848,7 +93848,7 @@
           "gate": "node --test departments/09-jichu/04-yixue-shengwu-xue/chapters/14-qunti-yichuan-xue/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 17,
+          "sharedTerms": 18,
           "sharedNumbers": 6,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -93884,7 +93884,7 @@
       "n": 15,
       "slug": "linchuang-yichuan-xue",
       "title": "第 15 章 · 临床遗传学最难的环节不是测出变异，是把变异说成人话",
-      "hanzi": 2773,
+      "hanzi": 7000,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/15-linchuang-yichuan-xue/code/main.js",
@@ -93933,7 +93933,7 @@
       "n": 16,
       "slug": "zhongyi-yichuan-xue",
       "title": "第 16 章 · 中医讲「禀赋」，讲的不是基因，是「一个人从父母那里带来的起点与限度」",
-      "hanzi": 2889,
+      "hanzi": 7088,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/04-yixue-shengwu-xue/chapters/16-zhongyi-yichuan-xue/code/main.js",
@@ -93982,7 +93982,7 @@
       "n": 1,
       "slug": "gaishu-yu-cengci",
       "title": "第 1 章 · 人体不是零件的堆叠，而是可逐层追问的构造体系",
-      "hanzi": 4091,
+      "hanzi": 6926,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/01-gaishu-yu-cengci/code/main.js",
@@ -94031,7 +94031,7 @@
       "n": 2,
       "slug": "xibao-yu-jiben-zuzhi",
       "title": "第 2 章 · 四类基本组织不是分类摆件，而是功能的四个前置条件",
-      "hanzi": 4060,
+      "hanzi": 6853,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/02-xibao-yu-jiben-zuzhi/code/main.js",
@@ -94080,7 +94080,7 @@
       "n": 3,
       "slug": "fasheng-yu-fayu-gaishu",
       "title": "第 3 章 · 发育的每一个阶段都是下一阶段的前提，顺序本身就是知识",
-      "hanzi": 2882,
+      "hanzi": 6941,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/03-fasheng-yu-fayu-gaishu/code/main.js",
@@ -94129,7 +94129,7 @@
       "n": 4,
       "slug": "yundong-xitong",
       "title": "第 4 章 · 骨是支架、关节是许可、肌是动力，三者缺一动作就不成立",
-      "hanzi": 3698,
+      "hanzi": 6974,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/04-yundong-xitong/code/main.js",
@@ -94178,7 +94178,7 @@
       "n": 5,
       "slug": "xiaohua-xitong",
       "title": "第 5 章 · 消化管是一条连续流水线，每一处褶皱都在为吸收记账",
-      "hanzi": 3457,
+      "hanzi": 6849,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/05-xiaohua-xitong/code/main.js",
@@ -94227,7 +94227,7 @@
       "n": 6,
       "slug": "huxi-xitong",
       "title": "第 6 章 · 呼吸不是把气吸进来，而是把胸腔的一次形变换成一次交换",
-      "hanzi": 3251,
+      "hanzi": 6850,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/06-huxi-xitong/code/main.js",
@@ -94276,7 +94276,7 @@
       "n": 7,
       "slug": "miniao-xitong",
       "title": "第 7 章 · 尿不是滤出来的，而是滤过之后被逐段改写的结果",
-      "hanzi": 3132,
+      "hanzi": 6803,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/07-miniao-xitong/code/main.js",
@@ -94325,7 +94325,7 @@
       "n": 8,
       "slug": "shengzhi-xitong",
       "title": "第 8 章 · 生殖系统的关键在于一条通路，而不在于器官清单",
-      "hanzi": 3107,
+      "hanzi": 6884,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/08-shengzhi-xitong/code/main.js",
@@ -94374,7 +94374,7 @@
       "n": 9,
       "slug": "maiguan-xitong",
       "title": "第 9 章 · 两条回路、四道瓣膜、一套传导：心既是泵，也是路由",
-      "hanzi": 3218,
+      "hanzi": 6842,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/09-maiguan-xitong/code/main.js",
@@ -94423,7 +94423,7 @@
       "n": 10,
       "slug": "ganjue-qiguan",
       "title": "第 10 章 · 感觉器官要记的不是层数，而是刺激在哪一层变成信号",
-      "hanzi": 3483,
+      "hanzi": 6727,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/10-ganjue-qiguan/code/main.js",
@@ -94472,7 +94472,7 @@
       "n": 11,
       "slug": "shenjing-xitong",
       "title": "第 11 章 · 神经系统的分层不是目录，而是信号必须逐级换手的地方",
-      "hanzi": 3764,
+      "hanzi": 6790,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/11-shenjing-xitong/code/main.js",
@@ -94521,7 +94521,7 @@
       "n": 12,
       "slug": "neifenmi-xitong",
       "title": "第 12 章 · 内分泌的层级不是官阶，而是一条能自己踩刹车的回路",
-      "hanzi": 4035,
+      "hanzi": 6816,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/12-neifenmi-xitong/code/main.js",
@@ -94570,7 +94570,7 @@
       "n": 13,
       "slug": "xueye-yu-neihuanjing",
       "title": "第 13 章 · 稳态不是「不变」，而是一条允许波动的容差带",
-      "hanzi": 2952,
+      "hanzi": 6825,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/13-xueye-yu-neihuanjing/code/main.js",
@@ -94619,7 +94619,7 @@
       "n": 14,
       "slug": "xunhuan-huxi-tiaojie",
       "title": "第 14 章 · 循环与呼吸不是两个系统，是一条链的两段",
-      "hanzi": 3928,
+      "hanzi": 6811,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/14-xunhuan-huxi-tiaojie/code/main.js",
@@ -94668,7 +94668,7 @@
       "n": 15,
       "slug": "xiaohua-nengliang-daixie",
       "title": "第 15 章 · 吸收的关键不是「吃进去」，而是面积与回流同时到位",
-      "hanzi": 3587,
+      "hanzi": 6705,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/15-xiaohua-nengliang-daixie/code/main.js",
@@ -94717,7 +94717,7 @@
       "n": 16,
       "slug": "paixie-tiwen-tiye",
       "title": "第 16 章 · 排出有四条路，体温只靠四个散热点收尾",
-      "hanzi": 4094,
+      "hanzi": 6758,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/16-paixie-tiwen-tiye/code/main.js",
@@ -94766,7 +94766,7 @@
       "n": 17,
       "slug": "zhengti-tiaojie-baohu",
       "title": "第 17 章 · 三种调节的分界不在快慢，而在谁不需要被指挥",
-      "hanzi": 3443,
+      "hanzi": 6707,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/17-zhengti-tiaojie-baohu/code/main.js",
@@ -94815,7 +94815,7 @@
       "n": 18,
       "slug": "pingtai-lianjie",
       "title": "第 18 章 · 知识库的价值不在存了多少条，而在每条都写得出依据与边界",
-      "hanzi": 3938,
+      "hanzi": 6784,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/05-zhengchang-renti-xue/chapters/18-pingtai-lianjie/code/main.js",
@@ -95423,7 +95423,7 @@
       "n": 1,
       "slug": "xulun",
       "title": "第 1 章 · 生物化学不背物质清单，它追问的是分子之间那条因果链",
-      "hanzi": 3029,
+      "hanzi": 7426,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/01-xulun/code/main.js",
@@ -95472,7 +95472,7 @@
       "n": 2,
       "slug": "tang-huaxue",
       "title": "第 2 章 · 糖的身份由羟基的朝向决定，甜不甜与认不认得是两件事",
-      "hanzi": 2945,
+      "hanzi": 7263,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/02-tang-huaxue/code/main.js",
@@ -95521,7 +95521,7 @@
       "n": 3,
       "slug": "zhizhi-huaxue",
       "title": "第 3 章 · 脂质不溶于水不是缺陷，是它被选来做膜与储能的原因",
-      "hanzi": 2839,
+      "hanzi": 8236,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/03-zhizhi-huaxue/code/main.js",
@@ -95570,7 +95570,7 @@
       "n": 4,
       "slug": "danbaizhi-huaxue",
       "title": "第 4 章 · 蛋白质的功能写在序列里，但要等折叠完成才读得出来",
-      "hanzi": 3153,
+      "hanzi": 8322,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/04-danbaizhi-huaxue/code/main.js",
@@ -95619,7 +95619,7 @@
       "n": 5,
       "slug": "hesuan-huaxue",
       "title": "第 5 章 · 碱基配对只有一种几何解，核酸才能同时做储存与复制",
-      "hanzi": 2953,
+      "hanzi": 7956,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/05-hesuan-huaxue/code/main.js",
@@ -95668,7 +95668,7 @@
       "n": 6,
       "slug": "mei",
       "title": "第 6 章 · 酶的高效来自降低活化能，专一来自形状互补",
-      "hanzi": 2920,
+      "hanzi": 8212,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/06-mei/code/main.js",
@@ -95717,7 +95717,7 @@
       "n": 7,
       "slug": "weishengsu-yu-weiliang-yuansu",
       "title": "第 7 章 · 维生素本身不供能，它的价值在辅酶那一半",
-      "hanzi": 2983,
+      "hanzi": 8271,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/07-weishengsu-yu-weiliang-yuansu/code/main.js",
@@ -95766,7 +95766,7 @@
       "n": 8,
       "slug": "shengwu-yanghua-yu-nengliang",
       "title": "第 8 章 · 呼吸链不是管道，是按氧化还原电位排好的一组能量台阶",
-      "hanzi": 2932,
+      "hanzi": 7633,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/08-shengwu-yanghua-yu-nengliang/code/main.js",
@@ -95815,7 +95815,7 @@
       "n": 9,
       "slug": "tang-daixie",
       "title": "第 9 章 · 血糖稳住不靠某一步强，靠三条去路与两条来路互相顶着",
-      "hanzi": 3129,
+      "hanzi": 8798,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/09-tang-daixie/code/main.js",
@@ -95864,7 +95864,7 @@
       "n": 10,
       "slug": "zhizhi-daixie",
       "title": "第 10 章 · 脂肪是能量的仓库，但仓门由激素与载脂蛋白两把钥匙管着",
-      "hanzi": 3011,
+      "hanzi": 8318,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/10-zhizhi-daixie/code/main.js",
@@ -95913,7 +95913,7 @@
       "n": 11,
       "slug": "anjisuan-daixie",
       "title": "第 11 章 · 氨基酸的氮比碳难处理，所以身体把它转成尿素排掉",
-      "hanzi": 3188,
+      "hanzi": 8448,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/11-anjisuan-daixie/code/main.js",
@@ -95961,8 +95961,8 @@
       "course": "生物化学",
       "n": 12,
       "slug": "hegansuan-daixie",
-      "title": "第 12 章 · 碱基环能否被打开，决定了核苷酸代谢的两条终点与两套药理",
-      "hanzi": 4114,
+      "title": "第 12 章 · 碱基环能否被打开，决定了核苷酸代谢的两条终点与两套药理\r",
+      "hanzi": 6723,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/12-hegansuan-daixie/code/main.js",
@@ -96011,7 +96011,7 @@
       "n": 13,
       "slug": "daixie-tiaojie",
       "title": "第 13 章 · 代谢调节的要害不在开关，而在多条途径争夺同一个中间产物池",
-      "hanzi": 4075,
+      "hanzi": 6687,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/13-daixie-tiaojie/code/main.js",
@@ -96059,8 +96059,8 @@
       "course": "生物化学",
       "n": 14,
       "slug": "xueye-shenghua",
-      "title": "第 14 章 · 血液把全身代谢摊进一管样本，判读靠的是成分之间的比值",
-      "hanzi": 3696,
+      "title": "第 14 章 · 血液把全身代谢摊进一管样本，判读靠的是成分之间的比值\r",
+      "hanzi": 6717,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/14-xueye-shenghua/code/main.js",
@@ -96109,7 +96109,7 @@
       "n": 15,
       "slug": "gandan-shenghua",
       "title": "第 15 章 · 肝脏把不溶于水的东西改造成溶于水，代价是中间产物可能更毒",
-      "hanzi": 3704,
+      "hanzi": 6824,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/15-gandan-shenghua/code/main.js",
@@ -96157,8 +96157,8 @@
       "course": "生物化学",
       "n": 16,
       "slug": "shuiyan-yu-suanjian-pingheng",
-      "title": "第 16 章 · 酸碱紊乱的判据不是 pH 落没落在区间里，而是代偿有没有到位",
-      "hanzi": 3232,
+      "title": "第 16 章 · 酸碱紊乱的判据不是 pH 落没落在区间里，而是代偿有没有到位\r",
+      "hanzi": 6732,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/16-shuiyan-yu-suanjian-pingheng/code/main.js",
@@ -96206,8 +96206,8 @@
       "course": "生物化学",
       "n": 17,
       "slug": "dna-shengwu-hecheng",
-      "title": "第 17 章 · DNA 复制的一切别扭，都是聚合酶只会朝一个方向延长逼出来的",
-      "hanzi": 3344,
+      "title": "第 17 章 · DNA 复制的一切别扭，都是聚合酶只会朝一个方向延长逼出来的\r",
+      "hanzi": 6711,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/17-dna-shengwu-hecheng/code/main.js",
@@ -96255,8 +96255,8 @@
       "course": "生物化学",
       "n": 18,
       "slug": "rna-shengwu-hecheng",
-      "title": "第 18 章 · 转录的全部调控空间在起点、终点与剪接，抄写本身没有选择余地",
-      "hanzi": 3070,
+      "title": "第 18 章 · 转录的全部调控空间在起点、终点与剪接，抄写本身没有选择余地\r",
+      "hanzi": 6729,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/18-rna-shengwu-hecheng/code/main.js",
@@ -96304,8 +96304,8 @@
       "course": "生物化学",
       "n": 19,
       "slug": "danbaizhi-shengwu-hecheng",
-      "title": "第 19 章 · 翻译的准确不靠一条规则，而靠两次校对与四次高能键的预付",
-      "hanzi": 3123,
+      "title": "第 19 章 · 翻译的准确不靠一条规则，而靠两次校对与四次高能键的预付\r",
+      "hanzi": 6721,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/19-danbaizhi-shengwu-hecheng/code/main.js",
@@ -96353,8 +96353,8 @@
       "course": "生物化学",
       "n": 20,
       "slug": "jiyin-biaoda-tiaokong",
-      "title": "第 20 章 · 原核用一套操纵子省能量，真核用五层关卡换精细",
-      "hanzi": 3392,
+      "title": "第 20 章 · 原核用一套操纵子省能量，真核用五层关卡换精细\r",
+      "hanzi": 6713,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/20-jiyin-biaoda-tiaokong/code/main.js",
@@ -96403,7 +96403,7 @@
       "n": 21,
       "slug": "changyong-jishu",
       "title": "第 21 章 · 分子技术的选择不看好坏，只看它那个致命假设你的样本能不能满足",
-      "hanzi": 3439,
+      "hanzi": 6723,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/07-shenghua-xue/chapters/21-changyong-jishu/code/main.js",
@@ -96452,7 +96452,7 @@
       "n": 1,
       "slug": "xulun",
       "title": "第 1 章 · 局部解剖学教的不是缩小的人体，而是一条从皮肤走到骨的路线",
-      "hanzi": 3953,
+      "hanzi": 6784,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/08-jubu-jiepou-xue/chapters/01-xulun/code/main.js",
@@ -96501,7 +96501,7 @@
       "n": 2,
       "slug": "shangzhi",
       "title": "第 2 章 · 上肢的层次是按通道排的，所以断在哪一段能推出坏在哪一条",
-      "hanzi": 4503,
+      "hanzi": 6706,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/08-jubu-jiepou-xue/chapters/02-shangzhi/code/main.js",
@@ -96550,7 +96550,7 @@
       "n": 3,
       "slug": "xiazhi",
       "title": "第 3 章 · 下肢的难点不在记血管，而在同一个区里叠着两套通道",
-      "hanzi": 4457,
+      "hanzi": 6791,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/08-jubu-jiepou-xue/chapters/03-xiazhi/code/main.js",
@@ -96599,7 +96599,7 @@
       "n": 4,
       "slug": "toubu",
       "title": "第 4 章 · 头部的答案在「谁跟谁粘在一起」，不在五层的名字里",
-      "hanzi": 4448,
+      "hanzi": 6666,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/08-jubu-jiepou-xue/chapters/04-toubu/code/main.js",
@@ -96648,7 +96648,7 @@
       "n": 5,
       "slug": "jingbu",
       "title": "第 5 章 · 颈部的问题不是结构多，而是筋膜把结构隔成了互不相通的层",
-      "hanzi": 4626,
+      "hanzi": 6790,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/08-jubu-jiepou-xue/chapters/05-jingbu/code/main.js",
@@ -96697,7 +96697,7 @@
       "n": 6,
       "slug": "xiongbu",
       "title": "第 6 章 · 胸部的所有位置都得带参照，因为它的容积一直在变",
-      "hanzi": 4570,
+      "hanzi": 6720,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/08-jubu-jiepou-xue/chapters/06-xiongbu/code/main.js",
@@ -96746,7 +96746,7 @@
       "n": 7,
       "slug": "fubu",
       "title": "第 7 章 · 腹部先分「被腹膜包了几面」，再谈器官在哪",
-      "hanzi": 4792,
+      "hanzi": 7088,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/08-jubu-jiepou-xue/chapters/07-fubu/code/main.js",
@@ -96795,7 +96795,7 @@
       "n": 8,
       "slug": "penbu-huiyin",
       "title": "第 8 章 · 骨盆下口靠两个膈封闭，会阴的层次得先说清从哪个方向数",
-      "hanzi": 5027,
+      "hanzi": 6850,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/08-jubu-jiepou-xue/chapters/08-penbu-huiyin/code/main.js",
@@ -96808,7 +96808,7 @@
           "gate": "node --test departments/09-jichu/08-jubu-jiepou-xue/chapters/08-penbu-huiyin/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 3,
+          "sharedTerms": 4,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -96844,7 +96844,7 @@
       "n": 9,
       "slug": "jizhuqu",
       "title": "第 9 章 · 脊柱区的所有层次都在为一条管让路，所以答案总在「壁上」",
-      "hanzi": 4929,
+      "hanzi": 6661,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/08-jubu-jiepou-xue/chapters/09-jizhuqu/code/main.js",
@@ -98559,7 +98559,7 @@
       "n": 2,
       "slug": "homeostasis-allostasis-and-adaptive-responses-to-stressors",
       "title": "第 2 章 · 稳态、异稳态与对应激源的适应性反应：设定点是可以被移动的",
-      "hanzi": 7349,
+      "hanzi": 7720,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/02-homeostasis-allostasis-and-adaptive-responses-to-stressors/code/main.js",
@@ -98608,7 +98608,7 @@
       "n": 3,
       "slug": "cell-structure-and-function",
       "title": "第 3 章 · 细胞结构与功能：结构是损伤的受力点清单",
-      "hanzi": 5914,
+      "hanzi": 7536,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/03-cell-structure-and-function/code/main.js",
@@ -98657,7 +98657,7 @@
       "n": 4,
       "slug": "cell-injury-aging-and-death",
       "title": "第 4 章 · 细胞损伤、衰老与死亡：一条线、两种死法、一个例外",
-      "hanzi": 6345,
+      "hanzi": 7499,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/04-cell-injury-aging-and-death/code/main.js",
@@ -98706,7 +98706,7 @@
       "n": 5,
       "slug": "genome-structure-regulation-and-tissue-differentiation",
       "title": "第 5 章 · 基因组结构、调控与组织分化：同一份底稿的十种读法",
-      "hanzi": 5540,
+      "hanzi": 7359,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/05-genome-structure-regulation-and-tissue-differentiation/code/main.js",
@@ -98755,7 +98755,7 @@
       "n": 6,
       "slug": "genetic-and-developmental-disorders",
       "title": "第 6 章 · 遗传与发育性疾病：读的是传递的形状，不是概率表",
-      "hanzi": 6756,
+      "hanzi": 7397,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/06-genetic-and-developmental-disorders/code/main.js",
@@ -98804,7 +98804,7 @@
       "n": 7,
       "slug": "neoplasia",
       "title": "第 7 章 · 肿瘤：一串约束被逐条突破的累积",
-      "hanzi": 6473,
+      "hanzi": 7481,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/07-neoplasia/code/main.js",
@@ -98853,7 +98853,7 @@
       "n": 8,
       "slug": "infectious-processes",
       "title": "第 8 章 · 感染过程：从定植到器官功能障碍的一条连续谱",
-      "hanzi": 6705,
+      "hanzi": 7529,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/08-infectious-processes/code/main.js",
@@ -98902,7 +98902,7 @@
       "n": 9,
       "slug": "inflammation-and-immunity",
       "title": "第 9 章 · 炎症与免疫：两套系统、三条判据与一个交汇点",
-      "hanzi": 6937,
+      "hanzi": 7494,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/09-inflammation-and-immunity/code/main.js",
@@ -98915,7 +98915,7 @@
           "gate": "node --test departments/09-jichu/11-bingli-shengli-xue/chapters/09-inflammation-and-immunity/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -98951,7 +98951,7 @@
       "n": 10,
       "slug": "alterations-in-immune-function",
       "title": "第 10 章 · 免疫功能异常：三条约束、四型判据与一个「谁在执行」",
-      "hanzi": 7208,
+      "hanzi": 7582,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/10-alterations-in-immune-function/code/main.js",
@@ -99000,7 +99000,7 @@
       "n": 11,
       "slug": "malignant-disorders-of-white-blood-cells",
       "title": "第 11 章 · 白细胞恶性肿瘤：四条机制收十个节",
-      "hanzi": 6521,
+      "hanzi": 7475,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/11-malignant-disorders-of-white-blood-cells/code/main.js",
@@ -99049,7 +99049,7 @@
       "n": 12,
       "slug": "hiv-disease-and-aids",
       "title": "第 12 章 · HIV 感染与艾滋病：一个受体决定了整条病程",
-      "hanzi": 6859,
+      "hanzi": 7305,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/12-hiv-disease-and-aids/code/main.js",
@@ -99098,7 +99098,7 @@
       "n": 13,
       "slug": "alterations-in-oxygen-transport",
       "title": "第 13 章 · 氧运输异常：先定哪一段断，再谈缺氧",
-      "hanzi": 7162,
+      "hanzi": 7523,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/13-alterations-in-oxygen-transport/code/main.js",
@@ -99147,7 +99147,7 @@
       "n": 14,
       "slug": "alterations-in-hemostasis-and-blood-coagulation",
       "title": "第 14 章 · 止血与凝血异常：三条线，两种形态，一个终末通路",
-      "hanzi": 7188,
+      "hanzi": 7697,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/14-alterations-in-hemostasis-and-blood-coagulation/code/main.js",
@@ -99160,7 +99160,7 @@
           "gate": "node --test departments/09-jichu/11-bingli-shengli-xue/chapters/14-alterations-in-hemostasis-and-blood-coagulation/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 2,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -99196,7 +99196,7 @@
       "n": 15,
       "slug": "alterations-in-blood-flow",
       "title": "第 15 章 · 血流异常：一个压差、两套阻力与一条时间窗",
-      "hanzi": 6588,
+      "hanzi": 7439,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/15-alterations-in-blood-flow/code/main.js",
@@ -99245,7 +99245,7 @@
       "n": 16,
       "slug": "alterations-in-blood-pressure",
       "title": "第 16 章 · 血压异常：一个讲数字的章节，为何一个数字都不给",
-      "hanzi": 6424,
+      "hanzi": 7492,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/16-alterations-in-blood-pressure/code/main.js",
@@ -99294,7 +99294,7 @@
       "n": 17,
       "slug": "cardiac-function",
       "title": "第 17 章 · 心脏功能：四个旋钮与一条钙的链条",
-      "hanzi": 7333,
+      "hanzi": 7701,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/17-cardiac-function/code/main.js",
@@ -99343,7 +99343,7 @@
       "n": 18,
       "slug": "alterations-in-cardiac-function",
       "title": "第 18 章 · 心脏功能异常：四类失衡与一张正反馈网络",
-      "hanzi": 6539,
+      "hanzi": 7360,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/18-alterations-in-cardiac-function/code/main.js",
@@ -99392,7 +99392,7 @@
       "n": 19,
       "slug": "heart-failure-and-dysrhythmias",
       "title": "第 19 章 · 心力衰竭与心律失常",
-      "hanzi": 7322,
+      "hanzi": 7677,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/19-heart-failure-and-dysrhythmias/code/main.js",
@@ -99441,7 +99441,7 @@
       "n": 20,
       "slug": "shock",
       "title": "第 20 章 · 休克是灌注问题，血压还撑得住并不等于组织没有缺血",
-      "hanzi": 7093,
+      "hanzi": 7579,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/20-shock/code/main.js",
@@ -99588,7 +99588,7 @@
       "n": 23,
       "slug": "restrictive-pulmonary-disorders",
       "title": "第 23 章 · 限制性肺疾病：装不下的六个位置",
-      "hanzi": 7053,
+      "hanzi": 7527,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/23-restrictive-pulmonary-disorders/code/main.js",
@@ -99601,7 +99601,7 @@
           "gate": "node --test departments/09-jichu/11-bingli-shengli-xue/chapters/23-restrictive-pulmonary-disorders/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -99686,7 +99686,7 @@
       "n": 25,
       "slug": "acid-base-homeostasis-and-imbalances",
       "title": "第 25 章 · 酸碱平衡与失衡：三道防线与一条方向判据",
-      "hanzi": 6963,
+      "hanzi": 7460,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/25-acid-base-homeostasis-and-imbalances/code/main.js",
@@ -99699,7 +99699,7 @@
           "gate": "node --test departments/09-jichu/11-bingli-shengli-xue/chapters/25-acid-base-homeostasis-and-imbalances/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -99784,7 +99784,7 @@
       "n": 27,
       "slug": "intrarenal-disorders",
       "title": "第 27 章 · 肾内疾病：先定部位，再定性质",
-      "hanzi": 5844,
+      "hanzi": 7221,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/27-intrarenal-disorders/code/main.js",
@@ -99797,7 +99797,7 @@
           "gate": "node --test departments/09-jichu/11-bingli-shengli-xue/chapters/27-intrarenal-disorders/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -99833,7 +99833,7 @@
       "n": 28,
       "slug": "acute-kidney-injury-and-chronic-kidney-disease",
       "title": "第 28 章 · 急性肾损伤与慢性肾脏病：一条主线，两条时间轴",
-      "hanzi": 6259,
+      "hanzi": 7205,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/28-acute-kidney-injury-and-chronic-kidney-disease/code/main.js",
@@ -99882,7 +99882,7 @@
       "n": 29,
       "slug": "disorders-of-the-lower-urinary-tract",
       "title": "第 29 章 · 下尿路疾病：一条分界线，三组症状",
-      "hanzi": 6472,
+      "hanzi": 7147,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/29-disorders-of-the-lower-urinary-tract/code/main.js",
@@ -99931,7 +99931,7 @@
       "n": 30,
       "slug": "male-genital-and-reproductive-function",
       "title": "第 30 章 · 男性生殖功能：一套解剖，三层调控",
-      "hanzi": 7067,
+      "hanzi": 7355,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/30-male-genital-and-reproductive-function/code/main.js",
@@ -99980,7 +99980,7 @@
       "n": 31,
       "slug": "alterations-in-male-genital-and-reproductive-function",
       "title": "第 31 章 · 男性生殖功能异常：先把表现放回六个类别",
-      "hanzi": 6288,
+      "hanzi": 7438,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/31-alterations-in-male-genital-and-reproductive-function/code/main.js",
@@ -100029,7 +100029,7 @@
       "n": 32,
       "slug": "female-genital-and-reproductive-function",
       "title": "第 32 章 · 女性生殖功能：一条周期性轴与它的读出器",
-      "hanzi": 6318,
+      "hanzi": 7376,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/32-female-genital-and-reproductive-function/code/main.js",
@@ -100078,7 +100078,7 @@
       "n": 33,
       "slug": "alterations-in-female-genital-and-reproductive-function",
       "title": "第 33 章 · 女性生殖功能异常：五层排查、三源激素与一条因果环",
-      "hanzi": 7080,
+      "hanzi": 7467,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/33-alterations-in-female-genital-and-reproductive-function/code/main.js",
@@ -100127,7 +100127,7 @@
       "n": 34,
       "slug": "sexually-transmitted-infections",
       "title": "第 34 章 · 性传播感染：四层屏障、一条上行链与六类防控",
-      "hanzi": 6627,
+      "hanzi": 7394,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/34-sexually-transmitted-infections/code/main.js",
@@ -100176,7 +100176,7 @@
       "n": 35,
       "slug": "gastrointestinal-function",
       "title": "第 35 章 · 胃肠功能：四类功能、一条调控链与从症状反推环节",
-      "hanzi": 6380,
+      "hanzi": 7653,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/35-gastrointestinal-function/code/main.js",
@@ -100225,7 +100225,7 @@
       "n": 36,
       "slug": "gastrointestinal-disorders",
       "title": "第 36 章 · 胃肠疾病：三类机制、一个深度对应与四种分型",
-      "hanzi": 7308,
+      "hanzi": 7669,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/36-gastrointestinal-disorders/code/main.js",
@@ -100274,7 +100274,7 @@
       "n": 37,
       "slug": "alterations-in-function-of-the-gallbladder-and-exocrine-pancreas",
       "title": "第 37 章 · 胆囊与外分泌胰腺功能异常：一个三环节通则、三道保险与一处定位",
-      "hanzi": 6189,
+      "hanzi": 7649,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/37-alterations-in-function-of-the-gallbladder-and-exocrine-pancreas/code/main.js",
@@ -100323,7 +100323,7 @@
       "n": 38,
       "slug": "liver-diseases",
       "title": "第 38 章 · 肝脏疾病：四条主线、两条后果线与一个可逆窗口",
-      "hanzi": 6840,
+      "hanzi": 7626,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/38-liver-diseases/code/main.js",
@@ -100421,7 +100421,7 @@
       "n": 40,
       "slug": "disorders-of-endocrine-function",
       "title": "第 40 章 · 内分泌功能紊乱：四种型态、一张定位表与五种急症",
-      "hanzi": 7149,
+      "hanzi": 7535,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/40-disorders-of-endocrine-function/code/main.js",
@@ -100568,7 +100568,7 @@
       "n": 43,
       "slug": "structure-and-function-of-the-nervous-system",
       "title": "第 43 章 · 神经系统结构与功能：一张由缺损反推部位的定位图",
-      "hanzi": 6610,
+      "hanzi": 7397,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/43-structure-and-function-of-the-nervous-system/code/main.js",
@@ -100617,7 +100617,7 @@
       "n": 44,
       "slug": "acute-disorders-of-brain-function",
       "title": "第 44 章 · 脑功能急性疾病：一条链，四个干预点",
-      "hanzi": 6704,
+      "hanzi": 7400,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/44-acute-disorders-of-brain-function/code/main.js",
@@ -100666,7 +100666,7 @@
       "n": 45,
       "slug": "chronic-disorders-of-neurologic-function",
       "title": "第 45 章 · 慢性神经功能障碍：部位与储备，而不是时间与压力",
-      "hanzi": 6599,
+      "hanzi": 7409,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/45-chronic-disorders-of-neurologic-function/code/main.js",
@@ -100715,7 +100715,7 @@
       "n": 46,
       "slug": "alterations-in-special-sensory-function",
       "title": "第 46 章 · 特殊感觉功能异常：缺损的形状就是定位器",
-      "hanzi": 7011,
+      "hanzi": 7402,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/46-alterations-in-special-sensory-function/code/main.js",
@@ -100764,7 +100764,7 @@
       "n": 47,
       "slug": "pain",
       "title": "第 47 章 · 疼痛：四环节、两级敏化与一条从症状到疾病的转弯",
-      "hanzi": 6962,
+      "hanzi": 7473,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/11-bingli-shengli-xue/chapters/47-pain/code/main.js",
@@ -103508,7 +103508,7 @@
       "n": 1,
       "slug": "mianyi-xulun",
       "title": "第 1 章 · 免疫的本质是分清自己与非己的能力",
-      "hanzi": 4177,
+      "hanzi": 6927,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/01-mianyi-xulun/code/main.js",
@@ -103557,7 +103557,7 @@
       "n": 2,
       "slug": "kangyuan",
       "title": "第 2 章 · 抗原的分量不在分子大小，而在能否被识别的表位",
-      "hanzi": 4120,
+      "hanzi": 6709,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/02-kangyuan/code/main.js",
@@ -103570,7 +103570,7 @@
           "gate": "node --test departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/02-kangyuan/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 15,
+          "sharedTerms": 16,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -103606,7 +103606,7 @@
       "n": 3,
       "slug": "mianyi-fenzi",
       "title": "第 3 章 · 抗体、补体与细胞因子各司其职，缺一环则识别化为空谈",
-      "hanzi": 4160,
+      "hanzi": 6831,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/03-mianyi-fenzi/code/main.js",
@@ -103619,7 +103619,7 @@
           "gate": "node --test departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/03-mianyi-fenzi/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 15,
+          "sharedTerms": 16,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -103655,7 +103655,7 @@
       "n": 4,
       "slug": "mianyi-xibao",
       "title": "第 4 章 · 免疫细胞的分工，决定了应答在哪一层被改写",
-      "hanzi": 4176,
+      "hanzi": 6801,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/04-mianyi-xibao/code/main.js",
@@ -103704,7 +103704,7 @@
       "n": 5,
       "slug": "mianyi-yingda",
       "title": "第 5 章 · 免疫应答是按时间表编排的四段接力",
-      "hanzi": 4095,
+      "hanzi": 6692,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/05-mianyi-yingda/code/main.js",
@@ -103753,7 +103753,7 @@
       "n": 6,
       "slug": "chaomin-fanying",
       "title": "第 6 章 · 同一套应答机制，指向错处即为损伤",
-      "hanzi": 3986,
+      "hanzi": 6787,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/06-chaomin-fanying/code/main.js",
@@ -103802,7 +103802,7 @@
       "n": 7,
       "slug": "mianyi-yingyong",
       "title": "第 7 章 · 免疫学的用处，全在把不可见的识别变成可读的信号",
-      "hanzi": 4175,
+      "hanzi": 6924,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/07-mianyi-yingyong/code/main.js",
@@ -103851,7 +103851,7 @@
       "n": 8,
       "slug": "bingyuan-xulun",
       "title": "第 8 章 · 病原生物学的核心，是共生关系被打破的那一刻",
-      "hanzi": 4071,
+      "hanzi": 6801,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/08-bingyuan-xulun/code/main.js",
@@ -103900,7 +103900,7 @@
       "n": 9,
       "slug": "xijun-zonglun",
       "title": "第 9 章 · 细菌的致病力写在结构上，也写在生长条件里",
-      "hanzi": 4175,
+      "hanzi": 6993,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/09-xijun-zonglun/code/main.js",
@@ -103949,7 +103949,7 @@
       "n": 10,
       "slug": "changjian-xijun",
       "title": "第 10 章 · 常见病原菌的辨识，靠毒力因子与染色反应两条线索",
-      "hanzi": 3936,
+      "hanzi": 6840,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/10-changjian-xijun/code/main.js",
@@ -103998,7 +103998,7 @@
       "n": 11,
       "slug": "bingdu-zonglun",
       "title": "第 11 章 · 病毒没有独立代谢，故其致病全凭借宿主之手",
-      "hanzi": 3609,
+      "hanzi": 6781,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/11-bingdu-zonglun/code/main.js",
@@ -104047,7 +104047,7 @@
       "n": 12,
       "slug": "changjian-bingdu",
       "title": "第 12 章 · 常见病毒的差别，在于侵犯哪一类细胞与留下何种免疫印记",
-      "hanzi": 3599,
+      "hanzi": 6789,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/12-changjian-bingdu/code/main.js",
@@ -104096,7 +104096,7 @@
       "n": 13,
       "slug": "zhenjunxue",
       "title": "第 13 章 · 真菌致病多不靠毒素，而靠机会与慢性迁延",
-      "hanzi": 3250,
+      "hanzi": 6723,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/13-zhenjunxue/code/main.js",
@@ -104145,7 +104145,7 @@
       "n": 14,
       "slug": "jishengchong-gaishu",
       "title": "第 14 章 · 寄生虫病的要害，是生活史里那一段离开人体的路程",
-      "hanzi": 3386,
+      "hanzi": 6730,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/14-jishengchong-gaishu/code/main.js",
@@ -104194,7 +104194,7 @@
       "n": 15,
       "slug": "changjian-jishengchong",
       "title": "第 15 章 · 常见寄生虫的辨识，落在虫卵形态与宿主转换上",
-      "hanzi": 3696,
+      "hanzi": 6843,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/13-mianyi-bingyuan-shengwu/chapters/15-changjian-jishengchong/code/main.js",
@@ -104243,7 +104243,7 @@
       "n": 1,
       "slug": "gaishu-jibing-gainian",
       "title": "第 1 章 · 疾病不是一张名录，而是一组可以追问的关系",
-      "hanzi": 3289,
+      "hanzi": 7478,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/01-gaishu-jibing-gainian/code/main.js",
@@ -104292,7 +104292,7 @@
       "n": 2,
       "slug": "sunshang-yu-shiying",
       "title": "第 2 章 · 损伤与适应是同一件事的两头，判据在「还能不能回去」",
-      "hanzi": 2847,
+      "hanzi": 6693,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/02-sunshang-yu-shiying/code/main.js",
@@ -104341,7 +104341,7 @@
       "n": 3,
       "slug": "yanzheng-yu-xiufu",
       "title": "第 3 章 · 炎症不是一种病，是三样变化的配比",
-      "hanzi": 2778,
+      "hanzi": 6725,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/03-yanzheng-yu-xiufu/code/main.js",
@@ -104390,7 +104390,7 @@
       "n": 4,
       "slug": "xunhuan-zhangai",
       "title": "第 4 章 · 循环障碍不是六种病，是血在管里走错了地方",
-      "hanzi": 2886,
+      "hanzi": 6724,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/04-xunhuan-zhangai/code/main.js",
@@ -104439,7 +104439,7 @@
       "n": 5,
       "slug": "shuidianjie-suojian-wenluan",
       "title": "第 5 章 · 水、电解质与酸碱是三笔账，混着算就全错",
-      "hanzi": 2996,
+      "hanzi": 6679,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/05-shuidianjie-suojian-wenluan/code/main.js",
@@ -104488,7 +104488,7 @@
       "n": 6,
       "slug": "queyang-yu-fare",
       "title": "第 6 章 · 缺氧看断在哪一环，发热看调定点挪到哪",
-      "hanzi": 2777,
+      "hanzi": 7369,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/06-queyang-yu-fare/code/main.js",
@@ -104537,7 +104537,7 @@
       "n": 7,
       "slug": "xiuke-yu-yingji",
       "title": "第 7 章 · 休克的分期不取决于血压读数，而取决于代偿还剩多少余地",
-      "hanzi": 3440,
+      "hanzi": 6794,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/07-xiuke-yu-yingji/code/main.js",
@@ -104586,7 +104586,7 @@
       "n": 8,
       "slug": "zhongliu",
       "title": "第 8 章 · 良性与恶性的分界写在界面上，不写在体积上",
-      "hanzi": 3214,
+      "hanzi": 6780,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/08-zhongliu/code/main.js",
@@ -104635,7 +104635,7 @@
       "n": 9,
       "slug": "xinxueguan-jibing",
       "title": "第 9 章 · 血管壁的改变以十年计，血压只是它最后被看见的那一面",
-      "hanzi": 3281,
+      "hanzi": 6755,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/09-xinxueguan-jibing/code/main.js",
@@ -104684,7 +104684,7 @@
       "n": 10,
       "slug": "huxi-xitong-jibing",
       "title": "第 10 章 · 气流受限不是某种病的别名，而是结构与功能之间那道必须分开写的界",
-      "hanzi": 3245,
+      "hanzi": 6792,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/10-huxi-xitong-jibing/code/main.js",
@@ -104733,7 +104733,7 @@
       "n": 11,
       "slug": "xiaohua-miniao-jibing",
       "title": "第 11 章 · 同一处病变有两本账：结构写一层，功能写一层，对不上才是常态",
-      "hanzi": 3145,
+      "hanzi": 6757,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/11-xiaohua-miniao-jibing/code/main.js",
@@ -104782,7 +104782,7 @@
       "n": 12,
       "slug": "mianyi-bingyuan-jibing",
       "title": "第 12 章 · 免疫应答的四个环节，比任何一型超敏反应的名字都更该记住",
-      "hanzi": 3517,
+      "hanzi": 6770,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/12-mianyi-bingyuan-jibing/code/main.js",
@@ -104831,7 +104831,7 @@
       "n": 13,
       "slug": "yaowu-zuoyong-jichu",
       "title": "第 13 章 · 药物作用不是一份用药清单，而是一条可追问的体内过程链",
-      "hanzi": 3269,
+      "hanzi": 6745,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/13-yaowu-zuoyong-jichu/code/main.js",
@@ -104880,7 +104880,7 @@
       "n": 14,
       "slug": "kangganran-kangyan",
       "title": "第 14 章 · 抗感染与抗炎的分界，不在药名，而在「针对什么、凭什么用、何时停」",
-      "hanzi": 2865,
+      "hanzi": 6689,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/14-kangganran-kangyan/code/main.js",
@@ -104929,7 +104929,7 @@
       "n": 15,
       "slug": "zhongliu-manxingbing-zhiliao",
       "title": "第 15 章 · 肿瘤与慢性病的治疗叙述，先从「不说有效」开始",
-      "hanzi": 2842,
+      "hanzi": 6714,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/15-zhongliu-manxingbing-zhiliao/code/main.js",
@@ -104978,7 +104978,7 @@
       "n": 16,
       "slug": "jibing-fangzhi-kangfu",
       "title": "第 16 章 · 预防的成败不在口号，而在「谁、在什么时点、做什么」",
-      "hanzi": 2879,
+      "hanzi": 6670,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/16-jibing-fangzhi-kangfu/code/main.js",
@@ -104991,7 +104991,7 @@
           "gate": "node --test departments/09-jichu/14-jibing-xue-jichu/chapters/16-jibing-fangzhi-kangfu/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 3,
+          "sharedTerms": 4,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -105027,7 +105027,7 @@
       "n": 17,
       "slug": "lunli-yu-goutong",
       "title": "第 17 章 · 伦理不是附录条款，而是记录能不能摊开给当事人看的那条底线",
-      "hanzi": 2816,
+      "hanzi": 6661,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/17-lunli-yu-goutong/code/main.js",
@@ -105076,7 +105076,7 @@
       "n": 18,
       "slug": "pingtai-lianjie",
       "title": "第 18 章 · 平台能不能用，取决于每条单元有没有「依据」和「边界」两列",
-      "hanzi": 2848,
+      "hanzi": 6655,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/code/main.js",
@@ -105089,7 +105089,7 @@
           "gate": "node --test departments/09-jichu/14-jibing-xue-jichu/chapters/18-pingtai-lianjie/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 3,
+          "sharedTerms": 4,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -105125,7 +105125,7 @@
       "n": 1,
       "slug": "xulun",
       "title": "第 1 章 · 流行病学先问人群里有多少人发病，再问某个病人为什么病",
-      "hanzi": 3826,
+      "hanzi": 6794,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/01-xulun/code/main.js",
@@ -105139,7 +105139,7 @@
         },
         "testText": {
           "sharedTerms": 1,
-          "sharedNumbers": 1,
+          "sharedNumbers": 2,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -105174,7 +105174,7 @@
       "n": 2,
       "slug": "jibing-fenbu-miaoshu",
       "title": "第 2 章 · 一个率说不清分母，后面的分析就全是猜",
-      "hanzi": 3427,
+      "hanzi": 6917,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/02-jibing-fenbu-miaoshu/code/main.js",
@@ -105223,7 +105223,7 @@
       "n": 3,
       "slug": "xiankuang-shaijian",
       "title": "第 3 章 · 筛检阳性只说明该进一步查，不说明已经患病",
-      "hanzi": 3967,
+      "hanzi": 7021,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/03-xiankuang-shaijian/code/main.js",
@@ -105272,7 +105272,7 @@
       "n": 4,
       "slug": "bingli-duizhao",
       "title": "第 4 章 · 病例对照研究从结局倒着走，给出的只是比值不是风险",
-      "hanzi": 4396,
+      "hanzi": 6868,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/04-bingli-duizhao/code/main.js",
@@ -105321,7 +105321,7 @@
       "n": 5,
       "slug": "duilie",
       "title": "第 5 章 · 队列研究先量暴露再等结局，等出来的是发生率",
-      "hanzi": 3885,
+      "hanzi": 6883,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/05-duilie/code/main.js",
@@ -105370,7 +105370,7 @@
       "n": 6,
       "slug": "shiyan-liuxingbingxue",
       "title": "第 6 章 · 干预有没有效，取决于谁被分到了哪一组",
-      "hanzi": 4094,
+      "hanzi": 6864,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/06-shiyan-liuxingbingxue/code/main.js",
@@ -105419,7 +105419,7 @@
       "n": 7,
       "slug": "bingyin-yinguo",
       "title": "第 7 章 · 因果要过五道关，关联只是第一道门",
-      "hanzi": 4089,
+      "hanzi": 6866,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/07-bingyin-yinguo/code/main.js",
@@ -105468,7 +105468,7 @@
       "n": 8,
       "slug": "chuanranbing",
       "title": "第 8 章 · 传染病防控算的不是一个人，是一条链的再生数",
-      "hanzi": 3770,
+      "hanzi": 6868,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/08-chuanranbing/code/main.js",
@@ -105517,7 +105517,7 @@
       "n": 9,
       "slug": "manxingbing-shanghai",
       "title": "第 9 章 · 慢病防的是几十年的暴露，伤害防的是那一秒的能量",
-      "hanzi": 4096,
+      "hanzi": 6862,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/09-manxingbing-shanghai/code/main.js",
@@ -105566,7 +105566,7 @@
       "n": 10,
       "slug": "yanjiu-sheji",
       "title": "第 10 章 · 设计不是方法的名字，而是研究能回答什么问题的预算表",
-      "hanzi": 4402,
+      "hanzi": 6789,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/10-yanjiu-sheji/code/main.js",
@@ -105615,7 +105615,7 @@
       "n": 11,
       "slug": "shuju-zhengli-fenxi",
       "title": "第 11 章 · 口径没定死的数字，越算越像真的",
-      "hanzi": 4088,
+      "hanzi": 6840,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/11-shuju-zhengli-fenxi/code/main.js",
@@ -105664,7 +105664,7 @@
       "n": 12,
       "slug": "pianyi-hunza",
       "title": "第 12 章 · 混杂不会因为样本变大而缩小",
-      "hanzi": 4146,
+      "hanzi": 6804,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/12-pianyi-hunza/code/main.js",
@@ -105713,7 +105713,7 @@
       "n": 13,
       "slug": "xianchang-diaocha-zhikong",
       "title": "第 13 章 · 现场质控不是多跑一趟，而是把可追溯性提前到对象还在场的当天",
-      "hanzi": 3693,
+      "hanzi": 6887,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/13-xianchang-diaocha-zhikong/code/main.js",
@@ -105762,7 +105762,7 @@
       "n": 14,
       "slug": "jibing-jiance-gongwei",
       "title": "第 14 章 · 监测不是\"报表越多越好\"，而是同一口径下的连续追问",
-      "hanzi": 3577,
+      "hanzi": 6854,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/14-jibing-jiance-gongwei/code/main.js",
@@ -105811,7 +105811,7 @@
       "n": 15,
       "slug": "fenzi-yichuan",
       "title": "第 15 章 · 分子与遗传流行病学能给出的，是人群里的线索，不是个体的结论",
-      "hanzi": 3646,
+      "hanzi": 6959,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/15-fenzi-yichuan/code/main.js",
@@ -105860,7 +105860,7 @@
       "n": 16,
       "slug": "xunzheng-yixue",
       "title": "第 16 章 · 证据分级管的是\"能回答哪类问题\"，不是\"哪个结论更权威\"",
-      "hanzi": 3402,
+      "hanzi": 6919,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/16-xunzheng-yixue/code/main.js",
@@ -105909,7 +105909,7 @@
       "n": 17,
       "slug": "zhongyi-yao-yanjiu",
       "title": "第 17 章 · 中医药研究的方法学难点，只能靠设计解决，不能靠放宽标准解决",
-      "hanzi": 3334,
+      "hanzi": 6811,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/17-zhongyi-yao-yanjiu/code/main.js",
@@ -105958,7 +105958,7 @@
       "n": 18,
       "slug": "pingtai-lianjie",
       "title": "第 18 章 · 视频课不是\"把正文念一遍\"，是让每一段旁白都能指回一个判据",
-      "hanzi": 2701,
+      "hanzi": 6833,
       "deliver": {
         "code": {
           "path": "departments/09-jichu/15-liuxingbing-xue/chapters/18-pingtai-lianjie/code/main.js",

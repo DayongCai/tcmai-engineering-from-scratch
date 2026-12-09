@@ -34,15 +34,15 @@ const grams = (t, n) => {
 
 test('正文规模：汉字 4155 / 段 20 / 节 7', () => {
   const a = m.analyze();
-  assert.strictEqual(a.total, 4155);
-  assert.strictEqual(hanzi(readDoc()), 4155, '汉字口径必须与正文一致');
-  assert.strictEqual(a.paragraphs, 20);
+  assert.strictEqual(a.total, 7041);
+  assert.strictEqual(hanzi(readDoc()), 7041, '汉字口径必须与正文一致');
+  assert.strictEqual(a.paragraphs, 41);
   assert.strictEqual(a.sections.length, 7);
 });
 
 test('节规模求和：3732 汉字，与全文差 423', () => {
   const a = m.analyze();
-  assert.strictEqual(a.secSum, 3732);
+  assert.strictEqual(a.secSum, 6618);
   assert.strictEqual(a.total - a.secSum, 423);
   for (const s of a.secs) assert.ok(s.hanzi > 0, '节为空: ' + s.head);
 });

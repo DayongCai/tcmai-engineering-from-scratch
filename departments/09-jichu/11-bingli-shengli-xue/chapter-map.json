@@ -27,7 +27,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7349,
+      "chars": 7720,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 2 章为第一文本，对应 2.1 至 2.12 共 12 节、91 段、3390 汉字。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号等于本课程章号，节号即讲义节号，不合并、不改写。本章出现的规模数字、四型齐备与节号覆盖全由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -39,7 +39,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 5914,
+      "chars": 7536,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 3 章为第一文本，对应 3.1 至 3.11 共 11 节、59 段、2915 汉字。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号等于本课程章号，节号即讲义节号，不合并、不改写。本章出现的规模数字与词频全由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -51,7 +51,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6345,
+      "chars": 7499,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 4 章为第一文本，对应 4.1 至 4.11 共 11 节、65 段、2831 汉字。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号等于本课程章号，节号即讲义节号。规模、段数与数值命中全由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -63,7 +63,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 5540,
+      "chars": 7359,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 5 章为第一文本，对应 5.1 至 5.10 共 10 节、67 段、2696 汉字。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号等于本课程章号，节号即讲义节号。规模、段数与数值命中全由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -75,7 +75,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6756,
+      "chars": 7397,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 6 章为第一文本，对应 6.1 至 6.11 共 11 节、94 段、3275 汉字。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号等于本课程章号，节号即讲义节号。规模、段数与数值命中全由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -87,7 +87,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6473,
+      "chars": 7481,
       "citation": "补充·hermes-病理生理学讲义·第7章（11 节，5037 非空白字符）。本章是课程第 7 章，讲义章号与课程章号 1:1，节号取讲义原号，不重排、不并节。引文格式统一为`补充·hermes-病理生理学讲义·第7章·7.M`，节号取讲义原号。本章出现的每个数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -99,7 +99,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6705,
+      "chars": 7529,
       "citation": "补充·hermes-病理生理学讲义·第8章（10 节，4929 非空白字符）。讲义章号与课程章号 1:1，节号取讲义原号，不重排、不并节；引文格式统一为`补充·hermes-病理生理学讲义·第8章·8.M`。本章出现的每个数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -111,7 +111,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6937,
+      "chars": 7494,
       "citation": "补充·hermes-病理生理学讲义·第9章（11 节，5955 非空白字符）。讲义章号与课程章号 1:1，节号取讲义原号；引文格式统一为`补充·hermes-病理生理学讲义·第9章·9.M`。本章出现的每个数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -123,7 +123,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7208,
+      "chars": 7582,
       "citation": "补充·hermes-病理生理学讲义·第10章（10 节，4928 非空白字符）。讲义章号与课程章号 1:1，节号取讲义原号；引文格式统一为`补充·hermes-病理生理学讲义·第10章·10.M`。本章出现的每个数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -135,7 +135,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6521,
+      "chars": 7475,
       "citation": "补充·hermes-病理生理学讲义·第11章（10 节）。本章全部引文取该章正文，节号与讲义一致，不增节、不并节、不改号。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -147,7 +147,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6859,
+      "chars": 7305,
       "citation": "补充·hermes-病理生理学讲义·第12章（10 节）。本章全部引文取该章正文，节号与讲义一致。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -159,7 +159,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7162,
+      "chars": 7523,
       "citation": "补充·hermes-病理生理学讲义·第13章（12 节）。本章全部引文取该章正文，节号与讲义一致。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -171,7 +171,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7188,
+      "chars": 7697,
       "citation": "补充·hermes-病理生理学讲义·第14章（11 节）。本章全部引文取该章正文，节号与讲义一致。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -183,7 +183,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6588,
+      "chars": 7439,
       "citation": "本章对应《hermes-病理生理学讲义》第 15 章（10 节、3006 汉字、4029 非空白字）。讲义章号与课程章号一致，节号逐节对应，不增节、不并节。本章引文格式统一为`补充·hermes-病理生理学讲义·第15章·N.M`。讲义是本仓库原创的教学正文，一章一节都有实体；本章不引代用底本，凡写成教材加课程名的引文格式都是把出处编出来。文中出现的每个统计数字都由 `code/main.js` 读讲义现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -195,7 +195,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6424,
+      "chars": 7492,
       "citation": "本章对应《hermes-病理生理学讲义》第 16 章（9 节、3139 汉字、4066 非空白字）。讲义章号与课程章号一致，节号逐节对应。本章引文格式统一为`补充·hermes-病理生理学讲义·第16章·N.M`。讲义是本仓库原创的教学正文；本章不引代用底本，也不把任何外文教材的说法折算进来。文中所有统计数字由 `code/main.js` 读讲义现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -207,7 +207,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7333,
+      "chars": 7701,
       "citation": "本章对应《hermes-病理生理学讲义》第 17 章（12 节、4007 汉字、4776 非空白字）。讲义章号与课程章号一致，节号逐节对应。本章引文格式统一为`补充·hermes-病理生理学讲义·第17章·N.M`。讲义是本仓库原创的教学正文；本章不引代用底本。文中所有统计数字由 `code/main.js` 读讲义现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -219,7 +219,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6539,
+      "chars": 7360,
       "citation": "本章对应《hermes-病理生理学讲义》第 18 章（12 节、3094 汉字、3680 非空白字）。讲义章号与课程章号一致，节号逐节对应。本章引文格式统一为`补充·hermes-病理生理学讲义·第18章·N.M`。讲义是本仓库原创的教学正文；本章不引代用底本。文中所有统计数字由 `code/main.js` 读讲义现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -231,7 +231,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7322,
+      "chars": 7677,
       "citation": "本章第一文本为《hermes-病理生理学讲义》第 19 章，隶属 U05「心脏功能」单元，共 12 节。讲义章号即课程章号，节号逐节对应，不增节、不并节。引文格式统一为 `补充·hermes-病理生理学讲义·第19章·N.M`；本章不引代用底本，也不把讲义标成「教材」。文中出现的规模数字由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -243,7 +243,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7093,
+      "chars": 7579,
       "citation": "本章第一文本为《hermes-病理生理学讲义》第 20 章，隶属 U05「心脏功能」单元，共 12 节。讲义章号即课程章号，节号逐节对应。引文格式统一为 `补充·hermes-病理生理学讲义·第20章·N.M`；本章不引代用底本，也不把讲义标成「教材」。文中出现的规模数字由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -279,7 +279,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7053,
+      "chars": 7527,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 23 章为第一文本（10 节，4693 非空白字，40 段）。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号即课程章号，节号取讲义原节号。本章**不引代用底本**：这一章在代用底本里没有对应正文，若为凑齐两层引文而转写，读者会分不清哪句有原文支撑。所有统计由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -303,7 +303,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6963,
+      "chars": 7460,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 25 章为第一文本（13 节，5974 非空白字，118 段）。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号即课程章号，节号取讲义原节号。本章**不引代用底本**：代用底本在这一章没有对应正文。所有统计由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -327,7 +327,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 5844,
+      "chars": 7221,
       "citation": "本章对应《hermes-病理生理学讲义》第 27 章（10 节）。课程章号与讲义章号相同，节号取讲义原节号，引文格式统一为`补充·hermes-病理生理学讲义·第27章·27.M`。本章出现的每个数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -339,7 +339,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6259,
+      "chars": 7205,
       "citation": "本章对应《hermes-病理生理学讲义》第 28 章（11 节）。课程章号与讲义章号相同，节号取讲义原节号，引文格式统一为`补充·hermes-病理生理学讲义·第28章·28.M`。本章出现的每个数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -351,7 +351,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6472,
+      "chars": 7147,
       "citation": "本章对应《hermes-病理生理学讲义》第 29 章（11 节）。课程章号与讲义章号相同，节号取讲义原节号，引文格式统一为`补充·hermes-病理生理学讲义·第29章·29.M`。本章出现的每个数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -363,7 +363,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7067,
+      "chars": 7355,
       "citation": "本章对应《hermes-病理生理学讲义》第 30 章（10 节）。课程章号与讲义章号相同，节号取讲义原节号，引文格式统一为`补充·hermes-病理生理学讲义·第30章·30.M`。本章出现的每个数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -375,7 +375,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6288,
+      "chars": 7438,
       "citation": "补充·hermes-病理生理学讲义·第31章（31.1–31.10，10 节，5239 非空白字符，属讲义 U09 单元）。章号取课程章号，与讲义章号一致；节号逐节对应，不并节、不增节。本页数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读；加引号者为讲义原话，逐字照录并标节号，未加引号者为本页的转述，两者不混写。代用底本《疾病学基础》在本章覆盖极薄，故本页不引底本，也不做两层折算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -387,7 +387,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6318,
+      "chars": 7376,
       "citation": "补充·hermes-病理生理学讲义·第32章（32.1–32.11，11 节，5771 非空白字符，属讲义 U09 单元）。章号取课程章号，与讲义章号一致；加引号者为讲义原话，逐字照录并标节号，未加引号者为本页的转述。本页数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -399,7 +399,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7080,
+      "chars": 7467,
       "citation": "补充·hermes-病理生理学讲义·第33章（33.1–33.11，11 节，5631 非空白字符，属讲义 U09 单元）。章号取课程章号；加引号者为讲义原话，逐字照录并标节号，未加引号者为本页的转述。本页数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -411,7 +411,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6627,
+      "chars": 7394,
       "citation": "补充·hermes-病理生理学讲义·第34章（34.1–34.11，11 节，5375 非空白字符，属讲义 U09 单元）。章号取课程章号；加引号者为讲义原话，逐字照录并标节号，未加引号者为本页的转述。本页数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -423,7 +423,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6380,
+      "chars": 7653,
       "citation": "补充·hermes-病理生理学讲义·第35章（35.1–35.10，10 节，4208 非空白字符，属讲义 U10 单元）。章号取课程章号；加引号者为讲义原话，逐字照录并标节号，未加引号者为本页的转述。本页数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -435,7 +435,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7308,
+      "chars": 7669,
       "citation": "补充·hermes-病理生理学讲义·第36章（36.1–36.12，12 节，3797 非空白字符，属讲义 U10 单元）。章号取课程章号；加引号者为讲义原话，逐字照录并标节号，未加引号者为本页的转述。本页数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -447,7 +447,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6189,
+      "chars": 7649,
       "citation": "补充·hermes-病理生理学讲义·第37章（37.1–37.11，11 节，3239 非空白字符，属讲义 U10 单元）。章号取课程章号；加引号者为讲义原话，逐字照录并标节号，未加引号者为本页的转述。本页数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -459,7 +459,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6840,
+      "chars": 7626,
       "citation": "补充·hermes-病理生理学讲义·第38章（38.1–38.12，12 节，3568 非空白字符，属讲义 U10 单元）。章号取课程章号；加引号者为讲义原话，逐字照录并标节号，未加引号者为本页的转述。本页数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -483,7 +483,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7149,
+      "chars": 7535,
       "citation": "补充·hermes-病理生理学讲义·第40章（40.1–40.11，11 节，4862 非空白字符，属讲义 U11 单元）。章号取课程章号，节号逐条真实存在；加引号者为讲义原话，逐字照录并标节号，未加引号者为本页的转述。本页数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -519,7 +519,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6610,
+      "chars": 7397,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 43 章为第一文本，对应 43.1 至 43.10 共 10 节、53 段、3075 汉字、4045 非空白字符。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号等于本课程章号，节号即讲义节号，不合并、不改写。本章出现的规模数字与词频全由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -531,7 +531,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6704,
+      "chars": 7400,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 44 章为第一文本，对应 44.1 至 44.12 共 12 节、56 段、3184 汉字、4058 非空白字符。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号等于本课程章号，节号即讲义节号，不合并、不改写。本章出现的规模数字与词频全由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -543,7 +543,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6599,
+      "chars": 7409,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 45 章为第一文本，对应 45.1 至 45.11 共 11 节、47 段、3004 汉字、3921 非空白字符。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号等于本课程章号，节号即讲义节号，不合并、不改写。本章出现的规模数字与词频全由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -555,7 +555,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7011,
+      "chars": 7402,
       "citation": "本章以本仓库原创《hermes-病理生理学讲义》第 46 章为第一文本，对应 46.1 至 46.10 共 10 节、60 段、3027 汉字、3834 非空白字符。引文格式统一为`补充·hermes-病理生理学讲义·第N章·N.M`，章号等于本课程章号，节号即讲义节号，不合并、不改写。本章出现的规模数字与词频全由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算，不手打、不估读。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -567,7 +567,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6962,
+      "chars": 7473,
       "citation": "补充·hermes-病理生理学讲义·第47章（47.1–47.11，11 节，4082 非空白字符，属讲义 U12 单元）。章号取课程章号；加引号者为讲义原话，逐字照录并标节号，未加引号者为本页的转述。本页数字都由 `code/main.js` 读 `standards/binglishengli/supplements/jiangyi.json` 现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
