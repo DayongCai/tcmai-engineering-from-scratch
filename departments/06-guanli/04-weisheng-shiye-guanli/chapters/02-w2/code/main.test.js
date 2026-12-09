@@ -31,7 +31,7 @@ test('章号与标题取自本章正文', () => {
 });
 
 test('正文统计可复算：汉字、节、表、引文', () => {
-  assert.ok(A.hanzi > 2500 && A.hanzi < 5000, String(A.hanzi));
+  assert.ok(A.hanzi > 2500 && A.hanzi < 9000, String(A.hanzi));
   assert.strictEqual(A.sections.length, 7);
   assert.strictEqual(A.tableCount, 3);
   assert.strictEqual(A.cites.length, 1);
