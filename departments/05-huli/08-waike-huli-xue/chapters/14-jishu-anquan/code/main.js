@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
- * 外科护理学 · 第 3 章 记录的用处不在证明做过，而在让别人能重做一遍
+ * 外科护理学 · 第 14 章 技术的对错不在动作漂亮，在边界守没守住
  *
  *   node code/main.js
  *
- * 正文：chapters/03-pinggu-jishu/docs/zh.md
- * 习题：chapters/03-pinggu-jishu/quiz.json
+ * 正文：chapters/14-jishu-anquan/docs/zh.md
+ * 习题：chapters/14-jishu-anquan/quiz.json
  * 依赖：仅 Node.js 标准库
  *
  * 这一章只做一件事：把正文当数据读一遍，数字全部现算。

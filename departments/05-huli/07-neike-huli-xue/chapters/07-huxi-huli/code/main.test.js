@@ -20,15 +20,15 @@ test('正文可解析：标题、题记、问题、双根因都在', () => {
 });
 
 test('小节数与汉字数钉在实测值上', () => {
-  assert.strictEqual(r.sections.length, 7, '小节数变成 ' + r.sections.length);
-  assert.strictEqual(r.docHanzi, 3118, '正文汉字变成 ' + r.docHanzi);
+  assert.strictEqual(r.sections.length, 9, '小节数变成 ' + r.sections.length);
+  assert.strictEqual(r.docHanzi, 6904, '正文汉字变成 ' + r.docHanzi);
   for (const s of r.sections) assert.ok(s.hanzi > 80, '小节「' + s.heading + '」只有 ' + s.hanzi + ' 字，太薄');
 });
 
 test('加粗标目与表格钉在实测值上', () => {
   assert.strictEqual(r.leads, 1, '加粗标目变成 ' + r.leads + ' 条');
-  assert.strictEqual(r.tables.length, 4, '表格数变成 ' + r.tables.length);
-  assert.strictEqual(r.rows, 17, '表格数据行变成 ' + r.rows);
+  assert.strictEqual(r.tables.length, 6, '表格数变成 ' + r.tables.length);
+  assert.strictEqual(r.rows, 31, '表格数据行变成 ' + r.rows);
   for (const t of r.tables) {
     assert.ok(t.header.length >= 2, '表头列数不足');
     for (const row of t.rows) assert.strictEqual(row.length, t.header.length, '列数不齐：' + row.join('|'));
@@ -42,7 +42,7 @@ test('小节划分完整：各小节汉字之和与正文相当', () => {
 });
 
 test('本章关键词在正文里确有次数（不是随手引的）', () => {
-  const want = {"呼吸":13,"痰":26,"气促":6,"观察":17,"报告":6};
+  const want = {"呼吸":41,"痰":56,"气促":24,"观察":36,"报告":11};
   for (const t of r.terms) {
     assert.strictEqual(t.n, want[t.term], '「' + t.term + '」现算 ' + t.n + ' ≠ ' + want[t.term]);
     assert.ok(t.n >= 2, '「' + t.term + '」只出现 ' + t.n + ' 次，撑不起本章论证');

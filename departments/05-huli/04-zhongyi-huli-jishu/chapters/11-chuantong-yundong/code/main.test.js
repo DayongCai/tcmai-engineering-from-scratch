@@ -31,9 +31,9 @@ test('正文在本章目录下，章号与标题与正文首行一致', () => {
 });
 
 test('规模与正文快照一致', () => {
-  assert.strictEqual(A.hanzi, 2984);
-  assert.strictEqual(A.sections.length, 7);
-  assert.strictEqual(A.tables, 3);
+  assert.strictEqual(A.hanzi, 6923);
+  assert.strictEqual(A.sections.length, 9);
+  assert.strictEqual(A.tables, 5);
 });
 
 test('各组判据都在正文落地', () => {
@@ -83,6 +83,6 @@ test('脚本可运行并声明边界', () => {
   const r = spawnSync(process.execPath, [MAIN], { encoding: 'utf8', timeout: 60000 });
   assert.strictEqual(r.status, 0, r.stderr);
   const out = String(r.stdout || '');
-  assert.ok(out.includes('汉字 ' + 2984 + ' 字'), '输出与快照不一致');
+  assert.ok(out.includes('汉字 ' + 6923 + ' 字'), '输出与快照不一致');
   assert.match(out, /不构成操作指导/);
 });

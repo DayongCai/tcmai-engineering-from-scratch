@@ -22,20 +22,20 @@ test('章号、章名与正文首行一致', () => {
 });
 
 test('正文规模与实测一致（段落、汉字、平均）', () => {
-  assert.strictEqual(r.paras, 20, `段落数 ${r.paras}`);
-  assert.strictEqual(r.docHanzi, 3043, `汉字数 ${r.docHanzi}`);
-  assert.strictEqual(r.avgPara, 152, `平均每段 ${r.avgPara}`);
+  assert.strictEqual(r.paras, 46, `段落数 ${r.paras}`);
+  assert.strictEqual(r.docHanzi, 6895, `汉字数 ${r.docHanzi}`);
+  assert.strictEqual(r.avgPara, 150, `平均每段 ${r.avgPara}`);
   assert.ok(r.paraHanzi.every((x) => x > 0), '有段落不含汉字');
 });
 
 test('六节齐全，节标题不含脚手架名目', () => {
-  assert.strictEqual(r.sections.length, 7, `节数 ${r.sections.length}`);
+  assert.strictEqual(r.sections.length, 9, `节数 ${r.sections.length}`);
   for (const s of r.sections) assert.ok(!/三辨|四位面|单元规模/.test(s), `节标题含脚手架：${s}`);
   assert.ok(r.sections[0].startsWith('一、'), `首节标题是「${r.sections[0]}」`);
 });
 
 test('表格结构逐张钉住（列数、行数、首列）', () => {
-  const want = [];
+  const want = [{"cols":3,"rows":5,"head":"验收问题 / 看什么 / 不合格的样子","first":["动作顺序是否与优化后的流程一致","每个动作留下什么痕迹","痕迹能否被需要的人看到","异常情形怎么走","出问题能否定位到一步"]}];
   assert.strictEqual(r.tables.length, want.length, `表数 ${r.tables.length}`);
   want.forEach((w, i) => {
     assert.strictEqual(r.tables[i].cols, w.cols, `第 ${i + 1} 张表列数`);
@@ -55,7 +55,7 @@ test('每张表都是齐整的：列数与表头一致，没有空单元格', ()
 });
 
 test('判据词频与正文一致', () => {
-  const want = {"字段":20,"主数据":1,"去标识化":4,"口径":8,"断点":1,"权限":6};
+  const want = {"字段":54,"主数据":1,"去标识化":4,"口径":16,"断点":2,"权限":14};
   assert.strictEqual(r.terms.length, Object.keys(want).length);
   for (const t of r.terms) assert.strictEqual(t.n, want[t.term], `${t.term}: 现算 ${t.n} ≠ ${want[t.term]}`);
   assert.ok(r.terms.every((t) => t.n > 0), '有判据词在正文里根本没出现');
