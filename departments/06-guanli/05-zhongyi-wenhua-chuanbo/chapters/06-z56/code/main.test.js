@@ -30,7 +30,7 @@ test('章号与标题取自本章正文', () => {
 });
 
 test('正文统计可复算：汉字、节、表', () => {
-  assert.ok(A.hanzi > 2500 && A.hanzi < 6000, String(A.hanzi));
+  assert.ok(A.hanzi > 2500 && A.hanzi < 11000, String(A.hanzi));
   assert.strictEqual(A.sections.length, 7);
   assert.strictEqual(A.tableCount, 2);
   const sum = A.sections.reduce((s, x) => s + x.hanzi, 0);

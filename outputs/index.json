@@ -32196,14 +32196,14 @@
                   "file": "departments/06-guanli/03-zhongyi-guanli-xue/chapters/01-z31/outputs/prompt-01-z31.md",
                   "title": "中医机构的效率，不能按手术台的产出来算 · 提示词",
                   "description": null,
-                  "chars": 674
+                  "chars": 688
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/03-zhongyi-guanli-xue/chapters/01-z31/outputs/skill-z31.md",
                   "title": "中医机构的效率，不能按手术台的产出来算",
                   "description": "中医机构的效率，不能按手术台的产出来算——按「一次诊疗的产出，落在三个地方 → 三种效率，三种诱导 → 制度是从外科住院长出来的 → 四条可以拿去核对的判据」走一遍本章判据",
-                  "chars": 570
+                  "chars": 584
                 }
               ]
             },
@@ -32216,14 +32216,14 @@
                   "file": "departments/06-guanli/03-zhongyi-guanli-xue/chapters/02-z32/outputs/prompt-02-z32.md",
                   "title": "规划一家中医机构，真正要决定的是关掉哪些科室 · 提示词",
                   "description": null,
-                  "chars": 741
+                  "chars": 811
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/03-zhongyi-guanli-xue/chapters/02-z32/outputs/skill-z32.md",
                   "title": "规划一家中医机构，真正要决定的是关掉哪些科室",
                   "description": "规划一家中医机构，真正要决定的是关掉哪些科室——按「定位三问，先于任何科室表 → 科室的四种角色，四种管法 → 从门诊量到调剂能力：一条必须算完的链 → 计划的三种失败模式」走一遍本章判据",
-                  "chars": 634
+                  "chars": 704
                 }
               ]
             },
@@ -32336,14 +32336,14 @@
                   "file": "departments/06-guanli/03-zhongyi-guanli-xue/chapters/08-z38/outputs/prompt-08-z38.md",
                   "title": "医共体的牌子挂上了，中医馆里没有人会开方 · 提示词",
                   "description": null,
-                  "chars": 716
+                  "chars": 708
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/03-zhongyi-guanli-xue/chapters/08-z38/outputs/skill-z38.md",
                   "title": "医共体的牌子挂上了，中医馆里没有人会开方",
                   "description": "医共体的牌子挂上了，中医馆里没有人会开方——按「政策的四个抓手，各自改变什么行为 → 医共体的三个组织难题 → 专科联盟的两种形态 → 治理的趋势：从给政策到给接口」走一遍本章判据",
-                  "chars": 611
+                  "chars": 603
                 }
               ]
             }
@@ -32572,14 +32572,14 @@
                   "file": "departments/06-guanli/05-zhongyi-wenhua-chuanbo/chapters/03-z53/outputs/prompt-03-z53.md",
                   "title": "制度化救下的是编制与课表，不是可传播性 · 提示词",
                   "description": null,
-                  "chars": 908
+                  "chars": 837
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/05-zhongyi-wenhua-chuanbo/chapters/03-z53/outputs/skill-z53.md",
                   "title": "制度化救下的是编制与课表，不是可传播性",
                   "description": "制度化救下的是编制与课表，不是可传播性——按「三次换载体，三次筛内容 → 汇通派的难题：用对方的词，说自己的事 → 论争的实质：定义权，不是疗效之争 → 制度化之后：标准语让传播提速，也让表达收窄」走一遍本章判据",
-                  "chars": 793
+                  "chars": 722
                 }
               ]
             },
@@ -33008,14 +33008,14 @@
                   "file": "departments/06-guanli/07-zhongyi-jiaoyu-xue/chapters/08-e78/outputs/prompt-08-e78.md",
                   "title": "教育改革的证据链很短：多数「有效」只测了满意度 · 提示词",
                   "description": null,
-                  "chars": 1056
+                  "chars": 996
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/07-zhongyi-jiaoyu-xue/chapters/08-e78/outputs/skill-e78.md",
                   "title": "教育改革的证据链很短：多数「有效」只测了满意度",
                   "description": "教育改革的证据链很短：多数「有效」只测了满意度——按「教育研究能问四类问题，各有最低证据 → 五种「有效」的伪证 → 能做真的研究，只要加三样东西 → 四条改革线，各自的真实难点」走一遍本章判据",
-                  "chars": 939
+                  "chars": 879
                 }
               ]
             }
@@ -34156,14 +34156,14 @@
                   "file": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/01-ip1/outputs/prompt-01-ip1.md",
                   "title": "一张方子不是一件财产，它是一束可以分开主张的权利 · 提示词",
                   "description": null,
-                  "chars": 986
+                  "chars": 988
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/01-ip1/outputs/skill-ip1.md",
                   "title": "一张方子不是一件财产，它是一束可以分开主张的权利",
                   "description": "一张方子不是一件财产，它是一束可以分开主张的权利——按「权利不是对知识的占有，是对他人行为的禁止 → 思想与表达之间：哪一层落得进权利 → 一张方子的六层切分 → 权利束：同一成果上叠几种权利」走一遍本章判据",
-                  "chars": 861
+                  "chars": 863
                 }
               ]
             },
@@ -34176,14 +34176,14 @@
                   "file": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/02-ip2/outputs/prompt-02-ip2.md",
                   "title": "中药的知识产权不是一个筐，是五种互不替代的保护 · 提示词",
                   "description": null,
-                  "chars": 954
+                  "chars": 1000
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/02-ip2/outputs/skill-ip2.md",
                   "title": "中药的知识产权不是一个筐，是五种互不替代的保护",
                   "description": "中药的知识产权不是一个筐，是五种互不替代的保护——按「五种形态并排看 → 专利：三种写法，一条主干 → 商业秘密：保密方的三要件与「保密措施」的落地 → 传统知识保护：不作为财产权的那条路」走一遍本章判据",
-                  "chars": 830
+                  "chars": 876
                 }
               ]
             },
@@ -34196,14 +34196,14 @@
                   "file": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/03-ip3/outputs/prompt-03-ip3.md",
                   "title": "专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的 · 提示词",
                   "description": null,
-                  "chars": 1034
+                  "chars": 990
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/03-ip3/outputs/skill-ip3.md",
                   "title": "专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的",
                   "description": "专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的——按「三性各自卡在哪里 → 说明书要写到什么程度 → 权利要求怎么写：三层设权 → 从申请到授权：流程与三个关键节点」走一遍本章判据",
-                  "chars": 903
+                  "chars": 859
                 }
               ]
             },
@@ -34216,14 +34216,14 @@
                   "file": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/04-ip4/outputs/prompt-04-ip4.md",
                   "title": "转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段 · 提示词",
                   "description": null,
-                  "chars": 859
+                  "chars": 898
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/04-ip4/outputs/skill-ip4.md",
                   "title": "转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段",
                   "description": "转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段——按「四条路径，各卖各的东西 → 先确权，再定价：顺序不能颠倒 → 定价：三种方法各自的假设 → 合同要点：把不确定切成节点」走一遍本章判据",
-                  "chars": 729
+                  "chars": 768
                 }
               ]
             },
@@ -34236,14 +34236,14 @@
                   "file": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/05-ip5/outputs/prompt-05-ip5.md",
                   "title": "新技术的麻烦不在能不能申请，在申请下来算谁的 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1009
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/05-ip5/outputs/skill-ip5.md",
                   "title": "新技术的麻烦不在能不能申请，在申请下来算谁的",
                   "description": "新技术的麻烦不在能不能申请，在申请下来算谁的——按「算法与模型：可专利的是方案，不是公式 → 数据：三条合法性，缺一条就断了 → 人类遗传资源与生物样本 → 传统知识的数字化：文献化的悖论」走一遍本章判据",
-                  "chars": 828
+                  "chars": 886
                 }
               ]
             },
@@ -93025,7 +93025,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 674
+      "chars": 688
     },
     {
       "dept": "管理系",
@@ -93040,7 +93040,7 @@
       "name": "z31",
       "description": "中医机构的效率，不能按手术台的产出来算——按「一次诊疗的产出，落在三个地方 → 三种效率，三种诱导 → 制度是从外科住院长出来的 → 四条可以拿去核对的判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 570
+      "chars": 584
     },
     {
       "dept": "管理系",
@@ -93055,7 +93055,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 741
+      "chars": 811
     },
     {
       "dept": "管理系",
@@ -93070,7 +93070,7 @@
       "name": "z32",
       "description": "规划一家中医机构，真正要决定的是关掉哪些科室——按「定位三问，先于任何科室表 → 科室的四种角色，四种管法 → 从门诊量到调剂能力：一条必须算完的链 → 计划的三种失败模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 634
+      "chars": 704
     },
     {
       "dept": "管理系",
@@ -93235,7 +93235,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 716
+      "chars": 708
     },
     {
       "dept": "管理系",
@@ -93250,7 +93250,7 @@
       "name": "z38",
       "description": "医共体的牌子挂上了，中医馆里没有人会开方——按「政策的四个抓手，各自改变什么行为 → 医共体的三个组织难题 → 专科联盟的两种形态 → 治理的趋势：从给政策到给接口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 611
+      "chars": 603
     },
     {
       "dept": "管理系",
@@ -93565,7 +93565,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 908
+      "chars": 837
     },
     {
       "dept": "管理系",
@@ -93580,7 +93580,7 @@
       "name": "z53",
       "description": "制度化救下的是编制与课表，不是可传播性——按「三次换载体，三次筛内容 → 汇通派的难题：用对方的词，说自己的事 → 论争的实质：定义权，不是疗效之争 → 制度化之后：标准语让传播提速，也让表达收窄」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 793
+      "chars": 722
     },
     {
       "dept": "管理系",
@@ -94195,7 +94195,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1056
+      "chars": 996
     },
     {
       "dept": "管理系",
@@ -94210,7 +94210,7 @@
       "name": "e78",
       "description": "教育改革的证据链很短：多数「有效」只测了满意度——按「教育研究能问四类问题，各有最低证据 → 五种「有效」的伪证 → 能做真的研究，只要加三样东西 → 四条改革线，各自的真实难点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 939
+      "chars": 879
     },
     {
       "dept": "管理系",
@@ -95665,7 +95665,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 986
+      "chars": 988
     },
     {
       "dept": "管理系",
@@ -95680,7 +95680,7 @@
       "name": "ip1",
       "description": "一张方子不是一件财产，它是一束可以分开主张的权利——按「权利不是对知识的占有，是对他人行为的禁止 → 思想与表达之间：哪一层落得进权利 → 一张方子的六层切分 → 权利束：同一成果上叠几种权利」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 861
+      "chars": 863
     },
     {
       "dept": "管理系",
@@ -95695,7 +95695,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 954
+      "chars": 1000
     },
     {
       "dept": "管理系",
@@ -95710,7 +95710,7 @@
       "name": "ip2",
       "description": "中药的知识产权不是一个筐，是五种互不替代的保护——按「五种形态并排看 → 专利：三种写法，一条主干 → 商业秘密：保密方的三要件与「保密措施」的落地 → 传统知识保护：不作为财产权的那条路」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 830
+      "chars": 876
     },
     {
       "dept": "管理系",
@@ -95725,7 +95725,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1034
+      "chars": 990
     },
     {
       "dept": "管理系",
@@ -95740,7 +95740,7 @@
       "name": "ip3",
       "description": "专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的——按「三性各自卡在哪里 → 说明书要写到什么程度 → 权利要求怎么写：三层设权 → 从申请到授权：流程与三个关键节点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 903
+      "chars": 859
     },
     {
       "dept": "管理系",
@@ -95755,7 +95755,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 859
+      "chars": 898
     },
     {
       "dept": "管理系",
@@ -95770,7 +95770,7 @@
       "name": "ip4",
       "description": "转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段——按「四条路径，各卖各的东西 → 先确权，再定价：顺序不能颠倒 → 定价：三种方法各自的假设 → 合同要点：把不确定切成节点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 729
+      "chars": 768
     },
     {
       "dept": "管理系",
@@ -95785,7 +95785,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 951
+      "chars": 1009
     },
     {
       "dept": "管理系",
@@ -95800,7 +95800,7 @@
       "name": "ip5",
       "description": "新技术的麻烦不在能不能申请，在申请下来算谁的——按「算法与模型：可专利的是方案，不是公式 → 数据：三条合法性，缺一条就断了 → 人类遗传资源与生物样本 → 传统知识的数字化：文献化的悖论」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 828
+      "chars": 886
     },
     {
       "dept": "管理系",

@@ -12969,8 +12969,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中医机构的效率，不能按手术台的产出来算 · 提示词 | — | 674 | [`prompt-01-z31.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/01-z31/outputs/prompt-01-z31.md) |
-| skill | 中医机构的效率，不能按手术台的产出来算 | 中医机构的效率，不能按手术台的产出来算——按「一次诊疗的产出，落在三个地方 → 三种效率，三种诱导 → 制度是从外科住院长出来的 → 四条可以拿去核对的判据」走一遍本章判据 | 570 | [`skill-z31.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/01-z31/outputs/skill-z31.md) |
+| prompt | 中医机构的效率，不能按手术台的产出来算 · 提示词 | — | 688 | [`prompt-01-z31.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/01-z31/outputs/prompt-01-z31.md) |
+| skill | 中医机构的效率，不能按手术台的产出来算 | 中医机构的效率，不能按手术台的产出来算——按「一次诊疗的产出，落在三个地方 → 三种效率，三种诱导 → 制度是从外科住院长出来的 → 四条可以拿去核对的判据」走一遍本章判据 | 584 | [`skill-z31.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/01-z31/outputs/skill-z31.md) |
 
 #### 第 2 章 · 规划一家中医机构，真正要决定的是关掉哪些科室
 
@@ -12978,8 +12978,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 规划一家中医机构，真正要决定的是关掉哪些科室 · 提示词 | — | 741 | [`prompt-02-z32.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/02-z32/outputs/prompt-02-z32.md) |
-| skill | 规划一家中医机构，真正要决定的是关掉哪些科室 | 规划一家中医机构，真正要决定的是关掉哪些科室——按「定位三问，先于任何科室表 → 科室的四种角色，四种管法 → 从门诊量到调剂能力：一条必须算完的链 → 计划的三种失败模式」走一遍本章判据 | 634 | [`skill-z32.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/02-z32/outputs/skill-z32.md) |
+| prompt | 规划一家中医机构，真正要决定的是关掉哪些科室 · 提示词 | — | 811 | [`prompt-02-z32.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/02-z32/outputs/prompt-02-z32.md) |
+| skill | 规划一家中医机构，真正要决定的是关掉哪些科室 | 规划一家中医机构，真正要决定的是关掉哪些科室——按「定位三问，先于任何科室表 → 科室的四种角色，四种管法 → 从门诊量到调剂能力：一条必须算完的链 → 计划的三种失败模式」走一遍本章判据 | 704 | [`skill-z32.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/02-z32/outputs/skill-z32.md) |
 
 #### 第 3 章 · 名医工作室的成本，记在导师的号源上
 
@@ -13032,8 +13032,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 医共体的牌子挂上了，中医馆里没有人会开方 · 提示词 | — | 716 | [`prompt-08-z38.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/08-z38/outputs/prompt-08-z38.md) |
-| skill | 医共体的牌子挂上了，中医馆里没有人会开方 | 医共体的牌子挂上了，中医馆里没有人会开方——按「政策的四个抓手，各自改变什么行为 → 医共体的三个组织难题 → 专科联盟的两种形态 → 治理的趋势：从给政策到给接口」走一遍本章判据 | 611 | [`skill-z38.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/08-z38/outputs/skill-z38.md) |
+| prompt | 医共体的牌子挂上了，中医馆里没有人会开方 · 提示词 | — | 708 | [`prompt-08-z38.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/08-z38/outputs/prompt-08-z38.md) |
+| skill | 医共体的牌子挂上了，中医馆里没有人会开方 | 医共体的牌子挂上了，中医馆里没有人会开方——按「政策的四个抓手，各自改变什么行为 → 医共体的三个组织难题 → 专科联盟的两种形态 → 治理的趋势：从给政策到给接口」走一遍本章判据 | 603 | [`skill-z38.md`](../departments/06-guanli/03-zhongyi-guanli-xue/chapters/08-z38/outputs/skill-z38.md) |
 
 ### 卫生事业管理
 
@@ -13139,8 +13139,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 制度化救下的是编制与课表，不是可传播性 · 提示词 | — | 908 | [`prompt-03-z53.md`](../departments/06-guanli/05-zhongyi-wenhua-chuanbo/chapters/03-z53/outputs/prompt-03-z53.md) |
-| skill | 制度化救下的是编制与课表，不是可传播性 | 制度化救下的是编制与课表，不是可传播性——按「三次换载体，三次筛内容 → 汇通派的难题：用对方的词，说自己的事 → 论争的实质：定义权，不是疗效之争 → 制度化之后：标准语让传播提速，也让表达收窄」走一遍本章判据 | 793 | [`skill-z53.md`](../departments/06-guanli/05-zhongyi-wenhua-chuanbo/chapters/03-z53/outputs/skill-z53.md) |
+| prompt | 制度化救下的是编制与课表，不是可传播性 · 提示词 | — | 837 | [`prompt-03-z53.md`](../departments/06-guanli/05-zhongyi-wenhua-chuanbo/chapters/03-z53/outputs/prompt-03-z53.md) |
+| skill | 制度化救下的是编制与课表，不是可传播性 | 制度化救下的是编制与课表，不是可传播性——按「三次换载体，三次筛内容 → 汇通派的难题：用对方的词，说自己的事 → 论争的实质：定义权，不是疗效之争 → 制度化之后：标准语让传播提速，也让表达收窄」走一遍本章判据 | 722 | [`skill-z53.md`](../departments/06-guanli/05-zhongyi-wenhua-chuanbo/chapters/03-z53/outputs/skill-z53.md) |
 
 #### 第 4 章 · 典籍变不成资源，除非先被切成一格一格
 
@@ -13336,8 +13336,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 教育改革的证据链很短：多数「有效」只测了满意度 · 提示词 | — | 1056 | [`prompt-08-e78.md`](../departments/06-guanli/07-zhongyi-jiaoyu-xue/chapters/08-e78/outputs/prompt-08-e78.md) |
-| skill | 教育改革的证据链很短：多数「有效」只测了满意度 | 教育改革的证据链很短：多数「有效」只测了满意度——按「教育研究能问四类问题，各有最低证据 → 五种「有效」的伪证 → 能做真的研究，只要加三样东西 → 四条改革线，各自的真实难点」走一遍本章判据 | 939 | [`skill-e78.md`](../departments/06-guanli/07-zhongyi-jiaoyu-xue/chapters/08-e78/outputs/skill-e78.md) |
+| prompt | 教育改革的证据链很短：多数「有效」只测了满意度 · 提示词 | — | 996 | [`prompt-08-e78.md`](../departments/06-guanli/07-zhongyi-jiaoyu-xue/chapters/08-e78/outputs/prompt-08-e78.md) |
+| skill | 教育改革的证据链很短：多数「有效」只测了满意度 | 教育改革的证据链很短：多数「有效」只测了满意度——按「教育研究能问四类问题，各有最低证据 → 五种「有效」的伪证 → 能做真的研究，只要加三样东西 → 四条改革线，各自的真实难点」走一遍本章判据 | 879 | [`skill-e78.md`](../departments/06-guanli/07-zhongyi-jiaoyu-xue/chapters/08-e78/outputs/skill-e78.md) |
 
 ### 健康服务与管理
 
@@ -13821,8 +13821,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一张方子不是一件财产，它是一束可以分开主张的权利 · 提示词 | — | 986 | [`prompt-01-ip1.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/01-ip1/outputs/prompt-01-ip1.md) |
-| skill | 一张方子不是一件财产，它是一束可以分开主张的权利 | 一张方子不是一件财产，它是一束可以分开主张的权利——按「权利不是对知识的占有，是对他人行为的禁止 → 思想与表达之间：哪一层落得进权利 → 一张方子的六层切分 → 权利束：同一成果上叠几种权利」走一遍本章判据 | 861 | [`skill-ip1.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/01-ip1/outputs/skill-ip1.md) |
+| prompt | 一张方子不是一件财产，它是一束可以分开主张的权利 · 提示词 | — | 988 | [`prompt-01-ip1.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/01-ip1/outputs/prompt-01-ip1.md) |
+| skill | 一张方子不是一件财产，它是一束可以分开主张的权利 | 一张方子不是一件财产，它是一束可以分开主张的权利——按「权利不是对知识的占有，是对他人行为的禁止 → 思想与表达之间：哪一层落得进权利 → 一张方子的六层切分 → 权利束：同一成果上叠几种权利」走一遍本章判据 | 863 | [`skill-ip1.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/01-ip1/outputs/skill-ip1.md) |
 
 #### 第 2 章 · 中药的知识产权不是一个筐，是五种互不替代的保护
 
@@ -13830,8 +13830,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中药的知识产权不是一个筐，是五种互不替代的保护 · 提示词 | — | 954 | [`prompt-02-ip2.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/02-ip2/outputs/prompt-02-ip2.md) |
-| skill | 中药的知识产权不是一个筐，是五种互不替代的保护 | 中药的知识产权不是一个筐，是五种互不替代的保护——按「五种形态并排看 → 专利：三种写法，一条主干 → 商业秘密：保密方的三要件与「保密措施」的落地 → 传统知识保护：不作为财产权的那条路」走一遍本章判据 | 830 | [`skill-ip2.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/02-ip2/outputs/skill-ip2.md) |
+| prompt | 中药的知识产权不是一个筐，是五种互不替代的保护 · 提示词 | — | 1000 | [`prompt-02-ip2.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/02-ip2/outputs/prompt-02-ip2.md) |
+| skill | 中药的知识产权不是一个筐，是五种互不替代的保护 | 中药的知识产权不是一个筐，是五种互不替代的保护——按「五种形态并排看 → 专利：三种写法，一条主干 → 商业秘密：保密方的三要件与「保密措施」的落地 → 传统知识保护：不作为财产权的那条路」走一遍本章判据 | 876 | [`skill-ip2.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/02-ip2/outputs/skill-ip2.md) |
 
 #### 第 3 章 · 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的
 
@@ -13839,8 +13839,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的 · 提示词 | — | 1034 | [`prompt-03-ip3.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/03-ip3/outputs/prompt-03-ip3.md) |
-| skill | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的 | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的——按「三性各自卡在哪里 → 说明书要写到什么程度 → 权利要求怎么写：三层设权 → 从申请到授权：流程与三个关键节点」走一遍本章判据 | 903 | [`skill-ip3.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/03-ip3/outputs/skill-ip3.md) |
+| prompt | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的 · 提示词 | — | 990 | [`prompt-03-ip3.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/03-ip3/outputs/prompt-03-ip3.md) |
+| skill | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的 | 专利审查不问方子灵不灵，只问它是不是新的、难想到的、做得出的——按「三性各自卡在哪里 → 说明书要写到什么程度 → 权利要求怎么写：三层设权 → 从申请到授权：流程与三个关键节点」走一遍本章判据 | 859 | [`skill-ip3.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/03-ip3/outputs/skill-ip3.md) |
 
 #### 第 4 章 · 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段
 
@@ -13848,8 +13848,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段 · 提示词 | — | 859 | [`prompt-04-ip4.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/04-ip4/outputs/prompt-04-ip4.md) |
-| skill | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段 | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段——按「四条路径，各卖各的东西 → 先确权，再定价：顺序不能颠倒 → 定价：三种方法各自的假设 → 合同要点：把不确定切成节点」走一遍本章判据 | 729 | [`skill-ip4.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/04-ip4/outputs/skill-ip4.md) |
+| prompt | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段 · 提示词 | — | 898 | [`prompt-04-ip4.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/04-ip4/outputs/prompt-04-ip4.md) |
+| skill | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段 | 转化不是把专利卖出去，是把一段不确定的未来切成可交付的几段——按「四条路径，各卖各的东西 → 先确权，再定价：顺序不能颠倒 → 定价：三种方法各自的假设 → 合同要点：把不确定切成节点」走一遍本章判据 | 768 | [`skill-ip4.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/04-ip4/outputs/skill-ip4.md) |
 
 #### 第 5 章 · 新技术的麻烦不在能不能申请，在申请下来算谁的
 
@@ -13857,8 +13857,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 新技术的麻烦不在能不能申请，在申请下来算谁的 · 提示词 | — | 951 | [`prompt-05-ip5.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/05-ip5/outputs/prompt-05-ip5.md) |
-| skill | 新技术的麻烦不在能不能申请，在申请下来算谁的 | 新技术的麻烦不在能不能申请，在申请下来算谁的——按「算法与模型：可专利的是方案，不是公式 → 数据：三条合法性，缺一条就断了 → 人类遗传资源与生物样本 → 传统知识的数字化：文献化的悖论」走一遍本章判据 | 828 | [`skill-ip5.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/05-ip5/outputs/skill-ip5.md) |
+| prompt | 新技术的麻烦不在能不能申请，在申请下来算谁的 · 提示词 | — | 1009 | [`prompt-05-ip5.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/05-ip5/outputs/prompt-05-ip5.md) |
+| skill | 新技术的麻烦不在能不能申请，在申请下来算谁的 | 新技术的麻烦不在能不能申请，在申请下来算谁的——按「算法与模型：可专利的是方案，不是公式 → 数据：三条合法性，缺一条就断了 → 人类遗传资源与生物样本 → 传统知识的数字化：文献化的悖论」走一遍本章判据 | 886 | [`skill-ip5.md`](../departments/06-guanli/14-zhishichanquan-zhuanhua/chapters/05-ip5/outputs/skill-ip5.md) |
 
 #### 第 6 章 · 侵权判定不比两个方子像不像，比权利要求覆盖不覆盖
 
