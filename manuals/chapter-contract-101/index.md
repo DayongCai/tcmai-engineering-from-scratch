@@ -207,13 +207,13 @@ npm run repin:chapters        # = node scripts/repin_chapter_tests.js --fix
 
 <!-- run: node scripts/check_chapter_exercises.js -->
 ```console
-扫描已登记科目 189 门 / 2170 章（跳过未登记 10 门）
+扫描已登记科目 189 门 / 2172 章（跳过未登记 10 门）
 ✅ 习题与正文同源（无脚手架残留、题型齐、解释够长、判据可在正文找到）
 ```
 
 <!-- run: node scripts/check_chapter_outputs.js -->
 ```console
-扫描已登记科目 189 门 / 2170 章
+扫描已登记科目 189 门 / 2172 章
 ✓ 章节 outputs 与正文同源（无脚手架残留、入口真实、声明数字与实测一致、引用可核）
 ```
 
@@ -222,7 +222,7 @@ npm run repin:chapters        # = node scripts/repin_chapter_tests.js --fix
 ### 7.2 章节代码门
 
 ```bash
-node tests/test_chapter_code.js    # 2170 章逐章跑 main.js + node --test，本机约 11–13 分钟
+node tests/test_chapter_code.js    # 2172 章逐章跑 main.js + node --test，本机约 11–13 分钟
 ```
 
 它红的时候，**先判断是哪一类**：

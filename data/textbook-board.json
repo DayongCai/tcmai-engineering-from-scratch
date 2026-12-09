@@ -25,7 +25,7 @@
     "mandatory": 171,
     "electives": 18,
     "hours": 11547,
-    "chaptersTarget": 2170,
+    "chaptersTarget": 2172,
     "textbookSubjects": 189,
     "baseSubjects": 169,
     "extSubjects": 2,
@@ -8793,7 +8793,7 @@
           "semester": 6,
           "stageId": "zhang",
           "hours": 72,
-          "chaptersTarget": 10,
+          "chaptersTarget": 12,
           "bridge": "X线/CT/MRI→CNN 分割 / 病灶检测→目标检测",
           "textbook": {
             "dir": "textbooks/04-gushang/09-guke-yingxiang-zhenduan",
@@ -8819,7 +8819,7 @@
             "weekly": 4,
             "weeks": "1–18",
             "teachWeeks": 16,
-            "chaptersPerWeek": 0.6,
+            "chaptersPerWeek": 0.8,
             "halfTerm": null,
             "prereq": [
               "04-gushang/02-yao-shang-jiepou"
@@ -9446,7 +9446,7 @@
           "semester": 6,
           "stageId": "zhang",
           "hours": 72,
-          "chaptersTarget": 10,
+          "chaptersTarget": 12,
           "bridge": "X线/CT/MRI→CNN 分割 / 病灶检测→目标检测",
           "textbook": {
             "dir": "textbooks/04-gushang/09-guke-yingxiang-zhenduan",
@@ -9472,7 +9472,7 @@
             "weekly": 4,
             "weeks": "1–18",
             "teachWeeks": 16,
-            "chaptersPerWeek": 0.6,
+            "chaptersPerWeek": 0.8,
             "halfTerm": null,
             "prereq": [
               "04-gushang/02-yao-shang-jiepou"
@@ -10134,8 +10134,8 @@
               "hours": 72,
               "weekly": 4,
               "halfTerm": null,
-              "chaptersTarget": 10,
-              "chaptersPerWeek": 0.6,
+              "chaptersTarget": 12,
+              "chaptersPerWeek": 0.8,
               "chapters": 13,
               "status": "wip",
               "origin": "base",
@@ -10385,7 +10385,7 @@
         "mandatory": 17,
         "electives": 0,
         "hours": 1152,
-        "chaptersTarget": 150,
+        "chaptersTarget": 152,
         "textbookSubjects": 17,
         "baseSubjects": 15,
         "extSubjects": 0,

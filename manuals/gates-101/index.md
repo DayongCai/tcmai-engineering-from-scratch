@@ -56,11 +56,11 @@ npm run check:docs     # 文档质量（与 audit_curriculum 不是一回事）
   ✅ L0 先修图: 294 条边 · 根课 17（登记 17）· 最长先修链 7 层 · 跨院系 55 条 · 覆盖率 100%
   ✅ L0 数据层: 9 院系 / 189 学科 / 学期与类型字段全部合法
   ✅ L1 结构层: 已落盘院系/学科的 README + meta.json + 章节知识结构齐备
-  ✅ L2 契约层: 2170 个已建章节通过 docs/quiz/outputs 契约
-  ✅ L3 内容层: 2170 个已建章节通过 引文/免责/代价与边界/篇幅 校验
+  ✅ L2 契约层: 2172 个已建章节通过 docs/quiz/outputs 契约
+  ✅ L3 内容层: 2172 个已建章节通过 引文/免责/代价与边界/篇幅 校验
 
 ─── 统计 ───
-  院系 9 · 学科 189 · 章节目标 2170 · 已建章节 2170
+  院系 9 · 学科 189 · 章节目标 2172 · 已建章节 2172
   提示 0 · 错误 0
 
 ✅ 审计通过
@@ -119,7 +119,7 @@ python scripts/check_scaffold_paths.py --quiet
 
 <!-- run: node scripts/check_chapter_exercises.js -->
 ```console
-扫描已登记科目 189 门 / 2170 章（跳过未登记 10 门）
+扫描已登记科目 189 门 / 2172 章（跳过未登记 10 门）
 ✅ 习题与正文同源（无脚手架残留、题型齐、解释够长、判据可在正文找到）
 ```
 
@@ -130,7 +130,7 @@ python scripts/check_scaffold_paths.py --quiet
 
 <!-- run: node scripts/check_chapter_outputs.js -->
 ```console
-扫描已登记科目 189 门 / 2170 章
+扫描已登记科目 189 门 / 2172 章
 ✓ 章节 outputs 与正文同源（无脚手架残留、入口真实、声明数字与实测一致、引用可核）
 ```
 
@@ -173,7 +173,7 @@ python scripts/check_scaffold_paths.py --quiet
 
 ### 5.3 README 计数漂移：`check_readme_counts.js`
 
-README 里的「9 院系 · 189 学科 · 2170 章节 · 11547 学时」是从 `catalog.json` 现算的。
+README 里的「9 院系 · 189 学科 · 2172 章节 · 11547 学时」是从 `catalog.json` 现算的。
 这道门只比数字，不改文案；main 上它会自愈（`--fix` 后由 CI 提交），PR 上只提示。
 
 ```bash

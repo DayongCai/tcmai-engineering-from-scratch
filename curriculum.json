@@ -1037,7 +1037,7 @@
           "Build",
           6,
           72,
-          10,
+         12,
           "X线/CT/MRI→CNN 分割 / 病灶检测→目标检测",
           false,
           ["02-yao-shang-jiepou"]

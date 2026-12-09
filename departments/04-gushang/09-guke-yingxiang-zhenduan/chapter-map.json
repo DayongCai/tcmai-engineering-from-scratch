@@ -129,16 +129,38 @@
     {
       "chapter": "10-zhongliu-ertong-jieru",
       "textbookChapters": [
-        11,
-        12,
-        13
+        11
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 2915,
-      "citation": "教材·第11、12、13章（chapter-map 的 srcChapters 登记）",
+      "citation": "教材·第11章（chapter-map 的 srcChapters 登记）",
       "sourceType": "standards-chapter-map",
       "stdMap": "gushang-yingxiang",
+      "headerDrops": []
+    },
+    {
+      "chapter": "11-ertong-guguanjie",
+      "textbookChapters": [
+        12
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 2757,
+      "citation": "教材·第12章（儿童与青少年骨关节的影像诊断）",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "12-jieru-yindao",
+      "textbookChapters": [
+        13
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 2718,
+      "citation": "教材·第13章（介入与影像引导技术在骨伤科的应用）",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],

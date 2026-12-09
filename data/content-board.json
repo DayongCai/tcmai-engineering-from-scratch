@@ -12,8 +12,8 @@
   "departments": 9,
   "subjects": 189,
   "hours": 11547,
-  "chaptersTarget": 2170,
-  "chaptersBuilt": 2170,
+  "chaptersTarget": 2172,
+  "chaptersBuilt": 2172,
   "chaptersPct": 100,
   "textbookSubjects": 189,
   "textbookChapters": 2454,
@@ -117,7 +117,7 @@
    "kind": "章节未建",
    "n": 0,
    "detail": [
-    "189 学科目标 2170 章，已建 2170"
+    "189 学科目标 2172 章，已建 2172"
    ],
    "fix": "按学科整科推满（内经/伤寒已满科），而不是全库平均铺开"
   },
@@ -217,8 +217,8 @@
    "slug": "04-gushang",
    "title": "骨伤系",
    "subjects": 17,
-   "chaptersTarget": 150,
-   "chaptersBuilt": 150,
+   "chaptersTarget": 152,
+   "chaptersBuilt": 152,
    "textbookSubjects": 17,
    "hanzi": 1356287,
    "thin": 12,
@@ -292,10 +292,10 @@
   }
  ],
  "disk": {
-  "dirs": 2170,
-  "withDocs": 2170,
-  "withQuiz": 2170,
-  "withOutputs": 2170,
+  "dirs": 2172,
+  "withDocs": 2172,
+  "withQuiz": 2172,
+  "withOutputs": 2172,
   "mismatched": []
  },
  "syndromeDetail": {

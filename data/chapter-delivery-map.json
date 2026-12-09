@@ -2,14 +2,14 @@
   "generated": "node scripts/build_chapter_delivery_map.js",
   "why": "每一章要交什么、拿什么判，一章一行；状态只判静态可判的四件，不评价好坏。",
   "counts": {
-    "chapters": 2170,
-    "allOk": 2170,
-    "code": 2170,
-    "test": 2170,
-    "testText": 1708,
-    "output": 2170,
+    "chapters": 2172,
+    "allOk": 2172,
+    "code": 2172,
+    "test": 2172,
+    "testText": 1710,
+    "output": 2172,
     "reuse": 49,
-    "quiz": 2170,
+    "quiz": 2172,
     "strict": 38
   },
   "rows": [
@@ -41258,6 +41258,104 @@
         "quiz": {
           "path": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/10-zhongliu-ertong-jieru/quiz.json",
           "items": 7,
+          "gate": "quiz ≥5 题 + stage 覆盖 + 4 选项 + 接地（check_chapter_exercises）"
+        }
+      },
+      "status": {
+        "code": "ok",
+        "test": "ok",
+        "testText": "ok",
+        "output": "ok",
+        "reuse": "none",
+        "quiz": "ok"
+      }
+    },
+    {
+      "dept": "04-gushang",
+      "subject": "09-guke-yingxiang-zhenduan",
+      "course": "骨科影像诊断学",
+      "n": 11,
+      "slug": "ertong-guguanjie",
+      "title": "第 11 章 · 儿童的片子要先问「这块骨头长到哪一步了」",
+      "hanzi": 2757,
+      "deliver": {
+        "code": {
+          "path": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/code/main.js",
+          "chars": 4222,
+          "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
+        },
+        "test": {
+          "path": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/code/main.test.js",
+          "cases": 7,
+          "gate": "node --test departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/code/main.test.js"
+        },
+        "testText": {
+          "sharedTerms": 28,
+          "sharedNumbers": 1,
+          "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
+        },
+        "output": {
+          "path": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/outputs/",
+          "files": 2,
+          "gate": "outputs/ 至少一件非空"
+        },
+        "reuse": {
+          "refs": 0,
+          "by": [],
+          "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
+        },
+        "quiz": {
+          "path": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/quiz.json",
+          "items": 6,
+          "gate": "quiz ≥5 题 + stage 覆盖 + 4 选项 + 接地（check_chapter_exercises）"
+        }
+      },
+      "status": {
+        "code": "ok",
+        "test": "ok",
+        "testText": "ok",
+        "output": "ok",
+        "reuse": "none",
+        "quiz": "ok"
+      }
+    },
+    {
+      "dept": "04-gushang",
+      "subject": "09-guke-yingxiang-zhenduan",
+      "course": "骨科影像诊断学",
+      "n": 12,
+      "slug": "jieru-yindao",
+      "title": "第 12 章 · 介入能做的是「局部控制」，不是「替代诊断」",
+      "hanzi": 2718,
+      "deliver": {
+        "code": {
+          "path": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/code/main.js",
+          "chars": 4221,
+          "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
+        },
+        "test": {
+          "path": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/code/main.test.js",
+          "cases": 7,
+          "gate": "node --test departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/code/main.test.js"
+        },
+        "testText": {
+          "sharedTerms": 21,
+          "sharedNumbers": 1,
+          "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
+        },
+        "output": {
+          "path": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/outputs/",
+          "files": 2,
+          "gate": "outputs/ 至少一件非空"
+        },
+        "reuse": {
+          "refs": 0,
+          "by": [],
+          "gate": "被本目录之外、非自动索引的文件引用（site/ 与生成物不计）"
+        },
+        "quiz": {
+          "path": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/quiz.json",
+          "items": 6,
           "gate": "quiz ≥5 题 + stage 覆盖 + 4 选项 + 接地（check_chapter_exercises）"
         }
       },

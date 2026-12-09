@@ -87,3 +87,13 @@ chapters:
     video: rendered
     estimate_minutes: 11.72      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 9.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+
+  - slug: 11-ertong-guguanjie
+    title: 儿童的片子要先问「这块骨头长到哪一步了」
+    video: planned
+    segments: 0
+
+  - slug: 12-jieru-yindao
+    title: 介入能做的是「局部控制」，不是「替代诊断」
+    video: planned
+    segments: 0

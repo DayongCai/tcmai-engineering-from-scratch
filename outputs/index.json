@@ -2,11 +2,11 @@
   "$generated": "node scripts/build_outputs_index.js",
   "note": "可复用产出物的根级索引。契约见 CONTRIBUTING.md；每章的产物是生成物，索引是它们的生成物。",
   "counts": {
-    "items": 4340,
-    "chaptersWithOutputs": 2170,
+    "items": 4344,
+    "chaptersWithOutputs": 2172,
     "byKind": {
-      "prompt": 2170,
-      "skill": 2170
+      "prompt": 2172,
+      "skill": 2172
     },
     "gaps": 0
   },
@@ -20372,14 +20372,14 @@
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/01-xulun-jishu/outputs/prompt-01-xulun-jishu.md",
                   "title": "先问要回答什么，再决定拍什么 · 提示词",
                   "description": null,
-                  "chars": 952
+                  "chars": 975
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/01-xulun-jishu/outputs/skill-xulun-jishu.md",
                   "title": "先问要回答什么，再决定拍什么",
                   "description": "先问要回答什么，再决定拍什么——按「四种影像，回答的是四类问题 → 开单之前的三问 → 平片：起点、基准与随访的尺子 → CT 与 MRI：把\"看不见\"变成\"看得见\"的两种代价」走一遍本章判据",
-                  "chars": 850
+                  "chars": 869
                 }
               ]
             },
@@ -20392,14 +20392,14 @@
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/02-zhengchang-jiepou/outputs/prompt-02-zhengchang-jiepou.md",
                   "title": "正常不是\"没有异常\"，是知道什么算正常 · 提示词",
                   "description": null,
-                  "chars": 1020
+                  "chars": 1041
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/02-zhengchang-jiepou/outputs/skill-zhengchang-jiepou.md",
                   "title": "正常不是\"没有异常\"，是知道什么算正常",
                   "description": "正常不是\"没有异常\"，是知道什么算正常——按「先判读这张片，再判读这个骨 → 骨的三层与三个端 → 关节：间隙、面、囊与脂肪垫 → 脊柱的六条线」走一遍本章判据",
-                  "chars": 919
+                  "chars": 936
                 }
               ]
             },
@@ -20412,14 +20412,14 @@
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/03-jiben-bingbian/outputs/prompt-03-jiben-bingbian.md",
                   "title": "病变不是病名，是几种基本变化的组合 · 提示词",
                   "description": null,
-                  "chars": 1023
+                  "chars": 1044
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/03-jiben-bingbian/outputs/skill-jiben-bingbian.md",
                   "title": "病变不是病名，是几种基本变化的组合",
                   "description": "病变不是病名，是几种基本变化的组合——按「七种基本变化 → 破坏的边界，比破坏的大小更有信息 → 骨膜反应是时间的刻度 → 密度的两个方向」走一遍本章判据",
-                  "chars": 921
+                  "chars": 938
                 }
               ]
             },
@@ -20432,14 +20432,14 @@
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/04-guzhe-tuowei/outputs/prompt-04-guzhe-tuowei.md",
                   "title": "骨折的片子，先看片子，再看骨头 · 提示词",
                   "description": null,
-                  "chars": 975
+                  "chars": 996
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/04-guzhe-tuowei/outputs/skill-guzhe-tuowei.md",
                   "title": "骨折的片子，先看片子，再看骨头",
                   "description": "骨折的片子，先看片子，再看骨头——按「拍片的三条硬规矩 → 六步读片顺序 → 最容易漏的八处 → 脱位与半脱位：看关系，不看间隙」走一遍本章判据",
-                  "chars": 873
+                  "chars": 890
                 }
               ]
             },
@@ -20452,14 +20452,14 @@
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/05-guanjie-chuangshang/outputs/prompt-05-guanjie-chuangshang.md",
                   "title": "关节的伤，看不见的那一半才是麻烦 · 提示词",
                   "description": null,
-                  "chars": 1058
+                  "chars": 1079
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/05-guanjie-chuangshang/outputs/skill-guanjie-chuangshang.md",
                   "title": "关节的伤，看不见的那一半才是麻烦",
                   "description": "关节的伤，看不见的那一半才是麻烦——按「平片在关节伤里的三项任务 → MRI 的信号时间表 → 膝：四种结构，四条判据 → 肩、踝、腕：不稳是共同的主题」走一遍本章判据",
-                  "chars": 962
+                  "chars": 979
                 }
               ]
             },
@@ -20472,14 +20472,14 @@
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/06-jizhu-sunshang/outputs/prompt-06-jizhu-sunshang.md",
                   "title": "脊柱的片子，最危险的不是那条骨折线 · 提示词",
                   "description": null,
-                  "chars": 1152
+                  "chars": 1173
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/06-jizhu-sunshang/outputs/skill-jizhu-sunshang.md",
                   "title": "脊柱的片子，最危险的不是那条骨折线",
                   "description": "脊柱的片子，最危险的不是那条骨折线——按「先分稳定与不稳定，再谈压缩程度 → CT 骨窗的四个必看 → MRI 看三样东西 → 无骨折脱位型脊髓损伤」走一遍本章判据",
-                  "chars": 1050
+                  "chars": 1067
                 }
               ]
             },
@@ -20492,14 +20492,14 @@
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/07-jizhu-tuibian/outputs/prompt-07-jizhu-tuibian.md",
                   "title": "退变是年龄写在片子上的字，痛是另一回事 · 提示词",
                   "description": null,
-                  "chars": 1091
+                  "chars": 1112
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/07-jizhu-tuibian/outputs/skill-jizhu-tuibian.md",
                   "title": "退变是年龄写在片子上的字，痛是另一回事",
                   "description": "退变是年龄写在片子上的字，痛是另一回事——按「退变的三件事 → 椎间盘：用词比结论重要 → 椎管与侧隐窝：狭窄的判据 → 终板与 Modic 改变」走一遍本章判据",
-                  "chars": 986
+                  "chars": 1003
                 }
               ]
             },
@@ -20512,14 +20512,14 @@
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/08-ganran-yanxing/outputs/prompt-08-ganran-yanxing.md",
                   "title": "感染与肿瘤在早期长得像，时间是最好的鉴别 · 提示词",
                   "description": null,
-                  "chars": 1103
+                  "chars": 1124
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/08-ganran-yanxing/outputs/skill-ganran-yanxing.md",
                   "title": "感染与肿瘤在早期长得像，时间是最好的鉴别",
                   "description": "感染与肿瘤在早期长得像，时间是最好的鉴别——按「平片为什么总是慢一步 → 骨髓炎：MRI 是早期手段 → 化脓性关节炎与脊柱感染 → 炎性关节病的影像判据」走一遍本章判据",
-                  "chars": 998
+                  "chars": 1015
                 }
               ]
             },
@@ -20532,14 +20532,14 @@
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/09-guhuaisi-daixie/outputs/prompt-09-guhuaisi-daixie.md",
                   "title": "骨坏死最早的那一步，只有 MRI 看得见 · 提示词",
                   "description": null,
-                  "chars": 1043
+                  "chars": 1065
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/09-guhuaisi-daixie/outputs/skill-guhuaisi-daixie.md",
                   "title": "骨坏死最早的那一步，只有 MRI 看得见",
                   "description": "骨坏死最早的那一步，只有 MRI 看得见——按「骨坏死的部位与血供 → 早期只有 MRI 看得见 → 分期：塌陷是分水岭 → 骨质疏松：平片不能诊断」走一遍本章判据",
-                  "chars": 941
+                  "chars": 959
                 }
               ]
             },
@@ -20552,14 +20552,54 @@
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/10-zhongliu-ertong-jieru/outputs/prompt-10-zhongliu-ertong-jieru.md",
                   "title": "儿童不是缩小的成人，肿瘤不是一诊断就手术 · 提示词",
                   "description": null,
-                  "chars": 1046
+                  "chars": 1068
                 },
                 {
                   "kind": "skill",
                   "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/10-zhongliu-ertong-jieru/outputs/skill-zhongliu-ertong-jieru.md",
                   "title": "儿童不是缩小的成人，肿瘤不是一诊断就手术",
                   "description": "儿童不是缩小的成人，肿瘤不是一诊断就手术——按「良恶性的六条判据 → 成人：转移瘤与骨髓瘤 → 儿童：骺板、生长板与骨龄 → 活检与介入：影像引导的边界」走一遍本章判据",
-                  "chars": 947
+                  "chars": 965
+                }
+              ]
+            },
+            {
+              "chapter": "11-ertong-guguanjie",
+              "title": "第 11 章 · 儿童的片子要先问「这块骨头长到哪一步了」",
+              "outputs": [
+                {
+                  "kind": "prompt",
+                  "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/outputs/prompt-11-ertong-guguanjie.md",
+                  "title": "儿童的片子要先问「这块骨头长到哪一步了」 · 提示词",
+                  "description": null,
+                  "chars": 1008
+                },
+                {
+                  "kind": "skill",
+                  "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/outputs/skill-ertong-guguanjie.md",
+                  "title": "儿童的片子要先问「这块骨头长到哪一步了」",
+                  "description": "儿童的片子要先问「这块骨头长到哪一步了」——按「三件事决定了儿童片怎么读 → 良性病变的谱系与成人的完全不同 → 儿童感染与儿童肿瘤：靠什么分开 → 辐射与随访：儿童片的另一条判据」走一遍本章判据",
+                  "chars": 900
+                }
+              ]
+            },
+            {
+              "chapter": "12-jieru-yindao",
+              "title": "第 12 章 · 介入能做的是「局部控制」，不是「替代诊断」",
+              "outputs": [
+                {
+                  "kind": "prompt",
+                  "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/outputs/prompt-12-jieru-yindao.md",
+                  "title": "介入能做的是「局部控制」，不是「替代诊断」 · 提示词",
+                  "description": null,
+                  "chars": 956
+                },
+                {
+                  "kind": "skill",
+                  "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/outputs/skill-jieru-yindao.md",
+                  "title": "介入能做的是「局部控制」，不是「替代诊断」",
+                  "description": "介入能做的是「局部控制」，不是「替代诊断」——按「先分目的：三类用途，三套判据 → 活检：一条路径决定了一次手术 → 血管造影与栓塞：适应证与代价 → 椎体成形与消融：两个高频操作的边界」走一遍本章判据",
+                  "chars": 843
                 }
               ]
             }
@@ -79675,7 +79715,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 952
+      "chars": 975
     },
     {
       "dept": "骨伤系",
@@ -79690,7 +79730,7 @@
       "name": "xulun-jishu",
       "description": "先问要回答什么，再决定拍什么——按「四种影像，回答的是四类问题 → 开单之前的三问 → 平片：起点、基准与随访的尺子 → CT 与 MRI：把\"看不见\"变成\"看得见\"的两种代价」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 850
+      "chars": 869
     },
     {
       "dept": "骨伤系",
@@ -79705,7 +79745,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1020
+      "chars": 1041
     },
     {
       "dept": "骨伤系",
@@ -79720,7 +79760,7 @@
       "name": "zhengchang-jiepou",
       "description": "正常不是\"没有异常\"，是知道什么算正常——按「先判读这张片，再判读这个骨 → 骨的三层与三个端 → 关节：间隙、面、囊与脂肪垫 → 脊柱的六条线」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 919
+      "chars": 936
     },
     {
       "dept": "骨伤系",
@@ -79735,7 +79775,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1023
+      "chars": 1044
     },
     {
       "dept": "骨伤系",
@@ -79750,7 +79790,7 @@
       "name": "jiben-bingbian",
       "description": "病变不是病名，是几种基本变化的组合——按「七种基本变化 → 破坏的边界，比破坏的大小更有信息 → 骨膜反应是时间的刻度 → 密度的两个方向」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 921
+      "chars": 938
     },
     {
       "dept": "骨伤系",
@@ -79765,7 +79805,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 975
+      "chars": 996
     },
     {
       "dept": "骨伤系",
@@ -79780,7 +79820,7 @@
       "name": "guzhe-tuowei",
       "description": "骨折的片子，先看片子，再看骨头——按「拍片的三条硬规矩 → 六步读片顺序 → 最容易漏的八处 → 脱位与半脱位：看关系，不看间隙」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 873
+      "chars": 890
     },
     {
       "dept": "骨伤系",
@@ -79795,7 +79835,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1058
+      "chars": 1079
     },
     {
       "dept": "骨伤系",
@@ -79810,7 +79850,7 @@
       "name": "guanjie-chuangshang",
       "description": "关节的伤，看不见的那一半才是麻烦——按「平片在关节伤里的三项任务 → MRI 的信号时间表 → 膝：四种结构，四条判据 → 肩、踝、腕：不稳是共同的主题」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 962
+      "chars": 979
     },
     {
       "dept": "骨伤系",
@@ -79825,7 +79865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1152
+      "chars": 1173
     },
     {
       "dept": "骨伤系",
@@ -79840,7 +79880,7 @@
       "name": "jizhu-sunshang",
       "description": "脊柱的片子，最危险的不是那条骨折线——按「先分稳定与不稳定，再谈压缩程度 → CT 骨窗的四个必看 → MRI 看三样东西 → 无骨折脱位型脊髓损伤」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1050
+      "chars": 1067
     },
     {
       "dept": "骨伤系",
@@ -79855,7 +79895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1091
+      "chars": 1112
     },
     {
       "dept": "骨伤系",
@@ -79870,7 +79910,7 @@
       "name": "jizhu-tuibian",
       "description": "退变是年龄写在片子上的字，痛是另一回事——按「退变的三件事 → 椎间盘：用词比结论重要 → 椎管与侧隐窝：狭窄的判据 → 终板与 Modic 改变」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 986
+      "chars": 1003
     },
     {
       "dept": "骨伤系",
@@ -79885,7 +79925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1103
+      "chars": 1124
     },
     {
       "dept": "骨伤系",
@@ -79900,7 +79940,7 @@
       "name": "ganran-yanxing",
       "description": "感染与肿瘤在早期长得像，时间是最好的鉴别——按「平片为什么总是慢一步 → 骨髓炎：MRI 是早期手段 → 化脓性关节炎与脊柱感染 → 炎性关节病的影像判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 998
+      "chars": 1015
     },
     {
       "dept": "骨伤系",
@@ -79915,7 +79955,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1043
+      "chars": 1065
     },
     {
       "dept": "骨伤系",
@@ -79930,7 +79970,7 @@
       "name": "guhuaisi-daixie",
       "description": "骨坏死最早的那一步，只有 MRI 看得见——按「骨坏死的部位与血供 → 早期只有 MRI 看得见 → 分期：塌陷是分水岭 → 骨质疏松：平片不能诊断」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 941
+      "chars": 959
     },
     {
       "dept": "骨伤系",
@@ -79945,7 +79985,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1046
+      "chars": 1068
     },
     {
       "dept": "骨伤系",
@@ -79960,7 +80000,67 @@
       "name": "zhongliu-ertong-jieru",
       "description": "儿童不是缩小的成人，肿瘤不是一诊断就手术——按「良恶性的六条判据 → 成人：转移瘤与骨髓瘤 → 儿童：骺板、生长板与骨龄 → 活检与介入：影像引导的边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 947
+      "chars": 965
+    },
+    {
+      "dept": "骨伤系",
+      "deptSlug": "04-gushang",
+      "subject": "骨科影像诊断学",
+      "subjectSlug": "09-guke-yingxiang-zhenduan",
+      "chapter": "11-ertong-guguanjie",
+      "chapterTitle": "第 11 章 · 儿童的片子要先问「这块骨头长到哪一步了」",
+      "kind": "prompt",
+      "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/outputs/prompt-11-ertong-guguanjie.md",
+      "title": "儿童的片子要先问「这块骨头长到哪一步了」 · 提示词",
+      "name": null,
+      "description": null,
+      "version": null,
+      "chars": 1008
+    },
+    {
+      "dept": "骨伤系",
+      "deptSlug": "04-gushang",
+      "subject": "骨科影像诊断学",
+      "subjectSlug": "09-guke-yingxiang-zhenduan",
+      "chapter": "11-ertong-guguanjie",
+      "chapterTitle": "第 11 章 · 儿童的片子要先问「这块骨头长到哪一步了」",
+      "kind": "skill",
+      "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/11-ertong-guguanjie/outputs/skill-ertong-guguanjie.md",
+      "title": "儿童的片子要先问「这块骨头长到哪一步了」",
+      "name": "ertong-guguanjie",
+      "description": "儿童的片子要先问「这块骨头长到哪一步了」——按「三件事决定了儿童片怎么读 → 良性病变的谱系与成人的完全不同 → 儿童感染与儿童肿瘤：靠什么分开 → 辐射与随访：儿童片的另一条判据」走一遍本章判据",
+      "version": "2.0.0",
+      "chars": 900
+    },
+    {
+      "dept": "骨伤系",
+      "deptSlug": "04-gushang",
+      "subject": "骨科影像诊断学",
+      "subjectSlug": "09-guke-yingxiang-zhenduan",
+      "chapter": "12-jieru-yindao",
+      "chapterTitle": "第 12 章 · 介入能做的是「局部控制」，不是「替代诊断」",
+      "kind": "prompt",
+      "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/outputs/prompt-12-jieru-yindao.md",
+      "title": "介入能做的是「局部控制」，不是「替代诊断」 · 提示词",
+      "name": null,
+      "description": null,
+      "version": null,
+      "chars": 956
+    },
+    {
+      "dept": "骨伤系",
+      "deptSlug": "04-gushang",
+      "subject": "骨科影像诊断学",
+      "subjectSlug": "09-guke-yingxiang-zhenduan",
+      "chapter": "12-jieru-yindao",
+      "chapterTitle": "第 12 章 · 介入能做的是「局部控制」，不是「替代诊断」",
+      "kind": "skill",
+      "file": "departments/04-gushang/09-guke-yingxiang-zhenduan/chapters/12-jieru-yindao/outputs/skill-jieru-yindao.md",
+      "title": "介入能做的是「局部控制」，不是「替代诊断」",
+      "name": "jieru-yindao",
+      "description": "介入能做的是「局部控制」，不是「替代诊断」——按「先分目的：三类用途，三套判据 → 活检：一条路径决定了一次手术 → 血管造影与栓塞：适应证与代价 → 椎体成形与消融：两个高频操作的边界」走一遍本章判据",
+      "version": "2.0.0",
+      "chars": 843
     },
     {
       "dept": "骨伤系",

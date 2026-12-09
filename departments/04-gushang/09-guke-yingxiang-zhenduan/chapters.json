@@ -1,85 +1,101 @@
 {
- "note": "骨科影像诊断学：10 章 ← 教材 13 章（无单元复用）。",
- "chapters": [
-  {
-   "n": 1,
-   "slug": "01-xulun-jishu",
-   "title": "先问要回答什么，再决定拍什么",
-   "status": "🚧",
-   "docs": "docs/zh.md",
-   "code": "code/main.js"
-  },
-  {
-   "n": 2,
-   "slug": "02-zhengchang-jiepou",
-   "title": "正常不是\"没有异常\"，是知道什么算正常",
-   "status": "🚧",
-   "docs": "docs/zh.md",
-   "code": "code/main.js"
-  },
-  {
-   "n": 3,
-   "slug": "03-jiben-bingbian",
-   "title": "病变不是病名，是几种基本变化的组合",
-   "status": "🚧",
-   "docs": "docs/zh.md",
-   "code": "code/main.js"
-  },
-  {
-   "n": 4,
-   "slug": "04-guzhe-tuowei",
-   "title": "骨折的片子，先看片子，再看骨头",
-   "status": "🚧",
-   "docs": "docs/zh.md",
-   "code": "code/main.js"
-  },
-  {
-   "n": 5,
-   "slug": "05-guanjie-chuangshang",
-   "title": "关节的伤，看不见的那一半才是麻烦",
-   "status": "🚧",
-   "docs": "docs/zh.md",
-   "code": "code/main.js"
-  },
-  {
-   "n": 6,
-   "slug": "06-jizhu-sunshang",
-   "title": "脊柱的片子，最危险的不是那条骨折线",
-   "status": "🚧",
-   "docs": "docs/zh.md",
-   "code": "code/main.js"
-  },
-  {
-   "n": 7,
-   "slug": "07-jizhu-tuibian",
-   "title": "退变是年龄写在片子上的字，痛是另一回事",
-   "status": "🚧",
-   "docs": "docs/zh.md",
-   "code": "code/main.js"
-  },
-  {
-   "n": 8,
-   "slug": "08-ganran-yanxing",
-   "title": "感染与肿瘤在早期长得像，时间是最好的鉴别",
-   "status": "🚧",
-   "docs": "docs/zh.md",
-   "code": "code/main.js"
-  },
-  {
-   "n": 9,
-   "slug": "09-guhuaisi-daixie",
-   "title": "骨坏死最早的那一步，只有 MRI 看得见",
-   "status": "🚧",
-   "docs": "docs/zh.md",
-   "code": "code/main.js"
-  },
-  {
-   "n": 10,
-   "slug": "10-zhongliu-ertong-jieru",
-   "title": "儿童不是缩小的成人，肿瘤不是一诊断就手术",
-   "status": "🚧",
-   "docs": "docs/zh.md",
-   "code": "code/main.js"
-  }
- ]
+  "note": "骨科影像诊断学：10 章 ← 教材 13 章（无单元复用）。",
+  "chapters": [
+    {
+      "n": 1,
+      "slug": "01-xulun-jishu",
+      "title": "先问要回答什么，再决定拍什么",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 2,
+      "slug": "02-zhengchang-jiepou",
+      "title": "正常不是\"没有异常\"，是知道什么算正常",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 3,
+      "slug": "03-jiben-bingbian",
+      "title": "病变不是病名，是几种基本变化的组合",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 4,
+      "slug": "04-guzhe-tuowei",
+      "title": "骨折的片子，先看片子，再看骨头",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 5,
+      "slug": "05-guanjie-chuangshang",
+      "title": "关节的伤，看不见的那一半才是麻烦",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 6,
+      "slug": "06-jizhu-sunshang",
+      "title": "脊柱的片子，最危险的不是那条骨折线",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 7,
+      "slug": "07-jizhu-tuibian",
+      "title": "退变是年龄写在片子上的字，痛是另一回事",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 8,
+      "slug": "08-ganran-yanxing",
+      "title": "感染与肿瘤在早期长得像，时间是最好的鉴别",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 9,
+      "slug": "09-guhuaisi-daixie",
+      "title": "骨坏死最早的那一步，只有 MRI 看得见",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 10,
+      "slug": "10-zhongliu-ertong-jieru",
+      "title": "儿童不是缩小的成人，肿瘤不是一诊断就手术",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 11,
+      "slug": "11-ertong-guguanjie",
+      "title": "儿童的片子要先问「这块骨头长到哪一步了」",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    },
+    {
+      "n": 12,
+      "slug": "12-jieru-yindao",
+      "title": "介入能做的是「局部控制」，不是「替代诊断」",
+      "status": "🚧",
+      "docs": "docs/zh.md",
+      "code": "code/main.js"
+    }
+  ]
 }

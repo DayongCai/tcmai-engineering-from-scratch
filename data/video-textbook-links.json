@@ -22362,7 +22362,7 @@
    "semester": 6,
    "videoStatus": "platform",
    "lectures": 10,
-   "teachingChapters": 10,
+   "teachingChapters": 12,
    "textbookChapters": 13,
    "mappedBy": null,
    "status": "partial",
@@ -22375,10 +22375,7 @@
      "durationSec": 704,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 1,
-      "title": "先问要回答什么，再决定拍什么"
-     },
+     "teaching": null,
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -22390,10 +22387,7 @@
      "durationSec": 648,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 2,
-      "title": "正常不是\"没有异常\"，是知道什么算正常"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 10,
@@ -22411,10 +22405,7 @@
      "durationSec": 663,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 3,
-      "title": "病变不是病名，是几种基本变化的组合"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 1,
@@ -22432,10 +22423,7 @@
      "durationSec": 724,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 4,
-      "title": "骨折的片子，先看片子，再看骨头"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 5,
@@ -22453,10 +22441,7 @@
      "durationSec": 656,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 5,
-      "title": "关节的伤，看不见的那一半才是麻烦"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 3,
@@ -22474,10 +22459,7 @@
      "durationSec": 643,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 6,
-      "title": "脊柱的片子，最危险的不是那条骨折线"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 3,
@@ -22495,10 +22477,7 @@
      "durationSec": 667,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 7,
-      "title": "退变是年龄写在片子上的字，痛是另一回事"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 8,
@@ -22516,10 +22495,7 @@
      "durationSec": 592,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 8,
-      "title": "感染与肿瘤在早期长得像，时间是最好的鉴别"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 5,
@@ -22537,10 +22513,7 @@
      "durationSec": 569,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 9,
-      "title": "骨坏死最早的那一步，只有 MRI 看得见"
-     },
+     "teaching": null,
      "textbook": [
       {
        "no": 6,
@@ -22558,10 +22531,7 @@
      "durationSec": 556,
      "cues": 0,
      "source": "platform",
-     "teaching": {
-      "no": 10,
-      "title": "儿童不是缩小的成人，肿瘤不是一诊断就手术"
-     },
+     "teaching": null,
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
