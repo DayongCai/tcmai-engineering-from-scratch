@@ -10,7 +10,7 @@
   "units": 18544,
   "withVideo": 189,
   "lectures": 2447,
-  "linkedLectures": 2222,
+  "linkedLectures": 2223,
   "videoHours": 367.3,
   "textbookBase": 150,
   "external": 3,
@@ -65,7 +65,7 @@
    "units": 1811,
    "withVideo": 22,
    "lectures": 228,
-   "linked": 198,
+   "linked": 199,
    "textbookBase": 12,
    "external": 0,
    "derived": 7,
@@ -1211,10 +1211,10 @@
    "单元汉字": 147864,
    "视频讲数": 12,
    "视频时长秒": 7776.2,
-   "对齐讲数": 8,
-   "未对齐讲数": 4,
+   "对齐讲数": 9,
+   "未对齐讲数": 3,
    "链条状态": "待补",
-   "问题": "视频 4 讲未对齐教材"
+   "问题": "视频 3 讲未对齐教材"
   },
   {
    "院系": "针灸系",
