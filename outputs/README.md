@@ -14386,8 +14386,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 团队不是把能人凑齐，是把互依关系设计出来 · 提示词 | — | 785 | [`prompt-10-p10.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/10-p10/outputs/prompt-10-p10.md) |
-| skill | 团队不是把能人凑齐，是把互依关系设计出来 | 团队不是把能人凑齐，是把互依关系设计出来——按「团队与群体的分界只有一条：互依 → 角色齐备，比角色优秀更要紧 → 效能的五个条件，和一个被反复验证的中间变量 → 阶段模型：用来定干预，不用来定时间表」走一遍本章判据 | 679 | [`skill-p10.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/10-p10/outputs/skill-p10.md) |
+| prompt | 团队不是把能人凑齐，是把互依关系设计出来 · 提示词 | — | 905 | [`prompt-10-p10.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/10-p10/outputs/prompt-10-p10.md) |
+| skill | 团队不是把能人凑齐，是把互依关系设计出来 | 团队不是把能人凑齐，是把互依关系设计出来——按「团队与群体的分界只有一条：互依 → 角色齐备，比角色优秀更要紧 → 效能的五个条件，和一个被反复验证的中间变量 → 阶段模型：用来定干预，不用来定时间表」走一遍本章判据 | 795 | [`skill-p10.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/10-p10/outputs/skill-p10.md) |
 
 #### 第 11 章 · 话没有传丢，是一层层被筛掉了
 
@@ -14395,8 +14395,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 话没有传丢，是一层层被筛掉了 · 提示词 | — | 843 | [`prompt-11-p11.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/11-p11/outputs/prompt-11-p11.md) |
-| skill | 话没有传丢，是一层层被筛掉了 | 话没有传丢，是一层层被筛掉了——按「传递链的算术：每层留一点，层数一乘就没了 → 倾听不是态度，是一组可练的动作 → 沟通风格：两个维度，没有最优 → 人际知觉的三道系统性偏差」走一遍本章判据 | 743 | [`skill-p11.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/11-p11/outputs/skill-p11.md) |
+| prompt | 话没有传丢，是一层层被筛掉了 · 提示词 | — | 937 | [`prompt-11-p11.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/11-p11/outputs/prompt-11-p11.md) |
+| skill | 话没有传丢，是一层层被筛掉了 | 话没有传丢，是一层层被筛掉了——按「传递链的算术：每层留一点，层数一乘就没了 → 倾听不是态度，是一组可练的动作 → 沟通风格：两个维度，没有最优 → 人际知觉的三道系统性偏差」走一遍本章判据 | 833 | [`skill-p11.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/11-p11/outputs/skill-p11.md) |
 
 #### 第 12 章 · 冲突不需要消灭，需要定价
 
@@ -14404,8 +14404,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 冲突不需要消灭，需要定价 · 提示词 | — | 801 | [`prompt-12-p12.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/12-p12/outputs/prompt-12-p12.md) |
-| skill | 冲突不需要消灭，需要定价 | 冲突不需要消灭，需要定价——按「两种冲突，方向相反 → 五种处理方式：没有最优，只有匹配 → 冲突升级的五段，越早越便宜 → 谈判：先算清三件事」走一遍本章判据 | 703 | [`skill-p12.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/12-p12/outputs/skill-p12.md) |
+| prompt | 冲突不需要消灭，需要定价 · 提示词 | — | 775 | [`prompt-12-p12.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/12-p12/outputs/prompt-12-p12.md) |
+| skill | 冲突不需要消灭，需要定价 | 冲突不需要消灭，需要定价——按「两种冲突，方向相反 → 五种处理方式：没有最优，只有匹配 → 冲突升级的五段，越早越便宜 → 谈判：先算清三件事」走一遍本章判据 | 673 | [`skill-p12.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/12-p12/outputs/skill-p12.md) |
 
 #### 第 13 章 · 领导力不是一种人格，是一组被情境激活的关系
 
@@ -14413,8 +14413,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 领导力不是一种人格，是一组被情境激活的关系 · 提示词 | — | 821 | [`prompt-13-p13.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/13-p13/outputs/prompt-13-p13.md) |
-| skill | 领导力不是一种人格，是一组被情境激活的关系 | 领导力不是一种人格，是一组被情境激活的关系——按「特质论：从破产到有限复归 → 行为理论：两个维度，四次翻车 → 权变：三条路，各自的门槛 → LMX：领导对每个人都不一样」走一遍本章判据 | 714 | [`skill-p13.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/13-p13/outputs/skill-p13.md) |
+| prompt | 领导力不是一种人格，是一组被情境激活的关系 · 提示词 | — | 919 | [`prompt-13-p13.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/13-p13/outputs/prompt-13-p13.md) |
+| skill | 领导力不是一种人格，是一组被情境激活的关系 | 领导力不是一种人格，是一组被情境激活的关系——按「特质论：从破产到有限复归 → 行为理论：两个维度，四次翻车 → 权变：三条路，各自的门槛 → LMX：领导对每个人都不一样」走一遍本章判据 | 808 | [`skill-p13.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/13-p13/outputs/skill-p13.md) |
 
 #### 第 14 章 · 文化不是墙上的标语，是没人监督时默认的那套做法
 
@@ -14422,8 +14422,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 文化不是墙上的标语，是没人监督时默认的那套做法 · 提示词 | — | 764 | [`prompt-14-p14.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/14-p14/outputs/prompt-14-p14.md) |
-| skill | 文化不是墙上的标语，是没人监督时默认的那套做法 | 文化不是墙上的标语，是没人监督时默认的那套做法——按「心理契约：没写下来的那部分才管用 → 组织承诺三种，别混着用 → 组织公民行为：美德的另一面 → 文化三层：不一致时，第三层赢」走一遍本章判据 | 655 | [`skill-p14.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/14-p14/outputs/skill-p14.md) |
+| prompt | 文化不是墙上的标语，是没人监督时默认的那套做法 · 提示词 | — | 852 | [`prompt-14-p14.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/14-p14/outputs/prompt-14-p14.md) |
+| skill | 文化不是墙上的标语，是没人监督时默认的那套做法 | 文化不是墙上的标语，是没人监督时默认的那套做法——按「心理契约：没写下来的那部分才管用 → 组织承诺三种，别混着用 → 组织公民行为：美德的另一面 → 文化三层：不一致时，第三层赢」走一遍本章判据 | 739 | [`skill-p14.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/14-p14/outputs/skill-p14.md) |
 
 #### 第 15 章 · 压力不是活多，是要得多、能控的少
 
@@ -14431,8 +14431,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 压力不是活多，是要得多、能控的少 · 提示词 | — | 858 | [`prompt-15-p15.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/15-p15/outputs/prompt-15-p15.md) |
-| skill | 压力不是活多，是要得多、能控的少 | 压力不是活多，是要得多、能控的少——按「要求—控制模型：把「忙」与「耗竭」分开 → JD-R：两条路径，一条不能替代另一条 → 倦怠三维，与它的正式地位 → 认知评价与应对：同一件事，不同的伤」走一遍本章判据 | 756 | [`skill-p15.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/15-p15/outputs/skill-p15.md) |
+| prompt | 压力不是活多，是要得多、能控的少 · 提示词 | — | 824 | [`prompt-15-p15.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/15-p15/outputs/prompt-15-p15.md) |
+| skill | 压力不是活多，是要得多、能控的少 | 压力不是活多，是要得多、能控的少——按「要求—控制模型：把「忙」与「耗竭」分开 → JD-R：两条路径，一条不能替代另一条 → 倦怠三维，与它的正式地位 → 认知评价与应对：同一件事，不同的伤」走一遍本章判据 | 718 | [`skill-p15.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/15-p15/outputs/skill-p15.md) |
 
 #### 第 16 章 · 心理服务的瓶颈不在咨询室，在门口
 
@@ -14440,8 +14440,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 心理服务的瓶颈不在咨询室，在门口 · 提示词 | — | 781 | [`prompt-16-p16.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/16-p16/outputs/prompt-16-p16.md) |
-| skill | 心理服务的瓶颈不在咨询室，在门口 | 心理服务的瓶颈不在咨询室，在门口——按「EAP 是什么，不是什么 → 使用率的算术，与它的不可比性 → 保密不是承诺，是结构 → 效果评价：三层指标与 ROI 的陷阱」走一遍本章判据 | 679 | [`skill-p16.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/16-p16/outputs/skill-p16.md) |
+| prompt | 心理服务的瓶颈不在咨询室，在门口 · 提示词 | — | 887 | [`prompt-16-p16.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/16-p16/outputs/prompt-16-p16.md) |
+| skill | 心理服务的瓶颈不在咨询室，在门口 | 心理服务的瓶颈不在咨询室，在门口——按「EAP 是什么，不是什么 → 使用率的算术，与它的不可比性 → 保密不是承诺，是结构 → 效果评价：三层指标与 ROI 的陷阱」走一遍本章判据 | 781 | [`skill-p16.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/16-p16/outputs/skill-p16.md) |
 
 #### 第 17 章 · 人抗拒的不是变化，是变化里的损失
 
@@ -14449,8 +14449,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 人抗拒的不是变化，是变化里的损失 · 提示词 | — | 770 | [`prompt-17-p17.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/17-p17/outputs/prompt-17-p17.md) |
-| skill | 人抗拒的不是变化，是变化里的损失 | 人抗拒的不是变化，是变化里的损失——按「工作设计的五个核心特征，与一个可算的分数 → 工作重塑：员工自己在改岗位 → 职业发展：匹配、阶段与通道 → 变革中的心理反应：别套用那五个阶段」走一遍本章判据 | 668 | [`skill-p17.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/17-p17/outputs/skill-p17.md) |
+| prompt | 人抗拒的不是变化，是变化里的损失 · 提示词 | — | 844 | [`prompt-17-p17.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/17-p17/outputs/prompt-17-p17.md) |
+| skill | 人抗拒的不是变化，是变化里的损失 | 人抗拒的不是变化，是变化里的损失——按「工作设计的五个核心特征，与一个可算的分数 → 工作重塑：员工自己在改岗位 → 职业发展：匹配、阶段与通道 → 变革中的心理反应：别套用那五个阶段」走一遍本章判据 | 738 | [`skill-p17.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/17-p17/outputs/skill-p17.md) |
 
 #### 第 18 章 · 平台算得出相关，算不出该由谁负责
 
@@ -14458,8 +14458,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 平台算得出相关，算不出该由谁负责 · 提示词 | — | 758 | [`prompt-18-p18.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/18-p18/outputs/prompt-18-p18.md) |
-| skill | 平台算得出相关，算不出该由谁负责 | 平台算得出相关，算不出该由谁负责——按「PBU：可计算的最小单位，与它的边界 → 能力映射：三层对齐，与「对齐过度」的风险 → 文本与行为计算：构念效度是唯一门槛 → 可解释性与人工复核：三档与一条底线」走一遍本章判据 | 656 | [`skill-p18.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/18-p18/outputs/skill-p18.md) |
+| prompt | 平台算得出相关，算不出该由谁负责 · 提示词 | — | 830 | [`prompt-18-p18.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/18-p18/outputs/prompt-18-p18.md) |
+| skill | 平台算得出相关，算不出该由谁负责 | 平台算得出相关，算不出该由谁负责——按「PBU：可计算的最小单位，与它的边界 → 能力映射：三层对齐，与「对齐过度」的风险 → 文本与行为计算：构念效度是唯一门槛 → 可解释性与人工复核：三档与一条底线」走一遍本章判据 | 724 | [`skill-p18.md`](../departments/06-guanli/18-guanli-xinli-xue/chapters/18-p18/outputs/skill-p18.md) |
 
 ### 社会医学
 
@@ -14471,8 +14471,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 医学看得见病，看不见人是怎么病的 · 提示词 | — | 1005 | [`prompt-01-z191.md`](../departments/06-guanli/19-shehui-yixue/chapters/01-z191/outputs/prompt-01-z191.md) |
-| skill | 医学看得见病，看不见人是怎么病的 | 医学看得见病，看不见人是怎么病的——按「三次卫生革命，同一个提问 → 它不叫医学社会学 → 方法的核心是「可比」 → 四种设计，四类失效」走一遍本章判据 | 897 | [`skill-z191.md`](../departments/06-guanli/19-shehui-yixue/chapters/01-z191/outputs/skill-z191.md) |
+| prompt | 医学看得见病，看不见人是怎么病的 · 提示词 | — | 1045 | [`prompt-01-z191.md`](../departments/06-guanli/19-shehui-yixue/chapters/01-z191/outputs/prompt-01-z191.md) |
+| skill | 医学看得见病，看不见人是怎么病的 | 医学看得见病，看不见人是怎么病的——按「三次卫生革命，同一个提问 → 它不叫医学社会学 → 方法的核心是「可比」 → 四种设计，四类失效」走一遍本章判据 | 933 | [`skill-z191.md`](../departments/06-guanli/19-shehui-yixue/chapters/01-z191/outputs/skill-z191.md) |
 
 #### 第 2 章 · 寿命的差距不在基因里，在地址里
 
@@ -14480,8 +14480,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 寿命的差距不在基因里，在地址里 · 提示词 | — | 1030 | [`prompt-02-z192.md`](../departments/06-guanli/19-shehui-yixue/chapters/02-z192/outputs/prompt-02-z192.md) |
-| skill | 寿命的差距不在基因里，在地址里 | 寿命的差距不在基因里，在地址里——按「彩虹模型：不是分类，是传导 → 从「因素」到「路径」：三条可追的机制 → 梯度，而不是两极 → 生命历程：暴露会累积」走一遍本章判据 | 923 | [`skill-z192.md`](../departments/06-guanli/19-shehui-yixue/chapters/02-z192/outputs/skill-z192.md) |
+| prompt | 寿命的差距不在基因里，在地址里 · 提示词 | — | 1068 | [`prompt-02-z192.md`](../departments/06-guanli/19-shehui-yixue/chapters/02-z192/outputs/prompt-02-z192.md) |
+| skill | 寿命的差距不在基因里，在地址里 | 寿命的差距不在基因里，在地址里——按「彩虹模型：不是分类，是传导 → 从「因素」到「路径」：三条可追的机制 → 梯度，而不是两极 → 生命历程：暴露会累积」走一遍本章判据 | 957 | [`skill-z192.md`](../departments/06-guanli/19-shehui-yixue/chapters/02-z192/outputs/skill-z192.md) |
 
 #### 第 3 章 · 公平不是平均：可避免的差异才叫不公平
 
@@ -14489,8 +14489,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 公平不是平均：可避免的差异才叫不公平 · 提示词 | — | 990 | [`prompt-03-z193.md`](../departments/06-guanli/19-shehui-yixue/chapters/03-z193/outputs/prompt-03-z193.md) |
-| skill | 公平不是平均：可避免的差异才叫不公平 | 公平不是平均：可避免的差异才叫不公平——按「三个词要先分开 → 三种公平观，对应三种政策 → 怎么量：四个指标与一个陷阱 → 中间的大多数」走一遍本章判据 | 880 | [`skill-z193.md`](../departments/06-guanli/19-shehui-yixue/chapters/03-z193/outputs/skill-z193.md) |
+| prompt | 公平不是平均：可避免的差异才叫不公平 · 提示词 | — | 1024 | [`prompt-03-z193.md`](../departments/06-guanli/19-shehui-yixue/chapters/03-z193/outputs/prompt-03-z193.md) |
+| skill | 公平不是平均：可避免的差异才叫不公平 | 公平不是平均：可避免的差异才叫不公平——按「三个词要先分开 → 三种公平观，对应三种政策 → 怎么量：四个指标与一个陷阱 → 中间的大多数」走一遍本章判据 | 910 | [`skill-z193.md`](../departments/06-guanli/19-shehui-yixue/chapters/03-z193/outputs/skill-z193.md) |
 
 #### 第 4 章 · 行为不是选择：为什么「管住嘴迈开腿」劝不动人
 
@@ -14498,8 +14498,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 行为不是选择：为什么「管住嘴迈开腿」劝不动人 · 提示词 | — | 988 | [`prompt-04-z194.md`](../departments/06-guanli/19-shehui-yixue/chapters/04-z194/outputs/prompt-04-z194.md) |
-| skill | 行为不是选择：为什么「管住嘴迈开腿」劝不动人 | 行为不是选择：为什么「管住嘴迈开腿」劝不动人——按「行为的三层，只动一层等于没动 → 五个模型，各答一类问题 → 剂量：小效应 × 高覆盖 → 环境：四条杠杆，四种侵入性」走一遍本章判据 | 874 | [`skill-z194.md`](../departments/06-guanli/19-shehui-yixue/chapters/04-z194/outputs/skill-z194.md) |
+| prompt | 行为不是选择：为什么「管住嘴迈开腿」劝不动人 · 提示词 | — | 1008 | [`prompt-04-z194.md`](../departments/06-guanli/19-shehui-yixue/chapters/04-z194/outputs/prompt-04-z194.md) |
+| skill | 行为不是选择：为什么「管住嘴迈开腿」劝不动人 | 行为不是选择：为什么「管住嘴迈开腿」劝不动人——按「行为的三层，只动一层等于没动 → 五个模型，各答一类问题 → 剂量：小效应 × 高覆盖 → 环境：四条杠杆，四种侵入性」走一遍本章判据 | 890 | [`skill-z194.md`](../departments/06-guanli/19-shehui-yixue/chapters/04-z194/outputs/skill-z194.md) |
 
 #### 第 5 章 · 需要、需求与利用：三个词不是一回事
 
@@ -14507,8 +14507,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 需要、需求与利用：三个词不是一回事 · 提示词 | — | 969 | [`prompt-05-z195.md`](../departments/06-guanli/19-shehui-yixue/chapters/05-z195/outputs/prompt-05-z195.md) |
-| skill | 需要、需求与利用：三个词不是一回事 | 需要、需求与利用：三个词不是一回事——按「四种「需要」，选错分母就选错政策 → 从需要到利用：一条会漏水的管道 → 可及性不是「有没有医院」 → 供方也会制造需求」走一遍本章判据 | 860 | [`skill-z195.md`](../departments/06-guanli/19-shehui-yixue/chapters/05-z195/outputs/skill-z195.md) |
+| prompt | 需要、需求与利用：三个词不是一回事 · 提示词 | — | 990 | [`prompt-05-z195.md`](../departments/06-guanli/19-shehui-yixue/chapters/05-z195/outputs/prompt-05-z195.md) |
+| skill | 需要、需求与利用：三个词不是一回事 | 需要、需求与利用：三个词不是一回事——按「四种「需要」，选错分母就选错政策 → 从需要到利用：一条会漏水的管道 → 可及性不是「有没有医院」 → 供方也会制造需求」走一遍本章判据 | 877 | [`skill-z195.md`](../departments/06-guanli/19-shehui-yixue/chapters/05-z195/outputs/skill-z195.md) |
 
 #### 第 6 章 · 社区卫生不是小医院：把家庭当作服务单元
 
@@ -14516,8 +14516,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 社区卫生不是小医院：把家庭当作服务单元 · 提示词 | — | 956 | [`prompt-06-z196.md`](../departments/06-guanli/19-shehui-yixue/chapters/06-z196/outputs/prompt-06-z196.md) |
-| skill | 社区卫生不是小医院：把家庭当作服务单元 | 社区卫生不是小医院：把家庭当作服务单元——按「社区诊断：先知道自己管的是谁 → 家庭作为服务单元 → 连续性：基层唯一无法被替代的产品 → 六位一体的清单为什么总是做不深」走一遍本章判据 | 845 | [`skill-z196.md`](../departments/06-guanli/19-shehui-yixue/chapters/06-z196/outputs/skill-z196.md) |
+| prompt | 社区卫生不是小医院：把家庭当作服务单元 · 提示词 | — | 1004 | [`prompt-06-z196.md`](../departments/06-guanli/19-shehui-yixue/chapters/06-z196/outputs/prompt-06-z196.md) |
+| skill | 社区卫生不是小医院：把家庭当作服务单元 | 社区卫生不是小医院：把家庭当作服务单元——按「社区诊断：先知道自己管的是谁 → 家庭作为服务单元 → 连续性：基层唯一无法被替代的产品 → 六位一体的清单为什么总是做不深」走一遍本章判据 | 889 | [`skill-z196.md`](../departments/06-guanli/19-shehui-yixue/chapters/06-z196/outputs/skill-z196.md) |
 
 #### 第 7 章 · 医保保的是钱，救助保的是人
 
@@ -14525,8 +14525,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 医保保的是钱，救助保的是人 · 提示词 | — | 918 | [`prompt-07-z197.md`](../departments/06-guanli/19-shehui-yixue/chapters/07-z197/outputs/prompt-07-z197.md) |
-| skill | 医保保的是钱，救助保的是人 | 医保保的是钱，救助保的是人——按「风险池的算术 → 给付结构：四种工具，四种代价 → 三层保障与三处缝隙 → 道德风险与逆向选择」走一遍本章判据 | 813 | [`skill-z197.md`](../departments/06-guanli/19-shehui-yixue/chapters/07-z197/outputs/skill-z197.md) |
+| prompt | 医保保的是钱，救助保的是人 · 提示词 | — | 975 | [`prompt-07-z197.md`](../departments/06-guanli/19-shehui-yixue/chapters/07-z197/outputs/prompt-07-z197.md) |
+| skill | 医保保的是钱，救助保的是人 | 医保保的是钱，救助保的是人——按「风险池的算术 → 给付结构：四种工具，四种代价 → 三层保障与三处缝隙 → 道德风险与逆向选择」走一遍本章判据 | 866 | [`skill-z197.md`](../departments/06-guanli/19-shehui-yixue/chapters/07-z197/outputs/skill-z197.md) |
 
 #### 第 8 章 · 政策不是文件：从议程到街头的一千次改写
 
@@ -14534,8 +14534,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 政策不是文件：从议程到街头的一千次改写 · 提示词 | — | 915 | [`prompt-08-z198.md`](../departments/06-guanli/19-shehui-yixue/chapters/08-z198/outputs/prompt-08-z198.md) |
-| skill | 政策不是文件：从议程到街头的一千次改写 | 政策不是文件：从议程到街头的一千次改写——按「议程：问题不是自己浮上来的 → 形成：模糊是达成协议的技术 → 执行：街头官僚的自由裁量 → 评估：三种常见的假因果」走一遍本章判据 | 804 | [`skill-z198.md`](../departments/06-guanli/19-shehui-yixue/chapters/08-z198/outputs/skill-z198.md) |
+| prompt | 政策不是文件：从议程到街头的一千次改写 · 提示词 | — | 940 | [`prompt-08-z198.md`](../departments/06-guanli/19-shehui-yixue/chapters/08-z198/outputs/prompt-08-z198.md) |
+| skill | 政策不是文件：从议程到街头的一千次改写 | 政策不是文件：从议程到街头的一千次改写——按「议程：问题不是自己浮上来的 → 形成：模糊是达成协议的技术 → 执行：街头官僚的自由裁量 → 评估：三种常见的假因果」走一遍本章判据 | 825 | [`skill-z198.md`](../departments/06-guanli/19-shehui-yixue/chapters/08-z198/outputs/skill-z198.md) |
 
 #### 第 9 章 · 资源不会自己走到需要的地方
 
@@ -14543,8 +14543,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 资源不会自己走到需要的地方 · 提示词 | — | 891 | [`prompt-09-z199.md`](../departments/06-guanli/19-shehui-yixue/chapters/09-z199/outputs/prompt-09-z199.md) |
-| skill | 资源不会自己走到需要的地方 | 资源不会自己走到需要的地方——按「四种口径，四种结论 → 集聚：效率与差距来自同一个机制 → 怎么量：基尼与它的分解 → 工具：五种手段，五种时滞」走一遍本章判据 | 786 | [`skill-z199.md`](../departments/06-guanli/19-shehui-yixue/chapters/09-z199/outputs/skill-z199.md) |
+| prompt | 资源不会自己走到需要的地方 · 提示词 | — | 948 | [`prompt-09-z199.md`](../departments/06-guanli/19-shehui-yixue/chapters/09-z199/outputs/prompt-09-z199.md) |
+| skill | 资源不会自己走到需要的地方 | 资源不会自己走到需要的地方——按「四种口径，四种结论 → 集聚：效率与差距来自同一个机制 → 怎么量：基尼与它的分解 → 工具：五种手段，五种时滞」走一遍本章判据 | 839 | [`skill-z199.md`](../departments/06-guanli/19-shehui-yixue/chapters/09-z199/outputs/skill-z199.md) |
 
 #### 第 10 章 · 尺子只量得出它打算量的那部分
 
@@ -14552,8 +14552,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 尺子只量得出它打算量的那部分 · 提示词 | — | 897 | [`prompt-10-z1910.md`](../departments/06-guanli/19-shehui-yixue/chapters/10-z1910/outputs/prompt-10-z1910.md) |
-| skill | 尺子只量得出它打算量的那部分 | 尺子只量得出它打算量的那部分——按「四层指标各自照亮什么 → 复合指标：把四层压成一个数要付什么 → 指标体系的三个技术关口 → 指标一旦成为目标」走一遍本章判据 | 791 | [`skill-z1910.md`](../departments/06-guanli/19-shehui-yixue/chapters/10-z1910/outputs/skill-z1910.md) |
+| prompt | 尺子只量得出它打算量的那部分 · 提示词 | — | 919 | [`prompt-10-z1910.md`](../departments/06-guanli/19-shehui-yixue/chapters/10-z1910/outputs/prompt-10-z1910.md) |
+| skill | 尺子只量得出它打算量的那部分 | 尺子只量得出它打算量的那部分——按「四层指标各自照亮什么 → 复合指标：把四层压成一个数要付什么 → 指标体系的三个技术关口 → 指标一旦成为目标」走一遍本章判据 | 809 | [`skill-z1910.md`](../departments/06-guanli/19-shehui-yixue/chapters/10-z1910/outputs/skill-z1910.md) |
 
 #### 第 11 章 · 样本不是缩小版的人群
 
@@ -14561,8 +14561,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 样本不是缩小版的人群 · 提示词 | — | 980 | [`prompt-11-z1911.md`](../departments/06-guanli/19-shehui-yixue/chapters/11-z1911/outputs/prompt-11-z1911.md) |
-| skill | 样本不是缩小版的人群 | 样本不是缩小版的人群——按「抽样框：最常被跳过的一步 → 四种设计，四种方差代价 → 权重：三个动作，一个后果 → 无应答与测量误差：两个方向相反的问题」走一遍本章判据 | 878 | [`skill-z1911.md`](../departments/06-guanli/19-shehui-yixue/chapters/11-z1911/outputs/skill-z1911.md) |
+| prompt | 样本不是缩小版的人群 · 提示词 | — | 1002 | [`prompt-11-z1911.md`](../departments/06-guanli/19-shehui-yixue/chapters/11-z1911/outputs/prompt-11-z1911.md) |
+| skill | 样本不是缩小版的人群 | 样本不是缩小版的人群——按「抽样框：最常被跳过的一步 → 四种设计，四种方差代价 → 权重：三个动作，一个后果 → 无应答与测量误差：两个方向相反的问题」走一遍本章判据 | 896 | [`skill-z1911.md`](../departments/06-guanli/19-shehui-yixue/chapters/11-z1911/outputs/skill-z1911.md) |
 
 #### 第 12 章 · 统计口径是制度的产物，不是自然的分类
 
@@ -14570,8 +14570,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 统计口径是制度的产物，不是自然的分类 · 提示词 | — | 961 | [`prompt-12-z1912.md`](../departments/06-guanli/19-shehui-yixue/chapters/12-z1912/outputs/prompt-12-z1912.md) |
-| skill | 统计口径是制度的产物，不是自然的分类 | 统计口径是制度的产物，不是自然的分类——按「定义先于公式 → 三种分母，三种陷阱 → 标准化与寿命表：两件必须会的工具 → 疾病统计的三个频度」走一遍本章判据 | 851 | [`skill-z1912.md`](../departments/06-guanli/19-shehui-yixue/chapters/12-z1912/outputs/skill-z1912.md) |
+| prompt | 统计口径是制度的产物，不是自然的分类 · 提示词 | — | 983 | [`prompt-12-z1912.md`](../departments/06-guanli/19-shehui-yixue/chapters/12-z1912/outputs/prompt-12-z1912.md) |
+| skill | 统计口径是制度的产物，不是自然的分类 | 统计口径是制度的产物，不是自然的分类——按「定义先于公式 → 三种分母，三种陷阱 → 标准化与寿命表：两件必须会的工具 → 疾病统计的三个频度」走一遍本章判据 | 869 | [`skill-z1912.md`](../departments/06-guanli/19-shehui-yixue/chapters/12-z1912/outputs/skill-z1912.md) |
 
 #### 第 13 章 · 评价不是打分，是排除别的解释
 
@@ -14579,7 +14579,7 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 评价不是打分，是排除别的解释 · 提示词 | — | 989 | [`prompt-13-z1913.md`](../departments/06-guanli/19-shehui-yixue/chapters/13-z1913/outputs/prompt-13-z1913.md) |
+| prompt | 评价不是打分，是排除别的解释 · 提示词 | — | 993 | [`prompt-13-z1913.md`](../departments/06-guanli/19-shehui-yixue/chapters/13-z1913/outputs/prompt-13-z1913.md) |
 | skill | 评价不是打分，是排除别的解释 | 评价不是打分，是排除别的解释——按「评价问三件事，不要混着问 → 归因：四种对照，四种说服力 → 选指标：中间终点与终点的距离 → 经济学评价的四种算法」走一遍本章判据 | 883 | [`skill-z1913.md`](../departments/06-guanli/19-shehui-yixue/chapters/13-z1913/outputs/skill-z1913.md) |
 
 #### 第 14 章 · 劝是最后手段，不是第一手段
@@ -14588,8 +14588,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 劝是最后手段，不是第一手段 · 提示词 | — | 962 | [`prompt-14-z1914.md`](../departments/06-guanli/19-shehui-yixue/chapters/14-z1914/outputs/prompt-14-z1914.md) |
-| skill | 劝是最后手段，不是第一手段 | 劝是最后手段，不是第一手段——按「从健康教育到健康促进：三层，不是一层 → 剂量：干预是「强度 × 频次 × 时长」 → 五个行为杠杆：价格、可得性、默认、规范、提示 → 人群策略与高危策略：两个都要，且要分开算」走一遍本章判据 | 857 | [`skill-z1914.md`](../departments/06-guanli/19-shehui-yixue/chapters/14-z1914/outputs/skill-z1914.md) |
+| prompt | 劝是最后手段，不是第一手段 · 提示词 | — | 1022 | [`prompt-14-z1914.md`](../departments/06-guanli/19-shehui-yixue/chapters/14-z1914/outputs/prompt-14-z1914.md) |
+| skill | 劝是最后手段，不是第一手段 | 劝是最后手段，不是第一手段——按「从健康教育到健康促进：三层，不是一层 → 剂量：干预是「强度 × 频次 × 时长」 → 五个行为杠杆：价格、可得性、默认、规范、提示 → 人群策略与高危策略：两个都要，且要分开算」走一遍本章判据 | 913 | [`skill-z1914.md`](../departments/06-guanli/19-shehui-yixue/chapters/14-z1914/outputs/skill-z1914.md) |
 
 #### 第 15 章 · 社区不是一块地，是一组可以调用的关系
 
@@ -14597,8 +14597,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 社区不是一块地，是一组可以调用的关系 · 提示词 | — | 910 | [`prompt-15-z1915.md`](../departments/06-guanli/19-shehui-yixue/chapters/15-z1915/outputs/prompt-15-z1915.md) |
-| skill | 社区不是一块地，是一组可以调用的关系 | 社区不是一块地，是一组可以调用的关系——按「社区诊断：要诊的是「谁说话算数」 → 动员的三层，速度与持续性相反 → 分工：四个空位，缺一个就停 → 维持：把参与成本降到最低」走一遍本章判据 | 800 | [`skill-z1915.md`](../departments/06-guanli/19-shehui-yixue/chapters/15-z1915/outputs/skill-z1915.md) |
+| prompt | 社区不是一块地，是一组可以调用的关系 · 提示词 | — | 970 | [`prompt-15-z1915.md`](../departments/06-guanli/19-shehui-yixue/chapters/15-z1915/outputs/prompt-15-z1915.md) |
+| skill | 社区不是一块地，是一组可以调用的关系 | 社区不是一块地，是一组可以调用的关系——按「社区诊断：要诊的是「谁说话算数」 → 动员的三层，速度与持续性相反 → 分工：四个空位，缺一个就停 → 维持：把参与成本降到最低」走一遍本章判据 | 856 | [`skill-z1915.md`](../departments/06-guanli/19-shehui-yixue/chapters/15-z1915/outputs/skill-z1915.md) |
 
 #### 第 16 章 · 弱势不是标签，是一组可以列举的缺口
 
@@ -14606,8 +14606,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 弱势不是标签，是一组可以列举的缺口 · 提示词 | — | 854 | [`prompt-16-z1916.md`](../departments/06-guanli/19-shehui-yixue/chapters/16-z1916/outputs/prompt-16-z1916.md) |
-| skill | 弱势不是标签，是一组可以列举的缺口 | 弱势不是标签，是一组可以列举的缺口——按「五种缺口，五种工具 → 识别：名单制必然漏人 → 补偿工具的四种形态与各自的失效 → 可及性的四道门」走一遍本章判据 | 745 | [`skill-z1916.md`](../departments/06-guanli/19-shehui-yixue/chapters/16-z1916/outputs/skill-z1916.md) |
+| prompt | 弱势不是标签，是一组可以列举的缺口 · 提示词 | — | 876 | [`prompt-16-z1916.md`](../departments/06-guanli/19-shehui-yixue/chapters/16-z1916/outputs/prompt-16-z1916.md) |
+| skill | 弱势不是标签，是一组可以列举的缺口 | 弱势不是标签，是一组可以列举的缺口——按「五种缺口，五种工具 → 识别：名单制必然漏人 → 补偿工具的四种形态与各自的失效 → 可及性的四道门」走一遍本章判据 | 763 | [`skill-z1916.md`](../departments/06-guanli/19-shehui-yixue/chapters/16-z1916/outputs/skill-z1916.md) |
 
 #### 第 17 章 · 中医的社会性不在文化里，在诊疗结构里
 
@@ -14615,8 +14615,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中医的社会性不在文化里，在诊疗结构里 · 提示词 | — | 912 | [`prompt-17-z1917.md`](../departments/06-guanli/19-shehui-yixue/chapters/17-z1917/outputs/prompt-17-z1917.md) |
-| skill | 中医的社会性不在文化里，在诊疗结构里 | 中医的社会性不在文化里，在诊疗结构里——按「「证」是一种人群分层 → 四个可测的服务变量 → 三个可做的题目与各自的混杂 → 「治未病」与健康管理的接口」走一遍本章判据 | 802 | [`skill-z1917.md`](../departments/06-guanli/19-shehui-yixue/chapters/17-z1917/outputs/skill-z1917.md) |
+| prompt | 中医的社会性不在文化里，在诊疗结构里 · 提示词 | — | 917 | [`prompt-17-z1917.md`](../departments/06-guanli/19-shehui-yixue/chapters/17-z1917/outputs/prompt-17-z1917.md) |
+| skill | 中医的社会性不在文化里，在诊疗结构里 | 中医的社会性不在文化里，在诊疗结构里——按「「证」是一种人群分层 → 四个可测的服务变量 → 三个可做的题目与各自的混杂 → 「治未病」与健康管理的接口」走一遍本章判据 | 803 | [`skill-z1917.md`](../departments/06-guanli/19-shehui-yixue/chapters/17-z1917/outputs/skill-z1917.md) |
 
 #### 第 18 章 · 改革的方向由约束决定，不由理念决定
 
@@ -14624,8 +14624,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 改革的方向由约束决定，不由理念决定 · 提示词 | — | 984 | [`prompt-18-z1918.md`](../departments/06-guanli/19-shehui-yixue/chapters/18-z1918/outputs/prompt-18-z1918.md) |
-| skill | 改革的方向由约束决定，不由理念决定 | 改革的方向由约束决定，不由理念决定——按「三种模式，是三种约束的解 → 四个工具，四种时滞 → 整合为什么难：三条线不同步 → 数字化的边界：它改善可见性，不改善激励」走一遍本章判据 | 875 | [`skill-z1918.md`](../departments/06-guanli/19-shehui-yixue/chapters/18-z1918/outputs/skill-z1918.md) |
+| prompt | 改革的方向由约束决定，不由理念决定 · 提示词 | — | 1051 | [`prompt-18-z1918.md`](../departments/06-guanli/19-shehui-yixue/chapters/18-z1918/outputs/prompt-18-z1918.md) |
+| skill | 改革的方向由约束决定，不由理念决定 | 改革的方向由约束决定，不由理念决定——按「三种模式，是三种约束的解 → 四个工具，四种时滞 → 整合为什么难：三条线不同步 → 数字化的边界：它改善可见性，不改善激励」走一遍本章判据 | 938 | [`skill-z1918.md`](../departments/06-guanli/19-shehui-yixue/chapters/18-z1918/outputs/skill-z1918.md) |
 
 ### 卫生法学
 
@@ -14638,7 +14638,7 @@
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
 | prompt | 一次准入要问四遍：卫生法的渊源不是书目，是顺位 · 提示词 | — | 1070 | [`prompt-01-f1.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/01-f1/outputs/prompt-01-f1.md) |
-| skill | 一次准入要问四遍：卫生法的渊源不是书目，是顺位 | 一次准入要问四遍：卫生法的渊源不是书目，是顺位——按「四层规范，四种语速 → 效力是一条依据链，不是一份排名 → 卫生法为什么必须分层 → 冲突：三条规则与一个陷阱」走一遍本章判据 | 953 | [`skill-f1.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/01-f1/outputs/skill-f1.md) |
+| skill | 一次准入要问四遍：卫生法的渊源不是书目，是顺位 | 一次准入要问四遍：卫生法的渊源不是书目，是顺位——按「四层规范，四种语速 → 效力是一条依据链，不是一份排名 → 卫生法为什么必须分层 → 冲突：三条规则与一个陷阱」走一遍本章判据 | 949 | [`skill-f1.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/01-f1/outputs/skill-f1.md) |
 
 #### 第 2 章 · 名不正则责不归：卫生法律关系的三要素与主体资格
 
@@ -14646,8 +14646,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 名不正则责不归：卫生法律关系的三要素与主体资格 · 提示词 | — | 1107 | [`prompt-02-f2.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/02-f2/outputs/prompt-02-f2.md) |
-| skill | 名不正则责不归：卫生法律关系的三要素与主体资格 | 名不正则责不归：卫生法律关系的三要素与主体资格——按「三要素在卫生领域长什么样 → 主体资格：三道门，缺一不可 → 资格瑕疵的四种形态 → 一个事实，四种关系」走一遍本章判据 | 990 | [`skill-f2.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/02-f2/outputs/skill-f2.md) |
+| prompt | 名不正则责不归：卫生法律关系的三要素与主体资格 · 提示词 | — | 1088 | [`prompt-02-f2.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/02-f2/outputs/prompt-02-f2.md) |
+| skill | 名不正则责不归：卫生法律关系的三要素与主体资格 | 名不正则责不归：卫生法律关系的三要素与主体资格——按「三要素在卫生领域长什么样 → 主体资格：三道门，缺一不可 → 资格瑕疵的四种形态 → 一个事实，四种关系」走一遍本章判据 | 967 | [`skill-f2.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/02-f2/outputs/skill-f2.md) |
 
 #### 第 3 章 · 规则不是写出来的，是审出来的
 
@@ -14655,8 +14655,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 规则不是写出来的，是审出来的 · 提示词 | — | 1101 | [`prompt-03-f3.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/03-f3/outputs/prompt-03-f3.md) |
-| skill | 规则不是写出来的，是审出来的 | 规则不是写出来的，是审出来的——按「立法权限：三张清单 → 部门立法与试验型规范 → 法治不等于「有法可依」 → 应急状态下的规则生成」走一遍本章判据 | 993 | [`skill-f3.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/03-f3/outputs/skill-f3.md) |
+| prompt | 规则不是写出来的，是审出来的 · 提示词 | — | 1056 | [`prompt-03-f3.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/03-f3/outputs/prompt-03-f3.md) |
+| skill | 规则不是写出来的，是审出来的 | 规则不是写出来的，是审出来的——按「立法权限：三张清单 → 部门立法与试验型规范 → 法治不等于「有法可依」 → 应急状态下的规则生成」走一遍本章判据 | 944 | [`skill-f3.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/03-f3/outputs/skill-f3.md) |
 
 #### 第 4 章 · 管得住权力的不是权限，是记录：卫生监督与行政处罚
 
@@ -14664,8 +14664,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 管得住权力的不是权限，是记录：卫生监督与行政处罚 · 提示词 | — | 1022 | [`prompt-04-f4.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/04-f4/outputs/prompt-04-f4.md) |
-| skill | 管得住权力的不是权限，是记录：卫生监督与行政处罚 | 管得住权力的不是权限，是记录：卫生监督与行政处罚——按「监督权从哪来 → 查什么、怎么查 → 处罚的四个门槛 → 传染病防治中的权责链」走一遍本章判据 | 904 | [`skill-f4.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/04-f4/outputs/skill-f4.md) |
+| prompt | 管得住权力的不是权限，是记录：卫生监督与行政处罚 · 提示词 | — | 1043 | [`prompt-04-f4.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/04-f4/outputs/prompt-04-f4.md) |
+| skill | 管得住权力的不是权限，是记录：卫生监督与行政处罚 | 管得住权力的不是权限，是记录：卫生监督与行政处罚——按「监督权从哪来 → 查什么、怎么查 → 处罚的四个门槛 → 传染病防治中的权责链」走一遍本章判据 | 921 | [`skill-f4.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/04-f4/outputs/skill-f4.md) |
 
 #### 第 5 章 · 一张证照定三件事：医疗机构的准入、范围与责任
 
@@ -14673,8 +14673,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一张证照定三件事：医疗机构的准入、范围与责任 · 提示词 | — | 995 | [`prompt-05-f5.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/05-f5/outputs/prompt-05-f5.md) |
-| skill | 一张证照定三件事：医疗机构的准入、范围与责任 | 一张证照定三件事：医疗机构的准入、范围与责任——按「许可的三重身份 → 名称、科目与人员必须互相咬合 → 运行中的六项持续义务 → 变更、校验与退出」走一遍本章判据 | 879 | [`skill-f5.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/05-f5/outputs/skill-f5.md) |
+| prompt | 一张证照定三件事：医疗机构的准入、范围与责任 · 提示词 | — | 1067 | [`prompt-05-f5.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/05-f5/outputs/prompt-05-f5.md) |
+| skill | 一张证照定三件事：医疗机构的准入、范围与责任 | 一张证照定三件事：医疗机构的准入、范围与责任——按「许可的三重身份 → 名称、科目与人员必须互相咬合 → 运行中的六项持续义务 → 变更、校验与退出」走一遍本章判据 | 947 | [`skill-f5.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/05-f5/outputs/skill-f5.md) |
 
 #### 第 6 章 · 有权才敢救：医师的执业权利是一组授权，义务是一组「亲自」
 
@@ -14682,8 +14682,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 有权才敢救：医师的执业权利是一组授权，义务是一组「亲自」 · 提示词 | — | 1056 | [`prompt-06-f6.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/06-f6/outputs/prompt-06-f6.md) |
-| skill | 有权才敢救：医师的执业权利是一组授权，义务是一组「亲自」 | 有权才敢救：医师的执业权利是一组授权，义务是一组「亲自」——按「权利是一组「豁免」，不是一串福利 → 义务的核心是「亲自」 → 紧急救治：不得拒绝，以及「超范围」的例外 → 注册地点：执业的物理边界」走一遍本章判据 | 934 | [`skill-f6.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/06-f6/outputs/skill-f6.md) |
+| prompt | 有权才敢救：医师的执业权利是一组授权，义务是一组「亲自」 · 提示词 | — | 1077 | [`prompt-06-f6.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/06-f6/outputs/prompt-06-f6.md) |
+| skill | 有权才敢救：医师的执业权利是一组授权，义务是一组「亲自」 | 有权才敢救：医师的执业权利是一组授权，义务是一组「亲自」——按「权利是一组「豁免」，不是一串福利 → 义务的核心是「亲自」 → 紧急救治：不得拒绝，以及「超范围」的例外 → 注册地点：执业的物理边界」走一遍本章判据 | 951 | [`skill-f6.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/06-f6/outputs/skill-f6.md) |
 
 #### 第 7 章 · 同意不是签字：告知的三个层次与同意的四种失效
 
@@ -14691,8 +14691,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 同意不是签字：告知的三个层次与同意的四种失效 · 提示词 | — | 1134 | [`prompt-07-f7.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/07-f7/outputs/prompt-07-f7.md) |
-| skill | 同意不是签字：告知的三个层次与同意的四种失效 | 同意不是签字：告知的三个层次与同意的四种失效——按「告知的三个层次 → 同意的主体与顺位 → 同意的四种失效 → 几个高争议场景」走一遍本章判据 | 1018 | [`skill-f7.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/07-f7/outputs/skill-f7.md) |
+| prompt | 同意不是签字：告知的三个层次与同意的四种失效 · 提示词 | — | 1088 | [`prompt-07-f7.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/07-f7/outputs/prompt-07-f7.md) |
+| skill | 同意不是签字：告知的三个层次与同意的四种失效 | 同意不是签字：告知的三个层次与同意的四种失效——按「告知的三个层次 → 同意的主体与顺位 → 同意的四种失效 → 几个高争议场景」走一遍本章判据 | 968 | [`skill-f7.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/07-f7/outputs/skill-f7.md) |
 
 #### 第 8 章 · 谁主张谁举证，可病历在谁手里
 
@@ -14700,8 +14700,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 谁主张谁举证，可病历在谁手里 · 提示词 | — | 1035 | [`prompt-08-f8.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/08-f8/outputs/prompt-08-f8.md) |
-| skill | 谁主张谁举证，可病历在谁手里 | 谁主张谁举证，可病历在谁手里——按「归责的三条路径 → 举证的结构：不是「倒置」，是「分层」 → 病历的三重属性 → 封存与启封：一套不能省的程序」走一遍本章判据 | 927 | [`skill-f8.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/08-f8/outputs/skill-f8.md) |
+| prompt | 谁主张谁举证，可病历在谁手里 · 提示词 | — | 1002 | [`prompt-08-f8.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/08-f8/outputs/prompt-08-f8.md) |
+| skill | 谁主张谁举证，可病历在谁手里 | 谁主张谁举证，可病历在谁手里——按「归责的三条路径 → 举证的结构：不是「倒置」，是「分层」 → 病历的三重属性 → 封存与启封：一套不能省的程序」走一遍本章判据 | 890 | [`skill-f8.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/08-f8/outputs/skill-f8.md) |
 
 #### 第 9 章 · 药有两副面孔：疗效与风险共用一条审批线
 
@@ -14709,8 +14709,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 药有两副面孔：疗效与风险共用一条审批线 · 提示词 | — | 1074 | [`prompt-09-f9.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/09-f9/outputs/prompt-09-f9.md) |
-| skill | 药有两副面孔：疗效与风险共用一条审批线 | 药有两副面孔：疗效与风险共用一条审批线——按「先分清「这是不是药」 → 上市前的三道关 → 上市后的四条线 → 医疗机构内的药品管理」走一遍本章判据 | 961 | [`skill-f9.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/09-f9/outputs/skill-f9.md) |
+| prompt | 药有两副面孔：疗效与风险共用一条审批线 · 提示词 | — | 1054 | [`prompt-09-f9.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/09-f9/outputs/prompt-09-f9.md) |
+| skill | 药有两副面孔：疗效与风险共用一条审批线 | 药有两副面孔：疗效与风险共用一条审批线——按「先分清「这是不是药」 → 上市前的三道关 → 上市后的四条线 → 医疗机构内的药品管理」走一遍本章判据 | 937 | [`skill-f9.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/09-f9/outputs/skill-f9.md) |
 
 #### 第 10 章 · 器械不分贵贱，只分风险：一条分级线怎么管住三类产品
 
@@ -14718,8 +14718,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 器械不分贵贱，只分风险：一条分级线怎么管住三类产品 · 提示词 | — | 1193 | [`prompt-10-f10.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/10-f10/outputs/prompt-10-f10.md) |
-| skill | 器械不分贵贱，只分风险：一条分级线怎么管住三类产品 | 器械不分贵贱，只分风险：一条分级线怎么管住三类产品——按「一条线，三种刻度 → 医疗器械：三道关，一条上市后线 → 化妆品：备案不是不管 → 消毒产品：越接近黏膜，评价越重」走一遍本章判据 | 1074 | [`skill-f10.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/10-f10/outputs/skill-f10.md) |
+| prompt | 器械不分贵贱，只分风险：一条分级线怎么管住三类产品 · 提示词 | — | 1264 | [`prompt-10-f10.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/10-f10/outputs/prompt-10-f10.md) |
+| skill | 器械不分贵贱，只分风险：一条分级线怎么管住三类产品 | 器械不分贵贱，只分风险：一条分级线怎么管住三类产品——按「一条线，三种刻度 → 医疗器械：三道关，一条上市后线 → 化妆品：备案不是不管 → 消毒产品：越接近黏膜，评价越重」走一遍本章判据 | 1141 | [`skill-f10.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/10-f10/outputs/skill-f10.md) |
 
 #### 第 11 章 · 防疫是拿自由换时间：四种措施强度与一条比例线
 
@@ -14727,8 +14727,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 防疫是拿自由换时间：四种措施强度与一条比例线 · 提示词 | — | 1170 | [`prompt-11-f11.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/11-f11/outputs/prompt-11-f11.md) |
-| skill | 防疫是拿自由换时间：四种措施强度与一条比例线 | 防疫是拿自由换时间：四种措施强度与一条比例线——按「名录：三类与一个加速器 → 报告：时限是制度的骨架 → 措施：四种强度与三问比例 → 监测与免疫：看不见的那一半」走一遍本章判据 | 1054 | [`skill-f11.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/11-f11/outputs/skill-f11.md) |
+| prompt | 防疫是拿自由换时间：四种措施强度与一条比例线 · 提示词 | — | 1210 | [`prompt-11-f11.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/11-f11/outputs/prompt-11-f11.md) |
+| skill | 防疫是拿自由换时间：四种措施强度与一条比例线 | 防疫是拿自由换时间：四种措施强度与一条比例线——按「名录：三类与一个加速器 → 报告：时限是制度的骨架 → 措施：四种强度与三问比例 → 监测与免疫：看不见的那一半」走一遍本章判据 | 1090 | [`skill-f11.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/11-f11/outputs/skill-f11.md) |
 
 #### 第 12 章 · 「基本」是一个财政词：服务清单的边界怎么划
 
@@ -14736,8 +14736,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 「基本」是一个财政词：服务清单的边界怎么划 · 提示词 | — | 1167 | [`prompt-12-f12.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/12-f12/outputs/prompt-12-f12.md) |
-| skill | 「基本」是一个财政词：服务清单的边界怎么划 | 「基本」是一个财政词：服务清单的边界怎么划——按「三层结构：体系、内容、保障 → 分级诊疗：把「去哪看」变成制度 → 母婴保健与生育：技术准入与权利保障两条线 → 健康促进：从治病到治环境」走一遍本章判据 | 1052 | [`skill-f12.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/12-f12/outputs/skill-f12.md) |
+| prompt | 「基本」是一个财政词：服务清单的边界怎么划 · 提示词 | — | 1105 | [`prompt-12-f12.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/12-f12/outputs/prompt-12-f12.md) |
+| skill | 「基本」是一个财政词：服务清单的边界怎么划 | 「基本」是一个财政词：服务清单的边界怎么划——按「三层结构：体系、内容、保障 → 分级诊疗：把「去哪看」变成制度 → 母婴保健与生育：技术准入与权利保障两条线 → 健康促进：从治病到治环境」走一遍本章判据 | 986 | [`skill-f12.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/12-f12/outputs/skill-f12.md) |
 
 #### 第 13 章 · 医保不是报销比例，是一套议价机制
 
@@ -14745,8 +14745,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 医保不是报销比例，是一套议价机制 · 提示词 | — | 1103 | [`prompt-13-f13.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/13-f13/outputs/prompt-13-f13.md) |
-| skill | 医保不是报销比例，是一套议价机制 | 医保不是报销比例，是一套议价机制——按「基金：三个池子与三类风险 → 三大目录：能报什么 → 支付方式：医院怎么被付费 → 基金监管：四种形态与三条防线」走一遍本章判据 | 993 | [`skill-f13.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/13-f13/outputs/skill-f13.md) |
+| prompt | 医保不是报销比例，是一套议价机制 · 提示词 | — | 1086 | [`prompt-13-f13.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/13-f13/outputs/prompt-13-f13.md) |
+| skill | 医保不是报销比例，是一套议价机制 | 医保不是报销比例，是一套议价机制——按「基金：三个池子与三类风险 → 三大目录：能报什么 → 支付方式：医院怎么被付费 → 基金监管：四种形态与三条防线」走一遍本章判据 | 972 | [`skill-f13.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/13-f13/outputs/skill-f13.md) |
 
 #### 第 14 章 · 中医的合法性不在疗效，在资格与方法说没说清
 
@@ -14754,8 +14754,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 中医的合法性不在疗效，在资格与方法说没说清 · 提示词 | — | 1101 | [`prompt-14-f14.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/14-f14/outputs/prompt-14-f14.md) |
-| skill | 中医的合法性不在疗效，在资格与方法说没说清 | 中医的合法性不在疗效，在资格与方法说没说清——按「四个入口：谁可以合法提供中医服务 → 确有专长：为经验开的一扇窄门 → 机构与边界：诊所、医院、养生馆 → 中药：从饮片到经典名方」走一遍本章判据 | 986 | [`skill-f14.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/14-f14/outputs/skill-f14.md) |
+| prompt | 中医的合法性不在疗效，在资格与方法说没说清 · 提示词 | — | 1068 | [`prompt-14-f14.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/14-f14/outputs/prompt-14-f14.md) |
+| skill | 中医的合法性不在疗效，在资格与方法说没说清 | 中医的合法性不在疗效，在资格与方法说没说清——按「四个入口：谁可以合法提供中医服务 → 确有专长：为经验开的一扇窄门 → 机构与边界：诊所、医院、养生馆 → 中药：从饮片到经典名方」走一遍本章判据 | 949 | [`skill-f14.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/14-f14/outputs/skill-f14.md) |
 
 #### 第 15 章 · 安全的标准是「不得含有」，不是「检出即有害」
 
@@ -14763,8 +14763,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 安全的标准是「不得含有」，不是「检出即有害」 · 提示词 | — | 1180 | [`prompt-15-f15.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/15-f15/outputs/prompt-15-f15.md) |
-| skill | 安全的标准是「不得含有」，不是「检出即有害」 | 安全的标准是「不得含有」，不是「检出即有害」——按「监测、评估、标准：三步的分工 → 标准体系：一个强制，其余推荐 → 生产经营：许可、过程、追溯 → 特殊食品与标签：宣称是最容易越界的地方」走一遍本章判据 | 1064 | [`skill-f15.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/15-f15/outputs/skill-f15.md) |
+| prompt | 安全的标准是「不得含有」，不是「检出即有害」 · 提示词 | — | 1146 | [`prompt-15-f15.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/15-f15/outputs/prompt-15-f15.md) |
+| skill | 安全的标准是「不得含有」，不是「检出即有害」 | 安全的标准是「不得含有」，不是「检出即有害」——按「监测、评估、标准：三步的分工 → 标准体系：一个强制，其余推荐 → 生产经营：许可、过程、追溯 → 特殊食品与标签：宣称是最容易越界的地方」走一遍本章判据 | 1026 | [`skill-f15.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/15-f15/outputs/skill-f15.md) |
 
 #### 第 16 章 · 身体能给出什么：三种不可买卖与一个同意例外
 
@@ -14772,8 +14772,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 身体能给出什么：三种不可买卖与一个同意例外 · 提示词 | — | 1115 | [`prompt-16-f16.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/16-f16/outputs/prompt-16-f16.md) |
-| skill | 身体能给出什么：三种不可买卖与一个同意例外 | 身体能给出什么：三种不可买卖与一个同意例外——按「器官移植：三个禁止与五道程序 → 辅助生殖：技术、资格与「谁能生」 → 基因与胚胎：可编辑的边界 → 精神卫生：同意的第一个例外」走一遍本章判据 | 1000 | [`skill-f16.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/16-f16/outputs/skill-f16.md) |
+| prompt | 身体能给出什么：三种不可买卖与一个同意例外 · 提示词 | — | 1137 | [`prompt-16-f16.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/16-f16/outputs/prompt-16-f16.md) |
+| skill | 身体能给出什么：三种不可买卖与一个同意例外 | 身体能给出什么：三种不可买卖与一个同意例外——按「器官移植：三个禁止与五道程序 → 辅助生殖：技术、资格与「谁能生」 → 基因与胚胎：可编辑的边界 → 精神卫生：同意的第一个例外」走一遍本章判据 | 1018 | [`skill-f16.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/16-f16/outputs/skill-f16.md) |
 
 #### 第 17 章 · 救济不是纠正错误，是发一把能开门的钥匙
 
@@ -14781,8 +14781,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 救济不是纠正错误，是发一把能开门的钥匙 · 提示词 | — | 992 | [`prompt-17-f17.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/17-f17/outputs/prompt-17-f17.md) |
-| skill | 救济不是纠正错误，是发一把能开门的钥匙 | 救济不是纠正错误，是发一把能开门的钥匙——按「监督体系：三种监督，三种效力 → 行政复议：免费、较快，但有边界 → 行政诉讼：审查什么，不审查什么 → 赔偿与补偿：两个不同的钱包」走一遍本章判据 | 879 | [`skill-f17.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/17-f17/outputs/skill-f17.md) |
+| prompt | 救济不是纠正错误，是发一把能开门的钥匙 · 提示词 | — | 1014 | [`prompt-17-f17.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/17-f17/outputs/prompt-17-f17.md) |
+| skill | 救济不是纠正错误，是发一把能开门的钥匙 | 救济不是纠正错误，是发一把能开门的钥匙——按「监督体系：三种监督，三种效力 → 行政复议：免费、较快，但有边界 → 行政诉讼：审查什么，不审查什么 → 赔偿与补偿：两个不同的钱包」走一遍本章判据 | 897 | [`skill-f17.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/17-f17/outputs/skill-f17.md) |
 
 #### 第 18 章 · 判据能教，条文不能教：十八门知识怎么压成一张调用图
 
@@ -14790,8 +14790,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 判据能教，条文不能教：十八门知识怎么压成一张调用图 · 提示词 | — | 1078 | [`prompt-18-f18.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/18-f18/outputs/prompt-18-f18.md) |
-| skill | 判据能教，条文不能教：十八门知识怎么压成一张调用图 | 判据能教，条文不能教：十八门知识怎么压成一张调用图——按「判据化的三步：场景、主体、后果 → 医疗人工智能：三个法律问题 → 健康数据：三种身份，三套规则 → 把十八章压成一张调用图」走一遍本章判据 | 959 | [`skill-f18.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/18-f18/outputs/skill-f18.md) |
+| prompt | 判据能教，条文不能教：十八门知识怎么压成一张调用图 · 提示词 | — | 1068 | [`prompt-18-f18.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/18-f18/outputs/prompt-18-f18.md) |
+| skill | 判据能教，条文不能教：十八门知识怎么压成一张调用图 | 判据能教，条文不能教：十八门知识怎么压成一张调用图——按「判据化的三步：场景、主体、后果 → 医疗人工智能：三个法律问题 → 健康数据：三种身份，三套规则 → 把十八章压成一张调用图」走一遍本章判据 | 945 | [`skill-f18.md`](../departments/06-guanli/20-weisheng-fa-xue/chapters/18-f18/outputs/skill-f18.md) |
 
 ### 医学伦理学
 
@@ -14803,8 +14803,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 从「这人靠得住」到「这事说得通」：伦理判断的两次转身 · 提示词 | — | 1084 | [`prompt-01-z211.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/01-z211/outputs/prompt-01-z211.md) |
-| skill | 从「这人靠得住」到「这事说得通」：伦理判断的两次转身 | 从「这人靠得住」到「这事说得通」：伦理判断的两次转身——按「德性论：伦理最早的样子 → 为什么必须转身：三重压力 → 四种理论：一张坐标而不是一座金字塔 → 四原则的位置：中层原理」走一遍本章判据 | 965 | [`skill-z211.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/01-z211/outputs/skill-z211.md) |
+| prompt | 从「这人靠得住」到「这事说得通」：伦理判断的两次转身 · 提示词 | — | 1069 | [`prompt-01-z211.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/01-z211/outputs/prompt-01-z211.md) |
+| skill | 从「这人靠得住」到「这事说得通」：伦理判断的两次转身 | 从「这人靠得住」到「这事说得通」：伦理判断的两次转身——按「德性论：伦理最早的样子 → 为什么必须转身：三重压力 → 四种理论：一张坐标而不是一座金字塔 → 四原则的位置：中层原理」走一遍本章判据 | 946 | [`skill-z211.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/01-z211/outputs/skill-z211.md) |
 
 #### 第 2 章 · 四条原则不是四把尺：冲突时谁让位，凭什么
 
@@ -14812,8 +14812,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四条原则不是四把尺：冲突时谁让位，凭什么 · 提示词 | — | 1036 | [`prompt-02-z212.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/02-z212/outputs/prompt-02-z212.md) |
-| skill | 四条原则不是四把尺：冲突时谁让位，凭什么 | 四条原则不是四把尺：冲突时谁让位，凭什么——按「四原则的来路与定位 → 逐条落地：判据、形态与误用 → 冲突的三种处理方式 → 落地时的中国摩擦：家庭在哪里」走一遍本章判据 | 923 | [`skill-z212.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/02-z212/outputs/skill-z212.md) |
+| prompt | 四条原则不是四把尺：冲突时谁让位，凭什么 · 提示词 | — | 1057 | [`prompt-02-z212.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/02-z212/outputs/prompt-02-z212.md) |
+| skill | 四条原则不是四把尺：冲突时谁让位，凭什么 | 四条原则不是四把尺：冲突时谁让位，凭什么——按「四原则的来路与定位 → 逐条落地：判据、形态与误用 → 冲突的三种处理方式 → 落地时的中国摩擦：家庭在哪里」走一遍本章判据 | 940 | [`skill-z212.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/02-z212/outputs/skill-z212.md) |
 
 #### 第 3 章 · 同意能力不是一张诊断书：谁有资格替谁决定
 
@@ -14821,8 +14821,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 同意能力不是一张诊断书：谁有资格替谁决定 · 提示词 | — | 911 | [`prompt-03-z213.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/03-z213/outputs/prompt-03-z213.md) |
-| skill | 同意能力不是一张诊断书：谁有资格替谁决定 | 同意能力不是一张诊断书：谁有资格替谁决定——按「同意的四个要件 → 决策能力：四项功能，不是一张诊断 → 代理决定的三个标准 → 代理人：谁有资格，以及代理的风险」走一遍本章判据 | 798 | [`skill-z213.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/03-z213/outputs/skill-z213.md) |
+| prompt | 同意能力不是一张诊断书：谁有资格替谁决定 · 提示词 | — | 1101 | [`prompt-03-z213.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/03-z213/outputs/prompt-03-z213.md) |
+| skill | 同意能力不是一张诊断书：谁有资格替谁决定 | 同意能力不是一张诊断书：谁有资格替谁决定——按「同意的四个要件 → 决策能力：四项功能，不是一张诊断 → 代理决定的三个标准 → 代理人：谁有资格，以及代理的风险」走一遍本章判据 | 984 | [`skill-z213.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/03-z213/outputs/skill-z213.md) |
 
 #### 第 4 章 · 信任不能立法：医患关系的四种模型与告知的边界
 
@@ -14830,8 +14830,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 信任不能立法：医患关系的四种模型与告知的边界 · 提示词 | — | 1003 | [`prompt-04-z214.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/04-z214/outputs/prompt-04-z214.md) |
-| skill | 信任不能立法：医患关系的四种模型与告知的边界 | 信任不能立法：医患关系的四种模型与告知的边界——按「四种模型：从父权到共享 → 信任的三个层次 → 告知的边界：什么时候可以不说 → 坏消息怎么开口」走一遍本章判据 | 888 | [`skill-z214.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/04-z214/outputs/skill-z214.md) |
+| prompt | 信任不能立法：医患关系的四种模型与告知的边界 · 提示词 | — | 1024 | [`prompt-04-z214.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/04-z214/outputs/prompt-04-z214.md) |
+| skill | 信任不能立法：医患关系的四种模型与告知的边界 | 信任不能立法：医患关系的四种模型与告知的边界——按「四种模型：从父权到共享 → 信任的三个层次 → 告知的边界：什么时候可以不说 → 坏消息怎么开口」走一遍本章判据 | 905 | [`skill-z214.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/04-z214/outputs/skill-z214.md) |
 
 #### 第 5 章 · 秘密是有重量的：保密义务的四种例外与「最小必要」
 
@@ -14839,8 +14839,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 秘密是有重量的：保密义务的四种例外与「最小必要」 · 提示词 | — | 1046 | [`prompt-05-z215.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/05-z215/outputs/prompt-05-z215.md) |
-| skill | 秘密是有重量的：保密义务的四种例外与「最小必要」 | 秘密是有重量的：保密义务的四种例外与「最小必要」——按「三个概念不能混用 → 保密的范围有多大 → 四种例外：什么时候可以破例 → 最小必要：一条比「保密」更好用的操作原则」走一遍本章判据 | 929 | [`skill-z215.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/05-z215/outputs/skill-z215.md) |
+| prompt | 秘密是有重量的：保密义务的四种例外与「最小必要」 · 提示词 | — | 1026 | [`prompt-05-z215.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/05-z215/outputs/prompt-05-z215.md) |
+| skill | 秘密是有重量的：保密义务的四种例外与「最小必要」 | 秘密是有重量的：保密义务的四种例外与「最小必要」——按「三个概念不能混用 → 保密的范围有多大 → 四种例外：什么时候可以破例 → 最小必要：一条比「保密」更好用的操作原则」走一遍本章判据 | 905 | [`skill-z215.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/05-z215/outputs/skill-z215.md) |
 
 #### 第 6 章 · 道歉不是认输：差错的三层结构与披露的制度前提
 
@@ -14848,8 +14848,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 道歉不是认输：差错的三层结构与披露的制度前提 · 提示词 | — | 1001 | [`prompt-06-z216.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/06-z216/outputs/prompt-06-z216.md) |
-| skill | 道歉不是认输：差错的三层结构与披露的制度前提 | 道歉不是认输：差错的三层结构与披露的制度前提——按「三层结构：差错、违规、不良事件 → 为什么不能只追个人：人因工程的基本结论 → 第二受害者：被忽略的当事医务人员 → 披露：说什么、什么时候说、对谁说」走一遍本章判据 | 886 | [`skill-z216.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/06-z216/outputs/skill-z216.md) |
+| prompt | 道歉不是认输：差错的三层结构与披露的制度前提 · 提示词 | — | 1022 | [`prompt-06-z216.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/06-z216/outputs/prompt-06-z216.md) |
+| skill | 道歉不是认输：差错的三层结构与披露的制度前提 | 道歉不是认输：差错的三层结构与披露的制度前提——按「三层结构：差错、违规、不良事件 → 为什么不能只追个人：人因工程的基本结论 → 第二受害者：被忽略的当事医务人员 → 披露：说什么、什么时候说、对谁说」走一遍本章判据 | 903 | [`skill-z216.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/06-z216/outputs/skill-z216.md) |
 
 #### 第 7 章 · 谁先上这台机器：分配正义的四把尺与器官的特殊性
 
@@ -14857,8 +14857,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 谁先上这台机器：分配正义的四把尺与器官的特殊性 · 提示词 | — | 1022 | [`prompt-07-z217.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/07-z217/outputs/prompt-07-z217.md) |
-| skill | 谁先上这台机器：分配正义的四把尺与器官的特殊性 | 谁先上这台机器：分配正义的四把尺与器官的特殊性——按「三层分配，别把宏观问题当下微观处理 → 四把尺：需要、效益、贡献、支付 → QALY 的争议：可算的东西与不可算的东西 → 危机分诊：标准要事先写，不能临时议」走一遍本章判据 | 906 | [`skill-z217.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/07-z217/outputs/skill-z217.md) |
+| prompt | 谁先上这台机器：分配正义的四把尺与器官的特殊性 · 提示词 | — | 1079 | [`prompt-07-z217.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/07-z217/outputs/prompt-07-z217.md) |
+| skill | 谁先上这台机器：分配正义的四把尺与器官的特殊性 | 谁先上这台机器：分配正义的四把尺与器官的特殊性——按「三层分配，别把宏观问题当下微观处理 → 四把尺：需要、效益、贡献、支付 → QALY 的争议：可算的东西与不可算的东西 → 危机分诊：标准要事先写，不能临时议」走一遍本章判据 | 959 | [`skill-z217.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/07-z217/outputs/skill-z217.md) |
 
 #### 第 8 章 · 审查不是盖章：研究伦理的七项判据与四个失效点
 
@@ -14866,8 +14866,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 审查不是盖章：研究伦理的七项判据与四个失效点 · 提示词 | — | 998 | [`prompt-08-z218.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/08-z218/outputs/prompt-08-z218.md) |
-| skill | 审查不是盖章：研究伦理的七项判据与四个失效点 | 审查不是盖章：研究伦理的七项判据与四个失效点——按「三份文件与三次转折 → 七项判据：一份方案要过七道 → 伦理委员会：它到底审什么 → 四个失效点」走一遍本章判据 | 883 | [`skill-z218.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/08-z218/outputs/skill-z218.md) |
+| prompt | 审查不是盖章：研究伦理的七项判据与四个失效点 · 提示词 | — | 966 | [`prompt-08-z218.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/08-z218/outputs/prompt-08-z218.md) |
+| skill | 审查不是盖章：研究伦理的七项判据与四个失效点 | 审查不是盖章：研究伦理的七项判据与四个失效点——按「三份文件与三次转折 → 七项判据：一份方案要过七道 → 伦理委员会：它到底审什么 → 四个失效点」走一遍本章判据 | 847 | [`skill-z218.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/08-z218/outputs/skill-z218.md) |
 
 #### 第 9 章 · 谁最容易被敲开房门：脆弱性的两种来源与风险最小化
 
@@ -14875,8 +14875,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 谁最容易被敲开房门：脆弱性的两种来源与风险最小化 · 提示词 | — | 1126 | [`prompt-09-z219.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/09-z219/outputs/prompt-09-z219.md) |
-| skill | 谁最容易被敲开房门：脆弱性的两种来源与风险最小化 | 谁最容易被敲开房门：脆弱性的两种来源与风险最小化——按「脆弱性的两种来源 → 标签化的危险：群体不是个体 → 风险分级与最小化 → 收益：直接、间接，以及不能抵偿的那部分」走一遍本章判据 | 1009 | [`skill-z219.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/09-z219/outputs/skill-z219.md) |
+| prompt | 谁最容易被敲开房门：脆弱性的两种来源与风险最小化 · 提示词 | — | 1116 | [`prompt-09-z219.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/09-z219/outputs/prompt-09-z219.md) |
+| skill | 谁最容易被敲开房门：脆弱性的两种来源与风险最小化 | 谁最容易被敲开房门：脆弱性的两种来源与风险最小化——按「脆弱性的两种来源 → 标签化的危险：群体不是个体 → 风险分级与最小化 → 收益：直接、间接，以及不能抵偿的那部分」走一遍本章判据 | 995 | [`skill-z219.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/09-z219/outputs/skill-z219.md) |
 
 #### 第 10 章 · 一只兔子的两笔账：动物实验的伦理成本该记在谁头上
 
@@ -14884,8 +14884,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一只兔子的两笔账：动物实验的伦理成本该记在谁头上 · 提示词 | — | 1139 | [`prompt-10-z2110.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/10-z2110/outputs/prompt-10-z2110.md) |
-| skill | 一只兔子的两笔账：动物实验的伦理成本该记在谁头上 | 一只兔子的两笔账：动物实验的伦理成本该记在谁头上——按「两种账：动物的道德地位之争 → 3R 不是三个词，是三种成本 → 痛苦怎么评：分级、终点，以及「死亡作为终点」的遗留 → 谁在把关：审查的三个节点与一个不被重视的席位」走一遍本章判据 | 1022 | [`skill-z2110.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/10-z2110/outputs/skill-z2110.md) |
+| prompt | 一只兔子的两笔账：动物实验的伦理成本该记在谁头上 · 提示词 | — | 1161 | [`prompt-10-z2110.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/10-z2110/outputs/prompt-10-z2110.md) |
+| skill | 一只兔子的两笔账：动物实验的伦理成本该记在谁头上 | 一只兔子的两笔账：动物实验的伦理成本该记在谁头上——按「两种账：动物的道德地位之争 → 3R 不是三个词，是三种成本 → 痛苦怎么评：分级、终点，以及「死亡作为终点」的遗留 → 谁在把关：审查的三个节点与一个不被重视的席位」走一遍本章判据 | 1040 | [`skill-z2110.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/10-z2110/outputs/skill-z2110.md) |
 
 #### 第 11 章 · 我的数据是真的：利益冲突为什么不是一句道德指控
 
@@ -14893,8 +14893,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 我的数据是真的：利益冲突为什么不是一句道德指控 · 提示词 | — | 1078 | [`prompt-11-z2111.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/11-z2111/outputs/prompt-11-z2111.md) |
-| skill | 我的数据是真的：利益冲突为什么不是一句道德指控 | 我的数据是真的：利益冲突为什么不是一句道德指控——按「定义一个常被误读的词 → 钱怎么流动：五种形态与一条更隐蔽的路径 → 非经济冲突：更难看见，也更难回避 → 科研诚信的谱系：从错误到造假」走一遍本章判据 | 962 | [`skill-z2111.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/11-z2111/outputs/skill-z2111.md) |
+| prompt | 我的数据是真的：利益冲突为什么不是一句道德指控 · 提示词 | — | 1100 | [`prompt-11-z2111.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/11-z2111/outputs/prompt-11-z2111.md) |
+| skill | 我的数据是真的：利益冲突为什么不是一句道德指控 | 我的数据是真的：利益冲突为什么不是一句道德指控——按「定义一个常被误读的词 → 钱怎么流动：五种形态与一条更隐蔽的路径 → 非经济冲突：更难看见，也更难回避 → 科研诚信的谱系：从错误到造假」走一遍本章判据 | 980 | [`skill-z2111.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/11-z2111/outputs/skill-z2111.md) |
 
 #### 第 12 章 · 删掉姓名之后：健康数据的三次用途漂移
 
@@ -14902,8 +14902,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 删掉姓名之后：健康数据的三次用途漂移 · 提示词 | — | 1102 | [`prompt-12-z2112.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/12-z2112/outputs/prompt-12-z2112.md) |
-| skill | 删掉姓名之后：健康数据的三次用途漂移 | 删掉姓名之后：健康数据的三次用途漂移——按「健康数据为什么特殊：三条与普通数据不同的性质 → 匿名是一个程度，不是一个开关 → 用途漂移：一次授权为什么管不住后面三次 → 谁有权使用：五个主体，以及「所有权」这个说法的毛病」走一遍本章判据 | 991 | [`skill-z2112.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/12-z2112/outputs/skill-z2112.md) |
+| prompt | 删掉姓名之后：健康数据的三次用途漂移 · 提示词 | — | 1124 | [`prompt-12-z2112.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/12-z2112/outputs/prompt-12-z2112.md) |
+| skill | 删掉姓名之后：健康数据的三次用途漂移 | 删掉姓名之后：健康数据的三次用途漂移——按「健康数据为什么特殊：三条与普通数据不同的性质 → 匿名是一个程度，不是一个开关 → 用途漂移：一次授权为什么管不住后面三次 → 谁有权使用：五个主体，以及「所有权」这个说法的毛病」走一遍本章判据 | 1009 | [`skill-z2112.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/12-z2112/outputs/skill-z2112.md) |
 
 #### 第 13 章 · 它没有出错：算法在临床的三处不可见
 
@@ -14911,8 +14911,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 它没有出错：算法在临床的三处不可见 · 提示词 | — | 1011 | [`prompt-13-z2113.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/13-z2113/outputs/prompt-13-z2113.md) |
-| skill | 它没有出错：算法在临床的三处不可见 | 它没有出错：算法在临床的三处不可见——按「算法不是中立的：三个偏倚源 → 可解释性：四个读者，四种要求 → 责任怎么落：三种配置，一条底线 → 中医场景的额外难题」走一遍本章判据 | 901 | [`skill-z2113.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/13-z2113/outputs/skill-z2113.md) |
+| prompt | 它没有出错：算法在临床的三处不可见 · 提示词 | — | 1033 | [`prompt-13-z2113.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/13-z2113/outputs/prompt-13-z2113.md) |
+| skill | 它没有出错：算法在临床的三处不可见 | 它没有出错：算法在临床的三处不可见——按「算法不是中立的：三个偏倚源 → 可解释性：四个读者，四种要求 → 责任怎么落：三种配置，一条底线 → 中医场景的额外难题」走一遍本章判据 | 919 | [`skill-z2113.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/13-z2113/outputs/skill-z2113.md) |
 
 #### 第 14 章 · 被挂在墙上的那一段：《大医精诚》里被漏掉的一半
 
@@ -14920,8 +14920,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 被挂在墙上的那一段：《大医精诚》里被漏掉的一半 · 提示词 | — | 984 | [`prompt-14-z2114.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/14-z2114/outputs/prompt-14-z2114.md) |
-| skill | 被挂在墙上的那一段：《大医精诚》里被漏掉的一半 | 被挂在墙上的那一段：《大医精诚》里被漏掉的一半——按「四份文本，四种关怀 → 精与诚：技术即伦理 → 医乃仁术的三层：对象、边界、限度 → 师承、流派与秘方：关系里的伦理」走一遍本章判据 | 868 | [`skill-z2114.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/14-z2114/outputs/skill-z2114.md) |
+| prompt | 被挂在墙上的那一段：《大医精诚》里被漏掉的一半 · 提示词 | — | 1006 | [`prompt-14-z2114.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/14-z2114/outputs/prompt-14-z2114.md) |
+| skill | 被挂在墙上的那一段：《大医精诚》里被漏掉的一半 | 被挂在墙上的那一段：《大医精诚》里被漏掉的一半——按「四份文本，四种关怀 → 精与诚：技术即伦理 → 医乃仁术的三层：对象、边界、限度 → 师承、流派与秘方：关系里的伦理」走一遍本章判据 | 886 | [`skill-z2114.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/14-z2114/outputs/skill-z2114.md) |
 
 #### 第 15 章 · 十一个人关起门来：伦理委员会凭什么替别人作决定
 
@@ -14929,8 +14929,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 十一个人关起门来：伦理委员会凭什么替别人作决定 · 提示词 | — | 1004 | [`prompt-15-z2115.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/15-z2115/outputs/prompt-15-z2115.md) |
-| skill | 十一个人关起门来：伦理委员会凭什么替别人作决定 | 十一个人关起门来：伦理委员会凭什么替别人作决定——按「委员会做什么，不做什么 → 构成：为什么必须有「不懂的人」 → 审查的实质：四个问句与一句附条件 → 记录与留痕：一份好的会议记录长什么样」走一遍本章判据 | 888 | [`skill-z2115.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/15-z2115/outputs/skill-z2115.md) |
+| prompt | 十一个人关起门来：伦理委员会凭什么替别人作决定 · 提示词 | — | 1026 | [`prompt-15-z2115.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/15-z2115/outputs/prompt-15-z2115.md) |
+| skill | 十一个人关起门来：伦理委员会凭什么替别人作决定 | 十一个人关起门来：伦理委员会凭什么替别人作决定——按「委员会做什么，不做什么 → 构成：为什么必须有「不懂的人」 → 审查的实质：四个问句与一句附条件 → 记录与留痕：一份好的会议记录长什么样」走一遍本章判据 | 906 | [`skill-z2115.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/15-z2115/outputs/skill-z2115.md) |
 
 #### 第 16 章 · 一切合规：两道栅栏之间的那条缝
 
@@ -14938,8 +14938,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 一切合规：两道栅栏之间的那条缝 · 提示词 | — | 1087 | [`prompt-16-z2116.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/16-z2116/outputs/prompt-16-z2116.md) |
-| skill | 一切合规：两道栅栏之间的那条缝 | 一切合规：两道栅栏之间的那条缝——按「两道栅栏的位置 → 伦理更严的三个典型 → 法更严的情形：为什么必须让 → 灰区怎么处理：三条作业规则」走一遍本章判据 | 979 | [`skill-z2116.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/16-z2116/outputs/skill-z2116.md) |
+| prompt | 一切合规：两道栅栏之间的那条缝 · 提示词 | — | 1109 | [`prompt-16-z2116.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/16-z2116/outputs/prompt-16-z2116.md) |
+| skill | 一切合规：两道栅栏之间的那条缝 | 一切合规：两道栅栏之间的那条缝——按「两道栅栏的位置 → 伦理更严的三个典型 → 法更严的情形：为什么必须让 → 灰区怎么处理：三条作业规则」走一遍本章判据 | 997 | [`skill-z2116.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/16-z2116/outputs/skill-z2116.md) |
 
 #### 第 17 章 · 赔了五万六：责任的四层与救济的四种形态
 
@@ -14947,8 +14947,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 赔了五万六：责任的四层与救济的四种形态 · 提示词 | — | 989 | [`prompt-17-z2117.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/17-z2117/outputs/prompt-17-z2117.md) |
-| skill | 赔了五万六：责任的四层与救济的四种形态 | 赔了五万六：责任的四层与救济的四种形态——按「责任有四层，四层不同步 → 过错的判定：注意义务与「当时可得的最佳做法」 → 救济的四种形态，只有一种能减少下一次 → 因果的难处：三个算不清的地方」走一遍本章判据 | 877 | [`skill-z2117.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/17-z2117/outputs/skill-z2117.md) |
+| prompt | 赔了五万六：责任的四层与救济的四种形态 · 提示词 | — | 1011 | [`prompt-17-z2117.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/17-z2117/outputs/prompt-17-z2117.md) |
+| skill | 赔了五万六：责任的四层与救济的四种形态 | 赔了五万六：责任的四层与救济的四种形态——按「责任有四层，四层不同步 → 过错的判定：注意义务与「当时可得的最佳做法」 → 救济的四种形态，只有一种能减少下一次 → 因果的难处：三个算不清的地方」走一遍本章判据 | 895 | [`skill-z2117.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/17-z2117/outputs/skill-z2117.md) |
 
 #### 第 18 章 · 流程没错，只是过期了：伦理治理正在换的那套工具
 
@@ -14956,8 +14956,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 流程没错，只是过期了：伦理治理正在换的那套工具 · 提示词 | — | 1045 | [`prompt-18-z2118.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/18-z2118/outputs/prompt-18-z2118.md) |
-| skill | 流程没错，只是过期了：伦理治理正在换的那套工具 | 流程没错，只是过期了：伦理治理正在换的那套工具——按「三个转移 → 五种正在成形的工具 → 原则的稳定核，与不该追的新词 → 能力建设：治理的瓶颈是人」走一遍本章判据 | 929 | [`skill-z2118.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/18-z2118/outputs/skill-z2118.md) |
+| prompt | 流程没错，只是过期了：伦理治理正在换的那套工具 · 提示词 | — | 1067 | [`prompt-18-z2118.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/18-z2118/outputs/prompt-18-z2118.md) |
+| skill | 流程没错，只是过期了：伦理治理正在换的那套工具 | 流程没错，只是过期了：伦理治理正在换的那套工具——按「三个转移 → 五种正在成形的工具 → 原则的稳定核，与不该追的新词 → 能力建设：治理的瓶颈是人」走一遍本章判据 | 947 | [`skill-z2118.md`](../departments/06-guanli/21-yixue-lunli-xue/chapters/18-z2118/outputs/skill-z2118.md) |
 
 ### 医药人力资源管理
 

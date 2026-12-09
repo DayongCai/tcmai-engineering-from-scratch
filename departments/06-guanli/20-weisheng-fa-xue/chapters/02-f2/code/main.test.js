@@ -25,12 +25,12 @@ test('章号、标题与正文一级标题一致', () => {
 test('汉字数是现算的，与正文逐字重数一致', () => {
   const recount = (TEXT.match(/[\u3400-\u4dbf\u4e00-\u9fff]/g) || []).length;
   assert.strictEqual(A.hanzi, recount);
-  assert.strictEqual(A.hanzi, 3238);
+  assert.strictEqual(A.hanzi, 7263);
 });
 
 test('节、表格、引文数量与正文快照一致', () => {
   assert.strictEqual(A.sections.length, 7);
-  assert.strictEqual(A.tables, 2);
+  assert.strictEqual(A.tables, 3);
   assert.strictEqual(A.cites.length, 1);
   assert.deepStrictEqual(A.cites, ['论语·子路']);
 });
@@ -48,10 +48,10 @@ test('五个判据词都在正文出现，且与独立重数一致', () => {
     assert.strictEqual(A.terms[t], recount, t);
     assert.ok(A.terms[t] > 0, `判据词未出现: ${t}`);
   }
-    assert.strictEqual(A.terms['主体'], 19);
-  assert.strictEqual(A.terms['资格'], 31);
-  assert.strictEqual(A.terms['客体'], 9);
-  assert.strictEqual(A.terms['注册'], 12);
+    assert.strictEqual(A.terms['主体'], 36);
+  assert.strictEqual(A.terms['资格'], 54);
+  assert.strictEqual(A.terms['客体'], 18);
+  assert.strictEqual(A.terms['注册'], 23);
   assert.strictEqual(A.terms['救济'], 3);
 });
 

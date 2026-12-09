@@ -69599,7 +69599,7 @@
       "n": 10,
       "slug": "p10",
       "title": "第 10 章 · 团队不是把能人凑齐，是把互依关系设计出来",
-      "hanzi": 3554,
+      "hanzi": 7016,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/10-p10/code/main.js",
@@ -69648,7 +69648,7 @@
       "n": 11,
       "slug": "p11",
       "title": "第 11 章 · 话没有传丢，是一层层被筛掉了",
-      "hanzi": 3137,
+      "hanzi": 6450,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/11-p11/code/main.js",
@@ -69697,7 +69697,7 @@
       "n": 12,
       "slug": "p12",
       "title": "第 12 章 · 冲突不需要消灭，需要定价",
-      "hanzi": 3125,
+      "hanzi": 6509,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/12-p12/code/main.js",
@@ -69711,7 +69711,7 @@
         },
         "testText": {
           "sharedTerms": 39,
-          "sharedNumbers": 4,
+          "sharedNumbers": 5,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -69746,7 +69746,7 @@
       "n": 13,
       "slug": "p13",
       "title": "第 13 章 · 领导力不是一种人格，是一组被情境激活的关系",
-      "hanzi": 3217,
+      "hanzi": 6440,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/13-p13/code/main.js",
@@ -69795,7 +69795,7 @@
       "n": 14,
       "slug": "p14",
       "title": "第 14 章 · 文化不是墙上的标语，是没人监督时默认的那套做法",
-      "hanzi": 3150,
+      "hanzi": 6477,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/14-p14/code/main.js",
@@ -69808,7 +69808,7 @@
           "gate": "node --test departments/06-guanli/18-guanli-xinli-xue/chapters/14-p14/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 47,
+          "sharedTerms": 50,
           "sharedNumbers": 8,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -69844,7 +69844,7 @@
       "n": 15,
       "slug": "p15",
       "title": "第 15 章 · 压力不是活多，是要得多、能控的少",
-      "hanzi": 2887,
+      "hanzi": 6440,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/15-p15/code/main.js",
@@ -69858,7 +69858,7 @@
         },
         "testText": {
           "sharedTerms": 21,
-          "sharedNumbers": 5,
+          "sharedNumbers": 6,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -69893,7 +69893,7 @@
       "n": 16,
       "slug": "p16",
       "title": "第 16 章 · 心理服务的瓶颈不在咨询室，在门口",
-      "hanzi": 3107,
+      "hanzi": 6448,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/16-p16/code/main.js",
@@ -69942,7 +69942,7 @@
       "n": 17,
       "slug": "p17",
       "title": "第 17 章 · 人抗拒的不是变化，是变化里的损失",
-      "hanzi": 2982,
+      "hanzi": 6438,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/17-p17/code/main.js",
@@ -69955,7 +69955,7 @@
           "gate": "node --test departments/06-guanli/18-guanli-xinli-xue/chapters/17-p17/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 17,
+          "sharedTerms": 18,
           "sharedNumbers": 7,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -69991,7 +69991,7 @@
       "n": 18,
       "slug": "p18",
       "title": "第 18 章 · 平台算得出相关，算不出该由谁负责",
-      "hanzi": 2923,
+      "hanzi": 6428,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/18-p18/code/main.js",
@@ -70040,7 +70040,7 @@
       "n": 1,
       "slug": "z191",
       "title": "第 1 章 · 医学看得见病，看不见人是怎么病的",
-      "hanzi": 3092,
+      "hanzi": 6526,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/01-z191/code/main.js",
@@ -70089,7 +70089,7 @@
       "n": 2,
       "slug": "z192",
       "title": "第 2 章 · 寿命的差距不在基因里，在地址里",
-      "hanzi": 2923,
+      "hanzi": 6466,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/02-z192/code/main.js",
@@ -70138,7 +70138,7 @@
       "n": 3,
       "slug": "z193",
       "title": "第 3 章 · 公平不是平均：可避免的差异才叫不公平",
-      "hanzi": 2999,
+      "hanzi": 6766,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/03-z193/code/main.js",
@@ -70187,7 +70187,7 @@
       "n": 4,
       "slug": "z194",
       "title": "第 4 章 · 行为不是选择：为什么「管住嘴迈开腿」劝不动人",
-      "hanzi": 3015,
+      "hanzi": 6513,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/04-z194/code/main.js",
@@ -70236,7 +70236,7 @@
       "n": 5,
       "slug": "z195",
       "title": "第 5 章 · 需要、需求与利用：三个词不是一回事",
-      "hanzi": 3453,
+      "hanzi": 7040,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/05-z195/code/main.js",
@@ -70285,7 +70285,7 @@
       "n": 6,
       "slug": "z196",
       "title": "第 6 章 · 社区卫生不是小医院：把家庭当作服务单元",
-      "hanzi": 2690,
+      "hanzi": 6690,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/06-z196/code/main.js",
@@ -70334,7 +70334,7 @@
       "n": 7,
       "slug": "z197",
       "title": "第 7 章 · 医保保的是钱，救助保的是人",
-      "hanzi": 2998,
+      "hanzi": 6565,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/07-z197/code/main.js",
@@ -70383,7 +70383,7 @@
       "n": 8,
       "slug": "z198",
       "title": "第 8 章 · 政策不是文件：从议程到街头的一千次改写",
-      "hanzi": 2805,
+      "hanzi": 6499,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/08-z198/code/main.js",
@@ -70432,7 +70432,7 @@
       "n": 9,
       "slug": "z199",
       "title": "第 9 章 · 资源不会自己走到需要的地方",
-      "hanzi": 3060,
+      "hanzi": 6730,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/09-z199/code/main.js",
@@ -70481,7 +70481,7 @@
       "n": 10,
       "slug": "z1910",
       "title": "第 10 章 · 尺子只量得出它打算量的那部分",
-      "hanzi": 3164,
+      "hanzi": 7015,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/10-z1910/code/main.js",
@@ -70530,7 +70530,7 @@
       "n": 11,
       "slug": "z1911",
       "title": "第 11 章 · 样本不是缩小版的人群",
-      "hanzi": 2821,
+      "hanzi": 6838,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/11-z1911/code/main.js",
@@ -70579,7 +70579,7 @@
       "n": 12,
       "slug": "z1912",
       "title": "第 12 章 · 统计口径是制度的产物，不是自然的分类",
-      "hanzi": 2823,
+      "hanzi": 6874,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/12-z1912/code/main.js",
@@ -70628,7 +70628,7 @@
       "n": 13,
       "slug": "z1913",
       "title": "第 13 章 · 评价不是打分，是排除别的解释",
-      "hanzi": 2850,
+      "hanzi": 6934,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/13-z1913/code/main.js",
@@ -70677,7 +70677,7 @@
       "n": 14,
       "slug": "z1914",
       "title": "第 14 章 · 劝是最后手段，不是第一手段",
-      "hanzi": 3016,
+      "hanzi": 6906,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/14-z1914/code/main.js",
@@ -70726,7 +70726,7 @@
       "n": 15,
       "slug": "z1915",
       "title": "第 15 章 · 社区不是一块地，是一组可以调用的关系",
-      "hanzi": 2937,
+      "hanzi": 6844,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/15-z1915/code/main.js",
@@ -70775,7 +70775,7 @@
       "n": 16,
       "slug": "z1916",
       "title": "第 16 章 · 弱势不是标签，是一组可以列举的缺口",
-      "hanzi": 3067,
+      "hanzi": 6908,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/16-z1916/code/main.js",
@@ -70824,7 +70824,7 @@
       "n": 17,
       "slug": "z1917",
       "title": "第 17 章 · 中医的社会性不在文化里，在诊疗结构里",
-      "hanzi": 3002,
+      "hanzi": 6898,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/17-z1917/code/main.js",
@@ -70873,7 +70873,7 @@
       "n": 18,
       "slug": "z1918",
       "title": "第 18 章 · 改革的方向由约束决定，不由理念决定",
-      "hanzi": 3022,
+      "hanzi": 6953,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/19-shehui-yixue/chapters/18-z1918/code/main.js",
@@ -70922,7 +70922,7 @@
       "n": 1,
       "slug": "f1",
       "title": "第 1 章 · 一次准入要问四遍：卫生法的渊源不是书目，是顺位",
-      "hanzi": 3769,
+      "hanzi": 7597,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/01-f1/code/main.js",
@@ -70971,7 +70971,7 @@
       "n": 2,
       "slug": "f2",
       "title": "第 2 章 · 名不正则责不归：卫生法律关系的三要素与主体资格",
-      "hanzi": 3238,
+      "hanzi": 7263,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/02-f2/code/main.js",
@@ -71020,7 +71020,7 @@
       "n": 3,
       "slug": "f3",
       "title": "第 3 章 · 规则不是写出来的，是审出来的",
-      "hanzi": 3511,
+      "hanzi": 7000,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/03-f3/code/main.js",
@@ -71034,7 +71034,7 @@
         },
         "testText": {
           "sharedTerms": 12,
-          "sharedNumbers": 0,
+          "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -71069,7 +71069,7 @@
       "n": 4,
       "slug": "f4",
       "title": "第 4 章 · 管得住权力的不是权限，是记录：卫生监督与行政处罚",
-      "hanzi": 3539,
+      "hanzi": 7067,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/04-f4/code/main.js",
@@ -71118,7 +71118,7 @@
       "n": 5,
       "slug": "f5",
       "title": "第 5 章 · 一张证照定三件事：医疗机构的准入、范围与责任",
-      "hanzi": 3203,
+      "hanzi": 7027,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/05-f5/code/main.js",
@@ -71167,7 +71167,7 @@
       "n": 6,
       "slug": "f6",
       "title": "第 6 章 · 有权才敢救：医师的执业权利是一组授权，义务是一组「亲自」",
-      "hanzi": 3490,
+      "hanzi": 7005,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/06-f6/code/main.js",
@@ -71216,7 +71216,7 @@
       "n": 7,
       "slug": "f7",
       "title": "第 7 章 · 同意不是签字：告知的三个层次与同意的四种失效",
-      "hanzi": 3369,
+      "hanzi": 7046,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/07-f7/code/main.js",
@@ -71265,7 +71265,7 @@
       "n": 8,
       "slug": "f8",
       "title": "第 8 章 · 谁主张谁举证，可病历在谁手里",
-      "hanzi": 3492,
+      "hanzi": 7000,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/08-f8/code/main.js",
@@ -71314,7 +71314,7 @@
       "n": 9,
       "slug": "f9",
       "title": "第 9 章 · 药有两副面孔：疗效与风险共用一条审批线",
-      "hanzi": 3187,
+      "hanzi": 7078,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/09-f9/code/main.js",
@@ -71363,7 +71363,7 @@
       "n": 10,
       "slug": "f10",
       "title": "第 10 章 · 器械不分贵贱，只分风险：一条分级线怎么管住三类产品",
-      "hanzi": 3702,
+      "hanzi": 6465,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/10-f10/code/main.js",
@@ -71412,7 +71412,7 @@
       "n": 11,
       "slug": "f11",
       "title": "第 11 章 · 防疫是拿自由换时间：四种措施强度与一条比例线",
-      "hanzi": 3677,
+      "hanzi": 6417,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/11-f11/code/main.js",
@@ -71461,7 +71461,7 @@
       "n": 12,
       "slug": "f12",
       "title": "第 12 章 · 「基本」是一个财政词：服务清单的边界怎么划",
-      "hanzi": 3755,
+      "hanzi": 6410,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/12-f12/code/main.js",
@@ -71475,7 +71475,7 @@
         },
         "testText": {
           "sharedTerms": 15,
-          "sharedNumbers": 1,
+          "sharedNumbers": 2,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -71510,7 +71510,7 @@
       "n": 13,
       "slug": "f13",
       "title": "第 13 章 · 医保不是报销比例，是一套议价机制",
-      "hanzi": 3484,
+      "hanzi": 6396,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/13-f13/code/main.js",
@@ -71559,7 +71559,7 @@
       "n": 14,
       "slug": "f14",
       "title": "第 14 章 · 中医的合法性不在疗效，在资格与方法说没说清",
-      "hanzi": 3592,
+      "hanzi": 6420,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/14-f14/code/main.js",
@@ -71608,7 +71608,7 @@
       "n": 15,
       "slug": "f15",
       "title": "第 15 章 · 安全的标准是「不得含有」，不是「检出即有害」",
-      "hanzi": 3489,
+      "hanzi": 6430,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/15-f15/code/main.js",
@@ -71657,7 +71657,7 @@
       "n": 16,
       "slug": "f16",
       "title": "第 16 章 · 身体能给出什么：三种不可买卖与一个同意例外",
-      "hanzi": 3851,
+      "hanzi": 6945,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/16-f16/code/main.js",
@@ -71706,7 +71706,7 @@
       "n": 17,
       "slug": "f17",
       "title": "第 17 章 · 救济不是纠正错误，是发一把能开门的钥匙",
-      "hanzi": 3247,
+      "hanzi": 6448,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/17-f17/code/main.js",
@@ -71755,7 +71755,7 @@
       "n": 18,
       "slug": "f18",
       "title": "第 18 章 · 判据能教，条文不能教：十八门知识怎么压成一张调用图",
-      "hanzi": 3517,
+      "hanzi": 6469,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/20-weisheng-fa-xue/chapters/18-f18/code/main.js",
@@ -71804,7 +71804,7 @@
       "n": 1,
       "slug": "z211",
       "title": "第 1 章 · 从「这人靠得住」到「这事说得通」：伦理判断的两次转身",
-      "hanzi": 3348,
+      "hanzi": 6509,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/21-yixue-lunli-xue/chapters/01-z211/code/main.js",
@@ -71853,7 +71853,7 @@
       "n": 2,
       "slug": "z212",
       "title": "第 2 章 · 四条原则不是四把尺：冲突时谁让位，凭什么",
-      "hanzi": 2980,
+      "hanzi": 6514,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/21-yixue-lunli-xue/chapters/02-z212/code/main.js",
@@ -71902,7 +71902,7 @@
       "n": 3,
       "slug": "z213",
       "title": "第 3 章 · 同意能力不是一张诊断书：谁有资格替谁决定",
-      "hanzi": 3060,
+      "hanzi": 6492,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/21-yixue-lunli-xue/chapters/03-z213/code/main.js",
@@ -71951,7 +71951,7 @@
       "n": 4,
       "slug": "z214",
       "title": "第 4 章 · 信任不能立法：医患关系的四种模型与告知的边界",
-      "hanzi": 2875,
+      "hanzi": 6442,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/21-yixue-lunli-xue/chapters/04-z214/code/main.js",
@@ -72000,7 +72000,7 @@
       "n": 5,
       "slug": "z215",
       "title": "第 5 章 · 秘密是有重量的：保密义务的四种例外与「最小必要」",
-      "hanzi": 2804,
+      "hanzi": 6537,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/21-yixue-lunli-xue/chapters/05-z215/code/main.js",
@@ -72049,7 +72049,7 @@
       "n": 6,
       "slug": "z216",
       "title": "第 6 章 · 道歉不是认输：差错的三层结构与披露的制度前提",
-      "hanzi": 2956,
+      "hanzi": 6599,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/21-yixue-lunli-xue/chapters/06-z216/code/main.js",
@@ -72098,7 +72098,7 @@
       "n": 7,
       "slug": "z217",
       "title": "第 7 章 · 谁先上这台机器：分配正义的四把尺与器官的特殊性",
-      "hanzi": 3416,
+      "hanzi": 7486,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/21-yixue-lunli-xue/chapters/07-z217/code/main.js",
@@ -72111,7 +72111,7 @@
           "gate": "node --test departments/06-guanli/21-yixue-lunli-xue/chapters/07-z217/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -72147,7 +72147,7 @@
       "n": 8,
       "slug": "z218",
       "title": "第 8 章 · 审查不是盖章：研究伦理的七项判据与四个失效点",
-      "hanzi": 2982,
+      "hanzi": 6575,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/21-yixue-lunli-xue/chapters/08-z218/code/main.js",
@@ -72196,7 +72196,7 @@
       "n": 9,
       "slug": "z219",
       "title": "第 9 章 · 谁最容易被敲开房门：脆弱性的两种来源与风险最小化",
-      "hanzi": 3696,
+      "hanzi": 7051,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/21-yixue-lunli-xue/chapters/09-z219/code/main.js",
