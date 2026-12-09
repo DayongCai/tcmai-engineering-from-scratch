@@ -644,16 +644,16 @@
    "dept": "05-huli",
    "subject": "02-jichu-huli-xue",
    "chapters": 14,
-   "words": 103552,
-   "at": "2026-12-09",
+   "words": 95511,
+   "at": "2026-12-10",
    "note": "基础护理学：评估核对、步骤判据与院感失效（units 对读）"
   },
   {
    "dept": "05-huli",
    "subject": "03-jiankang-pinggu",
    "chapters": 8,
-   "words": 58974,
-   "at": "2026-12-09",
+   "words": 54593,
+   "at": "2026-12-10",
    "note": "健康评估：四域采集、判据分档与记录字段（units 对读）"
   },
   {
@@ -724,8 +724,8 @@
    "dept": "05-huli",
    "subject": "12-jiwei-zhengzheng-huli",
    "chapters": 10,
-   "words": 74575,
-   "at": "2026-12-09",
+   "words": 69496,
+   "at": "2026-12-10",
    "note": "急危重症护理学：分层评估、升级路径与转运中断（无参考电子件）"
   },
   {
@@ -748,104 +748,104 @@
    "dept": "05-huli",
    "subject": "15-huli-yanjiu-zhengxun",
    "chapters": 8,
-   "words": 56460,
-   "at": "2026-12-09",
+   "words": 52104,
+   "at": "2026-12-10",
    "note": "护理研究与循证护理：检索式、证据分级与转化（无足本参考件）"
   },
   {
    "dept": "05-huli",
    "subject": "16-huli-xue-daolun",
    "chapters": 18,
-   "words": 53648,
-   "at": "2026-11-23",
+   "words": 114396,
+   "at": "2026-12-10",
    "note": "护理学导论：四大概念落成动作（教材单元层对读）"
   },
   {
    "dept": "05-huli",
    "subject": "17-huli-xinli-xue",
    "chapters": 18,
-   "words": 53111,
-   "at": "2026-11-23",
+   "words": 115184,
+   "at": "2026-12-10",
    "note": "护理心理学：危机询问、沟通动作与记录六列（units 为填充句，按无电子件写）"
   },
   {
    "dept": "05-huli",
    "subject": "18-huli-zonghe-jineng",
    "chapters": 18,
-   "words": 58704,
-   "at": "2026-11-23",
+   "words": 114880,
+   "at": "2026-12-10",
    "note": "护理综合技能：核对项、扣分维度与考站评分表（units 对读）"
   },
   {
    "dept": "05-huli",
    "subject": "19-huli-renwen-goutong",
    "chapters": 14,
-   "words": 39838,
-   "at": "2026-11-23",
+   "words": 88559,
+   "at": "2026-12-10",
    "note": "护理人文修养与沟通：交接三句话、话术与失效模式（units 对读）"
   },
   {
    "dept": "05-huli",
    "subject": "20-jijiu-huli-xue",
    "chapters": 18,
-   "words": 54277,
-   "at": "2026-11-23",
+   "words": 114067,
+   "at": "2026-12-10",
    "note": "急救护理学：分诊判据、站位分工与时间轴（教材单元层对读）"
   },
   {
    "dept": "05-huli",
    "subject": "21-laonian-huli-xue",
    "chapters": 18,
-   "words": 51706,
-   "at": "2026-11-23",
+   "words": 116208,
+   "at": "2026-12-10",
    "note": "老年护理学：综合评估、三档动作与多重用药（教材单元层对读）"
   },
   {
    "dept": "05-huli",
    "subject": "22-kangfu-huli-xue",
    "chapters": 18,
-   "words": 51746,
-   "at": "2026-11-23",
+   "words": 114289,
+   "at": "2026-12-10",
    "note": "康复护理学：功能评估、转移体位与失效模式（教材单元层对读）"
   },
   {
    "dept": "05-huli",
    "subject": "23-jingshenke-huli-xue",
    "chapters": 18,
-   "words": 52843,
-   "at": "2026-11-23",
+   "words": 115048,
+   "at": "2026-12-10",
    "note": "精神科护理学：观察分档、升级时限与漏防自杀（无参考电子件）"
   },
   {
    "dept": "05-huli",
    "subject": "24-zhongyi-huli-xue",
    "chapters": 18,
-   "words": 53115,
-   "at": "2026-11-23",
+   "words": 113648,
+   "at": "2026-12-10",
    "note": "中医护理学：四诊采集、辨证施护与记录字段（教材单元层对读）"
   },
   {
    "dept": "05-huli",
    "subject": "25-zhongyi-linchuang-huli",
    "chapters": 18,
-   "words": 52797,
-   "at": "2026-11-23",
+   "words": 114116,
+   "at": "2026-12-10",
    "note": "中医临床护理学：辨证要点、护理判据与必转红线（无参考电子件）"
   },
   {
    "dept": "05-huli",
    "subject": "26-huli-linchuang-lunzhuan",
    "chapters": 6,
-   "words": 18208,
-   "at": "2026-11-23",
+   "words": 14726,
+   "at": "2026-12-10",
    "note": "护理临床轮转：入科三问、交接四段与出科考核（无参考电子件）"
   },
   {
    "dept": "05-huli",
    "subject": "27-huli-biye-sheji",
    "chapters": 6,
-   "words": 17077,
-   "at": "2026-11-23",
+   "words": 13952,
+   "at": "2026-12-10",
    "note": "护理毕业设计：选题四判据、检索漏斗与答辩分配（无参考电子件）"
   },
   {

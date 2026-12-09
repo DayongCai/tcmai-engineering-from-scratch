@@ -38,7 +38,7 @@ test('正文可读，章号与标题一致', () => {
 });
 
 test('规模与实测一致', () => {
-  assert.strictEqual(st.hanzi, 3634);
+  assert.strictEqual(st.hanzi, 7108);
   assert.ok(st.hanzi > 2500, `汉字过少：${st.hanzi}`);
   assert.strictEqual(st.sections, 7);
   assert.strictEqual(st.tables, 4);

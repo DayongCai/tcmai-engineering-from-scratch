@@ -15,7 +15,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3634,
+      "chars": 7020,
       "citation": "教材·第 1 章·1.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的轮次、时长与扣分档，均为课堂训练口径，不是机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -27,7 +27,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3627,
+      "chars": 7097,
       "citation": "教材·第 2 章·2.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的核对点数、清点秒数与扣分档，均为课堂训练口径，不是机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -39,7 +39,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3640,
+      "chars": 7146,
       "citation": "教材·第 3 章·3.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的核对次数、时长与扣分档，均为课堂训练口径，不是机构实测值。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -51,7 +51,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3489,
+      "chars": 6970,
       "citation": "教材·第 4 章·4.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的复测次数、间隔与时长，均为课堂训练口径，不是机构实测值。本章不写任何测量数值范围与阈值，一切判断以现行规范与所在机构制度为准。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -63,7 +63,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3392,
+      "chars": 7013,
       "citation": "教材·第 5 章·5.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的节点、时限与扣分档，均为课堂训练口径，不是机构实测值。本章不写药物名称、用量、浓度与给药参数，凡涉及用药方案的判断均由具备资质的人员作出。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -75,7 +75,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3321,
+      "chars": 7094,
       "citation": "教材·第 6 章·6.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的时限、次数与扣分档，均为课堂训练口径，不是机构实测值。本章不写消毒与灭菌的浓度、温度与作用时间，不写器械与耗材的规格型号。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -87,7 +87,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3411,
+      "chars": 7052,
       "citation": "教材·第 7 章·7.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的秒档、次数与扣分档，均为课堂训练口径，不是机构实测值。本章不写氧流量、氧浓度、吸引负压与湿化量的取值，一切参数的设定与调整由具备资质的人员作出。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -99,7 +99,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3373,
+      "chars": 7257,
       "citation": "教材·第 8 章·8.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的时限、次数与扣分档，均为课堂训练口径，不是机构实测值。本章不写导管型号与规格、不写冲洗液的名称与用量、不写标本采集的具体操作参数。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -111,7 +111,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3553,
+      "chars": 7199,
       "citation": "教材·第 9 章·9.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的评估项数、时限与扣分档，均为课堂训练口径，不是机构实测值。本章不写具体变换间隔、约束时长的取值，一切做法以现行规范与所在机构制度为准。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -123,7 +123,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3084,
+      "chars": 6997,
       "citation": "教材·第 10 章·10.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的秒档、轮换次数与扣分档，均为课堂训练口径，不是机构实测值。本章不写按压深度、频率、通气量与用药方案，上述内容一律以现行规范为准，并由具备资质的人员决定。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -135,7 +135,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3446,
+      "chars": 7042,
       "citation": "教材·第 11 章·11.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的手法时长、观察次数与扣分档，均为课堂训练口径，不是机构实测值。本章不写穴位定位数值、手法力度与频次的取值、中药的名称与用量，一切技术参数以现行规范与教材体例为准。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -147,7 +147,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3526,
+      "chars": 7079,
       "citation": "教材·第 12 章·12.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的交接项数、时限与扣分档，均为课堂训练口径，不是机构实测值。本章不写术前准备的具体方法、药物与用量、疼痛评分工具的取值、管道型号与规格。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -159,7 +159,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3492,
+      "chars": 7089,
       "citation": "教材·第 13 章·13.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的情境要素数、复盘时长与扣分档，均为课堂训练口径，不是机构实测值。本章不写具体考核分值、不写评价等级与排名，评价只用于反馈与改进。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -171,7 +171,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3018,
+      "chars": 7023,
       "citation": "教材·第 14 章·14.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的项数、时长与扣分档，均为课堂训练口径，不是机构实测值。本章不设分值、不作等级判定与排名，评分只用于反馈与改进。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -183,7 +183,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3230,
+      "chars": 7039,
       "citation": "教材·第 15 章·15.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的段数、提问次数与扣分档，均为课堂训练口径，不是机构实测值。本章不作等级判定与排名，教学评价只用于改进。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -195,7 +195,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3113,
+      "chars": 7023,
       "citation": "教材·第 16 章·16.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的报告时限、分析轮次与扣分档，均为课堂训练口径，不是机构实测值。本章不作个案裁断与责任归因，风险与不良事件的分析只用于改进。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -207,7 +207,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3295,
+      "chars": 7061,
       "citation": "教材·第 17 章·17.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；凡标【教学设定】的核对项数、时限与扣分档，均为课堂训练口径，不是机构实测值。本章不写具体处置方案、药物与用量、器具规格，一切判断以现行规范与所在机构制度为准。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -219,7 +219,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3634,
+      "chars": 7108,
       "citation": "教材·第 18 章·18.1.2。段题、段数与汉字量由 `standards/huli-zonghe-jineng/units.json` 现算；单元编码、术语域、角色数、度量项数等计数均按教材体例登记，属教材口径。凡标【教学设定】的字段数、时限与扣分档，均为课堂训练口径。",
       "sourceType": "chapter-header",
       "headerDrops": []
