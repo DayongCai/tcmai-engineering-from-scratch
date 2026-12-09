@@ -1816,7 +1816,7 @@
       "title": "经络系统",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 6452,
+      "textbookChars": 8208,
       "textbookExcerpt": "--- 【网络校准·2026-08-07】权威目录经络章另含'经络的生理功能'与'经络学说的应用'两节(本版 5.5 已覆盖应用,5.1.1.2 已含生理功能)",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -1827,7 +1827,7 @@
       "title": "发病",
       "nearestCourseChapter": "07-bingyin-bingji",
       "nearestHits": 6,
-      "textbookChars": 6112,
+      "textbookChars": 8173,
       "textbookExcerpt": "--- 【网络校准·2026-08-07】'发病'独立成章与规划教材一致(发病原理/发病因素/发病类型);权威目录部分版本将'发病机理'并入病机章,本版维持独立",
       "verdict": "真缺",
       "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
@@ -1838,7 +1838,7 @@
       "title": "防治原则",
       "nearestCourseChapter": "04-xulun",
       "nearestHits": 2,
-      "textbookChars": 6510,
+      "textbookChars": 8333,
       "textbookExcerpt": "--- 【网络校准·2026-08-07】'养生与防治'在权威目录中为合一章(养生/预防/治则);本版拆为第10章防治原则+第11章养生康复,体例差异已在『新目",
       "verdict": "待核",
       "reason": "仅 2 次字面提及，证据不足"
@@ -1849,7 +1849,7 @@
       "title": "经络辨证",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 4175,
+      "textbookChars": 8136,
       "textbookExcerpt": "--- ## 9.1 十二经脉病证 ### 9.1.1 手三阴经病证 #### 9.1.1.1 手太阴肺经、手厥阴心包经、手少阴心经病证 手太阴肺经病证：咳喘、",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -1860,7 +1860,7 @@
       "title": "证候方剂疗效的因果边界",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 2260,
+      "textbookChars": 8208,
       "textbookExcerpt": "--- ## 本章要回答的问题 教材把「理、法、方、药一线贯通」写得很厚：一个证后面跟着一个治法、一首代表方。学习者很容易把这条线读成因果链——证候是原因，方剂",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
@@ -1871,7 +1871,7 @@
       "title": "内科分型与ICD-11映射",
       "nearestCourseChapter": "14-fenxing-icd11",
       "nearestHits": 2,
-      "textbookChars": 1798,
+      "textbookChars": 8289,
       "textbookExcerpt": "--- ## 本章要回答的问题 教材第 12 章给了一个很舒服的印象：中医病证进了 ICD-11，一病一码、一证一码，编码一填，数据就能跨机构比较。真去做映射的",
       "verdict": "待核",
       "reason": "仅 2 次字面提及，证据不足"
@@ -1881,55 +1881,55 @@
       "textbookChapter": 4,
       "title": "赭石：镇逆不是一个症状，是一条轴",
       "nearestCourseChapter": "04-zheshi",
-      "nearestHits": 40,
+      "nearestHits": 64,
       "textbookChars": 18866,
       "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 4.1 一、医方·（十四）治膈食",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 40 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 64 次，但没有一章专门讲它"
     },
     {
       "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
       "textbookChapter": 6,
       "title": "阴虚劳热：一方一法，不立总方",
       "nearestCourseChapter": "06-yinxu-laore",
-      "nearestHits": 15,
+      "nearestHits": 18,
       "textbookChars": 36246,
       "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 6.1 一、医方·（一）治阴虚劳",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 15 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 18 次，但没有一章专门讲它"
     },
     {
       "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
       "textbookChapter": 8,
       "title": "脑充血：借来的病名，换掉的治法",
       "nearestCourseChapter": "08-naochongxue",
-      "nearestHits": 34,
+      "nearestHits": 52,
       "textbookChars": 30088,
       "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 8.1 一、医方·（十二）治内外",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 34 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 52 次，但没有一章专门讲它"
     },
     {
       "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
       "textbookChapter": 9,
       "title": "医案：他把「治好了」写成可复核的步骤",
       "nearestCourseChapter": "09-yian-dufa",
-      "nearestHits": 12,
+      "nearestHits": 25,
       "textbookChars": 75971,
       "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 9.1 五、医案·（二）气病门 ",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 12 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 25 次，但没有一章专门讲它"
     },
     {
       "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
       "textbookChapter": 10,
       "title": "参西的边界：能借病名与验证，不能借解释与因果",
       "nearestCourseChapter": "10-canxi-bianjie",
-      "nearestHits": 7,
+      "nearestHits": 22,
       "textbookChars": 15859,
       "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 10.1 三、医论 ### 10",
       "verdict": "真缺",
-      "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
+      "reason": "课程正文提到该章主题 22 次，但没有一章专门讲它"
     },
     {
       "subject": "02-zhongyao/01-zhongyaoxue",

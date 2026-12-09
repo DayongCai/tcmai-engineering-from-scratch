@@ -7761,7 +7761,7 @@
       "n": 1,
       "slug": "s01-bing-zheng-hou",
       "title": "第 1 章 · 病是全程、证是阶段、候是当下的一步，三级混称一次就丢一层",
-      "hanzi": 3227,
+      "hanzi": 6894,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/01-s01-bing-zheng-hou/code/main.js",
@@ -7810,7 +7810,7 @@
       "n": 2,
       "slug": "s02-zheng-de-neirong",
       "title": "第 2 章 · 证是「因×位」，候是「层×态」，四者缺一就只剩描述",
-      "hanzi": 3143,
+      "hanzi": 6735,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/02-s02-zheng-de-neirong/code/main.js",
@@ -7859,7 +7859,7 @@
       "n": 3,
       "slug": "s03-mingming-yu-fenlei",
       "title": "第 3 章 · 命名只容一因一位，四十五类里却有三十八个名字本身就是兼夹",
-      "hanzi": 3125,
+      "hanzi": 6960,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/03-s03-mingming-yu-fenlei/code/main.js",
@@ -7908,7 +7908,7 @@
       "n": 4,
       "slug": "s04-neihan-waiyan",
       "title": "第 4 章 · 外延不是无限的，它是传变的临界态，不是自由联想",
-      "hanzi": 3149,
+      "hanzi": 6836,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/04-s04-neihan-waiyan/code/main.js",
@@ -7957,7 +7957,7 @@
       "n": 5,
       "slug": "s05-chuanbian",
       "title": "第 5 章 · 传变有方向而无日程，三条轴能算的是路径不是天数",
-      "hanzi": 3075,
+      "hanzi": 6962,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/05-s05-chuanbian/code/main.js",
@@ -8006,7 +8006,7 @@
       "n": 6,
       "slug": "s06-qiuyin-shang",
       "title": "第 6 章 · 求因是对病因的特性逐条比对，不是见寒写寒、见热写热",
-      "hanzi": 3109,
+      "hanzi": 7252,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/06-s06-qiuyin-shang/code/main.js",
@@ -8055,7 +8055,7 @@
       "n": 7,
       "slug": "s07-qiuyin-xia",
       "title": "第 7 章 · 内生九因没有季节可依，只能靠病机形态认",
-      "hanzi": 3047,
+      "hanzi": 6823,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/07-s07-qiuyin-xia/code/main.js",
@@ -8104,7 +8104,7 @@
       "n": 8,
       "slug": "s08-sheny-in-dingwei",
       "title": "第 8 章 · 定位是把病因放回它真能作用的位，不是把因名换成脏名",
-      "hanzi": 3033,
+      "hanzi": 6767,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/08-s08-sheny-in-dingwei/code/main.js",
@@ -8153,7 +8153,7 @@
       "n": 9,
       "slug": "s09-jianbie-quishe",
       "title": "第 9 章 · 鉴别不是找不同症状，是判哪一条证据当下主导",
-      "hanzi": 3090,
+      "hanzi": 6852,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/09-s09-jianbie-quishe/code/main.js",
@@ -8202,7 +8202,7 @@
       "n": 10,
       "slug": "s10-lunzhi",
       "title": "第 10 章 · 证名只是标帜，治法定的是隐性的那一半",
-      "hanzi": 3127,
+      "hanzi": 7000,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/10-s10-lunzhi/code/main.js",
@@ -8251,7 +8251,7 @@
       "n": 11,
       "slug": "s11-cidian-caozuo",
       "title": "第 11 章 · 编码不是给书加编号，是给每一条候装一个唯一把手",
-      "hanzi": 3281,
+      "hanzi": 6922,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/11-s11-cidian-caozuo/code/main.js",
@@ -8300,7 +8300,7 @@
       "n": 12,
       "slug": "s12-zonghe-shicao",
       "title": "第 12 章 · 一条病案走完六步，才算把辞典用了一次",
-      "hanzi": 3166,
+      "hanzi": 7043,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/12-s12-zonghe-shicao/code/main.js",
@@ -8349,7 +8349,7 @@
       "n": 13,
       "slug": "m01-feng-men",
       "title": "第 13 章 · 风证门：判据词是「动」，定处之痛不算风",
-      "hanzi": 2975,
+      "hanzi": 7692,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/13-m01-feng-men/code/main.js",
@@ -8398,7 +8398,7 @@
       "n": 14,
       "slug": "m02-han-men",
       "title": "第 14 章 · 寒证门：判据是收引与澄彻，厥得越深越要查真假",
-      "hanzi": 2961,
+      "hanzi": 6830,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/14-m02-han-men/code/main.js",
@@ -8447,7 +8447,7 @@
       "n": 15,
       "slug": "m03-shu-men",
       "title": "第 15 章 · 暑证门：门最小，季节性最强，湿与热的分量最难分",
-      "hanzi": 2979,
+      "hanzi": 7046,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/15-m03-shu-men/code/main.js",
@@ -8496,7 +8496,7 @@
       "n": 16,
       "slug": "m04-shi-men",
       "title": "第 16 章 · 湿证门：判据是重着与腻，湿热一类占门内六成",
-      "hanzi": 2986,
+      "hanzi": 6957,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/16-m04-shi-men/code/main.js",
@@ -8545,7 +8545,7 @@
       "n": 17,
       "slug": "m05-zao-men",
       "title": "第 17 章 · 燥证门：判据是干涩，苔干与脉涩比口干可靠",
-      "hanzi": 3034,
+      "hanzi": 6788,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/17-m05-zao-men/code/main.js",
@@ -8594,7 +8594,7 @@
       "n": 18,
       "slug": "m06-huo-men",
       "title": "第 18 章 · 火证门：门最大，判据是急迫，不是热",
-      "hanzi": 2967,
+      "hanzi": 6841,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/18-m06-huo-men/code/main.js",
@@ -8643,7 +8643,7 @@
       "n": 19,
       "slug": "m07-qi-men",
       "title": "第 19 章 · 气证门：判据是走窜与得泄则松，胀而拒按不属气",
-      "hanzi": 2966,
+      "hanzi": 6983,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/19-m07-qi-men/code/main.js",
@@ -8656,7 +8656,7 @@
           "gate": "node --test departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/19-m07-qi-men/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -8692,7 +8692,7 @@
       "n": 20,
       "slug": "m08-yu-men",
       "title": "第 20 章 · 瘀证门：判据是定处、色紫、脉涩，三者缺一即疑",
-      "hanzi": 2982,
+      "hanzi": 7190,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/20-m08-yu-men/code/main.js",
@@ -8741,7 +8741,7 @@
       "n": 21,
       "slug": "m09-tan-men",
       "title": "第 21 章 · 痰证门：判据是有形可征，怪病多痰不等于一切怪病都是痰",
-      "hanzi": 3034,
+      "hanzi": 7025,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/21-m09-tan-men/code/main.js",
@@ -8790,7 +8790,7 @@
       "n": 22,
       "slug": "m10-yin-men",
       "title": "第 22 章 · 饮证门：判据是清稀与振水声，水饮一家而聚散不同",
-      "hanzi": 2957,
+      "hanzi": 7218,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/22-m10-yin-men/code/main.js",
@@ -8839,7 +8839,7 @@
       "n": 23,
       "slug": "m11-shiji-men",
       "title": "第 23 章 · 食证门：证最少的一门，判据是恶食与酸腐",
-      "hanzi": 2962,
+      "hanzi": 7339,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/23-m11-shiji-men/code/main.js",
@@ -8888,7 +8888,7 @@
       "n": 24,
       "slug": "m12-xu-men",
       "title": "第 24 章 · 虚证门：证最多的一门，虚必兼滞或兼脱",
-      "hanzi": 3020,
+      "hanzi": 7153,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/24-m12-xu-men/code/main.js",
@@ -8937,7 +8937,7 @@
       "n": 25,
       "slug": "s13-zhengxiang-xue",
       "title": "第 25 章 · 证象学：单位病机、合法格与可解释率",
-      "hanzi": 3025,
+      "hanzi": 6661,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/25-s13-zhengxiang-xue/code/main.js",
@@ -8986,7 +8986,7 @@
       "n": 26,
       "slug": "s14-weihou-shunni",
       "title": "第 26 章 · 危候与顺逆：词面判据能做与不能做的事",
-      "hanzi": 2980,
+      "hanzi": 6677,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/26-s14-weihou-shunni/code/main.js",
@@ -9035,7 +9035,7 @@
       "n": 27,
       "slug": "s15-zheng-fa-fang",
       "title": "第 27 章 · 证—法—方对接：从候到治则到方症的索引",
-      "hanzi": 3014,
+      "hanzi": 6642,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/27-s15-zheng-fa-fang/code/main.js",
@@ -9084,7 +9084,7 @@
       "n": 1,
       "slug": "xuepai-xingcheng",
       "title": "第 1 章 · 学派不是标签，是同一个病人身上的四种不同提问",
-      "hanzi": 3171,
+      "hanzi": 6873,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/01-xuepai-xingcheng/code/main.js",
@@ -9133,7 +9133,7 @@
       "n": 2,
       "slug": "liuwansu-huore",
       "title": "第 2 章 · 把「火」抬成终点，等于用一个高频字换掉一整套低频解释",
-      "hanzi": 3550,
+      "hanzi": 6888,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/02-liuwansu-huore/code/main.js",
@@ -9182,7 +9182,7 @@
       "n": 3,
       "slug": "zhangcongzheng-gongxie",
       "title": "第 3 章 · 「三法该尽治病」的可检版本：出口 120 条，禁令 80 条",
-      "hanzi": 3250,
+      "hanzi": 6904,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/03-zhangcongzheng-gongxie/code/main.js",
@@ -9231,7 +9231,7 @@
       "n": 4,
       "slug": "ligao-piwei",
       "title": "第 4 章 · 内伤发热：给一个已有 60 条记载的老问题造一套 0 命中的新词",
-      "hanzi": 3280,
+      "hanzi": 6857,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/04-ligao-piwei/code/main.js",
@@ -9280,7 +9280,7 @@
       "n": 5,
       "slug": "zhuzhenheng-ziyin",
       "title": "第 5 章 · 相火论把「火」从病邪改写成身体的常驻设施",
-      "hanzi": 3370,
+      "hanzi": 7195,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/05-zhuzhenheng-ziyin/code/main.js",
@@ -9329,7 +9329,7 @@
       "n": 6,
       "slug": "zhangjingyue-wenbu",
       "title": "第 6 章 · 七个词换三十四证：0.25% 的文本命中如何占住四分之一的证候",
-      "hanzi": 3641,
+      "hanzi": 7263,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/06-zhangjingyue-wenbu/code/main.js",
@@ -9378,7 +9378,7 @@
       "n": 7,
       "slug": "yetianshi-wenbing",
       "title": "第 7 章 · 温病不是一派：三套坐标互不翻译，硬译必错",
-      "hanzi": 3573,
+      "hanzi": 7155,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/07-yetianshi-wenbing/code/main.js",
@@ -9427,7 +9427,7 @@
       "n": 8,
       "slug": "duibi-jiegouhua",
       "title": "第 8 章 · 三个排序三个答案：一张表能算出三件事，算不出两件事",
-      "hanzi": 3539,
+      "hanzi": 7368,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/08-duibi-jiegouhua/code/main.js",
@@ -9868,7 +9868,7 @@
       "n": 1,
       "slug": "xulun",
       "title": "第 1 章 · 急诊学的对象不是病，是那条还在下坠的曲线",
-      "hanzi": 3071,
+      "hanzi": 6736,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/01-xulun/code/main.js",
@@ -9917,7 +9917,7 @@
       "n": 2,
       "slug": "lilun-jichu",
       "title": "第 2 章 · 邪盛正衰不是一句断言，是一条能读出方向的轴",
-      "hanzi": 2934,
+      "hanzi": 6749,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/code/main.js",
@@ -9930,7 +9930,7 @@
           "gate": "node --test departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/02-lilun-jichu/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -9966,7 +9966,7 @@
       "n": 3,
       "slug": "zhengzhuang-jianbie",
       "title": "第 3 章 · 鉴别的功夫不在排病名，在给每个入口配一条出口",
-      "hanzi": 2897,
+      "hanzi": 6664,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/03-zhengzhuang-jianbie/code/main.js",
@@ -10015,7 +10015,7 @@
       "n": 4,
       "slug": "jijiu-jishu-fangyao",
       "title": "第 4 章 · 急救先有形，后有名：手上没有动作，辨证只是评语",
-      "hanzi": 2994,
+      "hanzi": 6639,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/04-jijiu-jishu-fangyao/code/main.js",
@@ -10064,7 +10064,7 @@
       "n": 5,
       "slug": "waigan-rebing",
       "title": "第 5 章 · 热不是敌人，热伤到的那个器官才是",
-      "hanzi": 2987,
+      "hanzi": 6717,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/05-waigan-rebing/code/main.js",
@@ -10113,7 +10113,7 @@
       "n": 6,
       "slug": "xinnao-jizheng",
       "title": "第 6 章 · 心脑急症里，时间窗比证型更硬",
-      "hanzi": 2904,
+      "hanzi": 6619,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/06-xinnao-jizheng/code/main.js",
@@ -10126,7 +10126,7 @@
           "gate": "node --test departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/06-xinnao-jizheng/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 2,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -10162,7 +10162,7 @@
       "n": 7,
       "slug": "feixi-jizheng",
       "title": "第 7 章 · 喘要分三级，咯血要数口数——肺急症的判断都落在「量」上",
-      "hanzi": 2934,
+      "hanzi": 6593,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/07-feixi-jizheng/code/main.js",
@@ -10211,7 +10211,7 @@
       "n": 8,
       "slug": "piwei-gandan-jizheng",
       "title": "第 8 章 · 吐泻看脱水，腹痛看能不能开刀，急黄看神志",
-      "hanzi": 2928,
+      "hanzi": 6659,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/08-piwei-gandan-jizheng/code/main.js",
@@ -10224,7 +10224,7 @@
           "gate": "node --test departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/08-piwei-gandan-jizheng/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -10260,7 +10260,7 @@
       "n": 9,
       "slug": "shenxi-zhongdu",
       "title": "第 9 章 · 闭与毒：一个算尿量，一个算时间",
-      "hanzi": 3013,
+      "hanzi": 6632,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/09-shenxi-zhongdu/code/main.js",
@@ -10309,7 +10309,7 @@
       "n": 10,
       "slug": "xuezheng-chuangshang",
       "title": "第 10 章 · 血往哪里流：看得见的血好算，看不见的血难算",
-      "hanzi": 2955,
+      "hanzi": 6603,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/10-xuezheng-chuangshang/code/main.js",
@@ -10358,7 +10358,7 @@
       "n": 11,
       "slug": "zhongzheng-jianhu",
       "title": "第 11 章 · 分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁",
-      "hanzi": 2994,
+      "hanzi": 6662,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/11-zhongzheng-jianhu/code/main.js",
@@ -10407,7 +10407,7 @@
       "n": 12,
       "slug": "shuzihua-yujing",
       "title": "第 12 章 · 预警的价值不在早报，在少报错——早半小时要用误报率换",
-      "hanzi": 3013,
+      "hanzi": 6656,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/12-shuzihua-yujing/code/main.js",
@@ -10420,7 +10420,7 @@
           "gate": "node --test departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/12-shuzihua-yujing/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -10456,7 +10456,7 @@
       "n": 1,
       "slug": "gaishu-yuanliu",
       "title": "第 1 章 · 骨病学的门槛不在辨证，而在先把「病」从「伤」里择出来",
-      "hanzi": 2991,
+      "hanzi": 6593,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/01-gaishu-yuanliu/code/main.js",
@@ -10470,7 +10470,7 @@
         },
         "testText": {
           "sharedTerms": 17,
-          "sharedNumbers": 0,
+          "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -10505,7 +10505,7 @@
       "n": 2,
       "slug": "fenlei-bingyin-bingji",
       "title": "第 2 章 · 「肾主骨」要落到三条可测的轴上，否则它只是一个结论",
-      "hanzi": 3064,
+      "hanzi": 6623,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/02-fenlei-bingyin-bingji/code/main.js",
@@ -10554,7 +10554,7 @@
       "n": 3,
       "slug": "linchuang-zhencha",
       "title": "第 3 章 · 影像不是辅助检查，它是分型与边界的判据",
-      "hanzi": 3001,
+      "hanzi": 6611,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/03-linchuang-zhencha/code/main.js",
@@ -10567,7 +10567,7 @@
           "gate": "node --test departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/03-linchuang-zhencha/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -10603,7 +10603,7 @@
       "n": 4,
       "slug": "zhiliao-fangfa",
       "title": "第 4 章 · 五条路各有各的禁区，选路之前先算边界",
-      "hanzi": 3061,
+      "hanzi": 6630,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/04-zhiliao-fangfa/code/main.js",
@@ -10652,7 +10652,7 @@
       "n": 5,
       "slug": "huaxing-guisuiyan-guanjieyan",
       "title": "第 5 章 · 化脓的病，要先问脓积在哪一层",
-      "hanzi": 3039,
+      "hanzi": 6620,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/05-huaxing-guisuiyan-guanjieyan/code/main.js",
@@ -10701,7 +10701,7 @@
       "n": 6,
       "slug": "gu-guanjie-jiehe",
       "title": "第 6 章 · 冷脓肿不热，截瘫不可逆，中间那段就是诊断的窗口",
-      "hanzi": 2955,
+      "hanzi": 6646,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/06-gu-guanjie-jiehe/code/main.js",
@@ -10750,7 +10750,7 @@
       "n": 7,
       "slug": "gu-zhongliu",
       "title": "第 7 章 · 良恶之分看边界与生长方式，不看肿块大小",
-      "hanzi": 2942,
+      "hanzi": 6843,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/07-gu-zhongliu/code/main.js",
@@ -10799,7 +10799,7 @@
       "n": 8,
       "slug": "gu-daixie",
       "title": "第 8 章 · 骨量是一本账，看余额也要看已经发生的支出",
-      "hanzi": 2981,
+      "hanzi": 6797,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/08-gu-daixie/code/main.js",
@@ -10848,7 +10848,7 @@
       "n": 9,
       "slug": "gu-quexue-xingsi",
       "title": "第 9 章 · 塌陷是一条单行道，围塌陷期是唯一的岔口",
-      "hanzi": 3040,
+      "hanzi": 6651,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/09-gu-quexue-xingsi/code/main.js",
@@ -10897,7 +10897,7 @@
       "n": 10,
       "slug": "tuixing-mianyixing",
       "title": "第 10 章 · 痹的时间感不止一种：越动越痛，越歇越僵",
-      "hanzi": 3021,
+      "hanzi": 6764,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/10-tuixing-mianyixing/code/main.js",
@@ -10946,7 +10946,7 @@
       "n": 11,
       "slug": "gu-jixing-ruangu",
       "title": "第 11 章 · 畸形的窗口只开一次：骨在长，机会不等人",
-      "hanzi": 3122,
+      "hanzi": 6778,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/11-gu-jixing-ruangu/code/main.js",
@@ -10995,7 +10995,7 @@
       "n": 12,
       "slug": "kangfu-shuzihua",
       "title": "第 12 章 · 「动静结合」要拆成负荷、时相、监测三个可执行变量",
-      "hanzi": 2952,
+      "hanzi": 6767,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/12-kangfu-shuzihua/code/main.js",
@@ -11044,7 +11044,7 @@
       "n": 1,
       "slug": "xulun",
       "title": "第 1 章 · 绪论：老年病学研究的不是「病」，是「生了病的人」",
-      "hanzi": 3022,
+      "hanzi": 6667,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/code/main.js",
@@ -11093,7 +11093,7 @@
       "n": 2,
       "slug": "fazhan-jianshi",
       "title": "第 2 章 · 发展简史：从「养老」到「老年病学」",
-      "hanzi": 3049,
+      "hanzi": 6680,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/02-fazhan-jianshi/code/main.js",
@@ -11142,7 +11142,7 @@
       "n": 3,
       "slug": "shengli-bingli-tedian",
       "title": "第 3 章 · 生理病理特点：衰老是「虚」，也是「瘀与痰」",
-      "hanzi": 3094,
+      "hanzi": 6630,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/03-shengli-bingli-tedian/code/main.js",
@@ -11191,7 +11191,7 @@
       "n": 4,
       "slug": "bingyin-bingji",
       "title": "第 4 章 · 病因病机：因虚致实，由实转虚",
-      "hanzi": 3028,
+      "hanzi": 6631,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/04-bingyin-bingji/code/main.js",
@@ -11240,7 +11240,7 @@
       "n": 5,
       "slug": "zhenfa-bianzheng",
       "title": "第 5 章 · 诊法与辨证特点：脉象会骗人，功能不会",
-      "hanzi": 3060,
+      "hanzi": 6621,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/05-zhenfa-bianzheng/code/main.js",
@@ -11289,7 +11289,7 @@
       "n": 6,
       "slug": "zhiliao-yuanze-tiaohu",
       "title": "第 6 章 · 治疗原则与调护：小剂量、顾脾胃、缓图",
-      "hanzi": 3065,
+      "hanzi": 6625,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/06-zhiliao-yuanze-tiaohu/code/main.js",
@@ -11338,7 +11338,7 @@
       "n": 7,
       "slug": "changjian-zhengzhuang",
       "title": "第 7 章 · 老年常见症状辨治：七个「说不清」的主诉",
-      "hanzi": 3022,
+      "hanzi": 6647,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/07-changjian-zhengzhuang/code/main.js",
@@ -11351,7 +11351,7 @@
           "gate": "node --test departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/07-changjian-zhengzhuang/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -11387,7 +11387,7 @@
       "n": 8,
       "slug": "xinnao-xueguan",
       "title": "第 8 章 · 老年心脑血管病证：本虚标实的主战场",
-      "hanzi": 2957,
+      "hanzi": 6734,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/08-xinnao-xueguan/code/main.js",
@@ -11436,7 +11436,7 @@
       "n": 9,
       "slug": "feixi-bingzheng",
       "title": "第 9 章 · 老年肺系病证：正虚受邪的五个出口",
-      "hanzi": 3001,
+      "hanzi": 6642,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/09-feixi-bingzheng/code/main.js",
@@ -11485,7 +11485,7 @@
       "n": 10,
       "slug": "piwei-gandan",
       "title": "第 10 章 · 老年脾胃肝胆病证：能吃，才谈得上治",
-      "hanzi": 2946,
+      "hanzi": 6636,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/10-piwei-gandan/code/main.js",
@@ -11534,7 +11534,7 @@
       "n": 11,
       "slug": "shenxi-guguanjie",
       "title": "第 11 章 · 老年肾系与骨关节病证：水、尿、骨、痹、腰",
-      "hanzi": 3031,
+      "hanzi": 6690,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/11-shenxi-guguanjie/code/main.js",
@@ -11583,7 +11583,7 @@
       "n": 12,
       "slug": "duobing-gongcun-zhihui-yanglao",
       "title": "第 12 章 · 多病共存与智慧养老：把「一人多病」变成可管理的结构",
-      "hanzi": 3041,
+      "hanzi": 6684,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/12-duobing-gongcun-zhihui-yanglao/code/main.js",
@@ -11632,7 +11632,7 @@
       "n": 1,
       "slug": "xulun",
       "title": "第 1 章 · 神志病没有化验单，判据只能从「看和问」里长出来",
-      "hanzi": 3157,
+      "hanzi": 6717,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/code/main.js",
@@ -11681,7 +11681,7 @@
       "n": 2,
       "slug": "lilun-jichu",
       "title": "第 2 章 · 心与脑争了两千年，争的其实是「谁主事」与「谁供血」",
-      "hanzi": 2973,
+      "hanzi": 6666,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/code/main.js",
@@ -11730,7 +11730,7 @@
       "n": 3,
       "slug": "bingyin-bingji",
       "title": "第 3 章 · 七情不是「想不开」，是气机停在了某个方向",
-      "hanzi": 3073,
+      "hanzi": 6739,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/03-bingyin-bingji/code/main.js",
@@ -11779,7 +11779,7 @@
       "n": 4,
       "slug": "zhenduan",
       "title": "第 4 章 · 精神检查是主证，量表只是刻度，不是尺子本身",
-      "hanzi": 3223,
+      "hanzi": 6763,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/04-zhenduan/code/main.js",
@@ -11793,7 +11793,7 @@
         },
         "testText": {
           "sharedTerms": 12,
-          "sharedNumbers": 2,
+          "sharedNumbers": 3,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -11828,7 +11828,7 @@
       "n": 5,
       "slug": "zhiliao-yuanze",
       "title": "第 5 章 · 治神志病的第一味药不是方子，是「先安全，后辨证」",
-      "hanzi": 3181,
+      "hanzi": 6840,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/05-zhiliao-yuanze/code/main.js",
@@ -11841,7 +11841,7 @@
           "gate": "node --test departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/05-zhiliao-yuanze/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 12,
+          "sharedTerms": 13,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -11877,7 +11877,7 @@
       "n": 6,
       "slug": "dianzheng-kuangzheng",
       "title": "第 6 章 · 癫与狂不是两种病，是同一个「痰」的两种温度",
-      "hanzi": 3080,
+      "hanzi": 6823,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/06-dianzheng-kuangzheng/code/main.js",
@@ -11926,7 +11926,7 @@
       "n": 7,
       "slug": "yubing",
       "title": "第 7 章 · 郁病的终点不在肝，在肾——疏肝只解开头一段",
-      "hanzi": 3249,
+      "hanzi": 6892,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/07-yubing/code/main.js",
@@ -11975,7 +11975,7 @@
       "n": 8,
       "slug": "bumian-jiaolv",
       "title": "第 8 章 · 睡不好先看早醒，早醒先看情绪底色",
-      "hanzi": 3255,
+      "hanzi": 6779,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/08-bumian-jiaolv/code/main.js",
@@ -12024,7 +12024,7 @@
       "n": 9,
       "slug": "xianzheng-fazuoxing",
       "title": "第 9 章 · 发作的那几分钟，决定后面所有的用药纪律",
-      "hanzi": 3195,
+      "hanzi": 6940,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/09-xianzheng-fazuoxing/code/main.js",
@@ -12073,7 +12073,7 @@
       "n": 10,
       "slug": "chidai-zhanwang",
       "title": "第 10 章 · 一个慢一个急：痴呆要缓图，谵妄要先查因",
-      "hanzi": 3643,
+      "hanzi": 6769,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/10-chidai-zhanwang/code/main.js",
@@ -12122,7 +12122,7 @@
       "n": 11,
       "slug": "qita-zhangai",
       "title": "第 11 章 · 酒、儿童、产妇：三类人各有不能照搬的方",
-      "hanzi": 3561,
+      "hanzi": 6789,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/11-qita-zhangai/code/main.js",
@@ -12171,7 +12171,7 @@
       "n": 12,
       "slug": "jiehe-kangfu-shuzihua",
       "title": "第 12 章 · 合作的边界写在纸面上，才算合作",
-      "hanzi": 3641,
+      "hanzi": 6879,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/12-jiehe-kangfu-shuzihua/code/main.js",
@@ -12185,7 +12185,7 @@
         },
         "testText": {
           "sharedTerms": 2,
-          "sharedNumbers": 2,
+          "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -13886,7 +13886,7 @@
       "n": 1,
       "slug": "quanshu-dufa",
       "title": "第 1 章 · 书名不是纲领：「衷中参西」是一次排序，不是一次合并",
-      "hanzi": 4333,
+      "hanzi": 7452,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/01-quanshu-dufa/code/main.js",
@@ -13899,7 +13899,7 @@
           "gate": "node --test departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/01-quanshu-dufa/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 8,
+          "sharedTerms": 9,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -13935,7 +13935,7 @@
       "n": 2,
       "slug": "daqi-xiaxian",
       "title": "第 2 章 · 大气下陷：先有临床，后有名字",
-      "hanzi": 4835,
+      "hanzi": 7273,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/02-daqi-xiaxian/code/main.js",
@@ -13984,7 +13984,7 @@
       "n": 3,
       "slug": "shigao",
       "title": "第 3 章 · 石膏：被误读的不是剂量，是三个动作",
-      "hanzi": 4192,
+      "hanzi": 6831,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/03-shigao/code/main.js",
@@ -13997,7 +13997,7 @@
           "gate": "node --test departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/03-shigao/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 14,
+          "sharedTerms": 15,
           "sharedNumbers": 2,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -14033,7 +14033,7 @@
       "n": 4,
       "slug": "zheshi",
       "title": "第 4 章 · 赭石的六条特长里，只有一条是「重」",
-      "hanzi": 3705,
+      "hanzi": 6838,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/04-zheshi/code/main.js",
@@ -14082,7 +14082,7 @@
       "n": 5,
       "slug": "shanyao-shanyurou",
       "title": "第 5 章 · 山药管「久」，山萸肉管「急」",
-      "hanzi": 3891,
+      "hanzi": 6858,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/05-shanyao-shanyurou/code/main.js",
@@ -14131,7 +14131,7 @@
       "n": 6,
       "slug": "yinxu-laore",
       "title": "第 6 章 · 资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路",
-      "hanzi": 4277,
+      "hanzi": 6815,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/06-yinxu-laore/code/main.js",
@@ -14144,7 +14144,7 @@
           "gate": "node --test departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/06-yinxu-laore/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 22,
+          "sharedTerms": 23,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -14180,7 +14180,7 @@
       "n": 7,
       "slug": "tube-xuezheng",
       "title": "第 7 章 · 吐衄不是三条路，是一个主轴加四个岔口",
-      "hanzi": 3893,
+      "hanzi": 6851,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/07-tube-xuezheng/code/main.js",
@@ -14193,7 +14193,7 @@
           "gate": "node --test departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/07-tube-xuezheng/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 21,
+          "sharedTerms": 22,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -14229,7 +14229,7 @@
       "n": 8,
       "slug": "naochongxue",
       "title": "第 8 章 · 脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处",
-      "hanzi": 4497,
+      "hanzi": 7358,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/08-naochongxue/code/main.js",
@@ -14242,7 +14242,7 @@
           "gate": "node --test departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/08-naochongxue/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 18,
+          "sharedTerms": 23,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -14278,7 +14278,7 @@
       "n": 9,
       "slug": "yian-dufa",
       "title": "第 9 章 · 医案的五段式：一张能被反驳的表",
-      "hanzi": 3885,
+      "hanzi": 6799,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/09-yian-dufa/code/main.js",
@@ -14327,7 +14327,7 @@
       "n": 10,
       "slug": "canxi-bianjie",
       "title": "第 10 章 · 参西的边界：能借病名与验证，不能借解释与因果",
-      "hanzi": 3933,
+      "hanzi": 6811,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/10-canxi-bianjie/code/main.js",

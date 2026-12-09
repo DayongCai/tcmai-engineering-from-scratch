@@ -19,15 +19,15 @@ test('章节号与目录一致', () => {
 });
 
 test('正文规模：汉字 / 节 / 段', () => {
-  assert.strictEqual(s.hanzi, 3181);
+  assert.strictEqual(s.hanzi, 6840);
   assert.strictEqual(s.sectionCount, 7);
-  assert.strictEqual(s.paragraphCount, 27);
+  assert.strictEqual(s.paragraphCount, 60);
   assert.ok(s.hanzi >= 2500, '正文只有 ' + s.hanzi + ' 汉字');
 });
 
 test('表格与表行：调神四向 4 行，安全筛查 6 行', () => {
-  assert.strictEqual(s.tableCount, 2);
-  assert.strictEqual(s.tableRows, 10);
+  assert.strictEqual(s.tableCount, 3);
+  assert.strictEqual(s.tableRows, 14);
   const dirs = findTable(s.tables, '方向');
   const screen = findTable(s.tables, '序');
   assert.strictEqual(dirs.rows, 4);

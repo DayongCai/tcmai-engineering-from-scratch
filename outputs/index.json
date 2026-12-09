@@ -463,28 +463,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -2429,28 +2429,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -3237,28 +3237,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -3445,14 +3445,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/03-bingyin-bingji/outputs/prompt-03-bingyin-bingji.md",
                   "title": "七情不是「想不开」，是气机停在了某个方向 · 提示词",
                   "description": null,
-                  "chars": 908
+                  "chars": 928
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/03-bingyin-bingji/outputs/skill-03-bingyin-bingji.md",
                   "title": "七情不是「想不开」，是气机停在了某个方向",
                   "description": "七情不是「想不开」，是气机停在了某个方向——按「病因有先后：情志为始，痰瘀为中，禀赋为底 → 观察项：把一句情绪话译成六格之一 → 成组判据：虚实先分，痰火与痰气再分 → 干预动作与停止条件」走一遍本章判据",
-                  "chars": 804
+                  "chars": 820
                 }
               ]
             },
@@ -3975,14 +3975,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/01-s01-bing-zheng-hou/outputs/prompt-s01-bing-zheng-hou.md",
                   "title": "病是全程、证是阶段、候是当下的一步，三级混称一次就丢一层 · 提示词",
                   "description": null,
-                  "chars": 782
+                  "chars": 807
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/01-s01-bing-zheng-hou/outputs/skill-s01-bing-zheng-hou.md",
                   "title": "病是全程、证是阶段、候是当下的一步，三级混称一次就丢一层",
                   "description": "病是全程、证是阶段、候是当下的一步，三级混称一次就丢一层——按「三级各自回答一个问题 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：一条病案的拆法 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 684
+                  "chars": 705
                 }
               ]
             },
@@ -3995,14 +3995,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/02-s02-zheng-de-neirong/outputs/prompt-s02-zheng-de-neirong.md",
                   "title": "证是「因×位」，候是「层×态」，四者缺一就只剩描述 · 提示词",
                   "description": null,
-                  "chars": 758
+                  "chars": 778
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/02-s02-zheng-de-neirong/outputs/skill-s02-zheng-de-neirong.md",
                   "title": "证是「因×位」，候是「层×态」，四者缺一就只剩描述",
                   "description": "证是「因×位」，候是「层×态」，四者缺一就只剩描述——按「四个要素与它们的采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：把一组症状切成证象 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 665
+                  "chars": 681
                 }
               ]
             },
@@ -4015,14 +4015,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/03-s03-mingming-yu-fenlei/outputs/prompt-s03-mingming-yu-fenlei.md",
                   "title": "命名只容一因一位，四十五类里却有三十八个名字本身就是兼夹 · 提示词",
                   "description": null,
-                  "chars": 768
+                  "chars": 788
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/03-s03-mingming-yu-fenlei/outputs/skill-s03-mingming-yu-fenlei.md",
                   "title": "命名只容一因一位，四十五类里却有三十八个名字本身就是兼夹",
                   "description": "命名只容一因一位，四十五类里却有三十八个名字本身就是兼夹——按「命名的四个要件与采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：给一条证起名 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 674
+                  "chars": 690
                 }
               ]
             },
@@ -4035,14 +4035,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/04-s04-neihan-waiyan/outputs/prompt-s04-neihan-waiyan.md",
                   "title": "外延不是无限的，它是传变的临界态，不是自由联想 · 提示词",
                   "description": null,
-                  "chars": 710
+                  "chars": 720
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/04-s04-neihan-waiyan/outputs/skill-s04-neihan-waiyan.md",
                   "title": "外延不是无限的，它是传变的临界态，不是自由联想",
                   "description": "外延不是无限的，它是传变的临界态，不是自由联想——按「内涵的三项与外延的采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：临界态怎么处理 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 616
+                  "chars": 622
                 }
               ]
             },
@@ -4055,14 +4055,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/05-s05-chuanbian/outputs/prompt-s05-chuanbian.md",
                   "title": "传变有方向而无日程，三条轴能算的是路径不是天数 · 提示词",
                   "description": null,
-                  "chars": 687
+                  "chars": 769
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/05-s05-chuanbian/outputs/skill-s05-chuanbian.md",
                   "title": "传变有方向而无日程，三条轴能算的是路径不是天数",
                   "description": "传变有方向而无日程，三条轴能算的是路径不是天数——按「三条轴与各自的采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：判「往哪走」 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 589
+                  "chars": 667
                 }
               ]
             },
@@ -4075,14 +4075,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/06-s06-qiuyin-shang/outputs/prompt-s06-qiuyin-shang.md",
                   "title": "求因是对病因的特性逐条比对，不是见寒写寒、见热写热 · 提示词",
                   "description": null,
-                  "chars": 723
+                  "chars": 769
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/06-s06-qiuyin-shang/outputs/skill-s06-qiuyin-shang.md",
                   "title": "求因是对病因的特性逐条比对，不是见寒写寒、见热写热",
                   "description": "求因是对病因的特性逐条比对，不是见寒写寒、见热写热——按「六因各自的特异性与采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：逐因对表 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 626
+                  "chars": 668
                 }
               ]
             },
@@ -4095,14 +4095,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/07-s07-qiuyin-xia/outputs/prompt-s07-qiuyin-xia.md",
                   "title": "内生九因没有季节可依，只能靠病机形态认 · 提示词",
                   "description": null,
-                  "chars": 806
+                  "chars": 823
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/07-s07-qiuyin-xia/outputs/skill-s07-qiuyin-xia.md",
                   "title": "内生九因没有季节可依，只能靠病机形态认",
                   "description": "内生九因没有季节可依，只能靠病机形态认——按「九因的形态与采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：从形态反推 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 713
+                  "chars": 726
                 }
               ]
             },
@@ -4115,14 +4115,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/08-s08-sheny-in-dingwei/outputs/prompt-s08-sheny-in-dingwei.md",
                   "title": "定位是把病因放回它真能作用的位，不是把因名换成脏名 · 提示词",
                   "description": null,
-                  "chars": 694
+                  "chars": 723
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/08-s08-sheny-in-dingwei/outputs/skill-s08-sheny-in-dingwei.md",
                   "title": "定位是把病因放回它真能作用的位，不是把因名换成脏名",
                   "description": "定位是把病因放回它真能作用的位，不是把因名换成脏名——按「定位的两条依据与采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：从外应定位 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 601
+                  "chars": 626
                 }
               ]
             },
@@ -4135,14 +4135,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/09-s09-jianbie-quishe/outputs/prompt-s09-jianbie-quishe.md",
                   "title": "鉴别不是找不同症状，是判哪一条证据当下主导 · 提示词",
                   "description": null,
-                  "chars": 864
+                  "chars": 804
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/09-s09-jianbie-quishe/outputs/skill-s09-jianbie-quishe.md",
                   "title": "鉴别不是找不同症状，是判哪一条证据当下主导",
                   "description": "鉴别不是找不同症状，是判哪一条证据当下主导——按「三类鉴别与各自的采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：四步取舍 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 773
+                  "chars": 709
                 }
               ]
             },
@@ -4155,14 +4155,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/10-s10-lunzhi/outputs/prompt-s10-lunzhi.md",
                   "title": "证名只是标帜，治法定的是隐性的那一半 · 提示词",
                   "description": null,
-                  "chars": 698
+                  "chars": 721
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/10-s10-lunzhi/outputs/skill-s10-lunzhi.md",
                   "title": "证名只是标帜，治法定的是隐性的那一半",
                   "description": "证名只是标帜，治法定的是隐性的那一半——按「标帜与隐性：四个来源 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：五步立法 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 601
+                  "chars": 620
                 }
               ]
             },
@@ -4175,14 +4175,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/11-s11-cidian-caozuo/outputs/prompt-s11-cidian-caozuo.md",
                   "title": "编码不是给书加编号，是给每一条候装一个唯一把手 · 提示词",
                   "description": null,
-                  "chars": 838
+                  "chars": 880
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/11-s11-cidian-caozuo/outputs/skill-s11-cidian-caozuo.md",
                   "title": "编码不是给书加编号，是给每一条候装一个唯一把手",
                   "description": "编码不是给书加编号，是给每一条候装一个唯一把手——按「三码一树：编码的四段 → 检索的六种式子与入库判据【教学设定】 → 统计口径三条 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 743
+                  "chars": 781
                 }
               ]
             },
@@ -4195,14 +4195,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/12-s12-zonghe-shicao/outputs/prompt-s12-zonghe-shicao.md",
                   "title": "一条病案走完六步，才算把辞典用了一次 · 提示词",
                   "description": null,
-                  "chars": 734
+                  "chars": 801
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/12-s12-zonghe-shicao/outputs/skill-s12-zonghe-shicao.md",
                   "title": "一条病案走完六步，才算把辞典用了一次",
                   "description": "一条病案走完六步，才算把辞典用了一次——按「六步与每步的采集项 → 六步的完成判据与「不成立」【教学设定】 → 动作：一例到底 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 644
+                  "chars": 707
                 }
               ]
             },
@@ -4215,14 +4215,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/13-m01-feng-men/outputs/prompt-m01-feng-men.md",
                   "title": "风证门：判据词是「动」，定处之痛不算风 · 提示词",
                   "description": null,
-                  "chars": 672
+                  "chars": 699
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/13-m01-feng-men/outputs/skill-m01-feng-men.md",
                   "title": "风证门：判据词是「动」，定处之痛不算风",
                   "description": "风证门：判据词是「动」，定处之痛不算风——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：认判据、对类、查候 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 576
+                  "chars": 599
                 }
               ]
             },
@@ -4235,14 +4235,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/14-m02-han-men/outputs/prompt-m02-han-men.md",
                   "title": "寒证门：判据是收引与澄彻，厥得越深越要查真假 · 提示词",
                   "description": null,
-                  "chars": 738
+                  "chars": 800
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/14-m02-han-men/outputs/skill-m02-han-men.md",
                   "title": "寒证门：判据是收引与澄彻，厥得越深越要查真假",
                   "description": "寒证门：判据是收引与澄彻，厥得越深越要查真假——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先验真假，再分类，后查候 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 638
+                  "chars": 696
                 }
               ]
             },
@@ -4255,14 +4255,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/15-m03-shu-men/outputs/prompt-m03-shu-men.md",
                   "title": "暑证门：门最小，季节性最强，湿与热的分量最难分 · 提示词",
                   "description": null,
-                  "chars": 696
+                  "chars": 719
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/15-m03-shu-men/outputs/skill-m03-shu-men.md",
                   "title": "暑证门：门最小，季节性最强，湿与热的分量最难分",
                   "description": "暑证门：门最小，季节性最强，湿与热的分量最难分——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定时令与面垢，再分湿重热重 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 595
+                  "chars": 614
                 }
               ]
             },
@@ -4275,14 +4275,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/16-m04-shi-men/outputs/prompt-m04-shi-men.md",
                   "title": "湿证门：判据是重着与腻，湿热一类占门内六成 · 提示词",
                   "description": null,
-                  "chars": 673
+                  "chars": 700
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/16-m04-shi-men/outputs/skill-m04-shi-men.md",
                   "title": "湿证门：判据是重着与腻，湿热一类占门内六成",
                   "description": "湿证门：判据是重着与腻，湿热一类占门内六成——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定湿，再定挟，后定层 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 574
+                  "chars": 597
                 }
               ]
             },
@@ -4295,14 +4295,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/17-m05-zao-men/outputs/prompt-m05-zao-men.md",
                   "title": "燥证门：判据是干涩，苔干与脉涩比口干可靠 · 提示词",
                   "description": null,
-                  "chars": 699
+                  "chars": 781
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/17-m05-zao-men/outputs/skill-m05-zao-men.md",
                   "title": "燥证门：判据是干涩，苔干与脉涩比口干可靠",
                   "description": "燥证门：判据是干涩，苔干与脉涩比口干可靠——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先验脉苔，再分表里，后分虚实 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 601
+                  "chars": 679
                 }
               ]
             },
@@ -4315,14 +4315,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/18-m06-huo-men/outputs/prompt-m06-huo-men.md",
                   "title": "火证门：门最大，判据是急迫，不是热 · 提示词",
                   "description": null,
-                  "chars": 752
+                  "chars": 788
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/18-m06-huo-men/outputs/skill-m06-huo-men.md",
                   "title": "火证门：门最大，判据是急迫，不是热",
                   "description": "火证门：门最大，判据是急迫，不是热——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定虚实，再定来路，后定层 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 657
+                  "chars": 689
                 }
               ]
             },
@@ -4335,14 +4335,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/19-m07-qi-men/outputs/prompt-m07-qi-men.md",
                   "title": "气证门：判据是走窜与得泄则松，胀而拒按不属气 · 提示词",
                   "description": null,
-                  "chars": 730
+                  "chars": 774
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/19-m07-qi-men/outputs/skill-m07-qi-men.md",
                   "title": "气证门：判据是走窜与得泄则松，胀而拒按不属气",
                   "description": "气证门：判据是走窜与得泄则松，胀而拒按不属气——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先验走窜，再定去向，后定层 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 629
+                  "chars": 669
                 }
               ]
             },
@@ -4355,14 +4355,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/20-m08-yu-men/outputs/prompt-m08-yu-men.md",
                   "title": "瘀证门：判据是定处、色紫、脉涩，三者缺一即疑 · 提示词",
                   "description": null,
-                  "chars": 697
+                  "chars": 755
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/20-m08-yu-men/outputs/skill-m08-yu-men.md",
                   "title": "瘀证门：判据是定处、色紫、脉涩，三者缺一即疑",
                   "description": "瘀证门：判据是定处、色紫、脉涩，三者缺一即疑——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定瘀，再定来路，后定层 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 596
+                  "chars": 650
                 }
               ]
             },
@@ -4375,14 +4375,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/21-m09-tan-men/outputs/prompt-m09-tan-men.md",
                   "title": "痰证门：判据是有形可征，怪病多痰不等于一切怪病都是痰 · 提示词",
                   "description": null,
-                  "chars": 695
+                  "chars": 735
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/21-m09-tan-men/outputs/skill-m09-tan-men.md",
                   "title": "痰证门：判据是有形可征，怪病多痰不等于一切怪病都是痰",
                   "description": "痰证门：判据是有形可征，怪病多痰不等于一切怪病都是痰——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先找有形，再找间接，后定虚实 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 591
+                  "chars": 627
                 }
               ]
             },
@@ -4395,14 +4395,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/22-m10-yin-men/outputs/prompt-m10-yin-men.md",
                   "title": "饮证门：判据是清稀与振水声，水饮一家而聚散不同 · 提示词",
                   "description": null,
-                  "chars": 666
+                  "chars": 709
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/22-m10-yin-men/outputs/skill-m10-yin-men.md",
                   "title": "饮证门：判据是清稀与振水声，水饮一家而聚散不同",
                   "description": "饮证门：判据是清稀与振水声，水饮一家而聚散不同——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定饮，再定寒热，后定位 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 565
+                  "chars": 604
                 }
               ]
             },
@@ -4415,14 +4415,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/23-m11-shiji-men/outputs/prompt-m11-shiji-men.md",
                   "title": "食证门：证最少的一门，判据是恶食与酸腐 · 提示词",
                   "description": null,
-                  "chars": 736
+                  "chars": 792
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/23-m11-shiji-men/outputs/skill-m11-shiji-men.md",
                   "title": "食证门：证最少的一门，判据是恶食与酸腐",
                   "description": "食证门：证最少的一门，判据是恶食与酸腐——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定食，再定寒热，后定虫 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 641
+                  "chars": 693
                 }
               ]
             },
@@ -4435,14 +4435,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/24-m12-xu-men/outputs/prompt-m12-xu-men.md",
                   "title": "虚证门：证最多的一门，虚必兼滞或兼脱 · 提示词",
                   "description": null,
-                  "chars": 718
+                  "chars": 793
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/24-m12-xu-men/outputs/skill-m12-xu-men.md",
                   "title": "虚证门：证最多的一门，虚必兼滞或兼脱",
                   "description": "虚证门：证最多的一门，虚必兼滞或兼脱——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定虚实，再分层，后定位 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 621
+                  "chars": 692
                 }
               ]
             },
@@ -4455,14 +4455,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/25-s13-zhengxiang-xue/outputs/prompt-s13-zhengxiang-xue.md",
                   "title": "证象学：单位病机、合法格与可解释率 · 提示词",
                   "description": null,
-                  "chars": 819
+                  "chars": 839
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/25-s13-zhengxiang-xue/outputs/skill-s13-zhengxiang-xue.md",
                   "title": "证象学：单位病机、合法格与可解释率",
                   "description": "证象学：单位病机、合法格与可解释率——按「证象的三条判据与两条反判据 → 合法格 72 与态表 108：组合的边界在哪 → 可解释率 21.1%：算法、四项分流与不可动的口径 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 731
+                  "chars": 747
                 }
               ]
             },
@@ -4475,14 +4475,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/26-s14-weihou-shunni/outputs/prompt-s14-weihou-shunni.md",
                   "title": "危候与顺逆：词面判据能做与不能做的事 · 提示词",
                   "description": null,
-                  "chars": 787
+                  "chars": 807
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/26-s14-weihou-shunni/outputs/skill-s14-weihou-shunni.md",
                   "title": "危候与顺逆：词面判据能做与不能做的事",
                   "description": "危候与顺逆：词面判据能做与不能做的事——按「两条判据，两个方向 → 口径：261 怎么分成 80 与 181 → 复核：80 条逐条回原页 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 697
+                  "chars": 713
                 }
               ]
             },
@@ -4495,14 +4495,14 @@
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/27-s15-zheng-fa-fang/outputs/prompt-s15-zheng-fa-fang.md",
                   "title": "证—法—方对接：从候到治则到方症的索引 · 提示词",
                   "description": null,
-                  "chars": 773
+                  "chars": 807
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/27-s15-zheng-fa-fang/outputs/skill-s15-zheng-fa-fang.md",
                   "title": "证—法—方对接：从候到治则到方症的索引",
-                  "description": "证—法—方对接：从候到治则到方症的索引——按「三层怎么接：候是键，法是首句，方是落点 → 口径与实测：1563 / 1860 是怎么算的 → 一候多方是常态：790 / 1860 附数方 → 记录字段与失效模式」走一遍本章判据",
-                  "chars": 682
+                  "description": "证—法—方对接：从候到治则到方症的索引——按「三层怎么接：候是键，法是首句，方是落点 → 口径与实测：1563 / 1860 是怎么算的 → 一候多方是常态：790 / 1860 附数方 → 十二门的方症覆盖：缺名、多方、法句长度三张分布」走一遍本章判据",
+                  "chars": 712
                 }
               ]
             }
@@ -4523,14 +4523,14 @@
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/01-xuepai-xingcheng/outputs/prompt-01-xuepai-xingcheng.md",
                   "title": "学派不是标签，是同一个病人身上的四种不同提问 · 提示词",
                   "description": null,
-                  "chars": 1086
+                  "chars": 1106
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/01-xuepai-xingcheng/outputs/skill-01-xuepai-xingcheng.md",
                   "title": "学派不是标签，是同一个病人身上的四种不同提问",
                   "description": "学派不是标签，是同一个病人身上的四种不同提问——按「三个条件里，缺了最要紧的第四个 → 两个独立的量：词面命中与证候占位 → 1,476 与 7 的差，是词的年龄，不是学派的分量 → 判据：四条认出「学派被当标签用」」走一遍本章判据",
-                  "chars": 982
+                  "chars": 998
                 }
               ]
             },
@@ -4543,14 +4543,14 @@
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/02-liuwansu-huore/outputs/prompt-02-liuwansu-huore.md",
                   "title": "把「火」抬成终点，等于用一个高频字换掉一整套低频解释 · 提示词",
                   "description": null,
-                  "chars": 1208
+                  "chars": 1228
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/02-liuwansu-huore/outputs/skill-02-liuwansu-huore.md",
                   "title": "把「火」抬成终点，等于用一个高频字换掉一整套低频解释",
                   "description": "把「火」抬成终点，等于用一个高频字换掉一整套低频解释——按「他要解决的不是「火太多」，是「解释不通」 → 十九条里 9 条属火热：一次改写是怎么做成的 → 两个数不矛盾，因为量的不是一层 → 三个前提、四条失效、四种判据」走一遍本章判据",
-                  "chars": 1098
+                  "chars": 1114
                 }
               ]
             },
@@ -4563,14 +4563,14 @@
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/03-zhangcongzheng-gongxie/outputs/prompt-03-zhangcongzheng-gongxie.md",
                   "title": "「三法该尽治病」的可检版本：出口 120 条，禁令 80 条 · 提示词",
                   "description": null,
-                  "chars": 1165
+                  "chars": 1185
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/03-zhangcongzheng-gongxie/outputs/skill-03-zhangcongzheng-gongxie.md",
                   "title": "「三法该尽治病」的可检版本：出口 120 条，禁令 80 条",
                   "description": "「三法该尽治病」的可检版本：出口 120 条，禁令 80 条——按「他要解决的问题：一个不需要证据的诊断 → 三个出口，做成了一张操作表 → 复算：禁令比许可更密 → 三条路各自的墙，与四种现场判据」走一遍本章判据",
-                  "chars": 1063
+                  "chars": 1079
                 }
               ]
             },
@@ -4583,14 +4583,14 @@
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/04-ligao-piwei/outputs/prompt-04-ligao-piwei.md",
                   "title": "内伤发热：给一个已有 60 条记载的老问题造一套 0 命中的新词 · 提示词",
                   "description": null,
-                  "chars": 1161
+                  "chars": 1181
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/04-ligao-piwei/outputs/skill-04-ligao-piwei.md",
                   "title": "内伤发热：给一个已有 60 条记载的老问题造一套 0 命中的新词",
                   "description": "内伤发热：给一个已有 60 条记载的老问题造一套 0 命中的新词——按「问题：发热被一种解释垄断 → 换词不换题：60 条的存量与 6 条的新词 → 阴火成立的三个条件，与四种失效 → 可教性：这套框架为什么能传下来」走一遍本章判据",
-                  "chars": 1046
+                  "chars": 1062
                 }
               ]
             },
@@ -4603,14 +4603,14 @@
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/05-zhuzhenheng-ziyin/outputs/prompt-05-zhuzhenheng-ziyin.md",
                   "title": "相火论把「火」从病邪改写成身体的常驻设施 · 提示词",
                   "description": null,
-                  "chars": 1231
+                  "chars": 1251
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/05-zhuzhenheng-ziyin/outputs/skill-05-zhuzhenheng-ziyin.md",
                   "title": "相火论把「火」从病邪改写成身体的常驻设施",
                   "description": "相火论把「火」从病邪改写成身体的常驻设施——按「他与刘完素的分歧，不在「有没有热」 → 相火的两种状态：位与妄动 → 复算：0 命中如何换来 26.5% 的覆盖 → 四种「火」的分诊，与四种误用判据」走一遍本章判据",
-                  "chars": 1130
+                  "chars": 1146
                 }
               ]
             },
@@ -4623,14 +4623,14 @@
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/06-zhangjingyue-wenbu/outputs/prompt-06-zhangjingyue-wenbu.md",
                   "title": "七个词换三十四证：0.25% 的文本命中如何占住四分之一的证候 · 提示词",
                   "description": null,
-                  "chars": 1170
+                  "chars": 1190
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/06-zhangjingyue-wenbu/outputs/skill-06-zhangjingyue-wenbu.md",
                   "title": "七个词换三十四证：0.25% 的文本命中如何占住四分之一的证候",
                   "description": "七个词换三十四证：0.25% 的文本命中如何占住四分之一的证候——按「他动的不是归因，是前提 → 把「虚」从一维拆成二维 → 「阳非有余」是一个可以被反驳的命题 → 四种温补误用，与四条判据」走一遍本章判据",
-                  "chars": 1060
+                  "chars": 1076
                 }
               ]
             },
@@ -4643,14 +4643,14 @@
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/07-yetianshi-wenbing/outputs/prompt-07-yetianshi-wenbing.md",
                   "title": "温病不是一派：三套坐标互不翻译，硬译必错 · 提示词",
                   "description": null,
-                  "chars": 1142
+                  "chars": 1162
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/07-yetianshi-wenbing/outputs/skill-07-yetianshi-wenbing.md",
                   "title": "温病不是一派：三套坐标互不翻译，硬译必错",
                   "description": "温病不是一派：三套坐标互不翻译，硬译必错——按「三场战争，不是一个学派的三次修订 → 坐标是问题清单，不是解剖层 → 复算：三本书的坐标词表 → 跨坐标直译的四种错，与四条判据」走一遍本章判据",
-                  "chars": 1041
+                  "chars": 1057
                 }
               ]
             },
@@ -4663,14 +4663,14 @@
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/08-duibi-jiegouhua/outputs/prompt-08-duibi-jiegouhua.md",
                   "title": "三个排序三个答案：一张表能算出三件事，算不出两件事 · 提示词",
                   "description": null,
-                  "chars": 1182
+                  "chars": 1202
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/08-duibi-jiegouhua/outputs/skill-08-duibi-jiegouhua.md",
                   "title": "三个排序三个答案：一张表能算出三件事，算不出两件事",
                   "description": "三个排序三个答案：一张表能算出三件事，算不出两件事——按「一张 8×6 的矩阵，三个排序，三个 ρ → 覆盖越宽，留下的方越少 → 八派的分歧，其实只有三个问题 → 能算的三件，算不出的两件，与一张检查单」走一遍本章判据",
-                  "chars": 1074
+                  "chars": 1090
                 }
               ]
             }
@@ -4915,28 +4915,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -5103,14 +5103,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词",
                   "description": null,
-                  "chars": 911
+                  "chars": 931
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」",
                   "description": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据",
-                  "chars": 799
+                  "chars": 815
                 },
                 {
                   "kind": "prompt",
@@ -5387,14 +5387,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/01-gaishu-yuanliu/outputs/prompt-01-gaishu-yuanliu.md",
                   "title": "骨病学的门槛不在辨证，而在先把「病」从「伤」里择出来 · 提示词",
                   "description": null,
-                  "chars": 823
+                  "chars": 799
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/01-gaishu-yuanliu/outputs/skill-01-gaishu-yuanliu.md",
                   "title": "骨病学的门槛不在辨证，而在先把「病」从「伤」里择出来",
                   "description": "骨病学的门槛不在辨证，而在先把「病」从「伤」里择出来——按「边界不在分类表上，在因果链上 → 采集项：四栏，缺一栏就不算问完 → 成组判据与三条红线 → 外治与固定：先划禁区，再谈手法」走一遍本章判据",
-                  "chars": 714
+                  "chars": 686
                 },
                 {
                   "kind": "prompt",
@@ -5421,14 +5421,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/02-fenlei-bingyin-bingji/outputs/prompt-02-fenlei-bingyin-bingji.md",
                   "title": "「肾主骨」要落到三条可测的轴上，否则它只是一个结论 · 提示词",
                   "description": null,
-                  "chars": 902
+                  "chars": 922
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/02-fenlei-bingyin-bingji/outputs/skill-02-fenlei-bingyin-bingji.md",
                   "title": "「肾主骨」要落到三条可测的轴上，否则它只是一个结论",
                   "description": "「肾主骨」要落到三条可测的轴上，否则它只是一个结论——按「分类轴不是背名称，它决定下一步查什么 → 把「肾主骨」拆成三条可测的轴 → 病因采集与成组判据 → 外治与固定的强度边界」走一遍本章判据",
-                  "chars": 801
+                  "chars": 817
                 }
               ]
             },
@@ -5441,14 +5441,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/03-linchuang-zhencha/outputs/prompt-03-linchuang-zhencha.md",
                   "title": "影像不是辅助检查，它是分型与边界的判据 · 提示词",
                   "description": null,
-                  "chars": 936
+                  "chars": 937
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/03-linchuang-zhencha/outputs/skill-03-linchuang-zhencha.md",
                   "title": "影像不是辅助检查，它是分型与边界的判据",
                   "description": "影像不是辅助检查，它是分型与边界的判据——按「四种影像各回答一个不同的问题 → 采集项：六组清单 → 成组判据与三条红线 → 外治与固定：读片之前不动手」走一遍本章判据",
-                  "chars": 837
+                  "chars": 834
                 }
               ]
             },
@@ -5461,14 +5461,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/04-zhiliao-fangfa/outputs/prompt-04-zhiliao-fangfa.md",
                   "title": "五条路各有各的禁区，选路之前先算边界 · 提示词",
                   "description": null,
-                  "chars": 895
+                  "chars": 915
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/04-zhiliao-fangfa/outputs/skill-04-zhiliao-fangfa.md",
                   "title": "五条路各有各的禁区，选路之前先算边界",
                   "description": "五条路各有各的禁区，选路之前先算边界——按「五条路的分工，与它们各自怎么失效 → 选路之前：三栏必须填满 → 外治与固定：动作边界与停做指征 → 红线：什么时候必须交给手术」走一遍本章判据",
-                  "chars": 794
+                  "chars": 810
                 }
               ]
             },
@@ -5481,14 +5481,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/05-huaxing-guisuiyan-guanjieyan/outputs/prompt-05-huaxing-guisuiyan-guanjieyan.md",
                   "title": "化脓的病，要先问脓积在哪一层 · 提示词",
                   "description": null,
-                  "chars": 875
+                  "chars": 895
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/05-huaxing-guisuiyan-guanjieyan/outputs/skill-05-huaxing-guisuiyan-guanjieyan.md",
                   "title": "化脓的病，要先问脓积在哪一层",
                   "description": "化脓的病，要先问脓积在哪一层——按「三个层次，三种结局 → 采集项：体温、四征、压痛最重处、穿刺、影像的时间差 → 成组判据与「必须手术」的红线 → 外治与固定：化脓期禁热，制动不等于长期石膏」走一遍本章判据",
-                  "chars": 792
+                  "chars": 808
                 }
               ]
             },
@@ -5501,14 +5501,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/06-gu-guanjie-jiehe/outputs/prompt-06-gu-guanjie-jiehe.md",
                   "title": "冷脓肿不热，截瘫不可逆，中间那段就是诊断的窗口 · 提示词",
                   "description": null,
-                  "chars": 940
+                  "chars": 814
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/06-gu-guanjie-jiehe/outputs/skill-06-gu-guanjie-jiehe.md",
                   "title": "冷脓肿不热，截瘫不可逆，中间那段就是诊断的窗口",
                   "description": "冷脓肿不热，截瘫不可逆，中间那段就是诊断的窗口——按「冷脓肿为什么「冷」，截瘫为什么不可逆 → 采集项：全身五项、神经五项、影像三处 → 成组判据与三条红线 → 外治与固定：禁温热、禁重手法，制动的起与止」走一遍本章判据",
-                  "chars": 836
+                  "chars": 706
                 }
               ]
             },
@@ -5521,14 +5521,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/07-gu-zhongliu/outputs/prompt-07-gu-zhongliu.md",
                   "title": "良恶之分看边界与生长方式，不看肿块大小 · 提示词",
                   "description": null,
-                  "chars": 937
+                  "chars": 957
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/07-gu-zhongliu/outputs/skill-07-gu-zhongliu.md",
                   "title": "良恶之分看边界与生长方式，不看肿块大小",
                   "description": "良恶之分看边界与生长方式，不看肿块大小——按「四个判据比「大小」有用 → 采集项：六组，重点是三径与旧片 → 成组判据与四条红线 → 外治与固定：肿块上的三条禁令」走一遍本章判据",
-                  "chars": 832
+                  "chars": 848
                 }
               ]
             },
@@ -5541,14 +5541,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/08-gu-daixie/outputs/prompt-08-gu-daixie.md",
                   "title": "骨量是一本账，看余额也要看已经发生的支出 · 提示词",
                   "description": null,
-                  "chars": 822
+                  "chars": 842
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/08-gu-daixie/outputs/skill-08-gu-daixie.md",
                   "title": "骨量是一本账，看余额也要看已经发生的支出",
                   "description": "骨量是一本账，看余额也要看已经发生的支出——按「账本的四个栏目 → 采集项：身高、跌倒史、骨密度、继发因素 → 成组判据与四条红线 → 外治与固定：重手法是禁区，支具宜短不宜长」走一遍本章判据",
-                  "chars": 714
+                  "chars": 730
                 }
               ]
             },
@@ -5561,14 +5561,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/09-gu-quexue-xingsi/outputs/prompt-09-gu-quexue-xingsi.md",
                   "title": "塌陷是一条单行道，围塌陷期是唯一的岔口 · 提示词",
                   "description": null,
-                  "chars": 863
+                  "chars": 883
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/09-gu-quexue-xingsi/outputs/skill-09-gu-quexue-xingsi.md",
                   "title": "塌陷是一条单行道，围塌陷期是唯一的岔口",
                   "description": "塌陷是一条单行道，围塌陷期是唯一的岔口——按「从缺血到塌陷：一条可以标出刻度的线 → 采集项：三问病史、四个体征、一套影像 → 成组判据与四条红线 → 外治与固定：免负重是主线，深部重手法是禁区」走一遍本章判据",
-                  "chars": 763
+                  "chars": 779
                 }
               ]
             },
@@ -5581,14 +5581,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/10-tuixing-mianyixing/outputs/prompt-10-tuixing-mianyixing.md",
                   "title": "痹的时间感不止一种：越动越痛，越歇越僵 · 提示词",
                   "description": null,
-                  "chars": 808
+                  "chars": 828
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/10-tuixing-mianyixing/outputs/skill-10-tuixing-mianyixing.md",
                   "title": "痹的时间感不止一种：越动越痛，越歇越僵",
                   "description": "痹的时间感不止一种：越动越痛，越歇越僵——按「四条时间曲线 → 采集项：晨僵、关节计数、力线、抗体与尿酸 → 成组判据与四条红线 → 外治与固定：活动期禁热，类风湿禁重手法」走一遍本章判据",
-                  "chars": 709
+                  "chars": 725
                 }
               ]
             },
@@ -5601,14 +5601,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/11-gu-jixing-ruangu/outputs/prompt-11-gu-jixing-ruangu.md",
                   "title": "畸形的窗口只开一次：骨在长，机会不等人 · 提示词",
                   "description": null,
-                  "chars": 840
+                  "chars": 860
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/11-gu-jixing-ruangu/outputs/skill-11-gu-jixing-ruangu.md",
                   "title": "畸形的窗口只开一次：骨在长，机会不等人",
                   "description": "畸形的窗口只开一次：骨在长，机会不等人——按「为什么这几类病的时间表不一样 → 采集项：月龄、皮纹、特殊试验、角度 → 成组判据与四条红线 → 外治与固定：支具的适配与按摩的力度」走一遍本章判据",
-                  "chars": 739
+                  "chars": 755
                 }
               ]
             },
@@ -5621,14 +5621,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/12-kangfu-shuzihua/outputs/prompt-12-kangfu-shuzihua.md",
                   "title": "「动静结合」要拆成负荷、时相、监测三个可执行变量 · 提示词",
                   "description": null,
-                  "chars": 916
+                  "chars": 936
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/12-kangfu-shuzihua/outputs/skill-12-kangfu-shuzihua.md",
                   "title": "「动静结合」要拆成负荷、时相、监测三个可执行变量",
                   "description": "「动静结合」要拆成负荷、时相、监测三个可执行变量——按「三个变量，一个也不能省 → 采集项：活动度、肌力、疼痛、步态与依从性 → 阶段判据与「必须停止训练」的红线 → 支具与数字化工具：适配边界与三条纪律」走一遍本章判据",
-                  "chars": 809
+                  "chars": 825
                 }
               ]
             }
@@ -5705,28 +5705,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -5879,14 +5879,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/02-fazhan-jianshi/outputs/prompt-02-fazhan-jianshi.md",
                   "title": "发展简史：从「养老」到「老年病学」 · 提示词",
                   "description": null,
-                  "chars": 817
+                  "chars": 837
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/02-fazhan-jianshi/outputs/skill-02-fazhan-jianshi.md",
                   "title": "发展简史：从「养老」到「老年病学」",
                   "description": "发展简史：从「养老」到「老年病学」——按「五次重心迁移：每一代挪动了什么 → 史料评估的四项 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 716
+                  "chars": 732
                 }
               ]
             },
@@ -5899,14 +5899,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/03-shengli-bingli-tedian/outputs/prompt-03-shengli-bingli-tedian.md",
                   "title": "生理病理特点：衰老是「虚」，也是「瘀与痰」 · 提示词",
                   "description": null,
-                  "chars": 904
+                  "chars": 901
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/03-shengli-bingli-tedian/outputs/skill-03-shengli-bingli-tedian.md",
                   "title": "生理病理特点：衰老是「虚」，也是「瘀与痰」",
                   "description": "生理病理特点：衰老是「虚」，也是「瘀与痰」——按「把「衰」与「病」分开的四个观察量 → 五脏次第与「虚→气滞→痰→瘀」的生成链 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 806
+                  "chars": 799
                 }
               ]
             },
@@ -5919,14 +5919,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/04-bingyin-bingji/outputs/prompt-04-bingyin-bingji.md",
                   "title": "病因病机：因虚致实，由实转虚 · 提示词",
                   "description": null,
-                  "chars": 804
+                  "chars": 829
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/04-bingyin-bingji/outputs/skill-04-bingyin-bingji.md",
                   "title": "病因病机：因虚致实，由实转虚",
                   "description": "病因病机：因虚致实，由实转虚——按「四个入口，四类可评估的线索 → 转化的三种形态与四种组合 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 706
+                  "chars": 727
                 }
               ]
             },
@@ -5939,14 +5939,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/05-zhenfa-bianzheng/outputs/prompt-05-zhenfa-bianzheng.md",
                   "title": "诊法与辨证特点：脉象会骗人，功能不会 · 提示词",
                   "description": null,
-                  "chars": 831
+                  "chars": 851
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/05-zhenfa-bianzheng/outputs/skill-05-zhenfa-bianzheng.md",
                   "title": "诊法与辨证特点：脉象会骗人，功能不会",
                   "description": "诊法与辨证特点：脉象会骗人，功能不会——按「四诊在老人身上的四个失真点 → 辨证三步：定主次、定定位、定缓急 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 731
+                  "chars": 747
                 }
               ]
             },
@@ -5959,14 +5959,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/06-zhiliao-yuanze-tiaohu/outputs/prompt-06-zhiliao-yuanze-tiaohu.md",
                   "title": "治疗原则与调护：小剂量、顾脾胃、缓图 · 提示词",
                   "description": null,
-                  "chars": 860
+                  "chars": 880
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/06-zhiliao-yuanze-tiaohu/outputs/skill-06-zhiliao-yuanze-tiaohu.md",
                   "title": "治疗原则与调护：小剂量、顾脾胃、缓图",
                   "description": "治疗原则与调护：小剂量、顾脾胃、缓图——按「原则要换算成四个可评估的量 → 八法在老人身上的适配 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 765
+                  "chars": 781
                 }
               ]
             },
@@ -5979,14 +5979,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/07-changjian-zhengzhuang/outputs/prompt-07-changjian-zhengzhuang.md",
                   "title": "老年常见症状辨治：七个「说不清」的主诉 · 提示词",
                   "description": null,
-                  "chars": 774
+                  "chars": 794
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/07-changjian-zhengzhuang/outputs/skill-07-changjian-zhengzhuang.md",
                   "title": "老年常见症状辨治：七个「说不清」的主诉",
                   "description": "老年常见症状辨治：七个「说不清」的主诉——按「七个主诉的共同结构：一个主诉，三种来源 → 七个主诉各有一个「最容易犯的错」 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 678
+                  "chars": 694
                 }
               ]
             },
@@ -5999,14 +5999,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/08-xinnao-xueguan/outputs/prompt-08-xinnao-xueguan.md",
                   "title": "老年心脑血管病证：本虚标实的主战场 · 提示词",
                   "description": null,
-                  "chars": 840
+                  "chars": 860
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/08-xinnao-xueguan/outputs/skill-08-xinnao-xueguan.md",
                   "title": "老年心脑血管病证：本虚标实的主战场",
                   "description": "老年心脑血管病证：本虚标实的主战场——按「七个病证，七种配比 → 四个不典型出口 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 739
+                  "chars": 755
                 }
               ]
             },
@@ -6019,14 +6019,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/09-feixi-bingzheng/outputs/prompt-09-feixi-bingzheng.md",
                   "title": "老年肺系病证：正虚受邪的五个出口 · 提示词",
                   "description": null,
-                  "chars": 829
+                  "chars": 849
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/09-feixi-bingzheng/outputs/skill-09-feixi-bingzheng.md",
                   "title": "老年肺系病证：正虚受邪的五个出口",
                   "description": "老年肺系病证：正虚受邪的五个出口——按「五个出口与那条循环 → 三个不典型：不发热、不咳嗽、只表现为「不对劲」 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 730
+                  "chars": 746
                 }
               ]
             },
@@ -6039,14 +6039,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/10-piwei-gandan/outputs/prompt-10-piwei-gandan.md",
                   "title": "老年脾胃肝胆病证：能吃，才谈得上治 · 提示词",
                   "description": null,
-                  "chars": 823
+                  "chars": 843
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/10-piwei-gandan/outputs/skill-10-piwei-gandan.md",
                   "title": "老年脾胃肝胆病证：能吃，才谈得上治",
                   "description": "老年脾胃肝胆病证：能吃，才谈得上治——按「四问定「能不能吃」 → 五个病证，一个落点 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 719
+                  "chars": 735
                 }
               ]
             },
@@ -6059,14 +6059,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/11-shenxi-guguanjie/outputs/prompt-11-shenxi-guguanjie.md",
                   "title": "老年肾系与骨关节病证：水、尿、骨、痹、腰 · 提示词",
                   "description": null,
-                  "chars": 809
+                  "chars": 829
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/11-shenxi-guguanjie/outputs/skill-11-shenxi-guguanjie.md",
                   "title": "老年肾系与骨关节病证：水、尿、骨、痹、腰",
                   "description": "老年肾系与骨关节病证：水、尿、骨、痹、腰——按「五个字，五处标 → 三个急症出口 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 706
+                  "chars": 722
                 }
               ]
             },
@@ -6079,14 +6079,14 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/12-duobing-gongcun-zhihui-yanglao/outputs/prompt-12-duobing-gongcun-zhihui-yanglao.md",
                   "title": "多病共存与智慧养老：把「一人多病」变成可管理的结构 · 提示词",
                   "description": null,
-                  "chars": 945
+                  "chars": 965
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/12-duobing-gongcun-zhihui-yanglao/outputs/skill-12-duobing-gongcun-zhihui-yanglao.md",
                   "title": "多病共存与智慧养老：把「一人多病」变成可管理的结构",
                   "description": "多病共存与智慧养老：把「一人多病」变成可管理的结构——按「四张清单：把「一人多病」写成结构 → 四件必须同时管的事 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
-                  "chars": 851
+                  "chars": 867
                 }
               ]
             }
@@ -6163,28 +6163,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -6351,14 +6351,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词",
                   "description": null,
-                  "chars": 911
+                  "chars": 931
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」",
                   "description": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据",
-                  "chars": 799
+                  "chars": 815
                 },
                 {
                   "kind": "prompt",
@@ -6441,14 +6441,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/03-bingyin-bingji/outputs/prompt-03-bingyin-bingji.md",
                   "title": "七情不是「想不开」，是气机停在了某个方向 · 提示词",
                   "description": null,
-                  "chars": 908
+                  "chars": 928
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/03-bingyin-bingji/outputs/skill-03-bingyin-bingji.md",
                   "title": "七情不是「想不开」，是气机停在了某个方向",
                   "description": "七情不是「想不开」，是气机停在了某个方向——按「病因有先后：情志为始，痰瘀为中，禀赋为底 → 观察项：把一句情绪话译成六格之一 → 成组判据：虚实先分，痰火与痰气再分 → 干预动作与停止条件」走一遍本章判据",
-                  "chars": 804
+                  "chars": 820
                 }
               ]
             },
@@ -6461,14 +6461,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/04-zhenduan/outputs/prompt-04-zhenduan.md",
                   "title": "精神检查是主证，量表只是刻度，不是尺子本身 · 提示词",
                   "description": null,
-                  "chars": 920
+                  "chars": 940
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/04-zhenduan/outputs/skill-04-zhenduan.md",
                   "title": "精神检查是主证，量表只是刻度，不是尺子本身",
                   "description": "精神检查是主证，量表只是刻度，不是尺子本身——按「三层证据，各有各的权限 → 一张可复核的精神检查记录 → 成组判据：先别阴阳，次定脏腑，再审痰火瘀虚 → 干预动作与停止条件」走一遍本章判据",
-                  "chars": 809
+                  "chars": 825
                 },
                 {
                   "kind": "prompt",
@@ -6495,14 +6495,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/05-zhiliao-yuanze/outputs/prompt-05-zhiliao-yuanze.md",
                   "title": "治神志病的第一味药不是方子，是「先安全，后辨证」 · 提示词",
                   "description": null,
-                  "chars": 955
+                  "chars": 1015
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/05-zhiliao-yuanze/outputs/skill-05-zhiliao-yuanze.md",
                   "title": "治神志病的第一味药不是方子，是「先安全，后辨证」",
                   "description": "治神志病的第一味药不是方子，是「先安全，后辨证」——按「调神是纲，辨证是目 → 治疗前的六项安全筛查 → 中西医结合：四个着力点，一条不可让的界线 → 四类治法的动作与停止条件」走一遍本章判据",
-                  "chars": 847
+                  "chars": 903
                 }
               ]
             },
@@ -6515,14 +6515,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/06-dianzheng-kuangzheng/outputs/prompt-06-dianzheng-kuangzheng.md",
                   "title": "癫与狂不是两种病，是同一个「痰」的两种温度 · 提示词",
                   "description": null,
-                  "chars": 965
+                  "chars": 985
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/06-dianzheng-kuangzheng/outputs/skill-06-dianzheng-kuangzheng.md",
                   "title": "癫与狂不是两种病，是同一个「痰」的两种温度",
                   "description": "癫与狂不是两种病，是同一个「痰」的两种温度——按「界线不在病名，在动静与温度 → 观察项：癫看四端，狂看五端 → 四个证型与一条住院红线 → 干预动作与停止条件」走一遍本章判据",
-                  "chars": 866
+                  "chars": 882
                 }
               ]
             },
@@ -6535,14 +6535,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/07-yubing/outputs/prompt-07-yubing.md",
                   "title": "郁病的终点不在肝，在肾——疏肝只解开头一段 · 提示词",
                   "description": null,
-                  "chars": 971
+                  "chars": 991
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/07-yubing/outputs/skill-07-yubing.md",
                   "title": "郁病的终点不在肝，在肾——疏肝只解开头一段",
                   "description": "郁病的终点不在肝，在肾——疏肝只解开头一段——按「先把「郁证」和「郁病」分开 → 观察项：神、志、形三层，加一条时间线 → 五个证型，与三层病机 → 干预动作与停止条件」走一遍本章判据",
-                  "chars": 858
+                  "chars": 874
                 }
               ]
             },
@@ -6555,14 +6555,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/08-bumian-jiaolv/outputs/prompt-08-bumian-jiaolv.md",
                   "title": "睡不好先看早醒，早醒先看情绪底色 · 提示词",
                   "description": null,
-                  "chars": 853
+                  "chars": 873
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/08-bumian-jiaolv/outputs/skill-08-bumian-jiaolv.md",
                   "title": "睡不好先看早醒，早醒先看情绪底色",
                   "description": "睡不好先看早醒，早醒先看情绪底色——按「并论的依据：一条轴、一个交叉点 → 观察项：睡眠五项、焦虑三层 → 六个证型与两条排除红线 → 干预动作与停止条件」走一遍本章判据",
-                  "chars": 752
+                  "chars": 768
                 }
               ]
             },
@@ -6575,14 +6575,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/09-xianzheng-fazuoxing/outputs/prompt-09-xianzheng-fazuoxing.md",
                   "title": "发作的那几分钟，决定后面所有的用药纪律 · 提示词",
                   "description": null,
-                  "chars": 843
+                  "chars": 863
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/09-xianzheng-fazuoxing/outputs/skill-09-xianzheng-fazuoxing.md",
                   "title": "发作的那几分钟，决定后面所有的用药纪律",
                   "description": "发作的那几分钟，决定后面所有的用药纪律——按「痫证的三要与五因 → 发作记录：一张表决定后面所有的判断 → 五个证型，与一条不可协商的时间线 → 现场六步与用药纪律」走一遍本章判据",
-                  "chars": 745
+                  "chars": 761
                 }
               ]
             },
@@ -6595,14 +6595,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/10-chidai-zhanwang/outputs/prompt-10-chidai-zhanwang.md",
                   "title": "一个慢一个急：痴呆要缓图，谵妄要先查因 · 提示词",
                   "description": null,
-                  "chars": 919
+                  "chars": 939
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/10-chidai-zhanwang/outputs/skill-10-chidai-zhanwang.md",
                   "title": "一个慢一个急：痴呆要缓图，谵妄要先查因",
                   "description": "一个慢一个急：痴呆要缓图，谵妄要先查因——按「三个问题分开两种神乱 → 观察项：痴呆六项，谵妄五项 → 痴呆四证、谵妄五证，与七条红线 → 两套动作，四种做坏的方式」走一遍本章判据",
-                  "chars": 816
+                  "chars": 832
                 }
               ]
             },
@@ -6615,14 +6615,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/11-qita-zhangai/outputs/prompt-11-qita-zhangai.md",
                   "title": "酒、儿童、产妇：三类人各有不能照搬的方 · 提示词",
                   "description": null,
-                  "chars": 974
+                  "chars": 936
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/11-qita-zhangai/outputs/skill-11-qita-zhangai.md",
                   "title": "酒、儿童、产妇：三类人各有不能照搬的方",
                   "description": "酒、儿童、产妇：三类人各有不能照搬的方——按「三类人差在哪三处 → 观察项：三类各有各的问法 → 十二个证型与十条禁忌 → 干预动作与停止条件」走一遍本章判据",
-                  "chars": 868
+                  "chars": 826
                 }
               ]
             },
@@ -6635,14 +6635,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/12-jiehe-kangfu-shuzihua/outputs/prompt-12-jiehe-kangfu-shuzihua.md",
                   "title": "合作的边界写在纸面上，才算合作 · 提示词",
                   "description": null,
-                  "chars": 810
+                  "chars": 830
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/12-jiehe-kangfu-shuzihua/outputs/skill-12-jiehe-kangfu-shuzihua.md",
                   "title": "合作的边界写在纸面上，才算合作",
                   "description": "合作的边界写在纸面上，才算合作——按「三块各有各的边界 → 三份记录：用药清单、康复评定、数据三问 → 十四件事与一条不可让的线 → 动作、停止条件与四种做坏的方式」走一遍本章判据",
-                  "chars": 717
+                  "chars": 733
                 }
               ]
             }
@@ -6663,14 +6663,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/01-quanshu-dufa/outputs/prompt-quanshu-dufa.md",
                   "title": "书名不是纲领：「衷中参西」是一次排序，不是一次合并 · 提示词",
                   "description": null,
-                  "chars": 1187
+                  "chars": 1207
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/01-quanshu-dufa/outputs/skill-quanshu-dufa.md",
                   "title": "书名不是纲领：「衷中参西」是一次排序，不是一次合并",
                   "description": "书名不是纲领：「衷中参西」是一次排序，不是一次合并——按「先看这本书长什么样 → 「参西」在正文里有三种，性质完全不同 → 他给西说设了三道门槛 → 「衷中」不是保守，是清理」走一遍本章判据",
-                  "chars": 1073
+                  "chars": 1089
                 }
               ]
             },
@@ -6683,14 +6683,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/02-daqi-xiaxian/outputs/prompt-daqi-xiaxian.md",
                   "title": "大气下陷：先有临床，后有名字 · 提示词",
                   "description": null,
-                  "chars": 1000
+                  "chars": 1021
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/02-daqi-xiaxian/outputs/skill-daqi-xiaxian.md",
                   "title": "大气下陷：先有临床，后有名字",
                   "description": "大气下陷：先有临床，后有名字——按「命名的顺序：先实验，后考证 → 四个近邻：这个名字靠什么站住 → 四张方：骨架相同，岔口在兼证 → 医案：证名是被一案一案坐实的」走一遍本章判据",
-                  "chars": 897
+                  "chars": 914
                 }
               ]
             },
@@ -6703,14 +6703,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/03-shigao/outputs/prompt-shigao.md",
                   "title": "石膏：被误读的不是剂量，是三个动作 · 提示词",
                   "description": null,
-                  "chars": 1117
+                  "chars": 1137
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/03-shigao/outputs/skill-shigao.md",
                   "title": "石膏：被误读的不是剂量，是三个动作",
                   "description": "石膏：被误读的不是剂量，是三个动作——按「他的靶子是「煅」，不是「少」 → 生用的根据：一层该弃的解释，一层该留的操作 → 多煎徐服：他自己叫「以小心行其放胆」 → 剂量不是自变量」走一遍本章判据",
-                  "chars": 1005
+                  "chars": 1021
                 }
               ]
             },
@@ -6723,14 +6723,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/04-zheshi/outputs/prompt-zheshi.md",
                   "title": "赭石的六条特长里，只有一条是「重」 · 提示词",
                   "description": null,
-                  "chars": 1070
+                  "chars": 1090
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/04-zheshi/outputs/skill-zheshi.md",
                   "title": "赭石的六条特长里，只有一条是「重」",
                   "description": "赭石的六条特长里，只有一条是「重」——按「六条拆开看：降逆是一个复合动作 → 为什么必须生用、不煅 → 剂量：一条原则，几个具体数 → 四个场景，四种配伍」走一遍本章判据",
-                  "chars": 958
+                  "chars": 974
                 }
               ]
             },
@@ -6743,14 +6743,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/05-shanyao-shanyurou/outputs/prompt-shanyao-shanyurou.md",
                   "title": "山药管「久」，山萸肉管「急」 · 提示词",
                   "description": null,
-                  "chars": 1012
+                  "chars": 1033
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/05-shanyao-shanyurou/outputs/skill-shanyao-shanyurou.md",
                   "title": "山药管「久」，山萸肉管「急」",
                   "description": "山药管「久」，山萸肉管「急」——按「山药：为什么它敢一日四两、当茶喝 → 变饮为粥：一个剂型的理由 → 山萸肉：几分钟内的事 → 两味药不可互换的三处」走一遍本章判据",
-                  "chars": 914
+                  "chars": 931
                 }
               ]
             },
@@ -6763,14 +6763,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/06-yinxu-laore/outputs/prompt-yinxu-laore.md",
                   "title": "资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路 · 提示词",
                   "description": null,
-                  "chars": 1030
+                  "chars": 1053
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/06-yinxu-laore/outputs/skill-yinxu-laore.md",
                   "title": "资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路",
                   "description": "资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路——按「两句适应证，逐字对读 → 资生汤：从《内经》一句话推出一条治法 → 十全育真汤：把「瘀」写进补方 → 醴泉饮：第三个入口在「咳喘」」走一遍本章判据",
-                  "chars": 912
+                  "chars": 931
                 }
               ]
             },
@@ -6783,14 +6783,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/07-tube-xuezheng/outputs/prompt-tube-xuezheng.md",
                   "title": "吐衄不是三条路，是一个主轴加四个岔口 · 提示词",
                   "description": null,
-                  "chars": 1092
+                  "chars": 1113
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/07-tube-xuezheng/outputs/skill-tube-xuezheng.md",
                   "title": "吐衄不是三条路，是一个主轴加四个岔口",
                   "description": "吐衄不是三条路，是一个主轴加四个岔口——按「主轴：为什么所有方都重用赭石 → 七个方，六个岔口 → 为什么「三」这个说法会出现 → 两条禁忌比七个方更重要」走一遍本章判据",
-                  "chars": 986
+                  "chars": 1003
                 }
               ]
             },
@@ -6803,14 +6803,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/08-naochongxue/outputs/prompt-naochongxue.md",
                   "title": "脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处 · 提示词",
                   "description": null,
-                  "chars": 1109
+                  "chars": 1129
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/08-naochongxue/outputs/skill-naochongxue.md",
                   "title": "脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处",
                   "description": "脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处——按「证名的构造：西人的名 + 《内经》的机 → 五条朕兆：全书最好的一张筛查清单 → 建瓴汤与镇肝熄风汤：一张偏预防，一张偏已病 → 血压计：一次真实的外部核对，和一个不祥的结局」走一遍本章判据",
-                  "chars": 992
+                  "chars": 1008
                 }
               ]
             },
@@ -6823,14 +6823,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/09-yian-dufa/outputs/prompt-yian-dufa.md",
                   "title": "医案的五段式：一张能被反驳的表 · 提示词",
                   "description": null,
-                  "chars": 958
+                  "chars": 978
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/09-yian-dufa/outputs/skill-yian-dufa.md",
                   "title": "医案的五段式：一张能被反驳的表",
                   "description": "医案的五段式：一张能被反驳的表——按「先看体例：字段是可数的 → 病因段：不是背景，是机制的输入 → 证候段：原始数据，别跳过去 → 诊断段：一段推理，不是一句结论」走一遍本章判据",
-                  "chars": 851
+                  "chars": 867
                 }
               ]
             },
@@ -6843,14 +6843,14 @@
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/10-canxi-bianjie/outputs/prompt-canxi-bianjie.md",
                   "title": "参西的边界：能借病名与验证，不能借解释与因果 · 提示词",
                   "description": null,
-                  "chars": 1104
+                  "chars": 1124
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/chapters/10-canxi-bianjie/outputs/skill-canxi-bianjie.md",
                   "title": "参西的边界：能借病名与验证，不能借解释与因果",
                   "description": "参西的边界：能借病名与验证，不能借解释与因果——按「五层：一张可以逐条对照的表 → 逐层看几个例子 → 最见功力的一处：他区分了「剖验得知」与「读书会心」 → 他明确拒绝的三件事」走一遍本章判据",
-                  "chars": 993
+                  "chars": 1009
                 }
               ]
             }
@@ -10860,28 +10860,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -13709,14 +13709,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词",
                   "description": null,
-                  "chars": 911
+                  "chars": 931
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」",
                   "description": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据",
-                  "chars": 799
+                  "chars": 815
                 },
                 {
                   "kind": "prompt",
@@ -14269,14 +14269,14 @@
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/01-gaishu-yuanliu/outputs/prompt-01-gaishu-yuanliu.md",
                   "title": "骨病学的门槛不在辨证，而在先把「病」从「伤」里择出来 · 提示词",
                   "description": null,
-                  "chars": 823
+                  "chars": 799
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/01-gaishu-yuanliu/outputs/skill-01-gaishu-yuanliu.md",
                   "title": "骨病学的门槛不在辨证，而在先把「病」从「伤」里择出来",
                   "description": "骨病学的门槛不在辨证，而在先把「病」从「伤」里择出来——按「边界不在分类表上，在因果链上 → 采集项：四栏，缺一栏就不算问完 → 成组判据与三条红线 → 外治与固定：先划禁区，再谈手法」走一遍本章判据",
-                  "chars": 714
+                  "chars": 686
                 },
                 {
                   "kind": "prompt",
@@ -15377,14 +15377,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/04-zhenduan/outputs/prompt-04-zhenduan.md",
                   "title": "精神检查是主证，量表只是刻度，不是尺子本身 · 提示词",
                   "description": null,
-                  "chars": 920
+                  "chars": 940
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/04-zhenduan/outputs/skill-04-zhenduan.md",
                   "title": "精神检查是主证，量表只是刻度，不是尺子本身",
                   "description": "精神检查是主证，量表只是刻度，不是尺子本身——按「三层证据，各有各的权限 → 一张可复核的精神检查记录 → 成组判据：先别阴阳，次定脏腑，再审痰火瘀虚 → 干预动作与停止条件」走一遍本章判据",
-                  "chars": 809
+                  "chars": 825
                 },
                 {
                   "kind": "prompt",
@@ -16099,28 +16099,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -17199,14 +17199,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词",
                   "description": null,
-                  "chars": 911
+                  "chars": 931
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」",
                   "description": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据",
-                  "chars": 799
+                  "chars": 815
                 },
                 {
                   "kind": "prompt",
@@ -18682,14 +18682,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词",
                   "description": null,
-                  "chars": 911
+                  "chars": 931
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」",
                   "description": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据",
-                  "chars": 799
+                  "chars": 815
                 },
                 {
                   "kind": "prompt",
@@ -30253,14 +30253,14 @@
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/prompt-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」 · 提示词",
                   "description": null,
-                  "chars": 911
+                  "chars": 931
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/02-lilun-jichu/outputs/skill-02-lilun-jichu.md",
                   "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」",
                   "description": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据",
-                  "chars": 799
+                  "chars": 815
                 },
                 {
                   "kind": "prompt",
@@ -41895,28 +41895,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -46505,28 +46505,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -47621,28 +47621,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -48555,28 +48555,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -49007,28 +49007,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -49645,28 +49645,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -50305,28 +50305,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -53703,28 +53703,28 @@
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」 · 提示词",
                   "description": null,
-                  "chars": 923
+                  "chars": 964
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
                   "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
-                  "chars": 806
+                  "chars": 843
                 },
                 {
                   "kind": "prompt",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/prompt-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 1013
                 },
                 {
                   "kind": "skill",
                   "file": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/chapters/01-xulun/outputs/skill-01-xulun.md",
                   "title": "神志病没有化验单，判据只能从「看和问」里长出来",
                   "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
-                  "chars": 835
+                  "chars": 893
                 },
                 {
                   "kind": "prompt",
@@ -59515,7 +59515,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 782
+      "chars": 807
     },
     {
       "dept": "中医系",
@@ -59530,7 +59530,7 @@
       "name": "s01-bing-zheng-hou",
       "description": "病是全程、证是阶段、候是当下的一步，三级混称一次就丢一层——按「三级各自回答一个问题 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：一条病案的拆法 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 684
+      "chars": 705
     },
     {
       "dept": "中医系",
@@ -59545,7 +59545,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 758
+      "chars": 778
     },
     {
       "dept": "中医系",
@@ -59560,7 +59560,7 @@
       "name": "s02-zheng-de-neirong",
       "description": "证是「因×位」，候是「层×态」，四者缺一就只剩描述——按「四个要素与它们的采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：把一组症状切成证象 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 665
+      "chars": 681
     },
     {
       "dept": "中医系",
@@ -59575,7 +59575,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 768
+      "chars": 788
     },
     {
       "dept": "中医系",
@@ -59590,7 +59590,7 @@
       "name": "s03-mingming-yu-fenlei",
       "description": "命名只容一因一位，四十五类里却有三十八个名字本身就是兼夹——按「命名的四个要件与采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：给一条证起名 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 674
+      "chars": 690
     },
     {
       "dept": "中医系",
@@ -59605,7 +59605,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 710
+      "chars": 720
     },
     {
       "dept": "中医系",
@@ -59620,7 +59620,7 @@
       "name": "s04-neihan-waiyan",
       "description": "外延不是无限的，它是传变的临界态，不是自由联想——按「内涵的三项与外延的采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：临界态怎么处理 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 616
+      "chars": 622
     },
     {
       "dept": "中医系",
@@ -59635,7 +59635,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 687
+      "chars": 769
     },
     {
       "dept": "中医系",
@@ -59650,7 +59650,7 @@
       "name": "s05-chuanbian",
       "description": "传变有方向而无日程，三条轴能算的是路径不是天数——按「三条轴与各自的采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：判「往哪走」 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 589
+      "chars": 667
     },
     {
       "dept": "中医系",
@@ -59665,7 +59665,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 723
+      "chars": 769
     },
     {
       "dept": "中医系",
@@ -59680,7 +59680,7 @@
       "name": "s06-qiuyin-shang",
       "description": "求因是对病因的特性逐条比对，不是见寒写寒、见热写热——按「六因各自的特异性与采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：逐因对表 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 626
+      "chars": 668
     },
     {
       "dept": "中医系",
@@ -59695,7 +59695,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 806
+      "chars": 823
     },
     {
       "dept": "中医系",
@@ -59710,7 +59710,7 @@
       "name": "s07-qiuyin-xia",
       "description": "内生九因没有季节可依，只能靠病机形态认——按「九因的形态与采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：从形态反推 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 713
+      "chars": 726
     },
     {
       "dept": "中医系",
@@ -59725,7 +59725,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 694
+      "chars": 723
     },
     {
       "dept": "中医系",
@@ -59740,7 +59740,7 @@
       "name": "s08-sheny-in-dingwei",
       "description": "定位是把病因放回它真能作用的位，不是把因名换成脏名——按「定位的两条依据与采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：从外应定位 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 601
+      "chars": 626
     },
     {
       "dept": "中医系",
@@ -59755,7 +59755,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 864
+      "chars": 804
     },
     {
       "dept": "中医系",
@@ -59770,7 +59770,7 @@
       "name": "s09-jianbie-quishe",
       "description": "鉴别不是找不同症状，是判哪一条证据当下主导——按「三类鉴别与各自的采集项 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：四步取舍 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 773
+      "chars": 709
     },
     {
       "dept": "中医系",
@@ -59785,7 +59785,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 698
+      "chars": 721
     },
     {
       "dept": "中医系",
@@ -59800,7 +59800,7 @@
       "name": "s10-lunzhi",
       "description": "证名只是标帜，治法定的是隐性的那一半——按「标帜与隐性：四个来源 → 成组判据与「不成立」条件【教学设定】 → 动作与边界：五步立法 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 601
+      "chars": 620
     },
     {
       "dept": "中医系",
@@ -59815,7 +59815,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 838
+      "chars": 880
     },
     {
       "dept": "中医系",
@@ -59830,7 +59830,7 @@
       "name": "s11-cidian-caozuo",
       "description": "编码不是给书加编号，是给每一条候装一个唯一把手——按「三码一树：编码的四段 → 检索的六种式子与入库判据【教学设定】 → 统计口径三条 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 743
+      "chars": 781
     },
     {
       "dept": "中医系",
@@ -59845,7 +59845,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 734
+      "chars": 801
     },
     {
       "dept": "中医系",
@@ -59860,7 +59860,7 @@
       "name": "s12-zonghe-shicao",
       "description": "一条病案走完六步，才算把辞典用了一次——按「六步与每步的采集项 → 六步的完成判据与「不成立」【教学设定】 → 动作：一例到底 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 644
+      "chars": 707
     },
     {
       "dept": "中医系",
@@ -59875,7 +59875,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 672
+      "chars": 699
     },
     {
       "dept": "中医系",
@@ -59890,7 +59890,7 @@
       "name": "m01-feng-men",
       "description": "风证门：判据词是「动」，定处之痛不算风——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：认判据、对类、查候 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 576
+      "chars": 599
     },
     {
       "dept": "中医系",
@@ -59905,7 +59905,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 738
+      "chars": 800
     },
     {
       "dept": "中医系",
@@ -59920,7 +59920,7 @@
       "name": "m02-han-men",
       "description": "寒证门：判据是收引与澄彻，厥得越深越要查真假——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先验真假，再分类，后查候 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 638
+      "chars": 696
     },
     {
       "dept": "中医系",
@@ -59935,7 +59935,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 696
+      "chars": 719
     },
     {
       "dept": "中医系",
@@ -59950,7 +59950,7 @@
       "name": "m03-shu-men",
       "description": "暑证门：门最小，季节性最强，湿与热的分量最难分——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定时令与面垢，再分湿重热重 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 595
+      "chars": 614
     },
     {
       "dept": "中医系",
@@ -59965,7 +59965,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 673
+      "chars": 700
     },
     {
       "dept": "中医系",
@@ -59980,7 +59980,7 @@
       "name": "m04-shi-men",
       "description": "湿证门：判据是重着与腻，湿热一类占门内六成——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定湿，再定挟，后定层 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 574
+      "chars": 597
     },
     {
       "dept": "中医系",
@@ -59995,7 +59995,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 699
+      "chars": 781
     },
     {
       "dept": "中医系",
@@ -60010,7 +60010,7 @@
       "name": "m05-zao-men",
       "description": "燥证门：判据是干涩，苔干与脉涩比口干可靠——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先验脉苔，再分表里，后分虚实 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 601
+      "chars": 679
     },
     {
       "dept": "中医系",
@@ -60025,7 +60025,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 752
+      "chars": 788
     },
     {
       "dept": "中医系",
@@ -60040,7 +60040,7 @@
       "name": "m06-huo-men",
       "description": "火证门：门最大，判据是急迫，不是热——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定虚实，再定来路，后定层 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 657
+      "chars": 689
     },
     {
       "dept": "中医系",
@@ -60055,7 +60055,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 730
+      "chars": 774
     },
     {
       "dept": "中医系",
@@ -60070,7 +60070,7 @@
       "name": "m07-qi-men",
       "description": "气证门：判据是走窜与得泄则松，胀而拒按不属气——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先验走窜，再定去向，后定层 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 629
+      "chars": 669
     },
     {
       "dept": "中医系",
@@ -60085,7 +60085,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 697
+      "chars": 755
     },
     {
       "dept": "中医系",
@@ -60100,7 +60100,7 @@
       "name": "m08-yu-men",
       "description": "瘀证门：判据是定处、色紫、脉涩，三者缺一即疑——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定瘀，再定来路，后定层 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 596
+      "chars": 650
     },
     {
       "dept": "中医系",
@@ -60115,7 +60115,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 695
+      "chars": 735
     },
     {
       "dept": "中医系",
@@ -60130,7 +60130,7 @@
       "name": "m09-tan-men",
       "description": "痰证门：判据是有形可征，怪病多痰不等于一切怪病都是痰——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先找有形，再找间接，后定虚实 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 591
+      "chars": 627
     },
     {
       "dept": "中医系",
@@ -60145,7 +60145,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 666
+      "chars": 709
     },
     {
       "dept": "中医系",
@@ -60160,7 +60160,7 @@
       "name": "m10-yin-men",
       "description": "饮证门：判据是清稀与振水声，水饮一家而聚散不同——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定饮，再定寒热，后定位 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 565
+      "chars": 604
     },
     {
       "dept": "中医系",
@@ -60175,7 +60175,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 736
+      "chars": 792
     },
     {
       "dept": "中医系",
@@ -60190,7 +60190,7 @@
       "name": "m11-shiji-men",
       "description": "食证门：证最少的一门，判据是恶食与酸腐——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定食，再定寒热，后定虫 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 641
+      "chars": 693
     },
     {
       "dept": "中医系",
@@ -60205,7 +60205,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 718
+      "chars": 793
     },
     {
       "dept": "中医系",
@@ -60220,7 +60220,7 @@
       "name": "m12-xu-men",
       "description": "虚证门：证最多的一门，虚必兼滞或兼脱——按「本门的辨识采集项 → 门内类目判据与「不成立」条件【教学设定】 → 动作与边界：先定虚实，再分层，后定位 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 621
+      "chars": 692
     },
     {
       "dept": "中医系",
@@ -60235,7 +60235,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 819
+      "chars": 839
     },
     {
       "dept": "中医系",
@@ -60250,7 +60250,7 @@
       "name": "s13-zhengxiang-xue",
       "description": "证象学：单位病机、合法格与可解释率——按「证象的三条判据与两条反判据 → 合法格 72 与态表 108：组合的边界在哪 → 可解释率 21.1%：算法、四项分流与不可动的口径 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 731
+      "chars": 747
     },
     {
       "dept": "中医系",
@@ -60265,7 +60265,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 787
+      "chars": 807
     },
     {
       "dept": "中医系",
@@ -60280,7 +60280,7 @@
       "name": "s14-weihou-shunni",
       "description": "危候与顺逆：词面判据能做与不能做的事——按「两条判据，两个方向 → 口径：261 怎么分成 80 与 181 → 复核：80 条逐条回原页 → 记录字段与失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 697
+      "chars": 713
     },
     {
       "dept": "中医系",
@@ -60295,7 +60295,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 773
+      "chars": 807
     },
     {
       "dept": "中医系",
@@ -60308,9 +60308,9 @@
       "file": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/27-s15-zheng-fa-fang/outputs/skill-s15-zheng-fa-fang.md",
       "title": "证—法—方对接：从候到治则到方症的索引",
       "name": "s15-zheng-fa-fang",
-      "description": "证—法—方对接：从候到治则到方症的索引——按「三层怎么接：候是键，法是首句，方是落点 → 口径与实测：1563 / 1860 是怎么算的 → 一候多方是常态：790 / 1860 附数方 → 记录字段与失效模式」走一遍本章判据",
+      "description": "证—法—方对接：从候到治则到方症的索引——按「三层怎么接：候是键，法是首句，方是落点 → 口径与实测：1563 / 1860 是怎么算的 → 一候多方是常态：790 / 1860 附数方 → 十二门的方症覆盖：缺名、多方、法句长度三张分布」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 682
+      "chars": 712
     },
     {
       "dept": "中医系",
@@ -60325,7 +60325,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1086
+      "chars": 1106
     },
     {
       "dept": "中医系",
@@ -60340,7 +60340,7 @@
       "name": "xuepai-xingcheng",
       "description": "学派不是标签，是同一个病人身上的四种不同提问——按「三个条件里，缺了最要紧的第四个 → 两个独立的量：词面命中与证候占位 → 1,476 与 7 的差，是词的年龄，不是学派的分量 → 判据：四条认出「学派被当标签用」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 982
+      "chars": 998
     },
     {
       "dept": "中医系",
@@ -60355,7 +60355,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1208
+      "chars": 1228
     },
     {
       "dept": "中医系",
@@ -60370,7 +60370,7 @@
       "name": "liuwansu-huore",
       "description": "把「火」抬成终点，等于用一个高频字换掉一整套低频解释——按「他要解决的不是「火太多」，是「解释不通」 → 十九条里 9 条属火热：一次改写是怎么做成的 → 两个数不矛盾，因为量的不是一层 → 三个前提、四条失效、四种判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1098
+      "chars": 1114
     },
     {
       "dept": "中医系",
@@ -60385,7 +60385,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1165
+      "chars": 1185
     },
     {
       "dept": "中医系",
@@ -60400,7 +60400,7 @@
       "name": "zhangcongzheng-gongxie",
       "description": "「三法该尽治病」的可检版本：出口 120 条，禁令 80 条——按「他要解决的问题：一个不需要证据的诊断 → 三个出口，做成了一张操作表 → 复算：禁令比许可更密 → 三条路各自的墙，与四种现场判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1063
+      "chars": 1079
     },
     {
       "dept": "中医系",
@@ -60415,7 +60415,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1161
+      "chars": 1181
     },
     {
       "dept": "中医系",
@@ -60430,7 +60430,7 @@
       "name": "ligao-piwei",
       "description": "内伤发热：给一个已有 60 条记载的老问题造一套 0 命中的新词——按「问题：发热被一种解释垄断 → 换词不换题：60 条的存量与 6 条的新词 → 阴火成立的三个条件，与四种失效 → 可教性：这套框架为什么能传下来」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1046
+      "chars": 1062
     },
     {
       "dept": "中医系",
@@ -60445,7 +60445,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1231
+      "chars": 1251
     },
     {
       "dept": "中医系",
@@ -60460,7 +60460,7 @@
       "name": "zhuzhenheng-ziyin",
       "description": "相火论把「火」从病邪改写成身体的常驻设施——按「他与刘完素的分歧，不在「有没有热」 → 相火的两种状态：位与妄动 → 复算：0 命中如何换来 26.5% 的覆盖 → 四种「火」的分诊，与四种误用判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1130
+      "chars": 1146
     },
     {
       "dept": "中医系",
@@ -60475,7 +60475,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1170
+      "chars": 1190
     },
     {
       "dept": "中医系",
@@ -60490,7 +60490,7 @@
       "name": "zhangjingyue-wenbu",
       "description": "七个词换三十四证：0.25% 的文本命中如何占住四分之一的证候——按「他动的不是归因，是前提 → 把「虚」从一维拆成二维 → 「阳非有余」是一个可以被反驳的命题 → 四种温补误用，与四条判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1060
+      "chars": 1076
     },
     {
       "dept": "中医系",
@@ -60505,7 +60505,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1142
+      "chars": 1162
     },
     {
       "dept": "中医系",
@@ -60520,7 +60520,7 @@
       "name": "yetianshi-wenbing",
       "description": "温病不是一派：三套坐标互不翻译，硬译必错——按「三场战争，不是一个学派的三次修订 → 坐标是问题清单，不是解剖层 → 复算：三本书的坐标词表 → 跨坐标直译的四种错，与四条判据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1041
+      "chars": 1057
     },
     {
       "dept": "中医系",
@@ -60535,7 +60535,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1182
+      "chars": 1202
     },
     {
       "dept": "中医系",
@@ -60550,7 +60550,7 @@
       "name": "duibi-jiegouhua",
       "description": "三个排序三个答案：一张表能算出三件事，算不出两件事——按「一张 8×6 的矩阵，三个排序，三个 ρ → 覆盖越宽，留下的方越少 → 八派的分歧，其实只有三个问题 → 能算的三件，算不出的两件，与一张检查单」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1074
+      "chars": 1090
     },
     {
       "dept": "中医系",
@@ -61165,7 +61165,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 823
+      "chars": 799
     },
     {
       "dept": "中医系",
@@ -61180,7 +61180,7 @@
       "name": "gaishu-yuanliu",
       "description": "骨病学的门槛不在辨证，而在先把「病」从「伤」里择出来——按「边界不在分类表上，在因果链上 → 采集项：四栏，缺一栏就不算问完 → 成组判据与三条红线 → 外治与固定：先划禁区，再谈手法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 714
+      "chars": 686
     },
     {
       "dept": "中医系",
@@ -61195,7 +61195,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 902
+      "chars": 922
     },
     {
       "dept": "中医系",
@@ -61210,7 +61210,7 @@
       "name": "fenlei-bingyin-bingji",
       "description": "「肾主骨」要落到三条可测的轴上，否则它只是一个结论——按「分类轴不是背名称，它决定下一步查什么 → 把「肾主骨」拆成三条可测的轴 → 病因采集与成组判据 → 外治与固定的强度边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 801
+      "chars": 817
     },
     {
       "dept": "中医系",
@@ -61225,7 +61225,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 936
+      "chars": 937
     },
     {
       "dept": "中医系",
@@ -61240,7 +61240,7 @@
       "name": "linchuang-zhencha",
       "description": "影像不是辅助检查，它是分型与边界的判据——按「四种影像各回答一个不同的问题 → 采集项：六组清单 → 成组判据与三条红线 → 外治与固定：读片之前不动手」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 837
+      "chars": 834
     },
     {
       "dept": "中医系",
@@ -61255,7 +61255,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 895
+      "chars": 915
     },
     {
       "dept": "中医系",
@@ -61270,7 +61270,7 @@
       "name": "zhiliao-fangfa",
       "description": "五条路各有各的禁区，选路之前先算边界——按「五条路的分工，与它们各自怎么失效 → 选路之前：三栏必须填满 → 外治与固定：动作边界与停做指征 → 红线：什么时候必须交给手术」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 794
+      "chars": 810
     },
     {
       "dept": "中医系",
@@ -61285,7 +61285,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 875
+      "chars": 895
     },
     {
       "dept": "中医系",
@@ -61300,7 +61300,7 @@
       "name": "huaxing-guisuiyan-guanjieyan",
       "description": "化脓的病，要先问脓积在哪一层——按「三个层次，三种结局 → 采集项：体温、四征、压痛最重处、穿刺、影像的时间差 → 成组判据与「必须手术」的红线 → 外治与固定：化脓期禁热，制动不等于长期石膏」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 792
+      "chars": 808
     },
     {
       "dept": "中医系",
@@ -61315,7 +61315,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 940
+      "chars": 814
     },
     {
       "dept": "中医系",
@@ -61330,7 +61330,7 @@
       "name": "gu-guanjie-jiehe",
       "description": "冷脓肿不热，截瘫不可逆，中间那段就是诊断的窗口——按「冷脓肿为什么「冷」，截瘫为什么不可逆 → 采集项：全身五项、神经五项、影像三处 → 成组判据与三条红线 → 外治与固定：禁温热、禁重手法，制动的起与止」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 836
+      "chars": 706
     },
     {
       "dept": "中医系",
@@ -61345,7 +61345,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 937
+      "chars": 957
     },
     {
       "dept": "中医系",
@@ -61360,7 +61360,7 @@
       "name": "gu-zhongliu",
       "description": "良恶之分看边界与生长方式，不看肿块大小——按「四个判据比「大小」有用 → 采集项：六组，重点是三径与旧片 → 成组判据与四条红线 → 外治与固定：肿块上的三条禁令」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 832
+      "chars": 848
     },
     {
       "dept": "中医系",
@@ -61375,7 +61375,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 822
+      "chars": 842
     },
     {
       "dept": "中医系",
@@ -61390,7 +61390,7 @@
       "name": "gu-daixie",
       "description": "骨量是一本账，看余额也要看已经发生的支出——按「账本的四个栏目 → 采集项：身高、跌倒史、骨密度、继发因素 → 成组判据与四条红线 → 外治与固定：重手法是禁区，支具宜短不宜长」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 714
+      "chars": 730
     },
     {
       "dept": "中医系",
@@ -61405,7 +61405,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 863
+      "chars": 883
     },
     {
       "dept": "中医系",
@@ -61420,7 +61420,7 @@
       "name": "gu-quexue-xingsi",
       "description": "塌陷是一条单行道，围塌陷期是唯一的岔口——按「从缺血到塌陷：一条可以标出刻度的线 → 采集项：三问病史、四个体征、一套影像 → 成组判据与四条红线 → 外治与固定：免负重是主线，深部重手法是禁区」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 763
+      "chars": 779
     },
     {
       "dept": "中医系",
@@ -61435,7 +61435,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 808
+      "chars": 828
     },
     {
       "dept": "中医系",
@@ -61450,7 +61450,7 @@
       "name": "tuixing-mianyixing",
       "description": "痹的时间感不止一种：越动越痛，越歇越僵——按「四条时间曲线 → 采集项：晨僵、关节计数、力线、抗体与尿酸 → 成组判据与四条红线 → 外治与固定：活动期禁热，类风湿禁重手法」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 709
+      "chars": 725
     },
     {
       "dept": "中医系",
@@ -61465,7 +61465,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 840
+      "chars": 860
     },
     {
       "dept": "中医系",
@@ -61480,7 +61480,7 @@
       "name": "gu-jixing-ruangu",
       "description": "畸形的窗口只开一次：骨在长，机会不等人——按「为什么这几类病的时间表不一样 → 采集项：月龄、皮纹、特殊试验、角度 → 成组判据与四条红线 → 外治与固定：支具的适配与按摩的力度」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 739
+      "chars": 755
     },
     {
       "dept": "中医系",
@@ -61495,7 +61495,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 916
+      "chars": 936
     },
     {
       "dept": "中医系",
@@ -61510,7 +61510,7 @@
       "name": "kangfu-shuzihua",
       "description": "「动静结合」要拆成负荷、时相、监测三个可执行变量——按「三个变量，一个也不能省 → 采集项：活动度、肌力、疼痛、步态与依从性 → 阶段判据与「必须停止训练」的红线 → 支具与数字化工具：适配边界与三条纪律」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 809
+      "chars": 825
     },
     {
       "dept": "中医系",
@@ -61525,7 +61525,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 923
+      "chars": 964
     },
     {
       "dept": "中医系",
@@ -61540,7 +61540,7 @@
       "name": "xulun",
       "description": "绪论：老年病学研究的不是「病」，是「生了病的人」——按「把「人」拆成五个可评估的维度 → 判据与分档【教学设定】 → 动作、时限与记录字段 → 五条失效模式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 806
+      "chars": 843
     },
     {
       "dept": "中医系",
@@ -61555,7 +61555,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 817
+      "chars": 837
     },
     {
       "dept": "中医系",
@@ -61570,7 +61570,7 @@
       "name": "fazhan-jianshi",
       "description": "发展简史：从「养老」到「老年病学」——按「五次重心迁移：每一代挪动了什么 → 史料评估的四项 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 716
+      "chars": 732
     },
     {
       "dept": "中医系",
@@ -61585,7 +61585,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 904
+      "chars": 901
     },
     {
       "dept": "中医系",
@@ -61600,7 +61600,7 @@
       "name": "shengli-bingli-tedian",
       "description": "生理病理特点：衰老是「虚」，也是「瘀与痰」——按「把「衰」与「病」分开的四个观察量 → 五脏次第与「虚→气滞→痰→瘀」的生成链 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 806
+      "chars": 799
     },
     {
       "dept": "中医系",
@@ -61615,7 +61615,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 804
+      "chars": 829
     },
     {
       "dept": "中医系",
@@ -61630,7 +61630,7 @@
       "name": "bingyin-bingji",
       "description": "病因病机：因虚致实，由实转虚——按「四个入口，四类可评估的线索 → 转化的三种形态与四种组合 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 706
+      "chars": 727
     },
     {
       "dept": "中医系",
@@ -61645,7 +61645,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 831
+      "chars": 851
     },
     {
       "dept": "中医系",
@@ -61660,7 +61660,7 @@
       "name": "zhenfa-bianzheng",
       "description": "诊法与辨证特点：脉象会骗人，功能不会——按「四诊在老人身上的四个失真点 → 辨证三步：定主次、定定位、定缓急 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 731
+      "chars": 747
     },
     {
       "dept": "中医系",
@@ -61675,7 +61675,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 860
+      "chars": 880
     },
     {
       "dept": "中医系",
@@ -61690,7 +61690,7 @@
       "name": "zhiliao-yuanze-tiaohu",
       "description": "治疗原则与调护：小剂量、顾脾胃、缓图——按「原则要换算成四个可评估的量 → 八法在老人身上的适配 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 765
+      "chars": 781
     },
     {
       "dept": "中医系",
@@ -61705,7 +61705,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 774
+      "chars": 794
     },
     {
       "dept": "中医系",
@@ -61720,7 +61720,7 @@
       "name": "changjian-zhengzhuang",
       "description": "老年常见症状辨治：七个「说不清」的主诉——按「七个主诉的共同结构：一个主诉，三种来源 → 七个主诉各有一个「最容易犯的错」 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 678
+      "chars": 694
     },
     {
       "dept": "中医系",
@@ -61735,7 +61735,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 840
+      "chars": 860
     },
     {
       "dept": "中医系",
@@ -61750,7 +61750,7 @@
       "name": "xinnao-xueguan",
       "description": "老年心脑血管病证：本虚标实的主战场——按「七个病证，七种配比 → 四个不典型出口 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 739
+      "chars": 755
     },
     {
       "dept": "中医系",
@@ -61765,7 +61765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 829
+      "chars": 849
     },
     {
       "dept": "中医系",
@@ -61780,7 +61780,7 @@
       "name": "feixi-bingzheng",
       "description": "老年肺系病证：正虚受邪的五个出口——按「五个出口与那条循环 → 三个不典型：不发热、不咳嗽、只表现为「不对劲」 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 730
+      "chars": 746
     },
     {
       "dept": "中医系",
@@ -61795,7 +61795,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 823
+      "chars": 843
     },
     {
       "dept": "中医系",
@@ -61810,7 +61810,7 @@
       "name": "piwei-gandan",
       "description": "老年脾胃肝胆病证：能吃，才谈得上治——按「四问定「能不能吃」 → 五个病证，一个落点 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 719
+      "chars": 735
     },
     {
       "dept": "中医系",
@@ -61825,7 +61825,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 809
+      "chars": 829
     },
     {
       "dept": "中医系",
@@ -61840,7 +61840,7 @@
       "name": "shenxi-guguanjie",
       "description": "老年肾系与骨关节病证：水、尿、骨、痹、腰——按「五个字，五处标 → 三个急症出口 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 706
+      "chars": 722
     },
     {
       "dept": "中医系",
@@ -61855,7 +61855,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 945
+      "chars": 965
     },
     {
       "dept": "中医系",
@@ -61870,7 +61870,7 @@
       "name": "duobing-gongcun-zhihui-yanglao",
       "description": "多病共存与智慧养老：把「一人多病」变成可管理的结构——按「四张清单：把「一人多病」写成结构 → 四件必须同时管的事 → 判据与分档【教学设定】 → 动作、时限与记录字段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 851
+      "chars": 867
     },
     {
       "dept": "中医系",
@@ -61885,7 +61885,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 951
+      "chars": 1013
     },
     {
       "dept": "中医系",
@@ -61900,7 +61900,7 @@
       "name": "xulun",
       "description": "神志病没有化验单，判据只能从「看和问」里长出来——按「这门学科的对象是「神」的失序，不是「脑」的病灶 → 7 项观察，3 项靠自述，4 项不靠 → 三项同现才算神志病，单项一律不算 → 能做什么，以及什么时候必须停手」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 835
+      "chars": 893
     },
     {
       "dept": "中医系",
@@ -61915,7 +61915,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 911
+      "chars": 931
     },
     {
       "dept": "中医系",
@@ -61930,7 +61930,7 @@
       "name": "lilun-jichu",
       "description": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」——按「两说的来历：一条从「君主」出发，一条从「髓海」出发 → 8 项观察：4 项指脑，3 项指心，1 项必须合看 → 成组判据：先定虚实，再定在气、痰、瘀、火哪一层 → 干预动作：三法各有边界，停止条件比适应证更硬」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 799
+      "chars": 815
     },
     {
       "dept": "中医系",
@@ -61945,7 +61945,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 908
+      "chars": 928
     },
     {
       "dept": "中医系",
@@ -61960,7 +61960,7 @@
       "name": "bingyin-bingji",
       "description": "七情不是「想不开」，是气机停在了某个方向——按「病因有先后：情志为始，痰瘀为中，禀赋为底 → 观察项：把一句情绪话译成六格之一 → 成组判据：虚实先分，痰火与痰气再分 → 干预动作与停止条件」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 804
+      "chars": 820
     },
     {
       "dept": "中医系",
@@ -61975,7 +61975,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 920
+      "chars": 940
     },
     {
       "dept": "中医系",
@@ -61990,7 +61990,7 @@
       "name": "zhenduan",
       "description": "精神检查是主证，量表只是刻度，不是尺子本身——按「三层证据，各有各的权限 → 一张可复核的精神检查记录 → 成组判据：先别阴阳，次定脏腑，再审痰火瘀虚 → 干预动作与停止条件」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 809
+      "chars": 825
     },
     {
       "dept": "中医系",
@@ -62005,7 +62005,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 955
+      "chars": 1015
     },
     {
       "dept": "中医系",
@@ -62020,7 +62020,7 @@
       "name": "zhiliao-yuanze",
       "description": "治神志病的第一味药不是方子，是「先安全，后辨证」——按「调神是纲，辨证是目 → 治疗前的六项安全筛查 → 中西医结合：四个着力点，一条不可让的界线 → 四类治法的动作与停止条件」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 847
+      "chars": 903
     },
     {
       "dept": "中医系",
@@ -62035,7 +62035,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 965
+      "chars": 985
     },
     {
       "dept": "中医系",
@@ -62050,7 +62050,7 @@
       "name": "dianzheng-kuangzheng",
       "description": "癫与狂不是两种病，是同一个「痰」的两种温度——按「界线不在病名，在动静与温度 → 观察项：癫看四端，狂看五端 → 四个证型与一条住院红线 → 干预动作与停止条件」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 866
+      "chars": 882
     },
     {
       "dept": "中医系",
@@ -62065,7 +62065,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 971
+      "chars": 991
     },
     {
       "dept": "中医系",
@@ -62080,7 +62080,7 @@
       "name": "yubing",
       "description": "郁病的终点不在肝，在肾——疏肝只解开头一段——按「先把「郁证」和「郁病」分开 → 观察项：神、志、形三层，加一条时间线 → 五个证型，与三层病机 → 干预动作与停止条件」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 858
+      "chars": 874
     },
     {
       "dept": "中医系",
@@ -62095,7 +62095,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 853
+      "chars": 873
     },
     {
       "dept": "中医系",
@@ -62110,7 +62110,7 @@
       "name": "bumian-jiaolv",
       "description": "睡不好先看早醒，早醒先看情绪底色——按「并论的依据：一条轴、一个交叉点 → 观察项：睡眠五项、焦虑三层 → 六个证型与两条排除红线 → 干预动作与停止条件」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 752
+      "chars": 768
     },
     {
       "dept": "中医系",
@@ -62125,7 +62125,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 843
+      "chars": 863
     },
     {
       "dept": "中医系",
@@ -62140,7 +62140,7 @@
       "name": "xianzheng-fazuoxing",
       "description": "发作的那几分钟，决定后面所有的用药纪律——按「痫证的三要与五因 → 发作记录：一张表决定后面所有的判断 → 五个证型，与一条不可协商的时间线 → 现场六步与用药纪律」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 745
+      "chars": 761
     },
     {
       "dept": "中医系",
@@ -62155,7 +62155,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 919
+      "chars": 939
     },
     {
       "dept": "中医系",
@@ -62170,7 +62170,7 @@
       "name": "chidai-zhanwang",
       "description": "一个慢一个急：痴呆要缓图，谵妄要先查因——按「三个问题分开两种神乱 → 观察项：痴呆六项，谵妄五项 → 痴呆四证、谵妄五证，与七条红线 → 两套动作，四种做坏的方式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 816
+      "chars": 832
     },
     {
       "dept": "中医系",
@@ -62185,7 +62185,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 974
+      "chars": 936
     },
     {
       "dept": "中医系",
@@ -62200,7 +62200,7 @@
       "name": "qita-zhangai",
       "description": "酒、儿童、产妇：三类人各有不能照搬的方——按「三类人差在哪三处 → 观察项：三类各有各的问法 → 十二个证型与十条禁忌 → 干预动作与停止条件」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 868
+      "chars": 826
     },
     {
       "dept": "中医系",
@@ -62215,7 +62215,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 810
+      "chars": 830
     },
     {
       "dept": "中医系",
@@ -62230,7 +62230,7 @@
       "name": "jiehe-kangfu-shuzihua",
       "description": "合作的边界写在纸面上，才算合作——按「三块各有各的边界 → 三份记录：用药清单、康复评定、数据三问 → 十四件事与一条不可让的线 → 动作、停止条件与四种做坏的方式」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 717
+      "chars": 733
     },
     {
       "dept": "中医系",
@@ -63265,7 +63265,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1187
+      "chars": 1207
     },
     {
       "dept": "中医系",
@@ -63280,7 +63280,7 @@
       "name": "quanshu-dufa",
       "description": "书名不是纲领：「衷中参西」是一次排序，不是一次合并——按「先看这本书长什么样 → 「参西」在正文里有三种，性质完全不同 → 他给西说设了三道门槛 → 「衷中」不是保守，是清理」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1073
+      "chars": 1089
     },
     {
       "dept": "中医系",
@@ -63295,7 +63295,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1000
+      "chars": 1021
     },
     {
       "dept": "中医系",
@@ -63310,7 +63310,7 @@
       "name": "daqi-xiaxian",
       "description": "大气下陷：先有临床，后有名字——按「命名的顺序：先实验，后考证 → 四个近邻：这个名字靠什么站住 → 四张方：骨架相同，岔口在兼证 → 医案：证名是被一案一案坐实的」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 897
+      "chars": 914
     },
     {
       "dept": "中医系",
@@ -63325,7 +63325,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1117
+      "chars": 1137
     },
     {
       "dept": "中医系",
@@ -63340,7 +63340,7 @@
       "name": "shigao",
       "description": "石膏：被误读的不是剂量，是三个动作——按「他的靶子是「煅」，不是「少」 → 生用的根据：一层该弃的解释，一层该留的操作 → 多煎徐服：他自己叫「以小心行其放胆」 → 剂量不是自变量」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1005
+      "chars": 1021
     },
     {
       "dept": "中医系",
@@ -63355,7 +63355,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1070
+      "chars": 1090
     },
     {
       "dept": "中医系",
@@ -63370,7 +63370,7 @@
       "name": "zheshi",
       "description": "赭石的六条特长里，只有一条是「重」——按「六条拆开看：降逆是一个复合动作 → 为什么必须生用、不煅 → 剂量：一条原则，几个具体数 → 四个场景，四种配伍」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 958
+      "chars": 974
     },
     {
       "dept": "中医系",
@@ -63385,7 +63385,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1012
+      "chars": 1033
     },
     {
       "dept": "中医系",
@@ -63400,7 +63400,7 @@
       "name": "shanyao-shanyurou",
       "description": "山药管「久」，山萸肉管「急」——按「山药：为什么它敢一日四两、当茶喝 → 变饮为粥：一个剂型的理由 → 山萸肉：几分钟内的事 → 两味药不可互换的三处」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 914
+      "chars": 931
     },
     {
       "dept": "中医系",
@@ -63415,7 +63415,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1030
+      "chars": 1053
     },
     {
       "dept": "中医系",
@@ -63430,7 +63430,7 @@
       "name": "yinxu-laore",
       "description": "资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路——按「两句适应证，逐字对读 → 资生汤：从《内经》一句话推出一条治法 → 十全育真汤：把「瘀」写进补方 → 醴泉饮：第三个入口在「咳喘」」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 912
+      "chars": 931
     },
     {
       "dept": "中医系",
@@ -63445,7 +63445,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1092
+      "chars": 1113
     },
     {
       "dept": "中医系",
@@ -63460,7 +63460,7 @@
       "name": "tube-xuezheng",
       "description": "吐衄不是三条路，是一个主轴加四个岔口——按「主轴：为什么所有方都重用赭石 → 七个方，六个岔口 → 为什么「三」这个说法会出现 → 两条禁忌比七个方更重要」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 986
+      "chars": 1003
     },
     {
       "dept": "中医系",
@@ -63475,7 +63475,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1109
+      "chars": 1129
     },
     {
       "dept": "中医系",
@@ -63490,7 +63490,7 @@
       "name": "naochongxue",
       "description": "脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处——按「证名的构造：西人的名 + 《内经》的机 → 五条朕兆：全书最好的一张筛查清单 → 建瓴汤与镇肝熄风汤：一张偏预防，一张偏已病 → 血压计：一次真实的外部核对，和一个不祥的结局」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 992
+      "chars": 1008
     },
     {
       "dept": "中医系",
@@ -63505,7 +63505,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 958
+      "chars": 978
     },
     {
       "dept": "中医系",
@@ -63520,7 +63520,7 @@
       "name": "yian-dufa",
       "description": "医案的五段式：一张能被反驳的表——按「先看体例：字段是可数的 → 病因段：不是背景，是机制的输入 → 证候段：原始数据，别跳过去 → 诊断段：一段推理，不是一句结论」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 851
+      "chars": 867
     },
     {
       "dept": "中医系",
@@ -63535,7 +63535,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1104
+      "chars": 1124
     },
     {
       "dept": "中医系",
@@ -63550,7 +63550,7 @@
       "name": "canxi-bianjie",
       "description": "参西的边界：能借病名与验证，不能借解释与因果——按「五层：一张可以逐条对照的表 → 逐层看几个例子 → 最见功力的一处：他区分了「剖验得知」与「读书会心」 → 他明确拒绝的三件事」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 993
+      "chars": 1009
     },
     {
       "dept": "中药系",

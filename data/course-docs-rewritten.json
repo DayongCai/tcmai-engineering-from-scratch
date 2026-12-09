@@ -110,8 +110,8 @@
    "dept": "01-zhongyi",
    "subject": "14-zhongyi-zhenghou-xue",
    "chapters": 27,
-   "words": 76847,
-   "at": "2026-11-23",
+   "words": 171764,
+   "at": "2026-12-10",
    "note": "中医证候学：底本稿重写 27 章（六项密度 + 可复算数）"
   },
   {
@@ -142,8 +142,8 @@
    "dept": "01-zhongyi",
    "subject": "18-zhongyi-gubing-xue",
    "chapters": 12,
-   "words": 34465,
-   "at": "2026-11-23",
+   "words": 76774,
+   "at": "2026-12-10",
    "note": "中医骨病学：影像为分型判据、转手术红线（units 对读）"
   },
   {
@@ -158,8 +158,8 @@
    "dept": "01-zhongyi",
    "subject": "20-zhongyi-jingshenbing-xue",
    "chapters": 12,
-   "words": 37513,
-   "at": "2026-11-23",
+   "words": 76551,
+   "at": "2026-12-10",
    "note": "中医神志病学：观察项、成组判据与转介红线（units 对读）"
   },
   {

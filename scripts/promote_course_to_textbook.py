@@ -439,6 +439,13 @@ def build_chapter_derived(cfg, units, cfg_ch, hand, docs, quiz, units_total):
     L.append("")
     L.append(f"> **免责**：{cfg.get('disclaimer') or '本章为教学整理，不构成诊断或治疗建议；具体处置须由具备资质的人员依规范作出。'}")
     L.append("")
+    # N.6 讲义（可选）：给「怎么讲这一章」的判断层。promote-hand.json 里不写 n6 就不出这一节，
+    # 故对其余派生课零影响；写入后与 N.2/N.5 一样由本脚本独占重算，禁手改教材 md。
+    if hand.get("n6"):
+        L.append("## N.6 讲义：本章怎么讲")
+        L.append("")
+        L.append(hand["n6"].strip())
+        L.append("")
     L.append("## 本章小结")
     L.append("")
     L.append(f"- 本章 {len(ch_units)} 单元；派生 locator 见 N.1，聚合方法见 `{cfg['basis']['method']}`。")
