@@ -25255,14 +25255,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/06-jiankang-jiaoyu/outputs/prompt-06-jiankang-jiaoyu.md",
                   "title": "健康教育的效果，不在讲了几条，在他回家做对了几件 · 提示词",
                   "description": null,
-                  "chars": 746
+                  "chars": 757
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/06-jiankang-jiaoyu/outputs/skill-06-jiankang-jiaoyu.md",
                   "title": "健康教育的效果，不在讲了几条，在他回家做对了几件",
                   "description": "健康教育的效果，不在讲了几条，在他回家做对了几件——按「对象与内容：三类对象，两类内容 → 四条原则，各自的失效形态 → 四种方法，各自管什么 → 四个环节：需求评估、计划、实施、反馈」走一遍本章判据",
-                  "chars": 649
+                  "chars": 656
                 }
               ]
             },
@@ -25955,14 +25955,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/01-fazhan-daolun/outputs/prompt-01-fazhan-daolun.md",
                   "title": "护理之所以成为专业，是因为它的做法能被不在场的人复核 · 提示词",
                   "description": null,
-                  "chars": 819
+                  "chars": 833
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/01-fazhan-daolun/outputs/skill-01-fazhan-daolun.md",
                   "title": "护理之所以成为专业，是因为它的做法能被不在场的人复核",
                   "description": "护理之所以成为专业，是因为它的做法能被不在场的人复核——按「护理的定义有三个层面，缺一层就退化成「帮忙」 → 可复核性：被改写的是照护的记账方式 → 范畴与体系：导论给接口，专科给内容 → 概念落成动作：把「护理」写成六个格子」走一遍本章判据",
-                  "chars": 718
+                  "chars": 728
                 }
               ]
             },
@@ -25975,14 +25975,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/02-linian-jiazhiguan/outputs/prompt-02-linian-jiazhiguan.md",
                   "title": "理念不是墙上的标语，而是两种做法都合规时你选哪一个 · 提示词",
                   "description": null,
-                  "chars": 883
+                  "chars": 894
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/02-linian-jiazhiguan/outputs/skill-02-linian-jiazhiguan.md",
                   "title": "理念不是墙上的标语，而是两种做法都合规时你选哪一个",
                   "description": "理念不是墙上的标语，而是两种做法都合规时你选哪一个——按「理念的三个层次，以及标语为什么一定失效 → 三个阶段：变的不是态度，是关注中心 → 整体护理与以人为本：各有一个可判定的动作 → 价值观：五个要素各自约束一种行为」走一遍本章判据",
-                  "chars": 787
+                  "chars": 794
                 }
               ]
             },
@@ -25995,14 +25995,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/03-jiben-gainian/outputs/prompt-03-jiben-gainian.md",
                   "title": "四个基本概念不是四个词，是一条断哪一节都塌的链 · 提示词",
                   "description": null,
-                  "chars": 758
+                  "chars": 725
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/03-jiben-gainian/outputs/skill-03-jiben-gainian.md",
                   "title": "四个基本概念不是四个词，是一条断哪一节都塌的链",
                   "description": "四个基本概念不是四个词，是一条断哪一节都塌的链——按「人：整体性是不可还原，不是一个清单 → 环境：护理真正能改的只有三段 → 健康：连续谱，不是开关 → 理论：概念、命题、模型，以及四条线索」走一遍本章判据",
-                  "chars": 660
+                  "chars": 623
                 }
               ]
             },
@@ -26015,14 +26015,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/04-huanhuan-goutong/outputs/prompt-04-huanhuan-goutong.md",
                   "title": "护患关系的第一项技术，是把「帮忙」限制在照护目标里 · 提示词",
                   "description": null,
-                  "chars": 721
+                  "chars": 731
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/04-huanhuan-goutong/outputs/skill-04-huanhuan-goutong.md",
                   "title": "护患关系的第一项技术，是把「帮忙」限制在照护目标里",
                   "description": "护患关系的第一项技术，是把「帮忙」限制在照护目标里——按「帮助关系：三条性质定出四条边界 → 三种模式，各有各的适用条件 → 治疗性沟通：五要素与三阶段 → 语言与非语言：各自能做到什么」走一遍本章判据",
-                  "chars": 624
+                  "chars": 630
                 }
               ]
             },
@@ -26035,14 +26035,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/05-huli-chengxu/outputs/prompt-05-huli-chengxu.md",
                   "title": "护理程序不是五步流水线，而是一个能被评价打回的循环 · 提示词",
                   "description": null,
-                  "chars": 746
+                  "chars": 749
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/05-huli-chengxu/outputs/skill-05-huli-chengxu.md",
                   "title": "护理程序不是五步流水线，而是一个能被评价打回的循环",
                   "description": "护理程序不是五步流水线，而是一个能被评价打回的循环——按「五步的关系：前四步向前，第五步向后 → 评估：资料的来源与两级可信度 → 诊断：护理诊断不是医学诊断 → 计划：目标四要素与优先级」走一遍本章判据",
-                  "chars": 645
+                  "chars": 644
                 }
               ]
             },
@@ -26069,14 +26069,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/06-jiankang-jiaoyu/outputs/prompt-06-jiankang-jiaoyu.md",
                   "title": "健康教育的效果，不在讲了几条，在他回家做对了几件 · 提示词",
                   "description": null,
-                  "chars": 746
+                  "chars": 757
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/06-jiankang-jiaoyu/outputs/skill-06-jiankang-jiaoyu.md",
                   "title": "健康教育的效果，不在讲了几条，在他回家做对了几件",
                   "description": "健康教育的效果，不在讲了几条，在他回家做对了几件——按「对象与内容：三类对象，两类内容 → 四条原则，各自的失效形态 → 四种方法，各自管什么 → 四个环节：需求评估、计划、实施、反馈」走一遍本章判据",
-                  "chars": 649
+                  "chars": 656
                 }
               ]
             },
@@ -26089,14 +26089,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/07-lunli-falv/outputs/prompt-07-lunli-falv.md",
                   "title": "伦理原则打架的那一刻，才是伦理真正开始的地方 · 提示词",
                   "description": null,
-                  "chars": 682
+                  "chars": 718
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/07-lunli-falv/outputs/skill-07-lunli-falv.md",
                   "title": "伦理原则打架的那一刻，才是伦理真正开始的地方",
                   "description": "伦理原则打架的那一刻，才是伦理真正开始的地方——按「四个原则各自约束的是一种关系 → 冲突的处理：没有公式，只有程序 → 知情同意：四个要素与一条禁令 → 隐私：边界与三类例外」走一遍本章判据",
-                  "chars": 582
+                  "chars": 614
                 }
               ]
             },
@@ -26109,14 +26109,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/08-zhuanye-tuandui/outputs/prompt-08-zhuanye-tuandui.md",
                   "title": "团队协作的瓶颈不在人数，在有没有人敢说不 · 提示词",
                   "description": null,
-                  "chars": 786
+                  "chars": 826
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/08-zhuanye-tuandui/outputs/skill-08-zhuanye-tuandui.md",
                   "title": "团队协作的瓶颈不在人数，在有没有人敢说不",
                   "description": "团队协作的瓶颈不在人数，在有没有人敢说不——按「专业的三个特征，决定了它必须协作而不能独作 → 六种角色，共用三种能力 → 团队的构成与分工：三条分工线 → 交接：四段结构与 37.5 秒问题」走一遍本章判据",
-                  "chars": 693
+                  "chars": 729
                 }
               ]
             },
@@ -26129,14 +26129,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/09-zhiye-suyang/outputs/prompt-09-zhiye-suyang.md",
                   "title": "人文关怀不是态度好，是看见了这个人的处境并因此改了做法 · 提示词",
                   "description": null,
-                  "chars": 802
+                  "chars": 818
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/09-zhiye-suyang/outputs/skill-09-zhiye-suyang.md",
                   "title": "人文关怀不是态度好，是看见了这个人的处境并因此改了做法",
                   "description": "人文关怀不是态度好，是看见了这个人的处境并因此改了做法——按「素养的三维：知识、技能、态度，态度不能单独考核 → 养成的三条途径，各自的限度 → 关怀行为的四类与判据 → 关怀不替代专业判断：两种越界」走一遍本章判据",
-                  "chars": 699
+                  "chars": 711
                 }
               ]
             },
@@ -26149,14 +26149,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/10-shengming-tizheng/outputs/prompt-10-shengming-tizheng.md",
                   "title": "生命体征的价值不在那四个数，在谁去看第二遍 · 提示词",
                   "description": null,
-                  "chars": 778
+                  "chars": 783
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/10-shengming-tizheng/outputs/skill-10-shengming-tizheng.md",
                   "title": "生命体征的价值不在那四个数，在谁去看第二遍",
                   "description": "生命体征的价值不在那四个数，在谁去看第二遍——按「四项构成与观察的意义 → 频次与记录：要求类别，不写阈值 → 异常识别与报告：三条判据 → 技术类别与共同要求」走一遍本章判据",
-                  "chars": 685
+                  "chars": 686
                 }
               ]
             },
@@ -26169,14 +26169,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/11-huanzhe-anquan/outputs/prompt-11-huanzhe-anquan.md",
                   "title": "安全不是不出事，是出事之前有人敢喊停 · 提示词",
                   "description": null,
-                  "chars": 726
+                  "chars": 748
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/11-huanzhe-anquan/outputs/skill-11-huanzhe-anquan.md",
                   "title": "安全不是不出事，是出事之前有人敢喊停",
                   "description": "安全不是不出事，是出事之前有人敢喊停——按「风险环节的类别 → 身份识别：两个独立标识 → 交接与升级：两条通道 → 质量指标：维度、口径与分子分母」走一遍本章判据",
-                  "chars": 633
+                  "chars": 651
                 }
               ]
             },
@@ -26189,14 +26189,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/12-shushi-xiuxi/outputs/prompt-12-shushi-xiuxi.md",
                   "title": "舒适是他说了算的指标，护士能改的是条件 · 提示词",
                   "description": null,
-                  "chars": 813
+                  "chars": 783
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/12-shushi-xiuxi/outputs/skill-12-shushi-xiuxi.md",
                   "title": "舒适是他说了算的指标，护士能改的是条件",
                   "description": "舒适是他说了算的指标，护士能改的是条件——按「舒适的四类来源，与「不可替代性」 → 休息与睡眠：周期、影响因素、被破坏的方式 → 睡眠问题的识别与转介：不做诊断，不用药 → 体位：类别、适用与判断依据」走一遍本章判据",
-                  "chars": 717
+                  "chars": 683
                 }
               ]
             },
@@ -26209,14 +26209,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/13-yingyang-paixie/outputs/prompt-13-yingyang-paixie.md",
                   "title": "营养护理的功夫，在「吃进去」之前和「排出来」之后 · 提示词",
                   "description": null,
-                  "chars": 785
+                  "chars": 811
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/13-yingyang-paixie/outputs/skill-13-yingyang-paixie.md",
                   "title": "营养护理的功夫，在「吃进去」之前和「排出来」之后",
                   "description": "营养护理的功夫，在「吃进去」之前和「排出来」之后——按「营养素类别与能量口径 → 营养状况的观察要点 → 饮食类别与协助进食的安全 → 排泄的观察要点」走一遍本章判据",
-                  "chars": 687
+                  "chars": 709
                 }
               ]
             },
@@ -26229,14 +26229,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/14-geiyao-zhiliao/outputs/prompt-14-geiyao-zhiliao.md",
                   "title": "给药的差错几乎都不是「不知道」，是没在被打断之前核完 · 提示词",
                   "description": null,
-                  "chars": 751
+                  "chars": 778
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/14-geiyao-zhiliao/outputs/skill-14-geiyao-zhiliao.md",
                   "title": "给药的差错几乎都不是「不知道」，是没在被打断之前核完",
                   "description": "给药的差错几乎都不是「不知道」，是没在被打断之前核完——按「五项核对与它的四种失效形态 → 中断管理：三个可执行的动作 → 给药后的观察与报告 → 注射与输液：要点类别」走一遍本章判据",
-                  "chars": 650
+                  "chars": 673
                 }
               ]
             },
@@ -26249,14 +26249,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/15-zhongyi-huli-jichu/outputs/prompt-15-zhongyi-huli-jichu.md",
                   "title": "辨证施护的「辨」，是把同一个症状分到不同的人身上 · 提示词",
                   "description": null,
-                  "chars": 755
+                  "chars": 743
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/15-zhongyi-huli-jichu/outputs/skill-15-zhongyi-huli-jichu.md",
                   "title": "辨证施护的「辨」，是把同一个症状分到不同的人身上",
                   "description": "辨证施护的「辨」，是把同一个症状分到不同的人身上——按「整体观念与辨证施护的含义 → 四诊资料在护理侧的采集要点 → 施护原则：三条 → 技术类别与用途」走一遍本章判据",
-                  "chars": 660
+                  "chars": 644
                 }
               ]
             },
@@ -26269,14 +26269,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/16-teshu-renqun/outputs/prompt-16-teshu-renqun.md",
                   "title": "特殊人群的「特殊」，不在标签，在同一个动作对他们的风险不同 · 提示词",
                   "description": null,
-                  "chars": 789
+                  "chars": 811
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/16-teshu-renqun/outputs/skill-16-teshu-renqun.md",
                   "title": "特殊人群的「特殊」，不在标签，在同一个动作对他们的风险不同",
                   "description": "特殊人群的「特殊」，不在标签，在同一个动作对他们的风险不同——按「儿童：差异不在「小一号」，在代偿能力 → 老年人：四个叠加的风险与一条底线 → 孕产妇与围产期：三个人，两套判断 → 意识与认知障碍者、传染病患者：尊严与防护」走一遍本章判据",
-                  "chars": 683
+                  "chars": 701
                 }
               ]
             },
@@ -26289,14 +26289,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/17-shequ-jiankang/outputs/prompt-17-shequ-jiankang.md",
                   "title": "社区护理的产出不在一张床，而在一群人三年后的状态 · 提示词",
                   "description": null,
-                  "chars": 749
+                  "chars": 750
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/17-shequ-jiankang/outputs/skill-17-shequ-jiankang.md",
                   "title": "社区护理的产出不在一张床，而在一群人三年后的状态",
                   "description": "社区护理的产出不在一张床，而在一群人三年后的状态——按「概念与五项功能 → 对象与内容：三个层次 → 工作方式：建档、筛查、访视、转诊 → 家庭访视：要求与安全」走一遍本章判据",
-                  "chars": 650
+                  "chars": 647
                 }
               ]
             },
@@ -26309,14 +26309,14 @@
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/18-pingtai-duijie/outputs/prompt-18-pingtai-duijie.md",
                   "title": "能被机器读懂，是正文被复核的最低条件 · 提示词",
                   "description": null,
-                  "chars": 835
+                  "chars": 754
                 },
                 {
                   "kind": "skill",
                   "file": "departments/05-huli/16-huli-xue-daolun/chapters/18-pingtai-duijie/outputs/skill-18-pingtai-duijie.md",
                   "title": "能被机器读懂，是正文被复核的最低条件",
                   "description": "能被机器读懂，是正文被复核的最低条件——按「四级编码与 41 行章表：骨架要能复算 → NU 单元库：两个必填项决定准入 → T01–T15：术语、口径与来源 → 13 类注释与六类必检」走一遍本章判据",
-                  "chars": 742
+                  "chars": 657
                 }
               ]
             }
@@ -86845,7 +86845,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 819
+      "chars": 833
     },
     {
       "dept": "护理系",
@@ -86860,7 +86860,7 @@
       "name": "fazhan-daolun",
       "description": "护理之所以成为专业，是因为它的做法能被不在场的人复核——按「护理的定义有三个层面，缺一层就退化成「帮忙」 → 可复核性：被改写的是照护的记账方式 → 范畴与体系：导论给接口，专科给内容 → 概念落成动作：把「护理」写成六个格子」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 718
+      "chars": 728
     },
     {
       "dept": "护理系",
@@ -86875,7 +86875,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 883
+      "chars": 894
     },
     {
       "dept": "护理系",
@@ -86890,7 +86890,7 @@
       "name": "linian-jiazhiguan",
       "description": "理念不是墙上的标语，而是两种做法都合规时你选哪一个——按「理念的三个层次，以及标语为什么一定失效 → 三个阶段：变的不是态度，是关注中心 → 整体护理与以人为本：各有一个可判定的动作 → 价值观：五个要素各自约束一种行为」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 787
+      "chars": 794
     },
     {
       "dept": "护理系",
@@ -86905,7 +86905,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 758
+      "chars": 725
     },
     {
       "dept": "护理系",
@@ -86920,7 +86920,7 @@
       "name": "jiben-gainian",
       "description": "四个基本概念不是四个词，是一条断哪一节都塌的链——按「人：整体性是不可还原，不是一个清单 → 环境：护理真正能改的只有三段 → 健康：连续谱，不是开关 → 理论：概念、命题、模型，以及四条线索」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 660
+      "chars": 623
     },
     {
       "dept": "护理系",
@@ -86935,7 +86935,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 721
+      "chars": 731
     },
     {
       "dept": "护理系",
@@ -86950,7 +86950,7 @@
       "name": "huanhuan-goutong",
       "description": "护患关系的第一项技术，是把「帮忙」限制在照护目标里——按「帮助关系：三条性质定出四条边界 → 三种模式，各有各的适用条件 → 治疗性沟通：五要素与三阶段 → 语言与非语言：各自能做到什么」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 624
+      "chars": 630
     },
     {
       "dept": "护理系",
@@ -86965,7 +86965,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 746
+      "chars": 749
     },
     {
       "dept": "护理系",
@@ -86980,7 +86980,7 @@
       "name": "huli-chengxu",
       "description": "护理程序不是五步流水线，而是一个能被评价打回的循环——按「五步的关系：前四步向前，第五步向后 → 评估：资料的来源与两级可信度 → 诊断：护理诊断不是医学诊断 → 计划：目标四要素与优先级」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 645
+      "chars": 644
     },
     {
       "dept": "护理系",
@@ -86995,7 +86995,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 746
+      "chars": 757
     },
     {
       "dept": "护理系",
@@ -87010,7 +87010,7 @@
       "name": "jiankang-jiaoyu",
       "description": "健康教育的效果，不在讲了几条，在他回家做对了几件——按「对象与内容：三类对象，两类内容 → 四条原则，各自的失效形态 → 四种方法，各自管什么 → 四个环节：需求评估、计划、实施、反馈」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 649
+      "chars": 656
     },
     {
       "dept": "护理系",
@@ -87025,7 +87025,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 682
+      "chars": 718
     },
     {
       "dept": "护理系",
@@ -87040,7 +87040,7 @@
       "name": "lunli-falv",
       "description": "伦理原则打架的那一刻，才是伦理真正开始的地方——按「四个原则各自约束的是一种关系 → 冲突的处理：没有公式，只有程序 → 知情同意：四个要素与一条禁令 → 隐私：边界与三类例外」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 582
+      "chars": 614
     },
     {
       "dept": "护理系",
@@ -87055,7 +87055,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 786
+      "chars": 826
     },
     {
       "dept": "护理系",
@@ -87070,7 +87070,7 @@
       "name": "zhuanye-tuandui",
       "description": "团队协作的瓶颈不在人数，在有没有人敢说不——按「专业的三个特征，决定了它必须协作而不能独作 → 六种角色，共用三种能力 → 团队的构成与分工：三条分工线 → 交接：四段结构与 37.5 秒问题」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 693
+      "chars": 729
     },
     {
       "dept": "护理系",
@@ -87085,7 +87085,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 802
+      "chars": 818
     },
     {
       "dept": "护理系",
@@ -87100,7 +87100,7 @@
       "name": "zhiye-suyang",
       "description": "人文关怀不是态度好，是看见了这个人的处境并因此改了做法——按「素养的三维：知识、技能、态度，态度不能单独考核 → 养成的三条途径，各自的限度 → 关怀行为的四类与判据 → 关怀不替代专业判断：两种越界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 699
+      "chars": 711
     },
     {
       "dept": "护理系",
@@ -87115,7 +87115,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 778
+      "chars": 783
     },
     {
       "dept": "护理系",
@@ -87130,7 +87130,7 @@
       "name": "shengming-tizheng",
       "description": "生命体征的价值不在那四个数，在谁去看第二遍——按「四项构成与观察的意义 → 频次与记录：要求类别，不写阈值 → 异常识别与报告：三条判据 → 技术类别与共同要求」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 685
+      "chars": 686
     },
     {
       "dept": "护理系",
@@ -87145,7 +87145,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 726
+      "chars": 748
     },
     {
       "dept": "护理系",
@@ -87160,7 +87160,7 @@
       "name": "huanzhe-anquan",
       "description": "安全不是不出事，是出事之前有人敢喊停——按「风险环节的类别 → 身份识别：两个独立标识 → 交接与升级：两条通道 → 质量指标：维度、口径与分子分母」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 633
+      "chars": 651
     },
     {
       "dept": "护理系",
@@ -87175,7 +87175,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 813
+      "chars": 783
     },
     {
       "dept": "护理系",
@@ -87190,7 +87190,7 @@
       "name": "shushi-xiuxi",
       "description": "舒适是他说了算的指标，护士能改的是条件——按「舒适的四类来源，与「不可替代性」 → 休息与睡眠：周期、影响因素、被破坏的方式 → 睡眠问题的识别与转介：不做诊断，不用药 → 体位：类别、适用与判断依据」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 717
+      "chars": 683
     },
     {
       "dept": "护理系",
@@ -87205,7 +87205,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 785
+      "chars": 811
     },
     {
       "dept": "护理系",
@@ -87220,7 +87220,7 @@
       "name": "yingyang-paixie",
       "description": "营养护理的功夫，在「吃进去」之前和「排出来」之后——按「营养素类别与能量口径 → 营养状况的观察要点 → 饮食类别与协助进食的安全 → 排泄的观察要点」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 687
+      "chars": 709
     },
     {
       "dept": "护理系",
@@ -87235,7 +87235,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 751
+      "chars": 778
     },
     {
       "dept": "护理系",
@@ -87250,7 +87250,7 @@
       "name": "geiyao-zhiliao",
       "description": "给药的差错几乎都不是「不知道」，是没在被打断之前核完——按「五项核对与它的四种失效形态 → 中断管理：三个可执行的动作 → 给药后的观察与报告 → 注射与输液：要点类别」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 650
+      "chars": 673
     },
     {
       "dept": "护理系",
@@ -87265,7 +87265,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 755
+      "chars": 743
     },
     {
       "dept": "护理系",
@@ -87280,7 +87280,7 @@
       "name": "zhongyi-huli-jichu",
       "description": "辨证施护的「辨」，是把同一个症状分到不同的人身上——按「整体观念与辨证施护的含义 → 四诊资料在护理侧的采集要点 → 施护原则：三条 → 技术类别与用途」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 660
+      "chars": 644
     },
     {
       "dept": "护理系",
@@ -87295,7 +87295,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 789
+      "chars": 811
     },
     {
       "dept": "护理系",
@@ -87310,7 +87310,7 @@
       "name": "teshu-renqun",
       "description": "特殊人群的「特殊」，不在标签，在同一个动作对他们的风险不同——按「儿童：差异不在「小一号」，在代偿能力 → 老年人：四个叠加的风险与一条底线 → 孕产妇与围产期：三个人，两套判断 → 意识与认知障碍者、传染病患者：尊严与防护」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 683
+      "chars": 701
     },
     {
       "dept": "护理系",
@@ -87325,7 +87325,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 749
+      "chars": 750
     },
     {
       "dept": "护理系",
@@ -87340,7 +87340,7 @@
       "name": "shequ-jiankang",
       "description": "社区护理的产出不在一张床，而在一群人三年后的状态——按「概念与五项功能 → 对象与内容：三个层次 → 工作方式：建档、筛查、访视、转诊 → 家庭访视：要求与安全」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 650
+      "chars": 647
     },
     {
       "dept": "护理系",
@@ -87355,7 +87355,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 835
+      "chars": 754
     },
     {
       "dept": "护理系",
@@ -87370,7 +87370,7 @@
       "name": "pingtai-duijie",
       "description": "能被机器读懂，是正文被复核的最低条件——按「四级编码与 41 行章表：骨架要能复算 → NU 单元库：两个必填项决定准入 → T01–T15：术语、口径与来源 → 13 类注释与六类必检」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 742
+      "chars": 657
     },
     {
       "dept": "护理系",
