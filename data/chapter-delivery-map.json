@@ -6,7 +6,7 @@
     "allOk": 2173,
     "code": 2173,
     "test": 2173,
-    "testText": 1718,
+    "testText": 1719,
     "output": 2173,
     "reuse": 49,
     "quiz": 2173,
@@ -25891,7 +25891,7 @@
       "n": 1,
       "slug": "zucheng-mingming",
       "title": "第 1 章 · 经络不是血管的别名，而是一套分层的通道系统",
-      "hanzi": 3620,
+      "hanzi": 7023,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/01-zucheng-mingming/code/main.js",
@@ -25940,7 +25940,7 @@
       "n": 2,
       "slug": "shier-jingmai",
       "title": "第 2 章 · 十二经的走向不是路线图，而是十二处交接点上的传递规则",
-      "hanzi": 3516,
+      "hanzi": 6987,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/code/main.js",
@@ -25989,7 +25989,7 @@
       "n": 3,
       "slug": "qijing-bamai",
       "title": "第 3 章 · 奇经八脉不是十二经的备用线，而是气血的蓄水池",
-      "hanzi": 4091,
+      "hanzi": 6974,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/03-qijing-bamai/code/main.js",
@@ -26038,7 +26038,7 @@
       "n": 4,
       "slug": "jingbie-jinjing",
       "title": "第 4 章 · 经别经筋皮部只是配件，四街四海才是经气的纵横坐标",
-      "hanzi": 4118,
+      "hanzi": 7001,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/04-jingbie-jinjing/code/main.js",
@@ -26087,7 +26087,7 @@
       "n": 5,
       "slug": "biaoli-peishu",
       "title": "第 5 章 · 表里配属写在属络上，却只能从取穴路径上验出来",
-      "hanzi": 3203,
+      "hanzi": 6964,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/05-biaoli-peishu/code/main.js",
@@ -26136,7 +26136,7 @@
       "n": 6,
       "slug": "bingli-fanying",
       "title": "第 6 章 · 病候是一张定位表，不是一份症状清单",
-      "hanzi": 3868,
+      "hanzi": 7023,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/code/main.js",
@@ -26185,7 +26185,7 @@
       "n": 7,
       "slug": "jingluo-kongjian",
       "title": "第 7 章 · 经络图不是一张画，而是一套可折量的坐标系",
-      "hanzi": 3996,
+      "hanzi": 7139,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/07-jingluo-kongjian/code/main.js",
@@ -26234,7 +26234,7 @@
       "n": 8,
       "slug": "liuzhu-shijian",
       "title": "第 8 章 · 流注是一个闭环，时辰表是后人往环上刻的刻度",
-      "hanzi": 3639,
+      "hanzi": 7098,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/08-liuzhu-shijian/code/main.js",
@@ -26283,7 +26283,7 @@
       "n": 9,
       "slug": "jiepou-zhengyi",
       "title": "第 9 章 · 「找不到对应结构」是一个研究状态，不是一句结论",
-      "hanzi": 4095,
+      "hanzi": 7127,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/09-jiepou-zhengyi/code/main.js",
@@ -26332,7 +26332,7 @@
       "n": 10,
       "slug": "tupu-jianku",
       "title": "第 10 章 · 建库的最小单元不是一条经脉，而是一个三元组",
-      "hanzi": 4092,
+      "hanzi": 7060,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/10-tupu-jianku/code/main.js",
@@ -26381,7 +26381,7 @@
       "n": 1,
       "slug": "fenlei-dingwei",
       "title": "第 1 章 · 穴名、归经与定位是三套索引，没有一套能单独指认一个穴",
-      "hanzi": 2743,
+      "hanzi": 6710,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/01-fenlei-dingwei/code/main.js",
@@ -26430,7 +26430,7 @@
       "n": 2,
       "slug": "gudu-fencun",
       "title": "第 2 章 · 骨度分寸量的是比例不是长度，换个人身上的「一寸」就该换",
-      "hanzi": 2910,
+      "hanzi": 6732,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/02-gudu-fencun/code/main.js",
@@ -26479,7 +26479,7 @@
       "n": 3,
       "slug": "shou-san-yin",
       "title": "第 3 章 · 手三阴二十九穴的进针深度由解剖层次决定，从胸到指相差十五倍",
-      "hanzi": 2775,
+      "hanzi": 6809,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/03-shou-san-yin/code/main.js",
@@ -26528,7 +26528,7 @@
       "n": 4,
       "slug": "shou-san-yang",
       "title": "第 4 章 · 手三阳六十二穴的深度在肩线封顶，再往上一律改用方向",
-      "hanzi": 3195,
+      "hanzi": 7088,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/04-shou-san-yang/code/main.js",
@@ -26577,7 +26577,7 @@
       "n": 5,
       "slug": "zu-san-yang",
       "title": "第 5 章 · 足三阳九十一穴的深度按脊柱节段分档，不按肌肉厚薄",
-      "hanzi": 3138,
+      "hanzi": 6898,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/05-zu-san-yang/code/main.js",
@@ -26626,7 +26626,7 @@
       "n": 6,
       "slug": "zu-san-yin",
       "title": "第 6 章 · 足三阴四十五穴的最深处在小腿，越朝躯干反而越浅",
-      "hanzi": 3041,
+      "hanzi": 6769,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/06-zu-san-yin/code/main.js",
@@ -26675,7 +26675,7 @@
       "n": 7,
       "slug": "ren-du-xue",
       "title": "第 7 章 · 任督二十五穴共用一条正中线，深度让位给针尖的朝向",
-      "hanzi": 2996,
+      "hanzi": 6835,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/07-ren-du-xue/code/main.js",
@@ -26724,7 +26724,7 @@
       "n": 8,
       "slug": "jingwai-qixue",
       "title": "第 8 章 · 经外奇穴十八条编号背后是五十多个进针点",
-      "hanzi": 3008,
+      "hanzi": 6834,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/08-jingwai-qixue/code/main.js",
@@ -26773,7 +26773,7 @@
       "n": 9,
       "slug": "teding-xue",
       "title": "第 9 章 · 特定穴是同一批穴上越挂越多的牌子，不是六类并列的穴",
-      "hanzi": 3649,
+      "hanzi": 7072,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/09-teding-xue/code/main.js",
@@ -26822,7 +26822,7 @@
       "n": 10,
       "slug": "zhuzhi-guilv",
       "title": "第 10 章 · 主治规律是「穴在哪一段」与「病在哪一段」之间的一条接线规则",
-      "hanzi": 3122,
+      "hanzi": 7028,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/10-zhuzhi-guilv/code/main.js",
@@ -26871,7 +26871,7 @@
       "n": 11,
       "slug": "weixian-shendu",
       "title": "第 11 章 · 「不可深刺」是三种不同的禁令，混成一个深度上限就会在最危险处失灵",
-      "hanzi": 3038,
+      "hanzi": 7081,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/11-weixian-shendu/code/main.js",
@@ -26884,7 +26884,7 @@
           "gate": "node --test departments/03-zhenjiu/02-shuxue-xue/chapters/11-weixian-shendu/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 3,
+          "sharedTerms": 4,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -26920,7 +26920,7 @@
       "n": 12,
       "slug": "dingwei-sanwei",
       "title": "第 12 章 · 三维模型缺的不止深度：尺度、体位、深度三个量里缺了两个半",
-      "hanzi": 3512,
+      "hanzi": 6997,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/02-shuxue-xue/chapters/12-dingwei-sanwei/code/main.js",
@@ -26969,7 +26969,7 @@
       "n": 1,
       "slug": "lingshu-xuandu",
       "title": "第 1 章 · 《灵枢》不是针法手册，而是针道的总纲",
-      "hanzi": 3834,
+      "hanzi": 7057,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/03-zhenjiu-yiji-xuan/chapters/01-lingshu-xuandu/code/main.js",
@@ -27018,7 +27018,7 @@
       "n": 2,
       "slug": "suwen-nanjing",
       "title": "第 2 章 · 《素问》立治则，《难经》把治则算成补泻公式",
-      "hanzi": 4143,
+      "hanzi": 7010,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/03-zhenjiu-yiji-xuan/chapters/02-suwen-nanjing/code/main.js",
@@ -27067,7 +27067,7 @@
       "n": 3,
       "slug": "jia-yi-jing-suitang",
       "title": "第 3 章 · 《甲乙经》把穴编成目录，隋唐把针灸写进方书与医德",
-      "hanzi": 4261,
+      "hanzi": 7046,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/03-zhenjiu-yiji-xuan/chapters/03-jia-yi-jing-suitang/code/main.js",
@@ -27116,7 +27116,7 @@
       "n": 4,
       "slug": "songjinyuan",
       "title": "第 4 章 · 宋金元把针灸变成国家标准、时间表和一家之言",
-      "hanzi": 4278,
+      "hanzi": 7036,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/03-zhenjiu-yiji-xuan/chapters/04-songjinyuan/code/main.js",
@@ -27165,7 +27165,7 @@
       "n": 5,
       "slug": "mingqing",
       "title": "第 5 章 · 明清针灸的份量不在新穴新法，而在把经验编成可教的体例",
-      "hanzi": 4075,
+      "hanzi": 6983,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/03-zhenjiu-yiji-xuan/chapters/05-mingqing/code/main.js",
@@ -27214,7 +27214,7 @@
       "n": 6,
       "slug": "gefu",
       "title": "第 6 章 · 歌赋用押韵换来了记得住，代价是把异文压成一个说法",
-      "hanzi": 3906,
+      "hanzi": 7022,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/03-zhenjiu-yiji-xuan/chapters/06-gefu/code/main.js",
@@ -27263,7 +27263,7 @@
       "n": 7,
       "slug": "yian",
       "title": "第 7 章 · 医案留下的是一条决策链，不是一个成功率",
-      "hanzi": 3932,
+      "hanzi": 6997,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/03-zhenjiu-yiji-xuan/chapters/07-yian/code/main.js",
@@ -27312,7 +27312,7 @@
       "n": 8,
       "slug": "shuzihua-yuedu",
       "title": "第 8 章 · 检索能把找不到变成找得到太多，判断仍要回到原文",
-      "hanzi": 3909,
+      "hanzi": 7020,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/03-zhenjiu-yiji-xuan/chapters/08-shuzihua-yuedu/code/main.js",
@@ -27361,7 +27361,7 @@
       "n": 1,
       "slug": "gaishu-yuanyuan",
       "title": "第 1 章 · 名是新的，实是旧的，气功在《内经》里已经排进治法",
-      "hanzi": 4097,
+      "hanzi": 7011,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/04-qigong-xue/chapters/01-gaishu-yuanyuan/code/main.js",
@@ -27374,7 +27374,7 @@
           "gate": "node --test departments/03-zhenjiu/04-qigong-xue/chapters/01-gaishu-yuanyuan/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 0,
+          "sharedTerms": 1,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -27410,7 +27410,7 @@
       "n": 2,
       "slug": "lilun-jichu",
       "title": "第 2 章 · 调息写得最多，不等于调息最要紧",
-      "hanzi": 4097,
+      "hanzi": 8576,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/04-qigong-xue/chapters/02-lilun-jichu/code/main.js",
@@ -27459,7 +27459,7 @@
       "n": 3,
       "slug": "fanying-piancha",
       "title": "第 3 章 · 反应与偏差的分界不在感觉强弱，在能不能自己缓过来",
-      "hanzi": 4096,
+      "hanzi": 6924,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/04-qigong-xue/chapters/03-fanying-piancha/code/main.js",
@@ -27508,7 +27508,7 @@
       "n": 4,
       "slug": "jinggong-donggong",
       "title": "第 4 章 · 静功与动功的分界不在动不动，在由谁主导",
-      "hanzi": 3879,
+      "hanzi": 6966,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/04-qigong-xue/chapters/04-jinggong-donggong/code/main.js",
@@ -27557,7 +27557,7 @@
       "n": 5,
       "slug": "taiji-jianshen",
       "title": "第 5 章 · 太极拳是调身为主的动功：把动作放慢不叫练气功，把三调参数写出来才算",
-      "hanzi": 4169,
+      "hanzi": 6979,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/04-qigong-xue/chapters/05-taiji-jianshen/code/main.js",
@@ -27606,7 +27606,7 @@
       "n": 6,
       "slug": "bianzheng-shigong",
       "title": "第 6 章 · 辨证施功的落点是参数：同一张「放松功」的方子，四个证候要四种练法",
-      "hanzi": 4169,
+      "hanzi": 6925,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/04-qigong-xue/chapters/06-bianzheng-shigong/code/main.js",
@@ -27655,7 +27655,7 @@
       "n": 7,
       "slug": "yanjiu-zhiweibing",
       "title": "第 7 章 · 气功研究只敢说「可能」，治未病的建议却必须具体到今天练什么",
-      "hanzi": 4169,
+      "hanzi": 6925,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/04-qigong-xue/chapters/07-yanjiu-zhiweibing/code/main.js",
@@ -27704,7 +27704,7 @@
       "n": 1,
       "slug": "yuanliu-yuanli",
       "title": "第 1 章 · 推拿的疗效有通路，源流只是它的来路",
-      "hanzi": 3142,
+      "hanzi": 6885,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/01-yuanliu-yuanli/code/main.js",
@@ -27753,7 +27753,7 @@
       "n": 2,
       "slug": "shiyingzheng-fengxian",
       "title": "第 2 章 · 推拿能治什么，取决于它的作用落在哪一层",
-      "hanzi": 3152,
+      "hanzi": 6810,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/02-shiyingzheng-fengxian/code/main.js",
@@ -27802,7 +27802,7 @@
       "n": 3,
       "slug": "chengren-buwei",
       "title": "第 3 章 · 手法的名字记着力面，处方的效力记在顺序上",
-      "hanzi": 4168,
+      "hanzi": 7054,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/03-chengren-buwei/code/main.js",
@@ -27851,7 +27851,7 @@
       "n": 4,
       "slug": "xiaoer-tuina",
       "title": "第 4 章 · 小儿推拿换掉的不是穴位尺寸，是补泻的计量单位",
-      "hanzi": 3552,
+      "hanzi": 6970,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/04-xiaoer-tuina/code/main.js",
@@ -27900,7 +27900,7 @@
       "n": 5,
       "slug": "jizhu-tuina",
       "title": "第 5 章 · 脊柱手法的技术含量，一半在决定不做哪一手",
-      "hanzi": 4106,
+      "hanzi": 7030,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/05-jizhu-tuina/code/main.js",
@@ -27949,7 +27949,7 @@
       "n": 6,
       "slug": "jingjian-yaotui",
       "title": "第 6 章 · 病名换了九个，处方的骨架只有一套",
-      "hanzi": 4168,
+      "hanzi": 6977,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/06-jingjian-yaotui/code/main.js",
@@ -27998,7 +27998,7 @@
       "n": 7,
       "slug": "neike-fuke",
       "title": "第 7 章 · 内科妇科推拿的差别不在手法而在时程",
-      "hanzi": 3430,
+      "hanzi": 6718,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/07-neike-fuke/code/main.js",
@@ -28047,7 +28047,7 @@
       "n": 8,
       "slug": "lixue-celiang",
       "title": "第 8 章 · 手法剂量里频率可抄，力度只能自己校准",
-      "hanzi": 3037,
+      "hanzi": 6793,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/08-lixue-celiang/code/main.js",
@@ -28096,7 +28096,7 @@
       "n": 9,
       "slug": "liaoxiao-pingjia",
       "title": "第 9 章 · 手法不能设盲，疗效判据只能外置",
-      "hanzi": 3084,
+      "hanzi": 6858,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/09-liaoxiao-pingjia/code/main.js",
@@ -28109,7 +28109,7 @@
           "gate": "node --test departments/03-zhenjiu/05-tuina-xue/chapters/09-liaoxiao-pingjia/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 3,
+          "sharedTerms": 4,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -28145,7 +28145,7 @@
       "n": 10,
       "slug": "chufang-jilu",
       "title": "第 10 章 · 一份可复现的处方只由可判定字段构成",
-      "hanzi": 3119,
+      "hanzi": 6827,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/05-tuina-xue/chapters/10-chufang-jilu/code/main.js",
@@ -28194,7 +28194,7 @@
       "n": 1,
       "slug": "fenlei-yaoqiu",
       "title": "第 1 章 · 分类给的是坐标，手法给的是动作",
-      "hanzi": 3356,
+      "hanzi": 7233,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/06-tuina-shoufa-xue/chapters/01-fenlei-yaoqiu/code/main.js",
@@ -28243,7 +28243,7 @@
       "n": 2,
       "slug": "baidong-yizhichan",
       "title": "第 2 章 · 同属摆动类，一指禅与㨰法仍不能互替",
-      "hanzi": 3124,
+      "hanzi": 6987,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/06-tuina-shoufa-xue/chapters/02-baidong-yizhichan/code/main.js",
@@ -28292,7 +28292,7 @@
       "n": 3,
       "slug": "moca-jiya",
       "title": "第 3 章 · 同一个「推」字，在两类手法里是两个动作",
-      "hanzi": 3476,
+      "hanzi": 7083,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/06-tuina-shoufa-xue/chapters/03-moca-jiya/code/main.js",
@@ -28341,7 +28341,7 @@
       "n": 4,
       "slug": "zhendong-kouji",
       "title": "第 4 章 · 振动求透，叩击求响，两套节律两套判据",
-      "hanzi": 3510,
+      "hanzi": 7019,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/06-tuina-shoufa-xue/chapters/04-zhendong-kouji/code/main.js",
@@ -28390,7 +28390,7 @@
       "n": 5,
       "slug": "yundong-guanjie",
       "title": "第 5 章 · 关节的极限写在解剖里，不写在手感里",
-      "hanzi": 4096,
+      "hanzi": 7189,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/06-tuina-shoufa-xue/chapters/05-yundong-guanjie/code/main.js",
@@ -28439,7 +28439,7 @@
       "n": 6,
       "slug": "lixue-canshu",
       "title": "第 6 章 · 手法可测的只有力、频、时，剩下的交给手感",
-      "hanzi": 3698,
+      "hanzi": 7240,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/06-tuina-shoufa-xue/chapters/06-lixue-canshu/code/main.js",
@@ -28488,7 +28488,7 @@
       "n": 7,
       "slug": "xunlian-pingjia",
       "title": "第 7 章 · 合格线由训练史画出，不由当场表现画出",
-      "hanzi": 3834,
+      "hanzi": 7138,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/06-tuina-shoufa-xue/chapters/07-xunlian-pingjia/code/main.js",
@@ -28537,7 +28537,7 @@
       "n": 8,
       "slug": "biaozhun-guifan",
       "title": "第 8 章 · 规范能统一动作，统一不了「这一例该不该动手」",
-      "hanzi": 4083,
+      "hanzi": 7272,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/06-tuina-shoufa-xue/chapters/08-biaozhun-guifan/code/main.js",
@@ -28586,7 +28586,7 @@
       "n": 1,
       "slug": "gaishu-yuanliu",
       "title": "第 1 章 · 针与灸不是两门手艺，而是同一套刺激量学的两种实现",
-      "hanzi": 2858,
+      "hanzi": 6842,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/07-cifa-jiufa-xue/chapters/01-gaishu-yuanliu/code/main.js",
@@ -28635,7 +28635,7 @@
       "n": 2,
       "slug": "haozhen-cifa",
       "title": "第 2 章 · 毫针的功夫不在「扎进去」，而在四个能被人复核的动作上",
-      "hanzi": 3166,
+      "hanzi": 6848,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/07-cifa-jiufa-xue/chapters/02-haozhen-cifa/code/main.js",
@@ -28684,7 +28684,7 @@
       "n": 3,
       "slug": "neijing-nanjing",
       "title": "第 3 章 · 读经典不是背条文，是把一句话还原成一组能做的动作",
-      "hanzi": 3075,
+      "hanzi": 6857,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/07-cifa-jiufa-xue/chapters/03-neijing-nanjing/code/main.js",
@@ -28733,7 +28733,7 @@
       "n": 4,
       "slug": "jinzhenfu-dacheng",
       "title": "第 4 章 · 复式手法不是玄学，是把四个基本动作按层次与次数叠起来",
-      "hanzi": 3054,
+      "hanzi": 6885,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/07-cifa-jiufa-xue/chapters/04-jinzhenfu-dacheng/code/main.js",
@@ -28782,7 +28782,7 @@
       "n": 5,
       "slug": "jiufa",
       "title": "第 5 章 · 灸的功夫不在点火，而在把「量」变成别人能复核的壮与炷",
-      "hanzi": 3296,
+      "hanzi": 6872,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/07-cifa-jiufa-xue/chapters/05-jiufa/code/main.js",
@@ -28831,7 +28831,7 @@
       "n": 6,
       "slug": "tezhong-zhenfa",
       "title": "第 6 章 · 换一种针形，就换一整套适应证和一整套禁忌",
-      "hanzi": 3609,
+      "hanzi": 6850,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/07-cifa-jiufa-xue/chapters/06-tezhong-zhenfa/code/main.js",
@@ -28880,7 +28880,7 @@
       "n": 7,
       "slug": "weizhen-xitong",
       "title": "第 7 章 · 三套微针各把身体投影一次，投影规则不同，边界也不同",
-      "hanzi": 4080,
+      "hanzi": 6876,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/07-cifa-jiufa-xue/chapters/07-weizhen-xitong/code/main.js",
@@ -28929,7 +28929,7 @@
       "n": 8,
       "slug": "dianzhen-zhushe",
       "title": "第 8 章 · 电与药接上针之后，失手的性质就从「疼一下」变成「不可逆」",
-      "hanzi": 3640,
+      "hanzi": 6942,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/07-cifa-jiufa-xue/chapters/08-dianzhen-zhushe/code/main.js",
@@ -28978,7 +28978,7 @@
       "n": 9,
       "slug": "mailiao-ciliao",
       "title": "第 9 章 · 三种「让刺激留得久」的技术里，只有一种把东西留在了体内",
-      "hanzi": 3961,
+      "hanzi": 6977,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/07-cifa-jiufa-xue/chapters/09-mailiao-ciliao/code/main.js",
@@ -29027,7 +29027,7 @@
       "n": 10,
       "slug": "anquan-shuzihua",
       "title": "第 10 章 · 要害是解剖事实，不是风险清单上的最后一行",
-      "hanzi": 4094,
+      "hanzi": 6993,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/07-cifa-jiufa-xue/chapters/10-anquan-shuzihua/code/main.js",
@@ -29076,7 +29076,7 @@
       "n": 1,
       "slug": "zhiliao-yuanze",
       "title": "第 1 章 · 五条治疗原则不是五句口号，而是五次「能不能下针」的判定",
-      "hanzi": 4176,
+      "hanzi": 6955,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/01-zhiliao-yuanze/code/main.js",
@@ -29125,7 +29125,7 @@
       "n": 2,
       "slug": "zhenzhi-tedian-chufang",
       "title": "第 2 章 · 处方不是穴名清单，而是「辨经—选穴—刺灸法」三列必须自洽",
-      "hanzi": 3687,
+      "hanzi": 6882,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/02-zhenzhi-tedian-chufang/code/main.js",
@@ -29138,7 +29138,7 @@
           "gate": "node --test departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/02-zhenzhi-tedian-chufang/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 3,
+          "sharedTerms": 4,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -29174,7 +29174,7 @@
       "n": 3,
       "slug": "tedingxue-yingyong",
       "title": "第 3 章 · 特定穴是按条件检索的索引，不是「更重要的穴位」",
-      "hanzi": 3335,
+      "hanzi": 6892,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/03-tedingxue-yingyong/code/main.js",
@@ -29223,7 +29223,7 @@
       "n": 4,
       "slug": "toumina-tongzheng",
       "title": "第 4 章 · 痛证处方的骨架是「局部穴 ＋ 一条经的远端 ＋ 一个动作」",
-      "hanzi": 3396,
+      "hanzi": 6866,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/04-toumina-tongzheng/code/main.js",
@@ -29272,7 +29272,7 @@
       "n": 5,
       "slug": "neike-yi",
       "title": "第 5 章 · 内科前二十一个病证，先问「病在神还是病在形」",
-      "hanzi": 3698,
+      "hanzi": 6891,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/05-neike-yi/code/main.js",
@@ -29321,7 +29321,7 @@
       "n": 6,
       "slug": "neike-er",
       "title": "第 6 章 · 内科后二十一个病证，处方的主干是「募穴＋下合穴」",
-      "hanzi": 3356,
+      "hanzi": 6920,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/06-neike-er/code/main.js",
@@ -29370,7 +29370,7 @@
       "n": 7,
       "slug": "fuerke",
       "title": "第 7 章 · 妇儿科二十二证，一半在调周期，一半在调发育",
-      "hanzi": 3582,
+      "hanzi": 6911,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/07-fuerke/code/main.js",
@@ -29384,7 +29384,7 @@
         },
         "testText": {
           "sharedTerms": 4,
-          "sharedNumbers": 0,
+          "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -29419,7 +29419,7 @@
       "n": 8,
       "slug": "piwaike",
       "title": "第 8 章 · 皮外骨伤二十二证，先分清病在血分、在局部，还是在经筋",
-      "hanzi": 3642,
+      "hanzi": 6999,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/08-piwaike/code/main.js",
@@ -29468,7 +29468,7 @@
       "n": 9,
       "slug": "wuguan",
       "title": "第 9 章 · 五官十六证，先取最近的那个穴，再用一条远端经把火引下去",
-      "hanzi": 3576,
+      "hanzi": 7052,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/09-wuguan/code/main.js",
@@ -29517,7 +29517,7 @@
       "n": 10,
       "slug": "jizheng-qita",
       "title": "第 10 章 · 急症先保命再取穴，其他病证先问这一针在治什么",
-      "hanzi": 3403,
+      "hanzi": 7029,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/10-jizheng-qita/code/main.js",
@@ -29566,7 +29566,7 @@
       "n": 11,
       "slug": "zhiwuliu-zhu",
       "title": "第 11 章 · 时间针法算得出坐标，算不出疗效",
-      "hanzi": 3479,
+      "hanzi": 7133,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/11-zhiwuliu-zhu/code/main.js",
@@ -29579,7 +29579,7 @@
           "gate": "node --test departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/11-zhiwuliu-zhu/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 3,
+          "sharedTerms": 4,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -29615,7 +29615,7 @@
       "n": 12,
       "slug": "yanjiu-jinzhan",
       "title": "第 12 章 · 研究进展给的是地图，不是证据表",
-      "hanzi": 3052,
+      "hanzi": 6914,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/chapters/12-yanjiu-jinzhan/code/main.js",
@@ -30056,7 +30056,7 @@
       "n": 1,
       "slug": "xulun-dingwei",
       "title": "第 1 章 · 实验针灸学的分水岭不是技术，而是敢不敢把结论降级",
-      "hanzi": 3168,
+      "hanzi": 6905,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/01-xulun-dingwei/code/main.js",
@@ -30105,7 +30105,7 @@
       "n": 2,
       "slug": "shuxue-xingtai",
       "title": "第 2 章 · 穴位不是皮上的一个点，而是贯穿六层的立体接口",
-      "hanzi": 3953,
+      "hanzi": 6930,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/02-shuxue-xingtai/code/main.js",
@@ -30154,7 +30154,7 @@
       "n": 3,
       "slug": "jingluo-xianxiang",
       "title": "第 3 章 · 经络研究缺的不是现象，而是能把现象判死的对照",
-      "hanzi": 4170,
+      "hanzi": 6882,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/03-jingluo-xianxiang/code/main.js",
@@ -30203,7 +30203,7 @@
       "n": 4,
       "slug": "xiaoying-tedian",
       "title": "第 4 章 · 针灸的效应不是一条线，而是一族随状态漂移的曲线",
-      "hanzi": 4289,
+      "hanzi": 6906,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/04-xiaoying-tedian/code/main.js",
@@ -30216,7 +30216,7 @@
           "gate": "node --test departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/04-xiaoying-tedian/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 3,
+          "sharedTerms": 4,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -30252,7 +30252,7 @@
       "n": 5,
       "slug": "zhentong-jizhi",
       "title": "第 5 章 · 证据最厚的镇痛方向，恰恰最需要一套降级规则",
-      "hanzi": 4177,
+      "hanzi": 7043,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/05-zhentong-jizhi/code/main.js",
@@ -30301,7 +30301,7 @@
       "n": 6,
       "slug": "shenjing-tiaojie",
       "title": "第 6 章 · 神经系统研究最难的一步，是把「激活了」读成「起效了」",
-      "hanzi": 4157,
+      "hanzi": 6997,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/06-shenjing-tiaojie/code/main.js",
@@ -30315,7 +30315,7 @@
         },
         "testText": {
           "sharedTerms": 3,
-          "sharedNumbers": 0,
+          "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -30350,7 +30350,7 @@
       "n": 7,
       "slug": "neifen-mianyi",
       "title": "第 7 章 · 四个单元写得一样长，四块证据的分量却差着量级",
-      "hanzi": 4240,
+      "hanzi": 6812,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/07-neifen-mianyi/code/main.js",
@@ -30399,7 +30399,7 @@
       "n": 8,
       "slug": "xunhuan-huxi-xiaohua",
       "title": "第 8 章 · 三个系统共用一条判读纪律，比各自记住一串指标更有用",
-      "hanzi": 4209,
+      "hanzi": 6834,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/08-xunhuan-huxi-xiaohua/code/main.js",
@@ -30448,7 +30448,7 @@
       "n": 9,
       "slug": "miniao-shengzhi-yundong",
       "title": "第 9 章 · 四个系统篇幅几乎相等，证据厚薄却分成四档",
-      "hanzi": 4308,
+      "hanzi": 6791,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/09-miniao-shengzhi-yundong/code/main.js",
@@ -30497,7 +30497,7 @@
       "n": 10,
       "slug": "fangfa-moxing",
       "title": "第 10 章 · 技术章的价值不在会做，而在知道它会在哪里骗你",
-      "hanzi": 4207,
+      "hanzi": 7009,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/10-fangfa-moxing/code/main.js",
@@ -30546,7 +30546,7 @@
       "n": 11,
       "slug": "xunzheng-qianyan",
       "title": "第 11 章 · 收口的不是知识清单，而是说清每句话能撑多重的证据",
-      "hanzi": 4171,
+      "hanzi": 6944,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/10-shiyan-zhenjiu-xue/chapters/11-xunzheng-qianyan/code/main.js",
@@ -32653,7 +32653,7 @@
       "n": 1,
       "slug": "xulun",
       "title": "第 1 章 · 绪论不是开场白：它划定针灸学的边界、来路与读法",
-      "hanzi": 3732,
+      "hanzi": 6864,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/01-xulun/code/main.js",
@@ -32702,7 +32702,7 @@
       "n": 2,
       "slug": "jingluo-zonglun",
       "title": "第 2 章 · 经络不是线路图，是把脏腑与肢节接成闭环的规则",
-      "hanzi": 4169,
+      "hanzi": 6867,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/02-jingluo-zonglun/code/main.js",
@@ -32751,7 +32751,7 @@
       "n": 3,
       "slug": "shuxue-zonglun",
       "title": "第 3 章 · 腧穴的数目是历代校订出来的，不是一次定死的",
-      "hanzi": 3821,
+      "hanzi": 6877,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/03-shuxue-zonglun/code/main.js",
@@ -32800,7 +32800,7 @@
       "n": 4,
       "slug": "shoutaiyin-feijing",
       "title": "第 4 章 · 肺经十一穴：一条从胸走到拇指的经，先定属络再定穴",
-      "hanzi": 3698,
+      "hanzi": 6905,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/04-shoutaiyin-feijing/code/main.js",
@@ -32813,7 +32813,7 @@
           "gate": "node --test departments/03-zhenjiu/16-zhenjiu-xue/chapters/04-shoutaiyin-feijing/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 4,
+          "sharedTerms": 8,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -32849,7 +32849,7 @@
       "n": 5,
       "slug": "shouyangming-dachangjing",
       "title": "第 5 章 · 大肠经二十穴：把面口与肠腑拴在同一条经上的长线",
-      "hanzi": 3803,
+      "hanzi": 6822,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/05-shouyangming-dachangjing/code/main.js",
@@ -32898,7 +32898,7 @@
       "n": 6,
       "slug": "zuyangming-weijing",
       "title": "第 6 章 · 胃经的重量不在四十五穴，而在十四组可操作条目",
-      "hanzi": 3114,
+      "hanzi": 6871,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/06-zuyangming-weijing/code/main.js",
@@ -32947,7 +32947,7 @@
       "n": 7,
       "slug": "zutaiyin-pijing",
       "title": "第 7 章 · 脾经全部关键压在一个八寸的交叉点上",
-      "hanzi": 2873,
+      "hanzi": 6853,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/07-zutaiyin-pijing/code/main.js",
@@ -32996,7 +32996,7 @@
       "n": 8,
       "slug": "shoushaoyin-xinjing",
       "title": "第 8 章 · 心经九穴全在手臂上，病候却全在胸咽目",
-      "hanzi": 2973,
+      "hanzi": 6894,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/08-shoushaoyin-xinjing/code/main.js",
@@ -33045,7 +33045,7 @@
       "n": 9,
       "slug": "shoutaiyang-xiaochangjing",
       "title": "第 9 章 · 小肠经十九穴有七穴挤在肩胛区，主治的头一条却是耳",
-      "hanzi": 3018,
+      "hanzi": 6881,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/09-shoutaiyang-xiaochangjing/code/main.js",
@@ -33094,7 +33094,7 @@
       "n": 10,
       "slug": "zutaiyang-pangguangjing",
       "title": "第 10 章 · 六十七穴不是清单，是两条平行侧线加一张背俞索引",
-      "hanzi": 2987,
+      "hanzi": 6879,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/10-zutaiyang-pangguangjing/code/main.js",
@@ -33143,7 +33143,7 @@
       "n": 11,
       "slug": "zushaoyin-shenjing",
       "title": "第 11 章 · 二十七穴里只有十穴配得上独立条目",
-      "hanzi": 3450,
+      "hanzi": 6922,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/11-zushaoyin-shenjing/code/main.js",
@@ -33192,7 +33192,7 @@
       "n": 12,
       "slug": "shoujueyin-xinbaojing",
       "title": "第 12 章 · 九穴共用一条肌腱缝，红线却有八条",
-      "hanzi": 3052,
+      "hanzi": 6919,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/12-shoujueyin-xinbaojing/code/main.js",
@@ -33241,7 +33241,7 @@
       "n": 13,
       "slug": "shoushaoyang-sanjiaojing",
       "title": "第 13 章 · 二十三穴没有一条定位标记，只能顺着一条线读",
-      "hanzi": 3436,
+      "hanzi": 6969,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/13-shoushaoyang-sanjiaojing/code/main.js",
@@ -33290,7 +33290,7 @@
       "n": 14,
       "slug": "zushaoyang-danjing",
       "title": "第 14 章 · 四十四穴的取舍不在穴数，在五个身份",
-      "hanzi": 3576,
+      "hanzi": 6961,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/14-zushaoyang-danjing/code/main.js",
@@ -33339,7 +33339,7 @@
       "n": 15,
       "slug": "zujueyin-ganjing",
       "title": "第 15 章 · 十四穴七个有身份，另七个只占一行",
-      "hanzi": 3289,
+      "hanzi": 6968,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/15-zujueyin-ganjing/code/main.js",
@@ -33388,7 +33388,7 @@
       "n": 16,
       "slug": "dumai",
       "title": "第 16 章 · 督脉的效力与风险同出一处，都在棘突下那一道凹陷",
-      "hanzi": 3224,
+      "hanzi": 6979,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/16-dumai/code/main.js",
@@ -33437,7 +33437,7 @@
       "n": 17,
       "slug": "renmai",
       "title": "第 17 章 · 任脉二十四穴全靠软组织兜底，没有一块骨头替你挡针",
-      "hanzi": 3078,
+      "hanzi": 7023,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/17-renmai/code/main.js",
@@ -33486,7 +33486,7 @@
       "n": 18,
       "slug": "jingwai-qixue",
       "title": "第 18 章 · 经外奇穴的密度是全课最高，四十二个穴名只摊到五千字",
-      "hanzi": 2894,
+      "hanzi": 6967,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/18-jingwai-qixue/code/main.js",
@@ -33535,7 +33535,7 @@
       "n": 19,
       "slug": "cijiufa-zonglun",
       "title": "第 19 章 · 刺灸法总论的产物不是穴位表，而是一张能不能扎的清单",
-      "hanzi": 3389,
+      "hanzi": 6943,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/19-cijiufa-zonglun/code/main.js",
@@ -33584,7 +33584,7 @@
       "n": 20,
       "slug": "haozhen-cifa",
       "title": "第 20 章 · 毫针的风险不在扎错穴，在扎对了却扎过头",
-      "hanzi": 3729,
+      "hanzi": 6979,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/20-haozhen-cifa/code/main.js",
@@ -33633,7 +33633,7 @@
       "n": 21,
       "slug": "jiufa",
       "title": "第 21 章 · 灸法真正要记的不是几壮，而是以何为度",
-      "hanzi": 3591,
+      "hanzi": 7107,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/21-jiufa/code/main.js",
@@ -33682,7 +33682,7 @@
       "n": 22,
       "slug": "baguan-qita-cifa",
       "title": "第 22 章 · 这一章的主语不是穴位，而是器具的可调参数",
-      "hanzi": 3479,
+      "hanzi": 7033,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/22-baguan-qita-cifa/code/main.js",
@@ -33731,7 +33731,7 @@
       "n": 23,
       "slug": "zhiliao-zonglun",
       "title": "第 23 章 · 这一章不给穴位，只给把穴位连成方子的规则",
-      "hanzi": 3729,
+      "hanzi": 6961,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/23-zhiliao-zonglun/code/main.js",
@@ -33780,7 +33780,7 @@
       "n": 24,
       "slug": "tongzheng",
       "title": "第 24 章 · 八个痛证是同一张处方的八次填空",
-      "hanzi": 3574,
+      "hanzi": 7126,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/24-tongzheng/code/main.js",
@@ -33829,7 +33829,7 @@
       "n": 25,
       "slug": "neike-bingzheng",
       "title": "第 25 章 · 九十个证型压在二万二千字里，平均二百四十九字一个",
-      "hanzi": 3863,
+      "hanzi": 7113,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/25-neike-bingzheng/code/main.js",
@@ -33878,7 +33878,7 @@
       "n": 26,
       "slug": "fuer-bingzheng",
       "title": "第 26 章 · 妇儿科不按「科」分，按周期、胎位、发育三条轴分",
-      "hanzi": 3845,
+      "hanzi": 6891,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/26-fuer-bingzheng/code/main.js",
@@ -33927,7 +33927,7 @@
       "n": 27,
       "slug": "piwai-bingzheng",
       "title": "第 27 章 · 皮肤外科九病：皮损看得见，局部取穴就压过了循经",
-      "hanzi": 3592,
+      "hanzi": 6963,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/27-piwai-bingzheng/code/main.js",
@@ -33976,7 +33976,7 @@
       "n": 28,
       "slug": "wuguan-bingzheng",
       "title": "第 28 章 · 五官五病共用一条路径：局部开窍、远端引火下行，代价是引文全部悬空",
-      "hanzi": 3483,
+      "hanzi": 6982,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/28-wuguan-bingzheng/code/main.js",
@@ -34025,7 +34025,7 @@
       "n": 29,
       "slug": "jizheng-qita",
       "title": "第 29 章 · 急症八证写得最省：八张方共用内关，最薄的一节给了高热",
-      "hanzi": 3336,
+      "hanzi": 6907,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/29-jizheng-qita/code/main.js",
@@ -34074,7 +34074,7 @@
       "n": 30,
       "slug": "xiandai-yanjiu",
       "title": "第 30 章 · 现代研究章靠数字立论：75 个数字串，三条古籍只作背书",
-      "hanzi": 3593,
+      "hanzi": 6938,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/16-zhenjiu-xue/chapters/30-xiandai-yanjiu/code/main.js",
@@ -34123,7 +34123,7 @@
       "n": 1,
       "slug": "gaishu-yanbian",
       "title": "第 1 章 · 各家针灸学说考的是一套判据，不是一张人名表",
-      "hanzi": 3069,
+      "hanzi": 6840,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/01-gaishu-yanbian/code/main.js",
@@ -34172,7 +34172,7 @@
       "n": 2,
       "slug": "liupai-xingcheng",
       "title": "第 2 章 · 流派的判据是三根柱子，不是一张分类表",
-      "hanzi": 3786,
+      "hanzi": 6850,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/02-liupai-xingcheng/code/main.js",
@@ -34221,7 +34221,7 @@
       "n": 3,
       "slug": "neijing-sixiang",
       "title": "第 3 章 · 《内经》的针道是一条次序，不是一堆刺法",
-      "hanzi": 4093,
+      "hanzi": 6914,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/03-neijing-sixiang/code/main.js",
@@ -34270,7 +34270,7 @@
       "n": 4,
       "slug": "nanjing-shanghan",
       "title": "第 4 章 · 《难经》给穴立规矩，《伤寒论》给用针立次序",
-      "hanzi": 3975,
+      "hanzi": 6848,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/04-nanjing-shanghan/code/main.js",
@@ -34319,7 +34319,7 @@
       "n": 5,
       "slug": "jintang-yijia",
       "title": "第 5 章 · 晋唐的功劳在编书：体例、尺度与存佚",
-      "hanzi": 3971,
+      "hanzi": 6958,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/05-jintang-yijia/code/main.js",
@@ -34368,7 +34368,7 @@
       "n": 6,
       "slug": "songjinyuan-yijia",
       "title": "第 6 章 · 宋金元把穴定成标准，把时间算成取穴依据",
-      "hanzi": 4082,
+      "hanzi": 6982,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/06-songjinyuan-yijia/code/main.js",
@@ -34417,7 +34417,7 @@
       "n": 7,
       "slug": "mingdai-yijia",
       "title": "第 7 章 · 明代七家编的不是七种学说，是七种全书体例",
-      "hanzi": 4091,
+      "hanzi": 6897,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/07-mingdai-yijia/code/main.js",
@@ -34466,7 +34466,7 @@
       "n": 8,
       "slug": "qingdai-yijia",
       "title": "第 8 章 · 清代把针灸写成可查的书，也把手法排在认穴之前",
-      "hanzi": 4095,
+      "hanzi": 6921,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/08-qingdai-yijia/code/main.js",
@@ -34515,7 +34515,7 @@
       "n": 9,
       "slug": "jindai-yijia",
       "title": "第 9 章 · 近代把针灸搬进学校，也把它译成西医的语言",
-      "hanzi": 4097,
+      "hanzi": 6864,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/09-jindai-yijia/code/main.js",
@@ -34564,7 +34564,7 @@
       "n": 10,
       "slug": "dangdai-liupai",
       "title": "第 10 章 · 当代六家各把手法的某一个参数做成了可教的东西",
-      "hanzi": 4050,
+      "hanzi": 6880,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/10-dangdai-liupai/code/main.js",
@@ -34613,7 +34613,7 @@
       "n": 11,
       "slug": "linchuang-chuancheng",
       "title": "第 11 章 · 轴心从人换成法，手法一旦离人就丢了适应证",
-      "hanzi": 4092,
+      "hanzi": 7063,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/11-linchuang-chuancheng/code/main.js",
@@ -34662,7 +34662,7 @@
       "n": 12,
       "slug": "shuzihua-ai",
       "title": "第 12 章 · 谈数据的一章，引书最少，可计量的数值为零",
-      "hanzi": 4096,
+      "hanzi": 7107,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/chapters/12-shuzihua-ai/code/main.js",
@@ -34711,7 +34711,7 @@
       "n": 1,
       "slug": "gaishu-yanbian",
       "title": "第 1 章 · 功法的历史是把身体写成规矩的历史，写进去的只有规矩",
-      "hanzi": 3845,
+      "hanzi": 7050,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/01-gaishu-yanbian/code/main.js",
@@ -34760,7 +34760,7 @@
       "n": 2,
       "slug": "lilun-jichu",
       "title": "第 2 章 · 理论给的是练功的说法，不是练功的做法",
-      "hanzi": 3788,
+      "hanzi": 6994,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/02-lilun-jichu/code/main.js",
@@ -34809,7 +34809,7 @@
       "n": 3,
       "slug": "jiben-neirong",
       "title": "第 3 章 · 三调是一个环，不是一道先后工序",
-      "hanzi": 4066,
+      "hanzi": 7045,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/03-jiben-neirong/code/main.js",
@@ -34858,7 +34858,7 @@
       "n": 4,
       "slug": "gongli-guanxi",
       "title": "第 4 章 · 功力不是力气大，是力能一直落在同一个点上",
-      "hanzi": 3877,
+      "hanzi": 7026,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/04-gongli-guanxi/code/main.js",
@@ -34907,7 +34907,7 @@
       "n": 5,
       "slug": "yijinjing",
       "title": "第 5 章 · 十二势分的是筋的走向，不是动作的花样",
-      "hanzi": 4078,
+      "hanzi": 7101,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/05-yijinjing/code/main.js",
@@ -34956,7 +34956,7 @@
       "n": 6,
       "slug": "shaolin-neigong",
       "title": "第 6 章 · 少林内功把「力从足起」写成了一份可检查的姿势清单",
-      "hanzi": 4085,
+      "hanzi": 6999,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/06-shaolin-neigong/code/main.js",
@@ -35005,7 +35005,7 @@
       "n": 7,
       "slug": "wuqinxi",
       "title": "第 7 章 · 五禽戏的剂量写在一个「汗」字上，不写在分钟数上",
-      "hanzi": 4100,
+      "hanzi": 7103,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/07-wuqinxi/code/main.js",
@@ -35054,7 +35054,7 @@
       "n": 8,
       "slug": "baduanjin",
       "title": "第 8 章 · 八段锦的八句歌诀各给一个功效，没有一句给剂量",
-      "hanzi": 4139,
+      "hanzi": 7087,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/08-baduanjin/code/main.js",
@@ -35103,7 +35103,7 @@
       "n": 9,
       "slug": "liuzijue-qita",
       "title": "第 9 章 · 六字诀把剂量数成三十六次呼吸，而不是多少分钟",
-      "hanzi": 4170,
+      "hanzi": 7073,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/09-liuzijue-qita/code/main.js",
@@ -35152,7 +35152,7 @@
       "n": 10,
       "slug": "zhuanxiang-gongli",
       "title": "第 10 章 · 全书七成的带单位数值压在这一章，因为它练的是器物规格",
-      "hanzi": 4211,
+      "hanzi": 7112,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/10-zhuanxiang-gongli/code/main.js",
@@ -35201,7 +35201,7 @@
       "n": 11,
       "slug": "linchuang-yingyong",
       "title": "第 11 章 · 临床处方章的剂量最密，却一个阿拉伯数字也不用",
-      "hanzi": 4266,
+      "hanzi": 6980,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/11-linchuang-yingyong/code/main.js",
@@ -35250,7 +35250,7 @@
       "n": 12,
       "slug": "xiandai-shuzihua",
       "title": "第 12 章 · 数字化先量出角度与力，最后才轮到那个「意」",
-      "hanzi": 4292,
+      "hanzi": 6995,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/18-tuina-gongfa-xue/chapters/12-xiandai-shuzihua/code/main.js",
@@ -35299,7 +35299,7 @@
       "n": 1,
       "slug": "gaishu-tixi",
       "title": "第 1 章 · 推拿治疗学不是手法目录，是从辨证到疗效评定的一条链",
-      "hanzi": 3482,
+      "hanzi": 7018,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/01-gaishu-tixi/code/main.js",
@@ -35348,7 +35348,7 @@
       "n": 2,
       "slug": "zhiliao-jichu",
       "title": "第 2 章 · 处方里最虚的一格不是穴位，是刺激量",
-      "hanzi": 4000,
+      "hanzi": 6877,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/02-zhiliao-jichu/code/main.js",
@@ -35397,7 +35397,7 @@
       "n": 3,
       "slug": "jizhu-bingzheng",
       "title": "第 3 章 · 脊柱推拿的分水岭不在手法，在分型与禁忌",
-      "hanzi": 3752,
+      "hanzi": 7017,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/03-jizhu-bingzheng/code/main.js",
@@ -35446,7 +35446,7 @@
       "n": 4,
       "slug": "guguanjie-jinshang",
       "title": "第 4 章 · 关节与筋伤靠分期，不靠一次扳到位",
-      "hanzi": 3424,
+      "hanzi": 6984,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/04-guguanjie-jinshang/code/main.js",
@@ -35495,7 +35495,7 @@
       "n": 5,
       "slug": "neike-bingzheng",
       "title": "第 5 章 · 内科推拿卖的是症状缓解，不是治愈承诺",
-      "hanzi": 4046,
+      "hanzi": 6992,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/05-neike-bingzheng/code/main.js",
@@ -35509,7 +35509,7 @@
         },
         "testText": {
           "sharedTerms": 3,
-          "sharedNumbers": 0,
+          "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -35544,7 +35544,7 @@
       "n": 6,
       "slug": "fuke-bingzheng",
       "title": "第 6 章 · 妇科推拿的第一道工序不是通，是排除妊娠",
-      "hanzi": 3988,
+      "hanzi": 7179,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/06-fuke-bingzheng/code/main.js",
@@ -35593,7 +35593,7 @@
       "n": 7,
       "slug": "erke-bingzheng",
       "title": "第 7 章 · 小儿的剂量按次数给，成人的时长表搬不过来",
-      "hanzi": 3089,
+      "hanzi": 7002,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/07-erke-bingzheng/code/main.js",
@@ -35642,7 +35642,7 @@
       "n": 8,
       "slug": "wuguan-qita",
       "title": "第 8 章 · 五官三病，推拿只够得到功能那一层",
-      "hanzi": 3071,
+      "hanzi": 6848,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/08-wuguan-qita/code/main.js",
@@ -35691,7 +35691,7 @@
       "n": 9,
       "slug": "yundong-kangfu",
       "title": "第 9 章 · 运动损伤的手法表只有一张，日期表有四张",
-      "hanzi": 3112,
+      "hanzi": 6884,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/09-yundong-kangfu/code/main.js",
@@ -35705,7 +35705,7 @@
         },
         "testText": {
           "sharedTerms": 1,
-          "sharedNumbers": 0,
+          "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -35727,7 +35727,7 @@
       "status": {
         "code": "ok",
         "test": "ok",
-        "testText": "weak",
+        "testText": "ok",
         "output": "ok",
         "reuse": "none",
         "quiz": "ok"
@@ -35740,7 +35740,7 @@
       "n": 10,
       "slug": "anquan-yichang",
       "title": "第 10 章 · 推拿的安全事故几乎都不是手法问题，而是诊断问题",
-      "hanzi": 3442,
+      "hanzi": 6876,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/10-anquan-yichang/code/main.js",
@@ -35789,7 +35789,7 @@
       "n": 11,
       "slug": "xiandai-yanzheng",
       "title": "第 11 章 · 证据等级不决定推拿有没有效，只决定这句话能说多响",
-      "hanzi": 2957,
+      "hanzi": 6842,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/11-xiandai-yanzheng/code/main.js",
@@ -35838,7 +35838,7 @@
       "n": 12,
       "slug": "shuzihua-ai",
       "title": "第 12 章 · 设备能把手法变成数字，不能把数字变成判断",
-      "hanzi": 3677,
+      "hanzi": 6855,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/19-tuina-zhiliao-xue/chapters/12-shuzihua-ai/code/main.js",
@@ -35887,7 +35887,7 @@
       "n": 1,
       "slug": "fazhan-jianshi",
       "title": "第 1 章 · 小儿推拿的独立，不靠手法成熟，靠「儿科」先成为一门学问",
-      "hanzi": 3783,
+      "hanzi": 7121,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/01-fazhan-jianshi/code/main.js",
@@ -35936,7 +35936,7 @@
       "n": 2,
       "slug": "jichu-zhishi",
       "title": "第 2 章 · 小儿的生理决定手法上限，病理决定干预窗口",
-      "hanzi": 4069,
+      "hanzi": 7218,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/02-jichu-zhishi/code/main.js",
@@ -35985,7 +35985,7 @@
       "n": 3,
       "slug": "zhiliao-gaiyao",
       "title": "第 3 章 · 「轻快柔和」不是形容词，是一组可以交给学生的参数",
-      "hanzi": 4096,
+      "hanzi": 7076,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/03-zhiliao-gaiyao/code/main.js",
@@ -36034,7 +36034,7 @@
       "n": 4,
       "slug": "changyong-shoufa",
       "title": "第 4 章 · 八法的分界不在动作，而在「吸定点是否带动皮下」",
-      "hanzi": 3961,
+      "hanzi": 6958,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/04-changyong-shoufa/code/main.js",
@@ -36083,7 +36083,7 @@
       "n": 5,
       "slug": "teding-xue",
       "title": "第 5 章 · 特定穴的权威不来自引文，来自可复现的定位与次数",
-      "hanzi": 3793,
+      "hanzi": 7030,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/05-teding-xue/code/main.js",
@@ -36132,7 +36132,7 @@
       "n": 6,
       "slug": "feixi-bingzheng",
       "title": "第 6 章 · 肺系四病共用一个处方骨架，差别在「什么时候停」",
-      "hanzi": 4106,
+      "hanzi": 7155,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/06-feixi-bingzheng/code/main.js",
@@ -36181,7 +36181,7 @@
       "n": 7,
       "slug": "pixi-bingzheng",
       "title": "第 7 章 · 脾系六病是同一副脾胃的六个出口，补泻只差一个方向",
-      "hanzi": 4164,
+      "hanzi": 7070,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/07-pixi-bingzheng/code/main.js",
@@ -36230,7 +36230,7 @@
       "n": 8,
       "slug": "xinganxi-bingzheng",
       "title": "第 8 章 · 心肝系三病先排除再辨证，抽搐是唯一不能等的信号",
-      "hanzi": 4204,
+      "hanzi": 7118,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/08-xinganxi-bingzheng/code/main.js",
@@ -36279,7 +36279,7 @@
       "n": 9,
       "slug": "shenxi-wuguan",
       "title": "第 9 章 · 肾系与五官六病都卡在时间上，判的是到点没到点",
-      "hanzi": 4323,
+      "hanzi": 6885,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/09-shenxi-wuguan/code/main.js",
@@ -36328,7 +36328,7 @@
       "n": 10,
       "slug": "xinshenger-zabing",
       "title": "第 10 章 · 新生儿不是小一号的小儿，这一层先讲禁再讲法",
-      "hanzi": 3927,
+      "hanzi": 7145,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/10-xinshenger-zabing/code/main.js",
@@ -36377,7 +36377,7 @@
       "n": 11,
       "slug": "baojian-tuina",
       "title": "第 11 章 · 保健推拿不辨证，它判的是今天能不能做",
-      "hanzi": 3756,
+      "hanzi": 7109,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/11-baojian-tuina/code/main.js",
@@ -36426,7 +36426,7 @@
       "n": 12,
       "slug": "anquan-shuzihua",
       "title": "第 12 章 · 安全章一个次数都不给，它给的是红线与复核",
-      "hanzi": 4229,
+      "hanzi": 6882,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/20-xiaoer-tuina-xue/chapters/12-anquan-shuzihua/code/main.js",

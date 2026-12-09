@@ -6,7 +6,7 @@
   "courses": 189,
   "lectures": 2447,
   "linkedCourses": 142,
-  "linkedLectures": 2222,
+  "linkedLectures": 2223,
   "needsSegmentation": [
    "07-shanghanlun",
    "06-zhongyi-zhenggu-xue"
@@ -15831,9 +15831,9 @@
      },
      "textbook": [
       {
-       "no": 3,
-       "title": "经络腧穴理论的形成及学术发展",
-       "file": "textbooks/03-zhenjiu/01-jingluo-xue/02-第3章-经络腧穴理论的形成及学术发展.md"
+       "no": 7,
+       "title": "足太阴脾经（经脉循行·主治概要）",
+       "file": "textbooks/03-zhenjiu/01-jingluo-xue/06-第7章-足太阴脾经（经脉循行·主治概要）.md"
       }
      ],
      "linkedBy": "keyword",
@@ -17051,8 +17051,8 @@
    "textbookChapters": 14,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 8,
-   "unlinkedLectures": 4,
+   "linkedLectures": 9,
+   "unlinkedLectures": 3,
    "rows": [
     {
      "lectureNo": 1,
@@ -17142,9 +17142,15 @@
       "no": 5,
       "title": "内科前二十一个病证，先问「病在神还是病在形」"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 4,
+       "title": "针灸处方",
+       "file": "textbooks/03-zhenjiu/08-zhenjiu-zhiliao-xue/04-第4章-针灸处方.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "先问「",
      "unitEvidence": null
     },
     {

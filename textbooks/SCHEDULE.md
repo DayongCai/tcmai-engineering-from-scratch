@@ -122,7 +122,7 @@
 
 聚焦：经络腧穴—刺法灸法—针灸治疗 与推拿康复的完整链条
 
-学时覆盖：底本 87% → 含外源/手册 100% · 章 260（底本 248 + 外源 0）· 正文 429.2 万 · 占用学期 2–10 · 峰值周学时 14（第 4 学期）
+学时覆盖：底本 87% → 含外源/手册 100% · 章 260（底本 248 + 外源 0）· 正文 435.3 万 · 占用学期 2–10 · 峰值周学时 14（第 4 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -471,7 +471,7 @@
 | 临床中药学 `02-zhongyao/16-linchuang-zhongyaoxue` | `registry-meta-chars` | 源表 384,621 字 → meta 369,432 字（-15,189） |
 | 药事管理学 `02-zhongyao/18-yaoshi-guanli-xue` | `registry-meta-chars`, `chapters-short-decided` | 源表 414,676 字 → meta 429,647 字（+14,971）；教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存） |
 | 经络学 `03-zhenjiu/01-jingluo-xue` | `registry-meta-chars` | 源表 137,091 字 → meta 166,169 字（+29,078） |
-| 腧穴学 `03-zhenjiu/02-shuxue-xue` | `registry-meta-chars` | 源表 129,572 字 → meta 150,463 字（+20,891） |
+| 腧穴学 `03-zhenjiu/02-shuxue-xue` | `registry-meta-chars` | 源表 129,572 字 → meta 167,235 字（+37,663） |
 | 针灸医籍选 `03-zhenjiu/03-zhenjiu-yiji-xuan` | `registry-meta-chars` | 源表 208,975 字 → meta 202,375 字（-6,600） |
 | 中医气功学 `03-zhenjiu/04-qigong-xue` | `registry-meta-chars` | 源表 234,816 字 → meta 246,032 字（+11,216） |
 | 推拿学 `03-zhenjiu/05-tuina-xue` | `registry-meta-chars` | 源表 236,476 字 → meta 232,665 字（-3,811） |
