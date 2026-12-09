@@ -6,8 +6,8 @@
 |------|------|
 | 学科数 | 27（必修 27） |
 | 总学时 | 1494 |
-| 章节目标 | 348 |
-| 已建章节 | 348 |
+| 章节目标 | 349 |
+| 已建章节 | 349 |
 | 涉及学期 | 第2, 第3, 第4, 第5, 第6, 第7, 第8, 第9, 第10 |
 
 ## 学科清单
@@ -21,7 +21,7 @@
 | 05 | [中医养生学](05-zhongyi-yangsheng-xue/) | TCM Health Cultivation | Core | 3 | 54 | 8/8 | 体质养生→个性化推荐 / 生活处方→规则引擎 | ✅ |
 | 06 | [中医心理学](06-zhongyi-xinli-xue/) | TCM Psychology | Core | 4 | 54 | 8/8 | 情志辨证→情绪分类 NLP / 五志相胜→博弈模型 | ✅ |
 | 07 | [内科护理学](07-neike-huli-xue/) | Medical Nursing | Clinic | 5 | 90 | 14/14 | 护理诊断→本体推理 / 病情变化→时序预警 | ✅ |
-| 08 | [外科护理学](08-waike-huli-xue/) | Surgical Nursing | Clinic | 5 | 72 | 13/13 | 围手术期→流程编排 / 并发症→风险预测 | ✅ |
+| 08 | [外科护理学](08-waike-huli-xue/) | Surgical Nursing | Clinic | 5 | 72 | 14/14 | 围手术期→流程编排 / 并发症→风险预测 | ✅ |
 | 09 | [妇产科护理学](09-fuchanke-huli-xue/) | OB/GYN Nursing | Clinic | 6 | 54 | 16/16 | 产程→阶段状态机 / 母婴数据→联合建模 | ✅ |
 | 10 | [儿科护理学](10-erke-huli-xue/) | Pediatric Nursing | Clinic | 6 | 54 | 15/15 | 儿童生长发育→曲线拟合 / 用药剂量→体重规则 | ✅ |
 | 11 | [社区护理学](11-shequ-huli-xue/) | Community Nursing | Build | 6 | 54 | 8/8 | 家庭访视→路线优化 / 慢病管理→队列随访 | ✅ |

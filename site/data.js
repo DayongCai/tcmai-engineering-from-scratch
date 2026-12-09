@@ -106,11 +106,11 @@ window.TCMAI_DATA = {
   "counts": {
     "departments": 9,
     "subjects": 189,
-    "chapters": 2172,
+    "chapters": 2173,
     "hours": 11547,
     "semesters": 10,
     "stages": 5,
-    "chaptersBuilt": 2172,
+    "chaptersBuilt": 2173,
     "subjectsDone": 189,
     "subjectsWip": 0,
     "subjectsPlanned": 0,
@@ -668,7 +668,7 @@ window.TCMAI_DATA = {
       "stageTitle": "长",
       "years": "大三",
       "hours": 1593,
-      "chapters": 296,
+      "chapters": 297,
       "subjects": [
         {
           "slug": "08-jingui-yaolue",
@@ -5119,7 +5119,7 @@ window.TCMAI_DATA = {
       "focus": "中医护理特色技术 + 现代护理全科能力",
       "path": "departments/05-huli",
       "hours": 1494,
-      "chapters": 348,
+      "chapters": 349,
       "subjects": [
         {
           "n": 1,
@@ -5386,8 +5386,8 @@ window.TCMAI_DATA = {
           "semester": 5,
           "stage": "zhang",
           "hours": 72,
-          "chaptersTarget": 13,
-          "chaptersBuilt": 13,
+          "chaptersTarget": 14,
+          "chaptersBuilt": 14,
           "pct": 100,
           "status": "done",
           "glyph": "✅",
@@ -15304,6 +15304,12 @@ window.TCMAI_DATA = {
         "n": 13,
         "slug": "13-zhiliang-pingtai",
         "title": "质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险",
+        "status": "🚧"
+      },
+      {
+        "n": 14,
+        "slug": "14-jishu-anquan",
+        "title": "技术的对错不在动作漂亮，在边界守没守住",
         "status": "🚧"
       }
     ],
