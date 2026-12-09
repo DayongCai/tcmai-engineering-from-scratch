@@ -82692,7 +82692,7 @@
       "n": 7,
       "slug": "beiyesi-fenleiqiu",
       "title": "第 7 章 · 先验不是偏见，是还没看到数据时你唯一能拿出的东西",
-      "hanzi": 6895,
+      "hanzi": 7000,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/code/main.js",
@@ -82845,7 +82845,7 @@
       "n": 10,
       "slug": "jiangwei-yu-duliang",
       "title": "第 10 章 · 降维不是丢信息，是换一组能算距离的坐标",
-      "hanzi": 6852,
+      "hanzi": 6920,
       "deliver": {
         "code": {
           "path": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/code/main.js",

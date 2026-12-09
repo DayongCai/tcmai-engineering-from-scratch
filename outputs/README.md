@@ -17037,8 +17037,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 先验不是偏见，是还没看到数据时你唯一能拿出的东西 · 提示词 | — | 1035 | [`prompt-07-beiyesi-fenleiqiu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/prompt-07-beiyesi-fenleiqiu.md) |
-| skill | 先验不是偏见，是还没看到数据时你唯一能拿出的东西 | 先验不是偏见，是还没看到数据时你唯一能拿出的东西——按「贝叶斯决策：后验最大化 → 朴素贝叶斯：一个错误的假设，为什么好用 → 零概率与平滑 → 放松独立性：半朴素贝叶斯」走一遍本章判据 | 928 | [`skill-beiyesi-fenleiqiu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/skill-beiyesi-fenleiqiu.md) |
+| prompt | 先验不是偏见，是还没看到数据时你唯一能拿出的东西 · 提示词 | — | 1016 | [`prompt-07-beiyesi-fenleiqiu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/prompt-07-beiyesi-fenleiqiu.md) |
+| skill | 先验不是偏见，是还没看到数据时你唯一能拿出的东西 | 先验不是偏见，是还没看到数据时你唯一能拿出的东西——按「贝叶斯决策：后验最大化 → 朴素贝叶斯：一个错误的假设，为什么好用 → 零概率与平滑 → 放松独立性：半朴素贝叶斯」走一遍本章判据 | 909 | [`skill-beiyesi-fenleiqiu.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/skill-beiyesi-fenleiqiu.md) |
 
 #### 第 8 章 · 弱学习器不是凑数，是要它们错得不一样
 
@@ -17064,8 +17064,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 降维不是丢信息，是换一组能算距离的坐标 · 提示词 | — | 970 | [`prompt-10-jiangwei-yu-duliang.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/prompt-10-jiangwei-yu-duliang.md) |
-| skill | 降维不是丢信息，是换一组能算距离的坐标 | 降维不是丢信息，是换一组能算距离的坐标——按「维数灾难：距离为什么会失效 → PCA：最大化方差 = 最小化重构误差 → 核化 PCA 与流形学习 → 度量学习：让距离服从任务」走一遍本章判据 | 869 | [`skill-jiangwei-yu-duliang.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/skill-jiangwei-yu-duliang.md) |
+| prompt | 降维不是丢信息，是换一组能算距离的坐标 · 提示词 | — | 981 | [`prompt-10-jiangwei-yu-duliang.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/prompt-10-jiangwei-yu-duliang.md) |
+| skill | 降维不是丢信息，是换一组能算距离的坐标 | 降维不是丢信息，是换一组能算距离的坐标——按「维数灾难：距离为什么会失效 → PCA：最大化方差 = 最小化重构误差 → 核化 PCA 与流形学习 → 度量学习：让距离服从任务」走一遍本章判据 | 880 | [`skill-jiangwei-yu-duliang.md`](../departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/skill-jiangwei-yu-duliang.md) |
 
 #### 第 11 章 · 稀疏不是省参数，是把「不重要」变成可检验的零
 

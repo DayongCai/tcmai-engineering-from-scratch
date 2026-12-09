@@ -42169,14 +42169,14 @@
                   "file": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/prompt-07-beiyesi-fenleiqiu.md",
                   "title": "先验不是偏见，是还没看到数据时你唯一能拿出的东西 · 提示词",
                   "description": null,
-                  "chars": 1035
+                  "chars": 1016
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/16-jiqi-xuexi/chapters/07-beiyesi-fenleiqiu/outputs/skill-beiyesi-fenleiqiu.md",
                   "title": "先验不是偏见，是还没看到数据时你唯一能拿出的东西",
                   "description": "先验不是偏见，是还没看到数据时你唯一能拿出的东西——按「贝叶斯决策：后验最大化 → 朴素贝叶斯：一个错误的假设，为什么好用 → 零概率与平滑 → 放松独立性：半朴素贝叶斯」走一遍本章判据",
-                  "chars": 928
+                  "chars": 909
                 }
               ]
             },
@@ -42229,14 +42229,14 @@
                   "file": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/prompt-10-jiangwei-yu-duliang.md",
                   "title": "降维不是丢信息，是换一组能算距离的坐标 · 提示词",
                   "description": null,
-                  "chars": 970
+                  "chars": 981
                 },
                 {
                   "kind": "skill",
                   "file": "departments/07-zhineng/16-jiqi-xuexi/chapters/10-jiangwei-yu-duliang/outputs/skill-jiangwei-yu-duliang.md",
                   "title": "降维不是丢信息，是换一组能算距离的坐标",
                   "description": "降维不是丢信息，是换一组能算距离的坐标——按「维数灾难：距离为什么会失效 → PCA：最大化方差 = 最小化重构误差 → 核化 PCA 与流形学习 → 度量学习：让距离服从任务」走一遍本章判据",
-                  "chars": 869
+                  "chars": 880
                 }
               ]
             },
@@ -105385,7 +105385,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1035
+      "chars": 1016
     },
     {
       "dept": "智能系",
@@ -105400,7 +105400,7 @@
       "name": "beiyesi-fenleiqiu",
       "description": "先验不是偏见，是还没看到数据时你唯一能拿出的东西——按「贝叶斯决策：后验最大化 → 朴素贝叶斯：一个错误的假设，为什么好用 → 零概率与平滑 → 放松独立性：半朴素贝叶斯」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 928
+      "chars": 909
     },
     {
       "dept": "智能系",
@@ -105475,7 +105475,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 970
+      "chars": 981
     },
     {
       "dept": "智能系",
@@ -105490,7 +105490,7 @@
       "name": "jiangwei-yu-duliang",
       "description": "降维不是丢信息，是换一组能算距离的坐标——按「维数灾难：距离为什么会失效 → PCA：最大化方差 = 最小化重构误差 → 核化 PCA 与流形学习 → 度量学习：让距离服从任务」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 869
+      "chars": 880
     },
     {
       "dept": "智能系",
