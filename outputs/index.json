@@ -33988,14 +33988,14 @@
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/01-z131/outputs/prompt-01-z131.md",
                   "title": "好问题不是「某方有效吗」，而是能说出什么结果会让你认输 · 提示词",
                   "description": null,
-                  "chars": 1212
+                  "chars": 1233
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/01-z131/outputs/skill-z131.md",
                   "title": "好问题不是「某方有效吗」，而是能说出什么结果会让你认输",
                   "description": "好问题不是「某方有效吗」，而是能说出什么结果会让你认输——按「四个槽位：人群、干预、对照、结局 → 可证伪：先写下什么结果算「我错了」 → 主假设只能有一个，其余降级为次要 → 可行性：先用算术把题目杀掉一半」走一遍本章判据",
-                  "chars": 1090
+                  "chars": 1107
                 }
               ]
             },
@@ -34008,14 +34008,14 @@
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/02-z132/outputs/prompt-02-z132.md",
                   "title": "设计不是越严格越好，是能答你那个问题的那个 · 提示词",
                   "description": null,
-                  "chars": 966
+                  "chars": 1111
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/02-z132/outputs/skill-z132.md",
                   "title": "设计不是越严格越好，是能答你那个问题的那个",
                   "description": "设计不是越严格越好，是能答你那个问题的那个——按「三种设计各自回答什么问题 → 对照的四种形态，各有各的偏差 → 随机化怎么做才算数 → 单病例随机交叉：把 n=1 变成可检验」走一遍本章判据",
-                  "chars": 850
+                  "chars": 991
                 }
               ]
             },
@@ -34028,14 +34028,14 @@
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/03-z133/outputs/prompt-03-z133.md",
                   "title": "样本量不是越多越好，是够看清你要看的那点差 · 提示词",
                   "description": null,
-                  "chars": 1045
+                  "chars": 1066
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/03-z133/outputs/skill-z133.md",
                   "title": "样本量不是越多越好，是够看清你要看的那点差",
                   "description": "样本量不是越多越好，是够看清你要看的那点差——按「抽样：便利样本推断不了总体 → 样本量的三个输入与一个公式 → 率与均数：两套算法 → 失访与不依从：分母要膨胀」走一遍本章判据",
-                  "chars": 929
+                  "chars": 946
                 }
               ]
             },
@@ -34048,14 +34048,14 @@
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/04-z134/outputs/prompt-04-z134.md",
                   "title": "偏倚不是做错了，是把每一步都做对也还在 · 提示词",
                   "description": null,
-                  "chars": 1006
+                  "chars": 1077
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/04-z134/outputs/skill-z134.md",
                   "title": "偏倚不是做错了，是把每一步都做对也还在",
                   "description": "偏倚不是做错了，是把每一步都做对也还在——按「三类偏倚的分工 → 选择偏倚：入组、分组、随访 → 信息偏倚：盲法能挡什么，挡不住什么 → 混杂：分层、标准化与辛普森悖论」走一遍本章判据",
-                  "chars": 892
+                  "chars": 959
                 }
               ]
             },
@@ -34068,14 +34068,14 @@
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/05-z135/outputs/prompt-05-z135.md",
                   "title": "结局选错，检验再对也答错了题 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 998
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/05-z135/outputs/skill-z135.md",
                   "title": "结局选错，检验再对也答错了题",
                   "description": "结局选错，检验再对也答错了题——按「结局的三层：硬终点、替代终点、中间指标 → 替代终点要满足三个条件 → 主结局、次要结局与复合终点 → 量表：分数怎么变成结论」走一遍本章判据",
-                  "chars": 842
+                  "chars": 885
                 }
               ]
             },
@@ -34088,14 +34088,14 @@
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/06-z136/outputs/prompt-06-z136.md",
                   "title": "回归不是「控制变量」，是把混杂摊在桌面上 · 提示词",
                   "description": null,
-                  "chars": 844
+                  "chars": 865
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/06-z136/outputs/skill-z136.md",
                   "title": "回归不是「控制变量」，是把混杂摊在桌面上",
                   "description": "回归不是「控制变量」，是把混杂摊在桌面上——按「关联的三种读法 → 粗效应为什么会偏 → 回归在做什么 → 四个前提与它们被违反时的样子」走一遍本章判据",
-                  "chars": 729
+                  "chars": 746
                 }
               ]
             },
@@ -34108,14 +34108,14 @@
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/07-z137/outputs/prompt-07-z137.md",
                   "title": "二十个指标里总有一个 p<0.05，这不是发现 · 提示词",
                   "description": null,
-                  "chars": 1107
+                  "chars": 1128
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/07-z137/outputs/skill-z137.md",
                   "title": "二十个指标里总有一个 p<0.05，这不是发现",
                   "description": "二十个指标里总有一个 p<0.05，这不是发现——按「多重性的算术 → 校正方法：三档强度 → 哪些「多重」必须校正 → 显著与可复现之间隔着把握度」走一遍本章判据",
-                  "chars": 990
+                  "chars": 1007
                 }
               ]
             },
@@ -34128,14 +34128,14 @@
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/08-z138/outputs/prompt-08-z138.md",
                   "title": "方案书写在收第一例之前，因为收完之后它什么都改不了 · 提示词",
                   "description": null,
-                  "chars": 910
+                  "chars": 931
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/08-z138/outputs/skill-z138.md",
                   "title": "方案书写在收第一例之前，因为收完之后它什么都改不了",
                   "description": "方案书写在收第一例之前，因为收完之后它什么都改不了——按「方案书的骨架：十五项，缺一项都会在后面付费 → 伦理审查：三道各自独立的关 → 数据管理计划：从字段到锁库 → 监查与证据链」走一遍本章判据",
-                  "chars": 790
+                  "chars": 807
                 }
               ]
             }
@@ -34412,14 +34412,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/01-g1/outputs/prompt-01-g1.md",
                   "title": "公共管理的第一问不是效率，是授权 · 提示词",
                   "description": null,
-                  "chars": 854
+                  "chars": 875
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/01-g1/outputs/skill-g1.md",
                   "title": "公共管理的第一问不是效率，是授权",
                   "description": "公共管理的第一问不是效率，是授权——按「一个定义要挡得住三种误认 → 三问：谁授权、对谁负责、怎么评 → 公共性是一条谱系，不是一个开关 → 与企业管理的差别，收敛成三条」走一遍本章判据",
-                  "chars": 743
+                  "chars": 760
                 },
                 {
                   "kind": "prompt",
@@ -34446,14 +34446,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/02-g2/outputs/prompt-02-g2.md",
                   "title": "每一代理论都在修上一代的偏 · 提示词",
                   "description": null,
-                  "chars": 1056
+                  "chars": 1077
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/02-g2/outputs/skill-g2.md",
                   "title": "每一代理论都在修上一代的偏",
                   "description": "每一代理论都在修上一代的偏——按「二分：一个有用但不成立的假设 → 官僚制：效率的极致，也是信息的漏斗 → 行为与决策：人不是完全理性的执行器 → 新公共管理：把公民当顾客的收益与代价」走一遍本章判据",
-                  "chars": 948
+                  "chars": 965
                 },
                 {
                   "kind": "prompt",
@@ -34480,14 +34480,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/03-g3/outputs/prompt-03-g3.md",
                   "title": "组织图上是方块，运行中是接口 · 提示词",
                   "description": null,
-                  "chars": 913
+                  "chars": 934
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/03-g3/outputs/skill-g3.md",
                   "title": "组织图上是方块，运行中是接口",
                   "description": "组织图上是方块，运行中是接口——按「什么算公共组织：三个判据与四个类型 → 五种结构，五种病 → 条块：中国公共组织的真实运行轴 → 事业单位：一只脚在行政，一只脚在市场」走一遍本章判据",
-                  "chars": 804
+                  "chars": 821
                 },
                 {
                   "kind": "prompt",
@@ -34514,14 +34514,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/04-g4/outputs/prompt-04-g4.md",
                   "title": "政府的手伸到哪里，取决于失灵在哪里 · 提示词",
                   "description": null,
-                  "chars": 1008
+                  "chars": 1029
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/04-g4/outputs/skill-g4.md",
                   "title": "政府的手伸到哪里，取决于失灵在哪里",
                   "description": "政府的手伸到哪里，取决于失灵在哪里——按「市场失灵的五种形态 → 政府失灵：干预的成本很少被计入 → 配工具：强度要与失灵程度匹配 → 职能转变：从全能到有限，从审批到监管」走一遍本章判据",
-                  "chars": 896
+                  "chars": 913
                 },
                 {
                   "kind": "prompt",
@@ -34548,14 +34548,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/05-g5/outputs/prompt-05-g5.md",
                   "title": "政策分析不是写文件，是把取舍摆上桌 · 提示词",
                   "description": null,
-                  "chars": 953
+                  "chars": 974
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/05-g5/outputs/skill-g5.md",
                   "title": "政策分析不是写文件，是把取舍摆上桌",
                   "description": "政策分析不是写文件，是把取舍摆上桌——按「政策是什么：权威性的分配 → 阶段论：有用的地图，危险的地形 → 三种分析工具，各自的适用面 → 决策模型：真实选择是怎么发生的」走一遍本章判据",
-                  "chars": 841
+                  "chars": 858
                 },
                 {
                   "kind": "prompt",
@@ -34582,14 +34582,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/06-g6/outputs/prompt-06-g6.md",
                   "title": "决策的难处不是选对，是让人相信选得对 · 提示词",
                   "description": null,
-                  "chars": 908
+                  "chars": 929
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/06-g6/outputs/skill-g6.md",
                   "title": "决策的难处不是选对，是让人相信选得对",
                   "description": "决策的难处不是选对，是让人相信选得对——按「公共领导的三个额外约束 → 风格：从特质到情境，再到风险 → 决策的两条腿：科学性与民主性 → 失误的类型与责任的分配」走一遍本章判据",
-                  "chars": 795
+                  "chars": 812
                 },
                 {
                   "kind": "prompt",
@@ -34616,14 +34616,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/07-g7/outputs/prompt-07-g7.md",
                   "title": "编制是硬的，激励是软的，人夹在中间 · 提示词",
                   "description": null,
-                  "chars": 895
+                  "chars": 916
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/07-g7/outputs/skill-g7.md",
                   "title": "编制是硬的，激励是软的，人夹在中间",
                   "description": "编制是硬的，激励是软的，人夹在中间——按「三个硬约束，决定了一切 → 入口：考试录用解决了什么，又牺牲了什么 → 考核、晋升与流动 → 薪酬、激励与职称」走一遍本章判据",
-                  "chars": 783
+                  "chars": 800
                 },
                 {
                   "kind": "prompt",
@@ -34650,14 +34650,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/08-g8/outputs/prompt-08-g8.md",
                   "title": "预算是用数字写成的政策 · 提示词",
                   "description": null,
-                  "chars": 803
+                  "chars": 824
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/08-g8/outputs/skill-g8.md",
                   "title": "预算是用数字写成的政策",
                   "description": "预算是用数字写成的政策——按「支出为何只增不减，收入为何总不够用 → 预算的原则与类型 → 过程：为什么钱总在年底花完 → 政府间财政关系：事权、财权与转移支付」走一遍本章判据",
-                  "chars": 697
+                  "chars": 714
                 },
                 {
                   "kind": "prompt",
@@ -34684,14 +34684,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/09-g9/outputs/prompt-09-g9.md",
                   "title": "可及性不是距离，是最后一公里愿不愿意走 · 提示词",
                   "description": null,
-                  "chars": 897
+                  "chars": 918
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/09-g9/outputs/skill-g9.md",
                   "title": "可及性不是距离，是最后一公里愿不愿意走",
                   "description": "可及性不是距离，是最后一公里愿不愿意走——按「边界与标准：三个特征，三层均等 → 提供与生产可以分开 → 多元合作的三个失灵 → 质量、标准化与满意度」走一遍本章判据",
-                  "chars": 783
+                  "chars": 800
                 }
               ]
             },
@@ -34704,14 +34704,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/10-g10/outputs/prompt-10-g10.md",
                   "title": "能被考核的部分，总比重要的部分小 · 提示词",
                   "description": null,
-                  "chars": 914
+                  "chars": 894
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/10-g10/outputs/skill-g10.md",
                   "title": "能被考核的部分，总比重要的部分小",
                   "description": "能被考核的部分，总比重要的部分小——按「绩效管理是三个装置叠在一起 → 失真有四种，机理各不相同 → 可核查性有梯度，用法要跟着梯度走 → 测量有成本，成本要算进去」走一遍本章判据",
-                  "chars": 803
+                  "chars": 779
                 }
               ]
             },
@@ -34724,14 +34724,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/11-g11/outputs/prompt-11-g11.md",
                   "title": "应急能力不在响应速度，在平时攒下的余量 · 提示词",
                   "description": null,
-                  "chars": 939
+                  "chars": 1003
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/11-g11/outputs/skill-g11.md",
                   "title": "应急能力不在响应速度，在平时攒下的余量",
                   "description": "应急能力不在响应速度，在平时攒下的余量——按「什么算危机：三个判据，缺一不入 → 生命周期是四段，但很少按顺序走 → 信息不完备时，决策靠规则而不是靠直觉 → 余量要算出来，不能靠感觉」走一遍本章判据",
-                  "chars": 825
+                  "chars": 885
                 }
               ]
             },
@@ -34744,7 +34744,7 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/12-g12/outputs/prompt-12-g12.md",
                   "title": "数字化省下的是跑腿，不是判断 · 提示词",
                   "description": null,
-                  "chars": 913
+                  "chars": 917
                 },
                 {
                   "kind": "skill",
@@ -34764,14 +34764,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/13-g13/outputs/prompt-13-g13.md",
                   "title": "责任不是态度，是结构留给人的选择空间 · 提示词",
                   "description": null,
-                  "chars": 941
+                  "chars": 949
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/13-g13/outputs/skill-g13.md",
                   "title": "责任不是态度，是结构留给人的选择空间",
                   "description": "责任不是态度，是结构留给人的选择空间——按「责任有四种，冲突时没有通解 → 裁量必须存在，问题是怎么让它可问责 → 伦理困境有四种结构，不是一种 → 容错要成立，得同时满足三个前提」走一遍本章判据",
-                  "chars": 828
+                  "chars": 832
                 }
               ]
             },
@@ -34784,14 +34784,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/14-g14/outputs/prompt-14-g14.md",
                   "title": "卫生系统的三个目标，落地时是三本具体的账 · 提示词",
                   "description": null,
-                  "chars": 921
+                  "chars": 998
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/14-g14/outputs/skill-g14.md",
                   "title": "卫生系统的三个目标，落地时是三本具体的账",
                   "description": "卫生系统的三个目标，落地时是三本具体的账——按「四个目标，三对冲突 → 筹资：三方分担，各有各的失灵 → 支付方式决定行为，比文件更管用 → 资源配置：分级诊疗难在能力，不难在口号」走一遍本章判据",
-                  "chars": 806
+                  "chars": 879
                 }
               ]
             },
@@ -34804,14 +34804,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/15-g15/outputs/prompt-15-g15.md",
                   "title": "中医药治理难在标准与证据之间找位置 · 提示词",
                   "description": null,
-                  "chars": 952
+                  "chars": 1005
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/15-g15/outputs/skill-g15.md",
                   "title": "中医药治理难在标准与证据之间找位置",
                   "description": "中医药治理难在标准与证据之间找位置——按「治理对象分三层，混着管就会错位 → 能标准化的与不能标准化的，要分开处理 → 证据：当随机对照试验不适配时怎么办 → 价格与支付：技术劳务被低估，是结构问题」走一遍本章判据",
-                  "chars": 840
+                  "chars": 889
                 }
               ]
             },
@@ -34824,14 +34824,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/16-g16/outputs/prompt-16-g16.md",
                   "title": "基层的承载力，等于被交办的事项除以可用的人 · 提示词",
                   "description": null,
-                  "chars": 951
+                  "chars": 963
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/16-g16/outputs/skill-g16.md",
                   "title": "基层的承载力，等于被交办的事项除以可用的人",
                   "description": "基层的承载力，等于被交办的事项除以可用的人——按「基层有两个主体，不是一个 → 事项下沉有三种成本，只补一种就会失衡 → 信息要能上来，哨点才有意义 → 签约服务：签而不约的三个原因」走一遍本章判据",
-                  "chars": 835
+                  "chars": 843
                 }
               ]
             },
@@ -34844,14 +34844,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/17-g17/outputs/prompt-17-g17.md",
                   "title": "比较不是找最好的制度，是找条件的对应关系 · 提示词",
                   "description": null,
-                  "chars": 891
+                  "chars": 886
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/17-g17/outputs/skill-g17.md",
                   "title": "比较不是找最好的制度，是找条件的对应关系",
                   "description": "比较不是找最好的制度，是找条件的对应关系——按「比较研究有三种典型错误 → 三种体制类型是叠加的，不是替换的 → 改革的三条主线，各有各的前提 → 卫生体制比较的四个坐标」走一遍本章判据",
-                  "chars": 776
+                  "chars": 767
                 }
               ]
             },
@@ -34864,14 +34864,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/18-g18/outputs/prompt-18-g18.md",
                   "title": "智能系统能替代判断的搬运，替代不了判断的承担 · 提示词",
                   "description": null,
-                  "chars": 927
+                  "chars": 935
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/18-g18/outputs/skill-g18.md",
                   "title": "智能系统能替代判断的搬运，替代不了判断的承担",
                   "description": "智能系统能替代判断的搬运，替代不了判断的承担——按「技术站在三个位置，位置决定责任 → 行政场景的四个前提 → 偏差有三种形态，各有各的来源 → 智能教学平台：能替什么，不能替什么」走一遍本章判据",
-                  "chars": 810
+                  "chars": 814
                 }
               ]
             }
@@ -34892,14 +34892,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/prompt-01-m1.md",
                   "title": "管理不是把事做完，是让同样的力气换出不同的结果 · 提示词",
                   "description": null,
-                  "chars": 1062
+                  "chars": 1105
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/skill-m1.md",
                   "title": "管理不是把事做完，是让同样的力气换出不同的结果",
                   "description": "管理不是把事做完，是让同样的力气换出不同的结果——按「两个必须分开的词：效果与效率 → 五项职能不是五个科室 → 管理者做什么：十种角色与三种技能 → 管理学为什么不精确，以及不精确有什么用」走一遍本章判据",
-                  "chars": 944
+                  "chars": 983
                 },
                 {
                   "kind": "prompt",
@@ -34926,14 +34926,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/prompt-02-m2.md",
                   "title": "每一种\"最优解\"都是它那个年代的应急方案 · 提示词",
                   "description": null,
-                  "chars": 1066
+                  "chars": 1102
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/skill-m2.md",
                   "title": "每一种\"最优解\"都是它那个年代的应急方案",
                   "description": "每一种\"最优解\"都是它那个年代的应急方案——按「三次转向，各自回答一个不同的问题 → 从\"唯一最优\"到\"视情况而定\"：权变的收益与代价 → 理论丛林：学派为什么打不完 → 读任何一个理论，问三句话」走一遍本章判据",
-                  "chars": 951
+                  "chars": 983
                 },
                 {
                   "kind": "prompt",
@@ -34960,14 +34960,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/prompt-03-m3.md",
                   "title": "原理用来排除错误做法，方法才用来动手 · 提示词",
                   "description": null,
-                  "chars": 1108
+                  "chars": 1198
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/skill-m3.md",
                   "title": "原理用来排除错误做法，方法才用来动手",
                   "description": "原理用来排除错误做法，方法才用来动手——按「四条基本原理，各有各的战场 → 原理与制度的差别：制度可以抄，原理不能 → 五种管理方法，各自的失效条件 → 一次可复算的改进：把收益算出来」走一遍本章判据",
-                  "chars": 995
+                  "chars": 1081
                 },
                 {
                   "kind": "prompt",
@@ -34994,14 +34994,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/prompt-04-m4.md",
                   "title": "决策不是选最好的，是在信息不够时选一个能交代的 · 提示词",
                   "description": null,
-                  "chars": 1217
+                  "chars": 1193
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/skill-m4.md",
                   "title": "决策不是选最好的，是在信息不够时选一个能交代的",
                   "description": "决策不是选最好的，是在信息不够时选一个能交代的——按「完全理性是一个反事实前提 → 决策有程序，程序的第一步最容易错 → 群体决策：不是人多就对 → 三类偏差，决策者最该防的」走一遍本章判据",
-                  "chars": 1099
+                  "chars": 1071
                 },
                 {
                   "kind": "prompt",
@@ -35028,14 +35028,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/prompt-05-m5.md",
                   "title": "计划不是把目标写下来，是把目标拆到有人签字 · 提示词",
                   "description": null,
-                  "chars": 958
+                  "chars": 979
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/skill-m5.md",
                   "title": "计划不是把目标写下来，是把目标拆到有人签字",
                   "description": "计划不是把目标写下来，是把目标拆到有人签字——按「计划有层次，层次错位是最常见的病 → 目标分解是乘除，不是加减 → 可验收的目标长什么样 → 计划的方法：滚动、节点与预算」走一遍本章判据",
-                  "chars": 842
+                  "chars": 859
                 },
                 {
                   "kind": "prompt",
@@ -35062,14 +35062,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/06-m6/outputs/prompt-06-m6.md",
                   "title": "战略不是决定做什么，是决定不做什么 · 提示词",
                   "description": null,
-                  "chars": 977
+                  "chars": 1073
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/06-m6/outputs/skill-m6.md",
                   "title": "战略不是决定做什么，是决定不做什么",
                   "description": "战略不是决定做什么，是决定不做什么——按「战略只回答两个问题 → 外部分析：把\"五力\"翻译成医院语言 → 内部分析：优势要经得起四问 → 三种通用战略，在医院里的变形」走一遍本章判据",
-                  "chars": 865
+                  "chars": 957
                 },
                 {
                   "kind": "prompt",
@@ -35096,14 +35096,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/07-m7/outputs/prompt-07-m7.md",
                   "title": "组织图上的每一根线，都要有人能被叫来问 · 提示词",
                   "description": null,
-                  "chars": 1026
+                  "chars": 1037
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/07-m7/outputs/skill-m7.md",
                   "title": "组织图上的每一根线，都要有人能被叫来问",
                   "description": "组织图上的每一根线，都要有人能被叫来问——按「幅度与层级：一条可算的硬约束 → 部门化：按什么切，就得到什么行为 → 职权：直线、参谋，以及授权的四个动作 → 协调机制：六种，按复杂度递进」走一遍本章判据",
-                  "chars": 912
+                  "chars": 919
                 },
                 {
                   "kind": "prompt",
@@ -35130,14 +35130,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/08-m8/outputs/prompt-08-m8.md",
                   "title": "变革死在半路，文化活在细节 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 944
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/08-m8/outputs/skill-m8.md",
                   "title": "变革死在半路，文化活在细节",
                   "description": "变革死在半路，文化活在细节——按「阻力不是觉悟问题 → 解冻、变革、再冻结：最难的是解冻 → 变革失败的三笔账 → 文化：三个层次，只有最下面那层是真的」走一遍本章判据",
-                  "chars": 849
+                  "chars": 832
                 },
                 {
                   "kind": "prompt",
@@ -35164,14 +35164,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/09-m9/outputs/prompt-09-m9.md",
                   "title": "人力不是成本项，是唯一会自己决定出多少力的资源 · 提示词",
                   "description": null,
-                  "chars": 1112
+                  "chars": 1126
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/09-m9/outputs/skill-m9.md",
                   "title": "人力不是成本项，是唯一会自己决定出多少力的资源",
                   "description": "人力不是成本项，是唯一会自己决定出多少力的资源——按「三本账：编制、岗位与配比 → 工作分析：一切人力工作的地基 → 选人：先定标准，再定方法 → 育人与留人：培训的转化率才是问题」走一遍本章判据",
-                  "chars": 994
+                  "chars": 1004
                 },
                 {
                   "kind": "prompt",
@@ -35198,14 +35198,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/10-m10/outputs/prompt-10-m10.md",
                   "title": "领导不是让人听话，是让人在没有你的时候也肯多走一步 · 提示词",
                   "description": null,
-                  "chars": 996
+                  "chars": 1018
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/10-m10/outputs/skill-m10.md",
                   "title": "领导不是让人听话，是让人在没有你的时候也肯多走一步",
                   "description": "领导不是让人听话，是让人在没有你的时候也肯多走一步——按「五种权力，以及\"你为什么听他的\" → 特质、行为、权变：一段把自己否掉三次的历史 → 领导与管理：两件不同的事，挤在同一个岗位上 → 从交易到变革：领导作为一种关系」走一遍本章判据",
-                  "chars": 876
+                  "chars": 894
                 },
                 {
                   "kind": "prompt",
@@ -35232,14 +35232,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/11-m11/outputs/prompt-11-m11.md",
                   "title": "钱买到的是不反对，不是多做一点 · 提示词",
                   "description": null,
-                  "chars": 985
+                  "chars": 1007
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/11-m11/outputs/skill-m11.md",
                   "title": "钱买到的是不反对，不是多做一点",
                   "description": "钱买到的是不反对，不是多做一点——按「内容型理论：人到底在追什么 → 过程型理论：人怎么算这笔账 → 工作本身：最便宜也最容易被漏掉的激励源 → 把理论变成方案：四层结构」走一遍本章判据",
-                  "chars": 875
+                  "chars": 893
                 }
               ]
             },
@@ -35252,14 +35252,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/12-m12/outputs/prompt-12-m12.md",
                   "title": "说过了不等于传到了，传到了不等于懂了 · 提示词",
                   "description": null,
-                  "chars": 1072
+                  "chars": 1094
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/12-m12/outputs/skill-m12.md",
                   "title": "说过了不等于传到了，传到了不等于懂了",
                   "description": "说过了不等于传到了，传到了不等于懂了——按「一个模型，四道断点 → 通道丰富度：什么话不能发微信 → 结构化沟通：SBAR 与交接 → 冲突：先分类，再选手段」走一遍本章判据",
-                  "chars": 959
+                  "chars": 977
                 }
               ]
             },
@@ -35272,14 +35272,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/13-m13/outputs/prompt-13-m13.md",
                   "title": "控制不是抓住谁的错，是让偏差在还来得及的时候出现 · 提示词",
                   "description": null,
-                  "chars": 1041
+                  "chars": 1063
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/13-m13/outputs/skill-m13.md",
                   "title": "控制不是抓住谁的错，是让偏差在还来得及的时候出现",
                   "description": "控制不是抓住谁的错，是让偏差在还来得及的时候出现——按「三段控制：越靠前越便宜 → 控制的四步，以及两个失败点 → 指标会被人改：控制的反噬 → 把控制与考核分开」走一遍本章判据",
-                  "chars": 922
+                  "chars": 940
                 }
               ]
             },
@@ -35292,14 +35292,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/14-m14/outputs/prompt-14-m14.md",
                   "title": "创新不是想出新点子，是让新点子活着走出实验室 · 提示词",
                   "description": null,
-                  "chars": 1073
+                  "chars": 1095
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/14-m14/outputs/skill-m14.md",
                   "title": "创新不是想出新点子，是让新点子活着走出实验室",
                   "description": "创新不是想出新点子，是让新点子活着走出实验室——按「两种创新，一条曲线 → 五道关，五种死法 → 组织的创新条件 → 创业：在资源不足时把机会变成组织」走一遍本章判据",
-                  "chars": 956
+                  "chars": 974
                 }
               ]
             },
@@ -35312,14 +35312,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/15-m15/outputs/prompt-15-m15.md",
                   "title": "伦理不是不做坏事，是在没人看见且有好处时还选择不做 · 提示词",
                   "description": null,
-                  "chars": 1075
+                  "chars": 1097
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/15-m15/outputs/skill-m15.md",
                   "title": "伦理不是不做坏事，是在没人看见且有好处时还选择不做",
                   "description": "伦理不是不做坏事，是在没人看见且有好处时还选择不做——按「三种框架，三种问法 → 利益相关者：谁的利益要算进去 → 社会责任：先不作恶，再谈贡献 → 医疗伦理的四原则与管理接口」走一遍本章判据",
-                  "chars": 955
+                  "chars": 973
                 }
               ]
             },
@@ -35332,14 +35332,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/16-m16/outputs/prompt-16-m16.md",
                   "title": "信息化不是把纸搬到屏幕上，是让决策在数据到达的地方发生 · 提示词",
                   "description": null,
-                  "chars": 1153
+                  "chars": 1175
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/16-m16/outputs/skill-m16.md",
                   "title": "信息化不是把纸搬到屏幕上，是让决策在数据到达的地方发生",
                   "description": "信息化不是把纸搬到屏幕上，是让决策在数据到达的地方发生——按「数据、信息、知识：三层不是一个东西 → 系统谱系：用哪一层解决哪一层的问题 → 数字化三段：门槛不在技术，在权限 → 架构与治理：谁对数据负责」走一遍本章判据",
-                  "chars": 1031
+                  "chars": 1049
                 }
               ]
             },
@@ -35352,14 +35352,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/17-m17/outputs/prompt-17-m17.md",
                   "title": "中医院的难题不是要不要特色，是特色怎么被计量和付钱 · 提示词",
                   "description": null,
-                  "chars": 1127
+                  "chars": 1149
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/17-m17/outputs/skill-m17.md",
                   "title": "中医院的难题不是要不要特色，是特色怎么被计量和付钱",
                   "description": "中医院的难题不是要不要特色，是特色怎么被计量和付钱——按「机构谱系与法定框架 → 五组指标：特色怎么被计量 → 饮片与煎药：一条不能回溯的供应链 → 支付与院内分配：让特色能被付钱」走一遍本章判据",
-                  "chars": 1007
+                  "chars": 1025
                 }
               ]
             },
@@ -35372,14 +35372,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/18-m18/outputs/prompt-18-m18.md",
                   "title": "这门课真正的作业，是回去改一件你科室里的事 · 提示词",
                   "description": null,
-                  "chars": 990
+                  "chars": 1012
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/18-m18/outputs/skill-m18.md",
                   "title": "这门课真正的作业，是回去改一件你科室里的事",
                   "description": "这门课真正的作业，是回去改一件你科室里的事——按「这门课的结构：一条链，四个位面 → 读法：三遍 → 练法：把一个真实问题走完整条链 → 平台：数字现算，不手打」走一遍本章判据",
-                  "chars": 874
+                  "chars": 892
                 }
               ]
             }
@@ -35400,14 +35400,14 @@
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/01-p1/outputs/prompt-01-p1.md",
                   "title": "管理心理学测的不是人心，是判断的误差 · 提示词",
                   "description": null,
-                  "chars": 733
+                  "chars": 842
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/01-p1/outputs/skill-p1.md",
                   "title": "管理心理学测的不是人心，是判断的误差",
                   "description": "管理心理学测的不是人心，是判断的误差——按「研究对象是三层，不是「人心」 → 五环的链，每一环都有它的判据 → 与四门相邻学科的分工 → 四种方法，一条底线」走一遍本章判据",
-                  "chars": 629
+                  "chars": 734
                 }
               ]
             },
@@ -35420,14 +35420,14 @@
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/02-p2/outputs/prompt-02-p2.md",
                   "title": "霍桑实验真正证明的，是「被观察」本身会改变结果 · 提示词",
                   "description": null,
-                  "chars": 788
+                  "chars": 869
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/02-p2/outputs/skill-p2.md",
                   "title": "霍桑实验真正证明的，是「被观察」本身会改变结果",
                   "description": "霍桑实验真正证明的，是「被观察」本身会改变结果——按「三段实验，一次转向 → 三条理论支流，三种看人的方式 → 系统与社会认知：两个把「情境」放大的转向 → 中国的一支：本土资源与它的边界」走一遍本章判据",
-                  "chars": 679
+                  "chars": 756
                 }
               ]
             },
@@ -35440,14 +35440,14 @@
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/03-p3/outputs/prompt-03-p3.md",
                   "title": "每一种人性假设，都是一份事先写好的免责声明 · 提示词",
                   "description": null,
-                  "chars": 827
+                  "chars": 800
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/03-p3/outputs/skill-p3.md",
                   "title": "每一种人性假设，都是一份事先写好的免责声明",
                   "description": "每一种人性假设，都是一份事先写好的免责声明——按「假设不是描述，是设计前提 → 三份经典假设，三种制度形态 → 复杂人、文化人、道德人：三种补丁 → 中国式人性观：三条主线与一个提醒」走一遍本章判据",
-                  "chars": 720
+                  "chars": 689
                 }
               ]
             },
@@ -35460,14 +35460,14 @@
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/04-p4/outputs/prompt-04-p4.md",
                   "title": "选人不是挑最好的，是挑最不容易在这个岗位上失败的 · 提示词",
                   "description": null,
-                  "chars": 714
+                  "chars": 793
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/04-p4/outputs/skill-p4.md",
                   "title": "选人不是挑最好的，是挑最不容易在这个岗位上失败的",
                   "description": "选人不是挑最好的，是挑最不容易在这个岗位上失败的——按「能力：从「一个 g」到「岗位要什么」 → 气质与性格：先天的底色与后天的评价 → 测评：三个技术关口与两条法律底线 → 用人：把差异用在配置上，而不是筛子上」走一遍本章判据",
-                  "chars": 604
+                  "chars": 679
                 }
               ]
             },
@@ -35480,14 +35480,14 @@
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/05-p5/outputs/prompt-05-p5.md",
                   "title": "绩效评价评的从来不是绩效，是主管对绩效的记忆与解释 · 提示词",
                   "description": null,
-                  "chars": 783
+                  "chars": 886
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/05-p5/outputs/skill-p5.md",
                   "title": "绩效评价评的从来不是绩效，是主管对绩效的记忆与解释",
                   "description": "绩效评价评的从来不是绩效，是主管对绩效的记忆与解释——按「社会知觉：节省认知的代价 → 归因：从「发生了什么」到「为什么」 → 两种系统性偏差，与它们如何进入考核 → 印象管理：被评价者也在行动」走一遍本章判据",
-                  "chars": 672
+                  "chars": 771
                 }
               ]
             },
@@ -35500,14 +35500,14 @@
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/06-p6/outputs/prompt-06-p6.md",
                   "title": "满意度问卷测的是填表那一刻的情绪，不是员工会不会走 · 提示词",
                   "description": null,
-                  "chars": 796
+                  "chars": 853
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/06-p6/outputs/skill-p6.md",
                   "title": "满意度问卷测的是填表那一刻的情绪，不是员工会不会走",
                   "description": "满意度问卷测的是填表那一刻的情绪，不是员工会不会走——按「态度与行为之间，有一道缝 → 价值观：比态度更深的一层 → 工作满意度：定义、维度与它的边界 → 认同、承诺与敬业度：三种不同的黏性」走一遍本章判据",
-                  "chars": 685
+                  "chars": 738
                 }
               ]
             },
@@ -35520,14 +35520,14 @@
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/07-p7/outputs/prompt-07-p7.md",
                   "title": "要求员工「态度好」，是把一项成本从患者转给了员工 · 提示词",
                   "description": null,
-                  "chars": 757
+                  "chars": 875
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/07-p7/outputs/skill-p7.md",
                   "title": "要求员工「态度好」，是把一项成本从患者转给了员工",
                   "description": "要求员工「态度好」，是把一项成本从患者转给了员工——按「情绪是一种劳动 → 表层扮演与深层扮演：两种装，两种代价 → 耗竭：从情绪劳动到职业倦怠 → 调节与氛围：个体能做的与组织该做的」走一遍本章判据",
-                  "chars": 647
+                  "chars": 761
                 }
               ]
             },
@@ -35540,14 +35540,14 @@
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/08-p8/outputs/prompt-08-p8.md",
                   "title": "激励失效，几乎总是三处之一断了：不信、不值、不公平 · 提示词",
                   "description": null,
-                  "chars": 929
+                  "chars": 821
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/08-p8/outputs/skill-p8.md",
                   "title": "激励失效，几乎总是三处之一断了：不信、不值、不公平",
                   "description": "激励失效，几乎总是三处之一断了：不信、不值、不公平——按「动机的两种来源，与一个反直觉的发现 → 内容型：人缺什么 → 过程型：激励怎么发生 → 绩效的乘法结构：激励只是其中一项」走一遍本章判据",
-                  "chars": 818
+                  "chars": 706
                 }
               ]
             },
@@ -35560,14 +35560,14 @@
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/09-p9/outputs/prompt-09-p9.md",
                   "title": "团队不是人凑齐就有战斗力，群体先生产出来的是一套规范 · 提示词",
                   "description": null,
-                  "chars": 794
+                  "chars": 815
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/18-guanli-xinli-xue/chapters/09-p9/outputs/skill-p9.md",
                   "title": "团队不是人凑齐就有战斗力，群体先生产出来的是一套规范",
                   "description": "团队不是人凑齐就有战斗力，群体先生产出来的是一套规范——按「群体结构的三根柱子：规范、角色、地位 → 凝聚力是双面的 → 从众、顺从、服从：三种不同程度的放弃 → 助长与懈怠：人多了，出力反而少」走一遍本章判据",
-                  "chars": 682
+                  "chars": 699
                 }
               ]
             },
@@ -38631,14 +38631,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/01-g1/outputs/prompt-01-g1.md",
                   "title": "公共管理的第一问不是效率，是授权 · 提示词",
                   "description": null,
-                  "chars": 854
+                  "chars": 875
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/01-g1/outputs/skill-g1.md",
                   "title": "公共管理的第一问不是效率，是授权",
                   "description": "公共管理的第一问不是效率，是授权——按「一个定义要挡得住三种误认 → 三问：谁授权、对谁负责、怎么评 → 公共性是一条谱系，不是一个开关 → 与企业管理的差别，收敛成三条」走一遍本章判据",
-                  "chars": 743
+                  "chars": 760
                 },
                 {
                   "kind": "prompt",
@@ -38665,14 +38665,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/02-g2/outputs/prompt-02-g2.md",
                   "title": "每一代理论都在修上一代的偏 · 提示词",
                   "description": null,
-                  "chars": 1056
+                  "chars": 1077
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/02-g2/outputs/skill-g2.md",
                   "title": "每一代理论都在修上一代的偏",
                   "description": "每一代理论都在修上一代的偏——按「二分：一个有用但不成立的假设 → 官僚制：效率的极致，也是信息的漏斗 → 行为与决策：人不是完全理性的执行器 → 新公共管理：把公民当顾客的收益与代价」走一遍本章判据",
-                  "chars": 948
+                  "chars": 965
                 },
                 {
                   "kind": "prompt",
@@ -38699,14 +38699,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/03-g3/outputs/prompt-03-g3.md",
                   "title": "组织图上是方块，运行中是接口 · 提示词",
                   "description": null,
-                  "chars": 913
+                  "chars": 934
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/03-g3/outputs/skill-g3.md",
                   "title": "组织图上是方块，运行中是接口",
                   "description": "组织图上是方块，运行中是接口——按「什么算公共组织：三个判据与四个类型 → 五种结构，五种病 → 条块：中国公共组织的真实运行轴 → 事业单位：一只脚在行政，一只脚在市场」走一遍本章判据",
-                  "chars": 804
+                  "chars": 821
                 },
                 {
                   "kind": "prompt",
@@ -38733,14 +38733,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/04-g4/outputs/prompt-04-g4.md",
                   "title": "政府的手伸到哪里，取决于失灵在哪里 · 提示词",
                   "description": null,
-                  "chars": 1008
+                  "chars": 1029
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/04-g4/outputs/skill-g4.md",
                   "title": "政府的手伸到哪里，取决于失灵在哪里",
                   "description": "政府的手伸到哪里，取决于失灵在哪里——按「市场失灵的五种形态 → 政府失灵：干预的成本很少被计入 → 配工具：强度要与失灵程度匹配 → 职能转变：从全能到有限，从审批到监管」走一遍本章判据",
-                  "chars": 896
+                  "chars": 913
                 },
                 {
                   "kind": "prompt",
@@ -38767,14 +38767,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/05-g5/outputs/prompt-05-g5.md",
                   "title": "政策分析不是写文件，是把取舍摆上桌 · 提示词",
                   "description": null,
-                  "chars": 953
+                  "chars": 974
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/05-g5/outputs/skill-g5.md",
                   "title": "政策分析不是写文件，是把取舍摆上桌",
                   "description": "政策分析不是写文件，是把取舍摆上桌——按「政策是什么：权威性的分配 → 阶段论：有用的地图，危险的地形 → 三种分析工具，各自的适用面 → 决策模型：真实选择是怎么发生的」走一遍本章判据",
-                  "chars": 841
+                  "chars": 858
                 },
                 {
                   "kind": "prompt",
@@ -38801,14 +38801,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/06-g6/outputs/prompt-06-g6.md",
                   "title": "决策的难处不是选对，是让人相信选得对 · 提示词",
                   "description": null,
-                  "chars": 908
+                  "chars": 929
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/06-g6/outputs/skill-g6.md",
                   "title": "决策的难处不是选对，是让人相信选得对",
                   "description": "决策的难处不是选对，是让人相信选得对——按「公共领导的三个额外约束 → 风格：从特质到情境，再到风险 → 决策的两条腿：科学性与民主性 → 失误的类型与责任的分配」走一遍本章判据",
-                  "chars": 795
+                  "chars": 812
                 },
                 {
                   "kind": "prompt",
@@ -38835,14 +38835,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/07-g7/outputs/prompt-07-g7.md",
                   "title": "编制是硬的，激励是软的，人夹在中间 · 提示词",
                   "description": null,
-                  "chars": 895
+                  "chars": 916
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/07-g7/outputs/skill-g7.md",
                   "title": "编制是硬的，激励是软的，人夹在中间",
                   "description": "编制是硬的，激励是软的，人夹在中间——按「三个硬约束，决定了一切 → 入口：考试录用解决了什么，又牺牲了什么 → 考核、晋升与流动 → 薪酬、激励与职称」走一遍本章判据",
-                  "chars": 783
+                  "chars": 800
                 },
                 {
                   "kind": "prompt",
@@ -38869,14 +38869,14 @@
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/08-g8/outputs/prompt-08-g8.md",
                   "title": "预算是用数字写成的政策 · 提示词",
                   "description": null,
-                  "chars": 803
+                  "chars": 824
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/16-gonggong-guanli-xue/chapters/08-g8/outputs/skill-g8.md",
                   "title": "预算是用数字写成的政策",
                   "description": "预算是用数字写成的政策——按「支出为何只增不减，收入为何总不够用 → 预算的原则与类型 → 过程：为什么钱总在年底花完 → 政府间财政关系：事权、财权与转移支付」走一遍本章判据",
-                  "chars": 697
+                  "chars": 714
                 },
                 {
                   "kind": "prompt",
@@ -40083,14 +40083,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/prompt-01-m1.md",
                   "title": "管理不是把事做完，是让同样的力气换出不同的结果 · 提示词",
                   "description": null,
-                  "chars": 1062
+                  "chars": 1105
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/outputs/skill-m1.md",
                   "title": "管理不是把事做完，是让同样的力气换出不同的结果",
                   "description": "管理不是把事做完，是让同样的力气换出不同的结果——按「两个必须分开的词：效果与效率 → 五项职能不是五个科室 → 管理者做什么：十种角色与三种技能 → 管理学为什么不精确，以及不精确有什么用」走一遍本章判据",
-                  "chars": 944
+                  "chars": 983
                 },
                 {
                   "kind": "prompt",
@@ -40117,14 +40117,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/prompt-02-m2.md",
                   "title": "每一种\"最优解\"都是它那个年代的应急方案 · 提示词",
                   "description": null,
-                  "chars": 1066
+                  "chars": 1102
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/outputs/skill-m2.md",
                   "title": "每一种\"最优解\"都是它那个年代的应急方案",
                   "description": "每一种\"最优解\"都是它那个年代的应急方案——按「三次转向，各自回答一个不同的问题 → 从\"唯一最优\"到\"视情况而定\"：权变的收益与代价 → 理论丛林：学派为什么打不完 → 读任何一个理论，问三句话」走一遍本章判据",
-                  "chars": 951
+                  "chars": 983
                 },
                 {
                   "kind": "prompt",
@@ -40151,14 +40151,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/prompt-03-m3.md",
                   "title": "原理用来排除错误做法，方法才用来动手 · 提示词",
                   "description": null,
-                  "chars": 1108
+                  "chars": 1198
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/outputs/skill-m3.md",
                   "title": "原理用来排除错误做法，方法才用来动手",
                   "description": "原理用来排除错误做法，方法才用来动手——按「四条基本原理，各有各的战场 → 原理与制度的差别：制度可以抄，原理不能 → 五种管理方法，各自的失效条件 → 一次可复算的改进：把收益算出来」走一遍本章判据",
-                  "chars": 995
+                  "chars": 1081
                 },
                 {
                   "kind": "prompt",
@@ -40185,14 +40185,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/prompt-04-m4.md",
                   "title": "决策不是选最好的，是在信息不够时选一个能交代的 · 提示词",
                   "description": null,
-                  "chars": 1217
+                  "chars": 1193
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/outputs/skill-m4.md",
                   "title": "决策不是选最好的，是在信息不够时选一个能交代的",
                   "description": "决策不是选最好的，是在信息不够时选一个能交代的——按「完全理性是一个反事实前提 → 决策有程序，程序的第一步最容易错 → 群体决策：不是人多就对 → 三类偏差，决策者最该防的」走一遍本章判据",
-                  "chars": 1099
+                  "chars": 1071
                 },
                 {
                   "kind": "prompt",
@@ -40219,14 +40219,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/prompt-05-m5.md",
                   "title": "计划不是把目标写下来，是把目标拆到有人签字 · 提示词",
                   "description": null,
-                  "chars": 958
+                  "chars": 979
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/outputs/skill-m5.md",
                   "title": "计划不是把目标写下来，是把目标拆到有人签字",
                   "description": "计划不是把目标写下来，是把目标拆到有人签字——按「计划有层次，层次错位是最常见的病 → 目标分解是乘除，不是加减 → 可验收的目标长什么样 → 计划的方法：滚动、节点与预算」走一遍本章判据",
-                  "chars": 842
+                  "chars": 859
                 },
                 {
                   "kind": "prompt",
@@ -40253,14 +40253,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/06-m6/outputs/prompt-06-m6.md",
                   "title": "战略不是决定做什么，是决定不做什么 · 提示词",
                   "description": null,
-                  "chars": 977
+                  "chars": 1073
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/06-m6/outputs/skill-m6.md",
                   "title": "战略不是决定做什么，是决定不做什么",
                   "description": "战略不是决定做什么，是决定不做什么——按「战略只回答两个问题 → 外部分析：把\"五力\"翻译成医院语言 → 内部分析：优势要经得起四问 → 三种通用战略，在医院里的变形」走一遍本章判据",
-                  "chars": 865
+                  "chars": 957
                 },
                 {
                   "kind": "prompt",
@@ -40287,14 +40287,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/07-m7/outputs/prompt-07-m7.md",
                   "title": "组织图上的每一根线，都要有人能被叫来问 · 提示词",
                   "description": null,
-                  "chars": 1026
+                  "chars": 1037
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/07-m7/outputs/skill-m7.md",
                   "title": "组织图上的每一根线，都要有人能被叫来问",
                   "description": "组织图上的每一根线，都要有人能被叫来问——按「幅度与层级：一条可算的硬约束 → 部门化：按什么切，就得到什么行为 → 职权：直线、参谋，以及授权的四个动作 → 协调机制：六种，按复杂度递进」走一遍本章判据",
-                  "chars": 912
+                  "chars": 919
                 },
                 {
                   "kind": "prompt",
@@ -40321,14 +40321,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/08-m8/outputs/prompt-08-m8.md",
                   "title": "变革死在半路，文化活在细节 · 提示词",
                   "description": null,
-                  "chars": 957
+                  "chars": 944
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/08-m8/outputs/skill-m8.md",
                   "title": "变革死在半路，文化活在细节",
                   "description": "变革死在半路，文化活在细节——按「阻力不是觉悟问题 → 解冻、变革、再冻结：最难的是解冻 → 变革失败的三笔账 → 文化：三个层次，只有最下面那层是真的」走一遍本章判据",
-                  "chars": 849
+                  "chars": 832
                 },
                 {
                   "kind": "prompt",
@@ -40355,14 +40355,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/09-m9/outputs/prompt-09-m9.md",
                   "title": "人力不是成本项，是唯一会自己决定出多少力的资源 · 提示词",
                   "description": null,
-                  "chars": 1112
+                  "chars": 1126
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/09-m9/outputs/skill-m9.md",
                   "title": "人力不是成本项，是唯一会自己决定出多少力的资源",
                   "description": "人力不是成本项，是唯一会自己决定出多少力的资源——按「三本账：编制、岗位与配比 → 工作分析：一切人力工作的地基 → 选人：先定标准，再定方法 → 育人与留人：培训的转化率才是问题」走一遍本章判据",
-                  "chars": 994
+                  "chars": 1004
                 },
                 {
                   "kind": "prompt",
@@ -40389,14 +40389,14 @@
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/10-m10/outputs/prompt-10-m10.md",
                   "title": "领导不是让人听话，是让人在没有你的时候也肯多走一步 · 提示词",
                   "description": null,
-                  "chars": 996
+                  "chars": 1018
                 },
                 {
                   "kind": "skill",
                   "file": "departments/06-guanli/17-guanli-xue-jichu/chapters/10-m10/outputs/skill-m10.md",
                   "title": "领导不是让人听话，是让人在没有你的时候也肯多走一步",
                   "description": "领导不是让人听话，是让人在没有你的时候也肯多走一步——按「五种权力，以及\"你为什么听他的\" → 特质、行为、权变：一段把自己否掉三次的历史 → 领导与管理：两件不同的事，挤在同一个岗位上 → 从交易到变革：领导作为一种关系」走一遍本章判据",
-                  "chars": 876
+                  "chars": 894
                 },
                 {
                   "kind": "prompt",
@@ -95425,7 +95425,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1212
+      "chars": 1233
     },
     {
       "dept": "管理系",
@@ -95440,7 +95440,7 @@
       "name": "z131",
       "description": "好问题不是「某方有效吗」，而是能说出什么结果会让你认输——按「四个槽位：人群、干预、对照、结局 → 可证伪：先写下什么结果算「我错了」 → 主假设只能有一个，其余降级为次要 → 可行性：先用算术把题目杀掉一半」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1090
+      "chars": 1107
     },
     {
       "dept": "管理系",
@@ -95455,7 +95455,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 966
+      "chars": 1111
     },
     {
       "dept": "管理系",
@@ -95470,7 +95470,7 @@
       "name": "z132",
       "description": "设计不是越严格越好，是能答你那个问题的那个——按「三种设计各自回答什么问题 → 对照的四种形态，各有各的偏差 → 随机化怎么做才算数 → 单病例随机交叉：把 n=1 变成可检验」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 850
+      "chars": 991
     },
     {
       "dept": "管理系",
@@ -95485,7 +95485,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1045
+      "chars": 1066
     },
     {
       "dept": "管理系",
@@ -95500,7 +95500,7 @@
       "name": "z133",
       "description": "样本量不是越多越好，是够看清你要看的那点差——按「抽样：便利样本推断不了总体 → 样本量的三个输入与一个公式 → 率与均数：两套算法 → 失访与不依从：分母要膨胀」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 929
+      "chars": 946
     },
     {
       "dept": "管理系",
@@ -95515,7 +95515,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1006
+      "chars": 1077
     },
     {
       "dept": "管理系",
@@ -95530,7 +95530,7 @@
       "name": "z134",
       "description": "偏倚不是做错了，是把每一步都做对也还在——按「三类偏倚的分工 → 选择偏倚：入组、分组、随访 → 信息偏倚：盲法能挡什么，挡不住什么 → 混杂：分层、标准化与辛普森悖论」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 892
+      "chars": 959
     },
     {
       "dept": "管理系",
@@ -95545,7 +95545,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 951
+      "chars": 998
     },
     {
       "dept": "管理系",
@@ -95560,7 +95560,7 @@
       "name": "z135",
       "description": "结局选错，检验再对也答错了题——按「结局的三层：硬终点、替代终点、中间指标 → 替代终点要满足三个条件 → 主结局、次要结局与复合终点 → 量表：分数怎么变成结论」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 842
+      "chars": 885
     },
     {
       "dept": "管理系",
@@ -95575,7 +95575,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 844
+      "chars": 865
     },
     {
       "dept": "管理系",
@@ -95590,7 +95590,7 @@
       "name": "z136",
       "description": "回归不是「控制变量」，是把混杂摊在桌面上——按「关联的三种读法 → 粗效应为什么会偏 → 回归在做什么 → 四个前提与它们被违反时的样子」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 729
+      "chars": 746
     },
     {
       "dept": "管理系",
@@ -95605,7 +95605,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1107
+      "chars": 1128
     },
     {
       "dept": "管理系",
@@ -95620,7 +95620,7 @@
       "name": "z137",
       "description": "二十个指标里总有一个 p<0.05，这不是发现——按「多重性的算术 → 校正方法：三档强度 → 哪些「多重」必须校正 → 显著与可复现之间隔着把握度」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 990
+      "chars": 1007
     },
     {
       "dept": "管理系",
@@ -95635,7 +95635,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 910
+      "chars": 931
     },
     {
       "dept": "管理系",
@@ -95650,7 +95650,7 @@
       "name": "z138",
       "description": "方案书写在收第一例之前，因为收完之后它什么都改不了——按「方案书的骨架：十五项，缺一项都会在后面付费 → 伦理审查：三道各自独立的关 → 数据管理计划：从字段到锁库 → 监查与证据链」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 790
+      "chars": 807
     },
     {
       "dept": "管理系",
@@ -96025,7 +96025,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 854
+      "chars": 875
     },
     {
       "dept": "管理系",
@@ -96040,7 +96040,7 @@
       "name": "g1",
       "description": "公共管理的第一问不是效率，是授权——按「一个定义要挡得住三种误认 → 三问：谁授权、对谁负责、怎么评 → 公共性是一条谱系，不是一个开关 → 与企业管理的差别，收敛成三条」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 743
+      "chars": 760
     },
     {
       "dept": "管理系",
@@ -96055,7 +96055,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1056
+      "chars": 1077
     },
     {
       "dept": "管理系",
@@ -96070,7 +96070,7 @@
       "name": "g2",
       "description": "每一代理论都在修上一代的偏——按「二分：一个有用但不成立的假设 → 官僚制：效率的极致，也是信息的漏斗 → 行为与决策：人不是完全理性的执行器 → 新公共管理：把公民当顾客的收益与代价」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 948
+      "chars": 965
     },
     {
       "dept": "管理系",
@@ -96085,7 +96085,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 913
+      "chars": 934
     },
     {
       "dept": "管理系",
@@ -96100,7 +96100,7 @@
       "name": "g3",
       "description": "组织图上是方块，运行中是接口——按「什么算公共组织：三个判据与四个类型 → 五种结构，五种病 → 条块：中国公共组织的真实运行轴 → 事业单位：一只脚在行政，一只脚在市场」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 804
+      "chars": 821
     },
     {
       "dept": "管理系",
@@ -96115,7 +96115,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1008
+      "chars": 1029
     },
     {
       "dept": "管理系",
@@ -96130,7 +96130,7 @@
       "name": "g4",
       "description": "政府的手伸到哪里，取决于失灵在哪里——按「市场失灵的五种形态 → 政府失灵：干预的成本很少被计入 → 配工具：强度要与失灵程度匹配 → 职能转变：从全能到有限，从审批到监管」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 896
+      "chars": 913
     },
     {
       "dept": "管理系",
@@ -96145,7 +96145,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 953
+      "chars": 974
     },
     {
       "dept": "管理系",
@@ -96160,7 +96160,7 @@
       "name": "g5",
       "description": "政策分析不是写文件，是把取舍摆上桌——按「政策是什么：权威性的分配 → 阶段论：有用的地图，危险的地形 → 三种分析工具，各自的适用面 → 决策模型：真实选择是怎么发生的」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 841
+      "chars": 858
     },
     {
       "dept": "管理系",
@@ -96175,7 +96175,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 908
+      "chars": 929
     },
     {
       "dept": "管理系",
@@ -96190,7 +96190,7 @@
       "name": "g6",
       "description": "决策的难处不是选对，是让人相信选得对——按「公共领导的三个额外约束 → 风格：从特质到情境，再到风险 → 决策的两条腿：科学性与民主性 → 失误的类型与责任的分配」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 795
+      "chars": 812
     },
     {
       "dept": "管理系",
@@ -96205,7 +96205,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 895
+      "chars": 916
     },
     {
       "dept": "管理系",
@@ -96220,7 +96220,7 @@
       "name": "g7",
       "description": "编制是硬的，激励是软的，人夹在中间——按「三个硬约束，决定了一切 → 入口：考试录用解决了什么，又牺牲了什么 → 考核、晋升与流动 → 薪酬、激励与职称」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 783
+      "chars": 800
     },
     {
       "dept": "管理系",
@@ -96235,7 +96235,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 803
+      "chars": 824
     },
     {
       "dept": "管理系",
@@ -96250,7 +96250,7 @@
       "name": "g8",
       "description": "预算是用数字写成的政策——按「支出为何只增不减，收入为何总不够用 → 预算的原则与类型 → 过程：为什么钱总在年底花完 → 政府间财政关系：事权、财权与转移支付」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 697
+      "chars": 714
     },
     {
       "dept": "管理系",
@@ -96265,7 +96265,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 897
+      "chars": 918
     },
     {
       "dept": "管理系",
@@ -96280,7 +96280,7 @@
       "name": "g9",
       "description": "可及性不是距离，是最后一公里愿不愿意走——按「边界与标准：三个特征，三层均等 → 提供与生产可以分开 → 多元合作的三个失灵 → 质量、标准化与满意度」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 783
+      "chars": 800
     },
     {
       "dept": "管理系",
@@ -96295,7 +96295,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 914
+      "chars": 894
     },
     {
       "dept": "管理系",
@@ -96310,7 +96310,7 @@
       "name": "g10",
       "description": "能被考核的部分，总比重要的部分小——按「绩效管理是三个装置叠在一起 → 失真有四种，机理各不相同 → 可核查性有梯度，用法要跟着梯度走 → 测量有成本，成本要算进去」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 803
+      "chars": 779
     },
     {
       "dept": "管理系",
@@ -96325,7 +96325,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 939
+      "chars": 1003
     },
     {
       "dept": "管理系",
@@ -96340,7 +96340,7 @@
       "name": "g11",
       "description": "应急能力不在响应速度，在平时攒下的余量——按「什么算危机：三个判据，缺一不入 → 生命周期是四段，但很少按顺序走 → 信息不完备时，决策靠规则而不是靠直觉 → 余量要算出来，不能靠感觉」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 825
+      "chars": 885
     },
     {
       "dept": "管理系",
@@ -96355,7 +96355,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 913
+      "chars": 917
     },
     {
       "dept": "管理系",
@@ -96385,7 +96385,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 941
+      "chars": 949
     },
     {
       "dept": "管理系",
@@ -96400,7 +96400,7 @@
       "name": "g13",
       "description": "责任不是态度，是结构留给人的选择空间——按「责任有四种，冲突时没有通解 → 裁量必须存在，问题是怎么让它可问责 → 伦理困境有四种结构，不是一种 → 容错要成立，得同时满足三个前提」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 828
+      "chars": 832
     },
     {
       "dept": "管理系",
@@ -96415,7 +96415,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 921
+      "chars": 998
     },
     {
       "dept": "管理系",
@@ -96430,7 +96430,7 @@
       "name": "g14",
       "description": "卫生系统的三个目标，落地时是三本具体的账——按「四个目标，三对冲突 → 筹资：三方分担，各有各的失灵 → 支付方式决定行为，比文件更管用 → 资源配置：分级诊疗难在能力，不难在口号」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 806
+      "chars": 879
     },
     {
       "dept": "管理系",
@@ -96445,7 +96445,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 952
+      "chars": 1005
     },
     {
       "dept": "管理系",
@@ -96460,7 +96460,7 @@
       "name": "g15",
       "description": "中医药治理难在标准与证据之间找位置——按「治理对象分三层，混着管就会错位 → 能标准化的与不能标准化的，要分开处理 → 证据：当随机对照试验不适配时怎么办 → 价格与支付：技术劳务被低估，是结构问题」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 840
+      "chars": 889
     },
     {
       "dept": "管理系",
@@ -96475,7 +96475,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 951
+      "chars": 963
     },
     {
       "dept": "管理系",
@@ -96490,7 +96490,7 @@
       "name": "g16",
       "description": "基层的承载力，等于被交办的事项除以可用的人——按「基层有两个主体，不是一个 → 事项下沉有三种成本，只补一种就会失衡 → 信息要能上来，哨点才有意义 → 签约服务：签而不约的三个原因」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 835
+      "chars": 843
     },
     {
       "dept": "管理系",
@@ -96505,7 +96505,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 891
+      "chars": 886
     },
     {
       "dept": "管理系",
@@ -96520,7 +96520,7 @@
       "name": "g17",
       "description": "比较不是找最好的制度，是找条件的对应关系——按「比较研究有三种典型错误 → 三种体制类型是叠加的，不是替换的 → 改革的三条主线，各有各的前提 → 卫生体制比较的四个坐标」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 776
+      "chars": 767
     },
     {
       "dept": "管理系",
@@ -96535,7 +96535,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 927
+      "chars": 935
     },
     {
       "dept": "管理系",
@@ -96550,7 +96550,7 @@
       "name": "g18",
       "description": "智能系统能替代判断的搬运，替代不了判断的承担——按「技术站在三个位置，位置决定责任 → 行政场景的四个前提 → 偏差有三种形态，各有各的来源 → 智能教学平台：能替什么，不能替什么」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 810
+      "chars": 814
     },
     {
       "dept": "管理系",
@@ -96565,7 +96565,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1062
+      "chars": 1105
     },
     {
       "dept": "管理系",
@@ -96580,7 +96580,7 @@
       "name": "m1",
       "description": "管理不是把事做完，是让同样的力气换出不同的结果——按「两个必须分开的词：效果与效率 → 五项职能不是五个科室 → 管理者做什么：十种角色与三种技能 → 管理学为什么不精确，以及不精确有什么用」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 944
+      "chars": 983
     },
     {
       "dept": "管理系",
@@ -96595,7 +96595,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1066
+      "chars": 1102
     },
     {
       "dept": "管理系",
@@ -96610,7 +96610,7 @@
       "name": "m2",
       "description": "每一种\"最优解\"都是它那个年代的应急方案——按「三次转向，各自回答一个不同的问题 → 从\"唯一最优\"到\"视情况而定\"：权变的收益与代价 → 理论丛林：学派为什么打不完 → 读任何一个理论，问三句话」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 951
+      "chars": 983
     },
     {
       "dept": "管理系",
@@ -96625,7 +96625,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1108
+      "chars": 1198
     },
     {
       "dept": "管理系",
@@ -96640,7 +96640,7 @@
       "name": "m3",
       "description": "原理用来排除错误做法，方法才用来动手——按「四条基本原理，各有各的战场 → 原理与制度的差别：制度可以抄，原理不能 → 五种管理方法，各自的失效条件 → 一次可复算的改进：把收益算出来」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 995
+      "chars": 1081
     },
     {
       "dept": "管理系",
@@ -96655,7 +96655,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1217
+      "chars": 1193
     },
     {
       "dept": "管理系",
@@ -96670,7 +96670,7 @@
       "name": "m4",
       "description": "决策不是选最好的，是在信息不够时选一个能交代的——按「完全理性是一个反事实前提 → 决策有程序，程序的第一步最容易错 → 群体决策：不是人多就对 → 三类偏差，决策者最该防的」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1099
+      "chars": 1071
     },
     {
       "dept": "管理系",
@@ -96685,7 +96685,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 958
+      "chars": 979
     },
     {
       "dept": "管理系",
@@ -96700,7 +96700,7 @@
       "name": "m5",
       "description": "计划不是把目标写下来，是把目标拆到有人签字——按「计划有层次，层次错位是最常见的病 → 目标分解是乘除，不是加减 → 可验收的目标长什么样 → 计划的方法：滚动、节点与预算」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 842
+      "chars": 859
     },
     {
       "dept": "管理系",
@@ -96715,7 +96715,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 977
+      "chars": 1073
     },
     {
       "dept": "管理系",
@@ -96730,7 +96730,7 @@
       "name": "m6",
       "description": "战略不是决定做什么，是决定不做什么——按「战略只回答两个问题 → 外部分析：把\"五力\"翻译成医院语言 → 内部分析：优势要经得起四问 → 三种通用战略，在医院里的变形」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 865
+      "chars": 957
     },
     {
       "dept": "管理系",
@@ -96745,7 +96745,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1026
+      "chars": 1037
     },
     {
       "dept": "管理系",
@@ -96760,7 +96760,7 @@
       "name": "m7",
       "description": "组织图上的每一根线，都要有人能被叫来问——按「幅度与层级：一条可算的硬约束 → 部门化：按什么切，就得到什么行为 → 职权：直线、参谋，以及授权的四个动作 → 协调机制：六种，按复杂度递进」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 912
+      "chars": 919
     },
     {
       "dept": "管理系",
@@ -96775,7 +96775,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 957
+      "chars": 944
     },
     {
       "dept": "管理系",
@@ -96790,7 +96790,7 @@
       "name": "m8",
       "description": "变革死在半路，文化活在细节——按「阻力不是觉悟问题 → 解冻、变革、再冻结：最难的是解冻 → 变革失败的三笔账 → 文化：三个层次，只有最下面那层是真的」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 849
+      "chars": 832
     },
     {
       "dept": "管理系",
@@ -96805,7 +96805,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1112
+      "chars": 1126
     },
     {
       "dept": "管理系",
@@ -96820,7 +96820,7 @@
       "name": "m9",
       "description": "人力不是成本项，是唯一会自己决定出多少力的资源——按「三本账：编制、岗位与配比 → 工作分析：一切人力工作的地基 → 选人：先定标准，再定方法 → 育人与留人：培训的转化率才是问题」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 994
+      "chars": 1004
     },
     {
       "dept": "管理系",
@@ -96835,7 +96835,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 996
+      "chars": 1018
     },
     {
       "dept": "管理系",
@@ -96850,7 +96850,7 @@
       "name": "m10",
       "description": "领导不是让人听话，是让人在没有你的时候也肯多走一步——按「五种权力，以及\"你为什么听他的\" → 特质、行为、权变：一段把自己否掉三次的历史 → 领导与管理：两件不同的事，挤在同一个岗位上 → 从交易到变革：领导作为一种关系」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 876
+      "chars": 894
     },
     {
       "dept": "管理系",
@@ -96865,7 +96865,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 985
+      "chars": 1007
     },
     {
       "dept": "管理系",
@@ -96880,7 +96880,7 @@
       "name": "m11",
       "description": "钱买到的是不反对，不是多做一点——按「内容型理论：人到底在追什么 → 过程型理论：人怎么算这笔账 → 工作本身：最便宜也最容易被漏掉的激励源 → 把理论变成方案：四层结构」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 875
+      "chars": 893
     },
     {
       "dept": "管理系",
@@ -96895,7 +96895,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1072
+      "chars": 1094
     },
     {
       "dept": "管理系",
@@ -96910,7 +96910,7 @@
       "name": "m12",
       "description": "说过了不等于传到了，传到了不等于懂了——按「一个模型，四道断点 → 通道丰富度：什么话不能发微信 → 结构化沟通：SBAR 与交接 → 冲突：先分类，再选手段」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 959
+      "chars": 977
     },
     {
       "dept": "管理系",
@@ -96925,7 +96925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1041
+      "chars": 1063
     },
     {
       "dept": "管理系",
@@ -96940,7 +96940,7 @@
       "name": "m13",
       "description": "控制不是抓住谁的错，是让偏差在还来得及的时候出现——按「三段控制：越靠前越便宜 → 控制的四步，以及两个失败点 → 指标会被人改：控制的反噬 → 把控制与考核分开」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 922
+      "chars": 940
     },
     {
       "dept": "管理系",
@@ -96955,7 +96955,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1073
+      "chars": 1095
     },
     {
       "dept": "管理系",
@@ -96970,7 +96970,7 @@
       "name": "m14",
       "description": "创新不是想出新点子，是让新点子活着走出实验室——按「两种创新，一条曲线 → 五道关，五种死法 → 组织的创新条件 → 创业：在资源不足时把机会变成组织」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 956
+      "chars": 974
     },
     {
       "dept": "管理系",
@@ -96985,7 +96985,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1075
+      "chars": 1097
     },
     {
       "dept": "管理系",
@@ -97000,7 +97000,7 @@
       "name": "m15",
       "description": "伦理不是不做坏事，是在没人看见且有好处时还选择不做——按「三种框架，三种问法 → 利益相关者：谁的利益要算进去 → 社会责任：先不作恶，再谈贡献 → 医疗伦理的四原则与管理接口」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 955
+      "chars": 973
     },
     {
       "dept": "管理系",
@@ -97015,7 +97015,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1153
+      "chars": 1175
     },
     {
       "dept": "管理系",
@@ -97030,7 +97030,7 @@
       "name": "m16",
       "description": "信息化不是把纸搬到屏幕上，是让决策在数据到达的地方发生——按「数据、信息、知识：三层不是一个东西 → 系统谱系：用哪一层解决哪一层的问题 → 数字化三段：门槛不在技术，在权限 → 架构与治理：谁对数据负责」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1031
+      "chars": 1049
     },
     {
       "dept": "管理系",
@@ -97045,7 +97045,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1127
+      "chars": 1149
     },
     {
       "dept": "管理系",
@@ -97060,7 +97060,7 @@
       "name": "m17",
       "description": "中医院的难题不是要不要特色，是特色怎么被计量和付钱——按「机构谱系与法定框架 → 五组指标：特色怎么被计量 → 饮片与煎药：一条不能回溯的供应链 → 支付与院内分配：让特色能被付钱」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1007
+      "chars": 1025
     },
     {
       "dept": "管理系",
@@ -97075,7 +97075,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 990
+      "chars": 1012
     },
     {
       "dept": "管理系",
@@ -97090,7 +97090,7 @@
       "name": "m18",
       "description": "这门课真正的作业，是回去改一件你科室里的事——按「这门课的结构：一条链，四个位面 → 读法：三遍 → 练法：把一个真实问题走完整条链 → 平台：数字现算，不手打」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 874
+      "chars": 892
     },
     {
       "dept": "管理系",
@@ -97105,7 +97105,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 733
+      "chars": 842
     },
     {
       "dept": "管理系",
@@ -97120,7 +97120,7 @@
       "name": "p1",
       "description": "管理心理学测的不是人心，是判断的误差——按「研究对象是三层，不是「人心」 → 五环的链，每一环都有它的判据 → 与四门相邻学科的分工 → 四种方法，一条底线」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 629
+      "chars": 734
     },
     {
       "dept": "管理系",
@@ -97135,7 +97135,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 788
+      "chars": 869
     },
     {
       "dept": "管理系",
@@ -97150,7 +97150,7 @@
       "name": "p2",
       "description": "霍桑实验真正证明的，是「被观察」本身会改变结果——按「三段实验，一次转向 → 三条理论支流，三种看人的方式 → 系统与社会认知：两个把「情境」放大的转向 → 中国的一支：本土资源与它的边界」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 679
+      "chars": 756
     },
     {
       "dept": "管理系",
@@ -97165,7 +97165,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 827
+      "chars": 800
     },
     {
       "dept": "管理系",
@@ -97180,7 +97180,7 @@
       "name": "p3",
       "description": "每一种人性假设，都是一份事先写好的免责声明——按「假设不是描述，是设计前提 → 三份经典假设，三种制度形态 → 复杂人、文化人、道德人：三种补丁 → 中国式人性观：三条主线与一个提醒」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 720
+      "chars": 689
     },
     {
       "dept": "管理系",
@@ -97195,7 +97195,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 714
+      "chars": 793
     },
     {
       "dept": "管理系",
@@ -97210,7 +97210,7 @@
       "name": "p4",
       "description": "选人不是挑最好的，是挑最不容易在这个岗位上失败的——按「能力：从「一个 g」到「岗位要什么」 → 气质与性格：先天的底色与后天的评价 → 测评：三个技术关口与两条法律底线 → 用人：把差异用在配置上，而不是筛子上」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 604
+      "chars": 679
     },
     {
       "dept": "管理系",
@@ -97225,7 +97225,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 783
+      "chars": 886
     },
     {
       "dept": "管理系",
@@ -97240,7 +97240,7 @@
       "name": "p5",
       "description": "绩效评价评的从来不是绩效，是主管对绩效的记忆与解释——按「社会知觉：节省认知的代价 → 归因：从「发生了什么」到「为什么」 → 两种系统性偏差，与它们如何进入考核 → 印象管理：被评价者也在行动」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 672
+      "chars": 771
     },
     {
       "dept": "管理系",
@@ -97255,7 +97255,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 796
+      "chars": 853
     },
     {
       "dept": "管理系",
@@ -97270,7 +97270,7 @@
       "name": "p6",
       "description": "满意度问卷测的是填表那一刻的情绪，不是员工会不会走——按「态度与行为之间，有一道缝 → 价值观：比态度更深的一层 → 工作满意度：定义、维度与它的边界 → 认同、承诺与敬业度：三种不同的黏性」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 685
+      "chars": 738
     },
     {
       "dept": "管理系",
@@ -97285,7 +97285,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 757
+      "chars": 875
     },
     {
       "dept": "管理系",
@@ -97300,7 +97300,7 @@
       "name": "p7",
       "description": "要求员工「态度好」，是把一项成本从患者转给了员工——按「情绪是一种劳动 → 表层扮演与深层扮演：两种装，两种代价 → 耗竭：从情绪劳动到职业倦怠 → 调节与氛围：个体能做的与组织该做的」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 647
+      "chars": 761
     },
     {
       "dept": "管理系",
@@ -97315,7 +97315,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 929
+      "chars": 821
     },
     {
       "dept": "管理系",
@@ -97330,7 +97330,7 @@
       "name": "p8",
       "description": "激励失效，几乎总是三处之一断了：不信、不值、不公平——按「动机的两种来源，与一个反直觉的发现 → 内容型：人缺什么 → 过程型：激励怎么发生 → 绩效的乘法结构：激励只是其中一项」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 818
+      "chars": 706
     },
     {
       "dept": "管理系",
@@ -97345,7 +97345,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 794
+      "chars": 815
     },
     {
       "dept": "管理系",
@@ -97360,7 +97360,7 @@
       "name": "p9",
       "description": "团队不是人凑齐就有战斗力，群体先生产出来的是一套规范——按「群体结构的三根柱子：规范、角色、地位 → 凝聚力是双面的 → 从众、顺从、服从：三种不同程度的放弃 → 助长与懈怠：人多了，出力反而少」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 682
+      "chars": 699
     },
     {
       "dept": "管理系",

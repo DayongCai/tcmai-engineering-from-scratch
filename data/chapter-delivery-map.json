@@ -66414,7 +66414,7 @@
       "n": 1,
       "slug": "z131",
       "title": "第 1 章 · 好问题不是「某方有效吗」，而是能说出什么结果会让你认输",
-      "hanzi": 3020,
+      "hanzi": 6856,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/01-z131/code/main.js",
@@ -66463,7 +66463,7 @@
       "n": 2,
       "slug": "z132",
       "title": "第 2 章 · 设计不是越严格越好，是能答你那个问题的那个",
-      "hanzi": 2916,
+      "hanzi": 6773,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/02-z132/code/main.js",
@@ -66512,7 +66512,7 @@
       "n": 3,
       "slug": "z133",
       "title": "第 3 章 · 样本量不是越多越好，是够看清你要看的那点差",
-      "hanzi": 2762,
+      "hanzi": 6775,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/03-z133/code/main.js",
@@ -66561,7 +66561,7 @@
       "n": 4,
       "slug": "z134",
       "title": "第 4 章 · 偏倚不是做错了，是把每一步都做对也还在",
-      "hanzi": 2821,
+      "hanzi": 6793,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/04-z134/code/main.js",
@@ -66610,7 +66610,7 @@
       "n": 5,
       "slug": "z135",
       "title": "第 5 章 · 结局选错，检验再对也答错了题",
-      "hanzi": 2805,
+      "hanzi": 6767,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/05-z135/code/main.js",
@@ -66659,7 +66659,7 @@
       "n": 6,
       "slug": "z136",
       "title": "第 6 章 · 回归不是「控制变量」，是把混杂摊在桌面上",
-      "hanzi": 2802,
+      "hanzi": 6726,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/06-z136/code/main.js",
@@ -66708,7 +66708,7 @@
       "n": 7,
       "slug": "z137",
       "title": "第 7 章 · 二十个指标里总有一个 p<0.05，这不是发现",
-      "hanzi": 2781,
+      "hanzi": 6715,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/07-z137/code/main.js",
@@ -66757,7 +66757,7 @@
       "n": 8,
       "slug": "z138",
       "title": "第 8 章 · 方案书写在收第一例之前，因为收完之后它什么都改不了",
-      "hanzi": 2793,
+      "hanzi": 6791,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/13-linchuang-keyan-fangfa/chapters/08-z138/code/main.js",
@@ -67394,7 +67394,7 @@
       "n": 1,
       "slug": "g1",
       "title": "第 1 章 · 公共管理的第一问不是效率，是授权",
-      "hanzi": 3152,
+      "hanzi": 7002,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/01-g1/code/main.js",
@@ -67443,7 +67443,7 @@
       "n": 2,
       "slug": "g2",
       "title": "第 2 章 · 每一代理论都在修上一代的偏",
-      "hanzi": 2981,
+      "hanzi": 7146,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/02-g2/code/main.js",
@@ -67492,7 +67492,7 @@
       "n": 3,
       "slug": "g3",
       "title": "第 3 章 · 组织图上是方块，运行中是接口",
-      "hanzi": 2903,
+      "hanzi": 6989,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/03-g3/code/main.js",
@@ -67541,7 +67541,7 @@
       "n": 4,
       "slug": "g4",
       "title": "第 4 章 · 政府的手伸到哪里，取决于失灵在哪里",
-      "hanzi": 2887,
+      "hanzi": 6988,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/04-g4/code/main.js",
@@ -67590,7 +67590,7 @@
       "n": 5,
       "slug": "g5",
       "title": "第 5 章 · 政策分析不是写文件，是把取舍摆上桌",
-      "hanzi": 2846,
+      "hanzi": 7037,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/05-g5/code/main.js",
@@ -67639,7 +67639,7 @@
       "n": 6,
       "slug": "g6",
       "title": "第 6 章 · 决策的难处不是选对，是让人相信选得对",
-      "hanzi": 2800,
+      "hanzi": 7032,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/06-g6/code/main.js",
@@ -67688,7 +67688,7 @@
       "n": 7,
       "slug": "g7",
       "title": "第 7 章 · 编制是硬的，激励是软的，人夹在中间",
-      "hanzi": 2934,
+      "hanzi": 6964,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/07-g7/code/main.js",
@@ -67737,7 +67737,7 @@
       "n": 8,
       "slug": "g8",
       "title": "第 8 章 · 预算是用数字写成的政策",
-      "hanzi": 2940,
+      "hanzi": 7070,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/08-g8/code/main.js",
@@ -67786,7 +67786,7 @@
       "n": 9,
       "slug": "g9",
       "title": "第 9 章 · 可及性不是距离，是最后一公里愿不愿意走",
-      "hanzi": 3091,
+      "hanzi": 7004,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/09-g9/code/main.js",
@@ -67835,7 +67835,7 @@
       "n": 10,
       "slug": "g10",
       "title": "第 10 章 · 能被考核的部分，总比重要的部分小",
-      "hanzi": 2921,
+      "hanzi": 6683,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/10-g10/code/main.js",
@@ -67884,7 +67884,7 @@
       "n": 11,
       "slug": "g11",
       "title": "第 11 章 · 应急能力不在响应速度，在平时攒下的余量",
-      "hanzi": 2848,
+      "hanzi": 6693,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/11-g11/code/main.js",
@@ -67933,7 +67933,7 @@
       "n": 12,
       "slug": "g12",
       "title": "第 12 章 · 数字化省下的是跑腿，不是判断",
-      "hanzi": 2794,
+      "hanzi": 6569,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/12-g12/code/main.js",
@@ -67982,7 +67982,7 @@
       "n": 13,
       "slug": "g13",
       "title": "第 13 章 · 责任不是态度，是结构留给人的选择空间",
-      "hanzi": 2816,
+      "hanzi": 6577,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/13-g13/code/main.js",
@@ -68031,7 +68031,7 @@
       "n": 14,
       "slug": "g14",
       "title": "第 14 章 · 卫生系统的三个目标，落地时是三本具体的账",
-      "hanzi": 2746,
+      "hanzi": 6591,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/14-g14/code/main.js",
@@ -68080,7 +68080,7 @@
       "n": 15,
       "slug": "g15",
       "title": "第 15 章 · 中医药治理难在标准与证据之间找位置",
-      "hanzi": 2844,
+      "hanzi": 6574,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/15-g15/code/main.js",
@@ -68129,7 +68129,7 @@
       "n": 16,
       "slug": "g16",
       "title": "第 16 章 · 基层的承载力，等于被交办的事项除以可用的人",
-      "hanzi": 2774,
+      "hanzi": 6543,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/16-g16/code/main.js",
@@ -68178,7 +68178,7 @@
       "n": 17,
       "slug": "g17",
       "title": "第 17 章 · 比较不是找最好的制度，是找条件的对应关系",
-      "hanzi": 2734,
+      "hanzi": 6486,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/17-g17/code/main.js",
@@ -68227,7 +68227,7 @@
       "n": 18,
       "slug": "g18",
       "title": "第 18 章 · 智能系统能替代判断的搬运，替代不了判断的承担",
-      "hanzi": 2814,
+      "hanzi": 6525,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/16-gonggong-guanli-xue/chapters/18-g18/code/main.js",
@@ -68276,7 +68276,7 @@
       "n": 1,
       "slug": "m1",
       "title": "第 1 章 · 管理不是把事做完，是让同样的力气换出不同的结果",
-      "hanzi": 3343,
+      "hanzi": 6500,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/code/main.js",
@@ -68289,7 +68289,7 @@
           "gate": "node --test departments/06-guanli/17-guanli-xue-jichu/chapters/01-m1/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 25,
+          "sharedTerms": 26,
           "sharedNumbers": 9,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -68325,7 +68325,7 @@
       "n": 2,
       "slug": "m2",
       "title": "第 2 章 · 每一种\"最优解\"都是它那个年代的应急方案",
-      "hanzi": 3533,
+      "hanzi": 6743,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/02-m2/code/main.js",
@@ -68374,7 +68374,7 @@
       "n": 3,
       "slug": "m3",
       "title": "第 3 章 · 原理用来排除错误做法，方法才用来动手",
-      "hanzi": 3251,
+      "hanzi": 6561,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/03-m3/code/main.js",
@@ -68423,7 +68423,7 @@
       "n": 4,
       "slug": "m4",
       "title": "第 4 章 · 决策不是选最好的，是在信息不够时选一个能交代的",
-      "hanzi": 2946,
+      "hanzi": 6581,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/code/main.js",
@@ -68436,7 +68436,7 @@
           "gate": "node --test departments/06-guanli/17-guanli-xue-jichu/chapters/04-m4/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 33,
+          "sharedTerms": 34,
           "sharedNumbers": 17,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -68472,7 +68472,7 @@
       "n": 5,
       "slug": "m5",
       "title": "第 5 章 · 计划不是把目标写下来，是把目标拆到有人签字",
-      "hanzi": 2735,
+      "hanzi": 6450,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/code/main.js",
@@ -68485,7 +68485,7 @@
           "gate": "node --test departments/06-guanli/17-guanli-xue-jichu/chapters/05-m5/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 34,
+          "sharedTerms": 35,
           "sharedNumbers": 16,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -68521,7 +68521,7 @@
       "n": 6,
       "slug": "m6",
       "title": "第 6 章 · 战略不是决定做什么，是决定不做什么",
-      "hanzi": 2863,
+      "hanzi": 6485,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/06-m6/code/main.js",
@@ -68534,7 +68534,7 @@
           "gate": "node --test departments/06-guanli/17-guanli-xue-jichu/chapters/06-m6/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 27,
+          "sharedTerms": 30,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -68570,7 +68570,7 @@
       "n": 7,
       "slug": "m7",
       "title": "第 7 章 · 组织图上的每一根线，都要有人能被叫来问",
-      "hanzi": 3341,
+      "hanzi": 6644,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/07-m7/code/main.js",
@@ -68619,7 +68619,7 @@
       "n": 8,
       "slug": "m8",
       "title": "第 8 章 · 变革死在半路，文化活在细节",
-      "hanzi": 2907,
+      "hanzi": 6417,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/08-m8/code/main.js",
@@ -68668,7 +68668,7 @@
       "n": 9,
       "slug": "m9",
       "title": "第 9 章 · 人力不是成本项，是唯一会自己决定出多少力的资源",
-      "hanzi": 3222,
+      "hanzi": 6528,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/09-m9/code/main.js",
@@ -68717,7 +68717,7 @@
       "n": 10,
       "slug": "m10",
       "title": "第 10 章 · 领导不是让人听话，是让人在没有你的时候也肯多走一步",
-      "hanzi": 4108,
+      "hanzi": 7348,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/10-m10/code/main.js",
@@ -68766,7 +68766,7 @@
       "n": 11,
       "slug": "m11",
       "title": "第 11 章 · 钱买到的是不反对，不是多做一点",
-      "hanzi": 3113,
+      "hanzi": 7334,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/11-m11/code/main.js",
@@ -68815,7 +68815,7 @@
       "n": 12,
       "slug": "m12",
       "title": "第 12 章 · 说过了不等于传到了，传到了不等于懂了",
-      "hanzi": 2967,
+      "hanzi": 7238,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/12-m12/code/main.js",
@@ -68864,7 +68864,7 @@
       "n": 13,
       "slug": "m13",
       "title": "第 13 章 · 控制不是抓住谁的错，是让偏差在还来得及的时候出现",
-      "hanzi": 2732,
+      "hanzi": 7327,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/13-m13/code/main.js",
@@ -68913,7 +68913,7 @@
       "n": 14,
       "slug": "m14",
       "title": "第 14 章 · 创新不是想出新点子，是让新点子活着走出实验室",
-      "hanzi": 3201,
+      "hanzi": 7252,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/14-m14/code/main.js",
@@ -68926,7 +68926,7 @@
           "gate": "node --test departments/06-guanli/17-guanli-xue-jichu/chapters/14-m14/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 33,
+          "sharedTerms": 34,
           "sharedNumbers": 3,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -68962,7 +68962,7 @@
       "n": 15,
       "slug": "m15",
       "title": "第 15 章 · 伦理不是不做坏事，是在没人看见且有好处时还选择不做",
-      "hanzi": 2719,
+      "hanzi": 7382,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/15-m15/code/main.js",
@@ -69011,7 +69011,7 @@
       "n": 16,
       "slug": "m16",
       "title": "第 16 章 · 信息化不是把纸搬到屏幕上，是让决策在数据到达的地方发生",
-      "hanzi": 2781,
+      "hanzi": 7278,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/16-m16/code/main.js",
@@ -69060,7 +69060,7 @@
       "n": 17,
       "slug": "m17",
       "title": "第 17 章 · 中医院的难题不是要不要特色，是特色怎么被计量和付钱",
-      "hanzi": 3297,
+      "hanzi": 7329,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/17-m17/code/main.js",
@@ -69073,7 +69073,7 @@
           "gate": "node --test departments/06-guanli/17-guanli-xue-jichu/chapters/17-m17/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 42,
+          "sharedTerms": 43,
           "sharedNumbers": 5,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -69109,7 +69109,7 @@
       "n": 18,
       "slug": "m18",
       "title": "第 18 章 · 这门课真正的作业，是回去改一件你科室里的事",
-      "hanzi": 2853,
+      "hanzi": 7381,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/17-guanli-xue-jichu/chapters/18-m18/code/main.js",
@@ -69158,7 +69158,7 @@
       "n": 1,
       "slug": "p1",
       "title": "第 1 章 · 管理心理学测的不是人心，是判断的误差",
-      "hanzi": 2708,
+      "hanzi": 6488,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/01-p1/code/main.js",
@@ -69171,7 +69171,7 @@
           "gate": "node --test departments/06-guanli/18-guanli-xinli-xue/chapters/01-p1/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 54,
+          "sharedTerms": 55,
           "sharedNumbers": 4,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -69207,7 +69207,7 @@
       "n": 2,
       "slug": "p2",
       "title": "第 2 章 · 霍桑实验真正证明的，是「被观察」本身会改变结果",
-      "hanzi": 3205,
+      "hanzi": 6471,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/02-p2/code/main.js",
@@ -69256,7 +69256,7 @@
       "n": 3,
       "slug": "p3",
       "title": "第 3 章 · 每一种人性假设，都是一份事先写好的免责声明",
-      "hanzi": 2854,
+      "hanzi": 6477,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/03-p3/code/main.js",
@@ -69269,7 +69269,7 @@
           "gate": "node --test departments/06-guanli/18-guanli-xinli-xue/chapters/03-p3/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 43,
+          "sharedTerms": 45,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -69305,7 +69305,7 @@
       "n": 4,
       "slug": "p4",
       "title": "第 4 章 · 选人不是挑最好的，是挑最不容易在这个岗位上失败的",
-      "hanzi": 2769,
+      "hanzi": 6445,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/04-p4/code/main.js",
@@ -69318,8 +69318,8 @@
           "gate": "node --test departments/06-guanli/18-guanli-xinli-xue/chapters/04-p4/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 43,
-          "sharedNumbers": 1,
+          "sharedTerms": 45,
+          "sharedNumbers": 2,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -69354,7 +69354,7 @@
       "n": 5,
       "slug": "p5",
       "title": "第 5 章 · 绩效评价评的从来不是绩效，是主管对绩效的记忆与解释",
-      "hanzi": 2748,
+      "hanzi": 6500,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/05-p5/code/main.js",
@@ -69403,7 +69403,7 @@
       "n": 6,
       "slug": "p6",
       "title": "第 6 章 · 满意度问卷测的是填表那一刻的情绪，不是员工会不会走",
-      "hanzi": 2735,
+      "hanzi": 6451,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/06-p6/code/main.js",
@@ -69452,7 +69452,7 @@
       "n": 7,
       "slug": "p7",
       "title": "第 7 章 · 要求员工「态度好」，是把一项成本从患者转给了员工",
-      "hanzi": 2890,
+      "hanzi": 6448,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/07-p7/code/main.js",
@@ -69501,7 +69501,7 @@
       "n": 8,
       "slug": "p8",
       "title": "第 8 章 · 激励失效，几乎总是三处之一断了：不信、不值、不公平",
-      "hanzi": 3514,
+      "hanzi": 6435,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/08-p8/code/main.js",
@@ -69514,7 +69514,7 @@
           "gate": "node --test departments/06-guanli/18-guanli-xinli-xue/chapters/08-p8/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 27,
+          "sharedTerms": 30,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -69550,7 +69550,7 @@
       "n": 9,
       "slug": "p9",
       "title": "第 9 章 · 团队不是人凑齐就有战斗力，群体先生产出来的是一套规范",
-      "hanzi": 3315,
+      "hanzi": 6437,
       "deliver": {
         "code": {
           "path": "departments/06-guanli/18-guanli-xinli-xue/chapters/09-p9/code/main.js",
@@ -69563,7 +69563,7 @@
           "gate": "node --test departments/06-guanli/18-guanli-xinli-xue/chapters/09-p9/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 41,
+          "sharedTerms": 44,
           "sharedNumbers": 2,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },

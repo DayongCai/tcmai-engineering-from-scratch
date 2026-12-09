@@ -33,9 +33,9 @@ test('章号与标题取自本章正文', () => {
 });
 
 test('正文统计可复算：汉字、节、加粗判断', () => {
-  assert.strictEqual(A.hanzi, 2805);
+  assert.strictEqual(A.hanzi, 6767);
   assert.strictEqual(A.sections.length, 7);
-  assert.strictEqual(A.claims, 30);
+  assert.strictEqual(A.claims, 32);
 });
 
 test('r=0.18 只解释 3.2%：r² 复算与正文一致', () => {
