@@ -38,8 +38,8 @@
    "dept": "01-zhongyi",
    "subject": "05-zhongyi-zhen-duan-xue",
    "chapters": 12,
-   "words": 37448,
-   "at": "2026-11-23",
+   "words": 79565,
+   "at": "2026-12-09",
    "note": "中医诊断学：四诊采集项、成组判据与记录字段"
   },
   {
@@ -1074,8 +1074,8 @@
    "dept": "07-zhineng",
    "subject": "03-zhongyi-zhineng-shebei",
    "chapters": 6,
-   "words": 18097,
-   "at": "2026-11-22",
+   "words": 44551,
+   "at": "2026-12-09",
    "note": "中医智能设备：四诊采集原理/信号质量与伪差/体质量表/器械注册四道门；删除不可核的「2026 Nobel 光遗传学」框定"
   },
   {
@@ -1186,8 +1186,8 @@
    "dept": "07-zhineng",
    "subject": "17-zhongyi-xinxi-xue",
    "chapters": 6,
-   "words": 17296,
-   "at": "2026-11-22",
+   "words": 40475,
+   "at": "2026-12-09",
    "note": "中医信息学：受控词表四件套/六层编码体系/数据元六属性/挖掘四级判据/临床信息三层分置；单元数字回 units.json 实算"
   },
   {
@@ -1298,15 +1298,15 @@
    "dept": "08-wuguan",
    "subject": "12-kouqiang-xiufu-xue",
    "chapters": 10,
-   "words": 28960,
-   "at": "2026-11-23"
+   "words": 68080,
+   "at": "2026-12-09"
   },
   {
    "dept": "08-wuguan",
    "subject": "13-kouqiang-zhengji-xue",
    "chapters": 10,
-   "words": 29737,
-   "at": "2026-11-25"
+   "words": 72301,
+   "at": "2026-12-09"
   },
   {
    "dept": "08-wuguan",
@@ -1320,8 +1320,8 @@
    "dept": "08-wuguan",
    "subject": "15-zhongyi-meirong-pifu",
    "chapters": 8,
-   "words": 27368,
-   "at": "2026-11-22",
+   "words": 54748,
+   "at": "2026-12-09",
    "note": "中医美容皮肤：8 章；皮疹是过程疼痛才是结局·辨证辨得再准剂型用错也白搭·越用力去治的那块皮长得越厚·会不会留疤取决于谁在挤它；不写剂量不承诺疗效"
   },
   {

@@ -32,7 +32,7 @@ function analyze() {
     { label: '转诊触发', got: tableByHeader(s.tables, '触发').rows.length, want: 6 },
     { label: '考核项', got: numberedItems(s.body, '六、考核项'), want: 6 },
     { label: '二级节', got: s.sections.length, want: 6 },
-    { label: '正文汉字', got: s.hanzi, want: 2008 },
+    { label: '正文汉字', got: s.hanzi, want: 5100 },
   ];
   const quiz = quizSummary(JSON.parse(fs.readFileSync(QUIZ, 'utf8')), s.body);
   return { s, facts, quiz, quotes: s.quotes };

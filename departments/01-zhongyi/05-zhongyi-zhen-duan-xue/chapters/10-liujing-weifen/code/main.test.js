@@ -9,7 +9,7 @@ const { analyze } = require('./main.js');
 const r = analyze();
 
 test('正文骨架：1,552 汉字 / 6 节 / 3 表 / 1 条篇名级引文', () => {
-  assert.strictEqual(r.s.hanzi, 1552);
+  assert.strictEqual(r.s.hanzi, 5044);
   assert.strictEqual(r.s.sections.length, 6);
   assert.strictEqual(r.s.tableCount, 3);
   assert.deepStrictEqual(r.s.quotes, ['伤寒论·辨太阳病脉证并治']);

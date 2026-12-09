@@ -9,7 +9,7 @@ const { analyze } = require('./main.js');
 const r = analyze();
 
 test('正文骨架：2,087 汉字 / 6 节 / 5 表 / 1 条篇名级引文', () => {
-  assert.strictEqual(r.s.hanzi, 2087);
+  assert.strictEqual(r.s.hanzi, 5523);
   assert.strictEqual(r.s.sections.length, 6);
   assert.strictEqual(r.s.tableCount, 5);
   assert.deepStrictEqual(r.s.quotes, ['素问·阴阳应象大论']);
