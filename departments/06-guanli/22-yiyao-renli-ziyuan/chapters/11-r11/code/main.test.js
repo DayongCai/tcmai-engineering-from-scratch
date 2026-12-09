@@ -18,10 +18,10 @@ test('正文就在本章目录下，且是第 11 章', () => {
 });
 
 test('结构快照与正文一致（汉字、节、表格、加粗判断、引书）', () => {
-  assert.strictEqual(A.hanzi, 2939);
+  assert.strictEqual(A.hanzi, 6836);
   assert.strictEqual(A.sections.length, 7);
   assert.strictEqual(A.tables, 1);
-  assert.strictEqual(A.claims, 36);
+  assert.strictEqual(A.claims, 67);
   assert.strictEqual(A.cites.length, 1);
 });
 

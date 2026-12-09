@@ -2398,11 +2398,11 @@
       "textbookChapter": 12,
       "title": "药品与医疗器械管理",
       "nearestCourseChapter": "04-w4",
-      "nearestHits": 4,
+      "nearestHits": 6,
       "textbookChars": 15967,
       "textbookExcerpt": "--- ## 12.1 药品供应保障 ### 12.1.1 药品供应体系 #### 12.1.1.1 药品供应与基本药物制度 【学习目标】①理解药品供应保障体系",
-      "verdict": "待核",
-      "reason": "仅 4 次字面提及，证据不足"
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/04-weisheng-shiye-guanli",
