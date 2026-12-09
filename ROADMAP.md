@@ -328,7 +328,7 @@
 | # | 学科 | 学期 | 类型 | 学时 | 章节 | 视频 [tcmP] | 教材 [textbooks] | 状态 |
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [经络学](departments/03-zhenjiu/01-jingluo-xue/) | 2 | Core | 72 | 10/10 | 0 | 166169 字 | ✅ |
-| 02 | [腧穴学](departments/03-zhenjiu/02-shuxue-xue/) | 3 | Core | 90 | 12/12 | 0 | 150463 字 | ✅ |
+| 02 | [腧穴学](departments/03-zhenjiu/02-shuxue-xue/) | 3 | Core | 90 | 12/12 | 0 | 167235 字 | ✅ |
 | 03 | [针灸医籍选](departments/03-zhenjiu/03-zhenjiu-yiji-xuan/) | 3 | Reference | 54 | 8/8 | 0 | 202375 字 | ✅ |
 | 04 | [中医气功学](departments/03-zhenjiu/04-qigong-xue/) | 3 | Reference | 36 | 7/7 | 0 | 246032 字 | ✅ |
 | 05 | [推拿学](departments/03-zhenjiu/05-tuina-xue/) | 4 | Clinic | 72 | 10/10 | 0 | 232665 字 | ✅ |

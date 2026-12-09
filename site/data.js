@@ -3703,7 +3703,7 @@ window.TCMAI_DATA = {
             "id": "textbooks",
             "path": "textbooks/03-zhenjiu/02-shuxue-xue",
             "chaptersWritten": 16,
-            "words": 150463,
+            "words": 167235,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#经络腧穴学",
