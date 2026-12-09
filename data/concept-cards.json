@@ -4,7 +4,7 @@
     "total": 1989,
     "zheng": 132,
     "hou": 1857,
-    "houWithCourse": 697,
+    "houWithCourse": 703,
     "houWithFang": 1561,
     "hanzi": 205659
   },
@@ -13747,7 +13747,12 @@
         "printed": 605,
         "src": "正文-M04.json"
       },
-      "course": null,
+      "course": {
+        "dept": "02-zhongyao",
+        "subject": "03-fangjixue",
+        "chapter": 10,
+        "hit": "藿香正气散证"
+      },
       "prompts": [
         "「清阳逆乱候」这四个字，病人会先用哪句话说出来？——先让他说，再对照症状段找对应。",
         "把「清阳逆乱候」拆成位与性两行：病位在哪（脏腑/经络/表里），病性是什么（寒热虚实）？拆不出就说明还没读懂。",
@@ -15622,7 +15627,12 @@
         "printed": 705,
         "src": "正文-M04.json"
       },
-      "course": null,
+      "course": {
+        "dept": "02-zhongyao",
+        "subject": "03-fangjixue",
+        "chapter": 2,
+        "hit": "麻杏苡甘汤"
+      },
       "prompts": [
         "「津气不化候」这四个字，病人会先用哪句话说出来？——先让他说，再对照症状段找对应。",
         "把「津气不化候」拆成位与性两行：病位在哪（脏腑/经络/表里），病性是什么（寒热虚实）？拆不出就说明还没读懂。",
@@ -20406,8 +20416,8 @@
       },
       "course": {
         "dept": "02-zhongyao",
-        "subject": "16-linchuang-zhongyaoxue",
-        "chapter": 6,
+        "subject": "03-fangjixue",
+        "chapter": 4,
         "hit": "增液汤"
       },
       "prompts": [
@@ -21223,7 +21233,12 @@
         "printed": 879,
         "src": "正文-M05.json"
       },
-      "course": null,
+      "course": {
+        "dept": "02-zhongyao",
+        "subject": "03-fangjixue",
+        "chapter": 4,
+        "hit": "增液承气汤"
+      },
       "prompts": [
         "「气液虚燥候」这四个字，病人会先用哪句话说出来？——先让他说，再对照症状段找对应。",
         "把「气液虚燥候」拆成位与性两行：病位在哪（脏腑/经络/表里），病性是什么（寒热虚实）？拆不出就说明还没读懂。",
@@ -23898,8 +23913,8 @@
       },
       "course": {
         "dept": "02-zhongyao",
-        "subject": "16-linchuang-zhongyaoxue",
-        "chapter": 6,
+        "subject": "03-fangjixue",
+        "chapter": 4,
         "hit": "增液汤"
       },
       "prompts": [
@@ -25385,7 +25400,12 @@
         "printed": 1089,
         "src": "正文-M06.json"
       },
-      "course": null,
+      "course": {
+        "dept": "02-zhongyao",
+        "subject": "03-fangjixue",
+        "chapter": 4,
+        "hit": "增液承气汤"
+      },
       "prompts": [
         "「气液虚逆候」这四个字，病人会先用哪句话说出来？——先让他说，再对照症状段找对应。",
         "把「气液虚逆候」拆成位与性两行：病位在哪（脏腑/经络/表里），病性是什么（寒热虚实）？拆不出就说明还没读懂。",
@@ -25632,8 +25652,8 @@
       },
       "course": {
         "dept": "02-zhongyao",
-        "subject": "16-linchuang-zhongyaoxue",
-        "chapter": 6,
+        "subject": "03-fangjixue",
+        "chapter": 4,
         "hit": "增液汤"
       },
       "prompts": [
@@ -26740,7 +26760,7 @@
       "course": {
         "dept": "02-zhongyao",
         "subject": "03-fangjixue",
-        "chapter": 13,
+        "chapter": 5,
         "hit": "泻白散"
       },
       "prompts": [
@@ -28339,7 +28359,12 @@
         "printed": 1233,
         "src": "正文-M06.json"
       },
-      "course": null,
+      "course": {
+        "dept": "02-zhongyao",
+        "subject": "03-fangjixue",
+        "chapter": 6,
+        "hit": "异功散"
+      },
       "prompts": [
         "「脾胃不和候」这四个字，病人会先用哪句话说出来？——先让他说，再对照症状段找对应。",
         "把「脾胃不和候」拆成位与性两行：病位在哪（脏腑/经络/表里），病性是什么（寒热虚实）？拆不出就说明还没读懂。",
@@ -35847,7 +35872,7 @@
       "course": {
         "dept": "02-zhongyao",
         "subject": "07-zhongyao-yaoli-xue",
-        "chapter": 11,
+        "chapter": 8,
         "hit": "制附片"
       },
       "prompts": [
@@ -36247,7 +36272,7 @@
       "course": {
         "dept": "02-zhongyao",
         "subject": "03-fangjixue",
-        "chapter": 13,
+        "chapter": 5,
         "hit": "泻白散"
       },
       "prompts": [
@@ -39076,7 +39101,12 @@
         "printed": 1741,
         "src": "正文-M10.json"
       },
-      "course": null,
+      "course": {
+        "dept": "02-zhongyao",
+        "subject": "03-fangjixue",
+        "chapter": 3,
+        "hit": "桂枝加厚朴杏子汤"
+      },
       "prompts": [
         "「肺阳失宣候」这四个字，病人会先用哪句话说出来？——先让他说，再对照症状段找对应。",
         "把「肺阳失宣候」拆成位与性两行：病位在哪（脏腑/经络/表里），病性是什么（寒热虚实）？拆不出就说明还没读懂。",
@@ -44878,8 +44908,8 @@
         "src": "正文-M12.json"
       },
       "course": {
-        "dept": "03-zhenjiu",
-        "subject": "19-tuina-zhiliao-xue",
+        "dept": "02-zhongyao",
+        "subject": "03-fangjixue",
         "chapter": 6,
         "hit": "圣愈汤"
       },
