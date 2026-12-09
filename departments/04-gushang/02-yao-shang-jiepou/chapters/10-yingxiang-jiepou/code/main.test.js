@@ -19,7 +19,7 @@ test('正文就在本章目录下，章号与标题取自正文', () => {
 });
 
 test('汉字数与正文快照一致', () => {
-  assert.strictEqual(A.hanzi, 3191);
+  assert.strictEqual(A.hanzi, 7313);
 });
 
 test('节数、表格数、引文条数与正文快照一致', () => {
@@ -31,7 +31,7 @@ test('节数、表格数、引文条数与正文快照一致', () => {
 
 test('判据词计数与正文快照一致，说明本章的判据落在句子上', () => {
   const map = Object.fromEntries(A.keywords.map((k) => [k.word, k.hits]));
-  assert.deepStrictEqual(map, {"对比源":7,"骨皮质":5,"骨髓":13,"窗宽":6,"信号":14,"突出":5});
+  assert.deepStrictEqual(map, {"对比源":12,"骨皮质":12,"骨髓":29,"窗宽":10,"信号":31,"突出":9});
   assert.strictEqual(A.keywords.length, KEYWORDS.length);
   for (const k of A.keywords) assert.ok(k.hits > 0, k.word + ' 在正文里一次都没出现');
 });
@@ -53,7 +53,7 @@ test('脚本可运行，输出含现算口径与边界声明', () => {
   const out = String(r.stdout || '');
   assert.ok(out.includes('均从本章 docs/zh.md 现算'), '缺少现算口径声明');
   assert.ok(out.includes('不构成诊断或治疗意见'), '缺少边界声明');
-  assert.ok(out.includes('汉字 3191 字'), '输出里的汉字数与快照不一致');
+  assert.ok(out.includes('汉字 7313 字'), '输出里的汉字数与快照不一致');
   assert.ok(out.includes('引文 2 条'), '输出里的引文条数与快照不一致');
   assert.ok(out.includes('命中最多的词'), '输出里没有判据词汇总');
 });
