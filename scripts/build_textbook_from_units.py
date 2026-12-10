@@ -83,6 +83,18 @@ def section(doc, key):
     return "\n".join(ln for ln in body.split("\n") if "免责声明" not in ln and "不构成诊断" not in ln).strip()
 
 
+GLUED_BULLETS = re.compile(r"；[ \t]+-[ \t]+")
+
+
+def split_glued(s: str) -> str:
+    """母本单元格常把两条列表挤在一行（「…； - …」）。导入层要求拆行：
+
+    test_knowledge_tree 的「内联列表被拆行」门盯着这一点，而母本 units.json 保留原样
+    （底本层不改字），所以拆行只能在写出教材正文时做。
+    """
+    return GLUED_BULLETS.sub("；\n- ", s or "")
+
+
 def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
     n, title = ch["n"], ch["title"]
     total_units, total_hanzi = totals
@@ -122,7 +134,7 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
     L.append("| 单元 | 底本 locator | 底本来源 | 汉字 | 首句 |")
     L.append("|---:|---|---|---:|---|")
     for i, u in enumerate(cu, 1):
-        body = anonymize(u.get("body") or "")
+        body = split_glued(anonymize(u.get("body") or ""))
         L.append(
             "| %d | `%s` | %s | %s | %s |"
             % (i, u.get("locator") or "", u.get("source") or "", f"{hanzi(body):,}", anonymize(first_sentence(body)))
@@ -168,7 +180,7 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
                 if u.get("locator"):
                     FB.append("> 底本：`%s`" % u["locator"])
                     FB.append("")
-                paras = [p for p in anonymize(u.get("body") or "").split("\n") if p.strip()]
+                paras = [p for p in split_glued(anonymize(u.get("body") or "")).split("\n") if p.strip()]
                 for pi, para in enumerate(paras, 1):
                     FB.append("**（%d.%d.%d.%02d）** %s" % (n, mi, ki, pi, para.strip()))
                     FB.append("")
@@ -186,7 +198,7 @@ def build_chapter(cfg, hand, ch, cu, teaching_doc, quiz, totals, ext=None):
             loc = u.get("locator") or ""
             L.append(f"### {loc}" + (f" · {head}" if head else ""))
             L.append("")
-            L.append(anonymize(u.get("body") or "").strip())
+            L.append(split_glued(anonymize(u.get("body") or "")).strip())
             L.append("")
 
     # ── 讲义正文（课程判断层原样搬入）──

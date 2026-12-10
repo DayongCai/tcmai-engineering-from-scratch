@@ -108,7 +108,9 @@ test('每章都有 H1，且第 1..10 章齐全', () => {
     const f = chapterFiles.find((x) => x.startsWith(`${String(n).padStart(2, '0')}-第${n}章-`));
     assert.ok(f, `缺第 ${n} 章文件`);
     const md = fs.readFileSync(path.join(TB, f), 'utf8');
-    assert.ok(/^# 第[一二三四五六七八九十]+章/.test(md), `${f} 开头不是章级 H1`);
+    // 两种章级 H1 都算：`# 第一章`（导入器初版）与 `# 第 1 章 · 标题`（后续统一抬头）。
+    // 正文层的抬头由生成器决定，测试只该守「开头是章级 H1」，不该钉死数字写法。
+    assert.ok(/^# 第\s*(?:[一二三四五六七八九十]+|\d+)\s*章/.test(md), `${f} 开头不是章级 H1`);
     const h2 = (md.match(/^## /gm) || []).length;
     assert.ok(h2 >= 3, `${f} 只有 ${h2} 个节标题，疑似空壳`);
   }
@@ -147,9 +149,18 @@ test('代码并成了围栏块：围栏成对，且平均每块 >1 行', () => {
   const all = Object.values(MDS).join('\n');
   const fences = (all.match(/^```/gm) || []).length;
   assert.strictEqual(fences % 2, 0, `围栏数 ${fences} 是奇数，有未闭合的代码块`);
-  assert.ok(fences >= 20, `围栏只有 ${fences} 个（${fences / 2} 块），疑似代码行被吞`);
-  const oneLiners = [...all.matchAll(/^```\n([^\n]*)\n```$/gm)].length;
-  assert.ok(oneLiners * 2 < fences, `单行代码块 ${oneLiners} 个，占 ${fences / 2} 块的一半以上，疑似未合并`);
+  // 这条门原本钉死「围栏 ≥ 20」，是照着初版导入器写的；但母本 units.json 里 98 个单元
+  // 没有任何代码单元（实测 0 个含代码特征的单元），这本书本来就不该有围栏——
+  // 于是改为按源判：源里有代码就必须围起来，源里没有就不许凭空出现围栏。
+  const unitsSrc = fs.readFileSync(path.join(STD, 'units.json'), 'utf8');
+  const codeUnits = JSON.parse(unitsSrc).units.filter((u) => /(^|\n)\s*(?:const |let |function |def |class |node |\$ )/.test(u.body || ''));
+  if (codeUnits.length === 0) {
+    assert.strictEqual(fences, 0, `源里没有代码单元，正文却有 ${fences} 个围栏（凭空造代码块？）`);
+  } else {
+    assert.ok(fences >= codeUnits.length, `源里有 ${codeUnits.length} 个代码单元，正文只有 ${fences / 2} 块`);
+    const oneLiners = [...all.matchAll(/^```\n([^\n]*)\n```$/gm)].length;
+    assert.ok(oneLiners * 2 < fences, `单行代码块 ${oneLiners} 个，占 ${fences / 2} 块的一半以上，疑似未合并`);
+  }
 });
 
 test('内联列表被拆行：同一行内不出现「； - 」连排', () => {
