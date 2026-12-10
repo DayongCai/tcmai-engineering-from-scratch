@@ -25940,7 +25940,7 @@
       "n": 2,
       "slug": "shier-jingmai",
       "title": "第 2 章 · 十二经的走向不是路线图，而是十二处交接点上的传递规则",
-      "hanzi": 6941,
+      "hanzi": 6957,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/code/main.js",
@@ -26087,7 +26087,7 @@
       "n": 5,
       "slug": "biaoli-peishu",
       "title": "第 5 章 · 表里配属写在属络上，却只能从取穴路径上验出来",
-      "hanzi": 6954,
+      "hanzi": 6939,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/05-biaoli-peishu/code/main.js",
@@ -26136,7 +26136,7 @@
       "n": 6,
       "slug": "bingli-fanying",
       "title": "第 6 章 · 病候是一张定位表，不是一份症状清单",
-      "hanzi": 7003,
+      "hanzi": 7019,
       "deliver": {
         "code": {
           "path": "departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/code/main.js",

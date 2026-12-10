@@ -13071,14 +13071,14 @@
                   "file": "departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/outputs/prompt-02-shier-jingmai.md",
                   "title": "十二经的走向不是路线图，而是十二处交接点上的传递规则 · 提示词",
                   "description": null,
-                  "chars": 913
+                  "chars": 941
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/outputs/skill-02-shier-jingmai.md",
                   "title": "十二经的走向不是路线图，而是十二处交接点上的传递规则",
                   "description": "十二经的走向不是路线图，而是十二处交接点上的传递规则——按「「从胸走手」说的是体表段 → 十二处交接，只有三种场合 → 流注是时间表，走向是方向 → 走向规律能推出的四件事」走一遍本章判据",
-                  "chars": 810
+                  "chars": 838
                 }
               ]
             },
@@ -13151,14 +13151,14 @@
                   "file": "departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/outputs/prompt-06-bingli-fanying.md",
                   "title": "病候是一张定位表，不是一份症状清单 · 提示词",
                   "description": null,
-                  "chars": 911
+                  "chars": 939
                 },
                 {
                   "kind": "skill",
                   "file": "departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/outputs/skill-06-bingli-fanying.md",
                   "title": "病候是一张定位表，不是一份症状清单",
                   "description": "病候是一张定位表，不是一份症状清单——按「病候被切成两半：脏腑那一半，经脉那一半 → 「经脉所过，病候所及」是定位规则，不是套话 → 同症异经：三个必须分开的例子 → 循经感传：一条证据，和它的成色」走一遍本章判据",
-                  "chars": 818
+                  "chars": 846
                 }
               ]
             },
@@ -70645,7 +70645,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 913
+      "chars": 941
     },
     {
       "dept": "针灸系",
@@ -70660,7 +70660,7 @@
       "name": "shier-jingmai",
       "description": "十二经的走向不是路线图，而是十二处交接点上的传递规则——按「「从胸走手」说的是体表段 → 十二处交接，只有三种场合 → 流注是时间表，走向是方向 → 走向规律能推出的四件事」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 810
+      "chars": 838
     },
     {
       "dept": "针灸系",
@@ -70765,7 +70765,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 911
+      "chars": 939
     },
     {
       "dept": "针灸系",
@@ -70780,7 +70780,7 @@
       "name": "bingli-fanying",
       "description": "病候是一张定位表，不是一份症状清单——按「病候被切成两半：脏腑那一半，经脉那一半 → 「经脉所过，病候所及」是定位规则，不是套话 → 同症异经：三个必须分开的例子 → 循经感传：一条证据，和它的成色」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 818
+      "chars": 846
     },
     {
       "dept": "针灸系",

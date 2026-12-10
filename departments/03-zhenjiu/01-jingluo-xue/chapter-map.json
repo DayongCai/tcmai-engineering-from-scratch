@@ -23,14 +23,6 @@
     {
       "chapter": "02-shier-jingmai",
       "textbookChapters": [
-        1
-      ],
-      "outOfRange": [],
-      "noTextbookCounterpart": false,
-      "chars": 6941,
-      "citation": "教材·第1章——第1章（经络概述）。",
-      "sourceType": "chapter-header",
-      "headerDrops": [
         4,
         5,
         6,
@@ -43,6 +35,14 @@
         13,
         14,
         15
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6957,
+      "citation": "教材·第4章、第5章、第6章、第7章、第8章、第9章、第10章、第11章、第12章、第13章、第14章、第15章。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        1
       ]
     },
     {
@@ -64,7 +64,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6961,
+      "chars": 7017,
       "citation": "教材·第18章——第18章（经络的纵横关系）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -77,8 +77,8 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6954,
-      "citation": "教材·第1章、第18章——第1章（经络概述）；第18章（经络的纵横关系）。",
+      "chars": 6939,
+      "citation": "教材·第1章、第18章。",
       "sourceType": "chapter-header",
       "headerDrops": [
         4,
@@ -98,14 +98,6 @@
     {
       "chapter": "06-bingli-fanying",
       "textbookChapters": [
-        1
-      ],
-      "outOfRange": [],
-      "noTextbookCounterpart": false,
-      "chars": 7003,
-      "citation": "教材·第1章——第1章（经络概述）。",
-      "sourceType": "chapter-header",
-      "headerDrops": [
         4,
         5,
         6,
@@ -117,7 +109,14 @@
         12,
         13,
         14,
-        15,
+        15
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7019,
+      "citation": "教材·第4章、第5章、第6章、第7章、第8章、第9章、第10章、第11章、第12章、第13章、第14章、第15章。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
         19
       ]
     },
@@ -180,14 +179,6 @@
   "coverage": {
     "coveredTextbookChapters": [
       1,
-      16,
-      18,
-      19,
-      20
-    ],
-    "uncoveredTextbookChapters": [
-      2,
-      3,
       4,
       5,
       6,
@@ -200,6 +191,14 @@
       13,
       14,
       15,
+      16,
+      18,
+      19,
+      20
+    ],
+    "uncoveredTextbookChapters": [
+      2,
+      3,
       17
     ],
     "unmappedCourseChapters": [],
@@ -208,18 +207,7 @@
       {
         "chapter": "02-shier-jingmai",
         "missing": [
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
+          1
         ]
       },
       {
@@ -242,18 +230,6 @@
       {
         "chapter": "06-bingli-fanying",
         "missing": [
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
           19
         ]
       },

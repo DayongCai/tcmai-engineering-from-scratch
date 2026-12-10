@@ -5457,8 +5457,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 十二经的走向不是路线图，而是十二处交接点上的传递规则 · 提示词 | — | 913 | [`prompt-02-shier-jingmai.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/outputs/prompt-02-shier-jingmai.md) |
-| skill | 十二经的走向不是路线图，而是十二处交接点上的传递规则 | 十二经的走向不是路线图，而是十二处交接点上的传递规则——按「「从胸走手」说的是体表段 → 十二处交接，只有三种场合 → 流注是时间表，走向是方向 → 走向规律能推出的四件事」走一遍本章判据 | 810 | [`skill-02-shier-jingmai.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/outputs/skill-02-shier-jingmai.md) |
+| prompt | 十二经的走向不是路线图，而是十二处交接点上的传递规则 · 提示词 | — | 941 | [`prompt-02-shier-jingmai.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/outputs/prompt-02-shier-jingmai.md) |
+| skill | 十二经的走向不是路线图，而是十二处交接点上的传递规则 | 十二经的走向不是路线图，而是十二处交接点上的传递规则——按「「从胸走手」说的是体表段 → 十二处交接，只有三种场合 → 流注是时间表，走向是方向 → 走向规律能推出的四件事」走一遍本章判据 | 838 | [`skill-02-shier-jingmai.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/outputs/skill-02-shier-jingmai.md) |
 
 #### 第 3 章 · 奇经八脉不是十二经的备用线，而是气血的蓄水池
 
@@ -5493,8 +5493,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 病候是一张定位表，不是一份症状清单 · 提示词 | — | 911 | [`prompt-06-bingli-fanying.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/outputs/prompt-06-bingli-fanying.md) |
-| skill | 病候是一张定位表，不是一份症状清单 | 病候是一张定位表，不是一份症状清单——按「病候被切成两半：脏腑那一半，经脉那一半 → 「经脉所过，病候所及」是定位规则，不是套话 → 同症异经：三个必须分开的例子 → 循经感传：一条证据，和它的成色」走一遍本章判据 | 818 | [`skill-06-bingli-fanying.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/outputs/skill-06-bingli-fanying.md) |
+| prompt | 病候是一张定位表，不是一份症状清单 · 提示词 | — | 939 | [`prompt-06-bingli-fanying.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/outputs/prompt-06-bingli-fanying.md) |
+| skill | 病候是一张定位表，不是一份症状清单 | 病候是一张定位表，不是一份症状清单——按「病候被切成两半：脏腑那一半，经脉那一半 → 「经脉所过，病候所及」是定位规则，不是套话 → 同症异经：三个必须分开的例子 → 循经感传：一条证据，和它的成色」走一遍本章判据 | 846 | [`skill-06-bingli-fanying.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/outputs/skill-06-bingli-fanying.md) |
 
 #### 第 7 章 · 经络图不是一张画，而是一套可折量的坐标系
 
