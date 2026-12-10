@@ -179,8 +179,12 @@ function buildPrompt({ course, n, title, chain, secs, hanzi, judg, bound, disc, 
   L.push('```');
   L.push(`我在学《${course}》第 ${n} 章「${title}」，本章 ${secs.length} 节 / ${hanzi.toLocaleString('en-US')} 汉字，习题 ${qn} 道。`);
   if (scale) {
-    const src = scale.text ? `正文声明：${scale.text}` : `教材第 ${scale.chapters.join('–')} 章`;
-    L.push(scale.text ? `教材规模（${src}）。` : `教材规模：${src}，合计 ${scale.chars.toLocaleString('en-US')} 汉字。`);
+    // 三种形态，各写各的：正文自陈规模（text）/ 映射到教材章（chapters）/ 都没登记。
+    // chapters 可能是空数组（出处行只给节号或中文数字未被解析），空数组不能再拼「教材第  章」（实测全库 178 处）。
+    const chs = scale.chapters && scale.chapters.length ? `教材第 ${scale.chapters.join('–')} 章` : null;
+    if (scale.text) L.push(`教材规模（正文声明：${scale.text}）。`);
+    else if (chs) L.push(`教材规模：${chs}，合计 ${(scale.chars || 0).toLocaleString('en-US')} 汉字。`);
+    else L.push('教材规模：本章对应教材章未在 chapter-map 登记。');
   }
   L.push('正文见本章 `docs/zh.md`，关键数字由 `node code/main.js` 从正文现算。');
   L.push('');
@@ -221,7 +225,8 @@ function buildSkill({ n, title, chain, judg, bound, disc, qn, slug, scale }) {
   L.push(`# ${title}`);
   L.push('');
   if (scale) {
-    L.push(`> 教材规模：${scale.text || `${scale.chapters ? `第 ${scale.chapters.join('–')} 章 · ` : ''}${scale.chars.toLocaleString('en-US')} 汉字`}`);
+    const chs = scale.chapters && scale.chapters.length ? `第 ${scale.chapters.join('–')} 章 · ` : '';
+    L.push(`> 教材规模：${scale.text || `${chs}${(scale.chars || 0).toLocaleString('en-US')} 汉字`}`);
     L.push('');
   }
   L.push('## 什么时候用');

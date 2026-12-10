@@ -48,10 +48,14 @@ for (const [slug, md] of docs) {
     const start = m.index + m[0].length;
     const end = i + 1 < marks.length ? marks[i + 1].index : md.length;
     const tiao = `${m[1]}.${m[2]}`;
+    // 块的右边界有三层：下一个条标记（由 above 的 end 处理）、全录块的尾注（附录脚本写的那两行）、
+    // 以及**下一个 `## ` 小节标题**——篇目精读 14 章（第 11–24 章）的全录块直接以「## 资料来源」收尾，
+    // 没有附录脚本的尾注；不截到 `##` 就会把整节「资料来源」算进最后一条的正文（实测 11 章）。
     const text = md.slice(start, end)
       .replace(/<!-- jingui-quanwen:end -->[\s\S]*$/, '')
       .replace(/\n*> 本章全录[\s\S]*$/, '')
       .replace(/\n*> \*\*第 \d+ 篇[\s\S]*$/, '')
+      .replace(/\n## [\s\S]*$/, '')
       .trim();
     if (!FOUND.has(tiao)) FOUND.set(tiao, []);
     FOUND.get(tiao).push({ slug, text });

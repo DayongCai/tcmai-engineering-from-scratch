@@ -55,7 +55,19 @@ const CHECK = process.argv.includes('--check');
 
 const hanzi = (s) => (String(s).match(/[\u4e00-\u9fa5]/g) || []).length;
 
-/** 从「教材出处」行里取教材章号：支持 第11–14章 / 第11、12、13、14章 / 第 3 章 / 11.1–14.3 */
+/** 中文数字 → 整数（1–99，够章号用）：一 二 三 … 十 十一 … 二十 二十一 … */
+function cn2num(s) {
+  const D = { 零: 0, 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9 };
+  const t = String(s).trim();
+  if (!t) return NaN;
+  if (t === '十') return 10;
+  const m = t.match(/^([一二三四五六七八九])?十([一二三四五六七八九])?$/);
+  if (m) return (m[1] ? D[m[1]] : 1) * 10 + (m[2] ? D[m[2]] : 0);
+  if (t.length === 1 && t in D) return D[t];
+  return NaN;
+}
+
+/** 从「教材出处」行里取教材章号：支持 第11–14章 / 第11、12、13、14章 / 第 3 章 / 11.1–14.3 / 第一章*/
 function chapterNumbers(line) {
   const out = new Set();
   const cleaned = line.replace(/[–—~～]/g, '-');
@@ -80,6 +92,17 @@ function chapterNumbers(line) {
     const a = Number(m[1]);
     const b = m[2] ? Number(m[2]) : a;
     for (let i = a; i <= b && i - a < 60; i += 1) out.add(i);
+  }
+  // 中文数字章号：「《中医证候学》第一章 病证概论…」「第十至十二章」。
+  // 只认「第…章」，不认「第…节」——节号另有解析，混进来会把「第一至三节」当成第 1–3 章（实测 27 章全空）。
+  for (const m of cleaned.matchAll(/第\s*([一二三四五六七八九十]{1,3})\s*至\s*([一二三四五六七八九十]{1,3})\s*章/g)) {
+    const a = cn2num(m[1]);
+    const b = cn2num(m[2]);
+    if (Number.isFinite(a) && Number.isFinite(b)) for (let i = a; i <= b && i - a < 60; i += 1) out.add(i);
+  }
+  for (const m of cleaned.matchAll(/第\s*([一二三四五六七八九十]{1,3})\s*章/g)) {
+    const v = cn2num(m[1]);
+    if (Number.isFinite(v) && v > 0) out.add(v);
   }
   // 只写节号不写章号（如「12.1.2（UPLC/Q-TOF-MS）」）时，按节号首段推章号。
   // 例：中药分析 06-gc-ms 引「12.1.2」，旧解析器读不到 12，被判「出处行漏写第12章」。

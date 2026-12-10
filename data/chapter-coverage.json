@@ -146,9 +146,9 @@
       "status": "partial",
       "chapters": 27,
       "total": 12,
-      "covered": 0,
+      "covered": 12,
       "uncovered": [],
-      "unmapped": 27,
+      "unmapped": 1,
       "headerDrops": []
     },
     {
@@ -704,12 +704,6 @@
           ]
         },
         {
-          "chapter": "02-shuju-zhunbei",
-          "missing": [
-            1
-          ]
-        },
-        {
           "chapter": "04-liaoxiao-pingjia",
           "missing": [
             2
@@ -748,16 +742,16 @@
       "status": "partial",
       "chapters": 10,
       "total": 10,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 10,
+      "covered": 5,
+      "uncovered": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unmapped": 0,
       "headerDrops": [
-        {
-          "chapter": "01-jinshang-zonglun",
-          "missing": [
-            1
-          ]
-        },
         {
           "chapter": "02-bingli-fenqi",
           "missing": [
@@ -2117,6 +2111,61 @@
       "textbookExcerpt": "--- 11.1 11.1.1 #### 11.1.1.1 骨折后期康复推拿 骨折后期康复推拿是骨伤康复推拿的重要组成部分，主要适用于骨折已达临床愈合而肢体功能",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "04-gushang/07-zhongyi-jinshang-xue",
+      "textbookChapter": 6,
+      "title": "肩部筋伤",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8061,
+      "textbookExcerpt": "--- ## N.1 概念与出处 肩部筋伤，指肩关节周围的筋肉、肌腱、滑囊、关节囊因劳损、扭挫或外邪所致的疼痛与活动障碍。教材把肩部扭挫伤、冈上肌腱炎、肩袖损伤",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "04-gushang/07-zhongyi-jinshang-xue",
+      "textbookChapter": 7,
+      "title": "腰背部筋伤",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8132,
+      "textbookExcerpt": "--- ## N.1 概念与出处 腰背部筋伤，指腰椎及其周围的筋肉、筋膜、韧带、关节囊与关节突关节，因扭挫、劳损或外邪所致的疼痛与活动障碍。定义的后半句要念重些",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "04-gushang/07-zhongyi-jinshang-xue",
+      "textbookChapter": 8,
+      "title": "膝踝部筋伤",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8254,
+      "textbookExcerpt": "--- ## N.1 概念与出处 膝踝部筋伤，指膝关节与踝关节周围的韧带、关节囊、半月板、肌腱与筋膜，因扭挫、劳损或退变所致的疼痛、肿胀与不稳。定义里有两个词要",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "04-gushang/07-zhongyi-jinshang-xue",
+      "textbookChapter": 9,
+      "title": "其他部位筋伤",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 7710,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章覆盖两个部位段与一个跨部位章。第二章·第二节写肘与前臂，落点是肘部扭挫伤、肱骨外上髁炎、肱骨内上髁炎、尺骨鹰嘴滑囊炎、旋后",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "04-gushang/07-zhongyi-jinshang-xue",
+      "textbookChapter": 10,
+      "title": "筋伤的康复与预防",
+      "nearestCourseChapter": "10-kangfu",
+      "nearestHits": 21,
+      "textbookChars": 7788,
+      "textbookExcerpt": "--- ## N.1 概念与出处 筋伤的康复在参考教材里不是独立一章，而是散在总论第一章·第五节「治疗」之下：治疗原则、手法、固定、练功、药物、其他疗法六项并列",
+      "verdict": "真缺",
+      "reason": "课程正文提到该章主题 21 次，但没有一章专门讲它"
     },
     {
       "subject": "04-gushang/17-gushang-biye-sheji",

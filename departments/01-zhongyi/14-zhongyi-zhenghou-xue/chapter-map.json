@@ -10,7 +10,9 @@
   "chapters": [
     {
       "chapter": "01-s01-bing-zheng-hou",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6894,
@@ -20,7 +22,9 @@
     },
     {
       "chapter": "02-s02-zheng-de-neirong",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6735,
@@ -30,7 +34,9 @@
     },
     {
       "chapter": "03-s03-mingming-yu-fenlei",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6960,
@@ -40,7 +46,9 @@
     },
     {
       "chapter": "04-s04-neihan-waiyan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6836,
@@ -50,7 +58,9 @@
     },
     {
       "chapter": "05-s05-chuanbian",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6962,
@@ -60,7 +70,9 @@
     },
     {
       "chapter": "06-s06-qiuyin-shang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7252,
@@ -70,7 +82,9 @@
     },
     {
       "chapter": "07-s07-qiuyin-xia",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6823,
@@ -80,7 +94,9 @@
     },
     {
       "chapter": "08-s08-sheny-in-dingwei",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6767,
@@ -90,7 +106,9 @@
     },
     {
       "chapter": "09-s09-jianbie-quishe",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6852,
@@ -100,7 +118,9 @@
     },
     {
       "chapter": "10-s10-lunzhi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7000,
@@ -120,7 +140,9 @@
     },
     {
       "chapter": "12-s12-zonghe-shicao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7043,
@@ -130,7 +152,9 @@
     },
     {
       "chapter": "13-m01-feng-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7692,
@@ -140,7 +164,9 @@
     },
     {
       "chapter": "14-m02-han-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6830,
@@ -150,7 +176,9 @@
     },
     {
       "chapter": "15-m03-shu-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7046,
@@ -160,7 +188,9 @@
     },
     {
       "chapter": "16-m04-shi-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6957,
@@ -170,7 +200,9 @@
     },
     {
       "chapter": "17-m05-zao-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6788,
@@ -180,7 +212,9 @@
     },
     {
       "chapter": "18-m06-huo-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6841,
@@ -190,7 +224,9 @@
     },
     {
       "chapter": "19-m07-qi-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6983,
@@ -200,7 +236,9 @@
     },
     {
       "chapter": "20-m08-yu-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7190,
@@ -210,7 +248,9 @@
     },
     {
       "chapter": "21-m09-tan-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7025,
@@ -220,7 +260,9 @@
     },
     {
       "chapter": "22-m10-yin-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7218,
@@ -230,7 +272,9 @@
     },
     {
       "chapter": "23-m11-shiji-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7339,
@@ -241,7 +285,9 @@
     {
       "chapter": "24-m12-xu-men",
       "textbookChapters": [],
-      "outOfRange": [],
+      "outOfRange": [
+        13
+      ],
       "noTextbookCounterpart": false,
       "chars": 7153,
       "citation": "《中医证候学》第十三章 虚证门。四类四十四证三百零七候。",
@@ -250,7 +296,9 @@
     },
     {
       "chapter": "25-s13-zhengxiang-xue",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6661,
@@ -260,7 +308,9 @@
     },
     {
       "chapter": "26-s14-weihou-shunni",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6677,
@@ -270,7 +320,9 @@
     },
     {
       "chapter": "27-s15-zheng-fa-fang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6648,
@@ -280,38 +332,33 @@
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
     "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [
-      "01-s01-bing-zheng-hou",
-      "02-s02-zheng-de-neirong",
-      "03-s03-mingming-yu-fenlei",
-      "04-s04-neihan-waiyan",
-      "05-s05-chuanbian",
-      "06-s06-qiuyin-shang",
-      "07-s07-qiuyin-xia",
-      "08-s08-sheny-in-dingwei",
-      "09-s09-jianbie-quishe",
-      "10-s10-lunzhi",
-      "11-s11-cidian-caozuo",
-      "12-s12-zonghe-shicao",
-      "13-m01-feng-men",
-      "14-m02-han-men",
-      "15-m03-shu-men",
-      "16-m04-shi-men",
-      "17-m05-zao-men",
-      "18-m06-huo-men",
-      "19-m07-qi-men",
-      "20-m08-yu-men",
-      "21-m09-tan-men",
-      "22-m10-yin-men",
-      "23-m11-shiji-men",
-      "24-m12-xu-men",
-      "25-s13-zhengxiang-xue",
-      "26-s14-weihou-shunni",
-      "27-s15-zheng-fa-fang"
+      "11-s11-cidian-caozuo"
     ],
-    "outOfRangeCitations": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "24-m12-xu-men",
+        "numbers": [
+          13
+        ],
+        "citation": "《中医证候学》第十三章 虚证门。四类四十四证三百零七候。"
+      }
+    ],
     "headerDrops": []
   }
 }

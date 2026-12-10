@@ -25,6 +25,7 @@
     {
       "chapter": "02-shuju-zhunbei",
       "textbookChapters": [
+        1,
         2
       ],
       "outOfRange": [],
@@ -32,9 +33,7 @@
       "chars": 2901,
       "citation": "本课为派生课，无独立教材。六章底本是 `textbooks/03-zhenjiu/22-zhenjiu-biye-sheji/02-第2章-数据准备：病例、经穴坐标、刺激参数.md`（操作型章手册，1,489 汉字、12 步流程、12 项现场清单、10 行模板、6 条常见失效、4 项考核，权重 30／25／25／20）。机器可读层 `standards/zhenjiu-biye/units.json` 的 2.1–2.13 共 13 单元 24,091 汉字，章→节映射在 `standards/zhenjiu-biye/chapter-map.json`。要说清两层的分工：手册给\"该记哪些字段\"，单元层给\"这些字段指向的对象是什么\"。单元层里讲定位的部分其实在第一章，本章的 13 节是经络学说（根结、标本、气街、四海、经络概念与组成、分布规律、走向交接、表里、奇经、生理功能、临床应用），所以本章的表必须借第一章的定位法才填得满——这不是两个章重复，是一张表要跨两章的底本。",
       "sourceType": "chapter-header",
-      "headerDrops": [
-        1
-      ]
+      "headerDrops": []
     },
     {
       "chapter": "03-fangfa-shixian",
@@ -106,12 +105,6 @@
         "chapter": "01-xuan-ti",
         "missing": [
           2
-        ]
-      },
-      {
-        "chapter": "02-shuju-zhunbei",
-        "missing": [
-          1
         ]
       },
       {

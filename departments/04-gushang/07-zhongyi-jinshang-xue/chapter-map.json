@@ -10,19 +10,21 @@
   "chapters": [
     {
       "chapter": "01-jinshang-zonglun",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6965,
       "citation": "《中医筋伤学》第一章·第一节（概念与分类）、第一章·第三节（病因病机与分类）、第一章·第五节（治疗）；本章单元见 `standards/gushang-jinshang/units.json`。",
       "sourceType": "chapter-header",
-      "headerDrops": [
-        1
-      ]
+      "headerDrops": []
     },
     {
       "chapter": "02-bingli-fenqi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7184,
@@ -34,7 +36,9 @@
     },
     {
       "chapter": "03-zhencha",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7115,
@@ -46,7 +50,9 @@
     },
     {
       "chapter": "04-shoufa-guding",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7152,
@@ -58,7 +64,9 @@
     },
     {
       "chapter": "05-jingbu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7056,
@@ -70,7 +78,9 @@
     },
     {
       "chapter": "06-jianbu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7100,
@@ -82,7 +92,9 @@
     },
     {
       "chapter": "07-yaobei",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7089,
@@ -94,7 +106,9 @@
     },
     {
       "chapter": "08-xihuai",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7053,
@@ -106,7 +120,10 @@
     },
     {
       "chapter": "09-qita",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2,
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7028,
@@ -118,7 +135,10 @@
     },
     {
       "chapter": "10-kangfu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1,
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7083,
@@ -130,28 +150,23 @@
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-jinshang-zonglun",
-      "02-bingli-fenqi",
-      "03-zhencha",
-      "04-shoufa-guding",
-      "05-jingbu",
-      "06-jianbu",
-      "07-yaobei",
-      "08-xihuai",
-      "09-qita",
-      "10-kangfu"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5
     ],
+    "uncoveredTextbookChapters": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": [
-      {
-        "chapter": "01-jinshang-zonglun",
-        "missing": [
-          1
-        ]
-      },
       {
         "chapter": "02-bingli-fenqi",
         "missing": [
