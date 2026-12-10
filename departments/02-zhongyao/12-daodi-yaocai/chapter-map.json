@@ -1,0 +1,124 @@
+{
+  "subject": "02-zhongyao/12-daodi-yaocai",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-daodi-gainian",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7375,
+      "citation": "教材·第1章·1.1（概念与特征）、1.3（道地药材的形成）为主，兼取 1.2（道地性的形成因素）、1.4（资源分布区划）与 1.5（古代商品规格雏形）；本课为派生课，无独立教材，单元正文取自中药资源学、中药鉴定学、中药商品学等父课，`standards/daodi-yaocai/units.json` 可复算。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "02-quhua-fenbu",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7702,
+      "citation": "教材·第2章·2.2（分布规律）与 2.1（调查内容）为主，兼取 2.3（自然因素）、2.4（访问调查与其他方法）、2.5（概念与研究对象）；本课为派生课，单元正文取自中药资源学与中药商品学等父课，`standards/daodi-yaocai/units.json` 可复算。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "03-shengtai-pinzhi",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 8104,
+      "citation": "教材·第3章·3.1（土壤与其他因子）、3.2（药材品质的影响因素）为主，兼取 3.3—3.5（化学成分研究程序、色谱分离、理化鉴定）；本课为派生课，单元正文取自中药资源学与中药化学等父课，`standards/daodi-yaocai/units.json` 可复算。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "04-jiyuan-pinzhong",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7428,
+      "citation": "教材·第4章·4.5（基原鉴定的依据）、4.3（主要任务）为主，兼取 4.1（性状鉴定的特点与程序）、4.2（四大鉴定方法概述）、4.4（学习方法）；本课为派生课，单元正文取自中药鉴定学与中药资源学等父课，`standards/daodi-yaocai/units.json` 可复算。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "05-zaipei-caishou",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7496,
+      "citation": "本章母题在 `standards/daodi-yaocai/units.json` 中登记为「派生·第5章·5.1–5.5」，其中 5.1 讲人为因素与资源演化、5.2 讲生长发育规律、5.3 讲野生抚育与人工繁育、5.4 讲 GAP、5.5 为本草中的采收记述，与本章章题大体对应。本章按章题重写，不逐段复述单元原文。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "06-chandi-jiagong",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7878,
+      "citation": "本章母题在 `standards/daodi-yaocai/units.json` 中登记为「派生·第6章·6.1–6.5」，其中 6.1 切制与干燥、6.2 净制、6.3 切制目的、6.4 炮制目的、6.5 炮制任务，与本章的「产地加工」章题部分重叠。本章按章题写产地加工这一段，切制与炮炙只写到与产地相关的边界，不重复炮制学的完整内容。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "07-guige-dengji",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7281,
+      "citation": "本章母题在 `standards/daodi-yaocai/units.json` 中登记为「派生·第7章·7.1–7.5」，其中 7.1 界定中药商品与商品学的研究任务、7.2 讲规格等级的划分依据、7.3 讲价格波动特征、7.4 讲贸易方式与主体、7.5 讲常用分类方法与正名别名，与本章章题对应。本章按章题重写。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "08-pingjia-zhuisu",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7380,
+      "citation": "本章母题在 `standards/daodi-yaocai/units.json` 中登记为「派生·第8章·8.1–8.5」，其中 8.1 含量测定的意义与原则、8.2 指标成分的选择、8.3 指纹图谱、8.4 生物活性测定、8.5 经营环节的质量管理与追溯，与本章章题对应。本章按章题重写。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [],
+    "headerDrops": []
+  }
+}

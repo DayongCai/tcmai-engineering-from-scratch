@@ -6,7 +6,7 @@
 
 **双根因定位:** 环境逼迫（同一个病，指南说「可考虑」、教材说「疗效较好」、患者听到的是「能治好」，三句话指向三个不同的证据强度）+ 知识积累（要判断一句话能说多重，得先会读对照类型、效应量与证据分级，这套语言不学就只剩形容词）
 
-**教材出处:** 派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；原始出处见各单元 `source` 字段（父课 `shiyan-zhenjiu`、`zhenjiu-zhiliao`）。
+**教材出处：** 教材·第8章（安全与证据等级）。派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；原始出处见各单元 `source` 字段（父课 `shiyan-zhenjiu`、`zhenjiu-zhiliao`）。
 
 ## 一、把病种放进两维表里
 

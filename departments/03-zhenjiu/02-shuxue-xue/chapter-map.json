@@ -6,7 +6,7 @@
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
   },
   "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
-  "textbookChapters": 16,
+  "textbookChapters": 19,
   "chapters": [
     {
       "chapter": "01-fenlei-dingwei",
@@ -118,10 +118,10 @@
     },
     {
       "chapter": "08-jingwai-qixue",
-      "textbookChapters": [],
-      "outOfRange": [
+      "textbookChapters": [
         17
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6834,
       "citation": "教材·第17章·17.1.1（头颈部奇穴）、17.2.1（躯干四肢部奇穴）",
@@ -171,10 +171,10 @@
     },
     {
       "chapter": "12-dingwei-sanwei",
-      "textbookChapters": [],
-      "outOfRange": [
+      "textbookChapters": [
         19
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 6997,
       "citation": "教材·19.4.1（经络腧穴知识图谱与三维经络）、19.4.2（仿真针刺与AI取穴辅助）",
@@ -198,28 +198,16 @@
       13,
       14,
       15,
-      16
+      16,
+      17,
+      19
     ],
     "uncoveredTextbookChapters": [
-      1
+      1,
+      18
     ],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": [
-      {
-        "chapter": "08-jingwai-qixue",
-        "numbers": [
-          17
-        ],
-        "citation": "教材·第17章·17.1.1（头颈部奇穴）、17.2.1（躯干四肢部奇穴）"
-      },
-      {
-        "chapter": "12-dingwei-sanwei",
-        "numbers": [
-          19
-        ],
-        "citation": "教材·19.4.1（经络腧穴知识图谱与三维经络）、19.4.2（仿真针刺与AI取穴辅助）"
-      }
-    ],
+    "outOfRangeCitations": [],
     "headerDrops": []
   }
 }

@@ -1,5 +1,7 @@
 # 第 4 章 · 标准成熟的标志是别人拿它去检别的批次，结论和你一致
 
+**本章口径：** 教材·第4章（质量控制-标志物与指纹图谱）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。
+
 > **MOTTO:** 「Requirements and methods for quality control of finished herbal products, particularly for combining/mixing herbal products, are far more complex than for chemical drugs.」——《WHO 草药生产质量管理规范指南·第2条》（W02，本库译：成品草药的质量控制要求与方法比化学药复杂得多，尤其是多味配伍的产品）。"更复杂"三个字不是抱怨，是任务书：复杂在哪里，标准就得补在哪里。
 
 > **PROBLEM:** 指纹图谱相似度 0.92，判合格；换一批 0.88，也判合格——因为阈值定的是 0.85。问阈值怎么来的，答"经验"。这份标准看起来比谁都严，实际上藏着一个只有起草人自己知道的判断。**标准里只要有一处判断不能交给别人复现，它就不算标准。**

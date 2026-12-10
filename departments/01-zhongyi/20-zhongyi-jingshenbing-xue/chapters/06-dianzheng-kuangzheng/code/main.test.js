@@ -19,9 +19,9 @@ test('章节号与目录一致', () => {
 });
 
 test('正文规模：汉字 / 节 / 段', () => {
-  assert.strictEqual(s.hanzi, 6823);
+  assert.strictEqual(s.hanzi, 6857);
   assert.strictEqual(s.sectionCount, 7);
-  assert.strictEqual(s.paragraphCount, 67);
+  assert.strictEqual(s.paragraphCount, 68);
   assert.ok(s.hanzi >= 2500, '正文只有 ' + s.hanzi + ' 汉字');
 });
 

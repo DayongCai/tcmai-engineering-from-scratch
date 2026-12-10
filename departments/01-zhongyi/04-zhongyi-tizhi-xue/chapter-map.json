@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/04-zhongyi-tizhi-xue",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,98 +10,114 @@
   "chapters": [
     {
       "chapter": "01-tizhi-gainian",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7480,
-      "citation": "",
-      "sourceType": "",
+      "chars": 7521,
+      "citation": "教材·第1章（体质的概念与九种体质类型）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-tizhi-chengyin",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7119,
-      "citation": "",
-      "sourceType": "",
+      "chars": 7158,
+      "citation": "教材·第2章（体质的成因：先天与后天）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "03-tizhi-liangbiao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7144,
-      "citation": "",
-      "sourceType": "",
+      "chars": 7180,
+      "citation": "教材·第3章（体质量表与判定）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "04-tizhi-zhenghou",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7345,
-      "citation": "",
-      "sourceType": "",
+      "chars": 7382,
+      "citation": "教材·第4章（体质与证候的关系）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "05-tizhi-tezheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7130,
-      "citation": "",
-      "sourceType": "",
+      "chars": 7166,
+      "citation": "教材·第5章（九种体质的特征）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-tizhi-liuxing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7203,
-      "citation": "",
-      "sourceType": "",
+      "chars": 7244,
+      "citation": "教材·第6章（体质的流行分布与影响因素）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "07-tizhi-tiaoli",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7283,
-      "citation": "",
-      "sourceType": "",
+      "chars": 7320,
+      "citation": "教材·第7章（体质的调理与干预）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "08-tizhi-wucha",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7269,
-      "citation": "",
-      "sourceType": "",
+      "chars": 7307,
+      "citation": "教材·第8章（体质判定的常见误区）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-tizhi-gainian",
-      "02-tizhi-chengyin",
-      "03-tizhi-liangbiao",
-      "04-tizhi-zhenghou",
-      "05-tizhi-tezheng",
-      "06-tizhi-liuxing",
-      "07-tizhi-tiaoli",
-      "08-tizhi-wucha"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": []
   }

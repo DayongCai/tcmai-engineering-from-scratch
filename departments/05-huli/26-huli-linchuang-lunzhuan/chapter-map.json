@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/26-huli-linchuang-lunzhuan",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -11,83 +11,85 @@
     {
       "chapter": "01-neike-huli",
       "textbookChapters": [
-        1,
-        3
+        1
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3616,
-      "citation": "教材·第1、3章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-lunzhuan",
-      "headerDrops": []
+      "chars": 3651,
+      "citation": "教材·第1章（内科护理轮转）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        3
+      ]
     },
     {
       "chapter": "02-waike-huli",
       "textbookChapters": [
-        1,
-        4
+        2
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3295,
-      "citation": "教材·第1、4章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-lunzhuan",
-      "headerDrops": []
+      "chars": 3330,
+      "citation": "教材·第2章（外科护理轮转）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        1,
+        4
+      ]
     },
     {
       "chapter": "03-fuer-huli",
       "textbookChapters": [
-        1
+        3
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3087,
-      "citation": "教材·第1、1章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-lunzhuan",
-      "headerDrops": []
+      "chars": 3122,
+      "citation": "教材·第3章（妇儿护理轮转）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        1,
+        1
+      ]
     },
     {
       "chapter": "04-jiwei-huli",
       "textbookChapters": [
-        1
+        4
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3006,
-      "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-lunzhuan",
-      "headerDrops": []
+      "chars": 3043,
+      "citation": "教材·第4章（急危重症护理轮转）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        1
+      ]
     },
     {
       "chapter": "05-zhongyi-huli-jishu",
       "textbookChapters": [
-        2,
         5
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2986,
-      "citation": "教材·第2、5章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-lunzhuan",
-      "headerDrops": []
+      "chars": 3027,
+      "citation": "教材·第5章（中医护理技术临床应用轮转）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        2
+      ]
     },
     {
       "chapter": "06-chuke-kaohe",
-      "textbookChapters": [],
-      "outOfRange": [
-        14,
-        17
+      "textbookChapters": [
+        6
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3076,
-      "citation": "教材·第14、17章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-lunzhuan",
+      "chars": 3116,
+      "citation": "教材·第6章（出科考核与护理个案复盘）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
@@ -97,22 +99,45 @@
       2,
       3,
       4,
-      5
-    ],
-    "uncoveredTextbookChapters": [
+      5,
       6
     ],
+    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": [
+    "outOfRangeCitations": [],
+    "headerDrops": [
       {
-        "chapter": "06-chuke-kaohe",
-        "numbers": [
-          14,
-          17
-        ],
-        "citation": "教材·第14、17章（chapter-map 的 srcChapters 登记）"
+        "chapter": "01-neike-huli",
+        "missing": [
+          3
+        ]
+      },
+      {
+        "chapter": "02-waike-huli",
+        "missing": [
+          1,
+          4
+        ]
+      },
+      {
+        "chapter": "03-fuer-huli",
+        "missing": [
+          1,
+          1
+        ]
+      },
+      {
+        "chapter": "04-jiwei-huli",
+        "missing": [
+          1
+        ]
+      },
+      {
+        "chapter": "05-zhongyi-huli-jishu",
+        "missing": [
+          2
+        ]
       }
-    ],
-    "headerDrops": []
+    ]
   }
 }

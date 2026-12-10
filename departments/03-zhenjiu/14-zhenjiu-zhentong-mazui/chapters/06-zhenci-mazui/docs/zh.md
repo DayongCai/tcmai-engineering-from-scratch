@@ -6,7 +6,7 @@
 
 **双根因定位:** 环境逼迫（手术室里能省的药必须省，能少一分的风险必须少一分，而针灸恰好是一个成本极低、可停可撤的附加手段）+ 知识积累（要判断这个手段能做什么，先得知道针刺信号在哪一层被整合、又被哪一层阻断，这只能从传入通路与背角神经元的行为里读出来）
 
-**教材出处:** 派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；原始出处见各单元 `source` 字段（父课 `shiyan-zhenjiu`、`cifa-jiufa`）。
+**教材出处：** 教材·第6章（针刺辅助麻醉）。派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；原始出处见各单元 `source` 字段（父课 `shiyan-zhenjiu`、`cifa-jiufa`）。
 
 ## 一、「针麻」一个词盖了三件事
 

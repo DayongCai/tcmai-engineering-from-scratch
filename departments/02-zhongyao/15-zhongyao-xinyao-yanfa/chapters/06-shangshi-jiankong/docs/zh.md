@@ -1,5 +1,7 @@
 # 第 6 章 · 监测的价值不在发现报告，在把信号闭成环
 
+**本章口径：** 教材·第6章（上市后安全性监测与药物警戒）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。
+
 > **MOTTO:** 「Pharmacovigilance is the science and activities relating to the detection, assessment, understanding and prevention of adverse effects or any other possible drug-related problems.」——《WHO 草药安全性监测与药物警戒体系指南·第1条》（S01，本库译：药物警戒是对不良反应进行发现、评估、理解与预防的科学与活动）。四个动词是并列的，缺"预防"这一环，前三个就只是档案工作。
 
 > **PROBLEM:** 上市两年收到若干份"肝功能异常"报告，全部标注"可能无关"，依据是"患者有基础病"。四样要素——用药起止时间、异常出现时间、停药后转归、合并用药清单——只填了一样。**报告写得很确定，信息其实不够。** 而"信息不足"本身就是个信号：它说明采集环节的设计有缺陷，不说明药没问题。

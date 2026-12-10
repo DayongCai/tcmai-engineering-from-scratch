@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/10-zhongyi-neike-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -154,22 +154,26 @@
     },
     {
       "chapter": "13-zhengfang-liaoxiao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 8370,
-      "citation": "",
-      "sourceType": "",
+      "chars": 8410,
+      "citation": "教材·第13章（证候方剂疗效的因果边界）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "14-fenxing-icd11",
-      "textbookChapters": [],
+      "textbookChapters": [
+        14
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7218,
-      "citation": "",
-      "sourceType": "",
+      "chars": 7254,
+      "citation": "教材·第14章（内科分型与ICD-11映射）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
@@ -186,16 +190,12 @@
       9,
       10,
       11,
-      12
-    ],
-    "uncoveredTextbookChapters": [
+      12,
       13,
       14
     ],
-    "unmappedCourseChapters": [
-      "13-zhengfang-liaoxiao",
-      "14-fenxing-icd11"
-    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": []
   }

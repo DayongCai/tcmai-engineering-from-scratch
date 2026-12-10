@@ -1,0 +1,233 @@
+{
+  "subject": "09-jichu/09-yixue-yichuan-xue",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 12,
+  "chapters": [
+    {
+      "chapter": "01-yichuanxue-gailun",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7448,
+      "citation": "教材·第1章（医学遗传学概论）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        9
+      ]
+    },
+    {
+      "chapter": "02-jiyin-de-jiegou-zuzhi",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7340,
+      "citation": "教材·第2章（基因的结构与组织）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        10
+      ]
+    },
+    {
+      "chapter": "03-jiyin-tubian-yu-xiaoying",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7392,
+      "citation": "教材·第3章（基因突变与效应）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        10
+      ]
+    },
+    {
+      "chapter": "04-xipu-yu-chuandi-fangshi",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7312,
+      "citation": "教材·第4章（系谱分析与传递方式）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        11
+      ]
+    },
+    {
+      "chapter": "05-dan-jiyin-yichuanbing",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7366,
+      "citation": "教材·第5章（单基因遗传病）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        11
+      ]
+    },
+    {
+      "chapter": "06-duo-jiyin-yuzhi-moxing",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7367,
+      "citation": "教材·第6章（多基因遗传与阈值模型）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        12
+      ]
+    },
+    {
+      "chapter": "07-yiganxing-yu-zaifa-fengxian",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7379,
+      "citation": "教材·第7章（易感性与再发风险）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        12
+      ]
+    },
+    {
+      "chapter": "08-heti-yu-ranse-ti-jibian",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7299,
+      "citation": "教材·第8章（核型与染色体畸变）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "09-changjian-ranse-ti-bing",
+      "textbookChapters": [
+        9
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7357,
+      "citation": "教材·第9章（常见染色体病）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "10-qunti-yichuan-xue",
+      "textbookChapters": [
+        10
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7375,
+      "citation": "教材·第10章（群体遗传学）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "11-linchuang-yichuan-xue",
+      "textbookChapters": [
+        11
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7268,
+      "citation": "教材·第11章（临床遗传学）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "12-zhongyi-yichuan-xue",
+      "textbookChapters": [
+        12
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7391,
+      "citation": "教材·第12章（中医遗传学）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [],
+    "headerDrops": [
+      {
+        "chapter": "01-yichuanxue-gailun",
+        "missing": [
+          9
+        ]
+      },
+      {
+        "chapter": "02-jiyin-de-jiegou-zuzhi",
+        "missing": [
+          10
+        ]
+      },
+      {
+        "chapter": "03-jiyin-tubian-yu-xiaoying",
+        "missing": [
+          10
+        ]
+      },
+      {
+        "chapter": "04-xipu-yu-chuandi-fangshi",
+        "missing": [
+          11
+        ]
+      },
+      {
+        "chapter": "05-dan-jiyin-yichuanbing",
+        "missing": [
+          11
+        ]
+      },
+      {
+        "chapter": "06-duo-jiyin-yuzhi-moxing",
+        "missing": [
+          12
+        ]
+      },
+      {
+        "chapter": "07-yiganxing-yu-zaifa-fengxian",
+        "missing": [
+          12
+        ]
+      }
+    ]
+  }
+}

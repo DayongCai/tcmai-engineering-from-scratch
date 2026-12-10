@@ -6,12 +6,13 @@
       "subject": "01-zhongyi/01-zhongyi-jichu-lilun",
       "status": "partial",
       "chapters": 10,
-      "total": 12,
+      "total": 13,
       "covered": 9,
       "uncovered": [
         6,
         9,
-        11
+        11,
+        13
       ],
       "unmapped": 0,
       "headerDrops": []
@@ -38,12 +39,12 @@
     },
     {
       "subject": "01-zhongyi/04-zhongyi-tizhi-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 0,
+      "covered": 8,
       "uncovered": [],
-      "unmapped": 8,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -60,22 +61,41 @@
     },
     {
       "subject": "01-zhongyi/06-neijing-xuandu",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 10,
       "total": 31,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 10,
+      "covered": 13,
+      "uncovered": [
+        1,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "01-zhongyi/07-shanghanlun",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 12,
       "total": 12,
-      "covered": 0,
+      "covered": 12,
       "uncovered": [],
-      "unmapped": 12,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -100,15 +120,12 @@
     },
     {
       "subject": "01-zhongyi/10-zhongyi-neike-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 14,
       "total": 14,
-      "covered": 12,
-      "uncovered": [
-        13,
-        14
-      ],
-      "unmapped": 2,
+      "covered": 14,
+      "uncovered": [],
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -143,109 +160,124 @@
     },
     {
       "subject": "01-zhongyi/14-zhongyi-zhenghou-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 27,
       "total": 12,
       "covered": 12,
       "uncovered": [],
-      "unmapped": 1,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "01-zhongyi/15-zhongyi-gejia-xueshuo",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 8,
       "total": 14,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 8,
+      "covered": 10,
+      "uncovered": [
+        3,
+        4,
+        5,
+        12
+      ],
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "01-zhongyi/16-zhongyi-zhexue-shi",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 0,
+      "covered": 8,
       "uncovered": [],
-      "unmapped": 8,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "01-zhongyi/17-zhongyi-jizhen-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 12,
       "total": 12,
-      "covered": 0,
+      "covered": 12,
       "uncovered": [],
-      "unmapped": 12,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "01-zhongyi/18-zhongyi-gubing-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 12,
       "total": 12,
-      "covered": 0,
+      "covered": 12,
       "uncovered": [],
-      "unmapped": 12,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "01-zhongyi/19-zhongyi-laonianbing-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 12,
       "total": 12,
-      "covered": 0,
+      "covered": 12,
       "uncovered": [],
-      "unmapped": 12,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "01-zhongyi/20-zhongyi-jingshenbing-xue",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 12,
       "total": 12,
-      "covered": 0,
+      "covered": 12,
       "uncovered": [],
-      "unmapped": 12,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "01-zhongyi/21-zhongyi-linchuang-lunzhuan",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
+      "covered": 6,
       "uncovered": [],
-      "unmapped": 6,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "01-zhongyi/22-zhongyi-biye-sheji",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 28,
       "total": 28,
-      "covered": 0,
+      "covered": 28,
       "uncovered": [],
-      "unmapped": 28,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
       "status": "partial",
       "chapters": 10,
-      "total": 10,
-      "covered": 5,
+      "total": 11,
+      "covered": 10,
       "uncovered": [
-        4,
-        6,
-        8,
-        9,
-        10
+        11
       ],
       "unmapped": 0,
-      "headerDrops": []
+      "headerDrops": [
+        {
+          "chapter": "02-daqi-xiaxian",
+          "missing": [
+            3
+          ]
+        },
+        {
+          "chapter": "06-yinxu-laore",
+          "missing": [
+            1,
+            2
+          ]
+        }
+      ]
     },
     {
       "subject": "02-zhongyao/01-zhongyaoxue",
@@ -387,13 +419,53 @@
       ]
     },
     {
-      "subject": "02-zhongyao/15-zhongyao-xinyao-yanfa",
-      "status": "partial",
+      "subject": "02-zhongyao/11-zhongyao-yaodai-donglixue",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 0,
+      "covered": 8,
       "uncovered": [],
-      "unmapped": 5,
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "02-zhongyao/12-daodi-yaocai",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "02-zhongyao/13-zhongchengyao-linchuang",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "02-zhongyao/14-peiwu-yu-jinji",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "02-zhongyao/15-zhongyao-xinyao-yanfa",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -484,18 +556,26 @@
     },
     {
       "subject": "02-zhongyao/20-zhongyao-biye-sheji",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 2,
-      "uncovered": [
-        3,
-        4,
-        5,
-        6
-      ],
+      "covered": 6,
+      "uncovered": [],
       "unmapped": 0,
-      "headerDrops": []
+      "headerDrops": [
+        {
+          "chapter": "03-shiyan-shixian",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "05-lunwen-dabian",
+          "missing": [
+            1
+          ]
+        }
+      ]
     },
     {
       "subject": "02-zhongyao/21-zhongyao-du-li-xue",
@@ -511,8 +591,8 @@
       "subject": "03-zhenjiu/01-jingluo-xue",
       "status": "partial",
       "chapters": 10,
-      "total": 18,
-      "covered": 17,
+      "total": 20,
+      "covered": 19,
       "uncovered": [
         3
       ],
@@ -523,10 +603,11 @@
       "subject": "03-zhenjiu/02-shuxue-xue",
       "status": "partial",
       "chapters": 12,
-      "total": 16,
-      "covered": 15,
+      "total": 19,
+      "covered": 17,
       "uncovered": [
-        1
+        1,
+        18
       ],
       "unmapped": 0,
       "headerDrops": []
@@ -619,11 +700,71 @@
       "headerDrops": []
     },
     {
+      "subject": "03-zhenjiu/09-kangfu-yixue-jichu",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
       "subject": "03-zhenjiu/10-shiyan-zhenjiu-xue",
       "status": "mapped",
       "chapters": 11,
       "total": 13,
       "covered": 13,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "03-zhenjiu/11-wuli-zhiliao",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "03-zhenjiu/12-erxue-zhenduan-xue",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "03-zhenjiu/13-zhendao-yixue",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "03-zhenjiu/14-zhenjiu-zhentong-mazui",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "03-zhenjiu/15-zhongyi-kangfu-xue",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
       "uncovered": [],
       "unmapped": 0,
       "headerDrops": []
@@ -718,11 +859,51 @@
       ]
     },
     {
+      "subject": "04-gushang/01-zhongyi-yundong-xue",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "04-gushang/02-yao-shang-jiepou",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
       "subject": "04-gushang/03-gushang-kexue-jichu",
       "status": "mapped",
       "chapters": 10,
       "total": 11,
       "covered": 11,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "04-gushang/04-chuangshang-jijiu-xue",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "04-gushang/05-yundong-yixue",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
       "uncovered": [],
       "unmapped": 0,
       "headerDrops": []
@@ -829,29 +1010,103 @@
       "headerDrops": []
     },
     {
+      "subject": "04-gushang/10-jizhu-bing-xue",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "04-gushang/11-guanjie-bing-xue",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "04-gushang/12-guzhishusong-tuibian",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "04-gushang/13-zhongyi-zhengji-xue",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "04-gushang/14-kangfu-gongcheng-zhiju",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "04-gushang/15-gushang-kangfu-pingding",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
       "subject": "04-gushang/16-gushang-linchuang-lunzhuan",
-      "status": "unregistered",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 0,
+      "covered": 6,
       "uncovered": [],
-      "unmapped": 6,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
       "subject": "04-gushang/17-gushang-biye-sheji",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 2,
-      "uncovered": [
-        1,
-        4,
-        5,
-        6
-      ],
-      "unmapped": 2,
-      "headerDrops": []
+      "covered": 6,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "01-xuan-ti",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "04-liaoxiao-pingjia",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "06-zhishi-yijiao",
+          "missing": [
+            3
+          ]
+        }
+      ]
     },
     {
       "subject": "05-huli/01-zhongyi-huli-jichu",
@@ -864,20 +1119,49 @@
       "headerDrops": []
     },
     {
-      "subject": "05-huli/03-jiankang-pinggu",
-      "status": "partial",
-      "chapters": 8,
-      "total": 8,
-      "covered": 3,
-      "uncovered": [
-        1,
-        2,
-        6,
-        7,
-        8
-      ],
+      "subject": "05-huli/02-jichu-huli-xue",
+      "status": "mapped",
+      "chapters": 14,
+      "total": 14,
+      "covered": 14,
+      "uncovered": [],
       "unmapped": 0,
       "headerDrops": []
+    },
+    {
+      "subject": "05-huli/03-jiankang-pinggu",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "01-sishiying-kuangjia",
+          "missing": [
+            3
+          ]
+        },
+        {
+          "chapter": "02-shengli-shiying",
+          "missing": [
+            4
+          ]
+        },
+        {
+          "chapter": "05-huanjing-shiying",
+          "missing": [
+            4
+          ]
+        },
+        {
+          "chapter": "07-jilu-goutong",
+          "missing": [
+            5
+          ]
+        }
+      ]
     },
     {
       "subject": "05-huli/04-zhongyi-huli-jishu",
@@ -960,6 +1244,61 @@
       "headerDrops": []
     },
     {
+      "subject": "05-huli/12-jiwei-zhengzheng-huli",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "01-fenzhen-youxian",
+          "missing": [
+            2,
+            3
+          ]
+        },
+        {
+          "chapter": "02-fusu-chuchan",
+          "missing": [
+            5
+          ]
+        },
+        {
+          "chapter": "03-xiuke-fusu",
+          "missing": [
+            6
+          ]
+        },
+        {
+          "chapter": "04-huxishuai-tongqi",
+          "missing": [
+            7
+          ]
+        },
+        {
+          "chapter": "05-zhongdu-huli",
+          "missing": [
+            10
+          ]
+        },
+        {
+          "chapter": "07-jiance-jishu",
+          "missing": [
+            4,
+            8
+          ]
+        },
+        {
+          "chapter": "08-zhentong-zhenwang",
+          "missing": [
+            9
+          ]
+        }
+      ]
+    },
+    {
       "subject": "05-huli/13-huli-guanli-xue",
       "status": "mapped",
       "chapters": 6,
@@ -981,12 +1320,12 @@
     },
     {
       "subject": "05-huli/15-huli-yanjiu-zhengxun",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 8,
       "total": 8,
-      "covered": 0,
+      "covered": 8,
       "uncovered": [],
-      "unmapped": 8,
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -1091,30 +1430,76 @@
     },
     {
       "subject": "05-huli/26-huli-linchuang-lunzhuan",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 5,
-      "uncovered": [
-        6
-      ],
+      "covered": 6,
+      "uncovered": [],
       "unmapped": 0,
-      "headerDrops": []
+      "headerDrops": [
+        {
+          "chapter": "01-neike-huli",
+          "missing": [
+            3
+          ]
+        },
+        {
+          "chapter": "02-waike-huli",
+          "missing": [
+            1,
+            4
+          ]
+        },
+        {
+          "chapter": "03-fuer-huli",
+          "missing": [
+            1,
+            1
+          ]
+        },
+        {
+          "chapter": "04-jiwei-huli",
+          "missing": [
+            1
+          ]
+        },
+        {
+          "chapter": "05-zhongyi-huli-jishu",
+          "missing": [
+            2
+          ]
+        }
+      ]
     },
     {
       "subject": "05-huli/27-huli-biye-sheji",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 6,
       "total": 6,
-      "covered": 2,
-      "uncovered": [
-        1,
-        2,
-        3,
-        4
-      ],
+      "covered": 6,
+      "uncovered": [],
       "unmapped": 0,
-      "headerDrops": []
+      "headerDrops": [
+        {
+          "chapter": "01-xuan-ti",
+          "missing": [
+            5
+          ]
+        },
+        {
+          "chapter": "02-zhengju-chaxun",
+          "missing": [
+            6
+          ]
+        },
+        {
+          "chapter": "03-ganyu-shixian",
+          "missing": [
+            5,
+            6
+          ]
+        }
+      ]
     },
     {
       "subject": "06-guanli/01-yixue-tongjixue",
@@ -1132,6 +1517,26 @@
         17,
         18
       ],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "06-guanli/02-zhongyiyao-zhengce-fagui",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "06-guanli/03-zhongyi-guanli-xue",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
       "unmapped": 0,
       "headerDrops": []
     },
@@ -1157,6 +1562,16 @@
       "headerDrops": []
     },
     {
+      "subject": "06-guanli/05-zhongyi-wenhua-chuanbo",
+      "status": "mapped",
+      "chapters": 6,
+      "total": 6,
+      "covered": 6,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
       "subject": "06-guanli/06-yiyuan-guanli-xue",
       "status": "partial",
       "chapters": 10,
@@ -1174,6 +1589,26 @@
         19,
         20
       ],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "06-guanli/07-zhongyi-jiaoyu-xue",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "06-guanli/08-jiankang-fuwu-guanli",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
       "unmapped": 0,
       "headerDrops": []
     },
@@ -1209,11 +1644,59 @@
       "headerDrops": []
     },
     {
+      "subject": "06-guanli/11-yiyuan-xinxihua-bingan",
+      "status": "partial",
+      "chapters": 8,
+      "total": 18,
+      "covered": 11,
+      "uncovered": [
+        2,
+        4,
+        7,
+        9,
+        10,
+        16,
+        18
+      ],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "06-guanli/12-zhongyiyao-biaozhunhua",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
       "subject": "06-guanli/13-linchuang-keyan-fangfa",
       "status": "mapped",
       "chapters": 8,
       "total": 8,
       "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "06-guanli/14-zhishichanquan-zhuanhua",
+      "status": "mapped",
+      "chapters": 6,
+      "total": 6,
+      "covered": 6,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "06-guanli/15-zhongyi-guojijiaoyu",
+      "status": "mapped",
+      "chapters": 6,
+      "total": 6,
+      "covered": 6,
       "uncovered": [],
       "unmapped": 0,
       "headerDrops": []
@@ -1338,6 +1821,26 @@
       ]
     },
     {
+      "subject": "07-zhineng/01-yixue-rengong-zhineng-daolun",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "07-zhineng/02-zhongyi-ruanjian-jiagou-xue",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
       "subject": "07-zhineng/03-zhongyi-zhineng-shebei",
       "status": "partial",
       "chapters": 6,
@@ -1369,6 +1872,16 @@
       "headerDrops": []
     },
     {
+      "subject": "07-zhineng/04-zhongyi-ziran-yuyan-chuli",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
       "subject": "07-zhineng/05-zhongyi-zhishi-tupu",
       "status": "partial",
       "chapters": 6,
@@ -1384,6 +1897,106 @@
       "headerDrops": []
     },
     {
+      "subject": "07-zhineng/06-zhongyi-zhineng-bianzheng",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "07-zhineng/07-yixue-tuxiang-shezhen",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "07-zhineng/08-maizhen-keguanhua",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "07-zhineng/09-zhongyi-dashuju-fenxi",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "07-zhineng/10-llm-yu-zhongyi-zhinengti",
+      "status": "mapped",
+      "chapters": 12,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "07-zhineng/11-zhongyi-jiqiren-xue",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "07-zhineng/12-shuzi-renti-xuni-fangzhen",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "07-zhineng/13-zhongyi-duomotai-ronghe",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "07-zhineng/14-yixue-shuju-anquan-yinsi",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "07-zhineng/15-zhongyi-ai-lunli-zhili",
+      "status": "mapped",
+      "chapters": 8,
+      "total": 8,
+      "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
       "subject": "07-zhineng/16-jiqi-xuexi",
       "status": "mapped",
       "chapters": 16,
@@ -1395,12 +2008,16 @@
     },
     {
       "subject": "07-zhineng/17-zhongyi-xinxi-xue",
-      "status": "unregistered",
+      "status": "partial",
       "chapters": 6,
       "total": 34,
-      "covered": 0,
-      "uncovered": [],
-      "unmapped": 6,
+      "covered": 31,
+      "uncovered": [
+        17,
+        18,
+        34
+      ],
+      "unmapped": 0,
       "headerDrops": []
     },
     {
@@ -1528,6 +2145,16 @@
       "chapters": 8,
       "total": 8,
       "covered": 8,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": []
+    },
+    {
+      "subject": "08-wuguan/11-kouqiang-hemian-waike",
+      "status": "mapped",
+      "chapters": 10,
+      "total": 10,
+      "covered": 10,
       "uncovered": [],
       "unmapped": 0,
       "headerDrops": []
@@ -1723,6 +2350,59 @@
       "headerDrops": []
     },
     {
+      "subject": "09-jichu/09-yixue-yichuan-xue",
+      "status": "mapped",
+      "chapters": 12,
+      "total": 12,
+      "covered": 12,
+      "uncovered": [],
+      "unmapped": 0,
+      "headerDrops": [
+        {
+          "chapter": "01-yichuanxue-gailun",
+          "missing": [
+            9
+          ]
+        },
+        {
+          "chapter": "02-jiyin-de-jiegou-zuzhi",
+          "missing": [
+            10
+          ]
+        },
+        {
+          "chapter": "03-jiyin-tubian-yu-xiaoying",
+          "missing": [
+            10
+          ]
+        },
+        {
+          "chapter": "04-xipu-yu-chuandi-fangshi",
+          "missing": [
+            11
+          ]
+        },
+        {
+          "chapter": "05-dan-jiyin-yichuanbing",
+          "missing": [
+            11
+          ]
+        },
+        {
+          "chapter": "06-duo-jiyin-yuzhi-moxing",
+          "missing": [
+            12
+          ]
+        },
+        {
+          "chapter": "07-yiganxing-yu-zaifa-fengxian",
+          "missing": [
+            12
+          ]
+        }
+      ]
+    },
+    {
       "subject": "09-jichu/10-bingli-xue",
       "status": "mapped",
       "chapters": 21,
@@ -1838,6 +2518,17 @@
       "reason": "仅 2 次字面提及，证据不足"
     },
     {
+      "subject": "01-zhongyi/01-zhongyi-jichu-lilun",
+      "textbookChapter": 13,
+      "title": "体质学说与体质辨识",
+      "nearestCourseChapter": "09-tizhi-fabing",
+      "nearestHits": 2,
+      "textbookChars": 8157,
+      "textbookExcerpt": "--- 【网络校准·2026-08】\"十四五\"规划教材中\"体质\"为独立章(位于经络之后、病因之前); 本版依此升级: 原种子 11.3 小节(体质辨识与健康管理",
+      "verdict": "待核",
+      "reason": "仅 2 次字面提及，证据不足"
+    },
+    {
       "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
       "textbookChapter": 9,
       "title": "经络辨证",
@@ -1849,81 +2540,257 @@
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
-      "subject": "01-zhongyi/10-zhongyi-neike-xue",
-      "textbookChapter": 13,
-      "title": "证候方剂疗效的因果边界",
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 1,
+      "title": "素问·养生总纲",
       "nearestCourseChapter": null,
       "nearestHits": 0,
-      "textbookChars": 8208,
-      "textbookExcerpt": "--- ## 本章要回答的问题 教材把「理、法、方、药一线贯通」写得很厚：一个证后面跟着一个治法、一首代表方。学习者很容易把这条线读成因果链——证候是原因，方剂",
+      "textbookChars": 8526,
+      "textbookExcerpt": "--- ## 上古天真论（素问第1篇） 昔在黄帝，生而神灵，弱而能言，幼而徇齐，长而敦敏，成而登天。乃问于天师曰：余闻上古之人，春秋皆度百岁，而动作不衰；今时之",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
-      "subject": "01-zhongyi/10-zhongyi-neike-xue",
-      "textbookChapter": 14,
-      "title": "内科分型与ICD-11映射",
-      "nearestCourseChapter": "14-fenxing-icd11",
-      "nearestHits": 2,
-      "textbookChars": 8289,
-      "textbookExcerpt": "--- ## 本章要回答的问题 教材第 12 章给了一个很舒服的印象：中医病证进了 ICD-11，一病一码、一证一码，编码一填，数据就能跨机构比较。真去做映射的",
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 7,
+      "title": "素问·针刺保命",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 9290,
+      "textbookExcerpt": "--- ## 宝命全形论（素问第25篇） **通读**：通读：本篇论宝命全形之道——人禀天地之气而生，治病须\"法天则地，随应而动\"，提出\"天覆地载，万物悉备，莫",
       "verdict": "待核",
-      "reason": "仅 2 次字面提及，证据不足"
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
-      "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
-      "textbookChapter": 4,
-      "title": "赭石：镇逆不是一个症状，是一条轴",
-      "nearestCourseChapter": "04-zheshi",
-      "nearestHits": 64,
-      "textbookChars": 21999,
-      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 4.1 一、医方·（十四）治膈食",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 64 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
-      "textbookChapter": 6,
-      "title": "阴虚劳热：一方一法，不立总方",
-      "nearestCourseChapter": "06-yinxu-laore",
-      "nearestHits": 18,
-      "textbookChars": 38784,
-      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 6.1 一、医方·（一）治阴虚劳",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 18 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
+      "subject": "01-zhongyi/06-neijing-xuandu",
       "textbookChapter": 8,
-      "title": "脑充血：借来的病名，换掉的治法",
-      "nearestCourseChapter": "08-naochongxue",
-      "nearestHits": 52,
-      "textbookChars": 32949,
-      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 8.1 一、医方·（十二）治内外",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 52 次，但没有一章专门讲它"
+      "title": "素问·热病论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8183,
+      "textbookExcerpt": "--- ## 热论（素问第31篇） **通读**：通读：本篇为外感热病（伤寒）之总纲——\"今夫热病者，皆伤寒之类也\"，详述六经传变（巨阳→阳明→少阳→太阴→少阴",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
-      "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
+      "subject": "01-zhongyi/06-neijing-xuandu",
       "textbookChapter": 9,
-      "title": "医案：他把「治好了」写成可复核的步骤",
-      "nearestCourseChapter": "09-yian-dufa",
-      "nearestHits": 25,
-      "textbookChars": 78885,
-      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 9.1 五、医案·（二）气病门 ",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 25 次，但没有一章专门讲它"
+      "title": "素问·疟咳论",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8154,
+      "textbookExcerpt": "--- ## 疟论（素问第35篇） **通读**：通读：本篇为疟疾之专论——论疟之病因（风寒之邪与卫气相搏）、发作机理（阴阳上下交争，寒热往来）、间日疟与三日疟",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 10,
+      "title": "素问·痛腹腰痛",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8157,
+      "textbookExcerpt": "--- ## 举痛论（素问第39篇） **通读**：通读：本篇论诸痛之病机——\"经脉流行不止，环周不休，寒气入经而稽迟，泣而不行\"致痛，举十四种痛证（卒然痛死不",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 11,
+      "title": "素问·风痹痿厥",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8169,
+      "textbookExcerpt": "--- ## 风论（素问第42篇） **通读**：通读：本篇论风邪致病之\"善行数变\"——\"风者，百病之长也\"，详述五脏风（肺风/心风/肝风/脾风/肾风/胃风）与",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 13,
+      "title": "素问·刺法刺禁",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8200,
+      "textbookExcerpt": "--- ## 刺要论（素问第50篇） **通读**：通读：本篇论针刺深浅之要——\"病有浮沉，刺有浅深，各至其理，无过其道\"，过之则内伤（害五藏），不及则外壅（邪",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 15,
+      "title": "素问·调经缪刺",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8985,
+      "textbookExcerpt": "--- ## 调经论（素问第62篇） **通读**：通读：本篇论\"有余不足\"之调经大法——\"有余有五，不足有五\"，详述神、气、血、形、志之有余不足病候与刺法（刺",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 21,
+      "title": "灵枢·经筋骨度",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8866,
+      "textbookExcerpt": "--- ## 经筋（灵枢第13篇） **通读**：通读：本篇论十二经筋——\"足太阳之筋，起于足小指，上结于踝\"等十二经筋之起止循行、结聚（皆结于骨节）与病候（经",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 22,
+      "title": "灵枢·营卫气血",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8162,
+      "textbookExcerpt": "--- ## 营卫生会（灵枢第18篇） **通读**：通读：本篇论营卫之生成与会合——\"人受气于谷，谷入于胃，以传与肺，五藏六府，皆以受气，其清者为营，浊者为卫",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 23,
+      "title": "灵枢·病证刺治",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 9220,
+      "textbookExcerpt": "--- ## 癫狂（灵枢第22篇） **通读**：通读：本篇论癫狂之病与刺法——\"癫疾始生，先不乐，头重痛，视举目赤\"，辨癫疾（骨癫疾/筋癫疾/脉癫疾）与狂（狂",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 24,
+      "title": "灵枢·脏腑身形",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8622,
+      "textbookExcerpt": "--- ## 师传（灵枢第29篇） **通读**：通读：本篇为\"先师之所传\"之临证要领——\"上以治民，下以治身，使百姓无病\"，论问诊之要（入国问俗，入家问讳，上",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 25,
+      "title": "灵枢·津液清浊",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8151,
+      "textbookExcerpt": "--- ## 五癃津液别（灵枢第36篇） **通读**：通读：本篇论津液之别与五癃——\"水谷入于口，输于肠胃，其液别为五\"，辨溺（水谷入于口……津液别为溺）、汗",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 26,
+      "title": "灵枢·梦诊天年",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 9439,
+      "textbookExcerpt": "--- ## 阴阳系日月（灵枢第41篇） **通读**：通读：本篇以日月系阴阳经脉——\"腰以上为天，腰以下为地，故天为阳，地为阴\"，论十二月与十二经脉之对应（寅",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 27,
+      "title": "灵枢·色诊禁服",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 9808,
+      "textbookExcerpt": "--- ## 禁服（灵枢第48篇） **通读**：通读：本篇为\"禁服\"（禁之勿妄泄，服之勿失）之篇——\"夫九针者，始于一而终于九，然未得其要道也\"，论\"审察卫气",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 28,
+      "title": "灵枢·水胀五形",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 10235,
+      "textbookExcerpt": "--- ## 水胀（灵枢第57篇） **通读**：通读：本篇辨水胀与肤胀、鼓胀、肠覃、石瘕——\"水始起也，目窠上微肿，如新卧起之状，其颈脉动，时咳，阴股间寒，足",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 29,
+      "title": "灵枢·五音通天",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 9425,
+      "textbookExcerpt": "--- ## 五音五味（灵枢第65篇） **通读**：通读：本篇论五音（角徵宫商羽）与五味之配属——\"右征与少征，调右手太阳上。左商与左征，调左手阳明上\"等五音",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/06-neijing-xuandu",
+      "textbookChapter": 30,
+      "title": "灵枢·官能九宫",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8829,
+      "textbookExcerpt": "--- ## 官能（灵枢第73篇） **通读**：通读：本篇论\"官能\"（任官授能）——\"余闻九针于夫子众多矣，不可胜数。余推而论之，以为一纪\"，论\"各得其人，任",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/15-zhongyi-gejia-xueshuo",
+      "textbookChapter": 3,
+      "title": "医经学派",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 34458,
+      "textbookExcerpt": "--- ## 3.1 医经学派概述 ### 3.1.1 学派形成与特点 #### 3.1.1.1 以《内经》注疏研究为核心 医经学派以《黄帝内经》等医学经典的注",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/15-zhongyi-gejia-xueshuo",
+      "textbookChapter": 4,
+      "title": "经方学派",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 28547,
+      "textbookExcerpt": "--- ## 4.1 经方学派概述 ### 4.1.1 医经与经方之分(《汉书·艺文志》方技四家) 医经与经方之分,始见于《汉书·艺文志》。《艺文志》系班固据刘",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/15-zhongyi-gejia-xueshuo",
+      "textbookChapter": 5,
+      "title": "伤寒学派",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 33509,
+      "textbookExcerpt": "--- ## 5.1 伤寒学派概述 ### 5.1.1 学派的形成(专门研究《伤寒论》的注家群体) 伤寒学派是以研究和阐发张仲景《伤寒论》辨证论治规律为宗旨而兴",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "01-zhongyi/15-zhongyi-gejia-xueshuo",
+      "textbookChapter": 12,
+      "title": "汇通学派",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 27410,
+      "textbookExcerpt": "--- ## 12.1 汇通学派概述 ### 12.1.1 汇通思潮的形成(近现代西学东渐) 中西医学汇通，即将西方医学与中医学汇聚而沟通。明末清初，西洋医学随",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
       "subject": "01-zhongyi/23-zhongcan-xilu-xuandu",
-      "textbookChapter": 10,
-      "title": "参西的边界：能借病名与验证，不能借解释与因果",
-      "nearestCourseChapter": "10-canxi-bianjie",
-      "nearestHits": 22,
-      "textbookChars": 18737,
-      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 10.1 三、医论 ### 10",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 22 次，但没有一章专门讲它"
+      "textbookChapter": 11,
+      "title": "附录·全帙补录：未入主题的方剂与药物解",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 141835,
+      "textbookExcerpt": "--- 按「章-节-小节-段落」编码照录母本正文，**一字未改**；出处表见后文 N.1，改写与判断在 N.2–N.5。 ## 11.1 一、医方·（四）治喘息",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
       "subject": "02-zhongyao/01-zhongyaoxue",
@@ -2003,50 +2870,6 @@
       "reason": "课程正文提到该章主题 13 次，但没有一章专门讲它"
     },
     {
-      "subject": "02-zhongyao/20-zhongyao-biye-sheji",
-      "textbookChapter": 3,
-      "title": "实验与建模实现",
-      "nearestCourseChapter": "03-shiyan-shixian",
-      "nearestHits": 16,
-      "textbookChars": 3216,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 毕设最容易失控的阶段是「做实验」：平行样做到一半发现对照品不够，数据处理时才想起没记柱温，图谱跑完发现质控针一次没插。这",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 16 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "02-zhongyao/20-zhongyao-biye-sheji",
-      "textbookChapter": 4,
-      "title": "质量一致性与方法学验证",
-      "nearestCourseChapter": "04-fangfaxue-yanzheng",
-      "nearestHits": 4,
-      "textbookChars": 3182,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 「我的方法能测出来」与「我的方法可以被别人重复」是两件事。前者只要仪器能出峰就成立，后者要用一组固定实验去回答：专属性够",
-      "verdict": "待核",
-      "reason": "仅 4 次字面提及，证据不足"
-    },
-    {
-      "subject": "02-zhongyao/20-zhongyao-biye-sheji",
-      "textbookChapter": 5,
-      "title": "论文写作与答辩",
-      "nearestCourseChapter": "05-lunwen-dabian",
-      "nearestHits": 15,
-      "textbookChars": 3236,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 论文不是把实验日志誊清，而是把「问题、方法、证据、边界」串成一条外人能检验的链。答辩考的也不是你做了多少实验，而是你能不",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 15 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "02-zhongyao/20-zhongyao-biye-sheji",
-      "textbookChapter": 6,
-      "title": "知识移交：实验记录与交接",
-      "nearestCourseChapter": "06-zhishi-yijiao",
-      "nearestHits": 21,
-      "textbookChars": 3173,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 毕设的最后一道题不是答辩，而是移交：下一届学生能不能接着你的数据做下去。实验室里最常见的浪费是「上一个人的原始数据找不到",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 21 次，但没有一章专门讲它"
-    },
-    {
       "subject": "03-zhenjiu/01-jingluo-xue",
       "textbookChapter": 3,
       "title": "经络腧穴理论的形成及学术发展",
@@ -2060,6 +2883,17 @@
     {
       "subject": "03-zhenjiu/02-shuxue-xue",
       "textbookChapter": 1,
+      "title": "",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/02-shuxue-xue",
+      "textbookChapter": 18,
       "title": "",
       "nearestCourseChapter": null,
       "nearestHits": 0,
@@ -2166,160 +3000,6 @@
       "textbookExcerpt": "--- ## N.1 概念与出处 筋伤的康复在参考教材里不是独立一章，而是散在总论第一章·第五节「治疗」之下：治疗原则、手法、固定、练功、药物、其他疗法六项并列",
       "verdict": "真缺",
       "reason": "课程正文提到该章主题 21 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "04-gushang/17-gushang-biye-sheji",
-      "textbookChapter": 1,
-      "title": "选题：从复位方案到可量化命题",
-      "nearestCourseChapter": "01-xuan-ti",
-      "nearestHits": 10,
-      "textbookChars": 3232,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 「手法复位效果好」不是命题。好可以指角度恢复，可以指功能恢复，也可以指并发症少，三者不等价，有时方向相反：复位漂亮而关节",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 10 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "04-gushang/17-gushang-biye-sheji",
-      "textbookChapter": 4,
-      "title": "疗效与并发症评价",
-      "nearestCourseChapter": "04-liaoxiao-pingjia",
-      "nearestHits": 7,
-      "textbookChars": 3184,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 骨伤评价最常见的偏差是只看骨折愈合。片子愈合而关节僵硬、皮肤压疮、复位再丢失，病人并不认为治好了。三类结局必须同时报：影",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 7 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "04-gushang/17-gushang-biye-sheji",
-      "textbookChapter": 5,
-      "title": "论文写作与答辩",
-      "nearestCourseChapter": "05-lunwen-dabian",
-      "nearestHits": 6,
-      "textbookChars": 3225,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 骨伤答辩的提问高度集中：这个角度是谁量的、怎么量的；随访怎么保证没漏；对照组凭什么可比。三问都指向方法学，而不是结果好不",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "04-gushang/17-gushang-biye-sheji",
-      "textbookChapter": 6,
-      "title": "知识移交：操作规范与交接",
-      "nearestCourseChapter": "06-zhishi-yijiao",
-      "nearestHits": 15,
-      "textbookChars": 3185,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 骨伤的手艺性在毕业设计里最重：手法靠手感，支具靠试戴。这类知识一旦只留在个人身上，下一届就要从头摸一遍，摸出来的未必是同",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 15 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/03-jiankang-pinggu",
-      "textbookChapter": 1,
-      "title": "四域适应框架与从容长寿基线",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 8254,
-      "textbookExcerpt": "## 本章要回答的问题 老年健康评估的第一件事不是「查什么」，而是**先确定看世界的坐标系**。WHO 给的坐标系是「内在能力 + 功能发挥」两段：前者是个人能",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/03-jiankang-pinggu",
-      "textbookChapter": 2,
-      "title": "生理适应能力",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 8261,
-      "textbookExcerpt": "## 本章要回答的问题 生理域的评估看起来最「标准化」——量体温、测血压、称体重。但老年评估的难点不在测量，而在**判读**：同样的 36.2 ℃，在年轻人是正",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/03-jiankang-pinggu",
-      "textbookChapter": 6,
-      "title": "四域整合判断与量表的使用",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 8171,
-      "textbookExcerpt": "## 本章要回答的问题 四域分开评完，最后要合成**一句话的判断**：这位老人现在最该先解决什么。合成不是加权求和——四域权重依情境变，且「最弱的域」往往决定整",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "05-huli/03-jiankang-pinggu",
-      "textbookChapter": 7,
-      "title": "评估结果的记录与沟通",
-      "nearestCourseChapter": "07-jilu-goutong",
-      "nearestHits": 45,
-      "textbookChars": 8219,
-      "textbookExcerpt": "## 本章要回答的问题 评估做完，价值全在记录与沟通上：**记录决定谁能接续照护，沟通决定老人是否愿意配合**。本章讲三件事：一条记录该有哪四段、分数与判断怎么",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 45 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/03-jiankang-pinggu",
-      "textbookChapter": 8,
-      "title": "评估偏差过度检查与质量治理",
-      "nearestCourseChapter": "08-piancha-zhili",
-      "nearestHits": 6,
-      "textbookChars": 8290,
-      "textbookExcerpt": "## 本章要回答的问题 评估的质量问题有两种相反的方向：**做得太少**（用「年纪大了」一句话带过）和**做得太多**（人人都筛、项目越加越多）。本章用三条条文",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/26-huli-linchuang-lunzhuan",
-      "textbookChapter": 6,
-      "title": "出科考核与护理个案复盘",
-      "nearestCourseChapter": "06-chuke-kaohe",
-      "nearestHits": 3,
-      "textbookChars": 3304,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 护理出科的证明不是「做过多少操作」，而是一个能讲完整的护理个案：你评估了什么、发现了什么风险、做了什么、结果如何、下一班",
-      "verdict": "待核",
-      "reason": "仅 3 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/27-huli-biye-sheji",
-      "textbookChapter": 1,
-      "title": "选题：从护理问题到可评价方案",
-      "nearestCourseChapter": "01-xuan-ti",
-      "nearestHits": 11,
-      "textbookChars": 3380,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 「加强健康教育能提高依从性」是方向不是命题：教育讲什么、讲几次、谁来讲、讲到什么程度算完成、依从性用什么测，全都没定，做",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 11 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/27-huli-biye-sheji",
-      "textbookChapter": 2,
-      "title": "证据检索与循证方案设计",
-      "nearestCourseChapter": "02-zhengju-chaxun",
-      "nearestHits": 1,
-      "textbookChars": 3359,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 循证设计最容易被跳过的一步是「查过什么」。没有检索日志，方案就成了拍脑袋：为什么选这个频次、为什么不加那个环节、为什么用",
-      "verdict": "待核",
-      "reason": "仅 1 次字面提及，证据不足"
-    },
-    {
-      "subject": "05-huli/27-huli-biye-sheji",
-      "textbookChapter": 3,
-      "title": "干预实现与伦理审查",
-      "nearestCourseChapter": "03-ganyu-shixian",
-      "nearestHits": 6,
-      "textbookChars": 3228,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 护理干预的执行者是人，最容易出现「同一个人对两组做法不同」：白班做得细、夜班图省事，家属代做、代班顶替，最后两组互相学到",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 6 次，但没有一章专门讲它"
-    },
-    {
-      "subject": "05-huli/27-huli-biye-sheji",
-      "textbookChapter": 4,
-      "title": "指标与结局评价",
-      "nearestCourseChapter": "04-jieju-pingjia",
-      "nearestHits": 34,
-      "textbookChars": 3190,
-      "textbookExcerpt": "--- ## H.1 本章要解决的问题 护理结局评价最怕「指标一大堆，每个只测一次」：跌倒率、满意度、自护能力、住院日全报一遍，结果每个都说不清。结局评价要先把",
-      "verdict": "真缺",
-      "reason": "课程正文提到该章主题 34 次，但没有一章专门讲它"
     },
     {
       "subject": "06-guanli/01-yixue-tongjixue",
@@ -2740,6 +3420,83 @@
       "reason": "仅 4 次字面提及，证据不足"
     },
     {
+      "subject": "06-guanli/11-yiyuan-xinxihua-bingan",
+      "textbookChapter": 2,
+      "title": "卫生信息与数据资源",
+      "nearestCourseChapter": "01-z111",
+      "nearestHits": 2,
+      "textbookChars": 18100,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
+      "verdict": "待核",
+      "reason": "仅 2 次字面提及，证据不足"
+    },
+    {
+      "subject": "06-guanli/11-yiyuan-xinxihua-bingan",
+      "textbookChapter": 4,
+      "title": "卫生信息政策法规与伦理",
+      "nearestCourseChapter": "03-z113",
+      "nearestHits": 1,
+      "textbookChars": 19544,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
+      "verdict": "待核",
+      "reason": "仅 1 次字面提及，证据不足"
+    },
+    {
+      "subject": "06-guanli/11-yiyuan-xinxihua-bingan",
+      "textbookChapter": 7,
+      "title": "公共卫生信息系统",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 20192,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "06-guanli/11-yiyuan-xinxihua-bingan",
+      "textbookChapter": 9,
+      "title": "信息技术基础与新兴技术",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 19231,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "06-guanli/11-yiyuan-xinxihua-bingan",
+      "textbookChapter": 10,
+      "title": "卫生信息资源的组织与检索",
+      "nearestCourseChapter": "02-z112",
+      "nearestHits": 3,
+      "textbookChars": 18409,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
+      "verdict": "待核",
+      "reason": "仅 3 次字面提及，证据不足"
+    },
+    {
+      "subject": "06-guanli/11-yiyuan-xinxihua-bingan",
+      "textbookChapter": 16,
+      "title": "中医药信息化",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 19534,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "06-guanli/11-yiyuan-xinxihua-bingan",
+      "textbookChapter": 18,
+      "title": "卫生信息管理与 tcmP 平台",
+      "nearestCourseChapter": "01-z111",
+      "nearestHits": 1,
+      "textbookChars": 19084,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章 12 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
+      "verdict": "待核",
+      "reason": "仅 1 次字面提及，证据不足"
+    },
+    {
       "subject": "06-guanli/26-guanli-biye-sheji",
       "textbookChapter": 6,
       "title": "知识移交：制度文件与交接",
@@ -3013,6 +3770,39 @@
       "textbookExcerpt": "--- ## N.1 概念与出处 本章 11 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `sta",
       "verdict": "待核",
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "07-zhineng/17-zhongyi-xinxi-xue",
+      "textbookChapter": 17,
+      "title": "中医药数据库技术",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 8021,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章 8 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "07-zhineng/17-zhongyi-xinxi-xue",
+      "textbookChapter": 18,
+      "title": "医院信息系统与中医临床信息化",
+      "nearestCourseChapter": "03-d3",
+      "nearestHits": 4,
+      "textbookChars": 8244,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章 8 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
+      "verdict": "待核",
+      "reason": "仅 4 次字面提及，证据不足"
+    },
+    {
+      "subject": "07-zhineng/17-zhongyi-xinxi-xue",
+      "textbookChapter": 34,
+      "title": "实验",
+      "nearestCourseChapter": "02-d2",
+      "nearestHits": 1,
+      "textbookChars": 8070,
+      "textbookExcerpt": "--- ## N.1 概念与出处 本章 9 个单元，locator 逐条给出底本位置；**底本换版，这张表就对不上**，这就是它存在的意义。回全文查 `stan",
+      "verdict": "待核",
+      "reason": "仅 1 次字面提及，证据不足"
     },
     {
       "subject": "08-wuguan/03-zhongyi-mianbu-wangzhen",

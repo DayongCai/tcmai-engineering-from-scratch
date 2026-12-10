@@ -1,6 +1,6 @@
 {
   "subject": "05-huli/27-huli-biye-sheji",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -11,133 +11,115 @@
     {
       "chapter": "01-xuan-ti",
       "textbookChapters": [
-        5
+        1
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2982,
-      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye",
-      "headerDrops": []
+      "chars": 3024,
+      "citation": "教材·第1章（选题：从护理问题到可评价方案）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        5
+      ]
     },
     {
       "chapter": "02-zhengju-chaxun",
       "textbookChapters": [
-        6
+        2
       ],
-      "outOfRange": [
-        13
-      ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3091,
-      "citation": "教材·第13、6章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye",
-      "headerDrops": []
+      "chars": 3131,
+      "citation": "教材·第2章（证据检索与循证方案设计）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        6
+      ]
     },
     {
       "chapter": "03-ganyu-shixian",
       "textbookChapters": [
-        5,
-        6
+        3
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2985,
-      "citation": "教材·第5、6章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye",
-      "headerDrops": []
+      "chars": 3023,
+      "citation": "教材·第3章（干预实现与伦理审查）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        5,
+        6
+      ]
     },
     {
       "chapter": "04-jieju-pingjia",
-      "textbookChapters": [],
-      "outOfRange": [
-        10,
-        12
+      "textbookChapters": [
+        4
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2954,
-      "citation": "教材·第10、12章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye",
+      "chars": 2990,
+      "citation": "教材·第4章（指标与结局评价）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "05-lunwen-dabian",
-      "textbookChapters": [],
-      "outOfRange": [
-        8,
-        17
+      "textbookChapters": [
+        5
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2984,
-      "citation": "教材·第17、8章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye",
+      "chars": 3020,
+      "citation": "教材·第5章（论文写作与答辩）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-zhishi-yijiao",
-      "textbookChapters": [],
-      "outOfRange": [
-        8,
-        14
+      "textbookChapters": [
+        6
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2969,
-      "citation": "教材·第14、8章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "huli-biye",
+      "chars": 3009,
+      "citation": "教材·第6章（知识移交：护理方案与交接）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
   "coverage": {
     "coveredTextbookChapters": [
-      5,
-      6
-    ],
-    "uncoveredTextbookChapters": [
       1,
       2,
       3,
-      4
+      4,
+      5,
+      6
     ],
+    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": [
+    "outOfRangeCitations": [],
+    "headerDrops": [
+      {
+        "chapter": "01-xuan-ti",
+        "missing": [
+          5
+        ]
+      },
       {
         "chapter": "02-zhengju-chaxun",
-        "numbers": [
-          13
-        ],
-        "citation": "教材·第13、6章（chapter-map 的 srcChapters 登记）"
+        "missing": [
+          6
+        ]
       },
       {
-        "chapter": "04-jieju-pingjia",
-        "numbers": [
-          10,
-          12
-        ],
-        "citation": "教材·第10、12章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "05-lunwen-dabian",
-        "numbers": [
-          8,
-          17
-        ],
-        "citation": "教材·第17、8章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "06-zhishi-yijiao",
-        "numbers": [
-          8,
-          14
-        ],
-        "citation": "教材·第14、8章（chapter-map 的 srcChapters 登记）"
+        "chapter": "03-ganyu-shixian",
+        "missing": [
+          5,
+          6
+        ]
       }
-    ],
-    "headerDrops": []
+    ]
   }
 }

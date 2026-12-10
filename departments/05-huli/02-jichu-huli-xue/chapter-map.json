@@ -1,0 +1,238 @@
+{
+  "subject": "05-huli/02-jichu-huli-xue",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 14,
+  "chapters": [
+    {
+      "chapter": "01-gaishu-gufan",
+      "textbookChapters": [
+        1,
+        2
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7644,
+      "citation": "教材·第1章（护理综合技能概述与训练要求）。教材·第 1 章·1.1.2（技能的分类与层级）、教材·第 2 章·2.1.2（核对要求与核对方式类别）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者，命中按段内出现计；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档与次数均为课堂训练口径，不是机构实测值；全章不写操作参数、不写药物剂量与疗程。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "02-anquan-quanyi",
+      "textbookChapters": [
+        2,
+        3
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7831,
+      "citation": "教材·第2章（技能操作中的患者安全与权益保护）。教材·第 3 章·3.1.2（关键环节的再核对要求）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的秒档、分钟档为课堂演练口径；全章不写药物、剂量、疗程与结局比例，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "03-shengming-tizheng",
+      "textbookChapters": [
+        3,
+        4
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7466,
+      "citation": "教材·第3章（生命体征与一般状况观察技能）。教材·第 4 章·4.1.2（测量前的准备与核对要求）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档与次数为课堂演练口径；全章不给任何测量参数、正常值区间与异常判定阈值，这些以现行规范与机构制度为准；不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "04-geiyao-jineng",
+      "textbookChapters": [
+        4,
+        5
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7359,
+      "citation": "教材·第4章（给药相关护理技能）。教材·第 5 章·5.1.2（给药前准备的清点要求）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档为课堂演练口径；全章不写药物名称、剂量、疗程与给药参数，不写任何发生率，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "05-wujun-shangkou",
+      "textbookChapters": [
+        5,
+        6
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7323,
+      "citation": "教材·第5章（无菌技术与伤口护理技能）。教材·第 6 章·6.1.2（无菌区域的管理要点）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档为课堂演练口径；全章不写消毒与灭菌参数、器械规格、药物与剂量，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "06-yangliao-qidao",
+      "textbookChapters": [
+        6,
+        7
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7381,
+      "citation": "教材·第6章（氧疗与气道护理技能）。教材·第 7 章·7.1.2（给氧前准备与核对要求）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档与秒档为课堂演练口径；全章不写氧流量、氧浓度、吸痰负压与时间等操作参数，不写药物与剂量，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "07-paixie-daoniao",
+      "textbookChapters": [
+        7,
+        8
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7314,
+      "citation": "教材·第7章（排泄与导尿护理技能）。教材·第 8 章·8.1.2（协助方式类别的适用要求）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档与次数为课堂演练口径；全章不写药物、剂量、疗程与灌肠参数，不写发生率，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "08-tiwei-zhuanyun",
+      "textbookChapters": [
+        8,
+        9
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7350,
+      "citation": "教材·第8章（体位、活动与转运技能）。教材·第 9 章·9.1.2（变换频次与观察要求类别）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档与频次为课堂演练口径；全章不写压力、角度、承重等操作参数，不写发生率，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "09-jijiu-fuhui",
+      "textbookChapters": [
+        9,
+        10
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7311,
+      "citation": "教材·第9章（急救与复苏配合技能）。教材·第 10 章·10.1.2（意识与呼吸的观察要点类别）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的秒档与分工表为课堂演练口径；全章不写按压深度、频率、通气量等操作参数，不写药物、剂量与疗程，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "10-zhongyi-jineng",
+      "textbookChapters": [
+        10,
+        11
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7349,
+      "citation": "教材·第10章（中医护理技能）。教材·第 11 章·11.1.2（适用依据与要求类别）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档为课堂演练口径；全章不写穴位定位的度量、灸量、留罐时长、药物与剂量，不写疗效比例，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "11-weishoushu-xiezuo",
+      "textbookChapters": [
+        11,
+        12
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7342,
+      "citation": "教材·第11章（围手术期与专科协作技能）。教材·第 12 章·12.1.2（皮肤与肠道准备的要求类别）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档为课堂演练口径；全章不写禁食禁饮的小时数、皮肤准备的用药与参数、麻醉与镇痛方案，不写发生率，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "12-monixing-xunlian",
+      "textbookChapters": [
+        12,
+        13
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7276,
+      "citation": "教材·第12章（综合模拟训练与情景演练）。教材·第 13 章·13.1.2（角色分工与流程要求）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档、人数与轮次为课堂演练口径；全章不写任何操作的临床参数、药物与剂量，不写结局比例，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "13-kaohe-pingjia",
+      "textbookChapters": [
+        13,
+        14
+      ],
+      "outOfRange": [
+        15
+      ],
+      "noTextbookCounterpart": false,
+      "chars": 7334,
+      "citation": "教材·第13章（技能考核与教学团队协作）。教材·第 14 章·14.1.2（考核内容的结构类别）、教材·第 15 章·15.1.2（示教过程的讲解要求）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档、站数与权重口径为课堂演练口径；全章不写合格率、通过率与任何比例，不写页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "14-zhiliang-shequ",
+      "textbookChapters": [
+        14
+      ],
+      "outOfRange": [
+        16,
+        17,
+        18
+      ],
+      "noTextbookCounterpart": false,
+      "chars": 7476,
+      "citation": "教材·第14章（技能风险、质量管理与社区居家）。教材·第 16 章·16.1.2（防范要求与落实要点）、第 17 章·17.1.2（要求类别与适用条件）、第 18 章·18.1.2（依据与边界两列的填写要求）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的周期与比例为课堂演练口径；全章不写事件发生率、不良事件分级比例与任何结局比例，不引页码。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "13-kaohe-pingjia",
+        "numbers": [
+          15
+        ],
+        "citation": "教材·第13章（技能考核与教学团队协作）。教材·第 14 章·14.1.2（考核内容的结构类别）、教材·第 15 章·15.1.2（示教过程的讲解要求）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的分钟档、站数与权重口径为课堂演练口径；全章不写合格率、通过率与任何比例，不写页码。"
+      },
+      {
+        "chapter": "14-zhiliang-shequ",
+        "numbers": [
+          16,
+          17,
+          18
+        ],
+        "citation": "教材·第14章（技能风险、质量管理与社区居家）。教材·第 16 章·16.1.2（防范要求与落实要点）、第 17 章·17.1.2（要求类别与适用条件）、第 18 章·18.1.2（依据与边界两列的填写要求）；段数与关键词命中按 `standards/jichu-huli/units.json` 现算（实质段＝以换行分隔、≥35 汉字者；占比＝命中段汉字／实质段汉字合计）；带【教学设定】的周期与比例为课堂演练口径；全章不写事件发生率、不良事件分级比例与任何结局比例，不引页码。"
+      }
+    ],
+    "headerDrops": []
+  }
+}

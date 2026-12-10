@@ -6,7 +6,7 @@
 >
 > **双根因定位:** 环境逼迫（耳穴要进教材、进考核、进病历，就必须先有"为什么这一区管这个脏腑"的可复述理由，否则 93 个穴名只是一张背不完的表）+ 知识积累（从《灵枢》三处零星记载，到唐代以耳治黄疸，到明清把耳郭分成五脏，两千年攒下来的是一批对应关系，不是一套机制）
 
-**教材出处:** 本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`，单元 locator 一律带「派生·」前缀，回查须走该文件的 `source` 字段。派生课的汉字不与父课相加。
+**教材出处：** 教材·第1章（耳穴诊治的源流与理论）。本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`，单元 locator 一律带「派生·」前缀，回查须走该文件的 `source` 字段。派生课的汉字不与父课相加。
 
 ## 一、三句经典各管一件事，并排一列就会读出一个并不存在的体系
 

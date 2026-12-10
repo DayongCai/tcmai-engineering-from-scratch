@@ -6,7 +6,7 @@
 >
 > **双根因定位:** 环境逼迫（耳郭正面面积有限，穴数却要到九十余个，不先切块，两个人无法在同一只耳朵上指到同一点，教、考、复核三件事都做不成）+ 知识积累（结构名是从耳科解剖学借来的，借来的名词自带边界，边界未必够用，于是出现了"结构名不够、再加区名"的两层命名）
 
-**教材出处:** 本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`。本章正文的耳郭结构定义引自 5.1 单元与 1.1 单元，其余 3 个单元只作对照，不作依据。
+**教材出处：** 教材·第2章（耳廓解剖与分区）。本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`。本章正文的耳郭结构定义引自 5.1 单元与 1.1 单元，其余 3 个单元只作对照，不作依据。
 
 ## 一、先把地形背下来：底本给了十三个结构名，两处给的不一样
 

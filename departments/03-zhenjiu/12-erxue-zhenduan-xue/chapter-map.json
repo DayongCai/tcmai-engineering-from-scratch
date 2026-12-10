@@ -1,0 +1,159 @@
+{
+  "subject": "03-zhenjiu/12-erxue-zhenduan-xue",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-yuanliu-lilun",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7257,
+      "citation": "教材·第1章（耳穴诊治的源流与理论）。本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`，单元 locator 一律带「派生·」前缀，回查须走该文件的 `source` 字段。派生课的汉字不与父课相加。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "02-jiepou-fenqu",
+      "textbookChapters": [
+        1,
+        2,
+        5
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7178,
+      "citation": "教材·第2章（耳廓解剖与分区）。本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`。本章正文的耳郭结构定义引自 5.1 单元与 1.1 单元，其余 3 个单元只作对照，不作依据。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "03-dingwei",
+      "textbookChapters": [
+        1,
+        3
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7198,
+      "citation": "教材·第3章（耳穴定位）。本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`。耳穴的定位条目引自 1.1 单元，经穴定位与标准体系引自 3.1—3.4 单元。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "04-zhenduan",
+      "textbookChapters": [
+        1,
+        4,
+        5
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7208,
+      "citation": "教材·第4章（耳穴诊断）。本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`。三法的操作细节引自 1.1 与 5.1 两单元，经络诊法的分类引自 4.1 单元。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "05-zhiliao-fangfa",
+      "textbookChapters": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7395,
+      "citation": "派生·第5章·5.1（← `cifa-jiufa` 教材·第7章·7.1.1，耳廓与耳穴）、5.2（← 第1章·1.1.1，砭石）、5.3（← 第1章·1.3.2，现代针法的发展）、5.4（← 第1章·1.1.2，骨针和竹针）、5.5（← 第3章·3.1.1，针刺补泻的原则）；单元层 `standards/erxue-zhenduan-xue/units.json`。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "06-neike-yingyong",
+      "textbookChapters": [
+        3,
+        6,
+        7
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7375,
+      "citation": "派生·第6章·6.1（← `zhenjiu-zhiliao` 教材·第7章·7.22.0，胃痛辨证）、6.2（← 第6章·6.1.0，头痛）、6.3（← 第7章·7.22.1，胃痛治疗）、6.4（← 第7章·7.22.2，胃痛注意事项与文献）、6.5（← 第3章·3.2.2，辨经方法）；单元层 `standards/erxue-zhenduan-xue/units.json`。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "07-fuer-wuguan",
+      "textbookChapters": [
+        7,
+        8
+      ],
+      "outOfRange": [
+        10
+      ],
+      "noTextbookCounterpart": false,
+      "chars": 7310,
+      "citation": "派生·第7章·7.1（← `zhenjiu-zhiliao` 教材·第10章·10.12.0，鼻渊）、7.2（← 第10章·10.11.0，鼻鼽）、7.3（← 第8章·8.1.0，月经不调）、7.4（← 第10章·10.9.0，耳鸣耳聋）、7.5（← 第10章·10.10.0，聤耳）；单元层 `standards/erxue-zhenduan-xue/units.json`。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "08-anquan-guifan",
+      "textbookChapters": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "outOfRange": [
+        9
+      ],
+      "noTextbookCounterpart": false,
+      "chars": 7430,
+      "citation": "派生·第8章·8.1（← `cifa-jiufa` 教材·第2章·2.2.3，定穴与消毒）、8.2（← 第9章·9.1.4，穴位埋线注意事项）、8.3（← 第6章·6.4.1，挑刺用具与消毒）、8.4（← 第5章·5.3.1，施灸禁忌）、8.5（← 第6章·6.1.1，三棱针）；耳廓解剖与软骨感染一句见派生·第5章·5.1 与 5.3（← 第7章·7.1.1、第1章·1.3.2）；单元层 `standards/erxue-zhenduan-xue/units.json`。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "07-fuer-wuguan",
+        "numbers": [
+          10
+        ],
+        "citation": "派生·第7章·7.1（← `zhenjiu-zhiliao` 教材·第10章·10.12.0，鼻渊）、7.2（← 第10章·10.11.0，鼻鼽）、7.3（← 第8章·8.1.0，月经不调）、7.4（← 第10章·10.9.0，耳鸣耳聋）、7.5（← 第10章·10.10.0，聤耳）；单元层 `standards/erxue-zhenduan-xue/units.json`。"
+      },
+      {
+        "chapter": "08-anquan-guifan",
+        "numbers": [
+          9
+        ],
+        "citation": "派生·第8章·8.1（← `cifa-jiufa` 教材·第2章·2.2.3，定穴与消毒）、8.2（← 第9章·9.1.4，穴位埋线注意事项）、8.3（← 第6章·6.4.1，挑刺用具与消毒）、8.4（← 第5章·5.3.1，施灸禁忌）、8.5（← 第6章·6.1.1，三棱针）；耳廓解剖与软骨感染一句见派生·第5章·5.1 与 5.3（← 第7章·7.1.1、第1章·1.3.2）；单元层 `standards/erxue-zhenduan-xue/units.json`。"
+      }
+    ],
+    "headerDrops": []
+  }
+}

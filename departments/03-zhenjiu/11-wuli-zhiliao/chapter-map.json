@@ -1,0 +1,165 @@
+{
+  "subject": "03-zhenjiu/11-wuli-zhiliao",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-wuli-gailun",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7533,
+      "citation": "底本·第 1 章 1.1（影响效果的因素）、1.2（电针的概述）、1.3（激光穴位照射概述）、1.4（补泻的大小之分）、1.5（操作方法）；单元层 `standards/wuli-zhiliao/units.json`，本章取哪五个单元见 `standards/wuli-zhiliao/chapter-map.json`。本课无独立教材，底本单元取自刺法灸法、康复护理、老年护理、手法与推拿等父课，locator 一律以「派生·」起头。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "02-dianliao",
+      "textbookChapters": [
+        1,
+        2
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7441,
+      "citation": "底本·第 2 章 2.1（注意事项）、2.2（电流的性质和选择）、2.3（操作方法）、2.4（基本手法）、2.5（针法临床运用）；电针的定义与三条优点取自底本 1.2，属同一底本的跨章引用，已在第一节标明。单元层 `standards/wuli-zhiliao/units.json`，本章取哪五个单元见 `standards/wuli-zhiliao/chapter-map.json`。本课无独立教材，底本单元取自刺法灸法与实验针灸两门父课，locator 以「派生·」起头。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "03-reliao-guangliao",
+      "textbookChapters": [
+        1,
+        3
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7473,
+      "citation": "底本·第 3 章 3.1（温灸器灸）、3.2（施灸禁忌）、3.3（艾炷灸）、3.4（灸法的起源和发展）、3.5（灸法与其他疗法安全）；本章另引底本 1.3（激光穴位照射概述）作为光疗的唯一技术来源，属同一底本的跨章引用。单元层 `standards/wuli-zhiliao/units.json`，本章取哪五个单元见 `standards/wuli-zhiliao/chapter-map.json`。本课无独立教材，底本单元取自刺法灸法与康复护理等父课，locator 以「派生·」起头。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "04-lengliao-chaosheng",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7558,
+      "citation": "底本·第 4 章 4.1（拔伸法）、4.2（抖法与振法）、4.3（推拿的发展）、4.4（扳法）、4.5（理筋整复滑利关节）；单元层 `standards/wuli-zhiliao/units.json`，本章取哪五个单元见 `standards/wuli-zhiliao/chapter-map.json`。本课无独立教材，底本单元取自推拿、手法与康复护理等父课，locator 以「派生·」起头。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "05-yundong-jichu",
+      "textbookChapters": [
+        5,
+        7
+      ],
+      "outOfRange": [
+        11,
+        14
+      ],
+      "noTextbookCounterpart": false,
+      "chars": 7281,
+      "citation": "本课为派生课，无独立教材。本章 3 单元取自《康复护理学》第 7 章 7.1.2（训练中的护理配合要求）、第 14 章 14.1.2（心力衰竭康复护理要点类别）与《推拿学》第 11 章 11.1.1（骨伤康复推拿），locator 一律记「派生·第 5 章·5.x」。机器可读层 `standards/wuli-zhiliao/units.json`，课程章与教材单元的映射见 `standards/wuli-zhiliao/chapter-map.json`；本章出现的规模数均由 `code/main.js` 从单元层现算，正文不手打。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "06-guanjie-jili",
+      "textbookChapters": [
+        2,
+        3,
+        6
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7334,
+      "citation": "本课为派生课，无独立教材。本章 3 单元取自《推拿手法学》第 3 章 3.1.1（持久有力均匀柔和）、第 2 章 2.1.1（按动作形态分类）、第 2 章 2.1.2（按作用部位与补泻分类），locator 一律记「派生·第 6 章·6.x」；三单元引书 9 部 17 次，本章原话均可回查。机器可读层 `standards/wuli-zhiliao/units.json`，映射见 `standards/wuli-zhiliao/chapter-map.json`；规模数由 `code/main.js` 现算。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "07-pingheng-butai",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [
+        11,
+        14,
+        15
+      ],
+      "noTextbookCounterpart": false,
+      "chars": 7310,
+      "citation": "本课为派生课，无独立教材。本章 3 单元取自《康复护理学》第 14 章 14.1.2（压力性损伤风险的观察要点，含跌倒风险的动态评估）、第 11 章 11.1.2（预防措施的类别与要求）、第 15 章 15.1.2（老年人康复护理的类别，含儿童与孕产期），locator 一律记「派生·第 7 章·7.x」。三单元引书 0 部 0 次——护理文体不引古籍，本章 MOTTO 为经典自引，与底本不互证。机器可读层 `standards/wuli-zhiliao/units.json`，映射见 `standards/wuli-zhiliao/chapter-map.json`。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "08-fangan-fengxian",
+      "textbookChapters": [
+        1,
+        4,
+        8
+      ],
+      "outOfRange": [
+        10
+      ],
+      "noTextbookCounterpart": false,
+      "chars": 7289,
+      "citation": "本课为派生课，无独立教材。本章 3 单元取自《康复护理学》第 1 章 1.1.2（康复护理学的内容体系）、第 4 章 4.1.2（评估的时机与频次类别）、第 10 章 10.1.2（实施前评估与告知要求），locator 一律记「派生·第 8 章·8.x」。三单元引书 0 部 0 次，本章 MOTTO 为经典自引，与底本不互证。机器可读层 `standards/wuli-zhiliao/units.json`，映射见 `standards/wuli-zhiliao/chapter-map.json`。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [
+      {
+        "chapter": "05-yundong-jichu",
+        "numbers": [
+          11,
+          14
+        ],
+        "citation": "本课为派生课，无独立教材。本章 3 单元取自《康复护理学》第 7 章 7.1.2（训练中的护理配合要求）、第 14 章 14.1.2（心力衰竭康复护理要点类别）与《推拿学》第 11 章 11.1.1（骨伤康复推拿），locator 一律记「派生·第 5 章·5.x」。机器可读层 `standards/wuli-zhiliao/units.json`，课程章与教材单元的映射见 `standards/wuli-zhiliao/chapter-map.json`；本章出现的规模数均由 `code/main.js` 从单元层现算，正文不手打。"
+      },
+      {
+        "chapter": "07-pingheng-butai",
+        "numbers": [
+          11,
+          14,
+          15
+        ],
+        "citation": "本课为派生课，无独立教材。本章 3 单元取自《康复护理学》第 14 章 14.1.2（压力性损伤风险的观察要点，含跌倒风险的动态评估）、第 11 章 11.1.2（预防措施的类别与要求）、第 15 章 15.1.2（老年人康复护理的类别，含儿童与孕产期），locator 一律记「派生·第 7 章·7.x」。三单元引书 0 部 0 次——护理文体不引古籍，本章 MOTTO 为经典自引，与底本不互证。机器可读层 `standards/wuli-zhiliao/units.json`，映射见 `standards/wuli-zhiliao/chapter-map.json`。"
+      },
+      {
+        "chapter": "08-fangan-fengxian",
+        "numbers": [
+          10
+        ],
+        "citation": "本课为派生课，无独立教材。本章 3 单元取自《康复护理学》第 1 章 1.1.2（康复护理学的内容体系）、第 4 章 4.1.2（评估的时机与频次类别）、第 10 章 10.1.2（实施前评估与告知要求），locator 一律记「派生·第 8 章·8.x」。三单元引书 0 部 0 次，本章 MOTTO 为经典自引，与底本不互证。机器可读层 `standards/wuli-zhiliao/units.json`，映射见 `standards/wuli-zhiliao/chapter-map.json`。"
+      }
+    ],
+    "headerDrops": []
+  }
+}

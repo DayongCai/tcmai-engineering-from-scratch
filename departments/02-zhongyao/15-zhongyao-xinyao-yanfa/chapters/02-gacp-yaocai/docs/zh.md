@@ -1,5 +1,7 @@
 # 第 2 章 · 源头记录写不到地块，批间一致性就只是这三批的运气
 
+**本章口径：** 教材·第2章（药材源头-GACP与可持续供应）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。
+
 > **MOTTO:** 「Good agricultural and collection practices for medicinal plants is only the first step in quality assurance, on which the safety and efficacy of herbal medicinal products directly depend upon.」——《WHO 药用植物良好农业与采集规范指南·第2条》（W07，本库译：药用植物 GACP 只是质量保证的第一步，不是全部）。这句"只是第一步"是全章的分量所在：把第一步当成全部，后面每一步都在替它兜底。
 
 > **PROBLEM:** 同一品种、两个产区、同一套工艺参数，成品含量相差近三成：一批稳稳合格，一批贴着下限。团队的第一反应是"加严工艺"，改了三轮参数，差异照旧。三个月后才有人问：这两批药材是同一季采的吗？答案是不同季，干燥方式也不同。**工艺一直在替源头解释它解释不了的事。**

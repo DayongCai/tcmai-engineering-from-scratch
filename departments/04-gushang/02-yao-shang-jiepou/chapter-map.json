@@ -1,0 +1,160 @@
+{
+  "subject": "04-gushang/02-yao-shang-jiepou",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 10,
+  "chapters": [
+    {
+      "chapter": "01-gu-jiegou",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7082,
+      "citation": "教材·第1章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "02-yao-shang-jiepou",
+      "headerDrops": []
+    },
+    {
+      "chapter": "02-gu-fayu",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7138,
+      "citation": "教材·第2章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "02-yao-shang-jiepou",
+      "headerDrops": []
+    },
+    {
+      "chapter": "03-guanjie",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6985,
+      "citation": "教材·第3章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "02-yao-shang-jiepou",
+      "headerDrops": []
+    },
+    {
+      "chapter": "04-ji-jinmo",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7407,
+      "citation": "教材·第4章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "02-yao-shang-jiepou",
+      "headerDrops": []
+    },
+    {
+      "chapter": "05-shenjing-xueguan",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7554,
+      "citation": "教材·第5章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "02-yao-shang-jiepou",
+      "headerDrops": []
+    },
+    {
+      "chapter": "06-jizhu-jiepou",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7628,
+      "citation": "教材·第6章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "02-yao-shang-jiepou",
+      "headerDrops": []
+    },
+    {
+      "chapter": "07-shangzhi",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 8072,
+      "citation": "教材·第7章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "02-yao-shang-jiepou",
+      "headerDrops": []
+    },
+    {
+      "chapter": "08-xiazhi",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7357,
+      "citation": "教材·第8章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "02-yao-shang-jiepou",
+      "headerDrops": []
+    },
+    {
+      "chapter": "09-biaozhi",
+      "textbookChapters": [
+        9
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7127,
+      "citation": "教材·第9章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "02-yao-shang-jiepou",
+      "headerDrops": []
+    },
+    {
+      "chapter": "10-yingxiang-jiepou",
+      "textbookChapters": [
+        10
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7313,
+      "citation": "教材·第10章（chapter-map 的 srcChapters 登记）",
+      "sourceType": "standards-chapter-map",
+      "stdMap": "02-yao-shang-jiepou",
+      "headerDrops": []
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [],
+    "headerDrops": []
+  }
+}

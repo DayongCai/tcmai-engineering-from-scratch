@@ -1,0 +1,125 @@
+{
+  "subject": "03-zhenjiu/14-zhenjiu-zhentong-mazui",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-tengtong-shengli",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7390,
+      "citation": "派生课，无独立教材。本章 5 单元逐字取自父课 `shiyan-zhenjiu`（实验针灸学）与 `zhenjiu-zhiliao`（针灸治疗学），`locator` 为「派生·第1章·1.1–1.5」，原文与来源见 `standards/zhenjiu-zhentong-mazui/units.json` 的 `rawBody`、`source` 字段；本课汉字不与父课相加。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "02-zhentong-jizhi",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7442,
+      "citation": "派生课，无独立教材。本章 4 单元逐字取自父课 `shiyan-zhenjiu` 与 `zhenjiu-xue`（针灸学），`locator` 为「派生·第2章·2.1–2.4」，原文与来源见 `standards/zhenjiu-zhentong-mazui/units.json`。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "03-dianzhen-canshu",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7419,
+      "citation": "派生课，无独立教材。本章 5 单元逐字取自父课 `cifa-jiufa`（刺法灸法学）与 `shiyan-zhenjiu`，`locator` 为「派生·第3章·3.1–3.5」，原文与来源见 `standards/zhenjiu-zhentong-mazui/units.json`。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "04-jixing-tong",
+      "textbookChapters": [
+        1,
+        4
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7449,
+      "citation": "派生课，无独立教材。本章 5 单元逐字取自父课 `zhenjiu-zhiliao`（针灸治疗学）与 `shiyan-zhenjiu`，`locator` 为「派生·第4章·4.1–4.5」；术后镇痛的素材实为「派生·第1章·1.1」。原文与来源见 `standards/zhenjiu-zhentong-mazui/units.json`。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "05-manxing-tong",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7176,
+      "citation": "教材·第5章（慢性痛）。派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`（37 单元 / 81,773 汉字）；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；每个单元的原始出处见其 `source` 字段（父课 `zhenjiu-zhiliao`、`zhenjiu-xue`）。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "06-zhenci-mazui",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7258,
+      "citation": "教材·第6章（针刺辅助麻醉）。派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；原始出处见各单元 `source` 字段（父课 `shiyan-zhenjiu`、`cifa-jiufa`）。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "07-weishouqi",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7188,
+      "citation": "教材·第7章（围手术期应用）。派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；原始出处见各单元 `source` 字段（父课 `zhenjiu-zhiliao`、`kangfu-huli`）。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "08-anquan-zhengju",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7110,
+      "citation": "教材·第8章（安全与证据等级）。派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；原始出处见各单元 `source` 字段（父课 `shiyan-zhenjiu`、`zhenjiu-zhiliao`）。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [],
+    "headerDrops": []
+  }
+}

@@ -6,167 +6,56 @@
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
   },
   "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
-  "textbookChapters": 10,
+  "textbookChapters": 11,
   "chapters": [
     {
       "chapter": "01-quanshu-dufa",
-      "textbookChapters": [],
-      "outOfRange": [
-        113,
-        114,
-        115,
-        116,
-        117,
-        118,
-        119,
-        121,
-        122,
-        123,
-        124,
-        125,
-        126,
-        127,
-        128,
-        129,
-        132,
-        133,
-        134,
-        135,
-        136,
-        137,
-        138,
-        139,
-        140,
-        141,
-        142,
-        143,
-        144,
-        145,
-        146,
-        147,
-        148,
-        149,
-        150,
-        151,
-        152,
-        153,
-        154,
-        155,
-        156,
-        157,
-        158,
-        160,
-        161,
-        163,
-        164,
-        165,
-        166,
-        167,
-        201,
-        202,
-        203,
-        204,
-        205,
-        206,
-        207,
-        208,
-        209,
-        210,
-        211,
-        212,
-        213,
-        214,
-        215,
-        217,
-        219,
-        220,
-        221,
-        222,
-        223,
-        224,
-        225,
-        226,
-        227,
-        228,
-        229,
-        230,
-        231,
-        232,
-        233,
-        234,
-        235,
-        236,
-        237,
-        238,
-        239,
-        240,
-        241,
-        242,
-        243,
-        244,
-        245,
-        247
+      "textbookChapters": [
+        1
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7452,
-      "citation": "教材·第113、114、115、116、117、118、119、121、122、123、124、125、126、127、128、129、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、160、161、163、164、165、166、167、201、202、203、204、205、206、207、208、209、210、211、212、213、214、215、217、219、220、221、222、223、224、225、226、227、228、229、230、231、232、233、234、235、236、237、238、239、240、241、242、243、244、245、247章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongcan-xilu",
+      "chars": 7502,
+      "citation": "教材·第1章（书名不是纲领：「衷中参西」是一次排序，不是一次合并）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-daqi-xiaxian",
       "textbookChapters": [
-        3
+        2
       ],
-      "outOfRange": [
-        189,
-        190
-      ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7273,
-      "citation": "教材·第3、189、190章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongcan-xilu",
-      "headerDrops": []
+      "chars": 7316,
+      "citation": "教材·第2章（大气下陷：一个被后人删掉的病名）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
+        3
+      ]
     },
     {
       "chapter": "03-shigao",
-      "textbookChapters": [],
-      "outOfRange": [
-        24,
-        25,
-        26,
-        34,
-        130,
-        131,
-        159,
-        162
+      "textbookChapters": [
+        3
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6831,
-      "citation": "教材·第24、25、26、34、130、131、159、162章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongcan-xilu",
+      "chars": 6876,
+      "citation": "教材·第3章（石膏：用量是这本书最不合时宜的地方）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "04-zheshi",
-      "textbookChapters": [],
-      "outOfRange": [
-        14,
-        15,
-        40,
-        120,
-        176,
-        178,
-        182
+      "textbookChapters": [
+        4
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6838,
-      "citation": "教材·第14、15、40、120、176、178、182章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongcan-xilu",
+      "chars": 6881,
+      "citation": "教材·第4章（赭石：镇逆不是一个症状，是一条轴）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
@@ -174,133 +63,74 @@
       "textbookChapters": [
         5
       ],
-      "outOfRange": [
-        17,
-        20,
-        38,
-        41
-      ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6858,
-      "citation": "教材·第5、17、20、38、41章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongcan-xilu",
+      "chars": 6903,
+      "citation": "教材·第5章（山药与山萸肉：把「补」写成可计量的做法）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-yinxu-laore",
       "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6856,
+      "citation": "教材·第6章（阴虚劳热：一方一法，不立总方）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
         1,
         2
-      ],
-      "outOfRange": [
-        35,
-        36,
-        42,
-        43,
-        49,
-        72,
-        73,
-        86,
-        248
-      ],
-      "noTextbookCounterpart": false,
-      "chars": 6815,
-      "citation": "教材·第1、2、35、36、42、43、49、72、73、86、248章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongcan-xilu",
-      "headerDrops": []
+      ]
     },
     {
       "chapter": "07-tube-xuezheng",
       "textbookChapters": [
         7
       ],
-      "outOfRange": [
-        59,
-        61,
-        78,
-        83,
-        92,
-        93,
-        107,
-        111,
-        179,
-        250
-      ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6851,
-      "citation": "教材·第7、59、61、78、83、92、93、107、111、179、250章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongcan-xilu",
+      "chars": 6893,
+      "citation": "教材·第7章（吐衄血证：止血先问血从哪里来）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "08-naochongxue",
-      "textbookChapters": [],
-      "outOfRange": [
-        12,
-        13,
-        110,
-        170,
-        171,
-        172,
-        173,
-        192,
-        194,
-        251
+      "textbookChapters": [
+        8
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7358,
-      "citation": "教材·第12、13、110、170、171、172、173、192、194、251章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongcan-xilu",
+      "chars": 7400,
+      "citation": "教材·第8章（脑充血：借来的病名，换掉的治法）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "09-yian-dufa",
-      "textbookChapters": [],
-      "outOfRange": [
-        249,
-        252,
-        253,
-        254,
-        255,
-        256,
-        257,
-        258,
-        259,
-        260,
-        261,
-        262,
-        263,
-        264,
-        265
+      "textbookChapters": [
+        9
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6799,
-      "citation": "教材·第249、252、253、254、255、256、257、258、259、260、261、262、263、264、265章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongcan-xilu",
+      "chars": 6843,
+      "citation": "教材·第9章（医案：他把「治好了」写成可复核的步骤）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "10-canxi-bianjie",
-      "textbookChapters": [],
-      "outOfRange": [
-        168,
-        169,
-        198,
-        199,
-        216,
-        218,
-        246
+      "textbookChapters": [
+        10
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6811,
-      "citation": "教材·第168、169、198、199、216、218、246章（chapter-map 的 srcChapters 登记）",
-      "sourceType": "standards-chapter-map",
-      "stdMap": "zhongcan-xilu",
+      "chars": 6860,
+      "citation": "教材·第10章（参西的边界：能借病名与验证，不能借解释与因果）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
@@ -309,245 +139,33 @@
       1,
       2,
       3,
-      5,
-      7
-    ],
-    "uncoveredTextbookChapters": [
       4,
+      5,
       6,
+      7,
       8,
       9,
       10
     ],
+    "uncoveredTextbookChapters": [
+      11
+    ],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": [
-      {
-        "chapter": "01-quanshu-dufa",
-        "numbers": [
-          113,
-          114,
-          115,
-          116,
-          117,
-          118,
-          119,
-          121,
-          122,
-          123,
-          124,
-          125,
-          126,
-          127,
-          128,
-          129,
-          132,
-          133,
-          134,
-          135,
-          136,
-          137,
-          138,
-          139,
-          140,
-          141,
-          142,
-          143,
-          144,
-          145,
-          146,
-          147,
-          148,
-          149,
-          150,
-          151,
-          152,
-          153,
-          154,
-          155,
-          156,
-          157,
-          158,
-          160,
-          161,
-          163,
-          164,
-          165,
-          166,
-          167,
-          201,
-          202,
-          203,
-          204,
-          205,
-          206,
-          207,
-          208,
-          209,
-          210,
-          211,
-          212,
-          213,
-          214,
-          215,
-          217,
-          219,
-          220,
-          221,
-          222,
-          223,
-          224,
-          225,
-          226,
-          227,
-          228,
-          229,
-          230,
-          231,
-          232,
-          233,
-          234,
-          235,
-          236,
-          237,
-          238,
-          239,
-          240,
-          241,
-          242,
-          243,
-          244,
-          245,
-          247
-        ],
-        "citation": "教材·第113、114、115、116、117、118、119、121、122、123、124、125、126、127、128、129、132、133、134、135、136、137、138、139、140、141、142、143、144、145、146、147、148、149、150、151、152、153、154、155、156、157、158、160、161、163、164、165、166、167、201、202、203、204、205、206、207、208、209、210、211、212、213、214、215、217、219、220、221、222、223、224、225、226、227、228、229、230、231、232、233、234、235、236、237、238、239、240、241、242、243、244、245、247章（chapter-map 的 srcChapters 登记）"
-      },
+    "outOfRangeCitations": [],
+    "headerDrops": [
       {
         "chapter": "02-daqi-xiaxian",
-        "numbers": [
-          189,
-          190
-        ],
-        "citation": "教材·第3、189、190章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "03-shigao",
-        "numbers": [
-          24,
-          25,
-          26,
-          34,
-          130,
-          131,
-          159,
-          162
-        ],
-        "citation": "教材·第24、25、26、34、130、131、159、162章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "04-zheshi",
-        "numbers": [
-          14,
-          15,
-          40,
-          120,
-          176,
-          178,
-          182
-        ],
-        "citation": "教材·第14、15、40、120、176、178、182章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "05-shanyao-shanyurou",
-        "numbers": [
-          17,
-          20,
-          38,
-          41
-        ],
-        "citation": "教材·第5、17、20、38、41章（chapter-map 的 srcChapters 登记）"
+        "missing": [
+          3
+        ]
       },
       {
         "chapter": "06-yinxu-laore",
-        "numbers": [
-          35,
-          36,
-          42,
-          43,
-          49,
-          72,
-          73,
-          86,
-          248
-        ],
-        "citation": "教材·第1、2、35、36、42、43、49、72、73、86、248章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "07-tube-xuezheng",
-        "numbers": [
-          59,
-          61,
-          78,
-          83,
-          92,
-          93,
-          107,
-          111,
-          179,
-          250
-        ],
-        "citation": "教材·第7、59、61、78、83、92、93、107、111、179、250章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "08-naochongxue",
-        "numbers": [
-          12,
-          13,
-          110,
-          170,
-          171,
-          172,
-          173,
-          192,
-          194,
-          251
-        ],
-        "citation": "教材·第12、13、110、170、171、172、173、192、194、251章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "09-yian-dufa",
-        "numbers": [
-          249,
-          252,
-          253,
-          254,
-          255,
-          256,
-          257,
-          258,
-          259,
-          260,
-          261,
-          262,
-          263,
-          264,
-          265
-        ],
-        "citation": "教材·第249、252、253、254、255、256、257、258、259、260、261、262、263、264、265章（chapter-map 的 srcChapters 登记）"
-      },
-      {
-        "chapter": "10-canxi-bianjie",
-        "numbers": [
-          168,
-          169,
-          198,
-          199,
-          216,
-          218,
-          246
-        ],
-        "citation": "教材·第168、169、198、199、216、218、246章（chapter-map 的 srcChapters 登记）"
+        "missing": [
+          1,
+          2
+        ]
       }
-    ],
-    "headerDrops": []
+    ]
   }
 }

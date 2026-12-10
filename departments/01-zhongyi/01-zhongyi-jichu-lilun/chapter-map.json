@@ -6,7 +6,7 @@
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
   },
   "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
-  "textbookChapters": 12,
+  "textbookChapters": 13,
   "chapters": [
     {
       "chapter": "01-yin-yang-er-fenlei",
@@ -146,7 +146,8 @@
     "uncoveredTextbookChapters": [
       6,
       9,
-      11
+      11,
+      13
     ],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [],

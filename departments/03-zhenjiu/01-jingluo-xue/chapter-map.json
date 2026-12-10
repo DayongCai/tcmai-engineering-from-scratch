@@ -6,7 +6,7 @@
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
   },
   "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
-  "textbookChapters": 18,
+  "textbookChapters": 20,
   "chapters": [
     {
       "chapter": "01-zucheng-mingming",
@@ -107,11 +107,10 @@
         12,
         13,
         14,
-        15
-      ],
-      "outOfRange": [
+        15,
         19
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7023,
       "citation": "教材·第 4 至 15 章各「主要病候」一节（12 节）＋第 19 章 19.1.1「经络现象与循经感传」，共 13 个小节 / 18,047 汉字",
@@ -145,10 +144,10 @@
     },
     {
       "chapter": "09-jiepou-zhengyi",
-      "textbookChapters": [],
-      "outOfRange": [
+      "textbookChapters": [
         19
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7127,
       "citation": "教材·第 19 章 19.1.2「经络实质假说」、19.2.1「腧穴特异性研究」、19.2.2「腧穴效应机制」、19.3.1「艾灸红外物理特性」（4 个小节 / 7,164 汉字）",
@@ -158,12 +157,11 @@
     {
       "chapter": "10-tupu-jianku",
       "textbookChapters": [
-        17
-      ],
-      "outOfRange": [
+        17,
         19,
         20
       ],
+      "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7060,
       "citation": "教材·第 17 章 17.1.1、17.2.1「常用奇穴」，第 19 章 19.4.1「经络腧穴知识图谱与三维经络」、19.4.2「仿真针刺与 AI 取穴辅助」，第 20 章 20.1.1「常用歌赋选录」、20.2.1「帛书脉学文献」（6 个小节 / 16,788 汉字）",
@@ -189,36 +187,15 @@
       15,
       16,
       17,
-      18
+      18,
+      19,
+      20
     ],
     "uncoveredTextbookChapters": [
       3
     ],
     "unmappedCourseChapters": [],
-    "outOfRangeCitations": [
-      {
-        "chapter": "06-bingli-fanying",
-        "numbers": [
-          19
-        ],
-        "citation": "教材·第 4 至 15 章各「主要病候」一节（12 节）＋第 19 章 19.1.1「经络现象与循经感传」，共 13 个小节 / 18,047 汉字"
-      },
-      {
-        "chapter": "09-jiepou-zhengyi",
-        "numbers": [
-          19
-        ],
-        "citation": "教材·第 19 章 19.1.2「经络实质假说」、19.2.1「腧穴特异性研究」、19.2.2「腧穴效应机制」、19.3.1「艾灸红外物理特性」（4 个小节 / 7,164 汉字）"
-      },
-      {
-        "chapter": "10-tupu-jianku",
-        "numbers": [
-          19,
-          20
-        ],
-        "citation": "教材·第 17 章 17.1.1、17.2.1「常用奇穴」，第 19 章 19.4.1「经络腧穴知识图谱与三维经络」、19.4.2「仿真针刺与 AI 取穴辅助」，第 20 章 20.1.1「常用歌赋选录」、20.2.1「帛书脉学文献」（6 个小节 / 16,788 汉字）"
-      }
-    ],
+    "outOfRangeCitations": [],
     "headerDrops": []
   }
 }

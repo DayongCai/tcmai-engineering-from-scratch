@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/19-zhongyi-laonianbing-xue",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,142 +10,166 @@
   "chapters": [
     {
       "chapter": "01-xulun",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6667,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6698,
+      "citation": "教材·第1章（绪论）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-fazhan-jianshi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6680,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6719,
+      "citation": "教材·第2章（中医老年病学发展简史）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "03-shengli-bingli-tedian",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6630,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6667,
+      "citation": "教材·第3章（老年生理病理特点）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "04-bingyin-bingji",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6631,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6667,
+      "citation": "教材·第4章（老年病病因病机）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "05-zhenfa-bianzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6621,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6660,
+      "citation": "教材·第5章（老年病诊法与辨证特点）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-zhiliao-yuanze-tiaohu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6625,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6664,
+      "citation": "教材·第6章（老年病治疗原则与调护）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "07-changjian-zhengzhuang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6647,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6684,
+      "citation": "教材·第7章（老年常见症状辨治）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "08-xinnao-xueguan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6734,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6771,
+      "citation": "教材·第8章（老年心脑血管病证）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "09-feixi-bingzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6642,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6677,
+      "citation": "教材·第9章（老年肺系病证）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "10-piwei-gandan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6636,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6673,
+      "citation": "教材·第10章（老年脾胃肝胆病证）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "11-shenxi-guguanjie",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6690,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6729,
+      "citation": "教材·第11章（老年肾系与骨关节病证）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "12-duobing-gongcun-zhihui-yanglao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6684,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6724,
+      "citation": "教材·第12章（老年多病共存与智慧养老）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-xulun",
-      "02-fazhan-jianshi",
-      "03-shengli-bingli-tedian",
-      "04-bingyin-bingji",
-      "05-zhenfa-bianzheng",
-      "06-zhiliao-yuanze-tiaohu",
-      "07-changjian-zhengzhuang",
-      "08-xinnao-xueguan",
-      "09-feixi-bingzheng",
-      "10-piwei-gandan",
-      "11-shenxi-guguanjie",
-      "12-duobing-gongcun-zhihui-yanglao"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": []
   }

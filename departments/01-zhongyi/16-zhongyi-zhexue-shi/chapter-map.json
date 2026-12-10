@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/16-zhongyi-zhexue-shi",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,98 +10,114 @@
   "chapters": [
     {
       "chapter": "01-fanchou-lun",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6685,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6726,
+      "citation": "教材·第1章（感知在地（hermes版）——人法地 · 感知闭环）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-qi-dao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6676,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6717,
+      "citation": "教材·第2章（仿行立规（hermes版）——地法天 · 行为闭环）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "03-yinyang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6765,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6806,
+      "citation": "教材·第3章（抽象建模（hermes版）——天法道 · 数理闭环）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "04-wuxing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6760,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6802,
+      "citation": "教材·第4章（传承延绵（hermes版）——道法自然 · 代际闭环）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "05-tianren",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6691,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6733,
+      "citation": "教材·第5章（逻辑升维（hermes版）——道体恒常 · 推理闭环）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-xingshen",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6813,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6855,
+      "citation": "教材·第6章（寰宇共生（hermes版）——自然无为 · 共治闭环）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "07-changbian-quanheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6691,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6722,
+      "citation": "教材·第7章（7附件）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "08-jiegouhua",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6710,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6741,
+      "citation": "教材·第8章（8通雅）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-fanchou-lun",
-      "02-qi-dao",
-      "03-yinyang",
-      "04-wuxing",
-      "05-tianren",
-      "06-xingshen",
-      "07-changbian-quanheng",
-      "08-jiegouhua"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": []
   }

@@ -6,7 +6,7 @@
 
 **双根因定位:** 环境逼迫（门诊里「痛了三年」的人被按急性痛处理，止痛与预期双重错位，反复就诊而始终没有定位）+ 知识积累（慢性痛的处置依赖部位归经与虚实判断，这两件事只能回到经络与病程，不能把止痛药的思路平移过来）
 
-**教材出处:** 派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`（37 单元 / 81,773 汉字）；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；每个单元的原始出处见其 `source` 字段（父课 `zhenjiu-zhiliao`、`zhenjiu-xue`）。
+**教材出处：** 教材·第5章（慢性痛）。派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`（37 单元 / 81,773 汉字）；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；每个单元的原始出处见其 `source` 字段（父课 `zhenjiu-zhiliao`、`zhenjiu-xue`）。
 
 ## 一、慢性痛要过的第一道关，不是时长
 

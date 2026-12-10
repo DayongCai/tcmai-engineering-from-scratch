@@ -26,7 +26,7 @@ function shingles(text, n = 4) {
 test('规模：汉字数与正文独立复算一致，且不少于两千五', () => {
   const r = main.report();
   assert.strictEqual(r.size.hanzi, hanzi(doc));
-  assert.deepStrictEqual(r.size, { hanzi: 7404, sections: 7, subsections: 1, tables: 3, rows: 15 });
+  assert.deepStrictEqual(r.size, { hanzi: 7444, sections: 7, subsections: 1, tables: 3, rows: 15 });
   assert.ok(r.size.hanzi >= 2500, `正文汉字过少：${r.size.hanzi}`);
 });
 

@@ -137,7 +137,17 @@ function buildCourse(dept, slug) {
   const cdir = path.join(dir, 'chapters');
   const chapters = fs.readdirSync(cdir).filter((d) => /^\d\d-/.test(d)).sort();
   const meta = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8'));
-  const total = (meta.textbook || {}).chaptersWritten || 0;
+  // 教材章数以「磁盘上最大的教材章号」为准，meta 的 chaptersWritten 只是章数。
+  // 两者在有空号时不同（经络学教材是 1、3…16、18、19、20：18 章但最大章号 20），
+  // 用章数当过界线会把「第19章」判成越界，映射直接丢空（实测 1 章）。
+  let total = (meta.textbook || {}).chaptersWritten || 0;
+  const tbDir = path.join(ROOT, 'textbooks', dept, slug);
+  if (fs.existsSync(tbDir)) {
+    for (const f of fs.readdirSync(tbDir)) {
+      const m = f.match(/^\d+-第(\d+)章-/);
+      if (m) total = Math.max(total, Number(m[1]));
+    }
+  }
 
   const std = bestStdMap(chapters);
   const rows = [];

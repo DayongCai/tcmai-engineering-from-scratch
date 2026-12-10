@@ -1,0 +1,138 @@
+{
+  "subject": "06-guanli/11-yiyuan-xinxihua-bingan",
+  "status": "partial",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 18,
+  "chapters": [
+    {
+      "chapter": "01-z111",
+      "textbookChapters": [
+        1,
+        5
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6902,
+      "citation": "教材·第1章（卫生信息管理导论）；教材·第5章（卫生信息系统概论）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "02-z112",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6838,
+      "citation": "教材·第3章（卫生信息标准与编码）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "03-z113",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6998,
+      "citation": "教材·第6章（电子病历与临床信息系统）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "04-z114",
+      "textbookChapters": [
+        12
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6838,
+      "citation": "教材·第12章（病案与医疗数据管理）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "05-z115",
+      "textbookChapters": [
+        11,
+        14
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6859,
+      "citation": "教材·第11章（卫生统计与数据分析应用）；教材·第14章（卫生信息分析与决策支持）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "06-z116",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6925,
+      "citation": "教材·第8章（卫生信息安全管理）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "07-z117",
+      "textbookChapters": [
+        13
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6895,
+      "citation": "教材·第13章（卫生信息项目管理）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "08-z118",
+      "textbookChapters": [
+        15,
+        17
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6905,
+      "citation": "教材·第15章（卫生信息化规划与建设）；教材·第17章（智慧医疗与数字健康）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      3,
+      5,
+      6,
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17
+    ],
+    "uncoveredTextbookChapters": [
+      2,
+      4,
+      7,
+      9,
+      10,
+      16,
+      18
+    ],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [],
+    "headerDrops": []
+  }
+}

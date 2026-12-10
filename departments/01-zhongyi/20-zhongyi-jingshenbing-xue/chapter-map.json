@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/20-zhongyi-jingshenbing-xue",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,142 +10,166 @@
   "chapters": [
     {
       "chapter": "01-xulun",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6717,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6748,
+      "citation": "教材·第1章（绪论）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-lilun-jichu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6666,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6706,
+      "citation": "教材·第2章（中医精神病学的理论基础）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "03-bingyin-bingji",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6739,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6777,
+      "citation": "教材·第3章（精神疾病的病因病机）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "04-zhenduan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6763,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6799,
+      "citation": "教材·第4章（精神疾病的诊断）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "05-zhiliao-yuanze",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6840,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6878,
+      "citation": "教材·第5章（治疗原则与常用治法）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-dianzheng-kuangzheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6823,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6857,
+      "citation": "教材·第6章（癫证与狂证）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "07-yubing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6892,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6923,
+      "citation": "教材·第7章（郁病）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "08-bumian-jiaolv",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6779,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6815,
+      "citation": "教材·第8章（不寐与焦虑障碍）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "09-xianzheng-fazuoxing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6940,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6981,
+      "citation": "教材·第9章（痫证与其他发作性精神障碍）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "10-chidai-zhanwang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6769,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6803,
+      "citation": "教材·第10章（痴呆与谵妄）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "11-qita-zhangai",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6789,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6824,
+      "citation": "教材·第11章（其他精神障碍）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "12-jiehe-kangfu-shuzihua",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6879,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6921,
+      "citation": "教材·第12章（中西医结合治疗、康复与数字化）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-xulun",
-      "02-lilun-jichu",
-      "03-bingyin-bingji",
-      "04-zhenduan",
-      "05-zhiliao-yuanze",
-      "06-dianzheng-kuangzheng",
-      "07-yubing",
-      "08-bumian-jiaolv",
-      "09-xianzheng-fazuoxing",
-      "10-chidai-zhanwang",
-      "11-qita-zhangai",
-      "12-jiehe-kangfu-shuzihua"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": []
   }

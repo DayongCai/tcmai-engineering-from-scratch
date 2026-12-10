@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/22-zhongyi-biye-sheji",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,318 +10,375 @@
   "chapters": [
     {
       "chapter": "01-tongyong-liucheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3183,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3221,
+      "citation": "教材·第1章（通用流程与基本要求）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-zhongyi-zhenghou-paisheng",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3166,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3215,
+      "citation": "教材·第2章（中医系·案例一：证候词典即服务——900单元派生的132证基）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "03-zhongyi-xuepai-cibiao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2981,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3033,
+      "citation": "教材·第3章（中医系·案例二：给「张从正＝攻邪」祛魅——学派词表消融的检索）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "04-zhongyi-zhexue-fanchou",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3127,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3176,
+      "citation": "教材·第4章（中医系·案例三：内经范畴检索——49万字里的12个范畴与To）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "05-zhongyao-xingzhuang-jiexi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3122,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3168,
+      "citation": "教材·第5章（中药系·案例一：287味药性味归经API——给四诊仪与HIS）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-zhongyao-fangji-yaowei",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3020,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3074,
+      "citation": "教材·第6章（中药系·案例二：方剂-药味对账——饮片集采时代的配伍可核账本）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "07-zhongyao-yaoli-nandu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2988,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3041,
+      "citation": "教材·第7章（中药系·案例三：药理97万字难度图谱——教培与继续教育的选题）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "08-zhenjiu-jingluo-diben",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4,
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3046,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3098,
+      "citation": "教材·第8章（针灸系·案例一：经络学底本从零建——4.2万中医馆的培训基建）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "09-zhenjiu-shuxue-guishu",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3142,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3194,
+      "citation": "教材·第9章（针灸系·案例二：腧穴多经归属冲突表——ISO针灸标准的落地校）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "10-zhenjiu-zhishishu-guadian",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2960,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3012,
+      "citation": "教材·第10章（针灸系·案例三：条文挂知识树——中医知识图谱的挂点服务）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "11-gushang-gubing-qianyi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3082,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3133,
+      "citation": "教材·第11章（骨伤系·案例一：骨病底本迁移——骨伤专科的路径化底座）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "12-gushang-chuangshang-shijianchuang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3009,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3061,
+      "citation": "教材·第12章（骨伤系·案例二：创伤时间窗清点——急诊骨伤的时点提醒器）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "13-gushang-kangfu-pingding",
-      "textbookChapters": [],
+      "textbookChapters": [
+        13
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3049,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3102,
+      "citation": "教材·第13章（骨伤系·案例三：康复评定可复现包——社区康复的量表合规盒）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "14-huli-pinggu-diben",
-      "textbookChapters": [],
+      "textbookChapters": [
+        14
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2976,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3026,
+      "citation": "教材·第14章（护理系·案例一：132证→护理问题——中医护理的评估翻译器）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "15-huli-jiaoban-sbar",
-      "textbookChapters": [],
+      "textbookChapters": [
+        15
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3124,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3174,
+      "citation": "教材·第15章（护理系·案例二：交接班五栏——护理交接的缺项显性化）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "16-huli-yangsheng-fangan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        16
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3036,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3087,
+      "citation": "教材·第16章（护理系·案例三：养生方案检查单——治未病的「忌」清单产品）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "17-guanli-tongji-diben",
-      "textbookChapters": [],
+      "textbookChapters": [
+        17
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3006,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3057,
+      "citation": "教材·第17章（管理系·案例一：统计口径对齐——中医机构报表的守门员）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "18-guanli-fugaidu-baobiao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        18
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2981,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3033,
+      "citation": "教材·第18章（管理系·案例二：覆盖度双维报表——院校学科建设的诊断仪）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "19-guanli-zhengce-guadian",
-      "textbookChapters": [],
+      "textbookChapters": [
+        19
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2963,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3016,
+      "citation": "教材·第19章（管理系·案例三：政策条文挂点——中医药政策的可检索合规库）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "20-zhineng-icd-jiansuo",
-      "textbookChapters": [],
+      "textbookChapters": [
+        20
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3072,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3118,
+      "citation": "教材·第20章（智能系·案例一：ICD-11TM1检索栈——中医病证的编码翻）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "21-zhineng-yuyi-zhangliang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        21
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3007,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3061,
+      "citation": "教材·第21章（智能系·案例二：三维极坐标张量——中医语义表示的邻域稳定性）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "22-zhineng-zhibiao-shibai",
-      "textbookChapters": [],
+      "textbookChapters": [
+        22
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3001,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3052,
+      "citation": "教材·第22章（智能系·案例三：指标与失效移交包——医疗AI的可审计交付）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "23-wuguan-mianbu-wangzhen",
-      "textbookChapters": [],
+      "textbookChapters": [
+        23
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3048,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3101,
+      "citation": "教材·第23章（五官口腔系·案例一：望诊字段化——中医面诊的可观察化接口）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "24-wuguan-fangji-shai",
-      "textbookChapters": [],
+      "textbookChapters": [
+        24
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2984,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3035,
+      "citation": "教材·第24章（五官口腔系·案例二：114方五官筛——专科中成药的选品依据）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "25-wuguan-guangxue-canliang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        25
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2989,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3044,
+      "citation": "教材·第25章（五官口腔系·案例三：光学参数缺项写法——眼科数据报表的合规底）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "26-jichu-bingli-diben",
-      "textbookChapters": [],
+      "textbookChapters": [
+        26
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3016,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3068,
+      "citation": "教材·第26章（基础医学院·案例一：病理252单元底本——基础医学的课程数字）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "27-jichu-bingsheng-jiuzhou",
-      "textbookChapters": [],
+      "textbookChapters": [
+        27
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 3010,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3063,
+      "citation": "教材·第27章（基础医学院·案例二：病理生理九轴——机制教学的覆盖度仪表）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "28-jichu-shengli-zhengchangzhi",
-      "textbookChapters": [],
+      "textbookChapters": [
+        28
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2983,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3036,
+      "citation": "教材·第28章（基础医学院·案例三：生理正常值表——可复现的参考区间交付）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-tongyong-liucheng",
-      "02-zhongyi-zhenghou-paisheng",
-      "03-zhongyi-xuepai-cibiao",
-      "04-zhongyi-zhexue-fanchou",
-      "05-zhongyao-xingzhuang-jiexi",
-      "06-zhongyao-fangji-yaowei",
-      "07-zhongyao-yaoli-nandu",
-      "08-zhenjiu-jingluo-diben",
-      "09-zhenjiu-shuxue-guishu",
-      "10-zhenjiu-zhishishu-guadian",
-      "11-gushang-gubing-qianyi",
-      "12-gushang-chuangshang-shijianchuang",
-      "13-gushang-kangfu-pingding",
-      "14-huli-pinggu-diben",
-      "15-huli-jiaoban-sbar",
-      "16-huli-yangsheng-fangan",
-      "17-guanli-tongji-diben",
-      "18-guanli-fugaidu-baobiao",
-      "19-guanli-zhengce-guadian",
-      "20-zhineng-icd-jiansuo",
-      "21-zhineng-yuyi-zhangliang",
-      "22-zhineng-zhibiao-shibai",
-      "23-wuguan-mianbu-wangzhen",
-      "24-wuguan-fangji-shai",
-      "25-wuguan-guangxue-canliang",
-      "26-jichu-bingli-diben",
-      "27-jichu-bingsheng-jiuzhou",
-      "28-jichu-shengli-zhengchangzhi"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": []
   }

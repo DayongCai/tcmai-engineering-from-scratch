@@ -6,7 +6,7 @@
 
 **双根因定位:** 环境逼迫（围手术期能插手的时间窗只有术前、术中、术后三段，而每一段的观察者往往不是同一个人，交接处最容易丢信息）+ 知识积累（术后恶心呕吐与胃肠功能恢复已有一套现成的观察、报告与转介制度，针刺要嵌进去，先得学会那套制度的语言）
 
-**教材出处:** 派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；原始出处见各单元 `source` 字段（父课 `zhenjiu-zhiliao`、`kangfu-huli`）。
+**教材出处：** 教材·第7章（围手术期应用）。派生课（无独立教材）；单元层 `standards/zhenjiu-zhentong-mazui/units.json`；本章取数 `standards/zhenjiu-zhentong-mazui/chapter-map.json`；原始出处见各单元 `source` 字段（父课 `zhenjiu-zhiliao`、`kangfu-huli`）。
 
 ## 一、三个时间窗，三段不同的判据
 

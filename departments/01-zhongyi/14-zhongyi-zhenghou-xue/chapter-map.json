@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/14-zhongyi-zhenghou-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -132,9 +132,9 @@
       "chapter": "11-s11-cidian-caozuo",
       "textbookChapters": [],
       "outOfRange": [],
-      "noTextbookCounterpart": false,
-      "chars": 6922,
-      "citation": "结构与计数取自 `standards/zhenghou-cidian/结构.json`（含 `校对` 字段）；证象标签统计取自 `证象学.json`；方症与危候计数取自 `方症索引.json`、`危候判据.json`。",
+      "noTextbookCounterpart": true,
+      "chars": 6933,
+      "citation": "无对应教材章（课程侧延展）。结构与计数取自 `standards/zhenghou-cidian/结构.json`（含 `校对` 字段）；证象标签统计取自 `证象学.json`；方症与危候计数取自 `方症索引.json`、`危候判据.json`。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
@@ -284,13 +284,15 @@
     },
     {
       "chapter": "24-m12-xu-men",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [
         13
       ],
       "noTextbookCounterpart": false,
-      "chars": 7153,
-      "citation": "《中医证候学》第十三章 虚证门。四类四十四证三百零七候。",
+      "chars": 7160,
+      "citation": "教材·第12章（虚证门）。《中医证候学》第十三章 虚证门。四类四十四证三百零七候。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
@@ -347,16 +349,14 @@
       12
     ],
     "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "11-s11-cidian-caozuo"
-    ],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [
       {
         "chapter": "24-m12-xu-men",
         "numbers": [
           13
         ],
-        "citation": "《中医证候学》第十三章 虚证门。四类四十四证三百零七候。"
+        "citation": "教材·第12章（虚证门）。《中医证候学》第十三章 虚证门。四类四十四证三百零七候。"
       }
     ],
     "headerDrops": []

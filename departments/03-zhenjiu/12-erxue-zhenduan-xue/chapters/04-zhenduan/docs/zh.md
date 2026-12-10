@@ -6,7 +6,7 @@
 >
 > **双根因定位:** 环境逼迫（诊断要给结论，结论要担后果，于是一个"看"的动作被拆成看、按、测三条通道，好让彼此校验，任何一条单独成立都不许下结论）+ 知识积累（《灵枢》只给了"诊络脉看颜色"的原则，电测法要等到有仪器才可能出现，两千年里通道是从一增到三，不是一次设计出来的）
 
-**教材出处:** 本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`。三法的操作细节引自 1.1 与 5.1 两单元，经络诊法的分类引自 4.1 单元。
+**教材出处：** 教材·第4章（耳穴诊断）。本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`。三法的操作细节引自 1.1 与 5.1 两单元，经络诊法的分类引自 4.1 单元。
 
 ## 一、"必先诊脉"：诊断发生在刺激之前
 

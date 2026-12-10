@@ -1,0 +1,124 @@
+{
+  "subject": "02-zhongyao/11-zhongyao-yaodai-donglixue",
+  "status": "mapped",
+  "source": {
+    "citation": "各章 docs/zh.md 的「教材出处」行",
+    "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
+  },
+  "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
+  "textbookChapters": 8,
+  "chapters": [
+    {
+      "chapter": "01-adme-gailun",
+      "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7434,
+      "citation": "教材·第1章·1.1–1.5（本课为派生课，无独立教材；单元 locator 一律写「派生·第1章·m.k」，母题可逐条回溯 `standards/zhongyao-yaodai-donglixue/units.json` 的 source 字段）。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "02-tinei-guocheng",
+      "textbookChapters": [
+        2
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7330,
+      "citation": "教材·第2章·2.1–2.5（本课为派生课，无独立教材；单元 locator 写「派生·第2章·m.k」，母题见 `standards/zhongyao-yaodai-donglixue/units.json` 的 source 字段）。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "03-canshu-moxing",
+      "textbookChapters": [
+        3
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7230,
+      "citation": "教材·第3章·3.1–3.5（本课为派生课，无独立教材；单元 locator 写「派生·第3章·m.k」，母题见 `standards/zhongyao-yaodai-donglixue/units.json` 的 source 字段）。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "04-chengfen-zhuanyun",
+      "textbookChapters": [
+        4
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7260,
+      "citation": "教材·第4章·4.1–4.5（本课为派生课，无独立教材；单元 locator 写「派生·第4章·m.k」，母题见 `standards/zhongyao-yaodai-donglixue/units.json` 的 source 字段）。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "05-daixie-daixiewu",
+      "textbookChapters": [
+        5
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7369,
+      "citation": "本章母题在 `standards/zhongyao-yaodai-donglixue/units.json` 中登记为「派生·第5章·5.1–5.5」，单元正文取自中药化学、中药学等父课，其段题与本章章题并不逐条对应。本章按章题重写，不沿用单元原文，也不把父课的字数计入本章。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "06-xianghu-zuoyong",
+      "textbookChapters": [
+        6
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7443,
+      "citation": "本章母题在 `standards/zhongyao-yaodai-donglixue/units.json` 中登记为「派生·第6章·6.1–6.5」，单元正文取自中药学、中药药理学等父课，段题与本章章题不逐条对应。本章按章题重写，涉及的具体药材只用来说明机制类型，不引用父子课的疗效结论。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "07-fufang-tedian",
+      "textbookChapters": [
+        7
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7248,
+      "citation": "本章母题在 `standards/zhongyao-yaodai-donglixue/units.json` 中登记为「派生·第7章·7.1–7.5」，单元正文取自中药学、方剂学等父课，段题与本章章题不逐条对应。本章按章题重写，只借用「君臣佐使」「七情」这类通行概念，不引用父课的疗效结论。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    },
+    {
+      "chapter": "08-fangfaxue-guifan",
+      "textbookChapters": [
+        8
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7305,
+      "citation": "本章母题在 `standards/zhongyao-yaodai-donglixue/units.json` 中登记为「派生·第8章·8.1–8.5」，单元正文取自中药分析、中药化学等父课，段题与本章章题不逐条对应。本章按章题重写；所引验证参数与接受标准为药典与ICH 通行口径，不是本章的实验结果。",
+      "sourceType": "chapter-header",
+      "headerDrops": []
+    }
+  ],
+  "coverage": {
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
+    "outOfRangeCitations": [],
+    "headerDrops": []
+  }
+}

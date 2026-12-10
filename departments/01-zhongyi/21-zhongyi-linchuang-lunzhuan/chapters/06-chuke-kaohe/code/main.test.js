@@ -31,7 +31,7 @@ function shingles(str, n = 4) {
 }
 
 test('本章正文规模与结构（只读本章 docs/zh.md 现算）', () => {
-  assert.strictEqual(s.hanzi, 2954);
+  assert.strictEqual(s.hanzi, 2998);
   assert.strictEqual(s.sections.length, 7);
   assert.strictEqual(s.tables, 5);
   assert.strictEqual(s.rows, 36);
@@ -47,16 +47,16 @@ test('判据表行数与表头列数', () => {
 
 test('抓手词频与排序', () => {
   const counts = Object.fromEntries(s.terms.map((x) => [x.term, x.count]));
-  assert.strictEqual(counts["病历"], 18, '病历');
+  assert.strictEqual(counts["病历"], 19, '病历');
   assert.strictEqual(counts["字段"], 17, '字段');
-  assert.strictEqual(counts["复盘"], 15, '复盘');
+  assert.strictEqual(counts["复盘"], 16, '复盘');
   assert.strictEqual(counts["证型"], 13, '证型');
   assert.strictEqual(counts["答辩"], 8, '答辩');
   assert.strictEqual(counts["判断格"], 8, '判断格');
   assert.strictEqual(counts["交接"], 7, '交接');
   assert.strictEqual(counts["抓手"], 5, '抓手');
   assert.strictEqual(s.terms[0].term, "病历");
-  assert.strictEqual(s.terms[0].count, 18);
+  assert.strictEqual(s.terms[0].count, 19);
 });
 
 test('最长一节', () => {

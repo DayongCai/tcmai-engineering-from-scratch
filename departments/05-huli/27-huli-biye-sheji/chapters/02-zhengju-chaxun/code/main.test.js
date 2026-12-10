@@ -17,9 +17,9 @@ const quiz = JSON.parse(fs.readFileSync(QUIZ, 'utf8'));
 test('规模：汉字数与正文独立复算一致，且不少于两千五', () => {
   const n = (doc.match(/[\u4e00-\u9fff]/g) || []).length;
   assert.strictEqual(report().size.hanzi, n);
-  assert.strictEqual(report().size.hanzi, 3091);
+  assert.strictEqual(report().size.hanzi, 3131);
   assert.ok(n >= 2500, `正文汉字过少：${n}`);
-  assert.deepStrictEqual(report().size, { hanzi: 3091, sections: 7, tables: 3, rows: 15 });
+  assert.deepStrictEqual(report().size, { hanzi: 3131, sections: 7, tables: 3, rows: 15 });
 });
 
 test('漏斗：5 库 × 3 组 = 15 条式，命中 300，逐层 120/20/8/3', () => {

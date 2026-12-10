@@ -1,6 +1,6 @@
 {
   "subject": "07-zhineng/17-zhongyi-xinxi-xue",
-  "status": "unregistered",
+  "status": "partial",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,76 +10,142 @@
   "chapters": [
     {
       "chapter": "01-d1",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6723,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6930,
+      "citation": "教材·第1章（公理 0 · 三为枢纽：信息的三元结构）；教材·第2章（公理 1 · 中边结构：完备知识 = 隐中心 + 显边缘）；教材·第3章（公理 2 · 去中降维：从证候到症状的展开）；教材·第4章（公理 3 · 自乘升维：从症状到知识族的细化）；教材·第5章（公理 4 · 阴阳互含：显的变化即隐的显现）；教材·第6章（公理 5 · 尺度伸缩：编码—检索—挖掘的自相似）；教材·第7章（三维极坐标：坐标系与符号）；教材·第8章（三轴语义编码（可计算））；教材·第9章（颜色公理与三球镜像）；教材·第10章（8 域 × 120 学科的张量映射）；教材·第11章（技能生态与学科枝绑定）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-d2",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12,
+        13,
+        14
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6642,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6717,
+      "citation": "教材·第12章（绪论——从信息检索到信息挖掘）；教材·第13章（中医药信息学的学科发展历程）；教材·第14章（理论体系构建与信息特征框架）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "03-d3",
-      "textbookChapters": [],
+      "textbookChapters": [
+        15,
+        16,
+        26
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6748,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6811,
+      "citation": "教材·第15章（中医药信息标准化）；教材·第16章（中医药数据表示与数据元）；教材·第26章（国际标准化建设）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "04-d4",
-      "textbookChapters": [],
+      "textbookChapters": [
+        19,
+        20,
+        21,
+        22
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6799,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6865,
+      "citation": "教材·第19章（检索与排序）；教材·第20章（关联规则挖掘）；教材·第21章（聚类与降维）；教材·第22章（知识发现与智能应用）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "05-d5",
-      "textbookChapters": [],
+      "textbookChapters": [
+        23,
+        24,
+        25,
+        27
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6601,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6671,
+      "citation": "教材·第23章（研究方向与应用）；教材·第24章（科研与学术成果）；教材·第25章（学科建设与人才培养）；教材·第27章（未来发展方向）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-d6",
-      "textbookChapters": [],
+      "textbookChapters": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6962,
-      "citation": "",
-      "sourceType": "",
+      "chars": 7074,
+      "citation": "教材·第28章（中医临床信息学概述）；教材·第29章（中医临床信息的采集）；教材·第30章（中医临床信息数据的存储与管理）；教材·第31章（中医临床信息数据的整合）；教材·第32章（中医临床信息的分析利用）；教材·第33章（中医临床信息学展望）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-d1",
-      "02-d2",
-      "03-d3",
-      "04-d4",
-      "05-d5",
-      "06-d6"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
     ],
+    "uncoveredTextbookChapters": [
+      17,
+      18,
+      34
+    ],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": []
   }

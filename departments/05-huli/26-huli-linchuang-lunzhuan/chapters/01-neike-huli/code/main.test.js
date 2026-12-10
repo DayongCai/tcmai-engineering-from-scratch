@@ -17,9 +17,9 @@ const quiz = JSON.parse(fs.readFileSync(QUIZ, 'utf8'));
 test('规模：汉字数与正文独立复算一致，且不少于两千五', () => {
   const n = (doc.match(/[\u4e00-\u9fff]/g) || []).length;
   assert.strictEqual(report().size.hanzi, n);
-  assert.strictEqual(report().size.hanzi, 3616);
+  assert.strictEqual(report().size.hanzi, 3651);
   assert.ok(n >= 2500, `正文汉字过少：${n}`);
-  assert.deepStrictEqual(report().size, { hanzi: 3616, sections: 7, tables: 3, rows: 12 });
+  assert.deepStrictEqual(report().size, { hanzi: 3651, sections: 7, tables: 3, rows: 12 });
 });
 
 test('入科算术：站 × 周、工作日 − 考核、再扣开头几天，四步都能复算并与正文对账', () => {

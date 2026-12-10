@@ -1,6 +1,6 @@
 {
   "subject": "01-zhongyi/07-shanghanlun",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,142 +10,166 @@
   "chapters": [
     {
       "chapter": "01-chengshu-banben",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6842,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6877,
+      "citation": "教材·第1章（《伤寒论》卷第一）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-liujing-kuangjia",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6766,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6801,
+      "citation": "教材·第2章（《伤寒论》卷第二）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "03-taiyang-biao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6757,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6792,
+      "citation": "教材·第3章（《伤寒论》卷第三）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "04-yangming-li",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6895,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6930,
+      "citation": "教材·第4章（《伤寒论》卷第四）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "05-shaoyang-banbiao",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6768,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6803,
+      "citation": "教材·第5章（《伤寒论》卷第五）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-taiyin-xuhan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6849,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6884,
+      "citation": "教材·第6章（《伤寒论》卷第六）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "07-shaoyin-xuyang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        7
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6731,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6766,
+      "citation": "教材·第7章（《伤寒论》卷第七）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "08-jueyin-hanre",
-      "textbookChapters": [],
+      "textbookChapters": [
+        8
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6882,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6917,
+      "citation": "教材·第8章（《伤寒论》卷第八）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "09-hebing-bingbing",
-      "textbookChapters": [],
+      "textbookChapters": [
+        9
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6775,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6810,
+      "citation": "教材·第9章（《伤寒论》卷第九）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "10-fangzheng-duiying",
-      "textbookChapters": [],
+      "textbookChapters": [
+        10
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6871,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6906,
+      "citation": "教材·第10章（《伤寒论》卷第十）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "11-tiaowen-jiansuo",
-      "textbookChapters": [],
+      "textbookChapters": [
+        11
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6857,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6895,
+      "citation": "教材·第11章（条文的检索与可复现）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "12-jiliang-zhesuan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        12
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6784,
-      "citation": "",
-      "sourceType": "",
+      "chars": 6821,
+      "citation": "教材·第12章（经方剂量的三把尺）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-chengshu-banben",
-      "02-liujing-kuangjia",
-      "03-taiyang-biao",
-      "04-yangming-li",
-      "05-shaoyang-banbiao",
-      "06-taiyin-xuhan",
-      "07-shaoyin-xuyang",
-      "08-jueyin-hanre",
-      "09-hebing-bingbing",
-      "10-fangzheng-duiying",
-      "11-tiaowen-jiansuo",
-      "12-jiliang-zhesuan"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": []
   }

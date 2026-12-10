@@ -6,7 +6,7 @@
 >
 > **双根因定位:** 环境逼迫（临床要"两个人指到同一点"，考核要"错一格即错"，这两件事逼着定位从手感变成可复述的坐标）+ 知识积累（体表标志与骨度分寸这套方法先在经穴上成熟了两千年，轮到耳穴时，能借的只有体表标志一半——耳郭上没有可折量的骨度）
 
-**教材出处:** 本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`。耳穴的定位条目引自 1.1 单元，经穴定位与标准体系引自 3.1—3.4 单元。
+**教材出处：** 教材·第3章（耳穴定位）。本课无独立教材，为派生课。单元正文逐字取自父课 `cifa-jiufa`、`jingluo`、`shuxue`、`zhenjiu-xue`、`zhenjiu-zhiliao`，落盘于 `standards/erxue-zhenduan-xue/units.json`（8 章 / 40 单元 / 58,090 汉字）；本章取哪些单元见 `standards/erxue-zhenduan-xue/chapter-map.json`。耳穴的定位条目引自 1.1 单元，经穴定位与标准体系引自 3.1—3.4 单元。
 
 ## 一、"耳中"是最早的定位，位置精度与主治宽度绑在一起
 

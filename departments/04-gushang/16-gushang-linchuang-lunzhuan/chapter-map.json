@@ -1,6 +1,6 @@
 {
   "subject": "04-gushang/16-gushang-linchuang-lunzhuan",
-  "status": "unregistered",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
@@ -10,76 +10,88 @@
   "chapters": [
     {
       "chapter": "01-zhenggu-lunzhuan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        1
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2985,
-      "citation": "",
-      "sourceType": "",
+      "chars": 3026,
+      "citation": "教材·第1章（正骨科轮转：骨折复位与固定）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-jinshang-lunzhuan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        2
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2815,
-      "citation": "",
-      "sourceType": "",
+      "chars": 2854,
+      "citation": "教材·第2章（筋伤科轮转：软组织损伤）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "03-jizhu-lunzhuan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        3
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2678,
-      "citation": "",
-      "sourceType": "",
+      "chars": 2712,
+      "citation": "教材·第3章（脊柱科轮转）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "04-guanjie-lunzhuan",
-      "textbookChapters": [],
+      "textbookChapters": [
+        4
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2834,
-      "citation": "",
-      "sourceType": "",
+      "chars": 2868,
+      "citation": "教材·第4章（关节科轮转）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "05-jizhen-chuangshang",
-      "textbookChapters": [],
+      "textbookChapters": [
+        5
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2722,
-      "citation": "",
-      "sourceType": "",
+      "chars": 2760,
+      "citation": "教材·第5章（急诊创伤与院前处置）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-chuke-kaohe",
-      "textbookChapters": [],
+      "textbookChapters": [
+        6
+      ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 2699,
-      "citation": "",
-      "sourceType": "",
+      "chars": 2737,
+      "citation": "教材·第6章（出科考核与病例复盘）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。",
+      "sourceType": "chapter-header",
       "headerDrops": []
     }
   ],
   "coverage": {
-    "coveredTextbookChapters": [],
-    "uncoveredTextbookChapters": [],
-    "unmappedCourseChapters": [
-      "01-zhenggu-lunzhuan",
-      "02-jinshang-lunzhuan",
-      "03-jizhu-lunzhuan",
-      "04-guanjie-lunzhuan",
-      "05-jizhen-chuangshang",
-      "06-chuke-kaohe"
+    "coveredTextbookChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
     ],
+    "uncoveredTextbookChapters": [],
+    "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": []
   }

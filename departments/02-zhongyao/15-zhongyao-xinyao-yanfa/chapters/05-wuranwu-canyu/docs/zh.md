@@ -1,5 +1,7 @@
 # 第 5 章 · 污染物的控制成本是反的：源头拦最便宜，成品检最贵
 
+**本章口径：** 教材·第5章（污染物与残留）。本章按教材该章的节序展开，引文只到「教材·第N章·N.M」级。
+
 > **MOTTO:** 「Herbs and herbal materials normally carry a large number of bacteria and moulds, often originating in soil or derived from manure.」——《WHO 草药质量评价与污染物残留评估指南·第3条》（Q03，本库译：草药与药材通常携带大量细菌与霉菌，多来自土壤或粪肥）。"normally"是这句的关键词：不是异常事件，是常态。
 
 > **PROBLEM:** 成品重金属合格，客户却投诉批间颜色差异明显。追下去，两批药材来自不同地块，土壤本底差异很大，而采购的准入条件只有一条——含量合格。**限度检查管住了"不超标"，一点没管住"可比"。** 报告上的合格是真的，结论的失效也是真的。
