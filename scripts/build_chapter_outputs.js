@@ -76,7 +76,7 @@ function problem(md) {
 function judgments(md, n = 6) {
   const out = [];
   const seen = new Set();
-  const SKIP = /^(MOTTO|PROBLEM|双根因定位|免责声明|边界声明|教材出处|出处|底本定位|底本状态|课程信息|本章要解决的问题|本章的答法|本章说明|数据来源|尺寸)/;
+  const SKIP = /^(MOTTO|PROBLEM|双根因定位|免责声明|边界声明|教材出处|出处|底本定位|底本状态|课程信息|本章要解决的问题|本章的答法|本章说明|数据来源|尺寸|本章口径|本章引证口径|讲义出处|母本出处|教材口径|底本对应)/;
   for (const line of md.split('\n')) {
     if (/^\s*[|#>]/.test(line)) continue;
     const parts = line.split('**');
