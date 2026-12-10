@@ -2273,7 +2273,7 @@
       "course": "内经选读",
       "n": 1,
       "slug": "suwen-chengshu",
-      "title": "第 1 章 · 162 篇不是一部书，是一部丛书的合订本\r",
+      "title": "第 1 章 · 162 篇不是一部书，是一部丛书的合订本",
       "hanzi": 6793,
       "deliver": {
         "code": {
@@ -2322,7 +2322,7 @@
       "course": "内经选读",
       "n": 2,
       "slug": "yinyang-yingxiang",
-      "title": "第 2 章 · 阴阳不是两个东西，是一张对照表的两个轴\r",
+      "title": "第 2 章 · 阴阳不是两个东西，是一张对照表的两个轴",
       "hanzi": 6872,
       "deliver": {
         "code": {
@@ -2371,7 +2371,7 @@
       "course": "内经选读",
       "n": 3,
       "slug": "zangxiang-xitong",
-      "title": "第 3 章 · 藏象是一张职能编制表，不是一张解剖图\r",
+      "title": "第 3 章 · 藏象是一张职能编制表，不是一张解剖图",
       "hanzi": 6734,
       "deliver": {
         "code": {
@@ -2420,7 +2420,7 @@
       "course": "内经选读",
       "n": 4,
       "slug": "jingmai-bielun",
-      "title": "第 4 章 · 气血走的是环，不是河：一条被写死的路线\r",
+      "title": "第 4 章 · 气血走的是环，不是河：一条被写死的路线",
       "hanzi": 6804,
       "deliver": {
         "code": {
@@ -2469,7 +2469,7 @@
       "course": "内经选读",
       "n": 5,
       "slug": "bingji-shijiu",
-      "title": "第 5 章 · 十九条不是症状清单，是十九条带范围词的映射规则\r",
+      "title": "第 5 章 · 十九条不是症状清单，是十九条带范围词的映射规则",
       "hanzi": 6760,
       "deliver": {
         "code": {
@@ -2518,7 +2518,7 @@
       "course": "内经选读",
       "n": 6,
       "slug": "zhenfa-maiyao",
-      "title": "第 6 章 · 诊法是先定条件再读信号，不是「摸一下就知道」\r",
+      "title": "第 6 章 · 诊法是先定条件再读信号，不是「摸一下就知道」",
       "hanzi": 6698,
       "deliver": {
         "code": {
@@ -2567,7 +2567,7 @@
       "course": "内经选读",
       "n": 7,
       "slug": "zhize-biaoben",
-      "title": "第 7 章 · 治则是排序问题，不是选方问题\r",
+      "title": "第 7 章 · 治则是排序问题，不是选方问题",
       "hanzi": 6731,
       "deliver": {
         "code": {
@@ -2616,7 +2616,7 @@
       "course": "内经选读",
       "n": 8,
       "slug": "lunqi-qipian",
-      "title": "第 8 章 · 运气七篇给的不是预言，是一张外部变量的周期表\r",
+      "title": "第 8 章 · 运气七篇给的不是预言，是一张外部变量的周期表",
       "hanzi": 6761,
       "deliver": {
         "code": {
@@ -2665,7 +2665,7 @@
       "course": "内经选读",
       "n": 9,
       "slug": "lingshu-jiuzhen",
-      "title": "第 9 章 · 九针是一套器材规格表，玄的那一半它管不了\r",
+      "title": "第 9 章 · 九针是一套器材规格表，玄的那一半它管不了",
       "hanzi": 6801,
       "deliver": {
         "code": {
@@ -2714,7 +2714,7 @@
       "course": "内经选读",
       "n": 10,
       "slug": "neijing-lianghua",
-      "title": "第 10 章 · 量化能测《内经》的什么，测不出什么\r",
+      "title": "第 10 章 · 量化能测《内经》的什么，测不出什么",
       "hanzi": 6790,
       "deliver": {
         "code": {
@@ -2812,7 +2812,7 @@
       "course": "伤寒论",
       "n": 2,
       "slug": "liujing-kuangjia",
-      "title": "第 2 章 · 六经辨证的框架：五条提纲，一条失踪\r",
+      "title": "第 2 章 · 六经辨证的框架：五条提纲，一条失踪",
       "hanzi": 6766,
       "deliver": {
         "code": {
@@ -2863,7 +2863,7 @@
       "course": "伤寒论",
       "n": 3,
       "slug": "taiyang-biao",
-      "title": "第 3 章 · 太阳病表证：有汗与无汗之外，还有 129 条「发热」被写成了异体字\r",
+      "title": "第 3 章 · 太阳病表证：有汗与无汗之外，还有 129 条「发热」被写成了异体字",
       "hanzi": 6757,
       "deliver": {
         "code": {
@@ -2914,7 +2914,7 @@
       "course": "伤寒论",
       "n": 4,
       "slug": "yangming-li",
-      "title": "第 4 章 · 阳明病里实证：三承气不是三档火力，是三道门槛\r",
+      "title": "第 4 章 · 阳明病里实证：三承气不是三档火力，是三道门槛",
       "hanzi": 6895,
       "deliver": {
         "code": {
@@ -2965,7 +2965,7 @@
       "course": "伤寒论",
       "n": 5,
       "slug": "shaoyang-banbiao",
-      "title": "第 5 章 · 少阳病半表半里：一条把「与」改成「或」的规则\r",
+      "title": "第 5 章 · 少阳病半表半里：一条把「与」改成「或」的规则",
       "hanzi": 6768,
       "deliver": {
         "code": {
@@ -3016,7 +3016,7 @@
       "course": "伤寒论",
       "n": 6,
       "slug": "taiyin-xuhan",
-      "title": "第 6 章 · 太阴病：一条提纲撑起的一章，理中丸不在这一篇\r",
+      "title": "第 6 章 · 太阴病：一条提纲撑起的一章，理中丸不在这一篇",
       "hanzi": 6849,
       "deliver": {
         "code": {
@@ -3067,7 +3067,7 @@
       "course": "伤寒论",
       "n": 7,
       "slug": "shaoyin-xuyang",
-      "title": "第 7 章 · 少阴病：45 条里 13 条在讲预后，不是讲方\r",
+      "title": "第 7 章 · 少阴病：45 条里 13 条在讲预后，不是讲方",
       "hanzi": 6731,
       "deliver": {
         "code": {
@@ -3118,7 +3118,7 @@
       "course": "伤寒论",
       "n": 8,
       "slug": "jueyin-hanre",
-      "title": "第 8 章 · 厥阴病：30 条，乌梅丸一次也没出现\r",
+      "title": "第 8 章 · 厥阴病：30 条，乌梅丸一次也没出现",
       "hanzi": 6882,
       "deliver": {
         "code": {
@@ -3169,7 +3169,7 @@
       "course": "伤寒论",
       "n": 9,
       "slug": "hebing-bingbing",
-      "title": "第 9 章 · 合病与并病：两经同时病，还是一个没走一个又来\r",
+      "title": "第 9 章 · 合病与并病：两经同时病，还是一个没走一个又来",
       "hanzi": 6775,
       "deliver": {
         "code": {
@@ -3220,7 +3220,7 @@
       "course": "伤寒论",
       "n": 10,
       "slug": "fangzheng-duiying",
-      "title": "第 10 章 · 方证对应：症状群 → 方剂，为什么前三版排序都是错的\r",
+      "title": "第 10 章 · 方证对应：症状群 → 方剂，为什么前三版排序都是错的",
       "hanzi": 6871,
       "deliver": {
         "code": {
@@ -3271,7 +3271,7 @@
       "course": "伤寒论",
       "n": 11,
       "slug": "tiaowen-jiansuo",
-      "title": "第 11 章 · 条文检索：MRR 满分不算过关，说不清「库里没有」才是问题\r",
+      "title": "第 11 章 · 条文检索：MRR 满分不算过关，说不清「库里没有」才是问题",
       "hanzi": 6857,
       "deliver": {
         "code": {
@@ -3322,7 +3322,7 @@
       "course": "伤寒论",
       "n": 12,
       "slug": "jiliang-zhesuan",
-      "title": "第 12 章 · 经方剂量：桂枝三两是 41 克、47 克，还是 9 克\r",
+      "title": "第 12 章 · 经方剂量：桂枝三两是 41 克、47 克，还是 9 克",
       "hanzi": 6784,
       "deliver": {
         "code": {
@@ -3912,7 +3912,7 @@
       "course": "金匮要略",
       "n": 12,
       "slug": "pian8-bentun",
-      "title": "第 12 章 · 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开\r",
+      "title": "第 12 章 · 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开",
       "hanzi": 6743,
       "deliver": {
         "code": {
@@ -5800,7 +5800,7 @@
       "course": "中医外科学",
       "n": 1,
       "slug": "fazhan-gaishu",
-      "title": "第 1 章 · 发展概要：这门专科先要说清「它管哪一块」\r",
+      "title": "第 1 章 · 发展概要：这门专科先要说清「它管哪一块」",
       "hanzi": 6978,
       "deliver": {
         "code": {
@@ -5849,7 +5849,7 @@
       "course": "中医外科学",
       "n": 2,
       "slug": "mingming-bingyin-bingji",
-      "title": "第 2 章 · 命名与病因病机：一个病名里藏着三层判据\r",
+      "title": "第 2 章 · 命名与病因病机：一个病名里藏着三层判据",
       "hanzi": 6949,
       "deliver": {
         "code": {
@@ -5898,7 +5898,7 @@
       "course": "中医外科学",
       "n": 3,
       "slug": "bianzheng",
-      "title": "第 3 章 · 辨证：外科的判据长在「看得见的地方」\r",
+      "title": "第 3 章 · 辨证：外科的判据长在「看得见的地方」",
       "hanzi": 7136,
       "deliver": {
         "code": {
@@ -5947,7 +5947,7 @@
       "course": "中医外科学",
       "n": 4,
       "slug": "zhifa",
-      "title": "第 4 章 · 治法：消、托、补不是三个选项，是一条时间轴\r",
+      "title": "第 4 章 · 治法：消、托、补不是三个选项，是一条时间轴",
       "hanzi": 7117,
       "deliver": {
         "code": {
@@ -5996,7 +5996,7 @@
       "course": "中医外科学",
       "n": 5,
       "slug": "chuangyang",
-      "title": "第 5 章 · 疮疡：十个病证，同一套五段模板\r",
+      "title": "第 5 章 · 疮疡：十个病证，同一套五段模板",
       "hanzi": 7014,
       "deliver": {
         "code": {
@@ -6045,7 +6045,7 @@
       "course": "中医外科学",
       "n": 6,
       "slug": "rufang-jibing",
-      "title": "第 6 章 · 乳房疾病：同一个部位，四种性质\r",
+      "title": "第 6 章 · 乳房疾病：同一个部位，四种性质",
       "hanzi": 7131,
       "deliver": {
         "code": {
@@ -6094,7 +6094,7 @@
       "course": "中医外科学",
       "n": 7,
       "slug": "ying-liu-yan",
-      "title": "第 7 章 · 瘿、瘤、岩：一条「质地轴」，八个病证\r",
+      "title": "第 7 章 · 瘿、瘤、岩：一条「质地轴」，八个病证",
       "hanzi": 7205,
       "deliver": {
         "code": {
@@ -6143,7 +6143,7 @@
       "course": "中医外科学",
       "n": 8,
       "slug": "pifu-jibing",
-      "title": "第 8 章 · 皮肤疾病：九种皮损，一套「形态 → 分期 → 病因」的读法\r",
+      "title": "第 8 章 · 皮肤疾病：九种皮损，一套「形态 → 分期 → 病因」的读法",
       "hanzi": 6942,
       "deliver": {
         "code": {
@@ -6192,7 +6192,7 @@
       "course": "中医外科学",
       "n": 9,
       "slug": "gangmen-zhichang",
-      "title": "第 9 章 · 肛门直肠疾病：一条齿线分内外，一根手指定良恶\r",
+      "title": "第 9 章 · 肛门直肠疾病：一条齿线分内外，一根手指定良恶",
       "hanzi": 7617,
       "deliver": {
         "code": {
@@ -6241,7 +6241,7 @@
       "course": "中医外科学",
       "n": 10,
       "slug": "miniao-nanxing",
-      "title": "第 10 章 · 泌尿男性疾病：三个系统，三条不可错过的红线\r",
+      "title": "第 10 章 · 泌尿男性疾病：三个系统，三条不可错过的红线",
       "hanzi": 7099,
       "deliver": {
         "code": {
@@ -6290,7 +6290,7 @@
       "course": "中医外科学",
       "n": 11,
       "slug": "zhouwei-xueguan",
-      "title": "第 11 章 · 周围血管疾病：先动脉、再静脉，别把两边混成一边\r",
+      "title": "第 11 章 · 周围血管疾病：先动脉、再静脉，别把两边混成一边",
       "hanzi": 7131,
       "deliver": {
         "code": {
@@ -6339,7 +6339,7 @@
       "course": "中医外科学",
       "n": 12,
       "slug": "qita-waike",
-      "title": "第 12 章 · 其他外科疾病：六证，五类「先救命再治病」\r",
+      "title": "第 12 章 · 其他外科疾病：六证，五类「先救命再治病」",
       "hanzi": 7992,
       "deliver": {
         "code": {
@@ -6388,7 +6388,7 @@
       "course": "中医外科学",
       "n": 13,
       "slug": "shuzihua-ai",
-      "title": "第 13 章 · 数字化与 AI 时代：把「看得见的判据」变成可计算的字段\r",
+      "title": "第 13 章 · 数字化与 AI 时代：把「看得见的判据」变成可计算的字段",
       "hanzi": 7114,
       "deliver": {
         "code": {
@@ -9035,7 +9035,7 @@
       "n": 27,
       "slug": "s15-zheng-fa-fang",
       "title": "第 27 章 · 证—法—方对接：从候到治则到方症的索引",
-      "hanzi": 6642,
+      "hanzi": 6648,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/chapters/27-s15-zheng-fa-fang/code/main.js",
