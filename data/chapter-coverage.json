@@ -592,21 +592,107 @@
       "status": "partial",
       "chapters": 10,
       "total": 20,
-      "covered": 19,
+      "covered": 5,
       "uncovered": [
-        3
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17
       ],
       "unmapped": 0,
-      "headerDrops": []
+      "headerDrops": [
+        {
+          "chapter": "02-shier-jingmai",
+          "missing": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "chapter": "05-biaoli-peishu",
+          "missing": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "chapter": "06-bingli-fanying",
+          "missing": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            19
+          ]
+        },
+        {
+          "chapter": "07-jingluo-kongjian",
+          "missing": [
+            2
+          ]
+        },
+        {
+          "chapter": "08-liuzhu-shijian",
+          "missing": [
+            16
+          ]
+        },
+        {
+          "chapter": "10-tupu-jianku",
+          "missing": [
+            17
+          ]
+        }
+      ]
     },
     {
       "subject": "03-zhenjiu/02-shuxue-xue",
       "status": "partial",
       "chapters": 12,
       "total": 19,
-      "covered": 17,
+      "covered": 16,
       "uncovered": [
         1,
+        3,
         18
       ],
       "unmapped": 0,
@@ -2871,6 +2957,17 @@
     },
     {
       "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 2,
+      "title": "",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
       "textbookChapter": 3,
       "title": "经络腧穴理论的形成及学术发展",
       "nearestCourseChapter": null,
@@ -2881,8 +2978,162 @@
       "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 4,
+      "title": "手太阴肺经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 5,
+      "title": "手阳明大肠经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 6,
+      "title": "足阳明胃经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 7,
+      "title": "足太阴脾经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 8,
+      "title": "手少阴心经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 9,
+      "title": "手太阳小肠经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 10,
+      "title": "足太阳膀胱经（经脉循行·主治概要·背俞穴）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 11,
+      "title": "足少阴肾经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 12,
+      "title": "手厥阴心包经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 13,
+      "title": "手少阳三焦经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 14,
+      "title": "足少阳胆经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 15,
+      "title": "足厥阴肝经（经脉循行·主治概要）",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/01-jingluo-xue",
+      "textbookChapter": 17,
+      "title": "",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
       "subject": "03-zhenjiu/02-shuxue-xue",
       "textbookChapter": 1,
+      "title": "",
+      "nearestCourseChapter": null,
+      "nearestHits": 0,
+      "textbookChars": 0,
+      "textbookExcerpt": "",
+      "verdict": "待核",
+      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
+    },
+    {
+      "subject": "03-zhenjiu/02-shuxue-xue",
+      "textbookChapter": 3,
       "title": "",
       "nearestCourseChapter": null,
       "nearestHits": 0,

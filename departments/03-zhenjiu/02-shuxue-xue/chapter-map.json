@@ -15,8 +15,8 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6710,
-      "citation": "教材·第2章·2.1.1（腧穴的概念）、2.1.2（腧穴的分类）、2.2.1（命名方法）",
+      "chars": 6702,
+      "citation": "教材·第2章——第2章（腧穴概述）。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
@@ -27,8 +27,8 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6732,
-      "citation": "教材·第2章·2.3.1（骨度分寸法）、2.3.2（体表解剖标志法）、2.3.3（手指同身寸法）、2.3.4（简便取穴法）",
+      "chars": 6715,
+      "citation": "教材·第2章——第2章（腧穴概述）。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
@@ -41,8 +41,8 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6809,
-      "citation": "教材·第4章·4.3.1（手太阴肺经）、第8章·8.3.1（手少阴心经）、第12章·12.3.1（手厥阴心包经）",
+      "chars": 6827,
+      "citation": "教材·第4章、第8章、第12章——第4章（手太阴肺经（常用腧穴））；第8章（手少阴心经（常用腧穴））；第12章（手厥阴心包经（常用腧穴））。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
@@ -55,52 +55,36 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7088,
-      "citation": "教材·第5章·5.3.1（手阳明大肠经）、第9章·9.3.1（手太阳小肠经）、第13章·13.3.1（手少阳三焦经）",
+      "chars": 7106,
+      "citation": "教材·第5章、第9章、第13章——第5章（手阳明大肠经（常用腧穴））；第9章（手太阳小肠经（常用腧穴））；第13章（手少阳三焦经（常用腧穴））。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "05-zu-san-yang",
       "textbookChapters": [
-        3,
-        4,
-        5,
         6,
-        7,
-        8,
-        9,
         10,
-        11,
-        12,
-        13,
         14
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6898,
-      "citation": "教材·第6章·6.3.1～6.3.3（足阳明胃经）、第10章·10.3.1～10.3.2（足太阳膀胱经）、第14章·14.3.1～14.3.2（足少阳胆经）",
+      "chars": 6916,
+      "citation": "教材·第6章、第10章、第14章——第6章（足阳明胃经（常用腧穴））；第10章（足太阳膀胱经（常用腧穴））；第14章（足少阳胆经（常用腧穴））。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "06-zu-san-yin",
       "textbookChapters": [
-        3,
-        4,
-        5,
-        6,
         7,
-        8,
-        9,
-        10,
         11,
         15
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6769,
-      "citation": "教材·第7章·7.3.1（足太阴脾经）、第11章·11.3.1～11.3.2（足少阴肾经）、第15章·15.3.1（足厥阴肝经）",
+      "chars": 6787,
+      "citation": "教材·第7章、第11章、第15章——第7章（足太阴脾经（常用腧穴））；第11章（足少阴肾经（常用腧穴））；第15章（足厥阴肝经（常用腧穴））。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
@@ -111,8 +95,8 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6835,
-      "citation": "教材·第16章·16.2.2（督脉常用腧穴）、16.3.2（任脉常用腧穴）",
+      "chars": 6841,
+      "citation": "教材·第16章——第16章（奇经八脉（督脉及其腧穴·任脉及其腧穴））。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
@@ -123,8 +107,8 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6834,
-      "citation": "教材·第17章·17.1.1（头颈部奇穴）、17.2.1（躯干四肢部奇穴）",
+      "chars": 6830,
+      "citation": "教材·第17章——第17章（常用经外奇穴）。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
@@ -185,7 +169,6 @@
   "coverage": {
     "coveredTextbookChapters": [
       2,
-      3,
       4,
       5,
       6,
@@ -204,6 +187,7 @@
     ],
     "uncoveredTextbookChapters": [
       1,
+      3,
       18
     ],
     "unmappedCourseChapters": [],

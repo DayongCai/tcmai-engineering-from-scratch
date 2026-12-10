@@ -15,15 +15,22 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7023,
-      "citation": "教材·第1章·1.1.1、1.1.2、1.2.1（3 个小节 / 5,633 汉字）",
+      "chars": 7024,
+      "citation": "教材·第1章——第1章（经络概述）。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "02-shier-jingmai",
       "textbookChapters": [
-        1,
+        1
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6941,
+      "citation": "教材·第1章——第1章（经络概述）。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
         4,
         5,
         6,
@@ -36,13 +43,7 @@
         13,
         14,
         15
-      ],
-      "outOfRange": [],
-      "noTextbookCounterpart": false,
-      "chars": 6987,
-      "citation": "教材·第1章·1.2.2、第4—15章·1.1（13 单元 / 23,265 汉字；1.2.2 记走向、交接与流注，其余 12 单元各记一经的体表起止与属络；十五络走向表里经一句引自第1章·1.1.2，该单元与第 1 章共用）",
-      "sourceType": "chapter-header",
-      "headerDrops": []
+      ]
     },
     {
       "chapter": "03-qijing-bamai",
@@ -51,21 +52,20 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6974,
-      "citation": "教材·第16章·16.1.1、16.1.2、16.2.1、16.2.2、16.3.1、16.3.2、16.4.1（7 单元 / 13,691 汉字）",
+      "chars": 6990,
+      "citation": "教材·第16章——第16章（奇经八脉（奇经八脉总论·冲脉·带脉·阴阳跷维））。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "04-jingbie-jinjing",
       "textbookChapters": [
-        1,
         18
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7001,
-      "citation": "教材·第18章·18.1.1、18.1.2、18.2.1、18.3.1（4 单元 / 11,972 汉字）；经别、经筋、皮部的定义级原文复用第1章·1.1.2（该单元与第 1 章共用，本章只取其中三类结构的定义段，不涉及具体循行）",
+      "chars": 6961,
+      "citation": "教材·第18章——第18章（经络的纵横关系）。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
@@ -73,6 +73,14 @@
       "chapter": "05-biaoli-peishu",
       "textbookChapters": [
         1,
+        18
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 6954,
+      "citation": "教材·第1章、第18章——第1章（经络概述）；第18章（经络的纵横关系）。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
         4,
         5,
         6,
@@ -85,17 +93,19 @@
         13,
         14,
         15
-      ],
-      "outOfRange": [],
-      "noTextbookCounterpart": false,
-      "chars": 6964,
-      "citation": "教材·第1章·1.2.3、第4—15章·1.2（13 单元 / 20,718 汉字；1.2.3 记属络与表里配对，其余 12 单元各记一经的主治概要）",
-      "sourceType": "chapter-header",
-      "headerDrops": []
+      ]
     },
     {
       "chapter": "06-bingli-fanying",
       "textbookChapters": [
+        1
+      ],
+      "outOfRange": [],
+      "noTextbookCounterpart": false,
+      "chars": 7003,
+      "citation": "教材·第1章——第1章（经络概述）。",
+      "sourceType": "chapter-header",
+      "headerDrops": [
         4,
         5,
         6,
@@ -109,38 +119,35 @@
         14,
         15,
         19
-      ],
-      "outOfRange": [],
-      "noTextbookCounterpart": false,
-      "chars": 7023,
-      "citation": "教材·第 4 至 15 章各「主要病候」一节（12 节）＋第 19 章 19.1.1「经络现象与循经感传」，共 13 个小节 / 18,047 汉字",
-      "sourceType": "chapter-header",
-      "headerDrops": []
+      ]
     },
     {
       "chapter": "07-jingluo-kongjian",
       "textbookChapters": [
-        2
+        19
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7139,
-      "citation": "教材·第 2 章 2.1.1、2.1.2、2.3.1、2.3.2、2.3.3、2.3.4（6 个小节 / 7,150 汉字）",
+      "chars": 7165,
+      "citation": "教材·第19章——第19章（经络腧穴现代研究（经络实质研究·艾灸红外与灸法效应·数字化与AI应用））。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        2
+      ]
     },
     {
       "chapter": "08-liuzhu-shijian",
       "textbookChapters": [
-        1,
-        16
+        1
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7098,
-      "citation": "教材·第 1 章 1.2.2「走向交接与流注次序」、1.4.1「生理功能」、1.4.2「临床应用」，第 16 章 16.4.1「循行与作用」（4 个小节 / 5,340 汉字）",
+      "chars": 7075,
+      "citation": "教材·第1章——第1章（经络概述）。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        16
+      ]
     },
     {
       "chapter": "09-jiepou-zhengyi",
@@ -149,30 +156,38 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 7127,
-      "citation": "教材·第 19 章 19.1.2「经络实质假说」、19.2.1「腧穴特异性研究」、19.2.2「腧穴效应机制」、19.3.1「艾灸红外物理特性」（4 个小节 / 7,164 汉字）",
+      "chars": 7126,
+      "citation": "教材·第19章——第19章（经络腧穴现代研究（经络实质研究·艾灸红外与灸法效应·数字化与AI应用））。",
       "sourceType": "chapter-header",
       "headerDrops": []
     },
     {
       "chapter": "10-tupu-jianku",
       "textbookChapters": [
-        17,
         19,
         20
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
       "chars": 7060,
-      "citation": "教材·第 17 章 17.1.1、17.2.1「常用奇穴」，第 19 章 19.4.1「经络腧穴知识图谱与三维经络」、19.4.2「仿真针刺与 AI 取穴辅助」，第 20 章 20.1.1「常用歌赋选录」、20.2.1「帛书脉学文献」（6 个小节 / 16,788 汉字）",
+      "citation": "教材·第19章、第20章——第19章（经络腧穴现代研究（经络实质研究·艾灸红外与灸法效应·数字化与AI应用））；第20章（附篇·经络腧穴歌赋与古文献）。",
       "sourceType": "chapter-header",
-      "headerDrops": []
+      "headerDrops": [
+        17
+      ]
     }
   ],
   "coverage": {
     "coveredTextbookChapters": [
       1,
+      16,
+      18,
+      19,
+      20
+    ],
+    "uncoveredTextbookChapters": [
       2,
+      3,
       4,
       5,
       6,
@@ -185,17 +200,81 @@
       13,
       14,
       15,
-      16,
-      17,
-      18,
-      19,
-      20
-    ],
-    "uncoveredTextbookChapters": [
-      3
+      17
     ],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
-    "headerDrops": []
+    "headerDrops": [
+      {
+        "chapter": "02-shier-jingmai",
+        "missing": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "chapter": "05-biaoli-peishu",
+        "missing": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "chapter": "06-bingli-fanying",
+        "missing": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          19
+        ]
+      },
+      {
+        "chapter": "07-jingluo-kongjian",
+        "missing": [
+          2
+        ]
+      },
+      {
+        "chapter": "08-liuzhu-shijian",
+        "missing": [
+          16
+        ]
+      },
+      {
+        "chapter": "10-tupu-jianku",
+        "missing": [
+          17
+        ]
+      }
+    ]
   }
 }

@@ -5457,8 +5457,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 十二经的走向不是路线图，而是十二处交接点上的传递规则 · 提示词 | — | 943 | [`prompt-02-shier-jingmai.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/outputs/prompt-02-shier-jingmai.md) |
-| skill | 十二经的走向不是路线图，而是十二处交接点上的传递规则 | 十二经的走向不是路线图，而是十二处交接点上的传递规则——按「「从胸走手」说的是体表段 → 十二处交接，只有三种场合 → 流注是时间表，走向是方向 → 走向规律能推出的四件事」走一遍本章判据 | 840 | [`skill-02-shier-jingmai.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/outputs/skill-02-shier-jingmai.md) |
+| prompt | 十二经的走向不是路线图，而是十二处交接点上的传递规则 · 提示词 | — | 913 | [`prompt-02-shier-jingmai.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/outputs/prompt-02-shier-jingmai.md) |
+| skill | 十二经的走向不是路线图，而是十二处交接点上的传递规则 | 十二经的走向不是路线图，而是十二处交接点上的传递规则——按「「从胸走手」说的是体表段 → 十二处交接，只有三种场合 → 流注是时间表，走向是方向 → 走向规律能推出的四件事」走一遍本章判据 | 810 | [`skill-02-shier-jingmai.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/02-shier-jingmai/outputs/skill-02-shier-jingmai.md) |
 
 #### 第 3 章 · 奇经八脉不是十二经的备用线，而是气血的蓄水池
 
@@ -5475,8 +5475,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 经别经筋皮部只是配件，四街四海才是经气的纵横坐标 · 提示词 | — | 937 | [`prompt-04-jingbie-jinjing.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/04-jingbie-jinjing/outputs/prompt-04-jingbie-jinjing.md) |
-| skill | 经别经筋皮部只是配件，四街四海才是经气的纵横坐标 | 经别经筋皮部只是配件，四街四海才是经气的纵横坐标——按「三类「配件」在组成里的位置 → 根结：两极在四肢末端与头胸腹 → 标本与气街：一纵一横 → 四海：把经气的总量单列出来」走一遍本章判据 | 838 | [`skill-04-jingbie-jinjing.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/04-jingbie-jinjing/outputs/skill-04-jingbie-jinjing.md) |
+| prompt | 经别经筋皮部只是配件，四街四海才是经气的纵横坐标 · 提示词 | — | 935 | [`prompt-04-jingbie-jinjing.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/04-jingbie-jinjing/outputs/prompt-04-jingbie-jinjing.md) |
+| skill | 经别经筋皮部只是配件，四街四海才是经气的纵横坐标 | 经别经筋皮部只是配件，四街四海才是经气的纵横坐标——按「三类「配件」在组成里的位置 → 根结：两极在四肢末端与头胸腹 → 标本与气街：一纵一横 → 四海：把经气的总量单列出来」走一遍本章判据 | 836 | [`skill-04-jingbie-jinjing.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/04-jingbie-jinjing/outputs/skill-04-jingbie-jinjing.md) |
 
 #### 第 5 章 · 表里配属写在属络上，却只能从取穴路径上验出来
 
@@ -5484,8 +5484,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 表里配属写在属络上，却只能从取穴路径上验出来 · 提示词 | — | 847 | [`prompt-05-biaoli-peishu.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/05-biaoli-peishu/outputs/prompt-05-biaoli-peishu.md) |
-| skill | 表里配属写在属络上，却只能从取穴路径上验出来 | 表里配属写在属络上，却只能从取穴路径上验出来——按「属络是镜像，12 条句子只有两种形状 → 主治清单不是镜像，而且差得很不对称 → 表里在治疗上的四个接口 → 三条可核的验证路径」走一遍本章判据 | 748 | [`skill-05-biaoli-peishu.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/05-biaoli-peishu/outputs/skill-05-biaoli-peishu.md) |
+| prompt | 表里配属写在属络上，却只能从取穴路径上验出来 · 提示词 | — | 820 | [`prompt-05-biaoli-peishu.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/05-biaoli-peishu/outputs/prompt-05-biaoli-peishu.md) |
+| skill | 表里配属写在属络上，却只能从取穴路径上验出来 | 表里配属写在属络上，却只能从取穴路径上验出来——按「属络是镜像，12 条句子只有两种形状 → 主治清单不是镜像，而且差得很不对称 → 表里在治疗上的四个接口 → 三条可核的验证路径」走一遍本章判据 | 721 | [`skill-05-biaoli-peishu.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/05-biaoli-peishu/outputs/skill-05-biaoli-peishu.md) |
 
 #### 第 6 章 · 病候是一张定位表，不是一份症状清单
 
@@ -5493,8 +5493,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 病候是一张定位表，不是一份症状清单 · 提示词 | — | 942 | [`prompt-06-bingli-fanying.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/outputs/prompt-06-bingli-fanying.md) |
-| skill | 病候是一张定位表，不是一份症状清单 | 病候是一张定位表，不是一份症状清单——按「病候被切成两半：脏腑那一半，经脉那一半 → 「经脉所过，病候所及」是定位规则，不是套话 → 同症异经：三个必须分开的例子 → 循经感传：一条证据，和它的成色」走一遍本章判据 | 849 | [`skill-06-bingli-fanying.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/outputs/skill-06-bingli-fanying.md) |
+| prompt | 病候是一张定位表，不是一份症状清单 · 提示词 | — | 911 | [`prompt-06-bingli-fanying.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/outputs/prompt-06-bingli-fanying.md) |
+| skill | 病候是一张定位表，不是一份症状清单 | 病候是一张定位表，不是一份症状清单——按「病候被切成两半：脏腑那一半，经脉那一半 → 「经脉所过，病候所及」是定位规则，不是套话 → 同症异经：三个必须分开的例子 → 循经感传：一条证据，和它的成色」走一遍本章判据 | 818 | [`skill-06-bingli-fanying.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/06-bingli-fanying/outputs/skill-06-bingli-fanying.md) |
 
 #### 第 7 章 · 经络图不是一张画，而是一套可折量的坐标系
 
@@ -5502,8 +5502,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 经络图不是一张画，而是一套可折量的坐标系 · 提示词 | — | 782 | [`prompt-07-jingluo-kongjian.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/07-jingluo-kongjian/outputs/prompt-07-jingluo-kongjian.md) |
-| skill | 经络图不是一张画，而是一套可折量的坐标系 | 经络图不是一张画，而是一套可折量的坐标系——按「四套方法不是四个选项，是一条流水线 → 骨度分寸：被折量的是比例，不是长度 → 体表标志：固定与活动，两种可触性 → 同身寸与简便法：短距离的补丁，以及它们的越界」走一遍本章判据 | 688 | [`skill-07-jingluo-kongjian.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/07-jingluo-kongjian/outputs/skill-07-jingluo-kongjian.md) |
+| prompt | 经络图不是一张画，而是一套可折量的坐标系 · 提示词 | — | 783 | [`prompt-07-jingluo-kongjian.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/07-jingluo-kongjian/outputs/prompt-07-jingluo-kongjian.md) |
+| skill | 经络图不是一张画，而是一套可折量的坐标系 | 经络图不是一张画，而是一套可折量的坐标系——按「四套方法不是四个选项，是一条流水线 → 骨度分寸：被折量的是比例，不是长度 → 体表标志：固定与活动，两种可触性 → 同身寸与简便法：短距离的补丁，以及它们的越界」走一遍本章判据 | 689 | [`skill-07-jingluo-kongjian.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/07-jingluo-kongjian/outputs/skill-07-jingluo-kongjian.md) |
 
 #### 第 8 章 · 流注是一个闭环，时辰表是后人往环上刻的刻度
 
@@ -5511,8 +5511,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 流注是一个闭环，时辰表是后人往环上刻的刻度 · 提示词 | — | 798 | [`prompt-08-liuzhu-shijian.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/08-liuzhu-shijian/outputs/prompt-08-liuzhu-shijian.md) |
-| skill | 流注是一个闭环，时辰表是后人往环上刻的刻度 | 流注是一个闭环，时辰表是后人往环上刻的刻度——按「走向四句：方向是一次性给定的 → 三处交接：十二条线扣成一个环 → 流注次序：为什么始于肺、终于肝 → 时辰：教材给到哪一步，剩下的本课不给」走一遍本章判据 | 701 | [`skill-08-liuzhu-shijian.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/08-liuzhu-shijian/outputs/skill-08-liuzhu-shijian.md) |
+| prompt | 流注是一个闭环，时辰表是后人往环上刻的刻度 · 提示词 | — | 795 | [`prompt-08-liuzhu-shijian.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/08-liuzhu-shijian/outputs/prompt-08-liuzhu-shijian.md) |
+| skill | 流注是一个闭环，时辰表是后人往环上刻的刻度 | 流注是一个闭环，时辰表是后人往环上刻的刻度——按「走向四句：方向是一次性给定的 → 三处交接：十二条线扣成一个环 → 流注次序：为什么始于肺、终于肝 → 时辰：教材给到哪一步，剩下的本课不给」走一遍本章判据 | 698 | [`skill-08-liuzhu-shijian.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/08-liuzhu-shijian/outputs/skill-08-liuzhu-shijian.md) |
 
 #### 第 9 章 · 「找不到对应结构」是一个研究状态，不是一句结论
 
@@ -5529,8 +5529,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 建库的最小单元不是一条经脉，而是一个三元组 · 提示词 | — | 722 | [`prompt-10-tupu-jianku.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/10-tupu-jianku/outputs/prompt-10-tupu-jianku.md) |
-| skill | 建库的最小单元不是一条经脉，而是一个三元组 | 建库的最小单元不是一条经脉，而是一个三元组——按「教材里已经存着三种数据形态 → 从歌赋到三元组：实体、关系、属性 → 建库五步，以及每一步会在哪里出错 → 三维与 AI 的定位：辅助不决策」走一遍本章判据 | 621 | [`skill-10-tupu-jianku.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/10-tupu-jianku/outputs/skill-10-tupu-jianku.md) |
+| prompt | 建库的最小单元不是一条经脉，而是一个三元组 · 提示词 | — | 719 | [`prompt-10-tupu-jianku.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/10-tupu-jianku/outputs/prompt-10-tupu-jianku.md) |
+| skill | 建库的最小单元不是一条经脉，而是一个三元组 | 建库的最小单元不是一条经脉，而是一个三元组——按「教材里已经存着三种数据形态 → 从歌赋到三元组：实体、关系、属性 → 建库五步，以及每一步会在哪里出错 → 三维与 AI 的定位：辅助不决策」走一遍本章判据 | 618 | [`skill-10-tupu-jianku.md`](../departments/03-zhenjiu/01-jingluo-xue/chapters/10-tupu-jianku/outputs/skill-10-tupu-jianku.md) |
 
 ### 腧穴学
 
@@ -5578,8 +5578,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 足三阳九十一穴的深度按脊柱节段分档，不按肌肉厚薄 · 提示词 | — | 1145 | [`prompt-05-zu-san-yang.md`](../departments/03-zhenjiu/02-shuxue-xue/chapters/05-zu-san-yang/outputs/prompt-05-zu-san-yang.md) |
-| skill | 足三阳九十一穴的深度按脊柱节段分档，不按肌肉厚薄 | 足三阳九十一穴的深度按脊柱节段分档，不按肌肉厚薄——按「九十一与一百五十六：底本收的是常用穴 → 两条侧线：旁开 1.5 寸与 3 寸 → 深度按节段分五档 → 胃经与胆经：同一条经，头面浅、下肢深」走一遍本章判据 | 1033 | [`skill-05-zu-san-yang.md`](../departments/03-zhenjiu/02-shuxue-xue/chapters/05-zu-san-yang/outputs/skill-05-zu-san-yang.md) |
+| prompt | 足三阳九十一穴的深度按脊柱节段分档，不按肌肉厚薄 · 提示词 | — | 1124 | [`prompt-05-zu-san-yang.md`](../departments/03-zhenjiu/02-shuxue-xue/chapters/05-zu-san-yang/outputs/prompt-05-zu-san-yang.md) |
+| skill | 足三阳九十一穴的深度按脊柱节段分档，不按肌肉厚薄 | 足三阳九十一穴的深度按脊柱节段分档，不按肌肉厚薄——按「九十一与一百五十六：底本收的是常用穴 → 两条侧线：旁开 1.5 寸与 3 寸 → 深度按节段分五档 → 胃经与胆经：同一条经，头面浅、下肢深」走一遍本章判据 | 1012 | [`skill-05-zu-san-yang.md`](../departments/03-zhenjiu/02-shuxue-xue/chapters/05-zu-san-yang/outputs/skill-05-zu-san-yang.md) |
 
 #### 第 6 章 · 足三阴四十五穴的最深处在小腿，越朝躯干反而越浅
 
@@ -5587,8 +5587,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 足三阴四十五穴的最深处在小腿，越朝躯干反而越浅 · 提示词 | — | 1016 | [`prompt-06-zu-san-yin.md`](../departments/03-zhenjiu/02-shuxue-xue/chapters/06-zu-san-yin/outputs/prompt-06-zu-san-yin.md) |
-| skill | 足三阴四十五穴的最深处在小腿，越朝躯干反而越浅 | 足三阴四十五穴的最深处在小腿，越朝躯干反而越浅——按「四十五与六十二：三种收缴方式 → 脾经六穴：一条经的骨架 → 全组最深处在小腿 → 躯干段一律变浅」走一遍本章判据 | 904 | [`skill-06-zu-san-yin.md`](../departments/03-zhenjiu/02-shuxue-xue/chapters/06-zu-san-yin/outputs/skill-06-zu-san-yin.md) |
+| prompt | 足三阴四十五穴的最深处在小腿，越朝躯干反而越浅 · 提示词 | — | 1001 | [`prompt-06-zu-san-yin.md`](../departments/03-zhenjiu/02-shuxue-xue/chapters/06-zu-san-yin/outputs/prompt-06-zu-san-yin.md) |
+| skill | 足三阴四十五穴的最深处在小腿，越朝躯干反而越浅 | 足三阴四十五穴的最深处在小腿，越朝躯干反而越浅——按「四十五与六十二：三种收缴方式 → 脾经六穴：一条经的骨架 → 全组最深处在小腿 → 躯干段一律变浅」走一遍本章判据 | 889 | [`skill-06-zu-san-yin.md`](../departments/03-zhenjiu/02-shuxue-xue/chapters/06-zu-san-yin/outputs/skill-06-zu-san-yin.md) |
 
 #### 第 7 章 · 任督二十五穴共用一条正中线，深度让位给针尖的朝向
 
