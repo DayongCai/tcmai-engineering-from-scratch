@@ -569,113 +569,113 @@
 
 > Core · 第 3 学期 · 已产出 12 章
 
-#### 第 1 章 · 四诊总论：教材把「闻」写成最薄的一诊
+#### 第 1 章 · 四诊合参是一条原则，落到诊室才变成一张采集单
 
 `05-zhongyi-zhen-duan-xue/chapters/01-sizhen-zonglun/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 四诊总论：教材把「闻」写成最薄的一诊 · 提示词 | — | 1030 | [`prompt-sizhen-zonglun.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/01-sizhen-zonglun/outputs/prompt-sizhen-zonglun.md) |
-| skill | 四诊总论：教材把「闻」写成最薄的一诊 | 四诊总论：教材把「闻」写成最薄的一诊——按「采集：四诊是一条流水线，不是四件并列的事 → 成组判据：一条征象不算证据 → 记录字段：四诊记录写哪几列 → 动作与边界：什么时候必须转、必须复诊」走一遍本章判据 | 923 | [`skill-sizhen-zonglun.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/01-sizhen-zonglun/outputs/skill-sizhen-zonglun.md) |
+| prompt | 四诊合参是一条原则，落到诊室才变成一张采集单 · 提示词 | — | 1157 | [`prompt-sizhen-zonglun.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/01-sizhen-zonglun/outputs/prompt-sizhen-zonglun.md) |
+| skill | 四诊合参是一条原则，落到诊室才变成一张采集单 | 四诊合参是一条原则，落到诊室才变成一张采集单——按「范围：这门课研究「怎么察、怎么辨」，不研究「开什么方」 → 审察内外：局部是入口，整体才是对象 → 辨证求因：「因」比六淫七情宽 → 四诊合参：不是四诊都做，是四诊互证」走一遍本章判据 | 1046 | [`skill-sizhen-zonglun.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/01-sizhen-zonglun/outputs/skill-sizhen-zonglun.md) |
 
-#### 第 2 章 · 望诊：2,812 字里 1,249 字在舌上
+#### 第 2 章 · 望诊的七个小节不是七个清单，是一条由整体到局部的读法
 
 `05-zhongyi-zhen-duan-xue/chapters/02-wangzhen-shense/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 望诊：2,812 字里 1,249 字在舌上 · 提示词 | — | 1051 | [`prompt-wangzhen-shense.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/02-wangzhen-shense/outputs/prompt-wangzhen-shense.md) |
-| skill | 望诊：2,812 字里 1,249 字在舌上 | 望诊：2,812 字里 1,249 字在舌上——按「采集：一条固定路线，五段二十余处 → 成组判据：每一类要凑齐几项才算数 → 记录字段：望诊记录写哪几列 → 动作与边界：什么时候必须转」走一遍本章判据 | 944 | [`skill-wangzhen-shense.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/02-wangzhen-shense/outputs/skill-wangzhen-shense.md) |
+| prompt | 望诊的七个小节不是七个清单，是一条由整体到局部的读法 · 提示词 | — | 1110 | [`prompt-wangzhen-shense.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/02-wangzhen-shense/outputs/prompt-wangzhen-shense.md) |
+| skill | 望诊的七个小节不是七个清单，是一条由整体到局部的读法 | 望诊的七个小节不是七个清单，是一条由整体到局部的读法——按「位置：望诊是四诊里唯一「先看整体、再看局部」的一诊 → 望神：得神、失神、假神是一条时间轴上的三个点 → 望色：常色与病色之间隔着「气」与「胃气」 → 望形、望皮肤、望络脉、望排泄物：四个「局部即整体」的样本」走一遍本章判据 | 996 | [`skill-wangzhen-shense.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/02-wangzhen-shense/outputs/skill-wangzhen-shense.md) |
 
-#### 第 3 章 · 舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分
+#### 第 3 章 · 舌诊的全部判据都架在「怎么望」之上，方法错了后面全错
 
 `05-zhongyi-zhen-duan-xue/chapters/03-shezhen-tese/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分 · 提示词 | — | 1049 | [`prompt-shezhen-tese.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/03-shezhen-tese/outputs/prompt-shezhen-tese.md) |
-| skill | 舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分 | 舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分——按「采集：五步，每步一个可失效的动作 → 离散取值：五组 27 词，两组单选三组多选 → 成组判据：舌质答一问，舌苔答一问 → 记录字段与边界：十一列，两栏不能合」走一遍本章判据 | 930 | [`skill-shezhen-tese.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/03-shezhen-tese/outputs/skill-shezhen-tese.md) |
+| prompt | 舌诊的全部判据都架在「怎么望」之上，方法错了后面全错 · 提示词 | — | 1006 | [`prompt-shezhen-tese.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/03-shezhen-tese/outputs/prompt-shezhen-tese.md) |
+| skill | 舌诊的全部判据都架在「怎么望」之上，方法错了后面全错 | 舌诊的全部判据都架在「怎么望」之上，方法错了后面全错——按「凭据：舌是脏腑在体表的一个固定窗口 → 方法先于内容：七条注意事项就是七道校验 → 舌质：神、色、形、态四组 → 舌苔：苔色五味，苔质七项，再加一个真假」走一遍本章判据 | 889 | [`skill-shezhen-tese.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/03-shezhen-tese/outputs/skill-shezhen-tese.md) |
 
-#### 第 4 章 · 闻诊：一半内容（嗅）没有量表，所以它只有 855 字
+#### 第 4 章 · 闻诊：声音能落到虚实，气味只落到性质
 
 `05-zhongyi-zhen-duan-xue/chapters/04-wenzhen-shengyin/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 闻诊：一半内容（嗅）没有量表，所以它只有 855 字 · 提示词 | — | 1067 | [`prompt-wenzhen-shengyin.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/04-wenzhen-shengyin/outputs/prompt-wenzhen-shengyin.md) |
-| skill | 闻诊：一半内容（嗅）没有量表，所以它只有 855 字 | 闻诊：一半内容（嗅）没有量表，所以它只有 855 字——按「采集：八项，声先气后 → 成组判据：成对的才判，单个的只记 → 记录字段：一栏专记「未采」 → 动作与边界：三条硬线」走一遍本章判据 | 956 | [`skill-wenzhen-shengyin.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/04-wenzhen-shengyin/outputs/skill-wenzhen-shengyin.md) |
+| prompt | 闻诊：声音能落到虚实，气味只落到性质 · 提示词 | — | 1047 | [`prompt-wenzhen-shengyin.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/04-wenzhen-shengyin/outputs/prompt-wenzhen-shengyin.md) |
+| skill | 闻诊：声音能落到虚实，气味只落到性质 | 闻诊：声音能落到虚实，气味只落到性质——按「采集：先听十类，再嗅两处 → 成组判据：三对反向，一条总纲 → 记录字段：一栏专记「未采」 → 动作与边界」走一遍本章判据 | 942 | [`skill-wenzhen-shengyin.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/04-wenzhen-shengyin/outputs/skill-wenzhen-shengyin.md) |
 
-#### 第 5 章 · 问诊：标题写「十问歌」，实际只列了八节
+#### 第 5 章 · 问诊：十问歌是十问，现在症状一节按九组排完
 
 `05-zhongyi-zhen-duan-xue/chapters/05-wenzhen-wenjuan/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 问诊：标题写「十问歌」，实际只列了八节 · 提示词 | — | 1053 | [`prompt-wenzhen-wenjuan.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/05-wenzhen-wenjuan/outputs/prompt-wenzhen-wenjuan.md) |
-| skill | 问诊：标题写「十问歌」，实际只列了八节 | 问诊：标题写「十问歌」，实际只列了八节——按「采集：三段式加八节，歌诀与节次并表 → 成组判据：每一问都要问成一组 → 记录字段：时间轴与「未问」都要有位置 → 动作与边界：问出来的危险信号」走一遍本章判据 | 946 | [`skill-wenzhen-wenjuan.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/05-wenzhen-wenjuan/outputs/skill-wenzhen-wenjuan.md) |
+| prompt | 问诊：十问歌是十问，现在症状一节按九组排完 · 提示词 | — | 1069 | [`prompt-wenzhen-wenjuan.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/05-wenzhen-wenjuan/outputs/prompt-wenzhen-wenjuan.md) |
+| skill | 问诊：十问歌是十问，现在症状一节按九组排完 | 问诊：十问歌是十问，现在症状一节按九组排完——按「采集：五问成一张单 → 寒热与汗：先问组合，再问时点 → 头身、胸腹、耳目：按部位问，按经络落 → 饮食、睡眠、二便、妇女与小儿：日常功能与两组专问」走一遍本章判据 | 960 | [`skill-wenzhen-wenjuan.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/05-wenzhen-wenjuan/outputs/skill-wenzhen-wenjuan.md) |
 
-#### 第 6 章 · 切诊：给了「28 脉」的名号，标题只拼得出 27 个脉名
+#### 第 6 章 · 切诊：二十八脉是名号，指下要回答的是位、数、形、势与节律
 
 `05-zhongyi-zhen-duan-xue/chapters/06-qiezhen-maixiang/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 切诊：给了「28 脉」的名号，标题只拼得出 27 个脉名 · 提示词 | — | 1154 | [`prompt-qiezhen-maixiang.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/06-qiezhen-maixiang/outputs/prompt-qiezhen-maixiang.md) |
-| skill | 切诊：给了「28 脉」的名号，标题只拼得出 27 个脉名 | 切诊：给了「28 脉」的名号，标题只拼得出 27 个脉名——按「采集：脉六步，按四步 → 成组判据：四维同取，相兼并记 → 记录字段：脉记十列，按诊六列 → 动作与边界：脉是最容易被单独当结论的一诊」走一遍本章判据 | 1042 | [`skill-qiezhen-maixiang.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/06-qiezhen-maixiang/outputs/skill-qiezhen-maixiang.md) |
+| prompt | 切诊：二十八脉是名号，指下要回答的是位、数、形、势与节律 · 提示词 | — | 1100 | [`prompt-qiezhen-maixiang.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/06-qiezhen-maixiang/outputs/prompt-qiezhen-maixiang.md) |
+| skill | 切诊：二十八脉是名号，指下要回答的是位、数、形、势与节律 | 切诊：二十八脉是名号，指下要回答的是位、数、形、势与节律——按「原理与部位：寸口为什么能候全身 → 诊法六步与平脉：从时间到五十动 → 病脉：位、数、形、势四方面 → 按诊：触、摸、按与胸腹」走一遍本章判据 | 985 | [`skill-qiezhen-maixiang.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/06-qiezhen-maixiang/outputs/skill-qiezhen-maixiang.md) |
 
-#### 第 7 章 · 八纲辨证：四对轴 8 纲，16 格组合只点名 2 格
+#### 第 7 章 · 八纲辨证：四对轴定的是位置，真假与主次才是门槛
 
 `05-zhongyi-zhen-duan-xue/chapters/07-bagang-bianzheng/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 八纲辨证：四对轴 8 纲，16 格组合只点名 2 格 · 提示词 | — | 1062 | [`prompt-bagang-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/07-bagang-bianzheng/outputs/prompt-bagang-bianzheng.md) |
-| skill | 八纲辨证：四对轴 8 纲，16 格组合只点名 2 格 | 八纲辨证：四对轴 8 纲，16 格组合只点名 2 格——按「采集：四轴逐轴判，每轴给支持项与反证项 → 成组判据：每轴两条独立证据，8 格自己填 → 记录字段：四轴四行，另加依据与未定原因 → 动作与边界：两条即刻、三条失效」走一遍本章判据 | 954 | [`skill-bagang-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/07-bagang-bianzheng/outputs/skill-bagang-bianzheng.md) |
+| prompt | 八纲辨证：四对轴定的是位置，真假与主次才是门槛 · 提示词 | — | 1042 | [`prompt-bagang-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/07-bagang-bianzheng/outputs/prompt-bagang-bianzheng.md) |
+| skill | 八纲辨证：四对轴定的是位置，真假与主次才是门槛 | 八纲辨证：四对轴定的是位置，真假与主次才是门槛——按「四对轴：每一条判据都落在底本的一句上 → 三处鉴别：底本给的是可背的对照，不是一串症状 → 错杂、转化与真假：底本写到哪里，哪里就断了 → 十七个小节逐条落位」走一遍本章判据 | 933 | [`skill-bagang-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/07-bagang-bianzheng/outputs/skill-bagang-bianzheng.md) |
 
-#### 第 8 章 · 脏腑辨证 → 规则表与权重：把「肝气郁结」写成可复核的打分
+#### 第 8 章 · 脏腑辨证：病位靠主症锁，虚实靠兼症与舌脉补
 
 `05-zhongyi-zhen-duan-xue/chapters/08-zangfu-bianzheng/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 脏腑辨证 → 规则表与权重：把「肝气郁结」写成可复核的打分 · 提示词 | — | 1033 | [`prompt-zangfu-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/08-zangfu-bianzheng/outputs/prompt-zangfu-bianzheng.md) |
-| skill | 脏腑辨证 → 规则表与权重：把「肝气郁结」写成可复核的打分 | 脏腑辨证 → 规则表与权重：把「肝气郁结」写成可复核的打分——按「采集：定位五步，先定脏后定证 → 成组判据：定位项必具，定性项计分 → 记录字段：九个栏位，两个必填反证 → 动作与边界：脏腑辨证也有一条即刻线」走一遍本章判据 | 919 | [`skill-zangfu-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/08-zangfu-bianzheng/outputs/skill-zangfu-bianzheng.md) |
+| prompt | 脏腑辨证：病位靠主症锁，虚实靠兼症与舌脉补 · 提示词 | — | 1030 | [`prompt-zangfu-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/08-zangfu-bianzheng/outputs/prompt-zangfu-bianzheng.md) |
+| skill | 脏腑辨证：病位靠主症锁，虚实靠兼症与舌脉补 | 脏腑辨证：病位靠主症锁，虚实靠兼症与舌脉补——按「定位：主症锁脏，兼症与舌脉定性 → 成对：一脏之内，虚证按「有无热象」排开 → 分型与兼证：一证之内可分型，两脏之间要排主从 → 六个小节逐条落位」走一遍本章判据 | 924 | [`skill-zangfu-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/08-zangfu-bianzheng/outputs/skill-zangfu-bianzheng.md) |
 
-#### 第 9 章 · 气血津液辨证：770 字的气血，和只有 175 字的七情
+#### 第 9 章 · 气血津液与病因辨证：先分来路，再认载体
 
 `05-zhongyi-zhen-duan-xue/chapters/09-qixue-bianzheng/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 气血津液辨证：770 字的气血，和只有 175 字的七情 · 提示词 | — | 1089 | [`prompt-qixue-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/09-qixue-bianzheng/outputs/prompt-qixue-bianzheng.md) |
-| skill | 气血津液辨证：770 字的气血，和只有 175 字的七情 | 气血津液辨证：770 字的气血，和只有 175 字的七情——按「采集：三列四行，先把病因问在前面 → 成组判据：三列各有必具项，气血同病单列 → 记录字段：病因行与本体列都要有位置 → 动作与边界：气随血脱是即刻线」走一遍本章判据 | 976 | [`skill-qixue-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/09-qixue-bianzheng/outputs/skill-qixue-bianzheng.md) |
+| prompt | 气血津液与病因辨证：先分来路，再认载体 · 提示词 | — | 1095 | [`prompt-qixue-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/09-qixue-bianzheng/outputs/prompt-qixue-bianzheng.md) |
+| skill | 气血津液与病因辨证：先分来路，再认载体 | 气血津液与病因辨证：先分来路，再认载体——按「两层：病因层问「从哪来」，载体层问「停在哪」 → 外因层：六淫每一证都以一组可观察表现收口 → 载体层：气、血、津液的虚与滞各有判据 → 八个小节逐条落位」走一遍本章判据 | 990 | [`skill-qixue-bianzheng.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/09-qixue-bianzheng/outputs/skill-qixue-bianzheng.md) |
 
-#### 第 10 章 · 六经与卫气营血：三套坐标，13 个节点，1,767 字
+#### 第 10 章 · 经络定病位、三套坐标定层次：二十条经脉与十三个节点压不进一个证名
 
 `05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 六经与卫气营血：三套坐标，13 个节点，1,767 字 · 提示词 | — | 993 | [`prompt-liujing-weifen.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/outputs/prompt-liujing-weifen.md) |
-| skill | 六经与卫气营血：三套坐标，13 个节点，1,767 字 | 六经与卫气营血：三套坐标，13 个节点，1,767 字——按「采集：先落主坐标，再补副坐标 → 成组判据：提纲项必具，传变方向可判 → 记录字段：三栏坐标，一栏方向 → 动作与边界：逆传与危候」走一遍本章判据 | 878 | [`skill-liujing-weifen.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/outputs/skill-liujing-weifen.md) |
+| prompt | 经络定病位、三套坐标定层次：二十条经脉与十三个节点压不进一个证名 · 提示词 | — | 1161 | [`prompt-liujing-weifen.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/outputs/prompt-liujing-weifen.md) |
+| skill | 经络定病位、三套坐标定层次：二十条经脉与十三个节点压不进一个证名 | 经络定病位、三套坐标定层次：二十条经脉与十三个节点压不进一个证名——按「底座：底本先给病位，后给层次 → 经络线：循行部位是判据，不是注解 → 六经线：六句提纲，五种传变 → 卫气营血线：四层，四项硬指标」走一遍本章判据 | 1039 | [`skill-liujing-weifen.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/outputs/skill-liujing-weifen.md) |
 
-#### 第 11 章 · 证候规范化：38 条命名里，只有 18 条真挂上了 ICD-11
+#### 第 11 章 · 证候规范化分两层：底本讲「怎么辨证」，命名与编码得另立一层
 
 `05-zhongyi-zhen-duan-xue/chapters/11-zhenghou-guifan/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 证候规范化：38 条命名里，只有 18 条真挂上了 ICD-11 · 提示词 | — | 1159 | [`prompt-zhenghou-guifan.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/11-zhenghou-guifan/outputs/prompt-zhenghou-guifan.md) |
-| skill | 证候规范化：38 条命名里，只有 18 条真挂上了 ICD-11 | 证候规范化：38 条命名里，只有 18 条真挂上了 ICD-11——按「采集：病案要写全的十二项 → 成组判据：一个名字要成立，得同时满足三条 → 记录字段：三列命名，另加两列校验 → 动作与边界：命名错在哪一步就停在哪一步」走一遍本章判据 | 1042 | [`skill-zhenghou-guifan.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/11-zhenghou-guifan/outputs/skill-zhenghou-guifan.md) |
+| prompt | 证候规范化分两层：底本讲「怎么辨证」，命名与编码得另立一层 · 提示词 | — | 1330 | [`prompt-zhenghou-guifan.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/11-zhenghou-guifan/outputs/prompt-zhenghou-guifan.md) |
+| skill | 证候规范化分两层：底本讲「怎么辨证」，命名与编码得另立一层 | 证候规范化分两层：底本讲「怎么辨证」，命名与编码得另立一层——按「先把话说死：底本没有这一章 → 底本层：五条辨证要点，条条是「可被复核」的要求 → 底本层：八纲是总纲，外感杂病两分 → 项目层：38 行命名、26 条单元、14 条对账」走一遍本章判据 | 1212 | [`skill-zhenghou-guifan.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/11-zhenghou-guifan/outputs/skill-zhenghou-guifan.md) |
 
-#### 第 12 章 · 诊断推理的误差来源：教材给了四条来源，没给一个百分比
+#### 第 12 章 · 诊断误差不生于判断力，生于病案里少写的那一栏
 
 `05-zhongyi-zhen-duan-xue/chapters/12-zhenduan-wucha/`
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 诊断推理的误差来源：教材给了四条来源，没给一个百分比 · 提示词 | — | 1073 | [`prompt-zhenduan-wucha.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/12-zhenduan-wucha/outputs/prompt-zhenduan-wucha.md) |
-| skill | 诊断推理的误差来源：教材给了四条来源，没给一个百分比 | 诊断推理的误差来源：教材给了四条来源，没给一个百分比——按「四条来源：每条都在讲别的事 → 成组判据：误差可指认的三条 → 记录字段：一张八项检查表 → 动作与边界：三条硬线，三条失效」走一遍本章判据 | 957 | [`skill-zhenduan-wucha.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/12-zhenduan-wucha/outputs/skill-zhenduan-wucha.md) |
+| prompt | 诊断误差不生于判断力，生于病案里少写的那一栏 · 提示词 | — | 1233 | [`prompt-zhenduan-wucha.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/12-zhenduan-wucha/outputs/prompt-zhenduan-wucha.md) |
+| skill | 诊断误差不生于判断力，生于病案里少写的那一栏 | 诊断误差不生于判断力，生于病案里少写的那一栏——按「误差发生在两个词之间：症状与证候 → 病案要求里的八条，有四条直接决定误差 → 症状鉴别：一个症状十几个病因，靠兼症分开 → 四条来源，逐条挂到栏位上」走一遍本章判据 | 1121 | [`skill-zhenduan-wucha.md`](../departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/12-zhenduan-wucha/outputs/skill-zhenduan-wucha.md) |
 
 ### 内经选读
 

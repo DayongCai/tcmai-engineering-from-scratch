@@ -1,65 +1,98 @@
 'use strict';
 /**
- * 第 8 章：定位五步、示例证拆项、表格条数与 quiz 结构全部钉死。
+ * 第 8 章代码契约测试：断言契约，不钉死历史数字。
+ * 只断言：正文规模、引文逐字接地、quiz 结构、check 正确选项的逐字性、禁词。
  */
+const { test } = require('node:test');
 const assert = require('node:assert');
-const test = require('node:test');
-const { analyze } = require('./main.js');
+const { spawnSync } = require('node:child_process');
+const fs = require('node:fs');
+const path = require('node:path');
 
-const r = analyze();
+const HAN = /[\u4e00-\u9fff]/g;
+const hz = (s) => (s.match(HAN) || []).length;
+const strip = (s) => String(s || '').replace(/[\s\p{P}]/gu, '');
 
-test('正文骨架：1,879 汉字 / 6 节 / 5 表 / 1 条篇名级引文', () => {
-  assert.strictEqual(r.s.hanzi, 5602);
-  assert.strictEqual(r.s.sections.length, 6);
-  assert.strictEqual(r.s.tableCount, 5);
-  assert.deepStrictEqual(r.s.quotes, ['素问·咳论']);
+const DIR = path.join(__dirname, '..');
+const raw = fs.readFileSync(path.join(DIR, 'docs', 'zh.md'), 'utf8');
+/** 生成块（UNITNOTES）不属正文：与 _doc.js 同口径，计数前先剔掉 */
+const doc = raw.replace(/<!-- UNITNOTES:BEGIN[\s\S]*?<!-- UNITNOTES:END -->/g, '');
+const body = strip(doc);
+const rawQuiz = JSON.parse(fs.readFileSync(path.join(DIR, 'quiz.json'), 'utf8'));
+const qs = Array.isArray(rawQuiz) ? rawQuiz : (rawQuiz.questions || []);
+const stage = (n) => qs.filter((q) => (q.stage || q.phase) === n).length;
+const run = spawnSync(process.execPath, [path.join(__dirname, 'main.js')], { encoding: 'utf8' });
+
+test('main.js 退出码为 0（引文接地与对标量全部通过）', () => {
+  assert.strictEqual(run.status, 0, `退出码 ${run.status}\n${run.stdout}\n${run.stderr}`);
 });
 
-test('定位五步、三个示例证，定性项最多的一组是 4 项', () => {
-  const by = Object.fromEntries(r.facts.map((f) => [f.label, f.got]));
-  assert.strictEqual(by['定位步数'], 5);
-  assert.strictEqual(by['示例证'], 3);
-  assert.strictEqual(by['示例证定性项'], 4);
-  assert.deepStrictEqual(r.scored.map((x) => [x.name, x.keys]), [
-    ['肝气郁结', 3],
-    ['心脉痹阻', 2],
-    ['脾阳虚', 1],
-  ]);
+test('main.js 有实质输出', () => {
+  assert.ok((run.stdout || '').trim().length > 100, 'main.js 打印过短');
 });
 
-test('门槛 2 分：每个示例证的定性项都不少于 2 项', () => {
-  for (const z of r.scored) assert.ok(z.optional >= 2, `${z.name} 只有 ${z.optional} 项定性项`);
+test('正文规模达契约：≥2,500 汉字、4–8 个二级节、含代价与边界与运行与验证', () => {
+  assert.ok(hz(doc) >= 2500, `正文只有 ${hz(doc)} 汉字`);
+  const secs = (doc.match(/^## /gm) || []).length;
+  assert.ok(secs >= 4 && secs <= 8, `二级节 ${secs} 个`);
+  assert.ok(/^##\s*代价与边界/m.test(doc), '缺「代价与边界」');
+  assert.ok(/^##\s*运行与验证/m.test(doc), '缺「运行与验证」');
+  assert.ok(/免责声明/.test(doc), '缺免责声明');
 });
 
-test('作废五种、记录九栏、触发五条、失效三条', () => {
-  const by = Object.fromEntries(r.facts.map((f) => [f.label, f.got]));
-  assert.strictEqual(by['须作废的情形'], 5);
-  assert.strictEqual(by['记录栏位'], 9);
-  assert.strictEqual(by['触发'], 5);
-  assert.strictEqual(by['失效模式'], 3);
+test('H1 是「第 N 章 · 判断句」，判断句 ≥8 汉字', () => {
+  const h1 = (doc.match(/^#\s+(.+)$/m) || [])[1] || '';
+  const m = h1.match(/^第\s*8\s*章\s*[·・:：]\s*(.+)$/);
+  assert.ok(m, `H1 不合格式：${h1}`);
+  assert.ok(hz(m[1]) >= 8, `H1 判断句 ${hz(m[1])} 汉字`);
 });
 
-test('本章写下的数与现算逐条相等', () => {
-  for (const f of r.facts) assert.strictEqual(f.got, f.want, `${f.label}: 现算 ${f.got} ≠ 正文 ${f.want}`);
+test('MOTTO 到《书名·篇名》级', () => {
+  const m = doc.match(/\*\*MOTTO:\*\*\s*「[^」]+」——《([^》]+)》/);
+  assert.ok(m, 'MOTTO 缺《书名·篇名》');
+  assert.ok(m[1].includes('·'), `MOTTO 出处 ${m[1]} 未到篇名`);
 });
 
-test('quiz 结构：6 题，pre 1 / check 3 / post 2，四选项，解释不少于 30 汉字', () => {
-  const q = r.quiz;
-  assert.strictEqual(q.total, 6);
-  assert.deepStrictEqual(q.stage, { pre: 1, check: 3, post: 2 });
-  assert.strictEqual(q.allFourOptions, true);
-  assert.ok(q.minExplain >= 30, `最短解释 ${q.minExplain} 汉字`);
+test('每条「」引文都紧跟 locator，且逐字命中该 locator 的底本 body', () => {
+  const cited = [...doc.matchAll(/「([^」]{6,})」\s*（?(教材·第\d+章·\d+\.\d+\.\d+)/g)];
+  assert.ok(cited.length >= 30, `带 locator 的引文只有 ${cited.length} 条`);
+  const units = path.join(__dirname, '..', '..', '..', '..', '..', '..', 'standards', 'zhenduan', 'units-邓铁涛第五版.json');
+  if (!fs.existsSync(units)) return;
+  const map = new Map(JSON.parse(fs.readFileSync(units, 'utf8')).units.map((u) => [u.locator, u.body || '']));
+  const miss = cited.filter((m) => {
+    const b = map.get(m[2]);
+    return b === undefined || !strip(b).includes(strip(m[1]));
+  });
+  assert.deepStrictEqual(miss.map((m) => `${m[1]} → ${m[2]}`), [], '有引文对不上底本 locator');
 });
 
-test('quiz 接地与打散：check 题三道全部接地，答案用满 4 个位置', () => {
-  assert.strictEqual(r.quiz.checkGrounded, 3);
-  assert.deepStrictEqual(r.quiz.answers, [1, 3, 0, 2, 1, 3]);
-  assert.strictEqual(r.quiz.distinctAnswers, 4);
+test('quiz 结构：6 题，pre 1 / check 3 / post 2，四选项互异，解释 ≥30 汉字', () => {
+  assert.strictEqual(qs.length, 6);
+  assert.deepStrictEqual({ pre: stage('pre'), check: stage('check'), post: stage('post') }, { pre: 1, check: 3, post: 2 });
+  for (const [i, q] of qs.entries()) {
+    const opts = q.options || [];
+    assert.strictEqual(opts.length, 4, `第 ${i + 1} 题选项 ${opts.length} 个`);
+    assert.strictEqual(new Set(opts.map(String)).size, 4, `第 ${i + 1} 题选项重复`);
+    assert.ok(Number.isInteger(q.correct) && q.correct >= 0 && q.correct < 4, `第 ${i + 1} 题答案下标非法`);
+    assert.ok(hz(q.explain) >= 30, `第 ${i + 1} 题解释 ${hz(q.explain)} 汉字`);
+  }
 });
 
-test('quiz 不出现旧脚手架名目与「见输出」式解释', () => {
-  const raw = require('node:fs').readFileSync(require('node:path').join(__dirname, '..', 'quiz.json'), 'utf8');
-  for (const bad of ['三辨', '四位面', '单元规模', '本章实测', '见 code/main.js 输出']) {
-    assert.ok(!raw.includes(bad), `quiz 仍含「${bad}」`);
+test('check 题正确选项是正文逐字短语（≥6 汉字）', () => {
+  for (const q of qs.filter((q) => (q.stage || q.phase) === 'check')) {
+    const right = strip(q.options[q.correct]);
+    assert.ok((right.match(HAN) || []).length >= 6, `check 正确选项过短：${q.options[q.correct]}`);
+    assert.ok(body.includes(right), `check 正确选项不是正文逐字短语：${q.options[q.correct]}`);
+  }
+});
+
+test('答案位置打散（用满 4 个下标）', () => {
+  assert.strictEqual(new Set(qs.map((q) => q.correct)).size, 4);
+});
+
+test('无旧脚手架与禁词', () => {
+  const raw = `${doc}\n${JSON.stringify(rawQuiz)}`;
+  for (const bad of ['三辨', '四位面', '单元规模', '本章实测', '本课第', '见 code/main.js 输出', '逐单元读', '这一章要回答什么']) {
+    assert.ok(!raw.includes(bad), `残留禁词：${bad}`);
   }
 });

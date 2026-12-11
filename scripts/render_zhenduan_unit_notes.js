@@ -21,7 +21,7 @@ const END = '<!-- UNITNOTES:END -->';
 const HEADING = /^#{2,4}\s*(?:[一二三四五六七八九十]+、)?\s*教材小节[：:]\s*逐条落位/;
 
 function blockFor(ch, units, sources) {
-  const L = [BEGIN, '', '## 教材小节：逐条落位', '',
+  const L = [BEGIN, '', '### 教材小节：逐条落位', '',
     `教材第 ${sources.join('、')} 章共 ${units.length} 个小节。这一节把它们逐一落位：每个小节一段，说清这一节在问什么、答案落在哪一层、与相邻小节是什么关系。**没有被主题叙述点到的小节，在这里也必须有位置。**`, ''];
   for (const u of units) L.push(`#### ${u.sub} ${u.title}`, '', String(u.note).trim(), '');
   L.push(END);
@@ -34,8 +34,10 @@ function main() {
   let changed = 0;
   for (const f of files) {
     const j = JSON.parse(fs.readFileSync(path.join(NOTES, f), 'utf8'));
-    const slug = fs.readdirSync(CH).find((d) => parseInt(d.slice(0, 2), 10) === j.chapter);
-    if (!slug) { console.log(`skip 第${j.chapter}章（无章目录）`); continue; }
+    // 文件名前缀 = 课程章号（01..12）；j.chapter = 底本章号。
+    // 两者不再一一对应（02–06 都落底本第 2 章，08–10 都落第 4 章），按文件名定目录。
+    const slug = fs.readdirSync(CH).find((d) => parseInt(d.slice(0, 2), 10) === parseInt(f.slice(0, 2), 10));
+    if (!slug) { console.log(`skip ${f}（无章目录）`); continue; }
     const p = path.join(CH, slug, 'docs', 'zh.md');
     const txt = fs.readFileSync(p, 'utf8').split(String.fromCharCode(13)).join('');
     const block = blockFor(j.chapter, j.units, j.sources);

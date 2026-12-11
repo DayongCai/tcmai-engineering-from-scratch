@@ -261,13 +261,24 @@ function buildSkill({ n, title, chain, judg, bound, disc, qn, slug, scale }) {
 function main() {
   const check = process.argv.includes('--check');
   const only = (process.argv.find((a) => a.startsWith('--only=')) || '').replace('--only=', '');
+  // 分批交付时用：--paths=<dept>/<subject>[,..] 直接扫这些科目（未登记也能重建）；
+  // --slugs=<章目录>[,..] 只重建这几章（同一门课的其他章可能正在并行改写）。
+  const paths = (process.argv.find((a) => a.startsWith('--paths=')) || '').replace('--paths=', '');
+  const slugs = (process.argv.find((a) => a.startsWith('--slugs=')) || '').replace('--slugs=', '');
+  const slugSet = slugs ? new Set(slugs.split(',').map((s) => s.trim()).filter(Boolean)) : null;
   const reg = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'course-docs-rewritten.json'), 'utf8'));
   let written = 0;
   let same = 0;
   const drift = [];
   let chapters = 0;
 
-  for (const r of reg.rewritten) {
+  const targets = paths
+    ? paths.split(',').map((p) => p.trim()).filter(Boolean).map((p) => {
+      const [dept, subject] = p.replace(/^departments\//, '').split('/');
+      return { dept, subject };
+    })
+    : reg.rewritten;
+  for (const r of targets) {
     if (only && !`${r.dept}/${r.subject}`.includes(only)) continue;
     const sdir = path.join(ROOT, 'departments', r.dept, r.subject);
     const metaPath = path.join(sdir, 'meta.json');
@@ -289,6 +300,7 @@ function main() {
       scaleMap = new Map(mp.chapters.map((x) => [x.chapter, x]));
     } catch { /* 无映射：产物不写教材规模 */ }
     for (const c of fs.readdirSync(cdirs).sort()) {
+      if (slugSet && !slugSet.has(c)) continue;
       const docs = path.join(cdirs, c, 'docs', 'zh.md');
       const quiz = path.join(cdirs, c, 'quiz.json');
       const odir = path.join(cdirs, c, 'outputs');

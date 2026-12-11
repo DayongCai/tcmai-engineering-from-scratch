@@ -1,64 +1,99 @@
 #!/usr/bin/env node
 /**
- * 中医诊断学 · 第 3 章 舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分
+ * 中医诊断学 · 第 3 章 舌诊的全部判据都架在「怎么望」之上，方法错了后面全错
  *
  *   node code/main.js
+ *   node --test code/main.test.js
  *
  * 正文：chapters/03-shezhen-tese/docs/zh.md（UNITNOTES 生成块不计入）
+ * 底本：standards/zhenduan/units-邓铁涛第五版.json（逐节 OCR 正文，可逐字回查）
  *
- * 现算：五组取值与合计 27 词、两组单选、采集五步、四条作废情形、十一列记录、
- * 五条触发、三条失效模式。合计行不手打，由五组逐组相加而来。
+ * 本脚本只读三样东西——docs、quiz、底本 JSON，任何一项对不上即 exit 1：
+ *   1. 正文骨架（二级节、表、篇名级引文、汉字数）与本章所写一致；
+ *   2. 正文里「」内的底本原文，能在同句标注的 教材·第N章·N.M.K 小节里逐字找到；
+ *   3. quiz 的题量、阶段、选项、解释与接地（check 题正确项须落在正文里）。
  */
 
 'use strict';
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { shape, tableByHeader, numberedItems, quizSummary } = require(path.join(__dirname, '..', '..', '_doc.js'));
+const {
+  shape, tableByHeader, numberedItems, quizSummary, grams,
+} = require(path.join(__dirname, '..', '..', '_doc.js'));
 
 const DIR = path.join(__dirname, '..');
 const QUIZ = path.join(DIR, 'quiz.json');
+const DIBEN = path.join(__dirname, '..', '..', '..', '..', '..', '..', 'standards', 'zhenduan', 'units-邓铁涛第五版.json');
+
 const CHAPTER = 3;
 const SLUG = '03-shezhen-tese';
-const TITLE = '舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分';
+const TITLE = '舌诊的全部判据都架在「怎么望」之上，方法错了后面全错';
+
+const norm = (s) => String(s)
+  .replace(/[，,、；;：:。．.！!？?“”"'「」『』（）()＝=\s～~\-—…·]/g, '');
+
+/** 正文里标了 教材·第N章·N.M.K 的「」引语，逐条回到对应小节比对 */
+function quotesTrace(body) {
+  let units = [];
+  try {
+    const j = JSON.parse(fs.readFileSync(DIBEN, 'utf8'));
+    units = (j.units || []).map((u) => ({ loc: u.locator, body: norm(u.body) }));
+  } catch (e) {
+    return { total: 0, ok: 0, bad: [`底本读不到：${e.message}`], locs: [] };
+  }
+  const bad = [];
+  const locs = [];
+  let total = 0;
+  let ok = 0;
+  for (const line of String(body).split('\n')) {
+    const hit = [...line.matchAll(/教材·第(\d+)章·(\d+)\.(\d+)\.(\d+)/g)]
+      .map((m) => `教材·第${m[1]}章·${m[2]}.${m[3]}.${m[4]}`);
+    if (!hit.length) continue;
+    for (const m of line.matchAll(/「([^」]{4,})」/g)) {
+      total += 1;
+      const q = norm(m[1]);
+      const found = units.filter((u) => hit.includes(u.loc) && u.body.includes(q));
+      if (found.length) { ok += 1; locs.push(found[0].loc); } else bad.push(`「${m[1].slice(0, 18)}」@${hit.join('/')}`);
+    }
+  }
+  return { total, ok, bad, locs: [...new Set(locs)].sort() };
+}
 
 function analyze() {
   const s = shape(DIR);
-  const groups = tableByHeader(s.tables, '选择方式');
-  const words = groups.rows.filter((r) => r[0] !== '合计').map((r) => ({ group: r[0], n: Number(r[2]), mode: r[3] }));
-  const totalRow = groups.rows.find((r) => r[0] === '合计') || [];
-  const declared = Number(String(totalRow[2] || '').replace(/[^\d]/g, ''));
-  const facts = [
-    { label: '采集步数', got: tableByHeader(s.tables, '失效表现').rows.length, want: 5 },
-    { label: '取值组数', got: words.length, want: 5 },
-    { label: '特征词合计', got: words.reduce((a, w) => a + w.n, 0), want: 27 },
-    { label: '表内合计行', got: declared, want: 27 },
-    { label: '单选组', got: words.filter((w) => w.mode.includes('单选')).length, want: 2 },
-    { label: '须作废的情形', got: tableByHeader(s.tables, '为什么不成立').rows.length, want: 4 },
-    { label: '记录列数', got: tableByHeader(s.tables, '字段').rows.length, want: 11 },
-    { label: '触发', got: tableByHeader(s.tables, '触发').rows.length, want: 5 },
-    { label: '失效模式', got: numberedItems(s.body, '四、记录字段与边界'), want: 3 },
-    { label: '二级节', got: s.sections.length, want: 6 },
-    { label: '正文汉字', got: s.hanzi, want: 6040 },
-  ];
+  const q = quotesTrace(s.body);
   const quiz = quizSummary(JSON.parse(fs.readFileSync(QUIZ, 'utf8')), s.body);
-  return { s, facts, words, quiz, quotes: s.quotes };
+  const facts = [
+    { label: '二级节', got: s.sections.length, want: 6 },
+    { label: '表格', got: s.tableCount, want: 4 },
+    { label: '正文汉字', got: s.hanzi, want: 4093 },
+    { label: '舌色行数', got: tableByHeader(s.tables, '舌色').rows.length, want: 5 },
+    { label: '引文可核', got: q.ok, want: q.total },
+    { label: 'quiz 题数', got: quiz.total, want: 6 },
+    { label: 'check 题接地', got: quiz.checkGrounded, want: 3 },
+    { label: '答案位分布', got: quiz.distinctAnswers, want: 4 },
+  ];
+  return { s, q, quiz, facts };
 }
 
 function main() {
   const r = analyze();
   console.log(`中医诊断学 第 ${CHAPTER} 章 · ${TITLE}`);
-  console.log(`正文 ${r.s.hanzi} 汉字 · ${r.s.sections.length} 节 · ${r.s.tableCount} 表 · 引文 ${r.quotes.length} 条`);
-  console.log('');
-  console.log('五组取值：' + r.words.map((w) => `${w.group} ${w.n}（${w.mode.slice(0, 2)}）`).join(' · '));
+  console.log(`正文 ${r.s.hanzi} 汉字 · ${r.s.sections.length} 节 · ${r.s.tableCount} 表 · `
+    + `篇名级引文 ${r.s.quotes.length} 处（${r.s.quotes.join('、')}）`);
+  console.log(`底本引语 ${r.q.total} 条 · 逐字可核 ${r.q.ok} · 覆盖小节 ${r.q.locs.join(' ')}`);
   console.log('');
   for (const f of r.facts) console.log(`  ${f.got === f.want ? '✓' : '✗'} ${f.label} 现算 ${f.got} → 正文 ${f.want}`);
   console.log('');
   console.log(`quiz ${r.quiz.total} 题（pre ${r.quiz.stage.pre} / check ${r.quiz.stage.check} / post ${r.quiz.stage.post}）`);
-  console.log(`  check 接地 ${r.quiz.checkGrounded} 道 · 答案位置 ${r.quiz.answers.join('/')} · 最短解释 ${r.quiz.minExplain} 汉字`);
-  console.log('※ 教学边界：27 个词是教材给的取值域，本章只做拆栏与记录，不构成舌象判读建议。');
+  console.log(`  答案位置 ${r.quiz.answers.join('/')} · 最短解释 ${r.quiz.minExplain} 汉字`);
+  for (const b of r.q.bad) console.log(`  ✗ 引文对不上：${b}`);
+  console.log('※ 教学边界：本章为四诊采集流程的教学整理，不构成诊断/辨证依据；数字由正文与底本现算，正文不复述。');
+  const fail = r.facts.some((f) => f.got !== f.want) || r.q.bad.length;
+  process.exit(fail ? 1 : 0);
 }
 
 if (require.main === module) main();
 
-module.exports = { analyze, CHAPTER, SLUG, TITLE, DIR, QUIZ };
+module.exports = { analyze, quotesTrace, CHAPTER, SLUG, TITLE, DIR, QUIZ, DIBEN };

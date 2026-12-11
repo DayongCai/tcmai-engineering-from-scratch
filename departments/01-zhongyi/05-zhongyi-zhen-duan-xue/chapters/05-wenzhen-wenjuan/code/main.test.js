@@ -1,6 +1,6 @@
 'use strict';
 /**
- * 第 5 章：十问与八节的差集、表格条数、quiz 结构全部钉死。
+ * 第 5 章：五节字数相加、现在症状占比、十问歌十问、九组编排与 quiz 结构全部钉死。
  */
 const assert = require('node:assert');
 const test = require('node:test');
@@ -8,28 +8,34 @@ const { analyze } = require('./main.js');
 
 const r = analyze();
 
-test('正文骨架：2,013 汉字 / 6 节 / 6 表 / 1 条篇名级引文', () => {
-  assert.strictEqual(r.s.hanzi, 5357);
-  assert.strictEqual(r.s.sections.length, 6);
-  assert.strictEqual(r.s.tableCount, 6);
-  assert.deepStrictEqual(r.s.quotes, ['素问·征四失论']);
+test('正文骨架：七个二级节 / 五张表 / 一条篇名级引文', () => {
+  assert.strictEqual(r.s.sections.length, 7);
+  assert.strictEqual(r.s.tableCount, 5);
+  assert.deepStrictEqual(r.s.quotes, ['景岳全书·十问篇', '景岳全书']);
 });
 
-test('歌诀十问、4.2 八节、差集两问', () => {
+test('五节字数相加 = 14,277，现在症状 12,446 占 87.2%', () => {
   const by = Object.fromEntries(r.facts.map((f) => [f.label, f.got]));
-  assert.strictEqual(by['歌诀十问'], 10);
-  assert.strictEqual(by['4.2 列出的节'], 8);
-  assert.strictEqual(by['差集'], 2);
+  assert.strictEqual(by['问诊总字数'], 14277);
+  assert.strictEqual(by['五节相加'], 14277);
+  assert.strictEqual(by['现在症状字数'], 12446);
+  assert.strictEqual(by['现在症状占比'], 87.2);
 });
 
-test('三段式六行、判据组六组、作废五种、记录十列、触发六条、失效四条', () => {
+test('十问歌十问、现在症状九组由正文现数', () => {
   const by = Object.fromEntries(r.facts.map((f) => [f.label, f.got]));
-  assert.strictEqual(by['三段式行数'], 6);
-  assert.strictEqual(by['判据组'], 6);
-  assert.strictEqual(by['须作废的情形'], 5);
+  assert.strictEqual(by['十问歌问数'], 10);
+  assert.strictEqual(by['现在症状组数'], 9);
+  assert.deepStrictEqual(r.groups, ['寒热', '汗', '头身', '胸腹', '耳目', '饮食', '睡眠', '二便', '妇女']);
+});
+
+test('采集五问、寒热四型、汗八行、记录十列、转诊五条', () => {
+  const by = Object.fromEntries(r.facts.map((f) => [f.label, f.got]));
+  assert.strictEqual(by['采集五问'], 5);
+  assert.strictEqual(by['寒热四型'], 4);
+  assert.strictEqual(by['汗的层次'], 8);
   assert.strictEqual(by['记录列数'], 10);
-  assert.strictEqual(by['触发'], 6);
-  assert.strictEqual(by['失效模式'], 4);
+  assert.strictEqual(by['转诊触发'], 5);
 });
 
 test('本章写下的数与现算逐条相等', () => {
@@ -46,7 +52,7 @@ test('quiz 结构：6 题，pre 1 / check 3 / post 2，四选项，解释不少�
 
 test('quiz 接地与打散：check 题三道全部接地，答案用满 4 个位置', () => {
   assert.strictEqual(r.quiz.checkGrounded, 3);
-  assert.deepStrictEqual(r.quiz.answers, [0, 1, 2, 3, 1, 0]);
+  assert.deepStrictEqual(r.quiz.answers, [3, 0, 1, 3, 1, 2]);
   assert.strictEqual(r.quiz.distinctAnswers, 4);
 });
 
