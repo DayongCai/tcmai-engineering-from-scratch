@@ -48,6 +48,24 @@ for (const dir of fs.readdirSync(STD)) {
     chapters: (j.chapters || []).length,
     origin: (j.source && j.source.dibenSource && j.source.dibenSource.originFile) || dir,
   });
+  // 补源底本：同一目录下的 units-<版本>.json（如 units-邓铁涛第五版.json）单独计数，
+  // 与主 units.json 并列展示，不合并——两者的编号体系不同，合并会造出并不存在的单元。
+  const extra = fs.readdirSync(path.join(STD, dir)).filter((f) => /^units-.+\.json$/.test(f));
+  if (extra.length) {
+    let eu = 0, eh = 0;
+    for (const f of extra) {
+      try {
+        const j2 = JSON.parse(fs.readFileSync(path.join(STD, dir, f), 'utf8'));
+        const us = j2.units || [];
+        eu += us.length;
+        for (const u of us) eh += typeof u.hanzi === 'number' ? u.hanzi : hanzi(u.body);
+      } catch { /* 坏文件不参与计数 */ }
+    }
+    const cur = index.get(dir);
+    cur.extraUnits = eu;
+    cur.extraHanzi = eh;
+    cur.extraFiles = extra;
+  }
 }
 
 /** 最长公共子串长度（用于「同源候选」判断，判据明确、可解释） */
@@ -194,7 +212,9 @@ for (const dept of fs.readdirSync(path.join(ROOT, 'departments'))) {
 
     rows.push({
       dept, slug, title,
-      unitDir: u.via, unitResolvedDir: u.dir || null, unitOrigin: u.origin, unitCands: u.cands || null, structural,
+      unitDir: u.via, unitResolvedDir: u.dir || null, unitOrigin: u.origin, unitCands: u.cands || null,
+      unitExtra: u.extraUnits || 0, unitExtraHanzi: u.extraHanzi || 0, unitExtraFiles: u.extraFiles || null,
+      structural,
       units: u.units, unitHanzi: u.hanzi, unitChapters: u.chapters,
       chapters: dq.chapters, targetChapters: targetCh, docHanzi: dq.hanzi,
       quizTotal: dq.quizTotal, byStage: dq.byStage, quizMissing: dq.quizMissing, quizBad: dq.quizBad,
@@ -252,7 +272,12 @@ L.push('');
 L.push('| 层 | 量 | 说明 |');
 L.push('|---|---:|---|');
 L.push(`| 底本单元 | ${T.units.toLocaleString()} | ${T.unitHanzi.toLocaleString()} 汉字 · 挂接 ${T.subjects} 门（其中 ${T.structural} 门毕设/轮转按设计无独立底本） |`);
-L.push(`| 正文 | ${T.docHanzi.toLocaleString()} 汉字 | ${T.chapters}/${T.targetChapters} 章 · 章均 ${Math.round(T.docHanzi / T.chapters)} 字 |`);
+
+const extraUnits = sum((r) => r.unitExtra);
+const extraHanzi = sum((r) => r.unitExtraHanzi);
+if (extraUnits) {
+  L.push(`| 补源底本 | ${extraUnits.toLocaleString()} | ${extraHanzi.toLocaleString()} 汉字 · ${rows.filter((r) => r.unitExtra).length} 门有第二底本（编号体系不同，不与主底本合并计数） |`);
+}L.push(`| 正文 | ${T.docHanzi.toLocaleString()} 汉字 | ${T.chapters}/${T.targetChapters} 章 · 章均 ${Math.round(T.docHanzi / T.chapters)} 字 |`);
 L.push(`| 习题 | ${T.quizTotal.toLocaleString()} 题 | 章均 ${(T.quizTotal / T.chapters).toFixed(1)} 题 · 选项不合格 ${T.quizBad} 题 · 接地 ${T.grounded}/${T.checkTotal}（${((T.grounded / T.checkTotal) * 100).toFixed(1)}%） |`);
 L.push(`| 视频 | ${T.rendered}/${T.chapters} 章成片 | ${(T.durationSec / 3600).toFixed(1)} 小时 |`);
 L.push('');
@@ -351,11 +376,11 @@ for (const d of [...byDept.values()].sort((a, b) => a.dept.localeCompare(b.dept)
 L.push('');
 L.push('## 按科明细（缺口严重度降序）');
 L.push('');
-L.push('| # | 院系 | 学科 | 底本挂接 | 底本单元 | 底本汉字 | 单元/章 | 章 | 正文汉字 | 章均 | 压缩比 | 题/章 | 接地 | 成片 | 缺口 |');
-L.push('|---:|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|');
+L.push('| # | 院系 | 学科 | 底本挂接 | 底本单元 | 补源单元 | 底本汉字 | 单元/章 | 章 | 正文汉字 | 章均 | 压缩比 | 题/章 | 接地 | 成片 | 缺口 |');
+L.push('|---:|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|');
 rows.forEach((r, i) => {
   const via = r.structural ? '结构性无' : (r.unitDir === 'missing' ? '缺' : (r.unitResolvedDir || r.unitDir));
-  L.push(`| ${i + 1} | ${r.dept} | ${r.title} | ${via} | ${r.units} | ${(r.unitHanzi / 1000).toFixed(1)}k | ${r.unitsPerCh == null ? '—' : r.unitsPerCh.toFixed(1)} | ${r.chapters} | ${(r.docHanzi / 1000).toFixed(1)}k | ${r.perChHanzi == null ? '—' : Math.round(r.perChHanzi)} | ${r.ratio == null ? '—' : r.ratio.toFixed(2)} | ${r.qPerCh == null ? '—' : r.qPerCh.toFixed(1)} | ${pc(r.groundRate)} | ${r.rendered}/${r.targetChapters} | ${r.gaps.join('、') || '—'} |`);
+  L.push(`| ${i + 1} | ${r.dept} | ${r.title} | ${via} | ${r.units} | ${r.unitExtra || '—'} | ${(r.unitHanzi / 1000).toFixed(1)}k | ${r.unitsPerCh == null ? '—' : r.unitsPerCh.toFixed(1)} | ${r.chapters} | ${(r.docHanzi / 1000).toFixed(1)}k | ${r.perChHanzi == null ? '—' : Math.round(r.perChHanzi)} | ${r.ratio == null ? '—' : r.ratio.toFixed(2)} | ${r.qPerCh == null ? '—' : r.qPerCh.toFixed(1)} | ${pc(r.groundRate)} | ${r.rendered}/${r.targetChapters} | ${r.gaps.join('、') || '—'} |`);
 });
 L.push('');
 fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
