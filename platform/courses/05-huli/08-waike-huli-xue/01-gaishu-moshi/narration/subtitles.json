@@ -4,10 +4,10 @@
   "rule": "语义群 = 段；字幕绝不在段内断开；切换点对齐配音实测时长，不做累计漂移",
   "cueCount": 5,
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioTotalSeconds": 60.74,
+  "audioTotalSeconds": 60.744,
   "estimatedCues": 0,
   "videoSeconds": 60.778667,
-  "videoMinusNarrationSeconds": 0.039,
+  "videoMinusNarrationSeconds": 0.035,
   "textMatchesNarration": true,
   "mismatches": [],
   "cues": [
@@ -35,8 +35,8 @@
       "n": 3,
       "role": "problem",
       "start": 21.24,
-      "end": 27.74,
-      "seconds": 6.5,
+      "end": 27.744,
+      "seconds": 6.504,
       "estimated": false,
       "text": "概述与工作模式合章：先讲外科护理管什么、谁在管、怎么协作。",
       "audio": "003.mp3"
@@ -44,9 +44,9 @@
     {
       "n": 4,
       "role": "roots",
-      "start": 27.74,
+      "start": 27.744,
       "end": 49.44,
-      "seconds": 21.7,
+      "seconds": 21.696,
       "estimated": false,
       "text": "环境逼迫（外科病人一次手术就跨越四个阶段，护理要在每个阶段回答不同的问题）+ 知识积累（本章 2 单元 34,808 汉字；三辨主 评估与准备 243；四位面（术式类别）主 骨科 1；引书 0 部 0 次；数值类命中 0）",
       "audio": "004.mp3"
@@ -55,8 +55,8 @@
       "n": 5,
       "role": "disclaimer",
       "start": 49.44,
-      "end": 60.74,
-      "seconds": 11.3,
+      "end": 60.744,
+      "seconds": 11.304,
       "estimated": false,
       "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
       "audio": "005.mp3"

@@ -5,7 +5,7 @@
   "subjects": 189,
   "withVideo": 189,
   "none": 0,
-  "lectures": 2447,
+  "lectures": 2449,
   "cues": 177254,
   "durationSec": 1322262.6609999991
  },
@@ -2705,7 +2705,7 @@
      "slug": "platform",
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
-     "lectures": 10,
+     "lectures": 11,
      "durationSec": 3585.194,
      "path": "platform/courses/01-zhongyi/09-wenbing-xue",
      "rows": [
@@ -2778,11 +2778,18 @@
        "status": "rendered",
        "no": 10,
        "cues": 0
+      },
+      {
+       "title": "温病学的历史不是人名表，是四次「入口」的更换",
+       "durationSec": 493,
+       "status": "rendered",
+       "no": 11,
+       "cues": 0
       }
      ]
     }
    ],
-   "lectures": 10,
+   "lectures": 11,
    "cues": 0,
    "durationSec": 3585.194,
    "plan": "departments/01-zhongyi/09-wenbing-xue/video/教案.md"
@@ -10985,7 +10992,7 @@
      "slug": "platform",
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
-     "lectures": 13,
+     "lectures": 14,
      "durationSec": 785.899,
      "path": "platform/courses/05-huli/08-waike-huli-xue",
      "rows": [
@@ -11079,11 +11086,18 @@
        "status": "rendered",
        "no": 13,
        "cues": 0
+      },
+      {
+       "title": "技术的对错不在动作漂亮，在边界守没守住",
+       "durationSec": 1548,
+       "status": "rendered",
+       "no": 14,
+       "cues": 0
       }
      ]
     }
    ],
-   "lectures": 13,
+   "lectures": 14,
    "cues": 0,
    "durationSec": 785.899,
    "plan": "departments/05-huli/08-waike-huli-xue/video/教案.md"

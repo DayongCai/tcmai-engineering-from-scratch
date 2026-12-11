@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>第 11 章 · 温病学的历史不是人名表，是四次「入口」的更换 · 幻灯片</title>
+<style>
+
+:root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
+--jade:#1f6f5c;--jade-soft:#e3efe9;--cinnabar:#a8321e;--cinnabar-soft:#f7e6e2;--gold:#a8862a;
+--sans:system-ui,-apple-system,"Segoe UI","Noto Sans SC","Microsoft YaHei",sans-serif;
+--serif:"Songti SC","Noto Serif SC",Georgia,serif;
+--mono:ui-monospace,"Cascadia Mono",Consolas,monospace;}
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#12110f;color:var(--ink);font-family:var(--sans)}
+#deck{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth}
+.slide{min-height:100%;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;
+  padding:5vh 7vw;background:var(--paper);border-bottom:1px solid #000}
+.slide-inner{max-width:1000px;width:100%;margin:0 auto}
+.slide-foot{max-width:1000px;width:100%;margin:3vh auto 0;display:flex;justify-content:space-between;
+  font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+h1.big{font-family:var(--serif);font-size:clamp(28px,4.4vw,54px);line-height:1.25;margin:0}
+blockquote.motto{font-family:var(--serif);font-size:clamp(20px,2.6vw,34px);line-height:1.6;margin:0;
+  border-left:6px solid var(--gold);padding-left:24px}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--jade);
+  text-transform:uppercase;margin-bottom:14px}
+.kicker.warn{color:var(--cinnabar)}
+p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var(--serif)}
+.compact{font-size:clamp(19px,1.75vw,27px);line-height:1.85;max-height:70vh;overflow:hidden}
+.compact.dense{font-size:clamp(16px,1.42vw,22px);line-height:1.6;max-height:80vh}
+.compact.dense table{font-size:14px}
+.compact.denser{font-size:clamp(14px,1.22vw,18px);line-height:1.5;max-height:82vh}
+.compact.denser table{font-size:12px}
+.compact.denser pre{font-size:12px}
+.compact h2,.compact h3{font-family:var(--serif);margin:.6em 0 .3em;font-size:1.15em}
+.compact pre{background:var(--paper-2);border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;font-size:15px}
+.compact code{background:var(--paper-2);border:1px solid var(--line);border-radius:4px;padding:1px 4px;font-family:var(--mono)}
+.compact table{border-collapse:collapse;font-size:16px;width:100%}
+.compact th,.compact td{border:1px solid var(--line);padding:5px 8px;text-align:left}
+/* 公式（与 site/style.css 同一套规则，保证幻灯片与站点显示一致） */
+.math{font-style:italic;font-family:var(--serif)}
+.math-block{display:block;text-align:center;font-family:var(--serif);font-size:1.05em;margin:.8em 0}
+.math-op,.math-text,.math-rm{font-style:normal}
+.math-op{padding:0 .12em}
+.math-cal{font-style:normal}
+.math-bb{font-style:normal;font-weight:700}
+.frac{display:inline-block;vertical-align:middle;text-align:center;font-style:normal;margin:0 .15em;line-height:1.15}
+.frac-num{display:block;padding:0 .3em;border-bottom:1px solid currentColor}
+.frac-den{display:block;padding:0 .3em}
+.math-sqrt{font-style:normal;margin-right:.05em}
+.math-line{border-top:1px solid currentColor;font-style:normal;padding-top:.05em}
+.math-note{font-size:.8em;font-style:normal}
+.figure-host{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+#hud{position:fixed;right:14px;bottom:12px;font-family:var(--mono);font-size:12px;color:#8a8578;
+  background:#faf8f3cc;border:1px solid var(--line);border-radius:8px;padding:5px 10px}
+@media print{.slide{page-break-after:always;min-height:auto}#hud{display:none}}
+</style>
+</head>
+<body>
+<div id="deck">
+<section class="slide" data-i="0">
+  <div class="slide-inner"><h1 class="big">第 11 章 · 温病学的历史不是人名表，是四次「入口」的更换</h1></div>
+  <div class="slide-foot"><span>1 / 27</span><span>title</span></div>
+</section>
+<section class="slide" data-i="1">
+  <div class="slide-inner"><blockquote class="motto">「夫温疫之为病，非风非寒，非暑非湿，乃天地间别有一种异气所感。」——《温疫论·原病》</blockquote></div>
+  <div class="slide-foot"><span>2 / 27</span><span>motto</span></div>
+</section>
+<section class="slide" data-i="2">
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">教材第 1 章用 1.3 万字讲了八个节点：内经伏邪、伤寒分合、晋唐方书、宋元酝酿、吴又可戾气、叶天士卫气营血、吴鞠通三焦、薛雪与王孟英。学生能背出「吴又可—戾气、叶天士—卫气营血、吴鞠通—三焦」这三组对应，却答不出一个更基本的问题：<strong>为什么温病要花一千多年才从伤寒里分出来</strong>。答案不在人名里，在「入口」上——每一次真正推进，换的都是病邪从哪儿进来、病程怎么分层、治法按什么顺序走。</p></div>
+  <div class="slide-foot"><span>3 / 27</span><span>problem</span></div>
+</section>
+<section class="slide" data-i="3">
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（临床上遇到的发热病人不会自带学派标签：一个恶寒发热、咳嗽、脉浮数的病人，既可能是伤寒太阳证，也可能是温病初起，选错入口就等于第一张方子开错方向）+ 知识积累（本课十章的辨证体系——卫气营血与三焦——都是从这条历史线上长出来的，不知道它们各自在回答什么问题，就只能把它们当成两套要背的标签）</p></div>
+  <div class="slide-foot"><span>4 / 27</span><span>roots</span></div>
+</section>
+<section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">先讲清数据来源</div>
+                <div class="compact"><blockquote><p>底本：教材·第1章（1.1.1.1–1.2.2.2 八个小节）</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>教材底本</td><td>教材·第1章，八个四级小节，覆盖内经至清代的八个节点</td></tr><tr><td>外源三书</td><td><code>standards/wenbing/</code>：《溫病條辨》吴瑭 · 20 节 290 条 243 方；《溫熱論》叶桂 · 37 条；《溫疫論》吴有性 · 87 节 303 段</td></tr><tr><td>引用格式</td><td>称「教材·第1章·1.2.1.1」或「外源·笈成·溫疫論 原病」，不写「底本」「宋本」</td></tr><tr><td>本章不含</td><td>四家著作的原文校勘、版本源流、后世医家的师承谱系</td></tr></tbody></table></div>
+<p>一句话：<strong>本章只处理「四次入口更换」，不处理「谁师从谁」</strong>。师承谱系对考试有用，对开方没用。</p></div></div>
+  <div class="slide-foot"><span>5 / 27</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><h3 id="一-四个节点-各自换掉的是哪一样东西">一、四个节点，各自换掉的是哪一样东西</h3>
+<p>教材把八个节点排成一条线，但其中只有四次是真正的「换入口」，其余是积累与整理。判断标准只有三条：病邪从哪儿进来、病程怎么分层、治法按什么顺序走。</p>
+<h4 id="1-内经与伤寒之间-伏邪提出-入口未定">1. 内经与伤寒之间：伏邪提出，入口未定</h4>
+<p>《素问·生气通天论》说「冬伤于寒，春必温病」，给出的解释是<strong>伏邪</strong>——寒邪冬天进来、藏着不发，春天变成温病。这句话的分量在于它承认了「有一类病不是当下受寒立刻发病」；但它没有回答入口。到了《伤寒论》，温病只作为太阳病的一个变证被提到（「太阳病，发热而渴，不恶寒者，为温病」），位置在伤寒体系内部。</p>
+<p><strong>这一次换的不是入口，是问题本身</strong>：病可以「藏而后发」，于是「什么时候受邪」和「什么时候发病」变成了两个问题。</p>
+<h4 id="2-晋唐-方书变厚-理论没动">2. 晋唐：方书变厚，理论没动</h4></div></div>
+  <div class="slide-foot"><span>6 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><p>《肘后备急方》《诸病源候论》这一层，贡献的是<strong>病与方的清单</strong>：温毒、温疠这些名字开始出现，治法上多了清热解毒一类。但病因解释仍然沿用六淫，分层也用伤寒的六经。</p>
+<p><strong>这一层是积累，不是断裂。</strong> 判断依据很直接：如果你把这一层的方子放回六经框架里，几乎都能找到位置。</p>
+<h4 id="3-明-吴又可-病因从-六淫-换成-异气-入口从-皮毛-换成-口鼻">3. 明·吴又可：病因从「六淫」换成「异气」，入口从「皮毛」换成「口鼻」</h4>
+<p>《温疫论·原病》讲得很硬：「非风非寒，非暑非湿，乃天地间别有一种异气所感。」这一句同时改了两件事：</p>
+<ul><li><strong>病因</strong>：不再是六淫之一，而是一种独立的、肉眼不可见的「戾气」；</li><li><strong>入口</strong>：从皮毛改为口鼻——「邪自口鼻而入」。</li></ul>
+<p>这两改合起来，温病才第一次有了自己的<strong>起点</strong>。此前所有解释都要从「寒邪从皮毛入」出发，再怎么变也变不出独立的体系。</p>
+<p><strong>判据</strong>：如果一种学说承认「有一种病，其病因不是六淫、其入口不是皮毛」，那它就站在了伤寒体系之外。吴又可站出去了。</p></div></div>
+  <div class="slide-foot"><span>7 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><h4 id="4-清-叶天士-把病程切成四层-治法跟着层走">4. 清·叶天士：把病程切成四层，治法跟着层走</h4>
+<p>《温热论》给的是<strong>分层</strong>：卫、气、营、血。四层不是四个病名，是同一条病程上的四个深度，每一层对应一组可观察的征象与一条治法方向（在卫汗之可也，到气才可清气，入营犹可透热转气，入血就恐耗血动血）。</p>
+<p>这是温病学第一次有了<strong>自己的刻度</strong>——可以不问「是伤寒第几经」，只问「到哪一层了」。</p>
+<h4 id="5-清-吴鞠通-把病位切成三段-方随位定">5. 清·吴鞠通：把病位切成三段，方随位定</h4>
+<p>《温病条辨》以三焦为纲：上焦（心肺）、中焦（脾胃）、下焦（肝肾），每篇之下按病证列方。它的贡献不是新病因，而是<strong>把方子挂到位置上</strong>：同样一个发热，上焦用银翘散，中焦用白虎或承气，下焦用复脉——位置不同，方不同。</p>
+<p><strong>注意这两套刻度的关系</strong>：卫气营血讲深度，三焦讲位置。教材把它们并列为两大辨证体系，但它们回答的不是同一个问题。临床上常见的误用是拿三焦当深浅用（上焦=轻、下焦=重），那是把坐标系用错了。</p></div></div>
+  <div class="slide-foot"><span>8 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><h4 id="6-薛雪与王孟英-把湿热补进来-把前四家集成">6. 薛雪与王孟英：把湿热补进来、把前四家集成</h4>
+<p>薛雪《湿热条辨》处理的是「湿与热合」这一类——它的难点不在热，在湿：湿性黏滞，病程长、缠绵难愈，与单纯温热病的时间结构不同。王孟英《温热经纬》则是集成：以《内经》《伤寒论》为经，以叶天士等诸家为纬，把此前散落的说法收进一个可教学的框架。</p>
+<h3 id="二-三条判据-沿革还是断裂">二、三条判据：沿革还是断裂</h3>
+<p>后人写医学史，习惯把每个医家都说成「发展了温病学」。用下面三条一过，就能分出哪次是真换、哪次是积累：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>问法</th><th>换了 = 断裂</th><th>没换 = 沿革</th></tr></thead><tbody><tr><td>入口</td><td>病邪从哪儿进来？</td><td>皮毛 → 口鼻（吴又可）</td><td>仍是皮毛</td></tr><tr><td>分层</td><td>病程用什么刻度切？</td><td>六经 → 卫气营血（叶天士）/ 三焦（吴鞠通）</td><td>仍是六经</td></tr><tr><td>治法顺序</td><td>先治什么、后治什么？</td><td>按层（在卫汗、到气清）或按位（上焦银翘、中焦白虎）</td><td>按六经传变</td></tr></tbody></table></div>
+<p>三条里换了两条以上，才算一次断裂；只换一条，多半是把旧框架里的某一处说细了。</p></div></div>
+  <div class="slide-foot"><span>9 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p><strong>这套判据的用处不在历史，在临床</strong>：门诊遇到「发热 + 恶寒 + 脉浮」的病人，你其实是在问同一个问题——他的入口是皮毛还是口鼻？如果是口鼻、咽痛、苔薄白、脉浮数，那就是温病初起，银翘散的方向；如果是恶寒重、无汗、脉浮紧，那是伤寒表实，麻黄汤的方向。<strong>入口没判对，后面全错。</strong></p>
+<h3 id="三-四次更换的时间线">三、四次更换的时间线</h3>
+<p>把上面六节点压成一张表，看的是「哪一次换了两条以上」：</p></div></div>
+  <div class="slide-foot"><span>10 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>时期</th><th>代表</th><th>入口</th><th>分层</th><th>治法顺序</th><th>判定</th></tr></thead><tbody><tr><td>战国—汉</td><td>《素问》《伤寒论》</td><td>皮毛（寒邪）</td><td>六经</td><td>按六经传变</td><td>提出问题，未换入口</td></tr><tr><td>晋—唐</td><td>《肘后备急方》《诸病源候论》</td><td>未变</td><td>六经</td><td>未变</td><td>沿革（方药增厚）</td></tr><tr><td>宋—元</td><td>刘完素等</td><td>未变</td><td>六经为主</td><td>「热病作热治」</td><td>沿革（治法松动）</td></tr><tr><td>明</td><td>吴又可《温疫论》</td><td><strong>皮毛 → 口鼻</strong></td><td>未定</td><td>未定</td><td><strong>断裂（病因+入口）</strong></td></tr><tr><td>清·叶</td><td>叶天士《温热论》</td><td>口鼻</td><td><strong>六经 → 卫气营血</strong></td><td><strong>按层（汗→清→透→凉血）</strong></td><td><strong>断裂（分层+治法）</strong></td></tr><tr><td>清·吴</td><td>吴鞠通《温病条辨》</td><td>口鼻</td><td><strong>三焦（位置）</strong></td><td><strong>按位（上焦银翘、中焦白虎/承气、下焦复脉）</strong></td><td><strong>断裂（位置+方随位）</strong></td></tr><tr><td>清·薛/王</td><td>《湿热条辨》《温热经纬》</td><td>口鼻</td><td>沿用两套</td><td>补湿热一类的时序</td><td>补充与集成</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>11 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><p>看懂这张表，就明白了一件常被忽略的事：<strong>叶天士与吴鞠通并没有「推翻」吴又可</strong>。吴又可解决了「病从哪来」，叶天士解决了「走到哪一层」，吴鞠通解决了「在哪个位置、用什么方」。三者是接力，不是替代。</p>
+<p>反过来，宋元那一层为什么只算沿革？因为它虽然提出「热病作热治」，但入口仍是皮毛、分层仍是六经——治法松动了一条，另外两条没动。</p>
+<h3 id="四-判据一-入口-为什么-皮毛-口鼻-是第一条">四、判据一：入口——为什么「皮毛 / 口鼻」是第一条</h3>
+<p>三条判据里，入口排第一，不是因为它最重要，而是因为它最先可用。病人进门，寒热一摸、恶寒一问、咽喉一看，入口就大致能判；分层要等舌脉，治法要等定层，入口却能先定方向。</p>
+<p>入口判据的四个观察点：</p>
+<p>一看恶寒。恶寒重、得衣被不减，偏皮毛（伤寒）；恶寒轻、短暂，偏口鼻（温病）。
+二看咽喉。咽痛、咽红，偏口鼻；咽喉不红不痛，偏皮毛。
+三看汗与无汗。无汗而恶寒重，偏皮毛；有汗或汗出不畅而恶寒轻，偏口鼻。
+四看脉。浮紧偏皮毛，浮数偏口鼻。</p></div></div>
+  <div class="slide-foot"><span>12 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><p>四个观察点合起来，判的不是「病名」，是「邪从哪条路进来」。这条路一经判错，第一张方子的方向就错：皮毛入的用辛温发汗，口鼻入的用辛凉解肌、忌汗。温病学之所以要在「入口」上花一千年，就是因为这条分界决定了后面所有动作。</p>
+<p>吴又可的历史贡献，正是在这条判据上动了刀。此前所有人默认「邪从皮毛入」，他第一次说「邪自口鼻而入」。这一步不是修辞，是把「汗法」从温病的默认动作里拿掉了——邪不从皮毛入，发汗就逐不到邪，只伤津。<strong>入口一换，治法全盘重排。</strong> 这也是为什么本章说他是「断裂」而不是「沿革」：他换的是第一条判据，而第一条判据一动，后面两条（分层、治法顺序）就必须跟着重建。</p>
+<p>【教学设定】本节只讲入口判据的四个观察点，不给任何方药的剂量。辛温、辛凉只是方向名，真实用药须回原书与药典，由执业医师定。</p>
+<h3 id="五-判据二-分层-卫气营血与三焦各自回答什么">五、判据二：分层——卫气营血与三焦各自回答什么</h3>
+<p>入口判完之后，马上要回答「走到哪了」。温病学给了两把尺，它们不是一回事：</p></div></div>
+  <div class="slide-foot"><span>13 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p>卫气营血答「深浅」——卫、气、营、血四层，量的是「邪离肌表多深」。判据是舌、神、热型、二便：卫分舌边尖红苔薄白、神清、发热恶风；气分舌红苔黄、但热不恶寒、口渴汗出；营分舌绛、神昏谵语、身热夜甚；血分舌深绛、斑疹吐衄。</p>
+<p>三焦答「位置」——上焦（心肺）、中焦（脾胃）、下焦（肝肾），量的是「邪停在哪一脏哪一腑」。判据是脏腑定位：咳喘属肺、痞满属脾胃、痉厥属肝肾。</p>
+<p>两把尺不能互换。卫分可以只在上焦（肺），气分却横跨上焦（肺）与中焦（胃）；营分近似上焦心包，血分却散在三焦。所以「卫分等于上焦、血分等于下焦」这句口诀，只能在风温初起那一段勉强成立，一到湿温与下焦阴虚就断。</p></div></div>
+  <div class="slide-foot"><span>14 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>关系</th><th>卫气营血</th><th>三焦</th><th>能不能对齐</th></tr></thead><tbody><tr><td>卫 ↔ 上焦肺</td><td>邪在表</td><td>病位在肺</td><td>大致对齐（风温初起）</td></tr><tr><td>气 ↔ 上焦肺 / 中焦胃</td><td>邪已入里</td><td>一在肺、一在胃</td><td>一对多，不能简单对应</td></tr><tr><td>营 ↔ 上焦心包</td><td>邪入深</td><td>病位在心包</td><td>部分重合，不等价</td></tr><tr><td>血 ↔ 三焦皆可</td><td>邪最深</td><td>无固定位置</td><td>跨三段，不能对应</td></tr><tr><td>（无） ↔ 下焦阴虚</td><td>四层无「虚」</td><td>病位在肝肾</td><td>对不上</td></tr></tbody></table></div>
+<p>表里那两行「对不上」，是两套坐标的诚实：卫气营血能分深浅，却安放不了「湿」与「虚」；三焦能定位，却表达不了「同一位置上的轻重」。所以临床上要两把尺一起用——先竖着定位（在哪一焦），再横着量深浅（到哪一层）。一个「中焦·胃 + 气分」是阳明实热，一个「中焦·脾 + 气分」是太阴湿温，同样在中焦、同样在气分，一脏之差，两张方。</p>
+<h3 id="六-判据三-治法顺序-从-按层-到-按位">六、判据三：治法顺序——从「按层」到「按位」</h3>
+<p>第三条判据是「先治什么、后治什么」。这一条的历史，恰好是三次更换的落点。</p></div></div>
+  <div class="slide-foot"><span>15 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p>伤寒的顺序是「按六经传变」：太阳→阳明→少阳→太阴→少阴→厥阴，一层一层治。
+叶天士的顺序是「按层」：在卫汗之可也，到气才可清气，入营犹可透热转气，入血就恐耗血动血、直须凉血散血。四级的动词不一样，且有准入条件——「可也」「才可」「犹可」「直须」，四个情态词标出四道关口。
+吴鞠通的顺序是「按位」：上焦辛凉（平/轻/重三阶），中焦苦寒转甘寒，下焦咸寒转甘润。换的是「味」，不是「法」。</p>
+<p>三套顺序的共同点：都是「先定位置或层次，再选动作」，不是「见症治症」。不同点：伤寒按经，温病按层或按位。这就是为什么同一场发热，伤寒家问「第几经」，温病家问「第几层、哪一焦」。</p></div></div>
+  <div class="slide-foot"><span>16 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p>还有一条容易被忽略的历史细节：这三套顺序不是「后人总结」，是原作者写进条文里的。叶天士的四级出自《温热论》，吴鞠通的三焦出自《温病条辨·中焦篇》自注——两条都是「作者自己定的次序」，不是「后世强加的编排」。这一点决定了它们的地位：它们是「用法说明」，不是「章节目录」。把用法说明当目录背，就会背出「卫气营血 = 四个格子」的误会。</p>
+<p>治法顺序最容易被忽略的一层，是它同时规定了「不能做什么」。叶天士的四级里，每一级都带一条禁令：卫分忌辛温（以火济火），气分忌早下（引邪入里），营分忌纯凉血（遏邪），血分忌再透（透不动）。吴鞠通的三焦里，每一焦也带禁令：上焦忌早下、忌过汗，中焦忌纯苦寒（苦能化燥），下焦忌纯攻（虚多）。<strong>治法顺序的一半，是「先做什么」；另一半，是「不许做什么」。</strong></p>
+<p>【教学设定】本节只给「顺序与禁令」的框架，不给克数、不给配比。四级、三焦的方药只是方向示例，真实剂量与煎服须回原书与药典，由执业医师定。</p></div></div>
+  <div class="slide-foot"><span>17 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><h3 id="七-判据四-传变与逆转-历代怎么判-在进在退">七、判据四：传变与逆转——历代怎么判「在进在退」</h3>
+<p>比「走到哪」更难的是「在往哪走」。温病学一路发展，对「传变」与「逆转」的判据也越来越细。</p>
+<p>传变的信号（往里走）：口渴由无到有、由有到甚；舌由白转黄、由黄转绛；热型由「发热恶风」转为「但热不恶寒」，再转为「身热夜甚」；神由清转烦、由烦转昏。这一串不是四个病名，是一条线上的四个刻度。</p>
+<p>逆转的信号（往外退）：战汗（先寒战而后大汗）、热退身凉、脉由数转静、苔由厚转薄、神由昏转清。叶天士把战汗当作「邪从气分外出」的正路，前提是汗后脉静身凉；若汗出而脉仍躁、身仍热，那不是透邪，是气随汗脱。</p>
+<p>最要命的是「假好转」：热退了，人却更沉。热退而神昏加重、脉由洪转细欲绝、四肢由温转厥，这不是病退，是正气撑不住了。温病文本里「热退」二字后面常跟一句转折，读的时候要把整句读完。</p></div></div>
+  <div class="slide-foot"><span>18 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><p>逆传是另一条旁路：温邪上受、首先犯肺，却可不经气分直入心包，表现为神昏、舌蹇、肢厥。它跳过了气分那一整段，所以不能按「卫→气→营」的次序去等它；一见神昏舌蹇，就要按心包处理，而不是回头找气分证据。</p>
+<p>把顺传、逆传、假好转三件事分开，才能回答「这个病人是在好还是在坏」。教材常只画顺传一条箭头，临床上真正决定生死的，往往是旁路与假象。历代医家对「逆转」的贡献，不在发明了多少新方，而在把「什么算好转、什么算恶化」的判据一条条钉死——战汗的顺逆、斑疹的顺逆、舌绛的转红与转淡，都是这条判据上的刻度。</p>
+<p>也正因为如此，「传变与逆转」这条判据，比「分层」更接近临床的日常。分层回答「现在在哪」，传变回答「往哪走」；前者是静态快照，后者是动态趋势。一天之内层别可能不变，但趋势可能已经反转——热退了而神昏加重，就是层别未动、趋势已坏。读温病案，先看趋势，再看层别，才不会被「还在气分」这句话骗过去。</p>
+<h3 id="八-三种常见误读">八、三种常见误读</h3></div></div>
+  <div class="slide-foot"><span>19 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><ol><li><strong>把「温病学派」当成一个组织。</strong> 吴又可（明）与叶天士（清）之间没有直接师承，把他们串成一条线是后人的教学整理；讲史可以这样讲，读方不能这样读。</li><li><strong>把三焦当深浅。</strong> 上焦不等于轻、下焦不等于重。三焦是位置，深度由卫气营血回答；一个上焦病可以很重（逆传心包），一个下焦病也可以很轻（恢复期阴虚）。</li><li><strong>把史纲当考点。</strong> 记住「吴又可—戾气」不等于会用：真正的用法是遇到发热病人时先问一句「入口是皮毛还是口鼻」——这一步决定第一张方子的方向。</li></ol>
+<h3 id="九-合成案例-把四次更换走一遍">九、合成案例：把四次更换走一遍</h3>
+<p>【合成案例】某虚构病例：发热、微恶风、咽痛、咳嗽、苔薄白、脉浮数——入口判为口鼻，按叶天士的分层是卫分，按吴鞠通的位置是上焦肺，治法方向辛凉解肌。这一条线，正好把四次更换串起来：吴又可定了「口鼻入」，叶天士定了「在卫」，吴鞠通定了「上焦肺」，薛雪补了「挟湿则芳化」这一手。</p></div></div>
+  <div class="slide-foot"><span>20 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p>【合成案例】某虚构病例：恶寒重、无汗、头项强痛、脉浮紧——入口判为皮毛，按伤寒是太阳表实，方向辛温发汗。同为「发热恶寒」，一案走温病、一案走伤寒，分界只在入口的四个观察点。</p>
+<p>两案并置，说明本章的全部：<strong>历史不是人名表，是判据的层层叠加。</strong> 每加一条判据，就多分出一类病人；分得越细，第一张方子开对的概率越高。读史的价值，不在记住谁先谁后，在知道「现在用的这条判据，是哪一次更换留下的」。</p>
+<h3 id="十-四次更换各自解决的那个临床问题">十、四次更换各自解决的那个临床问题</h3>
+<p>把四次更换逐一还原成「它当年要解决的那个具体问题」，历史才不空。</p>
+<p>第一次（吴又可）：解决「同一场疫，为什么有人表证、有人里证、有人表里俱见」。他的答案不是「九种病」，是「同一股戾气、走九条路」——九传分流。这条答案今天仍然成立：同一个病原，不同人不同病程，靠的是个体差异。</p></div></div>
+  <div class="slide-foot"><span>21 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><p>第二次（叶天士）：解决「一个发热病人，怎么知道该透还是该清」。他的答案是四层：在卫则透，到气则清，入营则透热转气，入血则凉血散血。四层把「还剩多少余地」量化成了四个刻度。</p>
+<p>第三次（吴鞠通）：解决「同样在气分，为什么有人用银翘、有人用白虎、有人用承气」。他的答案是三焦：上焦在肺用辛凉，中焦在胃用清下，下焦在肝肾用填精。位置不同，方不同。</p>
+<p>第四次（薛雪、王孟英）：解决「湿与热裹在一起时，上面三套为什么都不太灵」。薛雪的答案是「湿热合邪、湿性黏滞」，要按湿的多少分治；王孟英的答案是「集成」——把散落的判据收进一个可教学的框架。</p>
+<p>四次更换，四次「多了一条能把病人分开的判据」。这就是医学史最朴素的一条规律：<strong>进步常常不是新药，是新判据。</strong></p>
+<h3 id="十一-判据的新旧与对错-是两件事">十一、判据的新旧与对错，是两件事</h3>
+<p>本章反复用「断裂 / 沿革」两个词，容易让人以为「新的就是好的」。要补一句：判据的新旧，与判据的对错，是两件事。</p></div></div>
+  <div class="slide-foot"><span>22 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p>一条旧判据（如「冬伤于寒，春必病温」）可能仍然对——它讲的是「伏而后发」这个机制，今天看依然成立。
+一条新判据（如「戾气＝病原体」）也可能是错的——原书没有分离、没有镜检，把它读成「发现了细菌」是年代错置。</p>
+<p>所以读史的正确姿势，不是「越往后越对」，而是「每一条判据，问它当年要解决什么问题、它的证据面有多大」。吴又可的「九传」证据面是 303 段里的若干段，叶天士的「四层」证据面是 37 条里的 12 条——都有边界，都不是「全书通例」。知道边界，才不会被一条判据带着走到底。</p>
+<p>这也是本章放在课程最后读的原因：先把辨证（第 2、3 章）与病种（第 4 至 10 章）跑完，再回头看这些判据是怎么长出来的，才知道每一条判据「能用到哪、用不到哪」。先读史，容易把判据当教条；后读史，才把判据当工具。</p></div></div>
+  <div class="slide-foot"><span>23 / 27</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">BUILD IT · 从零实现</div>
+                <div class="compact"><p>本章的 <code>code/main.js</code> 做三件事：</p>
+<ol><li>统计本章正文的规模（汉字、节、表、段）；</li><li>统计四组关键词的出现次数：<strong>戾气/异气/口鼻</strong>（吴又可层）、<strong>卫/气/营/血</strong>（叶天士层）、<strong>上焦/中焦/下焦</strong>（吴鞠通层）、<strong>湿热/湿温</strong>（薛雪层）；</li><li>给出一个「四层是否各有着落」的判断：四组词都必须 ≥1 次，否则说明本章缺了某一家。</li></ol>
+<p>这不是文献计量，只是一次<strong>结构自检</strong>：如果本章讲历史却一次都没提「戾气」，那它讲的就是别人的历史。</p></div></div>
+  <div class="slide-foot"><span>24 / 27</span><span>build</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">验证</div>
+                <div class="compact"><p>跑 <code>node code/main.js</code>，输出形如：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">正文（不含代码块）：6,3xx 汉字 · N 个二级小节 · M 行表格
+四家关键词：戾气 x / 卫气营血 y / 三焦 z / 湿热 w
+判断：四家各有着落</code></pre></div>
+<p><code>code/main.test.js</code> 钉住：汉字规模、二级节数、四组词各 ≥1、以及三条判据表存在。</p></div></div>
+  <div class="slide-foot"><span>25 / 27</span><span>verify</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ol><li><strong>史纲不能替代辨证。</strong> 本章给你的是「为什么有这套东西」，不是「这个病人属哪一层」。后者要回第 2、3 章的卫气营血与三焦。</li><li><strong>教材第 1 章只有 1.3 万字</strong>，四家的原著并未进入本课底本；本章凡引原文，只到篇名与句级，不做校勘。</li><li><strong>师承谱系被刻意省略。</strong> 谁师从谁、哪本书刻于哪年，对理解入口更换没有帮助，反而会让人误以为「历史是连续的」。</li><li><strong>「温病学派」不是铁板一块。</strong> 吴又可讲戾气，叶天士讲卫气营血，两者之间并没有直接师承；把他们串成一条线，是后人的教学整理。</li></ol>
+<blockquote><p><strong>免责声明：</strong> 本章为温病学史的框架分析（入口 / 分层 / 治法顺序三条判据），引文只到篇名与句级，不做版本校勘；教材底本与 <code>standards/wenbing/</code> 外源三书为唯一依据，不构成诊疗依据。</p></blockquote></div></div>
+  <div class="slide-foot"><span>26 / 27</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
+  <div class="slide-foot"><span>27 / 27</span><span>disclaimer</span></div>
+</section>
+</div>
+<div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>
+<script>/**
+ * [tcmP] figures.js —— 中医概念动画图（纯 SVG + rAF，无依赖）
+ *
+ * 自动挂载：文档里写
+ *     <div data-figure="wuxing-cycle"></div>
+ * 即可。支持悬停暂停；系统开启「减少动态效果」时渲染为静态帧。
+ *
+ * 与 ai-engineering-from-scratch 的 site/figures.js 同构（同样的 el/loop/registry 形态），
+ * 图目换成中医概念：
+ *   yin-yang-sigmoid    阴阳 → 二分类：sigmoid 决策边界扫过，样本左右归属翻转
+ *   wuxing-cycle        五行生克：相生正向流动 + 相克五角星流动
+ *   zangxiang-graph     藏象：脏腑 → 官窍 → 情志 的边逐步点亮
+ *   sizhen-fusion       四诊合参：四通道 → 融合层 → 证候输出
+ *   meridian-lookup     经络腧穴：KD-Tree 空间划分 + 最近邻查询
+ *   junchen-attention   君臣佐使：药味 → 权重矩阵高亮
+ */
+
+(function () {
+  'use strict';
+
+  const NS = 'http://www.w3.org/2000/svg';
+  const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ── SVG 小工具 ──
+  function el(name, attrs, kids) {
+    const e = document.createElementNS(NS, name);
+    for (const k in attrs || {}) e.setAttribute(k, attrs[k]);
+    (Array.isArray(kids) ? kids : kids ? [kids] : []).filter(Boolean).forEach((c) => e.appendChild(c));
+    return e;
+  }
+  const txt = (s) => document.createTextNode(s);
+
+  function label(x, y, s, opts) {
+    return el('text', Object.assign(
+      { x, y, 'font-family': 'var(--sans)', 'font-size': 12, fill: 'var(--muted)' },
+      opts || {}
+    ), [txt(s)]);
+  }
+  function mono(x, y, s, opts) {
+    return el('text', Object.assign(
+      { x, y, 'font-family': 'var(--mono)', 'font-size': 11, fill: 'var(--muted)', 'letter-spacing': '.1em' },
+      opts || {}
+    ), [txt(s)]);
+  }
+
+  function svgRoot(host, W, H, aria) {
+    const svg = el('svg', {
+      viewBox: `0 0 ${W} ${H}`, width: '100%', role: 'img', 'aria-label': aria || '',
+      style: 'display:block;max-width:100%;height:auto',
+    });
+    host.appendChild(svg);
+    return svg;
+  }
+
+  // 悬停暂停 + 时间归一化
+  function loop(host, fn, period, opts) {
+    period = period || 6400;
+    opts = opts || {};
+    let raf, paused = false, t0 = performance.now();
+    const onTick = (now) => {
+      if (!paused) fn((((now - t0) % period) / period));
+      raf = requestAnimationFrame(onTick);
+    };
+    host.addEventListener('mouseenter', () => { paused = true; });
+    host.addEventListener('mouseleave', () => { paused = false; });
+    if (REDUCED) { fn(opts.staticT == null ? 0.62 : opts.staticT); return function () {}; }
+    raf = requestAnimationFrame(onTick);
+    return () => cancelAnimationFrame(raf);
+  }
+
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const easeIO = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
+  const clamp01 = (x) => (x < 0 ? 0 : x > 1 ? 1 : x);
+  const sigmoid = (z) => 1 / (1 + Math.exp(-z));
+
+  const FIGURES = {};
+
+  /* ───────────────────── yin-yang-sigmoid ─────────────────────
+     阴阳 → 二分类。左侧散点：X 轴「寒热倾向」，输出 sigmoid 概率。
+     扫描线扫过阈值，样本随阈值的移动左右换边，右侧给出准确率。
+  */
+  FIGURES['yin-yang-sigmoid'] = function (host) {
+    const W = 720, H = 400, PAD = 54;
+    const svg = svgRoot(host, W, H, '阴阳二分类与 sigmoid 决策边界');
+    const plotW = W - PAD * 2, plotH = H - 150;
+
+    // 样本：12 条八纲典型证候（阴=0 阳=1）
+    const data = [
+      [-2.2, 0], [-1.8, 0], [-1.4, 0], [-1.1, 0], [-0.6, 0], [-0.2, 0],
+      [0.2, 1], [0.6, 1], [1.1, 1], [1.5, 1], [1.9, 1], [2.4, 1],
+    ];
+    const X = (v) => PAD + ((v + 3) / 6) * plotW;
+    const Y = (p) => H - 90 - p * plotH;
+
+    // 坐标轴
+    svg.appendChild(el('line', { x1: PAD, y1: H - 90, x2: W - PAD, y2: H - 90, stroke: 'var(--line)' }));
+    svg.appendChild(el('line', { x1: PAD, y1: H - 90, x2: PAD, y2: H - 90 - plotH, stroke: 'var(--line)' }));
+    svg.appendChild(mono(PAD, H - 72, '寒 / 阴 →'));
+    svg.appendChild(mono(W - PAD, H - 72, '← 热 / 阳', { 'text-anchor': 'end' }));
+    svg.appendChild(mono(8, PAD - 22, 'P(阳)'));
+    svg.appendChild(mono(W - PAD - 130, 26, 'sigmoid 决策边界'));
+
+    const curve = el('path', { d: '', fill: 'none', stroke: 'var(--jade)', 'stroke-width': 2.5 });
+    svg.appendChild(curve);
+    const threshLine = el('line', { stroke: 'var(--cinnabar)', 'stroke-dasharray': '5 4', 'stroke-width': 1.6 });
+    svg.appendChild(threshLine);
+
+    const pts = data.map(([x, y]) => {
+      const g = el('g', {});
+      const c = el('circle', { r: 6, cx: X(x), cy: H - 90 - 0.5 * plotH, fill: y ? 'var(--cinnabar)' : 'var(--jade)', opacity: 0.85 });
+      const cls = el('text', {
+        x: X(x), y: H - 90 - 0.5 * plotH + 4, 'text-anchor': 'middle',
+        'font-family': 'var(--sans)', 'font-size': 10, fill: '#fff',
+      }, [txt(y ? '阳' : '阴')]);
+      g.appendChild(c); g.appendChild(cls);
+      svg.appendChild(g);
+      return { x, y, c, cls };
+    });
+
+    const accText = label(PAD, 26, '', { fill: 'var(--ink)', 'font-size': 13 });
+    svg.appendChild(accText);
+
+    let pathD = '';
+    for (let i = 0; i <= 60; i += 1) {
+      const xv = -3 + (i / 60) * 6;
+      const p = sigmoid(1.6 * xv + 0.1);
+      pathD += `${i === 0 ? 'M' : 'L'}${X(xv).toFixed(1)},${Y(p).toFixed(1)}`;
+    }
+    curve.setAttribute('d', pathD);
+
+    loop(host, (t) => {
+      // 阈值在 0..1 之间来回扫
+      const thr = 0.15 + 0.7 * easeIO(1 - Math.abs(2 * t - 1));
+      const pThr = 0.1 + thr * 0.85;
+      const xThr = (Math.log(pThr / (1 - pThr)) - 0.1) / 1.6;
+      threshLine.setAttribute('x1', X(xThr));
+      threshLine.setAttribute('x2', X(xThr));
+      threshLine.setAttribute('y1', H - 90 - plotH - 6);
+      threshLine.setAttribute('y2', H - 90);
+
+      let correct = 0;
+      for (const p of pts) {
+        const prob = sigmoid(1.6 * p.x + 0.1);
+        const pred = prob >= pThr ? 1 : 0;
+        if (pred === p.y) correct += 1;
+        p.c.setAttribute('cy', Y(prob));
+        p.cls.setAttribute('y', Y(prob) + 4);
+        p.c.setAttribute('r', pred === p.y ? 7 : 5);
+        p.c.setAttribute('opacity', pred === p.y ? 0.92 : 0.32);
+        p.cls.setAttribute('opacity', pred === p.y ? 1 : 0.25);
+        // 判错的样本画一圈红
+        p.c.setAttribute('stroke', pred === p.y ? 'none' : 'var(--cinnabar)');
+        p.c.setAttribute('stroke-width', pred === p.y ? 0 : 2);
+      }
+      accText.textContent = `阈值 P=${pThr.toFixed(2)} · 准确率 ${correct}/${pts.length} = ${((correct / pts.length) * 100).toFixed(0)}%`;
+    }, 7200);
+  };
+
+  /* ───────────────────── wuxing-cycle ─────────────────────
+     五行生克。外圈相生（顺时针流动），内五角星相克。
+  */
+  FIGURES['wuxing-cycle'] = function (host) {
+    const W = 720, H = 440, cx = W / 2 - 70, cy = H / 2, R = 148;
+    const svg = svgRoot(host, W, H, '五行生克关系');
+    const names = ['木', '火', '土', '金', '水'];
+    const colors = ['var(--jade)', 'var(--cinnabar)', 'var(--gold)', '#8a6d3b', '#2a4d69'];
+    const node = names.map((_, i) => {
+      const a = -Math.PI / 2 + (i / 5) * Math.PI * 2;
+      return { x: cx + R * Math.cos(a), y: cy + R * Math.sin(a), a };
+    });
+
+    // 相生边（外圈，顺时针 木→火→土→金→水→木）
+    const sheng = node.map((n, i) => {
+      const m = node[(i + 1) % 5];
+      const p = el('path', {
+        d: `M${n.x},${n.y} Q${(n.x + m.x) / 2 + (cy - (n.y + m.y) / 2) * 0.16},${(n.y + m.y) / 2 + ((n.x + m.x) / 2 - cx) * 0.16} ${m.x},${m.y}`,
+        fill: 'none', stroke: 'var(--jade)', 'stroke-width': 1.6, opacity: 0.28,
+      });
+      svg.appendChild(p);
+      return p;
+    });
+    // 相克边（五角星）
+    const ke = node.map((n, i) => {
+      const m = node[(i + 2) % 5];
+      const p = el('line', {
+        x1: n.x, y1: n.y, x2: m.x, y2: m.y,
+        stroke: 'var(--cinnabar)', 'stroke-width': 1.4, 'stroke-dasharray': '4 4', opacity: 0.2,
+      });
+      svg.appendChild(p);
+      return p;
+    });
+
+    // 沿边流动的点
+    const flow = node.map((n, i) => {
+      const m = node[(i + 1) % 5];
+      const g = el('circle', { r: 4, fill: 'var(--jade)', cx: n.x, cy: n.y, opacity: 0 });
+      svg.appendChild(g);
+      return { g, from: n, to: m };
+    });
+
+    const nodes = node.map((n, i) => {
+      const g = el('g', {});
+      g.appendChild(el('circle', { cx: n.x, cy: n.y, r: 30, fill: '#fff', stroke: colors[i], 'stroke-width': 2 }));
+      g.appendChild(el('text', {
+        x: n.x, y: n.y + 8, 'text-anchor': 'middle',
+        'font-family': 'var(--serif)', 'font-size': 22, fill: colors[i],
+      }, [txt(names[i])]));
+      svg.appendChild(g);
+      return g;
+    });
+
+    // 右栏说明
+    svg.appendChild(mono(W - 190, 60, '相生 (outer)'));
+    svg.appendChild(label(W - 190, 82, '木→火→土→金→水→木', { fill: 'var(--jade)' }));
+    svg.appendChild(mono(W - 190, 130, '相克 (star)'));
+    svg.appendChild(label(W - 190, 152, '木克土 · 土克水 · 水克火', { fill: 'var(--cinnabar)' }));
+    svg.appendChild(label(W - 190, 170, '火克金 · 金克木', { fill: 'var(--cinnabar)' }));
+    svg.appendChild(mono(W - 190, 220, '建模要点'));
+    svg.appendChild(label(W - 190, 242, '5 类 + 有向约束', { fill: 'var(--ink)' }));
+    svg.appendChild(label(W - 190, 262, '纯 softmax 会丢掉', { fill: 'var(--muted)' }));
+    svg.appendChild(label(W - 190, 280, '全部关系信息', { fill: 'var(--muted)' }));
+
+    const capt = label(W - 190, H - 30, '', { fill: 'var(--ink)' });
+    svg.appendChild(capt);
+
+    loop(host, (t) => {
+      const phase = (t * 5) % 5;
+      for (let i = 0; i < 5; i += 1) {
+        const f = flow[i];
+        const local = clamp01(phase - i);
+        const k = easeIO(local);
+        f.g.setAttribute('cx', lerp(f.from.x, f.to.x, k));
+        f.g.setAttribute('cy', lerp(f.from.y, f.to.y, k));
+        f.g.setAttribute('opacity', phase - i >= 0 && phase - i <= 1 ? 0.95 : 0);
+        sheng[i].setAttribute('opacity', phase - i >= 0 && phase - i <= 1 ? 0.75 : 0.28);
+        const keOn = phase - i >= 0 && phase - i <= 1.4;
+        ke[i].setAttribute('opacity', keOn ? 0.55 : 0.2);
+      }
+      const active = Math.floor(phase) % 5;
+      nodes.forEach((g, i) => g.querySelector('circle').setAttribute('stroke-width', i === active ? 4 : 2));
+      capt.textContent = `当前传导：${names[active]} → ${names[(active + 1) % 5]}（生） / ${names[active]} 克 ${names[(active + 2) % 5]}`;
+    }, 7000);
+  };
+
+  /* ───────────────────── zangxiang-graph ─────────────────────
+     藏象：五脏 → 官窍 → 情志，边按序点亮。
+  */
+  FIGURES['zangxiang-graph'] = function (host) {
+    const W = 720, H = 430;
+    const svg = svgRoot(host, W, H, '藏象学说的脏腑-官窍-情志关系图');
+
+    const zang = [
+      { n: '肝', x: 110, y: 100, qiao: ['目'], zhi: '怒' },
+      { n: '心', x: 110, y: 210, qiao: ['舌'], zhi: '喜' },
+      { n: '脾', x: 110, y: 320, qiao: ['口'], zhi: '思' },
+      { n: '肺', x: 610, y: 100, qiao: ['鼻'], zhi: '悲' },
+      { n: '肾', x: 610, y: 210, qiao: ['耳'], zhi: '恐' },
+    ];
+    const edges = [];
+
+    for (const z of zang) {
+      const g = el('g', {});
+      g.appendChild(el('circle', { cx: z.x, cy: z.y, r: 26, fill: 'var(--cinnabar-soft)', stroke: 'var(--cinnabar)', 'stroke-width': 1.6 }));
+      g.appendChild(el('text', { x: z.x, y: z.y + 8, 'text-anchor': 'middle', 'font-family': 'var(--serif)', 'font-size': 20, fill: 'var(--cinnabar)' }, [txt(z.n)]));
+      svg.appendChild(g);
+
+      const qx = W / 2 + (z.x < 300 ? -40 : 40);
+      g.appendChild(el('line', { x1: z.x + (z.x < 300 ? 26 : -26), y1: z.y, x2: qx - (z.x < 300 ? 22 : -22), y2: z.y, stroke: 'var(--line)', 'stroke-width': 1.4 }));
+
+      const qg = el('g', {});
+      qg.appendChild(el('rect', { x: qx - 22, y: z.y - 14, width: 44, height: 28, rx: 6, fill: 'var(--jade-soft)', stroke: 'var(--jade)', 'stroke-width': 1.3 }));
+      qg.appendChild(el('text', { x: qx, y: z.y + 6, 'text-anchor': 'middle', 'font-family': 'var(--serif)', 'font-size': 16, fill: 'var(--jade)' }, [txt(z.qiao[0])]));
+      svg.appendChild(qg);
+
+      const zx = W - 110;
+      g.appendChild(el('line', { x1: qx + 22, y1: z.y, x2: zx - 24, y2: z.y, stroke: 'var(--line)', 'stroke-width': 1.4 }));
+      const zg = el('g', {});
+      zg.appendChild(el('circle', { cx: zx, cy: z.y, r: 22, fill: '#fdf1dd', stroke: 'var(--gold)', 'stroke-width': 1.3 }));
+      zg.appendChild(el('text', { x: zx, y: z.y + 6, 'text-anchor': 'middle', 'font-family': 'var(--serif)', 'font-size': 16, fill: 'var(--gold)' }, [txt(z.zhi)]));
+      svg.appendChild(zg);
+
+      edges.push({ zy: z.y, e1: g.querySelector('line'), e2: g.querySelectorAll('line')[1], qg, zg });
+    }
+
+    svg.appendChild(mono(110 - 30, 40, '藏 / 五藏'));
+    svg.appendChild(mono(W / 2 - 30, 40, '象 / 官窍'));
+    svg.appendChild(mono(W - 110 - 30, 40, '情志'));
+    const capt = label(20, H - 14, '', { fill: 'var(--ink)' });
+    svg.appendChild(capt);
+
+    loop(host, (t) => {
+      const step = t * 5;
+      edges.forEach((e, i) => {
+        const on = step >= i;
+        e.e1.setAttribute('stroke', on ? 'var(--jade)' : 'var(--line)');
+        e.e2.setAttribute('stroke', on ? 'var(--gold)' : 'var(--line)');
+        e.qg.setAttribute('opacity', on ? 1 : 0.35);
+        e.zg.setAttribute('opacity', on ? 1 : 0.35);
+      });
+      const cur = zang[Math.min(4, Math.floor(step))];
+      capt.textContent = cur ? `点亮中：${cur.n} 开窍于 ${cur.qiao[0]}，在志为${cur.zhi}` : '';
+    }, 6200, { staticT: 0.99 });
+  };
+
+  /* ───────────────────── sizhen-fusion ─────────────────────
+     四诊合参：四通道 → 融合层 → 证候。演示模态缺失时的降级。
+  */
+  FIGURES['sizhen-fusion'] = function (host) {
+    const W = 720, H = 380;
+    const svg = svgRoot(host, W, H, '四诊合参的多模态融合与模态缺失降级');
+    const chans = [
+      { n: '望', d: '舌象 / 面色', y: 60 },
+      { n: '闻', d: '语声 / 气息', y: 130 },
+      { n: '问', d: '主诉 / 现病史', y: 200 },
+      { n: '切', d: '脉搏波', y: 270 },
+    ];
+    const fx = 330, fy = 165;
+    const outx = 600;
+
+    const fxG = el('g', {});
+    fxG.appendChild(el('rect', { x: fx - 52, y: fy - 46, width: 104, height: 92, rx: 10, fill: '#fff', stroke: 'var(--jade)', 'stroke-width': 2 }));
+    fxG.appendChild(el('text', { x: fx, y: fy - 14, 'text-anchor': 'middle', 'font-family': 'var(--serif)', 'font-size': 15, fill: 'var(--jade)' }, [txt('融合层')]));
+    fxG.appendChild(el('text', { x: fx, y: fy + 8, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--muted)' }, [txt('交叉注意力')]));
+    fxG.appendChild(el('text', { x: fx, y: fy + 26, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--muted)' }, [txt('+ 缺失掩码')]));
+    svg.appendChild(fxG);
+
+    const outG = el('g', {});
+    outG.appendChild(el('rect', { x: outx - 46, y: fy - 32, width: 92, height: 64, rx: 10, fill: 'var(--cinnabar-soft)', stroke: 'var(--cinnabar)', 'stroke-width': 1.6 }));
+    outG.appendChild(el('text', { x: outx, y: fy - 6, 'text-anchor': 'middle', 'font-family': 'var(--serif)', 'font-size': 15, fill: 'var(--cinnabar)' }, [txt('证候')]));
+    outG.appendChild(el('text', { x: outx, y: fy + 14, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--muted)' }, [txt('带置信度')]));
+    svg.appendChild(outG);
+
+    svg.appendChild(el('line', { x1: fx + 52, y1: fy, x2: outx - 46, y2: fy, stroke: 'var(--cinnabar)', 'stroke-width': 1.6 }));
+
+    const inG = chans.map((c) => {
+      const g = el('g', {});
+      g.appendChild(el('rect', { x: 24, y: c.y - 24, width: 150, height: 48, rx: 8, fill: '#fff', stroke: 'var(--line)', 'stroke-width': 1.4 }));
+      g.appendChild(el('text', { x: 40, y: c.y - 2, 'font-family': 'var(--serif)', 'font-size': 15, fill: 'var(--ink)' }, [txt(c.n + '诊')]));
+      g.appendChild(el('text', { x: 40, y: c.y + 16, 'font-size': 11, fill: 'var(--muted)' }, [txt(c.d)]));
+      svg.appendChild(g);
+      const path = el('path', {
+        d: `M174,${c.y} C 250,${c.y} 260,${fy} ${fx - 52},${fy}`,
+        fill: 'none', stroke: 'var(--jade)', 'stroke-width': 1.6, opacity: 0.22,
+      });
+      svg.appendChild(path);
+      const dot = el('circle', { r: 4, fill: 'var(--jade)', opacity: 0 });
+      svg.appendChild(dot);
+      return { g, path, dot, y: c.y };
+    });
+
+    const capt = label(24, H - 16, '', { fill: 'var(--ink)' });
+    svg.appendChild(capt);
+
+    // 循环：全模态 → 缺闻诊 → 缺闻+切 → 恢复
+    const phases = [[1, 1, 1, 1], [1, 0, 1, 1], [1, 0, 1, 0], [1, 1, 1, 1]];
+    loop(host, (t) => {
+      const idx = Math.min(phases.length - 1, Math.floor(t * phases.length));
+      const mask = phases[idx];
+      const missing = [];
+      mask.forEach((m, i) => { if (!m) missing.push(chans[i].n); });
+
+      inG.forEach((c, i) => {
+        const on = mask[i] === 1;
+        c.g.style.opacity = on ? 1 : 0.3;
+        c.path.setAttribute('stroke', on ? 'var(--jade)' : 'var(--line)');
+        c.path.setAttribute('stroke-dasharray', on ? 'none' : '4 4');
+        c.path.setAttribute('opacity', on ? 0.55 : 0.25);
+        const local = clamp01(t * 4 - idx);
+        c.dot.setAttribute('cx', lerp(174, fx - 52, easeIO(local)));
+        c.dot.setAttribute('cy', lerp(c.y, fy, easeIO(local)));
+        c.dot.setAttribute('opacity', on ? 0.95 : 0);
+      });
+
+      const conf = 0.62 + 0.1 * mask.filter(Boolean).length;
+      outG.style.opacity = 0.4 + 0.6 * conf;
+      capt.textContent = missing.length
+        ? `模态缺失：缺 ${missing.join('、')} → 置信度降至 ${(conf * 100).toFixed(0)}%，系统须显式降级而非静默猜测`
+        : `四诊齐备 → 置信度 ${(conf * 100).toFixed(0)}%`;
+    }, 8800, { staticT: 0.35 });
+  };
+
+  /* ───────────────────── meridian-lookup ─────────────────────
+     腧穴检索：KD-Tree 空间划分 + 最近邻查询。
+  */
+  FIGURES['meridian-lookup'] = function (host) {
+    const W = 720, H = 400, PAD = 40;
+    const svg = svgRoot(host, W, H, '腧穴的空间划分与最近邻检索');
+    const plotW = W - PAD * 2 - 30, plotH = H - 110;
+
+    // 模拟体表腧穴点集（合谷、内关、足三里、三阴交等 18 穴）
+    let seed = 20261012;
+    const rnd = () => ((seed = (seed * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff);
+    const pts = Array.from({ length: 18 }, () => ({ x: PAD + 30 + rnd() * (plotW - 60), y: PAD + 20 + rnd() * (plotH - 40) }));
+
+    // KD-Tree 递归划分线
+    const lines = [];
+    (function build(list, depth) {
+      if (list.length < 2) return;
+      const axis = depth % 2;
+      const sorted = list.slice().sort((a, b) => (axis ? a.y - b.y : a.x - b.x));
+      const med = sorted[Math.floor(sorted.length / 2)];
+      if (axis) {
+        const minX = Math.min(...list.map((p) => p.x));
+        const maxX = Math.max(...list.map((p) => p.x));
+        lines.push({ x1: minX, y1: med.y, x2: maxX, y2: med.y, depth });
+        build(list.filter((p) => p.y < med.y), depth + 1);
+        build(list.filter((p) => p.y >= med.y), depth + 1);
+      } else {
+        const minY = Math.min(...list.map((p) => p.y));
+        const maxY = Math.max(...list.map((p) => p.y));
+        lines.push({ x1: med.x, y1: minY, x2: med.x, y2: maxY, depth });
+        build(list.filter((p) => p.x < med.x), depth + 1);
+        build(list.filter((p) => p.x >= med.x), depth + 1);
+      }
+    })(pts, 0);
+
+    const lineEls = lines.map((l) => {
+      const e = el('line', { x1: l.x1, y1: l.y1, x2: l.x2, y2: l.y2, stroke: 'var(--line)', 'stroke-width': 1, opacity: 0 });
+      svg.appendChild(e);
+      return { e, depth: l.depth };
+    });
+
+    const dotEls = pts.map((p, i) => {
+      const c = el('circle', { cx: p.x, cy: p.y, r: 4.5, fill: 'var(--jade)', opacity: 0.75 });
+      svg.appendChild(c);
+      const t = el('text', { x: p.x + 7, y: p.y + 4, 'font-size': 10, fill: 'var(--muted)', opacity: 0 });
+      t.appendChild(txt(`穴${String(i + 1).padStart(2, '0')}`));
+      svg.appendChild(t);
+      return { c, t, p };
+    });
+
+    const query = el('circle', { r: 8, fill: 'none', stroke: 'var(--cinnabar)', 'stroke-width': 2.2 });
+    svg.appendChild(query);
+    const ring = el('circle', { r: 0, fill: 'none', stroke: 'var(--cinnabar)', 'stroke-width': 1, 'stroke-dasharray': '3 3' });
+    svg.appendChild(ring);
+    const link = el('line', { stroke: 'var(--cinnabar)', 'stroke-width': 1.6, 'stroke-dasharray': '4 3' });
+    svg.appendChild(link);
+
+    const capt = label(PAD, H - 20, '', { fill: 'var(--ink)' });
+    svg.appendChild(capt);
+
+    loop(host, (t) => {
+      // 查询点沿弧线游走
+      const ang = t * Math.PI * 2;
+      const qx = PAD + 30 + plotW / 2 + Math.cos(ang) * plotW * 0.33;
+      const qy = PAD + 20 + plotH / 2 + Math.sin(ang) * plotH * 0.32;
+      query.setAttribute('cx', qx);
+      query.setAttribute('cy', qy);
+
+      let best = null;
+      let bestD = Infinity;
+      for (const d of dotEls) {
+        const dd = (d.p.x - qx) ** 2 + (d.p.y - qy) ** 2;
+        if (dd < bestD) { bestD = dd; best = d; }
+        d.c.setAttribute('r', 4.5);
+        d.c.setAttribute('fill', 'var(--jade)');
+        d.t.setAttribute('opacity', 0);
+      }
+      const dist = Math.sqrt(bestD);
+      link.setAttribute('x1', qx); link.setAttribute('y1', qy);
+      link.setAttribute('x2', best.p.x); link.setAttribute('y2', best.p.y);
+      ring.setAttribute('cx', qx); ring.setAttribute('cy', qy);
+      ring.setAttribute('r', dist);
+      best.c.setAttribute('r', 8);
+      best.c.setAttribute('fill', 'var(--cinnabar)');
+      best.t.setAttribute('opacity', 1);
+
+      const step = clamp01(t * 3);
+      lineEls.forEach((l) => l.e.setAttribute('opacity', step > l.depth / 6 ? (0.5 - l.depth * 0.06) : 0));
+
+      capt.textContent = `查询点 → 最近腧穴 ${best.t.textContent} · 平面距离 ${dist.toFixed(1)}px（真实体表须改测地距离）`;
+    }, 11000, { staticT: 0.2 });
+  };
+
+  /* ───────────────────── junchen-attention ─────────────────────
+     君臣佐使 → 注意力权重。列 = 药味，行为权重分配。
+  */
+  FIGURES['junchen-attention'] = function (host) {
+    const W = 720, H = 380;
+    const svg = svgRoot(host, W, H, '君臣佐使的注意力权重分配');
+
+    const herbs = ['桂枝', '芍药', '生姜', '大枣', '甘草'];
+    const roles = ['君', '臣', '佐', '使'];
+    const weights = [
+      [0.52, 0.30, 0.08, 0.06, 0.04],
+      [0.18, 0.44, 0.20, 0.12, 0.06],
+      [0.08, 0.16, 0.40, 0.24, 0.12],
+      [0.04, 0.08, 0.18, 0.32, 0.38],
+    ];
+
+    const GX = 110, GY = 60, CW = 84, CH = 52;
+    svg.appendChild(mono(GX, 34, '方剂：桂枝汤（示例）'));
+
+    herbs.forEach((h, j) => {
+      svg.appendChild(el('text', {
+        x: GX + j * CW + CW / 2, y: GY - 10, 'text-anchor': 'middle',
+        'font-family': 'var(--serif)', 'font-size': 14, fill: 'var(--ink)',
+      }, [txt(h)]));
+    });
+    roles.forEach((r, i) => {
+      svg.appendChild(el('text', {
+        x: GX - 22, y: GY + i * CH + CH / 2 + 6, 'text-anchor': 'middle',
+        'font-family': 'var(--serif)', 'font-size': 16, fill: 'var(--cinnabar)',
+      }, [txt(r)]));
+    });
+
+    const cells = [];
+    for (let i = 0; i < roles.length; i += 1) {
+      for (let j = 0; j < herbs.length; j += 1) {
+        const r = el('rect', {
+          x: GX + j * CW + 3, y: GY + i * CH + 3, width: CW - 6, height: CH - 6, rx: 6,
+          fill: 'var(--jade)', opacity: 0,
+        });
+        svg.appendChild(r);
+        const tx = el('text', {
+          x: GX + j * CW + CW / 2, y: GY + i * CH + CH / 2 + 5, 'text-anchor': 'middle',
+          'font-family': 'var(--mono)', 'font-size': 12, fill: 'var(--ink)', opacity: 0,
+        });
+        tx.appendChild(txt(weights[i][j].toFixed(2)));
+        svg.appendChild(tx);
+        cells.push({ r, tx, w: weights[i][j], i, j });
+      }
+    }
+
+    // 右侧：软化的权重条
+    const bx = GX + herbs.length * CW + 40;
+    svg.appendChild(mono(bx, 34, '行归一化 (softmax)'));
+    const bars = roles.map((r, i) => {
+      const max = Math.max(...weights[i]);
+      const w = Math.max(...weights[i]);
+      const g = el('g', {});
+      g.appendChild(el('text', { x: bx, y: GY + i * 44 + 10, 'font-size': 12, fill: 'var(--muted)' }, [txt(r + ' 最大: ' + max.toFixed(2))]));
+      const bg = el('rect', { x: bx, y: GY + i * 44 + 18, width: 180, height: 8, rx: 4, fill: 'var(--paper-2)' });
+      g.appendChild(bg);
+      const fg = el('rect', { x: bx, y: GY + i * 44 + 18, width: 0, height: 8, rx: 4, fill: 'var(--jade)' });
+      g.appendChild(fg);
+      svg.appendChild(g);
+      return { fg, w: w, max };
+    });
+
+    svg.appendChild(label(20, H - 40, '结构先验：君药权重最大 → 可作为注意力掩码，让模型学不到"反结构"的配伍', { fill: 'var(--muted)' }));
+    const capt = label(20, H - 16, '', { fill: 'var(--ink)' });
+    svg.appendChild(capt);
+
+    loop(host, (t) => {
+      const focusRow = Math.floor(t * 4) % 4;
+      const local = clamp01(t * 4 - Math.floor(t * 4));
+      cells.forEach((c) => {
+        const on = c.i === focusRow;
+        c.r.setAttribute('opacity', on ? c.w * (0.55 + 0.45 * local) : c.w * 0.14);
+        c.tx.setAttribute('opacity', on ? 1 : 0.25);
+      });
+      bars.forEach((b, i) => {
+        b.fg.setAttribute('width', i === focusRow ? 180 * (b.max) * (0.5 + 0.5 * local) : 180 * b.max * 0.35);
+      });
+      capt.textContent = `当前角色：${roles[focusRow]} · 权重最高者为 ${herbs[weights[focusRow].indexOf(Math.max(...weights[focusRow]))]}`;
+    }, 8000, { staticT: 0.1 });
+  };
+
+  /* ───────────────────── 自动挂载 ───────────────────── */
+  function mount(root) {
+    const hosts = (root || document).querySelectorAll('[data-figure]');
+    for (const host of hosts) {
+      if (host.dataset.figureMounted === '1') continue;
+      const fn = FIGURES[host.dataset.figure];
+      if (!fn) {
+        host.innerHTML = `<p class="muted small">未知图形：<code>${host.dataset.figure}</code></p>`;
+        host.dataset.figureMounted = '1';
+        continue;
+      }
+      host.classList.add('figure');
+      fn(host);
+      host.dataset.figureMounted = '1';
+    }
+  }
+
+  window.TCMFigures = { FIGURES, mount };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => mount());
+  } else {
+    mount();
+  }
+  // 单页内动态插入的图形（章节页异步渲染）也能挂上
+  new MutationObserver(() => mount()).observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+<script>
+(function(){
+  const deck=document.getElementById('deck');
+  const slides=[...document.querySelectorAll('.slide')];
+  let i=0;
+
+  // ── 单帧模式：?shot=N 只渲染第 N 张，供无头浏览器逐帧截图 ──
+  // 截图器需要一张「干净的、正好一屏」的画面，所以这里藏掉其余幻灯片、
+  // 关掉滚动吸附、去掉 HUD，并在 title 上打就绪标记（渲染完成前截图会得到空白）。
+  const shot=new URLSearchParams(location.search).get('shot');
+  if(shot!==null){
+    const n=Math.max(0,Math.min(slides.length-1,Number(shot)||0));
+    slides.forEach((s,idx)=>{ if(idx!==n) s.style.display='none'; });
+    deck.style.overflow='hidden';
+    deck.style.scrollSnapType='none';
+    const hud=document.getElementById('hud');
+    if(hud) hud.style.display='none';
+    const target=slides[n];
+    if(target){ target.style.borderBottom='0'; target.scrollIntoView({block:'start'}); }
+    document.title='SHOT_READY '+n+' of '+slides.length;
+    if(window.TCMFigures)window.TCMFigures.mount(document);
+    // 只读视图：不绑键盘与点击，避免截图过程中页面状态改变
+    return;
+  }
+
+  function go(n){i=Math.max(0,Math.min(slides.length-1,n));slides[i].scrollIntoView();}
+  addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();go(i+1);}
+    else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(i-1);}
+    else if(e.key==='Home'){e.preventDefault();go(0);}
+    else if(e.key==='End'){e.preventDefault();go(slides.length-1);}
+    else if(e.key==='p'||e.key==='P'){e.preventDefault();print();}
+  });
+  deck.addEventListener('click',e=>{if(e.target.closest('a'))return;go(i+1);});
+  const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)i=+en.target.dataset.i;});},{root:deck,threshold:.6});
+  slides.forEach(s=>io.observe(s));
+  if(window.TCMFigures)window.TCMFigures.mount(document);
+})();
+</script>
+</body>
+</html>

@@ -4,9 +4,9 @@
  "note": "讲 → 教学章 → 教材章 三线挂接。needs-segmentation 表示讲数多于教学章数，未强行分配（不许平摊冒充挂接）；no-textbook 表示该课没有教材稿。",
  "totals": {
   "courses": 189,
-  "lectures": 2447,
+  "lectures": 2449,
   "linkedCourses": 142,
-  "linkedLectures": 2230,
+  "linkedLectures": 2232,
   "needsSegmentation": [
    "07-shanghanlun",
    "06-zhongyi-zhenggu-xue"
@@ -6307,12 +6307,12 @@
    "title": "温病学",
    "semester": 5,
    "videoStatus": "platform",
-   "lectures": 10,
+   "lectures": 11,
    "teachingChapters": 11,
    "textbookChapters": 12,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 7,
+   "linkedLectures": 8,
    "unlinkedLectures": 3,
    "rows": [
     {
@@ -6321,7 +6321,10 @@
      "durationSec": 556,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 1,
+      "title": "温病不是「另一类伤寒」，是一套换了入口的病"
+     },
      "textbook": [
       {
        "no": 9,
@@ -6339,7 +6342,10 @@
      "durationSec": 655,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 2,
+      "title": "卫气营血不是四个格子，是一条四级的治法阶梯"
+     },
      "textbook": [
       {
        "no": 4,
@@ -6357,7 +6363,10 @@
      "durationSec": 161,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 3,
+      "title": "三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝"
+     },
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -6369,7 +6378,10 @@
      "durationSec": 219,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 4,
+      "title": "「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证"
+     },
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -6381,7 +6393,10 @@
      "durationSec": 679,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 5,
+      "title": "暑温与湿温：不是两种病，是「暑兼湿热」的两端"
+     },
      "textbook": [
       {
        "no": 9,
@@ -6399,7 +6414,10 @@
      "durationSec": 214,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 6,
+      "title": "凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论"
+     },
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -6411,7 +6429,10 @@
      "durationSec": 200,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 7,
+      "title": "温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度"
+     },
      "textbook": [
       {
        "no": 4,
@@ -6429,7 +6450,10 @@
      "durationSec": 166,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 8,
+      "title": "治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例"
+     },
      "textbook": [
       {
        "no": 2,
@@ -6447,7 +6471,10 @@
      "durationSec": 208,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 9,
+      "title": "温病书里用得最多的不是清热药，是人参：34 方 / 19.1%"
+     },
      "textbook": [
       {
        "no": 9,
@@ -6465,7 +6492,10 @@
      "durationSec": 528,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 10,
+      "title": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型"
+     },
      "textbook": [
       {
        "no": 4,
@@ -6476,6 +6506,27 @@
      "linkedBy": "unit",
      "keyword": null,
      "unitEvidence": "unit-body:《温疫论》没有病原体"
+    },
+    {
+     "lectureNo": 11,
+     "title": "温病学的历史不是人名表，是四次「入口」的更换",
+     "durationSec": 493,
+     "cues": 0,
+     "source": "platform",
+     "teaching": {
+      "no": 11,
+      "title": "温病学的历史不是人名表，是四次「入口」的更换"
+     },
+     "textbook": [
+      {
+       "no": 1,
+       "title": "温病学发展简史",
+       "file": "textbooks/01-zhongyi/09-wenbing-xue/01-第1章-温病学发展简史.md"
+      }
+     ],
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:温病学的历史不是人名表"
     }
    ]
   },
@@ -25683,12 +25734,12 @@
    "title": "外科护理学",
    "semester": 5,
    "videoStatus": "platform",
-   "lectures": 13,
+   "lectures": 14,
    "teachingChapters": 14,
    "textbookChapters": 18,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 8,
+   "linkedLectures": 9,
    "unlinkedLectures": 5,
    "rows": [
     {
@@ -25697,7 +25748,10 @@
      "durationSec": 61,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 1,
+      "title": "外科护理的分界线，划在\"谁作决定\"而不是\"谁做的事多\""
+     },
      "textbook": [
       {
        "no": 1,
@@ -25715,7 +25769,10 @@
      "durationSec": 60,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 2,
+      "title": "围手术期不是三段流程，而是一条\"基线—偏离—复核\"的链"
+     },
      "textbook": [
       {
        "no": 1,
@@ -25733,7 +25790,10 @@
      "durationSec": 63,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 3,
+      "title": "记录的用处不在证明做过，而在让别人能重做一遍"
+     },
      "textbook": [
       {
        "no": 3,
@@ -25751,7 +25811,10 @@
      "durationSec": 62,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 4,
+      "title": "防控的分水岭不在消毒的浓度，在\"这条通路是谁在什么条件下打开的\""
+     },
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -25763,7 +25826,10 @@
      "durationSec": 62,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 5,
+      "title": "并发症不是\"出事了才处理\"，是四个每天都在发生的漏项"
+     },
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -25775,7 +25841,10 @@
      "durationSec": 58,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 6,
+      "title": "腹部术后的第一判断不是疼不疼，而是\"通没通\""
+     },
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -25787,7 +25856,10 @@
      "durationSec": 59,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 7,
+      "title": "神经外科的观察窗只有几分钟，记录必须能被下一个人接着读"
+     },
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -25799,7 +25871,10 @@
      "durationSec": 59,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 8,
+      "title": "胸科术后，呼吸与循环不是两个系统，而是一件事的两面"
+     },
      "textbook": [
       {
        "no": 5,
@@ -25817,7 +25892,10 @@
      "durationSec": 59,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 9,
+      "title": "泌尿外科的护理主线，是让\"出得来\"这件事可被计量"
+     },
      "textbook": [
       {
        "no": 12,
@@ -25835,7 +25913,10 @@
      "durationSec": 58,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 10,
+      "title": "骨科的两难写在同一个动作里：不动会僵，动早了会移位"
+     },
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -25847,7 +25928,10 @@
      "durationSec": 61,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 11,
+      "title": "血管与烧伤共用一个判据：这块组织还有没有血供"
+     },
      "textbook": [
       {
        "no": 13,
@@ -25865,7 +25949,10 @@
      "durationSec": 62,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 12,
+      "title": "手术室的安全靠三个时点，复苏期的安全靠每一次比较"
+     },
      "textbook": [
       {
        "no": 1,
@@ -25883,7 +25970,10 @@
      "durationSec": 61,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 13,
+      "title": "质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险"
+     },
      "textbook": [
       {
        "no": 1,
@@ -25894,6 +25984,27 @@
      "linkedBy": "unit",
      "keyword": null,
      "unitEvidence": "unit-body:质量指标先定口径"
+    },
+    {
+     "lectureNo": 14,
+     "title": "技术的对错不在动作漂亮，在边界守没守住",
+     "durationSec": 1548,
+     "cues": 0,
+     "source": "platform",
+     "teaching": {
+      "no": 14,
+      "title": "技术的对错不在动作漂亮，在边界守没守住"
+     },
+     "textbook": [
+      {
+       "no": 1,
+       "title": "外科护理学概述",
+       "file": "textbooks/05-huli/08-waike-huli-xue/01-第1章-外科护理学概述.md"
+      }
+     ],
+     "linkedBy": "unit",
+     "keyword": null,
+     "unitEvidence": "unit-body:技术的对错不在动作漂亮"
     }
    ]
   },

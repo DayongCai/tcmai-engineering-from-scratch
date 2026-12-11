@@ -7,11 +7,11 @@
 |---|---|
 | 课程（有 course.yaml） | 189 |
 | 章 | 2173 |
-| 成片齐（rendered） | **2169** |
+| 成片齐（rendered） | **2171** |
 | 部分（partial） | 0 |
-| 无（missing） | 4 |
-| 实测时长合计 | 253:58（254.0 小时） |
-| 成片字节合计 | 22.78 GB |
+| 无（missing） | 2 |
+| 实测时长合计 | 254:32（254.5 小时） |
+| 成片字节合计 | 22.83 GB |
 
 ## 逐课
 
@@ -25,7 +25,7 @@
 | 内经选读 `01-zhongyi/06-neijing-xuandu` | 01-zhongyi | 3 | 10 | 10 | 0 | 0 | 0:39 | 55 MB |
 | 伤寒论 `01-zhongyi/07-shanghanlun` | 01-zhongyi | 4 | 12 | 12 | 0 | 0 | 0:45 | 60 MB |
 | 金匮要略 `01-zhongyi/08-jingui-yaolue` | 01-zhongyi | 5 | 24 | 24 | 0 | 0 | 5:44 | 488 MB |
-| 温病学 `01-zhongyi/09-wenbing-xue` | 01-zhongyi | 5 | 11 | 10 | 0 | 1 | 0:60 | 90 MB |
+| 温病学 `01-zhongyi/09-wenbing-xue` | 01-zhongyi | 5 | 11 | 11 | 0 | 0 | 1:08 | 103 MB |
 | 中医内科学 `01-zhongyi/10-zhongyi-neike-xue` | 01-zhongyi | 5 | 14 | 14 | 0 | 0 | 4:38 | 431 MB |
 | 中医外科学 `01-zhongyi/11-zhongyi-waike-xue` | 01-zhongyi | 6 | 13 | 13 | 0 | 0 | 0:19 | 23 MB |
 | 中医妇科学 `01-zhongyi/12-zhongyi-fuke-xue` | 01-zhongyi | 6 | 13 | 13 | 0 | 0 | 0:18 | 21 MB |
@@ -107,7 +107,7 @@
 | 中医养生学 `05-huli/05-zhongyi-yangsheng-xue` | 05-huli | 3 | 8 | 8 | 0 | 0 | 0:08 | 9 MB |
 | 中医心理学 `05-huli/06-zhongyi-xinli-xue` | 05-huli | 4 | 8 | 8 | 0 | 0 | 0:08 | 9 MB |
 | 内科护理学 `05-huli/07-neike-huli-xue` | 05-huli | 5 | 14 | 14 | 0 | 0 | 0:15 | 17 MB |
-| 外科护理学 `05-huli/08-waike-huli-xue` | 05-huli | 5 | 14 | 13 | 0 | 1 | 0:13 | 15 MB |
+| 外科护理学 `05-huli/08-waike-huli-xue` | 05-huli | 5 | 14 | 14 | 0 | 0 | 0:39 | 55 MB |
 | 妇产科护理学 `05-huli/09-fuchanke-huli-xue` | 05-huli | 6 | 16 | 16 | 0 | 0 | 0:16 | 18 MB |
 | 儿科护理学 `05-huli/10-erke-huli-xue` | 05-huli | 6 | 15 | 15 | 0 | 0 | 0:15 | 17 MB |
 | 社区护理学 `05-huli/11-shequ-huli-xue` | 05-huli | 6 | 8 | 8 | 0 | 0 | 0:08 | 9 MB |
