@@ -1,6 +1,5 @@
 {
  "$generated": "node scripts/audit_four_layers.js",
- "at": "2026-12-11T05:16:48.655Z",
  "totals": {
   "subjects": 189,
   "chapters": 2173,
@@ -12,7 +11,7 @@
   "quizBad": 0,
   "quizMissing": 0,
   "checkTotal": 7267,
-  "grounded": 7159,
+  "grounded": 7191,
   "rendered": 2171,
   "durationSec": 916291.8100000002,
   "noUnits": 0,
@@ -20,7 +19,7 @@
   "structural": 17,
   "thin": 0,
   "lowQuiz": 0,
-  "lowGround": 2,
+  "lowGround": 0,
   "videoGap": 1
  },
  "rows": [
@@ -48,7 +47,7 @@
    "quizMissing": 0,
    "quizBad": 0,
    "checkTotal": 48,
-   "grounded": 32,
+   "grounded": 46,
    "minExplain": 49,
    "rendered": 10,
    "durationSec": 6423.66,
@@ -56,49 +55,10 @@
    "ratio": 0.5258052220316372,
    "unitsPerCh": 5.833333333333333,
    "qPerCh": 7,
-   "groundRate": 0.6666666666666666,
+   "groundRate": 0.9583333333333334,
    "videoRate": 0.8333333333333334,
    "gaps": [
-    "接地 67%",
     "视频缺 2"
-   ]
-  },
-  {
-   "dept": "08-wuguan",
-   "slug": "04-yanke-guangxue-yanguang",
-   "title": "眼科光学验光",
-   "unitDir": "own",
-   "unitResolvedDir": "04-yanke-guangxue-yanguang",
-   "unitOrigin": "04-yanke-guangxue-yanguang",
-   "unitCands": null,
-   "structural": false,
-   "units": 40,
-   "unitHanzi": 19335,
-   "unitChapters": 8,
-   "chapters": 8,
-   "targetChapters": 8,
-   "docHanzi": 56148,
-   "quizTotal": 74,
-   "byStage": {
-    "pre": 14,
-    "check": 44,
-    "post": 16
-   },
-   "quizMissing": 0,
-   "quizBad": 0,
-   "checkTotal": 44,
-   "grounded": 26,
-   "minExplain": 51,
-   "rendered": 8,
-   "durationSec": 4201.28,
-   "perChHanzi": 7018.5,
-   "ratio": 2.9039565554693563,
-   "unitsPerCh": 5,
-   "qPerCh": 9.25,
-   "groundRate": 0.5909090909090909,
-   "videoRate": 1,
-   "gaps": [
-    "接地 59%"
    ]
   },
   {
@@ -5757,6 +5717,42 @@
    "ratio": 0.4285780885780886,
    "unitsPerCh": 14.125,
    "qPerCh": 6,
+   "groundRate": 1,
+   "videoRate": 1,
+   "gaps": []
+  },
+  {
+   "dept": "08-wuguan",
+   "slug": "04-yanke-guangxue-yanguang",
+   "title": "眼科光学验光",
+   "unitDir": "own",
+   "unitResolvedDir": "04-yanke-guangxue-yanguang",
+   "unitOrigin": "04-yanke-guangxue-yanguang",
+   "unitCands": null,
+   "structural": false,
+   "units": 40,
+   "unitHanzi": 19335,
+   "unitChapters": 8,
+   "chapters": 8,
+   "targetChapters": 8,
+   "docHanzi": 56148,
+   "quizTotal": 74,
+   "byStage": {
+    "pre": 14,
+    "check": 44,
+    "post": 16
+   },
+   "quizMissing": 0,
+   "quizBad": 0,
+   "checkTotal": 44,
+   "grounded": 44,
+   "minExplain": 51,
+   "rendered": 8,
+   "durationSec": 4201.28,
+   "perChHanzi": 7018.5,
+   "ratio": 2.9039565554693563,
+   "unitsPerCh": 5,
+   "qPerCh": 9.25,
    "groundRate": 1,
    "videoRate": 1,
    "gaps": []
