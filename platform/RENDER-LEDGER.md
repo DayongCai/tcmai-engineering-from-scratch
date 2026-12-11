@@ -7,11 +7,11 @@
 |---|---|
 | 课程（有 course.yaml） | 189 |
 | 章 | 2173 |
-| 成片齐（rendered） | **2171** |
+| 成片齐（rendered） | **2173** |
 | 部分（partial） | 0 |
-| 无（missing） | 2 |
-| 实测时长合计 | 254:32（254.5 小时） |
-| 成片字节合计 | 22.83 GB |
+| 无（missing） | 0 |
+| 实测时长合计 | 255:28（255.5 小时） |
+| 成片字节合计 | 22.92 GB |
 
 ## 逐课
 
@@ -91,7 +91,7 @@
 | 中医正骨学 `04-gushang/06-zhongyi-zhenggu-xue` | 04-gushang | 6 | 12 | 12 | 0 | 0 | 1:52 | 176 MB |
 | 中医筋伤学 `04-gushang/07-zhongyi-jinshang-xue` | 04-gushang | 6 | 10 | 10 | 0 | 0 | 1:43 | 159 MB |
 | 骨伤科手法治疗学 `04-gushang/08-gushang-shoufa-zhiliao` | 04-gushang | 6 | 10 | 10 | 0 | 0 | 1:39 | 149 MB |
-| 骨科影像诊断学 `04-gushang/09-guke-yingxiang-zhenduan` | 04-gushang | 6 | 12 | 10 | 0 | 2 | 1:47 | 167 MB |
+| 骨科影像诊断学 `04-gushang/09-guke-yingxiang-zhenduan` | 04-gushang | 6 | 12 | 12 | 0 | 0 | 2:43 | 258 MB |
 | 脊柱病学 `04-gushang/10-jizhu-bing-xue` | 04-gushang | 7 | 10 | 10 | 0 | 0 | 1:39 | 156 MB |
 | 关节病学 `04-gushang/11-guanjie-bing-xue` | 04-gushang | 7 | 10 | 10 | 0 | 0 | 1:55 | 181 MB |
 | 骨质疏松与退行性疾病 `04-gushang/12-guzhishusong-tuibian` | 04-gushang | 7 | 8 | 8 | 0 | 0 | 1:25 | 133 MB |

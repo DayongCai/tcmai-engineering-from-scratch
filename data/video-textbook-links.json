@@ -4,9 +4,9 @@
  "note": "讲 → 教学章 → 教材章 三线挂接。needs-segmentation 表示讲数多于教学章数，未强行分配（不许平摊冒充挂接）；no-textbook 表示该课没有教材稿。",
  "totals": {
   "courses": 189,
-  "lectures": 2449,
+  "lectures": 2451,
   "linkedCourses": 142,
-  "linkedLectures": 2232,
+  "linkedLectures": 2233,
   "needsSegmentation": [
    "07-shanghanlun",
    "06-zhongyi-zhenggu-xue"
@@ -22460,13 +22460,13 @@
    "title": "骨科影像诊断学",
    "semester": 6,
    "videoStatus": "platform",
-   "lectures": 10,
+   "lectures": 12,
    "teachingChapters": 12,
    "textbookChapters": 13,
    "mappedBy": null,
    "status": "partial",
-   "linkedLectures": 8,
-   "unlinkedLectures": 2,
+   "linkedLectures": 9,
+   "unlinkedLectures": 3,
    "rows": [
     {
      "lectureNo": 1,
@@ -22474,7 +22474,10 @@
      "durationSec": 704,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 1,
+      "title": "先问要回答什么，再决定拍什么"
+     },
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
@@ -22486,7 +22489,10 @@
      "durationSec": 648,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 2,
+      "title": "正常不是\"没有异常\"，是知道什么算正常"
+     },
      "textbook": [
       {
        "no": 10,
@@ -22504,7 +22510,10 @@
      "durationSec": 663,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 3,
+      "title": "病变不是病名，是几种基本变化的组合"
+     },
      "textbook": [
       {
        "no": 1,
@@ -22522,7 +22531,10 @@
      "durationSec": 724,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 4,
+      "title": "骨折的片子，先看片子，再看骨头"
+     },
      "textbook": [
       {
        "no": 5,
@@ -22540,7 +22552,10 @@
      "durationSec": 656,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 5,
+      "title": "关节的伤，看不见的那一半才是麻烦"
+     },
      "textbook": [
       {
        "no": 3,
@@ -22558,7 +22573,10 @@
      "durationSec": 643,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 6,
+      "title": "脊柱的片子，最危险的不是那条骨折线"
+     },
      "textbook": [
       {
        "no": 3,
@@ -22576,7 +22594,10 @@
      "durationSec": 667,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 7,
+      "title": "退变是年龄写在片子上的字，痛是另一回事"
+     },
      "textbook": [
       {
        "no": 8,
@@ -22594,7 +22615,10 @@
      "durationSec": 592,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 8,
+      "title": "感染与肿瘤在早期长得像，时间是最好的鉴别"
+     },
      "textbook": [
       {
        "no": 5,
@@ -22612,7 +22636,10 @@
      "durationSec": 569,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 9,
+      "title": "骨坏死最早的那一步，只有 MRI 看得见"
+     },
      "textbook": [
       {
        "no": 6,
@@ -22630,10 +22657,49 @@
      "durationSec": 556,
      "cues": 0,
      "source": "platform",
-     "teaching": null,
+     "teaching": {
+      "no": 10,
+      "title": "儿童不是缩小的成人，肿瘤不是一诊断就手术"
+     },
      "textbook": [],
      "linkedBy": null,
      "keyword": null,
+     "unitEvidence": null
+    },
+    {
+     "lectureNo": 11,
+     "title": "儿童的片子要先问「这块骨头长到哪一步了」",
+     "durationSec": 1673,
+     "cues": 0,
+     "source": "platform",
+     "teaching": {
+      "no": 11,
+      "title": "儿童的片子要先问「这块骨头长到哪一步了」"
+     },
+     "textbook": [],
+     "linkedBy": null,
+     "keyword": null,
+     "unitEvidence": null
+    },
+    {
+     "lectureNo": 12,
+     "title": "介入能做的是「局部控制」，不是「替代诊断」",
+     "durationSec": 1693,
+     "cues": 0,
+     "source": "platform",
+     "teaching": {
+      "no": 12,
+      "title": "介入能做的是「局部控制」，不是「替代诊断」"
+     },
+     "textbook": [
+      {
+       "no": 13,
+       "title": "介入与影像引导技术在骨伤科的应用",
+       "file": "textbooks/04-gushang/09-guke-yingxiang-zhenduan/13-第13章-介入与影像引导技术在骨伤科的应用.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "介入能",
      "unitEvidence": null
     }
    ]

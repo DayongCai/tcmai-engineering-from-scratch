@@ -5,11 +5,11 @@
   "totals": {
     "courses": 189,
     "chapters": 2173,
-    "rendered": 2171,
+    "rendered": 2173,
     "partial": 0,
-    "missing": 2,
-    "durationSec": 916291.81,
-    "bytes": 24510471788
+    "missing": 0,
+    "durationSec": 919658.48,
+    "bytes": 24606595179
   },
   "courses": [
     {
@@ -1567,7 +1567,7 @@
         {
           "slug": "11-wenbing-shigang",
           "title": "温病学的历史不是人名表，是四次「入口」的更换",
-          "claimed": "planned",
+          "claimed": "rendered",
           "claimedMinutes": null,
           "segments": 10,
           "frames": 27,
@@ -12688,11 +12688,11 @@
       "dept": "04-gushang",
       "semester": 6,
       "chapters": 12,
-      "rendered": 10,
+      "rendered": 12,
       "partial": 0,
-      "missing": 2,
-      "durationSec": 6423.66,
-      "bytes": 174696209,
+      "missing": 0,
+      "durationSec": 9790.33,
+      "bytes": 270819600,
       "items": [
         {
           "slug": "01-xulun-jishu",
@@ -12838,13 +12838,29 @@
           "slug": "11-ertong-guguanjie",
           "title": "儿童的片子要先问「这块骨头长到哪一步了」",
           "claimed": "planned",
-          "status": "missing"
+          "claimedMinutes": null,
+          "segments": 13,
+          "frames": 29,
+          "audio": 13,
+          "subtitles": true,
+          "mp4": true,
+          "durationSec": 1673.59,
+          "bytes": 47293128,
+          "status": "rendered"
         },
         {
           "slug": "12-jieru-yindao",
           "title": "介入能做的是「局部控制」，不是「替代诊断」",
           "claimed": "planned",
-          "status": "missing"
+          "claimedMinutes": null,
+          "segments": 13,
+          "frames": 29,
+          "audio": 13,
+          "subtitles": true,
+          "mp4": true,
+          "durationSec": 1693.08,
+          "bytes": 48830263,
+          "status": "rendered"
         }
       ]
     },
@@ -15243,7 +15259,7 @@
         {
           "slug": "14-jishu-anquan",
           "title": "技术的对错不在动作漂亮，在边界守没守住",
-          "claimed": "planned",
+          "claimed": "rendered",
           "claimedMinutes": null,
           "segments": 13,
           "frames": 29,

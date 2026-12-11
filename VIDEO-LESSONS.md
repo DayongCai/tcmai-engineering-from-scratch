@@ -7,7 +7,7 @@
 | 学科 | 189 |
 | 有网络视频/音频语料 | **189** |
 | 无（缺口） | **0** |
-| 讲次合计 | 2449 |
+| 讲次合计 | 2451 |
 | 逐句语句合计 | 177,254 |
 | 时长合计 | 367.3 小时 |
 
@@ -89,7 +89,7 @@
 | 中医正骨学 | 04-gushang | 6 | platform | 12 | — | 1.9h | [教案](departments/04-gushang/06-zhongyi-zhenggu-xue/video/教案.md) |
 | 中医筋伤学 | 04-gushang | 6 | platform | 10 | — | 1.7h | [教案](departments/04-gushang/07-zhongyi-jinshang-xue/video/教案.md) |
 | 骨伤科手法治疗学 | 04-gushang | 6 | platform | 10 | — | 1.6h | [教案](departments/04-gushang/08-gushang-shoufa-zhiliao/video/教案.md) |
-| 骨科影像诊断学 | 04-gushang | 6 | platform | 10 | — | 1.8h | [教案](departments/04-gushang/09-guke-yingxiang-zhenduan/video/教案.md) |
+| 骨科影像诊断学 | 04-gushang | 6 | platform | 12 | — | 1.8h | [教案](departments/04-gushang/09-guke-yingxiang-zhenduan/video/教案.md) |
 | 脊柱病学 | 04-gushang | 7 | platform | 10 | — | 1.7h | [教案](departments/04-gushang/10-jizhu-bing-xue/video/教案.md) |
 | 关节病学 | 04-gushang | 7 | platform | 10 | — | 1.9h | [教案](departments/04-gushang/11-guanjie-bing-xue/video/教案.md) |
 | 骨质疏松与退行性疾病 | 04-gushang | 7 | platform | 8 | — | 1.4h | [教案](departments/04-gushang/12-guzhishusong-tuibian/video/教案.md) |

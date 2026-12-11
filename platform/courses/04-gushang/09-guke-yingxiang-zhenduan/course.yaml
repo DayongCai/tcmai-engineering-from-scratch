@@ -90,10 +90,12 @@ chapters:
 
   - slug: 11-ertong-guguanjie
     title: 儿童的片子要先问「这块骨头长到哪一步了」
-    video: planned
-    segments: 0
+    video: rendered
+    estimate_minutes: 27.63      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 27.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-jieru-yindao
     title: 介入能做的是「局部控制」，不是「替代诊断」
-    video: planned
-    segments: 0
+    video: rendered
+    estimate_minutes: 27.68      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 28.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
