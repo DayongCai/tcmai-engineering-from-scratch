@@ -88,7 +88,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 10751,
+      "chars": 10756,
       "citation": "引文一律标「教材·第3章·N.M.K」，逐字照录底本，含扫描 OCR 的讹字，不校改；底本为空的小节，如实写「底本此节只给出定义与鉴别」，不据常识补写。文中的字数、小节数、引文条数，全部由 `code/main.js` 读正文与底本单元现算。",
       "sourceType": "chapter-header",
       "headerDrops": []
