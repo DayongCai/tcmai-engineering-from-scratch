@@ -108,5 +108,6 @@ chapters:
 
   - slug: 14-jishu-anquan
     title: 技术的对错不在动作漂亮，在边界守没守住
-    video: planned
-    segments: 0
+    video: rendered
+    estimate_minutes: 26.87      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 25.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

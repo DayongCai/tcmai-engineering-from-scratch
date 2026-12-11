@@ -1,0 +1,152 @@
+{
+  "chapter": "14-jishu-anquan",
+  "slideCount": 29,
+  "segmentCount": 13,
+  "slides": [
+    {
+      "n": 1,
+      "segment": 1,
+      "chars": 24
+    },
+    {
+      "n": 2,
+      "segment": 2,
+      "chars": 26
+    },
+    {
+      "n": 3,
+      "segment": 3,
+      "chars": 128
+    },
+    {
+      "n": 4,
+      "segment": 4,
+      "chars": 114
+    },
+    {
+      "n": 5,
+      "segment": 5,
+      "chars": 305
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 408
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 342
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 259
+    },
+    {
+      "n": 9,
+      "segment": 6,
+      "chars": 349
+    },
+    {
+      "n": 10,
+      "segment": 6,
+      "chars": 410
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 307
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 290
+    },
+    {
+      "n": 13,
+      "segment": 7,
+      "chars": 373
+    },
+    {
+      "n": 14,
+      "segment": 7,
+      "chars": 335
+    },
+    {
+      "n": 15,
+      "segment": 7,
+      "chars": 232
+    },
+    {
+      "n": 16,
+      "segment": 8,
+      "chars": 415
+    },
+    {
+      "n": 17,
+      "segment": 8,
+      "chars": 297
+    },
+    {
+      "n": 18,
+      "segment": 9,
+      "chars": 305
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 391
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 323
+    },
+    {
+      "n": 21,
+      "segment": 10,
+      "chars": 357
+    },
+    {
+      "n": 22,
+      "segment": 10,
+      "chars": 342
+    },
+    {
+      "n": 23,
+      "segment": 10,
+      "chars": 394
+    },
+    {
+      "n": 24,
+      "segment": 10,
+      "chars": 244
+    },
+    {
+      "n": 25,
+      "segment": 11,
+      "chars": 402
+    },
+    {
+      "n": 26,
+      "segment": 11,
+      "chars": 310
+    },
+    {
+      "n": 27,
+      "segment": 11,
+      "chars": 238
+    },
+    {
+      "n": 28,
+      "segment": 12,
+      "chars": 306
+    },
+    {
+      "n": 29,
+      "segment": 13,
+      "chars": 52
+    }
+  ]
+}

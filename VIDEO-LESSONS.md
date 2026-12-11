@@ -7,7 +7,7 @@
 | 学科 | 189 |
 | 有网络视频/音频语料 | **189** |
 | 无（缺口） | **0** |
-| 讲次合计 | 2447 |
+| 讲次合计 | 2449 |
 | 逐句语句合计 | 177,254 |
 | 时长合计 | 367.3 小时 |
 
@@ -23,7 +23,7 @@
 | 内经选读 | 01-zhongyi | 3 | lectures | 206 | 160078 | 90.7h | [教案](departments/01-zhongyi/06-neijing-xuandu/video/教案.md) |
 | 伤寒论 | 01-zhongyi | 4 | lectures | 65 | 3774 | 24.0h | [教案](departments/01-zhongyi/07-shanghanlun/video/教案.md) |
 | 金匮要略 | 01-zhongyi | 5 | platform | 24 | — | 5.7h | [教案](departments/01-zhongyi/08-jingui-yaolue/video/教案.md) |
-| 温病学 | 01-zhongyi | 5 | platform | 10 | — | 1.0h | [教案](departments/01-zhongyi/09-wenbing-xue/video/教案.md) |
+| 温病学 | 01-zhongyi | 5 | platform | 11 | — | 1.0h | [教案](departments/01-zhongyi/09-wenbing-xue/video/教案.md) |
 | 中医内科学 | 01-zhongyi | 5 | platform | 14 | — | 4.6h | [教案](departments/01-zhongyi/10-zhongyi-neike-xue/video/教案.md) |
 | 中医外科学 | 01-zhongyi | 6 | platform | 13 | — | 0.3h | [教案](departments/01-zhongyi/11-zhongyi-waike-xue/video/教案.md) |
 | 中医妇科学 | 01-zhongyi | 6 | platform | 13 | — | 0.3h | [教案](departments/01-zhongyi/12-zhongyi-fuke-xue/video/教案.md) |
@@ -105,7 +105,7 @@
 | 中医养生学 | 05-huli | 3 | platform | 8 | — | 0.1h | [教案](departments/05-huli/05-zhongyi-yangsheng-xue/video/教案.md) |
 | 中医心理学 | 05-huli | 4 | platform | 8 | — | 0.1h | [教案](departments/05-huli/06-zhongyi-xinli-xue/video/教案.md) |
 | 内科护理学 | 05-huli | 5 | platform | 14 | — | 0.3h | [教案](departments/05-huli/07-neike-huli-xue/video/教案.md) |
-| 外科护理学 | 05-huli | 5 | platform | 13 | — | 0.2h | [教案](departments/05-huli/08-waike-huli-xue/video/教案.md) |
+| 外科护理学 | 05-huli | 5 | platform | 14 | — | 0.2h | [教案](departments/05-huli/08-waike-huli-xue/video/教案.md) |
 | 妇产科护理学 | 05-huli | 6 | platform | 16 | — | 0.3h | [教案](departments/05-huli/09-fuchanke-huli-xue/video/教案.md) |
 | 儿科护理学 | 05-huli | 6 | platform | 15 | — | 0.3h | [教案](departments/05-huli/10-erke-huli-xue/video/教案.md) |
 | 社区护理学 | 05-huli | 6 | platform | 8 | — | 0.1h | [教案](departments/05-huli/11-shequ-huli-xue/video/教案.md) |

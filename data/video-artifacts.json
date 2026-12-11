@@ -5,11 +5,11 @@
   "totals": {
     "courses": 189,
     "chapters": 2173,
-    "rendered": 2169,
+    "rendered": 2171,
     "partial": 0,
-    "missing": 4,
-    "durationSec": 914250.77,
-    "bytes": 24454816610
+    "missing": 2,
+    "durationSec": 916291.81,
+    "bytes": 24510471788
   },
   "courses": [
     {
@@ -1418,11 +1418,11 @@
       "dept": "01-zhongyi",
       "semester": 5,
       "chapters": 11,
-      "rendered": 10,
+      "rendered": 11,
       "partial": 0,
-      "missing": 1,
-      "durationSec": 3585.18,
-      "bytes": 94892922,
+      "missing": 0,
+      "durationSec": 4078,
+      "bytes": 108024841,
       "items": [
         {
           "slug": "01-wenbing-fanwei",
@@ -1568,7 +1568,15 @@
           "slug": "11-wenbing-shigang",
           "title": "温病学的历史不是人名表，是四次「入口」的更换",
           "claimed": "planned",
-          "status": "missing"
+          "claimedMinutes": null,
+          "segments": 10,
+          "frames": 27,
+          "audio": 10,
+          "subtitles": true,
+          "mp4": true,
+          "durationSec": 492.82,
+          "bytes": 13131919,
+          "status": "rendered"
         }
       ]
     },
@@ -15044,11 +15052,11 @@
       "dept": "05-huli",
       "semester": 5,
       "chapters": 14,
-      "rendered": 13,
+      "rendered": 14,
       "partial": 0,
-      "missing": 1,
-      "durationSec": 785.86,
-      "bytes": 15374550,
+      "missing": 0,
+      "durationSec": 2334.08,
+      "bytes": 57897809,
       "items": [
         {
           "slug": "01-gaishu-moshi",
@@ -15236,7 +15244,15 @@
           "slug": "14-jishu-anquan",
           "title": "技术的对错不在动作漂亮，在边界守没守住",
           "claimed": "planned",
-          "status": "missing"
+          "claimedMinutes": null,
+          "segments": 13,
+          "frames": 29,
+          "audio": 13,
+          "subtitles": true,
+          "mp4": true,
+          "durationSec": 1548.22,
+          "bytes": 42523259,
+          "status": "rendered"
         }
       ]
     },
