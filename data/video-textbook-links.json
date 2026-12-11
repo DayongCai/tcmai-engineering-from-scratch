@@ -5,8 +5,8 @@
  "totals": {
   "courses": 189,
   "lectures": 2451,
-  "linkedCourses": 142,
-  "linkedLectures": 2233,
+  "linkedCourses": 143,
+  "linkedLectures": 2235,
   "needsSegmentation": [
    "07-shanghanlun",
    "06-zhongyi-zhenggu-xue"
@@ -857,9 +857,9 @@
    "teachingChapters": 12,
    "textbookChapters": 14,
    "mappedBy": null,
-   "status": "partial",
-   "linkedLectures": 10,
-   "unlinkedLectures": 2,
+   "status": "linked",
+   "linkedLectures": 12,
+   "unlinkedLectures": 0,
    "rows": [
     {
      "lectureNo": 1,
@@ -869,11 +869,17 @@
      "source": "platform",
      "teaching": {
       "no": 1,
-      "title": "四诊总论：教材把「闻」写成最薄的一诊"
+      "title": "四诊合参是一条原则，落到诊室才变成一张采集单"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 1,
+       "title": "绪论与AI时代学习体系",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/01-第1章-绪论与AI时代学习体系.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "四诊合参",
      "unitEvidence": null
     },
     {
@@ -884,11 +890,17 @@
      "source": "platform",
      "teaching": {
       "no": 2,
-      "title": "望诊：2,812 字里 1,249 字在舌上"
+      "title": "望诊的七个小节不是七个清单，是一条由整体到局部的读法"
      },
-     "textbook": [],
-     "linkedBy": null,
-     "keyword": null,
+     "textbook": [
+      {
+       "no": 13,
+       "title": "诊断思路与病案",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/13-第13章-诊断思路与病案.md"
+      }
+     ],
+     "linkedBy": "keyword",
+     "keyword": "是一条",
      "unitEvidence": null
     },
     {
@@ -899,7 +911,7 @@
      "source": "platform",
      "teaching": {
       "no": 3,
-      "title": "舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分"
+      "title": "舌诊的全部判据都架在「怎么望」之上，方法错了后面全错"
      },
      "textbook": [
       {
@@ -920,7 +932,7 @@
      "source": "platform",
      "teaching": {
       "no": 4,
-      "title": "闻诊：一半内容（嗅）没有量表，所以它只有 855 字"
+      "title": "闻诊：声音能落到虚实，气味只落到性质"
      },
      "textbook": [
       {
@@ -941,7 +953,7 @@
      "source": "platform",
      "teaching": {
       "no": 5,
-      "title": "问诊：标题写「十问歌」，实际只列了八节"
+      "title": "问诊：十问歌是十问，现在症状一节按九组排完"
      },
      "textbook": [
       {
@@ -962,7 +974,7 @@
      "source": "platform",
      "teaching": {
       "no": 6,
-      "title": "切诊：给了「28 脉」的名号，标题只拼得出 27 个脉名"
+      "title": "切诊：二十八脉是名号，指下要回答的是位、数、形、势与节律"
      },
      "textbook": [
       {
@@ -983,7 +995,7 @@
      "source": "platform",
      "teaching": {
       "no": 7,
-      "title": "八纲辨证：四对轴 8 纲，16 格组合只点名 2 格"
+      "title": "八纲辨证：四对轴定的是位置，真假与主次才是门槛"
      },
      "textbook": [
       {
@@ -1004,7 +1016,7 @@
      "source": "platform",
      "teaching": {
       "no": 8,
-      "title": "脏腑辨证 → 规则表与权重：把「肝气郁结」写成可复核的打分"
+      "title": "脏腑辨证：病位靠主症锁，虚实靠兼症与舌脉补"
      },
      "textbook": [
       {
@@ -1025,7 +1037,7 @@
      "source": "platform",
      "teaching": {
       "no": 9,
-      "title": "气血津液辨证：770 字的气血，和只有 175 字的七情"
+      "title": "气血津液与病因辨证：先分来路，再认载体"
      },
      "textbook": [
       {
@@ -1046,7 +1058,7 @@
      "source": "platform",
      "teaching": {
       "no": 10,
-      "title": "六经与卫气营血：三套坐标，13 个节点，1,767 字"
+      "title": "经络定病位、三套坐标定层次：二十条经脉与十三个节点压不进一个证名"
      },
      "textbook": [
       {
@@ -1067,7 +1079,7 @@
      "source": "platform",
      "teaching": {
       "no": 11,
-      "title": "证候规范化：38 条命名里，只有 18 条真挂上了 ICD-11"
+      "title": "证候规范化分两层：底本讲「怎么辨证」，命名与编码得另立一层"
      },
      "textbook": [
       {
@@ -1088,7 +1100,7 @@
      "source": "platform",
      "teaching": {
       "no": 12,
-      "title": "诊断推理的误差来源：教材给了四条来源，没给一个百分比"
+      "title": "诊断误差不生于判断力，生于病案里少写的那一栏"
      },
      "textbook": [
       {

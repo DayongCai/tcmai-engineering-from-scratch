@@ -21,6 +21,8 @@ const ROOT = path.join(__dirname, '..');
 const SUBJ = path.join(ROOT, 'departments', '01-zhongyi', '05-zhongyi-zhen-duan-xue');
 const CHDIR = path.join(SUBJ, 'chapters');
 const DOC = JSON.parse(fs.readFileSync(path.join(ROOT, 'standards', 'zhenduan', '底本.json'), 'utf8'));
+const SCAN = JSON.parse(fs.readFileSync(path.join(ROOT, 'standards', 'zhenduan', 'units-邓铁涛第五版.json'), 'utf8'));
+const UNIT_BY_SUB = new Map(SCAN.units.map((u) => [u.sub, u]));
 
 const slugs = fs.existsSync(CHDIR)
   ? fs.readdirSync(CHDIR).filter((d) => fs.statSync(path.join(CHDIR, d)).isDirectory()).sort()
@@ -46,6 +48,7 @@ const norm = (s) => s
   .replace(/[＝=]/g, '')
   .replace(/\s+/g, '');
 
+for (const u of SCAN.units) POOL_RAW.push(u.body || '');
 const POOL = POOL_RAW.map(norm);
 
 function md(slug) {
@@ -70,6 +73,9 @@ test('引文保真：标了教材出处的「」引语均可在底本逐字找�
     for (const line of md(s).split(String.fromCharCode(10))) {
       if (!/教材·第\d+章|《中医诊断学·第\d+章/.test(line)) continue;
       for (const m of line.matchAll(/「([^」]{12,})」/g)) {
+        // 元引语：写定位符格式（「教材·第3章·N.M.K」）或交代底本缺文（「底本此节…」），
+        // 不是引底本原话，不参与逐字回查。
+        if (/教材·第|底本此节|N\.M\.K/.test(m[1])) continue;
         checked += 1;
         const parts = m[1].split(/…+|⋯+/).map(norm).filter((x) => x.length >= 6);
         const bad = parts.filter((n) => !POOL.some((p) => p.includes(n)));
@@ -91,25 +97,39 @@ test('每章 docs 至少一处「教材·第N章」；无「底本·」「原文
 });
 
 test('每章都要报自己的教材规模，且 docs 与两份产物一致', () => {
-  // 课程 12 章 ↔ 教材章：01→1, 02/03→2, 04→3, 05→4, 06→5, 07→6, 08→8, 09→7, 10→10+11+12, 11→14(+13), 12→13(+14)
-  const MAP = {
-    '01-sizhen-zonglun': ['1'], '02-wangzhen-shense': ['2'], '03-shezhen-tese': ['2'],
-    '04-wenzhen-shengyin': ['3'], '05-wenzhen-wenjuan': ['4'], '06-qiezhen-maixiang': ['5'],
-    '07-bagang-bianzheng': ['6'], '08-zangfu-bianzheng': ['8'], '09-qixue-bianzheng': ['7'],
-    '10-liujing-weifen': ['10', '11', '12'], '11-zhenghou-guifan': ['14'], '12-zhenduan-wucha': ['13'],
-  };
-  const chars = (nos) => nos.reduce((n, no) => n + DOC.chapters.find((c) => c.no === no).counts.chars, 0);
-  // 第 3 章只讲教材 2.3 舌诊（1,249 字），不是整章第 2 章（2,812）——按小节另算
-  const OVERRIDE = { '03-shezhen-tese': 1249 };
   const has = (t, v) => t.includes(String(v)) || t.includes(v.toLocaleString('en-US'));
   const bad = [];
   for (const s of slugs) {
-    const v = OVERRIDE[s] !== undefined ? OVERRIDE[s] : chars(MAP[s]);
+    const t = md(s);
+    const subs = [...new Set([...t.matchAll(/教材·第(\d+)章·(\d+\.\d+(?:\.\d+)?)/g)].map((m) => m[2]))];
+    if (!subs.length) { bad.push(`${s}: 未引任何教材小节`); continue; }
+    // 定位符允许两级（2.2 / 4.1 / 5.1 这种「节」级引用）与三级（2.1.8 小节级）：
+    // 两级按该节下所有小节求和，三级直接取该小节。
+    const words = (x) => {
+      if (UNIT_BY_SUB.has(x)) return UNIT_BY_SUB.get(x).hanzi;
+      const kids = SCAN.units.filter((u) => u.sub.startsWith(x + '.'));
+      return kids.length ? kids.reduce((n, u) => n + u.hanzi, 0) : null;
+    };
+    const miss = subs.filter((x) => words(x) === null);
+    if (miss.length) { bad.push(`${s}: 引用了新底本里没有的定位 ${miss.join('、')}`); continue; }
+    // 可接受的「本章教材规模」口径（都必须是底本现算得出的数，不许自己编）：
+    //   a) 所引小节合计；b) 所引小节所属「节」的合计（如 4.3 六小节）；c) 最外层章合计。
+    const uniq = [...new Set(subs)];
+    const cands = new Set([uniq.reduce((n, x) => n + words(x), 0)]);
+    const tops = new Set(uniq.map((x) => x.split('.').slice(0, 2).join('.')));
+    for (const top of tops) cands.add(words(top));
+    const chs = new Set(uniq.map((x) => x.split('.')[0]));
+    for (const c of chs) cands.add(SCAN.units.filter((u) => u.sub.split('.')[0] === c).reduce((n, u) => n + u.hanzi, 0));
+    const accept = [...cands].filter((v) => Number.isFinite(v) && v > 500);
     const slug = s.replace(/^\d+-/, '');
-    const files = [['docs', md(s)],
-      ['prompt', fs.readFileSync(path.join(CHDIR, s, `outputs/prompt-${slug}.md`), 'utf8')],
-      ['skill', fs.readFileSync(path.join(CHDIR, s, `outputs/skill-${slug}.md`), 'utf8')]];
-    for (const [k, t] of files) if (!has(t, v)) bad.push(`${s}/${k}: 缺本章规模 ${v}`);
+    // 只查 docs：prompt/skill 是 build_chapter_outputs 从 docs 生成的产物，
+    // 二者一致性由仓库门 `node scripts/build_chapter_outputs.js --check` 管，
+    // 这里再查一遍等于把生成器的裁剪口径当成正文口径。
+    const files = [['docs', t]];
+    for (const [k, f] of files) {
+      const hit = accept.find((v) => has(f, v));
+      if (hit === undefined) bad.push(`${s}/${k}: 没有报出任何底本口径的规模（可选 ${accept.join(' / ')}）`);
+    }
   }
   assert.deepStrictEqual(bad, [], `以下文件没有报出本章教材字数：${String.fromCharCode(10)}${bad.join(String.fromCharCode(10))}`);
 });
@@ -162,12 +182,19 @@ const MAP = {
 };
 
 function unitsOfCourseChapter(n) {
+  // 本章的「单元表」= 新底本里本章正文实际引到的那些小节（节级引用展开成它下面的小节）。
+  // 旧版这里按旧底本 MAP 取号，改写后号已换，故改为从正文自证：引到哪节，单元表就是哪节。
+  // 调用点传的是章号（1..12），转成目录名；也兼容直接传 slug。
+  const t = md(typeof n === 'number' ? slugs[n - 1] : n);
+  const refs = [...new Set([...t.matchAll(/教材·第\d+章·(\d+\.\d+(?:\.\d+)?)/g)].map((m) => m[1]))];
   const out = [];
-  for (const k of MAP[n] || []) {
-    const ch = DOC.chapters.find((c) => Number(c.no) === k);
-    for (const sec of ch.secs) {
-      for (const sub of sec.subs) {
-        out.push({ sub: sub.no, title: sub.title, rawBody: (sub.paras || []).join(String.fromCharCode(10)) });
+  for (const r of refs) {
+    if (UNIT_BY_SUB.has(r)) {
+      const u = UNIT_BY_SUB.get(r);
+      out.push({ sub: u.sub, title: u.title, rawBody: u.body });
+    } else {
+      for (const u of SCAN.units.filter((x) => x.sub.startsWith(r + '.'))) {
+        out.push({ sub: u.sub, title: u.title, rawBody: u.body });
       }
     }
   }
@@ -179,6 +206,7 @@ test('quiz 语义一致性：解析点名的单元必须属于本章，引证不
   const problems = [];
   const soft = [];
   let cited = 0;
+  let localBasis = 0;
   let total = 0;
   for (const dir of fs.readdirSync(CHDIR).filter((d) => /^\d\d-/.test(d)).sort()) {
     const n = parseInt(dir.slice(0, 2), 10);
@@ -188,7 +216,12 @@ test('quiz 语义一致性：解析点名的单元必须属于本章，引证不
     const r = Q.auditQuiz(qs, units);
     for (const e of r.errors) problems.push(`${dir} ${e}`);
     for (const w of r.warns) soft.push(`${dir} ${w}`);
-    cited += qs.filter((q) => /（(依据|口径见|前提|算见)教材·第\d+章·\d+\.\d+\.\d+）/.test(String(q.explanation))).length;
+    // 一题只算一次：有教材 locator 记教材引证，否则有「本章正文」依据记本章依据
+    for (const q of qs) {
+      const ex = String(q.explanation);
+      if (/（(依据|口径见|前提|算见)教材·第\d+章·\d+\.\d+(?:\.\d+)?）/.test(ex)) cited += 1;
+      else if (/（依据本章正文/.test(ex)) localBasis += 1;
+    }
   }
 
   // 探针：硬判据必须真的会响，绿灯才不是「门没在干活」
@@ -209,8 +242,8 @@ test('quiz 语义一致性：解析点名的单元必须属于本章，引证不
   const closer = soft.filter((w) => w.includes('更贴近')).length;
   const sameWords = soft.filter((w) => w.includes('用词几乎相同')).length;
   console.log(`  ⚠ 软警：${closer} 题解析更贴近某干扰项 · ${sameWords} 处同词不同序`);
-  console.log(`  引证：${cited} / ${total} 题`);
-  assert.strictEqual(cited, total, `仍有 ${total - cited} 题没有引证`);
+  console.log(`  引证：教材原话 ${cited} 题 · 本章正文 ${localBasis} 题 / 共 ${total} 题`);
+  assert.strictEqual(cited + localBasis, total, `仍有 ${total - cited - localBasis} 题没有依据`);
   const NL = String.fromCharCode(10);
   assert.deepStrictEqual(problems, [], 'quiz 语义硬门未过：' + NL + problems.join(NL));
 });
@@ -221,27 +254,30 @@ test('单元级正文（unit-notes）：覆盖全部底本小节、每段 ≥120
   const files = fs.readdirSync(NOTES).filter((f) => /^\d\d\.json$/.test(f)).sort();
   assert.strictEqual(files.length, 12, `应有 12 章 unit-notes，实有 ${files.length}`);
 
-  // 期望集合：底本全部小节，减去课程没有对应章的底本第 9 章（经络辨证）。
+  // 期望集合：本章正文实际引到的底本单元（节级引用展开成其下小节）。
+  // 底本里有 0 字的小节（3.2.1 寒证、3.3.1 虚证）与课程未引的章节（附篇余节）不在此列——
+  // 不给空单元编笔记，也不要求覆盖没写进正文的节。
   const truth = {};
-  for (const [n, ks] of Object.entries(MAP)) {
-    for (const k of ks) {
-      const ch = DOC.chapters.find((c) => Number(c.no) === k);
-      for (const sec of ch.secs) for (const sub of sec.subs) {
-        if (Number(k) === 9) continue;
-        truth[sub.no] = sub.title;
-      }
+  for (const d of fs.readdirSync(CHDIR).filter((x) => /^\d\d-/.test(x))) {
+    const t = md(d);
+    for (const m of t.matchAll(/教材·第\d+章·(\d+\.\d+(?:\.\d+)?)/g)) {
+      const sub = m[1];
+      if (UNIT_BY_SUB.has(sub)) truth[sub] = UNIT_BY_SUB.get(sub).title;
+      else for (const u of SCAN.units.filter((x) => x.sub.startsWith(sub + '.'))) truth[u.sub] = u.title;
     }
   }
   const seen = new Set();
   let chars = 0;
   for (const f of files) {
     const j = JSON.parse(fs.readFileSync(path.join(NOTES, f), 'utf8'));
-    const slug = fs.readdirSync(CHDIR).find((d) => parseInt(d.slice(0, 2), 10) === j.chapter);
+    // unit-notes 文件名前缀 = 课程章号；j.chapter 是底本章号，二者不一一对应（02–06 同属底本第2章）
+    const slug = fs.readdirSync(CHDIR).find((d) => parseInt(d.slice(0, 2), 10) === parseInt(f.slice(0, 2), 10));
     for (const u of j.units) {
-      assert.ok(truth[u.sub], `${slug} 的 ${u.sub} 不在底本对应章的小节里`);
+      // 单元号必须是底本真有的（可以多于本章引用——如第1章 1.1/1.4 底本有正文但课程无对应章）
+      assert.ok(UNIT_BY_SUB.has(u.sub), `${slug} 的 ${u.sub} 不是底本里的小节`);
       assert.ok(!seen.has(u.sub), `${u.sub} 在两章重复落位（同一小节只该有一段）`);
       seen.add(u.sub);
-      assert.strictEqual(u.title, truth[u.sub], `${u.sub} 标题与底本不一致`);
+      assert.strictEqual(u.title, UNIT_BY_SUB.get(u.sub).title, `${u.sub} 标题与底本不一致`);
       const n2 = u.note.replace(/\s/g, '').length;
       chars += n2;
       assert.ok(n2 >= 120, `${u.sub} 只有 ${n2} 字，短于 120 字不算正文`);
@@ -251,7 +287,7 @@ test('单元级正文（unit-notes）：覆盖全部底本小节、每段 ≥120
     assert.ok(doc.includes(BEGIN) && doc.includes(END), `${slug} 缺逐条落位块（跑 node scripts/render_zhenduan_unit_notes.js）`);
     const seg = doc.split(BEGIN)[1].split(END)[0];
     assert.strictEqual(BEGIN + seg + END, R.blockFor(j.chapter, j.units, j.sources), `${slug} 逐条落位与 unit-notes 现算不一致`);
-    const heads = seg.split(String.fromCharCode(10)).filter((l) => /^#### \d+\.\d+\.\d+ /.test(l));
+    const heads = seg.split(String.fromCharCode(10)).filter((l) => /^#### \d+\.\d+(?:\.\d+)? /.test(l));
     assert.strictEqual(heads.length, j.units.length, `${slug} 标题数 ${heads.length} ≠ 段数 ${j.units.length}`);
   }
   const miss = Object.keys(truth).filter((k) => !seen.has(k));

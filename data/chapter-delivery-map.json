@@ -1685,22 +1685,22 @@
       "course": "中医诊断学",
       "n": 1,
       "slug": "sizhen-zonglun",
-      "title": "第 1 章 · 四诊总论：教材把「闻」写成最薄的一诊",
-      "hanzi": 6821,
+      "title": "第 1 章 · 四诊合参是一条原则，落到诊室才变成一张采集单",
+      "hanzi": 5607,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/01-sizhen-zonglun/code/main.js",
-          "chars": 2138,
+          "chars": 3724,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/01-sizhen-zonglun/code/main.test.js",
-          "cases": 7,
+          "cases": 8,
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/01-sizhen-zonglun/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 7,
-          "sharedNumbers": 1,
+          "sharedTerms": 11,
+          "sharedNumbers": 2,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -1734,21 +1734,21 @@
       "course": "中医诊断学",
       "n": 2,
       "slug": "wangzhen-shense",
-      "title": "第 2 章 · 望诊：2,812 字里 1,249 字在舌上",
-      "hanzi": 6928,
+      "title": "第 2 章 · 望诊的七个小节不是七个清单，是一条由整体到局部的读法",
+      "hanzi": 5519,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/02-wangzhen-shense/code/main.js",
-          "chars": 2379,
+          "chars": 3741,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/02-wangzhen-shense/code/main.test.js",
-          "cases": 7,
+          "cases": 8,
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/02-wangzhen-shense/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 6,
+          "sharedTerms": 17,
           "sharedNumbers": 1,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -1783,12 +1783,12 @@
       "course": "中医诊断学",
       "n": 3,
       "slug": "shezhen-tese",
-      "title": "第 3 章 · 舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分",
-      "hanzi": 6821,
+      "title": "第 3 章 · 舌诊的全部判据都架在「怎么望」之上，方法错了后面全错",
+      "hanzi": 4756,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/03-shezhen-tese/code/main.js",
-          "chars": 2785,
+          "chars": 3736,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -1797,7 +1797,7 @@
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/03-shezhen-tese/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 6,
+          "sharedTerms": 15,
           "sharedNumbers": 2,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -1832,22 +1832,22 @@
       "course": "中医诊断学",
       "n": 4,
       "slug": "wenzhen-shengyin",
-      "title": "第 4 章 · 闻诊：一半内容（嗅）没有量表，所以它只有 855 字",
-      "hanzi": 6777,
+      "title": "第 4 章 · 闻诊：声音能落到虚实，气味只落到性质",
+      "hanzi": 6843,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/04-wenzhen-shengyin/code/main.js",
-          "chars": 2615,
+          "chars": 2980,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/04-wenzhen-shengyin/code/main.test.js",
-          "cases": 7,
+          "cases": 8,
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/04-wenzhen-shengyin/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 6,
-          "sharedNumbers": 4,
+          "sharedTerms": 12,
+          "sharedNumbers": 7,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -1881,22 +1881,22 @@
       "course": "中医诊断学",
       "n": 5,
       "slug": "wenzhen-wenjuan",
-      "title": "第 5 章 · 问诊：标题写「十问歌」，实际只列了八节",
-      "hanzi": 6777,
+      "title": "第 5 章 · 问诊：十问歌是十问，现在症状一节按九组排完",
+      "hanzi": 8354,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/05-wenzhen-wenjuan/code/main.js",
-          "chars": 2396,
+          "chars": 3290,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/05-wenzhen-wenjuan/code/main.test.js",
-          "cases": 7,
+          "cases": 8,
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/05-wenzhen-wenjuan/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 8,
-          "sharedNumbers": 2,
+          "sharedTerms": 10,
+          "sharedNumbers": 6,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -1930,12 +1930,12 @@
       "course": "中医诊断学",
       "n": 6,
       "slug": "qiezhen-maixiang",
-      "title": "第 6 章 · 切诊：给了「28 脉」的名号，标题只拼得出 27 个脉名",
-      "hanzi": 6790,
+      "title": "第 6 章 · 切诊：二十八脉是名号，指下要回答的是位、数、形、势与节律",
+      "hanzi": 9236,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/06-qiezhen-maixiang/code/main.js",
-          "chars": 2343,
+          "chars": 3445,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
@@ -1944,8 +1944,8 @@
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/06-qiezhen-maixiang/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 5,
-          "sharedNumbers": 3,
+          "sharedTerms": 15,
+          "sharedNumbers": 6,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -1979,22 +1979,22 @@
       "course": "中医诊断学",
       "n": 7,
       "slug": "bagang-bianzheng",
-      "title": "第 7 章 · 八纲辨证：四对轴 8 纲，16 格组合只点名 2 格",
-      "hanzi": 6825,
+      "title": "第 7 章 · 八纲辨证：四对轴定的是位置，真假与主次才是门槛",
+      "hanzi": 10751,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/07-bagang-bianzheng/code/main.js",
-          "chars": 2335,
+          "chars": 6936,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/07-bagang-bianzheng/code/main.test.js",
-          "cases": 7,
+          "cases": 13,
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/07-bagang-bianzheng/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 5,
-          "sharedNumbers": 1,
+          "sharedTerms": 12,
+          "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -2028,21 +2028,21 @@
       "course": "中医诊断学",
       "n": 8,
       "slug": "zangfu-bianzheng",
-      "title": "第 8 章 · 脏腑辨证 → 规则表与权重：把「肝气郁结」写成可复核的打分",
-      "hanzi": 7236,
+      "title": "第 8 章 · 脏腑辨证：病位靠主症锁，虚实靠兼症与舌脉补",
+      "hanzi": 7028,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/08-zangfu-bianzheng/code/main.js",
-          "chars": 2708,
+          "chars": 7032,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/08-zangfu-bianzheng/code/main.test.js",
-          "cases": 8,
+          "cases": 13,
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/08-zangfu-bianzheng/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 5,
+          "sharedTerms": 12,
           "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
@@ -2077,22 +2077,22 @@
       "course": "中医诊断学",
       "n": 9,
       "slug": "qixue-bianzheng",
-      "title": "第 9 章 · 气血津液辨证：770 字的气血，和只有 175 字的七情",
-      "hanzi": 6783,
+      "title": "第 9 章 · 气血津液与病因辨证：先分来路，再认载体",
+      "hanzi": 6469,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/09-qixue-bianzheng/code/main.js",
-          "chars": 2620,
+          "chars": 7085,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/09-qixue-bianzheng/code/main.test.js",
-          "cases": 7,
+          "cases": 13,
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/09-qixue-bianzheng/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 3,
-          "sharedNumbers": 1,
+          "sharedTerms": 13,
+          "sharedNumbers": 0,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -2126,22 +2126,22 @@
       "course": "中医诊断学",
       "n": 10,
       "slug": "liujing-weifen",
-      "title": "第 10 章 · 六经与卫气营血：三套坐标，13 个节点，1,767 字",
-      "hanzi": 7033,
+      "title": "第 10 章 · 经络定病位、三套坐标定层次：二十条经脉与十三个节点压不进一个证名",
+      "hanzi": 6981,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/code/main.js",
-          "chars": 2347,
+          "chars": 3282,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/code/main.test.js",
-          "cases": 7,
+          "cases": 8,
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/10-liujing-weifen/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 7,
-          "sharedNumbers": 2,
+          "sharedTerms": 15,
+          "sharedNumbers": 5,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -2175,22 +2175,22 @@
       "course": "中医诊断学",
       "n": 11,
       "slug": "zhenghou-guifan",
-      "title": "第 11 章 · 证候规范化：38 条命名里，只有 18 条真挂上了 ICD-11",
-      "hanzi": 6820,
+      "title": "第 11 章 · 证候规范化分两层：底本讲「怎么辨证」，命名与编码得另立一层",
+      "hanzi": 5266,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/11-zhenghou-guifan/code/main.js",
-          "chars": 2810,
+          "chars": 4936,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/11-zhenghou-guifan/code/main.test.js",
-          "cases": 7,
+          "cases": 8,
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/11-zhenghou-guifan/code/main.test.js"
         },
         "testText": {
           "sharedTerms": 8,
-          "sharedNumbers": 3,
+          "sharedNumbers": 10,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {
@@ -2224,22 +2224,22 @@
       "course": "中医诊断学",
       "n": 12,
       "slug": "zhenduan-wucha",
-      "title": "第 12 章 · 诊断推理的误差来源：教材给了四条来源，没给一个百分比",
-      "hanzi": 6778,
+      "title": "第 12 章 · 诊断误差不生于判断力，生于病案里少写的那一栏",
+      "hanzi": 5910,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/12-zhenduan-wucha/code/main.js",
-          "chars": 2316,
+          "chars": 4239,
           "gate": "node <path> 语法可跑 + code/main.test.js 覆盖"
         },
         "test": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/12-zhenduan-wucha/code/main.test.js",
-          "cases": 9,
+          "cases": 7,
           "gate": "node --test departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/12-zhenduan-wucha/code/main.test.js"
         },
         "testText": {
-          "sharedTerms": 9,
-          "sharedNumbers": 1,
+          "sharedTerms": 18,
+          "sharedNumbers": 12,
           "gate": "测里含本章正文的 ≥3 个四字词，或 ≥1 个 ≥2 位数字/小数"
         },
         "output": {

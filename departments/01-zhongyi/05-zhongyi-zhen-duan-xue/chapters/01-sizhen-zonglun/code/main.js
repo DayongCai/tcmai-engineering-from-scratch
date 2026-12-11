@@ -1,55 +1,99 @@
 #!/usr/bin/env node
 /**
- * 中医诊断学 · 第 1 章 四诊总论：教材把「闻」写成最薄的一诊
+ * 中医诊断学 · 第 1 章 四诊合参是一条原则，落到诊室才变成一张采集单
  *
  *   node code/main.js
+ *   node --test code/main.test.js
  *
  * 正文：chapters/01-sizhen-zonglun/docs/zh.md（UNITNOTES 生成块不计入）
+ * 底本：standards/zhenduan/units-邓铁涛第五版.json（逐节 OCR 正文，可逐字回查）
  *
- * 本章的数全部从正文的表格与条目现算：采集四步、成组三条、须作废的六种情形、
- * 记录十二列、六条转诊触发、六道考核项。正文一改，这里立刻对不上。
+ * 本脚本只读三样东西——docs、quiz、底本 JSON，任何一项对不上即 exit 1：
+ *   1. 正文骨架（二级节、表、篇名级引文、汉字数）与本章所写一致；
+ *   2. 正文里「」内的底本原文，能在同句标注的 教材·第N章·N.M.K 小节里逐字找到；
+ *   3. quiz 的题量、阶段、选项、解释与接地（check 题正确项须落在正文里）。
  */
 
 'use strict';
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { shape, tableByHeader, numberedItems, quizSummary } = require(path.join(__dirname, '..', '..', '_doc.js'));
+const {
+  shape, tableByHeader, numberedItems, quizSummary, grams,
+} = require(path.join(__dirname, '..', '..', '_doc.js'));
 
 const DIR = path.join(__dirname, '..');
 const QUIZ = path.join(DIR, 'quiz.json');
+const DIBEN = path.join(__dirname, '..', '..', '..', '..', '..', '..', 'standards', 'zhenduan', 'units-邓铁涛第五版.json');
+
 const CHAPTER = 1;
 const SLUG = '01-sizhen-zonglun';
-const TITLE = '四诊总论：教材把「闻」写成最薄的一诊';
+const TITLE = '四诊合参是一条原则，落到诊室才变成一张采集单';
+
+const norm = (s) => String(s)
+  .replace(/[，,、；;：:。．.！!？?“”"'「」『』（）()＝=\s～~\-—…·]/g, '');
+
+/** 正文里标了 教材·第N章·N.M.K 的「」引语，逐条回到对应小节比对 */
+function quotesTrace(body) {
+  let units = [];
+  try {
+    const j = JSON.parse(fs.readFileSync(DIBEN, 'utf8'));
+    units = (j.units || []).map((u) => ({ loc: u.locator, body: norm(u.body) }));
+  } catch (e) {
+    return { total: 0, ok: 0, bad: [`底本读不到：${e.message}`], locs: [] };
+  }
+  const bad = [];
+  const locs = [];
+  let total = 0;
+  let ok = 0;
+  for (const line of String(body).split('\n')) {
+    const hit = [...line.matchAll(/教材·第(\d+)章·(\d+)\.(\d+)\.(\d+)/g)]
+      .map((m) => `教材·第${m[1]}章·${m[2]}.${m[3]}.${m[4]}`);
+    if (!hit.length) continue;
+    for (const m of line.matchAll(/「([^」]{4,})」/g)) {
+      total += 1;
+      const q = norm(m[1]);
+      const found = units.filter((u) => hit.includes(u.loc) && u.body.includes(q));
+      if (found.length) { ok += 1; locs.push(found[0].loc); } else bad.push(`「${m[1].slice(0, 18)}」@${hit.join('/')}`);
+    }
+  }
+  return { total, ok, bad, locs: [...new Set(locs)].sort() };
+}
 
 function analyze() {
   const s = shape(DIR);
-  const facts = [
-    { label: '采集步数', got: tableByHeader(s.tables, '诊法').rows.length, want: 4 },
-    { label: '成组三条', got: numberedItems(s.body, '二、成组判据'), want: 3 },
-    { label: '须作废的情形', got: tableByHeader(s.tables, '为什么不成立').rows.length, want: 6 },
-    { label: '记录列数', got: tableByHeader(s.tables, '字段').rows.length, want: 12 },
-    { label: '转诊触发', got: tableByHeader(s.tables, '触发').rows.length, want: 6 },
-    { label: '考核项', got: numberedItems(s.body, '六、考核项'), want: 6 },
-    { label: '二级节', got: s.sections.length, want: 6 },
-    { label: '正文汉字', got: s.hanzi, want: 5444 },
-  ];
+  const q = quotesTrace(s.body);
   const quiz = quizSummary(JSON.parse(fs.readFileSync(QUIZ, 'utf8')), s.body);
-  return { s, facts, quiz, quotes: s.quotes };
+  const facts = [
+    { label: '二级节', got: s.sections.length, want: 6 },
+    { label: '表格', got: s.tableCount, want: 3 },
+    { label: '正文汉字', got: s.hanzi, want: 4410 },
+    { label: '成组判据条数', got: numberedItems(s.body, '四、四诊合参'), want: 3 },
+    { label: '引文可核', got: q.ok, want: q.total },
+    { label: 'quiz 题数', got: quiz.total, want: 6 },
+    { label: 'check 题接地', got: quiz.checkGrounded, want: 3 },
+    { label: '答案位分布', got: quiz.distinctAnswers, want: 4 },
+  ];
+  return { s, q, quiz, facts };
 }
 
 function main() {
   const r = analyze();
   console.log(`中医诊断学 第 ${CHAPTER} 章 · ${TITLE}`);
-  console.log(`正文 ${r.s.hanzi} 汉字 · ${r.s.sections.length} 节 · ${r.s.tableCount} 表 · 引文 ${r.quotes.length} 条`);
+  console.log(`正文 ${r.s.hanzi} 汉字 · ${r.s.sections.length} 节 · ${r.s.tableCount} 表 · `
+    + `篇名级引文 ${r.s.quotes.length} 处（${r.s.quotes.join('、')}）`);
+  console.log(`底本引语 ${r.q.total} 条 · 逐字可核 ${r.q.ok} · 覆盖小节 ${r.q.locs.join(' ')}`);
   console.log('');
   for (const f of r.facts) console.log(`  ${f.got === f.want ? '✓' : '✗'} ${f.label} 现算 ${f.got} → 正文 ${f.want}`);
   console.log('');
   console.log(`quiz ${r.quiz.total} 题（pre ${r.quiz.stage.pre} / check ${r.quiz.stage.check} / post ${r.quiz.stage.post}）`);
-  console.log(`  check 接地 ${r.quiz.checkGrounded} 道 · 答案位置 ${r.quiz.answers.join('/')} · 最短解释 ${r.quiz.minExplain} 汉字`);
-  console.log('※ 教学边界：数字由正文现算，用于核对结构；本章为记录流程的教学整理，不构成诊断依据。');
+  console.log(`  答案位置 ${r.quiz.answers.join('/')} · 最短解释 ${r.quiz.minExplain} 汉字`);
+  for (const b of r.q.bad) console.log(`  ✗ 引文对不上：${b}`);
+  console.log('※ 教学边界：本章为四诊采集流程的教学整理，不构成诊断/辨证依据；数字由正文与底本现算，正文不复述。');
+  const fail = r.facts.some((f) => f.got !== f.want) || r.q.bad.length;
+  process.exit(fail ? 1 : 0);
 }
 
 if (require.main === module) main();
 
-module.exports = { analyze, CHAPTER, SLUG, TITLE, DIR, QUIZ };
+module.exports = { analyze, quotesTrace, CHAPTER, SLUG, TITLE, DIR, QUIZ, DIBEN };

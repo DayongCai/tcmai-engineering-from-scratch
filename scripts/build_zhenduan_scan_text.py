@@ -24,7 +24,7 @@ from collections import OrderedDict
 import pymupdf
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PDF = r'C:\Users\user\Desktop\02-中医诊断学（第五版）(1).pdf'
+PDF = os.path.join(ROOT, 'standards', 'zhenduan', 'sources', '中医诊断学（第五版）.pdf')
 ARCHIVE = os.path.join(ROOT, 'standards', 'zhenduan', 'sources', '中医诊断学（第五版）.pdf')
 OCR_DIR = os.path.join(ROOT, 'scratch', 'zhenduan_ocr', 'ocr')
 OUT_BEN = os.path.join(ROOT, 'standards', 'zhenduan', '底本-邓铁涛第五版.json')
@@ -98,7 +98,7 @@ def build_tree(toc):
             m = SEC_RE.match(t)
             if not m:
                 continue
-            sec = {'no': m.group(1), 'title': m.group(2).strip(), 'start': e['page'], 'subs': []}
+            sec = {'no': m.group(1), 'title': m.group(2).strip(), 'start': e['page'], 'subs': [], 'paras': []}
             ch['secs'].append(sec)
             sub = None
         elif e['level'] == 3 and sec:
@@ -135,11 +135,14 @@ def build_tree(toc):
                 it['end'] = (min(nxt2 - 1, u['end']) if nxt2 else u['end'])
                 if it['end'] < it['start']:
                     it['end'] = it['start']
-        for sec in c['secs']:
-            starts = [u['start'] for u in sec['subs']] or [sec['start']]
-            sec['end'] = max(starts + [sec['start']])
-            sec['end'] = min(c['end'], max(sec['end'],
-                             max((u['end'] for u in sec['subs']), default=sec['start'])))
+        # 节的结束页：按「同章内下一节起始 − 1」铺满，不被小节 end 卡死——
+        # 书里有的节不分小节（第1章 1.1/1.3/1.4），它们的正文只能靠节级范围承载。
+        secs = sorted(c['secs'], key=lambda s: s['start'])
+        for i, sec in enumerate(secs):
+            nxt = next((s['start'] for s in secs[i + 1:] if s['start'] > sec['start']), None)
+            sec_end = min(nxt - 1, c['end']) if nxt else c['end']
+            sec['end'] = min(c['end'], max(sec_end, sec['start'],
+                                           max((u['end'] for u in sec['subs']), default=sec['start'])))
     return chapters
 
 
@@ -209,6 +212,11 @@ def assign(chapters):
             if not (c['start'] <= page <= c['end']):
                 continue
             for sec in c['secs']:
+                if not sec['subs']:
+                    # 书里这一节不分小节（第1章 1.1/1.3/1.4 等）：整节当落位目标，正文进 sec['paras']
+                    if sec['start'] <= page <= sec.get('end', sec['start']):
+                        cands.append(sec)
+                    continue
                 for u in sec['subs']:
                     if u['start'] <= page <= u['end']:
                         cands.append(u)
@@ -229,7 +237,7 @@ def assign(chapters):
                     break
             if hit:
                 cur = hit
-            if cur['items']:
+            if cur.get('items'):
                 items = sorted(cur['items'], key=lambda it: it['start'])
                 tgt = next((it for it in items if it['start'] <= page <= it['end']), items[-1])
                 for it in items:
@@ -247,6 +255,9 @@ def counts(chapters):
     for c in chapters:
         for s in c['secs']:
             n_sec += 1
+            if not s['subs']:
+                n_para += len(s.get('paras') or [])
+                hanzi_total += sum(hanzi(p) for p in (s.get('paras') or []))
             for u in s['subs']:
                 n_sub += 1
                 n_para += len(u['paras'])
@@ -307,6 +318,7 @@ def main():
             ('secs', [
                 OrderedDict([
                     ('no', s['no']), ('title', s['title']),
+                    ('paras', s.get('paras') or []),
                     ('subs', [
                         OrderedDict([
                             ('no', u['no']), ('title', u['title']),
@@ -324,6 +336,17 @@ def main():
     units = []
     for ch in chapters:
         for s in ch['secs']:
+            if not s['subs']:
+                # 书里这一节不分小节：出「节单元」，locator 用两级号（教材·第1章·1.1），
+                # 这样该节正文不再无主，也不会被别的节挤掉。
+                body = '\n'.join(s.get('paras') or [])
+                if hanzi(body) >= 50:
+                    units.append(OrderedDict([
+                        ('chapter', ch['no']), ('chapterTitle', '第%s章 %s' % (ch['no'], ch['title'])),
+                        ('sec', s['title']), ('sub', s['no']), ('title', s['title']),
+                        ('locator', '教材·第%s章·%s' % (ch['no'], s['no'])), ('body', body),
+                        ('hanzi', hanzi(body)), ('items', []),
+                    ]))
             for u in s['subs']:
                 body = '\n'.join(u['paras']) if u['paras'] else '\n'.join(
                     p for it in u['items'] for p in (it.get('paras') or []))

@@ -1,5 +1,8 @@
 {
  "_note": "跨课引用登记表。check_scaffold_paths.py 默认把「指向别课的 standards 目录」判为脚手架残留；本表登记合法跨课引用，每条必须写理由。新增条目要能回答：这一课为什么必须读那一课的底本？答不上来就不该登记，应改代码。",
+ "01-zhongyi/05-zhongyi-zhen-duan-xue": {
+  "icd11": "第 11 章「证候规范化」把命名对账落到 ICD-11 传统医学章节：定义库 2,394 条与中文名 1,120 条是该章唯一的外部计数来源；底本无此章，项目侧数据必须与教材口径分开标注"
+ },
  "01-zhongyi/10-zhongyi-neike-xue": {
   "fangji": "第 13 章「证方疗效」按方剂学方剂层（standards/fangji/formulas.json，114 首）现算，是本章唯一的数字来源",
   "icd11": "第 14 章「分型与 ICD-11 映射」要读 ICD-11 传统医学章节镜像（D:\\ICD11-source 落库后的 standards/icd11）",
