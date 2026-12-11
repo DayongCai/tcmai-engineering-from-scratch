@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>第 12 章 · 介入能做的是「局部控制」，不是「替代诊断」 · 幻灯片</title>
+<style>
+
+:root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
+--jade:#1f6f5c;--jade-soft:#e3efe9;--cinnabar:#a8321e;--cinnabar-soft:#f7e6e2;--gold:#a8862a;
+--sans:system-ui,-apple-system,"Segoe UI","Noto Sans SC","Microsoft YaHei",sans-serif;
+--serif:"Songti SC","Noto Serif SC",Georgia,serif;
+--mono:ui-monospace,"Cascadia Mono",Consolas,monospace;}
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#12110f;color:var(--ink);font-family:var(--sans)}
+#deck{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth}
+.slide{min-height:100%;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;
+  padding:5vh 7vw;background:var(--paper);border-bottom:1px solid #000}
+.slide-inner{max-width:1000px;width:100%;margin:0 auto}
+.slide-foot{max-width:1000px;width:100%;margin:3vh auto 0;display:flex;justify-content:space-between;
+  font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+h1.big{font-family:var(--serif);font-size:clamp(28px,4.4vw,54px);line-height:1.25;margin:0}
+blockquote.motto{font-family:var(--serif);font-size:clamp(20px,2.6vw,34px);line-height:1.6;margin:0;
+  border-left:6px solid var(--gold);padding-left:24px}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--jade);
+  text-transform:uppercase;margin-bottom:14px}
+.kicker.warn{color:var(--cinnabar)}
+p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var(--serif)}
+.compact{font-size:clamp(19px,1.75vw,27px);line-height:1.85;max-height:70vh;overflow:hidden}
+.compact.dense{font-size:clamp(16px,1.42vw,22px);line-height:1.6;max-height:80vh}
+.compact.dense table{font-size:14px}
+.compact.denser{font-size:clamp(14px,1.22vw,18px);line-height:1.5;max-height:82vh}
+.compact.denser table{font-size:12px}
+.compact.denser pre{font-size:12px}
+.compact h2,.compact h3{font-family:var(--serif);margin:.6em 0 .3em;font-size:1.15em}
+.compact pre{background:var(--paper-2);border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;font-size:15px}
+.compact code{background:var(--paper-2);border:1px solid var(--line);border-radius:4px;padding:1px 4px;font-family:var(--mono)}
+.compact table{border-collapse:collapse;font-size:16px;width:100%}
+.compact th,.compact td{border:1px solid var(--line);padding:5px 8px;text-align:left}
+/* 公式（与 site/style.css 同一套规则，保证幻灯片与站点显示一致） */
+.math{font-style:italic;font-family:var(--serif)}
+.math-block{display:block;text-align:center;font-family:var(--serif);font-size:1.05em;margin:.8em 0}
+.math-op,.math-text,.math-rm{font-style:normal}
+.math-op{padding:0 .12em}
+.math-cal{font-style:normal}
+.math-bb{font-style:normal;font-weight:700}
+.frac{display:inline-block;vertical-align:middle;text-align:center;font-style:normal;margin:0 .15em;line-height:1.15}
+.frac-num{display:block;padding:0 .3em;border-bottom:1px solid currentColor}
+.frac-den{display:block;padding:0 .3em}
+.math-sqrt{font-style:normal;margin-right:.05em}
+.math-line{border-top:1px solid currentColor;font-style:normal;padding-top:.05em}
+.math-note{font-size:.8em;font-style:normal}
+.figure-host{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+#hud{position:fixed;right:14px;bottom:12px;font-family:var(--mono);font-size:12px;color:#8a8578;
+  background:#faf8f3cc;border:1px solid var(--line);border-radius:8px;padding:5px 10px}
+@media print{.slide{page-break-after:always;min-height:auto}#hud{display:none}}
+</style>
+</head>
+<body>
+<div id="deck">
+<section class="slide" data-i="0">
+  <div class="slide-inner"><h1 class="big">第 12 章 · 介入能做的是「局部控制」，不是「替代诊断」</h1></div>
+  <div class="slide-foot"><span>1 / 29</span><span>title</span></div>
+</section>
+<section class="slide" data-i="1">
+  <div class="slide-inner"><blockquote class="motto">「病有远近，证有中外，治有轻重。」——《素问·至真要大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 29</span><span>motto</span></div>
+</section>
+<section class="slide" data-i="2">
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一位 68 岁患者，肺癌脊柱转移，胸椎压缩骨折、疼痛评分 8 分，卧床。家属问「能不能开刀」。骨科会诊的答案是先做椎体成形加放疗，疼痛缓解后再评估。家属不理解：不做手术，怎么算治疗？问题在于把「治疗」等同于「切除」——影像引导下的介入，解决的正是「不能开刀、但症状必须处理」这一类需求，而它的边界同样清楚：止痛与局部控制，不改变病理诊断，也不替代全身治疗。</p></div>
+  <div class="slide-foot"><span>3 / 29</span><span>problem</span></div>
+</section>
+<section class="slide" data-i="3">
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（骨肿瘤与骨病病人里，能耐受开放手术的是少数；疼痛、出血、病理性骨折这些症状不会等手术排期）+ 知识积累（介入的适应证按「目的」分三类——诊断、姑息、治疗；不分目的就谈技术，会把姑息当成根治，把活检当成小操作）</p></div>
+  <div class="slide-foot"><span>4 / 29</span><span>roots</span></div>
+</section>
+<section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、先分目的：三类用途，三套判据</div>
+                <div class="compact"><p>介入在骨伤科的角色，先要分清目的。目的不同，适应证、操作、随访都不同。骨伤科的介入，大致三类：诊断性、治疗性、姑息性。</p>
+<p><strong>诊断性介入。</strong> 活检是最典型的诊断性介入。它的目的是取到组织、定性质，判据是路径安全、取材合格、能与后续手术衔接。诊断性介入不追求治疗效果，追求的是让后续治疗有依据。把活检当治疗、或把治疗当活检，都是目的错位。</p>
+<p><strong>治疗性介入。</strong> 栓塞、消融、成形里，有一部分是治疗性的：术前栓塞减少术中出血、消融根治某些小的良性或寡转移病灶、成形稳定椎体缓解疼痛。治疗性介入的判据是适应证明确、能完整覆盖或有效控制、并发症可控。治疗性介入追求的是控制病灶，而不是替代诊断。</p>
+<p><strong>姑息性介入。</strong> 转移灶的止痛成形、富血肿瘤的姑息栓塞、不能手术病灶的姑息消融，都是姑息性介入。姑息性介入的判据是缓解症状、改善生活质量、代价可接受，不追求根治。把姑息当根治，是介入最常见的定位错误。</p></div></div>
+  <div class="slide-foot"><span>5 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、先分目的：三类用途，三套判据</div>
+                <div class="compact"><p>三类用途，三套判据。诊断性看路径与取材，治疗性看适应证与覆盖，姑息性看症状与代价。把目的先分清，介入才不会越位——不会拿姑息的手段去求根治，也不会拿诊断的手段去求疗效。目的清楚，介入的每一步才有依据。</p>
+<p>三类用途的落地，是一张目的判据表。诊断性介入看三样：路径是否安全、取材是否合格、能否与手术衔接。治疗性介入看三样：适应证是否明确、能否完整覆盖或控制、并发症是否可控。姑息性介入看三样：能否缓解症状、能否改善生活、代价是否可接受。三类各看三样，把表列出来，介入的目的判断就有了依据。目的错，后面全错；目的对，后面的路径、操作、随访才有方向。把这张表放在术前评估里，介入的第一步就不会偏。</p></div></div>
+  <div class="slide-foot"><span>6 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、先分目的：三类用途，三套判据</div>
+                <div class="compact"><p>三类用途还要与病灶特点配对。良性肿瘤适合诊断性或治疗性介入（活检或消融）；寡转移适合治疗性或姑息性（消融或成形）；多发转移适合姑息性（成形、栓塞止痛）；富血肿瘤适合术前栓塞。目的与病灶配对，介入才匹配。配对错了，比如给多发转移做消融根治，就是拿局部手段对全身病，注定失败。把目的与病灶放一起看，介入的定位才准。</p>
+<p>三类用途的边界，是介入只是局部的。不管哪一类，介入能处理的都是局部的问题：局部取组织、局部控制病灶、局部缓解症状。它不能替代全身评估、不能替代系统治疗、不能替代病理诊断。把局部这条边界写在每一类前面，介入才不会越位。骨伤科的介入，是整体治疗里的一环，不是全部。</p></div></div>
+  <div class="slide-foot"><span>7 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、先分目的：三类用途，三套判据</div>
+                <div class="compact"><p>活检的报告，要写清三件事：取了什么、取到了什么、下一步。取了什么（部位、路径、方式）、取到了什么（病理结果或取材合格性）、下一步（等病理、再活检、转手术）。三件事写全，活检的报告才闭环。只写取了、不写取到与下一步，活检就成了半截。活检是诊断链上的一环，报告要把这一环接上前后的环。接上了，诊断才不中断。</p></div></div>
+  <div class="slide-foot"><span>8 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、活检：一条路径决定了一次手术</div>
+                <div class="compact"><p>活检是介入里最需要规划的一步。它的路径，常常决定后续手术能不能做、怎么做。一条错误的针道，可能把一个可保肢的肿瘤变成需要截肢。</p>
+<p><strong>路径要落在切除范围内。</strong> 活检针道要沿着将来手术切除的方向走，针道经过的组织要能被一并切除。如果针道穿过正常组织或关节，肿瘤细胞可能沿针道种植，把本来局限的病变带到别处。规划路径时，要想到将来怎么切，而不是只看现在怎么取。</p>
+<p><strong>取材要取活边与中心。</strong> 取材要取肿瘤的活边（生长活跃、细胞丰富）与中心（有代表性的区域），避开坏死、出血与钙化。取到坏死组织，病理可能报不出结果；取到活边，才能定性质。取材量与取材点，要与病理科沟通，确保取到的组织能做诊断。</p>
+<p><strong>路径要避开危险结构。</strong> 神经、血管、关节、胸膜，都是要避开的。影像引导能把针送到位，但路径的选择要靠解剖知识与影像的结合。一个避开危险结构的路径，比一个取到更多组织的路径更重要。安全第一，取材第二。</p></div></div>
+  <div class="slide-foot"><span>9 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、活检：一条路径决定了一次手术</div>
+                <div class="compact"><p><strong>活检要与手术衔接。</strong> 活检的时机、路径、取材，都要与后续手术衔接。先活检后手术，还是先手术（冰冻）后决定，要看病变的性质与部位。把活检放进整个治疗计划，而不是孤立地做，活检才不会成为后续治疗的障碍。一条路径决定一次手术，说的就是这种衔接。</p>
+<p>活检的规划，要落到一张路径图上。在影像上标出病灶、进针点、针道路径、需要避开的神经血管与关节、将来手术的切除范围。路径图一画，能不能活检、从哪活检、会不会种植，就一目了然。图上作业比脑内规划可靠，尤其是复杂部位。把路径图画进术前评估，活检才不是凭手感，而是有规划、有依据。</p>
+<p>活检的取材，要与病理沟通。病理需要什么样的组织、要不要固定、要不要特殊染色、要不要做分子检测，都要提前说清楚。取少了、取错了、固定错了，都可能让病理做不出结果。把病理的需求放进活检计划，取材才不是取了再说。活检的成功，一半在取到位，一半在取得对。取得到、取得对，病理才给得出答案。</p></div></div>
+  <div class="slide-foot"><span>10 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、活检：一条路径决定了一次手术</div>
+                <div class="compact"><p>活检的风险，要如实告知与记录。出血、感染、神经损伤、针道种植，都是要告知的。告知不是免责，而是让病人参与决策；记录不是走形式，而是为随访与复盘留依据。把风险写进知情同意与病历，活检才规范。活检是有创操作，风险要摆到明处，而不是只讲成功率。</p>
+<p>栓塞的报告，要写清四件事：造影所见、栓塞的靶血管、栓塞材料与范围、术后影像与并发症。四件事写全，栓塞才可复核、可随访。只写栓了、不写栓了哪、栓了多少，随访就无法判断是否彻底。栓塞的精准，体现在报告里就是靶血管与范围写得清。把四件事写进报告，栓塞的规范化就落到了纸面。</p></div></div>
+  <div class="slide-foot"><span>11 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、血管造影与栓塞：适应证与代价</div>
+                <div class="compact"><p>血管造影与栓塞，是骨伤科介入里技术含量较高的一类。它的适应证明确，代价也明确。</p>
+<p><strong>适应证。</strong> 术前栓塞用于富血肿瘤（如肾癌转移、骨巨细胞瘤、动脉瘤样骨囊肿），减少术中出血；姑息栓塞用于不能手术的富血肿瘤或血管畸形，控制症状；诊断性造影用于明确血供、规划手术或栓塞。适应证的核心，是病灶富血、栓塞能改变结局。</p>
+<p><strong>代价。</strong> 栓塞的代价包括：栓塞后综合征（疼痛、发热）、误栓（栓塞了正常血管，造成缺血）、血管损伤、造影剂过敏与肾损伤。富血肿瘤栓塞后，还可能出现肿瘤坏死、肿胀、压迫加重。代价要在术前评估，在术中控制，在术后监测。</p>
+<p><strong>技术与边界。</strong> 栓塞要超选择，尽量只栓病灶的供血动脉，保护正常血管。超选择能减少误栓，但也增加操作难度与时间。边界是：能超选择就超选择，不能超选择就权衡利弊。栓塞不是越彻底越好，而是越精准越好。</p></div></div>
+  <div class="slide-foot"><span>12 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、血管造影与栓塞：适应证与代价</div>
+                <div class="compact"><p><strong>与手术的接口。</strong> 术前栓塞的时机，要与手术衔接。栓塞太早，侧支循环可能重建；栓塞太晚，来不及安排手术。一般术前数小时到一天内栓塞，具体以术式与机构规范为准【教学设定】。把栓塞放进手术计划，而不是孤立地做，栓塞才发挥最大作用。</p>
+<p>栓塞的适应证，要按病灶血供定。富血肿瘤（肾癌、甲状腺癌转移、骨巨细胞瘤、动脉瘤样骨囊肿、血管瘤）是典型适应证；血供一般的病灶，栓塞收益有限；缺血性病变，栓塞可能有害。判断血供，靠造影与影像（增强 CT、MRI、血管造影）。血供判断清楚，栓塞才有靶，才不会误栓或无效。适应证的血供判断，是栓塞的第一道。</p>
+<p>栓塞的代价，要术前算清。栓塞后综合征（疼痛、发热）多数可控，但误栓造成的缺血、脊髓或神经缺血，可能是灾难性的。脊柱部位的栓塞，尤其要小心脊髓动脉（如根髓动脉），误栓可能造成截瘫。所以脊柱栓塞要超选择、要造影确认、要有人把关。代价大的部位，操作要更谨慎。把代价算在前面，栓塞才不是冒险，而是权衡后的选择。</p></div></div>
+  <div class="slide-foot"><span>13 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、血管造影与栓塞：适应证与代价</div>
+                <div class="compact"><p>栓塞的边界，是它改善血供条件，不治疗病灶本身。术前栓塞减少出血，但肿瘤还在；姑息栓塞缓解症状，但病灶未灭活。把栓塞当治疗、当根治，是越位。栓塞的位置，是治疗的辅助或姑息的环节。把边界写清，栓塞才用对地方。栓塞能做的，是改变血供与出血，不是消灭病灶。</p></div></div>
+  <div class="slide-foot"><span>14 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、椎体成形与消融：两个高频操作的边界</div>
+                <div class="compact"><p>椎体成形与消融，是骨伤科介入里最高频的两个操作。它们各有明确的适应证与边界，混用就会出问题。</p>
+<p><strong>椎体成形。</strong> 适应证是椎体压缩性骨折（骨质疏松性或转移性）引起的疼痛，保守治疗无效；椎体血管瘤、转移灶的稳定与止痛。判据是疼痛与骨折节段对应、椎体后壁完整（或可控）、无严重神经压迫。椎体成形的边界是：它稳定椎体、缓解疼痛，不切除肿瘤、不解除神经压迫、不改变病理诊断。把成形当肿瘤治疗，是常见的越位。</p>
+<p><strong>消融。</strong> 适应证是小的良性肿瘤（如骨样骨瘤）、寡转移灶、不能手术的疼痛性病灶。判据是病灶可完整覆盖、离危险结构有安全距离、无广泛转移。消融的边界是：它局部灭活病灶，不处理转移、不替代系统治疗、不适用于大范围或紧贴神经血管的病灶。把消融当根治，是另一个常见的越位。</p></div></div>
+  <div class="slide-foot"><span>15 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、椎体成形与消融：两个高频操作的边界</div>
+                <div class="compact"><p><strong>两个操作的共同边界。</strong> 它们都是局部控制，不是全身治疗；都缓解症状或控制局部，不改变病理、不替代系统治疗；都有并发症（骨水泥渗漏、消融后水肿与神经损伤），要监测。把局部控制这条边界记住，椎体成形与消融才不越位。局部控制能做什么、不能做什么，是这类介入的核心。</p>
+<p><strong>两个操作的衔接。</strong> 椎体成形与消融可以联合（消融后成形），用于转移灶的止痛与稳定。联合的判据是病灶适合消融、椎体需要稳定、无禁忌。联合不是常规，而是按病灶特点选择。把联合放进适应证里，两个高频操作才用得其所。</p>
+<p>椎体成形的适应证与边界，要用一句话记住：稳定椎体、缓解疼痛，不切除肿瘤、不解压神经、不改病理。适应证是压缩骨折或转移灶的疼痛，边界是不碰神经、不碰肿瘤本身。把这句话记住，成形就不会被当成肿瘤治疗。成形做得好，是疼痛与稳定的工具；做得越位，是把姑息当根治。一句话分清能与不能，成形就用对了。</p></div></div>
+  <div class="slide-foot"><span>16 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、椎体成形与消融：两个高频操作的边界</div>
+                <div class="compact"><p>消融的适应证与边界，也用一句话记住：局部灭活小病灶，不处理转移、不替代系统治疗、不碰危险结构。适应证是小的良性肿瘤、寡转移、疼痛灶，边界是可完整覆盖、离神经有安全距离、无广泛转移。把这句话记住，消融就不会被当成万能。消融做得好，是局部控制的利器；做得越位，是把局部手段用于全身病。一句话分清能与不能，消融就用对了。</p>
+<p>两个操作的联合，要按病灶选。消融后成形，适合转移灶既要灭活又要稳定的情形；单独成形，适合只需稳定的压缩；单独消融，适合只需灭活的小病灶。联合不是越多越好，而是按需组合。把联合的适应证写清，两个高频操作才不叠加风险。联合的价值，在于一加一大于二，而不是两个都做一遍。</p>
+<p>介入的病历，与开放手术的病历是同一套要求：适应证、操作、并发症、随访，缺一不可。区别只在介入的引导方式与局部性。把介入当小操作、病历从简，是常见的误区。介入的风险不少，病历不能省。把介入的病历做全，介入的规范化才有基础。病历是介入的底线，不是加分项。</p></div></div>
+  <div class="slide-foot"><span>17 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">五、围术期与随访：介入也有它的「病历」</div>
+                <div class="compact"><p>介入不是一次操作，而是一段有围术期、有随访的过程。它也有它的病历——记录适应证、路径、操作、并发症、随访，和开放手术一样需要规范。</p>
+<p><strong>术前评估。</strong> 术前要评估适应证、禁忌证、影像、实验室、凝血、过敏史。影像要明确病灶的位置、大小、与危险结构的关系；实验室要看凝血、肾功能（造影剂）；过敏史要看造影剂。术前评估做足，术中才不意外。</p>
+<p><strong>术中记录。</strong> 术中要记录路径、引导方式、操作步骤、用药、并发症。引导方式（CT、超声、透视）要写清；路径要写清；并发症（渗漏、出血、气胸）要写清。术中记录是术后随访与复盘的依据，不能省。</p>
+<p><strong>术后监测。</strong> 术后要监测症状、神经功能、并发症。骨水泥渗漏要看有无神经症状、有无肺栓塞；消融后要看有无水肿加重、有无神经损伤；栓塞后要看有无缺血、有无栓塞后综合征。术后监测到位，并发症才能早发现。</p></div></div>
+  <div class="slide-foot"><span>18 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、围术期与随访：介入也有它的「病历」</div>
+                <div class="compact"><p><strong>随访。</strong> 随访要看疗效（疼痛缓解、病灶控制）、并发症（渗漏、复发）、下一步（继续、追加、转手术）。随访的间隔与内容，按操作与病灶定。把随访写进病历，介入才是一段完整的过程，而不是一次操作。</p>
+<p>介入的病历，要能支撑复盘。一份好的介入病历，至少有：适应证与目的、影像评估、路径与引导方式、操作步骤与用药、并发症与处理、术后影像、随访计划。这几项写全，出了问题能复盘，随访能对照，经验能积累。病历不全，操作就成了一次性的，无法改进。把病历当介入的一部分，介入才可持续。</p>
+<p>围术期的三个节点，要各有清单。术前清单：适应证、禁忌、影像、实验室、过敏、知情同意。术中清单：路径、引导、用药、并发症、影像确认。术后清单：症状、神经功能、并发症、影像、随访。三个清单，把围术期拆成可核对的步骤。清单化不是为了繁琐，而是为了不漏。把三个清单用起来，介入的围术期才规范。</p></div></div>
+  <div class="slide-foot"><span>19 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、围术期与随访：介入也有它的「病历」</div>
+                <div class="compact"><p>随访的三个问题，要每次都问。第一，疗效如何（疼痛、病灶控制）？第二，有无并发症（渗漏、复发、神经损伤）？第三，下一步做什么（继续、追加、转手术）？三个问题问完，随访才有效。随访不是拍张片子就完，而是回答这三个问题。把三个问题写进随访模板，介入的随访才不流于形式。</p></div></div>
+  <div class="slide-foot"><span>20 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">六、四条常见失败，与各自的预防</div>
+                <div class="compact dense"><p>介入有四条常见失败，各有各的预防。把失败与预防成对记住，比单记操作步骤有用。</p>
+<p><strong>失败一：适应证错。</strong> 把姑息当根治、把不能覆盖的病灶当可消融、把有神经压迫的当可成形。预防是先分目的、明确适应证、评估病灶能否覆盖或控制。适应证错，操作再漂亮也没用。</p>
+<p><strong>失败二：路径或覆盖错。</strong> 活检路径穿过正常组织造成种植，消融范围不够造成残留，成形节段选错造成无效。预防是术前规划路径与覆盖、术中影像确认、术后影像评估。路径与覆盖，是介入成败的关键。</p>
+<p><strong>失败三：并发症失控。</strong> 骨水泥渗漏造成神经损伤或肺栓塞、误栓造成缺血、消融造成神经热损伤。预防是术前评估危险结构、术中控制注入量与温度、术后监测。并发症不可完全避免，但要可控、可发现、可处理。</p>
+<p><strong>失败四：随访缺失。</strong> 做完就不管，复发与并发症没发现。预防是把随访写进病历、按计划随访、写清疗效与下一步。介入不是做完就结束，而是随访到位才完整。随访缺失，是介入最容易被忽视的失败。</p></div></div>
+  <div class="slide-foot"><span>21 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">六、四条常见失败，与各自的预防</div>
+                <div class="compact"><p>四条失败的共同预防，是规范——规范的目的、路径、操作、随访。规范不是束缚，而是把风险降到最低的办法。把四条失败记在心里，介入的每一步才不踩坑。</p>
+<p>四条失败的预防，核心是规范与自知。规范，是把目的、路径、操作、随访按标准做；自知，是知道介入能做什么、不能做什么，不越位。规范加自知，四条失败就能防住大半。剩下的，靠经验与团队。介入不是一个人的手艺，而是一个团队（影像、介入、骨科、病理、肿瘤）的协作。把规范与自知放在前面，介入的失败才会少而可控。</p>
+<p>四条失败的共同根源，是目的错位与边界不清。目的错位，把姑息当根治，就会过度操作、过度期待；边界不清，把局部当全身，就会漏掉系统治疗、耽误整体。纠正的办法，是先分目的、再划边界，然后才谈操作。目的与边界对了，操作才有意义。把目的与边界放在操作之前，介入才不本末倒置。</p></div></div>
+  <div class="slide-foot"><span>22 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">六、四条常见失败，与各自的预防</div>
+                <div class="compact"><p>四条失败的边界，是它们不能完全避免。介入是有创的、有风险的，失败总有可能。规范与自知能减少失败，但不能消灭失败。所以还要有兜底：并发症的应急预案、失败后的补救方案、多学科的会诊机制。把兜底放进流程，介入才不是孤注一掷。承认失败的可能，才能把失败的影响降到最低。</p></div></div>
+  <div class="slide-foot"><span>23 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">七、与开放手术的分工：什么时候不该做介入</div>
+                <div class="compact"><p>介入与开放手术，是分工，不是替代。分清楚什么时候该介入、什么时候不该介入，是介入医生的基本功。</p>
+<p><strong>该介入的情形。</strong> 不能耐受手术的、病灶适合局部控制的、需要术前减少出血的、需要姑息止痛的，适合介入。介入的优点是创伤小、恢复快、可重复；缺点是局部控制、不切除、不改变病理。适合介入的，是那些介入的优点能覆盖缺点、且开放手术代价太大的情形。</p>
+<p><strong>不该介入的情形。</strong> 需要完整切除的、有严重神经压迫需要减压的、病灶太大无法覆盖的、需要病理诊断而活检风险高的、有广泛转移需要系统治疗的，不该单独做介入。这些情形，介入要么做不到，要么只是辅助。把不该介入的情形记住，介入才不越位、不耽误。</p>
+<p><strong>介入与手术的衔接。</strong> 很多时候，介入与手术是衔接的：术前栓塞减少出血、术后介入处理残留、姑息介入配合系统治疗。衔接的关键，是把介入放进整体治疗计划，而不是孤立地做。介入是治疗链条上的一环，不是链条的全部。</p></div></div>
+  <div class="slide-foot"><span>24 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">七、与开放手术的分工：什么时候不该做介入</div>
+                <div class="compact"><p><strong>分工的边界。</strong> 介入能做局部控制，不能替代诊断、不能替代切除、不能替代系统治疗。开放手术能切除、能减压、能重建，但也有创伤与风险。两者各有边界，按病灶与病人选择。把分工的边界写清楚，介入与手术才各司其职，病人才能得到最合适的治疗。
+把这一章压成三句话。第一句：介入先分目的，诊断、治疗、姑息三套判据，目的错则全错。第二句：活检路径决定手术，栓塞成形消融都是局部控制，边界要写清。第三句：介入有围术期与随访，有四条常见失败，规范与自知是预防。三句话守住，介入才既有用又不越位。这也是本章标题的落地——介入能做的是局部控制，不是替代诊断；把目的、边界、随访写清，介入才是整体治疗里可靠的一环，而不是孤立的操作。</p></div></div>
+  <div class="slide-foot"><span>25 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">七、与开放手术的分工：什么时候不该做介入</div>
+                <div class="compact"><p>最后再说一句边界。介入的价值，在于用最小的代价解决局部问题；介入的风险，也在于把局部当全部。分清局部与全部，分清姑息与根治，分清辅助与主角，介入才用得好。影像引导给了介入一双眼睛，但这双眼睛只能看局部；全身的评估、系统的治疗、病理的诊断，仍要靠团队。把介入放进团队与整体，它才是可靠的局部手段；把介入当成单打独斗，它就容易越位。这一章的意义，就在把这条边界划清——介入能做局部控制，就守好局部控制；局部之外的诊断、系统治疗与整体决策，交给团队，介入才既可靠又不越位。守住这条边界，介入的手段越强，越不容易伤到不该伤的地方，这是介入最朴素的自觉。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>26 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">七、与开放手术的分工：什么时候不该做介入</div>
+                <div class="compact"><p>补一句界线：介入是局部控制，它改变的是病灶局部的血供、压力或占位效应，不改变病因本身。因此报告与病程记录里要写清「本次处理解决了什么、什么仍待处理」，把局部控制与病因治疗分开记账；两笔账混在一起，随访时就分不清是病灶进展，还是原本就没处理。</p></div></div>
+  <div class="slide-foot"><span>27 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li><strong>本章不给具体剂量、栓塞材料与消融参数。</strong> 这些依设备、部位与术者经验而定，须按机构规范与产品说明执行。</li><li><strong>介入不替代病理诊断，也不替代全身治疗。</strong> 骨肿瘤的化疗、靶向与免疫治疗由肿瘤专科决定。</li><li><strong>本章不涉及介入的并发症处理细节</strong>（如骨水泥渗漏的取出、脊髓缺血的抢救），这些属于专科急救流程。</li><li><strong>儿童与脊柱部位的介入需要相应的专科团队与设备条件</strong>，不具备时应转诊。</li></ul>
+<p><strong>免责声明:</strong> 本章为影像诊断学的教学材料，不构成诊断或治疗意见。介入操作的适应证、路径与参数须由具备资质的介入医师依影像、病理与所在机构规范决定。</p></div></div>
+  <div class="slide-foot"><span>28 / 29</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
+  <div class="slide-foot"><span>29 / 29</span><span>disclaimer</span></div>
+</section>
+</div>
+<div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>
+<script>/**
+ * [tcmP] figures.js —— 中医概念动画图（纯 SVG + rAF，无依赖）
+ *
+ * 自动挂载：文档里写
+ *     <div data-figure="wuxing-cycle"></div>
+ * 即可。支持悬停暂停；系统开启「减少动态效果」时渲染为静态帧。
+ *
+ * 与 ai-engineering-from-scratch 的 site/figures.js 同构（同样的 el/loop/registry 形态），
+ * 图目换成中医概念：
+ *   yin-yang-sigmoid    阴阳 → 二分类：sigmoid 决策边界扫过，样本左右归属翻转
+ *   wuxing-cycle        五行生克：相生正向流动 + 相克五角星流动
+ *   zangxiang-graph     藏象：脏腑 → 官窍 → 情志 的边逐步点亮
+ *   sizhen-fusion       四诊合参：四通道 → 融合层 → 证候输出
+ *   meridian-lookup     经络腧穴：KD-Tree 空间划分 + 最近邻查询
+ *   junchen-attention   君臣佐使：药味 → 权重矩阵高亮
+ */
+
+(function () {
+  'use strict';
+
+  const NS = 'http://www.w3.org/2000/svg';
+  const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ── SVG 小工具 ──
+  function el(name, attrs, kids) {
+    const e = document.createElementNS(NS, name);
+    for (const k in attrs || {}) e.setAttribute(k, attrs[k]);
+    (Array.isArray(kids) ? kids : kids ? [kids] : []).filter(Boolean).forEach((c) => e.appendChild(c));
+    return e;
+  }
+  const txt = (s) => document.createTextNode(s);
+
+  function label(x, y, s, opts) {
+    return el('text', Object.assign(
+      { x, y, 'font-family': 'var(--sans)', 'font-size': 12, fill: 'var(--muted)' },
+      opts || {}
+    ), [txt(s)]);
+  }
+  function mono(x, y, s, opts) {
+    return el('text', Object.assign(
+      { x, y, 'font-family': 'var(--mono)', 'font-size': 11, fill: 'var(--muted)', 'letter-spacing': '.1em' },
+      opts || {}
+    ), [txt(s)]);
+  }
+
+  function svgRoot(host, W, H, aria) {
+    const svg = el('svg', {
+      viewBox: `0 0 ${W} ${H}`, width: '100%', role: 'img', 'aria-label': aria || '',
+      style: 'display:block;max-width:100%;height:auto',
+    });
+    host.appendChild(svg);
+    return svg;
+  }
+
+  // 悬停暂停 + 时间归一化
+  function loop(host, fn, period, opts) {
+    period = period || 6400;
+    opts = opts || {};
+    let raf, paused = false, t0 = performance.now();
+    const onTick = (now) => {
+      if (!paused) fn((((now - t0) % period) / period));
+      raf = requestAnimationFrame(onTick);
+    };
+    host.addEventListener('mouseenter', () => { paused = true; });
+    host.addEventListener('mouseleave', () => { paused = false; });
+    if (REDUCED) { fn(opts.staticT == null ? 0.62 : opts.staticT); return function () {}; }
+    raf = requestAnimationFrame(onTick);
+    return () => cancelAnimationFrame(raf);
+  }
+
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const easeIO = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
+  const clamp01 = (x) => (x < 0 ? 0 : x > 1 ? 1 : x);
+  const sigmoid = (z) => 1 / (1 + Math.exp(-z));
+
+  const FIGURES = {};
+
+  /* ───────────────────── yin-yang-sigmoid ─────────────────────
+     阴阳 → 二分类。左侧散点：X 轴「寒热倾向」，输出 sigmoid 概率。
+     扫描线扫过阈值，样本随阈值的移动左右换边，右侧给出准确率。
+  */
+  FIGURES['yin-yang-sigmoid'] = function (host) {
+    const W = 720, H = 400, PAD = 54;
+    const svg = svgRoot(host, W, H, '阴阳二分类与 sigmoid 决策边界');
+    const plotW = W - PAD * 2, plotH = H - 150;
+
+    // 样本：12 条八纲典型证候（阴=0 阳=1）
+    const data = [
+      [-2.2, 0], [-1.8, 0], [-1.4, 0], [-1.1, 0], [-0.6, 0], [-0.2, 0],
+      [0.2, 1], [0.6, 1], [1.1, 1], [1.5, 1], [1.9, 1], [2.4, 1],
+    ];
+    const X = (v) => PAD + ((v + 3) / 6) * plotW;
+    const Y = (p) => H - 90 - p * plotH;
+
+    // 坐标轴
+    svg.appendChild(el('line', { x1: PAD, y1: H - 90, x2: W - PAD, y2: H - 90, stroke: 'var(--line)' }));
+    svg.appendChild(el('line', { x1: PAD, y1: H - 90, x2: PAD, y2: H - 90 - plotH, stroke: 'var(--line)' }));
+    svg.appendChild(mono(PAD, H - 72, '寒 / 阴 →'));
+    svg.appendChild(mono(W - PAD, H - 72, '← 热 / 阳', { 'text-anchor': 'end' }));
+    svg.appendChild(mono(8, PAD - 22, 'P(阳)'));
+    svg.appendChild(mono(W - PAD - 130, 26, 'sigmoid 决策边界'));
+
+    const curve = el('path', { d: '', fill: 'none', stroke: 'var(--jade)', 'stroke-width': 2.5 });
+    svg.appendChild(curve);
+    const threshLine = el('line', { stroke: 'var(--cinnabar)', 'stroke-dasharray': '5 4', 'stroke-width': 1.6 });
+    svg.appendChild(threshLine);
+
+    const pts = data.map(([x, y]) => {
+      const g = el('g', {});
+      const c = el('circle', { r: 6, cx: X(x), cy: H - 90 - 0.5 * plotH, fill: y ? 'var(--cinnabar)' : 'var(--jade)', opacity: 0.85 });
+      const cls = el('text', {
+        x: X(x), y: H - 90 - 0.5 * plotH + 4, 'text-anchor': 'middle',
+        'font-family': 'var(--sans)', 'font-size': 10, fill: '#fff',
+      }, [txt(y ? '阳' : '阴')]);
+      g.appendChild(c); g.appendChild(cls);
+      svg.appendChild(g);
+      return { x, y, c, cls };
+    });
+
+    const accText = label(PAD, 26, '', { fill: 'var(--ink)', 'font-size': 13 });
+    svg.appendChild(accText);
+
+    let pathD = '';
+    for (let i = 0; i <= 60; i += 1) {
+      const xv = -3 + (i / 60) * 6;
+      const p = sigmoid(1.6 * xv + 0.1);
+      pathD += `${i === 0 ? 'M' : 'L'}${X(xv).toFixed(1)},${Y(p).toFixed(1)}`;
+    }
+    curve.setAttribute('d', pathD);
+
+    loop(host, (t) => {
+      // 阈值在 0..1 之间来回扫
+      const thr = 0.15 + 0.7 * easeIO(1 - Math.abs(2 * t - 1));
+      const pThr = 0.1 + thr * 0.85;
+      const xThr = (Math.log(pThr / (1 - pThr)) - 0.1) / 1.6;
+      threshLine.setAttribute('x1', X(xThr));
+      threshLine.setAttribute('x2', X(xThr));
+      threshLine.setAttribute('y1', H - 90 - plotH - 6);
+      threshLine.setAttribute('y2', H - 90);
+
+      let correct = 0;
+      for (const p of pts) {
+        const prob = sigmoid(1.6 * p.x + 0.1);
+        const pred = prob >= pThr ? 1 : 0;
+        if (pred === p.y) correct += 1;
+        p.c.setAttribute('cy', Y(prob));
+        p.cls.setAttribute('y', Y(prob) + 4);
+        p.c.setAttribute('r', pred === p.y ? 7 : 5);
+        p.c.setAttribute('opacity', pred === p.y ? 0.92 : 0.32);
+        p.cls.setAttribute('opacity', pred === p.y ? 1 : 0.25);
+        // 判错的样本画一圈红
+        p.c.setAttribute('stroke', pred === p.y ? 'none' : 'var(--cinnabar)');
+        p.c.setAttribute('stroke-width', pred === p.y ? 0 : 2);
+      }
+      accText.textContent = `阈值 P=${pThr.toFixed(2)} · 准确率 ${correct}/${pts.length} = ${((correct / pts.length) * 100).toFixed(0)}%`;
+    }, 7200);
+  };
+
+  /* ───────────────────── wuxing-cycle ─────────────────────
+     五行生克。外圈相生（顺时针流动），内五角星相克。
+  */
+  FIGURES['wuxing-cycle'] = function (host) {
+    const W = 720, H = 440, cx = W / 2 - 70, cy = H / 2, R = 148;
+    const svg = svgRoot(host, W, H, '五行生克关系');
+    const names = ['木', '火', '土', '金', '水'];
+    const colors = ['var(--jade)', 'var(--cinnabar)', 'var(--gold)', '#8a6d3b', '#2a4d69'];
+    const node = names.map((_, i) => {
+      const a = -Math.PI / 2 + (i / 5) * Math.PI * 2;
+      return { x: cx + R * Math.cos(a), y: cy + R * Math.sin(a), a };
+    });
+
+    // 相生边（外圈，顺时针 木→火→土→金→水→木）
+    const sheng = node.map((n, i) => {
+      const m = node[(i + 1) % 5];
+      const p = el('path', {
+        d: `M${n.x},${n.y} Q${(n.x + m.x) / 2 + (cy - (n.y + m.y) / 2) * 0.16},${(n.y + m.y) / 2 + ((n.x + m.x) / 2 - cx) * 0.16} ${m.x},${m.y}`,
+        fill: 'none', stroke: 'var(--jade)', 'stroke-width': 1.6, opacity: 0.28,
+      });
+      svg.appendChild(p);
+      return p;
+    });
+    // 相克边（五角星）
+    const ke = node.map((n, i) => {
+      const m = node[(i + 2) % 5];
+      const p = el('line', {
+        x1: n.x, y1: n.y, x2: m.x, y2: m.y,
+        stroke: 'var(--cinnabar)', 'stroke-width': 1.4, 'stroke-dasharray': '4 4', opacity: 0.2,
+      });
+      svg.appendChild(p);
+      return p;
+    });
+
+    // 沿边流动的点
+    const flow = node.map((n, i) => {
+      const m = node[(i + 1) % 5];
+      const g = el('circle', { r: 4, fill: 'var(--jade)', cx: n.x, cy: n.y, opacity: 0 });
+      svg.appendChild(g);
+      return { g, from: n, to: m };
+    });
+
+    const nodes = node.map((n, i) => {
+      const g = el('g', {});
+      g.appendChild(el('circle', { cx: n.x, cy: n.y, r: 30, fill: '#fff', stroke: colors[i], 'stroke-width': 2 }));
+      g.appendChild(el('text', {
+        x: n.x, y: n.y + 8, 'text-anchor': 'middle',
+        'font-family': 'var(--serif)', 'font-size': 22, fill: colors[i],
+      }, [txt(names[i])]));
+      svg.appendChild(g);
+      return g;
+    });
+
+    // 右栏说明
+    svg.appendChild(mono(W - 190, 60, '相生 (outer)'));
+    svg.appendChild(label(W - 190, 82, '木→火→土→金→水→木', { fill: 'var(--jade)' }));
+    svg.appendChild(mono(W - 190, 130, '相克 (star)'));
+    svg.appendChild(label(W - 190, 152, '木克土 · 土克水 · 水克火', { fill: 'var(--cinnabar)' }));
+    svg.appendChild(label(W - 190, 170, '火克金 · 金克木', { fill: 'var(--cinnabar)' }));
+    svg.appendChild(mono(W - 190, 220, '建模要点'));
+    svg.appendChild(label(W - 190, 242, '5 类 + 有向约束', { fill: 'var(--ink)' }));
+    svg.appendChild(label(W - 190, 262, '纯 softmax 会丢掉', { fill: 'var(--muted)' }));
+    svg.appendChild(label(W - 190, 280, '全部关系信息', { fill: 'var(--muted)' }));
+
+    const capt = label(W - 190, H - 30, '', { fill: 'var(--ink)' });
+    svg.appendChild(capt);
+
+    loop(host, (t) => {
+      const phase = (t * 5) % 5;
+      for (let i = 0; i < 5; i += 1) {
+        const f = flow[i];
+        const local = clamp01(phase - i);
+        const k = easeIO(local);
+        f.g.setAttribute('cx', lerp(f.from.x, f.to.x, k));
+        f.g.setAttribute('cy', lerp(f.from.y, f.to.y, k));
+        f.g.setAttribute('opacity', phase - i >= 0 && phase - i <= 1 ? 0.95 : 0);
+        sheng[i].setAttribute('opacity', phase - i >= 0 && phase - i <= 1 ? 0.75 : 0.28);
+        const keOn = phase - i >= 0 && phase - i <= 1.4;
+        ke[i].setAttribute('opacity', keOn ? 0.55 : 0.2);
+      }
+      const active = Math.floor(phase) % 5;
+      nodes.forEach((g, i) => g.querySelector('circle').setAttribute('stroke-width', i === active ? 4 : 2));
+      capt.textContent = `当前传导：${names[active]} → ${names[(active + 1) % 5]}（生） / ${names[active]} 克 ${names[(active + 2) % 5]}`;
+    }, 7000);
+  };
+
+  /* ───────────────────── zangxiang-graph ─────────────────────
+     藏象：五脏 → 官窍 → 情志，边按序点亮。
+  */
+  FIGURES['zangxiang-graph'] = function (host) {
+    const W = 720, H = 430;
+    const svg = svgRoot(host, W, H, '藏象学说的脏腑-官窍-情志关系图');
+
+    const zang = [
+      { n: '肝', x: 110, y: 100, qiao: ['目'], zhi: '怒' },
+      { n: '心', x: 110, y: 210, qiao: ['舌'], zhi: '喜' },
+      { n: '脾', x: 110, y: 320, qiao: ['口'], zhi: '思' },
+      { n: '肺', x: 610, y: 100, qiao: ['鼻'], zhi: '悲' },
+      { n: '肾', x: 610, y: 210, qiao: ['耳'], zhi: '恐' },
+    ];
+    const edges = [];
+
+    for (const z of zang) {
+      const g = el('g', {});
+      g.appendChild(el('circle', { cx: z.x, cy: z.y, r: 26, fill: 'var(--cinnabar-soft)', stroke: 'var(--cinnabar)', 'stroke-width': 1.6 }));
+      g.appendChild(el('text', { x: z.x, y: z.y + 8, 'text-anchor': 'middle', 'font-family': 'var(--serif)', 'font-size': 20, fill: 'var(--cinnabar)' }, [txt(z.n)]));
+      svg.appendChild(g);
+
+      const qx = W / 2 + (z.x < 300 ? -40 : 40);
+      g.appendChild(el('line', { x1: z.x + (z.x < 300 ? 26 : -26), y1: z.y, x2: qx - (z.x < 300 ? 22 : -22), y2: z.y, stroke: 'var(--line)', 'stroke-width': 1.4 }));
+
+      const qg = el('g', {});
+      qg.appendChild(el('rect', { x: qx - 22, y: z.y - 14, width: 44, height: 28, rx: 6, fill: 'var(--jade-soft)', stroke: 'var(--jade)', 'stroke-width': 1.3 }));
+      qg.appendChild(el('text', { x: qx, y: z.y + 6, 'text-anchor': 'middle', 'font-family': 'var(--serif)', 'font-size': 16, fill: 'var(--jade)' }, [txt(z.qiao[0])]));
+      svg.appendChild(qg);
+
+      const zx = W - 110;
+      g.appendChild(el('line', { x1: qx + 22, y1: z.y, x2: zx - 24, y2: z.y, stroke: 'var(--line)', 'stroke-width': 1.4 }));
+      const zg = el('g', {});
+      zg.appendChild(el('circle', { cx: zx, cy: z.y, r: 22, fill: '#fdf1dd', stroke: 'var(--gold)', 'stroke-width': 1.3 }));
+      zg.appendChild(el('text', { x: zx, y: z.y + 6, 'text-anchor': 'middle', 'font-family': 'var(--serif)', 'font-size': 16, fill: 'var(--gold)' }, [txt(z.zhi)]));
+      svg.appendChild(zg);
+
+      edges.push({ zy: z.y, e1: g.querySelector('line'), e2: g.querySelectorAll('line')[1], qg, zg });
+    }
+
+    svg.appendChild(mono(110 - 30, 40, '藏 / 五藏'));
+    svg.appendChild(mono(W / 2 - 30, 40, '象 / 官窍'));
+    svg.appendChild(mono(W - 110 - 30, 40, '情志'));
+    const capt = label(20, H - 14, '', { fill: 'var(--ink)' });
+    svg.appendChild(capt);
+
+    loop(host, (t) => {
+      const step = t * 5;
+      edges.forEach((e, i) => {
+        const on = step >= i;
+        e.e1.setAttribute('stroke', on ? 'var(--jade)' : 'var(--line)');
+        e.e2.setAttribute('stroke', on ? 'var(--gold)' : 'var(--line)');
+        e.qg.setAttribute('opacity', on ? 1 : 0.35);
+        e.zg.setAttribute('opacity', on ? 1 : 0.35);
+      });
+      const cur = zang[Math.min(4, Math.floor(step))];
+      capt.textContent = cur ? `点亮中：${cur.n} 开窍于 ${cur.qiao[0]}，在志为${cur.zhi}` : '';
+    }, 6200, { staticT: 0.99 });
+  };
+
+  /* ───────────────────── sizhen-fusion ─────────────────────
+     四诊合参：四通道 → 融合层 → 证候。演示模态缺失时的降级。
+  */
+  FIGURES['sizhen-fusion'] = function (host) {
+    const W = 720, H = 380;
+    const svg = svgRoot(host, W, H, '四诊合参的多模态融合与模态缺失降级');
+    const chans = [
+      { n: '望', d: '舌象 / 面色', y: 60 },
+      { n: '闻', d: '语声 / 气息', y: 130 },
+      { n: '问', d: '主诉 / 现病史', y: 200 },
+      { n: '切', d: '脉搏波', y: 270 },
+    ];
+    const fx = 330, fy = 165;
+    const outx = 600;
+
+    const fxG = el('g', {});
+    fxG.appendChild(el('rect', { x: fx - 52, y: fy - 46, width: 104, height: 92, rx: 10, fill: '#fff', stroke: 'var(--jade)', 'stroke-width': 2 }));
+    fxG.appendChild(el('text', { x: fx, y: fy - 14, 'text-anchor': 'middle', 'font-family': 'var(--serif)', 'font-size': 15, fill: 'var(--jade)' }, [txt('融合层')]));
+    fxG.appendChild(el('text', { x: fx, y: fy + 8, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--muted)' }, [txt('交叉注意力')]));
+    fxG.appendChild(el('text', { x: fx, y: fy + 26, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--muted)' }, [txt('+ 缺失掩码')]));
+    svg.appendChild(fxG);
+
+    const outG = el('g', {});
+    outG.appendChild(el('rect', { x: outx - 46, y: fy - 32, width: 92, height: 64, rx: 10, fill: 'var(--cinnabar-soft)', stroke: 'var(--cinnabar)', 'stroke-width': 1.6 }));
+    outG.appendChild(el('text', { x: outx, y: fy - 6, 'text-anchor': 'middle', 'font-family': 'var(--serif)', 'font-size': 15, fill: 'var(--cinnabar)' }, [txt('证候')]));
+    outG.appendChild(el('text', { x: outx, y: fy + 14, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--muted)' }, [txt('带置信度')]));
+    svg.appendChild(outG);
+
+    svg.appendChild(el('line', { x1: fx + 52, y1: fy, x2: outx - 46, y2: fy, stroke: 'var(--cinnabar)', 'stroke-width': 1.6 }));
+
+    const inG = chans.map((c) => {
+      const g = el('g', {});
+      g.appendChild(el('rect', { x: 24, y: c.y - 24, width: 150, height: 48, rx: 8, fill: '#fff', stroke: 'var(--line)', 'stroke-width': 1.4 }));
+      g.appendChild(el('text', { x: 40, y: c.y - 2, 'font-family': 'var(--serif)', 'font-size': 15, fill: 'var(--ink)' }, [txt(c.n + '诊')]));
+      g.appendChild(el('text', { x: 40, y: c.y + 16, 'font-size': 11, fill: 'var(--muted)' }, [txt(c.d)]));
+      svg.appendChild(g);
+      const path = el('path', {
+        d: `M174,${c.y} C 250,${c.y} 260,${fy} ${fx - 52},${fy}`,
+        fill: 'none', stroke: 'var(--jade)', 'stroke-width': 1.6, opacity: 0.22,
+      });
+      svg.appendChild(path);
+      const dot = el('circle', { r: 4, fill: 'var(--jade)', opacity: 0 });
+      svg.appendChild(dot);
+      return { g, path, dot, y: c.y };
+    });
+
+    const capt = label(24, H - 16, '', { fill: 'var(--ink)' });
+    svg.appendChild(capt);
+
+    // 循环：全模态 → 缺闻诊 → 缺闻+切 → 恢复
+    const phases = [[1, 1, 1, 1], [1, 0, 1, 1], [1, 0, 1, 0], [1, 1, 1, 1]];
+    loop(host, (t) => {
+      const idx = Math.min(phases.length - 1, Math.floor(t * phases.length));
+      const mask = phases[idx];
+      const missing = [];
+      mask.forEach((m, i) => { if (!m) missing.push(chans[i].n); });
+
+      inG.forEach((c, i) => {
+        const on = mask[i] === 1;
+        c.g.style.opacity = on ? 1 : 0.3;
+        c.path.setAttribute('stroke', on ? 'var(--jade)' : 'var(--line)');
+        c.path.setAttribute('stroke-dasharray', on ? 'none' : '4 4');
+        c.path.setAttribute('opacity', on ? 0.55 : 0.25);
+        const local = clamp01(t * 4 - idx);
+        c.dot.setAttribute('cx', lerp(174, fx - 52, easeIO(local)));
+        c.dot.setAttribute('cy', lerp(c.y, fy, easeIO(local)));
+        c.dot.setAttribute('opacity', on ? 0.95 : 0);
+      });
+
+      const conf = 0.62 + 0.1 * mask.filter(Boolean).length;
+      outG.style.opacity = 0.4 + 0.6 * conf;
+      capt.textContent = missing.length
+        ? `模态缺失：缺 ${missing.join('、')} → 置信度降至 ${(conf * 100).toFixed(0)}%，系统须显式降级而非静默猜测`
+        : `四诊齐备 → 置信度 ${(conf * 100).toFixed(0)}%`;
+    }, 8800, { staticT: 0.35 });
+  };
+
+  /* ───────────────────── meridian-lookup ─────────────────────
+     腧穴检索：KD-Tree 空间划分 + 最近邻查询。
+  */
+  FIGURES['meridian-lookup'] = function (host) {
+    const W = 720, H = 400, PAD = 40;
+    const svg = svgRoot(host, W, H, '腧穴的空间划分与最近邻检索');
+    const plotW = W - PAD * 2 - 30, plotH = H - 110;
+
+    // 模拟体表腧穴点集（合谷、内关、足三里、三阴交等 18 穴）
+    let seed = 20261012;
+    const rnd = () => ((seed = (seed * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff);
+    const pts = Array.from({ length: 18 }, () => ({ x: PAD + 30 + rnd() * (plotW - 60), y: PAD + 20 + rnd() * (plotH - 40) }));
+
+    // KD-Tree 递归划分线
+    const lines = [];
+    (function build(list, depth) {
+      if (list.length < 2) return;
+      const axis = depth % 2;
+      const sorted = list.slice().sort((a, b) => (axis ? a.y - b.y : a.x - b.x));
+      const med = sorted[Math.floor(sorted.length / 2)];
+      if (axis) {
+        const minX = Math.min(...list.map((p) => p.x));
+        const maxX = Math.max(...list.map((p) => p.x));
+        lines.push({ x1: minX, y1: med.y, x2: maxX, y2: med.y, depth });
+        build(list.filter((p) => p.y < med.y), depth + 1);
+        build(list.filter((p) => p.y >= med.y), depth + 1);
+      } else {
+        const minY = Math.min(...list.map((p) => p.y));
+        const maxY = Math.max(...list.map((p) => p.y));
+        lines.push({ x1: med.x, y1: minY, x2: med.x, y2: maxY, depth });
+        build(list.filter((p) => p.x < med.x), depth + 1);
+        build(list.filter((p) => p.x >= med.x), depth + 1);
+      }
+    })(pts, 0);
+
+    const lineEls = lines.map((l) => {
+      const e = el('line', { x1: l.x1, y1: l.y1, x2: l.x2, y2: l.y2, stroke: 'var(--line)', 'stroke-width': 1, opacity: 0 });
+      svg.appendChild(e);
+      return { e, depth: l.depth };
+    });
+
+    const dotEls = pts.map((p, i) => {
+      const c = el('circle', { cx: p.x, cy: p.y, r: 4.5, fill: 'var(--jade)', opacity: 0.75 });
+      svg.appendChild(c);
+      const t = el('text', { x: p.x + 7, y: p.y + 4, 'font-size': 10, fill: 'var(--muted)', opacity: 0 });
+      t.appendChild(txt(`穴${String(i + 1).padStart(2, '0')}`));
+      svg.appendChild(t);
+      return { c, t, p };
+    });
+
+    const query = el('circle', { r: 8, fill: 'none', stroke: 'var(--cinnabar)', 'stroke-width': 2.2 });
+    svg.appendChild(query);
+    const ring = el('circle', { r: 0, fill: 'none', stroke: 'var(--cinnabar)', 'stroke-width': 1, 'stroke-dasharray': '3 3' });
+    svg.appendChild(ring);
+    const link = el('line', { stroke: 'var(--cinnabar)', 'stroke-width': 1.6, 'stroke-dasharray': '4 3' });
+    svg.appendChild(link);
+
+    const capt = label(PAD, H - 20, '', { fill: 'var(--ink)' });
+    svg.appendChild(capt);
+
+    loop(host, (t) => {
+      // 查询点沿弧线游走
+      const ang = t * Math.PI * 2;
+      const qx = PAD + 30 + plotW / 2 + Math.cos(ang) * plotW * 0.33;
+      const qy = PAD + 20 + plotH / 2 + Math.sin(ang) * plotH * 0.32;
+      query.setAttribute('cx', qx);
+      query.setAttribute('cy', qy);
+
+      let best = null;
+      let bestD = Infinity;
+      for (const d of dotEls) {
+        const dd = (d.p.x - qx) ** 2 + (d.p.y - qy) ** 2;
+        if (dd < bestD) { bestD = dd; best = d; }
+        d.c.setAttribute('r', 4.5);
+        d.c.setAttribute('fill', 'var(--jade)');
+        d.t.setAttribute('opacity', 0);
+      }
+      const dist = Math.sqrt(bestD);
+      link.setAttribute('x1', qx); link.setAttribute('y1', qy);
+      link.setAttribute('x2', best.p.x); link.setAttribute('y2', best.p.y);
+      ring.setAttribute('cx', qx); ring.setAttribute('cy', qy);
+      ring.setAttribute('r', dist);
+      best.c.setAttribute('r', 8);
+      best.c.setAttribute('fill', 'var(--cinnabar)');
+      best.t.setAttribute('opacity', 1);
+
+      const step = clamp01(t * 3);
+      lineEls.forEach((l) => l.e.setAttribute('opacity', step > l.depth / 6 ? (0.5 - l.depth * 0.06) : 0));
+
+      capt.textContent = `查询点 → 最近腧穴 ${best.t.textContent} · 平面距离 ${dist.toFixed(1)}px（真实体表须改测地距离）`;
+    }, 11000, { staticT: 0.2 });
+  };
+
+  /* ───────────────────── junchen-attention ─────────────────────
+     君臣佐使 → 注意力权重。列 = 药味，行为权重分配。
+  */
+  FIGURES['junchen-attention'] = function (host) {
+    const W = 720, H = 380;
+    const svg = svgRoot(host, W, H, '君臣佐使的注意力权重分配');
+
+    const herbs = ['桂枝', '芍药', '生姜', '大枣', '甘草'];
+    const roles = ['君', '臣', '佐', '使'];
+    const weights = [
+      [0.52, 0.30, 0.08, 0.06, 0.04],
+      [0.18, 0.44, 0.20, 0.12, 0.06],
+      [0.08, 0.16, 0.40, 0.24, 0.12],
+      [0.04, 0.08, 0.18, 0.32, 0.38],
+    ];
+
+    const GX = 110, GY = 60, CW = 84, CH = 52;
+    svg.appendChild(mono(GX, 34, '方剂：桂枝汤（示例）'));
+
+    herbs.forEach((h, j) => {
+      svg.appendChild(el('text', {
+        x: GX + j * CW + CW / 2, y: GY - 10, 'text-anchor': 'middle',
+        'font-family': 'var(--serif)', 'font-size': 14, fill: 'var(--ink)',
+      }, [txt(h)]));
+    });
+    roles.forEach((r, i) => {
+      svg.appendChild(el('text', {
+        x: GX - 22, y: GY + i * CH + CH / 2 + 6, 'text-anchor': 'middle',
+        'font-family': 'var(--serif)', 'font-size': 16, fill: 'var(--cinnabar)',
+      }, [txt(r)]));
+    });
+
+    const cells = [];
+    for (let i = 0; i < roles.length; i += 1) {
+      for (let j = 0; j < herbs.length; j += 1) {
+        const r = el('rect', {
+          x: GX + j * CW + 3, y: GY + i * CH + 3, width: CW - 6, height: CH - 6, rx: 6,
+          fill: 'var(--jade)', opacity: 0,
+        });
+        svg.appendChild(r);
+        const tx = el('text', {
+          x: GX + j * CW + CW / 2, y: GY + i * CH + CH / 2 + 5, 'text-anchor': 'middle',
+          'font-family': 'var(--mono)', 'font-size': 12, fill: 'var(--ink)', opacity: 0,
+        });
+        tx.appendChild(txt(weights[i][j].toFixed(2)));
+        svg.appendChild(tx);
+        cells.push({ r, tx, w: weights[i][j], i, j });
+      }
+    }
+
+    // 右侧：软化的权重条
+    const bx = GX + herbs.length * CW + 40;
+    svg.appendChild(mono(bx, 34, '行归一化 (softmax)'));
+    const bars = roles.map((r, i) => {
+      const max = Math.max(...weights[i]);
+      const w = Math.max(...weights[i]);
+      const g = el('g', {});
+      g.appendChild(el('text', { x: bx, y: GY + i * 44 + 10, 'font-size': 12, fill: 'var(--muted)' }, [txt(r + ' 最大: ' + max.toFixed(2))]));
+      const bg = el('rect', { x: bx, y: GY + i * 44 + 18, width: 180, height: 8, rx: 4, fill: 'var(--paper-2)' });
+      g.appendChild(bg);
+      const fg = el('rect', { x: bx, y: GY + i * 44 + 18, width: 0, height: 8, rx: 4, fill: 'var(--jade)' });
+      g.appendChild(fg);
+      svg.appendChild(g);
+      return { fg, w: w, max };
+    });
+
+    svg.appendChild(label(20, H - 40, '结构先验：君药权重最大 → 可作为注意力掩码，让模型学不到"反结构"的配伍', { fill: 'var(--muted)' }));
+    const capt = label(20, H - 16, '', { fill: 'var(--ink)' });
+    svg.appendChild(capt);
+
+    loop(host, (t) => {
+      const focusRow = Math.floor(t * 4) % 4;
+      const local = clamp01(t * 4 - Math.floor(t * 4));
+      cells.forEach((c) => {
+        const on = c.i === focusRow;
+        c.r.setAttribute('opacity', on ? c.w * (0.55 + 0.45 * local) : c.w * 0.14);
+        c.tx.setAttribute('opacity', on ? 1 : 0.25);
+      });
+      bars.forEach((b, i) => {
+        b.fg.setAttribute('width', i === focusRow ? 180 * (b.max) * (0.5 + 0.5 * local) : 180 * b.max * 0.35);
+      });
+      capt.textContent = `当前角色：${roles[focusRow]} · 权重最高者为 ${herbs[weights[focusRow].indexOf(Math.max(...weights[focusRow]))]}`;
+    }, 8000, { staticT: 0.1 });
+  };
+
+  /* ───────────────────── 自动挂载 ───────────────────── */
+  function mount(root) {
+    const hosts = (root || document).querySelectorAll('[data-figure]');
+    for (const host of hosts) {
+      if (host.dataset.figureMounted === '1') continue;
+      const fn = FIGURES[host.dataset.figure];
+      if (!fn) {
+        host.innerHTML = `<p class="muted small">未知图形：<code>${host.dataset.figure}</code></p>`;
+        host.dataset.figureMounted = '1';
+        continue;
+      }
+      host.classList.add('figure');
+      fn(host);
+      host.dataset.figureMounted = '1';
+    }
+  }
+
+  window.TCMFigures = { FIGURES, mount };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => mount());
+  } else {
+    mount();
+  }
+  // 单页内动态插入的图形（章节页异步渲染）也能挂上
+  new MutationObserver(() => mount()).observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+<script>
+(function(){
+  const deck=document.getElementById('deck');
+  const slides=[...document.querySelectorAll('.slide')];
+  let i=0;
+
+  // ── 单帧模式：?shot=N 只渲染第 N 张，供无头浏览器逐帧截图 ──
+  // 截图器需要一张「干净的、正好一屏」的画面，所以这里藏掉其余幻灯片、
+  // 关掉滚动吸附、去掉 HUD，并在 title 上打就绪标记（渲染完成前截图会得到空白）。
+  const shot=new URLSearchParams(location.search).get('shot');
+  if(shot!==null){
+    const n=Math.max(0,Math.min(slides.length-1,Number(shot)||0));
+    slides.forEach((s,idx)=>{ if(idx!==n) s.style.display='none'; });
+    deck.style.overflow='hidden';
+    deck.style.scrollSnapType='none';
+    const hud=document.getElementById('hud');
+    if(hud) hud.style.display='none';
+    const target=slides[n];
+    if(target){ target.style.borderBottom='0'; target.scrollIntoView({block:'start'}); }
+    document.title='SHOT_READY '+n+' of '+slides.length;
+    if(window.TCMFigures)window.TCMFigures.mount(document);
+    // 只读视图：不绑键盘与点击，避免截图过程中页面状态改变
+    return;
+  }
+
+  function go(n){i=Math.max(0,Math.min(slides.length-1,n));slides[i].scrollIntoView();}
+  addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();go(i+1);}
+    else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(i-1);}
+    else if(e.key==='Home'){e.preventDefault();go(0);}
+    else if(e.key==='End'){e.preventDefault();go(slides.length-1);}
+    else if(e.key==='p'||e.key==='P'){e.preventDefault();print();}
+  });
+  deck.addEventListener('click',e=>{if(e.target.closest('a'))return;go(i+1);});
+  const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)i=+en.target.dataset.i;});},{root:deck,threshold:.6});
+  slides.forEach(s=>io.observe(s));
+  if(window.TCMFigures)window.TCMFigures.mount(document);
+})();
+</script>
+</body>
+</html>

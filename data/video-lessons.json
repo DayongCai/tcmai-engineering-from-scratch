@@ -5,7 +5,7 @@
   "subjects": 189,
   "withVideo": 189,
   "none": 0,
-  "lectures": 2449,
+  "lectures": 2451,
   "cues": 177254,
   "durationSec": 1322262.6609999991
  },
@@ -9528,7 +9528,7 @@
      "slug": "platform",
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
-     "lectures": 10,
+     "lectures": 12,
      "durationSec": 6423.66,
      "path": "platform/courses/04-gushang/09-guke-yingxiang-zhenduan",
      "rows": [
@@ -9601,11 +9601,25 @@
        "status": "rendered",
        "no": 10,
        "cues": 0
+      },
+      {
+       "title": "儿童的片子要先问「这块骨头长到哪一步了」",
+       "durationSec": 1673,
+       "status": "rendered",
+       "no": 11,
+       "cues": 0
+      },
+      {
+       "title": "介入能做的是「局部控制」，不是「替代诊断」",
+       "durationSec": 1693,
+       "status": "rendered",
+       "no": 12,
+       "cues": 0
       }
      ]
     }
    ],
-   "lectures": 10,
+   "lectures": 12,
    "cues": 0,
    "durationSec": 6423.66,
    "plan": "departments/04-gushang/09-guke-yingxiang-zhenduan/video/教案.md"
