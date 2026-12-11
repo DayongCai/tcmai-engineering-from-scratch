@@ -235,7 +235,7 @@ const T = {
 };
 
 fs.writeFileSync(path.join(ROOT, 'data', 'four-layer-audit.json'),
-  JSON.stringify({ $generated: 'node scripts/audit_four_layers.js', at: new Date().toISOString(), totals: T, rows }, null, 1) + '\n');
+  JSON.stringify({ $generated: 'node scripts/audit_four_layers.js', totals: T, rows }, null, 1) + '\n');
 
 // ── 人读表 ────────────────────────────────────────────────
 const pc = (x) => (x == null ? '—' : `${(x * 100).toFixed(0)}%`);
