@@ -21,6 +21,7 @@
 'use strict';
 
 const fs = require('node:fs');
+const crypto = require('node:crypto');
 const path = require('node:path');
 const os = require('node:os');
 const { spawnSync } = require('node:child_process');
@@ -216,7 +217,20 @@ for (const ch of chapters) {
     const existingOk = [mp3, path.join(audioDir, `${nnn}.wav`)].find((p) => {
       try { return fs.statSync(p).size >= 1024; } catch { return false; }
     });
-    if (!force && existingOk) {
+    // 讲稿变了而音频没变，是最难发现的一类错：文件名相同、时长不同，
+    // 成片会把旧内容的配音剪到新画面的时间轴上。用旁注文件记「这段音频是为哪版文字合成的」，
+    // 文字哈希对不上就重合成；没有旁注（旧产物）按老规矩跳过，但顺手补写旁注，
+    // 让下一次改动一定能被发现。
+    const segText = seg.spoken || seg.text || '';
+    const stampPath = path.join(audioDir, `${nnn}.txt.sha1`);
+    const stamp = crypto.createHash('sha1').update(segText).digest('hex');
+    let stampStale = false;
+    if (existingOk && fs.existsSync(stampPath)) {
+      try { stampStale = fs.readFileSync(stampPath, 'utf8').trim() !== stamp; } catch { stampStale = false; }
+    }
+    if (stampStale) console.log(`     ↻ 第 ${seg.n} 段文字已变，旧音频作废重合成`);
+
+    if (!force && existingOk && !stampStale) {
       // 跳过不等于不计时：只累加新合成的秒数会让总时长归零（重跑一次就把实测值冲成 0）。
       // 所以跳过也要 ffprobe 一遍已存在的文件，把时长补进 totalSec。
       const existing = existingOk;
@@ -224,6 +238,7 @@ for (const ch of chapters) {
       if (Number.isFinite(dur)) chapterSec += dur;
       seg.audio = path.basename(existing);
       seg.audioSeconds = Number.isFinite(dur) ? Number(dur.toFixed(2)) : seg.audioSeconds ?? null;
+      if (!fs.existsSync(stampPath)) fs.writeFileSync(stampPath, stamp + String.fromCharCode(10));
       skipped += 1;
       continue;
     }
@@ -260,6 +275,7 @@ for (const ch of chapters) {
 
     seg.audio = path.basename(target_file);
     seg.audioSeconds = Number.isFinite(dur) ? Number(dur.toFixed(2)) : null;
+    fs.writeFileSync(stampPath, stamp + String.fromCharCode(10));
     made += 1;
 
     const size = (fs.statSync(target_file).size / 1024).toFixed(0);

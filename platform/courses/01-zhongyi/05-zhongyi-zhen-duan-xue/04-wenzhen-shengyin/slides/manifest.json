@@ -1,31 +1,161 @@
 {
   "chapter": "04-wenzhen-shengyin",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 31,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 28
+      "chars": 22
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 79
+      "chars": 27
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 73
+      "chars": 200
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 69
+      "chars": 88
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 89
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 495
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 274
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 314
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 406
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 345
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 337
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 282
+    },
+    {
+      "n": 13,
+      "segment": 6,
+      "chars": 465
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 217
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 234
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 322
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 416
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 108
+    },
+    {
+      "n": 19,
+      "segment": 7,
+      "chars": 400
+    },
+    {
+      "n": 20,
+      "segment": 7,
+      "chars": 305
+    },
+    {
+      "n": 21,
+      "segment": 7,
+      "chars": 364
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 380
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 378
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 229
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 372
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 263
+    },
+    {
+      "n": 27,
+      "segment": 10,
+      "chars": 341
+    },
+    {
+      "n": 28,
+      "segment": 10,
+      "chars": 350
+    },
+    {
+      "n": 29,
+      "segment": 10,
+      "chars": 329
+    },
+    {
+      "n": 30,
+      "segment": 10,
+      "chars": 175
+    },
+    {
+      "n": 31,
+      "segment": 11,
       "chars": 52
     }
   ]

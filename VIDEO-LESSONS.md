@@ -9,7 +9,7 @@
 | 无（缺口） | **0** |
 | 讲次合计 | 2451 |
 | 逐句语句合计 | 177,254 |
-| 时长合计 | 367.3 小时 |
+| 时长合计 | 371.4 小时 |
 
 ## 一、有语料的学科
 
@@ -19,7 +19,7 @@
 | 医古文 | 01-zhongyi | 1 | platform | 8 | — | 0.3h | [教案](departments/01-zhongyi/02-yi-gu-wen/video/教案.md) |
 | 中国医学史 | 01-zhongyi | 1 | platform | 8 | — | 0.1h | [教案](departments/01-zhongyi/03-zhongguo-yixue-shi/video/教案.md) |
 | 中医体质学 | 01-zhongyi | 4 | platform | 8 | — | 0.1h | [教案](departments/01-zhongyi/04-zhongyi-tizhi-xue/video/教案.md) |
-| 中医诊断学 | 01-zhongyi | 3 | platform | 12 | — | 0.3h | [教案](departments/01-zhongyi/05-zhongyi-zhen-duan-xue/video/教案.md) |
+| 中医诊断学 | 01-zhongyi | 3 | platform | 12 | — | 4.4h | [教案](departments/01-zhongyi/05-zhongyi-zhen-duan-xue/video/教案.md) |
 | 内经选读 | 01-zhongyi | 3 | lectures | 206 | 160078 | 90.7h | [教案](departments/01-zhongyi/06-neijing-xuandu/video/教案.md) |
 | 伤寒论 | 01-zhongyi | 4 | lectures | 65 | 3774 | 24.0h | [教案](departments/01-zhongyi/07-shanghanlun/video/教案.md) |
 | 金匮要略 | 01-zhongyi | 5 | platform | 24 | — | 5.7h | [教案](departments/01-zhongyi/08-jingui-yaolue/video/教案.md) |

@@ -10,8 +10,8 @@
 | 成片齐（rendered） | **2173** |
 | 部分（partial） | 0 |
 | 无（missing） | 0 |
-| 实测时长合计 | 255:28（255.5 小时） |
-| 成片字节合计 | 22.92 GB |
+| 实测时长合计 | 259:32（259.5 小时） |
+| 成片字节合计 | 23.29 GB |
 
 ## 逐课
 
@@ -21,7 +21,7 @@
 | 医古文 `01-zhongyi/02-yi-gu-wen` | 01-zhongyi | 1 | 8 | 8 | 0 | 0 | 0:16 | 21 MB |
 | 中国医学史 `01-zhongyi/03-zhongguo-yixue-shi` | 01-zhongyi | 1 | 8 | 8 | 0 | 0 | 0:08 | 9 MB |
 | 中医体质学 `01-zhongyi/04-zhongyi-tizhi-xue` | 01-zhongyi | 4 | 8 | 8 | 0 | 0 | 0:08 | 9 MB |
-| 中医诊断学 `01-zhongyi/05-zhongyi-zhen-duan-xue` | 01-zhongyi | 3 | 12 | 12 | 0 | 0 | 0:18 | 22 MB |
+| 中医诊断学 `01-zhongyi/05-zhongyi-zhen-duan-xue` | 01-zhongyi | 3 | 12 | 12 | 0 | 0 | 4:23 | 406 MB |
 | 内经选读 `01-zhongyi/06-neijing-xuandu` | 01-zhongyi | 3 | 10 | 10 | 0 | 0 | 0:39 | 55 MB |
 | 伤寒论 `01-zhongyi/07-shanghanlun` | 01-zhongyi | 4 | 12 | 12 | 0 | 0 | 0:45 | 60 MB |
 | 金匮要略 `01-zhongyi/08-jingui-yaolue` | 01-zhongyi | 5 | 24 | 24 | 0 | 0 | 5:44 | 488 MB |
