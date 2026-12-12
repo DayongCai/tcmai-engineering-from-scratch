@@ -4,8 +4,8 @@ window.TCMAI_BOOKS = {
   "series": "中医药 · 从零工程",
   "totals": {
     "volumes": 5,
-    "chapters": 2161,
-    "words": 37384452,
+    "chapters": 2446,
+    "words": 50547370,
     "epub": 5,
     "epubOnDisk": 5,
     "pdfOnDisk": 5
@@ -24,40 +24,40 @@ window.TCMAI_BOOKS = {
       ],
       "audience": "中医药专业低年级学生 + 有编程基础想入门中医者",
       "focus": "阴阳五行藏象的诊断学翻译，从八纲到四诊的形式化",
-      "chapters": 814,
-      "words": 13744590,
+      "chapters": 868,
+      "words": 17259995,
       "epub": {
         "path": "textbooks/build/volume-1-sheng.epub",
-        "bytes": 16233366,
+        "bytes": 20408000,
         "ok": true
       },
       "pdf": {
         "path": "textbooks/build/volume-1-sheng.pdf",
-        "bytes": 33651907,
+        "bytes": 42818279,
         "ok": true
       },
       "html": {
         "path": "textbooks/build/volume-1-sheng.html",
-        "bytes": 49600351,
+        "bytes": 60260541,
         "ok": true
       },
       "md": {
         "path": "textbooks/build/volume-1-sheng.md",
-        "bytes": 41724087,
+        "bytes": 51617655,
         "ok": true
       },
       "release": [
         {
           "name": "volume-1-sheng.epub",
-          "bytes": 16231859,
-          "sha256": "da744dd351a3bbebf8d8d61bbd97f57f3e930a85c1f7124171d39a9ced6f7439",
-          "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-1-sheng.epub"
+          "bytes": 20408000,
+          "sha256": "ca623f34bf4292d649c99da80927937fe782d169d0cacd1452757d33b03f399c",
+          "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-1-sheng.epub"
         },
         {
           "name": "volume-1-sheng.pdf",
-          "bytes": 33652934,
-          "sha256": "e4d761de2095ab4d37f70a883f4a488452fa22a2032cf7f108a9903da647087f",
-          "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-1-sheng.pdf"
+          "bytes": 42818279,
+          "sha256": "7b9fc6cc7f76ecd700a5631dd52a6cd99e95681fe4c1cefb360445c55ae7566b",
+          "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-1-sheng.pdf"
         }
       ]
     },
@@ -72,40 +72,40 @@ window.TCMAI_BOOKS = {
       ],
       "audience": "已能读写基础代码的中医药学生",
       "focus": "伤寒金匮温病的状态建模、中药方剂的嵌入表示、专科辨证",
-      "chapters": 808,
-      "words": 12205949,
+      "chapters": 820,
+      "words": 16610139,
       "epub": {
         "path": "textbooks/build/volume-2-zhang.epub",
-        "bytes": 14262604,
+        "bytes": 19547982,
         "ok": true
       },
       "pdf": {
         "path": "textbooks/build/volume-2-zhang.pdf",
-        "bytes": 29926918,
+        "bytes": 41417683,
         "ok": true
       },
       "html": {
         "path": "textbooks/build/volume-2-zhang.html",
-        "bytes": 39296063,
+        "bytes": 53495669,
         "ok": true
       },
       "md": {
         "path": "textbooks/build/volume-2-zhang.md",
-        "bytes": 36395596,
+        "bytes": 49334731,
         "ok": true
       },
       "release": [
         {
           "name": "volume-2-zhang.epub",
-          "bytes": 14268134,
-          "sha256": "0844bd943d4d1cb87358f2b76d00c5a32d65b634b31ffe288f23c99547388ce5",
-          "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-2-zhang.epub"
+          "bytes": 19547982,
+          "sha256": "b43ab73991a1c14ef0258882b42e4a86df29fe96dd232c297f4b30ed4f3a67a7",
+          "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-2-zhang.epub"
         },
         {
           "name": "volume-2-zhang.pdf",
-          "bytes": 29937237,
-          "sha256": "d75f03daa2802567c532639f0326e4ff9b712e00e27f597d95277d3303a9d519",
-          "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-2-zhang.pdf"
+          "bytes": 41417683,
+          "sha256": "7868392f73b3eb44f91d78d43d5a532e6fff8d67c471c32f25791fcd66969238",
+          "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-2-zhang.pdf"
         }
       ]
     },
@@ -120,40 +120,40 @@ window.TCMAI_BOOKS = {
       ],
       "audience": "具备完整工程能力的四年级学生",
       "focus": "大模型与智能体、多模态融合、知识图谱、设备与机器人、治理与伦理",
-      "chapters": 409,
-      "words": 11197553,
+      "chapters": 628,
+      "words": 16094405,
       "epub": {
         "path": "textbooks/build/volume-3-zhuang.epub",
-        "bytes": 12922847,
+        "bytes": 18987913,
         "ok": true
       },
       "pdf": {
         "path": "textbooks/build/volume-3-zhuang.pdf",
-        "bytes": 28432022,
+        "bytes": 40803210,
         "ok": true
       },
       "html": {
         "path": "textbooks/build/volume-3-zhuang.html",
-        "bytes": 37278314,
+        "bytes": 52914118,
         "ok": true
       },
       "md": {
         "path": "textbooks/build/volume-3-zhuang.md",
-        "bytes": 33421786,
+        "bytes": 47682313,
         "ok": true
       },
       "release": [
         {
           "name": "volume-3-zhuang.epub",
-          "bytes": 12925152,
-          "sha256": "855848579cbfaaa8c8c8afe922b40f68cb313278dc8be30c00a35f2dd49ec171",
-          "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-3-zhuang.epub"
+          "bytes": 18987913,
+          "sha256": "1049936c25906be73c8de790efa35515288c8dda10c0bbbd46feacdcd2137b81",
+          "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-3-zhuang.epub"
         },
         {
           "name": "volume-3-zhuang.pdf",
-          "bytes": 28435736,
-          "sha256": "73218acbdf67ecdf405fea4f8b7342956a5e1b9a28aaf02d3ee7c1a76402a95b",
-          "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-3-zhuang.pdf"
+          "bytes": 40803210,
+          "sha256": "0f0421465cbeae58568fc04d7b94b1ab6b4b4ef4eeb58205aab4a104ff0243a5",
+          "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-3-zhuang.pdf"
         }
       ]
     },
@@ -168,39 +168,39 @@ window.TCMAI_BOOKS = {
       "audience": "临床轮转期学生",
       "focus": "临床手册、案例集、系统失效案例汇编",
       "chapters": 54,
-      "words": 101841,
+      "words": 247841,
       "epub": {
         "path": "textbooks/build/volume-4-lao.epub",
-        "bytes": 338824,
+        "bytes": 511165,
         "ok": true
       },
       "pdf": {
         "path": "textbooks/build/volume-4-lao.pdf",
-        "bytes": 668809,
+        "bytes": 1076400,
         "ok": true
       },
       "html": {
         "path": "textbooks/build/volume-4-lao.html",
-        "bytes": 401106,
+        "bytes": 845511,
         "ok": true
       },
       "md": {
         "path": "textbooks/build/volume-4-lao.md",
-        "bytes": 311750,
+        "bytes": 746243,
         "ok": true
       },
       "release": [
         {
           "name": "volume-4-lao.epub",
-          "bytes": 338827,
-          "sha256": "299cec1057f858fb448da2b47ffa5e68a7927c3a1d1cde77c651840c42af2034",
-          "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-4-lao.epub"
+          "bytes": 511165,
+          "sha256": "51819a9b199c8aa7821f4526b2c54874869f236d89fc81d27ff5a7effe654918",
+          "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-4-lao.epub"
         },
         {
           "name": "volume-4-lao.pdf",
-          "bytes": 668806,
-          "sha256": "b457b401ee80ce33fcf1f634137659798bb897820aec6b9dbda4f1f63344fc9c",
-          "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-4-lao.pdf"
+          "bytes": 1076400,
+          "sha256": "33e897f2a837f02a0e997b3d9bf58eea411a471705376ec36775bc0e7d26eb25",
+          "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-4-lao.pdf"
         }
       ]
     },
@@ -215,115 +215,115 @@ window.TCMAI_BOOKS = {
       "audience": "毕业设计期学生",
       "focus": "工具书、毕业论文写作指南、教学法",
       "chapters": 76,
-      "words": 134519,
+      "words": 334990,
       "epub": {
         "path": "textbooks/build/volume-5-yi.epub",
-        "bytes": 404951,
+        "bytes": 622705,
         "ok": true
       },
       "pdf": {
         "path": "textbooks/build/volume-5-yi.pdf",
-        "bytes": 729964,
+        "bytes": 1211868,
         "ok": true
       },
       "html": {
         "path": "textbooks/build/volume-5-yi.html",
-        "bytes": 526309,
+        "bytes": 1140085,
         "ok": true
       },
       "md": {
         "path": "textbooks/build/volume-5-yi.md",
-        "bytes": 405503,
+        "bytes": 998192,
         "ok": true
       },
       "release": [
         {
           "name": "volume-5-yi.epub",
-          "bytes": 404954,
-          "sha256": "9d55b4290c1bcf702f21ea86219fed33dacf0f4a4ed36f985ba485933eec7697",
-          "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-5-yi.epub"
+          "bytes": 622705,
+          "sha256": "83c8ebf5d7042b6e7e7c47190efd1e1db95c1d92d85ea06734bf037b8e07e685",
+          "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-5-yi.epub"
         },
         {
           "name": "volume-5-yi.pdf",
-          "bytes": 729960,
-          "sha256": "09eb2f6ccbe13da4444ecb8c638461725b071257a69d41278bf047a20d330871",
-          "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-5-yi.pdf"
+          "bytes": 1211868,
+          "sha256": "3af6360b6f6b9fb9f0f8b88119194b9e52aec31c81b0d5d79964a295d2bda449",
+          "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-5-yi.pdf"
         }
       ]
     }
   ],
   "release": {
-    "repo": "DayongCai/tcm-course-books",
+    "repo": "DayongCai/tcmai-engineering-from-scratch",
     "tag": "books-v1",
-    "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1",
+    "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1",
     "assets": [
       {
         "name": "volume-1-sheng.epub",
-        "bytes": 16231859,
-        "sha256": "da744dd351a3bbebf8d8d61bbd97f57f3e930a85c1f7124171d39a9ced6f7439",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-1-sheng.epub"
+        "bytes": 20408000,
+        "sha256": "ca623f34bf4292d649c99da80927937fe782d169d0cacd1452757d33b03f399c",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-1-sheng.epub"
       },
       {
         "name": "volume-1-sheng.pdf",
-        "bytes": 33652934,
-        "sha256": "e4d761de2095ab4d37f70a883f4a488452fa22a2032cf7f108a9903da647087f",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-1-sheng.pdf"
+        "bytes": 42818279,
+        "sha256": "7b9fc6cc7f76ecd700a5631dd52a6cd99e95681fe4c1cefb360445c55ae7566b",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-1-sheng.pdf"
       },
       {
         "name": "volume-2-zhang.epub",
-        "bytes": 14268134,
-        "sha256": "0844bd943d4d1cb87358f2b76d00c5a32d65b634b31ffe288f23c99547388ce5",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-2-zhang.epub"
+        "bytes": 19547982,
+        "sha256": "b43ab73991a1c14ef0258882b42e4a86df29fe96dd232c297f4b30ed4f3a67a7",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-2-zhang.epub"
       },
       {
         "name": "volume-2-zhang.pdf",
-        "bytes": 29937237,
-        "sha256": "d75f03daa2802567c532639f0326e4ff9b712e00e27f597d95277d3303a9d519",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-2-zhang.pdf"
+        "bytes": 41417683,
+        "sha256": "7868392f73b3eb44f91d78d43d5a532e6fff8d67c471c32f25791fcd66969238",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-2-zhang.pdf"
       },
       {
         "name": "volume-3-zhuang.epub",
-        "bytes": 12925152,
-        "sha256": "855848579cbfaaa8c8c8afe922b40f68cb313278dc8be30c00a35f2dd49ec171",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-3-zhuang.epub"
+        "bytes": 18987913,
+        "sha256": "1049936c25906be73c8de790efa35515288c8dda10c0bbbd46feacdcd2137b81",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-3-zhuang.epub"
       },
       {
         "name": "volume-3-zhuang.pdf",
-        "bytes": 28435736,
-        "sha256": "73218acbdf67ecdf405fea4f8b7342956a5e1b9a28aaf02d3ee7c1a76402a95b",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-3-zhuang.pdf"
+        "bytes": 40803210,
+        "sha256": "0f0421465cbeae58568fc04d7b94b1ab6b4b4ef4eeb58205aab4a104ff0243a5",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-3-zhuang.pdf"
       },
       {
         "name": "volume-4-lao.epub",
-        "bytes": 338827,
-        "sha256": "299cec1057f858fb448da2b47ffa5e68a7927c3a1d1cde77c651840c42af2034",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-4-lao.epub"
+        "bytes": 511165,
+        "sha256": "51819a9b199c8aa7821f4526b2c54874869f236d89fc81d27ff5a7effe654918",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-4-lao.epub"
       },
       {
         "name": "volume-4-lao.pdf",
-        "bytes": 668806,
-        "sha256": "b457b401ee80ce33fcf1f634137659798bb897820aec6b9dbda4f1f63344fc9c",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-4-lao.pdf"
+        "bytes": 1076400,
+        "sha256": "33e897f2a837f02a0e997b3d9bf58eea411a471705376ec36775bc0e7d26eb25",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-4-lao.pdf"
       },
       {
         "name": "volume-5-yi.epub",
-        "bytes": 404954,
-        "sha256": "9d55b4290c1bcf702f21ea86219fed33dacf0f4a4ed36f985ba485933eec7697",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-5-yi.epub"
+        "bytes": 622705,
+        "sha256": "83c8ebf5d7042b6e7e7c47190efd1e1db95c1d92d85ea06734bf037b8e07e685",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-5-yi.epub"
       },
       {
         "name": "volume-5-yi.pdf",
-        "bytes": 729960,
-        "sha256": "09eb2f6ccbe13da4444ecb8c638461725b071257a69d41278bf047a20d330871",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/volume-5-yi.pdf"
+        "bytes": 1211868,
+        "sha256": "3af6360b6f6b9fb9f0f8b88119194b9e52aec31c81b0d5d79964a295d2bda449",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/volume-5-yi.pdf"
       },
       {
         "name": "books-series.json",
-        "bytes": 2755,
-        "sha256": "0707459df22cf9b7acc33f0d0bffb8b9ed531264cc6cf202b4027ed019159e65",
-        "url": "https://github.com/DayongCai/tcm-course-books/releases/tag/books-v1/download/books-series.json"
+        "bytes": 2757,
+        "sha256": "b11308059ca248b25139b15234d98bb31219155ebca4eb5a32a6918ac9605bcf",
+        "url": "https://github.com/DayongCai/tcmai-engineering-from-scratch/releases/tag/books-v1/download/books-series.json"
       }
     ],
-    "totalBytes": 137596354
+    "totalBytes": 187407962
   }
 };
