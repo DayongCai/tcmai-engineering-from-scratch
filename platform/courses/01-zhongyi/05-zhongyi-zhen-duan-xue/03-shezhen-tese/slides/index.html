@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 3 章 · 舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分 · 幻灯片</title>
+<title>第 3 章 · 舌诊的全部判据都架在「怎么望」之上，方法错了后面全错 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,114 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 3 章 · 舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 3 章 · 舌诊的全部判据都架在「怎么望」之上，方法错了后面全错</h1></div>
+  <div class="slide-foot"><span>1 / 20</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「舌为心之苗（心开窍于舌），舌又为脾之外候；足太阴脾经、足少阴肾经、足厥阴肝经等均络于舌本。」——《中医诊断学·第2章·2.3.1》（教材）</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「心气通于舌，心和则舌能知五味矣」——《灵枢·脉度》</blockquote></div>
+  <div class="slide-foot"><span>2 / 20</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">老师说「舌淡红苔薄白」，你觉得懂了。但让你把舌象拆成可存档的字段——舌色取哪几个值、舌形有几种、苔质到底六项还是七项——你得回教材一格格数。数完你会发现：苔质是 <strong>7</strong> 项，不是常说的 6 项。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">底本望舌一节 12,284 汉字（教材·第2章·2.1.8），占望诊八节 30,625 字的四成。它给出 5 种舌色、7 项苔质、4 种苔色加绿苔与霉酱苔，判据密到可以逐格对照；而支撑这一切的方法只有 7 条注意事项——光线、姿势、顺序、饮食、季节与时间、年龄与体质、刮舌与揩舌。判据可以背，方法却最容易被跳过：灯下看一眼、患者刚喝过热水、舌只伸出一半，看到的颜色与厚薄就不是病人的，是条件的。方法一错，后面 5 色 7 质全部作废。</p></div>
+  <div class="slide-foot"><span>3 / 20</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（病历里只能写「舌淡红苔薄白」六个字，无法归档、无法复核） + 知识积累（27 个特征词 × 五组离散取值 = 一份可以直译成字段表的舌象模型）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（舌象在几十秒内即可取得，正因为取得太快，光线、饮食、伸舌姿势这些条件来不及校正就已经读完了） + 知识积累（底本已把舌与脏腑的通道、舌面分部、舌质四项与苔质七项写到可逐条对照的程度，足以把「方法—判据—合看—记录」接成一条有校验的链）</p></div>
+  <div class="slide-foot"><span>4 / 20</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、凭据：舌是脏腑在体表的一个固定窗口</div>
+                <div class="compact"><p>底本讲舌诊原理，先把通道说清楚：舌与脏腑的联系「主要是通过经络和经筋的循行联系起来的」，手少阴心经之别系舌本，足太阴脾经连舌本、散舌下，足少阴肾经挟舌本，足厥阴肝经络舌本（教材·第2章·2.1.8）。通道之外还有一层权重：在脏腑中尤以心与脾胃和舌的关系更密切，理由是「舌为心之苗窍，又为脾之外候，而舌苔乃胃气之所熏蒸」（同上）。三句话把舌象的身份定了下来——舌质偏于心与血脉，舌苔偏于脾胃与胃气。</p>
+<p>底本还解释了为什么舌能反映得这么灵敏：「舌粘膜上皮薄而透明，其血液供应极为充足，舌乳头变化极其灵敏」（教材·第2章·2.1.8）。这是解剖层面的理由，不是类比。正因为它薄、血供足、变化快，舌象才能当「反映体内变化的非常灵敏的标尺」——底本原话如此；而灵敏的另一面是易受干扰，这一点在本章第二节会变成七条注意事项。</p></div></div>
+  <div class="slide-foot"><span>5 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、凭据：舌是脏腑在体表的一个固定窗口</div>
+                <div class="compact"><p>舌面分部，底本给了两套并存的划分：以胃经划分，舌尖属上脘、舌中属中脘、舌根属下脘，适用于胃病诊断；以五脏划分，比较一致的意见是「以舌尖属心肺，舌边属肝胆，中心属脾胃」（教材·第2章·2.1.8），再往下是舌左边属肝、右边属胆、舌根属肾——底本这一句被插图图注隔断，逐字跨行，本节只引到断点为止。两套划分并存这件事本身就是一条使用说明：它不是解剖定位，而是把脏腑配到区域的索引；底本紧接着提醒「临床上应与舌质舌苔合参，不能过于机械拘泥」（同上）。</p>
+<p>临床意义，底本分四条：判断正气盛衰、分辨病位深浅、区别病邪性质、推断病情进退。四条各有一句可背的判据：</p></div></div>
+  <div class="slide-foot"><span>6 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、凭据：舌是脏腑在体表的一个固定窗口</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>意义</th><th>底本判据（择要）</th><th>落到记录上写什么</th></tr></thead><tbody><tr><td>判断正气盛衰</td><td>舌质红润为气血旺盛，舌质淡白为气血虚衰</td><td>舌质荣枯 + 苔之有无</td></tr><tr><td>分辨病位深浅</td><td>苔薄多为疾病初期，邪入尚浅，病位在表</td><td>苔之厚薄 + 舌质绛与否</td></tr><tr><td>区别病邪性质</td><td>黄苔多主热邪，白滑苔则主寒邪</td><td>苔色 + 苔质（滑／腻／腐）</td></tr><tr><td>推断病情进退</td><td>舌苔由白转黄，又进一步变灰黑，说明病邪由表入里</td><td>与上一诊的舌象对照</td></tr></tbody></table></div>
+<p>底本引《临症验舌法》一段话说明舌诊为什么在危疑难辨时格外有用，其中一句是「凡内外杂证，亦无一不呈其形，著其色于舌」（教材·第2章·2.1.8）。这句话读起来像夸张，但它给的是一个可检验的承诺：如果内外杂证都在舌上有形色可寻，那么舌象就该在每一次接诊里被记录，而不是在想不起来的时候才看一眼。</p></div></div>
+  <div class="slide-foot"><span>7 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、方法先于内容：七条注意事项就是七道校验</div>
+                <div class="compact"><p>底本把方法写在内容之前，这个次序有讲究——判据再多，取不到合格的象就没用。七条逐条看：</p></div></div>
+  <div class="slide-foot"><span>8 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、方法先于内容：七条注意事项就是七道校验</div>
+                <div class="compact dense"><ol><li><strong>光线。</strong> 光线强弱对颜色影响极大，常常使我们对同一颜色产生不同感觉；底本要求「应以充足而柔和的自然光线为好」，晚上或暗处用日光灯，必要时白天复查，并避开有色门窗与反光物（教材·第2章·2.1.8）。</li><li><strong>姿势。</strong> 取正坐，张口，「要尽量张开口，自然舒展地将舌伸出口外，充分暴露」（同上）；舌体紧张、卷曲、过分用力、时间过久都会影响舌体血循环而出现假象。</li><li><strong>顺序。</strong> 底本给的观察次序是「往往是先观察舌苔的有无、厚薄、腐腻、色泽、润燥等情况」（同上），次察舌体的色泽、斑点、胖瘦、老嫩与动态；部位上先从舌尖看到舌根。</li><li><strong>饮食。</strong> 食物与药物会使舌苔染色，底本称之为染苔：牛奶、花生瓜子豆类、酸梅汤与咖啡、蛋黄橘子柿子、黄连粉与核黄素、丹砂丸散，各有各的染色结果；进食摩擦或刮舌习惯会使厚苔变薄，过冷过热与刺激性食物会改变舌色，张口呼吸或刚饮水会改变润燥（同上）。</li><li>**季节与时间。</li></ol></div></div>
+  <div class="slide-foot"><span>9 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、方法先于内容：七条注意事项就是七道校验</div>
+                <div class="compact"><p>** 夏季暑湿盛时舌苔多厚或带淡黄，秋季燥气当令苔多薄而干，冬季严寒舌常湿润；晨起苔多厚，白天进食后变薄；刚起床舌色可见暗滞，活动之后往往变得红活（同上）。</p>
+<ol><li><strong>年龄与体质。</strong> 老年人气血偏虚，舌多现裂纹、舌乳头常见萎缩；小儿易患舌疾，出现白屑或剥苔；肥胖之人舌多略大且质淡，消瘦之人舌体略瘦而质偏红（同上）。</li><li><strong>刮舌与揩舌。</strong> 为探察润燥、苔的松腐与坚敛、有根与无根，用消毒的刮舌板或压舌板由舌根向舌尖慢刮三到五次，或用纱布蘸生理盐水从舌根至舌尖揩抹四到五次；较薄的浮松苔用揩法，较坚实的厚腻苔用刮法（同上）。</li></ol>
+<p>七条可以归成三类，归类的用处是决定「这次舌象算不算数」：</p></div></div>
+  <div class="slide-foot"><span>10 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、方法先于内容：七条注意事项就是七道校验</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>类</th><th>含哪几条</th><th>出错的方式</th><th>处置</th></tr></thead><tbody><tr><td>物理条件</td><td>光线、姿势</td><td>色温改变色，紧张使舌色变暗、润燥失真</td><td>换自然光、让舌放松后重看，记「复采」</td></tr><tr><td>污染条件</td><td>饮食、刮舌与揩舌</td><td>染苔、进食摩擦使厚苔变薄</td><td>问清近一小时内吃过什么，必要时次日晨起重看</td></tr><tr><td>生理波动</td><td>季节与时间、年龄与体质</td><td>晨起苔厚、老年多裂纹、肥人舌淡胖</td><td>写进基线，不当作病象</td></tr></tbody></table></div>
+<p>三类里最危险的是物理条件，因为它不留痕迹：灯下看成绛舌，纸上写的就是绛舌，复核者无法知道当时的光线。这也是底本把光线放在第一条的理由。</p></div></div>
+  <div class="slide-foot"><span>11 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、舌质：神、色、形、态四组</div>
+                <div class="compact"><p>底本把舌诊内容分成舌质与舌苔两方面：舌质又称舌体，是舌的肌肉脉络组织；望舌质分神、色、形、态四方面（教材·第2章·2.1.8）。正常舌象，底本的描述是可核的：「其舌体柔软，运动灵活自如，颜色淡红而红活鲜明」（同上），苔则色白、颗粒均匀、薄铺舌面、揩之不去、其下有根、干湿适中。</p>
+<p><strong>舌神</strong>只看荣枯：荣是荣润红活、有生气有光彩，虽病也是善候；枯是干枯死板、毫无生气、失去光泽，乃是恶候（同上）。四个字概括：望舌先望有没有光。</p>
+<p><strong>舌色</strong>五种，底本每种都给了成因与主病：</p></div></div>
+  <div class="slide-foot"><span>12 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、舌质：神、色、形、态四组</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>舌色</th><th>底本描述的判据</th><th>主病</th></tr></thead><tbody><tr><td>淡白</td><td>较正常淡红色浅淡，甚至全无血色</td><td>主虚证、寒证或气血两亏</td></tr><tr><td>红</td><td>较淡红色为深，甚至呈鲜红色</td><td>主热证；鲜红起芒刺或兼黄厚苔多实热，鲜红少苔或有裂纹多虚热</td></tr><tr><td>绛</td><td>较红舌更深的红色</td><td>外感舌绛或有红点芒刺为热入营血；内伤舌绛少苔或无苔多阴虚火旺</td></tr><tr><td>紫</td><td>舌质色紫</td><td>绛紫而干枯少津属热盛伤津、气血壅滞；淡紫或青紫湿润多为寒凝血瘀</td></tr><tr><td>青</td><td>舌色如皮肤上暴露的青筋，缺少红色</td><td>主寒凝阳郁和瘀血；全舌青多寒邪直中肝肾</td></tr></tbody></table></div>
+<p>淡白舌的成因，底本写的是「阳气不足，生化阴血的功能减弱，推动血液运行的力量亦衰」（教材·第2章·2.1.8）；红舌的成因是「血得热则行，热盛则气血沸涌，舌体脉络充盈」（同上）。两句对读，会发现舌色的两个变量其实是同一件事的两端：推动力不足则淡，热盛沸涌则红。绛、紫、青是这两个方向走到极端之后的样子。</p></div></div>
+  <div class="slide-foot"><span>13 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、舌质：神、色、形、态四组</div>
+                <div class="compact"><p><strong>舌形</strong>一组，底本列了老嫩、胖大、肿胀、瘦薄、点刺、裂纹、光滑、齿痕，以及重舌、舌衄、舌痛、舌疔、舌疮、舌菌、舌下络脉等局部病态。其中最基础的是老嫩，因为它是虚实的第一道分水岭：「老是舌质纹理粗糙，形色坚敛苍老，不论苔色如何，都属实证」（同上），「嫩是舌质纹理细腻，形色浮胖娇嫩，一般都属虚证」（同上）。注意「不论苔色如何」这六个字——老嫩是独立于苔色的判据，先看它，可以避免被苔色带偏。</p>
+<p><strong>舌态</strong>一组，底本列强硬、痿软、颤动、歪斜、吐弄、短缩、舌纵、舌麻痹。判据最硬的是短缩：「舌体紧缩不能伸长」（同上），无论因虚因实，皆属危重证候。歪斜的判据则与定位有关：多因风邪中络或风痰阻络所致，病在左偏向右、病在右偏向左，主中风或中风先兆（同上）。</p>
+<p>形与态的分工，可以一句话记住：形讲「长成什么样」，态讲「动得怎么样」。底本把它们分开写，是因为两者指向的病理不同——形多关乎气血津液的盈亏与瘀滞，态多关乎筋脉与神机。</p></div></div>
+  <div class="slide-foot"><span>14 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、舌苔：苔色五味，苔质七项，再加一个真假</div>
+                <div class="compact"><p>苔色，底本列白、黄、灰、黑四种，另有绿苔与霉酱苔。白苔「一般常见于表证、寒证」，黄苔「一般主里证、热证」，灰苔「主里证，常见于里热证，也见于寒湿证」，黑苔多由灰苔或焦黄苔发展而来，主里证，或为热极，或为寒盛（教材·第2章·2.1.8）。四种苔色的走向是一条时间线：白→黄→灰→黑，底本说这正是「出表入里，由轻变重，由寒化热」的外现。</p>
+<p>苔质，底本分厚薄、润燥、腐腻、偏全、剥落、消长、真假七项。七项里最常用的是前四项：</p></div></div>
+  <div class="slide-foot"><span>15 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、舌苔：苔色五味，苔质七项，再加一个真假</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>苔质</th><th>底本判据（择要）</th><th>可判什么</th></tr></thead><tbody><tr><td>厚薄</td><td>透过舌苔能隐隐见到舌体为薄苔，不能见到舌体则为厚苔</td><td>厚薄可测邪气之深浅</td></tr><tr><td>润燥</td><td>扪之湿而滑利为滑苔，望之干枯、扪之无津为燥苔</td><td>润燥可了解津液的变化</td></tr><tr><td>腐腻</td><td>颗粒疏松、形如豆腐渣、揩之可去为腐苔；颗粒细腻致密、揩之不去、罩一层油腻状粘液为腻苔</td><td>察腐腻可知阳气与湿浊的消长</td></tr><tr><td>剥落</td><td>舌苔全部退去、舌面光洁如镜为光剥舌；剥落不全、界限明显为花剥苔</td><td>观剥落，可测胃气、胃阴之存亡，判断疾病预后</td></tr></tbody></table></div>
+<p>腐与腻的分野，底本用一句极简的话收口：「腐苔为阳热有余，腻苔属阳气被退。」（教材·第2章·2.1.8）一句里两个方向：一个是热有余而蒸腾，一个是阳被遏而湿聚。这两种苔在照片上很像，判据在揩与不揩之间——腐苔能揩掉，腻苔揩不掉。</p></div></div>
+  <div class="slide-foot"><span>16 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、舌苔：苔色五味，苔质七项，再加一个真假</div>
+                <div class="compact"><p><strong>真假</strong>是苔质里最容易被跳过的一项，但它决定了前面六项算不算数。底本的判据只有一条：有根无根。「凡舌苔坚敛着实，紧贴舌面，刮之难去」（同上），像从舌体长出来的，叫有根苔，属真苔；苔不着实、似浮涂舌上、刮之即去，叫无根苔，即假苔。假苔的三种情形底本也点了：清晨苔满布、饮食后即退去者并非无根；有苔有色、刮之则去者病轻浅；厚苔一片而无根、其下不能续生新苔者，是胃气虚乏不能上潮。</p>
+<h3 id="合看-舌质与舌苔说的不是同一件事">合看：舌质与舌苔说的不是同一件事</h3>
+<p>底本专设一节讲合看，判据是一句话的分工：「察舌质重在辨正气的虚实」（教材·第2章·2.1.8），「察舌苔重在辨邪气的浅深与性质」，当然两者都各带另一半。底本引《医门棒喝》的说法，大意是观舌本可验阴阳虚实、审苔垢可知邪之寒热浅深，并补一句更硬的分工：血病观质，气病察苔。</p></div></div>
+  <div class="slide-foot"><span>17 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、舌苔：苔色五味，苔质七项，再加一个真假</div>
+                <div class="compact"><p>合看的常态是两者一致：「内有实热，多见舌红苔黄而干；病属虚寒，则多见舌淡苔白而润」（同上）。不一致才是需要处置的部分，底本给了三种典型：红绛舌兼白干苔，多属燥热伤津，因燥气化火迅速、苔色未及转黄便已入营；白积粉苔主热邪炽盛而不主寒；灰黑苔可主热证亦主寒证。这三种的共同点是「单看苔会判反」，必须回到舌质与四诊去找第二条证据。</p></div></div>
+  <div class="slide-foot"><span>18 / 20</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact"><ul><li>本章的「六步望舌」与三类条件归并是<strong>教学整理</strong>；底本给的是七条注意事项，没有规定先后。换一种排法同样成立，只要光线、饮食、姿势这三条不被跳过。</li><li>底本不给量化阈值：苔多厚算厚、色多深算绛，都用「隐隐」「较……为深」这类相对词表示。本章不代它补数，也不把任何色卡、比色图当作判据。</li><li>本章不引方剂、不给治法。底本望舌一节讲的是舌象与主病，涉及治法的内容不在这一节，本章也不越界补写。</li><li>舌象必须与四诊合参才能成证。底本在分部一节已提醒「不能过于机械拘泥」，在合看一节又强调不一致时须四诊合参；本章任何一条判据都只是采集的一段。</li><li>底本为扫描件 OCR 文本，个别字有识别残缺（如紫舌一段的「干枯」被识别为「于枯」），本章凡遇残缺只取其义、不作逐字引用；读者可回底本 JSON 逐字核对。</li></ul></div></div>
+  <div class="slide-foot"><span>19 / 20</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="19">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>20 / 20</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

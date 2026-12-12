@@ -7,7 +7,7 @@
   "none": 0,
   "lectures": 2451,
   "cues": 177254,
-  "durationSec": 1322262.6609999991
+  "durationSec": 1336936.6149999993
  },
  "subjects": [
   {
@@ -362,89 +362,89 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 12,
-     "durationSec": 1084.736,
+     "durationSec": 15758.69,
      "path": "platform/courses/01-zhongyi/05-zhongyi-zhen-duan-xue",
      "rows": [
       {
-       "title": "四诊总论：教材把「闻」写成最薄的一诊",
-       "durationSec": 63,
+       "title": "四诊合参是一条原则，落到诊室才变成一张采集单",
+       "durationSec": 952,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
-       "title": "望诊：2,812 字里 1,249 字在舌上",
-       "durationSec": 71,
+       "title": "望诊的七个小节不是七个清单，是一条由整体到局部的读法",
+       "durationSec": 970,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
-       "title": "舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分",
-       "durationSec": 67,
+       "title": "舌诊的全部判据都架在「怎么望」之上，方法错了后面全错",
+       "durationSec": 831,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
-       "title": "闻诊：一半内容（嗅）没有量表，所以它只有 855 字",
-       "durationSec": 64,
+       "title": "闻诊：声音能落到虚实，气味只落到性质",
+       "durationSec": 1567,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
-       "title": "问诊：标题写「十问歌」，实际只列了八节",
-       "durationSec": 63,
+       "title": "问诊：十问歌是十问，现在症状一节按九组排完",
+       "durationSec": 1663,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
-       "title": "切诊：给了「28 脉」的名号，标题只拼得出 27 个脉名",
-       "durationSec": 98,
+       "title": "切诊：二十八脉是名号，指下要回答的是位、数、形、势与节律",
+       "durationSec": 1832,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
-       "title": "八纲辨证：四对轴 8 纲，16 格组合只点名 2 格",
-       "durationSec": 113,
+       "title": "八纲辨证：四对轴定的是位置，真假与主次才是门槛",
+       "durationSec": 2077,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
-       "title": "脏腑辨证 → 规则表与权重：把「肝气郁结」写成可复核的打分",
-       "durationSec": 200,
+       "title": "脏腑辨证：病位靠主症锁，虚实靠兼症与舌脉补",
+       "durationSec": 1340,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
-       "title": "气血津液辨证：770 字的气血，和只有 175 字的七情",
-       "durationSec": 101,
+       "title": "气血津液与病因辨证：先分来路，再认载体",
+       "durationSec": 1144,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
-       "title": "六经与卫气营血：三套坐标，13 个节点，1,767 字",
-       "durationSec": 100,
+       "title": "经络定病位、三套坐标定层次：二十条经脉与十三个节点压不进一个证名",
+       "durationSec": 1351,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
-       "title": "证候规范化：38 条命名里，只有 18 条真挂上了 ICD-11",
-       "durationSec": 74,
+       "title": "证候规范化分两层：底本讲「怎么辨证」，命名与编码得另立一层",
+       "durationSec": 1046,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
-       "title": "诊断推理的误差来源：教材给了四条来源，没给一个百分比",
-       "durationSec": 68,
+       "title": "诊断误差不生于判断力，生于病案里少写的那一栏",
+       "durationSec": 988,
        "status": "rendered",
        "no": 12,
        "cues": 0
@@ -454,7 +454,7 @@
    ],
    "lectures": 12,
    "cues": 0,
-   "durationSec": 1084.736,
+   "durationSec": 15758.69,
    "plan": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/video/教案.md"
   },
   {
