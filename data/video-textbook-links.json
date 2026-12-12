@@ -5,8 +5,8 @@
  "totals": {
   "courses": 189,
   "lectures": 2451,
-  "linkedCourses": 143,
-  "linkedLectures": 2235,
+  "linkedCourses": 142,
+  "linkedLectures": 2230,
   "needsSegmentation": [
    "07-shanghanlun",
    "06-zhongyi-zhenggu-xue"
@@ -855,11 +855,11 @@
    "videoStatus": "platform",
    "lectures": 12,
    "teachingChapters": 12,
-   "textbookChapters": 14,
+   "textbookChapters": 6,
    "mappedBy": null,
-   "status": "linked",
-   "linkedLectures": 12,
-   "unlinkedLectures": 0,
+   "status": "partial",
+   "linkedLectures": 7,
+   "unlinkedLectures": 5,
    "rows": [
     {
      "lectureNo": 1,
@@ -873,9 +873,9 @@
      },
      "textbook": [
       {
-       "no": 1,
-       "title": "绪论与AI时代学习体系",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/01-第1章-绪论与AI时代学习体系.md"
+       "no": 2,
+       "title": "四诊",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/02-第2章-四诊.md"
       }
      ],
      "linkedBy": "keyword",
@@ -892,15 +892,9 @@
       "no": 2,
       "title": "望诊的七个小节不是七个清单，是一条由整体到局部的读法"
      },
-     "textbook": [
-      {
-       "no": 13,
-       "title": "诊断思路与病案",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/13-第13章-诊断思路与病案.md"
-      }
-     ],
-     "linkedBy": "keyword",
-     "keyword": "是一条",
+     "textbook": [],
+     "linkedBy": null,
+     "keyword": null,
      "unitEvidence": null
     },
     {
@@ -915,9 +909,9 @@
      },
      "textbook": [
       {
-       "no": 5,
-       "title": "切诊",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/05-第5章-切诊.md"
+       "no": 4,
+       "title": "辨证",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/04-第4章-辨证.md"
       }
      ],
      "linkedBy": "keyword",
@@ -934,15 +928,9 @@
       "no": 4,
       "title": "闻诊：声音能落到虚实，气味只落到性质"
      },
-     "textbook": [
-      {
-       "no": 1,
-       "title": "绪论与AI时代学习体系",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/01-第1章-绪论与AI时代学习体系.md"
-      }
-     ],
-     "linkedBy": "keyword",
-     "keyword": "所以它",
+     "textbook": [],
+     "linkedBy": null,
+     "keyword": null,
      "unitEvidence": null
     },
     {
@@ -957,13 +945,13 @@
      },
      "textbook": [
       {
-       "no": 14,
-       "title": "AI时代诊断学教学平台与评价",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/14-第14章-AI时代诊断学教学平台与评价.md"
+       "no": 2,
+       "title": "四诊",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/02-第2章-四诊.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "实际只",
+     "keyword": "现在症状",
      "unitEvidence": null
     },
     {
@@ -978,13 +966,13 @@
      },
      "textbook": [
       {
-       "no": 5,
-       "title": "切诊",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/05-第5章-切诊.md"
+       "no": 2,
+       "title": "四诊",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/02-第2章-四诊.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "脉」的",
+     "keyword": "二十八",
      "unitEvidence": null
     },
     {
@@ -999,9 +987,9 @@
      },
      "textbook": [
       {
-       "no": 6,
-       "title": "八纲辨证",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/06-第6章-八纲辨证.md"
+       "no": 3,
+       "title": "八纲",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/03-第3章-八纲.md"
       }
      ],
      "linkedBy": "keyword",
@@ -1020,13 +1008,13 @@
      },
      "textbook": [
       {
-       "no": 8,
-       "title": "脏腑辨证",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/08-第8章-脏腑辨证.md"
+       "no": 4,
+       "title": "辨证",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/04-第4章-辨证.md"
       }
      ],
      "linkedBy": "keyword",
-     "keyword": "脏腑辨",
+     "keyword": "脏腑辨证",
      "unitEvidence": null
     },
     {
@@ -1041,9 +1029,9 @@
      },
      "textbook": [
       {
-       "no": 7,
-       "title": "病性辨证",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/07-第7章-病性辨证.md"
+       "no": 4,
+       "title": "辨证",
+       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/04-第4章-辨证.md"
       }
      ],
      "linkedBy": "keyword",
@@ -1060,15 +1048,9 @@
       "no": 10,
       "title": "经络定病位、三套坐标定层次：二十条经脉与十三个节点压不进一个证名"
      },
-     "textbook": [
-      {
-       "no": 10,
-       "title": "六经辨证",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/10-第10章-六经辨证.md"
-      }
-     ],
-     "linkedBy": "keyword",
-     "keyword": "六经与",
+     "textbook": [],
+     "linkedBy": null,
+     "keyword": null,
      "unitEvidence": null
     },
     {
@@ -1081,15 +1063,9 @@
       "no": 11,
       "title": "证候规范化分两层：底本讲「怎么辨证」，命名与编码得另立一层"
      },
-     "textbook": [
-      {
-       "no": 1,
-       "title": "绪论与AI时代学习体系",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/01-第1章-绪论与AI时代学习体系.md"
-      }
-     ],
-     "linkedBy": "keyword",
-     "keyword": "ICD-",
+     "textbook": [],
+     "linkedBy": null,
+     "keyword": null,
      "unitEvidence": null
     },
     {
@@ -1102,15 +1078,9 @@
       "no": 12,
       "title": "诊断误差不生于判断力，生于病案里少写的那一栏"
      },
-     "textbook": [
-      {
-       "no": 4,
-       "title": "问诊",
-       "file": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue/04-第4章-问诊.md"
-      }
-     ],
-     "linkedBy": "keyword",
-     "keyword": "教材给",
+     "textbook": [],
+     "linkedBy": null,
+     "keyword": null,
      "unitEvidence": null
     }
    ]

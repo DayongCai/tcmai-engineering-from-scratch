@@ -2,9 +2,9 @@
 /**
  * 《中医诊断学》教材底本指纹门
  *   1. 母本 sha256 与 底本.json 记录一致
- *   2. 14 章 / 46 节 / 105 小节 / 196 段 / 22,215 字，且各章明细自洽
+ *   2. 6 章 / 24 节 / 94 小节 / 1,965 段 / 187,517 字（第五版扫描件），且各章明细自洽
  *   3. 编号体系（第N章 / N.M / N.M.K / N.M.K.J）不乱，小节必须挂在所属节下
- *   4. 病证单元层 bzu.json：ICD 38 条 / BZU 27 条，且 sha256 与底本同源
+ *   4. 病证单元层 bzu.json：ICD 38 条 / BZU 26 条，与工作簿层（底本-qhzy.json）同源
  *   5. 引用格式：「教材·第N章·M.M」，不得写「底本·」「原文·」
  */
 
@@ -17,25 +17,28 @@ const crypto = require('node:crypto');
 const ROOT = path.join(__dirname, '..');
 const DIR = path.join(ROOT, 'standards', 'zhenduan');
 const DOC = JSON.parse(fs.readFileSync(path.join(DIR, '底本.json'), 'utf8'));
+const QHZY = JSON.parse(fs.readFileSync(path.join(DIR, '底本-qhzy.json'), 'utf8'));
 const BZU = JSON.parse(fs.readFileSync(path.join(DIR, 'bzu.json'), 'utf8'));
 
 function sha256(p) {
   return crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 }
 
-test('母本 sha256 与记录一致（教材换版必须重跑 build_zhenduan_text.py）', () => {
+test('母本 sha256 与记录一致（换版必须重跑 build_zhenduan_scan_text.py）', () => {
   assert.ok(fs.existsSync(DOC.source.path), `母本不存在：${DOC.source.path}`);
   assert.strictEqual(sha256(DOC.source.path), DOC.source.sha256);
-  assert.strictEqual(BZU.source.sha256, DOC.source.sha256, '病证单元层必须与底本同源');
+  // 病证单元层 bzu.json 来自工作簿层（qhzy 表），归在底本-qhzy.json 名下溯源；
+  // 第五版扫描件是正文底本，两者不同源，不能互相钉。
+  assert.strictEqual(BZU.source.sha256, QHZY.source.sha256, '病证单元层必须与工作簿底本同源');
 });
 
-test('规模：14 章 / 46 节 / 105 小节 / 196 段 / 22,215 字', () => {
+test('规模：6 章 / 24 节 / 94 小节 / 1,965 段 / 187,517 字', () => {
   const c = DOC.counts;
-  assert.strictEqual(c.chapters, 14);
-  assert.strictEqual(c.secs, 46);
-  assert.strictEqual(c.subs, 105);
-  assert.strictEqual(c.paras, 196);
-  assert.strictEqual(c.chars, 22215);
+  assert.strictEqual(c.chapters, 6);
+  assert.strictEqual(c.secs, 24);
+  assert.strictEqual(c.subs, 94);
+  assert.strictEqual(c.paras, 1965);
+  assert.strictEqual(c.chars, 187517);
 });
 
 test('各章明细之和等于总数（不重不漏）', () => {
@@ -43,8 +46,8 @@ test('各章明细之和等于总数（不重不漏）', () => {
   for (const k of ['secs', 'subs', 'paras', 'chars']) assert.strictEqual(sum(k), DOC.counts[k], k);
 });
 
-test('章号 1..14 连续；节号 N.M 与章一致；小节父节存在', () => {
-  assert.deepStrictEqual(DOC.chapters.map((c) => Number(c.no)), Array.from({ length: 14 }, (_, i) => i + 1));
+test('章号 1..6 连续；节号 N.M 与章节一致；小节父节存在', () => {
+  assert.deepStrictEqual(DOC.chapters.map((c) => Number(c.no)), Array.from({ length: 6 }, (_, i) => i + 1));
   for (const c of DOC.chapters) {
     for (const s of c.secs) {
       assert.match(s.no, /^\d+\.\d+$/);
@@ -57,12 +60,13 @@ test('章号 1..14 连续；节号 N.M 与章一致；小节父节存在', () =>
   }
 });
 
-test('四诊与辨证两组字数（第2–5章 7,978 / 第6–12章 8,869）', () => {
-  const by = Object.fromEntries(DOC.chapters.map((c) => [c.no, c.counts.chars]));
-  const four = ['2', '3', '4', '5'].reduce((n, k) => n + by[k], 0);
-  const bian = ['6', '7', '8', '9', '10', '11', '12'].reduce((n, k) => n + by[k], 0);
-  assert.strictEqual(four, 7978);
-  assert.strictEqual(bian, 8869);
+test('分章字数（绪论 8,220 / 四诊 64,144 / 八纲 12,653 / 辨证 45,281 / 病案 7,582 / 附篇 49,637）', () => {
+  const by = Object.fromEntries(DOC.chapters.map((c) => [String(c.no), c.counts.chars]));
+  assert.deepStrictEqual(by, {
+    '1': 8220, '2': 64144, '3': 12653, '4': 45281, '5': 7582, '6': 49637,
+  });
+  const sum = Object.values(by).reduce((n, v) => n + v, 0);
+  assert.strictEqual(sum, DOC.counts.chars, '各章之和必须等于总字数');
 });
 
 test('病证单元层：ICD 命名 38 条 · BZU 26 条（含 1 行说明已过滤）', () => {

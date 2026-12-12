@@ -177,6 +177,15 @@ def build(name: str) -> dict:
                 segs = paras_to_segments(sub.get("paras"))
                 if not segs and sub.get("body"):
                     segs = [{"title": "", "text": sub["body"]}]
+                if not segs:
+                    # 扫描件底本：正文落在四级条目里（书签只到四级），小节本身没有 paras。
+                    # 这时把小节下各四级条目的段落按顺序收上来，条目名留作 segments 的 title，
+                    # 不丢字、也不改条目结构。
+                    for it in sub.get("items") or []:
+                        it_segs = paras_to_segments(it.get("paras"))
+                        if it_segs:
+                            segs.append({"title": str(it.get("title") or ""),
+                                         "text": "\n".join(x["text"] for x in it_segs)})
                 goals = extract_goals(sub.get("body") or "\n".join(s["text"] for s in segs))
                 push(sno, stitle, ubno, utitle, segs, brief_extra=str(sub.get("brief") or ""),
                      goals=goals, items=sub.get("items"))
@@ -196,11 +205,28 @@ def build(name: str) -> dict:
     }
 
     # 自检：单元数须等于底本自报小节数（底本没报就跳过，不猜）
-    reported = (book.get("counts") or {}).get("subs")
-    if isinstance(reported, int) and reported != len(units) and not any(
+    # 自检：单元数须等于「有小节正文的节数 + 不分小节但有正文的节数」。
+    # 底本自报的 counts.subs 含空小节（扫描件里正文落到四级条目或整节缺失），拿它直接对账会误判。
+    def has_text(x):
+        return bool(paras_to_segments(x.get("paras"))) or bool(x.get("body"))
+
+    expect = 0
+    for ch in book.get("chapters") or []:
+        for sec in ch.get("secs") or []:
+            subs = sec.get("subs") or []
+            if not subs:
+                if has_text(sec):
+                    expect += 1
+                continue
+            for sub in subs:
+                if has_text(sub):
+                    expect += 1
+                elif any(has_text(it) for it in (sub.get("items") or [])):
+                    expect += 1
+    if expect != len(units) and not any(
         paras_to_segments(ch.get("paras")) for ch in book.get("chapters") or []
     ):
-        raise SystemExit(f"✗ {name}: 单元 {len(units)} ≠ 底本自报小节 {reported}")
+        raise SystemExit(f"✗ {name}: 单元 {len(units)} ≠ 结构应有 {expect}（小节正文 + 节级正文）")
 
     return {
         "source": {
