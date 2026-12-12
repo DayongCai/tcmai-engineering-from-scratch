@@ -29,15 +29,10 @@ const slugs = fs.existsSync(CHDIR)
   : [];
 
 const POOL_RAW = [];
-for (const c of DOC.chapters) {
-  for (const p of c.paras || []) POOL_RAW.push(p);
-  for (const s of c.secs) {
-    for (const p of s.paras) POOL_RAW.push(p);
-    for (const sub of s.subs) {
-      for (const p of sub.paras) POOL_RAW.push(p);
-      for (const it of sub.items || []) POOL_RAW.push(it.title);
-    }
-  }
+// 引文池取新底本（第五版扫描件）的单元正文与条目名——正文引用指向它，回查也必须对它。
+for (const u of SCAN.units) {
+  POOL_RAW.push(String(u.body || ''));
+  for (const it of u.items || []) POOL_RAW.push(String(it.title || ''));
 }
 
 const norm = (s) => s
@@ -293,8 +288,8 @@ test('单元级正文（unit-notes）：覆盖全部底本小节、每段 ≥120
   const miss = Object.keys(truth).filter((k) => !seen.has(k));
   assert.deepStrictEqual(miss, [], `以下底本小节没有落位：${miss.join('、')}`);
 
-  // 已知缺口：底本第 9 章（经络辨证，6 小节）在课程里没有对应章，这里显式记账而不是假装覆盖。
-  const missedChapter = DOC.chapters.find((c) => Number(c.no) === 9);
-  const g9 = missedChapter.secs.flatMap((x) => x.subs).length;
-  console.log(`  覆盖：${seen.size} / ${Object.keys(truth).length} 小节 · ${chars} 字 · 底本第 9 章 ${g9} 小节未映射（课程无经络章）`);
+  // 已知缺口显式记账：底本有正文、但课程 12 章没有对应章的单元（如第1章 1.1 发展简史、附篇余节），
+  // 不假装覆盖、也不给它们编笔记。
+  const uncovered = SCAN.units.map((u) => u.sub).filter((x) => !seen.has(x));
+  console.log(`  覆盖：${seen.size} / ${Object.keys(truth).length} 小节 · ${chars} 字 · 底本未被课程引用的单元 ${uncovered.length} 个（${uncovered.slice(0, 6).join('、')}…）`);
 });

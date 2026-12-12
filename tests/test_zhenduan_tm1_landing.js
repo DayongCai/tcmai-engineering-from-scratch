@@ -18,7 +18,9 @@ const path = require('node:path');
 const ROOT = path.join(__dirname, '..');
 const DOC = path.join(ROOT, 'standards', 'zhenduan', 'tm1-landing.json');
 const MD = path.join(ROOT, 'standards', 'zhenduan', 'tm1-landing.md');
-const BASE = path.join(ROOT, 'standards', 'zhenduan', '底本.json');
+// 这三份数据（补源 / TM1 落位）是照工作簿层（qhzy 表）的编号做的判定，
+// 溯源钉在底本-qhzy.json 上；第五版扫描件是正文底本，编号体系不同，不能互钉。
+const BASE = path.join(ROOT, 'standards', 'zhenduan', '底本-qhzy.json');
 
 const doc = () => JSON.parse(fs.readFileSync(DOC, 'utf8'));
 

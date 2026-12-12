@@ -1,6 +1,6 @@
 {
   "$generated": "node scripts/build_textbook_board.js",
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-12",
   "rules": {
     "weeks": 18,
     "teachWeeks": 16,
@@ -33,18 +33,18 @@
     "baseHours": 9837,
     "extHours": 90,
     "hbHours": 1620,
-    "baseChapters": 2308,
+    "baseChapters": 2300,
     "extChapters": 16,
     "hbChapters": 130,
-    "baseNonWs": 49422731,
+    "baseNonWs": 49501665,
     "extNonWs": 467240,
     "hbNonWs": 582831,
     "coverageBaseHours": 85.2,
     "coverageBaseSubjects": 89.4,
     "textbookHours": 11547,
-    "chapters": 2454,
-    "hanzi": 41252294,
-    "nonWs": 50472802,
+    "chapters": 2446,
+    "hanzi": 41324244,
+    "nonWs": 50551736,
     "metaWords": 36068332,
     "registryChapters": 1621,
     "registryChars": 28596788,
@@ -389,9 +389,9 @@
           "textbook": {
             "dir": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue",
             "exists": true,
-            "chapters": 14,
-            "hanzi": 117787,
-            "nonWs": 153765,
+            "chapters": 6,
+            "hanzi": 189737,
+            "nonWs": 232699,
             "metaChapters": 14,
             "metaWords": 27465,
             "status": "wip",
@@ -419,7 +419,11 @@
             "depth": 1,
             "order": 5
           },
-          "flags": []
+          "flags": [
+            "chapters-short",
+            "meta-disk-mismatch",
+            "registry-disk-chapters"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -1568,9 +1572,9 @@
           "textbook": {
             "dir": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue",
             "exists": true,
-            "chapters": 14,
-            "hanzi": 117787,
-            "nonWs": 153765,
+            "chapters": 6,
+            "hanzi": 189737,
+            "nonWs": 232699,
             "metaChapters": 14,
             "metaWords": 27465,
             "status": "wip",
@@ -1598,7 +1602,11 @@
             "depth": 1,
             "order": 5
           },
-          "flags": []
+          "flags": [
+            "chapters-short",
+            "meta-disk-mismatch",
+            "registry-disk-chapters"
+          ]
         },
         {
           "dept": "01-zhongyi",
@@ -2634,7 +2642,7 @@
               "halfTerm": null,
               "chaptersTarget": 12,
               "chaptersPerWeek": 0.8,
-              "chapters": 14,
+              "chapters": 6,
               "status": "wip",
               "origin": "base",
               "prereqCount": 1,
@@ -3061,17 +3069,17 @@
         "baseHours": 1278,
         "extHours": 0,
         "hbHours": 180,
-        "baseChapters": 285,
+        "baseChapters": 277,
         "extChapters": 0,
         "hbChapters": 34,
-        "baseNonWs": 9938107,
+        "baseNonWs": 10017041,
         "extNonWs": 0,
         "hbNonWs": 149892,
         "coverageBaseHours": 87.7,
         "textbookHours": 1458,
-        "chapters": 319,
-        "hanzi": 7528367,
-        "nonWs": 10087999,
+        "chapters": 311,
+        "hanzi": 7600317,
+        "nonWs": 10166933,
         "coverageSubjects": 100,
         "coverageHours": 100,
         "semesterSpan": "1–10",
@@ -23406,6 +23414,16 @@
       "detail": "源表 113,628 字 → meta 132,319 字（+18,691）"
     },
     {
+      "slug": "01-zhongyi/05-zhongyi-zhen-duan-xue",
+      "title": "中医诊断学",
+      "flags": [
+        "chapters-short",
+        "meta-disk-mismatch",
+        "registry-disk-chapters"
+      ],
+      "detail": "源表 14 章 → 磁盘 6 章（-8）；教材 6 章 < 教学计划 12 章；meta 14 章 ≠ 磁盘 6 章"
+    },
+    {
       "slug": "01-zhongyi/06-neijing-xuandu",
       "title": "内经选读",
       "flags": [
@@ -24494,8 +24512,8 @@
   "checks": {
     "curriculumSubjects": 189,
     "curriculumHours": 11547,
-    "diskChapters": 2454,
-    "diskHanzi": 41252294,
+    "diskChapters": 2446,
+    "diskHanzi": 41324244,
     "registryFiles": 100,
     "subjectsWithoutTextbook": 0,
     "unmatchedRegistrySubjects": []

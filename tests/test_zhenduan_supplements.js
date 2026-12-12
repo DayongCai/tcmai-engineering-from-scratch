@@ -23,7 +23,9 @@ const SUP = path.join(ROOT, 'standards', 'zhenduan', 'supplements');
 const DOC = path.join(SUP, '补源.json');
 const SRC = path.join(SUP, 'sources');
 const SUWEN = path.join(ROOT, 'standards', 'jichu', 'supplements', 'sources', '黃帝內經素問.html');
-const BASE = path.join(ROOT, 'standards', 'zhenduan', '底本.json');
+// 这三份数据（补源 / TM1 落位）是照工作簿层（qhzy 表）的编号做的判定，
+// 溯源钉在底本-qhzy.json 上；第五版扫描件是正文底本，编号体系不同，不能互钉。
+const BASE = path.join(ROOT, 'standards', 'zhenduan', '底本-qhzy.json');
 
 const sha = (p) => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 const doc = () => JSON.parse(fs.readFileSync(DOC, 'utf8'));
