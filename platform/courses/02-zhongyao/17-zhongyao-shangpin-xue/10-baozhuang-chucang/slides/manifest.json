@@ -1,7 +1,7 @@
 {
   "chapter": "10-baozhuang-chucang",
-  "slideCount": 14,
-  "segmentCount": 10,
+  "slideCount": 27,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
@@ -36,41 +36,106 @@
     {
       "n": 7,
       "segment": 6,
-      "chars": 166
+      "chars": 370
     },
     {
       "n": 8,
+      "segment": 6,
+      "chars": 368
+    },
+    {
+      "n": 9,
+      "segment": 6,
+      "chars": 395
+    },
+    {
+      "n": 10,
       "segment": 7,
       "chars": 322
     },
     {
-      "n": 9,
-      "segment": 7,
-      "chars": 119
-    },
-    {
-      "n": 10,
-      "segment": 8,
-      "chars": 349
-    },
-    {
       "n": 11,
-      "segment": 8,
-      "chars": 303
+      "segment": 7,
+      "chars": 334
     },
     {
       "n": 12,
-      "segment": 9,
-      "chars": 371
+      "segment": 7,
+      "chars": 337
     },
     {
       "n": 13,
-      "segment": 9,
-      "chars": 98
+      "segment": 7,
+      "chars": 417
     },
     {
       "n": 14,
+      "segment": 8,
+      "chars": 395
+    },
+    {
+      "n": 15,
+      "segment": 8,
+      "chars": 355
+    },
+    {
+      "n": 16,
+      "segment": 8,
+      "chars": 387
+    },
+    {
+      "n": 17,
+      "segment": 8,
+      "chars": 286
+    },
+    {
+      "n": 18,
+      "segment": 8,
+      "chars": 249
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 396
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 374
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 109
+    },
+    {
+      "n": 22,
       "segment": 10,
+      "chars": 401
+    },
+    {
+      "n": 23,
+      "segment": 10,
+      "chars": 278
+    },
+    {
+      "n": 24,
+      "segment": 10,
+      "chars": 163
+    },
+    {
+      "n": 25,
+      "segment": 11,
+      "chars": 371
+    },
+    {
+      "n": 26,
+      "segment": 11,
+      "chars": 98
+    },
+    {
+      "n": 27,
+      "segment": 12,
       "chars": 52
     }
   ]

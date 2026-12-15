@@ -1,56 +1,66 @@
 {
   "chapter": "05-qi-xue-jin-ye",
-  "slideCount": 10,
-  "segmentCount": 10,
+  "slideCount": 12,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 30
+      "chars": 29
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 72
+      "chars": 31
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 84
+      "chars": 146
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 82
+      "chars": 96
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 315
+      "chars": 1903
     },
     {
       "n": 6,
-      "segment": 6,
-      "chars": 290
+      "segment": 5,
+      "chars": 618
     },
     {
       "n": 7,
-      "segment": 7,
-      "chars": 411
+      "segment": 6,
+      "chars": 1973
     },
     {
       "n": 8,
-      "segment": 8,
-      "chars": 290
+      "segment": 7,
+      "chars": 1231
     },
     {
       "n": 9,
-      "segment": 9,
-      "chars": 206
+      "segment": 8,
+      "chars": 1430
     },
     {
       "n": 10,
+      "segment": 9,
+      "chars": 424
+    },
+    {
+      "n": 11,
       "segment": 10,
+      "chars": 375
+    },
+    {
+      "n": 12,
+      "segment": 11,
       "chars": 52
     }
   ]

@@ -1,36 +1,96 @@
 {
   "chapter": "07-yetianshi-wenbing",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 18,
+  "segmentCount": 10,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 20
+      "chars": 24
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 41
+      "chars": 74
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 71
+      "chars": 206
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 66
+      "chars": 176
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 134
+      "chars": 268
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 385
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 88
+    },
+    {
+      "n": 8,
       "segment": 6,
+      "chars": 373
+    },
+    {
+      "n": 9,
+      "segment": 6,
+      "chars": 239
+    },
+    {
+      "n": 10,
+      "segment": 7,
+      "chars": 338
+    },
+    {
+      "n": 11,
+      "segment": 7,
+      "chars": 395
+    },
+    {
+      "n": 12,
+      "segment": 8,
+      "chars": 372
+    },
+    {
+      "n": 13,
+      "segment": 8,
+      "chars": 382
+    },
+    {
+      "n": 14,
+      "segment": 8,
+      "chars": 51
+    },
+    {
+      "n": 15,
+      "segment": 9,
+      "chars": 408
+    },
+    {
+      "n": 16,
+      "segment": 9,
+      "chars": 299
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 130
+    },
+    {
+      "n": 18,
+      "segment": 10,
       "chars": 52
     }
   ]

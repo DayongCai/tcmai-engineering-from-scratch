@@ -1,6 +1,6 @@
 {
   "chapter": "06-bianzheng-shigong",
-  "slideCount": 18,
+  "slideCount": 27,
   "segmentCount": 11,
   "slides": [
     {
@@ -56,40 +56,85 @@
     {
       "n": 11,
       "segment": 7,
-      "chars": 389
+      "chars": 408
     },
     {
       "n": 12,
+      "segment": 7,
+      "chars": 362
+    },
+    {
+      "n": 13,
+      "segment": 7,
+      "chars": 344
+    },
+    {
+      "n": 14,
+      "segment": 7,
+      "chars": 403
+    },
+    {
+      "n": 15,
       "segment": 8,
       "chars": 417
     },
     {
-      "n": 13,
+      "n": 16,
       "segment": 8,
       "chars": 332
     },
     {
-      "n": 14,
+      "n": 17,
       "segment": 9,
       "chars": 327
     },
     {
-      "n": 15,
+      "n": 18,
       "segment": 9,
       "chars": 316
     },
     {
-      "n": 16,
+      "n": 19,
       "segment": 9,
-      "chars": 190
+      "chars": 347
     },
     {
-      "n": 17,
+      "n": 20,
+      "segment": 9,
+      "chars": 400
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 412
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 381
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 302
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 404
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 310
+    },
+    {
+      "n": 26,
       "segment": 10,
       "chars": 404
     },
     {
-      "n": 18,
+      "n": 27,
       "segment": 11,
       "chars": 52
     }

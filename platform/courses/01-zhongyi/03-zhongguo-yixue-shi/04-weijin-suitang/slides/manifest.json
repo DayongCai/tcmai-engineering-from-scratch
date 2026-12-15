@@ -1,31 +1,151 @@
 {
   "chapter": "04-weijin-suitang",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 29,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 20
+      "chars": 29
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 81
+      "chars": 23
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 25
+      "chars": 172
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 127
+      "chars": 109
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 380
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 371
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 400
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 419
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 323
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 112
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 289
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 269
+    },
+    {
+      "n": 13,
+      "segment": 6,
+      "chars": 338
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 335
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 383
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 378
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 394
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 366
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 291
+    },
+    {
+      "n": 20,
+      "segment": 7,
+      "chars": 333
+    },
+    {
+      "n": 21,
+      "segment": 7,
+      "chars": 299
+    },
+    {
+      "n": 22,
+      "segment": 7,
+      "chars": 391
+    },
+    {
+      "n": 23,
+      "segment": 7,
+      "chars": 178
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 386
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 386
+    },
+    {
+      "n": 26,
+      "segment": 8,
+      "chars": 141
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 269
+    },
+    {
+      "n": 28,
+      "segment": 10,
+      "chars": 404
+    },
+    {
+      "n": 29,
+      "segment": 11,
       "chars": 52
     }
   ]

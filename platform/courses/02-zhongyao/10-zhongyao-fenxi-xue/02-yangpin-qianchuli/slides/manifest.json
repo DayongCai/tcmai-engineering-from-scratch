@@ -1,7 +1,7 @@
 {
   "chapter": "02-yangpin-qianchuli",
-  "slideCount": 19,
-  "segmentCount": 10,
+  "slideCount": 30,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -31,71 +31,126 @@
     {
       "n": 6,
       "segment": 5,
-      "chars": 109
+      "chars": 278
     },
     {
       "n": 7,
-      "segment": 6,
-      "chars": 294
+      "segment": 5,
+      "chars": 359
     },
     {
       "n": 8,
       "segment": 6,
-      "chars": 374
+      "chars": 294
     },
     {
       "n": 9,
       "segment": 6,
-      "chars": 105
+      "chars": 374
     },
     {
       "n": 10,
-      "segment": 7,
-      "chars": 277
+      "segment": 6,
+      "chars": 288
     },
     {
       "n": 11,
-      "segment": 7,
-      "chars": 366
+      "segment": 6,
+      "chars": 409
     },
     {
       "n": 12,
-      "segment": 7,
-      "chars": 293
+      "segment": 6,
+      "chars": 231
     },
     {
       "n": 13,
       "segment": 7,
-      "chars": 150
+      "chars": 277
     },
     {
       "n": 14,
+      "segment": 7,
+      "chars": 366
+    },
+    {
+      "n": 15,
+      "segment": 7,
+      "chars": 293
+    },
+    {
+      "n": 16,
+      "segment": 7,
+      "chars": 325
+    },
+    {
+      "n": 17,
+      "segment": 7,
+      "chars": 417
+    },
+    {
+      "n": 18,
+      "segment": 7,
+      "chars": 357
+    },
+    {
+      "n": 19,
       "segment": 8,
       "chars": 408
     },
     {
-      "n": 15,
+      "n": 20,
       "segment": 8,
       "chars": 302
     },
     {
-      "n": 16,
+      "n": 21,
       "segment": 8,
       "chars": 312
     },
     {
-      "n": 17,
+      "n": 22,
       "segment": 8,
       "chars": 127
     },
     {
-      "n": 18,
+      "n": 23,
+      "segment": 8,
+      "chars": 298
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 417
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 387
+    },
+    {
+      "n": 26,
       "segment": 9,
+      "chars": 319
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 373
+    },
+    {
+      "n": 28,
+      "segment": 9,
+      "chars": 191
+    },
+    {
+      "n": 29,
+      "segment": 10,
       "chars": 465
     },
     {
-      "n": 19,
-      "segment": 10,
+      "n": 30,
+      "segment": 11,
       "chars": 52
     }
   ]

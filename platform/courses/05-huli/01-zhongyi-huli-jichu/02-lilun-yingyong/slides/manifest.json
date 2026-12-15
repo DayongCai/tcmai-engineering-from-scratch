@@ -1,31 +1,156 @@
 {
   "chapter": "02-lilun-yingyong",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 30,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 17
+      "chars": 26
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 78
+      "chars": 43
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 31
+      "chars": 197
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 107
+      "chars": 148
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 357
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 309
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 386
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 143
+    },
+    {
+      "n": 9,
+      "segment": 6,
+      "chars": 92
+    },
+    {
+      "n": 10,
+      "segment": 6,
+      "chars": 392
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 361
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 305
+    },
+    {
+      "n": 13,
+      "segment": 6,
+      "chars": 354
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 118
+    },
+    {
+      "n": 15,
+      "segment": 7,
+      "chars": 393
+    },
+    {
+      "n": 16,
+      "segment": 7,
+      "chars": 352
+    },
+    {
+      "n": 17,
+      "segment": 7,
+      "chars": 350
+    },
+    {
+      "n": 18,
+      "segment": 7,
+      "chars": 272
+    },
+    {
+      "n": 19,
+      "segment": 7,
+      "chars": 337
+    },
+    {
+      "n": 20,
+      "segment": 8,
+      "chars": 407
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 344
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 290
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 420
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 406
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 256
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 325
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 324
+    },
+    {
+      "n": 28,
+      "segment": 10,
+      "chars": 245
+    },
+    {
+      "n": 29,
+      "segment": 10,
+      "chars": 332
+    },
+    {
+      "n": 30,
+      "segment": 11,
       "chars": 52
     }
   ]

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 13 章 · 妇科急症与数字化：四类急症，一条可算的链 · 幻灯片</title>
+<title>第 13 章 · 四类急症，一条可算的链 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,31 +59,215 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 13 章 · 妇科急症与数字化：四类急症，一条可算的链</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 13 章 · 四类急症，一条可算的链</h1></div>
+  <div class="slide-foot"><span>1 / 28</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「不治已病治未病」——教材·第13章·13.3.2（《素问·四气调神大论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「妇人之生，有余于气，不足于血。」——《灵枢·五音五味》（教材·第 13 章·13.1.1 引）</blockquote></div>
+  <div class="slide-foot"><span>2 / 28</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">这一章把全书最危险的部分与最抽象的部分放在一起。连接点在于：<strong>急症要求「几秒内认出四类之一」，数字化要求「把这条识别写成可复现的判据」</strong>。教材 13.1.1 引《景岳全书》「<strong>血脱者当益其气</strong>」——六字既是急救原则，也是一个可以被写成规则的条件句。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章 7 单元 10,337 汉字里，「证候表现」45 次、「病机」40 次、「病因」33 次，三组几乎持平；四个观察面则合计只有 30 次（胞宫 18、冲任 5、肾 4、肝脾 3），是全书最低，且胞宫独占六成。复算：按 <code>units.json</code> 第 13 章各单元 <code>prose</code> 与 <code>views</code>／<code>levels</code> 词表计数。这两个数说明急症章的性质：<strong>它不谈脏腑辨证的层次，而谈「时间」与「数据」</strong>——四类急症用四联征、时间窗、可算的指标就能识别一大半，脏腑只在稳定之后才回到台面上。所以本章的骨架是一条链：识别 → 稳定 → 转运 → 事后结构化，而不是一张证型表。（三组＝病机／病因／证候表现；四个观察面＝肾／肝脾／冲任／胞宫）</p></div>
+  <div class="slide-foot"><span>3 / 28</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（妇科急症常在数分钟到数小时内决定结局：异位妊娠破裂、产后大出血、子痫抽搐）+ 知识积累（本章 7 单元、10,337 字，证候表现 45、<strong>胞宫 18</strong> 居四位面首位——因为四类急症全部落在胞宫与冲任上；数值 23 处，多为时间与比例）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（同一个「下腹痛」，异位妊娠破裂要立刻手术、囊肿扭转要尽快复位、急性盆腔炎要抗感染，三者在几分钟内就要分开）＋知识积累（四联征、编码、图谱、病证单元四套表示分散在本章七节与《中医病证分类与代码》里，不并成一条链，识别出来的信息就落不进任何可复用的结构）</p></div>
+  <div class="slide-foot"><span>4 / 28</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/13-jizhen-shuzihua
-node code/main.js
-node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、四类急症与一个共同结构</div>
+                <div class="compact dense"><p>教材把妇科急症按危急表现分四类，这个分法的用处是<strong>给出四条不同的第一动作</strong>：</p>
+<div class="table-wrap"><table><thead><tr><th>类</th><th>代表</th><th>核心矛盾</th><th>第一动作</th></tr></thead><tbody><tr><td>出血性</td><td>异位妊娠破裂、不全流产大出血、崩漏重症、产后大出血、黄体破裂</td><td>失血</td><td>止血与补充，评估休克</td></tr><tr><td>疼痛性</td><td>卵巢囊肿蒂扭转、黄体破裂、急性盆腔炎、内膜异位相关急腹症、痛经重症</td><td>剧痛与组织缺血</td><td>分辨「要不要开刀」</td></tr><tr><td>感染性</td><td>急性盆腔炎、产褥感染</td><td>热毒</td><td>抗感染，找来源</td></tr><tr><td>昏厥性</td><td>产后血晕、子痫发作</td><td>气随血脱或肝风内动</td><td>复苏与解痉</td></tr></tbody></table></div>
+<p>四类之上有五个共同特点：起病急骤、变化迅速；病势凶险，以失血、剧痛、休克为核心矛盾；病机以血证为中心；病种横跨经带胎产杂；<strong>单纯中医药处理存在局限，须中西医结合救治——急则手术，稳则中药调治。</strong></p>
+<p>最后一条是全章的定盘星：急症前半段，中医的位置是辅助与稳定；稳定之后，才是调治的主场。<strong>顺序颠倒，就是把可逆变成不可逆。</strong></p></div></div>
+  <div class="slide-foot"><span>5 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">二、三个必须分辨的「下腹痛」</div>
+                <div class="compact dense"><h3 id="异位妊娠破裂-四联征">异位妊娠破裂：四联征</h3>
+<p>教材把危重征象压成四个字：<strong>停经、腹痛、流血、休克。</strong></p>
+<ul><li><strong>停经</strong>：多有 6～8 周停经史；但教材同时提醒，部分患者无明显停经史，或把不规则流血误认作月经，故<strong>不能因否认停经而排除本病</strong>。</li><li><strong>腹痛</strong>：就诊的最主要症状。破裂时突感一侧下腹撕裂样剧痛，可放射至肩胛部（腹腔内出血刺激膈肌）与肛门坠胀。</li><li><strong>阴道流血</strong>：不规则少量暗红，可伴蜕膜管型排出，<strong>流血量一般少于月经量，与腹腔内出血量不成比例</strong>。</li><li><strong>休克</strong>：面白、四肢厥冷、冷汗、头晕、脉微细数、血压下降甚至晕厥。</li></ul>
+<p>最后一句「不成比例」是本章最有价值的一句判据。它解释了为什么这个病容易被轻看：<strong>外面看到的是少量血，里面流的是致命量。</strong> 教材另给两条体征与两项检查：下腹压痛反跳痛、移动性浊音；宫颈举痛、子宫漂浮感、后穹隆饱满触痛；β-hCG 升高，超声见宫内无孕囊而附件区混合包块＋盆腔积液，后穹隆穿刺抽出不凝血即可确诊腹腔内出血。</p></div></div>
+  <div class="slide-foot"><span>6 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、三个必须分辨的「下腹痛」</div>
+                <div class="compact dense"><h3 id="卵巢囊肿蒂扭转-一个诱因-一个血流信号">卵巢囊肿蒂扭转：一个诱因＋一个血流信号</h3>
+<p>它的判据结构与异位妊娠不同：没有停经、没有流血，<strong>核心是「体位变动或剧烈活动后突发一侧下腹剧痛」</strong>，呈持续性绞痛或胀痛、阵发性加剧，可放射至腰骶或大腿内侧，常伴恶心呕吐。妇科检查可在附件区触及压痛明显的囊性包块；超声见附件区囊性或囊实性包块，<strong>彩色多普勒显示扭转侧卵巢血流信号减少或消失</strong>——这一条是它与「普通囊肿」的分水岭。</p>
+<p>教材把它的中医认识归入癥瘕：气滞血瘀、瘀阻胞络，治以活血化瘀、行气止痛。但紧接着写了处置原则：<strong>一经确诊，原则上应尽快手术。</strong> 这里的辨证是并行说明，不是替代方案。</p>
+<h3 id="产后大出血-把-量-变成可算的">产后大出血：把「量」变成可算的</h3>
+<p>产后出血的判据不在症状描述，而在量与速度。教材在急症总论里给的量级是：异位妊娠破裂的腹腔内出血「可在短时间内达千毫升以上，直接威胁生命」。产后出血的判断落在三项上：流血量与速度、休克征象、血红蛋白的动态。</p></div></div>
+  <div class="slide-foot"><span>7 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">三、成组判据、必转红线与失效模式【教学设定】</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>判为</th><th>成立需</th><th>不成立</th></tr></thead><tbody><tr><td>异位妊娠破裂</td><td>停经（或否认停经）＋一侧下腹剧痛＋阴道流血＋休克征象之一</td><td>只有腹痛而无妊娠证据（须查 β-hCG）</td></tr><tr><td>囊肿蒂扭转</td><td>体位变动诱因＋突发一侧剧痛＋附件区压痛包块＋血流信号减少</td><td>只有腹痛与包块</td></tr><tr><td>产后大出血</td><td>流血量多或持续＋休克征象＋血红蛋白下降</td><td>只有「出血偏多」的主诉</td></tr><tr><td>急性盆腔炎</td><td>高热＋下腹痛＋宫颈举痛＋带下异常</td><td>只有腹痛</td></tr><tr><td>子痫</td><td>抽搐＋昏不知人＋妊娠或产后 24 小时内</td><td>只有头痛（属子痫前期）</td></tr></tbody></table></div>
+<p><strong>必转红线【教学设定】</strong>——这一章的红线不是「建议转」，是「唯一正确的动作」：</p></div></div>
+  <div class="slide-foot"><span>8 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、成组判据、必转红线与失效模式【教学设定】</div>
+                <div class="compact dense"><ol><li>停经＋腹痛＋流血＋晕厥或血压下降——立即急诊，禁做期待观察。</li><li>突发一侧下腹剧痛伴恶心呕吐、附件包块——立即急诊。</li><li>产后流血量多不止或伴休克征象——立即抢救并转诊。</li><li>抽搐、昏不知人（子痫）——立即抢救。</li><li>高热寒战＋下腹剧痛＋恶露臭秽——立即转诊。</li><li>妊娠期头痛、视物模糊、血压显著升高。</li><li>阴道大量出血伴头晕心悸、血红蛋白明显下降。</li><li>任何「不能排除异位妊娠」的育龄期腹痛。</li></ol>
+<p><strong>八条的共同点：不允许「先辨证」。</strong> 教材的原话是「多有可识别的先兆征象，如能早期识别、及时处理，多数可转危为安」——识别优先于辨证，这是本章与前十章最大的不同。</p>
+<p><strong>失效模式四种，在急症语境下各有变形。</strong></p>
+<p><strong>一、把生理当病理</strong>（此处应读作「把病理当生理」）：把妊娠期少量流血当「激经」或「月经」，把产后出血当「恶露多」，把扭转的绞痛当「痛经」。教材那句「流血量与腹腔内出血量不成比例」，正是防这一条。</p></div></div>
+  <div class="slide-foot"><span>9 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、成组判据、必转红线与失效模式【教学设定】</div>
+                <div class="compact dense"><p><strong>二、周期不分期</strong>：急症的「期」是分钟与小时。同一个腹痛，破裂前与破裂后是两个处置；同一个出血，代偿期与失代偿期是两个处置。不分期，就会在代偿期做检查、在失代偿期才想起转运。</p>
+<p><strong>三、以调经代替查因</strong>：把异位妊娠当月经不调、把扭转当癥瘕、把产后出血当恶露不绝。三者都是「有中医病名可用」的情形，而<strong>有名字可用恰恰是危险所在</strong>。</p>
+<p><strong>四、延误转诊</strong>：其余三种失效都汇到这里。</p>
+<p><strong>急症的记录五栏，须在转运前写完</strong>——它不是病历，是交接单：</p>
+<div class="table-wrap"><table><thead><tr><th>栏</th><th>记什么</th><th>例</th></tr></thead><tbody><tr><td>触发</td><td>命中了哪条红线</td><td>停经＋一侧剧痛＋晕厥</td></tr><tr><td>时间</td><td>起病时刻、到院时刻</td><td>起病 8:10，到院 8:40</td></tr><tr><td>生命体征</td><td>血压、脉搏、面色、神志</td><td>90/60，脉 110，面白神清</td></tr><tr><td>已做检查</td><td>β-hCG、超声、穿刺、血红蛋白</td><td>β-hCG 阳性，盆腔积液</td></tr><tr><td>去向</td><td>转往何处、交接给谁</td><td>转急诊，已当面交接</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>10 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact"><p>教材后三节把妇科知识写成四种可计算的形态，四者层层嵌套。</p>
+<p><strong>其一，病证规范与编码。</strong> 命名遵循两条原则：以主症命名（月经先期、崩漏、恶阻、缺乳），或以病位＋病性命名（妇人腹痛、阴挺、癥瘕、不孕症）。证候命名用「病因＋病位＋病性」的格式（脾气虚证、肝郁气滞证、湿热下注证）。规范的四条要求值得记住：<strong>术语统一</strong>（一病不多名）、<strong>内涵明确</strong>（每个病名有诊断标准）、<strong>古今对照</strong>（与西医病名对应）、<strong>层级分明</strong>（病—证—法—方—药）。病名之下分证型、证型之下连治法方药，这条链就是数字化要保存的东西。</p></div></div>
+  <div class="slide-foot"><span>11 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact"><p><strong>其二，知识图谱。</strong> 它以「实体—关系—实体」的三元组组织知识，与「病—证—法—方—药」的纵向链条天然契合。以月经先期为例：疾病「月经先期」→（辨证为）→「脾气虚证」→（治以）→「补脾益气、摄血调经」→（用方）→「补中益气汤」→（组成）→黄芪、党参、白术……横向还要有疾病与症状体征、疾病与西医病名、证候与鉴别的关联。构建五步：本体设计、知识抽取、实体对齐与消歧（如「崩漏」与「经乱之甚」的归一）、图数据库存储、专家审核与更新。<strong>教材强调「可溯源是图谱建设的生命线」。</strong></p></div></div>
+  <div class="slide-foot"><span>12 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact dense"><p><strong>其三，病证单元（BZU）。</strong> 它把教材各论的五段式（概述、病因病机、辨证论治、预防调护、按语）封装成一个结构化模块，字段分四组：基本标识（病名、病码、证名、证码、章节归属）、临床知识（定义与诊断标准、主症兼症、舌脉、鉴别、病机、治则、各证型的治法与方、药物组成与加减、中成药）、调护（起居、饮食、情志、随访）、学术与元数据（按语要旨、知识来源、审核状态、版本号）。</p>
+<p><strong>其四，大模型辅助。</strong> 五个场景（病历结构化、辅助辨证、方药推荐、知识检索、教学辅助）与四条局限（幻觉、缺床旁四诊、个体化不足、高风险场景后果严重）。定位只有一句：<strong>可辅助参考，临床决策以医者为准。</strong> 三条规范最实用：输出附依据与溯源；<strong>对急症应提示立即转急诊，而不是给处置方案</strong>；妊娠用药必须提示人工复核。</p>
+<p>四者的关系是：<strong>编码提供标识，图谱提供关系，BZU 提供粒度，大模型提供入口。</strong> 缺任何一层，另外三层都落不了地。</p>
+<h3 id="时间窗表-四类急症的分钟与小时">时间窗表：四类急症的分钟与小时</h3></div></div>
+  <div class="slide-foot"><span>13 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact dense"><p>急症与其余各章最大的差别，是判据的单位从「天」变成「分钟」。四类急症各有自己的时间窗。</p>
+<div class="table-wrap"><table><thead><tr><th>类</th><th>关键判据</th><th>时间窗</th><th>为什么这么短</th></tr></thead><tbody><tr><td>出血性</td><td>失血量与速度、休克征象</td><td>分钟级</td><td>失血性休克可致不可逆</td></tr><tr><td>疼痛性</td><td>突发剧痛＋附件包块＋血流信号</td><td>小时级</td><td>组织缺血超过窗口即坏死</td></tr><tr><td>感染性</td><td>高热寒战＋下腹压痛＋带下臭秽</td><td>小时级</td><td>可进展为脓毒</td></tr><tr><td>昏厥性</td><td>抽搐、昏不知人、血压下降</td><td>分钟级</td><td>脑缺氧与误吸风险</td></tr></tbody></table></div>
+<p>【教学设定】四类的时间窗不是「越短越要紧张」，而是「越短越不能等检查结果」。出血性与昏厥性要在分钟级动作，疼痛性与感染性要在小时级动作；四类都不允许「先辨证，再看」。</p>
+<p>时间窗还有一层：<strong>它决定「先做什么检查」。</strong> 出血性先看生命体征与血红蛋白，疼痛性先看超声与血流，感染性先看血象与体温，昏厥性先看血压与神志。检查的顺序也由时间窗定，不由「哪项更全面」定。</p>
+<h3 id="转诊红线的三级-立即-尽快-择期">转诊红线的三级：立即、尽快、择期</h3></div></div>
+  <div class="slide-foot"><span>14 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact dense"><p>急症章的红线不叫「建议转诊」，叫「唯一正确的动作」。但八条之间仍有紧急度差别。</p>
+<div class="table-wrap"><table><thead><tr><th>级</th><th>红线</th><th>动作</th></tr></thead><tbody><tr><td>立即</td><td>停经＋腹痛＋流血＋晕厥或血压下降；抽搐昏不知人；产后流血不止伴休克</td><td>呼叫急救、就地稳定、转运</td></tr><tr><td>尽快</td><td>突发一侧下腹剧痛伴恶心呕吐、附件包块；高热寒战＋下腹剧痛＋恶露臭秽</td><td>急诊、禁食、建立通路</td></tr><tr><td>择期</td><td>阴道大量出血伴头晕心悸（代偿期）；妊娠期头痛眼花血压高</td><td>当日就诊，不隔夜</td></tr></tbody></table></div>
+<p>【教学设定】三级的共同点是「不允许先辨证」。教材的原话是「多有可识别的先兆征象，如能早期识别、及时处理，多数可转危为安」——识别优先于辨证，是本章与前十章最大的不同。</p>
+<p>三级还有一条执行细节：<strong>每一条都要带「去向」。</strong> 「立即」要写转往哪家医院的急诊，「尽快」要写哪个科，「择期」要写哪天复诊。没有去向的红线，会在「要不要去」的犹豫里被消耗。</p>
+<h3 id="稳定与转运的分工-谁做什么">稳定与转运的分工：谁做什么</h3></div></div>
+  <div class="slide-foot"><span>15 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact dense"><p>急症的前半段是「稳定」，后半段是「转运」，两段各有各的动作与责任人。</p>
+<div class="table-wrap"><table><thead><tr><th>段</th><th>目标</th><th>动作</th><th>责任人</th></tr></thead><tbody><tr><td>识别</td><td>命中红线</td><td>问四联征、看生命体征</td><td>首诊者</td></tr><tr><td>稳定</td><td>不失血、不缺氧、不抽搐</td><td>体位、通路、止血、解痉</td><td>现场医护</td></tr><tr><td>转运</td><td>不失时机</td><td>交接单、监护、随车</td><td>转出方</td></tr><tr><td>交接</td><td>不丢信息</td><td>五栏记录、当面交接</td><td>转出与接收方</td></tr></tbody></table></div>
+<p>【教学设定】四段里最容易被省的是「交接」。急症的五栏记录（触发、时间、生命体征、已做检查、去向）要在转运前写完，它不是病历，是交接单。<strong>没有交接单的转运，等于把信息丢在路上。</strong></p>
+<p>分工还有一条原则：<strong>稳定与转运不冲突，但顺序不能反。</strong> 能就地稳定的先稳定再转运，不能稳定的边稳定边转运；唯一不能做的是「等稳定了再说」，因为有些情形（如异位妊娠破裂）不稳定就等不到转运。</p>
+<h3 id="数字化的四种失真与校核">数字化的四种失真与校核</h3>
+<p>教材后三节把妇科知识写成四种可计算形态（编码、图谱、病证单元、大模型），四者各有失真，也各有校核办法。</p></div></div>
+  <div class="slide-foot"><span>16 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>形态</th><th>提供什么</th><th>失真</th><th>校核</th></tr></thead><tbody><tr><td>编码</td><td>标识</td><td>一病多名、古今混称</td><td>古今对照表</td></tr><tr><td>图谱</td><td>关系</td><td>边脱离原文不可核</td><td>可溯源到篇名</td></tr><tr><td>病证单元</td><td>粒度</td><td>按语难结构化</td><td>保留原文摘录</td></tr><tr><td>大模型</td><td>入口</td><td>幻觉、缺床旁四诊</td><td>输出附依据、急症提示转诊</td></tr></tbody></table></div>
+<p>四者的关系是：<strong>编码提供标识，图谱提供关系，病证单元提供粒度，大模型提供入口。</strong> 缺任何一层，另外三层都落不了地。</p>
+<p>【教学设定】四种失真里，最危险的是大模型的「幻觉」在急症场景的后果。教材给的三条规范很实用：输出附依据与溯源；<strong>对急症应提示立即转急诊，而不是给处置方案</strong>；妊娠用药必须提示人工复核。三条规范的共同点是「把不确定性交回给人」，而不是「用更高准确率掩盖不确定性」。</p>
+<h3 id="合成案例-四次-按分钟动作">合成案例：四次「按分钟动作」</h3></div></div>
+  <div class="slide-foot"><span>17 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact dense"><p>（合成）一名二十九岁女性，停经七周、突发一侧下腹撕裂样剧痛、少量阴道流血、站起时眼前发黑。四联征中三项成立，属「立即」级；就地平卧、建立通路、呼叫急救，禁做期待观察。</p>
+<p>（合成）一名三十四岁女性，体位变动后突发一侧下腹剧痛、恶心呕吐、附件区囊性包块。属「尽快」级；急诊查超声与血流信号，确诊扭转即手术，不先活血化瘀。</p>
+<p>（合成）一名产后两小时产妇，流血量多、色鲜红、面色苍白、脉细数。属「立即」级；止血、补液、转运同步进行，不先辨气虚还是血热。</p>
+<p>（合成）一名孕三十六周女性，头痛、视物模糊、血压显著升高。属「尽快」级；按子痫前期处理并转诊，不按「孕期常见」观察。</p>
+<p>四例的共同点：<strong>先按时间窗定级，再按级做动作。</strong> 定级错了，动作再对也来不及。</p>
+<h3 id="一句话收束">一句话收束</h3>
+<p>本章可以收成一句：<strong>识别先于辨证，稳定先于转运，交接先于结束。</strong> 三句话对应急症的三个时间窗：识别是分钟级，稳定是分钟到小时级，交接是转运前。三句都做到，才谈「事后结构化」。</p></div></div>
+  <div class="slide-foot"><span>18 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact dense"><p>这句话的边界也要记住：它只保证「不延误」，不保证「辨得准」。辨得准要靠稳定之后回到各论的病机；而急症章的价值，是先让人活到能辨的时候。</p>
+<h3 id="四联征的边界-不典型的表现">四联征的边界：不典型的表现</h3>
+<p>四联征（停经、腹痛、流血、休克）是识别工具，不是诊断标准。它的边界有三条，三条都会让「典型」变成「不典型」。</p>
+<div class="table-wrap"><table><thead><tr><th>边界</th><th>表现</th><th>处置</th></tr></thead><tbody><tr><td>无停经史</td><td>把不规则流血误认作月经</td><td>不因否认停经而排除</td></tr><tr><td>流血量少</td><td>与腹腔内出血量不成比例</td><td>以生命体征与超声为准</td></tr><tr><td>休克前代偿</td><td>血压尚正常、仅脉细数、头晕</td><td>代偿期不等于安全</td></tr></tbody></table></div>
+<p>三条边界的共同点是：<strong>四联征的每一项都可能「不典型」，但组合起来仍有指向。</strong> 教材把「不能因否认停经而排除本病」写在四联征之后，正是防「缺一项就排除」的读法。</p>
+<p>还有一条边界是「时间」：四联征可以在数小时内从「只有腹痛」进展到「休克」。所以四联征不是一次问完就结束，而是要在观察中重复。<strong>急症的判据是动态的，不是静态的。</strong></p></div></div>
+  <div class="slide-foot"><span>19 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact dense"><h3 id="三个-下腹痛-的鉴别矩阵">三个「下腹痛」的鉴别矩阵</h3>
+<p>异位妊娠破裂、卵巢囊肿蒂扭转、急性盆腔炎，三者都表现为下腹痛，处置却分别是手术、手术、抗感染。矩阵把它们分开。</p>
+<div class="table-wrap"><table><thead><tr><th>特征</th><th>异位妊娠破裂</th><th>囊肿蒂扭转</th><th>急性盆腔炎</th></tr></thead><tbody><tr><td>停经</td><td>多有</td><td>无</td><td>无</td></tr><tr><td>起病</td><td>突发撕裂样</td><td>体位变动后突发绞痛</td><td>渐起、持续</td></tr><tr><td>流血</td><td>少量暗红</td><td>无</td><td>可有异常</td></tr><tr><td>发热</td><td>多无（早期）</td><td>无</td><td>常有</td></tr><tr><td>包块</td><td>附件区混合包块</td><td>附件区囊性包块</td><td>可有增厚</td></tr><tr><td>关键检查</td><td>β-hCG＋后穹隆穿刺</td><td>超声血流信号</td><td>血象＋宫颈举痛</td></tr></tbody></table></div>
+<p>矩阵的用法是「先看有没有停经与发热」。有停经先想异位妊娠，有发热先想盆腔炎，两者都无而体位变动后突发剧痛先想扭转。<strong>三个入口各一条，比逐项比对快。</strong></p>
+<p>矩阵还有一条「共病」提示：三者可以并存，比如盆腔炎患者同时有囊肿。所以矩阵给的是「第一考虑」，不是「唯一考虑」；检查要覆盖其余两项。</p>
+<h3 id="急症的记录与复盘">急症的记录与复盘</h3></div></div>
+  <div class="slide-foot"><span>20 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact dense"><p>急症的记录有两个用途：转运交接与事后复盘。两者字段不同，不能混用。</p>
+<div class="table-wrap"><table><thead><tr><th>用途</th><th>字段</th><th>时点</th></tr></thead><tbody><tr><td>交接</td><td>触发、时间、生命体征、已做检查、去向</td><td>转运前</td></tr><tr><td>复盘</td><td>决策点、时间线、结果、可改进处</td><td>事件结束后</td></tr></tbody></table></div>
+<p>【教学设定】交接记录要「短而全」，五栏足够；复盘记录要「长而准」，逐分钟还原决策点。两者的共同要求是「时间戳」：起病时刻、到院时刻、决策时刻、转运时刻、手术时刻，五个时刻串起来，才看得出延误发生在哪一段。</p>
+<p>复盘的价值在于「不把系统问题归成个人问题」。同一个红线被延误，可能是识别慢、可能是转运远、可能是床位紧；只有时间线能分开。<strong>急症的改进，靠时间线，不靠检讨。</strong></p>
+<h3 id="合成案例-三次-不典型">合成案例：三次「不典型」</h3>
+<p>（合成）一名三十一岁女性，否认停经、少量阴道流血、轻度下腹隐痛、脉细数。四联征只中两项且不典型；但「否认停经」不排除异位妊娠，查β-hCG与超声后确诊，属「立即」级。</p></div></div>
+  <div class="slide-foot"><span>21 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact"><p>（合成）一名二十六岁女性，无停经、无发热、体位变动后突发一侧绞痛、超声见囊性包块但血流信号减弱。矩阵指向扭转，属「尽快」级；手术复位，不先按「痛经」止痛。</p>
+<p>（合成）一名三十三岁女性，下腹痛三日、发热、带下臭秽、宫颈举痛。矩阵指向盆腔炎，属「尽快」级；抗感染并找来源，不先按「湿热下注」清利。</p>
+<p>三例说明：<strong>不典型不等于不紧急，矩阵给第一考虑，检查补其余。</strong> 急症的判断从来不是「像不像」，而是「排没排」。</p>
+<h3 id="一句边界-定级先于定病">一句边界：定级先于定病</h3>
+<p>本章可以压成一句：<strong>先定级，再定病，最后才谈调治。</strong> 定级靠时间窗与红线，定病靠各论的判据；两者顺序不能反，因为急症的时间窗不容「先辨病」。</p>
+<p>它只保证「不延误」，不保证「诊断全对」。急症的诊断常要在手术或转运之后才明确；本章的价值不在于「认得多准」，而在于「在该转的时候转、在该稳的时候稳」。</p></div></div>
+  <div class="slide-foot"><span>22 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact dense"><p>还有一条边界要单记：<strong>分类与矩阵都是第一动作的工具，不是诊断归类。</strong> 四类的边界互相穿透，三个下腹痛可以并存；用矩阵给第一考虑，用检查补其余，才不会被「像什么」困住。</p>
+<h3 id="时间窗的另一面-过度分诊的代价">时间窗的另一面：过度分诊的代价</h3>
+<p>强调时间窗，会带来一个反向的风险：把不需要急诊的情形也送进急诊。过度分诊的代价不是「浪费」，而是「挤占」——真正需要分钟级处理的病人，可能因为急诊拥堵而延误。</p>
+<div class="table-wrap"><table><thead><tr><th>情形</th><th>该去</th><th>不该去</th></tr></thead><tbody><tr><td>停经＋剧痛＋晕厥</td><td>急诊</td><td>—</td></tr><tr><td>经期轻度痛经</td><td>—</td><td>急诊</td></tr><tr><td>妊娠期少量褐色分泌物、无腹痛</td><td>产科门诊当日</td><td>急诊</td></tr><tr><td>产后情绪低落、能照顾婴儿</td><td>产科或心理门诊</td><td>急诊</td></tr></tbody></table></div>
+<p>四行的分界仍是「功能有没有被影响」：晕厥、不能进食、不能排尿、有自伤念头，是功能受影响；轻度痛经、少量分泌物、情绪波动，是功能未受影响。<strong>时间窗管「不能等」，不管「要不要紧张」。</strong></p></div></div>
+  <div class="slide-foot"><span>23 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、数字化：四个可算的对象</div>
+                <div class="compact"><p>【教学设定】分诊的目标不是「把所有可疑都送急诊」，是「把该快的送快、该慢的送对」。两者都做到，才叫分诊；只做到一头，是转移责任。</p>
+<h3 id="一句补记">一句补记</h3>
+<p>急症章与其余各章最大的差别，是它把「顺序」看得比「准确」重。辨得不准可以改，顺序错了改不回来。<strong>所以本章的判据都写成「先做什么」，而不是「是什么病」。</strong></p>
+<p>这一条也解释了为什么本章的「数字化」四件里，大模型的位置排在最后：它能帮你检索、能帮你结构化，但不能替你决定「先做什么」。决定顺序的，永远是时间窗与红线；这两样都不在模型里，在病人身上。</p>
+<p>所以本章的数字化四件，只解决「怎么把已发生的事记下来」与「怎么把已有知识调出来」，不解决「现在该不该动」。后者要由守着病人的人，按时间窗判断。<strong>工具把信息备齐，人把顺序定下——这是本章对四件数字化最克制的定位。</strong></p></div></div>
+  <div class="slide-foot"><span>24 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact"><p><strong>第一层，把急症写成「四类」会让它看起来像可以分类解决的病。</strong> 实际上四类的边界互相穿透：异位妊娠破裂同时是出血性与疼痛性；产褥感染同时是感染性与出血性（晚期产后出血）。<strong>分类的用处是第一动作，不是诊断归类。</strong></p>
+<p><strong>第二层，「急则手术、稳则中药」这条分工在实践中容易被两头拉扯。</strong> 一头是把可保守的送进手术室，一头是把该手术的留在观察室。四联征与时间窗能划界，但界线的执行取决于当时当地的条件——<strong>这是本章唯一不能靠读书解决的问题。</strong></p>
+<p><strong>第三层，数字化四件各有失真。</strong> 编码要求「一病一名」，而教材承认历代「证、候混称」；图谱要求「可溯源」，而边脱离原文便不可核；BZU 要求字段齐全，而按语最难结构化；大模型要求附依据，而依据常是「训练语料」。四层都在做同一件折衷：把连续的经验压成离散的字段。</p></div></div>
+  <div class="slide-foot"><span>25 / 28</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact"><p><strong>第四层边界，本章不含具体病的辨治。</strong> 四类急症的病机在各论（第 7 至 12 章），本章只到「识别、稳定、转运、表示」。在本章找方药，只会找到膈下逐瘀汤这一个示例。</p>
+<p>本章为教学整理，<strong>免责声明：</strong> 不构成诊疗建议，不能替代医师面诊；急症须立即就医，任何数字化工具的输出仅供参考，诊疗决策与处方权归具备资质的医师。</p></div></div>
+  <div class="slide-foot"><span>26 / 28</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、考核项</div>
+                <div class="compact"><ol><li>四类急症各写一条「第一动作」，并说明为什么分类的用处是第一动作而不是诊断归类。</li><li>复算 45∶40∶33 与四轴合计 30，说明急症章为何四轴计数全书最低。</li><li>写出异位妊娠破裂的四联征，并解释「流血量与腹腔内出血量不成比例」这一句的临床意义。</li><li>囊肿蒂扭转与异位妊娠破裂的判据各三条，指出哪一条是两者的分水岭。</li><li>编码、图谱、BZU、大模型四者各提供什么，缺一层会怎样。</li><li>大模型在急症场景下的输出规范是什么？为什么这条规范比「提高准确率」更重要。</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>27 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>28 / 28</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 23 章 · 五官口腔系·案例一：望诊字段化——中医面诊的可观察化接口 · 幻灯片</title>
+<title>第 23 章 · 「神疲」写不进字段，就别硬塞进形态 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,111 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 23 章 · 五官口腔系·案例一：望诊字段化——中医面诊的可观察化接口</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 23 章 · 「神疲」写不进字段，就别硬塞进形态</h1></div>
+  <div class="slide-foot"><span>1 / 16</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「诸脉者皆属于目」——教材·第23章·23.1（《素问·五脏生成篇》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「望而知之谓之神」——《难经·六十一难》</blockquote></div>
+  <div class="slide-foot"><span>2 / 16</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">望诊描述里有多少能落成「可观察字段」？落不成的占多少？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">望诊描述要落成可观察字段，字段分四类：部位、颜色、形态、光泽。可复算的判据是「可字段化条目 ÷ 总条目」。像「神疲」这类整体印象，四类都装不下；硬塞进「形态」，会让字段失去区分力，也会让读到的人误以为它是可观察项。</p></div>
+  <div class="slide-foot"><span>3 / 16</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（四诊仪与结构化病历要把「望」变成可录入项，不能只写一段描述）+ 知识积累（诊断底本与编码对齐层共 18 件已入库，132 证可作对象池）</p></div>
+  <div class="slide-foot"><span>4 / 16</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/23-wuguan-mianbu-wangzhen
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：先分清可观察与可推断</div>
+                <div class="compact dense"><p>本章的命题是：<strong>望诊描述里有多少能落成可观察字段，落不成的占多少</strong>。这句话的分界在「可观察」——能被第二个人在同一条件下看到并记成同一值的，才算字段；要靠推断才能得出的，只能算描述。</p>
+<p>资产与字段类别摆清：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>内容</th><th>说明</th></tr></thead><tbody><tr><td>对接资产</td><td>18 件</td><td>底本与编码对齐层</td></tr><tr><td>对象池</td><td>132 证</td><td>可作抽取范围</td></tr><tr><td>字段类</td><td>4 类</td><td>部位／颜色／形态／光泽</td></tr><tr><td>可观察判定</td><td>双人同值</td><td>两人看同一描述得同字段</td></tr><tr><td>可字段化率</td><td>待统计</td><td>可字段化 ÷ 总条目</td></tr><tr><td>图像数据</td><td>本库无</td><td>只有文本描述</td></tr></tbody></table></div>
+<p>四类字段的划分有内在逻辑：部位回答「哪里」，颜色回答「什么色」，形态回答「什么样」，光泽回答「有没有光」。四类都是可观察的维度，不涉及整体判断。凡是超出这四类的描述，比如「神疲」「气色不佳」，都不属字段，属印象。</p></div></div>
+  <div class="slide-foot"><span>5 / 16</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：先分清可观察与可推断</div>
+                <div class="compact"><p>「双人同值」这个判定很关键。它把一个看起来主观的问题变成了可操作的检验：两个人独立看同一条描述，若归到同一类并填同一个值，这条就可字段化；若两人分歧，说明字段定义还不够窄。这个方法不完美，但它比「我觉得可以」硬得多。</p>
+<p>为什么不能把「神疲」塞进形态？因为形态字段问的是「眼睑、口唇、舌体的形状有无异常」，答案是一组具体的形变；「神疲」没有对应的形变，塞进去之后，这一格既装形变又装状态，后续统计就无法解释。字段的区分力，来自每一格只问一件事。</p>
+<p>图像数据本库没有，这一条要写在开题。本章只用文本描述做字段化，不涉及图像识别；若读者以为「字段化」等于「图像分析」，会高估这一章的覆盖。文本字段化是图像分析的前置，不是替代。</p></div></div>
+  <div class="slide-foot"><span>6 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>四类字段定义、可观察判定规则、抽取范围</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>抽取条目表、双人归类结果、分歧清单</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>不可观察清单、字段化前后对照</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>字段表、不可观察清单、对照表、复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>开题的重点是字段定义，不是抽取。四类各写三到五个子字段，例如颜色下分「面色」「唇色」「舌色」，形态下分「眼睑」「口唇」「舌体」。子字段写到能填值的粒度为止，不再往下细分，否则字段会碎到没人用。</p>
+<p>分工上，字段定义由导师确认，抽取与归类由学生做，第二人独立归类由同学完成。为什么一定要第二人？因为可观察判定的核心就是「两人同值」；没有第二人，这个判定就退化成作者自评。</p></div></div>
+  <div class="slide-foot"><span>7 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><p>中期要交分歧清单。分歧条目通常集中在两类：一是描述本身歧义（「色淡」是淡白还是淡黄），二是字段边界重叠（「浮肿」算形态还是光泽）。两类都要在清单里标出，并在预答辩前给出处置规则。</p>
+<p>预答辩要交不可观察清单。清单不是丢掉的条目，而是明确标注「此条不可字段化，原因是什么」的记录。有了它，读者才知道字段化率的分母是什么、分子为什么少。</p>
+<h3 id="字段化前后该怎么对照">字段化前后该怎么对照</h3>
+<p>对照表两列即可：原文描述、字段化结果。原文照录，不改写；字段化结果写类与值。两列并排，读者一眼能看出改写是否失真。</p>
+<p>失真是常见问题：原文写「面色萎黄」，字段化成「颜色：黄」，丢了「萎」这一层。处置办法是允许字段带限定词，如「黄·少华」，既保留可统计的主值，又保留描述细节。</p>
+<p>对照表还有校验作用。若某条原文在对照表里找不到，说明抽取漏了；若字段化结果与原文明显不符，说明改写过度。逐条过一遍，比事后抽查可靠。</p></div></div>
+  <div class="slide-foot"><span>8 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact dense"><p>数据层判据四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>字段可填</td><td>每类有子字段与取值</td><td>表里可读</td></tr><tr><td>双人可验</td><td>两人归类有记录</td><td>分歧清单可查</td></tr><tr><td>不可观察有因</td><td>每条有原因</td><td>清单可数</td></tr><tr><td>对照可读</td><td>原文与结果并列</td><td>抽十条看</td></tr></tbody></table></div>
+<p>评分维度（教学设定）：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「做望诊字段」</td><td>有可字段化率</td><td>预写不可观察类</td></tr><tr><td>数据可核</td><td>20%</td><td>资产说不清</td><td>18 件与 132 证可查</td><td>报抽取范围</td></tr><tr><td>字段设计</td><td>30%</td><td>四类混用</td><td>子字段可填</td><td>限定词保留细节</td></tr><tr><td>评价完整</td><td>20%</td><td>不报不可观察</td><td>有清单</td><td>原因可分类</td></tr><tr><td>边界与移交</td><td>15%</td><td>暗示图像分析</td><td>声明仅文本</td><td>附复跑记录</td></tr></tbody></table></div>
+<p>「字段设计」占 30%，因为这一章的技术含量全在字段粒度。粒度太粗，一条描述装不下；太细，没人愿意填。合适的粒度是：一位受过训练的护士，看一条描述能在十秒内选定字段与取值。做不到，说明还要再收一层。</p></div></div>
+  <div class="slide-foot"><span>9 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact"><p>「边界与移交」看一句声明：是否写明只有文本、没有图像。写明，读者知道这是前置工作；不写，容易被当成完整的望诊数字化。</p></div></div>
+  <div class="slide-foot"><span>10 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact dense"><p>字段台账建议七列：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>条目号</td><td>编号</td><td>W-011</td></tr><tr><td>原文</td><td>描述原文</td><td>面色萎黄</td></tr><tr><td>类</td><td>四类之一</td><td>颜色</td></tr><tr><td>子字段</td><td>具体字段</td><td>面色</td></tr><tr><td>值</td><td>字段值</td><td>黄·少华</td></tr><tr><td>可观察</td><td>是／否</td><td>是</td></tr><tr><td>分歧</td><td>有／无</td><td>无</td></tr></tbody></table></div>
+<p>「值」这一列允许带限定词，但主值要唯一。例如「黄·少华」主值是黄，限定词是少华；统计时按主值聚合，细节留在限定词里。这样既不丢信息，也能统计。</p>
+<p>复算口径三条：可字段化率 ＝ 可字段化条数 ÷ 总条目；分歧率 ＝ 分歧条数 ÷ 已归类条数；不可观察率 ＝ 不可观察条数 ÷ 总条目。三条共用分母，报的时候要写清分母是哪个。</p></div></div>
+  <div class="slide-foot"><span>11 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>印象入字段</td><td>「神疲」塞进形态</td><td>四类定义卡住</td></tr><tr><td>改写失真</td><td>「萎黄」变「黄」</td><td>限定词保留</td></tr><tr><td>单人不验</td><td>无第二人归类</td><td>双人同值</td></tr><tr><td>字段过碎</td><td>一格只装一个词</td><td>十秒可填</td></tr><tr><td>暗示图像</td><td>说成望诊数字化</td><td>声明仅文本</td></tr></tbody></table></div>
+<p>第一条是本章的立论所在。整体印象不是不能记录，而是不能记进这四类字段；它可以进「备注」或「综合判断」，但要与字段分开。混在一起，字段就失去了「可被第二人复核」的性质。</p>
+<p>第四条也值得说。字段过碎常见于「每个形容词建一个字段」的做法，结果字段上百个，填写者记不住，最后还是写自由文本。字段的价值在于稳定与少，不在于全。</p>
+<p>八条考核项：</p></div></div>
+  <div class="slide-foot"><span>12 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><ul><li>[ ] 能报出 18 件资产与 132 证对象池；</li><li>[ ] 能说出四类字段各问什么；</li><li>[ ] 能举三条不可字段化的描述并说明原因；</li><li>[ ] 能交出双人归类与分歧清单；</li><li>[ ] 能算出可字段化率与分歧率；</li><li>[ ] 能演示一条原文到字段的对照；</li><li>[ ] 能说明限定词的作用；</li><li>[ ] 能声明本章只用文本、无图像。</li></ul>
+<p>分歧条目要有处置规则，不能一直挂着。常见处置有三种：改字段定义（定义不够窄）、改归类（人判错了）、保留双标（确实两属）。三种都要在清单里标明，答辩时被问「这些分歧怎么办」才答得上。</p>
+<p>字段也要有版本。加一个子字段、改一个取值，都算换版；换版后旧数据的字段含义可能变，必须能追溯到用的是哪一版。没有版本号，半年后就分不清哪条数据是按哪套字段填的。</p>
+<p>最后提醒一句：字段化的目的是让人少写字、让机器能读，不是让人多填表。若某条描述字段化后反而更难填，就应该退回自由文本，而不是硬加字段。字段的数量应当收敛，不应扩张。</p>
+<h3 id="四类字段的边界在哪">四类字段的边界在哪</h3></div></div>
+  <div class="slide-foot"><span>13 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><p>部位与形态最容易混：「眼睑浮肿」既可算部位（眼睑）也可算形态（浮肿）。处置规则要先定：部位记「哪里」，形态记「什么样」，同一描述两栏都填，但取值不同。定不清，同一条会在两栏之间来回搬。</p>
+<p>颜色与光泽也容易混：「面色少华」是颜色淡还是光泽差？本章的处置是把「华」归光泽，「色」归颜色，遇到兼有则两栏都填。规则简单，但要在说明里举例，否则填的人各按各的理解。</p>
+<h3 id="字段化的产出是接口-不是结论">字段化的产出是接口，不是结论</h3>
+<p>字段表做好之后，它能当接口用：四诊仪把输出对齐到这些字段，病历模板把输入对齐到这些字段。接口的价值在于双方都按同一套字段说话，不在于字段本身多正确。</p>
+<p>这一点决定了本章的验收方式：不看字段定义写得多漂亮，看两个不同来源的描述能不能落到同一字段。能落，接口就成立；不能落，定义再细也没用。</p></div></div>
+  <div class="slide-foot"><span>14 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>望诊图像数据本库没有，只有文本描述；本章的字段化是图像分析的前置工作，不替代图像识别；</li><li>四类字段为本章自定，与任何器械或病历模板的字段集不构成对应关系；</li><li>可观察判定依赖双人归类，分歧条目须保留两种判断，不得强行归一；</li><li>商业侧按本库实例：四诊仪厂商与中医眼科耳鼻喉科客群 200 家、取带中位 8% 对应 16 家、客单 28,000 元，三年收入 560,000 元，回本 38.7 个月——超出三年窗口，说明该产品更适合做器械配套；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成诊断建议、器械属性判定、商业承诺或法律意见；字段表不得直接用于临床望诊结论。</li></ol></div></div>
+  <div class="slide-foot"><span>15 / 16</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>16 / 16</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

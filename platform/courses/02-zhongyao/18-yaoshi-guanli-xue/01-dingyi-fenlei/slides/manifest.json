@@ -1,7 +1,7 @@
 {
   "chapter": "01-dingyi-fenlei",
-  "slideCount": 16,
-  "segmentCount": 10,
+  "slideCount": 29,
+  "segmentCount": 15,
   "slides": [
     {
       "n": 1,
@@ -76,11 +76,76 @@
     {
       "n": 15,
       "segment": 9,
-      "chars": 347
+      "chars": 355
     },
     {
       "n": 16,
+      "segment": 9,
+      "chars": 359
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 109
+    },
+    {
+      "n": 18,
       "segment": 10,
+      "chars": 335
+    },
+    {
+      "n": 19,
+      "segment": 10,
+      "chars": 413
+    },
+    {
+      "n": 20,
+      "segment": 11,
+      "chars": 329
+    },
+    {
+      "n": 21,
+      "segment": 11,
+      "chars": 311
+    },
+    {
+      "n": 22,
+      "segment": 12,
+      "chars": 363
+    },
+    {
+      "n": 23,
+      "segment": 12,
+      "chars": 369
+    },
+    {
+      "n": 24,
+      "segment": 12,
+      "chars": 144
+    },
+    {
+      "n": 25,
+      "segment": 13,
+      "chars": 386
+    },
+    {
+      "n": 26,
+      "segment": 13,
+      "chars": 379
+    },
+    {
+      "n": 27,
+      "segment": 13,
+      "chars": 151
+    },
+    {
+      "n": 28,
+      "segment": 14,
+      "chars": 347
+    },
+    {
+      "n": 29,
+      "segment": 15,
       "chars": 52
     }
   ]

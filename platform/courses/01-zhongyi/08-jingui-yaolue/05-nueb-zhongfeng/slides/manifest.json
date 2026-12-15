@@ -1,6 +1,6 @@
 {
   "chapter": "05-nueb-zhongfeng",
-  "slideCount": 25,
+  "slideCount": 32,
   "segmentCount": 10,
   "slides": [
     {
@@ -61,70 +61,105 @@
     {
       "n": 12,
       "segment": 5,
-      "chars": 130
+      "chars": 355
     },
     {
       "n": 13,
+      "segment": 5,
+      "chars": 418
+    },
+    {
+      "n": 14,
+      "segment": 5,
+      "chars": 380
+    },
+    {
+      "n": 15,
+      "segment": 5,
+      "chars": 411
+    },
+    {
+      "n": 16,
+      "segment": 5,
+      "chars": 417
+    },
+    {
+      "n": 17,
+      "segment": 5,
+      "chars": 325
+    },
+    {
+      "n": 18,
+      "segment": 5,
+      "chars": 344
+    },
+    {
+      "n": 19,
       "segment": 6,
       "chars": 333
     },
     {
-      "n": 14,
+      "n": 20,
       "segment": 6,
-      "chars": 407
+      "chars": 412
     },
     {
-      "n": 15,
-      "segment": 7,
+      "n": 21,
+      "segment": 6,
       "chars": 253
     },
     {
-      "n": 16,
-      "segment": 8,
+      "n": 22,
+      "segment": 7,
       "chars": 368
     },
     {
-      "n": 17,
-      "segment": 8,
+      "n": 23,
+      "segment": 7,
       "chars": 364
     },
     {
-      "n": 18,
+      "n": 24,
+      "segment": 8,
+      "chars": 420
+    },
+    {
+      "n": 25,
       "segment": 9,
       "chars": 396
     },
     {
-      "n": 19,
+      "n": 26,
       "segment": 9,
       "chars": 370
     },
     {
-      "n": 20,
+      "n": 27,
       "segment": 9,
       "chars": 375
     },
     {
-      "n": 21,
+      "n": 28,
       "segment": 9,
       "chars": 386
     },
     {
-      "n": 22,
+      "n": 29,
       "segment": 9,
       "chars": 390
     },
     {
-      "n": 23,
+      "n": 30,
       "segment": 9,
       "chars": 358
     },
     {
-      "n": 24,
+      "n": 31,
       "segment": 9,
       "chars": 325
     },
     {
-      "n": 25,
+      "n": 32,
       "segment": 10,
       "chars": 52
     }

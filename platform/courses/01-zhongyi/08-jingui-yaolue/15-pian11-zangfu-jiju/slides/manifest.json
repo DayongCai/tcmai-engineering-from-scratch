@@ -1,76 +1,166 @@
 {
   "chapter": "15-pian11-zangfu-jiju",
-  "slideCount": 14,
-  "segmentCount": 10,
+  "slideCount": 32,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 34
+      "chars": 30
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 66
+      "chars": 68
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 26
+      "chars": 48
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 81
+      "chars": 108
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 397
+      "chars": 375
     },
     {
       "n": 6,
       "segment": 5,
-      "chars": 409
+      "chars": 295
     },
     {
       "n": 7,
       "segment": 5,
-      "chars": 385
+      "chars": 271
     },
     {
       "n": 8,
       "segment": 6,
-      "chars": 375
+      "chars": 350
     },
     {
       "n": 9,
-      "segment": 7,
-      "chars": 111
+      "segment": 6,
+      "chars": 385
     },
     {
       "n": 10,
-      "segment": 8,
-      "chars": 219
+      "segment": 6,
+      "chars": 329
     },
     {
       "n": 11,
-      "segment": 9,
-      "chars": 401
+      "segment": 6,
+      "chars": 400
     },
     {
       "n": 12,
-      "segment": 9,
-      "chars": 416
+      "segment": 6,
+      "chars": 124
     },
     {
       "n": 13,
-      "segment": 9,
-      "chars": 390
+      "segment": 7,
+      "chars": 314
     },
     {
       "n": 14,
+      "segment": 7,
+      "chars": 215
+    },
+    {
+      "n": 15,
+      "segment": 7,
+      "chars": 325
+    },
+    {
+      "n": 16,
+      "segment": 7,
+      "chars": 130
+    },
+    {
+      "n": 17,
+      "segment": 8,
+      "chars": 321
+    },
+    {
+      "n": 18,
+      "segment": 8,
+      "chars": 301
+    },
+    {
+      "n": 19,
+      "segment": 8,
+      "chars": 374
+    },
+    {
+      "n": 20,
+      "segment": 8,
+      "chars": 407
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 411
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 406
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 358
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 360
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 401
+    },
+    {
+      "n": 26,
+      "segment": 8,
+      "chars": 402
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 385
+    },
+    {
+      "n": 28,
       "segment": 10,
+      "chars": 356
+    },
+    {
+      "n": 29,
+      "segment": 11,
+      "chars": 401
+    },
+    {
+      "n": 30,
+      "segment": 11,
+      "chars": 416
+    },
+    {
+      "n": 31,
+      "segment": 11,
+      "chars": 390
+    },
+    {
+      "n": 32,
+      "segment": 12,
       "chars": 52
     }
   ]

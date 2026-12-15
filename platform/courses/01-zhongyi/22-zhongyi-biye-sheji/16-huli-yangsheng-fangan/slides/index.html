@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 16 章 · 护理系·案例三：养生方案检查单——治未病的「忌」清单产品 · 幻灯片</title>
+<title>第 16 章 · 忌比宜难写，因为「忌」必须能勾选 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,110 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 16 章 · 护理系·案例三：养生方案检查单——治未病的「忌」清单产品</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 16 章 · 忌比宜难写，因为「忌」必须能勾选</h1></div>
+  <div class="slide-foot"><span>1 / 16</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「圣人不治已病治未病」——教材·第16章·16.1（《素问·四气调神大论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「圣人不治已病治未病」——《素问·四气调神大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 16</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">养生方案里「忌」比「宜」重要——能否用检查单把这条落成可核项？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">检查单每条都要有可观察判据。以 132 证为对象池，若每证写 2 条忌、2 条宜，共 528 条需要判据；而「少食生冷」这类劝告无法勾选，可勾选条目 ÷ 总条目这个比例，就是本章唯一能验的数。</p></div>
+  <div class="slide-foot"><span>3 / 16</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（治未病服务要能交付一张可核的清单，而不是一段叮嘱）+ 知识积累（132 证可作对象池，体质学「忌比宜重要」的口径已在库）</p></div>
+  <div class="slide-foot"><span>4 / 16</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/16-huli-yangsheng-fangan
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：把劝告改成可勾选的条目</div>
+                <div class="compact dense"><p>本章的命题是：<strong>养生方案里「忌」比「宜」重要，能否用检查单把这条落成可核项</strong>。这句话的重点不在「忌宜并列」，而在「可核」——一条忌，如果写成「少食生冷」，读者无法判断自己做到没有；写成「今日未食冰饮、未食生鱼片」，就能勾。</p>
+<p>对象池与规模先摆清：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>数</th><th>说明</th></tr></thead><tbody><tr><td>证</td><td>132</td><td>可作对象池</td></tr><tr><td>每证忌条</td><td>2</td><td>教学设定</td></tr><tr><td>每证宜条</td><td>2</td><td>教学设定</td></tr><tr><td>需判据条目</td><td>528</td><td>132 × 4</td></tr><tr><td>可勾选率</td><td>待统计</td><td>可勾选 ÷ 总数</td></tr><tr><td>长期随访数据</td><td>本库无</td><td>不做疗效结论</td></tr></tbody></table></div>
+<p>528 这个数说明一件事：检查单不能靠拍脑袋写。每条都要有判据，528 条就是 528 次判断；若每条平均想两分钟，也要十几个小时，且质量参差。可行的做法是先写模板句式，再按证填词，句式统一，判据才统一。</p></div></div>
+  <div class="slide-foot"><span>5 / 16</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：把劝告改成可勾选的条目</div>
+                <div class="compact"><p>模板句式建议两种。忌的句式：「今日未（动作）／未（摄入）」，如「今日未食冰饮」。宜的句式：「今日已（动作）达到（可观察标准）」，如「今日步行达到三十分钟」。两种句式都要求一个可观察的事实，不要求感受。</p>
+<p>为什么忌比宜难写？因为宜可以写成「做点什么」，动作具体；忌要写成「没做什么」，而「没做」很难证明。写「忌生冷」，读者不知道自己昨天吃的算不算生冷；写「忌冰饮」，边界清楚。忌的判据必须比宜更窄，这是本章最实用的一条经验。</p>
+<p>还有一层：养生效果的长期随访数据本库没有，所以本章只做<strong>方案可执行性</strong>，不做疗效结论。检查单能回答「这条能不能勾」，不能回答「勾了有没有用」。这条界线要写在开题，避免把可执行性说成有效性。</p></div></div>
+  <div class="slide-foot"><span>6 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>忌／宜句式模板、判据定义、抽样证清单</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>三十证的检查单 v1、可勾选率初算、反例对照</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>全量检查单、模糊劝告改写前后对照、勾选说明</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>检查单、判据列、反例对照、复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>开题先定句式，再谈条目。句式不定，三十证的检查单会写出三十种写法，合并时无法统计。句式的另一个作用是限制长度：一句话超过二十字，多半又变成了劝告。</p>
+<p>分工上，证与忌宜的对应由导师确认，句式与判据由学生写，抽样试用由同学完成。导师确认这一环不能省：某证该忌什么，属专业判断；学生凭字面推，容易写出「肝郁忌怒」这类正确但不可勾的条目。</p></div></div>
+  <div class="slide-foot"><span>7 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact"><p>中期只做三十证。三十证足够暴露句式问题：若三十证里有一半条目写不成可勾选，说明句式还要改；全量做完再发现，返工就是五百条。这个「先小后大」的节奏，是本章最省时间的安排。</p>
+<h3 id="模糊劝告改写的三个例子">模糊劝告改写的三个例子</h3>
+<p>第一个：「少食生冷」→「今日未食冰饮、未食生鱼片」。原句的问题是没有边界，改后把「生冷」落到两个具体品类，可勾。</p>
+<p>第二个：「保持心情舒畅」→「今日有30分钟自主安排的休息」。原句要求的是状态，改后要求的是行为，行为可观察。</p>
+<p>第三个：「适度运动」→「今日步行30分钟或等同活动」。原句的「适度」无法判定，改后给出一个可计的量。三个例子的共同点是：把形容词换成动作，把程度换成数量。</p></div></div>
+  <div class="slide-foot"><span>8 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact dense"><p>移交层判据四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>条目可勾</td><td>每条能回答是／否</td><td>抽十条试勾</td></tr><tr><td>判据可读</td><td>每条有可观察标准</td><td>表里有列</td></tr><tr><td>改写有对照</td><td>模糊句与改写句并列</td><td>对照表可查</td></tr><tr><td>证有覆盖</td><td>抽样证逐证有条目</td><td>清单可数</td></tr></tbody></table></div>
+<p>评分维度（教学设定）：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「做养生方案」</td><td>有可勾选率</td><td>预写句式模板</td></tr><tr><td>数据可核</td><td>20%</td><td>证数说不清</td><td>132 可查</td><td>报 528 条规模</td></tr><tr><td>条目可执行</td><td>30%</td><td>半数以上是劝告</td><td>可勾选率过半</td><td>改写对照成表</td></tr><tr><td>评价完整</td><td>15%</td><td>不报模糊条目</td><td>报占比</td><td>模糊类型分类</td></tr><tr><td>边界与移交</td><td>20%</td><td>宣称有疗效</td><td>只做可执行性</td><td>附复跑记录</td></tr></tbody></table></div>
+<p>「条目可执行」占 30%，是本章最重的一项。判法很直接：抽十条，逐条问「昨天做到了没有」，能明确回答的就是可勾，答「看情况」的就是不可勾。十家里有六家能答，算合格；低于六家，说明句式还没改到位。</p></div></div>
+  <div class="slide-foot"><span>9 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact"><p>「边界与移交」看一句声明：有没有写「本章不做疗效结论」。写了，满分；没写而出现「改善体质」之类表述，按不合格处理。养生类题目最容易越界，因为读者天然期待效果，作者一迎合就写出无法支撑的话。</p></div></div>
+  <div class="slide-foot"><span>10 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact dense"><p>条目台账建议七列：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>证名</td><td>对象证</td><td>脾虚湿盛</td></tr><tr><td>类型</td><td>忌／宜</td><td>忌</td></tr><tr><td>原文劝告</td><td>改写前</td><td>少食生冷</td></tr><tr><td>条目</td><td>改写后</td><td>今日未食冰饮</td></tr><tr><td>判据</td><td>怎么算做到</td><td>未摄入冰饮</td></tr><tr><td>可勾选</td><td>是／否</td><td>是</td></tr><tr><td>版本</td><td>检查单版本</td><td>v1</td></tr></tbody></table></div>
+<p>「原文劝告」这一列是本章的证据。它保留了改写前的样子，读者才能判断改写是否必要、是否过度。没有这一列，检查单看起来本来就这么写，改写的价值就消失了。</p>
+<p>复算口径两条：可勾选率 ＝ 可勾选条目 ÷ 总条目；忌占比 ＝ 忌条目 ÷ 总条目。第二条用来检查「忌比宜重要」这条口径有没有落到条目上——若忌只占三成，说明还是以宜为主，与本章的立论相反。</p></div></div>
+  <div class="slide-foot"><span>11 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>劝告当条目</td><td>「心情舒畅」</td><td>抽十条试勾</td></tr><tr><td>忌写过宽</td><td>「忌生冷」无边界</td><td>落到具体品类</td></tr><tr><td>宣称疗效</td><td>「改善体质」</td><td>只报可执行性</td></tr><tr><td>条目过长</td><td>一句三十字</td><td>限二十字内</td></tr><tr><td>证覆盖不全</td><td>只写常见证</td><td>清单逐证核</td></tr></tbody></table></div>
+<p>第三条是本章最需要守的边界。养生类毕设最常见的写法，是在结尾加一句「长期坚持可改善体质」。这句话没有数据支撑，且容易被读成医疗建议。正确的结尾是「本检查单只用于记录执行情况，效果评价需另设随访研究」。</p>
+<p>八条考核项：</p>
+<ul><li>[ ] 能报出 132 证与 528 条规模；</li><li>[ ] 能说出忌与宜各自的句式；</li><li>[ ] 能解释为何忌比宜难写；</li><li>[ ] 能改写三条模糊劝告并对照；</li><li>[ ] 能算出可勾选率；</li><li>[ ] 能报忌条目占比；</li><li>[ ] 能交出三十证的检查单；</li><li>[ ] 能声明不做疗效结论。</li></ul>
+<p>条目还要定期复核。体质分类、季节、常见饮食都在变，一年不复核，条目就会与当下不符。复核不必全改，抽十条看是否仍可勾选即可；不能勾的替换掉，勾得顺的保留。</p></div></div>
+  <div class="slide-foot"><span>12 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><p>复核记录也是移交的一部分。下一届接手时，看到上一轮复核改了哪几条、为什么改，就不必从头判断。没有记录的复核，等于每次都在重新开始。</p>
+<p>条目还要能承受「换一个人填」的检验。做法是让同学按填表说明填同一批条目，看两人结果差多少。差得多，说明条目写法依赖背景知识；差得少，说明条目本身自解释。这个检验不必正式，填十条就能看出问题。</p>
+<p>条目写完之后还有一道自检：把它们连起来读一遍，看会不会自相矛盾。常见矛盾是「忌冰饮」与另一条「宜温饮」并列，读者不知道冰镇与温热的边界在哪。自检时逐对检查，矛盾的合并成一条，或补一句边界说明。</p>
+<p>自检的另一个作用是发现重复。528 条里必然有语义重复的条目，例如「忌熬夜」与「宜早睡」。重复不致命，但会让检查单变长、填写变慢；合并同类项，能把单次条目压到可执行的长度。</p></div></div>
+  <div class="slide-foot"><span>13 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><p>最后要留一页「不做什么」。养生方案最容易越界的地方，是把饮食、运动、情志的建议写成治疗建议。检查单里加一句边界声明：本单用于记录执行，不替代诊疗；出现不适应及时就医。这句话不是免责套话，它划定了这张单子的用途。</p>
+<h3 id="检查单怎么用才算用了">检查单怎么用才算用了</h3>
+<p>检查单最常见的结局是印出来、发下去、没人填。原因通常不是病人不配合，而是条目太多：一次十几条，勾完要五分钟。可用的检查单，单次条目控制在五到八条，其余条目按周轮换。</p>
+<p>轮换的设计要在开题时想好：哪几条每天勾，哪几条每周勾。每天勾的是核心忌宜（如冰饮、作息），每周勾的是习惯类（如运动频次、饮食结构）。不区分频次，条目再多也只是摆设。</p>
+<p>还有一个细节：勾选栏要允许写「未做到」的理由。只让勾「是／否」，填的人会有压力，干脆不填；允许写一句理由，反而更容易坚持。这一句理由也是后续改进方案的素材，比一个「否」有用得多。</p></div></div>
+  <div class="slide-foot"><span>14 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>养生效果的长期随访数据本库没有，只能做方案可执行性，不做疗效结论；</li><li>132 证为词表口径，忌宜对应属专业判断，须经导师或临床教师确认，不得由学生凭字面推定；</li><li>528 条为教学设定的规模（每证 2 忌 2 宜），实际条目数随证与体质的组合而变；</li><li>商业侧按本库实例：中医馆治未病室与健康管理机构客群 42,000 家、取带中位 1.55% 对应 400 家、客单 7,000 元，三年收入 3,360,000 元，回本 6.3 个月——回本快，但条目维护成本随证数上升；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成诊疗建议、养生指导、商业承诺或法律意见；检查单不得作为个体化养生方案的唯一依据。</li></ol></div></div>
+  <div class="slide-foot"><span>15 / 16</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>16 / 16</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

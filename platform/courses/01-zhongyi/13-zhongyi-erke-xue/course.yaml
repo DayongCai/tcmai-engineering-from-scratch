@@ -31,83 +31,83 @@ chapters:
   - slug: 01-fazhan-gaishu
     title: 哑科的第一课：把病人的话换成可观察的证据
     video: rendered
-    estimate_minutes: 1.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.90      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.75      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-shengli-bingli-tedian
     title: 四句话不是口号：每一句都对应一个能测出来的偏差
     video: rendered
-    estimate_minutes: 1.47      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.20      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 15.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-shengzhang-yangyu-baojian
     title: 「养得对不对」只有三个证据：曲线、餐次、接种本
     video: rendered
-    estimate_minutes: 1.50      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.38      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-erke-sizhen
     title: 脉既难凭：儿科的证据从皮肤、孔窍和一条食指上取
     video: rendered
-    estimate_minutes: 1.25      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.57      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-bianzheng-zhifa
     title: 三套辨证不是三个答案：一套定位、一套分期、一条用药律
     video: rendered
-    estimate_minutes: 1.42      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.38      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.72      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.76      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-feixi-jibing
     title: 肺系的五个停靠点：从「流鼻涕」到「闭气」只隔两天
     video: rendered
-    estimate_minutes: 1.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.40      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-pixi-jibing
     title: 脾系的九个病，是同一条管道上的九种堵法
     video: rendered
-    estimate_minutes: 1.37      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.48      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-xingan-jibing
     title: 心肝系的六个病分属两把时钟：一把按月走，一把按分钟走
     video: rendered
-    estimate_minutes: 1.43      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.47      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.29      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-shenxi-jibing
     title: 肾系只有一个总闸：水出不去，或者关不住
     video: rendered
-    estimate_minutes: 1.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.38      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.13      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.29      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-chuanranbing
     title: 八个传染病，一张表就排得开：先看热与疹谁先谁后
     video: rendered
-    estimate_minutes: 1.25      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.21      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.85      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.54      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-chongzheng
     title: 虫证只有一个判据：虫现在在哪里
     video: rendered
-    estimate_minutes: 1.25      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.35      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-xinshenger-jibing
     title: 出生头 28 天只有三件事：黄、硬、脐
     video: rendered
-    estimate_minutes: 1.30      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.29      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.27      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.23      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-qita-bingzheng
     title: 三个「看着不重」的病：一个随气温走，一个藏在感冒之后，一个绕不开皮肤
     video: rendered
-    estimate_minutes: 1.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.23      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.07      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-jizhen-shuzihua
     title: 先救命，再谈可计算：三分钟定生死，一套术语定教学
     video: rendered
-    estimate_minutes: 1.17      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.14      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.33      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

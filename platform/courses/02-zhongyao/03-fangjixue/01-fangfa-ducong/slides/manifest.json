@@ -1,6 +1,6 @@
 {
   "chapter": "01-fangfa-ducong",
-  "slideCount": 16,
+  "slideCount": 27,
   "segmentCount": 8,
   "slides": [
     {
@@ -66,20 +66,75 @@
     {
       "n": 13,
       "segment": 6,
-      "chars": 75
+      "chars": 300
     },
     {
       "n": 14,
+      "segment": 6,
+      "chars": 340
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 414
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 374
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 405
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 412
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 337
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 353
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 387
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 383
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 399
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 142
+    },
+    {
+      "n": 25,
       "segment": 7,
       "chars": 414
     },
     {
-      "n": 15,
+      "n": 26,
       "segment": 7,
       "chars": 62
     },
     {
-      "n": 16,
+      "n": 27,
       "segment": 8,
       "chars": 52
     }

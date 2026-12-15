@@ -1,7 +1,7 @@
 {
   "chapter": "03-shangshi-qian",
-  "slideCount": 15,
-  "segmentCount": 10,
+  "slideCount": 30,
+  "segmentCount": 17,
   "slides": [
     {
       "n": 1,
@@ -71,11 +71,86 @@
     {
       "n": 14,
       "segment": 9,
-      "chars": 289
+      "chars": 274
     },
     {
       "n": 15,
+      "segment": 9,
+      "chars": 340
+    },
+    {
+      "n": 16,
+      "segment": 9,
+      "chars": 118
+    },
+    {
+      "n": 17,
       "segment": 10,
+      "chars": 334
+    },
+    {
+      "n": 18,
+      "segment": 10,
+      "chars": 332
+    },
+    {
+      "n": 19,
+      "segment": 11,
+      "chars": 315
+    },
+    {
+      "n": 20,
+      "segment": 11,
+      "chars": 289
+    },
+    {
+      "n": 21,
+      "segment": 12,
+      "chars": 389
+    },
+    {
+      "n": 22,
+      "segment": 12,
+      "chars": 133
+    },
+    {
+      "n": 23,
+      "segment": 13,
+      "chars": 388
+    },
+    {
+      "n": 24,
+      "segment": 13,
+      "chars": 203
+    },
+    {
+      "n": 25,
+      "segment": 14,
+      "chars": 355
+    },
+    {
+      "n": 26,
+      "segment": 14,
+      "chars": 229
+    },
+    {
+      "n": 27,
+      "segment": 15,
+      "chars": 394
+    },
+    {
+      "n": 28,
+      "segment": 15,
+      "chars": 128
+    },
+    {
+      "n": 29,
+      "segment": 16,
+      "chars": 289
+    },
+    {
+      "n": 30,
+      "segment": 17,
       "chars": 52
     }
   ]

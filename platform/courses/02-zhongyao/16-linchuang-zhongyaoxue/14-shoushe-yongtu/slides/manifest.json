@@ -1,7 +1,7 @@
 {
   "chapter": "14-shoushe-yongtu",
-  "slideCount": 15,
-  "segmentCount": 10,
+  "slideCount": 26,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -71,11 +71,66 @@
     {
       "n": 14,
       "segment": 9,
-      "chars": 468
+      "chars": 380
     },
     {
       "n": 15,
+      "segment": 9,
+      "chars": 397
+    },
+    {
+      "n": 16,
+      "segment": 9,
+      "chars": 380
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 383
+    },
+    {
+      "n": 18,
+      "segment": 9,
+      "chars": 317
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 390
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 369
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 397
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 412
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 329
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 231
+    },
+    {
+      "n": 25,
       "segment": 10,
+      "chars": 468
+    },
+    {
+      "n": 26,
+      "segment": 11,
       "chars": 52
     }
   ]

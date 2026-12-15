@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 6 章 · 中药系·案例二：方剂-药味对账——饮片集采时代的配伍可核账本 · 幻灯片</title>
+<title>第 6 章 · 方剂对账先认药位，再谈配伍 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,109 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 6 章 · 中药系·案例二：方剂-药味对账——饮片集采时代的配伍可核账本</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 6 章 · 方剂对账先认药位，再谈配伍</h1></div>
+  <div class="slide-foot"><span>1 / 18</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「勤求古训，博采众方」——教材·第6章·6.1（《伤寒杂病论·序》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「主病之谓君，佐君之谓臣，应臣之谓使」——《素问·至真要大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 18</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">方剂里出现的药味，有多少不在中药学词表内？补词表能把覆盖率提到多少？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">114 方共 836 个药位、246 味药，平均每方 7.3 个药位；其中 86 味不在 287 味中药词表内，占 35.0%。补别名之后覆盖率能提到多少、缺口还剩多少，必须在开题时预写成一个数，而不是等跑完再说。</p></div>
+  <div class="slide-foot"><span>3 / 18</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（饮片集采要求处方可核，药味对不上就核不了账）+ 知识积累（114 方与 287 味词表均已入库，两表可按药名直接对账）</p></div>
+  <div class="slide-foot"><span>4 / 18</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/06-zhongyao-fangji-yaowei
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：836 个药位里有多少对不上</div>
+                <div class="compact dense"><p>本章做的是一次最基础的一致性检查：<strong>方剂里出现的药味，有多少不在中药词表内</strong>。这件事听上去只是查表，实际是整个「配伍可核账本」的地基——药名对不上，后面的性味、归经、功效全都挂不上，对账也就无从谈起。</p>
+<p>先把母体摆清：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>数</th><th>派生</th></tr></thead><tbody><tr><td>方</td><td>114</td><td>—</td></tr><tr><td>药位</td><td>836</td><td>每方 7.3 味</td></tr><tr><td>不同药味</td><td>246</td><td>每味 3.4 个药位</td></tr><tr><td>不在 287 词表</td><td>86</td><td>占 246 味的 35.0%</td></tr><tr><td>角色完整方</td><td>18</td><td>只有 4 味角色齐</td></tr></tbody></table></div>
+<p>三个派生数各有含义。每方 7.3 味，说明这批方以中小方为主，不是动辄二三十味的大复方；每味 3.4 个药位，说明同一味药在多首方里反复出现，词表复用率高；35.0% 不在词表，说明词表与方书之间存在一道明显的口径缝。</p></div></div>
+  <div class="slide-foot"><span>5 / 18</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：836 个药位里有多少对不上</div>
+                <div class="compact"><p>这道缝不能简单归为「词表不全」。86 味里通常混着三类东西：<strong>别名</strong>（同一味药的不同写法）、<strong>新药</strong>（词表确实没收录）、<strong>解析噪声</strong>（切分把炮制方法或脚注当成了药名）。三类的处置完全不同：别名补映射表即可，新药要扩词表，噪声要改切分。若不分青红皂白全算「缺药」，结论一定是「词表覆盖不足」，而这个结论对改进毫无帮助。</p>
+<p>所以本章的消融设计是：<strong>基线为原覆盖率，消融为只补别名、不补新药</strong>。两次覆盖率的差，就是别名这一类的贡献；剩下的缺口，才是真正需要扩词表的部分。这个设计的好处是把「补词表」这一件模糊的事拆成了两件可执行的事。</p>
+<p>为什么用「覆盖率」而不用「缺药数」作主指标？因为缺药数会随着词表扩大而单调变小，看起来像进度条，却说不清改善发生在哪一类。覆盖率有分母（246 味），能拆成别名贡献与新药贡献两段：补别名把覆盖率从多少提到多少，扩词表再提到多少。两段分开报，评审才知道你的工作在哪个环节有用。</p></div></div>
+  <div class="slide-foot"><span>6 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：836 个药位里有多少对不上</div>
+                <div class="compact"><p>还要提醒一句口径：86 味是<strong>去重后的不同药味</strong>，不是 86 个药位。同一味缺药可能在多首方里出现，按药位算会远大于 86。两个数都要报，但标题与结论用去重数，因为它才是词表要补的条目数。</p></div></div>
+  <div class="slide-foot"><span>7 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>药位切分口径、三类判别标准、覆盖率预写值</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>药位表 v1、不在词表清单 86 条、三类初判</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>别名映射表、两套覆盖率、噪声样本</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>映射表、三类判别表、覆盖率对照、复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>开题要定死的是<strong>药位怎么切</strong>。一首方写成「麻黄三两，桂枝二两，杏仁七十个」，切出来是三个药位；若把炮制注「去节」也算一位，药位数立刻虚高。切分口径不定，836 这个数就不稳，后面所有百分比都跟着漂。口径写进脚本常量，并在论文里用一句话说明：只取药名，不取炮制与用量。</p></div></div>
+  <div class="slide-foot"><span>8 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact"><p>分工上，三类判别里「别名」与「新药」的判断归导师，「噪声」的判断归学生。原因是前两类涉及药学知识，学生容易把不认识的药都归成「新药」；噪声则是切分技术问题，学生看一眼原文就能判断。教学秘书负责把映射表与判别表各存一版，避免答辩时两张表对不上。</p>
+<p>中期只做一件事：把 86 条列全，逐条标初判。这一步不需要聪明，需要耐心。漏掉五条，覆盖率就差两个百分点，而这种差在答辩时解释不清。列全之后再谈补法，顺序不能反。</p>
+<p>排期上要留一个缓冲：三类判别里「新药」这一类最耗时，因为要去词表外确认它到底是不是新药。做法是先把明显是别名的（同音、异体、炮制名）一次性批处理，剩下的再逐条查。若时间紧，宁可把新药清单留成待办，也不要把不确定的条目硬塞进别名，否则覆盖率会被虚抬，而虚抬的部分在答辩时最难解释。</p></div></div>
+  <div class="slide-foot"><span>9 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact dense"><p>方法层判据四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>母体可核</td><td>114／836／246 三数可打印</td><td>跑一次看输出</td></tr><tr><td>缺口列全</td><td>86 条逐条有药名与出处方</td><td>清单可数</td></tr><tr><td>三类可分</td><td>每条有类别标签</td><td>判别表有列</td></tr><tr><td>消融可跑</td><td>只补别名能一键重跑</td><td>覆盖率变化</td></tr></tbody></table></div>
+<p>评分维度（教学设定，维度不删、权重可调）：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「整理方剂」</td><td>有覆盖率对照</td><td>预写目标覆盖率</td></tr><tr><td>数据可核</td><td>20%</td><td>药位切法不明</td><td>三数可查</td><td>报切分细则</td></tr><tr><td>三类判别</td><td>25%</td><td>全部归为缺药</td><td>三类有标签</td><td>噪声样本可复核</td></tr><tr><td>评价完整</td><td>20%</td><td>只报原覆盖率</td><td>两套覆盖率</td><td>缺口语义分层</td></tr><tr><td>移交可用</td><td>20%</td><td>只交清单</td><td>映射表＋判别表</td><td>附复跑记录</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>10 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact"><p>评分时最看一件事：<strong>三类判别能不能被别人复核</strong>。复核的方式很直接——随便抽三条「新药」，看词表里到底有没有这味药；再抽三条「噪声」，看原文是不是真的把炮制当成了药名。抽得动，说明判别是真做过；抽不动，说明标签是拍上去的。这一项占 25%，就是因为它是整章最容易糊弄、也最影响结论的一环。</p>
+<p>自评与评委分的用法，与第 1 章一致：预答辩前自评一次，专找只能打「合格」的项去补；答辩时取中位数并记分歧。本章最常见的自评误差，是把「清单列全」当成「判别做完」。清单列全是 20% 那一项，判别才算 25% 那一项，两者不能互相抵。</p></div></div>
+  <div class="slide-foot"><span>11 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact dense"><p>药位台账建议七列：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>方名</td><td>方剂名</td><td>桂枝汤</td></tr><tr><td>药位序</td><td>方内第几位</td><td>1</td></tr><tr><td>药名</td><td>原文药名</td><td>桂枝</td></tr><tr><td>规范名</td><td>映射后的名</td><td>桂枝</td></tr><tr><td>在词表</td><td>是／否</td><td>是</td></tr><tr><td>类别</td><td>别名／新药／噪声／—</td><td>—</td></tr><tr><td>词表版本</td><td>287 味的版本号</td><td>v1</td></tr></tbody></table></div>
+<p>「药位序」这一列看着多余，其实关键：它保留方内顺序，才能回答「君药是不是第一位」这类问题。若只存集合，顺序丢了，后面想做角色分析就没有底稿——而本章恰好有一条限制是「角色层数据不足」，这条限制的证据就来自顺序与角色的对照。</p>
+<p>复算口径写死两条：覆盖率 ＝ 在词表药味数 ÷ 246；药位密度 ＝ 836 ÷ 114 ＝ 7.3。两条都要能被手算复核。若某天词表扩到 300 味，覆盖率重算，但 836 与 114 不变，读者能看出变化来自哪一边。</p></div></div>
+  <div class="slide-foot"><span>12 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact"><p>台账按「方」为单位记录，比按药位记录更省事：一方一行，行内写药位数、在词表数、缺药名与类别。这样一眼能看出哪几首方最「不齐」，也方便抽方复核。按药位记录的好处是能做药味级统计，坏处是行数多、易漏；本章的折中是主表按方、附表按药味，两表由同一脚本导出，避免手脚对不上。</p></div></div>
+  <div class="slide-foot"><span>13 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>药位虚高</td><td>炮制、用量被切成药位</td><td>只取药名</td></tr><tr><td>别名当新药</td><td>「桂心」与「桂枝」算两味</td><td>先建异名表</td></tr><tr><td>噪声当新药</td><td>脚注被切成药名</td><td>抽三条回原文</td></tr><tr><td>覆盖率虚报</td><td>分母用 114 不用 246</td><td>口径写死</td></tr><tr><td>越界做角色分析</td><td>18 方说成全部</td><td>限制节写死</td></tr></tbody></table></div>
+<p>第五条要单独讲。114 方里只有 18 方的四味角色完整，其余方的君臣佐使标不全。这意味着本章能做「药名对账」，不能做「配伍角色分析」——后者需要每味药的角色标签，而标签缺失。往届最容易出的错，是拿 18 方的角色分布去推 114 方的配伍规律，样本占比不到两成，结论没有支撑。这条限制必须写在结论第一段，不是附注。</p></div></div>
+  <div class="slide-foot"><span>14 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><p>答辩陈述的顺序也值得说一句。十分钟里，前两分钟讲药位与覆盖率的母体，中间五分钟讲三类判别与两套覆盖率，最后三分钟讲限制与移交。不要倒过来先讲「集采时代的意义」——那部分评委都懂，讲了不加分，反而挤掉证据的时间。往届被追问最多的永远是「86 味里到底有几味是真缺药」，把这三分钟留给它。</p>
+<p>八条考核项：</p>
+<ul><li>[ ] 能报出 114／836／246 三个母体数；</li><li>[ ] 能算出每方 7.3 个药位与每味 3.4 个药位；</li><li>[ ] 能报出 86 味与 35.0% 的来源；</li><li>[ ] 能说出别名、新药、噪声三类的判别标准；</li><li>[ ] 能跑出补别名前后的两套覆盖率；</li><li>[ ] 能举一个噪声样本并回原文核对；</li><li>[ ] 能说明为何不能做角色分析；</li><li>[ ] 能指出脚本里药位切分的那一行。</li></ul></div></div>
+  <div class="slide-foot"><span>15 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><p>还有一条与本章相邻的边界要写清：药名对账不等于药理对账。同一味药在不同方里可能以不同炮制品出现（生用、炒用、炙用），本章按药名合并，不区分炮制。若读者据此判断「两方用药完全相同」，就把炮制差异忽略了。论文里加一句「本章按药名合并，不区分炮制」，就能把这条边界说清。</p></div></div>
+  <div class="slide-foot"><span>16 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>114 方、246 味是词表口径，不是方剂学教材全量；换一批方书，缺口比例会变；</li><li>三类判别含人工判断，别名与新药的边界在个别药上可争议，争议条目须单列，不得强行归一；</li><li>18 方角色完整，占 114 方的 15.8%，角色层数据不足，本章不做配伍角色分析；</li><li>商业侧按本库实例：药企客群 200 家、取带中位 8% 对应 16 家、客单 45,000 元，三年收入 900,000 元，回本 18.8 个月——这是 27 案里回本较快的一类，原因是客单高、获客少，但它同时意味着客户面很窄；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成诊疗建议、用药建议、商业承诺或法律意见；药味对账结果不得替代处方审核。</li></ol></div></div>
+  <div class="slide-foot"><span>17 / 18</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="17">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>18 / 18</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

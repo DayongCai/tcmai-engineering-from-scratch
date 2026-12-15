@@ -1,6 +1,6 @@
 {
   "chapter": "07-pingheng-butai",
-  "slideCount": 16,
+  "slideCount": 29,
   "segmentCount": 8,
   "slides": [
     {
@@ -66,20 +66,85 @@
     {
       "n": 13,
       "segment": 6,
-      "chars": 51
+      "chars": 344
     },
     {
       "n": 14,
+      "segment": 6,
+      "chars": 292
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 343
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 342
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 349
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 357
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 219
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 412
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 338
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 301
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 320
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 382
+    },
+    {
+      "n": 25,
+      "segment": 6,
+      "chars": 393
+    },
+    {
+      "n": 26,
+      "segment": 6,
+      "chars": 218
+    },
+    {
+      "n": 27,
       "segment": 7,
       "chars": 445
     },
     {
-      "n": 15,
+      "n": 28,
       "segment": 7,
       "chars": 184
     },
     {
-      "n": 16,
+      "n": 29,
       "segment": 8,
       "chars": 52
     }

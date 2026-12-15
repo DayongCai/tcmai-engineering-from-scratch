@@ -3,11 +3,11 @@
  "generated": "scripts/build_video_lessons.js",
  "totals": {
   "subjects": 189,
-  "withVideo": 189,
-  "none": 0,
-  "lectures": 2451,
+  "withVideo": 187,
+  "none": 2,
+  "lectures": 2425,
   "cues": 177254,
-  "durationSec": 1336936.6149999993
+  "durationSec": 1538160.236000001
  },
  "subjects": [
   {
@@ -24,75 +24,75 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 10,
-     "durationSec": 2821.661,
+     "durationSec": 2851.158,
      "path": "platform/courses/01-zhongyi/01-zhongyi-jichu-lilun",
      "rows": [
       {
        "title": "阴阳不是两个筐，而是一条能反向追问的偏向轴",
-       "durationSec": 347,
+       "durationSec": 331,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "五行是一张十根边的约束网，不是一个分成五份的筐",
-       "durationSec": 303,
+       "durationSec": 286,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "藏象是一张「黑箱—输出」对照表，解剖实体只解释了它的一半",
-       "durationSec": 315,
+       "durationSec": 299,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "中基的「基础」不是简单，是替所有临床科目背下了同一套定义",
-       "durationSec": 273,
+       "durationSec": 284,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "气血津液给的是方向，不是配额，所以它不能当化验单读",
-       "durationSec": 264,
+       "durationSec": 275,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "十二经是一条闭合的环，环上的接点比穴名更值得先记住",
-       "durationSec": 261,
+       "durationSec": 272,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "病因不是一份清单，而是一台从症状倒推的反向机器",
-       "durationSec": 275,
+       "durationSec": 286,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "治则不是八个字的目录，是八条各带「何时不能用」的判据",
-       "durationSec": 265,
+       "durationSec": 277,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "体质决定的是「从化方向」，不是「一定会得什么病」",
-       "durationSec": 254,
+       "durationSec": 265,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "用代码讲清一个中医基础理论命题",
-       "durationSec": 265,
+       "durationSec": 276,
        "status": "rendered",
        "no": 10,
        "cues": 0
@@ -102,7 +102,7 @@
    ],
    "lectures": 10,
    "cues": 0,
-   "durationSec": 2821.661,
+   "durationSec": 2851.158,
    "plan": "departments/01-zhongyi/01-zhongyi-jichu-lilun/video/教案.md"
   },
   {
@@ -119,7 +119,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 8,
-     "durationSec": 966.306,
+     "durationSec": 9446.97,
      "path": "platform/courses/01-zhongyi/02-yi-gu-wen",
      "rows": [
       {
@@ -131,49 +131,49 @@
       },
       {
        "title": "用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据",
-       "durationSec": 61,
+       "durationSec": 1178,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "语法不是贴标签：它是给歧义句定出唯一读法的手续",
-       "durationSec": 58,
+       "durationSec": 1391,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "断句不是加标点：一处断错，病位与治法一起改写",
-       "durationSec": 61,
+       "durationSec": 1142,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据",
-       "durationSec": 59,
+       "durationSec": 1256,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "医论读的是论证，不是警句：一句名言脱离上下文就不能引用",
-       "durationSec": 57,
+       "durationSec": 1243,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单",
-       "durationSec": 65,
+       "durationSec": 1273,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "检索不是回答：词频给出的是候选，不是结论",
-       "durationSec": 61,
+       "durationSec": 1418,
        "status": "rendered",
        "no": 8,
        "cues": 0
@@ -183,7 +183,7 @@
    ],
    "lectures": 8,
    "cues": 0,
-   "durationSec": 966.306,
+   "durationSec": 9446.97,
    "plan": "departments/01-zhongyi/02-yi-gu-wen/video/教案.md"
   },
   {
@@ -200,61 +200,61 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 8,
-     "durationSec": 483.046,
+     "durationSec": 10319.883,
      "path": "platform/courses/01-zhongyi/03-zhongguo-yixue-shi",
      "rows": [
       {
        "title": "医学史不是年表：分期方案一换，同一批材料就讲出不同的故事",
-       "durationSec": 58,
+       "durationSec": 1342,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "起源不是某个人的发明：四类证据各只答得上一半",
-       "durationSec": 56,
+       "durationSec": 1202,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "奠基不是几位圣人写成的：出土文献把「作者」换成了「层积」",
-       "durationSec": 63,
+       "durationSec": 1276,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "分科不是把病人切开：切的是可以独立传授的那部分知识",
-       "durationSec": 66,
+       "durationSec": 1261,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "争鸣不是意见多：一个新说要能被反驳，还得交出一条转化规则",
-       "durationSec": 57,
+       "durationSec": 1236,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "温病不是一个人创立的：它的每一层推进都把上一层留着",
-       "durationSec": 56,
+       "durationSec": 1155,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "近代史最难的不是材料少，是材料都带着立场",
-       "durationSec": 61,
+       "durationSec": 1264,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "少数民族医学史最缺的不是材料，是自我记录",
-       "durationSec": 64,
+       "durationSec": 1583,
        "status": "rendered",
        "no": 8,
        "cues": 0
@@ -264,7 +264,7 @@
    ],
    "lectures": 8,
    "cues": 0,
-   "durationSec": 483.046,
+   "durationSec": 10319.883,
    "plan": "departments/01-zhongyi/03-zhongguo-yixue-shi/video/教案.md"
   },
   {
@@ -281,61 +281,61 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 8,
-     "durationSec": 482.08,
+     "durationSec": 7128.511,
      "path": "platform/courses/01-zhongyi/04-zhongyi-tizhi-xue",
      "rows": [
       {
        "title": "九种体质是九把尺子，量的是倾向不是病名",
-       "durationSec": 69,
+       "durationSec": 887,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "底板改不了，漂移的方向可以选",
-       "durationSec": 59,
+       "durationSec": 860,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "判定要靠两条同向证据，不能靠一条扎眼的特征",
-       "durationSec": 62,
+       "durationSec": 758,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "同一个证可以长在不同底子上，处理要分两步走",
-       "durationSec": 56,
+       "durationSec": 1071,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "量表算出来的不是一分数，是四组分数",
-       "durationSec": 61,
+       "durationSec": 922,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "证候表能算出共现，算不出谁会得病",
-       "durationSec": 55,
+       "durationSec": 841,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "调体质的目标是把偏拉回来，不是把人调成标准件",
-       "durationSec": 56,
+       "durationSec": 787,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "同一个人测出两个体质，先查尺子再查人",
-       "durationSec": 63,
+       "durationSec": 1003,
        "status": "rendered",
        "no": 8,
        "cues": 0
@@ -345,7 +345,7 @@
    ],
    "lectures": 8,
    "cues": 0,
-   "durationSec": 482.08,
+   "durationSec": 7128.511,
    "plan": "departments/01-zhongyi/04-zhongyi-tizhi-xue/video/教案.md"
   },
   {
@@ -362,7 +362,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 12,
-     "durationSec": 15758.69,
+     "durationSec": 15758.905,
      "path": "platform/courses/01-zhongyi/05-zhongyi-zhen-duan-xue",
      "rows": [
       {
@@ -454,7 +454,7 @@
    ],
    "lectures": 12,
    "cues": 0,
-   "durationSec": 15758.69,
+   "durationSec": 15758.905,
    "plan": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/video/教案.md"
   },
   {
@@ -471,75 +471,75 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 10,
-     "durationSec": 2356.26,
+     "durationSec": 3825.8,
      "path": "platform/courses/01-zhongyi/06-neijing-xuandu",
      "rows": [
       {
        "title": "162 篇不是一部书，是一部丛书的合订本",
-       "durationSec": 214,
+       "durationSec": 367,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "阴阳不是两个东西，是一张对照表的两个轴",
-       "durationSec": 223,
+       "durationSec": 387,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "藏象是一张职能编制表，不是一张解剖图",
-       "durationSec": 221,
+       "durationSec": 356,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "气血走的是环，不是河：一条被写死的路线",
-       "durationSec": 245,
+       "durationSec": 400,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "十九条不是症状清单，是十九条带范围词的映射规则",
-       "durationSec": 238,
+       "durationSec": 385,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "诊法是先定条件再读信号，不是「摸一下就知道」",
-       "durationSec": 200,
+       "durationSec": 327,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "治则是排序问题，不是选方问题",
-       "durationSec": 260,
+       "durationSec": 396,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "运气七篇给的不是预言，是一张外部变量的周期表",
-       "durationSec": 299,
+       "durationSec": 454,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "九针是一套器材规格表，玄的那一半它管不了",
-       "durationSec": 205,
+       "durationSec": 355,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "量化能测《内经》的什么，测不出什么",
-       "durationSec": 251,
+       "durationSec": 399,
        "status": "rendered",
        "no": 10,
        "cues": 0
@@ -1965,7 +1965,7 @@
    ],
    "lectures": 206,
    "cues": 160078,
-   "durationSec": 326532.26,
+   "durationSec": 328001.8,
    "plan": "departments/01-zhongyi/06-neijing-xuandu/video/教案.md"
   },
   {
@@ -1982,89 +1982,89 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 12,
-     "durationSec": 2674.306,
+     "durationSec": 5251.807,
      "path": "platform/courses/01-zhongyi/07-shanghanlun",
      "rows": [
       {
        "title": "《伤寒论》的成书、版本与条文结构：1760 条不是 398 条",
-       "durationSec": 220,
+       "durationSec": 331,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "六经辨证的框架：五条提纲，一条失踪",
-       "durationSec": 238,
+       "durationSec": 359,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "太阳病表证：有汗与无汗之外，还有 129 条「发热」被写成了异体字",
-       "durationSec": 216,
+       "durationSec": 344,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "阳明病里实证：三承气不是三档火力，是三道门槛",
-       "durationSec": 232,
+       "durationSec": 384,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "少阳病半表半里：一条把「与」改成「或」的规则",
-       "durationSec": 246,
+       "durationSec": 379,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "太阴病：一条提纲撑起的一章，理中丸不在这一篇",
-       "durationSec": 203,
+       "durationSec": 350,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "少阴病：45 条里 13 条在讲预后，不是讲方",
-       "durationSec": 202,
+       "durationSec": 1235,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "厥阴病：30 条，乌梅丸一次也没出现",
-       "durationSec": 203,
+       "durationSec": 359,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "合病与并病：两经同时病，还是一个没走一个又来",
-       "durationSec": 192,
+       "durationSec": 323,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "方证对应：症状群 → 方剂，为什么前三版排序都是错的",
-       "durationSec": 176,
+       "durationSec": 337,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "条文检索：MRR 满分不算过关，说不清「库里没有」才是问题",
-       "durationSec": 272,
+       "durationSec": 430,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "经方剂量：桂枝三两是 41 克、47 克，还是 9 克",
-       "durationSec": 273,
+       "durationSec": 421,
        "status": "rendered",
        "no": 12,
        "cues": 0
@@ -2496,7 +2496,7 @@
    ],
    "lectures": 65,
    "cues": 3774,
-   "durationSec": 86562.90599999999,
+   "durationSec": 89140.407,
    "plan": "departments/01-zhongyi/07-shanghanlun/video/教案.md"
   },
   {
@@ -2513,173 +2513,173 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 24,
-     "durationSec": 20659.897,
+     "durationSec": 25728.821,
      "path": "platform/courses/01-zhongyi/08-jingui-yaolue",
      "rows": [
       {
-       "title": "第1章 《金匮要略》不是「杂病方书」，是一部 402 条的筛选器",
+       "title": "《金匮要略》不是「杂病方书」，是一部 402 条的筛选器",
        "durationSec": 419,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
-       "title": "第2章 十七句话，把「治病」改成「预判」",
-       "durationSec": 1178,
+       "title": "十七句话，把「治病」改成「预判」",
+       "durationSec": 1166,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
-       "title": "第3章 痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单",
+       "title": "痉湿暍：外邪入体后的三条错路，和一份 9 条的误治清单",
        "durationSec": 1247,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
-       "title": "第4章 少见病不是罕见病，是必须先排除才敢下诊断的病",
-       "durationSec": 1213,
+       "title": "少见病不是罕见病，是必须先排除才敢下诊断的病",
+       "durationSec": 650,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
-       "title": "第5章 疟的节律与中风的痹阻：两篇「判据极短」的病",
+       "title": "疟的节律与中风的痹阻：两篇「判据极短」的病",
        "durationSec": 1297,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
-       "title": "第6章 血痹虚劳：虚损不是一种病，是五个深度",
+       "title": "血痹虚劳：虚损不是一种病，是五个深度",
        "durationSec": 1109,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
-       "title": "第7章 痰饮咳嗽：水液代谢的失效",
+       "title": "痰饮咳嗽：水液代谢的失效",
        "durationSec": 1309,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
-       "title": "第8章 消渴与淋病：把「喝进去的」与「排出来的」对上账",
+       "title": "消渴与淋病：把「喝进去的」与「排出来的」对上账",
        "durationSec": 809,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
-       "title": "第9章 妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段",
+       "title": "妇人病三篇：不是「妇科专章」，是把经带胎产拆成三段",
        "durationSec": 1780,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
-       "title": "第10章 174 个方里，只有 165 个能算配伍",
+       "title": "174 个方里，只有 165 个能算配伍",
        "durationSec": 1204,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
-       "title": "第11章 肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实",
-       "durationSec": 744,
+       "title": "肺痿与肺痈的分界不在症状堆叠，而在脉的一虚一实",
+       "durationSec": 1226,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
-       "title": "第12章 同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开",
-       "durationSec": 380,
+       "title": "同一个「气从少腹上冲」，三首方靠来路分开而不是靠冲劲分开",
+       "durationSec": 556,
        "status": "rendered",
        "no": 12,
        "cues": 0
       },
       {
-       "title": "第13章 胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的",
-       "durationSec": 505,
+       "title": "胸痹的方条比是 1.00，但这个 1 是两个口径相互抵消出来的",
+       "durationSec": 717,
        "status": "rendered",
        "no": 13,
        "cues": 0
       },
       {
-       "title": "第14章 腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开",
-       "durationSec": 769,
+       "title": "腹满篇前八条不出方，先用八条判据把「温、下、吐」三条路分开",
+       "durationSec": 1230,
        "status": "rendered",
        "no": 14,
        "cues": 0
       },
       {
-       "title": "第15章 二十条只出三方，这一篇交付的是五脏定位表而不是方剂",
-       "durationSec": 555,
+       "title": "二十条只出三方，这一篇交付的是五脏定位表而不是方剂",
+       "durationSec": 838,
        "status": "rendered",
        "no": 15,
        "cues": 0
       },
       {
-       "title": "第16章 全书最长的一篇水气，用四套分类切同一批病而不互相替代",
-       "durationSec": 1010,
+       "title": "全书最长的一篇水气，用四套分类切同一批病而不互相替代",
+       "durationSec": 1693,
        "status": "rendered",
        "no": 16,
        "cues": 0
       },
       {
-       "title": "第17章 黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话",
-       "durationSec": 593,
+       "title": "黄疸先分三个入口，再谈利小便——入口错了，利小便就是空话",
+       "durationSec": 926,
        "status": "rendered",
        "no": 17,
        "cues": 0
       },
       {
-       "title": "第18章 十七条里十条在辨「这是不是血的问题」，方只留给后六条",
-       "durationSec": 467,
+       "title": "十七条里十条在辨「这是不是血的问题」，方只留给后六条",
+       "durationSec": 667,
        "status": "rendered",
        "no": 18,
        "cues": 0
       },
       {
-       "title": "第19章 四十七条切成呕哕与下利两半，两半的节奏完全不同",
-       "durationSec": 933,
+       "title": "四十七条切成呕哕与下利两半，两半的节奏完全不同",
+       "durationSec": 1603,
        "status": "rendered",
        "no": 19,
        "cues": 0
       },
       {
-       "title": "第20章 八条里出现六个方名，而「方数」只算三个——三层差在哪里",
-       "durationSec": 423,
+       "title": "八条里出现六个方名，而「方数」只算三个——三层差在哪里",
+       "durationSec": 592,
        "status": "rendered",
        "no": 20,
        "cues": 0
       },
       {
-       "title": "第21章 八个互不相关的小病串成一篇，每个病自带一条治法",
-       "durationSec": 394,
+       "title": "八个互不相关的小病串成一篇，每个病自带一条治法",
+       "durationSec": 541,
        "status": "rendered",
        "no": 21,
        "cues": 0
       },
       {
-       "title": "第22章 底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条",
-       "durationSec": 691,
+       "title": "底本只给一条，四十六段里藏着十七首方——附篇的单位是方不是条",
+       "durationSec": 1216,
        "status": "rendered",
        "no": 22,
        "cues": 0
       },
       {
-       "title": "第23章 一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表",
-       "durationSec": 912,
+       "title": "一百三十三段禁忌不是清单，是一张「禁什么—中了什么症—用什么解」的三栏表",
+       "durationSec": 1648,
        "status": "rendered",
        "no": 23,
        "cues": 0
       },
       {
-       "title": "第24章 本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着",
-       "durationSec": 716,
+       "title": "本篇没有总论，总论在上一篇开头；它的框由别人给的两端撑着",
+       "durationSec": 1285,
        "status": "rendered",
        "no": 24,
        "cues": 0
@@ -2689,7 +2689,7 @@
    ],
    "lectures": 24,
    "cues": 0,
-   "durationSec": 20659.897,
+   "durationSec": 25728.821,
    "plan": "departments/01-zhongyi/08-jingui-yaolue/video/教案.md"
   },
   {
@@ -2706,75 +2706,75 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 11,
-     "durationSec": 3585.194,
+     "durationSec": 5140.966,
      "path": "platform/courses/01-zhongyi/09-wenbing-xue",
      "rows": [
       {
        "title": "温病不是「另一类伤寒」，是一套换了入口的病",
-       "durationSec": 556,
+       "durationSec": 685,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "卫气营血不是四个格子，是一条四级的治法阶梯",
-       "durationSec": 655,
+       "durationSec": 666,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝",
-       "durationSec": 161,
+       "durationSec": 276,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证",
-       "durationSec": 219,
+       "durationSec": 347,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "暑温与湿温：不是两种病，是「暑兼湿热」的两端",
-       "durationSec": 679,
+       "durationSec": 819,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论",
-       "durationSec": 214,
+       "durationSec": 310,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度",
-       "durationSec": 200,
+       "durationSec": 290,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例",
-       "durationSec": 166,
+       "durationSec": 273,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "温病书里用得最多的不是清热药，是人参：34 方 / 19.1%",
-       "durationSec": 208,
+       "durationSec": 308,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型",
-       "durationSec": 528,
+       "durationSec": 674,
        "status": "rendered",
        "no": 10,
        "cues": 0
@@ -2791,7 +2791,7 @@
    ],
    "lectures": 11,
    "cues": 0,
-   "durationSec": 3585.194,
+   "durationSec": 5140.966,
    "plan": "departments/01-zhongyi/09-wenbing-xue/video/教案.md"
   },
   {
@@ -2808,61 +2808,61 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 14,
-     "durationSec": 16685.557,
+     "durationSec": 10392.456,
      "path": "platform/courses/01-zhongyi/10-zhongyi-neike-xue",
      "rows": [
       {
        "title": "绪论：三节是三层递进的地界，不是三份并列的名单",
-       "durationSec": 1190,
+       "durationSec": 536,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "辨证论治思路与方法：辨证论治是一条有顺序的流水线，跳过任何一环后面的判断都会悬空",
-       "durationSec": 1457,
+       "durationSec": 687,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁",
-       "durationSec": 1001,
+       "durationSec": 697,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开",
-       "durationSec": 1049,
+       "durationSec": 598,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "心系病证：九个病是同一条病机轴上的刻度，不是九张并列的证型表",
-       "durationSec": 958,
+       "durationSec": 447,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "脾胃系病证：九病是一条通道上的九个卡点，换的是病名不是病因",
-       "durationSec": 1022,
+       "durationSec": 443,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "肝系病证：九病按气、血、水、风四层归位，疟疾是那条轴之外的例外",
-       "durationSec": 1181,
+       "durationSec": 524,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "肾系病证：六病落在水、溺、精三条通道上，溺道三病是一条进展线而非三个并列病",
-       "durationSec": 1096,
+       "durationSec": 542,
        "status": "rendered",
        "no": 8,
        "cues": 0
@@ -2876,35 +2876,35 @@
       },
       {
        "title": "肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方",
-       "durationSec": 1193,
+       "durationSec": 1182,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "常见急症与传染病：同一个槽位名，两种语义",
-       "durationSec": 1142,
+       "durationSec": 1131,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去",
-       "durationSec": 1372,
+       "durationSec": 1361,
        "status": "rendered",
        "no": 12,
        "cues": 0
       },
       {
        "title": "证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段",
-       "durationSec": 1592,
+       "durationSec": 624,
        "status": "rendered",
        "no": 13,
        "cues": 0
       },
       {
        "title": "内科分型与 ICD-11：对不上的三十一个不是还没做，是结构上做不了",
-       "durationSec": 1402,
+       "durationSec": 590,
        "status": "rendered",
        "no": 14,
        "cues": 0
@@ -2914,7 +2914,7 @@
    ],
    "lectures": 14,
    "cues": 0,
-   "durationSec": 16685.557,
+   "durationSec": 10392.456,
    "plan": "departments/01-zhongyi/10-zhongyi-neike-xue/video/教案.md"
   },
   {
@@ -2931,96 +2931,96 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 13,
-     "durationSec": 1169.877,
+     "durationSec": 15947.18,
      "path": "platform/courses/01-zhongyi/11-zhongyi-waike-xue",
      "rows": [
       {
        "title": "发展概要：这门专科先要说清「它管哪一块」",
-       "durationSec": 106,
+       "durationSec": 995,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "命名与病因病机：一个病名里藏着三层判据",
-       "durationSec": 88,
+       "durationSec": 1135,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "辨证：外科的判据长在「看得见的地方」",
-       "durationSec": 81,
+       "durationSec": 1262,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "治法：消、托、补不是三个选项，是一条时间轴",
-       "durationSec": 77,
+       "durationSec": 1220,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "疮疡：十个病证，同一套五段模板",
-       "durationSec": 97,
+       "durationSec": 1031,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "乳房疾病：同一个部位，四种性质",
-       "durationSec": 83,
+       "durationSec": 1176,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "瘿、瘤、岩：一条「质地轴」，八个病证",
-       "durationSec": 85,
+       "durationSec": 1075,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "皮肤疾病：九种皮损，一套「形态 → 分期 → 病因」的读法",
-       "durationSec": 97,
+       "durationSec": 1205,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "肛门直肠疾病：一条齿线分内外，一根手指定良恶",
-       "durationSec": 85,
+       "durationSec": 1620,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "泌尿男性疾病：三个系统，三条不可错过的红线",
-       "durationSec": 92,
+       "durationSec": 1345,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "周围血管疾病：先动脉、再静脉，别把两边混成一边",
-       "durationSec": 97,
+       "durationSec": 1221,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "其他外科疾病：六证，五类「先救命再治病」",
-       "durationSec": 93,
+       "durationSec": 1462,
        "status": "rendered",
        "no": 12,
        "cues": 0
       },
       {
        "title": "数字化与 AI 时代：把「看得见的判据」变成可计算的字段",
-       "durationSec": 89,
+       "durationSec": 1199,
        "status": "rendered",
        "no": 13,
        "cues": 0
@@ -3030,7 +3030,7 @@
    ],
    "lectures": 13,
    "cues": 0,
-   "durationSec": 1169.877,
+   "durationSec": 15947.18,
    "plan": "departments/01-zhongyi/11-zhongyi-waike-xue/video/教案.md"
   },
   {
@@ -3047,96 +3047,96 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 13,
-     "durationSec": 1088.847,
+     "durationSec": 14256.98,
      "path": "platform/courses/01-zhongyi/12-zhongyi-fuke-xue",
      "rows": [
       {
        "title": "妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事",
-       "durationSec": 92,
+       "durationSec": 1145,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "月经不是每月一次出血，而是一台四段换挡的发动机",
-       "durationSec": 83,
+       "durationSec": 1000,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "妇科病因不是一张清单，是四个入口接三条通路",
-       "durationSec": 79,
+       "durationSec": 1013,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "四诊不是四个动作，是把「期量色质」填进四栏",
-       "durationSec": 83,
+       "durationSec": 1075,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "治法不是九个方子，是六组动作加一个「按段换挡」",
-       "durationSec": 82,
+       "durationSec": 1114,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "保健的核心不是「做什么」，是每个阶段「不许做什么」",
-       "durationSec": 90,
+       "durationSec": 1144,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "八个病名，其实只动了四栏里的两个",
-       "durationSec": 86,
+       "durationSec": 1109,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "两个大病在「血」，十二个小病在「周期与全身」",
-       "durationSec": 85,
+       "durationSec": 1001,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "带下病只有一个病名，却有两个相反的方向",
-       "durationSec": 73,
+       "durationSec": 1130,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "妊娠病有一条「胎」的安全线，和一个必须破的例外",
-       "durationSec": 82,
+       "durationSec": 1036,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "产后的所有病，都从「多虚多瘀」这一条轴上分出去",
-       "durationSec": 87,
+       "durationSec": 1127,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "六个「不属于经带胎产」的病，各有一条自己的判据线",
-       "durationSec": 86,
+       "durationSec": 1153,
        "status": "rendered",
        "no": 12,
        "cues": 0
       },
       {
        "title": "四类急症，一条可算的链",
-       "durationSec": 79,
+       "durationSec": 1212,
        "status": "rendered",
        "no": 13,
        "cues": 0
@@ -3146,7 +3146,7 @@
    ],
    "lectures": 13,
    "cues": 0,
-   "durationSec": 1088.847,
+   "durationSec": 14256.98,
    "plan": "departments/01-zhongyi/12-zhongyi-fuke-xue/video/教案.md"
   },
   {
@@ -3163,103 +3163,103 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 14,
-     "durationSec": 1096.812,
+     "durationSec": 16802.483,
      "path": "platform/courses/01-zhongyi/13-zhongyi-erke-xue",
      "rows": [
       {
        "title": "哑科的第一课：把病人的话换成可观察的证据",
-       "durationSec": 84,
+       "durationSec": 1245,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "四句话不是口号：每一句都对应一个能测出来的偏差",
-       "durationSec": 84,
+       "durationSec": 953,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "「养得对不对」只有三个证据：曲线、餐次、接种本",
-       "durationSec": 84,
+       "durationSec": 1222,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "脉既难凭：儿科的证据从皮肤、孔窍和一条食指上取",
-       "durationSec": 73,
+       "durationSec": 1237,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "三套辨证不是三个答案：一套定位、一套分期、一条用药律",
-       "durationSec": 83,
+       "durationSec": 1306,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "肺系的五个停靠点：从「流鼻涕」到「闭气」只隔两天",
-       "durationSec": 76,
+       "durationSec": 1262,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "脾系的九个病，是同一条管道上的九种堵法",
-       "durationSec": 82,
+       "durationSec": 1174,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "心肝系的六个病分属两把时钟：一把按月走，一把按分钟走",
-       "durationSec": 84,
+       "durationSec": 1217,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "肾系只有一个总闸：水出不去，或者关不住",
-       "durationSec": 83,
+       "durationSec": 1217,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "八个传染病，一张表就排得开：先看热与疹谁先谁后",
-       "durationSec": 73,
+       "durationSec": 1172,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "虫证只有一个判据：虫现在在哪里",
-       "durationSec": 71,
+       "durationSec": 1212,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "出生头 28 天只有三件事：黄、硬、脐",
-       "durationSec": 77,
+       "durationSec": 1214,
        "status": "rendered",
        "no": 12,
        "cues": 0
       },
       {
        "title": "三个「看着不重」的病：一个随气温走，一个藏在感冒之后，一个绕不开皮肤",
-       "durationSec": 74,
+       "durationSec": 1255,
        "status": "rendered",
        "no": 13,
        "cues": 0
       },
       {
        "title": "先救命，再谈可计算：三分钟定生死，一套术语定教学",
-       "durationSec": 68,
+       "durationSec": 1117,
        "status": "rendered",
        "no": 14,
        "cues": 0
@@ -3269,7 +3269,7 @@
    ],
    "lectures": 14,
    "cues": 0,
-   "durationSec": 1096.812,
+   "durationSec": 16802.483,
    "plan": "departments/01-zhongyi/13-zhongyi-erke-xue/video/教案.md"
   },
   {
@@ -3286,194 +3286,194 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 27,
-     "durationSec": 1386.083,
+     "durationSec": 37761.352,
      "path": "platform/courses/01-zhongyi/14-zhongyi-zhenghou-xue",
      "rows": [
       {
        "title": "病是全程、证是阶段、候是当下的一步，三级混称一次就丢一层",
-       "durationSec": 55,
+       "durationSec": 1382,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "证是「因×位」，候是「层×态」，四者缺一就只剩描述",
-       "durationSec": 49,
+       "durationSec": 1210,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "命名只容一因一位，四十五类里却有三十八个名字本身就是兼夹",
-       "durationSec": 52,
+       "durationSec": 1228,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "外延不是无限的，它是传变的临界态，不是自由联想",
-       "durationSec": 50,
+       "durationSec": 1155,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "传变有方向而无日程，三条轴能算的是路径不是天数",
-       "durationSec": 47,
+       "durationSec": 1135,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "求因是对病因的特性逐条比对，不是见寒写寒、见热写热",
-       "durationSec": 50,
+       "durationSec": 1090,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "内生九因没有季节可依，只能靠病机形态认",
-       "durationSec": 50,
+       "durationSec": 1112,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "定位是把病因放回它真能作用的位，不是把因名换成脏名",
-       "durationSec": 52,
+       "durationSec": 1240,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "鉴别不是找不同症状，是判哪一条证据当下主导",
-       "durationSec": 45,
+       "durationSec": 1227,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "证名只是标帜，治法定的是隐性的那一半",
-       "durationSec": 47,
+       "durationSec": 1125,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "编码不是给书加编号，是给每一条候装一个唯一把手",
-       "durationSec": 52,
+       "durationSec": 1345,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "一条病案走完六步，才算把辞典用了一次",
-       "durationSec": 47,
+       "durationSec": 1187,
        "status": "rendered",
        "no": 12,
        "cues": 0
       },
       {
        "title": "风证门：判据词是「动」，定处之痛不算风",
-       "durationSec": 53,
+       "durationSec": 1429,
        "status": "rendered",
        "no": 13,
        "cues": 0
       },
       {
        "title": "寒证门：判据是收引与澄彻，厥得越深越要查真假",
-       "durationSec": 51,
+       "durationSec": 1452,
        "status": "rendered",
        "no": 14,
        "cues": 0
       },
       {
        "title": "暑证门：门最小，季节性最强，湿与热的分量最难分",
-       "durationSec": 52,
+       "durationSec": 1505,
        "status": "rendered",
        "no": 15,
        "cues": 0
       },
       {
        "title": "湿证门：判据是重着与腻，湿热一类占门内六成",
-       "durationSec": 51,
+       "durationSec": 1547,
        "status": "rendered",
        "no": 16,
        "cues": 0
       },
       {
        "title": "燥证门：判据是干涩，苔干与脉涩比口干可靠",
-       "durationSec": 50,
+       "durationSec": 1514,
        "status": "rendered",
        "no": 17,
        "cues": 0
       },
       {
        "title": "火证门：门最大，判据是急迫，不是热",
-       "durationSec": 53,
+       "durationSec": 1601,
        "status": "rendered",
        "no": 18,
        "cues": 0
       },
       {
        "title": "气证门：判据是走窜与得泄则松，胀而拒按不属气",
-       "durationSec": 52,
+       "durationSec": 1598,
        "status": "rendered",
        "no": 19,
        "cues": 0
       },
       {
        "title": "瘀证门：判据是定处、色紫、脉涩，三者缺一即疑",
-       "durationSec": 52,
+       "durationSec": 1717,
        "status": "rendered",
        "no": 20,
        "cues": 0
       },
       {
        "title": "痰证门：判据是有形可征，怪病多痰不等于一切怪病都是痰",
-       "durationSec": 55,
+       "durationSec": 1603,
        "status": "rendered",
        "no": 21,
        "cues": 0
       },
       {
        "title": "饮证门：判据是清稀与振水声，水饮一家而聚散不同",
-       "durationSec": 54,
+       "durationSec": 1700,
        "status": "rendered",
        "no": 22,
        "cues": 0
       },
       {
        "title": "食证门：证最少的一门，判据是恶食与酸腐",
-       "durationSec": 51,
+       "durationSec": 1658,
        "status": "rendered",
        "no": 23,
        "cues": 0
       },
       {
        "title": "虚证门：证最多的一门，虚必兼滞或兼脱",
-       "durationSec": 55,
+       "durationSec": 1648,
        "status": "rendered",
        "no": 24,
        "cues": 0
       },
       {
        "title": "证象学：单位病机、合法格与可解释率",
-       "durationSec": 54,
+       "durationSec": 1487,
        "status": "rendered",
        "no": 25,
        "cues": 0
       },
       {
        "title": "危候与顺逆：词面判据能做与不能做的事",
-       "durationSec": 52,
+       "durationSec": 1358,
        "status": "rendered",
        "no": 26,
        "cues": 0
       },
       {
        "title": "证—法—方对接：从候到治则到方症的索引",
-       "durationSec": 55,
+       "durationSec": 1510,
        "status": "rendered",
        "no": 27,
        "cues": 0
@@ -3483,7 +3483,7 @@
    ],
    "lectures": 27,
    "cues": 0,
-   "durationSec": 1386.083,
+   "durationSec": 37761.352,
    "plan": "departments/01-zhongyi/14-zhongyi-zhenghou-xue/video/教案.md"
   },
   {
@@ -3500,61 +3500,61 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 8,
-     "durationSec": 480.434,
+     "durationSec": 3799.01,
      "path": "platform/courses/01-zhongyi/15-zhongyi-gejia-xueshuo",
      "rows": [
       {
        "title": "学派不是标签，是同一个病人身上的四种不同提问",
-       "durationSec": 67,
+       "durationSec": 422,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "把「火」抬成终点，等于用一个高频字换掉一整套低频解释",
-       "durationSec": 58,
+       "durationSec": 515,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "「三法该尽治病」的可检版本：出口 120 条，禁令 80 条",
-       "durationSec": 62,
+       "durationSec": 494,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "内伤发热：给一个已有 60 条记载的老问题造一套 0 命中的新词",
-       "durationSec": 59,
+       "durationSec": 515,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "相火论把「火」从病邪改写成身体的常驻设施",
-       "durationSec": 58,
+       "durationSec": 445,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "七个词换三十四证：0.25% 的文本命中如何占住四分之一的证候",
-       "durationSec": 62,
+       "durationSec": 481,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "温病不是一派：三套坐标互不翻译，硬译必错",
-       "durationSec": 57,
+       "durationSec": 490,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "三个排序三个答案：一张表能算出三件事，算不出两件事",
-       "durationSec": 57,
+       "durationSec": 437,
        "status": "rendered",
        "no": 8,
        "cues": 0
@@ -3564,7 +3564,7 @@
    ],
    "lectures": 8,
    "cues": 0,
-   "durationSec": 480.434,
+   "durationSec": 3799.01,
    "plan": "departments/01-zhongyi/15-zhongyi-gejia-xueshuo/video/教案.md"
   },
   {
@@ -3581,61 +3581,61 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 8,
-     "durationSec": 494.32,
+     "durationSec": 7773.593,
      "path": "platform/courses/01-zhongyi/16-zhongyi-zhexue-shi",
      "rows": [
       {
        "title": "范畴史研究的是词在文本中的用法，不是人物年表",
-       "durationSec": 67,
+       "durationSec": 1026,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "气是内容，道是形式，两个本体词不能互换",
-       "durationSec": 56,
+       "durationSec": 1043,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "阴阳是一组关系，不是一个可以计数的实体",
-       "durationSec": 64,
+       "durationSec": 947,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "五行在临床上用的是生克传变，不是万物归类",
-       "durationSec": 59,
+       "durationSec": 972,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "天人相应是以天地为参数的关系模型，不是养生口号",
-       "durationSec": 65,
+       "durationSec": 829,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "神既依赖形又能病形，所以治形与治神都是正治",
-       "durationSec": 65,
+       "durationSec": 1009,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "辨证的难点是排序：先常变，再顺逆，后标本",
-       "durationSec": 62,
+       "durationSec": 974,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "范畴结构化的价值在可检索与可对照，不在判定高下",
-       "durationSec": 55,
+       "durationSec": 973,
        "status": "rendered",
        "no": 8,
        "cues": 0
@@ -3645,7 +3645,7 @@
    ],
    "lectures": 8,
    "cues": 0,
-   "durationSec": 494.32,
+   "durationSec": 7773.593,
    "plan": "departments/01-zhongyi/16-zhongyi-zhexue-shi/video/教案.md"
   },
   {
@@ -3662,89 +3662,89 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 12,
-     "durationSec": 758.596,
+     "durationSec": 12927.802,
      "path": "platform/courses/01-zhongyi/17-zhongyi-jizhen-xue",
      "rows": [
       {
        "title": "急诊学的对象不是病，是那条还在下坠的曲线",
-       "durationSec": 69,
+       "durationSec": 1065,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "邪盛正衰不是一句断言，是一条能读出方向的轴",
-       "durationSec": 58,
+       "durationSec": 1009,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "鉴别的功夫不在排病名，在给每个入口配一条出口",
-       "durationSec": 61,
+       "durationSec": 994,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "急救先有形，后有名：手上没有动作，辨证只是评语",
-       "durationSec": 64,
+       "durationSec": 1096,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "热不是敌人，热伤到的那个器官才是",
-       "durationSec": 59,
+       "durationSec": 1021,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "心脑急症里，时间窗比证型更硬",
-       "durationSec": 65,
+       "durationSec": 1104,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "喘要分三级，咯血要数口数——肺急症的判断都落在「量」上",
-       "durationSec": 61,
+       "durationSec": 1109,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "吐泻看脱水，腹痛看能不能开刀，急黄看神志",
-       "durationSec": 59,
+       "durationSec": 1063,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "闭与毒：一个算尿量，一个算时间",
-       "durationSec": 65,
+       "durationSec": 1104,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "血往哪里流：看得见的血好算，看不见的血难算",
-       "durationSec": 62,
+       "durationSec": 1156,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁",
-       "durationSec": 68,
+       "durationSec": 1127,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "预警的价值不在早报，在少报错——早半小时要用误报率换",
-       "durationSec": 67,
+       "durationSec": 1079,
        "status": "rendered",
        "no": 12,
        "cues": 0
@@ -3754,7 +3754,7 @@
    ],
    "lectures": 12,
    "cues": 0,
-   "durationSec": 758.596,
+   "durationSec": 12927.802,
    "plan": "departments/01-zhongyi/17-zhongyi-jizhen-xue/video/教案.md"
   },
   {
@@ -3771,89 +3771,89 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 12,
-     "durationSec": 812.688,
+     "durationSec": 12451.558,
      "path": "platform/courses/01-zhongyi/18-zhongyi-gubing-xue",
      "rows": [
       {
        "title": "骨病学的门槛不在辨证，而在先把「病」从「伤」里择出来",
-       "durationSec": 73,
+       "durationSec": 1010,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "「肾主骨」要落到三条可测的轴上，否则它只是一个结论",
-       "durationSec": 69,
+       "durationSec": 958,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "影像不是辅助检查，它是分型与边界的判据",
-       "durationSec": 71,
+       "durationSec": 1018,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "五条路各有各的禁区，选路之前先算边界",
-       "durationSec": 65,
+       "durationSec": 1109,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "化脓的病，要先问脓积在哪一层",
-       "durationSec": 74,
+       "durationSec": 1057,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "冷脓肿不热，截瘫不可逆，中间那段就是诊断的窗口",
-       "durationSec": 65,
+       "durationSec": 1058,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "良恶之分看边界与生长方式，不看肿块大小",
-       "durationSec": 74,
+       "durationSec": 1057,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "骨量是一本账，看余额也要看已经发生的支出",
-       "durationSec": 60,
+       "durationSec": 1028,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "塌陷是一条单行道，围塌陷期是唯一的岔口",
-       "durationSec": 65,
+       "durationSec": 1009,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "痹的时间感不止一种：越动越痛，越歇越僵",
-       "durationSec": 68,
+       "durationSec": 1087,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "畸形的窗口只开一次：骨在长，机会不等人",
-       "durationSec": 60,
+       "durationSec": 991,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "「动静结合」要拆成负荷、时相、监测三个可执行变量",
-       "durationSec": 68,
+       "durationSec": 1069,
        "status": "rendered",
        "no": 12,
        "cues": 0
@@ -3863,7 +3863,7 @@
    ],
    "lectures": 12,
    "cues": 0,
-   "durationSec": 812.688,
+   "durationSec": 12451.558,
    "plan": "departments/01-zhongyi/18-zhongyi-gubing-xue/video/教案.md"
   },
   {
@@ -3880,89 +3880,89 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 12,
-     "durationSec": 805.886,
+     "durationSec": 15095.687,
      "path": "platform/courses/01-zhongyi/19-zhongyi-laonianbing-xue",
      "rows": [
       {
        "title": "绪论：老年病学研究的不是「病」，是「生了病的人」",
-       "durationSec": 69,
+       "durationSec": 1223,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "发展简史：从「养老」到「老年病学」",
-       "durationSec": 67,
+       "durationSec": 1181,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "生理病理特点：衰老是「虚」，也是「瘀与痰」",
-       "durationSec": 66,
+       "durationSec": 1235,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "病因病机：因虚致实，由实转虚",
-       "durationSec": 68,
+       "durationSec": 1238,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "诊法与辨证特点：脉象会骗人，功能不会",
-       "durationSec": 66,
+       "durationSec": 1247,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "治疗原则与调护：小剂量、顾脾胃、缓图",
-       "durationSec": 64,
+       "durationSec": 1253,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "老年常见症状辨治：七个「说不清」的主诉",
-       "durationSec": 68,
+       "durationSec": 1220,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "老年心脑血管病证：本虚标实的主战场",
-       "durationSec": 73,
+       "durationSec": 1300,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "老年肺系病证：正虚受邪的五个出口",
-       "durationSec": 62,
+       "durationSec": 1306,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "老年脾胃肝胆病证：能吃，才谈得上治",
-       "durationSec": 68,
+       "durationSec": 1267,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "老年肾系与骨关节病证：水、尿、骨、痹、腰",
-       "durationSec": 67,
+       "durationSec": 1373,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "多病共存与智慧养老：把「一人多病」变成可管理的结构",
-       "durationSec": 67,
+       "durationSec": 1252,
        "status": "rendered",
        "no": 12,
        "cues": 0
@@ -3972,7 +3972,7 @@
    ],
    "lectures": 12,
    "cues": 0,
-   "durationSec": 805.886,
+   "durationSec": 15095.687,
    "plan": "departments/01-zhongyi/19-zhongyi-laonianbing-xue/video/教案.md"
   },
   {
@@ -3989,89 +3989,89 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 12,
-     "durationSec": 791.038,
+     "durationSec": 16419.073,
      "path": "platform/courses/01-zhongyi/20-zhongyi-jingshenbing-xue",
      "rows": [
       {
        "title": "神志病没有化验单，判据只能从「看和问」里长出来",
-       "durationSec": 71,
+       "durationSec": 1294,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "心与脑争了两千年，争的其实是「谁主事」与「谁供血」",
-       "durationSec": 67,
+       "durationSec": 1341,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "七情不是「想不开」，是气机停在了某个方向",
-       "durationSec": 68,
+       "durationSec": 1355,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "精神检查是主证，量表只是刻度，不是尺子本身",
-       "durationSec": 67,
+       "durationSec": 1365,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "治神志病的第一味药不是方子，是「先安全，后辨证」",
-       "durationSec": 67,
+       "durationSec": 1420,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "癫与狂不是两种病，是同一个「痰」的两种温度",
-       "durationSec": 68,
+       "durationSec": 1407,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "郁病的终点不在肝，在肾——疏肝只解开头一段",
-       "durationSec": 64,
+       "durationSec": 1363,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "睡不好先看早醒，早醒先看情绪底色",
-       "durationSec": 66,
+       "durationSec": 1382,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "发作的那几分钟，决定后面所有的用药纪律",
-       "durationSec": 58,
+       "durationSec": 1394,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "一个慢一个急：痴呆要缓图，谵妄要先查因",
-       "durationSec": 63,
+       "durationSec": 1334,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "酒、儿童、产妇：三类人各有不能照搬的方",
-       "durationSec": 64,
+       "durationSec": 1339,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "合作的边界写在纸面上，才算合作",
-       "durationSec": 68,
+       "durationSec": 1426,
        "status": "rendered",
        "no": 12,
        "cues": 0
@@ -4081,7 +4081,7 @@
    ],
    "lectures": 12,
    "cues": 0,
-   "durationSec": 791.038,
+   "durationSec": 16419.073,
    "plan": "departments/01-zhongyi/20-zhongyi-jingshenbing-xue/video/教案.md"
   },
   {
@@ -4098,75 +4098,75 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 10,
-     "durationSec": 1317.394,
+     "durationSec": 13686.74,
      "path": "platform/courses/01-zhongyi/23-zhongcan-xilu-xuandu",
      "rows": [
       {
        "title": "书名不是纲领：「衷中参西」是一次排序，不是一次合并",
-       "durationSec": 158,
+       "durationSec": 1542,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "大气下陷：先有临床，后有名字",
-       "durationSec": 136,
+       "durationSec": 1219,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "石膏：被误读的不是剂量，是三个动作",
-       "durationSec": 127,
+       "durationSec": 1244,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "赭石的六条特长里，只有一条是「重」",
-       "durationSec": 129,
+       "durationSec": 1343,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "山药管「久」，山萸肉管「急」",
-       "durationSec": 123,
+       "durationSec": 1354,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "资生汤与十全育真汤：不是轻重两档，是「纳」与「瘀」两条路",
-       "durationSec": 131,
+       "durationSec": 1330,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "吐衄不是三条路，是一个主轴加四个岔口",
-       "durationSec": 149,
+       "durationSec": 1346,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "脑充血与脑贫血：参西最深的一处，也是证名最先失效的一处",
-       "durationSec": 130,
+       "durationSec": 1534,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "医案的五段式：一张能被反驳的表",
-       "durationSec": 114,
+       "durationSec": 1427,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "参西的边界：能借病名与验证，不能借解释与因果",
-       "durationSec": 119,
+       "durationSec": 1349,
        "status": "rendered",
        "no": 10,
        "cues": 0
@@ -4176,7 +4176,7 @@
    ],
    "lectures": 10,
    "cues": 0,
-   "durationSec": 1317.394,
+   "durationSec": 13686.74,
    "plan": "departments/01-zhongyi/23-zhongcan-xilu-xuandu/video/教案.md"
   },
   {
@@ -4193,47 +4193,47 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 6,
-     "durationSec": 355.652,
+     "durationSec": 1942.852,
      "path": "platform/courses/01-zhongyi/21-zhongyi-linchuang-lunzhuan",
      "rows": [
       {
        "title": "心病科的第一道分水岭是「胸痹」还是「心悸」",
-       "durationSec": 58,
+       "durationSec": 320,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "咳与喘在书上分两节，在病人身上常是一件事的两头",
-       "durationSec": 59,
+       "durationSec": 326,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "胃痞与泄泻同属脾胃，升降反作时只能先救一头",
-       "durationSec": 62,
+       "durationSec": 309,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "水肿与淋证都关于水，虚实一分治法就分道",
-       "durationSec": 59,
+       "durationSec": 289,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "眩晕与中风共用一套风证坐标，差在一个时间窗",
-       "durationSec": 59,
+       "durationSec": 335,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "出科考核考的不是记得多少，是判断留没留下痕迹",
-       "durationSec": 59,
+       "durationSec": 365,
        "status": "rendered",
        "no": 6,
        "cues": 0
@@ -4243,7 +4243,7 @@
    ],
    "lectures": 6,
    "cues": 0,
-   "durationSec": 355.652,
+   "durationSec": 1942.852,
    "plan": "departments/01-zhongyi/21-zhongyi-linchuang-lunzhuan/video/教案.md"
   },
   {
@@ -4260,201 +4260,201 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 28,
-     "durationSec": 1618.856,
+     "durationSec": 11133.696,
      "path": "platform/courses/01-zhongyi/22-zhongyi-biye-sheji",
      "rows": [
       {
        "title": "毕业设计的硬标准是别人能重跑，不是结论漂亮",
-       "durationSec": 50,
+       "durationSec": 301,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "证候词表的价值在可归并，不在证名多",
-       "durationSec": 59,
+       "durationSec": 308,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "一词命中一千四百次，证的是字频不是学派",
-       "durationSec": 58,
+       "durationSec": 293,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "四十九万字里，先分清是哪一个范畴的密度",
-       "durationSec": 58,
+       "durationSec": 360,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "药表的价值在缺项说得清，不在味数多",
-       "durationSec": 59,
+       "durationSec": 440,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "方剂对账先认药位，再谈配伍",
-       "durationSec": 58,
+       "durationSec": 402,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "难度图谱是代理指标，不能替老师判难",
-       "durationSec": 59,
+       "durationSec": 382,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "底本从零建，先算「还没有的东西」值多少",
-       "durationSec": 58,
+       "durationSec": 377,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "补源之前，冲突率只能是零比零",
-       "durationSec": 58,
+       "durationSec": 355,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "挂点覆盖率的分母没建起来之前，分子毫无意义",
-       "durationSec": 58,
+       "durationSec": 419,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "底本可以迁移，章轴必须重算",
-       "durationSec": 57,
+       "durationSec": 456,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "教材不给时点，就别替它编一个",
-       "durationSec": 58,
+       "durationSec": 413,
        "status": "rendered",
        "no": 12,
        "cues": 0
       },
       {
        "title": "缺项填零，量表就成了假分数",
-       "durationSec": 57,
+       "durationSec": 400,
        "status": "rendered",
        "no": 13,
        "cues": 0
       },
       {
        "title": "一证多护不是缺陷，是护理评估的常态",
-       "durationSec": 58,
+       "durationSec": 403,
        "status": "rendered",
        "no": 14,
        "cues": 0
       },
       {
        "title": "交接班留空不是省事，是把风险留给下一班",
-       "durationSec": 55,
+       "durationSec": 434,
        "status": "rendered",
        "no": 15,
        "cues": 0
       },
       {
        "title": "忌比宜难写，因为「忌」必须能勾选",
-       "durationSec": 56,
+       "durationSec": 439,
        "status": "rendered",
        "no": 16,
        "cues": 0
       },
       {
        "title": "对不上的数不是笔误，是没有人负责计数",
-       "durationSec": 60,
+       "durationSec": 419,
        "status": "rendered",
        "no": 17,
        "cues": 0
       },
       {
        "title": "一个覆盖率会把「章节多」读成「底本齐」",
-       "durationSec": 57,
+       "durationSec": 395,
        "status": "rendered",
        "no": 18,
        "cues": 0
       },
       {
        "title": "条文没登记来源，挂上去也是无出处",
-       "durationSec": 58,
+       "durationSec": 371,
        "status": "rendered",
        "no": 19,
        "cues": 0
       },
       {
        "title": "检索栈能重建，才算编码翻译层",
-       "durationSec": 58,
+       "durationSec": 416,
        "status": "rendered",
        "no": 20,
        "cues": 0
       },
       {
        "title": "换一种坐标表示，近邻集合先要稳住",
-       "durationSec": 59,
+       "durationSec": 409,
        "status": "rendered",
        "no": 21,
        "cues": 0
       },
       {
        "title": "只报均值，等于把失败藏进平均里",
-       "durationSec": 57,
+       "durationSec": 417,
        "status": "rendered",
        "no": 22,
        "cues": 0
       },
       {
        "title": "「神疲」写不进字段，就别硬塞进形态",
-       "durationSec": 56,
+       "durationSec": 402,
        "status": "rendered",
        "no": 23,
        "cues": 0
       },
       {
        "title": "两条筛方路径的差别，用交集与差集说话",
-       "durationSec": 61,
+       "durationSec": 421,
        "status": "rendered",
        "no": 24,
        "cues": 0
       },
       {
        "title": "留空与写「无」，在报表里是两件事",
-       "durationSec": 58,
+       "durationSec": 412,
        "status": "rendered",
        "no": 25,
        "cues": 0
       },
       {
        "title": "最大的底本层，先证明它可被别人复用",
-       "durationSec": 61,
+       "durationSec": 433,
        "status": "rendered",
        "no": 26,
        "cues": 0
       },
       {
        "title": "一条单元打三个轴，覆盖率就会虚高",
-       "durationSec": 56,
+       "durationSec": 425,
        "status": "rendered",
        "no": 27,
        "cues": 0
       },
       {
        "title": "正常值没有单位，等于没有参考区间",
-       "durationSec": 59,
+       "durationSec": 430,
        "status": "rendered",
        "no": 28,
        "cues": 0
@@ -4464,7 +4464,7 @@
    ],
    "lectures": 28,
    "cues": 0,
-   "durationSec": 1618.856,
+   "durationSec": 11133.696,
    "plan": "departments/01-zhongyi/22-zhongyi-biye-sheji/video/教案.md"
   },
   {
@@ -4481,7 +4481,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 14,
-     "durationSec": 7300.658,
+     "durationSec": 7300.772,
      "path": "platform/courses/02-zhongyao/01-zhongyaoxue",
      "rows": [
       {
@@ -4587,7 +4587,7 @@
    ],
    "lectures": 14,
    "cues": 0,
-   "durationSec": 7300.658,
+   "durationSec": 7300.772,
    "plan": "departments/02-zhongyao/01-zhongyaoxue/video/教案.md"
   },
   {
@@ -4604,7 +4604,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 9,
-     "durationSec": 5064.858,
+     "durationSec": 5064.829,
      "path": "platform/courses/02-zhongyao/02-yaoyong-zhiwu-xue",
      "rows": [
       {
@@ -4675,7 +4675,7 @@
    ],
    "lectures": 9,
    "cues": 0,
-   "durationSec": 5064.858,
+   "durationSec": 5064.829,
    "plan": "departments/02-zhongyao/02-yaoyong-zhiwu-xue/video/教案.md"
   },
   {
@@ -4692,7 +4692,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 15,
-     "durationSec": 9908.991,
+     "durationSec": 9942.802,
      "path": "platform/courses/02-zhongyao/03-fangjixue",
      "rows": [
       {
@@ -4739,21 +4739,21 @@
       },
       {
        "title": "固涩剂与安神剂：收与镇，两道相反的闸门",
-       "durationSec": 694,
+       "durationSec": 705,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "理气剂与理血剂：气为血帅，血为气母",
-       "durationSec": 654,
+       "durationSec": 665,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "治风剂与治燥剂：外邪与内伤的两条线",
-       "durationSec": 935,
+       "durationSec": 946,
        "status": "rendered",
        "no": 9,
        "cues": 0
@@ -4805,7 +4805,7 @@
    ],
    "lectures": 15,
    "cues": 0,
-   "durationSec": 9908.991,
+   "durationSec": 9942.802,
    "plan": "departments/02-zhongyao/03-fangjixue/video/教案.md"
   },
   {
@@ -4822,7 +4822,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 8,
-     "durationSec": 4767.666,
+     "durationSec": 4767.681,
      "path": "platform/courses/02-zhongyao/04-zhongyao-ziyuan-xue",
      "rows": [
       {
@@ -4886,7 +4886,7 @@
    ],
    "lectures": 8,
    "cues": 0,
-   "durationSec": 4767.666,
+   "durationSec": 4767.681,
    "plan": "departments/02-zhongyao/04-zhongyao-ziyuan-xue/video/教案.md"
   },
   {
@@ -4903,75 +4903,75 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 10,
-     "durationSec": 5341.225,
+     "durationSec": 5454.152,
      "path": "platform/courses/02-zhongyao/05-zhongyao-jianding-xue",
      "rows": [
       {
        "title": "药典给的是最低线，经验给的是典型样",
-       "durationSec": 448,
+       "durationSec": 459,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "学名错一个属，整批性状描述跟着作废",
-       "durationSec": 514,
+       "durationSec": 526,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "性状鉴定没有仪器，八项描述就是它的仪器",
-       "durationSec": 523,
+       "durationSec": 535,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "显微报告里没有标定值，就等于没有数字",
-       "durationSec": 457,
+       "durationSec": 467,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "同一块板上的对照，比任何绝对数值都硬",
-       "durationSec": 516,
+       "durationSec": 527,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "伪品不是长得像，是把正品的判据一条条做掉",
-       "durationSec": 442,
+       "durationSec": 454,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "贵重药材的真伪，全押在几条能数出来的特征上",
-       "durationSec": 460,
+       "durationSec": 472,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "条形码定名、图谱定成分、效价定活性，三样都定不了等级",
-       "durationSec": 713,
+       "durationSec": 724,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "报告的效力，藏在取样件数与留样倍数的算术里",
-       "durationSec": 674,
+       "durationSec": 685,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "图像识别错得最有规律的地方，正是药材最相像的地方",
-       "durationSec": 595,
+       "durationSec": 606,
        "status": "rendered",
        "no": 10,
        "cues": 0
@@ -4981,7 +4981,7 @@
    ],
    "lectures": 10,
    "cues": 0,
-   "durationSec": 5341.225,
+   "durationSec": 5454.152,
    "plan": "departments/02-zhongyao/05-zhongyao-jianding-xue/video/教案.md"
   },
   {
@@ -4998,89 +4998,89 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 12,
-     "durationSec": 7831.36,
+     "durationSec": 7966.963,
      "path": "platform/courses/02-zhongyao/06-zhongyao-huaxue",
      "rows": [
       {
        "title": "中药化学的第一件事不是提纯，是给一团混合物分堆",
-       "durationSec": 498,
+       "durationSec": 509,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "提取不是把成分取出来，是把杂质一层层扔掉",
-       "durationSec": 579,
+       "durationSec": 590,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "生物碱的全部工艺，都写在 pKa 与溶解度这两张表上",
-       "durationSec": 724,
+       "durationSec": 735,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "黄酮的颜色、酸性与荧光，都由同一个共轭体系决定",
-       "durationSec": 644,
+       "durationSec": 655,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "萜类与挥发油：能不能蒸馏，由五个碳的个数决定",
-       "durationSec": 628,
+       "durationSec": 639,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "皂苷的两张面孔：一面起泡溶血，一面是补益药的主体",
-       "durationSec": 710,
+       "durationSec": 722,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "醌与香豆素：一个羰基与一个内酯环，把泻下和荧光分成两路",
-       "durationSec": 765,
+       "durationSec": 776,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "多糖与鞣质：分子量一过大，显色反应就换了主人",
-       "durationSec": 681,
+       "durationSec": 692,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "四种波谱各管一段，凑不齐就不叫结构",
-       "durationSec": 693,
+       "durationSec": 704,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "「有效成分」是化学判断，不是疗效结论",
-       "durationSec": 666,
+       "durationSec": 677,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "含量测定的数字，先由方法定义，再由样品证明",
-       "durationSec": 631,
+       "durationSec": 643,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "网络图上的「核心靶点」是算出来的假说",
-       "durationSec": 612,
+       "durationSec": 623,
        "status": "rendered",
        "no": 12,
        "cues": 0
@@ -5090,7 +5090,7 @@
    ],
    "lectures": 12,
    "cues": 0,
-   "durationSec": 7831.36,
+   "durationSec": 7966.963,
    "plan": "departments/02-zhongyao/06-zhongyao-huaxue/video/教案.md"
   },
   {
@@ -5107,82 +5107,82 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 11,
-     "durationSec": 7160.456,
+     "durationSec": 7284.755,
      "path": "platform/courses/02-zhongyao/07-zhongyao-yaoli-xue",
      "rows": [
       {
        "title": "中药药理不是化药药理的中文译本",
-       "durationSec": 455,
+       "durationSec": 466,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "中药的量效曲线不是一条线，是一个开关带",
-       "durationSec": 662,
+       "durationSec": 673,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "解表与清热之间，隔着一个「表」字",
-       "durationSec": 649,
+       "durationSec": 661,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "攻邪之品见效最快，账单也最快到期",
-       "durationSec": 747,
+       "durationSec": 758,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "活血化瘀的研究热度来自指标好测，不来自疗效更硬",
-       "durationSec": 568,
+       "durationSec": 580,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "补虚之品能提高免疫，也能把免疫按下去",
-       "durationSec": 717,
+       "durationSec": 728,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "痰与神都没有化验单，这一章只能靠替代终点说话",
-       "durationSec": 692,
+       "durationSec": 704,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "毒性分级写在书上，安全窗写在实验里，两套数不能互相换算",
-       "durationSec": 785,
+       "durationSec": 796,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "配伍改的不是药效的强弱，是有效成分进到血里的量",
-       "durationSec": 613,
+       "durationSec": 625,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "药效不是药的性质，是药与模型之间的一个差",
-       "durationSec": 632,
+       "durationSec": 643,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "一条药理证据的等级，先由药材能不能复现决定",
-       "durationSec": 640,
+       "durationSec": 650,
        "status": "rendered",
        "no": 11,
        "cues": 0
@@ -5192,7 +5192,7 @@
    ],
    "lectures": 11,
    "cues": 0,
-   "durationSec": 7160.456,
+   "durationSec": 7284.755,
    "plan": "departments/02-zhongyao/07-zhongyao-yaoli-xue/video/教案.md"
   },
   {
@@ -5209,68 +5209,68 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 9,
-     "durationSec": 6174.15,
+     "durationSec": 6897.592,
      "path": "platform/courses/02-zhongyao/08-zhongyao-paozhi-xue",
      "rows": [
       {
        "title": "炮制不是一道加工工序，而是药材变成药的那一步",
-       "durationSec": 601,
+       "durationSec": 730,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "净制的难点不是去杂，而是判断哪一部分才算药",
-       "durationSec": 589,
+       "durationSec": 721,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "炒法考的是终点，不是火候：火候只是通往终点的一段路",
-       "durationSec": 698,
+       "durationSec": 839,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "辅料不是调味，是借另一味药的性去改这一味药",
-       "durationSec": 719,
+       "durationSec": 845,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "煅法的全部难点，是把看不见的变化写成看得见的终点",
-       "durationSec": 710,
+       "durationSec": 860,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "水火共制是两道题：水进不进得去，酶死没死",
-       "durationSec": 715,
+       "durationSec": 727,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "复制法不是多洗几遍，是用辅料一步步改写药性",
-       "durationSec": 766,
+       "durationSec": 778,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "成分变了不等于疗效更好，中间隔着一条证据链",
-       "durationSec": 710,
+       "durationSec": 721,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "标准化的上限是参数，下限是性状",
-       "durationSec": 666,
+       "durationSec": 677,
        "status": "rendered",
        "no": 9,
        "cues": 0
@@ -5280,7 +5280,7 @@
    ],
    "lectures": 9,
    "cues": 0,
-   "durationSec": 6174.15,
+   "durationSec": 6897.592,
    "plan": "departments/02-zhongyao/08-zhongyao-paozhi-xue/video/教案.md"
   },
   {
@@ -5297,75 +5297,75 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 10,
-     "durationSec": 6837.286,
+     "durationSec": 6950.287,
      "path": "platform/courses/02-zhongyao/09-zhongyao-yaoji-xue",
      "rows": [
       {
        "title": "剂型不是包装，是处方之前的第一道工艺决定",
-       "durationSec": 482,
+       "durationSec": 494,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "汤剂的疗效有一半写在加水量与火候里",
-       "durationSec": 539,
+       "durationSec": 550,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "散丸片的分野不在形状，而在剂量精度与溶散速度",
-       "durationSec": 727,
+       "durationSec": 739,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "颗粒与胶囊是把汤剂改写成可运输的固体",
-       "durationSec": 741,
+       "durationSec": 752,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "注射剂没有屏障替它兜底，所以每一项参数都是安全参数",
-       "durationSec": 726,
+       "durationSec": 737,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "外用药没有换方子，换的是它绕过角质层的办法",
-       "durationSec": 829,
+       "durationSec": 840,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "缓释改的是释放曲线，靶向改的是分布地图",
-       "durationSec": 827,
+       "durationSec": 838,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "有效期不是保质期，是回归线撞上限度的那一天",
-       "durationSec": 639,
+       "durationSec": 650,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "生物利用度量的不是药效，是药有没有进体循环",
-       "durationSec": 653,
+       "durationSec": 664,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "放大失败多半不是设备坏了，是参数换了量纲",
-       "durationSec": 674,
+       "durationSec": 686,
        "status": "rendered",
        "no": 10,
        "cues": 0
@@ -5375,7 +5375,7 @@
    ],
    "lectures": 10,
    "cues": 0,
-   "durationSec": 6837.286,
+   "durationSec": 6950.287,
    "plan": "departments/02-zhongyao/09-zhongyao-yaoji-xue/video/教案.md"
   },
   {
@@ -5392,89 +5392,89 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 12,
-     "durationSec": 7668.323,
+     "durationSec": 7803.887,
      "path": "platform/courses/02-zhongyao/10-zhongyao-fenxi-xue",
      "rows": [
       {
        "title": "方法验证不是打勾表，是八个各自会失败的边界",
-       "durationSec": 620,
+       "durationSec": 631,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "取样定上限，前处理定下限，两者都不能靠事后补",
-       "durationSec": 758,
+       "durationSec": 770,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "四类鉴别不是替代关系，是四种不同的覆盖面",
-       "durationSec": 624,
+       "durationSec": 635,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "检查项写的是上限，因为它管的是不该进来的东西",
-       "durationSec": 734,
+       "durationSec": 746,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "分离度不足 1.5 时，峰面积再整齐也不叫含量",
-       "durationSec": 564,
+       "durationSec": 575,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "联用给的是身份，不是含量；把身份当含量是这一章最贵的错",
-       "durationSec": 593,
+       "durationSec": 605,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "相似度 0.90 判的是像不像，不是好不好",
-       "durationSec": 587,
+       "durationSec": 598,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "一测多评省的是对照品，赌的是校正因子",
-       "durationSec": 564,
+       "durationSec": 575,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "制剂分析的难点在\"把药拿出来\"，不在\"把数测出来\"",
-       "durationSec": 573,
+       "durationSec": 584,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "标准里写的每一个数，都得有一批样品替它作证",
-       "durationSec": 711,
+       "durationSec": 722,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "限量合格说的是\"不超过上限\"，不是\"吃下去安全\"",
-       "durationSec": 714,
+       "durationSec": 725,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "模型在训练集上再漂亮，也只是一句未被验证的话",
-       "durationSec": 625,
+       "durationSec": 636,
        "status": "rendered",
        "no": 12,
        "cues": 0
@@ -5484,7 +5484,7 @@
    ],
    "lectures": 12,
    "cues": 0,
-   "durationSec": 7668.323,
+   "durationSec": 7803.887,
    "plan": "departments/02-zhongyao/10-zhongyao-fenxi-xue/video/教案.md"
   },
   {
@@ -5501,7 +5501,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 8,
-     "durationSec": 4534.179,
+     "durationSec": 4534.178,
      "path": "platform/courses/02-zhongyao/11-zhongyao-yaodai-donglixue",
      "rows": [
       {
@@ -5565,7 +5565,7 @@
    ],
    "lectures": 8,
    "cues": 0,
-   "durationSec": 4534.179,
+   "durationSec": 4534.178,
    "plan": "departments/02-zhongyao/11-zhongyao-yaodai-donglixue/video/教案.md"
   },
   {
@@ -5582,7 +5582,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 8,
-     "durationSec": 4873.426,
+     "durationSec": 4873.285,
      "path": "platform/courses/02-zhongyao/12-daodi-yaocai",
      "rows": [
       {
@@ -5646,7 +5646,7 @@
    ],
    "lectures": 8,
    "cues": 0,
-   "durationSec": 4873.426,
+   "durationSec": 4873.285,
    "plan": "departments/02-zhongyao/12-daodi-yaocai/video/教案.md"
   },
   {
@@ -5663,7 +5663,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 10,
-     "durationSec": 5703.389,
+     "durationSec": 5703.376,
      "path": "platform/courses/02-zhongyao/13-zhongchengyao-linchuang",
      "rows": [
       {
@@ -5741,7 +5741,7 @@
    ],
    "lectures": 10,
    "cues": 0,
-   "durationSec": 5703.389,
+   "durationSec": 5703.376,
    "plan": "departments/02-zhongyao/13-zhongchengyao-linchuang/video/教案.md"
   },
   {
@@ -5758,7 +5758,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 8,
-     "durationSec": 5540.006,
+     "durationSec": 5539.966,
      "path": "platform/courses/02-zhongyao/14-peiwu-yu-jinji",
      "rows": [
       {
@@ -5822,7 +5822,7 @@
    ],
    "lectures": 8,
    "cues": 0,
-   "durationSec": 5540.006,
+   "durationSec": 5539.966,
    "plan": "departments/02-zhongyao/14-peiwu-yu-jinji/video/教案.md"
   },
   {
@@ -5839,7 +5839,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 8,
-     "durationSec": 5097.349,
+     "durationSec": 5097.322,
      "path": "platform/courses/02-zhongyao/15-zhongyao-xinyao-yanfa",
      "rows": [
       {
@@ -5903,7 +5903,7 @@
    ],
    "lectures": 8,
    "cues": 0,
-   "durationSec": 5097.349,
+   "durationSec": 5097.322,
    "plan": "departments/02-zhongyao/15-zhongyao-xinyao-yanfa/video/教案.md"
   },
   {
@@ -5920,19 +5920,19 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 15,
-     "durationSec": 10012.792,
+     "durationSec": 11449.268,
      "path": "platform/courses/02-zhongyao/16-linchuang-zhongyaoxue",
      "rows": [
       {
        "title": "临床中药学不是中药学的缩写，而是换了一道题",
-       "durationSec": 525,
+       "durationSec": 632,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "药性不是四组形容词，而是一套能把药放到证上的坐标",
-       "durationSec": 577,
+       "durationSec": 696,
        "status": "rendered",
        "no": 2,
        "cues": 0
@@ -5946,84 +5946,84 @@
       },
       {
        "title": "煎法与剂量是两处最容易被跳过的疗效变量",
-       "durationSec": 520,
+       "durationSec": 626,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "解表药考的是一句话：这个热在表还是在里",
-       "durationSec": 636,
+       "durationSec": 740,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "清热药分五类，分的不是五种热而是五个位置",
-       "durationSec": 612,
+       "durationSec": 746,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "泻下与祛风湿都攻邪，难的不是敢用而是判定邪还在不在",
-       "durationSec": 666,
+       "durationSec": 781,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "湿与水的分界不在病名，而在小便通不通、肿不肿",
-       "durationSec": 638,
+       "durationSec": 753,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "温、行、消三法并立，是因为中焦的寒、滞、积常同时到场",
-       "durationSec": 778,
+       "durationSec": 789,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "止血与活血是同一件事的两端：瘀不去则血不归经",
-       "durationSec": 683,
+       "durationSec": 811,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "痰与神是一件事的两头：化痰即所以安神，安神须先问痰",
-       "durationSec": 772,
+       "durationSec": 904,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "平肝息风治的是「动」，开窍治的是「闭」：闭证与脱证只差一步",
-       "durationSec": 649,
+       "durationSec": 765,
        "status": "rendered",
        "no": 12,
        "cues": 0
       },
       {
        "title": "补虚药最容易用错：补有方向，补更有时机",
-       "durationSec": 664,
+       "durationSec": 782,
        "status": "rendered",
        "no": 13,
        "cues": 0
       },
       {
        "title": "收涩与涌吐是一对反向操作：一个关门，一个开闸",
-       "durationSec": 632,
+       "durationSec": 643,
        "status": "rendered",
        "no": 14,
        "cues": 0
       },
       {
        "title": "以毒攻毒的药，边界写在剂量与用法上",
-       "durationSec": 656,
+       "durationSec": 775,
        "status": "rendered",
        "no": 15,
        "cues": 0
@@ -6033,7 +6033,7 @@
    ],
    "lectures": 15,
    "cues": 0,
-   "durationSec": 10012.792,
+   "durationSec": 11449.268,
    "plan": "departments/02-zhongyao/16-linchuang-zhongyaoxue/video/教案.md"
   },
   {
@@ -6050,7 +6050,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 18,
-     "durationSec": 12026.7,
+     "durationSec": 12396.405,
      "path": "platform/courses/02-zhongyao/17-zhongyao-shangpin-xue",
      "rows": [
       {
@@ -6118,42 +6118,42 @@
       },
       {
        "title": "变质不是意外，是四项环境因素各自找到了入口",
-       "durationSec": 430,
+       "durationSec": 541,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "经营质量的全部证据，是一条能倒着走的记录链",
-       "durationSec": 478,
+       "durationSec": 592,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "药材价格对产量的敏感，远高于对需求的敏感",
-       "durationSec": 505,
+       "durationSec": 616,
        "status": "rendered",
        "no": 12,
        "cues": 0
       },
       {
        "title": "品牌护住的是来源的名声，护不住这一批药的质量",
-       "durationSec": 912,
+       "durationSec": 923,
        "status": "rendered",
        "no": 13,
        "cues": 0
       },
       {
        "title": "特殊管理管的不是等级，是每一笔货的来去",
-       "durationSec": 678,
+       "durationSec": 689,
        "status": "rendered",
        "no": 14,
        "cues": 0
       },
       {
        "title": "出口卖的不是好药，是那个市场认得的商品",
-       "durationSec": 768,
+       "durationSec": 779,
        "status": "rendered",
        "no": 15,
        "cues": 0
@@ -6184,7 +6184,7 @@
    ],
    "lectures": 18,
    "cues": 0,
-   "durationSec": 12026.7,
+   "durationSec": 12396.405,
    "plan": "departments/02-zhongyao/17-zhongyao-shangpin-xue/video/教案.md"
   },
   {
@@ -6201,103 +6201,103 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 28,
-     "durationSec": 16112.398,
+     "durationSec": 24166.895,
      "path": "platform/courses/02-zhongyao/18-yaoshi-guanli-xue",
      "rows": [
       {
        "title": "注册不是递材料等批文，而是拿证据换结论的双向程序",
-       "durationSec": 596,
+       "durationSec": 1073,
        "status": "rendered",
        "no": 1,
        "cues": 0
       },
       {
        "title": "申请人资格是责任锚点：担不起责的主体不该出现在申报书上",
-       "durationSec": 486,
+       "durationSec": 1016,
        "status": "rendered",
        "no": 2,
        "cues": 0
       },
       {
        "title": "上市前的四组证据必须同版，否则每份都对、合起来互不支持",
-       "durationSec": 427,
+       "durationSec": 938,
        "status": "rendered",
        "no": 3,
        "cues": 0
       },
       {
        "title": "跳期不是加速，是让某一类问题永远没有答案",
-       "durationSec": 464,
+       "durationSec": 1059,
        "status": "rendered",
        "no": 4,
        "cues": 0
       },
       {
        "title": "试验期间的变化必须留下同步记录，否则数据一律被当作来路不明",
-       "durationSec": 460,
+       "durationSec": 983,
        "status": "rendered",
        "no": 5,
        "cues": 0
       },
       {
        "title": "审评结论要能被换一组人复核，做不到多半是推理链没写出来",
-       "durationSec": 453,
+       "durationSec": 1075,
        "status": "rendered",
        "no": 6,
        "cues": 0
       },
       {
        "title": "核查与检验的价值不在补充材料，而在让纸面证据可被推翻",
-       "durationSec": 602,
+       "durationSec": 1127,
        "status": "rendered",
        "no": 7,
        "cues": 0
       },
       {
        "title": "加快通道换的是证据的时间表，不是证据的门槛",
-       "durationSec": 617,
+       "durationSec": 1166,
        "status": "rendered",
        "no": 8,
        "cues": 0
       },
       {
        "title": "批准只是起点，变更与再注册才是持有人真正的日常",
-       "durationSec": 559,
+       "durationSec": 1148,
        "status": "rendered",
        "no": 9,
        "cues": 0
       },
       {
        "title": "中药注册的特殊性不在放宽标准，而在证据形态不同",
-       "durationSec": 596,
+       "durationSec": 1111,
        "status": "rendered",
        "no": 10,
        "cues": 0
       },
       {
        "title": "管辖判断在合规动作之前，定错管辖则后面全部白做",
-       "durationSec": 591,
+       "durationSec": 1205,
        "status": "rendered",
        "no": 11,
        "cues": 0
       },
       {
        "title": "责任可以外包作业，不能外包给受托人",
-       "durationSec": 560,
+       "durationSec": 1163,
        "status": "rendered",
        "no": 12,
        "cues": 0
       },
       {
        "title": "追溯的判据不是上了系统，是能从患者倒走回投料批",
-       "durationSec": 502,
+       "durationSec": 1242,
        "status": "rendered",
        "no": 13,
        "cues": 0
       },
       {
        "title": "批检验合格只证明这一批，工艺记录才证明下一批",
-       "durationSec": 518,
+       "durationSec": 1182,
        "status": "rendered",
        "no": 14,
        "cues": 0
@@ -6405,7 +6405,7 @@
    ],
    "lectures": 28,
    "cues": 0,
-   "durationSec": 16112.398,
+   "durationSec": 24166.895,
    "plan": "departments/02-zhongyao/18-yaoshi-guanli-xue/video/教案.md"
   },
   {
@@ -6556,7 +6556,7 @@
      "label": "本仓自建视频课（HLS）",
      "kind": "platform",
      "lectures": 10,
-     "durationSec": 4766.449,
+     "durationSec": 4766.623,
      "path": "platform/courses/02-zhongyao/21-zhongyao-du-li-xue",
      "rows": [
       {
@@ -6634,7 +6634,7 @@
    ],
    "lectures": 10,
    "cues": 0,
-   "durationSec": 4766.449,
+   "durationSec": 4766.623,
    "plan": "departments/02-zhongyao/21-zhongyao-du-li-xue/video/教案.md"
   },
   {
@@ -9522,107 +9522,12 @@
    "deptTitle": "骨伤系",
    "semester": 6,
    "chapters": 12,
-   "status": "platform",
-   "sources": [
-    {
-     "slug": "platform",
-     "label": "本仓自建视频课（HLS）",
-     "kind": "platform",
-     "lectures": 12,
-     "durationSec": 6423.66,
-     "path": "platform/courses/04-gushang/09-guke-yingxiang-zhenduan",
-     "rows": [
-      {
-       "title": "先问要回答什么，再决定拍什么",
-       "durationSec": 704,
-       "status": "rendered",
-       "no": 1,
-       "cues": 0
-      },
-      {
-       "title": "正常不是\"没有异常\"，是知道什么算正常",
-       "durationSec": 648,
-       "status": "rendered",
-       "no": 2,
-       "cues": 0
-      },
-      {
-       "title": "病变不是病名，是几种基本变化的组合",
-       "durationSec": 663,
-       "status": "rendered",
-       "no": 3,
-       "cues": 0
-      },
-      {
-       "title": "骨折的片子，先看片子，再看骨头",
-       "durationSec": 724,
-       "status": "rendered",
-       "no": 4,
-       "cues": 0
-      },
-      {
-       "title": "关节的伤，看不见的那一半才是麻烦",
-       "durationSec": 656,
-       "status": "rendered",
-       "no": 5,
-       "cues": 0
-      },
-      {
-       "title": "脊柱的片子，最危险的不是那条骨折线",
-       "durationSec": 643,
-       "status": "rendered",
-       "no": 6,
-       "cues": 0
-      },
-      {
-       "title": "退变是年龄写在片子上的字，痛是另一回事",
-       "durationSec": 667,
-       "status": "rendered",
-       "no": 7,
-       "cues": 0
-      },
-      {
-       "title": "感染与肿瘤在早期长得像，时间是最好的鉴别",
-       "durationSec": 592,
-       "status": "rendered",
-       "no": 8,
-       "cues": 0
-      },
-      {
-       "title": "骨坏死最早的那一步，只有 MRI 看得见",
-       "durationSec": 569,
-       "status": "rendered",
-       "no": 9,
-       "cues": 0
-      },
-      {
-       "title": "儿童不是缩小的成人，肿瘤不是一诊断就手术",
-       "durationSec": 556,
-       "status": "rendered",
-       "no": 10,
-       "cues": 0
-      },
-      {
-       "title": "儿童的片子要先问「这块骨头长到哪一步了」",
-       "durationSec": 1673,
-       "status": "rendered",
-       "no": 11,
-       "cues": 0
-      },
-      {
-       "title": "介入能做的是「局部控制」，不是「替代诊断」",
-       "durationSec": 1693,
-       "status": "rendered",
-       "no": 12,
-       "cues": 0
-      }
-     ]
-    }
-   ],
-   "lectures": 12,
+   "status": "none",
+   "sources": [],
+   "lectures": 0,
    "cues": 0,
-   "durationSec": 6423.66,
-   "plan": "departments/04-gushang/09-guke-yingxiang-zhenduan/video/教案.md"
+   "durationSec": 0,
+   "plan": null
   },
   {
    "slug": "10-jizhu-bing-xue",
@@ -11000,121 +10905,12 @@
    "deptTitle": "护理系",
    "semester": 5,
    "chapters": 14,
-   "status": "platform",
-   "sources": [
-    {
-     "slug": "platform",
-     "label": "本仓自建视频课（HLS）",
-     "kind": "platform",
-     "lectures": 14,
-     "durationSec": 785.899,
-     "path": "platform/courses/05-huli/08-waike-huli-xue",
-     "rows": [
-      {
-       "title": "外科护理的分界线，划在\"谁作决定\"而不是\"谁做的事多\"",
-       "durationSec": 61,
-       "status": "rendered",
-       "no": 1,
-       "cues": 0
-      },
-      {
-       "title": "围手术期不是三段流程，而是一条\"基线—偏离—复核\"的链",
-       "durationSec": 60,
-       "status": "rendered",
-       "no": 2,
-       "cues": 0
-      },
-      {
-       "title": "记录的用处不在证明做过，而在让别人能重做一遍",
-       "durationSec": 63,
-       "status": "rendered",
-       "no": 3,
-       "cues": 0
-      },
-      {
-       "title": "防控的分水岭不在消毒的浓度，在\"这条通路是谁在什么条件下打开的\"",
-       "durationSec": 62,
-       "status": "rendered",
-       "no": 4,
-       "cues": 0
-      },
-      {
-       "title": "并发症不是\"出事了才处理\"，是四个每天都在发生的漏项",
-       "durationSec": 62,
-       "status": "rendered",
-       "no": 5,
-       "cues": 0
-      },
-      {
-       "title": "腹部术后的第一判断不是疼不疼，而是\"通没通\"",
-       "durationSec": 58,
-       "status": "rendered",
-       "no": 6,
-       "cues": 0
-      },
-      {
-       "title": "神经外科的观察窗只有几分钟，记录必须能被下一个人接着读",
-       "durationSec": 59,
-       "status": "rendered",
-       "no": 7,
-       "cues": 0
-      },
-      {
-       "title": "胸科术后，呼吸与循环不是两个系统，而是一件事的两面",
-       "durationSec": 59,
-       "status": "rendered",
-       "no": 8,
-       "cues": 0
-      },
-      {
-       "title": "泌尿外科的护理主线，是让\"出得来\"这件事可被计量",
-       "durationSec": 59,
-       "status": "rendered",
-       "no": 9,
-       "cues": 0
-      },
-      {
-       "title": "骨科的两难写在同一个动作里：不动会僵，动早了会移位",
-       "durationSec": 58,
-       "status": "rendered",
-       "no": 10,
-       "cues": 0
-      },
-      {
-       "title": "血管与烧伤共用一个判据：这块组织还有没有血供",
-       "durationSec": 61,
-       "status": "rendered",
-       "no": 11,
-       "cues": 0
-      },
-      {
-       "title": "手术室的安全靠三个时点，复苏期的安全靠每一次比较",
-       "durationSec": 62,
-       "status": "rendered",
-       "no": 12,
-       "cues": 0
-      },
-      {
-       "title": "质量指标先定口径，再谈数字；没有口径的数字比没有数字更危险",
-       "durationSec": 61,
-       "status": "rendered",
-       "no": 13,
-       "cues": 0
-      },
-      {
-       "title": "技术的对错不在动作漂亮，在边界守没守住",
-       "durationSec": 1548,
-       "status": "rendered",
-       "no": 14,
-       "cues": 0
-      }
-     ]
-    }
-   ],
-   "lectures": 14,
+   "status": "none",
+   "sources": [],
+   "lectures": 0,
    "cues": 0,
-   "durationSec": 785.899,
-   "plan": "departments/05-huli/08-waike-huli-xue/video/教案.md"
+   "durationSec": 0,
+   "plan": null
   },
   {
    "slug": "09-fuchanke-huli-xue",

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 1 章 绪论：先把学科的地界、来路与读法交代清楚 · 幻灯片</title>
+<title>第 1 章 · 绪论：三节是三层递进的地界，不是三份并列的名单 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -26,7 +26,12 @@ blockquote.motto{font-family:var(--serif);font-size:clamp(20px,2.6vw,34px);line-
   text-transform:uppercase;margin-bottom:14px}
 .kicker.warn{color:var(--cinnabar)}
 p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var(--serif)}
-.compact{font-size:clamp(19px,1.75vw,27px);line-height:1.85;max-height:70vh;overflow:auto}
+.compact{font-size:clamp(19px,1.75vw,27px);line-height:1.85;max-height:70vh;overflow:hidden}
+.compact.dense{font-size:clamp(16px,1.42vw,22px);line-height:1.6;max-height:80vh}
+.compact.dense table{font-size:14px}
+.compact.denser{font-size:clamp(14px,1.22vw,18px);line-height:1.5;max-height:82vh}
+.compact.denser table{font-size:12px}
+.compact.denser pre{font-size:12px}
 .compact h2,.compact h3{font-family:var(--serif);margin:.6em 0 .3em;font-size:1.15em}
 .compact pre{background:var(--paper-2);border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;font-size:15px}
 .compact code{background:var(--paper-2);border:1px solid var(--line);border-radius:4px;padding:1px 4px;font-family:var(--mono)}
@@ -54,11 +59,11 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 1 章 绪论：先把学科的地界、来路与读法交代清楚</h1></div>
+  <div class="slide-inner"><h1 class="big">第 1 章 · 绪论：三节是三层递进的地界，不是三份并列的名单</h1></div>
   <div class="slide-foot"><span>1 / 21</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「中医内科学是运用中医学理论体系，研究内科疾病的发生发展规律及其诊治方法的一门临床学科」——教材·中医内科学·第1章·1.1（《中医内科学·第1章 绪论》）</blockquote></div>
+  <div class="slide-inner"><blockquote class="motto">「中医内科学是运用中医学理论体系，研究内科疾病的发生发展规律及其诊治方法的一门临床学科」——教材·中医内科学·第1章·1.1——《中医内科学·第1章 绪论》</blockquote></div>
   <div class="slide-foot"><span>2 / 21</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
@@ -70,8 +75,9 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
   <div class="slide-foot"><span>4 / 21</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">一、开篇给的是定义，不是病名</div>
-                <div class="compact"><p>教材第一章的第一句不是「感冒如何辨治」，而是一句定义：</p>
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><h3 id="开篇给的是定义-不是病名">开篇给的是定义，不是病名</h3>
+<p>教材第一章的第一句不是「感冒如何辨治」，而是一句定义：</p>
 <blockquote><p>「中医内科学是运用中医学理论体系，研究内科疾病的发生发展规律及其诊治方法的一门临床学科」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote>
 <p>这句话里有三个限定词决定了全书的写法。第一个是<strong>运用中医学理论体系</strong>——它把学科的方法论钉住了：后面每一章的辨证，用的都是阴阳、藏象、经络、气血津液这一套语言，而不是别家的语言。第二个是<strong>发生发展规律</strong>——它说明研究对象不是某一次就诊，而是疾病从起病到转归的整条过程。第三个是<strong>诊治方法</strong>——它说明这本书最终要落到可操作的动作上，而不是停在理论描述。</p>
 <p>定义之后紧接着给出的是学科特色的两条并列：</p>
@@ -79,8 +85,8 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
   <div class="slide-foot"><span>5 / 21</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
-  <div class="slide-inner"><div class="kicker">一、开篇给的是定义，不是病名</div>
-                <div class="compact"><p>这两句是本章的骨架，也是后面十三章的排版依据。<strong>理法方药一线贯通</strong>说明四者不是四门课，而是一条链上的四段：理讲为什么病，法讲往哪个方向治，方讲用哪一组药，药讲具体到哪一味。<strong>病证症相互结合</strong>说明三个层次不能互相替代：病是全程，证是阶段，症是当下的表现。后面每一章之所以都按「概述—病因病机—辨证论治—预防调护—按语」排，正是这条骨架在起作用。</p>
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><p>这两句是本章的骨架，也是后面十三章的排版依据。<strong>理法方药一线贯通</strong>说明四者不是四门课，而是一条链上的四段：理讲为什么病，法讲往哪个方向治，方讲用哪一组药，药讲具体到哪一味。<strong>病证症相互结合</strong>说明三个层次不能互相替代：病是全程，证是阶段，症是当下的表现。后面每一章之所以都按「概述—病因病机—辨证论治—预防调护—按语」排，正是这条骨架在起作用。</p>
 <p>第三条被写进定义段落的，是辨证论治的地位：</p>
 <blockquote><p>「辨证论治是中医内科学的核心诊疗原则」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote>
 <p>它接着交代了操作顺序：四诊合参获取资料，用八纲、脏腑、六经、卫气营血等方法辨析病机，确立证候，进而立法处方。这个顺序不能颠倒——先有资料，才有病机；先有病机，才有证候；先有证候，才有方。教材把它概括为「证因脉治环环相扣」。颠倒任何一环，处方就成了套方。</p>
@@ -88,115 +94,130 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
   <div class="slide-foot"><span>6 / 21</span><span>body</span></div>
 </section>
 <section class="slide" data-i="6">
-  <div class="slide-inner"><div class="kicker">一、开篇给的是定义，不是病名</div>
-                <div class="compact"><blockquote><p>「同一疾病在不同阶段、不同体质可表现为不同证候，不同疾病又可出现相同证候」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote>
-<p>这句话解释了一个初学最常见的困惑：为什么教材讲感冒要分风寒、风热、暑湿、虚人四路，而讲咳嗽、喘证、肺胀时又会出现同一类证名。因为证候是按当下的病机切的，不是按病名切的。病名管全程，证候管阶段，二者不在一个层面上，所以既不能拿病名代替证候，也不能拿证候取代病名。</p></div></div>
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><blockquote><p>「同一疾病在不同阶段、不同体质可表现为不同证候，不同疾病又可出现相同证候」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote>
+<p>这句话解释了一个初学最常见的困惑：为什么教材讲感冒要分风寒、风热、暑湿、虚人四路，而讲咳嗽、喘证、肺胀时又会出现同一类证名。因为证候是按当下的病机切的，不是按病名切的。病名管全程，证候管阶段，二者不在一个层面上，所以既不能拿病名代替证候，也不能拿证候取代病名。</p>
+<h3 id="范围与边界-地界是按什么划的">范围与边界：地界是按什么划的</h3>
+<p>1.1.2 把范围摊开，先给两分：</p>
+<blockquote><p>「外感热病指感受六淫、疫疠之邪而发病，具有起病急、传变快、多伴发热特点的病证」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote>
+<blockquote><p>「内伤杂病则由脏腑功能失调、气血津液代谢失常、情志内伤、饮食劳倦等所致，起病缓、病程长、病情复杂」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote></div></div>
   <div class="slide-foot"><span>7 / 21</span><span>body</span></div>
 </section>
 <section class="slide" data-i="7">
-  <div class="slide-inner"><div class="kicker">二、范围与边界：地界是按什么划的</div>
-                <div class="compact"><p>1.1.2 把范围摊开，先给两分：</p>
-<blockquote><p>「外感热病指感受六淫、疫疠之邪而发病，具有起病急、传变快、多伴发热特点的病证」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote>
-<blockquote><p>「内伤杂病则由脏腑功能失调、气血津液代谢失常、情志内伤、饮食劳倦等所致，起病缓、病程长、病情复杂」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote>
-<p>这一刀切的是<strong>来路与节奏</strong>，不是病位。外感一路从六淫疫疠进来，起病急、传变快；内伤一路从脏腑气血情志饮食劳倦起来，起病缓、病程长。教材随即点明后者「是内科临床的主体」。这句话有分量：它意味着后面十三章的大多数病证，都要按「缓、长、复杂」的节奏去读，而不是按急性病的节奏去读。</p></div></div>
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact"><p>这一刀切的是<strong>来路与节奏</strong>，不是病位。外感一路从六淫疫疠进来，起病急、传变快；内伤一路从脏腑气血情志饮食劳倦起来，起病缓、病程长。教材随即点明后者「是内科临床的主体」。这句话有分量：它意味着后面十三章的大多数病证，都要按「缓、长、复杂」的节奏去读，而不是按急性病的节奏去读。</p>
+<p>第二刀是按脏腑系统切。教材把内科病证分到肺系、心系、脾胃系、肝胆系、肾系、气血津液、肢体经络七门，每门下列出代表病证。这一刀的用处在于<strong>给每个病证找一个家</strong>：感冒、咳嗽、哮病、喘证、肺痈、肺痨归肺系，心悸、胸痹、不寐归心系，等等。后面读各论时，看到一个新病名，第一件事是问它归哪一门——归了门，生理、病机、治法就有现成的框架可套。</p>
+<p>第三刀是与相邻学科划界。教材写得克制：</p>
+<blockquote><p>「内科疾病以脏腑气血功能失调、病位在里者为多」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote></div></div>
   <div class="slide-foot"><span>8 / 21</span><span>body</span></div>
 </section>
 <section class="slide" data-i="8">
-  <div class="slide-inner"><div class="kicker">二、范围与边界：地界是按什么划的</div>
-                <div class="compact"><p>第二刀是按脏腑系统切。教材把内科病证分到肺系、心系、脾胃系、肝胆系、肾系、气血津液、肢体经络七门，每门下列出代表病证。这一刀的用处在于<strong>给每个病证找一个家</strong>：感冒、咳嗽、哮病、喘证、肺痈、肺痨归肺系，心悸、胸痹、不寐归心系，等等。后面读各论时，看到一个新病名，第一件事是问它归哪一门——归了门，生理、病机、治法就有现成的框架可套。</p>
-<p>第三刀是与相邻学科划界。教材写得克制：</p>
-<blockquote><p>「内科疾病以脏腑气血功能失调、病位在里者为多」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote>
-<p>与外科比，外科多表现为体表疮疡肿痛、有形可征；与妇科比，妇科以经带胎产为主；与儿科比，儿科以小儿生理病理特点为据。但教材紧接着承认交叉：痈肿初起伴全身症状时，需内科辨证与外科处理相结合；内科辨证论治的基本方法同样适用于妇科、儿科。这说明边界是<strong>分工线</strong>，不是<strong>围墙</strong>。</p>
-<p>与西医内科学的关系，教材给的判断是互补而非替代：</p></div></div>
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><p>与外科比，外科多表现为体表疮疡肿痛、有形可征；与妇科比，妇科以经带胎产为主；与儿科比，儿科以小儿生理病理特点为据。但教材紧接着承认交叉：痈肿初起伴全身症状时，需内科辨证与外科处理相结合；内科辨证论治的基本方法同样适用于妇科、儿科。这说明边界是<strong>分工线</strong>，不是<strong>围墙</strong>。</p>
+<p>与西医内科学的关系，教材给的判断是互补而非替代：</p>
+<blockquote><p>「中医内科学则从整体出发，强调证候辨识与个体化治疗」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote>
+<p>教材对这一段的处理方式是并列介绍、分别说明：西医以解剖生理病理为基础，强调病因诊断与靶向治疗；中医从整体出发，强调证候辨识与个体化治疗。两者可以优势互补。教材不谈优劣，只谈分工——这个分寸贯穿全书。</p>
+<h3 id="三节六小节-笔墨摊在哪">三节六小节：笔墨摊在哪</h3>
+<p><code>code/main.js</code> 按节统计，三节的规模几乎持平：</p></div></div>
   <div class="slide-foot"><span>9 / 21</span><span>body</span></div>
 </section>
 <section class="slide" data-i="9">
-  <div class="slide-inner"><div class="kicker">二、范围与边界：地界是按什么划的</div>
-                <div class="compact"><blockquote><p>「中医内科学则从整体出发，强调证候辨识与个体化治疗」——教材·中医内科学·第1章·1.1（《中医内科学·第1章·1.1》）</p></blockquote>
-<p>教材对这一段的处理方式是并列介绍、分别说明：西医以解剖生理病理为基础，强调病因诊断与靶向治疗；中医从整体出发，强调证候辨识与个体化治疗。两者可以优势互补。教材不谈优劣，只谈分工——这个分寸贯穿全书。</p></div></div>
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>节</th><th>小节</th><th>汉字</th><th>小节均字</th></tr></thead><tbody><tr><td>1.1 中医内科学的学科内涵与研究对象</td><td>2</td><td>2,432</td><td>1,216</td></tr><tr><td>1.2 中医内科学的发展源流</td><td>2</td><td>2,274</td><td>1,137</td></tr><tr><td>1.3 中医内科学的学习方法与教材形态</td><td>2</td><td>2,214</td><td>1,107</td></tr></tbody></table></div>
+<p>最厚的一节（1.1）与最薄的一节（1.3）相差不到十分之一。这个均分本身是一条信息：<strong>绪论不是背景介绍，而是三块互相咬合的底座</strong>。1.1 划地界，1.2 讲这块地界怎么来的，1.3 讲今天怎么走进去。单看任何一节都像常识，三节合起来才成结构。</p>
+<p>单节内部也不平。最薄的小节是 1.3.1（1,090 字），最厚的是 1.1.1（1,241 字）——两端刚好是「怎么学」与「是什么」。教材把「是什么」写得最厚，因为定义一旦含糊，后面每一章的归属都会含糊；把「怎么学」写得最薄，因为方法只有在具体病证里才能展开，绪论里说不透。</p>
+<h3 id="源流-三次奠基与一次转型">源流：三次奠基与一次转型</h3>
+<p>1.2.1 把源流压成三段，压得很克制。</p></div></div>
   <div class="slide-foot"><span>10 / 21</span><span>body</span></div>
 </section>
 <section class="slide" data-i="10">
-  <div class="slide-inner"><div class="kicker">三、三节六小节：笔墨摊在哪</div>
-                <div class="compact"><p><code>code/main.js</code> 按节统计，三节的规模几乎持平：</p>
-<div class="table-wrap"><table><thead><tr><th>节</th><th>小节</th><th>汉字</th><th>小节均字</th></tr></thead><tbody><tr><td>1.1 中医内科学的学科内涵与研究对象</td><td>2</td><td>2,432</td><td>1,216</td></tr><tr><td>1.2 中医内科学的发展源流</td><td>2</td><td>2,274</td><td>1,137</td></tr><tr><td>1.3 中医内科学的学习方法与教材形态</td><td>2</td><td>2,214</td><td>1,107</td></tr></tbody></table></div>
-<p>最厚的一节（1.1）与最薄的一节（1.3）相差不到十分之一。这个均分本身是一条信息：<strong>绪论不是背景介绍，而是三块互相咬合的底座</strong>。1.1 划地界，1.2 讲这块地界怎么来的，1.3 讲今天怎么走进去。单看任何一节都像常识，三节合起来才成结构。</p>
-<p>单节内部也不平。最薄的小节是 1.3.1（1,090 字），最厚的是 1.1.1（1,241 字）——两端刚好是「怎么学」与「是什么」。教材把「是什么」写得最厚，因为定义一旦含糊，后面每一章的归属都会含糊；把「怎么学」写得最薄，因为方法只有在具体病证里才能展开，绪论里说不透。</p></div></div>
-  <div class="slide-foot"><span>11 / 21</span><span>body</span></div>
-</section>
-<section class="slide" data-i="11">
-  <div class="slide-inner"><div class="kicker">四、源流：三次奠基与一次转型</div>
-                <div class="compact"><p>1.2.1 把源流压成三段，压得很克制。</p>
-<p>第一段是《黄帝内经》。教材的评语是：</p>
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><p>第一段是《黄帝内经》。教材的评语是：</p>
 <blockquote><p>「确立了整体观念与辨证论治的理论雏形」——教材·中医内科学·第1章·1.2（《中医内科学·第1章·1.2》）</p></blockquote>
 <p>「雏形」二字用得准。内经给的是框架与语汇：阴阳五行、藏象、经络、气血津液、病因病机、诊法治则；还给了可操作的工具，如《素问·至真要大论》的病机十九条。但它还没有形成按病分章的临床体例。</p>
 <p>第二段是《伤寒杂病论》。教材引了其中一句作为方法宣言：</p>
 <blockquote><p>「观其脉证，知犯何逆，随证治之」——教材·中医内科学·第1章·1.2（《中医内科学·第1章·1.2》）</p></blockquote>
 <p>这句话的分量在「随证」二字：治法的依据是当下的证，不是先前的病名。教材说它「集中体现了随证立法、因证施治的精神」。《伤寒论》以六经为纲论外感，《金匮要略》以脏腑经络为纲论杂病，两书合起来，外感与内伤两条线各自有了体例。教材用一句话收束这一段：至此「理法方药齐备的辨证论治格局基本确立」。</p></div></div>
-  <div class="slide-foot"><span>12 / 21</span><span>body</span></div>
+  <div class="slide-foot"><span>11 / 21</span><span>body</span></div>
 </section>
-<section class="slide" data-i="12">
-  <div class="slide-inner"><div class="kicker">四、源流：三次奠基与一次转型</div>
-                <div class="compact"><p>第三段是晋唐宋的充实。脉学、病因病机证候学、大型方书、三因学说依次出现，教材的判断是「由博返约、由散趋整」。这一段最容易被读成书名清单，其实它解决的是一个具体问题：病证越积越多，必须有分类与规范，否则无法教学、无法交流。</p>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><p>第三段是晋唐宋的充实。脉学、病因病机证候学、大型方书、三因学说依次出现，教材的判断是「由博返约、由散趋整」。这一段最容易被读成书名清单，其实它解决的是一个具体问题：病证越积越多，必须有分类与规范，否则无法教学、无法交流。</p>
 <p>1.2.2 转入争鸣。金元四大家各执一端，教材对四家的处理是<strong>各给一句主张、一句治法</strong>，不作高下评判：刘完素倡火热，张从正主攻邪，李杲重脾胃，朱震亨主滋阴。其中李杲一句被引作原文：</p>
 <blockquote><p>「内伤脾胃，百病由生」——教材·中医内科学·第1章·1.2（《中医内科学·第1章·1.2》）</p></blockquote>
 <p>教材紧接着说，这一论点对后世「调治脾胃、顾护胃气」的学术思想影响至巨。这句话解释了一个贯穿全书的取向：本书在病证阐述中注重顾护胃气、调理中焦。读各论时若发现多数治法都留了一手「勿过用苦寒、勿过用滋腻」，根源就在这里。</p>
 <p>明清一段的主线是温病学说。教材引叶天士一句概括传变：</p></div></div>
-  <div class="slide-foot"><span>13 / 21</span><span>body</span></div>
+  <div class="slide-foot"><span>12 / 21</span><span>body</span></div>
 </section>
-<section class="slide" data-i="13">
-  <div class="slide-inner"><div class="kicker">四、源流：三次奠基与一次转型</div>
-                <div class="compact"><blockquote><p>「温邪上受，首先犯肺，逆传心包」——教材·中医内科学·第1章·1.2（《中医内科学·第1章·1.2》）</p></blockquote>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><blockquote><p>「温邪上受，首先犯肺，逆传心包」——教材·中医内科学·第1章·1.2（《中医内科学·第1章·1.2》）</p></blockquote>
 <p>卫气营血辨证由此立，三焦辨证继之而成，外感热病的辨治体系补全。教材对这一段的总评是「完善了外感热病的辨证论治体系」——注意用词是「完善」而不是「取代」：六经辨证仍在，只是外感一路多了层次更细的分法。</p>
 <p>近现代一段，教材写的是建制化：院校教育、统编教材、病证结合、证候标准、疗效评价。这一段反复出现一句话，是本书表述口径的来历：</p>
 <blockquote><p>「此即现代认识，不改经典原义」——教材·中医内科学·第1章·1.2（《中医内科学·第1章·1.2》）</p></blockquote>
-<p>这八个字是一条写作纪律：凡涉及现代研究、现代检查、现代标准的地方，都标明是「现代认识」，并且声明不改变经典的原义。底本全章多处使用这句，读到时应把它当成标注，而不是修辞。</p></div></div>
-  <div class="slide-foot"><span>14 / 21</span><span>body</span></div>
+<p>这八个字是一条写作纪律：凡涉及现代研究、现代检查、现代标准的地方，都标明是「现代认识」，并且声明不改变经典的原义。底本全章多处使用这句，读到时应把它当成标注，而不是修辞。</p>
+<h3 id="读法-经典-辨证-方药三位一体">读法：经典—辨证—方药三位一体</h3>
+<p>1.3.1 给的是学习路径，不是学习方法清单。</p></div></div>
+  <div class="slide-foot"><span>13 / 21</span><span>body</span></div>
 </section>
-<section class="slide" data-i="14">
-  <div class="slide-inner"><div class="kicker">五、读法：经典—辨证—方药三位一体</div>
-                <div class="compact"><p>1.3.1 给的是学习路径，不是学习方法清单。</p>
-<blockquote><p>「学习中医内科学，应树立经典、辨证、方药三位一体的学习理念」——教材·中医内科学·第1章·1.3（《中医内科学·第1章·1.3》）</p></blockquote>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><blockquote><p>「学习中医内科学，应树立经典、辨证、方药三位一体的学习理念」——教材·中医内科学·第1章·1.3（《中医内科学·第1章·1.3》）</p></blockquote>
 <p>三者的分工被写得很清楚：经典是根基，辨证是核心，方药是手段。教材用一句对仗收束：</p>
 <blockquote><p>「无经典则根浅，无辨证则失的，无方药则难施」——教材·中医内科学·第1章·1.3（《中医内科学·第1章·1.3》）</p></blockquote>
 <p>「失的」的「的」是靶心。这句话说明三者缺一不可，且缺哪一样，坏在哪一处是可指认的：缺经典，理论无根，遇到变证就无从推演；缺辨证，治法无靶，方药再熟也是乱打；缺方药，理法落不了地。</p>
 <p>教材对辨证一项的要求，落在一个很具体的动作上：</p>
-<blockquote><p>「注意区分主症与兼症、真象与假象」——教材·中医内科学·第1章·1.3（《中医内科学·第1章·1.3》）</p></blockquote></div></div>
-  <div class="slide-foot"><span>15 / 21</span><span>body</span></div>
+<blockquote><p>「注意区分主症与兼症、真象与假象」——教材·中医内科学·第1章·1.3（《中医内科学·第1章·1.3》）</p></blockquote>
+<p>这句话是第 2 章「抓主症」的预告。主症与兼症的区分决定病名，真象与假象的区分决定病性；两者都错，后面的立法处方全错。教材把它写在绪论里，说明它不是技巧，而是前提。</p></div></div>
+  <div class="slide-foot"><span>14 / 21</span><span>body</span></div>
 </section>
-<section class="slide" data-i="15">
-  <div class="slide-inner"><div class="kicker">五、读法：经典—辨证—方药三位一体</div>
-                <div class="compact"><p>这句话是第 2 章「抓主症」的预告。主症与兼症的区分决定病名，真象与假象的区分决定病性；两者都错，后面的立法处方全错。教材把它写在绪论里，说明它不是技巧，而是前提。</p>
-<p>教材还提醒了一件事：医案研读要关注「辨证思路与方药变化的对应关系」，而不是只记方名。这条提醒对本书的读法同样适用——本课程的每一章都给出结构化的分析（字数、词频、小节归属），目的不是让学生记数字，而是让「教材把笔墨压在哪」变成一个可以核对的问题。</p></div></div>
-  <div class="slide-foot"><span>16 / 21</span><span>body</span></div>
-</section>
-<section class="slide" data-i="16">
-  <div class="slide-inner"><div class="kicker">六、AI 时代的教材形态：可溯源是底线</div>
-                <div class="compact"><p>1.3.2 是本章唯一谈技术的一节，写得很克制。</p>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><p>教材还提醒了一件事：医案研读要关注「辨证思路与方药变化的对应关系」，而不是只记方名。这条提醒对本书的读法同样适用——本课程的每一章都给出结构化的分析（字数、词频、小节归属），目的不是让学生记数字，而是让「教材把笔墨压在哪」变成一个可以核对的问题。</p>
+<h3 id="ai-时代的教材形态-可溯源是底线">AI 时代的教材形态：可溯源是底线</h3>
+<p>1.3.2 是本章唯一谈技术的一节，写得很克制。</p>
 <blockquote><p>「数字教材在传统纸质教材基础上，融合多媒体课件、动态图解、音频视频、交互练习等功能」——教材·中医内科学·第1章·1.3（《中医内科学·第1章·1.3》）</p></blockquote>
 <p>教材列举的用处都很具体：以动画演示六经传变、以三维图谱展示脏腑位置。这些是呈现方式的改变，不是内容的改变。</p>
 <p>真正的结构变化在知识图谱：</p>
-<blockquote><p>「知识图谱强调数字化可溯源，每一知识节点均可回溯至权威教材与文献出处」——教材·中医内科学·第1章·1.3（《中医内科学·第1章·1.3》）</p></blockquote>
-<p>这一句是本章对技术唯一提出的硬要求：<strong>可溯源</strong>。证候名称、方剂组成、药物剂量等关键信息都要有据可查，版本与修订信息要完整留存。注意教材把「药物剂量」列进了必须可溯源的信息里，而不是把它当成可以省略的细节。</p></div></div>
+<blockquote><p>「知识图谱强调数字化可溯源，每一知识节点均可回溯至权威教材与文献出处」——教材·中医内科学·第1章·1.3（《中医内科学·第1章·1.3》）</p></blockquote></div></div>
+  <div class="slide-foot"><span>15 / 21</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><p>这一句是本章对技术唯一提出的硬要求：<strong>可溯源</strong>。证候名称、方剂组成、药物剂量等关键信息都要有据可查，版本与修订信息要完整留存。注意教材把「药物剂量」列进了必须可溯源的信息里，而不是把它当成可以省略的细节。</p>
+<p>术语与标准一段，讲的是与中医病证分类代码、国际疾病分类等标准的衔接。这一段的意义在于：规范化的目的不是统一说法好听，而是让不同来源的资料能够对齐、能够比较、能够复核。本书把这一条落成了工程约束——每个小节的字数、每个术语的出现次数、每条引文的出处，都由程序现算并逐字回查，核不到的不引。</p>
+<h3 id="这一章真正训练的东西-三个提问">这一章真正训练的东西：三个提问</h3>
+<p>把 6 个小节过一遍会发现，本章训练的不是记忆，而是三个可以反复使用的提问。</p>
+<p>第一个问题是<strong>归属</strong>：这条内容该归哪一门？判断依据是病位与病性，不是病名的字面。感冒与肺胀都归肺系，因为病位在肺；郁证与血证归气血津液，因为病在气血的失常。答不出归属，说明还没找到病位。</p></div></div>
+  <div class="slide-foot"><span>16 / 21</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact dense"><p>第二个问题是<strong>来路</strong>：这个说法是从哪一段源流里长出来的？六经辨证来自《伤寒论》，卫气营血来自叶天士，三焦来自吴鞠通，脾胃学说来自李杲。知道来路，才知道这条说法的适用边界——它当初是为解决什么问题提出的。</p>
+<p>第三个问题是<strong>读法</strong>：读到一条治法，该按什么顺序核对？教材给的顺序是：先看它针对哪个证，再看它凭什么立法，再看方与法是否对得上，最后看禁忌写了没有。这个顺序在第 2 章会被展开成完整的辨证论治思路。</p>
+<p>三个问题依次问下去，任何一个病证、任何一条治法都能被放到它该在的位置上。这也是为什么本章一个病证都不细讲：讲了病证，注意力就会跑向病证；不讲，注意力只能留在坐标上。</p>
+<h3 id="病证单元的四个环节-是四道判据">病证单元的四个环节，是四道判据</h3>
+<p>底本 1.3.1 给的学习法叫「病证单元学习法」：一个病证按概述、病因病机、辨证论治、预防调护依次展开。这个顺序不是排版，是四道判据的先后。</p>
+<p>第一道在概述：这算不算这个病。范围判据先划界，界外的表现再像也不进来。</p></div></div>
   <div class="slide-foot"><span>17 / 21</span><span>body</span></div>
 </section>
 <section class="slide" data-i="17">
-  <div class="slide-inner"><div class="kicker">六、AI 时代的教材形态：可溯源是底线</div>
-                <div class="compact"><p>术语与标准一段，讲的是与中医病证分类代码、国际疾病分类等标准的衔接。这一段的意义在于：规范化的目的不是统一说法好听，而是让不同来源的资料能够对齐、能够比较、能够复核。本书把这一条落成了工程约束——每个小节的字数、每个术语的出现次数、每条引文的出处，都由程序现算并逐字回查，核不到的不引。</p></div></div>
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact"><p>第二道在病因病机：核心病机是哪一句。底本举了两个例子——「感冒以卫表不和、肺失宣肃为核心，胃痛以胃气失和、不通则痛为要义」。核心病机是一句话，不是一串病因；一串病因能列十条，一句话只能有一条，写不出这一条，后面的证型就没有共同的锚。</p>
+<p>第三道在辨证论治：入口判据，加治法的层次。这一道最重，也是各论各章字数压得最重的一节。</p>
+<p>第四道在预防调护与按语：边界判据——什么情况不归这里治、什么时候必须转诊。这一道最容易被当成附属，实际上它是前一道的兜底。</p>
+<p>四环里只有第二环是「一句话」，其余三环都是「一组」。这就是为什么本课程后面每一章都能用同一个模板核对：任何一章的正文，都可以按这四问去查，查不到就是那一环缺了。</p></div></div>
   <div class="slide-foot"><span>18 / 21</span><span>body</span></div>
 </section>
 <section class="slide" data-i="18">
-  <div class="slide-inner"><div class="kicker">七、这一章真正训练的东西：三个提问</div>
-                <div class="compact"><p>把 6 个小节过一遍会发现，本章训练的不是记忆，而是三个可以反复使用的提问。</p>
-<p>第一个问题是<strong>归属</strong>：这条内容该归哪一门？判断依据是病位与病性，不是病名的字面。感冒与肺胀都归肺系，因为病位在肺；郁证与血证归气血津液，因为病在气血的失常。答不出归属，说明还没找到病位。</p>
-<p>第二个问题是<strong>来路</strong>：这个说法是从哪一段源流里长出来的？六经辨证来自《伤寒论》，卫气营血来自叶天士，三焦来自吴鞠通，脾胃学说来自李杲。知道来路，才知道这条说法的适用边界——它当初是为解决什么问题提出的。</p>
-<p>第三个问题是<strong>读法</strong>：读到一条治法，该按什么顺序核对？教材给的顺序是：先看它针对哪个证，再看它凭什么立法，再看方与法是否对得上，最后看禁忌写了没有。这个顺序在第 2 章会被展开成完整的辨证论治思路。</p>
-<p>三个问题依次问下去，任何一个病证、任何一条治法都能被放到它该在的位置上。这也是为什么本章一个病证都不细讲：讲了病证，注意力就会跑向病证；不讲，注意力只能留在坐标上。</p></div></div>
+  <div class="slide-inner"><div class="kicker">正文：定义、地界、源流与读法</div>
+                <div class="compact"><p>「同病异治」「异病同治」这两句话常被当成口号，其实它有可核的判据：<strong>证同则治同，病异则方异</strong>。第 9 章数出六张方跨病复用（归脾汤七处四病），第 10 章数出零张——不是第 10 章的病更特殊，是那五个病各说一套运动学语言，同证的场合根本没有出现。一句口号的适用面，由底本里实际出现的跨病方数量给出，不由口号本身给出。</p>
+<p>同理，「理法方药一线贯通」在绪论里是一句话，在各论里是一组结构：第 9 章的治法分并贯、主辅、先后三型，第 10 章分病程轴、贯穿加顺序、时间二分、比例调整、病性二分五型。贯通的具体形态就是这些层次——一条链只能表示先后，表示不了并贯与主辅。读绪论时把这句话记住，读到各论时把它拆开，这一章的训练才算完成。</p></div></div>
   <div class="slide-foot"><span>19 / 21</span><span>body</span></div>
 </section>
 <section class="slide" data-i="19">
   <div class="slide-inner"><div class="kicker">代价与边界</div>
-                <div class="compact"><ul><li><strong>引文是教材正文，不是经典。</strong> 本章引用格式为「教材·中医内科学·第N章·N.M」。教材引《素问》《伤寒论》《金匮要略》的地方，是教材的转述与节引；要引经典原文，须回原书核对，本书的引文门管不到那一层。</li><li><strong>字数与词频只描述写法，不描述难度。</strong> 三节均分说明教材不是平均用力，而是三块互相咬合；它不说明 1.1 比 1.3 更重要。词表固定在 <code>code/main.js</code> 里，可复算，不可外推。</li><li><strong>源流是压缩。</strong> 一节装不下真实历史，本章只留「体例形成」与「争鸣与建制」两条线索。丢掉的是学派人名、年代细节、师承关系与争论过程。</li><li><strong>只给名字，不给值。</strong> 本章提到病证名、方名、书名，一律不给剂量、不给疗程、不给疗效数据。凡需数值，另立数据层、另立来源与校验，并明确标注不从本书推。</li><li><strong>6 个小节不是 6 个知识点。</strong> 它们是一条链上的 6 段，逐条落位是为了保证没有一段被跳过，不是为了凑数。</li><li><strong>边界声明</strong>：本章只解释教材的学科界定、范围、源流与学习路径，<strong>不写量值、不作诊断、不作证候判定、不作疗效与优越性断言，不构成诊断与用药依据</strong>；剂量与用法照底本，任何个体的诊治决策须由具备资质的人员依现行法律法规与规范、以现行教材与临床指南为依据作出。</li></ul></div></div>
+                <div class="compact dense"><ul><li><strong>引文是教材正文，不是经典。</strong> 本章引用格式为「教材·中医内科学·第N章·N.M」。教材引《素问》《伤寒论》《金匮要略》的地方，是教材的转述与节引；要引经典原文，须回原书核对，本书的引文门管不到那一层。</li><li><strong>字数与词频只描述写法，不描述难度。</strong> 三节均分说明教材不是平均用力，而是三块互相咬合；它不说明 1.1 比 1.3 更重要。词表固定在 <code>code/main.js</code> 里，可复算，不可外推。</li><li><strong>源流是压缩。</strong> 一节装不下真实历史，本章只留「体例形成」与「争鸣与建制」两条线索。丢掉的是学派人名、年代细节、师承关系与争论过程。</li><li><strong>只给名字，不给值。</strong> 本章提到病证名、方名、书名，一律不给剂量、不给疗程、不给疗效数据。凡需数值，另立数据层、另立来源与校验，并明确标注不从本书推。</li><li><strong>6 个小节不是 6 个知识点。</strong> 它们是一条链上的 6 段，逐条落位是为了保证没有一段被跳过，不是为了凑数。</li><li><strong>边界声明</strong>：本章只解释教材的学科界定、范围、源流与学习路径，<strong>不写量值、不作诊断、不作证候判定、不作疗效与优越性断言，不构成诊断与用药依据</strong>；剂量与用法照底本，任何个体的诊治决策须由具备资质的人员依现行法律法规与规范、以现行教材与临床指南为依据作出。</li></ul></div></div>
   <div class="slide-foot"><span>20 / 21</span><span>boundary</span></div>
 </section>
 <section class="slide" data-i="20">

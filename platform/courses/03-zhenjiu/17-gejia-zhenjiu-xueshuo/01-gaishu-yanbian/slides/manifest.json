@@ -1,6 +1,6 @@
 {
   "chapter": "01-gaishu-yanbian",
-  "slideCount": 14,
+  "slideCount": 27,
   "segmentCount": 8,
   "slides": [
     {
@@ -60,16 +60,81 @@
     },
     {
       "n": 12,
+      "segment": 6,
+      "chars": 406
+    },
+    {
+      "n": 13,
+      "segment": 6,
+      "chars": 380
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 291
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 335
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 336
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 300
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 380
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 415
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 389
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 344
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 414
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 354
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 149
+    },
+    {
+      "n": 25,
       "segment": 7,
       "chars": 370
     },
     {
-      "n": 13,
+      "n": 26,
       "segment": 7,
       "chars": 99
     },
     {
-      "n": 14,
+      "n": 27,
       "segment": 8,
       "chars": 52
     }

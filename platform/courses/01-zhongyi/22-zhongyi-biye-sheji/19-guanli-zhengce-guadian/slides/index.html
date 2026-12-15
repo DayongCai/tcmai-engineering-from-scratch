@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 19 章 · 管理系·案例三：政策条文挂点——中医药政策的可检索合规库 · 幻灯片</title>
+<title>第 19 章 · 条文没登记来源，挂上去也是无出处 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,108 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 19 章 · 管理系·案例三：政策条文挂点——中医药政策的可检索合规库</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 19 章 · 条文没登记来源，挂上去也是无出处</h1></div>
+  <div class="slide-foot"><span>1 / 16</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「方技者，皆生生之具」——教材·第19章·19.1（《汉书·艺文志·方技略》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「法者，天下之程式也，万事之仪表也」——《管子·明法解》</blockquote></div>
+  <div class="slide-foot"><span>2 / 16</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">政策条文按五级骨架挂点，哪些条款挂不上？挂不上说明什么？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">政策文本 0 条入库、挂点覆盖率 ＝ 0 ÷ 0；而补源登记至少三项：发文机关、文号、文件校验值。可复算的判据是「已登记文书数 ÷ 计划纳入数」。未登记就落条文，等于每一句引文都没有出处，检索得再准也无法核。</p></div>
+  <div class="slide-foot"><span>3 / 16</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（医院合规岗与管理部门要能按条查政策，而不是靠记忆与转发）+ 知识积累（五级骨架 schema 已在库，挂点规则可直接套用）</p></div>
+  <div class="slide-foot"><span>4 / 16</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/19-guanli-zhengce-guadian
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：先立登记，再谈挂点</div>
+                <div class="compact dense"><p>本章的命题是：<strong>政策条文按五级骨架挂点，哪些条款挂不上，挂不上说明什么</strong>。命题看似关于分类，实际第一道关是补源：没有原文，就没有条文；没有登记，就没有出处。</p>
+<p>现状与登记字段摆清：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>状态</th><th>说明</th></tr></thead><tbody><tr><td>五级骨架</td><td>已入库</td><td>层级可读</td></tr><tr><td>政策全文</td><td>0 条</td><td>需外部补源</td></tr><tr><td>已登记文书</td><td>0 份</td><td>待建</td></tr><tr><td>登记字段</td><td>至少 3 项</td><td>机关／文号／校验值</td></tr><tr><td>覆盖率</td><td>0 ÷ 0</td><td>不可算</td></tr><tr><td>未挂清单</td><td>待建</td><td>挂点后产出</td></tr></tbody></table></div>
+<p>登记三项各有作用。发文机关解决「谁定的」，文号解决「哪一份」，校验值解决「是不是同一版」。三者缺一，条文就可能在两年后变成「某文件说过」，而无法回查。政策类资料的麻烦正在于此：文件会被修订、废止、替换，若不记校验值，读者拿到的可能是旧版。</p>
+<p>所以本章的顺序是<strong>先登记、再落条文、最后挂点</strong>。三步不能颠倒。常见做法是先抓条文、后补登记，结果条文抓了一堆，来源记不清，最后只能整批丢弃重来。宁可慢一步，不要返工一遍。</p></div></div>
+  <div class="slide-foot"><span>5 / 16</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：先立登记，再谈挂点</div>
+                <div class="compact"><p>挂不上这件事要正面处理。政策条文里有大量「监督管理」「组织实施」类条款，它们不属于诊疗、也不属于药事，硬挂进某个分支会让知识树失真。正确做法是保留「未挂」这一类，并在报告里说明未挂的原因。未挂清单不是失败清单，是边界清单。</p>
+<p>覆盖率在此前不可报。0 ÷ 0 既不是 0% 也不是 100%，是「还没有可算的对象」。这一条与第 10 章同理，但本章更严：不仅条文未建，连原文都未入。开题时若写「覆盖率可达八成」，等于承诺了一件没有分母的事。</p></div></div>
+  <div class="slide-foot"><span>6 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>纳入清单（文件名／机关／文号）、登记模板、挂点规则</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>已登记文书不少于计划半数、首批条文表、校验值</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>挂点表、未挂清单、挂点规则说明</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>登记表、条文表、挂点表、未挂清单、复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>开题要交纳入清单，而不是「打算找一些政策」。清单里每份文件写清名称、发文机关、文号、获取渠道。写不出获取渠道的，等于没有这份文件，不能进清单。清单规模不必大，十份以内即可，关键是每份都能拿到全文。</p>
+<p>分工上，文件选取由导师确认，登记与切条由学生做，校验值由教学秘书复核。校验值为什么要复核？因为它是最容易被跳过的字段：复制一个文件、改个名字，校验值就不同了。复核一次，能拦住「同名不同版」这类错误。</p></div></div>
+  <div class="slide-foot"><span>7 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><p>中期要交的是「已登记不少于计划半数」。这个要求看起来是进度指标，实际是风险控制：登记做完一半，就能看出补源是否可行；若一半都拿不到，剩下的一半大概率也拿不到，应及时缩小范围而不是硬撑。</p>
+<p>预答辩要交未挂清单。清单里每条写清：条文首句、拟挂层级、未挂原因。原因分三类：骨架无对应分支、条文跨多分支、条文属程序性规定。三类处置不同，不能混成「挂不上」三个字。</p>
+<h3 id="登记表长什么样">登记表长什么样</h3>
+<p>登记表建议五列：文件名、发文机关、文号、发布日期、校验值。五列之外可加「获取渠道」与「备注」，但前五列必填。缺任何一列，这份文件就不算登记完成。</p>
+<p>填表时最容易出错的是文号。政策文号有固定格式（机关简称＋年份＋序号），手抄容易漏字或多字。处置办法是照抄原文，不做任何规范化；规范化留给后续处理，登记阶段只求与原文件一致。</p>
+<p>校验值建议取前八位即可，够用且便于人工比对。全值太长，写在表里反而没人看；前八位足以区分同名不同版，也能在复核时快速对上。</p></div></div>
+  <div class="slide-foot"><span>8 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact dense"><p>移交层判据四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>登记可查</td><td>每份文件五列齐全</td><td>抽三份核</td></tr><tr><td>条文可溯</td><td>每条有文书与文号</td><td>抽五条回查</td></tr><tr><td>挂点可读</td><td>每条有路径与层级</td><td>抽五条看</td></tr><tr><td>未挂有因</td><td>每条有原因分类</td><td>清单可数</td></tr></tbody></table></div>
+<p>评分维度（教学设定）：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「建政策库」</td><td>有登记判据</td><td>预写未挂类型</td></tr><tr><td>补源可核</td><td>25%</td><td>文件说不清</td><td>五列齐全</td><td>校验值可复核</td></tr><tr><td>挂点可复跑</td><td>20%</td><td>手工逐条点</td><td>规则可重跑</td><td>错挂可归因</td></tr><tr><td>评价完整</td><td>15%</td><td>不报未挂</td><td>未挂有分类</td><td>边界可读</td></tr><tr><td>移交可用</td><td>25%</td><td>只交条文</td><td>表＋规则</td><td>附登记与复跑</td></tr></tbody></table></div>
+<p>「补源可核」与「移交可用」各占 25%，因为这一章的两件实体产出就是登记表与挂点表。前者证明来源可靠，后者证明分类可用。两件都齐，才算交付；只有一件，只能算半成品。</p></div></div>
+  <div class="slide-foot"><span>9 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact"><p>评分时通常抽三份文件核校验值、抽五条条文回查文号。抽得动，说明表是真的；抽不动，说明表是编的。这个动作很土，但它是唯一能区分「做过」与「看起来做过」的办法。</p></div></div>
+  <div class="slide-foot"><span>10 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact dense"><p>条文台账建议八列：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>文书号</td><td>登记表序号</td><td>D-003</td></tr><tr><td>条文号</td><td>文内条序</td><td>第十二条</td></tr><tr><td>条文首句</td><td>前二十字</td><td>（首句）</td></tr><tr><td>挂点路径</td><td>五级路径</td><td>机构／人员／…</td></tr><tr><td>层级</td><td>第几级</td><td>3</td></tr><tr><td>挂点方式</td><td>人工／规则</td><td>人工</td></tr><tr><td>状态</td><td>已挂／未挂</td><td>已挂</td></tr><tr><td>未挂原因</td><td>三类之一</td><td>跨多分支</td></tr></tbody></table></div>
+<p>「文书号」而不是「文件名」，是为了与登记表对齐。文件名可能重复（同名文件不同年份），文书号是本章赋的唯一编号，回查时不会有歧义。</p>
+<p>复算口径两条：登记完成率 ＝ 已登记份数 ÷ 纳入清单份数；挂点率 ＝ 已挂条数 ÷ 条文总数。第二条在条文总数为 0 时不计算，写「不可算」。</p></div></div>
+  <div class="slide-foot"><span>11 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>无登记落条</td><td>引文查不到出处</td><td>登记先行</td></tr><tr><td>同名不同版</td><td>两条引文对不上</td><td>校验值登记</td></tr><tr><td>硬挂程序条款</td><td>监督条款挂进诊疗</td><td>保留未挂类</td></tr><tr><td>覆盖率虚报</td><td>0/0 写成百分比</td><td>写不可算</td></tr><tr><td>条文断章</td><td>只取半句</td><td>保留首句与条序</td></tr></tbody></table></div>
+<p>第三条要展开。程序性条款（如「各级主管部门应当加强领导」）不属于任何业务分支，硬挂会让知识树出现一个「什么都装」的分支，久而久之失去区分力。保留未挂，等于承认骨架的边界；硬挂，等于把边界藏起来。</p>
+<p>第五条也值得说。政策条文常以「款」为单位，一句里可能包含两个规范。只取半句，挂点就会偏向其中一半。处置办法是切到「条」为止，不切到「句」；一条一挂，长条可标「跨多分支」，不强拆。</p>
+<p>八条考核项：</p></div></div>
+  <div class="slide-foot"><span>12 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><ul><li>[ ] 能报出「原文 0 条、覆盖率不可算」的现状；</li><li>[ ] 能说出登记三项各解决什么问题；</li><li>[ ] 能交出不少于计划半数的登记表；</li><li>[ ] 能抽三份核校验值；</li><li>[ ] 能说出三类未挂原因；</li><li>[ ] 能抽五条回查文号与条序；</li><li>[ ] 能说明为何不硬挂程序条款；</li><li>[ ] 能说明补源前不报覆盖率。</li></ul>
+<p>登记表还要解决一个现实问题：同一份文件可能有多个发布渠道（官网、公报、转载）。三处的文本可能一字不差，也可能有细微差异。处置办法是选一个权威渠道作为「正本」，其余只作参考，并在备注里写清正本渠道。这样校验值只需记一次，复核时也不会拿转载版去对正本。</p>
+<p>选正本的原则很简单：发布机关的官方渠道优先，其次是国家层面的公报，最后才是转载。原则写进登记模板的说明，后续补源的人就不必每次重新判断。</p>
+<h3 id="政策库最怕的是-过期还对得上">政策库最怕的是「过期还对得上」</h3></div></div>
+  <div class="slide-foot"><span>13 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><p>政策文件会修订、废止、被新文件替代。库里的条文若不同步，会出现一种很难发现的错误：条文与挂点都对得上，但它引的是一份已经失效的文件。检索时看不出问题，使用者照着做才发现依据没了。</p>
+<p>防这种错误的办法是给每份文书加「状态」列：现行、修订、废止。状态不是一次填完的，要定期核。核的频率不必高，一学期一次即可；但必须有，否则库会慢慢变成历史档案。</p>
+<p>状态一变，挂点表也要跟着标。已废止文件下的条文保留，但标注「仅作历史参考」，不再参与「现行有效条文」的统计。这个区分让库既保留沿革，又不误导当下使用。</p></div></div>
+  <div class="slide-foot"><span>14 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>政策原文需外部补源，本库不含全文；补源必须先登记再落条文，未登记的条文不得进入挂点表；</li><li>五级骨架为既有约定，政策条文的分支映射为本章判断，非官方分类；</li><li>政策会修订与废止，登记表须记录版本与校验值，旧版条文须标注状态，不得与新版本混用；</li><li>商业侧按本库实例：管理部门与医院合规岗客群 60 家、取带中位 22.5% 对应 14 家、客单 30,000 元，三年收入 540,000 元，回本 36.2 个月——恰在窗口边缘，说明该产品属项目制而非订阅制；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成法律意见、政策解释、合规结论或商业承诺；条文引用须以正式发布文本为准。</li></ol></div></div>
+  <div class="slide-foot"><span>15 / 16</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>16 / 16</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

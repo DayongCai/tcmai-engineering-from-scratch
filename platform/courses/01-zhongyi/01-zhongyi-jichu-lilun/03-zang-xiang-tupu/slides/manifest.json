@@ -1,66 +1,66 @@
 {
   "chapter": "03-zang-xiang-tupu",
   "slideCount": 12,
-  "segmentCount": 12,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 22
+      "chars": 32
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 19
+      "chars": 53
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 78
+      "chars": 108
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 62
+      "chars": 101
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 15
+      "chars": 1856
     },
     {
       "n": 6,
-      "segment": 6,
-      "chars": 163
+      "segment": 5,
+      "chars": 1026
     },
     {
       "n": 7,
-      "segment": 7,
-      "chars": 1164
+      "segment": 6,
+      "chars": 1286
     },
     {
       "n": 8,
-      "segment": 8,
-      "chars": 442
+      "segment": 7,
+      "chars": 1722
     },
     {
       "n": 9,
-      "segment": 9,
-      "chars": 145
+      "segment": 8,
+      "chars": 1021
     },
     {
       "n": 10,
-      "segment": 10,
-      "chars": 159
+      "segment": 9,
+      "chars": 573
     },
     {
       "n": 11,
-      "segment": 11,
-      "chars": 104
+      "segment": 10,
+      "chars": 367
     },
     {
       "n": 12,
-      "segment": 12,
+      "segment": 11,
       "chars": 52
     }
   ]

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 4 章 · 诊断与辨证：把「期量色质」变成四栏 · 幻灯片</title>
+<title>第 4 章 · 四诊不是四个动作，是把「期量色质」填进四栏 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,31 +59,207 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 4 章 · 诊断与辨证：把「期量色质」变成四栏</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 4 章 · 四诊不是四个动作，是把「期量色质」填进四栏</h1></div>
+  <div class="slide-foot"><span>1 / 29</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「二七而天癸至，任脉通，太冲脉盛，月事以时下」——教材·第4章·4.1.1（《素问·上古天真论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「先审小腹痛与不痛，以征恶露之有无；次审大便通与不通，以征津液之盛衰；再审乳汁行与不行，以征胃气之充馁。」——《医宗金鉴·妇科心法要诀》（教材·第 4 章·4.2.3 引）</blockquote></div>
+  <div class="slide-foot"><span>2 / 29</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">妇科四诊与内科最大的差别在<strong>问诊第一句</strong>：不是「哪儿不舒服」，而是「多大年纪、月经什么时候来的」。教材把「问年龄与月经史」定为最紧要，因为同一句「月经不调」在 15 岁、30 岁、48 岁是三件事。学生常犯的错是直接进入症状描述，跳过年龄与周期，于是所有辨证都悬空。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章 6 单元 7,741 汉字里，「证候表现」189 次居三组之首，「病机」128 次居次，「病因」仅 28 次；189÷128≈1.48。四个观察面则全部偏低：肾 36、肝脾 18、冲任 11、胞宫 9。复算：按 <code>units.json</code> 第 4 章各单元 <code>prose</code> 与 <code>views</code>／<code>levels</code> 词表计数。这组数正好画出诊断章的形状——<strong>采集的是表现，不是机理</strong>。病机章（第 3 章）的比值是 253∶79，本章反过来，说明四诊的输出必须是可比较的字段，而不是一段机理叙述。四轴皆低还有一个后果：诊断章不能靠「肾虚／肝郁」这类标签收尾，必须落到具体栏目。（三组＝病机／病因／证候表现；四个观察面＝肾／肝脾／冲任／胞宫）</p></div>
+  <div class="slide-foot"><span>3 / 29</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（妇科的症状谱窄而重叠：「出血」「腹痛」「带下多」三个词能覆盖大半病证，只能靠时相与量色质区分）+ 知识积累（本章 6 单元、7,741 字，<strong>证候表现 189</strong> 居三辨首位、肾 36 居四位面首位；引书仅 3 部 3 次——本章几乎全是操作规范，不是引经据典的章）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（同一个「量多」，色淡质稀指向气虚、色深质稠指向血热，单看量无法定性，必须两栏同看）＋知识积累（期量色质、带下量色质味、产后三审、癥瘕部位性质四套判据分散在问诊、望诊、切诊三处，不并成表就无法在诊室里逐项走完）</p></div>
+  <div class="slide-foot"><span>4 / 29</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/04-zhenduan-bianzheng
-node code/main.js
-node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、四诊在妇科的取法</div>
+                <div class="compact"><p><strong>问诊居首，因为妇科的关键信息几乎全在时间轴上。</strong> 教材给的顺序是：先问年龄，再问月经史，再问带下，再问孕产，最后问既往、家族与境遇。</p>
+<p>问年龄不是问岁数，是问阶段：青春期肾气初盛、天癸始至、冲任方通，病多在初潮迟、稀发、闭经、痛经；育龄期气血充盛而数伤于血、情志易郁，病多在月经不调、带下、癥瘕、不孕；围绝经期肾气渐衰、天癸将竭，病多在绝经前后诸证，同时要警惕癥瘕与恶性病变。<strong>同一个症状落在三个阶段的含义不同，这是问诊的第一个分叉。</strong></p>
+<p>问月经史要问全七项：初潮年龄、周期、经期、经量、经色、经质、有无血块；再加经前经后的伴随（乳胀、腹痛、腰酸、头痛、泄泻）与末次月经。教材给的异常门槛是周期短于 21 日或长于 35 日、经期短于 3 日或长于 7 日（教材原值）。还有一问常被漏掉：<strong>病发于经前、经期还是经后</strong>——同一个痛经，痛在经前多实，痛在经后多虚。</p></div></div>
+  <div class="slide-foot"><span>5 / 29</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、四诊在妇科的取法</div>
+                <div class="compact"><p>问带下问四项：量、色、质、气味，加两项兼症（阴痒灼痛、小腹腰骶）。色白质稀无臭多脾虚肾虚，色黄质稠臭秽多湿热，赤白相兼多热伤血络，五色杂下恶臭须警惕湿毒重证。</p>
+<p>问孕产问五件：孕产次（孕—产—流产，教材要求如实记录）、妊娠结局与分娩方式、产时产后有无大出血与感染、哺乳情况、避孕与宫腔操作史。多次人流与反复堕胎耗肾精、伤胞宫冲任，可致月经失调、宫腔粘连、继发不孕。</p>
+<p><strong>望诊看的是「色与质」，不是「像什么病」。</strong> 望神色：阴血暴脱者见面色苍白、冷汗淋漓、神情淡漠，为血脱气亡之危候。望色：淡白无华属血虚，萎黄属脾虚，晦黯属肾虚或血瘀，颧红属阴虚内热，青紫属寒凝气滞。望形态：肥而松软多痰湿，瘦而干燥多阴血不足，发育迟缓、第二性征不显多肾气不足——这一条常指向原发性闭经。望月经与恶露看色质，望带下看色质量。</p></div></div>
+  <div class="slide-foot"><span>6 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、四诊在妇科的取法</div>
+                <div class="compact"><p>舌诊是本章最密的一段。舌质辨虚实：淡白属气血两虚，淡胖有齿痕属脾肾阳虚，鲜红属实热，嫩红少津属虚热，紫黯或有瘀点属血瘀（淡紫而润属寒凝，紫而干属热盛伤津）。舌苔辨邪之浅深：白滑属寒湿，白腻属痰湿，黄腻属湿热，剥脱无苔属阴血亏虚之重候。<strong>质定虚实之本，苔明兼邪之标</strong>，两者合参才算看完。</p>
+<p><strong>闻诊听声音、嗅气味。</strong> 语音低微属气虚，洪亮气粗属实热，时时叹息属肝郁。气味一项在妇科最实用：带下气腥属寒湿、臭秽属湿热、恶臭属湿毒；恶露臭秽伴发热腹痛属感染邪毒。<strong>气味之辨须先排除卫生用品与衣物污染的干扰</strong>，否则十有八九误判。</p></div></div>
+  <div class="slide-foot"><span>7 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、四诊在妇科的取法</div>
+                <div class="compact"><p><strong>切诊取脉与按腹。</strong> 月经将至或经期脉多滑利，妊娠脉多滑数、尺脉按之不绝望，产后脉多虚缓。脉沉迟属寒、数属热、细弱属气血亏、涩属血瘀、弦属肝郁或寒凝、芤属失血、微欲绝属血脱气亡。按腹辨软硬与压痛：喜按喜温属虚寒，拒按固定属瘀血或实邪；包块固定不移属癥（多血瘀痰凝），时聚时散推之可移属瘕（多气滞）。按肌肤辨浮肿：按之凹陷不起为水肿，按之即起为气肿。</p></div></div>
+  <div class="slide-foot"><span>8 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、四栏与三审：把表现压成可比字段</div>
+                <div class="compact dense"><p>月经病只有四栏，但每栏有确定的取值。下表为本章的归纳（教材原文散在 4.2.1）。</p>
+<div class="table-wrap"><table><thead><tr><th>栏</th><th>取值</th><th>指向</th></tr></thead><tbody><tr><td>期</td><td>先期（提前 7 日以上、连续两个周期）、后期（延后 7 日以上）、先后无定期</td><td>先期多气虚或血热；后期多血虚、肾虚、寒凝、气滞；无定期多肝郁或肾虚</td></tr><tr><td>量</td><td>过多、过少</td><td>过多多气虚或血热；过少多血虚、肾虚、血瘀、痰湿</td></tr><tr><td>色</td><td>鲜红／深红、淡红、黯红、紫黯</td><td>鲜深属热，淡属虚，黯属瘀，紫黯属寒凝或气滞血瘀</td></tr><tr><td>质</td><td>稠黏、清稀、夹块</td><td>稠属热属实，稀属虚属寒，夹块属瘀；块下痛减则瘀象更明</td></tr></tbody></table></div>
+<p>四栏必须<strong>两两合看</strong>，因为单栏都有歧义：量多而色淡质稀属气虚，量多而色红质稠属血热；量少而色淡质稀属血虚，量少而色黯夹块属血瘀。教材把这叫「四者合参互证」。</p></div></div>
+  <div class="slide-foot"><span>9 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、四栏与三审：把表现压成可比字段</div>
+                <div class="compact"><p>带下另立四栏：量（多或少皆可为病，少而阴道干涩属肝肾阴亏）、色（白／黄／赤／青／五色杂下）、质（清稀／稠黏如涕如脓／夹血丝／米泔样）、味（腥／臭秽／恶臭）。<strong>带下的「量少」最容易被漏</strong>——教材明写「量少或全无而阴道干涩者亦属病」。</p>
+<p>产后不设四栏，设三审：<strong>先审小腹痛与不痛，以征恶露之有无；次审大便通与不通，以征津液之盛衰；再审乳汁行与不行，以征胃气之充馁。</strong> 痛而喜按属虚、刺痛拒按属瘀；便秘属血虚津亏；乳汁不行而乳房胀痛属肝郁，乳汁清稀而乳房柔软属气血虚。</p>
+<p>杂病以癥瘕为代表，辨两件事：<strong>部位</strong>（小腹正中多胞宫之病，两侧少腹多胞脉之病）与<strong>性质</strong>（质软、活动、生长缓慢多良性；坚硬如石、固定、迅速增大，或伴消瘦低热腹水，须先排恶性）。</p></div></div>
+  <div class="slide-foot"><span>10 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、成组判据与必转红线【教学设定】</div>
+                <div class="compact"><p>单栏不定证，成组才定。下表为本章教学设定。</p>
+<div class="table-wrap"><table><thead><tr><th>判为</th><th>成立需</th><th>不成立</th></tr></thead><tbody><tr><td>气虚</td><td>量多＋色淡质稀＋神疲气短舌淡</td><td>只有量多</td></tr><tr><td>血热</td><td>量多＋色深红质稠＋舌红脉数</td><td>只有色红</td></tr><tr><td>血瘀</td><td>色紫黯有块＋块下痛减＋舌紫黯脉涩</td><td>只有血块</td></tr><tr><td>湿热下注</td><td>带下色黄质稠＋臭秽＋舌红苔黄腻</td><td>只有量多</td></tr><tr><td>胎动不安</td><td>腰酸腹痛＋小腹下坠＋少量流血</td><td>只有少量流血而无腰腹症</td></tr><tr><td>瘀阻胞宫（癥）</td><td>固定包块＋痛有定处＋舌紫黯</td><td>时聚时散（属瘕，气滞）</td></tr></tbody></table></div>
+<p><strong>必转红线【教学设定】</strong>——识别即转，转诊先于辨证：</p></div></div>
+  <div class="slide-foot"><span>11 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、成组判据与必转红线【教学设定】</div>
+                <div class="compact"><ol><li>停经后突发下腹剧痛、阴道流血、肛门坠胀，甚则面白晕厥（异位妊娠破裂）——立即转急诊。</li><li>阴道大量出血伴头晕心慌、面白冷汗、脉微欲绝（血脱气亡）。</li><li>妊娠期流血增多、腹痛加剧，胎堕难留之势已成——按堕胎小产处理，不再安胎。</li><li>妊娠期眩晕、烦躁，甚则抽搐昏迷（子晕、子痫）。</li><li>带下五色杂下、恶臭，或绝经后带下恶臭。</li><li>绝经后阴道流血。</li><li>癥块坚硬固定、迅速增大，伴消瘦低热腹水。</li><li>育龄妇女突发一侧下腹剧痛伴恶心呕吐、肛门坠胀（囊肿扭转或破裂）。</li></ol>
+<p>八条的共同点：<strong>它们都由「一个症状」触发，不需要成组。</strong> 成组判据用于定性，红线用于分流，两者不冲突——红线优先。</p></div></div>
+  <div class="slide-foot"><span>12 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>诊断的产出不是病名，是<strong>一句能立法的判断</strong>：病位（肝／脾／肾／冲任／胞宫）＋病性（寒热虚实）＋当前段位。教材的路径是「四诊合参，审证求因，抓住主症，参合兼症，明辨病位与病性，方能立法遣方」。落到操作上，四栏与三审只是取证，取证之后必须收敛成一句，否则四栏读得再细也不产生动作。</p>
+<p>七栏记录，把四栏压成一行、把红线单列一栏：</p>
+<div class="table-wrap"><table><thead><tr><th>字段</th><th>记什么</th><th>例</th></tr></thead><tbody><tr><td>四栏</td><td>期／量／色／质各一句</td><td>先期；量多；色深红；质稠</td></tr><tr><td>兼症</td><td>疼痛性质时间部位、乳胀、泄泻、头痛</td><td>经前乳胀、经行第 1 天小腹灼痛</td></tr><tr><td>舌脉</td><td>舌质、舌苔、脉象</td><td>舌红苔黄，脉数</td></tr><tr><td>病位</td><td>肝／脾／肾／冲任／胞宫</td><td>肝（郁久化火）</td></tr><tr><td>病性</td><td>寒热虚实</td><td>实热</td></tr><tr><td>红线筛查</td><td>八条逐条打勾，未查写「未查」</td><td>全阴性</td></tr><tr><td>转诊</td><td>转与不转，转则写去向</td><td>不转</td></tr></tbody></table></div>
+<p><strong>四种失效模式。</strong></p></div></div>
+  <div class="slide-foot"><span>13 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p><strong>一、把生理当病理。</strong> 经间期蛋清样带下、经前期乳胀、初潮后一两年周期不规律、产后恶露由血性转浆液——都是教材写在生理段的。把带下量多一律按湿热治，是这一类的典型。检查办法：追问「教材把它写在哪一节」。</p>
+<p><strong>二、周期不分期。</strong> 同一组四栏在不同段位含义不同：经前乳胀属肝郁、经后腹痛属血虚、经间期出血属阴虚或湿热。不分段位，四栏会被读成一张静态照片。检查办法：记录里有没有「第几天」。</p>
+<p><strong>三、以调经代替查因。</strong> 四栏读得再准，也读不出宫腔粘连、生殖道畸形、甲状腺疾病、妊娠。教材在问诊一节专门列了既往史与手术史，就是为此。检查办法：初诊记录里有没有「已排除」三个字。</p>
+<p><strong>四、延误转诊。</strong> 把八条红线中的任何一条写成「先观察」。它最难自查，因为四栏确实可以填满，填满之后人容易以为已经掌握病情。</p>
+<h3 id="四栏与周期的对齐-同一栏在四段的不同读法">四栏与周期的对齐：同一栏在四段的不同读法</h3></div></div>
+  <div class="slide-foot"><span>14 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>四栏（期、量、色、质）如果只在一次就诊里读，读出的是一张静态照片；与周期对齐，才读得出这一段在做什么。对齐的办法是「一栏问两遍」：一遍问它的绝对值，一遍问它与上一段相比的变化。</p>
+<p>以「量少」为例。绝对值是「这次少于二十毫升」；对齐之后要问：是行经第一日就少，还是先多后少？经后期是否一直少？经间期有无出血？三种情况指向三个方向——第一日就少多为血海空虚，先多后少多为瘀阻未净，经间期出血另属他病。<strong>同一栏，对齐的方式不同，结论不同。</strong></p>
+<div class="table-wrap"><table><thead><tr><th>栏</th><th>绝对值问法</th><th>对齐问法</th><th>对齐后才分得出的方向</th></tr></thead><tbody><tr><td>期</td><td>提前／延后几日</td><td>与上一周期比、连续几个周期</td><td>偶发波动 vs 已成规律</td></tr><tr><td>量</td><td>多／少</td><td>第几天最多、先多后少还是先少后多</td><td>血海空虚 vs 瘀阻未净</td></tr><tr><td>色</td><td>鲜／淡／黯</td><td>初、中、末三段各是什么色</td><td>由淡转深属常，全程淡属虚</td></tr><tr><td>质</td><td>稀／稠／块</td><td>块在何时下、下后痛减否</td><td>瘀在行经 vs 瘀在经后</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>15 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>对齐还有一个横切的做法：<strong>把「经前、经期、经后」当成三个独立窗口各记一行。</strong> 教材的许多证型正是按这三个窗口分的（经前乳胀属肝郁、经行腹痛属寒凝或气滞、经后腹痛属血虚）。一次就诊若能分窗口问，四栏的信息量会翻倍。</p>
+<h3 id="望闻切的-可复述化-把舌脉写成可核对的一句">望闻切的「可复述化」：把舌脉写成可核对的一句</h3>
+<p>四诊里最容易失真的不是问诊，是望、闻、切。原因不是它们不准，而是它们难以复述：不同人说「舌淡」「脉弦」，指的未必是同一件事。可复述化的办法是「一个形容词配一个可核对的依据」。</p>
+<div class="table-wrap"><table><thead><tr><th>诊</th><th>常见说法</th><th>可复述成</th><th>为什么这样写</th></tr></thead><tbody><tr><td>望色</td><td>面色萎黄</td><td>面色黄而少华、唇甲色淡</td><td>「萎黄」歧义大，唇甲可复核</td></tr><tr><td>望舌质</td><td>舌淡</td><td>舌质淡白、比下唇色浅</td><td>有对照物，便于前后比较</td></tr><tr><td>望舌苔</td><td>苔黄腻</td><td>苔黄、厚、拭之不去</td><td>分色、厚、去留三层</td></tr><tr><td>闻气味</td><td>带下臭秽</td><td>气味刺鼻、洗后仍存</td><td>排除卫生用品干扰</td></tr><tr><td>切脉</td><td>脉弦</td><td>脉端直、按之如按琴弦</td><td>描述指下感觉，不套病名</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>16 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>表里每一条都做了同一件事：把「结论词」换成「依据＋结论」。这不是否定结论词，而是让结论能被第二个人复核。教材的舌诊段落之所以写得密，正是因为它用的是依据而不是标签；读的时候若只记标签，就把最可复核的部分丢了。</p>
+<p>还有一条要注意：<strong>望闻切的价值在「否定」多于「肯定」。</strong> 舌淡胖有齿痕，能相当可靠地否掉「实热」；脉细弱，能相当可靠地否掉「实」。而「舌红即热」「脉弦即肝郁」这类肯定式推断，可靠性低得多。四诊合参的本意，是先靠几诊一起排除，再在剩下的方向里选。</p>
+<h3 id="带下四栏与月经四栏的互借">带下四栏与月经四栏的互借</h3>
+<p>带下与月经各有一套四栏，两套栏目的名字不同，结构却一样：都是「量、色、质」加一个「时」。互借的规矩是<strong>借栏目、不借结论</strong>。</p>
+<p>月经的四栏借到带下，可以多问一句「与经间期比是增是减」；带下的四栏借到月经，可以多问一句「质地是稀是稠、有无气味」。两套栏目合起来，能把「分泌物异常」与「出血异常」分开——这是诊室里最常见的混淆。</p></div></div>
+  <div class="slide-foot"><span>17 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>情形</th><th>用哪套栏</th><th>要补的那一问</th></tr></thead><tbody><tr><td>经间期出血</td><td>月经四栏＋带下时点</td><td>出血与带下拉丝是否同时</td></tr><tr><td>赤白带下</td><td>带下四栏＋月经量色</td><td>血是混在带下里，还是单独流出</td></tr><tr><td>产后恶露</td><td>带下四栏＋产后天数</td><td>色由红转浆再转白是否按段</td></tr><tr><td>妊娠期分泌物</td><td>带下四栏＋孕周</td><td>有无腹痛、有无流血</td></tr></tbody></table></div>
+<p>互借的边界是：<strong>不能拿带下的「湿热」结论去定月经的病性，也不能拿月经的「虚寒」结论去定带下的病性。</strong> 两套栏目的取值可以互相参照，病性必须各按各的成组判据来定。</p>
+<h3 id="三审的时点判据-产后第几天问什么">三审的时点判据：产后第几天问什么</h3>
+<p>产后三审（腹痛、大便、乳汁）在教材里是一组固定问句，但它的读法随时点变。同一个「小腹痛」，产后第一日多是宫缩痛，第三日要想到瘀阻，第十日要想到感染或残留；同一个「大便不通」，产后一三日多属津亏，日久则要想到气虚推动无力。</p></div></div>
+  <div class="slide-foot"><span>18 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>产后天数</th><th>三审的重心</th><th>一个要补的问</th></tr></thead><tbody><tr><td>一至三日</td><td>腹痛（宫缩 vs 瘀）、恶露量</td><td>出血量与速度</td></tr><tr><td>四至十日</td><td>恶露色质味、体温</td><td>有无臭味、有无发热</td></tr><tr><td>十一日至两周</td><td>恶露是否按期转浆</td><td>有无突然增多</td></tr><tr><td>两周至产褥末</td><td>复旧、乳汁、情志</td><td>乳汁是否满足婴儿体重增长</td></tr></tbody></table></div>
+<p>三审的时点判据说明一件事：<strong>固定问句不等于固定读法。</strong> 教材把三审写成三句，是因为三句覆盖了产褥期最要紧的三个可观察项；但每一项的「正常值」随天数移动，读的时候必须把天数带上。不带天数，三审就退回成三句客套话。</p>
+<h3 id="妊娠期的四诊-母与胎两条线">妊娠期的四诊：母与胎两条线</h3>
+<p>妊娠期的四诊要同时记两条线：母线与胎线。母线是母体的症状、舌脉、纳便；胎线是孕周、胎动、有无流血腹痛流液、超声所见。两条线不能合并成一条，因为它们的判据不同：母线异常多为母病，胎线异常多为胎病，两者并见要标本兼顾。</p></div></div>
+  <div class="slide-foot"><span>19 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>线</th><th>记什么</th><th>异常指向</th></tr></thead><tbody><tr><td>母</td><td>恶心呕吐、头晕、浮肿、血压、舌脉</td><td>恶阻、子晕、子肿等母体病</td></tr><tr><td>胎</td><td>孕周、胎动、流血、腹痛、超声</td><td>胎漏、胎动不安、胎萎不长</td></tr></tbody></table></div>
+<p>妊娠期四诊还有一条铁律：<strong>先确认胎在宫内、存活，再谈母体辨证。</strong> 这条铁律不是四诊的一部分，而是四诊之前的门槛；跳过它，四诊越细越危险。教材把异位妊娠单列，正是为了把这个门槛写在最显眼处。</p>
+<h3 id="记录的三层粒度-主诉-字段-判断">记录的三层粒度：主诉、字段、判断</h3>
+<p>同一份记录可以写三个粒度，各有各的用处。<strong>主诉粒度</strong>是病人原话：「这两个月月经老是提前」。<strong>字段粒度</strong>是四栏取值：「提前九日；量多；色深红；质稠」。<strong>判断粒度</strong>是收敛后的一句：「实热，病位在肝，当前经前期」。</p></div></div>
+  <div class="slide-foot"><span>20 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>三层都要留，因为三层回答不同的问题。主诉粒度保留原始信息，防止转述失真；字段粒度让不同次就诊可比；判断粒度让动作有依据。<strong>只留判断粒度，是最常见的记录病</strong>——下一次复诊时，看不出这个判断是从哪四栏来的，也就无法修正。</p>
+<div class="table-wrap"><table><thead><tr><th>粒度</th><th>写法</th><th>用途</th><th>缺了会怎样</th></tr></thead><tbody><tr><td>主诉</td><td>病人原话，含时间</td><td>保留原始信息</td><td>转述失真，无法回溯</td></tr><tr><td>字段</td><td>期量色质各一句</td><td>跨次比较</td><td>判断无据，无法复核</td></tr><tr><td>判断</td><td>病位＋病性＋段位</td><td>产生动作</td><td>记录停在描述</td></tr></tbody></table></div>
+<h3 id="合成案例-五份记录-五个粒度问题">合成案例：五份记录、五个粒度问题</h3>
+<p>（合成）一名二十七岁女性，主诉「月经量少」。字段粒度补全后发现：量少但色深红质稠、行经第一日腹痛、块下痛减。判断从「血虚」改为「瘀阻」，因为「量少」单栏不足以定虚。</p>
+<p>（合成）一名三十四岁女性，主诉「白带多」。带下四栏记为「量多、色白、质稀、无臭」，与经间期对齐后确认只在周期中点出现。判断为生理性氤氲，不作病论。</p></div></div>
+  <div class="slide-foot"><span>21 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>（合成）一名产后九天产妇，主诉「肚子痛」。三审按时点读：恶露量少色黯有块、小腹刺痛拒按、大便三日未行。判断为瘀阻，第一步是确认有无残留，不是先止痛。</p>
+<p>（合成）一名孕十周女性，主诉「恶心」。母线记「能进食、无脱水」，胎线记「超声见宫内孕囊、胎心可见」。判断为早孕反应，不作恶阻论。</p>
+<p>（合成）一名四十九岁女性，主诉「月经乱了」。字段记「周期二十三至四十日不定、量时多时少、色时淡时黯」。判断之前先加一步：围绝经期经期延长须排内膜病变；四栏读得再细，也替代不了这一步。</p>
+<p>五例的共同点：<strong>四诊的产出不是病名，是一份能复核的记录。</strong> 记录能复核，判断才敢改；记录不能复核，判断就只能靠记忆，而记忆最容易把上一次的结论带进这一次。</p>
+<h3 id="四栏之外的第五栏-病程">四栏之外的第五栏：病程</h3></div></div>
+  <div class="slide-foot"><span>22 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>期量色质之外，还有一个必须单列的栏：<strong>病程</strong>。它不参与病性判断，却决定「这一栏该不该现在读」。同一条四栏记录，第一次出现与反复半年，含义不同；新起者多实，久病者多虚，反复发作者多虚实夹杂。教材在每一病的概述里都写「反复发作」「经久不愈」，那不是修辞，是在提示病程这一栏。</p>
+<div class="table-wrap"><table><thead><tr><th>病程</th><th>四栏的读法</th><th>常见病性</th></tr></thead><tbody><tr><td>新起（一两个周期）</td><td>按绝对值读，先排偶发</td><td>多实（寒、热、瘀、湿）</td></tr><tr><td>反复（半年以上）</td><td>按变化趋势读</td><td>虚实夹杂</td></tr><tr><td>经久（数年）</td><td>按全身状态读</td><td>多虚，或虚中夹瘀</td></tr></tbody></table></div>
+<p>把病程补进记录，还有一个附带的好处：它能挡住「一次定病」。教材给四栏定「连续两个周期」的门槛，本质就是给病程留位置；记录里若没有「第几次」，门槛就无从执行。</p>
+<h3 id="四诊的次序为什么不能换">四诊的次序为什么不能换</h3></div></div>
+  <div class="slide-foot"><span>23 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>教材把问、望、闻、切按这个次序写，不是因为重要性递减，而是因为<strong>后一诊要由前一诊来导</strong>。问诊给出线索（哪一段、哪一栏异常），望诊据此看该看的地方（面色、舌、形态），闻诊据此辨该辨的气味，切诊据此取该取的脉与腹。次序一换，后三诊就变成「全身扫一遍」，命中率骤降。</p>
+<div class="table-wrap"><table><thead><tr><th>次序</th><th>产出</th><th>为下一诊提供什么</th></tr></thead><tbody><tr><td>问</td><td>时点与四栏线索</td><td>该重点看什么、问什么</td></tr><tr><td>望</td><td>色、形、舌</td><td>该重点闻什么、切什么</td></tr><tr><td>闻</td><td>声音、气味</td><td>该重点按哪里</td></tr><tr><td>切</td><td>脉、腹、肌肤</td><td>与前两诊合参，收敛判断</td></tr></tbody></table></div>
+<p>次序还有一层意思：<strong>它把「最贵的一诊」放在最后。</strong> 切诊最依赖经验、最难复核，所以放在问望闻之后，用前几诊的结果去约束它。反过来，一进门先切脉再问病史，脉象就成了孤证，而孤证最容易附和先入之见。</p>
+<h3 id="合成案例-三次-补一栏">合成案例：三次「补一栏」</h3></div></div>
+  <div class="slide-foot"><span>24 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>（合成）一名三十二岁女性，四栏记为「延后、量少、色淡、质稀」，初判血虚。补上病程「近一年逐渐加重、伴消瘦」后，判断改为「先查因」——渐进性变化不是单纯血虚能解释的。</p>
+<p>（合成）一名二十六岁女性，四栏记为「先期、量多、色深红、质稠」，初判实热。补上「经前乳胀、口苦、脉弦」后，病位从「气分」改为「肝郁化火」，方向由单纯清热改为疏肝清热。</p>
+<p>（合成）一名五十六岁女性，带下四栏记为「量多、色黄、质稠、臭秽」，初判湿热。补上「绝经六年」后，红线立刻触发：绝经后带下恶臭须先排恶性，四栏结论暂缓。</p>
+<p>三例说明同一件事：<strong>四栏填满只完成取证，补上病程、病位与背景才算收敛。</strong> 三样缺一，判断就悬在半空。</p>
+<h3 id="一句话收束">一句话收束</h3>
+<p>本章可以收成一句：<strong>四诊取证，四栏收敛，红线分流。</strong> 取证要可复核，收敛要成组，分流要独立于前两步。三步的顺序不能换，因为它们的产出不同：取证给字段，收敛给判断，分流给去向。</p></div></div>
+  <div class="slide-foot"><span>25 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>最常见的错，是把「分流」并进「收敛」——在四栏里找红线的判据。红线不需要成组，它由「一个症状」触发；把它塞进证型表，就会被当成「重证」去辨，而它要的恰恰是先别辨。</p>
+<h3 id="一句边界">一句边界</h3>
+<p>四栏与三审只保证「填得满、对得上」，不保证「病名就对了」。同一份记录可以支持两个相邻的病名，分开它们的往往是一条时点分界，而不是更多的辨证。所以记录之后还要多做一件事：拿一条硬分界去核对。</p></div></div>
+  <div class="slide-foot"><span>26 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact dense"><p><strong>第一层，四栏是枚举，会制造「填满即完成」的错觉。</strong> 期量色质四格填满，很容易被当成诊断完成；但四栏只定病性方向，不定病位，也不排除器质。教材把辨证要点与四诊分开写，正是提醒：四栏是取证，辨证是收敛。</p>
+<p><strong>第二层，色与质的主观性最高。</strong> 「色淡」「质稀」在不同观察者之间边界模糊，而量可以用卫生用品数替代、期可以用日期替代。<strong>四栏之中，越靠后的越不可靠</strong>——这是它作为筛查工具的固有限制。</p>
+<p><strong>第三层，「四诊合参」在实践中常被简化为「问诊合参」。</strong> 望、闻、切在繁忙门诊里最先被压缩，而本章的判据（舌象、气味、脉象、按腹）恰恰主要落在后三诊。只靠问诊，能得到的只有期与量两栏。</p>
+<p><strong>第四层边界，本章不含治法。</strong> 辨证结论如何变成法、方，在第 5 章；各病的具体辨治在第 7 至 12 章。在本章找方药，只会找到方向。</p>
+<p>本章为教学整理，<strong>免责声明：</strong> 不构成诊疗建议，不能替代医师面诊；四诊结论须由具备资质的医师结合检查作出，疑似急症请立即就医。</p></div></div>
+  <div class="slide-foot"><span>27 / 29</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、考核项</div>
+                <div class="compact"><ol><li>说出问诊的五个顺序，并解释为什么「年龄期」必须排在月经史之前。</li><li>复算 189∶128 与 189∶28，说明诊断章为何「证候表现」居首，以及这对写作方式提出什么要求。</li><li>一名 34 岁女性，周期 22 天、量多、色淡、质稀，神疲气短，舌淡脉弱。填四栏、判病性，并说明还缺哪一栏才能定病位。</li><li>用「产后三审」写一条产后 10 天的记录，三审各给一句结论。</li><li>「带下量少」为什么也算病？教材给的理由是什么？</li><li>从八条红线里任选三条，各说明「为什么它不需要成组判据」。</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>28 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>29 / 29</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

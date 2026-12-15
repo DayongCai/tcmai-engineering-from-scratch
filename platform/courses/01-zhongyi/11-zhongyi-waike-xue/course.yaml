@@ -31,77 +31,77 @@ chapters:
   - slug: 01-fazhan-gaishu
     title: 发展概要：这门专科先要说清「它管哪一块」
     video: rendered
-    estimate_minutes: 1.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.76      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.10      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 16.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-mingming-bingyin-bingji
     title: 命名与病因病机：一个病名里藏着三层判据
     video: rendered
-    estimate_minutes: 1.53      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.53      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-bianzheng
     title: 辨证：外科的判据长在「看得见的地方」
     video: rendered
-    estimate_minutes: 1.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.35      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.00      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-zhifa
     title: 治法：消、托、补不是三个选项，是一条时间轴
     video: rendered
-    estimate_minutes: 1.28      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.48      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.33      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-chuangyang
     title: 疮疡：十个病证，同一套五段模板
     video: rendered
-    estimate_minutes: 1.72      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.90      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-rufang-jibing
     title: 乳房疾病：同一个部位，四种性质
     video: rendered
-    estimate_minutes: 1.42      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.50      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-ying-liu-yan
     title: 瘿、瘤、岩：一条「质地轴」，八个病证
     video: rendered
-    estimate_minutes: 1.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.42      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.43      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-pifu-jibing
     title: 皮肤疾病：九种皮损，一套「形态 → 分期 → 病因」的读法
     video: rendered
-    estimate_minutes: 1.63      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.48      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-gangmen-zhichang
     title: 肛门直肠疾病：一条齿线分内外，一根手指定良恶
     video: rendered
-    estimate_minutes: 1.47      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.41      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 31.30      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 27.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-miniao-nanxing
     title: 泌尿男性疾病：三个系统，三条不可错过的红线
     video: rendered
-    estimate_minutes: 1.62      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.53      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.68      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.41      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-zhouwei-xueguan
     title: 周围血管疾病：先动脉、再静脉，别把两边混成一边
     video: rendered
-    estimate_minutes: 1.65      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.28      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.35      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-qita-waike
     title: 其他外科疾病：六证，五类「先救命再治病」
     video: rendered
-    estimate_minutes: 1.60      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.55      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 33.38      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-shuzihua-ai
     title: 数字化与 AI 时代：把「看得见的判据」变成可计算的字段
     video: rendered
-    estimate_minutes: 1.52      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.48      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.88      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

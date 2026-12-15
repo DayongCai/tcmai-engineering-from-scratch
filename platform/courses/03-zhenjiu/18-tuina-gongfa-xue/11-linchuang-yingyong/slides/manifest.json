@@ -1,6 +1,6 @@
 {
   "chapter": "11-linchuang-yingyong",
-  "slideCount": 18,
+  "slideCount": 27,
   "segmentCount": 8,
   "slides": [
     {
@@ -76,20 +76,65 @@
     {
       "n": 15,
       "segment": 6,
-      "chars": 200
+      "chars": 409
     },
     {
       "n": 16,
+      "segment": 6,
+      "chars": 400
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 353
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 404
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 371
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 386
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 401
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 363
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 335
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 135
+    },
+    {
+      "n": 25,
       "segment": 7,
       "chars": 325
     },
     {
-      "n": 17,
+      "n": 26,
       "segment": 7,
       "chars": 332
     },
     {
-      "n": 18,
+      "n": 27,
       "segment": 8,
       "chars": 52
     }

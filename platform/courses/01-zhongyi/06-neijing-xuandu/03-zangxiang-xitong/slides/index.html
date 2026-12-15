@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 3 章 · 藏象与五脏的系统观：五个「本」里藏着四种不规则 · 幻灯片</title>
+<title>第 3 章 · 藏象是一张职能编制表，不是一张解剖图 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,61 +59,209 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 3 章 · 藏象与五脏的系统观：五个「本」里藏着四种不规则</h1></div>
-  <div class="slide-foot"><span>1 / 9</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 3 章 · 藏象是一张职能编制表，不是一张解剖图</h1></div>
+  <div class="slide-foot"><span>1 / 32</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「心者，生之本，神之变也，其华在面，其充在血脉，为阳中之太阳，通于夏气。」——《素问·六节藏象论》</blockquote></div>
-  <div class="slide-foot"><span>2 / 9</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「心者，君主之官也，神明出焉」——《素问·灵兰秘典论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 32</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">你会背「心其华在面、其充在血脉」，但让你把五脏的这套说法排成一张统一的表，你会发现脾那一句根本套不进同样的格式——而教材把它们并列着写。</p></div>
-  <div class="slide-foot"><span>3 / 9</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">教材把藏象讲成「五脏六腑的生理功能与相互联系」，考卷上画一张表。可你一旦拿解剖去对，三处立刻对不上：原文的「脾」管运化、统血、主肌肉，解剖上的脾是滤血与免疫器官；「三焦」写「决渎之官，水道出焉」，却无处可指；「心主神明」在解剖心上无法落实。这三个对不上的地方各自都能复算：官制表只有 11 条文字却要凑 12 个官，《本藏》说「二十五」而心一脏就列了 8 项。学生于是分成两路：一路背表不问，一路开始怀疑整章。两路都错在同一个前提——把藏象当成了器官说明书。</p></div>
+  <div class="slide-foot"><span>3 / 32</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫(写病机分析时把「其华在面」当公式套到每个脏) + 知识积累(原文逐句解析 × 不规则项标注 = 一张诚实到能看出例外的五脏结构表)</p></div>
-  <div class="slide-foot"><span>4 / 9</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（临床要按脏腑辨证开方，辨错脏腑，方就开反；而脏腑之名与西医器官同字不同指，沟通时一句话就能错位） + 知识积累（藏象在原文里是四套东西的叠加：官制表、藏泻规则、华充通主四字段、个体差异参数。只记住「五脏功能」这一层，遇到分类例外与个体差异就无话可说）</p></div>
+  <div class="slide-foot"><span>4 / 32</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">学习目标</div>
-                <div class="compact"><ul><li>从《素问·六节藏象论》原文抽出五脏的「本 / 华 / 充 / 阴阳位 / 通于何气」五元组</li><li>指出脾那一句的结构例外（六者合称、无「阳中之」、以「至阴之类」代之）</li><li>说清校勘夹注（如「阳中之太（《太素》作少）阴」）为什么会污染解析，以及先剥后用的规则</li><li>写一个解析器：五句原文 → 结构表 + 不规则项清单</li></ul></div></div>
-  <div class="slide-foot"><span>5 / 9</span><span>objectives</span></div>
+  <div class="slide-inner"><div class="kicker">一、十二官与藏泻：两套编制规则</div>
+                <div class="compact dense"><h3 id="十二官-一张有职名与产出的表">十二官：一张有职名与产出的表</h3>
+<p>《灵兰秘典论》全篇只有一个问题：「愿闻十二脏之相使，贵贱何如？」回答是一张官制表——每一藏给一个职名，再给一个产出：</p>
+<div class="table-wrap"><table><thead><tr><th>藏</th><th>职名</th><th>产出</th></tr></thead><tbody><tr><td>心</td><td>君主之官</td><td>神明</td></tr><tr><td>肺</td><td>相傅之官</td><td>治节</td></tr><tr><td>肝</td><td>将军之官</td><td>谋虑</td></tr><tr><td>胆</td><td>中正之官</td><td>决断</td></tr><tr><td>膻中</td><td>臣使之官</td><td>喜乐</td></tr><tr><td>脾、胃</td><td>仓廪之官</td><td>五味</td></tr><tr><td>大肠</td><td>传道之官</td><td>变化</td></tr><tr><td>小肠</td><td>受盛之官</td><td>化物</td></tr><tr><td>肾</td><td>作强之官</td><td>伎巧</td></tr><tr><td>三焦</td><td>决渎之官</td><td>水道</td></tr><tr><td>膀胱</td><td>州都之官</td><td>津液（气化则能出）</td></tr></tbody></table></div>
+<p>这张表有三处值得停一下。</p>
+<p><strong>第一，计数是 11 条文字对 12 个官。</strong> 原文写「脾胃者，仓廪之官，五味出焉」，一条句子里塞了两个藏，只有把脾胃合称、各算一官，才凑成十二。这不是笔误，是编者在「一句一官」的句式和「十二」这个数之间做的妥协。</p></div></div>
+  <div class="slide-foot"><span>5 / 32</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact denser"><h3 id="原文五句-据仓库内-neijing-quanwen-原件">原文五句（据仓库内 <code>neijing-quanwen</code> 原件）</h3>
-<blockquote><p>心者，生之本，神之变也，其华在面，其充在血脉，为阳中之太阳，通于夏气。</p>
-<p>肺者，气之本，魄之处也，其华在毛，其充在皮，为阳中之太（《太素》作少）阴，通于秋气。</p>
-<p>肾者，主蛰，封藏之本，精之处也，其华在发，其充在骨，为阴中之少（《太素》作太）阴，通于冬气。</p>
-<p>肝者，罢极之本，魂之居也，其华在爪，其充在筋，以生血气，其味酸，其色苍，此为阳中之少阳，通于春气。</p>
-<p>脾胃大肠小肠三焦膀胱者，仓廪之本，营之居也，名曰器……其华在唇四白，其充在肌，其味甘，其色黄，此至阴之类，通于土气。</p></blockquote>
-<h3 id="四条规则与一处例外">四条规则与一处例外</h3>
-<div class="table-wrap"><table><thead><tr><th>脏</th><th>本</th><th>华</th><th>充</th><th>阴阳位</th><th>通于</th></tr></thead><tbody><tr><td>心</td><td>生之本</td><td>面</td><td>血脉</td><td>阳中之太阳</td><td>夏气</td></tr><tr><td>肺</td><td>气之本</td><td>毛</td><td>皮</td><td>阳中之太（少）阴</td><td>秋气</td></tr><tr><td>肾</td><td>封藏之本</td><td>发</td><td>骨</td><td>阴中之少（太）阴</td><td>冬气</td></tr><tr><td>肝</td><td>罢极之本</td><td>爪</td><td>筋</td><td>阳中之少阳</td><td>春气</td></tr><tr><td>脾（六者合称）</td><td>仓廪之本</td><td>唇四白</td><td>肌</td><td><strong>至阴之类</strong></td><td>土气</td></tr></tbody></table></div>
-<p>三条不规则值得单独说：<strong>其一</strong>，脾不是「脾者」而是「脾胃大肠小肠三焦膀胱者」——一句管六个器官；<strong>其二</strong>，脾没有「阳中之 X」，用的是「至阴之类」；<strong>其三</strong>，肝句多了「其味酸，其色苍」，心肾肺都没有。教材把它们排成整齐的五行表，原文并不整齐。</p>
-<h3 id="夹注污染-解析前必须剥">夹注污染：解析前必须剥</h3>
-<p>肺句原文是「为阳中之太（《太素》作少）阴」，肾句是「为阴中之少（《太素》作太）阴」。这两处方括号里的校勘夹注是<strong>别人写的</strong>，不是经文。若不先剥掉：</p>
-<ul><li>你会把「太阴」与「少阴」两个版本混成一个字段；</li><li>「阳中之太阴」这个组合在《太素》里根本不存在（那边是「少阴」）。</li></ul>
-<p>《内经语义域》把「校勘夹注先行清洗」列为抽取三原则之一，原因就在这里：<strong>夹注不是正文，混进去就是替作者改字。</strong></p></div></div>
-  <div class="slide-foot"><span>6 / 9</span><span>concept</span></div>
+  <div class="slide-inner"><div class="kicker">一、十二官与藏泻：两套编制规则</div>
+                <div class="compact dense"><p><strong>第二，膻中不是实体脏。</strong> 它是胸中气海的位置名，却领了一个「臣使之官」。这一笔说明表的目标不是解剖齐全，而是<strong>职能齐全</strong>：凡有独立职能者都可占一格，哪怕没有独立形体。</p>
+<p><strong>第三，表后两句是系统约束，不是修辞。</strong> 「凡此十二官者，不得相失也」——任何一官失职，整体受累；「主明则下安……主不明则十二官危」——有一个中心节点，且危险的传导方向是单向的（主→下）。</p>
+<h3 id="藏与泻-五藏六腑的接口规则">藏与泻：五藏六腑的接口规则</h3>
+<p>官制表管「谁管什么」，另一条规则管「进出」，在《五藏别论》里写得极干净：</p>
+<p>「所谓五脏者，藏精气而不泻也，故满而不能实；六腑者，传化物而不藏，故实而不能满也。」（《素问·五藏别论》）</p>
+<p>后面还有一句解释，把「满」与「实」的差别落到进食过程上：水谷入口，胃实而肠虚；食下则肠实而胃虚。所以六腑可以「实」（有内容物），不能「满」（全部塞死）；五藏可以「满」（精气充盈），不能「实」（被有形之物占据）。</p></div></div>
+  <div class="slide-foot"><span>6 / 32</span><span>body</span></div>
 </section>
 <section class="slide" data-i="6">
-  <div class="slide-inner"><div class="kicker">BUILD IT · 从零实现</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">js</div><pre><code class="lang-js">// code/main.js：从材料 md 里解析五脏五元组，剥夹注并记录被剥内容
-function stripGloss(text) { /* 去掉「（《太素》作…）」「（别本作…）」等夹注，返回 {clean, glosses} */ }
-function parseFive() { /* 正则抽 心/肺/肾/肝/脾 五句 → {zang, ben, hua, chong, position, qi, irregular} */ }</code></pre></div></div></div>
-  <div class="slide-foot"><span>7 / 9</span><span>build</span></div>
+  <div class="slide-inner"><div class="kicker">一、十二官与藏泻：两套编制规则</div>
+                <div class="compact"><p>这其实是一个<strong>状态机约束</strong>：藏是只读缓存，腑是流水线。用这个模型去读「脾虚水湿停聚」，读法就变了——不是「脾里装了水」，而是「本该由腑排出的东西滞在藏的辖区」，两套规则串了线。</p>
+<p>同一篇还给了分类学的例外：脑、髓、骨、脉、胆、女子胞，「藏于阴而象于地，故藏而不泻，名曰奇恒之腑」。它们藏而不泻，却名列于腑。原文自己交代了这个麻烦的来源——「余闻方士，或以脑髓为脏，或以肠胃为脏，或以为腑。敢问更相反，皆自谓是」。也就是说，当时的各家分类本来就不一致，这一段是在给一个折中。</p>
+<p>折中留下了硬伤：<strong>胆同时出现在六腑与奇恒之腑</strong>。作为六腑它「传化物」，作为奇恒之腑它「藏而不泻」。<strong>承认原文没有解决这个重叠</strong>，后世用「胆藏精汁」勉强圆过去。读到这种地方，正确的态度是承认它没解决，而不是<strong>替它补一个更漂亮的说法</strong>。</p></div></div>
+  <div class="slide-foot"><span>7 / 32</span><span>body</span></div>
 </section>
 <section class="slide" data-i="7">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node code/main.js
-node --test code/main.test.js</code></pre></div>
-<p>预期：<code>parseFive()</code> 返回 5 条记录；肺脏的 <code>glosses</code> 含「《太素》作少」，<code>position</code> 为清洗后的「阳中之太阴」；脾记录被标 <code>irregular: true</code> 且 <code>zang</code> 为「脾胃大肠小肠三焦膀胱」。</p>
-<p>&lt;!-- neijing:begin --&gt;</p></div></div>
-  <div class="slide-foot"><span>8 / 9</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">二、四个字段与五个参数：象与体质</div>
+                <div class="compact dense"><h3 id="华-充-通-主">华、充、通、主</h3>
+<p>「藏象」的「象」落在哪里？《六节藏象论》给了四个可填的位置，每一藏一条：</p>
+<p>「心者，生之本，神之变也，其华在面，其充在血脉，为阳中之太阳，通于夏气。」（《素问·六节藏象论》）</p>
+<p>肺、肾、肝、脾各有对应的一条。抽出模板，就是四列：</p>
+<div class="table-wrap"><table><thead><tr><th>字段</th><th>问什么</th><th>心的取值</th><th>用途</th></tr></thead><tbody><tr><td>华</td><td>外现于何处</td><td>面</td><td>望诊的落点</td></tr><tr><td>充</td><td>充养什么组织</td><td>血脉</td><td>病程传变的路径</td></tr><tr><td>通</td><td>应于何时令</td><td>夏气</td><td>时间轴的接口</td></tr><tr><td>主</td><td>受谁制约</td><td>（见下）</td><td>相克关系的入口</td></tr></tbody></table></div>
+<p>前三列在《六节藏象论》，第四列要靠《五藏生成》补：「心之合脉也，其荣色也，其主肾也」（《素问·五藏生成》）。五藏各有一条「合—荣—主」，其中「主」最容易被略过，却最有用：它写的是<strong>制约关系</strong>——心受肾制、肺受心制、肝受肺制、脾受肝制、肾受脾制。</p></div></div>
+  <div class="slide-foot"><span>8 / 32</span><span>body</span></div>
 </section>
 <section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、四个字段与五个参数：象与体质</div>
+                <div class="compact dense"><p>有了「主」，才能做出「肝病传脾」那一类推演：不是玄想，是按「主」的链条找下一个受影响的藏。反过来，如果把「其主肾也」读成「肾决定心」，推演立刻变成宿命论——「主」是制约，<strong>不是决定</strong>。</p>
+<h3 id="本藏给的五个参数">本藏给的五个参数</h3>
+<p>前三层讲「共性」。真正让藏象能进临床的是第四层：《灵枢·本藏》承认同一藏有形态差异。</p>
+<p>「五脏者，固有小大、高下、坚脆、端正、偏倾者，六腑亦有小大、长短、厚薄、结直、缓急。凡此二十五者，各不同。」（《灵枢·本藏》）</p>
+<p>接着逐脏给出后果，句式统一：心小则安，邪弗能伤，易伤以忧；心大则忧不能伤，易伤于邪；心高则满于肺中，悗而善忘；心脆则善病消瘅热中……原文总称「凡此二十五者，各不同」。</p>
+<p>二十五这个数怎么数出来的，原文没交代。按「五藏各五变」去凑是最常见的读法，但逐脏细目其实超过五条——仅心一脏就列了小、大、高、下、坚、脆、端正、偏倾八项。这个对不上不是笔误，是同一种「凑一个整数」的习惯。</p></div></div>
+  <div class="slide-foot"><span>9 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、四个字段与五个参数：象与体质</div>
+                <div class="compact"><p>不论怎么数，这一段的实质是：《内经》里最早的「体质—易感」清单。它的价值不在给出分型标准（它没给测量方法），而在于把「同病异治」的前提说清楚了：<strong>同样的病，长在不同形态的藏上，转归不同</strong>。</p></div></div>
+  <div class="slide-foot"><span>10 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、判据：哪一句能当依据，哪一句只能当参照</div>
+                <div class="compact"><h3 id="三处对不上的地方-只能写成参照">三处对不上的地方，只能写成参照</h3>
+<ol><li><strong>脾。</strong> 原文的脾主运化（「脾气散精」）、主肌肉（「脾藏肌肉之气」）、主四肢，与解剖脾（滤血、免疫）几乎不重叠。所以「脾切除」不能用来反证「脾虚」，两者指的不是同一个对象。</li><li><strong>三焦。</strong> 「决渎之官，水道出焉」，无形可指。合理读法是「体液的通道与调控功能之总称」，不必去找一个器官。</li><li><strong>心主神明。</strong> 「神明出焉」是功能归属，不是解剖定位。把它直接等同神经科学，是把一套职能语言硬塞进另一套结构语言。</li></ol>
+<p>这三条只能当参照：它们能说明藏象的语言性质，不能当解剖结论，也不能写「原文证明某器官如何」。</p>
+<h3 id="两档判据">两档判据</h3></div></div>
+  <div class="slide-foot"><span>11 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、判据：哪一句能当依据，哪一句只能当参照</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>档</th><th>成立条件</th><th>能拿它做什么</th><th>不能拿它做什么</th></tr></thead><tbody><tr><td><strong>依据</strong></td><td>有篇名、有原文、是职能或制约的明文（十二官、藏泻、华充通主、其主某藏）</td><td>作辨证的内部一致性检查；作传变推演的链条；作知识图谱的四类关系</td><td>不能当解剖定位，不能当器官切除的指征</td></tr><tr><td><strong>参照</strong></td><td>属凑数（二十五变）、属无名实体的位置名（膻中、三焦）、属后世圆说（胆藏精汁）</td><td>说明原文的分类意图；提示往哪一篇找规矩</td><td>不能当测量标准，不能当分型阈值</td></tr></tbody></table></div>
+<h3 id="四种失效模式">四种失效模式</h3></div></div>
+  <div class="slide-foot"><span>12 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、判据：哪一句能当依据，哪一句只能当参照</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>失效模式</th><th>本章的具体样子</th><th>拦法</th></tr></thead><tbody><tr><td><strong>以注代经</strong></td><td>把「胆藏精汁」当《内经》原文，其实是后世为圆折中而补的说法</td><td>引文只认 <code>units.json</code> 的 <code>body</code>，注与通读不进引文</td></tr><tr><td><strong>断章取义</strong></td><td>单取「心主神明」，跳过「十二官不得相失」，把系统约束读成单点功能</td><td>引官必引表后两句约束</td></tr><tr><td><strong>版本混用</strong></td><td>篇名古今字混用（本脏/本藏、五脏生成/五藏生成），按一个字面去搜另一版必落空</td><td>一个篇名只用一版字面，异名表逐条写死</td></tr><tr><td><strong>望文生义</strong></td><td>把「决渎」读成某个具体管道，把「仓廪」读成消化器官</td><td>先定职名是职能隐喻，再定词义</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>13 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、读法与记录：把一张表读成可查的四列</div>
+                <div class="compact dense"><ol><li><strong>先判这张表答哪一问</strong>：谁管什么、进出怎么走、象落在哪、个体差多少。四问不许混答。</li><li><strong>数一遍</strong>：表里有几条文字、几个对象。数不上就走异名与合称，别改字凑数。</li><li><strong>找约束句</strong>：表后那一两句往往比表本身重要，引表必引它。</li><li><strong>分清职能与形态</strong>：凡「主」「出焉」「藏」这类词都是职能语，不许译成解剖位置。</li><li><strong>定档</strong>：明文规矩记「依据」，凑数与圆说记「参照」，参照项不进论证前提。</li><li><strong>落记录</strong>：按下面七项填，缺项即视为未核。</li></ol>
+<div class="table-wrap"><table><thead><tr><th>字段</th><th>填什么</th><th>为什么必须记</th></tr></thead><tbody><tr><td>引文</td><td>去标点后的连续汉字</td><td>供逐字检索</td></tr><tr><td>篇名</td><td>素问/灵枢 + 篇名（本章 5 篇）</td><td>五篇分工不同，串篇即错位</td></tr><tr><td>表类</td><td>官制 / 藏泻 / 四字段 / 体质</td><td>决定这句话能推多远</td></tr><tr><td>计数</td><td>条数 vs 对象数</td><td>凑数处必须留痕</td></tr><tr><td>约束句</td><td>表后那一两句</td><td>防断章取义</td></tr><tr><td>职能或形态</td><td>标出这一句属于哪一类</td><td>防偷换成解剖</td></tr><tr><td>判定</td><td>依据 / 参照（参照写原因）</td><td>决定能否进论证</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>14 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、读法与记录：把一张表读成可查的四列</div>
+                <div class="compact"><p><strong>考核项（三条）</strong>：一、任给一个职名，须说出它的产出，并指出该条是「一句一官」还是合称凑数。二、任给一处「对不上」（脾、三焦、心主神明），须说明它为什么只能当参照。三、任给一条传变推演（如肝病传脾），须沿「主」的链条给出中间那一环，并声明这是制约不是决定。</p></div></div>
+  <div class="slide-foot"><span>15 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p>前四节把藏象拆成四层：官制表、藏泻规则、华充通主四字段、体质参数。这一节把拆开的层装回条文，回答「拿到一条藏象条文，怎么读、怎么转成判断」。方法与前一章同构：看结构、定语境、训字义、辨注家、转判断。藏象比阴阳更容易被当成「生理学」，所以这一节要多花力气在「职能语言与结构语言不能互换」这条线上。</p>
+<h3 id="条文的结构-表-规则-字段-参数-四种读法">条文的结构：表、规则、字段、参数，四种读法</h3>
+<p>藏象的条文至少有四种结构，各自的读法不同。第一种是表，如十二官，一条一格，读表必须连表后的约束句一起读，否则只见分工不见耦合。第二种是规则，如藏泻，讲的是进出与充盈的状态，读它要把「满」「实」两个词当作状态标记，而不是形容词。第三种是字段，如华、充、通、主，是给每一藏填的模板，读它是为了拿它去比对别的藏，而不是孤立地记一条。第四种是参数，如本藏的二十五变，是一份定性的体质清单，读它要知道它没有测量方法。</p></div></div>
+  <div class="slide-foot"><span>16 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p>把这四种混在一起，最常见的后果是把「表」当成「定义」。十二官是职名表，不是器官定义；「心者君主之官」给你的是职能定位，不是「心＝君主」。表的价值在于它规定了「谁与谁相使、谁失职会连累谁」，而不是给每个藏一个本质。</p>
+<div class="table-wrap"><table><thead><tr><th>结构</th><th>例子</th><th>读法要点</th><th>最易犯的错</th></tr></thead><tbody><tr><td>表</td><td>十二官</td><td>连表后约束句读</td><td>只记分工，忘了耦合</td></tr><tr><td>规则</td><td>藏泻</td><td>把满/实当状态标记</td><td>读成形容词，丢了状态机</td></tr><tr><td>字段</td><td>华充通主</td><td>拿去横向比对</td><td>孤立记一条，不成模板</td></tr><tr><td>参数</td><td>二十五变</td><td>只作定性清单</td><td>当成分型量表</td></tr></tbody></table></div>
+<h3 id="术语训释-职名是隐喻-藏泻是状态">术语训释：职名是隐喻，藏泻是状态</h3></div></div>
+  <div class="slide-foot"><span>17 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p><strong>其一，官名是职能隐喻，不是组织架构。</strong> 「君主」「相傅」「将军」「仓廪」这些词，借的是官制与仓储的意象，目的是让人记住职能分工与产出，不是宣称脏腑之间有君臣服从关系。原文的「相使」「不得相失」更接近耦合，而不是上下级命令。把官名读成「心指挥一切」，就把一套耦合关系读成了单线服从，遇到「主不明则十二官危」这类句子，还会误以为只有单向传导而忽略反馈。</p>
+<p><strong>其二，「藏」「泻」是两种状态，不是两个动作。</strong> 五藏「藏精气而不泻」，六腑「传化物而不藏」，讲的是两种系统的稳态：一个只读缓存，一个流水线。落到训释上，「藏」不是「储藏起来不用」，「泻」也不是「排掉就好」；它们是系统对内容物的处置方式。理解成动作，就会把「脾虚水湿停聚」读成「脾里装了水」，而原文的意思是「本该由腑排出的东西滞在藏的辖区」。</p></div></div>
+  <div class="slide-foot"><span>18 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p><strong>其三，「满」「实」是状态词，不是程度词。</strong> 「满而不能实」「实而不能满」，满指充盈，实指被有形之物占满。五藏可以满不可以实，六腑可以实不可以满。这两个字一旦读成「多一点」「少一点」，整套状态机就散了。训释时最好各配一个具体场景：水谷入口，胃实而肠虚；食下则肠实而胃虚——用这个进食过程去锁死「实」的意思，比背定义牢。</p>
+<div class="table-wrap"><table><thead><tr><th>字</th><th>常见误训</th><th>稳妥训释</th><th>锁定办法</th></tr></thead><tbody><tr><td>君主/将军</td><td>器官等级</td><td>职能隐喻</td><td>连「相使」「相失」读</td></tr><tr><td>藏/泻</td><td>储藏/排泄动作</td><td>两种稳态处置</td><td>用进食过程锁「实」</td></tr><tr><td>满/实</td><td>多/少</td><td>充盈/被占满</td><td>胃实肠虚的具体场景</td></tr><tr><td>华/充/通/主</td><td>四个孤立标签</td><td>四列可比字段</td><td>五藏横向填表</td></tr></tbody></table></div>
+<h3 id="注家分歧-形质与功能两路">注家分歧：形质与功能两路</h3></div></div>
+  <div class="slide-foot"><span>19 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p>藏象的注家分歧，核心是「形质」与「功能」两路。一路想把藏象落到具体形质上，于是有「脾即胰腺」「三焦即淋巴」「心主神明即脑」这类对应；另一路坚持藏象是职能语言，不落形质，王冰次注偏于循经与运气，张介宾《类经》偏于义理与证治，李中梓一系更重脾肾的临床发挥，三家的落点不同，但都不把官制表直接翻译成解剖图。</p>
+<p>取舍的办法要分清问题类型。若问的是「原文这句话在讲什么」，功能路更贴文本，因为它守住了「职名是隐喻」这条底线；若问的是「这个功能在现代生理里有没有对应」，那已经换了一个问题，答案只能作为「类比」而非「原文结论」。把类比写成原文结论，是这一章最想拦住的越界。本课的记录表把「形质/功能」单列一栏，允许写「功能（不落形质）」，并注明若引类比须标「类比，非原文」。</p></div></div>
+  <div class="slide-foot"><span>20 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p>还有一类分歧是训诂层，可以裁。比如「决渎」的「渎」，一训为沟渠，一训为水道；两训在「通调水道」这一点上一致，取更贴本篇水液语境的一个即可。训诂层裁得干脆，义理层并列保留，这条分工在藏象章同样适用。</p>
+<h3 id="转写链-从职名到脏腑辨证">转写链：从职名到脏腑辨证</h3>
+<p>把一条藏象条文转成判断，走五步：判它是表、规则、字段还是参数；连约束句读全；训释职名与状态词的词性；辨注家属形质还是功能；最后写判断，并标明它依赖的是「职能归属」还是「传变链条」。第四步决定这条判断能不能进辨证，第五步决定它能推多远。</p></div></div>
+  <div class="slide-foot"><span>21 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p>【合成案例】一位医师面对一位「腹胀、便溏、四肢困重、舌淡」的合成病例，要写一句脏腑判断。第一步，他先判结构：这里用的是「华充通主」四字段里的「主肌肉、主四肢」，加上藏泻规则里的「脾失健运」，不是官制表里的某一条。第二步，连约束句：「脾气散精」与「脾主运化」要一起读，不能只取「脾虚」两个字。第三步，训字：「运化」是职能，不是某个器官的分泌功能。第四步，注家：功能路足以解释腹胀便溏，形质路（胰腺）只能作类比，不写进判断。第五步写判断：「腹胀便溏、四肢困重，按脾主运化与主肌肉，属脾失健运；此判断用于辨证定位，形质对应只作类比。」这样写，别人能看出判断落在哪一层；若只写「脾虚」，既没说是哪条规则，也没说形质对应只是类比，容易被误当成解剖结论。本例为合成，不对应真实病案，也不构成诊疗建议。</p></div></div>
+  <div class="slide-foot"><span>22 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p>转写链里最容易偷懒的是「传变」那一步。有了「其主某藏」的链条，才能推「肝病传脾」；但「主」是制约，不是决定，推出来的只是「下一个可能受影响的藏」，不是「必然传变」。把「可能」写成「必然」，就把一条制约关系读成了宿命论。写判断时，凡涉及传变，都要留一个「可能」或「需观察」的口子。</p>
+<h3 id="复核-数一遍-找约束句">复核：数一遍，找约束句</h3>
+<p>藏象条文的复核有两招最管用。第一招是「数一遍」：表里有几条文字、几个对象，数不上就走异名与合称，别改字凑数。十二官是十一条文字对十二个官，脾胃合称才凑成十二；二十五变逐脏细目超过五条。数不上不是文本错了，是它本来就有凑整的习惯，发现这一点本身就是读懂了它的一部分。第二招是「找约束句」：表后那一两句往往比表本身重要，「不得相失」「主不明则十二官危」都是约束，引表必引它。</p></div></div>
+  <div class="slide-foot"><span>23 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p>复核还要防「以注代经」。把「胆藏精汁」当《内经》原文，把「脾即胰腺」当原文结论，都是把后世为圆说而补的话，读成了经文。判据很简单：这句话能不能在《灵兰秘典论》《五藏别论》《六节藏象论》《本藏》的原文里逐字找到？找不到，就标为注家或后世，不写成「原文如此」。</p>
+<h3 id="读法自检-三条常被跳过的检查">读法自检：三条常被跳过的检查</h3>
+<p>读完一条藏象条文，做三条检查。第一条「约束句检查」：我引的这张表，表后的「相使」「相失」读了没有？没读，就只拿到分工，没拿到耦合，遇到「一脏病而多脏受累」就会解释不了。第二条「层次检查」：这句是表、规则、字段还是参数？把它当成另一层，推出来的结论就错位，比如拿「二十五变」当分型量表，或拿「华充通主」当诊断标准。第三条「计数检查」：这条表里到底是几个对象、几句文字？数清了是十一句对十二官、还是逐脏八项对二十五，才知道原文在哪一处凑了整。</p></div></div>
+  <div class="slide-foot"><span>24 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact dense"><p>三条之外，还要给「职能语言」划一条翻译线。凡「主」「出焉」「藏」「通」这类词，都是职能语，不能直译成解剖动作。「心主神明」译成「心负责意识」还算贴近，译成「心脏产生意识」就越界了；「脾主运化」译成「脾负责消化吸收」勉强，译成「胰腺分泌消化酶」就换了一套语言。翻译线的判据是：译文是否引入原文没有的实体（器官、酶、神经）。引入了，就是另起一套，只能标类比。</p>
+<div class="table-wrap"><table><thead><tr><th>自检</th><th>问什么</th><th>挡掉的错</th></tr></thead><tbody><tr><td>约束句</td><td>表后的相使相失读了吗</td><td>只见分工，不见耦合</td></tr><tr><td>层次</td><td>表/规则/字段/参数</td><td>拿参数当量表</td></tr><tr><td>计数</td><td>几句文字对几个对象</td><td>改字凑数，掩盖凑整</td></tr><tr><td>翻译线</td><td>译文引入了原文没有的实体吗</td><td>职能语言偷换成解剖</td></tr></tbody></table></div>
+<p>复核的最后一步是把判断交回文本：这条判断依赖的那一句，能不能在原文里逐字找到？找不到，就说明它至少有一半是注家或后世的发挥，写的时候要降格。找得到，也还要问它是不是被剪过的版本——节选篇的剪口，正是藏象条文最容易被截断的地方。</p></div></div>
+  <div class="slide-foot"><span>25 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p>还有一处是关于「同字不同指」的提醒。「脾」「肾」「心」这些字，在藏象条文、在经脉条文、在后世方书里，指的常常不是同一个范围。读藏象时按职能范围解，读经脉时按循行路线解，读方书时按临床习惯解；三处混用，就会出现「肾虚为什么还分肾阴肾阳」「脾虚为什么还分脾气脾阳」这类看似矛盾、其实是范围不同的问题。先划定这个字当前在哪一层用，再谈它的虚实，才不会把不同层的问题叠成一个。</p>
+<p>一句话收束：藏象读得对不对，不看你背了多少职名，而看你能不能说出「这条判断落在表、规则、字段、参数哪一层，依赖哪一句约束，译文有没有偷偷引入实体」。三问都能答，判断就站得住；三问答不上，背得再多也只是记住了一张不相干的表。</p>
+<h3 id="边界">边界</h3></div></div>
+  <div class="slide-foot"><span>26 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、从职名到判断：藏象条文的读法与转写</div>
+                <div class="compact"><p>这一节能把藏象条文读得可复核、转得有着落，但它不裁「藏象是不是解剖」这个本体问题。本课只裁「这条条文在讲职能还是形质、这个判断落在哪一层」，不裁「中医的藏象能不能还原成器官」。真要往还原上走，那是另一门学问，超出本章。形质类比可以讲，但必须标清是类比；把它当原文结论，就是把一套职能语言硬塞进另一套结构语言，害处比含糊更大。这不是回避，是分工：凡是把藏象写成「某脏即某器官」的材料，先问它有没有原文依据；给不出原文、只给出现代生理对应的，不是《内经》在说，是作者在替它说。承认这层区别，读藏象才不会被两套语言来回拉扯，也才知道哪一句可以引、哪一句只是类比；读法可以更新，这条界线却不能因为流行某种对应就移动，也不能因为换了名词就当作新发现。</p>
+<p>&lt;!-- neijing:begin --&gt;</p></div></div>
+  <div class="slide-foot"><span>27 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">底本对读（自动生成，勿手改）</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>本章篇目</td><td>5 篇（教材本 4,188 字 / 全文 4,441 字，覆盖 94.3%）</td></tr><tr><td>节选篇</td><td>0 篇（教材本 &lt; 全文 90%）</td></tr><tr><td>docs 引文</td><td>1 条，<strong>全文篇内逐字命中 1 条</strong></td></tr><tr><td>底本</td><td>教材本 <code>standards/neijing-xuandu</code>（sha 见 README）· 全文 <code>standards/materials/neijing-quanwen</code>（155,206 字）</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>28 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">底本对读（自动生成，勿手改）</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>篇</th><th>版本</th><th>教材本字数</th><th>全文字数</th><th>相似度</th><th>定位</th></tr></thead><tbody><tr><td>六节藏象论</td><td>全文</td><td>1,023</td><td>1,178</td><td>0.923</td><td>黄帝内经·素问·六节藏象论（素问第9篇）</td></tr><tr><td>五脏生成</td><td>全文</td><td>811</td><td>857</td><td>0.96</td><td>黄帝内经·素问·五脏生成（素问第10篇）</td></tr><tr><td>五脏别论</td><td>全文</td><td>346</td><td>355</td><td>0.936</td><td>黄帝内经·素问·五脏别论（素问第11篇）</td></tr><tr><td>灵兰秘典论</td><td>全文</td><td>335</td><td>334</td><td>0.99</td><td>黄帝内经·素问·灵兰秘典论（素问第8篇）</td></tr><tr><td>本脏</td><td>全文</td><td>1,673</td><td>1,717</td><td>0.953</td><td>黄帝内经·灵枢·本脏（灵枢第47篇）</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>29 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">底本对读（自动生成，勿手改）</div>
+                <div class="compact"><blockquote><p>口径：逐字命中＝引文去掉标点后能在<strong>该篇全文</strong>里连续找到（折叠 遊/游、於/于 等已知异体）。
+教材本与全文不是同一文本：教材本是选读本，节选篇只保留教材要讲的部分，所以「教材本有、全文也有」才算同源；
+「教材本无、全文有」的段落不能引，只能说明是教材略去。</p></blockquote>
+<p>&lt;!-- neijing:end --&gt;
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>30 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ul><li><strong>本章不给「脾＝胰腺」「三焦＝淋巴」之类的对应。</strong> 这类等价式在文献里反复出现，但没有一条能被证实；给出去就是把职能语言偷换成结构语言，害处比含糊更大。</li><li><strong>官制表是隐喻，不是组织架构。</strong> 「君主」「将军」这些职名带强烈的政治隐喻色彩，能帮助记忆职能分工，但也会诱导「上下级命令」式的理解；原文的「相失」「相使」更接近耦合，不是服从。</li><li><strong>分类例外不修补。</strong> 胆的双重身份、膻中的无实体、脾胃合称，本章照原文呈现，不替它圆场。圆场会让读者以为原文比它实际更整齐。</li><li><strong>二十五变不能当量表用。</strong> 《本藏》只给定性描述，没有测量方法与判定阈值；把它做成问卷可以，但不能宣称那是《内经》原意。</li></ul>
+<blockquote><p><strong>免责声明：</strong> 本章是教学材料，藏象各条原文与字数均可在仓内全文语料中逐字核对。文中对官制表、藏泻规则的解读属文本阐释，不构成诊断标准、辨证依据或治疗建议；临床辨治须由具备资质的医师依具体病情作出。</p></blockquote></div></div>
+  <div class="slide-foot"><span>31 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="31">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>9 / 9</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>32 / 32</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

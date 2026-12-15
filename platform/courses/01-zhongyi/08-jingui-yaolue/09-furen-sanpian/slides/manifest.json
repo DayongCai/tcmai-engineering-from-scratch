@@ -1,6 +1,6 @@
 {
   "chapter": "09-furen-sanpian",
-  "slideCount": 31,
+  "slideCount": 33,
   "segmentCount": 10,
   "slides": [
     {
@@ -66,95 +66,105 @@
     {
       "n": 13,
       "segment": 5,
-      "chars": 333
+      "chars": 349
     },
     {
       "n": 14,
-      "segment": 6,
-      "chars": 345
+      "segment": 5,
+      "chars": 99
     },
     {
       "n": 15,
       "segment": 6,
-      "chars": 363
+      "chars": 345
     },
     {
       "n": 16,
-      "segment": 7,
-      "chars": 250
+      "segment": 6,
+      "chars": 368
     },
     {
       "n": 17,
-      "segment": 8,
-      "chars": 372
+      "segment": 6,
+      "chars": 250
     },
     {
       "n": 18,
-      "segment": 8,
-      "chars": 360
+      "segment": 7,
+      "chars": 372
     },
     {
       "n": 19,
-      "segment": 9,
-      "chars": 416
+      "segment": 7,
+      "chars": 360
     },
     {
       "n": 20,
-      "segment": 9,
-      "chars": 370
+      "segment": 8,
+      "chars": 397
     },
     {
       "n": 21,
       "segment": 9,
-      "chars": 410
+      "chars": 416
     },
     {
       "n": 22,
       "segment": 9,
-      "chars": 416
+      "chars": 370
     },
     {
       "n": 23,
       "segment": 9,
-      "chars": 408
+      "chars": 410
     },
     {
       "n": 24,
       "segment": 9,
-      "chars": 351
+      "chars": 416
     },
     {
       "n": 25,
       "segment": 9,
-      "chars": 407
+      "chars": 408
     },
     {
       "n": 26,
       "segment": 9,
-      "chars": 175
+      "chars": 351
     },
     {
       "n": 27,
       "segment": 9,
-      "chars": 351
+      "chars": 407
     },
     {
       "n": 28,
       "segment": 9,
-      "chars": 396
+      "chars": 175
     },
     {
       "n": 29,
       "segment": 9,
-      "chars": 420
+      "chars": 351
     },
     {
       "n": 30,
       "segment": 9,
-      "chars": 181
+      "chars": 396
     },
     {
       "n": 31,
+      "segment": 9,
+      "chars": 420
+    },
+    {
+      "n": 32,
+      "segment": 9,
+      "chars": 181
+    },
+    {
+      "n": 33,
       "segment": 10,
       "chars": 52
     }

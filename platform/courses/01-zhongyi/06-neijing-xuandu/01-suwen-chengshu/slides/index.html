@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 1 章 · 《黄帝内经》成书与文本结构：162 篇不是一个整体 · 幻灯片</title>
+<title>第 1 章 · 162 篇不是一部书，是一部丛书的合订本 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,59 +59,211 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 1 章 · 《黄帝内经》成书与文本结构：162 篇不是一个整体</h1></div>
-  <div class="slide-foot"><span>1 / 9</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 1 章 · 162 篇不是一部书，是一部丛书的合订本</h1></div>
+  <div class="slide-foot"><span>1 / 34</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「余子万民，养百姓而收其租税……令可传于后世，必明为之法。」——《灵枢·九针十二原》</blockquote></div>
-  <div class="slide-foot"><span>2 / 9</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「令可传于后世，必明为之法」——《灵枢·九针十二原》</blockquote></div>
+  <div class="slide-foot"><span>2 / 34</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">你说「《内经》讲阴阳五行」，但被问「素问和灵枢各多少篇、每篇多长、篇名是不是作者自标的」时答不上来；于是任何一句「内经云」你都无法判断它出自哪一部分、可信到什么程度。</p></div>
-  <div class="slide-foot"><span>3 / 9</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">你在论文或讲稿里写「《内经》认为……」时，被追问一句「哪一篇？原文怎么说的？教材里有还是全文里有？」就答不上来。可复算的底数是这样的：162 篇、原文 155,206 字，而教学用的选读本只有 136,032 字——两者相差 19,174 字，占全文 12.4%。这意味着你从教材上背下来的「原文」，每八句里可能有一句在全文里根本不是那个样子。于是那句「内经云」既不能核，也不能辩。</p></div>
+  <div class="slide-foot"><span>3 / 34</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫(引用经典时说不出篇名与位置，等于没有依据) + 知识积累(文本结构实测 × 三级对象 = 一个能定位、能统计、能说明边界的引文系统)</p></div>
-  <div class="slide-foot"><span>4 / 9</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（中医的论证习惯是「引经据典」，一句没有出处的经典等于没有依据；而审稿、答辩、临床带教三个场合都会当场追问篇名） + 知识积累（《内经》不是一本书，是 162 篇不同来源文本的合订；不先建立「篇—段—原文/注」三级定位，读得再多也是散的）</p></div>
+  <div class="slide-foot"><span>4 / 34</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">学习目标</div>
-                <div class="compact"><ul><li>说出《内经》的构成：素问 81 篇 + 灵枢 81 篇 = 162 篇，以及两书各自的体量差异</li><li>用实测数字说明「素问篇均比灵枢长」，并解释这个差异对选读意味着什么</li><li>理解「篇—章—节」三级对象与「篇名锚定」原则，说清为什么篇名可以当主题标签</li><li>用代码算出任意一篇的字数、条数与其在全书中的占比</li></ul></div></div>
-  <div class="slide-foot"><span>5 / 9</span><span>objectives</span></div>
+  <div class="slide-inner"><div class="kicker">一、两个入口可以现算：体量与篇名</div>
+                <div class="compact"><h3 id="体量-论与术分家">体量：论与术分家</h3>
+<p>仓内全文语料（<code>standards/materials/neijing-quanwen</code>）按「原文」块逐段统计，得：</p>
+<div class="table-wrap"><table><thead><tr><th></th><th>篇数</th><th>原文汉字</th><th>篇均汉字</th><th>原文段数</th><th>篇均段数</th><th>字/段</th></tr></thead><tbody><tr><td>素问</td><td>81</td><td>88,940</td><td>1,098</td><td>1,887</td><td>23.3</td><td>47.1</td></tr><tr><td>灵枢</td><td>81</td><td>66,266</td><td>818</td><td>1,260</td><td>15.6</td><td>52.6</td></tr><tr><td>合计</td><td>162</td><td>155,206</td><td>958</td><td>3,147</td><td>19.4</td><td>49.3</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>5 / 34</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact denser"><h3 id="实测-两书不是同一副骨架">实测：两书不是同一副骨架</h3>
-<p>据仓库内原件（<code>standards/materials/neijing-quanwen/</code>，源 <code>黄帝内经全文.xls</code>）逐表统计：</p>
-<div class="table-wrap"><table><thead><tr><th></th><th>篇数</th><th>正文字数</th><th>篇均字数</th><th>篇均条文数</th></tr></thead><tbody><tr><td>素问</td><td>81</td><td>318,616</td><td><strong>3,934</strong></td><td>47.6</td></tr><tr><td>灵枢</td><td>81</td><td>242,495</td><td><strong>2,994</strong></td><td>32.1</td></tr><tr><td>合计</td><td>162</td><td>561,111</td><td>3,464</td><td>39.9</td></tr></tbody></table></div>
-<p>素问篇均比灵枢长约 31%。这不是排版差异，而是体裁差异：素问多论（阴阳、藏象、运气），灵枢多术（九针、经脉、骨度）。<strong>选读时把它们当同一体裁处理，就会用读论文的方法读操作手册。</strong></p>
-<h3 id="三级对象与篇名锚定">三级对象与篇名锚定</h3>
-<p>《内经语义域》把语言表达对象分成三级：<strong>篇 obj → 章 obj → 节 obj</strong>。三级不是阅读习惯，而是可抽取的规则：篇名由作者自标，所以篇名可以作为语义域的权威归类依据；章与节则靠文意切分，必须靠夹注清洗（如「（别本作睹）」「（《太素》为…）」）先剥掉校勘内容，否则切出来的「章」会带着别人的批注。</p>
-<p>这条规则的实际后果：<strong>「内经云」这三个字不合格</strong>。合格的引用必须到篇，且注明是原文还是后人注释 —— 本仓库的材料把「原文」与「注释」分成两类块，正是为了这件事。</p>
-<h3 id="篇名不是章节号">篇名不是章节号</h3>
-<p>素问的篇名（上古天真论、阴阳应象大论、至真要大论）是主题标签，不是编号；灵枢同理（九针十二原、本输、小针解）。所以「第 5 篇」这种说法必须绑定具体版本 —— 不同版本编次不同。这一点在下一章（文本结构）与伤寒的条号问题上是同一个坑。</p></div></div>
-  <div class="slide-foot"><span>6 / 9</span><span>concept</span></div>
+  <div class="slide-inner"><div class="kicker">一、两个入口可以现算：体量与篇名</div>
+                <div class="compact"><p>两个数字值得停一下。第一，<strong>素问篇均比灵枢长 34%</strong>（1,098 / 818）。这不是排版，是体裁：素问多论（阴阳、藏象、运气、治则），一篇要展开一条推理链；灵枢多术（九针、经脉、骨度、刺法），一篇是一组操作条目。第二，<strong>段落的切分方向相反</strong>：素问一篇 23.3 段、灵枢一篇 15.6 段，但灵枢每段更长（52.6 字对 47.1 字）。也就是说，灵枢的条目在电子整理时被合并成了较长的规程段，而素问的问答被切得更碎。这两个数字都不是体裁本身，而是<strong>体裁加上切分规则</strong>的结果——统计结构时，切分规则必须一起交代。</p>
+<p>篇长分布是长尾的，不是钟形：中位数 696.5 字，最短的《灵枢·背俞》只有 146 字 2 段，最长的《素问·六元正纪大论》9,314 字 197 段——<strong>相差 63 倍</strong>。任何「平均一篇」的说法都会失真：你读十篇短的，抵不上一篇《六元正纪》。</p>
+<h3 id="篇名-作者自标的主题标签">篇名：作者自标的主题标签</h3></div></div>
+  <div class="slide-foot"><span>6 / 34</span><span>body</span></div>
 </section>
 <section class="slide" data-i="6">
-  <div class="slide-inner"><div class="kicker">BUILD IT · 从零实现</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">js</div><pre><code class="lang-js">// code/main.js：读本仓库的内经全本，算每篇字数/条数/占比，并按篇名检索
-const { readWorkbook } = require('../../../scripts/lib_xls');
-const wb = readWorkbook('standards/materials/neijing-quanwen/sources/黄帝内经全文.xls');
-function stats() { /* 逐表统计 SW/LS 前缀，返回 {book, pian, chars, blocks} */ }
-function find(name) { /* 按篇名片段检索，返回篇名 + 字数 + 条数 */ }</code></pre></div></div></div>
-  <div class="slide-foot"><span>7 / 9</span><span>build</span></div>
+  <div class="slide-inner"><div class="kicker">一、两个入口可以现算：体量与篇名</div>
+                <div class="compact"><p>《内经》每一篇都有篇名，且篇名与内容大体相扣：上古天真论讲养生与肾气盛衰、阴阳应象大论讲阴阳与五行映射、至真要大论讲六气与治则、九针十二原讲针具与十二原穴。这不是后人加的目录，而是文本自带的主题标签，所以篇名可以作为<strong>语义归类依据</strong>的第一层，也可以当「一级对象」来编目。</p>
+<p>但它只能当标签，不能当编号。<strong>不同整理本的编次并不一致</strong>，「第 5 篇」这种说法必须绑定版本；要指认位置，写成「素问第 5 篇·阴阳应象大论」这种复合形式，别用裸序号。裸序号在跨版本引用时会静默指错篇，而错指不会报错。</p>
+<p>篇名还暴露另一个事实：162 篇不是一人一时之作。篇间体例不一（通篇问答、纯条目、夹韵语口诀三种并存），重复与矛盾并存。同一句「阴阳者，天地之道也」在《阴阳应象大论》出现，《天元纪大论》几乎原样复现，只是主语换成了「五运阴阳」——这不是抄袭，是同一学派的共用句式在两个传承链上各留了一份。</p></div></div>
+  <div class="slide-foot"><span>7 / 34</span><span>body</span></div>
 </section>
 <section class="slide" data-i="7">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node code/main.js
-node --test code/main.test.js</code></pre></div>
-<p>预期：<code>stats()</code> 输出素问 81 篇 318,616 字、灵枢 81 篇 242,495 字，合计 561,111 字；<code>find('至真要大论')</code> 返回该篇的篇名与字数，且拒绝返回空结果（找不到就说找不到）。</p>
-<p>&lt;!-- neijing:begin --&gt;</p></div></div>
-  <div class="slide-foot"><span>8 / 9</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、两个入口可以现算：体量与篇名</div>
+                <div class="compact"><p>还有一层麻烦：<strong>同一篇有两个名字</strong>。教材本用今字（本脏、五脏生成、五脏别论），全文本仍作古字（本藏、五藏生成、五藏别论）；遗篇在教材本里带「遗篇·」前缀，在全文里没有。这类差异必须逐条列表，本仓的做法是建一张异名表一条一条写死；不能靠模糊匹配——模糊匹配会把《本藏》判到别的篇，把整篇静默算成 0 字，而 0 不会报错，只会让你的覆盖率凭空少一块。</p></div></div>
+  <div class="slide-foot"><span>8 / 34</span><span>body</span></div>
 </section>
 <section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、教材本与全文：一句话可能不在教材里</div>
+                <div class="compact"><p>本课有两套底本，各管一段：</p>
+<ul><li><strong>教材选读本</strong>（<code>standards/neijing-xuandu</code>）：31 个篇类、162 篇、136,032 字，是教学用的通读注释本；</li><li><strong>全文</strong>（<code>standards/materials/neijing-quanwen</code>）：162 篇、155,206 字，是逐字引用的裁判。</li></ul>
+<p>二者分工用一句话说清：<strong>教材本是教学的通读注释本，负责注释、篇导读与编排；全文是逐字引用的裁判</strong>。判断一句话能不能引，只认后者。</p>
+<p>两者不是同一文本。本章的四篇里，三篇基本等同全文（相似度 0.949–0.983），《至真要大论》却是<strong>节选</strong>：教材本 2,421 字，全文 7,018 字，相似度 0.191。也就是说，教材这一篇与全文的相似度只有 0.191，字数只及 34.5%（2,421 / 7,018），删掉的主要是六气胜复与方制君臣的大段推演。</p></div></div>
+  <div class="slide-foot"><span>9 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、教材本与全文：一句话可能不在教材里</div>
+                <div class="compact"><p>这个差异不是瑕疵，是选读本的职责。但它产生一个陷阱：<strong>你从教材上记住的「原文」，可能是一个被剪过的句子</strong>，而剪口处不留痕迹。本章四篇合计，教材本 6,789 字对全文 11,557 字，覆盖 58.7%——四篇里有近一半的文字不在教材上。</p>
+<p>另外，教材本的每一篇里还分了「原文」与「注释」两类块。<strong>注释不是原文</strong>：把注文当经文引，是这一行最常见的硬错。引用时写清是经文还是注，是本课的底线。</p></div></div>
+  <div class="slide-foot"><span>10 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、判据：哪一句能当依据，哪一句只能当参照</div>
+                <div class="compact"><h3 id="三项核对必须在动笔前做完">三项核对必须在动笔前做完</h3>
+<p>拿任何一句「内经说」去用，先核三件事，缺一件就不许写进稿子：</p>
+<ol><li><strong>篇名核对</strong>：这句在哪一篇？给出素问/灵枢 + 篇名 + 篇序，三样齐。篇名对不上全书篇目表的，直接判为记错。</li><li><strong>版本核对</strong>：这句在教材本、全文里各是什么形态？教材本缺、全文有的段落只能说明教材略去，不能当教材引；版本不同而字句有异的，按你要引的那一版写，并注明版本。</li><li><strong>字句核对</strong>：把这句去掉标点后在该篇全文里逐字搜。搜不到就是改过字、串过篇或者根本是转述；节引用「……」断开可以，改字不可以。</li></ol>
+<h3 id="两档判据">两档判据</h3></div></div>
+  <div class="slide-foot"><span>11 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、判据：哪一句能当依据，哪一句只能当参照</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>档</th><th>成立条件</th><th>能拿它做什么</th><th>不能拿它做什么</th></tr></thead><tbody><tr><td><strong>依据</strong></td><td>篇名可定位、全文逐字命中、上下文完整（剪口之外）、是经文而非注文</td><td>作为论证的前提引用；作为操作规范的出处；作为反驳别人的证据</td><td>不能跨篇拼句，不能把两篇的句子并成一句「内经认为」</td></tr><tr><td><strong>参照</strong></td><td>命中但有剪口、属注文与通读、属后人推演、或只有转述而无原句</td><td>说明某一学派的说法倾向；提示可以往哪篇去找</td><td>不能当定义、不能当操作依据、不能写「原文明确规定」</td></tr></tbody></table></div>
+<p>划档的分界线只有一条：<strong>能不能给出一串连续的字，让别人在同版本里搜到并读出同一个意思</strong>。能，是依据；只能给出大意，是参照。四类常见写法的问题可以直接对照：</p></div></div>
+  <div class="slide-foot"><span>12 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、判据：哪一句能当依据，哪一句只能当参照</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>写法</th><th>问题</th></tr></thead><tbody><tr><td>「内经云：精神内守，病安从来」</td><td>无篇名，不可定位</td></tr><tr><td>「上古天真论说……」</td><td>无书名；同名篇在其他典籍里也可能存在</td></tr><tr><td>「《素问》讲恬淡虚无」</td><td>无篇名，无法核</td></tr><tr><td>「《素问·上古天真论》认为养生很重要」</td><td>有出处但无原文，是转述不是引用</td></tr></tbody></table></div>
+<p>第四种最常见，也最容易被自己骗过去：转述听起来像引用，但它把「我认为」伪装成了「原文说」。</p>
+<h3 id="四种失效模式">四种失效模式</h3></div></div>
+  <div class="slide-foot"><span>13 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、判据：哪一句能当依据，哪一句只能当参照</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>失效模式</th><th>表现</th><th>拦法</th></tr></thead><tbody><tr><td><strong>以注代经</strong></td><td>把教材「注释」「通读」块的话当经文引，字数还很好看</td><td>引文必须落在 <code>units.json</code> 的 <code>body</code> 里，<code>notes</code>/<code>tongdu</code> 一律不算</td></tr><tr><td><strong>断章取义</strong></td><td>单取「壮火食气」，读成火邪致病；放回《阴阳应象大论》的气味讨论，它讲的是药食气味的厚薄</td><td>引用必须带上下文一句，段级定位不能省</td></tr><tr><td><strong>版本混用</strong></td><td>前半句抄教材本、后半句抄全文，拼出一句两版都没有的话</td><td>一条引文只允许一个版本，跨版差异单列</td></tr><tr><td><strong>望文生义</strong></td><td>用现代词义解古字，如把「走」读成步行、「写」读成书写</td><td>疑难字先查该篇注文与异文，再定词义</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>14 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、读法与记录：从选文到引用的六个动作</div>
+                <div class="compact"><ol><li><strong>定篇</strong>：按主题在 162 篇里定位，先查篇名表，再读篇首三段确认主题相符。</li><li><strong>取版</strong>：明确这一条引教材本还是全文；教材本只作教学导读，引用落到全文。</li><li><strong>切片</strong>：按段取，不按句取。段的边界决定上下文，句的边界只管停顿。</li><li><strong>验字</strong>：去标点后在该篇全文里逐字搜，命中的记「依据」，不命中的记「参照」并写明原因。</li><li><strong>标级</strong>：在记录里写清依据/参照，参照项不许出现在论证的前提位置。</li><li><strong>留痕</strong>：字数、版本、相似度一并记下，让别人能拿同一份语料复算出同一个数。</li></ol>
+<p>前五步是判断，第六步是让它可被检验。<strong>可复算是引用能被别人检验的前提</strong>；至于这句话在临床上对不对，是后面九章的事。</p>
+<p>记录字段固定为八项，缺项即视为未核：</p></div></div>
+  <div class="slide-foot"><span>15 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、读法与记录：从选文到引用的六个动作</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>字段</th><th>填什么</th><th>为什么必须记</th></tr></thead><tbody><tr><td>引文</td><td>去标点后的连续汉字</td><td>供逐字检索</td></tr><tr><td>书名·篇名</td><td>素问/灵枢 + 篇名</td><td>定位到篇，防止串篇</td></tr><tr><td>篇序</td><td>素问第 N 篇 / 灵枢第 N 篇</td><td>版本不同则序不同，须与版同记</td></tr><tr><td>版本</td><td>教材本 / 全文</td><td>决定字句形态</td></tr><tr><td>字数</td><td>该篇教材本字数 / 全文字数</td><td>判断是否节选、剪口在哪</td></tr><tr><td>命中</td><td>逐字命中 / 未命中</td><td>依据与参照的分界</td></tr><tr><td>上下文</td><td>前后各一句的首尾</td><td>断章取义的唯一拦截</td></tr><tr><td>判定</td><td>依据 / 参照（参照须写原因）</td><td>决定能不能进论证</td></tr></tbody></table></div>
+<p><strong>考核项（三条，逐条可判对错）</strong>：一、任给一句本章引文，须能说出书名、篇名、篇序，并当场在全文里搜到；说不出或搜不到，判不合格。二、任给一章的篇目，须能算出教材本与全文的字数与覆盖率，并与本仓 <code>chapter-map.json</code> 的数一致。三、任给一条「内经认为」，须能判它是依据还是参照，并说出判定的那一条理由。</p></div></div>
+  <div class="slide-foot"><span>16 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact"><p>前四节解决的是「哪一篇、哪个版本、能不能引」。这一节再往下走一步：一条能引的条文，怎么变成一句站得住的判断。这条链有五环——体裁、语境、训释、注家、转写，环环相扣，缺一环，判断就悬空。前四节给的是「可核」的最低标准，这一节给的是「可核之后还能不能讲清楚」的更高一档。</p>
+<h3 id="体裁决定读法-三种句子要三种读法">体裁决定读法：三种句子要三种读法</h3>
+<p>同样一句「阴阳者，天地之道也」，放在问答体里和放在条目体里，读法并不一样。问答体有问者、有答者，答语是针对某个具体追问给的，所以要连问句一起读，先弄清问的到底是「定义」还是「分类」还是「例外」；条目体是并列的规程，条目之间大体可以互换位置，读的是「这一条管什么、不管什么、与相邻条目怎么分工」；韵语体为了押韵会压缩甚至倒装，字面不能逐字坐实，要先还原语序再取义。本章涉及的三类文本，《素问》多问答，《灵枢》多条目，口诀与韵语散在两者之间。</p></div></div>
+  <div class="slide-foot"><span>17 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact"><p>判体裁的办法很土，但有效：看有没有「黄帝问曰」「岐伯曰」这类问答标记，看句子是不是整齐对仗，看有没有为了凑韵而牺牲语序的痕迹。分类一旦判错，最直接的后果是把一句「针对某问的回答」当成「放之四海的普遍定义」。这正是断章取义最常见的一种来源：问句被删掉，答语被当成定义。读一段，先把这一段的起句和问句找出来；起句与问句往往比被引的那一句更能定调。</p>
+<p>体裁之外还有一层是段内语境。一段之内通常有「起—承—转—结」四拍：先立一个说法，再举例或反证，最后收一句约束。很多被单独摘出来当「原文规定」的句子，恰恰是那段里的「转」或「结」；离开了前面的「起」，它就成了没有前提的断言。举个例子，某些「凡……者」的总结句，前面其实已经限定了「在某某情况下」，摘句的人只留后半，边界就丢了。</p></div></div>
+  <div class="slide-foot"><span>18 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>体裁</th><th>识别标记</th><th>读法要点</th><th>最常见的误读</th></tr></thead><tbody><tr><td>问答体</td><td>问曰、答曰</td><td>连问句一起读，辨问的是定义还是例外</td><td>删问句，把答语当定义</td></tr><tr><td>条目体</td><td>并列短句、无明显问答</td><td>读分工与边界，条目可互换</td><td>把一条当全部</td></tr><tr><td>韵语体</td><td>对仗、押韵、语序反常</td><td>先还原语序再取义</td><td>逐字坐实，读成定义</td></tr></tbody></table></div>
+<h3 id="术语训释-一个字要有三条证据">术语训释：一个字要有三条证据</h3>
+<p>古字一字多义，训释不能凭现代语感。可用的证据有三条，按可靠性排：一是本篇自注，即同一篇里对某个字的当场解释，最硬，因为它出自文本内部，不假外求；二是他篇互见，同一学派在另一篇里用同一个字，可作旁证，用来确认这个字在本学派里的常用义；三是注家训诂，王冰的次注、张介宾的《类经》、张志聪的《集注》各有取径，是第三条证据，但引用时必须标清是谁说的、在哪本书里说的。三条证据齐了，训释才站得住；只有第三条，就只能算「某注家的一种读法」，不能写成「原文如此」。</p></div></div>
+  <div class="slide-foot"><span>19 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact"><p>常见的三类字要特别当心。通假字，如「内」作「纳」、「能」作「耐」，按本字读会把意思读反，甚至读成相反的动作；异体字，如「藏」与「脏」、「遊」与「游」、「穀」与「谷」，是同一个字的不同写法，不是两个概念，统计时若不合并不仅词次失真，还会把一处引文判成「查无此篇」；古今字，如「写」古义近「泻」、「走」古义近「跑」、「丈夫」指成年男子而非配偶，用今义去套，整句就走样。</p>
+<div class="table-wrap"><table><thead><tr><th>类别</th><th>例子</th><th>按今义读会怎样</th><th>处置</th></tr></thead><tbody><tr><td>通假</td><td>内→纳、能→耐</td><td>动作方向读反</td><td>先找本字，再取义</td></tr><tr><td>异体</td><td>藏/脏、遊/游</td><td>同一所指被拆成两项</td><td>统计前合并，写明规则</td></tr><tr><td>古今</td><td>写→泻、走→跑</td><td>词义整体偏移</td><td>查古义，不套今义</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>20 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact dense"><p>本课的做法是：凡疑难字，先在本篇找有没有当场解释，没有再到同派他篇找用例，最后才引注家，并把三条证据分别写入记录。这样处理的好处是，读者不必相信任何一个权威，只要顺着三条证据自己走一遍，就能得到同一个训释，或者至少知道分歧卡在哪一条证据上。</p>
+<h3 id="注家分歧-先分它是哪一类分歧">注家分歧：先分它是哪一类分歧</h3>
+<p>注家吵架，不外两类。一类是训诂层：这个字到底当什么讲，属于可以靠字书、异文、上下文裁决的问题，有对错可言；另一类是义理层：这句话在理论上该往哪个方向发挥，属于学派立场，往往谁也说服不了谁，也没有唯一答案。两类分歧的处置完全不同——训诂层要给出取舍并说明依据，义理层则应当并列保留，标清各家，不强行统一。</p>
+<p>取舍的标准不是「谁名气大」，而是「谁更贴本篇的体例与上下文」。同一句里的一个虚词，若按某注读来与全段语气不合，即便那位注家地位再高，也应当让位给更贴文本的读法；反过来，一位名气不大的注家，只要他的训释能在本篇找到内证，就应当被采信。判据始终落在文本，不落在人名。</p></div></div>
+  <div class="slide-foot"><span>21 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact"><p>义理层的分歧要换一种态度。遇到「这句话到底在讲养生还是讲治国」这类问题，硬选一家当定论，等于把学派之争伪装成文本事实。本课的记录表因此单列一栏「注家」，允许一格写两家，并注明「并列，不裁」。这条规矩看起来保守，实际是保护读者：让他知道哪里是文本、哪里是解释，也就知道哪些结论可以直接引，哪些只能作为「某派主张」来引。</p>
+<p>还有一种更隐蔽的分歧：注家并不直接下判断，而是通过「改字」「补字」「移简」来表态。见到注文说「当作某」「疑衍」「当在某某之前」，就说明这条文本本身在流传中有问题，此时的取舍已经超出训释，进入校勘。凡遇此类，记录里要单列「校勘」一项，说明是依哪一版本、哪一注家的改法；不写清楚，就等于悄悄替换了原文。</p>
+<h3 id="转写链-从原文到判断的五步">转写链：从原文到判断的五步</h3></div></div>
+  <div class="slide-foot"><span>22 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact"><p>把一条条文转成判断，走五步：定篇与版本；还原段内语境；训释关键术语；列出注家分歧并分档；最后才写判断，并标明这条判断依赖上述哪几步。任何一步跳过，判断就不可复核。这五步与本章记录八项是一套东西的两种写法：八项是静态的记录格式，五步是动态的操作顺序。</p>
+<div class="table-wrap"><table><thead><tr><th>步</th><th>做什么</th><th>少了它会怎样</th></tr></thead><tbody><tr><td>一</td><td>定篇、定版本（教材本/全文）</td><td>引文可能来自剪过的版本</td></tr><tr><td>二</td><td>还原段内起承转结</td><td>把「转」「结」当成定义</td></tr><tr><td>三</td><td>训释关键术语（三条证据）</td><td>一字读错，整句读反</td></tr><tr><td>四</td><td>列注家分歧，分训诂/义理两档</td><td>把学派主张当文本事实</td></tr><tr><td>五</td><td>写判断并标依赖</td><td>判断无法回查</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>23 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact"><p>【合成案例】一位讲者要在讲座里说「《内经》认为情志可以致病」。第一步，他得先定位：这句话横跨《举痛论》的九气与《阴阳应象大论》的五志，两篇都相关，不能只说「内经」两个字了事。第二步，看语境：九气那段是列举「怒则气上」等九种气机偏移，五志那段是把五志配五行，两处的论证目的并不相同，一处讲气机升降，一处讲五行归类，不能混成一句。第三步，训「气」：这里是气机，不是某种物质，也不是呼吸之气。第四步，注家分歧：九气是否等同于「情志致病」，各家取舍不一，只能并列，并注明这是归纳而非单句明文。第五步才写判断，落成一句带条件的话：「据九气与五志两处，情志可使气机偏移，此说属归纳，非某一句的明文规定。」这样写出来的判断，别人能顺着五步回查；跳过前四步直接说「内经认为」，就只是一句无法追问的口号。</p></div></div>
+  <div class="slide-foot"><span>24 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact"><p>本例为合成，用于演示流程，不对应任何真实病案，也不构成任何诊疗建议。合成案例的价值只在于把流程走一遍：它证明这条链是可操作的，而不是一套只能背不能用的说法。真实病案涉及剂量、体质、病程，远非五步能覆盖；五步只管「这句判断有没有文本依据」，不管「这个病人该怎么治」。</p>
+<h3 id="复核-让第三个人能重走一遍">复核：让第三个人能重走一遍</h3>
+<p>判断写完还不算完，要能交给第三个人复核。复核的标准不是「他说得对不对」，而是「他能不能用你留下的字段，自己走一遍得出同一个结论」。为此，每条重要判断下面至少留三样东西：一句可逐字检索的引文（或明确说明「此处只给大意」）、一个能定位到篇的出处、一句「这条判断依赖哪几步」的自述。三样齐了，别人复的是过程，不是印象。</p></div></div>
+  <div class="slide-foot"><span>25 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact"><p>复核时最该盯的是反例，而不是例证。一条判断如果只能举出支持它的例子，就还没有被检验；要主动去找「同样符合条件、结论却相反」的情况。比如「某症状归某脏」的判断，就要找有没有同一症状归了别处、并且同样成立的条文；找得到，说明这条判断是「首选」而非「唯一」，写的时候就得降格。找不到，也不能据此宣称它「唯一成立」，只能说「在本语料里未找到反例」——这两种说法差别很大，前者是逻辑结论，后者是检索结论。</p>
+<p>还有一件常被忽略的事：把不确定写在明处。判断里凡有「大约」「倾向于」「多数情况下」这类词，都要落到具体依据上，不能只当口头缓冲。读者看到「多数情况下」，应当能顺着记录查到那个「多数」是怎么数出来的；查不到，这个缓冲就是遮掩。与其写一个圆滑的模糊句，不如写清「此处证据不足，暂记为参照」，把不确定本身当成一条要交代的信息，而不是要藏起来的弱点。</p></div></div>
+  <div class="slide-foot"><span>26 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact"><p>这三条合起来，就是本课对「可讲」的定义：能被复核、经得起反例、把不确定写在明处。做到这三条，一条判断哪怕结论保守，也仍然是可靠的；做不到，哪怕结论听起来再漂亮，也只是把印象换了个说法。</p>
+<p>还有一处要交代的是「谁在读」。同一条判断，写给同行、写给临床、写给一般读者，措辞的详略与保留度不同，但底层的五步不能省。写给同行可以省去众所周知的前提，写给一般读者必须把「这是归纳不是明文」说出来；无论写给谁，出处与降格的那一句都在。省略受众这一步，会让同一句判断在两处读者那里得到不同分量的信任，而分量本应由证据决定，不由语气决定。</p>
+<p>再补一句关于版本的：同一判断若在教材本与全文措辞有差，正文只引一版，但在记录里两版都要留。读者换一版复核时，若只看到一版，会以为你引错了；两版并列，他一看就知道差在剪口，不会误判。版本并列不是冗余，是把「剪口在哪里」这件最容易出错的事，提前替读者标了出来。</p>
+<h3 id="这一节的边界">这一节的边界</h3></div></div>
+  <div class="slide-foot"><span>27 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、从「篇」到「句」：一条可复述的转写链</div>
+                <div class="compact"><p>体裁、语境、训释、注家这四层能让一条判断可复核，但不能替它担保「医理上一定对」。文本层能回答「原文这么说、这个字这么解、这家这么注」，不能回答「这么治一定有效」。把可复核误当成正确，是这一行另一类常见的越界，其危害不亚于无出处。判断的临床效力，仍要靠后面几章的病机、诊法、治则去接；本章只把第一段路铺平，剩下的路由后面几章接着走。</p>
+<p>&lt;!-- neijing:begin --&gt;</p></div></div>
+  <div class="slide-foot"><span>28 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">底本对读（自动生成，勿手改）</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>本章篇目</td><td>4 篇（教材本 6,789 字 / 全文 11,557 字，覆盖 58.7%）</td></tr><tr><td>节选篇</td><td>1 篇（教材本 &lt; 全文 90%）</td></tr><tr><td>docs 引文</td><td>1 条，<strong>全文篇内逐字命中 1 条</strong></td></tr><tr><td>底本</td><td>教材本 <code>standards/neijing-xuandu</code>（sha 见 README）· 全文 <code>standards/materials/neijing-quanwen</code>（155,206 字）</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>29 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">底本对读（自动生成，勿手改）</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>篇</th><th>版本</th><th>教材本字数</th><th>全文字数</th><th>相似度</th><th>定位</th></tr></thead><tbody><tr><td>上古天真论</td><td>全文</td><td>905</td><td>906</td><td>0.983</td><td>黄帝内经·素问·上古天真论（素问第1篇）</td></tr><tr><td>阴阳应象大论</td><td>全文</td><td>1,885</td><td>2,031</td><td>0.949</td><td>黄帝内经·素问·阴阳应象大论（素问第5篇）</td></tr><tr><td>至真要大论</td><td>节选</td><td>2,421</td><td>7,018</td><td>0.191</td><td>黄帝内经·素问·至真要大论（素问第74篇）</td></tr><tr><td>九针十二原</td><td>全文</td><td>1,578</td><td>1,602</td><td>0.974</td><td>黄帝内经·灵枢·九针十二原（灵枢第1篇）</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>30 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">底本对读（自动生成，勿手改）</div>
+                <div class="compact"><blockquote><p>口径：逐字命中＝引文去掉标点后能在<strong>该篇全文</strong>里连续找到（折叠 遊/游、於/于 等已知异体）。
+教材本与全文不是同一文本：教材本是选读本，节选篇只保留教材要讲的部分，所以「教材本有、全文也有」才算同源；
+「教材本无、全文有」的段落不能引，只能说明是教材略去。</p></blockquote>
+<p>&lt;!-- neijing:end --&gt;
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>31 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ul><li><strong>字数口径依赖清洗规则。</strong> 本章所有字数按「去掉标点与空白后的汉字数」计，含异体字、不含篇名与校勘夹注。换口径数字会变，所以每个数字都标了来源文件。</li><li><strong>162 篇不等于 162 个作者。</strong> 本章只做结构与量的描述，不做作者判定、不做成书年代的裁断。七篇大论是否为后补、遗篇是否可信，是学术史问题，本章不裁。</li><li><strong>本仓用的是电子整理本，不是校勘底本。</strong> 异体字、通假字、错简都可能与刻本不同。一切引文以所用底本为准，本章不承担校勘职能。</li><li><strong>篇均数字不能判优劣。</strong> 灵枢篇短是体裁所致，不是内容单薄；拿篇均字数当重要性是典型的指标误用。</li><li><strong>「全文」也只是这份语料里的全文。</strong> 它比教材本全，但不等于传世善本全貌；两者都缺的段落，本仓不补。</li><li><strong>记录表不解决义理分歧。</strong> 八项字段只能保证引文可核，不能保证理解正确；同一句在依据档上仍可能被两位注家读出相反的意思。</li></ul></div></div>
+  <div class="slide-foot"><span>32 / 34</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><blockquote><p><strong>免责声明：</strong> 本章为教学材料，字数为脚本对仓内语料的实测结果，可直接复核；文本校勘与版本判断不属本章范围。本章不构成诊疗建议，也不构成对任何具体病证的诊断或治疗意见。</p></blockquote></div></div>
+  <div class="slide-foot"><span>33 / 34</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="33">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>9 / 9</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>34 / 34</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

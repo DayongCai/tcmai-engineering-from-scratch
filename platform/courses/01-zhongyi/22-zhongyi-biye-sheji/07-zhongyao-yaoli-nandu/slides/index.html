@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 7 章 · 中药系·案例三：药理 97 万字难度图谱——教培与继续教育的选题引擎 · 幻灯片</title>
+<title>第 7 章 · 难度图谱是代理指标，不能替老师判难 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,104 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 7 章 · 中药系·案例三：药理 97 万字难度图谱——教培与继续教育的选题引擎</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 7 章 · 难度图谱是代理指标，不能替老师判难</h1></div>
+  <div class="slide-foot"><span>1 / 17</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「医之为道，君子用之以卫生」——教材·第7章·7.1（《本草纲目·序例》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「学然后知不足，教然后知困」——《礼记·学记》</blockquote></div>
+  <div class="slide-foot"><span>2 / 17</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">用「字数 × 数值密度」能否预测哪些小节最难学？预测在哪些小节失效？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">药理底本 49 章、196 节、588 小节、971,179 汉字，平均每小节 1,651.7 字；全库数值仅 421 个，平均每小节 0.72 个。用「字数 × 数值密度」排序时，数值为 0 的小节会被排到最容易的一端——失效就发生在这里，而不是在排序算法里。</p></div>
+  <div class="slide-foot"><span>3 / 17</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（继续教育与教培要排选题，不能靠「我觉得这章难」）+ 知识积累（588 小节已切分，字数与数值可逐节现算）</p></div>
+  <div class="slide-foot"><span>4 / 17</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/07-zhongyao-yaoli-nandu
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：把「难」换成一个可算的代理</div>
+                <div class="compact dense"><p>本章的命题是：<strong>用「字数 × 数值密度」能否预测哪些小节最难学，预测在哪些小节失效</strong>。前半句是方法，后半句才是毕设真正要交的东西。只报「我做了一张难度图谱」的，等于只交了前半句。</p>
+<p>母体先摆清：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>数</th><th>派生</th></tr></thead><tbody><tr><td>章</td><td>49</td><td>—</td></tr><tr><td>节</td><td>196</td><td>每章 4.0 节</td></tr><tr><td>小节</td><td>588</td><td>每节 3.0 小节</td></tr><tr><td>段</td><td>7,455</td><td>每小节 12.7 段</td></tr><tr><td>汉字</td><td>971,179</td><td>每小节 1,651.7 字</td></tr><tr><td>数值</td><td>421</td><td>每小节 0.72 个</td></tr></tbody></table></div>
+<p>1,651.7 字这个小节均值，说明教材的小节体量相对均匀；0.72 个数值则说明，<strong>大多数小节里根本没有任何数字</strong>。这两条放在一起，就决定了排序方法的命运：以字数为主要权重时，长小节排前面，这没问题；把数值密度乘进去时，数值为 0 的小节乘积归零，会被排到最容易的一端，而它们往往是纯理论小节——恰恰最难。</p></div></div>
+  <div class="slide-foot"><span>5 / 17</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：把「难」换成一个可算的代理</div>
+                <div class="compact"><p>所以「难」这个字必须先降级。本章不定义「难」，只定义<strong>可量化的代理</strong>：读起来费时的（字数多）、需要记具体数值的（数值密度高）。代理有边界，边界就是它测不到「概念抽象」这一层。论文里写「难度代理」而不是「难度」，是本章的第一个硬要求；写成「难度」的，评审一问「你怎么知道它难」就答不上来。</p>
+<p>为什么仍然值得做这个代理？因为教学排期需要一个初筛：588 个小节，没人能逐个判难，先用字数与数值筛出前 10 与后 10，再由教师人工复核这 20 个。代理的作用是缩小人工判断的范围，不是取代判断。这句话写进开题，后面的评分才有依据。</p>
+<p>代理还有一层好处：它把「难」这个争论从观点变成了口径。两位教师对某一节难不难可以吵半天，但对「这节 1,842 字、3 个数值」不会有分歧。先对齐可算的部分，再讨论判断的部分，教研会的时间会省很多。反过来，一上来就争「哪章最难」，通常散会时还是各说各的。</p></div></div>
+  <div class="slide-foot"><span>6 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：把「难」换成一个可算的代理</div>
+                <div class="compact"><p>但也要承认代理的诱导性：一旦算出排名，人就会倾向于顺着排名看问题。所以本章的流程刻意设了一道「盲判」——教师判难时只看小节原文，不看排名。这道流程不改数据，只改判断的独立性；没有它，失效案例几乎不可能出现。</p></div></div>
+  <div class="slide-foot"><span>7 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>代理指标定义、前 10／后 10 抽样方案、人工判难表模板</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>588 小节排序表 v1、前后各 10 的人工判难结果</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>不一致小节清单、失效说明、复跑脚本</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>难度清单、失效说明、复跑脚本、复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>开题的核心是<strong>抽样方案</strong>，不是排序公式。前 10 与后 10 各抽多少、由谁判、判几条维度（概念抽象、数值记忆、图表依赖），都要先定。若等到中期才想「怎么判难」，判出来的结果一定是围绕已有排序编理由。</p></div></div>
+  <div class="slide-foot"><span>8 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact"><p>分工上，排序由学生跑，判难由导师或有教学经验的教师做，两边不重叠。这一点很关键：如果学生自己判难，他会不自觉地让判断与排序一致，失效案例就永远出不来。正确的做法是<strong>先封排序结果，再让教师盲判</strong>，判完再对照。这个顺序保证了失效案例是「真不一致」，而不是「被制造出来的不一致」。</p>
+<p>中期要交的不只是排序表，还要交<strong>不一致清单的雏形</strong>。哪些小节字数很高但教师判为不难（多半是叙述性长文），哪些字数很低但判为很难（多半是概念密集），两类各记几条。这张雏形表到预答辩会扩成正式清单，是本章最有价值的产出。</p>
+<p>中期的另一个动作是把权重做成参数。字数与数值的权重、是否取对数、是否分组，各试一次，看前 10 名单变化多少。变化大，说明排名不稳，结论要写得更保守；变化小，说明排名稳，可以拿去做初筛。这一步不必写进论文正文，但要留在附录，因为评审常问「换个权重会怎样」。</p></div></div>
+  <div class="slide-foot"><span>9 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact dense"><p>移交层判据四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>母体可核</td><td>588／971,179／421 可打印</td><td>跑一次看输出</td></tr><tr><td>排序可复跑</td><td>换权重结果按预期变</td><td>改参数重跑</td></tr><tr><td>抽样可查</td><td>前后各 10 有判难记录</td><td>表里可数</td></tr><tr><td>失效有例</td><td>不一致小节有原因</td><td>清单有行</td></tr></tbody></table></div>
+<p>评分维度（教学设定）：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「做难度图谱」</td><td>有代理与失效判据</td><td>预写失效类型</td></tr><tr><td>数据可核</td><td>20%</td><td>小节数说不清</td><td>三数可查</td><td>报每节均值</td></tr><tr><td>排序可复跑</td><td>20%</td><td>结果只此一份</td><td>换权重会变</td><td>权重敏感性成表</td></tr><tr><td>评价完整</td><td>25%</td><td>无人工对照</td><td>前后各 10</td><td>不一致归到类型</td></tr><tr><td>移交可用</td><td>20%</td><td>只交清单</td><td>清单＋说明</td><td>附复跑记录</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>10 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact"><p>评分里最重的一项是「评价完整」，占 25%，因为这一章的成败全在人工对照。只交排序表的作者，实际上交的是一个未经验证的假设；交了前后各 10 的对照，才叫验证。评审看这一项，通常只问一句：这 20 个小节是谁判的、判了几条维度、判之前看没看过排序。三个问题答得清，这一项就给高分。</p>
+<p>还有一条要提前说：<strong>不要用排序结果去解释教材编排</strong>。排序能说「这几节字数多」，不能说「编者有意把这节写难」。后者是意图判断，前者是文本统计。往届最常见的越界，就是拿难度排序去论证「教材重点分布合理」，两步都没有数据支撑。</p>
+<p>评分在预答辩前自评一次，重点看「不一致」这一栏有没有内容。若清单里一条不一致都没有，多半不是方法完美，而是判难时顺着排序走了。答辩时评委会直接问「你的方法在哪失效」，答「没有失效」比答错还糟——它说明作者没有真正做过对照。合格的答法是举两三条具体的：哪一节字数排前 10 而教师判为中，为什么。</p></div></div>
+  <div class="slide-foot"><span>11 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact dense"><p>小节台账建议八列：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>章</td><td>章号</td><td>12</td></tr><tr><td>节</td><td>节号</td><td>12.2</td></tr><tr><td>小节</td><td>小节号</td><td>12.2.3</td></tr><tr><td>汉字</td><td>该小节汉字数</td><td>1,842</td></tr><tr><td>数值</td><td>数字个数</td><td>3</td></tr><tr><td>字数序</td><td>按字数排名</td><td>87</td></tr><tr><td>复合序</td><td>按字数×数值排名</td><td>402</td></tr><tr><td>人工判难</td><td>难／中／易</td><td>难</td></tr></tbody></table></div>
+<p>八列里最有用的是「字数序」与「复合序」并列。两列的差，直接就是权重带来的位次变化；一位作者若只能报一个综合排名，读者无法判断这个排名是被字数主导还是被数值主导。并列之后，答辩时可以指着某一行说「这一节字数排 87、复合排 402，因为数值只有 3 个」，一句话就把方法的偏差讲清了。</p>
+<p>复算口径两条：每小节字数 ＝ 该小节汉字数；数值密度 ＝ 数值个数 ÷ 汉字数 × 1,000。第二条的分母用千字而不是万字，是因为小节体量在千字级，用万字会出现大量 0.0x，读起来没有分辨力。口径写进脚本，换分母必须改版本号。</p></div></div>
+  <div class="slide-foot"><span>12 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact"><p>台账要留一列「判难人」，不要只写「人工判难：难」。原因有二：一是答辩时评委会问「谁判的」，答不出就是程序瑕疵；二是若换一位教师复判，两列并列就能看出一致性，这比任何信度系数都直观。本章不要求做信度检验，但要求留痕；留痕的成本是一列，收益是整章的可信度。</p></div></div>
+  <div class="slide-foot"><span>13 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>数值 0 被判最易</td><td>纯理论小节排到末尾</td><td>单列「无数值」组</td></tr><tr><td>长文被判最难</td><td>叙述性长节占满前 10</td><td>人工盲判复核</td></tr><tr><td>判难被排序污染</td><td>教师先看排名再判</td><td>先封结果再判</td></tr><tr><td>代理当结论</td><td>「难度图谱」说成「难度」</td><td>全文用「代理」</td></tr><tr><td>越界解释编排</td><td>用排序论证教材重点</td><td>结论只到文本层</td></tr></tbody></table></div>
+<p>第一条要展开说。数值为 0 的小节在乘法模型下乘积为 0，排到最容易的一端；但纯理论小节（如概念、分类、原则）往往正是学生卡住的地方。处置办法不是改公式，而是<strong>分组排序</strong>：先按「有无数值」分两组，组内再按字数排。这样两组各自有前后 10，人工判难时也能看出「无数值组」的难度是否被系统性低估。改公式看似聪明，实则把一个可解释的偏差换成了一个不可解释的混合。</p>
+<p>八条考核项：</p></div></div>
+  <div class="slide-foot"><span>14 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><ul><li>[ ] 能报出 49／196／588 三个层级数；</li><li>[ ] 能算出每小节 1,651.7 字与 0.72 个数值；</li><li>[ ] 能说出代理指标测得到什么、测不到什么；</li><li>[ ] 能跑出字数序与复合序两列；</li><li>[ ] 能说明数值 0 的小节为何会被误排；</li><li>[ ] 能交出前后各 10 的盲判记录；</li><li>[ ] 能举两条不一致并归到类型；</li><li>[ ] 能说明为何不能拿排序解释教材编排。</li></ul></div></div>
+  <div class="slide-foot"><span>15 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>「难」的定义依赖人工判断，本库只提供可量化的代理，不能替代教学经验；代理在概念抽象维度上系统性失效；</li><li>588 小节是当前底本口径的切分，换版本或换切分粒度，数值要重算；</li><li>数值计数只统计阿拉伯数字与明显的中文数词，单位换算与区间不计入，口径须在论文写明；</li><li>商业侧按本库实例：院校客群 60 家、取带中位 22.5% 对应 14 家、客单 18,000 元，三年收入 324,000 元，回本 60.3 个月——超出三年窗口，说明该产品只适合做课程配套，不适合独立售卖；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成教学评价结论、商业承诺或法律意见；难度排序不得用于对教师或教材的质量评定。</li></ol></div></div>
+  <div class="slide-foot"><span>16 / 17</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="16">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>17 / 17</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

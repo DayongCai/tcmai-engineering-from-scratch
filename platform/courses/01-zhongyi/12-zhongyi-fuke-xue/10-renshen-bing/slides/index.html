@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 10 章 · 妊娠病：一条「胎」的安全线，与一个必须破的例外 · 幻灯片</title>
+<title>第 10 章 · 妊娠病有一条「胎」的安全线，和一个必须破的例外 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,31 +59,229 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 10 章 · 妊娠病：一条「胎」的安全线，与一个必须破的例外</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 10 章 · 妊娠病有一条「胎」的安全线，和一个必须破的例外</h1></div>
+  <div class="slide-foot"><span>1 / 32</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「有故无殒，亦无殒也」——教材·第10章·10.3.3（《素问·六元正纪大论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「凡治堕胎者，必当察此养胎之源，而预培其损。」——《景岳全书·妇人规》（教材·第 10 章·10.6.1 引）</blockquote></div>
+  <div class="slide-foot"><span>2 / 32</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">妊娠病的两难在用药：<strong>安胎要补，祛病要攻</strong>，而攻胎之药正是妊娠禁忌。教材用《素问》那句「有故无殒」解这个结——<strong>有病邪在，用攻药以去病，母与胎都不会伤</strong>；前提是「明确诊断、严密监护」。于是本章有两个层次：十四种病证的常规辨治，与<strong>异位妊娠</strong>这个必须用破血药的例外。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章 70 单元 35,943 汉字里，「病机」287 次、「证候表现」219 次、「病因」155 次；四个观察面 肾 88、冲任 53、胞宫 50、肝脾 38——<strong>肾与冲任合计超过胞宫一倍半</strong>。复算：按 <code>units.json</code> 第 10 章各单元 <code>prose</code> 与 <code>views</code>／<code>levels</code> 词表计数。这个分布解释了本章的骨架：妊娠病的核心不是「胞宫里发生了什么」，而是「系胎的那条线还牢不牢」——肾系胎、冲任载胎、脾化源奉胎。所以十四个病名可以分成两类：动「胎」的（胎元类）与动「母」的（母体类），而<strong>异位妊娠不在这两类之内</strong>——它的胎不在胞宫，安胎的逻辑对它无效。（三组＝病机／病因／证候表现；四个观察面＝肾／肝脾／冲任／胞宫）</p></div>
+  <div class="slide-foot"><span>3 / 32</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（妊娠期限定了一切干预的时间窗：早期怕动胎、晚期怕早产；同一种腹痛在孕早、中、晚期含义完全不同）+ 知识积累（本章 70 单元、35,943 字，<strong>病机 287</strong> 居三辨首位、<strong>肾 88</strong> 居四位面首位；<strong>引书 34 部 96 次</strong>——安胎诸方几乎全部有出处）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（同一个「妊娠期腹痛」，胎动不安要安胎、异位妊娠要立刻手术、妊娠腹痛只需调气，三者症状相似而处置相反）＋知识积累（安胎大法、用药禁忌、胎元五病的递进关系分散在《金匮要略》《诸病源候论》《景岳全书·妇人规》《医宗金鉴》与教材十四节里，不排成一条链就无法判断「现在在哪一步」）</p></div>
+  <div class="slide-foot"><span>4 / 32</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/10-renshen-bing
-node code/main.js
-node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、一条安全线：母病与胎病之辨</div>
+                <div class="compact dense"><p>妊娠病的第一问不是「什么病」，而是<strong>「病在母还是在胎」</strong>。教材把这条写进了每一病的辨证纲领：母病者治母而胎自安，胎病者安胎而母自安；两者并见则标本兼顾。这条线的用处很直接——它决定「敢不敢动药」。</p>
+<p>安胎大法只有一句：<strong>补肾健脾、益气养血。</strong> 拆开看是三件事——肾系胎（肾气充则胎元固密）、脾载胎（脾化源则胎有所养）、气血养胎（血足则胎安）。教材在多处重申「肾虚为发病之本」，故补肾贯穿始终，且须阴中求阳、阳中求阴。</p>
+<p>用药红线是本章最硬的一段，教材反复列举，可以归成三类：</p>
+<div class="table-wrap"><table><thead><tr><th>类别</th><th>代表</th><th>处置</th></tr></thead><tbody><tr><td>峻下逐水</td><td>甘遂、大戟、芫花</td><td>禁用</td></tr><tr><td>破血通经</td><td>三棱、莪术、水蛭、虻虫</td><td>禁用</td></tr><tr><td>有毒</td><td>马钱子、生附子、砒霜</td><td>禁用</td></tr><tr><td>活血化瘀、行气攻下、滑利通窍</td><td>—</td><td>慎用，中病即止</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>5 / 32</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、一条安全线：母病与胎病之辨</div>
+                <div class="compact"><p>还有一条常被忽略：<strong>介类重镇之品（石决明、龙骨、牡蛎）孕妇慎用</strong>（第 5 章已标）。这条与「平肝潜阳」在子晕里的应用直接冲突，教材的处理是「中病即止」而不是「不用」。</p></div></div>
+  <div class="slide-foot"><span>6 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、十四病：一条线、两个来源，加一个例外</div>
+                <div class="compact"><h3 id="胎元类-五个病是一条递进链">胎元类：五个病是一条递进链</h3>
+<p>五个病不是并列，是同一件事的五个阶段：</p>
+<div class="table-wrap"><table><thead><tr><th>阶段</th><th>病名</th><th>判据</th><th>处置方向</th></tr></thead><tbody><tr><td>欲动未动</td><td><strong>胎漏</strong></td><td>阴道少量流血、时下时止、<strong>无腰酸腹痛</strong></td><td>安胎</td></tr><tr><td>已动</td><td><strong>胎动不安</strong></td><td>腰酸腹痛、小腹下坠，或伴少量流血</td><td>安胎</td></tr><tr><td>难留</td><td><strong>堕胎、小产</strong></td><td>流血增多、腹痛加剧，胎堕难留之势已成</td><td>不再安胎，按下产处理，继以产后调理</td></tr><tr><td>屡堕</td><td><strong>滑胎</strong></td><td>堕胎或小产<strong>连续 3 次以上</strong>，多「应期而堕」</td><td>孕前「预培其损」，孕后及早安胎</td></tr><tr><td>长而不长</td><td><strong>胎萎不长</strong></td><td>孕周增加而胎不长</td><td>补脾肾、益气血</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>7 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、十四病：一条线、两个来源，加一个例外</div>
+                <div class="compact"><p>这一链上有两个关键判断。<strong>其一，胎漏与胎动不安的分别只在「有无腰腹症」。</strong> 《医宗金鉴》说得最干脆：「孕而腹痛谓之胎动，孕而漏下谓之胎漏。」二者病机相类（冲任损伤、胎元不固），故合篇论治。<strong>其二，滑胎的判据是「次数」，不是「严重程度」。</strong> 连续 3 次以上才成立，且教材补了一个可观察的特征——每次多发生在相同或相近的妊娠月份，即「应期而堕」。这一条把「偶然的两次」与「有规律的反复」分开，也决定了处理要提前到孕前。</p>
+<h3 id="母体类-九个病名-各有各的位">母体类：九个病名，各有各的位</h3>
+<p>母体类九病（八行，身痒与贫血并列）的共同点是「母体先病，胎受累」，故治法都带一句「勿伤胎元」。</p></div></div>
+  <div class="slide-foot"><span>8 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、十四病：一条线、两个来源，加一个例外</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>病</th><th>判据要点</th><th>病机与方向</th></tr></thead><tbody><tr><td>恶阻</td><td>停经约 6 周起恶心呕吐、头晕厌食，甚则食入即吐</td><td>脾胃虚弱、肝胃不和，冲气上逆；治以调脾胃、降冲气</td></tr><tr><td>妊娠腹痛</td><td>妊娠期小腹疼痛，无流血</td><td>胞阻：血虚、虚寒、气郁；治以养血、温经、理气</td></tr><tr><td>妊娠肿胀（子肿）</td><td>中晚期肢体面目浮肿；<strong>踝部轻度、休息即消者属生理</strong></td><td>脾虚、肾虚、气滞；健脾渗湿、温肾化气，利水须护胎</td></tr><tr><td>妊娠眩晕（子晕）</td><td>中晚期头晕目眩，或伴头痛、血压升高</td><td>阴虚阳亢、脾虚痰湿；滋水涵木、平肝潜阳</td></tr><tr><td>妊娠痫证（子痫）</td><td>眩晕倒仆、昏不知人、四肢抽搐、牙关紧闭，须臾自醒、醒后复发</td><td>阴虚阳亢、肝风内动；急症，须中西医结合抢救</td></tr><tr><td>妊娠小便淋痛（子淋）</td><td>尿频尿急、淋沥涩痛</td><td>肾虚膀胱热；清润通淋与安胎并举，忌峻猛滑利</td></tr><tr><td>妊娠小便不通（转胞）</td><td>小便不通、小腹胀急</td><td>气虚、肾虚、湿热；升提或温化，忌猛利</td></tr><tr><td>妊娠身痒 / 妊娠贫血</td><td>瘙痒；血红蛋白下降</td><td>血虚生风、湿热；或气血不足</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>9 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、十四病：一条线、两个来源，加一个例外</div>
+                <div class="compact"><p>三个「生理与病理的分界」必须记住：<strong>踝部轻度浮肿休息即消</strong>、<strong>早孕反应多数可自行缓解</strong>、<strong>孕中晚期胸闷气短尿频属生理</strong>。教材把这三句写在概述里，正是为了防止把它们当病治。</p>
+<h3 id="异位妊娠-那个必须破的例外">异位妊娠：那个必须破的例外</h3>
+<p>教材把异位妊娠单列一节，位置在妊娠腹痛之后、胎漏之前——这个位置本身有含义：<strong>它长得像妊娠腹痛，也像胎漏，却是唯一一个「安胎等于害命」的病。</strong></p>
+<p>它的判据组合是：停经（或月经不规律）＋一侧下腹疼痛＋阴道不规则流血，破裂时见肛门坠胀、面白、汗出、晕厥。教材引《金匮要略》「妇人宿有癥病，经断未及三月，而得漏下不止」说明古人对这类「非其时之漏」早有警觉。</p></div></div>
+  <div class="slide-foot"><span>10 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、十四病：一条线、两个来源，加一个例外</div>
+                <div class="compact"><p>中医对它的认识落在「瘀」与「虚」两端：少腹瘀滞、冲任不畅则孕卵运行受阻；肾气亏虚、系胞无力则胎元失于固护。教材记 20 世纪 50 年代以宫外孕Ⅰ号方、Ⅱ号方保守治疗的源流，但同时写明：<strong>保守治疗适用于未破损期及部分已破损期包块型，且须在具备手术条件的医院严密监护下进行。</strong> 这一句是本章最重要的边界——<strong>中药可以参与，但不能替代「能不能手术」这个前提。</strong></p></div></div>
+  <div class="slide-foot"><span>11 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、成组判据与必转红线【教学设定】</div>
+                <div class="compact"><p>单条症状不定证，成组才定。下表为本章教学设定。</p>
+<div class="table-wrap"><table><thead><tr><th>判为</th><th>成立需</th><th>不成立</th></tr></thead><tbody><tr><td>胎漏</td><td>妊娠＋少量流血＋<strong>无</strong>腰酸腹痛</td><td>有腰腹痛（属胎动不安）</td></tr><tr><td>胎动不安</td><td>妊娠＋腰酸腹痛下坠（±少量流血）</td><td>只有少量流血</td></tr><tr><td>堕胎难留</td><td>流血增多＋腹痛加剧＋胎堕之势已成</td><td>少量流血腹痛轻微（仍可安胎）</td></tr><tr><td>脾虚子肿</td><td>面浮肢肿＋按之凹陷＋纳少便溏</td><td>只有踝部轻度浮肿（生理）</td></tr><tr><td>阴虚阳亢（子晕）</td><td>头晕＋头痛＋血压升高＋舌红少苔</td><td>只有头晕</td></tr><tr><td>子淋</td><td>尿频尿急涩痛＋尿黄</td><td>只有尿频（孕期常见）</td></tr></tbody></table></div>
+<p><strong>必转红线【教学设定】</strong>——识别即转，转诊先于安胎：</p></div></div>
+  <div class="slide-foot"><span>12 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、成组判据与必转红线【教学设定】</div>
+                <div class="compact"><ol><li>停经后一侧下腹剧痛＋阴道流血＋肛门坠胀，甚则晕厥（异位妊娠破裂）——立即急诊。</li><li>妊娠期流血增多、腹痛加剧，胎堕难留。</li><li>抽搐、昏不知人、牙关紧闭（子痫）——立即抢救。</li><li>妊娠期头痛、视物模糊、血压显著升高（子痫前期）。</li><li>呕吐到不能进食、尿少、体重明显下降（恶阻重症）。</li><li>妊娠期高热寒战、腰痛、尿频尿急（肾盂肾炎）。</li><li>妊娠期全身瘙痒伴黄疸（须排胆汁淤积）。</li><li>胎动明显减少或消失。</li></ol>
+<p>八条里第 1 条最容易被误判成「妊娠腹痛」或「胎漏」，而它的处置与这两者完全相反——<strong>这是本章唯一一条「先排除再辨证」必须倒过来执行的病。</strong></p></div></div>
+  <div class="slide-foot"><span>13 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>动作分三步。<strong>第一步定线</strong>：病在母还是在胎，还是两者并见。<strong>第二步定阶</strong>：胎元类要判断在「欲动—已动—难留—屡堕—不长」的哪一阶；母体类要判断是「新感」还是「妊娠加重」。<strong>第三步定界</strong>：所有治法都要过一遍用药四类红线，并写下「何时停药」。</p>
+<p>教材对「何时停药」给得很具体，只是不叫这个名字：峻烈之品「中病即止」，介类重镇「孕妇慎用」，活血「慎用」——<strong>它们都是同一件事：给一个停的条件。</strong> 没有停的条件，红线就只是知识。</p>
+<p>七栏记录，把「阶」放在第一栏，因为它决定敢不敢安：</p></div></div>
+  <div class="slide-foot"><span>14 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>字段</th><th>记什么</th><th>例</th></tr></thead><tbody><tr><td>孕周与阶</td><td>孕几周；胎元类的哪一阶</td><td>孕 7 周；胎动不安</td></tr><tr><td>主症</td><td>流血（量色）、腹痛（性质部位）、其他</td><td>少量暗红流血；腰酸、小腹下坠</td></tr><tr><td>母胎之辨</td><td>病在母／在胎／并见</td><td>病在胎，母无他症</td></tr><tr><td>兼症与舌脉</td><td>纳便、寒热、舌脉</td><td>纳少、腰酸、舌淡脉细滑</td></tr><tr><td>证型与法</td><td>虚／实＋法</td><td>肾虚，补肾安胎</td></tr><tr><td>红线筛查</td><td>八条逐条打勾，未查写「未查」</td><td>超声已见宫内孕囊，余阴性</td></tr><tr><td>停药与转诊</td><td>停的条件；转与不转</td><td>血止即减固涩；不转</td></tr></tbody></table></div>
+<p><strong>四种失效模式。</strong></p>
+<p><strong>一、把生理当病理。</strong> 早孕反应、踝部轻度浮肿、孕中晚期胸闷尿频、偶发宫缩——教材都写了「属生理」。误治的代价在孕期被放大：任何不必要的药都要过胎。</p>
+<p><strong>二、周期不分期。</strong> 妊娠病的「期」是孕周与阶段：孕早期重安胎、孕中晚期重辨子肿子晕、临产重辨弄胎试胎正产。同一味活血，孕早期是禁忌，产后是必需。</p></div></div>
+  <div class="slide-foot"><span>15 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p><strong>三、以调经代替查因。</strong> 在妊娠病里这条改写成「以安胎代替查因」：把异位妊娠当胎动不安、把葡萄胎当恶阻、把宫颈病变出血当胎漏。三者都能被「安胎」暂时掩盖。</p>
+<p><strong>四、延误转诊。</strong> 子痫、异位妊娠破裂、恶阻重症三类最贵。教材对子痫的定性很直接：妊娠期危急重症，须紧急抢救、中西医结合处理。</p>
+<h3 id="产前时点判据-孕周四段与各病的落点">产前时点判据：孕周四段与各病的落点</h3>
+<p>妊娠病的十四个病名，各有时点归属。把孕周排成四段，病名就有了「该在什么时候出现」的坐标。</p>
+<div class="table-wrap"><table><thead><tr><th>孕周段</th><th>该出现</th><th>该期的主要病</th><th>判据重心</th></tr></thead><tbody><tr><td>孕早期</td><td>停经、早孕反应</td><td>恶阻、胎漏、胎动不安、异位妊娠</td><td>宫内/存活、母胎之辨</td></tr><tr><td>孕中期</td><td>腹部渐大、胎动可觉</td><td>胎萎不长、妊娠贫血、妊娠小便淋痛</td><td>胎长与母体状态</td></tr><tr><td>孕晚期</td><td>胎动明显、宫缩偶发</td><td>子肿、子晕、子痫、转胞</td><td>血压、浮肿、抽搐</td></tr><tr><td>临产前后</td><td>见红、阵痛规律</td><td>弄胎试胎、正产、难产</td><td>规律性与进展性</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>16 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>【教学设定】四段里最容易错的是把「孕早期的出血」当成一个病。孕早期出血至少有三个方向：胎漏、胎动不安、异位妊娠；三者的处置相反——前两者安胎，后者绝不。所以孕早期出血的第一步不是「止血」也不是「安胎」，是<strong>确认胎在宫内、存活</strong>。教材把异位妊娠单列在妊娠腹痛与胎漏之间，正是为了把这个顺序摆在最前。</p>
+<p>时点还决定「哪些病可以等到下一段」。子肿、子晕出现在孕晚期，可以按期观察；胎漏、胎动不安出现在孕早期，不能等；恶阻多在孕早期出现、孕中期自行缓解，它的「等」是有条件的——条件是能进食、无脱水。<strong>同一个「等」，在不同时点含义不同。</strong></p>
+<h3 id="妊娠禁忌的四级与-何时停药">妊娠禁忌的四级与「何时停药」</h3>
+<p>教材的妊娠用药禁忌，可以归成四级。分级的意义与治法章相同，但妊娠期还多一层「胎的耐受」。</p></div></div>
+  <div class="slide-foot"><span>17 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>级</th><th>范围</th><th>动作</th><th>何时停药</th></tr></thead><tbody><tr><td>禁用</td><td>峻下逐水、破血通经、有毒</td><td>一律不用</td><td>不需要「何时停」，因为不用</td></tr><tr><td>慎用</td><td>活血、行气攻下、滑利通窍</td><td>病情需要时用，中病即止</td><td>目标症状一减即停</td></tr><tr><td>慎投</td><td>重镇介类、辛热温燥</td><td>权衡后短程用</td><td>出现动胎之象即停</td></tr><tr><td>可用</td><td>补益、健脾、固冲</td><td>对证使用</td><td>对证即用，不对证即停</td></tr></tbody></table></div>
+<p>【教学设定】四级的边界，不在药名，在「有没有写明停药条件」。禁用级不需要停药条件，因为它不进处方；慎用与慎投两级必须有，否则「中病即止」就是一句空话。教材对介类重镇写「孕妇慎用」、对活血写「慎用」、对峻烈写「中病即止」，三句各对应一级，读的时候要对上号。</p>
+<p>妊娠禁忌还有两个维度不能漏。<strong>其一，给药途径不改药性</strong>：外治、灌肠、贴敷同样要过四级。<strong>其二，哺乳期另有一层</strong>：禁用与慎用的范围部分重叠，但理由不同——妊娠怕伤胎，哺乳怕过乳。两层的理由不同，判断不能互搬。</p>
+<h3 id="胎元五病是一条链-不是五个病">胎元五病是一条链，不是五个病</h3></div></div>
+  <div class="slide-foot"><span>18 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>胎漏、胎动不安、堕胎小产、滑胎、胎萎不长，教材分五节写，实际是一条链的五个位置。链的价值是「判断现在在哪一步」，因为每一步的处置不同。</p>
+<div class="table-wrap"><table><thead><tr><th>阶</th><th>病</th><th>判据</th><th>处置</th></tr></thead><tbody><tr><td>欲动未动</td><td>胎漏</td><td>少量流血、无腰腹症</td><td>安胎</td></tr><tr><td>已动</td><td>胎动不安</td><td>腰酸腹痛下坠、±流血</td><td>安胎</td></tr><tr><td>难留</td><td>堕胎小产</td><td>流血增多、腹痛加剧、胎堕之势已成</td><td>不再安胎，按下产处理</td></tr><tr><td>屡堕</td><td>滑胎</td><td>连续三次以上、应期而堕</td><td>孕前预培，孕后早安</td></tr><tr><td>长而不长</td><td>胎萎不长</td><td>孕周增而胎不长</td><td>补脾肾、益气血</td></tr></tbody></table></div>
+<p>链上最关键的一步是「难留」。教材对这一步的表述是「胎堕难留之势已成」，判据是流血增多、腹痛加剧。到了这一步仍安胎，等于把该排的留住；教材因此写「不再安胎，按下产处理，继以产后调理」。<strong>安胎的反面不是「不安」，是「改按产处理」。</strong></p></div></div>
+  <div class="slide-foot"><span>19 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>链的第二关键是「滑胎」的次数判据。连续三次以上才成立，且教材补了「应期而堕」这个可观察特征。次数判据的作用是把「偶然的两次」与「有规律的反复」分开；分开之后，处理才从「本次安胎」提前到「孕前预培」。</p>
+<h3 id="母病与胎病之辨-一条线决定敢不敢动药">母病与胎病之辨：一条线决定敢不敢动药</h3>
+<p>「母病者治母而胎自安，胎病者安胎而母自安；两者并见则标本兼顾」——这条线是妊娠病的第一问，因为它决定「敢不敢动药」。</p>
+<div class="table-wrap"><table><thead><tr><th>辨</th><th>表现</th><th>动作</th></tr></thead><tbody><tr><td>病在母</td><td>母体症状为主，胎未见异常</td><td>治母，避开禁忌</td></tr><tr><td>病在胎</td><td>胎动异常、流血、腹痛，母体无他症</td><td>安胎为主</td></tr><tr><td>并见</td><td>母体症状与胎象同异常</td><td>标本兼顾，先稳胎</td></tr></tbody></table></div>
+<p>这条线的难处不在辨，在「先后」。教材把异位妊娠单列，正是为了摆正顺序：<strong>先确认胎的状态，再辨母病。</strong> 若先辨母病、后想胎，可能把异位妊娠当成「妊娠腹痛」治，把葡萄胎当成「恶阻」治。</p></div></div>
+  <div class="slide-foot"><span>20 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>还有一条容易被忽略：母病与胎病的界线会随孕周移动。孕早期的「病在母」多指恶阻、感冒；孕晚期的「病在母」多指子肿、子晕。同一个「母病」，在不同孕周指向不同的病。</p>
+<h3 id="母体九病的位-各在孕周的哪一段">母体九病的位：各在孕周的哪一段</h3>
+<p>母体九病（恶阻、妊娠腹痛、子肿、子晕、子痫、子淋、转胞、身痒、贫血）各有各的位，位的意义是「在哪个时点、以什么为判据」。</p>
+<div class="table-wrap"><table><thead><tr><th>病</th><th>时点</th><th>判据要点</th><th>一个必须排除</th></tr></thead><tbody><tr><td>恶阻</td><td>孕早期</td><td>呕吐到不能进食、尿少</td><td>葡萄胎、异位妊娠</td></tr><tr><td>妊娠腹痛</td><td>全孕期</td><td>腹痛无流血</td><td>异位妊娠、阑尾炎</td></tr><tr><td>子肿</td><td>孕晚期</td><td>浮肿超过踝部、休息不消</td><td>子痫前期</td></tr><tr><td>子晕</td><td>孕晚期</td><td>头晕＋头痛＋血压升高</td><td>子痫前期</td></tr><tr><td>子痫</td><td>孕晚期至产后早期</td><td>抽搐、昏不知人</td><td>—</td></tr><tr><td>子淋</td><td>全孕期</td><td>尿频尿急涩痛</td><td>肾盂肾炎</td></tr><tr><td>转胞</td><td>孕中晚期</td><td>小便不通、小腹胀急</td><td>尿潴留</td></tr><tr><td>身痒</td><td>孕中晚期</td><td>瘙痒、无原发性皮疹</td><td>胆汁淤积</td></tr><tr><td>贫血</td><td>全孕期</td><td>血红蛋白下降</td><td>失血、营养</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>21 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>九病里，子痫是唯一的「急症级」，其余八病多可从容辨治。九病的共同约束是「勿伤胎元」：每一法都要过妊娠禁忌四级，每一方都要写停药条件。</p>
+<h3 id="异位妊娠-为什么它是唯一的-破例">异位妊娠：为什么它是唯一的「破例」</h3>
+<p>异位妊娠不在胎元类与母体类之内，因为它的胎不在胞宫。安胎的逻辑对它无效，甚至有害——安胎是把胎留住，而异位妊娠的胎必须尽快处理。</p>
+<div class="table-wrap"><table><thead><tr><th>特征</th><th>宫内妊娠</th><th>异位妊娠</th></tr></thead><tbody><tr><td>停经</td><td>有</td><td>多有，也可否认</td></tr><tr><td>腹痛</td><td>无或轻微</td><td>一侧下腹，破裂时撕裂样</td></tr><tr><td>流血</td><td>无或少量</td><td>不规则少量暗红，与腹腔内出血不成比例</td></tr><tr><td>休克</td><td>无</td><td>破裂时可见</td></tr><tr><td>超声</td><td>宫内孕囊</td><td>宫内无孕囊、附件区包块＋积液</td></tr></tbody></table></div>
+<p>教材对它的处理写得很清楚：中药保守治疗只适用于未破损期及部分已破损期包块型，且须在具备手术条件的医院严密监护下进行。<strong>这一句是本章最重要的边界——中药可以参与，但不能替代「能不能手术」这个前提。</strong></p></div></div>
+  <div class="slide-foot"><span>22 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>还有一条判据值得单记：<strong>「流血量与腹腔内出血量不成比例」。</strong> 外面看到的是少量血，里面流的是致命量。这一句解释了为什么异位妊娠容易被轻看，也解释了为什么它必须排在所有「妊娠腹痛」之前。</p>
+<h3 id="转诊红线的-孕周敏感-排序">转诊红线的「孕周敏感」排序</h3>
+<p>妊娠病八条红线，按孕周与紧急度可以排成三档。</p>
+<div class="table-wrap"><table><thead><tr><th>档</th><th>红线</th><th>时间窗</th></tr></thead><tbody><tr><td>立即</td><td>异位妊娠破裂、子痫抽搐</td><td>分钟级</td></tr><tr><td>当日</td><td>妊娠期流血增多腹痛加剧、子痫前期（头痛眼花血压高）</td><td>小时级</td></tr><tr><td>近期</td><td>恶阻重症、肾盂肾炎、胆汁淤积、胎动减少</td><td>当日到数日</td></tr></tbody></table></div>
+<p>排序的用处是「先做哪一个」。孕早期的「立即」多是异位妊娠，孕晚期的「立即」多是子痫；两处的时间窗都极短，不容「先观察」。</p>
+<h3 id="合成案例-四次-先确认胎">合成案例：四次「先确认胎」</h3>
+<p>（合成）一名孕七周女性，少量阴道流血、无腹痛。判据指向胎漏，第一步是超声确认宫内孕囊与胎心；确认后再谈安胎，不先止血。</p></div></div>
+  <div class="slide-foot"><span>23 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>（合成）一名孕八周女性，少量流血＋一侧下腹隐痛。判据不能只按胎漏：一侧痛提示异位妊娠可能，先查β-hCG与超声；在排除之前不安胎。</p>
+<p>（合成）一名孕三十四周女性，头晕、头痛、血压升高。子晕与子痫前期的分界在「有无头痛、视力改变、血压显著升高」；出现其中任一项即按红线转诊，不按「孕期常见」观察。</p>
+<p>（合成）一名孕十六周女性，腹部增大慢于孕周、胎动弱。判据指向胎萎不长，须查超声评估胎儿生长与母体因素；补脾肾益气血的同时，先排除染色体与感染因素。</p>
+<p>四例的共同点：<strong>先确认胎在宫内、存活，再辨母病或胎病。</strong> 这一步不做，后面的安胎、清热、补益都可能用错对象。</p>
+<h3 id="安胎的档位-从-养-到-固-到-救">安胎的档位：从「养」到「固」到「救」</h3>
+<p>「补肾健脾、益气养血」是安胎大法，落到档位上却是三档，档位由「胎的稳定程度」定。</p></div></div>
+  <div class="slide-foot"><span>24 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>档</th><th>适用</th><th>标志</th><th>退出条件</th></tr></thead><tbody><tr><td>养胎</td><td>胎元稳定、母体偏虚</td><td>无流血腹痛，仅腰酸乏力</td><td>症状缓即转平时调养</td></tr><tr><td>固胎</td><td>胎漏、胎动不安</td><td>少量流血或腰腹下坠</td><td>血止、腰腹症消即减固涩</td></tr><tr><td>救胎</td><td>胎堕难留、滑胎急性期</td><td>流血增多、腹痛加剧</td><td>转为下产处理，不再救</td></tr></tbody></table></div>
+<p>【教学设定】三档里最容易混的是「固胎」与「救胎」。两者的判据只差一条：<strong>胎堕之势是否已成。</strong> 已成者，救胎的药越用越误；未成者，固胎的药越早越稳。教材对「难留」写「不再安胎」，正是把这一档单列出来，防止「一直安下去」。</p>
+<p>档位还受「孕周」限制。孕早期的固胎以补肾为主，孕中晚期的固胎要兼顾脾与气血；同一档，在不同孕周侧重不同。<strong>档位管力度，孕周管侧重，两者不能互相替代。</strong></p>
+<h3 id="妊娠期问诊的时序-先胎后母-先急后缓">妊娠期问诊的时序：先胎后母，先急后缓</h3>
+<p>妊娠期的问诊顺序与普通妇科不同，它有一条固定时序：<strong>先胎后母，先急后缓。</strong></p></div></div>
+  <div class="slide-foot"><span>25 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>序</th><th>问什么</th><th>为什么排在这里</th></tr></thead><tbody><tr><td>一</td><td>孕周、末次月经</td><td>定四段的坐标</td></tr><tr><td>二</td><td>有无流血、腹痛、流液、胎动异常</td><td>先过红线</td></tr><tr><td>三</td><td>能否进食、有无脱水</td><td>恶阻重症的分界</td></tr><tr><td>四</td><td>母体症状（浮肿、头晕、瘙痒、尿频）</td><td>母病定位</td></tr><tr><td>五</td><td>舌脉、纳便、情志</td><td>辨证收尾</td></tr></tbody></table></div>
+<p>五步里，第二步是「红线步」，必须在辨证之前。教材把异位妊娠、子痫、恶阻重症写在妊娠病各节之前，正是要求这一步先走。<strong>妊娠期的问诊不是「按系统问」，是「按风险问」。</strong></p>
+<p>还有一条时序上的细节：<strong>胎动的问法要具体。</strong> 不问「胎动好不好」，问「今天动了几次、和昨天比是多是少」。胎动是孕中晚期最便宜的自测项，也是最容易被「感觉还好」掩盖的红线。</p>
+<h3 id="胎教与情志-环境层面的-养">胎教与情志：环境层面的「养」</h3>
+<p>教材把胎教与慎戒房事并称「一为养正，一为防损」，前者管环境、后者管动作。胎教的落点是孕母的情绪与环境，不是神秘的「感召」。</p></div></div>
+  <div class="slide-foot"><span>26 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>层面</th><th>做什么</th><th>不做什么</th></tr></thead><tbody><tr><td>情绪</td><td>保持安稳、减少惊惧</td><td>长期忧思、暴怒</td></tr><tr><td>环境</td><td>居处安静、空气流通</td><td>嘈杂、污浊、烟酒</td></tr><tr><td>作息</td><td>规律、适度活动</td><td>熬夜、过劳</td></tr><tr><td>信息</td><td>接触平和愉快的内容</td><td>过度刺激、恐怖惊悚</td></tr></tbody></table></div>
+<p>四行的共同点是「可执行、可核对」。胎教之所以今天仍可用，正因为它落在这些可观察的行为上，而不是落在「感应」上。教材把它与慎戒房事并列，说明两者同属「防损」层：一个防外来的损伤，一个防内在的扰动。</p>
+<p>情志在妊娠期还有一层临床意义：<strong>它既是病因，也是疗效变量。</strong> 同一个安胎方案，情志不遂者效减；这不是玄学，而是情志通过睡眠、饮食、依从性影响结果。所以妊娠期的调治，情志疏导与方药同等重要。</p>
+<h3 id="合成案例-三次-档位与孕周">合成案例：三次「档位与孕周」</h3>
+<p>（合成）一名孕九周女性，腰酸、小腹下坠、无流血。档位在「固胎」，侧重补肾；退出条件是「腰腹症消即减固涩，转养胎」。</p></div></div>
+  <div class="slide-foot"><span>27 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>（合成）一名孕十一周女性，流血增多、腹痛加剧、胎堕之势已成。档位不再升，改为「按下产处理」；此时继续固胎，等于把该排的留住。</p>
+<p>（合成）一名孕二十六周女性，腹部增大慢于孕周、胎动弱、纳少。档位在「养胎」，侧重补脾肾益气血；同时先查超声与感染因素，补虚不替代查因。</p>
+<p>三例说明：<strong>同一大法，三档三侧重；档位错了，大法越用越偏。</strong></p></div></div>
+  <div class="slide-foot"><span>28 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact dense"><p><strong>第一层，安胎大法过于统一。</strong> 「补肾健脾、益气养血」几乎适用于所有胎元类病，容易变成一句不做区分的话；真正的分辨在阶段——胎漏与胎动不安可安，堕胎难留不可安，滑胎要提前到孕前。<strong>同一个大法，在四个阶段有四种用法。</strong></p>
+<p><strong>第二层，「母病与胎病」这条线在临床上常被顺序颠倒。</strong> 先辨母病、再想胎，是自然顺序；而妊娠病的正确顺序是先确认胎的状态（宫内？存活？），再辨母病。教材把异位妊娠单列，正是为了把这个顺序摆正。</p>
+<p><strong>第三层，用药红线的代价是「能用的药变少」。</strong> 四类禁忌剔除后，可选的方药范围显著收窄，于是出现两种偏差：一是过度保守而延误（该清热的清热不够），二是转换剂型绕过禁忌（外治、灌肠在孕期的风险并未消失）。<strong>红线管的是药性，不管给药途径。</strong></p>
+<p><strong>第四层边界，本章不含产后与不孕。</strong> 堕胎小产之后的调养属产后范畴（第 11 章），滑胎的孕前调理与不孕的诊治在第 12 章。本章只到「本次妊娠」为止。</p></div></div>
+  <div class="slide-foot"><span>29 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact"><p>本章为教学整理，<strong>免责声明：</strong> 不构成诊疗建议，不能替代医师面诊；妊娠期用药与处理须由具备资质的医师决定，出现本章红线所列情形请立即就医。</p></div></div>
+  <div class="slide-foot"><span>30 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">六、考核项</div>
+                <div class="compact"><ol><li>写出「母病与胎病之辨」的判断方法，并说明为什么它决定「敢不敢动药」。</li><li>复算 287∶219∶155 与 88∶53∶50，说明为什么本章肾与冲任合计远超胞宫。</li><li>把胎元五病按阶段排序，各写一条判据，并指出哪一阶段「不再安胎」。</li><li>胎漏与胎动不安的分别只有一句，写出这一句并说明出处。</li><li>异位妊娠为什么「必须破例」？写出它的判据组合，并说明中药保守治疗的前提条件。</li><li>用七栏记录表写一条孕 7 周胎动不安的记录，「停药与转诊」栏必须写出一个具体条件。</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>31 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>32 / 32</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

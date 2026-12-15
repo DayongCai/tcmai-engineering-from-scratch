@@ -1,6 +1,6 @@
 {
   "chapter": "10-chufang-jilu",
-  "slideCount": 15,
+  "slideCount": 27,
   "segmentCount": 10,
   "slides": [
     {
@@ -61,20 +61,80 @@
     {
       "n": 12,
       "segment": 8,
-      "chars": 142
+      "chars": 412
     },
     {
       "n": 13,
+      "segment": 8,
+      "chars": 414
+    },
+    {
+      "n": 14,
+      "segment": 8,
+      "chars": 388
+    },
+    {
+      "n": 15,
+      "segment": 8,
+      "chars": 254
+    },
+    {
+      "n": 16,
+      "segment": 8,
+      "chars": 254
+    },
+    {
+      "n": 17,
+      "segment": 8,
+      "chars": 398
+    },
+    {
+      "n": 18,
+      "segment": 8,
+      "chars": 377
+    },
+    {
+      "n": 19,
+      "segment": 8,
+      "chars": 417
+    },
+    {
+      "n": 20,
+      "segment": 8,
+      "chars": 379
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 387
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 301
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 404
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 235
+    },
+    {
+      "n": 25,
       "segment": 9,
       "chars": 348
     },
     {
-      "n": 14,
+      "n": 26,
       "segment": 9,
       "chars": 126
     },
     {
-      "n": 15,
+      "n": 27,
       "segment": 10,
       "chars": 52
     }

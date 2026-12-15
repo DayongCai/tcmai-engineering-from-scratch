@@ -1,6 +1,6 @@
 {
   "chapter": "12-peiwu-gongxian",
-  "slideCount": 24,
+  "slideCount": 30,
   "segmentCount": 10,
   "slides": [
     {
@@ -101,25 +101,55 @@
     {
       "n": 20,
       "segment": 8,
-      "chars": 274
+      "chars": 368
     },
     {
       "n": 21,
+      "segment": 8,
+      "chars": 368
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 290
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 354
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 328
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 207
+    },
+    {
+      "n": 26,
+      "segment": 8,
+      "chars": 251
+    },
+    {
+      "n": 27,
       "segment": 9,
       "chars": 327
     },
     {
-      "n": 22,
+      "n": 28,
       "segment": 9,
       "chars": 331
     },
     {
-      "n": 23,
+      "n": 29,
       "segment": 9,
       "chars": 291
     },
     {
-      "n": 24,
+      "n": 30,
       "segment": 10,
       "chars": 52
     }

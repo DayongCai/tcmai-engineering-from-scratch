@@ -1,36 +1,86 @@
 {
   "chapter": "14-huli-pinggu-diben",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 16,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 34
+      "chars": 22
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 35
+      "chars": 21
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 84
+      "chars": 106
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 45
+      "chars": 67
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 131
+      "chars": 413
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 181
+    },
+    {
+      "n": 7,
       "segment": 6,
+      "chars": 386
+    },
+    {
+      "n": 8,
+      "segment": 6,
+      "chars": 271
+    },
+    {
+      "n": 9,
+      "segment": 7,
+      "chars": 419
+    },
+    {
+      "n": 10,
+      "segment": 7,
+      "chars": 70
+    },
+    {
+      "n": 11,
+      "segment": 8,
+      "chars": 291
+    },
+    {
+      "n": 12,
+      "segment": 9,
+      "chars": 399
+    },
+    {
+      "n": 13,
+      "segment": 9,
+      "chars": 398
+    },
+    {
+      "n": 14,
+      "segment": 9,
+      "chars": 227
+    },
+    {
+      "n": 15,
+      "segment": 10,
+      "chars": 393
+    },
+    {
+      "n": 16,
+      "segment": 11,
       "chars": 52
     }
   ]

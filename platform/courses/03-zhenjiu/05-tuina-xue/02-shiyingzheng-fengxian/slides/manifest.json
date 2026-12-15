@@ -1,6 +1,6 @@
 {
   "chapter": "02-shiyingzheng-fengxian",
-  "slideCount": 16,
+  "slideCount": 28,
   "segmentCount": 10,
   "slides": [
     {
@@ -66,20 +66,80 @@
     {
       "n": 13,
       "segment": 8,
-      "chars": 93
+      "chars": 273
     },
     {
       "n": 14,
+      "segment": 8,
+      "chars": 329
+    },
+    {
+      "n": 15,
+      "segment": 8,
+      "chars": 370
+    },
+    {
+      "n": 16,
+      "segment": 8,
+      "chars": 342
+    },
+    {
+      "n": 17,
+      "segment": 8,
+      "chars": 414
+    },
+    {
+      "n": 18,
+      "segment": 8,
+      "chars": 361
+    },
+    {
+      "n": 19,
+      "segment": 8,
+      "chars": 378
+    },
+    {
+      "n": 20,
+      "segment": 8,
+      "chars": 376
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 207
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 370
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 321
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 371
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 296
+    },
+    {
+      "n": 26,
       "segment": 9,
       "chars": 351
     },
     {
-      "n": 15,
+      "n": 27,
       "segment": 9,
       "chars": 97
     },
     {
-      "n": 16,
+      "n": 28,
       "segment": 10,
       "chars": 52
     }

@@ -31,47 +31,47 @@ chapters:
   - slug: 01-lingshu-xuandu
     title: 《灵枢》不是针法手册，而是针道的总纲
     video: rendered
-    estimate_minutes: 13.80      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 28.27      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 10.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-suwen-nanjing
     title: 《素问》立治则，《难经》把治则算成补泻公式
     video: rendered
-    estimate_minutes: 15.28      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 28.32      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 11.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-jia-yi-jing-suitang
     title: 《甲乙经》把穴编成目录，隋唐把针灸写进方书与医德
     video: rendered
-    estimate_minutes: 15.48      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 28.22      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 14.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-songjinyuan
     title: 宋金元把针灸变成国家标准、时间表和一家之言
     video: rendered
-    estimate_minutes: 15.47      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 27.72      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 14.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-mingqing
     title: 明清针灸的份量不在新穴新法，而在把经验编成可教的体例
     video: rendered
-    estimate_minutes: 14.83      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 27.73      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 14.29      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-gefu
     title: 歌赋用押韵换来了记得住，代价是把异文压成一个说法
     video: rendered
-    estimate_minutes: 14.30      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 28.48      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 13.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-yian
     title: 医案留下的是一条决策链，不是一个成功率
     video: rendered
-    estimate_minutes: 14.38      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 28.10      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 13.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-shuzihua-yuedu
     title: 检索能把找不到变成找得到太多，判断仍要回到原文
     video: rendered
-    estimate_minutes: 13.68      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 27.75      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 13.31      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

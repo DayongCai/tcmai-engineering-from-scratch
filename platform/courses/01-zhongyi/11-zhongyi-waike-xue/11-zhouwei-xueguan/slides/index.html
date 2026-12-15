@@ -60,30 +60,223 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <div id="deck">
 <section class="slide" data-i="0">
   <div class="slide-inner"><h1 class="big">第 11 章 · 周围血管疾病：先动脉、再静脉，别把两边混成一边</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「筋瘤者，坚而色紫，垒垒青筋，盘曲甚者结若蚯蚓」——教材·第11章·11.5.1（《外科正宗》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「发于足趾，名脱痈，其状赤黑，死不治」——《灵枢·痈疽》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">五个病证都表现为「下肢不适、肿、痛、溃」，但方向完全相反：脱疽是<strong>动脉缺血</strong>（怕冷、跛行、静息痛、足背动脉消失、坏死），臁疮与筋瘤是<strong>静脉高压</strong>（曲张、色素沉着、久不收口），股肿是<strong>深静脉血栓</strong>（突然粗肿、Homans 征、可致肺栓塞），青蛇毒是<strong>浅静脉炎</strong>（条索状红肿）。把动脉当静脉治（给缺血肢体加压或抬高）会加速坏死；把深静脉血栓当肌肉拉伤按揉，可能把血栓推成肺栓塞。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章 25 个单元，五个病证各 5 个，25÷5＝5。五病按血管归属排得极整齐：动脉一个（脱疽）、深静脉一个（股肿）、浅静脉两个（青蛇毒、筋瘤）、静脉性溃疡一个（臁疮），1＋1＋2＋1＝5。这个分法不是分类癖，是处置前提——动脉缺血忌抬高患肢、忌加压，静脉瘀滞要抬高、要加压。两边混成一边，第一个动作就做反了。</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（血管外科的两个致命误判：脱疽被当「老寒腿」泡脚加温；股肿被当肌肉拉伤按摩）+ 知识积累（本章 25 个单元、16,616 字里，局部表现 171 次居首、四位面皮肤 41 次居首——五证的判据几乎全在「看得见摸得着的局部」，而分野的关键是一次<strong>触摸动脉搏动</strong>与一次<strong>量周径</strong>）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（下肢的「肿」与「痛」是同一句话，而动脉缺血与静脉瘀滞的处置方向相反：一个要保血流、一个要促回流；门诊几分钟内若不分清，后面所有动作都在加重病情）+ 知识积累（《灵枢·痈疽》已把「赤黑」与「急斩之」写清，《外科正宗》把筋瘤与脱疽分列，《医宗金鉴》补出青蛇便，教材再把股肿从「瘀血流注」中独立出来，五病的边界是被一步步分开的）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/11-zhongyi-waike-xue/chapters/11-zhouwei-xueguan
-node code/main.js
-node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、五个病归到两条管：先分侧，再分病</div>
+                <div class="compact dense"><blockquote><p>底本：教材·第11章·11.1.1、11.1.2、11.1.3、11.1.4、11.1.5</p></blockquote>
+<p>周围血管病的第一判断不是病名，是<strong>哪一侧的循环出了问题</strong>。</p>
+<div class="table-wrap"><table><thead><tr><th>侧</th><th>病</th><th>一句话判据</th><th>处置方向</th></tr></thead><tbody><tr><td>动脉（供血不足）</td><td>脱疽</td><td>发凉、麻木、间歇性跛行、静息痛、足背动脉搏动减弱或消失、趾端紫黑坏死</td><td>温通活血、保肢；<strong>忌抬高、忌加压、忌热敷</strong></td></tr><tr><td>深静脉（回流受阻）</td><td>股肿</td><td>单侧下肢突然粗肿、胀痛、皮温升高、浅静脉扩张</td><td>活血利湿；<strong>卧床、抬高、忌按摩挤压</strong></td></tr><tr><td>浅静脉（炎性血栓）</td><td>青蛇毒</td><td>沿浅静脉走行的条索状红肿硬结、触痛</td><td>清热利湿、活血散结；急性期忌挤压</td></tr><tr><td>浅静脉（瘤样扩张）</td><td>筋瘤</td><td>青筋垒垒、盘曲如蚯蚓、站立加重、抬高减轻</td><td>益气活血；压力治疗</td></tr><tr><td>静脉性溃疡</td><td>臁疮</td><td>小腿下三分之一慢性溃疡、疮周色素沉着、下肢肿胀</td><td>清热利湿、益气化瘀；抬高、压力治疗</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、五个病归到两条管：先分侧，再分病</div>
+                <div class="compact"><p>这张表最要紧的是右边一列。举一个具体的例子：一位下肢肿胀疼痛的患者，若按动脉缺血处理去抬高患肢——对股肿是对的，对脱疽是错的；若按静脉瘀滞去加压包扎——对臁疮是对的，对脱疽会加重缺血。所以顺序必须是先分侧，再分病，最后才谈证型。</p>
+<p>分的办法很朴素：<strong>摸脉搏、看颜色、问走路</strong>。足背动脉搏动在不在、皮肤是苍白发凉还是暗红发热、走一段路是否小腿酸痛必须停下（间歇性跛行）——三个动作就能定侧。</p>
+<h3 id="床旁两分钟-抬高与下垂试验">床旁两分钟：抬高与下垂试验</h3>
+<p>周围血管病的分侧不需要设备，两个动作、两分钟，就能把「缺血」与「淤血」分开。</p>
+<p><strong>抬高试验。</strong> 患者平卧，患肢抬高约与心脏同高（可用枕垫），保持一分钟，观察足底与足趾颜色。<strong>苍白明显、抬高后疼痛加重、放下后需较长时间才恢复红润</strong>，提示动脉供血不足。正常人放下后数秒内恢复。</p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、五个病归到两条管：先分侧，再分病</div>
+                <div class="compact"><p><strong>下垂试验（依赖性红紫）。</strong> 抬高后让患者坐起、双足下垂，观察颜色与静脉充盈时间。<strong>下垂后迅速转为暗红或紫红、静脉充盈迟缓而明显</strong>，是慢性缺血肢体「依赖性红紫」的表现，提示灌注压不足、靠重力才能勉强充盈。这一征象在脱疽二期以后常见。</p>
+<p><strong>两个动作的意义。</strong> 抬高时苍白、下垂时红紫，这一对相反的表现在同一个肢体上出现，几乎可以确定为动脉性病变。反过来，<strong>抬高时颜色不变、下垂时迅速肿胀加重</strong>，提示静脉回流障碍。两次观察，分侧基本确定。</p>
+<p><strong>三条边界。</strong> 一是<strong>严重缺血者不做长时间抬高</strong>，抬高本身减少灌注，患者会因疼痛而自行放下，此时记录「不能耐受抬高」本身就是一条信息。二是<strong>急性缺血（栓塞）不做试验</strong>，直接转诊，试验会浪费时间。三是<strong>糖尿病神经病变者感觉迟钝</strong>，颜色变化可能不伴疼痛，不能以「不痛」排除缺血。</p></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、五个病归到两条管：先分侧，再分病</div>
+                <div class="compact"><p>两个试验的第二个用途是随访：同一位患者，每次用同样的抬高高度与时长，比较「恢复红润所需时间」的变化，比单次记录更有信息量。这也是本章反复强调「条件固定」的原因——床旁试验的价值全在可比。</p>
+<h3 id="脉搏触诊的四个位置与三档记录">脉搏触诊的四个位置与三档记录</h3>
+<p>脉搏触诊是这一章最基础的检查，也是最容易被写成「搏动可及」四个字而失去信息的一项。</p>
+<p><strong>四个位置。</strong> 一是<strong>足背动脉</strong>（第一、二跖骨之间，足背中部）；二是<strong>胫后动脉</strong>（内踝后方）；三是<strong>腘动脉</strong>（膝后，需屈膝放松，双手拇指对抗用力）；四是<strong>股动脉</strong>（腹股沟韧带中点下方）。上肢则查桡动脉与尺动脉。四个位置逐一记录，不能只查足背动脉——足背动脉可因解剖变异而天生摸不到，而胫后动脉存在，此时「摸不到足背」并不等于缺血。</p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、五个病归到两条管：先分侧，再分病</div>
+                <div class="compact"><p><strong>三档记录。</strong> <strong>正常</strong>（与健侧同强度）、<strong>减弱</strong>（可及但明显弱于健侧）、<strong>消失</strong>（反复触诊不可及）。三档之外还有一档必须单列：<strong>未能检查</strong>（水肿、肥胖、体位、患者不耐受）。把「未能检查」写成「消失」，是这一类记录里最常见的错误，也会直接导致误判为缺血。</p>
+<p><strong>触诊的四个技术要点。</strong> 用指腹不用指尖；压力由轻到重，过重会压闭血管；两侧同时对比，先健侧后患侧；每个位置至少停留数秒，避免「一摸就走」。四点里「两侧对比」最关键，因为个体差异大于教科书描述。</p>
+<p><strong>脉搏与症状的对应关系。</strong> 有间歇性跛行而脉搏正常者，要考虑非血管性原因（腰椎管狭窄、神经源性跛行）；脉搏消失而无症状者，要考虑侧支代偿良好。两者都提醒：脉搏是判据之一，不是判据全部。</p>
+<p><strong>一处与记录有关的边界：</strong> 脉搏触诊的结果应写明检查者。不同检查者的一致性有限，同一患者前后两次结果不同时，先看是不是换人，再判断病情。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、脱疽：三期六项，以及「保肢不等于不截」</div>
+                <div class="compact dense"><blockquote><p>底本：教材·第11章·11.2.1、11.2.2、11.2.3、11.2.4、11.2.5</p></blockquote>
+<p>脱疽是四肢末端经脉闭塞、气血不达而致趾（指）节坏死脱落的病，《灵枢·痈疽》已写明「其状赤黑，死不治；不赤黑，不死」，并主张「急斩之」——两千年前就把坏死与截除的关系说清了。</p>
+<p>教材按缺血程度分三期，三期的判据可以逐项对照：</p>
+<div class="table-wrap"><table><thead><tr><th>期</th><th>症状</th><th>体征</th><th>处置重心</th></tr></thead><tbody><tr><td>一期（局部缺血）</td><td>发凉怕冷、麻木酸痛、间歇性跛行</td><td>皮色苍白、足背动脉搏动减弱</td><td>温经散寒、活血通络</td></tr><tr><td>二期（营养障碍）</td><td>持续性静息痛、夜间痛甚、抱膝而坐</td><td>肌肉萎缩、汗毛脱落、趾甲增厚、皮肤干燥、搏动消失</td><td>活血化瘀、通络止痛</td></tr><tr><td>三期（坏死）</td><td>趾（指）紫黑、破溃流脓，甚则坏疽</td><td>分干性与湿性；分界是否清楚</td><td>保肢为要，必要时截除</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、脱疽：三期六项，以及「保肢不等于不截」</div>
+                <div class="compact dense"><p>三期的意义在于时间：一期是唯一可以「只用药」的阶段，二期是必须严密观察的阶段，三期是必须做决定的阶段。教材的措辞是「能保则保，能保趾（指）则不截肢（趾），但坏疽范围明确、分界清楚且保守治疗无效者，亦不可延误手术时机」——这句话把「保肢」与「该截就截」放在了同一句里，因为两者的目标一致：保命与保功能。</p>
+<p>三期要辨干湿：<strong>干性坏疽</strong>局部干黑、分界较清、感染轻；<strong>湿性坏疽</strong>肿胀、渗液、恶臭、感染重，进展快。湿性者不能等，须尽快转外科。</p>
+<p>脱疽的三条禁令必须与诊断同时给出：<strong>忌抬高患肢</strong>（抬高减少灌注）、<strong>忌热敷与热水泡脚</strong>（增加耗氧、易烫伤，缺血肢体对温度不敏感）、<strong>忌加压包扎与紧鞋</strong>。三条都指向同一个错误：把缺血当瘀滞处理。</p>
+<p>鉴别上，教材点了三个：雷诺病（多为青年女性、对称发作、脉搏正常）、急性动脉栓塞（起病急骤）、糖尿病神经病变性足病（以感觉异常为主、血运尚可）。三者与脱疽的分界都在「脉搏」与「起病速度」。</p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、脱疽：三期六项，以及「保肢不等于不截」</div>
+                <div class="compact"><h3 id="脱疽的分界与截除时机">脱疽的分界与截除时机</h3>
+<p>三期脱疽的核心问题不是「怎么保」，是「什么时候不再保」。这一判断有一条可观察的依据：分界。</p>
+<p><strong>干性坏疽的分界。</strong> 坏死区干黑、皱缩，与健康组织之间有一条清晰的分界线，界线以下无感觉、无血运，界线以上皮温尚可。分界清楚意味着坏死已「自限」，此时可等待分界进一步明确，择期截除（截除平面在分界以上）。</p>
+<p><strong>湿性坏疽的分界。</strong> 坏死区肿胀、渗液、恶臭，与健康组织之间界线不清，周围红肿，常伴发热。分界不清意味着感染在扩散，此时不能等——须紧急控感染、清创，并评估截除。</p>
+<p><strong>三档时机。</strong> <strong>可等</strong>：干性、分界清、无感染、疼痛可控，按周观察。<strong>须尽快</strong>：湿性、感染扩散、全身中毒表现，按日计。<strong>须紧急</strong>：气性感染（捻发音、皮肤坏死、剧痛或感觉丧失）、感染性休克，按小时计。</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、脱疽：三期六项，以及「保肢不等于不截」</div>
+                <div class="compact"><p><strong>一条与「保肢」有关的重要澄清：</strong> 保肢不等于不截。<strong>在感染失控的湿性坏疽上坚持保守，代价是截除平面上升</strong>——原本可做趾或跖部截除，拖延后变成小腿甚至更高。教材的措辞是「能保则保」，隐含的前提是「该截则截」。</p>
+<p><strong>三条禁令的理由要能说清。</strong> 忌抬高（抬高减少灌注，加重缺血）；忌热敷与热水泡脚（提高组织耗氧、易烫伤，缺血肢体对温度不敏感）；忌挤压与按摩（可致斑块脱落或加重组织损伤）。三条都是「减少需求、避免伤害」的思路，与「活血通络」的药物方向并不矛盾：药物改善的是微循环，动作避免的是额外负担。</p>
+<p><strong>一处常见误判。</strong> 患者自觉「泡脚后舒服」，是因为温热暂时缓解了痉挛与疼痛，但代价是组织耗氧增加与潜在烫伤。感受与病理在这一病上经常相反，这也是本章强调「不以患者主观舒适作为处置依据」的原因。</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、股肿：一条以分钟计的红线</div>
+                <div class="compact dense"><blockquote><p>底本：教材·第11章·11.3.1、11.3.2、11.3.3、11.3.4、11.3.5</p></blockquote>
+<p>股肿是深静脉内血栓形成、回流受阻，表现为单侧下肢突然粗肿、胀痛、皮温升高、浅静脉扩张，沿深静脉走行有压痛，足背屈曲时小腿后方疼痛加剧（Homans 征阳性），患肢周径较健侧增粗。</p>
+<p>这一病的核心不是辨证，是<strong>肺栓塞</strong>。教材写得很直接：若突发胸痛、咯血、呼吸困难、发绀、晕厥或休克，立即平卧制动、吸氧，紧急转急诊或血管外科——这是不可延误的转诊红线。</p>
+<p>与之配套的是三条动作禁令，理由都是「防脱落」：<strong>绝对卧床、抬高患肢、忌按摩与挤压患肢</strong>。临床上最常见的违反是「帮忙揉一揉消肿」，这个动作可能直接把血栓送进肺动脉。</p>
+<p>辨证分三证：急性期湿热下注或血脉瘀阻，后期与慢性者气虚湿阻。慢性期与后遗症期配合压力治疗。这里有一条与脱疽相反的边界：<strong>股肿要抬高、要加压（慢性期）</strong>，脱疽不能。这就是为什么第一章就要分侧。</p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、股肿：一条以分钟计的红线</div>
+                <div class="compact"><p>鉴别上要与丹毒（皮肤红肿灼热、边界清楚）、淋巴水肿（慢性进行性、无静脉扩张）、腘窝囊肿破裂区分。</p>
+<h3 id="股肿的鉴别三条与转诊前的时间窗">股肿的鉴别三条与转诊前的时间窗</h3>
+<p>股肿的诊断不难，难在两条：一是别把别的病当股肿，二是别在转诊前做错动作。</p>
+<p><strong>鉴别三条。</strong> 一是<strong>丹毒</strong>：皮肤红、热、边界清楚、常伴高热，病变在皮肤而不在深静脉，抬高患肢无「肿胀迅速减轻」的表现。二是<strong>淋巴水肿</strong>：慢性、进行性、无静脉扩张、无皮温升高，多为双侧或与手术放疗史相关。三是<strong>腘窝囊肿破裂</strong>：突发小腿疼痛肿胀，超声可见囊液外渗，与深静脉血栓的影像表现不同。三条里丹毒的误判代价最大——按股肿处理（制动、抗凝）而实际是感染，会延误抗感染。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、股肿：一条以分钟计的红线</div>
+                <div class="compact"><p><strong>转诊前的时间窗。</strong> 股肿的红线是肺栓塞，表现为突发胸痛、咯血、呼吸困难、发绀、晕厥或休克。这个窗口以分钟计，所以本章把处置顺序写成：<strong>疑诊即制动＋抬高＋联系转诊，同时评估生命体征</strong>。三件事可以并行，不能串行——先做完一件事再做下一件，会浪费时间。</p>
+<p><strong>三条动作禁令的理由。</strong> 绝对卧床（活动可使血栓脱落）、抬高患肢（促进回流、减轻肿胀）、忌按摩与挤压（外力可使血栓脱落）。临床上最常见的违反是「帮忙揉一揉」与「热敷一下」，两者都可能直接触发栓塞。</p>
+<p><strong>一处与辨证有关的边界。</strong> 股肿的辨证有湿热下注、血脉瘀阻、气虚湿阻三路，方向分别为清利、活血、益气。但<strong>辨证结论不改变「制动＋抗凝」这条主线</strong>：中药的位置在辅助与后期，不在替代。把「活血化瘀」理解为「可以下床活动」，是对这一病最危险的误读。</p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、股肿：一条以分钟计的红线</div>
+                <div class="compact dense"><p><strong>随访要点。</strong> 慢性期与后遗症期（血栓后综合征）以压力治疗、抬高、适度活动为主，目标是减轻症状与预防复发；出现新的肿胀加重、皮温升高、疼痛复发，须重新评估有无复发或新的血栓。</p>
+<h3 id="青蛇毒与丹毒-一条红线两种走法">青蛇毒与丹毒：一条红线两种走法</h3>
+<p>青蛇毒（血栓性浅静脉炎）与下肢丹毒都表现为「下肢红、热、痛」，方向却相反：一个在浅静脉内形成血栓，一个在皮肤淋巴管扩散感染。</p>
+<p><strong>三项区分。</strong> 一是<strong>形态</strong>：青蛇毒沿浅静脉走行呈条索状、有明确的线状硬结与触痛；丹毒呈片状红斑、边界清楚、按之褪色。二是<strong>边界</strong>：青蛇毒的边界是「血管走行」，丹毒的边界是「皮肤上的不规则边界」。三是<strong>全身反应</strong>：丹毒常伴高热寒战；青蛇毒多为低热或无热。</p>
+<p><strong>两种走法的处置差异。</strong> 青蛇毒以清热利湿、活血散结为主，局部制动、抬高、避免挤压；急性期不做按摩与热敷。丹毒以抗感染为主（由专科决定），局部湿敷、抬高、制动，不做切开、不做热敷。</p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、股肿：一条以分钟计的红线</div>
+                <div class="compact"><p><strong>一条共同的边界：都不做挤压。</strong> 青蛇毒挤压可使血栓蔓延至深静脉；丹毒挤压可使感染扩散。两病的「不要动」是同一个动作，理由不同。</p>
+<p><strong>一处必须写进流程的排查。</strong> 青蛇毒若位于大隐静脉近端（大腿内侧上段）或伴明显肿胀，须评估是否累及深静脉；反复发作的浅静脉炎、或游走性浅静脉炎，要想到系统性疾病的可能，转专科查因。丹毒反复发作则要查入口（足癣、皮肤破损、静脉曲张）。</p>
+<p><strong>教学上的价值。</strong> 这两病是「形态即判据」的最佳示例：一个线状、一个片状，一条看血管走行、一条看皮肤边界。学生只要把「线状／片状」这一对分清楚，后面所有的处置差异都能自己推出来。</p></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、臁疮、青蛇毒、筋瘤：静脉侧的三个下游</div>
+                <div class="compact dense"><blockquote><p>底本：教材·第11章·11.4.1、11.4.2、11.4.3、11.4.4、11.4.5</p></blockquote>
+<p><strong>筋瘤</strong>是下肢静脉曲张，青筋垒垒、盘曲如蚯蚓、站立明显、抬高减轻，久站久行加重，后期可见踝部水肿、色素沉着、瘙痒、脱屑，甚则并发溃疡与出血。查体有两个试验：大隐静脉瓣膜功能试验（止血带试验）阳性提示瓣膜功能不全；深静脉通畅试验有助于判断深静脉是否通畅——后者决定了能不能做浅静脉手术。</p>
+<p><strong>青蛇毒</strong>是浅静脉的炎性血栓，沿静脉走行出现条索状红肿硬结、灼热疼痛。两条边界：<strong>凡伴患肢广泛肿胀者，须行血管超声排除合并深静脉血栓</strong>；急性期忌挤压、忌按摩，以防蔓延。与丹毒的鉴别在形态——丹毒是皮肤大片红肿、边界清楚，不呈条索状。</p>
+<p><strong>臁疮</strong>是静脉性溃疡，位于小腿下三分之一胫骨前缘内外侧，疮面灰白或暗红，脓水或稠或稀，疮周色素沉着、瘙痒、脱屑，常伴静脉曲张与下肢肿胀。它的三个病理要素教材写作「虚、瘀、湿」，互为因果。</p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、臁疮、青蛇毒、筋瘤：静脉侧的三个下游</div>
+                <div class="compact"><p>臁疮的两条边界最实用：<strong>必须与脱疽、糖尿病足溃疡鉴别</strong>——脱疽伴趾端坏死与足背动脉搏动消失，糖尿病足伴血糖异常与周围神经病变；<strong>抬高患肢与压力治疗是基础</strong>，不抬高、不加压，换什么药都难收口。反过来说，若患者足背动脉搏动摸不清，加压治疗要先评估，不能照搬。</p>
+<p>三病连成一条链：筋瘤（曲张）→ 淤积性皮炎（色素沉着、瘙痒）→ 臁疮（溃疡）。青蛇毒是这条链上的急性事件。理解链条，调护才有落点：避免久站久坐、抬高下肢、控制体重、处理慢性便秘与咳嗽（腹压增高）。</p>
+<h3 id="臁疮的压力治疗与三条禁忌">臁疮的压力治疗与三条禁忌</h3>
+<p>臁疮（静脉性溃疡）的治疗核心不是「涂什么」，是「降压力」。压力治疗是这一病唯一能改变病程的手段。</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、臁疮、青蛇毒、筋瘤：静脉侧的三个下游</div>
+                <div class="compact"><p><strong>压力治疗的原理与边界。</strong> 原理是外部加压对抗静脉高压，改善回流、减少渗出、促进愈合。边界有三条：<strong>动脉供血不足者不用</strong>（加压会进一步减少灌注，须先评估踝肱指数与脉搏）；<strong>急性感染未控者暂缓</strong>（加压可致感染扩散）；<strong>心功能不全者慎用</strong>（回流增加，加重心脏负荷）。三条里第一条最要紧，用错方向会把可愈的溃疡变成缺血性坏死。</p>
+<p><strong>三条禁忌（外治层面）。</strong> 一是<strong>不用刺激性药物于溃疡面</strong>（碘剂、高浓度消毒液、腐蚀性粉剂都会损伤新生上皮）；二是<strong>不做大范围封包</strong>（渗液被封，周围皮肤浸渍）；三是<strong>不长期卧床</strong>（卧床使小腿肌泵停止工作，反而不利回流；正确做法是抬高＋适度行走＋压力治疗）。</p>
+<p><strong>分期与敷料选择。</strong> 渗液多、腐肉多：吸渗与祛腐为主；渗液减少、肉芽红活：保护与促上皮化；周围皮肤湿疹化：同步处理湿疹（否则患者因痒抓破，形成新溃疡）。</p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、臁疮、青蛇毒、筋瘤：静脉侧的三个下游</div>
+                <div class="compact"><p><strong>一处与预期管理有关的边界。</strong> 臁疮的愈合以周至月计，且复发率高（静脉高压未解除）。教材的表述目标是控制、延缓、促愈合，不是根治。把预期说清，患者才会坚持压力治疗——而坚持压力治疗，是复发率能否下降的关键。</p>
+<p><strong>随访三项。</strong> 溃疡面积（画线或拍照，带标尺）、渗液量、周围皮肤状态。三项里面积最客观，也最容易被省略；没有面积记录，就无法判断「有没有在愈合」。</p>
+<h3 id="糖尿病足的双重病变">糖尿病足的双重病变</h3>
+<p>糖尿病足是这一章与第 12 章、第 5 章的交叉点，也是最容易「按一种病治」的病灶。它的核心事实是：同一只脚上可能同时存在缺血与神经病变。</p>
+<p><strong>两种成分的识别。</strong> <strong>缺血成分</strong>：皮温低、皮色苍白或紫暗、脉搏减弱或消失、抬高苍白、下垂红紫、静息痛、创面干、边缘整齐但愈合差。<strong>神经成分</strong>：皮温可正常或偏高、皮肤干燥、胼胝、感觉减退或消失、创面多在受压点（足底、趾端）、无痛或痛觉异常。</p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、臁疮、青蛇毒、筋瘤：静脉侧的三个下游</div>
+                <div class="compact"><p><strong>两种成分的处理方向相反。</strong> 缺血者需要改善灌注（评估血管、必要时血运重建），加压治疗禁忌；神经病变者需要减压（矫形鞋垫、避免受压）、清创与保护，加压不是主要矛盾。把神经性溃疡按缺血处理（不敢清创、过度保守），或把缺血性溃疡按神经性处理（只减压不评估血管），两种错误都会延误愈合。</p>
+<p><strong>三条通用纪律。</strong> 一是<strong>先评估血运再清创</strong>：血运差者大范围清创可致创面扩大；二是<strong>先控感染再谈愈合</strong>：感染未控时任何促愈手段都无效；三是<strong>减压是治疗的一部分</strong>：足底溃疡不清除压力，创面不会愈合。</p>
+<p><strong>中医的位置。</strong> 按湿热、气虚血瘀、热毒炽盛等方向配合，外治按渗出与腐肉分期（与第 8 章的分期逻辑一致）。位置是配合，不是替代：血运重建、抗感染、减压三件事不做，中药与外治都只能在原地打转。</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、臁疮、青蛇毒、筋瘤：静脉侧的三个下游</div>
+                <div class="compact"><p><strong>一处与记录有关的要点。</strong> 糖尿病足的记录必须写三项基础数据：血糖控制情况、有无周围神经病变的证据（单丝触觉、振动觉）、有无足背与胫后动脉搏动。三项写全，才算完成了「双重病变」的评估。</p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、记录字段、四种失效与五项考核</div>
+                <div class="compact dense"><blockquote><p>底本：教材·第11章·11.5.1、11.5.2、11.5.3、11.5.4、11.5.5</p></blockquote>
+<p>记录字段八列：部位与侧别（单侧／双侧）、肤色与温度（与健侧对比）、动脉搏动（足背、胫后，记有无与强弱）、肿胀（周径、范围、压陷性）、疼痛（间歇性跛行距离、静息痛、夜间痛）、溃疡（部位、大小、疮面、渗出、疮周皮肤）、浅静脉（有无条索、曲张、压痛）、危险因素（吸烟、糖尿病、久坐、既往血栓、手术与制动史）。</p>
+<p>四种失效模式：</p>
+<p><strong>把动脉当静脉。</strong> 抬高、热敷、加压三件事，对静脉是对的，对动脉是加重缺血。</p>
+<p><strong>把股肿当「扭伤」或「水肿」。</strong> 揉按、热敷、走动，三种处置都可能促发肺栓塞。</p>
+<p><strong>只治溃疡不问血管。</strong> 臁疮反复换药不收口，从不查静脉曲张与动脉搏动；或把脱疽的趾端溃疡当臁疮处理。</p>
+<p><strong>忽视吸烟。</strong> 脱疽与血栓病的进展与吸烟直接相关，不戒烟的情形下，任何治疗的效果都被打折。</p>
+<p>五项考核：</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、记录字段、四种失效与五项考核</div>
+                <div class="compact dense"><ol><li>用摸脉搏、看颜色、问走路三步，把五个病分到动脉侧与静脉侧；</li><li>写出脱疽三期的症状、体征与处置重心，并说出三条禁令及各自的理由；</li><li>说出股肿的红线触发事实与三条动作禁令；</li><li>写出臁疮与脱疽、糖尿病足溃疡的两条鉴别依据；</li><li>就一则「单侧小腿突然肿胀、发热、压痛」的病例，写出第一处置、禁忌动作与转诊判断。</li></ol>
+<h3 id="合成病例两则-单侧腿肿与足趾发黑">合成病例两则：单侧腿肿与足趾发黑</h3>
+<p>以下两例为<strong>合成病例</strong>。</p>
+<p><strong>病例一（合成）。</strong> 女，五十八岁，左小腿突然肿胀两天，伴胀痛，行走加重。查：左小腿周径较健侧明显增粗，皮温升高，浅静脉扩张，沿深静脉走行有压痛，足背屈曲时小腿疼痛；无胸痛、无呼吸困难；无发热。</p>
+<p>判断：单侧、突发、肿胀＋皮温高＋浅静脉扩张＋压痛，五项支持股肿（深静脉血栓）。红线评估：无胸痛咯血呼吸困难，暂未触发肺栓塞线。处置：立即制动、抬高、联系转诊并行影像与凝血评估；<strong>禁按摩、禁挤压、禁热敷</strong>；记录双侧周径（同一平面）、皮温、浅静脉状态、生命体征。</p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、记录字段、四种失效与五项考核</div>
+                <div class="compact"><p>这一例的教学点是「三禁先于辨证」：在三禁没有执行之前，任何「活血化瘀」的方案都不成立。</p>
+<p><strong>病例二（合成）。</strong> 男，七十岁，右足第一趾发黑两周，疼痛夜间加重，需抱膝而坐。查：趾端干黑、皱缩，与健康组织间分界尚清；足背动脉搏动消失，胫后动脉搏动消失；患足皮温低、苍白，抬高后更苍白、下垂后转紫红；无发热、无恶臭；既往糖尿病二十年、吸烟四十年。</p>
+<p>判断：三期脱疽（干性坏疽，分界清）＋动脉缺血体征齐备。处置：控糖、戒烟、改善灌注（转血管外科评估血运重建）、局部保护（干燥、清洁、避免受压与摩擦）；<strong>禁抬高、禁热敷泡脚、禁挤压按摩</strong>；按周观察分界，出现湿性变、恶臭、发热即升级。截除平面由专科按分界与灌注决定。</p>
+<p>这一例的教学点是「干性与湿性的分界是处置的分岔」：干性可等、湿性须急；同时要记住「保肢不等于不截」——分界一旦上移，拖延的代价是截得更高。</p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、记录字段、四种失效与五项考核</div>
+                <div class="compact"><p>两例并置说明：周围血管病的分侧（动脉／静脉）决定了三条禁令的方向，而分侧靠的是「摸脉搏、看颜色、问走路」三步床旁事实，不靠辨证。</p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><ol><li><strong>辨证不能替代血管评估。</strong> 证型分得再细，也替代不了脉搏触诊与血管超声。本章的红线全部建立在「血管事实」上，而不是「证」上。</li><li><strong>动脉与静脉的判断有灰区。</strong> 糖尿病足可同时存在缺血与神经病变，臁疮患者也可能合并动脉硬化。足背动脉摸不清时，加压与抬高都要先评估，不能照搬教科书动作。</li><li><strong>保肢的边界由分界决定。</strong> 「能保则保」不是无限期保守；坏疽分界清楚、感染失控时，延误截除的代价大于手术本身。</li><li><strong>本章的疗效表述须克制。</strong> 脱疽与臁疮都以「控制」「延缓」「促愈合」为目标，不是「根治」；慢性静脉病是长期管理，不是一次性治愈。</li><li><strong>本章只到分侧与禁令</strong>。抗凝、溶栓与压力治疗的参数，以及术式选择，由血管外科决定；文中禁令与红线为教学设定，实际执行以所在机构制度为准。</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><p><strong>免责声明：</strong> 本章为教学整理，不构成诊疗建议，不能替代医师面诊；下肢肿痛与溃疡须先做血管评估，任何用药、压力治疗与手术决定须由专科医师面诊后作出。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

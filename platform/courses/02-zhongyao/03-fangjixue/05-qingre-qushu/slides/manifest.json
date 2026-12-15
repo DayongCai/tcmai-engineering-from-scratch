@@ -1,6 +1,6 @@
 {
   "chapter": "05-qingre-qushu",
-  "slideCount": 16,
+  "slideCount": 27,
   "segmentCount": 10,
   "slides": [
     {
@@ -56,30 +56,85 @@
     {
       "n": 11,
       "segment": 6,
-      "chars": 125
+      "chars": 310
     },
     {
       "n": 12,
+      "segment": 6,
+      "chars": 399
+    },
+    {
+      "n": 13,
+      "segment": 6,
+      "chars": 365
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 389
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 385
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 339
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 303
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 353
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 320
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 357
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 382
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 154
+    },
+    {
+      "n": 23,
       "segment": 7,
       "chars": 306
     },
     {
-      "n": 13,
+      "n": 24,
       "segment": 8,
       "chars": 356
     },
     {
-      "n": 14,
+      "n": 25,
       "segment": 9,
       "chars": 413
     },
     {
-      "n": 15,
+      "n": 26,
       "segment": 9,
       "chars": 197
     },
     {
-      "n": 16,
+      "n": 27,
       "segment": 10,
       "chars": 52
     }

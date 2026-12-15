@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 12 章 · 其他外科疾病：六证，四类「先救命再治病」 · 幻灯片</title>
+<title>第 12 章 · 其他外科疾病：六证，五类「先救命再治病」 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,31 +59,252 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 12 章 · 其他外科疾病：六证，四类「先救命再治病」</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 12 章 · 其他外科疾病：六证，五类「先救命再治病」</h1></div>
+  <div class="slide-foot"><span>1 / 36</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「本病发病急、变化快，蛇毒内攻可危及生命，属于中医外科急症」——教材·第12章·12.3.1（《中医外科学·第12章》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「肠痈者，少腹肿痞，按之即痛如淋，小便自调」——《金匮要略·疮痈肠痈浸淫病脉证并治》</blockquote></div>
+  <div class="slide-foot"><span>2 / 36</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章六个病证彼此毫无关系（冻疮、烧伤、毒蛇咬伤、破伤风、肠痈、胆石症），学生常按「杂病」跳过。但它们有一个共同结构：<strong>都有一个决定生死的时限</strong>——烧伤的面积与吸入性损伤、蛇伤的呼吸麻痹、破伤风的喉痉挛、肠痈的穿孔、胆石症的化脓性胆管炎、冻疮的深部坏死。错过时限，后面所有辨证都没有意义。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章 30 个单元，六个病证各 5 个，30÷6＝5。六病里五个的第一处置都不是「辨证」：烧伤先算面积与看气道，蛇伤先制动与辨毒，破伤风先隔离与控痉挛，肠痈先查腹膜刺激征，胆石症先看三联征。只有冻疮的第一处置是纯粹的局部复温。5＋1＝6，这个比例说明本章的重心在「识别」，不在「分型」。</p></div>
+  <div class="slide-foot"><span>3 / 36</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（这一章是「急症误判」最集中的一章：把肠痈当胃痛、把破伤风当颈项强痛、把蛇伤当普通咬伤观察）+ 知识积累（本章 30 个单元、16,711 字里，三辨重心在<strong>病因</strong>（130 次）、四位面重心在<strong>全身</strong>（76 次，62.3%）——六证的判据是「什么伤／什么毒」与「全身反应有多重」，而不是局部形态）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（这六个病都可能以「小伤小痛」开场：一处烫伤、一口蛇咬、一阵腹痛，而它们的发展以小时计；处置窗口窄，逼着医生把判断压缩成几个床旁动作）+ 知识积累（《金匮要略》用「少腹肿痞、按之即痛」立肠痈之诊，《诸病源候论》论蛇毒与金创，《外科正宗》补出烧伤与冻疮的辨治，教材再把胆石症纳入，形成今天的六证格局）</p></div>
+  <div class="slide-foot"><span>4 / 36</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/11-zhongyi-waike-xue/chapters/12-qita-waike
-node code/main.js
-node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、六病两类：五个「先救命」，一个「先复温」</div>
+                <div class="compact dense"><blockquote><p>底本：教材·第12章·12.1.1、12.1.2、12.1.3、12.1.4、12.1.5</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>病</th><th>第一处置</th><th>决定性的床旁动作</th><th>红线</th></tr></thead><tbody><tr><td>烧伤</td><td>算面积、看深度、查气道</td><td>看有无声嘶、喘鸣、面颈部深度烧伤</td><td>吸入性损伤、大面积深度烧伤、休克</td></tr><tr><td>毒蛇咬伤</td><td>制动、低位、辨毒</td><td>看牙痕、看局部肿胀与全身表现</td><td>神经毒（呼吸肌麻痹）、血循毒（出血、肾损）</td></tr><tr><td>破伤风</td><td>隔离、避光、安静、控痉挛</td><td>看牙关、看有无角弓反张</td><td>喉痉挛与呼吸衰竭</td></tr><tr><td>肠痈</td><td>查腹膜刺激征</td><td>麦氏点压痛、反跳痛、肌紧张</td><td>穿孔、弥漫性腹膜炎</td></tr><tr><td>胆石症</td><td>看三联征</td><td>腹痛、寒战高热、黄疸是否同现</td><td>急性胆管炎、感染性休克</td></tr><tr><td>冻疮</td><td>复温</td><td>看皮肤颜色、温度、感觉与范围</td><td>深部冻伤、复温后坏死分界</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>5 / 36</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、六病两类：五个「先救命」，一个「先复温」</div>
+                <div class="compact"><p>顺序上有一个共同点：<strong>先看「会不会马上出事」，再看「是什么证」</strong>。这不是西医化的说法，教材本身也这样写——烧伤先辨面积深度与是否内攻脏腑，蛇伤先辨何毒，破伤风先隔离避光。辨证在这些病里是第二步。</p>
+<h3 id="院前四问与交接四句">院前四问与交接四句</h3>
+<p>这六病的共同点是「第一处置常在院外完成」。院前四问决定了来院时能做什么。</p>
+<p><strong>四问。</strong> 一是<strong>什么时候伤的</strong>（时间决定缺血、感染、休克的窗口）；二是<strong>伤的什么</strong>（热水、蒸汽、火焰、化学品、电、蛇种、低温），不同致伤因素的处理方向不同；三是<strong>伤在哪里、多大范围</strong>（部位决定气道与功能风险，范围决定分级）；四是<strong>现场做了什么</strong>（冲水、涂药、捆扎、雪搓、挤压）。第四问最容易被省略，而它常解释「为什么来院时的表现与致伤因素不符」。</p></div></div>
+  <div class="slide-foot"><span>6 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、六病两类：五个「先救命」，一个「先复温」</div>
+                <div class="compact"><p><strong>交接四句。</strong> 一是<strong>致伤因素与时间</strong>；二是<strong>范围与深度（估算值＋估算方式）</strong>；三是<strong>已做的处置</strong>（含患者自行使用的外用药）；四是<strong>生命体征与意识</strong>。四句说完，接诊者不必重新问一遍，也就不会在「患者讲第三次」的过程中丢掉细节。</p>
+<p>四问里最需要追问的是「现场做了什么」。烧伤后涂牙膏、涂酱油、撒粉末，会形成假痂、掩盖深度、增加感染；蛇伤后捆扎过紧，会造成肢体缺血；冻伤后雪搓或热水泡，会加重组织损伤。这些做法在患者看来是「常识」，在处置上却是「二次损伤」。正面回应的方式是明确说「不要」，并说明原因——只说「别乱弄」，患者下次还会这么做。</p>
+<p><strong>一处与记录有关的纪律：</strong> 估算值必须写明估算方式（如按患者手掌估算），不写「约百分之十」这种孤零零的数字。理由是不同估算方式差异明显，不写方式，后续无法复核，也无法比较。</p></div></div>
+  <div class="slide-foot"><span>7 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、烧伤：面积、深度、气道，三件事</div>
+                <div class="compact dense"><blockquote><p>底本：教材·第12章·12.2.1、12.2.2、12.2.3、12.2.4、12.2.5</p></blockquote>
+<p><strong>面积</strong>。小面积以患者本人手掌为百分之一估算；大面积按分区法估算（头面颈、双上肢、躯干前后、双下肢与臀部各占一定比例）。面积决定了两件事：是否需要静脉补液、是否需要转专科。教材不要求背公式，要求「能估、能记、能交接」。</p>
+<p><strong>深度</strong>。教材用三度四分法：一度红斑干燥、二度分浅深（浅二度水疱、基底红润、痛觉敏感；深二度基底红白相间、痛觉迟钝）、三度焦痂或苍白、皮革样、痛觉消失。深度的临床意义是<strong>愈合方式</strong>：浅度可靠上皮化愈合，深度需植皮。所以记录深度不是学术动作，是决定转诊的动作。</p>
+<p><strong>气道</strong>。三条线索必须背：<strong>声嘶、喘鸣、面颈部深度烧伤或密闭空间火灾史</strong>。任一条出现，按吸入性损伤处理，先保气道，转急诊。教材把「火毒内攻脏腑」的危候写作：口渴、尿少、烦躁，甚则神昏谵语、四肢厥冷——这正是休克期的表现，处置是抗休克与创面处理同时进行。</p></div></div>
+  <div class="slide-foot"><span>8 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、烧伤：面积、深度、气道，三件事</div>
+                <div class="compact"><p>外治的边界：清洁、保护、防感染，不用刺激性药物；水疱完整者不轻易去顶，已破者按创面处理；大面积深度烧伤不靠外敷解决，靠专科。内治按分期：早期清热凉血、养阴生津，中期托毒，后期补益——方向明确，补液与用药的具体方案不在本章范围。</p>
+<p>院前处置与交接，是烧伤最容易丢分的一段。要交代的只有四句话：<strong>什么时候伤的、烧的什么（热水、火焰、化学品、电）、面积大概多少、有没有密闭空间或面部受累</strong>。四句话齐了，接诊方才能判断是否需要气道评估与补液；缺一句，就要在急诊重新问一遍，而烧伤的时间成本以小时计。化学品烧伤另有一件事：先大量清水冲洗，再转运，不等中和剂。</p>
+<p>需要与烧伤鉴别的还有一处常被混淆：<strong>糖尿病足溃疡与水疱</strong>。后者外观可似浅度烧伤，但病史是「没烫着却起了疱」，属神经病变与缺血所致，处置方向与烧伤完全不同（第 11 章）。</p>
+<h3 id="烧伤的面积与深度-三档估算与偏差">烧伤的面积与深度：三档估算与偏差</h3></div></div>
+  <div class="slide-foot"><span>9 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、烧伤：面积、深度、气道，三件事</div>
+                <div class="compact"><p>面积与深度是烧伤分级的两根轴，两根轴都靠估算，而估算天然带偏差。写清偏差，比追求精确更有用。</p>
+<p><strong>面积的三档估算。</strong> 一是<strong>手掌法</strong>：患者本人手掌（含指）约占体表一单位，适用于小面积与不规则创面；二是<strong>分区法</strong>：按头颈、躯干前后、双上肢、双下肢等分区累计；三是<strong>目测整体法</strong>：适用于大面积初判。三档的精度依次下降，用途依次上升：小面积用手掌法，中等用分区法，大面积初判用目测并尽快由专科复核。</p>
+<p><strong>三处系统性偏差。</strong> 一是<strong>儿童</strong>：头大、下肢短，按成人比例估算会低估头部、高估下肢；二是<strong>肥胖者</strong>：腹壁与大腿的体表面积比例偏大，目测易低估；三是<strong>不规则创面</strong>：散在的小创面累加时常被低估，因为「看着不多」。三处偏差的共同解法是「写明估算方式与估算者」，并在记录里留一句「待专科复核」。</p></div></div>
+  <div class="slide-foot"><span>10 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、烧伤：面积、深度、气道，三件事</div>
+                <div class="compact"><p><strong>深度的三档。</strong> 一度：红斑、干燥、痛；二度（浅）：水疱、基底红润、痛觉敏感；二度（深）：水疱、基底苍白或红白相间、痛觉迟钝；三度：焦痂、皮革样、无痛、可见栓塞血管。早期判断深度的两个陷阱：一是<strong>热力继续作用</strong>，早期看似二度，数日后转为三度；二是<strong>化学与电损伤</strong>，表面可以很轻而深部很重。</p>
+<p><strong>一处与处置有关的边界：</strong> 深度决定「是否需手术」，面积决定「是否需补液与监护」。两件事不能互相替代——小面积的三度烧伤需要手术，而大面积浅二度更需要液体与监护。把两者混成一句「烧得不轻」，会让分诊失去依据。</p>
+<h3 id="烧伤创面-三步动作与三条不做">烧伤创面：三步动作与三条不做</h3>
+<p>烧伤创面的处置在院前与院内是两套动作，混用会互相抵消。</p></div></div>
+  <div class="slide-foot"><span>11 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、烧伤：面积、深度、气道，三件事</div>
+                <div class="compact"><p><strong>院前三步。</strong> 一是<strong>冲</strong>：清洁流动冷水冲洗，目的是降温与去除致伤物（化学烧伤需更长时间冲洗，具体由急救规范决定）；二是<strong>盖</strong>：清洁敷料或干净布单覆盖，减少污染与疼痛；三是<strong>送</strong>：按面积、深度、部位决定去向。三步里最容易被做错的是「冲」——用冰水长时间冲会致冻伤，用温水冲达不到降温目的。</p>
+<p><strong>院内三步。</strong> 一是<strong>评估与清创</strong>：去除异物与坏死表皮，保留完整水疱（大水疱可低位引流，不轻易去顶）；二是<strong>保护与引流</strong>：按渗出与深度选择敷料，浅度以保护为主，深度以引流与清创为主；三是<strong>防感染与促愈</strong>：感染征象出现时按规范处理，中医外治按「清热、祛腐、生肌」的阶段方向配合。</p>
+<p><strong>三条不做。</strong> 一是<strong>不涂有色的消毒剂与粉末</strong>（掩盖深度、形成假痂）；二是<strong>不撕除与创面粘连的敷料</strong>（撕裂新生上皮，扩大创面）；三是<strong>不在急性期使用刺激性外用药</strong>（加重损伤与疼痛）。</p></div></div>
+  <div class="slide-foot"><span>12 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、烧伤：面积、深度、气道，三件事</div>
+                <div class="compact"><p><strong>一处与中医位置有关的边界。</strong> 中医在烧伤的位置是「浅度创面的外治配合」与「恢复期的扶正」，不在「大面积深度烧伤的救治」。教材对这一点的表述是清楚的：大面积深度烧伤靠专科的液体复苏、创面处理与手术。把「清热解毒、养阴生肌」当作大面积烧伤的主力，会延误复苏窗口。</p>
+<p><strong>一处与随访有关的要点。</strong> 深度烧伤愈合后需评估瘢痕与功能（关节部位、手部、面部），并告知患者防晒与瘢痕管理的必要性。这一条不在急性期做，但必须在出院记录里写。</p></div></div>
+  <div class="slide-foot"><span>13 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、蛇伤与破伤风：两种「以小时计」的中毒</div>
+                <div class="compact"><blockquote><p>底本：教材·第12章·12.3.1、12.3.2、12.3.3、12.3.4、12.3.5</p></blockquote>
+<p><strong>毒蛇咬伤</strong>的第一处置是四个动作，顺序不能换：<strong>制动</strong>（减少淋巴回流）、<strong>低位</strong>（患肢低于心脏）、<strong>去除束缚物</strong>（戒指、紧袖，防肿胀后绞窄）、<strong>尽快转有抗蛇毒血清的机构</strong>。教材明确反对盲目切开与挤压排毒，也反对用止血带长时间捆扎——两者都可能加重局部坏死。</p>
+<p>辨毒三型决定了观察重点：<strong>神经毒</strong>（局部症状轻、全身乏力、眼睑下垂、吞咽与呼吸困难）——危险在呼吸肌麻痹，进展可能很快；<strong>血循毒</strong>（局部肿胀剧痛、出血倾向、尿色改变）——危险在出血与肾功能；<strong>混合毒</strong>兼具两者。三型的共同点是：局部看起来「还行」时，全身可能已经在恶化，所以留观与转运优先于局部处理。</p></div></div>
+  <div class="slide-foot"><span>14 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、蛇伤与破伤风：两种「以小时计」的中毒</div>
+                <div class="compact"><p><strong>破伤风</strong>的三个关键词是<strong>深窄伤口、牙关紧、角弓反张</strong>。它的处置有很特殊的一条：<strong>隔离、避光、安静</strong>。理由不是传染防控，是任何光、声、触碰都可能诱发痉挛。教材对预防的写法很硬：深窄伤口、竹木刺伤、沾染泥土的伤口，尽早清创并按规范做预防处置；一旦发病，立即转急诊。</p>
+<p>这两个病的共同结构是：<strong>局部处理做得再好，也改变不了全身病程</strong>。所以本章把「转诊」写成了第一动作，而不是最后手段。</p>
+<h3 id="蛇伤三型的观察窗与四个不做">蛇伤三型的观察窗与四个不做</h3>
+<p>蛇伤的分型决定了「看什么」与「看多久」，而四个「不做」决定了会不会在等待中加重损伤。</p></div></div>
+  <div class="slide-foot"><span>15 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、蛇伤与破伤风：两种「以小时计」的中毒</div>
+                <div class="compact dense"><p><strong>三型的观察窗。</strong> <strong>神经毒</strong>（银环蛇类）：局部症状轻，全身在数十分钟至数小时内出现乏力、眼睑下垂、吞咽与呼吸困难；观察重点是<strong>呼吸</strong>，窗口以小时计。<strong>血循毒</strong>（五步蛇、竹叶青类）：局部肿胀迅速、剧痛、出血倾向、尿色改变；观察重点是<strong>出血与肾功能</strong>。<strong>混合毒</strong>（眼镜蛇类）：两者兼有，局部坏死明显；观察重点是<strong>局部坏死范围与全身中毒</strong>。</p>
+<p><strong>四个不做。</strong> 一是<strong>不做捆扎过紧</strong>：传统捆扎若过紧过久，可致肢体缺血坏死，现代处置强调适度制动而非阻断血流（具体由急救规范决定）；二是<strong>不做切开排毒</strong>：切开创口增加出血与感染风险，血循毒者尤忌；三是<strong>不做口吸</strong>：施救者口腔黏膜可吸收毒素；四是<strong>不做冰敷与酒精擦浴</strong>：两者都加重局部损伤或促进吸收。</p>
+<p><strong>四个第一动作。</strong> 制动（减少淋巴回流）、低位（患肢低于心脏）、去除饰物（防肿胀后卡压）、尽快转有抗蛇毒血清的机构。四个动作可以并行，不必等「分型明确」。</p></div></div>
+  <div class="slide-foot"><span>16 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、蛇伤与破伤风：两种「以小时计」的中毒</div>
+                <div class="compact"><p><strong>一处与中医有关的边界。</strong> 中医在蛇伤的位置是「局部处理与全身辨证的配合」，方向为清热解毒、凉血止血、通利二便。抗蛇毒血清是唯一针对毒素的手段，这一点不容模糊：<strong>转诊优先级高于辨证</strong>。</p>
+<p><strong>一处与记录有关的要点。</strong> 蛇伤记录要写五项：时间、部位、蛇的特征（若能描述）、局部表现（肿胀范围、牙痕、出血）、全身表现（呼吸、尿量、神志）。五项里「时间」最重要，因为它决定了抗毒血清的用药窗口。</p>
+<h3 id="破伤风的三个关键词与处置环境">破伤风的三个关键词与处置环境</h3>
+<p>破伤风的处置有一条与所有其他病都不同的要求：<strong>环境本身就是治疗</strong>。</p>
+<p><strong>三个关键词。</strong> 一是<strong>痉挛</strong>：牙关紧闭、苦笑面容、颈项强直、角弓反张，声光刺激可诱发；二是<strong>隔离</strong>：单间、避光、安静、减少刺激，护理操作集中进行；三是<strong>气道</strong>：喉痉挛与呼吸衰竭是主要死因，须随时准备气道支持。</p></div></div>
+  <div class="slide-foot"><span>17 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、蛇伤与破伤风：两种「以小时计」的中毒</div>
+                <div class="compact"><p><strong>处置环境的四条要求。</strong> 安静（减少声光刺激）、避光（强光可诱发痉挛）、保暖（避免寒冷刺激）、集中操作（减少打扰频次）。四条看起来是护理细节，实际决定痉挛发作的频率——每一次不必要的刺激都可能触发一次全身痉挛，消耗患者的体力与氧储备。</p>
+<p><strong>一处必须写进流程的边界：</strong> 破伤风的伤口处理与痉挛控制要分开安排。<strong>在痉挛未控、气道未保障之前，不做彻底清创</strong>，因为操作刺激可诱发喉痉挛。顺序是先控痉挛、保气道，再处理伤口。</p>
+<p><strong>一处与预防有关的要点。</strong> 破伤风的预防在于伤口处理与免疫处置，而这两件事常在「小伤口」上被忽略：深窄伤口、泥土污染、铁锈器物刺伤、动物咬伤，四类伤口的处置不能只做表面清洁，须按规范评估免疫状态。这一条比治疗更有效，也更常被跳过。</p></div></div>
+  <div class="slide-foot"><span>18 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、蛇伤与破伤风：两种「以小时计」的中毒</div>
+                <div class="compact"><p><strong>一处与辨证有关的边界。</strong> 中医对破伤风的认识有「风毒内攻」的传统表述，方向为祛风止痉、解毒通络；但在现代处置中，<strong>镇静解痉、气道管理、抗毒素与免疫处置是主线</strong>，中医处于配合位置。把「祛风止痉」当作独立方案，会延误气道保障。</p></div></div>
+  <div class="slide-foot"><span>19 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、肠痈与胆石症：急腹症的两条手术红线</div>
+                <div class="compact"><blockquote><p>底本：教材·第12章·12.4.1、12.4.2、12.4.3、12.4.4、12.4.5</p></blockquote>
+<p><strong>肠痈</strong>（急性阑尾炎）的判据，《金匮要略》已经给到床旁可用的程度：「少腹肿痞，按之即痛如淋，小便自调」。今天的操作版是：转移性右下腹痛、麦氏点固定压痛、反跳痛与肌紧张、白细胞升高。</p>
+<p>本章最关键的一条边界是<strong>手术红线</strong>：出现腹膜刺激征（压痛、反跳痛、肌紧张）、或腹痛由局部转为全腹、或体温与全身中毒表现加重，即为穿孔或化脓之象，及时手术，不再保守。教材在治法章也写过这一点：肠痈初期可中药内服与保守治疗为主，若出现腹膜刺激征等穿孔征象则应及时手术。</p>
+<p><strong>胆石症</strong>的入口是三联征：<strong>腹痛、寒战高热、黄疸</strong>。三者同现提示急性胆管炎；若再加神志改变与血压下降，即为重症，须紧急处理。教材给的边界是：胆石症合并急性胆管炎属急危重症，须明确急诊转诊与中西医结合的边界。</p></div></div>
+  <div class="slide-foot"><span>20 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、肠痈与胆石症：急腹症的两条手术红线</div>
+                <div class="compact"><p>两病的内治方向都是「通」：肠痈以清热解毒、行气活血、通腑泻热为法；胆石症以疏肝利胆、清热利湿、通腑为法。但两病的「通」都有一个前提：<strong>没有穿孔、没有胆道梗阻化脓</strong>。前提不成立，通法就是延误。</p>
+<p>两者的鉴别有一组省力的对照：<strong>痛位</strong>（肠痈先在脘腹或脐周、后固定于右下腹；胆石症在右上腹、可放射至右肩背）、<strong>伴随</strong>（肠痈以恶心、食欲减退、低热为主；胆石症以油腻餐后发作、寒战高热、黄疸为主）、<strong>腹部体征</strong>（肠痈麦氏点固定压痛；胆石症右上腹压痛、墨菲征阳性）。三组一对，绝大多数不会错。老年与孕妇的肠痈痛位与体征常不典型，腹膜刺激征可能不明显，此时的判断要更依赖动态观察与影像，而不是一次触诊。</p>
+<h3 id="急腹症的两条手术红线与观察期纪律">急腹症的两条手术红线与观察期纪律</h3>
+<p>肠痈与胆石症的内治方向都是「通」，但「通」有一道不能越的线：手术红线。</p></div></div>
+  <div class="slide-foot"><span>21 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、肠痈与胆石症：急腹症的两条手术红线</div>
+                <div class="compact"><p><strong>红线一：腹膜刺激征。</strong> 压痛、反跳痛、肌紧张三项中出现两项，或范围由局部转为全腹，即按腹膜炎处理，转外科手术评估。三项里肌紧张最客观，反跳痛最容易被操作者夸大，所以「取两项」比「取一项」稳。</p>
+<p><strong>红线二：全身中毒与器官功能。</strong> 高热寒战、心率增快、血压下降、意识改变、尿量减少，五项中任一项在观察期内出现并加重，即升级。胆石症另有一条：<strong>腹痛、寒战高热、黄疸三者同现</strong>（夏科三联），提示急性胆管炎，属急症。</p>
+<p><strong>观察期纪律四条。</strong> 一是<strong>设定观察时限</strong>（教学设定：以小时为单位，到期必须复评并留下结论）；二是<strong>设复评项</strong>（体温、脉搏、腹部体征、白细胞），每次复评记录数值而非「好转／加重」；三是<strong>禁食与补液</strong>在观察期内的安排由外科决定；四是<strong>不给强效止痛与泻下</strong>在诊断未明前，理由是掩盖体征与诱发穿孔。</p></div></div>
+  <div class="slide-foot"><span>22 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、肠痈与胆石症：急腹症的两条手术红线</div>
+                <div class="compact"><p><strong>一处与中医内治有关的边界。</strong> 肠痈的「通腑泻热」在早期、无手术指征时有位置；但<strong>已出现手术红线者，通下不能替代手术</strong>，且强泻在穿孔风险者身上可能加重病情。胆石症的「疏肝利胆、通腑」同理：以「通」为方向，不等于以「泻」为手段。</p>
+<p><strong>一处与患者沟通有关的要点。</strong> 急腹症的沟通要给出「观察多久、看什么、什么情况下必须回来或立即手术」三项。三项说清，患者才不会在观察期内自行离院。</p></div></div>
+  <div class="slide-foot"><span>23 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、冻疮、记录字段、四种失效与五项考核</div>
+                <div class="compact dense"><blockquote><p>底本：教材·第12章·12.5.1、12.5.2、12.5.3、12.5.4、12.5.5</p></blockquote>
+<p><strong>冻疮</strong>是六病里唯一以局部处理为主的。第一处置是<strong>快速复温</strong>：用温水浸泡，水温以手感温热不烫为准。三条禁令要背：<strong>忌火烤、忌雪搓、忌用力揉搓</strong>——三者都会加重组织损伤。复温过程中疼痛加剧是常见现象，不能因此中断。深部冻伤复温后出现水疱、皮肤紫黑、感觉丧失，须转专科评估坏死范围；分界清楚之前不做清创。</p>
+<p>冻疮的预防比治疗重要，且极具体：保暖、干燥、避免紧鞋袜、避免长时间暴露；对吸烟者与糖尿病患者，同样的暴露条件下损伤更重。</p>
+<p><strong>记录字段</strong>八列（本章通用）：致伤原因与时间、部位与范围、局部表现（颜色、温度、感觉、水疱、焦痂、牙痕）、全身表现（体温、神志、呼吸、尿量）、已做的处置（含院前处置）、破伤风与疫苗状态、合并症与用药、转诊判断与去向。</p>
+<p>四种失效模式：</p>
+<p><strong>烧伤只算面积不算气道。</strong> 面颈部深度烧伤而无声嘶时仍可能气道水肿，观察不到位。</p></div></div>
+  <div class="slide-foot"><span>24 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、冻疮、记录字段、四种失效与五项考核</div>
+                <div class="compact dense"><p><strong>蛇伤捆扎过紧、切开排毒。</strong> 两种「传统做法」都可能加重坏死。</p>
+<p><strong>破伤风按「脖子僵」处理。</strong> 不避光、不安静，反复刺激诱发痉挛。</p>
+<p><strong>腹痛按「胃痛」处理。</strong> 不给肠痈与胆石症做腹膜刺激征与三联征的检查，用解痉药掩盖病情。</p>
+<p>五项考核：</p>
+<ol><li>说出六病各自的第一处置与决定性床旁动作；</li><li>用面积、深度、气道三项写出一份烧伤记录，并指出转诊指征；</li><li>说出蛇伤三型的观察重点与四个第一动作，以及两条禁忌；</li><li>写出破伤风的三个关键词与处置环境要求；</li><li>就一则「转移性右下腹痛、麦氏点反跳痛」的病例，写出判断、边界与去向。</li></ol>
+<h3 id="合成病例两则-转移性右下腹痛与火焰烧伤">合成病例两则：转移性右下腹痛与火焰烧伤</h3>
+<p>以下两例为<strong>合成病例</strong>。</p>
+<p><strong>病例一（合成）。</strong> 男，二十四岁，脐周痛一天后转移至右下腹，伴恶心、食欲差。查：体温三十八度一，右下腹麦氏点压痛、反跳痛，轻度肌紧张；白细胞升高。无腹泻，无尿路症状。</p></div></div>
+  <div class="slide-foot"><span>25 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、冻疮、记录字段、四种失效与五项考核</div>
+                <div class="compact dense"><p>判断：转移性疼痛＋麦氏点压痛＋反跳痛＋低热，四项支持肠痈（急性阑尾炎）。红线评估：反跳痛与肌紧张同时存在 → 腹膜刺激征成立 → 转外科手术评估，不在门诊继续「通腑」观察。记录：疼痛起始部位与转移时间、体征三项、体温与白细胞、有无穿孔征象（全腹压痛、肝浊音界变化）。</p>
+<p>这一例的教学点是「转移」这个时间特征的价值：疼痛从脐周转移到右下腹，是阑尾炎最经济的一个判据，问诊一句话就能拿到。</p>
+<p><strong>病例二（合成）。</strong> 女，三十二岁，火焰烧伤面部与双前臂两小时。查：面部红斑伴散在水疱，鼻毛烧焦，声音略嘶哑；双前臂水疱、基底红润；呼吸略促。</p>
+<p>判断：面积按手掌法估算（面部＋双前臂，估算值写明方式）；深度以浅二度为主，面部部分待观察；<strong>气道风险</strong>：鼻毛烧焦＋声嘶，两项提示吸入性损伤可能 → 优先评估气道，转急诊。处置顺序：气道优先 → 创面清洁与保护（不涂有色药物）→ 镇痛与补液由急诊按规范执行 → 中医位置在后续的清热养阴与创面外治配合。</p></div></div>
+  <div class="slide-foot"><span>26 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、冻疮、记录字段、四种失效与五项考核</div>
+                <div class="compact"><p>这一例的教学点是「气道先于创面」：面颈部烧伤伴声嘶、鼻毛烧焦，任何创面处置都要排在气道评估之后。</p>
+<p>两例并置说明：这一章的六个病，第一动作几乎都不是辨证，而是「先看会不会马上出事」。把这一条变成条件反射，本章的目的就达到了。</p>
+<h3 id="冻疮与冻伤-复温的四条禁令">冻疮与冻伤：复温的四条禁令</h3>
+<p>冻伤的处置只有一件事是对的：<strong>慢复温</strong>；其余常见做法几乎都会加重损伤。</p>
+<p><strong>正确的复温。</strong> 移入温暖环境、去除湿冷衣物与饰物、用温水（温度以手试温不烫为宜）浸泡或湿敷，直至组织变软、颜色转红；复温过程中疼痛会明显加重，须提前说明并镇痛。面部与耳鼻可用温水湿敷。复温后保持干燥、避免再冻、抬高患肢、保护创面。</p></div></div>
+  <div class="slide-foot"><span>27 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、冻疮、记录字段、四种失效与五项考核</div>
+                <div class="compact"><p><strong>四条禁令。</strong> 一是<strong>禁雪搓与干搓</strong>：机械摩擦使冰晶损伤细胞，加重坏死；二是<strong>禁热水泡与火烤</strong>：感觉迟钝的肢体无法判断温度，易致烫伤，且快速升温加重组织损伤；三是<strong>禁饮酒「取暖」</strong>：酒精扩张体表血管、加速散热，且掩盖寒冷感受；四是<strong>禁过早处理水疱与坏死组织</strong>：分界未清之前清创，扩大创面。</p>
+<p><strong>冻疮与冻伤的区分。</strong> 冻疮是低温引起的局限性红斑、结节、瘙痒，多见于手指、耳廓、鼻尖、足跟，反复发作、遇冷加重、遇暖瘙痒加剧；冻伤是组织冻结性损伤，有麻木、苍白、变硬、复温后肿胀水疱、严重者坏死。两者处置方向不同：冻疮以温经散寒、活血通络为主，注意保暖与改善末梢循环；冻伤以复温与创面处理为主，属急症范畴。</p>
+<p><strong>一处与预防有关的要点。</strong> 冻疮的预防比治疗有效，且极具体：保暖、干燥、避免紧鞋袜与长时间静止、避免吸烟（尼古丁收缩血管）。对糖尿病患者与末梢循环不良者，同样暴露条件下损伤更重，需提前告知。</p></div></div>
+  <div class="slide-foot"><span>28 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、冻疮、记录字段、四种失效与五项考核</div>
+                <div class="compact dense"><p><strong>一处与辨证有关的边界。</strong> 冻疮的辨证有寒凝血瘀、气血两虚两路，方向为温通与补益；但<strong>同一患者反复发作时</strong>，要先查有无基础病（雷诺现象、冷球蛋白、甲状腺功能减退），不能只按「寒」处理。反复冻疮有时是系统性疾病的首发表现。</p>
+<h3 id="这一章的位置-识别者-不是处置者">这一章的位置：识别者，不是处置者</h3>
+<p>六病之中，五病的核心处置超出中医外科的能力范围：烧伤的液体复苏与创面手术、蛇伤的抗毒血清、破伤风的镇静与气道、肠痈与胆石症的手术、冻伤的专科处理。这一章能给的是三件事，三件事都要说清边界。</p>
+<p><strong>第一件：识别。</strong> 用床旁可见的事实，在最短时间内分出「会不会马上出事」。这是本章全部内容的重心：面积、深度、气道；三型蛇伤与呼吸；牙关与角弓反张；腹膜刺激征；夏科三联；复温与分界。</p>
+<p><strong>第二件：不延误。</strong> 识别之后的第一动作是转诊或请会诊，而不是「先试试」。这一条在教学中要反复强调，因为「先试试」在门诊极有诱惑力：患者希望当场解决，医师希望证明有用。</p></div></div>
+  <div class="slide-foot"><span>29 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">五、冻疮、记录字段、四种失效与五项考核</div>
+                <div class="compact"><p><strong>第三件：配合。</strong> 在专科处置的同时，中医可以在辨证方向、症状控制、恢复期调理上配合。配合的意思是「不添乱、不断线」：不撤掉专科的治疗，不在关键窗口加用可能干扰判断的药物。</p>
+<p>三件事的边界要写在教学的第一行：<strong>本章不训练「治这六个病」，训练「认出这六个病并把患者送到对的地方」。</strong> 把这句话讲清，学生才不会在后面几章的病证模板里，把这六病也按「辨证—选方」的套路处理。</p>
+<h3 id="民间做法的正面回应">民间做法的正面回应</h3>
+<p>这一章的六个病，患者几乎都带着一套「民间常识」来就诊。不正面回应，这些做法会被继续使用。</p></div></div>
+  <div class="slide-foot"><span>30 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">五、冻疮、记录字段、四种失效与五项考核</div>
+                <div class="compact"><p><strong>四类最常见的做法与回应。</strong> 一是<strong>烧伤涂牙膏、酱油、面粉</strong>：回应是「这些会盖住伤口，让医生看不准深度，还容易感染」；二是<strong>蛇伤捆扎止血带</strong>：回应是「绑太紧会让手指脚趾缺血，绑太松没作用，正确做法是不要绑、把伤肢放低、尽快送有血清的医院」；三是<strong>冻伤雪搓、热水泡</strong>：回应是「雪搓会把冻伤的组织搓坏，热水泡会因为感觉不到烫而烫伤，正确做法是用温水慢慢复温」；四是<strong>腹痛自行吃止痛药或泻药</strong>：回应是「止痛药会掩盖病情，泻药可能让穿孔的肠子漏得更多」。</p>
+<p><strong>回应的三条原则。</strong> 一是<strong>说清机制</strong>，不只说「不行」——患者理解机制后才会停止；二是<strong>给替代动作</strong>，不只否定——「不要绑」要配「放低、制动、快送」；三是<strong>写在纸上</strong>，口头交代的留存率很低。</p>
+<p><strong>一处与家属有关的提醒。</strong> 民间做法多由家属执行，交代时要同时对家属说一遍，并让家属复述。复述这一步看起来多余，实际是唯一能确认「听懂了」的办法。</p></div></div>
+  <div class="slide-foot"><span>31 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">五、冻疮、记录字段、四种失效与五项考核</div>
+                <div class="compact"><p>这一节看起来琐碎，但它处理的是本章最现实的一段：从受伤到入院之间的时间，常由家属的决定填充。这一段做对了，后面的处置才有意义。</p></div></div>
+  <div class="slide-foot"><span>32 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><blockquote><p>底本：教材·第12章·12.6.1、12.6.2、12.6.3、12.6.4、12.6.5</p></blockquote></div></div>
+  <div class="slide-foot"><span>33 / 36</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="33">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><ol><li><strong>本章多数病的核心处置超出中医外科能力。</strong> 抗蛇毒血清、抗休克、手术、破伤风处置都属急诊与专科；本章能给的是识别、初步处置与不延误。</li><li><strong>面积与深度估算有误差。</strong> 目测面积在肥胖、儿童、不规则创面上偏差明显；深度在早期也常被低估。所以记录要写「估算」并注明依据，交接时留出修正空间。</li><li><strong>「先救命」不等于「不辨证」。</strong> 辨证在这些病里退到第二步，但仍决定内治方向：烧伤的津伤、蛇伤的火毒、肠痈的瘀热，方向错了后续一样出问题。</li><li><strong>民间做法需要正面回应。</strong> 蛇伤捆扎、冻伤雪搓、烧伤涂牙膏，都是患者会主动做的事；不明确说「不要」，患者会继续做。</li><li><strong>本章只到识别与初步处置</strong>。补液、抗毒血清、抗菌药物与手术由急诊与专科按规范执行；文中红线为教学设定，实际以所在机构制度为准。</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>34 / 36</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="34">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><p><strong>免责声明：</strong> 本章为教学整理，不构成诊疗建议，不能替代医师面诊；烧伤、蛇伤、破伤风与急腹症均可能危及生命，须立即就近急诊处理，不得自行处置或观望。</p></div></div>
+  <div class="slide-foot"><span>35 / 36</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="35">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>36 / 36</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

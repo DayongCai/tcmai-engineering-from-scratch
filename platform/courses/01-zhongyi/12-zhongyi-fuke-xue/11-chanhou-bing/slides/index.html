@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 11 章 · 产后病：多虚多瘀，一条轴十个出口 · 幻灯片</title>
+<title>第 11 章 · 产后的所有病，都从「多虚多瘀」这一条轴上分出去 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,31 +59,215 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 11 章 · 产后病：多虚多瘀，一条轴十个出口</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 11 章 · 产后的所有病，都从「多虚多瘀」这一条轴上分出去</h1></div>
+  <div class="slide-foot"><span>1 / 29</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「新产妇人有三病：一者病痉，二者病郁冒，三者大便难」——教材·第11章·11.1.1 所本（《金匮要略·妇人产后病脉证并治》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「新产妇人有三病：一者病痉，二者病郁冒，三者大便难。」——《金匮要略·妇人产后病脉证并治》（教材·第 11 章·11.1.1 引）</blockquote></div>
+  <div class="slide-foot"><span>2 / 29</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">产后病十个病证，学生按病名一个个背，很快混在一起：发热、腹痛、恶露不绝、身痛、自汗盗汗、缺乳、乳汁自出、情志异常、小便不通、大便难。教材的解法是先立一句总纲——<strong>产后多虚多瘀</strong>（亡血伤津＋瘀血内停），十个病证都是这句话在不同出口上的表现。辨的方向只有一个：<strong>偏虚还是偏瘀</strong>。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章 50 单元 26,983 汉字里，「病机」211 次、「证候表现」172 次、「病因」144 次；四个观察面则是全书最「平」的一章：肾 31、肝脾 31、胞宫 26、冲任 21，四轴相差不到一半。复算：按 <code>units.json</code> 第 11 章各单元 <code>prose</code> 与 <code>views</code>／<code>levels</code> 词表计数。四轴均摊说明一件事：<strong>产后病不由某一个脏腑主导，而由一种共同的体质状态主导</strong>——虚与瘀同时在场。所以本章的骨架不是脏腑，是一个轴心加十个出口；每个出口的判据都要回答同一个问题：这一症是偏虚，还是偏瘀。（三组＝病机／病因／证候表现；四个观察面＝肾／肝脾／冲任／胞宫）</p></div>
+  <div class="slide-foot"><span>3 / 29</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（产褥期 6–8 周内，虚与瘀同时在场，补与攻都不能过——「不可因虚概补、不可因瘀概攻」）+ 知识积累（本章 50 单元、26,983 字，<strong>病机 211</strong> 居三辨首位、肾 31 居四位面首位；引书 21 部 61 次——生化汤、通乳丹等方全部有出处）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（同一个「产后发热」，感染邪毒要急清急下、血虚要养血、血瘀要化瘀，三者的处置方向彼此排斥，而症状只写「发热」）＋知识积累（三病、三冲、三审三套旧框架分别出自《金匮要略》《医宗金鉴》与教材，各管一段，不并起来就无法覆盖从产房到产褥末的全过程）</p></div>
+  <div class="slide-foot"><span>4 / 29</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/11-chanhou-bing
-node code/main.js
-node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、一条轴与三个旧框架</div>
+                <div class="compact dense"><p>产后的体质状态只有六个字：<strong>多虚多瘀。</strong> 虚来自分娩耗气伤血（气随血耗、百脉空虚、腠理疏松），瘀来自胞宫复旧过程中余血浊液的排出不畅（败血留滞）。二者不是先后关系，是<strong>同时在场</strong>——所以教材给的治则是「勿拘于产后，亦勿忘于产后」：不可因虚而概用补益，也不可因瘀而概用攻逐。</p>
+<p>围绕这条轴，教材并置了三个旧框架，各管一段：</p>
+<ul><li><strong>三病</strong>（《金匮要略》）：病痉、病郁冒、大便难。它管的是<strong>新产之初</strong>三种因亡血伤津而起的急变。</li><li><strong>三冲</strong>：败血上冲。它管的是<strong>瘀的走向</strong>——瘀不下行而上逆，冲心、冲肺、冲胃，各有危候。</li><li><strong>三审</strong>（《医宗金鉴》）：先审小腹痛与不痛，以征恶露之有无；次审大便通与不通，以征津液之盛衰；再审乳汁行与不行，以征胃气之充馁。它管的是<strong>当下</strong>——用三个可观察项把虚实瘀定位。</li></ul>
+<p>三个框架的次序不能颠倒：三病看急、三冲看危、三审看常。<strong>急与危先过，常后辨。</strong></p></div></div>
+  <div class="slide-foot"><span>5 / 29</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">二、十个出口</div>
+                <div class="compact dense"><p>十个病名各占一个出口，判据都落在「虚／瘀」的偏向与「病位」上。</p>
+<div class="table-wrap"><table><thead><tr><th>病</th><th>判据要点</th><th>病机偏向</th></tr></thead><tbody><tr><td>产后发热</td><td>产褥期内发热持续或突发高热寒战</td><td>四因：感染邪毒（最凶险）、外感、血虚、血瘀；兼因食滞、蒸乳</td></tr><tr><td>产后腹痛</td><td>小腹疼痛，拒按或喜按</td><td>血瘀（拒按、恶露少色黯）／血虚（喜按、恶露淡）</td></tr><tr><td>产后恶露不绝</td><td>血性恶露持续 10 日以上仍淋漓不断</td><td>气虚为本，血热与血瘀为标</td></tr><tr><td>产后身痛</td><td>肢体关节酸痛麻木</td><td>血虚失养／血瘀阻滞／外感</td></tr><tr><td>产后自汗盗汗</td><td>汗出过多，不能自止</td><td>气虚卫外不固／阴虚内热</td></tr><tr><td>缺乳</td><td>乳汁甚少或全无</td><td>气血虚弱（化源不足）／肝郁气滞（乳络不畅）</td></tr><tr><td>乳汁自出</td><td>乳汁不经吮吸而自出</td><td>气虚不摄／肝经郁热</td></tr><tr><td>产后情志异常</td><td>情绪低落、烦躁、悲伤欲哭，甚则恍惚</td><td>心血不足／肝郁／痰火</td></tr><tr><td>产后小便不通</td><td>产后 6～8 小时膀胱充盈而不能自行排尿</td><td>膀胱气化不利：气虚、肾虚、气滞（或瘀）</td></tr><tr><td>产后大便难</td><td>大便艰涩，数日不解</td><td>血虚津亏／气虚推动无力</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>6 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、十个出口</div>
+                <div class="compact dense"><p>三处需要特别记住的「分界句」。</p>
+<p><strong>产后发热的分界最要紧：</strong> 新产后一二日因阴血骤虚、阳气易浮而见轻微发热，<strong>不作病论</strong>。这一句把生理性发热挡在诊断之外，也决定了「产后发热」的第一问是「第几天」。四因之中教材明确「感染邪毒最为凶险」——可致热入营血、内陷心包，见高热神昏、斑疹隐隐之危候。</p>
+<p><strong>恶露不绝的分界是一个天数与一个总量：</strong> 血性恶露约 3～4 日转浆液性，浆液性约 2 周排尽，白色约 3 周干净，总量约 250～500 毫升（教材原值）；血性恶露<strong>持续 10 日以上</strong>仍淋漓不断，才叫恶露不绝。教材另加一句判断：恶露量多、色质异常并伴发热腹痛者，须警惕宫内残留与产褥感染，甚者可发展为晚期产后出血。</p>
+<p><strong>小便不通的分界是一个时间窗：</strong> 产后 6～8 小时膀胱充盈而不能自行排尿即属本病；而预防的动作在更早——指导产妇产后 4～6 小时内主动排尿。教材把预防写在治疗之前，因为膀胱过度充盈可致逼尿肌损伤，日久可致排尿功能障碍。</p></div></div>
+  <div class="slide-foot"><span>7 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">三、成组判据与必转红线【教学设定】</div>
+                <div class="compact dense"><p>单条症状不定证，成组才定。下表为本章教学设定。</p>
+<div class="table-wrap"><table><thead><tr><th>判为</th><th>成立需</th><th>不成立</th></tr></thead><tbody><tr><td>感染邪毒（发热）</td><td>高热寒战＋下腹压痛＋恶露臭秽</td><td>只有发热</td></tr><tr><td>血虚发热</td><td>低热＋面白心悸＋舌淡脉细</td><td>只有发热而恶露臭</td></tr><tr><td>血瘀发热</td><td>发热＋恶露少色黯有块＋小腹刺痛</td><td>只有发热</td></tr><tr><td>血瘀腹痛</td><td>小腹刺痛拒按＋恶露量少色黯有块＋块下痛减</td><td>只有腹痛</td></tr><tr><td>血虚腹痛</td><td>小腹隐痛喜按＋恶露淡＋面白</td><td>只有腹痛</td></tr><tr><td>气虚恶露不绝</td><td>量多色淡质稀＋神疲气短＋舌淡</td><td>只有淋漓不断</td></tr><tr><td>气血虚弱缺乳</td><td>乳汁清稀＋乳房柔软无胀感＋面白</td><td>只有乳汁少（须先核婴儿体重与尿量）</td></tr><tr><td>肝郁缺乳</td><td>乳汁不行＋乳房胀痛＋情志不遂</td><td>只有乳汁少</td></tr></tbody></table></div>
+<p>缺乳那一行值得单说：教材要求<strong>先观察婴儿体重增长与排尿次数</strong>，判断乳汁是否真正不足，避免把生理性偏少当缺乳过度干预。这是全书少见的「先验证主诉」的判据。</p>
+<p><strong>必转红线【教学设定】</strong>——识别即转，抢救与转诊先于辨证：</p></div></div>
+  <div class="slide-foot"><span>8 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、成组判据与必转红线【教学设定】</div>
+                <div class="compact"><ol><li>产后大量出血、血色鲜红，伴头晕心慌、面白、冷汗、脉微欲绝（血脱气亡）。</li><li>高热寒战、下腹剧痛、恶露臭秽（产褥感染重症，防内陷心包）。</li><li>产后晕厥、神昏、斑疹隐隐（热入营血或败血冲心）。</li><li>恶露量多不止或干净后复又大出血（晚期产后出血）。</li><li>产后 6～8 小时不能排尿且小腹胀急（尿潴留，须及时导尿）。</li><li>乳房红肿热痛迅速扩大伴高热（乳痈）。</li><li>产后情绪异常持续不缓解，或出现伤害自己与婴儿的念头。</li><li>产后发热伴一侧下肢肿痛（须排血栓）。</li></ol>
+<p>第 1、3 条是「三病」「三冲」在现代的落点；第 8 条教材未列，但它与「产后早期活动可预防下肢血栓」一句互为表里，属同一风险的另一面。</p></div></div>
+  <div class="slide-foot"><span>9 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>动作只有两句话：<strong>虚者补之，瘀者行之，而补不留瘀、行不伤正。</strong> 落到十个出口上，是两组方向的配比问题：偏虚者以补为主、佐以行（如恶露不绝用补气摄血，佐化瘀）；偏瘀者以行为主、佐以扶（如腹痛血瘀用生化汤类，佐养血）。教材给的旧戒「勿拘于产后，亦勿忘于产后」，说的就是这个配比——<strong>它不是折中，是要求每一次都重新算一次比例。</strong></p>
+<p>三条边界要背下来：产时产后失血多者，攻逐之品须减；恶露未净者，固涩之品须慎（留瘀）；哺乳期用药须权衡对婴儿的影响（第 6 章已列禁用四类）。</p>
+<p>七栏记录，「第几天」放第一栏，因为产后发热、恶露、排尿三件都按天数判：</p></div></div>
+  <div class="slide-foot"><span>10 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>字段</th><th>记什么</th><th>例</th></tr></thead><tbody><tr><td>产后第几天</td><td>分娩日期与天数；分娩方式</td><td>产后第 8 天，顺产</td></tr><tr><td>主症</td><td>发热（度数与起伏）／腹痛／恶露／汗／乳／二便</td><td>低热，午后为甚</td></tr><tr><td>恶露</td><td>量、色、质、味</td><td>量少、色黯、有块、无臭</td></tr><tr><td>三审</td><td>腹痛与否、大便通否、乳汁行否</td><td>小腹隐痛喜按；便干；乳汁清稀</td></tr><tr><td>偏虚偏瘀</td><td>虚／瘀／并见＋病位</td><td>血虚为主，兼瘀</td></tr><tr><td>红线筛查</td><td>八条逐条打勾</td><td>全阴性</td></tr><tr><td>转诊与停药</td><td>转与不转；停的条件</td><td>不转；热退即减清解</td></tr></tbody></table></div>
+<p><strong>四种失效模式。</strong></p>
+<p><strong>一、把生理当病理。</strong> 新产后一二日轻微发热、褥汗、恶露由血性转浆液再转白、产后数日情绪低落——四件都是生理，教材都写了「不作病论」。误治的代价在产后被放大：产妇本已虚，多余的药都是负担。</p>
+<p><strong>二、周期不分期。</strong> 产后的「期」是天数：新产之初看三病，产褥中期看恶露与发热，产褥末期看复旧与哺乳。同一个活血，产后第 2 天用是「化瘀生新」，恶露已净后用就是「耗血」。</p></div></div>
+  <div class="slide-foot"><span>11 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p><strong>三、以调经代替查因。</strong> 在产后这条改写成「以调补代替查因」：把宫内残留当恶露不绝、把产褥感染当血瘀发热、把尿潴留当气虚不化。三者都能被调补暂时缓解，代价是延迟了该做的超声与导尿。</p>
+<p><strong>四、延误转诊。</strong> 八条红线里第 1、2、3、4 条属于「分钟级」——产后出血与感染性休克的时间窗很短，教材对血脱气亡的处置写得极简：立即抢救并转诊。</p>
+<h3 id="产后的时点判据-五段天数与各病的落点">产后的时点判据：五段天数与各病的落点</h3>
+<p>产后病十个出口，各挂在产褥期的某一段上。把天数排成五段，病名就有「该在什么时候出现」的坐标。</p></div></div>
+  <div class="slide-foot"><span>12 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>产后段</th><th>该有</th><th>该期主要病</th><th>判据重心</th></tr></thead><tbody><tr><td>一至三日</td><td>血性恶露、宫缩痛、褥汗、初乳</td><td>产后发热（生理性）、小便不通、腹痛</td><td>出血量与排尿</td></tr><tr><td>四至十日</td><td>恶露转浆液、乳汁渐充</td><td>恶露不绝、缺乳、情志异常</td><td>恶露色质味、乳汁与婴儿</td></tr><tr><td>十一日至三周</td><td>恶露转白、量少</td><td>恶露不绝（迁延）、身痛、自汗盗汗</td><td>是否按期转白</td></tr><tr><td>三周至六周</td><td>恶露净、复旧</td><td>大便难、身痛、情志异常迁延</td><td>复旧与全身状态</td></tr><tr><td>六周后</td><td>复旧完成、哺乳稳定</td><td>乳汁自出、情志异常、月经复潮相关</td><td>与孕前的比较</td></tr></tbody></table></div>
+<p>【教学设定】五段里最容易错的是第一段的「发热」与第三段的「恶露未净」。第一段的一二日轻微发热是生理，不作病论；第三段的恶露未净若仍为血性、有臭味，已越红线。两处的判据都靠「天数」，不靠「感觉」——<strong>产后病的第一个问题永远是「第几天」。</strong></p></div></div>
+  <div class="slide-foot"><span>13 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>天数还决定「哪些病可以等」。产后大便难在三周内多属津亏，可以缓图；产后发热在第一段若为高热寒战，不能等；产后情志异常在数日内可自行缓解，持续到两周以上不能等。<strong>同一个「等」，在天数上有边界。</strong></p>
+<h3 id="三审与时点的接续-从恶露到月经复潮">三审与时点的接续：从恶露到月经复潮</h3>
+<p>三审（腹痛、大便、乳汁）在产褥期是一条线，接下去还有一条线：恶露→月经复潮。两条线接起来，才是从分娩到恢复的完整观察。</p>
+<div class="table-wrap"><table><thead><tr><th>时点</th><th>三审的重心</th><th>与恶露/月经的接续</th></tr></thead><tbody><tr><td>一至三日</td><td>腹痛（宫缩 vs 瘀）、排尿</td><td>恶露血性、量中</td></tr><tr><td>四至十日</td><td>乳汁、腹痛</td><td>恶露转浆、量减</td></tr><tr><td>十一日至三周</td><td>大便、乳汁</td><td>恶露转白、量少</td></tr><tr><td>三周至六周</td><td>复旧、情志</td><td>恶露净</td></tr><tr><td>六周后</td><td>月经复潮、避孕</td><td>复潮或哺乳期闭经</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>14 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>接续的关键是「哺乳期闭经」这一格。教材把「血化为乳」与「哺乳期仍可排卵」并列，意思是：闭经可以是生理，但不能据此判断「不用避孕」。三审的「乳汁行与不行」在这一格要加一问：<strong>是否全母乳、是否已复潮</strong>。这一问决定「闭经是生理还是需要查」。</p>
+<p>还有一格容易被跳过：<strong>恶露净后到月经复潮之间</strong>。这一段既无恶露也无月经，却是子宫复旧与内膜修复的窗口；此期若出现出血，既不是「恶露未净」也不是「月经」，而是红线。</p>
+<h3 id="治法层次-补与行的配比档位">治法层次：补与行的配比档位</h3>
+<p>产后治法只有两句话：虚者补之，瘀者行之，而补不留瘀、行不伤正。落到档位上，是「补」与「行」的配比问题，配比由「虚瘀比例」与「产后天数」共同定。</p></div></div>
+  <div class="slide-foot"><span>15 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>配比档</th><th>适用</th><th>补</th><th>行</th><th>退出条件</th></tr></thead><tbody><tr><td>补七行三</td><td>失血多、恶露已少</td><td>益气养血为主</td><td>佐化瘀</td><td>虚象改善即调为五五</td></tr><tr><td>补五行五</td><td>常证、虚实并见</td><td>补虚</td><td>化瘀</td><td>恶露净即转补为主</td></tr><tr><td>补三行七</td><td>瘀象明显、恶露不畅</td><td>佐扶正</td><td>化瘀为主</td><td>瘀去即转补</td></tr><tr><td>纯行</td><td>瘀阻急证（须先排器质）</td><td>不行</td><td>化瘀</td><td>中病即止</td></tr></tbody></table></div>
+<p>【教学设定】四档里最容易错的是「纯行」。教材对产后瘀阻的攻逐写「须减」「中病即止」，理由是多虚多瘀同时在场，纯行易伤正。纯行只用于「瘀阻急证」，且必须先排宫内残留与感染——<strong>排器质之前，纯行是把该查的事当成该攻的事。</strong></p>
+<p>配比还受「天数」限制。产后第一周的「行」要轻，因为此时虚与瘀都新；产后第三周以后的「行」可以稍重，因为虚已渐复。<strong>同一个配比，在不同天数含义不同。</strong></p>
+<h3 id="哺乳期的用药边界-三层筛">哺乳期的用药边界：三层筛</h3>
+<p>哺乳期用药要过三层筛，三层各管一件事。</p></div></div>
+  <div class="slide-foot"><span>16 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>层</th><th>筛什么</th><th>理由</th></tr></thead><tbody><tr><td>一</td><td>禁用与慎用范围</td><td>药物可经乳汁影响婴儿</td></tr><tr><td>二</td><td>对乳汁量的影响</td><td>某些法会减少乳汁</td></tr><tr><td>三</td><td>对婴儿的直接作用</td><td>婴儿月龄、体重、有无疾病</td></tr></tbody></table></div>
+<p>【教学设定】三层筛的顺序不能换。第一层是硬边界（峻下、破血、有毒），第二层是「治母伤子」的权衡（清热、化瘀、攻下力度要打折），第三层是「个体化」（早产儿、低体重儿、有病的婴儿暴露风险更高）。三层过完，才谈具体方。</p>
+<p>三层筛还有一个反向的用法：<strong>不能因为哺乳就「什么都不敢用」。</strong> 教材的「勿拘于产后」同样适用于哺乳期——该清的热不清，母病加重，乳汁也会受影响。<strong>过度保守与过度用药，都是把「权衡」读成了「禁令」。</strong></p>
+<h3 id="十个出口的-虚瘀偏向-对照">十个出口的「虚瘀偏向」对照</h3>
+<p>十个病名的判据都落在「虚／瘀偏向」与「病位」上。把偏向排成表，能看出哪些出口偏虚、哪些偏瘀、哪些并见。</p></div></div>
+  <div class="slide-foot"><span>17 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>出口</th><th>偏虚</th><th>偏瘀</th><th>并见</th></tr></thead><tbody><tr><td>产后发热</td><td>血虚</td><td>血瘀、感染邪毒</td><td>血虚兼瘀</td></tr><tr><td>产后腹痛</td><td>血虚</td><td>血瘀</td><td>—</td></tr><tr><td>恶露不绝</td><td>气虚</td><td>血瘀、血热</td><td>气虚兼瘀</td></tr><tr><td>产后身痛</td><td>血虚</td><td>血瘀、外感</td><td>血虚兼瘀</td></tr><tr><td>自汗盗汗</td><td>气虚、阴虚</td><td>—</td><td>—</td></tr><tr><td>缺乳</td><td>气血虚弱</td><td>肝郁气滞</td><td>—</td></tr><tr><td>乳汁自出</td><td>气虚不摄</td><td>肝经郁热</td><td>—</td></tr><tr><td>情志异常</td><td>心血不足</td><td>肝郁、痰火</td><td>—</td></tr><tr><td>小便不通</td><td>气虚、肾虚</td><td>气滞（或瘀）</td><td>—</td></tr><tr><td>大便难</td><td>血虚津亏、气虚</td><td>—</td><td>—</td></tr></tbody></table></div>
+<p>表里能看出一个规律：<strong>偏虚的出口多在「化源与固摄」（乳、汗、二便、血），偏瘀的出口多在「排出与通畅」（恶露、腹痛）。</strong> 这个规律与「多虚多瘀」的轴一致：虚在「生与守」，瘀在「排与通」。</p>
+<p>规律还有一层用处：它提示「并见」的三个出口（发热、恶露不绝、身痛）最需要配比判断。三者都不是「纯虚」或「纯瘀」，而是两向同时在场；配比错了，方向就反。</p>
+<h3 id="转诊红线的-分钟级-清单">转诊红线的「分钟级」清单</h3>
+<p>产后八条红线里，有四条属「分钟级」，时间窗极短。</p></div></div>
+  <div class="slide-foot"><span>18 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>红线</th><th>时间窗</th><th>为什么这么急</th></tr></thead><tbody><tr><td>大量出血伴休克征象</td><td>分钟级</td><td>血脱气亡，可致不可逆</td></tr><tr><td>高热寒战＋下腹剧痛＋恶露臭秽</td><td>分钟级</td><td>产褥感染可致脓毒</td></tr><tr><td>晕厥、神昏、斑疹隐隐</td><td>分钟级</td><td>热入营血或败血冲心</td></tr><tr><td>恶露干净后复又大出血</td><td>分钟级</td><td>晚期产后出血</td></tr><tr><td>产后六至八小时不能排尿</td><td>小时级</td><td>尿潴留可致逼尿肌损伤</td></tr><tr><td>乳房红肿热痛迅速扩大伴高热</td><td>小时级</td><td>乳痈可致脓毒</td></tr><tr><td>情绪异常持续不缓解</td><td>当日到数日</td><td>须安全评估</td></tr><tr><td>一侧下肢肿痛</td><td>当日</td><td>血栓风险</td></tr></tbody></table></div>
+<p>八条里前四条是「三病」「三冲」在现代的落点。教材对血脱气亡的处置写得极简：立即抢救并转诊；对产褥感染写「防内陷心包」。<strong>极简的处置描述，对应的是极短的时间窗。</strong></p>
+<h3 id="合成案例-五次-按天数判">合成案例：五次「按天数判」</h3>
+<p>（合成）一名产后第二天产妇，体温略高、无寒战、恶露血性量中。按天数，属生理性发热，不作病论；嘱观察体温与恶露，不急于清解。</p></div></div>
+  <div class="slide-foot"><span>19 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>（合成）一名产后第八天产妇，恶露仍为血性、有臭味、低热、下腹压痛。按天数与红线，已越「产褥感染」的线；立即转诊，不按「恶露不绝」调治。</p>
+<p>（合成）一名产后第十天产妇，乳汁少、乳房柔软、面白。按天数，乳汁渐充期；先核婴儿体重与尿量，确认是否真不足，再按气血虚弱调治。</p>
+<p>（合成）一名产后第二十天产妇，情绪低落、失眠、易哭。按天数，已过「数日自行缓解」的窗口；问有无伤害自己或婴儿的念头，必要时转诊。</p>
+<p>（合成）一名产后第四十二天产妇，恶露已净、哺乳中、月经未潮。按天数，哺乳期闭经属生理；但须告知仍可排卵，落实避孕。</p>
+<p>五例的共同点：<strong>同一个症状，天数不同，结论不同。</strong> 产后病的第一判据不是症状，是「第几天」。</p>
+<h3 id="三病-三冲-三审-三套框架各管一件">三病、三冲、三审：三套框架各管一件</h3>
+<p>三个旧框架常被混着背，实际各管一件：三病管「新产之初的急变」，三冲管「瘀的走向」，三审管「当下的虚实定位」。</p></div></div>
+  <div class="slide-foot"><span>20 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>框架</th><th>出处</th><th>管什么</th><th>判据入口</th></tr></thead><tbody><tr><td>三病</td><td>《金匮要略·妇人产后病脉证并治》</td><td>病痉、病郁冒、大便难</td><td>亡血伤津的三种急变</td></tr><tr><td>三冲</td><td>教材归纳</td><td>败血上冲心、肺、胃</td><td>瘀不下行而上逆</td></tr><tr><td>三审</td><td>《医宗金鉴·妇科心法要诀》</td><td>腹痛、大便、乳汁</td><td>三个可观察项</td></tr></tbody></table></div>
+<p>三病的共同病理是「亡血伤津」：痉是血虚筋脉失养，郁冒是血虚阳浮，大便难是津亏肠燥。<strong>三病都不在「瘀」，都在「虚」</strong>，这是它与三冲的分界。三冲则全在「瘀」，且是瘀的「上逆」——冲心则神昏，冲肺则喘促，冲胃则呕逆。三审既不看虚也不看瘀，只看「能不能观察」，用来把虚实瘀定位。</p>
+<p>三套框架的次序不能颠倒：<strong>三病看急、三冲看危、三审看常。</strong> 急与危先过，常后辨。教材把它们并置，正是要求「先救命，再辨证」。</p>
+<h3 id="恶露不绝的分型-气虚-血热-血瘀的时点差">恶露不绝的分型：气虚、血热、血瘀的时点差</h3>
+<p>恶露不绝的判据是「血性恶露持续十日以上仍淋漓不断」。过了这道门，才分三型。三型的分别不只在色质，还在「时点」。</p></div></div>
+  <div class="slide-foot"><span>21 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>型</th><th>色质</th><th>时点特征</th><th>兼症</th></tr></thead><tbody><tr><td>气虚</td><td>量多、色淡、质稀</td><td>劳累后增多、晨起偏多</td><td>神疲气短、舌淡</td></tr><tr><td>血热</td><td>量多、色深红、质稠</td><td>午后或夜间偏多</td><td>口苦、舌红</td></tr><tr><td>血瘀</td><td>量少、色黯、有块</td><td>阵发性、块下痛减</td><td>小腹刺痛拒按</td></tr></tbody></table></div>
+<p>时点特征是三型的「第二判据」：气虚在劳累后增，血热在午后增，血瘀在块下时减。<strong>色质常重叠，时点较少重叠</strong>，所以时点是分型的关键补证。</p>
+<p>分型之前还有一步不能跳：<strong>先排宫内残留与感染。</strong> 教材明写恶露量多、色质异常并伴发热腹痛者，须警惕宫内残留与产褥感染，甚者可发展为晚期产后出血。分型是「排除了器质之后」的事，不是「排除了之前」的事。</p>
+<p>三型之上还有一条总纲：<strong>气虚为本，血热与血瘀为标。</strong> 这条总纲的意思是：三型常并见，且虚是底子。所以治恶露不绝，补气摄血是主线，清热与化瘀是随证加减；把三型当三个独立病，就会丢掉「虚为本」这条主线。</p>
+<h3 id="缺乳的核实-先核婴儿-再判母体">缺乳的核实：先核婴儿，再判母体</h3></div></div>
+  <div class="slide-foot"><span>22 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>缺乳的判据是「乳汁甚少或全无」，但「少」是主诉，不是事实。教材要求先观察婴儿体重增长与排尿次数，判断乳汁是否真正不足。这一步是全书少见的「先验证主诉」。</p>
+<div class="table-wrap"><table><thead><tr><th>核实项</th><th>真正不足</th><th>生理性偏少</th></tr></thead><tbody><tr><td>婴儿体重增长</td><td>不达标</td><td>达标</td></tr><tr><td>每日排尿次数</td><td>明显减少</td><td>正常</td></tr><tr><td>哺乳后婴儿表现</td><td>仍哭闹、寻乳</td><td>安静、满足</td></tr><tr><td>乳房感觉</td><td>哺乳前后无明显变化</td><td>哺乳前胀、后软</td></tr></tbody></table></div>
+<p>核实之后才分型：气血虚弱者乳汁清稀、乳房柔软；肝郁气滞者乳汁不行、乳房胀痛。两型的治法方向相反——一补一行，<strong>误判的代价是「该通的补了」或「该补的通了」。</strong></p>
+<p>核实还有一层意义：它把「缺乳」从「母亲的问题」变成「母婴一对的问题」。教材把婴儿指标写进判据，正是提醒：乳汁够不够，不由母亲感觉定，由婴儿生长定。</p>
+<h3 id="产后发热的四因-时点与伴随">产后发热的四因：时点与伴随</h3>
+<p>产后发热四因（感染邪毒、外感、血虚、血瘀），教材按「热型＋伴随」分。加上时点，四因更容易分开。</p></div></div>
+  <div class="slide-foot"><span>23 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>因</th><th>热型</th><th>时点</th><th>伴随</th></tr></thead><tbody><tr><td>感染邪毒</td><td>高热寒战</td><td>任何时点，进展快</td><td>下腹压痛、恶露臭秽</td></tr><tr><td>外感</td><td>发热恶寒</td><td>多在新产后</td><td>头痛、身痛、鼻塞</td></tr><tr><td>血虚</td><td>低热</td><td>午后或夜间</td><td>面白心悸、舌淡</td></tr><tr><td>血瘀</td><td>发热</td><td>产后数日</td><td>恶露少色黯有块、小腹刺痛</td></tr></tbody></table></div>
+<p>四因里，感染邪毒「最凶险」，教材明写可致热入营血、内陷心包。所以四因的排序不是并列，是「先排感染」：高热寒战＋下腹压痛＋恶露臭秽，三项里出现两项即按感染处理并转诊，不再等「辨证」。</p>
+<p>时点还有一层：新产后一二日的轻微发热是生理，不作病论。这一句把「生理性发热」挡在四因之外，也决定了「产后发热」的第一问是「第几天」。</p>
+<h3 id="合成案例-四次-先核实再分型">合成案例：四次「先核实再分型」</h3>
+<p>（合成）一名产后十二天产妇，恶露淋漓、量多色淡质稀、劳累后增多、神疲。分型为气虚；但先做超声排除残留，再按补气摄血调治，退出条件为「恶露转白即停固涩」。</p></div></div>
+  <div class="slide-foot"><span>24 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>（合成）一名产后十五天产妇，恶露量少色黯有块、小腹刺痛、块下痛减。分型为血瘀；先排残留与感染，再按化瘀生新调治，不可纯行。</p>
+<p>（合成）一名产后二十天产妇，乳汁少、乳房胀痛、情志不遂。核实婴儿体重增长正常、尿量正常，属「主诉偏少」而非真缺乳；按肝郁调畅乳络，不盲目进补。</p>
+<p>（合成）一名产后五天产妇，高热寒战、下腹压痛、恶露臭秽。三项中两项成立，按感染邪毒处理并转诊；不按「血瘀发热」化瘀。</p>
+<p>四例的共同点：<strong>先核实（残留、感染、婴儿指标），再分型，最后定档。</strong> 核实在前，分型在后；顺序反了，分型越细越危险。</p></div></div>
+  <div class="slide-foot"><span>25 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact"><p><strong>第一层，「多虚多瘀」是万能解释，也是万能借口。</strong> 任何产后不适都能被这四个字覆盖，于是真正的感染、出血、抑郁被解释掉。教材把三病、三冲单列，正是给这四个字划出「急与危」的边界。</p>
+<p><strong>第二层，十个出口的判据高度依赖「量、色、质、味」，而这四项在产后极难标准化。</strong> 恶露的「量多」没有刻度，「臭秽」受卫生条件影响，故教材反复要求结合超声与血象。<strong>四栏在产后是筛查，不是结论。</strong></p>
+<p><strong>第三层，哺乳期用药的边界会削弱治法。</strong> 四类禁用加上「权衡对婴儿的影响」，使清热、化瘀、攻下的力度都要打折；力度一降，见效就慢，而「勿拘于产后」又要求不能一味保守。<strong>这是本章最需要逐案权衡的地方，也是最不该给统一答案的地方。</strong></p>
+<p><strong>第四层边界，本章不含妊娠与不孕。</strong> 堕胎小产后的调养虽同属产后范畴，但孕期本身的病在第 10 章；产后抑郁与情志异常在第 12 章脏躁处另有论述。本章只到产褥期结束为止。</p></div></div>
+  <div class="slide-foot"><span>26 / 29</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact"><p>本章为教学整理，<strong>免责声明：</strong> 不构成诊疗建议，不能替代医师面诊；产后出血、发热与排尿困难须立即就医，用药尤须考虑哺乳因素，由具备资质的医师决定。</p></div></div>
+  <div class="slide-foot"><span>27 / 29</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、考核项</div>
+                <div class="compact"><ol><li>用「多虚多瘀」解释为什么产后病不由单一脏腑主导，并用四轴计数支持这一说法。</li><li>复算 211∶172∶144，说明为什么本章三组的差距小于其他各章。</li><li>三病、三冲、三审各管哪一段？为什么顺序是「急—危—常」？</li><li>产后发热的四因各写一条成立判据，并指出哪一因「最凶险」、依据是什么。</li><li>恶露不绝的天数与总量判据各是什么？为什么必须先排宫内残留？</li><li>用七栏记录表写一条产后第 8 天的记录，「偏虚偏瘀」栏必须写出一句配比判断。</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>28 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>29 / 29</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

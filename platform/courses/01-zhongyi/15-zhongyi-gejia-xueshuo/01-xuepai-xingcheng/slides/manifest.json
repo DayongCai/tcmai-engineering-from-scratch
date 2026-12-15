@@ -1,36 +1,91 @@
 {
   "chapter": "01-xuepai-xingcheng",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 17,
+  "segmentCount": 10,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 18
+      "chars": 26
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 45
+      "chars": 34
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 98
+      "chars": 148
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 90
+      "chars": 139
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 131
+      "chars": 361
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 169
+    },
+    {
+      "n": 7,
       "segment": 6,
+      "chars": 75
+    },
+    {
+      "n": 8,
+      "segment": 6,
+      "chars": 377
+    },
+    {
+      "n": 9,
+      "segment": 6,
+      "chars": 340
+    },
+    {
+      "n": 10,
+      "segment": 7,
+      "chars": 254
+    },
+    {
+      "n": 11,
+      "segment": 7,
+      "chars": 328
+    },
+    {
+      "n": 12,
+      "segment": 7,
+      "chars": 157
+    },
+    {
+      "n": 13,
+      "segment": 8,
+      "chars": 272
+    },
+    {
+      "n": 14,
+      "segment": 8,
+      "chars": 307
+    },
+    {
+      "n": 15,
+      "segment": 9,
+      "chars": 417
+    },
+    {
+      "n": 16,
+      "segment": 9,
+      "chars": 234
+    },
+    {
+      "n": 17,
+      "segment": 10,
       "chars": 52
     }
   ]

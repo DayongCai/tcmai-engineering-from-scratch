@@ -1,56 +1,61 @@
 {
   "chapter": "10-siwei-fangfa",
-  "slideCount": 10,
-  "segmentCount": 10,
+  "slideCount": 11,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 20
+      "chars": 30
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 77
+      "chars": 31
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 71
+      "chars": 141
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 77
+      "chars": 91
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 245
+      "chars": 1658
     },
     {
       "n": 6,
       "segment": 6,
-      "chars": 367
+      "chars": 1973
     },
     {
       "n": 7,
       "segment": 7,
-      "chars": 375
+      "chars": 1721
     },
     {
       "n": 8,
       "segment": 8,
-      "chars": 219
+      "chars": 979
     },
     {
       "n": 9,
       "segment": 9,
-      "chars": 151
+      "chars": 388
     },
     {
       "n": 10,
       "segment": 10,
+      "chars": 491
+    },
+    {
+      "n": 11,
+      "segment": 11,
       "chars": 52
     }
   ]

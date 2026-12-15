@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 11 章 · 骨伤系·案例一：骨病底本迁移——骨伤专科的路径化底座 · 幻灯片</title>
+<title>第 11 章 · 底本可以迁移，章轴必须重算 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,109 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 11 章 · 骨伤系·案例一：骨病底本迁移——骨伤专科的路径化底座</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 11 章 · 底本可以迁移，章轴必须重算</h1></div>
+  <div class="slide-foot"><span>1 / 17</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「宗筋主束骨而利机关也」——教材·第11章·11.1（《素问·痿论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「知标本者，万举万当；不知标本，是谓妄行」——《素问·标本病传论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 17</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">中医系骨病课的底本与章轴，能否直接为骨伤系所用？哪一部分必须改？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">骨病底本 60 单元、149,316 汉字，平均每单元 2,488.6 字；四种候选章轴的不均衡度分别为 17.5×、5.9×、5.6×、2.2×，采用病性四分（2.2×）。最不均与最均相差约 8 倍——若沿用中医系章名，这个 2.2× 就不成立，章轴需要按骨伤口径重算。</p></div>
+  <div class="slide-foot"><span>3 / 17</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（骨伤专科建设要求课程按专科路径组织，不能沿用内科章序）+ 知识积累（骨病课 60 单元已切分，四套章轴可按教材分布现算不均衡度）</p></div>
+  <div class="slide-foot"><span>4 / 17</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/11-gushang-gubing-qianyi
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：能迁的是单元，不是章名</div>
+                <div class="compact dense"><p>本章的命题是：<strong>中医系骨病课的底本与章轴，能否直接为骨伤系所用，哪一部分必须改</strong>。这句话里有一个明确的分界：单元层可以迁，章轴层必须重算。把两层混为一谈，是这类迁移最常见的失败。</p>
+<p>母体与四个候选轴：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>数</th><th>说明</th></tr></thead><tbody><tr><td>单元</td><td>60</td><td>骨病课已切分</td></tr><tr><td>汉字</td><td>149,316</td><td>平均每单元 2,488.6 字</td></tr><tr><td>数值</td><td>0</td><td>全课无阿拉伯数字</td></tr><tr><td>轴一（解剖部位）</td><td>17.5×</td><td>最不均</td></tr><tr><td>轴二（病名序列）</td><td>5.9×</td><td>次不均</td></tr><tr><td>轴三（治法分类）</td><td>5.6×</td><td>居中</td></tr><tr><td>轴四（病性四分）</td><td>2.2×</td><td>采用</td></tr></tbody></table></div>
+<p>「17.5×」这个数是怎么来的，要能一句话说清：把 60 个单元按某个轴分到若干章，最大章与最小章的单元数之比就是它。17.5× 意味着最大的章装了最小章的十七倍半，学生翻开目录会觉得课程严重偏斜；2.2× 则相对平顺。选轴不是选好看，是选<strong>能把单元摊平</strong>的那一个。</p></div></div>
+  <div class="slide-foot"><span>5 / 17</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：能迁的是单元，不是章名</div>
+                <div class="compact"><p>每单元 2,488.6 字也值得看一眼。它比内科的 858.9 字大近三倍，说明骨病的单元切得粗：一个单元往往包含一个病种的病因、表现与处理。切得粗的好处是单元数少、好管理；坏处是一个单元内部信息跨度大，做章轴重算时容易「一个单元放哪都行」。这一条要写进限制，不能假装单元是均质的。</p>
+<p>数值为 0 这件事在本章是背景而非缺陷。骨病教材以叙述为主，几乎没有数字；这意味着任何「按数值密度排序」的做法在本课都失效。作者若从前几章照搬方法，会得到一张全零的表。选方法要先看数据长什么样，这是本章要教的第一件事。</p></div></div>
+  <div class="slide-foot"><span>6 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>四套章轴定义、不均衡度算法、培养方案差异说明</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>轴对照表（四轴 × 章数／最大最小比）、迁移后 units 表</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>采用轴的理由、与中医系章名的差异清单</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>迁移后 units 表、轴对照表、差异说明、复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>开题要交的是<strong>四套轴的定义</strong>，不是一套轴的理由。四套都定义，才谈得上比较；只定义一套，后面的「最均」就没有对照。定义时每轴写一句判定规则，例如「解剖部位轴：按单元描述的主要部位归章，跨部位者取首述部位」。</p>
+<p>中期要交轴对照表，四行四列，每行一套轴，列出章数、最大章单元数、最小章单元数、比值。这张表一摆出来，17.5× 与 2.2× 的差别不用解释，读者自己会看见。作者要补的只有一句：为什么选 2.2× 而不是 5.6×。</p></div></div>
+  <div class="slide-foot"><span>7 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact"><p>预答辩要处理一个现实问题：<strong>中医系章名与骨伤系培养方案可能冲突</strong>。冲突通常不在病名，而在组织逻辑：内科按病性分，骨伤按部位分。若照搬内科章名，学生按目录找病会找不到。处置办法不是改病名，而是保留单元、重排章序，并出一张新旧章名对照表。</p>
+<p>分工上，轴的定义与采用由导师定，单元迁移与对照表由学生做，培养方案比对由教学秘书协助。第二项为什么需要协助？因为培养方案属院系文件，学生未必拿得到全本；拿不到时要在限制节写明「仅按教材分布判断，未经培养方案评审」。</p></div></div>
+  <div class="slide-foot"><span>8 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact dense"><p>数据层判据四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>单元可数</td><td>60 单元可打印</td><td>跑一次看输出</td></tr><tr><td>不均衡可算</td><td>四轴比值都能复算</td><td>抽一轴手算</td></tr><tr><td>迁移完整</td><td>单元总数迁移前后一致</td><td>对账两表行数</td></tr><tr><td>差异可读</td><td>新旧章名对照可查</td><td>表里逐条</td></tr></tbody></table></div>
+<p>评分维度（教学设定）：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「迁移底本」</td><td>有轴对照</td><td>预写采用理由</td></tr><tr><td>数据可核</td><td>25%</td><td>单元数说不清</td><td>60 与字数可查</td><td>报单元均值</td></tr><tr><td>轴可复算</td><td>20%</td><td>只给一套轴</td><td>四轴可比</td><td>比值可手算</td></tr><tr><td>评价完整</td><td>20%</td><td>不报不均衡度</td><td>四轴比值齐</td><td>说明为何不选最均以外</td></tr><tr><td>移交可用</td><td>20%</td><td>只交新表</td><td>表＋对照</td><td>附复跑记录</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>9 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact"><p>评分里最容易被含糊过去的是「为什么选 2.2× 而不是 5.6×」。合格的答法不是「2.2 更小所以更好」，而是说明 5.6× 那一套在骨伤口径下为什么会失衡：可能是某一章装了两个大病种，也可能是某一类单元本来就少。说不出这一层，选轴就只是挑了个数字。</p>
+<p>「迁移完整」这一项要单独查：迁移前后单元总数必须相等。常见的错是迁移时丢单元——某个单元跨两个部位，两章都不收，最后 60 变成 58。对账办法很土：两张表行数并列，差几条就找回几条。</p></div></div>
+  <div class="slide-foot"><span>10 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact dense"><p>迁移台账建议七列：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>单元号</td><td>原课编号</td><td>07.3</td></tr><tr><td>字数</td><td>该单元汉字数</td><td>2,410</td></tr><tr><td>原章</td><td>中医系章名</td><td>痹病</td></tr><tr><td>新章</td><td>骨伤系章名</td><td>关节病</td></tr><tr><td>采用轴</td><td>病性四分</td><td>轴四</td></tr><tr><td>跨章</td><td>是／否</td><td>否</td></tr><tr><td>备注</td><td>迁移理由</td><td>病位为主</td></tr></tbody></table></div>
+<p>「跨章」这一列是本章的关键。60 个单元里总有几个既讲部位又讲病性，两套轴下会被分到不同章。标出跨章，才能在差异说明里解释「为什么这个单元换章了」；不标，读者会以为迁移出了错。</p>
+<p>复算口径三条：单元均值 ＝ 149,316 ÷ 60 ＝ 2,488.6；不均衡度 ＝ 最大章单元数 ÷ 最小章单元数；迁移完整率 ＝ 迁移后单元数 ÷ 60。第三条必须等于 1，不等于 1 就是丢了单元，不允许用「四舍五入」解释。</p>
+<h3 id="一次失败的迁移长什么样">一次失败的迁移长什么样</h3></div></div>
+  <div class="slide-foot"><span>11 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact"><p>常见的失败不是算错，而是把「迁移」做成了「换封面」：单元原样搬过来，章名换了一套，四轴对照一次没跑。这样做的论文在预答辩时通常能过，因为表是齐的；到答辩被问「骨伤系为什么按这个顺序排课」，作者只能答「沿用内科」，而内科的顺序恰恰是按病性分的，与骨伤按部位找病的习惯相反。</p>
+<p>失败的第二个形态是「四轴都跑了，但不报比值」。四套轴各分一次章，看起来工作量很足，可不均衡度一个数都不给，选轴的依据就变成了「我觉得这样顺」。评审只要问一句「最大的章是最小的几倍」，作者就要现场数单元，数出来的数若与正文对不上，前面所有表都会被打折。</p>
+<p>失败的第三个形态是「迁移完整率不到 1 却不处理」。60 个单元迁成 58 个，作者往往用「有两个单元内容重复」解释过去。重复可以合并，但必须在表里留一行说明合并了哪两个、依据是什么；直接消失两个，等于让读者无法复核迁移是否完整。</p></div></div>
+  <div class="slide-foot"><span>12 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>照搬章名</td><td>内科章序直接套用</td><td>四轴对照后再定</td></tr><tr><td>丢单元</td><td>跨章单元两边都不收</td><td>行数对账</td></tr><tr><td>轴不对口径</td><td>按病性分而培养方案按部位</td><td>差异清单</td></tr><tr><td>单元当均质</td><td>不报 2,488.6 字的跨度</td><td>限制节写均值</td></tr><tr><td>拿数值排序</td><td>本课数值为 0 仍套方法</td><td>先看数据再选法</td></tr></tbody></table></div>
+<p>第一条要展开：照搬章名不是懒，是路径依赖。前几章的方法都建立在「章轴已定」的前提上，到了本章，章轴本身成了变量。作者若没有意识到这一点，会把「迁移」做成「复制」，然后在答辩时被问「骨伤系为什么按内科章序排课」而答不上来。</p>
+<p>第三条是真正的边界：本库未收骨伤系培养方案，「病性四分是否仍最均」只能按教材分布判断，不能替代培养方案评审。这句话要写在结论里，不能只写在致谢或附注。写了，评审知道作者清楚边界；不写，评审会认为作者把教材分布当成了培养要求。</p>
+<p>八条考核项：</p></div></div>
+  <div class="slide-foot"><span>13 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><ul><li>[ ] 能报出 60 单元与 149,316 字；</li><li>[ ] 能算出每单元 2,488.6 字；</li><li>[ ] 能说出四套轴各自的判定规则；</li><li>[ ] 能复算四轴的不均衡度；</li><li>[ ] 能说明为何采用 2.2× 那一套；</li><li>[ ] 能交出新旧章名对照表；</li><li>[ ] 能对账迁移前后单元数；</li><li>[ ] 能说明培养方案未收这一限制。</li></ul>
+<h3 id="迁移作业的交付顺序">迁移作业的交付顺序</h3>
+<p>正确顺序是：先交轴对照表，再交迁移后 units 表，最后交差异说明。三件的先后不能反，因为后一件要以先一件为据。轴对照表定的是「按哪套轴排」，units 表是「排完长什么样」，差异说明是「哪几个单元换了章、为什么」。反过来先交 units 表，读者看到新章名却不知道依据哪套轴，只能猜。</p>
+<p>顺序也决定了返工成本。轴没定就迁单元，一旦换轴，units 表的章名列全部要改；先把四轴比完再迁，换轴的代价只是重跑一次分组脚本。往届最常见的浪费，是把两周时间花在迁单元上，第三周才发现轴选错了。</p></div></div>
+  <div class="slide-foot"><span>14 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><p>最后交差异说明，还有一个好处：它逼作者把「哪些单元跨章」想清楚。跨章单元通常只有几个，但正是它们决定了新旧章名的对应关系。差异说明写得出这几个单元，答辩时被问「为什么这章顺序变了」就有答案。</p></div></div>
+  <div class="slide-foot"><span>15 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>骨伤系培养方案本库未收，「是否仍最均」只能按教材分布判断，不能替代培养方案评审；</li><li>60 单元、149,316 字是当前切分口径，换版本或换粒度，均值与不均衡度都要重算；</li><li>四套轴是候选而非穷举，换一套轴（如按病程分）可能得到更平的分布，本章不声称已穷尽；</li><li>商业侧按本库实例：骨伤专科与康复机构客群 6,498 家、取带中位 5.5% 对应 45 家、客单 36,000 元，三年收入 2,052,000 元，回本 10.7 个月——客户数适中、回本快，但受专科数量上限约束，规模有限；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成诊疗建议、课程认证结论、商业承诺或法律意见。</li></ol></div></div>
+  <div class="slide-foot"><span>16 / 17</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="16">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>17 / 17</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

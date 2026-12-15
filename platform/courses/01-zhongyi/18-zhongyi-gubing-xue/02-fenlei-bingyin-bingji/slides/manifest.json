@@ -1,36 +1,151 @@
 {
   "chapter": "02-fenlei-bingyin-bingji",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 29,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 25
+      "chars": 29
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 51
+      "chars": 30
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 90
+      "chars": 114
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 95
+      "chars": 120
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 135
+      "chars": 387
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 119
+    },
+    {
+      "n": 7,
       "segment": 6,
+      "chars": 380
+    },
+    {
+      "n": 8,
+      "segment": 6,
+      "chars": 411
+    },
+    {
+      "n": 9,
+      "segment": 6,
+      "chars": 390
+    },
+    {
+      "n": 10,
+      "segment": 6,
+      "chars": 415
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 371
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 382
+    },
+    {
+      "n": 13,
+      "segment": 6,
+      "chars": 39
+    },
+    {
+      "n": 14,
+      "segment": 7,
+      "chars": 323
+    },
+    {
+      "n": 15,
+      "segment": 7,
+      "chars": 403
+    },
+    {
+      "n": 16,
+      "segment": 7,
+      "chars": 169
+    },
+    {
+      "n": 17,
+      "segment": 8,
+      "chars": 253
+    },
+    {
+      "n": 18,
+      "segment": 8,
+      "chars": 170
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 219
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 382
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 392
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 399
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 366
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 389
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 411
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 386
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 266
+    },
+    {
+      "n": 28,
+      "segment": 10,
+      "chars": 303
+    },
+    {
+      "n": 29,
+      "segment": 11,
       "chars": 52
     }
   ]

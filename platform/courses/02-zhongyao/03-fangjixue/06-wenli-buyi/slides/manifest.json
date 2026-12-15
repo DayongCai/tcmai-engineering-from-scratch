@@ -1,6 +1,6 @@
 {
   "chapter": "06-wenli-buyi",
-  "slideCount": 16,
+  "slideCount": 25,
   "segmentCount": 10,
   "slides": [
     {
@@ -65,21 +65,66 @@
     },
     {
       "n": 13,
+      "segment": 6,
+      "chars": 395
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 361
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 377
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 344
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 363
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 401
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 334
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 362
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 350
+    },
+    {
+      "n": 22,
       "segment": 7,
       "chars": 316
     },
     {
-      "n": 14,
+      "n": 23,
       "segment": 8,
       "chars": 328
     },
     {
-      "n": 15,
+      "n": 24,
       "segment": 9,
-      "chars": 470
+      "chars": 467
     },
     {
-      "n": 16,
+      "n": 25,
       "segment": 10,
       "chars": 52
     }

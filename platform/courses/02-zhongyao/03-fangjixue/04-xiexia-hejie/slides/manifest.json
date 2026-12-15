@@ -1,6 +1,6 @@
 {
   "chapter": "04-xiexia-hejie",
-  "slideCount": 17,
+  "slideCount": 28,
   "segmentCount": 10,
   "slides": [
     {
@@ -61,30 +61,85 @@
     {
       "n": 12,
       "segment": 6,
-      "chars": 103
+      "chars": 345
     },
     {
       "n": 13,
+      "segment": 6,
+      "chars": 330
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 393
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 392
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 394
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 408
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 333
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 373
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 413
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 392
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 277
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 338
+    },
+    {
+      "n": 24,
       "segment": 7,
       "chars": 283
     },
     {
-      "n": 14,
+      "n": 25,
       "segment": 8,
       "chars": 192
     },
     {
-      "n": 15,
+      "n": 26,
       "segment": 9,
       "chars": 407
     },
     {
-      "n": 16,
+      "n": 27,
       "segment": 9,
       "chars": 189
     },
     {
-      "n": 17,
+      "n": 28,
       "segment": 10,
       "chars": 52
     }

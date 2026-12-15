@@ -1,6 +1,6 @@
 {
   "chapter": "06-pibai-xulao",
-  "slideCount": 22,
+  "slideCount": 32,
   "segmentCount": 10,
   "slides": [
     {
@@ -55,61 +55,111 @@
     },
     {
       "n": 11,
+      "segment": 5,
+      "chars": 388
+    },
+    {
+      "n": 12,
+      "segment": 5,
+      "chars": 374
+    },
+    {
+      "n": 13,
+      "segment": 5,
+      "chars": 360
+    },
+    {
+      "n": 14,
+      "segment": 5,
+      "chars": 393
+    },
+    {
+      "n": 15,
+      "segment": 5,
+      "chars": 390
+    },
+    {
+      "n": 16,
+      "segment": 5,
+      "chars": 405
+    },
+    {
+      "n": 17,
+      "segment": 5,
+      "chars": 363
+    },
+    {
+      "n": 18,
+      "segment": 5,
+      "chars": 397
+    },
+    {
+      "n": 19,
       "segment": 6,
       "chars": 397
     },
     {
-      "n": 12,
+      "n": 20,
       "segment": 6,
       "chars": 240
     },
     {
-      "n": 13,
+      "n": 21,
       "segment": 6,
-      "chars": 312
+      "chars": 317
     },
     {
-      "n": 14,
-      "segment": 7,
+      "n": 22,
+      "segment": 6,
       "chars": 223
     },
     {
-      "n": 15,
-      "segment": 8,
+      "n": 23,
+      "segment": 7,
       "chars": 394
     },
     {
-      "n": 16,
-      "segment": 8,
+      "n": 24,
+      "segment": 7,
       "chars": 283
     },
     {
-      "n": 17,
+      "n": 25,
+      "segment": 8,
+      "chars": 395
+    },
+    {
+      "n": 26,
+      "segment": 8,
+      "chars": 27
+    },
+    {
+      "n": 27,
       "segment": 9,
       "chars": 373
     },
     {
-      "n": 18,
+      "n": 28,
       "segment": 9,
       "chars": 389
     },
     {
-      "n": 19,
+      "n": 29,
       "segment": 9,
       "chars": 414
     },
     {
-      "n": 20,
+      "n": 30,
       "segment": 9,
       "chars": 408
     },
     {
-      "n": 21,
+      "n": 31,
       "segment": 9,
       "chars": 25
     },
     {
-      "n": 22,
+      "n": 32,
       "segment": 10,
       "chars": 52
     }

@@ -1,6 +1,6 @@
 {
   "chapter": "02-lilun-jichu",
-  "slideCount": 18,
+  "slideCount": 34,
   "segmentCount": 8,
   "slides": [
     {
@@ -76,20 +76,100 @@
     {
       "n": 15,
       "segment": 6,
-      "chars": 142
+      "chars": 264
     },
     {
       "n": 16,
+      "segment": 6,
+      "chars": 418
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 355
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 354
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 284
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 387
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 373
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 301
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 356
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 394
+    },
+    {
+      "n": 25,
+      "segment": 6,
+      "chars": 335
+    },
+    {
+      "n": 26,
+      "segment": 6,
+      "chars": 323
+    },
+    {
+      "n": 27,
+      "segment": 6,
+      "chars": 392
+    },
+    {
+      "n": 28,
+      "segment": 6,
+      "chars": 322
+    },
+    {
+      "n": 29,
+      "segment": 6,
+      "chars": 317
+    },
+    {
+      "n": 30,
+      "segment": 6,
+      "chars": 331
+    },
+    {
+      "n": 31,
+      "segment": 6,
+      "chars": 118
+    },
+    {
+      "n": 32,
       "segment": 7,
       "chars": 411
     },
     {
-      "n": 17,
+      "n": 33,
       "segment": 7,
       "chars": 144
     },
     {
-      "n": 18,
+      "n": 34,
       "segment": 8,
       "chars": 52
     }

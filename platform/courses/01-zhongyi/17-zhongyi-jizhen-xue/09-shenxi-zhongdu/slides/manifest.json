@@ -1,36 +1,141 @@
 {
   "chapter": "09-shenxi-zhongdu",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 27,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 15
+      "chars": 19
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 42
+      "chars": 24
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 72
+      "chars": 148
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 96
+      "chars": 105
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 128
+      "chars": 278
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 399
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 340
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 415
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 386
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 209
+    },
+    {
+      "n": 11,
       "segment": 6,
+      "chars": 402
+    },
+    {
+      "n": 12,
+      "segment": 7,
+      "chars": 302
+    },
+    {
+      "n": 13,
+      "segment": 7,
+      "chars": 287
+    },
+    {
+      "n": 14,
+      "segment": 7,
+      "chars": 155
+    },
+    {
+      "n": 15,
+      "segment": 8,
+      "chars": 412
+    },
+    {
+      "n": 16,
+      "segment": 9,
+      "chars": 382
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 374
+    },
+    {
+      "n": 18,
+      "segment": 9,
+      "chars": 410
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 406
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 414
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 407
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 377
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 401
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 375
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 237
+    },
+    {
+      "n": 26,
+      "segment": 10,
+      "chars": 301
+    },
+    {
+      "n": 27,
+      "segment": 11,
       "chars": 52
     }
   ]

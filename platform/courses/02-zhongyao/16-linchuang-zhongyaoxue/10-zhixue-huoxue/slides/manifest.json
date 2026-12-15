@@ -1,7 +1,7 @@
 {
   "chapter": "10-zhixue-huoxue",
-  "slideCount": 16,
-  "segmentCount": 10,
+  "slideCount": 28,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
@@ -71,16 +71,76 @@
     {
       "n": 14,
       "segment": 9,
-      "chars": 458
+      "chars": 288
     },
     {
       "n": 15,
       "segment": 9,
-      "chars": 95
+      "chars": 364
     },
     {
       "n": 16,
+      "segment": 9,
+      "chars": 391
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 200
+    },
+    {
+      "n": 18,
       "segment": 10,
+      "chars": 404
+    },
+    {
+      "n": 19,
+      "segment": 10,
+      "chars": 362
+    },
+    {
+      "n": 20,
+      "segment": 10,
+      "chars": 356
+    },
+    {
+      "n": 21,
+      "segment": 10,
+      "chars": 384
+    },
+    {
+      "n": 22,
+      "segment": 10,
+      "chars": 373
+    },
+    {
+      "n": 23,
+      "segment": 10,
+      "chars": 340
+    },
+    {
+      "n": 24,
+      "segment": 10,
+      "chars": 353
+    },
+    {
+      "n": 25,
+      "segment": 10,
+      "chars": 91
+    },
+    {
+      "n": 26,
+      "segment": 11,
+      "chars": 458
+    },
+    {
+      "n": 27,
+      "segment": 11,
+      "chars": 95
+    },
+    {
+      "n": 28,
+      "segment": 12,
       "chars": 52
     }
   ]

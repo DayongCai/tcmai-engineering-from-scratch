@@ -1,7 +1,7 @@
 {
   "chapter": "12-chiyouren",
-  "slideCount": 16,
-  "segmentCount": 12,
+  "slideCount": 31,
+  "segmentCount": 19,
   "slides": [
     {
       "n": 1,
@@ -76,11 +76,86 @@
     {
       "n": 15,
       "segment": 11,
-      "chars": 313
+      "chars": 357
     },
     {
       "n": 16,
+      "segment": 11,
+      "chars": 170
+    },
+    {
+      "n": 17,
       "segment": 12,
+      "chars": 404
+    },
+    {
+      "n": 18,
+      "segment": 12,
+      "chars": 221
+    },
+    {
+      "n": 19,
+      "segment": 13,
+      "chars": 401
+    },
+    {
+      "n": 20,
+      "segment": 13,
+      "chars": 119
+    },
+    {
+      "n": 21,
+      "segment": 14,
+      "chars": 405
+    },
+    {
+      "n": 22,
+      "segment": 14,
+      "chars": 246
+    },
+    {
+      "n": 23,
+      "segment": 15,
+      "chars": 374
+    },
+    {
+      "n": 24,
+      "segment": 15,
+      "chars": 150
+    },
+    {
+      "n": 25,
+      "segment": 16,
+      "chars": 388
+    },
+    {
+      "n": 26,
+      "segment": 16,
+      "chars": 191
+    },
+    {
+      "n": 27,
+      "segment": 17,
+      "chars": 377
+    },
+    {
+      "n": 28,
+      "segment": 17,
+      "chars": 273
+    },
+    {
+      "n": 29,
+      "segment": 17,
+      "chars": 213
+    },
+    {
+      "n": 30,
+      "segment": 18,
+      "chars": 313
+    },
+    {
+      "n": 31,
+      "segment": 19,
       "chars": 52
     }
   ]

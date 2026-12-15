@@ -5,39 +5,39 @@
 | 指标 | 值 |
 |---|---|
 | 学科 | 189 |
-| 有网络视频/音频语料 | **189** |
-| 无（缺口） | **0** |
-| 讲次合计 | 2451 |
+| 有网络视频/音频语料 | **187** |
+| 无（缺口） | **2** |
+| 讲次合计 | 2425 |
 | 逐句语句合计 | 177,254 |
-| 时长合计 | 371.4 小时 |
+| 时长合计 | 427.3 小时 |
 
 ## 一、有语料的学科
 
 | 学科 | 院系 | 学期 | 状态 | 讲 | 语句 | 时长 | 教案 |
 |---|---|--:|---|--:|--:|--:|---|
 | 中医基础理论 | 01-zhongyi | 1 | platform | 10 | — | 0.8h | [教案](departments/01-zhongyi/01-zhongyi-jichu-lilun/video/教案.md) |
-| 医古文 | 01-zhongyi | 1 | platform | 8 | — | 0.3h | [教案](departments/01-zhongyi/02-yi-gu-wen/video/教案.md) |
-| 中国医学史 | 01-zhongyi | 1 | platform | 8 | — | 0.1h | [教案](departments/01-zhongyi/03-zhongguo-yixue-shi/video/教案.md) |
-| 中医体质学 | 01-zhongyi | 4 | platform | 8 | — | 0.1h | [教案](departments/01-zhongyi/04-zhongyi-tizhi-xue/video/教案.md) |
+| 医古文 | 01-zhongyi | 1 | platform | 8 | — | 2.6h | [教案](departments/01-zhongyi/02-yi-gu-wen/video/教案.md) |
+| 中国医学史 | 01-zhongyi | 1 | platform | 8 | — | 2.9h | [教案](departments/01-zhongyi/03-zhongguo-yixue-shi/video/教案.md) |
+| 中医体质学 | 01-zhongyi | 4 | platform | 8 | — | 2.0h | [教案](departments/01-zhongyi/04-zhongyi-tizhi-xue/video/教案.md) |
 | 中医诊断学 | 01-zhongyi | 3 | platform | 12 | — | 4.4h | [教案](departments/01-zhongyi/05-zhongyi-zhen-duan-xue/video/教案.md) |
-| 内经选读 | 01-zhongyi | 3 | lectures | 206 | 160078 | 90.7h | [教案](departments/01-zhongyi/06-neijing-xuandu/video/教案.md) |
-| 伤寒论 | 01-zhongyi | 4 | lectures | 65 | 3774 | 24.0h | [教案](departments/01-zhongyi/07-shanghanlun/video/教案.md) |
-| 金匮要略 | 01-zhongyi | 5 | platform | 24 | — | 5.7h | [教案](departments/01-zhongyi/08-jingui-yaolue/video/教案.md) |
-| 温病学 | 01-zhongyi | 5 | platform | 11 | — | 1.0h | [教案](departments/01-zhongyi/09-wenbing-xue/video/教案.md) |
-| 中医内科学 | 01-zhongyi | 5 | platform | 14 | — | 4.6h | [教案](departments/01-zhongyi/10-zhongyi-neike-xue/video/教案.md) |
-| 中医外科学 | 01-zhongyi | 6 | platform | 13 | — | 0.3h | [教案](departments/01-zhongyi/11-zhongyi-waike-xue/video/教案.md) |
-| 中医妇科学 | 01-zhongyi | 6 | platform | 13 | — | 0.3h | [教案](departments/01-zhongyi/12-zhongyi-fuke-xue/video/教案.md) |
-| 中医儿科学 | 01-zhongyi | 6 | platform | 14 | — | 0.3h | [教案](departments/01-zhongyi/13-zhongyi-erke-xue/video/教案.md) |
-| 中医证候学 | 01-zhongyi | 7 | platform | 27 | — | 0.4h | [教案](departments/01-zhongyi/14-zhongyi-zhenghou-xue/video/教案.md) |
-| 中医各家学说 | 01-zhongyi | 7 | platform | 8 | — | 0.1h | [教案](departments/01-zhongyi/15-zhongyi-gejia-xueshuo/video/教案.md) |
-| 中医哲学史 | 01-zhongyi | 2 | platform | 8 | — | 0.1h | [教案](departments/01-zhongyi/16-zhongyi-zhexue-shi/video/教案.md) |
-| 中医急诊学 | 01-zhongyi | 8 | platform | 12 | — | 0.2h | [教案](departments/01-zhongyi/17-zhongyi-jizhen-xue/video/教案.md) |
-| 中医骨病学 | 01-zhongyi | 8 | platform | 12 | — | 0.2h | [教案](departments/01-zhongyi/18-zhongyi-gubing-xue/video/教案.md) |
-| 中医老年病学 | 01-zhongyi | 7 | platform | 12 | — | 0.2h | [教案](departments/01-zhongyi/19-zhongyi-laonianbing-xue/video/教案.md) |
-| 中医精神病学 | 01-zhongyi | 8 | platform | 12 | — | 0.2h | [教案](departments/01-zhongyi/20-zhongyi-jingshenbing-xue/video/教案.md) |
-| 医学衷中参西录选读 | 01-zhongyi | 8 | platform | 10 | — | 0.4h | [教案](departments/01-zhongyi/23-zhongcan-xilu-xuandu/video/教案.md) |
-| 中医临床轮转 | 01-zhongyi | 9 | platform | 6 | — | 0.1h | [教案](departments/01-zhongyi/21-zhongyi-linchuang-lunzhuan/video/教案.md) |
-| 中医毕业设计与知识移交 | 01-zhongyi | 10 | platform | 28 | — | 0.4h | [教案](departments/01-zhongyi/22-zhongyi-biye-sheji/video/教案.md) |
+| 内经选读 | 01-zhongyi | 3 | lectures | 206 | 160078 | 91.1h | [教案](departments/01-zhongyi/06-neijing-xuandu/video/教案.md) |
+| 伤寒论 | 01-zhongyi | 4 | lectures | 65 | 3774 | 24.8h | [教案](departments/01-zhongyi/07-shanghanlun/video/教案.md) |
+| 金匮要略 | 01-zhongyi | 5 | platform | 24 | — | 7.1h | [教案](departments/01-zhongyi/08-jingui-yaolue/video/教案.md) |
+| 温病学 | 01-zhongyi | 5 | platform | 11 | — | 1.4h | [教案](departments/01-zhongyi/09-wenbing-xue/video/教案.md) |
+| 中医内科学 | 01-zhongyi | 5 | platform | 14 | — | 2.9h | [教案](departments/01-zhongyi/10-zhongyi-neike-xue/video/教案.md) |
+| 中医外科学 | 01-zhongyi | 6 | platform | 13 | — | 4.4h | [教案](departments/01-zhongyi/11-zhongyi-waike-xue/video/教案.md) |
+| 中医妇科学 | 01-zhongyi | 6 | platform | 13 | — | 4.0h | [教案](departments/01-zhongyi/12-zhongyi-fuke-xue/video/教案.md) |
+| 中医儿科学 | 01-zhongyi | 6 | platform | 14 | — | 4.7h | [教案](departments/01-zhongyi/13-zhongyi-erke-xue/video/教案.md) |
+| 中医证候学 | 01-zhongyi | 7 | platform | 27 | — | 10.5h | [教案](departments/01-zhongyi/14-zhongyi-zhenghou-xue/video/教案.md) |
+| 中医各家学说 | 01-zhongyi | 7 | platform | 8 | — | 1.1h | [教案](departments/01-zhongyi/15-zhongyi-gejia-xueshuo/video/教案.md) |
+| 中医哲学史 | 01-zhongyi | 2 | platform | 8 | — | 2.2h | [教案](departments/01-zhongyi/16-zhongyi-zhexue-shi/video/教案.md) |
+| 中医急诊学 | 01-zhongyi | 8 | platform | 12 | — | 3.6h | [教案](departments/01-zhongyi/17-zhongyi-jizhen-xue/video/教案.md) |
+| 中医骨病学 | 01-zhongyi | 8 | platform | 12 | — | 3.5h | [教案](departments/01-zhongyi/18-zhongyi-gubing-xue/video/教案.md) |
+| 中医老年病学 | 01-zhongyi | 7 | platform | 12 | — | 4.2h | [教案](departments/01-zhongyi/19-zhongyi-laonianbing-xue/video/教案.md) |
+| 中医精神病学 | 01-zhongyi | 8 | platform | 12 | — | 4.6h | [教案](departments/01-zhongyi/20-zhongyi-jingshenbing-xue/video/教案.md) |
+| 医学衷中参西录选读 | 01-zhongyi | 8 | platform | 10 | — | 3.8h | [教案](departments/01-zhongyi/23-zhongcan-xilu-xuandu/video/教案.md) |
+| 中医临床轮转 | 01-zhongyi | 9 | platform | 6 | — | 0.5h | [教案](departments/01-zhongyi/21-zhongyi-linchuang-lunzhuan/video/教案.md) |
+| 中医毕业设计与知识移交 | 01-zhongyi | 10 | platform | 28 | — | 3.1h | [教案](departments/01-zhongyi/22-zhongyi-biye-sheji/video/教案.md) |
 | 中药学 | 02-zhongyao | 2 | platform | 14 | — | 2.0h | [教案](departments/02-zhongyao/01-zhongyaoxue/video/教案.md) |
 | 药用植物学 | 02-zhongyao | 2 | platform | 9 | — | 1.4h | [教案](departments/02-zhongyao/02-yaoyong-zhiwu-xue/video/教案.md) |
 | 方剂学 | 02-zhongyao | 3 | platform | 15 | — | 2.8h | [教案](departments/02-zhongyao/03-fangjixue/video/教案.md) |
@@ -45,17 +45,17 @@
 | 中药鉴定学 | 02-zhongyao | 4 | platform | 10 | — | 1.5h | [教案](departments/02-zhongyao/05-zhongyao-jianding-xue/video/教案.md) |
 | 中药化学 | 02-zhongyao | 4 | platform | 12 | — | 2.2h | [教案](departments/02-zhongyao/06-zhongyao-huaxue/video/教案.md) |
 | 中药药理学 | 02-zhongyao | 5 | platform | 11 | — | 2.0h | [教案](departments/02-zhongyao/07-zhongyao-yaoli-xue/video/教案.md) |
-| 中药炮制学 | 02-zhongyao | 5 | platform | 9 | — | 1.7h | [教案](departments/02-zhongyao/08-zhongyao-paozhi-xue/video/教案.md) |
+| 中药炮制学 | 02-zhongyao | 5 | platform | 9 | — | 1.9h | [教案](departments/02-zhongyao/08-zhongyao-paozhi-xue/video/教案.md) |
 | 中药药剂学 | 02-zhongyao | 5 | platform | 10 | — | 1.9h | [教案](departments/02-zhongyao/09-zhongyao-yaoji-xue/video/教案.md) |
-| 中药分析学 | 02-zhongyao | 6 | platform | 12 | — | 2.1h | [教案](departments/02-zhongyao/10-zhongyao-fenxi-xue/video/教案.md) |
+| 中药分析学 | 02-zhongyao | 6 | platform | 12 | — | 2.2h | [教案](departments/02-zhongyao/10-zhongyao-fenxi-xue/video/教案.md) |
 | 中药药代动力学 | 02-zhongyao | 6 | platform | 8 | — | 1.3h | [教案](departments/02-zhongyao/11-zhongyao-yaodai-donglixue/video/教案.md) |
 | 道地药材与产地加工 | 02-zhongyao | 6 | platform | 8 | — | 1.4h | [教案](departments/02-zhongyao/12-daodi-yaocai/video/教案.md) |
 | 中成药与临床用药 | 02-zhongyao | 7 | platform | 10 | — | 1.6h | [教案](departments/02-zhongyao/13-zhongchengyao-linchuang/video/教案.md) |
 | 中药配伍与禁忌 | 02-zhongyao | 7 | platform | 8 | — | 1.5h | [教案](departments/02-zhongyao/14-peiwu-yu-jinji/video/教案.md) |
 | 中药新药研发 | 02-zhongyao | 8 | platform | 8 | — | 1.4h | [教案](departments/02-zhongyao/15-zhongyao-xinyao-yanfa/video/教案.md) |
-| 临床中药学 | 02-zhongyao | 7 | platform | 15 | — | 2.8h | [教案](departments/02-zhongyao/16-linchuang-zhongyaoxue/video/教案.md) |
-| 中药商品学 | 02-zhongyao | 8 | platform | 18 | — | 3.3h | [教案](departments/02-zhongyao/17-zhongyao-shangpin-xue/video/教案.md) |
-| 药事管理学 | 02-zhongyao | 7 | platform | 28 | — | 4.5h | [教案](departments/02-zhongyao/18-yaoshi-guanli-xue/video/教案.md) |
+| 临床中药学 | 02-zhongyao | 7 | platform | 15 | — | 3.2h | [教案](departments/02-zhongyao/16-linchuang-zhongyaoxue/video/教案.md) |
+| 中药商品学 | 02-zhongyao | 8 | platform | 18 | — | 3.4h | [教案](departments/02-zhongyao/17-zhongyao-shangpin-xue/video/教案.md) |
+| 药事管理学 | 02-zhongyao | 7 | platform | 28 | — | 6.7h | [教案](departments/02-zhongyao/18-yaoshi-guanli-xue/video/教案.md) |
 | 中药专业实践 | 02-zhongyao | 9 | platform | 6 | — | 1.0h | [教案](departments/02-zhongyao/19-zhongyao-zhuanye-shijian/video/教案.md) |
 | 中药毕业设计与知识移交 | 02-zhongyao | 10 | platform | 6 | — | 0.8h | [教案](departments/02-zhongyao/20-zhongyao-biye-sheji/video/教案.md) |
 | 中药毒理学 | 02-zhongyao | 6 | platform | 10 | — | 1.3h | [教案](departments/02-zhongyao/21-zhongyao-du-li-xue/video/教案.md) |
@@ -89,7 +89,6 @@
 | 中医正骨学 | 04-gushang | 6 | platform | 12 | — | 1.9h | [教案](departments/04-gushang/06-zhongyi-zhenggu-xue/video/教案.md) |
 | 中医筋伤学 | 04-gushang | 6 | platform | 10 | — | 1.7h | [教案](departments/04-gushang/07-zhongyi-jinshang-xue/video/教案.md) |
 | 骨伤科手法治疗学 | 04-gushang | 6 | platform | 10 | — | 1.6h | [教案](departments/04-gushang/08-gushang-shoufa-zhiliao/video/教案.md) |
-| 骨科影像诊断学 | 04-gushang | 6 | platform | 12 | — | 1.8h | [教案](departments/04-gushang/09-guke-yingxiang-zhenduan/video/教案.md) |
 | 脊柱病学 | 04-gushang | 7 | platform | 10 | — | 1.7h | [教案](departments/04-gushang/10-jizhu-bing-xue/video/教案.md) |
 | 关节病学 | 04-gushang | 7 | platform | 10 | — | 1.9h | [教案](departments/04-gushang/11-guanjie-bing-xue/video/教案.md) |
 | 骨质疏松与退行性疾病 | 04-gushang | 7 | platform | 8 | — | 1.4h | [教案](departments/04-gushang/12-guzhishusong-tuibian/video/教案.md) |
@@ -105,7 +104,6 @@
 | 中医养生学 | 05-huli | 3 | platform | 8 | — | 0.1h | [教案](departments/05-huli/05-zhongyi-yangsheng-xue/video/教案.md) |
 | 中医心理学 | 05-huli | 4 | platform | 8 | — | 0.1h | [教案](departments/05-huli/06-zhongyi-xinli-xue/video/教案.md) |
 | 内科护理学 | 05-huli | 5 | platform | 14 | — | 0.3h | [教案](departments/05-huli/07-neike-huli-xue/video/教案.md) |
-| 外科护理学 | 05-huli | 5 | platform | 14 | — | 0.2h | [教案](departments/05-huli/08-waike-huli-xue/video/教案.md) |
 | 妇产科护理学 | 05-huli | 6 | platform | 16 | — | 0.3h | [教案](departments/05-huli/09-fuchanke-huli-xue/video/教案.md) |
 | 儿科护理学 | 05-huli | 6 | platform | 15 | — | 0.3h | [教案](departments/05-huli/10-erke-huli-xue/video/教案.md) |
 | 社区护理学 | 05-huli | 6 | platform | 8 | — | 0.1h | [教案](departments/05-huli/11-shequ-huli-xue/video/教案.md) |
@@ -212,8 +210,8 @@
 | 01-zhongyi | 23 | 23 | 0 |
 | 02-zhongyao | 21 | 21 | 0 |
 | 03-zhenjiu | 22 | 22 | 0 |
-| 04-gushang | 17 | 17 | 0 |
-| 05-huli | 27 | 27 | 0 |
+| 04-gushang | 17 | 16 | 1 |
+| 05-huli | 27 | 26 | 1 |
 | 06-guanli | 26 | 26 | 0 |
 | 07-zhineng | 19 | 19 | 0 |
 | 08-wuguan | 17 | 17 | 0 |
