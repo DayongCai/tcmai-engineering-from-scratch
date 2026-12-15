@@ -67,7 +67,7 @@ function analyze() {
   const facts = [
     { label: '二级节', got: s.sections.length, want: 6 },
     { label: '表格', got: s.tableCount, want: 3 },
-    { label: '正文汉字', got: s.hanzi, want: 4308 },
+    { label: '正文汉字', got: s.hanzi, want: 5721 },
     { label: '四级行数', got: tableByHeader(s.tables, '级').rows.length, want: 4 },
     { label: '引文可核', got: q.ok, want: q.total },
     { label: 'quiz 题数', got: quiz.total, want: 6 },

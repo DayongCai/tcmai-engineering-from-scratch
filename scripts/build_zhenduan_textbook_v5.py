@@ -28,6 +28,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'standards', 'zhenduan', '底本.json')
 OUT = os.path.join(ROOT, 'textbooks', '01-zhongyi', '05-zhongyi-zhen-duan-xue')
+HAND = os.path.join(ROOT, 'standards', 'zhenduan', 'textbook-hand.json')
 HANZI = re.compile(r'[\u4e00-\u9fff]')
 
 
@@ -38,6 +39,15 @@ def hanzi(s):
 def load():
     with io.open(SRC, encoding='utf-8') as f:
         return json.load(f)
+
+
+def load_hand():
+    """可选手写层：本项目的讲义（判定层），非底本原文，生成器按章追加在源正文之后。
+    格式：{"chapters": {"5": {"section": "5.3 讲义：本章怎么讲", "markdown": "…"}}}"""
+    if not os.path.exists(HAND):
+        return {}
+    with io.open(HAND, encoding='utf-8') as f:
+        return json.load(f).get('chapters') or {}
 
 
 def header_no(name):
@@ -66,7 +76,7 @@ FIGURES = {
 }
 
 
-def render_chapter(ch, sha8):
+def render_chapter(ch, sha8, hand=None):
     L = []
     L.append('# 第 %s 章 · %s' % (ch['no'], ch['title']))
     L.append('')
@@ -102,6 +112,13 @@ def render_chapter(ch, sha8):
         L.append('![%s](figures/%s)' % (cap, svg))
         L.append('')
         L.append('> %s（源：`figures/%s.mmd`）' % (cap, svg[:-4]))
+    h = (hand or {}).get(str(ch['no']))
+    if h and h.get('markdown'):
+        L.append('')
+        L.append('## %s' % h.get('section', '%s.3 讲义：本章怎么讲' % ch['no']))
+        L.append('')
+        L.append(h['markdown'].strip())
+        L.append('')
     while L and L[-1] == '':
         L.pop()
     return '\n'.join(L) + '\n'
@@ -110,12 +127,13 @@ def render_chapter(ch, sha8):
 def main():
     check = '--check' in sys.argv
     doc = load()
+    hand = load_hand()
     sha8 = doc['source']['sha256'][:16]
     writes, same = 0, 0
     for ch in doc['chapters']:
         name = file_name(ch)
         path = os.path.join(OUT, name)
-        text = render_chapter(ch, sha8)
+        text = render_chapter(ch, sha8, hand)
         if check:
             if not os.path.exists(path):
                 print('MISSING', name)
