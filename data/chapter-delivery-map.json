@@ -1686,7 +1686,7 @@
       "n": 1,
       "slug": "sizhen-zonglun",
       "title": "第 1 章 · 四诊合参是一条原则，落到诊室才变成一张采集单",
-      "hanzi": 5607,
+      "hanzi": 7031,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/01-sizhen-zonglun/code/main.js",
@@ -1735,7 +1735,7 @@
       "n": 2,
       "slug": "wangzhen-shense",
       "title": "第 2 章 · 望诊的七个小节不是七个清单，是一条由整体到局部的读法",
-      "hanzi": 5519,
+      "hanzi": 6932,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/02-wangzhen-shense/code/main.js",
@@ -1784,7 +1784,7 @@
       "n": 3,
       "slug": "shezhen-tese",
       "title": "第 3 章 · 舌诊的全部判据都架在「怎么望」之上，方法错了后面全错",
-      "hanzi": 4756,
+      "hanzi": 7318,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/03-shezhen-tese/code/main.js",
@@ -2078,7 +2078,7 @@
       "n": 9,
       "slug": "qixue-bianzheng",
       "title": "第 9 章 · 气血津液与病因辨证：先分来路，再认载体",
-      "hanzi": 6469,
+      "hanzi": 7209,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/09-qixue-bianzheng/code/main.js",
@@ -2176,7 +2176,7 @@
       "n": 11,
       "slug": "zhenghou-guifan",
       "title": "第 11 章 · 证候规范化分两层：底本讲「怎么辨证」，命名与编码得另立一层",
-      "hanzi": 5266,
+      "hanzi": 6842,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/11-zhenghou-guifan/code/main.js",
@@ -2225,7 +2225,7 @@
       "n": 12,
       "slug": "zhenduan-wucha",
       "title": "第 12 章 · 诊断误差不生于判断力，生于病案里少写的那一栏",
-      "hanzi": 5910,
+      "hanzi": 6759,
       "deliver": {
         "code": {
           "path": "departments/01-zhongyi/05-zhongyi-zhen-duan-xue/chapters/12-zhenduan-wucha/code/main.js",

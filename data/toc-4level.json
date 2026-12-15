@@ -1,11 +1,11 @@
 {
   "note": "四级编码目录（课程→章→节→单元）。由 scripts/build_toc_4level.js 生成；authored=true 的科目为手写目录，脚本不覆盖，只校验章数。",
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-15",
   "totals": {
     "subjects": 188,
     "chapters": 2434,
-    "sections": 16624,
-    "units": 32722,
+    "sections": 16625,
+    "units": 32726,
     "authored": 3
   },
   "subjects": [
@@ -5000,9 +5000,32 @@
                   "title": "病案格式"
                 }
               ]
+            },
+            {
+              "code": "05.05.03",
+              "label": "5.3",
+              "title": "讲义：本章怎么讲",
+              "units": [
+                {
+                  "code": "05.05.03.01",
+                  "title": "讲什么"
+                },
+                {
+                  "code": "05.05.03.02",
+                  "title": "怎么推"
+                },
+                {
+                  "code": "05.05.03.03",
+                  "title": "常见错"
+                },
+                {
+                  "code": "05.05.03.04",
+                  "title": "带走什么"
+                }
+              ]
             }
           ],
-          "hz": 7830
+          "hz": 8707
         },
         {
           "code": "05.06",

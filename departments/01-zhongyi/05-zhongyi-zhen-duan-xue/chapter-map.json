@@ -15,7 +15,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 5607,
+      "chars": 7031,
       "citation": "底本第 1 章 1.2.1–1.2.3 三节共 3,690 字（948／1,104／1,638）。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -28,7 +28,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 5519,
+      "chars": 6932,
       "citation": "底本第 2 章望诊 2.1.1–2.1.7 七个小节共 18,341 字。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -40,7 +40,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 4756,
+      "chars": 7318,
       "citation": "底本第 2 章 2.1.8 望舌一节 12,284 字。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -112,7 +112,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 6469,
+      "chars": 7209,
       "citation": "引文一律标「教材·第4章·4.1.1」这一级 locator，逐字照录底本（含 OCR 讹字，如「燥性于燥」「吐血鲤血」，不校改）；底本断掉的地方如实标为断文，不接句、不补写。",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -136,7 +136,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 5266,
+      "chars": 6842,
       "citation": "底本层用教材·第5章·5.1.1（3,248 字）、5.1.2（301 字）、5.1.3（663 字），合计 4,212 字；项目层用 `standards/zhenduan/bzu.json`（38 行命名、26 条病证单元）、`standards/zhenduan/icd-align.json`（14 条带码条目的对账结果）、`standards/icd11/`（英文定义 2,394 条、中文名 1,120 条）。**两层各有出处，本章逐段标明：标「教材」的是底本原话，标「项目侧」的是本仓库的数据与判定，底本里没有对应章节，不得互相当作对方的话。**",
       "sourceType": "chapter-header",
       "headerDrops": []
@@ -149,7 +149,7 @@
       ],
       "outOfRange": [],
       "noTextbookCounterpart": false,
-      "chars": 5910,
+      "chars": 6759,
       "citation": "教材·第5章·5.2.1（1,084 字）、5.2.2（958 字）、5.2.3（202 字）、5.2.4（1,126 字），合计 3,370 字；教材·第6章·6.1.1 至 6.1.16 共 16 个症状、27,593 字。本章把误差来源逐条挂回这两处的具体要求，不引入底本之外的误差学分类。",
       "sourceType": "chapter-header",
       "headerDrops": []
