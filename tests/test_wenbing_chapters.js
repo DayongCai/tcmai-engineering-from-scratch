@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * tests/test_wenbing_chapters.js —— 温病学 10 章的「引文不许编」门
+ * tests/test_wenbing_chapters.js —— 温病学 11 章的「引文不许编」门
  *
  * 与 test_jingui_chapters.js 同构，但温病学多两条特有约束：
  *   · 三本书条号体系不同（條辨漢数字 / 溫熱論源页 id / 溫疫論段落号），
@@ -41,10 +41,10 @@ const test = (name, fn) => {
 
 const read = (slug, f) => fs.readFileSync(path.join(SUBJ, 'chapters', slug, f), 'utf8');
 
-console.log('\n温病学 10 章\n');
+console.log('\n温病学 11 章\n');
 
-test('10 章目录齐，每章 6 个文件齐', () => {
-  assert.strictEqual(chapters.length, 10);
+test('11 章目录齐，每章 6 个文件齐', () => {
+  assert.strictEqual(chapters.length, 11);
   for (const c of chapters) {
     const dir = path.join(SUBJ, 'chapters', c.slug);
     assert.ok(fs.existsSync(dir), `缺章节目录 ${c.slug}`);
@@ -161,7 +161,7 @@ test('每章代码能跑通（node --test 全过）且输出带临床边界声�
   assert.deepStrictEqual(bad, [], bad.join('; '));
 });
 
-test('chapters.json 的 10 章状态已从 📋 推进', () => {
+test('chapters.json 的 11 章状态已从 📋 推进', () => {
   const pending = chapters.filter((c) => c.status === '📋');
   assert.strictEqual(pending.length, 0, `仍有 ${pending.length} 章标 📋`);
 });

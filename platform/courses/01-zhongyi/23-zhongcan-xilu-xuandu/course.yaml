@@ -44,7 +44,7 @@ chapters:
     title: 石膏：被误读的不是剂量，是三个动作
     video: rendered
     estimate_minutes: 28.45      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-zheshi
     title: 赭石的六条特长里，只有一条是「重」

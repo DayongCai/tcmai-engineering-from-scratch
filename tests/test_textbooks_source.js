@@ -130,13 +130,30 @@ test('抽 6 章核对「源文 N 字」与实际复算字数一致', () => {
     assert.strictEqual(claimed, p.chapters[idx].chars, `${m.subject}/${last} 声明 ${claimed} ≠ 复算 ${p.chapters[idx].chars}`);
   }
 });
-test('meta.json 的 textbook.words = 账本字数（ROADMAP 读的是这个数）', () => {
-  for (const m of textbookEntries.slice(0, 10)) {
-    const metaPath = path.join(ROOT, 'departments', m.subject, 'meta.json');
-    const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
-    assert.strictEqual(meta.textbook.words, m.chars, `${m.subject} meta.words ${meta.textbook.words} ≠ ${m.chars}`);
-    assert.strictEqual(meta.textbook.chaptersWritten, m.chapters);
+test('meta.json 的 textbook.words ∈ {账本字数, 教材实测汉字} · chaptersWritten ∈ {账本, 含补章, 磁盘}', () => {
+  // 口径：导入层学科的 meta.words 记的是源表账本字数（= registry.m.chars）；
+  // 有判断层/补写的学科，meta.words 由 scripts/sync_textbook_meta_words.js 按磁盘实测回写
+  // （逐章 md 的 CJK 计数），与源表字数本来就不同——2026-12-03 判断层重写后 89/99 门是这一口径。
+  // 所以「等于其中之一」才算对；两个都不等才是漂移。（旧断言只认账本字数，会误报正常状态。）
+  const CJK = /[\u4e00-\u9fa5]/g;
+  const bad = [];
+  for (const m of textbookEntries) {
+    const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'departments', m.subject, 'meta.json'), 'utf8'));
+    const dir = path.join(TB, m.subject);
+    const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => /^\d+-第\d+章-.*\.md$/.test(f)) : [];
+    let hanzi = 0;
+    for (const f of files) hanzi += (fs.readFileSync(path.join(dir, f), 'utf8').match(CJK) || []).length;
+    const w = meta.textbook.words;
+    if (w !== m.chars && w !== hanzi) bad.push(`${m.subject} meta.words ${w}（账本 ${m.chars} / 实测 ${hanzi}）`);
+    // 章数口径各门不统一：导入层记源表章数（m.chapters），写了补章的记 m.chapters+补章，
+    // 个别门记磁盘章文件数。三者之一即算对，其余才算漂移。
+    const supp = supplementBySubject.get(m.subject) || 0;
+    const cs = meta.textbook.chaptersWritten;
+    if (![m.chapters, m.chapters + supp, files.length].includes(cs)) {
+      bad.push(`${m.subject} meta.chaptersWritten ${cs}（账本 ${m.chapters} / 含补章 ${m.chapters + supp} / 磁盘 ${files.length}）`);
+    }
   }
+  assert.deepStrictEqual(bad, [], `meta.textbook.words 与两个口径都不符：\n      ${bad.join('\n      ')}`);
 });
 
 console.log('\n[4] 不越权');

@@ -10705,7 +10705,8 @@
       "sheets": 27,
       "chapters": 14,
       "chars": 27465,
-      "status": "textbook",
+      "status": "manual",
+      "reason": "第 5 版扫描件底本改道（2026-12-12，standards/zhenduan/底本.json 6 章）；教材层由 python scripts/build_zhenduan_textbook_v5.py 生成，qhzy 工作簿（14 章 / 27,465 字）只作底本留档",
       "chapterTable": [
         {
           "n": 1,

@@ -86,7 +86,7 @@ chapters:
     title: 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型
     video: rendered
     estimate_minutes: 25.42      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-wenbing-shigang
     title: 温病学的历史不是人名表，是四次「入口」的更换

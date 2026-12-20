@@ -2342,7 +2342,7 @@
               "outputs": [
                 {
                   "kind": "prompt",
-                  "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/prompt-11-wenbing-shigang.md",
+                  "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/prompt-wenbing-shigang.md",
                   "title": "温病学的历史不是人名表，是四次「入口」的更换 · 提示词",
                   "description": null,
                   "chars": 929
@@ -7870,14 +7870,14 @@
                   "file": "departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/prompt-caiyao-zhijian.md",
                   "title": "五道闸算出 3.341 分：四道是常数，只有炮制在动 · 提示词",
                   "description": null,
-                  "chars": 1228
+                  "chars": 1244
                 },
                 {
                   "kind": "skill",
                   "file": "departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/skill-caiyao-zhijian.md",
                   "title": "五道闸算出 3.341 分：四道是常数，只有炮制在动",
                   "description": "五道闸算出 3.341 分：四道是常数，只有炮制在动——按「五章 26 节 4,266 字：五道闸都写在「类」上，不写在「味」上 → 五道闸的通过率：0.0%、36.6%、99.3%、99.3%、99.0% → 341 分不是「67% 完成度」：280 味的得分就是「3 加炮制闸」 → 剂量：26 个上界档、0.004g 到 120g，而 76.3% 落在 6–15g」走一遍本章判据",
-                  "chars": 1118
+                  "chars": 1134
                 }
               ]
             },
@@ -57860,7 +57860,7 @@
       "chapter": "11-wenbing-shigang",
       "chapterTitle": "第 11 章 · 温病学的历史不是人名表，是四次「入口」的更换",
       "kind": "prompt",
-      "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/prompt-11-wenbing-shigang.md",
+      "file": "departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/prompt-wenbing-shigang.md",
       "title": "温病学的历史不是人名表，是四次「入口」的更换 · 提示词",
       "name": null,
       "description": null,
@@ -63925,7 +63925,7 @@
       "name": null,
       "description": null,
       "version": null,
-      "chars": 1228
+      "chars": 1244
     },
     {
       "dept": "中药系",
@@ -63940,7 +63940,7 @@
       "name": "caiyao-zhijian",
       "description": "五道闸算出 3.341 分：四道是常数，只有炮制在动——按「五章 26 节 4,266 字：五道闸都写在「类」上，不写在「味」上 → 五道闸的通过率：0.0%、36.6%、99.3%、99.3%、99.0% → 341 分不是「67% 完成度」：280 味的得分就是「3 加炮制闸」 → 剂量：26 个上界档、0.004g 到 120g，而 76.3% 落在 6–15g」走一遍本章判据",
       "version": "2.0.0",
-      "chars": 1118
+      "chars": 1134
     },
     {
       "dept": "中药系",

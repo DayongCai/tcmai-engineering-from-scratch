@@ -443,26 +443,26 @@
 |------|------|------|
 | 中医基础理论 `01-zhongyi/01-zhongyi-jichu-lilun` | `meta-disk-mismatch`, `registry-disk-chapters` | 源表 12 章 → 磁盘 13 章（+1）；meta 12 章 ≠ 磁盘 13 章 |
 | 医古文 `01-zhongyi/02-yi-gu-wen` | `registry-meta-chars` | 源表 172,023 字 → meta 169,340 字（-2,683） |
-| 中国医学史 `01-zhongyi/03-zhongguo-yixue-shi` | `registry-meta-chars` | 源表 113,628 字 → meta 132,319 字（+18,691） |
-| 中医诊断学 `01-zhongyi/05-zhongyi-zhen-duan-xue` | `chapters-short`, `registry-disk-chapters`, `registry-meta-chars` | 源表 14 章 → 磁盘 6 章（-8）；源表 27,465 字 → meta 200,813 字（+173,348）；教材 6 章 < 教学计划 12 章 |
-| 内经选读 `01-zhongyi/06-neijing-xuandu` | `registry-meta-chars` | 源表 214,136 字 → meta 268,243 字（+54,107） |
-| 伤寒论 `01-zhongyi/07-shanghanlun` | `registry-disk-chapters`, `registry-meta-chars` | 源表 10 章 → 磁盘 12 章（+2）；源表 118,973 字 → meta 124,942 字（+5,969） |
+| 中国医学史 `01-zhongyi/03-zhongguo-yixue-shi` | `registry-meta-chars` | 源表 113,628 字 → meta 134,767 字（+21,139） |
+| 中医诊断学 `01-zhongyi/05-zhongyi-zhen-duan-xue` | `chapters-short`, `registry-disk-chapters`, `registry-meta-chars`, `manual-source` | 源表 14 章 → 磁盘 6 章（-8）；源表 27,465 字 → meta 200,813 字（+173,348）；教材 6 章 < 教学计划 12 章；registry status=manual：人工整理层，非纯抽取 |
+| 内经选读 `01-zhongyi/06-neijing-xuandu` | `registry-meta-chars` | 源表 214,136 字 → meta 299,190 字（+85,054） |
+| 伤寒论 `01-zhongyi/07-shanghanlun` | `registry-disk-chapters`, `registry-meta-chars` | 源表 10 章 → 磁盘 12 章（+2）；源表 118,973 字 → meta 143,941 字（+24,968） |
 | 温病学 `01-zhongyi/09-wenbing-xue` | `registry-meta-chars` | 源表 231,982 字 → meta 227,917 字（-4,065） |
-| 中医内科学 `01-zhongyi/10-zhongyi-neike-xue` | `registry-disk-chapters`, `registry-meta-chars` | 源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 380,927 字（-24,653） |
+| 中医内科学 `01-zhongyi/10-zhongyi-neike-xue` | `registry-disk-chapters`, `registry-meta-chars` | 源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 393,366 字（-12,214） |
 | 中医外科学 `01-zhongyi/11-zhongyi-waike-xue` | `registry-meta-chars` | 源表 298,235 字 → meta 279,933 字（-18,302） |
 | 中医妇科学 `01-zhongyi/12-zhongyi-fuke-xue` | `registry-meta-chars` | 源表 288,344 字 → meta 276,571 字（-11,773） |
 | 中医儿科学 `01-zhongyi/13-zhongyi-erke-xue` | `registry-meta-chars` | 源表 275,093 字 → meta 266,011 字（-9,082） |
 | 中医证候学 `01-zhongyi/14-zhongyi-zhenghou-xue` | `chapters-short` | 教材 12 章 < 教学计划 27 章 |
 | 中医各家学说 `01-zhongyi/15-zhongyi-gejia-xueshuo` | `registry-meta-chars` | 源表 397,230 字 → meta 385,313 字（-11,917） |
-| 中医哲学史 `01-zhongyi/16-zhongyi-zhexue-shi` | `registry-meta-chars` | 源表 29,208 字 → meta 45,312 字（+16,104） |
+| 中医哲学史 `01-zhongyi/16-zhongyi-zhexue-shi` | `registry-meta-chars` | 源表 29,208 字 → meta 66,763 字（+37,555） |
 | 中医急诊学 `01-zhongyi/17-zhongyi-jizhen-xue` | `registry-meta-chars` | 源表 179,742 字 → meta 179,082 字（-660） |
 | 中医骨病学 `01-zhongyi/18-zhongyi-gubing-xue` | `registry-meta-chars` | 源表 179,266 字 → meta 180,001 字（+735） |
 | 中医老年病学 `01-zhongyi/19-zhongyi-laonianbing-xue` | `registry-meta-chars` | 源表 227,188 字 → meta 218,451 字（-8,737） |
 | 中医精神病学 `01-zhongyi/20-zhongyi-jingshenbing-xue` | `registry-meta-chars` | 源表 181,695 字 → meta 185,068 字（+3,373） |
 | 医学衷中参西录选读 `01-zhongyi/23-zhongcan-xilu-xuandu` | `meta-disk-mismatch` | meta 10 章 ≠ 磁盘 11 章 |
-| 中药学 `02-zhongyao/01-zhongyaoxue` | `registry-meta-chars` | 源表 76,577 字 → meta 145,781 字（+69,204） |
+| 中药学 `02-zhongyao/01-zhongyaoxue` | `registry-meta-chars` | 源表 76,577 字 → meta 267,050 字（+190,473） |
 | 药用植物学 `02-zhongyao/02-yaoyong-zhiwu-xue` | `registry-meta-chars` | 源表 216,378 字 → meta 227,166 字（+10,788） |
-| 方剂学 `02-zhongyao/03-fangjixue` | `registry-meta-chars` | 源表 435,341 字 → meta 437,035 字（+1,694） |
+| 方剂学 `02-zhongyao/03-fangjixue` | `registry-meta-chars` | 源表 435,341 字 → meta 438,353 字（+3,012） |
 | 中药资源学 `02-zhongyao/04-zhongyao-ziyuan-xue` | `registry-meta-chars` | 源表 180,284 字 → meta 212,306 字（+32,022） |
 | 中药药剂学 `02-zhongyao/09-zhongyao-yaoji-xue` | `registry-meta-chars` | 源表 237,388 字 → meta 242,265 字（+4,877） |
 | 中药药代动力学 `02-zhongyao/11-zhongyao-yaodai-donglixue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
@@ -471,14 +471,14 @@
 | 中药配伍与禁忌 `02-zhongyao/14-peiwu-yu-jinji` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 临床中药学 `02-zhongyao/16-linchuang-zhongyaoxue` | `registry-meta-chars` | 源表 384,621 字 → meta 369,432 字（-15,189） |
 | 药事管理学 `02-zhongyao/18-yaoshi-guanli-xue` | `registry-meta-chars`, `chapters-short-decided` | 源表 414,676 字 → meta 429,647 字（+14,971）；教材 20 章 < 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存） |
-| 经络学 `03-zhenjiu/01-jingluo-xue` | `registry-meta-chars` | 源表 137,091 字 → meta 166,169 字（+29,078） |
+| 经络学 `03-zhenjiu/01-jingluo-xue` | `registry-meta-chars` | 源表 137,091 字 → meta 181,994 字（+44,903） |
 | 腧穴学 `03-zhenjiu/02-shuxue-xue` | `registry-meta-chars` | 源表 129,572 字 → meta 167,235 字（+37,663） |
 | 针灸医籍选 `03-zhenjiu/03-zhenjiu-yiji-xuan` | `registry-meta-chars` | 源表 208,975 字 → meta 202,375 字（-6,600） |
 | 中医气功学 `03-zhenjiu/04-qigong-xue` | `registry-meta-chars` | 源表 234,816 字 → meta 246,032 字（+11,216） |
 | 推拿学 `03-zhenjiu/05-tuina-xue` | `registry-meta-chars` | 源表 236,476 字 → meta 232,665 字（-3,811） |
 | 推拿手法学 `03-zhenjiu/06-tuina-shoufa-xue` | `registry-meta-chars` | 源表 294,823 字 → meta 289,453 字（-5,370） |
 | 刺法灸法学 `03-zhenjiu/07-cifa-jiufa-xue` | `registry-meta-chars` | 源表 234,469 字 → meta 236,205 字（+1,736） |
-| 针灸治疗学 `03-zhenjiu/08-zhenjiu-zhiliao-xue` | `registry-meta-chars` | 源表 187,992 字 → meta 196,173 字（+8,181） |
+| 针灸治疗学 `03-zhenjiu/08-zhenjiu-zhiliao-xue` | `registry-meta-chars` | 源表 187,992 字 → meta 207,050 字（+19,058） |
 | 康复医学基础 `03-zhenjiu/09-kangfu-yixue-jichu` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 实验针灸学 `03-zhenjiu/10-shiyan-zhenjiu-xue` | `registry-meta-chars` | 源表 229,401 字 → meta 246,124 字（+16,723） |
 | 物理治疗与运动康复 `03-zhenjiu/11-wuli-zhiliao` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
@@ -488,9 +488,9 @@
 | 中医康复学 `03-zhenjiu/15-zhongyi-kangfu-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 针灸学 `03-zhenjiu/16-zhenjiu-xue` | `registry-meta-chars` | 源表 342,303 字 → meta 371,136 字（+28,833） |
 | 各家针灸学说 `03-zhenjiu/17-gejia-zhenjiu-xueshuo` | `registry-meta-chars` | 源表 167,166 字 → meta 183,338 字（+16,172） |
-| 推拿功法学 `03-zhenjiu/18-tuina-gongfa-xue` | `registry-meta-chars` | 源表 111,893 字 → meta 122,604 字（+10,711） |
+| 推拿功法学 `03-zhenjiu/18-tuina-gongfa-xue` | `registry-meta-chars` | 源表 111,893 字 → meta 127,002 字（+15,109） |
 | 推拿治疗学 `03-zhenjiu/19-tuina-zhiliao-xue` | `registry-meta-chars` | 源表 176,070 字 → meta 189,672 字（+13,602） |
-| 小儿推拿学 `03-zhenjiu/20-xiaoer-tuina-xue` | `registry-meta-chars` | 源表 173,455 字 → meta 173,747 字（+292） |
+| 小儿推拿学 `03-zhenjiu/20-xiaoer-tuina-xue` | `registry-meta-chars` | 源表 173,455 字 → meta 176,040 字（+2,585） |
 | 中医运动学 `04-gushang/01-zhongyi-yundong-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 骨伤解剖学 `04-gushang/02-yao-shang-jiepou` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 中医骨伤科学基础 `04-gushang/03-gushang-kexue-jichu` | `registry-meta-chars` | 源表 370,455 字 → meta 350,831 字（-19,624） |
@@ -550,7 +550,7 @@
 | 中医健康管理 `06-guanli/24-zhongyi-jiankang-guanli` | `registry-meta-chars` | 源表 361,730 字 → meta 379,684 字（+17,954） |
 | 医学人工智能导论 `07-zhineng/01-yixue-rengong-zhineng-daolun` | `meta-disk-mismatch`, `registry-disk-chapters` | 源表 0 章 → 磁盘 8 章（+8）；meta 0 章 ≠ 磁盘 8 章 |
 | 中医软件架构学 `07-zhineng/02-zhongyi-ruanjian-jiagou-xue` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
-| 中医智能设备与可穿戴设备 `07-zhineng/03-zhongyi-zhineng-shebei` | `registry-meta-chars` | 源表 12,224 字 → meta 112,960 字（+100,736） |
+| 中医智能设备与可穿戴设备 `07-zhineng/03-zhongyi-zhineng-shebei` | `registry-meta-chars` | 源表 12,224 字 → meta 222,930 字（+210,706） |
 | 中医自然语言处理 `07-zhineng/04-zhongyi-ziran-yuyan-chuli` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 中医知识树 `07-zhineng/05-zhongyi-zhishi-tupu` | `registry-meta-chars`, `manual-source` | 源表 11,351 字 → meta 43,671 字（+32,320）；registry status=manual：人工整理层，非纯抽取 |
 | 中医智能辨证系统 `07-zhineng/06-zhongyi-zhineng-bianzheng` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
@@ -563,7 +563,7 @@
 | 中医多模态数据融合 `07-zhineng/13-zhongyi-duomotai-ronghe` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |
 | 医学数据安全与隐私保护 `07-zhineng/14-yixue-shuju-anquan-yinsi` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
 | 中医AI伦理与治理 `07-zhineng/15-zhongyi-ai-lunli-zhili` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 8 章 |
-| 机器学习 `07-zhineng/16-jiqi-xuexi` | `registry-meta-chars` | 源表 216,088 字 → meta 101,848 字（-114,240） |
+| 机器学习 `07-zhineng/16-jiqi-xuexi` | `registry-meta-chars` | 源表 216,088 字 → meta 163,077 字（-53,011） |
 | 中医眼科学 `08-wuguan/06-zhongyi-yanke-xue` | `registry-meta-chars` | 源表 171,982 字 → meta 178,602 字（+6,620） |
 | 中医耳鼻喉科学 `08-wuguan/07-zhongyi-erbihou-xue` | `registry-meta-chars` | 源表 225,114 字 → meta 223,390 字（-1,724） |
 | 口腔颌面外科学 `08-wuguan/11-kouqiang-hemian-waike` | `meta-disk-mismatch` | meta 0 章 ≠ 磁盘 10 章 |

@@ -10,22 +10,22 @@
 | 成片齐（rendered） | **2173** |
 | 部分（partial） | 0 |
 | 无（missing） | 0 |
-| 实测时长合计 | 603:25（603.4 小时） |
-| 成片字节合计 | 56.70 GB |
+| 实测时长合计 | 604:04（604.1 小时） |
+| 成片字节合计 | 56.75 GB |
 
 ## 逐课
 
 | 课程 | 院系 | 学期 | 章 | rendered | partial | missing | 实测时长 | 字节 |
 |---|---|--:|--:|--:|--:|--:|--:|--:|
-| 中医基础理论 `01-zhongyi/01-zhongyi-jichu-lilun` | 01-zhongyi | 1 | 10 | 10 | 0 | 0 | 0:48 | 91 MB |
+| 中医基础理论 `01-zhongyi/01-zhongyi-jichu-lilun` | 01-zhongyi | 1 | 10 | 10 | 0 | 0 | 0:51 | 98 MB |
 | 医古文 `01-zhongyi/02-yi-gu-wen` | 01-zhongyi | 1 | 8 | 8 | 0 | 0 | 2:37 | 246 MB |
-| 中国医学史 `01-zhongyi/03-zhongguo-yixue-shi` | 01-zhongyi | 1 | 8 | 8 | 0 | 0 | 2:52 | 282 MB |
+| 中国医学史 `01-zhongyi/03-zhongguo-yixue-shi` | 01-zhongyi | 1 | 8 | 8 | 0 | 0 | 2:56 | 288 MB |
 | 中医体质学 `01-zhongyi/04-zhongyi-tizhi-xue` | 01-zhongyi | 4 | 8 | 8 | 0 | 0 | 1:59 | 191 MB |
 | 中医诊断学 `01-zhongyi/05-zhongyi-zhen-duan-xue` | 01-zhongyi | 3 | 12 | 12 | 0 | 0 | 4:58 | 466 MB |
 | 内经选读 `01-zhongyi/06-neijing-xuandu` | 01-zhongyi | 3 | 10 | 10 | 0 | 0 | 1:04 | 104 MB |
 | 伤寒论 `01-zhongyi/07-shanghanlun` | 01-zhongyi | 4 | 12 | 12 | 0 | 0 | 1:28 | 143 MB |
 | 金匮要略 `01-zhongyi/08-jingui-yaolue` | 01-zhongyi | 5 | 24 | 24 | 0 | 0 | 7:09 | 632 MB |
-| 温病学 `01-zhongyi/09-wenbing-xue` | 01-zhongyi | 5 | 11 | 11 | 0 | 0 | 1:26 | 126 MB |
+| 温病学 `01-zhongyi/09-wenbing-xue` | 01-zhongyi | 5 | 11 | 11 | 0 | 0 | 1:43 | 152 MB |
 | 中医内科学 `01-zhongyi/10-zhongyi-neike-xue` | 01-zhongyi | 5 | 14 | 14 | 0 | 0 | 2:53 | 250 MB |
 | 中医外科学 `01-zhongyi/11-zhongyi-waike-xue` | 01-zhongyi | 6 | 13 | 13 | 0 | 0 | 4:26 | 428 MB |
 | 中医妇科学 `01-zhongyi/12-zhongyi-fuke-xue` | 01-zhongyi | 6 | 13 | 13 | 0 | 0 | 3:58 | 353 MB |
@@ -39,7 +39,7 @@
 | 中医精神病学 `01-zhongyi/20-zhongyi-jingshenbing-xue` | 01-zhongyi | 8 | 12 | 12 | 0 | 0 | 4:34 | 428 MB |
 | 中医临床轮转 `01-zhongyi/21-zhongyi-linchuang-lunzhuan` | 01-zhongyi | 9 | 6 | 6 | 0 | 0 | 0:32 | 46 MB |
 | 中医毕业设计与知识移交 `01-zhongyi/22-zhongyi-biye-sheji` | 01-zhongyi | 10 | 28 | 28 | 0 | 0 | 3:06 | 268 MB |
-| 医学衷中参西录选读 `01-zhongyi/23-zhongcan-xilu-xuandu` | 01-zhongyi | 8 | 10 | 10 | 0 | 0 | 3:48 | 357 MB |
+| 医学衷中参西录选读 `01-zhongyi/23-zhongcan-xilu-xuandu` | 01-zhongyi | 8 | 10 | 10 | 0 | 0 | 3:54 | 367 MB |
 | 中药学 `02-zhongyao/01-zhongyaoxue` | 02-zhongyao | 2 | 14 | 14 | 0 | 0 | 2:02 | 200 MB |
 | 药用植物学 `02-zhongyao/02-yaoyong-zhiwu-xue` | 02-zhongyao | 2 | 9 | 9 | 0 | 0 | 1:24 | 142 MB |
 | 方剂学 `02-zhongyao/03-fangjixue` | 02-zhongyao | 3 | 15 | 15 | 0 | 0 | 2:46 | 261 MB |
@@ -159,7 +159,7 @@
 | 中医自然语言处理 `07-zhineng/04-zhongyi-ziran-yuyan-chuli` | 07-zhineng | 5 | 10 | 10 | 0 | 0 | 3:47 | 363 MB |
 | 中医知识树 `07-zhineng/05-zhongyi-zhishi-tupu` | 07-zhineng | 5 | 6 | 6 | 0 | 0 | 2:05 | 193 MB |
 | 中医智能辨证系统 `07-zhineng/06-zhongyi-zhineng-bianzheng` | 07-zhineng | 6 | 10 | 10 | 0 | 0 | 3:20 | 317 MB |
-| 医学图像处理与舌诊客观化 `07-zhineng/07-yixue-tuxiang-shezhen` | 07-zhineng | 6 | 10 | 10 | 0 | 0 | 4:13 | 404 MB |
+| 医学图像处理与舌诊客观化 `07-zhineng/07-yixue-tuxiang-shezhen` | 07-zhineng | 6 | 10 | 10 | 0 | 0 | 4:17 | 410 MB |
 | 脉诊客观化与信号处理 `07-zhineng/08-maizhen-keguanhua` | 07-zhineng | 6 | 10 | 10 | 0 | 0 | 4:16 | 416 MB |
 | 中医大数据分析 `07-zhineng/09-zhongyi-dashuju-fenxi` | 07-zhineng | 6 | 8 | 8 | 0 | 0 | 3:16 | 312 MB |
 | 大语言模型与中医智能体 `07-zhineng/10-llm-yu-zhongyi-zhinengti` | 07-zhineng | 7 | 12 | 12 | 0 | 0 | 4:35 | 443 MB |
@@ -168,7 +168,7 @@
 | 中医多模态数据融合 `07-zhineng/13-zhongyi-duomotai-ronghe` | 07-zhineng | 7 | 10 | 10 | 0 | 0 | 3:25 | 313 MB |
 | 医学数据安全与隐私保护 `07-zhineng/14-yixue-shuju-anquan-yinsi` | 07-zhineng | 8 | 8 | 8 | 0 | 0 | 3:06 | 298 MB |
 | 中医AI伦理与治理 `07-zhineng/15-zhongyi-ai-lunli-zhili` | 07-zhineng | 8 | 8 | 8 | 0 | 0 | 3:01 | 299 MB |
-| 机器学习 `07-zhineng/16-jiqi-xuexi` | 07-zhineng | 4 | 16 | 16 | 0 | 0 | 6:29 | 597 MB |
+| 机器学习 `07-zhineng/16-jiqi-xuexi` | 07-zhineng | 4 | 16 | 16 | 0 | 0 | 6:32 | 601 MB |
 | 中医信息学 `07-zhineng/17-zhongyi-xinxi-xue` | 07-zhineng | 6 | 6 | 6 | 0 | 0 | 2:11 | 206 MB |
 | 工程实践与系统交付 `07-zhineng/18-zhineng-gongcheng-shijian` | 07-zhineng | 9 | 6 | 6 | 0 | 0 | 0:50 | 72 MB |
 | 智能系毕业设计与知识移交 `07-zhineng/19-zhineng-biye-sheji` | 07-zhineng | 10 | 6 | 6 | 0 | 0 | 0:40 | 58 MB |

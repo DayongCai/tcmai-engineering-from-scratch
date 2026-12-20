@@ -1203,7 +1203,7 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 温病学的历史不是人名表，是四次「入口」的更换 · 提示词 | — | 929 | [`prompt-11-wenbing-shigang.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/prompt-11-wenbing-shigang.md) |
+| prompt | 温病学的历史不是人名表，是四次「入口」的更换 · 提示词 | — | 929 | [`prompt-wenbing-shigang.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/prompt-wenbing-shigang.md) |
 | skill | 温病学的历史不是人名表，是四次「入口」的更换 | 温病学的历史不是人名表，是四次「入口」的更换——按「先讲清数据来源 → 核心概念 → BUILD IT：从零实现」走一遍本章判据 | 822 | [`skill-wenbing-shigang.md`](../departments/01-zhongyi/09-wenbing-xue/chapters/11-wenbing-shigang/outputs/skill-wenbing-shigang.md) |
 
 ### 中医内科学
@@ -3277,8 +3277,8 @@
 
 | 类型 | 标题 | 说明 | 字数 | 文件 |
 | --- | --- | --- | :-: | --- |
-| prompt | 五道闸算出 3.341 分：四道是常数，只有炮制在动 · 提示词 | — | 1228 | [`prompt-caiyao-zhijian.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/prompt-caiyao-zhijian.md) |
-| skill | 五道闸算出 3.341 分：四道是常数，只有炮制在动 | 五道闸算出 3.341 分：四道是常数，只有炮制在动——按「五章 26 节 4,266 字：五道闸都写在「类」上，不写在「味」上 → 五道闸的通过率：0.0%、36.6%、99.3%、99.3%、99.0% → 341 分不是「67% 完成度」：280 味的得分就是「3 加炮制闸」 → 剂量：26 个上界档、0.004g 到 120g，而 76.3% 落在 6–15g」走一遍本章判据 | 1118 | [`skill-caiyao-zhijian.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/skill-caiyao-zhijian.md) |
+| prompt | 五道闸算出 3.341 分：四道是常数，只有炮制在动 · 提示词 | — | 1244 | [`prompt-caiyao-zhijian.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/prompt-caiyao-zhijian.md) |
+| skill | 五道闸算出 3.341 分：四道是常数，只有炮制在动 | 五道闸算出 3.341 分：四道是常数，只有炮制在动——按「五章 26 节 4,266 字：五道闸都写在「类」上，不写在「味」上 → 五道闸的通过率：0.0%、36.6%、99.3%、99.3%、99.0% → 341 分不是「67% 完成度」：280 味的得分就是「3 加炮制闸」 → 剂量：26 个上界档、0.004g 到 120g，而 76.3% 落在 6–15g」走一遍本章判据 | 1134 | [`skill-caiyao-zhijian.md`](../departments/02-zhongyao/01-zhongyaoxue/chapters/13-caiyao-zhijian/outputs/skill-caiyao-zhijian.md) |
 
 #### 第 14 章 · 12 味毒药的分界不在毒性等级，在给药途径
 

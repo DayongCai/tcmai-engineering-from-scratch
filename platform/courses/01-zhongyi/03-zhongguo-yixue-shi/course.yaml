@@ -38,7 +38,7 @@ chapters:
     title: 起源不是某个人的发明：四类证据各只答得上一半
     video: rendered
     estimate_minutes: 28.80      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-chunqiu-qinhan
     title: 奠基不是几位圣人写成的：出土文献把「作者」换成了「层积」

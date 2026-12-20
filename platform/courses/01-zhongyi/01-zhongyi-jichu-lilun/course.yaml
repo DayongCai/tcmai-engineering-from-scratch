@@ -32,7 +32,7 @@ chapters:
     title: 阴阳不是两个筐，而是一条能反向追问的偏向轴
     video: rendered
     estimate_minutes: 26.37      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 5.51      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 8.68      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-wu-xing-duo-fenlei
     title: 五行是一张十根边的约束网，不是一个分成五份的筐
