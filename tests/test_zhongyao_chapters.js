@@ -147,11 +147,16 @@ test('6. outputs 与 skill frontmatter', () => {
 });
 
 test('7. 章内单测可跑并打印教学边界', () => {
+  // 本套自己也可能在 `node --test` 里跑（tests/run_all.js）：子进程再跑 `node --test`
+  // 会继承 NODE_TEST_CONTEXT，node 直接打印「run() is being called recursively…」并跳过所有文件，
+  // stdout 里便没有「# fail 0」——实测会误报「单测有失败」。剥掉该变量即可。
+  const childEnv = { ...process.env };
+  delete childEnv.NODE_TEST_CONTEXT;
   for (const c of chaptersJson().chapters) {
     const dir = path.join(DIR, c.slug);
-    const out = execFileSync('node', ['--test', 'code/main.test.js'], { cwd: dir, encoding: 'utf8' });
+    const out = execFileSync('node', ['--test', 'code/main.test.js'], { cwd: dir, encoding: 'utf8', env: childEnv });
     assert.ok(/# fail 0/.test(out), `${c.slug} 单测有失败`);
-    const run = execFileSync('node', ['code/main.js'], { cwd: dir, encoding: 'utf8' });
+    const run = execFileSync('node', ['code/main.js'], { cwd: dir, encoding: 'utf8', env: childEnv });
     const last = run.trim().split('\n').filter(Boolean).pop();
     assert.ok(/教学边界/.test(last) && /不构成/.test(last), `${c.slug} 最后一行不是教学边界声明：${last}`);
   }

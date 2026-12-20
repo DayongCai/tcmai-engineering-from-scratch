@@ -8,8 +8,8 @@
     "rendered": 2173,
     "partial": 0,
     "missing": 0,
-    "durationSec": 2172318.59,
-    "bytes": 60876157323
+    "durationSec": 2174664.62,
+    "bytes": 60939669969
   },
   "courses": [
     {
@@ -21,8 +21,8 @@
       "rendered": 10,
       "partial": 0,
       "missing": 0,
-      "durationSec": 2851.15,
-      "bytes": 95330572,
+      "durationSec": 3041.31,
+      "bytes": 103238120,
       "items": [
         {
           "slug": "01-yin-yang-er-fenlei",
@@ -34,8 +34,8 @@
           "audio": 11,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 330.68,
-          "bytes": 9797492,
+          "durationSec": 520.84,
+          "bytes": 17705040,
           "status": "rendered"
         },
         {
@@ -301,8 +301,8 @@
       "rendered": 8,
       "partial": 0,
       "missing": 0,
-      "durationSec": 10319.88,
-      "bytes": 295619314,
+      "durationSec": 10571.12,
+      "bytes": 302417286,
       "items": [
         {
           "slug": "01-xulun",
@@ -328,8 +328,8 @@
           "audio": 11,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 1201.99,
-          "bytes": 35089189,
+          "durationSec": 1453.23,
+          "bytes": 41887161,
           "status": "rendered"
         },
         {
@@ -1421,8 +1421,8 @@
       "rendered": 11,
       "partial": 0,
       "missing": 0,
-      "durationSec": 5140.97,
-      "bytes": 132066210,
+      "durationSec": 6201.5,
+      "bytes": 159156466,
       "items": [
         {
           "slug": "01-wenbing-fanwei",
@@ -1560,8 +1560,8 @@
           "audio": 10,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 674.18,
-          "bytes": 17492485,
+          "durationSec": 1734.71,
+          "bytes": 44580858,
           "status": "rendered"
         },
         {
@@ -1575,7 +1575,7 @@
           "subtitles": true,
           "mp4": true,
           "durationSec": 492.82,
-          "bytes": 13131919,
+          "bytes": 13133802,
           "status": "rendered"
         }
       ]
@@ -4277,8 +4277,8 @@
       "rendered": 10,
       "partial": 0,
       "missing": 0,
-      "durationSec": 13686.74,
-      "bytes": 374717406,
+      "durationSec": 14067.58,
+      "bytes": 384563527,
       "items": [
         {
           "slug": "01-quanshu-dufa",
@@ -4318,8 +4318,8 @@
           "audio": 11,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 1243.77,
-          "bytes": 34494423,
+          "durationSec": 1624.61,
+          "bytes": 44340544,
           "status": "rendered"
         },
         {
@@ -24381,8 +24381,8 @@
       "rendered": 10,
       "partial": 0,
       "missing": 0,
-      "durationSec": 15172.84,
-      "bytes": 423274080,
+      "durationSec": 15432.91,
+      "bytes": 430298223,
       "items": [
         {
           "slug": "01-img1",
@@ -24422,8 +24422,8 @@
           "audio": 11,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 1403.15,
-          "bytes": 39863740,
+          "durationSec": 1688.23,
+          "bytes": 47398444,
           "status": "rendered"
         },
         {
@@ -24464,8 +24464,8 @@
           "audio": 11,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 1666.43,
-          "bytes": 45702964,
+          "durationSec": 1641.42,
+          "bytes": 45192403,
           "status": "rendered"
         },
         {
@@ -24689,8 +24689,8 @@
       "rendered": 8,
       "partial": 0,
       "missing": 0,
-      "durationSec": 11786.87,
-      "bytes": 327009444,
+      "durationSec": 11787.28,
+      "bytes": 327147544,
       "items": [
         {
           "slug": "01-s1",
@@ -24716,8 +24716,8 @@
           "audio": 11,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 1493.12,
-          "bytes": 42064657,
+          "durationSec": 1493.53,
+          "bytes": 42202757,
           "status": "rendered"
         },
         {
@@ -25655,8 +25655,8 @@
       "rendered": 16,
       "partial": 0,
       "missing": 0,
-      "durationSec": 23332.6,
-      "bytes": 625738281,
+      "durationSec": 23535.38,
+      "bytes": 630446787,
       "items": [
         {
           "slug": "01-xulun",
@@ -25668,8 +25668,8 @@
           "audio": 11,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 1255.82,
-          "bytes": 32602147,
+          "durationSec": 1460.02,
+          "bytes": 37328178,
           "status": "rendered"
         },
         {
@@ -25878,8 +25878,8 @@
           "audio": 13,
           "subtitles": true,
           "mp4": true,
-          "durationSec": 1478.42,
-          "bytes": 39453894,
+          "durationSec": 1477,
+          "bytes": 39436369,
           "status": "rendered"
         }
       ]

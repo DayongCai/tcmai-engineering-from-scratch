@@ -31,8 +31,8 @@ chapters:
   - slug: 01-xulun
     title: 泛化不是模型的属性，是数据与假设的私下约定
     video: rendered
-    estimate_minutes: 26.30      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.7      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.33      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-moxing-pinggu-yu-xuanze
     title: 你报的那个数字，可能只是抽样噪声的形状

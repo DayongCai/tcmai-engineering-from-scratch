@@ -45,7 +45,7 @@
     "chapters": 2446,
     "hanzi": 41335322,
     "nonWs": 50565755,
-    "metaWords": 36241680,
+    "metaWords": 36655143,
     "registryChapters": 1621,
     "registryChars": 28596788,
     "registryFiles": 100,
@@ -297,7 +297,7 @@
             "hanzi": 134767,
             "nonWs": 165334,
             "metaChapters": 12,
-            "metaWords": 132319,
+            "metaWords": 134767,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -403,7 +403,7 @@
               "sha256": "051d830a627c04cfd6e684f76537c19c691b63590fe3c0ca6bd3efa3ab9c5355",
               "chapters": 14,
               "chars": 27465,
-              "status": "textbook"
+              "status": "manual"
             }
           },
           "schedule": {
@@ -422,7 +422,8 @@
           "flags": [
             "chapters-short",
             "registry-disk-chapters",
-            "registry-meta-chars"
+            "registry-meta-chars",
+            "manual-source"
           ]
         },
         {
@@ -446,7 +447,7 @@
             "hanzi": 299190,
             "nonWs": 380513,
             "metaChapters": 31,
-            "metaWords": 268243,
+            "metaWords": 299190,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -498,7 +499,7 @@
             "hanzi": 143941,
             "nonWs": 185054,
             "metaChapters": 12,
-            "metaWords": 124942,
+            "metaWords": 143941,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -648,7 +649,7 @@
             "hanzi": 393366,
             "nonWs": 490450,
             "metaChapters": 14,
-            "metaWords": 380927,
+            "metaWords": 393366,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -958,7 +959,7 @@
             "hanzi": 66763,
             "nonWs": 92304,
             "metaChapters": 8,
-            "metaWords": 45312,
+            "metaWords": 66763,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1470,7 +1471,7 @@
             "hanzi": 134767,
             "nonWs": 165334,
             "metaChapters": 12,
-            "metaWords": 132319,
+            "metaWords": 134767,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1522,7 +1523,7 @@
             "hanzi": 66763,
             "nonWs": 92304,
             "metaChapters": 8,
-            "metaWords": 45312,
+            "metaWords": 66763,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1586,7 +1587,7 @@
               "sha256": "051d830a627c04cfd6e684f76537c19c691b63590fe3c0ca6bd3efa3ab9c5355",
               "chapters": 14,
               "chars": 27465,
-              "status": "textbook"
+              "status": "manual"
             }
           },
           "schedule": {
@@ -1605,7 +1606,8 @@
           "flags": [
             "chapters-short",
             "registry-disk-chapters",
-            "registry-meta-chars"
+            "registry-meta-chars",
+            "manual-source"
           ]
         },
         {
@@ -1629,7 +1631,7 @@
             "hanzi": 299190,
             "nonWs": 380513,
             "metaChapters": 31,
-            "metaWords": 268243,
+            "metaWords": 299190,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1681,7 +1683,7 @@
             "hanzi": 143941,
             "nonWs": 185054,
             "metaChapters": 12,
-            "metaWords": 124942,
+            "metaWords": 143941,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -1875,7 +1877,7 @@
             "hanzi": 393366,
             "nonWs": 490450,
             "metaChapters": 14,
-            "metaWords": 380927,
+            "metaWords": 393366,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -3116,7 +3118,7 @@
             "hanzi": 267050,
             "nonWs": 340204,
             "metaChapters": 30,
-            "metaWords": 145781,
+            "metaWords": 267050,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -3216,7 +3218,7 @@
             "hanzi": 438353,
             "nonWs": 536951,
             "metaChapters": 24,
-            "metaWords": 437035,
+            "metaWords": 438353,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -4199,7 +4201,7 @@
             "hanzi": 267050,
             "nonWs": 340204,
             "metaChapters": 30,
-            "metaWords": 145781,
+            "metaWords": 267050,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -4301,7 +4303,7 @@
             "hanzi": 438353,
             "nonWs": 536951,
             "metaChapters": 24,
-            "metaWords": 437035,
+            "metaWords": 438353,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -5698,7 +5700,7 @@
             "hanzi": 181994,
             "nonWs": 222870,
             "metaChapters": 18,
-            "metaWords": 166169,
+            "metaWords": 181994,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -6060,7 +6062,7 @@
             "hanzi": 207050,
             "nonWs": 261110,
             "metaChapters": 14,
-            "metaWords": 196173,
+            "metaWords": 207050,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -6546,7 +6548,7 @@
             "hanzi": 127002,
             "nonWs": 152683,
             "metaChapters": 12,
-            "metaWords": 122604,
+            "metaWords": 127002,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -6649,7 +6651,7 @@
             "hanzi": 176040,
             "nonWs": 214702,
             "metaChapters": 12,
-            "metaWords": 173747,
+            "metaWords": 176040,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -6794,7 +6796,7 @@
             "hanzi": 181994,
             "nonWs": 222870,
             "metaChapters": 18,
-            "metaWords": 166169,
+            "metaWords": 181994,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -7002,7 +7004,7 @@
             "hanzi": 127002,
             "nonWs": 152683,
             "metaChapters": 12,
-            "metaWords": 122604,
+            "metaWords": 127002,
             "status": "wip",
             "layer": "source+rewrite",
             "origin": "base",
@@ -7305,7 +7307,7 @@
             "hanzi": 207050,
             "nonWs": 261110,
             "metaChapters": 14,
-            "metaWords": 196173,
+            "metaWords": 207050,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -7745,7 +7747,7 @@
             "hanzi": 176040,
             "nonWs": 214702,
             "metaChapters": 12,
-            "metaWords": 173747,
+            "metaWords": 176040,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -17054,7 +17056,7 @@
             "hanzi": 222930,
             "nonWs": 285089,
             "metaChapters": 26,
-            "metaWords": 112960,
+            "metaWords": 222930,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -17663,7 +17665,7 @@
             "hanzi": 163077,
             "nonWs": 250149,
             "metaChapters": 16,
-            "metaWords": 101848,
+            "metaWords": 163077,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -17906,7 +17908,7 @@
             "hanzi": 163077,
             "nonWs": 250149,
             "metaChapters": 16,
-            "metaWords": 101848,
+            "metaWords": 163077,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -18002,7 +18004,7 @@
             "hanzi": 222930,
             "nonWs": 285089,
             "metaChapters": 26,
-            "metaWords": 112960,
+            "metaWords": 222930,
             "status": "wip",
             "layer": "source-body",
             "origin": "base",
@@ -23411,7 +23413,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 113,628 字 → meta 132,319 字（+18,691）"
+      "detail": "源表 113,628 字 → meta 134,767 字（+21,139）"
     },
     {
       "slug": "01-zhongyi/05-zhongyi-zhen-duan-xue",
@@ -23419,9 +23421,10 @@
       "flags": [
         "chapters-short",
         "registry-disk-chapters",
-        "registry-meta-chars"
+        "registry-meta-chars",
+        "manual-source"
       ],
-      "detail": "源表 14 章 → 磁盘 6 章（-8）；源表 27,465 字 → meta 200,813 字（+173,348）；教材 6 章 < 教学计划 12 章"
+      "detail": "源表 14 章 → 磁盘 6 章（-8）；源表 27,465 字 → meta 200,813 字（+173,348）；教材 6 章 < 教学计划 12 章；registry status=manual：人工整理层，非纯抽取"
     },
     {
       "slug": "01-zhongyi/06-neijing-xuandu",
@@ -23429,7 +23432,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 214,136 字 → meta 268,243 字（+54,107）"
+      "detail": "源表 214,136 字 → meta 299,190 字（+85,054）"
     },
     {
       "slug": "01-zhongyi/07-shanghanlun",
@@ -23438,7 +23441,7 @@
         "registry-disk-chapters",
         "registry-meta-chars"
       ],
-      "detail": "源表 10 章 → 磁盘 12 章（+2）；源表 118,973 字 → meta 124,942 字（+5,969）"
+      "detail": "源表 10 章 → 磁盘 12 章（+2）；源表 118,973 字 → meta 143,941 字（+24,968）"
     },
     {
       "slug": "01-zhongyi/09-wenbing-xue",
@@ -23455,7 +23458,7 @@
         "registry-disk-chapters",
         "registry-meta-chars"
       ],
-      "detail": "源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 380,927 字（-24,653）"
+      "detail": "源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 393,366 字（-12,214）"
     },
     {
       "slug": "01-zhongyi/11-zhongyi-waike-xue",
@@ -23503,7 +23506,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 29,208 字 → meta 45,312 字（+16,104）"
+      "detail": "源表 29,208 字 → meta 66,763 字（+37,555）"
     },
     {
       "slug": "01-zhongyi/17-zhongyi-jizhen-xue",
@@ -23551,7 +23554,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 76,577 字 → meta 145,781 字（+69,204）"
+      "detail": "源表 76,577 字 → meta 267,050 字（+190,473）"
     },
     {
       "slug": "02-zhongyao/02-yaoyong-zhiwu-xue",
@@ -23567,7 +23570,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 435,341 字 → meta 437,035 字（+1,694）"
+      "detail": "源表 435,341 字 → meta 438,353 字（+3,012）"
     },
     {
       "slug": "02-zhongyao/04-zhongyao-ziyuan-xue",
@@ -23640,7 +23643,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 137,091 字 → meta 166,169 字（+29,078）"
+      "detail": "源表 137,091 字 → meta 181,994 字（+44,903）"
     },
     {
       "slug": "03-zhenjiu/02-shuxue-xue",
@@ -23696,7 +23699,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 187,992 字 → meta 196,173 字（+8,181）"
+      "detail": "源表 187,992 字 → meta 207,050 字（+19,058）"
     },
     {
       "slug": "03-zhenjiu/09-kangfu-yixue-jichu",
@@ -23776,7 +23779,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 111,893 字 → meta 122,604 字（+10,711）"
+      "detail": "源表 111,893 字 → meta 127,002 字（+15,109）"
     },
     {
       "slug": "03-zhenjiu/19-tuina-zhiliao-xue",
@@ -23792,7 +23795,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 173,455 字 → meta 173,747 字（+292）"
+      "detail": "源表 173,455 字 → meta 176,040 字（+2,585）"
     },
     {
       "slug": "04-gushang/01-zhongyi-yundong-xue",
@@ -24273,7 +24276,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 12,224 字 → meta 112,960 字（+100,736）"
+      "detail": "源表 12,224 字 → meta 222,930 字（+210,706）"
     },
     {
       "slug": "07-zhineng/04-zhongyi-ziran-yuyan-chuli",
@@ -24378,7 +24381,7 @@
       "flags": [
         "registry-meta-chars"
       ],
-      "detail": "源表 216,088 字 → meta 101,848 字（-114,240）"
+      "detail": "源表 216,088 字 → meta 163,077 字（-53,011）"
     },
     {
       "slug": "08-wuguan/06-zhongyi-yanke-xue",

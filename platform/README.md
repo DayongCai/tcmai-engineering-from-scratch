@@ -87,7 +87,7 @@ pandoc           ✅ 可用   (3.5 · %LOCALAPPDATA%\pandoc) → [textbooks] EPU
 2026-11-10 起十章**全部走完整链**（1920×1080 / 25fps / 每章 10–12 段配音，均带 mov_text 字幕轨）：
 
 ```text
-01-yin-yang-er-fenlei  9.34 MB · 347.22s
+01-yin-yang-er-fenlei  16.88 MB · 330.68s
 02-wu-xing-duo-fenlei  8.30 MB · 302.72s
 03-zang-xiang-tupu     9.62 MB · 315.31s
 04-xulun               8.54 MB · 273.27s

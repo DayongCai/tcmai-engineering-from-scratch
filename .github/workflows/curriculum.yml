@@ -350,3 +350,43 @@ jobs:
           path: platform/courses/**/video/lesson.mp4
           retention-days: 7
           if-no-files-found: ignore
+
+  # ── 全量测试套件（npm test = node tests/run_all.js，104 个套件）──────
+  # 为什么单独成 job：其余 12 个 job 只直接引到 10 个 tests/test_*.js；
+  # 104 个套件里的大部分（看板、讲稿、章节引文、教材账本……）CI 从来没有跑过——
+  # 「本地红、CI 绿」的分叉就是这么来的（2026-12-20 清红时实测 9 套红而 CI 全绿）。
+  # 介质：成片 mp4 与配音 mp3 被 .gitignore，检出里没有；依赖本机介质的断言
+  # 在没有文件时自动跳过（TCMAI_NO_MEDIA=1 或各套件自带的 skip 分支），不会假红。
+  full-tests:
+    name: "npm test 全量套件（104 个 test_*.js）"
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    # 过渡态：本 job 首跑 78 通过 / 27 失败——其中 24 条是本机依赖（data/icd11/term-index 等派生数据
+    # 不入库没预建、C:/Users/user/Desktop/textbooks/*.xlsx 本机路径、媒体缺席、文档计数漂移），
+    # 不是本次改动引入的。先把全量跑起来、把「本地红 CI 绿」的分叉暴露出来；
+    # 逐条修完这 24 条后再去掉 continue-on-error 翻成阻断。修法见 docs/CI-FULL-TESTS-待修.md。
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: 工具链（个别套件要 ffprobe 读时长）
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1 || ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+          fi
+      - name: 前置生成物（目录 / 产物索引 / 看板 / 站点）
+        # 干净检出里没有 site/data.js、site/content.js（被 .gitignore）、dist 看板等派生件，
+        # 直接跑 npm test 会有一批门因「缺生成物」而红——这不是测试的问题，是前置步骤没跑。
+        # 与 audit / site-artifacts 两个 job 的生成顺序保持一致（catalog → pages → build）。
+        run: |
+          node scripts/build_catalog.js
+          node scripts/build_outputs_index.js
+          node scripts/build_dashboard.js
+          node site/pages.js
+          node site/build.js
+      - name: npm test（node tests/run_all.js）
+        env:
+          TCMAI_NO_MEDIA: '1'
+        run: node tests/run_all.js

@@ -43,8 +43,8 @@ chapters:
   - slug: 03-img3
     title: 特征不是越多越好，是越稳越好
     video: rendered
-    estimate_minutes: 34.10      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 33.02      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 28.14      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-img4
     title: 卷积不是魔法，是「局部」加「共享」
@@ -61,8 +61,8 @@ chapters:
   - slug: 06-img6
     title: 不平衡不是数据问题，是决策问题
     video: rendered
-    estimate_minutes: 34.38      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 27.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 33.95      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 27.36      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-img7
     title: 集成降的是方差，不是无知

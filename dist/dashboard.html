@@ -60,22 +60,22 @@
   <div class="kpis">
     <div class="kpi"><div class="k">领域 / 院系</div><div class="v">1 / 9</div></div>
     <div class="kpi"><div class="k">学科</div><div class="v">189</div></div>
-    <div class="kpi"><div class="k">章节（目标）</div><div class="v">2169</div></div>
-    <div class="kpi"><div class="k">已建章节</div><div class="v">2169<small>100.00%</small></div></div>
-    <div class="kpi"><div class="k">书稿文件</div><div class="v">2308<small>md · 外源 138 · 手册 130</small></div></div>
-    <div class="kpi"><div class="k">视频成片</div><div class="v">2169</div></div>
-    <div class="kpi"><div class="k">产出物</div><div class="v">4338<small>undefined 章</small></div></div>
+    <div class="kpi"><div class="k">章节（目标）</div><div class="v">2173</div></div>
+    <div class="kpi"><div class="k">已建章节</div><div class="v">2173<small>100.00%</small></div></div>
+    <div class="kpi"><div class="k">书稿文件</div><div class="v">2300<small>md · 外源 16 · 手册 130</small></div></div>
+    <div class="kpi"><div class="k">视频成片</div><div class="v">2173</div></div>
+    <div class="kpi"><div class="k">产出物</div><div class="v">4346<small>undefined 章</small></div></div>
     <div class="kpi"><div class="k">测试套件</div><div class="v">105</div></div>
-    <div class="kpi"><div class="k">扫描 md</div><div class="v">12326<small>0 断链</small></div></div>
+    <div class="kpi"><div class="k">扫描 md</div><div class="v">12570<small>0 断链</small></div></div>
     <div class="kpi"><div class="k">版本</div><div class="v">1.44.0</div></div>
   </div>
 
   <h2>项目逻辑 · 数据流</h2>
   <div class="flow">
     <div class="step"><div class="n">桌面源资料</div><div class="d">108 项 · 45 xlsx / 16 docx / 4 旧 .xls</div><div class="r">解析入库，绝不手抄</div></div>
-    <div class="step"><div class="n">standards/</div><div class="d">219 个域 · 带 sources/ 原件 + sha256</div><div class="r">派生物（content.json）不入库</div></div>
-    <div class="step"><div class="n">curriculum.json</div><div class="d">单一事实来源</div><div class="r">1 领域 / 9 院系 / 189 学科 / 2169 章节</div></div>
-    <div class="step"><div class="n">departments/</div><div class="d">课程骨架（章节契约：docs + code + quiz + outputs）</div><div class="r">已建 2169 章</div></div>
+    <div class="step"><div class="n">standards/</div><div class="d">224 个域 · 带 sources/ 原件 + sha256</div><div class="r">派生物（content.json）不入库</div></div>
+    <div class="step"><div class="n">curriculum.json</div><div class="d">单一事实来源</div><div class="r">1 领域 / 9 院系 / 189 学科 / 2173 章节</div></div>
+    <div class="step"><div class="n">departments/</div><div class="d">课程骨架（章节契约：docs + code + quiz + outputs）</div><div class="r">已建 2173 章</div></div>
     <div class="step"><div class="n">[tcmP] + [textbooks]</div><div class="d">两条交付物线</div><div class="r">站点/视频 · 教材/书</div></div>
     <div class="step"><div class="n">质量门</div><div class="d">L0–L3 审计 · 链接 · 计数 · 产出物索引</div><div class="r">105 套件</div></div>
   </div>
@@ -87,19 +87,19 @@
     <tr><td>[tcmP] 平台 · 站点</td><td><span class="pill s-done">已完成</span></td>
         <td>site/ 12 个页面 · data/content/semtensor-spec/manifest/stats 生成于构建<div class="why">静态站 + 单文件离线快照；Range 请求与路径穿越防护已测</div></td></tr>
     <tr><td>[tcmP] 平台 · 视频流水线</td><td><span class="pill s-done">已完成</span></td>
-        <td>2169 成片 · 17398 配音 · 26418 帧 · 4338 幻灯片/讲稿件<div class="why">TTS 降级链 edge-tts → Windows SAPI → 人工；时长用实测配音时长；字幕对视音差逐章实测（毫秒级）</div></td></tr>
+        <td>2173 成片 · 24627 配音 · 63426 帧 · 4346 幻灯片/讲稿件<div class="why">TTS 降级链 edge-tts → Windows SAPI → 人工；时长用实测配音时长；字幕对视音差逐章实测（毫秒级）</div></td></tr>
     <tr><td>[textbooks] 教材 · 内容</td><td><span class="pill s-active">进行中</span></td>
-        <td>5 卷 · 已写 2308 章（底本）+ 138 章（外源）+ 130 章（手册）· 构建产物 44 件<div class="why">教材正文 = 章节 docx 的 docs/zh.md 汇总；同时出单文件书 HTML（不需要 pandoc）</div></td></tr>
+        <td>5 卷 · 已写 2300 章（底本）+ 16 章（外源）+ 130 章（手册）· 构建产物 44 件<div class="why">教材正文 = 章节 docx 的 docs/zh.md 汇总；同时出单文件书 HTML（不需要 pandoc）</div></td></tr>
     <tr><td>课程骨架 · 学科/章节</td><td><span class="pill s-active">进行中</span></td>
-        <td>189 学科已建目录 · 已建章节 2169/2169（100.00%）<div class="why">curriculum.json 为单一事实来源；审计对 120 个空学科全绿是第一个里程碑</div></td></tr>
+        <td>189 学科已建目录 · 已建章节 2173/2173（100.00%）<div class="why">curriculum.json 为单一事实来源；审计对 120 个空学科全绿是第一个里程碑</div></td></tr>
     <tr><td>源资料入库</td><td><span class="pill s-done">已完成</span></td>
-        <td>standards/ 219 个域：01-yixue-tongjixue · 01-zhongyi-jichu-lilun · 01-zhongyi-yundong-xue · 02-yao-shang-jiepou · 02-yi-gu-wen · 02-zhongyiyao-zhengce-fagui · 03-zhongguo-yixue-shi · 03-zhongyi-guanli-xue · 04-chuangshang-jijiu-xue · 04-weisheng-shiye-guanli · 04-yanke-guangxue-yanguang · 05-yundong-yixue · 05-zhongyi-wenhua-chuanbo · 06-yiyuan-guanli-xue · 07-zhongyi-jiaoyu-xue · 08-jiankang-fuwu-guanli · 09-yiliao-baoxian-jingji · 10-jizhu-bing-xue · 10-yixue-xinxi-guanli · 11-guanjie-bing-xue · 11-yiyuan-xinxihua-bingan · 12-guzhishusong-tuibian · 12-zhongyiyao-biaozhunhua · 13-linchuang-keyan-fangfa · 13-zhongyi-zhengji-xue · 14-kangfu-gongcheng-zhiju · 14-zhishichanquan-zhuanhua · 15-gushang-kangfu-pingding · 15-zhongyi-guojijiaoyu · 15-zhongyi-meirong-pifu · 16-gonggong-guanli-xue · 17-guanli-xue-jichu · 18-guanli-xinli-xue · 19-shehui-yixue · 20-weisheng-fa-xue · 21-yixue-lunli-xue · 22-yiyao-renli-ziyuan · 23-yiyuan-kuaiji-caiwu · 24-zhongyi-jiankang-guanli · 25-guanli-shixi-shijian · 26-guanli-biye-sheji · bingli · binglishengli · biye · cifa-jiufa · daodi-yaocai · endpoints · erbihou-jiepou-shengli · erke · erke-huli · erxue-zhenduan-xue · external-books · fangji · fuchanke-huli · fuke · gejia · gongfa · guanli-xue-jichu · gubing · gushang-bing · gushang-biye · gushang-chuangshang-jijiu · gushang-guzhishusong · gushang-jichu · gushang-jiepou · gushang-jinshang · gushang-jizhu-bing · gushang-kangfu-gongcheng · gushang-kangfu-pingding · gushang-lunzhuan · gushang-shoufa-zhiliao · gushang-yingxiang · gushang-yundong-yixue · gushang-zhengji · huli-biye · huli-daolun · huli-guanli-xue · huli-lunli-fagui · huli-lunzhuan · huli-renwen-goutong · huli-xinli-xue · huli-yanjiu-zhengxun · huli-zonghe-jineng · icd11 · jiankang-pinggu · jibing-xue-jichu · jichu · jichu-biye-sheji · jichu-huli · jichu-keyan-shixun · jijiu-huli · jingluo · jingshen · jingshenke-huli-xue · jingui · jiqi-xuexi · jiwei-huli · jizhen · jubu-jiepou-xue · kangfu-huli · kangfu-yixue-jichu · knowledge-structure · knowledge-tree · kouqiang-hemian-waike · kouqiang-jiepou-shengli · kouqiang-neike-xue · kouqiang-xiufu · kouqiang-zhengji · laonian · laonian-huli · leijing-tuyi · linchuang-zhongyao · liuxingbing-xue · llm-yu-zhongyi-zhinengti · lunzhuan · maizhen-keguanhua · materials · mianyi-bingyuan-shengwu · neijing-xuandu · neike · neike-huli · peiwu-yu-jinji · qigong · renti-jiepou-xue · semtensor · shanghan · shenghua-xue · shengli · shequ-huli-xue · shiyan-zhenjiu · shoufa · shuxue · shuzi-renti-xuni-fangzhen · tizhi · tuina · waike · waike-huli · wenbing · wuguan-biye-sheji · wuguan-linchuang-lunzhuan · wuli-zhiliao · xiaoer-tuina · yanke-guangxue-yanguang · yanke-yingxiang-jiancha · yaoli · yaoshi-guanli · yaoyong-zhiwu-xue · yiguwen · yixue-rengong-zhineng-daolun · yixue-shengwu-xue · yixue-shuju-anquan-yinsi · yixue-tuxiang-shezhen · yixue-xibao-shengwu-xue · yixue-yichuan-xue · zhendao-yixue · zhenduan · zhengchang-renti-xue · zhenggu · zhenghou · zhenghou-cidian · zhenjiu-biye · zhenjiu-gejia · zhenjiu-lunzhuan2 · zhenjiu-xue · zhenjiu-yiji · zhenjiu-zhentong-mazui · zhenjiu-zhiliao · zhexue · zhiliao · zhineng-biye-sheji · zhineng-gongcheng-shijian · zhishichanquan-zhuanhua · zhongcan-xilu · zhongchengyao-linchuang · zhongguo-yixue-shi · zhongyao · zhongyao-biye · zhongyao-du-li · zhongyao-fenxi · zhongyao-huaxue · zhongyao-jianding · zhongyao-paozhi · zhongyao-shangpin · zhongyao-shijian · zhongyao-xinyao · zhongyao-xue · zhongyao-yaodai-donglixue · zhongyao-yaoji · zhongyao-yaoli · zhongyao-ziyuan · zhongyi-ai-lunli-zhili · zhongyi-dashuju-fenxi · zhongyi-duomotai-ronghe · zhongyi-erbihou-xue · zhongyi-huli · zhongyi-huli-jichu · zhongyi-huli-jishu · zhongyi-jiqiren-xue · zhongyi-kangfu-xue · zhongyi-kouqiang-kexue · zhongyi-linchuang · zhongyi-meirong-pifu · zhongyi-mianbu-wangzhen · zhongyi-ruanjian-jiagou · zhongyi-sangyin-yixue · zhongyi-wuguan-jingdian · zhongyi-xinli-xue · zhongyi-xinxi-xue · zhongyi-yangsheng-xue · zhongyi-yanke-xue · zhongyi-yundong · zhongyi-zhineng-bianzheng · zhongyi-zhineng-shebei · zhongyi-zhineng-yiqi · zhongyi-zhishishu · zhongyi-ziran-yuyan-chuli · zuzhi-peitai-xue · _probe_eh · _probe_yk<div class="why">解析入库、绝不手抄；各带 sources/ 原件 + sha256 溯源；派生 content.json 不入库</div></td></tr>
+        <td>standards/ 224 个域：01-yixue-tongjixue · 01-zhongyi-jichu-lilun · 01-zhongyi-yundong-xue · 02-yao-shang-jiepou · 02-yi-gu-wen · 02-zhongyiyao-zhengce-fagui · 03-zhongguo-yixue-shi · 03-zhongyi-guanli-xue · 04-chuangshang-jijiu-xue · 04-weisheng-shiye-guanli · 04-yanke-guangxue-yanguang · 05-yundong-yixue · 05-zhongyi-wenhua-chuanbo · 06-yiyuan-guanli-xue · 07-shanghanlun · 07-zhongyi-jiaoyu-xue · 08-jiankang-fuwu-guanli · 09-wenbing-xue · 09-yiliao-baoxian-jingji · 10-jizhu-bing-xue · 10-yixue-xinxi-guanli · 11-guanjie-bing-xue · 11-yiyuan-xinxihua-bingan · 12-guzhishusong-tuibian · 12-zhongyiyao-biaozhunhua · 13-linchuang-keyan-fangfa · 13-zhongyi-zhengji-xue · 14-kangfu-gongcheng-zhiju · 14-zhishichanquan-zhuanhua · 15-gushang-kangfu-pingding · 15-zhongyi-gejia-xueshuo · 15-zhongyi-guojijiaoyu · 15-zhongyi-meirong-pifu · 16-gonggong-guanli-xue · 17-guanli-xue-jichu · 18-guanli-xinli-xue · 19-shehui-yixue · 20-weisheng-fa-xue · 21-yixue-lunli-xue · 22-yiyao-renli-ziyuan · 23-yiyuan-kuaiji-caiwu · 24-zhongyi-jiankang-guanli · 25-guanli-shixi-shijian · 26-guanli-biye-sheji · bingli · binglishengli · biye · cifa-jiufa · daodi-yaocai · endpoints · erbihou-jiepou-shengli · erke · erke-huli · erxue-zhenduan-xue · external-books · fangji · fuchanke-huli · fuke · gejia · gongfa · guanli-xue-jichu · gubing · gushang-bing · gushang-biye · gushang-chuangshang-jijiu · gushang-guzhishusong · gushang-jichu · gushang-jiepou · gushang-jinshang · gushang-jizhu-bing · gushang-kangfu-gongcheng · gushang-kangfu-pingding · gushang-lunzhuan · gushang-shoufa-zhiliao · gushang-yingxiang · gushang-yundong-yixue · gushang-zhengji · huli-biye · huli-daolun · huli-guanli-xue · huli-lunli-fagui · huli-lunzhuan · huli-renwen-goutong · huli-xinli-xue · huli-yanjiu-zhengxun · huli-zonghe-jineng · icd11 · jiankang-pinggu · jibing-xue-jichu · jichu · jichu-biye-sheji · jichu-huli · jichu-keyan-shixun · jijiu-huli · jingluo · jingshen · jingshenke-huli-xue · jingui · jiqi-xuexi · jiwei-huli · jizhen · jubu-jiepou-xue · kangfu-huli · kangfu-yixue-jichu · knowledge-structure · knowledge-tree · kouqiang-hemian-waike · kouqiang-jiepou-shengli · kouqiang-neike-xue · kouqiang-xiufu · kouqiang-zhengji · laonian · laonian-huli · leijing-tuyi · linchuang-zhongyao · liuxingbing-xue · llm-yu-zhongyi-zhinengti · lunzhuan · maizhen-keguanhua · materials · mianyi-bingyuan-shengwu · neijing-xuandu · neike · neike-huli · peiwu-yu-jinji · qigong · renti-jiepou-xue · semtensor · shanghan · shanghanlun · shenghua-xue · shengli · shequ-huli-xue · shiyan-zhenjiu · shoufa · shuxue · shuzi-renti-xuni-fangzhen · tizhi · tuina · waike · waike-huli · wenbing · wuguan-biye-sheji · wuguan-linchuang-lunzhuan · wuli-zhiliao · xiaoer-tuina · yanke-guangxue-yanguang · yanke-yingxiang-jiancha · yaoli · yaoshi-guanli · yaoyong-zhiwu-xue · yiguwen · yixue-rengong-zhineng-daolun · yixue-shengwu-xue · yixue-shuju-anquan-yinsi · yixue-tuxiang-shezhen · yixue-xibao-shengwu-xue · yixue-yichuan-xue · zhendao-yixue · zhenduan · zhengchang-renti-xue · zhenggu · zhenghou · zhenghou-cidian · zhenjiu-biye · zhenjiu-gejia · zhenjiu-lunzhuan2 · zhenjiu-xue · zhenjiu-yiji · zhenjiu-zhentong-mazui · zhenjiu-zhiliao · zhexue · zhiliao · zhineng-biye-sheji · zhineng-gongcheng-shijian · zhishichanquan-zhuanhua · zhongcan-xilu · zhongchengyao-linchuang · zhongguo-yixue-shi · zhongyao · zhongyao-biye · zhongyao-du-li · zhongyao-fenxi · zhongyao-huaxue · zhongyao-jianding · zhongyao-paozhi · zhongyao-shangpin · zhongyao-shijian · zhongyao-xinyao · zhongyao-xue · zhongyao-yaodai-donglixue · zhongyao-yaoji · zhongyao-yaoli · zhongyao-ziyuan · zhongyi-ai-lunli-zhili · zhongyi-dashuju-fenxi · zhongyi-duomotai-ronghe · zhongyi-erbihou-xue · zhongyi-gejia · zhongyi-huli · zhongyi-huli-jichu · zhongyi-huli-jishu · zhongyi-jiqiren-xue · zhongyi-kangfu-xue · zhongyi-kouqiang-kexue · zhongyi-linchuang · zhongyi-meirong-pifu · zhongyi-mianbu-wangzhen · zhongyi-ruanjian-jiagou · zhongyi-sangyin-yixue · zhongyi-wuguan-jingdian · zhongyi-xinli-xue · zhongyi-xinxi-xue · zhongyi-yangsheng-xue · zhongyi-yanke-xue · zhongyi-yundong · zhongyi-zhineng-bianzheng · zhongyi-zhineng-shebei · zhongyi-zhineng-yiqi · zhongyi-zhishishu · zhongyi-ziran-yuyan-chuli · zuzhi-peitai-xue · _probe_eh · _probe_yk<div class="why">解析入库、绝不手抄；各带 sources/ 原件 + sha256 溯源；派生 content.json 不入库</div></td></tr>
     <tr><td>嵌入层（embedding-code 规格）</td><td><span class="pill s-block">受阻</span></td>
-        <td>8 组件实现 7（⑦ 已补）· 字段供给：证候 103/103 · 病 12/103 · ICD 7/103 · 其余 0/103<div class="why">轮廓系数 -0.067（≈随机）· 端点行为复现 1/3 —— 卡在「没有描述可嵌入」</div></td></tr>
+        <td>8 组件实现 7（⑦ 已补）· 字段供给：证候 103/103 · 病 12/103 · ICD 7/103 · 其余 0/103<div class="why">轮廓系数 -0.065（≈随机）· 端点行为复现 1/3 —— 卡在「没有描述可嵌入」</div></td></tr>
     <tr><td>ICD-11 客户端（规格 ⑦）</td><td><span class="pill s-active">进行中</span></td>
         <td>本地库 13960 实体（MMS 2025-01）· 仓库 7 个编码 7/7 解析<div class="why">WHO API 通道需凭据（无凭据一律 401，本机未配置）；中文标题通道**未验证**</div></td></tr>
     <tr><td>质量门 · 审计与测试</td><td><span class="pill s-done">已完成</span></td>
-        <td>审计 L0–L3 · 105 个测试套件（112 个测试文件）· 链接扫描 12326 个 md（0 断链） · npm run check 四道门<div class="why">L3 内容层实测抓到 2 处契约违约；文档事实核对测试已 4 次抓到过期数字</div></td></tr>
+        <td>审计 L0–L3 · 105 个测试套件（113 个测试文件）· 链接扫描 12570 个 md（0 断链） · npm run check 四道门<div class="why">L3 内容层实测抓到 2 处契约违约；文档事实核对测试已 4 次抓到过期数字</div></td></tr>
     </tbody>
   </table>
 
@@ -141,18 +141,18 @@
 
   <h2>最近提交</h2>
   <div class="card git">
-    <div>581cc05f <b> fix(repo): 目录更名 tcmai-engineering-from-scratch + 全库路径同步 + 讲稿字幕重抽</b></div>
-    <div>fc5718d3 <b> chore(ruleset): 手册门设为必需检查（5 → 7 项）+ 文档同步</b></div>
-    <div>ebe8dc8b <b> fix(manuals): 补提交索引页——上次只提交了详情页，索引里的 sections 统计没跟上</b></div>
-    <div>c7941259 <b> docs(manuals): 教材底本 101 补 12 个小节标题，4 节铺到 16 节</b></div>
-    <div>62d0b2a3 <b> feat(manuals): 第三本《教材底本 101》+ report_standards 只读报表</b></div>
-    <div>ebd69402 <b> feat(manuals): 第二本《章节契约 101》+ check_manuals 汇总 + scaffold --dry</b></div>
-    <div>098f41a3 <b> fix(manuals): capture 只订环境无关的命令 · 版本行改用 captured_commit</b></div>
-    <div>1a4a4aaf <b> feat(manuals): 工程手册 —— manuals/ 目录 + 站点页 + capture 校验（参考 aiengineeringfromscratch.com/manuals）</b></div>
-    <div>1e440699 <b> fix(26-guanli/03-fangan-shixian): 样本量 n 取错捕获组，t 检验一直算成 NaN</b></div>
-    <div>2ffb0e45 <b> fix(06-guanli): 重写 25/26 两门实践课的章节测试——原先 8 条断言与 main.js 不同源</b></div>
-    <div>0f553133 <b> fix(chapters): repin 再补三条规则 · 新增失败台账工具（逐章直跑）</b></div>
-    <div>03f4a446 <b> fix(chapters): repin 补两类盲区——「汉字 N 字」前置单位 · test 名不含体量词</b></div>
+    <div>e98dbff4 <b> merge: origin/main（platform/release-bundle.json 冲突取本分支版——它含 06–09 四系收口后的重建结果）</b></div>
+    <div>b4ebbbe2 <b> chore(media): media-bundle-v6 —— 全库 189 门 2,173 章重渲产物入库 + 中医诊断学教材判断层补齐（6 章讲义）</b></div>
+    <div>5b5bf96e <b> 中医诊断学补厚派生件重建：outputs / chapter-map / 四级目录 / 看板 / 交付映射</b></div>
+    <div>75cb5f3c <b> 补中医诊断学 6 章正文到严格口径 ≥6,300、教材第5章加 5.3 讲义到 8,707 字</b></div>
+    <div>43576618 <b> chore(media): media-bundle-v5 成批入库 —— 90 门 1,985 章重渲产物</b></div>
+    <div>35fd0e3e <b> chore(media): media-v1 中医诊断学分卷换新（0.53 GB / 12 章） (#22)</b></div>
+    <div>2daeb4c0 <b> chore(media): media-v1 中医诊断学分卷换新（0.53 GB / 12 章）</b></div>
+    <div>50ff5003 <b> feat(video): 中医诊断学 12 章按第五版正文重出成片（含配音缓存缺陷修复） (#21)</b></div>
+    <div>a283fd81 <b> chore(books): 五卷本按 2,446 章重出 EPUB+PDF 并发 books-v1 Release (#20)</b></div>
+    <div>971d4c45 <b> chore(build): 重建生成物 [skip ci]</b></div>
+    <div>751a1167 <b> feat(zhenduan): 教材换第五版底本，6 章源正文层重出（方案 A） (#19)</b></div>
+    <div>a11d959b <b> chore(build): 重建生成物 [skip ci]</b></div>
   </div>
 
   <footer>

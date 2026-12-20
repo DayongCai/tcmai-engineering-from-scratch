@@ -275,20 +275,20 @@
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [中医基础理论](departments/01-zhongyi/01-zhongyi-jichu-lilun/) | 1 | Core | 72 | 10/10 | 0 | 51091 字 | ✅ |
 | 02 | [医古文](departments/01-zhongyi/02-yi-gu-wen/) | 1 | Core | 54 | 8/8 | 0 | 169340 字 | ✅ |
-| 03 | [中国医学史](departments/01-zhongyi/03-zhongguo-yixue-shi/) | 1 | Reference | 36 | 8/8 | 0 | 132319 字 | ✅ |
+| 03 | [中国医学史](departments/01-zhongyi/03-zhongguo-yixue-shi/) | 1 | Reference | 36 | 8/8 | 0 | 134767 字 | ✅ |
 | 04 | [中医体质学](departments/01-zhongyi/04-zhongyi-tizhi-xue/) | 4 | Core | 54 | 8/8 | 0 | 25293 字 | ✅ |
 | 05 | [中医诊断学](departments/01-zhongyi/05-zhongyi-zhen-duan-xue/) | 3 | Core | 90 | 12/12 | 0 | 200813 字 | ✅ |
-| 06 | [内经选读](departments/01-zhongyi/06-neijing-xuandu/) | 3 | Core | 72 | 10/10 | 0 | 268243 字 | ✅ |
-| 07 | [伤寒论](departments/01-zhongyi/07-shanghanlun/) | 4 | Core | 90 | 12/12 | 0 | 124942 字 | ✅ |
+| 06 | [内经选读](departments/01-zhongyi/06-neijing-xuandu/) | 3 | Core | 72 | 10/10 | 0 | 299190 字 | ✅ |
+| 07 | [伤寒论](departments/01-zhongyi/07-shanghanlun/) | 4 | Core | 90 | 12/12 | 0 | 143941 字 | ✅ |
 | 08 | [金匮要略](departments/01-zhongyi/08-jingui-yaolue/) | 5 | Core | 72 | 24/24 | 24 | 793579 字 | ✅ |
 | 09 | [温病学](departments/01-zhongyi/09-wenbing-xue/) | 5 | Core | 72 | 11/11 | 0 | 227917 字 | ✅ |
-| 10 | [中医内科学](departments/01-zhongyi/10-zhongyi-neike-xue/) | 5 | Clinic | 108 | 14/14 | 0 | 380927 字 | ✅ |
+| 10 | [中医内科学](departments/01-zhongyi/10-zhongyi-neike-xue/) | 5 | Clinic | 108 | 14/14 | 0 | 393366 字 | ✅ |
 | 11 | [中医外科学](departments/01-zhongyi/11-zhongyi-waike-xue/) | 6 | Clinic | 72 | 13/13 | 0 | 279933 字 | ✅ |
 | 12 | [中医妇科学](departments/01-zhongyi/12-zhongyi-fuke-xue/) | 6 | Clinic | 72 | 13/13 | 0 | 276571 字 | ✅ |
 | 13 | [中医儿科学](departments/01-zhongyi/13-zhongyi-erke-xue/) | 6 | Clinic | 72 | 14/14 | 0 | 266011 字 | ✅ |
 | 14 | [中医证候学](departments/01-zhongyi/14-zhongyi-zhenghou-xue/) | 7 | Build | 72 | 27/27 | 0 | 2532365 字 | ✅ |
 | 15 | [中医各家学说](departments/01-zhongyi/15-zhongyi-gejia-xueshuo/) | 7 | Reference | 54 | 8/8 | 0 | 385313 字 | ✅ |
-| 16 | [中医哲学史](departments/01-zhongyi/16-zhongyi-zhexue-shi/) | 2 | Reference | 36 | 8/8 | 0 | 45312 字 | ✅ |
+| 16 | [中医哲学史](departments/01-zhongyi/16-zhongyi-zhexue-shi/) | 2 | Reference | 36 | 8/8 | 0 | 66763 字 | ✅ |
 | 17 | [中医急诊学](departments/01-zhongyi/17-zhongyi-jizhen-xue/) | 8 | Reference | 36 | 12/12 | 0 | 179082 字 | ✅ |
 | 18 | [中医骨病学](departments/01-zhongyi/18-zhongyi-gubing-xue/) | 8 | Reference | 36 | 12/12 | 0 | 180001 字 | ✅ |
 | 19 | [中医老年病学](departments/01-zhongyi/19-zhongyi-laonianbing-xue/) | 7 | Reference | 36 | 12/12 | 0 | 218451 字 | ✅ |
@@ -301,9 +301,9 @@
 
 | # | 学科 | 学期 | 类型 | 学时 | 章节 | 视频 [tcmP] | 教材 [textbooks] | 状态 |
 |---|---|------|------|------|------|-----------|---------------|------|
-| 01 | [中药学](departments/02-zhongyao/01-zhongyaoxue/) | 2 | Core | 90 | 14/14 | 0 | 145781 字 | ✅ |
+| 01 | [中药学](departments/02-zhongyao/01-zhongyaoxue/) | 2 | Core | 90 | 14/14 | 0 | 267050 字 | ✅ |
 | 02 | [药用植物学](departments/02-zhongyao/02-yaoyong-zhiwu-xue/) | 2 | Core | 54 | 9/9 | 0 | 227166 字 | ✅ |
-| 03 | [方剂学](departments/02-zhongyao/03-fangjixue/) | 3 | Core | 90 | 15/15 | 0 | 437035 字 | ✅ |
+| 03 | [方剂学](departments/02-zhongyao/03-fangjixue/) | 3 | Core | 90 | 15/15 | 0 | 438353 字 | ✅ |
 | 04 | [中药资源学](departments/02-zhongyao/04-zhongyao-ziyuan-xue/) | 3 | Reference | 54 | 8/8 | 0 | 212306 字 | ✅ |
 | 05 | [中药鉴定学](departments/02-zhongyao/05-zhongyao-jianding-xue/) | 4 | Build | 72 | 10/10 | 0 | 186359 字 | ✅ |
 | 06 | [中药化学](departments/02-zhongyao/06-zhongyao-huaxue/) | 4 | Core | 90 | 12/12 | 0 | 233962 字 | ✅ |
@@ -327,14 +327,14 @@
 
 | # | 学科 | 学期 | 类型 | 学时 | 章节 | 视频 [tcmP] | 教材 [textbooks] | 状态 |
 |---|---|------|------|------|------|-----------|---------------|------|
-| 01 | [经络学](departments/03-zhenjiu/01-jingluo-xue/) | 2 | Core | 72 | 10/10 | 0 | 166169 字 | ✅ |
+| 01 | [经络学](departments/03-zhenjiu/01-jingluo-xue/) | 2 | Core | 72 | 10/10 | 0 | 181994 字 | ✅ |
 | 02 | [腧穴学](departments/03-zhenjiu/02-shuxue-xue/) | 3 | Core | 90 | 12/12 | 0 | 167235 字 | ✅ |
 | 03 | [针灸医籍选](departments/03-zhenjiu/03-zhenjiu-yiji-xuan/) | 3 | Reference | 54 | 8/8 | 0 | 202375 字 | ✅ |
 | 04 | [中医气功学](departments/03-zhenjiu/04-qigong-xue/) | 3 | Reference | 36 | 7/7 | 0 | 246032 字 | ✅ |
 | 05 | [推拿学](departments/03-zhenjiu/05-tuina-xue/) | 4 | Clinic | 72 | 10/10 | 0 | 232665 字 | ✅ |
 | 06 | [推拿手法学](departments/03-zhenjiu/06-tuina-shoufa-xue/) | 4 | Build | 54 | 8/8 | 0 | 289453 字 | ✅ |
 | 07 | [刺法灸法学](departments/03-zhenjiu/07-cifa-jiufa-xue/) | 4 | Core | 72 | 10/10 | 0 | 236205 字 | ✅ |
-| 08 | [针灸治疗学](departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/) | 5 | Clinic | 90 | 12/12 | 0 | 196173 字 | ✅ |
+| 08 | [针灸治疗学](departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/) | 5 | Clinic | 90 | 12/12 | 0 | 207050 字 | ✅ |
 | 09 | [康复医学基础](departments/03-zhenjiu/09-kangfu-yixue-jichu/) | 5 | Core | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 10 | [实验针灸学](departments/03-zhenjiu/10-shiyan-zhenjiu-xue/) | 6 | Build | 72 | 11/11 | 0 | 246124 字 | ✅ |
 | 11 | [物理治疗与运动康复](departments/03-zhenjiu/11-wuli-zhiliao/) | 6 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
@@ -344,9 +344,9 @@
 | 15 | [中医康复学](departments/03-zhenjiu/15-zhongyi-kangfu-xue/) | 7 | Clinic | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 16 | [针灸学](departments/03-zhenjiu/16-zhenjiu-xue/) | 5 | Core | 72 | 30/30 | 0 | 371136 字 | ✅ |
 | 17 | [各家针灸学说](departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/) | 6 | Reference | 36 | 12/12 | 0 | 183338 字 | ✅ |
-| 18 | [推拿功法学](departments/03-zhenjiu/18-tuina-gongfa-xue/) | 4 | Build | 54 | 12/12 | 0 | 122604 字 | ✅ |
+| 18 | [推拿功法学](departments/03-zhenjiu/18-tuina-gongfa-xue/) | 4 | Build | 54 | 12/12 | 0 | 127002 字 | ✅ |
 | 19 | [推拿治疗学](departments/03-zhenjiu/19-tuina-zhiliao-xue/) | 7 | Clinic | 54 | 12/12 | 0 | 189672 字 | ✅ |
-| 20 | [小儿推拿学](departments/03-zhenjiu/20-xiaoer-tuina-xue/) | 8 | Clinic | 36 | 12/12 | 0 | 173747 字 | ✅ |
+| 20 | [小儿推拿学](departments/03-zhenjiu/20-xiaoer-tuina-xue/) | 8 | Clinic | 36 | 12/12 | 0 | 176040 字 | ✅ |
 | 21 | [针灸临床轮转](departments/03-zhenjiu/21-zhenjiu-linchuang-lunzhuan/) | 9 | Clinic | 108 | 6/6 | 0 | 20526 字 | ✅ |
 | 22 | [针灸毕业设计与知识移交](departments/03-zhenjiu/22-zhenjiu-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 20013 字 | ✅ |
 
@@ -441,7 +441,7 @@
 |---|---|------|------|------|------|-----------|---------------|------|
 | 01 | [医学人工智能导论](departments/07-zhineng/01-yixue-rengong-zhineng-daolun/) | 3 | Core | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 02 | [中医软件架构学](departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/) | 4 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
-| 03 | [中医智能设备与可穿戴设备](departments/07-zhineng/03-zhongyi-zhineng-shebei/) | 4 | Build | 72 | 6/6 | 0 | 112960 字 | ✅ |
+| 03 | [中医智能设备与可穿戴设备](departments/07-zhineng/03-zhongyi-zhineng-shebei/) | 4 | Build | 72 | 6/6 | 0 | 222930 字 | ✅ |
 | 04 | [中医自然语言处理](departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/) | 5 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 05 | [中医知识树](departments/07-zhineng/05-zhongyi-zhishi-tupu/) | 5 | Build | 72 | 6/6 | 0 | 43671 字 | ✅ |
 | 06 | [中医智能辨证系统](departments/07-zhineng/06-zhongyi-zhineng-bianzheng/) | 6 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
@@ -454,7 +454,7 @@
 | 13 | [中医多模态数据融合](departments/07-zhineng/13-zhongyi-duomotai-ronghe/) | 7 | Build | 72 | 10/10 | 0 | 0 字 | ✅ |
 | 14 | [医学数据安全与隐私保护](departments/07-zhineng/14-yixue-shuju-anquan-yinsi/) | 8 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
 | 15 | [中医AI伦理与治理](departments/07-zhineng/15-zhongyi-ai-lunli-zhili/) | 8 | Build | 54 | 8/8 | 0 | 0 字 | ✅ |
-| 16 | [机器学习](departments/07-zhineng/16-jiqi-xuexi/) | 4 | Build | 54 | 16/16 | 0 | 101848 字 | ✅ |
+| 16 | [机器学习](departments/07-zhineng/16-jiqi-xuexi/) | 4 | Build | 54 | 16/16 | 0 | 163077 字 | ✅ |
 | 17 | [中医信息学](departments/07-zhineng/17-zhongyi-xinxi-xue/) | 6 | Reference | 36 | 6/6 | 0 | 19545 字 | ✅ |
 | 18 | [工程实践与系统交付](departments/07-zhineng/18-zhineng-gongcheng-shijian/) | 9 | Build | 108 | 6/6 | 0 | 23073 字 | ✅ |
 | 19 | [智能系毕业设计与知识移交](departments/07-zhineng/19-zhineng-biye-sheji/) | 10 | Build | 72 | 6/6 | 0 | 21680 字 | ✅ |

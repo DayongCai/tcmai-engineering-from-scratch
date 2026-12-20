@@ -38,12 +38,12 @@ window.TCMAI_BOOKS = {
       },
       "html": {
         "path": "textbooks/build/volume-1-sheng.html",
-        "bytes": 60260541,
+        "bytes": 60304935,
         "ok": true
       },
       "md": {
         "path": "textbooks/build/volume-1-sheng.md",
-        "bytes": 51617655,
+        "bytes": 51659358,
         "ok": true
       },
       "release": [

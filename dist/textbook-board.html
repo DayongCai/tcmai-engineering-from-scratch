@@ -82,7 +82,7 @@
 <tr><td>正文汉字</td><td>上述文件 `[\u4e00-\u9fa5]` 字符数（纯汉字，不含标点）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">41,335,322</td></tr>
 <tr><td>正文规模</td><td>上述文件去掉空白的字符数（与 `textbooks/README.md` 的「万字」同口径）</td><td>`textbooks/**`（磁盘实算）</td><td class="num">50,565,755</td></tr>
 <tr><td>源表字数</td><td>`registry.json` 每条的 `chars` 求和（解析源工作簿所得，含标点）</td><td>`standards/materials/textbooks-batch/registry.json`</td><td class="num">28,596,788</td></tr>
-<tr><td>meta.words</td><td>`departments/**/meta.json` 的 `textbook.words` 求和（导入时写死）</td><td>`meta.json`</td><td class="num">36,241,680</td></tr>
+<tr><td>meta.words</td><td>`departments/**/meta.json` 的 `textbook.words` 求和（导入时写死）</td><td>`meta.json`</td><td class="num">36,655,143</td></tr>
 <tr><td>源工作簿份数</td><td>`registry.json` 中 `file` 去重计数（经络腧穴学一份源件拆两门）</td><td>`registry.json` · `sourceDir`</td><td class="num">100</td></tr>
 <tr><td>学科映射条目</td><td>`registry.json` 中带 `subject` 的条目数</td><td>`registry.json`</td><td class="num">101</td></tr>
 <tr><td>源表章表数</td><td>同一批条目 `chapters` 求和（手工整理/合并章节会与磁盘不等）</td><td>`registry.json`</td><td class="num">1,621</td></tr>
@@ -311,7 +311,7 @@
 <li><b>教材章数 &lt; 章节目标</b>：2 门 —— 中医诊断学（6/12）、中医证候学（12/27）。教学计划章数没有稿子支撑，排课到这些章只能讲提纲。</li>
 <li><b>教材章 &lt; 教学章（已决口径，非欠账）</b>：1 门 —— 药事管理学（教材 20 / 教学 28，2026-11-15 决议）。决案见 <code>standards/口径决案.json</code>：两套切分轴并存（教材按学科体系、教学按法规流程），不拆教材（会破坏底本逐章对应）、不并课程（要删 8 个章目录并重写 13 章契约）。</li>
 <li><b>源表只有大纲</b>：0 门 —— 无。</li>
-<li><b>手工整理层（非纯抽取）</b>：1 门 —— 中医知识树（registry 里 `status: manual`，字数与源表不同属正常）。</li>
+<li><b>手工整理层（非纯抽取）</b>：2 门 —— 中医诊断学、中医知识树（registry 里 `status: manual`，字数与源表不同属正常）。</li>
 <li><b>改写层（N.1–N.5，尤其 N.3「这个翻译丢掉了什么」）</b>：全书层面 <b>未成规模</b>。已落盘的 1622 章是<b>源正文层</b>，章首块自述「改写层尚未撰写」；仅《中医基础理论》13 章属手写改写稿。故「有字」≠「按契约写完」，本看板把两者分开计。</li>
 <li><b>先修图的两类弱点</b>：① 已把「空 prereq」的两种含义分开 —— 真根课须在 <code>data/prereq-roots.json</code> 登记理由（17 条），未登记的空 prereq 会被审计报成「漏声明」（现 0 门）；但「登记了理由」仍是作者判断，不是教务处文件。② 改边须同时改 <code>scripts/migrate_prereq.js</code> 的表并重跑（幂等），直接手改 <code>curriculum.json</code> 会在下一次迁移被覆盖。</li>
 <li><b>第 9/10 学期有课、无教材无视频</b>：18 门轮转/毕设课已进 <code>curriculum.json</code> 并落了目录与章节知识结构，但教材（0 章）与课程文档（0 章）都还没写，`textbooks/build_book.js --volume 4/5` 仍是空卷 —— 空的原因是没稿子，不是没课。</li>
@@ -322,26 +322,26 @@
 <table><thead><tr><th>学科</th><th>标记</th><th>说明</th></tr></thead><tbody>
 <tr><td>中医基础理论<br><span class="meta">`01-zhongyi/01-zhongyi-jichu-lilun`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span> <span class="pill s-wip">registry-disk-chapters</span></td><td>源表 12 章 → 磁盘 13 章（+1）；meta 12 章 ≠ 磁盘 13 章</td></tr>
 <tr><td>医古文<br><span class="meta">`01-zhongyi/02-yi-gu-wen`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 172,023 字 → meta 169,340 字（-2,683）</td></tr>
-<tr><td>中国医学史<br><span class="meta">`01-zhongyi/03-zhongguo-yixue-shi`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 113,628 字 → meta 132,319 字（+18,691）</td></tr>
-<tr><td>中医诊断学<br><span class="meta">`01-zhongyi/05-zhongyi-zhen-duan-xue`</span></td><td><span class="pill s-wip">chapters-short</span> <span class="pill s-wip">registry-disk-chapters</span> <span class="pill s-wip">registry-meta-chars</span></td><td>源表 14 章 → 磁盘 6 章（-8）；源表 27,465 字 → meta 200,813 字（+173,348）；教材 6 章 &lt; 教学计划 12 章</td></tr>
-<tr><td>内经选读<br><span class="meta">`01-zhongyi/06-neijing-xuandu`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 214,136 字 → meta 268,243 字（+54,107）</td></tr>
-<tr><td>伤寒论<br><span class="meta">`01-zhongyi/07-shanghanlun`</span></td><td><span class="pill s-wip">registry-disk-chapters</span> <span class="pill s-wip">registry-meta-chars</span></td><td>源表 10 章 → 磁盘 12 章（+2）；源表 118,973 字 → meta 124,942 字（+5,969）</td></tr>
+<tr><td>中国医学史<br><span class="meta">`01-zhongyi/03-zhongguo-yixue-shi`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 113,628 字 → meta 134,767 字（+21,139）</td></tr>
+<tr><td>中医诊断学<br><span class="meta">`01-zhongyi/05-zhongyi-zhen-duan-xue`</span></td><td><span class="pill s-wip">chapters-short</span> <span class="pill s-wip">registry-disk-chapters</span> <span class="pill s-wip">registry-meta-chars</span> <span class="pill s-wip">manual-source</span></td><td>源表 14 章 → 磁盘 6 章（-8）；源表 27,465 字 → meta 200,813 字（+173,348）；教材 6 章 &lt; 教学计划 12 章；registry status=manual：人工整理层，非纯抽取</td></tr>
+<tr><td>内经选读<br><span class="meta">`01-zhongyi/06-neijing-xuandu`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 214,136 字 → meta 299,190 字（+85,054）</td></tr>
+<tr><td>伤寒论<br><span class="meta">`01-zhongyi/07-shanghanlun`</span></td><td><span class="pill s-wip">registry-disk-chapters</span> <span class="pill s-wip">registry-meta-chars</span></td><td>源表 10 章 → 磁盘 12 章（+2）；源表 118,973 字 → meta 143,941 字（+24,968）</td></tr>
 <tr><td>温病学<br><span class="meta">`01-zhongyi/09-wenbing-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 231,982 字 → meta 227,917 字（-4,065）</td></tr>
-<tr><td>中医内科学<br><span class="meta">`01-zhongyi/10-zhongyi-neike-xue`</span></td><td><span class="pill s-wip">registry-disk-chapters</span> <span class="pill s-wip">registry-meta-chars</span></td><td>源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 380,927 字（-24,653）</td></tr>
+<tr><td>中医内科学<br><span class="meta">`01-zhongyi/10-zhongyi-neike-xue`</span></td><td><span class="pill s-wip">registry-disk-chapters</span> <span class="pill s-wip">registry-meta-chars</span></td><td>源表 12 章 → 磁盘 14 章（+2）；源表 405,580 字 → meta 393,366 字（-12,214）</td></tr>
 <tr><td>中医外科学<br><span class="meta">`01-zhongyi/11-zhongyi-waike-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 298,235 字 → meta 279,933 字（-18,302）</td></tr>
 <tr><td>中医妇科学<br><span class="meta">`01-zhongyi/12-zhongyi-fuke-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 288,344 字 → meta 276,571 字（-11,773）</td></tr>
 <tr><td>中医儿科学<br><span class="meta">`01-zhongyi/13-zhongyi-erke-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 275,093 字 → meta 266,011 字（-9,082）</td></tr>
 <tr><td>中医证候学<br><span class="meta">`01-zhongyi/14-zhongyi-zhenghou-xue`</span></td><td><span class="pill s-wip">chapters-short</span></td><td>教材 12 章 &lt; 教学计划 27 章</td></tr>
 <tr><td>中医各家学说<br><span class="meta">`01-zhongyi/15-zhongyi-gejia-xueshuo`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 397,230 字 → meta 385,313 字（-11,917）</td></tr>
-<tr><td>中医哲学史<br><span class="meta">`01-zhongyi/16-zhongyi-zhexue-shi`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 29,208 字 → meta 45,312 字（+16,104）</td></tr>
+<tr><td>中医哲学史<br><span class="meta">`01-zhongyi/16-zhongyi-zhexue-shi`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 29,208 字 → meta 66,763 字（+37,555）</td></tr>
 <tr><td>中医急诊学<br><span class="meta">`01-zhongyi/17-zhongyi-jizhen-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 179,742 字 → meta 179,082 字（-660）</td></tr>
 <tr><td>中医骨病学<br><span class="meta">`01-zhongyi/18-zhongyi-gubing-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 179,266 字 → meta 180,001 字（+735）</td></tr>
 <tr><td>中医老年病学<br><span class="meta">`01-zhongyi/19-zhongyi-laonianbing-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 227,188 字 → meta 218,451 字（-8,737）</td></tr>
 <tr><td>中医精神病学<br><span class="meta">`01-zhongyi/20-zhongyi-jingshenbing-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 181,695 字 → meta 185,068 字（+3,373）</td></tr>
 <tr><td>医学衷中参西录选读<br><span class="meta">`01-zhongyi/23-zhongcan-xilu-xuandu`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 10 章 ≠ 磁盘 11 章</td></tr>
-<tr><td>中药学<br><span class="meta">`02-zhongyao/01-zhongyaoxue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 76,577 字 → meta 145,781 字（+69,204）</td></tr>
+<tr><td>中药学<br><span class="meta">`02-zhongyao/01-zhongyaoxue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 76,577 字 → meta 267,050 字（+190,473）</td></tr>
 <tr><td>药用植物学<br><span class="meta">`02-zhongyao/02-yaoyong-zhiwu-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 216,378 字 → meta 227,166 字（+10,788）</td></tr>
-<tr><td>方剂学<br><span class="meta">`02-zhongyao/03-fangjixue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 435,341 字 → meta 437,035 字（+1,694）</td></tr>
+<tr><td>方剂学<br><span class="meta">`02-zhongyao/03-fangjixue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 435,341 字 → meta 438,353 字（+3,012）</td></tr>
 <tr><td>中药资源学<br><span class="meta">`02-zhongyao/04-zhongyao-ziyuan-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 180,284 字 → meta 212,306 字（+32,022）</td></tr>
 <tr><td>中药药剂学<br><span class="meta">`02-zhongyao/09-zhongyao-yaoji-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 237,388 字 → meta 242,265 字（+4,877）</td></tr>
 <tr><td>中药药代动力学<br><span class="meta">`02-zhongyao/11-zhongyao-yaodai-donglixue`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
@@ -350,14 +350,14 @@
 <tr><td>中药配伍与禁忌<br><span class="meta">`02-zhongyao/14-peiwu-yu-jinji`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>临床中药学<br><span class="meta">`02-zhongyao/16-linchuang-zhongyaoxue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 384,621 字 → meta 369,432 字（-15,189）</td></tr>
 <tr><td>药事管理学<br><span class="meta">`02-zhongyao/18-yaoshi-guanli-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span> <span class="pill s-wip">chapters-short-decided</span></td><td>源表 414,676 字 → meta 429,647 字（+14,971）；教材 20 章 &lt; 教学计划 28 章：已决口径（2026-11-15 决议，两套切分轴并存）</td></tr>
-<tr><td>经络学<br><span class="meta">`03-zhenjiu/01-jingluo-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 137,091 字 → meta 166,169 字（+29,078）</td></tr>
+<tr><td>经络学<br><span class="meta">`03-zhenjiu/01-jingluo-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 137,091 字 → meta 181,994 字（+44,903）</td></tr>
 <tr><td>腧穴学<br><span class="meta">`03-zhenjiu/02-shuxue-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 129,572 字 → meta 167,235 字（+37,663）</td></tr>
 <tr><td>针灸医籍选<br><span class="meta">`03-zhenjiu/03-zhenjiu-yiji-xuan`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 208,975 字 → meta 202,375 字（-6,600）</td></tr>
 <tr><td>中医气功学<br><span class="meta">`03-zhenjiu/04-qigong-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 234,816 字 → meta 246,032 字（+11,216）</td></tr>
 <tr><td>推拿学<br><span class="meta">`03-zhenjiu/05-tuina-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 236,476 字 → meta 232,665 字（-3,811）</td></tr>
 <tr><td>推拿手法学<br><span class="meta">`03-zhenjiu/06-tuina-shoufa-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 294,823 字 → meta 289,453 字（-5,370）</td></tr>
 <tr><td>刺法灸法学<br><span class="meta">`03-zhenjiu/07-cifa-jiufa-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 234,469 字 → meta 236,205 字（+1,736）</td></tr>
-<tr><td>针灸治疗学<br><span class="meta">`03-zhenjiu/08-zhenjiu-zhiliao-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 187,992 字 → meta 196,173 字（+8,181）</td></tr>
+<tr><td>针灸治疗学<br><span class="meta">`03-zhenjiu/08-zhenjiu-zhiliao-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 187,992 字 → meta 207,050 字（+19,058）</td></tr>
 <tr><td>康复医学基础<br><span class="meta">`03-zhenjiu/09-kangfu-yixue-jichu`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>实验针灸学<br><span class="meta">`03-zhenjiu/10-shiyan-zhenjiu-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 229,401 字 → meta 246,124 字（+16,723）</td></tr>
 <tr><td>物理治疗与运动康复<br><span class="meta">`03-zhenjiu/11-wuli-zhiliao`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
@@ -367,9 +367,9 @@
 <tr><td>中医康复学<br><span class="meta">`03-zhenjiu/15-zhongyi-kangfu-xue`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>
 <tr><td>针灸学<br><span class="meta">`03-zhenjiu/16-zhenjiu-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 342,303 字 → meta 371,136 字（+28,833）</td></tr>
 <tr><td>各家针灸学说<br><span class="meta">`03-zhenjiu/17-gejia-zhenjiu-xueshuo`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 167,166 字 → meta 183,338 字（+16,172）</td></tr>
-<tr><td>推拿功法学<br><span class="meta">`03-zhenjiu/18-tuina-gongfa-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 111,893 字 → meta 122,604 字（+10,711）</td></tr>
+<tr><td>推拿功法学<br><span class="meta">`03-zhenjiu/18-tuina-gongfa-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 111,893 字 → meta 127,002 字（+15,109）</td></tr>
 <tr><td>推拿治疗学<br><span class="meta">`03-zhenjiu/19-tuina-zhiliao-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 176,070 字 → meta 189,672 字（+13,602）</td></tr>
-<tr><td>小儿推拿学<br><span class="meta">`03-zhenjiu/20-xiaoer-tuina-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 173,455 字 → meta 173,747 字（+292）</td></tr>
+<tr><td>小儿推拿学<br><span class="meta">`03-zhenjiu/20-xiaoer-tuina-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 173,455 字 → meta 176,040 字（+2,585）</td></tr>
 <tr><td>中医运动学<br><span class="meta">`04-gushang/01-zhongyi-yundong-xue`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>骨伤解剖学<br><span class="meta">`04-gushang/02-yao-shang-jiepou`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>
 <tr><td>中医骨伤科学基础<br><span class="meta">`04-gushang/03-gushang-kexue-jichu`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 370,455 字 → meta 350,831 字（-19,624）</td></tr>
@@ -429,7 +429,7 @@
 <tr><td>中医健康管理<br><span class="meta">`06-guanli/24-zhongyi-jiankang-guanli`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 361,730 字 → meta 379,684 字（+17,954）</td></tr>
 <tr><td>医学人工智能导论<br><span class="meta">`07-zhineng/01-yixue-rengong-zhineng-daolun`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span> <span class="pill s-wip">registry-disk-chapters</span></td><td>源表 0 章 → 磁盘 8 章（+8）；meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>中医软件架构学<br><span class="meta">`07-zhineng/02-zhongyi-ruanjian-jiagou-xue`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>
-<tr><td>中医智能设备与可穿戴设备<br><span class="meta">`07-zhineng/03-zhongyi-zhineng-shebei`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 12,224 字 → meta 112,960 字（+100,736）</td></tr>
+<tr><td>中医智能设备与可穿戴设备<br><span class="meta">`07-zhineng/03-zhongyi-zhineng-shebei`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 12,224 字 → meta 222,930 字（+210,706）</td></tr>
 <tr><td>中医自然语言处理<br><span class="meta">`07-zhineng/04-zhongyi-ziran-yuyan-chuli`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>
 <tr><td>中医知识树<br><span class="meta">`07-zhineng/05-zhongyi-zhishi-tupu`</span></td><td><span class="pill s-wip">registry-meta-chars</span> <span class="pill s-wip">manual-source</span></td><td>源表 11,351 字 → meta 43,671 字（+32,320）；registry status=manual：人工整理层，非纯抽取</td></tr>
 <tr><td>中医智能辨证系统<br><span class="meta">`07-zhineng/06-zhongyi-zhineng-bianzheng`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>
@@ -442,7 +442,7 @@
 <tr><td>中医多模态数据融合<br><span class="meta">`07-zhineng/13-zhongyi-duomotai-ronghe`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>
 <tr><td>医学数据安全与隐私保护<br><span class="meta">`07-zhineng/14-yixue-shuju-anquan-yinsi`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
 <tr><td>中医AI伦理与治理<br><span class="meta">`07-zhineng/15-zhongyi-ai-lunli-zhili`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 8 章</td></tr>
-<tr><td>机器学习<br><span class="meta">`07-zhineng/16-jiqi-xuexi`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 216,088 字 → meta 101,848 字（-114,240）</td></tr>
+<tr><td>机器学习<br><span class="meta">`07-zhineng/16-jiqi-xuexi`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 216,088 字 → meta 163,077 字（-53,011）</td></tr>
 <tr><td>中医眼科学<br><span class="meta">`08-wuguan/06-zhongyi-yanke-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 171,982 字 → meta 178,602 字（+6,620）</td></tr>
 <tr><td>中医耳鼻喉科学<br><span class="meta">`08-wuguan/07-zhongyi-erbihou-xue`</span></td><td><span class="pill s-wip">registry-meta-chars</span></td><td>源表 225,114 字 → meta 223,390 字（-1,724）</td></tr>
 <tr><td>口腔颌面外科学<br><span class="meta">`08-wuguan/11-kouqiang-hemian-waike`</span></td><td><span class="pill s-wip">meta-disk-mismatch</span></td><td>meta 0 章 ≠ 磁盘 10 章</td></tr>

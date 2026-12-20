@@ -184,8 +184,13 @@ function speakable(text, role) {
   const lines = String(text).replace(/\r\n/g, '\n').split('\n');
   const kept = [];
   let inFence = false;
+  let inBlockMath = false;   // 跨行的 $$…$$ 块公式（画面承担，旁白不念）
 
   for (const line of lines) {
+    if (inBlockMath) {                               // 块公式内部：直到闭合的那一行
+      if (/\$\$\s*$/.test(line)) inBlockMath = false;
+      continue;
+    }
     if (/^\s*```/.test(line)) { inFence = !inFence; continue; }
     if (inFence) continue;
     const t = line.trim();
@@ -193,7 +198,10 @@ function speakable(text, role) {
     if (t.startsWith('|')) continue;                 // 表格
     if (/^[-|: ]+$/.test(t)) continue;               // 表格分隔线
     if (/^<div data-figure=/.test(t)) continue;      // 图形占位
-    if (/^\$\$.*\$\$$/.test(t)) continue;            // 块公式（改由画面承担）
+    if (/^\$\$/.test(t)) {                           // 块公式（单行或跨行，改由画面承担）
+      if (!/\$\$\s*$/.test(t.slice(2))) inBlockMath = true;
+      continue;
+    }
     kept.push(
       t
         .replace(/^#{1,6}\s*/, '')                   // 标题
@@ -210,6 +218,10 @@ function speakable(text, role) {
   const out = kept
     .join('\n')
     .replace(/\$([^$\n]+)\$/g, (_, m) => ` ${readableMath(m)} `)   // 行内公式 → 可读文本
+    // 粗体在公式换算之后再过一遍：跨度里带 $Q^*$ 这类星号时，行内剥不掉（[^*]+ 认不出配对），
+    // 剩下的 ** 会原样念出来。这里允许跨度里有单个星号，最后再把落单的 **（源稿笔误）清掉。
+    .replace(/\*\*((?:[^*]|\*(?!\*))+)\*\*/g, '$1')
+    .replace(/\*\*/g, '')
     .replace(/→/g, '，')                                          // 箭头念不出，换成停顿
     // emoji 与符号标记是给眼睛的：TTS 会念成「剪贴板」「锤子」或直接吞掉，都是噪音
     .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}]/gu, '')
@@ -229,6 +241,8 @@ function readableMath(latex) {
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&amp;/g, '&')
+    // 绝对值竖线 TTS 读不出，行首的 | 还会被读成「表格行」：换成「…的绝对值」
+    .replace(/\|([^|]+)\|/g, '$1 的绝对值')
     .replace(/\s{2,}/g, ' ')
     .trim();
 }
