@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 3 章 · 结构与层级：把人体写成知识组织 · 幻灯片</title>
+<title>第 3 章 · 人体不是一棵树，写成一棵树就得付代价 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,179 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 3 章 · 结构与层级：把人体写成知识组织</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 3 章 · 人体不是一棵树，写成一棵树就得付代价</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·结构与层级：把人体写成知识组织》」——教材第3章。本章要回答的是：结构与层级：把人体写成知识组织：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「名不正则言不顺。」——《论语·子路》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">结构与层级：把人体写成知识组织：本课第 3 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一套带标签的器官模型，标签数约一千条时，若同时存在中文俗称、拉丁学名与影像报告缩写三套叫法，跨科室交付时的自动对应失败率通常在百分之几到十几个百分点之间（演算设定：1,000 条标签、失败 5%–15%，即 50–150 条对不上）。这些对不上的条目不会报错，它们会安静地变成&quot;未分类组织&quot;，然后在体积统计里消失。更麻烦的是层级：影像科按血管支配把肝分成八段，解剖教学按外形分成两叶，外科按切除单元又分一套——<strong>同一块组织，三个科室三个名字、三种边界。模型若只认一种，另外两个科室就永远读不懂它。</strong></p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（数字人体的判据是「结构与出处对得上」：没有出处的几何体只算示意）+ 知识积累（本章 9 单元 1,207 汉字；三辨主 <strong>结构与层级 27</strong>；四位面（章群结构）主 <strong>结构与采集 1207</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（数字人体的使用者天然是跨科室的：影像、外科、教学、器械测试各有一套切分习惯，任何一套都无法单方面统一）+ 知识积累（本体工程把&quot;名字—关系—实例&quot;三层拆开，使同义词、版本与多重从属第一次能被显式表达，而不是靠人脑记忆去调和）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、三条关系轴，别混成一条</div>
+                <div class="compact"><p>知识组织里最容易犯的错，是把所有关系都塞进&quot;属于&quot;这一个词。人体结构之间至少有三条性质不同的轴：</p>
+<div class="table-wrap"><table><thead><tr><th>轴</th><th>语义</th><th>例子</th><th>传递性</th></tr></thead><tbody><tr><td>部分关系（part-of）</td><td>整体与部件</td><td>肝右叶是肝的一部分</td><td>传递：叶→肝→腹部</td></tr><tr><td>分类关系（is-a）</td><td>类别与实例</td><td>肝是实质性器官的一种</td><td>传递：实例继承类属性</td></tr><tr><td>空间邻接（adjacent-to）</td><td>相邻而不从属</td><td>肝与右肾相邻</td><td>不传递</td></tr></tbody></table></div>
+<p>三条轴混用的直接后果，是查询会给出错误答案。问&quot;腹部有哪些结构&quot;，走部分关系得到的是肝、胆、脾、肠；走邻接关系会把右肾、膈也带进来；两者都对，但回答的是不同问题。<strong>在接口层面必须分开，否则下游无法判断&quot;这条记录是成员还是邻居&quot;。</strong></p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、三条关系轴，别混成一条</div>
+                <div class="compact"><p>还有一条更硬的事实：<strong>人体不是树，是多重图</strong>。血管既属于循环系统，又穿行于各个器官之间；神经既属于神经系统，又按节段支配体表。任何单一树结构都会强迫你在&quot;按系统分&quot;与&quot;按部位分&quot;之间二选一，而被舍弃的那条路径上的查询就断了。通行解法是保留多套视图（系统视图、部位视图、发育视图），每个实体有一个稳定 ID，视图只是索引，不重复存数据。</p>
+<p>三条轴的传递性差异，是它们必须分开的根本原因，而不是学术洁癖。部分关系可传递：若「肝右叶是肝的一部分」且「肝是腹部器官的一部分」，那么肝右叶确实在腹部里。分类关系也可传递：若「肝是实质性器官的一种」且「实质性器官会随年龄萎缩」，那么肝也会随年龄萎缩——这是属性继承。但邻接关系不传递：肝与右肾相邻、右肾与腰大肌相邻，并不意味着肝与腰大肌相邻，因为「相邻」不是一种可以「连乘」的关系。<strong>把邻接当传递，会让「与谁相邻」的查询在每一步都往外扩一圈，最后返回一堆彼此并不相邻的结构。</strong></p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、三条关系轴，别混成一条</div>
+                <div class="compact"><p>实体与实例的区别同样会咬人。同一个名字，有时指「这一类」、有时指「这一个」。一份模型里若「肝」既被当成类别（所有肝的集合），又被当成实例（这个人的肝），那么「把肝的属性统一设为 X」就会把所有实例强行拉平，而「给这个肝设边界条件」又会因为它是「类别」而无处施加。工程上的做法是把类别与实例分成两种节点，类别管属性模板，实例管具体几何与参数，二者之间用「is-a」连接。<strong>把类别与实例混成一个节点，是层级设计里最难事后补救的一种错误</strong>，因为它一旦写进数据，所有引用都会同时指错。</p></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、三条关系轴，别混成一条</div>
+                <div class="compact"><p>三条轴还决定了「删除」与「合并」的语义完全不同。合并两个部分关系节点，意味着承认它们本是同一块组织；合并两个分类节点，意味着把两个类别归并成一类；而处理邻接关系根本没有「合并」，只有「更新相邻列表」。如果不区分轴就统一做「合并」，会把三种完全不同的操作压成一种，后果是数据在无声中改变了含义——某块组织昨天还「属于」某个器官，今天却因为一次「合并」变成了它的「邻居」。<strong>操作语义必须跟着关系轴走，否则一次看似无害的整理就会污染整张图。</strong></p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、三条关系轴，别混成一条</div>
+                <div class="compact"><p>换个角度看，三条轴其实对应三种不同的「问题类型」，而问题类型决定了建模时要存什么。部分关系用来回答「里面有什么」，它的建模重点是「划分是否完备、是否重叠」；分类关系用来回答「这是什么」，它的建模重点是「类别层次与属性继承」；空间邻接用来回答「挨着谁」，它的建模重点是「相邻判据与容差」。三种问题混在一个接口里，最典型的症状是：一个查询函数既接受「整体」又接受「类别」还接受「位置」，而调用方根本分不清自己传进去的是什么。<strong>接口的清晰度，往往就是关系轴清晰度的镜子。</strong></p>
+<p>一个实操上的判据是：当你无法决定一条新关系该放在哪条轴上时，试着把它代入「传递性测试」。若它能连乘（A 对 B、B 对 C 推出 A 对 C），它多半是部分或分类关系；若它一乘就荒谬，它就是邻接。这个测试不能解决所有情况，但能挡掉大部分「把邻居当成员」的误配，而这正是跨科室模型里最常见的一类错误。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、命名：同义词不是麻烦，是必须显式记录的资产</div>
+                <div class="compact dense"><p>一个实体对应多个名字，这件事在医学里是常态而非例外。处理方式有三种，代价依次上升：</p>
+<ol><li><strong>只留一个名字</strong>。最省事，但另外几个名字的使用者会被系统拒之门外。</li><li><strong>同义词表</strong>。一个实体挂多个别名，别名指向同一 ID。成本低，能覆盖大部分场景。</li><li><strong>受控词表加映射规则</strong>。每个别名记录来源、适用范围、生效版本，映射失败时给出候选而不是静默丢弃。</li></ol>
+<p>第三种才是工程做法。关键在&quot;失败时给候选&quot;：当一条来自影像报告的&quot;肝左外叶&quot;找不到精确匹配时，系统应返回&quot;肝左外叶（可能对应：左外区段、段 II／III）&quot;并标记为待确认，而不是把它归入&quot;其他&quot;。<strong>静默归类是最危险的失败形态</strong>，因为它让错误在统计结果里看起来像一个正常类别。</p>
+<p>中文与拉丁名的对应还有一层版本问题：术语体系本身在修订，条目会增删、边界会调整。模型登记卡里必须写明用的是哪一版，否则三年后没人能复原当初的标签含义。</p></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、命名：同义词不是麻烦，是必须显式记录的资产</div>
+                <div class="compact"><p>「资产」这个词需要解释。同义词表之所以是资产而不是负担，是因为它把「不同科室怎么叫同一个东西」这件本来只存在于老医生脑子里的知识，变成了可查询、可复用、可交接的数据。一家医院里「肝门区」的边界、几位资深医生各有一套默契，这些默契若不被写进词表，就随人走、随退休散。把它们记录下来，等于把隐性的组织知识固化成了显式的系统能力。<strong>因此同义词表不是「为了兼容旧说法」的补丁，而是把临床默契转成工程资产的正规手段。</strong></p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、命名：同义词不是麻烦，是必须显式记录的资产</div>
+                <div class="compact"><p>但同义词表也有它自己的陷阱：别名太多、太宽，会让本来不该合并的两个实体被合并。比如「结节」这个词，在影像报告里可能指任何一种局灶性病变，若把它当作某个具体疾病实体的别名，就会把一堆不同的东西吸进同一个 ID。工程上的做法是给别名分级：<strong>强别名</strong>（明确指同一实体，可直接合并）、<strong>弱别名</strong>（可能指同一实体，需人工确认）、<strong>上下文别名</strong>（只在某个科室、某种报告中成立）。三级别名混成一张平表，就等于把「确定」与「可能」压成了同一个可信度。</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、命名：同义词不是麻烦，是必须显式记录的资产</div>
+                <div class="compact"><p>映射失败时「给候选」而不是「静默归类」，还有一层统计上的理由。静默归类把未匹配的条目塞进「其他」，会让「其他」这一类越滚越大，而它的内容无人过问。表面上看，所有条目都被「处理」了，覆盖率是 100%；实际上，那 50–150 条对不上的东西全躲进了「其他」，既不报错也不参与任何有意义的统计。<strong>「其他」是一个诚实的垃圾桶，只有当它小到可以逐条查看时才是诚实的；一旦它大到没人看，它就成了掩盖失败的遮羞布。</strong> 所以合格的系统应当报告「其他」的大小与构成，并把它当作一个需要持续消减的指标，而不是一个一劳永逸的兜底。</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、命名：同义词不是麻烦，是必须显式记录的资产</div>
+                <div class="compact"><p>同义词管理还有一个「谁说了算」的问题。当两套标签对同一个解剖实体给出不同名字时，系统需要有仲裁规则：是以某一版权威术语为准，还是以多数来源一致为准，还是标记为「待定」并冻结合并。三种规则各有用处，但必须选一种并写明，否则同一批数据在不同时间、不同人手里会得到不同的合并结果。<strong>命名冲突的处理方式本身，就是这套知识系统「可信度模型」的体现</strong>——它告诉你，当权威之间打架时，这个系统选择相信谁。</p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、可寻址性：ID、路径与变更管理</div>
+                <div class="compact"><p>&quot;可寻址&quot;的具体含义是：给一个字符串，能唯一取到那个实体，且这个字符串在版本升级后仍然有效。三条实践：</p>
+<ul><li><strong>ID 不复用</strong>。删掉的实体，其 ID 永久作废，不分配给新实体。复用 ID 会让历史数据在无声中改变含义。</li><li><strong>路径是索引，不是身份</strong>。<code>肝/右叶/段V</code> 这样的路径适合人读，但不适合当主键——层级一调整，路径全变。</li><li><strong>变更留痕</strong>。合并、拆分、改名都要记一条变更记录：谁、何时、依据什么。这条记录在跨机构比对时是唯一的仲裁依据。</li></ul>
+<p>这些规矩听起来像图书馆学，但它决定了一件事：<strong>模型能不能被第三方在三年后重新算一遍</strong>。做不到这一点，所谓&quot;可复现&quot;就只是同一批人用同一台机器再跑一次。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、可寻址性：ID、路径与变更管理</div>
+                <div class="compact"><p>ID 不复用这条，值得用一个具体场景来说明它为什么重要。假设某个实体「段 IVa」在某一版术语里被拆成了「段 IVa-上」与「段 IVa-下」，旧的「段 IVa」被删除。如果系统为了「省 ID」把「段 IVa」这个编号重新分配给了一个新加的「尾状叶次级」，那么三年前引用「段 IVa」的所有历史数据，在今天读出来都会指向尾状叶——数据没变，含义却悄悄换了。<strong>ID 复用造成的错误，最可怕的地方在于它不报错</strong>，读出来的仍然是一个合法实体，只是它已经不是原来那个了。</p>
+<p>路径与身份分开，也有一个现实理由：层级不是永恒的。今天的术语可能把肝分成「叶—段—亚段」三级，明年可能改成「区—段」两级，后年又可能因为外科需求加一层「切除单元」。每一次改层级，所有以路径为主键的引用都会失效。把 ID 当身份、把路径当索引，意味着层级怎么改，身份都不动，只是索引重建一次。<strong>「身份稳定、索引可变」是任何要长期维护的知识系统都必须遵守的分工。</strong></p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、可寻址性：ID、路径与变更管理</div>
+                <div class="compact"><p>变更留痕的价值，在跨机构比对时尤其突出。两家医院各自维护一套标签，要做联合统计，就必须知道「你这边的段 V 和我这边的段 V 是不是同一个东西」。如果双方都记录了变更历史，就能追溯出「三年前合并过一次」「去年拆分过一次」，从而判断两套标签在哪个时间点之后才可比。没有留痕，就只能假设「名字一样就是一样」，而这个假设在术语频繁修订的现实里几乎总是错的。<strong>变更记录不是审计的附属品，它是跨机构数据能不能放在一起算的前提。</strong></p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、穴位与经络的三维建模：争议在哪里，工程上怎么落地</div>
+                <div class="compact dense"><p>这是本课程绕不开的一块，也是争议最集中的一块。必须先说清争议的性质，再谈建模。</p>
+<p><strong>争议的性质不是&quot;技术能不能做&quot;，而是&quot;要建模的那个实体，其存在与边界是否已有公认的解剖学定义&quot;。</strong> 经络与穴位在经典文献中有明确的体表定位描述、有主治与操作规范，但在现代解剖学里没有与之对应的、可独立分离的结构单元。由此产生三种做法，各自的假设不同：</p>
+<div class="table-wrap"><table><thead><tr><th>做法</th><th>做法本身</th><th>隐含假设</th><th>主要问题</th></tr></thead><tbody><tr><td>体表坐标点</td><td>把穴位建成体表的一组三维坐标点（配合骨度分寸与标志点）</td><td>穴位是体表位置，不是体内实体</td><td>个体差异下坐标漂移；定位依赖标志点选取</td></tr><tr><td>相关性建模</td><td>把穴位位置与筋膜交界、神经血管束、结缔组织平面做统计相关</td><td>穴位与某些解剖结构存在系统关联</td><td>相关不等于同一；样本选择影响结论</td></tr><tr><td>线状插值</td><td>按经络循行描述在体表连成曲线／管道</td><td>经络是可几何化的线状结构</td><td>循行描述是文字，转成三维需大量解释性假设</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、穴位与经络的三维建模：争议在哪里，工程上怎么落地</div>
+                <div class="compact"><p>三种做法在工程上都可行，但<strong>它们建出来的不是同一个东西</strong>：第一种是标注，第二种是相关性假设，第三种是解释性重构。把三者混在一个&quot;经络三维模型&quot;里，然后拿它去做仿真或教学，等于把三种不同证据等级的对象当成同一种实体。</p>
+<p>工程上我建议的处理是：<strong>分层标注，逐层声明证据等级</strong>。体表定位点作为&quot;标注层&quot;，写明依据的定位方法（骨度分寸、标志点、影像配准）与版本；相关性结论作为&quot;研究层&quot;，写明样本、统计方法与效应量，且不得表述为因果；线状结构作为&quot;示意层&quot;，明确它是按文献描述重构的示意，不是解剖发现。三层在同一坐标系里可以叠加显示，但<strong>任何计算（应力、电磁、流体）只能施加在有明确材料与几何定义的层上</strong>，标注层与示意层不参与数值计算。</p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、穴位与经络的三维建模：争议在哪里，工程上怎么落地</div>
+                <div class="compact"><p>这样做的好处是把争议留在它该在的地方：定位方法可以争论、相关性研究可以复现或反驳、示意可以改；而不会出现&quot;因为模型很精细，所以经络被证明了&quot;这种循环论证——<strong>用建模精度去支撑存在性结论，是这类工作最常见的逻辑错误</strong>。</p>
+<p>再具体一点，三层各自的「可核」标准是不一样的，不能互相借用。「标注层」的可核标准是定位可重复：换一个人、按同一套骨度分寸与标志点去取穴，能不能取到同一个位置，偏差多大。这个标准可以量化，也允许争论具体的分寸折算。「研究层」的可核标准是统计可复现：换一批样本，那个相关性还在不在，效应量多大，混杂控制了什么。这个标准要求公开样本与分析方法。「示意层」的可核标准是文本忠实：这条线是不是按某一段循行描述画出来的，转换过程中做了哪些解释性选择。这个标准不追求「真实」，只追求「可追溯到文献」。</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、穴位与经络的三维建模：争议在哪里，工程上怎么落地</div>
+                <div class="compact"><p>三层分开之后，一个常见的越界就暴露出来了：有人拿「示意层」的曲线去算「经络的电阻抗」，再用算出来的数去支持「经络存在」。这里跨了两道不该跨的桥——意愿上的曲线没有材料定义，不能算电磁；算出来的数即使好看，也不能反过来证明曲线的来源「真实」。<strong>把「示意」当作「实体」、再把「实体」的计算结果当作「证据」，是同一套循环论证的两个变体。</strong> 分层标注之所以重要，正是因为它让这两道桥显式地摆在那里，谁要跨，就得先论证桥能承重。</p>
+<p>反过来说，分层标注也不该被理解成「否定」。它否定的是「用模型精度冒充存在性证据」，不是否定这些概念在临床与教学中的价值。一个穴位作为体表定位点在临床上是有明确操作含义的，这个含义不需要「体内有一个可分离的结构」来支撑；把它诚实地标成「体表定位点」，它的临床用途一点不减，反而因为不再被迫承担「解剖实体」的举证责任，边界更清楚。<strong>分清「它是什么」与「它有什么用」，是这一节最想留下的方法。</strong></p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、层级如何影响计算：可加与不可加</div>
+                <div class="compact"><p>层级不只是组织方式，它直接决定数值能不能向上汇总。</p>
+<div class="table-wrap"><table><thead><tr><th>量</th><th>是否可加</th><th>说明</th></tr></thead><tbody><tr><td>体积、质量</td><td>可加</td><td>子结构之和等于父结构（在分割不重叠的前提下）</td></tr><tr><td>表面积</td><td>部分可加</td><td>内部接触面不应计入外表面</td></tr><tr><td>弹性模量、电导率</td><td>不可加</td><td>材料参数是强度量，父结构的等效值须由均匀化方法求得</td></tr><tr><td>血流、通量</td><td>可加但需守恒</td><td>分支处须满足流量守恒，否则方程不闭合</td></tr></tbody></table></div>
+<p>这张表解释了一个常见错误：把各器官的弹性模量按体积加权平均，当作&quot;躯干的等效模量&quot;。这在物理上没有依据——复合材料的等效模量取决于几何排布与加载方向，不取决于体积比。<strong>可加性不是数学技巧，是物理约束</strong>；写错这一条，后面的有限元结果再精细也没有意义。</p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、层级如何影响计算：可加与不可加</div>
+                <div class="compact"><p>「可加」与「可平均」也常被混为一谈，这两件事差得很远。体积可加，是因为两块不重叠的子体积相加确实等于总体积；但「体积可加」不意味着「体积可以随便按比例摊到子结构上」——一个器官的体积不能按它占父结构体积的比例，反推出它内部的某一块组织有多大，因为内部结构不是均匀分布的。<strong>可加讲的是「合起来等于整体」，不是「整体能按任意比例拆开」。</strong> 把这两个意思混用，会在做「按体积分配」的估算时悄悄引入一个均匀性假设。</p>
+<p>血流那一条的「需守恒」，值得单独强调，因为它是四类量里唯一带「约束方程」的。体积、表面积、模量可以逐层汇总，但血流在分支处必须满足「流入等于流出之和」，这不是一个可选的检查，而是方程能不能闭合的前提。一份血流模型若在分支处不守恒，求解器可能会给出一个「看起来合理」的收敛结果，因为它在每一段内部都解对了，只是段与段之间的账没平。<strong>这种错误不会让求解失败，只会让结果在物理上无意义</strong>——这正是它比「算不出来」更危险的地方。</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、层级如何影响计算：可加与不可加</div>
+                <div class="compact"><p>可加性还影响「验证该在哪一层做」。若关心的是总量（如总血流量），在父层验证即可；若关心的是分布（如某一段的应力），就必须在子层验证，因为父层的等效值已经把分布信息抹掉了。用父层的验证结论去支撑子层的判断，等于用「总量对」去担保「分布对」，而这两件事在数学上并不蕴含。<strong>验证的层级必须与被判断的量在同一层，跨层引用验证结论是层级设计里最隐蔽的一种越界。</strong></p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、层级如何影响计算：可加与不可加</div>
+                <div class="compact"><p>最后要提醒的是，均匀化这条路本身依赖「尺度分离」，而尺度分离是否成立，不能靠层级名称来保证。把「骨小梁层」标成一个层级，不等于材料在这个层级上真的可以被等效成均质——只有当代表性体积单元远大于细观结构、又远小于整体时，等效才成立。在薄壁、界面、应力集中这些地方，尺度分离恰恰不成立，均匀化的结果会把真正决定失效的细节抹平。<strong>「这一层是均质的」是一个需要证明的前提，不是一个可以默认的设定。</strong> 层级设计如果只标了「层」，没标「这一层在什么条件下才成立」，那么它给的只是一个方便的分类，而不是一个可计算的模型。</p>
+<p>这也是把「层级」与「可加性」放在同一节的原因：层级告诉你「怎么组织」，可加性告诉你「能不能汇总」，而均匀化告诉你「什么条件下汇总才成立」。三者缺一个，向上汇总就会在某个不起眼的角落悄悄失真——总量可能对，分布一定错；均值可能对，极值一定错。<strong>而工程判断依赖的往往恰恰是极值，不是均值。</strong></p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、三个查询，测出层级设计的好坏</div>
+                <div class="compact"><p>层级设计好不好，不用看架构图，跑三个查询就知道。</p>
+<p><strong>查询一：按部位列结构。</strong> &quot;腹部有哪些器官？&quot;——若返回里出现右肾、膈，说明邻接关系被当成了从属关系混进结果；若不出现胆囊（它常被归在肝胆系统下），说明部位视图缺了一层。</p>
+<p><strong>查询二：按系统列结构。</strong> &quot;肝的血液供应包括哪些？&quot;——答案必须是肝动脉、门静脉及其分支，而这些结构同时也要能在&quot;腹腔血管&quot;视图下被检索到。<strong>同一个实体出现在两套视图里，是多重图的正常表现；若实现上必须复制两份数据，说明设计退化成树了。</strong></p>
+<p><strong>查询三：从面片反查归属。</strong> 随机取一个三角形，问它属于哪个结构、哪一层、哪一版。这个查询最苛刻，因为它要求标签与几何严格绑定。很多模型能&quot;按名字找结构&quot;，却做不到&quot;按位置找名字&quot;——后者才是仿真真正需要的（施加边界条件时，你得知道这个面是哪块组织的表面）。</p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、三个查询，测出层级设计的好坏</div>
+                <div class="compact"><p>三个查询都能在毫秒级返回、且答案可追溯到版本，层级设计就算立住了。做不到，通常不是数据库选型问题，而是当初把标签写成了&quot;图层名称&quot;而不是&quot;实体属性&quot;。</p>
+<p>这三个查询的排列是有讲究的，它们分别检验三种不同的能力，而且难度递增。查询一检验「关系轴有没有分清」，这是一个语义层面的检验，只要三条轴分开存，就容易过。查询二检验「多重图有没有被压成树」，这是一个结构层面的检验，它要求同一个实体能同时出现在多套视图里，而数据只存一份——若实现上偷偷复制了两份，短期能过查询，长期会在两份数据分叉时崩掉。查询三检验「标签与几何有没有真正绑定」，这是一个最底层的检验，它要求每一个几何单元（一个三角形、一个体素）都能反查到它的归属。<strong>三关里，前两关考的是「结构对不对」，第三关考的是「绑定实不实」，后者往往是真伪的分水岭。</strong></p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、三个查询，测出层级设计的好坏</div>
+                <div class="compact"><p>为什么第三关最难？因为它要求标签不是「贴在模型外面的说明」，而是「长在几何上的属性」。很多系统把标签做成一棵树、把几何做成一个网格，两者靠「名字」对应；一旦网格被重新三角化、被简化、被局部变形，名字与面片的对应就断了，于是「按位置找名字」立刻失效。要通过第三关，标签必须跟着几何走——每一个面片都携带一个指向实体的引用，而不是靠外部的名字匹配。<strong>「标签随几何走」听起来是工程细节，实际上是「模型可不可计算」的地基。</strong></p>
+<p>三个查询还可以反过来当「验收清单」。交付一个层级设计时，与其给一张漂亮的架构图，不如请对方当场跑这三个查询，看返回结果。返回对不对、快不快、能不能追到版本，是三个独立的问题，任何一个不过都说明设计有洞。<strong>用查询验收，比用图验收可靠，因为查询是「用」出来的，图是「画」出来的；画出来的东西总比用出来的好看。</strong></p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、三个查询，测出层级设计的好坏</div>
+                <div class="compact"><p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章的 1,000 条标签与 5%–15% 对应失败率为<strong>演算设定</strong>，用于说明量级，不对应任何具体模型或机构。</li><li>术语体系的具体版本、条目数与中拉对应关系须以现行标准为准，本章不指定版本，也不裁定任何一组同义词的取舍。</li><li>经络与穴位部分只讨论建模方法与证据等级，<strong>不判定经络或穴位的存在性与生物学机制</strong>；相关研究结论须以其原始设计与样本为准，本章不作评价。</li><li>三层标注（定位／相关性／示意）是工程建议，不构成任何标准或规范；实际项目应服从所在机构与主管部门的要求。</li><li>层级结构的选型（单树／多视图／图数据库）须结合查询需求与维护成本决定，本章不推荐具体技术栈。</li></ul>
+<p><strong>免责声明：</strong> 本章为解剖知识组织与经络建模方法的教学讨论，不构成医学意见、诊疗建议或对任何疗法有效性的判断；涉及临床的建模应用须经独立验证与伦理审查。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

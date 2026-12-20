@@ -1,31 +1,141 @@
 {
   "chapter": "14-zhiliang-pingtai",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 27,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 17
+      "chars": 24
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 85
+      "chars": 46
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 17
+      "chars": 123
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 110
+      "chars": 126
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 418
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 62
+    },
+    {
+      "n": 7,
+      "segment": 6,
+      "chars": 384
+    },
+    {
+      "n": 8,
+      "segment": 7,
+      "chars": 405
+    },
+    {
+      "n": 9,
+      "segment": 8,
+      "chars": 387
+    },
+    {
+      "n": 10,
+      "segment": 8,
+      "chars": 256
+    },
+    {
+      "n": 11,
+      "segment": 9,
+      "chars": 388
+    },
+    {
+      "n": 12,
+      "segment": 9,
+      "chars": 407
+    },
+    {
+      "n": 13,
+      "segment": 9,
+      "chars": 405
+    },
+    {
+      "n": 14,
+      "segment": 9,
+      "chars": 420
+    },
+    {
+      "n": 15,
+      "segment": 9,
+      "chars": 400
+    },
+    {
+      "n": 16,
+      "segment": 9,
+      "chars": 398
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 394
+    },
+    {
+      "n": 18,
+      "segment": 9,
+      "chars": 411
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 372
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 401
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 344
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 385
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 397
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 121
+    },
+    {
+      "n": 25,
+      "segment": 10,
+      "chars": 296
+    },
+    {
+      "n": 26,
+      "segment": 10,
+      "chars": 285
+    },
+    {
+      "n": 27,
+      "segment": 11,
       "chars": 52
     }
   ]

@@ -42,6 +42,12 @@
       "rewriteBlocks": false,
       "why": "针刀医学：教材章由 build_textbook_from_units.py 从 standards/zhendao-yixue/units.json 整篇产出（判断层在 textbook-hand.json），--std zhendao-yixue --check 逐字节比对。"
     },
+    "05-zhongyi-zhen-duan-xue": {
+      "generator": "scripts/build_zhenduan_textbook_v5.py",
+      "rewriteBlocks": false,
+      "layerLabel": "源教材正文层",
+      "why": "中医诊断学（第五版底本）：6 章由 build_zhenduan_textbook_v5.py 从 standards/zhenduan/底本.json 整篇产出（判断层在 standards/zhenduan/textbook-hand.json 的 X.3 讲义），--check 逐字节比对。"
+    },
     "12-daodi-yaocai": {
       "generator": "scripts/build_textbook_from_units.py",
       "rewriteBlocks": false,

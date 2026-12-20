@@ -1,31 +1,156 @@
 {
   "chapter": "13-gu-guanjie",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 30,
+  "segmentCount": 13,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 15
+      "chars": 23
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 89
+      "chars": 34
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 19
+      "chars": 120
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 113
+      "chars": 129
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 391
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 109
+    },
+    {
+      "n": 7,
+      "segment": 6,
+      "chars": 399
+    },
+    {
+      "n": 8,
+      "segment": 6,
+      "chars": 90
+    },
+    {
+      "n": 9,
+      "segment": 7,
+      "chars": 415
+    },
+    {
+      "n": 10,
+      "segment": 7,
+      "chars": 69
+    },
+    {
+      "n": 11,
+      "segment": 8,
+      "chars": 350
+    },
+    {
+      "n": 12,
+      "segment": 8,
+      "chars": 139
+    },
+    {
+      "n": 13,
+      "segment": 9,
+      "chars": 404
+    },
+    {
+      "n": 14,
+      "segment": 9,
+      "chars": 308
+    },
+    {
+      "n": 15,
+      "segment": 10,
+      "chars": 405
+    },
+    {
+      "n": 16,
+      "segment": 10,
+      "chars": 390
+    },
+    {
+      "n": 17,
+      "segment": 10,
+      "chars": 407
+    },
+    {
+      "n": 18,
+      "segment": 10,
+      "chars": 403
+    },
+    {
+      "n": 19,
+      "segment": 10,
+      "chars": 191
+    },
+    {
+      "n": 20,
+      "segment": 11,
+      "chars": 361
+    },
+    {
+      "n": 21,
+      "segment": 11,
+      "chars": 375
+    },
+    {
+      "n": 22,
+      "segment": 11,
+      "chars": 382
+    },
+    {
+      "n": 23,
+      "segment": 11,
+      "chars": 397
+    },
+    {
+      "n": 24,
+      "segment": 11,
+      "chars": 406
+    },
+    {
+      "n": 25,
+      "segment": 11,
+      "chars": 318
+    },
+    {
+      "n": 26,
+      "segment": 11,
+      "chars": 406
+    },
+    {
+      "n": 27,
+      "segment": 11,
+      "chars": 257
+    },
+    {
+      "n": 28,
+      "segment": 12,
+      "chars": 412
+    },
+    {
+      "n": 29,
+      "segment": 12,
+      "chars": 83
+    },
+    {
+      "n": 30,
+      "segment": 13,
       "chars": 52
     }
   ]

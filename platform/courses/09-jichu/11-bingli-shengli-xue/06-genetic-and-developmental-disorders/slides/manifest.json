@@ -1,7 +1,7 @@
 {
   "chapter": "06-genetic-and-developmental-disorders",
-  "slideCount": 28,
-  "segmentCount": 11,
+  "slideCount": 31,
+  "segmentCount": 13,
   "slides": [
     {
       "n": 1,
@@ -111,36 +111,51 @@
     {
       "n": 22,
       "segment": 9,
-      "chars": 366
+      "chars": 289
     },
     {
       "n": 23,
-      "segment": 9,
-      "chars": 74
+      "segment": 10,
+      "chars": 401
     },
     {
       "n": 24,
-      "segment": 10,
-      "chars": 376
+      "segment": 11,
+      "chars": 366
     },
     {
       "n": 25,
-      "segment": 10,
-      "chars": 406
+      "segment": 11,
+      "chars": 74
     },
     {
       "n": 26,
-      "segment": 10,
-      "chars": 386
+      "segment": 12,
+      "chars": 376
     },
     {
       "n": 27,
-      "segment": 10,
-      "chars": 295
+      "segment": 12,
+      "chars": 406
     },
     {
       "n": 28,
-      "segment": 11,
+      "segment": 12,
+      "chars": 387
+    },
+    {
+      "n": 29,
+      "segment": 12,
+      "chars": 308
+    },
+    {
+      "n": 30,
+      "segment": 12,
+      "chars": 147
+    },
+    {
+      "n": 31,
+      "segment": 13,
       "chars": 52
     }
   ]

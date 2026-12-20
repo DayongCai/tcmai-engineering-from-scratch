@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 4 章 · 信息安全管理 · 幻灯片</title>
+<title>第 4 章 · 信息安全管理：权限不是一张表，是一条能被审计的证据链 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,209 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 4 章 · 信息安全管理</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 4 章 · 信息安全管理：权限不是一张表，是一条能被审计的证据链</h1></div>
+  <div class="slide-foot"><span>1 / 30</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《卫生信息管理·信息安全管理》」——教材第4章。本章要回答的是：信息安全管理：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「慢藏诲盗，冶容诲淫。」——《周易·系辞上》</blockquote></div>
+  <div class="slide-foot"><span>2 / 30</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">信息安全管理：本课第 4 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一次院内自查：系统里 200 个可查病历的账号，43 个属于已离职或已转岗人员，其中 9 个在近半年仍有登录记录；再看 30 天的导出日志，6 个账号在凌晨 1 点到 4 点之间批量导出过病案，单次最多 1,800 条，没有一条触发告警。系统通过了等保测评，权限表也配得整整齐齐——问题在于，没有人定期看那张表和那份日志。</p></div>
+  <div class="slide-foot"><span>3 / 30</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（信息管理的判据是「数据可溯源、标准可对齐、系统可交接」）+ 知识积累（本章 11 单元 17,250 汉字；三辨主 <strong>制度与规则 109</strong>；四位面（章群结构）主 <strong>系统与安全 17250</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（临床要快、要能跨科调阅，安全要严、要能拒绝，两个目标在同一秒冲突，默认结果永远是「先放开」）+ 知识积累（安全管理被当成买设备与过测评，缺的是把「谁在什么时候能动哪条数据」变成可验证、可追溯的证据链的能力）。</p></div>
+  <div class="slide-foot"><span>4 / 30</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、风险管理的起点是承认残余</div>
+                <div class="compact dense"><p>安全管理的目标不是零风险——零风险意味着系统不可用。可行目标是：<strong>识别资产、列出威胁、评估影响、把风险降到可接受并留下记录</strong>。</p>
+<p>一个够用的评估表四列就够：</p>
+<div class="table-wrap"><table><thead><tr><th>资产</th><th>威胁</th><th>影响</th><th>现有控制</th></tr></thead><tbody><tr><td>病案数据库</td><td>内部越权查询</td><td>隐私泄露、处罚</td><td>角色权限 + 日志（未审）</td></tr><tr><td>检验接口</td><td>报文被篡改</td><td>错误结果进入病历</td><td>传输加密、未做完整性校验</td></tr><tr><td>运维终端</td><td>弱口令、共享账号</td><td>全库失守</td><td>域账号（部分本地管理员）</td></tr><tr><td>备份介质</td><td>丢失、未加密</td><td>全量泄露</td><td>机房上锁，介质未加密</td></tr></tbody></table></div>
+<p>这张表的用处在于暴露「控制写在制度里、没落在系统里」的项。比如「日志未审」——有日志不等于有审计，日志只有被人定期看、并且能触发动作，才构成控制。评估结论要写成可验收的句子：「高风险项 2 个，Q2 前完成日志审阅制度化，责任人××」，而不是「已加强安全管理」。</p></div></div>
+  <div class="slide-foot"><span>5 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、风险管理的起点是承认残余</div>
+                <div class="compact"><p>风险接受要留痕。已知某台老设备不能打补丁，仍然接入内网，这个决定必须有人签字、有补偿措施（网段隔离、访问白名单）、有复核期限。没有签字的风险接受，出事时就是「无人知情」。</p>
+<p>资产识别先把「数据、系统、终端、介质、账号」五类分开列，因为它们的威胁与控制落在五个不同的地方。数据怕越权与泄露，系统怕漏洞与配置错误，终端怕弱口令与恶意程序，介质怕丢失，账号怕共用与未停用。混在一起评估，结论通常只剩一句「加强管理」。</p>
+<p>威胁建模有三种便宜做法：<strong>资产—威胁矩阵</strong>（每类资产列三种最可能的威胁，逐格填现有控制）、<strong>攻击路径推演</strong>（从「谁能接触到什么」出发画一条最短路径，看哪一步没有拦阻）、<strong>场景复盘</strong>（拿同行已发生的事件逐条问「我们这里能不能发生」）。三种里最有说服力的是第三种，因为它不需要想象力，只需要承认别人踩过的坑自己也有。</p></div></div>
+  <div class="slide-foot"><span>6 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、风险管理的起点是承认残余</div>
+                <div class="compact"><p>风险值不能只写高、中、低。可用的算法是「可能性 × 影响」各分三档，交叉成九格；最需要处理的是「高可能 × 高影响」与「高可能 × 中影响」两格，其余进观察清单。处置有四种动作：<strong>规避</strong>（不做这件事）、<strong>降低</strong>（加控制）、<strong>转移</strong>（合同或保险）、<strong>接受</strong>（签字留痕）。四种都要写明责任人与复核日期，写「已关注」不算处置。</p>
+<p>合成一例（非实测）：某院自查时把「备份介质未加密」评为低风险，理由是介质锁在机房。按可能性与影响重评：介质丢失的可能性不低（搬运、维修、报废三个环节都可能流出），影响是全量数据，应属「中可能 × 高影响」。改判后只做了一件事——全量备份加密，成本很低，但此前三年没人做，因为它一直被标成低风险。</p></div></div>
+  <div class="slide-foot"><span>7 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、风险管理的起点是承认残余</div>
+                <div class="compact"><p>残余风险要每年复核一次，而不是立项时评一次就归档。复核看三件事：上年签字接受的风险是否仍然可接受、补偿措施是否仍在生效、外部环境是否变化（新业务、新接口、新法规）。三件事里最容易失效的是补偿措施——网段隔离做了，后来为了某个系统临时放开，就再也没收回。</p>
+<p>风险台账要与资产台账对齐。两张表对不上，说明有一方在空转：要么资产清单漏了系统，要么风险评估没覆盖新增资产。</p></div></div>
+  <div class="slide-foot"><span>8 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、身份与权限：四个能被检查的判据</div>
+                <div class="compact"><p>权限设计的原则人人会背，能落地的判据只有四条，且每条都能被抽查：</p>
+<p><strong>唯一身份</strong>。一人一号，禁止科室共用。共用账号一旦出事，日志只能指到科室，指不到人；而绝大多数内部泄露的第一层掩护就是共用账号。</p>
+<p><strong>离职即停</strong>。账号生命周期必须与人事异动联动。做不到实时联动，就做定期对账：每月拿在岗名单与账号列表做一次差集，差集必须清零。上面那个 43 个未停用账号的例子，缺的就是这一步——技术上十分钟，管理上一年没人做。</p>
+<p><strong>最小权限 + 定期复核</strong>。角色按岗位设，不按人设；授权要有到期时间，默认三个月，续期需重新确认。急诊、会诊等场景需要跨科调阅，用<strong>紧急授权（break-glass）</strong>：允许临时打开，但必须填写理由、强制弹窗告知、事后 24 小时内由科室负责人复核。把 break-glass 做成静默开关，等于给越权查询发了一张通行证。</p></div></div>
+  <div class="slide-foot"><span>9 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、身份与权限：四个能被检查的判据</div>
+                <div class="compact"><p><strong>职责分离</strong>。能改权限的人不能审日志，能导数据的人不能批自己的申请。小机构人手不足时允许兼任，但要书面写明兼的是哪几个角色，并由上级做补偿性复核。</p>
+<p>权限模型的选择不必追新：角色模型（RBAC）覆盖八成场景，属性模型（ABAC）适合「同科室 + 主管医师 + 就诊期间」这类复合条件。混用时要把判定逻辑集中在一处，否则前端隐藏了按钮、后端没校验，等于没做。</p>
+<p>账号生命周期有六个节点，每个节点都要有系统动作而不是靠人记：<strong>入职</strong>（按岗位自动建号，权限来自角色而不是复制同事）、<strong>调岗</strong>（换角色时旧权限自动回收）、<strong>休假</strong>（长期离岗自动降权或停用）、<strong>返岗</strong>（重新确认后恢复，不沿用旧权限）、<strong>离职</strong>（当日停用，含单点登录与移动端）、<strong>外包与厂商</strong>（临时账号带到期时间，不得常设）。六个节点里最容易漏的是调岗与厂商——前者留下安静的多余权限，后者留下长期的后门。</p></div></div>
+  <div class="slide-foot"><span>10 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、身份与权限：四个能被检查的判据</div>
+                <div class="compact"><p>权限复核有三种方法，互相补充：<strong>名单对账</strong>（在岗名单与账号列表做差集，差集必须清零）、<strong>使用反查</strong>（从访问日志反推谁在查不属于他岗位的病人，比看权限表有效）、<strong>异常检测</strong>（非工作时间、异地登录、单日查询量突变）。三种里只有第一种能定期全量做，另外两种是抽样与告警。</p>
+<p>复合权限（如同科室 + 主管医师 + 就诊期间）用属性表达更清楚，但策略必须集中管理。判定逻辑分散在前端与各系统的结果是：前端隐藏了按钮，后端接口没校验，越权只需要直接调接口。可验收的做法是——用无权账号直接调用一次受限操作，必须被拒绝并留下「被拒」日志。</p>
+<p>合成一例（非实测）：某院做权限复核，用访问日志反查「查询了非本科室患者」的账号，发现一个门诊医师账号每天查询大量产科病历。核实后是共用账号，使用者包括两名轮转医师。权限表上看一切正常，日志一看就露。这类发现只能靠使用侧的数据，权限配置本身永远查不出来。</p></div></div>
+  <div class="slide-foot"><span>11 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、身份与权限：四个能被检查的判据</div>
+                <div class="compact"><p>安全控制与临床效率的摩擦点集中在三处：跨科调阅、批量查询、外发文件。三处的处理方式不同：跨科调阅用紧急授权加事后复核；批量查询用审批加结果留痕；外发文件用水印加用途登记。把三处都做成「一律禁止」，结果是临床绕开系统用聊天工具传数据——那才是真正的失控。</p>
+<p>紧急授权必须有审计闭环，否则它就是后门。闭环有四步：<strong>申请</strong>（选理由，写对象）、<strong>告知</strong>（系统弹窗提示本次调阅将被复核）、<strong>复核</strong>（二十四小时内由科室负责人确认合理性）、<strong>统计</strong>（按月公布启用次数与复核结论）。四步里第三步最容易被省略，而它正是「紧急」与「随意」的分界。</p>
+<p>权限的定期复核要有一个可交付物：一份<strong>差异清单</strong>，列出现在有权限但不应有、应有但没有的账号，逐条注明处理结果。只开会议口头确认的复核，等于没有复核。</p></div></div>
+  <div class="slide-foot"><span>12 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、加密与脱敏：三种手段，三种失效方式</div>
+                <div class="compact dense"><p>加密解决「拿到文件也读不出」，脱敏解决「能读但不该认出是谁」。两者常被当成同义词，实际互补。</p>
+<p><strong>传输加密</strong>是底线，且要双向校验——只加密不校验证书，中间人可以合法地坐在中间。<strong>存储加密</strong>要区分介质加密（整盘）与字段加密（身份证号、联系方式），前者防丢盘，后者防越权查询与备份泄露。<strong>密钥管理</strong>是最容易被忽略的一环：密钥与应用配置放在同一台机器上，加密只剩形式。</p>
+<p>脱敏有三种做法，各自有明确的失效场景：</p>
+<div class="table-wrap"><table><thead><tr><th>做法</th><th>示例</th><th>失效场景</th></tr></thead><tbody><tr><td>掩码</td><td>张*、138****1234</td><td>小样本中结合科室与日期仍可定位</td></tr><tr><td>泛化</td><td>出生日期→年龄段，住址→区县</td><td>泛化粒度过细（如 5 岁一段 + 邮编）仍可重识别</td></tr><tr><td>假名化</td><td>患者号替换为随机串</td><td>保留映射表，本质仍是个人信息</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>13 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、加密与脱敏：三种手段，三种失效方式</div>
+                <div class="compact"><p>判断脱敏是否足够，不看处理了多少字段，看<strong>准标识符的组合是否仍唯一</strong>。一个实用的自检：任取一条记录，用剩余字段在数据集内做一次查询，命中条数是否为 1。命中为 1 就说明还能锁定个体。</p>
+<p>假名化要额外管好映射表：单独存放、单独授权、访问留痕、设定销毁期。映射表和数据放在同一个库里，等于没做假名化。</p>
+<p>密钥管理要管四件事，缺一件加密就等于没做：<strong>生成</strong>（强度足够、随机源可信）、<strong>存放</strong>（与数据分离，不放在同一台机器或同一个配置文件里）、<strong>轮换</strong>（定期更换，且旧数据仍可解）、<strong>销毁</strong>（密钥销毁要有记录，否则删掉的数据仍可被解密还原）。四件事里最容易跳过的是轮换与销毁——前者因为怕影响业务，后者因为没人认为密钥也需要销毁。</p></div></div>
+  <div class="slide-foot"><span>14 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、加密与脱敏：三种手段，三种失效方式</div>
+                <div class="compact"><p>脱敏强度可分四档，按场景选：<strong>遮蔽</strong>（只显示部分字符，用于界面展示）、<strong>替换</strong>（用假值替换并保持格式，用于测试环境）、<strong>泛化</strong>（降低精度，用于统计分析）、<strong>合成</strong>（生成统计特征相近的假记录，用于开发演示）。四档的失效方式不同：遮蔽在截图与短信场景会泄露；替换若映射可逆等于假名化；泛化在细粒度组合下仍可重识别；合成的风险是「特征相近但个体不真实」，用它验证模型会高估效果。</p>
+<p>再识别的成本要算一次，而不是只做定性判断。合成演算：一个数据集保留性别、五岁年龄段、区县三级住址、就诊月份四项。按某地常住人口估算，若某一格（如女性、七十至七十四岁、某区、某月就诊）的人数只有个位数，那么这四项组合再叠加病种就足以锁定个体。判断标准不是有没有姓名，而是组合后的最小格人数。最小格人数小于三，就应继续泛化或合并类别。</p></div></div>
+  <div class="slide-foot"><span>15 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、加密与脱敏：三种手段，三种失效方式</div>
+                <div class="compact"><p>脱敏与共享要组合使用，不能只做一样。常见组合有三：<strong>院内分析</strong>（脱敏 + 只读账号 + 查询留痕）、<strong>对外科研</strong>（去标识 + 最小数据集 + 用途登记 + 定期销毁）、<strong>第三方开发</strong>（合成数据或托管环境，原始数据不出域）。三种组合的差别不在技术难度，在「谁承担重识别风险」。</p>
+<p>加密的实际效果取决于覆盖面。只加密数据库、不加密备份与导出文件，等于没加密——泄露通常发生在备份与导出这两个环节。可验收的检查是：列一份数据副本清单（生产库、备份、测试库、导出目录、个人终端缓存），逐个确认是否加密。清单列不全，覆盖面就不可信。</p>
+<p>还有一个常被忽略的点：加密会影响性能与可用性，尤其在老旧系统上。上线前要测三件事：查询响应是否可接受、备份窗口是否够、故障恢复时间是否变长。不测就上，往往在上线后以「临时关闭加密」告终。</p></div></div>
+  <div class="slide-foot"><span>16 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、审计：日志的五个要素与一条链</div>
+                <div class="compact"><p>一条合格的访问日志至少包含五要素：<strong>谁</strong>（唯一账号，不是共用账号）、<strong>何时</strong>（统一时钟，精确到秒）、<strong>从哪</strong>（终端 IP 与设备标识）、<strong>做了什么</strong>（查询、修改、导出，含对象标识与条数）、<strong>结果</strong>（成功/失败/被拒）。缺「结果」的日志无法区分「尝试越权」与「越权成功」，这两种事件的处置完全不同。</p>
+<p>日志本身要满足三条：<strong>不可篡改</strong>（写入后只追加，或用哈希链把每条记录的摘要串起来）、<strong>可检索</strong>（能按患者、按账号、按时间反查）、<strong>有保留期</strong>（不少机构按半年滚动覆盖，恰好覆盖掉需要追溯的窗口）。</p>
+<p>哈希链的做法很轻：</p>
+<div class="codeblock"><div class="codeblock-lang">js</div><pre><code class="lang-js"></code></pre></div></div></div>
+  <div class="slide-foot"><span>17 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、审计：日志的五个要素与一条链</div>
+                <div class="compact dense"><p>// 每条日志的 hash 包含上一条的 hash，任何回改都会断链
+function append(prev, entry) {
+  const body = JSON.stringify({ ...entry, prevHash: prev.hash });
+  return { ...entry, prevHash: prev.hash, hash: sha256(body) };
+}
+function verify(chain) {
+  let prev = { hash: 'GENESIS' };
+  for (const e of chain) {
+    const body = JSON.stringify({ ...e, prevHash: prev.hash });
+    if (sha256(body) !== e.hash || e.prevHash !== prev.hash) return false;
+    prev = e;
+  }
+  return true;
+}</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text"></code></pre></div></div></div>
+  <div class="slide-foot"><span>18 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、审计：日志的五个要素与一条链</div>
+                <div class="compact"><p>真正的难点不在实现，在<strong>审阅</strong>。可操作的制度是：高危操作（批量导出、跨科调阅、权限变更）实时告警；全量日志每周抽样审阅并留记录；每季度做一次「异常账号」专项（长期未登录、非工作时间高频访问、单日导出量超阈值）。上面凌晨导出 1,800 条的例子，只要有一条「单日导出超 500 条即告警」的规则，就会在第一次发生时就暴露。</p>
+<p>日志分析有三种做法，成本与发现能力递增：<strong>规则命中</strong>（单日导出超阈值、非工作时间访问、同一账号多地登录）、<strong>基线偏离</strong>（以个人或科室的历史行为为基线看偏离程度）、<strong>关联分析</strong>（把登录、查询、导出、外发四类事件按账号串起来看完整链条）。只做规则命中，抓得住明显的越权；做关联分析才能回答「他查了这些病人之后，数据去了哪里」。</p></div></div>
+  <div class="slide-foot"><span>19 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、审计：日志的五个要素与一条链</div>
+                <div class="compact"><p>审计要有四个节奏，缺一个就会漏：<strong>实时</strong>（高危操作当场告警并通知责任人）、<strong>每日</strong>（失败登录与被拒访问汇总）、<strong>每周</strong>（抽样审阅高危账号的行为）、<strong>每季</strong>（专项：长期未登录、权限与岗位不符、导出量异常）。四个节奏里最容易被砍掉的是每周抽样——它不产生报表，只产生结论，而结论往往意味着要去找人谈话。</p>
+<p>审计结论必须能落到动作，三种动作就够：<strong>纠正</strong>（停用、收回权限）、<strong>整改</strong>（改配置、改流程）、<strong>说明</strong>（确认属正常业务，记录理由）。只写「已核查，无异常」的审计报告，第二年不会有人再看。</p>
+<p>合成一例（非实测）：某院上了导出告警，阈值设为单日五百条。上线首月告警十七条，逐条核查后十四条属正常（病案归档、费用对账），两条是科研导出未报备，一条来自离职人员仍可用的账号。第十七条最有价值——它不是因为导出量大，而是因为那个账号本不该存在。告警的真正作用往往不是抓现行，而是把本该不存在的东西暴露出来。</p></div></div>
+  <div class="slide-foot"><span>20 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、审计：日志的五个要素与一条链</div>
+                <div class="compact"><p>日志完整性要定期验证，而不是只在设计时说起。做法很轻：每周抽一段时间窗的日志，重算一遍链式摘要，看是否连通；断裂即告警。只在出事后才验，验出来的往往正是被删改过的那一段。</p>
+<p>日志保留期要与追溯需求对齐，不能只按存储成本定。三类需求决定下限：<strong>纠纷举证</strong>（通常以年计）、<strong>安全事件追溯</strong>（通常数月，但要覆盖发现延迟）、<strong>合规检查</strong>（按监管要求）。保留期短于追溯窗口，等于把最需要的那段时间删掉了。</p>
+<p>日志的可用性还取决于时钟。各系统时钟不同步时，同一次操作在两张日志里相差几分钟，关联分析就断了。基线要求是全院统一时间源，误差在秒级；做不到的，至少在日志里记录本机时钟偏移量。</p>
+<p>审计报告要能自证。可用的写法是：本期审阅了多少条、命中多少、核查结论分布（纠正/整改/说明）、未闭环项与责任人。只写结论不写样本量的报告，无法判断审计是做了还是没做。</p></div></div>
+  <div class="slide-foot"><span>21 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、审计：日志的五个要素与一条链</div>
+                <div class="compact"><p>审计的独立性也要有人保证：能改日志配置的人，不应同时负责审阅日志；能停用账号的人，不应自己批准停用。人手不足时的替代方案是外部复核——每季度请第三方或上级单位抽查一段日志，结论直接报到分管领导。</p></div></div>
+  <div class="slide-foot"><span>22 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、分级保护与事件响应：从「过测评」到「能处置」</div>
+                <div class="compact"><p>分级保护的正确理解是<strong>按重要程度分配控制强度</strong>，不是一次性拿证。流程是：定级（业务受侵害的程度）→ 备案 → 建设整改 → 测评 → 持续监督。测评通过只说明某一天的状态合规，不说明此后一年有效；真正的持续性是月度自查与年度复测。</p>
+<p>数据分类分级是同一件事的另一面。按敏感度分四级足够用：可公开（科室介绍、专家出诊）、内部（排班、库存）、敏感（病历、检验）、高敏（精神心理、遗传、生殖、传染病特定病种）。分级的结果要直接映射到控制：高敏数据默认不导出、不跨院区、不做批量查询，需要单独审批。</p>
+<p>分级落地最常见的失败是「分完了没有控制差异」。表格上四级写得清楚，实际权限配置里四级共用一个角色，谁都能查。可验收的做法是：每一级选一个典型操作（如「按科室导出一个月明细」），实际执行一次，看是否被拦、是否触发审批、是否留痕。三个动作有一个不成立，分级就只停在文档上。</p></div></div>
+  <div class="slide-foot"><span>23 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、分级保护与事件响应：从「过测评」到「能处置」</div>
+                <div class="compact dense"><p>事件响应分四步，每步都要有预案而不是临场发挥：<strong>遏制</strong>（断网、停账号、保现场，先别急着重装系统）、<strong>取证</strong>（镜像磁盘、导出日志、记录时间线，注意取证动作本身要留痕）、<strong>恢复</strong>（从干净备份恢复，验证完整性）、<strong>复盘</strong>（根因、影响范围、整改项与责任人）。演练频率建议每年至少一次桌面推演、一次实操；只写预案不演练，第一次执行就是真事故。</p>
+<p>对外报告要分清两类：涉及个人信息泄露的，按规定的时限与渠道报告并通知受影响个人；涉及系统故障的，按业务连续性预案处理。两类混在一起报，容易既误了时限又说不清影响。</p>
+<p>备份与业务连续性要落到两个数上：<strong>RTO</strong>（能容忍停多久）与<strong>RPO</strong>（能容忍丢多少数据）。门诊系统 RTO 可能是 30 分钟、RPO 5 分钟；病案归档系统 RTO 一天也能接受。定了这两个数，备份策略、异地机房、双活还是主备，才有讨论的基础。只问「有没有灾备」而不问 RTO/RPO，答案必然是「有」，而真停机时没人知道要等多久。</p></div></div>
+  <div class="slide-foot"><span>24 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、分级保护与事件响应：从「过测评」到「能处置」</div>
+                <div class="compact"><p>「慢藏诲盗」，收藏不严等于招贼。信息安全的实质不是把门锁得更厚，而是让每一次开门都有人、有理由、有记录、有人复核。</p>
+<p>定级看三个维度，不必求精细：<strong>受侵害的客体</strong>（个人权益、机构运行、公共利益）、<strong>侵害程度</strong>（一般、严重、特别严重）、<strong>影响范围</strong>（单科室、全院、跨机构）。三维交叉后落到档位，档位决定控制强度：低档做基础防护与日志；中档加访问控制、加密、定期测评；高档加专区存放、双人审批、独立审计。定级的产出不是一张证书，而是一份「哪类数据适用哪档控制」的对照表。</p>
+<p>演练要写脚本，不写「开展应急演练」这种句子。四个基本脚本：<strong>账号失陷</strong>（发现异常登录 → 停号 → 查访问范围 → 通知）、<strong>数据泄露</strong>（确认范围 → 遏制 → 取证 → 报告与通知）、<strong>勒索加密</strong>（隔离 → 从干净备份恢复 → 验证 → 复盘）、<strong>核心系统宕机</strong>（切换 → 验证业务可用 → 回切）。每个脚本写清触发条件、前三十分钟的动作、谁有权拍板。</p></div></div>
+  <div class="slide-foot"><span>25 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、分级保护与事件响应：从「过测评」到「能处置」</div>
+                <div class="compact"><p>RTO 与 RPO 要按系统分级写，不能全院一个数：门诊与急诊挂号的 RTO 以分钟计，RPO 以秒或分钟计；住院医嘱与护理记录以小时计；病案归档与统计报表可以按天计。分级之后，备份频率、异地副本、双活还是主备才有依据。反过来，先买设备再定 RTO，通常买贵一倍而恢复更慢。</p>
+<p>合成一例（非实测）：某院演练勒索加密，脚本要求三十分钟内隔离并确认备份可用。实际演练在第十二分钟卡住——备份清单在另一台被加密的服务器上，没人知道最近一次成功备份是哪天。演练的价值就在这里：它把「以为有备份」变成「知道备份在哪、能不能用、要多久」。</p>
+<p>备份要按「三份、两种介质、一份异地」的骨架设计，但骨架不等于可用。可用的判据是三个数：最近一次成功恢复的时间、恢复耗时、恢复后校验通过率。三个数每季度实测一次，写进报告；只报「备份成功率」的，报的是备份动作，不是恢复能力。</p></div></div>
+  <div class="slide-foot"><span>26 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、分级保护与事件响应：从「过测评」到「能处置」</div>
+                <div class="compact"><p>恢复演练要覆盖两类场景：单表误删（考的是细粒度恢复）与整库损坏（考的是全量恢复与业务切换）。只练其中一类，另一类真出事时一定手忙脚乱。</p>
+<p>安全投入的排序有个实用原则：先做「一次投入、长期有效」的，再做「持续投入、逐步收敛」的。前者如账号与权限治理、日志留存、备份恢复；后者如威胁监测、攻防演练。反过来做，往往在基础还没打牢时就买了昂贵的检测设备，而设备报出的告警没人能处置。</p>
+<p>外包与云服务要单独写责任划分，四件事不能含糊：<strong>谁能访问数据</strong>（运维访问须审批、须留痕、须最小化）、<strong>数据放在哪</strong>（地域与机房，跨境须单独评估）、<strong>故障时谁负责</strong>（响应时限、通报义务、赔偿方式）、<strong>退出时怎么交还</strong>（数据导出格式、期限、删除证明）。四件事写进合同，出事时才有依据；只写「提供安全服务」的条款，等于什么都没写。</p></div></div>
+  <div class="slide-foot"><span>27 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、分级保护与事件响应：从「过测评」到「能处置」</div>
+                <div class="compact"><p>事件响应的第一小时最关键，三件事按顺序做：<strong>确认范围</strong>（哪些系统、哪些数据、多少条记录）、<strong>遏制</strong>（断网、停号、保现场）、<strong>固定证据</strong>（镜像、导出日志、记录时间线）。顺序颠倒的典型错误是先重装系统，结果既丢了证据，也没弄清范围，报告时只能写「疑似泄露」。</p>
+<p>演练之后要有整改台账，三项内容：发现的问题、整改动作、复演时间。没有复演的整改，通常在下一次演练时原样重现。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>28 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><ul><li>本章账号数、导出条数均为<strong>演算设定</strong>，用于说明检查方法，不代表任何机构的真实审计结果。</li><li>提到的技术手段（哈希链、字段加密、break-glass）是常见工程做法，具体强度须按本机构定级结果与业务连续性要求确定，不能照抄阈值。</li><li>安全控制与临床效率存在真实冲突。跨科调阅每多一次确认，急诊就多几秒；本章主张的是<strong>把摩擦放在可解释的地方</strong>（紧急授权 + 事后复核），而不是取消摩擦。</li><li>安全不是一次性项目。任何「已通过测评所以安全」的结论都不成立；评价应看近 12 个月的告警处置率、账号对账差集、演练整改完成率。</li></ul>
+<p><strong>免责声明：</strong> 本章为卫生信息安全管理与隐私保护的教学讨论，不构成安全建设方案、合规审查或法律意见；具体控制措施与事件处置，须依现行规定与本机构安全管理制度执行。</p></div></div>
+  <div class="slide-foot"><span>29 / 30</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>30 / 30</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

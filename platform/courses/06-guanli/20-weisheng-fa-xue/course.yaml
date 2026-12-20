@@ -31,107 +31,107 @@ chapters:
   - slug: 01-f1
     title: 一次准入要问四遍：卫生法的渊源不是书目，是顺位
     video: rendered
-    estimate_minutes: 0.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.77      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-f2
     title: 名不正则责不归：卫生法律关系的三要素与主体资格
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.38      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-f3
     title: 规则不是写出来的，是审出来的
     video: rendered
-    estimate_minutes: 0.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.00      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-f4
     title: 管得住权力的不是权限，是记录：卫生监督与行政处罚
     video: rendered
-    estimate_minutes: 0.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.68      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-f5
     title: 一张证照定三件事：医疗机构的准入、范围与责任
     video: rendered
-    estimate_minutes: 0.87      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.40      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.48      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-f6
     title: 有权才敢救：医师的执业权利是一组授权，义务是一组「亲自」
     video: rendered
-    estimate_minutes: 0.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.33      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.53      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-f7
     title: 同意不是签字：告知的三个层次与同意的四种失效
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.68      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-f8
     title: 谁主张谁举证，可病历在谁手里
     video: rendered
-    estimate_minutes: 0.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.78      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-f9
     title: 药有两副面孔：疗效与风险共用一条审批线
     video: rendered
-    estimate_minutes: 0.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.87      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.72      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-f10
     title: 器械不分贵贱，只分风险：一条分级线怎么管住三类产品
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.15      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-f11
     title: 防疫是拿自由换时间：四种措施强度与一条比例线
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.85      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.44      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-f12
     title: 「基本」是一个财政词：服务清单的边界怎么划
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.30      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-f13
     title: 医保不是报销比例，是一套议价机制
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.83      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-f14
     title: 中医的合法性不在疗效，在资格与方法说没说清
     video: rendered
-    estimate_minutes: 0.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.87      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.48      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.83      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-f15
     title: 安全的标准是「不得含有」，不是「检出即有害」
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.27      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 16-f16
     title: 身体能给出什么：三种不可买卖与一个同意例外
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.25      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 17-f17
     title: 救济不是纠正错误，是发一把能开门的钥匙
     video: rendered
-    estimate_minutes: 0.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.12      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 18-f18
     title: 判据能教，条文不能教：十八门知识怎么压成一张调用图
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.85      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

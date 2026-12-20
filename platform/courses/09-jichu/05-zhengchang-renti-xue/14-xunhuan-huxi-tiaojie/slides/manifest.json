@@ -1,7 +1,7 @@
 {
   "chapter": "14-xunhuan-huxi-tiaojie",
-  "slideCount": 16,
-  "segmentCount": 10,
+  "slideCount": 26,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
@@ -76,11 +76,61 @@
     {
       "n": 15,
       "segment": 9,
-      "chars": 377
+      "chars": 378
     },
     {
       "n": 16,
+      "segment": 9,
+      "chars": 413
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 271
+    },
+    {
+      "n": 18,
       "segment": 10,
+      "chars": 375
+    },
+    {
+      "n": 19,
+      "segment": 10,
+      "chars": 329
+    },
+    {
+      "n": 20,
+      "segment": 10,
+      "chars": 270
+    },
+    {
+      "n": 21,
+      "segment": 10,
+      "chars": 303
+    },
+    {
+      "n": 22,
+      "segment": 10,
+      "chars": 360
+    },
+    {
+      "n": 23,
+      "segment": 10,
+      "chars": 381
+    },
+    {
+      "n": 24,
+      "segment": 10,
+      "chars": 346
+    },
+    {
+      "n": 25,
+      "segment": 11,
+      "chars": 377
+    },
+    {
+      "n": 26,
+      "segment": 12,
       "chars": 52
     }
   ]

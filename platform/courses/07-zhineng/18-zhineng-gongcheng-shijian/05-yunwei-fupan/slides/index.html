@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 5 章 · 运维、监控与事故复盘 · 幻灯片</title>
+<title>第 5 章 · 复盘不是找责任人，是把下一次的失败提前写出来 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,101 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 5 章 · 运维、监控与事故复盘</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 5 章 · 复盘不是找责任人，是把下一次的失败提前写出来</h1></div>
+  <div class="slide-foot"><span>1 / 16</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·运维、监控与事故复盘》」——第5阶段。本章要回答的是：运维、监控与事故复盘：这一阶段要交付什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「前事之不忘，后事之师。」——《战国策·赵策一》</blockquote></div>
+  <div class="slide-foot"><span>2 / 16</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">运维、监控与事故复盘：本课第 5 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一个院内智能应用上线一年，记录在案的事件 37 起。按根因归类：证书过期 9 起、磁盘写满 6 起、上游接口变更未通知 9 起、配置误改 7 起、模型输入异常 4 起，其余零散。<strong>前 24 起占了三分之二，且分属三种根因。</strong> 平均恢复时间 4 小时 12 分，其中约 3 小时花在「先搞清楚是哪里坏了」。这一年开了 12 次复盘会，每份纪要都有「改进项」，年底清点时，12 份纪要里的 43 条改进项，完成并验证的只有 5 条，其余状态是「已排期」。更值得注意的是监控：每月产生约 1,400 条告警，其中 1,180 条没有人做任何处理——不是不想处理，是分不清哪条该处理。</p></div>
+  <div class="slide-foot"><span>3 / 16</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（工程实践的判据是「可复现—可评测—可交付」三件，缺一件就不算做完）+ 知识积累（本章 11 单元 16,209 汉字；三辨主 <strong>风险与合规 164</strong>；四位面（阶段结构）主 <strong>运维与交付 16209</strong>；引书 <strong>4 部 4 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（医院系统多、厂商多、变更不受单一项目组控制；运维人力被日常事务填满，没有余量做预防）+ 知识积累（团队把运维理解为「出问题就修」，缺少把事件转成可执行改进项的机制；复盘停留在描述经过，没有落到「谁在什么日期之前改掉哪个具体的配置或代码」）</p></div>
+  <div class="slide-foot"><span>4 / 16</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、监控分三层，别只看机器</div>
+                <div class="compact"><p>监控最常见的错是只监控「设备活着」。CPU 没满、内存没爆、端口能通，于是判定正常，而业务已经错了四个小时。三层要分开建，各有各的指标：</p>
+<div class="table-wrap"><table><thead><tr><th>层</th><th>看什么</th><th>典型指标</th><th>谁负责</th></tr></thead><tbody><tr><td>基础设施</td><td>机器、网络、存储</td><td>CPU、内存、磁盘使用率、连接数、证书剩余天数</td><td>运维</td></tr><tr><td>服务</td><td>接口、队列、依赖</td><td>请求量、错误率、延迟 P50/P95/P99、队列积压、依赖可用性</td><td>运维 + 开发</td></tr><tr><td>业务</td><td>输出是否被使用</td><td>日活调用、覆盖率、采纳率、空返回率、人工推翻率</td><td>产品 + 临床</td></tr></tbody></table></div>
+<p>第三层最容易被漏掉，也最能提前发现问题。接口 200、延迟 300ms、错误率 0，但采纳率从 55% 掉到 31%，说明输出质量或界面出了问题——这种情况在基础设施层完全看不出来。</p></div></div>
+  <div class="slide-foot"><span>5 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、监控分三层，别只看机器</div>
+                <div class="compact"><p>基础设施层用「四个黄金信号」做骨架：延迟、流量、错误、饱和度。每个服务至少各有一项，缺哪项就在该服务的监控卡片上留空并记录原因。这四项之外，还有三类是该场景特有的，必须单独建：<strong>证书与凭据到期</strong>（提前 30 天、7 天、1 天三次提醒）、<strong>磁盘与日志增长</strong>（按当前增速预测填满日期，剩余不足 14 天告警）、<strong>上游依赖变更</strong>（对方版本号、字段清单的定期比对）。</p>
+<p>模型类服务再加三项：输入分布偏移（特征均值、方差、缺失率按周与基线比较）、输出分布偏移（结论类别占比突变）、空返回率。这三项在传统监控体系里没有位置，需要单独接入。</p></div></div>
+  <div class="slide-foot"><span>6 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、告警治理：从 1,400 条降到 200 条</div>
+                <div class="compact dense"><p>告警的价值不在数量，在<strong>每一条都能让人做出动作</strong>。一条告警如果收到之后不知道该干什么，它就是噪声，而噪声会训练人忽略所有告警——这是运维事故里最贵的隐性成本。</p>
+<p>一条可执行的告警必须包含四要素：<strong>现象</strong>（哪个指标越过哪个阈值）、<strong>影响</strong>（哪个功能对谁不可用）、<strong>首个动作</strong>（打开哪个面板、跑哪条命令、联系谁）、<strong>升级条件</strong>（多久没解决就找谁）。缺任何一项，这条告警应当被改写而不是被保留。</p>
+<p>治理按下面的顺序做，一个月能见效：</p>
+<ol><li>统计近 30 天每条告警的触发次数与处理记录；</li><li>触发超过 5 次/周且无人处理的，一律视为噪声，二选一：调阈值，或删掉并改为看板指标；</li><li>触发后无人知道怎么处理的，补「首个动作」；</li><li>同一根因产生多条告警的，做抑制与聚合，只保留最上游那一条；</li><li>每月固定一天做告警审计，把当月新增的告警过一遍。</li></ol></div></div>
+  <div class="slide-foot"><span>7 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、告警治理：从 1,400 条降到 200 条</div>
+                <div class="compact"><p>经验值是：一个中等规模系统，可执行告警在 150–300 条之间比较健康。超过 500 条，值班的人必然开始扫标题不看内容。</p>
+<p>分级要与响应时限绑定，且只分四级：</p>
+<div class="table-wrap"><table><thead><tr><th>级别</th><th>判据</th><th>通知方式</th><th>首响</th><th>处理时限</th></tr></thead><tbody><tr><td>P1</td><td>核心功能不可用、数据错误、安全事件</td><td>电话 + 群</td><td>5 分钟</td><td>2 小时</td></tr><tr><td>P2</td><td>部分功能降级、指标显著恶化</td><td>电话 + 群</td><td>15 分钟</td><td>8 小时</td></tr><tr><td>P3</td><td>单点异常、有绕行</td><td>群</td><td>1 小时</td><td>3 个工作日</td></tr><tr><td>P4</td><td>趋势性提示、容量预警</td><td>看板</td><td>不需要</td><td>排期</td></tr></tbody></table></div>
+<p>P1 用电话，是因为群消息在夜里不会被看见。这条不需要讨论。</p></div></div>
+  <div class="slide-foot"><span>8 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、值班与交接：把上下文传下去</div>
+                <div class="compact dense"><p>值班的问题通常不是「没人值班」，是「交接时上下文丢了」。上一班刚定位到一半的问题，下一班从零开始，等于把 3 小时的排查做了两遍。交接单固定五个字段，写不满不许下班：</p>
+<div class="table-wrap"><table><thead><tr><th>字段</th><th>写什么</th></tr></thead><tbody><tr><td>未关闭事件</td><td>编号、当前状态、已排除的可能、下一步打算</td></tr><tr><td>临时处置</td><td>改过的配置、加过的白名单、重启过的服务，及恢复计划</td></tr><tr><td>观察中的指标</td><td>哪条曲线在动，动到什么程度要处理</td></tr><tr><td>计划内变更</td><td>今晚/明天有什么变更，谁执行，回滚方式</td></tr><tr><td>需要接手的事</td><td>具体到人和时间</td></tr></tbody></table></div>
+<p>临时处置单独列一栏，是因为它是事故的常见来源：为了止损改了配置，事后忘了改回来，两周后以另一个故障的形式爆发。所有临时处置必须有恢复计划与到期日，到期未恢复的进月度检查。</p>
+<p>值班表按半天排，覆盖业务时段前后各一小时。一个人连续值班不超过 5 天，超过之后判断力下降，这是有共识的。值班期间不安排开发任务——一边写代码一边看告警，两件事都做不好。</p></div></div>
+  <div class="slide-foot"><span>9 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">四、事故响应：前 30 分钟做什么</div>
+                <div class="compact dense"><p>事故现场最大的浪费是「先讨论原因」。原因可以事后查，止损必须现在做。把前 30 分钟固化成六个动作：</p>
+<div class="table-wrap"><table><thead><tr><th>时间</th><th>动作</th><th>产出</th></tr></thead><tbody><tr><td>0–5 分钟</td><td>确认影响面：谁、哪个功能、多少人在受影响</td><td>一句话现状</td></tr><tr><td>5–10 分钟</td><td>指定一个指挥者，其他人只执行</td><td>指挥者姓名</td></tr><tr><td>10–15 分钟</td><td>选择止损手段：回滚 / 降级 / 限流 / 关闭功能</td><td>已执行的处置</td></tr><tr><td>15–25 分钟</td><td>对外通报（使用科室、信息值班、必要时患者侧）</td><td>通报已发</td></tr><tr><td>25–30 分钟</td><td>封存证据：日志、指标快照、当时的配置、请求样本</td><td>证据包路径</td></tr><tr><td>30 分钟后</td><td>才进入原因分析，且由未参与止损的人做</td><td>初步假设</td></tr></tbody></table></div>
+<p>第 6 个动作要换人，是因为正在止损的人有确认偏误——他会倾向于认为「就是我刚才猜的那个原因」。</p></div></div>
+  <div class="slide-foot"><span>10 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、事故响应：前 30 分钟做什么</div>
+                <div class="compact"><p>第 5 个动作最容易漏。日志默认保留 7 天，指标默认 15 天，事故查超过一周就什么都没有了。封存的动作很轻：把相关时间段的日志导出、把监控面板截图、把当时的配置文件复制一份，放到一个独立目录。这个动作花 5 分钟，能在复盘时省两天。</p>
+<p>通报模板三句话：现在什么不能用；已经做了什么；下一次通报在几点。不要写「正在紧急处理中」，那句话没有信息量，只会让人反复来问。</p></div></div>
+  <div class="slide-foot"><span>11 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">五、复盘：从经过到改进项</div>
+                <div class="compact dense"><p>复盘的产出不是一份纪要，是<strong>一组带负责人和日期、且能被验证的改动</strong>。模板固定八栏：</p>
+<div class="table-wrap"><table><thead><tr><th>栏</th><th>要求</th></tr></thead><tbody><tr><td>事件编号与级别</td><td>与事件单一致</td></tr><tr><td>时间线</td><td>精确到分钟，含发现、通报、止损、恢复</td></tr><tr><td>影响面</td><td>人数、科室、时长、是否有错误输出</td></tr><tr><td>直接原因</td><td>一句技术描述</td></tr><tr><td>为什么没早发现</td><td>监控缺口 / 告警被忽略 / 无检测手段</td></tr><tr><td>为什么允许发生</td><td>流程缺口 / 变更无评审 / 无自动化检查</td></tr><tr><td>改进项</td><td>每条含：动作、负责人、截止日、验证方式</td></tr><tr><td>回看日期</td><td>30 / 60 / 90 天三次</td></tr></tbody></table></div>
+<p>「为什么允许发生」这一栏是分水岭。只写到「证书过期」，改进项会是「记得续证书」；写到「证书续期依赖某个人记忆，没有自动提醒」，改进项才会是「接入到期监控并设 30 天提醒」。前者是决心，后者是工程。</p>
+<p>改进项要写成可验证的形式。对比一下：</p></div></div>
+  <div class="slide-foot"><span>12 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、复盘：从经过到改进项</div>
+                <div class="compact"><ul><li>不合格：「加强监控」「提高安全意识」「完善流程」。</li><li>合格：「在 3 月 31 日前为全部 14 个域名接入证书到期监控，提前 30 天告警，由张某验证：手动把某域名到期日改到 31 天后，确认告警触发」。</li></ul>
+<p>每条改进项只写一个动作，超过一个就拆开。43 条改进项完成 5 条，通常不是因为没人干活，是因为每条都太大、没有单一负责人、也没有验证方式。</p>
+<p>30/60/90 三次回看要做成日历事件，不是靠记性。30 天看动作是否启动，60 天看是否完成，90 天看<strong>同类事件是否复发</strong>。复发率是本课程里最值得长期跟踪的一个数：同类根因事件在 90 天内再次发生，说明改进项只是把症状压住了。健康值大致在 10% 以下；超过 20%，说明复盘流程本身需要复盘。</p></div></div>
+  <div class="slide-foot"><span>13 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、复盘：从经过到改进项</div>
+                <div class="compact"><p>还有一个反直觉的结论值得写下来：<strong>无责复盘不等于不追责，而是把追责的对象从人换成了系统</strong>。同一类错误在不同人身上反复出现，说明流程允许它发生；只处理当事人，下一个人还会犯。做法是明确「复盘会上不评价个人判断」，但「隐瞒、伪造记录、绕过流程」另行处理——这条边界要先讲清，否则无责会变成无人负责。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>14 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ul><li>本章的事件数、告警量、MTTR、改进项完成率均为<strong>演算设定</strong>，用于说明运维治理的组织方法，不对应任何真实机构的运行数据。</li><li>告警治理会短期降低覆盖率：删掉或抑制的告警里，可能有个别本应保留。做法是每季度回看被抑制项，而不是一次性删除了事。</li><li>无责复盘在涉及安全事件、数据泄露、明确违规时不适用，须按机构制度与法律要求处理；本章的流程不能替代事故调查程序。</li><li>30/60/90 回看与复发率统计需要长期的数据积累，项目初期样本不足时，结论只能作为趋势参考。</li><li>本章不构成信息安全事件处置规范；涉及网络安全事件的，须按《网络安全法》及行业主管部门要求报告与处置。</li></ul>
+<p><strong>免责声明：</strong> 本章为运维、监控与事故复盘的教学材料，所述流程、阈值与分级用于说明工程方法，不构成对任何系统可用性的承诺或安全事故处置的法律意见；实际运维须遵循所在机构的信息安全与应急管理制度。</p></div></div>
+  <div class="slide-foot"><span>15 / 16</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>16 / 16</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

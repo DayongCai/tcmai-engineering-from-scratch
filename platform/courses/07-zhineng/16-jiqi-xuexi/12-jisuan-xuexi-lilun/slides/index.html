@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 12 章 · 计算学习理论 · 幻灯片</title>
+<title>第 12 章 · 泛化界不是承诺，是最坏情况下你还剩多少 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,236 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 12 章 · 计算学习理论</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 12 章 · 泛化界不是承诺，是最坏情况下你还剩多少</h1></div>
+  <div class="slide-foot"><span>1 / 35</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《机器学习·计算学习理论》」——教材第12章；章号一一对应。本章要回答的是：计算学习理论：这一章的判据是什么，什么算「会用」。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「凡事豫则立，不豫则废。」——《礼记·中庸》</blockquote></div>
+  <div class="slide-foot"><span>2 / 35</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">计算学习理论：泛化界说明了什么。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">演算设定假设空间大小 <span class="math">|<span class="math-cal">H</span>|=1,000</span>、样本 <span class="math">m=10,000</span>、置信度 <span class="math">1-δ=0.95</span>。Hoeffding 不等式加 union bound 给出</p></div>
+  <div class="slide-foot"><span>3 / 35</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（机器学习的判据是「假设—损失—泛化」三件套：假设空间多大、损失怎么定、泛化凭什么保证）+ 知识积累（本章 14 单元 9,922 汉字；三辨主 <strong>数据与特征 161</strong>；四位面（章群结构）主 <strong>进阶与集成 9922</strong>；引书 <strong>2 部 2 次</strong>；数值类命中 15）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（有限样本下，训练误差与泛化误差的差距是随机变量，只能给出概率意义上的界；而界必须对所有可能的分布成立，因此必然是最坏情况）+ 知识积累（理论给出的是「保证」，实测给出的是「一次抽样」；两者回答的问题不同，把界当成性能预测会得出荒谬结论，把实测当成保证则会在分布漂移时全盘失效）</p></div>
+  <div class="slide-foot"><span>4 / 35</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、PAC：什么算「学会了」</div>
+                <div class="compact"><p>计算学习理论要形式化一个问题：<strong>凭什么说一个算法从数据里「学」到了东西？</strong> 答案是 PAC（Probably Approximately Correct）框架，两句话：</p>
+<ul><li><strong>Approximately</strong>：泛化误差小于 <span class="math">ε</span>；</li><li><strong>Probably</strong>：这件事以至少 <span class="math">1-δ</span> 的概率成立。</li></ul>
+<p>正式定义：若对任意 <span class="math">ε,δ∈(0,1)</span> 与任意分布 <span class="math"><span class="math-cal">D</span></span>，算法在 <span class="math">m(ε,δ)</span> 个样本后输出的假设 <span class="math">h</span> 满足</p>
+<span class="math-block">P<sub>S∼<span class="math-cal">D</span><sup>m</sup></sub>E<sub>out</sub>(h)≤ε≥1-δ</span></div></div>
+  <div class="slide-foot"><span>5 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、PAC：什么算「学会了」</div>
+                <div class="compact"><p>则称该概念类是 PAC 可学的。三个关键词必须一起读：<strong>任意分布</strong>（不是某个特定分布）、<strong>概率</strong>（不是必然）、<strong>样本量有界</strong>（<span class="math">m</span> 只与 <span class="math">ε,δ</span> 有关，与分布无关）。</p>
+<p>这里最容易被忽略的是「任意分布」。它意味着这个界对<strong>所有</strong>可能的真实规律都成立，包括那些刻意构造出来跟你的算法作对的规律。NFL 定理（第 1 章）已经说明：在这类对抗性的分布上，任何算法都不可能占优。所以 PAC 界天生是悲观的，这是它的定义决定的，不是证明技术不够好。</p></div></div>
+  <div class="slide-foot"><span>6 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、PAC：什么算「学会了」</div>
+                <div class="compact"><p>PAC 的三句话值得逐条翻译成工程语言。「任意分布」意味着这个保证不依赖你对数据的任何假设——听起来很强，代价是它必须对最坏的分布也成立，因此必然保守。「以概率 <span class="math">1-δ</span> 成立」意味着它是一次抽样的保证，不是每次都成立；<span class="math">δ</span> 是可以自己定的风险预算，定得越小，需要的样本越多。「样本量只与 <span class="math">ε,δ</span> 有关」意味着这个界是<strong>分布无关</strong>的——这是它最大的优点（不需要知道数据长什么样），也是它松的根源（不能利用数据的真实结构）。</p>
+<p>把这三句合起来，就得到了 PAC 框架的定位：<strong>它是一个「最坏情况下的可学习性判据」，不是一个「平均情况下的性能预测器」</strong>。用它来判断「这个方案在原则上可行吗」，是恰当的；用它来估计「这个模型上线后准确率多少」，是误用。</p></div></div>
+  <div class="slide-foot"><span>7 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、PAC：什么算「学会了」</div>
+                <div class="compact"><p>还有一层常被忽略的含义：PAC 可学性要求算法<strong>输出一个假设</strong>，而不是输出一个分布或一个集成。集成、贝叶斯方法、随机算法都需要把结论改写成「以高概率输出一个好假设」的形式，才能套进这个框架。这就是为什么后面出现了 PAC-Bayes 一类的扩展——它们放宽了「输出单个假设」这个限制。</p>
+<p>最后一条是概念上的区分：<strong>可学习性（learnability）与计算可行性（efficiency）是两件事</strong>。PAC 框架问的是「需要多少样本」，不问「需要多少时间」。一个概念类可能 PAC 可学但计算上不可行（例如需要枚举指数多个假设）。<strong>所以「理论上有解」不等于「工程上做得到」</strong>，这条区分在读理论结论时必须一直带着。</p></div></div>
+  <div class="slide-foot"><span>8 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、有限假设空间：Hoeffding 加 union bound</div>
+                <div class="compact dense"><p>最干净的情形是 <span class="math">|<span class="math-cal">H</span>|</span> 有限。对单个假设 <span class="math">h</span>，训练误差 <span class="math">E<sub>in</sub></span> 是 <span class="math">m</span> 个独立同分布伯努利变量的平均，Hoeffding 不等式给出</p>
+<span class="math-block">P|E<sub>in</sub>(h)-E<sub>out</sub>(h)|≥ε≤2e<sup>-2mε<sup>2</sup></sup></span>
+<p>但我们有 <span class="math">|<span class="math-cal">H</span>|</span> 个假设，只要<strong>任何一个</strong>的偏差超过 <span class="math">ε</span>，经验风险最小化选出的那个就不可信。用 union bound 把 <span class="math">|<span class="math-cal">H</span>|</span> 个事件加起来：</p>
+<span class="math-block">P∃ h∈<span class="math-cal">H</span>:|E<sub>in</sub>(h)-E<sub>out</sub>(h)|≥ε≤2|<span class="math-cal">H</span>|e<sup>-2mε<sup>2</sup></sup></span>
+<p>令右边等于 <span class="math">δ</span>，解出 <span class="math">ε</span>：</p></div></div>
+  <div class="slide-foot"><span>9 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、有限假设空间：Hoeffding 加 union bound</div>
+                <div class="compact dense"><span class="math-block">ε=<span class="math-sqrt">√</span><span class="math-line"><span class="frac"><span class="frac-num"><span class="math-op">ln</span>|<span class="math-cal">H</span>|+<span class="math-op">ln</span>(1/δ)</span><span class="frac-den">2m</span></span></span></span>
+<p>（有的文本写作 <span class="math"><span class="math-op">ln</span>(2/δ)</span>，两者只差一个常数，不影响量级。）三个性质值得记住：</p>
+<ol><li><strong>对 <span class="math">|<span class="math-cal">H</span>|</span> 取对数</strong>。从 <span class="math">10<sup>3</sup></span> 到 <span class="math">10<sup>6</sup></span> 是三倍，<span class="math"><span class="math-op">ln</span></span> 之后只从 6.9 涨到 13.8——<strong>指数级扩大假设空间，代价是线性的</strong>。这是「大模型也能泛化」的最早理论线索。</li><li><strong>对 <span class="math">m</span> 取平方根</strong>。样本量翻四倍，界才收紧一半。这是「数据效率」的硬约束，任何算法都突破不了。</li><li><strong>界是同时对所有 <span class="math">h</span> 成立的</strong>（一致收敛），所以它比「对选出的那个 <span class="math">h</span> 成立」要松得多。真实差距通常远小于界。</li></ol>
+<p>Hoeffding 加 union bound 的推导里有三个技术细节，理解它们才能判断界什么时候会离谱。</p></div></div>
+  <div class="slide-foot"><span>10 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、有限假设空间：Hoeffding 加 union bound</div>
+                <div class="compact"><p>第一，<strong>Hoeffding 要求变量有界</strong>。对 0-1 损失，单个样本的误差是伯努利变量，天然落在 <span class="math">[0,1]</span>，所以不等式直接适用；换成平方损失，要先做截断或假设有界，否则不等式不成立。<strong>这就是「界只对特定损失成立」的技术根源。</strong></p>
+<p>第二，<strong>union bound 不考虑假设之间的相关性</strong>。<span class="math">|<span class="math-cal">H</span>|</span> 个事件里，相邻假设的误差几乎完全相关，把它们当成互斥事件相加，等于把概率重复计算了很多次。<strong>有效假设数（覆盖数、增长函数）远小于 <span class="math">|<span class="math-cal">H</span>|</span></strong>，这是 VC 理论后来引入「增长函数」与「打散」的原因——用「能区分的标记组合数」代替「假设个数」。</p>
+<p>第三，<strong>一致收敛比对单个假设收敛更难</strong>。界要求「所有假设同时满足」，因此它比「选出的那个假设满足」松得多。<strong>这是「界很松」的第一个结构性原因</strong>，与证明技术无关。</p></div></div>
+  <div class="slide-foot"><span>11 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、有限假设空间：Hoeffding 加 union bound</div>
+                <div class="compact"><p>由此可以理解一个反直觉的现象：<strong>假设空间从 <span class="math">10<sup>3</sup></span> 扩到 <span class="math">10<sup>6</sup></span>，界只涨 0.7 个百分点</strong>。因为界依赖的是 <span class="math"><span class="math-op">ln</span>|<span class="math-cal">H</span>|</span>，指数级的扩大只带来线性的代价。这条性质是「大模型也能泛化」的最早线索，但它同时也说明：<strong>界对「模型大小」这个维度几乎没有分辨力</strong>，用它来比较两个大小差几个数量级的模型是没有意义的。</p></div></div>
+  <div class="slide-foot"><span>12 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、VC 维：无限假设空间怎么数</div>
+                <div class="compact dense"><p>线性分类器的参数是连续的，<span class="math">|<span class="math-cal">H</span>|</span> 无穷，上面的式子失效。VC 维的思路是：<strong>不数假设的个数，数假设能「打散」多少种标记组合</strong>。</p>
+<p>定义：若存在 <span class="math">d</span> 个样本，假设空间能实现这 <span class="math">d</span> 个样本上<strong>全部 <span class="math">2<sup>d</sup></span> 种</strong>标记组合，则称 <span class="math"><span class="math-cal">H</span></span> 能打散这 <span class="math">d</span> 个样本。<span class="math"><span class="math-cal">H</span></span> 的 VC 维是它能打散的最大样本数。</p>
+<p>几个必须记住的例子：</p>
+<div class="table-wrap"><table><thead><tr><th>假设空间</th><th>VC 维</th><th>理由</th></tr></thead><tbody><tr><td>一维区间 <span class="math">[a,b]</span></td><td>2</td><td>三点无法实现「正负正」</td></tr><tr><td><span class="math"><span class="math-bb">R</span><sup>d</sup></span> 上的线性分类器</td><td><span class="math">d+1</span></td><td>仿射超平面的标准结论</td></tr><tr><td>正弦函数 <span class="math"><span class="math-op">sin</span>(ω x)</span></td><td><span class="math">∞</span></td><td>单参数也能打散任意多点</td></tr><tr><td><span class="math">k</span> 近邻</td><td><span class="math">∞</span></td><td>可以记住任意标记</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>13 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、VC 维：无限假设空间怎么数</div>
+                <div class="compact dense"><p>VC 维无穷不等于不能用——<span class="math">k</span>NN 在实践中很好用。这说明<strong>VC 界是充分条件，不是必要条件</strong>：界失效了，不代表模型一定过拟合，只代表这套分析工具管不到它。</p>
+<p>VC 界的标准形式是</p>
+<span class="math-block">E<sub>out</sub>≤ E<sub>in</sub>+˜O<span class="math-sqrt">√</span><span class="math-line"><span class="frac"><span class="frac-num">d<sub>VC</sub><span class="math-op">ln</span>(m/d<sub>VC</sub>)+<span class="math-op">ln</span>(1/δ)</span><span class="frac-den">m</span></span></span></span>
+<p>演算设定 <span class="math">d<sub>VC</sub>=50</span>、<span class="math">m=10,000</span>、<span class="math">δ=0.05</span>：根号内约为 <span class="math">(50×5.3+3.0)/10,000=0.0268</span>，界项 0.164。<strong>16.4 个百分点</strong>——而实测的训练测试差距可能只有 3 个点。这就是下一节要面对的问题。</p>
+<p>VC 维的定义里有一个容易读错的地方：它数的是「能被打散的最大样本数」，而不是「参数个数」。这两者经常一致（线性分类器是 <span class="math">d+1</span>），但不总是一致。</p></div></div>
+  <div class="slide-foot"><span>14 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、VC 维：无限假设空间怎么数</div>
+                <div class="compact"><ul><li>一维区间分类器只有一个参数（两个端点），VC 维是 2——参数少，VC 维也小；</li><li>正弦函数 <span class="math"><span class="math-op">sin</span>(ω x)</span> 也只有一个参数，VC 维却是无穷——因为改变频率可以让它在任意多点上实现任意标记；</li><li><span class="math">k</span> 近邻没有「参数」，VC 维却是无穷——因为它能记住任意标记。</li></ul>
+<p><strong>这三例说明：VC 维衡量的是「灵活性」，不是「参数多少」</strong>。一个参数就能极灵活的模型（正弦），VC 维无穷；一个参数很多但结构受限的模型（例如强约束的线性组合），VC 维可能很小。<strong>所以「参数量」不能替代 VC 维做复杂度度量</strong>，这也是深度网络的理论分析困难的原因之一：参数量巨大，但有效复杂度难以刻画。</p></div></div>
+  <div class="slide-foot"><span>15 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、VC 维：无限假设空间怎么数</div>
+                <div class="compact"><p>还有一条实践含义：VC 维无穷的模型（<span class="math">k</span>NN、核方法、深度网络）在实践中可以很好，这<strong>不构成对 VC 理论的否定</strong>，只说明 VC 界是充分条件而非必要条件。<strong>界失效不等于模型一定过拟合</strong>，它只说明这套工具管不到这个模型。要找解释，需要换工具（间隔界、稳定性、PAC-Bayes）。</p>
+<p>四种改进框架的取舍还可以用「它们各自需要什么输入」来记：Rademacher 需要能在一批具体样本上评估假设类的拟合能力；稳定性需要能度量「单个样本的替换会带来多大改变」；PAC-Bayes 需要一个先验分布与一个后验分布；间隔界需要能算出「数据被分得多开」。<strong>手上有什么，就用哪一种</strong>——这比记住哪个界更紧更实际。</p></div></div>
+  <div class="slide-foot"><span>16 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、界的松紧：为什么理论界用不上</div>
+                <div class="compact dense"><p>上一节的 0.164 与实际 0.03 之间的差距，不是证明错了，是<strong>界必须对所有分布成立</strong>这一要求造成的必然松弛。三层松弛叠加：</p>
+<ol><li><strong>union bound 把所有假设当成互不相关</strong>。实际上相邻假设的误差高度相关，有效假设数远小于 <span class="math">|<span class="math-cal">H</span>|</span>。</li><li><strong>Hoeffding 是最坏情况的集中不等式</strong>。它不利用方差信息，而真实误差的方差通常远小于伯努利最坏情形。</li><li><strong>VC 维是全局量</strong>。它不区分「数据落在这个区域」与「落在那个区域」，而实际数据的分布高度集中。</li></ol>
+<p>改进的方向都是「利用更多信息」：</p>
+<div class="table-wrap"><table><thead><tr><th>框架</th><th>利用什么</th><th>界的量级</th></tr></thead><tbody><tr><td>Rademacher 复杂度</td><td>假设类在具体数据上的拟合能力</td><td>通常紧一个量级</td></tr><tr><td>算法稳定性</td><td>换一个样本，输出变化多少</td><td>对正则化算法很紧</td></tr><tr><td>PAC-Bayes</td><td>后验与先验的距离（KL）</td><td>对随机算法与非凸模型有效</td></tr><tr><td>间隔界</td><td>数据被分得多开（第 6 章）</td><td>与维度无关</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>17 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、界的松紧：为什么理论界用不上</div>
+                <div class="compact dense"><p><strong>PAC-Bayes 值得单独提一句</strong>，因为它是目前少数能对深度网络给出非平凡界的方向。核心思想是：不约束假设空间的大小，而约束「学习过程从先验到后验移动了多远」，用 <span class="math"><span class="math-text">KL</span>(Q‖P)</span> 度量。这个量可以在训练中直接估出来，不需要计算 VC 维。代价是界仍然偏松（通常比实测差 10 个点以上），实用价值目前主要在「指导正则化设计」，而非「预测性能」。</p>
+<p>界的松紧可以量化地感受一下：上一节算出的 16.4 个百分点，与实测常见的 3 个百分点差距，来自三层叠加的松弛。<strong>这三层各自对应一种「被丢掉的信息」</strong>：</p>
+<ul><li>union bound 丢掉了「假设之间的相关性」——相邻假设的误差几乎一样，把它们当独立事件处理，等于重复计数；</li><li>Hoeffding 丢掉了「方差信息」——它只用了「有界」这一条，而真实误差的方差通常远小于最坏情形；</li><li>VC 维丢掉了「数据分布的信息」——它只看假设类本身，不看数据落在哪里。</li></ul></div></div>
+  <div class="slide-foot"><span>18 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、界的松紧：为什么理论界用不上</div>
+                <div class="compact"><p>改进的方向因此很清楚：<strong>每补回一层信息，界就紧一档</strong>。Rademacher 复杂度补回「假设类在具体数据上的拟合能力」，因此在给定数据上更紧；算法稳定性补回「算法对单个样本的敏感度」，对正则化方法给出的界相当紧；PAC-Bayes 补回「学习过程移动了多远」，对随机算法与非凸模型有效；间隔界补回「数据被分得多开」，与维度无关。</p>
+<p>这四种工具的选择不是「哪个更先进」，而是「你手上有哪种信息」。<strong>有间隔就用间隔界，有稳定性就用稳定性界，什么都没有就只能用 VC 界并接受它很松。</strong> 这条判据比记住任何一个公式都有用。</p></div></div>
+  <div class="slide-foot"><span>19 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、界的松紧：为什么理论界用不上</div>
+                <div class="compact"><p>把界用在「正则化调参」上还有一条具体路径：<strong>用界的形式反推「该惩罚哪一类复杂度」</strong>。若界里出现的是「假设类的大小」（如树的叶子数），那么惩罚就应当加在叶子数上；若出现的是「间隔」（如 SVM），惩罚就应当加在间隔的倒数上；若出现的是「稳定性」（如算法对单样本的敏感度），惩罚就应当加在「单个样本能造成多大改变」上。<strong>罚项的形状不是随便设计的，它对应界里的哪一项。</strong></p>
+<p>这条路径解释了为什么不同模型的「自然正则项」不一样：树的复杂度是叶子数，线性模型的复杂度是系数范数，核方法的复杂度是间隔。<strong>它们不是「不同的技巧」，是同一个思想在不同假设空间里的具体化。</strong></p>
+<p>还有一条反向用法：若某个模型没有可用的界（例如深度网络），那么它的正则化就只能靠经验与验证集。<strong>这不是缺陷，是理论的边界</strong>——承认这一点，比硬套一个不适用的界要好。</p></div></div>
+  <div class="slide-foot"><span>20 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、理论到底能用来做什么</div>
+                <div class="compact dense"><p>如果界这么松，为什么还要学？因为它的用途不是预测，是<strong>判断什么不可能</strong>。</p>
+<p><strong>用途一：否定不可能的设计。</strong> 若某方案声称「用 100 个样本学会 1,000 个自由参数的模型并保证泛化」，PAC 框架可以直接给出否证：需要的样本量至少是参数量的线性倍。这类否定比任何实验结果都硬。</p>
+<p><strong>用途二：判断该往哪个方向投入。</strong> 界的形式告诉你：想收紧界，要么加数据（<span class="math">1/<span class="math-sqrt">√</span><span class="math-line">m</span></span>），要么降复杂度（<span class="math"><span class="math-op">ln</span>|<span class="math-cal">H</span>|</span> 或 <span class="math">d<sub>VC</sub></span>），要么利用结构（间隔、稳定性）。三条路的效果量级不同，选择就有依据。</p>
+<p><strong>用途三：解释「为什么有效」。</strong> 间隔界解释了 SVM 为什么能在高维工作；稳定性解释了为什么 <span class="math">L<sub>2</sub></span> 正则能泛化；PAC-Bayes 解释了为什么随机梯度下降的噪声本身是一种正则。这些解释不一定能直接改进模型，但它们让「调参」变成「有方向的调整」。</p>
+<p><strong>不能用来做的</strong>，同样要说清：</p></div></div>
+  <div class="slide-foot"><span>21 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、理论到底能用来做什么</div>
+                <div class="compact dense"><ul><li><strong>不能预测具体性能</strong>。界是上界，实际可以低一个量级。「理论保证 90%」这种说法是误读。</li><li><strong>不能比较两个模型</strong>。两个界的松紧不同，界小不代表实际好。</li><li><strong>不能替代验证</strong>。所有界都假设训练与测试同分布，分布漂移时全部失效。</li></ul>
+<p>理论的三个用途里，「否定不可能的设计」最硬，值得给一个具体的推理样式。</p>
+<p>若有人提出「用 200 个样本训练一个百万参数的模型，并保证误差 2% 以内」，可以这样反驳：先把模型的复杂度折算成一个保守的假设空间规模（哪怕只按参数量的对数算），代入样本量公式，看所需的 <span class="math">m</span> 是几百还是几万。<strong>若算出来差两个数量级，这个方案在原则上就不可能成立</strong>，无论用什么训练技巧。</p>
+<p>这个反驳的力量在于它不依赖任何实验：<strong>它是从「样本量、复杂度、精度」三者的算术关系推出来的</strong>，而不是从某次跑分推出来的。这也是理论在项目评审里最有用的地方——它能在花钱之前否掉一批注定失败的方案。</p></div></div>
+  <div class="slide-foot"><span>22 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、理论到底能用来做什么</div>
+                <div class="compact"><p>但要注意它的边界：<strong>它只能否掉「原则上不可能」的方案，不能证明「原则上可能」的方案一定成功</strong>。反过来读：若算出来的 <span class="math">m</span> 与手头样本量同量级，说明方案处于可行与不可行的边界上，此时才值得做实验。</p>
+<p>这个算式还有一个反向用途：<strong>给定样本量与目标精度，反推「可接受的假设空间规模」</strong>。若手上只有 500 条样本、要求误差 5% 以内，代入可解出 <span class="math">|<span class="math-cal">H</span>|</span> 的上限大约在几百到几千之间。<strong>这直接告诉建模者「该用多复杂的模型」</strong>，而不是先选一个大模型再看样本够不够。把顺序倒过来，能省掉很多「训不动又说不清为什么」的项目。</p></div></div>
+  <div class="slide-foot"><span>23 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">六、一个可复核的算式：样本量该多大</div>
+                <div class="compact"><p>反解 PAC 界，可以得到「要达到指定精度需要多少样本」：</p>
+<span class="math-block">m≥<span class="frac"><span class="frac-num"><span class="math-op">ln</span>|<span class="math-cal">H</span>|+<span class="math-op">ln</span>(1/δ)</span><span class="frac-den">2ε<sup>2</sup></span></span></span>
+<p>演算设定：<span class="math">|<span class="math-cal">H</span>|=10<sup>4</sup></span>、<span class="math">δ=0.05</span>、目标 <span class="math">ε=0.05</span>：</p>
+<span class="math-block">m≥<span class="frac"><span class="frac-num">9.21+3.00</span><span class="frac-den">2×0.0025</span></span>=<span class="frac"><span class="frac-num">12.21</span><span class="frac-den">0.005</span></span>=2,442</span>
+<p>要 <span class="math">ε=0.02</span>，则 <span class="math">m≥12.21/0.0008=15,263</span>——<strong>精度提高 2.5 倍，样本量要提高 6.25 倍</strong>，正好是平方关系。</p></div></div>
+  <div class="slide-foot"><span>24 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、一个可复核的算式：样本量该多大</div>
+                <div class="compact"><p>这个算式在项目立项时特别有用。如果有人提出「用 500 个样本训练一个 <span class="math">|<span class="math-cal">H</span>|=10<sup>6</sup></span> 的模型，误差控制在 3% 以内」，代入一算：<span class="math">m≥(13.82+3.00)/(2×0.0009)=9,340</span>，500 差了一个数量级。<strong>这个反驳不需要跑任何实验。</strong></p>
+<p>当然，这个界是悲观的，实际所需样本往往少得多（因为真实分布有结构，不是最坏情况）。所以它的正确用法是<strong>当下界用，而不是当计划用</strong>：界说需要 9,340，实际可能要 1,000；但界说需要 50，实际绝不可能需要 5,000。方向性判断是可靠的，绝对数值不可靠。</p></div></div>
+  <div class="slide-foot"><span>25 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、一个可复核的算式：样本量该多大</div>
+                <div class="compact"><p>把误读三再往下推一层：为什么「PAC 保证当 SLA」特别危险？因为 SLA 是一个<strong>可追责的承诺</strong>，而 PAC 界是一个<strong>有条件的最坏情况上界</strong>。两者在语义上差了三层：概率含义不同（<span class="math">1-δ</span> 是对抽样的，不是对请求的）、对象不同（是对泛化误差的，不是对单次判决的）、前提不同（要求同分布，部署环境不保证）。</p>
+<p>工程上更合适的替代是：用独立验证集给出点估计与置信区间（第 2 章），用监控给出上线后的实际表现，用回滚预案兜住尾部风险。<strong>理论界可以作为「设计阶段的合理性检查」，不能作为「运行阶段的承诺」。</strong></p>
+<p>三条误读的共同结构值得再说一次：<strong>它们都是把条件性结论当成无条件结论</strong>。所以读任何理论结论时，第一件事是找出它的前提，第二件事是判断自己的场景是否满足。前提不满足时，结论不是「弱一点」，而是「不适用」。</p>
+<p>可学习性其实有三个层次，混在一起讨论会得出矛盾的结论。</p></div></div>
+  <div class="slide-foot"><span>26 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、一个可复核的算式：样本量该多大</div>
+                <div class="compact"><p>第一层是<strong>信息论层面</strong>：需要多少样本才能确定一个假设（PAC 回答的就是这一层）。
+第二层是<strong>计算层面</strong>：在多项式时间内能不能找到那个假设。有些概念类信息上可学，但计算上不可行（需要枚举指数多个候选）。
+第三层是<strong>统计效率层面</strong>：达到给定精度实际需要多少样本。界的值是上界，实际往往少得多。</p>
+<p>三层的关系是「必要条件的链条」：信息上不可学则一定学不了；信息上可学但计算不可行，工程上仍然做不了；前两层都成立时，实际样本量还要看数据的结构。<strong>所以「理论上可行」这句话必须指明是哪一层</strong>，否则它可能只意味着「存在一个算法」，而这个算法跑不完。</p>
+<p>把三条误读反过来读，可以得出一份「读理论结论的检查单」，只有三问：<strong>前提是什么？界的是哪个量？它对哪个分布成立？</strong> 三问答全，结论才能用；答不全，就只当它是一种可能性，不要写进方案。</p></div></div>
+  <div class="slide-foot"><span>27 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、一个可复核的算式：样本量该多大</div>
+                <div class="compact"><p>这三问也是评审别人方案时最省力的工具。<strong>大多数「理论上保证」的说法，都经不起第一问</strong>——因为前提往往被省略，而省略的前提恰恰是「数据同分布」「损失有界」这些在真实场景里最容易不成立的。</p>
+<p>最后一条关于「读理论」的习惯：把每个公式的<strong>单位</strong>写出来。界是「误差的百分比」，样本量是「条」，复杂度是「无量纲的计数」——三者混在一起时，公式就没法被检验。<strong>量纲清楚，误用就少一半。</strong></p></div></div>
+  <div class="slide-foot"><span>28 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">七、三个常见误读</div>
+                <div class="compact"><p>理论章节最容易在转述中走样。三个误读在论文与工程文档里反复出现，指出来比讲更多公式有用。</p>
+<p><strong>误读一：「VC 维小所以不会过拟合。」</strong> 方向反了。VC 维小保证的是<strong>界紧</strong>，不是<strong>性能好</strong>。一个 VC 维为 1 的分类器（比如「全判阳性」）永远不会过拟合，但它的准确率就是阳性率。低复杂度是安全，不是有效。真正的目标是「在能达到任务所需表达力的前提下，把复杂度压到最低」——这是一个优化问题，不是一个方向性的口号。</p>
+<p><strong>误读二：「训练误差为 0 说明过拟合了。」</strong> 不一定。训练误差为 0 只在<strong>相对于样本量与假设空间复杂度</strong>而言才意味着风险。10,000 个样本上 VC 维 20 的模型训练误差为 0，泛化通常没问题；200 个样本上 VC 维 2,000 的模型训练误差为 0，几乎必然过拟合。判断的依据是 <span class="math">d<sub>VC</sub>/m</span> 这个比值，不是训练误差本身。<strong>只看训练误差就下过拟合结论，等于跳过了「相对什么」这个关键限定。</strong></p></div></div>
+  <div class="slide-foot"><span>29 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">七、三个常见误读</div>
+                <div class="compact"><p><strong>误读三：「PAC 保证可以当 SLA 用。」</strong> 这是最危险的一条。PAC 界给的是「以 <span class="math">1-δ</span> 的概率，误差不超过 <span class="math">ε</span>」，听起来像服务等级协议——但它有三个前提：独立同分布、假设空间已知、损失有界。真实部署里，第一条在数据漂移时失效，第二条在模型更新后失效，第三条在代价不对称时失真。<strong>任何把理论界写进合同的做法，都是把数学的适用条件当成了工程承诺。</strong></p>
+<p>这三条误读的共同结构是：<strong>把一个条件性的结论当成无条件的结论</strong>。理论的价值恰恰在于它把条件写得很清楚——前提是什么、结论是什么、界有多松。读理论时如果只记住结论，那不如不读，因为结论会被误用，而条件不会。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>30 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">七、三个常见误读</div>
+                <div class="compact"><p>补一条关于「界与实测的正确配合方式」：把两者画在同一张图上，横轴是模型复杂度，纵轴是误差。实测曲线通常呈 U 形（先降后升），理论界通常是单调上升的斜线。<strong>两条线的交点附近，就是「理论上还算可信、实测也还不错」的区域</strong>；远离交点的地方，要么理论已经失效（复杂度太高），要么实测还没探到底（复杂度太低）。这张图不能给出精确答案，但它能告诉你「现在站在哪里」。</p>
+<p>最后一条边界：本章所有推导都假设损失有界、样本独立同分布、假设空间已知。三条里任何一条不成立，界就不能直接套用。<strong>在医疗数据上，第二条几乎总是不严格成立的</strong>（同一病人多次就诊、不同机构分布不同），所以这些界只能用于「量级判断」，不能用于「性能承诺」。这一点在报告里应当写明，而不是省略。</p>
+<p>理论与正则化之间的联系值得说清，因为它是「理论指导实践」最实在的一条通道。</p></div></div>
+  <div class="slide-foot"><span>31 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">七、三个常见误读</div>
+                <div class="compact"><p>结构风险最小化的形式是「经验风险 + 复杂度惩罚」，而 PAC 界的形式是「经验风险 + 一个随复杂度增长、随样本量下降的项」。<strong>两者在形式上完全同构</strong>：界的第二项就是惩罚项的理论依据。所以「加正则」不是工程直觉，它是在最小化一个泛化界——只是界的具体形式被简化成了一个可优化的罚项。</p>
+<p>这条对应关系解释了正则化强度的量级：罚项的系数应当与「界里那一项」的量级匹配，而那一项大致随「复杂度除以样本量」的平方根变化。<strong>所以样本量翻四倍，同样复杂度下所需的惩罚应当减半</strong>——这与「小样本多惩罚、大样本少惩罚」的经验完全一致，只是给出了方向与量级。</p>
+<p>反过来，它也解释了为什么「正则化调参」不能脱离样本量讨论：同一个 <span class="math">λ</span>，在 1,000 条样本上合适，在 100,000 条样本上就过强。<strong>报 <span class="math">λ</span> 而不报样本量，等于报了一个没有单位的数。</strong></p></div></div>
+  <div class="slide-foot"><span>32 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">七、三个常见误读</div>
+                <div class="compact"><p>补充一条口径：本章所有「界项」都按百分点报告，与「误差百分比」同单位；若换成比率（0 到 1），数值要相应除以 100，比较时不要混用两套单位。</p></div></div>
+  <div class="slide-foot"><span>33 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="33">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有数值（<span class="math">|<span class="math-cal">H</span>|=10<sup>3</sup>/10<sup>6</sup></span>、<span class="math">m=10,000</span>、<span class="math">ε=0.022/0.029/0.164</span>、VC 维表、<span class="math">m≥2,442</span> 与 <span class="math">15,263</span>）均为<strong>演算设定</strong>，用于演示界的量级关系，不对应任何具体模型或数据集。</li><li>所有 PAC/VC 界都假设样本独立同分布且训练与测试同分布。真实医疗数据常违反这两条，此时界不适用，且无法通过任何修正恢复。</li><li>本章不宣称任何具体架构的泛化能力；深度网络的泛化理论至今没有公认的紧界，引用任何「理论保证」都须核对前提。</li><li>界是上界，不是估计。用界做模型比较、或用界替代验证集评估，都是方法论错误。</li></ul>
+<p><strong>免责声明：</strong> 本章为计算学习理论的教学讨论，不构成医学意见、诊断或治疗建议；任何基于泛化界的性能声明不得作为临床部署依据，实际性能须由独立验证确定。</p></div></div>
+  <div class="slide-foot"><span>34 / 35</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="34">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>35 / 35</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

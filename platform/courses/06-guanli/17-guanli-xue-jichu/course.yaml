@@ -31,107 +31,107 @@ chapters:
   - slug: 01-m1
     title: 管理不是把事做完，是让同样的力气换出不同的结果
     video: rendered
-    estimate_minutes: 0.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.60      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-m2
     title: 每一种"最优解"都是它那个年代的应急方案
     video: rendered
-    estimate_minutes: 0.87      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.05      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-m3
     title: 原理用来排除错误做法，方法才用来动手
     video: rendered
-    estimate_minutes: 0.87      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.05      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-m4
     title: 决策不是选最好的，是在信息不够时选一个能交代的
     video: rendered
-    estimate_minutes: 0.78      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.78      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.40      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-m5
     title: 计划不是把目标写下来，是把目标拆到有人签字
     video: rendered
-    estimate_minutes: 0.78      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.92      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-m6
     title: 战略不是决定做什么，是决定不做什么
     video: rendered
-    estimate_minutes: 0.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.50      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-m7
     title: 组织图上的每一根线，都要有人能被叫来问
     video: rendered
-    estimate_minutes: 0.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.47      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-m8
     title: 变革死在半路，文化活在细节
     video: rendered
-    estimate_minutes: 0.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.87      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.20      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-m9
     title: 人力不是成本项，是唯一会自己决定出多少力的资源
     video: rendered
-    estimate_minutes: 0.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.85      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.47      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-m10
     title: 领导不是让人听话，是让人在没有你的时候也肯多走一步
     video: rendered
-    estimate_minutes: 0.78      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.83      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-m11
     title: 钱买到的是不反对，不是多做一点
     video: rendered
-    estimate_minutes: 0.80      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.88      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-m12
     title: 说过了不等于传到了，传到了不等于懂了
     video: rendered
-    estimate_minutes: 0.78      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.32      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-m13
     title: 控制不是抓住谁的错，是让偏差在还来得及的时候出现
     video: rendered
-    estimate_minutes: 0.80      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.45      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.64      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-m14
     title: 创新不是想出新点子，是让新点子活着走出实验室
     video: rendered
-    estimate_minutes: 0.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.13      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-m15
     title: 伦理不是不做坏事，是在没人看见且有好处时还选择不做
     video: rendered
-    estimate_minutes: 0.87      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.53      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.67      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 16-m16
     title: 信息化不是把纸搬到屏幕上，是让决策在数据到达的地方发生
     video: rendered
-    estimate_minutes: 0.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.18      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.53      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 17-m17
     title: 中医院的难题不是要不要特色，是特色怎么被计量和付钱
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.55      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.44      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 18-m18
     title: 这门课真正的作业，是回去改一件你科室里的事
     video: rendered
-    estimate_minutes: 0.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.87      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

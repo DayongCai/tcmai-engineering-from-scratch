@@ -1,6 +1,6 @@
 {
   "chapter": "09-qixue-bianzheng",
-  "slideCount": 22,
+  "slideCount": 24,
   "segmentCount": 10,
   "slides": [
     {
@@ -81,35 +81,45 @@
     {
       "n": 16,
       "segment": 7,
-      "chars": 120
+      "chars": 405
     },
     {
       "n": 17,
-      "segment": 8,
-      "chars": 245
+      "segment": 7,
+      "chars": 335
     },
     {
       "n": 18,
-      "segment": 8,
-      "chars": 321
+      "segment": 7,
+      "chars": 235
     },
     {
       "n": 19,
       "segment": 8,
-      "chars": 419
+      "chars": 245
     },
     {
       "n": 20,
+      "segment": 8,
+      "chars": 321
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 419
+    },
+    {
+      "n": 22,
       "segment": 9,
       "chars": 420
     },
     {
-      "n": 21,
+      "n": 23,
       "segment": 9,
       "chars": 268
     },
     {
-      "n": 22,
+      "n": 24,
       "segment": 10,
       "chars": 52
     }

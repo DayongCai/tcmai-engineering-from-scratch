@@ -1,7 +1,7 @@
 {
   "chapter": "02-xibao-jiben-gongneng",
-  "slideCount": 37,
-  "segmentCount": 9,
+  "slideCount": 38,
+  "segmentCount": 10,
   "slides": [
     {
       "n": 1,
@@ -186,6 +186,11 @@
     {
       "n": 37,
       "segment": 9,
+      "chars": 94
+    },
+    {
+      "n": 38,
+      "segment": 10,
       "chars": 52
     }
   ]

@@ -132,6 +132,31 @@ for (const ch of chapters) {
 
   fs.mkdirSync(videoDir, { recursive: true });
   const listPath = path.join(cdir, 'concat.txt');
+  // 硬门：不许出「半静音」成片。整章 0 段配音是合法降级（TTS 缺/无网时做无声样片，
+  // 见 tests/test_platform_pipeline.js「声明了配音就必须真有配音文件」），但「有的段有、
+  // 有的段缺」一定是合成中断或漏跑（2026-12-15 实测 15 章各缺 1–5 段）——静音段混在
+  // 成片里，不查 audio/ 根本看不出。缺段就拒绝出片，先补 synthesize_narration.js。
+  {
+    const have = narr.segments.filter((sg, k) => {
+      const cands = sg.audio
+        ? [path.join(audioDir, sg.audio)]
+        : [path.join(audioDir, `${String(k + 1).padStart(3, '0')}.mp3`),
+           path.join(audioDir, `${String(k + 1).padStart(3, '0')}.wav`)];
+      return cands.some((p) => fs.existsSync(p));
+    }).length;
+    if (have > 0 && have < narr.segments.length) {
+      const miss = narr.segments.filter((sg, k) => {
+        const cands = sg.audio
+          ? [path.join(audioDir, sg.audio)]
+          : [path.join(audioDir, `${String(k + 1).padStart(3, '0')}.mp3`),
+             path.join(audioDir, `${String(k + 1).padStart(3, '0')}.wav`)];
+        return !cands.some((p) => fs.existsSync(p));
+      }).map((sg) => sg.n);
+      console.error(`  ✗ ${ch}: ${narr.segments.length} 段里只有 ${have} 段有配音（缺段 ${miss.join(',')}）`
+        + ' —— 先补跑 synthesize_narration.js，不出半静音成片');
+      continue;
+    }
+  }
   // 先清掉上一轮的分片：讲稿段数变少时（如 14 段 → 12 段），多出来的 part-013/014
   // 会留在目录里——成片只拼前 12 段，看着正常，但「分片数 = 段数」的门会判红，
   // 而且下次别人按目录内容排查会以为成片有 14 段。

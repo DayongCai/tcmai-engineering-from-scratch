@@ -1,31 +1,156 @@
 {
   "chapter": "04-chuanran-yimiao",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 30,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 12
+      "chars": 27
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 75
+      "chars": 32
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 27
+      "chars": 161
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 113
+      "chars": 131
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 321
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 408
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 272
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 342
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 79
+    },
+    {
+      "n": 10,
+      "segment": 6,
+      "chars": 76
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 503
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 112
+    },
+    {
+      "n": 13,
+      "segment": 7,
+      "chars": 368
+    },
+    {
+      "n": 14,
+      "segment": 7,
+      "chars": 337
+    },
+    {
+      "n": 15,
+      "segment": 7,
+      "chars": 347
+    },
+    {
+      "n": 16,
+      "segment": 7,
+      "chars": 332
+    },
+    {
+      "n": 17,
+      "segment": 7,
+      "chars": 383
+    },
+    {
+      "n": 18,
+      "segment": 7,
+      "chars": 341
+    },
+    {
+      "n": 19,
+      "segment": 7,
+      "chars": 408
+    },
+    {
+      "n": 20,
+      "segment": 7,
+      "chars": 395
+    },
+    {
+      "n": 21,
+      "segment": 7,
+      "chars": 359
+    },
+    {
+      "n": 22,
+      "segment": 7,
+      "chars": 396
+    },
+    {
+      "n": 23,
+      "segment": 7,
+      "chars": 311
+    },
+    {
+      "n": 24,
+      "segment": 7,
+      "chars": 230
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 345
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 137
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 360
+    },
+    {
+      "n": 28,
+      "segment": 10,
+      "chars": 254
+    },
+    {
+      "n": 29,
+      "segment": 10,
+      "chars": 295
+    },
+    {
+      "n": 30,
+      "segment": 11,
       "chars": 52
     }
   ]

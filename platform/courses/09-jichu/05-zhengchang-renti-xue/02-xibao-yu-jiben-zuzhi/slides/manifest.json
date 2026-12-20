@@ -1,7 +1,7 @@
 {
   "chapter": "02-xibao-yu-jiben-zuzhi",
-  "slideCount": 19,
-  "segmentCount": 10,
+  "slideCount": 30,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
@@ -86,16 +86,71 @@
     {
       "n": 17,
       "segment": 9,
-      "chars": 408
+      "chars": 364
     },
     {
       "n": 18,
       "segment": 9,
-      "chars": 112
+      "chars": 283
     },
     {
       "n": 19,
+      "segment": 9,
+      "chars": 405
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 99
+    },
+    {
+      "n": 21,
       "segment": 10,
+      "chars": 344
+    },
+    {
+      "n": 22,
+      "segment": 10,
+      "chars": 215
+    },
+    {
+      "n": 23,
+      "segment": 10,
+      "chars": 246
+    },
+    {
+      "n": 24,
+      "segment": 10,
+      "chars": 383
+    },
+    {
+      "n": 25,
+      "segment": 10,
+      "chars": 318
+    },
+    {
+      "n": 26,
+      "segment": 10,
+      "chars": 409
+    },
+    {
+      "n": 27,
+      "segment": 10,
+      "chars": 117
+    },
+    {
+      "n": 28,
+      "segment": 11,
+      "chars": 408
+    },
+    {
+      "n": 29,
+      "segment": 11,
+      "chars": 112
+    },
+    {
+      "n": 30,
+      "segment": 12,
       "chars": 52
     }
   ]

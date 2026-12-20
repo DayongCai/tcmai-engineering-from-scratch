@@ -1,12 +1,12 @@
 {
   "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-  "status": "partial",
+  "status": "mapped",
   "source": {
     "citation": "各章 docs/zh.md 的「教材出处」行",
     "chars": "各章 docs/zh.md 的汉字数（逐字统计）"
   },
   "note": "allowManyToOne：同一教材章可被多个课程章引用；chars 为该章 docs/zh.md 的汉字数。status=unregistered 表示章首无出处行，覆盖不可判，不等于未覆盖。",
-  "textbookChapters": 14,
+  "textbookChapters": 6,
   "chapters": [
     {
       "chapter": "01-sizhen-zonglun",
@@ -164,16 +164,7 @@
       5,
       6
     ],
-    "uncoveredTextbookChapters": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-    ],
+    "uncoveredTextbookChapters": [],
     "unmappedCourseChapters": [],
     "outOfRangeCitations": [],
     "headerDrops": []

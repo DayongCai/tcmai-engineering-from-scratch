@@ -1,31 +1,81 @@
 {
   "chapter": "01-xuan-ti",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 15,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 18
+      "chars": 30
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 77
+      "chars": 29
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 21
+      "chars": 183
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 107
+      "chars": 115
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 390
+    },
+    {
+      "n": 6,
+      "segment": 6,
+      "chars": 285
+    },
+    {
+      "n": 7,
+      "segment": 6,
+      "chars": 299
+    },
+    {
+      "n": 8,
+      "segment": 7,
+      "chars": 420
+    },
+    {
+      "n": 9,
+      "segment": 7,
+      "chars": 138
+    },
+    {
+      "n": 10,
+      "segment": 8,
+      "chars": 377
+    },
+    {
+      "n": 11,
+      "segment": 8,
+      "chars": 97
+    },
+    {
+      "n": 12,
+      "segment": 9,
+      "chars": 309
+    },
+    {
+      "n": 13,
+      "segment": 9,
+      "chars": 219
+    },
+    {
+      "n": 14,
+      "segment": 10,
+      "chars": 423
+    },
+    {
+      "n": 15,
+      "segment": 11,
       "chars": 52
     }
   ]

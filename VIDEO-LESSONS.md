@@ -5,11 +5,11 @@
 | 指标 | 值 |
 |---|---|
 | 学科 | 189 |
-| 有网络视频/音频语料 | **187** |
-| 无（缺口） | **2** |
-| 讲次合计 | 2425 |
+| 有网络视频/音频语料 | **189** |
+| 无（缺口） | **0** |
+| 讲次合计 | 2451 |
 | 逐句语句合计 | 177,254 |
-| 时长合计 | 427.3 小时 |
+| 时长合计 | 716.2 小时 |
 
 ## 一、有语料的学科
 
@@ -60,12 +60,12 @@
 | 中药毕业设计与知识移交 | 02-zhongyao | 10 | platform | 6 | — | 0.8h | [教案](departments/02-zhongyao/20-zhongyao-biye-sheji/video/教案.md) |
 | 中药毒理学 | 02-zhongyao | 6 | platform | 10 | — | 1.3h | [教案](departments/02-zhongyao/21-zhongyao-du-li-xue/video/教案.md) |
 | 经络学 | 03-zhenjiu | 2 | platform | 10 | — | 2.2h | [教案](departments/03-zhenjiu/01-jingluo-xue/video/教案.md) |
-| 腧穴学 | 03-zhenjiu | 3 | platform | 12 | — | 1.9h | [教案](departments/03-zhenjiu/02-shuxue-xue/video/教案.md) |
+| 腧穴学 | 03-zhenjiu | 3 | platform | 12 | — | 2.3h | [教案](departments/03-zhenjiu/02-shuxue-xue/video/教案.md) |
 | 针灸医籍选 | 03-zhenjiu | 3 | platform | 8 | — | 1.8h | [教案](departments/03-zhenjiu/03-zhenjiu-yiji-xuan/video/教案.md) |
 | 中医气功学 | 03-zhenjiu | 3 | platform | 7 | — | 1.6h | [教案](departments/03-zhenjiu/04-qigong-xue/video/教案.md) |
 | 推拿学 | 03-zhenjiu | 4 | platform | 10 | — | 2.0h | [教案](departments/03-zhenjiu/05-tuina-xue/video/教案.md) |
-| 推拿手法学 | 03-zhenjiu | 4 | platform | 8 | — | 0.9h | [教案](departments/03-zhenjiu/06-tuina-shoufa-xue/video/教案.md) |
-| 刺法灸法学 | 03-zhenjiu | 4 | platform | 10 | — | 1.7h | [教案](departments/03-zhenjiu/07-cifa-jiufa-xue/video/教案.md) |
+| 推拿手法学 | 03-zhenjiu | 4 | platform | 8 | — | 2.1h | [教案](departments/03-zhenjiu/06-tuina-shoufa-xue/video/教案.md) |
+| 刺法灸法学 | 03-zhenjiu | 4 | platform | 10 | — | 1.9h | [教案](departments/03-zhenjiu/07-cifa-jiufa-xue/video/教案.md) |
 | 针灸治疗学 | 03-zhenjiu | 5 | platform | 12 | — | 2.2h | [教案](departments/03-zhenjiu/08-zhenjiu-zhiliao-xue/video/教案.md) |
 | 康复医学基础 | 03-zhenjiu | 5 | platform | 8 | — | 1.4h | [教案](departments/03-zhenjiu/09-kangfu-yixue-jichu/video/教案.md) |
 | 实验针灸学 | 03-zhenjiu | 6 | platform | 11 | — | 2.2h | [教案](departments/03-zhenjiu/10-shiyan-zhenjiu-xue/video/教案.md) |
@@ -74,10 +74,10 @@
 | 针刀医学 | 03-zhenjiu | 7 | platform | 8 | — | 0.5h | [教案](departments/03-zhenjiu/13-zhendao-yixue/video/教案.md) |
 | 针灸镇痛与麻醉 | 03-zhenjiu | 7 | platform | 8 | — | 1.3h | [教案](departments/03-zhenjiu/14-zhenjiu-zhentong-mazui/video/教案.md) |
 | 中医康复学 | 03-zhenjiu | 7 | platform | 10 | — | 1.9h | [教案](departments/03-zhenjiu/15-zhongyi-kangfu-xue/video/教案.md) |
-| 针灸学 | 03-zhenjiu | 5 | platform | 30 | — | 1.7h | [教案](departments/03-zhenjiu/16-zhenjiu-xue/video/教案.md) |
+| 针灸学 | 03-zhenjiu | 5 | platform | 30 | — | 10.6h | [教案](departments/03-zhenjiu/16-zhenjiu-xue/video/教案.md) |
 | 各家针灸学说 | 03-zhenjiu | 6 | platform | 12 | — | 2.6h | [教案](departments/03-zhenjiu/17-gejia-zhenjiu-xueshuo/video/教案.md) |
 | 推拿功法学 | 03-zhenjiu | 4 | platform | 12 | — | 2.7h | [教案](departments/03-zhenjiu/18-tuina-gongfa-xue/video/教案.md) |
-| 推拿治疗学 | 03-zhenjiu | 7 | platform | 12 | — | 2.1h | [教案](departments/03-zhenjiu/19-tuina-zhiliao-xue/video/教案.md) |
+| 推拿治疗学 | 03-zhenjiu | 7 | platform | 12 | — | 2.6h | [教案](departments/03-zhenjiu/19-tuina-zhiliao-xue/video/教案.md) |
 | 小儿推拿学 | 03-zhenjiu | 8 | platform | 12 | — | 1.6h | [教案](departments/03-zhenjiu/20-xiaoer-tuina-xue/video/教案.md) |
 | 针灸临床轮转 | 03-zhenjiu | 9 | platform | 6 | — | 0.9h | [教案](departments/03-zhenjiu/21-zhenjiu-linchuang-lunzhuan/video/教案.md) |
 | 针灸毕业设计与知识移交 | 03-zhenjiu | 10 | platform | 6 | — | 0.7h | [教案](departments/03-zhenjiu/22-zhenjiu-biye-sheji/video/教案.md) |
@@ -89,6 +89,7 @@
 | 中医正骨学 | 04-gushang | 6 | platform | 12 | — | 1.9h | [教案](departments/04-gushang/06-zhongyi-zhenggu-xue/video/教案.md) |
 | 中医筋伤学 | 04-gushang | 6 | platform | 10 | — | 1.7h | [教案](departments/04-gushang/07-zhongyi-jinshang-xue/video/教案.md) |
 | 骨伤科手法治疗学 | 04-gushang | 6 | platform | 10 | — | 1.6h | [教案](departments/04-gushang/08-gushang-shoufa-zhiliao/video/教案.md) |
+| 骨科影像诊断学 | 04-gushang | 6 | platform | 12 | — | 2.7h | [教案](departments/04-gushang/09-guke-yingxiang-zhenduan/video/教案.md) |
 | 脊柱病学 | 04-gushang | 7 | platform | 10 | — | 1.7h | [教案](departments/04-gushang/10-jizhu-bing-xue/video/教案.md) |
 | 关节病学 | 04-gushang | 7 | platform | 10 | — | 1.9h | [教案](departments/04-gushang/11-guanjie-bing-xue/video/教案.md) |
 | 骨质疏松与退行性疾病 | 04-gushang | 7 | platform | 8 | — | 1.4h | [教案](departments/04-gushang/12-guzhishusong-tuibian/video/教案.md) |
@@ -97,80 +98,81 @@
 | 骨伤康复评定 | 04-gushang | 8 | platform | 8 | — | 1.1h | [教案](departments/04-gushang/15-gushang-kangfu-pingding/video/教案.md) |
 | 骨伤临床轮转 | 04-gushang | 9 | platform | 6 | — | 0.6h | [教案](departments/04-gushang/16-gushang-linchuang-lunzhuan/video/教案.md) |
 | 骨伤毕业设计与知识移交 | 04-gushang | 10 | platform | 6 | — | 0.8h | [教案](departments/04-gushang/17-gushang-biye-sheji/video/教案.md) |
-| 中医护理学基础 | 05-huli | 2 | platform | 12 | — | 0.2h | [教案](departments/05-huli/01-zhongyi-huli-jichu/video/教案.md) |
-| 基础护理学 | 05-huli | 2 | platform | 14 | — | 0.3h | [教案](departments/05-huli/02-jichu-huli-xue/video/教案.md) |
-| 健康评估 | 05-huli | 3 | platform | 8 | — | 0.1h | [教案](departments/05-huli/03-jiankang-pinggu/video/教案.md) |
-| 中医护理技术 | 05-huli | 3 | platform | 14 | — | 0.2h | [教案](departments/05-huli/04-zhongyi-huli-jishu/video/教案.md) |
-| 中医养生学 | 05-huli | 3 | platform | 8 | — | 0.1h | [教案](departments/05-huli/05-zhongyi-yangsheng-xue/video/教案.md) |
-| 中医心理学 | 05-huli | 4 | platform | 8 | — | 0.1h | [教案](departments/05-huli/06-zhongyi-xinli-xue/video/教案.md) |
-| 内科护理学 | 05-huli | 5 | platform | 14 | — | 0.3h | [教案](departments/05-huli/07-neike-huli-xue/video/教案.md) |
-| 妇产科护理学 | 05-huli | 6 | platform | 16 | — | 0.3h | [教案](departments/05-huli/09-fuchanke-huli-xue/video/教案.md) |
-| 儿科护理学 | 05-huli | 6 | platform | 15 | — | 0.3h | [教案](departments/05-huli/10-erke-huli-xue/video/教案.md) |
-| 社区护理学 | 05-huli | 6 | platform | 8 | — | 0.1h | [教案](departments/05-huli/11-shequ-huli-xue/video/教案.md) |
-| 急危重症护理学 | 05-huli | 7 | platform | 10 | — | 0.2h | [教案](departments/05-huli/12-jiwei-zhengzheng-huli/video/教案.md) |
-| 护理管理学 | 05-huli | 7 | platform | 6 | — | 0.1h | [教案](departments/05-huli/13-huli-guanli-xue/video/教案.md) |
-| 护理伦理与法规 | 05-huli | 7 | platform | 6 | — | 0.1h | [教案](departments/05-huli/14-huli-lunli-fagui/video/教案.md) |
-| 护理研究与循证护理 | 05-huli | 8 | platform | 8 | — | 0.1h | [教案](departments/05-huli/15-huli-yanjiu-zhengxun/video/教案.md) |
+| 中医护理学基础 | 05-huli | 2 | platform | 12 | — | 4.5h | [教案](departments/05-huli/01-zhongyi-huli-jichu/video/教案.md) |
+| 基础护理学 | 05-huli | 2 | platform | 14 | — | 4.8h | [教案](departments/05-huli/02-jichu-huli-xue/video/教案.md) |
+| 健康评估 | 05-huli | 3 | platform | 8 | — | 2.9h | [教案](departments/05-huli/03-jiankang-pinggu/video/教案.md) |
+| 中医护理技术 | 05-huli | 3 | platform | 14 | — | 5.4h | [教案](departments/05-huli/04-zhongyi-huli-jishu/video/教案.md) |
+| 中医养生学 | 05-huli | 3 | platform | 8 | — | 2.5h | [教案](departments/05-huli/05-zhongyi-yangsheng-xue/video/教案.md) |
+| 中医心理学 | 05-huli | 4 | platform | 8 | — | 2.7h | [教案](departments/05-huli/06-zhongyi-xinli-xue/video/教案.md) |
+| 内科护理学 | 05-huli | 5 | platform | 14 | — | 4.8h | [教案](departments/05-huli/07-neike-huli-xue/video/教案.md) |
+| 外科护理学 | 05-huli | 5 | platform | 14 | — | 5.2h | [教案](departments/05-huli/08-waike-huli-xue/video/教案.md) |
+| 妇产科护理学 | 05-huli | 6 | platform | 16 | — | 4.8h | [教案](departments/05-huli/09-fuchanke-huli-xue/video/教案.md) |
+| 儿科护理学 | 05-huli | 6 | platform | 15 | — | 5.8h | [教案](departments/05-huli/10-erke-huli-xue/video/教案.md) |
+| 社区护理学 | 05-huli | 6 | platform | 8 | — | 2.9h | [教案](departments/05-huli/11-shequ-huli-xue/video/教案.md) |
+| 急危重症护理学 | 05-huli | 7 | platform | 10 | — | 3.3h | [教案](departments/05-huli/12-jiwei-zhengzheng-huli/video/教案.md) |
+| 护理管理学 | 05-huli | 7 | platform | 6 | — | 2.4h | [教案](departments/05-huli/13-huli-guanli-xue/video/教案.md) |
+| 护理伦理与法规 | 05-huli | 7 | platform | 6 | — | 2.3h | [教案](departments/05-huli/14-huli-lunli-fagui/video/教案.md) |
+| 护理研究与循证护理 | 05-huli | 8 | platform | 8 | — | 2.5h | [教案](departments/05-huli/15-huli-yanjiu-zhengxun/video/教案.md) |
 | 护理学导论 | 05-huli | 2 | platform | 18 | — | 3.6h | [教案](departments/05-huli/16-huli-xue-daolun/video/教案.md) |
-| 护理心理学 | 05-huli | 3 | platform | 18 | — | 0.3h | [教案](departments/05-huli/17-huli-xinli-xue/video/教案.md) |
-| 护理综合技能 | 05-huli | 4 | platform | 18 | — | 0.3h | [教案](departments/05-huli/18-huli-zonghe-jineng/video/教案.md) |
-| 护理人文修养与沟通 | 05-huli | 3 | platform | 14 | — | 0.2h | [教案](departments/05-huli/19-huli-renwen-goutong/video/教案.md) |
-| 急救护理学 | 05-huli | 5 | platform | 18 | — | 0.3h | [教案](departments/05-huli/20-jijiu-huli-xue/video/教案.md) |
-| 老年护理学 | 05-huli | 6 | platform | 18 | — | 0.3h | [教案](departments/05-huli/21-laonian-huli-xue/video/教案.md) |
-| 康复护理学 | 05-huli | 6 | platform | 18 | — | 0.3h | [教案](departments/05-huli/22-kangfu-huli-xue/video/教案.md) |
-| 精神科护理学 | 05-huli | 7 | platform | 18 | — | 0.3h | [教案](departments/05-huli/23-jingshenke-huli-xue/video/教案.md) |
-| 中医护理学 | 05-huli | 5 | platform | 18 | — | 0.3h | [教案](departments/05-huli/24-zhongyi-huli-xue/video/教案.md) |
-| 中医临床护理学 | 05-huli | 8 | platform | 18 | — | 0.3h | [教案](departments/05-huli/25-zhongyi-linchuang-huli/video/教案.md) |
-| 护理临床轮转 | 05-huli | 9 | platform | 6 | — | 0.1h | [教案](departments/05-huli/26-huli-linchuang-lunzhuan/video/教案.md) |
-| 护理毕业设计与知识移交 | 05-huli | 10 | platform | 6 | — | 0.1h | [教案](departments/05-huli/27-huli-biye-sheji/video/教案.md) |
-| 医学统计学 | 06-guanli | 4 | platform | 10 | — | 0.2h | [教案](departments/06-guanli/01-yixue-tongjixue/video/教案.md) |
-| 中医药政策与法规 | 06-guanli | 4 | platform | 8 | — | 0.1h | [教案](departments/06-guanli/02-zhongyiyao-zhengce-fagui/video/教案.md) |
-| 中医管理学 | 06-guanli | 5 | platform | 8 | — | 0.1h | [教案](departments/06-guanli/03-zhongyi-guanli-xue/video/教案.md) |
-| 卫生事业管理 | 06-guanli | 5 | platform | 8 | — | 0.1h | [教案](departments/06-guanli/04-weisheng-shiye-guanli/video/教案.md) |
-| 中医文化传播学 | 06-guanli | 5 | platform | 6 | — | 0.1h | [教案](departments/06-guanli/05-zhongyi-wenhua-chuanbo/video/教案.md) |
-| 医院管理学 | 06-guanli | 6 | platform | 10 | — | 0.1h | [教案](departments/06-guanli/06-yiyuan-guanli-xue/video/教案.md) |
-| 中医教育学 | 06-guanli | 6 | platform | 8 | — | 0.1h | [教案](departments/06-guanli/07-zhongyi-jiaoyu-xue/video/教案.md) |
-| 健康服务与管理 | 06-guanli | 6 | platform | 8 | — | 0.1h | [教案](departments/06-guanli/08-jiankang-fuwu-guanli/video/教案.md) |
-| 医疗保险与卫生经济 | 06-guanli | 6 | platform | 8 | — | 0.1h | [教案](departments/06-guanli/09-yiliao-baoxian-jingji/video/教案.md) |
-| 医学信息管理 | 06-guanli | 7 | platform | 8 | — | 0.1h | [教案](departments/06-guanli/10-yixue-xinxi-guanli/video/教案.md) |
-| 医院信息化与病案管理 | 06-guanli | 7 | platform | 8 | — | 0.1h | [教案](departments/06-guanli/11-yiyuan-xinxihua-bingan/video/教案.md) |
-| 中医药标准化 | 06-guanli | 7 | platform | 8 | — | 0.1h | [教案](departments/06-guanli/12-zhongyiyao-biaozhunhua/video/教案.md) |
-| 临床科研方法学 | 06-guanli | 7 | platform | 8 | — | 0.1h | [教案](departments/06-guanli/13-linchuang-keyan-fangfa/video/教案.md) |
-| 中医药知识产权与成果转化 | 06-guanli | 8 | platform | 6 | — | 0.1h | [教案](departments/06-guanli/14-zhishichanquan-zhuanhua/video/教案.md) |
-| 中医国际教育与传播 | 06-guanli | 8 | platform | 6 | — | 0.1h | [教案](departments/06-guanli/15-zhongyi-guojijiaoyu/video/教案.md) |
-| 公共管理学 | 06-guanli | 6 | platform | 18 | — | 0.3h | [教案](departments/06-guanli/16-gonggong-guanli-xue/video/教案.md) |
-| 管理学基础 | 06-guanli | 6 | platform | 18 | — | 0.3h | [教案](departments/06-guanli/17-guanli-xue-jichu/video/教案.md) |
-| 管理心理学 | 06-guanli | 6 | platform | 18 | — | 0.3h | [教案](departments/06-guanli/18-guanli-xinli-xue/video/教案.md) |
-| 社会医学 | 06-guanli | 7 | platform | 18 | — | 0.3h | [教案](departments/06-guanli/19-shehui-yixue/video/教案.md) |
-| 卫生法学 | 06-guanli | 7 | platform | 18 | — | 0.3h | [教案](departments/06-guanli/20-weisheng-fa-xue/video/教案.md) |
-| 医学伦理学 | 06-guanli | 7 | platform | 18 | — | 0.3h | [教案](departments/06-guanli/21-yixue-lunli-xue/video/教案.md) |
-| 医药人力资源管理 | 06-guanli | 7 | platform | 18 | — | 0.3h | [教案](departments/06-guanli/22-yiyao-renli-ziyuan/video/教案.md) |
-| 医院会计与财务管理 | 06-guanli | 8 | platform | 18 | — | 0.3h | [教案](departments/06-guanli/23-yiyuan-kuaiji-caiwu/video/教案.md) |
-| 中医健康管理 | 06-guanli | 8 | platform | 18 | — | 0.3h | [教案](departments/06-guanli/24-zhongyi-jiankang-guanli/video/教案.md) |
-| 管理实习与实践 | 06-guanli | 9 | platform | 6 | — | 0.1h | [教案](departments/06-guanli/25-guanli-shixi-shijian/video/教案.md) |
-| 管理毕业设计与知识移交 | 06-guanli | 10 | platform | 6 | — | 0.1h | [教案](departments/06-guanli/26-guanli-biye-sheji/video/教案.md) |
-| 医学人工智能导论 | 07-zhineng | 3 | lectures | 37 | 13402 | 0.1h | [教案](departments/07-zhineng/01-yixue-rengong-zhineng-daolun/video/教案.md) |
-| 中医软件架构学 | 07-zhineng | 4 | platform | 10 | — | 0.2h | [教案](departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/video/教案.md) |
-| 中医智能设备与可穿戴设备 | 07-zhineng | 4 | platform | 6 | — | 0.1h | [教案](departments/07-zhineng/03-zhongyi-zhineng-shebei/video/教案.md) |
-| 中医自然语言处理 | 07-zhineng | 5 | platform | 10 | — | 0.2h | [教案](departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/video/教案.md) |
-| 中医知识树 | 07-zhineng | 5 | platform | 6 | — | 0.1h | [教案](departments/07-zhineng/05-zhongyi-zhishi-tupu/video/教案.md) |
-| 中医智能辨证系统 | 07-zhineng | 6 | platform | 10 | — | 0.2h | [教案](departments/07-zhineng/06-zhongyi-zhineng-bianzheng/video/教案.md) |
-| 医学图像处理与舌诊客观化 | 07-zhineng | 6 | platform | 10 | — | 0.2h | [教案](departments/07-zhineng/07-yixue-tuxiang-shezhen/video/教案.md) |
-| 脉诊客观化与信号处理 | 07-zhineng | 6 | platform | 10 | — | 0.2h | [教案](departments/07-zhineng/08-maizhen-keguanhua/video/教案.md) |
-| 中医大数据分析 | 07-zhineng | 6 | platform | 8 | — | 0.1h | [教案](departments/07-zhineng/09-zhongyi-dashuju-fenxi/video/教案.md) |
-| 大语言模型与中医智能体 | 07-zhineng | 7 | platform | 12 | — | 0.2h | [教案](departments/07-zhineng/10-llm-yu-zhongyi-zhinengti/video/教案.md) |
-| 中医机器人学 | 07-zhineng | 7 | platform | 8 | — | 0.1h | [教案](departments/07-zhineng/11-zhongyi-jiqiren-xue/video/教案.md) |
-| 数字人体与虚拟仿真 | 07-zhineng | 7 | platform | 8 | — | 0.1h | [教案](departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/video/教案.md) |
-| 中医多模态数据融合 | 07-zhineng | 7 | platform | 10 | — | 0.2h | [教案](departments/07-zhineng/13-zhongyi-duomotai-ronghe/video/教案.md) |
-| 医学数据安全与隐私保护 | 07-zhineng | 8 | platform | 8 | — | 0.1h | [教案](departments/07-zhineng/14-yixue-shuju-anquan-yinsi/video/教案.md) |
-| 中医AI伦理与治理 | 07-zhineng | 8 | platform | 8 | — | 0.1h | [教案](departments/07-zhineng/15-zhongyi-ai-lunli-zhili/video/教案.md) |
-| 机器学习 | 07-zhineng | 4 | platform | 16 | — | 0.2h | [教案](departments/07-zhineng/16-jiqi-xuexi/video/教案.md) |
-| 中医信息学 | 07-zhineng | 6 | platform | 6 | — | 0.1h | [教案](departments/07-zhineng/17-zhongyi-xinxi-xue/video/教案.md) |
-| 工程实践与系统交付 | 07-zhineng | 9 | platform | 6 | — | 0.1h | [教案](departments/07-zhineng/18-zhineng-gongcheng-shijian/video/教案.md) |
-| 智能系毕业设计与知识移交 | 07-zhineng | 10 | platform | 6 | — | 0.1h | [教案](departments/07-zhineng/19-zhineng-biye-sheji/video/教案.md) |
+| 护理心理学 | 05-huli | 3 | platform | 18 | — | 6.6h | [教案](departments/05-huli/17-huli-xinli-xue/video/教案.md) |
+| 护理综合技能 | 05-huli | 4 | platform | 18 | — | 6.3h | [教案](departments/05-huli/18-huli-zonghe-jineng/video/教案.md) |
+| 护理人文修养与沟通 | 05-huli | 3 | platform | 14 | — | 5.8h | [教案](departments/05-huli/19-huli-renwen-goutong/video/教案.md) |
+| 急救护理学 | 05-huli | 5 | platform | 18 | — | 6.0h | [教案](departments/05-huli/20-jijiu-huli-xue/video/教案.md) |
+| 老年护理学 | 05-huli | 6 | platform | 18 | — | 6.8h | [教案](departments/05-huli/21-laonian-huli-xue/video/教案.md) |
+| 康复护理学 | 05-huli | 6 | platform | 18 | — | 5.4h | [教案](departments/05-huli/22-kangfu-huli-xue/video/教案.md) |
+| 精神科护理学 | 05-huli | 7 | platform | 18 | — | 6.1h | [教案](departments/05-huli/23-jingshenke-huli-xue/video/教案.md) |
+| 中医护理学 | 05-huli | 5 | platform | 18 | — | 7.5h | [教案](departments/05-huli/24-zhongyi-huli-xue/video/教案.md) |
+| 中医临床护理学 | 05-huli | 8 | platform | 18 | — | 5.7h | [教案](departments/05-huli/25-zhongyi-linchuang-huli/video/教案.md) |
+| 护理临床轮转 | 05-huli | 9 | platform | 6 | — | 0.9h | [教案](departments/05-huli/26-huli-linchuang-lunzhuan/video/教案.md) |
+| 护理毕业设计与知识移交 | 05-huli | 10 | platform | 6 | — | 0.9h | [教案](departments/05-huli/27-huli-biye-sheji/video/教案.md) |
+| 医学统计学 | 06-guanli | 4 | platform | 10 | — | 3.5h | [教案](departments/06-guanli/01-yixue-tongjixue/video/教案.md) |
+| 中医药政策与法规 | 06-guanli | 4 | platform | 8 | — | 3.1h | [教案](departments/06-guanli/02-zhongyiyao-zhengce-fagui/video/教案.md) |
+| 中医管理学 | 06-guanli | 5 | platform | 8 | — | 3.0h | [教案](departments/06-guanli/03-zhongyi-guanli-xue/video/教案.md) |
+| 卫生事业管理 | 06-guanli | 5 | platform | 8 | — | 3.0h | [教案](departments/06-guanli/04-weisheng-shiye-guanli/video/教案.md) |
+| 中医文化传播学 | 06-guanli | 5 | platform | 6 | — | 2.3h | [教案](departments/06-guanli/05-zhongyi-wenhua-chuanbo/video/教案.md) |
+| 医院管理学 | 06-guanli | 6 | platform | 10 | — | 3.9h | [教案](departments/06-guanli/06-yiyuan-guanli-xue/video/教案.md) |
+| 中医教育学 | 06-guanli | 6 | platform | 8 | — | 3.0h | [教案](departments/06-guanli/07-zhongyi-jiaoyu-xue/video/教案.md) |
+| 健康服务与管理 | 06-guanli | 6 | platform | 8 | — | 3.0h | [教案](departments/06-guanli/08-jiankang-fuwu-guanli/video/教案.md) |
+| 医疗保险与卫生经济 | 06-guanli | 6 | platform | 8 | — | 3.1h | [教案](departments/06-guanli/09-yiliao-baoxian-jingji/video/教案.md) |
+| 医学信息管理 | 06-guanli | 7 | platform | 8 | — | 2.9h | [教案](departments/06-guanli/10-yixue-xinxi-guanli/video/教案.md) |
+| 医院信息化与病案管理 | 06-guanli | 7 | platform | 8 | — | 2.7h | [教案](departments/06-guanli/11-yiyuan-xinxihua-bingan/video/教案.md) |
+| 中医药标准化 | 06-guanli | 7 | platform | 8 | — | 3.1h | [教案](departments/06-guanli/12-zhongyiyao-biaozhunhua/video/教案.md) |
+| 临床科研方法学 | 06-guanli | 7 | platform | 8 | — | 2.9h | [教案](departments/06-guanli/13-linchuang-keyan-fangfa/video/教案.md) |
+| 中医药知识产权与成果转化 | 06-guanli | 8 | platform | 6 | — | 2.3h | [教案](departments/06-guanli/14-zhishichanquan-zhuanhua/video/教案.md) |
+| 中医国际教育与传播 | 06-guanli | 8 | platform | 6 | — | 2.2h | [教案](departments/06-guanli/15-zhongyi-guojijiaoyu/video/教案.md) |
+| 公共管理学 | 06-guanli | 6 | platform | 18 | — | 6.6h | [教案](departments/06-guanli/16-gonggong-guanli-xue/video/教案.md) |
+| 管理学基础 | 06-guanli | 6 | platform | 18 | — | 6.7h | [教案](departments/06-guanli/17-guanli-xue-jichu/video/教案.md) |
+| 管理心理学 | 06-guanli | 6 | platform | 18 | — | 6.8h | [教案](departments/06-guanli/18-guanli-xinli-xue/video/教案.md) |
+| 社会医学 | 06-guanli | 7 | platform | 18 | — | 6.9h | [教案](departments/06-guanli/19-shehui-yixue/video/教案.md) |
+| 卫生法学 | 06-guanli | 7 | platform | 18 | — | 6.9h | [教案](departments/06-guanli/20-weisheng-fa-xue/video/教案.md) |
+| 医学伦理学 | 06-guanli | 7 | platform | 18 | — | 6.6h | [教案](departments/06-guanli/21-yixue-lunli-xue/video/教案.md) |
+| 医药人力资源管理 | 06-guanli | 7 | platform | 18 | — | 6.3h | [教案](departments/06-guanli/22-yiyao-renli-ziyuan/video/教案.md) |
+| 医院会计与财务管理 | 06-guanli | 8 | platform | 18 | — | 7.3h | [教案](departments/06-guanli/23-yiyuan-kuaiji-caiwu/video/教案.md) |
+| 中医健康管理 | 06-guanli | 8 | platform | 18 | — | 6.7h | [教案](departments/06-guanli/24-zhongyi-jiankang-guanli/video/教案.md) |
+| 管理实习与实践 | 06-guanli | 9 | platform | 6 | — | 0.9h | [教案](departments/06-guanli/25-guanli-shixi-shijian/video/教案.md) |
+| 管理毕业设计与知识移交 | 06-guanli | 10 | platform | 6 | — | 0.9h | [教案](departments/06-guanli/26-guanli-biye-sheji/video/教案.md) |
+| 医学人工智能导论 | 07-zhineng | 3 | lectures | 37 | 13402 | 3.0h | [教案](departments/07-zhineng/01-yixue-rengong-zhineng-daolun/video/教案.md) |
+| 中医软件架构学 | 07-zhineng | 4 | platform | 10 | — | 3.6h | [教案](departments/07-zhineng/02-zhongyi-ruanjian-jiagou-xue/video/教案.md) |
+| 中医智能设备与可穿戴设备 | 07-zhineng | 4 | platform | 6 | — | 2.5h | [教案](departments/07-zhineng/03-zhongyi-zhineng-shebei/video/教案.md) |
+| 中医自然语言处理 | 07-zhineng | 5 | platform | 10 | — | 3.8h | [教案](departments/07-zhineng/04-zhongyi-ziran-yuyan-chuli/video/教案.md) |
+| 中医知识树 | 07-zhineng | 5 | platform | 6 | — | 2.1h | [教案](departments/07-zhineng/05-zhongyi-zhishi-tupu/video/教案.md) |
+| 中医智能辨证系统 | 07-zhineng | 6 | platform | 10 | — | 3.3h | [教案](departments/07-zhineng/06-zhongyi-zhineng-bianzheng/video/教案.md) |
+| 医学图像处理与舌诊客观化 | 07-zhineng | 6 | platform | 10 | — | 4.2h | [教案](departments/07-zhineng/07-yixue-tuxiang-shezhen/video/教案.md) |
+| 脉诊客观化与信号处理 | 07-zhineng | 6 | platform | 10 | — | 4.3h | [教案](departments/07-zhineng/08-maizhen-keguanhua/video/教案.md) |
+| 中医大数据分析 | 07-zhineng | 6 | platform | 8 | — | 3.3h | [教案](departments/07-zhineng/09-zhongyi-dashuju-fenxi/video/教案.md) |
+| 大语言模型与中医智能体 | 07-zhineng | 7 | platform | 12 | — | 4.6h | [教案](departments/07-zhineng/10-llm-yu-zhongyi-zhinengti/video/教案.md) |
+| 中医机器人学 | 07-zhineng | 7 | platform | 8 | — | 3.4h | [教案](departments/07-zhineng/11-zhongyi-jiqiren-xue/video/教案.md) |
+| 数字人体与虚拟仿真 | 07-zhineng | 7 | platform | 8 | — | 3.1h | [教案](departments/07-zhineng/12-shuzi-renti-xuni-fangzhen/video/教案.md) |
+| 中医多模态数据融合 | 07-zhineng | 7 | platform | 10 | — | 3.4h | [教案](departments/07-zhineng/13-zhongyi-duomotai-ronghe/video/教案.md) |
+| 医学数据安全与隐私保护 | 07-zhineng | 8 | platform | 8 | — | 3.1h | [教案](departments/07-zhineng/14-yixue-shuju-anquan-yinsi/video/教案.md) |
+| 中医AI伦理与治理 | 07-zhineng | 8 | platform | 8 | — | 3.0h | [教案](departments/07-zhineng/15-zhongyi-ai-lunli-zhili/video/教案.md) |
+| 机器学习 | 07-zhineng | 4 | platform | 16 | — | 6.5h | [教案](departments/07-zhineng/16-jiqi-xuexi/video/教案.md) |
+| 中医信息学 | 07-zhineng | 6 | platform | 6 | — | 2.2h | [教案](departments/07-zhineng/17-zhongyi-xinxi-xue/video/教案.md) |
+| 工程实践与系统交付 | 07-zhineng | 9 | platform | 6 | — | 0.8h | [教案](departments/07-zhineng/18-zhineng-gongcheng-shijian/video/教案.md) |
+| 智能系毕业设计与知识移交 | 07-zhineng | 10 | platform | 6 | — | 0.7h | [教案](departments/07-zhineng/19-zhineng-biye-sheji/video/教案.md) |
 | 耳鼻喉解剖生理学 | 08-wuguan | 4 | platform | 8 | — | 1.8h | [教案](departments/08-wuguan/01-erbihou-jiepou-shengli/video/教案.md) |
 | 口腔解剖生理学 | 08-wuguan | 4 | platform | 8 | — | 1.5h | [教案](departments/08-wuguan/02-kouqiang-jiepou-shengli/video/教案.md) |
-| 中医面部望诊学 | 08-wuguan | 5 | platform | 8 | — | 1.2h | [教案](departments/08-wuguan/03-zhongyi-mianbu-wangzhen/video/教案.md) |
+| 中医面部望诊学 | 08-wuguan | 5 | platform | 8 | — | 2.9h | [教案](departments/08-wuguan/03-zhongyi-mianbu-wangzhen/video/教案.md) |
 | 眼科光学与验光 | 08-wuguan | 5 | platform | 8 | — | 1.2h | [教案](departments/08-wuguan/04-yanke-guangxue-yanguang/video/教案.md) |
 | 中医五官科经典选读 | 08-wuguan | 5 | platform | 6 | — | 0.9h | [教案](departments/08-wuguan/05-zhongyi-wuguan-jingdian/video/教案.md) |
 | 中医眼科学 | 08-wuguan | 6 | platform | 10 | — | 1.3h | [教案](departments/08-wuguan/06-zhongyi-yanke-xue/video/教案.md) |
@@ -186,19 +188,19 @@
 | 五官口腔临床轮转 | 08-wuguan | 9 | platform | 6 | — | 1.0h | [教案](departments/08-wuguan/16-wuguan-linchuang-lunzhuan/video/教案.md) |
 | 五官口腔毕业设计与知识移交 | 08-wuguan | 10 | platform | 6 | — | 0.8h | [教案](departments/08-wuguan/17-wuguan-biye-sheji/video/教案.md) |
 | 人体解剖学 | 09-jichu | 1 | platform | 10 | — | 2.3h | [教案](departments/09-jichu/01-renti-jiepou-xue/video/教案.md) |
-| 组织学与胚胎学 | 09-jichu | 1 | platform | 20 | — | 4.0h | [教案](departments/09-jichu/02-zuzhi-peitai-xue/video/教案.md) |
+| 组织学与胚胎学 | 09-jichu | 1 | platform | 20 | — | 4.3h | [教案](departments/09-jichu/02-zuzhi-peitai-xue/video/教案.md) |
 | 医学细胞生物学 | 09-jichu | 1 | platform | 12 | — | 1.6h | [教案](departments/09-jichu/03-yixue-xibao-shengwu-xue/video/教案.md) |
 | 医学生物学 | 09-jichu | 2 | platform | 16 | — | 2.3h | [教案](departments/09-jichu/04-yixue-shengwu-xue/video/教案.md) |
-| 正常人体学 | 09-jichu | 2 | platform | 18 | — | 3.1h | [教案](departments/09-jichu/05-zhengchang-renti-xue/video/教案.md) |
+| 正常人体学 | 09-jichu | 2 | platform | 18 | — | 3.6h | [教案](departments/09-jichu/05-zhengchang-renti-xue/video/教案.md) |
 | 生理学 | 09-jichu | 2 | platform | 11 | — | 5.7h | [教案](departments/09-jichu/06-shengli-xue/video/教案.md) |
 | 生物化学 | 09-jichu | 2 | platform | 21 | — | 3.2h | [教案](departments/09-jichu/07-shenghua-xue/video/教案.md) |
-| 局部解剖学 | 09-jichu | 3 | platform | 9 | — | 2.2h | [教案](departments/09-jichu/08-jubu-jiepou-xue/video/教案.md) |
+| 局部解剖学 | 09-jichu | 3 | platform | 9 | — | 2.4h | [教案](departments/09-jichu/08-jubu-jiepou-xue/video/教案.md) |
 | 医学遗传学 | 09-jichu | 3 | platform | 12 | — | 1.8h | [教案](departments/09-jichu/09-yixue-yichuan-xue/video/教案.md) |
 | 病理学 | 09-jichu | 3 | platform | 21 | — | 14.6h | [教案](departments/09-jichu/10-bingli-xue/video/教案.md) |
-| 病理生理学 | 09-jichu | 4 | platform | 53 | — | 24.1h | [教案](departments/09-jichu/11-bingli-shengli-xue/video/教案.md) |
+| 病理生理学 | 09-jichu | 4 | platform | 53 | — | 26.1h | [教案](departments/09-jichu/11-bingli-shengli-xue/video/教案.md) |
 | 药理学 | 09-jichu | 4 | platform | 49 | — | 19.1h | [教案](departments/09-jichu/12-yaoli-xue/video/教案.md) |
 | 免疫学基础与病原生物学 | 09-jichu | 4 | platform | 15 | — | 2.9h | [教案](departments/09-jichu/13-mianyi-bingyuan-shengwu/video/教案.md) |
-| 疾病学基础 | 09-jichu | 4 | platform | 18 | — | 2.2h | [教案](departments/09-jichu/14-jibing-xue-jichu/video/教案.md) |
+| 疾病学基础 | 09-jichu | 4 | platform | 18 | — | 2.7h | [教案](departments/09-jichu/14-jibing-xue-jichu/video/教案.md) |
 | 流行病学 | 09-jichu | 5 | platform | 18 | — | 3.8h | [教案](departments/09-jichu/15-liuxingbing-xue/video/教案.md) |
 | 科研实训与实验设计 | 09-jichu | 9 | platform | 6 | — | 1.2h | [教案](departments/09-jichu/16-jichu-keyan-shixun/video/教案.md) |
 | 基础医学毕业设计与知识移交 | 09-jichu | 10 | platform | 6 | — | 0.9h | [教案](departments/09-jichu/17-jichu-biye-sheji/video/教案.md) |
@@ -210,8 +212,8 @@
 | 01-zhongyi | 23 | 23 | 0 |
 | 02-zhongyao | 21 | 21 | 0 |
 | 03-zhenjiu | 22 | 22 | 0 |
-| 04-gushang | 17 | 16 | 1 |
-| 05-huli | 27 | 26 | 1 |
+| 04-gushang | 17 | 17 | 0 |
+| 05-huli | 27 | 27 | 0 |
 | 06-guanli | 26 | 26 | 0 |
 | 07-zhineng | 19 | 19 | 0 |
 | 08-wuguan | 17 | 17 | 0 |

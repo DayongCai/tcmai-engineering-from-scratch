@@ -31,47 +31,47 @@ chapters:
   - slug: 01-duixiang-moshi
     title: 社区护理的对象不是「辖区居民」，是一张按风险叠起来的分层名单
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.32      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-fangshi-dangan
     title: 访视不是串门：没有记录的走访，只是去过
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.92      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-manxing-guanli
     title: 慢病管理的产出不是「随访次数」，是「他自己能处理的那几步」
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.58      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.67      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-chuanran-yimiao
     title: 防疫的成败在报得早与说得少：报告要快，议论要停
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.30      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.67      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-laonian-zhaohu
     title: 照护失能老人，先算清「哪几件事他做不了」，再谈人力
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.68      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-jiankang-jiaoyu
     title: 健康教育的产出不是「讲了几场」，是「他回去改了哪一步」
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.68      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-weisheng-xinxihua
     title: 系统能替你提醒，替不了你判断；电话能替你呼救，替不了你先动手
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.88      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-zhiliang-kejixing
     title: 可及性不是「有没有服务」，是「他能不能用得上」
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.00      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 25.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

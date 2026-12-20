@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 15 章 · 医院财务信息化与智能财务 · 幻灯片</title>
+<title>第 15 章 · 六条提示里五条是白看的：智能财务的边界在原始凭据 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,201 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 15 章 · 医院财务信息化与智能财务</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 15 章 · 六条提示里五条是白看的：智能财务的边界在原始凭据</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《医院会计与财务管理·医院财务信息化与智能财务》」——教材第15章。本章要回答的是：医院财务信息化与智能财务：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「上古结绳而治，后世圣人易之以书契，百官以治，万民以察。」——《周易·系辞下》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">医院财务信息化与智能财务：本课第 15 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">某院上线智能审核，规则库 320 条，月交易约 360,000 笔，规则命中 3,720 笔（1.03%），人工逐笔确认后属于真问题的是 620 笔。<strong>精确率 16.7%——每 6 条提示里 5 条是误报。</strong> 按每笔 1.5 分钟确认，一个月要花 93 小时，一年 1,116 小时，约 0.6 个人年，其中八成花在看假警报上。与此同时，业财对接的映射表只有 186 行，却把 4,200 个收费项目压进 186 个会计明细科目：<strong>错 1 行，整类收入的科目归属就错一整年，而账仍然是平的。</strong></p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（财务的判据是「账实相符、钱从哪里来到哪里去说得清」）+ 知识积累（本章 11 单元 16,623 汉字；三辨主 <strong>组织与流程 137</strong>；四位面（章群结构）主 <strong>内控与信息化 16623</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（医保结算、成本核算、绩效考核、财政报告四条线都要同一批业务数据，人工在四条线之间搬运，出错率与人力成本都无法承受；上级对电子会计档案、票据电子化的要求又逼着医院把纸质流程搬到系统里）+ 知识积累（系统改变的是证据的形态与流转路径，不改变责任归属；自动化的收益可以算，自动化的误报成本必须一起算；规则引擎的精确率与查全率是一对取舍，只报命中数不报精确率，等于只报喜）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、业财一体化：先对齐两套编码</div>
+                <div class="compact"><p>医院有两套并行的编码体系：<strong>业务侧是收费项目</strong>（《医疗服务价格项目规范》下的项目编码，数千条），<strong>财务侧是会计科目</strong>（政府会计制度下的明细科目，数百条）。业财一体化要做的第一件事，是把这两套编码对起来。</p>
+<p>某院的规模（演算设定）：收费项目 4,200 个，会计明细科目 186 个。平均每个科目承接 22.6 个项目，但分布极不均：检查类项目几百个归到两三个科目，而手术类项目一个科目只承接十几个。</p>
+<p>映射有三种关系，处理方式不同：</p>
+<p><strong>一对一。</strong> 一个收费项目对应一个科目，最省事，直接映射。</p>
+<p><strong>多对一。</strong> 多个项目归同一科目（各种化验归&quot;化验费&quot;），映射简单，但会丢失明细——想做项目成本时，得回到业务系统取数。</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、业财一体化：先对齐两套编码</div>
+                <div class="compact"><p><strong>一对多。</strong> 一个收费项目要拆到多个科目。典型是&quot;手术费&quot;里包含手术操作、麻醉、材料，三者分属不同科目；再如&quot;床位费&quot;里含普通床位与层流床位，价格不同、科目可能不同。<strong>这一类是映射表出错的主要来源</strong>，因为拆分比例是人为设定的，设错了不会报错，只会让成本结构慢慢失真。</p>
+<p>映射表要有三个管理规则：</p>
+<p><strong>其一，版本绑定。</strong> 价格项目目录调整时（新增、停用、改名、调价），映射表必须同步出新版本，并保留历史版本。用新映射去解释旧数据，历史报表会莫名其妙地变。</p>
+<p><strong>其二，变更留痕。</strong> 每一次映射变更记录变更人、时间、理由、影响范围。审计查业财差异时，第一件事就是调这张变更记录。</p>
+<p><strong>其三，定期校验。</strong> 每月用&quot;业务收入合计 = 财务收入合计&quot;做一次总量校验，差异超过阈值就逐科目追。总量校验能发现&quot;整类错挂&quot;，发现不了&quot;个别错挂&quot;；后者要靠抽样。</p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、业财一体化：先对齐两套编码</div>
+                <div class="compact"><p>两套编码的对齐，本质是一次主数据治理，而不是一次接口开发。收费项目目录每年调整，会计科目随制度变化，映射关系夹在两者中间，任何一头动，映射就要跟着动。若把映射表当成一次性交付物，交付那天就开始过期。可行的做法是把它当成活的主数据：有维护责任人、有变更流程、有版本、有定期校验。<strong>映射表的寿命，取决于它被当成资产还是当成文档。</strong></p>
+<p>拆分比例是映射里最脆弱的一环。一个收费项目拆到多个科目，比例通常按经验设定，设错了系统不会报错，只会让成本结构慢慢失真——某类成本占比逐年上升，谁也说不出原因，最后发现是某个项目的拆分比例在几年前定错了。（合成）某院在梳理项目成本时才发现，一项手术收费里的材料部分被整体归到了手术费科目，导致手术类项目的成本长期偏低、材料类消耗无处可去。<strong>这类错误不会暴露在报表上，只会积累在结构里。</strong></p></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、业财一体化：先对齐两套编码</div>
+                <div class="compact"><p>总量校验与明细校验要配合。总量校验（业务收入合计与财务收入合计比对）能发现「整类错挂」，成本极低，应当每月必做；明细校验（抽样比对具体项目的科目归属）能发现「个别错挂」，成本较高，可按季度做。只做总量校验，个别错误会长期沉淀；只做明细校验，工作量承受不住。<strong>两层校验的分工，是「发现大错」与「发现小错」的分工。</strong></p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、自动化：把人做变成机器做，再加一道人复核</div>
+                <div class="compact"><p>自动化的收益最容易算，也最容易被高估。</p>
+<p><strong>算收益。</strong> 某院每日 HIS 与财务接口 12,000 笔交易，原先由 2 人每日各 4 小时手工对账，一年 250 个工作日，合计 <strong>2,000 人时</strong>。上接口自动对账后，人工降为每日 0.5 小时复核，一年 125 人时。净省 1,875 人时，按每人年 1,800 工时计，约 1.04 个人年。</p>
+<p><strong>算成本。</strong> 接口开发、字段维护、异常处理、系统运维，通常需要一个 0.5—1 人的长期投入。所以&quot;省一个人&quot;的项目，实际净省可能只有半个。<strong>这就是自动化项目在预算会上被高估的机制：只算被替代的工时，不算新增的维护工时。</strong></p>
+<p><strong>算例外。</strong> 接口不是万能的。本例中字段缺失率 0.8%，即每日 <strong>96 笔</strong>需要人工补录。这 96 笔是自动化的&quot;尾巴&quot;，处理不好会吃掉大部分收益：如果每笔需要 5 分钟查原始单据，一天就是 8 小时——等于把省下的工时又还回去了。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、自动化：把人做变成机器做，再加一道人复核</div>
+                <div class="compact"><p>所以自动化的设计原则是：<strong>先降低例外率，再谈替代人工。</strong> 例外率从 0.8% 降到 0.2%，日例外从 96 笔降到 24 笔，人工成本降到四分之一；这比把对账逻辑写得更花哨有效得多。降低例外率的办法通常在源头：收费员录入必填项、医嘱与收费项目强制关联、退费必须选原因码。</p>
+<p><strong>人复核这一环不能省。</strong> 自动化处理的是&quot;规则明确&quot;的部分，规则之外的判断（这笔退费是否合理、这个科室的耗材用量为何突增）必须由人做。而且复核要留痕：谁复核、什么时候、结论是什么。系统可以自动执行，但不能自动担责。</p>
+<p>自动化的账要按三段算：替代的工时、新增的维护工时、以及例外的处理工时。第一段最容易算，也最容易被单独拿出来汇报；后两段最容易被漏掉，而它们往往吃掉大半收益。一个诚实的自动化评估，应当把三段并列，并且给出例外率变化的敏感性——例外率从低到高，净收益会迅速转负。<strong>只报「省了几个人」的评估，是不完整的评估，也是预算会上最容易通过的评估。</strong></p></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、自动化：把人做变成机器做，再加一道人复核</div>
+                <div class="compact"><p>人机分工的边界要写进制度，而不是留在默契里。机器做「规则明确、判断简单、频次高」的事：格式校验、总额比对、阈值预警、批量过账。人做「规则模糊、需要情境、后果重大」的事：异常原因的判定、例外事项的处置、涉及判断的会计处理。边界写清之后，还要写清「机器判断被推翻时怎么记录」——推翻的记录本身就是规则优化的输入。<strong>不记录推翻，规则就永远不会进步。</strong></p>
+<p>例外率的治理要在源头。收费员录入必填项、医嘱与收费项目强制关联、退费必须选原因码、接口字段做完整性校验——这些动作都在业务发生的当下，成本远低于事后补录。<strong>例外是在源头产生的，也只能在源头减少；在下游做再多的自动补救，都是在为上游的疏忽买单。</strong></p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、自动化：把人做变成机器做，再加一道人复核</div>
+                <div class="compact"><p>自动化的边界，本质上由「规则能不能被写清」决定。能被写清的（金额比对、格式校验、阈值预警）适合自动化；写不清的（这笔费用是否合理、这个病例是否该收）只能靠人。判断标准不是技术难度，而是能否把判断规则完整表达出来，并且表达出来之后不会误伤正常业务。<strong>规则写不清的地方，自动化只会把模糊放大成大规模的错误。</strong></p>
+<p>接口的稳定性也要算进成本。上游系统改字段、改编码、改传输频率，下游就要跟着改。这类变更在业务部门看来是「信息科的事」，在财务看来是「数据又不对了」，两边都不掌握全貌。规范做法是给接口建一份变更登记：谁改的、改了什么、对下游有什么影响、什么时候生效、下游是否已适配。<strong>接口的可靠性，取决于变更有没有被登记，而不取决于技术方案有多先进。</strong></p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、智能审核的精确率：320 条规则里有多少在用</div>
+                <div class="compact dense"><p>规则引擎的账，要按四个数一起算：命中数、真问题数、误报数、漏报数。</p>
+<p>某院一个月的数据（演算设定）：交易 360,000 笔，命中 3,720 笔，真问题 620 笔，误报 3,100 笔。<strong>精确率 = 620 ÷ 3,720 = 16.7%。</strong></p>
+<p>精确率低有三个来源：</p>
+<p><strong>规则阈值设得太松。</strong> 比如&quot;单日同一患者检查费超过 800 元&quot;就提示，而门诊做增强 CT 加化验很容易超过。阈值定在分布的尾部才有意义，定在中位数附近就是天天报警。</p>
+<p><strong>规则之间重复。</strong> 320 条规则里，&quot;超目录用药&quot;&quot;适应证不符&quot;&quot;超剂量&quot;常常指向同一批处方，一笔业务触发三条提示，人工要确认三次。</p>
+<p><strong>规则的维护滞后。</strong> 价格目录、医保目录、临床路径一年改几次，规则不跟着改，就会持续误报。<strong>规则的寿命通常只有 6—12 个月</strong>，之后必须复核。</p>
+<p>改进的方向不是加规则，是减规则并量化。可行的做法：</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、智能审核的精确率：320 条规则里有多少在用</div>
+                <div class="compact"><p><strong>其一，给每条规则算精确率。</strong> 连续三个月精确率低于 20% 的规则，停用或改阈值。320 条里通常有 30%—40% 属于此类，停掉它们，人工确认量能降一半，真问题的发现量几乎不变。</p>
+<p><strong>其二，做规则分层。</strong> 高精确率的规则（如&quot;同一患者同日两次入院&quot;）设为硬拦截，必须先处理才能继续；低精确率的设为软提示，只记录不阻断。硬拦截的规则必须少而准，否则会卡住正常业务。</p>
+<p><strong>其三，接受&quot;查全率未知&quot;这个事实。</strong> 误报可以数，漏报数不出来——因为没有被规则命中的问题，系统不知道。<strong>所以规则引擎不能作为唯一的监督手段</strong>，必须保留抽样复核（第 14 章）作为兜底。声称&quot;智能审核已覆盖全部风险&quot;的方案，缺的正是这一句。</p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、智能审核的精确率：320 条规则里有多少在用</div>
+                <div class="compact"><p>按 16.7% 的精确率算人工成本：3,720 笔 × 1.5 分钟 = 93 小时/月，一年 1,116 小时。若把精确率提到 50%（停掉低效规则、合并重复规则），命中降到约 1,240 笔，确认工时降到 31 小时/月，年 372 小时——<strong>省下 744 小时，而真问题数仍在 620 笔左右。</strong> 这才是智能审核该有的样子：不是提示更多，是提示更准。</p>
+<p>精确率与查全率是一对取舍，而规则型审核天然偏向前者。把阈值收紧，误报少了、漏报多了；把阈值放松，命中多了、误报也多了。这个取舍没法用一条规则同时解决，只能分层：高精确率的规则做硬拦截（宁可少拦，拦了就必须处理），低精确率的规则做软提示（只记录、不阻断、按期复核）。<strong>分层的意义在于承认「不是所有提示都同等可靠」，而不是假装每条规则都值得被认真对待。</strong></p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、智能审核的精确率：320 条规则里有多少在用</div>
+                <div class="compact"><p>规则的寿命要按制度管理。价格目录、医保目录、临床路径、收费政策，一年改几次，规则不跟着改就会持续误报。可行的做法是给每条规则记三个日期：上线日、最近复核日、下次复核日，到期强制复核，连续几个周期精确率低于阈值的停用。<strong>规则库不是越堆越厚的资产，是需要定期修剪的园子。</strong></p>
+<p>误报的成本要算进项目账。每一条误报都要人去看、去判断、去记录，这部分工时是实实在在的支出。按经验，误报占用的工时往往是真问题处置工时的数倍，而这部分成本在立项时几乎从不出现。<strong>只报命中数不报精确率的智能审核方案，本质上是在用一线人员的时间，为规则的低质量买单。</strong></p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、数据安全与系统风险</div>
+                <div class="compact dense"><p>信息系统把风险从&quot;人出错&quot;扩展到&quot;系统出错&quot;，后者的影响面大得多。</p>
+<p><strong>权限。</strong> 最小必要原则：收费员只能看本窗口患者，财务只能看本科室数据，系统管理员不能有业务数据的修改权。权限要有定期复核（每半年一次），离职、轮岗即时收回。<strong>审计最常查出的问题不是权限过大，是离职人员权限未收回。</strong></p>
+<p><strong>留痕。</strong> 所有涉及金额的操作（改价、退费、减免、冲销、科目调整）必须留完整的操作日志：谁、何时、改前值、改后值、理由。日志要独立存储，业务人员不可删改。没有留痕的系统，出了事无法定责，只能全体背。</p>
+<p><strong>灾备。</strong> 财务数据的恢复目标要明确两个数：RPO（能容忍丢多少数据，通常要求 15 分钟以内）与 RTO（能容忍停多久，通常要求 4 小时以内）。这两个数决定了投入，要在建设时就定，不能等出事再谈。</p>
+<p><strong>接口。</strong> 接口是系统之间最脆弱的地方。要监控三件事：调用成功率、字段完整率、数据一致性。三者任一异常都要告警到人，不能只写日志。</p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、数据安全与系统风险</div>
+                <div class="compact"><p><strong>电子会计档案。</strong> 单套制（只存电子、不打印纸质）需要满足一系列条件：系统能防篡改、能保证可读性、有备份与迁移机制、有审计轨迹、符合档案管理要求。条件不满足就退回双套制，代价是打印、装订、库房与调阅成本。按年 12 万张凭证计，纸质环节的直接成本每年数十万元，真正的成本是调阅——审计要查三年前的一张凭证，纸质要找半天，电子是几秒。</p>
+<p>权限管理的第一原则是最小必要，第二原则是定期复核。最小必要意味着「只给完成本岗位工作所必需的权限」，而不是「按职级给权限」——职级高不等于需要看所有数据。定期复核（通常每半年一次）要覆盖两件事：在职人员的权限是否仍然必要，离职与轮岗人员的权限是否已经收回。后者是审计最常查出的问题，也是最容易用流程解决却最容易被忽略的问题。<strong>权限的风险不在「给多了」，在「该收回的没收回」。</strong></p></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、数据安全与系统风险</div>
+                <div class="compact"><p>日志本身也要有管理规则。留存期限要长于审计追溯期，通常不短于会计档案的保管年限；调阅要有审批，谁查了日志、查了哪一段，也要留下记录；各系统的时钟要统一校准，否则跨系统比对时会出现「先付款后审批」这类假异常。<strong>日志的可信度，取决于它自己有没有被管理。</strong></p>
+<p>灾备的两个数要在建设时定，不能等出事再谈。恢复点目标（能容忍丢多少数据）与恢复时间目标（能容忍停多久），直接决定投入规模与架构选择。财务数据的特殊性在于：丢了可以重录，错账却会顺着报表一路传下去，所以除了「不丢」，还要保证「恢复后的一致性」——恢复出来的数据必须能与业务系统对得上，否则恢复了也没用。<strong>灾备不是备份文件的堆积，是「恢复之后还能不能照常运转」的验证。</strong></p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、数据安全与系统风险</div>
+                <div class="compact"><p>系统风险可以分三类看：数据风险（丢失、泄露、篡改）、流程风险（卡单、错单、重复单）、外部风险（接口中断、供应商停服、政策口径变更）。三类的应对不同：数据靠备份与权限，流程靠监控与例外处理，外部靠合同约束与替代方案。<strong>把三类风险混成一句「系统安全」，结果是三类都没管好。</strong></p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、建设与实施：先流程，后系统</div>
+                <div class="compact"><p>信息化项目失败的原因，八成不在技术，在&quot;用系统去固化一个本来就不合理的流程&quot;。</p>
+<p><strong>第一步，把流程画出来。</strong> 现状流程（as-is）与目标流程（to-be）都要画，标出每个环节的输入、输出、责任人、时限。画不出来的流程，系统一定做不出来。</p>
+<p><strong>第二步，先简化再自动化。</strong> 一个 7 级审批的流程，自动化之后是&quot;7 级审批跑得更快&quot;，价值有限；先把 7 级减到 3 级，再自动化，价值才是数量级的。<strong>自动化不解决流程冗余，只放大它。</strong></p>
+<p><strong>第三步，明确责任归属。</strong> 系统上线后，谁对数据的准确性负责？答案是&quot;业务经办人&quot;，不是&quot;系统&quot;。系统只是工具，出错还是要追到人。这一条要在上线前写到制度里，否则会出现&quot;系统这么算的&quot;这种无法追责的状态。</p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、建设与实施：先流程，后系统</div>
+                <div class="compact"><p><strong>第四步，岗位与能力。</strong> 财务人员的角色会从&quot;录凭证、对账&quot;转向&quot;看异常、做分析、定规则&quot;。这需要三样能力：懂业务（知道这笔费用为什么发生）、懂数据（能取数、能验证）、懂规则（能把管理要求写成可执行的判断）。三样都缺的人，会在系统上线后被边缘化。</p>
+<p><strong>第五步，评估实施效果。</strong> 评估指标要事先定，且要包含反向指标：处理时效、例外率、人工干预率、差错率、用户投诉。只看&quot;上线了几个模块&quot;&quot;节省了几个人&quot;的评估，会系统性地高估效果。
+实施的第一步永远是画流程，而不是选系统。现状流程与目标流程都要画，标出每个环节的输入、输出、责任人与时限。画不出来的流程，系统一定做不出来；画出来但没人认的流程，系统上线后一定被绕过。画流程的过程本身就有价值——它常常暴露出「同一个环节三个人在重复做」「某个节点谁都不负责」这类问题，这些问题与系统无关，先改流程就能解决大半。<strong>先画图，再谈系统，能省掉一半的返工。</strong></p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、建设与实施：先流程，后系统</div>
+                <div class="compact"><p>项目要分期，不要一次铺满。先在一个院区、一条流程上跑通，把例外率、人工干预率、差错的形态摸清，再复制到全院。分期的代价是周期变长，收益是问题在局部暴露，而不是在全院同时爆发。<strong>信息化的风险不在技术，在「一次改太多，出问题时分不清是哪一处」。</strong></p>
+<p>上线之后要有值守期。头一个月安排驻场或专人值班，把用户提出的问题按「阻断业务、影响效率、体验问题」三类分开，阻断类的当天解决，其余进清单排期。值守期还要固定版本节奏：每周一个小版本修问题，每月一个版本改规则，避免「随时改、随时出问题」。<strong>上线不是终点，是问题开始集中出现的起点。</strong> 头三个月的运行数据，比验收报告更能说明这套系统到底好不好用，也更能暴露培训里没讲到的地方。</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、建设与实施：先流程，后系统</div>
+                <div class="compact"><p>系统选型要防止「功能清单越长越好」的误区。清单长，往往意味着功能堆砌、真正的核心能力反而不突出；选型时更该看的是：这个系统能不能把本院最痛的几个流程跑通、例外怎么处理、与现有系统的接口是否稳定。<strong>选型比的不是功能多少，是能不能解决本院的具体问题。</strong></p>
+<p>数据迁移是实施里最容易被低估的一段。历史数据从旧系统搬到新系统，字段对不上、口径不一致、编码不统一，任何一处没处理干净，新系统上线第一天就会带着一堆脏数据跑。规范做法是迁移前先做字段映射与抽样校验，迁移后做总量与明细两轮核对，差异逐笔说明。<strong>数据迁移的质量，决定新系统是「能用」还是「能信」。</strong></p>
+<p>培训要分角色，不能一锅烩。管理层要知道系统能给什么决策支持，业务人员要知道自己那一步怎么操作，财务要知道异常怎么查、口径怎么核。三类人关心的问题不同，用同一套培训材料，结果是三类人都没学到自己需要的。<strong>培训的颗粒度，要与岗位的颗粒度对齐。</strong></p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、建设与实施：先流程，后系统</div>
+                <div class="compact"><p>上线后的规则维护要有归属。审批流、校验规则、预警阈值，这些不是上线时设一次就一劳永逸的，业务变、政策变，规则就要跟着变。没有明确维护责任的系统，规则会一年年老化，最后没人敢改、也没人知道为什么这么设。<strong>规则的生命周期管理，比规则本身更重要。</strong></p>
+<p>评估实施效果要用反向指标。上线了几个模块、节省了几个人，这些是正向指标，容易被高估；例外率、人工干预率、差错率、用户投诉，这些反向指标才照得出系统到底好不好用。<strong>只报正向指标的评估，是在给自己发奖状。</strong></p>
+<p>信息化项目要有退出与替换的预案。供应商停服、系统老化、政策要求变更，都可能让一套系统不得不换。建设时就把数据可导出、接口可替换、文档可交接写进合同，换的时候才不至于被锁死。<strong>好的信息化，不只管上线，也管怎么体面地退场。</strong></p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、建设与实施：先流程，后系统</div>
+                <div class="compact"><p>流程与系统之间还有一层常被忽略的错位：流程改得快，系统改得慢。业务部门今天想调一个审批节点，系统里可能要大改；等到系统改完，业务需求又变了。可行的做法是把「规则可配置」当成硬指标写进需求——能通过配置解决的，不要写死在代码里。<strong>系统越灵活，流程越敢改；系统越僵硬，流程越会绕开它走。</strong></p>
+<p>系统的权限设计要与岗位职责一一对应，而不是按职级给。职级高不等于需要看所有数据，最小必要原则要落到每一个功能点。权限矩阵要定期复核，人走了、轮岗了即时收回。<strong>权限给多了是隐患，收不回是事故。</strong></p>
+<p>信息化建设要防止「为上系统而上系统」。系统是手段，不是目的；判断一个系统该不该上，看它解决的是不是一个真实存在、且反复发生的问题。为汇报而上的系统，上线即闲置。<strong>系统的价值，在于它被用，而不在于它被建。</strong></p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、建设与实施：先流程，后系统</div>
+                <div class="compact"><p>上线前的数据初始化要单独排期。科目、科室、项目、供应商这些基础数据若初始化不准，后面所有的业务都会带着错误跑。初始化不仅是导入，还要有业务部门确认、有抽样核对、有签字。<strong>基础数据错一位，后面的账要错一片。</strong></p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<p>补一句边界：自动化适合规则清晰、口径稳定的环节，不适合需要判断与取舍的环节。把判断交给系统之前，先确认口径是否已写死；口径还在变的时候上线自动化，只会把分歧固化进代码。</p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><ul><li><strong>自动化的收益会随例外率上升而迅速消失。</strong> 例外率 0.8% 时，尾巴吃掉了大半收益。任何自动化方案都必须先回答&quot;例外怎么处理、谁处理、多久处理一次&quot;。</li><li><strong>规则引擎的精确率天然偏低。</strong> 16.7% 不是实施失败，是规则型审核的常态。要求&quot;零误报&quot;，只能把阈值调到几乎不触发，等于关掉系统。合理的目标是&quot;精确率可测、可优化、有兜底&quot;。</li><li><strong>系统不能替代判断，也不能替代责任。</strong> 系统能拦住&quot;超预算付款&quot;，拦不住&quot;这个项目该不该做&quot;。把决策责任交给系统，是管理上的放弃。</li><li><strong>电子档案的合规性有前提条件。</strong> 防篡改、可读性、备份迁移、审计轨迹缺一不可。条件不具备时坚持单套制，会在审计或诉讼中失去证据能力。</li><li><strong>规则维护的工作量被系统性低估。</strong> 上线时按「一次性开发」立项，运行后却需要持续投入：目录变、政策变、业务变，规则都要跟着改。这部分工作量通常需要一个稳定的人手，若不在立项时算进去，运行两年后规则库就会大面积失效。</li></ul></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><ul><li><strong>电子凭据的完整性依赖上游系统。</strong> 财务端的电子档案再规范，若业务端的原始单据、验收记录、审批痕迹没有同步电子化，证据链仍然断在中间。所以电子档案的推进顺序是「先业务、后财务」，反过来做只能得到一堆无法自证的电子凭证。</li><li><strong>智能审核的改进空间在规则治理，不在算法升级。</strong> 精确率低的多数原因是规则重叠、阈值失当、目录滞后，这些靠治理就能解决，换算法解决不了。先做一轮规则清理，往往比换一套引擎的收益更大。</li><li><strong>上线时间表常由外部驱动，而不是由准备程度驱动。</strong> 上级要求、评级节点、专项验收，都会把上线日期钉死，于是「先上线、后补流程」成为常态。这类项目的返工成本极高，因为流程缺陷会在上线之后被系统固化。可行的缓解是把上线拆成两段：先上能跑通的最小范围，验证之后再铺开。最小范围验证的代价，远低于全量返工。</li><li>**本章全部数字为演算设定。</li></ul></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><p>** 320 条、360,000 笔、3,720 笔、620 笔、16.7%、93 小时、1,116 小时、4,200 个、186 个、12,000 笔、0.8%、96 笔、2,000 人时、125 人时、12 万张等数按本章算式互相闭合，便于复算；精确率与例外率亦为设定值，不对应任何真实机构的系统运行数据。</p>
+<p><strong>免责声明：</strong> 本章讨论医院财务信息化与智能财务的建设逻辑、控制要求与实施方法，属管理教学内容，不构成系统选型建议、技术方案或合规结论；实际建设须依电子会计档案管理要求、网络安全与数据安全法律法规、卫生健康行业信息化标准及本单位制度执行，涉及患者信息处理的另须符合个人信息保护规定。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

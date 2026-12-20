@@ -300,21 +300,23 @@ node --test code/main.test.js</code></pre></div>
 <p><code>main.js</code> 只读 <code>docs/zh.md</code>，打印五行：章号与判断句；规模（汉字、二级小节、表格与行数）；出证（引文行、单元编号、图注）；算术（每节均值、每单元均值、最长一节）；核对（题记加各节之和是否等于正文汉字数）。末行是教学边界声明。</p>
 <p><code>main.test.js</code> 把这些实测值逐个钉成断言，并对 <code>quiz.json</code> 的题数、分段、选项数、答案分布与「正确选项能在正文里找到原词」做结构检查。</p>
 <p><strong>具体的数不抄在这里</strong>：它们由正文现算，抄进正文就会随下一次改动过期——要看就现跑。正文改一个字而断言没跟着改，单测会直接失败。</p>
-<h3 id="免责声明">免责声明</h3></div></div>
+<h3 id="资料来源-主要参考">资料来源（主要参考）</h3></div></div>
   <div class="slide-foot"><span>34 / 40</span><span>boundary</span></div>
 </section>
 <section class="slide" data-i="34">
   <div class="slide-inner"><div class="kicker">代价与边界</div>
-                <div class="compact"><p><strong>免责声明：</strong>本章为病理学教学材料。文中所有概念、分类与关系，取自教材《病理学》第 2 章的表述与 <code>standards/bingli</code> 的机器可读层；数字为程序现算，规则已在文中写明。</p>
+                <div class="compact dense"><ul><li>底本：病理学。</li><li>体例与校验：章节映射见本课 <code>chapters.json</code>，正文可逐条核对到 <code>chapters/&amp;lt;slug&amp;gt;/docs/zh.md</code>。</li><li>开源说明：本资料为人类共同知识财产的整理与再表述，不等于原著；引用只为溯源，不代表任何个人或机构审阅、认可或背书。全篇不署个人姓名与职务。</li></ul>
+<p><strong>免责声明</strong></p>
+<p><strong>免责声明：</strong>本章为病理学教学材料。文中所有概念、分类与关系，取自教材《病理学》第 2 章的表述与 <code>standards/bingli</code> 的机器可读层；数字为程序现算，规则已在文中写明。</p>
 <p>本章不提供任何诊断、治疗或用药建议，不给出参考值与参考范围，也不对任何个体的状态作出正常或异常的判断。文中出现的「原因」「条件」「阶段」「转归」均为概念层面的说明，不能替代临床评估。若出现身体不适或急症，请立即就医。</p>
 <h3 id="图注-可独立阅读">图注（可独立阅读）</h3>
-<p>本课图版未随教材提供，<strong>图注先行</strong>：下列图注各自成文，不看图也能读；正文提图只写图号（如「图 2-1 图注」）。</p>
-<p><strong>图 2-1　2.1 健康与疾病的概念（形态与机制示意图）</strong></p></div></div>
+<p>本课图版未随教材提供，<strong>图注先行</strong>：下列图注各自成文，不看图也能读；正文提图只写图号（如「图 2-1 图注」）。</p></div></div>
   <div class="slide-foot"><span>35 / 40</span><span>boundary</span></div>
 </section>
 <section class="slide" data-i="35">
   <div class="slide-inner"><div class="kicker">代价与边界</div>
-                <div class="compact dense"><blockquote><p>图注：本图分三段呈现2.1 健康与疾病的概念——① 2.1.1 健康的概念；② 2.1.2 疾病的概念；③ 2.1.3 亚健康与疾病的关系。
+                <div class="compact dense"><p><strong>图 2-1　2.1 健康与疾病的概念（形态与机制示意图）</strong></p>
+<blockquote><p>图注：本图分三段呈现2.1 健康与疾病的概念——① 2.1.1 健康的概念；② 2.1.2 疾病的概念；③ 2.1.3 亚健康与疾病的关系。
 ① 部位与切面：限于教材第 2 章 2.1 节所界定的范围，不扩展到相邻区域。
 ② 方位与参照：三段按教材叙述顺序排列；形态类以2.1.1 健康的概念为一端、2.1.3 亚健康与疾病的关系为另一端，2.1.2 疾病的概念居中；过程类则按先后相承。
 ③ 可见与不可见：可见者为三段的顺序与相互关系；不可见者为细胞水平的超微结构、分子细节与一切量值参数（本课不给）。

@@ -87,16 +87,16 @@ pandoc           ✅ 可用   (3.5 · %LOCALAPPDATA%\pandoc) → [textbooks] EPU
 2026-11-10 起十章**全部走完整链**（1920×1080 / 25fps / 每章 10–12 段配音，均带 mov_text 字幕轨）：
 
 ```text
-01-yin-yang-er-fenlei  6.25 MB · 347.22s
-02-wu-xing-duo-fenlei  5.02 MB · 302.72s
-03-zang-xiang-tupu     5.32 MB · 315.31s
-04-xulun               5.99 MB · 273.27s
-05-qi-xue-jin-ye       5.66 MB · 263.74s
-06-jingluo-tuxing      5.67 MB · 260.87s
-07-bingyin-bingji      6.17 MB · 274.64s
-08-fangzhi-yuanze      5.83 MB · 265.37s
-09-tizhi-fabing        5.44 MB · 254.06s
-10-siwei-fangfa        5.70 MB · 264.44s
+01-yin-yang-er-fenlei  9.34 MB · 347.22s
+02-wu-xing-duo-fenlei  8.30 MB · 302.72s
+03-zang-xiang-tupu     9.62 MB · 315.31s
+04-xulun               8.54 MB · 273.27s
+05-qi-xue-jin-ye       8.92 MB · 263.74s
+06-jingluo-tuxing      9.11 MB · 260.87s
+07-bingyin-bingji      9.85 MB · 274.64s
+08-fangzhi-yuanze      9.33 MB · 265.37s
+09-tizhi-fabing        8.51 MB · 254.06s
+10-siwei-fangfa        9.39 MB · 264.44s
 ```
 
 上面三行与磁盘上 `video/lesson.mp4` 的体积、`narration/subtitles.json` 的 `videoSeconds`

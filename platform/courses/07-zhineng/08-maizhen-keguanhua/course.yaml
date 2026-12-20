@@ -31,59 +31,59 @@ chapters:
   - slug: 01-m1
     title: 脉象采集：机器接得住波形，接不住「按到什么程度」
     video: rendered
-    estimate_minutes: 1.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.10      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.48      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-m2
     title: 朴素贝叶斯：先验选错了，后验算得再准也是错的
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.63      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-m3
     title: 特征提取：可重复的不是特征，是提取它的那套流程
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.83      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-m4
     title: 浮沉迟数：把一个形容词切成两类，切点就是全部
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 38.52      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 31.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-m5
     title: 决策树：能背下来的规则，才是能进诊室的规则
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.10      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.38      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-m6
     title: 端到端学习：省掉特征工程，也省掉了「谁在负责」
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 35.32      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 29.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-m7
     title: 支持向量机：边界由最难分的那几个人决定
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 32.07      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 25.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-m8
     title: 集成学习：平均能降方差，但降不掉「大家都错在同一处」
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.47      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.42      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-m9
     title: 聚类：算法一定会给你几个簇，问题是谁来认领它们
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 33.75      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 27.57      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-m10
     title: 评估：唯一能证伪前面九章的那一步，也是最容易被走过场的一步
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 33.53      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 26.42      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

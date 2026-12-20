@@ -1,6 +1,6 @@
 {
   "chapter": "07-shui-dianjiezhi-wenluan",
-  "slideCount": 44,
+  "slideCount": 45,
   "segmentCount": 13,
   "slides": [
     {
@@ -191,35 +191,40 @@
     {
       "n": 38,
       "segment": 12,
-      "chars": 420
+      "chars": 335
     },
     {
       "n": 39,
       "segment": 12,
-      "chars": 210
+      "chars": 368
     },
     {
       "n": 40,
       "segment": 12,
-      "chars": 398
+      "chars": 86
     },
     {
       "n": 41,
       "segment": 12,
-      "chars": 395
+      "chars": 398
     },
     {
       "n": 42,
       "segment": 12,
-      "chars": 411
+      "chars": 395
     },
     {
       "n": 43,
       "segment": 12,
-      "chars": 378
+      "chars": 411
     },
     {
       "n": 44,
+      "segment": 12,
+      "chars": 378
+    },
+    {
+      "n": 45,
       "segment": 13,
       "chars": 52
     }

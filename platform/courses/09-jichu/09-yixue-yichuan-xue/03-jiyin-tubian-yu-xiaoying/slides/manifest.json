@@ -1,6 +1,6 @@
 {
   "chapter": "03-jiyin-tubian-yu-xiaoying",
-  "slideCount": 16,
+  "slideCount": 29,
   "segmentCount": 12,
   "slides": [
     {
@@ -30,56 +30,121 @@
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 324
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 310
+    },
+    {
+      "n": 8,
       "segment": 6,
       "chars": 317
     },
     {
-      "n": 7,
+      "n": 9,
       "segment": 6,
-      "chars": 218
+      "chars": 356
     },
     {
-      "n": 8,
+      "n": 10,
+      "segment": 6,
+      "chars": 407
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 368
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 244
+    },
+    {
+      "n": 13,
       "segment": 7,
       "chars": 411
     },
     {
-      "n": 9,
+      "n": 14,
+      "segment": 7,
+      "chars": 354
+    },
+    {
+      "n": 15,
+      "segment": 7,
+      "chars": 272
+    },
+    {
+      "n": 16,
       "segment": 8,
       "chars": 389
     },
     {
-      "n": 10,
+      "n": 17,
       "segment": 8,
-      "chars": 160
+      "chars": 380
     },
     {
-      "n": 11,
+      "n": 18,
+      "segment": 8,
+      "chars": 406
+    },
+    {
+      "n": 19,
+      "segment": 8,
+      "chars": 322
+    },
+    {
+      "n": 20,
+      "segment": 8,
+      "chars": 260
+    },
+    {
+      "n": 21,
       "segment": 9,
-      "chars": 332
+      "chars": 367
     },
     {
-      "n": 12,
+      "n": 22,
+      "segment": 9,
+      "chars": 349
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 292
+    },
+    {
+      "n": 24,
       "segment": 10,
       "chars": 268
     },
     {
-      "n": 13,
+      "n": 25,
       "segment": 10,
-      "chars": 195
+      "chars": 410
     },
     {
-      "n": 14,
+      "n": 26,
+      "segment": 10,
+      "chars": 410
+    },
+    {
+      "n": 27,
+      "segment": 10,
+      "chars": 106
+    },
+    {
+      "n": 28,
       "segment": 11,
       "chars": 373
     },
     {
-      "n": 15,
-      "segment": 11,
-      "chars": 129
-    },
-    {
-      "n": 16,
+      "n": 29,
       "segment": 12,
       "chars": 52
     }

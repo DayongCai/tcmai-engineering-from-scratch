@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 6 章 · 知识组织（第 6 段） · 幻灯片</title>
+<title>第 6 章 · 「恶寒重、发热轻、无汗」有几种存法，只有一种能算 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,222 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 6 章 · 知识组织（第 6 段）</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 6 章 · 「恶寒重、发热轻、无汗」有几种存法，只有一种能算</h1></div>
+  <div class="slide-foot"><span>1 / 28</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《中医知识树·知识组织（第 6 段）》」——教材第6章。本章要回答的是：知识组织（第 6 段）：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「书不尽言，言不尽意。」——《周易·系辞上》</blockquote></div>
+  <div class="slide-foot"><span>2 / 28</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">知识组织（第 6 段）：本课第 6 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">同一句「恶寒重、发热轻、无汗」，可以原样存成字符串，也可以拆成症状列表，还可以压成一串数字。选错存法，后面每一步都在还债：存字符串能读不能算，存向量能算不能核，存了结构却发现字段大面积空缺——97 条病证描述里，主症字段只有 60 条有值，四成描述连「主症是什么」都没写。</p></div>
+  <div class="slide-foot"><span>3 / 28</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（知识图谱的判据是「实体—关系—层级」三件套）+ 知识积累（本章 20 单元 1,012 汉字；三辨主 <strong>概念与结构 9</strong>；四位面（章群结构）主 <strong>补源与应用 1012</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 2）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（临床原文是自由文本，病历、科研、检索三种用途要三种形态，同一份数据被反复抄成不同格式） + 知识积累（先固定「最小单元」与「值域」，才有资格谈向量与检索；跳过这一步，向量只会在垃圾上做近邻）</p></div>
+  <div class="slide-foot"><span>4 / 28</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、三层表示，与它落到的最小单元</div>
+                <div class="compact dense"><p>信息学的核心任务，是在三层之间自由转换：</p>
+<div class="table-wrap"><table><thead><tr><th>层</th><th>形态</th><th>能做什么</th><th>不能做什么</th></tr></thead><tbody><tr><td>字符串</td><td>原文段落</td><td>保留原貌、可引用、可复核</td><td>不能统计、不能比较</td></tr><tr><td>结构化</td><td>字段 + 值域</td><td>可查询、可校验、可聚合</td><td>丢语境、丢修饰关系</td></tr><tr><td>向量</td><td>稠密/稀疏数值</td><td>可算相似、可聚类</td><td>不可解释、不可逐条核对</td></tr></tbody></table></div>
+<p>三层不是替代关系，而是同一条流水线上的三个站位：原文进库时保留字符串层（复核靠它），入库时抽结构化层（查询靠它），检索时建向量层（召回靠它）。三层都留，才既算得出又说得清；只留一层，必然在某个环节被卡住。</p>
+<p>结构化层的质量，可以直接用字段完整度衡量。现有 97 条病证描述的实测：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">证候   97/97     病性  92     病位  80     动作  73
+病机   60        主症  60     病    17     ICD   10     WHO 术语 26
+dcat / dsym / six / formula   = 0</code></pre></div></div></div>
+  <div class="slide-foot"><span>5 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、三层表示，与它落到的最小单元</div>
+                <div class="compact"><p>这张表比任何架构图都有用。它说的是一句残酷的话：<strong>结构化只做到一半。</strong> 证候名百分百有，因为它是主键；病机与主症各有四成空缺，因为原文里没写；<code>six</code>（六经归属）与 <code>formula</code>（主方）为 0，因为源材料里根本没这一栏。于是任何「以六经为轴」的统计，在这批数据上都做不出来——不是算法不行，是字段不存在。</p>
+<p>对应的纪律只有一条：<strong>空字段不占位、不倒推。</strong> 没写就是没写，不能用「证候名推六经」这类规则补上，再把它当数据用。补出来的值一旦入库，就再也分不清哪条是原文、哪条是推的。</p>
+<h3 id="三层之间怎么转-哪里可逆">三层之间怎么转，哪里可逆</h3>
+<p>三层表示不是随便切换，每一种转换都有明确的「保什么、丢什么」：</p></div></div>
+  <div class="slide-foot"><span>6 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、三层表示，与它落到的最小单元</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>转换</th><th>保住</th><th>丢掉</th><th>可逆否</th></tr></thead><tbody><tr><td>字符串 → 结构化</td><td>关键字段、可查询</td><td>修饰语、行文语境</td><td>不可逆，原文须留存</td></tr><tr><td>结构化 → 字符串</td><td>字段值</td><td>字段边界、空值语义</td><td>近似，不能当真原文</td></tr><tr><td>字符串 → 向量</td><td>语义近邻、可聚类</td><td>逐字依据、可解释性</td><td>不可逆，只作召回</td></tr><tr><td>结构化 → 向量</td><td>字段组合的语义</td><td>精确值</td><td>不可逆，只作召回</td></tr></tbody></table></div>
+<p>表的读法集中在最后一列：<strong>四类转换没有一个是严格可逆的。</strong> 所以工程上的定则是「原文永不丢，派生物只读」。原文留在字符串层，供复核；结构化与向量都是从原文派生的一次解释，派生结果错了可以重跑，但绝不能反过来覆盖原文。</p>
+<h3 id="三层各留一份-不是冗余是分工">三层各留一份，不是冗余是分工</h3>
+<p>有人会问：同一份内容存三遍，不是浪费吗？不是。三份各自服务一个不可替代的用途：字符串服务「引用与复核」，结构化服务「查询与校验」，向量服务「召回与聚类」。删掉任何一份，就有一类操作做不了。</p></div></div>
+  <div class="slide-foot"><span>7 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、三层表示，与它落到的最小单元</div>
+                <div class="compact"><p>真正该警惕的冗余，是「同一份结构化数据存两处、各改各的」。那是两份真相，迟早对不上。<strong>同一内容的不同表示是分工，同一表示的多份拷贝才是隐患。</strong></p>
+<h3 id="字段完整度该怎么读-才不是一句-还行">字段完整度该怎么读，才不是一句「还行」</h3>
+<p>完整度表不是用来给「做到几成」打分的，而是用来判断「哪类问题现在做不了」。读法有三层：先看主键是否满（证候百分百，说明数据能定位）；再看常填字段（病性、病位较高，说明辨证要素可统计）；最后看恒空字段（六经、主方为 0，说明任何以它们为轴的统计现在都做不出来）。</p>
+<p>三层里，最容易被忽略的是「恒空」。它不是「暂时缺」，而是「源材料里根本没这一栏」；补它要回源重写，而不是跑个脚本填默认值。<strong>把「恒空」与「稀疏」分开看，才知道哪些能靠清洗解决、哪些必须回源。</strong></p></div></div>
+  <div class="slide-foot"><span>8 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、三层表示，与它落到的最小单元</div>
+                <div class="compact dense"><p><strong>粒度定在病证单元上。</strong> 平台的原子不是「一条知识」，而是病证单元：同时含病侧与证侧，不可拆分。之所以选这个粒度，是因为中医的临床记录天然是这个形状——一次就诊写的是一个病、一个证、一组脉症、一张方，四者绑在一起才有意义。拆成「病表 + 证表 + 方表」再联查，每次都要重建这层绑定，而且重建规则各人不同。</p>
+<p>结构由 schema 固定，枚举是它最硬的部分：</p>
+<div class="table-wrap"><table><thead><tr><th>字段</th><th>值域</th><th>越界怎么办</th></tr></thead><tbody><tr><td>证据等级</td><td>A–F 六级</td><td>报错，不允许「约等于 A」</td></tr><tr><td>六经</td><td>七值（六经 + 未标）</td><td>合病/过渡须显式登记，不塞进某一经</td></tr><tr><td>桥接类型</td><td>五类</td><td>新增须改 schema，不能在数据里临时造</td></tr><tr><td>证候名</td><td>参照等价类</td><td>未入类者标 <code>unresolved</code>，不强行归并</td></tr></tbody></table></div>
+<p>枚举的用途不只是校验，它还是<strong>接口契约</strong>：下游按这四组值写查询，上游一改就会立刻暴露。若值域靠文档约定，第一个季度就会有人写「E级（专家共识）」这种带括注的值，然后所有分组统计都要写容错分支。</p></div></div>
+  <div class="slide-foot"><span>9 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、向量：从字符 n-gram 起步</div>
+                <div class="compact dense"><p>把文本变数字，最快的路子不是大模型，而是字符 n-gram 加 TF-IDF。中医术语尤其适合这条路：中文没有空格，但二字、三字的组合极稳定——「心脾两虚」切成 <code>心脾</code>、<code>脾两</code>、<code>两虚</code>，同义写法「心脾气血两虚」会共享前两个 bigram，字面相似度就已经抓住了大半语义。</p>
+<p>现有索引的规模可以说明它够用：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">文档数           117   （104 个病证单元 + 13 个其他概念）
+1–3 gram 词表    34,513
+FTS5 虚表         docs_terms（unicode61 + 写入侧 bigram）
+                  docs_substr（trigram，子串匹配）
+索引体积         约 600 KB</code></pre></div>
+<p>两个选择值得解释。</p>
+<p><strong>为什么两套分词并存。</strong> 源材料自身不一致：一处按 bigram 切，一处按 1–3 gram 切。工程上不强行择一，而是两个都实现——向量默认用 1–3 gram（召回更宽），FTS5 写入侧用 bigram（精确更长）。这是承认「上游没定论」，而不是替上游拍板。</p></div></div>
+  <div class="slide-foot"><span>10 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、向量：从字符 n-gram 起步</div>
+                <div class="compact dense"><p><strong>为什么不上稠密向量。</strong> 中医标注稀缺。稠密模型在标注不足时会把语义相近但临床不同的证压到一起（肝阳上亢与肝火上炎是典型），而这种错误在下游表现为「检索总给错证」，且无法逐条解释。稀疏 TF-IDF 至少能列出命中了哪几个 n-gram，错了能查。等评估集建起来、标注够了再升级，比一开始就上模型更可控。</p>
+<h3 id="切分规则要固定-否则同一文本两套向量">切分规则要固定，否则同一文本两套向量</h3>
+<p>字符 n-gram 看似简单，切法一换，词表与向量就全变。所以切分规则必须写成常量：取哪几档长度、是否保留标点、是否先转简体、数字与英文怎么处理。任何一项在不同模块里不一致，都会出现「同一段文本，检索模块与训练模块给了两套向量」的怪象。</p>
+<p>可执行的纪律是<strong>切分只实现一次，所有模块调用同一个函数</strong>。复制一份切分代码到另一个模块，是这类系统最常见的隐性分叉源——两份代码看起来一样，直到有人只改了一份。</p>
+<h3 id="稀疏词表的两个用途-召回与解释">稀疏词表的两个用途：召回与解释</h3></div></div>
+  <div class="slide-foot"><span>11 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、向量：从字符 n-gram 起步</div>
+                <div class="compact dense"><p>TF-IDF 词表不只是为了算相似度，它还承担「解释」的职责。检索命中一段文本时，可以列出命中了哪几个 n-gram、各自权重多少，用户能看懂「为什么这段被召回」。这是稠密向量给不了的——稠密向量只能说「这两段像」，说不出像在哪。</p>
+<p>所以词表要能反查：给定文档 id，列出它的高权 n-gram；给定查询，列出命中项。这两个反查能力，让检索从「黑箱排序」变成「可解释的匹配」。</p>
+<h3 id="同义异名要在切分之后-检索之前处理">同义异名要在切分之后、检索之前处理</h3>
+<p>先切分再归一，还是先归一再切分，顺序会改变结果。「心脾气血两虚」若先归一为「心脾两虚」再切分，就与规范写法共享全部片段；若先切分，两种写法只有部分片段重叠。正确顺序是<strong>先归一、再切分、再建索引</strong>，这样同义写法在索引层就已经收拢到同一批片段。</p>
+<p>反过来，若把归一放在检索之后，就只能对结果做去重，救不回「根本没召回」的写法。<strong>归一的位置决定了召回的宽度；放在检索之后，等于放弃了它最该起的作用。</strong></p></div></div>
+  <div class="slide-foot"><span>12 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、存在哪：三种存储，各管一段</div>
+                <div class="compact"><p>知识要用起来，必须落到能查的容器里。三类容器不是竞争关系：</p>
+<div class="table-wrap"><table><thead><tr><th>存储</th><th>擅长</th><th>本项目用法</th><th>代价</th></tr></thead><tbody><tr><td>关系表（SQLite）</td><td>严谨的字段与约束</td><td>病证单元、编码映射、枚举校验</td><td>多跳关系要多次 JOIN</td></tr><tr><td>全文索引（FTS5）</td><td>文本召回、BM25 排序</td><td>术语与描述检索，双虚表</td><td>不懂同义，只懂字面</td></tr><tr><td>图库（属性图 / OWL）</td><td>多跳、路径、环</td><td>五行、经络、六经、病证桥接</td><td>运维重，写入慢</td></tr></tbody></table></div>
+<p>选 SQLite 的理由很朴素：单文件、零运维、便于分发。本地编码库就是这一形态，几万条实体装在一个文件里，拷走即可离线查。代价是它不适合承载多跳推理——「症状→证→六经→方→归经」这条链在关系库里要写四次 JOIN，每加一跳改一次 SQL。</p></div></div>
+  <div class="slide-foot"><span>13 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、存在哪：三种存储，各管一段</div>
+                <div class="compact"><p>所以真实架构是<strong>分工 + 桥接</strong>：属性图负责关系推理，关系库负责字段与约束，全文索引负责召回，三者以同一套 ID 对齐。ID 对齐是全部工作的枢纽——一旦两侧对同一个病证用了不同的键，桥接就退化成人工映射表，且会随规模增长而失控。</p>
+<p>还有一处必须写进教材的工程陷阱：部分环境下 SQLite 的动态库与库文件版本不匹配，会导致进程级崩溃。约定是读写关键库统一用同一个受控的解释器，并在客户端做「连接即测」——连上就先跑一句查询，而不是等到业务中途才崩。</p>
+<h3 id="三种存储靠同一套-id-对齐-不靠人工映射表">三种存储靠同一套 ID 对齐，不靠人工映射表</h3>
+<p>三库分工要真正成立，前提是它们对同一个病证单元用同一个 id。一旦两侧用了不同的键，桥接就退化成一张人工对照表，而且这张表会随规模线性膨胀、随人员流动失真。</p></div></div>
+  <div class="slide-foot"><span>14 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、存在哪：三种存储，各管一段</div>
+                <div class="compact dense"><p>对齐的做法很简单，但必须一次性做死：<strong>id 在写入任何一种存储之前就已分配，三种存储都只引用、不生成。</strong> 谁生成 id，谁就是上游；下游只认这一份。若允许每种存储各自生成 id，就一定会有两套 id，然后无论怎么对都留有缝隙。</p>
+<h3 id="跨存储的一致性-写一个-必须写三处">跨存储的一致性：写一个，必须写三处</h3>
+<p>同一份病证单元要同时进关系表、全文索引、图库。三处写入若不同步，就会出现「关系表里有、检索查不到」或「图里有边、关系表里没节点」。可用的策略是<strong>以一个存储为准写入，其余两个按事件重建</strong>，而不是三处各自接收业务写请求。</p>
+<p>顺序也重要：先写基准库并提交，再投递重建事件；重建失败可重试，重试幂等（按 id 覆盖而非追加）。这样即使中途崩了，最坏也是「索引暂时落后」，而不是「三处各说各话」。<strong>一致性不是三处同时成功，而是任意时刻都能从一个确定的基准恢复出另外两处。</strong></p>
+<h3 id="三种存储各自的查询边界">三种存储各自的查询边界</h3>
+<p>知道每种存储「不擅长什么」，比知道它擅长什么更重要，因为错误多发生在越界查询上：</p></div></div>
+  <div class="slide-foot"><span>15 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、存在哪：三种存储，各管一段</div>
+                <div class="compact"><ul><li><strong>关系表</strong>：适合精确过滤与聚合，不适合多跳。问「某证的全部祖先链」要写多次自连接，且随跳数改 SQL。</li><li><strong>全文索引</strong>：适合字面召回与排序，不适合结构化过滤。它不懂「六经=太阳」这种语义条件。</li><li><strong>图库</strong>：适合多跳与路径，不适合大范围聚合。问「全库按院系计数」会拖垮遍历，不如在关系表里一句 GROUP BY。</li></ul>
+<p>边界定清后，一个查询该走哪条路就是确定的，不再靠试。<strong>把「不擅长」写进文档，等于提前消灭了一类「为什么这个查询这么慢」的争论。</strong></p></div></div>
+  <div class="slide-foot"><span>16 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、检索怎么评：四个指标，两种口径</div>
+                <div class="compact"><p>检索回答的是「哪些记录与查询相关」，评价不能只看「看起来对不对」。基础三件套是准确率、召回率、F1；排序质量另加 MRR（第一个正确结果的名次倒数）与 NDCG（按位置折损的增益）。前者衡量「找没找到」，后者衡量「排得好不好」——一个把正确结果排在第十位的系统，召回率可以是 1.0，实际却不可用。</p>
+<p>中医检索的特殊难点是<strong>同义异形</strong>：「失眠」与「不寐」、「消渴」与「糖尿病」必须能互相命中。这正好是等价类那一层要解决的问题——检索前先归一，再匹配；否则再好的排序也救不回「根本没召回」。</p>
+<p>有一类指标特别容易被误读，必须点名。对 117 条描述做聚类质量评估，得到：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">knn 纯度（按证名后缀分族）   0.221
+knn 纯度（按疾病分族）       0.667</code></pre></div></div></div>
+  <div class="slide-foot"><span>17 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、检索怎么评：四个指标，两种口径</div>
+                <div class="compact dense"><p>0.667 看着还行，但它<strong>不是准确率</strong>，也不能与任何分类任务的结果横比：它衡量的是「同一疾病的描述是否在向量空间里聚在一起」，受族数与样本量影响极大。更值得注意的是同一次消融对比——只送证名描述时该值为 0.725，补上教材语境后降到 0.667。补语境让聚类变差、却让排序变好，这说明两类指标衡量的是不同的东西，<strong>不能合并成一个「更好」</strong>。教材里保留这组矛盾而不抹平，比给一个漂亮的单一分数有用。</p>
+<h3 id="找没找到-与-排得好不好-要分开报">「找没找到」与「排得好不好」要分开报</h3>
+<p>评价检索，最容易犯的错是把两类指标合成一个总分。合成之后，一个「召回极高、排序极差」的系统会得到一个中等的分数，看起来「还行」，实际用户永远在翻页。正确做法是分开报：</p>
+<ul><li><strong>找没找到</strong>：召回率、命中率——分母是「本该找到的」，不是「返回的条数」。</li><li><strong>排得好不好</strong>：MRR、NDCG——看正确结果落在第几位。</li><li><strong>排得稳不稳</strong>：同一查询多次运行的名次方差——抖动大的系统，用户学不会信任。</li></ul></div></div>
+  <div class="slide-foot"><span>18 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、检索怎么评：四个指标，两种口径</div>
+                <div class="compact dense"><p>三者不能互相补偿。召回高不能补排序差，排序好也不能补召回漏。<strong>分开报的意义，是让「哪一环弱」在数字上就看得出来，而不是被一个平均数糊住。</strong></p>
+<h3 id="聚类与分类-两把尺子-量的是两件事">聚类与分类：两把尺子，量的是两件事</h3>
+<p>聚类质量指标（如 knn 纯度）衡量的是「同类的样本在向量空间里靠不靠」，分类指标（如准确率）衡量的是「预测对不对」。两者混合，最容易闹出「纯度 0.667 所以准确率 0.667」这种笑话。它们的差别在参照系：聚类没有标准答案，只有「按什么分族」的假设；分类有标准答案，对错明确。</p>
+<p>所以本章那组 0.221 与 0.667 只能横比「同一批数据、同一种分族假设下的不同特征」，不能与任何有监督任务的结果相比。<strong>用错了尺子，数字越精确，误导越深。</strong></p>
+<h3 id="评估集要小步建-先能复现再谈扩大">评估集要小步建，先能复现再谈扩大</h3>
+<p>评估集的价值不在大，而在「可复现」。没有固定查询集与固定相关性判定，任何指标都随人、随时而变。起步不要求几百条，先有几十条标注一致的查询，能跑出稳定数字，就已足够挡住大部分回归。</p></div></div>
+  <div class="slide-foot"><span>19 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、检索怎么评：四个指标，两种口径</div>
+                <div class="compact dense"><p>扩大的时机取决于两件事：一是新查询能否被判「相关/不相关」且判得一致；二是系统的错误类型是否已经稳定。错误类型还在变就急着扩大评估集，只会得到一堆彼此不可比的分数。<strong>评估集是标尺，先校准标尺，再量东西。</strong> 标尺一旦定下，就要随代码一起版本化；换了标尺却没记录，前后两次的分数就再也不能比较。</p>
+<h3 id="检索结果要能被规则二次筛">检索结果要能被规则二次筛</h3>
+<p>检索给出候选后，不该直接进生成，中间应过一道规则筛：编码是否核实、证据等级是否够、字段是否缺关键项。这一步把「相关性」与「合规性」分开——检索只管像不像，规则只管合不合规。</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">candidates = search(q, k)          # 相关性
+passed     = rules.filter(candidates)  # 合规性（不核实、缺字段者剔除并标记）</code></pre></div>
+<p>两道筛子的顺序不能反：先规则后检索，会把「像但暂时不合格」的候选整批丢掉，而这些候选往往正是需要补数据的那批。<strong>先召回再筛，才能既保住广度，又不让不合规的结果流出去。</strong></p></div></div>
+  <div class="slide-foot"><span>20 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、落地的边界：HIS、病历与互操作</div>
+                <div class="compact dense"><p>中医信息化不是另建一套系统，而是在医院信息系统之上补中医特色数据：</p>
+<ul><li><strong>HIS 管</strong>挂号、收费、医嘱、检验；<strong>中医侧补</strong>四诊信息、辨证结论、方剂与针灸医嘱、疗效评价。二者是接口关系，不是替代关系。</li><li><strong>电子病历</strong>的结构化难点在自由文本的中医语义。主流做法是「叙构结合」：主体保留自然语言叙述，关键要素（主诉、舌脉、证型、方药）抽成结构化字段。全结构化会逼医生填表，最后填出来的都是默认值；全自由文本则无法统计。</li><li><strong>临床路径</strong>需要容纳个体化辨证：同一病不同证走不同支路，天然是一棵决策树（或图）。把路径写成线性步骤，等于取消了辨证。</li><li><strong>区域平台</strong>的核心是互操作：统一患者标识、统一术语与编码、统一交换格式。没有标准化那一章，就没有互联互通这一章。</li><li><strong>数据安全</strong>是红线不是选项：最小可用、脱敏去标识、访问审计、加密传输，不得为便利让步。</li></ul></div></div>
+  <div class="slide-foot"><span>21 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、落地的边界：HIS、病历与互操作</div>
+                <div class="compact dense"><p>这五条合起来给出一条设计判据：<strong>四诊采集的负担，是中医信息化成败的关键变量。</strong> 采集环节多花三十秒，后面的辨证、路径、统计全都能自动；采集环节图省事，后面每一环都要人工补，而人工补的数据最终没人信。</p>
+<h3 id="互操作的三统一-缺一不可">互操作的三统一，缺一不可</h3>
+<p>区域平台互联互通，靠的不是一个协议名，而是三件具体的事同时做到：</p>
+<ul><li><strong>统一患者标识</strong>：同一个患者在不同院内、院际用同一个主索引，否则数据并不到一个人身上。</li><li><strong>统一术语与编码</strong>：同一个证、同一个病用同一套名与码，否则并起来也对不齐。</li><li><strong>统一交换格式</strong>：字段名、类型、值域一致，否则每接一家都要写一层适配。</li></ul>
+<p>三件里缺一件，另两件都白做。标识不统一，数据合并到错的人；术语不统一，合并到错的概念；格式不统一，连并入的动作都做不成。<strong>互操作不是「连上了」，而是「三件都对齐了」。</strong></p>
+<h3 id="版本与演化-旧数据不能一夜作废">版本与演化：旧数据不能一夜作废</h3></div></div>
+  <div class="slide-foot"><span>22 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、落地的边界：HIS、病历与互操作</div>
+                <div class="compact"><p>标准与数据模型都会变。演化时最忌「一刀切切到新版」——已经入库的旧数据要么跟着迁移，要么被标成过期，两者都得有人负责。可用的策略是<strong>按版本分区</strong>：每条记录带 <code>schema_version</code> 与 <code>code_version</code>，查询时按版本决定是否需要迁移或降级展示。</p>
+<p>新生数据用新版本，旧数据保留旧版本直到迁移完成；迁移不是「覆盖」，而是「生成新版本 + 标注旧版本失效」。这样任何一次改版都可回滚，也不会让「昨天的正确数据」在今天就报错。<strong>可回滚的演化才叫演化，不可回滚的叫事故。</strong> 版本字段还有一层用处在审计：出了问题时能定位「这条记录是按哪版标准写进来的」，而不是笼统地怀疑整套数据。</p>
+<h3 id="质量控制-三层校验-别把人和机器混着用">质量控制：三层校验，别把人和机器混着用</h3>
+<p>数据从采集到入库，至少要过三层校验，各拦一类错：</p></div></div>
+  <div class="slide-foot"><span>23 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、落地的边界：HIS、病历与互操作</div>
+                <div class="compact dense"><ol><li><strong>格式校验（机器）</strong>：类型、值域、必填——越界即拒，最便宜。</li><li><strong>语义校验（脚本）</strong>：编码存在、术语在等价类内、跨字段一致——可判定，写进脚本反复跑。</li><li><strong>合理性抽检（人）</strong>：证与症搭不搭、剂量是否离谱——需专业判断，抽检并留痕。</li></ol>
+<p>三层的顺序不能换。先格式、再语义、最后人工，是因为越便宜的越靠前；反过来先人工，人会被格式错淹没，真正的语义与临床问题反而看不过来。<strong>审校不是找人「再看一遍」，而是把可判定的部分交给机器，把不可判定的部分集中留给懂行的人。</strong></p>
+<h3 id="数据表示与检索的接口-要能被外部复算">数据表示与检索的接口，要能被外部复算</h3>
+<p>这一章讲的三层表示，最终要能被外部系统按同一口径复算，否则「这棵树/这套索引可重建」只是一句内部承诺。可复算要求三件事：切分规则公开、值域枚举公开、字段完整度可导出。三者齐了，外部拿同一份源就能得到同一批数字；缺一件，数字就只能内部自说自话。</p></div></div>
+  <div class="slide-foot"><span>24 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、落地的边界：HIS、病历与互操作</div>
+                <div class="compact dense"><div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">export.segmentRules()   → 切分常量（长度档、归一顺序）
+export.enums()          → 各字段允许值
+export.completeness()   → {字段: 有值数 / 总数}</code></pre></div>
+<p>这三样不涉及任何患者数据，可以安全公开；它们恰好也是「可重跑」在数据层的最小证据。<strong>能让别人复算，才是真的可重跑；只能自己复算，那叫自证。</strong></p>
+<h3 id="采集端点-四诊信息怎么抽成字段而不逼医生填表">采集端点：四诊信息怎么抽成字段而不逼医生填表</h3>
+<p>结构化最难的一步是采集，而不是存储。全结构化会逼医生填表，最后填出来的都是默认值；全自由文本又无法统计。可用的折中是「叙构结合 + 增量抽取」：主体保留自然语言叙述，系统在旁边增量抽主诉、舌脉、证型、方药四类要素，抽不准就留空并标「待确认」，绝不默认填一个。</p>
+<p>增量抽取的判据是「宁缺毋滥」：抽到但不确定的，标待确认；没抽到的，留空。<strong>默认值是最坏的一种数据——它看起来有值，实则从未被任何人确认过，却会一路进入统计与结论。</strong></p></div></div>
+  <div class="slide-foot"><span>25 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、落地的边界：HIS、病历与互操作</div>
+                <div class="compact"><h3 id="数据安全是采集设计的一部分-不是事后补丁">数据安全是采集设计的一部分，不是事后补丁</h3>
+<p>脱敏、最小可用、访问审计、加密传输，这四条常被当成上线前再补的合规章节。它们其实决定了采集字段怎么设计：能只存「是否需要」的就别存原文，能去标识的就别留可逆映射，能按用途隔离的就别集中存。设计时没考虑，上线后要么大改数据模型，要么带着风险运行。<strong>安全不是给系统加一把锁，而是在设计字段时就决定「哪些根本不该存」。</strong> 这四条的取舍应在建表之前就写进设计说明，而不是上线评审时临时补一页合规声明——字段一旦存下，再想删就要动历史数据，代价高得多。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>26 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><ul><li><strong>字段缺口是结构性的，不是清洗能解决的。</strong> 主症 60/97、六经 0，缺的部分要么回源补写，要么承认做不了，不能靠规则倒推。</li><li><strong>稀疏表示不是稠密表示的等价物。</strong> 语义泛化能力明显弱于语义模型，这是口径差，不是实现差；本章不声称二者可互相替代。</li><li><strong>聚类指标不可当准确率引用。</strong> 同一批数据上不同指标可以给出相反结论，取舍必须写明理由。</li><li><strong>离线是常态。</strong> 在线编码接口需凭据，本地库是快照，任何依赖编码的结论都应带「是否核实」的标记。</li><li>本章为数据表示与系统设计讨论，不构成诊断、辨证或治疗建议；临床数据的使用须遵守所在机构的隐私与合规要求。</li></ul>
+<p><strong>免责声明：</strong> 本章为信息学与工程讨论，不构成医学意见；一切诊疗判断以执业医师依现行规范作出的结论为准。</p></div></div>
+  <div class="slide-foot"><span>27 / 28</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="27">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>28 / 28</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

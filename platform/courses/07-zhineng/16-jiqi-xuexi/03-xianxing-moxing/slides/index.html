@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 3 章 · 线性模型 · 幻灯片</title>
+<title>第 3 章 · 一条直线的全部本事，在于你把什么变量交给它 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,257 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 3 章 · 线性模型</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 3 章 · 一条直线的全部本事，在于你把什么变量交给它</h1></div>
+  <div class="slide-foot"><span>1 / 41</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《机器学习·线性模型》」——教材第3章；章号一一对应。本章要回答的是：线性模型：这一章的判据是什么，什么算「会用」。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「离娄之明，公输子之巧，不以规矩，不能成方圆。」——《孟子·离娄上》</blockquote></div>
+  <div class="slide-foot"><span>2 / 41</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">线性模型：从最小二乘到逻辑回归。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">演算设定三个点 <span class="math">(1,1),(2,3),(3,4)</span>，最小二乘给出 <span class="math">w=1.5</span>、<span class="math">b=-0.33</span>，残差平方和只有 0.167——看上去拟合得很好。但若这三条是 30 例病人里的分层抽样，换一批人重算，<span class="math">w</span> 会在 1.1 到 1.9 之间跳。<strong>线性模型真正的风险从来不是拟合不上，而是 <span class="math"><b>x</b></span> 里少了一个必须的非线性项</strong>：这时候你把 <span class="math">w</span> 优化到小数点后六位，残差也不会再降一个点。调参调不动的地方，才是问题所在。</p></div>
+  <div class="slide-foot"><span>3 / 41</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（机器学习的判据是「假设—损失—泛化」三件套：假设空间多大、损失怎么定、泛化凭什么保证）+ 知识积累（本章 13 单元 13,259 汉字；三辨主 <strong>模型与算法 273</strong>；四位面（章群结构）主 <strong>经典模型 13259</strong>；引书 <strong>2 部 4 次</strong>；数值类命中 4）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（线性模型内置「可加」「可线性」两条结构假设，而真实关系经常是阈值型、饱和型或交互型，权重再准也补不上结构的缺口）+ 知识积累（线性模型的价值在凸性与可解释，代价在表达能力；把它当基线而不是当答案，是更稳的用法，而多数教程把它当终点讲）</p></div>
+  <div class="slide-foot"><span>4 / 41</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、最小二乘：闭式解与它的几何含义</div>
+                <div class="compact"><p>给定 <span class="math">D={(<b>x</b><sub>i</sub>,y<sub>i</sub>)}<sub>i=1</sub><sup>m</sup></span>，线性模型假设</p>
+<span class="math-block">f(<b>x</b>)=<b>w</b><sup>ᵀ</sup><b>x</b>+b</span>
+<p>把 <span class="math">b</span> 吸收进 <span class="math"><b>w</b></span>（在 <span class="math"><b>x</b></span> 末尾补一个常数 1），记设计矩阵 <span class="math"><b>X</b>∈<span class="math-bb">R</span><sup>m×(d+1)</sup></span>，则最小二乘要解</p>
+<span class="math-block"><span class="math-hat"><b>w</b></span>=<span class="math-op">arg</span><span class="math-op">min</span><sub><b>w</b></sub> (<b>y</b>-<b>X</b><b>w</b>)<sup>ᵀ</sup>(<b>y</b>-<b>X</b><b>w</b>)</span>
+<p>对 <span class="math"><b>w</b></span> 求导置零，得<strong>正规方程</strong>：</p></div></div>
+  <div class="slide-foot"><span>5 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、最小二乘：闭式解与它的几何含义</div>
+                <div class="compact dense"><span class="math-block"><b>X</b><sup>ᵀ</sup><b>X</b><span class="math-hat"><b>w</b></span>=<b>X</b><sup>ᵀ</sup><b>y</b> ⟹  <span class="math-hat"><b>w</b></span>=(<b>X</b><sup>ᵀ</sup><b>X</b>)<sup>-1</sup><b>X</b><sup>ᵀ</sup><b>y</b></span>
+<p>几何上，<span class="math"><b>X</b><span class="math-hat"><b>w</b></span></span> 是 <span class="math"><b>y</b></span> 在 <span class="math"><b>X</b></span> 的列空间上的<strong>正交投影</strong>。残差 <span class="math"><b>y</b>-<b>X</b><span class="math-hat"><b>w</b></span></span> 与列空间垂直，这就是「最小二乘 = 垂足」的全部内容。理解了这一句，就理解了为什么增加一个特征（增加一列）残差只会降不会升：列空间变大了，垂足只能更近。</p>
+<p>演算设定三点：</p>
+<div class="table-wrap"><table><thead><tr><th><span class="math">x</span></th><th><span class="math">y</span></th></tr></thead><tbody><tr><td>1</td><td>1</td></tr><tr><td>2</td><td>3</td></tr><tr><td>3</td><td>4</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>6 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、最小二乘：闭式解与它的几何含义</div>
+                <div class="compact"><p><span class="math"><span class="math-line">x</span>=2</span>，<span class="math"><span class="math-line">y</span>=8/3</span>，<span class="math">S<sub>xx</sub>=∑(x-<span class="math-line">x</span>)<sup>2</sup>=2</span>，<span class="math">S<sub>xy</sub>=∑(x-<span class="math-line">x</span>)(y-<span class="math-line">y</span>)=1.667+0+1.333=3</span>，故</p>
+<span class="math-block">w=<span class="frac"><span class="frac-num">S<sub>xy</sub></span><span class="frac-den">S<sub>xx</sub></span></span>=<span class="frac"><span class="frac-num">3</span><span class="frac-den">2</span></span>=1.5,   b=<span class="math-line">y</span>-w<span class="math-line">x</span>=<span class="frac"><span class="frac-num">8</span><span class="frac-den">3</span></span>-3=-<span class="frac"><span class="frac-num">1</span><span class="frac-den">3</span></span></span>
+<p>预测值 <span class="math"><span class="math-hat">y</span>=(1.167, 2.667, 4.167)</span>，残差 <span class="math">(-0.167, 0.333, -0.167)</span>，平方和 <span class="math">0.0278+0.1111+0.0278=0.167</span>。</p></div></div>
+  <div class="slide-foot"><span>7 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、最小二乘：闭式解与它的几何含义</div>
+                <div class="compact"><p>三个点、两个参数，残差平方和已经很小。但注意：<strong>残差小不代表模型对</strong>。若真实关系是 <span class="math">y=<span class="math-op">log</span> x</span> 加上噪声，这条直线在 <span class="math">x∈[1,3]</span> 内照样拟合得不错，一旦外推到 <span class="math">x=10</span>，它会给出 <span class="math">y=14.67</span>，而真值约 2.3。<strong>线性模型的外推是线性外推，这句话应当刻在每个用它做预测的人桌上。</strong></p>
+<p>「拟合得好」与「估得准」是两件不同的事，用上一节那三个点就能看清。残差平方和 0.167 看起来很小，<span class="math">R<sup>2</sup>=1-0.167/4.667≈0.964</span> 看起来很高（总平方和 <span class="math">∑(y-<span class="math-line">y</span>)<sup>2</sup>=4.667</span>）。但样本只有 3 条、参数有 2 个，残差自由度只剩 <span class="math">m-d-1=1</span>，于是残差方差的估计 <span class="math"><span class="math-hat">σ</span><sup>2</sup>=0.167/1=0.167</span>，系数 <span class="math"><span class="math-hat">w</span></span> 的方差是</p></div></div>
+  <div class="slide-foot"><span>8 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、最小二乘：闭式解与它的几何含义</div>
+                <div class="compact"><span class="math-block"><span class="math-rm">Var</span>(<span class="math-hat">w</span>)=<span class="frac"><span class="frac-num"><span class="math-hat">σ</span><sup>2</sup></span><span class="frac-den">S<sub>xx</sub></span></span>=<span class="frac"><span class="frac-num">0.167</span><span class="frac-den">2</span></span>≈0.0835,   <span class="math-rm">se</span>(<span class="math-hat">w</span>)≈0.289</span>
+<p>自由度只有 1 时，<span class="math">t</span> 分布的 97.5% 分位数约 12.7，<span class="math"><span class="math-hat">w</span></span> 的 95% 置信区间是 <span class="math">1.5±3.67</span>，宽到「斜率为负」都排除不掉。<strong>这就是小样本线性回归的真相：点估计可以很漂亮，区间可以毫无信息。</strong>任何一个报了系数却不报区间的模型，读者都无法判断这个系数是不是噪声。</p></div></div>
+  <div class="slide-foot"><span>9 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、最小二乘：闭式解与它的几何含义</div>
+                <div class="compact"><p>再看可解释性的前提。系数「每增加一个单位，<span class="math">y</span> 增加多少」这句话，成立需要三个条件：其它特征保持不变（可加性成立）、特征之间没有强相关、样本覆盖了该单位的取值范围。共线性一旦出现，<span class="math"><b>X</b><sup>ᵀ</sup><b>X</b></span> 接近奇异，单个系数会在正负之间剧烈摆动，而预测值仍然稳定——<strong>模型没错，错的是把系数当成独立效应来读</strong>。诊断办法是看方差膨胀因子：把某个特征对其余特征做回归，<span class="math">1/(1-R<sup>2</sup>)</span> 超过 5 就该警惕，超过 10 就不要单独解释这个系数。</p>
+<p>残差图是小样本下最便宜的诊断工具：横轴拟合值、纵轴残差。理想情形是随机散布的一团云。若残差呈漏斗形，说明方差随均值变化，平方损失不再合适；若呈 U 形或弧形，说明缺一个非线性项——<strong>这正是下一节要解决的问题</strong>，靠调权重是补不上的。</p></div></div>
+  <div class="slide-foot"><span>10 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、从回归到分类：对数几率</div>
+                <div class="compact dense"><p>分类不能直接用线性函数，因为输出要落在 <span class="math">(0,1)</span> 且要有概率含义。做法是把线性打分压进 sigmoid：</p>
+<span class="math-block">z=<b>w</b><sup>ᵀ</sup><b>x</b>+b,   p(y=1∣<b>x</b>)=σ(z)=<span class="frac"><span class="frac-num">1</span><span class="frac-den">1+e<sup>-z</sup></span></span></span>
+<p>反解出 <span class="math"><span class="math-op">ln</span><span class="frac"><span class="frac-num">p</span><span class="frac-den">1-p</span></span>=z</span>，所以线性模型拟合的其实是<strong>对数几率</strong>，不是概率本身。这带来一个有用的性质：<span class="math">z</span> 每增加 1，几率乘 <span class="math">e≈2.72</span>，即「胜算」翻近三倍。系数因此可以直接读成「该特征每增加一个单位，阳性胜算的倍数」——这是线性模型在医学场景里最被低估的价值。</p>
+<p>训练目标是极大似然，等价于最小化交叉熵：</p>
+<span class="math-block">ℓ(<b>w</b>,b)=-∑<sub>i=1</sub><sup>m</sup>y<sub>i</sub><span class="math-op">ln</span> p<sub>i</sub>+(1-y<sub>i</sub>)<span class="math-op">ln</span>(1-p<sub>i</sub>)</span>
+<p>它对 <span class="math"><b>w</b></span> 的梯度形式极简：</p></div></div>
+  <div class="slide-foot"><span>11 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、从回归到分类：对数几率</div>
+                <div class="compact"><span class="math-block">∇<sub><b>w</b></sub>ℓ=∑<sub>i=1</sub><sup>m</sup>(p<sub>i</sub>-y<sub>i</sub>) <b>x</b><sub>i</sub></span>
+<p>这个式子值得盯一会儿。<strong>梯度只由「预测概率减真实标签」乘以特征决定</strong>：预测对了（<span class="math">p<sub>i</sub></span> 接近 <span class="math">y<sub>i</sub></span>）梯度就小，预测错了梯度就大。它没有闭式解（因为 sigmoid 是非线性的），只能用梯度下降或牛顿法迭代。</p></div></div>
+  <div class="slide-foot"><span>12 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、从回归到分类：对数几率</div>
+                <div class="compact"><p>演算设定一个样本 <span class="math"><b>x</b>=(1,2)</span>、<span class="math"><b>w</b>=(0.5,-0.5)</span>、<span class="math">b=0</span>、<span class="math">y=1</span>：<span class="math">z=0.5-1=-0.5</span>，<span class="math">p=σ(-0.5)=0.378</span>，交叉熵 <span class="math">-<span class="math-op">ln</span> 0.378=0.974</span>。梯度 <span class="math">∇<sub><b>w</b></sub>=(p-y)<b>x</b>=(-0.622)(1,2)=(-0.622,-1.244)</span>，<span class="math">∇<sub>b</sub>=-0.622</span>。取学习率 0.5 走一步：<span class="math"><b>w</b>=(0.811, -0.122)</span>，<span class="math">b=0.311</span>。再前向：<span class="math">z=0.811-0.244+0.311=0.878</span>，<span class="math">p=0.706</span>——一步就把概率从 0.378 推到 0.706。</p></div></div>
+  <div class="slide-foot"><span>13 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、从回归到分类：对数几率</div>
+                <div class="compact"><p>这里有一个工程上极重要的细节：<strong>对数几率回归的输出不是校准良好的概率</strong>。它在训练分布内大致校准，一旦某类样本稀缺或存在选择偏置，输出的 <span class="math">p</span> 会系统性偏高或偏低。所以第 2 章说的「先校准再定阈值」，校准的对象就是这个 <span class="math">p</span>。</p>
+<p>对数几率还有一个常被忽略的性质：它是<strong>广义线性模型</strong>的一员，输出层是 sigmoid，连接函数是 logit，分布的假设是伯努利。这条链一旦看清，很多「玄学」就消失了：为什么用交叉熵而不用平方损失？因为交叉熵是伯努利似然的负对数，平方损失对应的假设是高斯噪声。<strong>换损失就是换分布假设</strong>，而分布假设错了，模型不会报错，只会给出偏斜的置信度。</p></div></div>
+  <div class="slide-foot"><span>14 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、从回归到分类：对数几率</div>
+                <div class="compact"><p>系数读成优势比有一个必须交代的尺度问题：<span class="math">e<sup>β</sup></span> 是「该特征增加 1 个单位」的优势比。单位换成厘米还是米，系数就差 100 倍。所以跨特征比较必须先把特征标准化，再拟合，得到的系数才是「每增加一个标准差」的效应。但标准化之后的系数不能再读成「每 1 单位」，报给临床时必须换回原单位——<strong>这两套尺度混着写，是论文里最常见的不一致。</strong></p>
+<p>还有一个会让系数发散的病：完全分离。若某个特征在某类样本上取值完全分开（例如「该项检验阳性」的样本全是阳性结局），极大似然解不存在，系数会一路涨到无穷大，软件给出的「收敛」往往是靠迭代上限截断的。症状是系数绝对值异常大（几十以上）、标准误更大。修法只有一条：加正则（下一节），让惩罚项把系数拉住。<strong>看到「完美预测」的系数，先怀疑分离，不要先庆祝。</strong></p></div></div>
+  <div class="slide-foot"><span>15 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、多分类：softmax 与它的过度自信</div>
+                <div class="compact"><p><span class="math">K</span> 类时把打分扩展到 <span class="math">K</span> 个：</p>
+<span class="math-block">p(y=k∣<b>x</b>)=<span class="frac"><span class="frac-num">e<sup>z<sub>k</sub></sup></span><span class="frac-den">∑<sub>j=1</sub><sup>K</sup>e<sup>z<sub>j</sub></sup></span></span>,   z<sub>k</sub>=<b>w</b><sub>k</sub><sup>ᵀ</sup><b>x</b>+b<sub>k</sub></span>
+<p>演算设定三类打分 <span class="math">(2,1,0)</span>：<span class="math">e<sup>2</sup>=7.389</span>，<span class="math">e<sup>1</sup>=2.718</span>，<span class="math">e<sup>0</sup>=1</span>，和 <span class="math">11.107</span>，概率为 <span class="math">(0.665, 0.245, 0.090)</span>。最大类的概率 0.665，不算自信——这是好事，softmax 的平滑性正是它的价值。</p></div></div>
+  <div class="slide-foot"><span>16 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、多分类：softmax 与它的过度自信</div>
+                <div class="compact"><p>但 softmax 有一个被滥用的问题：<strong>它的输出可以任意接近 0 或 1，与「模型是否真的确定」无关</strong>。把打分整体乘以 10，同一组输入的概率会从 <span class="math">(0.665,0.245,0.090)</span> 变成 <span class="math">(0.999,0.001,0.000)</span>，排序不变，置信度全变。这就是温度缩放（temperature scaling）的由来：在验证集上拟合一个标量 <span class="math">T</span>，用 <span class="math">z/T</span> 代替 <span class="math">z</span>，只改置信度不改排序。<strong>排序用于决策，置信度用于沟通，两者必须分开校准。</strong></p>
+<p>多分类的损失仍是交叉熵，梯度形式与二分类一致：<span class="math">∇<sub><b>w</b><sub>k</sub></sub>=(p<sub>k</sub>-<span class="math-bb">1</span>[y=k])<b>x</b></span>。所以「softmax + 交叉熵」这个组合在实现上永远是一行的事——这是它成为默认选择的原因，不是因为它最优。</p></div></div>
+  <div class="slide-foot"><span>17 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、多分类：softmax 与它的过度自信</div>
+                <div class="compact"><p>softmax 有两个工程细节值得单列。第一是数值稳定：直接算 <span class="math">e<sup>z<sub>k</sub></sup></span> 在 <span class="math">z</span> 很大时会溢出，标准做法是先减去最大值，<span class="math"><span class="math-rm">softmax</span>(<b>z</b>)=<span class="math-rm">softmax</span>(<b>z</b>-<span class="math-op">max</span><sub>j</sub> z<sub>j</sub>)</span>，数学上完全等价，数值上安全。第二是多分类与多标签的区别：K 类互斥用 softmax 加交叉熵，各类可同时成立则用 K 个独立的 sigmoid 加二元交叉熵。<strong>把多标签当多分类做，会把「同时患两种病」的概率人为压掉</strong>，这是一个安静的、只在评估时才发现错误。</p></div></div>
+  <div class="slide-foot"><span>18 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、多分类：softmax 与它的过度自信</div>
+                <div class="compact"><p>类别不平衡在多分类里更麻烦：少数类的打分会被多数类压住。一个不改模型结构的修法是先验校正——训练后在打分上加 <span class="math"><span class="math-op">log</span> π<sub>k</sub></span>（<span class="math">π<sub>k</sub></span> 是训练集类别先验），再重新 softmax。它的效果是把决策边界推回「按真实先验最优」的位置，而不是把模型变强。<strong>任何这类校正都必须在报告里写明，否则读者会拿一个被改过先验的概率去和别的模型比。</strong></p>
+<p>最后重申温度缩放的位置：它只改置信度，不改排序，因此不影响 AUC，但会显著影响对数损失与校准曲线。若下游用「概率超过某阈值就报警」，校准就是必须做的一步；若下游只用排序，校准可以省。</p></div></div>
+  <div class="slide-foot"><span>19 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">三、多分类：softmax 与它的过度自信</div>
+                <div class="compact"><p>把上一节的梯度式子再读一遍，会看到一个容易被忽略的后果：<strong>梯度是 <span class="math">p<sub>i</sub>-y<sub>i</sub></span> 的加权和，权重就是特征值本身</strong>。这意味着尺度大的特征天然拿到更大的梯度、更快的更新，而尺度小的特征几乎不动。这不是优化器的偏好，是数学结构决定的。所以做梯度类优化之前必须标准化，理由与正则化那一条相同，但更硬：不标准化时，模型学到的是「谁的尺子长」，不是「谁更有信息」。</p>
+<p>同样值得算一遍的是收敛的判据。交叉熵对逻辑回归是凸函数，理论上梯度下降到全局最优；但「到」的速度取决于特征的相关性与尺度。演算设定特征矩阵的条件数 30，梯度下降的收敛速率大约按 <span class="math">1-2/30</span> 每步衰减，要把损失压到初值的百分之一，需要约一百多步；条件数 300 时同样精度需要上千步。<strong>调不动的时候先算条件数，再去调步长</strong>——这条顺序能省掉大量盲试。</p></div></div>
+  <div class="slide-foot"><span>20 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">三、多分类：softmax 与它的过度自信</div>
+                <div class="compact"><p>还有一件常被误解的事：正则化项不改变假设空间的结构，只改变在其中的偏好。加了 <span class="math">L<sub>2</sub></span> 的逻辑回归仍然只能画一条（超）平面，它不会因为正则而「学会」非线性；它只是把这条平面往原点方向拉。<strong>若问题是结构性的（缺交互、缺拐点），加正则只会让模型更平滑地犯错。</strong></p></div></div>
+  <div class="slide-foot"><span>21 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、正则化：给 $\mathbf{w}$ 系一根绳子</div>
+                <div class="compact"><p>当特征数接近或超过样本数时，<span class="math"><b>X</b><sup>ᵀ</sup><b>X</b></span> 接近奇异，<span class="math"><span class="math-hat"><b>w</b></span></span> 的方差会爆炸。表现是：换一批数据，系数符号都反过来。解法是加一条惩罚：</p>
+<span class="math-block"><span class="math-hat"><b>w</b></span>=<span class="math-op">arg</span><span class="math-op">min</span><sub><b>w</b></sub> (<b>y</b>-<b>X</b><b>w</b>)<sup>ᵀ</sup>(<b>y</b>-<b>X</b><b>w</b>)+λ‖<b>w</b>‖<sub>2</sub><sup>2</sup></span></div></div>
+  <div class="slide-foot"><span>22 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、正则化：给 $\mathbf{w}$ 系一根绳子</div>
+                <div class="compact"><p>这是岭回归，闭式解变成 <span class="math"><span class="math-hat"><b>w</b></span>=(<b>X</b><sup>ᵀ</sup><b>X</b>+λ<b>I</b>)<sup>-1</sup><b>X</b><sup>ᵀ</sup><b>y</b></span>。加 <span class="math">λ<b>I</b></span> 的作用是<strong>把矩阵的特征值整体抬高</strong>，条件数下降，求逆稳定。代价是所有系数被同等压缩——包括那些真正重要的。</p>
+<p>换成 <span class="math">L<sub>1</sub></span> 惩罚则得到 Lasso：<span class="math">λ‖<b>w</b>‖<sub>1</sub></span>，它会把一部分系数压成<strong>精确的 0</strong>，从而顺带做特征选择。为什么 <span class="math">L<sub>1</sub></span> 能产生零而 <span class="math">L<sub>2</sub></span> 不能？几何解释：<span class="math">L<sub>1</sub></span> 的等值线是菱形，有尖角落在坐标轴上，损失函数的椭圆等高线最容易先碰到尖角；<span class="math">L<sub>2</sub></span> 的等值线是圆，碰到的点一般不在轴上。第 11 章会把这个几何讲透，这里只记住结论：<strong>稀疏性是惩罚项形状的产物，不是优化技巧的产物。</strong></p></div></div>
+  <div class="slide-foot"><span>23 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、正则化：给 $\mathbf{w}$ 系一根绳子</div>
+                <div class="compact"><p><span class="math">λ</span> 的选择不能看训练误差（它单调下降），必须走交叉验证。而 <span class="math">λ</span> 与「模型复杂度」是反向的：<span class="math">λ→∞</span> 时 <span class="math"><b>w</b>→<b>0</b></span>，模型退化成常数预测。所以正则化路径（<span class="math">λ</span> 从大到小扫一遍，画出每个系数随 <span class="math">λ</span> 的变化）本身就是一张诊断图——系数在哪个 <span class="math">λ</span> 上进入模型，直接反映该特征的边际价值。</p>
+<p>正则化有三条实践纪律，漏掉任何一条都会让结果不可比。</p>
+<p><strong>纪律一：先标准化再正则。</strong> 惩罚项 <span class="math">λ‖<b>w</b>‖<sup>2</sup></span> 对所有系数一视同仁，而特征尺度不同时，「同样的系数」代表的效应大小差几个数量级。不标准化就直接正则，等于对量纲大的特征惩罚更轻，模型会自动偏爱它们。标准化参数只能来自训练集（第 2 章的切分纪律），并且必须随模型一起保存。</p></div></div>
+  <div class="slide-foot"><span>24 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、正则化：给 $\mathbf{w}$ 系一根绳子</div>
+                <div class="compact"><p><strong>纪律二：报有效自由度，不只报 <span class="math">λ</span>。</strong> 岭回归的有效自由度是 <span class="math"><span class="math-rm">tr</span><b>X</b>(<b>X</b><sup>ᵀ</sup><b>X</b>+λ<b>I</b>)<sup>-1</sup><b>X</b><sup>ᵀ</sup></span>，它随 <span class="math">λ</span> 增大而单调下降。<span class="math">λ</span> 本身没有跨数据集的可比性（它依赖 <span class="math"><b>X</b></span> 的尺度与样本量），有效自由度才有。两个模型报「<span class="math">λ=3</span>」无法比较，报「有效自由度 4.2」才能比较。</p></div></div>
+  <div class="slide-foot"><span>25 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、正则化：给 $\mathbf{w}$ 系一根绳子</div>
+                <div class="compact"><p><strong>纪律三：Lasso 的路径要整条看。</strong> <span class="math">λ</span> 从 <span class="math">λ<sub><span class="math-op">max</span></sub>=<span class="math-op">max</span><sub>j</sub>|<b>x</b><sub>j</sub><sup>ᵀ</sup><b>y</b>|</span>（此时所有系数为 0）逐步减小，系数依次进入模型。进入的次序本身就是信息：先进入的是边际贡献最大的特征，后进入的往往是在已有特征之上仍有补充的。只看某一个 <span class="math">λ</span> 下的稀疏解，会丢掉「哪些特征在互相替代」这条线索。</p>
+<p>把 <span class="math">L<sub>1</sub></span> 与 <span class="math">L<sub>2</sub></span> 混起来就是弹性网：<span class="math">λ(α‖<b>w</b>‖<sub>1</sub>+<span class="frac"><span class="frac-num">1-α</span><span class="frac-den">2</span></span>‖<b>w</b>‖<sub>2</sub><sup>2</sup>)</span>。它的用处很具体：特征成组高度相关时，纯 Lasso 会随机保留其中一个、丢掉其余，结果随种子变化；加一点 <span class="math">L<sub>2</sub></span> 会让相关特征「同进同退」，稳定性显著提高。<strong>稀疏性与稳定性在这里是一对需要显式兑换的量</strong>，不是谁更先进。</p></div></div>
+  <div class="slide-foot"><span>26 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">四、正则化：给 $\mathbf{w}$ 系一根绳子</div>
+                <div class="compact"><p>基函数展开还有一个常被忽略的成本：它把「一个特征」变成了「一组基」，于是特征之间的相关性被人工制造出来。多项式基 <span class="math">x,x<sup>2</sup>,x<sup>3</sup></span> 在 <span class="math">x</span> 远离 0 时高度相关，设计矩阵条件数迅速上升；样条基虽然局部，但相邻基函数在节点附近重叠，同样有相关性。后果是系数不再可单独解释，且最小二乘解的方差变大。<strong>这正是「加了特征反而更差」的机制</strong>，不是特征没用，是共线性把估计的方差抬高了。</p>
+<p>对策有三条，按代价排序：用正交基（Legendre、B 样条的规范形式）以降低相关性；对展开后的基加正则（岭惩罚天然处理共线）；或者干脆减少基的数量，用「够用就好」的节点数。演算设定某连续变量用 5 节点样条展开得到 7 个基函数，参数从 2 个增到 8 个；若样本只有 50 例，8 个参数已经开始吃紧，此时把节点减到 3 个（5 个基函数）往往比硬撑着用 7 个更稳。<strong>基的数量应当由样本量决定，而不是由「看起来更光滑」决定。</strong></p></div></div>
+  <div class="slide-foot"><span>27 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">四、正则化：给 $\mathbf{w}$ 系一根绳子</div>
+                <div class="compact"><p>线性模型与「距离」还有一层关系值得提前建立：当特征被标准化后，系数向量的长度与样本间的欧氏距离是可以互相换算的。这就是为什么线性模型的系数大小可以被读成「重要性」的粗代理，也是为什么第 10 章的降维与第 11 章的特征选择会在同一套几何里展开。<strong>标准化的意义不止于优化稳定，它把不同特征放进了同一个可比的空间。</strong></p>
+<p>最后一条实践提醒：拟合完线性模型，先看系数表，再看性能指标。系数表能暴露的问题（符号反了、量级离谱、某个特征系数接近零）往往比指标更能说明数据里出了什么事。<strong>指标告诉你「好不好」，系数告诉你「为什么」</strong>，两者缺一不可。</p></div></div>
+  <div class="slide-foot"><span>28 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、基函数展开：线性模型也可以是弯的</div>
+                <div class="compact dense"><p>前四节都停在「<span class="math"><b>x</b></span> 原样用线性组合」。这条路在特征工程到位时够用，但在两种情形下必须扩容：关系本身是弯的，或者变量的作用依赖其它变量的取值。</p>
+<p>标准的做法是<strong>基函数展开</strong>：定义一组变换 <span class="math">φ<sub>1</sub>,…,φ<sub>M</sub></span>，令</p>
+<span class="math-block">f(<b>x</b>)=∑<sub>j=1</sub><sup>M</sup>w<sub>j</sub>φ<sub>j</sub>(<b>x</b>)+b</span>
+<p>模型对 <span class="math">w</span> 仍然线性，对 <span class="math"><b>x</b></span> 已经不是。最小二乘的全部结论原样成立，只是把设计矩阵 <span class="math"><b>X</b></span> 换成 <span class="math">Φ</span>（第 <span class="math">i</span> 行是 <span class="math">[φ<sub>1</sub>(<b>x</b><sub>i</sub>),…,φ<sub>M</sub>(<b>x</b><sub>i</sub>)]</span>）：</p>
+<span class="math-block"><span class="math-hat"><b>w</b></span>=(Φ<sup>ᵀ</sup>Φ)<sup>-1</sup>Φ<sup>ᵀ</sup><b>y</b></span>
+<p>三类常用基：</p></div></div>
+  <div class="slide-foot"><span>29 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">五、基函数展开：线性模型也可以是弯的</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>基</th><th>形式</th><th>适合</th><th>代价</th></tr></thead><tbody><tr><td>多项式</td><td><span class="math">x, x<sup>2</sup>, x<sup>3</sup></span></td><td>平滑单调弯曲</td><td>高阶项数值不稳定，边缘剧烈震荡</td></tr><tr><td>分段常数</td><td><span class="math"><span class="math-bb">1</span>[x∈ B<sub>k</sub>]</span></td><td>阈值型、阶跃</td><td>边界不连续，样本少的分箱噪声大</td></tr><tr><td>样条</td><td>分段三次 + 连续性约束</td><td>平滑且局部</td><td>需要选节点数，节点外推不可信</td></tr></tbody></table></div>
+<p>样条是这三者里最实用的：它把 <span class="math">x</span> 的定义域切成若干段，每段一个三次多项式，并强制在节点处函数值、一阶导、二阶导连续。结果是一条光滑曲线，且<strong>某个区间的数据只影响该区间附近的形状</strong>——这就是「局部性」，它让模型不会因为远端一个离群点而整体变形。</p></div></div>
+  <div class="slide-foot"><span>30 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">五、基函数展开：线性模型也可以是弯的</div>
+                <div class="compact"><p>演算设定：把温度这一连续变量用 5 个节点的三次样条展开，得到 7 个基函数（<span class="math">5+3-1</span>）。若只用线性项，训练残差平方和 4.8；用样条后降到 2.1，而参数只从 2 个增加到 8 个。这就是「花 6 个参数换 2.7 个单位的残差」——是否值得，取决于样本量：样本 50 例时这点残差下降大概率是过拟合，样本 5,000 例时它是真实的结构。</p>
+<p>多项式展开有一个必须警惕的陷阱：<strong>高阶项会让设计矩阵的条件数急剧上升</strong>。<span class="math">x∈[0,10]</span> 时，<span class="math">x<sup>6</sup></span> 的量级是 <span class="math">10<sup>6</sup></span>，与常数项差六个数量级，正规方程在浮点数下几乎奇异。解法是用正交多项式（如 Legendre 基）而不是原始幂次，或先标准化再做展开。这件事在教科书里一句话带过，在实践中是「明明加了特征，模型反而更差」的常见原因。</p></div></div>
+  <div class="slide-foot"><span>31 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">五、基函数展开：线性模型也可以是弯的</div>
+                <div class="compact"><p>基函数展开把「线性」扩展成了「在特征空间里线性」，代价是可解释性分层下降。原始线性模型的系数是边际效应，可以直接念；多项式展开后，<span class="math">x</span> 与 <span class="math">x<sup>2</sup></span> 的系数单独看没有意义，只能说「曲线在某处弯」；样条展开后，单个基函数的系数几乎无法解释，只能画图看形状。<strong>这不是缺陷，是兑换：用可解释性换表达能力。</strong></p>
+<p>想要「既弯又能读」，实务上有两条路。一条是分段线性加约束（把样条限制为一阶连续），得到的是「拐点模型」，可以读出「超过 100 之后每单位增加多少」；另一条是事后解释——模型照常拟合，再用部分依赖图看某个特征的平均效应形状。部分依赖图有一个必须知道的陷阱：它在特征取值网格上做平均，网格点若落在训练数据没覆盖的区域，图上的那段就是模型外推，不可信。<strong>看图先看数据覆盖范围，再看曲线。</strong></p></div></div>
+  <div class="slide-foot"><span>32 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">五、基函数展开：线性模型也可以是弯的</div>
+                <div class="compact dense"><p>交互项的检验也有便宜做法：先拟合可加模型，再看残差是否与「两个变量的乘积」相关。若相关显著，说明可加性不成立，此时加入交叉项是必要的，而不是「试试看」。这一步比盲目加所有两两交叉项省得多——<span class="math">d</span> 个特征的两两交叉有 <span class="math">d(d-1)/2</span> 项，<span class="math">d=20</span> 时就是 190 项，样本不够时必然过拟合。</p>
+<p>把三條边界摊成一张对照表，便于在设计阶段逐项排除：</p>
+<div class="table-wrap"><table><thead><tr><th>缺失的结构</th><th>症状</th><th>最小修补</th><th>修补的代价</th></tr></thead><tbody><tr><td>交互</td><td>残差与两特征乘积相关</td><td>手工加交叉项，或换树/核方法</td><td>特征数按组合增长</td></tr><tr><td>拐点/饱和</td><td>残差呈 U 形或弧形</td><td>分段线性、样条</td><td>系数不可单独解释</td></tr><tr><td>异方差</td><td>残差随拟合值扩散</td><td>加权最小二乘、对数变换</td><td>需知道方差结构</td></tr><tr><td>重尾/离群</td><td>少数点主导损失</td><td>稳健损失（Huber）</td><td>失去闭式解</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>33 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="33">
+  <div class="slide-inner"><div class="kicker">五、基函数展开：线性模型也可以是弯的</div>
+                <div class="compact"><p>这张表的用法是反过来的：<strong>先看残差图属于哪一行，再选修补</strong>，而不是先把所有修补都加上。四项全加，等于把模型复杂度翻了几倍，而样本量没变——方差会立刻吃掉偏差的收益。</p>
+<p>诊断顺序也值得固定：先画残差对拟合值（看异方差与结构），再画残差对每个特征（看漏掉的非线性），最后看残差与两两乘积的相关（看交互）。三步都做完，一个线性模型到底缺什么，基本就写清楚了。<strong>这份诊断的产出不是「换模型」三个字，而是一张缺口清单</strong>，它决定下一步该动特征、动损失，还是动假设空间。</p>
+<p>把「什么时候该停手」写成一句话：<strong>当残差图显示出结构，而你已经没有可加的合理特征时，就不该继续在线性模型上花力气。</strong> 此时的正解是换假设空间，而不是把正则调得更细、把基函数加得更多。加基函数是在同一个空间里造更多的轴，换模型是换一个空间；前者迟早会遇到样本量的墙，后者才有可能越过结构性的缺口。</p></div></div>
+  <div class="slide-foot"><span>34 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="34">
+  <div class="slide-inner"><div class="kicker">五、基函数展开：线性模型也可以是弯的</div>
+                <div class="compact"><p>反过来，什么情况下不该换？当残差图看起来是随机的一团、指标已经优于基线、系数方向也都合理时，换成更复杂的模型往往只是把方差抬高。<strong>「还能再提升一点」不是换模型的理由，除非你能说清提升来自哪个结构缺口。</strong> 这句话在后面的集成、深度模型、图模型里会反复用到，它是本章留给全书的判据。</p>
+<p>还有一条不算边界、但必须写明的限制：线性模型的输出对特征的<strong>取值范围</strong>没有概念。训练集里年龄只到 80 岁，模型对 95 岁的输入照样给一个线性外推值，而且不会报错。工程上的补救是加输入范围校验（超出训练范围就拒绝给分，或单独标记），这是接口层的责任，不是模型的责任。<strong>任何「外推」在模型内部都是无痕的，只有当接口层设了围栏，它才会变成可见的风险。</strong></p></div></div>
+  <div class="slide-foot"><span>35 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="35">
+  <div class="slide-inner"><div class="kicker">六、线性模型的边界：什么时候它一定不够</div>
+                <div class="compact"><p>三条硬边界，可以当检查清单用：</p>
+<p><strong>边界一：交互项缺失。</strong> 若真实规律是「只在 A 与 B 同时为真时才阳性」，纯可加模型无法表达。此时要么手工构造交叉特征 <span class="math">x<sub>1</sub>x<sub>2</sub></span>，要么换模型。注意：<strong>加交叉特征仍然是线性模型</strong>，只是换了个特征空间——这一点常被误解为「线性模型也能学交互」。</p>
+<p><strong>边界二：阈值型关系。</strong> 若「脉率 &gt; 100 才异常」，线性项在 100 附近给不出拐点。分段线性（样条）可以补，但那已经是基函数展开，本质是把 <span class="math"><b>x</b></span> 映射到高维再线性组合。</p>
+<p><strong>边界三：类别不平衡下的系数失真。</strong> 演算设定阳性率 2%，模型会把所有系数往「预测阴性」的方向拉，因为这样能降低总损失。这不是模型错，是损失函数在优化一个与你不同的目标。改变的办法是重加权或改阈值（第 2 章），<strong>不是加更多特征</strong>。</p></div></div>
+  <div class="slide-foot"><span>36 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="36">
+  <div class="slide-inner"><div class="kicker">六、线性模型的边界：什么时候它一定不够</div>
+                <div class="compact"><p>反过来，线性模型有三条别人抢不走的好处：凸优化保证全局最优；系数可直接解释为边际效应；小样本下比深层模型稳得多。在医学表格数据上，一个做了恰当特征工程的逻辑回归，经常打得过未经调优的复杂模型——这不是怀旧，是方差与样本量的算术。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<p>把线性模型当基线用，有三条可当场执行的检查，任何一条不过就不该往更复杂的模型走：</p></div></div>
+  <div class="slide-foot"><span>37 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="37">
+  <div class="slide-inner"><div class="kicker">六、线性模型的边界：什么时候它一定不够</div>
+                <div class="compact"><ol><li><strong>是否优于多数类基线。</strong> 不平衡数据上，全判多数的准确率可能就是 0.95。模型若只到 0.95，等于什么都没学；</li><li><strong>是否优于单变量规则。</strong> 用最有信息量的那一个特征做简单阈值规则，若复杂模型赢不了它，说明模型在拟合噪声；</li><li><strong>系数方向是否符合领域知识。</strong> 方向反了（例如「年龄越大风险越低」）通常意味着共线性、编码错误或数据泄漏，而不是「发现了新规律」。</li></ol>
+<p>这三条检查的成本极低，却能挡掉大部分「复杂模型但没有收益」的项目。<strong>基线不是形式，它是判断复杂化是否值得的唯一参照物。</strong></p>
+<p>部署接口上，线性模型的契约比深度模型简单，但仍有四项必须固定：特征的顺序与名称、每个特征的标准化参数、系数表本身、以及训练时的先验与阈值。前两项决定输入能否对齐，后两项决定输出能否复现。缺任何一项，同一个模型文件在不同环境下的输出就可能不同。</p></div></div>
+  <div class="slide-foot"><span>38 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="38">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有数值（三点拟合 <span class="math">w=1.5</span>、<span class="math">b=-1/3</span>、残差平方和 0.167、softmax 概率 <span class="math">(0.665,0.245,0.090)</span>、梯度下降一步后的 <span class="math">p=0.706</span>）均为<strong>演算设定</strong>，用于演示计算过程，不对应任何真实数据集。</li><li>正规方程的复杂度是 <span class="math">O(d<sup>3</sup>+d<sup>2</sup>m)</span>，特征数超过一万时直接求逆不现实，实际用梯度法或 SVD 分解；本章不展开数值实现。</li><li>「系数可解释」有一个前提：特征之间不高度相关。存在共线性时，单个系数的符号与大小都不可信，此时应看系数之和或改用正则化路径。</li><li>线性模型不处理缺失值，也不处理分布漂移；本章不给出任何具体疾病的预测方案。</li></ul>
+<p><strong>免责声明：</strong> 本章为线性模型的教学讨论，不构成医学意见、诊断或治疗建议；模型系数不得直接解读为临床因果效应，任何临床应用须经独立验证与伦理审查。</p></div></div>
+  <div class="slide-foot"><span>39 / 41</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="39">
+  <div class="slide-inner"><div class="kicker">承接上一章</div>
+                <div class="compact"><p>上一章（<code>moxing-pinggu-yu-xuanze</code>）的核心判据之一是：「还有一个更隐蔽的泄漏：特征工程在全量数据上做完再切分。」。本章在做标准化这类需要拟合的预处理之前先切分，避免把全量数据的参数带进训练集。</p></div></div>
+  <div class="slide-foot"><span>40 / 41</span><span>body</span></div>
+</section>
+<section class="slide" data-i="40">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>41 / 41</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

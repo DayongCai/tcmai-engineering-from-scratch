@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 7 章 · 核方法与支持向量机 · 幻灯片</title>
+<title>第 7 章 · 支持向量机：边界由最难分的那几个人决定 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,219 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 7 章 · 核方法与支持向量机</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 7 章 · 支持向量机：边界由最难分的那几个人决定</h1></div>
+  <div class="slide-foot"><span>1 / 34</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/中医智能仪器与可穿戴设备·核方法与支持向量机》」——教材第7章。本章要回答的是：核方法与支持向量机：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「善诊者，察色按脉，先别阴阳。」——《素问·阴阳应象大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 34</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">核方法与支持向量机：本课第 7 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">60 例样本（浮脉 30 例、非浮 30 例），14 个标准化特征。硬间隔要求 60 例全部判对；只要其中三例的标注有争议——而争议样本几乎必然落在两类交界处——最大间隔解的方向就被这三例决定。把惩罚参数 C 从 0.1 扫到 100，支持向量的个数会在个位数与三四十之间移动，边界跟着翻转，同一批数据的判断从「浮」变成「不浮」。<strong>模型的全部信息压在那几个支持向量上，而它们恰好是整个数据集里最不可靠的那几条标签。</strong></p></div>
+  <div class="slide-foot"><span>3 / 34</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（脉诊客观化的判据是「可测—可复现—可解释」三关，缺一关就只是仪器读数）+ 知识积累（本章 14 单元 16,086 汉字；三辨主 <strong>数据与特征 301</strong>；四位面（章群结构）主 <strong>网络与核 16086</strong>；引书 <strong>2 部 3 次</strong>；数值类命中 1）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（样本几十例、标签是人给的，而人最容易在交界处给出分歧；SVM 的机制恰好把决策权交给交界处的那几个样本）+ 知识积累（本章底本 14 单元 16,086 汉字，是机器学习教材的支持向量机一章——间隔与支持向量、对偶问题、核函数、软间隔、SVR、核方法；教材给了「怎么求最大间隔」，没给「间隔在几十例上有多大统计意义」）</p></div>
+  <div class="slide-foot"><span>4 / 34</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、间隔是可以量出来的东西，但它量的不是判别力</div>
+                <div class="compact dense"><p>划分超平面写成 <code>wᵀx + b = 0</code>，<code>w</code> 是法向量（方向），<code>b</code> 是位移（位置）。任意点到它的距离是 <code>|wᵀx + b| / ‖w‖</code>。由于 <code>w</code>、<code>b</code> 同乘一个正数仍表示同一个超平面，可以缩放使最近的样本恰好满足 <code>yᵢ(wᵀxᵢ + b) = 1</code>，于是</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">最大间隔 = 2 / ‖w‖ ,  支持向量满足 yᵢ(wᵀxᵢ + b) = 1
+求解：min ½‖w‖²   s.t.  yᵢ(wᵀxᵢ + b) ≥ 1</code></pre></div>
+<p>这个式子的几何意义很干净：在所有能把两类分开的超平面里，挑那条两侧「空白带」最宽的一条。宽的理由不是玄学——空白带越宽，测试样本落在带内（因而判错）的机会越小。</p>
+<p>但「间隔有多宽」这个数必须换一个单位才有意义。特征标准化之后，间隔宽度的单位是<strong>标准差</strong>。设两类均值相差 <code>d</code> 个标准差、类内等方差，最大间隔的宽度近似就是 <code>d</code>，最近样本落在两侧各 <code>d/2</code> 处：</p></div></div>
+  <div class="slide-foot"><span>5 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、间隔是可以量出来的东西，但它量的不是判别力</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>两类均值差（以类内标准差计）</th><th>最大间隔宽度</th><th>最近样本位于</th></tr></thead><tbody><tr><td>0.8 σ</td><td>0.80</td><td>两侧 ±0.40 σ</td></tr><tr><td>1.2 σ</td><td>1.20</td><td>两侧 ±0.60 σ</td></tr><tr><td>2.0 σ</td><td>2.00</td><td>两侧 ±1.00 σ</td></tr><tr><td>3.0 σ</td><td>3.00</td><td>两侧 ±1.50 σ</td></tr></tbody></table></div>
+<p>（<strong>演算设定</strong>：假定标准化后类内方差为 1、两类先验相等、样本量足够大，用上述几何关系直接算出的数。）</p>
+<p>这张表最容易被误读的地方是：<strong>间隔变宽并不等于判别力变强</strong>。间隔宽度就是两类均值差本身，它描述的是「两类离得多远」，不是「能不能分开」。真正决定可分性的是重叠程度——那是第五节要算的东西，也是 SVM 无论怎么优化都改不动的那部分。</p></div></div>
+  <div class="slide-foot"><span>6 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、间隔是可以量出来的东西，但它量的不是判别力</div>
+                <div class="compact"><p>间隔的几何意义，还依赖「距离」怎么定义。默认的欧氏距离把每个特征同等看待；若某个特征的量纲大，它会主导距离，间隔也就被它主导。标准化是把这个主导权收回来的手段，但标准化的方式（按全体、按类内、按稳健尺度）会改变结果。用全体标准差标准化，类间差异会被算进分母；用类内标准差标准化，分母只反映噪声。两者在类不平衡时差别明显。报告里写「特征已标准化」不够，要写清用哪一组的均值与标准差。</p>
+<p>间隔宽度与样本量的关系，也值得算一算。间隔是由「最近的样本」定义的，而最近样本的位置本身有抽样误差。样本少时，估计出的间隔宽度会偏大——因为有限的样本很难恰好落在真实边界附近。也就是说，小样本报出的宽间隔，有一部分是「没采到边缘样本」造成的，不是两类真的离得远。用自助重抽样估计间隔宽度的分布，能看出这个偏差有多大。只报一个点估计，容易把抽样侥幸当成结构优势。</p></div></div>
+  <div class="slide-foot"><span>7 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、间隔是可以量出来的东西，但它量的不是判别力</div>
+                <div class="compact"><p>硬间隔与软间隔的分界，不是「有没有重叠」，而是「愿不愿意承认重叠」。硬间隔假设数据线性可分，这个假设在脉诊上几乎总是假的；强行使用，要么无解，要么把噪声也当成约束。软间隔承认重叠，用松弛变量给每个样本一个「违规额度」。额度不是免费的，C 决定它的价格。把硬间隔当成「更严格」，是一种误解：它只是拒绝面对数据里的矛盾，而矛盾不会因为拒绝而消失。</p>
+<p>间隔与判别力的混淆，还来自「训练集间隔」与「测试集间隔」的差别。训练集上算出宽间隔，不代表新样本也落在间隔外；新样本的分布可能与训练集不同，间隔在新数据上可能被穿透。评估间隔的泛化意义，要在留出集上看「有多少新样本落在间隔带内」，而不是只看训练集的几何。这个比例比间隔宽度更接近临床关心的「有多少人判不准」。</p></div></div>
+  <div class="slide-foot"><span>8 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、间隔是可以量出来的东西，但它量的不是判别力</div>
+                <div class="compact"><p>SVM 的假设空间也值得说清。线性 SVM 只能表达线性边界；核 SVM 能表达非线性，但复杂度由核与参数控制。假设空间越大，越容易拟合噪声；越小，越可能欠拟合。选择假设空间，本质上是在「表达力」与「稳定性」之间取舍。脉诊样本少，通常应当偏向小假设空间；若确实需要非线性，也要用交叉验证与外部验证约束，而不是一味追求训练集上的完美分离。</p>
+<p>最后，间隔的「置信」含义需要分布假设。间隔宽度本身不附带概率；把它读成「有多确信」，需要假设两类服从某种分布，并假设最近样本代表边界。这些假设在真实数据里未必成立。更稳妥的说法是：「在这个样本上，间隔是这么多；换一批样本，它可能在某个范围内波动。」把间隔当成描述性统计量，而不是置信度，能避免过度解读。</p></div></div>
+  <div class="slide-foot"><span>9 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、对偶与支持向量：模型只由边界上那几个人决定</div>
+                <div class="compact"><p>把上面的约束优化用拉格朗日乘子法转成对偶问题，会得到一个结构上极漂亮的结论：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">对偶：max Σαᵢ − ½ ΣᵢΣⱼ αᵢαⱼyᵢyⱼ xᵢᵀxⱼ
+      s.t. Σαᵢyᵢ = 0 ,  αᵢ ≥ 0
+恢复：w = Σαᵢyᵢxᵢ ,  f(x) = Σαᵢyᵢ xᵢᵀx + b
+KKT：αᵢ ( yᵢ f(xᵢ) − 1 ) = 0</code></pre></div>
+<p>最后那行 KKT 条件是全章最要紧的一句。它说：<code>αᵢ &amp;gt; 0</code> 的必要条件是 <code>yᵢ f(xᵢ) = 1</code>——<strong>只有正好压在间隔边界上的样本，才在模型里占一份权重</strong>。其余样本的 <code>αᵢ = 0</code>，删掉它们，解一点不变。</p>
+<p>这个性质在教科书里叫稀疏性，通常被当作优点讲：模型只依赖少数样本，存储省、推理快。但在脉诊数据上，它同时是一句警告：</p></div></div>
+  <div class="slide-foot"><span>10 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、对偶与支持向量：模型只由边界上那几个人决定</div>
+                <div class="compact"><p><strong>占据权重的那几个样本，是「刚好卡在边界上」的样本，也就是标注最犹豫的那几个。</strong> 一个典型的浮脉、一个典型的沉脉，离边界很远，<code>αᵢ = 0</code>，对边界没有任何影响；而一个「似浮非浮」的样本，<code>αᵢ &amp;gt; 0</code>，它往哪边挪一厘米，边界就往那边偏一截。于是模型的判断不是由典型病例支撑的，是由<strong>边缘病例</strong>支撑的。</p>
+<p>由此可以推出一个非常实用的检验，成本比交叉验证还低：<strong>留一法删点实验</strong>。把每个支持向量单独删掉、重训、看决策边界移动多少。若删掉三例就翻转结论，那么这个模型报出的任何准确率都不该被单独引用——它测的不是「浮脉的规律」，是「这三例怎么标」。</p>
+<p>稀疏性还有一层代价容易被忽略：它让模型对<strong>新增样本</strong>极不稳定。一个远离边界的新样本进来，<code>α</code> 全不变；一个落在边界附近的新样本进来，整组 <code>α</code> 要重解。这意味着模型的更新成本是不均匀的，也意味着「样本量从 60 加到 80」这种扩充，若新增的恰好都是边缘病例，模型可能变差而不是变好。</p></div></div>
+  <div class="slide-foot"><span>11 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、对偶与支持向量：模型只由边界上那几个人决定</div>
+                <div class="compact"><p>支持向量的数量，本身就是一个可报告的量。它告诉你模型有多依赖少数样本：支持向量占比高，说明边界由大量样本共同支撑，相对稳定；占比低，说明少数样本主导，稳定性差。但占比不能单独看，还要看这些支持向量的标签质量。若支持向量里有相当比例来自标注争议样本，那么模型的高性能可能只是「学会了争议样本的标法」。把支持向量列表与标注一致性数据交叉，能发现这类问题。</p>
+<p>留一法删点实验还可以做得更细：不只删支持向量，也删「非支持向量」作为对照。若删非支持向量对边界几乎无影响，而删支持向量影响很大，就验证了稀疏性的结构判断；若删非支持向量也有明显影响，说明核参数或 C 让模型变得「稠密」，稀疏性名存实亡。这个对照能区分「理论上的 SVM」与「实际训练出的 SVM」。</p></div></div>
+  <div class="slide-foot"><span>12 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、对偶与支持向量：模型只由边界上那几个人决定</div>
+                <div class="compact"><p>标注噪声在 SVM 上的作用，比在多数模型上更直接。逻辑回归的损失对离群点相对平缓，SVM 的合页损失在间隔外为零、在间隔内线性增长，一个被错标的边缘样本会持续拉动边界。若标注错误率不高但集中在边界附近，SVM 会把错误放大。缓解办法有：软化标签（允许概率标签）、使用对噪声更稳健的损失、或者在训练前先做标注一致性筛选。三条都比调 C 更根本。</p>
+<p>主动学习是另一个角度。既然边界由少数样本决定，那么最值得人工复核的就是这些样本。可以先训练一个初始模型，找出支持向量与高不确定性样本，请医师重点复核；复核后的标签再训练，边界会更稳。这个过程把「标注预算」花在最有信息量的地方，比随机多标几十例更有效。代价是需要迭代，且复核者要能看到模型的判断依据，否则只是重复标注。</p></div></div>
+  <div class="slide-foot"><span>13 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、对偶与支持向量：模型只由边界上那几个人决定</div>
+                <div class="compact"><p>支持向量的可解释性也要小心。一个样本成为支持向量，只说明它靠近边界，不说明它「典型」或「重要」。在临床沟通里，把支持向量说成「最有代表性的病例」是误导；它们恰恰是最不典型的边缘病例。正确的说法是：「这几个病例决定了当前边界的位置，换一种标法，边界可能移动。」把支持向量的角色说清楚，能避免临床对模型依据产生错误想象。</p>
+<p>最后，对偶形式还提示了一个计算事实：SVM 的预测只依赖支持向量与核函数，不依赖全部训练数据。这让模型可以压缩、可以增量维护，但也意味着一旦支持向量集合改变，模型行为可能突变。部署时应当监控支持向量集合的变化；若某次更新后支持向量大幅更换，说明数据分布或标注口径发生了变化，需要重新评估，而不是直接替换模型。</p></div></div>
+  <div class="slide-foot"><span>14 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、核函数：把「组合才成立」写进模型</div>
+                <div class="compact dense"><p>线性核只能表达「各项加权求和」。而脉象判据里大量的话是合取式的：「浮而迟」「沉细而数」——单看浮、单看迟都分不开，两个同时出现才成立。这正是第 5 章讲过的异或型结构，也是线性模型最无力的地方。</p>
+<p>核技巧的解法是换一个空间看问题。把样本映射到高维 <code>φ(x)</code>，在新空间里线性分类；而计算上不必真的写 <code>φ</code>，只要有一个函数满足</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">κ(xᵢ, xⱼ) = φ(xᵢ)ᵀφ(xⱼ)</code></pre></div>
+<p>对偶问题里所有内积 <code>xᵢᵀxⱼ</code> 换成 <code>κ(xᵢ, xⱼ)</code> 即可。多项式核 <code>κ = (xᵀz + 1)^d</code> 的展开式里显式含有各阶交叉项，<code>d = 2</code> 就自动造出「浮 × 迟」这样的乘积项；高斯核（RBF）<code>κ = exp(−γ‖x − z‖²)</code> 对应无穷维映射，能造出任意阶的交互。</p>
+<p>三种核在脉诊任务上的取舍，不该按「谁更准」排，而该按「谁的自由度能被翻译」排：</p></div></div>
+  <div class="slide-foot"><span>15 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、核函数：把「组合才成立」写进模型</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>核</th><th>表达力</th><th>可调参数</th><th>能否向医师解释</th><th>典型失效</th></tr></thead><tbody><tr><td>线性</td><td>只有加权和</td><td>仅 C</td><td>能（权重方向可读，但受相关影响，见第 4 章）</td><td>合取型判据表达不了</td></tr><tr><td>多项式</td><td>显式交互项，阶数可控</td><td>C、阶数 d、常数项</td><td>勉强（可说「二阶交互」）</td><td>d 稍大就过拟合，系数爆炸</td></tr><tr><td>RBF</td><td>任意非线性</td><td>C、γ</td><td>不能（相似半径无生理对应物）</td><td>γ 一偏，边界碎成孤岛</td></tr></tbody></table></div>
+<p>RBF 那一行是全章最需要说清的一句。<code>γ</code> 控制「多远还算相似」，相似度降到 1/e 的距离是 <code>1/√γ</code>。按 scikit-learn 的 <code>gamma='scale'</code> 约定，<code>γ = 1 / (特征数 × 特征方差)</code>：</p>
+<div class="table-wrap"><table><thead><tr><th>情形</th><th>γ</th><th>折算的相似半径 1/√γ</th></tr></thead><tbody><tr><td>14 特征、方差 1.0</td><td>0.071</td><td>3.75 σ</td></tr><tr><td>14 特征、方差 0.3</td><td>0.238</td><td>2.05 σ</td></tr><tr><td>3 特征、方差 1.0</td><td>0.333</td><td>1.73 σ</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>16 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、核函数：把「组合才成立」写进模型</div>
+                <div class="compact"><p>（<strong>演算设定</strong>：按 <code>gamma='scale'</code> 的定义直接代入算出的数，不对应任何具体模型。）</p>
+<p>表里第一个数值得停一下：3.75 个标准差的相似半径，在 14 维空间里意味着几乎所有样本彼此都算「相似」，RBF 在这组配置下近似退化成一个线性核。这不是说 <code>gamma='scale'</code> 不好，而是说：<strong>同一个 <code>γ</code> 在不同维数、不同特征尺度下对应的模型完全不同</strong>，而它对应的那个物理量（相似半径）在脉学里没有任何对应物。医师问「你为什么说这条脉是浮的」，可以回答「因为主波幅这一项权重最大」；却没法回答「因为 γ 是 0.071」。</p>
+<p>所以核参数是 SVM 里唯一一个<strong>不能向临床翻译的自由度</strong>。它的存在本身不是问题，问题是很多报告只写「用了 RBF 核」，不写 γ 是怎么定的、选核带来了多少增益。补上「线性核与 RBF 核在同一划分下的对照」，这一节才算交代完整。</p></div></div>
+  <div class="slide-foot"><span>17 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、核函数：把「组合才成立」写进模型</div>
+                <div class="compact"><p>核对时不能只比总体指标，还要比「错在哪些样本」。线性核与 RBF 核的差异，往往集中在少数非线性可分的样本上；若两者的总体指标接近，但错误样本集合不同，说明它们学到了不同的边界，换一个场景可能表现不同。把两个模型的错误样本并列，看重叠与差异，比只看一个数字更能判断「换核是否值得」。差异样本若集中在标注争议区，那么换核带来的「提升」可能只是拟合了噪声。</p>
+<p>核参数的选择，应当有独立于测试集的依据。常见做法是在训练集内做交叉验证，选使验证误差最小的参数；但若数据量小，交叉验证本身方差大，选出的参数可能不稳定。更稳的做法是固定一个简单的参数网格，报告多组参数下的性能分布，而不是只报最优点。最优点往往位于网格边缘或孤立的尖峰，这种「最优」最难复现。报告分布，能让读者看到结论对参数的敏感程度。</p></div></div>
+  <div class="slide-foot"><span>18 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、核函数：把「组合才成立」写进模型</div>
+                <div class="compact"><p>RBF 核的 γ 与 C 常常一起调，二者的作用有耦合。γ 大、C 大，边界围绕个别样本，过拟合；γ 小、C 小，边界接近线性，欠拟合。把 (C, γ) 画成一张热图，能看出「好性能区域」是一片平原还是一个尖点。平原说明参数不敏感，结论较稳；尖点说明模型刚好卡在某个配置上，换一批数据就可能塌。报告里附一张这样的热图，比只写「通过网格搜索得到最优参数」更有信息量。</p>
+<p>多项式核的阶数 d 也有类似的解释问题。d=2 能表达二阶交互，d=3 能表达三阶，但阶数越高，数值范围越容易爆炸，特征未归一化时尤其明显。脉诊特征里，合取型判据大多只需要二阶交互；再高的阶数，往往是在拟合噪声，而不是表达新的临床结构。若要用多项式核，建议从 d=2 开始，并检查高阶项是否真的带来可解释的增益，而不是只看验证误差。</p></div></div>
+  <div class="slide-foot"><span>19 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">三、核函数：把「组合才成立」写进模型</div>
+                <div class="compact"><p>多核学习与预计算核，是两条更工程化的路线。多核学习把几个核加权组合，让模型自己选择「哪种相似度更有用」；预计算核则允许把领域知识（比如按部位分组的相似度）直接写进核矩阵。两者都能提高表达力，但也增加了需要报告的自由度。对临床研究，复杂度越高，越难说明「这个模型到底依据什么」。若没有明确的机制假设，简单核加好的特征，通常比复杂核更容易被接受。</p>
+<p>核方法还有一个「距离集中」的隐患。高维空间里，样本间的核相似度可能趋于集中，RBF 核的相似度矩阵接近全一或全零，模型失去分辨力。维度越高、特征越相关，这个问题越明显。降维、特征选择、或者改用对尺度更稳健的核，都能缓解。判断方法是看核矩阵的特征值分布：若少数特征值占主导，说明有效维度低；若分布很平，说明样本在核空间里分不开。这个检查不需要训练模型，却能在选核之前排除明显不合适的配置。</p></div></div>
+  <div class="slide-foot"><span>20 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">三、核函数：把「组合才成立」写进模型</div>
+                <div class="compact"><p>最后，核的选择要能被「否证」。若报告声称 RBF 核更好，应当给出线性核在同一划分下的结果，并说明差异是否超过不确定度。若差异落在噪声范围内，诚实的结论是「没有证据表明非线性核更好」，而不是「RBF 略优」。核方法是工具，不是立场的象征；用简单核能解决的问题，不必用复杂核来证明技术能力。</p></div></div>
+  <div class="slide-foot"><span>21 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、软间隔与 C：一例错值多少钱，是临床问题不是调参问题</div>
+                <div class="compact"><p>硬间隔在脉诊数据上一定无解：两类本来就有重叠，不存在一条线把 60 例全判对。于是引入松弛变量 <code>ξᵢ ≥ 0</code>：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">min ½‖w‖² + C Σξᵢ  s.t.  yᵢ(wᵀxᵢ + b) ≥ 1 − ξᵢ ,  ξᵢ ≥ 0
+对偶约束变为 0 ≤ αᵢ ≤ C</code></pre></div>
+<p><code>ξᵢ</code> 的读数很直观：<code>ξᵢ = 0</code> 在间隔外且分对；<code>0 &amp;lt; ξᵢ &amp;lt; 1</code> 落在间隔带里但分对；<code>ξᵢ ≥ 1</code> 直接分错。而 <code>C</code> 就是「一例错值多少钱」的标价：<code>C</code> 大，模型宁可把间隔压窄也要把这一例掰对；<code>C</code> 小，模型宁可放它过去也要保住宽间隔。</p>
+<p>对偶形式里 <code>αᵢ ≤ C</code> 这个上限有个直接后果：<code>C</code> 越小，越多样本的 <code>αᵢ</code> 顶到这个上限，越多的点变成「不可再加权」的支持向量。<strong>所以 C 越小，支持向量越多，模型越依赖数据里的多数样本；C 越大，支持向量越少，模型越依赖那几例硬骨头。</strong></p></div></div>
+  <div class="slide-foot"><span>22 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、软间隔与 C：一例错值多少钱，是临床问题不是调参问题</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>C 档位</th><th>间隔</th><th>支持向量</th><th>临床读法</th><th>失效方式</th></tr></thead><tbody><tr><td>大（如 10 ~ 100）</td><td>窄</td><td>少</td><td>严格按标准判，不容许偏离</td><td>把标注噪声当成必须满足的约束，边界被三五个错标样本拖走</td></tr><tr><td>中（如 1）</td><td>适中</td><td>中</td><td>常规用</td><td>无特别优势，也最容易被当成默认值而不加说明</td></tr><tr><td>小（如 0.1）</td><td>宽</td><td>多</td><td>倾向「宁可不判」，少下结论</td><td>判据被稀释，两类几乎不分，输出集中在中间</td></tr></tbody></table></div>
+<p>关键在于：<strong>C 与第 4 章的切点是同一件事的两种写法</strong>。切点决定「宁可漏还是宁可误」，C 决定「宁可把谁判错」。既然切点应当按用途分档（筛查 / 复核 / 决策），C 也应当按用途分档，而不是让交叉验证替所有人挑一个。用交叉验证选 C 时，它优化的是「平均错误率最低」，而平均错误率隐含了「漏诊与误诊代价相同」这个临床上前提不成立的假设。</p></div></div>
+  <div class="slide-foot"><span>23 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、软间隔与 C：一例错值多少钱，是临床问题不是调参问题</div>
+                <div class="compact"><p>所以一份写清楚的报告应当有三行：C 取了多少、按什么用途定的、若换一档结论会怎么变。缺第三行，读者无法判断这个模型是「稳定」还是「刚好卡在这个参数上」。</p>
+<p>C 的临床翻译，可以更具体一点：它相当于「每错一例，愿意付出多大的间隔收缩代价」。若把 C 调大，模型会把间隔压窄来迁就边界样本；若调小，模型会保留宽间隔，让边界样本「错就错」。前者适合「宁可误报也不漏报」的场景，后者适合「宁可漏报也不误报」的场景。两种场景在临床上都存在，关键是先确定场景，再定 C，而不是先跑网格搜索再解释结果。</p>
+<p>类权重是 C 的另一种写法。给少数类更高的权重，等价于对少数类的错误施加更大的惩罚；在数学上，它与调整 C 有相似效果，但作用范围不同：C 是全局的，类权重是按类的。多分类时，类权重可以逐类设定，比单一 C 更灵活。代价是需要更多先验知识来确定权重比，而权重比又会影响输出的概率含义。报告里要写明权重如何设定，否则读者无法判断模型的「偏向」来自数据还是来自人为设置。</p></div></div>
+  <div class="slide-foot"><span>24 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、软间隔与 C：一例错值多少钱，是临床问题不是调参问题</div>
+                <div class="compact"><p>软间隔模型的输出，默认不是校准的概率。合页损失优化的是间隔与错误的加权和，不是似然；输出的决策值离边界越远，只说明「更确定」，不说明「概率是多少」。要把决策值当概率用，需要额外的校准步骤（如 Platt 缩放或等渗回归），并在独立数据上验证。跳过校准直接报「概率」，是 SVM 应用里最常见的过度解读。校准后的概率还可能随 C 变化，因此校准必须在最终 C 确定之后做。</p>
+<p>交叉验证选 C 时，要区分「选参数」与「估性能」。用同一套交叉验证既选 C 又报性能，会得到乐观偏差；正确做法是嵌套：外层估计性能，内层选 C。数据量小时，嵌套交叉验证的计算量可能很大，但它是唯一能同时避免「调参泄漏」与「乐观偏差」的结构。若计算资源不够，至少要用独立的留出集报性能，而不是把调参用的验证分数当最终结果。</p></div></div>
+  <div class="slide-foot"><span>25 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、软间隔与 C：一例错值多少钱，是临床问题不是调参问题</div>
+                <div class="compact"><p>C 与切点的关系，还体现在「输出层的可调性」上。SVM 输出的是连续决策值，切点是在输出上再切一刀。C 影响决策值的分布，切点影响如何把分布转成类别。两者都可以按用途调，但调的顺序应当是：先定 C（在训练目标层面表达代价），再定切点（在决策层面表达代价）。若反过来，先定切点再调 C，两者会互相抵消，最终很难说清模型的偏向来自哪里。</p>
+<p>报告 C 时，还应报告「支持向量占比」与「间隔宽度」随 C 的变化。这三个量一起看，能判断模型是处在「欠拟合」「合适」还是「过拟合」区间。只看 C 的数值，读者无法知道它对应什么行为；给出这三个量的曲线，读者能自己判断这个 C 是否合理。把参数与行为绑定，是让 SVM 报告从「可复现」走向「可理解」的一步。</p></div></div>
+  <div class="slide-foot"><span>26 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、先算错误率下限，再读那个准确率</div>
+                <div class="compact dense"><p>脉诊论文里最常见的数字是准确率。而准确率有一个与模型无关的上限，可以用算术先算出来，这个算术值得成为读论文的第一个动作。</p>
+<p>设两类在标准化空间里均值相差 <code>d</code> 个标准差、类内等方差、先验相等，则任何分类器（包括贝叶斯最优分类器）的错误率下限是</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">错误率下限 = Φ( −d / 2 )</code></pre></div>
+<p><code>Φ</code> 是标准正态分布函数。代入第一节的四个 <code>d</code>：</p>
+<div class="table-wrap"><table><thead><tr><th>均值差 d</th><th>间隔宽度</th><th>贝叶斯错误率下限</th><th>对应准确率上限</th></tr></thead><tbody><tr><td>0.8 σ</td><td>0.80</td><td>0.345</td><td>0.655</td></tr><tr><td>1.2 σ</td><td>1.20</td><td>0.274</td><td>0.726</td></tr><tr><td>2.0 σ</td><td>2.00</td><td>0.159</td><td>0.841</td></tr><tr><td>3.0 σ</td><td>3.00</td><td>0.067</td><td>0.933</td></tr></tbody></table></div>
+<p>（<strong>演算设定</strong>：等方差正态、先验相等、特征无冗余这几条假设下的算术结果；真实数据的下限只会更高，不会更低。）</p></div></div>
+  <div class="slide-foot"><span>27 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、先算错误率下限，再读那个准确率</div>
+                <div class="compact"><p>这张表可以直接用来做一次自检。若某份报告说「用 14 个脉图特征、60 例，区分浮脉与非浮脉，准确率 95%」，那么按上表，对应的是 <code>d ≈ 3.3σ</code> 的两类分离——在 60 例里，这意味着两类几乎不重叠。而临床上的浮脉与非浮脉，本就存在大量中间状态（体型偏瘦者常带浮象、轻度表证者可浮可不浮）。<strong>要么这份数据的标注把中间状态系统性排除了，要么特征里混进了与标签同源的量（比如采集时的压力档位）。</strong> 这两种情况都不是「模型很好」，而是「任务被简化了」。</p>
+<p>这个算术还有一个正面用法：它告诉你该往哪儿投人力。若实测的 <code>d</code> 只有 1.2σ，那么无论换成多复杂的核、多大的集成，准确率都封顶在 0.73 附近；想要往上走，唯一的路径是<strong>减小类内方差</strong>——统一采集压力、控制体位与时间、把标注口径写细。也就是说，改进的方向在数据侧，不在模型侧。SVM 在这里的作用不是提升上限，是尽量逼近这个上限。</p></div></div>
+  <div class="slide-foot"><span>28 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、先算错误率下限，再读那个准确率</div>
+                <div class="compact"><p>下限的算术还依赖几个假设，报告时要一并说明。等方差、正态、先验相等、特征无冗余——任何一条不成立，实际下限都会变化。类不平衡会抬高下限；方差不等会让最优边界偏离中点；特征冗余会夸大 d，从而低估下限。真实的脉诊数据几乎不可能同时满足这些假设，因此这个下限更适合当「乐观上界」来用：报告的准确率若超过它，几乎可以肯定有问题；若低于它，未必是模型不好，可能是数据本身更难。把它当成自检工具，而不是性能目标。</p>
+<p><code>d</code> 的估计本身也有不确定度。用样本均值差除以合并标准差，得到的 d 是一个估计值；样本少时，它的区间很宽。若 d 的区间跨过了「高准确率不可能」与「可能」的分界，就不能用点估计下结论。更严谨的做法是对 d 做自助法区间，再看对应的错误率下限区间。报告里只写一个 d 值，会让读者误以为两类分离程度是已知的常数，实际上它也是估出来的。</p></div></div>
+  <div class="slide-foot"><span>29 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">五、先算错误率下限，再读那个准确率</div>
+                <div class="compact"><p>样本量对「能检测到多大 d」有直接影响。两样本均值差的检验，效应量越小，需要的样本越多；若研究只有几十例，它只能可靠地检测较大的 d，较小的差异会被噪声淹没。这不等于「小差异不存在」，只等于「这批数据看不见」。报告里应当说明研究的检验效能，或者至少说明「在当前样本量下，可检测的最小效应量是多少」。把「没显著」与「没差异」分开，是读脉诊论文的基本功。</p>
+<p>减小类内方差的具体手段，值得列成清单：统一采集压力档、固定体位与手臂高度、控制静息时长、同一操作者或交叉平衡操作者、统一滤波与归一化、把标注口径写到可执行的判据。每一条都直接作用于分母，从而抬高 d、降低下限。相比之下，换核、调 C、加集成，作用的是「逼近上限」的效率，空间有限。把资源投在数据侧，回报通常更大，也更持久。</p></div></div>
+  <div class="slide-foot"><span>30 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">五、先算错误率下限，再读那个准确率</div>
+                <div class="compact"><p>还有一条常被忽略的：<strong>标签质量也是方差的一部分</strong>。若同一批样本由不同医师标注，标签噪声会引入额外的类内混淆，表现为 d 变小。提高标注一致性，等价于减小标签噪声，也能抬高 d。这件事与采集标准化同等重要，却常被当成「软性工作」而忽略。把标注一致性纳入质量控制，应当和采集质控一样对待。</p>
+<p>最后，下限算术的用途是「校准期望」，不是「否定模型」。一个模型准确率低于下限，不代表它无用；它可能在某些子群上表现很好，或者提供了可解释的结构。下限回答的是「总体可分性的天花板在哪里」，不回答「这个模型值不值得用」。把两者分开，才能既不过度乐观，也不因为一个数字而否定整个方向。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>31 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章不推荐任何核函数与参数取值，也<strong>不给出任何实测的准确率、敏感度、样本量或核参数最优值</strong>；文中所有数字（间隔宽度、<code>γ</code> 折算半径、贝叶斯错误率下限）都是按公式对假定分布做的<strong>演算设定</strong>，不对应任何真实数据集或已发表研究。</li><li>「支持向量即边缘病例、因而最不可靠」是基于 KKT 条件的结构性推断，不等于「支持向量标注一定有误」；实际可靠性须由标注一致性研究确定。</li><li>软间隔的 C 与分类切点在数学上并不等价（前者作用于训练目标，后者作用于决策输出），本章说它们「是同一件事的两种写法」，指的是两者都在表达「漏与误的代价比」这同一个临床取舍。</li><li>核函数的选择、<code>γ</code> 的取法会显著改变结论，报告时须写明核类型、参数及其确定方式，否则结果不可复算。</li><li>本章的算例均为结构示意，不含任何真实病例；SVM 输出不得作为诊断依据直接使用。</li></ul></div></div>
+  <div class="slide-foot"><span>32 / 34</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><p><strong>免责声明：</strong> 本章为脉象判别模型的教学讨论，不构成医学意见、诊断或治疗建议。任何模型输出的临床采用，须由具备资质的人员结合四诊合参作出。</p></div></div>
+  <div class="slide-foot"><span>33 / 34</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="33">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>34 / 34</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

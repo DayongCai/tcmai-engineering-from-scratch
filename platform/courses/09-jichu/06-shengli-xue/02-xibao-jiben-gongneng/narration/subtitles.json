@@ -2,12 +2,12 @@
   "generatedBy": "platform/pipeline/build_subtitles.js",
   "source": "platform/courses/09-jichu/06-shengli-xue/02-xibao-jiben-gongneng/narration/lesson.json",
   "rule": "语义群 = 段；字幕绝不在段内断开；切换点对齐配音实测时长，不做累计漂移",
-  "cueCount": 9,
+  "cueCount": 10,
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioTotalSeconds": 1885.22,
+  "audioTotalSeconds": 1896.52,
   "estimatedCues": 0,
   "videoSeconds": 1885.242667,
-  "videoMinusNarrationSeconds": 0.023,
+  "videoMinusNarrationSeconds": -11.277,
   "textMatchesNarration": true,
   "mismatches": [],
   "cues": [
@@ -93,13 +93,23 @@
     },
     {
       "n": 9,
-      "role": "disclaimer",
+      "role": "body",
       "start": 1873.92,
       "end": 1885.22,
       "seconds": 11.3,
       "estimated": false,
-      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "text": "上一章（xulun）的核心判据之一是：「三个动作：站在结构上、问功能是什么、再问功能怎么实现。」。上一章给的三步走法（站在结构上、问功能是什么、再问怎么实现），本章从膜到肌丝逐环落实。",
       "audio": "009.mp3"
+    },
+    {
+      "n": 10,
+      "role": "disclaimer",
+      "start": 1885.22,
+      "end": 1896.52,
+      "seconds": 11.3,
+      "estimated": false,
+      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "audio": "010.mp3"
     }
   ]
 }

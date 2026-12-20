@@ -2,12 +2,12 @@
   "generatedBy": "platform/pipeline/build_subtitles.js",
   "source": "platform/courses/09-jichu/06-shengli-xue/03-xueye/narration/lesson.json",
   "rule": "语义群 = 段；字幕绝不在段内断开；切换点对齐配音实测时长，不做累计漂移",
-  "cueCount": 9,
+  "cueCount": 10,
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioTotalSeconds": 2091.5,
+  "audioTotalSeconds": 2102.8,
   "estimatedCues": 0,
   "videoSeconds": 2091.450667,
-  "videoMinusNarrationSeconds": -0.049,
+  "videoMinusNarrationSeconds": -11.349,
   "textMatchesNarration": true,
   "mismatches": [],
   "cues": [
@@ -93,13 +93,23 @@
     },
     {
       "n": 9,
-      "role": "disclaimer",
+      "role": "body",
       "start": 2080.2,
       "end": 2091.5,
       "seconds": 11.3,
       "estimated": false,
-      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "text": "上一章（xibao-jiben-gongneng）的核心判据之一是：「这条链的价值在于可追问：链上的每一环都可以问「如果这一环被阻断，下一环还有没有输入」。」。上一章把功能写成一条可追问的链；本章把血液拆成材料—细胞—止血—判定四段，段与段之间同样可以问「断了会怎样」。",
       "audio": "009.mp3"
+    },
+    {
+      "n": 10,
+      "role": "disclaimer",
+      "start": 2091.5,
+      "end": 2102.8,
+      "seconds": 11.3,
+      "estimated": false,
+      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "audio": "010.mp3"
     }
   ]
 }

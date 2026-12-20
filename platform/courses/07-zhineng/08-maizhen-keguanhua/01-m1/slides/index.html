@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 1 章 · 脉象采集：物理基础、传感器与信号质控 · 幻灯片</title>
+<title>第 1 章 · 脉象采集：机器接得住波形，接不住「按到什么程度」 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,194 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 1 章 · 脉象采集：物理基础、传感器与信号质控</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 1 章 · 脉象采集：机器接得住波形，接不住「按到什么程度」</h1></div>
+  <div class="slide-foot"><span>1 / 33</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/中医智能仪器与可穿戴设备·脉象采集：物理基础、传感器与信号》」——教材第1章。本章要回答的是：脉象采集：物理基础、传感器与信号质控：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「按寸不及尺，握手不及足，人迎趺阳，三部不参，动数发息，不满五十，短期未知决诊，九候曾无仿佛。」——《伤寒论·序》</blockquote></div>
+  <div class="slide-foot"><span>2 / 33</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">脉象采集：物理基础、传感器与信号质控：本课第 1 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一台单点压力传感器压在寸口，十秒钟收十二三搏，一份「脉象数据」就算采完了。可《素问·三部九候论》说的是「人有三部，部有三候」：左右手各寸关尺三部，每部浮中沉三候，仅单侧就是 3 × 3 ＝ 9 个取脉位点。9 个位点每处至少 5 个心动周期，按 70 次/分算约 40 秒（9 × 5 ＝ 45 搏 ≈ 38.6 秒）；单点 10 秒的做法，把 9 个位点压成 1 个，把 40 秒压成 10 秒。数字上的差距不是效率问题，是<strong>这个波形究竟属于哪个位点、在多大指力下取得</strong>这件事，从头到尾没有被记录。</p></div>
+  <div class="slide-foot"><span>3 / 33</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（脉诊客观化的判据是「可测—可复现—可解释」三关，缺一关就只是仪器读数）+ 知识积累（本章 14 单元 2,464 汉字；三辨主 <strong>数据与特征 14</strong>；四位面（章群结构）主 <strong>采集·特征·评估 2464</strong>；引书 <strong>4 部 4 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（指力、位置、时窗三个变量同时变化，任何一个没落进元数据，别人就无法重做这一次采集）+ 知识积累（本章在底本里只有 14 单元 2,464 汉字，重心是平台学科坐标与六类器械分类，换能器原理只占零头——采集的物理部分不在这本书里，只能按传感器常识补，补到什么程度必须标清楚）</p></div>
+  <div class="slide-foot"><span>4 / 33</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、脉象落在三个物理量上，不是落在「脉名」上</div>
+                <div class="compact"><p>指下感觉到的是「浮、沉、迟、数、滑、涩」，仪器接住的却是另一套东西。这两套东西之间没有天然对应，只有一条要自己搭的桥。</p>
+<p>能落到传感器上的，本质上只有三个物理量：</p>
+<div class="table-wrap"><table><thead><tr><th>通道</th><th>物理量</th><th>常见器件</th><th>能测到</th><th>测不到</th></tr></thead><tbody><tr><td>压力</td><td>径向反力（kPa 或 N）</td><td>压阻／压电／应变片、阵列压敏薄膜</td><td>搏动幅度、主波与重搏波、脉位深浅</td><td>血管壁弹性本身、血流速度</td></tr><tr><td>位移</td><td>径向位移（μm）</td><td>光电位移计、激光测振、机械杠杆</td><td>搏幅与管径变化</td><td>绝对压力</td></tr><tr><td>光</td><td>血容积变化（PPG）</td><td>红光／红外光电对管</td><td>脉率、节律、波形轮廓</td><td>施加压力、中医所说的「脉位」</td></tr><tr><td>声／超声</td><td>管壁运动、流速</td><td>多普勒探头</td><td>血流速度、管径</td><td>便携性、稳定的接触压力</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>5 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、脉象落在三个物理量上，不是落在「脉名」上</div>
+                <div class="compact"><p>这张表右边两列比左边两列重要。<strong>每一个通道都在丢掉中医脉学最依赖的那个维度</strong>：压力传感器丢掉了「指尖的触觉分辨」，PPG 丢掉了「指力」，位移传感器丢掉了「压力的绝对值」。任何一篇声称「用 PPG 客观化了 28 脉」的工作，第一件要回答的事就是：没有指力维度，浮脉与沉脉凭什么被区分？</p>
+<p>回答通常有两种。一种是承认只做「脉率与节律」，那是一条窄而扎实的路；另一种是把「信号幅度随握持压力的变化」当成脉位，这需要同步记录接触压力，否则幅度变化分不清是脉位变了还是手抖了。</p></div></div>
+  <div class="slide-foot"><span>6 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、脉象落在三个物理量上，不是落在「脉名」上</div>
+                <div class="compact"><p>把一次搏动摊开，时间轴上至少能标出五个点：上升支起点、主波峰、降支上的重搏前波、降中峡、重搏波峰。中医脉学说的「脉势」「脉形」，在工程上大部分落在这几个点的高低、间距与斜率上：主波峰高而陡，指下多觉有力；降支平缓、重搏波明显，常与「滑」相呼应；上升支斜率低、主波峰圆钝，则偏向「虚」「弱」一类描述。这些对应不是定义，只是把形容词临时挂到几个可测的量上，挂得对不对，要用同一批人、同一套采集条件去检验。</p>
+<p>从频域看，一个心动周期约 0.6 至 1.0 秒，基频大致在 1 至 1.7 Hz；决定波形「形状」的是前几个谐波，通常到 10 Hz 已经衰减得差不多，更高的频段主要是肌电、工频与接触噪声。这就是采样率取 100 至 250 Hz 的由来：不是为了采到 250 Hz 的成分，而是为了给抗混叠滤波留出过渡带。采样定理只要求高于最高频率的两倍，工程上却习惯留五到十倍的余量，因为滤波器不是理想的砖墙，混叠一旦发生就无法从数字上还原。</p></div></div>
+  <div class="slide-foot"><span>7 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、脉象落在三个物理量上，不是落在「脉名」上</div>
+                <div class="compact"><p>幅度这一路更麻烦。压力传感器读到的是「径向反力」，单位可以是 N，也可以是 kPa，两者换算依赖受力面积；同一颗传感器换一个探头帽，读数就可能变。位移传感器读到微米级的管径变化，绝对值很小，容易受呼吸与肢体移动的低频漂移淹没。PPG 读到的是血容积变化，本质是光强差，受皮肤色素、环境光、佩戴松紧影响。三种通道的「幅度」根本不在同一个量纲上，跨通道比较之前必须先各自标定，再谈相关。</p>
+<p>标定分两步：静态标定确定「读数—真实压力」的直线关系，动态标定确定传感器对快速变化的响应。压电元件灵敏度高，却测不了真正的静态压力，接触压力缓慢变化时会漏掉；压阻与应变片能测静态，但温漂需要用参考臂或温度补偿。很多「脉图」看起来怪异，不是算法的问题，是探头在采集过程中缓慢滑动，接触面积变了，幅度跟着变，而记录里没有任何一个字段能说明这件事。</p></div></div>
+  <div class="slide-foot"><span>8 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、脉象落在三个物理量上，不是落在「脉名」上</div>
+                <div class="compact"><p>还有一个常被忽略的物理量是<strong>探头与皮肤的耦合</strong>。腕部是曲面，探头是平面，接触时真正贴合的只有一小片；按得轻，贴合面积小，信号弱；按得重，血管被压扁，波形削顶。于是「按到什么程度」不仅是压力值，还包括探头形状、贴合角度与受力分布。这也是为什么单点压力装置之间难以直接比较：两台设备都显示「120 克力」，作用在皮肤上的压强分布却可能完全不同。</p></div></div>
+  <div class="slide-foot"><span>9 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、三部位与三候：把指法翻译成坐标</div>
+                <div class="compact"><p>《难经·一难》说「寸口者，脉之大会」，把全身信息收束到腕后一小段；《脉经》则把这一小段分成寸、关、尺三部，以掌后高骨为关，关前为寸，关后为尺。到了指法层面，还有浮取、中取、沉取三候，以及总按与单按两种手法。</p>
+<p>于是「一次完整的脉诊」在坐标上是一个有结构的采样网格：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>取值</th><th>数量</th></tr></thead><tbody><tr><td>手</td><td>左、右</td><td>2</td></tr><tr><td>部</td><td>寸、关、尺</td><td>3</td></tr><tr><td>候</td><td>浮、中、沉</td><td>3</td></tr><tr><td>手法</td><td>总按、单按</td><td>2</td></tr></tbody></table></div>
+<p>2 × 3 × 3 × 2 ＝ 36 个格。传统临床上当然不会把 36 个格逐一采满，但这个网格说明了「脉象」从来不是一个点上的一个波形，而是一组<strong>有位置标签的</strong>波形。</p></div></div>
+  <div class="slide-foot"><span>10 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、三部位与三候：把指法翻译成坐标</div>
+                <div class="compact"><p>浮中沉怎么变成可执行的量，是这里最容易被含糊过去的一步。「轻取即得」是描述，不是操作。可操作化的写法是把接触压力与搏动幅度的关系画成一条曲线：横轴是施加压力，纵轴是该压力下的搏动幅度，曲线先升后降，峰值对应的压力记为「中」。浮取取峰值压力的一半，沉取取峰值的两倍（或以幅度降到峰值一定比例为界）。这样浮、中、沉变成三个具体的压力值，任何一台带压力读数的设备都能复现。</p>
+<p>但必须承认：<strong>这是一套约定，不是唯一解</strong>。峰值一半／两倍是谁定的？不同团队用不同比例，取出来的「浮脉」就不是同一个东西。这是当前脉诊客观化最难对外解释的一点——两个实验室都做了「浮脉」，指标名字一样，定义不同，结果不可比。</p></div></div>
+  <div class="slide-foot"><span>11 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、三部位与三候：把指法翻译成坐标</div>
+                <div class="compact"><p>还有一层是体位与时间。《素问·脉要精微论》说「诊法常以平旦，阴气未动，阳气未散，饮食未进，经脉未盛，络脉调匀，气血未乱，故乃可诊有过之脉」。这段话在工程上的读法非常直接：<strong>它是一份采集条件清单</strong>。平旦、未食、未动、情绪未起——这些条件不控制，脉率与脉幅的批间波动足以盖过要研究的效应。</p>
+<p>把三部位说清楚，需要落回解剖。寸口在腕横纹附近，桡动脉从桡骨茎突内侧经过；「关」大致以掌后高骨为界，关前取寸，关后取尺。三个位点沿同一条桡动脉排列，间距不过两三厘米，血流在同一条血管里传导，因此三个位点的波形天然高度相关。把寸关尺当成三个独立器官来分别建模，在统计上会重复计数；但在临床上，三部的相对强弱确实承载信息，比如「寸浮尺沉」描述的是一种沿血管的梯度，而不是三个孤立读数。</p></div></div>
+  <div class="slide-foot"><span>12 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、三部位与三候：把指法翻译成坐标</div>
+                <div class="compact"><p>浮中沉的操作化，除了压力阈值，还依赖「指目」的落点与施力方式。指腹大面积轻触与指尖小面积重压，即使压力读数相同，皮肤与血管的受力分布也不同。可复现的写法应当同时记录三件事：压力读数、探头或指腹的接触面积、施力方向与角度。三者缺一，所谓「同一档」就只是名义上的同一档。用阵列探头时，接触面积可以从受压单元数推算，这比单点装置多了一个可核对的自变量。</p>
+<p>体位不是背景条件，而是信号条件。坐位时手臂若低于心脏，静脉回流受阻，腕部血管充盈度改变，脉幅会偏低；手臂高于心脏则相反。规范做法是让前臂平放、腕部有支撑、肘部略低于肩，使测量点大致与心脏同高。卧位时同理，腋中线为零点。很多「同一患者两次脉图不一致」的案例，追到最后是手臂高度差了十厘米，而不是脉象变了。把这个高度写进采集记录，比事后争论算法更有用。</p></div></div>
+  <div class="slide-foot"><span>13 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、三部位与三候：把指法翻译成坐标</div>
+                <div class="compact"><p>时间条件同样要写死。进食后心率与脉幅都会变化，运动后更明显，情绪波动、吸烟、饮咖啡、膀胱充盈都足以影响交感张力。传统「平旦诊脉」的内核，是控制这些混杂因素，而不是神秘化的时辰禁忌。工程上的做法是设定一个静息时长，比如坐定五到十分钟再开始，并在记录里写明「静息第几分钟」；同一课题的前后两次采集若静息时长不同，批间差异里就混进了生理状态差异。</p>
+<p>呼吸对脉图的影响是周期性的，频率约每分钟十二到二十次，落在 0.2 至 0.33 Hz。它一方面通过胸腔内压改变回心血量，造成脉幅的呼吸性调制；另一方面通过基线漂移污染低频段。分析时要么把呼吸作为一个可解释的调制因素单独建模，要么用高通滤波去掉，但必须记录截止频率。把呼吸性调制当成「脉象的节律变化」，是把一个已知的生理周期误读成病理信息，这类错误在只给一张波形图的报告里很难被发现。</p></div></div>
+  <div class="slide-foot"><span>14 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、三部位与三候：把指法翻译成坐标</div>
+                <div class="compact"><p>重复测量是另一个维度。同一个位点连续采几搏，搏间变异既有真实的生理波动，也有接触不稳带来的伪迹。合理的做法是每个位点采足够多的搏动，取其中稳定的一段做代表，并同时报告段内变异；只取「最好看的一搏」，等于把质量筛选藏进了数据选择。不同操作者之间的差异也要估计：同一批受试者由两位医师先后采集，比较位点、压力档与波形特征的差异，这个差异就是操作者效应的下限。</p>
+<p>从坐标网格到数据结构，还差一步映射。网格的每一格应当对应一条记录，记录里至少有：受试者编号、手别、部位、候别、手法、压力读数、采样率、时段起止、质量标记。把 36 个格压成一张「脉象结论」，等于把结构化数据重新拍平成一个标签，后面再想追问「这个结论来自哪一格」就无从查起。保留网格，不是为了要求每次都采满，而是为了让「采了哪几格、缺了哪几格」成为可核查的事实。</p></div></div>
+  <div class="slide-foot"><span>15 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、四类装置，各有各的盲区</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>做法</th><th>结构</th><th>长处</th><th>盲区</th></tr></thead><tbody><tr><td>单点压力</td><td>一个压敏元件压在寸口</td><td>最接近指下，结构简单，成本低</td><td>只有一个位点；压力靠操作者手感</td></tr><tr><td>阵列压力</td><td>3×3 至 8×8 压敏阵列</td><td>可算脉宽、轴向偏移、多点同时</td><td>标定难，元件间一致性差，贴合曲面难</td></tr><tr><td>光电 PPG</td><td>指夹或腕带</td><td>抗运动较好，可穿戴，成本极低</td><td>无压力维度；波形受外周灌注影响大</td></tr><tr><td>超声／多普勒</td><td>探头耦合于腕部</td><td>信息最全（管壁＋流速）</td><td>贵、耦合要求高、难便携</td></tr></tbody></table></div>
+<p>选型的判断标准不该是「谁更先进」，而是「<strong>这一路的盲区，会不会正好盖住我要论证的那个结论</strong>」。要论证浮沉，就得有压力读数；要论证迟数，PPG 已经够用；要论证脉势强弱，单点压力要能保证每次压在同一个位置，否则「强弱」里混着「压偏了」。</p></div></div>
+  <div class="slide-foot"><span>16 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、四类装置，各有各的盲区</div>
+                <div class="compact"><p>阵列装置有个常被低估的好处：它把「位置」从操作者的手感变成了可计算的量。多点幅度分布的重心偏移，本身就是「指下寻按」的数值版本。代价是标定——每个元件灵敏度不同，未标定的阵列等于一堆量纲不齐的测点。</p>
+<p>四类装置之外，还要看「同一类里差异有多大」。单点压力装置看似最简单，实际上从传感器到探头帽、从固定方式到放大电路，每一环都影响频响。有的装置为了抑制手抖，内置了很重的低通滤波，结果把重搏波也削掉了；有的为了保留细节，带宽开得很宽，却把五十赫兹工频与肌电噪声一起放进来。比较两台设备时，只比较「压力范围」和「采样率」是不够的，还要比较带宽、滤波阶数、噪声底与探头接触面积。</p></div></div>
+  <div class="slide-foot"><span>17 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、四类装置，各有各的盲区</div>
+                <div class="compact"><p>阵列装置的价值在于空间信息，代价在标定。一块 3×3 或 8×8 的压敏阵列，每个单元都有自己的灵敏度与零点；未逐点标定时，所谓「幅度分布」里混着单元间差异。标定的做法是用已知压力的平面膜逐点加载，拟合每个单元的响应曲线，再在软件里做归一化。即便标定过，腕部曲面还会让各单元的贴合程度不同，因此阵列给出的「脉宽」更多是相对量，跨受试者比较前需要先做几何校正。</p>
+<p>PPG 的强项是可穿戴与抗运动，弱项是它测的根本不是压力。指夹式与腕带式的光路不同：透射式测的是指尖，反射式测的是腕部浅表血管，两者的波形形态与延迟都不一样。用 PPG 做脉率与节律分析是成熟的；用它推断「浮沉」「弦紧」则要格外小心，因为这一类描述依赖接触压力与血管张力，而 PPG 的幅度同时受灌注、温度、佩戴压力影响，把幅度变化直接读成脉位变化，几乎一定会错。</p></div></div>
+  <div class="slide-foot"><span>18 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、四类装置，各有各的盲区</div>
+                <div class="compact"><p>超声与多普勒给的信息最全，能同时看管壁运动与血流速度，但它对耦合的要求也最高。探头角度偏几度，多普勒频移就变；耦合剂厚度不均，声束折射就变。它适合做机制研究与方法学对照，不适合作为门诊常规采集。把超声测到的血流速度直接等同于「脉象」，是另一种越界：脉象是医师指下的综合感受，血流速度只是其中一个物理成分。</p>
+<p>选型时还有一条常被忽略的准则：<strong>装置的时间稳定性</strong>。同一台设备连续工作数小时，温漂、电源波动、探头老化都会让读数缓慢偏移。若一个课题前后跨了几个月，中间没有定期用标准件复核，前后两批数据的「同一压力档」可能已经不是同一个压力。把复核记录写进数据管理流程，比在论文里声明「设备稳定」可靠得多。</p></div></div>
+  <div class="slide-foot"><span>19 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">三、四类装置，各有各的盲区</div>
+                <div class="compact"><p>环境因素也要算进装置这一节。市电五十赫兹及其谐波是脉图里最常见的窄带干扰，工频陷波能压掉它，但陷波器会同时在附近频段引入相位失真，影响波形的时间特征。肌电干扰频带更宽，靠滤波很难完全去除，只能靠让受试者放松、减少说话与移动。温度影响外周血管，室温过低时末梢血管收缩，PPG 幅度下降，压力脉图的波形也会变尖。这些都不是算法能补救的，只能在采集条件里控制并记录。</p></div></div>
+  <div class="slide-foot"><span>20 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、信号质控：什么样的脉图不值得分析</div>
+                <div class="compact dense"><p>不干净的信号不值得分析，这句话在脉诊上尤其硬，因为脉图信噪比本来就低：一个心动周期的搏动幅度是毫米汞柱量级，而呼吸、体位、说话带来的基线漂移可以是它的数倍。</p>
+<p>质控至少要有四条判据，并且每一条都要能给出「不通过」的原因码：</p>
+<ol><li><strong>接触压力在窗内</strong>。压力过小，信号被噪声淹没；压力过大，血管被压闭，波形出现削顶或幅度骤降。判据是压力读数落在预设区间，且窗内波动小于阈值。</li><li><strong>周期稳定性</strong>。逐搏间期（相当于脉图的 RR 间期）的变异要在一个界内。超界说明这段时间记录的不是「脉」，而是心律失常或运动伪迹，二者都该单独标出而不是混进「脉象」。</li><li><strong>基线漂移</strong>。呼吸引起的慢波可以滤掉，但滤之前要记录滤波器的截止频率与阶数——不同滤波参数会让同一段原始数据的「主波幅度」差出可观的比例。</li><li><strong>伪迹标记</strong>。说话、翻身、袖带充气、手腕悬空，都要有时间戳。</li></ol></div></div>
+  <div class="slide-foot"><span>21 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、信号质控：什么样的脉图不值得分析</div>
+                <div class="compact"><p>质控还有一个常被省略的输出：<strong>删掉的比例</strong>。只报「合格率 96%」而不报「按什么标准删、删掉了哪些人」，等于把选择偏倚藏起来了。如果被删掉的主要是危重、消瘦、水肿的患者，那么剩下的高合格率样本恰好是最不需要仪器的那些人。</p>
+<p>质控判据写成清单容易，落到数据上要给出可计算的定义。接触压力「在窗内」需要三个量：窗的上下界、窗内允许的波动幅度、以及压力采样序列的平滑方式。只看单点瞬时压力会被噪声误导，通常用一个短窗的均值加标准差来判断。压力过小的信号并非「噪声大」那么简单，而是信噪比低到无法可靠定位主波峰；压力过大时波形削顶，主波峰被截平，基于峰值的特征全部失真。两种失败模式不同，原因码也应当不同。</p></div></div>
+  <div class="slide-foot"><span>22 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、信号质控：什么样的脉图不值得分析</div>
+                <div class="compact"><p>周期稳定性要用逐搏间期来算，但不能只算均值与标准差。异位搏动会造成一个明显偏短的间期，随后一个代偿性偏长的间期，若直接算标准差，会把这一对异常放大成整体不稳。更稳的做法是先做间期序列的稳健离散度估计，比如用中位数绝对偏差，再把明显偏离的点标为异位，单独处理。把异位搏动混进「脉率变异」里，得到的结论可能完全相反：一个频发早搏的患者，脉率均值可能正常，节律却已经不可用。</p>
+<p>基线漂移的处理要区分「生理性」与「伪迹性」。呼吸引起的慢波有相对固定的频率，可以用带阻或自适应滤波处理；体位缓慢下滑、袖带缓慢漏气造成的漂移没有固定频率，只能靠加速度计或压力通道辅助识别。任何滤波都会改变波形，尤其是降支与重搏波的相对高度，因此滤波参数必须与原始数据一起保存。只保存滤波后的「干净波形」，等于把可复核性丢掉了。</p></div></div>
+  <div class="slide-foot"><span>23 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、信号质控：什么样的脉图不值得分析</div>
+                <div class="compact"><p>伪迹标记要尽量做到「事件级」而不是「整段级」。一段十分钟的记录里可能只有几秒钟的说话伪迹，把整段判为不可用会浪费大量数据；反过来，只标「有伪迹」而不标时间，又无法定位。合理的数据结构是「记录 + 事件表」：记录保存原始信号，事件表保存每个伪迹的起止时间、类型、严重程度与判定依据。这样后续分析既可以按事件剔除，也可以把伪迹当作协变量建模。</p>
+<p>信噪比本身也应当有一个可操作的定义。脉图里常用的做法是把主波峰幅度与舒张期平坦段的波动幅度作比，或者用逐搏波形的相关度来衡量「这一段像不像同一个脉搏」。前者对单个波形敏感，后者对整段稳定性敏感。两种指标各有用处，但都要在方法里写清楚计算窗口与参考点，否则「信噪比大于某值」只是一句无法复现的话。</p></div></div>
+  <div class="slide-foot"><span>24 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、信号质控：什么样的脉图不值得分析</div>
+                <div class="compact"><p>删掉的比例要按层报告，而不是只报一个总数。至少应按采集部位、操作者、受试者类型分层：如果某个位点的删除率明显高于其他位点，说明那里解剖上更难贴合，后续建模应当把它当作缺失机制处理，而不是假装它和别处一样可靠。如果某类受试者的删除率更高，那么最终样本就已经不是原始人群的代表，任何「泛化」声明都要打折扣。</p>
+<p>质控还要覆盖「元数据完整性」。信号再干净，如果不知道它来自哪只手、哪个部位、多大压力，它仍然不可用于回答脉位相关的问题。可以把元数据完整性本身做成一个通过/不通过项：关键字段缺失的记录，即使波形质量很好，也只能用于不依赖该字段的分析。把「信号质量」与「记录完整性」分开评分，比笼统的「数据可用」更能指导后续使用。</p></div></div>
+  <div class="slide-foot"><span>25 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、信号质控：什么样的脉图不值得分析</div>
+                <div class="compact"><p>最后一条是时间戳的一致性。多通道采集时，压力、光电容积、加速度计往往来自不同的采样时钟，若没有统一的时基，通道间的相位关系就不可信。跨通道计算脉搏波传导时间这类指标时，几毫秒的时钟偏差就足以改变结论。记录里应当包含各通道的采样率、起始时刻与同步方式；没有同步信息的「多模态脉图」，只能各自分析，不能谈通道间的时间关系。</p></div></div>
+  <div class="slide-foot"><span>26 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、采集协议：把一次按脉写成别人能重做的步骤</div>
+                <div class="compact dense"><p>一份可复现的采集记录，至少要有下面这些字段。缺一项，这次采集就只对采集者本人有效。</p>
+<div class="table-wrap"><table><thead><tr><th>类别</th><th>字段</th></tr></thead><tbody><tr><td>体位与环境</td><td>坐／卧、臂与心脏同高、室温、是否安静</td></tr><tr><td>时间与状态</td><td>采于平旦或非平旦、餐前后、静息时长、当次心率</td></tr><tr><td>部位</td><td>左／右、寸／关／尺、单按或总按</td></tr><tr><td>压力档</td><td>浮／中／沉对应的具体压力值，或压力—幅度曲线的峰值</td></tr><tr><td>时长与重复</td><td>每点至少几个心动周期、同点重复次数、取哪一次</td></tr><tr><td>设备</td><td>型号、固件版本、传感器类型、采样率、滤波参数、标定日期</td></tr><tr><td>操作者</td><td>谁采的、受训时长、是否双人复核</td></tr></tbody></table></div>
+<p>采样率的常见量级是 100 至 250 Hz。这个数字是工程惯例而不是标准：脉图的主要能量集中在 10 Hz 以内，取到十倍以上是留余量。真正要争的不是采样率高低，而是<strong>把它写进元数据</strong>——同一课题里两批数据采样率不同又没记录，后面所有频域特征都不可比。</p></div></div>
+  <div class="slide-foot"><span>27 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、采集协议：把一次按脉写成别人能重做的步骤</div>
+                <div class="compact"><p>最后一句实话：这套协议在门诊里几乎不可能完整执行。9 个位点、每个 5 搏、加上静息与记录，四分钟起步，而实际按脉常常不到三十秒。协议不是用来要求临床照做的，是用来<strong>标定数据质量的刻度</strong>——知道一份数据缺了哪些字段，才知道它撑得起什么结论。</p>
+<p>协议表只列了字段类别，真正落地还要定字段的类型与取值域。压力档如果只写「浮」，不同操作者理解不同；写成「压力值 + 单位 + 对应的幅度峰值比例」才可核。体位如果只写「坐」，无法知道手臂高度；写成「坐位、前臂平放、腕与心脏同高、肘角约一百度」才可复现。字段设计的原则是：任何两个不同的人按同一份记录操作，应当得到可比较的结果。达不到这一点，字段就还停在口号层面。</p></div></div>
+  <div class="slide-foot"><span>28 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、采集协议：把一次按脉写成别人能重做的步骤</div>
+                <div class="compact"><p>元数据还要有版本概念。设备固件升级、滤波器参数调整、探头更换，都会让同一台设备前后输出不同。这些变化如果不记版本号，数据表里就会混进看不见的批次效应。合理的做法是给每次采集打一个「配置指纹」：设备型号、固件版本、探头序列号、采样率、滤波参数、标定日期，一起哈希成一个短标识。分析时先按指纹分组，再决定能不能合并；合并不了，至少知道差异来自哪套配置。</p>
+<p>数据格式与存储也属于协议的一部分。用私有二进制格式存原始波形，几年后软件升级读不出来，等于数据丢失；用通用开放格式存，并附一份字段说明，才有可能被后来者复用。单位要显式写出，压力是帕还是毫米汞柱、位移是微米还是毫米，不写就会在合并数据时出错。时间戳要带时区，跨中心协作时尤其重要。文件校验和不是形式主义，它能发现传输过程中的截断与损坏。</p></div></div>
+  <div class="slide-foot"><span>29 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">五、采集协议：把一次按脉写成别人能重做的步骤</div>
+                <div class="compact"><p>去标识要在采集端就做，而不是发布前再补。姓名、身份证号、住院号、精确出生日期、面部照片，这些都不应进入分析数据集；受试者编号与原始身份信息的对应表单独保存，访问受控。波形本身也可能携带身份线索，比如独特的节律模式，因此在共享原始波形前要评估再识别风险。把「哪些字段可以出机构」写成清单，比事后逐条删除更不容易漏。</p>
+<p>共享与复现还涉及「分析脚本的版本」。同一份数据，用不同版本的滤波与峰值检测，得到的特征可能不同。把脚本、参数、环境依赖与数据一起归档，才算完整的可复现材料。只在论文里写「使用某软件默认参数」，几年后默认参数可能已经变了，复现就成了一句空话。对教学而言，这一点比追求复杂算法更重要：先让一条最简单的流程能被别人从头跑到尾。</p></div></div>
+  <div class="slide-foot"><span>30 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">五、采集协议：把一次按脉写成别人能重做的步骤</div>
+                <div class="compact"><p>最后要说清楚协议的适用边界。它是一套「尽量把变量写下来」的模板，不是临床操作规范，也不要求门诊在三十秒的按脉里逐项执行。真实场景里可以裁剪，但裁剪之后要如实记录缺了哪些字段，并据此限制结论的强度。一份只采了单侧单部、没有压力读数的数据，仍然可以做脉率与节律的分析；但它撑不起任何关于浮沉或三部差异的结论。把「数据能回答什么问题」写在协议旁边，比把协议写得漂亮更有用。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>31 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章不给任何设备的推荐，也不评价厂商。压力档的比例（峰值一半／两倍）是一种可操作化的写法，不是行业统一标准。</li><li>三部位 9 点的取法在文献中并不统一，本章给出的是一套自洽的坐标化方案；跨研究比较时必须先核对两边的定义。</li><li>采样率、滤波参数等数值是工程惯例的量级，<strong>不构成标准条文</strong>；具体取值以设备说明书与本机构作业规范为准。</li><li>本章不引用任何实测灵敏度、合格率与样本量数字。凡这类数字都必须来自可核查的原始研究，本章不代为估算。</li><li>波形数据属个人健康信息，采集、存储与共享须去标识并符合数据安全要求；本章不涉及具体合规条款。</li></ul>
+<p><strong>免责声明：</strong> 本章为脉诊信号采集的教学讨论，不构成医学意见、诊断或设备选型建议。临床脉诊与任何采集装置的使用，须由具备资质的人员按现行规范执行。</p></div></div>
+  <div class="slide-foot"><span>32 / 33</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="32">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>33 / 33</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

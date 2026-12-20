@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 7 章 · 项目管理与决策支持 · 幻灯片</title>
+<title>第 7 章 · 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,208 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 7 章 · 项目管理与决策支持</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 7 章 · 项目管理与决策支持：CDS 接在哪一步，决定它是提醒还是噪音</h1></div>
+  <div class="slide-foot"><span>1 / 28</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《卫生信息管理·项目管理与决策支持》」——教材第7章。本章要回答的是：项目管理与决策支持：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「上工救其萌芽，下工救其已成。」——《素问·八正神明论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 28</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">项目管理与决策支持：本课第 7 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">某院上线临床决策支持（CDS）一年，累计 47 条规则，后台统计显示医师对弹窗的「忽略」率 92%。逐条复盘发现：31 条只在开立时提示风险，不给替代方案；9 条与药品说明书重复但剂量阈值设错，被医师当成误报；只有 4 条在开立前就给出了可点选的替代医嘱。规则本身大多没错，错在<strong>接入点</strong>——提醒出现在医师已经做完决策、只想快点关掉弹窗的那一秒。</p></div>
+  <div class="slide-foot"><span>3 / 28</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（信息管理的判据是「数据可溯源、标准可对齐、系统可交接」）+ 知识积累（本章 33 单元 49,186 汉字；三辨主 <strong>绩效与评价 473</strong>；四位面（章群结构）主 <strong>技术与数据 49186</strong>；引书 <strong>14 部 17 次</strong>；数值类命中 30）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（门诊平均接诊时间以分钟计，任何一次打断都要从诊疗思路里抽身，医师对弹窗的默认反应必然是关闭）+ 知识积累（CDS 长期按「规则库 + 弹窗」理解，缺少对工作流节点的分析：同一条知识，放在不同节点，效果可以差一个数量级）。</p></div>
+  <div class="slide-foot"><span>4 / 28</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、项目输在立项，不在上线</div>
+                <div class="compact"><p>信息化项目最常见的失败形态不是「做不出来」，而是「做出来了没人用」。根因往往在立项阶段：目标写成「提升管理水平」，没有基线、没有验收口径，上线后无法判断成败，只能靠感觉。</p>
+<p>可验收的立项至少要三样：<strong>基线</strong>（现在这个指标是多少，怎么算的）、<strong>目标</strong>（期望变成多少，用什么口径量）、<strong>边界</strong>（不做什么，哪些科室不纳入）。例如「门诊药房平均取药等候时间由 18 分钟降至 10 分钟以内（口径：挂号缴费完成至发药完成，不含代煎）」——这句话有基线、有目标、有口径，也有排除项，验收时不需要再解释。</p>
+<p>立项还要做一件常被跳过的事：<strong>流程现状测量</strong>。不测现状就直接上系统，等于不知道要改的是什么。测量不必复杂，跟三次班、记录每个环节的实际耗时与等待原因，就能发现瓶颈通常在系统之外（比如药房窗口数量、叫号规则），而不是在系统之内。</p></div></div>
+  <div class="slide-foot"><span>5 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、项目输在立项，不在上线</div>
+                <div class="compact dense"><p>还要提前想清「谁在系统上线后负责它」。项目组是临时的，运维是长期的；如果上线时没有明确接管部门、没有运维预算、没有变更流程，系统会在半年内退化成「只能看不能改」的状态。这一条在立项书里通常只占一行，但它决定了项目是资产还是包袱。</p>
+<p>立项阶段还要做干系人盘点，而且要写下来：谁出钱、谁使用、谁维护、谁能否决。四类人里最容易被漏的是「能否决的人」——比如院感、财务、医保办，他们不在项目组，但一句话就能让方案重来。干系人盘点不是打招呼，是提前把否决点找出来并给出应对。</p>
+<p>收益测算要保守，且要写明假设。可用的写法是「若门诊量维持当前水平、每例节省两分钟，则每日可多接诊约若干人次」，把假设与推导都摆出来。只写「提升效率百分之三十」的立项书，验收时无法核对，也无法解释为什么没达到。</p>
+<p>范围要显式写出「不做什么」。信息化项目最常见的失控不是需求变多，而是边界从来没定过——每加一个科室、每接一个系统，工作量都在涨，而合同与预算不变。</p></div></div>
+  <div class="slide-foot"><span>6 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、项目输在立项，不在上线</div>
+                <div class="compact"><p>立项的失败有三种典型形态，复盘时对号入座很快：<strong>目标失焦</strong>（要解决的问题在实施中变成了另一个问题，比如本要减少排队，最后做成了在线挂号）、<strong>能力错配</strong>（买了功能最全的系统，但本院没有能配置它的人）、<strong>组织缺位</strong>（上线后没有接管部门，系统退化成只读）。三种里最常见的是第三种，因为它在上线半年后才显形，而那时项目组已经解散。</p>
+<p>合成一例（非实测）：某院立项做「门诊流程优化」，目标是缩短患者院内停留时间。实施中需求逐步聚焦到「上线自助机」，验收时自助机使用率达标，但停留时间没有变化——因为瓶颈在诊室叫号与检查预约，不在缴费。复盘结论不是项目失败，而是立项时没有做流程测量，把手段当成了目标。</p>
+<p>目标要带对照。可行的写法是同期对照或前后对照：同期选一个未上线的科室作参照，或在上线前连续测若干周作为基线。没有对照的目标，只能证明「变了」，不能证明「因为系统变了」。这一点在评审时经常被追问，提前设计好，评审就轻松一半。</p></div></div>
+  <div class="slide-foot"><span>7 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、项目输在立项，不在上线</div>
+                <div class="compact"><p>对照也要防止污染：参照科室如果偷偷用了新流程，对照就失效。可行做法是参照科室明确不知情或不参与，且在同一时期不接受相关培训。</p>
+<p>项目组的组织形态决定决策速度。三种常见：<strong>信息科主导</strong>（执行快，业务参与浅，容易做成技术项目）、<strong>业务科室主导</strong>（贴合需求，跨部门协调弱）、<strong>院级项目组</strong>（协调强，决策链长）。选择取决于项目是否跨部门：只影响一个科室的，业务主导最快；影响多个科室的，必须有院级授权，否则卡在协调上。</p></div></div>
+  <div class="slide-foot"><span>8 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、需求规格：把形容词换成可执行的句子</div>
+                <div class="compact dense"><p>需求文档里最危险的词是「友好」「便捷」「智能」「实时」。它们无法验收，也无法开发。</p>
+<p>可验收的写法有固定套路：<strong>在什么条件下，系统在多久内，做出什么可观察的动作，失败时怎样</strong>。举例：</p>
+<div class="table-wrap"><table><thead><tr><th>不可验收</th><th>可验收</th></tr></thead><tbody><tr><td>界面友好</td><td>常用操作三步内完成，首屏加载 ≤2 秒</td></tr><tr><td>实时提醒</td><td>检验结果回传后 5 秒内触发，失败重试 3 次并告警</td></tr><tr><td>智能推荐</td><td>推荐项须显示依据来源与置信度，可一键忽略并记录原因</td></tr><tr><td>数据准确</td><td>与源系统抽样 200 条比对，一致率 ≥99.5%</td></tr></tbody></table></div>
+<p>右边这一列同时是测试用例。需求阶段写不出这样的句子，测试阶段就只能靠「感觉差不多」，验收阶段就只能靠关系。</p>
+<p>需求变更要有闸门：变更单写清影响范围（涉及哪些接口、哪些报表、是否影响已验收功能）、工作量、上线窗口，由业务与信息双方签字。没有闸门的项目，最后一定延期，而且延期原因无法归因。</p></div></div>
+  <div class="slide-foot"><span>9 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、需求规格：把形容词换成可执行的句子</div>
+                <div class="compact"><p>需求要条目化，每条有编号、有验收方法、有优先级。优先级只分三档就够：<strong>必须</strong>（不满足则不验收）、<strong>应当</strong>（不满足要说明并折算）、<strong>可选</strong>（本期不做，列入后续）。三档之外再加一个「不做」清单，写清本期明确不做的内容。没有「不做」清单的项目，范围会在一轮轮沟通中悄悄扩大，而预算不变。</p>
+<p>需求评审要有人敢删。可行的机制是设一个「范围守门人」，由业务与信息双方共同指定，任何新增需求必须由他确认是否替换掉一条同等工作量的旧需求。没有这个角色，需求只增不减，最后是全部延期。</p></div></div>
+  <div class="slide-foot"><span>10 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、采购与合同：五条必须写进去的条款</div>
+                <div class="compact dense"><p>系统采购的坑，八成在合同里，而不是在产品里。五条必写：</p>
+<p><strong>数据所有权与导出</strong>。数据归机构，厂商不得用于其他目的；终止合作时须在约定期限内提供完整导出（含结构化数据与附件），格式开放、可验证。</p>
+<p><strong>接口与文档</strong>。接口清单、调用方式、限流、费用、升级兼容承诺。缺这条，二期每接一个系统都要重新谈钱。</p>
+<p><strong>验收标准</strong>。把需求规格里的可验收句子直接写进合同附件，验收按条打勾，不按「整体感觉」。</p>
+<p><strong>源代码托管或退出机制</strong>。定制开发部分应有托管安排（第三方托管、触发条件明确），避免厂商停止服务后系统无法维护。</p>
+<p><strong>运维响应</strong>。分级响应时限（如宕机 30 分钟响应、2 小时恢复），以及未达标的违约责任。只写「7×24 服务」没有意义，要写清什么时候算达标。</p>
+<p>评标时最容易失衡的是把价格权重放得过高。信息系统的总拥有成本里，许可费通常只占三成，接口改造、培训、运维人力、以及未来迁移的成本占大头。只看报价，等于只看了三成。</p></div></div>
+  <div class="slide-foot"><span>11 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、采购与合同：五条必须写进去的条款</div>
+                <div class="compact"><p>评标组织还有一处容易失衡：技术分由单一专家主导，选出「演示最好看」的方案。可行的做法是技术分拆成三块——功能符合性（按需求条目逐条打分）、集成与数据能力（看接口文档与过往案例）、实施与服务（看团队与响应承诺），三块分别打分再合成。</p>
+<p>验收要提前设计，而不是上线前临时凑。最低配置是：验收条目来自需求规格的可验收句子、验收数据来自真实业务而非演示数据、验收人包含使用科室而非只有信息科。三条里第三条最关键——只有信息科参加的验收，验的是「装上了没有」，不是「能不能用」。</p>
+<p>合同还要写一条常被忽略的：<strong>版本升级的兼容义务</strong>。厂商升级版本导致接口失效、报表口径变化、历史数据不可读，责任在谁。不写这条，每次升级都是一次谈判。</p></div></div>
+  <div class="slide-foot"><span>12 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、采购与合同：五条必须写进去的条款</div>
+                <div class="compact"><p>合同里的数据条款要细到可执行，四句话就够：<strong>数据范围</strong>（哪些表、哪些字段，附清单）、<strong>使用目的</strong>（仅限本合同约定的服务，不得用于产品改进或模型训练，除非另行书面同意）、<strong>访问方式</strong>（运维访问须审批、留痕、最小化，禁止批量导出到个人设备）、<strong>终止处置</strong>（终止后多少日内删除、如何提供删除证明）。四句之外再加一句更好：违约的救济方式。没有救济的条款，执行全靠关系。</p>
+<p>采购前要做一次小范围的可行性验证，而不是只看演示。验证三件事：真实数据能不能接进来（至少一个接口打通）、规则能不能被本地配置（不依赖厂商改代码）、医师愿不愿意用（找三五个医师试用一周）。三件事里第三件最容易被跳过，而它决定了上线后的采纳率。</p>
+<p>验证不通过就换方案，比上线后返工便宜一个量级。把验证写进采购流程的机构，项目失败率明显低——不是因为选得准，是因为早发现。</p></div></div>
+  <div class="slide-foot"><span>13 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、CDS 的五个接入点</div>
+                <div class="compact dense"><p>决策支持的效果，取决于它插在医师工作流的哪一步。五个常见接入点，价值与风险完全不同：</p>
+<div class="table-wrap"><table><thead><tr><th>接入点</th><th>触发时机</th><th>合适的形式</th><th>主要风险</th></tr></thead><tbody><tr><td>开立（CPOE）</td><td>选药/选检查时</td><td>默认值、可点选替代、剂量校验</td><td>打断开单，疲劳</td></tr><tr><td>审核（药师）</td><td>医嘱提交后</td><td>拦截 + 建议 + 强制理由</td><td>把判断推给药师</td></tr><tr><td>结果回报</td><td>危急值/异常值产生</td><td>分级提醒、闭环确认</td><td>提醒泛滥，真警报被淹</td></tr><tr><td>病历书写</td><td>书写过程中</td><td>模板、缺项提示、术语补全</td><td>模板化，叙述丢失</td></tr><tr><td>出院</td><td>首页与编码</td><td>主诊断核对、入组预判</td><td>诱导高编</td></tr></tbody></table></div>
+<p>三条工程原则比规则数量更重要：</p>
+<p><strong>能给默认值就不弹窗</strong>。把常用剂量、常用频次做成默认值，医师不改就通过，改了才校验。这比任何提醒都有效，且不打断。</p></div></div>
+  <div class="slide-foot"><span>14 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、CDS 的五个接入点</div>
+                <div class="compact"><p><strong>弹窗必须带可执行动作</strong>。提示「该患者肾功能不全，注意调整剂量」是无效提醒；提示并给出「按 eGFR 计算建议剂量 → 一键替换」才有效。没有动作的提醒，本质是把决策成本转回给医师，而医师已经在赶时间。</p>
+<p><strong>分级而不是全拦</strong>。致命交互（如禁忌）硬拦截，需理由才能越过；重要但不致命（如剂量偏高）软提示，可忽略但记录；一般提示只进汇总，不打断。全部硬拦的系统，上线一周就会被要求关掉。</p>
+<p>一条规则的可维护写法（示意）：</p>
+<div class="codeblock"><div class="codeblock-lang">json</div><pre><code class="lang-json"></code></pre></div></div></div>
+  <div class="slide-foot"><span>15 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、CDS 的五个接入点</div>
+                <div class="compact dense"><p>{
+  &quot;id&quot;: &quot;cds-aki-001&quot;,
+  &quot;trigger&quot;: &quot;medication-order&quot;,
+  &quot;condition&quot;: &quot;patient.eGFR &lt; 30 &amp;&amp; drug.class == 'NSAID'&quot;,
+  &quot;severity&quot;: &quot;hard-stop&quot;,
+  &quot;message&quot;: &quot;eGFR &lt; 30 时使用 NSAIDs 肾损伤风险显著升高&quot;,
+  &quot;actions&quot;: [
+    { &quot;type&quot;: &quot;suggest-alternative&quot;, &quot;value&quot;: &quot;对乙酰氨基酚&quot; },
+    { &quot;type&quot;: &quot;require-reason&quot;, &quot;options&quot;: [&quot;无替代&quot;, &quot;专科会诊同意&quot;] }
+  ],
+  &quot;evidence&quot;: { &quot;source&quot;: &quot;院内镇痛药使用规范&quot;, &quot;version&quot;: &quot;2025-03&quot; },
+  &quot;owner&quot;: &quot;药学部&quot;
+}</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text"></code></pre></div></div></div>
+  <div class="slide-foot"><span>16 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、CDS 的五个接入点</div>
+                <div class="compact"><p>规则要有 <code>evidence</code> 与 <code>owner</code>。没有出处的规则无法被质疑，也就无法被修正；没有责任人的规则会一直留着，因为没人有权删它。规则库还需要冲突检测：两条规则对同一医嘱给出相反建议时，系统必须能发现，而不是让医师在两秒内自己判断。</p>
+<p>告警疲劳要量化，否则只能靠感觉。可用的三个数：<strong>人均每日弹窗数</strong>、<strong>忽略率</strong>、<strong>忽略后仍发生不良事件的比例</strong>。第一个数超过某个水平（经验上人均每日两位数就已偏高），医师就会形成「无脑关闭」的肌肉记忆；第二个数高说明规则与场景不匹配；第三个数是唯一能证明「这条规则确实没用」的证据。</p>
+<p>规则治理要有生命周期：<strong>提出</strong>（谁提、依据什么）、<strong>评审</strong>（药学、临床、医务三方）、<strong>上线</strong>（灰度、观察期）、<strong>复审</strong>（定期看采纳率与结局）、<strong>下线</strong>（明确条件）。五段里最容易缺的是复审与下线，结果规则库只增不减，越老越不敢动。</p></div></div>
+  <div class="slide-foot"><span>17 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、CDS 的五个接入点</div>
+                <div class="compact"><p>规则的优先级要显式排序。两条规则同时对同一医嘱触发时，谁先显示、谁合并、谁抑制，必须有规则；没有优先级，系统会按加载顺序显示，医师看到的是随机结果。</p>
+<p>规则库要有运营组织，不能只由项目组维护。可用安排是三条线：<strong>内容线</strong>（药学、临床、检验各自负责本领域规则的内容与证据）、<strong>平台线</strong>（信息科负责规则引擎、日志与灰度）、<strong>评审线</strong>（医务部门负责上线前的合规审核与下线决策）。三条线各有一名负责人，规则变更有单可查。</p>
+<p>规则的更新频率要与证据更新频率匹配。药品说明书改了、指南更新了，规则必须在约定时限内跟进；跟进不了的，应当先下线而不是继续用旧规则。用旧规则比没有规则更危险——它给出的是有出处的错误建议。</p></div></div>
+  <div class="slide-foot"><span>18 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、实施、迁移与评价</div>
+                <div class="compact dense"><p>上线不是终点，是风险最集中的一天。可控的做法是<strong>灰度</strong>：先一个病区、一周，再扩到全院；同时准备<strong>回滚预案</strong>（旧流程至少保留一个月的可用状态、数据双写或可补录）。没有回滚预案的上线，等于把全院业务押在一次发布上。</p>
+<p>数据迁移分四步，顺序不能颠倒：盘点（有哪些表、多少行、什么质量）、映射（旧字段到新字段，含值域转换）、试迁（全量迁一次，记录耗时与失败）、对账（关键指标迁移前后一致，差异逐条解释）。跳过对账，迁移就是一次不可验证的数据改写。</p>
+<p>评价要同时看过程与结局：</p>
+<ul><li>过程指标：采纳率、忽略率、平均响应时延、告警量/千次医嘱。</li><li>结局指标：目标指标（如取药等候时间）、不良事件、平均住院日、用户满意度。</li><li>反事实：前后对照要有可比性。上线前后病人结构变了、季节性变了，都会让指标变化与系统无关。条件允许时用同期未上线科室作对照，或做中断时间序列分析。</li></ul></div></div>
+  <div class="slide-foot"><span>19 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、实施、迁移与评价</div>
+                <div class="compact"><p>最有价值的评价往往是否定性的：一条规则上线三个月，忽略率 85%，采纳后也没改变结局——那就该下线。规则库的健康度不看条数，看<strong>每条规则是否还有人维护</strong>。</p>
+<p>运维阶段最容易失守的是变更管理。医院系统不允许「随时发版」：白天发版出问题，门诊立刻堵。可行的规则是固定变更窗口（如每周二 22:00–24:00）、变更分级（配置改动 / 小版本 / 大版本，对应不同的审批与回滚准备）、以及每次变更后的 30 分钟观察期。变更单要写清影响范围与回滚步骤，回滚脚本必须被实际演练过——写在文档里没跑过的回滚，等于没有回滚。培训也要算进运维：新功能上线不做 15 分钟的科室现场培训，使用率会在两周内掉回原点。</p>
+<p>培训要按角色分开，不能一场会讲完。医师要的是「三步完成常用操作」，护士要的是「异常情况怎么处理」，药师要的是「审方界面怎么看」，管理者要的是「报表在哪、口径是什么」。一场通用培训的结果是四类人都没学会自己那部分。</p></div></div>
+  <div class="slide-foot"><span>20 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、实施、迁移与评价</div>
+                <div class="compact dense"><p>上线后的支持要有明确窗口：前两周现场驻点、第一个月每日问题清单、第三个月做一次使用复盘。驻点撤得太早，问题会转入私下抱怨；撤得太晚，科室形成依赖，永远学不会。</p>
+<p>评价要设一个「停止条件」：如果上线六个月后关键指标没有改善、且使用率持续下降，就应当启动复盘甚至回退，而不是继续加功能。没有停止条件的项目，会以「再优化一版」的方式无限延长。</p>
+<p>上线后的运维要有一份「谁在用什么」的清单：哪些科室每天用、哪些只在检查时用、哪些已经没人登录。清单每季度更新一次，长期无人使用的模块要考虑下线或改造。不做这份清单的机构，功能只增不减，界面越来越复杂，新用户的学习成本越来越高。</p>
+<p>变更管理要区分三类，审批强度不同：<strong>配置变更</strong>（参数、字典、模板，科室申请、信息科执行）、<strong>小版本</strong>（功能修补，走测试后固定窗口发布）、<strong>大版本</strong>（结构调整，需要业务确认、灰度、回滚预案）。三类混在一起走同一个流程，要么小题大做，要么大题小做。</p></div></div>
+  <div class="slide-foot"><span>21 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、实施、迁移与评价</div>
+                <div class="compact dense"><p>迁移的对账要有三层，逐层收紧：<strong>总量对账</strong>（迁移前后总条数、总金额一致）、<strong>抽样对账</strong>（按科室与时间分层抽，逐字段比对）、<strong>业务对账</strong>（关键报表迁移前后数值一致，差异逐条解释）。三层里第三层最能发现问题，因为它对的是业务看得到的数，而不是技术看得到的行。</p>
+<p>对账差异要有归因分类：数据类型转换、编码映射、历史脏数据、口径变更。四类里只有前三类是可以修的，第四类应当记录并冻结，不能为了「对上」而改历史数据。</p>
+<p>项目结束要有一次「交钥匙」：文档（架构、接口、字典、口径）、账号（管理员权限收回或移交）、预算（运维费落到年度预算）、人（谁接管、谁备份）。四样里最容易被漏的是预算——项目费是一次性的，运维费是长期的，前者结项后后者没有出处，系统就会在两年内退化成没人维护的状态。</p>
+<p>「上工救其萌芽」，决策支持的价值在决策发生之前，而不是在事后追责。判断一条 CDS 是否「上工」，只看一件事：它是否在医师还没做决定时，把一个更好的选项放到了他手边。</p></div></div>
+  <div class="slide-foot"><span>22 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">六、从数据到决策：指标口径、统计报表与挖掘的边界</div>
+                <div class="compact"><p>教材第14章讲卫生信息分析与决策支持。这一层最容易出的错，不是模型不准，是口径不清——数字对不上，后面全是空谈。</p>
+<p><strong>第一层，指标先定分母。</strong> 同一个「住院死亡率」，分母是出院人次还是入院人次，结果能差出一截；「平均住院日」算不算当日出入院，也不一样。可行做法是建一份指标字典：名称、定义、分子、分母、排除项、数据来源、责任人。字典里没有的指标，不上报表。</p>
+<p><strong>第二层，统计报表要能追溯。</strong> 报表制度的三个动作是报送、审核、汇总。审核不是看总数对不对，是抽三五个单位回溯到原始记录——数能对上，才允许汇总。汇总口径要写清「同一指标在不同层级是否允许不同定义」，否则上级的数和下级的数永远打架。</p></div></div>
+  <div class="slide-foot"><span>23 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">六、从数据到决策：指标口径、统计报表与挖掘的边界</div>
+                <div class="compact"><p><strong>第三层，数据挖掘四类任务，各自回答不同问题。</strong> 分类回答「属于哪一类」（如再入院风险高低）；聚类回答「有没有自然分组」（如患者群分型）；关联回答「哪些事一起出现」（如用药组合）；预测回答「接下来会怎样」（如住院天数）。四类都不能回答「为什么」——因果要靠设计（对照、时间序列、干预），不能靠挖掘结果反推。</p>
+<p><strong>第四层，决策支持的证据门槛。</strong> 一条建议要进临床，至少满足三条：能说清来自哪几个字段、在什么人群上验证过、出错时谁来兜。CDS 的接入点（开嘱、审方、报告、随访、管理看板）不同，门槛也不同——越靠近开嘱，越要保守。</p>
+<p>报表制度要防「层层加码」。上级要一张表，中间层为了保险会要三张表，到科室就变成五张。可行的约束是：新增报表必须说明替代或合并了哪张旧表；不能替代的，要说明用途与使用频率。没有这条约束，报表只会越来越多，而没人敢删。</p></div></div>
+  <div class="slide-foot"><span>24 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、从数据到决策：指标口径、统计报表与挖掘的边界</div>
+                <div class="compact dense"><p>数据挖掘的落地要有一个「可执行输出」。分类模型的输出若不是「给谁、在什么时候、做什么」，就只是研究结论；关联规则的输出若不是「提示哪一条、给谁看、允许忽略」，就只是统计发现。两者的区别不在算法，在是否接入了工作流。</p>
+<p>还有一条关于解释性的实践要求：任何一个进入管理决策的模型，都要能回答「如果把某个输入改一点，结论会不会变」。答不出，说明模型是黑箱，只能用于探索，不能用于分配资源。</p>
+<p>决策支持的证据要分级，不同级别对应不同的默认状态：<strong>强证据</strong>（本地验证有效、结局改善明确）可设为默认开启；<strong>中等证据</strong>（有外部研究支持、本地未验证）默认开启但允许关闭并记录；<strong>弱证据</strong>（专家意见、机制推理）默认关闭，由用户主动开启。分级不是学术分类，是产品默认值的依据——把弱证据设成默认开启，就是在制造噪音。</p>
+<p>证据分级还要写复审周期。强证据每年复审，中等证据每两年，弱证据不设复审但要有明确的失效条件（如相关指南更新即失效）。</p></div></div>
+  <div class="slide-foot"><span>25 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、从数据到决策：指标口径、统计报表与挖掘的边界</div>
+                <div class="compact"><p>看板要服务于决策会，而不是替代决策会。可用的设计是每张看板对应一个议题、一个责任人、一个待决事项；看完要有结论（继续、调整、停止）。只展示不决策的看板，三个月后没人打开——因为它不解决任何人的问题。</p>
+<p>看板的更新频率要与决策频率匹配。日更的看板配月度的决策会，中间的数据波动只会制造焦虑；月更的看板配周度的例会，会上只能讨论上个月的事。</p>
+<p>上线后的第一份周报，应当只讲三件事：哪些功能在被使用、哪些问题在重复出现、下周只改哪一处。讲得越多，越说明没有找到重点。</p>
+<p><strong>一句话判据：模型说不清「这条建议来自哪几个字段」，就不该出现在医生面前。</strong></p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>26 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">七、代价与边界</div>
+                <div class="compact"><ul><li>本章的规则条数、忽略率均为<strong>演算设定</strong>，用于说明接入点与疲劳的关系，不代表任何机构的上线数据。</li><li>CDS 规则示例为结构示意，不构成用药建议；任何规则上线前须经药学、临床与医务部门审核，并做本地验证。</li><li>项目管理的「可验收」原则会增加前期工作量，也会拖慢立项速度。这是必要成本：前期省下的两周，通常会在验收时变成两个月。</li><li>CDS 不能替代医师判断，也不能覆盖说明书的法定地位。规则与说明书冲突时，以说明书与院内药事管理规定为准。</li></ul>
+<p><strong>免责声明：</strong> 本章为卫生信息化项目管理与临床决策支持的教学讨论，不构成用药、诊疗或采购建议；具体规则配置与项目实施，须由本机构相应专业部门审核确定。</p></div></div>
+  <div class="slide-foot"><span>27 / 28</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="27">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>28 / 28</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

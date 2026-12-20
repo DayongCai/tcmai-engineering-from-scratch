@@ -1,31 +1,146 @@
 {
   "chapter": "07-y7",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 28,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 11
+      "chars": 21
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 50
+      "chars": 24
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 14
+      "chars": 188
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 119
+      "chars": 177
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 363
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 321
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 324
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 288
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 353
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 125
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 283
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 305
+    },
+    {
+      "n": 13,
+      "segment": 6,
+      "chars": 268
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 256
+    },
+    {
+      "n": 15,
+      "segment": 7,
+      "chars": 327
+    },
+    {
+      "n": 16,
+      "segment": 7,
+      "chars": 326
+    },
+    {
+      "n": 17,
+      "segment": 7,
+      "chars": 300
+    },
+    {
+      "n": 18,
+      "segment": 7,
+      "chars": 376
+    },
+    {
+      "n": 19,
+      "segment": 8,
+      "chars": 398
+    },
+    {
+      "n": 20,
+      "segment": 8,
+      "chars": 375
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 260
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 239
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 387
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 307
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 298
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 314
+    },
+    {
+      "n": 27,
+      "segment": 10,
+      "chars": 334
+    },
+    {
+      "n": 28,
+      "segment": 11,
       "chars": 52
     }
   ]

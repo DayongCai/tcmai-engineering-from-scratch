@@ -1,31 +1,86 @@
 {
   "chapter": "02-shuju-zhibiao",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 16,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 13
+      "chars": 25
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 67
+      "chars": 17
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 16
+      "chars": 159
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 107
+      "chars": 117
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 366
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 82
+    },
+    {
+      "n": 7,
+      "segment": 6,
+      "chars": 391
+    },
+    {
+      "n": 8,
+      "segment": 6,
+      "chars": 76
+    },
+    {
+      "n": 9,
+      "segment": 7,
+      "chars": 364
+    },
+    {
+      "n": 10,
+      "segment": 7,
+      "chars": 57
+    },
+    {
+      "n": 11,
+      "segment": 8,
+      "chars": 362
+    },
+    {
+      "n": 12,
+      "segment": 8,
+      "chars": 186
+    },
+    {
+      "n": 13,
+      "segment": 9,
+      "chars": 328
+    },
+    {
+      "n": 14,
+      "segment": 9,
+      "chars": 238
+    },
+    {
+      "n": 15,
+      "segment": 10,
+      "chars": 394
+    },
+    {
+      "n": 16,
+      "segment": 11,
       "chars": 52
     }
   ]

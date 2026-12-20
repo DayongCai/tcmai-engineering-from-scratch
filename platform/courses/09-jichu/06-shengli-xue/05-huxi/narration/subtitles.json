@@ -2,12 +2,12 @@
   "generatedBy": "platform/pipeline/build_subtitles.js",
   "source": "platform/courses/09-jichu/06-shengli-xue/05-huxi/narration/lesson.json",
   "rule": "语义群 = 段；字幕绝不在段内断开；切换点对齐配音实测时长，不做累计漂移",
-  "cueCount": 10,
+  "cueCount": 11,
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioTotalSeconds": 2622.92,
+  "audioTotalSeconds": 2634.22,
   "estimatedCues": 0,
   "videoSeconds": 2622.858667,
-  "videoMinusNarrationSeconds": -0.061,
+  "videoMinusNarrationSeconds": -11.361,
   "textMatchesNarration": true,
   "mismatches": [],
   "cues": [
@@ -103,13 +103,23 @@
     },
     {
       "n": 10,
-      "role": "disclaimer",
+      "role": "body",
       "start": 2611.62,
       "end": 2622.92,
       "seconds": 11.3,
       "estimated": false,
-      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "text": "上一章（xueye-xunhuan）的核心判据之一是：「由此得到本章第一个判据：遇到任何一个循环现象，先问它改的是压差还是阻力。」。上一章的判据是「先问改的是压差还是阻力」；本章换成同一句式：先问改的是差值，还是面积与距离。",
       "audio": "010.mp3"
+    },
+    {
+      "n": 11,
+      "role": "disclaimer",
+      "start": 2622.92,
+      "end": 2634.22,
+      "seconds": 11.3,
+      "estimated": false,
+      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "audio": "011.mp3"
     }
   ]
 }

@@ -1,31 +1,86 @@
 {
   "chapter": "04-bushu-huidu",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 16,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 13
+      "chars": 23
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 66
+      "chars": 29
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 16
+      "chars": 255
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 118
+      "chars": 132
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 362
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 258
+    },
+    {
+      "n": 7,
+      "segment": 6,
+      "chars": 368
+    },
+    {
+      "n": 8,
+      "segment": 6,
+      "chars": 127
+    },
+    {
+      "n": 9,
+      "segment": 7,
+      "chars": 397
+    },
+    {
+      "n": 10,
+      "segment": 7,
+      "chars": 247
+    },
+    {
+      "n": 11,
+      "segment": 8,
+      "chars": 376
+    },
+    {
+      "n": 12,
+      "segment": 8,
+      "chars": 133
+    },
+    {
+      "n": 13,
+      "segment": 9,
+      "chars": 382
+    },
+    {
+      "n": 14,
+      "segment": 9,
+      "chars": 206
+    },
+    {
+      "n": 15,
+      "segment": 10,
+      "chars": 409
+    },
+    {
+      "n": 16,
+      "segment": 11,
       "chars": 52
     }
   ]

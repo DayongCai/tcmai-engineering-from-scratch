@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 2 章 · 知识组织（第 2 段） · 幻灯片</title>
+<title>第 2 章 · 本体的最底层不该是「学科」，而该是「共祖」 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,207 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 2 章 · 知识组织（第 2 段）</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 2 章 · 本体的最底层不该是「学科」，而该是「共祖」</h1></div>
+  <div class="slide-foot"><span>1 / 29</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《中医知识树·知识组织（第 2 段）》」——教材第2章。本章要回答的是：知识组织（第 2 段）：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「夫道者，上知天文，下知地理，中知人事，可以长久。」——《素问·气交变大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 29</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">知识组织（第 2 段）：本课第 2 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">按院系建本体是最省事的做法：一门课一个枝，谁的内容挂谁下面。可一做就撞上两件事——180 门学科有单元层、89 门只有枝没有叶；源骨架 120 枝，本库 188 枝，差 68。更麻烦的是「辨证论治」这四个字：它在 28 门课里都被讲到，按院系建就要复制 28 份，而 28 份之间迟早会说出 28 种说法。</p></div>
+  <div class="slide-foot"><span>3 / 29</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（知识图谱的判据是「实体—关系—层级」三件套）+ 知识积累（本章 12 单元 1,126 汉字；三辨主 <strong>概念与结构 4</strong>；四位面（章群结构）主 <strong>概念与结构 1126</strong>；引书 <strong>2 部 2 次</strong>；数值类命中 1）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（一门课配一种教材，教材各自成书，跨院系共用的概念被各写一遍，合起来就互相矛盾） + 知识积累（七步法的第一步就是「定范围」，范围定错，后面六步全在补漏洞）</p></div>
+  <div class="slide-foot"><span>4 / 29</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、七步法在中医里怎么落地</div>
+                <div class="compact dense"><p>本体工程有一套被反复验证的流程，通称七步法。它的价值不在步骤本身，而在于每一步都必须产出一个可检查的东西；中医领域落地时，这七步的对象都很具体：</p>
+<div class="table-wrap"><table><thead><tr><th>步</th><th>动作</th><th>中医对象</th><th>产出物</th></tr></thead><tbody><tr><td>①</td><td>定领域与范围</td><td>「证候—方剂」子领域，还是全部</td><td>范围声明（含明确不做的部分）</td></tr><tr><td>②</td><td>复用现有本体</td><td>ICD-11 第 26 章 TM1、WHO 传统医学术语表、国标证名表</td><td>复用清单 + 不采用的理由</td></tr><tr><td>③</td><td>列举重要术语</td><td>证名、症名、方名、药名、穴名</td><td>术语表（带出处）</td></tr><tr><td>④</td><td>定义类与层级</td><td>证候类、症状类、方剂类、药材类</td><td><code>is-a</code> 树</td></tr><tr><td>⑤</td><td>定义属性与关系</td><td><code>manifests_as</code>、<code>disease_is</code>、<code>composed_of</code></td><td>谓词表（含定义域/值域）</td></tr><tr><td>⑥</td><td>定义约束</td><td>「一证至少一主症」「一味药至多三归经」</td><td>可校验的规则</td></tr><tr><td>⑦</td><td>实例化与评估</td><td>103 个病证单元的填充</td><td>校验报告 + 未解项清单</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>5 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、七步法在中医里怎么落地</div>
+                <div class="compact"><p>第②步最容易被跳过，也最不该跳过。中医术语的标准化成果已经不少：ICD-11 为传统医学单设章节，WHO 有传统医学术语表，国内有中医病证分类与代码。这些表不是「参考资料」，而是<strong>上游身份源</strong>——能复用就必须复用，否则自己造的名永远对不上别人的码。第⑥步则是七步法里最容易被写成空话的一步：约束若不能被执行，它就不是约束，只是一句期望。</p>
+<h3 id="每一步都要能交出一份-可检查-的东西">每一步都要能交出一份「可检查」的东西</h3>
+<p>七步法真正的门槛不在「做没做」，而在「交出来的东西能不能被下一个人核对」。把每步常见的空话与可检查的替代物并排放，差别一目了然：</p></div></div>
+  <div class="slide-foot"><span>6 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、七步法在中医里怎么落地</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>步</th><th>容易交成的空话</th><th>可检查的替代物</th></tr></thead><tbody><tr><td>①</td><td>「做一个中医本体」</td><td>一段范围声明，写清纳入与<strong>明确不做</strong>的部分</td></tr><tr><td>②</td><td>「参考了国际标准」</td><td>复用清单：哪张表、哪一版、哪些没采用及理由</td></tr><tr><td>③</td><td>「术语都整理了」</td><td>术语表，每条带出处（书名 + 篇名或标准条号）</td></tr><tr><td>④</td><td>「分好了类」</td><td>一棵 <code>is-a</code> 树，每个类有唯一定义句</td></tr><tr><td>⑤</td><td>「关系也建了」</td><td>谓词表，每词有定义域与值域</td></tr><tr><td>⑥</td><td>「加了约束」</td><td>可在数据上跑的校验规则，违例即报错</td></tr><tr><td>⑦</td><td>「填了实例」</td><td>校验报告 + 未解项清单（不是「基本完成」）</td></tr></tbody></table></div>
+<p>这张表最有用的一列是「明确不做」。范围声明若只写做什么，谁都可以往里加东西，最后本体变成一个什么都装的口袋；写清不做，才有拒绝的底气。<strong>本体的边界靠「不做清单」守，不靠「做什么」守。</strong></p>
+<h3 id="七步不是瀑布-是要能回头的环">七步不是瀑布，是要能回头的环</h3></div></div>
+  <div class="slide-foot"><span>7 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、七步法在中医里怎么落地</div>
+                <div class="compact"><p>七步常被当成一条流水线，其实第⑥步的约束一旦落下，往往会逼着回改第④步的类或第⑤步的谓词。例如「一证至少一主症」这条约束，一旦执行，就会发现某些证根本没有主症字段可填——这时要么回第③步补术语，要么回第④步承认这是一种「有证名无证候内容」的类。把七步当成一次走完的瀑布，等于假定第一遍就想清楚了全部；真实项目里，第⑥步是发现前面漏洞的探针。</p>
+<p>所以工程上的正确顺序是「先跑一遍，再按违例回改」，而不是「每步做到完美才进下一步」。<strong>约束越早落下越好，因为它让后面的漏洞暴露得越早、越便宜。</strong></p></div></div>
+  <div class="slide-foot"><span>8 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、须层：判据是「不能从任何单一教材导出」</div>
+                <div class="compact dense"><p>最底层叫「须」——草木的须根，不从属于任何一根枝条，却给全株输送养分。中医知识树把这一层定为六项：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">象数阴阳 · 五行生克 · 精气神形 · 天人相应 · 藏象经络 · 恒动整体</code></pre></div>
+<p>六项的共同点不是「重要」，而是<strong>无法归给某一门课</strong>。阴阳学说在《中医基础理论》里讲，也在《医古文》《中国医学史》《各家学说》里讲；把它挂到基础理论下面，其余几门课引用它时就变成了「跨枝引用」，理由还得逐条编。挂到须层则一次解决：所有枝都可以向须引，而须不从属于任何枝。</p>
+<p>由此得到一条准入判据，值得背下来：<strong>凡不能从任何单一学科教材导出的「共祖」知识，才配入须。</strong> 反过来用这条判据筛，能筛掉大部分想当然的候选——「体质学说」看着很基础，但它有明确的教材归属（中医体质学），所以它进枝不进须；「治未病」没有独立教材支撑其方法论地位，却统摄全部临床学科，所以它进根。</p></div></div>
+  <div class="slide-foot"><span>9 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、须层：判据是「不能从任何单一教材导出」</div>
+                <div class="compact dense"><p>须层的数量刻意保持很小（6 项）。原因很实际：越靠上的层被引用得越多，改动一次的波及面越大。六项之外的候选一律先放概念丛，等它真的被三个以上院系引用，再议升级。</p>
+<h3 id="判据怎么用-把候选一个个筛掉">判据怎么用：把候选一个个筛掉</h3>
+<p>「不能从任何单一教材导出」是一条能动手的筛子，不是一句评语。把候选逐个过筛，结果会让人意外：</p>
+<div class="table-wrap"><table><thead><tr><th>候选</th><th>为何不满足须的判据</th><th>该去哪</th></tr></thead><tbody><tr><td>体质学说</td><td>有独立教材承担其主体内容</td><td>进枝，不升须</td></tr><tr><td>治未病</td><td>没有独立教材支撑其方法论地位，却统摄全部临床</td><td>进根（G4）</td></tr><tr><td>阴阳学说</td><td>多门课都讲、无单科能独占</td><td>进须</td></tr><tr><td>四诊</td><td>诊断学有主体章节，但多科引用</td><td>概念丛 + 诊断学枝</td></tr><tr><td>病机十九条</td><td>依附《素问》原文，是内容不是根基</td><td>进枝</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>10 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、须层：判据是「不能从任何单一教材导出」</div>
+                <div class="compact dense"><p>读这张表要抓住一条：<strong>入须的依据是「无处安放」，不是「重要」。</strong> 重要但能安放的概念（体质学说）进枝；不重要却无处安放的概念也未必入须（要看它是否统摄全学科）。把「重要」当入须标准，须层会迅速膨胀成一个荣誉榜，而荣誉榜没有结构意义。</p>
+<h3 id="须层与-公理-的差别">须层与「公理」的差别</h3>
+<p>须不是公理，根才是公理。须是「共同祖先」，它只回答「这条知识从哪片土壤长出来」，不再往下推出具体命题；根是「可操作的原则」，它能推出约束与流程。二者的判据不同：</p>
+<ul><li>须问的是「它能不能被某门课独占」——不能，则入须。</li><li>根问的是「它能不能推出可执行的临床原则」——能，则入根。</li></ul>
+<p>把须当根用，会把「象数阴阳」这种背景性的世界观硬拽成一条可执行规则，结果只能造出空泛的推导；把根当须用，又会让「辨证论治」失去它作为操作公理的地位，退化成一个挂在树顶的名词。<strong>须提供土壤，根提供方向，两者不能互相顶替。</strong></p></div></div>
+  <div class="slide-foot"><span>11 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、根层：四条公理，与两类「非从属」的边</div>
+                <div class="compact dense"><p>须之上是「根」，四条核心公理：</p>
+<ul><li><strong>G1 整体观念</strong>：人是有机整体，人与自然、社会相统一。</li><li><strong>G2 辨证论治</strong>：辨证求因、审因论治——中医临床的操作系统。</li><li><strong>G3 恒动平衡</strong>：阴平阳秘，以平为期。</li><li><strong>G4 治未病</strong>：未病先防、既病防变、瘥后防复。</li></ul>
+<p>须到根不是从属关系，而是「滋养」；根到干也不是从属，而是「支撑」。这两种语义必须各建一类边，否则「阴阳是整体观念的父亲」这种荒谬的层级会悄悄成立：</p>
+<div class="table-wrap"><table><thead><tr><th>边</th><th>方向</th><th>语义</th><th>条数</th></tr></thead><tbody><tr><td><code>nourish</code></td><td>须 → 根</td><td>这个哲学根基喂养了哪条公理</td><td>按实际引用，如「象数阴阳」滋养 G1、G2</td></tr><tr><td><code>spine</code></td><td>根 → 干</td><td>四条公理共同支撑每个院系域</td><td>4 × 域数（源 8 域 = 32，本库 9 院系 = 36）</td></tr></tbody></table></div>
+<p><code>spine</code> 的条数是可算的，因此它是最好用的结构自检项：域数一改，条数必须跟着变，没变就是漏建。这类「能算出来的边数」比任何文档描述都可靠。</p></div></div>
+  <div class="slide-foot"><span>12 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、根层：四条公理，与两类「非从属」的边</div>
+                <div class="compact"><p>根层还有一件容易被忽略的事：它并非永远不变。温病学说兴起后，卫气营血与三焦成为与六经并列的辨证主线，这套东西放不进任何单一院系的枝，只能上升到根层容纳；扶阳学派对「恒动平衡」的强调，也是对 G3 的一次重读。所以根层要设计成<strong>可版本化的常量区</strong>：改动后重跑构建器，全树跟着更新，校验全绿才发布。若把根层当成人手一份的表格，第一次学术演进就会分叉。</p>
+<h3 id="两类非从属边的方向为什么是固定的">两类非从属边的方向为什么是固定的</h3>
+<p><code>nourish</code> 只能须 → 根，<code>spine</code> 只能根 → 干，方向不能反转。方向一旦双向，就退化成一张无向的相关图，而相关图无法回答「谁支撑谁」——问它「整体观念是不是也需要阴阳来喂养」，它会答「有关」，但答不出「哪一方是源头」。方向固定之后，两个可算的性质才成立：</p></div></div>
+  <div class="slide-foot"><span>13 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、根层：四条公理，与两类「非从属」的边</div>
+                <div class="compact"><ul><li><strong>可达性与层级距离可算。</strong> 从任一枝往上，路径必然经过干、根，最后落到某几条须；这条路径给出了该学科的知识血统。</li><li><strong>被引用次数可统计。</strong> 一个须被多少条 <code>nourish</code> 指着，就是它支撑面的大小；这个数过大，说明它被当成了万能借口，需要回查是不是有更具体的中层更能承担。</li></ul>
+<h3 id="spine-的条数是最好用的结构自检"><code>spine</code> 的条数是最好用的结构自检</h3>
+<p><code>spine</code> 条数 = 公理数 × 域数，是一个能当场复算的恒等式。域数从 8 变到 9，条数就必须从 32 变到 36；若重跑后条数没变，不用看别的，一定是某一步漏建了。</p>
+<p>这类「能算出来的边数」之所以比文档描述可靠，是因为它不依赖任何人的记忆与自觉。文档会说「已经覆盖全部院系」，而条数不会撒谎：它要么等于 4 × 域数，要么不等于。<strong>凡是能被复算的量，就该拿它当门禁；凡是只能靠人声称的，就该降级为待核。</strong></p></div></div>
+  <div class="slide-foot"><span>14 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、干与枝：两个 120 的巧合，和 68 的差额</div>
+                <div class="compact dense"><p>干层对应院系，枝层对应学科，规则只有一句：<strong>一门课 = 一种教材</strong>。这条规则的用途是防膨胀——不许把一章升格成学科，也不许把平台的工程服务（检索、编码、生成）冒充成学科，后者只能以「技能挂点」或「概念丛」的身份降格接入。</p>
+<p>真正的麻烦在数字上。源骨架给了八个院系的学科分布：</p>
+<div class="table-wrap"><table><thead><tr><th>域</th><th>院系</th><th>学科数</th></tr></thead><tbody><tr><td>D01</td><td>中医学院</td><td>28</td></tr><tr><td>D02</td><td>中药学院</td><td>20</td></tr><tr><td>D03</td><td>针灸学院</td><td>12</td></tr><tr><td>D04</td><td>推拿学院</td><td>10</td></tr><tr><td>D05</td><td>骨伤学院</td><td>12</td></tr><tr><td>D06</td><td>五官口腔学院</td><td>10</td></tr><tr><td>D07</td><td>中医智能学院</td><td>14</td></tr><tr><td>D08</td><td>中医管理学院</td><td>14</td></tr><tr><td></td><td><strong>合计</strong></td><td><strong>120</strong></td></tr></tbody></table></div>
+<p>本库也是 120 门学科，但分布是九院系 × 每系十余门的不均齐口径，且比源多出护理（27 门）与基础（17 门）两域、把推拿并入针灸。于是：<strong>总数两端一致（120），域的个数与每域的学科数都不一致，枝数差 68。</strong></p></div></div>
+  <div class="slide-foot"><span>15 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、干与枝：两个 120 的巧合，和 68 的差额</div>
+                <div class="compact dense"><p>这一处最值得学的是处理方式——<strong>不静默对齐</strong>。差额被逐条写进对照表（哪一域对应哪一系、为什么多、为什么少），标注为分歧项而不自动改号。理由很硬：源体系的 <code>D##-S##</code> 位次是它自己的排序，不能从本库的院系表反推；一旦按「看起来合理」改了号，就把猜测写成了数据，此后所有引用都建在猜测上。</p>
+<h3 id="差额记账要记到-字段-一级">差额记账要记到「字段」一级</h3>
+<p>「差 68」只是一个总数，总数下面必须能逐项落账，否则它仍然是一句无法核对的断言。分歧项要记到字段一级，每一项四个栏位：来源口径、本库口径、差额原因、处理决定。</p>
+<div class="table-wrap"><table><thead><tr><th>分歧来源</th><th>来源说法</th><th>本库说法</th><th>处理</th></tr></thead><tbody><tr><td>护理是否独立成院</td><td>无独立院系</td><td>护理单列一域</td><td>标注并入方式，不改源号</td></tr><tr><td>基础课程归属</td><td>并入中医学院</td><td>单列基础域</td><td>记录归属差，保留两套号</td></tr><tr><td>推拿与针灸关系</td><td>分设两院</td><td>推拿并入针灸</td><td>记录，不反推源位次</td></tr><tr><td>学科计数方式</td><td>按教材分</td><td>按课程分</td><td>声明口径差，不做合计替代</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>16 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、干与枝：两个 120 的巧合，和 68 的差额</div>
+                <div class="compact dense"><p>四个栏位缺一不可。只记「差 68」而不记「为什么差、怎么处理」，下一个人要么重新推一遍、要么直接相信一个来源不明的数字。<strong>分歧不可怕，可怕的是分歧被抹平成一句「已对齐」。</strong></p>
+<h3 id="学科的口径-一门课-一种教材-一根枝">学科的口径：一门课 = 一种教材 = 一根枝</h3>
+<p>「门课」「学科」「教材」三个词在日常里常被混用，在树里必须钉死。一根枝对应的不是「一个研究方向」，也不是「平台的一个模块」，而是「一门以某教材为依据、可被独立讲授的课」。三条推论：</p>
+<ul><li>同一门课换了教材版本，仍是同一根枝（版本记在枝上，不新建枝）。</li><li>一个研究方向没有独立教材，只能挂到某根枝下做叶，不能自成枝。</li><li>平台的检索、编码、生成服务不是学科，只能以「技能挂点」接入，不能升成枝。</li></ul>
+<p>把这三条钉死，树的规模就不会随「谁想多要一块地盘」而膨胀。中医知识树的分枝混乱，很多时候不是学术争议，而是口径没定死——<strong>口径一松，枝就疯长。</strong></p>
+<h3 id="干层的域-不等于现实的行政院系">干层的域，不等于现实的行政院系</h3></div></div>
+  <div class="slide-foot"><span>17 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、干与枝：两个 120 的巧合，和 68 的差额</div>
+                <div class="compact"><p>干层用「域」而不用「院系」，是一个刻意的抽象。现实中的院系会合并、拆分、改名，而知识结构相对稳定；若干层直接照搬行政建制，一次机构调整就会让整棵树的位置编码全部失效。所以干层只承诺「这是一种知识域」，不承诺「它对应某个具体的行政单位」。两者的对应关系可以维护成一张附带表，随组织变动改表，而树本身不动。</p>
+<p>这条抽象还有一个好处：同一知识域可以让多个院系共同维护，而不必争「它归谁」。行政归属是管理问题，知识归属是结构问题，把两者绑在一起，任何一次编制调整都会变成一次本体改版。<strong>树描述知识怎么长，管理描述谁来种，两件事分开记，各自都稳。</strong> 当一次机构改革来临时，只要改那张附带对应表，树的编码与引用一条都不用动，这正是把「会变的东西」与「不变的东西」分层存储带来的实在收益。</p></div></div>
+  <div class="slide-foot"><span>18 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、从文字到图：先修依赖、编码映射与技能挂点</div>
+                <div class="compact"><p>枝建好之后，树上还缺三样东西，它们都不是从属边，却决定了树能不能用。</p>
+<p><strong>先修依赖。</strong> 教材规范里写明每门课的先修要求（诊断学要求先修基础理论，方剂学要求先修中药学）。这些散落在 Markdown 里的句子可以解析成 <code>prerequisite</code> 有向边，于是树骨架之外多出一张先修依赖图。有了它，两件事立刻可做：拓扑排序给出合理修读顺序；环检测发现「A 先修 B、B 又先修 A」这类排课事故。这类错误人工审核很难发现，因为两门课通常分属不同院系、不同学期。</p>
+<p><strong>编码映射。</strong> 教材四级目录（篇·章·节·目）与树五级点分编码要能互查，否则「这门课的第 3 章」和「这棵树上的哪个枝」永远对不上。映射不是把两套编号强行相等，而是维护一张双向对照表，并允许一对多（一个章节可能落两片叶，比如「四诊」这一章同时讲采集与判断）。</p></div></div>
+  <div class="slide-foot"><span>19 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、从文字到图：先修依赖、编码映射与技能挂点</div>
+                <div class="compact dense"><p><strong>技能挂点。</strong> 教育技能声明自己服务的学科或教材号，构建器据此生成 <code>skill_bind</code> 边，把技能挂到对应枝上。这一步的收益是「覆盖缺口」变得可查：哪些枝上没有任何技能，一查就是清单。缺口清单比覆盖率百分比有用得多，因为它直接指向要补的东西。</p>
+<h3 id="覆盖缺口怎么读-比覆盖率更有用">覆盖缺口怎么读，比覆盖率更有用</h3>
+<p>覆盖率是一个百分比，它告诉你「整体大概到什么程度」，却藏住了「哪里最空」。缺口清单反过来：它直接列出「没有任何挂载的枝」，让补建有了先后。读缺口要分三种，处理方式各不相同：</p>
+<ul><li><strong>结构性空枝</strong>：该学科本来就没有可拆的叶（如某些只做综述的课程）——标 <code>leafStatus: pending-source</code>，不硬造叶。</li><li><strong>待补空枝</strong>：有教材但尚未抽取——列入补建队列，按学科规模排序。</li><li><strong>错放空枝</strong>：内容被错挂到了别的枝上——回查归并记录，而不是简单补叶。</li></ul></div></div>
+  <div class="slide-foot"><span>20 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、从文字到图：先修依赖、编码映射与技能挂点</div>
+                <div class="compact"><p>三种空枝若被一视同仁地当成「还没做」，补建就会平均用力，最该先补的反而排到后面。<strong>缺口清单的价值在于分类，不在于计数；分类一错，清单就退化成一张待办总数。</strong></p>
+<h3 id="审校流程-三道关-各拦一类错">审校流程：三道关，各拦一类错</h3>
+<p>本体的质量不能靠「某位专家看过」，要靠流程把不同类错误分层拦下。三道关的职责不重叠：</p>
+<ol><li><strong>构建器关（机器）</strong>：结构约束——父唯一、无孤儿、编码非空、边端点存在。这类错误能量化，机器必拦，拦不住就不许发布。</li><li><strong>规则关（脚本）</strong>：语义约束——别名须在来源里字面出现、跨层引用须带理由、<code>derives_from</code> 不得成环。机器能查的语义规则，写进脚本反复跑。</li><li><strong>人工抽检关（人）</strong>：判断约束——归并是否合理、概念丛准入是否够格、学派归属是否误吸。这些需要读懂内容，只能抽检，抽检比例与记录要留痕。</li></ol></div></div>
+  <div class="slide-foot"><span>21 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、从文字到图：先修依赖、编码映射与技能挂点</div>
+                <div class="compact"><p>三道关的顺序不能换。先机器、再规则、最后人工，是因为越便宜、越可重复的检查越该靠前；若反过来先上人工，人会把大量时间耗在机器一秒就能查出的结构错上，真正的语义判断反而草草了事。<strong>审校不是「多找几个人看」，而是把错误按「可判定性」分层，各用最省的方式拦。</strong></p>
+<p>最后是叶的抽取，也就是把教材目录变成 2,489 片章节叶的过程。这一步的难点不在算法而在<strong>容错</strong>：不同学科规范用了至少四种排版——编号列表、Markdown 表格、<code>&amp;lt;br&amp;gt;</code> 拼接的单元格、代码围栏——构建器必须逐一识别，抽不到就告警而非中断。告警的处理方式是回源修排版，而不是在生成物上手工补一行：<strong>生成物一旦被手改，下一次重跑就把它抹掉了，而且没人会知道曾经改过什么。</strong></p>
+<p>还要交代两条与层级正交的轴，否则这棵树只教得出「体系」，教不出「史」。</p></div></div>
+  <div class="slide-foot"><span>22 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、从文字到图：先修依赖、编码映射与技能挂点</div>
+                <div class="compact"><p>第一条是<strong>朝代轴</strong>。每个有出处的叶带 <code>firstAttested</code>（首见于哪本书哪一篇）与 <code>dynasty</code>，另建 <code>derives_from</code> 边表示源流。这三样允许回答「这个说法最早出现在什么时代、从谁那里来」，而且是纯属性与边，不新增任何树层——因为同一条文可能被两个朝代重述，一旦为朝代建层，节点立刻重复。历史视图只做投影：按朝代筛一批叶，不改叶本身。</p>
+<p>第二条是<strong>学派轴</strong>。学派不建节点，建<strong>簇文件</strong>：记录它占据了哪些叶，叶上留反查字段。现有八个学派可直接接，各有明确主张——河间主「六气皆从火化」、从正主汗吐下三法、东垣重内伤脾胃、丹溪言「阳常有余阴常不足」、景岳重真阴、天士立卫气营血、清任主气虚血瘀、锡纯倡衷中参西。这里有个必须写死的判据：<strong>词频只作召回，不作归属。</strong> 若按术语命中统计，「火」字会把凡提火的叶全吸进河间簇；正确做法是同时要求「主张句」与「方证族」命中，否则簇不是学派，只是关键词分组。</p></div></div>
+  <div class="slide-foot"><span>23 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、从文字到图：先修依赖、编码映射与技能挂点</div>
+                <div class="compact dense"><h3 id="同义异名在根层与枝层各归谁管">同义异名在根层与枝层各归谁管</h3>
+<p>同一个概念在不同教材有不同叫法，本体不能假装只有一个名字。处理分两层，避免把「命名问题」与「结构问题」搅在一起：</p>
+<ul><li><strong>根层与须层：用首选名 + 别名做受控词表。</strong> 「辨证论治」在不同书里也叫「辨证施治」，二者登记为同一节点，别名只作检索入口。若某别名被另一概念（如「辨证分型」）当首选名用，则视为同名多义，单独登记，不合并。</li><li><strong>枝层与叶层：异名随叶走，不随枝走。</strong> 一门课的写法差异记在叶的 <code>aliases[]</code>，不能靠「别名相同」把两根枝合并。枝的合并只取决于「是不是同一门以同一教材为依据的课」，与名字像不像无关。</li></ul>
+<p>这条分工对应一句判据：<strong>名字相近不能作为结构合并的依据，只能作为检索召回的线索。</strong> 把相似度当合并依据，是本体工程里最常见的越界——它会把「肝阳上亢」与「肝火上炎」这种临床有别、字面相近的证并成一个，而合并一旦发生，下游再也无法把它们分开。</p>
+<h3 id="版本与演化-根层的改动要能整树重跑">版本与演化：根层的改动要能整树重跑</h3></div></div>
+  <div class="slide-foot"><span>24 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、从文字到图：先修依赖、编码映射与技能挂点</div>
+                <div class="compact dense"><p>本体不是一次建成、永久不动的。教材改版、标准更新、学科重组都会推动演化。演化若靠手工改生成物，第一次分叉就再也合不回来。可执行的纪律有三条：</p>
+<ul><li><strong>根层与须层是「参数区」，不是「数据区」。</strong> 改它们等于改常量，必须重跑构建器、对全树重新求值，校验全绿才发布。</li><li><strong>叶与边的演进带版本标记。</strong> 每片叶标 <code>since</code>（从哪版起存在），每条边标 <code>revised_at</code>；改而不删，让旧引用仍能追溯。</li><li><strong>命名变更走别名，不走改名删除。</strong> 首选名可以变，旧名进 <code>aliases[]</code> 并标 <code>deprecated</code>，这样基于旧名的查询不会突然全部落空。</li></ul>
+<p>版本化的意义不是「留一份历史好看」，而是让「它为什么变成现在这样」可回答。<strong>只保留当前态的本体，等于把审计能力丢给了下一个接手的团队。</strong></p>
+<h3 id="与向量检索-规则引擎各接一条线">与向量检索、规则引擎各接一条线</h3>
+<p>本体建好之后要被两类系统消费，接口必须分清楚，否则两者会互相污染。</p></div></div>
+  <div class="slide-foot"><span>25 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、从文字到图：先修依赖、编码映射与技能挂点</div>
+                <div class="compact dense"><p><strong>对向量检索</strong>：本体只提供「叶 → 文本」，即把首选名、别名、定义拼成一段可嵌入的文本，检索命中后再用叶 id 回挂位置。本体不负责相似度计算，也不把「向量近邻」写回成新的从属边——<strong>检索只召回，不裁决归属。</strong></p>
+<p><strong>对规则引擎</strong>：本体提供「节点 + 边」，规则在其上跑断言。适合交由规则引擎把关的有三类：树的结构约束（父唯一、无孤儿）、编码与位次约束（非空、连续）、跨层约束（如「一证至少一主症」）。规则的产出是违例清单，不是对数据的直接改写——<strong>规则只报告不合规，不替人做修订。</strong></p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">ontology.leafText(id)      → 文本（供 embed）
+search(embed(text), k)     → [叶 id]（回挂位置，不改本体）
+rules.check(ontology)      → [{rule, node, message}]（只报告）
+ontology.rebuild(params)   → 新快照（根层改动后整树重跑）</code></pre></div></div></div>
+  <div class="slide-foot"><span>26 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、从文字到图：先修依赖、编码映射与技能挂点</div>
+                <div class="compact"><p>四条接口的边界与本章开头呼应：<strong>本体定义结构与身份，向量负责召回，规则负责把关，谁都不替谁拍板。</strong> 一旦让规则去改数据、让检索去定归属，本体就会在无人察觉的情况下漂移。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>27 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><ul><li><strong>枝在、叶空是常态。</strong> 现有 180 门学科有单元层，另有 89 门只有枝没有叶。这类枝必须显式标 <code>leafStatus: pending-source</code>，而不是看起来和满枝一样——图中「空枝」与「满了的枝」若在数据结构上无法区分，任何统计都会失真。</li><li><strong>须层六项是摘录，不是全集。</strong> 源资料对 L0–L3 只给了名称与数量，没有给完整的语义定义；本章对六须的释义属于教学性解释，不声称是源资料的原文。</li><li><strong>域数与枝数的分歧不做裁定。</strong> 8 域/120 枝与 9 院系/188 枝并存，改任何一边都是结构变更，须先有明确决策；本章只记录差额与原因。</li><li>本章不评价任何学科的教学质量，也不涉及具体病证判断。</li></ul>
+<p><strong>免责声明：</strong> 本章为知识组织与本体工程讨论，不构成诊断、辨证或治疗建议；一切临床判断以现行规范与执业医师意见为准。</p></div></div>
+  <div class="slide-foot"><span>28 / 29</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="28">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>29 / 29</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

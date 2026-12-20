@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 4 章 · 特征、降维与表征 · 幻灯片</title>
+<title>第 4 章 · 特征是压缩，压缩必须留下判据 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,215 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 4 章 · 特征、降维与表征</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 4 章 · 特征是压缩，压缩必须留下判据</h1></div>
+  <div class="slide-foot"><span>1 / 33</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·特征、降维与表征》」——教材第4章。本章要回答的是：特征、降维与表征：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「言者所以在意，得意而忘言。」——《庄子·外物》</blockquote></div>
+  <div class="slide-foot"><span>2 / 33</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">特征、降维与表征：本课第 4 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">舌象 1,200 万像素压成 30 维手工特征，压缩比约 4×10⁵；脉图 6,000 点压成 12 维，压缩比 500；语音 48 万采样点压成 20 维，压缩比 2.4×10⁴。压得越狠，越省算力，也越容易把判据压没。麻烦在于<strong>这个错误不会报错</strong>：特征表照样生成，模型照样训练，指标只是悄悄低一截。等到换一批数据才发现，原来是当初选的 30 维里没有一维在描述舌苔的厚薄。</p></div>
+  <div class="slide-foot"><span>3 / 33</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（多模态的判据不是「数据多」，是「多出来的一模态带来了可测量的增益」）+ 知识积累（本章 14 单元 12,322 汉字；三辨主 <strong>表征与融合 151</strong>；四位面（章群结构）主 <strong>表征与网络 12322</strong>；引书 <strong>1 部 1 次</strong>；数值类命中 12）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（多模态的数据量差四个数量级，不压缩则算力与存储都撑不住，而临床可接受的推理时延只有秒级）+ 知识积累（特征设计的判据是「可复算 + 与判读术语可对应」，不是「看起来像那么回事」；降维方法各自回答不同问题，选错的代价是把要保留的方向当噪声扔掉）</p></div>
+  <div class="slide-foot"><span>4 / 33</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、手工特征有三种语法</div>
+                <div class="compact dense"><p>同一路信号，可以写出三族互不替代的特征。</p>
+<div class="table-wrap"><table><thead><tr><th>族</th><th>语法</th><th>舌象例</th><th>脉图例</th><th>语音例</th></tr></thead><tbody><tr><td>形态/几何</td><td>面积、比值、曲率</td><td>舌体胖瘦指数、齿痕数</td><td>主波幅、重搏波幅比 b/a</td><td>共振峰带宽</td></tr><tr><td>时频</td><td>频谱、小波、包络</td><td>舌质纹理能量</td><td>谐波能量占比</td><td>MFCC、HNR</td></tr><tr><td>统计</td><td>分位、峰度、熵</td><td>Lab 通道直方图</td><td>周期间变异 CV</td><td>jitter / shimmer</td></tr></tbody></table></div>
+<p>形态族最贴近判读语言。「齿痕数」三个字，医师一听就懂，也大致能复现；而「纹理能量的小波系数均值」谁也说不清它对应什么。这就是形态族的价值：<strong>它可以被审计</strong>。一个特征如果说不清「它大意味着什么」，它就只配进模型，不配进报告。</p>
+<p>时频族判别力强，但解释性弱，且对预处理参数敏感——换一个滤波器，MFCC 的第一维就变。所以时频特征必须与预处理版本绑定。</p></div></div>
+  <div class="slide-foot"><span>5 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、手工特征有三种语法</div>
+                <div class="compact dense"><p>统计族最稳定，跨设备迁移最好，但信息量最低。它的正确用法是作为「兜底特征」：当设备差异大到无法校准时，统计族往往还能保住一部分判别力。</p>
+<p>三族的关系不是「谁更高级」，而是「谁回答哪个问题」。形态族回答「这个形态像不像书上说的那个」；时频族回答「这段信号的能量怎么分布」；统计族回答「这个量在这批人里处于什么位置」。同一个判读，可能同时需要三种回答。例如判断「舌体胖大」，形态族给胖瘦指数，时频族给边缘的纹理能量，统计族给该指数在人群中的分位。三者缺一，判读就少一个维度。</p>
+<div class="table-wrap"><table><thead><tr><th>特征族</th><th>回答的问题</th><th>可审计性</th><th>跨设备稳定性</th><th>对预处理敏感度</th></tr></thead><tbody><tr><td>形态/几何</td><td>像不像书上那个形态</td><td>高</td><td>中</td><td>中</td></tr><tr><td>时频</td><td>能量如何分布</td><td>低</td><td>低</td><td>高</td></tr><tr><td>统计</td><td>在人群中处于什么位置</td><td>中</td><td>高</td><td>低</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>6 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、手工特征有三种语法</div>
+                <div class="compact"><p>还有一个常被忽略的第四族：<strong>关系特征</strong>。它不描述单路信号，而描述两路之间的关系，比如「舌色 a\* 与脉率的相关」「语音能量与问诊气虚项的对应」。这类特征只有在多模态里才有意义，也最接近「四诊合参」的实质。代价是它依赖两路同时可用，缺一路就算不出来。工程上要把关系特征单独归一类，标明它的依赖条件，而不是混进单模态特征表里，否则缺模态时会静默地算出错误的关系值。</p>
+<p>三族特征的「语法」还决定了它们能被怎样组合。形态族之间可以相加相除（胖瘦指数就是一个比值），时频族之间可以拼接成向量，统计族之间可以比较分位。但跨族直接相加往往没有意义：把「齿痕数」和「MFCC 第一维」相加，得到的数不对应任何判读概念。可行的组合是「同族内聚合、跨族分层」——同族内可以合并出一个有名字的指标，跨族则各自保留、在模型层加权。把这一点想清楚，能避免造出一堆「看起来高级、实际无法解释」的混合特征。</p></div></div>
+  <div class="slide-foot"><span>7 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、手工特征有三种语法</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>组合方式</th><th>是否可行</th><th>例子</th><th>风险</th></tr></thead><tbody><tr><td>同族相加/相除</td><td>可行</td><td>胖瘦指数 = 长/宽</td><td>需有判读含义</td></tr><tr><td>同族拼接</td><td>可行</td><td>多个 MFCC 维</td><td>维度膨胀</td></tr><tr><td>跨族相加</td><td>不可行</td><td>齿痕数 + 频谱能量</td><td>无判读含义</td></tr><tr><td>跨族分层加权</td><td>可行</td><td>形态分 + 时频分</td><td>权重需标定</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>8 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、降维：三种方法回答三个不同问题</div>
+                <div class="compact dense"><p>看到「降维」就上 PCA，是多模态项目最常见的偷懒。三种方法的提问完全不同：</p>
+<p><strong>PCA 问：数据在哪个方向上变化最大？</strong> 它不看标签，只看方差。方差大的方向未必判别有用——光照变化在舌象里方差极大，但它是噪声。PCA 在多模态上的另一个问题是它默认各维同尺度，未标准化时会被量纲大的通道主导。</p>
+<p><strong>PLS 问：哪个方向同时让 X 的变化与 Y 的变化最大？</strong> 它是有监督的，因此能保住判别方向。代价是容易过拟合，尤其在 n &lt; p 的时候（300 例、30 维还算安全，300 例、300 维就很危险）。</p>
+<p><strong>CCA 问：两组变量之间，哪一对投影的相关性最高？</strong> 它是<strong>跨模态</strong>的工具，专门用来找两个模态的共享成分：</p>
+<span class="math-block"><span class="math-op">max</span><sub>u,v</sub> <span class="math-op">corr</span>(uᵀ X, vᵀ Z)  <span class="math-text">s.t.</span> ‖u‖=‖v‖=1</span>
+<p>解由广义特征值问题给出，前几个特征向量就是「共享子空间」的基。CCA 在多模态里的用途有三个：</p></div></div>
+  <div class="slide-foot"><span>9 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、降维：三种方法回答三个不同问题</div>
+                <div class="compact dense"><ol><li><strong>找共享表征</strong>：舌象与脉图共享的那部分变异，往往是整体状态（虚实、寒热）而非局部病位。</li><li><strong>做模态对齐</strong>：把两个模态投影到同一空间后，样本之间的距离才可比（第 6 章的对齐会用到）。</li><li><strong>做缺失补全</strong>：已知一路，用 CCA 的回归关系估另一路——但要记住，这只是条件期望，不是真实测量。</li></ol>
+<p>CCA 有一个陷阱：当维度接近样本量时，它的相关系数会虚高（哪怕两组数据完全无关，也能找到相关系数 0.9 的方向）。所以必须用<strong>正则化 CCA</strong> 或先降维再 CCA，并在留出集上验证。</p>
+<p>三种方法的差别可以压缩成一句话：PCA 看「数据自己怎么变」，PLS 看「数据怎么变才能预测标签」，CCA 看「两组数据怎么变才互相对应」。选错方法的典型后果是：用 PCA 降维后判别方向被方差大的噪声挤掉；用 PLS 在样本少时过拟合；用 CCA 在维度接近样本量时得到虚高相关。三者都不是「更强」，而是「回答不同问题」。</p></div></div>
+  <div class="slide-foot"><span>10 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、降维：三种方法回答三个不同问题</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>方法</th><th>是否用标签</th><th>是否跨模态</th><th>典型用途</th><th>主要风险</th></tr></thead><tbody><tr><td>PCA</td><td>否</td><td>否</td><td>单模态压缩、去相关</td><td>方差大≠判别有用</td></tr><tr><td>PLS</td><td>是</td><td>否</td><td>有监督降维</td><td>n &lt; p 时过拟合</td></tr><tr><td>CCA</td><td>否</td><td>是</td><td>找共享子空间、对齐</td><td>高维虚高相关</td></tr><tr><td>正则化 CCA</td><td>否</td><td>是</td><td>小样本跨模态</td><td>正则强度需调</td></tr></tbody></table></div>
+<p>降维还有一个「顺序」问题：先标准化再降维，与先降维再标准化，结果不同。标准化依赖各维的尺度，若先降维，主成分已经混合了不同尺度的量，再标准化就失去了意义。正确顺序是「先按物理含义处理尺度，再降维」。而「按物理含义处理尺度」本身又分两种情况：绝对量保留原值，相对量才标准化（见下一节）。所以降维不是第一步，而是尺度处理之后的一步。</p></div></div>
+  <div class="slide-foot"><span>11 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、降维：三种方法回答三个不同问题</div>
+                <div class="compact"><p>降维的「可解释性代价」也要提前算。PCA 的主成分是原始特征的线性组合，组合系数往往正负混杂，很难用一个临床概念命名；PLS 的成分虽与标签相关，但同样难以逐维解释；CCA 的共享子空间更是抽象。若判读要求「每个维度都能对应一个术语」，那么降维本身就与这个要求冲突，此时宁可少降维、多保留可命名的特征，也不要用一个「性能略高但说不清」的成分替代。降维是为了控制维度，不是为了消灭可解释性，两者要平衡。</p>
+<p>CCA 的具体用法还值得补一句「投影后怎么用」。得到共享子空间后，通常有两种用法：一是把两路分别投影到共享空间，再在该空间里做后续任务（如分类、聚类）；二是把共享成分作为新特征，与各自的私有成分拼在一起。前者强调「共同的那部分」，适合做状态层面的整体判读；后者保留「共同 + 私有」，适合既要整体又要局部的场景。两种用法的取舍，取决于判读问题是「找共性」还是「既看共性也看差异」。把它们混为一谈，往往会把「模态特有的信息」误当成噪声扔掉。</p></div></div>
+  <div class="slide-foot"><span>12 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、尺度不齐：三个必须处理的差异</div>
+                <div class="compact dense"><p>多模态特征拼成一张表之前，有三处不齐：</p>
+<div class="table-wrap"><table><thead><tr><th>差异</th><th>表现</th><th>处理</th><th>处理的代价</th></tr></thead><tbody><tr><td>量纲</td><td>脉图幅值 10³ Pa，舌色 a\* 在 0–60</td><td>标准化（z-score / 稳健缩放）</td><td>丢失绝对幅值信息</td></tr><tr><td>维度</td><td>30 : 12 : 20 : 40</td><td>分块加权或先各自降维</td><td>权重引入人工偏好</td></tr><tr><td>噪声水平</td><td>语音 SNR 30 dB，脉图 20 dB</td><td>加权或误差变量模型</td><td>权重要估准才行</td></tr></tbody></table></div>
+<p>第一行最容易做错。舌色的 a\* 是绝对量，正常范围大致 20–45，超出就是异常；一旦 z-score，「a\* = 50」这个绝对信息就没了，只剩「比这批人平均红多少」。若这批人里有一半是红舌病人，标准化会把红舌变成「正常」。</p>
+<p>结论：<strong>绝对量不做全局标准化，相对量才做</strong>。舌色、脉率、体温这类有生理参考区间的量，应保留原值并用参考区间做截断或分段；纹理能量、频谱斜率这类无量纲量，才适合 z-score。</p></div></div>
+  <div class="slide-foot"><span>13 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、尺度不齐：三个必须处理的差异</div>
+                <div class="compact dense"><p>第三行的噪声差异常被忽略。语音特征的信噪比高，脉图低，若直接拼接，模型会过度依赖语音；而在真实门诊，语音恰恰是最容易缺失的一路。正确做法是<strong>按模态可靠性加权</strong>，或在训练时对高噪声模态做更强的扰动（第 6 章的模态丢弃就是这个思路的极端形式）。</p>
+<p>把「绝对量」与「相对量」的界线画清楚，需要回到判读本身：这个量的「大」有没有独立的临床含义？若「大」本身就意味着某证，它是绝对量，标准化会毁掉判读；若「大」只是「相对这批人偏大」，它是相对量，标准化反而有助于比较。舌色 a\* 属于前者，纹理能量属于后者。同一张特征表里两类混在一起，标准化就必须分列处理，不能一刀切。</p>
+<div class="table-wrap"><table><thead><tr><th>量</th><th>类型</th><th>是否有参考区间</th><th>处理方式</th></tr></thead><tbody><tr><td>舌色 a\*</td><td>绝对量</td><td>有（约 20–45）</td><td>保留原值 + 区间编码</td></tr><tr><td>脉率</td><td>绝对量</td><td>有</td><td>保留原值</td></tr><tr><td>纹理能量</td><td>相对量</td><td>无</td><td>z-score</td></tr><tr><td>频谱斜率</td><td>相对量</td><td>无</td><td>z-score</td></tr><tr><td>周期间变异</td><td>相对量</td><td>弱</td><td>稳健缩放</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>14 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、尺度不齐：三个必须处理的差异</div>
+                <div class="compact"><p>尺度处理还有一个「跨批次」的问题：即使同一台设备，不同批次的特征分布也可能漂移。若用全量数据估计标准化参数，测试集的信息就泄漏进了训练。正确做法是在每一折交叉验证内部，只用训练折估计均值与方差，再作用到验证折。这个细节在小样本多模态里尤其重要，因为标准差本身估计就不稳，全量估计会让指标虚高。</p>
+<p>维度的「权重」是第三处尺度问题的延伸。四路特征拼成一张表后，即使各自标准化，维度多的那一路仍会在距离计算中占更大权重——30 维的舌象特征与 12 维的脉图特征拼在一起，欧氏距离会被舌象主导。这不是因为舌象更重要，而是因为它维数多。可行做法是「按模态分块加权」：先算每一路内部的子距离，再按先验权重合成总距离。权重从哪来？可以来自单模态的判别力，也可以来自采集可靠性，但必须显式设定并报告，不能默认「维度多就权重大」。</p></div></div>
+  <div class="slide-foot"><span>15 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、尺度不齐：三个必须处理的差异</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>不齐类型</th><th>默认行为的偏差</th><th>显式处理</th><th>报告要求</th></tr></thead><tbody><tr><td>量纲</td><td>大幅值通道主导</td><td>分类型标准化</td><td>写清哪些标准化</td></tr><tr><td>维度</td><td>多维模态主导</td><td>分块加权</td><td>写清权重来源</td></tr><tr><td>噪声</td><td>低噪模态主导</td><td>可靠性加权</td><td>写清噪声估计</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>16 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、特征库：定义、版本、可复算</div>
+                <div class="compact dense"><p>特征一旦超过二十个，就必须建库，否则三个月后没人说得清第 17 维是什么。</p>
+<p>一个可用的特征库条目至少包含：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">feature_id         tongue.lab.a_mean
+definition         ROI 内 a* 通道的算术均值（含反光掩蔽）
+inputs             tongue_image@v3 + colormatrix@v2 + roi_mask@v4
+params             {&quot;mask_dilate&quot;: 2, &quot;clip_percentile&quot;: [1, 99]}
+owner / reviewer   提出人 / 复核人
+unit / range       dimensionless / 18–55（演算设定的人群范围）
+ref_version        对应的判读术语版本（淡红/红/绛）</code></pre></div>
+<p>三处是硬要求：</p></div></div>
+  <div class="slide-foot"><span>17 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、特征库：定义、版本、可复算</div>
+                <div class="compact"><ul><li><strong><code>inputs</code> 带版本</strong>。同一个定义，换了 ROI 算法，数值就变。不带版本的特征库等于没有库。</li><li><strong><code>params</code> 写全</strong>。掩蔽的膨胀核大小、截断分位，都会改变结果。</li><li><strong><code>ref_version</code></strong>。特征要能对上当时的判读术语版本；术语改版（比如「淡红」的界从 a\*=30 调到 32）之后，旧特征的参考区间就失效了。</li></ul>
+<p>可复算性是特征库的真正门槛：给定原始数据与全部版本号，任何人应能重算出同一个数（浮点误差之外）。做不到这一点的特征，在多中心研究里就是不可用的。</p></div></div>
+  <div class="slide-foot"><span>18 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、特征库：定义、版本、可复算</div>
+                <div class="compact dense"><p>特征库还有两个常被忽略的字段：<strong>失效条件</strong>与<strong>替代方案</strong>。「失效条件」写清这个特征在什么情况下不可信，比如「反光面积超过 10% 时不可用」「设备色温偏离标准超过 500 K 时需重标定」。「替代方案」写清主特征不可用时用哪个兜底，比如 a\* 均值不可用时退到 a\* 中位数。这两个字段看起来是文档工作，实际是部署时的救命稻草——当系统在真实场景里遇到异常输入，有没有兜底路径，决定了它是「降级输出」还是「崩溃」。</p>
+<div class="table-wrap"><table><thead><tr><th>字段</th><th>作用</th><th>缺失后果</th></tr></thead><tbody><tr><td>feature_id</td><td>唯一定位</td><td>无法引用、无法追溯</td></tr><tr><td>inputs + 版本</td><td>复算前提</td><td>同名特征数值不同</td></tr><tr><td>params</td><td>复算细节</td><td>差一点就差很多</td></tr><tr><td>ref_version</td><td>对齐判读术语</td><td>参考区间过期</td></tr><tr><td>失效条件</td><td>标明不可用场景</td><td>异常时静默出错</td></tr><tr><td>替代方案</td><td>兜底路径</td><td>异常时无路可退</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>19 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、特征库：定义、版本、可复算</div>
+                <div class="compact"><p>特征库的另一个作用是「防止重复造轮子」。多模态项目里，同一个人在不同时间、不同人之间，很容易重复实现同一个特征，而两次实现的细节不同，数值就对不上。有了特征库，新特征先查库，能复用就复用，不能复用才新建，并在库里登记「为什么现有特征不够用」。这一步能显著减少「同名不同值」的混乱。</p>
+<p>可复算性还可以用一个简单的测试来验证：随机抽十条原始数据，让另一个人按特征库的 <code>definition + inputs + params</code> 重算，看是否与库里的值一致。若不一致，说明某个字段没写全，或者实现与文档不符。这个测试很便宜，却能把「看起来完备」的特征库打回原形。</p></div></div>
+  <div class="slide-foot"><span>20 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、特征库：定义、版本、可复算</div>
+                <div class="compact"><p>特征库还要处理「废弃」这件事。一个特征被更好的版本替代后，旧版本不能直接删，因为历史模型、历史报告、历史论文都引用它。可行的做法是「标记废弃、保留可算」：在库里把它标为 deprecated，写清替代者与废弃日期，但保留其定义与版本，使旧结果仍可复现。直接删掉旧特征，等于让历史结果失去复算依据，这在需要追溯的医疗场景里是不可接受的。</p>
+<div class="table-wrap"><table><thead><tr><th>生命周期</th><th>库里的状态</th><th>是否仍可算</th><th>用途</th></tr></thead><tbody><tr><td>试用</td><td>draft</td><td>是</td><td>内部评估</td></tr><tr><td>在用</td><td>active</td><td>是</td><td>建模与报告</td></tr><tr><td>替代</td><td>deprecated</td><td>是（保留定义）</td><td>复现历史</td></tr><tr><td>移除</td><td>removed</td><td>否</td><td>仅留元数据</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>21 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、什么时候该学表征，什么时候该设计特征</div>
+                <div class="compact dense"><p>这不是一道立场题，是一道成本题。</p>
+<div class="table-wrap"><table><thead><tr><th>条件</th><th>建议</th><th>理由</th></tr></thead><tbody><tr><td>样本 &lt; 500，模态 ≥ 3</td><td>手工特征 + 简单模型</td><td>参数少，可解释，易审计</td></tr><tr><td>样本 500–5,000，单一模态为主</td><td>预训练编码器 + 微调</td><td>数据够撑住一部分参数</td></tr><tr><td>样本 &gt; 10⁴，多模态齐全</td><td>端到端或对比学习</td><td>数据能覆盖模态间的联合分布</td></tr><tr><td>需要向医师解释每条输出</td><td>手工特征 + 稀疏模型</td><td>表征的注意力图不算解释</td></tr><tr><td>需要跨机构迁移</td><td>手工 + 域适应</td><td>手工特征对设备差异更稳</td></tr></tbody></table></div>
+<p>表格最后两行最容易被违反。一个在 300 例上训练的端到端融合网络，即便留出集指标不错，也无法回答「这个病人为什么被判为气虚」——它只能给出一张热力图，而热力图不等于理由。</p>
+<p>反过来，手工特征也不是万能。舌象的纹理、语音的韵律，人工设计的特征往往抓不住；这时学表征是必要的，但必须配合足够大的样本或强先验（第 8 章的知识注入就是先验的一种）。</p></div></div>
+  <div class="slide-foot"><span>22 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、什么时候该学表征，什么时候该设计特征</div>
+                <div class="compact dense"><p>一个折中的工程做法：<strong>双轨</strong>。手工特征走一条可解释的轻模型，学习表征走一条强模型，两条在决策层合并；当两者分歧大时输出「建议复核」。这比单轨更贵，但它是目前唯一能同时满足性能与可审计性的结构。</p>
+<p>双轨的价值不只在「兼顾」，还在「互相校验」。若两条轨在大多数样本上一致、只在少数样本上分歧，那么分歧的样本往往是边界病例，值得人工复核；若两条轨大面积分歧，说明其中一条出了问题，可能是特征版本错了，也可能是模型退化了。单轨系统没有这种内部对照，出了问题只能等外部指标报警。所以双轨不只是「两条腿走路」，它本身就是一个运行时的自检机制。</p>
+<div class="table-wrap"><table><thead><tr><th>结构</th><th>性能</th><th>可解释</th><th>成本</th><th>适用</th></tr></thead><tbody><tr><td>纯手工 + 轻模型</td><td>中</td><td>高</td><td>低</td><td>小样本、需审计</td></tr><tr><td>纯端到端</td><td>高（数据足）</td><td>低</td><td>高</td><td>大样本、追性能</td></tr><tr><td>双轨 + 分歧复核</td><td>中高</td><td>中高</td><td>中高</td><td>临床部署、需自检</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>23 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、什么时候该学表征，什么时候该设计特征</div>
+                <div class="compact"><p>选择结构时还要考虑「推理时延」。临床可接受的时延通常是秒级，端到端大模型在嵌入式设备上可能跑不动，而手工特征 + 轻模型几乎实时。这不是说端到端不好，而是说「能不能在目标硬件上跑起来」是选型的第一道门槛，过了这道门槛才谈性能与解释。很多在离线数据上很漂亮的模型，到了床边设备上因为跑不动而被弃用，问题不在模型，而在选型时没把时延算进去。</p>
+<p>还有一条「数据增长后的再评估」原则。今天选手工特征，是因为样本少；明天样本涨到一万，端到端可能反超。所以特征方案不是一次定终身，而应随样本量重新评估。工程上可以每隔一段时间用当前数据重跑一次「手工 vs 表征」的对比，若表征明显胜出且可解释性能接受，再迁移。把选型当成一个持续问题，而不是一次会议的决定，能避免「三年前选对了、现在落后了」的困境。</p></div></div>
+  <div class="slide-foot"><span>24 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、什么时候该学表征，什么时候该设计特征</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>阶段</th><th>样本量</th><th>推荐结构</th><th>复核触发</th></tr></thead><tbody><tr><td>早期</td><td>&lt; 500</td><td>手工 + 轻模型</td><td>每次新增 200 例</td></tr><tr><td>中期</td><td>500–5,000</td><td>预训练 + 微调</td><td>每年复核</td></tr><tr><td>成熟</td><td>&gt; 10⁴</td><td>端到端 / 对比学习</td><td>设备或人群变化时</td></tr></tbody></table></div>
+<p>双轨的「合并规则」也需要写清。两条轨各自输出一个分数，合并方式可以是加权平均、取较高者、或「分歧即复核」。三种规则对应三种风险偏好：加权平均稳但可能两边都不够；取较高者激进但容易误报；分歧即复核保守但会增加人工负担。临床场景通常选第三种，因为它把「不确定」显式交给医师，而不是让系统替医师拍板。规则一旦定下，就要在报告里写明，并且不能随批次悄悄改——否则同一系统在不同时间给出不同风格的建议，使用者会失去信任。</p>
+<div class="table-wrap"><table><thead><tr><th>合并规则</th><th>行为</th><th>风险偏好</th><th>适用</th></tr></thead><tbody><tr><td>加权平均</td><td>两轨分数平均</td><td>中性</td><td>一般场景</td></tr><tr><td>取较高</td><td>两轨取大</td><td>激进</td><td>筛查、少漏诊</td></tr><tr><td>分歧复核</td><td>差异大时转人工</td><td>保守</td><td>临床辅助</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>25 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、样本量能给多少维</div>
+                <div class="compact dense"><p>特征越多越好是错的。线性模型有一个粗糙但好用的经验：每个特征至少对应 10 个样本（<span class="math">n≥10p</span>）。演算设定 300 例，则特征上限约 30 维；四路各 20 维拼起来是 80 维，已经超了两倍多。</p>
+<p>超了怎么办，有三条路：</p>
+<div class="table-wrap"><table><thead><tr><th>做法</th><th>机制</th><th>代价</th></tr></thead><tbody><tr><td>先各自降维再拼接</td><td>每路压到 5–8 维</td><td>丢失模态内细节</td></tr><tr><td>正则化（L1 / 弹性网）</td><td>让权重稀疏，等效减维</td><td>相关特征会被随机保留一个</td></tr><tr><td>分层建模</td><td>每路单独建模，决策层合并</td><td>学不到跨模态交互</td></tr></tbody></table></div>
+<p>第一条最常用，但要注意「降到几维」不能拍脑袋。可行做法是看<strong>累计解释方差</strong>与<strong>留出集性能</strong>两条曲线：降到性能开始下降的那一维之前一档。演算设定：舌象从 30 维降到 8 维时 AUROC 从 0.78 掉到 0.76，降 3 维，可以接受；再降到 3 维就掉到 0.68，不行。</p></div></div>
+  <div class="slide-foot"><span>26 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、样本量能给多少维</div>
+                <div class="compact dense"><p>第二条有个陷阱：L1 在高度相关的特征里会随机保留一个。舌象的 a\* 均值与 a\* 中位数相关性 0.97，L1 可能留下中位数而丢掉均值——两者在临床上含义不同（均值受反光影响，中位数更稳），随机选择会破坏解释性。做法是先按临床含义合并相关特征（保留更稳的那个），再上正则。</p>
+<p>第三条常被忽略，但在多模态里往往最合适：既然四路数据的物理意义不同，为什么一定要拼成一张表？分层建模（每路一个子模型，决策层合并）在样本量有限时反而更稳，这与第 6 章的晚期融合是同一个道理。</p>
+<p>样本量规则还有一层「有效样本」的修正。<span class="math">n≥10p</span> 里的 <span class="math">n</span> 是有效样本，不是记录数。若同一患者有多次记录，且记录之间高度相关，那么有效样本约等于患者数，而不是记录数。演算设定：300 条记录来自 120 位患者，那么按 <span class="math">n≥10p</span> 算，特征上限应从 30 维降到 12 维，而不是沿用 30 维。把记录数当样本数，是小样本多模态里最常见的高估来源，也是「指标看着还行、换批数据就崩」的常见原因。</p></div></div>
+  <div class="slide-foot"><span>27 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、样本量能给多少维</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>样本口径</th><th>数值</th><th>允许维数（10p 规则）</th><th>说明</th></tr></thead><tbody><tr><td>记录数</td><td>300</td><td>30</td><td>高估，记录间相关</td></tr><tr><td>患者数</td><td>120</td><td>12</td><td>更接近有效样本</td></tr><tr><td>独立事件数</td><td>视设计</td><td>视设计</td><td>需按研究问题定</td></tr></tbody></table></div>
+<p>另一种常被忽略的降维思路是「按判读任务分表」。不是把四路 80 维拼成一张大表，而是按「寒热」「虚实」「病位」分别建三张小表，每张只放与该判读相关的特征。这样每张表的维数低、样本量相对充足，模型也更容易解释。代价是同一份数据要重复建多张表，存储与维护成本上升；但换来的是每个判读都有独立、可控的特征集，而不是被一张大表里的噪声维拖累。多模态的复杂性不该用「一张大表」硬扛，而该用「按任务拆分」化解。</p></div></div>
+  <div class="slide-foot"><span>28 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、样本量能给多少维</div>
+                <div class="compact"><p>样本量不足时，还有一种「借力」的做法：用公开数据或邻近任务预训练特征提取器，把学到的表示迁移过来，只在小样本上训练最后的判别层。这与第 5 章的表征学习是同一件事的两面——这里强调的是「特征层的迁移」，即用别处学到的表示替代手工特征，从而在有限样本下获得更强的表达力。代价是迁移来的表示未必对齐中医判读，需要在小样本上验证它是否真的保留了相关方向。若验证不过，宁可用简单的手工特征，也不要硬套一个「看起来更强」的预训练模型。</p>
+<div class="table-wrap"><table><thead><tr><th>场景</th><th>特征策略</th><th>理由</th></tr></thead><tbody><tr><td>样本少、需解释</td><td>手工 + 按任务分表</td><td>维数可控、可命名</td></tr><tr><td>样本少、有邻近任务</td><td>迁移特征 + 轻判别层</td><td>借用外部表示</td></tr><tr><td>样本足、多模态齐</td><td>端到端或对比学习</td><td>覆盖联合分布</td></tr><tr><td>需跨机构</td><td>手工 + 域适应</td><td>对设备差异稳</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>29 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、样本量能给多少维</div>
+                <div class="compact"><p>最后要把「样本量」和「判读粒度」一起考虑。同样 300 例，做「寒热二分」和做「十二证型分类」是不同的难度：前者每类样本多、边界少，后者每类样本少、边界多。所以「能给多少维」不是一个绝对数，而要结合判读的类别数。类别多时，除了降维，还要考虑合并相邻类别、或改用层次分类，先把大类分对，再在类内细分。把「维数」与「类别数」放在一张账上算，才不会出现「模型能跑、但每个类都学不准」的局面。</p>
+<p>一句话收束本章：特征工程的门槛不在「会不会算」，而在「算完说不说得清」。一个特征若能被复算、能被命名、能被审计，它就有资格留在表里；说不清来路、说不清含义、说不清失效条件的特征，即便指标好看，也只是给未来的返工埋雷。压缩不可避免，但压缩必须留下判据，这是多模态从「能跑」走向「可用」的分水岭。</p></div></div>
+  <div class="slide-foot"><span>30 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">六、样本量能给多少维</div>
+                <div class="compact"><p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>31 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章的压缩比（4×10⁵、500、2.4×10⁴）、特征维数（30/12/20/40）、样本量分档（500/5,000/10⁴）、a\* 范围（18–55）与相关系数 0.9 均为<strong>演算设定</strong>，用于说明量级与取舍，不对应任何实测特征集。</li><li>手工特征的「可解释」是有限度的：一个特征可命名，不等于它的判别机制清楚；特征重要性也不等于因果。</li><li>CCA 的共享子空间只在<strong>线性</strong>假设下成立；非线性共享结构需用核 CCA 或对比学习，本章未展开。</li><li>本章不推荐任何具体特征提取库或算法实现；特征选择须在留出集上验证，且报告须披露预处理与特征版本。</li></ul>
+<p><strong>免责声明：</strong> 本章为多模态特征工程与降维方法的教学讨论，不构成任何疾病的诊断依据；基于特征的判读结论须由具备资质的人员结合四诊整体信息作出。</p></div></div>
+  <div class="slide-foot"><span>32 / 33</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="32">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>33 / 33</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

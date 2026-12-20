@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 18 章 · 公共管理中的智能技术应用与AI教学平台 · 幻灯片</title>
+<title>第 18 章 · 智能系统能替代判断的搬运，替代不了判断的承担 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,178 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 18 章 · 公共管理中的智能技术应用与AI教学平台</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 18 章 · 智能系统能替代判断的搬运，替代不了判断的承担</h1></div>
+  <div class="slide-foot"><span>1 / 30</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《公共管理学·公共管理中的智能技术应用与AI教》」——教材第18章。本章要回答的是：公共管理中的智能技术应用与AI教学平台：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「臣之所好者道也，进乎技矣。」——《庄子·养生主》</blockquote></div>
+  <div class="slide-foot"><span>2 / 30</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">公共管理中的智能技术应用与AI教学平台：本课第 18 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">某市政务热线引入智能分拨，工单自动派发准确率 82%，其余 18% 需人工改派；单件平均办理时长从 4.6 天降到 3.1 天，但重复来电率上升 5 个百分点（演算设定）。分拨快了，问题没解决，群众又打了一次——时长指标改善，是因为计时在第一次答复就结束了。同一年，某医学院的智能教学平台承担了四成理论答疑，学生满意度 91%，临床带教老师却发现学生提问的质量下降：不是不会问，是习惯了先问系统、再动脑。两个案例指向同一件事：智能技术提升的是<strong>信息流动速度</strong>，而公共管理与教学里最难的部分，是<strong>谁为判断负责</strong>。</p></div>
+  <div class="slide-foot"><span>3 / 30</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（公共管理的判据是「谁授权、对谁负责、怎么评」三问，答不上就不是公共管理）+ 知识积累（本章 10 单元 12,825 汉字；三辨主 <strong>绩效与评价 104</strong>；四位面（章群结构）主 <strong>治理与专题 12825</strong>；引书 <strong>23 部 28 次</strong>；数值类命中 43）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（事务量与响应时限同时收紧，人力增长受限，技术成为唯一可快速扩张的产能；同时公众已按商业服务的响应速度形成期待）+ 知识积累（智能技术的讨论多在「能力」层面——模型能做什么、准确率多少——缺少对「决定权归属」「可解释与可复核」「教学中的认知替代」的分析，学生能说出算法原理，答不出「这个决定出错谁签字」）</p></div>
+  <div class="slide-foot"><span>4 / 30</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、技术站在三个位置，位置决定责任</div>
+                <div class="compact dense"><p>公共部门引入智能技术，实际发生的只有三件事，责任差别很大。</p>
+<p><strong>搬运。</strong> 把信息从一处移到另一处：证照核验、材料预填、工单分派、档案检索。这一层替代的是<strong>体力与查找</strong>，判断仍由人做。风险主要是错误传导（错一次，后面全错），可以通过抽检与纠错通道控制。</p>
+<p><strong>初筛。</strong> 从大量对象中挑出需要人看的少数：风险预警、异常检测、优先级排序。这一层替代的是<strong>注意力分配</strong>，判断被「框定」——人只看系统挑出来的部分。风险在于漏筛：被系统判定为正常的对象，通常不会再有人看。这是智能技术最危险的位置，因为<strong>错误是静默的</strong>。</p>
+<p><strong>起草。</strong> 生成文本、方案、答复初稿。这一层替代的是<strong>表达劳动</strong>，判断仍由人做，但人的判断会被草稿锚定——改一份现成的文本，比从零写更容易接受其中的框架与措辞。</p>
+<p>三个位置的管理要求完全不同：搬运层要防错传，初筛层要防漏筛，起草层要防锚定。把它们当成一件事来管（比如统一要求「人工复核」），等于三层都没管住。</p></div></div>
+  <div class="slide-foot"><span>5 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、技术站在三个位置，位置决定责任</div>
+                <div class="compact"><p><strong>判断系统站在哪个位置，只需要问一个问题：它是否改变了「谁看什么」。</strong> 若答案是「没改变，只是更快了」，那是搬运。若是「改变了——原本人看全部，现在人只看它挑出来的」，那是初筛。若是「改变了——原本人从零写，现在人在它写的基础上改」，那是起草。这一问比看技术架构有用得多，因为它直接指向责任配置：位置决定了错误的形态，错误的形态决定了该配什么防线。</p></div></div>
+  <div class="slide-foot"><span>6 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、技术站在三个位置，位置决定责任</div>
+                <div class="compact"><p><strong>搬运层的错误传导有四种典型路径，防线各不相同。</strong> 一是<strong>源头错</strong>：核验时读取的字段本身就错，后面全错；防线是核验环节要能回看原始记录。二是<strong>映射错</strong>：把 A 系统的「1」当成 B 系统的「已完成」，实际含义不同；防线是代码表与映射表要有版本。三是<strong>时序错</strong>：用旧快照覆盖新状态；防线是写入前比对时间戳。四是<strong>截断错</strong>：字段长度不够，把「不予许可」截成「不予」；防线是异常字符与长度校验。四种都不是模型能力问题，而是接口问题——因此搬运层的投入应当主要在<strong>校验与回溯</strong>，而不在模型升级。</p></div></div>
+  <div class="slide-foot"><span>7 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、技术站在三个位置，位置决定责任</div>
+                <div class="compact"><p><strong>初筛层的漏筛有三种，只有第一种能被指标发现。</strong> 一是<strong>数据缺失型</strong>：对象在系统里没有记录，模型对它只能给出无意义的判断；这类可以通过「缺失率」发现。二是<strong>边界模糊型</strong>：处在判定阈值附近的对象，模型输出不稳定，换一个版本就换一个结论；这类要通过「阈值邻域的复核率」发现。三是<strong>分布外型</strong>：出现了训练数据里没有的情形（新业态、新病种、新骗术），模型仍会给一个看起来正常的分数；这类<strong>没有任何指标能自动发现</strong>，只能靠人在前端反馈「这个案子很奇怪」。三种之中，第三种的后果最严重，因为它的错误看起来完全正常——因此初筛系统必须配一条<strong>前端拒收通道</strong>：一线可以标记「本件不应由系统判定」，并且这个标记要进模型评估，而不只是进个案处理。</p></div></div>
+  <div class="slide-foot"><span>8 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、技术站在三个位置，位置决定责任</div>
+                <div class="compact"><p><strong>起草层的锚定有三种表现，都会降低判断质量。</strong> 一是<strong>框架锚定</strong>：接受了草稿的分类框架，于是后续分析都在这个框架内进行。二是<strong>措辞锚定</strong>：沿用了草稿的表述，包括其中不准确的部分。三是<strong>完备性错觉</strong>：草稿看起来完整，于是不再检查它漏了什么。三种之中，第三种最危险，因为「看起来完整」正是起草层的主要价值，也正是它的主要风险。可行的对策是<strong>先写后比</strong>：要求经办人先写出自己的要点，再打开草稿对照差异；顺序颠倒（先看草稿）会显著削弱这一防线。</p></div></div>
+  <div class="slide-foot"><span>9 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、技术站在三个位置，位置决定责任</div>
+                <div class="compact"><p><strong>还有第四个位置，正在出现，责任最重：代理。</strong> 系统不只是建议，而是<strong>直接执行动作</strong>——发起流程、发出通知、扣划资金、调整排班。它与前三层的区别在于，错误已经发生，而不只是建议错了。对这一层，最低要求是三条：<strong>动作可撤销</strong>（在约定时间内可回滚）、<strong>动作有上限</strong>（单次与累计的额度、范围）、<strong>动作有观察者</strong>（每一次执行都有人能看到并叫停）。三条缺一条，代理就不该上线——因为它的错误不再停留在纸面上。</p></div></div>
+  <div class="slide-foot"><span>10 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、行政场景的四个前提</div>
+                <div class="compact dense"><p>不是所有场景都适合引入智能系统。四个前提同时成立，才谈得上用。</p>
+<p><strong>数据可用。</strong> 不是「有数据」，是数据完整、口径一致、覆盖目标人群。若某类对象在系统里根本没有记录，模型对他们的判断就是随机的——而这类人往往正是最需要服务的。</p>
+<p><strong>可解释。</strong> 系统要能说出「为什么」。不必解释到数学细节，但必须能指出关键因素，且这些因素在业务上说得通。无法解释的系统只能用于辅助，不能用于决定。</p>
+<p><strong>可复核。</strong> 结论要能被另一个人（或另一套规则）重新检查。可复核的前提是留痕：输入是什么、版本是哪个、输出是什么、谁改过。</p>
+<p><strong>可退出。</strong> 必须有「不用系统也能办」的通道，且这条通道要真实可用。没有退出通道的系统，一旦出错就是全面停摆；有了退出通道，系统才敢在不确定时交回人工。</p>
+<p>四个前提里，<strong>可退出最容易被忽略，也最能检验诚意</strong>。一个声称「辅助」的系统，如果关掉之后业务无法运行，它实际上已经是决定者。</p></div></div>
+  <div class="slide-foot"><span>11 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、行政场景的四个前提</div>
+                <div class="compact"><p>再进一步，按后果分级可以把「能不能用」这个问题拆成可讨论的小问题。<strong>高后果、不可逆</strong>（资格剥夺、处罚、给付资格认定）：系统只做核对与提示，决定必须由人做出并署名。<strong>中后果、可逆</strong>（排序、分派、预警）：可自动化，但必须保留人工改派，并统计改派率，改派率异常即需复核模型。<strong>低后果、高频</strong>（查询、预填、提醒）：可全自动，出错成本低，靠抽检与用户反馈纠错。分级之后，争议就从「要不要用 AI」变成「这个场景属于哪一档」——后者可以逐项裁定，前者只能表态。</p></div></div>
+  <div class="slide-foot"><span>12 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、行政场景的四个前提</div>
+                <div class="compact"><p><strong>「数据可用」要过四问，每一问都可能否掉整个项目。</strong> 一是<strong>覆盖</strong>：目标人群中有记录的比例是多少，被漏掉的是哪一类。二是<strong>口径</strong>：同一个字段在不同来源含义是否一致，不一致时以谁为准。三是<strong>时效</strong>：数据多久更新一次，能否支撑这个场景的判定频率。四是<strong>权益</strong>：这些数据的使用是否在原采集目的范围内，超出范围是否履行了必要程序。四问之中，第三问最常被低估——一个按季度更新的数据，做实时预警必然失真，而失真的方式是「看起来在预警，实际在报旧情况」。</p></div></div>
+  <div class="slide-foot"><span>13 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、行政场景的四个前提</div>
+                <div class="compact"><p><strong>可解释有三档，对应三种用法。</strong> 第一档<strong>因素级</strong>：能列出影响结论的主要因素与方向，够用来说明与沟通。第二档<strong>反事实级</strong>：能回答「若这个因素不同，结论会不会变」，够用来支持复核与申诉。第三档<strong>可追溯级</strong>：能还原到具体输入与规则版本，够用来定责。三档不是「越好越好」，而是<strong>按后果选档</strong>：低后果场景做到第一档，中后果做到第二档，高后果必须做到第三档。要求全部做到第三档，成本会高到项目无法落地；只做第一档却用于高后果场景，则无法定责。</p>
+<p><strong>可复核需要四个要素齐全，缺一个就不是复核。</strong> 输入（原始材料，不是摘要）、版本（模型与规则版本）、输出（结论与分数，含中间结果）、改动（人改了什么、为什么）。四要素中最常缺的是「中间结果」——只留结论，复核者无法判断这个结论是怎么来的，只能重新跑一遍，而重新跑一遍未必得到同样的结果。</p></div></div>
+  <div class="slide-foot"><span>14 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、行政场景的四个前提</div>
+                <div class="compact"><p><strong>还有一种退出通道，比「不用系统」更细：分段退出。</strong> 允许在流程的某一步交回人工（如分拨后、审核前），而不是全流程放弃系统。分段退出在实践中更可行，因为它保住了系统的部分价值，同时给了人一个明确的介入点。设计要点是：<strong>介入点要少而明确</strong>（超过两三个就等于没有），且介入的判断要留痕——否则无从知道人是真的复核了，还是点了「同意」。</p>
+<p><strong>第五个前提是「可维护」，它决定系统能活多久。</strong> 三个问题：谁负责维护（不是谁建的，而是谁在运行期负责）、多久更新一次（数据、规则、模型）、更新后谁验收（业务方还是技术方）。三个问题没有明确答案的系统，通常在两三年后进入一种状态：还能跑，但没人敢改，也没人知道它的判断是否仍然有效。这种「带病运行」比停机更危险，因为它持续输出看起来正常的结论。</p></div></div>
+  <div class="slide-foot"><span>15 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、偏差有三种形态，各有各的来源</div>
+                <div class="compact"><p><strong>历史偏差。</strong> 训练数据来自过去的决定，而过去的决定本身带有偏向。若历史上某类群体的申请被更频繁地拒绝，模型会学到「这类人风险高」，并把偏向固化、放大，还披上「数据驱动」的外衣。</p>
+<p><strong>指标偏差。</strong> 用可测量的东西代替要测量的东西。用「投诉量」预测「服务质量」，会惩罚那些认真处理复杂投诉的部门；用「办结率」评价「问题解决」，会催生「答复即办结」。</p>
+<p><strong>覆盖偏差。</strong> 系统只覆盖了会用系统的人。线上办事的人群与真实服务对象不是同一分布，用线上数据训练模型，再用于全体，边缘人群会被系统性误判。</p>
+<p>三种偏差的应对不同：历史偏差靠<strong>分层检验</strong>（看不同群体上的错误率是否一致）；指标偏差靠<strong>多指标交叉 + 人工抽检</strong>；覆盖偏差靠<strong>线下数据补录 + 分层抽样</strong>。三者都不能靠「提高模型准确率」解决——准确率是平均值，偏差藏在分布的尾部。</p></div></div>
+  <div class="slide-foot"><span>16 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、偏差有三种形态，各有各的来源</div>
+                <div class="compact"><p><strong>准确率是最容易被误用的一个数，因为它是平均值。</strong> 一个九成准确的系统，可能在某一类对象上只有六成准确，而这一类恰好是最需要服务的。平均值会把这个差距抹平，汇报时看起来很好，出事时都集中在一处。因此评价一个系统，至少要看三张表：<strong>分组错误率</strong>（按人群、按事项类型、按地区）、<strong>两类错误的成本对比</strong>（漏判与误判各自造成什么后果）、<strong>阈值敏感性</strong>（调整阈值后各类错误如何变化）。三张表都不难做，难的是愿意在汇报里放出来。</p>
+<p><strong>公平性有四组常用定义，它们会互相冲突。</strong> 一是<strong>同一标准</strong>（不看群体，用同一规则）；二是<strong>同一错误率</strong>（各群体的漏判率、误判率相近）；三是<strong>同一通过率</strong>（各群体的通过比例相近）；四是<strong>结果改善</strong>（各群体的实际境况差距缩小）。四者不能同时满足，这是可以证明的，不是能力不足。因此讨论公平性时，必须先说清<strong>取哪一种定义</strong>，以及为什么——说「要公平」而不说取哪一种，讨论无法进行，也无法验收。</p></div></div>
+  <div class="slide-foot"><span>17 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、偏差有三种形态，各有各的来源</div>
+                <div class="compact"><p><strong>还有第四种偏差，由系统自己制造：反馈回路。</strong> 系统给出判断，人依据判断行动，行动改变数据，新数据又训练系统。若系统对某类对象倾向于「高风险」，这类对象会被更多检查，于是查出更多问题，数据进一步确认「高风险」——偏差在循环中自我强化。识别它的方法是<strong>看干预本身</strong>：某类对象的检查率是否显著高于其他类？若是，则他们被查出的问题多，可能只是被查得多。打破回路需要<strong>主动的随机抽检</strong>：对系统判定为「正常」的对象也抽一部分人看，用这部分数据校正模型。</p></div></div>
+  <div class="slide-foot"><span>18 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、偏差有三种形态，各有各的来源</div>
+                <div class="compact"><p><strong>偏差的治理，第一步是承认它会存在，而不是承诺它不会。</strong> 任何模型在训练数据覆盖不到的人群上都会失准，问题不在于能否消除偏差，而在于能否及时发现并限制其后果。可行的安排有三件：一是<strong>分组披露</strong>，按人群、事项、地区分别报告错误率，而不是只报总体准确率；二是<strong>影响评估</strong>，在系统影响特定群体权益前，先评估最坏情形由谁承受；三是<strong>纠偏通道</strong>，让被系统判错的人能申诉，并让申诉结果进入模型改进。三件之中，第一件最难推动，因为它要求把不好看的数字放到台面上；但少了它，剩下两件都无从谈起。第二件也常被简化成一句空话，真正的评估要写出具体的东西：若这个系统出错，最坏情形是什么、由哪一类人承受、有没有可用的救济渠道。</p></div></div>
+  <div class="slide-foot"><span>19 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、智能教学平台：能替什么，不能替什么</div>
+                <div class="compact"><p>教育场景的技术引入，问题比行政场景更微妙，因为它的产出是<strong>人的能力</strong>，而不是一次服务。</p>
+<p><strong>可以承担：</strong> 知识性答疑（概念、定义、流程）、重复性练习与即时反馈、模拟情境演练（如模拟问诊、模拟办事流程）、学习进度跟踪与提醒。这些任务的共同点是<strong>答案相对确定、错误可被及时发现</strong>。</p>
+<p><strong>不宜承担：</strong> 评价与评分（尤其是开放性作业与临床能力）、替代临床带教、替代师生之间的价值传递。原因不是技术不够好，而是这三件事的核心是<strong>判断的形成过程</strong>，它需要在真实情境中被观察、被纠正、被示范。系统可以给答案，不能示范「在信息不全时如何取舍」。</p>
+<p><strong>最容易被忽视的风险是认知替代。</strong> 学生遇到问题的第一反应从「我想想」变成「我问一下」，短期看效率提升、满意度上升，长期看是<strong>提问能力与忍耐不确定性的能力退化</strong>。带教老师观察到的「提问质量下降」，正是这一退化的早期信号。</p></div></div>
+  <div class="slide-foot"><span>20 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、智能教学平台：能替什么，不能替什么</div>
+                <div class="compact"><p>可行的做法是把技术放在<strong>延时位置</strong>：先让学生自己想、自己写，再用系统对照；而不是先给答案再让学生理解。这个顺序差别，决定了技术是在训练思维还是在替代思维。</p>
+<p>教学数据还有一层特殊约束：学习行为数据、考核数据、甚至生理与心理数据，都属于敏感信息。用于改进教学与用于评价个人，是两种完全不同的用途，混用会迅速摧毁学生的信任，而信任一旦失去，数据质量也随之下降（学生会开始「表演学习」）。</p>
+<p><strong>认知替代有三个早期信号，都能在课堂上观察到，不必等测评。</strong> 一是<strong>提问变浅</strong>：问题从「为什么会这样」变成「这个标准答案是哪个」。二是<strong>停顿变短</strong>：遇到不确定时，学生不再停留思考，而是立即检索。三是<strong>迁移变弱</strong>：同一原理换个情境就不会用，因为学的是答案而不是推理。三个信号出现，说明技术的位置需要调整——从「先给」改成「后给」，或从「给答案」改成「给反例」。</p></div></div>
+  <div class="slide-foot"><span>21 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、智能教学平台：能替什么，不能替什么</div>
+                <div class="compact"><p><strong>评价功能的风险，比答疑大一个量级，因为它会重塑学习内容。</strong> 一旦评分由系统承担，学生会迅速发现「怎么让它给高分」，于是学的是可被判分的表面特征，而不是这门学问的做法。更麻烦的是，这种学习方式在短期内效果很好——分数上升、满意度上升，因此很难被质疑。可行的边界是：<strong>系统可以辅助评分（提供一致的初评、标出异常），不能独立决定涉及学生重要权益的评价</strong>；并且评分标准与依据要对学生可见，允许申诉。</p>
+<p><strong>教学内容与考核方式必须一致，否则技术会放大不一致。</strong> 若课堂强调「在信息不全时做判断」，而考核只考标准答案，学生必然选择记答案；此时智能答疑只是加速了这个选择。因此引入技术之前，要先回答一个问题：<strong>这门课要评的到底是知识还是判断？</strong> 若是判断，考核必须包含开放情境与理由陈述，而这类考核恰好最难自动化——这不是技术的缺陷，是它与这门课的目标不匹配。</p></div></div>
+  <div class="slide-foot"><span>22 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、智能教学平台：能替什么，不能替什么</div>
+                <div class="compact"><p><strong>教师角色会变，但不会消失，变化的方向是「从讲授者到判断的示范者」。</strong> 知识性内容可以交给系统，教师的时间应当转向三件事：示范如何在信息不全时取舍、指出学生推理中的具体错误、以及在学生被系统「说服」时提出反例。三件事都需要在场，都需要具体的人。若教师的时间仍被讲授占满，技术带来的效率就只是被用来做更多的讲授，而不是更好的教学。</p></div></div>
+  <div class="slide-foot"><span>23 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、责任要落到人，靠三样东西撑着</div>
+                <div class="compact dense"><p>智能系统进入公共决策后，责任不能模糊。三样东西是必需的。</p>
+<p><strong>日志。</strong> 每一次系统输出都要可追溯：时间、输入、模型版本、输出、人工是否修改、修改理由。没有日志，「系统出错」与「人出错」无法区分，追责就变成互相推诿。</p>
+<p><strong>版本管理。</strong> 模型会更新。更新前后的判断口径若不一致，同一类申请在不同时间得到不同结果，这在行政上叫「同类不同处理」，是合法性问题，不只是技术问题。版本变更应有记录、有过渡期、有对历史决定的影响评估。</p>
+<p><strong>申诉通道。</strong> 相对人有权知道「决定是否借助了自动化工具」，并有权要求人工复核。这条通道要写得具体：向谁提、多久答复、复核人是否独立于原决定者。</p>
+<p>三样东西合起来，构成一条底线：<strong>系统可以建议，人必须签字；签字的人必须能看懂理由。</strong> 若签字的人只能看到结论，签字就是形式，责任实际上无人承担——这在法律上难以接受，在管理上更危险，因为它让组织失去了纠错能力。</p></div></div>
+  <div class="slide-foot"><span>24 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、责任要落到人，靠三样东西撑着</div>
+                <div class="compact"><p><strong>责任配置只有两种可行形态，第三种是幻觉。</strong> 一是<strong>人负全责</strong>：系统仅作辅助，所有决定由人做出并署名。二是<strong>人机分担</strong>：系统承担其设计范围内的技术责任（如数据错误、规则实现错误），人承担判断责任。第三种「系统负全责」在法律上不成立——系统不能成为责任主体，它没有财产、没有资格、也无法被追责。因此每当有人说「这是系统判的」，实际发生的都是<strong>责任向无人处转移</strong>，而这类转移在出事后一定会被追回来，落在最后一个签字的人身上。</p>
+<p><strong>审计要能回答三个问题，否则只是走过场。</strong> 一是<strong>一致性</strong>：同类情形在不同时间、不同经办人手里，结论是否一致。二是<strong>可解释性</strong>：给出的理由是否指向真实起作用的因素，而不是事后编的解释。三是<strong>纠错有效性</strong>：被推翻的结论有没有被分析，推翻的原因有没有反馈到规则或模型。三问之中，第三问最能区分「有审计」与「有纠错」——只统计推翻率而不分析推翻原因，等于把最有价值的信息丢掉了。</p></div></div>
+  <div class="slide-foot"><span>25 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、责任要落到人，靠三样东西撑着</div>
+                <div class="compact"><p><strong>能力维持是责任配置的一部分，不是培训福利。</strong> 若一个单位长期完全依赖系统，一旦系统故障或下线，它就失去了处理业务的能力——此时「人必须签字」这条底线变成了空话，因为签字的人已经没有判断的能力。可行的做法是<strong>保留一定比例的全人工办理</strong>，并把它写进制度，作为能力维持而不是效率损失。比例不必高，但必须真实运行、真实有人做、真实被检查。</p>
+<p><strong>这套安排还有一个前提：相对人要知道自己在和什么打交道。</strong> 不是要求披露模型细节，而是三条基本信息：这个决定是否使用了自动化工具、用了哪一类信息、有没有人工复核的渠道。三条都不涉及技术秘密，却决定了相对人能否有效地提出异议。<strong>一个不知道自己被如何对待的人，无法主张权利</strong>——这是自动化进入公共决策后，最需要补上的一块制度。</p></div></div>
+  <div class="slide-foot"><span>26 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、责任要落到人，靠三样东西撑着</div>
+                <div class="compact"><p><strong>还有一个反向的检验：把系统关掉一天，业务会不会停。</strong> 若会停，说明它已经不是「辅助」；若不会停但效率下降，说明它处在合适的位置；若不会停也没有明显变化，说明这个系统可能并不解决真问题。这个检验很粗，但它比任何一份评估报告都诚实——它测的是依赖程度，而依赖程度决定了「人必须签字」这条底线是不是还站得住。</p></div></div>
+  <div class="slide-foot"><span>27 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、责任要落到人，靠三样东西撑着</div>
+                <div class="compact"><p><strong>最后要说清一件事：技术改变的是判断的搬运速度，不改变判断的承担结构。</strong> 一份决定由谁做出、依据什么、出了事谁负责——这三个问题在任何技术条件下都必须有答案。技术能让答案更快地产生，也能让答案更容易被核查；但它不会替你回答，也不会替你承担。<strong>能替代的是搬运，不能替代的是承担</strong>——这句话不是对技术的贬低，而是对责任的定位。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>28 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><ul><li><strong>本章数字为演算设定。</strong> 准确率、时长、重复来电率、满意度只用于说明指标改善与问题解决之间的偏离，不对应任何真实城市或院校。</li><li><strong>准确率不是唯一尺度。</strong> 在高后果场景，漏判的代价远高于误判，评价指标应随后果不对称而调整。</li><li><strong>技术不改变责任结构。</strong> 引入系统不转移法定职责；「系统判的」在任何问责场合都不构成免责理由。</li><li><strong>教学技术要慎用评价功能。</strong> 把评分交给系统，短期省力，长期会重塑学生学什么——他们会学「系统怎么打分」，而不是「这门学问怎么做」。</li><li><strong>本章不引条文，也不评价具体产品。</strong> 涉及数据使用、个人信息与自动化决定的要求，按现行法律法规执行；具体平台选型应按本单位规定评估。</li></ul>
+<p><strong>免责声明:</strong> 本章为教学材料，讨论智能技术在公共管理与教学中的应用位置、前提条件与责任配置，不构成对任何系统、产品、机构或个人的评价，也不构成技术选型或合规意见。</p></div></div>
+  <div class="slide-foot"><span>29 / 30</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>30 / 30</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

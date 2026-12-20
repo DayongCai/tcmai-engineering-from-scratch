@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 12 章 · 健康数据伦理 · 幻灯片</title>
+<title>第 12 章 · 删掉姓名之后：健康数据的三次用途漂移 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,179 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 12 章 · 健康数据伦理</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 12 章 · 删掉姓名之后：健康数据的三次用途漂移</h1></div>
+  <div class="slide-foot"><span>1 / 28</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·健康数据伦理》」——教材第12章。本章要回答的是：健康数据伦理：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「非其人勿教，非其真勿授。」——《素问·金匮真言论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 28</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">健康数据伦理：本课第 12 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一家中医院的信息科把近十年的门诊处方整理成数据集，交给一个研究团队做「证候—方药关联分析」。脱敏的方式是删掉姓名与身份证号，保留就诊卡号、出生日期、住址到街道、每次就诊的科室与时间。半年后，团队里一名成员用这几个字段把两位熟人认了出来：一位是同事的母亲，一位是本地的公众人物。数据没有外泄，没有被卖，也没有被用于任何商业目的。但它已经不再是「匿名的」了。这件事里没有人违法，只有人没有想到——<strong>没想到字段之间的组合本身就是身份。</strong></p></div>
+  <div class="slide-foot"><span>3 / 28</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（伦理的判据是「谁受损、谁同意、谁负责」）+ 知识积累（本章 5 单元 7,299 汉字；三辨主 <strong>绩效与评价 61</strong>；四位面（章群结构）主 <strong>数据与治理 7299</strong>；引书 <strong>6 部 8 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（健康数据的价值随汇聚程度急剧上升：一份处方只说明一次就诊，一千万份处方能说明一类人的体质、用药规律与疗效差异；而汇聚的动力来自研究、管理与商业三方，任何一方单独踩刹车都不起作用）+ 知识积累（学数据伦理时记住的是「要脱敏、要授权」；用的时候要的是「脱到什么程度算脱、这一次授权能不能覆盖下一次用途、谁能把两份数据对起来」——这是技术判断与法律判断的交叉，不是口号）</p></div>
+  <div class="slide-foot"><span>4 / 28</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、健康数据为什么特殊：三条与普通数据不同的性质</div>
+                <div class="compact dense"><p>个人数据都敏感，健康数据还有三条特别的性质。</p>
+<p><strong>第一，不可更改。</strong> 密码泄露可以换，手机号泄露可以改，一份病历里的诊断改不了。一个人二十年前的一次精神科就诊，会永久地跟在他的数据里。这使得「事后补救」在健康数据上几乎无效，全部重心必须放在事前。</p>
+<p><strong>第二，可推断。</strong> 处方可以推断疾病（长期用某类药，多半有某种病），检查项目可以推断病情阶段，就诊频次可以推断依从性与经济状况。即使一条记录里没有诊断字段，从用药与检查也能推出来。所以「不含诊断信息」不等于「不含病情信息」。</p>
+<p><strong>第三，关系性。</strong> 一个人的基因信息牵动亲属，一个人的传染病信息牵动接触者，一个人的用药信息可能暴露其配偶或子女的状况（如产前筛查、性传播疾病治疗）。这意味着同意的主体与受影响的主体不重合：患者同意了自己的数据被使用，他的亲属并未同意，却同样承担后果。</p>
+<p>三条性质推出的不是一条规则，是一组方向：同意必须实质、使用必须最小必要、安全必须与技术同步、影响的第三方必须被考虑。</p></div></div>
+  <div class="slide-foot"><span>5 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、健康数据为什么特殊：三条与普通数据不同的性质</div>
+                <div class="compact"><p>还有一条性质常被漏掉：<strong>价值的聚合性</strong>。单份病历几乎不值钱，百万份病历能支撑起用药规律、疾病负担与疗效比较，价值随汇聚呈非线性上升。这条性质与匿名的关系是反向的——聚合得越多，单条记录的「可被指认」程度往往越高，因为它周围的参照点变多了。数据伦理最棘手的地方就在这里：<strong>让数据有价值的那件事，同时让匿名变得不可能。</strong></p>
+<p>敏感度也要分层，不能一律对待。一般诊疗信息、敏感诊疗信息（精神、遗传、生殖、传染病）、以及由此派生的推断，三层的泄露后果差别极大。分层的用处是配置保护强度：一般信息可以用于质量改进，敏感信息即使去标识也要限定使用范围，派生推断则往往连「生成」都要受限制——一个人是否「可能患病」的推断，比他已经确诊的记录更能造成歧视。</p></div></div>
+  <div class="slide-foot"><span>6 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、健康数据为什么特殊：三条与普通数据不同的性质</div>
+                <div class="compact"><p>「不可更改」这条性质还有一个制度含义：<strong>更正权比删除权更实际</strong>。一份错误诊断删不掉（它已经进入病历、医保、随访），但可以更正、可以附注、可以标注「已核实为误」。承认删除在多数情形下做不到，才谈得上设计真正可用的更正流程；反过来，承诺「你可以要求删除」而实际删不掉，比不承诺更伤信任。</p>
+<p>还有一条性质是技术性的，却决定了整个治理的难度：<strong>可复制性</strong>。一份纸质病历被拿走，原件就没了；一份电子数据被读取，原件与副本同时存在，且无法区分。这条性质使「归还」「销毁」这类传统救济手段基本失效——你能删掉自己手里的那份，删不掉别人已经复制走的那份。所以救济的重心只能前移到「谁有权读」与「读了多少」，而不是「事后追回」。</p></div></div>
+  <div class="slide-foot"><span>7 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、匿名是一个程度，不是一个开关</div>
+                <div class="compact dense"><p>「脱敏」这个词给人一种错觉，仿佛有一个开关，关上就安全了。实际情形是一条连续的谱。</p>
+<p><strong>直接标识符</strong>：姓名、身份证号、手机号、病历号、影像上的姓名标记。删掉它们是必要的第一步，也仅仅是第一步。</p>
+<p><strong>准标识符</strong>：出生日期、性别、住址（哪怕只到街道）、就诊日期、就诊科室、职业。单独看每一项都不足以识别，组合起来往往足够。学界早有演示：邮编、生日、性别三项组合，就能唯一确定相当大比例的人口。医院场景下，住址加就诊日期加科室的组合，识别的能力更强——因为「某街道某日在一家医院的一个特定科室就诊」这件事本身就稀有。</p>
+<p><strong>罕见的取值更危险。</strong> 一份数据集中如果只有三位患者被诊断为某种罕见病，那么这三个人在数据集内部是「可被指认的」，即使没有任何标识符。小样本、罕见病、特殊人群（如某单位的职工体检），这三类情况的重识别风险最高，而它们恰恰是研究价值最高的部分。</p>
+<p>技术上有几种应对，各有代价。</p></div></div>
+  <div class="slide-foot"><span>8 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、匿名是一个程度，不是一个开关</div>
+                <div class="compact"><p><strong>泛化与抑制</strong>：把出生日期改成年龄段，把住址改成区，删掉极少数取值。代价是信息损失——年龄段掩盖了儿科与老年的差异，粗化的住址让地理分析失效。</p>
+<p><strong>k-匿名</strong>：保证任一记录至少与其他若干条记录不可区分。代价是对「背景知识攻击」无效：攻击者若已知某人是六十五岁男性、住某小区、有糖尿病，仍可锁定。</p>
+<p><strong>差分隐私</strong>：在统计结果中加入校准过的噪声，使任何单条记录的存在与否对输出影响有限。代价是精度下降，且需要专门的技术能力；对小数据集，噪声可能大到结论不可用。</p>
+<p><strong>合成数据</strong>：用模型生成统计特征相似但不对应任何真实个体的数据。代价是保真度与效度的双重不确定，用于训练可以，用于验证结论则要谨慎。</p></div></div>
+  <div class="slide-foot"><span>9 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、匿名是一个程度，不是一个开关</div>
+                <div class="compact"><p>没有一种方法能同时满足「可识别性为零」与「信息完整保留」。可行的做法是<strong>按用途定等级</strong>：用于质量管理的内部数据可以保留较细的粒度（使用者是本院人员，受内部制度约束）；用于对外共享的数据必须做更强的处理；公开发布的数据集要经过重识别风险测试。<strong>等级由用途决定，而不是由一次处理决定。</strong></p>
+<p>重识别的攻击方式值得认一认，因为不同的攻击对应不同的防线。<strong>链接攻击</strong>：把这份数据与另一份外部数据按共同字段对撞，比如用公开的选民名册或企业公示信息补齐身份。<strong>推断攻击</strong>：不需要指名道姓，只要能判断「这条记录属于某人」，或推断出某人的敏感属性，伤害就已经发生。<strong>差分攻击</strong>：对同一数据集反复查询、比较两次结果的差，逐步逼近单条记录。三种攻击的共同点是都不需要「拿到原始数据」，只需要「能问问题」。</p></div></div>
+  <div class="slide-foot"><span>10 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、匿名是一个程度，不是一个开关</div>
+                <div class="compact"><p>对应的防线也不止技术一条。访问控制（谁能查、查什么、查多少）、审计日志（谁在什么时候查了谁）、最小字段（只给分析必需的列）、以及查询次数与精度的限制，都属于「过程性保障」。它们的成本比技术处理低，效果常常更好——因为多数泄露不是算法被攻破，是有人有权限、且没人看他做了什么。</p>
+<p>「去标识」与「匿名化」在技术与法律上不是同义词，这个错位造成大量误判。技术上，去标识是「移除直接标识符、降低重识别概率」；法律上，某些框架把「无法重新识别」作为匿名化的门槛，达不到就仍按个人信息处理。机构常按技术口径宣称「已匿名」，按法律口径却仍是「可识别的个人信息」。可行的写法是两边都写明：做了哪些处理、残余风险有多高、按哪一套口径判断。</p></div></div>
+  <div class="slide-foot"><span>11 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、匿名是一个程度，不是一个开关</div>
+                <div class="compact"><p>去标识里有一个内在矛盾：<strong>纵向研究要求「同一个人前后能被连起来」，匿名要求「谁都不能被连起来」。</strong> 把同一患者的多次就诊打散成互不相干的记录，纵向分析就失效；保留一个稳定的「患者编号」，就等于保留了一条指认路径——编号本身不透露身份，但把它与某一次可观察的就诊对上，身份就出来了。可行的折中是「编号可换、密钥分离」：研究方只见到按期更换的编号，能对上身份的那把钥匙由第三方保管，且仅在必要时启用。</p></div></div>
+  <div class="slide-foot"><span>12 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、用途漂移：一次授权为什么管不住后面三次</div>
+                <div class="compact dense"><p>多数数据伦理争议的实质不是「有没有同意」，是「这次同意覆盖了哪些用途」。用途会漂移，而且往往朝价值更高的方向漂移。</p>
+<p><strong>第一次漂移：临床到科研。</strong> 患者来就诊，同意的是「为诊疗目的处理我的信息」。三年后，同一批数据被用于研究。这次漂移在多数制度里被允许（经审查、去标识后），理由是「单独取得同意不可行且风险低」。这个理由成立的前提是：去标识足够、审查真实、不涉及再次联系患者。三个前提任一条落空，豁免就不成立。</p>
+<p><strong>第二次漂移：科研到产品。</strong> 研究阶段的数据被用于训练一个商业产品（辅助诊断软件、健康管理应用）。这次漂移的伦理性质完全不同：研究有公共性，产品有商业性；研究的产出是知识，产品的产出是收益。患者当初同意的语境里，多半没有「我的数据会成为一个商品的一部分」这一项。</p>
+<p><strong>第三次漂移：产品到第三方。</strong> 产品方把数据（或由数据派生的模型参数）再授权给保险公司、药企、广告平台。这一次通常连原研究者都不知情。</p>
+<p>对应三种同意模型。</p></div></div>
+  <div class="slide-foot"><span>13 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、用途漂移：一次授权为什么管不住后面三次</div>
+                <div class="compact"><p><strong>一次性广泛同意</strong>：签一次，覆盖未来所有研究用途。优点是可行，缺点是把判断权永久让渡，且患者无法预见十年后的用途。</p>
+<p><strong>具体同意</strong>：每一项研究单独取得同意。优点是尊重，缺点是不可行——一项回顾性研究涉及十万份病历，逐一联系既昂贵又侵扰，且许多患者已失联或去世。</p>
+<p><strong>分层与动态同意</strong>：患者选择授权的范围（仅本次研究／仅同类疾病研究／广泛共享），并可随时调整。技术上是可行的（授权管理平台、可撤回的记录），伦理上更贴近「持续尊重」。这是目前较被接受的方向，但它要求机构真的建设了这套机制，而不是在同意书上加一行勾选框。</p></div></div>
+  <div class="slide-foot"><span>14 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、用途漂移：一次授权为什么管不住后面三次</div>
+                <div class="compact"><p>漂移背后是一条被普遍接受的原则：<strong>目的限定</strong>——数据只用于收集时所说明的目的，用于新目的须重新说明或重新授权。原则本身清楚，难点在执行：新目的往往在原授权时无法预见（收集时没有「训练模型」这回事），而重新授权在大数据集上不可行。可行的折中是把「新目的」分成两类：与原目的同类的（都是临床研究）、可以经审查豁免；跨类的（研究到商业、临床到营销）、必须重新授权，不能靠审查豁免。</p>
+<p>商业模式在这里不是贬义，但它需要被单独说清。数据换服务（用数据换一个健康管理应用的使用权）、数据换研究（患者捐数据换取未来成果的可及）、数据换钱（企业付费获取数据集）。三种模式的伦理差别在于<strong>谁承担风险、谁获得收益</strong>。第一种的风险全在个人，收益全在个人与平台；第三种的风险在个人，收益在企业。要求「收益回流」不是仇视商业，是让风险与收益的分配不至于完全脱钩。</p></div></div>
+  <div class="slide-foot"><span>15 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、用途漂移：一次授权为什么管不住后面三次</div>
+                <div class="compact"><p>治理漂移的工具其实很朴素：写清使用的协议（能做什么、不能做什么、违约怎么办）、可核查的审计（谁在什么时候用了哪些字段）、以及可执行的撤回（撤回后数据何时停止使用、派生模型怎么处理）。第三项最难：一旦数据被训练进模型，撤回几乎无法「反向删除」。诚实的做法是事先说明这一点，而不是承诺一个做不到的撤回权。</p>
+<p>同意的「可理解性」是一个被低估的变量。一份三千字的告知书，即使每一句都合法，也常读完不知要点。可用的做法不是再写一份更短的，而是<strong>分层呈现</strong>：首页一页写清「谁能看、看什么、用多久、能不能退出」，后面才是详细条款。判断一份同意书是否可理解，有一个土办法：请一位非医学背景的人读完，让他用自己的话复述「我的数据会被谁用」，复述错了就重写。</p></div></div>
+  <div class="slide-foot"><span>16 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、谁有权使用：五个主体，以及「所有权」这个说法的毛病</div>
+                <div class="compact dense"><p>健康数据的流转里有五个主体，各自的位置不同。</p>
+<p><strong>患者</strong>是数据的来源，也是后果的承担者。他享有的不是一件「物」，而是一束权利：知情（数据被谁用、用于什么）、访问（看自己的病历）、更正（错误信息可改）、撤回（在可行范围内）、可携带（转到另一家机构）、以及不被自动决定的权利。</p>
+<p><strong>医疗机构</strong>是保管者，不是所有者。这个区分在实践中常被混淆：医院投入了采集与存储的成本，因此倾向于把数据当成资产；但患者的信任是数据得以产生的前提，医院只是受托。受托者的义务包括：按约定使用、防止泄露、在机构合并或系统更换时保持承诺。</p>
+<p><strong>研究者</strong>是用益者。他的正当利益是「能做出可靠的研究」，这要求数据可及；他的义务是「只用必要的字段、只做批准的分析、不试图重识别」。</p>
+<p><strong>企业</strong>是可能的使用者与加工者。它的参与可以带来技术能力，也带来用途扩张的动力。可行的安排是把商业使用单独授权、单独定价、并把收益的一部分回流到公共医疗——这不是慈善，是对数据来源的补偿。</p></div></div>
+  <div class="slide-foot"><span>17 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、谁有权使用：五个主体，以及「所有权」这个说法的毛病</div>
+                <div class="compact"><p><strong>监管与公共卫生</strong>是例外情形下的强制使用者。传染病报告、药品不良反应监测、死亡登记，这些用途不需要逐一同意，理由是公共利益足够强且侵入有限。但「例外」必须窄：一旦把例外扩展到「行政管理方便」，例外的正当性就消耗掉了。</p>
+<p>「数据所有权」这个说法为什么不好用：所有权是一束完整的支配权（占有、使用、收益、处分），而健康数据上的权利是分散的、有条件的、互相牵制的。说「数据归患者所有」，患者并不能因此把病历卖给第三方；说「数据归医院所有」，医院也不能因此随意使用。更好的表述是<strong>「分层授权＋信托义务」</strong>：患者保留一束不可让渡的权利，机构承担受托义务，使用按用途分级授权。</p></div></div>
+  <div class="slide-foot"><span>18 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、谁有权使用：五个主体，以及「所有权」这个说法的毛病</div>
+                <div class="compact"><p>这一束权利里，最容易被写成空话的是「不被自动决定」。它的意思不是「不许用算法」，而是：当算法作出对个人有实质影响的决定（拒保、限诊、分级管理），当事人有权要求人工复核、有权知道依据的主要因素、有权提出异议。把这一条落成动作，需要机构能说清「谁复核、复核看什么、复核结果怎么反馈」——三问答不上来，这项权利就只是声明。</p>
+<p>机构合并、系统更换、托管方变更，是数据承诺最容易被悄悄作废的时刻。患者当初同意的对象是某家医院，三年后数据随系统迁移到另一个平台，新平台的使用条款与旧的不同，患者却从未被告知。可行的安排是把「承诺继承」写进合同：受让方须承接原有的使用限制，变更须公告并给出退出通道。<strong>承诺不随资产一起转让，等于没有承诺。</strong></p></div></div>
+  <div class="slide-foot"><span>19 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、谁有权使用：五个主体，以及「所有权」这个说法的毛病</div>
+                <div class="compact"><p>患者组织与公众参与，是这一节最缺的一环。数据治理的会议桌上通常有医院、研究者、企业、监管，唯独没有数据的来源者。可行的形态不是「让患者投票决定」，而是让患者代表参与三件事：同意书的可读性评审、用途变更的听证、以及伤害发生后的救济设计。三件事都不要求专业知识，只要求「以一个普通人的身份说这是不是太过分」。</p>
+<p>研究者与保管者之间有一处结构性紧张，值得摆明。研究者要的是「可及」：字段越全、样本越大、越能做出可靠结论；保管者要的是「可控」：字段越少、范围越窄、越不容易出事。两边都用「为了患者」作理由，实际指向不同。可行的解法不是让一方说服另一方，而是把两种要求写进同一份数据使用协议：研究者说明每个字段为何必需，保管者说明每项限制对应什么风险，冲突之处由第三方裁定。<strong>把「必需」与「风险」都落在纸面上，争论才会从立场变成条目。</strong></p></div></div>
+  <div class="slide-foot"><span>20 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、中医数据的特别难处，与三种真实伤害</div>
+                <div class="compact dense"><p>中医数据有三处与西医数据不同的地方。</p>
+<p><strong>四诊信息的主观性。</strong> 舌象、脉象、面色、语声，采集依赖医师的感官与经验。同一患者在两位医师处可能得到不同的舌象描述。这意味着数据在进入数据集之前就已经带有观察者的成分，而观察者之间的差异无法用常规的一致性统计完全消除。</p>
+<p><strong>辨证结论的可变性。</strong> 同一个患者，不同的辨证框架（六经、脏腑、卫气营血）会给出不同的证名，而用药随之不同。若把这些证名统一编码，会损失信息；若不统一，数据无法汇聚。这是一个真实的两难，目前的处理多是「保留原证名＋附加映射」，代价是分析时的口径混乱。</p>
+<p><strong>医案的稀缺与归属。</strong> 名老中医的医案是稀缺资源，既有学术价值，也有师门与家族的归属争议。当医案被数字化、被用于训练模型、被商业机构使用，归属问题就变得尖锐：患者（或其继承人）对病情信息有权利，医师对诊疗记录有贡献，机构对整理与保存有投入，三方的主张都成立。</p>
+<p>与技术难题并列的，是三种已经发生的伤害形态。</p></div></div>
+  <div class="slide-foot"><span>21 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、中医数据的特别难处，与三种真实伤害</div>
+                <div class="compact"><p><strong>歧视。</strong> 保险核保、就业体检、婚检信息外流。这类伤害的特点是它发生在数据离开医疗场景之后，医院难以控制。</p>
+<p><strong>污名。</strong> 精神科就诊、传染病治疗、生殖医学的记录一旦被关联到具体的人，社会后果远超过医疗后果。这类伤害的特点是它不需要数据「被滥用」，只需要数据「被知道」。</p>
+<p><strong>被营销。</strong> 基于就诊记录的精准推送：糖尿病患者收到保健品广告，孕妇收到月子中心电话。这类伤害最轻，也最常见，它消耗的是患者对整个系统的信任。</p>
+<p>三种伤害有一个共同点：<strong>受害者往往不知道伤害来自哪一次授权。</strong> 这正是数据伦理的核心困难——因果链太长，责任太散，而补救太晚。</p></div></div>
+  <div class="slide-foot"><span>22 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、中医数据的特别难处，与三种真实伤害</div>
+                <div class="compact"><p>四诊信息还有一个「标准化」的两难，值得单独说。要把舌象做成可分析的图像，就得固定光源、角度、拍摄距离与色卡；一旦固定，采集就会漏掉那些在变动条件下才看得出来的信息——同一患者在自然光下与诊室灯下的舌色差异，本身可能就是辨证线索。可行的做法是<strong>双轨采集</strong>：一份标准化的影像用于建模，一份描述性的文字记录保留医师的判断与理由。丢掉后者，数据会变干净，也会变浅。</p>
+<p>医案的归属争议里，有一种贡献常被忽略：<strong>整理者</strong>。原始医案是零散的脉案与处方，编次、校勘、加按语、标注适应证，都是创造性劳动。它构成汇编意义上的成果，却又以患者信息为素材。处理这类争议，比争论「归谁所有」更实际的做法是分层确权：患者（及继承人）对病情信息有事前同意与去标识要求，医师对诊疗记录有署名与不被歪曲的权利，整理者对编排与按语有署名权，机构对保存与开放有管理职责。四层各写各的，冲突就变成了可协商的边界。</p></div></div>
+  <div class="slide-foot"><span>23 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、中医数据的特别难处，与三种真实伤害</div>
+                <div class="compact dense"><p>跨境这一段最容易被形式化。数据出境不只是「能不能传」，还有三个具体问题：境外接收方受哪一套规则约束、发生泄露时患者向谁主张、以及境外使用后能否撤回。前两个问题决定了「同意」是否有意义——如果同意之后无人可追责，同意就只是形式。第三个问题决定了「撤回」是否有意义——如果数据已经在境外训练进模型，撤回就只能是一句声明。</p>
+<p>三种伤害之外，还可以补两种常被漏掉的形态。<strong>家族连带</strong>：一份遗传信息的泄露，伤害的是整个家系，而家系中多数人从未同意。<strong>被代表</strong>：当一批人的数据被用来训练模型，模型输出的「典型表现」会反过来定义这群人，个体在诊室里要为自己「不像典型」而解释。这两种伤害都不需要「有人作恶」，只需要数据被正常使用。</p>
+<p>两种伤害有一个共同点：它们不产生「事件」，因此不进任何事故报告，也没有对应的救济程序。治理要能看见它们，只能靠事前评估——在训练模型之前问一句：这批数据里有没有人会被这个模型「代表得不准确」，他们会不会有机会反驳。</p></div></div>
+  <div class="slide-foot"><span>24 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、中医数据的特别难处，与三种真实伤害</div>
+                <div class="compact"><p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>25 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><ul><li><strong>完全匿名与数据可用性不可兼得。</strong> 追求零重识别风险，只能把数据粗化到没有研究价值；追求完整信息，就必须接受残余风险。诚实的做法是公开残余风险的水平，让使用者在知情的前提下决定，而不是宣称「已完全脱敏」。</li><li><strong>同意机制会失效于规模。</strong> 十万份病历的逐一同意在操作上不可能，广泛同意又削弱了同意的实质。分层同意是折中，但它依赖机构真的建了授权管理，多数机构没有。</li><li><strong>「数据信托」目前更多是构想。</strong> 受托人是谁、对谁负责、如何被监督，都还没有成熟的制度形态。把它当作现成方案会掩盖问题。</li><li><strong>本章讨论的是结构与判断，不裁断具体项目。</strong> 同一份数据用于质量改进与用于商业训练，伦理要求不同；判断要落在用途、范围与后果上。</li><li><strong>本章不引具体条文序号。</strong> 涉及个人信息处理、人类遗传资源、数据出境、病历管理的具体要求，以现行有效文本与本机构信息安全与伦理审查制度为准；各地执行细节存在差异。</li><li><strong>文中数字均为结构性数字</strong>（数据性质数、同意模型数、主体数、伤害形态数），不对应任何统计口径；所举场景为合成说明，不含可定位的真实机构与人名。</li></ul></div></div>
+  <div class="slide-foot"><span>26 / 28</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><p><strong>免责声明：</strong> 本章为教学材料，讨论健康数据的三条特殊性质、去标识的程度与限度、用途漂移与同意模型、数据权利的配置与中医数据的特殊难处，不构成法律意见或技术方案建议。任何具体的数据处理、共享、出境与授权事项，须依现行有效规范并由机构数据安全与伦理审查部门处理。</p></div></div>
+  <div class="slide-foot"><span>27 / 28</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="27">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>28 / 28</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

@@ -31,59 +31,59 @@ chapters:
   - slug: 01-xingshihua-guize
     title: 辨证算不出来，多半是「证」先没写清楚
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.07      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-caiji-xindu
     title: 采集界面决定了证候能算到多细
     video: rendered
-    estimate_minutes: 0.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.95      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.36      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-guize-yinqing
     title: 规则引擎的天花板，是它写不出的那条例外
     video: rendered
-    estimate_minutes: 0.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.20      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-beiyesi-tuili
     title: 贝叶斯的先验，就是医者没写出来的那部分经验
     video: rendered
-    estimate_minutes: 0.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.10      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.76      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-qianru-biaoshi
     title: 向量能算出「像」，算不出「为什么是证」
     video: rendered
-    estimate_minutes: 0.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.50      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.51      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-duozheng-shuchu
     title: 证候不是一道单选题，但系统必须给出一个答案
     video: rendered
-    estimate_minutes: 0.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.60      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-yizhixing-pinggu
     title: kappa 高不代表系统对，只代表它像那位医生
     video: rendered
-    estimate_minutes: 3.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 2.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.82      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 4.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-anquan-daijia
     title: 漏诊与误诊的代价不对称，阈值就不该对称
     video: rendered
-    estimate_minutes: 0.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.83      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-jieshi-shuchu
     title: 解释不是附赠的一段话，是可被反驳的证据链
     video: rendered
-    estimate_minutes: 0.87      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.43      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-shiyong-baogao
     title: 试用不是演示，是事先写好的失败条件
     video: rendered
-    estimate_minutes: 0.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.92      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.53      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

@@ -31,35 +31,35 @@ chapters:
   - slug: 01-xuan-ti
     title: 选题在开题前就定了成败：缺口必须算得出来
     video: rendered
-    estimate_minutes: 1.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 11.13      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 9.33      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-zhengju-chaxun
     title: 证据检索的目的不是找到支持，是找到边界
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 10.67      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 8.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-ganyu-shixian
     title: 伦理审查不是盖章，是把受试者的代价提前算清
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 10.97      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 8.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-jieju-pingjia
     title: 指标选错，做得再规范也回答不了问题
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 11.75      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 9.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-lunwen-dabian
     title: 答辩评的是判断链，不是字数与图表的数量
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 10.42      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 8.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-zhishi-yijiao
     title: 毕设的最后一关，是别人能不能接着用
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 11.12      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 8.49      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

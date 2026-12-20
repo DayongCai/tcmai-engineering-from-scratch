@@ -1,7 +1,7 @@
 {
   "chapter": "09-jizhuqu",
-  "slideCount": 22,
-  "segmentCount": 10,
+  "slideCount": 28,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
@@ -106,11 +106,41 @@
     {
       "n": 21,
       "segment": 9,
-      "chars": 310
+      "chars": 355
     },
     {
       "n": 22,
+      "segment": 9,
+      "chars": 348
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 341
+    },
+    {
+      "n": 24,
       "segment": 10,
+      "chars": 331
+    },
+    {
+      "n": 25,
+      "segment": 10,
+      "chars": 309
+    },
+    {
+      "n": 26,
+      "segment": 10,
+      "chars": 276
+    },
+    {
+      "n": 27,
+      "segment": 11,
+      "chars": 310
+    },
+    {
+      "n": 28,
+      "segment": 12,
       "chars": 52
     }
   ]

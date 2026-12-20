@@ -31,47 +31,47 @@ chapters:
   - slug: 01-lilun-kuangjia
     title: 中医心理学的第一道判断，是分清形与神各自的证据
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.83      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.58      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-qiqing-zhizhi
     title: 情志致病的关键不在情绪有多强，而在气机往哪里去
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.33      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-wuzhi-zangfu
     title: 同一种情绪落在不同脏腑，观察项与第一动作都不该一样
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.22      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-qingzhibing-pinggu
     title: 评估的功夫在提问，不在结论
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.47      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-shudao-xiangsheng
     title: 以情胜情是把情绪当药用，所以它比用药更危险
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.08      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-shenxin-ganyu
     title: 心身疾病的干预，一半在治法，一半在把不确定说清
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.13      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-liangbiao-juxian
     title: 量表能给一个数字，给不了这个数字的意思
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.92      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-duizhao-sheji
     title: 要证明一个干预有效，先得说清它跟什么比
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.18      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

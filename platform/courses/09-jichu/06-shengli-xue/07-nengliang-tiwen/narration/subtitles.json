@@ -2,12 +2,12 @@
   "generatedBy": "platform/pipeline/build_subtitles.js",
   "source": "platform/courses/09-jichu/06-shengli-xue/07-nengliang-tiwen/narration/lesson.json",
   "rule": "语义群 = 段；字幕绝不在段内断开；切换点对齐配音实测时长，不做累计漂移",
-  "cueCount": 10,
+  "cueCount": 11,
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioTotalSeconds": 2172.64,
+  "audioTotalSeconds": 2183.94,
   "estimatedCues": 0,
   "videoSeconds": 2172.618667,
-  "videoMinusNarrationSeconds": -0.021,
+  "videoMinusNarrationSeconds": -11.321,
   "textMatchesNarration": true,
   "mismatches": [],
   "cues": [
@@ -103,13 +103,23 @@
     },
     {
       "n": 10,
-      "role": "disclaimer",
+      "role": "body",
       "start": 2161.34,
       "end": 2172.64,
       "seconds": 11.3,
       "estimated": false,
-      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "text": "上一章（xiaohua-xishou）的核心判据之一是：「所以不是「两者并列」，而是一条推动另一条、再被另一条推回来。」。上一章把机械与化学写成互推；本章的产热与散热是一进一出两条账，先问失衡在哪一头。",
       "audio": "010.mp3"
+    },
+    {
+      "n": 11,
+      "role": "disclaimer",
+      "start": 2172.64,
+      "end": 2183.94,
+      "seconds": 11.3,
+      "estimated": false,
+      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "audio": "011.mp3"
     }
   ]
 }

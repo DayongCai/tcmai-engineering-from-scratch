@@ -1,7 +1,7 @@
 {
   "chapter": "08-shenzang-paixie",
-  "slideCount": 43,
-  "segmentCount": 10,
+  "slideCount": 44,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -216,6 +216,11 @@
     {
       "n": 43,
       "segment": 10,
+      "chars": 151
+    },
+    {
+      "n": 44,
+      "segment": 11,
       "chars": 52
     }
   ]

@@ -1,6 +1,6 @@
 {
   "chapter": "06-jiankang-jiaoyu",
-  "slideCount": 15,
+  "slideCount": 29,
   "segmentCount": 11,
   "slides": [
     {
@@ -31,50 +31,120 @@
     {
       "n": 6,
       "segment": 5,
-      "chars": 210
+      "chars": 352
     },
     {
       "n": 7,
-      "segment": 6,
-      "chars": 360
+      "segment": 5,
+      "chars": 416
     },
     {
       "n": 8,
-      "segment": 7,
-      "chars": 348
+      "segment": 5,
+      "chars": 172
     },
     {
       "n": 9,
+      "segment": 6,
+      "chars": 375
+    },
+    {
+      "n": 10,
+      "segment": 6,
+      "chars": 410
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 279
+    },
+    {
+      "n": 12,
+      "segment": 7,
+      "chars": 404
+    },
+    {
+      "n": 13,
+      "segment": 7,
+      "chars": 380
+    },
+    {
+      "n": 14,
+      "segment": 7,
+      "chars": 248
+    },
+    {
+      "n": 15,
       "segment": 8,
       "chars": 402
     },
     {
-      "n": 10,
+      "n": 16,
       "segment": 8,
-      "chars": 279
+      "chars": 395
     },
     {
-      "n": 11,
+      "n": 17,
+      "segment": 8,
+      "chars": 395
+    },
+    {
+      "n": 18,
+      "segment": 8,
+      "chars": 79
+    },
+    {
+      "n": 19,
       "segment": 9,
       "chars": 389
     },
     {
-      "n": 12,
+      "n": 20,
       "segment": 9,
-      "chars": 289
+      "chars": 303
     },
     {
-      "n": 13,
+      "n": 21,
+      "segment": 9,
+      "chars": 336
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 390
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 369
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 371
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 385
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 258
+    },
+    {
+      "n": 27,
       "segment": 10,
-      "chars": 404
+      "chars": 360
     },
     {
-      "n": 14,
+      "n": 28,
       "segment": 10,
-      "chars": 91
+      "chars": 246
     },
     {
-      "n": 15,
+      "n": 29,
       "segment": 11,
       "chars": 52
     }

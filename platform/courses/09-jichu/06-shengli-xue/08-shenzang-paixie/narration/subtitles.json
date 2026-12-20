@@ -2,12 +2,12 @@
   "generatedBy": "platform/pipeline/build_subtitles.js",
   "source": "platform/courses/09-jichu/06-shengli-xue/08-shenzang-paixie/narration/lesson.json",
   "rule": "语义群 = 段；字幕绝不在段内断开；切换点对齐配音实测时长，不做累计漂移",
-  "cueCount": 10,
+  "cueCount": 11,
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioTotalSeconds": 2205.47,
+  "audioTotalSeconds": 2216.77,
   "estimatedCues": 0,
   "videoSeconds": 2205.498667,
-  "videoMinusNarrationSeconds": 0.029,
+  "videoMinusNarrationSeconds": -11.271,
   "textMatchesNarration": true,
   "mismatches": [],
   "cues": [
@@ -103,13 +103,23 @@
     },
     {
       "n": 10,
-      "role": "disclaimer",
+      "role": "body",
       "start": 2194.17,
       "end": 2205.47,
       "seconds": 11.3,
       "estimated": false,
-      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "text": "上一章（nengliang-tiwen）的核心判据之一是：「调定点是一个「比较」的位置，不是一个「读数」的位置：偏离的方向决定效应的方向，偏离的大小决定效应的强弱，但强弱这一维在本书里被整段拿掉了。」。上一章把调节说成「比较」而不是「读数」；本章的肾排泄同样是比较：滤过、重吸收、分泌三项各自的差。",
       "audio": "010.mp3"
+    },
+    {
+      "n": 11,
+      "role": "disclaimer",
+      "start": 2205.47,
+      "end": 2216.77,
+      "seconds": 11.3,
+      "estimated": false,
+      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "audio": "011.mp3"
     }
   ]
 }

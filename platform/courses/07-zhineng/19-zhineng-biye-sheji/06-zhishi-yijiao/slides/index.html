@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 6 章 · 知识移交：模型卡与交接 · 幻灯片</title>
+<title>第 6 章 · 移交不是交一份文档，是让接手的人在没有你的情况下跑出同一个数 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,97 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 6 章 · 知识移交：模型卡与交接</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 6 章 · 移交不是交一份文档，是让接手的人在没有你的情况下跑出同一个数</h1></div>
+  <div class="slide-foot"><span>1 / 17</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·知识移交：模型卡与交接》」——第6阶段。本章要回答的是：知识移交：模型卡与交接：这一阶段要交付什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「得其人不教，是谓失道；传非其人，慢泄天宝。」——《素问·气交变大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 17</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">知识移交：模型卡与交接：本课第 6 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">毕设的交付周期在答辩之后还有一段尾巴，而作者的身份在这段时间里会从「在校生」变成「已离校」。本系的毕设按模块分包定价，一个可交付单元 200,000 元/院、回本周期 3.9 个月——这个定价隐含一个前提：接手人能独立把它跑起来并继续维护。测试这个前提只需要一个动作：<strong>找一个没参与过你项目的人，给他交接包，看他在多长时间内跑出与你论文一致的主表数字</strong>。多数毕设在这个动作上失败，失败原因几乎都不是代码写得差，而是缺四样东西：环境、数据、口径、失败清单。缺哪一样，接手人都得回头找你，而那时候你已经不在。</p></div>
+  <div class="slide-foot"><span>3 / 17</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设的判据是「问题可复现—实验可对照—交付可接手」三条，缺一条不算毕业）+ 知识积累（本章 11 单元 16,562 汉字；三辨主 <strong>问题与数据 170</strong>；四位面（阶段结构）主 <strong>写作与移交 16562</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（交付要能接手，接手要能复算；一份只有作者会跑的代码在定价表上等价于零）+ 知识积累（教材讲到「部署应用」就停住了，没有讲模型离开作者之后靠什么维持；维持靠的不是文档的厚度，是四件可被独立验证的材料）</p></div>
+  <div class="slide-foot"><span>4 / 17</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、模型卡：十二个字段，缺一不可</div>
+                <div class="compact"><p>模型卡的作用是让一个陌生人判断「这个模型能不能用在我的场景里」。它不介绍你的方法有多新，只回答「它是什么、训在什么上、什么时候不该用」。</p></div></div>
+  <div class="slide-foot"><span>5 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、模型卡：十二个字段，缺一不可</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>字段</th><th>写什么</th><th>不合格的写法</th></tr></thead><tbody><tr><td>名称与版本</td><td>标识 + 版本号 + 生成日期</td><td>「最终版」</td></tr><tr><td>预期用途</td><td>一句话：给谁、在哪个环节、做什么判断</td><td>「辅助中医诊疗」</td></tr><tr><td>不适用场景</td><td>明确排除的人群、科室、任务</td><td>空着</td></tr><tr><td>输入</td><td>字段、格式、必需项、缺失处理</td><td>「病历文本」</td></tr><tr><td>输出</td><td>标签集、输出格式、是否含分数与依据</td><td>「辨证结果」</td></tr><tr><td>训练数据</td><td>来源、规模、时间段、纳排、授权状态</td><td>「真实病历若干」</td></tr><tr><td>标注</td><td>标注者资质、人数、一致性、弃权比例</td><td>「专家标注」</td></tr><tr><td>评估</td><td>指标、切分方式、基线、重复次数</td><td>「准确率 0.86」</td></tr><tr><td>分层表现</td><td>按类别与来源的最差子集</td><td>只给总体</td></tr><tr><td>已知失效</td><td>你验证过的失败情形，附最小复现</td><td>「少量误差」</td></tr><tr><td>依赖与运行</td><td>环境、依赖版本、一条命令、硬件要求</td><td>「按说明运行」</td></tr><tr><td>维护与退役</td><td>谁维护、漂移判据、何时停用</td><td>空着</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>6 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、模型卡：十二个字段，缺一不可</div>
+                <div class="compact"><p>「不适用场景」与「已知失效」这两栏是分水岭。一份诚实的模型卡会写「本模型未在儿科病例上验证，不建议用于十四岁以下人群」；一份不诚实的模型卡会把这两栏留空，让接手人自己去踩。留空的代价不是道德问题，是使用问题：接手人不知道边界，就会在边界外使用，然后失败，然后把失败归到「这个模型不行」。</p>
+<p>「评估」栏里的切分方式必须写，因为它是唯一能让接手人判断「0.86 是什么条件下的 0.86」的信息。同一个数字，按记录随机切与按机构切，含义完全不同。</p></div></div>
+  <div class="slide-foot"><span>7 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、交接包四件：代码、数据、环境、口径</div>
+                <div class="compact dense"><p>模型卡是说明书，交接包是本体。四件材料缺任何一件，复算就断在那一件上。</p>
+<div class="table-wrap"><table><thead><tr><th>件</th><th>内容</th><th>断掉的症状</th></tr></thead><tbody><tr><td>代码</td><td>从原始数据到主表的全部脚本，含清洗脚本</td><td>依赖一个手工整理的中间文件，无法重建</td></tr><tr><td>数据</td><td>原始数据或其合规引用方式、标注文件、切分文件</td><td>只知道有数据，拿不到或对不上</td></tr><tr><td>环境</td><td>依赖清单与版本锁定、运行命令、硬件要求</td><td>「我这能跑，你那报错」</td></tr><tr><td>口径</td><td>指标定义、阈值来源、弃权规则、命名对照</td><td>同一个词指两件事，数字对不上</td></tr></tbody></table></div>
+<p>第三件最容易被低估。Python 生态里「装最新版」是一个陷阱：同一个库的两个版本可能改变默认参数，而默认参数会改变结果。锁定版本清单（而不是只写包名）是复算的最低要求，成本是几分钟，收益是把「环境问题」这一类求助永久消除。</p></div></div>
+  <div class="slide-foot"><span>8 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、交接包四件：代码、数据、环境、口径</div>
+                <div class="compact"><p>第四件是中医 AI 项目特有的难点。「证型」「证候」「病位」这些词在不同教材、不同科室里指的范围不一样；你的标签集用的是哪一套，必须在口径文件里写清，并给出与常用编码体系的对照。没有这份对照，接手人看到「肝郁脾虚」不知道对应你标签集里的哪一个，模型卡再详细也用不起来。</p></div></div>
+  <div class="slide-foot"><span>9 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、验收：三个动作，一个都不能省</div>
+                <div class="compact"><p>交接是否成功，不由交付方宣布，由接手方验证。三个动作构成一条从「能跑」到「敢用」的阶梯。</p>
+<div class="table-wrap"><table><thead><tr><th>动作</th><th>谁做</th><th>通过标准</th><th>失败说明什么</th></tr></thead><tbody><tr><td>动作一：复算</td><td>未参与项目的人，只看交接包</td><td>跑出与论文主表一致的数字</td><td>环境、数据或口径有缺口</td></tr><tr><td>动作二：改一处</td><td>同一人，改一个参数或换一批输入</td><td>结果按预期变化，且能解释</td><td>参数没真正外置，或流程有隐藏假设</td></tr><tr><td>动作三：找一处错</td><td>同一人，按模型卡的失效清单复现一个失败</td><td>能复现，且失败形态与描述一致</td><td>失效清单是编的，或不可复现</td></tr></tbody></table></div>
+<p>动作二是最有用的一关，因为它测的不是「能不能跑」，而是「理解得对不对」。一个只会按原样运行的人，遇到新数据就束手无策；一个能改一处并解释结果变化的人，才算接住了。</p></div></div>
+  <div class="slide-foot"><span>10 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、验收：三个动作，一个都不能省</div>
+                <div class="compact"><p>动作三常被跳过，理由是「没必要自己揭短」。恰恰相反：把失效复现做成交接的一部分，等于把「这个模型什么时候不可信」从口头承诺变成了可检验的资产。接手人第一次遇到失败时，手里有清单，就不会把问题误判成「系统坏了」。</p></div></div>
+  <div class="slide-foot"><span>11 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">四、退役与责任边界</div>
+                <div class="compact dense"><p>任何模型都有停止使用的条件。移交时若不写明，停用就只能发生在压力最大的时刻，并且由最没有停机权的人临时决定。</p>
+<div class="table-wrap"><table><thead><tr><th>条件</th><th>判据</th><th>触发后做什么</th></tr></thead><tbody><tr><td>性能漂移</td><td>定期复评低于交接时的分层基线一定幅度</td><td>暂停使用，重新评估</td></tr><tr><td>上游变更</td><td>术语表、编码体系、数据源口径更新</td><td>重新映射并复评，未完成前标注「未适配」</td></tr><tr><td>场景外使用</td><td>出现模型卡「不适用场景」中的输入</td><td>拒绝输出或强制人工复核</td></tr><tr><td>人员变动</td><td>维护人离岗且未完成再交接</td><td>转入手工流程，不得无人维护运行</td></tr></tbody></table></div>
+<p>性能漂移的判据必须写成可测的形式。「效果变差就停」不是判据，「每季度在固定的回访样本上复评，若某一分层低于交接时基线若干个百分点则暂停」才是。具体幅度依场景与后果确定，本章不给数值。</p>
+<p>责任边界同样要写清：模型输出是建议，进入病历的每一条都必须有人复核并留痕；模型不承担判断责任，署名的人承担。这不是套话，它决定了出问题时能不能重建「当时可得的信息」。</p></div></div>
+  <div class="slide-foot"><span>12 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、常见失败模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>失败</th><th>症状</th><th>根因</th><th>纠正动作</th></tr></thead><tbody><tr><td>文档代替交接</td><td>交了三十页说明，没人跑通</td><td>说明多、可执行材料少</td><td>只留四件，每件附一条命令</td></tr><tr><td>环境不定版</td><td>「装最新版就行」</td><td>依赖未锁定</td><td>生成版本清单并实测</td></tr><tr><td>口径各说各话</td><td>同一个标签两种含义</td><td>无术语对照表</td><td>补标签集与编码体系对照</td></tr><tr><td>失效清单空缺</td><td>「基本没有失败」</td><td>未系统采集失败</td><td>从误差表反推三条最小复现</td></tr><tr><td>单点依赖</td><td>只有一个人会跑</td><td>未做接手验收</td><td>强制动作一由第三方执行</td></tr><tr><td>无退役条件</td><td>出问题才临时决定</td><td>未预设判据</td><td>写四条触发条件与责任人</td></tr></tbody></table></div>
+<p>「文档代替交接」是最常见的一种。它的成因不是懒，是混淆了两种文本：说明文档写给「想知道为什么的人」，交接包写给「要把它跑起来的人」。前者可以很长，后者必须很短，并且每一步都能被执行、被验证。</p></div></div>
+  <div class="slide-foot"><span>13 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、常见失败模式</div>
+                <div class="compact"><p>「单点依赖」在毕设里几乎是结构性的——一个人做，一个人会。破解办法只有一个：在答辩之前就让第三方跑一遍。这件事要在还有时间修的时候做，而不是在离校前一天做。</p></div></div>
+  <div class="slide-foot"><span>14 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><p><strong>完整交接的成本可能超过开发本身。</strong> 环境锁定、术语对照、失效复现，每一项都要额外时间；对一个 8 人月的毕设，交接准备通常要占最后阶段的相当一部分。可行的做法是把交接材料在过程中同步生成（数据卡、实验日志、参数配置本来就要写），而不是最后集中补。</p>
+<p><strong>移交不等于责任转移。</strong> 模型卡写清边界，只说明交付方尽到了说明义务，不意味着使用方可以免于复核；进入临床流程的每一条输出，仍须由具备资质的人员判断并留痕。</p>
+<p><strong>本章不给退役阈值，也不给维护周期。</strong> 漂移判据、复评频率、停机幅度，取决于预期用途、人群与后果，须依现行医疗人工智能与数据管理要求及所在机构制度确定。</p></div></div>
+  <div class="slide-foot"><span>15 / 17</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><p><strong>文中的定价、人月与验收时长均为本系毕设口径或便于说明的设定</strong>，不指向任何具体项目或机构；实际交付要求以合同、批准文件与所在单位制度为准。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<p><strong>免责声明：</strong> 本章为教学材料，不构成医学意见、诊断或治疗建议，也不构成合规或法律意见；模型的实际使用、维护与停用，须依现行规定与所在机构制度，由具备相应资质与职责的人员决定。</p></div></div>
+  <div class="slide-foot"><span>16 / 17</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="16">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>17 / 17</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 2 章 · 采集与质控：光照、色卡与重复性 · 幻灯片</title>
+<title>第 2 章 · 采集没定，模型只是在背光 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,221 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 2 章 · 采集与质控：光照、色卡与重复性</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 2 章 · 采集没定，模型只是在背光</h1></div>
+  <div class="slide-foot"><span>1 / 36</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·采集与质控：光照、色卡与重复性》」——教材第2章。本章要回答的是：采集与质控：光照、色卡与重复性：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「工欲善其事，必先利其器。」——《论语·卫灵公》</blockquote></div>
+  <div class="slide-foot"><span>2 / 36</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">采集与质控：光照、色卡与重复性：本课第 2 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一张舌象照片里，同一个像素的 RGB 值不是舌头的属性，是「舌头 × 光源 × 相机 × 白平衡算法」的乘积。换一只灯泡，淡红舌的 R/G 比可以从 1.42 掉到 1.31；按演算设定，这个位移比「淡红」与「淡白」两类之间的均值差（约 0.06）还大。也就是说，<strong>光照漂移能够单独把类别判反</strong>。而绝大多数舌象数据集没有色卡、没有曝光记录、没有拍摄距离，只有一张 JPEG。此时模型学到的既不是舌色也不是病机，是拍摄那天的天气。</p></div>
+  <div class="slide-foot"><span>3 / 36</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（图像判读的判据是「同一张图两次读一致」：读不一致的指标不进报告）+ 知识积累（本章 26 单元 1,625 汉字；三辨主 <strong>图像与采集 14</strong>；四位面（章群结构）主 <strong>采集与边界 1625</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 1）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（诊室不是暗房：自然光随时间变化、诊室灯色温不一、医师要迁就患者体位，快门、距离、角度全在现场临时决定）+ 知识积累（色彩是相对量而非绝对量，必须靠参照物还原；而「参照物」这件事在教材的采集章节里只有一句话，落到工程上却要一整套色卡、校正矩阵与重复性判据）</p></div>
+  <div class="slide-foot"><span>4 / 36</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、先承认：颜色是相对的</div>
+                <div class="compact"><p>相机传感器记录的是入射光强在各通道的积分，经过厂商的白平衡与色彩矩阵，才变成 JPEG 里的 RGB。这条链上每一步都引入了与「物体本色」无关的因子：</p>
+<span class="math-block">I<sub><span class="math-text">rgb</span></sub> = M<sub><span class="math-text">cam</span></sub> · R<sub><span class="math-text">obj</span></sub>(λ)· E(λ)</span>
+<p>其中 <span class="math">E(λ)</span> 是光源光谱功率分布，<span class="math">R<sub><span class="math-text">obj</span></sub></span> 是物体反射率，<span class="math">M<sub><span class="math-text">cam</span></sub></span> 是相机响应。同一块舌头（<span class="math">R</span> 不变），换光源（<span class="math">E</span> 变）或换相机（<span class="math">M</span> 变），<span class="math">I</span> 就变。所以「用 RGB 判断舌色」在物理上是不成立的，除非把 <span class="math">E</span> 与 <span class="math">M</span> 固定或用参照物消掉。</p>
+<p>这就是为什么中医舌诊客观化研究里，色卡几乎是必备件：它不是装饰，是把 <span class="math">E· M</span> 这个未知乘积<strong>测出来</strong>的唯一手段。</p></div></div>
+  <div class="slide-foot"><span>5 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、先承认：颜色是相对的</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>干扰因素</th><th>对像素的影响</th><th>能否事后补救</th></tr></thead><tbody><tr><td>色温（2700K–6500K）</td><td>整体 R/B 比偏移</td><td>有色卡可，无色卡不可</td></tr><tr><td>照度不均（单侧光源）</td><td>图内亮度梯度，同图两处不可比</td><td>部分可（平场校正）</td></tr><tr><td>镜面高光（舌面湿润）</td><td>局部饱和成 255，信息丢失</td><td>不可，只能遮掉</td></tr><tr><td>曝光（自动曝光在动）</td><td>整体增益变化，暗部截断</td><td>有原始 RAW 可，JPEG 不可</td></tr><tr><td>拍摄距离／角度</td><td>透视形变，面积不可比</td><td>部分可（需标定物）</td></tr><tr><td>相机内建美颜／锐化</td><td>局部对比度被人为改写</td><td>不可</td></tr></tbody></table></div>
+<p>这张表的后两列才是决策依据。<strong>能事后补救的才叫预处理，不能补救的只能叫质控门禁</strong>：拍坏了就重拍，不要指望算法。</p>
+<h3 id="从光子到-jpeg-一条会改写颜色的流水线">从光子到 JPEG：一条会改写颜色的流水线</h3></div></div>
+  <div class="slide-foot"><span>6 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、先承认：颜色是相对的</div>
+                <div class="compact"><p>把「相机」当成一个整体会漏掉真正动手脚的环节。传感器本身近似线性响应，输出的 RAW 只是各像素在滤镜阵列下的光子计数；用户拿到的 JPEG 已经过了一整条图像信号处理链：去马赛克（demosaic）、自动白平衡、色彩校正矩阵、伽马编码、锐化、降噪、色调曲线、JPEG 量化。这条链上多数步骤<strong>不可逆</strong>，而且各家厂商的实现不公开。两张不同手机拍的同一块舌头，差异往往不在传感器，而在白平衡算法对「画面里有一大块红色」的不同猜测。</p></div></div>
+  <div class="slide-foot"><span>7 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、先承认：颜色是相对的</div>
+                <div class="compact"><p>由此得到三个工程结论。第一，<strong>能留存 RAW 就留存 RAW</strong>。RAW 保留了线性响应与拍摄参数，事后还能用同一套校正重跑；JPEG 只剩厂商替你做完的决定，换算法也回不去。第二，<strong>位深决定暗部还有多少级</strong>。8 位每通道只有 256 级，舌体阴影处可能只落在几十级之内，量化步长相对信号很大；10 位或 12 位不是「更清楚」，而是让暗部的色相统计不被舍入噪声主导。第三，<strong>色彩空间有边界</strong>。sRGB 覆盖不了某些高饱和红，超出色域的像素会被裁剪到边界，裁剪之后无论怎么校正都恢复不了原色；如果研究涉及饱和红舌或染苔，至少要记录是否发生色域裁剪。</p></div></div>
+  <div class="slide-foot"><span>8 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、先承认：颜色是相对的</div>
+                <div class="compact"><p>还有两个物理概念决定了「色卡校正」的能力上限。其一是<strong>同色异谱</strong>（metamerism）：两块反射率曲线不同的物体，在某一种光源下可能给出相同的三刺激值，换一种光源就分开。色卡只能保证 24 个色块在该光源下被映射准，不能保证舌面这种宽谱反射体也准；所以校正后仍要用独立样本复核，而不是只看色卡残差。其二是<strong>镜面反射与漫反射的配比</strong>。舌面覆有唾液，湿润区在特定角度会把光源直接反射进镜头，形成高光；高光像素饱和后不携带任何舌色信息，且在视觉上把该区域「漂白」。用偏振片可以压掉一部分镜面分量，但偏振会改变有效光谱与亮度，必须作为工位的一部分固定下来，不能一半图有、一半图没有。</p></div></div>
+  <div class="slide-foot"><span>9 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、先承认：颜色是相对的</div>
+                <div class="compact"><p>光源侧的参数也要写进采集记录，而不是只写「室内光」。至少包括：色温（开尔文）、显色指数（CRI，越接近 100 越好）、照度（lux）与图内均匀度（最暗与最亮之比）、入射几何（45°/0° 还是 0°/45°）。<strong>几何比亮度更关键</strong>：正面直射会把镜面高光放大，45° 双侧入射让漫反射主导，舌面纹理与颜色都更稳定。演算设定一套门槛：CRI ≥ 95、图内照度均匀度 ≥ 0.8、镜面饱和像素占比 ≤ 2%；这些是【教学设定】，不是行业强制值，但它们的形状——「可测量、可验收、可拒收」——比具体数字更重要。</p></div></div>
+  <div class="slide-foot"><span>10 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、色卡校正与重复性：把光源和人一起管住</div>
+                <div class="compact dense"><p>标准做法朴素得近乎无聊：拍摄时在舌旁放一张色卡，事后取色卡各色块的中心像素，与厂商给出的参考值配对，解一个最小二乘问题。</p>
+<p>设实测向量 <span class="math">c<sub>i</sub> ∈ <span class="math-bb">R</span><sup>3</sup></span>（相机 RGB），参考向量 <span class="math">r<sub>i</sub> ∈ <span class="math-bb">R</span><sup>3</sup></span>（标准色度值），求矩阵 <span class="math">A</span> 与偏移 <span class="math">b</span> 使</p>
+<span class="math-block"><span class="math-op">min</span><sub>A,b</sub> ∑<sub>i=1</sub><sup>24</sup>|A c<sub>i</sub> + b - r<sub>i</sub>|<sup>2</sup></span>
+<p>24 个色块、未知量 12 个，超定，闭式解即可。工程上更常用的是把 <span class="math">b</span> 并入齐次坐标的 <span class="math">3×4</span> 矩阵一次解完。</p>
+<p>演算设定一组数看效果：未校正时，同一条舌在 4000K 与 5500K 下取色，平均色差 <span class="math">Δ E<sub>00</sub> ≈ 6.4</span>；做过 3×3 校正后残差降到 <span class="math">Δ E<sub>00</sub> ≈ 1.8</span>。作为参照，常用的可辨阈值口径是 <span class="math">Δ E<sub>00</sub> &amp;lt; 2</span> 时肉眼难以区分——校正把「明显的偏色」压到了「基本不可辨」。</p></div></div>
+  <div class="slide-foot"><span>11 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、色卡校正与重复性：把光源和人一起管住</div>
+                <div class="compact"><p>三点必须同时说清，否则这段会被误用：</p>
+<ol><li><strong>校正的是全局色彩映射，不是局部光照。</strong> 单侧光源造成的图内亮度梯度，3×3 矩阵修不了，要靠平场（flat-field）或干脆改拍摄工位。</li><li><strong>色卡必须在同一张图里、同一光照下。</strong> 事后再拍一张色卡，等于假设两次光照一致，这个假设正是要检验的东西。</li><li><strong>色卡不是万能的。</strong> 舌面湿润、镜面高光区饱和成 255，任何线性校正都还原不出被截断的信息。饱和像素只能排除，不能修复。</li></ol>
+<p><strong>重复性：同一受试两次拍，差多少算正常。</strong> 校正解决的是单张图内的色彩偏差，另一层是时间上的稳定性。质控的第二个问题是「稳定」。做法是让同一受试在同一工位间隔数分钟拍两次（重拍），对同一区域取色，比较两次的色差与面积差。</p>
+<p>重复性用<strong>组内相关系数</strong>（ICC）度量。单次测量的 ICC 大致形如</p></div></div>
+  <div class="slide-foot"><span>12 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、色卡校正与重复性：把光源和人一起管住</div>
+                <div class="compact"><span class="math-block"><span class="math-text">ICC</span> = <span class="frac"><span class="frac-num">σ<sup>2</sup><sub><span class="math-text">受试间</span></sub></span><span class="frac-den">σ<sup>2</sup><sub><span class="math-text">受试间</span></sub> + σ<sup>2</sup><sub><span class="math-text">测量误差</span></sub></span></span></span>
+<p>分母里误差项越大，ICC 越小。演算设定：<span class="math">σ<sup>2</sup><sub><span class="math-text">受试间</span></sub>=1.0</span>，<span class="math">σ<sup>2</sup><sub><span class="math-text">误差</span></sub>=0.25</span>，则 ICC ≈ 0.80；误差项若升到 0.67，ICC 掉到 0.60。这个数说明一件常被忽略的事——<strong>ICC 低不一定是设备差，也可能是受试间差异小</strong>（比如一群年轻人舌色都差不多），此时哪怕设备很好，ICC 也上不去。所以判据要写「重拍色差的中位数与 95 分位」，而不是只写 ICC。</p>
+<p>一条可执行的门槛（演算设定，非行业标准）：重拍色差中位数 ≤ 2.0、95 分位 ≤ 4.0、舌体分割面积变异系数 ≤ 8%。超限的图进「不可用」桶，不进训练集。<strong>把不合格的图留在训练集里，等于教模型「这张图的标签是噪声」</strong>。</p></div></div>
+  <div class="slide-foot"><span>13 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、色卡校正与重复性：把光源和人一起管住</div>
+                <div class="compact"><h3 id="校正矩阵怎么验-残差-留出色块与独立样本">校正矩阵怎么验：残差、留出色块与独立样本</h3>
+<p>解出 <span class="math">A,b</span> 只是开始，验证才是关键。24 个色块全部参与拟合时，残差一定好看；真正要回答的是「没参与拟合的颜色能不能也准」。做法是把色卡按色系分成拟合集与留出集（例如 18 块拟合、6 块留出，留出集覆盖红、黄、灰三类），拟合后在留出集上报告 <span class="math">Δ E<sub>00</sub></span> 的中位数与最大值。若留出集残差比拟合集高出一个量级，说明模型在插值之外没有泛化，常见原因是加了二次项却没有足够色块支撑——未知量一多，超定就变成欠定。</p>
+<p>加权也值得写清楚。色卡上的中性灰块决定白平衡是否被拉正，应当加权；与舌色接近的红、粉、橙色块决定分类边界附近的准确性，也应当加权；深蓝、深绿块与任务关系小，可以降权但不能全丢，否则矩阵在另一端会失控。校正后还要检查色块自身有没有饱和：若某个色块在原始图里已经截顶，它提供的是错误约束，应当剔除而不是硬拟合。</p></div></div>
+  <div class="slide-foot"><span>14 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、色卡校正与重复性：把光源和人一起管住</div>
+                <div class="compact"><p>色差的报告必须带单位与参照。<span class="math">Δ E<sub>00</sub></span> 是 CIEDE2000 色差，把明度差、彩度差、色相差按人眼敏感度加权合成；它没有绝对的「合格线」，常被引用的「约 1 为最小可觉差」也只是量级参照，随色区与观察条件变化。完整写法应包含：所用白点（如 D65）、观察者视场（如 2°）、色差公式版本、以及统计量（中位数、95 分位、最大值）。只写「色差很小」等于没写。</p>
+<h3 id="重复性的三种设计-别混成一个数">重复性的三种设计，别混成一个数</h3>
+<p>「同一受试两次拍差多少」其实有三种不同的设计，回答三个不同的问题。<strong>同场重拍</strong>：同一医师、同一工位、间隔数分钟拍两次，测的是设备与操作的即时稳定性。<strong>跨场重拍</strong>：不同日期、可能不同时段与不同光源，测的是工位对自然波动的抵抗能力。<strong>跨操作者重拍</strong>：两位医师各自摆位拍摄，测的是人的因素。三者不可互相代替；只做同场重拍会把「换人、换天就漂」的问题藏起来。</p></div></div>
+  <div class="slide-foot"><span>15 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">二、色卡校正与重复性：把光源和人一起管住</div>
+                <div class="compact"><p>ICC 的模型也要说明。常用的是双向随机、绝对一致性的 ICC(2,1)：它假设受试与测量场合都是抽样自更大总体，且关心的是绝对数值是否一致，而不是排序是否一致。只报一个 ICC 点估计不够，应同时给出 95% 置信区间；样本少时区间会很宽，宽到无法支持「一致性良好」的结论。ICC 还应与<strong>测量标准误</strong>（SEM）和<strong>最小可检测变化</strong>（MDC）并排报告：<span class="math"><span class="math-text">SEM</span> = s<span class="math-sqrt">√</span><span class="math-line">1-<span class="math-text">ICC</span></span></span>，<span class="math"><span class="math-text">MDC</span><sub>95</sub> ≈ 1.96<span class="math-sqrt">√</span><span class="math-line">2</span> <span class="math-text">SEM</span></span>。ICC 高只说明误差相对受试间差异小；SEM 才告诉你「同一个人的两次测量可能差多少」，后者才是临床可解释的量。</p></div></div>
+  <div class="slide-foot"><span>16 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">二、色卡校正与重复性：把光源和人一起管住</div>
+                <div class="compact"><p>还有一个常被忽略的分层问题：总体 ICC 可能被大类差异撑高。若样本里淡白、红、绛各占一部分，而类别间差异很大，即便每一类内部的重拍误差都不小，总体 ICC 仍可能漂亮。正确做法是<strong>按舌色分层报告 ICC 与重拍色差</strong>，尤其要看绛、紫暗这类样本少、颜色深的组；它们的信噪比通常最差，也最容易在总体统计里被平均掉。</p>
+<h3 id="质控门禁-把-不可用-定义在前面">质控门禁：把「不可用」定义在前面</h3>
+<p>门禁不是一句「拍清楚点」，而是一组可自动判定、可追溯的规则。演算设定一组检查项：色卡四角能否定位（失败即拒收）、镜面饱和像素占比（&gt; 2% 拒收或遮罩）、图像是否有明显运动模糊（以拉普拉斯响应方差相对同批中位数判断）、曝光直方图两端是否堆积（截顶比例）、尺度参照物在图中占的像素边长是否落在标定区间、舌体占画面比例是否过小、采集日志字段是否齐全。每一条都输出「通过／拒收＋原因码」，原因码进入统计。</p></div></div>
+  <div class="slide-foot"><span>17 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">二、色卡校正与重复性：把光源和人一起管住</div>
+                <div class="compact"><p>拒收率本身就是一个质控指标。演算设定：稳定工位的拒收率常在 5%–15%，若某周突然升到 30%，先查光源老化、相机设置被改、还是新人未培训，而不是去调模型。反过来，拒收率长期为 0 也值得怀疑——可能门禁形同虚设，或采集者学会了「绕过规则重拍直到过」。<strong>门禁的价值在于让失败可见</strong>，而不是让报表好看。</p>
+<p>最后是抽检。自动门禁只能拦「可计算」的缺陷，拦不住「色卡在但被舌体挡住一半」「光源没开只靠窗光」这类需要人看的问题。应当按固定比例（如每批次随机 10%）做双人目检，记录分歧并回灌到培训材料。抽检记录与门禁日志合起来，才构成一条可审计的采集链。</p></div></div>
+  <div class="slide-foot"><span>18 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、预处理：哪些是无害的，哪些在抹掉信号</div>
+                <div class="compact dense"><p>预处理常被当成「标准动作」照抄，其实每一项都在做取舍：</p>
+<div class="table-wrap"><table><thead><tr><th>操作</th><th>目的</th><th>风险</th></tr></thead><tbody><tr><td>缩放到固定尺寸</td><td>计算可控</td><td>各向异性缩放会改变形状比，齿痕、裂纹的形态特征失真</td></tr><tr><td>裁剪到舌体包围盒</td><td>去掉背景</td><td>包围盒由检测器给出，检测错则整体错位</td></tr><tr><td>白平衡／色卡校正</td><td>消光源</td><td>色卡缺失时用「灰世界」假设，遇到大面积红色（舌）会系统性偏色</td></tr><tr><td>去镜面高光</td><td>补全饱和区</td><td>修补值是人造的，边界处纹理不连续</td></tr><tr><td>直方图均衡</td><td>增强对比</td><td>直接改写颜色分布，与「舌色分类」的标签语义冲突</td></tr><tr><td>中值滤波去噪</td><td>平滑</td><td>抹掉细小的裂纹与齿痕边缘</td></tr></tbody></table></div>
+<p>第二行的坑值得单说：「灰世界」白平衡假设整幅图平均是灰的。舌象图里舌体常占 40% 以上且偏红，这个假设直接失效——它会把红色当偏色减掉，<strong>越是红舌，校正得越淡</strong>。这就是「自动化预处理把信号当噪声抹平」的典型例子，也解释了为什么很多流水线的结果看起来「干净」却判不准。</p>
+<h3 id="先定-量哪里-掩膜与取色域">先定「量哪里」：掩膜与取色域</h3></div></div>
+  <div class="slide-foot"><span>19 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">三、预处理：哪些是无害的，哪些在抹掉信号</div>
+                <div class="compact"><p>任何颜色统计都必须先回答「统计哪些像素」。整图取均值会被牙齿、嘴唇、背景、手指稀释；手工画框会引入操作者偏差；自动分割则把误差从「取色」转移到「边界」。工程上要固定一条链：分割得到舌体掩膜 → 向内腐蚀若干像素（演算设定 2–3 px）避开与唇、齿混合的边界带 → 剔除镜面高光与过曝像素 → 在该区域内计算统计量。腐蚀不是洁癖，是因为边界像素往往是舌体与背景的线性混合，颜色既不属于舌也不属于背景，留在统计里会把均值往背景方向拉。</p>
+<p>分区统计比整舌均值更有信息，也更需要定义。按解剖位置把舌体分为舌尖、舌中、舌边、舌根四区，是常见的做法，但分区边界本身是人为的：舌体长度按什么比例切、舌边取多宽，都要在标注规范里写死，并用同一套几何变换应用到所有图。否则「舌中偏淡」这个结论会随分区脚本的版本而变。每个区域还应报告有效像素数；有效像素太少的区域（例如被高光遮掉大半的舌根）不应输出均值，而应标记为「不可测」。</p></div></div>
+  <div class="slide-foot"><span>20 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">三、预处理：哪些是无害的，哪些在抹掉信号</div>
+                <div class="compact"><p>尺度也必须标定。像素是相对单位，舌体面积、齿痕宽度、裂纹长度要变成毫米，图里必须有一个已知尺寸的参照物，或者固定拍摄距离与焦距。演算设定：若参照物在图中占 <span class="math">s</span> 像素、实际边长 <span class="math">L</span> 毫米，则比例尺 <span class="math">k=L/s</span> 毫米每像素；面积按 <span class="math">k<sup>2</sup></span> 换算。没有参照物的图可以做分类，但不能做任何绝对测量——这条界限要在数据字典里写清楚，避免下游把像素面积当临床面积。</p>
+<h3 id="颜色空间怎么选-让距离接近知觉">颜色空间怎么选：让距离接近知觉</h3></div></div>
+  <div class="slide-foot"><span>21 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">三、预处理：哪些是无害的，哪些在抹掉信号</div>
+                <div class="compact"><p>RGB 三通道是设备相关的，且不是知觉均匀空间：同样大小的数值差，在暗部与亮部、在红区与绿区，人眼的感受完全不同。直接对 RGB 做欧氏距离或均值，会把「设备响应」当成「颜色差异」。更合适的做法是先转到与设备无关的色度空间，例如 CIELAB：<span class="math">L<sup>*</sup></span> 表示明度，<span class="math">a<sup>*</sup></span> 表示红—绿轴，<span class="math">b<sup>*</sup></span> 表示黄—蓝轴；再由 <span class="math">a<sup>*</sup>,b<sup>*</sup></span> 导出彩度 <span class="math">C<sup>*</sup>=<span class="math-sqrt">√</span><span class="math-line">a<sup>*2</sup>+b<sup>*2</sup></span></span> 与色相角 <span class="math">h=<span class="math-op">arctan</span>(b<sup>*</sup>/a<sup>*</sup>)</span>。舌色分类常用的判别量是 <span class="math">a<sup>*</sup></span>（偏红程度）、<span class="math">b<sup>*</sup></span>（偏黄程度）与 <span class="math">L<sup>*</sup></span>（荣枯、明暗），而不是 R/G 比。</p>
+<p>R/G 比不是不能用，而是要知道它的前提。若相机响应近似线性、且没有截顶，通道比值对整体增益不敏感，这是它的优点；但一旦经过伽马编码、自动白平衡或饱和度增强，比值就不再对应物理反射率，跨设备迁移会失败。若必须用比值，应在线性 RAW 上算，或至少在报告中说明所用色彩空间与传递函数。</p></div></div>
+  <div class="slide-foot"><span>22 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">三、预处理：哪些是无害的，哪些在抹掉信号</div>
+                <div class="compact"><p>色相角在低彩度处不稳定：当 <span class="math">C<sup>*</sup></span> 接近 0 时，<span class="math">a<sup>*</sup></span> 与 <span class="math">b<sup>*</sup></span> 都很小，微小的噪声就能让 <span class="math">h</span> 跳变几十度。淡白舌恰恰落在低彩度区，所以「用色相角区分淡白与淡红」在统计上很脆弱。更稳的做法是用 <span class="math">a<sup>*</sup></span> 的绝对值或投影到某个固定方向上的分量，并同时报告 <span class="math">C<sup>*</sup></span>；低彩度样本应单独分析，而不是与高彩度样本混在一个色相统计里。</p></div></div>
+  <div class="slide-foot"><span>23 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、增广：先问它是否与标签可交换</div>
+                <div class="compact dense"><p>增广的合法性有一条硬判据，比任何经验清单都可靠：</p>
+<blockquote><p>若变换 <span class="math">T</span> 满足 <span class="math">y(T(x)) ≠ y(x)</span>，则 <span class="math">T</span> 不可用于标签为 <span class="math">y</span> 的样本。</p></blockquote>
+<p>换句话说，增广必须与标签<strong>可交换</strong>（commute）。按这条判据过一遍常见操作：</p>
+<div class="table-wrap"><table><thead><tr><th>增广</th><th>对舌色分类</th><th>对舌体分割</th><th>说明</th></tr></thead><tbody><tr><td>水平翻转</td><td>可</td><td>可</td><td>左右对称，标签不变（除非病灶有侧别含义）</td></tr><tr><td>小角度旋转（±10°）</td><td>可</td><td>可</td><td>需同步变换掩膜</td></tr><tr><td>随机裁剪</td><td>谨慎</td><td>谨慎</td><td>可能裁掉舌边，颜色统计失真</td></tr><tr><td>亮度抖动</td><td><strong>不可</strong></td><td>可</td><td>亮度直接进入「淡／红」的判据</td></tr><tr><td>色相／饱和度抖动</td><td><strong>不可</strong></td><td>可</td><td>等于随机改标签</td></tr><tr><td>对比度拉伸</td><td><strong>不可</strong></td><td>可</td><td>同上，且与「淡白」的语义冲突</td></tr><tr><td>高斯噪声／模糊</td><td>可（小幅）</td><td>可</td><td>模拟对焦与传感器噪声，不改变色相</td></tr><tr><td>遮挡（Cutout）</td><td>谨慎</td><td>可</td><td>挡住舌体关键区等于删信息</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>24 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、增广：先问它是否与标签可交换</div>
+                <div class="compact"><p>最常见的错误，正是把「图像分类的标准增广包」原样套到舌色上：<code>ColorJitter(0.4, 0.4, 0.4)</code> 一开，模型就被明确训练成「颜色不重要」。这在 ImageNet 上是优点（狗在白天和黄昏都是狗），在舌色任务上是<strong>直接销毁标签</strong>。同一份增广代码，换个任务就从正则化变成投毒。</p>
+<p>分割任务宽松得多，因为标签是几何而非颜色：转、翻、缩放、轻微弹性形变都不改变「舌体在哪」的答案。这也解释了为什么分割模型往往比分类模型稳健——不是网络更强，是它的任务本身对光照不敏感。</p>
+<p>增广的强度还应当随样本量反向调整。演算设定：样本 200 例时，轻微增广（±5° 旋转、±3% 亮度抖动）能扩一点决策边界；样本 5,000 例时，同样的增广几乎不改变结果，因为真实变异已经覆盖了它。而错误的增广（改色相、拉对比度）在任何样本量下都是有害的。<strong>增广的收益随样本量递减，风险却不递减</strong>，这条不对称决定了它只该用来补边角，不该用来救主。</p></div></div>
+  <div class="slide-foot"><span>25 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、增广：先问它是否与标签可交换</div>
+                <div class="compact"><h3 id="标签函数视角-不是-看起来合理-而是-代入后不变">标签函数视角：不是「看起来合理」，而是「代入后不变」</h3>
+<p>把标签写成一个函数 <span class="math">y=ℓ(x)</span>，增广的合法性就有了可操作的定义：对样本 <span class="math">(x,y)</span>，变换 <span class="math">T</span> 合法当且仅当 <span class="math">ℓ(T(x))=y</span>。这个定义逼着人把「标签到底依赖什么」说清楚。若标签是「舌质淡白／淡红／红／绛／紫暗」，它依赖的是舌体区域的颜色分布；任何改变颜色分布的变换都不合法，哪怕它看起来只是「让图更自然」。若标签是「舌体边界在哪」，它依赖的是几何轮廓；颜色抖动不改变轮廓，因此合法——但前提是抖动后边界仍然可辨，且不会把舌体与背景的对比压到看不见。</p></div></div>
+  <div class="slide-foot"><span>26 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">四、增广：先问它是否与标签可交换</div>
+                <div class="compact"><p>翻转也有条件。左右翻转对多数舌象是合法的，因为舌质分类不区分左右；但如果标签包含「左侧舌边齿痕」这类方位信息，翻转就把标签改了。旋转同样：小角度旋转需要同步变换掩膜与分区；若旋转后补边用了黑色或镜像填充，填充区会进入统计，必须在掩膜里排除。裁剪最容易被误判为安全：随机裁掉 20% 的边缘，可能正好裁掉舌边的齿痕，也可能改变舌体占画面的比例；对「齿痕有无」这种依赖边缘的标签，裁剪不是保标签变换。</p></div></div>
+  <div class="slide-foot"><span>27 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">四、增广：先问它是否与标签可交换</div>
+                <div class="compact"><p>光度增广要单独说。对分割任务，轻微亮度抖动通常无害，因为轮廓不变；对颜色分类，亮度与色相直接进入判据，任何全局光度变换都在改标签。有人会争辩「真实采集也会有亮度波动，所以增广是在模拟噪声」——这句话只对了一半。真实波动是<strong>测量噪声</strong>，应当在采集端用色卡与门禁压小，而不是在训练端人为放大；把噪声当增广，等于告诉模型「同一个标签可以对应任意亮度」，学到的决策边界会比真实数据需要的更宽，遇到边界样本时更容易错。若确实要模拟测量噪声，应当从实测的重拍分布中采样（例如按 ICC 估出的误差方差），而不是拍脑袋设一个 <span class="math">± 0.4</span> 的抖动范围。</p></div></div>
+  <div class="slide-foot"><span>28 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">四、增广：先问它是否与标签可交换</div>
+                <div class="compact"><p>Mixup、CutMix 一类在自然图像上有效的混合增广，在舌色任务上要格外小心。它们对两张图做凸组合，生成的颜色往往不是任何真实舌色，标签线性插值也对名义类别没有意义；对分割任务，CutMix 还会制造不自然的边界，模型可能学会沿拼接缝分割。生成式增广（风格迁移、GAN 合成）同样如此：它能造出「看起来像舌象」的图，但颜色与纹理的联合分布未必符合采集物理，若拿它补少数类，可能把少数类的颜色推向一个不存在的区域。要用，就必须用独立批次做外部验证，而不能只看训练集上的损失。</p>
+<p>最后一条是流程纪律：<strong>先划分，再增广</strong>。常见错误是先对全量数据增广、再随机划分，导致同一张原图的多个副本同时落进训练集与测试集，测试分数被近邻泄漏抬高。正确顺序是按受试分组划分，训练集内部做增广，验证与测试集保持原始状态；测试时最多做确定性的预处理（缩放、校正），不做随机变换。增广策略还应版本化，写进实验记录——比较两个模型时，增广必须相同，否则分数差异无法归因。</p></div></div>
+  <div class="slide-foot"><span>29 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">五、工位：把变量钉死在物理世界</div>
+                <div class="compact"><p>最后落到最不技术、也最有效的一步：<strong>改造拍摄工位</strong>。演算设定一个有据可依的配置清单：</p>
+<ul><li>固定色温光源（如 5500K 高显色指数 LED），双侧 45° 入射，避免正面直射造成镜面高光；</li><li>固定相机位置与焦距，用颏托或定位框约束患者头部，距离误差控制在 ±1 cm；</li><li>手动曝光与固定白平衡，关闭自动模式与美颜；</li><li>每张图同框放色卡与尺度参照（边长已知的方块）；</li><li>采集软件强制填写：设备编号、光源编号、拍摄时间、色卡在位与否。</li></ul>
+<p>这套东西看起来像「硬件杂活」，实际收益比换模型大得多。<strong>模型的上限由数据分布决定，工位决定了分布有多窄</strong>。分布窄，一个浅层网络就能到 0.9 的敏感度；分布宽，再深的网络也只能在噪声里找平均。工程上先花两周改工位、再花两个月调模型，通常比反过来划算。</p></div></div>
+  <div class="slide-foot"><span>30 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">五、工位：把变量钉死在物理世界</div>
+                <div class="compact"><p>工位也有它的上限：它能钉住「设备与光照」这一层，钉不住「人」。不同医师的摆位习惯、患者张口的幅度与伸舌的时长，都会带来舌体形态的系统差异——一位医师习惯让患者伸舌三秒、另一位五秒，舌体的充血程度就不同。这类变异只能靠采集培训与重拍门禁压住，不能靠硬件解决。所以质控清单要同时包含物理项与操作项：物理项（光源、距离、白平衡）可验收，操作项（伸舌时长、拍摄张数、是否重拍）要靠培训与抽检。</p>
+<h3 id="验收-从清单到证据">验收：从清单到证据</h3>
+<p>工位改造完成后，不能凭「看起来不错」宣布完成，而要留下可复核的证据。验收至少包括：用照度计在舌台平面的五个位置（中心与四角）测照度，记录均值与均匀度；用色温计或光谱仪记录光源的色温、显色指数与光谱分布；拍一张含色卡与尺度参照的基准图，存档作为工位的「出生证明」；用一名志愿者做十次重拍，算出同场重拍的色差中位数与 ICC，作为基线。没有这四样，后续所有漂移都无法判断是工位变了还是人变了。</p></div></div>
+  <div class="slide-foot"><span>31 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">五、工位：把变量钉死在物理世界</div>
+                <div class="compact"><p>日常运行要有节奏。开机后用灰卡或白卡做一次白平衡确认；每周用色卡拍一张核查图，比较各色块读数与基线；每月做一次志愿者重拍，画出色差随时间的控制图；每半年（【教学设定】）复测光源输出与色温，因为 LED 会老化，输出下降与色温漂移都是渐进的。控制图上出现连续多点单向漂移，说明光源或相机在变，应先维护硬件，而不是重新训练模型把漂移「学进去」。</p>
+<p>任何改动都要走变更控制。换灯泡、换相机、升级采集软件、调整拍摄距离，都会改变数据分布；即使新工位「更好」，新旧数据也不能直接混在一起训练，除非做桥接研究：让同一批受试在新旧工位各拍一次，估计两者的系统偏差，再决定是否校正或分批建模。没有桥接就合并，等于把「工位版本」当成一个隐藏标签，模型可能学到「旧工位=某类」的捷径。</p></div></div>
+  <div class="slide-foot"><span>32 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">五、工位：把变量钉死在物理世界</div>
+                <div class="compact"><p>环境也要管。尽量用无窗或遮光诊室，避免自然光随时间变化；墙面与桌面用中性灰，避免彩色反光；采集者不穿鲜艳衣服、不戴有色手套，因为这些东西会在舌面形成色偏反射。这些细节听起来琐碎，却是「同一工位」能否成立的一部分。</p>
+<p>培训与责任要落到人。采集标准操作程序应写成可执行的步骤：核对受试身份与知情同意、调整坐姿与颏托、嘱受试自然伸舌并保持数秒、先拍色卡位再拍舌象、现场检查是否过曝或模糊、不合格立即重拍、上传时填写设备与光源编号。新人应经过讲解、示教、监督下操作、独立操作四步，并通过一批图的目检一致性考核后才能上岗；每年复训一次。操作者编号要写进日志，这样当某位操作者的拒收率或色差明显偏高时，能定位到人而不是笼统归因于「设备」。</p></div></div>
+  <div class="slide-foot"><span>33 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="33">
+  <div class="slide-inner"><div class="kicker">五、工位：把变量钉死在物理世界</div>
+                <div class="compact"><p>吞吐与质量的取舍要摆到台面上。演算设定：一套完整流程（核对、摆位、拍色卡、拍舌、复核）约需 3–5 分钟，比手机随手拍慢数倍；在门诊高峰，这会形成排队压力，进而诱发「赶时间跳过色卡」。管理上的对策不是降低标准，而是把采集放在独立房间、预约分时、或设置专岗；如果这些条件不具备，就应诚实承认该场景只能做「非标准化图像」，并在模型报告里标明适用范围，而不是假装标准已经执行。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>34 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="34">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有 <span class="math">Δ E</span>、ICC、变异系数数值均为<strong>演算设定</strong>，用于说明量级与判据形式，不代表任何实测结果，也不构成行业标准。</li><li>色卡校正的参考值须依所用色卡厂商的标定数据与现行色度规范执行；本章不指定具体型号。</li><li>固定工位有真实代价：增加单次采集时间（约 1–2 分钟）、需要场地与培训、降低基层可及性。<strong>这些成本必须显式承认</strong>，否则「标准化采集」会在推广时被绕过，最后又退回手机随手拍。</li><li>本章不评价任何相机、光源或色卡产品，也不构成设备采购建议。</li></ul>
+<p><strong>免责声明：</strong> 本章为医学图像采集与质量控制的教学讨论，不构成设备选型、诊疗或筛查建议；临床采集须遵循所在机构制度与伦理审查要求。</p></div></div>
+  <div class="slide-foot"><span>35 / 36</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="35">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>36 / 36</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

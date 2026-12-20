@@ -1,6 +1,6 @@
 {
   "chapter": "08-waizhi-xuewei",
-  "slideCount": 16,
+  "slideCount": 28,
   "segmentCount": 11,
   "slides": [
     {
@@ -31,55 +31,115 @@
     {
       "n": 6,
       "segment": 5,
-      "chars": 113
+      "chars": 414
     },
     {
       "n": 7,
+      "segment": 5,
+      "chars": 404
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 261
+    },
+    {
+      "n": 9,
       "segment": 6,
       "chars": 292
     },
     {
-      "n": 8,
+      "n": 10,
       "segment": 6,
-      "chars": 165
+      "chars": 383
     },
     {
-      "n": 9,
+      "n": 11,
+      "segment": 6,
+      "chars": 383
+    },
+    {
+      "n": 12,
       "segment": 7,
       "chars": 364
     },
     {
-      "n": 10,
+      "n": 13,
       "segment": 7,
-      "chars": 93
+      "chars": 341
     },
     {
-      "n": 11,
+      "n": 14,
+      "segment": 7,
+      "chars": 329
+    },
+    {
+      "n": 15,
       "segment": 8,
       "chars": 401
     },
     {
-      "n": 12,
-      "segment": 9,
-      "chars": 369
+      "n": 16,
+      "segment": 8,
+      "chars": 301
     },
     {
-      "n": 13,
+      "n": 17,
+      "segment": 8,
+      "chars": 309
+    },
+    {
+      "n": 18,
+      "segment": 8,
+      "chars": 401
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 392
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 347
+    },
+    {
+      "n": 21,
       "segment": 9,
       "chars": 334
     },
     {
-      "n": 14,
+      "n": 22,
+      "segment": 9,
+      "chars": 268
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 420
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 300
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 412
+    },
+    {
+      "n": 26,
       "segment": 10,
       "chars": 356
     },
     {
-      "n": 15,
+      "n": 27,
       "segment": 10,
       "chars": 104
     },
     {
-      "n": 16,
+      "n": 28,
       "segment": 11,
       "chars": 52
     }

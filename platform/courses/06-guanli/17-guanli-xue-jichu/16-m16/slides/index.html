@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 16 章 · 管理信息系统与数字化管理 · 幻灯片</title>
+<title>第 16 章 · 信息化不是把纸搬到屏幕上，是让决策在数据到达的地方发生 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,185 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 16 章 · 管理信息系统与数字化管理</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 16 章 · 信息化不是把纸搬到屏幕上，是让决策在数据到达的地方发生</h1></div>
+  <div class="slide-foot"><span>1 / 32</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《管理学基础·管理信息系统与数字化管理》」——教材第16章。本章要回答的是：管理信息系统与数字化管理：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「不明于计数而欲举大事，犹无舟楫而欲经于水险也。」——《管子·七法》</blockquote></div>
+  <div class="slide-foot"><span>2 / 32</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">管理信息系统与数字化管理：本课第 16 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">某院二〇一九至二〇二三年信息化投入四千一百万元，上线系统二十七个（HIS、检验、影像、电子病历、手麻、体检、院感、绩效……）。二〇二三年院内调查：临床医师平均每天登录 6.2 个系统、切换 41 次、用于&quot;找数据&quot;的时间约 52 分钟/班。同一年院长办公会讨论平均住院日，运营部花三天手工汇总五个系统的数据，做出来的数与病案首页相差 1.8 天。<strong>系统越多，数据越碎；投入越大，决策越慢。</strong> 这不是技术问题，是信息架构问题。</p></div>
+  <div class="slide-foot"><span>3 / 32</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（管理的判据是「目标可量、责任到岗、偏差可纠」）+ 知识积累（本章 11 单元 19,424 汉字；三辨主 <strong>组织与流程 187</strong>；四位面（章群结构）主 <strong>领导与控制 19424</strong>；引书 <strong>27 部 43 次</strong>；数值类命中 76）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（支付方式改革与绩效考核要求&quot;可核算到病种、到医师&quot;，这个粒度必须由系统提供；监管同时要求过程留痕、可追溯，纸质流程无法满足） + 知识积累（信息化被当成采购项目而不是管理工程：没有主数据标准、没有流程再造、没有数据责任归属，于是每个部门各买一套，集成靠人拉表）</p></div>
+  <div class="slide-foot"><span>4 / 32</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、数据、信息、知识：三层不是一个东西</div>
+                <div class="compact"><p>阿克夫一九八九年提出至今仍通用的分层：<strong>数据</strong>是记录（一次门诊、一个检验值、一条医嘱）；<strong>信息</strong>是有语境、可解释的数据（&quot;本月门诊量同比上升 6.3%，主要来自复诊&quot;）；<strong>知识</strong>是可行动的判断（&quot;复诊占比过高说明初诊入口不足，应调整转诊与宣传&quot;）；再往上是智慧，涉及价值与取舍。</p>
+<p>这个分层在医院里最有用的地方，是解释一个普遍现象：<strong>多数&quot;报表&quot;停在数据层。</strong> 一张月度指标表，如果没有口径说明（跟谁比、按什么统计、误差多大），它就不是信息，只是把数字排了队。管理层看着数字开会，讨论半天却做不出决定，原因通常是——<strong>没有人把数据翻译成一句可判断的话。</strong></p></div></div>
+  <div class="slide-foot"><span>5 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、数据、信息、知识：三层不是一个东西</div>
+                <div class="compact"><p>与之配套的是数据质量的六个维度：完整性、准确性、一致性、及时性、唯一性、可追溯性。医院最痛的是<strong>一致性</strong>：同一患者在门诊与住院两个系统里可能是两个人（无主索引），同一个收费项目在不同科室有两套编码，同一个科室在不同报表里有三种名称。一致性一旦缺失，所有汇总数都要打折，而决策者通常不知道要打几折。</p>
+<p>从数据到信息，中间隔着一道“翻译”，而这道翻译是要花人力、也要有标准的。一个检验值本身没有意义，只有被放进“谁、什么时候、和什么比”的语境里，才成为信息；再把信息接上“所以该怎么办”的判断，才成为知识。多数机构的报表停留在数据层，不是因为数据不够多，而是因为没有人负责翻译。管理层对着一堆数字开会、讨论半天做不出决定，症结通常不在数字，而在“没有人把它翻译成一句可判断的话”。</p></div></div>
+  <div class="slide-foot"><span>6 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、数据、信息、知识：三层不是一个东西</div>
+                <div class="compact"><p>数据质量的六个维度里，一致性是最难也最致命的。同一患者在门诊与住院系统里可能是两个人，同一收费项目在不同科室有两套编码，同一科室在不同报表里有三种叫法——这些不一致一旦存在，所有汇总数都要打折，而决策者往往并不知道要打几折。它的可怕之处在于“看起来精确”：数字对得上格式、对不上事实，比明显的空白更容易误导。</p>
+<p>“口径”是信息的前提，却常常在报表层才被临时商量。先有了一张要报的表，才回头定义分子分母、纳入排除、时间窗口——这样的口径必然随人、随时而变，同一指标这个月和上个月不可比。可行的做法是把口径前移到指标设计阶段：每个指标只有一个定义、一个来源系统、一个责任人；口径变了要留痕、要通知所有使用方。口径管理看着琐碎，却决定了“数据是不是资产”这件事。</p></div></div>
+  <div class="slide-foot"><span>7 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、数据、信息、知识：三层不是一个东西</div>
+                <div class="compact"><p>一个合成的场景（合成）能说明口径的破坏力：运营部用五个系统的数据手工汇总平均住院日，做出来的数与病案首页相差近两天；两个数都“没错”，只是统计的对象与时点不同。管理者若不知道这个差从哪来，就会在同一张桌子上为两个不同的数争吵，最后谁声音大听谁的。数据治理的第一课，往往不是“把数据弄准”，而是“把说的是不是同一件事弄清楚”。</p>
+<p>不同用途对数据质量的要求并不相同。诊疗用途最看重及时与准确，因为它要支撑当下的判断；科研用途最看重可追溯与完整，因为它要经得起复核；运营用途最看重一致与可比，因为它要在科室之间比较。把三种用途混在一套数据上，要么拖慢临床，要么拖垮分析。分用途、分级管理，比“一套标准包打天下”更现实。</p></div></div>
+  <div class="slide-foot"><span>8 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、数据、信息、知识：三层不是一个东西</div>
+                <div class="compact"><p>及时性与准确性之间，常常要做取舍。一个实时更新的床位看板，可能来不及核对每一次转床；一份经过多重校验的报表，可能晚了两天才出来。管理者要清楚自己此刻需要的是“快而粗”还是“慢而准”，而不是笼统地要求“又快又准”——两者兼得要么靠更大的投入，要么靠更早的设计。要求一个为“快”而生的系统同时提供“准”，结果往往是两头都不到位。</p></div></div>
+  <div class="slide-foot"><span>9 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、系统谱系：用哪一层解决哪一层的问题</div>
+                <div class="compact"><p><strong>事务处理系统（TPS）</strong>处理日常业务：挂号、收费、医嘱、发药、检验申请。特点是高频、结构化、要求稳定。<strong>管理信息系统（MIS）</strong>把 TPS 的流水汇总成报表：科室收入、工作量、床位使用率。<strong>决策支持系统（DSS）</strong>引入模型与情景：如果床位周转提高 0.5 天，收入与人力需求怎么变。<strong>高管信息系统/商业智能（EIS/BI）</strong>面向管理层做多维钻取与预警。</p>
+<p>判断：<strong>多数医院的状态是 TPS 齐全、MIS 靠人做、DSS 基本不存在。</strong> 而把 TPS 的原始数据直接喂给 DSS，得到的往往是&quot;看起来精确的错误&quot;——因为 TPS 记录的是业务动作，不是管理口径；口径要在中间层定义，不能指望在报表层现编。</p></div></div>
+  <div class="slide-foot"><span>10 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、系统谱系：用哪一层解决哪一层的问题</div>
+                <div class="compact"><p>系统谱系的价值，在于它把“用哪一层解决哪一层的问题”说清了。多数医院的状态是：事务处理层齐全、管理信息层靠人做、决策支持层基本不存在。问题不在于缺系统，而在于缺中间那层“把业务动作翻译成管理口径”的能力。把事务处理的原始流水直接喂给决策支持，得到的往往是“看起来精确的错误”——因为流水记录的是动作，不是口径，口径必须在中间层被定义，而不能指望在报表层现编。</p>
+<p>集成有三种做法，层次不能颠倒。点对点接口在系统数增加时接口数按平方增长，系统一多，维护必然失控；集成平台或总线让系统只与平台对接，接口数变成线性；统一数据平台则把数据按主题集中，供分析与二次利用。三者不是替代关系，而是层次关系：先有总线收敛接口，再有数据平台沉淀主题。跳过前一步直接建平台，常常是把混乱集中到了一个更贵的地方。</p></div></div>
+  <div class="slide-foot"><span>11 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、系统谱系：用哪一层解决哪一层的问题</div>
+                <div class="compact"><p>“先定规则再定系统”之所以难做到，是因为定规则要协调人，而上系统只要签合同。于是常见的路径是：先买系统，再让流程去适应系统，最后发现系统固化了一个本不该存在的流程。纠偏的办法，是把“流程与口径是否已定”设为立项的前置条件——流程没理清、口径没统一，就不进入采购。这条门槛会拖慢启动，但它拦下的，是后面无数次“系统改不动、只能靠人补”的返工。</p>
+<p>而且，系统上线不等于被使用。数字化的“最后一公里”在人身上：谁来培训、谁来兜底、旧习惯怎么过渡、出错时找谁。很多项目上线时轰轰烈烈，半年后一线退回纸质加表格，原因是新系统比旧办法更麻烦，而没人为此负责。以用促建，比以建代用更靠谱——先让一小部分人真的用起来、用顺了，再推广，远胜于一次性铺开再收拾残局。</p></div></div>
+  <div class="slide-foot"><span>12 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、系统谱系：用哪一层解决哪一层的问题</div>
+                <div class="compact"><p>决策支持层还有一个容易被忽略的前提：它需要“模型”和“假设”，而不只是数据。一个“床位周转提高之后收入与人力怎么变”的推演，背后是对病人结构、收费方式、人力弹性的假设；假设错了，模型再精致也是精致的错误。所以决策支持真正的产出，不是那个预测数字，而是“在什么假设下这个结论成立”——把假设摆出来，比把结论说得很确定更有价值。</p>
+<p>系统选型要守住“够用”这一条。功能清单越长，越容易让人产生“我们什么都有”的错觉；真正决定成败的，是核心流程跑不跑得顺、数据口径统不统一、异常有没有人管。为用不上的功能买单，是信息化最常见的浪费；而这些浪费又挤占了本用于“把核心做扎实”的资源。选型的判断标准，应该从“别人有什么”转向“我们最痛的那件事，它能不能解”。</p></div></div>
+  <div class="slide-foot"><span>13 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、系统谱系：用哪一层解决哪一层的问题</div>
+                <div class="compact"><p>系统也有“退役”的问题。旧系统上线的理由早已消失，却因为“数据还在里面”“还有人习惯用”而一直活着，成为维护成本与安全风险的来源。敢不敢让一个没人用的系统下线，和敢不敢让一个冗余的流程取消，是同一种能力：识别什么是真正的负担，并有魄力把它减掉。只做加法不做减法的信息化，最终会被历史包袱压垮。</p></div></div>
+  <div class="slide-foot"><span>14 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、数字化三段：门槛不在技术，在权限</div>
+                <div class="compact"><p><strong>第一段，流程数字化</strong>：把纸面流程搬上系统。收益是效率与留痕，风险是<strong>把旧流程的错误固化</strong>——一个原本冗余的审批链，上线后只是变得更快地冗余。这一段的典型产物是孤岛：每个科室解决自己的问题，接口留待以后。</p>
+<p><strong>第二段，业务数字化</strong>：用数据重构流程。预约分时、诊间结算、集中煎药与配送、检查检验结果互认——这些不是&quot;上系统&quot;，是<strong>先改流程，再让系统承载新流程</strong>。判断标准很硬：如果上线后没有人改变工作方式，那就只是给旧流程拍了张照片。</p>
+<p><strong>第三段，数字化业务</strong>：用数据定义新服务。慢病管理、治未病服务包、互联网复诊、真实世界研究。这一段的成败取决于两件事：数据能不能跨机构流动，以及新服务有没有合法的收费与责任边界。</p></div></div>
+  <div class="slide-foot"><span>15 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、数字化三段：门槛不在技术，在权限</div>
+                <div class="compact"><p>三段的门槛依次是：<strong>预算 → 权限 → 制度</strong>。第一段花钱能过，第二段要动别人的流程（必须有人有权拍板），第三段要动外部的规则（医保、物价、执业范围）。很多机构卡在第二段，误以为是技术不行，实际是<strong>没有人有权改流程</strong>。</p>
+<p>还有一条常被忽略的收益口：<strong>一次采集，多处使用。</strong> 临床数据原本为诊疗而产生，运营与科研只是二手使用者。若每个部门都要求&quot;再填一张表&quot;，采集成本会随部门数线性上升，而数据质量随填表人数下降——因为每个填表人都在猜口径。可行的做法是建立统一的数据字典与口径管理机制：每个指标只有一个定义、一个来源系统、一个责任人；新报表先用现有字段拼，拼不出才申请新增字段，且新增字段必须回填历史。这一条不会出现在任何一份立项报告里，但它决定了三年后这套系统是可用的资产，还是一堆需要人工调平的表格。</p></div></div>
+  <div class="slide-foot"><span>16 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、数字化三段：门槛不在技术，在权限</div>
+                <div class="compact"><p>三段数字化的收益，分布得极不均匀：第一段的收益看得见、算得清，容易被立项；第二、三段的收益往往转移到患者与员工身上——等待变短、重复劳动变少——不体现为收入，于是最容易被砍。这造成一个错位：投入最多、最见成效的往往是第三段，而预算最容易给的是第一段。评价数字化，不能只看财务回报，要看过程指标：等待时间、重复录入、跨系统切换、一次采集率。</p>
+<p>第一段“流程数字化”最常见的陷阱，是把旧流程的错误一起固化。一个原本冗余的审批链，搬上系统后只是变得更快地冗余；一个本可以合并的环节，被原样数字化之后，反而因为“系统就是这么设计的”而更难改。所以流程上线之前要先问一句：这个流程本身，值不值得被固化。用系统去承载一个坏流程，等于给坏流程发了一张长期通行证。</p></div></div>
+  <div class="slide-foot"><span>17 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、数字化三段：门槛不在技术，在权限</div>
+                <div class="compact"><p>“有没有人改变工作方式”这个判据，还可以再往下追一层：改变的是“动作”，还是只是“界面”？把纸质表单变成电子表单，动作没变，只是换了介质；把三次排队合并成一次诊间结算，动作真的变了。前者是数字化了“载体”，后者是数字化了“流程”。两者都算上了一套系统，但对患者与员工的意义完全不同。评判价值，要看流程被改写的深度，而不是界面的漂亮程度。</p>
+<p>“一次采集、多处使用”落地时，最大的阻力来自“多要一点数据”的冲动。每个新需求都会说“顺便再加几个字段”，累积起来，一线就要为无数个“顺便”买单。可行的治理，是给新增字段设一道闸：申请时必须说明“现有字段为什么不够用、这个字段谁会维护、历史上怎么回填”；答不出，就不批。这道闸的目的不是刁难，是让“加字段”这件事有成本，从而把“复用”变成默认选项。</p></div></div>
+  <div class="slide-foot"><span>18 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、数字化三段：门槛不在技术，在权限</div>
+                <div class="compact"><p>数字化业务还有一条常被低估的边界：新服务的成败，取决于“数据能不能跨机构流动”以及“新服务有没有合法的收费与责任边界”。慢病管理、互联网复诊、真实世界研究，技术上都做得到，卡住它们的往往不是技术，而是“出了事谁负责、钱从哪里来”。把这两件事当成技术问题的附属品，项目就会在最后一步撞墙。</p>
+<p>数字化最终是一种组织能力，不只是一套系统。它要求有人能用数据说话、有会议以数据为依据、有决策在数据面前改变主意。若一个机构上了很多系统，开会却仍然靠“我觉得”“我记得”，那数字化就还停留在工具层，没有进入决策层。用数决策的习惯，比任何一套软件都更难建立，也更值钱——它是数字化真正的“最后一公里”。</p></div></div>
+  <div class="slide-foot"><span>19 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、架构与治理：谁对数据负责</div>
+                <div class="compact"><p><strong>集成</strong>有三种做法。点对点接口：系统数为 n 时接口数按 n² 增长，二十七个系统意味着理论上有数百条接口，维护必然失控。集成平台/总线：系统只与平台对接，接口数线性增长。统一数据平台（临床数据中心/数据仓库）：把数据按主题集中，供分析与二次利用。三者不是替代关系，是层次关系。</p>
+<p><strong>主数据管理</strong>是数字化的地基，四类必须统一：患者主索引（同一人在所有系统里是同一个 ID）、药品与耗材编码、科室与人员编码、收费项目与医保编码的映射。主数据不做，后面所有分析都是沙上建塔。</p></div></div>
+  <div class="slide-foot"><span>20 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、架构与治理：谁对数据负责</div>
+                <div class="compact"><p><strong>治理</strong>要回答两个问题：谁是数据的<strong>所有者</strong>（业务部门——数据由它产生，也由它对内容负责），谁是数据的<strong>管理者</strong>（信息中心——保证系统运行、接口通畅、权限合规）。这条边界经常被搞混，于是出现一个常见局面：信息中心被要求&quot;保证数据准确&quot;，而它既不产生数据，也无权改业务流程。<strong>信息中心能保证&quot;系统在跑&quot;，不能保证&quot;数据对&quot;；数据对不对，只有产生数据的那一方能负责。</strong> 因此数据质量指标必须进入业务部门的考核，而不是信息中心的考核。</p>
+<p>“所有者”与“管理者”的分离，还能解释一个常见的推诿：数据错了，信息中心说是业务填错，业务说是系统设计不合理。这个循环之所以打不破，是因为“谁该负责”从没在制度里写清。解开的办法是把责任按环节切分：采集环节归业务、传输与存储归信息中心、口径定义归一个跨部门委员会。每一段都有主，出问题时才能定位到“是哪一段掉的链子”，而不是在部门之间空转。</p></div></div>
+  <div class="slide-foot"><span>21 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、架构与治理：谁对数据负责</div>
+                <div class="compact"><p>主数据统一，技术上不难，难在“谁来让渡命名权”。每个科室都习惯了用自己的叫法，统一编码意味着有人要改掉多年的习惯，还要承担改错的风险。所以主数据项目真正的工作，不在写代码，而在谈判：谁的标准被采纳、历史数据怎么映射、改错了谁兜底。把这些谈在前面，编码才落得下去；只发一张“统一编码表”而不解决利益与责任，表格会贴出来，系统里照旧各写各的。</p>
+<p>数据质量指标必须进入业务部门的考核，而不是信息中心的考核。原因很简单：谁能改变它，谁才该为它负责。检验科填错一个字段，信息中心没有任何办法替它改对；门诊办把科室名称改来改去，信息中心只能被动跟着改映射。把数据质量压在信息中心头上，等于让一个不掌握源头的人为结果负责，最后只能靠“人工调平”来交差，而调平恰恰掩盖了问题。</p></div></div>
+  <div class="slide-foot"><span>22 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、架构与治理：谁对数据负责</div>
+                <div class="compact"><p>数据资产的“血缘”值得被认真对待：一个指标是从哪几张表、经过哪些加工算出来的，要能一路追回去。没有血缘，一个数出了问题，排查就是大海捞针；有了血缘，才能定位到“是哪一步的哪个假设变了”。血缘、元数据、口径说明，这些“关于数据的数据”，看起来是额外的负担，实际是让数据可被信任的前提。没有它们，数据越多，猜疑越重。</p>
+<p>安全与合规不是技术部门的收尾动作，而是机构的边界。最小必要——只采集业务必需的信息；权限分级——按角色授予访问权；全程留痕——可审计；对外提供——去标识化。这些原则写起来简单，落地却要求每一次“多要一点数据”的冲动都被追问一次“真的必要吗”。数据的价值与风险是一枚硬币的两面，越是能打通，越要守住边界。</p></div></div>
+  <div class="slide-foot"><span>23 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、架构与治理：谁对数据负责</div>
+                <div class="compact"><p>治理需要顶层。分散在各科室的数据管理，最终会变成各管一段、互不认账；可行的做法是设一个跨部门的数据治理机制：谁定标准、谁裁决冲突、谁对全局质量负责。它不必是一个庞大的部门，但必须有明确的权责和能拍板的人。没有这个顶层，主数据统一不了、口径吵不完、责任永远在部门之间踢皮球。</p></div></div>
+  <div class="slide-foot"><span>24 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、算法与决策：别让工具替你做判断</div>
+                <div class="compact"><p>临床决策支持、AI 辅助诊断、DRG/DIP 分组器，都是把规则或模型嵌进流程。它们提高了一致性，也带来了三个必须写清楚的问题。</p>
+<p><strong>训练数据的偏倚。</strong> 模型学到的是历史数据里的模式，包括历史里的偏差。若某类人群在训练集中样本少，模型对这类人的表现就会系统性偏低，而这种偏低不会自我报告。</p>
+<p><strong>可解释性。</strong> 医师需要知道&quot;为什么提示这个&quot;，才能判断要不要采纳。不可解释的提示在临床场景里往往被忽略——不是因为保守，是因为无法核对。</p>
+<p><strong>责任归属。</strong> 算法不签字，签字的仍然是人。第四章讲过：决策是人在信息不足时的选择，算法提供的是概率与选项，不承担后果。<strong>因此&quot;系统建议&quot;不能成为免责理由，只能成为参考依据。</strong></p>
+<p>数据安全遵循最小必要与权限分级：只采集业务必需的信息、按角色授予访问权、全程留痕可审计、对外提供时去标识化。这些不是技术部门的合规动作，是机构的责任边界。</p></div></div>
+  <div class="slide-foot"><span>25 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、算法与决策：别让工具替你做判断</div>
+                <div class="compact"><p>算法与决策的关系，要放在“人在环”里看。临床决策支持、辅助诊断、分组器，它们提高的是一致性——同样的输入得到同样的提示，这是人做不到的。但它们提高不了一样东西：对具体情境的理解。算法不知道这个病人昨天家里出了什么事、不知道这位老人其实听不懂术语、不知道这条建议在这个科室的历史包袱下意味着什么。所以“人在环”不是对技术的不信任，而是承认判断的最后一公里，仍然需要一个能为后果负责的人。</p>
+<p>算法风险里，最容易被低估的是“它悄悄失效”。一个模型上线时表现很好，于是没人再去质疑它；可现实在变、诊疗在变、病人结构在变，模型的准确性会一点点漂走，而它的输出依然自信、依然精确到小数点。没有定期回测与漂移监控，这种失效是不可见的——直到某一天，有人发现“系统一直建议的那个方案，其实早就不适用了”。对算法，信任要有，但不能是无限期的信任。</p></div></div>
+  <div class="slide-foot"><span>26 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、算法与决策：别让工具替你做判断</div>
+                <div class="compact"><p>可解释性在临床场景里不是锦上添花。医师需要知道“为什么提示这个”，才能判断要不要采纳；不可解释的提示往往被忽略——不是因为保守，是因为无法核对。而“无法核对”在医疗里是致命的：一个不能说明理由的建议，和一个说不出依据的处方，性质是一样的。让人能追问“依据是什么”，是算法进入临床的最低门槛。</p>
+<p>自动化偏见是另一个必须防的坑：人一旦发现系统“大多数时候是对的”，就会不自觉地减少自己的核对，把判断悄悄让渡给工具。这时系统的小错误会被放大，因为没有人再拦。防它的办法，不是让人更信任系统，而是刻意保留“人必须独立判断”的环节——关键决策不让系统一键通过，异常必须人工复核。工具越强，越要给人留一个“不同意”的位置。</p></div></div>
+  <div class="slide-foot"><span>27 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、算法与决策：别让工具替你做判断</div>
+                <div class="compact"><p>分组器这类“规则型算法”，还有一个特殊的博弈问题：规则一旦公布，就会被优化。编码高套、诊断升级、把轻症往重里分，都是人在规则缝隙里的理性反应。这不是使用者道德败坏，是规则设计的必然结果——任何可被预测的规则都会被博弈。对策与指标反噬同源：规则要成组、要抽查、要看分布、要保留不能被规则完全覆盖的人工审核。算法替人做判断的地方越多，越需要有人在旁边盯着“它是不是被带偏了”。</p>
+<p>算法再强，也不能替人承担伦理与法律的责任。它不是行为的主体，不签字、不担责、不能被追责；一旦把它推到“替人做决定”的位置，出事时就会出现一个荒诞的局面：没有人负责，因为“是系统建议的”。所以算法治理的核心，不是让算法更聪明，而是把它牢牢放在“辅助”的位置上，让最终判断与最终责任，始终落在一个具体的、能负责的人身上。</p></div></div>
+  <div class="slide-foot"><span>28 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、算法与决策：别让工具替你做判断</div>
+                <div class="compact"><p>算法要可被审计。每一次给出建议、每一次被采纳或被推翻，都该留下痕迹：谁在什么时间、基于什么输入、得到了什么提示、最后怎么处理。没有这层留痕，事后既无法复盘“它为什么害了人”，也无法积累“它在什么情况下不靠谱”。可审计不是对算法的不信任，而是让“它到底有没有帮上忙”这件事，从感觉变成证据。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><ul><li><strong>本章不给投入比例、系统数量与响应时限的标准值。</strong> 四千一百万元、二十七个系统、6.2 个、41 次、52 分钟、1.8 天，是为一组对照而设的合成示例，不对应任何真实机构；系统建设与数据管理以现行网络安全、数据安全与个人信息保护规定及本院规划为准。</li><li><strong>数字化的收益难以短期核算。</strong> 效率收益常常被转移到患者与员工身上（等待变短、重复录入变少），不一定体现为收入；用短期财务指标评价信息化投入，几乎必然得出&quot;不划算&quot;的结论。评价应看过程指标：等待时间、重复录入次数、跨系统切换次数、数据一次采集率。</li><li><strong>技术不能修补管理缺陷。</strong> 流程本身冗余、责任本身不清、口径本身冲突，上系统只会把这些放大并加速。<strong>先定规则，再定系统</strong>；顺序反了，就是花钱买混乱。</li><li><strong>不构成信息化建设方案与技术选型意见。</strong> 涉及系统采购、数据共享、对外合作与算法应用的具体事项，须依网络安全、数据安全、个人信息保护与医疗质量管理规定办理。</li></ul></div></div>
+  <div class="slide-foot"><span>30 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><p><strong>免责声明：</strong> 本章为教学材料，讨论管理信息系统的层次、数字化路径与数据治理，不构成技术方案、采购建议或合规意见；涉及信息系统建设、数据共享与算法应用的具体事项，应依现行网络安全、数据安全、个人信息保护法律法规与所在机构制度办理，并由具备相应权限的机构决定。</p></div></div>
+  <div class="slide-foot"><span>31 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="31">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>32 / 32</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

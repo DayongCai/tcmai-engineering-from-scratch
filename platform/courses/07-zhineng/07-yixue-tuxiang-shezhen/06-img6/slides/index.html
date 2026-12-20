@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 6 章 · 类别不平衡与误判的代价 · 幻灯片</title>
+<title>第 6 章 · 不平衡不是数据问题，是决策问题 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,237 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 6 章 · 类别不平衡与误判的代价</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 6 章 · 不平衡不是数据问题，是决策问题</h1></div>
+  <div class="slide-foot"><span>1 / 38</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·类别不平衡与误判的代价》」——教材第6章。本章要回答的是：类别不平衡与误判的代价：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「权，然后知轻重。」——《孟子·梁惠王上》</blockquote></div>
+  <div class="slide-foot"><span>2 / 38</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">类别不平衡与误判的代价：本课第 6 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一个阳性率 2% 的筛查任务，把所有人都判为阴性，准确率 98%。这句话听起来像笑话，但它是绝大多数不平衡项目的真实基线——而那些报「准确率 96%」的模型，实际上比「全判阴性」还差。更麻烦的是阈值：0.5 这个数字没有任何医学含义，它只是 sigmoid 的中点。演算设定下，把阈值从 0.8 降到 0.3，能多抓 4 个真阳性，代价是多出 98 个假阳性。<strong>这个交换划不划算，取决于代价比，而不取决于模型</strong>。</p></div>
+  <div class="slide-foot"><span>3 / 38</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（图像判读的判据是「同一张图两次读一致」：读不一致的指标不进报告）+ 知识积累（本章 13 单元 12,495 汉字；三辨主 <strong>模型与训练 218</strong>；四位面（章群结构）主 <strong>分类与集成 12495</strong>；引书 <strong>2 部 3 次</strong>；数值类命中 14）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（筛查场景的阳性率天然很低，而采集又偏向「典型病例」，使训练集与真实场景的先验不一致）+ 知识积累（不平衡的处理有三条互不等价的路径：改数据、改损失、改阈值；多数项目只做了第一条，而真正决定临床可用性的是第三条）</p></div>
+  <div class="slide-foot"><span>4 / 38</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、不平衡从哪来，三种来源要分开</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>来源</th><th>表现</th><th>该由谁处理</th></tr></thead><tbody><tr><td>患病率低</td><td>真实世界阳性仅 1–5%</td><td>阈值与指标设计</td></tr><tr><td>采集偏置</td><td>数据集里阳性被刻意多收（「典型病例库」）</td><td>重加权或重采样，并在报告中声明先验</td></tr><tr><td>标注偏置</td><td>阳性判据严，边界病例被判为阴性</td><td>修判据，不是修数据</td></tr></tbody></table></div>
+<p>第二行是最容易被忽略的：很多舌象数据集为了「教学价值」，专门收典型病例，阳性比例高达 30–50%。在这样的数据上训出来的模型，部署到阳性率 2% 的门诊，<strong>阳性预测值会掉一个数量级</strong>——不是模型变差，是基础率变了。基础率的影响由贝叶斯公式决定：</p>
+<span class="math-block"><span class="math-text">PPV</span> = <span class="frac"><span class="frac-num"><span class="math-text">Sens</span>· π</span><span class="frac-den"><span class="math-text">Sens</span>·π + (1-<span class="math-text">Spec</span>)(1-π)</span></span></span>
+<p>其中 <span class="math">π</span> 是阳性率。演算设定 Sens = 0.90、Spec = 0.90：</p></div></div>
+  <div class="slide-foot"><span>5 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、不平衡从哪来，三种来源要分开</div>
+                <div class="compact"><ul><li><span class="math">π = 0.30</span>：<span class="math"><span class="math-text">PPV</span> = <span class="frac"><span class="frac-num">0.9×0.3</span><span class="frac-den">0.9×0.3+0.1×0.7</span></span> = <span class="frac"><span class="frac-num">0.27</span><span class="frac-den">0.34</span></span> ≈ 0.794</span></li><li><span class="math">π = 0.02</span>：<span class="math"><span class="math-text">PPV</span> = <span class="frac"><span class="frac-num">0.9×0.02</span><span class="frac-den">0.9×0.02+0.1×0.98</span></span> = <span class="frac"><span class="frac-num">0.018</span><span class="frac-den">0.116</span></span> ≈ 0.155</span></li></ul>
+<p>同一个模型，同一个敏感度与特异度，PPV 从 79% 掉到 16%。这就是「数据集里 30% 阳性、临床上 2% 阳性」造成的落差。<strong>报告里不写先验，等于隐藏了一个数量级的误差</strong>。</p>
+<h3 id="先验之外的三种-不平衡-谱-转诊与时间">先验之外的三种「不平衡」：谱、转诊与时间</h3></div></div>
+  <div class="slide-foot"><span>6 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、不平衡从哪来，三种来源要分开</div>
+                <div class="compact"><p>阳性率低只是最容易被看见的一种不平衡。还有三种更隐蔽，且不能用重采样修。<strong>谱不平衡</strong>：样本的病情严重程度与目标人群不同。教学数据常收典型、重症病例，模型学到的是「重症阳性」的特征；到了社区，轻症与早期病例占多数，这些样本在训练集里几乎没有，模型的敏感度会掉。<strong>转诊不平衡</strong>：只有被转诊的人才进入医院数据，而转诊本身经过一轮筛选；模型在「已转诊人群」上表现好，不代表在「未筛选人群」上也好。<strong>时间不平衡</strong>：疾病谱、拍摄设备、判读标准随年份变化，训练集集中在某几年，部署时已经换了一代设备。</p></div></div>
+  <div class="slide-foot"><span>7 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、不平衡从哪来，三种来源要分开</div>
+                <div class="compact"><p>这三种不平衡的共同点是：<strong>它们改变的是 <span class="math">P(x∣ y)</span>，而不只是 <span class="math">P(y)</span></strong>。重采样只能改先验 <span class="math">P(y)</span>，改不了「阳性长什么样」。若训练集的阳性都是典型淡白舌，过采样只是把典型样本复制更多遍，模型对非典型阳性仍然陌生。正确做法是分层采集：按病情严重程度、按设备、按年份分层，确保每一层都有一定数量的阳性与阴性；若某些层样本太少，应在报告里标明「该层未充分覆盖」，而不是假装总体指标代表所有层。</p>
+<p>验证偏倚也值得单独说。若「确诊」依赖一个不完美的参考检查，而模型只在高风险人群中被评估，敏感度会被高估——因为低风险人群中的阳性从未被确认。这类偏倚在筛查研究里很常见，表现为「模型在回顾性数据上很好，前瞻性应用后掉下来」。缓解办法包括：在前瞻性队列中评估、对参考检查阴性者做随访、或用贝叶斯潜类别模型估计敏感度与特异度（需要较强的假设）。无论哪种，报告都应说明参考标准是什么、是否独立于模型、是否对所有受试都做了。</p></div></div>
+  <div class="slide-foot"><span>8 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、不平衡从哪来，三种来源要分开</div>
+                <div class="compact"><p>基础率还会随<strong>应用环节</strong>变化。同一个模型，用在「初筛」环节面对的是 2% 阳性率，用在「复诊」环节可能是 20%，用在「专科会诊」可能是 50%。PPV 在这三个环节可以差一个数量级，而敏感度、特异度不变。所以部署时必须写明「本模型用于哪个环节、该环节的阳性率是多少」，不能笼统说「用于舌象筛查」。若模型跨环节复用，阈值与 PPV 都要按环节重算。</p>
+<h3 id="先验要写进报告-而不是藏在脚注">先验要写进报告，而不是藏在脚注</h3>
+<p>报告的「方法」一节应明确写出三个先验：数据集阳性率、验证集阳性率、目标场景阳性率。三者常常不同，且方向不一：教学数据集可能 30%，验证集按病例对照抽成 50%，目标场景只有 2%。若不写，读者会默认三者相同，从而把病例对照下的 PPV 当成筛查场景的 PPV。更规范的做法是附一张<strong>先验敏感性表</strong>：固定敏感度与特异度，列出目标阳性率在 0.5%、1%、2%、5% 时的 PPV。这张表不需要新实验，只是把同一个公式算几遍，却能直接暴露「低基础率下 PPV 很低」这个事实。</p></div></div>
+  <div class="slide-foot"><span>9 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、不平衡从哪来，三种来源要分开</div>
+                <div class="compact"><p>先验还会影响阈值的选择。同样的代价比，在 2% 阳性率下最优阈值偏高，在 20% 下偏低；把专科模型搬到社区而不重选阈值，等于用错了决策规则。报告应说明阈值是在哪个先验下选的，并给出「若目标先验不同，阈值应如何调整」的指引。若无法获得目标场景的先验，至少应做区间分析：在合理范围内取几个先验，看结论是否翻转；若翻转，说明这个模型对该场景不足以下结论。</p></div></div>
+  <div class="slide-foot"><span>10 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、指标：四个格子与两条曲线</div>
+                <div class="compact dense"><p>一切讨论从混淆矩阵开始：</p>
+<div class="table-wrap"><table><thead><tr><th></th><th>预测阳性</th><th>预测阴性</th><th>合计</th></tr></thead><tbody><tr><td>实际阳性</td><td>TP</td><td>FN</td><td><span class="math">P</span></td></tr><tr><td>实际阴性</td><td>FP</td><td>TN</td><td><span class="math">N</span></td></tr></tbody></table></div>
+<p>四个常用量：</p>
+<p><span class="math-block"><span class="math-text">Sens</span>=<span class="frac"><span class="frac-num">TP</span><span class="frac-den">P</span></span>,  <span class="math-text">Spec</span>=<span class="frac"><span class="frac-num">TN</span><span class="frac-den">N</span></span>, 
+<span class="math-text">PPV</span>=<span class="frac"><span class="frac-num">TP</span><span class="frac-den">TP+FP</span></span>,  <span class="math-text">NPV</span>=<span class="frac"><span class="frac-num">TN</span><span class="frac-den">TN+FN</span></span></span></p>
+<p>性质差别很大：敏感度与特异度<strong>不依赖阳性率</strong>（只依赖判据），PPV 与 NPV <strong>强依赖阳性率</strong>。所以跨数据集比较模型时，可以比 Sens/Spec，不能直接比 PPV——除非两边的 <span class="math">π</span> 相同。这条规矩在论文复现里被违反得极频繁。</p></div></div>
+  <div class="slide-foot"><span>11 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、指标：四个格子与两条曲线</div>
+                <div class="compact"><p><strong>ROC 与 PR：不平衡时别只看 AUC。</strong> ROC 曲线画的是 <span class="math"><span class="math-text">TPR</span></span> 对 <span class="math"><span class="math-text">FPR</span></span>。FPR 的分母是 <span class="math">N</span>，当 <span class="math">N</span> 极大时，FPR 的一点变化对应大量假阳性，而曲线看上去仍然「很靠左上角」。所以<strong>在不平衡数据上，ROC-AUC 会系统性地显得乐观</strong>。</p>
+<p>PR 曲线的横轴是召回（= Sens），纵轴是精确率（= PPV）。它直接暴露「报警里有多少是真的」，因而对不平衡敏感。同一个模型，ROC-AUC 可能 0.93 看起来很好，PR-AUC 只有 0.21——后者才反映临床体验。</p>
+<p>经验做法：<strong>两个都报，并说明基线</strong>。PR 曲线的基线不是 0.5，而是阳性率 <span class="math">π</span>。<span class="math">π=0.02</span> 时，PR-AUC 0.21 相当于「比随机好 10 倍」，而 ROC-AUC 0.93 无法表达这层含义。</p>
+<h3 id="指标不是越多越好-先问它回答哪个问题">指标不是越多越好：先问它回答哪个问题</h3></div></div>
+  <div class="slide-foot"><span>12 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、指标：四个格子与两条曲线</div>
+                <div class="compact"><p>指标可以按「回答什么问题」分成四组。<strong>判别力</strong>：模型能不能把阳性排在阴性前面，代表是 ROC-AUC、PR-AUC；<strong>决策力</strong>：在某个阈值下判对了多少，代表是敏感度、特异度、PPV、NPV；<strong>校准</strong>：模型说 0.8 时实际阳性率是不是 0.8，代表是可靠性图、Brier 分数、对数损失；<strong>临床效用</strong>：按代价算总账划不划算，代表是净收益、决策曲线。四组回答不同问题，不能用一个数替代另一组。只报 AUC，等于只回答了第一组；只报准确率，连第一组都没答好。</p></div></div>
+  <div class="slide-foot"><span>13 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、指标：四个格子与两条曲线</div>
+                <div class="compact"><p>单标签多分类里，<strong>macro 平均</strong>给每个类同等权重，<strong>micro 平均</strong>按样本数加权，<strong>weighted 平均</strong>按类频率加权。三者在小类上差异很大：5 类里最小类占 3%，macro 会让它占 20% 权重，micro 只占 3%。报告应写明用的哪种，并至少给出「每类敏感度 + macro 平均」；若只给 micro，小类的糟糕表现会被大类掩盖。<strong>balanced accuracy</strong> 是 macro 敏感度的别名，适合不平衡多分类，但它假设各类同等重要——临床上未必。</p></div></div>
+  <div class="slide-foot"><span>14 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、指标：四个格子与两条曲线</div>
+                <div class="compact"><p>阈值相关的指标（F1、敏感度、特异度、PPV）都依赖一个决策点，不能脱离阈值单独比较。两个模型 F1 相差 0.05，可能只是阈值不同；要比较判别力，应看与阈值无关的 AUC 或 PR-AUC；要比较决策力，应固定同一个临床阈值再比。<strong>F1 还有一个特性：它完全忽略 TN</strong>，在阴性极多的筛查场景里，一个把所有人都判阳性的模型可以有不错的召回，F1 也不难看，但特异度为 0。这就是为什么 F1 不能单独用于筛查评估。</p>
+<p>MCC（马修斯相关系数）同时用到四个格子，对不平衡比 F1 稳，取值范围 <span class="math">[-1,1]</span>，0 表示随机；代价是它不如敏感度、特异度直观，临床读者不熟悉。Cohen's kappa 与 MCC 在二分类下数值接近，但 kappa 对边际分布敏感，类极不平衡时会出现「高一致率、低 kappa」的悖论（第 8 章详述）。选哪个取决于读者：给临床看，敏感度、特异度、PPV 最直观；给建模比较，MCC 或 PR-AUC 更稳。</p></div></div>
+  <div class="slide-foot"><span>15 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">二、指标：四个格子与两条曲线</div>
+                <div class="compact"><p>所有指标都要带不确定性，且要按<strong>受试</strong>做重采样。同一人的多张图相关，按图 bootstrap 会低估区间；按受试 bootstrap 或聚类稳健法才诚实。两个模型在同一测试集上比较时，应用配对方法（McNemar、配对 bootstrap），而不是看两个独立区间是否重叠。若测试集只有几十个阳性，敏感度的区间会宽到 ±0.1 以上，此时「A 比 B 高 3 个点」几乎没有意义。</p>
+<h3 id="四格子的最小报告格式">四格子的最小报告格式</h3>
+<p>不管用什么指标，四个格子是根。最小报告格式应包含：测试集的总数、阳性数、阴性数；选定阈值下的 TP、FP、TN、FN 绝对数；由四格算出的敏感度、特异度、PPV、NPV，各带 95% 区间；阈值本身及来源。只给比率不给绝对数，读者无法判断精度；只给敏感度、特异度不给 PPV，读者无法判断在目标人群中的体验；只给点估计不给区间，读者无法判断差异是否真实。</p></div></div>
+  <div class="slide-foot"><span>16 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">二、指标：四个格子与两条曲线</div>
+                <div class="compact"><p>四格还能反推很多量。准确率 = (TP+TN)/总数；平衡准确率 = (敏感度+特异度)/2；F1 = 2TP/(2TP+FP+FN)；MCC 由四格直接算；约登指数 = 敏感度+特异度−1。这些量不必全部报，但要能算；报告里给四格，等于给了读者复算的入口。<strong>可复算的报告，比堆满指标的报告更可信</strong>。</p></div></div>
+  <div class="slide-foot"><span>17 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、阈值：把打分与决策分开</div>
+                <div class="compact dense"><p>这是全章的核心操作。模型输出的是分数（或未校准的概率），阈值是<strong>决策规则</strong>，两者应当解耦：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">分数 → [阈值] → 阳性/阴性</code></pre></div>
+<p>阈值的选择有两条路。</p>
+<p><strong>路一：按代价最小化扫描。</strong> 演算设定 1,000 例（阳性 20、阴性 980），<span class="math">C<sub>FN</sub>=10</span>、<span class="math">C<sub>FP</sub>=1</span>：</p>
+<div class="table-wrap"><table><thead><tr><th>阈值</th><th>TP</th><th>FP</th><th>Sens</th><th>Spec</th><th>PPV</th><th>代价 <span class="math">10· FN+FP</span></th></tr></thead><tbody><tr><td>0.90</td><td>4</td><td>8</td><td>0.20</td><td>0.992</td><td>0.333</td><td>168</td></tr><tr><td>0.80</td><td>8</td><td>20</td><td>0.40</td><td>0.980</td><td>0.286</td><td><strong>140</strong></td></tr><tr><td>0.50</td><td>14</td><td>98</td><td>0.70</td><td>0.900</td><td>0.125</td><td>158</td></tr><tr><td>0.30</td><td>18</td><td>196</td><td>0.90</td><td>0.800</td><td>0.084</td><td>216</td></tr></tbody></table></div>
+<p>最优点在 0.80 附近。注意两个反直觉之处：</p></div></div>
+  <div class="slide-foot"><span>18 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、阈值：把打分与决策分开</div>
+                <div class="compact"><ul><li><strong>最优阈值远离 0.5</strong>，且高于 0.5。因为基础率只有 2%，把阈值放低会引入海量假阳性，代价比 10:1 也补不回来。</li><li><strong>即使最优点，PPV 只有 0.286</strong>。也就是说，报警里约七成是假的。这不是模型差，是 2% 基础率的数学后果。任何声称「高准确率、低误报」的筛查模型，在低基础率下都应被追问 PPV。</li></ul>
+<p><strong>路二：贝叶斯阈值。</strong> 若模型输出的是校准良好的概率，判阳的条件是</p>
+<span class="math-block">p(y=1∣ x) &gt; <span class="frac"><span class="frac-num">C<sub>FP</sub></span><span class="frac-den">C<sub>FP</sub>+C<sub>FN</sub></span></span></span>
+<p>代入 <span class="math">C<sub>FP</sub>=1</span>、<span class="math">C<sub>FN</sub>=10</span>，得阈值 <span class="math">1/11 ≈ 0.091</span>。这个数与上面扫描得到 0.80 相差很远——原因不是公式错，而是<strong>模型没校准</strong>：大量阴性样本的分数堆在 0.1–0.5 之间，使 0.091 这条线切进了一大片噪声。</p></div></div>
+  <div class="slide-foot"><span>19 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">三、阈值：把打分与决策分开</div>
+                <div class="compact"><p>所以正确的工作流是三段：先做<strong>校准</strong>（可靠性曲线、Platt/等渗回归），再用公式算理论阈值，最后在验证集上做<strong>敏感性分析</strong>（阈值在理论值附近 ±50% 波动时，敏感度与 PPV 如何变）。跳过第一段直接用 0.5，或跳过第三段直接用理论值，都会在部署时出问题。</p>
+<p>敏感性分析这一步值得写细。做法是把阈值从 0.5T 扫到 1.5T（T 为选定值），在每一档记录 Sens、Spec、PPV 与期望代价，画成四条曲线。若曲线在最优点附近很平（阈值变动 20%，代价只涨 5%），说明这个选择是稳的；若很陡，说明阈值稍一偏移代价就翻倍，此时应当保留更大的安全裕度，或干脆把灰区交给人工。<strong>一条陡的曲线比一个漂亮的单点更有说服力</strong>，因为它承认了不确定性的存在。</p></div></div>
+  <div class="slide-foot"><span>20 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">三、阈值：把打分与决策分开</div>
+                <div class="compact"><p>另一件事是灰区。若灰区占比过高（演算设定：超过 25% 的样本落在 0.2–0.6 之间），说明模型对这批样本没有区分力，把它硬塞进二分只是把不确定性伪装成确定性。此时正确的输出是「建议复核」，而不是硬给一个阳性或阴性。灰区比例本身应当作为一个指标进入报告——它是「模型能不能用」的直接度量。</p>
+<h3 id="校准-阈值之前必须先做的事">校准：阈值之前必须先做的事</h3>
+<p>阈值公式的前提是「输出是概率」，而多数模型的原始输出只是一个分数。<strong>校准</strong>要回答的是：模型说 0.8 的那批样本里，实际阳性率是不是 0.8。检查方法是可靠性图：把预测概率分成若干箱，横轴是箱内平均预测，纵轴是箱内实测阳性率；理想情况落在对角线上。常见的偏离有两种：<strong>过度自信</strong>（预测 0.9，实测 0.7，曲线低于对角线）与<strong>欠自信</strong>（预测 0.6，实测 0.8）。深度网络的交叉熵训练常导致过度自信，尤其在样本少、训练久时。</p></div></div>
+  <div class="slide-foot"><span>21 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">三、阈值：把打分与决策分开</div>
+                <div class="compact"><p>校准方法有参数与非参数两类。<strong>Platt 缩放</strong>在分数上拟合一个 logistic 回归，只调两个参数，样本少时稳；<strong>等渗回归</strong>拟合单调分段常数，灵活但容易过拟合，需要足够样本；<strong>温度缩放</strong>只调一个温度参数，适合多分类。无论哪种，校准参数必须在<strong>验证集</strong>上拟合，在测试集上评估；若在同一批数据上又拟合又评估，校准看起来完美，部署后失效。校准后还应检查<strong>分组校准</strong>：总体校准好，不代表每个亚组都好；若某设备或某舌色组的曲线系统性偏离，说明模型在该组上有偏。</p>
+<p>校准与判别力是两件事。一个模型可以 AUC 很高但校准很差（排序对、概率偏），也可以校准好但 AUC 一般（概率准、区分弱）。阈值决策需要校准，模型比较需要判别力，两者都要报。<strong>Brier 分数</strong>同时包含校准与判别，可作为一个综合量，但它依赖阳性率，跨数据集比较时要谨慎。</p></div></div>
+  <div class="slide-foot"><span>22 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">三、阈值：把打分与决策分开</div>
+                <div class="compact"><p>阈值跨场景迁移是另一个坑。在 A 医院验证集上选出的 0.8，到了 B 医院可能因为设备、人群、判读习惯不同而不再最优；即使模型不变，分数的分布也会平移。迁移前应做<strong>分数分布对齐</strong>检查：把两地的阴性样本分数分布画在一起，若整体平移，阈值要跟着平移；若形状不同（一方更分散），说明模型在 B 地的区分力本身下降，不能只调阈值。更稳的做法是每个场景用自己的验证集重选阈值，并把「阈值版本」写进部署配置。</p>
+<p>灰区与拒答是阈值决策的延伸。与其在 0.5 附近硬切，不如设两条线：高于上线判阳性、低于下线判阴性、中间判「建议复核」。两条线的位置由代价与复核资源共同决定；复核资源有限时，灰区不能太宽，否则流程被压垮。灰区的样本应单独统计其阳性率——若灰区阳性率接近总体，说明模型在灰区没有提供信息，复核只是随机抽样；若灰区阳性率显著高于总体，说明模型「知道自己不确定」，灰区设计有效。</p></div></div>
+  <div class="slide-foot"><span>23 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">三、阈值：把打分与决策分开</div>
+                <div class="compact"><p>敏感性分析的写法也要具体。除了阈值 ±50%，还应看<strong>代价比</strong>变化：若 <span class="math">C<sub>FN</sub>:C<sub>FP</sub></span> 从 10:1 变成 5:1 或 20:1，最优阈值与对应代价如何变。若最优阈值对代价比极敏感，说明决策不稳，应把代价比的不确定性一并报告；若很平，说明选择稳健。<strong>一个只在某个精确代价比下才成立的阈值，不能作为默认配置</strong>。</p></div></div>
+  <div class="slide-foot"><span>24 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、重采样与代价敏感：能做什么，不能做什么</div>
+                <div class="compact"><p>三条路径各有适用边界：</p>
+<div class="table-wrap"><table><thead><tr><th>方法</th><th>做什么</th><th>优点</th><th>代价</th></tr></thead><tbody><tr><td>重采样</td><td>过采样少数类／欠采样多数类</td><td>简单，不改模型</td><td>过采样易过拟合；欠采样丢信息</td></tr><tr><td>类权重</td><td>损失里给少数类更大权重</td><td>不改数据分布</td><td>权重需与代价比一致，否则只是换了个偏差</td></tr><tr><td>阈值调整</td><td>只动决策规则</td><td>最轻，可事后做</td><td>需要校准，且不改排序质量</td></tr></tbody></table></div>
+<p>第三条最被低估：<strong>它不改变模型的排序能力（AUC 不变），但直接决定临床可用性</strong>。很多项目花两个月做重采样，收益不如花两天做阈值扫描。</p></div></div>
+  <div class="slide-foot"><span>25 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、重采样与代价敏感：能做什么，不能做什么</div>
+                <div class="compact"><p>类权重的写法很直接：交叉熵里给每个样本乘一个权重 <span class="math">w<sub>y</sub></span>，常取 <span class="math">w<sub>k</sub> = <span class="frac"><span class="frac-num">N</span><span class="frac-den">K· N<sub>k</sub></span></span></span>（<span class="math">N<sub>k</sub></span> 为第 <span class="math">k</span> 类样本数）。它等价于把「少数类判错」罚得更重。要点是<strong>权重应当与代价比一致，而不是与样本数反比</strong>——这两者经常被混为一谈。若真实代价比是 10:1，而样本数反比算出来是 50:1，那么按样本数加权会过度偏向少数类，PPV 崩掉，临床每天被几十条假警报淹没。正确做法是先按代价定权重，再看是否需要重采样补齐。</p>
+<p>还有 focal loss 一类做法：在交叉熵前乘 <span class="math">(1-p<sub>t</sub>)<sup></sup>gamma</span>，把「已经判对的简单样本」权重压低。这在目标检测里常用，搬到医学图像分类要谨慎——若阳性样本本身就少，压低简单样本等于把注意力全压到难例上，而难例往往是标注本身有争议的那批（第 8 章），最终效果是放大标签噪声。用之前先问一句：这些「难例」，是模型没学会，还是标签没标对？</p></div></div>
+  <div class="slide-foot"><span>26 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">四、重采样与代价敏感：能做什么，不能做什么</div>
+                <div class="compact"><p>合成少数类过采样（SMOTE 一类）在图像上要格外小心。它的做法是在两个少数类样本之间线性插值，生成新样本。在低维表格数据上这大致合理；在图像上，两张舌象逐像素插值得到的是<strong>一张不存在的舌头的半透明叠影</strong>——它落在数据流形之外，既不像 A 也不像 B，却被标成少数类。模型学到的是一个反例。图像上的合理替代是几何与光照增广（第 2 章），且必须满足「与标签可交换」那条判据。</p>
+<h3 id="重采样的三条纪律">重采样的三条纪律</h3>
+<p><strong>第一条：只在训练集上重采样，验证与测试保持原始分布。</strong> 这是最容易违反、后果最直接的一条。若对全量数据过采样后再划分，测试集的阳性率被抬到 50%，算出来的 PPV 与部署场景完全不符；更糟的是，过采样复制出的副本可能跨折，造成泄漏。正确流程是：先按受试分组划分，再在训练折内过采样或加权，验证与测试一律不动。报告指标时，按目标场景的阳性率换算 PPV，而不是按重采样后的比例。</p></div></div>
+  <div class="slide-foot"><span>27 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">四、重采样与代价敏感：能做什么，不能做什么</div>
+                <div class="compact"><p><strong>第二条：复制样本不增加信息。</strong> 随机过采样只是把少数类复制多份，模型看到的还是同样的几张图，有效样本量没有变；它改变的是损失里的权重分布，效果与类权重相近，却更容易过拟合（同一张图反复出现）。若目的是让模型更关注少数类，类权重更直接；若目的是增加多样性，应采集新样本或做保标签增广，而不是复制。欠采样则相反：它丢掉多数类信息，可能把决策边界拉向少数类，代价是特异度下降；若多数类里有重要亚组，欠采样可能把它们删光。用欠采样时，应做多次随机欠采样并集成，减少单次抽样的方差。</p></div></div>
+  <div class="slide-foot"><span>28 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">四、重采样与代价敏感：能做什么，不能做什么</div>
+                <div class="compact"><p><strong>第三条：重采样后必须重新校准。</strong> 过采样改变了训练集的先验，模型输出的概率不再对应真实阳性率；若直接套用贝叶斯阈值，会系统偏低。正确做法是：在原始分布的验证集上重新校准（Platt、等渗或先验重加权），再选阈值。<strong>没有重新校准的重采样模型，阈值不可迁移</strong>。这也是为什么很多「重采样提升召回」的实验，换到真实场景后 PPV 崩掉——不是模型变差，是概率含义被改了却没人管。</p>
+<p>类权重的细节也值得说清。权重应接近<strong>代价比</strong>，而不是样本数反比。样本数反比 <span class="math">N/(K N<sub>k</sub>)</span> 只是让各类对损失的贡献相等，它隐含「各类同等重要」；若临床代价是 10:1，按样本数反比可能得到 50:1，过度偏向少数类。更稳的做法是：先按代价比设权重，再在验证集上检查 PPV 与敏感度是否落在可接受区间；若偏离，微调权重或改阈值。权重还要归一化，避免整体损失尺度变化影响学习率。</p></div></div>
+  <div class="slide-foot"><span>29 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">四、重采样与代价敏感：能做什么，不能做什么</div>
+                <div class="compact"><p>Focal loss 的适用条件前面提过：它压低简单样本、聚焦难例。在不平衡任务里，难例往往是边界样本，也可能是标签噪声；若标注一致性本身只有 0.8，focal loss 会把模型推向那 20% 的分歧样本，放大噪声。使用前应先做标签审计，确认难例里有多少是「真难」、多少是「标错」。若分不清，优先用类权重加阈值调整，而不是 focal loss。</p>
+<p>评估重采样效果时，要区分「排序是否变好」与「决策是否变好」。重采样通常不改变 AUC 太多，但会改变分数分布与最优阈值；若只看 AUC，会误以为「没什么用」，若只看召回，又会忽略 PPV 的下降。正确做法是固定代价比，比较重采样前后的<strong>期望代价</strong>与<strong>净收益</strong>，并报告原始分布下的敏感度、特异度、PPV。只有期望代价下降，才说明重采样在这个场景里真的有用。</p></div></div>
+  <div class="slide-foot"><span>30 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">五、报告怎么写才算诚实</div>
+                <div class="compact dense"><p>一份可复核的不平衡任务报告，至少包含五项：</p>
+<ol><li><strong>基础率</strong>：训练集、验证集、目标场景各是多少，三者不一致必须说明。</li><li><strong>四个格子</strong>：在选定阈值下的 TP/FP/TN/FN 绝对数，而不是只有比率。</li><li><strong>Sens/Spec 与 PPV/NPV 并列</strong>，并注明 <span class="math">π</span>。</li><li><strong>阈值是怎么来的</strong>：扫描还是公式，代价比由谁确认。</li><li><strong>阈值敏感性</strong>：阈值 ±50% 时关键指标的变动范围。</li></ol>
+<p>缺任何一项，读者都无法判断这个模型能不能用。<strong>只报一个 AUC 的报告，等于什么都没说</strong>。</p>
+<p>还有一个场景上的补充：不平衡不只在二分类里出现。多分类中的「极少类」同样致命——5 类里最小的类只占 3%，它在 macro 平均里占 20% 权重，在 micro 平均里只占 3%。所以多分类报告必须写明用的是哪种平均：macro 会把小类的问题放大，micro 会被大类掩盖。两个都报，读者才知道「总体看起来不错」是因为大类判得好，还是因为小类被稀释了。</p>
+<h3 id="报告的最小充分集">报告的最小充分集</h3></div></div>
+  <div class="slide-foot"><span>31 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">五、报告怎么写才算诚实</div>
+                <div class="compact"><p>一份能让读者独立判断「能不能用」的报告，至少应包含以下十项。<strong>用途与人群</strong>：模型是筛查、辅助判读还是随访监测；目标人群的年龄、病情、采集条件。<strong>阳性率</strong>：训练、验证、目标场景各是多少，三者不一致要解释。<strong>参考标准</strong>：标签由谁、按什么判据、是否盲法、一致性如何。<strong>样本量与划分</strong>：受试数、图数、按什么分组、测试集是否冻结。<strong>阈值与代价</strong>：阈值怎么来、代价比由谁确认、在哪个集合上选。<strong>四个格子</strong>：TP/FP/TN/FN 的绝对数与比率，以及 95% 区间。<strong>判别力与校准</strong>：ROC-AUC、PR-AUC 及其基线、可靠性图或 Brier。<strong>决策效用</strong>：净收益曲线或期望代价，与「全判阳性」「全判阴性」两个简单策略对比。<strong>分层结果</strong>：关键亚组的敏感度、特异度、PPV，以及样本量是否支撑。<strong>局限与更新</strong>：已知失败模式、数据漂移的监控计划、模型退役条件。</p></div></div>
+  <div class="slide-foot"><span>32 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">五、报告怎么写才算诚实</div>
+                <div class="compact"><p>这十项里，最常被省略的是「绝对数」与「简单策略对比」。只报比率，读者无法判断 0.9 的敏感度是 9/10 还是 900/1000；只报模型指标，读者不知道它是否比「全判阴性」更好。在阳性率 2% 的场景里，「全判阴性」的准确率是 98%，任何模型若只报准确率，都会显得不如这个基线；只有报敏感度与 PPV，才能看出模型真正的价值与代价。</p>
+<p>模型卡（model card）与数据说明书（datasheet）是承载这些信息的载体。模型卡写用途、性能、限制、伦理考虑；数据说明书写采集、标注、分布、已知偏差。两者都应版本化，与模型文件一起归档。没有它们，模型一旦换人维护，所有上下文都会丢失，后来者只能从代码里猜。</p></div></div>
+  <div class="slide-foot"><span>33 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="33">
+  <div class="slide-inner"><div class="kicker">五、报告怎么写才算诚实</div>
+                <div class="compact"><p>最后是更新机制。不平衡任务的性能会随阳性率、设备、判读标准变化而衰减；上线不是终点。应设定监控指标（如月度 PPV、灰区比例、分数分布漂移），并预设触发条件（如 PPV 连续两月下降超过 20% 则暂停使用并复核）。更新模型时，新旧版本要在同一批前瞻性样本上做桥接比较，而不是只比离线指标。<strong>一个没有更新机制的筛查模型，会在不知不觉中变成一台制造假警报的机器</strong>。</p>
+<h3 id="从报告到部署-交接时要带走的六样东西">从报告到部署：交接时要带走的六样东西</h3></div></div>
+  <div class="slide-foot"><span>34 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="34">
+  <div class="slide-inner"><div class="kicker">五、报告怎么写才算诚实</div>
+                <div class="compact"><p>模型交付不是给一个权重文件，而是给一套能被独立运行与审计的材料。至少六样：<strong>模型制品</strong>（权重、预处理参数、阈值、依赖版本，打成一个不可变包）；<strong>数据说明书</strong>（来源、纳入排除、阳性率、标签定义、已知偏差）；<strong>评价报告</strong>（四格、区间、校准、决策曲线、分层结果）；<strong>运行手册</strong>（输入要求、灰区处理、拒答策略、异常上报、回退步骤）；<strong>监控配置</strong>（指标、频率、告警阈值、责任人）；<strong>变更记录</strong>（版本历史、每次改动的原因与验证结果）。缺任何一样，接手方都只能靠猜，而猜测在生产环境里通常以事故收场。</p>
+<p>交接时要做一次<strong>冷启动演练</strong>：让未参与开发的人，仅凭材料，从零部署一遍、跑一批样本、复现报告里的关键数字。演练中卡住的每一步，都是材料的缺口。这比再写十页文档有用，因为它检验的是「可操作性」，不是「完整性」。</p></div></div>
+  <div class="slide-foot"><span>35 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="35">
+  <div class="slide-inner"><div class="kicker">五、报告怎么写才算诚实</div>
+                <div class="compact"><p>还要明确<strong>模型不做什么</strong>。不用于健康人筛查、不替代医师判断、不在未验证的设备上使用、不在超出训练分布的人群上外推。这些「不做」应写进合同、说明书与界面，而不是只在口头说。<strong>边界写清楚，模型才能被安全地使用；边界模糊，再准的模型也会被用错地方</strong>。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>36 / 38</span><span>body</span></div>
+</section>
+<section class="slide" data-i="36">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有数值（1,000 例、20 阳性、<span class="math">C<sub>FN</sub>=10</span>、各阈值下的 TP/FP）均为<strong>演算设定</strong>，用于演示指标关系，不对应任何实测模型。</li><li>代价比 <span class="math">10:1</span> 只是演示值。真实场景的代价须由临床方确认，且往往随病变类型、随访条件、可及资源而变。</li><li>重采样与类权重会改变模型输出的概率含义，<strong>必须重新校准</strong>后再谈阈值，否则阈值无法跨数据集迁移。</li><li>本章不给出任何疾病的筛查建议，也不评价任何具体产品；低基础率下的筛查效益须结合后续诊断路径整体评估。</li></ul>
+<p><strong>免责声明：</strong> 本章为类别不平衡与阈值决策的教学讨论，不构成筛查、诊断或公共卫生建议；任何筛查方案须经临床评估、伦理审查与主管部门批准。</p></div></div>
+  <div class="slide-foot"><span>37 / 38</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="37">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>38 / 38</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

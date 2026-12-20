@@ -31,20 +31,20 @@ chapters:
   - slug: 01-sizhen-zonglun
     title: 四诊合参是一条原则，落到诊室才变成一张采集单
     video: rendered
-    estimate_minutes: 16.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 15.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 22.77      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-wangzhen-shense
     title: 望诊的七个小节不是七个清单，是一条由整体到局部的读法
     video: rendered
-    estimate_minutes: 16.70      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.16      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 22.67      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.16      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-shezhen-tese
     title: 舌诊的全部判据都架在「怎么望」之上，方法错了后面全错
     video: rendered
-    estimate_minutes: 14.05      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.85      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.67      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.54      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-wenzhen-shengyin
     title: 闻诊：声音能落到虚实，气味只落到性质
@@ -79,8 +79,8 @@ chapters:
   - slug: 09-qixue-bianzheng
     title: 气血津液与病因辨证：先分来路，再认载体
     video: rendered
-    estimate_minutes: 19.50      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 22.58      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-liujing-weifen
     title: 经络定病位、三套坐标定层次：二十条经脉与十三个节点压不进一个证名
@@ -91,11 +91,11 @@ chapters:
   - slug: 11-zhenghou-guifan
     title: 证候规范化分两层：底本讲「怎么辨证」，命名与编码得另立一层
     video: rendered
-    estimate_minutes: 18.35      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.44      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.15      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-zhenduan-wucha
     title: 诊断误差不生于判断力，生于病案里少写的那一栏
     video: rendered
-    estimate_minutes: 17.28      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 20.83      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.83      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

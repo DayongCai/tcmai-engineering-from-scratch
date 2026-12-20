@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 1 章 · 卫生信息系统概论 · 幻灯片</title>
+<title>第 1 章 · 架构不是一张图，是一条能被人接手的依赖方向 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,186 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 1 章 · 卫生信息系统概论</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 1 章 · 架构不是一张图，是一条能被人接手的依赖方向</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/卫生信息管理·卫生信息系统概论》」——教材第1章。本章要回答的是：卫生信息系统概论：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「方以类聚，物以群分。」——《周易·系辞上》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">卫生信息系统概论：本课第 1 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">教材第 1 章 11 个单元、16,113 汉字，真正讲&quot;架构&quot;的只有开篇 1,432 字（约 8.9%），其余篇幅在讲医院信息系统的构成、区域平台的定位、基层与公卫系统的衔接。也就是说，架构这件事被用一节交代完，后面十节都在讲&quot;系统里有什么&quot;，没有一节讲&quot;什么不许碰什么&quot;。于是标书里的四层架构图很漂亮，第一版代码里业务层直接读写数据层的表，应用层又绕过业务层直查业务库出报表——图上那条&quot;业务层与应用层不直接相连&quot;的线，在上线第一个月就断了，而且没有任何机制会发现它断了。</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（软件架构的判据是「模块—接口—数据流」三件套，缺一条就无法交接）+ 知识积累（本章 11 单元 16,113 汉字；三辨主 <strong>系统与流程 416</strong>；四位面（章群结构）主 <strong>系统与功能 16113</strong>；引书 <strong>18 部 19 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（招标要一张架构图，验收要系统能跑；图进了标书，约束没进代码，谁也不会为一条线去返工）+ 知识积累（教材把架构等同于&quot;层的划分&quot;，层的名字给全了，依赖方向的判据一个没给；边界违规没有可检查的形式，只能靠人记）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、分层的目的不是分块，是限制依赖方向</div>
+                <div class="compact"><p>把系统分成四层，几乎人人都做得到；难的是回答一句：<strong>谁可以调用谁</strong>。</p>
+<p>分层架构的全部价值集中在这一句上。基础设施层提供计算、存储、网络；数据层组织与治理数据；业务层承载挂号、医嘱、检验、药事、公卫服务等流程；应用层面向管理者出报表与指标。四层的名字是描述，真正起约束作用的是层间的箭头：上层依赖下层，下层不知道上层的存在。箭头一旦双向，层就退化成&quot;文件夹&quot;。</p>
+<p>这句话值得拆开看。它包含两个不同强度的断言。第一个是&quot;上层可以调用下层&quot;，这是允许，不是义务；第二个是&quot;下层不知道上层&quot;，这是禁止，而且是一条比第一个更难守的禁止。前一条写在任何一本教材里都不会错，后一条才是架构真正要付代价去维护的部分。因为&quot;下层需要知道上层的一点信息&quot;在实现上总有极其自然的写法：数据层想在写入时触发一次业务校验，业务层想在保存后刷新一次缓存，基础层想在异常时通知界面。每一次都是&quot;就加一个回调&quot;，每一次都在把箭头掉转过来。</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、分层的目的不是分块，是限制依赖方向</div>
+                <div class="compact"><p>工程上把这种掉转叫做依赖倒置的滥用。真正需要反向通知时，正确做法不是让下层 import 上层，而是让上层把自己的处理函数注册进下层定义的一个端口，下层只认端口，不认具体实现。这样编译期的箭头仍然是向下的一条，运行期的调用可以向上，两者并不矛盾。区分&quot;编译期依赖&quot;与&quot;运行期调用&quot;是理解分层的第一道门槛：分层约束的是前者，后者只要经过端口就可以合法地反向。</p>
+<p>教材 1.1 把这一点说得比大多数实施文档准确：业务层与数据层是&quot;产生与治理&quot;的关系，数据层与应用层是&quot;供给与呈现&quot;的关系，而<strong>业务层与应用层之间原则上不直接相连</strong>，以避免业务逻辑与管理逻辑相互纠缠。这句话是可以被违反的，而且违反的方式极其自然——管理者要看一个指标，最快的方法是让报表直接查业务库；一个统计口径要改，改报表比改业务层便宜。省下来的每一次，都是把一条依赖永久性地钉进系统。</p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、分层的目的不是分块，是限制依赖方向</div>
+                <div class="compact"><p>单向依赖的收益不是&quot;整洁&quot;，是可替换性。数据层换了存储，业务层不动；业务层换了流程，报表不动。反过来，一旦双向依赖形成，任何一层的改动都会沿着回路扩散，最终没人敢改，系统进入&quot;只加不改&quot;的状态。医院里那些跑了十年、每次加功能都要评估三个月的系统，基本都是这个形状。</p>
+<p>把&quot;可替换性&quot;再往前推一步，会得到一个更硬的判据：<strong>一层能不能被单独替换，取决于它的下游有没有直接引用它的上游。</strong> 如果数据访问代码里出现了界面控件类型，这一层就无法在没有界面的环境里运行，也就无法单独测试、单独部署、单独替换。依赖方向错误的直接后果，往往不是&quot;设计不优雅&quot;，而是&quot;这一层无法被单独验证&quot;，而无法单独验证的层，最终一定没人验证。</p></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、分层的目的不是分块，是限制依赖方向</div>
+                <div class="compact"><p>一个合成的例子足以说明代价的形状。某院的门诊报表由应用层直接连接业务库生成，最初只为一句话的统计需求。两年后业务层把&quot;就诊&quot;拆成&quot;预约&quot;与&quot;接诊&quot;两张表，报表的 SQL 没有跟着改，查询仍然读旧表，返回的行数少了一半。报表没有报错，只是数字变小了。等到月度考核会上有人质疑&quot;门诊量为什么腰斩&quot;，已经过去了两个考核周期，而这两个周期里所有的同比分析都建立在错误的分母上。事后追溯，根因不是某个人写错了 SQL，而是那条本不该存在的跨层直连从一开始就没有人登记、没有人扫描、没有人负责。</p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、分层的目的不是分块，是限制依赖方向</div>
+                <div class="compact"><p>还有一个常被误读的点：分层与部署不是一回事。四层是逻辑分层，可以跑在同一个进程里；反过来，拆成四个服务也不等于分好了层。逻辑分层约束的是代码之间的依赖，部署单元约束的是进程与网络边界。把两者混为一谈，会得到一种很常见的畸形：层分得很清楚，却被部署成一个巨大的单体，于是&quot;独立演进&quot;只存在于图纸上；或者服务拆得很碎，代码里却仍然互相 import，于是&quot;独立演进&quot;变成了分布式单体。判断一个系统是否真的分层，看代码的依赖方向；判断它是否真的可独立部署，看一次发布能不能只发布其中一部分。两个问题要分开问。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、边界要能被执行，否则它只是文档里的一句话</div>
+                <div class="compact"><p>架构文档和代码之间隔着一个组织。让边界活下来，需要三条可以机械检查的规则，而不是三句原则。</p>
+<div class="table-wrap"><table><thead><tr><th>规则</th><th>检查方式</th><th>违规的典型症状</th></tr></thead><tbody><tr><td>依赖方向单向</td><td>静态扫描 import／引用关系，跨层调用须在白名单内</td><td>报表代码里出现业务库的表名</td></tr><tr><td>数据所有权唯一</td><td>每张核心表登记唯一写入方，其他模块只读或走接口</td><td>同一字段被三个模块各写一遍，值互不相同</td></tr><tr><td>跨层调用留痕</td><td>越层调用必须显式声明并登记理由</td><td>&quot;临时取个数&quot;的脚本变成长期依赖</td></tr></tbody></table></div>
+<p>第一条最容易自动化，收益也最大。把&quot;应用层不得引用数据层的表访问代码&quot;写成一条扫描规则，放进每次提交的检查里，比开十次架构评审会有效。规则不必一开始就很细，先卡住最贵的那一条：谁在读业务库。</p></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、边界要能被执行，否则它只是文档里的一句话</div>
+                <div class="compact"><p>扫描规则要落地，需要三样东西：一份<strong>模块清单</strong>（哪些目录属于哪一层，这份清单本身进版本库）、一份<strong>白名单</strong>（少数经过批准的例外，每条带理由与到期日）、一个<strong>卡点</strong>（在合并请求上运行，违规即拒绝合并）。三样里最容易缺的是白名单的到期机制。没有到期日的例外会一直留着，三年后白名单比规则本身还长，规则就名存实亡。可行的做法是让每条例外在到期日自动失效，续期必须重新写理由——把&quot;忘记清理&quot;变成&quot;必须主动续命&quot;。</p>
+<p>第二条常被忽略。数据所有权不是数据库权限，而是<strong>语义上的写入权</strong>：一个字段只允许一个模块决定它的值。挂号系统与住院系统都能改患者的联系电话，看上去方便，实际上是两个写入方在争同一份事实，冲突时谁的覆盖谁，取决于提交顺序。</p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、边界要能被执行，否则它只是文档里的一句话</div>
+                <div class="compact"><p>写入权与读取权必须分开表述。很多团队把&quot;授予了 update 权限&quot;当成&quot;拥有了这个字段&quot;，这是把数据库授权误当成领域所有权。正确的表述是：这个字段的<strong>权威值</strong>由哪个模块产生，其他模块即使有写权限也只能写自己那份副本，并在需要时向权威方回读。副本可以有很多份，权威只能有一份。判断一份数据是不是副本，问一句就够：它错了以后，以谁为准。</p>
+<p>第三条是给现实留的口子。工程上总有需要越层的时刻，堵死会逼人造假。留痕的作用不是禁止，而是让越层变成一笔要还的债：登记了、有理由、有到期日，就不算失控；悄悄地做，才是失控。</p>
+<p>留痕的颗粒度要克制。登记&quot;应用层某报表读取业务库就诊表用于日报&quot;就够了，不必登记到每一行 SQL。颗粒度太细，登记成本高到没人愿意写，规则反而失效；颗粒度太粗，等于没登记。一个可操作的标准是：<strong>一次越层对应一条登记，一条登记能被一个人在一次评审里读完。</strong></p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、边界要能被执行，否则它只是文档里的一句话</div>
+                <div class="compact"><p>数据所有权最难处理的不是主数据，而是主数据之外那些&quot;看起来谁都可以写&quot;的字段。以患者的过敏史为例：门诊可以补录、住院可以补录、急诊也可以补录，三方都有充分理由写。可行的做法不是选一个模块独占，而是把它定义成<strong>带来源的多条记录</strong>，每条记录标明由谁在什么场景下写入，展示时按优先级合并，冲突时保留全部并高亮。这样既没有剥夺任何一方的写入能力，又避免了一条记录被反复覆盖。判断标准仍然是那句话：冲突时以谁为准——如果答案是&quot;都算数，只是场景不同&quot;，那它就不该是单值字段。</p>
+<p>三条规则合起来，构成本章所说的&quot;可执行边界&quot;。它们的共同点是都能被脚本或清单检查，而不是依赖某个人的记忆。这一点值得反复强调：依赖人的规则会在人员流动时失效，依赖扫描的规则只会在扫描器本身失效时失效，而后者的失效是可见的。</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、层不是越多越好，每多一层要付一次跨层成本</div>
+                <div class="compact"><p>见过把系统切成六层的设计：接入层、网关层、应用层、领域层、数据访问层、存储层。多出来的层不是白拿的，每加一层，一次业务请求就要多穿一次边界，多一次数据转换，多一个出故障的位置。</p>
+<div class="table-wrap"><table><thead><tr><th>层数</th><th>一次改动的平均穿透层数</th><th>适合的规模</th></tr></thead><tbody><tr><td>三层（界面／业务／数据）</td><td>2</td><td>单体小系统、院内科室级工具</td></tr><tr><td>四层（含独立数据治理层）</td><td>2–3</td><td>医院信息系统、区域平台</td></tr><tr><td>六层以上</td><td>4–5</td><td>多团队、多机构、需独立演进的服务群</td></tr></tbody></table></div>
+<p>判断该不该加一层，问一个问题：<strong>这一层有没有自己独立的变更节奏？</strong> 数据治理层值得独立，因为它的变更由标准与口径驱动，与业务功能不同频；网关层值得独立，因为接入策略与业务逻辑不同频。反之，如果某一层永远和相邻层一起改，它就是一次纯粹的转发，应当合并。</p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、层不是越多越好，每多一层要付一次跨层成本</div>
+                <div class="compact"><p>跨层成本可以粗略量化。每穿过一层边界，通常伴随一次数据形状转换：领域对象转传输对象、传输对象转持久化记录、记录再转视图模型。每次转换都要写映射代码、都要处理字段缺失与类型不匹配、都要在出错时判断是哪一段转换出的问题。一次请求穿四层，就有三次转换；一个字段在四层里被改名两次，出问题时要在四个地方找。层越多，越依赖日志与链路追踪，而这两样在多数院内系统里是最弱的一环。</p>
+<p>层数还带来一个隐性成本：调试路径变长。一个请求在六层里跳转，堆栈的深度足以让任何人在第一次读的时候放弃。经验上，<strong>能被一个人在一次阅读里跟完的调用链，长度大约在五到七跳之间</strong>【教学设定】；超过这个长度，排障就必须依赖工具，而工具的建设成本往往被排除在架构决策之外。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、层不是越多越好，每多一层要付一次跨层成本</div>
+                <div class="compact"><p>因此加层要有明确的收益对价。可以接受的加层理由通常只有三类：这一层有独立的变更节奏；这一层有独立的部署或扩缩容需求；这一层承担了跨模块的横切职责（认证、审计、限流），且必须对全部调用生效。三类之外的加层，多半是把&quot;看起来更专业&quot;当成了理由。</p>
+<p>反过来说，合并层也需要证据。两层能不能合并，看它们是否总是同时发布、是否共享同一份数据所有权、是否由同一个团队维护。三个&quot;是&quot;里有两个成立，合并通常是对的。合并的收益是穿透层数减少、转换次数减少、故障点减少；代价是耦合度上升，将来其中一部分要独立演进时会更贵。这个取舍没有普适答案，但必须显式做出来，而不是让层数随组织架构自然生长。</p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、层不是越多越好，每多一层要付一次跨层成本</div>
+                <div class="compact"><p>层数与团队规模还有一层关系，值得单独提醒。层的边界如果不是按变更节奏切，而是按现有团队切，得到的往往是一张组织架构图的复印件：谁的科室管什么，就有一个对应的层。这种切法在短期内协作阻力最小，长期却会把组织变动变成架构变动——科室合并，两层就要合并；科室拆分，一层就要拆开。判断一个层是不是&quot;按团队切的&quot;，看它在组织调整后是否必须跟着调整。如果是，那它其实是一个团队边界，不是一个技术边界，两者混用会让架构随人事震荡。</p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、中医业务落在哪一层：它必须在业务层里有位置</div>
+                <div class="compact"><p>中医临床信息化最容易被做错的一步，是把中医内容塞进 HIS 的字段里。HIS 的数据模型是按<strong>费用与流程</strong>组织的：一次就诊产生挂号费、诊查费、药费、治疗费；中医的四诊信息、辨证结论、方剂组成、针灸取穴，在这套模型里没有位置，只能被塞进&quot;备注&quot;或&quot;自定义字段&quot;。</p>
+<p>正确的落法是给中医内容一个领域位置，而不是一个字段位置：</p>
+<ul><li><strong>四诊信息</strong>是观察，属业务层的采集对象，粒度到单项（舌质、舌苔、脉象分列），不合并成一句描述；</li><li><strong>辨证结论</strong>是判断，属业务层产生的实体，与就诊关联，但要能表达&quot;复合证&quot;（由若干证素组合而成），而不是一个枚举值；</li><li><strong>方剂与针灸医嘱</strong>是处置，属业务层下发的指令，方名与组成必须分开存，否则加减无从计算；</li><li><strong>疗效评价</strong>是随访产生的观测，属业务层的时间序列，不是就诊记录的一个字段。</li></ul></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、中医业务落在哪一层：它必须在业务层里有位置</div>
+                <div class="compact dense"><p>这四类内容一旦落进&quot;备注&quot;字段，后面的统计分析全部失效，而且无法回补——因为原始观察在录入时就已经被压成一句话了。教材第 1 章讲系统构成时反复强调&quot;数据一次采集、多方共享&quot;，中医这一层如果采集端就丢了结构，共享端拿到的只有文本。</p>
+<p>把四类内容展开成可设计的形状，可以看得更清楚：</p>
+<div class="table-wrap"><table><thead><tr><th>内容类</th><th>领域角色</th><th>最小结构</th><th>若塞进备注字段的后果</th></tr></thead><tbody><tr><td>四诊</td><td>观察</td><td>部位、征象、程度、采集时间分列</td><td>无法按征象统计，无法做前后对比</td></tr><tr><td>辨证</td><td>判断</td><td>主证素、兼证素、判断依据、判断人</td><td>只能全文检索，无法聚合</td></tr><tr><td>方剂医嘱</td><td>处置</td><td>方名码、组成码、煎服法、医嘱时间</td><td>加减无法计算，配伍审核失效</td></tr><tr><td>针灸医嘱</td><td>处置</td><td>穴位、手法、留针时长、疗程</td><td>取穴频次无法统计</td></tr><tr><td>疗效评价</td><td>观测</td><td>评价工具、时点、分值、评价人</td><td>无法形成时间序列，随访失效</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、中医业务落在哪一层：它必须在业务层里有位置</div>
+                <div class="compact"><p>这张表里最容易被低估的是&quot;判断依据&quot;一列。辨证结论如果只存结论不存依据，事后无法回答&quot;当时为什么判成这个证&quot;，而这恰恰是医案传承与质量复核最需要的信息。依据可以是一段文本加若干指向四诊条目的引用，不必强求完全结构化——但必须存在，且与结论同时产生。</p>
+<p>复合证的表达是另一个分水岭。把证候做成单选，等于要求医生在录入的瞬间把&quot;气虚&quot;与&quot;阴虚&quot;合成一个词条；词条会随病例增长而无界膨胀，且不同医生合成的粒度不同。正确做法是把证候拆成证素，用一个主证素加若干兼证素表达，组合由模型完成，不由词条承担。这一点的详细展开在第 9 章，本章只需确认一件事：<strong>证候在业务层是一个有内部结构的实体，不是一个字段值。</strong></p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、中医业务落在哪一层：它必须在业务层里有位置</div>
+                <div class="compact"><p>四类内容的落位还会牵出一个跨层问题：中医内容与费用、物资、医保之间的关系。一次针灸治疗既是临床处置（穴位、手法、疗程），也是一笔收费（治疗费项目），还可能消耗一次性针具（物资）。这三件事分别属于业务层的临床子域、结算子域与物资子域，共享同一个&quot;治疗事件&quot;标识，但不共享同一张表。把它们塞进一张大表，短期查询方便，长期会让任何一个子域的字段变更都波及另外两个；拆成三张表并以事件标识关联，则每个子域可以独立演进，报表通过事件标识聚合。这也是分层思想在业务层内部的再次应用：<strong>子域之间同样只能单向依赖，且必须有唯一的权威来源。</strong></p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、从图到合同：架构图应当附的三样东西</div>
+                <div class="compact dense"><p>一张只有方框和箭头的架构图，信息量约等于零。它至少要附三样东西，才能被交接：</p>
+<ol><li><strong>依赖规则表</strong>：列出允许的调用方向与例外，例外带理由与到期日；</li><li><strong>数据所有权表</strong>：核心实体（患者、就诊、医嘱、病历文书、证候结论、方剂）各写一行，标明唯一写入方与只读方；</li><li><strong>变更路径</strong>：新增一个业务能力时，改动应该落在哪一层、穿过几个边界、需要谁配合。</li></ol>
+<p>三样东西合起来，才把&quot;架构&quot;从一张宣传图变成一份可验收的合同。评审时也可以据此提问：这个需求改哪一层？会不会越层？越层有没有登记？答不上来，说明图是画的，不是设计的。</p>
+<p>依赖规则表可以写成矩阵，读起来比箭头图快：</p>
+<div class="table-wrap"><table><thead><tr><th>调用方 → 被调方</th><th>基础设施</th><th>数据</th><th>业务</th><th>应用</th></tr></thead><tbody><tr><td>应用</td><td>允许</td><td>禁止（须经业务接口）</td><td>允许</td><td>—</td></tr><tr><td>业务</td><td>允许</td><td>允许</td><td>—</td><td>禁止</td></tr><tr><td>数据</td><td>允许</td><td>—</td><td>禁止</td><td>禁止</td></tr><tr><td>基础设施</td><td>—</td><td>禁止</td><td>禁止</td><td>禁止</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、从图到合同：架构图应当附的三样东西</div>
+                <div class="compact"><p>矩阵的每一格只有三种取值：允许、禁止、允许但须登记。把&quot;允许但须登记&quot;单独列出来，比笼统的&quot;尽量不&quot;有用得多，因为它把例外变成了可见的、可清点的东西。矩阵不必覆盖所有模块，覆盖四层与少数关键模块就够；覆盖面太广会没人维护，而没人维护的矩阵和没有矩阵一样。</p>
+<p>数据所有权表的价值在于回答&quot;这个值错了找谁&quot;。每一行至少四列：实体、唯一写入方、只读方、生效范围。以太宗数据为例，&quot;患者&quot;的唯一写入方应当是患者主索引服务，挂号、住院、检验都只能读；一旦允许挂号系统也写患者姓名，同一患者在不同系统里的名字就会不一致，而这种不一致在做区域共享时会被放大成&quot;同一个人被识别成两个人&quot;。</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、从图到合同：架构图应当附的三样东西</div>
+                <div class="compact"><p>变更路径则是把架构用在日常工作里的接口。它的写法可以很朴素：一个需求进来，先判断它主要改哪一层，再列出必须同步改动的下游（接口、报表、培训材料），最后标出需要谁签字。这份东西不需要精确到人，精确到角色就够。它的真正作用是让&quot;改一处&quot;的幻觉提前破灭——每次需求都走一遍，团队会逐渐形成对跨层成本的直觉。</p>
+<p>三样附件合起来还有一条隐含要求：它们必须与代码同版本。架构文档最常见的死法不是没写，而是写了之后没人改。可行做法是把依赖规则表与所有权表的权威副本放进版本库，与代码一起评审、一起合并；发布时由流水线校验它们与代码的扫描结果是否一致。不一致时以代码为准，同时强制更新文档——这条规则听起来苛刻，实际上比&quot;文档与代码各说各话&quot;省事得多，因为它把&quot;文档过期&quot;变成了一个会在合并时暴露的错误，而不是一个只能在事后追责时发现的问题。</p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、从图到合同：架构图应当附的三样东西</div>
+                <div class="compact"><p>「方以类聚，物以群分」说的是分类，而架构正是分类学：把变化频率相同的东西放在一起，把变化频率不同的东西用边界隔开。分类错了，后面每一件事都会贵一点，贵到某一天改不动。</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、一次越层是怎么发生的：把过程写出来</div>
+                <div class="compact dense"><p>越层从来不是一次决定，而是一串&quot;就这一次&quot;。把它写出来，比讲十条原则有用：</p>
+<ol><li>管理者要一张&quot;中医门诊量&quot;日报，按标准要走应用层→数据层→业务层的取数接口，需要两周排期；</li><li>报表开发人员发现业务库直连只要半天，于是写了一个只读账号的查询；</li><li>上线后报表没人维护，查询里的表名与字段名逐渐与业务层脱节；</li><li>业务层一次结构调整（比如把&quot;就诊&quot;拆成&quot;预约&quot;与&quot;接诊&quot;），报表静默失败，或者算出腰斩的数字；</li><li>此时已没人知道这张报表依赖了哪些字段，只能等业务方先发现&quot;数字不对&quot;。</li></ol>
+<p>这条链的每一环都有合理性，合起来就是架构失效。可以拦住它的位置有两个：一是第一次就给出&quot;取数接口&quot;的低成本替代（视图或只读副本，明确标注只读、随主库变更一起改）；二是把业务库直连纳入扫描规则，出现即报警，并要求登记到期日。前者解决动机，后者解决可见性，缺一不可——只堵不疏，人会绕得更远。</p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、一次越层是怎么发生的：把过程写出来</div>
+                <div class="compact"><p>第一个拦截点的关键在&quot;低成本&quot;三个字。如果合规路径比违规路径慢十倍，规则一定守不住。可行的做法是预先建好一批<strong>只读取数视图</strong>，把最常被直连的表按业务语义封装一遍，命名清楚、字段注释齐全、变更时随主表同步维护。报表开发人员用视图比直连更省事，规则才有人愿意守。视图的所有权要明确：它属于业务层，由业务层在表结构变更时同步更新，不能让报表方自己去改——否则视图会变成第二套无人维护的表结构。</p>
+<p>第二个拦截点的关键在&quot;报警即登记&quot;。扫描器发现直连时，不应直接让构建失败（那会逼人写进白名单了事），而应生成一条待办：谁写的、为什么、什么时候能改成接口、到期日是哪天。这条待办进入季度架构评审的固定议程，逐条销号。用&quot;可见的债&quot;替代&quot;隐形的违规&quot;，是这类规则能长期存活的唯一方式。</p>
+<p>越层事故的复盘可以按五个问题展开，每个问题都指向一个可改的机制：</p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、一次越层是怎么发生的：把过程写出来</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>问题</th><th>若答不上来，说明缺什么</th></tr></thead><tbody><tr><td>这条直连是谁批准的？</td><td>缺入口管控，任何人可以绕过评审</td></tr><tr><td>当时为什么没有走接口？</td><td>缺低成本替代，合规路径太慢</td></tr><tr><td>为什么扫描没有发现？</td><td>缺检查点，或检查点不在合并路径上</td></tr><tr><td>变更时为什么没人通知报表方？</td><td>缺数据血缘，改动的下游不可见</td></tr><tr><td>发现时为什么已经过了两个周期？</td><td>缺结果监控，错误只能靠人偶然发现</td></tr></tbody></table></div>
+<p>五个问题里，最后一个往往最致命。前四个问题都能靠流程补，最后一个要求系统能自己发现&quot;结果异常&quot;——那是第 7 章的主题，本章只留下这个接口：<strong>架构的边界不仅包括&quot;谁能调谁&quot;，也包括&quot;结果异常时谁能先知道&quot;。</strong></p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、一次越层是怎么发生的：把过程写出来</div>
+                <div class="compact"><p>拦截点是否有效，可以用三个数逐年观察：直连登记的总条数（应当收敛而非增长）、平均存续天数（一条越层从登记到改造完成用了多久）、复发率（同一模块第二次出现越层的比例）。三个数里最有说服力的是第三个：如果同一模块反复越层，说明拦截点只解决了可见性，没有解决动机，需要回头检查取数接口是不是真的足够便宜。把这三个数放进年度架构评审，比任何一次事故复盘都更能说明边界是在收紧还是在松动。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章的分层建议是<strong>结构性判断</strong>，不替代具体机构的部署方案与安全要求；等保、数据分类分级、权限模型以现行规范为准。</li><li>依赖方向的静态检查有盲区：动态调用、配置驱动的访问、存储过程内部的跨库操作，扫描器看不见。规则能挡住大部分显性违规，不能挡住全部。</li><li>强调单向依赖会牺牲一部分开发便利，短期交付压力下团队一定会想绕。承认这一点：边界是要花成本维护的，成本必须显式计入项目预算，否则第一个赶工期的周末就会破。</li><li>本章不评价任何厂商产品，也不构成系统选型建议。</li></ul>
+<p><strong>免责声明：</strong> 本章为软件架构教学讨论，不构成诊疗、用药或信息化项目决策建议；涉及临床业务规则的部分，以现行规范与所在机构制度为准。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

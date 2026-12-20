@@ -1,6 +1,6 @@
 {
   "chapter": "03-pinggu-quanshen",
-  "slideCount": 13,
+  "slideCount": 27,
   "segmentCount": 10,
   "slides": [
     {
@@ -30,41 +30,111 @@
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 334
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 352
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 270
+    },
+    {
+      "n": 9,
       "segment": 6,
       "chars": 357
     },
     {
-      "n": 7,
+      "n": 10,
       "segment": 6,
       "chars": 301
     },
     {
-      "n": 8,
+      "n": 11,
       "segment": 6,
-      "chars": 163
+      "chars": 348
     },
     {
-      "n": 9,
+      "n": 12,
+      "segment": 6,
+      "chars": 331
+    },
+    {
+      "n": 13,
+      "segment": 6,
+      "chars": 417
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 135
+    },
+    {
+      "n": 15,
       "segment": 7,
       "chars": 360
     },
     {
-      "n": 10,
+      "n": 16,
+      "segment": 7,
+      "chars": 337
+    },
+    {
+      "n": 17,
+      "segment": 7,
+      "chars": 329
+    },
+    {
+      "n": 18,
+      "segment": 7,
+      "chars": 305
+    },
+    {
+      "n": 19,
+      "segment": 7,
+      "chars": 281
+    },
+    {
+      "n": 20,
+      "segment": 7,
+      "chars": 223
+    },
+    {
+      "n": 21,
       "segment": 8,
       "chars": 376
     },
     {
-      "n": 11,
+      "n": 22,
+      "segment": 8,
+      "chars": 329
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 346
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 293
+    },
+    {
+      "n": 25,
       "segment": 9,
       "chars": 295
     },
     {
-      "n": 12,
+      "n": 26,
       "segment": 9,
-      "chars": 234
+      "chars": 261
     },
     {
-      "n": 13,
+      "n": 27,
       "segment": 10,
       "chars": 52
     }

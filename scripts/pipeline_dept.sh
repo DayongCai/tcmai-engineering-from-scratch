@@ -38,11 +38,12 @@ for s in $(ls "departments/$DEPT"); do
   bash scripts/publish_media_curl.sh "$C" >> "$LOG" 2>&1 || echo "  ✗ 上传失败：$C" | tee -a "$LOG"
 done
 
-# ④ 台账与派生件
+# ④ 台账与派生件（顺序同 rebuild:all：lessons → ledger → links；
+#    2026-12-20 实测：links 放在 lessons 之前，check 必报「video-textbook-links 与重算结果不一致」）
 bash scripts/publish_global_index.sh >> "$LOG" 2>&1 || echo "  ✗ 全库清单上传失败" | tee -a "$LOG"
+node scripts/build_video_lessons.js >> "$LOG" 2>&1
 node scripts/build_video_ledger.js >> "$LOG" 2>&1
 node scripts/build_video_textbook_links.js >> "$LOG" 2>&1
-node scripts/build_video_lessons.js >> "$LOG" 2>&1
 python scripts/build_textbook_chain.py >> "$LOG" 2>&1
 npm run check > scratch/check_${DEPT}.out 2>&1
 RC=$?

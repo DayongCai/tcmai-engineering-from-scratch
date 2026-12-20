@@ -19,14 +19,15 @@ push() { # $1=path $2=name
   size=$(stat -c %s "$path")
   code=0
   for attempt in 1 2 3 4 5; do
-    curl -sS --max-time 90 -H "Authorization: Bearer $TOK" -H "Accept: application/vnd.github+json" \
-      "$API/releases/tags/media-v1" -o "$SINK" 2>/dev/null
+    # 2026-12-18：改用分页+http1.1 的清单抓法（tag 端点在 http2 下会 (56) 断开）
+    node scripts/rel_assets.js scratch/.rel_assets_gi.json >/dev/null 2>&1
     id=$(node -e '
 const fs=require("fs");
-const j=JSON.parse(fs.readFileSync(process.argv[1],"utf8"));
-const hits=(j.assets||[]).filter(a=>a.name===process.argv[2]);
+let j={};
+try { j=JSON.parse(fs.readFileSync(process.argv[1],"utf8")); } catch {}
+const hits=j[process.argv[2]]||[];
 console.log(hits.map(a=>a.id).join(" "));
-' "$SINK" "$name" 2>/dev/null)
+' "scratch/.rel_assets_gi.json" "$name" 2>/dev/null)
     if [ -z "$id" ]; then
       code=$(curl -sS --retry 3 --max-time 900 -X POST "$UP/releases/$REL_ID/assets?name=$name" \
         -H "Authorization: Bearer $TOK" -H "Accept: application/vnd.github+json" \

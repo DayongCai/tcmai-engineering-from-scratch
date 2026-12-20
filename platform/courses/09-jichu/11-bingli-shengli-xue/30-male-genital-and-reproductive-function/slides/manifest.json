@@ -1,7 +1,7 @@
 {
   "chapter": "30-male-genital-and-reproductive-function",
-  "slideCount": 28,
-  "segmentCount": 10,
+  "slideCount": 29,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -116,31 +116,36 @@
     {
       "n": 23,
       "segment": 8,
-      "chars": 403
+      "chars": 313
     },
     {
       "n": 24,
-      "segment": 8,
-      "chars": 282
+      "segment": 9,
+      "chars": 403
     },
     {
       "n": 25,
       "segment": 9,
-      "chars": 488
+      "chars": 282
     },
     {
       "n": 26,
-      "segment": 9,
-      "chars": 394
+      "segment": 10,
+      "chars": 488
     },
     {
       "n": 27,
-      "segment": 9,
-      "chars": 291
+      "segment": 10,
+      "chars": 395
     },
     {
       "n": 28,
       "segment": 10,
+      "chars": 291
+    },
+    {
+      "n": 29,
+      "segment": 11,
       "chars": 52
     }
   ]

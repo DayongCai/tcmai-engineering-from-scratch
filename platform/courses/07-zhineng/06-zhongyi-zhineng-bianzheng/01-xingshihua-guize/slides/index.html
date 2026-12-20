@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 1 章 · 辨证的形式化：从规则到概率 · 幻灯片</title>
+<title>第 1 章 · 辨证算不出来，多半是「证」先没写清楚 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,216 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 1 章 · 辨证的形式化：从规则到概率</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 1 章 · 辨证算不出来，多半是「证」先没写清楚</h1></div>
+  <div class="slide-foot"><span>1 / 32</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·辨证的形式化：从规则到概率》」——单元层第1章。本章要回答的是：辨证的形式化：从规则到概率：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「谨守病机，各司其属，有者求之，无者求之，盛者责之，虚者责之。」——《素问·至真要大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 32</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">辨证的形式化：从规则到概率：本课第 1 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">八纲只有八目，两两组合却能张出上百个证型名；症状条目数以百计，落到一份门诊病历上往往只剩十几条阳性。机器拿到的就是这十几条字符串，其中一条还写作「怕冷」而不是「畏寒」。于是同一个病人，在两个库里可以落进两个证型，而两套代码都「跑通了」——跑通的是程序，不是辨证。</p></div>
+  <div class="slide-foot"><span>3 / 32</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（辨证系统的判据是「证候可标—误判可分—结论可退」）+ 知识积累（本章 13 单元 13,259 汉字；三辨主 <strong>模型与分类 285</strong>；四位面（章群结构）主 <strong>形式与采集 13259</strong>；引书 <strong>2 部 4 次</strong>；数值类命中 2）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（病历要进系统、系统要出概率、概率要能复核，三道压力同时压在一次判断上）+ 知识积累（证的边界是「主症 + 次症 + 舌脉」的合取结构，而绝大多数模型只接受一张平表）</p></div>
+  <div class="slide-foot"><span>4 / 32</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、病、证、症不是同一种东西</div>
+                <div class="compact"><p>把三者混为一谈，是形式化失败的第一个源头。</p>
+<p><strong>病</strong>有病程与转归，是一个时间跨度较长的单位；<strong>证</strong>是对当前病机的概括，时间跨度短，随治疗与传变而变；<strong>症</strong>是当下可观察到的表现，是证的证据，不是证本身。三者不是层级关系：同病可以异证，异病可以同证。这意味着「证」不能当成「病」的子类去做层级分类——一旦按病建树、把证挂在病下面，异病同证的那部分病人在结构上就没有位置。</p>
+<p>更关键的是证的可分解性。一个证型名通常是若干<strong>证候要素</strong>的组合：病位要素（心、肝、脾、肺、肾、胃、胆、大肠……）加病性要素（寒、热、虚、实、气滞、血瘀、痰、湿、水饮……），再加病势（上逆、下陷、内闭、外脱）。「肝郁脾虚」拆开是病位肝与脾、病性气滞与气虚；「脾虚湿困」拆开是病位脾、病性气虚与湿。拆开之后，证型名就成了组合的结果，而不是一个不可分析的原子标签。</p></div></div>
+  <div class="slide-foot"><span>5 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、病、证、症不是同一种东西</div>
+                <div class="compact dense"><p>还有一层：证素组合与证名不是一一对应。同一组证素，在不同教材里可以叫「肝郁脾虚」，也可以叫「肝气犯脾」「木郁克土」，三个名字指向同一个病机结构；反过来，同一个证名在不同流派里对应的证素集合也可能不同。这意味着形式化必须把「证素组合」当作一等对象，把证名当作它的标签之一，而不是反过来从证名去猜证素。否则词表每改一次版，模型就要重训一次，而两次训练的标签根本不是同一件事。</p>
+<p>这个认识直接改变建模对象：<strong>要识别的不是「给病案贴哪个证名」，而是一组证素及其主次关系</strong>。证名可以由证素组合规则生成，也可以由字典映射；但若模型直接输出证名，一旦字典里没有这个组合，它就只能退到最像的那一个。</p>
+<div class="table-wrap"><table><thead><tr><th>层次</th><th>时间尺度</th><th>能否直接观察</th><th>建模时的角色</th></tr></thead><tbody><tr><td>病</td><td>周至年</td><td>否，需病程归纳</td><td>分层变量、先验来源</td></tr><tr><td>证</td><td>天至周</td><td>否，需综合判断</td><td>预测目标（可分解为证素）</td></tr><tr><td>症</td><td>当下</td><td>是</td><td>输入证据</td></tr></tbody></table></div>
+<h3 id="证素拆分之后-证名才有位置">证素拆分之后，证名才有位置</h3></div></div>
+  <div class="slide-foot"><span>6 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、病、证、症不是同一种东西</div>
+                <div class="compact"><p>把证型名当成不可分析的原子，是形式化的第二个源头性错误。前文说证的可分解性，落到工程上就是一句话：<strong>被识别的一等对象应当是证素，而不是证名。</strong> 证素可以继续拆成三个维度——病位（心、肝、脾、肺、肾、胃、胆、大肠、膀胱……）、病性（寒、热、虚、实、气滞、血瘀、痰、湿、水饮、食积……）、病势（上逆、下陷、内闭、外脱、动风）。一个证型名，本质上是一组证素在当前病机下的配属关系。</p>
+<p>这样拆的好处是可组合。病位与病性的组合空间虽然大，却是有限的：病位十几项、病性十几项，两两组合不过百余，加上病势修饰，覆盖常见证型足够。一旦证名从一个闭集变成一个可生成的标签，词表改版就不再意味着「重新定义模型要预测什么」——新增一个证名，只是新增一条「证素组合 → 证名」的映射，模型识别的对象没变。</p></div></div>
+  <div class="slide-foot"><span>7 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、病、证、症不是同一种东西</div>
+                <div class="compact"><p>坏处是拆分本身有争议。同一组表现，一位医生拆成「肝郁 + 脾虚」，另一位拆成「肝气犯脾」，第三位拆成「木郁克土」；三者指向同一病机结构，病位病性也大体一致，但在「病势」这一维上，有人强调「犯」（克伐太过），有人强调「郁」（气机不畅）。形式化若不能在病势维度上给出可操作的判据，这一维就会退化成自由文本。可行的折中是把病势当作可选修饰：主判据只到病位与病性，病势由医生在确认环节补填，系统不强行推断。</p>
+<p>还要承认一件事：证素组合与证名既不是一一对应，也不是全覆盖。存在「有证素组合、无通用证名」的情形——组合是新的、或属流派专名，词表里没有。这时系统应输出证素组合本身并标注「未收录证名」，而不是硬凑一个最接近的证名。硬凑的代价是：这个错误证名会进入病历、进入统计、成为下一轮训练的标签，错误被制度性地固化。</p></div></div>
+  <div class="slide-foot"><span>8 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、病、证、症不是同一种东西</div>
+                <div class="compact"><p>（合成示例）一份合成病历显示「情志不遂、胸胁胀满、纳差、便溏、脉弦细、舌淡红苔薄白」，可拆为病位肝与脾、病性气滞与气虚，病势偏向「郁」与「陷」之间，词表映射到「肝郁脾虚」。这只是拆分示范，不对应任何真实病人，也不构成诊断。</p>
+<p>配属关系还需要版本化。证素词表、证名映射、判据定义三者各有版本；模型训练用的是某一版，线上推理若混用了另一版，标签口径就不一致。工程上应把三者绑成一个「辨证知识包」，随模型一起冻结、一起发布、一起回滚。没有这一步，所谓「同一个证」在两次发布之间可能已经不是同一个东西。</p></div></div>
+  <div class="slide-foot"><span>9 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、病、证、症不是同一种东西</div>
+                <div class="compact"><p><strong>病位与病性的判据不对称。</strong> 病位的判据多依赖特异性的定位症状（胁痛属肝、腰酸属肾），病性的判据多依赖性质性的表现（畏寒属寒、舌红属热）。两类判据的采集难度不同：定位症状病人往往能直接说出，性质表现则常需医生综合舌脉判断。这意味着病位识别的可靠性通常高于病性识别，而证名恰恰靠两者共同成立。系统若在病性维度上证据不足，宁可输出「病位明确、病性待定」，也不要为了凑一个完整证名而猜病性。</p></div></div>
+  <div class="slide-foot"><span>10 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、判据有四种句法，不能压成一种</div>
+                <div class="compact"><p>中医讲「辨」，辨的是判据是否成立。判据在古籍里有几种明显不同的句法，混成一种就会失真。</p>
+<p><strong>必具式</strong>是合取。《伤寒论·辨太阳病脉证并治上》太阳病提纲「太阳之为病，脉浮，头项强痛而恶寒」，三症并列，缺一则提纲不成立。<strong>但见式</strong>是单条充分。「伤寒中风，有柴胡证，但见一证便是，不必悉具」，说的是某一条特异表现足以支持判断，不必凑齐。<strong>计分式</strong>是加权和，见于后世对兼夹证的权衡。<strong>排除式</strong>是否定，如某证忌见某脉，见则改判或存疑。</p>
+<p>一个成熟的证型判据往往是四者的混合：主症用必具，特异性表现用但见，次要表现计分，危重信号做排除。形式化如果只保留计分式，就等于宣布「主症不成立但次症够多也可以出证」——这正是许多打分系统最容易被医生抓住的错。</p></div></div>
+  <div class="slide-foot"><span>11 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、判据有四种句法，不能压成一种</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>句法</th><th>逻辑形式</th><th>典型来源</th><th>典型失效</th></tr></thead><tbody><tr><td>必具</td><td>A ∧ B ∧ C</td><td>六经提纲</td><td>患者少报一条即漏判</td></tr><tr><td>但见</td><td>A → 证</td><td>方证相应条文</td><td>特异症被常见病污染</td></tr><tr><td>计分</td><td>Σwᵢxᵢ ≥ θ</td><td>后世证候量化</td><td>次症堆出主证</td></tr><tr><td>排除</td><td>¬D</td><td>禁忌、危候</td><td>排除项未采集，形同虚设</td></tr></tbody></table></div>
+<p>工程上的结论很直接：<strong>主症与否决项要写成硬约束，不能交给权重去学</strong>。权重可以被数据推着走，硬约束不会。把「脉浮紧」的权重学到 0.3，模型仍然会在脉不浮紧时给出风寒表实——这不是模型不准，是判据结构被压平了。</p>
+<h3 id="判据句法落到可执行层-差别在-缺项时怎么办">判据句法落到可执行层，差别在「缺项时怎么办」</h3>
+<p>四种句法不是四种修辞，它们在数据与代码里有不同的落法，差别集中体现在「某一项证据缺失时系统怎么办」。</p></div></div>
+  <div class="slide-foot"><span>12 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、判据有四种句法，不能压成一种</div>
+                <div class="compact"><p>必具式的核心是缺项处理：一条主症没采集，既不能当作「阴性」从而判不成立，也不能当作「阳性」从而判成立，只能记为「证据不全」。把缺项一律当阴性，是规则系统最常见的漏判来源；把缺项一律当阳性，则制造假阳性。正确做法是给每个必具项一个三态：成立、不成立、未采集，只有当全部为「成立」才触发结论，出现「未采集」则降级为「证据不全」。</p>
+<p>但见式的核心是特异度门槛：某条表现被认定为「但见便是」，前提是它在别的证型里足够少见。若一条「但见」项在多个证型里都常见，它就不具备单条充分性，应退回计分。判断特异度不能凭感觉，要看该表现在本院人群里跨证型的分布——这正是「但见」项最容易被误用的地方：条文里成立的特异表现，换一个人群可能不再特异。</p></div></div>
+  <div class="slide-foot"><span>13 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、判据有四种句法，不能压成一种</div>
+                <div class="compact dense"><p>计分式的核心是权重与阈值的来源。权重来自专家、来自数据、或来自两者结合，每种都要留痕；阈值要能说明「为什么是这个数」。计分式最隐蔽的错误是尺度不可比：把「纳差」与「脉微欲绝」都记成 1 分，等于宣布二者等价，而临床上后者是危候信号，不该进同一个加和。</p>
+<p>排除式的核心是采集依赖：一条否决项若从不被采集，这条排除规则就是空转。系统应统计每条否决项的实际采集率，采集率长期为零的否决项，要么补进采集清单，要么从规则里删掉，不能假装它还在生效。</p>
+<div class="table-wrap"><table><thead><tr><th>句法</th><th>落地表示</th><th>缺项时行为</th><th>典型误用</th></tr></thead><tbody><tr><td>必具</td><td>三态合取</td><td>降级为「证据不全」</td><td>缺项当阴性</td></tr><tr><td>但见</td><td>单条触发 + 特异度门槛</td><td>不触发，待补</td><td>特异项换人群后失效</td></tr><tr><td>计分</td><td>加权和 ≥ 阈值</td><td>按已采集项归一</td><td>危候与轻症同权</td></tr><tr><td>排除</td><td>命中即否决</td><td>未采集则不否决</td><td>否决项从未采集</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>14 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、判据有四种句法，不能压成一种</div>
+                <div class="compact"><p>这张表与本章前面的「逻辑形式」表是一体两面：前者说判据在逻辑上是什么，后者说它在工程上怎么落、缺项时怎么退。两张表对齐，判据才既不失真也不脆弱。</p></div></div>
+  <div class="slide-foot"><span>15 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、四诊变向量，有四处固定丢失</div>
+                <div class="compact dense"><p>四诊信息进入模型前要变成数值，这一步的丢失是结构性的，不是实现粗糙。</p>
+<p><strong>其一，程度被二值化。</strong> 「纳差」记成 1、「纳呆、不欲食」也记成 1，轻度与重度同权。<strong>其二，定类被当成无序。</strong> 舌色从淡白到红绛本有顺序，独热编码之后「淡白」与「红绛」的距离和「淡白」与「淡红」一样远。<strong>其三，修饰被截断。</strong> 「不渴」与「渴不欲饮」不是「渴 = 0」，后者是湿阻的典型信号，截断后信号消失。<strong>其四，时序被拍平。</strong> 「先寒战、后壮热」与「寒热往来」在集合表示里都是「寒 + 热」，而前者提示疟或痈脓，后者提示少阳。</p>
+<div class="table-wrap"><table><thead><tr><th>丢失点</th><th>例子</th><th>后果</th><th>可用的补救</th></tr></thead><tbody><tr><td>程度</td><td>纳差轻 / 重</td><td>权重被均值化</td><td>等级编码 + 行为锚点</td></tr><tr><td>序</td><td>舌淡白→红绛</td><td>距离失真</td><td>有序编码或单调约束</td></tr><tr><td>修饰</td><td>不渴 / 渴不欲饮</td><td>病性判反</td><td>复合概念入字典</td></tr><tr><td>时序</td><td>先寒后热 / 往来寒热</td><td>病位判错</td><td>事件序列字段</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>16 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、四诊变向量，有四处固定丢失</div>
+                <div class="compact"><p>这四处的共同点是：<strong>丢失发生在建模之前，任何模型都补不回来</strong>。所以第 2 章要专门谈采集，因为采集决定了这里的上限。一个只在集合层面工作的系统，无论换多大的模型，都读不出「先寒后热」。</p>
+<h3 id="采集层与编码层-丢失发生在两处">采集层与编码层，丢失发生在两处</h3>
+<p>前文列的四处丢失，常被笼统归给「模型不会用」。更准确的归因是：丢失发生在两个层次，且两层能补救的东西不同。</p>
+<p>第一层在采集：病人有没有被问到、答得清不清楚、医生记没记下阴性。这一层的丢失，模型一层都补不回来——没采集到的「先寒后热」，任何算法都变不出来。第二层在编码：采集到了，但编码时把程度压平、把顺序当无序、把修饰截断。这一层理论上可补，前提是原始采集保留了足够的信息（分级、时间戳、原文片段），编码只是「投影」，投影错了可以换一个投影重来。</p></div></div>
+  <div class="slide-foot"><span>17 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、四诊变向量，有四处固定丢失</div>
+                <div class="compact dense"><p>区分这两层的意义在于处置顺序：编码层的丢失，改编码规范即可；采集层的丢失，必须回改界面与流程。二者混为一谈时，工程师容易在编码层反复调参，而真正的缺口在采集层纹丝不动。判断一处丢失属于哪一层，办法很简单：问「原始记录里有没有这个信息」。原始记录里有、编码后没了，是编码层；原始记录里就没有，是采集层。</p>
+<p>这也解释了为什么第 2 章要单独谈采集——它决定了形式化的上限。一个只在集合层面工作的系统，无论换多大的模型，都读不出「先寒后热」；因为「先寒后热」这个信息在采集那一步就没被保留成可区分的事件序列。</p>
+<h3 id="编码前的三张清单">编码前的三张清单</h3>
+<p>把四诊变向量之前，工程上应先固定三张清单，缺一张，编码就会在下游反复返工。</p>
+<p>第一张是<strong>词表</strong>：每个症状、体征、舌象、脉象对应唯一编码，同义词挂在同一个编码下作为别名。词表要能回答「『纳呆』和『食欲不振』是不是同一条」，答案是「同一条，别名关系」，而不是两条独立条目——独立条目会让共现统计把同一件事算两遍。</p></div></div>
+  <div class="slide-foot"><span>18 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、四诊变向量，有四处固定丢失</div>
+                <div class="compact"><p>第二张是<strong>取值域</strong>：每个条目允许哪些值，是二值、有序等级、还是定类。取值域一旦定下，界面控件、存储格式、下游模型的输入维度都要跟着它走。取值域里还要显式保留「未问」「不适用」两个非病理性取值，否则编码层会替采集层做决定，把缺失压成阴性。</p>
+<p>第三张是<strong>量纲与锚点</strong>：等级条目的各级对应什么可观察行为，时间的单位是「本次就诊」还是「本次病程」，舌色的参照是自然光还是标准光源。锚点不写清，等级就是三个没有刻度的数字；量纲不写清，两个科室的数据拼在一起时，「病程三天」可能一处指发病、一处指就诊。</p>
+<p>三张清单之外，还有两类文本必须在编码阶段单独标注，而不是当作普通值：<strong>否定</strong>（「无口干」「不恶寒」）与<strong>不确定</strong>（「似有乏力」「口干不明显」）。把否定词连同症状一起切走，等于把「无」训成「有」；把不确定当确定，等于给证据虚增了强度。可行的做法是给这两类各自一个标记位，让下游知道这条证据的极性。</p></div></div>
+  <div class="slide-foot"><span>19 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">三、四诊变向量，有四处固定丢失</div>
+                <div class="compact"><p>编码规范还要能落地成机检。词表是否唯一、别名是否成环、取值域是否覆盖全部界面控件、锚点是否每条都写了，这些都可以用脚本逐条核，而不必等模型训练完才在指标上发现异常。机检的规则要写进数据接入的验收清单：新接入一个科室的表单，先过这几条，再谈能不能用。</p></div></div>
+  <div class="slide-foot"><span>20 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、从规则到概率：不是升级，是换了一种错法</div>
+                <div class="compact"><p>规则系统的错法很清楚：覆盖不到就沉默，或者落到默认分支。概率系统的错法更隐蔽：它总能给出一个数，这个数看起来像置信度，实际上可能只是 softmax 在几个都不像的选项里挑了一个相对高的。</p>
+<p>从规则走到概率，通常有三个动机：症状有轻重、证候会重叠、判据有例外。这三件事规则确实处理得笨，概率模型处理得顺手。但代价是判据结构被压进参数里，可审计性下降。</p>
+<p>还有一层常被忽略：<strong>概率需要校准</strong>。模型输出 0.8，只有在「判 0.8 的那些病例里大约八成确实如此」时，这个 0.8 才有意义。未经校准的概率只是排序分数，拿它去和医生沟通「系统有八成把握」，是把排序当成了频率。</p></div></div>
+  <div class="slide-foot"><span>21 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、从规则到概率：不是升级，是换了一种错法</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>范式</th><th>表达力</th><th>可审计性</th><th>典型失效</th></tr></thead><tbody><tr><td>纯规则</td><td>低，只表达显式判据</td><td>高，逐条可追</td><td>例外与重叠处理不了</td></tr><tr><td>加权打分</td><td>中，可表达轻重</td><td>中，权重可看但来源模糊</td><td>次症堆出主证</td></tr><tr><td>概率模型</td><td>高，可表达不确定性</td><td>低，参数不可逐条读</td><td>未校准、先验压过后验</td></tr><tr><td>规则 + 概率</td><td>高</td><td>中高</td><td>两层的口径不一致</td></tr></tbody></table></div>
+<p>实践中最稳的不是选一边，而是分工：<strong>规则管否决与主症，概率管排序与兼夹</strong>。规则那层输出「不成立」，概率层就不该再有机会翻案。</p>
+<h3 id="校准与排序-是两个不能混用的问题">校准与排序，是两个不能混用的问题</h3>
+<p>概率模型输出一个 0 到 1 之间的数，这个数至少可以承担两种互不相同的功能，混用会出两类错误。</p>
+<p>第一种功能是排序：把候选证型按分数从高到低排，医生看前几个。排序只要求「分数高的更可能对」，不要求分数本身有频率含义。第二种功能是校准：分数 0.8 应意味着「判 0.8 的这一批里，大约八成确实成立」。校准要求分数能被当作概率来读，能被拿去和代价矩阵相乘、和阈值比较。</p></div></div>
+  <div class="slide-foot"><span>22 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、从规则到概率：不是升级，是换了一种错法</div>
+                <div class="compact"><p>排序好不等于校准好。一个模型可以把正例排得很靠前，同时把所有分数都压得很高——排序指标漂亮，校准很差。反过来，一个校准良好的模型，排序未必最优。工程上要分开评估：排序看曲线下面积或平均精度，校准看可靠性图与 Brier 分数。</p>
+<p>可靠性图的定义很直接：把预测概率分箱，横轴是每箱的平均预测值，纵轴是每箱的实际正例比例；点落在对角线上即校准良好。Brier 分数是预测概率与实际结果（0 或 1）的平方误差的均值，越小越好，它同时惩罚「方向错」与「过度自信」。这两个量都只写定义，具体数值取决于数据，不能凭空给。</p>
+<p>把未校准的分数当概率用，最典型的后果是阈值失灵。系统说「0.8」，医生理解成「八成把握」，而模型内部这个 0.8 可能只是 softmax 在几个都不像的选项里挑出的相对高值。要与医生沟通把握，输出的应是校准后的频率，或干脆给「高/中/低」的定性档并说明依据，而不是一个未校准的小数。</p></div></div>
+  <div class="slide-foot"><span>23 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、从规则到概率：不是升级，是换了一种错法</div>
+                <div class="compact"><p>【教学设定】若要把代价矩阵接进阈值（第 8 章展开），所用概率必须先校准；未校准的分数乘代价比，得到的阈值没有意义。</p></div></div>
+  <div class="slide-foot"><span>24 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、形式化的三条硬判据</div>
+                <div class="compact"><p>判断一个「证」有没有被写清楚，可以只用三条检验，每条都能在动手建模前做完。</p>
+<p><strong>可标。</strong> 两位有资质的医师独立看同一批病历，能否标出同一个证（或同一组证素）。如果两人一致率低，问题在判据定义，不在模型。此时上模型，等于把标注噪声学进去，再用手调参数把它盖住。</p>
+<p><strong>可分。</strong> 相邻证型之间是否存在可指认的鉴别点。风寒表实与风热犯卫，鉴别点在恶寒轻重、汗之有无、咽痛、舌色、脉浮紧与浮数；如果两个证型在现有采集项上根本找不到稳定差异，模型只能靠基础率猜，表现会随就诊人群漂移。</p>
+<p><strong>可退。</strong> 系统是否允许输出「证据不足以判」。强制 argmax 的系统在证据缺失时也会给一个证，而这个证会被写进病历、进入统计、成为下一轮训练的数据——错误自我复制。</p></div></div>
+  <div class="slide-foot"><span>25 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、形式化的三条硬判据</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>判据</th><th>检验方法</th><th>不满足时的处置</th></tr></thead><tbody><tr><td>可标</td><td>双人独立标注，算一致性</td><td>先改判据定义与证型边界</td></tr><tr><td>可分</td><td>逐对相邻证型列鉴别点</td><td>补采集项，或合并证型</td></tr><tr><td>可退</td><td>构造证据缺失样例</td><td>加「未定」出口与缺失原因</td></tr></tbody></table></div>
+<p>把这三条落到一条记录上，最小的结构大致是这样（示意，不是标准）：</p></div></div>
+  <div class="slide-foot"><span>26 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、形式化的三条硬判据</div>
+                <div class="compact dense"><div class="codeblock"><div class="codeblock-lang">json</div><pre><code class="lang-json">{
+  &quot;syndrome&quot;: &quot;肝郁脾虚&quot;,
+  &quot;elements&quot;: { &quot;location&quot;: [&quot;肝&quot;, &quot;脾&quot;], &quot;nature&quot;: [&quot;气滞&quot;, &quot;气虚&quot;] },
+  &quot;primary&quot;: true,
+  &quot;criteria&quot;: {
+    &quot;required&quot;: [&quot;情志抑郁&quot;, &quot;脉弦&quot;],
+    &quot;scored&quot;: [{ &quot;item&quot;: &quot;纳差&quot;, &quot;weight&quot;: 2 }, { &quot;item&quot;: &quot;腹胀&quot;, &quot;weight&quot;: 1 }],
+    &quot;excluded_by&quot;: [&quot;舌红绛无苔&quot;]
+  },
+  &quot;evidence_state&quot;: &quot;sufficient&quot;,
+  &quot;note&quot;: &quot;若 required 未全满足，输出 insufficient 而非降级取次优&quot;
+}</code></pre></div>
+<p>这段结构里，<code>required</code> 与 <code>scored</code> 分开、<code>excluded_by</code> 独立成字段、<code>evidence_state</code> 允许 <code>insufficient</code>——三处都是为了保住判据的句法，不让它被压成一个分数。</p>
+<h3 id="把三条判据变成可执行的验收项">把三条判据变成可执行的验收项</h3></div></div>
+  <div class="slide-foot"><span>27 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、形式化的三条硬判据</div>
+                <div class="compact"><p>三条判据（可标、可分、可退）不能停在原则层面，要落成建模前就能跑的验收项，否则它们只是好听的形容词。</p>
+<p>可标的验收项是双人独立标注的一致性。取一批有代表性的病历，两位有资质的医师各自盲标证素与证名，算一致率与 kappa（定义见第 7 章）。一致率低于一个事先约定的下限【教学设定】，说明判据定义或证型边界有问题，此时上模型只是把标注噪声学进去。验收的重点不是「一致率够不够高」，而是「不一致集中在哪些证型、哪些条目」——集中处就是判据需要改的地方。</p>
+<p>可分的验收项是逐对相邻证型的鉴别点清单。把证型按病位病性排成邻接关系，对每一对相邻证型，列出「在现有采集项上能区分它们的表现」。列不出稳定鉴别点的一对，要么补采集项，要么合并证型。这张清单本身是可审的资产：它同时告诉模型该学什么、告诉医生该问什么、告诉评估该看哪几对混淆。</p></div></div>
+  <div class="slide-foot"><span>28 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、形式化的三条硬判据</div>
+                <div class="compact"><p>可退的验收项是证据缺失样例上的行为。构造一批故意缺项的病历，看系统是否输出「证据不足」而不是强行 argmax。同时监控线上「证据不足」的出口比例：比例长期为零，多半是系统被要求「必须给答案」，argmax 在证据缺失时也会给一个证；这个证会进病历、进统计、成为下一轮训练的标签，错误自我复制。</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>验收项</th><th>通过信号</th><th>失败信号</th></tr></thead><tbody><tr><td>可标</td><td>双人盲标一致性</td><td>不一致集中在少数边界证型</td><td>全局低一致</td></tr><tr><td>可分</td><td>相邻证型鉴别点清单</td><td>每对都有稳定鉴别点</td><td>多对列不出差异</td></tr><tr><td>可退</td><td>缺项样例行为 + 出口比例</td><td>缺项时输出证据不足</td><td>出口比例为零</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>29 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">五、形式化的三条硬判据</div>
+                <div class="compact"><p>三条判据要在建模之前做完，而不是等模型出来再补。它们检验的不是模型，是「证有没有被写清楚」这件事本身；写不清楚的证，换任何模型都写不清楚。检验的产物不是一份报告，而是三样可交接的东西：一张一致率与分歧分布的标注记录、一份相邻证型鉴别点清单、一份缺项样例的行为说明。三样东西都随证型词表一起版本化，下一版修订时先看上一版的分歧集中在哪里，而不是从零重来。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>30 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><ul><li><strong>必须先声明用哪套辨证体系。</strong> 八纲、六经、脏腑、卫气营血、三焦，各自的证型集合与边界不同。混着用会造出一批互不可比的标签，而这种标签一旦进了训练集，模型学到的就是混合口径，谁也解释不了。</li><li><strong>形式化会奖励「写得下来的」，惩罚「只可意会的」。</strong> 能被拆成主症次症的证候进入系统，靠医生整体印象判断的证候被挤到边缘。这不是中立的技术选择，它会长久地改变教学与记录习惯。</li><li><strong>症状字典是资产，也是负债。</strong> 每加一个症状，要同时定定义、定编码、定它与既有条目的关系。字典越大，维护成本越高，而模型未必用得上。</li><li><strong>形式化不等于客观化。</strong> 把判据写成字段，只说明它可计算，不说明它正确。判据本身的正确性要靠临床与文献，代码给不了。</li></ul>
+<p><strong>免责声明：</strong> 本章讨论辨证信息的形式化方法，不构成诊断或治疗建议。任何证型定义、判据与编码的落地，须经所在机构的中医专家与主管部门审定。</p></div></div>
+  <div class="slide-foot"><span>31 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="31">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>32 / 32</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

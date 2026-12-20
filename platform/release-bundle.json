@@ -1,91 +1,67 @@
 {
   "schema": "tcm-media-bundle/1",
-  "generatedAt": "2026-12-15T01:40:33.446Z",
+  "generatedAt": "2026-12-20T02:11:05.868Z",
   "partMaxBytes": 1717986918.4,
-  "totalChapters": 10,
-  "totalBytes": 300769280,
+  "totalChapters": 6,
+  "totalBytes": 139509760,
   "bundles": [
     {
-      "course": "03-zhenjiu/07-cifa-jiufa-xue",
-      "title": "刺法灸法学",
+      "course": "09-jichu/17-jichu-biye-sheji",
+      "title": "基础医学毕业设计与知识移交",
       "version": "v1",
-      "chapterCount": 10,
-      "totalDurationSec": 6861.64,
-      "totalBytes": 298365968,
+      "chapterCount": 6,
+      "totalDurationSec": 3240.059,
+      "totalBytes": 138318371,
       "partMaxBytes": 1717986918.4,
       "parts": [
         {
           "part": 1,
-          "file": "07-cifa-jiufa-xue-v1-part-01.tar",
-          "bytes": 300769280,
-          "sha256": "09cd29f3a84e35d3c6c4b300cb86ad73b40a1942871b8c7f6cbf5dcc2cda9e5d",
+          "file": "17-jichu-biye-sheji-v1-part-01.tar",
+          "bytes": 139509760,
+          "sha256": "08a171eee06645bb0a7e24f7c5598ce6898ef76bf8716837823519fb4c6610eb",
           "chapters": [
             {
-              "slug": "01-gaishu-yuanliu",
-              "title": "针与灸不是两门手艺，而是同一套刺激量学的两种实现",
-              "bytes": 27732874,
-              "durationSec": 652.15
+              "slug": "01-xuan-ti",
+              "title": "好选题是在证据缺口上开出的可检验问题",
+              "bytes": 27110286,
+              "durationSec": 636.58
             },
             {
-              "slug": "02-haozhen-cifa",
-              "title": "毫针的功夫不在「扎进去」，而在四个能被人复核的动作上",
-              "bytes": 25302685,
-              "durationSec": 592.38
+              "slug": "02-fangan-lunli",
+              "title": "方案经不起偏倚追问，伦理批件就过不了",
+              "bytes": 27732846,
+              "durationSec": 614.9
             },
             {
-              "slug": "03-neijing-nanjing",
-              "title": "读经典不是背条文，是把一句话还原成一组能做的动作",
-              "bytes": 24456400,
-              "durationSec": 569.635
+              "slug": "03-shiyan-shishi",
+              "title": "原始记录的分量在于别人能照着重做出同一结果",
+              "bytes": 16783384,
+              "durationSec": 400.06
             },
             {
-              "slug": "04-jinzhenfu-dacheng",
-              "title": "复式手法不是玄学，是把四个基本动作按层次与次数叠起来",
-              "bytes": 24523568,
-              "durationSec": 571.731
+              "slug": "04-shuju-fenxi",
+              "title": "分析方法没有高级低级，只有配不配这批数据",
+              "bytes": 24044341,
+              "durationSec": 565.859
             },
             {
-              "slug": "05-jiufa",
-              "title": "灸的功夫不在点火，而在把「量」变成别人能复核的壮与炷",
-              "bytes": 27077531,
-              "durationSec": 633.52
+              "slug": "05-lunwen-dabian",
+              "title": "论文与答辩输在口径不一致，不输在口才",
+              "bytes": 23062367,
+              "durationSec": 554.27
             },
             {
-              "slug": "06-tezhong-zhenfa",
-              "title": "换一种针形，就换一整套适应证和一整套禁忌",
-              "bytes": 38029617,
-              "durationSec": 880.2
-            },
-            {
-              "slug": "07-weizhen-xitong",
-              "title": "三套微针各把身体投影一次，投影规则不同，边界也不同",
-              "bytes": 34498631,
-              "durationSec": 785.411
-            },
-            {
-              "slug": "08-dianzhen-zhushe",
-              "title": "电与药接上针之后，失手的性质就从「疼一下」变成「不可逆」",
-              "bytes": 28848136,
-              "durationSec": 653.15
-            },
-            {
-              "slug": "09-mailiao-ciliao",
-              "title": "三种「让刺激留得久」的技术里，只有一种把东西留在了体内",
-              "bytes": 34988730,
-              "durationSec": 779.723
-            },
-            {
-              "slug": "10-anquan-shuzihua",
-              "title": "要害是解剖事实，不是风险清单上的最后一行",
-              "bytes": 32907796,
-              "durationSec": 743.74
+              "slug": "06-zhishi-yijiao",
+              "title": "移交不是交钥匙，是把判断的依据一并交出去",
+              "bytes": 19585147,
+              "durationSec": 468.39
             }
           ],
-          "sourceBytes": 298365968
+          "sourceBytes": 138318371
         }
       ],
       "note": "解压：tar -xf <part>.tar -C <目标目录>；各卷互不重叠，按章切分，可单独解压其中一卷。",
-      "packedAt": "2026-12-15T01:40:33.419Z"
+      "packedAt": "2026-12-20T02:11:05.868Z"
     }
   ],
   "uploadHint": "GitHub: gh release upload media-v1 <file>；或 rclone copy 到对象存储的 /v1/offline/ 前缀。"

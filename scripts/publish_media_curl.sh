@@ -31,17 +31,49 @@ mkdir -p "$(dirname "$SINK")" 2>/dev/null || true
 [ -d "$BUNDLE_DIR" ] || { echo "✗ 没有分卷目录：$BUNDLE_DIR（先跑 pack_release --course $COURSE）"; exit 1; }
 
 fetch_assets() {
-  curl -sS --max-time 90 -H "$H_AUTH" -H "$H_ACC" "$API/releases/tags/media-v1" -o "$SINK" 2>/dev/null
+  # 2026-12-18：release-tag 端点在 HTTP/2 下多次 `curl: (56) schannel: server closed abruptly`
+  # （响应 500+ 附件 / 370 KB+），抓不到清单 → 旧同名附件删不掉 → 重传 422。
+  # 改成：--http1.1 + 分页拉 /releases/<id>/assets?per_page=100&page=N，逐页落盘再合并。
+  rm -f scratch/.rel_page_*.json
+  local page=1 code n
+  while [ "$page" -le 15 ]; do
+    code=$(curl -sS --http1.1 --max-time 90 --retry 3 --retry-delay 5 -H "$H_AUTH" -H "$H_ACC" \
+      "$API/releases/$REL_ID/assets?per_page=100&page=$page" \
+      -o "scratch/.rel_page_$page.json" -w '%{http_code}' 2>/dev/null)
+    if [ "$code" != "200" ]; then rm -f "scratch/.rel_page_$page.json"; break; fi
+    n=$(node -e 'const a=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));console.log(a.length)' \
+      "scratch/.rel_page_$page.json" 2>/dev/null || echo 0)
+    [ "${n:-0}" -lt 100 ] && break
+    page=$((page+1))
+  done
   node -e '
-const fs=require("fs");
-const j=JSON.parse(fs.readFileSync(process.argv[1],"utf8"));
-const m={};(j.assets||[]).forEach(a=>{(m[a.name]=m[a.name]||[]).push({id:a.id,size:a.size});});
-fs.writeFileSync("scratch/.rel_assets.json",JSON.stringify(m));
-' "$SINK" 2>/dev/null || echo '{}' > scratch/.rel_assets.json
+const fs=require("fs"),path=require("path");
+const m={};
+for (const f of fs.readdirSync("scratch").filter((x)=>/^\.rel_page_\d+\.json$/.test(x))) {
+  const arr=JSON.parse(fs.readFileSync(path.join("scratch",f),"utf8"));
+  for (const a of arr) (m[a.name]=m[a.name]||[]).push({id:a.id,size:a.size,digest:a.digest||""});
+}
+if (!Object.keys(m).length) process.exit(1);
+fs.writeFileSync("scratch/.rel_assets.json", JSON.stringify(m));
+' 2>/dev/null || echo '{}' > scratch/.rel_assets.json
 }
 
 remote_sizes() {
   node -e 'const m=require("./scratch/.rel_assets.json");const e=m[process.argv[1]]||[];console.log(e.map(x=>x.size).join(","))' "$1" 2>/dev/null
+}
+
+# 远端同名附件是否已与本地同内容：size 相同 **且** digest（若有）等于本地 sha256。
+# 只用 size 判会漏掉「字节数相同但内容变了」（2026-12-16 实测 publish.json 改时长后仍 10580 字节，
+# 被「已在」，远端一直挂着旧清单）。
+remote_same() {
+  local name="$1" size="$2" sha="$3"
+  node -e '
+const m=require("./scratch/.rel_assets.json");
+const e=(m[process.argv[1]]||[]);
+const size=Number(process.argv[2]), sha=process.argv[3];
+const hit=e.some(x=>x.size===size && (!x.digest || x.digest==="sha256:"+sha));
+console.log(hit?"1":"0");
+' "$name" "$size" "$sha" 2>/dev/null || echo 0
 }
 
 delete_name() {
@@ -55,24 +87,46 @@ delete_name() {
 }
 
 post_asset() {
+  # 用 -T 流式上传：--data-binary @file 会把整份文件读进内存，
+  # 16 GB 机器上被渲染批占满时直接报 "curl: option --data-binary: out of memory"。
   curl -sS --retry 3 --retry-delay 8 --max-time 3600 -X POST \
     "$UP/releases/$REL_ID/assets?name=$2" \
     -H "$H_AUTH" -H "$H_ACC" -H "Content-Type: application/octet-stream" \
-    --data-binary @"$1" -o "$SINK" -w "%{http_code}"
+    -T "$1" -o "$SINK" -w "%{http_code}"
 }
 
 put_asset() {
-  local path="$1" name="$2" size rem code
+  local path="$1" name="$2" size sha rem code
   [ -f "$path" ] || return 0
   size=$(stat -c %s "$path")
+  sha=$(sha256sum "$path" | cut -d' ' -f1)
   rem=$(remote_sizes "$name")
-  if [ -n "$rem" ] && echo ",$rem," | grep -q ",$size,"; then echo "  = $name 已在（$size 字节）"; return 0; fi
+  if [ -n "$rem" ] && [ "$(remote_same "$name" "$size" "$sha")" = "1" ]; then echo "  = $name 已在（$size 字节，内容一致）"; return 0; fi
   if [ -n "$rem" ]; then delete_name "$name"; fetch_assets; fi
   code=$(post_asset "$path" "$name")
+  # 100（服务端中途断开）/ 空码 都是 Flaky 上传：等 15 秒、清同名、再传，最多 4 轮。
+  local attempt=0
+  while [ "$code" != "201" ] && [ "$code" != "200" ] && [ "$code" != "422" ] && [ $attempt -lt 4 ]; do
+    attempt=$((attempt + 1))
+    echo "  ! $name http=$code，15s 后重试（第 $attempt 轮）"
+    sleep 15
+    fetch_assets; delete_name "$name"; fetch_assets
+    code=$(post_asset "$path" "$name")
+  done
   if [ "$code" = "422" ]; then
     echo "  ! $name 422，刷新列表再删一次重传"
     fetch_assets; delete_name "$name"; fetch_assets
     code=$(post_asset "$path" "$name")
+  fi
+  if [ "$code" = "422" ]; then
+    # 并发上传/列表延迟常让重试仍回 422，而附件其实已落（2026-12-15 实测 03-zhenjiu 08/18 两门）。
+    # 幂等重判：远端已有同名附件且字节数与本地一致，就算成功，不再误报「上传失败」。
+    fetch_assets
+    rem=$(remote_sizes "$name")
+    if [ -n "$rem" ] && [ "$(remote_same "$name" "$size" "$sha")" = "1" ]; then
+      echo "  ↑ $name http=422 但远端同名附件内容一致（$size 字节），视为已上传"
+      code=200
+    fi
   fi
   if [ "$code" = "201" ] || [ "$code" = "200" ]; then
     echo "  ↑ $name http=$code $size 字节"

@@ -31,47 +31,47 @@ chapters:
   - slug: 01-e1
     title: 安全的第一道闸门不在防火墙，在字段定义
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 32.13      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-e2
     title: 标准落地不是文件对照，是把要求变成字段
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.92      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-e3
     title: 合规的底线是分级，不是覆盖率
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.85      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.16      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-e4
     title: 同意不是一次签字，是一段可撤回的授权
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.53      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.38      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-e5
     title: 风险不是漏洞清单，是可能性乘影响
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.10      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-e6
     title: 权限不是发给岗位的，是发给任务的
     video: rendered
-    estimate_minutes: 0.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.07      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-e7
     title: 病案的每一次调阅都应当留下能追问的痕迹
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.10      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-e8
     title: 去标识不是删掉姓名，是让组合失去分辨力
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 34.87      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 28.46      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

@@ -60,23 +60,175 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <div id="deck">
 <section class="slide" data-i="0">
   <div class="slide-inner"><h1 class="big">第 5 章 · 学科建设：先保资源、再做挖掘，这个顺序颠倒就全盘皆输</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-foot"><span>1 / 28</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
   <div class="slide-inner"><blockquote class="motto">「不闻不若闻之，闻之不若见之，见之不若知之，知之不若行之」——《荀子·儒效》</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-foot"><span>2 / 28</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
   <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一个学科最容易报的成果是「平台上线」，最难交的成果是「数据可用」。前者一年就能写进总结，后者要十年。教材给的顺序很明确：起步期做资源保护与情报研究（2009–2012），体系化期才谈四大研究方向（2013–2018），智能化期才谈平台与自动标引（2019–2025）。把三段倒过来——先买平台、再补数据——正是绝大多数中医信息化项目失败的方式，而且失败得很安静：系统在用，数据没人敢用。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-foot"><span>3 / 28</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
   <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（评估周期以年计，资源建设以十年计，两套时钟对不上，于是所有人都去赶短的那一套）+ 知识积累（本章 20 个单元 1,425 汉字，前 5 个单元先摆成果、中间讲建设、最后 3 个单元才讲理论根——教材把成果放最前面，读的时候很容易把它当荣誉清单，而不是当证据链）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-foot"><span>4 / 28</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、两个「脱节」是可检验的，不是口号</div>
+                <div class="compact"><p>教材说的两个脱节，各自都有非常具体的失败现场。把它们说成现场，才知道该修哪里。</p>
+<p><strong>第一个：临床研究与实践脱节。</strong> 典型形态是课题做完，结论回不到门诊。原因不玄：研究要的是可比，临床要的是个体化。为了可比，研究把证候压成几个粗类、把方剂固定成一个基础方；回到门诊，医生面对的是复合证、加减方，研究结论直接落不了地。更麻烦的是反向——门诊里真实产生的诊疗信息，因为没有结构化，无法回流成研究数据，于是每一轮研究都要重新采集一遍，成本高、样本小、周期长。</p>
+<p><strong>第二个：中医经验与知识难以传承。</strong> 名老中医的经验大量存在于医案与口传里。医案是自由文本，人读得懂，机器读不懂；徒弟能读懂一部分，但读不出「为什么在这处加这一味」。人一退，经验就只剩纸。教材把这条列为核心问题，是有分量的：这不是「保存文献」的问题，是「知识能否被复现」的问题。</p></div></div>
+  <div class="slide-foot"><span>5 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、两个「脱节」是可检验的，不是口号</div>
+                <div class="compact"><p>两条脱节的解法其实是同一个：<strong>让诊疗过程同步产生可用数据</strong>——一次采集，两用。采集时按临床动线走（不额外增加负担），落库时按研究口径结构化（可统计、可追溯）。教材 5.20 把它写成「把临床实践中产生的大量诊疗信息同步转化为科研数据，通过数据挖掘发现临床规律与经验知识，再反哺临床」。这句话的关键词是「同步」：事后补录的数据，质量必然低一档，因为补录时人已经不在现场。</p>
+<p>「同步」这两个字，落到系统设计上，有一组很具体的约束。</p>
+<p>第一，<strong>采集点必须在诊疗动线上</strong>，不能是「看完病再去另一个系统补录」。凡是需要医生额外切换系统、额外点开一个页面才能完成的结构化，最终都会被跳过或敷衍。可行的做法是把结构化嵌进医生本来就走的流程：开方时方名与组成从词表里选，辨证时证候从下拉里点，这些动作医生本来就要做，只是把「自由书写」变成「受控选择」。</p></div></div>
+  <div class="slide-foot"><span>6 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、两个「脱节」是可检验的，不是口号</div>
+                <div class="compact"><p>第二，<strong>同步采集的数据要能直接支撑研究，不需要二次加工</strong>。这就要求采集时的值域、粒度、编码，已经按研究可用的口径设计好。如果采集时是自由文本、研究时再抽取，那只是把加工推后，不是「同步转化」。当然，这不是要求一次到位——可以先粗后细，但结构化的「壳」要在采集时就立起来，后面往里填。</p>
+<p>第三，<strong>同步不等于加负</strong>。这是最容易被误解的一点。「同步」常被当成「多采一份数据」，于是医生负担翻倍，抵触随之而来。真正的同步是「一次录入、多方复用」：医生录一次结构化的四诊与辨证，它同时服务于病历书写、质控、科研与随访。判断一个「同步」方案是否成立，就看它有没有让同一份数据被至少三个下游用到；只有一个下游用，那多半是给某个课题加的负担，不是真正的动线改造。</p></div></div>
+  <div class="slide-foot"><span>7 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、两个「脱节」是可检验的，不是口号</div>
+                <div class="compact"><p>合成案例：某院在门诊系统里加了一个「科研专用」页面，要求医生在正常病历之外再填一遍证候与方剂。上线三个月，填写率不到两成，且填的多是模板复制。改成把证候与方剂字段嵌进正常病历模板、并把填写结果同时用于质控评分与科室绩效后，填写率升到八成以上。同一批医生、同一批字段，差别只在「它是不是动线的一部分、有没有多个下游」。</p>
+<p>两个脱节都可以量化，量化之后才知道该修哪一头。</p>
+<p><strong>临床研究与实践脱节的指标</strong>：可以看「研究结论的落地率」——一项研究结束后，有多少比例的结论被写进了临床路径或操作规范，又有多少在门诊里真的被用到。多数研究到「发表」为止，落地率为零。另一个指标是「真实诊疗数据的回流率」——门诊里产生的数据，有多少能直接进入研究，而不需要重新采集。回流率低，说明研究与实践之间没有共享的数据底座，每轮研究都在从零开始。</p></div></div>
+  <div class="slide-foot"><span>8 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、两个「脱节」是可检验的，不是口号</div>
+                <div class="compact"><p><strong>经验传承脱节的指标</strong>：可以看「隐式知识的显式化率」——名老中医的医案里，有多少条记录同时留下了「用了什么」与「为什么用」（依据、鉴别、加减理由）。只有「用了什么」的医案，能当案例看，不能当知识学；留下「为什么」的，才是可传承的。这个率往往很低，因为「为什么」在过去没有强制记录的地方，全靠口传。</p>
+<p>把这两个指标一摆，就明白为什么「同步采集」是解法：它同时抬高两个率——数据回流率靠结构化采集提升，隐式知识显式化率靠「依据与理由」字段的提升。这也解释了为什么单纯「多买一套系统」解决不了问题：系统不改变「有没有强制记录依据」，两个率都不会动。</p></div></div>
+  <div class="slide-foot"><span>9 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、成果清单不是荣誉榜，是路径的证据链</div>
+                <div class="compact dense"><p>教材第 5 章前半段列了一串成果。单看像荣誉榜，串起来看才知道它们各自站在路径的哪一环：</p>
+<div class="table-wrap"><table><thead><tr><th>成果</th><th>站在哪一环</th><th>证明的是什么</th></tr></thead><tbody><tr><td>《中医药信息学》丛书 9 分册（2014）</td><td>体系化</td><td>学科内涵可以被系统陈述，而不只是零散课题</td></tr><tr><td>10 项 ISO 国际标准；ISO/TC 249 国内技术依托</td><td>标准化</td><td>中医药信息表达可以进入国际规则体系</td></tr><tr><td>2025 年第十三届国际标准工作组会议；针灸临床数据标准进入 ISO 立项程序</td><td>标准化（进行中）</td><td>从「参与制定」走到「提出议题」</td></tr><tr><td>《本草纲目》等典籍入选世界记忆名录</td><td>资源与载体</td><td>文献价值获得国际承认，为数字化提供正当性</td></tr><tr><td>2025 年中医药智能计算平台、古籍文本自动标引</td><td>智能化</td><td>整理工作可以从人工转向机器辅助，规模才上得去</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>10 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、成果清单不是荣誉榜，是路径的证据链</div>
+                <div class="compact"><p>这张表的读法是<strong>纵向</strong>的：丛书解决「说得清」，标准解决「换得动」，名录解决「留得住」，平台解决「铺得开」。四件事缺一件，下一件就悬空。举个具体的连锁：如果没有元数据与术语服务的标准，多语种知识图谱只能各建各的——每一家都用自己的译名与自己的关系类型，图上看着热闹，跨库一查就对不上，国际互认无从谈起。</p>
+<p>这也解释了教材 5.5 那个思考题的答案：标准化之所以是国际化的必经之路，不是因为「标准显得正规」，而是因为跨国数据交换的前提是双方对同一串字符的理解一致。没有这层一致，交流只能停留在会议层面。</p></div></div>
+  <div class="slide-foot"><span>11 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、成果清单不是荣誉榜，是路径的证据链</div>
+                <div class="compact"><p>这张表还有一层容易被读漏的意思：<strong>每一件成果的「可核性」不同</strong>。丛书、名录是「已发生的事实」，能查到出版物与名录记录；标准是「已发布的文本」，能查到标准号与发布机构；而「进入立项程序」「正在建设」是「进行中的状态」，它今天成立、明天可能变。把三类混在一张「成果清单」里报，会让读者以为它们的分量相同。诚实的写法是给每条标一个状态：<strong>已发布 / 已立项 / 规划中</strong>，让读者自己判断哪条是既成事实、哪条是预期。</p>
+<p>标准落地还有三层，常被笼统说成「制定了标准」。三层是：<strong>文本层</strong>（标准写出来、发布了）、<strong>实现层</strong>（系统按标准实现、能互通）、<strong>采信层</strong>（行业实际按标准执行、监管按标准检查）。文本层最容易，发个文件就行；实现层要改系统，难；采信层要改习惯与制度，最难。很多「我们制定了 N 项标准」的成果，停在文本层——标准躺在那里，系统没实现、行业没采信。评价标准工作的真实成效，要看它在第几层，而不是看文本数量。</p></div></div>
+  <div class="slide-foot"><span>12 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、成果清单不是荣誉榜，是路径的证据链</div>
+                <div class="compact"><p>国际参与也有实质与形式之分。形式是「参加了会议、派了代表」；实质是「提出了被采纳的议题、主导了某个条款的起草、本国的数据能按该标准被别国采信」。教材提到「从参与制定走到提出议题」，说的正是这个转变——从「别人定规则我们听」到「我们参与定规则」。这个转变的门槛不在语言，在于本国是否已有可复用的数据与标准实践：没有本国的落地经验，提出的议题就没有说服力。</p></div></div>
+  <div class="slide-foot"><span>13 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、底座标准与应用标准：先修哪一层</div>
+                <div class="compact"><p>标准化工作里有个反复出现的判断：先做哪一类标准。教材的实践给出的答案是分层推进，而且底座先行。</p>
+<ul><li><strong>底座标准</strong>：元数据、术语服务、分类与编码。它们不直接管某一种业务，但所有业务都要踩在它们上面。</li><li><strong>应用标准</strong>：针灸临床数据标准这一类，直接规定某类临床数据的字段与交换格式。</li></ul>
+<p>底座先行的理由和盖楼一样，但有个更容易被忽略的机制：<strong>底座标准一旦被引用，就有了自我强化的能力</strong>。别的标准引用它、系统实现它、论文引用它，它就变成了事实上的公共品；而应用标准如果先立，各系统按自己的理解实现，等底座回来的时候，改造成本已经摊在几百家医院身上了。</p>
+<p>另一半是节奏。教材提到「标准是活的基础设施」——这句话的实践含义是：平台的编码与模式必须能随国际、国内标准更新而迁移，而不是一次建成、五年不动。凡是把标准写死在代码常量里的系统，下一次标准修订就是一次重构。</p></div></div>
+  <div class="slide-foot"><span>14 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、底座标准与应用标准：先修哪一层</div>
+                <div class="compact dense"><p>「底座」具体包括哪些，值得列清楚，因为「底座先行」常被理解成「先写一份大而全的规范」，结果写出来没人用。真正的底座是几样<strong>会被别人反复引用的小东西</strong>：</p>
+<ul><li><strong>术语服务</strong>：一个能按概念号查定义、查同义词、查上下位的在线服务，别的系统调用它做归一，而不是各自抄一份词表。</li><li><strong>分类与编码表</strong>：一套稳定的、带版本号的类目与代码，作为统计与上报的共同分母。</li><li><strong>数据元字典</strong>：每个字段的名称、定义、类型、值域、单位，作为接口设计的共同语言。</li><li><strong>标识规则</strong>：患者、就诊、病证单元、处方各自的唯一标识怎么生成、怎么保证不冲突。</li></ul>
+<p>这四样之所以叫「底座」，是因为它们<strong>不解决任何一个具体业务，但所有业务都踩在上面</strong>。它们的共同特点是：一旦定下来、被引用，改动成本极高。所以底座的质量比应用标准更关键——应用标准错了，改一个系统；底座错了，改所有系统。</p></div></div>
+  <div class="slide-foot"><span>15 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、底座标准与应用标准：先修哪一层</div>
+                <div class="compact"><p>底座的版本迁移要有预案，这是「标准是活的基础设施」的硬含义。可行的做法是：底座带版本号，系统声明自己支持的版本，新旧版本之间提供一段并存期与映射表；查询与统计结果标注「按哪一版算的」。没有版本预案的系统，第一次底座升级就是一次全院停机改造——而这本可以是平滑的。</p>
+<p>底座与应用的关系，还可以用一句话概括：<strong>底座决定「能不能对」，应用决定「对不对得上业务」</strong>。一个医院可以暂时没有某个专科的应用标准，但只要底座在，数据至少是可对齐、可汇总的；反之，应用标准做得再细，底座缺失，跨院一对就散。</p>
+<p>标准化的阻力也要正视，否则「标准先行」会变成一句空话。阻力主要有三类。</p>
+<p><strong>成本阻力</strong>：改造接口、迁移数据、培训人员，都要花钱。而且成本落在执行方，收益却往往是长期的、分散的。这就需要一个「谁受益谁分担」的机制，否则执行方没有动力。</p></div></div>
+  <div class="slide-foot"><span>16 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、底座标准与应用标准：先修哪一层</div>
+                <div class="compact"><p><strong>路径依赖阻力</strong>：老系统跑了很多年，改一处牵动全身，很多人宁可维持现状。破解的办法不是强推，而是<strong>提供低成本的过渡路径</strong>——例如先做映射层、不动老系统，让新标准在边缘先跑起来，跑通了再逐步替换。</p>
+<p><strong>利益阻力</strong>：标准统一意味着某些「数据孤岛」的优势消失（谁掌握数据谁有话语权），这会有意无意的抵制。这一类最难，只能靠更高层的制度安排与明确的问责来推动，技术方案解决不了。</p>
+<p>承认这三类阻力，不是为不标准化找借口，而是为了让标准化的推进方案更现实：先易后难、先边缘后核心、先自愿后强制。一上来就要求全院、全系统、全字段按新标准改造，几乎必然失败。</p></div></div>
+  <div class="slide-foot"><span>17 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、人才：能力清单比头衔清单有用</div>
+                <div class="compact dense"><p>教材给的团队数据是 68 人，博士占比 29%，45 岁以下高级职称人员 24%；设有全国首个中医药信息学博士后工作站，2024 年修订的《中医药信息学概论》成为研究生招生考试指定教材，夏令营选拔中设置中医药大数据分析等考核科目。</p>
+<p>这些数字的意义不在排名，而在结构：一支年轻化、高层次、交叉型的队伍，是这个学科能同时处理「古籍」与「模型」两类任务的前提。这两类任务的知识结构几乎不重叠，靠一个人兼顾很难，靠一个团队分工才现实。</p>
+<p>落到个人，教材 5.9 给的能力清单只有四条，但每一条都能验收：</p>
+<ol><li><strong>读得懂标准</strong>——拿到一份术语标准，能说清它的适用范围、值域边界与版本，而不是只记住编号。</li><li><strong>写得出脚本</strong>——能把一份脏数据洗成可分析的表，而不是把清洗工作交给别人。</li><li><strong>挖得出规律</strong>——能设对阈值、能解释为什么这条规则不可信（参考第 4 章的 lift 陷阱）。</li><li><strong>讲得清出处</strong>——每一条结论都能回到具体条文、具体记录、具体版本。</li></ol></div></div>
+  <div class="slide-foot"><span>18 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、人才：能力清单比头衔清单有用</div>
+                <div class="compact"><p>第四条最难，也最值钱。它不是文献功底问题，是<strong>工程习惯</strong>问题：数据从哪来、经过哪几步变换、哪一步可能引入偏差。一个讲不清出处的结论，在临床与科研两个场景里都不能用——而这恰恰是「中医 AI」最常被质疑的地方。</p>
+<p>这四条能力清单，还可以反过来当<strong>招聘与考核的尺子</strong>。招人时，看候选人能不能当场演示其中两条——例如给一份脏数据，看他能不能在半小时内洗出一张可分析的表；给一条规则，看他能不能指出它的样本量问题。这比看简历上的「熟悉机器学习」有用得多。考核时，看一个人交付的东西有没有同时满足这四条：只会读标准不会写脚本的，做不了落地；只会写脚本不讲出处的，做出来的东西没人敢用。</p></div></div>
+  <div class="slide-foot"><span>19 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、人才：能力清单比头衔清单有用</div>
+                <div class="compact"><p>团队结构上，「古籍」与「模型」两类任务的知识结构几乎不重叠，这意味着团队不能只招一种人。一个健康的配置大致是三类角色的组合：<strong>懂中医与文献的</strong>（定问题、判对错、做复核）、<strong>懂数据与工程的</strong>（建库、写管道、做接口）、<strong>懂方法与评估的</strong>（设计实验、算指标、把结论说清楚）。三类人可以一人兼两角，但一个团队里三类能力都得有人，缺一类就会在某一环掉链子——缺第一类，做出来的东西临床上不认；缺第二类，想法落不了地；缺第三类，成果说不清、评不了。</p>
+<p>交叉培养的关键，不是让每个人都成为通才，而是让每个人<strong>能听懂另外两类人的话</strong>。具体做法是让工程背景的人跟着查几次房、看几份真实病历，让临床背景的人动手跑一次数据清洗。听懂彼此的语言，协作成本会大幅下降——很多项目卡住，不是因为技术难，而是因为「临床说的『证候』和工程理解的『证候字段』根本不是一回事」，而这个问题在跨背景的日常沟通里会自然消解。</p></div></div>
+  <div class="slide-foot"><span>20 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、人才：能力清单比头衔清单有用</div>
+                <div class="compact"><p>人才这一节还要破除一个迷思：<strong>不是学历越高越好，而是能力与任务匹配才好</strong>。一个博士做古籍校勘，未必比一个细心的本科生做得好；一个资深工程师做辨证规则，未必比一个跟师多年的临床医生做得准。把对的人放到对的任务上，比堆高学历更能决定项目成败。</p></div></div>
+  <div class="slide-foot"><span>21 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、理论根：精、气、神与物质、能量、信息</div>
+                <div class="compact"><p>教材最后三节转到中医临床信息学，给出了这个学科最本质的一段论述，值得完整对待。</p>
+<p>它的起点是一个对应关系：世界的三个基本要素是物质、能量、信息，而中医学的精、气、神恰好与之对应——<strong>精是物质，气是能量运动，神是生命活动的外在征象，也就是信息</strong>。由此推出一个判断：西医侧重从物质角度研究生命现象，中医侧重从信息角度研究人体生命运动状态及其变化规律。</p>
+<p>这个判断如果只当哲学读，就浪费了。它的工程含义很直接：中医的诊疗过程本身就是一次信息处理。教材把它拆成六个环节——<strong>获取、传递、处理、再生、施效、组织</strong>。四诊是获取，医患沟通与病历是传递，辨证是处理，治法方药是再生，施治是施效，随访与病案积累是组织。把它落成字段，是这样一张清单：</p></div></div>
+  <div class="slide-foot"><span>22 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、理论根：精、气、神与物质、能量、信息</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>环节</th><th>临床对应</th><th>必须留痕的字段</th></tr></thead><tbody><tr><td>获取</td><td>四诊</td><td>采集时间、采集方式、原始描述（不先归类）</td></tr><tr><td>传递</td><td>医患沟通、病历书写</td><td>记录人、记录时间、信息来源（自述／代述）</td></tr><tr><td>处理</td><td>辨证</td><td>依据：支持该证的症状、被排除的鉴别</td></tr><tr><td>再生</td><td>治法方药</td><td>治法、方名、加减理由</td></tr><tr><td>施效</td><td>施治</td><td>执行时间、执行人、剂次或穴次</td></tr><tr><td>组织</td><td>随访、病案积累</td><td>结局、复诊间隔、疗效判定</td></tr></tbody></table></div>
+<p>六行里最常缺的是「处理」与「再生」两行——也就是依据与理由。缺了它们，数据只能做统计，不能做传承：你知道他开了什么方，不知道他为什么在这处加一味。</p>
+<p>整条链上任何一环缺失都会断链，但代价不对等：缺「获取」，数据不可用；缺「施效」与「组织」，疗效无从判断；缺「处理」与「再生」，传承就没有内容可传。</p></div></div>
+  <div class="slide-foot"><span>23 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、理论根：精、气、神与物质、能量、信息</div>
+                <div class="compact"><p>所以系统的设计骨架应该是<strong>信息流</strong>，不是业务表单。按表单组织，得到的是「入院记录」「首程」「病程」这些文档；按信息流组织，得到的是「哪一次获取产生了哪一条判断、依据是什么、后来验证如何」。前者便于收费与归档，后者才能支撑传承与发现。教材说学科要解决两个脱节，落到设计上就是这一句：<strong>别让信息流在表单边界处消失。</strong></p>
+<p>把「精气神对应物质能量信息」这套说法，进一步翻译成可操作的判据，可以问三个问题。</p>
+<p>第一，<strong>这条信息是不是「状态的描述」而非「实体的清单」</strong>？中医侧重信息，意味着它关心的是人体生命运动「处于什么状态」（寒热虚实、表里阴阳），而不是「有哪些零件、零件多大」。这决定了数据模型的形状：状态是连续的、有程度的、可组合的，而不是离散的、布尔的是/否。所以采集时要能表达「程度」（如舌淡的程度、脉细的程度），而不是只能勾「有／无」。</p></div></div>
+  <div class="slide-foot"><span>24 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、理论根：精、气、神与物质、能量、信息</div>
+                <div class="compact"><p>第二，<strong>这条信息是不是「关系的描述」而非「孤立的观测」</strong>？中医的诊断大量依赖关系——症与症的关系（寒热往来）、症与证的关系（舌红少苔指向阴虚）、证与治法的关系。这些关系若不在数据里显式表达，信息就退化成孤立的点，无法支撑辨证。所以数据模型要有「关系」的位置，而不是只有「字段」。</p>
+<p>第三，<strong>这条信息能不能反映「变化」</strong>？生命是运动，状态会变。同一个患者，初诊与复诊的状态不同，疗效正体现在这个变化里。所以数据要能承载「时间序列」，而不是只有一个快照。没有时间维度，就判断不了「好转还是恶化」，疗效评价也就无从谈起。</p>
+<p>这三个问题，恰好对应了信息科学里描述一个动态系统的三要素：<strong>状态、关系、演化</strong>。中医讲的「精、气、神」，用信息语言说，就是这三样东西在生命系统上的具体化。理解了这一层，「中医侧重信息」就不再是一句哲学断言，而是一组关于「数据该长什么样」的工程约束。</p></div></div>
+  <div class="slide-foot"><span>25 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、理论根：精、气、神与物质、能量、信息</div>
+                <div class="compact"><p>六环节的量化，也可以做。每个环节都可以配一个「留痕率」指标：获取环节看「原始描述保留率」，传递环节看「记录人／时间完整率」，处理环节看「辨证依据填写率」，再生环节看「加减理由填写率」，施效环节看「执行记录完整率」，组织环节看「随访结局回收率」。这六个率一起看，就能定位信息流在哪一环最薄。多数机构的短板集中在「处理」与「再生」——依据与理由，因为它们不影响收费、不影响流程，最容易被省略，而它们恰恰是传承与发现最需要的东西。</p>
+<p>「一年视离经辨志，三年视敬业乐群。」——《礼记·学记》。学科建设有先后：先有能力把经典读断、把术语辨清，才谈得上平台与数据。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>26 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><ul><li>本章的团队规模、成果数量与年份全部是<strong>教材口径</strong>，会随发布更新；引用须回原始发布核对。</li><li>「先资源后挖掘」是<strong>一般顺序</strong>，不是绝对律。已有高质量数据源的机构可以从挖掘切入；但没有数据底座却直接上算法，几乎必然失败。</li><li>成果清单只用于说明路径结构，不构成对任何机构、团队或产品的评价与排名。</li><li>本章不把规划写成成果。凡是「将要建成」的表述，都应当明确标注为规划。</li></ul>
+<p><strong>免责声明：</strong> 本章为学科建设与人才培养的讨论，不构成任何评审、立项或采购建议。</p></div></div>
+  <div class="slide-foot"><span>27 / 28</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="27">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>28 / 28</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

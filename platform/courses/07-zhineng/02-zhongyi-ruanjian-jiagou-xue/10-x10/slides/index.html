@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 10 章 · 智慧医疗与数字健康 · 幻灯片</title>
+<title>第 10 章 · 新能力不是替换旧系统，是先绕过它再说 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,193 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 10 章 · 智慧医疗与数字健康</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 10 章 · 新能力不是替换旧系统，是先绕过它再说</h1></div>
+  <div class="slide-foot"><span>1 / 30</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/卫生信息管理·智慧医疗与数字健康》」——教材第10章。本章要回答的是：智慧医疗与数字健康：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「依乎天理，批大郤，导大窾。」——《庄子·养生主》</blockquote></div>
+  <div class="slide-foot"><span>2 / 30</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">智慧医疗与数字健康：本课第 10 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">教材第 10 章 11 个单元、16,821 汉字，讲智慧医疗与数字健康：远程医疗、智慧服务、可穿戴监测、健康管理、数据安全、技术评估。这些能力听上去都很新，但它们落地的地方，是一套已经跑了十年以上的旧系统。真实的工作量分布是这样的：一个新能力的投入里，算法与界面的部分通常不到两成，剩下的八成在&quot;从旧库里把数据取出来、又不把旧库改坏&quot;。一次性替换的失败率高，不用论证原因也清楚——预算周期三年，而旧系统里躺着上千条没人敢删的存储过程，每一条背后都有一个说不清的业务规则。</p></div>
+  <div class="slide-foot"><span>3 / 30</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（软件架构的判据是「模块—接口—数据流」三件套，缺一条就无法交接）+ 知识积累（本章 11 单元 16,821 汉字；三辨主 <strong>数据与标准 242</strong>；四位面（章群结构）主 <strong>中医与智慧 16821</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（业务不能停，替换必须在线进行；旧系统的运行知识集中在少数人手里，他们一走，规则就变成了黑箱）+ 知识积累（演进被当成项目管理问题而不是架构问题：新代码直接读写旧表，于是新旧纠缠，长出第三种更难处理的遗留）</p></div>
+  <div class="slide-foot"><span>4 / 30</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、三条路径，先看清代价</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>路径</th><th>做法</th><th>适合</th><th>主要风险</th></tr></thead><tbody><tr><td>重写替换</td><td>建新系统，一次性切换，旧系统退役</td><td>旧系统规模小、规则清晰、有完整文档</td><td>规则遗漏，切换后长期补丁</td></tr><tr><td>包一层</td><td>在旧系统外面加接口层，新应用只调接口</td><td>旧系统稳定、只需对外提供能力</td><td>接口层变厚，旧系统的模型渗到新系统</td></tr><tr><td>绞杀演进</td><td>按能力逐块替换，新旧并行，旧系统逐步缩小</td><td>大型系统、不能停机</td><td>周期长，需要长期维护双轨</td></tr></tbody></table></div>
+<p>重写替换最吸引人，因为它承诺一个干净的终点。它的问题不在技术，在知识：旧系统里那些&quot;看起来多余&quot;的判断，往往对应某次检查、某起纠纷、某个地方规定。重写时把它们当作冗余删掉，切换后会在某个具体场景里出事，而这时已经没有人记得当初为什么这么写。</p>
+<p>包一层最稳妥，但它不解决根本问题：接口层只是把旧模型换了个包装，新应用的领域模型仍然被旧结构牵着走。用得久了，接口层会变成第二个遗留系统。</p></div></div>
+  <div class="slide-foot"><span>5 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、三条路径，先看清代价</div>
+                <div class="compact"><p>绞杀演进是多数大型系统的现实选择：新能力建在新模型上，通过一个翻译层读写旧数据，逐步把旧系统的功能一块块搬走，直到旧系统只剩空壳，再关掉。它的代价是周期长、双轨维护，且需要一条清晰的路由机制——哪些请求走新、哪些走旧，必须能随时切。</p>
+<p>三条路径的选择可以做成一张判据表，按&quot;旧系统的可理解程度&quot;与&quot;停机的可承受度&quot;两个维度定位：</p>
+<div class="table-wrap"><table><thead><tr><th>可理解程度</th><th>停机容忍</th><th>推荐路径</th><th>关键前提</th></tr></thead><tbody><tr><td>高（有文档、规则清晰）</td><td>可停</td><td>重写替换</td><td>完整的规则清单与验收样本</td></tr><tr><td>高</td><td>不可停</td><td>包一层或绞杀</td><td>路由层与并行能力</td></tr><tr><td>低（黑箱、无文档）</td><td>可停</td><td>包一层过渡</td><td>先把知识提取出来</td></tr><tr><td>低</td><td>不可停</td><td>绞杀演进</td><td>防腐层 + 逐块提规则</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>6 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、三条路径，先看清代价</div>
+                <div class="compact"><p>两个维度里，&quot;可理解程度&quot;最容易被高估。团队常以为&quot;代码在手上就是理解&quot;，而理解指的是&quot;能说清每条规则为什么存在&quot;，不是&quot;能读懂语法&quot;。判断可理解程度的一个实操方法是：随机挑三条存储过程，问维护方&quot;如果删掉它，哪个业务会出错&quot;，三条都答得出，算高；答不出，就是黑箱，无论代码多整齐。</p>
+<p>一个合成的例子能说明路径选错的代价。某院决定重写门诊系统，评估时认为旧系统&quot;功能不复杂&quot;。上线后发现三处行为对不上：一是退号后的费用冲抵规则，二是慢性病处方的月度限量，三是某类检查的自动预约。三处规则都不在需求文档里，而是藏在存储过程与触发器里。重写的团队按&quot;合理&quot;的方式实现了它们，而&quot;合理&quot;与旧系统的实际行为不同。切换后第一个月，退号冲正错账、慢病超量开药、检查预约排错，三个问题同时爆发。根因不是技术能力，是知识没有被提取就开始了重写。</p></div></div>
+  <div class="slide-foot"><span>7 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、三条路径，先看清代价</div>
+                <div class="compact"><p>三条路径不是互斥的，可以组合。常见的组合是&quot;先包一层、再逐步绞杀&quot;：包一层解决眼前的对接需求，绞杀解决长期的结构问题。组合的关键是明确每一层的定位——包的那一层是过渡设施，不承担长期演进；绞杀的目标是让过渡设施最终消失。把过渡设施当成长期方案，是这类组合最常见的失败方式。</p>
+<p>三条路径还有一个共同的隐含成本：<strong>双轨期间的监控成本</strong>。新旧两套同时运行，出问题时要知道是哪一边、哪一段出的问题。这要求日志能关联到具体路径、监控能分路径统计、告警能区分新旧。很多团队在立项时算的是人力与硬件，漏了监控建设，上线后才发现&quot;两边都在跑，但看不出谁出了问题&quot;。监控的成本不高，但必须在双轨开始前就建好，事后补建要改所有埋点。</p></div></div>
+  <div class="slide-foot"><span>8 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、三条路径，先看清代价</div>
+                <div class="compact"><p>选择路径时还要看一件常被忽略的事：<strong>旧系统还要活多久</strong>。如果旧系统两年内一定会被替换，那么为一个短期过渡建一套精密的防腐层是浪费；如果旧系统还要跑五年以上，那么防腐层的投入是必要的。判断&quot;还要活多久&quot;不能听口头承诺，要看预算与规划：预算里有没有替换的科目、规划里有没有退役的时间点。两者都没有，就按&quot;长期存在&quot;来设计。</p></div></div>
+  <div class="slide-foot"><span>9 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、防腐层：把旧模型挡在新域之外</div>
+                <div class="compact dense"><p>绞杀演进能否成立，取决于一件事：新系统里有没有一个<strong>防腐层</strong>，把旧系统的模型翻译成新域的模型。</p>
+<p>不做防腐层的典型后果是：新代码里到处是旧表的字段名（<code>pat_no</code>、<code>zyh</code>、<code>brxh</code> 这类缩写），新域的&quot;患者&quot;概念被旧表结构定义，等到旧表终于要改，新系统跟着一起改——等于把旧系统的寿命延长到了新系统身上。</p>
+<p>防腐层的三个要点：</p>
+<ol><li><strong>翻译集中在一处</strong>。所有对旧系统的读写都经过这个层，其他代码只认新模型。这个层的代码量通常不大，但要严格禁止绕过。</li><li><strong>翻译有测试</strong>。旧系统的字段含义往往没有文档，翻译规则是从数据反推出来的，必须用真实样本固化：给定一组旧记录，翻译出的新对象应当符合预期。这类测试是防腐层唯一的质量保障。</li><li><strong>翻译层允许&quot;不知道&quot;</strong>。旧系统里有些字段含义不明，翻译时应当显式标记为&quot;未解释&quot;，而不是猜一个映射。猜错比不译更糟，因为猜错之后没人会再回来查。</li></ol></div></div>
+  <div class="slide-foot"><span>10 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、防腐层：把旧模型挡在新域之外</div>
+                <div class="compact dense"><p>防腐层的职责边界可以列成一张表，写清&quot;该做什么、不该做什么&quot;：</p>
+<div class="table-wrap"><table><thead><tr><th>职责</th><th>该做</th><th>不该做</th></tr></thead><tbody><tr><td>字段翻译</td><td>旧字段名 → 新模型属性</td><td>顺手做业务规则判断</td></tr><tr><td>编码转换</td><td>旧码表 → 新码表</td><td>修改旧码表本身</td></tr><tr><td>空值与默认</td><td>显式区分&quot;无值&quot;与&quot;空值&quot;</td><td>用默认值填补未知</td></tr><tr><td>未知字段</td><td>标记&quot;未解释&quot;并保留原值</td><td>猜测一个含义</td></tr><tr><td>写入</td><td>经旧系统接口写入</td><td>直接写旧表绕过约束</td></tr></tbody></table></div>
+<p>第三行&quot;空值与默认&quot;是防腐层最容易出错的地方。旧系统常用 <code>0</code>、空串、<code>9999</code> 表示&quot;无&quot;，而这些值在新模型里都有明确的业务含义。翻译时如果不区分，会把&quot;无&quot;翻成&quot;有&quot;，统计随之失真。可行的做法是给每个旧字段维护一张&quot;值语义映射表&quot;，写明哪些旧值代表&quot;无&quot;、哪些代表真实值，映射表本身有测试。</p>
+<p>防腐层还有一个非技术收益：它给了迁移一个可讨论的边界。谈&quot;替换旧系统&quot;是无边界的，谈&quot;把这个翻译层里的某几个映射换成直连新库&quot;是有边界的，后者可以排期、可以验收。</p></div></div>
+  <div class="slide-foot"><span>11 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、防腐层：把旧模型挡在新域之外</div>
+                <div class="compact"><p>防腐层要防止一种退化：<strong>它慢慢变成第二个遗留系统</strong>。症状是翻译逻辑里开始出现业务判断（&quot;如果这个字段是 X 且那个字段是 Y，就当成 Z&quot;），代码越来越厚，测试越来越少。防止的办法是定期检查翻译层的&quot;判断密度&quot;：如果一段翻译代码里有超过两三个条件分支，它大概率在做业务判断，应当把判断上移到新域。防腐层的理想状态是&quot;薄而全&quot;，不是&quot;厚而能&quot;。</p>
+<p>性能是防腐层最容易被质疑的一点。多一层翻译，就多一次对象构造与字段映射，对高频查询会有可感知的开销。可行的处理不是省掉翻译，而是分层缓存：把不常变的翻译结果（码表映射、机构信息）缓存起来，只对高频变化的字段做实时翻译。缓存要有失效策略，且失效要与旧系统的变更同步——旧系统的码表改了，缓存不失效，翻译就会错。缓存不是绕过防腐层的理由，它是防腐层内部的一种优化。</p></div></div>
+  <div class="slide-foot"><span>12 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、防腐层：把旧模型挡在新域之外</div>
+                <div class="compact"><p>防腐层还要处理&quot;旧系统没有对应概念&quot;的情况。新域需要一个&quot;过敏史&quot;实体，旧系统只有一个自由文本的过敏备注。翻译层不能凭空造出一个结构化实体，只能把文本原样带过来，并标记&quot;未结构化&quot;。这类&quot;单向可译&quot;的字段要在防腐层的清单里单独标出，因为它们在回流（新域写回旧系统）时会丢失结构。清单的作用是让&quot;哪些字段只能单向&quot;变成已知约束，而不是上线后发现写不回。</p></div></div>
+  <div class="slide-foot"><span>13 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、绞杀顺序：先切读，再切写</div>
+                <div class="compact dense"><p>替换的先后顺序，决定了风险的大小。原则是：<strong>读先于写，旁路先于主干，低频先于高频。</strong></p>
+<p>先切读，因为读错了可以随时切回，且不影响数据；写错了会产生脏数据，清理成本远高于切回。旁路先于主干，因为旁路功能（查询、统计、报表）出问题不影响诊疗，主干功能（开方、收费、发药）出问题立刻停摆。低频先于高频，因为低频场景暴露的问题少、影响面小，适合用来验证翻译层的正确性。</p>
+<p>切读的具体做法是双读比对：同一请求同时走新旧两条路径，返回新路径的结果，同时记录两条路径的差异。差异率是切换的唯一依据。这里有个容易忽略的细节：比对要考虑<strong>语义差异</strong>，不只比字段值——旧系统返回&quot;性别 = 1&quot;，新系统返回&quot;性别 = 男&quot;，这是正确翻译，不是差异。比对规则要事先定义，否则差异率永远降不下来。</p>
+<p>切写的门槛更高，必须满足三条：新写入路径有完整的失败补偿、写后能双向核对、有明确的一键切回。第三条最容易被忽略，而它恰恰是决策者敢不敢切的唯一依据。</p></div></div>
+  <div class="slide-foot"><span>14 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、绞杀顺序：先切读，再切写</div>
+                <div class="compact dense"><p>切读与切写的顺序可以展开成一张阶段表，每个阶段有明确的进入与退出条件：</p>
+<div class="table-wrap"><table><thead><tr><th>阶段</th><th>做什么</th><th>进入条件</th><th>退出条件</th></tr></thead><tbody><tr><td>影子读</td><td>新路径只读不返回</td><td>翻译层有测试</td><td>差异率稳定</td></tr><tr><td>双读返回新</td><td>返回新结果，记录差异</td><td>影子读稳定</td><td>差异类型稳定</td></tr><tr><td>双写</td><td>新路径写，旧路径仍权威</td><td>差异率达标</td><td>写后核对一致</td></tr><tr><td>新写权威</td><td>新路径写并返回</td><td>双写稳定</td><td>旧写停用</td></tr><tr><td>停旧写</td><td>旧路径只读</td><td>旧写零调用</td><td>观察期结束</td></tr></tbody></table></div>
+<p>五个阶段里，第二个阶段最容易被跳过——团队在影子读稳定后直接切双读返回新，而&quot;返回新&quot;与&quot;只读&quot;的风险不同：返回新意味着用户看到的是新结果，一旦有偏差，影响直接到用户。跳过这一阶段的团队，往往在切换当天才发现差异，而那时已经无法悄悄回退。</p></div></div>
+  <div class="slide-foot"><span>15 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、绞杀顺序：先切读，再切写</div>
+                <div class="compact"><p>切写的&quot;写后双向核对&quot;要具体到字段级。做法是写入后立即用新路径读回、用旧路径读回，两条结果比对；不一致时记录并告警，但不阻塞写入。核对的意义不是保证写入正确，是让不一致可见。没有核对，不一致会积累到某次对账时集中爆发，而那时已无法定位是哪次写入引入的。</p>
+<p>绞杀还要有一条&quot;回退演练&quot;的规矩。每切一个能力，都要演练一次退回旧路径：关掉新路径，确认业务仍能走旧路径，数据不回退、不丢失。演练不做的团队，会在第一次真正需要回退时才发现新路径与旧路径已经无法共存——比如新路径写入的数据旧路径读不懂。共存能力是绞杀的前提，它必须被演练，而不是被假设。</p></div></div>
+  <div class="slide-foot"><span>16 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、绞杀顺序：先切读，再切写</div>
+                <div class="compact"><p>路由层是绞杀的技术核心，它的设计要回答三个问题：按什么维度分流（用户、科室、业务类型）、分流的规则由谁维护、规则变更要不要重启。三个问题里最容易被忽略的是第三个——如果每次调整分流比例都要改配置、重启服务，那么灰度就失去了灵活性，团队会倾向于&quot;一次切到位&quot;，而一次切到位正是灰度要避免的。可行的做法是把分流规则做成可热更新的配置，按业务维度而不是机器维度切分。</p>
+<p>差异分类是切读阶段最重要的工作。差异要分成四类：翻译错（旧值被错误映射）、语义差（新旧表达方式不同但含义一致）、数据缺（新路径拿不到某字段）、规则差（两边对同一业务判断不同）。四类里只有第一类与第四类需要改代码，第二类需要改比对规则，第三类需要补数据源。不分类的差异率是一个混合数，涨了跌了都不知道该改哪里；分了类之后，每类差异各有一个负责人，处理才有方向。</p></div></div>
+  <div class="slide-foot"><span>17 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、旧系统的知识提取：存储过程就是规则</div>
+                <div class="compact dense"><p>旧系统的业务规则，大量藏在存储过程、触发器、定时任务里。这些东西没有文档，只有代码，而代码里混着业务逻辑、性能优化与历史补丁。</p>
+<p>提取的办法不是读代码，是<strong>用数据反推</strong>：</p>
+<ol><li>找出所有会修改核心表的入口（存储过程、触发器、批处理）；</li><li>对每一个入口，构造最小输入，观察输出与副作用；</li><li>把观察结果写成用例（输入 → 期望输出），而不是写成文档；</li><li>用例积累到能覆盖主要分支后，用它来验证新实现。</li></ol>
+<p>这个过程的产出是<strong>可执行的规则集</strong>，不是描述性的文档。文档会过时，用例不会——新实现跑不过用例，就是没实现对。</p>
+<p>提取过程还会暴露一类问题：同一个规则在多处被实现，且实现不一致。这时候不要急着统一，先记录差异与各自的影响范围。有些差异是历史事故留下的补丁，统一掉会重新引入那个事故。</p>
+<p>规则提取的产出可以整理成一张清单，每条规则一行：</p></div></div>
+  <div class="slide-foot"><span>18 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、旧系统的知识提取：存储过程就是规则</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>规则</th><th>来源对象</th><th>输入</th><th>期望输出</th><th>覆盖状态</th></tr></thead><tbody><tr><td>退号冲抵</td><td>存储过程 SP_REFUND</td><td>退号请求</td><td>费用冲正金额</td><td>有用例</td></tr><tr><td>慢病限量</td><td>触发器 TR_CHRONIC</td><td>处方明细</td><td>是否超量</td><td>有用例</td></tr><tr><td>检查预约</td><td>定时任务 JOB_BOOK</td><td>医嘱</td><td>预约时段</td><td>待补</td></tr></tbody></table></div>
+<p>第四列&quot;覆盖状态&quot;是这张清单的核心。没有用例的规则，无论读代码读得多明白，都不能算提取完成——因为它没有被验证过。可行的做法是把&quot;待补&quot;的规则按影响面排序，先补高频、高风险的，低频的列入已知盲区，在切换时用人工兜底。</p>
+<p>读代码与用数据反推，两者要配合而不是替代。读代码能快速定位&quot;规则在哪里&quot;，用数据反推能确认&quot;规则实际怎么执行&quot;。只读代码，容易被注释与命名误导；只反推，效率低且难以覆盖分支。可行的顺序是：先读代码圈出候选规则，再用数据反推确认行为，最后写成用例。</p></div></div>
+  <div class="slide-foot"><span>19 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、旧系统的知识提取：存储过程就是规则</div>
+                <div class="compact"><p>提取过程还要记录&quot;为什么&quot;。每条规则背后通常有一个历史原因：某次检查要求、某起纠纷、某个地方规定。原因往往不在代码里，而在老员工的记忆里。可行的做法是在提取规则时同步做一次访谈，把原因记在用例旁边。原因不写，规则在重写时会被&quot;优化&quot;掉，而优化掉的恰恰是当初付出代价换来的。</p>
+<p>存储过程的依赖关系要先摸清，再动手。一条存储过程可能调用另外几条，也可能被触发器调用；直接改一条，可能连带影响一串。可行的做法是先做一次调用图：节点是存储过程、触发器、定时任务，边是调用关系，把图叠上&quot;谁会写核心表&quot;的信息。图上那些&quot;只被一处调用、只写一张表&quot;的节点，就是可以优先提取的；&quot;被多处调用、写多张表&quot;的节点，留到最后处理。这个顺序与绞杀的整体原则一致：先动依赖少的。</p></div></div>
+  <div class="slide-foot"><span>20 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、旧系统的知识提取：存储过程就是规则</div>
+                <div class="compact"><p>规则提取还要防止&quot;过度统一&quot;。两条规则看起来一样，实际服务不同场景，统一之后会在某个场景出错。判断能否统一，看三条：输入是否同源、输出是否同义、变更是否同频。三条都相同，才合并；有一条不同，就保留两份，并在用例里注明差异的原因。合并错的代价，往往比保留重复更高——重复只是多维护一份，合并错会在特定场景下静默出错。</p></div></div>
+  <div class="slide-foot"><span>21 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、停用的判据：不是"新系统上线"</div>
+                <div class="compact"><p>旧系统什么时候可以关？这个问题的答案经常被含糊过去，结果是旧系统一直开着，双轨维护变成永久状态。</p>
+<p>可用的判据是三条同时成立：</p>
+<ul><li><strong>零写入</strong>：旧系统连续一段时间没有任何业务写入（不是&quot;很少&quot;，是零）。零写入才有资格谈停用。</li><li><strong>查询有去处</strong>：历史上需要在旧系统里查的东西（老病历、老账目），在新系统或归档库里有等价入口。医疗数据的保存期限长，这一条往往是最难满足的。</li><li><strong>有人签字</strong>：业务、信息、病案三方确认不再需要旧系统的任何功能，并留下书面记录。</li></ul>
+<p>第一条里的&quot;一段时间&quot;要按业务周期定，通常至少覆盖一个完整的结算周期与一次考核周期。定得太短，会漏掉季度性的业务。</p>
+<p>三条判据可以做成一张停用检查表，逐项留证：</p></div></div>
+  <div class="slide-foot"><span>22 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、停用的判据：不是"新系统上线"</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>判据</th><th>证据</th><th>不满足时的处理</th></tr></thead><tbody><tr><td>零写入</td><td>连续 N 天写入日志为零</td><td>找出残余写入方并迁移</td></tr><tr><td>查询有去处</td><td>归档库可查历史数据</td><td>补归档或保留只读</td></tr><tr><td>三方签字</td><td>书面确认单</td><td>逐方确认，记录异议</td></tr><tr><td>数据可读</td><td>字段说明与码表已归档</td><td>补文档后再停</td></tr></tbody></table></div>
+<p>第四行&quot;数据可读&quot;常被漏掉，而它是停用三年后最要命的一条。很多机构在停用后需要调取旧数据，才发现备份能恢复、但没人知道字段是什么意思。可行的做法是把&quot;表结构、字段含义、编码对照表&quot;作为停用交付物的一部分，与数据一起归档；归档不只是备份，还要保证&quot;能被读懂&quot;。</p>
+<p>停用之后还有一件事：<strong>数据归档与可读性</strong>。旧系统的数据不能只是导出一份备份，还要保证在需要时能被读懂——表结构、字段含义、编码对照表都要一并归档。很多机构在停用三年后需要调取旧数据，才发现备份能恢复、但没人知道字段是什么意思。</p></div></div>
+  <div class="slide-foot"><span>23 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、停用的判据：不是"新系统上线"</div>
+                <div class="compact"><p>停用还要有&quot;复活预案&quot;。旧系统关掉之后，如果发现某个功能仍有零星需求，怎么办？可行的预案是保留一套可启动的只读实例与一份完整的启动说明，而不是把服务器直接下线。复活预案的成本很低（一台虚拟机、一份说明），但它避免的是&quot;关掉之后再也开不起来&quot;的尴尬——而那往往发生在最需要历史数据的时候。</p>
+<p>停用决策最容易被推后的原因，是&quot;再留着也不要多少钱&quot;。这句话在单看硬件时成立，在算总账时不成立：旧系统留着，就意味着要继续打安全补丁、继续有人会问、继续在审计时被列入范围、继续占用机房与备份空间。这些成本分散在各处，不会出现在一张账单上，因此容易被视为零。可行的做法是在停用评审时把这些分散成本列出来，让&quot;留着&quot;有一个显式的价格；有了价格，&quot;再等等&quot;才是一个可以被比较的选项，而不是默认。</p></div></div>
+  <div class="slide-foot"><span>24 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、演进的真正约束是组织，不是技术</div>
+                <div class="compact dense"><p>技术上的路径选择，通常不是难点。难点在组织：谁维护双轨、谁对新旧差异负责、旧系统的原维护方愿不愿意配合。</p>
+<p>三条经验：</p>
+<ol><li><strong>双轨期必须有单一负责人</strong>。新旧两套并行时，出问题最容易被推诿——新系统说是数据不对，旧系统说是调用方式不对。必须有一个具名的人对&quot;两边结果不一致&quot;负责，否则问题会一直悬着。</li><li><strong>旧系统的维护方要提前进入新项目</strong>。他们对旧规则的理解是项目最宝贵的输入，等到切换前才拉进来，知识已经来不及转移。</li><li><strong>给旧系统一个明确的退役日</strong>。没有日期的演进会无限延长，因为每一天&quot;再等等&quot;都比&quot;现在就切&quot;便宜。日期可以调整，但必须存在。</li></ol>
+<p>三条经验背后是同一个结构：<strong>演进是一个需要持续投入的长期项目，而不是一次可以&quot;完成&quot;的任务。</strong> 长期项目最怕的不是技术难题，是&quot;没人负责&quot;。双轨期的每一条差异、每一次切换、每一份文档，都需要有人认领；没人认领的部分会沉下去，直到某天以故障的形式浮上来。</p></div></div>
+  <div class="slide-foot"><span>25 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、演进的真正约束是组织，不是技术</div>
+                <div class="compact"><p>组织约束还可以展开成一张责任表，把&quot;谁负责什么&quot;写清：</p>
+<div class="table-wrap"><table><thead><tr><th>事项</th><th>负责角色</th><th>交付物</th></tr></thead><tbody><tr><td>双轨差异裁决</td><td>单一负责人</td><td>差异清单与结论</td></tr><tr><td>旧规则知识转移</td><td>旧系统维护方</td><td>规则用例与原因记录</td></tr><tr><td>新路径质量</td><td>新系统团队</td><td>测试与监控</td></tr><tr><td>退役决策</td><td>业务 + 信息 + 病案</td><td>签字确认单</td></tr><tr><td>归档可读</td><td>信息 + 病案</td><td>结构与码表说明</td></tr></tbody></table></div>
+<p>这张表最容易被空着的是第二行&quot;旧规则知识转移&quot;。它没有直接的交付压力，又依赖旧维护方的主观配合，于是经常被推迟。可行的做法是把它变成一个有时间点的交付物：在项目启动后的前若干周内完成主要规则的用例化，之后每月补一批。把它排进计划，它才会发生；只写在&quot;注意事项&quot;里，它不会。</p></div></div>
+  <div class="slide-foot"><span>26 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、演进的真正约束是组织，不是技术</div>
+                <div class="compact"><p>组织约束里最难处理的是&quot;旧系统的维护方&quot;。他们往往是最了解系统的人，也往往是新项目最不情愿配合的人——因为新项目意味着他们的工作被替代。可行的做法不是要求他们&quot;顾全大局&quot;，而是给他们一个明确的角色与激励：知识转移的负责人、旧系统的退役负责人、或者新系统的顾问。角色与激励到位，知识才会真的转出来；只靠行政要求，转移会停留在&quot;给了几份文档&quot;的层面，而文档里没有原因。</p>
+<p>预算节奏也是组织约束的一部分。双轨期的成本通常在前两年最高、后两年递减，而预算往往按年度平摊。这会导致一个常见的错配：最需要投入的前两年预算不足，最不需要投入的后两年预算有余。可行的做法是在立项时就把双轨成本按年列出，前高后低，而不是平均分配；并在预算说明里写清&quot;为什么前两年贵&quot;——因为要同时养两套系统、两套人、两套监控。</p></div></div>
+  <div class="slide-foot"><span>27 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、演进的真正约束是组织，不是技术</div>
+                <div class="compact"><p>演进还要有一个&quot;止损点&quot;。再周密的计划也可能遇到走不通的情况：旧系统里某块规则实在无法提取、某条链路依赖太深无法拆开。这时应当允许&quot;保留一块旧系统、其余全部替换&quot;，而不是追求&quot;全部替换&quot;而无限延长。止损点要事先约定：哪几块允许长期保留、保留的维护成本由谁承担、什么时候重新评估。事先约定，止损就是一个可接受的结果；事后才认，止损就变成一次失败。</p>
+<p>「依乎天理，批大郤，导大窾」——庖丁解牛不是硬砍，是顺着骨节之间的空隙走。遗留系统的空隙就是那些边界清晰、依赖少、使用频率低的功能块；从这些地方下刀，才切得动。找空隙的方法，就是把调用关系、数据依赖、使用频率三张图画出来，叠在一起看。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>28 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章讨论的是<strong>演进路径的结构</strong>，不涉及具体的中间件、数据同步工具与云迁移方案；技术选择以机构现有能力与合规要求为准。</li><li>绞杀演进周期长，双轨维护期间的成本是实打实的（人力、硬件、监控、培训）。这段时间通常以年计，立项时必须如实告知，不能用&quot;分期上线&quot;掩盖&quot;长期双轨&quot;。</li><li>防腐层会增加一次数据转换，带来性能开销与一致性问题（旧数据变了，新域何时知道）。对时效要求高的场景，需要另行设计同步机制，不能简单套用。</li><li>本章不评价任何厂商的遗留系统改造方案，也不构成机构信息化规划建议；系统退役涉及数据保存与病历管理的法定要求，须依现行规定执行。</li></ul>
+<p><strong>免责声明：</strong> 本章为软件架构演进的教学讨论，不构成诊疗、用药或系统采购建议；病历与业务数据的保存、归档与销毁以现行法规与主管部门规定为准。</p></div></div>
+  <div class="slide-foot"><span>29 / 30</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>30 / 30</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

@@ -1,7 +1,7 @@
 {
   "chapter": "04-xueye-xunhuan",
-  "slideCount": 49,
-  "segmentCount": 10,
+  "slideCount": 50,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -246,6 +246,11 @@
     {
       "n": 49,
       "segment": 10,
+      "chars": 109
+    },
+    {
+      "n": 50,
+      "segment": 11,
       "chars": 52
     }
   ]

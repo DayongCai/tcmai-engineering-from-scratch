@@ -78,14 +78,22 @@ FIGURES = {
 
 def render_chapter(ch, sha8, hand=None):
     L = []
+    h = (hand or {}).get(str(ch['no']))
     L.append('# 第 %s 章 · %s' % (ch['no'], ch['title']))
     L.append('')
     L.append('> **源**：`standards/zhenduan/sources/中医诊断学（第五版）.pdf`（邓铁涛主编，214 页扫描件）'
              ' · 第 %s 章 · 源文 %s 字' % (ch['no'], format(ch['counts']['chars'], ',')))
     L.append('> **抽取**：`python scripts/build_zhenduan_scan_text.py` · sha256 `%s…` · 2026-12-12' % sha8)
-    L.append('> **层次**：本文件是**源教材正文层** —— 节次取自扫描件书签，文字为 OCR 原文'
-             '（反复认错的形近字已逐条回原页校正，未润色、未压缩、未抽样）。'
-             '改写层（N.3「这个翻译丢掉了什么」/ N.5「争议与本项目立场」）尚未撰写，见 `textbooks/README.md` 章契约。')
+    if h and h.get('markdown'):
+        # 有讲义（本项目撰写层）的章：层次行如实写明判断层在哪，不再写「尚未撰写」
+        L.append('> **层次**：本文件是**源教材正文层** —— 节次取自扫描件书签，文字为 OCR 原文'
+                 '（反复认错的形近字已逐条回原页校正，未润色、未压缩、未抽样）。'
+                 '判断层见本章末「%s」（本项目撰写层，非底本原文）；章契约见 `textbooks/README.md`。'
+                 % (h.get('section') or ('%s.3 讲义：本章怎么讲' % ch['no'])))
+    else:
+        L.append('> **层次**：本文件是**源教材正文层** —— 节次取自扫描件书签，文字为 OCR 原文'
+                 '（反复认错的形近字已逐条回原页校正，未润色、未压缩、未抽样）。'
+                 '改写层（N.3「这个翻译丢掉了什么」/ N.5「争议与本项目立场」）尚未撰写，见 `textbooks/README.md` 章契约。')
     L.append('')
     L.append('---')
     L.append('')

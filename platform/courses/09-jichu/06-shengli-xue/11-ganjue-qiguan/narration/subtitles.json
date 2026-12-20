@@ -2,12 +2,12 @@
   "generatedBy": "platform/pipeline/build_subtitles.js",
   "source": "platform/courses/09-jichu/06-shengli-xue/11-ganjue-qiguan/narration/lesson.json",
   "rule": "语义群 = 段；字幕绝不在段内断开；切换点对齐配音实测时长，不做累计漂移",
-  "cueCount": 10,
+  "cueCount": 11,
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioTotalSeconds": 642.9,
+  "audioTotalSeconds": 654.2,
   "estimatedCues": 0,
   "videoSeconds": 642.922667,
-  "videoMinusNarrationSeconds": 0.023,
+  "videoMinusNarrationSeconds": -11.277,
   "textMatchesNarration": true,
   "mismatches": [],
   "cues": [
@@ -103,13 +103,23 @@
     },
     {
       "n": 10,
-      "role": "disclaimer",
+      "role": "body",
       "start": 631.6,
       "end": 642.9,
       "seconds": 11.3,
       "estimated": false,
-      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "text": "上一章（shenjing-xitong）的核心判据之一是：「本章的电生理量（膜电位、阈电位、传导速度、突触延搁）属 byDesign——教材不给值，理由同第 2 章。」。上一章重申了「不给值」的理由；本章的感觉器官最容易写成参数表，因此沿用同一条声明纪律。",
       "audio": "010.mp3"
+    },
+    {
+      "n": 11,
+      "role": "disclaimer",
+      "start": 642.9,
+      "end": 654.2,
+      "seconds": 11.3,
+      "estimated": false,
+      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "audio": "011.mp3"
     }
   ]
 }

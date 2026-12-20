@@ -1,6 +1,6 @@
 {
   "chapter": "19-miniao-shengzhi-jibing",
-  "slideCount": 40,
+  "slideCount": 41,
   "segmentCount": 13,
   "slides": [
     {
@@ -166,40 +166,45 @@
     {
       "n": 33,
       "segment": 12,
-      "chars": 365
+      "chars": 277
     },
     {
       "n": 34,
       "segment": 12,
-      "chars": 209
+      "chars": 371
     },
     {
       "n": 35,
       "segment": 12,
-      "chars": 395
+      "chars": 85
     },
     {
       "n": 36,
       "segment": 12,
-      "chars": 411
+      "chars": 395
     },
     {
       "n": 37,
       "segment": 12,
-      "chars": 401
+      "chars": 411
     },
     {
       "n": 38,
       "segment": 12,
-      "chars": 31
+      "chars": 401
     },
     {
       "n": 39,
       "segment": 12,
-      "chars": 422
+      "chars": 31
     },
     {
       "n": 40,
+      "segment": 12,
+      "chars": 422
+    },
+    {
+      "n": 41,
       "segment": 13,
       "chars": 52
     }

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 5 章 · 论文写作与答辩 · 幻灯片</title>
+<title>第 5 章 · 论文不是把做过的事写一遍，是把「别人凭什么信你」按顺序摆出来 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,92 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 5 章 · 论文写作与答辩</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 5 章 · 论文不是把做过的事写一遍，是把「别人凭什么信你」按顺序摆出来</h1></div>
+  <div class="slide-foot"><span>1 / 15</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·论文写作与答辩》」——第5阶段。本章要回答的是：论文写作与答辩：这一阶段要交付什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「医道论篇，可传后世，可以为宝。」——《素问·著至教论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 15</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">论文写作与答辩：本课第 5 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一名评阅人读一篇毕设的平均时间是 40 分钟到 1 小时，答辩给学生的陈述时间是 15 到 20 分钟。这两个时长决定了论文与答辩不是「记录的容器」，而是「证据的排序」：读者在第一个 10 分钟里找不到「做了什么、跟什么比、错在哪」，后面写得再细也很难挽回。本课写作与答辩阶段约占 8 人月中的 2 人月；而延期最常见的原因不是实验没做完，是做完之后发现数据卡缺字段、实验日志对不上、图表要重画——这些返工全落在最后 2 人月里，把本来用于写作的时间吃光。</p></div>
+  <div class="slide-foot"><span>3 / 15</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设的判据是「问题可复现—实验可对照—交付可接手」三条，缺一条不算毕业）+ 知识积累（本章 13 单元 12,482 汉字；三辨主 <strong>问题与数据 130</strong>；四位面（阶段结构）主 <strong>写作与移交 12482</strong>；引书 <strong>1 部 2 次</strong>；数值类命中 9）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（评审按表打分，每一栏都要求有对应位置的内容；答辩有固定时长与固定追问方向，讲不完就是讲不完）+ 知识积累（教材把方法、评估、误差分析分开讲，没有讲「这些内容在一篇文档里应该按什么顺序出现」；顺序是写作知识，不是算法知识，但它决定评阅人能不能在有限时间里形成判断）</p></div>
+  <div class="slide-foot"><span>4 / 15</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、六段结构，与评审表一一对应</div>
+                <div class="compact dense"><p>论文的结构不必创新，但每一段必须能对应到评审表上的一栏。对不上的段落，通常是作者想写的，而不是评阅人要看的。</p>
+<div class="table-wrap"><table><thead><tr><th>段</th><th>回答什么</th><th>对应评审栏</th><th>常见失分</th></tr></thead><tbody><tr><td>问题与意义</td><td>解决哪个判断、错了会怎样</td><td>选题价值</td><td>写成「中医现代化意义重大」</td></tr><tr><td>相关工作</td><td>别人做到哪一步、你差在哪</td><td>文献与创新</td><td>罗列文献，不给差异</td></tr><tr><td>数据与方法</td><td>数据从哪来、管线怎么走</td><td>方法与技术路线</td><td>只有方法，没有数据来历</td></tr><tr><td>实验</td><td>跟谁比、怎么切、跑几次</td><td>实验设计</td><td>缺基线或缺切分说明</td></tr><tr><td>结果与分析</td><td>数是多少、错在谁身上</td><td>结果可信度</td><td>只报总体，不分层</td></tr><tr><td>讨论与局限</td><td>边界在哪、能不能用</td><td>结论与局限</td><td>局限写成「时间有限」</td></tr></tbody></table></div>
+<p>第三段与第五段是失分最集中的两处。第三段少了数据来历，读者无法判断结论的适用范围；第五段少了分层，「结果可信度」这一栏就只能靠印象打。反过来，这两段写扎实了，即使方法不新，评阅人也容易给出中性以上的评价——因为他能判断你说的东西是真的。</p></div></div>
+  <div class="slide-foot"><span>5 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">二、三张表：主表、消融表、误差表</div>
+                <div class="compact dense"><p>论文里的表不需要多，需要每张都回答一个只有它能回答的问题。三张表足够支撑一篇本科毕设的全部论证。</p>
+<div class="table-wrap"><table><thead><tr><th>表</th><th>行与列</th><th>必须回答的问题</th><th>常见错误</th></tr></thead><tbody><tr><td>主表</td><td>行＝方法（含 B0/B1/B2 基线），列＝指标</td><td>你的方法相对基线强多少</td><td>只放自己的方法，基线缺席</td></tr><tr><td>消融表</td><td>行＝配置（全量／去 A／去 B／去 C），列＝同一组指标</td><td>哪个组件在起作用，是否有重叠</td><td>行数与组件数不符，缺组合</td></tr><tr><td>误差表</td><td>行＝分层（类别／来源），列＝样本量、指标、典型错例</td><td>它错在谁身上，边界在哪</td><td>只给指标不给样本量</td></tr></tbody></table></div>
+<p>三张表必须来自同一份配置、同一份切分、同一组种子。这一条在第三章说过一次，这里再说一次，因为它是评审不需要懂你的方法就能抓住的破绽：主表写 0.86，消融表里全量那一行写 0.85，两处不一致，整篇的可信度就打折。</p></div></div>
+  <div class="slide-foot"><span>6 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、三张表：主表、消融表、误差表</div>
+                <div class="compact"><p>图表还有一条硬规矩：<strong>图中的每一个数都要能追溯到实验日志的一行</strong>。做不到追溯的图，通常是从某次临时运行里截图来的，而这种图在答辩追问下撑不过两轮。</p>
+<p>表与图的分工也值得先说清。表用来放「需要被逐格比较的数」，图用来放「趋势与分布」。三张表之外如果还要加图，优先加两张：一张是分层误差的分布（哪几类特别差，一眼能看出），一张是典型错例的输入片段（错在什么地方，比数字更直观）。反过来，把主表画成柱状图是常见的浪费——柱状图不能让人读出精确值，还占掉半页。</p>
+<p>表还有一个形式要求：每一列都要有单位与口径。准确率要写清是微平均还是宏平均，命中率要写清是 Top-1 还是 Top-5，样本量要写清是记录数还是患者数。这三处含糊，评阅人就无法判断两个数字能不能相邻比较。</p></div></div>
+  <div class="slide-foot"><span>7 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">三、写作顺序：先图表，后文字，最后摘要</div>
+                <div class="compact"><p>写作顺序影响返工量。从摘要开始写，几乎必然要重写三遍，因为摘要要浓缩的东西那时候还不存在。</p>
+<p>正确的顺序是四步。<strong>第一步，把三张表定稿</strong>——表定稿意味着实验定稿，此后不再改配置。<strong>第二步，按表格写结果与分析</strong>，每一段对应表里的一行或一列，写清「这个数比对照高多少、差的部分在哪」。<strong>第三步，写数据与方法</strong>，此时你已知道哪些细节对解释结果有用，不会写进一堆无关的实现细节。<strong>第四步，写摘要、引言与结论</strong>，这三处都要回指前面的表，放在最后写才不会空转。</p>
+<p>摘要的字数通常有限（常见三百字上下），它要能独立回答四个问题：做了什么判断、用了什么数据、跟谁比、结论的边界在哪。四个问题缺一个，摘要就会退化成「本文研究了……具有一定的参考价值」。</p>
+<p>数字回指是这一节最实用的一条纪律：正文里出现的每一个数字，都必须标注它来自哪张表或哪份日志。没有出处的数字，要么删掉，要么补出处；两者都比留在正文里强。</p></div></div>
+  <div class="slide-foot"><span>8 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">四、答辩：20 分钟的分配与五个必答题</div>
+                <div class="compact"><p>答辩的陈述时间短，所以它不可能是论文的口头版，必须是论文的<strong>索引版</strong>：只讲评阅人最需要先建立的四个判断。</p>
+<div class="table-wrap"><table><thead><tr><th>分钟</th><th>讲什么</th><th>目的</th></tr></thead><tbody><tr><td>0–3</td><td>问题与判据：解决哪个判断、错了会怎样</td><td>让人知道为什么值得做</td></tr><tr><td>3–8</td><td>数据与方法：数据从哪来、管线四段</td><td>让人知道你做的是什么</td></tr><tr><td>8–14</td><td>三张表：主表、消融、误差</td><td>让人知道结果可信</td></tr><tr><td>14–18</td><td>边界与移交：失效条件、接手方式</td><td>让人知道能不能用</td></tr><tr><td>18–20</td><td>一页结论</td><td>让人记住一句话</td></tr></tbody></table></div>
+<p>五个必答题几乎每次都会出现，可以提前准备答案，但要准备成「有出处的一句话」，不是背稿。</p></div></div>
+  <div class="slide-foot"><span>9 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">四、答辩：20 分钟的分配与五个必答题</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>追问</th><th>想验证什么</th><th>合格的答法</th></tr></thead><tbody><tr><td>你的基线是什么</td><td>有没有对照</td><td>报 B0/B1/B2 三档与各自数字</td></tr><tr><td>提升来自哪一步</td><td>有没有归因</td><td>报消融表，指出重叠与反向替换结果</td></tr><tr><td>错的时候会怎样</td><td>有没有边界意识</td><td>报分层误差与假阴的采集方式</td></tr><tr><td>数据能给别人用吗</td><td>合规与可复现</td><td>报数据卡的授权与切分字段</td></tr><tr><td>你走了以后谁来跑</td><td>可接手</td><td>报一条命令与模型卡位置</td></tr></tbody></table></div>
+<p>答不上来时最有效的处理是<strong>说清「这一项我没做，原因是什么，影响是什么」</strong>。评审对「没做但知道为什么」的容忍度，远高于对「含糊其辞」的容忍度。</p></div></div>
+  <div class="slide-foot"><span>10 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">五、评审表与记录要求</div>
+                <div class="compact dense"><p>评审表上每一栏背后都对应一类材料。提前把这些材料准备齐，比临场解释省力得多。</p>
+<div class="table-wrap"><table><thead><tr><th>评审栏</th><th>支撑材料</th><th>位置</th></tr></thead><tbody><tr><td>选题与价值</td><td>选题单、判据三问</td><td>第一章正文</td></tr><tr><td>文献与创新</td><td>相关工作表（谁做了什么、你差在哪）</td><td>第二章</td></tr><tr><td>数据与合规</td><td>数据卡、授权文件</td><td>附录</td></tr><tr><td>方法与实现</td><td>管线图、参数配置、复现命令</td><td>第三章、附录</td></tr><tr><td>实验结果</td><td>三张表、实验日志</td><td>第四章</td></tr><tr><td>结论与局限</td><td>分层误差、失效清单</td><td>第五章</td></tr><tr><td>规范性</td><td>图表编号、引用格式、数字出处</td><td>全文</td></tr></tbody></table></div>
+<p>记录要求有三条，都是「事后补不出来」的类型。<strong>其一，实验日志</strong>：每次运行记时间、配置、结果、异常，日志与论文数字一一对应。<strong>其二，变更记录</strong>：标签集、切分、超参的任何改动都要留痕，注明改了什么、为什么改、影响了哪些结果。<strong>其三，原始材料归档</strong>：原始数据（或在授权范围内的引用方式）、标注文件、脚本、图表源文件，按版本归档。</p></div></div>
+  <div class="slide-foot"><span>11 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">五、评审表与记录要求</div>
+                <div class="compact"><p>这三条平时各花几分钟，到了写作阶段能省下整周。它们还有一个附带作用：当评审问「这个数字是怎么来的」，你能直接翻到那一行，而不是重新跑一遍。</p></div></div>
+  <div class="slide-foot"><span>12 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><p><strong>按表写会牺牲一部分表达自由。</strong> 六段结构、三张表、五个必答题，都是把论文压进一个模板；有些真正有意思的想法不适合这个形状，会被挤到附录或删掉。这是有意的取舍：本科毕设首先要通过的是「可信」这一关，不是「好看」这一关。</p>
+<p><strong>本章不给字数、页数与格式要求。</strong> 各校的模板、字数下限、图表规范、引用格式差异很大，须依所在院系的规定执行；本章只给内容的顺序与每部分的验收点，不虚构任何校历或评审时点。</p>
+<p><strong>答辩表现不能替代论文内容。</strong> 陈述技巧可以改善第一印象，但五个必答题里任何一个答不出出处，印象分都会归零；准备的重点应当放在材料齐备上，而不是话术上。</p></div></div>
+  <div class="slide-foot"><span>13 / 15</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><p><strong>文中的时长、字数与人月均为常见区间的举例</strong>，不指向任何具体院系的规定；实际要求以所在单位文件为准。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<p><strong>免责声明：</strong> 本章为教学材料，不构成学术评价意见或合规意见；论文与答辩的具体要求，须依所在院系的学术规范、评审办法与相关管理规定执行。</p></div></div>
+  <div class="slide-foot"><span>14 / 15</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="14">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>15 / 15</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

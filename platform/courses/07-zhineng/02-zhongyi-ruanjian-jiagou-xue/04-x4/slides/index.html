@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 4 章 · 信息技术基础与新兴技术 · 幻灯片</title>
+<title>第 4 章 · 可扩展性不是预留接口，是把变化关进一个盒子 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,198 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 4 章 · 信息技术基础与新兴技术</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 4 章 · 可扩展性不是预留接口，是把变化关进一个盒子</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/卫生信息管理·信息技术基础与新兴技术》」——教材第4章。本章要回答的是：信息技术基础与新兴技术：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「君子生非异也，善假于物也。」——《荀子·劝学》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">信息技术基础与新兴技术：本课第 4 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">教材第 4 章 11 个单元、16,209 汉字，讲信息技术基础与新兴技术。这一章最容易被读成一份技术清单：列了一串新技术、新架构、新名词，读完不知道自己医院的系统为什么加不上一个新算法。真实的现场是这样：医院想接入一个中医辅助辨证能力，评估结论是&quot;改造三个月&quot;，因为辨证逻辑被硬编码在开方界面的一个按钮里，按钮背后是一段两百行的条件判断，改它要动界面、动权限、动测试用例，还要重新做一次全院培训。</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（软件架构的判据是「模块—接口—数据流」三件套，缺一条就无法交接）+ 知识积累（本章 11 单元 16,209 汉字；三辨主 <strong>数据与标准 278</strong>；四位面（章群结构）主 <strong>技术与数据 16209</strong>；引书 <strong>4 部 4 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（新技术的引入周期远短于系统的重建周期，预算却只批一次；&quot;先上线再说&quot;把变化点固化在了最表层）+ 知识积累（可扩展性被理解为&quot;接口多、抽象多&quot;，而不是&quot;变化被隔离在一处&quot;；扩展点没有契约、没有注册机制、没有失败隔离，于是每加一个都更贵）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、判据只有一个：改一处，还是改一片</div>
+                <div class="compact"><p>可扩展性可以用一个数字来近似：<strong>接入一个新能力，需要改动多少个文件、多少个模块、多少个团队。</strong></p>
+<p>一个真正可扩展的系统，接入一个新的辨证规则引擎，改动面通常是这样：新增一个实现类，注册一行，配置一段开关，跑一组回归用例。核心业务代码零改动。</p>
+<p>一个不可扩展的系统，同样的需求会是：在开方界面加一个分支判断，在处方保存逻辑里加一个字段，在权限表里加一个角色，在报表里加一个口径，在培训材料里加一页说明。每一处都不难，但五处分散在四个模块里，任何一处漏改都会产生&quot;半新半旧&quot;的状态——最典型的表现是：新算法开了，但审计日志里没有记录它被调用过。</p>
+<p>判断一个系统是否可扩展，不要看它的抽象层数，看它去年接入的三个需求各改了几处。这个数据在版本记录里就有，不需要额外采集。</p>
+<p>改动面可以做成一张表，用最近三个需求逐项填，填完就有结论：</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、判据只有一个：改一处，还是改一片</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>需求</th><th>新增文件</th><th>修改文件</th><th>涉及团队</th><th>回归范围</th><th>上线时长</th></tr></thead><tbody><tr><td>接入辨证规则 A</td><td>2</td><td>1（注册）</td><td>1</td><td>相关用例</td><td>一周</td></tr><tr><td>新增报表口径 B</td><td>1</td><td>2（定义、展示）</td><td>2（信息、管理）</td><td>指标层</td><td>两周</td></tr><tr><td>接入外部接口 C</td><td>3（含适配）</td><td>0</td><td>1</td><td>适配层</td><td>一周</td></tr></tbody></table></div>
+<p>表里最值得警惕的是&quot;修改文件&quot;这一列。新增文件多不是问题，它说明变化被装进了新盒子里；修改文件多才是问题，它说明变化正在渗进已有的盒子。一行&quot;修改 5 个文件&quot;的需求，抵得上十行&quot;新增 3 个文件&quot;的需求，因为前者的回归范围不可控，后者可以只测新盒子。</p>
+<p>改动面还有一个时间维度：<strong>同一个能力第二次接入时，改动面应当比第一次小。</strong> 第一次接入要靠人摸索，改动面大是正常的；第二次接入如果还要改同样多的文件，说明第一次没有沉淀出机制，只在原地解决了一个具体需求。判断一个团队是否在真正提升可扩展性，看它第二次做同类需求时的改动面，而不是看它有没有画抽象层。</p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、判据只有一个：改一处，还是改一片</div>
+                <div class="compact"><p>一个合成的对照能说明&quot;预留接口&quot;与&quot;隔离变化&quot;的差别。两个团队都要为将来的算法替换做准备。甲团队的做法是预留一个空接口，写下 <code>AlgorithmService</code> 的方法签名，实现类暂时只有一种，业务代码直接 new 这个实现。乙团队的做法是把算法的调用点收进一个端口，业务层只依赖端口，实现通过注册表提供，注册表有一个开关。一年后要换算法：甲团队发现业务代码里到处是 <code>new AlgorithmServiceImpl()</code>，接口形同虚设，改起来仍要动十几处；乙团队只加一个实现、改一行注册。两者的差别不在有没有接口，在接口有没有被真正当作边界使用。</p></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、判据只有一个：改一处，还是改一片</div>
+                <div class="compact"><p>改动面还有一层容易被忽略的成本：<strong>测试用例的改动面。</strong> 一个硬编码在界面里的算法，要想测它，只能驱动整个界面；算法一旦独立在端口后面，就可以用一份输入直接测输出。测试的可写性反过来决定了回归的可执行性：改一片的系统，回归只能靠人工点界面；改一处的系统，回归可以写成自动化用例。因此判断可扩展性时，除了数文件，还要问一句&quot;这个能力能不能在不启动界面的情况下被测到&quot;。答不上的，多半是变化没有被真正隔离。</p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、三类扩展点，三种机制</div>
+                <div class="compact dense"><p>&quot;可扩展&quot;是一个笼统的词，落到工程上至少是三类，混在一起设计必然做错。</p>
+<div class="table-wrap"><table><thead><tr><th>类型</th><th>变化的是什么</th><th>合适的机制</th><th>典型错误</th></tr></thead><tbody><tr><td>数据扩展</td><td>多一类观察、多一个字段、多一种值</td><td>受控的扩展属性 + 登记表</td><td>改表结构，一次变更影响全库</td></tr><tr><td>算法扩展</td><td>同一输入，换一种计算或判定</td><td>端口与实现分离 + 注册表</td><td>把算法写进界面事件处理</td></tr><tr><td>流程扩展</td><td>多一个环节、换一个审批人、加一条支路</td><td>可配置的流程定义</td><td>用 if-else 拼流程，分支爆炸</td></tr></tbody></table></div>
+<p>三类里，数据扩展最容易被低估。医院里&quot;再加一个字段&quot;的诉求每天都在发生，如果每次都改表，表的列数会在三年内涨到难以维护，而其中一半的列只有一两个科室在用。受控的扩展属性（键值表 + 类型登记 + 索引策略）可以把这类变更从&quot;结构变更&quot;降级为&quot;数据变更&quot;，代价是查询变复杂、约束变弱。所以它必须配一张登记表：谁申请的、什么类型、值域是什么、什么时候清理。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、三类扩展点，三种机制</div>
+                <div class="compact"><p>扩展属性最容易失控的地方不是表结构，是<strong>语义</strong>。键值表里存了 <code>extra_1</code> 到 <code>extra_20</code>，三年后没人知道 <code>extra_7</code> 是什么意思。所以登记表至少要四列：键名、含义、类型、值域。缺了含义一列，扩展属性就退化成一堆无人理解的字段，比直接加列还糟——加列至少还有一个有名字的列可以问。</p>
+<p>算法扩展的机制是端口与适配器：业务层只认一个端口（输入是什么、输出是什么、失败怎么表达），具体实现挂在端口后面，可以换。这里的要点是<strong>端口由业务定义，不由实现定义</strong>。反过来的情况很常见：先有一个算法库，然后照着它的接口定义端口，于是业务层被迫适应算法库的数据结构，换实现时整个业务层都要改。</p></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、三类扩展点，三种机制</div>
+                <div class="compact"><p>端口的定义要写到能约束实现，至少要写清四件事：输入的对象与不变量、输出的对象与不变量、失败的种类与表达、以及副作用（是否写库、是否发消息、是否可重入）。第四项最常被漏掉，而它恰恰是换实现时最容易炸的地方：旧实现是纯计算，新实现顺手写了一条审计日志，行为就变了。端口里写清&quot;实现不得有写副作用&quot;，才能让替换是安全的。</p>
+<p>流程扩展最容易被做成配置地狱。判断标准很简单：流程定义里能不能表达&quot;跳过&quot;&quot;退回&quot;&quot;并行&quot;这三种基本语义。如果表达不了，用 if-else 硬拼，第六个分支之后没人敢动。</p>
+<p>三类扩展点还有一个组合问题：<strong>它们会互相引用</strong>。一个流程分支可能调用一个算法端口，一个算法可能需要读取扩展属性。组合本身不是问题，问题是组合的方向必须单向：流程可以调用算法，算法不能反过来改流程；算法可以读扩展属性，扩展属性不能反过来触发算法。方向一旦双向，三类扩展点就缠成一个整体，任何一类的变更都会传导到另外两类，扩展点的隔离作用随之消失。</p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、三类扩展点，三种机制</div>
+                <div class="compact"><p>三类扩展点的落地顺序也有讲究。先做数据扩展，再做算法扩展，最后做流程扩展，是风险最低的顺序。数据扩展的改动最小、验证最直接（填一条数据看它能不能被读出来），适合用来建立&quot;扩展点必须有登记、有契约&quot;的习惯；算法扩展涉及行为替换，需要端口与回归用例；流程扩展涉及状态与权限，最难验证。反过来先做流程扩展，往往会在流程配置里塞进大量判定，最终退化成一个用配置写的程序，比硬编码更难维护。</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、插件的最小契约</div>
+                <div class="compact dense"><p>插件不是&quot;多一个 jar 包&quot;，而是一份契约。契约至少要写清六件事，缺一件就会在半年后出问题。</p>
+<div class="table-wrap"><table><thead><tr><th>契约项</th><th>内容</th><th>缺失后果</th></tr></thead><tbody><tr><td>输入输出</td><td>数据形状、必填项、单位与枚举</td><td>插件与宿主对同一字段理解不同</td></tr><tr><td>生命周期</td><td>何时加载、何时初始化、何时卸载</td><td>热更新后旧实例仍在处理请求</td></tr><tr><td>失败语义</td><td>抛什么、宿主怎么处理、是否降级</td><td>一个插件异常拖垮整个界面</td></tr><tr><td>资源上限</td><td>内存、耗时、并发</td><td>一个慢插件把主流程拖死</td></tr><tr><td>依赖边界</td><td>允许依赖哪些宿主接口，禁止依赖内部实现</td><td>宿主升级即全体插件失效</td></tr><tr><td>版本声明</td><td>插件声明自己适配的宿主契约版本</td><td>装上了但行为不对，且无提示</td></tr></tbody></table></div>
+<p>第五项是最关键的一条，也是最常被违反的一条。插件一旦依赖宿主的内部实现（某个内部类、某张表的字段），宿主就失去了重构的自由——这等于用&quot;可扩展&quot;换掉了&quot;可演进&quot;，是笔亏本买卖。</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、插件的最小契约</div>
+                <div class="compact"><p>第六项是运维的救命绳。插件声明适配的契约版本，宿主加载时校验，不匹配就拒绝加载并给出明确提示。没有这一条，插件与宿主的组合会变成一张无法穷举的矩阵，测试永远覆盖不全。</p>
+<p>六项之外，还有三项在实践中反复出问题，值得单列。</p>
+<p><strong>加载顺序与依赖。</strong> 插件之间可能有依赖：一个辨证插件依赖一个术语插件。契约里如果不写依赖声明，宿主只能按文件名的字母序加载，加载顺序错了，插件初始化时拿不到依赖，行为不可预期。可行的做法是让插件在元数据里声明依赖的插件标识与最低版本，宿主按依赖图排序加载，遇到环就拒绝启动并报出环。这条机制不难，但必须在插件生态还小的时候建立，等插件多了再补，改造成本很高。</p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、插件的最小契约</div>
+                <div class="compact"><p><strong>隔离级别要写清。</strong> 插件与宿主共进程，意味着插件可以改宿主的静态状态、可以耗尽宿主的内存、可以捕获宿主的异常处理器。契约里要写明隔离到什么程度：是共享进程只做命名约定，还是独立类加载器，还是独立进程。三种级别的成本与安全差异很大，写在契约里，插件作者才知道自己能做什么、不能做什么。最常见的错误是口头约定&quot;不要动全局状态&quot;，而代码上完全允许——这种约定在插件数量少时有效，多了必然被违反。</p>
+<p><strong>插件之间的通信要经过宿主。</strong> 两个插件直接互相调用，会产生一张宿主看不见的依赖网。宿主要能审计、能限流、能在卸载一个插件时知道谁在依赖它，就必须让插件间通信经过宿主提供的中介。中介的形态可以很简单：一个按主题订阅的消息通道，或一个按接口注册的服务目录。关键是<strong>所有跨插件调用都要留痕</strong>，否则卸载一个插件时无法判断影响面。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、插件的最小契约</div>
+                <div class="compact"><p>插件的分发与升级也是契约的一部分。插件由谁分发、升级由谁决定、升级失败怎么退回，这些问题的答案决定了插件生态是可控还是失控。一个可用的结构是：宿主提供插件市场与签名校验，机构决定装哪些、什么时候装，升级走与宿主同等级的评审。没有这个结构，插件会以&quot;就地拷一个包&quot;的方式扩散，最终没人说得清某个机构装的是哪个版本。</p>
+<p>契约文本本身也要可执行。写在文档里的契约只能约束愿意遵守的人，写成一份机器可校验的描述（字段、类型、必填、版本、依赖），才能在加载时自动拒绝不合规的插件。这份描述要与插件代码一起打包、一起签名，宿主加载前先校验描述再加载代码。缺了这一步，&quot;契约&quot;就退回成一份 README，而 README 不会拒绝任何东西。</p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、热插拔的代价：插件地狱</div>
+                <div class="compact dense"><p>热插拔听起来很美：不停机、按需加载、随时下线。代价是三类问题，都真实存在。</p>
+<p><strong>状态不一致。</strong> 插件被卸载时，它写过的数据还在。新版本插件读到旧格式的数据，行为可能完全不同。所以卸载不等于回滚，回滚必须包含数据处理。</p>
+<p><strong>版本漂移。</strong> 十家机构各装各的插件，两年后同一个产品在不同机构的行为不同，问题无法复现。这一条在医疗软件里几乎必然发生，因为每家机构都有&quot;本地特殊需求&quot;。</p>
+<p><strong>故障定位变难。</strong> 出问题时，堆栈跨越宿主与插件，日志格式不统一，谁的问题说不清。缓解办法是强制插件使用宿主的日志与追踪接口，而不是自建一套。</p>
+<p>三类问题背后是同一个结构性问题：<strong>热插拔把部署时的确定性换成了运行时的灵活性。</strong> 部署时能确定的（版本组合、加载顺序、资源分配），热插拔后都变成运行时才知道。灵活性有价值，但它的代价必须被显式管理，否则就会以&quot;某家机构的行为和别人不一样&quot;的形式浮现。</p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、热插拔的代价：插件地狱</div>
+                <div class="compact"><p>务实的折中是：<strong>加载可以热，卸载要冷。</strong> 新插件上线可以不停机，下线必须走一次完整的发布流程，包含数据清理与回归验证。这条规矩省下的麻烦，远多于它带来的不便。</p>
+<p>卸载的&quot;冷&quot;具体冷在哪里，值得写清。一次完整的卸载至少要过四步：停止新请求路由到该插件、等待在途请求结束、清理该插件写入的临时状态、验证宿主在缺失该插件时行为正常。第三步最容易被跳过，而它恰恰是&quot;卸载后行为异常&quot;的主要来源——插件留下的缓存条目、注册的回调、占用的定时器，都会在插件消失后继续影响宿主。</p>
+<p>版本漂移的治理需要一张<strong>组合矩阵</strong>。至少记录三类信息：每个机构装了哪些插件、各自什么版本、对应的宿主版本。矩阵不需要覆盖所有理论组合，覆盖实际存在的组合就够。矩阵的用途是在出问题时能回答&quot;这个机构的这套组合，我们测过吗&quot;。没测过的组合出了问题，排查成本会高一个量级，因为无法判断是插件的问题还是组合的问题。</p></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、热插拔的代价：插件地狱</div>
+                <div class="compact"><p>还有一个反直觉的观察：<strong>热插拔用得越多，回归测试越重要。</strong> 因为热插拔减少了部署次数，也就减少了&quot;部署时顺带做的整体验证&quot;的机会。原来每次部署都会跑一遍全量冒烟，热插拔后没有这个节点，问题只能在运行时暴露。补偿办法是把冒烟测试做成可随时触发的，每次插件变更后主动跑一遍，而不是等下一次部署。</p>
+<p>状态不一致的治理，核心是<strong>给插件写的数据打上归属标记</strong>。每条由插件写入的记录，都记下是哪个插件、哪个版本写的。这样卸载或升级插件时，能精确地找出它留下的数据，判断哪些需要迁移、哪些需要清理、哪些可以保留。没有归属标记的插件数据，卸载时只能靠人回忆&quot;这个字段是谁写的&quot;，而人的记忆在两年后必然失效。归属标记的成本很低，一条记录加两个字段，但它是插件能否被安全卸载的前提。</p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、不该做成插件的东西</div>
+                <div class="compact"><p>有一类东西做成插件是自找麻烦：横切关注点。</p>
+<p>权限、审计、身份识别、加密、日志，这些东西被所有插件使用，它们的行为必须全局一致。做成插件会产生两个后果：一是插件可以绕过审计（它自己实现一套），二是插件之间的权限模型互相冲突。医疗系统里&quot;操作留痕&quot;是硬要求，一旦留痕可以被插件绕过，整套合规基础就没了。</p>
+<p>另一类不该做成插件的是主数据。患者、机构、人员的标识必须唯一，插件各自维护一份标识，等于把唯一性交给运气。</p>
+<p>判据还是那一条：<strong>变化需要所有使用方同意的东西，放内核；变化只需一方点头的东西，放插件。</strong> 按这条切，权限与审计进内核，辨证算法与报表口径进插件。</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、不该做成插件的东西</div>
+                <div class="compact"><p>横切关注点也不是全都不能扩展，需要区分&quot;机制&quot;与&quot;策略&quot;。权限的<strong>判定机制</strong>必须在内核，因为它是所有调用的必经之路；但<strong>具体的权限策略</strong>（哪个角色能看哪个字段）可以配置、可以按机构不同。审计同理：<strong>记录机制</strong>在内核，<strong>审计哪些事件、保留多久</strong>可以配置。这个区分让横切关注点既有全局一致性，又有局部灵活性，而不必二选一。</p>
+<p>还有一类常被误做成插件的是<strong>数据校验规则</strong>。临床上&quot;这个字段在什么情况下必填、什么情况下允许为空&quot;的规则随专科、随政策变化，看起来很适合插件化。但校验规则一旦插件化，就会出现&quot;某个插件不校验&quot;的漏洞，而校验是数据质量的第一道闸。可行的做法是把校验做成内核提供的规则引擎，规则本身用配置表达，而不是用插件代码表达——配置可以被审计、可以被统一测试，插件代码不行。</p>
+<p>判断某个东西该不该插件化，可以用三个问题快速筛：</p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、不该做成插件的东西</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>问题</th><th>答&quot;是&quot;则倾向</th><th>说明</th></tr></thead><tbody><tr><td>它的变更需要所有使用方同意吗？</td><td>内核</td><td>全局一致性优先</td></tr><tr><td>它可以被绕过而不影响合规吗？</td><td>插件</td><td>可绕过说明不是必经之路</td></tr><tr><td>它出错时主流程还能继续吗？</td><td>插件</td><td>能降级才适合外挂</td></tr></tbody></table></div>
+<p>三个问题都答&quot;是&quot;的东西，才适合做成插件；有一个答&quot;否&quot;，就要重新考虑。这张表不能替代判断，但能把&quot;感觉应该插件化&quot;变成&quot;三个条件满足了几个&quot;。</p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">六、把扩展点写成可验收的形式</div>
+                <div class="compact dense"><p>扩展点设计得好不好，可以用四个问题验收：</p>
+<ol><li>新增一个实现，需要改动的宿主代码是哪几行？（理想答案是零到一行注册）</li><li>实现出错时，主流程是否仍然可用？（要有降级路径，而不是 try-catch 吞掉）</li><li>关掉这个扩展点，系统行为是否回到上一版？（要有开关，而不是靠回滚代码）</li><li>这个扩展点有没有自己的回归用例？（没有用例的扩展点，等于没有边界）</li></ol>
+<p>四个问题都能答&quot;是&quot;，扩展点才算成立。答不上来的，说明它只是把 if-else 换了个名字。</p>
+<p>四个问题可以进一步落成验收清单，每项给出可检查的证据：</p>
+<div class="table-wrap"><table><thead><tr><th>验收项</th><th>证据形态</th><th>不合格的样子</th></tr></thead><tbody><tr><td>改动面</td><td>一次真实接入的提交记录</td><td>改了业务层的核心文件</td></tr><tr><td>失败隔离</td><td>注入异常的测试用例</td><td>异常冒到界面，主流程中断</td></tr><tr><td>可关闭</td><td>开关关闭后的行为快照</td><td>关掉后报错，或行为不变</td></tr><tr><td>有回归</td><td>该扩展点的测试文件</td><td>测试只覆盖宿主，不覆盖实现</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">六、把扩展点写成可验收的形式</div>
+                <div class="compact"><p>第二项&quot;失败隔离&quot;需要一次刻意的破坏性测试：让实现抛异常、超时、返回畸形数据，看宿主是否仍然可用。这类测试不做，扩展点的失败路径就永远是&quot;理论上处理了&quot;。可接受的降级行为要写进契约：是返回空结果、是回退到默认实现、还是提示用户稍后重试。三种降级的业务含义不同，不能由实现方临时决定。</p>
+<p>第三项&quot;可关闭&quot;是灰度与止血的基础。开关必须在<strong>调用侧</strong>生效，而不是在实现内部判断——实现内部判断意味着代码仍然被调用，只是什么都不做，资源已经消耗、异常仍可能抛出。调用侧的开关才能做到&quot;这个实现完全不参与&quot;。</p>
+<p>第四项&quot;有回归&quot;要防止一种假覆盖：测试只验证&quot;开关打开时能跑通&quot;，不验证&quot;开关关闭时行为不变&quot;。扩展点的价值一半在开启，一半在关闭，两个方向都要有用例。</p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、把扩展点写成可验收的形式</div>
+                <div class="compact"><p>四个问题还可以反过来当作设计检查单：在设计扩展点的阶段就把答案写出来，写不出来的先不写代码。这一步能省掉大量返工，因为&quot;改动面&quot;与&quot;失败隔离&quot;两项如果设计时定不下来，实现出来之后再补，往往要重构调用侧。经验上，扩展点的返工成本与它被调用处的数量成正比——一个被三十处调用的扩展点，等实现完再改契约，等于三十处都要跟着改。</p>
+<p>「善假于物」的前提是知道物在哪、怎么用、坏了怎么办。扩展点的价值不在&quot;能接&quot;，在&quot;接了不坏，坏了能退&quot;。</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">七、扩展与升级的节奏：一次只动一个变量</div>
+                <div class="compact"><p>扩展点多了之后，会出现一个新问题：出故障时不知道是哪个扩展造成的。这不是扩展点本身的缺陷，是变更节奏的问题。</p>
+<p>可行的规矩是&quot;一次只动一个变量&quot;：一次发布里，要么新增一个扩展实现，要么升级宿主契约，不要同时做。两者同时做，一旦出问题，无法判断是实现的错还是契约的错，只能整体回滚，之前的工作白做。</p>
+<p>配套的是三个开关层级：全局开关（关掉整类扩展）、实现开关（关掉某一个实现）、流量开关（只对部分用户启用）。三个开关的粒度不同，用途也不同——全局开关用于止血，实现开关用于隔离，流量开关用于灰度。只做一个全局开关的系统，遇到&quot;某个实现有问题&quot;时，只能整类关掉，代价过大。</p>
+<p>三个开关的启用顺序也有讲究，排错了会在止血时手足无措：</p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">七、扩展与升级的节奏：一次只动一个变量</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>场景</th><th>先用哪个</th><th>理由</th></tr></thead><tbody><tr><td>某个实现算错</td><td>实现开关</td><td>只隔离一个实现，其余照常</td></tr><tr><td>整类扩展都不稳</td><td>全局开关</td><td>一次性止血，退回无扩展状态</td></tr><tr><td>新版行为待观察</td><td>流量开关</td><td>小范围试点，出问题影响面小</td></tr><tr><td>契约升级后异常</td><td>全局开关 + 回滚契约</td><td>契约问题不能靠关实现解决</td></tr></tbody></table></div>
+<p>最后一行值得强调：契约升级引发的异常，关掉某个实现是没用的，因为契约本身变了。这类问题只能回滚契约版本，而回滚契约意味着所有实现要一起回退——这正是&quot;一次只动一个变量&quot;要避免的局面。把契约升级与实现新增分开发布，契约出问题时只需回退契约，不必牵连实现。</p>
+<p>还有一条容易忽略：扩展点也要有&quot;退役&quot;路径。一个扩展点用了三年，所有实现都迁移到了别处，它就成了纯粹的负担——契约要维护、测试要跑、文档要写。定期清点扩展点，把没人实现的、只有一个实现且不会再增加的，合并回主流程。留着不用，比删掉更贵。</p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">七、扩展与升级的节奏：一次只动一个变量</div>
+                <div class="compact"><p>退役的判断可以量化：统计每个扩展点的实现数量、最近一次新增实现的时间、最近一次调用的时间。实现数为零且超过一个发布周期没有调用，就可以进入退役流程；只有一个实现且一年没有新增，应当评估是否合并回主流程。扩展点的数量应当与真实的变更频率匹配，而不是与&quot;可能的需求&quot;匹配——一个从未被替换过的扩展点，本质上是一次性的抽象，抽象的成本却要长期支付。</p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">七、扩展与升级的节奏：一次只动一个变量</div>
+                <div class="compact"><p>退役流程本身要温和。直接删掉会破坏已装的插件，可行的做法是三步：标记废弃（契约里标注、日志里告警）、观察期（统计仍在使用该扩展点的实现，逐个通知）、移除（观察期结束后，先关掉入口，再删代码）。三步的时间跨度按插件生态的规模定，生态越大，观察期越长——一个装了几十家机构的扩展点，退役周期可能以年计，这必须在计划里如实体现，而不是当作一次普通的代码清理。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章讨论的是<strong>扩展机制的结构</strong>，不涉及具体框架、容器与部署形态；技术选型以机构现有栈与运维能力为准，不追求新。</li><li>扩展点不是免费的：每一个扩展点都要维护契约、写用例、做版本校验。三个以内值得做，三十个就是负担。扩展点数量应当与真实的变更频率匹配，而不是与&quot;可能的需求&quot;匹配。</li><li>插件化不能解决组织问题。如果需求变更没有统一入口、没有评审，插件只会让变更更快地散落到系统各处。</li><li>本章不推荐任何具体产品、框架或算法，也不构成技术选型建议。</li></ul>
+<p><strong>免责声明：</strong> 本章为软件架构教学讨论，不构成诊疗、用药或系统采购建议；涉及临床辅助判断的能力接入，须遵循医疗器械与临床决策支持的相关管理规定。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

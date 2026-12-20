@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 7 章 · 可视化与交互：系统怎么长 · 幻灯片</title>
+<title>第 7 章 · 可视化不是把模型画出来，而是把不确定度摆到台面上 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,187 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 7 章 · 可视化与交互：系统怎么长</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 7 章 · 可视化不是把模型画出来，而是把不确定度摆到台面上</h1></div>
+  <div class="slide-foot"><span>1 / 32</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·可视化与交互：系统怎么长》」——教材第7章。本章要回答的是：可视化与交互：系统怎么长：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「审曲面势，以饬五材。」——《周礼·考工记》</blockquote></div>
+  <div class="slide-foot"><span>2 / 32</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">可视化与交互：系统怎么长：本课第 7 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一组 512×512×512 的体数据，每体素 2 字节，就是 256 MB；若用光线投射逐像素积分，每条光线要走数百步，60 帧每秒的预算只有 16.7 ms。算力预算这几个数字决定了系统能长成什么样。但真正的问题不在这里：<strong>传递函数（哪一档灰度显示成什么颜色、什么透明度）一改，同一套数据就能&quot;看起来&quot;有或没有某个结构。</strong> 于是可视化从技术问题变成了表述问题——你让评审专家看到的那张图，是数据，还是你的选择？</p></div>
+  <div class="slide-foot"><span>3 / 32</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（数字人体的判据是「结构与出处对得上」：没有出处的几何体只算示意）+ 知识积累（本章 11 单元 16,209 汉字；三辨主 <strong>验证与治理 76</strong>；四位面（章群结构）主 <strong>交互 16209</strong>；引书 <strong>4 部 4 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（教学演示、术前谈话、术中导航三种场景对帧率、保真度与交互方式的要求完全不同，一套渲染参数无法通吃；术中场景还要求毫秒级响应与零容错）+ 知识积累（体绘制、传递函数设计与 GPU 加速成熟到浏览器可跑，使高质量三维第一次普及，但同一套技术也让&quot;好看的图&quot;与&quot;准确的图&quot;更容易被混为一谈）</p></div>
+  <div class="slide-foot"><span>4 / 32</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、三种目的，三种保真度</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>目的</th><th>用户要什么</th><th>保真度要求</th><th>常见失误</th></tr></thead><tbody><tr><td>探索</td><td>快速发现异常、比较方案</td><td>可交互优先，允许近似</td><td>用最终渲染图做诊断</td></tr><tr><td>表达</td><td>让别人看懂一个结论</td><td>准确与可复现优先</td><td>加光照与阴影暗示不存在的结构</td></tr><tr><td>交互</td><td>实时操作（导航、训练）</td><td>延迟与稳定性优先</td><td>帧率不足导致操作失准</td></tr></tbody></table></div>
+<p>三者的参数不能共用。探索阶段的默认视图往往做了降采样与平滑，直接截屏放进报告，等于把近似当成了事实；表达阶段为了&quot;好看&quot;加的环境光遮蔽与景深，会让两个本不相邻的结构看起来贴合在一起；交互阶段为保帧率做的 LOD 切换，会让模型在两帧之间改变形状，操作者手上的力反馈随之跳变。</p>
+<p><strong>工程上的正确做法是给每种模式一套独立的渲染配置，并在图上标注当前模式。</strong> 一张没有标注模式的截图，读者无法判断它经过了多少近似。</p></div></div>
+  <div class="slide-foot"><span>5 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、三种目的，三种保真度</div>
+                <div class="compact"><p>这三种目的对应三种不同的「诚实」。探索阶段要的诚实，是「让人们知道这是实时预览，不是最终结论」；表达阶段要的诚实，是「让人们知道这张图为了看清结构做了什么取舍」；交互阶段要的诚实，是「让人们知道资源不足时会降级、降了什么级」。三者的诚实内容不同，但共同点是：<strong>都要把「这张图是怎么来的」交代给看的人。</strong> 一张图越漂亮，读者越容易忘记问「它经过了多少处理」，所以越是精美的图，越需要标注，而不是越可以省略标注。这与一般「成品不需要解释过程」的直觉相反，但在这个领域恰恰成立。</p></div></div>
+  <div class="slide-foot"><span>6 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、三种目的，三种保真度</div>
+                <div class="compact"><p>还有一个常被忽略的事实：三种目的对「同一份数据」的视觉呈现，会给出<strong>互相矛盾的印象</strong>。同一份体数据，探索模式下调了平滑与降采样，某条细小血管消失；表达模式下把不透明度曲线调高，这条血管又浮现；交互模式下为了帧率用 LOD 简化，它又时隐时现。三个模式都没有「说谎」，它们只是各自做了不同的近似，但看的人若不知道模式，就会得出「这条血管有时在、有时不在」的混乱结论。<strong>可视化系统的第一责任，不是把结构画得好看，而是让「此刻看到的是哪个近似级别的图」永远可见。</strong></p></div></div>
+  <div class="slide-foot"><span>7 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、传递函数是模型的一部分</div>
+                <div class="compact"><p>体绘制不像面绘制那样有明确的&quot;表面&quot;，它把每个体素按灰度映射成颜色与不透明度，再沿视线积分。这个映射就是传递函数。它的三个后果必须讲清：</p>
+<ol><li><strong>它决定什么被看见</strong>。把软组织区间的不透明度调高，血管就会被&quot;埋&quot;进去；反之调低，骨骼内部的松质骨又会浮现。同一份数据，两套传递函数可以得到两张互相矛盾的图。</li><li><strong>它不改变数据，只改变感知</strong>。因此不能拿&quot;图上看得见&quot;作为结构存在的证据；证据必须在数据层（阈值、分割、定量）给出。</li><li><strong>它是可复现性的关键</strong>。交付时若不给传递函数（分段点、颜色、不透明度曲线），别人无法重建同一张图。</li></ol>
+<p>所以在我的判断里，传递函数应当被登记为<strong>模型参数</strong>，与分割阈值、平滑核一起写进交付清单。把它当&quot;显示设置&quot;随手调，是可视化环节最常见的越界。</p></div></div>
+  <div class="slide-foot"><span>8 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、传递函数是模型的一部分</div>
+                <div class="compact"><p>传递函数之所以比「调色板」更值得认真对待，是因为它做的是一次<strong>取舍性的信息压缩</strong>：把 12 bit 的灰度压到有限的可见区间里，必然要丢掉一部分，而丢掉哪一部分，正是传递函数在决定。把软组织的不透明度调高，等于说「软组织这段的对比度我保留，骨骼那段我牺牲」；反过来调低，等于说「骨骼的细节我优先，软组织可以糊成一片」。<strong>每一次调曲线，都是一次「我重视哪一段」的表态，而不是一次无害的美化。</strong></p>
+<p>这也解释了为什么「图上看得见」不能当证据。传递函数可以把一段本来连续、灰度平坦的区域，映射成「突然亮起来」的一块，让读者以为那里有一个边界；也能把一段真实存在、但灰度差很小的结构，映射成几乎与背景同色，让它「消失」。两种操作都不改数据，只改感知。<strong>要主张「这个结构存在」，证据必须回到数据层：这个体素区间在原始值上是否有可区分的差异、这个差异是否稳定、是否与独立测量一致。</strong> 图只能「提示」去看哪里，不能「证明」那里有什么。</p></div></div>
+  <div class="slide-foot"><span>9 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、传递函数是模型的一部分</div>
+                <div class="compact"><p>传递函数作为「模型参数」登记，还有一层协作上的意义。一个团队里，甲用一套曲线做了汇报，乙用另一套曲线复现不出同一张图，于是两人争论「数据到底怎样」。若曲线被登记、随模型交付，乙就能用同一套曲线复现同一张图，争论立刻从「数据对不对」回到「曲线该不该这样调」。<strong>把传递函数从「个人偏好」变成「可交付参数」，是让可视化讨论从「我觉得」变成「我们看的是不是同一张图」的前提。</strong></p>
+<p>传递函数还有一种「窗口」意义上的不确定性，值得点出。体绘制没有唯一的「表面」，任何一次「这里有一个边界」的判断，都是在某个阈值、某条不透明度曲线下做出的。换一条曲线，边界可能前移或后退一两个体素。这意味着「图上量出来的厚度」不是数据固有的，而是「曲线选择的结果」。<strong>凡是拿渲染图去量尺寸，都必须同时报出当时用的传递函数</strong>，否则那个尺寸换一个人、换一条曲线就不复现。这与第 1 章「精度是一个层级声明」是同一个精神：几何量的可信度，依赖它是在哪套显示假设下量出来的。</p></div></div>
+  <div class="slide-foot"><span>10 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、算力预算：先算，再设计</div>
+                <div class="compact"><p>一个可用的估算方法是把帧时间拆开：</p>
+<div class="table-wrap"><table><thead><tr><th>环节</th><th>典型开销来源</th><th>可压缩手段</th></tr></thead><tbody><tr><td>几何</td><td>三角面数、顶点着色</td><td>LOD、实例化</td></tr><tr><td>体绘制</td><td>光线步数 × 采样成本</td><td>降采样、预积分、早停</td></tr><tr><td>光照／阴影</td><td>多次采样</td><td>预烘焙、近似</td></tr><tr><td>后处理</td><td>抗锯齿、景深、色调映射</td><td>按需关闭</td></tr></tbody></table></div>
+<p>以 256 MB 的 <span class="math">512<sup>3</sup></span> 体数据为例：若每条光线在体数据内走 512 步，单帧的采样次数是像素数乘步数，量级在 <span class="math">10<sup>9</sup></span>；这在 CPU 上不可能实时，必须上 GPU 并用降采样或空域跳跃（在完全透明的区域跳过）来削减。<strong>空域跳跃的正确性依赖传递函数——不透明度为零的区域可以安全跳过，这一条把渲染优化与传递函数绑定在一起。</strong></p></div></div>
+  <div class="slide-foot"><span>11 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、算力预算：先算，再设计</div>
+                <div class="compact"><p>降采样是最有效也最危险的手段：把 <span class="math">512<sup>3</sup></span> 降到 <span class="math">256<sup>3</sup></span>，体素数降为 1/8，帧率立刻改善，但小于两个体素的结构（细小血管、骨折线）会在降采样中消失，而且消失得没有提示。<strong>因此降采样必须与&quot;最小可见结构&quot;的声明绑定</strong>：这张图能看见多细的东西，要写在图注里。</p>
+<p>「先算，再设计」这五个字，是这个环节最容易被跳过的一步。很多人先挑一个渲染管线，跑起来发现卡，再回头删效果；而正确的顺序，是先算清「在目标硬件上，每帧有多少预算」，再决定「这些预算花在哪些环节」。预算算清之后，很多设计争论会自动消失：如果体绘制的步数已经吃掉了大半预算，那么再加一层实时阴影就是不可能完成的任务，不必再争论「要不要加」。<strong>算力预算不是限制创意，它是在创意之前先把「不可能」排除掉，让讨论集中在「可能」的范围内。</strong></p></div></div>
+  <div class="slide-foot"><span>12 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、算力预算：先算，再设计</div>
+                <div class="compact"><p>空域跳跃这一条，还说明了「优化」与「正确性」的耦合。一个不透明区域可以安全跳过，是因为它对最终像素「没有贡献」；但这个「没有贡献」是由传递函数定义的——同一块区域，换一套传递函数可能就有贡献了。所以优化不能脱离传递函数单独做：<strong>优化的前提是「这块区域在当前的传递函数下确实透明」，换一套曲线，优化就要重算。</strong> 把优化当成与数据无关的「黑科技」，往往会在换曲线后露出破绽——图突然出现一块「该显示却没显示」的区域，而这块区域正是旧优化「以为可以跳过」的地方。</p></div></div>
+  <div class="slide-foot"><span>13 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、算力预算：先算，再设计</div>
+                <div class="compact"><p>降采样的风险，还可以用「最小可见结构」这个声明来管理。降采样到一半分辨率，等于把「能看见的最小结构」放大了一倍；原本能看见的细血管，现在看不见了。若图注里不写这一点，读者会以为「图上没有这条血管」等于「这条血管不存在」，而实际上它只是「被降采样吃掉了」。<strong>把「最小可见结构」写在图注里，就是告诉读者：这张图的「看不见」有两种可能——真的没有，或者太小没画出来。</strong> 这一句声明，能把一个常见的误读挡在门外。</p></div></div>
+  <div class="slide-foot"><span>14 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、算力预算：先算，再设计</div>
+                <div class="compact"><p>算力预算还有一层「随硬件漂移」的现实。今天算得动的配置，换一台低端机器、换一个旧显卡，就可能跑不动；而很多系统默认「在开发机上能跑，就等于在目标机上能跑」。正确的做法，是把预算绑定到「目标硬件」，并在交付时明确最低配置与降级策略。<strong>算力预算不是一次性算完就完的数字，它是一条随硬件变化的曲线；把「在哪台机器上算的」写进交付，比报一个孤立的帧率更有意义。</strong> 这与第 6 章「适用域」是一个道理：数字都带条件，脱离条件谈数字，等于没谈。这句听起来像常识的话，在交付文档里却常常缺席。</p></div></div>
+  <div class="slide-foot"><span>15 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、交互：视觉 60 Hz，触觉 1 kHz</div>
+                <div class="compact"><p>虚拟针刺、虚拟推拿一类系统的核心不是渲染，是<strong>碰撞检测与力反馈</strong>。</p>
+<p>人眼对连续性的要求大致在几十毫秒量级：帧间隔超过 100 ms 会明显感到迟滞，超过 200 ms 会破坏操作节奏（这是交互研究中的经验阈值，具体值随任务而变）。而力反馈的要求高一个量级——接触刚度的稳定仿真通常需要千赫兹级的更新率，否则手感会变成&quot;弹&quot;或&quot;软&quot;，甚至因延迟引发振荡。</p>
+<p>这带来一个结构性矛盾：视觉与触觉必须<strong>解耦</strong>。常见架构是视觉循环几十赫兹、物理与触觉循环上千赫兹，物理状态在两者之间插值。若把两者绑在一个循环里，要么视觉卡顿，要么手感失真。</p>
+<p>碰撞检测本身也有取舍：精确的三角面相交检测准但慢，包围盒／包围球快但会把空隙当成实体。虚拟针刺里，针尖穿过一个本不存在的&quot;包围盒间隙&quot;时，力反馈会突然消失——学生学到的就是一个错误的手感。<strong>这类误差不会报错，只会被学习。</strong></p></div></div>
+  <div class="slide-foot"><span>16 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、交互：视觉 60 Hz，触觉 1 kHz</div>
+                <div class="compact"><p>视觉与触觉为什么必须解耦，可以用「两个不同的物理量」来理解。视觉要的是「连续、稳定、不跳变」，它对「绝对精确」没那么敏感，对「突然的变化」极其敏感；触觉要的是「刚度真实、响应即时」，它对「更新率」极其敏感，对「视觉上的平滑」无所谓。两个需求指向两个不同的循环频率，硬绑在一起，必然有一方被牺牲。<strong>解耦不是工程上的权宜，而是承认「眼睛和手要的东西不一样」这个事实。</strong> 把两个循环分开，各自按自己的需求设频率，再用插值把状态对齐，是唯一能同时满足两者的架构。</p></div></div>
+  <div class="slide-foot"><span>17 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、交互：视觉 60 Hz，触觉 1 kHz</div>
+                <div class="compact"><p>碰撞检测的取舍，还可以从「误差会被谁承受」来看。精确检测慢，代价是帧率低，用户承受「卡」；包围盒快，代价是把空隙当实体，用户承受「手感错」。两种误差的「可发现性」完全不同：卡顿用户立刻能感觉到，会抱怨；手感错用户往往感觉不到，会把它当成「真实组织的特性」学进去。<strong>这就是为什么「准但慢」与「快但错」不能简单用「性能」来权衡——后者的错误是隐性的，会被学习，而学习进去的错误最难纠正。</strong> 在教学场景里，宁可慢一点，也要让手感对，因为教学的目标是「教会正确的手感」，不是「跑满帧率」。</p></div></div>
+  <div class="slide-foot"><span>18 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、交互：视觉 60 Hz，触觉 1 kHz</div>
+                <div class="compact"><p>还有一层是「力反馈设备之间的不通用」。不同厂商的力反馈设备，同样的接触刚度，手感可能不同；同一台设备，校准状态不同，手感也会漂。这意味着「手感」这件事，很难像图像那样「一次做好、到处复现」。工程上的做法，是把「接触刚度范围、更新率、稳定性边界」作为设备参数写进交付，让用户知道「这套手感是在什么设备、什么参数下成立的」。<strong>手感不能脱离设备谈，就像颜色不能脱离显示器谈。</strong></p></div></div>
+  <div class="slide-foot"><span>19 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、教学：能替代什么，不能替代什么</div>
+                <div class="compact dense"><p>这是虚拟仿真最容易被夸大的一块，需要分开说。</p>
+<p><strong>可以替代（且有明确教学价值）：</strong></p>
+<ul><li>空间关系与层次：三维旋转、剖面、透明化，比二维图谱更能建立立体概念。</li><li>操作流程与顺序：步骤可重复、可回放、可插入提示。</li><li>罕见与危险病例的暴露：真实临床中不易遇到、遇到也不容出错的情形。</li><li>错误无代价的练习：允许失败，允许重来，允许在错误中学习。</li><li>一致性：每个学生面对同一套标准情形，考核可比。</li></ul>
+<p><strong>不能替代（或替代代价很高）：</strong></p>
+<ul><li>触觉真实感：组织的层次、韧性、滑移，目前的力反馈设备只能近似，且不同设备之间手感不通用。</li><li>个体变异：标准化病例恰恰抹掉了真实病人的解剖变异与合并症。</li><li>应激与团队：真实操作中的时间压力、团队沟通、突发处理，仿真很难复现。</li><li>职业态度与伦理判断：这些是在真实关系中养成的，不在渲染管线里。</li></ul></div></div>
+  <div class="slide-foot"><span>20 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、教学：能替代什么，不能替代什么</div>
+                <div class="compact"><p>因此恰当的说法是&quot;仿真在<strong>特定学习目标</strong>上可替代部分真实操作&quot;，而不是&quot;仿真优于真实&quot;。要主张前者，需要学习结局研究支持（技能迁移、考核通过率、错误率），且必须说明迁移测量的情境。<strong>没有结局研究的&quot;效果很好&quot;，只是用户的印象。</strong></p>
+<p>&quot;可替代&quot;与&quot;不可替代&quot;的划分，其实是在回答一个更基本的问题：<strong>这个学习目标，到底是「知道」还是「会做」，还是「在压力下做对」。</strong> 「知道」层次的东西，仿真往往比真实更好——因为它可以反复看、可以拆开看、可以慢放；「会做」层次，仿真能替代一部分，但受限于触觉与真实组织的差距；「在压力下做对」层次，仿真几乎替代不了，因为压力、团队、突发这些要素，本质上来自「真实」而不是「模拟」。<strong>把这三个层次混在一起谈「仿真好不好」，就会得出「仿真什么都行」或「仿真什么都不行」这两种同样粗糙的结论。</strong></p></div></div>
+  <div class="slide-foot"><span>21 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、教学：能替代什么，不能替代什么</div>
+                <div class="compact"><p>学习结局研究为什么是「必选项」而不是「加分项」？因为「仿真看起来有效」和「仿真真的带来技能迁移」是两回事。学生喜欢仿真、仿真界面漂亮、仿真能反复练，这些都是「体验」，不是「学习效果」。真正的学习效果，要看到「练过仿真的人，在真实操作中是否更好」——这需要对照、需要考核、需要迁移测量。<strong>没有这类研究，「效果很好」就只是「用户觉得好」，而用户觉得好，恰恰可能是因为仿真把难点都简化掉了。</strong> 一个把难点简化掉的仿真，体验当然好，但它教的可能不是真实操作。</p></div></div>
+  <div class="slide-foot"><span>22 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、教学：能替代什么，不能替代什么</div>
+                <div class="compact"><p>「一致性」这一条，是仿真教学被低估的优势。每个学生面对同一套标准情形，考核可比，这是真实临床很难做到的——真实病人不会为了教学而标准化，不同学生遇到的病例也不同。仿真能提供「同一道题」，让考核从「你遇到了什么病人」变成「你怎么处理这个病人」。<strong>但这个优势有一个前提：标准化的情形不能太「干净」。</strong> 如果仿真病例剔除了所有变异与合并症，那么学生学会的是「处理教科书病例」，而不是「处理真实病人」。标准化的度，要卡在「可比」与「不失真」之间。</p>
+<p>把这一节收束成一句话：仿真教学的价值，不在于「它比真实更真」，而在于「它能提供真实难以提供的可控性」——可控的重复、可控的难度、可控的错误。<strong>用可控性去补真实的不足，是仿真教学的正确定位；用仿真去冒充真实，是它最常见的误用。</strong> 分清这两者，一个仿真教学系统才谈得上「恰当地被使用」。</p></div></div>
+  <div class="slide-foot"><span>23 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">六、显示环节：图对，屏不对</div>
+                <div class="compact"><p>渲染管线里有一个环节几乎从不被验收，却决定了最终被看见的是什么：<strong>显示器</strong>。</p>
+<p>CT 值跨越约 −1024 至 3071，即 4,096 个灰阶（12 bit 信息）。普通显示器是 8 bit，256 级。4096 ÷ 256 = 16，<strong>每一级显示灰阶要承担 16 个 HU 的差异</strong>。这意味着两处相差 10 HU 的组织，在屏上是同一个颜色；调窗（window/level）就是在选择&quot;牺牲哪一段的对比度&quot;。所以任何&quot;图上这块比那块亮&quot;的判断，都必须先说明窗宽窗位，否则读者不知道这个差异是数据里的还是显示里的。</p>
+<p>医用显示器按灰阶标准显示函数校准，目的是让灰阶差在视觉感知上等距，而不是线性映射；未校准的消费级屏幕会把暗区压成一片黑，让低对比结构整块消失。这不是&quot;看得舒服不舒服&quot;的问题，而是<strong>诊断信息有无</strong>的问题。</p>
+<p>三条实践：</p></div></div>
+  <div class="slide-foot"><span>24 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、显示环节：图对，屏不对</div>
+                <div class="compact"><ul><li><strong>报窗宽窗位</strong>。截图、录屏、论文插图，都标上窗宽／窗位与是否做过色调映射。</li><li><strong>控制环境光</strong>。投影到教室幕布上时，对比度会因环境光大幅下降，暗部的细小结构先消失；教学演示应降低环境光或改用高亮度显示设备。</li><li><strong>别用颜色单独编码</strong>。用颜色区分结构时，红绿色觉异常者会分不清；应当颜色＋形状／线型双编码，这是可访问性的基本要求。</li></ul>
+<p>还有一条容易被忽略：截图经有损压缩后，高频细节会先丢失。把一张 PNG 转成高压缩 JPEG 再放进幻灯片，细小血管就在这一步消失了。<strong>要证明&quot;图上有&quot;，得给原始数据或无损图，不能给压缩过的截图。</strong></p></div></div>
+  <div class="slide-foot"><span>25 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、显示环节：图对，屏不对</div>
+                <div class="compact"><p>「图对，屏不对」这五个字，道出了可视化的最后一公里。前面所有的渲染、传递函数、算力优化，最终都要落到一块屏幕上；屏幕的位数、校准、环境光，决定了「你算出来的东西」能不能「被看见」。一个在专业显示器上清晰可辨的低对比结构，投到教室的普通投影仪上，可能整块消失——这不是渲染错了，是显示环节把信息吃掉了。<strong>所以「可视化的验收」，不能只验「渲染管线输出」，还要验「最终显示设备上，关键结构是否仍然可见」。</strong> 只验前者，等于假设「屏幕是完美的」，而屏幕从来不是。</p></div></div>
+  <div class="slide-foot"><span>26 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、显示环节：图对，屏不对</div>
+                <div class="compact"><p>窗宽窗位这件事，值得用一个具体的后果来说明它为什么必须报。同一份 CT，用不同的窗宽窗位去看，肺窗下肺纹理清晰、纵隔一片白；纵隔窗下纵隔结构清楚、肺一片黑。两张图都「对」，但它们展示的是「不同灰度区间的对比度」。若一张图不标窗宽窗位，读者就无法知道「这块看起来白，是因为它真的密度高，还是因为我调窗把它调白了」。<strong>窗宽窗位是「我选择看哪一段」的声明，不标它，读者就不知道你在看哪一段。</strong></p>
+<p>颜色单独编码的问题，在解剖可视化里尤其常见——用红蓝区分动脉静脉，是最自然的做法。但对红绿色觉异常者，红蓝可能难以区分，于是「动静脉」在他们眼里变成「两条差不多的线」。这不是「少数人的小问题」，而是「信息对一部分人不可读」。<strong>颜色＋形状双编码，不是「照顾少数人」的额外工作，而是「让信息对所有人可读」的基本要求。</strong> 一根动脉用红色加实线、一根静脉用蓝色加虚线，色觉正常者靠颜色分辨，色觉异常者靠线型分辨，两种人都读得懂。</p></div></div>
+  <div class="slide-foot"><span>27 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">七、交付与验收</div>
+                <div class="compact dense"><p>一套仿真系统交付时，验收清单至少要有：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>验收方式</th></tr></thead><tbody><tr><td>帧率与延迟</td><td>在目标硬件上实测，报均值与 5% 分位</td></tr><tr><td>模型精度</td><td>与源数据比对（体积、关键尺寸），报偏差</td></tr><tr><td>最小可见结构</td><td>声明并验证（用已知尺寸的体模）</td></tr><tr><td>传递函数与渲染配置</td><td>随包交付，可复现同一张图</td></tr><tr><td>力反馈性能</td><td>接触刚度范围、更新率、稳定性边界</td></tr><tr><td>色彩与显示</td><td>显示设备校准记录，色差范围</td></tr><tr><td>退化行为</td><td>数据超限、显存不足时的提示与降级策略</td></tr></tbody></table></div>
+<p>最后一项最容易被忽略：系统在资源不足时若静默降采样，用户看到的图会悄悄变糊，而界面上没有任何提示。<strong>降级必须可见</strong>，这是工程诚实的底线。</p></div></div>
+  <div class="slide-foot"><span>28 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">七、交付与验收</div>
+                <div class="compact"><p>这张验收清单的每一项，其实都对应前面某一节的一个「坑」。帧率与延迟对应「算力预算」；模型精度对应「传递函数的取舍」；最小可见结构对应「降采样」；传递函数与渲染配置对应「可复现」；力反馈性能对应「触觉解耦」；色彩与显示对应「图对屏不对」；退化行为对应「降级要可见」。<strong>换句话说，这张清单不是凭空列的，它是把前面每一节「最容易出问题的地方」变成了一条可验收的项。</strong> 一份验收清单如果能逐条追溯到「它防的是哪个坑」，它就比一张「行业惯例」的清单有用得多。</p>
+<p>「帧率报 5% 分位」这一条，值得单独说。只报平均帧率，会被少数几次卡顿「平均」掉；而用户对卡顿的感知，恰恰来自那几次最差的帧。报 5% 分位，等于报「最差的 5% 有多差」，这才是用户真实会遇到的体验。<strong>平均值描述「通常」，分位数描述「最糟」，而对交互系统来说，「最糟」往往比「通常」更决定成败。</strong> 这与第 6 章「报 5% 分位而非只报中位数」是同一个道理。</p></div></div>
+  <div class="slide-foot"><span>29 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">七、交付与验收</div>
+                <div class="compact"><p>「退化行为」这一条，是整个清单里最「反直觉」的一项。大多数验收清单关心「系统表现好的时候有多好」，而它关心「系统扛不住的时候会怎样」。一个在显存充足时跑得很好的系统，在显存不足时若静默降采样、不提示，用户会以为「图还是那张图」，而实际上「图已经悄悄变糊了」。<strong>「降级必须可见」，就是把「系统扛不住」这件事，从「用户自己发现」变成「系统主动告知」。</strong> 这是工程诚实的底线：你可以降级，但你不能假装没降级。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>30 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章的 256 MB、512 步、16.7 ms、100／200 ms 与 1 kHz 均为<strong>量级估算与交互研究中的经验阈值</strong>，用于说明预算关系，不对应任何具体软硬件配置。</li><li>传递函数、降采样与 LOD 的具体参数须按应用与数据确定，本章不给推荐值。</li><li>教学效果部分只陈述可替代与不可替代的类别，<strong>不给出任何&quot;仿真提升多少学习效果&quot;的数值</strong>；此类结论须以原始研究的学习结局与情境为准。</li><li>本章不评价任何商用可视化平台、力反馈设备或手术导航产品。</li><li>涉及术中使用的任何显示或导航系统，属医疗器械范畴，须按相应法规注册与验证；本章内容不构成其性能声明。</li></ul>
+<p><strong>免责声明：</strong> 本章为可视化与交互系统的工程讨论，不构成医学意见、诊断或治疗建议；任何用于临床操作显示或训练考核的系统，须经独立验证、可用性评估与主管部门批准。</p></div></div>
+  <div class="slide-foot"><span>31 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="31">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>32 / 32</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

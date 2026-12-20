@@ -60,23 +60,185 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <div id="deck">
 <section class="slide" data-i="0">
   <div class="slide-inner"><h1 class="big">第 6 章 · 临床信息：采集负担决定数据质量，其余都是补救</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
   <div class="slide-inner"><blockquote class="motto">「诊法常以平旦，阴气未动，阳气未散，饮食未进」——《素问·脉要精微论》</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
   <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">数据质量问题的根因，八成不在清洗环节，在采集环节。门诊时间固定，任何多出来的三个必填框，最终都会长成三种东西：默认值、复制上一条、套模板。平台门禁查出 36 项问题——29 项编码缺失、6 项六经越界、1 项证据等级错别字——这些不是录入员粗心，是采集界面与临床动线错位之后必然结出的果子。<strong>清洗只能收拾现场，改不了动线。</strong></p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
   <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（门诊节奏不允许为科研多花三分钟，而数据结构化恰恰要多花三分钟）+ 知识积累（本章 25 个单元 1,410 汉字，采集占 3 个单元、存储 2 个、整合 4 个、分析 6 个、展望 6 个、实验 4 个——教材把「采集」放在最前，篇幅却最少，与它在实践中的权重正好相反）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、三类结构，与三种「应付式录入」的指纹</div>
+                <div class="compact"><p>中医临床信息按结构分三类，各自的采集难度完全不同：</p>
+<ul><li><strong>结构化</strong>：舌质、舌苔、脉象、面色这类可枚举项。难点不在技术，在值域设计——枚举太粗（只有「淡白／红」）会丢信息，太细（二十档舌色）则没人愿意点。</li><li><strong>半结构化</strong>：证型与方药。证型有词表可依，但复合证总要自由补充；方药有组成，但加减不改变方名，于是「方名 + 加减」必须两个字段承载。</li><li><strong>非结构化</strong>：主诉、现病史、医案里的推理过程。这一段恰恰最有价值——「为什么这么辨」只存在于这里——但也最难结构化。</li></ul>
+<p>三类里，结构化项最容易出「假数据」。因为这个字段有必填、有下拉框、点两下就过，于是三种应付式录入会稳定出现，而且各有指纹：</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、三类结构，与三种「应付式录入」的指纹</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>应付方式</th><th>数据里的样子</th><th>怎么查</th></tr></thead><tbody><tr><td>默认值</td><td>某个枚举值占比异常高（例如九成都是「淡红」）</td><td>单字段值分布集中度</td></tr><tr><td>复制上一条</td><td>相邻两条记录在多个字段上完全相同</td><td>相邻记录字段级相似度</td></tr><tr><td>套模板</td><td>整段自由文本与模板逐字一致</td><td>文本与模板库的精确／近似匹配</td></tr></tbody></table></div>
+<p>这三条检查不需要任何模型，几条 SQL 就能跑出来。它们的价值在于<strong>把「数据质量问题」从主观判断变成可定位现象</strong>：看到「淡红」占九成，先别问录入员，去问这个字段是不是排在必填第一位、是不是默认选中。改界面比改人有效得多。</p>
+<p>三类结构不是「有的容易、有的难」这么简单，它们在采集上有不同的设计逻辑，混着设计就会三头都落空。</p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、三类结构，与三种「应付式录入」的指纹</div>
+                <div class="compact"><p><strong>结构化项</strong>的设计逻辑是「把医生的观察变成一个受控动作」。难点在值域的「可辨识度」：枚举项必须是医生能当场分辨、并且愿意点的。「舌质颜色」如果设成「淡白／淡红／红／绛／紫暗」五档，医生看一眼就能选；如果设成十几个细分色，反而没人愿意用，最后都选第一个。所以结构化项的值域设计要遵循「<strong>够用就好、可辨识优先</strong>」，而不是「越全越好」。</p>
+<p><strong>半结构化项</strong>的设计逻辑是「给定骨架、留出补充」。证型的处理是选一个主证型 + 一个自由补充字段，让复合证有地方写；方药的处理是选方名 + 加减字段，让加减有地方记。这里的关键是<strong>主字段要封闭、补充字段要收敛</strong>：主字段用词表锁定，补充字段允许自由文本但要能事后归类。只管封闭不管补充，复合证被压扁；只管补充不管封闭，又退回自由文本。</p></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、三类结构，与三种「应付式录入」的指纹</div>
+                <div class="compact"><p><strong>非结构化项</strong>的设计逻辑是「保留原貌、标注要素」。主诉、现病史、推理过程，这些内容本身就是价值，不该被强行压成字段。可行的做法是「叙构结合」：原文照录，同时用标注把关键要素（起病时间、诱因、加重缓解因素）标出来，供检索与统计。这里最容易犯的错是「为了结构化而丢掉原文」——丢了原文，医生就再也说不清「为什么这么辨」，而那恰恰是医案最值钱的部分。</p>
+<p>合成案例：某院把「现病史」强行改成了十几个必填的小框（起病时间、诱因、症状、程度……），结果医生为了少填，把原本写得很细的现病史压缩成几个词，信息量反而下降。后来改成「一个大文本框 + 若干可选的标注标签」，医生照旧自由书写，愿意标的时候点一下标签。同一个字段，后者产出的数据既可读、又可算。</p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、质量控制分两条线，36 项问题要分级</div>
+                <div class="compact dense"><p>教材把质量控制分成并行的两条线：入库前的清洗（值域校验、去重、缺失处理）与入库后的一致性检查。前者是门禁，后者是体检。只做前者，错误会在系统之间流转；只做后者，问题会越积越多。</p>
+<p>数据质量通常按六个维度评估：完整性、唯一性、有效性、一致性、准确性、及时性。把平台那 36 项问题按维度归类，才能看出它们不是一类东西：</p>
+<div class="table-wrap"><table><thead><tr><th>问题</th><th>数量</th><th>维度</th><th>修复方式</th></tr></thead><tbody><tr><td>编码缺失</td><td>29</td><td>完整性</td><td>可批量补，或用映射表回填</td></tr><tr><td>六经越界</td><td>6</td><td>有效性</td><td>需回溯原始记录判断，可能是「合病」变体</td></tr><tr><td>证据等级错别字</td><td>1</td><td>一致性</td><td>直接改，并加枚举约束防复发</td></tr></tbody></table></div>
+<p>三类的修复成本差一个量级。编码缺失可以脚本补；六经越界的 6 条要回到原病历看，因为「太阳少阳合病」在只允许单值的枚举里必然越界——这提示值域设计本身要允许合病，而不是把合病当错误。证据等级那个错别字最便宜，但它暴露的问题最贵：<strong>只要这个字段没有枚举约束，就一定会有人打错字</strong>。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、质量控制分两条线，36 项问题要分级</div>
+                <div class="compact dense"><p>所以质量报告的写法应当分级，而不是只报一个总数：<strong>可脚本修复 / 需回溯原始记录 / 需改制度或改值域</strong>。只报「36 项问题」，管理层看到的是一个数字；分了级，才知道该派谁去。</p>
+<p>六个维度不能只当标签用，每个维度都要有可执行的检测规则，否则「质量评估」就是一句空话。</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>检测什么</th><th>一条可执行的规则（示例）</th></tr></thead><tbody><tr><td>完整性</td><td>必填项是否缺失</td><td>证候字段为空且就诊类型为「中医门诊」的记录，计入未填</td></tr><tr><td>唯一性</td><td>是否重复记录</td><td>同一患者、同一时间、同一诊断的多条记录，标记疑似重复</td></tr><tr><td>有效性</td><td>值是否在合法域内</td><td>六经字段出现枚举外的值，计入越界</td></tr><tr><td>一致性</td><td>同一事实在不同字段是否矛盾</td><td>病名为「寒证」类而方药全为寒凉药，标记冲突</td></tr><tr><td>准确性</td><td>值是否正确反映现实</td><td>需抽样人工核对，无法全自动</td></tr><tr><td>及时性</td><td>数据是否按时到达</td><td>就诊后超过约定时限仍无结构化记录的，计入滞后</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、质量控制分两条线，36 项问题要分级</div>
+                <div class="compact"><p>这张表里最容易被忽略的是「一致性」这一行。它检测的不是单个字段的对错，而是字段之间的<strong>逻辑矛盾</strong>。中医数据里这类矛盾很多：诊断写「脾胃虚寒」却开了大量清热药，证候写「阴虚」却舌象标「淡白」。单个字段看都对，合起来就矛盾。这类矛盾靠单字段校验一个也抓不到，必须建立「字段之间的相容规则」才能检出。</p>
+<p>质量报告的分级还要再细化一层：可脚本修复的，直接进自动修复队列并复检；需回溯原始记录的，进人工核对队列，按影响面排序；需改制度或改值域的，进「设计变更」清单，由标准与产品一起评估。三类的处理周期完全不同——自动修复是小时级，人工核对是周级，设计变更是月级。混在一起报「36 项问题」，管理层无法据此排期；分了级，每一类都有明确的负责人与时限。</p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、质量控制分两条线，36 项问题要分级</div>
+                <div class="compact"><p>还要强调一点：质量控制不是一次性的「体检」，而是<strong>闭环</strong>。检出问题 → 修复 → 复检 → 回溯「为什么会发生」→ 改采集设计 → 再检。缺了最后两步「回溯原因、改设计」，问题会反复出现——这个月补了编码缺失，下个月又缺，因为采集端根本没强制。真正把质量做上去的机构，花的力气不在「修数据」，在「改那个不断产生坏数据的流程」。</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、存储与管理：三层分置，主索引为锚</div>
+                <div class="compact"><p>临床数据的存储一般分三层，三层服务对象不同，不能合并：</p>
+<ol><li><strong>业务库</strong>：面向临床业务，病历、医嘱、检验、影像。要求高可用、强事务、低延迟——医生点开就要出结果。</li><li><strong>临床库</strong>：以患者为中心整合后的库，支撑查询与回顾。要求口径统一、可追溯来源。</li><li><strong>科研库</strong>：面向病种与证候主题的分析库。要求可重建、宽表、允许历史快照。</li></ol>
+<p>教材 6.5 的思考题问「临床库与科研库为什么要同源分置，而不是一套库两用」，答案在三处冲突上：业务要求高并发写，科研要求大批量扫；业务要求记录稳定，科研要求可重跑；业务的权限按科室划，科研的权限按项目划。一套库两用，最终一定是科研查询拖慢门诊，或者业务改造打断科研复现。<strong>同源</strong>保证数据一致，<strong>分置</strong>保证互不干扰。</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、存储与管理：三层分置，主索引为锚</div>
+                <div class="compact"><p>比分层更基础的是<strong>患者主索引</strong>（EMPI）：给同一患者一个跨系统、跨院区的唯一标识。没有它，「把同一患者在门诊、住院、检验、影像中的数据拼成一条时间线」只是一句空话——你会拼出三个「张三」，或者把两个人的记录合成一条。</p>
+<p>还有两件常被省略但删不掉的事：<strong>版本留痕</strong>与<strong>权限分级</strong>。病历每次修改都要留痕，否则「数据变了、结论没变」这件事无法解释，审计时也无法自证；权限分级不只是防外人，更是防止「能看全部」的账号在科室内被共用，一旦共用，访问日志就失去了追溯价值。</p>
+<p>三层之间的数据流，通常是「业务库 → 临床库 → 科研库」单向流动。这个方向不能反：科研库的结论不能直接写回业务库（会污染临床数据），业务库的原始数据也不能直接给科研用（未经清洗与去标识）。中间的每一跳都要有明确的「加工规则」与「质量门」，否则下一层拿到的就是上一层的所有毛病。</p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、存储与管理：三层分置，主索引为锚</div>
+                <div class="compact"><p>患者主索引（EMPI）的建设，比想象中难。难点在「同一患者的判定」——同名同姓、身份证录入错误、跨院区就诊，都会导致「同一个人被拆成多个」或「多个人被合成一个」。可行的做法是<strong>多字段概率匹配</strong>：姓名、性别、出生日期、身份证、联系电话、住址，各给一个权重，综合打分，高于阈值才合并，临界区间的人工复核。绝不只用姓名匹配——「张三」在一个城市里可能有几百个。EMPI 一旦建错，后面所有「以患者为中心」的整合都是错的，所以这一步值得慢、值得人工核。</p>
+<p>版本留痕要留到什么程度？至少三个层次：<strong>记录级</strong>（这一条病历改过几次、每次改了什么）、<strong>字段级</strong>（关键字段如诊断、证候、方剂的历史值）、<strong>操作级</strong>（谁在什么时候改的、改前改后是什么）。只留「最终值」而不留「历史值」，一旦有人质疑「这个诊断怎么变了」，就无法回答。留痕的存储成本不低，但它是审计与科研可复现的前提，不能省。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、存储与管理：三层分置，主索引为锚</div>
+                <div class="compact"><p>权限分级的设计，核心是「最小必要 + 场景绑定」。同一个医生，在门诊场景能看自己患者的全部信息，在科研场景只能看脱敏后的聚合数据，在会诊场景能临时授权看特定患者。权限不是「一个账号一个等级」，而是「一个账号在一种场景下的一组权限」。这样设计，才能既满足临床需要，又防止「一个万能账号走天下」——万能账号一旦被共用，所有访问日志都失去意义。</p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、整合：四条原则，两条路线</div>
+                <div class="compact dense"><p>整合的目的只有一个：让分散在各业务系统的数据<strong>可关联、可分析</strong>。教材给的四条原则，每一条都对应一种历史失败：</p>
+<div class="table-wrap"><table><thead><tr><th>原则</th><th>不做会怎样</th></tr></thead><tbody><tr><td>以患者主索引为锚</td><td>拼出来的时间线属于「三个人」</td></tr><tr><td>术语与编码先行统一</td><td>字段对得齐，语义对不上</td></tr><tr><td>保留原始来源可追溯</td><td>出了错查不回原病历</td></tr><tr><td>增量整合、不打断业务</td><td>一次全量迁移把门诊停了半天</td></tr></tbody></table></div>
+<p>第二条是铁律，也最常被违反。原因是顺序：整合项目通常由 IT 主导，IT 关心接口通不通；术语统一在临床上，需要医生参与。于是先通接口，术语后补——补的时候才发现，两边的「证候」字段一个是词表值，一个是自由文本，整合表里那一列只能存字符串，从此不可统计。</p>
+<p>技术上两条主流路线，各有代价：</p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、整合：四条原则，两条路线</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>路线</th><th>形态</th><th>优点</th><th>代价</th></tr></thead><tbody><tr><td>ETL + 数据仓库</td><td>定时抽取、清洗、转换、装载，形成面向主题的分析库</td><td>分析性能好，历史可重跑</td><td>时效差（T+1），治理与运维成本高</td></tr><tr><td>HL7／FHIR 交换</td><td>标准消息与资源模型，事件驱动</td><td>实时、系统间解耦</td><td>改造成本落在每个接口上，标准版本升级要跟</td></tr></tbody></table></div>
+<p>两者不是替代关系。真实系统里常常是：院内实时交换走 FHIR，院外分析与上报走数仓。选型的关键不是先进与否，而是<strong>这条数据要被谁、在多长时间内用到</strong>。</p></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、整合：四条原则，两条路线</div>
+                <div class="compact"><p>整合的技术选型，除了 ETL 与 FHIR 两条主线，近些年还多了「数据湖」这条路。数据湖把原始数据先原样存下来，用的时候再加工，好处是「不丢原始信息、灵活」，坏处是「容易变成数据沼泽」——存了一堆没人整理、没人知道怎么用的数据。中医数据尤其容易掉进这个坑：扫描件、影像、文本、结构化表混在一起，没有元数据、没有血缘，越存越乱。所以数据湖要用得好，前提是有<strong>元数据管理与数据血缘</strong>——每个数据集从哪来、经过什么加工、被谁用过，都要能查。没有这层治理，数据湖不如老老实实做数仓。</p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、整合：四条原则，两条路线</div>
+                <div class="compact"><p>整合的验收，不能只看「接口通了没有」，要看三个可量化的结果：<strong>同一患者的时间线能不能拼全</strong>（门诊、住院、检验、影像的记录能否按患者聚到一起）、<strong>关键字段的语义能不能对齐</strong>（两边的「证候」是不是同一个概念体系）、<strong>整合后的数据能不能直接支撑一个真实的分析问题</strong>（例如「某病某证的患者，平均用了哪些方」）。三个都能，才算整合成功；只通了接口、拼不全时间线，那只是「连上了」，不是「整合了」。</p>
+<p>还有一条常被忽略的：<strong>整合要保留「数据来源」标记</strong>。整合后的每一条记录，都要能追回它来自哪个系统、哪个时间、哪个版本。这不仅是审计需要，更是当两边数据冲突时的裁决依据——同一患者在两个系统里诊断不同，有来源标记才能判断「哪个更可信、为什么不同」，没有来源标记就只能二选一，而选错的可能性很大。</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、分析利用：五类用法，一条边界</div>
+                <div class="compact dense"><p>数据整合好之后，用法大致五类，从「描述」到「建议」逐级加深：</p>
+<ul><li><strong>规律发现</strong>：频次统计、关联规则、聚类、序列模式、复杂网络。产出是「证—症—方—药」之间的候选关系（方法陷阱见第 4 章）。</li><li><strong>经验传承</strong>：先把医案结构化（整理），再挖用药与辨证规律（发现），最后做成知识库与决策支持（传承）。三步缺一，传承就退化成「扫描件归档」。</li><li><strong>护理规律</strong>：把护理记录结构化后挖「证候—护理措施」的对应，形成中医特色护理路径。</li><li><strong>决策支持（CDSS）</strong>：教材提到三条路径——案例推理（CBR）、知识推理、知识服务。CBR 依赖病案库的覆盖度，知识推理依赖本体与规则的质量，知识服务依赖检索与出处。三者风险不同：CBR 容易「最近邻但不对证」，知识推理容易「规则僵硬」，知识服务容易「答得顺但依据弱」。</li><li><strong>运营决策</strong>：按 ERP 理念建医院资源规划（HRP），配 BI 报表与运营指标。</li></ul></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、分析利用：五类用法，一条边界</div>
+                <div class="compact"><p>五类用法共享同一条边界：<strong>都是辅助性的</strong>。CDSS 的输出不替代医师判断与签字；经验传承的结论要经专家复核；任何涉及患者数据的分析，都要走最小可用与脱敏。把这条边界写在系统里，比写在制度里有效——例如让每条建议强制带出处与证据等级，出处缺失就不允许进入临床视图。</p>
+<p>五类用法里，决策支持（CDSS）最需要说清楚它的「能力边界」，因为它最容易被误当成「自动看病」。</p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、分析利用：五类用法，一条边界</div>
+                <div class="compact"><p>三条路径的能力与风险要分开看。<strong>案例推理（CBR）</strong>：从历史病案里找最相似的案例，给出「类似病例当年怎么治的」。它的风险是「最近邻但不对证」——相似的往往是表面症状相似，而病机可能完全不同。所以 CBR 的输出必须带「相似度」与「差异点」，让医生看到「哪里像、哪里不像」，而不是直接给一个方。<strong>知识推理</strong>：基于本体与规则推导，输出「符合某证 → 适用某治法」。它的风险是「规则僵硬」——真实病例总有规则覆盖不到的边角，硬套规则会给出不合临床的建议。所以知识推理要允许「规则不适用」的出口，而不是强行匹配。<strong>知识服务</strong>：本质是「带出处的检索」，输出「关于这个问题，文献／指南怎么说」。它最安全，但也最容易被当成「智能」——它其实只是把检索结果组织得更好，不产生新判断。</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、分析利用：五类用法，一条边界</div>
+                <div class="compact"><p>评价 CDSS 好不好，不能只看「建议准不准」（这需要长期随访才知道），要看几个更可测的过程指标：<strong>建议的采纳率</strong>（医生看了建议后采纳的比例）、<strong>建议的可解释率</strong>（每条建议能否说出依据）、<strong>误报的代价</strong>（错误建议有没有被及时拦下）。采纳率低，说明建议与临床脱节；可解释率低，说明是黑箱；误报拦不住，说明边界没设好。三个指标一起看，才能判断一个 CDSS 是真有用，还是「演示时很惊艳、上线后没人用」。</p>
+<p>运营决策（HRP、BI）这一类的边界与前四类不同：它处理的多是「管理数据」（床位、耗材、绩效），患者隐私风险相对低，但「指标口径」的风险高。同一张「中药占比」报表，按金额算和按人次算，结论可能完全相反。所以运营分析的第一件事不是建报表，是<strong>把每个指标的口径定义清楚</strong>——分子分母是什么、时间范围是什么、含不含某类数据。口径不清的报表，数字越精确越误导。</p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、分析利用：五类用法，一条边界</div>
+                <div class="compact"><p>五类用法共享的那条边界（辅助性），要落到系统的具体设计里才有意义。可行的做法是三条硬规则：<strong>每条建议强制带出处与证据等级</strong>（无出处不进临床视图）；<strong>建议与医嘱分离</strong>（建议是参考，开方仍需医生确认签字，系统不能自动下单）；<strong>保留「不采纳」的记录</strong>（医生为什么不采纳，是改进建议的重要反馈）。三条规则写进系统，比写在制度文档里有效得多——制度可以绕，系统绕不过。</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、安全与共享：合规是红线，不是选项</div>
+                <div class="compact dense"><p>中医病历里既有一般个人信息，也有<strong>敏感个人信息</strong>——健康状况、疾病史都属于此类。落地要求可以列成五条，每一条都是可审计的：</p>
+<ol><li><strong>最小必要</strong>：只采集、只使用完成当前目的所必需的数据。</li><li><strong>目的限制</strong>：为诊疗采集的数据，用于科研要重新评估目的与合法性基础。</li><li><strong>去标识</strong>：直接标识（姓名、身份证、电话、住院号）必须移除或替换；准标识（年龄、性别、地区、就诊时间）要评估组合后的重识别风险。</li><li><strong>访问审计</strong>：谁在什么时候看了谁的什么数据，日志必须完整且不可篡改。</li><li><strong>加密传输与存储</strong>：跨机构交换一律加密，密钥与数据分离管理。</li></ol>
+<p>第 3 条最容易被低估。「去标识」不等于「匿名」：一份病历去掉姓名，只要保留罕见病名、精确年龄与区县，仍然可能唯一指向一个人。这就是 k-匿名一类方法要解决的问题——保证任意一条记录至少与 k−1 条其他记录在准标识上不可区分。k 取多少没有普适答案，取决于数据敏感度与共享范围。</p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、安全与共享：合规是红线，不是选项</div>
+                <div class="compact"><p>共享的路只有三条，各有代价：<strong>数据不出域</strong>（把算法送到数据侧，做联邦学习，代价是通信与模型收敛慢）；<strong>去标识后共享</strong>（代价是重识别风险与效用损失）；<strong>受控环境内分析</strong>（把研究者关进沙箱，代价是灵活性差）。三条都不完美，但都优于「先共享再说」。涉及人的研究还须过伦理审查、取得知情同意或依法豁免——这一步不能由技术方案替代。</p>
+<p>数据分类分级是安全落地的第一步，也是最容易被跳过的一步。中医数据至少要分几类：<strong>身份标识类</strong>（姓名、证件号，最高敏感）、<strong>健康敏感类</strong>（诊断、证候、病历，高敏感）、<strong>一般业务类</strong>（挂号、收费，较低敏感）、<strong>公开类</strong>（科普、指南，可公开）。分级之后，不同级别配不同的采集、存储、使用、共享规则——不是所有数据都用同一把锁，也不是所有数据都能随便共享。分级不清，要么过度保护（该用的用不了），要么保护不足（该锁的没锁）。</p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、安全与共享：合规是红线，不是选项</div>
+                <div class="compact"><p>脱敏技术要按用途选，不能「一刀切」。<strong>直接标识去除</strong>（删姓名、证件号）是最基本的，但只做这个远远不够——准标识的组合仍可能重识别。<strong>泛化</strong>（把精确年龄改成年龄段、把详细地址改成区县）能降低重识别风险，代价是分析精度下降。<strong>假名化</strong>（用假名替换标识，保留可关联性）适合需要纵向追踪的研究，但要严格管理「假名—真名」的映射表，映射表本身是最高敏感的数据。<strong>差分隐私</strong>（在统计结果里加噪声）适合对外发布聚合统计，代价是结果有误差。选哪种，取决于「这批数据给谁、用来做什么、风险有多大」。</p>
+<p>伦理审查不是走过场。涉及人的研究，即使数据已脱敏，只要可能追溯到个人、或涉及敏感健康信息，通常仍需伦理审查与知情同意（或依法豁免）。这一步常被技术人员当成「流程负担」，但它的实质是<strong>保护数据主体、也保护研究者</strong>——没有伦理审查背书的研究，一旦出事，数据和结论都可能作废。所以「先上车后补票」（先拿数据做完再补审查）是高风险做法，不可取。</p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、安全与共享：合规是红线，不是选项</div>
+                <div class="compact"><p>共享的三条路（数据不出域、去标识共享、受控环境分析），各有适用场景，选错的代价不同。数据不出域适合「数据极敏感、算法可迁移」的场景（联邦学习）；去标识共享适合「风险可控、需要广泛使用」的场景；受控环境分析适合「数据敏感但需要深度分析」的场景。三条路不是互斥的，一个机构完全可能对不同数据用不同路径。关键是每条路都要有配套的<strong>审计与追责</strong>——共享出去的数据，谁用了、用来做什么、有没有超范围，必须可查。</p>
+<p>「必审问其所始病，与今之所方病。」——《素问·三部九候论》。临床信息的第一条纪律就在这句里：起始与当下都要问，只录当下等于丢了一半病史。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">七、代价与边界</div>
+                <div class="compact"><ul><li>本章的 36 项问题分项（29／6／1）是<strong>教材所载平台门禁的实测</strong>，换一个库这批数字就变；它们说明的是问题结构，不是行业基线。</li><li>质量维度取六维是常见口径，不同治理框架的叫法与切分略有差异，比较时须说明口径。</li><li>本章的存储分层与整合路线是<strong>一般架构</strong>，不构成任何产品选型建议；实际落地须服从本机构的等保要求与数据分类分级制度。</li><li>涉及患者数据的一切操作，以现行法律法规、行业规范与所在机构制度为准；本章不提供合规结论。</li></ul>
+<p><strong>免责声明：</strong> 本章为临床信息管理的教学讨论，不构成诊疗、用药、合规或采购建议。临床决策由具备资质的医师作出并签字。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 5 章 · 非参数检验与直线相关回归 · 幻灯片</title>
+<title>第 5 章 · 换成秩，你换掉的是「差多少」 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,220 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 5 章 · 非参数检验与直线相关回归</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 5 章 · 换成秩，你换掉的是「差多少」</h1></div>
+  <div class="slide-foot"><span>1 / 36</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/卫生统计学·非参数检验与直线相关回归》」——教材第5章。本章要回答的是：非参数检验与直线相关回归：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「视其所以，观其所由，察其所安。」——《论语·为政》</blockquote></div>
+  <div class="slide-foot"><span>2 / 36</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">非参数检验与直线相关回归：本课第 5 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">演算设定：两组证候积分做 Wilcoxon 秩和检验，<span class="math">p=0.03</span>，摘要写「显著改善」。可效应量只有 rank-biserial <span class="math">r=0.31</span>，中位数差 1 分（Hodges-Lehmann 估计 1.0，95% CI 0–2）——统计上站得住，临床上说不出口。另一边，方剂挖掘给出规则 {黄芪, 当归} → {川芎}，置信度 61%，看着像铁律；但川芎在全库的出现率是 47%，提升度只有 <span class="math">0.61/0.47≈1.30</span>——<strong>那 61% 里有一大半是它本来就常见</strong>。</p></div>
+  <div class="slide-foot"><span>3 / 36</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（数据分析的判据是「变量—分布—检验—解释」四步，跳步就没有结论）+ 知识积累（本章 22 单元 30,202 汉字；三辨主 <strong>数据与计算 596</strong>；四位面（章群结构）主 <strong>关联与模型 525</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 8）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（中医数据大量是等级与计数：证候积分、疗效分级、舌质分类、脉象分级，样本又常偏小，正态假设站不住）+ 知识积累（非参数方法改变的不只是假设，还有被估计的量——秩检验估的是位置与概率，不是均值差；关联规则的三个数支持度、置信度、提升度必须同时看，只看置信度会把高频药当成配伍规律）</p></div>
+  <div class="slide-foot"><span>4 / 36</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、什么时候必须换秩</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>数据情形</th><th>该用的检验</th><th>它估的是什么</th></tr></thead><tbody><tr><td>两组独立、等级或强偏态</td><td>Mann-Whitney <span class="math">U</span></td><td><span class="math">P(X&amp;gt;Y)</span>，位置移动</td></tr><tr><td>两组配对、前后测</td><td>Wilcoxon 符号秩</td><td>差值的中位数</td></tr><tr><td>三组以上独立</td><td>Kruskal-Wallis <span class="math">H</span></td><td>各组位置是否全同</td></tr><tr><td>三组以上配对</td><td>Friedman</td><td>处理间的秩一致性</td></tr><tr><td>分类一致性</td><td>Cohen's <span class="math">κ</span></td><td>超出偶然的一致比例</td></tr></tbody></table></div>
+<p>秩方法的代价要说清楚，否则会误用：</p>
+<ol><li><strong><span class="math">H<sub>0</sub></span> 变了</strong>。「两组分布相同」严格来说要求形状相似，只有位置不同；若一组方差远大于另一组，秩检验也会显著，但你不能说「中位数更高」。</li><li><strong>不再有均值差</strong>。可以给 Hodges-Lehmann 估计（所有配对差的中位数），但它不等于均值差。</li><li><strong>秩变换丢掉间距</strong>。把「1 分改善」与「10 分改善」在秩上一次算平，而临床恰恰在乎幅度。</li></ol>
+<p>效应量不能省。rank-biserial 相关：</p></div></div>
+  <div class="slide-foot"><span>5 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、什么时候必须换秩</div>
+                <div class="compact"><span class="math-block">r<sub>rb</sub>=1-<span class="frac"><span class="frac-num">2U</span><span class="frac-den">n<sub>1</sub>n<sub>2</sub></span></span></span>
+<p>演算设定 <span class="math">n<sub>1</sub>=n<sub>2</sub>=35</span>、<span class="math">U=420</span>，则 <span class="math">r<sub>rb</sub>=1-<span class="frac"><span class="frac-num">840</span><span class="frac-den">1225</span></span>≈0.31</span>，属中等偏小。<strong><span class="math">p=0.03</span> 与 <span class="math">r=0.31</span> 一起读，才是完整的句子</strong>：差异真实存在，但不大。</p>
+<p>秩方法还有两个细节常被漏掉。一是<strong>并列值</strong>：等级资料大量并列（「有效」几十人同分），秩要和取平均秩、方差要校正，否则 <span class="math">p</span> 偏小；软件默认的处理未必一致，方法里应写明。二是<strong>小样本</strong>：<span class="math">n&amp;lt;10</span> 时正态近似的 <span class="math">p</span> 不可靠，须用精确检验。这两条不加，同一个数据集上的 <span class="math">p</span> 可以差出一个数量级。</p></div></div>
+  <div class="slide-foot"><span>6 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、什么时候必须换秩</div>
+                <div class="compact"><p>秩检验的「位置」到底指什么，要说到能被解释。Mann-Whitney 的 <span class="math">U</span> 与一个概率直接相关：随机取一个甲组观测与一个乙组观测，甲大于乙的概率是 <span class="math">P(X&amp;gt;Y)=U/(n<sub>1</sub>n<sub>2</sub>)</span>。演算设定 <span class="math">U=420</span>、<span class="math">n<sub>1</sub>n<sub>2</sub>=1225</span>，则 <span class="math">P(X&amp;gt;Y)≈0.343</span>——若两组没有差异，这个概率应当是 0.5。它比 <span class="math">p</span> 值更接近临床语言：「从甲组随机抽一人、乙组随机抽一人，甲的症状积分更高的概率只有 34%」，读者一听就懂方向与幅度。报告里给这个数，比只给 <span class="math">p</span> 更有说服力。</p>
+<p>Hodges-Lehmann 估计要配区间一起报。它是「所有跨组配对差的中位数」，演算设定为 1.0 分，95% CI 为 0–2：下界刚好碰到 0，说明「完全无差异」仍在可信范围内，只是比较边缘。这正是 <span class="math">p=0.03</span> 与「中位数差 1 分」并列时该有的样子——显著，但脆弱。若读者只看 <span class="math">p</span>，会以为结论很稳；看到区间下界贴着 0，才知道它有多依赖这批样本。</p></div></div>
+  <div class="slide-foot"><span>7 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、什么时候必须换秩</div>
+                <div class="compact"><p>配对秩检验（Wilcoxon 符号秩）与独立秩检验（Mann-Whitney）不能互换。前者用的是每人的差值，<span class="math">H<sub>0</sub></span> 是「差值的中位数为 0」；后者用的是两组观测的秩，<span class="math">H<sub>0</sub></span> 是「两组分布相同」。把配对数据当独立，会丢掉「同一个人」这条信息，<span class="math">p</span> 变大；把独立数据当配对，会凭空造出相关性，<span class="math">p</span> 变小。设计决定检验，不是数据「看起来像」什么决定检验。</p>
+<p>秩方法对<strong>方差不齐</strong>很敏感，这一点与直觉相反。很多人以为「非参数」就等于「什么分布都能用」，其实 Mann-Whitney 在两组形状差异很大时，显著的来源可能不是位置，而是形状（一组更分散）。此时 <span class="math">P(X&amp;gt;Y)</span> 仍然可算，但它不再是一个干净的「谁更高」的度量。稳妥做法是先画两组分布图：形状相近，报位置移动；形状差得远，只报「分布不同」，并说明差在哪（位置、散布、尾部）。</p></div></div>
+  <div class="slide-foot"><span>8 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、什么时候必须换秩</div>
+                <div class="compact"><p>样本量对秩检验的影响也要算。秩检验的渐近相对效率在正态数据上约为 0.95（相对 <span class="math">t</span> 检验），即样本量要多约 5% 才能达到同样的把握度；在重尾或强偏态数据上，它反而可能超过 <span class="math">t</span> 检验。所以「换秩会损失效能」这句话只在正态数据上成立，在中医常见的偏态等级数据上，换秩往往是<strong>省样本</strong>而不是费样本。</p>
+<p>多组秩比较（Kruskal-Wallis）显著后，事后要做 Dunn 检验并校正多重性；两两做 Mann-Whitney 再各自报 <span class="math">p</span>，与两两做 <span class="math">t</span> 是同一个错误。层数多时，把「某一对显著」当成结论，几乎必然高估。<strong>秩方法换掉的是分布假设，不是多重比较的纪律</strong>。</p></div></div>
+  <div class="slide-foot"><span>9 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、什么时候必须换秩</div>
+                <div class="compact"><p>等级资料的编码方式会直接改变秩次。证候积分若按 0、1、2、3 赋分，秩次就是这四档的排序；若按「无、轻、中、重」直接排，结果相同。但若把「轻」拆成「轻偏中」与「中偏轻」两档，秩次就变了，<span class="math">p</span> 也随之变。<strong>编码不是数据录入的细节，它决定了检验在比较什么</strong>。报告里要给出分级标准与赋值表，让读者能判断这个排序是否合理。</p>
+<p>符号秩检验还有一个前提常被漏掉：差值的分布要<strong>近似对称</strong>。若差值大量集中在 0 附近、少数极端正值，符号秩的 <span class="math">p</span> 会偏小；此时可以改用符号检验（只看正负号，不看大小），它更稳但效能更低。两者的选择要看差值分布：对称用符号秩，强不对称用符号检验，或直接报中位数差与区间。</p></div></div>
+  <div class="slide-foot"><span>10 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">一、什么时候必须换秩</div>
+                <div class="compact"><p>秩方法处理<strong>缺失</strong>的方式也要写清。配对秩检验要求每对都有两个观测，缺一个就整对删掉；这会把「只测了一次」的患者排除，若排除与病情相关，结论就有偏。可行的替代是用混合模型（把缺失当作随机缺失下的不完全观测），或在敏感性分析里比较「完整对」与「全部可用」的结论差异。<strong>删掉一对与删掉一个人，在随访研究里不是同一件事</strong>。</p></div></div>
+  <div class="slide-foot"><span>11 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、相关：三种系数，三个不同的问题</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>系数</th><th>度量</th><th>前提</th><th>何时选它</th></tr></thead><tbody><tr><td>Pearson <span class="math">r</span></td><td>线性关系强度</td><td>近似双变量正态、无强影响点</td><td>两变量都连续且大致对称</td></tr><tr><td>Spearman <span class="math">ρ</span></td><td>单调关系（秩）</td><td>只需可排序</td><td>等级资料、偏态、有离群</td></tr><tr><td>Kendall <span class="math">τ</span></td><td>一致对比例</td><td>同上，小样本更稳</td><td><span class="math">n&amp;lt;30</span> 或有大量并列</td></tr></tbody></table></div>
+<p>三者不一致本身就是信息。演算设定年龄与病程：Pearson <span class="math">r=0.62</span>，Spearman <span class="math">ρ=0.41</span>。差这么多，通常意味着关系不线性（比如 40 岁前无关联、之后陡升），或有几个高杠杆点。此时正确动作是画散点，而不是挑一个系数报上去。</p></div></div>
+  <div class="slide-foot"><span>12 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、相关：三种系数，三个不同的问题</div>
+                <div class="compact dense"><p><span class="math">r</span> 的区间要用 Fisher <span class="math">z</span> 变换：<span class="math">z=<span class="math-op">artanh</span>r</span>，<span class="math">SE=1/<span class="math-sqrt">√</span><span class="math-line">n-3</span></span>，再反变换。演算设定 <span class="math">r=0.62</span>、<span class="math">n=120</span>：<span class="math">z=0.725</span>，<span class="math">SE=0.0925</span>，<span class="math">z</span> 的 95% CI 为 <span class="math">[0.544, 0.906]</span>，反变换得 <span class="math">r∈[0.496, 0.720]</span>。<strong><span class="math">r=0.62</span> 的精度是 ±0.11，不是 ±0.01</strong>。</p>
+<p>三个陷阱：<strong>范围限制</strong>（只招 20–40 岁患者，<span class="math">r</span> 会被压低，不能外推到全年龄）；<strong>生态相关</strong>（省级层面的「中医资源」与「人均寿命」相关，不代表个体层面成立）；<strong>相关不是因果</strong>（<span class="math">r</span> 对称，因果不对称）。</p>
+<p>若两个变量都受第三个变量影响，还要看偏相关：</p>
+<span class="math-block">r<sub>xy· z</sub>=<span class="frac"><span class="frac-num">r<sub>xy</sub>-r<sub>xz</sub>r<sub>yz</sub></span><span class="frac-den"><span class="math-sqrt">√</span><span class="math-line">(1-r<sub>xz</sub><sup>2</sup>)(1-r<sub>yz</sub><sup>2</sup>)</span></span></span></span></div></div>
+  <div class="slide-foot"><span>13 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、相关：三种系数，三个不同的问题</div>
+                <div class="compact"><p>演算设定年龄与证候积分 <span class="math">r=0.45</span>，控制病程后偏相关降到 0.18——大半关联其实是病程带来的。偏相关只能做<strong>线性</strong>调整，非线性混杂仍会从缝里漏过去。</p>
+<p>三种系数的选择，本质上是选择「你愿意假设什么」。Pearson 假设线性、双变量正态、等方差；Spearman 只假设单调，把值换成秩；Kendall 只比较「对子是否同序」，对并列与小样本更稳。假设越少，解释力越弱：Spearman 的 <span class="math">ρ=0.41</span> 不能说「年龄每增一岁，积分增多少」，它只说「排序一致性中等」。若研究问题需要「每单位变化多少」，就必须回到回归，而不是相关系数。</p></div></div>
+  <div class="slide-foot"><span>14 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、相关：三种系数，三个不同的问题</div>
+                <div class="compact"><p>相关系数的显著性检验与区间估计是两件事。<span class="math">r=0.18</span>、<span class="math">n=500</span> 时 <span class="math">p&amp;lt;0.001</span>，但 <span class="math">r<sup>2</sup>=0.032</span> 说明只解释了 3% 的变异；<span class="math">r=0.62</span>、<span class="math">n=12</span> 时 <span class="math">p</span> 可能只有 0.03，区间却宽到 <span class="math">[0.06,0.89]</span>。<strong>样本量决定「能不能说不是零」，<span class="math">r</span> 的大小决定「值不值得说」</strong>。两件事都报，读者才能自己判断。</p>
+<p><strong>组内相关系数</strong>（ICC）是相关系数的一个特殊版本，用于「同一批对象被多次测量」的情形：两位医生对同一批舌图的评分、同一患者两次重复测量。ICC 回答的是「测量之间的一致性」，它的值依赖「对象间变异」与「测量误差」的比例——对象本身差异大时，ICC 会显得高，即使测量误差不小。报告 ICC 时要说明用的是哪一种模型（单向随机、双向随机、双向混合）与是否考虑系统偏移，否则同一个数据集能算出好几个不同的 ICC。</p></div></div>
+  <div class="slide-foot"><span>15 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">二、相关：三种系数，三个不同的问题</div>
+                <div class="compact"><p>相关与<strong>一致性</strong>不是一回事。两台设备测同一批样本，<span class="math">r=0.98</span> 可能只是因为样本跨度大（从 10 到 90），而两台设备在中间段可能一个高 5、一个低 5——相关性高，一致性差。判断一致性要用 Bland-Altman 图：横轴为两法均值，纵轴为差值，看差值的均数（系统偏移）与 95% 一致性界限（随机误差）。<strong>相关性回答「是否同向变化」，一致性回答「能不能互换使用」</strong>，临床要的通常是后者。</p></div></div>
+  <div class="slide-foot"><span>16 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">二、相关：三种系数，三个不同的问题</div>
+                <div class="compact"><p>分类变量的一致用 Cohen's <span class="math">κ</span>：<span class="math">κ=(P<sub>o</sub>-P<sub>e</sub>)/(1-P<sub>e</sub>)</span>，<span class="math">P<sub>o</sub></span> 是实际一致率，<span class="math">P<sub>e</sub></span> 是偶然一致率。<span class="math">κ=0</span> 表示「与随机无异」，<span class="math">κ=1</span> 表示完全一致；经验分级是 <span class="math">&amp;lt;0.40</span> 差、0.40–0.60 中等、<span class="math">&amp;gt;0.60</span> 好。它的一个著名问题是<strong> prevalence 效应</strong>：当两类比例极不平衡（比如 95% 是「无」），即使一致率很高，<span class="math">κ</span> 也会被压低。报告时要同时给实际一致率与各类比例，否则读者会误判。</p>
+<p>偏相关还有一条边界：它只能控制<strong>已测量且线性进入</strong>的变量。若混杂是非线性的（比如只在老年段起作用），线性偏相关调不干净；若混杂未测量，偏相关更是无能为力。所以「控制了 X 之后相关降到 0.18」这句话，只能读成「X 解释了大部分线性关联」，不能读成「X 就是全部原因」。</p></div></div>
+  <div class="slide-foot"><span>17 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">二、相关：三种系数，三个不同的问题</div>
+                <div class="compact"><p>相关矩阵还要小心<strong>多重比较</strong>。十个变量两两相关就是 45 个系数，按 0.05 会有两三个「显著」纯属偶然。探索性分析可以用 BH 控制 FDR，确证性分析要预先指定关心的几对。把 45 个系数里最显著的那个拿出来讲故事，与从 45 个亚组里挑一个显著的，是同一种错误。</p>
+<p>样本量对相关系数的精度影响很大。要在 95% 水平上把 <span class="math">r</span> 的区间宽控制在 0.2 以内，样本量通常要 200 以上；<span class="math">n&amp;lt;50</span> 时，<span class="math">r</span> 的区间宽常常超过 0.4。这意味着小样本研究里「<span class="math">r=0.5</span>」与「<span class="math">r=0.7</span>」可能根本无法区分。报告相关时，样本量与区间必须同时给；只给一个系数，读者无法判断它有多稳。</p></div></div>
+  <div class="slide-foot"><span>18 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">二、相关：三种系数，三个不同的问题</div>
+                <div class="compact"><p>Spearman 还有一个细节：<strong>并列秩的处理</strong>。等级资料大量并列时，Spearman 与 Pearson 都要求对并列取平均秩，否则系数会偏高。Kendall 的 tau-b 版本专门校正并列，在等级资料上更稳妥；tau-a 不校正并列，只适合无并列的连续数据。软件里默认给的是哪一个，报告里要写明——同一个数据集上 tau-a 与 tau-b 能差 0.05 以上。</p>
+<p>相关矩阵的呈现也有讲究。上三角放系数、下三角放 <span class="math">p</span> 值，是最省地方的写法；但读者容易把「<span class="math">p&amp;lt;0.05</span>」误读成「关系强」。更好的做法是系数用颜色深浅表示、不显著的空着或打叉，并在图注里写清「颜色只表示强度，不表示因果」。变量多时，按聚类顺序重排行列，相关的块状结构会自己浮现出来，比逐格读数字快得多。</p></div></div>
+  <div class="slide-foot"><span>19 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">三、直线回归：有方向的关联</div>
+                <div class="compact dense"><span class="math-block"><span class="math-hat"> </span>y=a+bx,   b=<span class="frac"><span class="frac-num">∑(x<sub>i</sub>-<span class="math-line"> </span>x)(y<sub>i</sub>-<span class="math-line"> </span>y)</span><span class="frac-den">∑(x<sub>i</sub>-<span class="math-line"> </span>x)<sup>2</sup></span></span></span>
+<p><span class="math">b</span> 的解释必须带单位：<strong><span class="math">x</span> 每增加 1 个单位，<span class="math">y</span> 平均变化 <span class="math">b</span> 个单位，其余条件不变</strong>。演算设定剂量与积分改善：<span class="math">b=0.35</span> 分/g，截距 1.2，<span class="math">R<sup>2</sup>=0.18</span>。这句话的意思是每多 1 g 平均多改善 0.35 分，而 <span class="math">R<sup>2</sup>=0.18</span> 说明个体差异极大——用它做个体预测会错得很难看，用它说明「存在剂量-效应方向」则成立。</p>
+<p>回归与相关常被混为一谈，区别有三：回归有方向（<span class="math">x</span> 预测 <span class="math">y</span>，假设 <span class="math">x</span> 测量无误）；回归给出可外推的函数形式（因而也带来外推风险）；回归的残差必须查。</p>
+<p>残差图要看三种病态：<strong>喇叭形</strong>（方差随拟合值增大，需变换或稳健标准误）、<strong>弯曲</strong>（漏了二次项或该用非线性）、<strong>孤立高点</strong>（一个点决定整条线，删掉后斜率翻倍）。不看残差就报 <span class="math">b</span>，等于没做回归。</p></div></div>
+  <div class="slide-foot"><span>20 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">三、直线回归：有方向的关联</div>
+                <div class="compact"><p>关系不线性时，硬套直线会得出「无关联」的假结论。先看散点，若呈 U 形或阈值形，可加二次项或限制性立方样条（RCS），用 3–5 个节点拟合曲线，再把曲线拐点与临床阈值对上。样条的自由度不能随手加：节点越多越贴合数据，也越容易过拟合，报告时须给出节点位置与选择依据。</p>
+<p>影响点要用指标找，不靠眼看。Cook 距离大于 1、或杠杆值超过 <span class="math">2p/n</span> 的观测，值得逐个核对原始记录。处理原则是<strong>核对而不是删除</strong>：真实的极端病例应当保留，并在敏感性分析里报告「去掉它结论是否改变」；只有确认录入错误才改。删掉一个真实的重症病例让 <span class="math">R<sup>2</sup></span> 变好看，那是数据操纵，不是清洗。</p></div></div>
+  <div class="slide-foot"><span>21 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">三、直线回归：有方向的关联</div>
+                <div class="compact"><p>回归的<strong>测量误差</strong>常被忽略。若自变量 <span class="math">x</span> 测得不准（剂量按「约」记录、证候积分由不同医生评），斜率会被系统性拉向 0，这叫回归稀释。稀释的程度取决于测量误差相对于个体间变异的比例：误差越大，斜率越接近 0，<span class="math">R<sup>2</sup></span> 也越低。此时「剂量与疗效无关」的结论可能是假的——不是没关系，是被测量误差抹平了。可行的补救是重复测量取均值、或用测量误差模型校正，但都不能凭空恢复信息。</p>
+<p>多元回归里还要看<strong>共线性</strong>与<strong>交互</strong>。两个高度相关的自变量同时进入模型，各自的系数会变得不稳定，符号甚至翻转；诊断看方差膨胀因子（VIF），处理是删冗余或做降维。交互项则回答「效应是否随另一个变量变化」，必须显式建模并检验，而不是靠分层「看出来」。演算设定：剂量与年龄的交互项显著，说明剂量效应在老年组更弱——这个信息在只有主效应的模型里完全看不到。</p></div></div>
+  <div class="slide-foot"><span>22 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">三、直线回归：有方向的关联</div>
+                <div class="compact"><p><span class="math">R<sup>2</sup></span> 的解释要克制。它衡量「模型解释了 <span class="math">y</span> 多少变异」，不衡量「模型对不对」；<span class="math">R<sup>2</sup></span> 高可能是过拟合（变量多、样本少），<span class="math">R<sup>2</sup></span> 低也可能是真实关系弱。比较模型时用调整 <span class="math">R<sup>2</sup></span> 或信息准则，并在独立数据上验证。<strong>一个 <span class="math">R<sup>2</sup>=0.18</span> 的模型仍然可以揭示方向，但它不能用来预测个体</strong>——这两句话必须同时说，否则读者会把「有统计学意义」误读成「有临床用处」。</p>
+<p>外推的边界由数据范围决定。剂量只观测到 10–30 g，就不能预测 60 g 的效应；年龄只招到 70 岁，就不能说「对高龄同样有效」。外推不是绝对禁止，而是需要额外的假设与证据；写进讨论时，要说明「超出观测范围的部分是推断，不是观测」。<strong>回归线在两个端点之外，是一条没有数据支撑的直线</strong>。</p></div></div>
+  <div class="slide-foot"><span>23 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">三、直线回归：有方向的关联</div>
+                <div class="compact"><p>最后是<strong>模型形式的选择</strong>。线性、对数、样条、分段，各有适用场景；选择依据应当是临床知识与散点形状，而不是「哪个 <span class="math">p</span> 更小」。同一批数据换一种函数形式，斜率与 <span class="math">p</span> 都会变；若结论只在某一种形式下成立，它就不是一个稳健的结论。报告里给出所选形式与理由，并附一个替代形式的敏感性分析，是最低要求。</p>
+<p>回归模型也要做<strong>验证</strong>，不能只在建模数据上报 <span class="math">R<sup>2</sup></span>。内部验证用交叉验证或 Bootstrap，估计「换个样本还能解释多少」；外部验证用另一家医院、另一段时间的数据，看斜率与 <span class="math">R<sup>2</sup></span> 是否还在。演算设定：建模集 <span class="math">R<sup>2</sup>=0.18</span>，十折交叉验证的预测 <span class="math">R<sup>2</sup></span> 降到 0.11，说明有 0.07 是拟合噪声。<strong>表观 <span class="math">R<sup>2</sup></span> 与验证 <span class="math">R<sup>2</sup></span> 的差，就是过拟合的价格</strong>，这个差要在报告里写出来，而不是只报好看的那个。</p></div></div>
+  <div class="slide-foot"><span>24 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">三、直线回归：有方向的关联</div>
+                <div class="compact"><p>线性模型的「线性」指的是<strong>参数线性</strong>，不是变量线性。<span class="math">y=β<sub>0</sub>+β<sub>1</sub>x+β<sub>2</sub>x<sup>2</sup></span> 仍然是线性模型，因为对系数是线性的；这一点常被混淆，导致有人以为「加了平方项就不是线性回归」。真正的非线性模型（如指数增长、S 形曲线）需要非线性最小二乘或广义线性模型，参数解释与推断方式都不同。选哪种，取决于临床假设的形状，而不是软件里哪个按钮更顺手。</p>
+<p>模型比较不能只看 <span class="math">p</span> 值。嵌套模型用似然比检验，非嵌套模型用 AIC／BIC，预测导向的比较用交叉验证误差。三者回答的问题不同：似然比问「多出来的项是否显著」，AIC 问「拟合与复杂度的权衡」，交叉验证问「在新数据上表现如何」。把「加了变量后 <span class="math">p&amp;lt;0.05</span>」当成「模型更好」，是把「显著」当成了「有用」。<strong>一个显著但预测力没有提升的变量，可能只是把噪声拟合得更像</strong>。</p></div></div>
+  <div class="slide-foot"><span>25 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、关联规则：三个数缺一不可</div>
+                <div class="compact"><p>方剂数据最自然的分析是频繁项集。三个量定义如下，其中 <span class="math">A</span>、<span class="math">B</span> 是药味集合：</p>
+<span class="math-block"><span class="math-text">sup</span>(A→ B)=P(A∩ B),  <span class="math-text">conf</span>=<span class="frac"><span class="frac-num">P(A∩ B)</span><span class="frac-den">P(A)</span></span>,  <span class="math-text">lift</span>=<span class="frac"><span class="frac-num">P(B∣ A)</span><span class="frac-den">P(B)</span></span></span>
+<div class="table-wrap"><table><thead><tr><th>规则</th><th>支持度</th><th>置信度</th><th><span class="math">P(B)</span></th><th>提升度</th><th>判断</th></tr></thead><tbody><tr><td>{黄芪, 当归} → {川芎}</td><td>3.2%</td><td>61%</td><td>47%</td><td>1.30</td><td>弱正关联</td></tr><tr><td>{陈皮, 半夏} → {茯苓}</td><td>2.4%</td><td>58%</td><td>31%</td><td>1.87</td><td>有信息</td></tr><tr><td>{甘草} → {茯苓}</td><td>22.0%</td><td>32%</td><td>31%</td><td>1.03</td><td>无信息</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>26 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">四、关联规则：三个数缺一不可</div>
+                <div class="compact"><p>第三行是这类分析最常见的假发现：置信度 32% 看着不低，但茯苓本来就出现在 31% 的方里，条件几乎没带来任何新信息。<strong>提升度 1 就是「独立」，低于 1 是「互斥」</strong>。所以筛选规则的正确顺序是：先卡支持度（保证不是偶然），再卡提升度（保证有信息），最后才看置信度（保证方向强度）。</p>
+<p>Apriori 的机制值得知道一句：它先按支持度剪枝（一个项集不频繁，它的任何超集也必不频繁），再逐层生成候选。这带来两个实际后果：<strong>支持度阈值一调，规则集就完全换一批</strong>；<strong>长规则天然稀少</strong>，因为多一味药，支持度就掉一个量级。所以「四味以上的配伍规律」在数据里常挖不出来，不是它不存在，是支持度撑不住。FP-growth 只是换了数据结构，这个约束没变。</p>
+<p>「频次比」是同一件事的另一种写法：某药对的实际同现次数除以按边际频率算出的期望次数，等价于 lift 乘以样本量。方剂学文献里叫「同现比」或「关联强度」，数值上就是 lift。</p></div></div>
+  <div class="slide-foot"><span>27 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">四、关联规则：三个数缺一不可</div>
+                <div class="compact"><p>还有两个坑。其一，<strong>方向不对称而 lift 对称</strong>：{陈皮, 半夏} → {茯苓} 与反向的 lift 相同，但置信度不同；谈「配伍」必须说清谁在前。其二，<strong>多重检验</strong>：10,000 条候选规则里，按 <span class="math">α=0.05</span> 会有 500 条「显著」，全是噪声。做法是给 lift 设下限（如 1.2）再用置换检验定临界值，或直接报 FDR 校正后的 <span class="math">q</span> 值。</p>
+<p>规则也要留验证集。在挖掘集里成立的规则，换一批处方常掉一半：演算设定 lift 1.87 的药对，在同期另一家医院的处方集里只剩 1.21。这与模型过拟合同源——规则是在这批医生的用药习惯里长出来的，换一批人就换了习惯。<strong>没有外部验证的关联规则，只能算假设清单</strong>。</p></div></div>
+  <div class="slide-foot"><span>28 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">四、关联规则：三个数缺一不可</div>
+                <div class="compact"><p>支持度的分母要写清。同样是「支持度 3.2%」，分母是全部处方、还是含该药对的处方、还是某科室的处方，含义完全不同。方剂研究常用的分母是「同一批处方的总数」，但若把丸散膏丹与汤剂混在一起，支持度会被剂型构成左右。工程上的做法是先按剂型、科室、年代分层，再在层内挖规则，最后看规则是否在各层都成立。<strong>一个只在汤剂里成立的规则，写成「用药规律」就过宽了</strong>。</p>
+<p>置信度的方向性还带来一个解释陷阱：<span class="math">A→ B</span> 的置信度高，不代表「用 A 就该加 B」。它只说明「用了 A 的方里，多数也用了 B」；医生可能因为同一个证、同一个症状而同时选用两者，二者是「同因共现」，不是「因果配伍」。要谈「加 B 能增强 A」，需要剂量-效应、实验或临床证据，处方共现数据给不了。<strong>关联规则发现的是「一起出现」，不是「应该一起用」</strong>。</p></div></div>
+  <div class="slide-foot"><span>29 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">四、关联规则：三个数缺一不可</div>
+                <div class="compact"><p>负关联也值得看，但更容易误读。lift 明显小于 1 说明两味药很少同时出现，可能是配伍禁忌，也可能只是「一寒一热、不同证型」的自然分流。区分办法是看分层：若在同一证型内仍负关联，才更像「有意避免」；若只在总库负关联、分层后消失，那是证型构成造成的。<strong>负关联的第一解释永远是「人群分层」，不是「配伍禁忌」</strong>。</p>
+<p>规则的稳定性要用重抽样检验。把处方集 Bootstrap 重抽 200 次，看每条规则的 lift 分布：若 95% 区间跨过 1，这条规则就不稳。演算设定：lift 1.87 的药对，重抽样区间为 1.42–2.31，稳；lift 1.30 的那条，区间 0.98–1.72，跨过 1，不能作为结论。<strong>点估计好看不等于规则可靠，区间才是可靠性的度量</strong>。</p></div></div>
+  <div class="slide-foot"><span>30 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">五、把「相关」写成可检验的假设</div>
+                <div class="compact dense"><p>一条从数据到结论的可靠路径是四步，跳步就会出错：</p>
+<ol><li><strong>画散点</strong>。先看形状，再定方法；不画图就选系数，等于闭眼挑工具。</li><li><strong>给系数与区间</strong>，并说明用的是哪一种（Pearson／Spearman／Kendall）。</li><li><strong>分层或调整</strong>。按可能的混杂因素分层，看关联是否还在（第 4、6 章）。</li><li><strong>只说方向与强度，不说机制</strong>。除非有设计上的支持，否则「相关」到此为止。</li></ol>
+<p>第 4 步最容易被越过。看到「黄连使用频次与某证型占比高度相关」，直接写成「黄连为治疗该证型主药」，中间跳过了至少三层：处方是医生开的、证型是医生标的、频次受药材供应影响。<strong>数据能证明共现，不能证明该用</strong>。</p>
+<p>还有一件事必须在措辞上守住：把「共现」与「先后」分开。处方数据只有「同时出现在一张方里」，没有时间次序；要谈「先用 A、后用 B」，必须有随访或病程记录。<strong>同一张处方里的两味药，谈不上谁引导谁</strong>——把共现写成序贯，是把横向数据读成了纵向故事。</p></div></div>
+  <div class="slide-foot"><span>31 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">五、把「相关」写成可检验的假设</div>
+                <div class="compact"><p>从相关走到因果，中间至少有四道门。第一道是<strong>时间顺序</strong>：因必须先于果，横断面数据过不了这一关。第二道是<strong>剂量-效应</strong>：暴露越多、结局越明显，比单一对比更有说服力。第三道是<strong>可重复性</strong>：换人群、换中心、换时间，关联还在。第四道是<strong>可解释的机制</strong>：不是「讲一个故事」，而是有实验或生理学证据支持。四道门都过，才配得上「因果」二字；只过一两道，最稳妥的写法仍是「关联」。</p>
+<p>阴性对照是一个便宜又好用的检验。若「某药使用率」与「与它无关的结局」也高度相关，说明这个关联更可能来自医院层面的大环境（比如某院整体疗效好），而不是药本身。演算设定：某药与目标结局 <span class="math">r=0.31</span>，与一个理论上无关的结局 <span class="math">r=0.28</span>——后者不该出现，出现了就说明存在未控制的混杂。<strong>阴性对照的价值，在于它能证伪你自己</strong>。</p></div></div>
+  <div class="slide-foot"><span>32 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">五、把「相关」写成可检验的假设</div>
+                <div class="compact"><p>敏感性分析要针对「最可能翻转结论的那个假设」。相关分析里，最常被挑战的假设是「线性」「无未测量混杂」「样本代表目标人群」。逐条做：换 Spearman 看是否仍显著、控制更多变量看是否衰减、按来源分层看是否一致。三条都稳，结论才稳；有一条翻转，就必须在讨论里写明「结论依赖某假设」。</p>
+<p>预先注册同样适用于观察性相关研究。注册内容不必复杂：要检验哪几对相关、主要结局是什么、打算控制哪些变量、样本量多少。注册的作用不是限制探索，而是把「验证」与「探索」分开——探索出的关联可以写「值得进一步研究」，验证得到的关联才能写「支持某假设」。<strong>没有这条分界，任何相关都能被讲成一个发现</strong>。</p>
+<p>最后是呈现方式。相关系数要配散点图，回归要配残差图，关联规则要给支持度-置信度-提升度三列与稳定性区间。图与数一起给，读者才能判断「这条线是被几个点撑起来的」还是「整片云都同向」。<strong>一个没有散点的相关系数，和一句没有出处的断言，可信度差不多</strong>。</p></div></div>
+  <div class="slide-foot"><span>33 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="33">
+  <div class="slide-inner"><div class="kicker">五、把「相关」写成可检验的假设</div>
+                <div class="compact"><p>还有一条容易被忽略的收尾：<strong>把「这条规则/这个相关能用来做什么」与「不能用来做什么」并列写出</strong>。能用来做假设生成、用来排序候选、用来提示方向；不能用来做临床决策、不能用来断言机制、不能替代验证。两句话并列，读者就不会把探索性结果当成结论使用。<strong>边界写得越具体，结果越不容易被误用</strong>。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>34 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="34">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ul><li>本章数值（35/35 例、<span class="math">U=420</span>、<span class="math">r<sub>rb</sub>=0.31</span>、<span class="math">r=0.62</span> 与 <span class="math">n=120</span> 的 Fisher 区间、<span class="math">b=0.35</span>、<span class="math">R<sup>2</sup>=0.18</span>、三条规则的 sup／conf／lift）均为<strong>演算设定</strong>，不对应任何真实处方库或临床试验。</li><li>关联规则只能发现共现，不能推出配伍禁忌或协同作用；药对结论须经药理、剂量与临床验证，本章不作任何药效判断。</li><li>秩检验在方差不齐时对「位置」的解释受限；Hodges-Lehmann 估计要求分布形状相近。</li><li>回归的外推边界由数据范围决定，超出观测剂量区间的预测没有统计依据，也没有临床依据。</li><li>本章不涉及非线性模型、广义可加模型与网络药理，这些方法在关联分析中各有位置，但都需要独立的设计与验证。</li></ul>
+<p><strong>免责声明：</strong> 本章为医学相关与回归的教学讨论，不构成方剂配伍、剂量或临床用药建议；任何基于处方数据的关联结论都须经专业中药学审读与临床验证后方可使用。</p></div></div>
+  <div class="slide-foot"><span>35 / 36</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="35">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>36 / 36</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

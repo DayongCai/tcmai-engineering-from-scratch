@@ -1,6 +1,6 @@
 {
   "chapter": "05-yanzheng",
-  "slideCount": 39,
+  "slideCount": 40,
   "segmentCount": 13,
   "slides": [
     {
@@ -166,35 +166,40 @@
     {
       "n": 33,
       "segment": 12,
-      "chars": 362
+      "chars": 277
     },
     {
       "n": 34,
       "segment": 12,
-      "chars": 204
+      "chars": 369
     },
     {
       "n": 35,
       "segment": 12,
-      "chars": 398
+      "chars": 79
     },
     {
       "n": 36,
       "segment": 12,
-      "chars": 369
+      "chars": 398
     },
     {
       "n": 37,
       "segment": 12,
-      "chars": 380
+      "chars": 369
     },
     {
       "n": 38,
       "segment": 12,
-      "chars": 368
+      "chars": 380
     },
     {
       "n": 39,
+      "segment": 12,
+      "chars": 368
+    },
+    {
+      "n": 40,
       "segment": 13,
       "chars": 52
     }

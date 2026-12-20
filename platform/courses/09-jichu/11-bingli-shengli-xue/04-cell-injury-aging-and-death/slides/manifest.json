@@ -1,7 +1,7 @@
 {
   "chapter": "04-cell-injury-aging-and-death",
-  "slideCount": 27,
-  "segmentCount": 11,
+  "slideCount": 32,
+  "segmentCount": 13,
   "slides": [
     {
       "n": 1,
@@ -106,36 +106,61 @@
     {
       "n": 21,
       "segment": 9,
-      "chars": 346
+      "chars": 301
     },
     {
       "n": 22,
-      "segment": 9,
-      "chars": 101
+      "segment": 10,
+      "chars": 269
     },
     {
       "n": 23,
-      "segment": 10,
-      "chars": 418
+      "segment": 11,
+      "chars": 375
     },
     {
       "n": 24,
-      "segment": 10,
-      "chars": 384
+      "segment": 11,
+      "chars": 312
     },
     {
       "n": 25,
-      "segment": 10,
-      "chars": 386
+      "segment": 11,
+      "chars": 346
     },
     {
       "n": 26,
-      "segment": 10,
-      "chars": 283
+      "segment": 11,
+      "chars": 101
     },
     {
       "n": 27,
-      "segment": 11,
+      "segment": 12,
+      "chars": 418
+    },
+    {
+      "n": 28,
+      "segment": 12,
+      "chars": 384
+    },
+    {
+      "n": 29,
+      "segment": 12,
+      "chars": 387
+    },
+    {
+      "n": 30,
+      "segment": 12,
+      "chars": 296
+    },
+    {
+      "n": 31,
+      "segment": 12,
+      "chars": 147
+    },
+    {
+      "n": 32,
+      "segment": 13,
       "chars": 52
     }
   ]

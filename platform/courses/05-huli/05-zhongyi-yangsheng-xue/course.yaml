@@ -31,47 +31,47 @@ chapters:
   - slug: 01-jiben-yuanze
     title: 养生的第一判断不是做什么，而是此刻该顺着什么
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 23.15      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.76      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-sishi-yangsheng
     title: 节气不是日历装饰，它决定这一周该加还是该减
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 22.88      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-yinshi-tizhi
     title: 吃什么由体质和当下状态定，不由食物排行榜定
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 22.25      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-qingzhi-yangsheng
     title: 情绪不是要消灭的敌人，是要按时疏通的管道
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 23.72      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.49      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-yundong-gongfa
     title: 功法的效果不在动作多难，在能不能天天做到不受伤
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 22.38      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.83      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-qiju-shuimian
     title: 作息是最便宜的养生手段，也是最难坚持的那一个
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 23.70      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.23      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-zhiweibing-jiankang
     title: 治未病不是多查几项，而是把风险变成可跟踪的条目
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 23.35      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-xiaoguo-celiang
     title: 养生有没有效，要看同一把尺子量了两次
     video: rendered
-    estimate_minutes: 1.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.02      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

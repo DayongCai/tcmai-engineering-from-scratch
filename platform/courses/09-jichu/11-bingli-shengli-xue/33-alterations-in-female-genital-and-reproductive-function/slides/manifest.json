@@ -1,7 +1,7 @@
 {
   "chapter": "33-alterations-in-female-genital-and-reproductive-function",
-  "slideCount": 31,
-  "segmentCount": 10,
+  "slideCount": 32,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -121,41 +121,46 @@
     {
       "n": 24,
       "segment": 8,
-      "chars": 389
+      "chars": 417
     },
     {
       "n": 25,
-      "segment": 8,
-      "chars": 134
+      "segment": 9,
+      "chars": 389
     },
     {
       "n": 26,
       "segment": 9,
-      "chars": 416
+      "chars": 134
     },
     {
       "n": 27,
-      "segment": 9,
-      "chars": 342
+      "segment": 10,
+      "chars": 416
     },
     {
       "n": 28,
-      "segment": 9,
-      "chars": 357
+      "segment": 10,
+      "chars": 342
     },
     {
       "n": 29,
-      "segment": 9,
-      "chars": 361
+      "segment": 10,
+      "chars": 358
     },
     {
       "n": 30,
-      "segment": 9,
-      "chars": 112
+      "segment": 10,
+      "chars": 361
     },
     {
       "n": 31,
       "segment": 10,
+      "chars": 112
+    },
+    {
+      "n": 32,
+      "segment": 11,
       "chars": 52
     }
   ]

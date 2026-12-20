@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 5 章 · 技术与资源检索 · 幻灯片</title>
+<title>第 5 章 · 技术与资源检索：检索能力决定你能看见多少证据 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,201 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 5 章 · 技术与资源检索</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 5 章 · 技术与资源检索：检索能力决定你能看见多少证据</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《卫生信息管理·技术与资源检索》」——教材第5章。本章要回答的是：技术与资源检索：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「君子生非异也，善假于物也。」——《荀子·劝学》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">技术与资源检索：本课第 5 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一位临床药师被问到「某含丹参的中成药与华法林同用有无风险」。她在院内知识库检索「丹参 华法林」，命中 0 条；在中文文献库检索同一组词，命中 214 条，但前 20 条里 13 条是综述、6 条是动物实验；在外文库用「Salvia miltiorrhiza warfarin」检索，命中 8 条，其中 2 条是病例报告。三小时过去，她拿到的是一堆标题，不是一个能回答问题的证据集。问题不在她不会查，而在她没有被教过「检索是一件可以被评估的事」。</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（信息管理的判据是「数据可溯源、标准可对齐、系统可交接」）+ 知识积累（本章 22 单元 32,478 汉字；三辨主 <strong>组织与流程 174</strong>；四位面（章群结构）主 <strong>技术与数据 32478</strong>；引书 <strong>4 部 4 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（临床问题按分钟计，检索结果按年增长，任何一次检索都不可能「查完」）+ 知识积累（信息检索课长期教工具操作、不教评估方法：没有金标准集，就无法知道自己的检索漏了多少、多了多少）。</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、检索式的四个变量</div>
+                <div class="compact dense"><p>任何一次可复现的检索，都由四个变量决定。把这四项写下来，别人才能重跑你的检索；缺一项，结果就不可复核。</p>
+<div class="table-wrap"><table><thead><tr><th>变量</th><th>内容</th><th>常见错误</th></tr></thead><tbody><tr><td>词</td><td>主题词与自由词，含同义词、旧称、拉丁名、商品名</td><td>只用一个俗称</td></tr><tr><td>字段</td><td>题名、摘要、主题词、全文</td><td>全用全文，噪音淹没结果</td></tr><tr><td>逻辑</td><td>AND / OR / NOT 与括号</td><td>NOT 用得太早，砍掉相关文献</td></tr><tr><td>限定</td><td>年限、语种、研究类型、人群</td><td>年限随意设，漏掉经典研究</td></tr></tbody></table></div>
+<p>把临床问题转成检索式，常用 PICO 框架：人群（P）、干预（I）、对照（C）、结局（O）。上面那个问题拆开是：服用华法林的患者（P）、联用含丹参制剂（I）、未联用（C）、出血事件或 INR 波动（O）。拆完就会发现，原检索式缺了 O，也缺了「INR」这个关键自由词——这正是命中率低的直接原因。</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、检索式的四个变量</div>
+                <div class="compact"><p>中医与中药检索还有两个特有难点。其一是<strong>异名同物</strong>：同一味药有正名、别名、地方名、炮制品名、拉丁学名，只查一个名字必然漏。其二是<strong>同名异物</strong>：不同基原共用一名（历史上木通一药即有关木通、川木通之别），只按名称检索会把安全性完全不同的研究混在一起。可行的做法是建一份本地同义词表，检索时自动展开，并把基原作为独立限定条件。</p>
+<p>检索式有三种结构，按问题复杂度选：<strong>块状</strong>（概念块之间用 AND，块内用 OR，最常用）、<strong>金字塔</strong>（先找到一篇已知的关键文献，再反查它的参考文献与施引文献）、<strong>滚雪球</strong>（从核心文献出发沿引用关系扩一圈，再收敛）。块状适合概念明确的临床问题，金字塔适合「只记得有一篇讲某事」的模糊起点，滚雪球适合综述与选题。三种不互斥，一次完整检索通常是滚雪球开局、块状收敛。</p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、检索式的四个变量</div>
+                <div class="compact"><p>合成一例（非实测）：某医师想知道某类中成药与抗凝药联用的出血风险。块状结构拆成三块——药（正名、别名、拉丁名）、抗凝药（通用名、商品名）、结局（出血、凝血指标、住院）。块内 OR，块间 AND；第一轮命中偏多且杂，加一条「排除动物实验」后收敛。整个检索式写下来只有五行，但任何人都能照着重跑，这就是可复现的全部含义。</p></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、查全与查准：两个可以算的数</div>
+                <div class="compact dense"><p>检索质量不是感觉，是两个比率：</p>
+<ul><li><strong>查全率（召回）</strong> = 检出的相关文献 / 全部相关文献</li><li><strong>查准率（精确）</strong> = 检出的相关文献 / 检出的全部文献</li></ul>
+<p>分母「全部相关文献」在真实世界里未知，所以工程上用<strong>金标准集</strong>近似：请专家就同一问题手工确认 30–50 篇必读文献，构成 gold set，然后看你的检索式命中了多少。这个方法便宜、可重复，比争论「感觉查得挺全」有用得多。</p>
+<p>举个可以手算的例子（演算设定）：金标准集 40 篇，检索式 A 命中 52 篇，其中 26 篇属于金标准集，则查全率 65%、查准率 50%。若把「丹参」扩展为「丹参 OR 赤参 OR Salvia miltiorrhiza」，命中升到 96 篇，金标准集覆盖 36 篇，则查全率 90%、查准率 37.5%。这就是典型的取舍：<strong>扩展同义词提高查全、牺牲查准</strong>。做系统评价要偏查全，做快速问答要偏查准，两者不应用同一套检索式。</p>
+<div class="codeblock"><div class="codeblock-lang">js</div><pre><code class="lang-js"></code></pre></div></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、查全与查准：两个可以算的数</div>
+                <div class="compact"><p>// 用 gold set 评估检索式：输入命中集合与金标准集合
+const recall = (hits, gold) =&gt; gold.filter((d) =&gt; hits.includes(d)).length / gold.length;
+const precision = (hits, gold) =&gt; hits.filter((d) =&gt; gold.includes(d)).length / hits.length;</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">
+还有一个常被忽略的指标：**可复现性**。同一检索式隔三个月重跑，结果集应当只增不减（新文献入库），不应无理由减少。若减少，说明数据库订阅、索引或限定条件发生了变化——这在写系统评价的方法学部分时必须交代。</code></pre></div></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、查全与查准：两个可以算的数</div>
+                <div class="compact"><p>可复现的前提是<strong>检索过程留档</strong>：数据库与版本、检索日期、完整检索式、限定条件、命中数、去重后条数、纳入排除的每一步数量。这份记录的价值在半年后显现——当结论被质疑时，能拿出当时到底查了什么。很多机构的「证据检索」无法复核，不是方法错，是只留了结果、没留过程。</p>
+<p>检索还有一个组织层面的问题：谁负责维护检索能力。把检索完全交给个人经验，人员一变动，能力就归零。可行的安排是设一个兼职的「信息专员」角色，负责维护同义词表、金标准集、常用检索式的模板库，并每季度更新一次。这个角色不需要是图书馆学专业出身，需要的是愿意把经验写成可复用的规则。</p></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、查全与查准：两个可以算的数</div>
+                <div class="compact"><p>检索能力要有人负责，否则能力随人走。可行的安排是三件：一份<strong>模板库</strong>（把常用问题的检索式存成模板，含数据库、限定条件、更新日期，新人从模板起步而不是从空白起步）、一个<strong>同义词表</strong>（中医与中药尤其需要，正名、别名、炮制品名、拉丁名一并维护）、一次<strong>季度评估</strong>（用金标准集重跑模板，看查全率是否下降）。三件事都不需要专职人员，但需要一个人每季度花几个小时。</p>
+<p>培训也要区分层次：临床人员学的是「怎么问出一个可检索的问题」，信息专员学的是「怎么把问题变成可复现的检索式」，管理层学的是「怎么判断一份证据检索是否可信」。三层混训，结果是三层都没学会。</p>
+<p>合成一例（非实测）：某院建了模板库，半年后使用率极低。查原因不是模板不好，是模板放在内网的一个共享目录里，没有入口。把模板挂到病历系统的知识面板上，使用率立刻上来——检索能力的第一道门槛从来不是方法，是「点得到」。</p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、查全与查准：两个可以算的数</div>
+                <div class="compact"><p>两个比率要一起看。查全率与查准率此消彼长，单看一个容易被误导；常用的综合写法是二者的调和平均，只有两者都高时它才高。工程上更实用的一条是：<strong>先定用途，再定偏向</strong>——系统评价以查全优先，快速问答以查准优先，两者的检索式不应混用。</p>
+<p>「相关」由谁判定也必须写清。同一批命中，两位评价者各自判断，不一致的比例可能很高。可行做法是双人独立判定、不一致的讨论后由第三人裁决，并记录一致程度；判定标准事先写成一句话，例如「报告了目标结局且有可提取数据」。标准越含糊，查准率越不可信。</p>
+<p>检索记录还要记一个常被忽略的字段：<strong>数据库版本与检索日期</strong>。同一检索式在不同日期重跑，结果集不同，这不是方法错，是数据库在更新。写方法学部分时必须交代，否则复核者会认为原始结果有误。</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、查全与查准：两个可以算的数</div>
+                <div class="compact"><p>检索留档的模板要有固定字段，缺一个就无法复核：数据库名与访问方式、检索日期与执行人、完整检索式（含括号与限定）、命中数、去重后条数、纳入与排除各多少条、最终纳入清单。字段不多，但每次都要填全——写系统评价时，这一页纸就是方法学的全部证据。</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、院内资源：先组织，再检索</div>
+                <div class="compact"><p>医院里的知识资源通常有五类：诊疗指南与专家共识、临床路径、处方集与药品说明书、检验手册与参考区间、病历与医案。它们的共同问题不是缺，而是<strong>散且版本不明</strong>。</p>
+<p>组织的最低要求是三件事：<strong>统一入口</strong>（一个检索框能覆盖多源，而不是让用户记住五个系统）、<strong>元数据</strong>（标题、发布机构、版本、生效日期、适用人群）、<strong>版本可见</strong>（检索结果里直接显示「2023 版，已被 2025 版替代」）。第三件最重要：临床最怕的不是查不到，是查到一份已经废止的推荐。</p>
+<p>知识组织还有一层结构工作——把「概念」从「文献」里拆出来。指南里的一条推荐、说明书里的一条禁忌、路径里的一个节点，都是可独立引用、可独立更新的知识单元。拆出来的好处是能精确回答「这条建议出自哪里、什么时候生效」；不拆的后果是所有更新都只能整篇替换，实际结果是没人更新。</p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、院内资源：先组织，再检索</div>
+                <div class="compact dense"><p>中医文献资源还有其特殊性：古籍的版本差异、异体字、通假字、无名方，使全文检索的召回天然偏低。可行的补救是双轨——原文库保留影印与校勘本，检索层加异体字归一与方名别名表；不要指望一个通用分词器能处理「㵴」「鞕」这类字。</p>
+<p>知识单元的粒度按「会不会被单独更新」来切。一条推荐、一条禁忌、一个路径节点、一条剂量上限，各自会被单独修订，就该各自成为单元；一整章「用药原则」通常不会单独改，切成单元反而增加维护成本。判断方法很直接：过去两年里，这条内容被单独修改过吗？改过，就该独立。</p>
+<p>版本要有三种状态，缺一种就会乱：<strong>草稿</strong>（内部可见，不得临床引用）、<strong>生效</strong>（可引用，带生效日期）、<strong>废止</strong>（保留可查，明确标注被谁替代）。多数机构的资源只区分「有」和「没有」，于是废止的推荐仍被引用，且无法证明它是何时废止的。</p>
+<p>检索结果页要显示状态，而不是只在详情页显示。临床在列表页做决定，把状态藏在二级页面，等于没有提示。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、院内资源：先组织，再检索</div>
+                <div class="compact"><p>院内知识库有三种形态，成熟度递增：<strong>文档库</strong>（存 PDF 与链接，可全文检索，但无法结构化统计）、<strong>结构化库</strong>（按知识单元组织，带出处、版本、适用人群，可精确引用）、<strong>规则化库</strong>（把可判定的知识写成规则，接入工作流，可触发提醒）。多数机构停在第一种，原因不是技术，是没人愿意把文档拆成单元——拆解是纯人力活，且短期看不到产出。</p>
+<p>升级路径要按用途选，不必一步到位：只用于查阅的，做到结构化库即可；要支持质控与提醒的，才需要规则化。把文档库直接做成规则库，最常见的后果是规则没人维护，一年后失效一半。</p>
+<p>还有一个组织层的判据：知识库有没有「谁负责更新」这一行。没有这一行的知识库，更新靠热心，三五年后一定过期；有这一行，哪怕更新很慢，至少过期是可知的。</p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、院内资源：先组织，再检索</div>
+                <div class="compact"><p>资源之间也会冲突，冲突要有裁决顺序。指南与临床路径不一致时，以指南为知识依据、以路径为执行方案，路径偏离要有记录；说明书与专家共识不一致时，以说明书的法律地位为准，共识作为解释参考。顺序事先定好，临床遇到冲突才不用每次请示；顺序不定，同一冲突在不同科室会有不同处理，数据也就不可比。</p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、技术选型：先划责任边界，再谈先进</div>
+                <div class="compact"><p>云与大数据的选型，管理上先要回答一个问题：<strong>哪些责任随服务一起转移，哪些永远在自己身上</strong>。</p>
+<div class="table-wrap"><table><thead><tr><th>模式</th><th>厂商管</th><th>自己管</th><th>医疗场景的常见误判</th></tr></thead><tbody><tr><td>IaaS</td><td>机房、硬件、虚拟化</td><td>系统、补丁、数据、备份</td><td>以为买了云就不用运维</td></tr><tr><td>PaaS</td><td>运行时、中间件</td><td>应用、配置、数据</td><td>以为数据自动合规</td></tr><tr><td>SaaS</td><td>应用与升级</td><td>账号、权限、数据内容、导出</td><td>以为厂商负责隐私</td></tr></tbody></table></div>
+<p>无论哪种模式，<strong>数据分级、访问授权、导出管控、审计留痕</strong>四项永远在机构自己身上。SaaS 病历系统最容易出的问题不是宕机，而是「谁能导出」没约定：厂商运维人员为了排障要库权限，医院为了省事给了常设账号，导出行为无人审。合同里要写清：运维访问须审批、须留痕、须最小化，且不得将数据带出约定地域。</p></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、技术选型：先划责任边界，再谈先进</div>
+                <div class="compact dense"><p>技术选型还有四个管理判据，比参数表有用：<strong>总拥有成本</strong>（含接口改造、培训、运维人力，通常许可费只占三成）、<strong>退出成本</strong>（数据能否完整导出、格式是否开放、迁移要多久）、<strong>接口开放度</strong>（是否有文档、是否限流、是否收费）、<strong>厂商存续风险</strong>（小厂商的产品在三年后是否还有人维护）。</p>
+<p>选型可以用一张评分卡把争论变成算术：把判据分成四组（功能匹配、集成能力、总成本、厂商可持续性），各给权重，逐项打分。权重必须在打分之前定，且由业务、信息、财务三方共同确认——先打分再调权重，结论一定是预设的那个。</p>
+<p>评分卡的价值不在分数，而在它强制把「功能匹配」拆成可验证的条目：某功能是「有」还是「能配」，是「标准功能」还是「定制开发」，定制要不要额外付费、升级时会不会丢。四项一问，报价单上没写的成本就浮出来了。</p>
+<p>还有一个反向判据：如果某厂商每一项都接近满分，多半是评分项写得太笼统。真实的系统都有短板；写不出短板的评分卡，是没写到那一层。</p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、技术选型：先划责任边界，再谈先进</div>
+                <div class="compact"><p>云服务选型要把「退出」当验收项，而不是当备用条款。可验收的退出演练有四步：导出全量数据（含附件与历史版本）、在本地导入并校验行数与关键字段、验证报表与查询可复现、记录耗时与人力。四步走不通，说明这份数据并不真正属于机构；合同里写着「数据归机构」也没有用。</p>
+<p>退出演练的另一个作用是把隐含依赖暴露出来。典型隐含依赖有三：厂商的字典与模板、厂商的接口约定、厂商的运维脚本。三样若没有替代方案，迁移就不是「导出再导入」，而是重新实施一遍。</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、大数据与 AI：能力边界写在数据里</div>
+                <div class="compact"><p>医院说「上大数据」，实际要解决的通常是三类问题：多源数据的整合查询、时序指标的监测、以及基于历史数据的预测。三类的技术路径不同，混在一个平台里往往哪类都做不好。</p>
+<p>批处理适合日结报表与历史分析，流处理适合危急值、院感预警这类分钟级场景。选错模式的表现很典型：用批处理做实时预警，延迟两小时，临床不用；用流处理做年度报表，资源浪费且难维护。</p>
+<p>AI 在医学信息场景里目前较稳的用法是<strong>辅助检索与辅助书写</strong>，较不稳的是<strong>直接给结论</strong>。以检索增强为例：模型基于院内指南回答问题，并给出引用段落——这比纯生成可靠，但仍需两步核验：引用是否真实存在、引用是否支持结论。工程上要强制显示原文片段与出处，不允许只给一段流畅的话。没有出处的答案，在医疗场景里不是答案，是风险。</p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、大数据与 AI：能力边界写在数据里</div>
+                <div class="compact"><p>模型评价也有边界。AUC 0.85 说明在特定人群、特定时间窗内的区分度，不说明在另一家医院同样有效；阳性预测值随患病率变化，把一个筛查模型搬到患病率低十倍的场景，假阳性会成倍上升。所以模型上线前必须做本地验证，上线后必须持续监测漂移。</p>
+<p>模型上线后要监测三类漂移：<strong>数据漂移</strong>（输入分布变了，如某个检验项目更换了试剂与参考区间）、<strong>概念漂移</strong>（输入与结局的关系变了，如诊疗规范更新）、<strong>标签漂移</strong>（结局定义变了，如出院标准调整）。三类里最容易漏的是标签漂移——它不改变模型输出，只改变评价结果，表现为「模型好像突然变差了」。</p>
+<p>模型治理要四件事：<strong>版本</strong>（每个上线模型有版本号与训练数据范围）、<strong>验证</strong>（本机构人群上的性能，不是论文里的性能）、<strong>监测</strong>（按月看关键指标与告警量）、<strong>退出</strong>（什么条件下下线，谁有权下线）。四件事里最容易被跳过的是退出——没有退出条件的模型会一直在跑，直到没人敢关。</p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、大数据与 AI：能力边界写在数据里</div>
+                <div class="compact"><p>还有一条管理事实：模型的维护成本通常高于建设成本。建设是一次性的，维护是持续的（数据、验证、解释、投诉处理）。立项时只算建设费的，第二年往往因为无人维护而停摆。</p>
+<p>大模型进入检索场景后，判据不变：<strong>答案要能落到具体文献或具体段落</strong>。可行的用法是让模型做三件事——扩展同义词、把问题拆成检索块、把命中的段落摘要成对照表；不让它做一件事——替人判断证据强弱。前二件事省时间，第三件事会把责任推给一个无法承担责任的环节。</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">六、检索之前先有组织：元数据、标引与词表</div>
+                <div class="compact dense"><p>上一节讲怎么查；这一节讲为什么查不到。检索命中率的差距，多半不在检索式，在数据有没有被组织过——教材把这一层叫「信息资源的组织」。</p>
+<p><strong>元数据：一条数据自己说不清来历，就不可用。</strong> 元数据是描述数据的字段：谁录的、什么时候录的、来自哪个系统、按什么标准编码、更新过几次。判断一个库「能用不能用」，最简单的办法是抽三条记录，问五个问题：这条记录的来源系统是哪个、采集时间是什么、编码标准是哪一版、有没有修改记录、谁有权限看。答不上三个以上，这个库只能看，不能用于统计与决策——因为无法回答「这两个数字为什么不一样」。</p>
+<p><strong>标引：决定查全还是查准。</strong> 标引分两条路：主题标引（用受控词表/主题词，把同义说法归到一个词上）与分类标引（按分类法归到某个类目）。主题标引利于查准——检索「心肌梗死」能命中写成「心梗」「AMI」的记录；分类标引利于查全——沿类目往下走，能把相邻主题一并捞出来。教材的判据是：查不到时先问「它被标引过吗」，而不是先改检索式。</p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、检索之前先有组织：元数据、标引与词表</div>
+                <div class="compact dense"><p><strong>词表：同义词、上下位与「禁用的说法」。</strong> 一份可用的词表至少要有三样：同义词归并（心梗=心肌梗死）、上下位关系（冠心病 ⊃ 心绞痛）、以及明确不用的俗名。没有词表，检索只能靠字符串匹配，同义改写就漏。</p>
+<p><strong>落到操作上是三步：</strong> 第一步，确认这个库有没有元数据字段与词表；第二步，检索时把「自由词」与「主题词」两条都跑一遍，比较结果差；第三步，把漏检的记录反查标引，看是没标、标错，还是词表里根本没有这个词。</p>
+<p>词表要有三种关系，缺一种检索就会漏：<strong>等同</strong>（同义词、旧称、缩写、外文名）、<strong>层级</strong>（上位与下位，用于扩展检索）、<strong>关联</strong>（相关但不互为上下位，用于推荐）。三种里，等同关系最影响查全，层级关系最影响查准，关联关系最影响「没想到还能这么查」。</p>
+<p>落地检查表三项：这个库有没有词表、词表最近一次更新是什么时候、检索界面能不能看到主题词。第三项最实用——界面上看不到主题词，用户就只会用自由词，词表做得再好也用不上。</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、检索之前先有组织：元数据、标引与词表</div>
+                <div class="compact"><p><strong>一句话判据：检索结果的差距，先归因到组织层；组织层没有，检索式再漂亮也只是在猜。</strong></p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">七、数据库与网络：管系统要懂的最小知识集</div>
+                <div class="compact"><p>教材第9章讲信息技术基础。这一层不需要会写代码，但有几件事必须懂，否则连需求都提不清楚。</p>
+<p><strong>第一，关系模型与主键。</strong> 一张表里的每一行要有唯一标识，这个标识叫主键；两张表靠外键对上。判断一个人的数据能力，问一句就够：病历号能不能当主键？答案通常是不能——同一个人可能有多个病历号（多次建档），一个病历号也可能挂错人。所以真实系统里普遍用「患者主索引 + 就诊号」两层。主键选错，后面所有统计都会重号或漏号。</p>
+<p><strong>第二，索引与查询。</strong> 索引像书的目录：加了索引，按该字段查得快，写入变慢、占空间。这解释了一个常见抱怨——「查一年的数据卡死」往往不是系统差，是查询没走索引（比如按姓名模糊查、按日期函数查）。提需求时写清「按什么字段、多长时间范围查」，比写「要快」有用。</p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">七、数据库与网络：管系统要懂的最小知识集</div>
+                <div class="compact"><p><strong>第三，接口与标准。</strong> 系统之间对接靠接口，接口的通用语言是标准：HL7 v2（消息）、FHIR（资源，适合移动与互联网场景）、DICOM（影像）、CDA（文档）。不需要背字段，但要知道「对方支持哪个标准、哪个版本」——这是接口能不能通的第一个问题。</p>
+<p><strong>第四，部署与合规。</strong> 云还是本地，取决于数据分级与合规要求；涉及个人信息的数据要过等保与数据出境的规矩。判断标准不是「哪家便宜」，是「这份数据允许放在哪」。</p>
+<p>主键的选择通常有三个备选，各有代价：<strong>业务号</strong>（病历号、就诊号）可读、可对账，但会变（合并、重编）；<strong>自增号</strong>整数高效，但跨系统无意义；<strong>全局唯一串</strong>可跨系统合并，但不可读、占空间。成熟做法是三层并存：内部用自增号做物理主键，对外用全局唯一串做交换标识，业务号作为可检索属性——业务号变了不影响关联。</p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">七、数据库与网络：管系统要懂的最小知识集</div>
+                <div class="compact"><p>索引的代价要讲给业务听：加一个索引，查询快一点、写入慢一点、占用多一点。所以「每个字段都建索引」不是优化，是拖慢。合理做法是按真实查询建索引，而不是按字段重要性建。</p>
+<p>查询性能与数据量不是线性关系。数据量翻倍，若索引与分区设计不当，某些查询会慢数倍；而「慢」的直接后果是业务放弃使用，回到手工台账。所以性能要作为功能的一部分验收，写清「在多大的数据量下、多长的查询时间窗内、响应不超过多少秒」，而不是上线后再优化。</p>
+<p><strong>一句话判据：选型先问「支持哪些标准接口、数据放在哪、谁能查」，再问参数与价格。</strong> 反过来问的，最后都要返工。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">八、代价与边界</div>
+                <div class="compact"><ul><li>本章的命中数、查全率与查准率均为<strong>演算设定</strong>，用于演示评估方法，不对应任何真实检索结果。</li><li>同义词表、金标准集都需要持续维护，这是一项长期人力投入，不是一次性配置。</li><li>云服务的责任划分以合同为准，本章表格是通用示意；签约前须由法务、信息、临床三方共同确认数据条款。</li><li>检索与 AI 辅助都不能替代临床判断。任何用于诊疗决策的输出，必须可追溯到原始证据，并由有资质的人员确认。</li></ul>
+<p><strong>免责声明：</strong> 本章为卫生信息技术与信息资源检索的教学讨论，不构成技术选型、检索策略或临床用药建议；具体检索与系统采购决策，须结合本机构实际并由相应责任人审定。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

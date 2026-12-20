@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 8 章 · 结构化知识怎么接进来 · 幻灯片</title>
+<title>第 8 章 · 知识不是特征，是约束 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,224 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 8 章 · 结构化知识怎么接进来</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 8 章 · 知识不是特征，是约束</h1></div>
+  <div class="slide-foot"><span>1 / 34</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·结构化知识怎么接进来》」——教材第8章。本章要回答的是：结构化知识怎么接进来：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「谨守病机，各司其属。」——《素问·至真要大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 34</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">结构化知识怎么接进来：本课第 8 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">把「舌红 + 脉数」这类配伍先验做成知识图谱（演算设定 1,200 个节点、3,400 条边），以 logit 偏置的方式注入模型：在 200 例小样本上，F1 从 0.61 升到 0.68，看着很好。但把测试集按证型拆开看——知识图谱覆盖的 12 类上是 0.71，未覆盖的 40 类上从 0.55 掉到 0.47。<strong>知识注入有一个适用半径：半径之内是增益，半径之外是干扰。</strong></p></div>
+  <div class="slide-foot"><span>3 / 34</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（多模态的判据不是「数据多」，是「多出来的一模态带来了可测量的增益」）+ 知识积累（本章 14 单元 1,056 汉字；三辨主 <strong>表征与融合 2</strong>；四位面（章群结构）主 <strong>评估与治理 1056</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 1）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（临床判读依赖大量先验：症状配伍、舌脉相应、方证对应；这些先验在几百例数据里学不出来，只能从外部引入）+ 知识积累（知识进入模型有三条通道——特征、损失、结构——每条通道的作用机制与副作用都不同；把知识当特征是最弱的一种用法）</p></div>
+  <div class="slide-foot"><span>4 / 34</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、三条通道</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>通道</th><th>做法</th><th>机制</th><th>副作用</th></tr></thead><tbody><tr><td>特征拼接</td><td>把「是否满足某条规则」作为 0/1 特征</td><td>模型自行决定用不用</td><td>小样本下权重估不准，规则被淹没</td></tr><tr><td>约束损失</td><td>输出违反先验时加惩罚项</td><td>直接塑造决策边界</td><td>惩罚权重过大则压制数据证据</td></tr><tr><td>结构注入</td><td>用图结构连接输出（GNN / 层次分类）</td><td>在标签空间上施加依赖</td><td>图错一处，下游全错</td></tr></tbody></table></div>
+<p>第三条最强也最危险。举例：若知识图谱规定「脾气虚」与「脾阳虚」是上下位关系，用层次分类器建模，那么把「脾阳虚」判成「脾气虚」的代价小于判成「肝郁」——这符合临床直觉。但若这条边本身标错了（不同教材对二者的关系表述不一），错误会沿着结构传播到所有相关样本，而且很难被发现，因为模型在结构内是自洽的。</p></div></div>
+  <div class="slide-foot"><span>5 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、三条通道</div>
+                <div class="compact"><p>三条通道的强度，与「知识以什么形式进入」有关。特征拼接是「软注入」：知识只是一列输入，模型可以忽略；约束损失是「中注入」：知识进入损失，影响梯度；结构注入是「硬注入」：知识进入模型结构，改变可能的输出空间。越硬，先验越强，副作用也越大。所以选通道，其实是在选「要多硬地把知识塞进去」。小样本、先验可靠时，可以硬一点；先验可疑、或样本里有大量例外时，应当软一点。</p>
+<div class="table-wrap"><table><thead><tr><th>通道</th><th>硬度</th><th>可控性</th><th>失效模式</th></tr></thead><tbody><tr><td>特征拼接</td><td>软</td><td>高（可删）</td><td>被模型忽略</td></tr><tr><td>约束损失</td><td>中</td><td>中（调 λ）</td><td>压制例外</td></tr><tr><td>结构注入</td><td>硬</td><td>低（改结构）</td><td>错误传播</td></tr><tr><td>后处理规则</td><td>很硬</td><td>高（可关）</td><td>与模型打架</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>6 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、三条通道</div>
+                <div class="compact"><p>还有一条「通道与样本量」的对应：样本越少，越需要外部先验，但越少也越难验证先验对不对。这不是悖论，而是提醒——小样本时引入知识要更谨慎，因为它同时是「救命稻草」和「最大风险源」。可行的做法是「先软后硬」：先用特征拼接试水，看知识是否带来稳定增益；有效再升级到约束损失；只有在知识非常可靠、且样本极少时，才上结构注入。</p>
+<p>三条通道的选择，还要看「知识能不能被写成可微的形式」。特征拼接与约束损失都要求知识能变成「0/1 特征」或「惩罚项」，这对「配伍」「上下位」比较容易，对「辨证逻辑」就很难。结构注入能表达更复杂的依赖，但它需要一张完整的图，而图的构建成本最高。所以「选通道」不是纯技术选择，也是「知识形态」与「工程成本」的匹配：能用简单形式表达的知识，不必上复杂通道；必须用图表达的知识，也躲不开结构注入的代价。</p></div></div>
+  <div class="slide-foot"><span>7 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、三条通道</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>知识形态</th><th>适合的通道</th><th>工程成本</th><th>表达力</th></tr></thead><tbody><tr><td>单条规则</td><td>特征拼接</td><td>低</td><td>低</td></tr><tr><td>配伍/共现</td><td>约束损失</td><td>中</td><td>中</td></tr><tr><td>上下位/层次</td><td>结构注入</td><td>高</td><td>高</td></tr><tr><td>复杂辨证逻辑</td><td>结构 + 规则</td><td>很高</td><td>很高</td></tr></tbody></table></div>
+<p>通道选择还有一个「可关闭」的要求。知识注入必须是「可开关」的：能一键关掉先验、回到纯数据模型，用来对照「知识到底带来了什么」。不能关闭的知识注入，等于把先验焊死在系统里，出了问题无法判断是数据的问题还是先验的问题。可开关不只是工程便利，它是「归因」的前提——第 9 章讲增益归因时，会反复用到「有知识 vs 无知识」的对照。把开关做进系统，比事后补一个对照实验更可靠。</p></div></div>
+  <div class="slide-foot"><span>8 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、三条通道</div>
+                <div class="compact"><p>通道选择还要考虑「可维护性」。结构注入一旦上线，图谱的每次修订都可能改变输出，维护成本高；特征拼接与约束损失相对容易更新，改一列特征、调一个 λ 即可。所以长期系统往往是「结构注入打底、特征与损失做增量」：结构提供稳定的骨架，特征与损失负责快速迭代。把维护成本算进选型，能避免「一开始选了最复杂、后来改不动」的困境。</p></div></div>
+  <div class="slide-foot"><span>9 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、本体：先对齐术语，再谈注入</div>
+                <div class="compact dense"><p>知识注入的第一个坑不在模型，在术语。</p>
+<p>同一个症状在不同教材里叫法不同：「纳差」「食欲不振」「食少」；同一个舌象在图像标注里叫「舌淡胖」、在证候标准里叫「舌体胖嫩」。若不做同义词归并，图谱里的边会有三份，权重各三分之一，实际强度被稀释成三分之一。</p>
+<p>一个可操作的本体至少要有四类关系：</p>
+<div class="table-wrap"><table><thead><tr><th>关系</th><th>例</th><th>用途</th></tr></thead><tbody><tr><td>同义</td><td>纳差 ≡ 食少</td><td>归并，避免权重稀释</td></tr><tr><td>上下位</td><td>脾阳虚 ⊂ 脾虚</td><td>层次分类、错误代价分级</td></tr><tr><td>配伍</td><td>舌红 + 脉数 → 热</td><td>联合模式约束</td></tr><tr><td>互斥</td><td>寒 ∉ 热（同一维度）</td><td>排除矛盾输出</td></tr></tbody></table></div>
+<p>第四类最容易被漏。互斥关系能直接用作解码约束：若模型同时输出「寒」与「热」，说明它内部矛盾，此时应当拒答或降级，而不是取概率大者。</p></div></div>
+  <div class="slide-foot"><span>10 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、本体：先对齐术语，再谈注入</div>
+                <div class="compact"><p>术语对齐还有一个「粒度」问题：同义词归并到什么程度？「纳差」「食少」「不欲食」是归成一个词，还是保留三个、在上一层合并？归得太粗，丢掉了程度与语感；归得太细，图谱被同义词撑大，边被稀释。可行的折中是「两级术语」：底层保留原始说法（可追溯），上层归并成标准词（可统计）。模型用上层，报告用底层。这样既避免了权重稀释，也保住了原文的可追溯性。</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>形式</th><th>用途</th><th>风险</th></tr></thead><tbody><tr><td>原始说法</td><td>纳差 / 食少 / 不欲食</td><td>追溯、复核</td><td>无法聚合</td></tr><tr><td>标准词</td><td>食欲不振</td><td>建模、统计</td><td>丢程度</td></tr><tr><td>上位类</td><td>脾胃症状</td><td>粗分、解释</td><td>丢细节</td></tr><tr><td>关系层</td><td>同义/上下位/配伍</td><td>图谱结构</td><td>标错传播</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>11 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、本体：先对齐术语，再谈注入</div>
+                <div class="compact"><p>本体构建还有一个「谁来定」的问题。同义词归并、上下位关系、配伍规则，不能由算法自动决定，必须由领域专家审定。算法可以做「候选生成」：从文本里抽取「A 与 B 常共现」「A 是 B 的一种」这类候选关系；但「这条关系对不对」必须由人判断。把算法生成的候选直接当图谱边，是知识注入里最常见的「看起来自动化、实际埋雷」的做法——错误的关系一旦进入结构注入，就会沿边传播，且很难事后发现。</p>
+<p>本体还要处理「跨标准」的冲突。不同教材、不同证候标准对同一个证的定义可能不同，边也可能不同。工程上不能「取一个标准、丢掉其他」，而应「保留多套、标注来源」：每条边都带「依据哪一标准」，推理时按目标标准选择。这样既尊重了标准的多样性，也避免了「用一个标准去解释另一个标准的病人」这种错位。多套标准并存会增加图谱的复杂度，但比「强行统一」更诚实。</p></div></div>
+  <div class="slide-foot"><span>12 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、本体：先对齐术语，再谈注入</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>跨标准问题</th><th>表现</th><th>处置</th></tr></thead><tbody><tr><td>定义不同</td><td>同一证边界不同</td><td>保留多套、标来源</td></tr><tr><td>关系不同</td><td>上下位方向相反</td><td>按标准选择</td></tr><tr><td>术语不同</td><td>同名不同指</td><td>加限定、消歧</td></tr><tr><td>粒度不同</td><td>一标准到证、一到症</td><td>建统一层级</td></tr></tbody></table></div>
+<p>本体还要能「长出证据」。一条规则若只写「舌红主热」，它无法被检验；若写成「舌红 + 脉数 + 苔黄 → 热（依据：某条条文，适用条件：排除虚证）」，它就可以被拿去跑历史病例、统计命中与误判。所以本体里的每条边，最好都带「可检验的形态」：条件、结论、来源、排除项。不能检验的边，只适合做提示，不适合做约束。把「可检验」作为建边的标准，能从源头上减少「看起来像知识、实际无法验证」的边。</p></div></div>
+  <div class="slide-foot"><span>13 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、本体：先对齐术语，再谈注入</div>
+                <div class="compact"><p>本体还有一个「规模」的现实：全量中医知识图谱动辄数万节点，而小样本模型用不上那么多。真正有用的，是与目标判读密切相关的「局部子图」——几百个节点、上千条边，覆盖常见证型即可。把全量图谱硬塞进小模型，不但稀释权重，还让「覆盖半径」的问题更严重。所以工程上应先做「子图裁剪」：按目标证候圈定相关节点与边，再注入。子图越小、越聚焦，先验越可控。</p></div></div>
+  <div class="slide-foot"><span>14 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、先验强度：一个必须调的旋钮</div>
+                <div class="compact dense"><p>约束损失一般写成</p>
+<span class="math-block"><span class="math-cal">L</span>=<span class="math-cal">L</span><sub><span class="math-text">CE</span></sub>+λ∑<sub>k</sub><span class="math-op">max</span>0, 1-∑<sub>c∈ C<sub>k</sub></sub>p<sub>c</sub></span>
+<p>第二项惩罚「本应共现的证候没有被同时激活」。<span class="math">λ</span> 决定先验与数据谁说话。</p>
+<p>演算设定一组扫描，说明 <span class="math">λ</span> 的作用：</p>
+<div class="table-wrap"><table><thead><tr><th>λ</th><th>覆盖类 F1</th><th>未覆盖类 F1</th><th>违反先验率</th></tr></thead><tbody><tr><td>0（无先验）</td><td>0.61</td><td>0.55</td><td>18.4%</td></tr><tr><td>0.1</td><td>0.66</td><td>0.55</td><td>12.1%</td></tr><tr><td>0.3</td><td>0.71</td><td>0.47</td><td>6.8%</td></tr><tr><td>1.0</td><td>0.68</td><td>0.33</td><td>3.1%</td></tr></tbody></table></div>
+<p>读法：<span class="math">λ</span> 从 0 升到 0.3，覆盖类的收益是 +0.10，未覆盖类的损失是 −0.08；再往上，覆盖类也开始掉（因为过度约束压住了数据里真实的例外），未覆盖类崩得更快。</p></div></div>
+  <div class="slide-foot"><span>15 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、先验强度：一个必须调的旋钮</div>
+                <div class="compact"><p>原因是未覆盖类没有先验可依，惩罚项对它们只是噪声——模型为了降低违反率，会把它们往最近的、有先验的类上推。这就是「知识半径」的机制：<strong>先验越强，越会把地图外的样本拉回地图内</strong>。</p>
+<p>所以 <span class="math">λ</span> 的选择不能只看总体 F1，必须<strong>分层看覆盖与未覆盖</strong>。若未覆盖类在目标场景占比高（比如门诊的杂证多），<span class="math">λ</span> 应取小值甚至 0。</p>
+<p><span class="math">λ</span> 的扫描方式也有讲究。常见错误是「在测试集上扫 λ，取最优」，这等于用测试集调参，指标虚高。正确做法是在验证集上扫，测试集只在最后用一次；且扫描时要同时看「覆盖类」「未覆盖类」「总体」三条曲线，不能只看总体。总体曲线往往在 λ = 0.3 附近有个「甜点」，但那个甜点可能是「覆盖类的增益掩盖了未覆盖类的损失」。分开看，才知道甜点是谁的甜点。</p></div></div>
+  <div class="slide-foot"><span>16 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、先验强度：一个必须调的旋钮</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>扫描口径</th><th>看什么</th><th>风险</th></tr></thead><tbody><tr><td>只看总体 F1</td><td>单一甜点</td><td>掩盖分层损失</td></tr><tr><td>分覆盖/未覆盖</td><td>两条曲线</td><td>更真实</td></tr><tr><td>在测试集扫</td><td>指标虚高</td><td>调参泄漏</td></tr><tr><td>在验证集扫</td><td>可泛化</td><td>需独立验证集</td></tr></tbody></table></div>
+<p>先验强度还有一个「随样本量变化」的规律：样本越少，λ 的边际收益越大（因为数据本身学不出结构）；样本越多，λ 的边际收益越小，甚至为负（因为数据足以覆盖模式，先验反而成了天花板）。所以 λ 不是一次调好就固定，而应随数据量重新评估。演算设定：200 例时 λ = 0.3 最优，2,000 例时 λ 应降到 0.1 以下。把 λ 写死，等于假设样本量永远不变，这在长期项目里几乎一定错。</p></div></div>
+  <div class="slide-foot"><span>17 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、先验强度：一个必须调的旋钮</div>
+                <div class="compact"><p>λ 的「粒度」也值得说：一个全局 λ 只能表达「知识整体有多强」，不能表达「这条规则强、那条规则弱」。可行的细化是「按规则分组设 λ」：对来源权威、条件明确的规则用较大 λ，对来源模糊、条件宽泛的规则用较小 λ。这样既保住了强规则的作用，又避免弱规则拉偏未覆盖类。代价是要维护一张「规则—强度」表，工作量比一个全局 λ 大，但在小样本、多规则的场景里，这种细化往往比调一个全局值更有效。</p>
+<div class="table-wrap"><table><thead><tr><th>λ 形式</th><th>表达力</th><th>维护成本</th><th>适用</th></tr></thead><tbody><tr><td>全局单一 λ</td><td>低</td><td>低</td><td>规则少、同质</td></tr><tr><td>按规则分组</td><td>中</td><td>中</td><td>规则多、强弱不一</td></tr><tr><td>按样本分层</td><td>高</td><td>高</td><td>覆盖不均</td></tr><tr><td>学习式权重</td><td>很高</td><td>很高</td><td>样本足够</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>18 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、知识冲突时谁赢</div>
+                <div class="compact dense"><p>真实场景里，数据与知识经常冲突：模型从数据里学到「舌淡 + 脉数」多见于某类，而教材说舌淡主虚寒、脉数主热。这时有三条处理路线。</p>
+<p><strong>路线一：数据赢。</strong> 适合数据量大、标注可靠、且冲突只出现在少数样本。做法是降低 <span class="math">λ</span>，让数据主导，同时把这批冲突样本单独列出供专家复核。</p>
+<p><strong>路线二：知识赢。</strong> 适合数据量小、先验来自权威标准。做法是提高 <span class="math">λ</span>，并对违反先验的输出做硬约束（解码时屏蔽）。风险是把数据里的真实新发现压掉。</p>
+<p><strong>路线三：显式建模冲突。</strong> 把「是否冲突」作为一个输出维度，让模型学会说「此例脉症不符」。这是最有价值的路线，也最难：它要求训练集里有足够的冲突样本，而这类样本恰恰稀少。</p>
+<p>第三条路线的临床对应物是「脉症从舍」——当脉与症不符时，医者要判断是从脉还是从症。把这个判断做成可学习的输出，比强行让两者一致更接近真实判读。但要非常小心：模型学到「冲突」之后，必须有机制让它说明冲突在哪，否则它只是学会了含糊。</p></div></div>
+  <div class="slide-foot"><span>19 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、知识冲突时谁赢</div>
+                <div class="compact dense"><p>三条路线不是互斥的，而是可以「按样本分层」使用：对先验覆盖、且数据一致的样本，用知识赢（提高先验强度）；对先验覆盖、但数据冲突的样本，用数据赢并标记复核；对先验未覆盖的样本，干脆不用先验。这种「分层用知识」的做法，比全局取一个 λ 更贴近真实——因为真实数据里，有些样本确实该听知识，有些确实该听数据。</p>
+<div class="table-wrap"><table><thead><tr><th>样本类型</th><th>数据与知识</th><th>处置</th><th>理由</th></tr></thead><tbody><tr><td>覆盖且一致</td><td>同向</td><td>用知识强化</td><td>双重证据</td></tr><tr><td>覆盖但冲突</td><td>反向</td><td>数据赢 + 标记</td><td>可能有新发现</td></tr><tr><td>未覆盖</td><td>无先验</td><td>不用先验</td><td>避免拉回地图</td></tr><tr><td>边界</td><td>模糊</td><td>冲突维度输出</td><td>交给医师</td></tr></tbody></table></div>
+<p>冲突处理还有一个「记录」的要求。无论选哪条路线，冲突样本都必须被记录：哪条规则与哪个数据证据冲突、冲突的程度、最终怎么处理。这份记录是知识图谱迭代的原料——若某条规则反复与数据冲突，说明规则本身可能错了，该修订；若某批数据反复与权威规则冲突，说明这批数据可能有标注问题。不记录冲突，图谱就永远不会进步。</p></div></div>
+  <div class="slide-foot"><span>20 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、知识冲突时谁赢</div>
+                <div class="compact"><p>冲突的「方向」也影响处置。若冲突是「知识说 A、数据说 B」，且数据证据来自多个模态、彼此一致，那么更可能是知识过时；若冲突来自单一模态、其他模态支持知识，那么更可能是该模态噪声。所以判断「谁赢」之前，要先看「冲突的证据有多强、来自几路」。一路反对与三路反对，分量完全不同。把证据强度纳入裁决，比「一律数据赢」或「一律知识赢」更接近临床推理。</p>
+<div class="table-wrap"><table><thead><tr><th>冲突形态</th><th>证据强度</th><th>倾向</th><th>处置</th></tr></thead><tbody><tr><td>单路反知识</td><td>弱</td><td>知识赢</td><td>查该路噪声</td></tr><tr><td>多路反知识</td><td>强</td><td>数据赢</td><td>标记复核</td></tr><tr><td>知识与数据各半</td><td>中</td><td>冲突输出</td><td>交医师</td></tr><tr><td>数据内部矛盾</td><td>—</td><td>不下结论</td><td>降级</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>21 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、知识冲突时谁赢</div>
+                <div class="compact"><p>冲突处理还要「留痕」。每一次裁决，都要记录「依据哪条规则、哪几路证据、最终怎么处理」。这份记录不只是审计需要，它本身就是知识图谱迭代的原料：若某条规则频繁被数据推翻，说明规则该改；若某批数据的证据总是与规则相反，说明这批数据可能有问题。不留痕，冲突处理就只是「当场拍板」，拍完就忘，图谱永远原地踏步。</p></div></div>
+  <div class="slide-foot"><span>22 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、知识工程：从条文到可审计输出</div>
+                <div class="compact dense"><h3 id="图谱从哪来-抽取的四类错误">图谱从哪来：抽取的四类错误</h3>
+<p>知识不会自己变成边。从教材、标准、病历里抽三元组，四类错误最常见，且每一类都会在模型里被放大。</p>
+<div class="table-wrap"><table><thead><tr><th>错误</th><th>例子</th><th>后果</th><th>检查方法</th></tr></thead><tbody><tr><td>过度泛化</td><td>「舌红主热」抽成「舌红 → 热（权重 1.0）」</td><td>虚证假热也被判为实热</td><td>补限定条件（兼脉、兼症）</td></tr><tr><td>遗漏限定</td><td>漏掉「但脉虚细者除外」</td><td>规则在边界病例上系统性错</td><td>与原条文逐句对照</td></tr><tr><td>关系混淆</td><td>把「相关」抽成「导致」</td><td>因果方向错，解释失真</td><td>边的类型必须显式标注</td></tr><tr><td>粒度不一</td><td>有的到证型，有的到症状</td><td>层次分类时上下位断裂</td><td>建统一的术语表与层级</td></tr></tbody></table></div>
+<p>第一类最隐蔽，因为它在大多数病例上都对。教材的表述往往带条件（「舌红苔黄而燥者，热在气分」），抽取时若把条件丢掉，规则就从「条件命题」退化成「倾向性关联」——覆盖面变大，精度下降。这类错误的检测方法很朴素：拿规则去跑一遍历史病例，看假阳性集中在哪些兼症上，再回头把条件补回去。</p></div></div>
+  <div class="slide-foot"><span>23 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、知识工程：从条文到可审计输出</div>
+                <div class="compact dense"><p>第四类是多模态特有的麻烦。图像标注习惯到「舌体胖大」，证候标准习惯到「脾虚湿困」，两者不在同一层级。若直接连边，层次分类器会认为「舌体胖大」与「脾虚湿困」同级，从而在推理时跳过中间层。可行做法是建一个显式的层级：症状层 → 病机层 → 证候层，边只在相邻层之间连。</p>
+<h3 id="可审计-每条输出追到哪条边">可审计：每条输出追到哪条边</h3>
+<p>知识注入的价值一半在性能，一半在可审计。若一条输出无法追溯到具体规则，知识就等于没进来。</p>
+<p>最低要求是<strong>输出附证据链</strong>：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">结论: 脾阳虚（p = 0.62）
+证据:
+  - 舌淡胖        ← 规则 R-112（舌淡胖 → 脾虚）
+  - 脉沉迟        ← 规则 R-087（脉沉迟 → 阳虚）
+  - 畏寒肢冷      ← 问诊项 Q-33
+冲突:
+  - 无
+未覆盖:
+  - 无
+知识版本: kg@v1.3（2026-03 修订）</code></pre></div>
+<p>这份结构有三个作用：医师可逐条核对；研究人员可统计「哪条规则最常被触发、最常被推翻」；质量管理部门可追溯版本变更的影响。</p></div></div>
+  <div class="slide-foot"><span>24 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、知识工程：从条文到可审计输出</div>
+                <div class="compact"><p>反过来，如果模型只给一个概率，知识注入就无法被审计——你也无法知道它到底用了先验，还是只是把先验当成了又一批参数。</p>
+<p>证据链还有一层「可反驳」的意义。医师看到「舌淡胖 → 脾虚」这条规则，可以当场判断「这个病人舌淡胖但我认为不是脾虚」，从而推翻系统的结论。这比给一张热力图有用得多，因为规则是医师熟悉的语言，热力图不是。可审计的最高形态，是让医师能「逐条反驳」；达不到这一步，审计就只是「能看」，不是「能用」。</p>
+<div class="table-wrap"><table><thead><tr><th>审计层次</th><th>形式</th><th>医师能做什么</th><th>价值</th></tr></thead><tbody><tr><td>概率</td><td>一个数</td><td>只能接受/拒绝</td><td>低</td></tr><tr><td>特征</td><td>关键特征</td><td>看特征是否可信</td><td>中</td></tr><tr><td>规则</td><td>规则号 + 条件</td><td>可逐条反驳</td><td>高</td></tr><tr><td>版本</td><td>知识版本 + 修订</td><td>可追溯变更</td><td>高</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>25 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、知识工程：从条文到可审计输出</div>
+                <div class="compact"><p>可审计还有一个「反向」的要求：不仅要能「从结论追到规则」，还要能「从规则追到结论」——即给定一条规则，能查出它影响了哪些样本、哪些结论。前者用于解释单个病例，后者用于评估规则的影响面。当一条规则要修订时，必须能先查出「改动它会影响多少病例」，否则改一条边可能悄悄改变一批结论而无人察觉。双向可追溯，是知识图谱能长期维护的前提。</p>
+<div class="table-wrap"><table><thead><tr><th>追溯方向</th><th>问的问题</th><th>用途</th></tr></thead><tbody><tr><td>结论 → 规则</td><td>这个结论依据哪条规则</td><td>单例解释</td></tr><tr><td>规则 → 结论</td><td>这条规则影响哪些病例</td><td>变更评估</td></tr><tr><td>规则 → 来源</td><td>这条规则出自哪条条文</td><td>权威核查</td></tr><tr><td>版本 → 变更</td><td>这次修订改了什么</td><td>质量审计</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>26 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、知识工程：从条文到可审计输出</div>
+                <div class="compact"><p>可审计的输出还要「稳定」。同一个输入，两次推理应当给出同样的证据链；若证据链在两次之间变来变去，医师就无法信任它。证据链的稳定性，取决于模型输出的稳定性与规则触发的确定性。若模型输出本身不稳定（比如随机初始化未固定、推理有随机性），证据链也会飘。所以「可审计」的前提是「可复现」：先保证同一输入同一输出，再谈证据链。很多团队跳过可复现直接做可审计，结果是「证据看起来有，但每次都不一样」，反而更让人怀疑。</p></div></div>
+  <div class="slide-foot"><span>27 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、小样本下的先后顺序</div>
+                <div class="compact"><p>知识注入的四个动作不能并行推进，顺序错了会返工。可行的次序是：</p>
+<ol><li><strong>术语对齐</strong>。先把教材、标准、标注表里的名词归并成一张表。这一步不做，后面所有统计都会被同义词稀释。</li><li><strong>规则抽取与限定补全</strong>。每条规则都要带条件（兼脉、兼症、排除项），并标注来源条文。</li><li><strong>先验强度扫描</strong>。<span class="math">λ</span> 从 0 开始，按覆盖类与未覆盖类分别看指标，取两者都不明显变差的区间。</li><li><strong>结构注入</strong>。只有在前三步都稳的前提下，才上层次分类或图网络。结构一旦引入，错误会沿边传播，排查成本成倍上升。</li></ol>
+<p>这个次序的道理是「先保证不坏，再追求更好」。第三步之前，模型的失败是可归因的（哪条规则太强、哪类样本被拉偏）；第四步之后，失败往往表现为整片区域一起错，且难以定位。</p></div></div>
+  <div class="slide-foot"><span>28 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、小样本下的先后顺序</div>
+                <div class="compact dense"><p>另一个实践中的提醒：<strong>知识注入的收益会随数据量增长而缩小</strong>。500 例以下，先验能补上数据学不出的结构；5,000 例以上，数据本身足以覆盖大部分模式，先验若还有偏差，反而成为上限。所以「要不要注入知识」这个问题，应当随样本量重新回答，而不是一次决定。</p>
+<p>四个动作还有一个「回滚」的要求。每上一个动作，都要保留「上一个版本」的模型与图谱，以便一旦指标变差就能回滚。术语对齐出错、规则抽取出错、λ 调错、结构错，任何一种都会让整体变差，而变差的原因很难当场定位。有回滚，才能「一次只改一个变量」，把问题隔离出来。没有回滚，改坏了只能全盘重来。</p>
+<div class="table-wrap"><table><thead><tr><th>动作</th><th>若跳过会怎样</th><th>回滚点</th></tr></thead><tbody><tr><td>术语对齐</td><td>权重稀释、统计失真</td><td>保留原术语表</td></tr><tr><td>规则限定</td><td>边界病例系统性错</td><td>保留原规则集</td></tr><tr><td>λ 扫描</td><td>未覆盖类崩</td><td>保留 λ=0 基线</td></tr><tr><td>结构注入</td><td>错误沿边传播</td><td>保留前三步模型</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>29 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、小样本下的先后顺序</div>
+                <div class="compact"><p>四个动作的「验收」也要逐条定。术语对齐的验收是「同义词归并后，同一概念的边不再重复」；规则抽取的验收是「每条规则都带条件与来源」；λ 扫描的验收是「覆盖与未覆盖分开报，且都不明显变差」；结构注入的验收是「错误不沿边大面积传播」。每条验收都可机械检查，不靠「感觉差不多了」。把这四条写进流程，知识注入才不是「做了一堆事、不知道做对没有」。</p>
+<p>四个动作之外，还要有一个「退出条件」。若术语对齐后冲突仍多、规则抽取后限定仍缺、λ 扫描后覆盖与未覆盖无法兼顾，说明这门课的知识还不适合注入——此时应当退回「纯数据模型 + 人工复核」，而不是硬上结构注入。知识注入不是「越做越好」，而是「条件具备才做」。承认「现在不该注入」，比勉强注入一个半成品更负责。</p></div></div>
+  <div class="slide-foot"><span>30 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">六、小样本下的先后顺序</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>退出信号</th><th>含义</th><th>处置</th></tr></thead><tbody><tr><td>术语冲突多</td><td>本体未对齐</td><td>暂停注入、先对齐</td></tr><tr><td>规则限定缺</td><td>抽取不完整</td><td>补限定再试</td></tr><tr><td>λ 无法兼顾</td><td>覆盖与未覆盖冲突</td><td>降低先验或不注入</td></tr><tr><td>结构错误传播</td><td>图不可靠</td><td>退回前三步</td></tr></tbody></table></div>
+<p>最后一条是「知识的新鲜度」。临床指南、教材、术语标准都会更新，知识图谱若不同步更新，就会用旧标准去约束新数据。所以图谱要有版本号、修订日期、修订依据，并与模型版本绑定。推理时若发现「图谱版本」与「模型训练时的图谱版本」不一致，应当拒绝或降级，而不是默默用新图谱去解释旧模型。版本不一致的知识，比没有知识更危险——因为它看起来是权威的，实际已经过期。</p></div></div>
+  <div class="slide-foot"><span>31 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">六、小样本下的先后顺序</div>
+                <div class="compact"><p>把这六节收拢成一句：知识不是往模型里「塞特征」，而是往系统里「加约束」——约束的前提是术语对齐，约束的强度要先验扫描，约束的边界要按覆盖分层，约束的冲突要有裁决规则，约束的输出要能审计，约束的次序要先软后硬。六件事里任何一件含糊，知识注入就会从「增益」变成「干扰」，而干扰往往比不用知识更难发现。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>32 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有数值（1,200 节点、3,400 边、200 例、F1 0.61/0.68/0.71/0.47/0.33、λ 扫描、违反率 18.4%/3.1%）均为<strong>演算设定</strong>，用于说明知识半径与先验强度的取舍，不对应任何实测知识图谱或模型。</li><li>本章不主张任何具体的证候-症状关系表；知识图谱的构建须依据权威标准与专家共识，并记录版本与修订依据。</li><li>「知识半径」是定性描述，其边界依赖具体图谱的覆盖度与样本分布；不存在通用的 λ 取值。</li><li>知识注入不能替代数据证据，也不能修正标注错误；若训练标签本身有系统性偏差，先验只会把偏差固化。</li></ul>
+<p><strong>免责声明：</strong> 本章为结构化知识接入多模态模型的方法学讨论，不构成辨证标准或诊疗建议；知识图谱的内容与使用须经专家审定，模型输出仅作提示，最终判断由具备资质的人员作出。</p></div></div>
+  <div class="slide-foot"><span>33 / 34</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="33">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>34 / 34</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

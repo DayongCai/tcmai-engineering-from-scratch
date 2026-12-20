@@ -1,7 +1,7 @@
 {
   "chapter": "15-xiaohua-nengliang-daixie",
-  "slideCount": 17,
-  "segmentCount": 9,
+  "slideCount": 29,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -81,11 +81,71 @@
     {
       "n": 16,
       "segment": 8,
-      "chars": 348
+      "chars": 366
     },
     {
       "n": 17,
+      "segment": 8,
+      "chars": 386
+    },
+    {
+      "n": 18,
+      "segment": 8,
+      "chars": 342
+    },
+    {
+      "n": 19,
+      "segment": 8,
+      "chars": 106
+    },
+    {
+      "n": 20,
       "segment": 9,
+      "chars": 243
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 333
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 313
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 369
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 352
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 387
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 340
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 111
+    },
+    {
+      "n": 28,
+      "segment": 10,
+      "chars": 348
+    },
+    {
+      "n": 29,
+      "segment": 11,
       "chars": 52
     }
   ]

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 3 章 · 从可穿戴到四诊仪 · 幻灯片</title>
+<title>第 3 章 · 从可穿戴到四诊仪：换的是传感器，不是理论 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,236 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 3 章 · 从可穿戴到四诊仪</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 3 章 · 从可穿戴到四诊仪：换的是传感器，不是理论</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·从可穿戴到四诊仪》」——教材第3章。本章要回答的是：从可穿戴到四诊仪：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「小针之要，易陈而难入。」——《灵枢·九针十二原》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">从可穿戴到四诊仪：本课第 3 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">底本这一章 58 个单元、4,972 字，平均每单元 86 字——它把「六类器械」「六条信号通道」「三层标准」都点到了，却没有一处给出「采多少、错多少、偏多少」的判据。工程上真正卡住四诊客观化的从来不是传感器不够灵敏，而是三笔账没人算：一条 30 分钟的脉象记录有多大、一次换设备会掉多少精度、一次伪影会让多少样本作废。这三笔账不算清，「客观化」就只是把主观判断改成了主观采数。</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（导论的判据是「说清边界」：这门技术能做什么、不能做什么、出问题谁负责）+ 知识积累（本章 58 单元 4,972 汉字；三辨主 <strong>方法与模型 54</strong>；四位面（章群结构）主 <strong>设备与系统 4972</strong>；引书 <strong>4 部 5 次</strong>；数值类命中 5）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（临床要的是「当场出结论」，客观化设备要的是「安静、稳态、标准体位」，两个条件在门诊里天然冲突，只能靠采样策略与质控流程折中）+ 知识积累（中医的「象」是整体判断的产物，可测量的是它的物理代理量——压力、色度、声谱、温度；代理量与判断之间的映射从未被形式化，所以「测得准」与「判得对」是两道独立的关口）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、客观化做的三件事，与它做不到的一件事</div>
+                <div class="compact dense"><p>把四诊拆成「可测量」与「不可替代」两栏，比讨论「能不能替代医生」有用得多：</p>
+<div class="table-wrap"><table><thead><tr><th>诊法</th><th>可测代理量</th><th>常用传感</th><th>不可被替代的部分</th></tr></thead><tbody><tr><td>望（舌）</td><td>色度、纹理、润燥、形态</td><td>标准光源 + 相机、比色卡</td><td>「舌质与舌苔的分界」「胖瘦与齿痕的整体印象」</td></tr><tr><td>闻（声／气）</td><td>声谱、基频、气息化学成分</td><td>麦克风阵列、气体传感</td><td>「语声低微」与情绪、体力状态的耦合</td></tr><tr><td>问</td><td>结构化症状、量表</td><td>表单、对话采集</td><td>症状的<strong>取舍</strong>——患者说什么、医生听什么</td></tr><tr><td>切（脉）</td><td>压力波形、脉率、节律、HRV</td><td>压力传感器阵列、PPG</td><td>「举按寻」的手法与指下感觉的实时调整</td></tr></tbody></table></div>
+<p>三件事是：<strong>换传感器</strong>（把指下压力变成波形）、<strong>定标</strong>（把波形变成有单位、可比的量）、<strong>定口径</strong>（把量变成可复现的判读规则）。第三件最难，因为它不是技术问题而是共识问题：三位医师看同一条脉象曲线，如果对「弦」的判读不一致，那么再高分辨率的传感器也只是把分歧记录得更清楚。</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、客观化做的三件事，与它做不到的一件事</div>
+                <div class="compact dense"><p>做不到的那一件事，是<strong>替代整体判断</strong>。脉象的「胃、神、根」是对整体状态的评价，它依赖对患者当下情境的了解；把压力波形分类成 28 脉，得到的是一组标签，不是那个判断。认清这一点，工程目标就会从「替代」改成「提供证据」——这个转向在第 1 章已经出现过一次，它是本课反复出现的同一个原则。</p>
+<h3 id="1-1-代理量要先过-效度-这一关-再谈精度">1.1 代理量要先过「效度」这一关，再谈精度</h3>
+<p>把一个「象」换成物理量，中间隔着一层论证：这个量是否真的代表那个象。工程上分三种效度，缺一种，后面的精度都是空谈：</p>
+<div class="table-wrap"><table><thead><tr><th>效度</th><th>问的问题</th><th>怎么查</th><th>查不过的后果</th></tr></thead><tbody><tr><td>构念效度</td><td>这个量在理论上代表什么</td><td>文献与专家共识</td><td>量测得很准，但准的不是那件事</td></tr><tr><td>同时效度</td><td>与既有判读是否一致</td><td>与多位医师判读做一致性</td><td>指标好看，临床不认</td></tr><tr><td>重测信度</td><td>同一对象重复测是否稳定</td><td>同人同机重复采集，算组内相关</td><td>每次结果都不同，无法纵向比较</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、客观化做的三件事，与它做不到的一件事</div>
+                <div class="compact dense"><p>三种里最容易被跳过的是第一种。压力波形可以被精确测量，但「弦脉」的判断还包含脉位、脉势与指下感觉的综合，波形只是其中一个代理。把波形分类当成「弦脉识别」，在术语上就多走了一步；这一步必须由同时效度来说明——<strong>波形判读与医师判读的一致率是多少</strong>，而不是波形分类器的准确率是多少。</p>
+<h3 id="1-2-信号链五段-误差分布在每一段">1.2 信号链五段，误差分布在每一段</h3>
+<p>四诊设备不是「一个传感器」，是一条链。误差在每一段都会进来，且后段无法修正前段：</p>
+<div class="table-wrap"><table><thead><tr><th>段</th><th>做了什么</th><th>主要误差来源</th></tr></thead><tbody><tr><td>传感</td><td>把生理量转成电信号</td><td>接触压力、耦合位置、探头老化</td></tr><tr><td>调理</td><td>放大、滤波</td><td>增益漂移、滤波器截止频率设置不当</td></tr><tr><td>量化</td><td>采样与位数</td><td>采样率不足（混叠）、动态范围不够（饱和）</td></tr><tr><td>校正</td><td>换算成物理单位</td><td>定标件失准、色卡老化</td></tr><tr><td>判读</td><td>特征提取与分类</td><td>特征定义不一致、阈值随人群改动</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、客观化做的三件事，与它做不到的一件事</div>
+                <div class="compact"><p>第五段的误差最隐蔽：它不是硬件问题，而是「同一个特征名在两台设备上算法不同」。所以设备说明书里必须写清特征定义，而不是只写「可输出 28 种脉象」。特征定义不公开，跨设备比较就只能靠黑箱对黑箱，只能得出「不一样」，无法得出「谁对」。</p>
+<h3 id="1-3-四诊合参不能靠-四路特征拼接">1.3 四诊合参不能靠「四路特征拼接」</h3>
+<p>工程上最省事的做法是把舌、声、问、脉四组特征拼成一个大向量，交给一个分类器。这条路在指标上往往还行，但它有一个结构性问题：<strong>它把「合参」当成加权求和，而合参在临床上是相互修正。</strong></p>
+<p>举个例子（合成案例）：患者舌淡、脉细、自述乏力，若三路特征都给「气虚」加分，拼接模型必然给出气虚；而临床医师看到「脉细而数、舌淡胖有齿痕」，会改判为「阳虚水泛」——<strong>同一组征象，在不同组合关系下指向不同结论</strong>。拼接向量表达不了这种「组合关系」，它只能表达「每个特征各自贡献多少」。</p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、客观化做的三件事，与它做不到的一件事</div>
+                <div class="compact"><p>可行的折中不是不要模型，而是保留一层关系约束：把「某几个征象同时出现才成立」写成规则或图上的结构，让模型只在结构允许的组合内学习权重。代价是规则要人维护（第 5 章），收益是模型的结论能被医师按「因为这几条同时出现」来复核。
+一个可执行的验收项：请三位医师各看同一批 50 例的四诊信息，要求他们写出「哪几条征象同时出现才支持这个结论」。三人写出的组合若有较大重叠，说明这套关系约束有共识基础；若几乎不重叠，说明该做的是先把判读口径谈清，而不是先建模型。这一项的成本是三位医师各半小时，收益是避免用一年时间做一个没人能复核的组合模型。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、采样：先把数据量算出来，再谈模型</div>
+                <div class="compact"><p>采样定理说得很干脆：要无失真重建最高频率为 <span class="math">f<sub><span class="math-op">max</span></sub></span> 的信号，采样率必须满足</p>
+<span class="math-block">f<sub>s</sub> ≥ 2 f<sub><span class="math-op">max</span></sub></span>
+<p>脉象压力波形的主要成分在 20 Hz 以内，但重搏波切迹、脉搏波传导的细节会到 30–40 Hz。取 <span class="math">f<sub><span class="math-op">max</span></sub>=40</span> Hz，理论下限 80 Hz；工程上取 200 Hz，留 2.5 倍裕度，用于抗混叠滤波的过渡带。</p>
+<p>数据量随之而来：</p>
+<blockquote><p><strong>演算设定：</strong> 3 通道 × 200 Hz × 16 bit × 30 分钟。</p></blockquote>
+<ul><li>字节数：200 × 2 × 3 × 1,800 = <strong>2,160,000 B ≈ 2.06 MiB/人次</strong></li><li>若一年 1,000 人次：<strong>≈ 2.01 GB</strong></li></ul></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、采样：先把数据量算出来，再谈模型</div>
+                <div class="compact"><p>这个量级看着不大，但它只是<strong>原始波形</strong>。真实系统里还要存：定标记录、体位与采集体征、质控标签、判读结论。四样加起来的存储量通常是原始波形的 1.2–1.5 倍，而<strong>标注成本</strong>远超存储成本。如果为了省钱把采样降到 100 Hz，数据量减半（1.03 MiB），代价是把 40 Hz 以上的成分折叠进低频——混叠不会报错，它只会让「切迹变钝」，而这个变化恰好落在判读最敏感的地方。</p>
+<p>所以采样率的选择有一条不算优雅但很实用的判据：<strong>先确定判读规则需要多高的时间分辨率，再倒推采样率</strong>，而不是先买设备再补规则。反过来做，最后一定会在「设备支持 500 Hz」和「算法只用 50 Hz 特征」之间浪费三年。</p>
+<h3 id="2-1-量化位数决定动态范围-不只是-更清楚">2.1 量化位数决定动态范围，不只是「更清楚」</h3></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、采样：先把数据量算出来，再谈模型</div>
+                <div class="compact dense"><p>常见的误解是把位数当成清晰度。位数给的是<strong>动态范围</strong>：n 位量化把满量程分成 <span class="math">2<sup>n</sup></span> 级，理论信噪比约 <span class="math">6.02n</span> dB。16 位约 96 dB，12 位约 72 dB——差的 24 dB 不是「稍微清楚一点」，而是「小声的那部分还在不在」。</p>
+<p>脉象与舌象都吃这一条：重搏波切迹、苔质的细微纹理，都落在小幅度的信号里。位数不够时，它们不是变模糊，而是直接落进量化噪声里消失。</p>
+<blockquote><p><strong>演算设定：</strong> 满量程 ±5 mV，分别用 16 位与 12 位量化。</p></blockquote>
+<ul><li>16 位：最小可分辨约 0.15 μV</li><li>12 位：最小可分辨约 2.4 μV——比前者粗 16 倍</li><li>若目标特征幅度约 5 μV，12 位下只剩两级，特征基本不可用</li></ul>
+<p>这条算术解释了为什么「同样的算法换设备就掉点」：不是算法不鲁棒，是新设备的量化台阶比特征幅度还粗。选型时先问「最小可分辨量」，再问「采样率」，最后才问「支持多少种输出」——顺序反了就买到一台会输出很多标签、但标签都不可复现的机器。</p>
+<h3 id="2-2-稳态-要定义成可执行的条件">2.2 「稳态」要定义成可执行的条件</h3></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、采样：先把数据量算出来，再谈模型</div>
+                <div class="compact dense"><p>临床要当场出结论，设备要安静稳态，两者的冲突只能靠把「稳态」写成条件来解决。可执行的写法是三条：</p>
+<ul><li><strong>体位</strong>：坐位或仰卧，前臂与心脏同高，具体以设备说明书与操作规范为准；</li><li><strong>静息时长</strong>：进入采集前静息一段时间，以心率变异趋于平稳为准【教学设定：通常数分钟量级，具体取值依设备与人群】；</li><li><strong>采集时长</strong>：覆盖若干个完整呼吸周期，使低频漂移可被估计【教学设定：以能覆盖两个以上呼吸周期为下限】。</li></ul>
+<p>写成条件之后，「采不到合格数据」就变成一个可统计的事件（无效片段率），而不是一句「患者不配合」。这个转换很关键：前者能改进流程，后者只能归咎于人。</p>
+<h3 id="2-3-采样率与判读分辨率是一条链上的两端">2.3 采样率与判读分辨率是一条链上的两端</h3>
+<p>采样率不是越高越好，它受判读分辨率的约束。判据可以写成一句：<strong>采样率只要覆盖到判读所需的最快变化，再高就是给存储和算力付费。</strong></p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、采样：先把数据量算出来，再谈模型</div>
+                <div class="compact dense"><p>设判读需要分辨的最短时间结构为 <span class="math">Delta t</span>（例如重搏波切迹的宽度），则采样间隔必须显著小于 <span class="math">Delta t</span>，工程上取 <span class="math">Delta t/5</span> 到 <span class="math">Delta t/10</span> 已足够。反过来，若判读规则只用到每秒级的趋势（如脉率、节律），把采样率提到上千赫兹不会让判读更准，只会让噪声占比更高。</p>
+<blockquote><p><strong>演算设定：</strong> 判读所需最短结构 20 ms。</p></blockquote>
+<ul><li>采样间隔取 4 ms（250 Hz）→ 每结构 5 个点，够用</li><li>取 1 ms（1,000 Hz）→ 每结构 20 个点，存储翻 4 倍，判读无改善</li><li>取 20 ms（50 Hz）→ 每结构 1 个点，切迹被抹平</li></ul>
+<p>这条链还有一个反向用法：<strong>先用低频采集做筛查，再对可疑段做高频复采</strong>。它把存储压到很低，代价是需要两套采集流程——而两套流程之间的可比性，又回到第 4 章讲的设备一致性问题。</p>
+<h3 id="2-4-样本单位有三种-切分要按最粗的那一种">2.4 样本单位有三种，切分要按最粗的那一种</h3></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、采样：先把数据量算出来，再谈模型</div>
+                <div class="compact"><p>四诊数据里，「样本」至少有三种单位：<strong>一段信号</strong>（一次采集的一段波形）、<strong>一次采集</strong>（一个受试者在一个体位下的全部通道）、<strong>一个人</strong>（同一受试者的多次采集）。模型训练时通常按段切，但切分必须按人分组——同一个人不同体位的片段高度相关，随机分到两侧就是主体泄露。</p>
+<p>图像类数据同理：同一次采集的连续帧是近重复样本，按帧随机切会让测试集里塞满「训练集的邻帧」。正确的写法是先按采集会话分组，再在组间划分；报告里要写「切分单位：受试者」，而不是「随机 8:2」。样本单位写错，指标会高得离谱，而且在内部验证里几乎看不出来，只有换一批人采集时才暴露。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、三类质控：信号、标注、设备</div>
+                <div class="compact dense"><p>数据质量不是一句「做好清洗」，它是三条独立的流水线，各自的指标不同、责任人也不同：</p>
+<div class="table-wrap"><table><thead><tr><th>质控</th><th>检查什么</th><th>典型指标</th><th>失效后果</th></tr></thead><tbody><tr><td>信号质控</td><td>伪影、断点、基线漂移、饱和</td><td>有效片段占比、信噪比</td><td>特征被伪影主导，模型学到「体位」</td></tr><tr><td>标注质控</td><td>双标一致性、仲裁率</td><td>Cohen's κ、分歧条目清单</td><td>标签噪声封顶，指标不可解释</td></tr><tr><td>设备质控</td><td>定标溯源、批次差异、老化</td><td>定标偏差、批间差</td><td>换设备即掉点，且无法归因</td></tr></tbody></table></div>
+<p>信号质控要先于一切，因为它决定「这条记录算不算样本」。做一个粗账：</p>
+<blockquote><p><strong>演算设定：</strong> 计划采集 1,000 人次，其中 8% 的片段因运动伪影、体位变动被判无效，需要重采；重采成功率 70%。</p></blockquote>
+<ul><li>有效样本：1,000 × 0.92 = 920</li><li>需重采 80 人次，成功 56 人次</li><li>最终有效：<strong>976 人次</strong>，即原计划的 97.6%</li></ul></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、三类质控：信号、标注、设备</div>
+                <div class="compact"><p>这个数字说明：质控做得好，损失不到 3%；质控缺失，那 80 条伪影样本会直接进训练集，模型学到的是「谁在采集时动了一下」。更麻烦的是，这类错误在内部验证里几乎看不出来——因为训练集与测试集来自同一批采集，伪影分布一致。它会以另一种形式出现：换到另一台设备、另一个采集员，指标突然垮掉，而团队只会怀疑「算法泛化性差」。</p>
+<p>标注质控与设备质控的关系值得单独说一句：<strong>设备偏倚会伪装成标注分歧</strong>。两位医师对同一批舌象判读不一致，可能不是他们的标准不同，而是他们面前的显示器色温不同。所以一致性分析的第一个动作，永远是排除设备因素，而不是加培训。</p>
+<h3 id="3-1-质控要抽样-不能靠-全查一遍">3.1 质控要抽样，不能靠「全查一遍」</h3>
+<p>全查不可行，抽样必须分层。分层维度只有三个，按影响大小排：设备（批次）、采集员、时段。每个维度抽少量样本，就能看出问题是系统性的还是偶发的：</p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、三类质控：信号、标注、设备</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>抽样层</th><th>抽多少（示例）</th><th>看什么</th><th>判读</th></tr></thead><tbody><tr><td>按设备批次</td><td>每批若干例</td><td>定标偏差、色温</td><td>批间差超限即停用该批</td></tr><tr><td>按采集员</td><td>每人若干例</td><td>无效片段率</td><td>显著高于他人则回训</td></tr><tr><td>按时段</td><td>每月固定若干例</td><td>基线漂移、老化</td><td>随时间单向变化即换耗材</td></tr></tbody></table></div>
+<p>抽样报告要带区间（第 6 章会给公式）。只报一个「合格率 96%」而不说抽了多少例，读者无法判断这是「真的 96%」还是「抽了 20 例碰巧 96%」。</p>
+<h3 id="3-2-无效片段有三种处置-报告方式不同">3.2 无效片段有三种处置，报告方式不同</h3>
+<p>信号质控判出无效片段后，处置只有三种，各有各的代价：</p>
+<ul><li><strong>剔除</strong>：不进入分析。代价是样本量下降，且剔除如果与病情相关（重症患者更难配合），会引入选择偏倚；</li><li><strong>修复</strong>：去基线漂移、补断点。代价是修复本身可能抹掉真实特征，必须记录修复前后差异；</li><li><strong>保留并标记</strong>：让模型自己学「带伪影的样本」。代价是需要足量伪影样本，否则模型学到的是伪影标签。</li></ul></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、三类质控：信号、标注、设备</div>
+                <div class="compact dense"><p>三种处置都必须报<strong>无效片段率</strong>，并且按来源分类（运动、体位、接触不良、设备故障）。只报一个总数，等于放弃了改进的入口——因为不同来源对应完全不同的整改动作。</p>
+<h3 id="3-3-设备老化要按趋势判-不按单点判">3.3 设备老化要按趋势判，不按单点判</h3>
+<p>设备质控最容易犯的错是「这次合格就继续用」。老化是单向过程，单点合格不能排除它已经在漂：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>单点合格</th><th>趋势合格</th></tr></thead><tbody><tr><td>定标偏差</td><td>在允差内</td><td>连续若干批同向增加即预警</td></tr><tr><td>无效片段率</td><td>低于阈值</td><td>按月上升即检查耗材与探头</td></tr><tr><td>批间差</td><td>批内一致</td><td>批间差逐批扩大即安排校准</td></tr></tbody></table></div>
+<p>趋势判定的好处是它给出提前量：等到单点超差再换件，中间已经产生了一批不可比的数据，而修复这批数据要重新采集。所以质控报告应当同时给「当期是否合格」与「趋势是否单向」，后者才决定要不要提前处置。</p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、设备偏倚：4 个单位的偏移，12 个百分点的错误率</div>
+                <div class="compact dense"><p>设备偏倚的危害可以用一个极简的信号检测模型算清楚。设两类舌色在某颜色轴上均值相差 12 个单位，类内标准差 5，则标准化距离</p>
+<span class="math-block">d'=<span class="frac"><span class="frac-num">|μ<sub>1</sub>-μ<sub>2</sub>|</span><span class="frac-den">σ</span></span>=<span class="frac"><span class="frac-num">12</span><span class="frac-den">5</span></span>=2.4</span>
+<p>两类等先验、等方差时，最小错误率为 <span class="math">Φ(-d'/2)</span>：</p>
+<ul><li><span class="math">d'=2.4</span>：<span class="math">Φ(-1.2)≈ 11.5%</span></li><li>换设备后整体偏移 4 个单位，类间差降到 8：<span class="math">d'=1.6</span>，<span class="math">Φ(-0.8)≈ 21.2%</span></li><li>若偏移到 6 个单位：<span class="math">d'=1.2</span>，<span class="math">Φ(-0.6)≈ 27.4%</span></li></ul>
+<p>一个「看起来很小」的 4 单位偏移，把理论错误率从 11.5% 推到 21.2%——接近翻倍。这就是为什么设备质控里定标溯源比算法调参重要：算法能把 11.5% 优化到 9%，但救不回 21.2%。</p>
+<p>工程上的应对有三层，成本递增：</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、设备偏倚：4 个单位的偏移，12 个百分点的错误率</div>
+                <div class="compact"><ol><li><strong>定标与色卡</strong>：每次采集带标准色卡，把设备差异压到可接受范围（工业上常把 ΔE 约 2–3 视为刚可察觉，中医舌色判读要求更严）。</li><li><strong>域适应</strong>：在目标设备上采少量样本做微调或标准化（如颜色迁移），代价是新设备上线必须带一批标注。</li><li><strong>设备锁定</strong>：只允许注册过的设备入网，把「换设备」变成一次受控变更——这是最土的办法，也是最可靠的办法。</li></ol>
+<p>三层里第 3 层最常被跳过，因为它看起来「限制创新」。但第 1 章说过，模型迭代在监管上是变更；设备更换在数据上是同一件事，只是没人给它建流程。</p>
+<h3 id="4-1-设备间一致性要用配对数据量-不能用-都挺准">4.1 设备间一致性要用配对数据量，不能用「都挺准」</h3>
+<p>两台设备是否可互换，判据不是各自对金标准的准确率，而是<strong>它们对同一批对象的读数是否一致</strong>。配对数据的分析有三件套：</p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、设备偏倚：4 个单位的偏移，12 个百分点的错误率</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>方法</th><th>回答什么</th><th>读法</th></tr></thead><tbody><tr><td>配对差值均值与区间</td><td>是否存在系统偏移</td><td>均值偏离 0 且区间不含 0，即有系统偏移</td></tr><tr><td>一致性界限（差值 95% 区间）</td><td>互换后会差多少</td><td>界限宽度须小于临床可接受差</td></tr><tr><td>组内相关系数</td><td>一致性占总变异的比例</td><td>只作辅助，不能替代差值分析</td></tr></tbody></table></div>
+<p>关键在第二行：<strong>临床可接受差必须先定，再看数据</strong>。先看数据再定标准，永远能找到「还不错」的说法。可接受差的来源是判读规则——如果脉象判读对某个特征的容差是某个量级，那么设备差值超过这个量级就不能互换。这条判据把「设备一致性」从统计学问题拉回到临床问题，也让它变得可争论：争论的焦点应该是容差，而不是相关系数。</p>
+<h3 id="4-2-域适应三种做法-代价都在数据侧">4.2 域适应三种做法，代价都在数据侧</h3>
+<p>换设备后想把模型拉回来，常见三条路：</p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、设备偏倚：4 个单位的偏移，12 个百分点的错误率</div>
+                <div class="compact"><ol><li><strong>重定标</strong>：用标准件把新设备拉回旧刻度。最便宜，前提是设备可定标、漂移是线性的；</li><li><strong>特征标准化</strong>：在新设备上采少量样本，估计变换把特征对齐。中等成本，前提是有配对采集；</li><li><strong>重训或微调</strong>：在新设备的数据上再训一轮。最贵，且需要标注。</li></ol>
+<p>三条路的共同前提是「新设备上有一批可信的参照」。没有参照的域适应只能在无标签数据上做分布对齐，效果无法验收——因为它没有金标准可对。所以工程上的顺序永远是：<strong>先建参照集（每台新设备固定若干例配对采集），再谈任何自适应方法。</strong> 参照集是资产，方法只是消耗它的方式。</p>
+<h3 id="4-3-换设备应当走一次受控变更">4.3 换设备应当走一次受控变更</h3>
+<p>把换设备当成一次受控变更，清单只有五项，但缺一项就会在半年后爆：</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、设备偏倚：4 个单位的偏移，12 个百分点的错误率</div>
+                <div class="compact"><ol><li><strong>变更单</strong>：记录新旧型号、序列号、定标结果、生效日期与影响范围；</li><li><strong>配对采集</strong>：新旧设备对同一批对象各采一次，作为参照集（4.1）；</li><li><strong>指标比对</strong>：在参照集上比对新旧设备的特征分布与判读一致率，给出差值区间；</li><li><strong>模型处置</strong>：明确是重定标、标准化还是重训，并保留旧版本以便回退；</li><li><strong>通知与培训</strong>：采集员知道流程变了，读片人知道数值口径变了。</li></ol>
+<p>五项里第 5 项最常被跳过，而它恰恰决定「数据能不能连着看」。数值口径变了而不通知，读片人会把「新设备的正常范围」当成异常，这类误判在切换后的头几周集中出现，然后被误记成「模型不稳定」。</p>
+<h3 id="4-4-上线后要看两条线-特征分位与判读一致率">4.4 上线后要看两条线：特征分位与判读一致率</h3></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、设备偏倚：4 个单位的偏移，12 个百分点的错误率</div>
+                <div class="compact"><p>设备与流程一稳定，最容易松掉的是监测。可执行的最小监测是两条线：<strong>特征分位线</strong>（关键特征的中位数与 5%／95% 分位，按周画）和<strong>判读一致率线</strong>（每周抽若干例与医师判读比对）。前者发现输入侧漂移，后者发现输出侧退化，两者的盲区互补，缺一条就会误判。</p>
+<p>阈值要事先写死，不能等看到曲线再定。【教学设定】例如「特征中位数偏离基线超过一个历史标准差即预警、判读一致率连续三周低于基线 5 个百分点即复核」——具体的数与观察期须按科室的病例量确定，不存在通用值。曲线异动时先确认另一条是否同步：只动一条，优先查设备、采集员与流程，而不是先怀疑模型。</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、客观化的边界：可测量不等于可诊断</div>
+                <div class="compact dense"><p>把这一章收在一句不太好听的话上：<strong>传感器能量化的，是「象」的物理代理量，不是「证」的归属。</strong></p>
+<p>「舌淡红、苔薄白、脉浮紧」可以测得很准——色度值、苔厚指数、压力波形的上升支斜率，都能给出带单位、带误差的数。但「这是风寒表证」不是这些数的函数，它还要加上病程、体质、时令、以及医师对「整体」的判断。所以一条四诊仪的正确输出形态是：</p>
+<ul><li><strong>测量层</strong>：值 + 单位 + 不确定度 + 质控标记（可自动，可复算）</li><li><strong>判读层</strong>：候选证候 + 概率 + 支持该判断的具体特征（半自动，须人确认）</li><li><strong>结论层</strong>：由医师签字（不自动）</li></ul>
+<p>三层里，第一层是纯工程，做好就能用；第二层是模型，需要外部验证；第三层不在系统里。把第三层写进系统，是这一类项目最常见的越界。</p>
+<h3 id="5-1-测量不确定度要按来源分列-不能只给一个总误差">5.1 测量不确定度要按来源分列，不能只给一个总误差</h3>
+<p>一台设备报「误差 ±5%」，信息量很低。有用的写法是按来源分列，再合成：</p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、客观化的边界：可测量不等于可诊断</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>来源</th><th>类型</th><th>怎么估</th></tr></thead><tbody><tr><td>定标件失准</td><td>B 类（非统计）</td><td>依证书给出的允差</td></tr><tr><td>重复测量波动</td><td>A 类（统计）</td><td>同对象多次测量的标准差</td></tr><tr><td>设备间差异</td><td>B 类</td><td>配对数据的系统偏移</td></tr><tr><td>操作者差异</td><td>A 类</td><td>多采集员的方差分量</td></tr></tbody></table></div>
+<p>分列之后再合成（方和根），得到的不确定度才可解释：它告诉你「这个数的不确定性主要来自哪一段」。若主要来自操作者，改进方向是流程与培训；若主要来自设备间差异，改进方向是定标与锁定。只给总误差，这两种改进无法区分。</p>
+<h3 id="5-2-三层输出在系统里对应三个接口">5.2 三层输出在系统里对应三个接口</h3>
+<p>回到第 5.1 节的三层结构，它在工程上是三个不同的接口，混在一个接口里就会越界：</p>
+<ul><li><strong>测量接口</strong>：返回数值、单位、不确定度、质控标记。可自动调用，可批量复算；</li><li><strong>判读接口</strong>：返回候选、概率、支持特征。必须带模型版本，且必须允许「无结论」；</li><li><strong>结论接口</strong>：不接受程序调用，只接受具备资质的人提交，附带签字与时间。</li></ul></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、客观化的边界：可测量不等于可诊断</div>
+                <div class="compact dense"><p>三个接口的权限不同，审计要求也不同：测量接口记调用量即可，判读接口要记输入摘要与版本，结论接口要记完整日志（第 7 章的五要素）。把三者压成一个接口，最常见的后果是「判读结果被当成结论直接进病历」——不是有人故意越界，而是系统里根本没有那道分界。</p>
+<p>到这里可以把客观化收成一句：<strong>换传感器不改理论，改的是「可复算」的范围；把可复算的范围扩到哪一层，就在哪一层承担误差与责任。</strong></p>
+<h3 id="5-3-客观化的三项成本-要写在立项书的同一页">5.3 客观化的三项成本，要写在立项书的同一页</h3>
+<p>评估一台四诊设备值不值得上，只有三项成本，但三者常被拆到三个部门，于是没人算总账：</p>
+<div class="table-wrap"><table><thead><tr><th>成本项</th><th>内容</th><th>谁来付</th></tr></thead><tbody><tr><td>设备与耗材</td><td>采购、定标件、色卡、探头更换</td><td>设备科</td></tr><tr><td>质控与数据</td><td>参照集采集、抽检、存储与备份</td><td>信息科 / 科室</td></tr><tr><td>判读与培训</td><td>读片人时间、口径对齐、复核</td><td>临床科室</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、客观化的边界：可测量不等于可诊断</div>
+                <div class="compact"><p>三项里第二项最容易被低估，因为它不产生任何「新功能」，只是让已有的数字可信。立项书只写第一项，项目就会在质控上欠账；欠账的表现不是设备坏了，而是<strong>数据看起来齐全、实际不可比</strong>——等到要写论文或做验证时才发现，而那时补采的成本已经是当初的数倍。</p>
+<p>这一节与第 2 章的「来路决定评价方式」是同一件事的两面：设备决定数据的物理来路，质控决定数据的可信来路。两者都不在模型里，但都决定模型能得出什么结论。</p>
+<p>「善诊者，察色按脉，先别阴阳。」——《素问·阴阳应象大论》。「别阴阳」这个动作，古人交给的是人；今天能交给机器的，是让「察」和「按」留下可复算的记录。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ul><li>文中所有数据量、错误率、偏移量均为<strong>演算设定</strong>，用于演示关系；不代表任何具体设备的实测性能。设备指标须以型式检验报告与临床评价资料为准。</li><li>采样率的取值是工程折中，不是标准规定；真实系统须按信号带宽、抗混叠滤波器设计与判读需求共同确定。</li><li>本章不推荐任何器械品类或厂商，也不评价具体产品的准确性。「六类器械」「六条通道」的教材分类只作结构参考。</li><li>客观化有一个真实的伦理代价：把「指下感觉」变成数字，会让一部分依赖手感的经验失去表达渠道。承认这一点，比宣称「全面客观化」更诚实。</li><li>四诊信息属于个人健康信息，采集与留存须遵守知情同意与数据安全要求；本章的技术讨论不构成合规意见。</li></ul>
+<p><strong>免责声明：</strong> 本章为中医四诊客观化与医学信号工程的讨论，不构成诊疗建议或器械选型建议；临床判断以执业医师为准，设备使用以注册证载明的适用范围为准。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

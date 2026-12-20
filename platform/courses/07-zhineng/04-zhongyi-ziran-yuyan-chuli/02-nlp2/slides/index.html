@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 2 章 · 分词、术语与规范化 · 幻灯片</title>
+<title>第 2 章 · 分词切错的不是词，是概念边界 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,216 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 2 章 · 分词、术语与规范化</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 2 章 · 分词切错的不是词，是概念边界</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·分词、术语与规范化》」——教材第2章。本章要回答的是：分词、术语与规范化：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「名不正则言不顺。」——《论语·子路》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">分词、术语与规范化：本课第 2 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">底本第 2 章只有 12 个单元、1,126 汉字，而这 12 个单元讲的是本体七步法与知识树分层，没有一节讲中文分词。可本课要处理的对象里，「头项强痛」是一个症、「脉浮」是一个脉象、「麻黄汤」是一个方，三个字符串的切法各不相同，切错一个，后面六类实体全部错位。于是本章的分词不是「把句子切成词」，是「把字符串对齐到术语表的条目上」——判据是术语，不是语言学上的词。</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（文本处理的判据是「抽得出、说得清出处、退得回人」：抽不准就标不确定，不许编）+ 知识积累（本章 12 单元 1,126 汉字；三辨主 <strong>文本与术语 3</strong>；四位面（章群结构）主 <strong>语料与边界 1126</strong>；引书 <strong>2 部 2 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（古汉语以单音节词为主，「词」这个单位在原文里并不成立，硬切必然产生大量伪词与碎词） + 知识积累（术语表的颗粒度本身不统一：症候有的到四字，有的只到单字，分词器只能服从术语表而不能服从统计）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、古汉语里没有「词」这个单位</div>
+                <div class="compact"><p>现代汉语分词的前提是：词是最小的能独立运用的单位，长度二到四字，边界大致可由统计确定。这三个前提在医古文里同时不成立。</p>
+<p>「太阳之为病，脉浮，头项强痛而恶寒。」按现代汉语切：太阳/之/为/病/脉/浮/头项/强痛/而/恶寒。按中医术语切：太阳病/脉浮/头项强痛/恶寒。两种切法的差别不是精度，是<strong>对象</strong>：前者切的是语言单位，后者切的是概念条目。</p>
+<p>再看「麻黄汤去麻黄」这五个字。语言学上切是麻黄/汤/去/麻黄，四个单位；语义上是一个方名变体（麻黄汤去麻黄）加一个「去」的配伍操作。如果按语言学切，系统会抽出两个「麻黄」，一个是药，一个是方名的构件，然后很可能把它们合成一条「方含药」的关系——而这条关系恰好是错的，因为这个方恰恰去了麻黄。</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、古汉语里没有「词」这个单位</div>
+                <div class="compact"><p>这就是本章的核心判据：<strong>分词的目标不是还原词，是让每个 span 唯一对应到术语表里的一条</strong>。对不上的，宁可留作未登录候选，也不要硬切。硬切的坏处不是难看，是它凭空造出一个「合法」的实体，而这个实体在医学上不存在。</p>
+<h3 id="术语表不是一部-是六部">术语表不是一部，是六部</h3>
+<p>既然切分的依据是术语而不是词，第一步就得把术语按类分开建表。六类的边界规则不同，混在一张表里必然互相污染：</p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、古汉语里没有「词」这个单位</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>类</th><th>最长长度</th><th>允许的构词</th><th>典型误切</th><th>别名策略</th></tr></thead><tbody><tr><td>药</td><td>四字（如「醋制香附」）</td><td>本名＋炮制＋产地</td><td>「炙甘草」被切成「炙／甘草」</td><td>炮制单列属性，不入别名</td></tr><tr><td>方</td><td>七字以上（如「桂枝加芍药汤」）</td><td>药名＋剂型＋加减</td><td>「麻黄汤」被切成「麻黄／汤」</td><td>同源方各立条目，不合并</td></tr><tr><td>证</td><td>六字（如「风寒表实证」）</td><td>病位＋病性＋证</td><td>「太阳伤寒证」被切出「伤寒」</td><td>同证异名入别名，带出处</td></tr><tr><td>症</td><td>五字（如「但欲寐」）</td><td>症名＋程度</td><td>「微恶寒」被切成「微／恶寒」</td><td>程度入属性，不入别名</td></tr><tr><td>脉</td><td>三字（如「寸浮」）</td><td>部位＋脉象</td><td>「脉浮」被切成「脉／浮」</td><td>部位入属性</td></tr><tr><td>穴</td><td>四字（如「足三里」）</td><td>经名＋穴名</td><td>「三里」归错经</td><td>简称入别名，须上下文消歧</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、古汉语里没有「词」这个单位</div>
+                <div class="compact"><p>六张表带来的第一个工程后果是匹配顺序：必须<strong>长串优先、跨表竞争</strong>。一句「桂枝加芍药汤主之」，方表命中七字，药表也能命中「桂枝」「芍药」，若按表逐个匹配再拼接，方名会被药名切碎。正确做法是把六张表并成一个按长度降序的匹配器，命中即消费，不再回头；命中的类别随 span 一起输出，供下游按类处理。这样「桂枝加芍药汤」整串归方，其中「桂枝」「芍药」作为方内组成，由第 7 章的关系层补齐，而不是在分词阶段重复切出两个药。</p>
+<p>第二个后果是<strong>同词异指必须按表分流</strong>。「三里」在穴表里是简称，可能是手三里也可能是足三里，必须看上下文里的经名；「中风」在证表里是太阳病的一个证型，在病名表里是脑血管意外；「伤寒」在《素问》语境是广义，在《伤寒论》太阳病篇是狭义。这类字符串不允许在任何一张表里「合并成一个概念」，只能按 <code>(词形, 类, 出处)</code> 三元组分别立条。合并的诱惑很大，因为它能让统计看起来更干净，但代价是后续所有判断都建立在一个错误的等同之上。</p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、古汉语里没有「词」这个单位</div>
+                <div class="compact"><p>第三个后果是<strong>未登录术语的处理要有制度</strong>。术语表再全也有漏，漏掉的串不能就地硬切，而要进候选池，按三条判据排序：频次、左右邻接的多样性、是否落在已知术语的内部。落在已知术语内部的，多半是切分残留；左右邻接极杂的，才可能是新术语。候选池每周过一遍，由人决定「入表」「作为别名」「丢弃」三选一。这个流程慢，但它保证了术语表的每一次增长都有依据；若允许模型自动入表，三个月后表里就会混进一批「看起来像术语」的碎片，而没人说得清它们从哪来。</p>
+<p>冷启动的顺序也值得说。不要一开始就追求六表齐全：先建症表与药表，因为这两类的条目最多、边界最清楚、下游用得最频繁；方表次之，因为方名依赖药名，药表不稳时方表也稳不了；证、脉、穴三表可以先用权威目录导入，再逐步补别名。按这个顺序，第一批语料就能跑通「切分—对齐—抽取」的最小链路，而不必等到六表都完备。反过来先建证表，会卡在「证名与症名一字之差」上，几个月都定不下来，而这条链路的其余部分早已可以工作。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、句读：标点不是数据，是判断</div>
+                <div class="compact dense"><p>今本古籍的标点是后人加的。第 1 章把这一点记为语料字段，这里要说它的后果：<strong>断句本身是一次语义决策，而这次决策会被下游当作既成事实</strong>。</p>
+<p>《素问·生气通天论》有一句常被拿来作断句练习：「因于湿首如裹湿热不攘大筋緛短小筋弛长緛短为拘弛长为痿」。通行断法是：</p>
+<blockquote><p>因于湿，首如裹；湿热不攘，大筋緛短，小筋弛长。緛短为拘，弛长为痿。</p></blockquote>
+<p>若断成「因于湿首，如裹」，湿就从病因变成了「湿首」这个部位，全句的病机解释随之改变。两种断法字面上都读得通，区别在医理——而医理不在字符串里。</p>
+<p>工程上能用的判据有三类，都不完备：</p>
+<ul><li><strong>虚词</strong>：「者」「也」「而」「故」「若」「之」的分布有强规律，「…者，…也」是判断句的框。</li><li><strong>对文</strong>：上下句结构对称处，断点也在对称位置。「大筋緛短」对「小筋弛长」，「緛短为拘」对「弛长为痿」。</li><li><strong>句长分布</strong>：同一部书的句子长度有惯性，异常长句多半漏断。</li></ul></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、句读：标点不是数据，是判断</div>
+                <div class="compact dense"><p>三类判据合起来能给出候选，但<strong>不能给出唯一解</strong>。所以断句的产出必须是「候选 + 置信 + 依据」，而不是一串加了逗号的文本。这与分词是同一条纪律：不确定处要显式留白。</p>
+<p>有一条反直觉的事实可以说明为什么不能迷信标点。把《伤寒论》太阳病前三条取出来做字符 bigram 统计，共 71 个字符、55 个不同的 bigram，出现最多的是「太阳」三次；紧跟其后的是「病，」「，脉」「发热」各三次。也就是说，<strong>逗号与「脉」组成的二元组，和「发热」一样高频</strong>。标点是今人加的，却在统计上成了最强的边界信号——模型学到的很可能不是医理，是标点习惯。</p>
+<h3 id="断句要做成一条可复核的流程">断句要做成一条可复核的流程</h3>
+<p>断句既然是判断，就不能只有「给一个结果」这一种输出。可行的流程是四步，每步都留痕：</p>
+<p>第一步，生成候选。对每个可能断点的位置，按虚词、对文、句长三类信号各给一个分数，分数高的若干位置进候选集。候选集要允许「不断」这个选项，否则再短的句子也会被切。</p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、句读：标点不是数据，是判断</div>
+                <div class="compact"><p>第二步，约束过滤。用硬规则去掉不可能的候选：句末不能是「之」「而」这类纯连接词；引文内部不断；「…者，…也」的「者」后必须有断点。硬规则的作用不是提高准确率，是把候选压到人能看完的规模。</p>
+<p>第三步，人确认。确认的对象不是「断得对不对」，而是「这一处依据哪条信号」。把依据写下来的好处是争议可讨论：两位标注员给出了不同断法，比较的是依据，而不是谁资历高。</p>
+<p>第四步，留档。每条断点记 <code>(位置, 依据类, 依据说明, 确认人, 版本)</code>。没有这一步，断句就成了一次性劳动——同一段文本第二次处理时，没有人知道上一次为什么这么断。</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、句读：标点不是数据，是判断</div>
+                <div class="compact"><p>流程的代价是慢。一段百字段落，人工确认可能花十几分钟；但断句错误的级联代价远高于这个时间。断句错一处，句级特征全错，实体边界跟着错，关系抽取再错一层，最后评测里表现为「模型不行」，而实际是断句的错。更麻烦的是这类错误在指标上看不出来：断句把「脉浮」并进了上一句，抽取器仍然能在串里找到「脉浮」两个字，只是它所属的句子变了，条件关系丢了。指标不掉，医学含义掉了。</p>
+<p>因此断句的评估要单独做，不能混进实体抽取的总分里。评估的粒度也不必是「整段全对」——那个标准太严，几乎不可能达到。更实用的是「关键断点」评估：由人先标出那些「断错会改变医理」的位置，通常只占全部断点的一两成，然后只在这些位置上算准确率。这样得到的数虽然不能与通用分词基准比较，但它直接对应「会不会读错」，比一个笼统的准确率有用。</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、异体、通假与避讳：归一到今字，但保留原形</div>
+                <div class="compact dense"><p>这一级的处理是纯工程，但方向容易搞反。映射的目标是<strong>让检索与匹配能命中</strong>，不是「改正古人」。所以规则是：归一化用于索引，原字形用于展示与引证，两者都存。</p>
+<div class="table-wrap"><table><thead><tr><th>原字</th><th>今字</th><th>关系</th><th>例</th></tr></thead><tbody><tr><td>鞕</td><td>硬</td><td>异体</td><td>大便鞕</td></tr><tr><td>欬</td><td>咳</td><td>异体</td><td>欬逆上气</td></tr><tr><td>藏</td><td>脏</td><td>通假</td><td>十一藏</td></tr><tr><td>府</td><td>腑</td><td>通假</td><td>六府</td></tr><tr><td>俞</td><td>腧</td><td>通假</td><td>背俞</td></tr><tr><td>内</td><td>纳</td><td>通假</td><td>内药鼻中</td></tr></tbody></table></div>
+<p>映射表要写成可测的形式，而不是散在代码里的条件分支：</p>
+<div class="codeblock"><div class="codeblock-lang">python</div><pre><code class="lang-python">NORM = {
+    &quot;鞕&quot;: &quot;硬&quot;, &quot;欬&quot;: &quot;咳&quot;, &quot;藏&quot;: &quot;脏&quot;, &quot;府&quot;: &quot;腑&quot;,
+    &quot;俞&quot;: &quot;腧&quot;, &quot;内&quot;: &quot;纳&quot;, &quot;齐&quot;: &quot;剂&quot;, &quot;差&quot;: &quot;瘥&quot;,
+}</code></pre></div></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、异体、通假与避讳：归一到今字，但保留原形</div>
+                <div class="compact dense"><p>def normalize(s, table=NORM):
+    &quot;&quot;&quot;只做单字归一；返回 (归一文本, 改写位置列表)&quot;&quot;&quot;
+    out, marks = [], []
+    for i, ch in enumerate(s):
+        if ch in table:
+            out.append(table[ch])
+            marks.append((i, ch, table[ch]))
+        else:
+            out.append(ch)
+    return &quot;&quot;.join(out), marks</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">
+`marks` 是重点。没有它，归一化就是不可逆的：搜「大便硬」能命中，但原文写的是「鞕」，引证时引不出来。医案场景里「引不出原文」等于不能用。
+
+还有一层是**避讳**。刻本因避讳改字，改出来的字与本字往往同音不同义。这一层不能靠通假表，只能靠版本与校勘记，属于第 1 章的第二级噪声。本章的处理是：遇到可疑字保留原样并标 `variant?`，不自动改。宁可留一个待核标记，也不要制造一个看起来干净的错字——错字会被下游当成事实，待核标记不会。</code></pre></div></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、异体、通假与避讳：归一到今字，但保留原形</div>
+                <div class="compact dense"><h3 id="字形问题分四类-只有两类能自动改">字形问题分四类，只有两类能自动改</h3>
+<p>「异体字」是一个笼统的说法，工程上至少要分成四类，因为可自动化的程度不同：</p>
+<div class="table-wrap"><table><thead><tr><th>问题</th><th>例</th><th>判据</th><th>能否自动</th></tr></thead><tbody><tr><td>异体</td><td>鞕／硬、欬／咳</td><td>字书列为同字</td><td>可以，可回滚</td></tr><tr><td>通假</td><td>藏／脏、府／腑、内／纳</td><td>有公认的假借关系，且语境支持</td><td>可以，须带语境条件</td></tr><tr><td>避讳</td><td>缺笔、改字（如避讳改「玄」为「元」）</td><td>只能靠版本与校勘记</td><td>不可以，只标待核</td></tr><tr><td>OCR 形近</td><td>日／曰、己／已／巳、朮／术</td><td>图像相似，需看上下文</td><td>不可以，只标待核</td></tr></tbody></table></div>
+<p>前两类能自动改，是因为它们有外部依据：字书或公认的假借关系。后两类不能，因为它们的依据在文本之外——避讳要知道刻于何朝、避谁的诗；OCR 错字要知道原刻的字形。把后两类也塞进映射表，等于用一个猜测覆盖另一个猜测，而且覆盖之后无法回滚。</p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、异体、通假与避讳：归一到今字，但保留原形</div>
+                <div class="compact"><p>通假这一类的自动化还要加一个条件：<strong>只在语境成立时改</strong>。「内」在「内药鼻中」里是「纳」，在「内伤」里就是本字；若不加条件，全量替换会把「内伤」「外内」全改坏。可行的写法是给映射加一个左邻或右邻的约束表，例如「内」后接「药」「鼻」才转「纳」，「藏」前接数词（「十一藏」「五藏」）才转「脏」。约束表本身要可测：每条约束配一组正例与反例，跑不过就不许上线。</p>
+<p>映射表的工程形态也值得说清。它不该是散在代码里的字典字面量，而应当是一份带版本的数据文件，字段为 <code>(from, to, kind, context, source, note)</code>。<code>kind</code> 取「异体／通假」；<code>context</code> 存左邻右邻约束；<code>source</code> 记依据（哪部字书、哪条校勘记）。这样同一张表既能被归一化程序读，也能被人审阅；改一条，diff 里看得见改了哪一行的哪一栏。代码里的字典字面量做不到这一点，它的修改历史只存在于提交记录里，而提交记录不会告诉你「为什么改」。</p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、异体、通假与避讳：归一到今字，但保留原形</div>
+                <div class="compact"><p>还有一个容易被忽略的细节：归一化之后要保留<strong>字符偏移的映射</strong>。原文的第三个字归一后可能仍然在第三位，但如果做了多对一（如把「已」「巳」都归到「己」），偏移不变而字变了；若做了删除（去掉行间注的符号），偏移就会错位。任何下游要用原文 span 的地方——抽取、引证、回链——都依赖这张偏移表。没有它，归一化就等于把原文和派生文本之间的桥拆了。</p></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、三种切法，三种后果</div>
+                <div class="compact dense"><p>同一个字符串，三种颗粒度：</p>
+<div class="table-wrap"><table><thead><tr><th>切法</th><th>「头项强痛而恶寒」</th><th>好处</th><th>坏处</th></tr></thead><tbody><tr><td>字级</td><td>头/项/强/痛/而/恶/寒</td><td>无需词典，零未登录</td><td>语义全丢，无法对齐术语</td></tr><tr><td>词级（统计）</td><td>头项/强痛/而/恶寒</td><td>边界较自然，可泛化</td><td>术语被切碎，「头项强痛」这个症没了</td></tr><tr><td>术语级</td><td>头项强痛/恶寒</td><td>可直接对齐证候要素</td><td>依赖词表，未登录术语全漏</td></tr></tbody></table></div>
+<p>实践中的做法是三段式：</p>
+<ol><li><strong>词典优先</strong>：术语表按长度降序做最大匹配，长的先匹配，「头项强痛」优先于「头项」。</li><li><strong>统计兜底</strong>：未命中的片段交给统计分词或字级 n-gram，产出候选而非定论。</li><li><strong>候选池</strong>：未登录的高频串进候选池，等人确认后入表，而不是就地硬切。</li></ol></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、三种切法，三种后果</div>
+                <div class="compact"><p>最大匹配的经典失败是「麻黄汤」被切成「麻黄/汤」。原因很简单：如果词典里「麻黄」是药、「汤」是剂型，而「麻黄汤」不在方剂表里，最大匹配就会给出这个错切。于是词表的覆盖面决定分词质量，而词表的覆盖面又依赖分词去发现新词——这是一个循环。</p>
+<p>打破循环的办法不是调算法，是<strong>换粒度</strong>：先按药、方、证、症、脉、穴六类分别建表，方剂表里必须有「麻黄汤」「麻黄加术汤」「三拗汤」这类同源方，否则任何分词器都会把它们切碎。第 7 章会展开这六类实体的边界麻烦，本章只需记住一条：分词的词典不是一部，是六部。</p>
+<p>未登录词（OOV）的发现有一套可操作的流程，不必靠灵感。第一步，把语料按术语表切分，收集所有「无法归入任何术语的最长连续片段」。第二步，按频次与左右邻接的多样性排序——左右邻接越杂，越可能是一个独立的词；左右邻接越固定，越可能是某个更长术语的一部分。第三步，人工过一遍排在前面的若干条，判定是「新术语」「已有术语的变体」还是「切分残留」。</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、三种切法，三种后果</div>
+                <div class="compact"><p>三步里第三步不可省。前两步只是把候选压到人能看完的规模，判定仍要靠医学知识。一个常见的误判是把切分残留当成新术语：比如「脉阴阳俱紧」被切成「脉／阴阳／俱／紧」，中间的「俱」左右邻接极杂、频次很高，按统计它很像一个词，实际上它只是一个副词。判据是词性：术语表只收名词性成分，虚词与副词一律不进——这条规则能挡掉大部分统计误报。</p>
+<h3 id="分词怎么评-指标要有适用条件">分词怎么评：指标要有适用条件</h3>
+<p>分词的质量不能用「看起来切得对不对」来评，也不能照搬通用分词基准的数字。通用基准比的是「与人工分词的一致」，而本课的分词目标是与术语表对齐，两者的「正确」定义不同。可用的指标有四类，各有适用条件：</p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、三种切法，三种后果</div>
+                <div class="compact"><ul><li><strong>边界精确率／召回率／F1</strong>：以人工标注的术语 span 为金标准，比的是边界。适用于术语定义清楚、金标准可复现的场景。不适合用来比较不同术语表之间的分词器，因为换了表，金标准也变了。</li><li><strong>术语命中率</strong>：语料中出现的术语条目里，被完整切出的比例。它忽略边界细节，只看「这条术语有没有被认出来」。适用于下游只关心实体是否命中、不关心内部结构的场景。</li><li><strong>未登录率（OOV）</strong>：候选池规模 ÷ 总切分单元数。它衡量的是词表覆盖度，不是分词器好坏；OOV 高说明该扩表，不一定说明算法差。</li><li><strong>下游任务增益</strong>：把分词结果直接接到检索或抽取上，看端到端指标变化。这是唯一能回答「这个分词器值不值得用」的指标，但它把分词错误与下游错误混在一起，出问题无法定位。</li></ul></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、三种切法，三种后果</div>
+                <div class="compact"><p>四个指标里，前两个可以在标注集上算，第三个可以无标注算，第四个必须端到端跑。工程上的顺序是：先用术语命中率确认词表覆盖，再用边界 F1 看算法，最后用下游增益做取舍。跳过前三步直接看端到端，会得到一个「不知道该改哪里」的数。</p>
+<p>【教学设定】边界 F1 低于百分之八十时，先查词表而不是查算法；这个阈值的作用是强制一次排查顺序，不是质量标准。</p>
+<h3 id="三种切法是三段式-不是三选一">三种切法是三段式，不是三选一</h3>
+<p>上一节的表容易被读成「选一种」，实际工程里是三段并用：词典优先做主干，统计兜底做补充，候选池做增长。三段的配比随文体变：医古文以术语级为主，因为术语密度高、句子短；现代病历以词级为主，因为缩写与自由文本多；标准与药典几乎全是字段，切分退化为按分隔符拆。这就是第 1 章文体字段的直接用处——它不是标签，它是选择切分策略的开关。</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、三种切法，三种后果</div>
+                <div class="compact"><p>三段并用还有一个顺序问题：兜底段产出的是候选，不是定论。若把统计分词的结果直接当实体喂给下游，等于让一个没有医学依据的切法决定了实体边界。可行的做法是给兜底段的每个输出打一个来源标记（<code>dict</code>／<code>stat</code>／<code>cand</code>），下游按标记决定信任度：<code>dict</code> 可直接用，<code>stat</code> 须复核，<code>cand</code> 只作提示。这个标记几乎不增加成本，却让「哪一部分结果是猜的」这件事在数据里可见。</p>
+<p>最后是评测集的构造。分词评测集要按文体分层，且同一部书的不同版本不能跨层。理由与第 9 章相同：同一条文在训练与测试两侧同时出现，分数就是背诵能力。分层之后每层的样本量不必大，每层两三百条术语 span 就足以看出量级差异；关键是每层都要有，否则某一类的分词质量问题会被总体平均掩盖。</p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、规范化的三层，以及不能合并的那一层</div>
+                <div class="compact dense"><p>规范化有三层，越往下越危险。</p>
+<p><strong>第一层，同形归一</strong>：繁简、异体、全半角、标点统一。纯字符操作，可枚举，可回归测试，风险几乎为零。</p>
+<p><strong>第二层，变体归一</strong>：「桂枝汤」「桂枝汤方」「桂枝湯」是同一方；「足三里」与「三里」在多数语境下同一穴。这一层必须带条件——「三里」在手阳明大肠经叫手三里，在足阳明胃经叫足三里，脱离上下文归并就会错。所以规则是「上下文 + 别名表」，不能是纯字符串替换。</p>
+<p><strong>第三层，同义归并</strong>：把「消渴」与「糖尿病」并成一个概念，把「伤寒」的广义与狭义并成一个。这一层<strong>不该由分词器做，也不该由相似度做</strong>。理由很硬：同义是医学判断，不是字符串判断。「消渴」与「糖尿病」在临床上部分重叠而非等同；「伤寒」的广狭两义在《素问》与《伤寒论》里是不同的所指。用向量相似度把这两个并掉，等于用一个余弦值替换了一次医学定义——而这个替换是不可见的，因为它发生在索引层，用户看到的只是「搜到了」。</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、规范化的三层，以及不能合并的那一层</div>
+                <div class="compact dense"><p>所以规范化的边界是：<strong>前两层自动，第三层出「映射建议 + 依据 + 待审」</strong>，由人签字后才入映射表。这条界线划在「字符串是否相同」与「概念是否相同」之间；越线的自动化一定出错，而且错得看不出来。</p>
+<h3 id="第三层的产出是一张建议卡-不是一条替换规则">第三层的产出是一张建议卡，不是一条替换规则</h3>
+<p>把第三层做成可复核的，关键在产出物的形态。它不该是「A 替换为 B」这样一条规则，而应是一张建议卡，至少五栏：</p>
+<ul><li><strong>源与目标</strong>：从哪个概念并到哪个概念，两者的定义各引一句出处。</li><li><strong>关系类型</strong>：是「同义」「上下位」还是「部分重叠」。三者处理方式不同——同义可合并，上下位只能建层级，部分重叠只能建关联。把部分重叠当同义合并，是这类系统最常见的错误。</li><li><strong>依据</strong>：哪部书、哪条定义、哪位专家；没有依据的建议不进审核队列。</li><li><strong>影响范围</strong>：这条合并会影响多少条记录、哪些查询、哪些统计口径。影响范围大的建议必须单独评审，不能混在批量里过。</li><li><strong>生效与回滚</strong>：生效日期、版本号、回滚方式。</li></ul></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、规范化的三层，以及不能合并的那一层</div>
+                <div class="compact"><p>五栏里最容易被省掉的是「影响范围」。一条「消渴」并到「糖尿病」的映射，看起来只是改了索引里的一个键，实际会让两类统计合成一类、让「消渴」这个术语在检索结果里消失、让按病种分组的报告全部变化。这些后果在合并的当下不可见，要等到某次报表对不上才被发现，而那时已经很难回溯是哪条映射引起的。</p>
+<p>用相似度自动产生候选是可行的，但阈值只能当筛选器，不能当判据。【教学设定】取余弦相似度最高的若干对进人工队列，阈值本身不写进规则；任何「相似度高于某值就自动合并」的做法都越过了第三层的界线。原因很直接：相似度衡量的是用法接近，不是概念相同；「消渴」与「糖尿病」在语料里用法高度接近，临床上却只是部分重叠，这正是相似度判据的盲区。</p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、规范化的三层，以及不能合并的那一层</div>
+                <div class="compact"><p>映射表还要与别名表分工。别名表回答「同一个概念的另一种写法」（「桂枝汤方」是「桂枝汤」的别名），映射表回答「两个概念之间的关系」。两者混在一起，后果是别名扩张成同义合并：先收录「消渴」为「糖尿病」的别名，下一步所有按别名归并的逻辑就会把两者当同一件事。可行的纪律是：别名只允许指向同一概念，跨概念的关联一律走映射表，且映射表不参与索引归一——它只影响分析与统计，不影响「搜不搜得到」。这条分工让「检索能命中」与「概念被合并」两件事彻底分开，任何一边出错都不会连累另一边。</p>
+<p>审核节奏也要定。建议卡积压到几百张再统一审，会因为上下文丢失而只能凭印象拍板；可行的做法是每周固定审一批，每批不超过二十张，审完即发布版本号。批次小、发布勤，回滚才有意义——一次只回滚一周的映射，代价可控；积了半年的映射一次性上线，出问题只能整批撤。</p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、规范化的三层，以及不能合并的那一层</div>
+                <div class="compact"><p>映射表还要定期复核，而不是建完就冻结。语料在扩、术语表在改，一条两年前合理的映射，今天可能已经与新的术语定义冲突。可行的做法是每年把映射表与新一版术语表对一遍，冲突的条目重新走审核；不冲突的也抽一成复核。复核的成本远低于一次错误合并带来的返工，而错误合并在检索层是不可见的。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章的句读判据（虚词、对文、句长）是通用汉语句读方法的移植，<strong>不是中医专有的断句算法</strong>；底本无分词章节，切法示例按骨架补，引文取自《伤寒论》《素问》通行本。</li><li>异体字表只列常见数例，不足以覆盖刻本全貌；实际建表须以校本与字书为准。</li><li>规范化第三层的「人工签字」不是形式要求：映射表一旦进入索引，错误会以「检索命中」的形式扩散，且不可见。</li><li>本章不涉及具体方证判断；所引条文只用于说明切分与断句问题。</li></ul>
+<p><strong>免责声明：</strong> 本章为文本工程讨论，不构成诊断、辨证或治疗建议；临床判断须由执业中医师依现行规范作出。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

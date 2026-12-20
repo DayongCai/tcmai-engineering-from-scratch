@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 6 章 · 实践报告与答辩 · 幻灯片</title>
+<title>第 6 章 · 实践报告的可信度来自能被重跑，不来自写得厚 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,88 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 6 章 · 实践报告与答辩</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 6 章 · 实践报告的可信度来自能被重跑，不来自写得厚</h1></div>
+  <div class="slide-foot"><span>1 / 15</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/管理学基础·实践报告与答辩》」——第6阶段。本章要回答的是：实践报告与答辩：这一阶段要交付什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「太上有立德，其次有立功，其次有立言。」——《左传·襄公二十四年》</blockquote></div>
+  <div class="slide-foot"><span>2 / 15</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">实践报告与答辩：本课第 6 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一份 40 页的实习报告，附录里贴着 11 张软件输出截图，正文引用了其中 6 个数。评审要求复算，作者打开自己的文件夹，发现原始表格改过三版、脚本只有半段、截图对应的那次运行已经找不到。（以上为演算设定）报告里没有一个数被指认为错，但它已经无法被验证——而无法验证的结论，在管理场景里的价值等于零。</p></div>
+  <div class="slide-foot"><span>3 / 15</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（实习的判据是「岗位待得住、数据拿得到、改进说得清」）+ 知识积累（本章 11 单元 16,690 汉字；三辨主 <strong>问题与数据 219</strong>；四位面（阶段结构）主 <strong>收尾 16690</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 4）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（实习报告的交付时点卡在离院前一周，人已经在收拾行李；把截图贴进文档是最快的收尾方式，而整理脚本要多花两天）+ 知识积累（统计课考的是「会不会算」，没人考「三个月后别人能不能照你的做法算出同一个数」；可重复性是一项工程习惯，不是一条知识点）</p></div>
+  <div class="slide-foot"><span>4 / 15</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、报告的第一性要求：别人按你写的能重跑一遍</div>
+                <div class="compact"><p>管理类实践报告与学术论文的差别，不在篇幅与格式，而在<strong>读者会不会去验证</strong>。科室主任不会读你的文献综述，但他会问「这个 62% 是怎么算的」。一旦被问，报告的可信度就取决于一件事：你能不能当场把那一步重做一遍。</p>
+<p>所以报告的第一性要求可以写成一句话：<strong>从原始数据到最终结论的每一步都可查明</strong>——数据来自哪个文件、经过什么清理、用了什么方法、设了什么参数、得到什么结果。</p>
+<p>这条要求会改变写作顺序。常规写法是先写正文，最后补数据与附录；可复核的写法是先固定数据与脚本，正文只是对已固定结果的叙述。前者在收尾阶段必然妥协（时间不够，就贴截图）；后者在收尾阶段只是排版。</p>
+<p>可重复不要求每次数字一模一样。涉及随机过程的算法（重抽样、随机森林、多重插补）会因随机数不同而有差异，要求的是：分析逻辑、方法与关键设定写清楚，使差异可解释、可控制。因此「可重复」的落地物是三样：<strong>原始数据、分析脚本、运行日志</strong>。</p></div></div>
+  <div class="slide-foot"><span>5 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">二、数据文件：编码、缺失与版本</div>
+                <div class="compact dense"><p>数据文件是报告的地基，而它最容易在三个地方出问题。</p>
+<p><strong>编码。</strong> 分类变量用数字代码（性别 1 男 2 女）必须配一份代码说明；等级变量的代码顺序要与实际等级一致，否则秩次会颠倒；定量变量要记单位。最隐蔽的一条是<strong>取值边界</strong>：表示「未测／不适用／拒绝回答」的缺失码，不能占用有效取值的数字空间。用 99 表示「不详」，而该变量本身可能出现 99 这个真实值时，这个数据集就永久失去了区分能力。</p>
+<p><strong>缺失值。</strong> 缺失要标记、要计数、要说明机制假设。默认删除是最常见也最危险的处理：删掉的如果是随机的，损失的是效能；删掉的如果与结果有关（比如病情重的人少做某项检查），损失的是无偏性。规范做法是报告缺失比例，比较不同处置方式下结果的变化，并把比较过程留痕。</p>
+<p><strong>版本。</strong> 报告交付时应当能回答：这份分析用的是哪一版数据、哪一版脚本、哪一版软件。软件与版本必须写进方法部分，因为不同版本的默认算法可能不同（例如某些检验的默认校正方式），换个版本重跑，P 值会变。</p></div></div>
+  <div class="slide-foot"><span>6 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、数据文件：编码、缺失与版本</div>
+                <div class="compact"><p>数据文件还有一条组织原则：<strong>原始数据以观测为单位保存，汇总结果另行生成</strong>。每行一个观测单位、每列一个变量的矩形结构，才能重新分析；只保留「各组均数与标准差」的汇总表，看上去整洁，实际已经不可复算。</p></div></div>
+  <div class="slide-foot"><span>7 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">三、从软件输出到表格：五条转换规则</div>
+                <div class="compact dense"><p>软件输出详尽而冗长，论文表格简明而自明。二者之间不是删除关系，而是一次<strong>有规则的再组织</strong>：</p>
+<ol><li>每行每列都要有明确含义：行标题与列标题写清分组、指标与单位，不写「组 1」「组 2」。</li><li>同一张表内的统计量口径一致：报均数就同时报离散程度，报率就写明分子分母，报效应量就同时报置信区间。</li><li>冗余项可以删，但删除要有依据，不得因为某项不利于结论而删。</li><li>缺项如实标注，不以空格冒充，不把「未做」与「无」混为一谈。</li><li>正文引用的数值与表格一致；因舍入产生差异时，以表格为准，并在规则中统一。</li></ol>
+<p><strong>结果不得手工修饰</strong>，这一条是红线。不得把不显著改成显著，不得为让数值整齐而调整小数位，不得删除与预期不符的中间结果，不得把两次不同分析的结果拼接而不说明。呈现形式可以整理（统一有效数字、改换版式），但整理必须以原始输出为准，且整理规则可核查。</p></div></div>
+  <div class="slide-foot"><span>8 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、从软件输出到表格：五条转换规则</div>
+                <div class="compact"><p>有效数字的呈现要统一且适度：报告均数与标准差时，保留位数不宜超过原始测量的精度；率的报告一般保留一位小数，样本很小时位数应当更少，否则会暗示不存在的精度。一个「依从率 78.35%」在 200 个观察时机的样本里，第三位小数纯属噪音。</p></div></div>
+  <div class="slide-foot"><span>9 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">四、四类误读，必须在答辩前自查一遍</div>
+                <div class="compact dense"><p>软件输出里每一项都有确切含义，误读的方式却很集中：</p>
+<div class="table-wrap"><table><thead><tr><th>误读</th><th>表现</th><th>正确表述</th></tr></thead><tbody><tr><td>P 值的含义</td><td>把 P 值当作「结论成立的概率」或「差异很大的证据」</td><td>P 值是在原假设成立时出现当前或更极端结果的概率；它不度量差异大小</td></tr><tr><td>统计量与效应量混淆</td><td>由 t 值或 χ² 值的大小直接判断差异重要性</td><td>统计量同时受差异大小、样本量与变异程度影响；重要性要看效应量及其区间</td></tr><tr><td>置信区间与标准差混淆</td><td>把均数 ± 标准差当成「95% 的范围」</td><td>标准差描述个体离散；均数的置信区间描述估计的不确定性，随样本量缩小</td></tr><tr><td>软件默认选项</td><td>不知道用了单双侧、是否校正、缺失如何处理、参照水平是什么</td><td>逐一查明并在方法中声明</td></tr></tbody></table></div>
+<p>还有一类不属误读、但同样致命：<strong>把「不拒绝原假设」写成「两组相同」</strong>。样本量小、变异大时，真实的差异很容易被掩盖。正确写法是「按现有资料尚不能认为两组不同」，并说明检验效能有限。</p></div></div>
+  <div class="slide-foot"><span>10 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、四类误读，必须在答辩前自查一遍</div>
+                <div class="compact"><p>这些错误之所以要在答辩前自查，是因为它们都能被一个懂行的评审在三十秒内问出来，而当场改口比事先改稿贵得多。</p></div></div>
+  <div class="slide-foot"><span>11 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">五、答辩现场：三个必答题与一个不要答的问题</div>
+                <div class="compact dense"><p>答辩的实质不是复述结论，而是<strong>当场交代结论的适用条件</strong>。评审通常会问三类问题：</p>
+<p><strong>第一类：你做了什么。</strong> 要求用三句话说清问题、对象、干预（或暴露），并给出时间与地点范围。答不清，说明选题本身还没有收缩到可执行。</p>
+<p><strong>第二类：你凭什么。</strong> 要求给出证据链：数据来源与样本量、口径定义、方法与前提条件、关键结果的效应量与区间。这里最常见的失分是把「软件算出来了」当成「我证明了」。</p>
+<p><strong>第三类：边界在哪。</strong> 要求在三点上明确收口：结论能外推到什么范围（样本、机构、时段）、哪些因素没有控制（混杂、选择偏倚、测量误差）、如果关键假设不成立，结论会怎么变。</p>
+<p>那个「不要答」的问题，是「这个结果能不能推广到全省／全国」。如果研究只在一家机构、一个季度、几十例样本上完成，正确答案是「不能，需要多中心与更长周期」，而不是找一个理由把它撑大。把范围说小不会减分，把范围说大一定会被追问到底。</p></div></div>
+  <div class="slide-foot"><span>12 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、答辩现场：三个必答题与一个不要答的问题</div>
+                <div class="compact"><p>答辩还有一条姿态上的要求：<strong>主动说出自己发现的局限</strong>。评审最不信任的，是通篇没有一句自我限定。局限写得准，反而证明作者知道自己在做什么。</p></div></div>
+  <div class="slide-foot"><span>13 / 15</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><ul><li><strong>可重复是有成本的，而且成本前置。</strong> 整理脚本、写日志、留版本，会占掉整个项目 15%–25% 的时间，且全在开头。省掉它，代价出现在被质疑的那一刻，往往已经无法补救。</li><li><strong>智能工具改变不了责任归属。</strong> 它可以辅助整理、提示异常、生成候选结果，但方法的取舍、变量的选择、结论的表述必须由研究者作出。一旦结果写进报告，责任在研究者与所在单位，不在工具。凡由工具生成的结果，采用前都要核验方法适用条件、参数设置与中间结果。</li><li><strong>可重复不等于可推广。</strong> 一份能被重跑的报告，证明的是「过程无误」，不是「结论普遍成立」。把两者混为一谈，是另一种形式的过度解读。</li><li><strong>本章不涉及任何真实机构的数据与结论。</strong> 凡引用真实数据的报告，须经数据使用授权、去标识化与必要的伦理审查；涉及患者的明细数据不得出现在附录与演示材料中。</li><li>文中的 40 页、11 张截图、6 个数、200 个观察时机与 15%–25% 的时间占比均为教学设定，用于演示可复核要求的具体形态。</li></ul></div></div>
+  <div class="slide-foot"><span>14 / 15</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="14">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>15 / 15</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>
