@@ -26,7 +26,12 @@ blockquote.motto{font-family:var(--serif);font-size:clamp(20px,2.6vw,34px);line-
   text-transform:uppercase;margin-bottom:14px}
 .kicker.warn{color:var(--cinnabar)}
 p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var(--serif)}
-.compact{font-size:clamp(19px,1.75vw,27px);line-height:1.85;max-height:70vh;overflow:auto}
+.compact{font-size:clamp(19px,1.75vw,27px);line-height:1.85;max-height:70vh;overflow:hidden}
+.compact.dense{font-size:clamp(16px,1.42vw,22px);line-height:1.6;max-height:80vh}
+.compact.dense table{font-size:14px}
+.compact.denser{font-size:clamp(14px,1.22vw,18px);line-height:1.5;max-height:82vh}
+.compact.denser table{font-size:12px}
+.compact.denser pre{font-size:12px}
 .compact h2,.compact h3{font-family:var(--serif);margin:.6em 0 .3em;font-size:1.15em}
 .compact pre{background:var(--paper-2);border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;font-size:15px}
 .compact code{background:var(--paper-2);border:1px solid var(--line);border-radius:4px;padding:1px 4px;font-family:var(--mono)}
@@ -55,143 +60,200 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <div id="deck">
 <section class="slide" data-i="0">
   <div class="slide-inner"><h1 class="big">第 9 章 · 气血津液病证：55 个小节装不下 71 个证</h1></div>
-  <div class="slide-foot"><span>1 / 20</span><span>title</span></div>
+  <div class="slide-foot"><span>1 / 28</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「血证的辨证当首辨出血部位，以明确病位脏腑。」——教材·中医内科学·第9章·9.2.3</blockquote></div>
-  <div class="slide-foot"><span>2 / 20</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「血证的辨证当首辨出血部位，以明确病位脏腑。」——教材·中医内科学·第9章·9.2.3——《中医内科学·第9章 气血津液病证》</blockquote></div>
+  <div class="slide-foot"><span>2 / 28</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
   <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">这一章有九个病证、五十五个小节。按小节背，会得到五十五条互不相干的段落；按病名背，会得到九个标签加一串方名。两种背法都答不出同一个问题：<strong>这一章里真正可以被点数、被对齐、被复用的单位是什么？</strong> 答案不是小节，也不是病，是「证」——底本用「代表方：」这个固定锚点写了七十一次，于是七十一个证—方对浮出水面，而小节只有五十五个。十个小节是容器（血证六个、虚劳四个），七个小节把证型平铺在里面。容器的形状不齐，是这一章最难自动化、也最值得先看清的地方。</p></div>
-  <div class="slide-foot"><span>3 / 20</span><span>problem</span></div>
+  <div class="slide-foot"><span>3 / 28</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
   <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（底本 41421 汉字按病证组织，节与小节的层级不齐，任何「一章一表」的抽取都会在血证与虚劳处断掉）+ 知识积累（71 个证—方对里 6 张方跨病复用、2 个证名跨病重现，说明「病」与「证」都不是主键）</p></div>
-  <div class="slide-foot"><span>4 / 20</span><span>roots</span></div>
+  <div class="slide-foot"><span>4 / 28</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">先讲清数据来源</div>
-                <div class="compact"><div class="table-wrap"><table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>教材底本</td><td><code>standards/neike/底本.json</code> · 第 9 章 气血津液病证</td></tr><tr><td>原始表</td><td><code>qhzy-中医内科学.xlsx</code> 表「9 气血津液病证」，由 <code>scripts/build_neike_diben.py</code> 抽取</td></tr><tr><td>规模</td><td>9 节 · 55 小节 · 55 条目 · 41421 汉字</td></tr><tr><td>量值</td><td>底本自带量值 4 处（全在预防调护的食疗用量里）</td></tr><tr><td>引用格式</td><td><code>教材·中医内科学·第9章·9.1.1</code>（节号与小节号必须真实存在，引语必须逐字回查）</td></tr></tbody></table></div>
-<p>底本的每一小节只挂一个条目，条目自带一个小标题（如「概念与源流」「学术要旨」「热邪犯肺证」）。这一点很重要：<strong>小节标题是教材的排版意图，条目标题才是内容单位</strong>。9.2.4 的小节标题是「鼻衄证治」，条目标题是「热邪犯肺证」——前者说的是部位，后者说的是证。一条知识要落地，两个标题都得留。</p></div></div>
-  <div class="slide-foot"><span>5 / 20</span><span>body</span></div>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
+                <div class="compact dense"><h3 id="先讲清数据来源">先讲清数据来源</h3>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>教材底本</td><td><code>standards/neike/底本.json</code> · 第 9 章 气血津液病证</td></tr><tr><td>原始表</td><td><code>qhzy-中医内科学.xlsx</code> 表「9 气血津液病证」，由 <code>scripts/build_neike_diben.py</code> 抽取</td></tr><tr><td>规模</td><td>9 节 · 55 小节 · 55 条目 · 41421 汉字</td></tr><tr><td>量值</td><td>底本自带量值 4 处（全在预防调护的食疗用量里）</td></tr><tr><td>引用格式</td><td><code>教材·中医内科学·第9章·9.1.1</code>（节号与小节号必须真实存在，引语必须逐字回查）</td></tr></tbody></table></div>
+<p>底本的每一小节只挂一个条目，条目自带一个小标题（如「概念与源流」「学术要旨」「热邪犯肺证」）。这一点很重要：<strong>小节标题是教材的排版意图，条目标题才是内容单位</strong>。9.2.4 的小节标题是「鼻衄证治」，条目标题是「热邪犯肺证」——前者说的是部位，后者说的是证。一条知识要落地，两个标题都得留。</p>
+<h3 id="核心概念">核心概念</h3>
+<h4 id="一-五十五个小节是九个容器-不是五十五条知识">一、五十五个小节是九个容器，不是五十五条知识</h4></div></div>
+  <div class="slide-foot"><span>5 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact"><h3 id="一-五十五个小节是九个容器-不是五十五条知识">一、五十五个小节是九个容器，不是五十五条知识</h3>
-<p>把九节的槽位序列打印出来，形状立刻分成两类。七个病证是规整的五格：概述、病因病机、辨证论治、预防调护、按语。血证与虚劳不是——它们在「辨证论治」的位置上长出两个小节（辨证要点与治疗原则），再往下接一串「证治」小节，最后才收回预防调护与按语。</p>
-<div class="table-wrap"><table><thead><tr><th>节</th><th>病证</th><th>小节</th><th>形状</th></tr></thead><tbody><tr><td>9.1</td><td>郁证</td><td>5</td><td>一次平铺</td></tr><tr><td>9.2</td><td>血证</td><td>11</td><td>二次分轴（六证治）</td></tr><tr><td>9.3</td><td>痰饮</td><td>5</td><td>一次平铺</td></tr><tr><td>9.4</td><td>消渴</td><td>5</td><td>一次平铺</td></tr><tr><td>9.5</td><td>自汗盗汗</td><td>5</td><td>一次平铺</td></tr><tr><td>9.6</td><td>内伤发热</td><td>5</td><td>一次平铺</td></tr><tr><td>9.7</td><td>虚劳</td><td>9</td><td>二次分轴（四证治）</td></tr><tr><td>9.8</td><td>肥胖</td><td>5</td><td>一次平铺</td></tr><tr><td>9.9</td><td>癌病</td><td>5</td><td>一次平铺</td></tr></tbody></table></div></div></div>
-  <div class="slide-foot"><span>6 / 20</span><span>concept</span></div>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
+                <div class="compact dense"><p>把九节的槽位序列打印出来，形状立刻分成两类。七个病证是规整的五格：概述、病因病机、辨证论治、预防调护、按语。血证与虚劳不是——它们在「辨证论治」的位置上长出两个小节（辨证要点与治疗原则），再往下接一串「证治」小节，最后才收回预防调护与按语。</p>
+<div class="table-wrap"><table><thead><tr><th>节</th><th>病证</th><th>小节</th><th>形状</th></tr></thead><tbody><tr><td>9.1</td><td>郁证</td><td>5</td><td>一次平铺</td></tr><tr><td>9.2</td><td>血证</td><td>11</td><td>二次分轴（六证治）</td></tr><tr><td>9.3</td><td>痰饮</td><td>5</td><td>一次平铺</td></tr><tr><td>9.4</td><td>消渴</td><td>5</td><td>一次平铺</td></tr><tr><td>9.5</td><td>自汗盗汗</td><td>5</td><td>一次平铺</td></tr><tr><td>9.6</td><td>内伤发热</td><td>5</td><td>一次平铺</td></tr><tr><td>9.7</td><td>虚劳</td><td>9</td><td>二次分轴（四证治）</td></tr><tr><td>9.8</td><td>肥胖</td><td>5</td><td>一次平铺</td></tr><tr><td>9.9</td><td>癌病</td><td>5</td><td>一次平铺</td></tr></tbody></table></div>
+<p>槽位词表的频次是这张表的另一种读法：证治十次、概述九次、病因病机九次、预防调护九次、按语九次、辨证论治七次、辨证要点两次。九加九加九加九是骨架，七十一是血肉，十与七是「证放在哪一层」的两种选择。</p></div></div>
+  <div class="slide-foot"><span>6 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="6">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact"><p>槽位词表的频次是这张表的另一种读法：证治十次、概述九次、病因病机九次、预防调护九次、按语九次、辨证论治七次、辨证要点两次。九加九加九加九是骨架，七十一是血肉，十与七是「证放在哪一层」的两种选择。</p>
-<p>为什么血证要分两次？因为它的第一层轴不是证，是<strong>部位</strong>。鼻子、牙齿、咳、吐、便、尿——六个出血口，对应六组脏腑归属。9.2.3 把这条轴写在了辨证的第一句：</p>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
+                <div class="compact dense"><p>为什么血证要分两次？因为它的第一层轴不是证，是<strong>部位</strong>。鼻子、牙齿、咳、吐、便、尿——六个出血口，对应六组脏腑归属。9.2.3 把这条轴写在了辨证的第一句：</p>
 <blockquote><p>「血证的辨证当首辨出血部位，以明确病位脏腑。」——教材·中医内科学·第9章·9.2.3</p></blockquote>
 <p>先定部位，再在部位里辨证型，所以一个小节装不下一层证，只能一个部位一个小节。虚劳同理，第一层轴是气血阴阳四类，第二层才是五脏。</p>
 <p>这不是排版习惯，是<strong>分类轴的数量不同</strong>。一次平铺的病证，证是一维列表；二次分轴的血证与虚劳，证是二维网格（部位×病性、虚类×脏腑）。任何把这一章拍平成「病—证—方」三列的抽取，都会在这两处丢掉一维。</p>
-<h3 id="二-可枚举单位是-证-锚点是-代表方">二、可枚举单位是「证」，锚点是「代表方：」</h3></div></div>
-  <div class="slide-foot"><span>7 / 20</span><span>concept</span></div>
+<h4 id="二-可枚举单位是-证-锚点是-代表方">二、可枚举单位是「证」，锚点是「代表方：」</h4>
+<p>底本写证的格式极稳定：症状、舌脉、治法、代表方，四件套连写，代表方前一定有一个冒号。于是「代表方：」出现几次，就有几个证。全章七十一次。</p></div></div>
+  <div class="slide-foot"><span>7 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="7">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact"><p>底本写证的格式极稳定：症状、舌脉、治法、代表方，四件套连写，代表方前一定有一个冒号。于是「代表方：」出现几次，就有几个证。全章七十一次。</p>
-<div class="table-wrap"><table><thead><tr><th>病证</th><th>小节</th><th>证</th><th>证/小节</th></tr></thead><tbody><tr><td>郁证</td><td>5</td><td>6</td><td>1.2</td></tr><tr><td>血证</td><td>11</td><td>18</td><td>1.64</td></tr><tr><td>痰饮</td><td>5</td><td>6</td><td>1.2</td></tr><tr><td>消渴</td><td>5</td><td>5</td><td>1</td></tr><tr><td>自汗盗汗</td><td>5</td><td>4</td><td>0.8</td></tr><tr><td>内伤发热</td><td>5</td><td>7</td><td>1.4</td></tr><tr><td>虚劳</td><td>9</td><td>14</td><td>1.56</td></tr><tr><td>肥胖</td><td>5</td><td>5</td><td>1</td></tr><tr><td>癌病</td><td>5</td><td>6</td><td>1.2</td></tr></tbody></table></div>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>病证</th><th>小节</th><th>证</th><th>证/小节</th></tr></thead><tbody><tr><td>郁证</td><td>5</td><td>6</td><td>1.2</td></tr><tr><td>血证</td><td>11</td><td>18</td><td>1.64</td></tr><tr><td>痰饮</td><td>5</td><td>6</td><td>1.2</td></tr><tr><td>消渴</td><td>5</td><td>5</td><td>1</td></tr><tr><td>自汗盗汗</td><td>5</td><td>4</td><td>0.8</td></tr><tr><td>内伤发热</td><td>5</td><td>7</td><td>1.4</td></tr><tr><td>虚劳</td><td>9</td><td>14</td><td>1.56</td></tr><tr><td>肥胖</td><td>5</td><td>5</td><td>1</td></tr><tr><td>癌病</td><td>5</td><td>6</td><td>1.2</td></tr></tbody></table></div>
 <p>五十五个小节，七十一个证。这个差值是本章第一个可被证伪的数字：谁要是说「本章五十五个证型」，一数就错。反过来，谁要是按小节数去估证型数，会在血证上低估十一个、在虚劳上低估五个。</p></div></div>
-  <div class="slide-foot"><span>8 / 20</span><span>concept</span></div>
+  <div class="slide-foot"><span>8 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="8">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
                 <div class="compact"><p>取证名不能靠分词。第一版实现用「句首 X 证。」去抓，概述里那句「……的一类出血性病证。」立刻被当成证名，「治瘀血痹阻之痹证」这种句子也会混进来。可靠的取法是<strong>以代表方为右界、向左回取最近的「X 证。」</strong>：每个证的段落必然以证名开头、以代表方结尾，两头一卡，中间就不会串。这条规则写在 <code>code/main.js</code> 的 <code>pairs()</code> 里，七十一条全部通过「证名以证结尾、方名以加减结尾」的自检。</p>
-<h3 id="三-证名不是主键">三、证名不是主键</h3>
+<h4 id="三-证名不是主键">三、证名不是主键</h4>
 <p>七十一个证，去重后只有六十九个名字——有两个名字各出现两次。</p>
 <p>第一个是胃热炽盛证：一处挂在鼻衄（9.2.4），一处挂在消渴（9.4.3），两处都落到玉女煎。第二个是阴虚火旺证：一处挂在齿衄（9.2.5），用六味地黄丸合茜根散；一处挂在汗证（9.5.3），用当归六黄汤。</p></div></div>
-  <div class="slide-foot"><span>9 / 20</span><span>concept</span></div>
+  <div class="slide-foot"><span>9 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="9">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact"><p>同样四个字，一处同方、一处异方。这意味着「证名」这个字段既不能当唯一键，也不能当外键——<strong>键必须是（病，证）二元组</strong>，而「同证异方」说明连二元组也不足以解释选方：齿衄的阴虚火旺要凉血止血，汗证的阴虚火旺要滋阴降火兼固表，病位不同，方随位变。教材没有为这条差异写一条规则，它藏在两个方名里。</p>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
+                <div class="compact dense"><p>同样四个字，一处同方、一处异方。这意味着「证名」这个字段既不能当唯一键，也不能当外键——<strong>键必须是（病，证）二元组</strong>，而「同证异方」说明连二元组也不足以解释选方：齿衄的阴虚火旺要凉血止血，汗证的阴虚火旺要滋阴降火兼固表，病位不同，方随位变。教材没有为这条差异写一条规则，它藏在两个方名里。</p>
 <p>工程上的处置只有一条：不合并。宁可留两条同名记录，也不要为了「去重」把两个不同的临床情境压成一条。数据模型里给同名证留一个 <code>disease</code> 字段，比给证名编一个「标准名」要诚实得多。</p>
-<h3 id="四-方不是病的属性">四、方不是病的属性</h3>
+<h4 id="四-方不是病的属性">四、方不是病的属性</h4>
 <p>方名去重五十九张，其中六张跨病出现：</p>
 <div class="table-wrap"><table><thead><tr><th>方</th><th>处</th><th>病</th></tr></thead><tbody><tr><td>归脾汤</td><td>7</td><td>郁证、血证、自汗盗汗、内伤发热</td></tr><tr><td>龙胆泻肝汤</td><td>3</td><td>血证、自汗盗汗</td></tr><tr><td>丹栀逍遥散</td><td>2</td><td>郁证、内伤发热</td></tr><tr><td>玉女煎</td><td>2</td><td>血证、消渴</td></tr><tr><td>金匮肾气丸</td><td>2</td><td>消渴、内伤发热</td></tr><tr><td>血府逐瘀汤</td><td>2</td><td>内伤发热、肥胖</td></tr></tbody></table></div></div></div>
-  <div class="slide-foot"><span>10 / 20</span><span>concept</span></div>
+  <div class="slide-foot"><span>10 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="10">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact"><p>归脾汤七处跨四病，是本章复用最广的一张方：郁证的心脾两虚、鼻衄的气血亏虚、吐血的气虚血溢、便血的气虚不摄、尿血的脾不统血、汗证的心血不足、内伤发热的血虚发热——七个证，一个共同的病机内核「气血不足、脾不统血」，散落在四个病证里。教材从未把这条线画出来，它是数出来的。</p>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
+                <div class="compact dense"><p>归脾汤七处跨四病，是本章复用最广的一张方：郁证的心脾两虚、鼻衄的气血亏虚、吐血的气虚血溢、便血的气虚不摄、尿血的脾不统血、汗证的心血不足、内伤发热的血虚发热——七个证，一个共同的病机内核「气血不足、脾不统血」，散落在四个病证里。教材从未把这条线画出来，它是数出来的。</p>
 <p>反面同样成立：五十三张方只在单一病证里出现。<strong>方既不是病的属性，也不是证的属性，它是（病，证）到方的一条映射，而且这张映射不是单射。</strong> 把方挂在病上，归脾汤就得在四个病里各存一份；把方挂在证上，阴虚火旺证就会在当归六黄汤与六味地黄丸合茜根散之间二选一，必错一半。</p>
-<h3 id="五-分型轴-部位-虚类-饮停之处">五、分型轴：部位、虚类、饮停之处</h3>
+<h4 id="五-分型轴-部位-虚类-饮停之处">五、分型轴：部位、虚类、饮停之处</h4>
 <p>九个病证的分型轴各不相同，这是本章最容易被「统一模板」抹掉的部分。</p>
 <p>血证按<strong>出血部位</strong>：鼻衄、齿衄、咳血、吐血、便血、尿血，六个部位十八个证。9.2.3 的原文把部位与脏腑的对应一次给全，等于把第一层轴的取值表交出来了。</p></div></div>
-  <div class="slide-foot"><span>11 / 20</span><span>concept</span></div>
+  <div class="slide-foot"><span>11 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="11">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
                 <div class="compact"><p>痰饮按<strong>饮停之处</strong>：狭义痰饮、悬饮、溢饮、支饮。9.3.1 说得清楚：「广义痰饮是诸饮的总称，狭义痰饮则指饮停胃肠之证。」——广义是病名，狭义是证名，同一个词在两个层级上各指一件事，这是本章最强的一处同名歧义。</p>
 <p>虚劳按<strong>气血阴阳</strong>四类再乘五脏：气虚四个证（肺、心、脾、肾）、血虚两个（心、肝）、阴虚五个（肺、心、脾胃、肝、肾）、阳虚三个（心、脾、肾），十四证。这条轴的名称，教材直接写成了口诀：</p>
 <blockquote><p>「虚劳的辨证，当以气血阴阳为纲，五脏为目。」——教材·中医内科学·第9章·9.7.3</p></blockquote>
 <p>「纲」与「目」不是修辞：纲是四个取值，目是五个取值，十四条记录正好填满这张四乘五的网格里没有空格的那一部分。血证那十八证同理——六个部位是纲，病性是目。</p></div></div>
-  <div class="slide-foot"><span>12 / 20</span><span>concept</span></div>
+  <div class="slide-foot"><span>12 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="12">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact"><p>消渴按<strong>三消</strong>分肺胃肾，五证；自汗盗汗按<strong>自汗/盗汗</strong>分阴阳，四证；内伤发热按<strong>病因</strong>分七证（阴虚、血虚、气虚、阳虚、气郁、痰湿、血瘀）；肥胖按<strong>本虚标实</strong>分五证；癌病按<strong>正邪盛衰</strong>分六证。</p>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
+                <div class="compact dense"><p>消渴按<strong>三消</strong>分肺胃肾，五证；自汗盗汗按<strong>自汗/盗汗</strong>分阴阳，四证；内伤发热按<strong>病因</strong>分七证（阴虚、血虚、气虚、阳虚、气郁、痰湿、血瘀）；肥胖按<strong>本虚标实</strong>分五证；癌病按<strong>正邪盛衰</strong>分六证。</p>
 <p>八条轴，八种取值。它们共用一套槽位，却不共用一套维度。要做对照表，只能一病一轴地写；写成一张九行五列的矩阵，必然在某一列里塞进互不相容的取值。</p>
-<h3 id="六-量在哪里-四处数值全在调护">六、量在哪里：四处数值全在调护</h3>
+<h4 id="六-量在哪里-四处数值全在调护">六、量在哪里：四处数值全在调护</h4>
 <p>底本自带量值四处，全部落在预防调护的小节里：9.3.4 的食疗用量、9.5.4 的两味代茶饮用量。真正讲辨证论治的六十六个小节，一处数值也没有——剂量在底本里根本没进证治正文。</p>
 <p>这就是本章的量值边界：<strong>教材给了方名与出处，没给剂量。</strong> 四处散在调护里的数字，是食疗与代茶饮的生活建议，不是证治处方。把它们抽成「推荐用量」字段，等于给教材凭空加了一层它没写的东西。本章的做法是：剂量照底本，正文不裸写，谁要用药回底本找原句。</p></div></div>
-  <div class="slide-foot"><span>13 / 20</span><span>concept</span></div>
+  <div class="slide-foot"><span>13 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="13">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact"><h3 id="七-九个定义句-教材给九个病各留了一个入口">七、九个定义句：教材给九个病各留了一个入口</h3>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
+                <div class="compact dense"><h4 id="七-九个定义句-教材给九个病各留了一个入口">七、九个定义句：教材给九个病各留了一个入口</h4>
 <p>九个病证的概述都以一句定义开头，句式为「X 是指/是以……的一类病证」。这九句是全章最像「接口文档」的部分：每句都把病名绑定到一组可观察的表现上，而不绑定到病因上。病因留给下一小节，定义只负责划界。</p>
 <blockquote><p>「郁证是以心情抑郁、情绪不宁、胸部满闷、胁肋胀痛，或易怒喜哭，或咽中如有异物梗阻等为主要临床表现的一类病证。」——教材·中医内科学·第9章·9.1.1</p></blockquote>
 <blockquote><p>「血证是指血液不循常道，或上溢于口鼻诸窍，或下泄于前后二阴，或渗出于肌肤的一类出血性病证。」——教材·中医内科学·第9章·9.2.1</p></blockquote>
 <blockquote><p>「痰饮是指体内水液输布运化失常，停积于某些部位的一类病证。」——教材·中医内科学·第9章·9.3.1</p></blockquote>
 <blockquote><p>「消渴是以多饮、多食、多尿、形体消瘦，或尿有甜味为特征的一种病证。」——教材·中医内科学·第9章·9.4.1</p></blockquote></div></div>
-  <div class="slide-foot"><span>14 / 20</span><span>concept</span></div>
+  <div class="slide-foot"><span>14 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="14">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
                 <div class="compact"><blockquote><p>「自汗盗汗是指由于阴阳失调、腠理不固，而致汗液外泄失常的病证。」——教材·中医内科学·第9章·9.5.1</p></blockquote>
 <blockquote><p>「内伤发热是指以内伤为病因，脏腑功能失调，气血阴阳亏虚或郁滞为基本病机，以发热为主要临床表现的病证。」——教材·中医内科学·第9章·9.6.1</p></blockquote>
 <blockquote><p>「虚劳又称虚损，是以脏腑亏损，气血阴阳虚衰，久虚不复成劳为主要病机，以五脏虚证为主要临床表现的多种慢性虚弱性病证的总称。」——教材·中医内科学·第9章·9.7.1</p></blockquote>
 <blockquote><p>「肥胖是指体内膏脂堆积过多，体重异常增加，并伴有头晕乏力、神疲懒言、少动气短等症状的一类病证。」——教材·中医内科学·第9章·9.8.1</p></blockquote>
 <blockquote><p>「癌病是多种恶性肿瘤的总称，以脏腑组织发生异常增生为其基本特征」——教材·中医内科学·第9章·9.9.1</p></blockquote></div></div>
-  <div class="slide-foot"><span>15 / 20</span><span>concept</span></div>
+  <div class="slide-foot"><span>15 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="15">
-  <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact"><p>九句里，七句用「一类病证」，两句用「一种病证」或「总称」。这个措辞差别不是修辞：前七者是可以逐条列举表现的集合，后两者是包含关系（消渴是「一种」病，癌病是「多种」病的总称）。癌病的定义句甚至没写完整句号，紧接着就转向「临床以肿块逐渐增大……为主要表现」——它在结构上更像一个上位概念，而不是一个可穷举表现的病。</p>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
+                <div class="compact dense"><p>九句里，七句用「一类病证」，两句用「一种病证」或「总称」。这个措辞差别不是修辞：前七者是可以逐条列举表现的集合，后两者是包含关系（消渴是「一种」病，癌病是「多种」病的总称）。癌病的定义句甚至没写完整句号，紧接着就转向「临床以肿块逐渐增大……为主要表现」——它在结构上更像一个上位概念，而不是一个可穷举表现的病。</p>
 <p>这个差别对建表有直接影响：癌病这一节可枚举的是「分期」而不是「证型穷举」，六证是围着一张分期表排的；而郁证、痰饮这类以表现集合定义的病，六证之间是并列的，没有分期含义。同一张表里混放这两种结构，读的人会以为癌病的六证也有先后。</p>
-<p>九个定义句还有一个共同点：<strong>没有一句写病程长短</strong>。病程在病因病机与按语里才出现（虚劳「久虚不复成劳」、内伤发热「起病缓慢，病程较长」），定义本身只管「像不像」。这也是为什么「辨病」在本章可以只靠一组表现的枚举完成，而「辨证」不行——证的判据在后面的小节里，且每病一套。</p></div></div>
-  <div class="slide-foot"><span>16 / 20</span><span>concept</span></div>
+<p>九个定义句还有一个共同点：<strong>没有一句写病程长短</strong>。病程在病因病机与按语里才出现（虚劳「久虚不复成劳」、内伤发热「起病缓慢，病程较长」），定义本身只管「像不像」。这也是为什么「辨病」在本章可以只靠一组表现的枚举完成，而「辨证」不行——证的判据在后面的小节里，且每病一套。</p>
+<h3 id="三个可以直接量出来的事实">三个可以直接量出来的事实</h3></div></div>
+  <div class="slide-foot"><span>16 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="16">
-  <div class="slide-inner"><div class="kicker">三个可以直接量出来的事实</div>
+  <div class="slide-inner"><div class="kicker">正文：数据来源、可枚举单位与分型轴</div>
                 <div class="compact"><p>第一，<strong>证比小节多十六个</strong>。五十五个小节装七十一个证，多出来的十六个全部来自二次分轴的两节：血证十八证占十一小节，虚劳十四证占九小节。若按「一小节一证」建模，这两节各丢一半。</p>
 <p>第二，<strong>方名去重五十九，跨病六张</strong>。归脾汤七处四病，是本章唯一的「高频方」。它同时也是最容易被误读的一张方：七处分布跨了虚证、出血、汗证、发热四个语境，任何按病检索方的界面都会把它切成七条互不相识的记录。</p>
 <p>第三，<strong>同名证两处，一处同方一处异方</strong>。胃热炽盛证同方，阴虚火旺证异方。前者说明证名可以跨病复用，后者说明复用时方会变。两条事实方向相反，任何一条单独拿去做数据模型都会出错。</p></div></div>
-  <div class="slide-foot"><span>17 / 20</span><span>body</span></div>
+  <div class="slide-foot"><span>17 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">九个入口，三种治法层次</div>
+                <div class="compact"><p>前七节把这一章当数据看：小节、证、方、轴。这一节换个读法，只读每节「辨证论治」的第一句与「治疗原则」的第一句。两句话之间的对应关系，才是这一章真正的操作结构：入口决定治法，而治法也不是一张并列的清单。</p>
+<h3 id="一-入口三型-辨位置-辨程度-辨真伪">一、入口三型：辨位置、辨程度、辨真伪</h3>
+<p>九节的辨证要点，第一句都以「首辨某」起，但那个「某」并不属于同一类东西。</p></div></div>
+  <div class="slide-foot"><span>18 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">九个入口，三种治法层次</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>病证</th><th>首辨</th><th>次辨</th><th>治法总则</th></tr></thead><tbody><tr><td>郁证</td><td>虚实</td><td>脏腑归属、六郁轻重</td><td>理气开郁，调畅情志</td></tr><tr><td>血证</td><td>出血部位</td><td>病性（虚实寒热）、有瘀无瘀</td><td>治火、治气、治血</td></tr><tr><td>痰饮</td><td>饮停部位</td><td>虚实寒热、病势轻重</td><td>温化为总则，攻逐为辅</td></tr><tr><td>消渴</td><td>三消与脏腑病位</td><td>标本虚实、并发症</td><td>养阴生津，清热润燥</td></tr><tr><td>自汗盗汗</td><td>自汗与盗汗</td><td>虚实寒热、病位</td><td>虚者补之，实者泄之，脱者固之</td></tr><tr><td>内伤发热</td><td>与外感发热鉴别</td><td>虚实、病位脏腑</td><td>解郁散结，补虚退热</td></tr><tr><td>虚劳</td><td>气血阴阳之虚损性质</td><td>病位脏腑、兼夹病邪</td><td>补益为要，辨证施补</td></tr><tr><td>肥胖</td><td>标本虚实</td><td>病位与兼证</td><td>健脾化痰，消脂减肥</td></tr><tr><td>癌病</td><td>正邪盛衰</td><td>病位、病理因素</td><td>扶正祛邪，分期论治</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>19 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">九个入口，三种治法层次</div>
+                <div class="compact"><p>第一型辨位置：血证辨出血部位，痰饮辨饮停之处，消渴辨三消所属脏腑。三张入口表的取值都有限且互斥——一个出血点只能归一个部位，一处饮停只能归一饮。空间表的长处是它同时给出了治法的作用点：部位定了，方就有靶；部位错了，后面辨得再细也是在错的地方用力。</p>
+<p>第二型辨程度：郁证首辨虚实，肥胖辨标本虚实，虚劳辨气血阴阳之虚损性质。这一类没有位置可指，只有轻重与偏向。它们的治法因此不写「作用于何处」，而写「补泻各占几分」——郁证「实证以疏肝理气为主，……配以活血、清热、化痰、消食、祛湿之法；虚证以养心安神、健脾益气、滋阴降火为主，并适当佐以理气之品」，一句话里两个方向各带一串子法，子法随虚实此消彼长。</p></div></div>
+  <div class="slide-foot"><span>20 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">九个入口，三种治法层次</div>
+                <div class="compact"><p>第三型辨真伪：内伤发热的第一句不是分型，是「首当与外感发热鉴别」；汗证的第一句也不是分型，是先分自汗与盗汗，再把脱汗、战汗排除在外。这一型的判据不在证型表里，在鉴别表里——起病缓急、热势高低、得衣被减与不减、脉之有力无力。判据若放错位置，证型背得再全也用不上，因为病人根本不在这个病的范围之内。</p>
+<blockquote><p>「血证的辨证当首辨出血部位，以明确病位脏腑。」——教材·中医内科学·第9章·9.2.3</p></blockquote>
+<h3 id="二-治法三型-并贯-主辅-先后">二、治法三型：并贯、主辅、先后</h3>
+<p>九病的治法总则排在一起像九句口号，拆开看是三种不同的结构。</p>
+<p><strong>并贯型</strong>：三条治法同时用力、贯穿全程，只有侧重之差，没有先后之分。血证是最完整的一例——</p>
+<blockquote><p>「血证的治疗可概括为治火、治气、治血三法，此三法应贯穿血证辨治始终。」——教材·中医内科学·第9章·9.2.3</p></blockquote></div></div>
+  <div class="slide-foot"><span>21 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">九个入口，三种治法层次</div>
+                <div class="compact"><p>治火分清泻与滋阴，治气分补气摄血、补气固脱、降气止血，治血分凉血、收敛、化瘀。任何一个出血证，三面都要照顾；三面里少一面，其余两面就会互相拆台：凉血而不化瘀，离经之血留而为瘀；补气而不降气，气逆则血随气上。</p>
+<p><strong>主辅型</strong>：一法为常，一法为变，变的启用有门槛。痰饮「以温化为总则」，攻逐只给「饮邪壅盛，形气俱实者」，且「须中病即止」；消渴「以滋阴为主、清热为辅」，兼瘀者加活血之品「贯穿治疗始终」——活血是辅，却要贯穿，因为它不是治标而是防变。主辅型的判据是门槛，不是比例：门槛一过就要退回常法，所以底本在每个攻逐方后面都写「中病即止」「体虚者忌用」。</p>
+<p><strong>先后型</strong>：治法本身分步，次序颠倒就不成立。癌病按早、中、晚三段调攻补比例，「早期以攻邪为主，……中期攻补兼施，……晚期以扶正为主」；内伤发热先定虚实再选方向，「虚证忌苦寒，实证忌滋补」；汗证「实证不宜过早收敛，以免闭门留寇」——收敛在虚证是正治，在实证是关门打狗。</p></div></div>
+  <div class="slide-foot"><span>22 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">九个入口，三种治法层次</div>
+                <div class="compact"><p>三型的分辨办法只需一问：把其中一法拿掉，这个治法还成立吗。并贯型拿掉任何一法都不成立；主辅型拿掉辅法仍成立，只是慢、只是容易复发；先后型把次序颠倒就不再成立。</p>
+<h3 id="三-层次最深的两处-悬置辨证与补的禁忌">三、层次最深的两处：悬置辨证与补的禁忌</h3>
+<p>治法层次不只在药上，还在「什么时候允许先不辨证」。</p>
+<p>血证把「急则治标」单列一层：出血量多势急者先止血，气随血脱者「急当补气固脱」，用独参汤或参附汤，此时不问部位、不问寒热——固脱优先于辨证。这一层之所以能悬置辨证，是因为它要救的不是病，是「气」。同理，脱证与神昏的急救层次在后面的急症章里还会再出现一次。</p>
+<p>虚劳的层次在反面：它的「补」有一整套禁忌——「宜温而不燥、滋而不腻、补而不滞」，阴虚忌辛燥、阳虚忌寒凉、血虚忌破血、气虚忌耗气。补法看起来最安全，实际上禁忌最多，因为它要长期用，任何一点偏性都会被时间放大。</p></div></div>
+  <div class="slide-foot"><span>23 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">九个入口，三种治法层次</div>
+                <div class="compact"><p>还有一层共用接口：消渴要「结合血糖、尿糖、糖化血红蛋白及口服葡萄糖耐量试验等检查」，癌病要「与现代医学的病理诊断、分期相结合」。这两处说明证候判据不是封闭系统——判据给的是「从症状到证」的路，检查给的是「从证回到事实」的校验点，两条路都在，缺一条就会把可核的东西写成不可核的。</p></div></div>
+  <div class="slide-foot"><span>24 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
   <div class="slide-inner"><div class="kicker">代价与边界</div>
                 <div class="compact"><p><strong>代价一：逐条落位表是人工判断，不是抽取结果。</strong> 五十五行的右列是我读完每一小节后写的一句话，<code>code/main.js</code> 只负责把节数、小节数、证数、方数算准，不负责判断「这一节实际给了什么」。表里若有一行与原文不合，代码不会报警。这一层只能靠回查：任何一行都能在底本对应小节里找到出处，找不到就是写错了。</p>
 <p><strong>代价二：证—方对的取法依赖「代表方：」这个排版锚点。</strong> 底本七十一次全带冒号，取法才成立。换一版教材，若把「代表方」写成「主方」或把方名提到治法之前，取法会静默少取。所以 <code>pairs()</code> 不做容错回退：取不到就返回「未取到方名」，让单测在「方名以加减结尾」这条断言上失败，而不是悄悄少几条。</p>
 <p><strong>代价三：本章不提供剂量。</strong> 底本只有方名与出处，四处数值全在调护的食疗与代茶饮里。剂量照底本、正文不裸写——这是本章的量值口径，也是它与药理学类章节的根本差别：那一类章节的底本自带剂量表，本章没有。</p></div></div>
-  <div class="slide-foot"><span>18 / 20</span><span>boundary</span></div>
+  <div class="slide-foot"><span>25 / 28</span><span>boundary</span></div>
 </section>
-<section class="slide" data-i="18">
+<section class="slide" data-i="25">
   <div class="slide-inner"><div class="kicker">代价与边界</div>
                 <div class="compact"><p><strong>边界一：证型数是教材口径，不是临床口径。</strong> 七十一个证是这本教材写下来的七十一个，临床上同一病证的证型划分各家不同。数字可核，权威性有限。</p>
 <p><strong>边界二：方名去重按字面。</strong> 「金匮肾气丸」与「金匮肾气丸合苓桂术甘汤」在字面上是两张方，去重时按整串处理，所以五十九这个数偏保守——真正的复方组合关系没有被拆开统计。</p>
 <p><strong>边界三：本章的一切统计都是文本统计。</strong> 它数的是教材怎么写，不是病怎么治。归脾汤出现七次，说明教材在七个证里选了它，不说明它在七个证里都有效。</p></div></div>
-  <div class="slide-foot"><span>19 / 20</span><span>boundary</span></div>
+  <div class="slide-foot"><span>26 / 28</span><span>boundary</span></div>
 </section>
-<section class="slide" data-i="19">
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">承接上一章</div>
+                <div class="compact"><p>上一章（<code>shenxi-bingzheng</code>）的核心判据之一是：「故本章六个病里，有三个是同一条线的三个刻度，位置越靠后，预后越差。」。上一章说三个病是同一条线的三个刻度；本章的 71 个证同样不是并列清单，键必须回到（病，证）。</p></div></div>
+  <div class="slide-foot"><span>27 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>20 / 20</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>28 / 28</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

@@ -1,6 +1,6 @@
 {
   "chapter": "06-zhongliu",
-  "slideCount": 42,
+  "slideCount": 43,
   "segmentCount": 13,
   "slides": [
     {
@@ -181,35 +181,40 @@
     {
       "n": 36,
       "segment": 12,
-      "chars": 362
+      "chars": 277
     },
     {
       "n": 37,
       "segment": 12,
-      "chars": 212
+      "chars": 369
     },
     {
       "n": 38,
       "segment": 12,
-      "chars": 415
+      "chars": 87
     },
     {
       "n": 39,
       "segment": 12,
-      "chars": 412
+      "chars": 415
     },
     {
       "n": 40,
       "segment": 12,
-      "chars": 389
+      "chars": 412
     },
     {
       "n": 41,
       "segment": 12,
-      "chars": 403
+      "chars": 389
     },
     {
       "n": 42,
+      "segment": 12,
+      "chars": 403
+    },
+    {
+      "n": 43,
       "segment": 13,
       "chars": 52
     }

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 12 章 · 生成内容的责任与合规 · 幻灯片</title>
+<title>第 12 章 · 模型可以生成建议，但不能承担责任——所以它不能给建议 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,203 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 12 章 · 生成内容的责任与合规</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 12 章 · 模型可以生成建议，但不能承担责任——所以它不能给建议</h1></div>
+  <div class="slide-foot"><span>1 / 34</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·生成内容的责任与合规》」——教材第12章。本章要回答的是：生成内容的责任与合规：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「不在其位，不谋其政。」——《论语·泰伯》</blockquote></div>
+  <div class="slide-foot"><span>2 / 34</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">生成内容的责任与合规：本课第 12 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">演算设定：一个院内问答系统日均 800 次调用，其中 1% 的输出被医师实际采纳进病历，即 8 条/日。若这 8 条里有 1% 有错，一年约 20 条错误表述进入正式病历。这个数字不大，但每一条都可追溯、可复现、可被质证——<strong>因为它留在系统日志里</strong>。反过来，若系统不记录任何日志，错误无法追溯，看似「更安全」，实际上是把责任推给了使用它的医师。这就是本章要处理的核心张力：<strong>留痕让错误可见，不留痕让责任无处安放</strong>。合规要的恰恰是前者。</p></div>
+  <div class="slide-foot"><span>3 / 34</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（大模型的判据是「说得出依据、测得出底线」：测不出幻觉率的模型不许进临床流程）+ 知识积累（本章 6 单元 8,948 汉字；三辨主 <strong>评估与治理 82</strong>；四位面（章群结构）主 <strong>工程与治理 8948</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（医疗行为的责任必须落到具体的人与机构，而模型不是法律主体；因此系统的输出在设计上就不能是「决定」，只能是「材料」）+ 知识积累（多数团队把合规理解为加一句免责声明，而真正的合规要件是流程留痕、权限边界与人机分工——免责声明是最后一行字，前三条才是主体）</p></div>
+  <div class="slide-foot"><span>4 / 34</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、能力边界要写成制度，不是写成声明</div>
+                <div class="compact dense"><p>「本系统不构成诊断建议」这句话几乎每个产品都有，但它不构成任何约束——因为它约束的是读者，不是系统。真正的边界要写进系统的行为规则里。</p>
+<p>三条硬规则，可以直接落到产品需求：</p>
+<div class="table-wrap"><table><thead><tr><th>规则</th><th>具体做法</th><th>违反时的处理</th></tr></thead><tbody><tr><td>不做诊断</td><td>输出中不得出现「您患有 X」「这是 X 证」这类断言</td><td>生成后规则检测，命中即拦截重写</td></tr><tr><td>不开处方</td><td>不输出方名＋剂量的组合，不输出用法用量</td><td>结构上禁止该字段组合出现</td></tr><tr><td>不承诺疗效</td><td>不出现「治愈」「根治」「无副作用」类表述</td><td>关键词拦截＋人工抽检</td></tr></tbody></table></div>
+<p>三条的共同点：<strong>它们是可程序化检测的</strong>。若一条规则无法被检测，它就只是口号。这也是为什么「不做诊断」要具体到句式——「您患有」与「这是……证」是可枚举的，「不做诊断」不可枚举。</p></div></div>
+  <div class="slide-foot"><span>5 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、能力边界要写成制度，不是写成声明</div>
+                <div class="compact"><p>还有一个更根本的设计选择：<strong>系统输出的是「材料」还是「结论」</strong>。材料包括条文原文、相似病案、术语解释、检查项提示；结论包括证候判定、治法、处方。前者可以给，后者不给。这个区分要在接口层面体现：接口返回的字段名叫 <code>candidates</code>（候选）而不是 <code>diagnosis</code>，前端展示为「供参考的条目」而不是「诊断结果」。<strong>字段名会影响使用者的心理定位</strong>，这不是形式主义。</p></div></div>
+  <div class="slide-foot"><span>6 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、能力边界要写成制度，不是写成声明</div>
+                <div class="compact"><p>「本系统不构成诊断建议」这句话几乎每个产品都有，但它约束的是读者，不是系统。真正的边界要写进系统的行为规则里，而不是写在免责声明里。三条硬规则可以直接落到产品需求：不做诊断，输出中不得出现「您患有某病」「这是某证」这类断言，生成后用规则检测，命中即拦截重写；不开处方，不输出方名加剂量的组合，结构上禁止该字段组合出现；不承诺疗效，不出现「治愈」「根治」「无副作用」这类表述，用关键词拦截加人工抽检。三条的共同点是——它们都是可程序化检测的。若一条规则无法被检测，它就只是口号。</p>
+<p>「不做诊断」要具体到句式，才有意义。「您患有」与「这是……证」是可枚举的，「不做诊断」不可枚举。把边界落在「可枚举的句式」上，系统才能真的执行；落在「一个抽象原则」上，系统只能「领会精神」。这不是吹毛求疵，而是工程现实：能被检测的规则才能被拦截，不能被检测的规则只能靠自觉，而系统没有自觉。写规则时，先问「这条怎么检测」，检测不了，就先别写。</p></div></div>
+  <div class="slide-foot"><span>7 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、能力边界要写成制度，不是写成声明</div>
+                <div class="compact"><p>还有一个更根本的设计选择：系统输出的是「材料」还是「结论」。材料包括条文原文、相似病案、术语解释、检查项提示；结论包括证候判定、治法、处方。前者可以给，后者不给。这个区分要在接口层面体现：接口返回的字段名叫「候选」而不是「诊断」，前端展示为「供参考的条目」而不是「诊断结果」。字段名会影响使用者的心理定位——看到「诊断」二字，人会不自觉地把它当结论；看到「候选」，人会知道「还要自己判断」。这不是形式主义，它是把边界写进每一个接触点。</p>
+<p>三条硬规则还要配「拦截后的处理」。检测到越权表述，是「整段拒收」，还是「删掉越权句、保留其余」？两种做法各有代价：整段拒收更安全，但会把有用的部分一起丢掉；删句保留更实用，但可能留下「上下文断裂」的残缺输出。可行的折中是「标记并降级」：把越权部分标出来、替换成「此部分需医师判断」，其余保留。这样既不越权，也不浪费。处理方式要事先定好，而不是等拦截发生了再临时决定。</p></div></div>
+  <div class="slide-foot"><span>8 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、能力边界要写成制度，不是写成声明</div>
+                <div class="compact"><p>最后一点：边界要「随场景变」。同一个系统，用在教学场景、科研场景、临床辅助场景，边界可以不同。教学场景可以多讲、多举例；临床辅助场景必须严守「不给结论」。把「场景」作为边界的一个维度，写进配置，而不是一套规则打天下。用教学的宽松去套临床，会越权；用临床的严格去套教学，会变成「什么都不敢说」。边界不是一条线，是一组按场景分档的线。</p>
+<p>「材料」与「结论」的区分，还要落到「谁来组装」。材料是散的：几条原文、几个相似病例、几条术语解释；结论是合的：一个判断、一个治法、一张方。系统的职责，应当止于「把材料摆齐、标清来源」，而不是「把材料合成结论」。合成那一步，是医师的工作，也是医师的责任所在。系统若越俎代庖去合成，即使合成得对，也把「判断」这件事从人手里拿走了——而判断，恰恰是不能被拿走的。</p></div></div>
+  <div class="slide-foot"><span>9 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、能力边界要写成制度，不是写成声明</div>
+                <div class="compact"><p>这种「只给材料」的定位，在体验上未必讨喜。用户往往想要一个「直接的答案」，而不是「一堆要自己看的材料」。但医疗场景的特殊性在于：一个直接的答案若错了，代价由患者承担；一堆材料若摆得清楚，医师能自己判断，错的概率就低得多。所以「不讨喜」在这里是一种必要的克制。把「用户想要」和「用户该得到」分开，是这一类系统设计的基本自觉。</p></div></div>
+  <div class="slide-foot"><span>10 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、责任链：四个环节，四个责任主体</div>
+                <div class="compact dense"><p>一次 AI 辅助的输出进入临床，要经过四个环节。每个环节都要有主体、产物与保存要求：</p>
+<div class="table-wrap"><table><thead><tr><th>环节</th><th>主体</th><th>产物</th><th>保存要求（示意）</th></tr></thead><tbody><tr><td>知识来源</td><td>内容审定人</td><td>知识库版本与审定记录</td><td>与知识库同寿命</td></tr><tr><td>系统生成</td><td>系统（技术负责人）</td><td>输入、输出、引用、模型版本</td><td>按病历管理要求</td></tr><tr><td>人工复核</td><td>接诊医师</td><td>采纳／修改／驳回的标记与理由</td><td>与病历同寿命</td></tr><tr><td>归档使用</td><td>医疗机构</td><td>最终病历</td><td>依法定期限</td></tr></tbody></table></div>
+<p>第二行最容易被当成「技术日志」而随意清理，但它实际上是<strong>责任链的中间证据</strong>。若没有它，就无法回答「这条表述是系统给的还是医师改的」。所以它的保存期限应当对齐病历，而不是对齐运维日志（运维日志通常只保留 30 天）。</p>
+<p>第三行的「理由」比「标记」重要。「驳回」这一个动作不说明任何问题；「驳回，理由：证候判断缺脉象依据」才构成可复用的信息。这一栏若设计成必填且可枚举（几个常见理由＋自由填写），数据积累起来就能定位系统的系统性弱点。</p></div></div>
+  <div class="slide-foot"><span>11 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、责任链：四个环节，四个责任主体</div>
+                <div class="compact"><p>第四行要注意一个细节：<strong>AI 输出的原文不应直接进入正式病历</strong>。正确做法是医师以自己名义重述——因为病历是医师的诊疗记录，不是系统的输出记录。把系统文本整段贴进病历，等于让没有资质的主体在病历上「说话」。</p>
+<p>一次 AI 辅助的输出进入临床，要经过四个环节，每个环节都要有主体、产物与保存要求。知识来源环节，主体是内容审定人，产物是知识库版本与审定记录，保存期与知识库同寿命。系统生成环节，主体是系统与技术负责人，产物是输入、输出、引用、模型版本，按病历管理要求保存。人工复核环节，主体是接诊医师，产物是采纳、修改、驳回的标记与理由，与病历同寿命。归档使用环节，主体是医疗机构，产物是最终病历，依法定期限保存。四个环节、四个主体，责任才落得下去。</p></div></div>
+  <div class="slide-foot"><span>12 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、责任链：四个环节，四个责任主体</div>
+                <div class="compact"><p>第二个环节最容易被当成「技术日志」而随意清理，但它实际上是责任链的中间证据。若没有它，就无法回答「这条表述是系统给的，还是医师改的」。所以它的保存期限应当对齐病历，而不是对齐运维日志——运维日志通常只保留很短一段时间，按那个期限清理，等于把责任链的中间一环删掉。保存期限的设定，不是技术偏好，而是「这条证据要不要留到能追责的时候」。留不住，责任链就断了。</p>
+<p>第三个环节的「理由」比「标记」重要。「驳回」这一个动作不说明任何问题；「驳回，理由：证候判断缺脉象依据」才构成可复用的信息。这一栏若设计成必填且可枚举（几个常见理由加自由填写），数据积累起来就能定位系统的系统性弱点——哪一类理由反复出现，就说明系统在哪一类上系统性不足。把「理由」当成合规的附庸，等于扔掉了一份免费的体检报告；把它当成结构化数据来收，它就能指导改进。</p></div></div>
+  <div class="slide-foot"><span>13 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、责任链：四个环节，四个责任主体</div>
+                <div class="compact"><p>第四个环节有一个细节要注意：AI 输出的原文，不应直接进入正式病历。正确做法是医师以自己的名义重述——因为病历是医师的诊疗记录，不是系统的输出记录。把系统文本整段贴进病历，等于让一个没有资质的主体在病历上「说话」。这不只是格式问题，它关系到「这份病历是谁的判断」。医师重述，意味着医师对内容负责；整段粘贴，意味着责任模糊。责任模糊，正是合规最怕的状态。</p>
+<p>四个环节还要「能串起来」。输入、输出、引用、模型版本、知识库版本、复核标记、驳回理由，这些要能通过一个标识串起来，才能回答「这一条从哪来、谁改的、为什么改」。串不起来，四个环节就是四份孤立的记录，出了事只能各查各的，拼不出全貌。责任链的价值，在于「可追溯」；可追溯的前提，是「能串起来」。设计这套标识的时候，要把「以后怎么查」想在前头。</p></div></div>
+  <div class="slide-foot"><span>14 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、责任链：四个环节，四个责任主体</div>
+                <div class="compact"><p>再补一句关于「留痕」的辩证：留痕让错误可见，也让人不敢用；不留痕让责任无处安放，也让人敢乱用。合规要的是前者——宁可让错误被看见、被追责，也不要让责任悬空。把「留痕会不会显得我们错得多」当成顾虑，是把「面子」放在了「安全」前面；真正该怕的，不是错误被记录，而是错误没被记录却在发生。</p>
+<p>责任链的第一个环节——知识来源——常被轻轻放过，其实它最该被审。知识库里的每一条，是谁审定的、依据什么、什么时候审的、有没有过期，这些决定了「系统说的话有没有根基」。若知识来源本身就是道听途说、或早已过时，后面无论生成得多流畅、复核得多认真，都是在给一个错的东西背书。审系统，要先审它引用的知识；知识不牢，后面全塌。</p></div></div>
+  <div class="slide-foot"><span>15 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">二、责任链：四个环节，四个责任主体</div>
+                <div class="compact"><p>第二个环节「系统生成」的审计，要看的不只是「输出对不对」，还要看「当时是怎么生成的」：用了哪个模型、检索了哪几条、提示是什么版本、有没有触发降级。这些信息若不全，事后就无法区分「模型判断错了」还是「检索取错了」还是「提示写错了」。三者对应的修法完全不同：模型错要换模型，检索错要修索引，提示错要改提示。审计的价值，在于它能指认「错在哪一环」，而不只是「错了」。</p></div></div>
+  <div class="slide-foot"><span>16 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、输出设计：四个必备件</div>
+                <div class="compact dense"><p>一条可用于临床参考的输出，至少要带四样东西：</p>
+<ol><li><strong>依据</strong>：每条结论对应的原文或知识条目，带出处定位。</li><li><strong>不确定度</strong>：明确写「资料不足」「存在多种可能」「需结合四诊」中的一种，而不是含糊其辞。</li><li><strong>适用边界</strong>：这条输出基于什么信息得出的（例如「仅基于文字描述，未含舌脉」）。</li><li><strong>转人工的触发条件</strong>：什么情况下必须找医师（红旗症状清单）。</li></ol>
+<p>第三项经常被省略，但它是<strong>最诚实的一项</strong>。「仅基于文字描述」这句话一写，使用者立刻知道该输出不能替代面诊；不写，使用者会默认系统「看到了全部」。这一项的写法要具体到缺什么，而不是笼统的「仅供参考」。</p>
+<p>第二项要避免假精确。输出「置信度 0.87」看似科学，但若这个概率未经校准（第 9 章），它只是模型内部的相对数值，不构成任何保证。更诚实的表述是分档：「依据充分／依据有限／依据不足」三档，且每档的定义写清楚。</p></div></div>
+  <div class="slide-foot"><span>17 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、输出设计：四个必备件</div>
+                <div class="compact"><p>一条可用于临床参考的输出，至少要带四样东西：依据、不确定度、适用边界、转人工的触发条件。依据，是每条结论对应的原文或知识条目，带出处定位；不确定度，明确写「资料不足」「存在多种可能」「需结合四诊」中的一种，而不是含糊其辞；适用边界，说明这条输出基于什么信息得出，比如「仅基于文字描述，未含舌脉」；转人工的触发条件，是什么情况下必须找医师，也就是红旗症状清单。四样缺一，输出的可用性就打折。</p>
+<p>第三项「适用边界」经常被省略，但它是最诚实的一项。「仅基于文字描述」这句话一写，使用者立刻知道该输出不能替代面诊；不写，使用者会默认系统「看到了全部」。这一项的写法要具体到「缺什么」，而不是笼统的「仅供参考」。说「缺舌脉」，医师就知道该补什么；说「仅供参考」，医师只知道「要小心」，却不知道「小心哪」。具体的边界，比笼统的免责有用得多。</p></div></div>
+  <div class="slide-foot"><span>18 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、输出设计：四个必备件</div>
+                <div class="compact"><p>第二项「不确定度」要避免假精确。输出「置信度很高」看似科学，但若这个概率未经校准，它只是模型内部的相对数值，不构成任何保证。更诚实的表述是分档：「依据充分」「依据有限」「依据不足」三档，且每档的定义写清楚。分档比给一个数字更诚实，因为它不假装精确；分档也比「含糊其辞」更有用，因为它给了使用者一个明确的「该信到什么程度」的刻度。</p>
+<p>第四项「触发条件」要由临床方给，而不是工程师凭常识写。哪些情形必须提示就医（持续胸痛、意识改变、出血等），哪些只需常规提醒，这是一份需要专业判断的清单。工程师能写「要有警示」，但写不出「哪些情况算警示」。这份清单本身就是交付物，要能被逐条触发、能被复核、能随规范更新。把「红旗清单」当成「工程师顺手加的提示」，会让最该拦的情况漏掉。</p></div></div>
+  <div class="slide-foot"><span>19 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">三、输出设计：四个必备件</div>
+                <div class="compact"><p>四样之外，还要注意「呈现方式」。同样的四样，堆在一段话里，和分栏列出，效果不同。分栏列出，使用者能一眼看到「依据在哪、不确定在哪、边界在哪、什么时候该找人」；堆在话里，使用者要自己拆。呈现方式不是排版偏好，它决定了「这四样有没有被真正看到」。写了但没人看到，等于没写。输出设计要把「人怎么读」想进去，而不只是「机器怎么生成」。</p>
+<p>「依据」这一项，颗粒度要够细。说「依据某书」不算依据，说「依据某书某篇某条，原文如下」才算。颗粒度太粗，复核者拿着「某书」去核，核不到具体位置，等于没依据；颗粒度够细，复核者能一眼看到「原文是不是这么说的、有没有被断章取义」。依据的可用性，不取决于「有没有标出处」，而取决于「标得够不够细、能不能被核」。标而不细，等于没标。</p></div></div>
+  <div class="slide-foot"><span>20 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">三、输出设计：四个必备件</div>
+                <div class="compact"><p>「不确定度」分档还要配「校准」。分档说「依据充分」，如果这个「充分」在实践中经常对应「其实是错的」，那这个分档就是虚的。校准的意思是：标为「充分」的那一批，实际正确率应当在某个可接受的水平；标为「不足」的那一批，应当明显更差。若三档的正确率差不多，说明分档没有区分力，只是给使用者一个「看起来很细致」的假象。分档要能用数据验，不能用「感觉」定。</p></div></div>
+  <div class="slide-foot"><span>21 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、人工复核：怎么才不是橡皮章</div>
+                <div class="compact dense"><p>「经医师复核」这句话在合规文件里很常见，但复核可以是实质的，也可以是形式的。区别在四个可检查的点：</p>
+<div class="table-wrap"><table><thead><tr><th>检查点</th><th>形式复核</th><th>实质复核</th></tr></thead><tbody><tr><td>抽样率</td><td>不复核，或只看「通过」</td><td>明确比例（如 100% 首月，之后 20%）</td></tr><tr><td>复核内容</td><td>看结论是否合理</td><td>核对依据是否支持结论</td></tr><tr><td>异议记录</td><td>无</td><td>记录驳回理由，按周汇总</td></tr><tr><td>权限</td><td>任何人都能一键通过</td><td>仅具备资质者可采纳，且留名</td></tr></tbody></table></div>
+<p>第一行的做法值得展开：新系统上线首月应当 100% 复核，因为此时错误模式未知；稳定后降到 20% 抽样，但<strong>抽样必须是随机的</strong>，不能只抽「看起来可疑的」——后者会系统性地漏掉「看起来很合理但错了」的那一类，而那正是最危险的。</p>
+<p>第三行的汇总要能看到趋势：某类驳回理由连续三周上升，说明系统的某个环节在退化（可能是知识库更新引入的，也可能是输入分布变了）。<strong>异议记录不只是合规材料，它是系统的体检报告</strong>。</p></div></div>
+  <div class="slide-foot"><span>22 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、人工复核：怎么才不是橡皮章</div>
+                <div class="compact"><p>第四行是权限设计。若「采纳」按钮对所有人开放，实际操作中就会变成「一路点通过」。可行的做法是把采纳动作与医师身份绑定，并在病历里留下「采纳了系统第 3 条参考」这类可追溯的痕迹——注意，是「参考」，不是「结论」。</p>
+<p>「经医师复核」这句话在合规文件里很常见，但复核可以是实质的，也可以是形式的。区别在四个可检查的点：抽样率、复核内容、异议记录、权限。形式复核是不复核或只看「通过」；实质复核是明确比例、核对依据是否支持结论、记录驳回理由并按周汇总、仅具备资质者可采纳且留名。四个点里，任何一个做不到，「复核」两个字就名不副实，而合规文件上却看不出差别。</p></div></div>
+  <div class="slide-foot"><span>23 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、人工复核：怎么才不是橡皮章</div>
+                <div class="compact"><p>抽样率的做法值得展开：新系统上线首月应当全量复核，因为此时错误模式未知，每一步都可能是新问题；稳定后降到抽样，但抽样必须是随机的，不能只抽「看起来可疑的」——后者会系统性地漏掉「看起来很合理但错了」的那一类，而那正是最危险的。只抽可疑的，等于假设「错误都长得很可疑」，而现实里最危险的错误，往往长得很正常。随机抽样，是对这种「正常伪装」的唯一防线。</p>
+<p>异议记录的汇总要能看到趋势：某类驳回理由连续数周上升，说明系统的某个环节在退化——可能是知识库更新引入的，也可能是输入分布变了。异议记录不只是合规材料，它是系统的体检报告。把驳回理由结构化、按周出趋势，团队就能在「用户抱怨之前」发现「某一类开始变差」。不汇总、只存档，等于把体检报告锁进抽屉，等病重了才想起来看。</p></div></div>
+  <div class="slide-foot"><span>24 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、人工复核：怎么才不是橡皮章</div>
+                <div class="compact"><p>权限设计是最容易被忽视的一环。若「采纳」按钮对所有人开放，实际操作中就会变成「一路点通过」。可行的做法是把采纳动作与医师身份绑定，并在病历里留下「采纳了系统第几条参考」这类可追溯的痕迹。注意，是「参考」，不是「结论」。权限不是「防谁」，而是「让采纳这个动作有分量」——有分量，人才会认真对待；随手可点，人就会随手点。</p>
+<p>四个点合起来，回答的是同一个问题：「复核」到底是「真的有人看了、想了、负责了」，还是「有人在流程上点了一下」。合规审查越来越不看「有没有签字」，而看「签字背后有没有实质动作」。把四个点做实，复核才经得起追问；做虚，签字再多也只是形式。实质复核的成本不低，但它换来的是「出事时能说清谁看过、看出了什么」——这份清楚，本身就是一种保护。</p></div></div>
+  <div class="slide-foot"><span>25 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、人工复核：怎么才不是橡皮章</div>
+                <div class="compact"><p>复核的工作量，要能被「看见」。若复核被设计成「顺手点一下」，它就会被当成「顺手点一下」；若复核被设计成「要写理由、要核依据」，它就会被认真对待。工作量不是越少越好——太少，复核沦为形式；太多，复核会被拖延、被跳过。可行的做法是「分级工作量」：高风险输出要求详细复核，低风险输出允许快速确认。把工作量按风险分配，复核才既做得实、又做得下去。</p>
+<p>复核还要有「升级路径」。复核者发现「这条我拿不准」，应当能把问题往上转——转给更资深的医师、转给知识维护组、转给系统负责人。若复核者只有「通过」与「驳回」两个按钮，遇到「拿不准」就只能二选一，而「拿不准」恰恰是最需要讨论的情况。升级路径的存在，让「拿不准」有了去处，也让复核从「个人判断」变成「组织判断」。一个人拿不准的事，不该由一个人硬扛。</p></div></div>
+  <div class="slide-foot"><span>26 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、工程落地清单</div>
+                <div class="compact dense"><p>以下十二项，是本章所有讨论的可执行投影。逐项打勾，缺项就是缺口：</p>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>项</th><th>验收标准</th></tr></thead><tbody><tr><td>1</td><td>三不做硬规则</td><td>诊断／处方／疗效承诺三类表述可被程序拦截</td></tr><tr><td>2</td><td>引用强制</td><td>输出无引用即拒收，引用可回库校验</td></tr><tr><td>3</td><td>缺失显式化</td><td>舌脉等缺失字段输出「未记录」，不推断</td></tr><tr><td>4</td><td>分级不确定</td><td>依据充分／有限／不足三档，定义成文</td></tr><tr><td>5</td><td>红旗清单</td><td>由临床方给出的必须就医情形，逐条可触发</td></tr><tr><td>6</td><td>接口字段名</td><td>用 candidates／references，不用 diagnosis／prescription</td></tr><tr><td>7</td><td>全链路日志</td><td>输入、输出、引用、模型版本、知识库版本</td></tr><tr><td>8</td><td>留痕期限</td><td>对齐病历管理要求，不按运维日志清理</td></tr><tr><td>9</td><td>复核权限</td><td>仅资质人员可采纳，采纳留名</td></tr><tr><td>10</td><td>异议汇总</td><td>驳回理由可枚举，按周出趋势</td></tr><tr><td>11</td><td>首月全复核</td><td>上线首月 100%，之后随机 20%</td></tr><tr><td>12</td><td>组合版本号</td><td>提示词＋知识库＋模型三元组，可回退</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>27 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、工程落地清单</div>
+                <div class="compact"><p>十二项里，第 1、3、6 是<strong>设计期</strong>的事，改起来最便宜；第 7、8、9 是<strong>上线前</strong>的事，绕不过去；第 10、11、12 是<strong>运行期</strong>的事，决定系统能不能持续变好。三项分期，做完才能说「可上线」。</p>
+<p>清单之外还有一条不属于工程、但决定成败的事：<strong>知情</strong>。使用者（医师）应当知道系统的能力边界与已知失效场景，这不是免责声明能替代的——它需要培训、需要一份「不要用它做什么」的清单、需要一条反馈通道。<strong>一个不被理解边界的工具，会被用在它最不该被用的地方</strong>。</p></div></div>
+  <div class="slide-foot"><span>28 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、工程落地清单</div>
+                <div class="compact dense"><p>清单的最后还应当留一项：<strong>复盘机制</strong>。每季度抽 20 条被驳回的输出，逐条问三个问题——错在哪一层（知识、检索、生成、展示）、如果重来该改哪一环、这类错误是否已出现过。三个问题答完，改进方向自然浮出。没有复盘的清单，只是上线时打过的勾。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<p>把前面所有讨论落成一张可执行的清单，是这一章的目的。清单逐项打勾，缺项就是缺口：三不做硬规则，诊断、处方、疗效承诺三类表述可被程序拦截；引用强制，输出无引用即拒收、引用可回库校验；缺失显式化，舌脉等缺失字段输出「未记录」、不推断；分级不确定，依据充分、有限、不足三档且定义成文；红旗清单，由临床方给出的必须就医情形、逐条可触发；接口字段名，用「候选」「参考」而不用「诊断」「处方」。</p></div></div>
+  <div class="slide-foot"><span>29 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">五、工程落地清单</div>
+                <div class="compact"><p>清单的中段是上线前绕不过去的几项：全链路日志，输入、输出、引用、模型版本、知识库版本齐全；留痕期限，对齐病历管理要求、不按运维日志清理；复核权限，仅资质人员可采纳、采纳留名；首月全复核，上线首月全量、之后随机抽样；组合版本号，提示词、知识库、模型三元组可回退。这几项的共同点是「上线前必须做完」，做不完就上，等于把风险留到运行期。</p>
+<p>清单的后段是运行期决定「能不能持续变好」的几项：异议汇总，驳回理由可枚举、按周出趋势；复盘机制，每季度抽一批被驳回的输出，逐条问「错在哪一层、重来该改哪一环、这类错误是否已出现过」。三项分期——设计期、上线前、运行期——做完才能说「可上线」。清单不是一次性打勾，它是分阶段的门槛；跳过任何一段，系统都会在对应阶段出问题。</p></div></div>
+  <div class="slide-foot"><span>30 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">五、工程落地清单</div>
+                <div class="compact"><p>清单之外还有一条不属于工程、却决定成败的事：知情。使用者应当知道系统的能力边界与已知失效场景，这不是免责声明能替代的——它需要培训、需要一份「不要用它做什么」的清单、需要一条反馈通道。一个不被理解边界的工具，会被用在它最不该被用的地方。培训不是走过场，它是把「纸面上的边界」变成「使用者心里的边界」的唯一途径；没有这一步，再好的设计也会被误用。</p>
+<p>最后一项是复盘。每季度抽一批被驳回的输出，逐条问三个问题：错在哪一层（知识、检索、生成、展示）、如果重来该改哪一环、这类错误是否已出现过。三个问题答完，改进方向自然浮出。没有复盘的清单，只是上线时打过的勾；有复盘的清单，才会随着使用不断变厚、变准。系统能不能持续变好，不取决于它一次做得多好，而取决于它有没有一个「把错误变成改进」的循环。</p></div></div>
+  <div class="slide-foot"><span>31 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">五、工程落地清单</div>
+                <div class="compact"><p>清单的分期，本身就是一种边界：设计期的事（硬规则、缺失显式化、字段命名）改起来最便宜，上线前的事（日志、留痕、权限）绕不过去，运行期的事（异议汇总、复盘、版本）决定系统能不能持续变好。三期的顺序不能颠倒——设计期没做好的，运行期要花十倍力气补；上线前没做的，运行期会变成事故。把清单按「什么时候做」排，比按「重要不重要」排更可执行，因为「重要」永远排不完，「什么时候」会逼你动手。</p>
+<p>衡量这套系统「成没成」，不看它「答对了多少」，而看它「错了能不能被发现、被追溯、被改进」。一个答对很多、但错了查不出来的系统，比一个答对少一些、但每条都能追到依据的系统更危险。前者的问题被掩盖，后者的问题被暴露。合规与安全，本质上买的是「暴露问题的能力」，而不是「不犯错的承诺」——没有系统能不犯错，能做的只是「错了别藏着」。</p></div></div>
+  <div class="slide-foot"><span>32 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有数值（800 次/日、1% 采纳率、8 条/日、1% 错误率、一年约 20 条、100%／20% 抽样、30 天运维日志）均为<strong>演算设定</strong>，用于说明责任链与留痕的量级，不对应任何实测系统或机构。</li><li>三条硬规则与十二项清单是工程示意，不构成合规判定；具体要件须依现行法规、行业规范与所在机构制度确定，并经法律与伦理审查。</li><li>留痕与保存期限的描述只到「应对齐病历管理要求」这一层，不给具体年限；实际期限以法定要求为准。</li><li>本章不评价任何产品、机构或监管口径，也不提供任何可直接用于临床的文本模板。</li></ul>
+<p><strong>免责声明：</strong> 本章为生成内容责任与合规的教学讨论，不构成法律意见、诊疗建议或合规认证；任何面向临床的系统须经伦理审查、信息安全评估与主管部门批准，临床责任由具备资质的医师与所属机构承担。</p></div></div>
+  <div class="slide-foot"><span>33 / 34</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="33">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>34 / 34</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

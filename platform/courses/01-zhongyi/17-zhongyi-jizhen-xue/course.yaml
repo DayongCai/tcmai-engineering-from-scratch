@@ -31,71 +31,71 @@ chapters:
   - slug: 01-xulun
     title: 急诊学的对象不是病，是那条还在下坠的曲线
     video: rendered
-    estimate_minutes: 1.23      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.38      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.75      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-lilun-jichu
     title: 邪盛正衰不是一句断言，是一条能读出方向的轴
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.75      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 16.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-zhengzhuang-jianbie
     title: 鉴别的功夫不在排病名，在给每个入口配一条出口
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.45      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 16.57      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-jijiu-jishu-fangyao
     title: 急救先有形，后有名：手上没有动作，辨证只是评语
     video: rendered
-    estimate_minutes: 1.05      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.48      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-waigan-rebing
     title: 热不是敌人，热伤到的那个器官才是
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.47      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-xinnao-jizheng
     title: 心脑急症里，时间窗比证型更硬
     video: rendered
-    estimate_minutes: 1.10      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.03      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-feixi-jizheng
     title: 喘要分三级，咯血要数口数——肺急症的判断都落在「量」上
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.85      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.49      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-piwei-gandan-jizheng
     title: 吐泻看脱水，腹痛看能不能开刀，急黄看神志
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.72      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.72      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-shenxi-zhongdu
     title: 闭与毒：一个算尿量，一个算时间
     video: rendered
-    estimate_minutes: 1.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.87      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-xuezheng-chuangshang
     title: 血往哪里流：看得见的血好算，看不见的血难算
     video: rendered
-    estimate_minutes: 1.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.20      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-zhongzheng-jianhu
     title: 分清谁能做：重症协同不是把中医搬进监护室，是把判断做在床旁
     video: rendered
-    estimate_minutes: 1.13      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.13      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.43      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.78      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-shuzihua-yujing
     title: 预警的价值不在早报，在少报错——早半小时要用误报率换
     video: rendered
-    estimate_minutes: 1.13      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.38      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

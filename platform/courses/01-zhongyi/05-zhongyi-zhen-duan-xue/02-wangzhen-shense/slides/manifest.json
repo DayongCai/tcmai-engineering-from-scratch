@@ -1,6 +1,6 @@
 {
   "chapter": "02-wangzhen-shense",
-  "slideCount": 20,
+  "slideCount": 25,
   "segmentCount": 10,
   "slides": [
     {
@@ -91,15 +91,40 @@
     {
       "n": 18,
       "segment": 8,
-      "chars": 386
+      "chars": 408
     },
     {
       "n": 19,
+      "segment": 8,
+      "chars": 370
+    },
+    {
+      "n": 20,
+      "segment": 8,
+      "chars": 352
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 291
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 385
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 233
+    },
+    {
+      "n": 24,
       "segment": 9,
       "chars": 380
     },
     {
-      "n": 20,
+      "n": 25,
       "segment": 10,
       "chars": 52
     }

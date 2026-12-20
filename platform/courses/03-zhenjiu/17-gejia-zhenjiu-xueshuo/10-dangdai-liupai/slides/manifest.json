@@ -1,6 +1,6 @@
 {
   "chapter": "10-dangdai-liupai",
-  "slideCount": 17,
+  "slideCount": 27,
   "segmentCount": 8,
   "slides": [
     {
@@ -71,20 +71,70 @@
     {
       "n": 14,
       "segment": 6,
-      "chars": 368
+      "chars": 384
     },
     {
       "n": 15,
+      "segment": 6,
+      "chars": 372
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 390
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 351
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 413
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 347
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 355
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 391
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 388
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 347
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 81
+    },
+    {
+      "n": 25,
       "segment": 7,
       "chars": 277
     },
     {
-      "n": 16,
+      "n": 26,
       "segment": 7,
       "chars": 270
     },
     {
-      "n": 17,
+      "n": 27,
       "segment": 8,
       "chars": 52
     }

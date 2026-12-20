@@ -1,6 +1,6 @@
 {
   "chapter": "10-zabing-peiwu",
-  "slideCount": 30,
+  "slideCount": 38,
   "segmentCount": 10,
   "slides": [
     {
@@ -111,45 +111,85 @@
     {
       "n": 22,
       "segment": 6,
-      "chars": 342
+      "chars": 362
     },
     {
       "n": 23,
+      "segment": 6,
+      "chars": 364
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 381
+    },
+    {
+      "n": 25,
+      "segment": 6,
+      "chars": 350
+    },
+    {
+      "n": 26,
+      "segment": 6,
+      "chars": 358
+    },
+    {
+      "n": 27,
+      "segment": 6,
+      "chars": 355
+    },
+    {
+      "n": 28,
+      "segment": 6,
+      "chars": 400
+    },
+    {
+      "n": 29,
+      "segment": 6,
+      "chars": 336
+    },
+    {
+      "n": 30,
+      "segment": 6,
+      "chars": 269
+    },
+    {
+      "n": 31,
       "segment": 7,
       "chars": 386
     },
     {
-      "n": 24,
+      "n": 32,
       "segment": 7,
       "chars": 90
     },
     {
-      "n": 25,
+      "n": 33,
       "segment": 8,
       "chars": 271
     },
     {
-      "n": 26,
+      "n": 34,
       "segment": 8,
       "chars": 274
     },
     {
-      "n": 27,
+      "n": 35,
       "segment": 9,
       "chars": 414
     },
     {
-      "n": 28,
+      "n": 36,
       "segment": 9,
       "chars": 416
     },
     {
-      "n": 29,
+      "n": 37,
       "segment": 9,
       "chars": 229
     },
     {
-      "n": 30,
+      "n": 38,
       "segment": 10,
       "chars": 52
     }

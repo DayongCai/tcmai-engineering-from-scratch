@@ -1,7 +1,7 @@
 {
   "chapter": "40-disorders-of-endocrine-function",
-  "slideCount": 30,
-  "segmentCount": 10,
+  "slideCount": 31,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -116,41 +116,46 @@
     {
       "n": 23,
       "segment": 8,
-      "chars": 384
+      "chars": 415
     },
     {
       "n": 24,
-      "segment": 8,
-      "chars": 123
+      "segment": 9,
+      "chars": 384
     },
     {
       "n": 25,
       "segment": 9,
-      "chars": 409
+      "chars": 123
     },
     {
       "n": 26,
-      "segment": 9,
-      "chars": 329
+      "segment": 10,
+      "chars": 409
     },
     {
       "n": 27,
-      "segment": 9,
-      "chars": 390
+      "segment": 10,
+      "chars": 329
     },
     {
       "n": 28,
-      "segment": 9,
-      "chars": 368
+      "segment": 10,
+      "chars": 391
     },
     {
       "n": 29,
-      "segment": 9,
-      "chars": 115
+      "segment": 10,
+      "chars": 368
     },
     {
       "n": 30,
       "segment": 10,
+      "chars": 115
+    },
+    {
+      "n": 31,
+      "segment": 11,
       "chars": 52
     }
   ]

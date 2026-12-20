@@ -1,6 +1,6 @@
 {
   "chapter": "05-tuina-kangfu",
-  "slideCount": 17,
+  "slideCount": 32,
   "segmentCount": 8,
   "slides": [
     {
@@ -31,60 +31,135 @@
     {
       "n": 6,
       "segment": 6,
-      "chars": 347
+      "chars": 275
     },
     {
       "n": 7,
       "segment": 6,
-      "chars": 283
+      "chars": 383
     },
     {
       "n": 8,
       "segment": 6,
-      "chars": 219
+      "chars": 372
     },
     {
       "n": 9,
       "segment": 6,
-      "chars": 342
+      "chars": 336
     },
     {
       "n": 10,
       "segment": 6,
-      "chars": 358
+      "chars": 378
     },
     {
       "n": 11,
       "segment": 6,
-      "chars": 397
+      "chars": 377
     },
     {
       "n": 12,
       "segment": 6,
-      "chars": 412
+      "chars": 394
     },
     {
       "n": 13,
       "segment": 6,
-      "chars": 376
+      "chars": 398
     },
     {
       "n": 14,
       "segment": 6,
-      "chars": 332
+      "chars": 257
     },
     {
       "n": 15,
+      "segment": 6,
+      "chars": 297
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 377
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 399
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 182
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 387
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 324
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 359
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 261
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 410
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 359
+    },
+    {
+      "n": 25,
+      "segment": 6,
+      "chars": 332
+    },
+    {
+      "n": 26,
+      "segment": 6,
+      "chars": 230
+    },
+    {
+      "n": 27,
+      "segment": 6,
+      "chars": 418
+    },
+    {
+      "n": 28,
+      "segment": 6,
+      "chars": 189
+    },
+    {
+      "n": 29,
+      "segment": 6,
+      "chars": 269
+    },
+    {
+      "n": 30,
       "segment": 7,
       "chars": 426
     },
     {
-      "n": 16,
+      "n": 31,
       "segment": 7,
       "chars": 250
     },
     {
-      "n": 17,
+      "n": 32,
       "segment": 8,
       "chars": 52
     }

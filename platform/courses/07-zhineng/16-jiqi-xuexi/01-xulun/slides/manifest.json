@@ -1,31 +1,181 @@
 {
   "chapter": "01-xulun",
-  "slideCount": 5,
-  "segmentCount": 5,
+  "slideCount": 35,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 6
+      "chars": 25
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 55
+      "chars": 28
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 22
+      "chars": 211
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 127
+      "chars": 122
     },
     {
       "n": 5,
       "segment": 5,
+      "chars": 401
+    },
+    {
+      "n": 6,
+      "segment": 5,
+      "chars": 419
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 334
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 409
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 388
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 289
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 371
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 367
+    },
+    {
+      "n": 13,
+      "segment": 6,
+      "chars": 164
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 312
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 397
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 337
+    },
+    {
+      "n": 17,
+      "segment": 7,
+      "chars": 383
+    },
+    {
+      "n": 18,
+      "segment": 7,
+      "chars": 249
+    },
+    {
+      "n": 19,
+      "segment": 7,
+      "chars": 278
+    },
+    {
+      "n": 20,
+      "segment": 7,
+      "chars": 319
+    },
+    {
+      "n": 21,
+      "segment": 7,
+      "chars": 407
+    },
+    {
+      "n": 22,
+      "segment": 7,
+      "chars": 340
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 294
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 368
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 97
+    },
+    {
+      "n": 26,
+      "segment": 8,
+      "chars": 441
+    },
+    {
+      "n": 27,
+      "segment": 8,
+      "chars": 203
+    },
+    {
+      "n": 28,
+      "segment": 8,
+      "chars": 326
+    },
+    {
+      "n": 29,
+      "segment": 8,
+      "chars": 373
+    },
+    {
+      "n": 30,
+      "segment": 9,
+      "chars": 361
+    },
+    {
+      "n": 31,
+      "segment": 9,
+      "chars": 413
+    },
+    {
+      "n": 32,
+      "segment": 9,
+      "chars": 288
+    },
+    {
+      "n": 33,
+      "segment": 9,
+      "chars": 307
+    },
+    {
+      "n": 34,
+      "segment": 10,
+      "chars": 385
+    },
+    {
+      "n": 35,
+      "segment": 11,
       "chars": 52
     }
   ]

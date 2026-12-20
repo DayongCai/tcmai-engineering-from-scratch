@@ -1,7 +1,7 @@
 {
   "chapter": "07-guse-anshen",
-  "slideCount": 19,
-  "segmentCount": 10,
+  "slideCount": 29,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -91,11 +91,61 @@
     {
       "n": 18,
       "segment": 9,
-      "chars": 497
+      "chars": 360
     },
     {
       "n": 19,
+      "segment": 9,
+      "chars": 396
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 402
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 385
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 369
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 389
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 408
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 289
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 268
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 409
+    },
+    {
+      "n": 28,
       "segment": 10,
+      "chars": 497
+    },
+    {
+      "n": 29,
+      "segment": 11,
       "chars": 52
     }
   ]

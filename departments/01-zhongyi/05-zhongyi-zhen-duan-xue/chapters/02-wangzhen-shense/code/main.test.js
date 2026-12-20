@@ -13,8 +13,8 @@ const { tableByHeader } = require(path.join(__dirname, '..', '..', '_doc.js'));
 
 const r = analyze();
 
-test('正文骨架：4,308 汉字 / 6 节 / 3 表 / 3 条篇名级引文', () => {
-  assert.strictEqual(r.s.hanzi, 4308);
+test('正文骨架：5,721 汉字 / 6 节 / 3 表 / 3 条篇名级引文', () => {
+  assert.strictEqual(r.s.hanzi, 5721);
   assert.strictEqual(r.s.sections.length, 6);
   assert.strictEqual(r.s.tableCount, 3);
   assert.deepStrictEqual(r.s.quotes, ['素问·脉要精微论', '丹溪心法', '望诊遵经']);

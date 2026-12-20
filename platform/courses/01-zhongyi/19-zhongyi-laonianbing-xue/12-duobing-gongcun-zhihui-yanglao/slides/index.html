@@ -60,29 +60,178 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <div id="deck">
 <section class="slide" data-i="0">
   <div class="slide-inner"><h1 class="big">第 12 章 · 多病共存与智慧养老：把「一人多病」变成可管理的结构</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-foot"><span>1 / 29</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「食饮有节，起居有常，不妄作劳」——教材·第12章·12.2.2（《素问·上古天真论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「夫病痼疾，加以卒病，当先治其卒病，后乃治其痼疾也」——《金匮要略·脏腑经络先后病脉证》</blockquote></div>
+  <div class="slide-foot"><span>2 / 29</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">老年病学的最后一章不是某个病，而是「一个人身上同时有五个病」。多病共存不是一个病名的叠加，而是<strong>主次矛盾的判断</strong>：哪个病在恶化、哪个药在添乱、哪项功能在丢失。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">底本第十二章七单元 16,043 汉字、征引原文 14 处、就医提示 20 处（逐单元计数可复算），是全书对技术最谨慎的一章：涉及可穿戴、远程监测、认知早期识别、跌倒预警、辅助决策的每一段，都带着「可辅助参考」「须人工复核」「不替代医师」的标注。谨慎是有理由的——一位老人有五种慢病、十几种在服药、两次跌倒、认知在退，任何单一工具给出的「建议」都可能同时错在五处。</p></div>
+  <div class="slide-foot"><span>3 / 29</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（多重用药与多重风险同时存在）+ 知识积累（本章 7 单元 16,043 汉字，三辨主病机 160（全书最低）；四位面主脾胃肝胆 173；引书 14 部 17 次；数值 3——本章讲架构与流程）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（老龄化与照护人力不足，逼着服务必须结构化、可交接，否则一次换医师就重来）+ 知识积累（各专科各有一套指标，把互斥的指标排成优先级的工作，只有老年综合评估这条路走通过）</p></div>
+  <div class="slide-foot"><span>4 / 29</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/19-zhongyi-laonianbing-xue/chapters/12-duobing-gongcun-zhihui-yanglao
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、四张清单：把「一人多病」写成结构</div>
+                <div class="compact"><p>「一人多病」之所以难管，不是因为病多，是因为信息散在各处。结构化不是做一张更长的病历，是做四张互相能对上的清单。</p>
+<p><strong>问题清单。</strong> 一行一个问题，每行标注三件事：<strong>活动性</strong>（现在是否在治）、<strong>影响</strong>（对功能的影响）、<strong>主次</strong>（本次谁是主症）。这一行的价值在「主次」——没有主次，五张处方会同时开。</p>
+<p><strong>用药清单。</strong> 以实物为准，逐条记名称、频次、开方人、起止时间，并标注<strong>每味对应的指征</strong>。指征栏空着的，就是待议项。这一栏是精简的入口，也是唯一能查出「重复」与「相冲」的地方。底本在这一节写明多重用药的风险、中西药相互作用与依从性管理，三者其实是同一件事的三面：药越多，越难依从，越容易相互作用。</p>
+<p><strong>功能清单。</strong> 吃饭、穿衣、如厕、行走、服药五项自理能力，加三项量：步速、握力、体重趋势。功能是判断「好没好」的最终标准，也是唯一能跨科共享的语言。</p></div></div>
+  <div class="slide-foot"><span>5 / 29</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、四张清单：把「一人多病」写成结构</div>
+                <div class="compact"><p><strong>目标清单。</strong> 这一张最常被省掉，却最重要：这位老人和家属<strong>想要的是什么</strong>。是能自己去厕所、是不疼、是能认出家人、是少住院。目标不同，同一套指标的重要性排序完全不同。底本在安宁疗护一节点明照护目标与尊严的分量，位置很轻，含义很重。</p>
+<div class="table-wrap"><table><thead><tr><th>清单</th><th>一行写什么</th><th>缺了会怎样</th></tr></thead><tbody><tr><td>问题</td><td>病名＋活动性＋影响＋主次</td><td>五病五方同时开</td></tr><tr><td>用药</td><td>名称＋指征＋开方人</td><td>查不出重复与相冲</td></tr><tr><td>功能</td><td>五项自理＋步速握力体重</td><td>无法判断疗效</td></tr><tr><td>目标</td><td>患者与家属的一句话</td><td>治得对，活得不对</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>6 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、四件必须同时管的事</div>
+                <div class="compact"><p><strong>共病的主次。</strong> 底本引「夫病痼疾，加以卒病，当先治其卒病」，这是主次的第一条准则：新病急病先治，旧病慢病后调。第二条准则是「治未病者，见肝之病，知肝传脾，当先实脾」——先治未受病而将受病之脏。两条合起来，就是「先救急、再防传、后调本」。</p>
+<p><strong>用药的精简。</strong> 精简不是减到最少，是减到「每一味都有指征、都能被复述」。动作有三：把指征栏空着的列出来；把作用重复的挑出来；把「吃了很久但没人说得清为什么吃」的标记待议。<strong>待议不等于停</strong>——慢病长期用药的停用必须由医师决定，这条边界在底本里反复标注。</p>
+<p><strong>衰弱、跌倒与失能。</strong> 底本把衰弱与肌少、跌倒与骨折风险、失能与失智照护并列为老年综合征。三者是一条线：衰弱在前，跌倒在中，失能在后。干预点在最前——肌力训练、营养、环境改造、视力与鞋具，这些手段的效果都比「卧床休息」好，成本却更低。</p></div></div>
+  <div class="slide-foot"><span>7 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、四件必须同时管的事</div>
+                <div class="compact"><p><strong>认知与决策能力。</strong> 认知下降影响的不只是记忆，是<strong>决策能力</strong>：能不能理解方案、能不能记住服药、能不能表达意愿。这一项决定了前面三张清单由谁确认。底本在失智照护与安宁疗护两处都提到意愿与尊严，落到操作上就是一句话：<strong>在老人还能表达时，把目标清单问出来并写下来</strong>。</p>
+<p>四件事之外，底本还给了一段容易被当成「锦上添花」的内容：中医药的综合调护。膏方与药膳、针灸推拿与康复技术、情志调护与安宁疗护——三样东西在多病共存里各有位置，位置错了就成负担。膏方与药膳属「长期滋养」，只适合脾胃能受、无急性感染、无明确实邪的阶段；急性期或苔厚纳呆时进补，等于给痰湿添料。针灸推拿属「以通为用」，在衰弱、疼痛、便秘、失眠上有位置，但要避开骨质疏松部位与感觉迟钝处，且不能替代活动训练。情志调护与安宁疗护属「以安为目标」，它们不追求指标改善，而是让最后一段路可忍受、有尊严——这一条在四张清单的「目标」栏里才有位置，用问题清单是量不出来的。</p></div></div>
+  <div class="slide-foot"><span>8 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、判据与分档【教学设定】</div>
+                <div class="compact"><p>三档，判据取「问题数、用药数、功能与认知」三项。这是教学设定的分层管理框架，不是分级诊疗标准。</p>
+<div class="table-wrap"><table><thead><tr><th>档</th><th>判据（任两项）</th><th>管理方式</th></tr></thead><tbody><tr><td>可社区管理</td><td>问题少且稳定；用药单一；功能与认知无近期下降</td><td>定期随访＋调护＋年度评估</td></tr><tr><td>需团队管理</td><td>多病并存；用药需他人管理；近一年有跌倒或功能下降</td><td>固定主诊＋用药审查＋定期复评</td></tr><tr><td>需多学科</td><td>认知下降影响决策；反复住院；照护者已无力承担</td><td>多学科团队＋家庭会议＋照护方案</td></tr></tbody></table></div>
+<p>第三档的核心动作不是加药，是<strong>家庭会议</strong>：把四张清单摊开，问清目标，定下「什么情况下不再送急诊」「谁来签字」「谁负责给药」。这些话难开口，但比任何一张处方都更能改变结局。</p></div></div>
+  <div class="slide-foot"><span>9 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、判据与分档【教学设定】</div>
+                <div class="compact"><p>试走一例。八十六岁，五种慢病、十余种在服药、半年来两次跌倒、女儿辞职照护。按档判断：多病＋用药需管理＋跌倒史，属第二档；但女儿已出现明显疲惫、且老人近一月出现「叫得醒但说糊涂话」，认知一项触发，升第三档。此时的动作顺序是：先查谵妄诱因（感染、药物、脱水、疼痛、尿潴留），再审药精简待议项，再开家庭会议定目标与分工。若顺序颠倒——先开家庭会议定「长期照护」，则可能把一次可逆的急性问题写成永久安排。</p></div></div>
+  <div class="slide-foot"><span>10 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、动作、时限与记录字段</div>
+                <div class="compact dense"><p>初诊动作：四张清单 → 三档判定 → 谵妄与急症筛查 → 定复评周期。清单不全时，宁可先补齐再谈方案。</p>
+<p>时限按教学设定：第二档每两周复评一次；第三档每周一次，直至稳定；每次复评只核四项（主症、用药变动、功能、跌倒或意识事件）。年度做一次完整重评，因为老人的档位会随一次感染而改变。</p>
+<p>交接是这一章的技术核心。老人常在三处之间移动：家、社区、医院。每次交接带三样：四张清单、实物药单、最近一次功能基线。<strong>不带这三样，接诊方要重做一遍，而重做的过程本身就是风险</strong>——重复检查、重复用药、遗漏过敏史，多发生在交接处。</p>
+<p>记录字段五条：</p>
+<div class="table-wrap"><table><thead><tr><th>字段</th><th>写法</th><th>用途</th></tr></thead><tbody><tr><td>主症</td><td>本次一个，注明与上次是否相同</td><td>防多头并进</td></tr><tr><td>用药指征</td><td>每味一栏，空者为待议</td><td>精简入口</td></tr><tr><td>功能基线</td><td>五项自理＋步速握力体重</td><td>判疗效</td></tr><tr><td>目标</td><td>患者与家属各一句，注明日期</td><td>定方向</td></tr><tr><td>交接包</td><td>清单、药单、基线三项齐否</td><td>防断点</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>11 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><p><strong>把工具当判断。</strong> 设备提示「跌倒风险高」，于是限制活动；模型给出「建议加某类药」，于是照加。信号是记录里只有设备结论，没有临床评估。纠偏：任何技术输出都标「可辅助参考」，须人工复核；影响活动的建议尤其要慎，因为限制活动本身会加重衰弱。</p>
+<p><strong>把衰老当病，或把病当衰老。</strong> 前者使功能下降被写成诊断，后者使急症被写成「老了」。纠偏：问起点与速度，功能量作锚。</p>
+<p><strong>多重用药交互。</strong> 三个科各自加药，无人减药，中成药与保健品不计入总数。纠偏：实物清点，总数含中成药与保健品；每次调方写撤药项。</p>
+<p><strong>约束滥用。</strong> 为了「安全」限制活动、约束肢体，短期看护了跌倒，长期换来肌少、谵妄与失能。信号是照护记录里「卧床」多于「下地」。纠偏：把活动量作为治疗项记录，环境改造优先于约束。</p>
+<p><strong>宣教未回述，交接断点。</strong> 家属记不住方案，或换机构后信息丢失。纠偏：一次两条、请家属复述；交接包三项齐备才算完成转出。</p></div></div>
+  <div class="slide-foot"><span>12 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><p><strong>延误转诊。</strong> 把新发意识改变当「痴呆加重」观察几天。信号是记录里出现「再观察」而无谵妄诱因的排查。纠偏：新发意识改变先查诱因（感染、药物、脱水、疼痛、尿潴留），不按慢病观察。</p>
+<h3 id="考核项">考核项</h3>
+<ul><li>为一位「五种慢病、十余种药、两次跌倒」的老人写四张清单，标出待议项；</li><li>说明「先救急、再防传、后调本」与「先治卒病」的关系；</li><li>给一个认知下降影响决策的病例定档，并写出家庭会议要问的三个问题；</li><li>指出「设备提示风险就限制活动」为何会加重衰弱，写出替代方案；</li><li>列出交接包三项，并说明缺任一项会导致什么。</li></ul></div></div>
+  <div class="slide-foot"><span>13 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">六、多病共存的合并判据：从四张清单到一个行动顺序</div>
+                <div class="compact"><p>四张清单是原料，不是一个可以执行的动作。真正难的时刻是：清单列完了，问题有七个、药有九味、功能在掉、目标写的是「不想住院」，那么今天上午先做哪一件？回答这个问题需要一个「合并判据」——把四张清单压成一个顺序，而不是四张表各自为政。</p>
+<p>合并的第一步是给问题排序，排序的判据只有两条：<strong>有没有时间窗</strong>，<strong>有没有可逆性</strong>。有时间窗的是「不做就会坏」的事：新发意识改变、不能进食、跌倒后不能负重、发热伴腰痛、急性尿潴留。有可逆性的是「做了会好」的事：药物反应、脱水、便秘、贫血、感染、甲状腺功能减退。两条交叉，就得到四个格子，处置顺序也就出来了：既有时间窗又可逆的，今天做；有时间窗不可逆的，转诊并由专科处理；可逆而无时间窗的，本周做；两者都没有的，只做监测与调护。</p></div></div>
+  <div class="slide-foot"><span>14 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">六、多病共存的合并判据：从四张清单到一个行动顺序</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th></th><th>可逆</th><th>不可逆</th></tr></thead><tbody><tr><td>有时间窗</td><td>今天做：药反应、脱水、感染、便秘</td><td>当日转诊：急症、骨折、卒中样表现</td></tr><tr><td>无时间窗</td><td>本周做：贫血、甲减、营养、肌力</td><td>只监测：慢病稳定项、结构性问题</td></tr></tbody></table></div>
+<p>第二步是给用药排序，判据沿用第 2 章的三档：先撤无指征的，再撤指征已被替代的，最后评估长期维持的。合并之后，两个顺序常常互相让路：如果今天要处理的是药反应，那么撤药排在前面；如果今天要处理的是新发急症，撤药缓一缓，先救命。这条「让路」规则必须写下来，否则两个顺序会互相打乱，护士与家属无所适从。</p>
+<p>第三步是把功能清单变成「目标的可测版本」。老人说「不想住院」，这句话要翻译成三条可测的：能自己上厕所、能在屋里走几步、夜里不疼。三条各自对应一组动作：上厕所对应如厕训练与夜间照明；走路对应肌力与平衡；夜里不疼对应止痛的时序与剂量评估（由医师决定）。翻译这一步不能省，因为「不想住院」是一个愿望，而愿望无法复评，三条可测项可以。</p></div></div>
+  <div class="slide-foot"><span>15 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">六、多病共存的合并判据：从四张清单到一个行动顺序</div>
+                <div class="compact"><p>第四步是把目标清单变成「停止信号」。这是本章与前面各章最不同的一处：多病共存的管理不只是「做什么」，还包括「什么时候不再做」。停止信号有四条：连续两次因同一原因住院且恢复一次比一次慢；功能连续三个复评点下降且无可逆因素；症状负担成为主要矛盾；本人明确表达过「不再折腾」。四条里两条成立，就应当开一次家庭会议，把治疗目标从「延长」换成「舒适与功能」，并把结论写进目标清单。这一步与第 1、2、6、9 章的安宁疗护接口是同一条线，只是在这里它有了一个结构性的位置——不是「最后一章才谈」，而是「清单合并时就要留出这一栏」。</p></div></div>
+  <div class="slide-foot"><span>16 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">六、多病共存的合并判据：从四张清单到一个行动顺序</div>
+                <div class="compact"><p>一例合成病例。八十七岁，七个问题：高血压、糖尿病、慢性心衰、慢性肾脏病、骨痿、便秘、轻度认知下降；九味药；功能三项下降；目标栏写着「不想住院，能自己上厕所」。合并排序：无急症（无时间窗），有可逆项三项（便秘、可能的药源性纳差、维生素 D 缺乏）；给药排序：两味无明确指征、一味重复，列入本周撤停；功能目标翻译：如厕训练＋夜灯＋扶手；停止信号：连续两次住院，故提前开家庭会议。执行顺序：本周先处理便秘与撤药，两周后复评功能三项，家庭会议在复评后同一天开。这个例子里没有「新加治疗」，全部动作都是减法与改造，而它们直接对应目标栏那句话。</p></div></div>
+  <div class="slide-foot"><span>17 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">六、多病共存的合并判据：从四张清单到一个行动顺序</div>
+                <div class="compact"><p>两条失效模式。<strong>把四张清单当成四份作业</strong>：每份都填得很全，彼此不对应，问题清单里的「主症」与用药清单里的「待议」没有交集；纠偏是每次复评只回答一个问题——「今天的动作是从哪张清单来的」。<strong>只做加法</strong>：合并的结果总是「再加一项」，从不出现「停止」；识别信号是目标清单三年未更新，而功能连续下降。两条的共同点是把管理当成加法，而多病共存的管理，一半是减法与停止。</p></div></div>
+  <div class="slide-foot"><span>18 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">七、智慧养老与安宁疗护：把监测变成「什么时候该停」的信号</div>
+                <div class="compact"><p>智慧养老的设备越来越多：跌倒检测、离床报警、心率与血氧监测、用药提醒、门磁与活动轨迹。设备本身不是问题，问题是<strong>监测的目的</strong>——如果用监测来「证明一切正常」，它只会增加焦虑；如果用监测来「发现该改变的时刻」，它才有价值。本章主张后者，并把监测分成三类用途。</p>
+<p><strong>第一类，发现急变。</strong> 跌倒、离床未归、心率骤变、血氧下降、长时间无活动。这一类的价值在时间，判据是「从事件到有人到场」这段时间。设备再多，如果报警发到一个没人看的手机，等于没有。所以智慧养老的第一条判据不是设备精度，是<strong>响应链</strong>：谁收、几分钟内到、到了做什么。响应链不清楚，设备越多，误报越多，最后被关掉。</p></div></div>
+  <div class="slide-foot"><span>19 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">七、智慧养老与安宁疗护：把监测变成「什么时候该停」的信号</div>
+                <div class="compact"><p><strong>第二类，发现趋势。</strong> 体重、步速、活动半径、睡眠时长、如厕次数。这一类的价值在「变化的方向」，判据是「两周或一月的斜率」。趋势类监测最容易被误用成「天天看数字」，结果是家属每天焦虑，而真正的变化被噪音淹没。正确用法是固定周期看一次趋势，异常时回到床边核对，而不是盯着实时曲线。</p>
+<p><strong>第三类，发现「该停」的时刻。</strong> 这一类的判据与安宁疗护的接口同构：活动半径持续缩小、夜间离床次数增加而白天活动减少、体重持续下降、疼痛相关的夜间觉醒增加。四项里三项持续变差，说明储备已不足以维持当前的生活形态，此时该做的事不是「再加一个设备」，而是开一次家庭会议，谈照护目标。<strong>设备在这里的作用不是延长，是提示「该谈了」。</strong></p></div></div>
+  <div class="slide-foot"><span>20 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">七、智慧养老与安宁疗护：把监测变成「什么时候该停」的信号</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>用途</th><th>监测什么</th><th>判据</th><th>误用</th></tr></thead><tbody><tr><td>发现急变</td><td>跌倒、离床、心率、血氧</td><td>事件到到场的时间</td><td>报警无人接</td></tr><tr><td>发现趋势</td><td>体重、步速、活动半径、睡眠</td><td>两周或一月的斜率</td><td>天天盯实时数字</td></tr><tr><td>发现该停</td><td>活动半径、夜间离床、体重、夜间痛醒</td><td>四项中三项持续变差</td><td>用设备替代谈话</td></tr></tbody></table></div>
+<p>三条纪律随之而来。<strong>其一，设备不替代人。</strong> 摄像头能看到跌倒，不能扶起来；提醒能提示吃药，不能判断该不该吃。<strong>其二，数据不替代记录。</strong> 设备生成的曲线要与手写的功能三项对得上，对不上时以床边观察为准。<strong>其三，监测要能退出。</strong> 一位进入安宁疗护阶段的老人，最需要的可能不是更多监测，而是更少打扰——夜间报警声、频繁测量、反复确认，都会消耗他最后的气力。能关掉的监测要关掉，这本身是一个专业判断。</p></div></div>
+  <div class="slide-foot"><span>21 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">七、智慧养老与安宁疗护：把监测变成「什么时候该停」的信号</div>
+                <div class="compact"><p>一例合成病例。八十九岁，独居，装了跌倒检测与用药提醒。三个月内报警十二次，其中十次为误报（起身过快、扫地弯腰），家属每次都要赶过去，疲惫不堪，最后把设备关了。复盘：设备本身没问题，问题在阈值与响应链——阈值按青年人设，响应链是「家属手机」，没有社区兜底。调整方案：阈值按这位老人的日常活动重新设定，报警先到社区值班，十分钟未处理再转家属；同时把监测重点从「跌倒」改成「趋势」（体重、活动半径、夜间离床）。两个月后有效报警两次，其中一次确实需要到场。这个例子里，智慧养老的价值不在技术，在「谁接、多久到、到了做什么」。</p>
+<p>两条失效模式。<strong>用监测替代照护</strong>：设备装得很全，人手很少，报警变成噪音；纠偏是先定响应链，再谈设备。<strong>用监测延长「不该延长的阶段」</strong>：明知不可逆，仍以「数据还在」为由继续加设备、加检查、加治疗；纠偏是把第三类监测的判据写进流程——四项里三项持续变差，就该谈目标，而不是加设备。</p>
+<h3 id="一次家庭会议的四步">一次家庭会议的四步</h3></div></div>
+  <div class="slide-foot"><span>22 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">七、智慧养老与安宁疗护：把监测变成「什么时候该停」的信号</div>
+                <div class="compact"><p>家庭会议最容易开成「各说各话」，四步可以让它落地。<strong>第一步，交代事实</strong>：把四张清单里的事实念一遍——几个病、几味药、功能三项、目标栏的原话。念事实而不是讲道理，是因为事实不会被反驳。<strong>第二步，问三个问题</strong>：最想保住什么、愿意接受什么、什么情况下不再送急诊。三个问题依次问，前一个没有答案，不要进下一个。<strong>第三步，写成约定</strong>：把答案写成「谁、在什么情况下、做什么」，而不是「大家多关心」。<strong>第四步，定复评日</strong>：约定不是终身的，一个月后复看一次，因为老人的状态会变，家属的理解也会变。</p>
+<p>四步里最难的是第二步的第二个问题——「愿意接受什么」。家属常答「什么都愿意」，这句话没有信息量；要把它拆成具体的取舍：愿不愿意请人陪护、愿不愿意减少某些药、愿不愿意戴助行器、愿不愿意不再送急诊。愿意与不愿意都要写下来，因为下一步的处置就建立在取舍之上。</p>
+<h3 id="一人一档-谁维护-多久更新">「一人一档」谁维护、多久更新</h3></div></div>
+  <div class="slide-foot"><span>23 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">七、智慧养老与安宁疗护：把监测变成「什么时候该停」的信号</div>
+                <div class="compact"><p>多病共存的管理最终落在一个「档」上：四张清单加一份时序表，放在一个固定的地方，谁都能拿到。档要有人维护，否则三个月后就过期了。维护分三层：<strong>老人与家属</strong>负责日常记录（体重、进食、跌倒、用药变动）；<strong>社区随访</strong>负责每月更新一次并核对药盒；<strong>专科复诊</strong>负责每次就诊后更新问题清单与目标栏。三层各有各的更新频率，任何一层断了，档就开始失真。</p>
+<p>档的价值在交接：急诊时拿出这份档，接诊方三分钟就能知道「他有什么病、在吃什么药、想要什么、什么情况下不送」。没有档，急诊只能从头问一遍，而老人往往说不清、家属往往记不全。所以本章把「建档」列为多病共存管理的第一件基础设施——它比任何单一的治疗方案都更能改变结局。</p>
+<h3 id="三个常见追问">三个常见追问</h3></div></div>
+  <div class="slide-foot"><span>24 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">七、智慧养老与安宁疗护：把监测变成「什么时候该停」的信号</div>
+                <div class="compact"><p><strong>「谁做主」</strong>：原则上以本人意愿为先，本人不能表达时依预先表达过的意愿，再其次是主要照护者的一致意见。教学上不讨论法律细节，只强调一点：<strong>在还能表达时问出来，并写下来</strong>。<strong>「钱不够怎么办」</strong>：这是真实约束，不能假装不存在。可行的做法是把资源按「性价比」排序——环境改造、营养、肌力训练、减少不必要的药，这四项花费低、收益高；把有限的钱先放在这四项上，比买昂贵的保健品更有用。<strong>「子女意见不一致怎么办」</strong>：把分歧拆成具体条目，逐条表决，而不是争「谁更孝顺」；多数分歧其实只在其中一两条上，拆开之后往往能达成一致。</p>
+<p>三个追问之所以要写进教材，是因为它们每天都在诊室里出现，而教材通常不讲。不讲的结果是学生进入临床后，要么回避，要么用一句「家属自己商量」挡回去。写进来，至少给了三条可操作的路径。</p>
+<h3 id="一条总结-结构比方案重要">一条总结：结构比方案重要</h3></div></div>
+  <div class="slide-foot"><span>25 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">七、智慧养老与安宁疗护：把监测变成「什么时候该停」的信号</div>
+                <div class="compact"><p>本章从头到尾讲的都是结构：四张清单、一个合并顺序、一次会议、一份档。结构之所以比方案重要，是因为老人的病情会变、方案会过期，而结构能容纳变化。一位老人这个月的主症是便秘，下个月可能是跌倒，再下个月可能是照护者病倒；方案每月都要改，结构不用改，只需要更新。</p></div></div>
+  <div class="slide-foot"><span>26 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">七、智慧养老与安宁疗护：把监测变成「什么时候该停」的信号</div>
+                <div class="compact"><p>这也是本课程把「多病共存与智慧养老」放在最后一章的原因：前面十一章各自解决一个断面，这一章把它们装进一个能长期运转的框架里。学完这一章，应当能做到一件事——拿到一位有七种病、九味药的老人，不急着开方，先把四张清单摆出来，再决定今天动哪一件。这句话也可以当作本章的考核标准：能不能在十分钟内把四张清单填出个大概，并且说出「今天只动哪一件、为什么动它、什么时候复看」。三个问题的答案都要落在纸上，口头说得再好，没有档就等于没有管理——下一次接诊的人只能从头再来一遍，而老人经不起反复重来。写到纸上的另一层好处是：它把「谁负责哪一条」也一并固定下来，家庭会议开完之后，责任不再悬在空中。责任一旦落地，下一次复评才有对象可问——问的是「那条谁跟进了」，而不是「大家还记得吗」。这一条也是本章与前十一章最实际的差别：前面各章解决一个断面，这一章要保证断面之间有人接得住。</p></div></div>
+  <div class="slide-foot"><span>27 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>本章讲多病共存的结构化管理与分档，不给具体方药、剂量与照护方案细则；各方证辨治见前述各章；</li><li>四张清单与三档为教学设定的管理框架，不构成分级诊疗标准；实际管理由团队依个体情况决定；</li><li>本章涉及的可穿戴、远程监测、认知早期识别、跌倒预警与辅助决策均属「可辅助参考」的技术手段，其结果须经医师人工复核，不替代临床诊疗；健康数据的采集与使用须遵守知情同意与个人信息保护要求；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本课程为教学整理，不构成诊疗建议，不能替代医师面诊。老人出现意识改变、不能进食、跌倒后不能负重，应立即就医；不得依据任何设备或软件的提示自行增减药物。</li></ol></div></div>
+  <div class="slide-foot"><span>28 / 29</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="28">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>29 / 29</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

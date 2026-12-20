@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 13 章 · 半监督学习 · 幻灯片</title>
+<title>第 13 章 · 未标注数据不是免费的，它买的是「流形假设」 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,215 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 13 章 · 半监督学习</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 13 章 · 未标注数据不是免费的，它买的是「流形假设」</h1></div>
+  <div class="slide-foot"><span>1 / 34</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《机器学习·半监督学习》」——教材第13章；章号一一对应。本章要回答的是：半监督学习：这一章的判据是什么，什么算「会用」。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「见一叶落而知岁之将暮。」——《淮南子·说山训》</blockquote></div>
+  <div class="slide-foot"><span>2 / 34</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">半监督学习：少量标注如何放大。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">演算设定 100 条标注 + 9,900 条未标注。只用 100 条训练，测试准确率 0.62；把 9,900 条未标注纳入自训练，涨到 0.79——<strong>未标注数据带来了 17 个点，而且没有多标一条</strong>。但若那 9,900 条来自另一个科室（阳性率 35% 而非 5%，采集设备也不同），自训练会把模型拽向那个分布，准确率跌到 0.48，<strong>比完全不用未标注更差</strong>。未标注数据不带标签，却带着分布。它能帮忙的唯一前提是：<strong>它的分布与你关心的那件事一致。</strong></p></div>
+  <div class="slide-foot"><span>3 / 34</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（机器学习的判据是「假设—损失—泛化」三件套：假设空间多大、损失怎么定、泛化凭什么保证）+ 知识积累（本章 14 单元 10,093 汉字；三辨主 <strong>数据与特征 246</strong>；四位面（章群结构）主 <strong>应用与前沿 10093</strong>；引书 <strong>2 部 4 次</strong>；数值类命中 6）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（标注成本是瓶颈，而原始数据几乎免费，两者的比例常在 1:100 以上；不利用未标注数据等于浪费 99% 的可得信息）+ 知识积累（半监督的收益不是白来的，它用「未标注数据的分布形状」换「标注的缺失」；这个交换成立需要三个假设之一为真，而这三个假设无法用未标注数据本身验证）</p></div>
+  <div class="slide-foot"><span>4 / 34</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、三个假设：所有半监督方法都建立在这上面</div>
+                <div class="compact"><p>半监督学习不是「用更多数据训练」这么简单，它必须对数据分布做出额外假设，否则未标注数据不提供任何信息（这一点有形式化证明：在某些分布下，未标注数据严格无用）。</p>
+<div class="table-wrap"><table><thead><tr><th>假设</th><th>内容</th><th>对应方法</th></tr></thead><tbody><tr><td>聚类假设</td><td>同一簇内的样本大概率同类</td><td>生成式、SVM 半监督、标签传播</td></tr><tr><td>流形假设</td><td>数据躺在一个低维流形上，邻近的点输出相近</td><td>图方法、一致性正则</td></tr><tr><td>自训练一致性</td><td>高置信度的预测可以当作伪标签</td><td>自训练、伪标签、co-training</td></tr></tbody></table></div>
+<p>三个假设的强度递减：聚类假设最强（要求簇结构清晰），流形假设中等（只要求局部平滑），自训练一致性最弱（只要求模型在高置信区可靠）。<strong>假设越弱，方法越安全但收益越小</strong>——这是选择方法时的第一条判据。</p></div></div>
+  <div class="slide-foot"><span>5 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、三个假设：所有半监督方法都建立在这上面</div>
+                <div class="compact"><p>关键点在于：<strong>这三个假设都不能用未标注数据检验</strong>。你无法从 9,900 条无标签样本里看出它们的簇结构是否与类别对应。所以半监督实验的设计必须留出一份真正独立的标注测试集，否则无法知道假设是否成立。这也是半监督研究里造假最容易的地方（第六节）。</p>
+<p>三个假设值得各给一个「怎么检验」的具体做法，因为「无法验证」不等于「无法估计」。</p>
+<ul><li><strong>聚类假设</strong>：先用无监督方法在全部数据（含未标注）上聚类，再用标注样本算每个簇的纯度。纯度接近随机水平（例如三类时约 0.33）就说明簇结构与类别不对应，聚类假设不成立；</li><li><strong>流形假设</strong>：对每个标注样本，看它在特征空间的近邻里同类所占的比例。比例明显高于类别先验，说明邻近点确实倾向同类；</li><li><strong>自训练一致性</strong>：在标注集上做校准检查，看高置信区的实际准确率是否接近置信度。校准差说明「高置信」不可信，自训练的前提不成立。</li></ul></div></div>
+  <div class="slide-foot"><span>6 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、三个假设：所有半监督方法都建立在这上面</div>
+                <div class="compact"><p><strong>这三项检验的成本都在十分钟量级，却能提前排除掉大部分注定无效的实验。</strong> 它们不能证明假设成立，只能证伪——但在工程上，「能提前排除」已经足够有价值。</p>
+<p>还要说清一个常被混淆的点：<strong>半监督的收益不是「信息变多了」，而是「结构被利用了」</strong>。未标注数据本身不含类别信息，它含的是分布形状；方法把这些形状当作约束，让决策边界落在低密度区或沿着流形走。<strong>所以数据量不是关键，关键的是「形状与类别是否对应」</strong>——对应则收益大，不对应则不仅无益，还会主动误导。</p></div></div>
+  <div class="slide-foot"><span>7 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、生成式方法：把未标注样本当隐变量</div>
+                <div class="compact dense"><p>最直接的做法是把类别当成隐变量，用 EM 同时估参数与未标注样本的归属。以高斯混合为例，每个类对应一个成分：</p>
+<ul><li><strong>E 步</strong>：用当前参数算每个未标注样本属于各类的责任度 <span class="math">γ<sub>ik</sub></span>；</li><li><strong>M 步</strong>：用「标注样本的硬归属 + 未标注样本的软归属」重估 <span class="math">π<sub>k</sub>,<b>μ</b><sub>k</sub>,<b>Σ</b><sub>k</sub></span>。</li></ul>
+<p>形式上，未标注样本对参数的贡献是按其责任度加权的，等价于<strong>每个未标注样本被拆成 <span class="math">K</span> 份，按概率分给各类</strong>。</p>
+<p>这条路的前提极强：<strong>模型必须正确</strong>（真的是高斯混合、真的是 <span class="math">K</span> 个成分）。模型错了，EM 会把未标注样本强行塞进错误的成分，然后越迭代越自信。演算设定：真实分布是三个成分，但只用了两个成分的模型去拟合 9,900 条未标注——EM 会把两个真实成分合并，第三个被拆开，最终标注样本的判别边界严重偏移，准确率从 0.62 跌到 0.55。<strong>未标注数据放大了模型错误，而不是纠正它。</strong></p></div></div>
+  <div class="slide-foot"><span>8 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、生成式方法：把未标注样本当隐变量</div>
+                <div class="compact"><p>这也解释了为什么生成式半监督在有强领域模型的场景（语音、早期文本分类）效果好，在模型不确定的场景几乎不能用。</p>
+<p>生成式半监督的实现细节值得说清，因为它解释了「为什么它对模型正确性如此敏感」。</p>
+<p>E 步给出的责任度是「在当前参数下，这个样本属于各类的概率」。M 步用这些责任度加权重估参数。关键在于：<strong>责任度是由当前参数算出来的，参数错，责任度就错；责任度错，重估的参数更错</strong>。这是一个正反馈环，它让 EM 在模型正确时快速收敛，在模型错误时快速偏离。</p>
+<p>半监督场景把这个环放大了：标注样本只有 100 条，它们对参数的约束很弱；9,900 条未标注样本的责任度主导了 M 步。<strong>于是模型实际上是在拟合「自己的猜测」</strong>，标注数据只起到一点纠偏作用。这就是为什么模型结构错了会「越迭代越自信」——每一轮都在用上一轮的猜测确认自己。</p></div></div>
+  <div class="slide-foot"><span>9 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、生成式方法：把未标注样本当隐变量</div>
+                <div class="compact"><p>工程上的三条缓解手段：限制未标注样本的权重（相当于给标注数据更高的可信度）、在每轮后用标注集检查（性能下降就回退）、以及给参数加先验（不让责任度过度集中）。<strong>三条都只是减缓，不能根治</strong>——根治的办法只有一个：模型结构必须对。</p></div></div>
+  <div class="slide-foot"><span>10 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、半监督 SVM 与图方法</div>
+                <div class="compact"><p><strong>半监督 SVM（S3VM）</strong> 的想法很漂亮：除了标注样本的间隔约束，还要求决策边界穿过未标注样本的<strong>低密度区</strong>。形式上给每个未标注样本一个标签变量 <span class="math">y<sub>i</sub>∈{-1,+1}</span>，一起优化：</p>
+<span class="math-block"><span class="math-op">min</span> <span class="frac"><span class="frac-num">1</span><span class="frac-den">2</span></span>‖<b>w</b>‖<sup>2</sup>+C∑<sub><span class="math-text">标注</span></sub>ξ<sub>i</sub>+C<sup>*</sup>∑<sub><span class="math-text">未标注</span></sub>ξ<sub>i</sub> <span class="math-text">s.t.</span> y<sub>i</sub>(<b>w</b><sup>ᵀ</sup><b>x</b><sub>i</sub>+b)≥1-ξ<sub>i</sub></span>
+<p>问题是这个目标<strong>非凸</strong>（<span class="math">y<sub>i</sub></span> 是变量），有大量局部最优。实用算法（如 S3VMlight）用「先解标准 SVM，再对未标注样本做标签切换的局部搜索」来近似。它的效果高度依赖初始解——初始 SVM 若把边界放在高密度区，后续很难移出来。</p></div></div>
+  <div class="slide-foot"><span>11 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、半监督 SVM 与图方法</div>
+                <div class="compact"><p><strong>图方法（标签传播）</strong> 是另一条路，也是最容易手算的。把 所有样本（标注 + 未标注）建成一张图，边权是相似度 <span class="math">w<sub>ij</sub>=<span class="math-op">exp</span>(-‖x<sub>i</sub>-x<sub>j</sub>‖<sup>2</sup>/2σ<sup>2</sup>)</span>，然后让标签沿边扩散：</p>
+<span class="math-block">f<sub>j</sub>←<span class="frac"><span class="frac-num">∑<sub>i</sub>w<sub>ij</sub>f<sub>i</sub></span><span class="frac-den">∑<sub>i</sub> w<sub>ij</sub></span></span></span>
+<p>标注样本的值固定不动，未标注样本反复更新直到收敛。这等价于解一个图上的调和函数。</p>
+<p><strong>算例（演算设定）。</strong> 四个点，1 与 4 是标注（<span class="math">f<sub>1</sub>=+1</span>、<span class="math">f<sub>4</sub>=-1</span>），2 与 3 未标注。邻接：1–2、1–3、2–3、3–4，权重全为 1。则</p>
+<span class="math-block">f<sub>2</sub>=<span class="frac"><span class="frac-num">f<sub>1</sub>+f<sub>3</sub></span><span class="frac-den">2</span></span>,   f<sub>3</sub>=<span class="frac"><span class="frac-num">f<sub>1</sub>+f<sub>2</sub>+f<sub>4</sub></span><span class="frac-den">3</span></span>=<span class="frac"><span class="frac-num">f<sub>2</sub></span><span class="frac-den">3</span></span></span></div></div>
+  <div class="slide-foot"><span>12 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、半监督 SVM 与图方法</div>
+                <div class="compact"><p>代入得 <span class="math">f<sub>2</sub>=(1+f<sub>2</sub>/3)/2</span>，解得 <span class="math">f<sub>2</sub>=0.6</span>，<span class="math">f<sub>3</sub>=0.2</span>。两者都判为正（<span class="math">&amp;gt;0</span>），但 <span class="math">f<sub>3</sub></span> 只有 0.2，说明它更靠近负类。</p>
+<p>这个例子里有两个必须注意的性质：<strong>结果依赖图的构造</strong>（换一个 <span class="math">σ</span>，权重全变），以及<strong><span class="math">f</span> 的值不是概率</strong>（它只是图上的一个插值，没有校准含义）。要当概率用，必须再做校准。</p>
+<p>标签传播的复杂度是 <span class="math">O(m<sup>3</sup>)</span>（矩阵求逆）或 <span class="math">O(m<sup>2</sup>)</span>（迭代），几万样本以上要用近似方法（如 Nyström）。<strong>图的构造比算法本身更重要</strong>：若图把不同类的点连起来了（因为特征尺度不合适），传播会把标签错误地扩散到整张图，结果是「全图同标签」的退化。</p>
+<p>半监督 SVM 的非凸性是它最难用的地方，值得说清「非凸」在这里意味着什么。</p></div></div>
+  <div class="slide-foot"><span>13 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、半监督 SVM 与图方法</div>
+                <div class="compact"><p>标准 SVM 的标签是给定的，目标函数关于 <span class="math"><b>w</b></span> 是凸的；半监督 SVM 把未标注样本的标签也当成变量，于是目标函数在「标签组合」这个离散空间上有很多局部极小。<strong>直观地说：每一组「给未标注样本指派标签」的方案，都对应一个可能的最优解</strong>，而这些解之间没有连续的路径。搜索只能靠局部切换标签，容易停在坏的解上。</p>
+<p>这就是「初始化决定结果」的机制：先用标注数据训一个标准 SVM，得到初始边界，再在这个边界附近切换未标注样本的标签。<strong>若初始边界落在高密度区（把一群样本劈开），切换只能在附近微调，很难整体移出</strong>。所以实践中的经验是：标注数据要足够多、初始模型要足够好，半监督才有意义——这也解释了为什么它在标注极少时常常失效。</p></div></div>
+  <div class="slide-foot"><span>14 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、半监督 SVM 与图方法</div>
+                <div class="compact"><p>图方法的两个性质也值得再说一遍。<strong>第一，图的构造比算法重要</strong>：边权由相似度定义，相似度由距离与尺度参数 <span class="math">σ</span> 定义；<span class="math">σ</span> 太大，图变成全连通，标签传播会把所有点拉向平均；<span class="math">σ</span> 太小，图断成很多块，未标注点收不到任何标签。<strong>第二，传播出来的值不是概率</strong>：它满足调和性质（每个点的值等于邻居的加权平均），但没有归一化到「属于某类的概率」，要当概率用必须重新校准（第 2 章）。</p>
+<p>co-training 与 tri-training 的差别可以收成一句：<strong>前者要求「视图独立」，后者只要求「模型不同」</strong>。视图独立是一个关于数据的强假设，模型不同是一个关于训练过程的弱假设。<strong>弱假设更容易满足，但收益也更小</strong>——这正是第一节那条「假设越弱、方法越安全但收益越小」判据的又一个例子。</p></div></div>
+  <div class="slide-foot"><span>15 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、半监督 SVM 与图方法</div>
+                <div class="compact"><p>实际选择时，先问一句：手上的特征能不能自然地分成两个「各自都够用」的部分？能，就试 co-training；不能，就直接用 tri-training 或自训练，不必强行划分视图——<strong>强行划分出来的两个视图通常高度相关，co-training 会退化成自训练</strong>，白花一倍算力。</p></div></div>
+  <div class="slide-foot"><span>16 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、分歧法：用两个视角互相教</div>
+                <div class="compact"><p>co-training 的前提是<strong>特征可以自然分成两个充分且条件独立的视图</strong>。经典例子是网页分类：网页的文本内容是一个视图，指向它的超链接文本是另一个视图。两个视图各自都足以分类，且给定类别后条件独立。</p>
+<p>算法：用标注数据在两个视图上各训一个分类器；每个分类器挑出自己最有把握的未标注样本，打上伪标签，交给对方作为额外的训练数据；重复。</p>
+<p>它的收益来源是<strong>视图间的独立性</strong>：一个分类器在某个样本上自信，说明该样本在它的视图里特征明确；把它交给另一个视图，等于用 A 的知识补 B 的盲区。若两个视图高度相关（在实际数据里很常见），co-training 退化为自训练，收益消失。</p></div></div>
+  <div class="slide-foot"><span>17 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、分歧法：用两个视角互相教</div>
+                <div class="compact"><p><strong>三体训练（Tri-training）</strong> 放松了「两个充分视图」的要求：用三个分类器，任意两个对某样本的预测一致、第三个不一致时，把该样本以伪标签交给第三个。不需要显式视图划分，只需初始化不同（不同算法、不同采样、不同特征子集）。这让它适用范围更广，代价是三个分类器都要足够好——若其中一个明显弱，它的伪标签会污染另外两个。</p>
+<p>co-training 的前提「两个充分且条件独立的视图」在真实数据上很少严格成立，这是它最大的限制。</p>
+<p>「充分」意味着每个视图单独就足以分类；「条件独立」意味着给定类别后两个视图的观测互不影响。两者都要求很强的结构。在医疗数据里，可以想象的近似划分是「症状描述」与「检验指标」，但它们显然不独立（同一个病既影响症状也影响指标）。<strong>所以 co-training 在多数真实场景里会退化成自训练</strong>，收益随之消失。</p></div></div>
+  <div class="slide-foot"><span>18 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、分歧法：用两个视角互相教</div>
+                <div class="compact"><p>Tri-training 的价值正在于它绕开了「视图」这个要求：用三个初始化不同的分类器，两票一致时把样本交给第三个。<strong>它把「独立性」从「特征层」搬到了「模型层」</strong>，这在工程上更容易满足（不同算法、不同采样、不同特征子集）。代价是三个分类器都要达到一定水平——若其中一个明显弱，它产生的伪标签会污染另外两个，错误在三个模型之间来回传播。</p>
+<p>还有一条与「分歧」有关的实践：<strong>两个模型的分歧本身是一个有用的信号</strong>。分歧大的样本往往是边界样本或标错样本，把它们挑出来送人工复核，比随机抽样效率高得多。这条用法不需要半监督框架，任何有多模型的环境都能用。</p></div></div>
+  <div class="slide-foot"><span>19 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、分歧法：用两个视角互相教</div>
+                <div class="compact"><p>自训练还有一个常被忽略的成本：<strong>它会改变模型输出的分布</strong>。加入伪标签之后，模型在「被伪标签覆盖的那些区域」变得更自信，而在其它区域可能变得更不自信——整体上，输出的概率分布会向伪标签覆盖的方向偏移。<strong>这意味着模型的校准状态变了</strong>，原来的阈值、原来的风险分层可能全部失效。所以每加一轮伪标签，都应当重新做一次校准检查，而不是沿用上一轮的阈值。</p></div></div>
+  <div class="slide-foot"><span>20 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、自训练的真实风险：确认偏误的算术</div>
+                <div class="compact dense"><p>自训练是最简单也最常用的方法：用标注数据训练，预测未标注数据，把高置信度的当作真标签加入训练集，重复。</p>
+<p>它的问题可以算出来。设模型当前准确率 <span class="math">a</span>，伪标签阈值取得使被选中的样本有置信度 <span class="math">c</span>。若模型的置信度是<strong>校准的</strong>，则被选中的那批样本准确率约等于 <span class="math">c</span>；若模型<strong>过度自信</strong>（第 7 章讲过，朴素贝叶斯与深度网络都常如此），实际准确率可能是 <span class="math">c-0.2</span> 甚至更低。</p>
+<p>演算设定：阈值 0.9，模型校准良好，选中 30% 的未标注样本，这批的准确率 0.90。把它们加入训练集后，训练集里 30% 的样本有 10% 是错的。下一轮模型在这些错标样本上训练，边界会朝错标方向偏移，而偏移后的模型对这些样本更自信——<strong>这正是确认偏误的闭环</strong>。</p>
+<p>三轮之后，模型可能在自认为高置信的区域准确率升到 0.95，而在整体上降到 0.70。这个现象叫「自信的错误」，是所有伪标签方法的共同风险。</p>
+<p>三条抑制手段，都有效但都不彻底：</p></div></div>
+  <div class="slide-foot"><span>21 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、自训练的真实风险：确认偏误的算术</div>
+                <div class="compact"><ol><li><strong>每轮只加少量样本</strong>，且用<strong>软标签</strong>（概率而非硬标签），降低单个错标的影响；</li><li><strong>保持标注数据的权重</strong>，不让伪标签数据在损失里占比过高；</li><li><strong>每轮在独立验证集上检查</strong>，性能下降立即停止——这条最实用，但要求你手上真有一份独立验证集。</li></ol>
+<p>自训练的算术可以再算细一点，看清「每一轮加多少」为什么重要。</p>
+<p>设当前模型在未标注池上的准确率为 <span class="math">a</span>，阈值 <span class="math">c</span> 选出占比 <span class="math">p</span> 的样本，这批样本的实际准确率为 <span class="math">a<sub>c</sub></span>（校准良好时 <span class="math">a<sub>c</sub>≈ c</span>）。加入训练集后，训练集里伪标签样本占比是 <span class="math">p/(1+p)</span>（以原训练集为 1）。<strong>若 <span class="math">a<sub>c</sub>&amp;lt;c</span>，则每加一批，训练集里的错标比例就上升一次</strong>，下一轮模型在这些错标上学到的东西会进一步降低 <span class="math">a</span>，于是下一批的 <span class="math">a<sub>c</sub></span> 更低——这就是闭环。</p></div></div>
+  <div class="slide-foot"><span>22 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、自训练的真实风险：确认偏误的算术</div>
+                <div class="compact"><p>三条抑制手段对应三个可调的旋钮：<strong>每轮加入量 <span class="math">p</span></strong>（越小越安全，但收敛慢）、<strong>伪标签的权重</strong>（软标签、或给伪标签样本更小的损失权重）、<strong>停止条件</strong>（独立验证集上的性能）。三者里只有第三条能真正「止损」，因为前两条只是减慢闭环的速度。</p>
+<p><strong>这也解释了一个现象：自训练在小数据上常常「前几轮涨、后面崩」。</strong> 前面涨是因为伪标签确实补了信息，后面崩是因为错标累积超过了收益。<strong>判断拐点在哪一轮，只能靠独立验证集</strong>——没有它，你看到的是训练损失一直下降，而真实性能已经在恶化。</p></div></div>
+  <div class="slide-foot"><span>23 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、自训练的真实风险：确认偏误的算术</div>
+                <div class="compact"><p>半监督与自监督（self-supervised）的区别也值得一句：自监督从数据本身构造监督信号（预测被遮住的部分、判断两个视图是否同源），不需要任何人工标签；半监督需要少量人工标签，其余靠伪标签或结构假设。<strong>两者的共同点是「利用未标注数据」，区别在「监督信号从哪来」</strong>。工程上，自监督常被用作预训练，半监督常被用作微调阶段的补充——顺序不同，风险也不同：预训练阶段的错误可以被后续的标注数据纠正，微调阶段的伪标签错误则可能被固化。</p>
+<p>这条区别给出一条实践建议：<strong>若标注极少（几十条），优先考虑自监督预训练 + 线性探针，而不是半监督伪标签</strong>。前者不依赖「模型当前已经不错」这个前提，后者依赖。<strong>前提不成立时，半监督只会加速错误。</strong></p></div></div>
+  <div class="slide-foot"><span>24 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、自训练的真实风险：确认偏误的算术</div>
+                <div class="compact"><p>还有一条纪律值得写进报告模板：<strong>半监督的收益必须按子群报告</strong>。整体涨了 17 个点，但若这 17 个点全部来自多数类、少数类反而下降，那么这个模型在临床上是退步的。<strong>整体指标会掩盖子群的反向变化</strong>，而这正是半监督最容易出问题的地方——伪标签天然偏向多数类。</p></div></div>
+  <div class="slide-foot"><span>25 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、评估：为什么半监督实验最容易做假</div>
+                <div class="compact"><p>半监督的评估有一个结构性陷阱：<strong>未标注数据的来源</strong>。常见做法是把训练集的一部分标签「藏起来」当作未标注数据，这样标注集与未标注集来自同一分布——<strong>这个设定比真实场景乐观得多</strong>。真实场景里，未标注数据往往来自更大范围、更杂的池子，分布与标注集不同。</p>
+<p>所以一份诚实的半监督报告必须写清四件事：</p>
+<ol><li><strong>标注集与未标注集是否同源</strong>。同源则收益被高估；</li><li><strong>未标注数据的采集时间窗</strong>。跨时间窗的数据能反映分布漂移，但也会拉低性能；</li><li><strong>基线是什么</strong>。必须与「只用标注数据」比，而不是与「只用标注数据但调参更久」比；</li><li><strong>假设是否被验证</strong>。聚类假设可以用「标注样本在无监督聚类里的纯度」检验；流形假设可以用「近邻的标签一致性」检验。这两个数应当报出来。</li></ol></div></div>
+  <div class="slide-foot"><span>26 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、评估：为什么半监督实验最容易做假</div>
+                <div class="compact"><p>第 4 条最容易被跳过，但它决定了整个方法是否有意义。演算设定：在 9,900 条未标注数据上做 <span class="math">k</span>-means，用 100 条标注样本算每个簇的纯度，平均 0.58——<strong>接近随机</strong>。这说明聚类假设不成立，任何基于它的半监督方法都不会有效，无论调什么参数。<strong>先花十分钟检验假设，比花两周调参有用。</strong>
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<p>半监督实验的四项报告要求，可以扩成一份可执行的检查清单：</p></div></div>
+  <div class="slide-foot"><span>27 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、评估：为什么半监督实验最容易做假</div>
+                <div class="compact"><ul><li>标注集与未标注集的来源：是否同源、采集时间窗是否重叠、设备与流程是否一致；</li><li>分布对比：两侧的类别先验（若可估）、主要特征的均值方差、以及是否有可检测的偏移；</li><li>基线：只用标注数据的模型（同样的调参预算），以及「标注数据 + 更多调参」的模型；</li><li>假设检验：聚类纯度、近邻标签一致性、校准曲线——三个数至少报一个；</li><li>收益的置信区间：半监督实验的方差通常更大（依赖伪标签的随机性），必须报区间而不是单点；</li><li>失效模式：性能在哪些子群上下降最多。</li></ul>
+<p>清单里最容易被跳过的是「基线」那一项。<strong>一份半监督报告若只与「完全不调参的标注模型」比，它的收益里有很大一部分其实是调参带来的</strong>，与未标注数据无关。</p></div></div>
+  <div class="slide-foot"><span>28 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、评估：为什么半监督实验最容易做假</div>
+                <div class="compact"><p>部署层面，半监督模型有三项特殊契约。第一是<strong>伪标签的版本</strong>：哪些样本被打了伪标签、用什么模型打的、什么时候打的，必须记录，否则模型无法复现。第二是<strong>未标注池的边界</strong>：模型只对与训练池同分布的样本有效，超出范围的输入应当拒答。第三是<strong>再训练策略</strong>：未标注池会随时间变化，若不定期重训，模型会逐渐偏离当前分布——<strong>而这正是半监督模型最容易静默失效的地方</strong>。</p>
+<p>最后回到本章的主线：<strong>未标注数据不是免费的，它买的是「流形假设」</strong>。假设成立，它能把边界推到低密度区；假设不成立，它会把模型拽向错误的方向。<strong>先花十分钟检验假设，比花两周调参有用</strong>——这句话在整门课里重复出现，因为它是所有半监督方法共同的、也是唯一的护栏。</p>
+<p>半监督与「领域适配」的关系值得说清，因为两者常被混为一谈。</p></div></div>
+  <div class="slide-foot"><span>29 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、评估：为什么半监督实验最容易做假</div>
+                <div class="compact"><p>领域适配处理的是「源域有标签、目标域无标签且分布不同」的问题；半监督处理的是「同一分布下大部分样本无标签」的问题。<strong>前者的难点在分布差异，后者的难点在假设是否成立</strong>。若把领域适配的数据直接喂给半监督方法，最可能的结果是：伪标签把源域的规律强加到目标域上，性能比不用未标注数据更差（本章开头那个 0.48 的例子就是这种情形）。</p>
+<p>判断属于哪一种，有一个便宜的办法：<strong>比较两个数据集在主要特征上的分布</strong>（均值、方差、分位数）。差异小则按半监督处理，差异大则必须先做适配（重加权、特征对齐），否则任何半监督方法都会失效。</p>
+<p>还有一条与「伪标签成本」有关的算术：伪标签不是免费的，它消耗的是「模型当前的能力」。用一个弱模型打伪标签，等于把弱模型的错误固化进训练集；用强模型打伪标签，才有净收益。<strong>所以自训练的第一次迭代必须用一个已经不错的模型</strong>，而不是从零开始——这一点与「先用少量标注训一个基线」的实践顺序是一致的。</p></div></div>
+  <div class="slide-foot"><span>30 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">六、评估：为什么半监督实验最容易做假</div>
+                <div class="compact"><p>再补一条与「标注预算」有关的算术：半监督的收益不是随未标注数据量线性增长的，而是很快饱和。原因是它能利用的只是「分布形状」，而未标注数据越多，形状估计越准，但形状本身的信息量是有限的。<strong>所以「再采一万条未标注数据」的边际收益，通常远小于「再标一百条」</strong>。判断饱和点在哪，要看学习曲线（第 2 章）：若加未标注数据后验证性能已经平坦，就该把预算转到标注上。</p>
+<p>补充一条报告口径：本章所有准确率都按同一份独立标注测试集计，不同测试集上的数字不可直接相减；跨数据集的比较必须先统一切分与指标定义。</p></div></div>
+  <div class="slide-foot"><span>31 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有数值（100 + 9,900 条、0.62/0.79/0.48、<span class="math">f<sub>2</sub>=0.6</span>/<span class="math">f<sub>3</sub>=0.2</span>、阈值 0.9 与 30%、簇纯度 0.58）均为<strong>演算设定</strong>，用于演示机制与失效模式，不对应任何真实数据集或临床队列。</li><li>半监督方法的前提假设无法用未标注数据本身验证；本章不宣称任何方法在特定任务上有效，收益必须在独立标注测试集上测得。</li><li>自训练与伪标签在小样本、类别不平衡场景下风险最高；本章不建议在标注量低于数百例时使用。</li><li>本章不涉及一致性正则（FixMatch 一类）的深度实现细节；其原理与自训练同源，风险也同源。</li></ul>
+<p><strong>免责声明：</strong> 本章为半监督学习的教学讨论，不构成医学意见、诊断或治疗建议；用少量标注加大量未标注数据训练的任何模型，在临床使用前必须经独立标注集的验证与伦理审查。</p></div></div>
+  <div class="slide-foot"><span>32 / 34</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">承接上一章</div>
+                <div class="compact"><p>上一章（<code>jisuan-xuexi-lilun</code>）的核心判据之一是：「界对 <span class="math">|<span class="math-cal">H</span>|</span> 极不敏感，这是它的第一个好消息，也是它最大的无力之处：当 <span class="math">|<span class="math-cal">H</span>|</span> 是无穷时（任何连续参数的模型），这个式子根本写不出来。」。上一章说假设空间是组合数；本章补一条更冷的判断：泛化界对假设空间大小极不敏感，多给假设并不自动换来更紧的界。</p></div></div>
+  <div class="slide-foot"><span>33 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="33">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>34 / 34</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

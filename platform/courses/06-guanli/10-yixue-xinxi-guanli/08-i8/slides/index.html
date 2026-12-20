@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 8 章 · 规划·中医信息化·智慧医疗 · 幻灯片</title>
+<title>第 8 章 · 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,186 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 8 章 · 规划·中医信息化·智慧医疗</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 8 章 · 规划与智慧医疗：规划不是买系统，是决定五年后哪些数据还在</h1></div>
+  <div class="slide-foot"><span>1 / 28</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《卫生信息管理·规划·中医信息化·智慧医疗》」——教材第8章。本章要回答的是：规划·中医信息化·智慧医疗：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「是故圣人不治已病治未病，不治已乱治未乱。」——《素问·四气调神大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 28</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">规划·中医信息化·智慧医疗：本课第 8 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一所中医院三年上了 11 个系统：HIS、EMR、LIS、PACS、手麻、体检、治未病、中药房、煎药、随访、绩效。互联互通测评报了两次，都停在三级。信息科统计了一下：系统之间有 60 条点对点接口，改一个「科室编码」字段，要协调 9 家厂商、排期两个月。钱花了不少，能力没长——因为每一笔投入都解决了一个当下的问题，没有一笔解决「以后怎么改」。</p></div>
+  <div class="slide-foot"><span>3 / 28</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（信息管理的判据是「数据可溯源、标准可对齐、系统可交接」）+ 知识积累（本章 44 单元 66,116 汉字；三辨主 <strong>制度与规则 312</strong>；四位面（章群结构）主 <strong>规划与专题 66116</strong>；引书 <strong>1 部 1 次</strong>；数值类命中 3）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（评审要过级、临床要能用、财政要见效，三个时钟不同步：评审按年、临床按天、规划按五年）+ 知识积累（卫生信息化长期按「项目制」组织，缺少架构能力：没有总体架构，每个需求都是一次性的补丁，补丁越多，改动越贵）。</p></div>
+  <div class="slide-foot"><span>4 / 28</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、规划的四步，第一步最容易糊弄</div>
+                <div class="compact dense"><p>规划不是写一份厚文件，是回答四个问题，且每个答案都要能被检验。</p>
+<p><strong>基线</strong>：现在有什么、能做什么、卡在哪。可检验的基线不是「已建成 XX 系统」，而是能力项打分，例如「电子病历系统应用水平分级 4 级」「互联互通三级」「核心系统可用性 99.5%，年宕机 43 小时」。基线必须自己测，不能抄厂商的验收报告。</p>
+<p><strong>目标</strong>：三年后要到什么状态。目标要写成能力，不写成采购清单。「建成数据中心」不是目标，「出院病案 24 小时内可被科研平台按病种检索，响应 ≤5 秒」才是。</p>
+<p><strong>路径</strong>：分几期、每期解决哪个瓶颈、期与期之间的依赖是什么。路径的关键是<strong>顺序</strong>：先主数据与术语，再集成平台，再应用。顺序反了，后面每一期都要返工。</p>
+<p><strong>保障</strong>：组织、经费、人才。三样里最缺的通常是人——不是缺会点鼠标的人，是缺既懂临床又懂数据的人。没有这个人，规划只能由厂商代写，而厂商的规划一定导向买它的产品。</p></div></div>
+  <div class="slide-foot"><span>5 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、规划的四步，第一步最容易糊弄</div>
+                <div class="compact dense"><p>组织保障有一个具体判据：<strong>信息化是否有独立的决策入口</strong>。如果每个需求都要在院务会上排一次队，说明没有常设的治理机构；如果有信息化建设委员会但一年开一次会，说明有形式没有机制。可用的安排是三层：委员会管方向与预算（半年一次）、工作组管跨部门协调（每月）、信息科管执行与运维（每周）。三层各有各的议题，不开成同一个会。</p>
+<p>人才不必都招进来。可行的组合是：信息科保留架构与数据治理的核心能力（三到五人），临床设兼职的信息联络员（每科一人，负责提需求、做验收、带培训），复杂分析外部合作但<strong>数据不出院、模型可复用</strong>。最怕的是全部外包：需求由厂商记录，验收由厂商自评，三年后连自己有哪些系统都说不清。</p>
+<p>规划要与预算周期对齐，否则一定停在纸上。可用的做法是把三年规划拆成「年度可交付」：每年有一个能验收的能力项（如主索引上线、术语服务上线、集成平台上线），每项有独立的预算与责任人。只写三年目标不写年度交付的规划，第二年就会被新上任的领导推翻。</p></div></div>
+  <div class="slide-foot"><span>6 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、规划的四步，第一步最容易糊弄</div>
+                <div class="compact dense"><p>预算里要留两笔常被忽略的钱：<strong>集成改造费</strong>与<strong>运维增量费</strong>。前者用于老系统改造接口，后者用于新增系统带来的人力与硬件。两笔都不留，项目上线那天就是运维超载的起点。</p>
+<p>规划还要写「不做什么」。能力清单越长，越没有重点；明确写出三年内不做的方向（如暂不自建大模型、暂不做全院无纸化），反而能让资源集中。</p>
+<p>规划的失败也有三种常见形态：<strong>清单化</strong>（规划等于采购清单，每年买几套系统，能力没长）、<strong>孤岛化</strong>（每个科室各自规划，院级只做汇总，最后互不相通）、<strong>口号化</strong>（目标写成「建成智慧医院」，没有任何可验收的能力项）。三种的共同点是缺少基线——不知道自己现在在哪一级，就无法判断每一步是否真的前进了。</p>
+<p>合成一例（非实测）：某院三年规划列了十二个项目，每年四个，全部按期上线。第三年做架构复盘时发现，十二个项目里有七个各自建了一套用户与权限，医护要记四个账号。规划没有错在项目选择，错在没有一条「统一身份」的横向约束。</p></div></div>
+  <div class="slide-foot"><span>7 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、规划的四步，第一步最容易糊弄</div>
+                <div class="compact"><p>规划要能滚动修订，而不是三年不动。可用的机制是每年做一次「规划校准」：看三项——上年交付是否达成、外部要求是否变化（评审、支付、监管）、瓶颈是否转移。三项里有任意一项变化，就调整次年的项目优先级，但不动三年总目标。目标一年一改，等于没有目标；项目优先级一年不改，等于没有校准。</p></div></div>
+  <div class="slide-foot"><span>8 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、互联互通：四级台阶与「点对点之债」</div>
+                <div class="compact"><p>互联互通的成熟度大致四级，每一级解决一个不同的问题：</p>
+<div class="table-wrap"><table><thead><tr><th>级</th><th>解决什么</th><th>关键产物</th><th>常见卡点</th></tr></thead><tbody><tr><td>一</td><td>数据可交换</td><td>数据元、值域、共享文档</td><td>值域不统一，文档能传不能读</td></tr><tr><td>二</td><td>语义可理解</td><td>术语映射、文档模板</td><td>映射表无人维护</td></tr><tr><td>三</td><td>信息可复用</td><td>资源接口、患者主索引</td><td>主索引不准，串号</td></tr><tr><td>四</td><td>业务可协同</td><td>跨机构流程、授权与审计</td><td>制度不到位，不敢共享</td></tr></tbody></table></div>
+<p>多数机构卡在二到三之间，根因不是技术，是<strong>患者主索引与术语服务</strong>这两件「不显眼但所有东西都依赖」的基础设施没做好。主索引不准，跨机构的每条记录都可能挂错人；术语没服务化，每个接口都要各自写一套映射。</p></div></div>
+  <div class="slide-foot"><span>9 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、互联互通：四级台阶与「点对点之债」</div>
+                <div class="compact dense"><p>「点对点之债」要单独说。60 条点对点接口不是一次性造成的，是每次需求都选「最快能通」的方案累积出来的。它的可怕之处在于<strong>非线性</strong>：接口从 20 条到 60 条，改动成本不是三倍，而是因为相互依赖而接近十倍。还债的方式不是全部重写，而是设一道闸门：新接口一律经集成平台，旧接口在系统升级时逐步收编，同时建一份接口台账（谁调谁、什么频率、字段含义、责任人），台账本身就能挡掉一批重复建设。</p>
+<p>建设顺序有一条硬约束：<strong>先主数据与术语，再集成，再应用</strong>。反过来做，应用上线时没有统一的人员、科室、诊断字典，每个应用各带一套，集成阶段要做的转换会成倍增加。这条顺序在预算紧张时最容易被打破，因为应用看得见、主数据看不见；而打破它的代价，通常在第三年集中出现。</p>
+<p>主索引与术语服务的验收要具体：主索引看「同一患者的跨系统记录能否一次查全、错并是否可拆」；术语服务看「新增一个诊断码，各系统多久能同步、历史数据的映射是否可追」。两个验收都不看功能清单，只看行为。</p></div></div>
+  <div class="slide-foot"><span>10 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、互联互通：四级台阶与「点对点之债」</div>
+                <div class="compact"><p>区域协同还要一层治理：数据共享的授权规则由谁定、争议由谁裁决。技术做完而没有裁决机制，共享会在第一次争议后停摆。</p>
+<p>点对点之债的偿还要有节奏，不能靠一次整治。可用节奏是三条：<strong>新债不增</strong>（新接口一律经集成平台，特殊情形需书面例外）、<strong>旧债随升级收编</strong>（系统升级时顺带改造接口，不单独立项）、<strong>台账季度更新</strong>（新增、改造、退役各记一笔）。三条执行三年，接口数不一定减少，但「改一个字段要协调多少家」会明显下降——这才是债的真正指标。</p>
+<p>互联互通的准备要提前一到两个评审周期，不能临时冲刺。可用的节奏是：先做自评（按能力项逐条打分，找出缺口）、再做补缺（缺口按「影响面 × 工作量」排序，先补影响面大的）、最后做演练（按评审方式走一遍，看材料与系统能否对上）。三步里最容易被压缩的是补缺，而它恰恰是唯一能真正提升能力的步骤。</p></div></div>
+  <div class="slide-foot"><span>11 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、中医信息化：个体化与标准化的张力</div>
+                <div class="compact dense"><p>中医信息化的难点不在系统，在<strong>表达</strong>。辨证是个体化的，而信息系统要求结构化；强行结构化会丢掉医案的推理，完全不结构化则无法统计、无法传承。</p>
+<p>可行的折中是分层表达：<strong>四诊信息结构化，辨证结论半结构化，立法处方结构化，医案叙述保留原文</strong>。四诊的结构化要落到可观察的粒度：</p>
+<div class="table-wrap"><table><thead><tr><th>类别</th><th>字段示例</th><th>值域形态</th></tr></thead><tbody><tr><td>望</td><td>面色、舌质、舌苔、形体</td><td>封闭枚举 + 程度</td></tr><tr><td>闻</td><td>语声、气息、气味</td><td>枚举</td></tr><tr><td>问</td><td>寒热、汗、饮食、二便、睡眠</td><td>枚举 + 频次</td></tr><tr><td>切</td><td>脉位、脉数、脉形、脉势</td><td>复合枚举（需拆维）</td></tr></tbody></table></div>
+<p>脉象是最典型的例子：「弦滑」是两个脉形并存，若只给一个单选，录入者只能二选一，数据从此失真。正确做法是脉形多选 + 主脉标记，而不是把「弦滑」做成一个枚举值——后者看似省事，实际把组合爆炸提前到了字典里。</p></div></div>
+  <div class="slide-foot"><span>12 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、中医信息化：个体化与标准化的张力</div>
+                <div class="compact"><p>证候的结构化同理。复合证（气阴两虚）应拆成证素（气虚、阴虚）存储，展示时再组合；这样既能统计单个证素的分布，也能保留原证名。只存证名，组合会爆炸；只存证素，会丢掉医师的原始判断。两者都存，用一条关联表挂起来，是成本最低的方案。</p>
+<p>名医经验的知识化是另一条线。医案的价值在于「什么情况下用什么方、为什么」；把它做成可检索的案例库，比做成「智能开方」稳妥得多。前者是检索增强，人做最终判断；后者把责任推给模型，而模型无法承担。治未病、体质辨识、慢病随访这些场景，结构化程度要求低、容错空间大，是中医信息化较容易见效的切入口。</p>
+<p>治未病、体质辨识、慢病随访这三类场景，结构化程度要求低、容错空间大，适合作为中医信息化的切入口。它们的共性是：数据以问卷与随访为主，字段不多但频次高；评价靠趋势而非单点；患者参与度高。先用这三类把「采集—存储—随访—评价」的闭环跑通，再往辨证与处方延伸，成功率明显高于一上来就做智能辨证。</p></div></div>
+  <div class="slide-foot"><span>13 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、中医信息化：个体化与标准化的张力</div>
+                <div class="compact"><p>随访的结构化要克制。随访表最容易失控，因为每个科室都想加问题。可行的约束是：一套随访表不超过若干核心问题，其余用自由文本加关键词标注；随访频次按病种设默认值，允许调整但要记录原因。</p>
+<p>名医经验的数字化，优先做「可检索的医案库」而不是「自动开方」。前者人做判断、系统给素材，责任清晰；后者把责任推给模型，而模型无法承担。这个顺序也符合技术成熟度：检索增强已经可用，自主处方远未可用。</p>
+<p>中医术语的建设要先解决「一物多名」与「一名多物」两个问题。做法是建三张表：<strong>正名表</strong>（每个概念一个标准名与定义）、<strong>别名表</strong>（正名到别名的一对多映射，含古今称谓与地方名）、<strong>基原表</strong>（药材的基原、炮制、产地，用于区分同名异物）。三张表建好，检索与统计才有共同的语言；只建正名表，实际使用中仍会各写各的。</p></div></div>
+  <div class="slide-foot"><span>14 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、中医信息化：个体化与标准化的张力</div>
+                <div class="compact"><p>术语服务要能对外提供查询与校验两个接口：查询用于检索与录入提示，校验用于入库前的值域检查。两个接口都不复杂，难的是维护——每新增一味药、一个新证型，三张表都要同步。</p></div></div>
+  <div class="slide-foot"><span>15 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、智慧医疗、智慧服务、智慧管理：三条线不要混</div>
+                <div class="compact"><p>「智慧医院」通常分三条线，各有各的评价口径：<strong>智慧医疗</strong>面向临床（电子病历、CDS、质控），<strong>智慧服务</strong>面向患者（预约、缴费、报告查询、随访），<strong>智慧管理</strong>面向运营（人力、物资、财务、绩效）。三条线的用户、数据、验收标准都不同，混成一个项目做，结果通常是三条线都做了个界面。</p>
+<p>线上服务要特别小心边界。互联网诊疗、远程会诊、处方流转，技术上都不难，难的是<strong>身份、授权、留痕</strong>三件事：接诊前核验身份与既往就诊关系；处方开具与调剂的权限分离；全程留痕且可回溯。缺任何一条，线上服务就是一条没有护栏的快车道。远程医疗还要多一层：发起方与接受方的责任划分，以及急危重患者转诊的触发条件，必须写进协议，不能靠默契。</p>
+<p>煎药、配送、代茶饮这类「周边服务」最容易被当成小事。它们直接连着药品质量与患者安全，追溯要求不比其他环节低：谁开的方、谁审的方、谁煎的、什么时候配送、温度记录。系统能把这些串起来，才叫闭环。</p></div></div>
+  <div class="slide-foot"><span>16 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、智慧医疗、智慧服务、智慧管理：三条线不要混</div>
+                <div class="compact"><p>互联网诊疗要过三道门，缺一道就不该开：<strong>身份门</strong>（患者实名、医师资质与执业范围核验）、<strong>关系门</strong>（首诊与复诊的界定，复诊要有既往就诊记录支撑）、<strong>留痕门</strong>（问诊记录、处方、审方、调剂全程可回溯）。三道门里最容易被简化的是关系门——把首诊也放到线上，风险不在技术，在责任。</p>
+<p>远程医疗还要写清两件事：发起方与接受方的责任划分、急危重症的转诊触发条件。两件事写进协议，出问题时才有依据；靠默契的合作，第一次遇到重症就会崩。</p>
+<p>周边服务（煎药、配送、代茶饮）的追溯要求不低于诊疗环节：谁开的方、谁审的方、谁煎的、什么时候配送、温度记录。系统能把这些串起来，才叫闭环；串不起来，出了问题只能靠回忆。</p></div></div>
+  <div class="slide-foot"><span>17 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、智慧医疗、智慧服务、智慧管理：三条线不要混</div>
+                <div class="compact"><p>智慧服务的评价指标要与患者视角对齐，不能只看系统侧的数。可用的四组：<strong>可及性</strong>（预约渠道数、号源开放比例、老年人线下渠道保留情况）、<strong>效率</strong>（预约到就诊的等待、缴费与取报告的时间）、<strong>体验</strong>（改约成功率、投诉率、重复操作率）、<strong>安全</strong>（身份核验覆盖率、处方流转留痕率）。四组里最容易被忽略的是可及性中的「线下渠道保留」——把服务全部搬到线上，会把一部分患者挡在门外。</p>
+<p>指标要能下钻到场景。只看「线上预约占比」看不出问题，下钻到「六十岁以上患者的线上预约占比」才能发现真实的可及性差异。</p>
+<p>处方流转要写清三方边界：开方（医师，责任在诊断与处方）、审方（药师，责任在配伍与剂量）、调剂与配送（药房与物流，责任在品种与质量）。三方各自留痕，且能够互相追溯。把审方做成「点一下就过」的确认，等于取消了这道关；把调配交给无资质渠道，等于把风险转移到患者身上。</p></div></div>
+  <div class="slide-foot"><span>18 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、评价与持续改进：别把测评当成目标</div>
+                <div class="compact"><p>测评是有用的外部约束，但它衡量的是<strong>某一天的状态</strong>，不是能力。把过级当目标，会出现两种典型扭曲：一是为测评临时补材料，测评完就停；二是把资源全投在测评项上，临床真实痛点没人管。</p>
+<p>可用的评价框架是四层：<strong>投入</strong>（钱、人、时间）、<strong>产出</strong>（系统上线数、接口数）、<strong>效果</strong>（使用率、等候时间、差错率）、<strong>影响</strong>（质量指标、患者满意度、成本）。多数汇报停在产出层，因为产出最好看。停在这一层的规划，下一轮一定还要再买一遍。</p>
+<p>持续改进要有一个固定动作：每年做一次<strong>架构复盘</strong>——现有系统里哪些是权威源、哪些是副本、哪些接口该收编、哪些系统该退役。退役比新建更难，也更能说明一个机构的信息化成熟度：能下线一个系统的机构，通常也能管住新增。</p></div></div>
+  <div class="slide-foot"><span>19 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、评价与持续改进：别把测评当成目标</div>
+                <div class="compact"><p>测评条款要落到日常动作，否则只能靠临时补材料。可行的映射是：每条测评要求找到一条日常制度或系统功能作为支撑，支撑不到的就是真实缺口，应当补在平时而不是补在测评前。这个映射表本身就是最好的自评工具。</p>
+<p>要防两种扭曲：一是为测评临时补材料，测评完就停；二是资源全投在测评项上，临床真实痛点没人管。两种扭曲的共同原因是把测评当目标。可行的纠偏是把测评结果与临床指标放在同一张汇报页上：过了几级、等候时间降了多少、差错率降了多少，三个数一起看。</p>
+<p>架构复盘要每年做一次，输出三张清单：权威源清单、待收编接口清单、待退役系统清单。三张清单都要有责任人，否则复盘只是一次讨论。</p>
+<p>评价框架落地要有一个固定动作：每年选三个指标做深度复盘（一个投入、一个产出、一个影响），把从投入到影响的链条完整写出来，包括假设与反事实。三个指标不必多，但每年要换，几年下来就能覆盖主要业务。</p></div></div>
+  <div class="slide-foot"><span>20 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、评价与持续改进：别把测评当成目标</div>
+                <div class="compact"><p>复盘的产出要能改预算。复盘完不调整投入方向的机构，复盘会退化成年度总结；能据此砍掉一个项目、加码另一个项目的，复盘才真正起作用。这一点比任何评价模型都重要。</p>
+<p>测评准备要与预算绑定，否则永远是信息科一个部门的事。可行做法是把测评要求拆成条目，逐条落到责任部门与年度预算：需要改造系统的进信息预算，需要建制度的进医务预算，需要人力的进人事预算。拆完会发现，真正缺钱的条目往往不是技术项，而是制度与人力项——这也解释了为什么很多机构「系统达标、能力不达标」。</p>
+<p>「不治已病治未病」，规划的价值在于提前处理那些还没爆的问题：主数据、术语、索引、台账、退役计划。这些问题在出事的当天都来不及补，只能在没出事的时候慢慢做。</p></div></div>
+  <div class="slide-foot"><span>21 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">六、平台化：知识组织、数据契约与合规门禁</div>
+                <div class="compact"><p>教材第18章讲把上面这些能力收进一个平台。平台化的价值不在「有个系统」，在把知识、接口、权限三件事写成可执行的规则。</p>
+<p><strong>第一，知识要能被机器按同一规则读。</strong> 教材用的是四级编码：章—节—小节—段，每一段有稳定编号。好处是可定位、可引用、可增量更新；没有编码的知识库，改一版就要全文重读。术语统一是同一件事的另一面：同一个概念在不同章节里必须用同一个名字，否则检索与统计都对不上。</p>
+<p><strong>第二，数据契约要写死。</strong> 契约是「字段、格式、取值、谁负责」的书面约定，例如一条注释必须带章节号、段号、来源与时间。契约不写死，接口一升级就全乱；写了契约，升级可以按版本并行。工程上还有一条：<strong>接口要能回答「这个字段哪一版开始有的」</strong>，否则历史数据没法解释。</p></div></div>
+  <div class="slide-foot"><span>22 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">六、平台化：知识组织、数据契约与合规门禁</div>
+                <div class="compact"><p><strong>第三，合规门禁放在入口，不放在事后。</strong> 字段级权限（谁能看哪几个字段）、脱敏规则（展示时遮哪几位）、访问留痕（谁在什么时候查了谁）三件要在数据进平台时就设定，而不是出了事再补。判据很硬：能不能在五分钟内回答「这份数据被谁看过」。</p>
+<p><strong>第四，教学与演示是附属，不是主线。</strong> 智能辅助、数字人演示这类能力可以提升教学效率，但它们不改变平台的判据——知识组织是否一致、契约是否稳定、门禁是否可查。把演示效果当成平台能力的证明，是这类项目最常见的误判。</p>
+<p>平台的知识编码要能支撑增量更新，而不只是定位。判据是：改一段内容，是否需要重读全篇。需要，说明编码只是目录；不需要，说明编码已经细到段，可以按段替换并保留历史版本。</p>
+<p>数据契约还要写「谁负责解释」。字段含义有歧义时，由谁给出权威解释、多久内回复。没有这一条，契约会在第一次歧义时失效——各方按自己的理解实现，然后在对账时发现对不上。</p></div></div>
+  <div class="slide-foot"><span>23 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">六、平台化：知识组织、数据契约与合规门禁</div>
+                <div class="compact"><p>合规门禁要在入口生效，而不是在出口补救。入口三件事：字段级权限、展示脱敏、访问留痕。三件事在数据进平台时就设定，之后所有应用继承；放到应用层各做一遍，一定会漏，而且漏在哪没人知道。</p>
+<p>平台迁移要有路径，不能一次切换。可行路径是三步：<strong>并行</strong>（新旧平台同时运行，新平台只做增量，旧平台只读）、<strong>回切准备</strong>（任一批次出问题能退回旧平台，回切窗口与判据事先写好）、<strong>收编</strong>（增量稳定后，把历史数据按需迁移，而不是全量搬迁）。三步里最容易被跳过的是回切准备，而它决定了迁移是一次可控的演进还是一次豪赌。</p>
+<p>历史数据是否迁移，要按用途判断：需要逐条查询的（病历、检验）必须迁；只需统计的（历史报表）可以保留在原处并建索引；无法律与业务价值的（临时表、日志）应当明确不迁，并在制度里写清理由。</p></div></div>
+  <div class="slide-foot"><span>24 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、平台化：知识组织、数据契约与合规门禁</div>
+                <div class="compact"><p>平台的权限要能继承，也要能被覆盖。继承解决「一次配置、处处生效」，覆盖解决「个别场景需要更严或更松」。两者都要有，且覆盖必须有期限与审批，否则继承体系会被一个个特例掏空。可验收的检查是：随机抽十个账号，看其有效权限是否等于「角色权限 + 未过期的特例」。</p>
+<p>架构的演进要有「可逆性」设计：每一步都能退回去，才敢往前走。可逆性的具体表现是三样：接口有版本、数据有快照、配置有回滚。三样都在，架构调整就是工程问题；缺一样，架构调整就变成政治问题——因为没人敢承担不可逆的风险。</p>
+<p>契约要有版本号与兼容期，两样缺一不可。版本号让上下游知道「按哪一版实现」，兼容期让旧版本还能活一段时间。没有兼容期的升级，等于要求所有对接方在同一天完成改造——现实中不可能，结果是一定有人不升级，然后数据在某个字段上悄悄错位。兼容期内新旧并行，过期后强制切换，并保留切换日志。</p></div></div>
+  <div class="slide-foot"><span>25 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、平台化：知识组织、数据契约与合规门禁</div>
+                <div class="compact"><p>契约的变更记录同样是资产。三年后有人问「这个字段为什么是空」，答案往往在某一版的变更说明里。变更记录不必长，一条一行：改了什么、为什么、谁批准、影响谁。</p>
+<p><strong>一句话判据：换一个人接手，能不能只靠契约与编码把系统讲明白。</strong> 能，平台成立；不能，就只是一个演示。</p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>26 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">七、代价与边界</div>
+                <div class="compact"><ul><li>本章的系统数、接口数、宕机时长均为<strong>演算设定</strong>，用于说明架构债的累积方式，不代表任何机构的真实状态。</li><li>互联互通分级与智慧医院评价的具体条款以主管部门发布的最新标准为准，本章只讲能力层次，不列条款号。</li><li>强调「先基础后应用」会推迟可见成果的时点，这在预算周期内是真实压力。缓解办法是把基础工作打包进第一个可见项目（如主索引随预约系统一起上线），而不是隐瞒成本。</li><li>中医辨证的结构化必然损失部分信息。承认损失、保留原文，比宣称「已完全结构化」更诚实，也更有利于后续修正。</li></ul>
+<p><strong>免责声明：</strong> 本章为卫生信息化规划与中医药信息化的教学讨论，不构成建设规划、评审辅导或诊疗建议；具体规划与测评准备，须结合本机构实际并按现行标准执行。</p></div></div>
+  <div class="slide-foot"><span>27 / 28</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="27">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>28 / 28</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

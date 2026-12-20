@@ -28,6 +28,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'standards', 'zhenduan', '底本.json')
 OUT = os.path.join(ROOT, 'textbooks', '01-zhongyi', '05-zhongyi-zhen-duan-xue')
+HAND = os.path.join(ROOT, 'standards', 'zhenduan', 'textbook-hand.json')
 HANZI = re.compile(r'[\u4e00-\u9fff]')
 
 
@@ -38,6 +39,15 @@ def hanzi(s):
 def load():
     with io.open(SRC, encoding='utf-8') as f:
         return json.load(f)
+
+
+def load_hand():
+    """可选手写层：本项目的讲义（判定层），非底本原文，生成器按章追加在源正文之后。
+    格式：{"chapters": {"5": {"section": "5.3 讲义：本章怎么讲", "markdown": "…"}}}"""
+    if not os.path.exists(HAND):
+        return {}
+    with io.open(HAND, encoding='utf-8') as f:
+        return json.load(f).get('chapters') or {}
 
 
 def header_no(name):
@@ -66,16 +76,24 @@ FIGURES = {
 }
 
 
-def render_chapter(ch, sha8):
+def render_chapter(ch, sha8, hand=None):
     L = []
+    h = (hand or {}).get(str(ch['no']))
     L.append('# 第 %s 章 · %s' % (ch['no'], ch['title']))
     L.append('')
     L.append('> **源**：`standards/zhenduan/sources/中医诊断学（第五版）.pdf`（邓铁涛主编，214 页扫描件）'
              ' · 第 %s 章 · 源文 %s 字' % (ch['no'], format(ch['counts']['chars'], ',')))
     L.append('> **抽取**：`python scripts/build_zhenduan_scan_text.py` · sha256 `%s…` · 2026-12-12' % sha8)
-    L.append('> **层次**：本文件是**源教材正文层** —— 节次取自扫描件书签，文字为 OCR 原文'
-             '（反复认错的形近字已逐条回原页校正，未润色、未压缩、未抽样）。'
-             '改写层（N.3「这个翻译丢掉了什么」/ N.5「争议与本项目立场」）尚未撰写，见 `textbooks/README.md` 章契约。')
+    if h and h.get('markdown'):
+        # 有讲义（本项目撰写层）的章：层次行如实写明判断层在哪，不再写「尚未撰写」
+        L.append('> **层次**：本文件是**源教材正文层** —— 节次取自扫描件书签，文字为 OCR 原文'
+                 '（反复认错的形近字已逐条回原页校正，未润色、未压缩、未抽样）。'
+                 '判断层见本章末「%s」（本项目撰写层，非底本原文）；章契约见 `textbooks/README.md`。'
+                 % (h.get('section') or ('%s.3 讲义：本章怎么讲' % ch['no'])))
+    else:
+        L.append('> **层次**：本文件是**源教材正文层** —— 节次取自扫描件书签，文字为 OCR 原文'
+                 '（反复认错的形近字已逐条回原页校正，未润色、未压缩、未抽样）。'
+                 '改写层（N.3「这个翻译丢掉了什么」/ N.5「争议与本项目立场」）尚未撰写，见 `textbooks/README.md` 章契约。')
     L.append('')
     L.append('---')
     L.append('')
@@ -102,6 +120,13 @@ def render_chapter(ch, sha8):
         L.append('![%s](figures/%s)' % (cap, svg))
         L.append('')
         L.append('> %s（源：`figures/%s.mmd`）' % (cap, svg[:-4]))
+    h = (hand or {}).get(str(ch['no']))
+    if h and h.get('markdown'):
+        L.append('')
+        L.append('## %s' % h.get('section', '%s.3 讲义：本章怎么讲' % ch['no']))
+        L.append('')
+        L.append(h['markdown'].strip())
+        L.append('')
     while L and L[-1] == '':
         L.pop()
     return '\n'.join(L) + '\n'
@@ -110,12 +135,13 @@ def render_chapter(ch, sha8):
 def main():
     check = '--check' in sys.argv
     doc = load()
+    hand = load_hand()
     sha8 = doc['source']['sha256'][:16]
     writes, same = 0, 0
     for ch in doc['chapters']:
         name = file_name(ch)
         path = os.path.join(OUT, name)
-        text = render_chapter(ch, sha8)
+        text = render_chapter(ch, sha8, hand)
         if check:
             if not os.path.exists(path):
                 print('MISSING', name)

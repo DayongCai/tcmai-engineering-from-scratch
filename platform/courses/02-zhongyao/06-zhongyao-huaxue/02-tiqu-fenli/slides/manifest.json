@@ -1,7 +1,7 @@
 {
   "chapter": "02-tiqu-fenli",
-  "slideCount": 16,
-  "segmentCount": 10,
+  "slideCount": 28,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -71,16 +71,76 @@
     {
       "n": 14,
       "segment": 9,
-      "chars": 376
+      "chars": 366
     },
     {
       "n": 15,
       "segment": 9,
-      "chars": 267
+      "chars": 393
     },
     {
       "n": 16,
+      "segment": 9,
+      "chars": 337
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 276
+    },
+    {
+      "n": 18,
+      "segment": 9,
+      "chars": 353
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 246
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 395
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 293
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 383
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 412
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 316
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 240
+    },
+    {
+      "n": 26,
       "segment": 10,
+      "chars": 376
+    },
+    {
+      "n": 27,
+      "segment": 10,
+      "chars": 267
+    },
+    {
+      "n": 28,
+      "segment": 11,
       "chars": 52
     }
   ]

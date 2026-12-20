@@ -1,6 +1,6 @@
 {
   "chapter": "11-fare",
-  "slideCount": 44,
+  "slideCount": 45,
   "segmentCount": 13,
   "slides": [
     {
@@ -191,35 +191,40 @@
     {
       "n": 38,
       "segment": 12,
-      "chars": 372
+      "chars": 277
     },
     {
       "n": 39,
       "segment": 12,
-      "chars": 232
+      "chars": 398
     },
     {
       "n": 40,
       "segment": 12,
-      "chars": 416
+      "chars": 88
     },
     {
       "n": 41,
       "segment": 12,
-      "chars": 413
+      "chars": 416
     },
     {
       "n": 42,
       "segment": 12,
-      "chars": 412
+      "chars": 413
     },
     {
       "n": 43,
       "segment": 12,
-      "chars": 390
+      "chars": 412
     },
     {
       "n": 44,
+      "segment": 12,
+      "chars": 390
+    },
+    {
+      "n": 45,
       "segment": 13,
       "chars": 52
     }

@@ -1,6 +1,6 @@
 {
   "chapter": "01-sizhen-zonglun",
-  "slideCount": 22,
+  "slideCount": 27,
   "segmentCount": 10,
   "slides": [
     {
@@ -101,15 +101,40 @@
     {
       "n": 20,
       "segment": 8,
-      "chars": 242
+      "chars": 374
     },
     {
       "n": 21,
+      "segment": 8,
+      "chars": 301
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 346
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 399
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 387
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 74
+    },
+    {
+      "n": 26,
       "segment": 9,
       "chars": 383
     },
     {
-      "n": 22,
+      "n": 27,
       "segment": 10,
       "chars": 52
     }

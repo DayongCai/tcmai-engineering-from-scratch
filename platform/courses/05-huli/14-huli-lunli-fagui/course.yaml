@@ -31,35 +31,35 @@ chapters:
   - slug: 01-yuanze-kunjing
     title: 四个原则不是四句口号，是四种能被追问的动作
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.43      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-zhiqing-tongyi
     title: 签字只是同意的痕迹，同意是一个被听懂的过程
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.17      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.76      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-yinsi-xinxi
     title: 隐私的边界由用途划定，不由权限划定
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.03      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-chacuo-faze
     title: 报告的自由度，决定差错的可见度
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.77      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.36      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-anning-shengming
     title: 终末照护的第一项技术，是把话听完
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.02      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.48      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-fagui-zhifan
     title: 规范不是捆住动作的条文，是划出可被信任的范围
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.80      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

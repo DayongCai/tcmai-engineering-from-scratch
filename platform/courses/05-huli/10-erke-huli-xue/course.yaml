@@ -31,89 +31,89 @@ chapters:
   - slug: 01-gaishu-moshi
     title: 儿童不替自己说话，每条观察都要能被第二个人复核
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.93      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.87      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-pinggu-jiankang
     title: 评估难在分清「看到了什么」和「这是什么病」
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.02      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-baojian-shengzhang
     title: 生长曲线不是及格线，是看这个孩子自己往哪走
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.60      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-xinshenger
     title: 新生儿的「不对劲」只差半度，靠的是他自己那条基线
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.58      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-yingyang
     title: 喂养够不够，写在孩子身上，不写在奶瓶刻度上
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.12      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.16      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-huxi
     title: 呼吸变快是孩子最先付的代价，也最晚被看见
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.80      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-xiaohua
     title: 脱水不看哭不哭，要把五项体征放在一起称一次
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.65      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.30      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-xunhuan-xueye
     title: 贫血的脸不会说话，会说话的是活动耐量和生长速度
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.90      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.83      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-miniao-shenjing
     title: 神经观察先问「和昨天比变了没有」，再问「现在几分」
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.78      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.30      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-chuanran
     title: 隔离的第一道屏障不是口罩，是问诊时多问的那一句
     video: rendered
-    estimate_minutes: 1.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.52      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.71      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-jizheng
     title: 抢救的顺序不按重要性排，按「几分钟内会死」排
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.88      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-waike
     title: 术前要谈的不是「别怕」，是「你会经历什么」
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.35      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-zhengzhuang-tengtong
     title: 疼痛要问孩子，不能只问那个替他回答的人
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.40      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-teshu-manbing
     title: 慢病照护的目标不是治好，是让日常过得下去
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.32      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-baohu-zhiliang
     title: 报告可疑伤害不是越权，是制度交给护理的第一个动作
     video: rendered
-    estimate_minutes: 1.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.83      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.87      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

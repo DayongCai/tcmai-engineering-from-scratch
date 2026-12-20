@@ -277,7 +277,7 @@
 | 02 | [医古文](departments/01-zhongyi/02-yi-gu-wen/) | 1 | Core | 54 | 8/8 | 0 | 169340 字 | ✅ |
 | 03 | [中国医学史](departments/01-zhongyi/03-zhongguo-yixue-shi/) | 1 | Reference | 36 | 8/8 | 0 | 132319 字 | ✅ |
 | 04 | [中医体质学](departments/01-zhongyi/04-zhongyi-tizhi-xue/) | 4 | Core | 54 | 8/8 | 0 | 25293 字 | ✅ |
-| 05 | [中医诊断学](departments/01-zhongyi/05-zhongyi-zhen-duan-xue/) | 3 | Core | 90 | 12/12 | 0 | 27465 字 | ✅ |
+| 05 | [中医诊断学](departments/01-zhongyi/05-zhongyi-zhen-duan-xue/) | 3 | Core | 90 | 12/12 | 0 | 200813 字 | ✅ |
 | 06 | [内经选读](departments/01-zhongyi/06-neijing-xuandu/) | 3 | Core | 72 | 10/10 | 0 | 268243 字 | ✅ |
 | 07 | [伤寒论](departments/01-zhongyi/07-shanghanlun/) | 4 | Core | 90 | 12/12 | 0 | 124942 字 | ✅ |
 | 08 | [金匮要略](departments/01-zhongyi/08-jingui-yaolue/) | 5 | Core | 72 | 24/24 | 24 | 793579 字 | ✅ |

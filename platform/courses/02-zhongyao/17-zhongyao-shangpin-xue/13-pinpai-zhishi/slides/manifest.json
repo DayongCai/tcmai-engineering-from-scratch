@@ -1,7 +1,7 @@
 {
   "chapter": "13-pinpai-zhishi",
-  "slideCount": 22,
-  "segmentCount": 11,
+  "slideCount": 29,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
@@ -31,7 +31,7 @@
     {
       "n": 6,
       "segment": 5,
-      "chars": 295
+      "chars": 406
     },
     {
       "n": 7,
@@ -41,76 +41,111 @@
     {
       "n": 8,
       "segment": 6,
-      "chars": 311
+      "chars": 331
     },
     {
       "n": 9,
-      "segment": 7,
-      "chars": 282
+      "segment": 6,
+      "chars": 253
     },
     {
       "n": 10,
       "segment": 7,
-      "chars": 295
+      "chars": 282
     },
     {
       "n": 11,
       "segment": 7,
-      "chars": 292
+      "chars": 295
     },
     {
       "n": 12,
+      "segment": 7,
+      "chars": 407
+    },
+    {
+      "n": 13,
+      "segment": 7,
+      "chars": 233
+    },
+    {
+      "n": 14,
       "segment": 8,
       "chars": 320
     },
     {
-      "n": 13,
-      "segment": 8,
-      "chars": 150
-    },
-    {
-      "n": 14,
-      "segment": 9,
-      "chars": 224
-    },
-    {
       "n": 15,
-      "segment": 9,
-      "chars": 266
+      "segment": 8,
+      "chars": 367
     },
     {
       "n": 16,
-      "segment": 9,
-      "chars": 355
+      "segment": 8,
+      "chars": 128
     },
     {
       "n": 17,
       "segment": 9,
-      "chars": 118
+      "chars": 224
     },
     {
       "n": 18,
       "segment": 9,
-      "chars": 413
+      "chars": 266
     },
     {
       "n": 19,
       "segment": 9,
-      "chars": 331
+      "chars": 355
     },
     {
       "n": 20,
       "segment": 9,
-      "chars": 236
+      "chars": 118
     },
     {
       "n": 21,
-      "segment": 10,
-      "chars": 418
+      "segment": 9,
+      "chars": 413
     },
     {
       "n": 22,
+      "segment": 9,
+      "chars": 353
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 159
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 262
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 236
+    },
+    {
+      "n": 26,
+      "segment": 10,
+      "chars": 417
+    },
+    {
+      "n": 27,
+      "segment": 10,
+      "chars": 156
+    },
+    {
+      "n": 28,
       "segment": 11,
+      "chars": 418
+    },
+    {
+      "n": 29,
+      "segment": 12,
       "chars": 52
     }
   ]

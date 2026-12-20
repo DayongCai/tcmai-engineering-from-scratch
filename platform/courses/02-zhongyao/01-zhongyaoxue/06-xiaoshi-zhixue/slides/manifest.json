@@ -1,6 +1,6 @@
 {
   "chapter": "06-xiaoshi-zhixue",
-  "slideCount": 16,
+  "slideCount": 29,
   "segmentCount": 10,
   "slides": [
     {
@@ -31,55 +31,120 @@
     {
       "n": 6,
       "segment": 5,
-      "chars": 284
+      "chars": 298
     },
     {
       "n": 7,
+      "segment": 5,
+      "chars": 386
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 341
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 392
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 221
+    },
+    {
+      "n": 11,
       "segment": 6,
       "chars": 385
     },
     {
-      "n": 8,
+      "n": 12,
       "segment": 6,
       "chars": 290
     },
     {
-      "n": 9,
+      "n": 13,
       "segment": 6,
-      "chars": 131
+      "chars": 340
     },
     {
-      "n": 10,
+      "n": 14,
+      "segment": 6,
+      "chars": 389
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 154
+    },
+    {
+      "n": 16,
       "segment": 7,
       "chars": 312
     },
     {
-      "n": 11,
+      "n": 17,
       "segment": 7,
       "chars": 356
     },
     {
-      "n": 12,
+      "n": 18,
+      "segment": 7,
+      "chars": 356
+    },
+    {
+      "n": 19,
+      "segment": 7,
+      "chars": 368
+    },
+    {
+      "n": 20,
+      "segment": 7,
+      "chars": 381
+    },
+    {
+      "n": 21,
       "segment": 8,
       "chars": 394
     },
     {
-      "n": 13,
+      "n": 22,
       "segment": 8,
       "chars": 408
     },
     {
-      "n": 14,
+      "n": 23,
+      "segment": 8,
+      "chars": 303
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 352
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 397
+    },
+    {
+      "n": 26,
+      "segment": 8,
+      "chars": 174
+    },
+    {
+      "n": 27,
       "segment": 9,
       "chars": 412
     },
     {
-      "n": 15,
+      "n": 28,
       "segment": 9,
       "chars": 118
     },
     {
-      "n": 16,
+      "n": 29,
       "segment": 10,
       "chars": 52
     }

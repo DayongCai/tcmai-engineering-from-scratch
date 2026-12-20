@@ -31,35 +31,35 @@ chapters:
   - slug: 01-d1
     title: 三元结构：中医信息学的第三根支柱是语义，不是算力
     video: rendered
-    estimate_minutes: 1.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.98      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.68      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-d2
     title: 学科定位：研究对象是信息的运动，不是计算机在中医里的用法
     video: rendered
-    estimate_minutes: 1.38      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.58      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.68      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-d3
     title: 标准化：标准不是一份文档，是代码里的枚举与校验
     video: rendered
-    estimate_minutes: 1.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.18      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.95      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-d4
     title: 挖掘：lift = 103 的规则，多半是语料太小的幻觉
     video: rendered
-    estimate_minutes: 1.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.78      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 25.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-d5
     title: 学科建设：先保资源、再做挖掘，这个顺序颠倒就全盘皆输
     video: rendered
-    estimate_minutes: 1.60      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.17      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.08      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-d6
     title: 临床信息：采集负担决定数据质量，其余都是补救
     video: rendered
-    estimate_minutes: 1.43      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.35      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.20      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

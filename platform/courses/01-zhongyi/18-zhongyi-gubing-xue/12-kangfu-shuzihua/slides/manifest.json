@@ -1,36 +1,151 @@
 {
   "chapter": "12-kangfu-shuzihua",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 29,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 27
+      "chars": 29
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 42
+      "chars": 25
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 91
+      "chars": 130
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 97
+      "chars": 100
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 129
+      "chars": 407
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 405
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 380
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 412
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 382
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 233
+    },
+    {
+      "n": 11,
       "segment": 6,
+      "chars": 413
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 81
+    },
+    {
+      "n": 13,
+      "segment": 7,
+      "chars": 239
+    },
+    {
+      "n": 14,
+      "segment": 7,
+      "chars": 261
+    },
+    {
+      "n": 15,
+      "segment": 8,
+      "chars": 271
+    },
+    {
+      "n": 16,
+      "segment": 8,
+      "chars": 259
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 217
+    },
+    {
+      "n": 18,
+      "segment": 9,
+      "chars": 377
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 415
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 391
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 417
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 370
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 365
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 373
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 355
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 406
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 216
+    },
+    {
+      "n": 28,
+      "segment": 10,
+      "chars": 297
+    },
+    {
+      "n": 29,
+      "segment": 11,
       "chars": 52
     }
   ]

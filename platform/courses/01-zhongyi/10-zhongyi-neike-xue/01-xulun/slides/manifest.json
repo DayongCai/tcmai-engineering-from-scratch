@@ -1,12 +1,12 @@
 {
   "chapter": "01-xulun",
   "slideCount": 21,
-  "segmentCount": 13,
+  "segmentCount": 7,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 23
+      "chars": 27
     },
     {
       "n": 2,
@@ -26,7 +26,7 @@
     {
       "n": 5,
       "segment": 5,
-      "chars": 375
+      "chars": 390
     },
     {
       "n": 6,
@@ -36,76 +36,76 @@
     {
       "n": 7,
       "segment": 5,
-      "chars": 203
+      "chars": 396
     },
     {
       "n": 8,
-      "segment": 6,
-      "chars": 315
+      "segment": 5,
+      "chars": 384
     },
     {
       "n": 9,
-      "segment": 6,
-      "chars": 407
+      "segment": 5,
+      "chars": 366
     },
     {
       "n": 10,
-      "segment": 6,
-      "chars": 161
+      "segment": 5,
+      "chars": 416
     },
     {
       "n": 11,
-      "segment": 7,
-      "chars": 411
+      "segment": 5,
+      "chars": 387
     },
     {
       "n": 12,
-      "segment": 8,
-      "chars": 406
-    },
-    {
-      "n": 13,
-      "segment": 8,
+      "segment": 5,
       "chars": 382
     },
     {
+      "n": 13,
+      "segment": 5,
+      "chars": 389
+    },
+    {
       "n": 14,
-      "segment": 8,
-      "chars": 349
+      "segment": 5,
+      "chars": 409
     },
     {
       "n": 15,
-      "segment": 9,
-      "chars": 351
+      "segment": 5,
+      "chars": 380
     },
     {
       "n": 16,
-      "segment": 9,
-      "chars": 203
+      "segment": 5,
+      "chars": 396
     },
     {
       "n": 17,
-      "segment": 10,
-      "chars": 342
+      "segment": 5,
+      "chars": 405
     },
     {
       "n": 18,
-      "segment": 10,
-      "chars": 143
+      "segment": 5,
+      "chars": 300
     },
     {
       "n": 19,
-      "segment": 11,
-      "chars": 415
+      "segment": 5,
+      "chars": 304
     },
     {
       "n": 20,
-      "segment": 12,
+      "segment": 6,
       "chars": 522
     },
     {
       "n": 21,
-      "segment": 13,
+      "segment": 7,
       "chars": 52
     }
   ]

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 27 章 · 基础医学院·案例二：病理生理九轴——机制教学的覆盖度仪表 · 幻灯片</title>
+<title>第 27 章 · 一条单元打三个轴，覆盖率就会虚高 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,117 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 27 章 · 基础医学院·案例二：病理生理九轴——机制教学的覆盖度仪表</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 27 章 · 一条单元打三个轴，覆盖率就会虚高</h1></div>
+  <div class="slide-foot"><span>1 / 17</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「血气不和，百病乃变化而生」——教材·第27章·27.1（《素问·调经论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「察其所痛，以知其应」——《灵枢·百病始生》</blockquote></div>
+  <div class="slide-foot"><span>2 / 17</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">九条机制轴能否覆盖全部单元？哪一轴是空的？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">病理生理底本 216 单元、360,945 汉字，平均每单元 1,671.0 字，数值为 0。九条机制轴若允许一条单元打多个轴，轴覆盖数之和会超过 216，覆盖率随之虚高；可复算的判据是「空轴数」与「最拥挤轴占比」，不是覆盖率。</p></div>
+  <div class="slide-foot"><span>3 / 17</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（机制教学要按轴组织内容，不能只按章节顺序）+ 知识积累（216 单元已切分，九轴定义来自该课既有约定，可逐单元打标）</p></div>
+  <div class="slide-foot"><span>4 / 17</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/27-jichu-bingsheng-jiuzhou
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：覆盖与拥挤要一起看</div>
+                <div class="compact dense"><p>本章的命题是：<strong>九条机制轴能否覆盖全部单元，哪一轴是空的</strong>。这句话的后半句是重点：空轴说明这套轴与教材内容对不上，拥挤轴说明轴的划分太粗或太细。</p>
+<p>规模与轴的口径摆清：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>数</th><th>说明</th></tr></thead><tbody><tr><td>单元</td><td>216</td><td>已切分</td></tr><tr><td>汉字</td><td>360,945</td><td>每单元 1,671.0 字</td></tr><tr><td>数值</td><td>0</td><td>无阿拉伯数字</td></tr><tr><td>轴</td><td>9</td><td>该课既有约定</td></tr><tr><td>空轴</td><td>待统计</td><td>本章判据之一</td></tr><tr><td>最拥挤轴占比</td><td>待统计</td><td>本章判据之二</td></tr></tbody></table></div>
+<p>1,671.0 字这个均值，与病理课的 1,701.9 字接近。两门基础课体量相当，说明它们的教材结构相近，切分规则可以互相参照。这个观察本身有用于复用，但本章不做复用，只做轴覆盖。</p>
+<p>九轴是「该课既有约定」，不是本章新创。这一点很重要：轴的合法性来自课程本身，作者不必论证「为什么是九条」，只需说明「这九条怎么用」。若把轴重定义一遍，等于换了题目，前面的数据全部作废。</p></div></div>
+  <div class="slide-foot"><span>5 / 17</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：覆盖与拥挤要一起看</div>
+                <div class="compact"><p>多轴并存是本章最容易出错的地方。一个单元讲「炎症与修复」，既属炎症轴又属修复轴，打两个标签是合理的；但统计时若把标签数相加，得到的是 250 而不是 216，「覆盖」看起来更全，实际是把一个单元数了两遍。</p>
+<p>所以本章不报「覆盖率」，报两个更硬的数：空轴数与最拥挤轴占比。空轴为 0，说明每条轴都有内容；最拥挤轴占比不超过某个阈值（本章取三成），说明轴没有失焦。两个数都过关，覆盖才算合理。</p></div></div>
+  <div class="slide-foot"><span>6 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>九轴定义、多轴规则、打标模板</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>打标表 v1、轴覆盖初统、空轴初判</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>空轴与拥挤轴清单、多轴规则说明</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>打标表、轴覆盖统计、多轴规则、复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>开题先定多轴规则：最多几个轴、什么情况下允许双轴、冲突时以哪个为准。规则不定，打标就会随人而变；同一条单元，甲打两个轴、乙打一个，统计出来的数就没法比。</p>
+<p>分工上，轴定义由导师确认，打标由学生做，抽样复核由同学完成。打标为什么不自己复核？因为打标是一种判断，作者容易把「我觉得像」当成「属于」；换个人按同一规则再打一遍，分歧条目就暴露出来了。</p></div></div>
+  <div class="slide-foot"><span>7 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact"><p>中期要交打标表与初统。初统至少三项：每轴单元数、空轴、最拥挤轴。三项一摆，轴的设计问题就显形了：某轴只有两个单元，说明它太窄；某轴占了一半，说明它太宽。</p>
+<p>预答辩要交多轴规则说明。说明里写清：哪些组合是常见的双轴（如炎症＋修复）、哪些是不允许的（如两个相邻轴同时打）。写清之后，打标可复核；写不清，多轴就成了随意加标签的借口。</p>
+<h3 id="空轴与拥挤轴说明什么">空轴与拥挤轴说明什么</h3>
+<p>空轴说明两件事之一：要么教材里确实没有这条轴的内容，要么这条轴的定义与教材用语对不上。前者要承认，后者要改定义。判断办法是抽几个单元读原文，看有没有「讲的就是这条轴、但没有用这个词」的情况。</p>
+<p>拥挤轴说明轴的粒度问题。一条轴占了三成以上单元，往往是它把几个机制合在了一起。处置办法不是删轴，而是拆轴；拆完重打，看分布是否更平。拆轴会让轴数变化，因此要在论文里说明「本章采用九轴，另做一次拆轴敏感性」。</p></div></div>
+  <div class="slide-foot"><span>8 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact"><p>两个数一起看，才能判断轴的质量。只有空轴为 0 而拥挤轴占一半，说明轴虽全但失衡；只有分布平而空轴两条，说明轴虽均但有缺口。两者都过关，才算可用。</p></div></div>
+  <div class="slide-foot"><span>9 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact dense"><p>方法层判据四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>打标可查</td><td>每单元有轴标签</td><td>表里逐条</td></tr><tr><td>多轴有规</td><td>规则写明</td><td>文档可读</td></tr><tr><td>空轴可数</td><td>每轴单元数可算</td><td>表可统计</td></tr><tr><td>拥挤可算</td><td>最大轴占比可算</td><td>手算复核</td></tr></tbody></table></div>
+<p>评分维度（教学设定）：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「做轴归类」</td><td>有空轴与拥挤判据</td><td>预写阈值</td></tr><tr><td>数据可核</td><td>20%</td><td>单元数说不清</td><td>216 与字数可查</td><td>报每单元均值</td></tr><tr><td>打标可复跑</td><td>25%</td><td>手工随意打</td><td>规则统一</td><td>抽样复核</td></tr><tr><td>评价完整</td><td>25%</td><td>只报覆盖</td><td>报空轴与拥挤</td><td>拆轴敏感性</td></tr><tr><td>边界与移交</td><td>15%</td><td>覆盖率虚高</td><td>不报相加覆盖率</td><td>附复跑记录</td></tr></tbody></table></div>
+<p>「打标可复跑」与「评价完整」各占 25%。前者保证标签不是随手贴的，后者保证统计没被多轴放大。两项合起来，才挡得住「覆盖率很好看、实际问题没解决」的写法。</p></div></div>
+  <div class="slide-foot"><span>10 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact"><p>评分时通常抽五个单元，问「为什么打这个轴」。答得出依据（原文哪句），说明打标有据；答「感觉像」，说明规则没落到文本上。</p></div></div>
+  <div class="slide-foot"><span>11 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact dense"><p>打标台账建议七列：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>单元号</td><td>课内编号</td><td>05.3</td></tr><tr><td>主标题</td><td>单元标题</td><td>待填</td></tr><tr><td>轴一</td><td>主轴</td><td>炎症</td></tr><tr><td>轴二</td><td>副轴，可空</td><td>修复</td></tr><tr><td>依据</td><td>原文哪句</td><td>待摘</td></tr><tr><td>复核</td><td>已核／待核</td><td>已核</td></tr><tr><td>版本</td><td>轴版本</td><td>v1</td></tr></tbody></table></div>
+<p>「依据」这一列是打标质量的凭证。只写轴名不写依据，等于只报结论；写上原文句子，别人才能判断这个轴打得对不对。依据不必长，半句即可。</p>
+<p>复算口径三条：每轴单元数 ＝ 该轴标签出现次数（含副轴）；空轴数 ＝ 单元数为 0 的轴数；最拥挤轴占比 ＝ 最大轴单元数 ÷ 216。第三条分母用单元数而不是标签总数，避免多轴放大。</p></div></div>
+  <div class="slide-foot"><span>12 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>覆盖率相加</td><td>标签数当覆盖数</td><td>分母用单元数</td></tr><tr><td>多轴无规</td><td>想打几个打几个</td><td>规则写死</td></tr><tr><td>空轴隐瞒</td><td>只报有内容的轴</td><td>空轴必列</td></tr><tr><td>拥挤不拆</td><td>一条轴占一半</td><td>拆轴敏感性</td></tr><tr><td>轴定义漂移</td><td>中途改定义</td><td>版本号</td></tr></tbody></table></div>
+<p>第一条是本章最需要防的。覆盖率 ＝ 有标签的单元数 ÷ 216，最大也就是 100%；若把标签数相加再除以 216，会得到 120% 之类的数，看起来「覆盖更全」，实际是重复计数。这个错很常见，因为多轴本身是合理的，错在统计口径。</p>
+<p>第三条也要说。空轴不是失败，是信息：它告诉你这套轴与教材哪一块对不上。把空轴藏起来，等于把最有用的发现丢掉。</p>
+<p>八条考核项：</p>
+<ul><li>[ ] 能报出 216 单元与 360,945 字；</li><li>[ ] 能算出每单元 1,671.0 字；</li><li>[ ] 能说出九轴各是什么；</li><li>[ ] 能说明多轴规则；</li><li>[ ] 能报空轴数与最拥挤轴占比；</li><li>[ ] 能解释为何不能用标签数算覆盖率；</li><li>[ ] 能做一次拆轴敏感性；</li><li>[ ] 能说出九轴来自该课约定。</li></ul></div></div>
+  <div class="slide-foot"><span>13 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><p>轴与章不是一回事。章是教材的组织顺序，轴是内容的机制属性；一章可以横跨两三条轴，一条轴也可以分布在多章。把两者混同，统计就会变成「按章数轴」，而不是「按内容打标」。</p>
+<p>覆盖率的报告写法要固定。建议写成「216 单元中，至少有一条轴标签的 N 个，占 X%；九轴中空轴 K 条，最拥挤轴占 Y%」。一句话把三个数串起来，读者不必在表里找。</p>
+<p>拆轴敏感性做完之后，要给出结论：拆与不拆，哪个更贴合教学。这属教学判断，不是统计判断；作者可以给建议，但要说明依据是分布还是教学经验，两者不能混着说。</p>
+<p>最后，九轴打标的产出可以直接用于排课：哪条轴内容多，说明该机制值得单独讲一次；哪条轴为空，说明教材这一块缺。这个用途比「覆盖率」更实在，也更容易被教学单位接受。</p>
+<p>要提醒的是，轴覆盖统计不能用来评价教师或教材。它只说明内容分布，不说明教得好不好。论文里加一句「本统计仅描述内容分布，不作质量评价」，能挡掉一类不必要的争议。</p>
+<h3 id="轴的粒度怎么调">轴的粒度怎么调</h3></div></div>
+  <div class="slide-foot"><span>14 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><p>轴太粗，一条轴装半个课程，统计上「覆盖很好」，教学上没区分度；轴太细，九条变三十条，打标成本上升，且相邻轴难分。合适的粒度是：每条轴能对应一类机制问题，且任一条不超过单元数的三成。</p>
+<p>调整粒度不必推倒重来。先看最拥挤的轴，试着拆成两条，重打一遍，看分布是否改善。改善就保留，没改善就回退。一次只调一条，记录改动，才能说清哪一步起了作用。</p>
+<h3 id="多轴打标不是模糊打标">多轴打标不是模糊打标</h3>
+<p>允许一条单元打两个轴，不等于「差不多都算」。多轴要有明确条件，例如「该单元同时讲两个机制且各有独立段落」。条件写清，多轴才是信息；条件不写，多轴就是含糊。</p>
+<p>打分歧也要留痕。两个人都打了双轴，但轴不同，这条就要记下来。分歧条目往往正是轴定义需要修的地方，比一致条目更有价值。</p></div></div>
+  <div class="slide-foot"><span>15 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>九轴定义来自该课既有约定，换课需另定；本章不论证「为什么是九条」；</li><li>多轴打标含人工判断，争议单元须保留两种打标与依据；</li><li>216 单元、360,945 字为当前切分口径，换版本或换粒度，统计都要重算；</li><li>商业侧按本库实例：医学院校与执医考试培训机构客群 60 家、取带中位 22.5% 对应 14 家、客单 20,000 元，三年收入 360,000 元，回本 54.2 个月——超出三年窗口，说明该产品只适合做课程配套；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成教学评估结论、商业承诺或法律意见；轴覆盖统计不得用于评价教材优劣。</li></ol></div></div>
+  <div class="slide-foot"><span>16 / 17</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="16">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>17 / 17</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

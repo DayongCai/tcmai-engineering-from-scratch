@@ -1,7 +1,7 @@
 {
   "chapter": "44-acute-disorders-of-brain-function",
-  "slideCount": 27,
-  "segmentCount": 9,
+  "slideCount": 30,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -106,36 +106,51 @@
     {
       "n": 21,
       "segment": 7,
-      "chars": 381
+      "chars": 310
     },
     {
       "n": 22,
-      "segment": 7,
-      "chars": 120
-    },
-    {
-      "n": 23,
-      "segment": 8,
-      "chars": 390
-    },
-    {
-      "n": 24,
       "segment": 8,
       "chars": 379
     },
     {
-      "n": 25,
+      "n": 23,
       "segment": 8,
-      "chars": 409
+      "chars": 54
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 381
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 120
     },
     {
       "n": 26,
-      "segment": 8,
-      "chars": 287
+      "segment": 10,
+      "chars": 390
     },
     {
       "n": 27,
-      "segment": 9,
+      "segment": 10,
+      "chars": 379
+    },
+    {
+      "n": 28,
+      "segment": 10,
+      "chars": 410
+    },
+    {
+      "n": 29,
+      "segment": 10,
+      "chars": 287
+    },
+    {
+      "n": 30,
+      "segment": 11,
       "chars": 52
     }
   ]

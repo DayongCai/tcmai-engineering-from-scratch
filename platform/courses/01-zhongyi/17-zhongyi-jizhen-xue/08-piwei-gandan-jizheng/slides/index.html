@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 8 章 · 脾胃肝胆急症：吐泻、急腹症、急黄 · 幻灯片</title>
+<title>第 8 章 · 吐泻看脱水，腹痛看能不能开刀，急黄看神志 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,230 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 8 章 · 脾胃肝胆急症：吐泻、急腹症、急黄</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 8 章 · 吐泻看脱水，腹痛看能不能开刀，急黄看神志</h1></div>
+  <div class="slide-foot"><span>1 / 28</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「诸呕吐酸，暴注下迫，皆属于热」——教材·第8章·8.1.1（《素问·至真要大论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「诸呕吐酸，暴注下迫，皆属于热」——《素问·至真要大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 28</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">暴吐暴泻看着像「肠胃炎」，实际可能是霍乱、可能是急腹症的前驱、也可能是中毒。本章的难点不是辨证，是<strong>先排除需要外科与公卫介入的那几种</strong>。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章 4 单元 17,450 汉字，每单元 4,363，是全书最厚的一章——比全书平均的 3,161 高出三成八。厚有厚的道理：三个入口（暴吐暴泻、急性腹痛、急黄）背后各压着一个硬决定——要不要补液、要不要叫外科、要不要转诊。可厚也有代价：学生读完记住了十几种证型，遇到一个腹痛病人，开口第一句问的还是「你哪里痛」。</p></div>
+  <div class="slide-foot"><span>3 / 28</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（吐泻导致脱水与电解质紊乱，进展以小时计）+ 知识积累（本章 4 单元 <strong>17,450 汉字（全书第一）</strong>、数值 <strong>76 处（全书第一）</strong>——消化系统急症的量化程度最高）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（脾胃肝胆急症的入口极普通——吐、泻、痛、黄，人人都经历过，所以最容易被当成「吃坏了」） + 知识积累（底本在这一章铺了 17,450 汉字，证型足够细；正因如此，学生容易在证型里找答案，而不在「要不要开刀」这件事上找答案）</p></div>
+  <div class="slide-foot"><span>4 / 28</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/17-zhongyi-jizhen-xue/chapters/08-piwei-gandan-jizheng
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、暴吐暴泻：先看脱水，再看证型</div>
+                <div class="compact dense"><p>吐泻本身很少直接致死，致死的是容量。所以处置顺序的第一位永远是评估脱水，而不是辨证。</p>
+<p>脱水评估五项，都不需要设备：①口渴与口腔黏膜；②尿量（次数与颜色，最近一次是什么时候）；③皮肤弹性与眼窝；④体位性头晕（坐起即晕）；⑤意识与四肢温度。五项里有两项以上异常，按中度以上脱水处理，通路优先（教学设定）。</p>
+<p>这个顺序有一个反直觉的推论：<strong>止泻不是第一目标。</strong> 暴泻早期是邪有出路，强行固涩会把邪关在里面，热势反复、腹胀加重。早期该做的是补液与观察，不是止。中医在这一层的方向也一致——清热化湿、分利，而不是收涩。</p>
+<p>暴吐另有一条独立的风险：误吸与电解质紊乱。频繁呕吐者要侧卧、禁食、记录呕吐物的性状（有无咖啡样物、有无粪臭——粪臭提示低位梗阻）。吐泻并作、无尿、意识改变三项同时出现，立即升级。</p>
+<p>最后是识别需要隔离的那一类：米泔水样便、剧烈吐泻、迅速脱水，按疫毒类处理，先隔离与报告，再辨证（与第 5 章疫毒同一条规则）。</p>
+<h3 id="脱水五项为什么排在证型之前">脱水五项为什么排在证型之前</h3></div></div>
+  <div class="slide-foot"><span>5 / 28</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、暴吐暴泻：先看脱水，再看证型</div>
+                <div class="compact dense"><p>吐泻病人进门，家属最想问的是「吃什么药」，医生最容易先想的是「这是寒湿还是湿热」。这两件事都不是第一位。第一位是容量：这个人还剩多少水，还能不能撑到药起效。</p>
+<p>理由很直接：吐泻本身很少直接致死，致死的是容量不足引起的循环衰竭与器官灌注下降。一个脱水到休克的病人，辨证明明正确，药也开对了，但循环撑不到吸收的那一刻，药就没有意义。所以先补容量，再谈方向。</p>
+<p>五项评估都不需要设备，这是它能在任何现场做的原因。</p>
+<p><strong>口渴与口腔黏膜。</strong> 问「想不想喝水」，看口腔黏膜是否干燥。口渴是早期信号，但老年人与习惯性少饮者可能不敏感。</p>
+<p><strong>尿量。</strong> 问最近一次小便是什么时候、量大约多少、颜色深浅。这是最可靠的一项，因为它同时反映容量与灌注。</p>
+<p><strong>皮肤弹性与眼窝。</strong> 捏起腹部皮肤，松开后回弹快慢；看眼窝是否凹陷。老年人皮肤弹性天然差，这一项要结合其他项读。</p>
+<p><strong>体位性头晕。</strong> 让病人坐起，问是否头晕、眼前发黑。体位性症状出现，说明容量已经不足到影响脑灌注。</p></div></div>
+  <div class="slide-foot"><span>6 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、暴吐暴泻：先看脱水，再看证型</div>
+                <div class="compact dense"><p><strong>意识与四肢温度。</strong> 意识改变、四肢湿冷，是重度脱水的信号，直接升级。</p>
+<p>五项里两项以上异常，按中度以上脱水处理，通路优先。这个门槛是课堂设定，实际按机构规范。</p>
+<p>【教学设定】五项评估与「两项以上」门槛为课堂训练口径；实际补液方案以机构规范与检验为准。</p>
+<h3 id="止泻不是第一目标-但这条边界在哪">止泻不是第一目标，但这条边界在哪</h3>
+<p>「暴泻早期不止泻」是本章最容易记住、也最容易被用错的一条。它有明确的适用边界，越过边界，不止泻就变成失职。</p>
+<p><strong>适用的情况：</strong> 急性起病、无中毒症状、无高热、无血便、容量尚可的暴泻。此时泻是邪有出路，强行固涩会把邪关在里面，热势反复、腹胀加重。</p>
+<p><strong>不适用的情况有四种。</strong></p>
+<p>一是<strong>疫毒类</strong>。米泔水样便、剧烈吐泻、迅速脱水，按疫毒处理，先隔离与报告。这一类的问题不在「止不止」，在「防扩散与补容量」。</p>
+<p>二是<strong>中毒类</strong>。明确接触毒物或可疑食物，泻是排出途径之一，止泻会延长毒物停留。</p></div></div>
+  <div class="slide-foot"><span>7 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、暴吐暴泻：先看脱水，再看证型</div>
+                <div class="compact dense"><p>三是<strong>伴高热、血便、里急后重</strong>。提示侵袭性感染或炎症性肠病，止泻可能诱发中毒性巨结肠。</p>
+<p>四是<strong>已经出现容量不足</strong>。此时首要任务是补容量，止泻是次要问题；把注意力放在止泻上，会漏掉通路。</p>
+<p>四个不适用情况的共同点是：泻在这里不再是「出路」，而是「损失」或「扩散」。判断的落点不是「泻了多少次」，是「泻的性质与病人的状态」。</p>
+<p>【教学设定】四类不适用情况为课堂归纳；实际判断以面诊与检验为准。</p>
+<h3 id="呕吐物的性状为什么要记">呕吐物的性状为什么要记</h3>
+<p>呕吐物的性状是吐泻入口里最便宜、信息量最大的一条，却最常被写成「呕吐数次」。</p>
+<p><strong>咖啡样物。</strong> 提示上消化道出血，血液经胃酸作用变色。它的意义不在于「有没有血」，在于「出血可能还在继续」，处置顺序立刻改变。</p>
+<p><strong>粪臭。</strong> 提示低位梗阻，内容物在肠道停留过久。闻到粪臭，腹痛那一节的五征要立刻过一遍。</p>
+<p><strong>胆汁样（黄绿）。</strong> 提示梗阻在十二指肠乳头以下，或胃肠减压引流出胆汁。它与粪臭一起，把梗阻的位置往下推。</p></div></div>
+  <div class="slide-foot"><span>8 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、暴吐暴泻：先看脱水，再看证型</div>
+                <div class="compact"><p><strong>大量清水样。</strong> 提示胃扩张或某些特定感染，也可能是反复呕吐后的胃液。</p>
+<p>记的时候写「颜色、性状、有无特殊气味、量与次数」，不写「呕吐数次」。四行字，能替下一班省下一次重复问诊，也能在交接时把「有没有出血」「有没有梗阻」这两个问题直接答掉。</p>
+<p>【教学设定】本节为记录要点的课堂归纳；实际判断以面诊与检查为准。</p></div></div>
+  <div class="slide-foot"><span>9 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、急性腹痛：三问定「能不能开刀」</div>
+                <div class="compact dense"><p>底本第 8 章·第 2 节写急性腹痛用了 4,658 汉字，证型分得很细。但急诊的第一层不是辨证，是<strong>要不要叫外科</strong>。这一层用三问加五征。</p>
+<p><strong>三问：</strong></p>
+<ol><li><strong>起病方式</strong>：骤然如刀割（穿孔、血管、绞窄）还是渐起（炎症）。骤然者的时间窗以分钟计。</li><li><strong>部位与迁移</strong>：起始部位、是否固定、是否迁移（脐周转向右下腹是最有价值的单条线索）。</li><li><strong>通道</strong>：有无排气排便、有无呕吐、呕吐物性状。不通要想到梗阻。</li></ol>
+<p><strong>五征（任一命中即请外科会诊，教学设定：30 分钟内）：</strong></p>
+<div class="table-wrap"><table><thead><tr><th>征</th><th>观察方法</th><th>含义</th></tr></thead><tbody><tr><td>腹膜刺激征</td><td>压痛、反跳痛、肌紧张</td><td>炎症已到腹膜</td></tr><tr><td>肝浊音界消失</td><td>叩诊对比</td><td>疑气腹</td></tr><tr><td>肠鸣音消失</td><td>听诊连续一分钟</td><td>肠麻痹</td></tr><tr><td>进行性腹胀</td><td>两次测量对比</td><td>梗阻或麻痹加重</td></tr><tr><td>腹痛伴休克</td><td>腹痛 + 脉压变窄、冷汗</td><td>出血、绞窄、重症胰腺炎</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>10 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、急性腹痛：三问定「能不能开刀」</div>
+                <div class="compact"><p>第三条与第五条最容易被漏。肠鸣音要听满一分钟，听五秒写「未闻及」是无效记录；腹痛伴休克常被当成「疼得厉害」，而其实是容量或感染在崩。</p>
+<p>由此得到三条前置禁忌，写在这里比写在治法里更有用：</p>
+<ul><li><strong>未排除外科急腹症，不用通腑攻下。</strong> 攻下可能掩盖穿孔、加重绞窄，也可能让一个需要手术的病人在观察中被「泻通了」的假象拖住。</li><li><strong>未完成腹部评估，不用强镇痛掩盖体征。</strong> 镇痛本身不是禁忌，但必须在体征记录完成之后，且记录要写明「已记录体征后再镇痛」。</li><li><strong>不用热敷。</strong> 热敷在炎症与出血时可以扩散病变，这一条在病房常被家属自作主张地做。</li></ul>
+<p>中医辨证在这一层的用途是给方向，不是定去留。「痛而拒按、痛有定处、痛而脉实」三条指向实证，实证里再分寒热与在气在血；但这三条不能替代五征——五征决定去留，辨证决定协助。</p></div></div>
+  <div class="slide-foot"><span>11 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、急性腹痛：三问定「能不能开刀」</div>
+                <div class="compact"><p>两类人的腹痛需要单独降低门槛。老年人：腹膜刺激征可以不明显，因为腹壁松弛、反应迟钝，一个已经穿孔的老人可能只有腹胀与意识变差；免疫抑制或长期用激素者同理，发热与白细胞反应都可能被压低。这两类人不适用「体征不明显就观察」，改用「腹胀进行性加重 + 一般状况下降」作为升级依据。</p>
+<p>还有一条时间上的提醒：腹痛的判断是动态的。第一次查体阴性不代表阴性，一小时后复查的价值高于任何单项检查。所以腹痛病人不留「观察」两个字就结束，必须写明「何时复查、复查什么」。</p></div></div>
+  <div class="slide-foot"><span>12 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、急黄：神志是分界线</div>
+                <div class="compact"><p>黄疸与急黄的分界只有一条：<strong>有没有神志改变</strong>。</p>
+<p>无神志改变者，按黄疸辨治，方向在利湿退黄、辨阴阳寒热；出现烦躁、嗜睡、谵妄、扑翼样动作、答非所问，即进入急黄范畴，按危候处理，立即转诊评估（教学设定）。</p>
+<p>除神志之外还有四条危险信号，凑齐两条即升级：出血倾向（牙龈、皮肤瘀斑、穿刺点渗血）、尿量减少、腹水短期明显增多、肝浊音界进行性缩小。这四条的共同点是「肝功能在快速失去」，而它们的表现形式分散在不同系统，很容易被分头处理。</p>
+<p>急黄里有一个必须问的问题：<strong>接触史与用药史。</strong> 疫黄有传染性，药物性肝损伤有明确的起始时间。两问都属于「问一次就能改变处置」的类型，不能留到第二天。</p>
+<p>禁忌两条：不因「黄」就单用利湿退黄而忽略神志与出血；不因「黄」就一律温补（阴黄可温，阳黄不可温，辨错方向会加重）。</p></div></div>
+  <div class="slide-foot"><span>13 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、急黄：神志是分界线</div>
+                <div class="compact"><p>急黄的病程有一个特点：它可以在数天内从「只是黄」走到「神志不清」。所以判断不能只做一次，要留复评的设计。教学设定：无神志改变者，每四小时复评一次神志与出血倾向；出现过任一条危险信号者，缩短至每一至二小时，并同步准备转诊。这个安排的意义在于，急黄的恶化速度快于常规查房节奏，靠「明天再看」会错过窗口。</p></div></div>
+  <div class="slide-foot"><span>14 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、胆道与出血：两条不能等的时间线</div>
+                <div class="compact"><p><strong>胆道。</strong> 痛、热、黄三联出现，说明胆道有梗阻且常伴感染，需要影像与外科介入。此时中医处置的位置是协同（清热利胆、通腑），而不是替代。判断要点三条：疼痛的部位与放射（右上腹、右肩背）、热型（寒战与高热交替提示梗阻性感染）、黄的程度与变化速度。</p>
+<p><strong>上消化道出血。</strong> 呕血与黑便的判断要点与第 7 章的咯血一致：数次数、看是否在继续、看伴随。三条硬约束：出血活动期不用活血、不刺络、不用温热药；不因「只黑便一次」判断稳定（黑便提示出血已发生，不代表已停止）；体位与通路优先于任何辨证。</p>
+<p>上消化道出血还有一个易被忽略的分层依据：<strong>是否伴肝病史</strong>。有肝硬化背景者，出血可能来自食管胃底静脉，处置路径与溃疡出血不同，且止血后再出血的风险更高。问一句既往病史，比查十项体征更快地改变路径。同理，长期服用抗凝或抗血小板药物者，出血的持续性与止血难度都要重新估计——这两类病史属于必须问、问一次就能改变路径的信息。</p></div></div>
+  <div class="slide-foot"><span>15 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>时段</th><th>吐泻</th><th>腹痛</th><th>急黄</th></tr></thead><tbody><tr><td>0–2 分钟</td><td>五项；脱水五项；侧卧防误吸</td><td>五项；禁食；屈曲体位；问起病方式</td><td>五项；问神志变化时间；问用药与接触史</td></tr><tr><td>2–10 分钟</td><td>通路；记录尿量与呕吐物性状</td><td>查五征；听肠鸣音满一分钟；问排气与月经</td><td>查出血倾向、尿量、腹水；记录意识水平</td></tr><tr><td>10–30 分钟</td><td>补液方向；清热分利；不禁食者口服补液</td><td>命中五征即请外科；未排除前禁攻下</td><td>启动转诊评估；不用温补</td></tr><tr><td>30–60 分钟</td><td>复评脱水五项与尿量</td><td>复评体征；记录「已排除」项</td><td>复评神志与出血；交接四个时间</td></tr></tbody></table></div>
+<p>记录字段：①起病时间与首次症状；②呕吐物／排泄物的性状与次数（不估毫升）；③尿量（最近一次时间与量）；④腹部体征（五征逐项写「有／无」，不写「腹软」了事）；⑤已排除项及依据；⑥决定与时间。</p>
+<p>四类失效：</p></div></div>
+  <div class="slide-foot"><span>16 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact dense"><ul><li><strong>把吐泻当「吃坏了」。</strong> 一律按急性胃肠炎处理，漏掉梗阻、中毒、疫毒。</li><li><strong>先止泻后补液。</strong> 顺序反了：容量优先，邪有出路其次。</li><li><strong>腹痛只听主诉不查体征。</strong> 「肚子痛」三个字下面可能是一个需要手术的腹膜刺激征。</li><li><strong>急黄只看皮肤。</strong> 黄是表象，神志与出血才是分界。</li><li><strong>出血期用活血与热敷。</strong> 两条都会让正在出的血出得更多。</li></ul>
+<p><strong>考核项：</strong></p>
+<ol><li>写出脱水五项，并说明为什么止泻不是第一目标；</li><li>用三问加五征判断一个腹痛病人要不要请外科，写出五征的观察方法；</li><li>说出未排除外科急腹症前的三条禁忌及其后果；</li><li>说明急黄的分界线，写出四条危险信号；</li><li>说出胆道三联与一条协同（非替代）的处置定位；</li><li>写出上消化道出血的三条硬约束，并说明为什么「只黑便一次」不能判稳定。</li></ol>
+<h3 id="五征为什么必须写成动作">五征为什么必须写成动作</h3>
+<p>五征（腹膜刺激征、肝浊音界消失、肠鸣音消失、进行性腹胀、腹痛伴休克）如果只写成名词，现场就会被各自解释；写成动作，才有可重复性。</p></div></div>
+  <div class="slide-foot"><span>17 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact"><p><strong>腹膜刺激征。</strong> 动作：先轻按腹壁问哪里痛，再在同一处突然抬手，问「抬手时是不是更痛」；肌紧张用「按下去像按在木板上还是按在面团上」来判断。三项里出现压痛与反跳痛，就够叫外科。</p>
+<p><strong>肝浊音界消失。</strong> 动作：沿右锁骨中线自上而下叩诊，听浊音从哪一肋间开始；再与左侧对比。气腹时肝浊音界缩小或消失。这一征在肥胖与腹胀者身上不准，要结合立位影像。</p>
+<p><strong>肠鸣音消失。</strong> 动作：听诊器放在脐周，连续听满一分钟。听五秒写「未闻及」是无效记录，因为肠鸣音本来就有间歇。听满一分钟仍未闻及，才算消失。</p>
+<p><strong>进行性腹胀。</strong> 动作：固定同一位置（比如经脐水平）用软尺测量腹围，两次间隔一段时间对比。只写「腹胀明显」无法比较，测出来才能说「进行性」。</p>
+<p><strong>腹痛伴休克。</strong> 动作：测血压与脉压，摸末梢温度，看有无冷汗。腹痛 + 脉压变窄 + 冷汗，三项同时出现，按出血、绞窄、重症胰腺炎处理。</p></div></div>
+  <div class="slide-foot"><span>18 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact"><p>五征写成动作之后，有两个好处：一是不同的人做出来结果可比，二是记录可以写「做了什么、看到什么」，而不是「腹软」这种无从复核的结论。</p>
+<p>【教学设定】五征的观察动作为课堂训练内容；实际查体与判断以临床规范为准。</p>
+<h3 id="急黄的复评为什么是设计出来的">急黄的复评为什么是设计出来的</h3>
+<p>急黄的特点是恶化快：它可以在数天内从「只是黄」走到「神志不清」。所以判断不能只做一次，复评必须被设计进流程，而不是「想起来再看」。</p>
+<p><strong>复评频率分两档。</strong> 无神志改变者，每四小时复评一次神志与出血倾向；出现过任一条危险信号者，缩短至每一至二小时，并同步准备转诊。两档都是课堂设定，实际按机构规范。</p>
+<p><strong>复评看四件事。</strong> 神志（能否答对时间地点人物、有无扑翼样动作）、出血倾向（牙龈、皮肤瘀斑、穿刺点渗血）、尿量、腹水与肝浊音界。四件事里，神志与出血最有分量。</p></div></div>
+  <div class="slide-foot"><span>19 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact"><p><strong>复评要写「与上次相比」。</strong> 只写「神志清」没有信息；写「较四小时前答话变慢，仍能对答」才有信息。急黄的恶化往往先表现为「慢了一点」，而不是「不清醒」。</p>
+<p><strong>为什么要提前准备转诊。</strong> 急黄的恶化速度快于常规查房节奏，等出现明确的神志改变再联系转诊，往往已经晚了一步。准备不是转运，是把接收方、车辆、家属沟通提前做好，一旦触发就走。</p>
+<p>【教学设定】两档复评频率与四项观察为课堂训练内容；实际流程按机构制度执行。</p>
+<h3 id="一例合成-腹痛要不要开刀">一例合成：腹痛要不要开刀</h3>
+<p><strong>合成病例。</strong> 男，四十六岁，因「上腹剧痛三小时」来诊。起病骤然，如刀割，无缓解；无呕吐，无排气；既往有胃病史，长期自行服药。</p>
+<p>查体：全腹压痛，右上腹明显，抬手时更痛，肌紧张如板；肝浊音界较前缩小；肠鸣音听满一分钟未闻及；血压一百零四／七十，脉压偏窄，额头冷汗。</p></div></div>
+  <div class="slide-foot"><span>20 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact dense"><p>三问：起病骤然（穿孔、血管、绞窄方向）；部位固定于上腹并向右肩放射；通道不通（无排气）。五征：腹膜刺激征、肝浊音界缩小、肠鸣音消失、腹痛伴休克，四项命中。立即请外科，禁食、通路、体位、监测，未用通腑攻下，未热敷，镇痛在体征记录完成之后。</p>
+<p>这一例的教学点：<strong>五征是去留判据，辨证是协助。</strong> 病人可能有「胃病」的旧诊断，旧诊断在这一刻不能解释骤然起病与四项体征。</p>
+<p><strong>对照例（合成）。</strong> 女，二十九岁，脐周隐痛一天，渐转右下腹，低热，无肌紧张，肠鸣音正常，无体位性头晕。三问与五征均未命中，按观察处理，写明「四小时后复查体征，若疼痛固定于右下腹或出现肌紧张，即请外科」。</p>
+<p>两个例子放在一起，说明一件事：<strong>同一个入口，去留由判据定，不由主诉定。</strong></p>
+<p>【教学设定】两例为合成，用于演练腹痛去留判断；数值与体征为课堂示意，不对应任何真实病人。</p>
+<h3 id="胆道三联为什么是-协同-的典型">胆道三联为什么是「协同」的典型</h3></div></div>
+  <div class="slide-foot"><span>21 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact dense"><p>痛、热、黄三联出现，说明胆道有梗阻且常伴感染。此时的处置重心是解除梗阻与控制感染，中医的位置是协同，不是替代。</p>
+<p><strong>三条判断要点。</strong> 疼痛的部位与放射（右上腹、右肩背）；热型（寒战与高热交替，提示梗阻性感染）；黄的程度与变化速度（快速加深提示完全梗阻）。</p>
+<p><strong>协同的三个方向。</strong> 清热利胆、通腑、止痛。三个方向都在「为解除梗阻争取条件」这个位置上，不承担解除梗阻本身。</p>
+<p><strong>为什么不能替代。</strong> 梗阻是机械问题，机械问题需要机械解决——影像定位、引流或手术。中药再对症，也不能把一块结石从胆管里化掉；把它当成主力，等于把时间押在一个不成立的假设上。</p>
+<p><strong>一处边界。</strong> 通腑在胆道感染里常用，但前提是已排除外科急腹症（与腹痛那一节同一条）。未排除穿孔与绞窄就攻下，可能掩盖病情。</p>
+<p>【教学设定】三联判断与协同定位为课堂训练内容；实际处置以影像与外科评估为准。</p>
+<h3 id="上消化道出血-先问肝病史-再谈止血">上消化道出血：先问肝病史，再谈止血</h3></div></div>
+  <div class="slide-foot"><span>22 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact"><p>上消化道出血的处理，第一句该问的不是「出了多少」，是「有没有肝病史」。这一问改变的是整条路径。</p>
+<p><strong>有肝硬化背景者。</strong> 出血可能来自食管胃底静脉，压力高、量大、止血后再出血的风险高。处置路径与溃疡出血不同：需要更早的血容量支持、更积极的止血手段、更谨慎的输液策略（过量输液可能升高门脉压力，反而加重出血）。</p>
+<p><strong>无肝病史者。</strong> 出血多来自溃疡或糜烂，止血相对可控，处置重心在抑酸与内镜。</p>
+<p>三类必须问清的用药史：抗凝药、抗血小板药、非甾体抗炎药。前两类让出血更难止，第三类直接损伤黏膜。问一次就能改变对「出血会不会继续」的估计。</p>
+<p>三样记录：呕血与黑便的次数与间隔（与咯血同一套数法，不估毫升）；体位性症状与脉压；血红蛋白与凝血（作为参考，不作为唯一依据）。三样里，次数与间隔最能说明「还在不在出」。</p></div></div>
+  <div class="slide-foot"><span>23 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact"><p><strong>一处边界。</strong> 「只黑便一次」不能判稳定。黑便提示出血已经发生，血液在肠道停留后排出，排出的时间滞后于出血的时间；一次黑便可能对应一次已经停止的出血，也可能对应仍在缓慢渗血的病灶。判断要看间隔与全身状态，不看单次。</p>
+<p>【教学设定】分层依据与记录要点为课堂训练内容；实际处置以指南与内镜为准。</p>
+<h3 id="三类人的腹痛门槛要降低">三类人的腹痛门槛要降低</h3>
+<p>腹痛的去留判断有一套通用判据，但有三类人不适用「体征不明显就观察」。对这三类人，门槛要主动降低。</p>
+<p><strong>第一类：老年人。</strong> 腹壁松弛、反应迟钝，腹膜刺激征可以不明显；一个已经穿孔的老人，可能只有腹胀与意识变差。判断改用「腹胀进行性加重 + 一般状况下降」作为升级依据。</p>
+<p><strong>第二类：长期用激素或免疫抑制者。</strong> 炎症反应被压低，发热与白细胞可以不高，压痛与肌紧张可以很轻。同样是「体征不明显」，危险性却高于常人。</p></div></div>
+  <div class="slide-foot"><span>24 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact dense"><p><strong>第三类：妊娠期女性。</strong> 生理性血容量增加掩盖失血，腹痛要先排异位妊娠；子宫增大改变了腹膜的位置与体征表现，压痛定位不可靠。</p>
+<p>三类人的共同对策是：<strong>把「观察」的期限缩短，把「复查」写具体。</strong> 不写「观察」，写「一小时后复查腹围、压痛与一般状况，若腹胀加重或意识变差，即请外科」。写具体了，复查才会真的发生。</p>
+<p>【教学设定】三类人与降低门槛的对策为课堂归纳；实际判断以面诊与检查为准。</p>
+<h3 id="吐泻的补液方向为什么先于辨证">吐泻的补液方向为什么先于辨证</h3>
+<p>补液是吐泻处置里唯一一个「不做就一定错」的动作。辨证可以稍后，补液不能等。</p>
+<p><strong>先定三件事。</strong> 补多少（按脱水程度与继续丢失估计）、补什么（晶体为主，按检验调整）、怎么补（能口服则口服，不能则通路）。三件事里，第一件最容易做错：只补已经丢失的，不补继续丢失的，病人会越补越干。</p>
+<p><strong>再看四件事决定速度。</strong> 意识、尿量、脉压、末梢温度。四件事改善，说明速度合适；四件事不改善或恶化，说明要么量不够、要么还有继续丢失、要么另有原因。</p></div></div>
+  <div class="slide-foot"><span>25 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、动作、记录与失效</div>
+                <div class="compact"><p><strong>辨证在补液之后给方向。</strong> 清热化湿、分利，是「往哪个方向调」的问题，不是「补不补」的问题。把辨证放在补液之前，最常见的后果是把一个需要快速补容量的病人，拖进了「先辨清寒热再处理」的等待里。</p>
+<p>【教学设定】补液三件事与四件观察为课堂训练内容；实际补液方案以机构规范与检验为准。</p></div></div>
+  <div class="slide-foot"><span>26 / 28</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><ol><li>本章不含方药与剂量；方向见第 4 章，具体选择由现场医师决定。</li><li>五征、脱水五项、30 分钟会诊均为<strong>教学设定</strong>，用于训练判断顺序；实际执行按机构规范。</li><li>急腹症的最终去留由外科决定，本章给的是「何时必须叫」的判据，不是诊断结论。</li><li>底本在本章写得最厚，本章反而压缩了证型细节——这是有意的取舍：入口越普通，越需要把「去留」放在辨证之前。</li><li><strong>免责声明：</strong> 本章为教学整理，不构成诊疗建议。剧烈腹痛、呕血、黑便、皮肤发黄伴神志改变，请立即就医。</li></ol>
+<blockquote><p><strong>自检入口：</strong> <code>node code/main.js</code>（本章口径的现算脚本，脾胃肝胆分节取自底本）。</p></blockquote></div></div>
+  <div class="slide-foot"><span>27 / 28</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="27">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>28 / 28</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

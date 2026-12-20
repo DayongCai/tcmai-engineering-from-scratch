@@ -1,7 +1,7 @@
 {
   "chapter": "05-huxi",
-  "slideCount": 46,
-  "segmentCount": 10,
+  "slideCount": 47,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -231,6 +231,11 @@
     {
       "n": 46,
       "segment": 10,
+      "chars": 114
+    },
+    {
+      "n": 47,
+      "segment": 11,
       "chars": 52
     }
   ]

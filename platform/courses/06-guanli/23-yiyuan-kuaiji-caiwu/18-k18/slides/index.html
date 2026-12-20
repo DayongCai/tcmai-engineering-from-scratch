@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 18 章 · 医院会计与财务管理与 tcmP 平台 · 幻灯片</title>
+<title>第 18 章 · 门禁查得出形式，查不出判断：课程与平台的接口是可复算 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,203 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 18 章 · 医院会计与财务管理与 tcmP 平台</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 18 章 · 门禁查得出形式，查不出判断：课程与平台的接口是可复算</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《医院会计与财务管理·医院会计与财务管理与 tcmP 》」——教材第18章。本章要回答的是：医院会计与财务管理与 tcmP 平台：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「工欲善其事，必先利其器。」——《论语·卫灵公》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">医院会计与财务管理与 tcmP 平台：本课第 18 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本课教材 18 章、198 个单元、300,568 汉字，平均每个单元 1,518 字（300,568 ÷ 198）。若课程正文只是把这些单元原样搬进 <code>docs/zh.md</code>，读者拿到的是三十万字的分段汇编，不是一门课——它能告诉你&quot;预算编制包括准备、申报、审核、审批四个环节&quot;，却回答不了&quot;两个方法差 4,420 万元时听谁的&quot;。平台的门禁能自动校验四件事：有没有写到《书名·篇名》级的引文、有没有免责声明、有没有&quot;代价与边界&quot;段、篇幅够不够（平台下限 1,500 汉字，本课自定 2,500）。<strong>四件全过，一篇什么都没说的稿子依然可以全绿。</strong> 所以正文必须自己承担另一项义务：每个数都要能复算，每条判断都要能被质疑。</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（财务的判据是「账实相符、钱从哪里来到哪里去说得清」）+ 知识积累（本章 11 单元 17,230 汉字；三辨主 <strong>绩效与评价 130</strong>；四位面（章群结构）主 <strong>内控与信息化 17230</strong>；引书 <strong>2 部 3 次</strong>；数值类命中 5）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（一门课要同时供给课堂教学、在线学习、教材修订与平台解析四种用途，四种用途对&quot;同一段文字&quot;的要求不同：课堂要能讲，在线要能测，教材要能引，平台要能解析）+ 知识积累（平台能校验的是结构与形式，判断的质量只能由写作契约保证；把质量责任交给门禁，门禁就会退化成&quot;过检技巧&quot;的集合）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、198 个单元不是 18 章课</div>
+                <div class="compact dense"><p>教材的切分单位是&quot;单元&quot;，课程的切分单位是&quot;章&quot;。两者不是缩放关系。</p>
+<p>本课 18 章，每章 11 个单元，每章汉字数在 15,422 到 17,712 之间，极差 2,290 字（14.8%）。<strong>单元数完全一致，只有字数有一成半的波动——整齐的是结构，不是内容。</strong> 均匀带来的第一个后果是：单元标题大多长得像&quot;××的类别与要求&quot;&quot;××的流程与环节&quot;，读标题不知道这一节要解决什么问题。</p>
+<p>单元是教材的原子，它的职责是&quot;覆盖知识点&quot;；章是课程的原子，它的职责是&quot;讲清一个判断&quot;。两者之间要做一次翻译：</p>
+<p><strong>单元回答&quot;有哪些&quot;。</strong> 预算编制方法有增量法、零基法、固定预算、弹性预算、定期预算、滚动预算——六类，各有定义与适用。</p>
+<p><strong>章回答&quot;选哪个、为什么、代价是什么&quot;。</strong> 增量法与零基法在同一批数据上差 4,420 万元，差在固定成本被乘了 5%；零基的可行覆盖面只有项目性支出那一层；宣称&quot;全面零基&quot;的机构通常在第三年退回增量。</p>
+<p>翻译的动作有三个：</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、198 个单元不是 18 章课</div>
+                <div class="compact"><p><strong>其一，给每章一个可争论的命题。</strong> 不是&quot;医院预算管理&quot;，是&quot;预算不是预测，是一份签了字的承诺&quot;。命题必须能被反驳，能被反驳才有讨论价值。</p>
+<p><strong>其二，把单元里的并列项改写成有优先级的判断。</strong> 六个方法不是并列的六个选项，是在不同覆盖面下的分工。并列项读起来安全，用起来无用。</p>
+<p><strong>其三，让数字承担论证。</strong> 一个&quot;差 4,420 万元&quot;胜过十句&quot;零基法更精细&quot;。数字还必须能复算——本章开头那个 1,518 字/单元，读者拿 300,568 ÷ 198 就能验。</p>
+<p>单元到章的翻译，第一步是把「覆盖」改成「取舍」。教材的单元要覆盖知识点，所以它必须完整；课程的章要讲清判断，所以它必须取舍——同一批知识点，讲哪几个、按什么顺序讲、讲到什么深度，都是取舍。不做取舍的章，读起来像一份加长的目录：什么都有，什么都说不到底。<strong>章的篇幅是有限的，取舍是必然的，问题只在于有没有意识地取舍。</strong></p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、198 个单元不是 18 章课</div>
+                <div class="compact"><p>命题要能被反驳，这是判断一章有没有立起来的标准。「医院预算管理」不能被反驳，它只是一个话题；「预算不是预测，是一份签了字的承诺」可以被反驳——有人会说预算本来就是预测，签了字也不该追责。能被反驳，才有讨论的空间；有讨论的空间，读者才会带着自己的经验进来。<strong>不可反驳的标题，读者读完之后不会有任何变化。</strong></p>
+<p>并列项改写成判断，是翻译里最费力的动作。教材写「预算编制方法有增量法、零基法、固定预算、弹性预算、定期预算、滚动预算六类」，这是并列；课程要写「这六类不是六个并列的选项，是在不同覆盖面下的分工，选错的代价是结构性赤字」，这是判断。并列读起来安全，用起来无用；判断读起来有风险，用起来有方向。<strong>把并列改成判断，等于替读者先做了一次取舍，然后把取舍的理由交给他。</strong></p></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、198 个单元不是 18 章课</div>
+                <div class="compact"><p>章的命题一旦确定，材料的选择就有了标准：能支撑命题的留下，不能支撑的移入延伸阅读。这条标准看起来粗暴，实际是课程区别于教材的关键——教材要对知识点负责，课程要对判断负责。<strong>不舍得删材料的章，最后一定讲不清任何一个判断。</strong></p>
+<p>命题还要能被一句话复述。读者读完一章，应该能用一句话说出这章的主张；说不出来，说明主线被材料淹没了。检验方法很朴素：让没读过的人看标题与各节首句，看他能不能猜出结论。猜不出，标题与首句就没起到路标的作用；猜得出的章，通常也是读起来最顺的章。</p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、术语与口径：一个术语一个 id</div>
+                <div class="compact dense"><p>跨课程、跨系统、跨年度，同一术语常常有三个意思。这门课里最典型的几个：</p>
+<div class="table-wrap"><table><thead><tr><th>术语</th><th>在本课的含义</th><th>常见的另两种含义</th></tr></thead><tbody><tr><td>成本</td><td>核算对象归集的耗费（科室/项目/病种）</td><td>付现支出；价格</td></tr><tr><td>结余</td><td>收入减费用（权责发生制）</td><td>现金净流入；预算结余</td></tr><tr><td>预算</td><td>经批准的资源安排（有约束力）</td><td>预测；工作计划</td></tr><tr><td>绩效</td><td>多维指标的加权评价</td><td>绩效工资；工作量</td></tr><tr><td>内控</td><td>五要素构成的控制结构</td><td>审批流程；制度汇编</td></tr></tbody></table></div>
+<p>术语不统一，后果不是&quot;说不清&quot;，是&quot;算不对&quot;：把结余当现金去判断偿债能力（第 11 章），把预算当预测去解释偏差（第 10 章），把绩效当绩效工资去设计分配（第 13 章），三处都会出错，而且错得看不出来。</p>
+<p>统一的办法是给术语建 id，与指标字典（第 16 章）用同一套规则：<strong>一个 id 对应一个定义、一个算式、一个责任人。</strong> 术语表不是给读者查的词典，是给编写者与系统用的约束——同一 id 在不同章节出现时，含义必须一致。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、术语与口径：一个术语一个 id</div>
+                <div class="compact"><p>术语还要处理&quot;同名不同层&quot;的情况。&quot;成本&quot;在本课至少有三个层级（科室、项目、病种），不是一个 id 能覆盖的，要拆成 <code>cost_dept</code>、<code>cost_item</code>、<code>cost_drg</code> 三个 id。<strong>层级不拆，就会出现&quot;成本 13,500 元&quot;这种没有主语的句子</strong>——是科室成本、项目成本还是病种成本，差得很远。</p>
+<p>术语 id 化之后，还要处理「同一术语在不同课程中的含义漂移」。本课把「结余」定义为收入减费用的权责发生制结果，另一门课可能把「结余」当成现金净流入，第三门课可能指预算结余。三门课放在一个平台上，读者会以为它们是同一个东西。解决的办法不是强行统一（各课有各自的语境），而是标注：每个术语 id 带上「所属课程」与「定义摘要」，跨课引用时显式说明差异。<strong>不标注差异的统一，是把混淆藏得更深。</strong></p></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、术语与口径：一个术语一个 id</div>
+                <div class="compact"><p>术语表不是给读者查的词典，是给编写者用的约束。它的作用是保证同一个 id 在不同章节出现时含义一致——第 10 章说「预算是有约束力的资源安排」，第 18 章就不能说「预算是一种预测」。这个约束在单章写作时感觉不到，在全书统稿时才显出价值：统稿时最常见的返工，就是把同一个词在不同章的不同用法找出来统一。<strong>术语表省下的，是统稿的时间。</strong></p>
+<p>同名不同层的情况要拆 id，不能靠上下文猜。「成本」在本课至少有三个层级：科室成本、项目成本、病种成本，三者的算法、数据源、用途都不同。不拆 id，就会出现「成本是多少」这种没有主语的问句，而答案可能是三个完全不同的数。<strong>层级不拆，讨论就永远在「你说的是哪个成本」上打转。</strong></p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、可复算：注解解析契约与数据门禁</div>
+                <div class="compact dense"><p>平台的解析能力建立在一个契约上：<strong>正文里的数字，要么来自可追溯的数据源，要么来自本章可闭合的算式。</strong></p>
+<p>本课的数据源是单元层 <code>standards/23-yiyuan-kuaiji-caiwu/units.json</code>：198 个单元，每个单元带章号、节号、定位、正文与规模。章节的 <code>code/main.js</code> 从这个文件现算本章的规模与分布，不手打数字——<strong>手打的数字会在教材改版后静默过期，而且过期了没人知道。</strong></p>
+<p>本课正文里的算式遵守同一条纪律。第 10 章的两个预算数：79,400 × 1.05 = 83,370；25,000 × 1.05 = 26,250；54,400 − 1,700 = 52,700；26,250 + 52,700 = 78,950；83,370 − 78,950 = 4,420；4,420 ÷ 83,370 = 5.3%。六式全部闭合，读者可以拿计算器逐式验。第 13 章的两个加权总分、第 14 章的抽样区间、第 17 章的两套结余，都按同样方式写。</p>
+<p>这套写法有三条硬要求：</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、可复算：注解解析契约与数据门禁</div>
+                <div class="compact"><p><strong>其一，一个数只出现一次推导。</strong> 同一个数在正文里出现三次，三次必须同源。若第一次是 4,420、第三次写成 4,400，读者会认为是两个数。</p>
+<p><strong>其二，假设必须写在数字旁边。</strong> &quot;变动成本率 58%&quot;&quot;折现率 5%&quot;&quot;费率 9,800 元/权重&quot;——这些不是事实，是设定。设定不写，数字就成了&quot;看起来像真的&quot;。</p>
+<p><strong>其三，边界声明不能省。</strong> 每章末尾那句&quot;本章全部数字为演算设定&quot;，不是免责套话，是让读者知道&quot;复算能对上，但不等于实测&quot;。<strong>可复算与真实是两件事，混为一谈，教材就变成了数据源。</strong></p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、可复算：注解解析契约与数据门禁</div>
+                <div class="compact"><p>平台对财务数据另设一道专项门禁，通称 E1，四条禁令：不落库可识别个人身份的财务信息；不落库未公开的机构财务数据；不以财务数据对机构与个人作评价排名；不以智能输出替代会计判断。四禁的适用范围包括教材编写、平台解析与教学应用的全部环节。<strong>这四条的意义不在于&quot;少写&quot;，在于把&quot;示例&quot;与&quot;实测&quot;从入口就分开</strong>——本章的所有数字之所以都标&quot;演算设定&quot;，正是这条门禁在写作层面的落地。</p>
+<p>可复算的写法有一条隐含要求：数据源要能被读者找到。本课的章规模数字来自单元层文件，读者打开那个文件就能核对；算式来自正文，读者拿计算器就能验。若数据源藏在某个不公开的表格里，可复算就成了「作者说能复算」，读者无法验证。<strong>可复算的前提是可追溯，追溯不到的数，写出来只是装饰。</strong></p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、可复算：注解解析契约与数据门禁</div>
+                <div class="compact"><p>「一个数只出现一次推导」这条纪律，执行起来比说起来难。同一个数在正文里往往要出现多次（在问题里、在分析里、在边界声明里），每次出现都要同源。若第一次是四位数、第三次少写一位，读者会以为是两个数，进而怀疑全部数字。规范做法是把关键数集中在一处推导，其余地方引用而不重算。<strong>数字的一致性，是正文可信度的第一道门槛。</strong></p>
+<p>假设必须写在数字旁边，这一条最容易被省略。变动成本率、折现率、费率、感染率，这些都不是事实，是设定。设定不写，数字就成了「看起来像真的」；设定写了，读者才知道这个结论在什么条件下成立。<strong>把假设写出来，是作者对自己结论的诚实。</strong></p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、三卡与智能辅助的边界</div>
+                <div class="compact dense"><p>平台给本课配了三张角色卡，分别对应主编、审稿人与智能审稿：主编卡定写作规格与裁量权（对审稿意见可采纳可不采纳，不采纳须说明理由）；审稿卡只读，产出四段式意见（条款、问题、改法、等级），逐条定位到章—节—小节—段；智能审稿卡做批量核查，覆盖引文、免责、边界段与数字可复算性。</p>
+<p>三卡的分工说明一件重要的事：<strong>质量不是一次写出来的，是被三种不同权限反复撞出来的。</strong> 主编能改不能自审，审稿能判不能改，智能审稿能查不能判。权限交叉而不重叠，才不会出现&quot;自己写、自己审、自己过&quot;。</p>
+<p>智能辅助在教学场景里的位置，要说清三层：</p>
+<p><strong>能做的：检索与比对。</strong> 找出某章缺了哪类内容、某两个数字前后不一致、某个术语在不同章的定义不同。这类工作机械、量大、易错，最适合交给机器。</p>
+<p><strong>能做的：生成初稿与题目。</strong> 但生成物必须被当作&quot;待核材料&quot;，不是&quot;成稿&quot;。一道题的选项、一个案例的数字，都要人工复核。</p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、三卡与智能辅助的边界</div>
+                <div class="compact"><p><strong>不能做的：替代会计判断。</strong> 一笔支出该资本化还是费用化、一个病例该编到哪个病组、一个病种该不该停——这些判断依赖具体情形与专业责任，机器给不出可追责的结论。<strong>E1 第四禁说的就是这件事。</strong></p>
+<p>三卡之外，还要有一道人工通读。门禁与智能审稿能查出形式问题，查不出「这一段是不是在凑字数」「这个例子是不是真的支撑论点」。人工通读不必逐字，但要读标题、读每节首句、读加粗判断句——三处连起来读，一章有没有立住，十分钟就能看出来。<strong>机器保证下限，人保证上限；两者缺一，课程就会变成「全部合格、无人想读」。</strong></p>
+<p>审稿意见要能被追溯。四段式意见逐条定位到章—节—段，作者采纳与否都留记录，不采纳的须说明理由。没有留痕的审稿，几轮之后就会变成「说过但没人记得」。<strong>审稿的价值，一半在意见本身，一半在意见被认真对待的过程。</strong></p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、三卡与智能辅助的边界</div>
+                <div class="compact"><p>数字人与虚拟仿真在这门课里的用途有限，也要说清。它们适合演示&quot;流程怎么走&quot;（一笔付款从申请到记账经过哪些节点、每个节点的责任人是谁），不适合演示&quot;判断怎么做&quot;——判断需要看完整的证据链与后果，而虚拟场景里的后果是设计出来的，不是发生的。</p>
+<p>三卡的产出物要留档，否则流程跑过也说不清。主编留改动记录与不采纳理由，审稿留四段式意见表，智能审稿留核查清单与命中项。留档的意义不只是追责，更是让下一轮修订知道「上次为什么这么改」——没有留档的修订，往往在同一处反复摇摆。<strong>流程的价值，一半在当次，一半在留下可查的痕迹。</strong></p>
+<p>智能辅助在课程维护里有几件很实在的活：查重复段落、查术语在不同章的定义是否一致、查算式两边的数是否对得上、查引文的书名篇名是否与正文一致。这些活机械、量大、人做容易漏，交给机器正合适。但它查不出「这段话有没有必要」，那要靠人读。<strong>把机器用在它擅长的地方，人才有空做它擅长的事。</strong></p></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、三卡与智能辅助的边界</div>
+                <div class="compact"><p>仿真在考核里只能作参考，不能作唯一依据。虚拟场景的结局是设计出来的，学生在里面做出的「正确选择」，可能只是猜中了设计者的意图。可行的用法是「仿真练操作、真实案例考判断」：流程性的内容用仿真练熟，判断性的内容用真实（脱敏）案例来考。<strong>用仿真考判断，考的是对设计者思路的揣摩，不是专业能力。</strong></p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、能力映射与学习评价</div>
+                <div class="compact"><p>平台把编写与把关中反复用到的做法固化成可复用的技能清单，本课对应 K01 至 K15，覆盖四组：编写与数据口径（K01—K05）、资金与合规（K06—K08）、工程实现（K09—K12）、治理与沉淀（K13—K15）。</p>
+<p>技能清单的价值是&quot;不必每次从头讲&quot;。它的风险是&quot;清单化之后只剩清单&quot;——把 K01 到 K15 逐条打勾，不等于内容真的过了一遍。<strong>判断技能有没有真跑，看它有没有留下可核的产物：一份差异清单、一张对照表、一次复算记录。</strong> 没有产物的&quot;已核查&quot;，等于没查。</p>
+<p>学习评价要回答三个问题，且三个问题的答案不能互相替代：</p>
+<p><strong>学懂了没有？</strong> 用能复算的题来测。给一组数，让学生算出保本量、算出两个方法的分歧、算出抽样区间。算不出来，说明概念没通；算得出来但说不出假设，说明只学了操作。</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、能力映射与学习评价</div>
+                <div class="compact dense"><p><strong>会不会用？</strong> 用一个&quot;信息不全&quot;的情境来测。真实的财务判断从来在信息不全时做出：数据只有半年、口径刚改过、政策下月生效。考题若把所有条件都给全，测的是算术，不是判断。</p>
+<p><strong>知不知道边界？</strong> 用&quot;这句话能不能说&quot;来测。比如&quot;某院内科亏损 312 万元&quot;这句话，缺什么？（缺分摊方法、缺期间、缺口径、缺是否含分摊固定成本。）能指出缺什么，才算懂了第 8 章。</p>
+<p>评价结果的使用有一条禁区，与第 13 章同源：<strong>不以财务指标对科室与个人作排名。</strong> 这条在平台层同样适用——E1 第三禁就是它的制度化表述。评价的目的是让学习者知道下一步补什么，不是分出高低。</p>
+<p>技能清单要有编号规则与产出物挂接。每条技能一个稳定编号，编号下写清「触发条件、动作、产出物」；产出物是这条技能跑过的证据，可以是清单、对照表、复算记录。编号稳定，跨章引用才不会乱；产出物挂接，清单才不会退化成口号。<strong>技能的可信度，取决于它能不能拿出东西来。</strong></p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、能力映射与学习评价</div>
+                <div class="compact"><p>评价要分阶段，反馈要及时。阶段测看的是「这一段学懂了没有」，结课测看的是「整门课串起来没有」，两者不能互相替代。反馈的时点比反馈的形式重要：错题当周回看，学生还记得当时的思路；隔一个月再看，只剩一个对错。可行的做法是每次阶段测后给一份「错在哪、回到哪一节」的短反馈，而不是只给分数。<strong>评价的作用是纠偏，纠偏要趁热。</strong></p>
+<p>评价结果要回流到编写侧。某道题错误率异常高，可能是题目本身有歧义，也可能是正文那一段没讲清；某章普遍得分低，可能是难度设置问题，也可能是前置知识没铺垫。规范做法是把每次评价的统计结果交回主编，由主编判断改题还是改正文。<strong>评价不只服务于学生，也服务于下一版正文。</strong> 把这条通道打开，评价就从「考学生」变成了「考课程」。最难处理的是学生说「看不懂」却说不清哪里看不懂，可行的办法是让他们标出读不下去的段落，而不是要求写出理由；理由可以后补，卡住的位置补不出来，标出来对修订就已经够用。</p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、能力映射与学习评价</div>
+                <div class="compact"><p>学习评价的题目要与正文同源。题目里的数、案例、结论，都应能在正文里找到出处；题目自己另造一套数，学生按正文算出来的结果就会和标准答案对不上。可行的做法是给每道题标注它对应的章节与小节，正文一改就触发题目复核。<strong>题目与正文脱节，考的是记忆，不是理解。</strong></p>
+<p>评价的反馈要落到「回到哪一节」，而不是只给对错。学生答错，往往不是不会算，是某一节没读透；反馈里指出该回看的小节，比给一个分数有用得多。可行的做法是把错题按知识点归类，同一类错得多，说明那一节需要重写或补例。<strong>反馈指向位置，学生才知道往哪走。</strong></p>
+<p>课程与平台的接口要能承受正文的演进。章节会增删、单元会调整、结论会修订，接口若写死在某一个版本上，正文一动就断链。规范做法是把「章—单元—产物」的对应关系做成可维护的映射，正文、代码、题目、产物同一次提交、同一个版本，任何一处改动都触发其余几处的复核。<strong>接口的寿命，取决于它是不是跟着正文一起维护。</strong></p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、能力映射与学习评价</div>
+                <div class="compact"><p>三张角色卡的分工要落到实处，不能停在名义上。主编能改不能自审、审稿能判不能改、智能审稿能查不能判，三条权限交叉而不重叠，才不会出现自己写、自己审、自己过的循环。可行做法是把每一次采纳与不采纳都留痕，让「谁在什么时候改了什么、为什么」可追溯。<strong>权限的意义不在分工本身，在它让每一处改动都有人负责。</strong></p>
+<p>技能清单要防止退化成打勾表。把 K01 到 K15 逐条打勾，不等于内容真的过了一遍；判断技能有没有真跑，看它有没有留下可核的产物——一份差异清单、一张对照表、一次复算记录。没有产物的「已核查」，等于没查。<strong>清单是路标，产物才是走过的证据。</strong></p>
+<p>学习评价还要防止「只考操作、不考判断」。给全条件的题测的是算术，信息不全的题才测判断；能算出结果但说不出假设的学生，只学了操作，没学会在真实情境里做取舍。可行的做法是每章至少配一道「信息不全」的题，让学生自己补条件、说假设。<strong>判断力不是算出来的，是在信息不全时练出来的。</strong></p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、能力映射与学习评价</div>
+                <div class="compact"><p>课程维护要有人对「上一版为什么这么改」负责。没有留档的修订，往往在同一处反复摇摆；有了留档，下一轮修订才知道哪些是深思熟虑、哪些是权宜之计。<strong>修订的价值，一半在当次，一半在留下可查的痕迹。</strong></p>
+<p>课程的目标要能被检验，而不是只能被宣称。「培养财务管理能力」无法检验，「能算出两个预算方法的分歧并说明该听谁的」可以检验。目标写得越可检验，正文与题目就越有方向。<strong>可检验的目标，才配得上可复算的正文。</strong></p>
+<p>章节之间的引用要能对得上。第 10 章说「预算是有约束力的资源安排」，第 18 章的术语表就要与此一致；前后不一致，读者会在两章之间反复困惑。可行的做法是统稿时专门做一遍交叉核对。<strong>课程的可信度，建立在章与章之间不打架。</strong></p>
+<p>平台的产物要与正文同步演进。正文改了数、换了例，题解、技能卡、章节产物都要跟着改；只改正文不改产物，学生照着产物操作就会对不上。<strong>产物是正文的影子，影子跟不上，人就迷路。</strong></p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、能力映射与学习评价</div>
+                <div class="compact"><p>写作的规格要能被新人接手，而不是只存在于老编辑的脑子里。体例、口径、引证要求，写成可执行的清单，新人照着就能写。规格藏在个人经验里，人一走，质量就断档。<strong>规格写下来，质量才留得住。</strong></p>
+<p>学习路径要给不同起点的读者留入口。零基础的与有经验的，读同一章的需求不同，正文要能分层——主线讲判断，旁注讲背景，延伸讲深化。<strong>一门课照顾不了所有人，但可以让不同的人各取所需。</strong></p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<p>最后补一句：门禁查得出越权，查不出判断——它能拦住不合规的操作，拦不住合规却不该做的决定。把制度的重量放在门禁上，会得到一个流程很干净、判断很粗糙的系统。</p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><ul><li><strong>平台能保证下限，保证不了上限。</strong> 引文、免责、边界段、篇幅四项可自动校验；&quot;这一章有没有讲清一个判断&quot;无法自动校验。把质量完全托付给门禁，得到的是&quot;全部合格、无人想读&quot;的课程。</li><li><strong>可复算的写法牺牲了一部分可读性。</strong> 每章都要摆算式、标设定、写复算链条，读起来不如叙述流畅。这个代价必须付——不可复算的数字，在教材里就是装饰。</li><li><strong>术语 id 化会增加编写成本。</strong> 同一个词在不同章要反复核对定义，写作速度会下降。收益在读者侧：他不会在第三章和第十三章遇到两个&quot;结余&quot;。</li><li><strong>技能清单会自我膨胀。</strong> 每遇到一个问题就新增一条技能，清单会从 15 条长到 50 条，然后没人用。定期合并与退役，比不断新增更重要。</li><li><strong>智能辅助的边界会随能力提升而后移，但不会消失。</strong> 今天的模型能做的是检索与初稿，明天可能能做归因与建议，但&quot;谁对这个判断负责&quot;这个问题不会因为模型变强而消失。</li><li>**课程与教材的对应关系需要维护。</li></ul></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><p>** 教材改版、单元增删、章序调整，都会让「章—单元」的对应失效。这张对应表若不维护，读者按章找单元就会找不到，平台按单元溯源也会断链。维护成本不高，但必须有人负责。</p>
+<ul><li><strong>平台门禁的口径会反过来塑造写作。</strong> 篇幅下限会诱导凑字，引文校验会诱导堆引文，边界段校验会诱导写套话。这不是门禁的错，是「只校验形式」的必然结果；对策是让门禁与人工评审并行，形式过关之后仍要有人读一遍。</li><li><strong>题库要与正文同步更新。</strong> 正文改了数、换了例、调了结论，题目的答案就要跟着改，否则学生按正文算出来的结果与标准答案不一致。题目与正文的绑定关系要写进版本管理，正文一改就触发题目复核。</li><li><strong>课程正文与平台产物要一起版本化。</strong> 正文改了，题解、技能卡、章节产物都要跟着改；只改正文不改产物，学生照着产物操作就会对不上。可行的做法是把「章」当作版本单位：正文、代码、题目、产物同一次提交、同一个版本号，任何一处改动都触发其余三处的复核。不这样做，版本号就只是装饰；</li></ul></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><p>一旦出现分歧，谁也说不清学生手上拿的是哪一版，返修时只能凭记忆重来。版本化的成本很小，混乱的成本很大；等到要追溯「上一版是怎么写的」时，差别就显出来了，那时再想补，已经找不到原始记录了。</p>
+<ul><li><strong>本章数字来自仓内真源，非演算设定。</strong> 18 章、198 单元、300,568 汉字、每单元 1,518 字（300,568 ÷ 198 ≈ 1,518.0）、每章 11 单元、章汉字区间 15,422—17,712、极差 2,290 字（14.8%）、平台篇幅下限 1,500 汉字、本课自定下限 2,500 汉字，均由 <code>standards/23-yiyuan-kuaiji-caiwu/units.json</code> 与课程审计脚本现算得出；本章其余举例（4,420 万元等）引自第 10—17 章，其设定与复算链条见各章。</li></ul></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><p><strong>免责声明：</strong> 本章讨论课程正文与教学平台的对接契约、门禁与能力映射，属课程建设与教学管理内容，不构成技术方案、数据合规结论或评价制度；实际平台建设与数据使用须依网络安全与数据安全法律法规、个人信息保护规定、卫生健康行业信息化标准及本单位制度执行，涉及财务数据对外提供的另须履行审批程序。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

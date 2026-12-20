@@ -1,7 +1,7 @@
 {
   "chapter": "08-pifu-jibing",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 31,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -11,26 +11,151 @@
     {
       "n": 2,
       "segment": 2,
-      "chars": 48
+      "chars": 34
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 137
+      "chars": 132
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 186
+      "chars": 179
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 122
+      "chars": 70
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 514
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 417
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 362
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 401
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 94
+    },
+    {
+      "n": 11,
       "segment": 6,
+      "chars": 327
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 333
+    },
+    {
+      "n": 13,
+      "segment": 6,
+      "chars": 414
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 75
+    },
+    {
+      "n": 15,
+      "segment": 7,
+      "chars": 365
+    },
+    {
+      "n": 16,
+      "segment": 7,
+      "chars": 315
+    },
+    {
+      "n": 17,
+      "segment": 7,
+      "chars": 355
+    },
+    {
+      "n": 18,
+      "segment": 7,
+      "chars": 406
+    },
+    {
+      "n": 19,
+      "segment": 7,
+      "chars": 323
+    },
+    {
+      "n": 20,
+      "segment": 8,
+      "chars": 368
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 369
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 380
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 407
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 408
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 401
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 361
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 271
+    },
+    {
+      "n": 28,
+      "segment": 10,
+      "chars": 40
+    },
+    {
+      "n": 29,
+      "segment": 10,
+      "chars": 462
+    },
+    {
+      "n": 30,
+      "segment": 10,
+      "chars": 74
+    },
+    {
+      "n": 31,
+      "segment": 11,
       "chars": 52
     }
   ]

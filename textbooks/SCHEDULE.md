@@ -1,7 +1,7 @@
 # 院系内课程教学进度（[textbooks] 教材 × [curriculum] 排课）
 
 > 本文件由 `node scripts/build_textbook_board.js` 生成，**勿手改**。
-> 生成日期 2026-12-12 · 口径：18 教学周（16 讲授 + 1 复习 + 1 考核）· 周学时 = 学时 ÷ 18。
+> 生成日期 2026-12-20 · 口径：18 教学周（16 讲授 + 1 复习 + 1 考核）· 周学时 = 学时 ÷ 18。
 
 ## 排课规则（先立规则，再排表）
 
@@ -41,7 +41,7 @@
 
 聚焦：理法方药的内核：基础理论、经典、临床各科
 
-学时覆盖：底本 87.7% → 含外源/手册 100% · 章 311（底本 277 + 外源 0）· 正文 1016.7 万 · 占用学期 1–10 · 峰值周学时 14（第 5 学期）
+学时覆盖：底本 87.7% → 含外源/手册 100% · 章 311（底本 277 + 外源 0）· 正文 1018.1 万 · 占用学期 1–10 · 峰值周学时 14（第 5 学期）
 
 | 学期 | 序 | 课程 | 类型 | 学时 | 周学时 | 周次 | 先修 | 链深 | 章/周 | 教材章 | 教材状态 |
 |------|----|------|------|------|--------|------|------|------|-------|--------|----------|
@@ -444,7 +444,7 @@
 | 中医基础理论 `01-zhongyi/01-zhongyi-jichu-lilun` | `meta-disk-mismatch`, `registry-disk-chapters` | 源表 12 章 → 磁盘 13 章（+1）；meta 12 章 ≠ 磁盘 13 章 |
 | 医古文 `01-zhongyi/02-yi-gu-wen` | `registry-meta-chars` | 源表 172,023 字 → meta 169,340 字（-2,683） |
 | 中国医学史 `01-zhongyi/03-zhongguo-yixue-shi` | `registry-meta-chars` | 源表 113,628 字 → meta 132,319 字（+18,691） |
-| 中医诊断学 `01-zhongyi/05-zhongyi-zhen-duan-xue` | `chapters-short`, `meta-disk-mismatch`, `registry-disk-chapters` | 源表 14 章 → 磁盘 6 章（-8）；教材 6 章 < 教学计划 12 章；meta 14 章 ≠ 磁盘 6 章 |
+| 中医诊断学 `01-zhongyi/05-zhongyi-zhen-duan-xue` | `chapters-short`, `registry-disk-chapters`, `registry-meta-chars` | 源表 14 章 → 磁盘 6 章（-8）；源表 27,465 字 → meta 200,813 字（+173,348）；教材 6 章 < 教学计划 12 章 |
 | 内经选读 `01-zhongyi/06-neijing-xuandu` | `registry-meta-chars` | 源表 214,136 字 → meta 268,243 字（+54,107） |
 | 伤寒论 `01-zhongyi/07-shanghanlun` | `registry-disk-chapters`, `registry-meta-chars` | 源表 10 章 → 磁盘 12 章（+2）；源表 118,973 字 → meta 124,942 字（+5,969） |
 | 温病学 `01-zhongyi/09-wenbing-xue` | `registry-meta-chars` | 源表 231,982 字 → meta 227,917 字（-4,065） |

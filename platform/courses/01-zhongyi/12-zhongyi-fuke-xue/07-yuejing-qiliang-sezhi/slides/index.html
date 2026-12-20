@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 7 章 · 月经病（一）：期、量、时间的三种异常 · 幻灯片</title>
+<title>第 7 章 · 八个病名，其实只动了四栏里的两个 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,31 +59,225 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 7 章 · 月经病（一）：期、量、时间的三种异常</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 7 章 · 八个病名，其实只动了四栏里的两个</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「经水不利，少腹满痛」——教材·第7章·7.7.1（《金匮要略·妇人杂病脉证并治》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「先期而来多者，火热而水有余也；先期而来少者，火热而水不足也。」——《傅青主女科·调经》（教材·第 7 章·7.1.1 引）</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章八个病证，学生背得下名字，却常在同一张处方上犯错：<strong>先期与过多同治、后期与过少同治</strong>。教材的区分其实极清楚——先期/后期管「节律」，过多/过少管「量」，经期延长管「行经时间」，经间期出血管「时点」，痛经管「疼痛」。五个维度各管一件事，互相可以并存（先期＋过多、后期＋过少），也可以单独出现。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章 40 单元 31,433 汉字里，「病机」493 次与「证候表现」494 次几乎相等，是本书唯一一章两项持平；四个观察面则<strong>胞宫居首</strong>（胞宫 112、肾 109、冲任 99、肝脾 52），胞宫首次超过肾。复算：按 <code>units.json</code> 第 7 章各单元 <code>prose</code> 与 <code>views</code>／<code>levels</code> 词表计数。这两个「第一次」指向同一件事：月经病是<strong>执行层</strong>的病——四栏本身就是胞宫的输出，所以表现与机理同权，胞宫与肾同重。若把八个病名当八个独立单元背，会背出八套判据；按栏目看，八个病名只是「期」与「量」两次位移的组合。（三组＝病机／病因／证候表现；四个观察面＝肾／肝脾／冲任／胞宫）</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（同一个「月经不调」的主诉，可能落在五个维度中的任意一个，问错一栏就辨错证）+ 知识积累（本章 40 单元、31,433 字，<strong>证候表现 494</strong> 居三辨首位、<strong>胞宫 112</strong> 居四位面首位——它是全课程唯一「胞宫」居首的理论章，因为期量色质最终都落在胞宫的藏泻上；引书 24 部 69 次）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（同一个「量多」，色淡质稀与色深质稠分属气虚与血热，两栏不定则治法相反）＋知识积累（八个病名的门槛、鉴别与主方分散在《丹溪心法》《景岳全书·妇人规》《傅青主女科》《医宗金鉴》四部，各自成篇，不并表则无法互校）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/07-yuejing-qiliang-sezhi
-node code/main.js
-node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、四栏里的两次位移</div>
+                <div class="compact"><p>八个病名，动的是四栏中的两栏：<strong>期</strong>与<strong>量</strong>。期有三态（先期、后期、先后无定期），量有两态（过多、过少），质与色的异常本身不独立成病，只作辨虚实的判据；另有两个病不在四栏之内——痛经是「痛」，经间期出血是「非时之血」。</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、四栏里的两次位移</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>病名</th><th>动的栏</th><th>门槛（教材原值）</th><th>病机主纲</th></tr></thead><tbody><tr><td>月经先期</td><td>期</td><td>提前 7 日以上，连续两个周期</td><td>冲任不固，经血失约：气虚或血热</td></tr><tr><td>月经后期</td><td>期</td><td>延后 7 日以上，连续两个周期</td><td>血海不能按时满溢，或冲任阻滞：虚与滞</td></tr><tr><td>先后无定期</td><td>期</td><td>时前时后 7 日以上，连续三个周期</td><td>肝郁、肾虚（肝为肾之子，肝郁则肾亦郁）</td></tr><tr><td>月经过多</td><td>量</td><td>一次超过 80 毫升，连续两个周期</td><td>气虚不摄、血热迫血、血瘀不归经</td></tr><tr><td>月经过少</td><td>量</td><td>一次少于 20 毫升，或经期不足 2 日</td><td>精血不足（肾虚、血虚）或经隧不畅（瘀、痰）</td></tr><tr><td>经期延长</td><td>期（经期）</td><td>行经超过 7 日，甚则淋漓半月</td><td>气虚不摄、虚热迫血、瘀阻血不归经</td></tr><tr><td>痛经</td><td>不属四栏</td><td>经期或前后周期性小腹疼痛，连续两个周期</td><td>不通则痛（实）与不荣则痛（虚）</td></tr><tr><td>经间期出血</td><td>不属四栏</td><td>两次月经之间周期性少量出血，连续两个周期</td><td>氤氲之时阳气内动，损及冲任</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、四栏里的两次位移</div>
+                <div class="compact"><p>一个门槛要单独记住：<strong>「连续两个周期」是四栏类病名的共同前提</strong>（无定期要求三个）。偶发一次不算病——教材在每一病的概述里都写了这句，它是把生理波动挡在诊断之外的唯一闸门。</p></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、八个病的判据与主方</div>
+                <div class="compact"><p>八个病都用同一套辨法：先看两栏定方向，再看舌脉与兼症定虚实，最后落到一个「证—法—方」三元组。下表是本章的浓缩，方名为坐标。</p>
+<div class="table-wrap"><table><thead><tr><th>病</th><th>主证一</th><th>主证二</th><th>主证三</th><th>鉴别要点</th></tr></thead><tbody><tr><td>先期</td><td>气虚（量多色淡质稀、气短舌淡）→ 补中益气汤／肾气虚固阴煎</td><td>阳盛血热（量多色深红质稠、舌红脉数）→ 清经散</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、八个病的判据与主方</div>
+                <div class="compact dense"><p>阴虚血热→两地汤 | 与经间期出血、崩漏鉴别 |</p>
+<p>| 后期 | 肾虚（量少色淡暗、腰酸耳鸣）→ 补肾益精 | 血虚（量少色淡红、面白心悸）→ 补血养营 | 血寒实（冷痛拒按得热减）／血寒虚（隐痛喜按）／气滞／痰湿 | <strong>育龄期先排妊娠</strong> |</p>
+<p>| 无定期 | 肝郁（量或多或少、色紫红有块、乳胀脉弦）→ 定经汤 | 肾虚（量少色淡暗、腰酸）→ 补肾 | 肝郁肾虚并见 | 与青春期、围绝经期生理波动鉴别 |</p>
+<p>| 过多 | 气虚（色淡质稀、小腹空坠）→ 举元煎 | 血热（色深红质稠）→ 保阴煎 | 血瘀（色紫暗有块、块下痛减）→ 失笑散 | 与癥瘕所致量多鉴别 |</p>
+<p>| 过少 | 肾虚（色淡暗质稀、腰酸）→ 补肾益精 | 血虚（色淡红质稀、唇甲淡）→ 养血益气 | 血瘀（紫暗有块刺痛）／痰湿（黏腻形肥） | 与激经、闭经鉴别 |</p>
+<p>| 经期延长 | 气虚（量多色淡质稀）→ 益气摄血 | 虚热（量少色鲜红质稠、手足心热）→ 滋阴清热 | 血瘀（紫暗有块、块下痛减）→ 化瘀固冲 | 与崩漏之「漏」鉴别 |</p>
+<p>| 痛经 | 气滞血瘀（胀痛刺痛、经前经初痛、经通痛减） | 寒凝血瘀（冷痛得温减、脉沉紧）→ 少腹逐瘀汤 | 湿热（灼痛拒按、带下黄稠）／气血虚（经后隐痛喜按） | 原发与继发之分 |</p>
+<p>| 经间期出血 | 肾阴虚（量少色鲜红质稠、腰酸耳鸣） | 湿热（色深红黏腻、带下黄、口苦） | 血瘀（紫暗有块、刺痛） | 与先期、赤带、宫颈出血鉴别 |</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、八个病的判据与主方</div>
+                <div class="compact"><p>三条贯穿全章的分辨法，比记方有用。</p>
+<p><strong>其一，先期的「多寡」比「热」更能分虚实。</strong> 傅青主那一句是本章的钥匙：先期而来<strong>多</strong>是「水有余」（实热），先期而来<strong>少</strong>是「水不足」（虚热）。同一个「提前」，量的多寡把虚实分开，所以先期不能只看期。</p>
+<p><strong>其二，后期的鉴别第一位不是辨证，是排妊娠。</strong> 教材明写：育龄期月经延后，首先须排除妊娠，结合早孕反应、尿妊娠试验与超声。这一条排在所有辨证之前。</p>
+<p><strong>其三，痛经辨的是「时间与性质」的交叉。</strong> 痛在经前或经初、经通痛减属实证（气滞血瘀）；痛在经后、血去而痛不止属虚证（气血虚、肾虚）。教材引《景岳全书·妇人规》的正是这一对。<strong>部位再加一层</strong>：正中属胞宫，两侧连胸胁乳房属肝经，痛引腰骶属肾。</p></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、成组判据与必转红线【教学设定】</div>
+                <div class="compact"><p>单栏不定证，成组才定。下表为本章教学设定。</p>
+<div class="table-wrap"><table><thead><tr><th>判为</th><th>成立需</th><th>不成立</th></tr></thead><tbody><tr><td>气虚（先期／过多／延长）</td><td>量多＋色淡质稀＋气短乏力舌淡</td><td>只有期提前</td></tr><tr><td>血热（先期／过多）</td><td>量多＋色深红质稠＋舌红脉数</td><td>只有色红而量少（多为虚热）</td></tr><tr><td>血瘀（过多／延长／痛经）</td><td>色紫暗有块＋块下痛减＋舌紫黯脉涩</td><td>只有血块而无痛减</td></tr><tr><td>寒凝（后期／痛经）</td><td>冷痛得温减＋畏寒肢冷＋脉沉紧</td><td>只有怕冷</td></tr><tr><td>肾虚（后期／过少／无定期）</td><td>量少色淡暗＋腰膝酸软＋头晕耳鸣</td><td>只有腰酸</td></tr><tr><td>痰湿（后期／过少）</td><td>形肥＋质黏腻＋胸闷痰多苔白腻</td><td>只有肥胖</td></tr></tbody></table></div>
+<p><strong>必转红线【教学设定】</strong>——识别即转，转诊先于调经：</p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、成组判据与必转红线【教学设定】</div>
+                <div class="compact"><ol><li>育龄期月经延后，未排除妊娠——先做妊娠试验。</li><li>停经后突发下腹剧痛、阴道流血、肛门坠胀（异位妊娠）。</li><li>经量突然暴增，或出血致头晕心悸、面白、血红蛋白明显下降。</li><li>围绝经期经期延长、淋漓不净（须排子宫内膜病变）。</li><li>痛经逐月加重、非经期亦痛、伴不孕或性交痛（须排内膜异位症、腺肌病）。</li><li>经间期出血伴接触性出血（须排宫颈病变）。</li><li>经量进行性增多伴子宫增大或包块（须排肌瘤、腺肌病）。</li><li>初潮后闭经或原发性痛经进行性加重伴发育异常。</li></ol>
+<p>八条的共同点：<strong>它们都要求先「看」，而不是先「调」。</strong> 调经是所有选项里最慢的一个，红线的作用是把它从第一位挪到最后一位。</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>八个病的治法可归为三组动作：<strong>固冲</strong>（气虚、血热、虚热——把「约束」修回来）、<strong>通滞</strong>（气滞、血瘀、寒凝、痰湿——把「通道」打开）、<strong>补源</strong>（肾虚、血虚——把「蓄积」补足）。教材对每组都给了方向性约束：清热不可过用苦寒（伤脾阳、凝经血），补气不可过用升提温燥（助火动血），行经期慎用寒凉收敛（留瘀）。这三条约束比方名重要，因为它们说明每组动作自带代价。</p>
+<p>调周与治病要合起来用：经后期滋肾填精、经间期补肾助阳促转化、经前期按虚实预培其损（气虚温肾固冲、血热清热凉血）、行经期活血调经因势利导。<strong>「经前勿补，经后勿攻」</strong>是教材引的旧戒，它管的是方向，不是禁令。</p>
+<p>七栏记录，把「两栏＋证型」压成一行：</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>字段</th><th>记什么</th><th>例</th></tr></thead><tbody><tr><td>动了几栏</td><td>期／量／期与量</td><td>期（提前）</td></tr><tr><td>两栏取值</td><td>期与量各一句，加色质</td><td>提前 9 日；量多；色深红；质稠</td></tr><tr><td>兼症</td><td>痛的性质时间部位、乳胀、腰酸</td><td>经前乳胀、口苦</td></tr><tr><td>证型</td><td>虚实与病位</td><td>肝郁血热（实）</td></tr><tr><td>段位</td><td>周期的第几天、哪一段</td><td>经前 5 天</td></tr><tr><td>红线筛查</td><td>八条逐条打勾</td><td>妊娠试验阴性，余阴性</td></tr><tr><td>转诊</td><td>转与不转</td><td>不转</td></tr></tbody></table></div>
+<p><strong>四种失效模式。</strong></p>
+<p><strong>一、把生理当病理。</strong> 初潮后一两年周期不规律、围绝经期周期渐乱、偶发一次提前或延后、经间期少量出血一次即止——教材对每一病都写了「偶见者不作病论」。误治的代价是给生理波动用药。</p>
+<p><strong>二、周期不分期。</strong> 同一个活血，行经期是「因势利导」，经后期是「耗血」；同一个清热，经前用是「预培其损」，行经期用是「留瘀」。本章八病全部要求按段位调整方向。</p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p><strong>三、以调经代替查因。</strong> 这是本章最贵的一条，因为有四个「调经也见效」的陷阱：宫腔粘连（过少）、内膜异位与腺肌病（痛经、过多）、内膜息肉（延长、经间期出血）、甲状腺与凝血问题（过多、延长）。它们都能被调经改善一点，于是被反复调经。检查办法：记录里有没有「已排除」。</p>
+<p><strong>四、延误转诊。</strong> 把红线写成「先调两个周期看看」。本章红线里第 2、3、4、5 条延误的代价最大——异位妊娠、失血、内膜病变、内膜异位，都属「越早越简单」。</p>
+<h3 id="八个病的-时点判据-经前-经期-经后各看什么">八个病的「时点判据」：经前、经期、经后各看什么</h3>
+<p>八个病名里，期与量的异常只在行经前后才看得出来；痛经与经间期出血更是完全由时点定义。所以本章真正的辨法是「按时点读栏」，不是「按栏套病」。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>时点</th><th>该看什么</th><th>指向</th></tr></thead><tbody><tr><td>经前</td><td>乳胀、烦躁、头痛、浮肿、腹痛的性质</td><td>肝郁、气滞、阴虚阳亢、脾虚</td></tr><tr><td>经初（第 1～2 天）</td><td>腹痛的性质、量的多少、色质的初相</td><td>寒凝、气滞、血瘀；量多属实热或气虚</td></tr><tr><td>经中（第 3～5 天）</td><td>量的高峰、有无血块、块下痛减</td><td>血瘀、气虚不摄</td></tr><tr><td>经后</td><td>是否淋漓、有无隐痛、色质转淡</td><td>血虚、肾虚、余瘀未净</td></tr><tr><td>经间期</td><td>有无出血、带下性状</td><td>阴虚、湿热、血瘀；氤氲之候</td></tr></tbody></table></div>
+<p>这张表最有用的一行是「经初」。教材把痛经的实证都放在经前与经初，把虚证放在经后，正是因为「经通痛减」这个时点特征比疼痛强度更能定性。<strong>疼痛的时点，是八个病里最便宜也最可靠的一条判据。</strong></p>
+<p>时点还决定「哪一栏该问两遍」。量在经初与经中各问一遍，能分出「先多后少」与「先少后多」；色在经初与经末各问一遍，能分出「由深转淡」（常）与「全程淡」（虚）。<strong>单次问一栏，问出的是快照；分时点问同一栏，问出的是过程。</strong></p>
+<h3 id="两栏法与四栏法的分工">两栏法与四栏法的分工</h3></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>本章既说「八个病只动两栏（期与量）」，又说「四栏合参」，两者不矛盾，是分工：<strong>两栏定病名，四栏定病性。</strong></p>
+<p>期与量的异常决定「是不是这个病、够不够门槛」；色与质不独立成病，却决定「这个病是虚是实、是寒是热」。同一个「月经过多」，色淡质稀与色深质稠分属气虚与血热，方向相反。<strong>两栏回答「叫什么」，四栏回答「是什么」。</strong></p>
+<div class="table-wrap"><table><thead><tr><th>问题</th><th>用几栏</th><th>产出</th></tr></thead><tbody><tr><td>够不够门槛、叫什么病</td><td>两栏（期、量）</td><td>病名</td></tr><tr><td>虚还是实、寒还是热</td><td>四栏合参</td><td>病性</td></tr><tr><td>病位在哪</td><td>四栏＋兼症＋舌脉</td><td>病位</td></tr><tr><td>该怎么动</td><td>前三条＋段位</td><td>法</td></tr></tbody></table></div>
+<p>分工的用处是顺序：先两栏定名，再四栏定性，最后合起来定法。反过来，先四栏定性再回头找病名，容易把「量少色淡质稀」直接定成「血虚」，而漏掉「够不够连续两个周期」这个门槛。</p>
+<h3 id="痛经与经间期出血为什么必须单列">痛经与经间期出血为什么必须单列</h3></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>八个病里，六个动的是期与量，两个不在四栏之内：痛经是「痛」，经间期出血是「非时之血」。它们必须单列，因为四栏筛会把它们整个跳过。</p>
+<p>痛经的判据是三组交叉：<strong>时间</strong>（经前经初属实、经后属虚）、<strong>性质</strong>（胀痛属气滞、刺痛属血瘀、冷痛属寒、灼痛属热、隐痛喜按属虚）、<strong>部位</strong>（正中属胞宫、两侧连胁属肝、痛引腰骶属肾）。三组结论冲突时，先信时间，再信性质，最后看部位——时间最难伪装。</p>
+<p>经间期出血的判据是「时点＋量少＋连续」：出血落在两次月经之间、量少、连续两个周期以上。它的鉴别对象是经期延长（出血在行经期内）与赤带（血混在带下里）。教材把它归入月经病而不归带下，是因为它的根在「氤氲之时阳气内动、损及冲任」，不在任带之液。</p>
+<div class="table-wrap"><table><thead><tr><th>病</th><th>不属于四栏的原因</th><th>它的判据入口</th></tr></thead><tbody><tr><td>痛经</td><td>四栏是期量色质，痛不在其中</td><td>时间×性质×部位</td></tr><tr><td>经间期出血</td><td>发生在「非经期」</td><td>时点＋量少＋连续</td></tr></tbody></table></div>
+<h3 id="治法层次-固冲-通滞-补源的三档">治法层次：固冲、通滞、补源的三档</h3></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>八个病的治法可归为三组动作：<strong>固冲</strong>（把约束修回来）、<strong>通滞</strong>（把通道打开）、<strong>补源</strong>（把蓄积补足）。三组各有三档力度，档位由病程与体质决定。</p>
+<div class="table-wrap"><table><thead><tr><th>组</th><th>适用于</th><th>轻档</th><th>中档</th><th>重档</th></tr></thead><tbody><tr><td>固冲</td><td>气虚、血热、虚热</td><td>益气摄血、养阴清热，缓图</td><td>固冲止血，按期复诊</td><td>暴崩时固气摄血，中病即止</td></tr><tr><td>通滞</td><td>气滞、血瘀、寒凝、痰湿</td><td>理气行滞、温和通经</td><td>活血化瘀、温经散寒</td><td>破血逐瘀，仅限实证体盛</td></tr><tr><td>补源</td><td>肾虚、血虚</td><td>养血、补肾，缓补</td><td>填精养血，按段调周</td><td>大补气血，仅限虚甚</td></tr></tbody></table></div>
+<p>【教学设定】三档的边界同样不在药量，在「撤的条件」。固冲的重档写「血止即转澄源」；通滞的重档写「瘀去痛减即减破血」；补源的重档写「虚象改善即转平补」。<strong>没有撤的档位，不是档位，是习惯。</strong></p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>三条方向性约束教材反复写：清热不可过用苦寒（伤脾阳、凝经血），补气不可过用升提温燥（助火动血），行经期慎用寒凉收敛（留瘀）。三条约束说明每组动作自带代价，档位越高，代价越大。</p>
+<h3 id="妊娠禁忌在这八个病里的位置">妊娠禁忌在这八个病里的位置</h3>
+<p>八个病都在非孕期，但它们与妊娠只隔一步：育龄期月经延后、量少、淋漓，都可能是妊娠的早期表现。所以妊娠禁忌在本章不是「另一章的事」，而是「每一步之前都要过的一道门」。</p>
+<div class="table-wrap"><table><thead><tr><th>情形</th><th>先做什么</th><th>为什么</th></tr></thead><tbody><tr><td>育龄期延后</td><td>妊娠试验＋超声</td><td>排除妊娠之前不谈「后期」</td></tr><tr><td>淋漓不净</td><td>妊娠试验</td><td>「漏」可能是异位妊娠或先兆流产</td></tr><tr><td>量少而闭</td><td>妊娠试验</td><td>「过少」可能是早孕的少量出血</td></tr><tr><td>痛经剧烈</td><td>妊娠试验</td><td>异位妊娠可表现为「痛经样」腹痛</td></tr></tbody></table></div>
+<p>【教学设定】四行的共同动作是「先做妊娠试验」，而不是「先辨证」。这不是把中医让位给检查，而是把「妊娠」从「可能的兼症」提到「必须先排除的前提」。教材在月经后期一节明写育龄期首先排除妊娠，理由正在此。</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><h3 id="转诊红线的-时间敏感-排序">转诊红线的「时间敏感」排序</h3>
+<p>八条红线不是同等紧急，按时间敏感度可以排成三档。</p>
+<div class="table-wrap"><table><thead><tr><th>档</th><th>红线</th><th>时间窗</th></tr></thead><tbody><tr><td>分钟级</td><td>停经后剧痛＋流血（异位妊娠）、暴崩致晕厥</td><td>立即</td></tr><tr><td>小时级</td><td>出血致头晕心悸、血红蛋白明显下降</td><td>当日</td></tr><tr><td>择期级</td><td>围绝经期淋漓不净、痛经逐月加重、经量进行性增多伴包块</td><td>近期安排检查</td></tr></tbody></table></div>
+<p>排序的用处是「先做哪一个」。同一个人同时有几条可疑时，先做分钟级；分钟级排除后再做小时级；择期级可以安排，但不能拖成「下次再说」。<strong>红线的价值不在列全，在排序。</strong></p>
+<h3 id="合成案例-四句主诉-四个时点">合成案例：四句主诉、四个时点</h3>
+<p>（合成）一名二十九岁女性，周期二十三天、量少、色红质稠、手足心热。两栏定名为「先期」，四栏定性为「虚热」（量少提示水不足），与「量多属实热」分开；治法取固冲的轻档，段位在经前。</p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>（合成）一名二十四岁女性，经前乳胀、经初小腹刺痛拒按、块下痛减、舌紫暗。两栏可能正常（期量未必异常），单列为「痛经」；判据按时间（经前经初）与性质（刺痛、块下痛减）定为气滞血瘀，取通滞的中档。</p>
+<p>（合成）一名三十一岁女性，两次月经之间少量出血、色鲜红、腰酸、连续三个周期。单列为「经间期出血」；判据时点吻合、量少、连续，病性偏阴虚，取固冲轻档，并先排宫颈病变。</p>
+<p>（合成）一名四十七岁女性，经期延长至十日、淋漓不净、量时多时少。两栏定名「经期延长」，但年龄提示红线：围绝经期经期延长须排内膜病变，先查因，再谈固冲。</p>
+<p>四例的共同点：<strong>先按时点定名，再按四栏定性，最后过红线。</strong> 三步的顺序决定「先做什么」，而不是「先想什么」。</p>
+<h3 id="八个病的-就近鉴别-矩阵">八个病的「就近鉴别」矩阵</h3>
+<p>八个病常有交叉，最容易混的是「相邻的两个」。下表只列最容易混的几对，每对给一条分界。</p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>易混的一对</th><th>分界</th></tr></thead><tbody><tr><td>先期 vs 经间期出血</td><td>出血是否落在行经期内；经间期出血在两次月经之间</td></tr><tr><td>后期 vs 闭经</td><td>停闭是否超过六个月（或三个周期）；六个周期以内的延后仍属后期</td></tr><tr><td>过多 vs 经期延长</td><td>量多而经期正常属过多；量不多而天数超七属延长；两者并见则并称</td></tr><tr><td>过少 vs 后期</td><td>量少于常而周期正常属过少；周期延后而量正常属后期</td></tr><tr><td>痛经 vs 妇人腹痛</td><td>是否随周期反复、经净自止；不随周期者属妇人腹痛</td></tr><tr><td>经间期出血 vs 赤带</td><td>血是独立流出还是混在带下里</td></tr><tr><td>经期延长 vs 崩漏之漏</td><td>出血是否在行经期内启动；崩漏的漏无固定周期</td></tr></tbody></table></div>
+<p>矩阵的用法是「先排相邻，再定病名」。教材在每一病的鉴别里都写「与某某鉴别」，不是客套，是因为误诊多半发生在相邻的两个之间——它们共享大半判据，只差一条。</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>一条分界</th><th>为什么它够用</th></tr></thead><tbody><tr><td>在不在行经期内</td><td>时点最客观，不依赖描述</td></tr><tr><td>有没有超过六个月</td><td>门槛是硬的，不靠感觉</td></tr><tr><td>随不随周期</td><td>周期性是定义性的</td></tr><tr><td>血与带是否分开</td><td>可肉眼观察</td></tr></tbody></table></div>
+<p>四条的共性：<strong>分界都落在「时点」或「可观察」上，不落在「程度」上。</strong> 程度最不可靠，时点与可观察项最可靠；鉴别判据优先选后者。</p>
+<h3 id="经前勿补-经后勿攻-怎么读">「经前勿补、经后勿攻」怎么读</h3>
+<p>教材引的这句旧戒，常被读成禁令。正确的读法是「方向提示」：经前气血壅盛、阳气渐旺，过补易助滞；经后血海空虚、阴血不足，过攻易伤正。它说的是「别过量」，不是「一概不许」。</p>
+<div class="table-wrap"><table><thead><tr><th>读法</th><th>后果</th></tr></thead><tbody><tr><td>当成禁令：经前一律不补</td><td>气血虚者在经前失去预培其损的窗口</td></tr><tr><td>当成禁令：经后一律不攻</td><td>余瘀未净者失去因势利导的时机</td></tr><tr><td>当成方向：经前补而勿滞、经后攻而勿峻</td><td>与调周四段一致</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>这一条与「按段换挡」是同一件事的两种说法：<strong>经前勿补，说的是「补要补得动」；经后勿攻，说的是「攻要攻得轻」。</strong> 落在档位上，就是经前用补源的轻中档、经后用通滞的轻档；落在撤的条件上，就是「经前补至经行即减」「经后攻至瘀去即止」。</p>
+<p>它还有一层常被忽略的用法：这句话是「预培其损」的依据。教材在滑胎、痛经、先期等病里都写「经前预培」，正是把「经前勿补」读成「经前要补得对」，而不是「经前不补」。</p>
+<h3 id="合成案例-三次-相邻误判">合成案例：三次「相邻误判」</h3>
+<p>（合成）一名二十八岁女性，两次月经中间出血三日、量少。初判「先期」，核对时点后发现出血不在行经期内，改判「经间期出血」；分界只有一条——在不在行经期内。</p>
+<p>（合成）一名三十三岁女性，月经四十至五十日一行、量中。初判「闭经」，核对门槛后发现未超过六个月，仍属「后期」；处理是调周与观察，不是按闭经攻通。</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>（合成）一名三十六岁女性，经量多、经期十日。初判「月经过多」，核对后发现天数超七，属「经期延长」；两者并见时并称，治法先固冲后澄源。</p>
+<p>三例说明：<strong>邻近误判不靠「更细的辨证」纠正，靠「一条硬分界」纠正。</strong> 分界找对了，病名自己就正了。</p>
+<h3 id="一句话收束">一句话收束</h3>
+<p>本章可以收成一句：<strong>两栏定名，四栏定性，时点定序，红线定界。</strong> 定名靠门槛，定性靠合参，定序靠时点，定界靠红线。四步里任何一步缺失，另外三步都会被误用：缺定名，会把生理波动当病；缺定性，会方向相反；缺定序，会反季节用药；缺定界，会把该查的事拖成调经。</p>
+<p>最能检验这四步的，是那句「先期而来多者，火热而水有余也；先期而来少者，火热而水不足也」。同一句「先期」，量的多寡把虚实分开，这就是四栏合参的最小例子——一栏不够，两栏才够。</p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>再补一句边界：八个病名是「四栏的两次位移」，不是「八个独立的病」。位移只说明「动了哪一栏」，不说明「为什么动」；为什么动仍要回到病机与红线。<strong>病名是入口，不是结论。</strong> 把入口当结论，就会用病名代替判据，用「先期」代替「实热」，用「后期」代替「血寒」。</p>
+<h3 id="一句边界">一句边界</h3>
+<p>本章可以压成一句：<strong>两栏定名，四栏定性，时点定序，红线定界。</strong> 四步各有各的判据来源，不能互相顶替。它只保证「不漏、不乱、不越」，不保证「一次就准」——八个病的门槛都靠回顾，准不准要等下一个周期才知道。</p>
+<p>所以本章真正的产出不是「一个病名」，是「一份能跨周期对上的记录」。记录对得上，四步才成立。</p>
+<h3 id="一句补记">一句补记</h3>
+<p>八个病名的门槛都写在「连续几个周期」上，这决定了它们<strong>不能靠一次问诊定案</strong>。能一次定案的只有红线与鉴别，不能一次定案的是病名。<strong>把「这次先记下来」当成结论的一部分，是本章最实用的一条纪律。</strong></p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact"><p><strong>第一层，「八个病名」的分类靠门槛，而门槛靠回顾。</strong> 「连续两个周期」只能事后判断，单次就诊时能做的只有记录与排除。<strong>分类的稳定性来自时间，不来自一次问诊。</strong></p>
+<p><strong>第二层，量的门槛（80／20 毫升）在诊室里几乎不可测。</strong> 教材原值是研究口径，不是测量口径；替代问法（换几次、有无大血块、有无头晕）更可用，但精度更低。<strong>精度换来了可用性，这是四栏作为筛查工具的固有折衷。</strong></p>
+<p><strong>第三层，两栏法会漏掉「不属四栏」的两个病。</strong> 痛经与经间期出血不在期量之内，若只用四栏筛，它们会被跳过。本章因此单列两行——<strong>框架的边界要在框架内标出来，否则使用者不知道自己漏了什么。</strong></p>
+<p><strong>第四层边界，本章不含带下、胎产与杂病。</strong> 崩漏与闭经在第 8 章，带下在第 9 章，癥瘕不孕在第 12 章。经量进行性增多伴包块者，本章只到「转诊」为止。</p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact"><p>本章为教学整理，<strong>免责声明：</strong> 不构成诊疗建议，不能替代医师面诊；月经异常须先排除妊娠与器质性病变，具体诊治由具备资质的医师决定。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、考核项</div>
+                <div class="compact"><ol><li>用「动了几栏」给八个病名分类，并指出哪两个不属四栏。</li><li>复算 493∶494 与 112∶109∶99，说明为什么本章表现与机理同权、胞宫居首。</li><li>一名 29 岁女性，周期 23 天、量少、色红质稠、手足心热、舌红少苔。判病名、证型，并说明傅青主那句话在其中的作用。</li><li>「后期」的第一步为什么不是辨证？写出这一步的具体做法与理由。</li><li>痛经的「时间—性质—部位」三组各举一例，并说明三者的结论冲突时先信哪一个。</li><li>从八条红线里挑出三条「调经也见效」的陷阱，各说明延误的后果。</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

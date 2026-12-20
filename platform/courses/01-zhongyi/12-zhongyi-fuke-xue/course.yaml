@@ -31,77 +31,77 @@ chapters:
   - slug: 01-xulun
     title: 妇科的门槛不是病名多，而是把「经带胎产」压成一条链、四类事
     video: rendered
-    estimate_minutes: 1.55      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.54      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.07      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-shengzhi-shengli
     title: 月经不是每月一次出血，而是一台四段换挡的发动机
     video: rendered
-    estimate_minutes: 1.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.38      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 22.93      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 16.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-bingyin-bingji
     title: 妇科病因不是一张清单，是四个入口接三条通路
     video: rendered
-    estimate_minutes: 1.33      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.31      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.88      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 16.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-zhenduan-bianzheng
     title: 四诊不是四个动作，是把「期量色质」填进四栏
     video: rendered
-    estimate_minutes: 1.45      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.22      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-zhiliao
     title: 治法不是九个方子，是六组动作加一个「按段换挡」
     video: rendered
-    estimate_minutes: 1.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 22.62      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.57      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-yufang-baojian
     title: 保健的核心不是「做什么」，是每个阶段「不许做什么」
     video: rendered
-    estimate_minutes: 1.53      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.50      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 22.52      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-yuejing-qiliang-sezhi
     title: 八个病名，其实只动了四栏里的两个
     video: rendered
-    estimate_minutes: 1.52      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.44      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 21.32      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.49      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-bijing-benglou
     title: 两个大病在「血」，十二个小病在「周期与全身」
     video: rendered
-    estimate_minutes: 1.45      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.42      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 21.85      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 16.68      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-daixia-bing
     title: 带下病只有一个病名，却有两个相反的方向
     video: rendered
-    estimate_minutes: 1.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.22      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-renshen-bing
     title: 妊娠病有一条「胎」的安全线，和一个必须破的例外
     video: rendered
-    estimate_minutes: 1.38      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.36      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 21.98      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-chanhou-bing
     title: 产后的所有病，都从「多虚多瘀」这一条轴上分出去
     video: rendered
-    estimate_minutes: 1.47      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 22.30      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.78      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-fuke-zabing
     title: 六个「不属于经带胎产」的病，各有一条自己的判据线
     video: rendered
-    estimate_minutes: 1.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.44      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 23.05      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-jizhen-shuzihua
     title: 四类急症，一条可算的链
     video: rendered
-    estimate_minutes: 1.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.31      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.63      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

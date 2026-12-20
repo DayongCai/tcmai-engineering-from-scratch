@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 7 章 · 多重比较与可复现 · 幻灯片</title>
+<title>第 7 章 · 二十个指标里总有一个 p<0.05，这不是发现 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,187 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 7 章 · 多重比较与可复现</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 7 章 · 二十个指标里总有一个 p&lt;0.05，这不是发现</h1></div>
+  <div class="slide-foot"><span>1 / 30</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·多重比较与可复现》」——教材第7章。本章要回答的是：多重比较与可复现：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「名定而实辨。」——《荀子·正名》</blockquote></div>
+  <div class="slide-foot"><span>2 / 30</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">多重比较与可复现：本课第 7 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一项研究测了 20 个指标：症状积分、证候积分、生活质量 8 个维度、免疫指标 6 个、安全性 5 项。若干预完全无效，每个指标在 α=0.05 下各有 5% 的机会被判为「有差异」，20 个指标中至少出现一个假阳性的概率是 1−0.95²⁰＝0.642——<strong>六成四。</strong> 也就是说，一项毫无作用的干预，测 20 个指标，有近三分之二的概率能拿出一个「显著」的结果。而论文只会写那一个，读者看到的是「某指标显著改善，p=0.03」，看不到另外 19 个。这不是造假，甚至不是有意挑选；它是不做校正的必然产物。</p></div>
+  <div class="slide-foot"><span>3 / 30</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（科研方法的判据是「假设可检验、偏倚可评、结果可复现」）+ 知识积累（本章 44 单元 65,958 汉字；三辨主 <strong>绩效与评价 341</strong>；四位面（章群结构）主 <strong>报告与复现 65958</strong>；引书 <strong>1 部 2 次</strong>；数值类命中 51）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（多指标测量几乎是中医临床研究的默认做法——证候、症状、生活质量、实验室指标都要覆盖，否则被质疑「评价不全面」；而报告时只呈现显著者，又恰好符合「结果要有亮点」的期待）+ 知识积累（多重性不是「做了很多次检验」这一件事，它还包括多个时点、多个亚组、多个模型、以及中途多次查看数据；每一种都抬高族错误率，而它们的校正方式并不相同）</p></div>
+  <div class="slide-foot"><span>4 / 30</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、多重性的算术</div>
+                <div class="compact dense"><p>先把这个数算清。若做 k 次独立检验，每次 α=0.05，全部不出现假阳性的概率是 0.95^k，至少出现一次的概率是：</p>
+<p>1 − 0.95^k</p>
+<div class="table-wrap"><table><thead><tr><th>检验次数 k</th><th>至少一个假阳性的概率</th></tr></thead><tbody><tr><td>1</td><td>0.05</td></tr><tr><td>5</td><td>0.23</td></tr><tr><td>10</td><td>0.40</td></tr><tr><td>20</td><td>0.64</td></tr><tr><td>50</td><td>0.92</td></tr></tbody></table></div>
+<p>这张表解释了为什么「多测几个指标总有好消息」：到 20 个指标，坏消息的概率已经高过好消息，再往上加，几乎必然能捞出点什么。而中医研究里 20 个指标并不算多。症候、症状、生活质量、免疫、安全性各铺开几项，二三十个格子是常态，只是多数论文只把其中一格写进结果表。</p>
+<p>多重性有两个不同的控制目标，混淆它们是常见错误：</p></div></div>
+  <div class="slide-foot"><span>5 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、多重性的算术</div>
+                <div class="compact"><ul><li><strong>族错误率（FWER）</strong>：整个研究里出现<strong>至少一个</strong>假阳性的概率，控制在 0.05。适合确证性研究——你只允许自己错一次。</li><li><strong>假发现率（FDR）</strong>：所有被判为阳性的结果里，<strong>假阳性所占的比例</strong>的期望，控制在 0.05 或 0.10。适合探索性、筛查性研究——你允许一部分发现是错的，只要比例可控。</li></ul>
+<p>选哪一个，取决于错误的代价：写进指南的结论用 FWER，生成假设的筛查用 FDR。两者还有一个实用的差别：FWER 关心「这一个结论能不能信」，FDR 关心「这一批结论里有多少能信」。同一次校正，前者会把整个清单都压低，后者只压低那些恰好排在中段的部分；这解释了为什么同一批数据用不同目标会得出不同数量的「发现」，而两个数都不算错。</p></div></div>
+  <div class="slide-foot"><span>6 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、多重性的算术</div>
+                <div class="compact"><p>「做 k 次检验」这句话里的 k 该数多少，本身就是个判断。表面上看，测了二十个指标就是二十次；但若这些指标高度相关（同一量表的多个维度、同一通路上的多个细胞因子），它们提供的独立信息远少于二十份，按二十次校正会过度保守，按一次校正又会低估错误率。可行的折中是报告「指标之间的相关结构」，并在敏感性分析里给出校正与不校正两种结果——读者能看到结论对 k 的定义有多敏感。</p>
+<p>多重性的来源不止「多个指标」一条。同一结局的多个时点、多个亚组、多个模型设定、多个分析人群、以及研究过程中多次查看数据，每一种都构成一族比较。它们的共同点是：都在同一个问题上反复试探，而每一次试探都从同一个错误预算里支取。把这些来源分开数、分别校正，比笼统地写「已做多重比较校正」有用得多，因为读者能据此判断哪一族被认真对待了。</p></div></div>
+  <div class="slide-foot"><span>7 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、多重性的算术</div>
+                <div class="compact"><p>两个错误率的区别值得用一个具体场景说清。若研究的目标是「找出所有可能有效的指标，供下一轮验证」，那么允许一部分被选中的指标其实是假的、只要比例可控，就是合适的目标，这时控假发现率；若研究的目标是「给一个指标下结论，写进指南或说明书」，那么整个研究里出现任何一个假阳性都不可接受，这时控族错误率。用错目标的后果是双向的：探索性研究用族错误率，会把真信号一起筛掉；确证性研究用假发现率，会让指南里混进假结论。</p>
+<p>还有一层常被忽略：校正改变的是判据，不改变数据。一个 p=0.03 的指标在校正后不再显著，它的效应量并没有变小，置信区间也没有变窄；变的只是「在允许犯多少错的前提下，这个证据够不够」。因此报告校正结果时，应当同时给出未校正的 p 值、校正后的判据、以及效应量与区间，让读者看到「这个指标被降级」这件事的全貌，而不是只看到一个「不显著」。</p></div></div>
+  <div class="slide-foot"><span>8 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、多重性的算术</div>
+                <div class="compact"><p>把这张表换个方向读也有用：若一项研究报告了 20 个指标而只写了 1 个显著，读者可以问「另外 19 个的 p 值分布长什么样」。若大部分集中在 0.2 到 0.9 之间，说明确实只有那一个突出；若大部分在 0.05 到 0.15 之间，说明整体都「接近显著」，那一个显著很可能只是噪声在最前面的那一次。p 值的分布形态比单个 p 值更有信息，而它几乎从不出现在论文里。</p></div></div>
+  <div class="slide-foot"><span>9 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、校正方法：三档强度</div>
+                <div class="compact"><p><strong>Bonferroni</strong> 最保守：把 α 除以检验次数。20 个指标，每个按 0.05÷20＝0.0025 判。它保证 FWER≤0.05，代价是把握度大幅下降——一个真实有效、p=0.01 的指标会被判为不显著。</p>
+<p><strong>Holm</strong> 是 Bonferroni 的改进：把 p 值从小到大排序，第 i 个与 0.05÷(k−i+1) 比较，一旦不显著就停止。它同样控制 FWER，但比 Bonferroni 少损失把握度。</p>
+<p><strong>Benjamini–Hochberg</strong> 控制 FDR：把 p 值排序，找最大的 i 使 p(i) ≤ i×0.05/k，前 i 个都判为阳性。</p>
+<p>用一组设想的 20 个 p 值演示三档的差别（前七个为 0.0008、0.0026、0.006、0.011、0.020、0.030、0.041，其余均大于 0.05）：</p></div></div>
+  <div class="slide-foot"><span>10 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、校正方法：三档强度</div>
+                <div class="compact"><ul><li>Bonferroni：阈值 0.0025，只有 0.0008 通过，<strong>1 个发现</strong>。</li><li>Holm：第 1 位比 0.05÷20＝0.0025（0.0008 通过），第 2 位比 0.05÷19＝0.00263（0.0026 通过），第 3 位比 0.05÷18＝0.00278（0.006 不通过）即停，<strong>2 个发现</strong>。</li><li>BH：i=1 阈值 0.0025（0.0008 通过）、i=2 阈值 0.005（0.0026 通过）、i=3 阈值 0.0075（0.006 通过）、i=4 阈值 0.01（0.011 不通过），取最大通过位次 3，<strong>3 个发现</strong>。</li></ul>
+<p>同一批数据，三种方法给出 1、2、3 个结论。<strong>「显著」从来不是数据的属性，是「数据＋你允许犯多少错」的联合属性。</strong> 论文里必须写明用了哪一种，否则读者无法复算。</p></div></div>
+  <div class="slide-foot"><span>11 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、校正方法：三档强度</div>
+                <div class="compact"><p>三档方法的选择，本质上是在「错一次」与「漏掉真效应」之间分配代价。Bonferroni 把代价几乎全压在后者：它保证几乎不出假阳性，代价是把握度被摊薄，指标越多摊得越厉害。Holm 在同样保证 FWER 的前提下把代价挪了一部分回来，因为它的阈值随位次放宽。BH 则干脆换了一个目标：不保证「一个都不错」，只保证「错的那部分占比受控」，于是它能在同一批数据里放进更多结论——这三个数（1、2、3）不是精度差异，是三种不同承诺的差异，写报告时必须说明承诺的是哪一种。</p>
+<p>BH 的成立依赖一个常被省略的前提：检验之间相互独立，或至少满足某种正相关结构。指标之间负相关时，它的错误率控制会松掉；这也是为什么一些场景下改用更保守的方法，或改用能估计「真零假设比例」的做法。后者不假设全部检验都是零，而是先估计其中有多少比例本来就无效，再据此放宽阈值，代价是需要更多数据来估这个比例，样本小时估计不稳。</p></div></div>
+  <div class="slide-foot"><span>12 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、校正方法：三档强度</div>
+                <div class="compact"><p>除了单步方法，还有两类结构化的做法。一类是门控与层级检验：预先规定检验顺序，前一个通过才允许检下一个，α 逐级传递而不分割，适合结局之间有明确临床优先级的场景。另一类是图形化方法：把各假设画成节点、用权重与边表示 α 的分配与转移，适合结局之间关系复杂、需要灵活分配的场景。两者的共同优点是「把 α 当资源分配」而不是「平均切分」，缺点是方案必须写得更细，事后无法补救。</p>
+<p>序贯设计与多重性是一体两面。如果研究计划在中途看数据，那么每一次查看都是一次检验，α 必须用消耗函数分配；O'Brien–Fleming 一类的界值让早期查看的判据极严，越接近终点越宽松，从而在不显著损失把握度的前提下控制整体错误率。没有预设界值的「看看再说」，等于把最终判据偷偷放宽，而报告里往往看不出这一点。</p></div></div>
+  <div class="slide-foot"><span>13 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、校正方法：三档强度</div>
+                <div class="compact"><p>校正之后把握度会下降，这一点必须在样本量阶段就考虑。若方案按未校正的 α 算例数，校正之后实际把握度会低于设计值，尤其是指标多、相关性弱的时候。可行的做法是在样本量估算时按校正后的阈值计算，或明确写出「本研究为探索性，未做校正，结论仅用于生成假设」——两种写法都比「做了校正但没算把握度」诚实。</p>
+<p>校正结果的可视化比表格更有说服力。把所有指标按效应量与置信区间排成一张森林图，再在图上画出校正后的判据线，读者能立刻看出「哪些通过了、哪些只是接近、哪些离得远」。这种图还有一个副作用：它把阴性结果也放在同一张图里，读者不会只看到被挑出来的那一个。表格只列显著者，图列全部，两者的差别不在形式，而在是否允许读者自己判断。</p></div></div>
+  <div class="slide-foot"><span>14 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、哪些「多重」必须校正</div>
+                <div class="compact"><p>并非所有多次比较都需要校正。判据是：这些比较是否属于<strong>同一个确证性问题族</strong>。</p>
+<p><strong>必须校正</strong>：多个主结局、同一结局的多个时点、多个亚组、多个模型设定、以及序贯多次查看数据。这些比较都在回答「这个干预有没有效」，共享同一个错误预算。</p>
+<p><strong>不必校正，但须标注为探索性</strong>：预设之外的亚组分析、事后发现的分层、以及为生成假设而做的广泛筛查。它们的正确身份是「提出下一个问题」，而不是「回答这个问题」。不校正也可以，前提是不写进结论句。</p>
+<p><strong>最不该做的事</strong>：先看数据，再决定哪个当主结局。这一步一旦发生，任何校正都无从计算，因为检验次数本身是数据依赖的。</p>
+<p>序贯窥视值得单独说：每入组 30 例看一次 p 值、看到显著就停，会把实际 α 从 0.05 抬到 0.20 以上。合规做法是预设一次或数次中期分析，并用消耗函数（如 O'Brien–Fleming 界值）分配 α。</p></div></div>
+  <div class="slide-foot"><span>15 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、哪些「多重」必须校正</div>
+                <div class="compact dense"><p>比窥视更普遍、也更难被察觉的，是<strong>分析路径上的自由度</strong>。同一批数据，在下面每一个岔口上都至少有两条路可走：</p>
+<ol><li>分析人群：全分析集、符合方案集、还是安全性集？</li><li>协变量：调整哪几个？连续变量按原值、还是分组？</li><li>缺失值：完整病例、末次观测结转、还是多重填补？</li><li>结局变换：原始分、变化值、还是变化率？</li><li>分布假设：用参数方法还是秩方法？正态性检验过不过都换一次？</li><li>时点：8 周、12 周、还是「治疗结束时」？</li><li>亚组：切几个？按中位数切还是按临床界值切？</li><li>异常值：剔除还是保留？剔除标准是 3 倍标准差还是箱式图？</li></ol>
+<p>八个岔口各有 2–3 个选项，组合数在千以上。每一条路都能自圆其说，而它们的 p 值分布很宽。<strong>这就是为什么「预设分析计划」比「事后选一个合理的方法」重要得多</strong>——不是因为事后选的方法错，而是因为选的那一下已经用掉了 α。</p></div></div>
+  <div class="slide-foot"><span>16 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、哪些「多重」必须校正</div>
+                <div class="compact"><p>预注册要固定的是这八项的选择，而不是只登记一个题目。只登记题目、不登记分析计划，等于把上面八个岔口的自由全部保留了下来。</p>
+<p>预注册要固定的不只是题目，还有上面八个岔口的选择：分析人群、协变量清单、缺失处理、结局变换、检验方法、主时点、亚组切分、异常值规则。写得越细，事后能自由发挥的空间越小，而每一个被固定下来的选择，都是对「这个结论有多可信」的一次加固。只登记题目、把其余留给「按数据情况选择」，等于把八个岔口全部敞开，事后再声明「已做多重比较校正」，校正的对象其实并不存在。</p></div></div>
+  <div class="slide-foot"><span>17 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、哪些「多重」必须校正</div>
+                <div class="compact"><p>预注册之外，还要有一套处理偏离的规则。研究执行中总会有偏离——入组标准被放宽、某个时点被错过、某台设备中途更换。合规的做法是把每次偏离记进修正案，说明原因与影响，并在分析时用敏感性分析检验「去掉受影响的病例后结论是否改变」。最不可取的做法是悄悄调整分析方案，把偏离消化掉；它不会立刻被看见，但会在结果的可复现性上留下痕迹。偏离登记得越细，读者越可能相信「这份报告没有藏东西」；这一层信任，是数字本身换不来的。</p>
+<p>敏感性分析要有明确的对象，而不是「多跑几个模型」。常见的对象有四类：分析人群（全分析集与符合方案集）、缺失处理（多重填补与完整病例）、模型设定（主模型与替代模型）、以及异常值规则（保留与剔除）。每一类给出两种结果，读者就能看到「结论对哪一个选择敏感」。若某一种选择下结论翻转，那么主结论的强度必须降级，并把这一点写进讨论。</p></div></div>
+  <div class="slide-foot"><span>18 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、哪些「多重」必须校正</div>
+                <div class="compact"><p>报告所有预设结局，是控制选择性报告最直接的办法。这包括阴性的、不显著的、以及「看起来没意思」的结局。只报显著者，无论有意无意，都会让读者高估这个干预的效应；而读者通常无法察觉，因为缺失的那部分不会出现在任何表格里。可行的自查是：把方案里列出的结局清单与实际报告的表格逐一对照，缺失的逐个说明原因。</p>
+<p>注册平台的选择不那么重要，重要的是「注册时间早于入组」与「注册内容能被核对」。注册号写进论文，读者才能把论文与注册记录对照，看主结局是否被换过、样本量是否被改过、分析计划是否被替换。这一条核对成本极低，收益极高，也因此成为许多期刊的硬性要求。</p></div></div>
+  <div class="slide-foot"><span>19 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、显著与可复现之间隔着把握度</div>
+                <div class="compact dense"><p>即便没有多重性问题，一个 p&lt;0.05 的结果也常常复现不了。原因不是造假，是<strong>被检出这件事本身带有选择</strong>。</p>
+<p>设真实效应 d=0.3（小效应），每组 40 例。按正态近似，把握度约 0.27：</p>
+<div class="table-wrap"><table><thead><tr><th>真实 d</th><th>每组 40 例</th><th>每组 64 例</th><th>每组 100 例</th></tr></thead><tbody><tr><td>0.3</td><td>0.27</td><td>0.40</td><td>0.56</td></tr><tr><td>0.5</td><td>0.61</td><td>0.81</td><td>0.94</td></tr><tr><td>0.8</td><td>0.95</td><td>0.99</td><td>1.00</td></tr></tbody></table></div>
+<p>真实 d=0.3、n=40 时，只有 27% 的研究能检出。而能被检出的那 27%，其观测效应必然大于 0.3（否则达不到显著）——这就是「赢家诅咒」：<strong>发表出来的效应量系统性偏大，而重复研究按真实效应设计样本量，于是多数重复研究做不出显著结果。</strong></p>
+<p>复现有三个层次，混为一谈会让讨论失焦：</p></div></div>
+  <div class="slide-foot"><span>20 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、显著与可复现之间隔着把握度</div>
+                <div class="compact"><ol><li><strong>结果可复现</strong>：同一份数据、同一套代码，得到同一组数。这是最低要求，靠数据与代码存档实现。</li><li><strong>分析可复现</strong>：不同人按方案里的方法描述，能得到相同结论。这要求方法描述细到可执行。</li><li><strong>发现可复现</strong>：换一批同质患者重做，能得到同向结论。这取决于真实效应大小与把握度，不是原作者能单方保证的。</li></ol>
+<p>多数「无法复现」的争议，实际卡在第 1、2 层，而不是第 3 层。</p>
+<p>把「显著」与「真实」之间的距离算清楚，需要一个常被忽略的量：阳性结果里真阳性的比例。它不只取决于 α 与把握度，还取决于「在被检验的假设里，本来有多少是真的」。若一个领域里多数假设本就是错的（比如把二十个指标一股脑测一遍），那么即使每个检验的把握度都不低，阳性结果里假阳性的占比仍然可能过半。这不是统计学能修好的问题，它来自「先验」：在一堆本无效应的指标里大海捞针，捞上来的多半是水草。</p></div></div>
+  <div class="slide-foot"><span>21 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、显著与可复现之间隔着把握度</div>
+                <div class="compact"><p>发表偏倚是另一条渠道。阴性结果更难发表、更难被引用，于是文献里的效应量整体偏大；小样本研究受影响更重，因为它们的阳性结果需要更大的观测效应才能达到显著，而大样本研究可以容纳接近真实值的估计。检出这个问题的办法有漏斗图的不对称检验、以及「把缺失的研究补回来」一类的敏感性分析；两者都不完美，但都比「相信已发表文献的汇总」更接近事实。</p>
+<p>赢家诅咒的后果是可预测的：一项小样本研究报告了很大的效应，后续按这个效应设计的重复研究，多数会得到更小的效应、更宽的区间，甚至阴性。这不是前者造假，也不是后者做砸，而是「被选中」这件事本身让第一份估计偏高。理解这一点，能让人在读文献时对「首次报道的大效应」保持一分克制，而不是立刻据此改变实践。</p></div></div>
+  <div class="slide-foot"><span>22 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、显著与可复现之间隔着把握度</div>
+                <div class="compact"><p>复现的三个层次里，第三层最难，也最需要制度而非个人努力。同一份数据得到同一组数，靠存档；不同人按描述得到相同结论，靠方法写细；换一批患者得到同向结论，靠真实效应足够大、把握度足够、且人群同质。第三层做不到时，诚实的写法是「本研究未能复现，原因可能包括人群差异与把握度不足」，而不是把它归结为「原研究有问题」或「本研究方法不当」。</p>
+<p>还有一层：效应量的报告方式会影响它被复现的概率。只报 p 值与「显著/不显著」，读者无法判断效应大小与精度；报了效应量与置信区间，读者能自己判断「这个区间是否覆盖了后续研究的估计」。这也是为什么近年来的报告规范都要求给出效应量与区间，而不是只给一个判据。反过来说，读文献时若通篇只有 p 值而没有区间，最稳妥的假设是「效应可能很小，只是样本够大」——这种读法会让人少改几次方案，也少走几次弯路。</p></div></div>
+  <div class="slide-foot"><span>23 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、显著与可复现之间隔着把握度</div>
+                <div class="compact"><p>要让复现从个人努力变成制度安排，通常靠三件事：预注册复制研究（在结果未知时把假设与分析计划锁定）、多中心数据（降低单点执行偏差与偶然性）、以及独立重复（由另一组人、另一批患者重做）。三者都不便宜，但它们把「可复现」从一句口号变成可核查的流程。对个体研究者来说，至少能做到的是把自己的数据、代码与方案存好，让别人有重复的起点；这三样东西在投稿时也许只是附件，五年后却可能是别人能复核这份结论的唯一依据。</p></div></div>
+  <div class="slide-foot"><span>24 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、报告：把该写的写全</div>
+                <div class="compact dense"><p>随机对照试验的报告有一份国际通行的条目清单，中文写作时可归为六组，逐条落地即可，不必背缩写：</p>
+<ul><li><strong>对象与流程</strong>：纳入排除标准、招募方式与时间、受试者流程图（筛多少、随机多少、各组多少、完成与失访各多少）。</li><li><strong>干预</strong>：各组干预的具体内容、剂量、频次、疗程，对照的性质（空白、安慰剂、假操作、阳性）。</li><li><strong>方法与隐藏</strong>：随机序列如何生成、分配如何隐藏、谁盲、盲到什么程度、盲法如何验证。</li><li><strong>结局</strong>：主结局与次要结局各自的定义、工具、时点、汇总方式；样本量依据的每一个输入。</li><li><strong>分析</strong>：主要分析人群（意向性/符合方案）、统计方法、缺失值处理、是否做多重性校正及方法、亚组是否预设。</li><li><strong>可信性</strong>：不良事件、方案偏离、试验注册号、资金来源与利益冲突。</li></ul>
+<p>这六组里，最常缺的是「分配隐藏」与「多重性校正方法」，最常含糊的是「盲法对象」。三者都是审稿时判断偏倚风险的核心项，缺一项，结论的可信度就降一档。</p></div></div>
+  <div class="slide-foot"><span>25 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、报告：把该写的写全</div>
+                <div class="compact"><p>报告之外还有一层常被忽略的义务：<strong>可复现材料的交付</strong>。一份能被重跑的研究，至少要有五样东西——数据字典（每个变量的定义、取值、缺失编码）、分析数据集（去标识化后）、分析代码（从原始数据到每一张表与图的完整脚本）、随机化表与分配记录、方案与全部修正案。缺了数据字典，代码读不懂；缺了代码，表里的数无法核对；缺了修正案，读者不知道最终分析与最初计划差了多少。</p>
+<p>摘要与正文的一致性同样要核。摘要里常出现正文中没有的效应量与 p 值，或摘要的结论比正文更肯定（正文写「未达统计学意义」，摘要写「有改善趋势」）。这类不一致在读摘要为主的传播环境里，等于把最弱的那句话放大成了唯一被读到的句子。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>26 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、报告：把该写的写全</div>
+                <div class="compact"><p>报告清单之外还有几件常被忽略的事，做与不做差别很大。第一是受试者流程图要与文字数字对得上：筛选、排除、随机、各组、完成、失访，每一级的人数相加要能闭合，排除原因要分类而非「其他」。第二是方案偏离表：发生了多少、涉及哪些患者、如何处理、对分析有何影响。第三是软件与版本、随机数种子、以及代码与数据的存放位置——这三项决定了别人能不能重跑。</p>
+<p>数据共享的尺度依伦理与授权而定，但至少应做到「可申请的共享」：说明哪些数据可以共享、通过什么渠道、需要哪些审批。完全封闭的研究在方法学上并非不可接受，但它在报告里应明确写出「数据不可共享及原因」，而不是含糊地写一句「数据可向作者索取」——后者在实践中往往等于不可得。</p></div></div>
+  <div class="slide-foot"><span>27 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、报告：把该写的写全</div>
+                <div class="compact"><p>摘要与正文的一致性要专门核一遍，因为它是读者最可能只读的那一段。核对项包括：效应量与 p 值是否与正文一致、结论强度是否与正文一致、主结局是否与注册记录一致、以及是否遗漏了阴性结果。摘要里写「有改善趋势」而正文写「未达统计学意义」，是最常见也最容易被放大的不一致。</p>
+<p>报告规范的选择跟着设计走：随机对照用对应的对照清单，观察性研究用观察性清单，系统评价用系统评价清单，诊断准确性研究用诊断清单。清单不是形式，它是一份「读者会问什么」的预演；逐条过一遍，能提前发现方案里没写清的地方，而这些地方在投稿后才被发现，代价是返修与延期。</p></div></div>
+  <div class="slide-foot"><span>28 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><ul><li><strong>校正不是万能的补丁。</strong> 若研究本来就没有主结局、没有预设分析，校正只是给混乱加一层算术。先定问题，再谈校正。</li><li><strong>保守校正会漏掉真效应。</strong> Bonferroni 在 20 个指标下把阈值压到 0.0025，一项真实中等效应的研究很可能全军覆没。这不是方法的错，是「用确证性标准做探索性研究」的错配。</li><li><strong>预注册能解决大部分争议，但不能解决全部。</strong> 它固定了假设与分析方案，却固定不了数据质量与执行偏差。</li><li><strong>本章数字为教学设定。</strong> 20 个指标、0.0008/0.004/0.006/0.011 等 p 值、以及把握度表，均为便于复算的合成数据，不对应任何真实研究；实际校正须依预设的分析方案执行。</li></ul>
+<p><strong>免责声明：</strong> 本章讨论多重比较与可复现性，属方法学内容，不构成研究结论或临床建议；研究设计与报告须遵循现行规范与伦理要求。</p></div></div>
+  <div class="slide-foot"><span>29 / 30</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>30 / 30</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

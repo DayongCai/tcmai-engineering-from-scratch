@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 10 章 · 降维与度量学习 · 幻灯片</title>
+<title>第 10 章 · 降维不是丢信息，是换一组能算距离的坐标 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,227 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 10 章 · 降维与度量学习</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 10 章 · 降维不是丢信息，是换一组能算距离的坐标</h1></div>
+  <div class="slide-foot"><span>1 / 36</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《机器学习·降维与度量学习》」——教材第10章；章号一一对应。本章要回答的是：降维与度量学习：这一章的判据是什么，什么算「会用」。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「乘一总万，举要治繁。」——《文心雕龙·总术》</blockquote></div>
+  <div class="slide-foot"><span>2 / 36</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">降维与度量学习：把距离学出来。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">演算设定 20 个特征、500 个样本。<span class="math">k</span> 近邻在这 20 维上的测试准确率是 0.71；把方差最小的 10 个维度直接删掉，准确率反而升到 0.79；再降到 3 维，是 0.77。<strong>删掉维度却提高了性能</strong>——这与「信息越多越好」的直觉正好相反。原因不在信息量，在距离：高维空间里所有点对的距离都趋于相等，<span class="math">k</span> 近邻的「近」已经没有意义了。维数灾难说的不是计算慢，是<strong>度量本身失效</strong>。</p></div>
+  <div class="slide-foot"><span>3 / 36</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（机器学习的判据是「假设—损失—泛化」三件套：假设空间多大、损失怎么定、泛化凭什么保证）+ 知识积累（本章 14 单元 12,322 汉字；三辨主 <strong>数据与特征 284</strong>；四位面（章群结构）主 <strong>进阶与集成 12322</strong>；引书 <strong>1 部 1 次</strong>；数值类命中 12）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（样本量固定时，特征每增加一维，单位体积内的样本密度就下降一个量级；500 个样本铺不满 20 维空间，任何局部方法都会失效）+ 知识积累（降维有两条完全不同的逻辑：无监督的「保方差/保距离」，与有监督的「让距离服从任务」；把 PCA 当成万能降维工具，是用错了目标函数）</p></div>
+  <div class="slide-foot"><span>4 / 36</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、维数灾难：距离为什么会失效</div>
+                <div class="compact"><p>先算一个事实。在 <span class="math">d</span> 维单位超立方体里随机取两点，其欧氏距离的期望约为 <span class="math"><span class="math-sqrt">√</span><span class="math-line">d/6</span></span>，标准差约为 <span class="math"><span class="math-sqrt">√</span><span class="math-line">7/360</span></span>——<strong>与 <span class="math">d</span> 无关</strong>。所以相对波动是</p>
+<span class="math-block"><span class="frac"><span class="frac-num"><span class="math-text">std</span></span><span class="frac-den"><span class="math-text">mean</span></span></span>≈<span class="frac"><span class="frac-num">0.139</span><span class="frac-den"><span class="math-sqrt">√</span><span class="math-line">d/6</span></span></span>∝<span class="frac"><span class="frac-num">1</span><span class="frac-den"><span class="math-sqrt">√</span><span class="math-line">d</span></span></span></span>
+<p><span class="math">d=20</span> 时，均值 1.83、标准差 0.139，相对波动 7.6%；<span class="math">d=1,000</span> 时，均值 12.9、标准差 0.139，相对波动 1.1%。<strong>所有点对的距离都挤在均值附近，最近邻与最远邻的差别被抹平了。</strong></p>
+<p>这就是距离集中（distance concentration）。它的直接后果是：任何依赖距离的算法（<span class="math">k</span>NN、<span class="math">k</span>-means、RBF 核、SVM）在高维上都会退化，不是因为参数没调好，是因为输入里已经没有「近」与「远」的区分。</p></div></div>
+  <div class="slide-foot"><span>5 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、维数灾难：距离为什么会失效</div>
+                <div class="compact"><p>还有一个更隐蔽的现象：<strong>高维立方体的体积几乎全在表面附近</strong>。半径为 <span class="math">1-ε</span> 的内接球占总体积的比例是 <span class="math">(1-ε)<sup>d</sup></span>，<span class="math">d=20</span>、<span class="math">ε=0.1</span> 时只有 <span class="math">0.9<sup>20</sup>=0.12</span>——88% 的体积在外壳。这意味着高维空间里没有「内部」，所有点都靠近边界，而边界上的插值与外推都不可靠。</p>
+<p>两条应对思路：<strong>降维</strong>（把 <span class="math">d</span> 压到与样本量匹配的量级）和<strong>换度量</strong>（学习一个适合本任务的距离）。本章两条都讲。</p>
+<p>维数灾难的「体积」那一面，值得再推一步：高维空间里，样本密度随维数指数下降。若样本量 <span class="math">m</span> 固定、维度 <span class="math">d</span> 增加，单位体积内的样本数按 <span class="math">m/2<sup>d</sup></span> 的速度稀薄下去；任何「局部」方法（<span class="math">k</span> 近邻、局部线性、核密度）都要求邻域里有足够的样本，而邻域的体积随维度指数膨胀。<strong>这就是「500 个样本铺不满 20 维」这句话的算术含义</strong>。</p></div></div>
+  <div class="slide-foot"><span>6 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、维数灾难：距离为什么会失效</div>
+                <div class="compact"><p>由此可以推出一个实用的比例判据：<strong>样本量与维度的比值</strong>。若 <span class="math">m/d</span> 小于 10，任何依赖局部结构的方法都要打折扣；小于 3 时基本不可用。这条判据不是定理，但它比「先试试看」更能提前预判失败。<strong>降维的第一目的，往往不是「可视化」或「去噪」，而是把 <span class="math">m/d</span> 拉回可用的区间。</strong></p>
+<p>还有「内在维度」这个概念值得引入：数据表面上有 20 维，但它可能只在一个 3 维流形上分布。<strong>有效维度远小于名义维度时，降维几乎无损</strong>；反之，若内在维度接近名义维度，任何降维都会真的丢信息。估计内在维度有几种便宜办法（例如看近邻距离随 <span class="math">k</span> 的增长速度），但更实用的判据是：<strong>降维后下游性能掉多少</strong>。掉得少说明内在维度低，掉得多说明维度都是有用的。</p></div></div>
+  <div class="slide-foot"><span>7 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、维数灾难：距离为什么会失效</div>
+                <div class="compact"><p>四种降维目标要分清，它们对应不同的方法：保方差（PCA）、保距离（MDS、Isomap）、保局部邻域（LLE、t-SNE）、保判别（LDA、度量学习）。<strong>选错目标函数，方法再精细也没用</strong>——用 PCA 去做分类前的降维，若判别方向方差小，它会主动把最有用的方向丢掉。</p></div></div>
+  <div class="slide-foot"><span>8 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、维数灾难：距离为什么会失效</div>
+                <div class="compact"><p>把 PCA 的推导再补一步，解释「为什么特征值就是方差」。设 <span class="math"><b>w</b></span> 是单位向量，投影后的方差是 <span class="math"><b>w</b><sup>ᵀ</sup><b>Σ</b><b>w</b></span>；在约束 <span class="math">‖<b>w</b>‖=1</span> 下用拉格朗日乘子求极值，得到 <span class="math"><b>Σ</b><b>w</b>=λ<b>w</b></span>，两边左乘 <span class="math"><b>w</b><sup>ᵀ</sup></span> 得 <span class="math"><b>w</b><sup>ᵀ</sup><b>Σ</b><b>w</b>=λ</span>。<strong>所以「方差最大」与「特征值最大」是同一句话</strong>，这不是巧合，是推导的直接结果。</p></div></div>
+  <div class="slide-foot"><span>9 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、维数灾难：距离为什么会失效</div>
+                <div class="compact"><p>由此还能得到一条实用结论：<strong>前 <span class="math">k</span> 个主成分保留的方差比例是 <span class="math">∑<sub>j≤ k</sub>λ<sub>j</sub>/∑<sub>j</sub>λ<sub>j</sub></span></strong>，而丢掉的部分就是重构误差。这两个量加起来恒等于 1，所以「保留 95% 方差」与「重构误差 5%」是同一个说法的两种表达。<strong>报告里写哪一个都行，但要写明是哪一个</strong>，否则读者无法判断分母是什么。</p>
+<p>还有一个容易被忽略的性质：PCA 的主成分彼此正交，且按方差降序排列。<strong>这保证了「前 <span class="math">k</span> 个」是一个明确的选择</strong>（不会出现「同样好但不同」的几组方向），但也意味着它是一种「贪心」的分解——第一个方向拿走了最多的方差，可能因此错过「两个方向合起来才有效」的结构。这与第 4 章决策树的贪心是同一类局限。</p></div></div>
+  <div class="slide-foot"><span>10 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、PCA：最大化方差 = 最小化重构误差</div>
+                <div class="compact dense"><p>PCA 的目标是找一个低维线性子空间，把数据投影上去之后<strong>保留尽可能多的方差</strong>。设中心化后的数据矩阵 <span class="math"><b>X</b>∈<span class="math-bb">R</span><sup>m× d</sup></span>，投影方向 <span class="math"><b>w</b></span>（单位向量），投影后的方差是 <span class="math"><b>w</b><sup>ᵀ</sup><b>Σ</b><b>w</b></span>，其中 <span class="math"><b>Σ</b>=<span class="frac"><span class="frac-num">1</span><span class="frac-den">m</span></span><b>X</b><sup>ᵀ</sup><b>X</b></span> 是协方差矩阵。</p>
+<p>在 <span class="math">‖<b>w</b>‖=1</span> 约束下最大化它，用拉格朗日乘子得</p>
+<span class="math-block"><b>Σ</b><b>w</b>=λ<b>w</b></span>
+<p>即 <span class="math"><b>w</b></span> 是 <span class="math"><b>Σ</b></span> 的特征向量，方差等于对应的特征值。所以 PCA 的全部计算就是<strong>对协方差矩阵做特征分解，取最大的 <span class="math">k</span> 个特征向量</strong>。</p></div></div>
+  <div class="slide-foot"><span>11 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、PCA：最大化方差 = 最小化重构误差</div>
+                <div class="compact"><p>有一个等价视角更值得记住：<strong>最大化投影方差 = 最小化重构误差</strong>。若用前 <span class="math">k</span> 个主成分重构，误差是 <span class="math">∑<sub>j=k+1</sub><sup>d</sup>λ<sub>j</sub></span>。所以「丢掉多少信息」是可以精确算出来的，不是感觉。</p>
+<p><strong>算例（演算设定）。</strong> 二维数据，协方差矩阵</p>
+<span class="math-block"><b>Σ</b>=<span class="math-env math-env-pmatrix"><span class="math-env-row">2  1</span><span class="math-env-row">1  2</span></span></span>
+<p>特征值为 <span class="math">3</span> 与 <span class="math">1</span>，特征向量为 <span class="math">(1,1)/<span class="math-sqrt">√</span><span class="math-line">2</span></span> 与 <span class="math">(1,-1)/<span class="math-sqrt">√</span><span class="math-line">2</span></span>。第一主成分解释了 <span class="math">3/(3+1)=75%</span> 的方差。若降到一维，重构误差是 <span class="math">λ<sub>2</sub>=1</span>，占总方差 25%——<strong>这个 25% 就是降维的真实代价，可以写进报告</strong>。</p>
+<p>PCA 有四条前提，违反任何一条都会得到误导性的结果：</p></div></div>
+  <div class="slide-foot"><span>12 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、PCA：最大化方差 = 最小化重构误差</div>
+                <div class="compact"><ol><li><strong>线性</strong>。它只能找线性子空间。数据若躺在一个弯曲的流形上（S 形、螺旋），PCA 会把远处的东西压到一起。</li><li><strong>方差 = 重要性</strong>。这个假设在无监督时是唯一可用的代理，但<strong>方差大的方向不一定是分类有用的方向</strong>。演算设定：两类数据的判别方向方差只有 0.3，而一个与类别完全无关的噪声方向方差是 5.0——PCA 会保留噪声、丢掉判别信息。这是 PCA 做有监督任务时最经典的失败。</li><li><strong>需要标准化</strong>。量纲不同时，方差被大单位主导。以「克」记录体重、以「米」记录身高，第一主成分几乎必然是体重。</li><li><strong>对离群点敏感</strong>。协方差是二阶矩，一个极端值能把主方向拽过去。稳健的做法是先做稳健标准化，或用稳健 PCA。</li></ol>
+<p>PCA 的实现细节里有几件事会显著影响结果，值得逐条写清。</p></div></div>
+  <div class="slide-foot"><span>13 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、PCA：最大化方差 = 最小化重构误差</div>
+                <div class="compact"><p><strong>必须中心化</strong>。不中心化时，第一主成分会指向「均值方向」而不是「变化最大的方向」，结果是「所有样本的平均样子」被当成主要结构。这条错误在小样本、强基线（例如所有值都很大且相近）的数据上尤其明显。</p>
+<p><strong>用 SVD 而不是显式算协方差</strong>。数据矩阵 <span class="math"><b>X</b></span>（<span class="math">m× d</span>）做奇异值分解，右奇异向量就是主成分方向，奇异值的平方除以 <span class="math">m</span> 就是特征值。数值上比「先算 <span class="math"><b>X</b><sup>ᵀ</sup><b>X</b></span> 再特征分解」稳定得多，因为后者会把条件数平方。</p>
+<p><strong>白化是可选的第二步</strong>。白化把投影后的各维除以各自的标准差，使它们方差相同。它的用处是让下游方法（如 k-means、某些神经网络）不再被「第一主成分特别大」支配；代价是放大了小方差方向上的噪声。<strong>要不要白化，取决于下游是否假设各维同等重要。</strong></p></div></div>
+  <div class="slide-foot"><span>14 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、PCA：最大化方差 = 最小化重构误差</div>
+                <div class="compact"><p><strong>增量与随机化版本</strong>是为大数据准备的：增量 PCA 分批更新，随机化 SVD 用随机投影加速，两者都牺牲一点精度换可行性。样本几十万以上时，几乎必然要用其中之一。</p>
+<p><strong>缺失值不能直接进 PCA</strong>。协方差需要完整向量；常见做法是先填补（用均值或低秩近似迭代填补），再把「是否缺失」作为额外特征。<strong>填补会引入偏差，这一点在报告里必须说明</strong>，否则主成分的含义会被悄悄改变。</p>
+<p>核化 PCA 有一个必须算清的代价：它需要 <span class="math">m× m</span> 的核矩阵，样本一万时就是一亿个元素，与 SVM 的核矩阵是同一个量级的问题。<strong>所以核 PCA 适合「样本中等、维度很高、结构非线性」的场景</strong>，不适合大样本。它的另一个限制是「没有显式的投影方向」：对新样本要做的是「用训练样本的核值与特征向量算投影坐标」，因此必须保存全部训练样本——<strong>这是一份数据，不是一份参数</strong>，部署时要与模型一起版本化。</p></div></div>
+  <div class="slide-foot"><span>15 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">二、PCA：最大化方差 = 最小化重构误差</div>
+                <div class="compact"><p>流形学习的选择可以按「要不要部署」来分。只做探索性分析（画图、看结构），t-SNE 与 UMAP 都可以；要做下游建模，必须选能投影的方法（PCA、自编码器、度量学习）。<strong>这条分界线比「哪个方法保结构更好」更硬</strong>，因为一个无法投影的降维结果，在工程上只是一个图。</p>
+<p>还有一条关于「近邻图」的实践：Isomap、LLE、UMAP 都以 <span class="math">k</span> 近邻图为基础，<span class="math">k</span> 的选择会显著改变结果。<span class="math">k</span> 太小时图不连通，<span class="math">k</span> 太大时跨簇的边会出现。<strong>判断办法是看图的连通分量数与「跨簇边」的比例</strong>，而不是只看最终图的观感。</p></div></div>
+  <div class="slide-foot"><span>16 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、核化 PCA 与流形学习</div>
+                <div class="compact dense"><p><strong>核化 PCA</strong> 把 PCA 搬到特征空间：把协方差矩阵换成核矩阵 <span class="math"><b>K</b></span>（<span class="math">K<sub>ij</sub>=K(<b>x</b><sub>i</sub>,<b>x</b><sub>j</sub>)</span>），做中心化后求其特征向量。它的效果等同于在高维空间做 PCA 再投影回来，但计算量留在 <span class="math">m× m</span> 的核矩阵上。适用于数据在原始空间线性不可分、但在核空间近似线性结构的情形。</p>
+<p><strong>流形学习</strong>的前提完全不同：它假设高维数据实际躺在一个低维的<strong>弯曲</strong>流形上，目标是把这个流形「摊平」。两个代表：</p>
+<ul><li><strong>IsoMap</strong>：先建 <span class="math">k</span> 近邻图，算图上测地距离（最短路径），再用 MDS 在低维保持这些测地距离。它能把「卷起来的纸」摊开，而 PCA 只会把它压扁。</li><li><strong>LLE（局部线性嵌入）</strong>：每个点用它近邻的线性组合表示，保持这组权重不变，在低维里重建坐标。它保局部、不保全局——所以低维图上的<strong>绝对位置与整体形状不可信</strong>，只有邻域关系可信。</li></ul></div></div>
+  <div class="slide-foot"><span>17 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、核化 PCA 与流形学习</div>
+                <div class="compact"><p>流形学习有一个必须说清的局限：<strong>它不给样本外扩展</strong>。训练好的 IsoMap/LLE 不能直接投影一个新样本——必须把新样本加进去重跑整个算法。这在工程上是致命的（无法部署为在线服务），也是它没能在工业界普及的主要原因。t-SNE、UMAP 同样有此问题，且它们的低维坐标<strong>只能用于可视化，不能用于下游建模</strong>：簇间距离没有意义，簇的大小也没有意义。</p>
+<p>流形学习的三种方法，各自的「保什么」不同，误用的后果也不同。</p>
+<p>Isomap 保的是<strong>测地距离</strong>（沿流形走的最短路径）。它能把「卷起来的纸」摊平，前提是近邻图连得对：<span class="math">k</span> 太小图会断成几块，<span class="math">k</span> 太大会把「捷径」连上（把不相邻的两片连起来），测地距离就失真。<strong>这个参数没有通用取法，只能看结果是否稳定。</strong></p></div></div>
+  <div class="slide-foot"><span>18 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、核化 PCA 与流形学习</div>
+                <div class="compact"><p>LLE 保的是<strong>局部线性关系</strong>：每个点用它近邻的线性组合表示，权重在低维重建时保持不变。它保局部、不保全局，所以低维图上的绝对位置、整体形状、簇间距离都不可信。<strong>把 LLE 的图当成「数据的真实布局」来解读，是最常见的误用。</strong></p>
+<p>t-SNE 与 UMAP 保的是<strong>局部邻域的概率结构</strong>，它们的低维坐标只能用于可视化。三条硬边界：簇间距离无意义（不同运行可以给出完全不同的间距）、簇的大小无意义（稠密簇不一定更大）、以及随机种子会影响布局。<strong>任何「从 t-SNE 图上数出几类」的做法都是错的</strong>，因为簇的数量取决于困惑度参数。</p>
+<p>三者共同的缺陷是<strong>没有样本外扩展</strong>：新样本进来必须重跑整个算法，且重跑后的坐标与上一次不可比。工程上的替代是 PCA、自编码器或度量学习——它们都能给出一个固定的映射，新样本可以直接投影。<strong>能不能部署，往往比「保结构保得多好」更决定方法的选择。</strong></p></div></div>
+  <div class="slide-foot"><span>19 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">三、核化 PCA 与流形学习</div>
+                <div class="compact"><p>度量学习与核方法其实是同一件事的两个方向：核方法固定一个相似度、学一个分类器；度量学习<strong>学相似度本身</strong>。两者的目标函数可以写成同一种形式——都是「让同类样本的相似度高于异类」，只是一个在函数空间里优化，一个在度量空间里优化。</p>
+<p>三条工程纪律值得单列。第一，<strong><span class="math"><b>M</b></span> 的参数化要保证半正定</strong>：直接优化 <span class="math"><b>M</b></span> 需要投影回半正定锥（特征值截断），代价高；用 <span class="math"><b>L</b><sup>ᵀ</sup><b>L</b></span> 参数化则自动满足，是更常见的做法。第二，<strong>训练样本的组织方式决定成败</strong>：三元组、成对、带类别标签，三种输入对应三种损失，混用会导致目标不一致。第三，<strong>度量学习对噪声标签敏感</strong>：三元组里若正样本其实标错，模型会被要求「把不同类拉近」，这类错误会在训练中被放大。<strong>所以度量学习之前先做标签质量检查</strong>，比事后调参有效。</p></div></div>
+  <div class="slide-foot"><span>20 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">三、核化 PCA 与流形学习</div>
+                <div class="compact"><p>还有一条与临床相关的判断：学出来的距离<strong>必须能被外部证据检验</strong>。若「学到的相似」只在这批数据上成立、换一批就崩，那它学到的可能是个体特征而不是病理相似。检验办法与聚类相同：在独立样本上验证「同类更近」是否仍然成立。</p></div></div>
+  <div class="slide-foot"><span>21 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、度量学习：让距离服从任务</div>
+                <div class="compact"><p>如果降维的目的是「让同类靠近、异类远离」，那么不该用无监督的方差，而该直接优化这个目标。度量学习的做法是学一个马氏距离</p>
+<span class="math-block">d<sub><b>M</b></sub>(<b>x</b>,<b>z</b>)=<span class="math-sqrt">√</span><span class="math-line">(<b>x</b>-<b>z</b>)<sup>ᵀ</sup><b>M</b>(<b>x</b>-<b>z</b>)</span>,   <b>M</b>⪰0</span>
+<p><span class="math"><b>M</b>=<b>I</b></span> 时退化为欧氏距离；<span class="math"><b>M</b>=<b>L</b><sup>ᵀ</sup><b>L</b></span> 时，这个距离等价于先把数据投影到 <span class="math"><b>L</b></span> 定义的空间再算欧氏距离——<strong>所以度量学习本身就包含了降维</strong>。</p>
+<p>三种常见的训练目标：</p></div></div>
+  <div class="slide-foot"><span>22 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、度量学习：让距离服从任务</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>方法</th><th>目标</th><th>输入</th></tr></thead><tbody><tr><td>NCA</td><td>最大化近邻分类的留一准确率</td><td>有标签</td></tr><tr><td>三元组损失</td><td>让 <span class="math">d(<b>x</b>,<b>x</b><sup>+</sup>)</span> 比 <span class="math">d(<b>x</b>,<b>x</b><sup>-</sup>)</span> 小一个间隔</td><td>三元组</td></tr><tr><td>对比损失</td><td>同类拉近、异类推远到阈值外</td><td>成对标签</td></tr></tbody></table></div>
+<p>三元组损失有一个工程细节值得知道：<strong>随机采样的三元组大多太容易</strong>（负样本离得太远），梯度接近 0，训练极慢。所以要「难例挖掘」——专门挑那些距离已经接近的负样本。但挖得太狠会引入标错样本，把模型带偏。这个「难度 vs 噪声」的权衡，是所有度量学习实现的核心难点，没有通用解。</p>
+<p>度量学习的核心是把「什么算近」变成可优化的参数。<span class="math"><b>M</b></span> 半正定这个约束不是形式要求，它保证距离满足三角不等式与非负性；若 <span class="math"><b>M</b></span> 有负特征值，<span class="math">d<sub><b>M</b></sub></span> 可能为负或违反三角不等式，最近邻搜索就失去意义。</p></div></div>
+  <div class="slide-foot"><span>23 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、度量学习：让距离服从任务</div>
+                <div class="compact"><p><span class="math"><b>M</b>=<b>L</b><sup>ᵀ</sup><b>L</b></span> 的分解说明了「度量学习包含降维」：算 <span class="math">d<sub><b>M</b></sub>(<b>x</b>,<b>z</b>)=‖<b>L</b><b>x</b>-<b>L</b><b>z</b>‖</span>，等于先把数据投影到 <span class="math"><b>L</b></span> 定义的低维空间再算欧氏距离。<strong>所以度量学习同时给出了「距离」与「投影」</strong>，这在部署上很方便：存下 <span class="math"><b>L</b></span>，新样本直接投影。</p>
+<p>三种训练目标的差别在「用什么监督信号」。NCA 用留一近邻准确率做目标，直接对齐下游任务；三元组损失用「同类更近、异类更远一个间隔」的相对约束，对绝对距离不敏感；对比损失用成对标签与一个阈值，适合二分类式的相似判断。<strong>选择哪一种，取决于手上有什么样的监督</strong>：有类别标签用 NCA 或三元组，只有成对判断用对比损失。</p></div></div>
+  <div class="slide-foot"><span>24 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、度量学习：让距离服从任务</div>
+                <div class="compact"><p>难例挖掘的权衡值得再说一句：太容易的三元组梯度接近零，训练慢；太难的往往是标错或极端样本，会把模型带偏。<strong>实践中的折中是「中等难度」采样</strong>——挑那些距离比正样本稍远的负样本。这个折中比例没有通用值，只能在验证集上调，而且它对结果的影响往往大于网络结构本身。</p>
+<p>「可解释」还有一个成本常被忽略：<strong>它需要额外的验证工作</strong>。给主成分起名之后，必须验证这个名字在独立数据上仍然成立——用同一批数据命名、又在同一批数据上「验证」，等于自证。<strong>命名的可信度取决于它在多少份独立数据上被复现</strong>，而不取决于它听起来多合理。</p></div></div>
+  <div class="slide-foot"><span>25 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、度量学习：让距离服从任务</div>
+                <div class="compact"><p>如果下游必须给出「这个病人为什么被分到高风险」，那么降维这一层本身就是障碍。可行的做法有两种：一是不要降维，直接在原始特征上建模（牺牲一点性能换可解释）；二是降维之后做「回溯」——把模型的输出归因回原始特征（例如用线性模型的系数乘以投影矩阵，得到原始特征上的等效权重）。<strong>第二种做法只在模型是线性的、且投影是线性的时严格成立</strong>，非线性模型上只能做近似归因，且近似误差要一并报告。</p></div></div>
+  <div class="slide-foot"><span>26 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、降维之后还能不能解释</div>
+                <div class="compact dense"><p>这是 PCA 最容易被滥用的一点。第一主成分是「各特征的线性组合」，系数可正可负。若系数是 <span class="math">(0.5,0.5,0.5,-0.5)</span>，你能说它是「A、B、C 高而 D 低」的某种综合指标，但这个指标<strong>没有物理单位，也没有临床含义</strong>——它是数学构造，不是生理量。</p>
+<p>三种让主成分可解释的做法：</p>
+<ol><li><strong>旋转</strong>（varimax 等）：在不改变子空间的前提下旋转坐标轴，让系数更稀疏（少数特征载荷大，其余接近 0）。旋转后每个主成分更像一个「因子」，可命名性提高，但旋转本身有无限多种选择，选哪种带主观性。</li><li><strong>稀疏 PCA</strong>：在载荷上加 <span class="math">L<sub>1</sub></span> 惩罚，迫使每个主成分只由少数特征构成（第 11 章）。这是最实用的做法——一个只含 5 个特征的主成分，命名起来容易得多。</li><li><strong>因子分析</strong>：显式建模「潜因子 + 独立噪声」，与 PCA 的区别是它承认每个特征有自己的噪声方差。医学量表分析里更常用。</li></ol></div></div>
+  <div class="slide-foot"><span>27 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、降维之后还能不能解释</div>
+                <div class="compact dense"><p>反过来，若下游任务是预测而不是解释，那么主成分是否可解释<strong>根本不重要</strong>——重要的是它保住了多少信息、预测性能掉了多少。<strong>把可解释性当成降维的必备条件，会让很多有效的方法被无谓地排除。</strong></p>
+<p>主成分的「可解释」是一个需要分层讨论的问题。</p>
+<p>第一层是<strong>数学含义</strong>：主成分是原始特征的线性组合，系数就是载荷。载荷的符号表示方向，绝对值表示该特征在这个方向上的权重。这层含义永远成立，不需要额外解释。</p>
+<p>第二层是<strong>领域含义</strong>：这个线性组合对应什么生理或临床量？答案是——通常没有。<strong>主成分是数学构造，它没有单位，也没有对应的实体</strong>。硬给它起名（「体质综合指数」）会把一个统计量伪装成一个生理量。</p>
+<p>第三层是<strong>可用性</strong>：即使不可命名，主成分仍然可以用作下游模型的输入。若下游只关心预测精度，可解释性根本不重要；若下游要向医生解释「为什么这个病人被分到高风险」，主成分就是障碍。</p></div></div>
+  <div class="slide-foot"><span>28 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、降维之后还能不能解释</div>
+                <div class="compact"><p>三种让主成分更可读的做法各有代价：旋转（varimax）让载荷更稀疏、更易命名，但旋转的选择有主观性且不唯一；稀疏 PCA 让每个主成分只含少数特征，代价是解释的方差略降；因子分析显式建模噪声，更贴近「测量量表」的语义，但它假设的模型更强。<strong>三者的共同点是：可解释性是被「加工」出来的，不是数据自带的。</strong></p>
+<p>选维还有一种常被忽略的判据：<strong>降维后的维度与下游模型的容量要匹配</strong>。若下游是一个容量很大的模型（深层网络、大森林），降维的作用主要是去噪与提速；若下游是一个容量很小的模型（线性、最近邻），降维的作用是给它一个更合适的坐标。<strong>同一个 <span class="math">k</span>，对前者的影响是「少一点噪声」，对后者可能是「能不能学得动」</strong>。</p></div></div>
+  <div class="slide-foot"><span>29 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">五、降维之后还能不能解释</div>
+                <div class="compact"><p>实践中的顺序建议是：先不降维跑一遍基线，记住性能；再降维到若干个候选维度各跑一遍；<strong>只有当降维后的性能不低于基线、且训练或推理成本明显下降时，降维才是有理由的</strong>。反过来，若降维后性能下降，先查是不是标准化没做、或判别方向被丢掉，再考虑放弃降维。</p></div></div>
+  <div class="slide-foot"><span>30 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">六、选几维：三种判据</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>判据</th><th>做法</th><th>适用</th><th>风险</th></tr></thead><tbody><tr><td>累计方差比</td><td>取到 85%/95%</td><td>无监督、探索</td><td>方差大 ≠ 有用</td></tr><tr><td>碎石图拐点</td><td>特征值曲线找拐</td><td>快速判断</td><td>拐点常不明显</td></tr><tr><td>下游性能</td><td>在验证集上扫 <span class="math">k</span></td><td>有监督任务</td><td>计算量大，需嵌套 CV</td></tr></tbody></table></div>
+<p>第三种最可靠，但只有在「降维是为了下游任务」时才成立。若降维本身是目的（可视化、去噪），前两种够用。</p>
+<p>最后一条经验：<strong>降维的维数应当与样本量挂钩</strong>。样本 500 时，保留 10–20 维通常是安全区间；保留 100 维几乎必然过拟合（第 2 章的高方差区）。这条不是定理，但它比任何「累计方差 95%」的规则都更贴近实际。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>31 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">六、选几维：三种判据</div>
+                <div class="compact"><p>选维的三种判据里，只有第三种直接对应「任务」，这也是它最可靠的原因。但它有一个代价常被忽略：<strong>在验证集上扫 <span class="math">k</span>，本身是一次搜索</strong>，会引入选择偏差（第 2 章）。所以严格的做法是把「降维 + 建模」放进嵌套交叉验证的内层，外层只评估最终性能。</p>
+<p>部署层面，降维模型有三项契约必须固定。第一是<strong>投影矩阵</strong>：主成分方向（或 <span class="math"><b>L</b></span>）必须与训练时逐元素一致，符号翻转（乘以 -1）在数学上等价但在实现上会导致下游权重对不上。第二是<strong>中心化与标准化的参数</strong>：均值、标准差必须随模型一起保存，且只来自训练集。第三是<strong>维度数</strong>：投影到几维、是否白化，都要写进版本。</p>
+<p>还有一条与漂移有关的实践：降维后的特征分布会在部署环境变化时偏移，而这类偏移在原始特征上往往不明显。<strong>监控应当同时看原始特征的分布与投影后特征的分布</strong>，只监控一侧会漏掉另一侧的问题。</p></div></div>
+  <div class="slide-foot"><span>32 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">六、选几维：三种判据</div>
+                <div class="compact"><p>最后回到本章的主线：<strong>降维不是丢信息，是换一组能算距离的坐标</strong>。换坐标就要付代价——代价是丢掉的那部分方差（或距离、或判别信息），而这个代价必须被算出来、写下来，而不是被「降到二维画个图」掩盖过去。</p>
+<p>再补一条关于「投影矩阵符号」的工程细节：特征向量的符号是不确定的（<span class="math"><b>w</b></span> 与 <span class="math">-<b>w</b></span> 都是解），不同库、不同版本可能给出相反的符号。若下游模型在投影后的坐标上训练，符号翻转会让它的权重整体取反——<strong>数值上等价，但对「系数为正表示风险升高」这类解释是灾难</strong>。所以部署时必须把符号固定下来（例如规定每个主成分的第一个非零载荷为正），并在版本变更时校验。</p></div></div>
+  <div class="slide-foot"><span>33 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="33">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有数值（20 维 / 500 样本、准确率 0.71→0.79→0.77、<span class="math">d=20</span> 时距离相对波动 7.6%、协方差矩阵特征值 3 与 1、判别方向方差 0.3 对比噪声方向 5.0）均为<strong>演算设定</strong>，用于演示机制，不对应任何真实数据集。</li><li>本章不宣称任何降维方法「更优」；选择取决于目标是保信息、保距离、保判别，还是保可解释，四者对应不同方法。</li><li>t-SNE/UMAP 的低维坐标仅用于可视化，其簇间距离与簇大小不可解读，不得用于聚类计数或下游建模。</li><li>流形学习不提供样本外扩展，部署场景中应优先考虑 PCA、自编码器或度量学习等可投影的方法。</li></ul>
+<p><strong>免责声明：</strong> 本章为降维与度量学习的教学讨论，不构成医学意见、诊断或治疗建议；降维后的特征不得直接解释为生理指标，任何临床应用须经独立验证。</p></div></div>
+  <div class="slide-foot"><span>34 / 36</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="34">
+  <div class="slide-inner"><div class="kicker">承接上一章</div>
+                <div class="compact"><p>上一章（<code>julei</code>）的核心判据之一是：「内部指标有一个致命局限：它们奖励「球形、等大小、分离清楚」的结构，因为它们的定义里就带着欧氏几何。」。上一章提醒聚类指标偏好某种几何形状；本章的 PCA 同样是一种偏好——只找方差最大的线性方向，对非线性结构视而不见。</p></div></div>
+  <div class="slide-foot"><span>35 / 36</span><span>body</span></div>
+</section>
+<section class="slide" data-i="35">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>36 / 36</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

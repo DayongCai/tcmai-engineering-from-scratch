@@ -1,6 +1,6 @@
 {
   "chapter": "09-suanjian-pingheng-wenluan",
-  "slideCount": 43,
+  "slideCount": 44,
   "segmentCount": 13,
   "slides": [
     {
@@ -181,40 +181,45 @@
     {
       "n": 36,
       "segment": 12,
-      "chars": 366
+      "chars": 277
     },
     {
       "n": 37,
       "segment": 12,
-      "chars": 209
+      "chars": 370
     },
     {
       "n": 38,
       "segment": 12,
-      "chars": 386
+      "chars": 87
     },
     {
       "n": 39,
       "segment": 12,
-      "chars": 36
+      "chars": 386
     },
     {
       "n": 40,
       "segment": 12,
-      "chars": 419
+      "chars": 36
     },
     {
       "n": 41,
       "segment": 12,
-      "chars": 399
+      "chars": 419
     },
     {
       "n": 42,
       "segment": 12,
-      "chars": 415
+      "chars": 399
     },
     {
       "n": 43,
+      "segment": 12,
+      "chars": 415
+    },
+    {
+      "n": 44,
       "segment": 13,
       "chars": 52
     }

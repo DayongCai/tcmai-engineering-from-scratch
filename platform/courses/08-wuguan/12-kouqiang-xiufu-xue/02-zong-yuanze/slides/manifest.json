@@ -1,6 +1,6 @@
 {
   "chapter": "02-zong-yuanze",
-  "slideCount": 12,
+  "slideCount": 24,
   "segmentCount": 10,
   "slides": [
     {
@@ -35,31 +35,91 @@
     },
     {
       "n": 7,
+      "segment": 5,
+      "chars": 406
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 370
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 355
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 298
+    },
+    {
+      "n": 11,
+      "segment": 5,
+      "chars": 339
+    },
+    {
+      "n": 12,
       "segment": 6,
       "chars": 355
     },
     {
-      "n": 8,
+      "n": 13,
       "segment": 6,
-      "chars": 183
+      "chars": 364
     },
     {
-      "n": 9,
+      "n": 14,
+      "segment": 6,
+      "chars": 358
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 353
+    },
+    {
+      "n": 16,
       "segment": 7,
       "chars": 328
     },
     {
-      "n": 10,
+      "n": 17,
+      "segment": 7,
+      "chars": 380
+    },
+    {
+      "n": 18,
+      "segment": 7,
+      "chars": 324
+    },
+    {
+      "n": 19,
+      "segment": 7,
+      "chars": 154
+    },
+    {
+      "n": 20,
       "segment": 8,
       "chars": 398
     },
     {
-      "n": 11,
-      "segment": 9,
-      "chars": 346
+      "n": 21,
+      "segment": 8,
+      "chars": 351
     },
     {
-      "n": 12,
+      "n": 22,
+      "segment": 8,
+      "chars": 355
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 373
+    },
+    {
+      "n": 24,
       "segment": 10,
       "chars": 52
     }

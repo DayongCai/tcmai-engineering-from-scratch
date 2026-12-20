@@ -114,8 +114,8 @@ window.TCMAI_DATA = {
     "subjectsDone": 189,
     "subjectsWip": 0,
     "subjectsPlanned": 0,
-    "videos": 0,
-    "textbookChapters": 2040
+    "videos": 2173,
+    "textbookChapters": 2032
   },
   "semesterPlan": [
     {
@@ -2104,8 +2104,8 @@ window.TCMAI_DATA = {
           "textbook": {
             "id": "textbooks",
             "path": "textbooks/01-zhongyi/05-zhongyi-zhen-duan-xue",
-            "chaptersWritten": 14,
-            "words": 27465,
+            "chaptersWritten": 6,
+            "words": 200813,
             "status": "wip",
             "layer": "source-body",
             "source": "standards/materials/textbooks-batch/registry.json#中医诊断学",

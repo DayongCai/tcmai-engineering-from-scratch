@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 2 章 · 数据从哪里来：体表、影像与传感 · 幻灯片</title>
+<title>第 2 章 · 数据不是「采得越细越好」，而是「这一层问题配这一层数据」 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,193 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 2 章 · 数据从哪里来：体表、影像与传感</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 2 章 · 数据不是「采得越细越好」，而是「这一层问题配这一层数据」</h1></div>
+  <div class="slide-foot"><span>1 / 34</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·数据从哪里来：体表、影像与传感》」——教材第2章。本章要回答的是：数据从哪里来：体表、影像与传感：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「诊法常以平旦。」——《素问·脉要精微论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 34</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">数据从哪里来：体表、影像与传感：本课第 2 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">建模的人几乎都遇到过这种场面：拿到一套 1 mm 层厚的 CT，觉得不够细，重采样到 0.5 mm 各向同性，数据量乘以 <span class="math">(1/0.5)<sup>3</sup> = 8</span>，文件从 250 MB 变成 2 GB，然后宣称&quot;精度提高一倍&quot;。这是错的。重采样只增加了采样点，没有增加任何新信息；真正的分辨率仍由原始层厚、重建核与部分容积效应决定。更糟的是，插值把原本清晰的&quot;层间无信息&quot;状态抹成了平滑的假连续，让人误以为层间真有 0.5 mm 的细节。<strong>这一章要建立的判断是：每一类数据都有自己的物理上限，建模的第一步不是加密，而是问清这层数据能回答哪一层的问题。</strong></p></div>
+  <div class="slide-foot"><span>3 / 34</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（数字人体的判据是「结构与出处对得上」：没有出处的几何体只算示意）+ 知识积累（本章 18 单元 1,663 汉字；三辨主 <strong>结构与层级 7</strong>；四位面（章群结构）主 <strong>结构与采集 1663</strong>；引书 <strong>3 部 4 次</strong>；数值类命中 1）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（成像协议由临床诊断需求设定，扫描时间、剂量、对比度都为&quot;看病变&quot;优化，从不以&quot;做模型&quot;为目标；建模者只能在协议之外做补偿）+ 知识积累（配准、重采样与误差传递的理论足够成熟，使多源数据第一次能被拼到一起，但同一套理论也把&quot;误差可计算&quot;变成了&quot;误差必须申报&quot;的义务）</p></div>
+  <div class="slide-foot"><span>4 / 34</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、四类数据源，物理上限各不相同</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>类别</th><th>代表手段</th><th>给什么</th><th>物理上限</th><th>主要伪影／偏置</th></tr></thead><tbody><tr><td>断层影像</td><td>CT、MRI</td><td>体内密度或弛豫的体数据</td><td>层厚、重建核、部分容积</td><td>运动、金属、磁化率</td></tr><tr><td>体表形貌</td><td>激光扫描、结构光、多视图摄影</td><td>外轮廓点云或网格</td><td>点距、遮挡、反光</td><td>毛发、衣物、体位</td></tr><tr><td>功能信号</td><td>超声、表面肌电、光学</td><td>随时间变化的局部量</td><td>采样率、探头位置</td><td>耦合、串扰、基线漂移</td></tr><tr><td>先验模型</td><td>解剖图谱、统计形状模型</td><td>结构名称与合理形状</td><td>人群平均、样本偏置</td><td>抹平个体差异</td></tr></tbody></table></div>
+<p>四类的地位不同：<strong>断层影像给&quot;里面有什么&quot;，体表给&quot;外面是什么形&quot;，功能给&quot;在怎么动&quot;，先验给&quot;该叫什么&quot;</strong>。一个完整的个体模型通常是四者的拼接，而拼接处的误差往往大于任一份数据自身的误差——这正是配准存在的理由。</p></div></div>
+  <div class="slide-foot"><span>5 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、四类数据源，物理上限各不相同</div>
+                <div class="compact"><p>四类的「物理上限」来源并不相同，值得分开说。断层影像的上限来自<strong>采集几何与光子统计</strong>：层厚决定了纵向能分辨多薄，重建核决定了边缘被锐化还是被平滑，光子数决定了噪声水平；这三者由设备的扫描协议一次性锁定，事后无法从数据里「算出」更多。体表形貌的上限来自<strong>遮挡与反射</strong>：一个视角只能看到朝向相机的那一面，背面的点是「看不到」而不是「没有」，补出来的面是推断不是测量；反光与毛发让本应连续的点云出现空洞。功能信号的上限来自<strong>采样率与耦合</strong>：表面肌电测的是皮肤表面的电位，它与深层肌肉的真实激活之间隔着一层容积导体，串扰使「这一块电极只反映这一块肌肉」这个假设经常不成立。先验模型的上限来自<strong>样本</strong>：平均的人体不是任何一个真实的人，样本怎么选，先验就偏向谁。</p></div></div>
+  <div class="slide-foot"><span>6 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、四类数据源，物理上限各不相同</div>
+                <div class="compact"><p>把四个上限放在一起看，会发现一个共同点：<strong>它们都是「采集那一刻就定了」的上限，而不是「算法不够好」的上限。</strong> 这是本章最想纠正的一个直觉——很多人以为数据「不够细」是软件问题，换一个更强的重建算法或超分辨模型就能补回来；实际上任何算法都只能在这四类上限划定的范围内做插值与外推，它可以让人「看起来」更细，却无法让数据「真的」包含更多信息。<strong>把算法能力误当成数据能力，是本章后面所有错误的源头。</strong></p>
+<p>还有一层是对齐：四类数据各自的坐标系并不天然一致。断层影像有自己的设备坐标系，体表扫描有点云的扫描仪坐标系，功能信号往往挂在电极或探头的局部坐标上，先验模型则可能没有坐标、只有拓扑。要把它们拼起来，就必须先把它们各自搬到同一个坐标系，这一步就是配准（第四节）。<strong>在配准之前谈「融合」，谈的其实是四套互不相干的数，谁也证明不了它们指向同一块组织。</strong></p></div></div>
+  <div class="slide-foot"><span>7 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、四类数据源，物理上限各不相同</div>
+                <div class="compact"><p>选数据源，其实可以归结为三个问题，按顺序问下去，选型就不再靠感觉。第一问：<strong>这个任务最终要输出一个「几何量」还是一个「属性量」？</strong> 若要输出体积、应力、剂量这类几何量，就必须有几何坐标，断层影像与体表是候选，功能信号与先验模型只能辅助。第二问：<strong>这个几何量对哪个方向的细节最敏感？</strong> 若对纵向最敏感（如薄层结构的厚度），层厚就是硬约束；若对横向最敏感（如管腔的横截面），层内像素就是硬约束。第三问：<strong>这个细节，现有数据真的测到了吗，还是只能靠先验去猜？</strong> 若只能靠先验，那这份数据在这个任务上就是「有坐标但没信息」，用它算出来的数不能当测量报。</p></div></div>
+  <div class="slide-foot"><span>8 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、四类数据源，物理上限各不相同</div>
+                <div class="compact"><p>这三问的价值在于，它把「用哪种数据」从「哪种数据更高级」变成了「哪种数据配得上这个任务」。同一个断层影像，对「算器官体积」是充分数据，对「算管壁应力」却是不充分数据——不是因为它不好，而是因为管壁这个细节它没测到。<strong>数据的好坏是相对的，只有相对于某个具体任务才谈得上好坏。</strong> 离开任务谈「高质量数据」，和离开用途谈「高精度模型」是同一种笼统。</p></div></div>
+  <div class="slide-foot"><span>9 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、各向异性：三维数据被当二维堆叠用时的系统性偏差</div>
+                <div class="compact"><p>CT 的典型体素是 0.5×0.5×1.0 mm：层内像素 0.5 mm，层间距 1 mm。三个方向的采样密度不等，这叫各向异性体素。它带来两个后果。</p>
+<p>第一，<strong>几何量的算法必须显式处理</strong>。同一个器官，若把每层当作独立二维轮廓算面积再乘层厚，得到的是&quot;棱柱近似&quot;，在器官上下端（截面急剧变化处）系统偏大；若用 marching cubes 一类算法在体素格上取等值面，结果依赖阈值，阈值又依赖部分容积。两种算法的差异不在小数点后，而在百分之几到十几的量级——足以改变&quot;这个囊肿是否超过手术指征&quot;这类判断。</p>
+<p>第二，<strong>部分容积效应使边界不可精确定义</strong>。一个体素内若同时含肝实质与脂肪，它的 CT 值介于两者之间；阈值取在哪里，边界就画在哪里。1 mm 体素跨越一个倾斜的器官界面时，边界的定位不确定度与体素尺度同阶。<strong>这不是分割算法不够聪明，是数据本身没有更细的答案。</strong></p></div></div>
+  <div class="slide-foot"><span>10 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、各向异性：三维数据被当二维堆叠用时的系统性偏差</div>
+                <div class="compact"><p>各向异性的方向性还带来一个容易被忽略的后果：<strong>同一个算法，在不同朝向的结构上表现不同。</strong> 对一条水平走行的血管，层内分辨率决定了它的横向边界清楚不清楚；对一条垂直走行的血管，层厚决定了它在相邻两层之间「跳」得多厉害。于是同一套分割参数，对水平结构调得很好，对垂直结构就可能在层间漏掉一截。工程上处理这种方向性，要么在分割前先做各向同性重采样（但这又把插值假设引了进来，见第三节），要么让算法显式感知体素的长宽高比，而不是把它当成正方体。<strong>把扁长方体当成正方体去算，是把「方向」这个变量悄悄丢掉了。</strong></p></div></div>
+  <div class="slide-foot"><span>11 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、各向异性：三维数据被当二维堆叠用时的系统性偏差</div>
+                <div class="compact"><p>再看体积与表面积这对量。体积对边界误差的敏感度低于表面积：边界整体向外平移一点，体积大致按「表面积乘以平移量」变化，而表面积本身可能按「边界长度乘以平移量」变化，后者相对误差更大。这就是为什么同一个器官「体积」往往比「表面积」更稳定、更可信，也是为什么用表面积去推别的量时要格外小心。<strong>不是所有几何量都对误差同样敏感，报告哪个量、用它做什么判断，本身就是一种方法选择。</strong></p></div></div>
+  <div class="slide-foot"><span>12 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、重采样：能改变什么，不能改变什么</div>
+                <div class="compact"><p>重采样到更细的格点，合法用途只有一个：让不同来源的数据落在同一格点上，便于融合与计算。它不能提高分辨率，因为插值只能给出原始采样点之间的<strong>猜测</strong>，且这个猜测是平滑的——平滑意味着高频信息被永久抹掉。</p>
+<p>一个可用的自检：把数据重采样到 0.5 mm 后再降回 1 mm，与原始数据逐体素比较。若差异集中在器官边界（预期如此），说明插值在边界处引入了偏移；若整幅都有明显差异，说明插值核选得不对或配准没做好。这个往返测试成本很低，却能把&quot;看起来更细&quot;和&quot;真的更细&quot;分开。</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">原始 1.0 mm ──插值──&gt; 0.5 mm ──抽取──&gt; 1.0 mm
+                              │
+                        与原始逐体素比较
+                        差异应集中在边界，而非全图</code></pre></div></div></div>
+  <div class="slide-foot"><span>13 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、重采样：能改变什么，不能改变什么</div>
+                <div class="compact"><p>插值核的选择本身就是一个假设。最近邻插值保留原值但产生锯齿，边界呈台阶状；线性插值给出平滑过渡，却会把一个体素里的高值「抹」到相邻格点；高阶核（如三次样条）更平滑，但可能在强边界附近产生过冲，凭空造出一个原本不存在的亮环。<strong>每一种插值核都把「样本之间是什么样」这个未观测的事实，替换成了一条数学假设。</strong> 因此插值后的「0.5 mm 数据」不是「更细的观测」，而是「原始观测加一层平滑假设」，报告里若只写「重采样到 0.5 mm」而不写核，等于隐去了这层假设。</p>
+<p>重采样还有一个元数据层面的代价：原始层厚这个信息，一旦数据被重采样成各向同性，就从体素尺寸里「看不见」了。后来的人拿到一份看起来 0.5 mm 各向同性的数据，无法从数值上分辨它到底是「真的扫得这么细」还是「从更粗的数据插出来的」。这正是最小充分数据集（第六节）要求记录预处理核与目标格点的原因——<strong>重采样会抹掉自己的来历，必须靠外部记录把它补回来。</strong></p></div></div>
+  <div class="slide-foot"><span>14 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、重采样：能改变什么，不能改变什么</div>
+                <div class="compact"><p>「信息量不变」这句话值得再掰开一点。一根由粗到细的采样，把一条原本离散的曲线用线段连起来，曲线的「长度」会随采样变密而增加，最终收敛到真实长度；但曲线的「形状」在采样之间仍是猜测。这说明重采样能让某些积分型量（如长度、表面积）收敛得更稳，却不能凭空产生采样之间没有的结构。<strong>「积分型量更稳」与「结构更真」是两回事，前者可以靠加密改善，后者不能。</strong> 许多人被「加密后体积不再跳变」说服，以为数据变真了；其实只是积分对格点密度的敏感度降低了，边界在哪仍然由插值假设决定。</p>
+<p>判断一次重采样是否「越界」，有一个简单的标准：重采样后的数据，能否被「降回原分辨率」而不损失你声称获得的东西。如果能无损降回，说明重采样没有引入新信息，只是换了格点；如果不能（比如降回后细节明显变差），那多出来的「细节」本就是插值造的，不能当观测用。<strong>「可逆性」是区分「换格点」与「造假细节」最省事的一条线。</strong></p></div></div>
+  <div class="slide-foot"><span>15 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、配准：误差在这里被放大，也在这里被掩盖</div>
+                <div class="compact"><p>多源数据要拼，就必须配准。配准分三级：刚体（6 自由度）、仿射（12）、非刚性（形变场，自由度可达上万）。级别越高，能对齐的变形越多，也越容易把&quot;对不齐&quot;解释成&quot;形变&quot;。</p>
+<p><strong>配准残差不能当作精度指标。</strong> 用 3 个标记点求刚体变换，方程数与未知数刚好匹配，残差恒为零——不是配准完美，是自由度被点吃完了。工程上正确的做法是：用一部分点求变换，留一部分点做独立检验，报&quot;留出点残差&quot;。演算设定：12 个标记点，6 个求变换、6 个检验，留出点 RMS 1.8 mm；若改用全部 12 点求变换，训练残差降到 0.9 mm，但留出点残差仍是 1.8 mm 上下——<strong>降下去的那一半，是过拟合，不是精度</strong>。</p>
+<p>误差如何向下游传递，需要写清链条：配准误差 → 局部模型在全身坐标系中的位置误差 → 若用于穿刺路径规划，则路径末端偏差约等于位置误差乘以路径长度与入点距离之比（杠杆放大）。这条链一写出来，&quot;配准大概对上了&quot;这种说法就没法过关。</p></div></div>
+  <div class="slide-foot"><span>16 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、配准：误差在这里被放大，也在这里被掩盖</div>
+                <div class="compact"><p>非刚性配准尤其需要警惕「形变吸收误差」。当两幅图像本应对不齐的地方，非刚性配准可以生成一个局部拉伸的形变场，把「对不上」变成「这里本来就该形变」。这在解剖上是可能的（器官确实会形变），在算法上又是自由的（形变场自由度极高），于是任何残差都能被解释掉。<strong>判据不是「配准后看起来贴合」，而是「形变场在解剖上是否合理、是否需要这么大的形变才能贴合」。</strong> 一个需要把肝脏局部拉长两成才对得上的变换，更可能说明两次扫描的体位或呼吸相位不同，而不是肝脏真的变了形。</p>
+<p>配准的可靠性还取决于「用什么去配」。基于灰度的配准依赖两幅图的强度关系稳定，一旦对比剂时相不同，强度关系就变了，配准会朝错误方向走；基于特征的配准依赖特征点被稳定检出，一旦某次扫描质量差、特征点漏检，配准就退化。<strong>因此「配准方法」不是可以脱离数据去选的技术项，它与数据的采集条件绑在一起。</strong> 换一种对比剂时相，就可能需要换一种配准策略，而不是把同一套参数照搬。</p></div></div>
+  <div class="slide-foot"><span>17 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">五、体表数据的价值与陷阱</div>
+                <div class="compact"><p>体表扫描便宜、无辐射、可在活体反复采集，因此常被当作&quot;低成本数字人&quot;的来源。它的问题很具体：</p>
+<ul><li><strong>只给外轮廓</strong>。体表点云不含任何内部结构，所谓&quot;由表及里&quot;的重建必须依赖统计模型，本质是&quot;用一个平均人体去猜这个人的里面&quot;，猜出来的东西不能用于剂量或应力计算。</li><li><strong>姿态与呼吸</strong>。同一人在吸气末与呼气末的胸廓外形差异，足以让体表配准失败；扫描时必须记录相位，配准时按相位分组。</li><li><strong>遮挡与反光</strong>。腋下、腹股沟、毛发区是点云空洞的常发处；空洞用插值补出来的面，几何上是虚构的，不能标注为&quot;实测体表&quot;。</li></ul>
+<p>因此体表数据最适合的用途是：姿态捕捉、体表标志点定位、外轮廓约束、以及作为影像配准的辅助。<strong>把它当内部结构的替代品，是把&quot;看得见的形状&quot;误当成&quot;看不见的结构&quot;。</strong></p></div></div>
+  <div class="slide-foot"><span>18 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、体表数据的价值与陷阱</div>
+                <div class="compact"><p>体表数据还有一层「便宜」背后的代价：它便宜，所以容易被大量采集；大量采集，就容易在协议不统一的情况下混在一起用。一个人的体表在站立、坐位、仰卧下，胸廓与腹部的外形差得很远；若一批数据有的站着扫、有的躺着扫，把它们当成同一个「人群」去统计，得到的变异里就混进了体位差异。<strong>体表数据的门槛低，恰恰要求采集协议写得更死，否则「数据多」会变成「噪声多」。</strong> 这与断层影像相反：影像采集贵、协议相对统一，反而在一致性上更省心。</p></div></div>
+  <div class="slide-foot"><span>19 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、体表数据的价值与陷阱</div>
+                <div class="compact"><p>从&quot;由表及里&quot;的角度看，体表数据真正的价值不在「替代」，而在「约束」。当你有了一份统计形状模型，体表数据可以作为一个外部的、独立的约束，去把模型从这个人的外轮廓往里收；它不能独立地生成内部结构，但可以校正内部结构的外边界。<strong>把体表当约束而不是当数据源，是它最不容易被误用的用法。</strong> 一旦有人宣称「仅凭体表就能重建内脏」，要问的第一个问题就是：这个「重建」里，有多少来自体表测量，有多少来自那个先验模型？后者往往占了绝大多数。</p></div></div>
+  <div class="slide-foot"><span>20 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、体表数据的价值与陷阱</div>
+                <div class="compact"><p>体表点云到可用网格之间，还有一道很少被写进方法节的工序：<strong>从点云到闭合曲面</strong>。原始点云是一堆离散的点，点的疏密不均，空洞散布其中；要把它变成能算法向、能算体积的闭合网格，必须做重建（如泊松重建或滚球法），而重建本身会「补洞」。补洞在视觉上让模型变得完整，在几何上却是用周围点的趋势去猜空洞里的形状。腋下一个洞补得再平滑，也不代表那里的体表被测量过。<strong>因此「体表网格」这个词本身要小心：它是「测量加补洞」的混合体，交付时必须把「实测区」与「补洞区」分开标，否则下游会把猜出来的面当成测出来的面。</strong></p></div></div>
+  <div class="slide-foot"><span>21 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、体表数据的价值与陷阱</div>
+                <div class="compact"><p>体表数据的精度还要和「它到底测的是什么」对齐。激光或结构光扫的是皮肤表面，而皮肤会随体位、温度、水肿而变化；同一个人早晚的体表轮廓都可能不同。这意味着体表数据的时间分辨率（多久采一次）和空间分辨率（点距多细）同样重要，而后者往往被过度强调、前者被忽略。<strong>一份点距极细但采集时刻不明、体位不记的体表数据，其可用性可能还不如一份点距粗但协议严格的数据。</strong></p></div></div>
+  <div class="slide-foot"><span>22 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">六、最小充分数据集：交付时该带什么</div>
+                <div class="compact"><p>无论哪一类来源，一份可用的数据交付至少包含：</p>
+<ol><li><strong>采集参数</strong>：设备型号、协议名、层厚／点距、重建核、对比剂与时机、扫描日期。</li><li><strong>相位与体位</strong>：呼吸相位、是否屏气、体位（仰卧／俯卧）、支撑物。</li><li><strong>预处理记录</strong>：重采样核与目标格点、去噪方法、强度归一化方式。</li><li><strong>质量标记</strong>：伪影区、空洞区、低信噪区，用掩膜标出，而不是在报告里写&quot;质量良好&quot;。</li><li><strong>许可与用途限制</strong>：可否再分发、可否用于训练模型、是否含可识别信息（第 8 章）。</li></ol>
+<p>缺第 4 项最常见，后果也最隐蔽：下游把所有体素一视同仁地计算，等于给伪影区同样的权重。</p></div></div>
+  <div class="slide-foot"><span>23 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">六、最小充分数据集：交付时该带什么</div>
+                <div class="compact"><p>「最小充分」这四个字值得解释。它不是说「越少越好」，而是说「恰好够别人复现」——少一项，别人复现不出；多到冗余，别人看不出哪几项是关键。判断一份交付是否「充分」，可以用一个简单的思想实验：<strong>把这份数据和它的说明交给一个从没见过原始扫描的团队，他们能否只凭这些材料，复现出你报告的那个数？</strong> 能，就是充分；不能，就还差一项，而差的通常不是数据本身，而是「怎么处理这份数据」的记录。</p>
+<p>质量标记为什么要用掩膜、而不是一句「质量良好」？因为「良好」不是一个可操作的信息，下游无法据此做任何决定。而一张掩膜明确告诉下游：这些体素是有效观测，那些是插值补出来的，另一些落在金属伪影里。下游据此可以选择「只在有效区计算」「把伪影区单独报告」「对补出来的面降权」。<strong>把质量的不均匀写进数据，而不是写进评语，是让下游能负责任地使用它的前提。</strong></p></div></div>
+  <div class="slide-foot"><span>24 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、最小充分数据集：交付时该带什么</div>
+                <div class="compact"><p>还有一项常被漏掉的：<strong>数据与模型的「对齐基准」</strong>。若一份体表数据和一份影像来自同一个人，交付时必须说明它们是怎么对到同一个坐标系的、用的哪几个标志点、残差多大；否则后来的人拿到的只是两份「看起来是同一个人」的数据，无法确认它们真的指向同一块组织。对齐基准不是可选的附属品，它是让「多源」真正成为「一套」的那根线。</p></div></div>
+  <div class="slide-foot"><span>25 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">七、四诊数据进入数字人体的特殊性</div>
+                <div class="compact"><p>中医课程里必然要把舌象、面色、脉象、声音这类数据接进模型。它们与断层影像有一个结构上的差别，值得单列一节：<strong>它们没有共同的几何坐标系</strong>。</p>
+<p>舌象是颜色测量。同一块舌体，在日光、诊室荧光灯、手机补光下拍出的 RGB 值可以差出很大一截；相机的自动白平衡会进一步改变数值。若不放置色卡做色度标定，两批图像之间的颜色差就无法区分是病情变化还是光照变化。工程上的做法是在每次拍摄画面内固定位置放一块标准色卡，把图像校正到与设备无关的色彩空间，并记录光源类型与色温。<strong>没有色卡数据的&quot;舌象数据集&quot;，其颜色特征的可比性只在自己那一批内成立。</strong></p></div></div>
+  <div class="slide-foot"><span>26 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">七、四诊数据进入数字人体的特殊性</div>
+                <div class="compact"><p>脉象是压力测量。三部九候的定位靠医生手指下的骨性标志与感觉，同一病人在两位医生手里的取脉点可能相差数毫米；而数毫米的位置差异，会显著改变所测到的压力波形形态。要让脉象数据与影像坐标对应，需要在采集时同步记录体表定位点（如桡骨茎突的相对位置），再用体表配准把&quot;寸关尺&quot;落到三维模型上。这一步做了，&quot;桡动脉上的某点&quot;才是可寻址的；不做，波形只能挂在一个抽象标签上。</p>
+<p>面色与体表形貌倒是有可能对齐：面部点云与 CT 的表面重建共用一个坐标系，配准之后可以同时看到皮下结构与表皮颜色。代价是表情与体位——面部肌肉收缩会让点云与 CT 错位，因此必须在同一表情条件下采集，或记录表情状态作为附加维。</p></div></div>
+  <div class="slide-foot"><span>27 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">七、四诊数据进入数字人体的特殊性</div>
+                <div class="compact"><p>声音这类数据更极端：它根本没有「空间位置」，只有一个时间轴与一个接收点。要把声音接到解剖上，只能通过「声源假设」——假定某个声音特征来自某个部位，而这个假定本身往往难以独立验证。工程上的诚实做法，是把声音数据明确标为「时间序列属性」，不与任何几何结构强行绑定；<strong>强行给声音配一个解剖坐标，是拿一个未经验证的假设去冒充测量。</strong></p>
+<p>由此得到一条通用判断：<strong>没有共同坐标系的数据，只能作为&quot;属性层&quot;挂到结构层上，不能参与几何计算。</strong> 属性层可以做统计、做关联、做提示，不能做应力、不能做剂量、不能做器械贴附分析。把四诊数据硬塞进几何仿真，是这类交叉研究最常见的越界。</p></div></div>
+  <div class="slide-foot"><span>28 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">七、四诊数据进入数字人体的特殊性</div>
+                <div class="compact"><p>这条判断还可以反过来用：当你看到一个「多模态数字人体」把舌象、脉象、影像、体表都放进了同一个三维空间，先不要急着赞叹它齐全，而要问一句——这些模态各自的坐标系是怎么统一的，统一的误差有多大，哪些是测量、哪些是假设。<strong>能回答这三个问题，多模态才是资产；回答不了，多模态只是把不同来源的不确定性叠在了一起，让整体看起来更「完整」，实际更难核。</strong></p></div></div>
+  <div class="slide-foot"><span>29 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">七、四诊数据进入数字人体的特殊性</div>
+                <div class="compact"><p>属性层怎么用才算负责任，也值得说清。属性层可以做三件事：统计（这一批舌象的颜色分布）、关联（颜色特征与某个证候标签是否同向）、提示（某个特征偏离了本批的常见范围，值得复核）。这三件事都不要求坐标精确到毫米，只要求同一批数据用同一套采集与预处理协议。反过来说，属性层不能做的是：把舌象颜色换算成某个「组织性质」再去参与应力计算，或把脉象波形当压力边界条件施加到血管壁上。<strong>属性层的结论只能停在属性层，跨到几何层就需要另一套完全不同的证据。</strong> 这条界限一旦模糊，「用舌象做仿真」这类说法就会显得顺理成章，而它其实跨越了一道没有被证明的桥。</p></div></div>
+  <div class="slide-foot"><span>30 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">七、四诊数据进入数字人体的特殊性</div>
+                <div class="compact"><p>还有一层是「标准化的边界」。色卡、光照、拍摄距离可以让颜色可比；体表标志点可以让脉象位置可寻址；这些标准化能解决的，是「同一批数据内部可比」的问题。它们解决不了的，是「这一批与那一批之间可比」的问题——两台相机、两种光源、两套标志点选取规则，即使各自都做了标准化，合在一起仍可能不可比。<strong>跨批次可比需要共享同一套采集协议，而不是各自把标准化做到极致。</strong> 这也是为什么四诊数据的共享比影像数据更难：影像有 DICOM 这样的公共封装与相对统一的协议，而舌象、脉象的采集协议至今高度依赖具体团队。</p></div></div>
+  <div class="slide-foot"><span>31 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">七、四诊数据进入数字人体的特殊性</div>
+                <div class="compact"><p>最后要提醒的是，属性层数据的伦理约束往往比几何数据更隐蔽。一段面部视频、一张舌象照片，可能同时携带身份信息与健康信息，而它们看起来只是「颜色」和「纹理」，很容易被当作低敏感数据随手共享。第 8 章会展开，这里先埋一句：<strong>「看起来不像身份证」不等于「不含身份信息」，四诊数据尤其如此。</strong>
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>32 / 34</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章的 0.5×0.5×1.0 mm 体素、8 倍数据量、12 点配准与 1.8 mm 留出点残差均为<strong>演算设定</strong>，用于演示误差关系，不对应任何具体设备或病例。</li><li>各向异性带来的体积偏差量级依赖器官形状与阈值选择，本章只说明其存在与方向，不给通用修正系数。</li><li>配准方法的选择（刚体／仿射／非刚性）须由应用场景与可接受的形变假设决定，本章不推荐具体算法或软件。</li><li>体表数据&quot;不能替代内部结构&quot;这一判断，不排除在特定场景（如体表标志定位、外轮廓约束）中它是最佳数据源。</li><li>任何涉及人体的采集均须经伦理审查与知情同意；本章不构成采集方案，也不涉及具体剂量或协议参数的建议。</li></ul>
+<p><strong>免责声明：</strong> 本章为医学数据来源与误差特性的教学讨论，不构成医学意见、诊断建议或采集规范；实际采集与使用须遵守现行法规、伦理要求与所在机构制度。</p></div></div>
+  <div class="slide-foot"><span>33 / 34</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="33">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>34 / 34</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

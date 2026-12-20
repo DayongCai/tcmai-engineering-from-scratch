@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 4 章 · 知识组织（第 4 段） · 幻灯片</title>
+<title>第 4 章 · 一棵树值不值钱，取决于它能不能被重跑出来 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,230 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 4 章 · 知识组织（第 4 段）</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 4 章 · 一棵树值不值钱，取决于它能不能被重跑出来</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《中医知识树·知识组织（第 4 段）》」——教材第4章。本章要回答的是：知识组织（第 4 段）：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「虽未能尽愈诸病，庶可以见病知源。」——《伤寒论·序》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">知识组织（第 4 段）：本课第 4 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">2,489 片章节叶、103 片病证叶、3,370 条边，靠人抄一遍要几个月，抄完第二天就开始过期。教材改一个字、加一小节，树就与源脱钩，而且没人知道从哪一处开始脱的。所以问题不是「怎么建树」，而是「建完之后，凭什么相信它还是对的」。</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（知识图谱的判据是「实体—关系—层级」三件套）+ 知识积累（本章 14 单元 1,056 汉字；三辨主 <strong>概念与结构 6</strong>；四位面（章群结构）主 <strong>工程与实现 1056</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 1）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（教材每年改版，四类源文件各用不同排版，人工誊录必然漂移且无法定位） + 知识积累（把「一致性」从承诺变成一条可执行命令，需要先有单一构建点、schema 与门禁三件套）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、单一构建点：生成物不许手改</div>
+                <div class="compact"><p>整棵树由一个构建入口一次生成，任何人不得手工编辑生成物。这条规矩看着苛刻，收益却有三层：</p>
+<ul><li><strong>一致性可证。</strong> 索引、技能挂点、章节叶都从同一份源派生，不可能出现「索引里有、树上没有」。多入口系统里最耗时的 bug 就是这种半同步。</li><li><strong>规模可扩。</strong> 学科从 120 增到 188，只改源与参数，重跑即可；没有「再手工补一遍」这种选项。</li><li><strong>可自动判定。</strong> CI 能检查生成物是否已提交、是否与源哈希匹配。于是「树是新的」变成一个通过/失败，而不是一句声明。</li></ul>
+<p>配合的是一条很朴素的纪律：<strong>源层只读，带指纹。</strong> 入库的 Excel 原样保存并记 sha256，改内容必须换文件、换指纹，不允许就地编辑。这样任何一次数据变动都能追溯到「哪一版源」。</p>
+<p>管道方向也必须单向：</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、单一构建点：生成物不许手改</div>
+                <div class="compact dense"><div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">源层（xlsx/pdf，只读带指纹）
+  → 单元层（standards/&lt;学科&gt;/units.json，事实源）
+  → 骨架层（须/根/干/枝）
+  → 叶层（知识点 + 出现位置 + 出处）
+  → 关系/簇层
+  → 视图层（可删可重建）
+  → 交付层（站点、目录、智能体工具）</code></pre></div>
+<p>视图回写上游一律视为 bug。原因很实在：视图是投影，投影一旦能改原件，「哪个才是真的」就永远说不清。学派视图、朝代视图、院系视图都属这一类——它们可以随时删掉重建，不应承载任何独有信息。</p>
+<h3 id="管道每一级各管什么-谁都不许越级">管道每一级各管什么，谁都不许越级</h3>
+<p>单向管道不只是「一个方向跑到底」，更是「每一级只从上一级取数、只往下一级供数」。越级取数会让依赖关系隐形，越级改数会让真相分裂：</p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、单一构建点：生成物不许手改</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>层</th><th>输入</th><th>输出</th><th>可写性</th></tr></thead><tbody><tr><td>源层</td><td>原始 xlsx / pdf</td><td>带指纹的原文件</td><td>只读，换文件即换指纹</td></tr><tr><td>单元层</td><td>源层</td><td>结构化单元</td><td>构建器写，人只读</td></tr><tr><td>骨架层</td><td>单元层 + 参数</td><td>须 / 根 / 干 / 枝</td><td>构建器写</td></tr><tr><td>叶层</td><td>单元层 + 骨架层</td><td>叶 + 出现位置 + 出处</td><td>构建器写</td></tr><tr><td>视图层</td><td>叶层 + 关系层</td><td>各类投影</td><td>可随时重建，不承载独有信息</td></tr></tbody></table></div>
+<p>「可写性」这一列是关键：它规定谁有权限动哪一层，从而让「这处改动是哪来的」永远可追。若允许视图层反写叶层，就等于允许一份临时投影悄悄改掉事实源，而这正是最难查的一类事故——它不报错，只是让下一次构建结果与上一次对不上。</p>
+<h3 id="重跑要-同一输入同一输出">重跑要「同一输入同一输出」</h3></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、单一构建点：生成物不许手改</div>
+                <div class="compact"><p>可重跑的第一层含义是确定性：同一份源、同一组参数，重跑必须得到同一份生成物，逐字节一致。做不到这一点，「可重跑」就退化成「能再跑一遍，但结果每次不同」。破坏确定性最常见的三个来源是时间戳、哈希遍历顺序、浮点求和顺序；它们的修法都是工程性的，而不是学术性的：</p>
+<ul><li>时间戳从生成物里剥离，或固定为源文件的修改时间。</li><li>遍历一律按稳定键排序，不依赖文件系统的返回顺序。</li><li>需要聚合的地方用整数或定点，避免浮点顺序敏感。</li></ul>
+<p>确定性听起来琐碎，却是整套「可重跑」承诺的地基。<strong>一个结果每次不同的构建器，等于没有构建器——你永远不知道差异是内容变了还是噪声。</strong></p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、四类源、四种排版：容错解析是主战场</div>
+                <div class="compact"><p>树的输入跨四类异构文件，各有各的脏法：</p>
+<div class="table-wrap"><table><thead><tr><th>源</th><th>形态</th><th>主要坑</th></tr></thead><tbody><tr><td>学科目录</td><td>JSON</td><td>字段命名不统一，编号有前导零</td></tr><tr><td>领域规范</td><td>Markdown</td><td>同一份表用了四种排版（见下）</td></tr><tr><td>病证单元</td><td>JSON</td><td>复合键（病名 + 空格 + 编码）不能直接去重</td></tr><tr><td>技能目录</td><td>JSON</td><td>声明的学科号可能已废弃</td></tr></tbody></table></div>
+<p>最麻烦的是 Markdown 规范里的目录，它至少有四种写法：编号列表（<code>1.1 xxx</code>）、Markdown 表格（<code>| 1.1 | xxx |</code>）、<code>&amp;lt;br&amp;gt;</code> 拼接在单元格里的一串、以及代码围栏内的人工排版。构建器必须逐策略尝试，并且<strong>带章节归属追踪</strong>——抽到一个标题后，得知道它属于哪一章哪一节，否则抽出来的叶没有父，违反「无孤儿」门禁。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、四类源、四种排版：容错解析是主战场</div>
+                <div class="compact"><p>经验上，容错解析的判据不是「能抽多少」，而是「抽不到时怎么办」。正确做法是<strong>告警不中断</strong>：某学科一片叶都没抽到，构建继续，日志里留一条「该学科章节叶 0，疑排版未识别」，然后回源修排版。若改成中断，一个人修不好就没人能跑通整条管道；若改成静默跳过，缺口就永远藏在统计里。</p>
+<p>同理，过滤要留痕。某张表里有一行是表注（「说明：病名对齐 ICD-11……」），它不是数据行。按编码格式过滤掉它没问题，但必须把过滤结果记进日志（<code>skipped: [&amp;quot;说明&amp;quot;]</code>）——<strong>静默丢弃与从未存在，在下一个人眼里长得一模一样。</strong></p>
+<h3 id="四种排版各怎么认-漏抽时怎么报">四种排版各怎么认，漏抽时怎么报</h3>
+<p>同一份 Markdown 规范里，目录至少有四种写法。构建器不是「猜一种」，而是「逐策略尝试、谁先成功用谁」，并把命中的策略记进日志，方便回查为什么某学科抽出的叶比预期少：</p></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、四类源、四种排版：容错解析是主战场</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>排版</th><th>典型样子</th><th>识别法</th><th>漏抽时怎么办</th></tr></thead><tbody><tr><td>编号列表</td><td><code>1.1 藏象</code></td><td>行首数字点号</td><td>告警「疑似编号列表未识别」</td></tr><tr><td>Markdown 表格</td><td>`\</td><td>1.1 \</td><td>藏象 \</td><td>`</td><td>连续竖线行</td><td>告警并打印前两行样例</td></tr><tr><td>单元格内 <code>&amp;lt;br&amp;gt;</code></td><td><code>1.1 藏象&amp;lt;br&amp;gt;2.1 经络</code></td><td>单元格含换行标签</td><td>拆分后再递归识别</td></tr><tr><td>代码围栏</td><td>围栏内人工对齐</td><td>围栏起止标记</td><td>只在已知学科启用，默认跳过</td></tr></tbody></table></div>
+<p>最后一行要特别说明：代码围栏内的人工排版<strong>默认不当数据</strong>，因为围栏常用来放示例或公式，误把示例当目录会造出一堆假叶。对确实用围栏排目录的学科，必须显式登记「本学科允许围栏抽取」，否则一律跳过。<strong>默认保守、按学科开口子，比默认激进、事后擦屁股安全得多。</strong></p>
+<h3 id="告警也要分级-别让真问题淹在噪声里">告警也要分级，别让真问题淹在噪声里</h3>
+<p>「告警不中断」不等于「所有告警一样重」。不分级的结果是日志里几百条提示，真正该修的那一条被埋掉。可用三档：</p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、四类源、四种排版：容错解析是主战场</div>
+                <div class="compact"><ul><li><strong>致命</strong>：一整个学科零叶、或边端点缺失——构建继续，但该学科标红，禁止进入发布清单。</li><li><strong>可疑</strong>：抽到的叶数比上一版骤降一半以上——提示回查源文件是否改版。</li><li><strong>提示</strong>：单行被过滤、单条别名未命中——记录即可，不阻断。</li></ul>
+<p>三档的判据是「后果的不可逆程度」，而不是「发生的频率」。一整个学科零叶会让该专业的学生查不到任何内容，属不可逆；单行过滤只是少一条，随手能补。<strong>把不可逆的排在最前，告警才有意义。</strong></p>
+<h3 id="源文件指纹与复合键-两处最容易-看着一样">源文件指纹与复合键：两处最容易「看着一样」</h3>
+<p>第一处是源文件。入库的 xlsx / pdf 必须原样保存并记 sha256，改内容只能换文件、换指纹，不允许就地编辑。指纹的作用不是加密，而是让「这一版是哪一版」可判定：两份内容改了一个字的表，哈希立刻不同，构建日志也就能区分「这次差异是源改了，还是代码改了」。</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、四类源、四种排版：容错解析是主战场</div>
+                <div class="compact"><p>第二处是复合键。病证单元常以「病名 + 空格 + 编码」作键，直接去重会出事：同名不同码、同码不同名都会被误合并。可用的规则是<strong>复合键先切分再规范化</strong>，把病名与编码各自归一后组合，并对「病名相同、编码缺失」的记录单独登记为待补，而不是拿病名去猜码。<strong>键的可靠性决定了去重的下限；键错了，后面每一步统计都在错误的分组上做。</strong></p>
+<h3 id="排版容错的上限-要提前说清">排版容错的上限，要提前说清</h3>
+<p>容错解析不是万能的。它预设了四种排版，遇到第五种（如嵌套表格、图片里的目录）仍会漏抽。系统能做的是「漏了要喊」，不能做的是「什么排版都能认」。这条上限要写进文档，否则使用者会以为「构建器跑绿了就等于抽全了」。</p>
+<p>判据很朴素：<strong>构建器承诺的是「可判定的完整性」，不是「内容的完整性」。</strong> 它能保证「抽出来的都合规」，不能保证「该抽的都抽到了」；后者只能靠抽检与回源。两者混淆，把「跑绿」当成「做完」，是这类管道最常见的误读。</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、Schema：把约定写成可校验的东西</div>
+                <div class="compact dense"><p>节点与边的结构由一份 JSON Schema 固定：节点必须有 <code>id / level / level_index / name / kind</code>，边的 <code>type</code> 限定在枚举内。任何越界在构建阶段就被拦下，而不是等到查询时才发现某条边的类型没人认识。</p>
+<p>枚举的价值在于它同时是文档与校验器。一份写着「六经限定七值」的说明文档，读的人可能记错，写的人可能漏改；一个枚举，越界即报错。这也是把标准落地的唯一切实方式——标准若只存在于 PDF 里，它就无法阻止任何人写错。</p>
+<p>边型的设计要克制。知识树用六类边覆盖全部语义：</p>
+<div class="table-wrap"><table><thead><tr><th>边</th><th>方向</th><th>用途</th></tr></thead><tbody><tr><td><code>nourish</code></td><td>须 → 根</td><td>哲学根基滋养公理</td></tr><tr><td><code>spine</code></td><td>根 → 干</td><td>公理支撑院系域</td></tr><tr><td><code>leaf</code></td><td>枝 → 叶</td><td>从属（树边）</td></tr><tr><td><code>ref</code></td><td>叶 ↔ 叶</td><td>跨枝引用，必须带理由</td></tr><tr><td><code>derives_from</code></td><td>叶 → 叶</td><td>历史源流，必须带年代且不得成环</td></tr><tr><td><code>dsu</code></td><td>叶 ↔ 病证单元</td><td>章节知识点与病证单元的对应</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、Schema：把约定写成可校验的东西</div>
+                <div class="compact"><p>六类之外不加。每加一类，都要回答「它能不能被现有六类中的组合表达」——多数情况下能，而多出来的那一类会让所有下游查询都要多写一个分支。</p>
+<p>自检脚本把五类断言固化下来：结构完整性（无孤儿、编码非空）、树导航（path 唯一）、图邻接（边端点存在）、检索（关键词能命中）、接口路由（端点可达）。五类断言跑一遍，等于对整棵树做了一次体检；其中「无孤儿」和「边端点存在」这两条能拦住绝大多数构建事故。</p>
+<h3 id="六类边为什么不能多-也不能少">六类边为什么不能多，也不能少</h3>
+<p>六类边覆盖了这棵树要表达的全部语义：<code>nourish</code> 与 <code>spine</code> 是上下支撑，<code>leaf</code> 是树内从属，<code>ref</code> 是跨枝引用，<code>derives_from</code> 是历史源流，<code>dsu</code> 是叶与病证单元的对应。每类边都对应一种「查询意图」，少一类就有问题查不出，多一类就有语义重叠。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、Schema：把约定写成可校验的东西</div>
+                <div class="compact dense"><p>判断该不该新增一类边，问三个问题：它能不能由现有六类组合表达？它是否与某类现有边在查询中永远同进同出？它的两端是否总在同样的层？三个里有一个「是」，就不该新增——同进同出的两类边，本质是一类被拆成了两个名字。</p>
+<h3 id="五类断言各查什么-失败意味着什么">五类断言各查什么，失败意味着什么</h3>
+<p>把断言当成「跑一遍看看」，价值有限；把每条断言对应到「失败意味着哪类事故」，它才成为真正的门禁：</p>
+<div class="table-wrap"><table><thead><tr><th>断言</th><th>查什么</th><th>失败通常意味着</th></tr></thead><tbody><tr><td>结构完整性</td><td>无孤儿、编码非空</td><td>解析漏了父章节，或归并时丢了父</td></tr><tr><td>树导航</td><td>任意两节点路径唯一</td><td>出现了双父，树已退化</td></tr><tr><td>图邻接</td><td>边的两端都存在</td><td>引用了已删或未建的节点</td></tr><tr><td>检索</td><td>关键词能命中已知叶</td><td>索引与叶文本不同步</td></tr><tr><td>接口路由</td><td>端点可达</td><td>交付层的链接或路由过期</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、Schema：把约定写成可校验的东西</div>
+                <div class="compact"><p>第三行「边端点存在」最容易被忽视，却最能拦住一类隐蔽事故：图里有一条边指向一个被删掉的节点，查询时要么报错、要么静默丢掉这半条边，两种都会让结论悄悄失真。<strong>门禁的价值不在「跑绿了」，而在每一条红都指向一个具体、已知的事故类型。</strong></p>
+<h3 id="字段分三种-必填-可空-派生-不能混">字段分三种：必填、可空、派生，不能混</h3>
+<p>schema 里每个字段都要归进三类之一，归类本身就是设计决定：</p>
+<ul><li><strong>必填</strong>：缺了这条记录就不成立（如叶的 <code>id</code> 与 <code>name</code>）。缺则拒绝写入。</li><li><strong>可空</strong>：允许「确实没有」（如某叶的 <code>firstAttested</code> 可能查不到）。空要显式标 <code>null</code> 或 <code>unknown</code>，不填与未知不同。</li><li><strong>派生</strong>：可由其他字段算出，不入库，只在查询时算（如叶的祖先链由父链推出）。派生值若被存下来，就有第二份真相，改一处忘一处即不一致。</li></ul></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、Schema：把约定写成可校验的东西</div>
+                <div class="compact"><p>三类混用的典型错误，是把派生值当成必填存进数据。例如把「叶的章号」单独存一份，再与树的父链各改各的，很快两边就对不上。<strong>凡是能算出来的，就不要存；存了就等于允许它和源头分叉。</strong></p>
+<h3 id="枚举越界就得报错-不能-就近取整">枚举越界就得报错，不能「就近取整」</h3>
+<p>枚举是 schema 里最硬的一环：证据等级 A–F、六经七值、桥接类型五类。硬的含义是越界即报错，而不是「看起来最像哪个就归哪个」。原因在于「就近取整」会悄悄造出语义漂移：把「E 级（专家共识）」这种带括注的值强行归进 E，看似无害，实则把它与真正的 E 级混为一谈，分组统计从此不准。</p>
+<p>正确做法是<strong>值必须与枚举逐字相等，不等就报错并给出允许值清单</strong>。要支持「带限定」的写法，就把限定做成独立字段，而不是塞进同一个字符串。<strong>枚举守住的是「可分组」，一旦允许模糊匹配，分组就失去意义。</strong></p></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、双向绑定：树给结构，向量给语义</div>
+                <div class="compact"><p>树解决「在哪」，解决不了「像不像」。「失眠」与「不寐」在树上相距很远（分属不同学科的不同枝），语义上却是同一个东西。所以需要第二套表示：向量。</p>
+<p>绑定是双向的。树的叶文本（名称 + 别名 + 描述）喂进向量库，成为可检索的文档；语义检索的命中结果再回挂到具体的叶上，于是检索结果天然带着位置与出处。这条回挂是整个设计的枢纽——<strong>没有它，向量检索给出的是一段文本；有了它，给出的是一个坐标。</strong></p>
+<p>平台的检索栈值得单独说，因为它刻意避开了大模型：字符 n-gram 分词 → TF-IDF → SQLite FTS5 全文索引（BM25）→ 多通道结果融合（RRF，k=60）。三通道分别是向量相似度、FTS5 词袋、FTS5 子串，融合而非择一。理由是中医术语的查询同时有「概念相近」与「字面包含」两种需求：查「心脾两虚」既希望命中同义写法，也希望命中字面含这四个字的段落。</p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、双向绑定：树给结构，向量给语义</div>
+                <div class="compact dense"><p>零 token 起步不是妥协，是取舍。中医标注稀缺，稠密向量在标注不足时容易把「肝阳上亢」和「肝火上炎」混成一个方向；而字符 n-gram 加 BM25 至少在字面上是可解释的——命中了哪几个 bigram，能逐条列出。等单元层规模上来、评估集建好，再升级到语义向量，这条路径比一开始就上大模型更稳。</p>
+<h3 id="两套表示怎么保持同步-不各说各话">两套表示怎么保持同步，不各说各话</h3>
+<p>树与向量是两套表示，最容易出的问题是「树改了、索引没重建」，于是检索命中旧文本、回挂到新叶上，半新半旧。防法不是靠人记得重建，而是把两件事绑成一次构建：叶文本的哈希进索引的元数据，构建时比对哈希，不一致即重建索引并记日志。</p>
+<p>同步还要定一条规则：<strong>叶的 id 与文本分离</strong>。id 只由规范化名决定，文本可以随描述补充而变；索引记的是「id → 文本哈希」，文本变了只重建该叶的向量，id 不动。这样一次改一条描述，不会触发全库重建，也不会让引用该 id 的边全部失效。</p>
+<h3 id="为什么从字符-n-gram-起步-而不是稠密向量">为什么从字符 n-gram 起步，而不是稠密向量</h3></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、双向绑定：树给结构，向量给语义</div>
+                <div class="compact dense"><p>这不是「暂时将就」，而是对标注稀缺的诚实回应。中医术语的标注集很小，稠密向量在数据不足时容易把语义相近、临床有别的两个证压到同一方向；而字符 n-gram 加 BM25 至少能逐条列出「命中了哪几个片段」，错了可查。</p>
+<p>更实际的一点是：n-gram 对中医的构词很合身。中文没有词边界，但「心脾两虚」这类四字术语切成二字、三字片段后，与「心脾气血两虚」共享大半片段，字面相似就已经抓住了核心语义。等评估集与标注到位，再叠加稠密向量做融合，比一上来全押稠密更稳。</p>
+<h3 id="一次查询里其实有两种需求">一次查询里其实有两种需求</h3>
+<p>同一句「心脾两虚怎么调理」，可能同时要两样东西：概念相近的（同义写法、相邻证候）与字面包含的（原文里出现这四个字的段落）。只做其中一种都会漏：</p>
+<ul><li>只做语义近邻，会漏掉「字面精确」的引用，用户想找原文却找不到。</li><li>只做字面匹配，会漏掉「同义异名」的写法，用户用了个别名就搜不到。</li></ul></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、双向绑定：树给结构，向量给语义</div>
+                <div class="compact"><p>所以检索侧不是二选一，而是多通道并行、结果融合。融合的意义在于「两条路各自漏掉的，另一条能补上」。<strong>召回不是找一个最好的方法，而是让几种会漏得不一样的方法互相兜底。</strong></p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、上下文工程：只送该送的，不送全库</div>
+                <div class="compact"><p>检索的下游是 LLM，而上限卡在上下文。全库一次性送入既贵又不准——噪声多，模型容易抓错重点。所以要在检索与生成之间加一层装配：</p>
+<div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">1. path(叶)       → 给出学科坐标（这是哪门课第几章）
+2. neighbors(叶)  → 给出关系证据（证候、病证、编码、主方）
+3. 按证据等级排序 → A 级在前，F 级在后并标注
+4. 只取 Top-k 叶  → 每叶一段结构化上下文</code></pre></div>
+<p>装配规则的每一条都有用途：<code>path</code> 让回答能落到「哪一章」，<code>neighbors</code> 让回答能带依据，按证据等级排序让高可信内容先进入模型视野，只取 Top-k 控制成本。四步合起来，输出才是「结构化、有出处、可复核」的，而不是一段听起来很像的散文。</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、上下文工程：只送该送的，不送全库</div>
+                <div class="compact"><p>这里有一处必须写明的技术债：当前知识树只给出各边型的<strong>条数</strong>，不含逐边端点，因此无法从树文件还原完整邻接。<code>path()</code> 可用（部分病证单元有学科枝），<code>neighbors_full()</code> 尚未实现。这意味着「给一个叶就能列出它的全部邻居」目前还得靠病证图谱侧的数据，而不是树本身。把这条写进教材，比假装接口完备更有用——下一个人接手时不会以为是自己用错了。</p>
+<p>同一棵树还能按角色投影出不同的知识边界：医者加载临床与智能域，药者加载中药与方证边，管理者加载管理与质控叶。用 <code>subtree(域)</code> 裁剪，而不是另建三棵树。<strong>一份数据、多种视图</strong>，这与前面的单向管道是同一条原则。</p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、上下文工程：只送该送的，不送全库</div>
+                <div class="compact"><p>树图一体还让两件日常事变得可算。一是<strong>教材目录体检</strong>：用 <code>path(叶)</code> 反查任一知识点所属的域—学科—章节，就能自动发现「这门课的教材目录缺了一章」或「这一章挂到了错的枝上」，而不必人工比对两份目录。二是<strong>掌握度核算</strong>：把病证叶按院系与学科聚合，「已掌握多少病证、还差哪几个学科」就直接是计数，成长路径从描述变成报表。这两件事都不需要新数据，只需要位置准确——又回到本章开头那句：树的全部价值，在于它的位置可信且可重算。</p>
+<h3 id="装配的每一条规则-都在回答一个具体问题">装配的每一条规则，都在回答一个具体问题</h3>
+<p>上下文装配的四步不是流程装饰，每一步都对应一个曾经出过的问题：</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、上下文工程：只送该送的，不送全库</div>
+                <div class="compact"><ol><li><code>path(叶)</code> 回答「它在哪一章」——没有它，回答只能泛泛而谈，学生问「这在书上哪一节」就答不出。</li><li><code>neighbors(叶)</code> 回答「凭什么」——没有它，回答只有结论没有依据，无法复核。</li><li>按证据等级排序回答「先信谁」——没有它，A 级和 F 级混在一起，模型容易抓住一句经典论述当强证据。</li><li>只取 Top-k 回答「成本多少」——没有它，全库塞进上下文，又贵又散。</li></ol>
+<p>四步的次序也有讲究：先定位、再取据、再排序、最后限量。若先限量再排序，可能把高等级但排在后面的证据直接截掉，等于用成本约束牺牲了可信度。<strong>装配的顺序不是风格问题，它直接决定哪条证据能进入模型的视野。</strong></p>
+<h3 id="上下文里每条都该带-坐标-依据">上下文里每条都该带「坐标 + 依据」</h3></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、上下文工程：只送该送的，不送全库</div>
+                <div class="compact"><p>装配不只挑内容，还要给每条内容配两样东西：坐标（它属于哪一域、哪一科、哪一章）与依据（这条来自哪本书、证据等级几何）。带坐标，模型才答得出「在书上哪一节」；带依据，读者才复核得了「这条凭什么」。二者缺一，输出就会从「可核对的结构化回答」退化成「听起来很顺的散文」。</p>
+<p>这也解释了为什么装配层不能只喂裸文本。<strong>裸文本能读不能查，带坐标的文本既能读又能回溯；差的就是那两个字段。</strong> 换句话说，装配层的产出不是一段话，而是一组带坐标与依据的条目；生成层只负责把条目组织成通顺的表述，不得自行补上未出现在条目里的断言。这条边界守住了，回答才既能被读、也能被查，进而被人放心采信。</p>
+<h3 id="三处必须写进教材的技术债">三处必须写进教材的技术债</h3>
+<p>把系统的「还做不到」写清楚，比假装完备更有用，因为下一个人接手时不会误以为是自己的错。当前至少有三处：</p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、上下文工程：只送该送的，不送全库</div>
+                <div class="compact"><ul><li><strong>逐边端点不可从树文件还原。</strong> 树只记录了各边型的条数，没有逐边的端点，因此 <code>neighbors_full()</code> 尚未实现；完整的邻居查询目前要靠病证图谱侧的数据补齐。</li><li><strong>向量层与树层的重建耦合。</strong> 叶文本一改，向量索引必须跟着重建；若只改了树没重建索引，检索会命中旧内容。</li><li><strong>离线降级不静默。</strong> 在线编码接口需凭据，本地库存的是快照；平台不可达时，凡依赖编码的结论都标「未能核实」，不退回猜的码。</li></ul>
+<p>这三条都不是「以后会修」的托词，而是必须让使用者知道的能力边界。<strong>把边界写成清单，系统才可信；把边界藏起来，第一个撞上的人就会失去对整套系统的信任。</strong></p>
+<h3 id="与规则引擎的接法-只读树-只报违例">与规则引擎的接法：只读树，只报违例</h3>
+<p>规则引擎消费这棵树时，接口要收得更紧。它只读树与边，只产出违例清单，绝不回写：</p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、上下文工程：只送该送的，不送全库</div>
+                <div class="compact"><div class="codeblock"><div class="codeblock-lang">text</div><pre><code class="lang-text">rules.load(tree)        → 只读快照
+rules.run()             → [{rule, node, message}]
+rules.apply(tree, fix)  → 禁止：规则不改数据</code></pre></div>
+<p>最后一行是刻意的禁止。规则若被允许「顺手修一下」，就会出现「同一份数据跑两次规则、结果不同」的怪象，因为第一次的修复改变了第二次的输入。<strong>规则的价值在于「可重复地判定」，一旦它能改数据，可重复性就没了。</strong></p>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><ul><li><strong>构建器是唯一真相，也是单点故障。</strong> 它错了，全树错，且错得很一致。所以构建器必须有测试，而不是「跑通就行」。</li><li><strong>容错解析有上限。</strong> 排版超出预设四种时仍会漏抽，表现为「该学科叶数为 0」；这类告警必须人工回源，不能靠调参解决。</li><li><strong>向量层与树层可能不一致。</strong> 叶文本改了而索引没重建，检索会命中旧内容。重建索引要跟着构建一起跑，不能靠记得。</li><li><strong><code>neighbors_full()</code> 未实现</strong>，逐边端点目前不可从树取得；本章不声称该能力已可用。</li><li>本章讨论的是构建与检索工程，不涉及任何临床判断。</li></ul>
+<p><strong>免责声明：</strong> 本章为工程实现讨论，不构成诊断、辨证或治疗建议；系统输出仅供教学与文献定位使用。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

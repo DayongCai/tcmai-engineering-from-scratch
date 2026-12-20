@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 6 章 · 卫生信息项目管理 · 幻灯片</title>
+<title>第 6 章 · 没写下来的决策，等于没做过决策 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,207 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 6 章 · 卫生信息项目管理</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 6 章 · 没写下来的决策，等于没做过决策</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/卫生信息管理·卫生信息项目管理》」——教材第6章。本章要回答的是：卫生信息项目管理：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「其次有立言，虽久不废，此之谓不朽。」——《左传·襄公二十四年》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">卫生信息项目管理：本课第 6 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">教材第 6 章 11 个单元、16,246 汉字，讲卫生信息项目管理。项目管理的交付物清单通常长这样：需求规格说明书、概要设计、详细设计、测试报告、验收单、培训记录、运维手册。清单里唯独没有一样东西——<strong>为什么这么设计</strong>。三年后新人接手，问&quot;为什么证候要单独一张表而不是放在就诊表的一个字段里&quot;，答案是&quot;当时就是这么定的&quot;，或者更诚实一点：&quot;定这件事的人已经不在了&quot;。一次架构返工的平均代价，等于当初省下的那两页纸乘以团队人数，再乘以项目已经运行的年数。</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（软件架构的判据是「模块—接口—数据流」三件套，缺一条就无法交接）+ 知识积累（本章 11 单元 16,246 汉字；三辨主 <strong>工程与治理 349</strong>；四位面（章群结构）主 <strong>工程与规划 16246</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（里程碑按文档数量与页数验收，决策理由不在验收清单里，写了不加分、不写不扣分）+ 知识积累（决策被当作会议纪要的附属品，缺少固定格式：不记录被否掉的选项，不记录这个决定在什么条件下会失效，于是它只能靠人记，而人会走）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、ADR 的五段式，以及一个具体的例子</div>
+                <div class="compact"><p>架构决策记录（Architecture Decision Record，ADR）不需要长，但需要五段齐全：<strong>背景、选项、决定、后果、失效条件</strong>。缺任何一段，这份记录就退化成一个结论。</p>
+<p>拿一个真实会遇到的决策做示例：中医证候的编码，是内嵌在医院系统里，还是外挂一套独立的码表。</p>
+<p><strong>背景</strong>：门诊需要按证候统计疗效，区域平台要求上报标准证候代码，医院现有词表是各科室多年积累的自定义表述，约数百条，与标准码不是一一对应。约束有三个：历史数据不能丢，医生录入不能变慢，上报必须在下一个考核周期前可用。</p>
+<p><strong>选项</strong>：</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、ADR 的五段式，以及一个具体的例子</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>选项</th><th>做法</th><th>优点</th><th>代价</th></tr></thead><tbody><tr><td>甲：内嵌</td><td>把标准码直接做进业务表，医生选标准码</td><td>上报零转换，口径最干净</td><td>历史数据要全量重编码；医生要改习惯；标准更新时要改业务表</td></tr><tr><td>乙：外挂</td><td>业务表存本地码，另建映射表指向标准码</td><td>不动业务，历史数据可保留</td><td>映射维护成为长期工作；映射不全时上报要人工兜底</td></tr><tr><td>丙：双码</td><td>同时存本地码与标准码，医生选本地码，系统推荐标准码</td><td>兼顾习惯与上报</td><td>两个码可能不一致，需要一致性校验与人工复核</td></tr></tbody></table></div>
+<p><strong>决定</strong>：选丙，但限定范围——只在门诊中药处方与门诊病历两处启用双码，住院暂不启用；映射表由病案室维护，每月核对一次；一致性告警进入科室质控看板。</p>
+<p><strong>后果</strong>：写入路径多一次推荐调用，单次录入耗时增加（需实测）；映射维护成为病案室的常规工作，需要排人；标准更新时改映射表，不改业务表。</p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、ADR 的五段式，以及一个具体的例子</div>
+                <div class="compact dense"><p><strong>失效条件</strong>：若映射一致率连续两个季度低于某一阈值，或标准码覆盖了本地词表的绝大多数条目，则改为甲（直接内嵌），届时需重做一次历史重编码评估。</p>
+<p>这五段写完，一份 ADR 大概一页半。它的价值不在&quot;记录了选了丙&quot;，而在<strong>它记录了甲和乙为什么没被选</strong>——下一次有人提出&quot;为什么不直接内嵌标准码&quot;，答案在文档里，不用再开一次会。</p>
+<p>五段里每一段的写法都有讲究，写成什么样决定了它三年后还有没有人读：</p>
+<div class="table-wrap"><table><thead><tr><th>段落</th><th>必须写到的东西</th><th>常见败笔</th></tr></thead><tbody><tr><td>背景</td><td>约束是什么，谁受约束</td><td>只写需求，不写约束</td></tr><tr><td>选项</td><td>至少两个真实可行的方案</td><td>只有一个方案，其余是稻草人</td></tr><tr><td>决定</td><td>选了什么，范围限定在哪</td><td>只写方案名，不写范围</td></tr><tr><td>后果</td><td>要承担什么，谁承担</td><td>只写好处，不写代价</td></tr><tr><td>失效条件</td><td>什么可观察的事发生时重议</td><td>写&quot;如果业务变化&quot;</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、ADR 的五段式，以及一个具体的例子</div>
+                <div class="compact"><p>&quot;选项&quot;一段最容易写成形式主义：列两个方案，一个明显更好，另一个明显不可行，用来衬托决定。这种 ADR 看起来完整，实际上没有记录任何真实的取舍。判断选项是否真实，看它有没有各自的代价——一个没有代价的选项，要么是没想清楚，要么是为了凑数。</p>
+<p>&quot;决定&quot;一段要写范围。同一个决策，范围不同，后果完全不同。上面例子里&quot;选丙&quot;如果不限定&quot;只在门诊两处启用&quot;，那么它就成了全院全业务的决策，后果与维护成本都会被放大数倍。范围写清，决策才是可执行的；范围不写，执行的人只能自己猜，而不同的人会猜出不同的范围。</p>
+<p>&quot;后果&quot;一段要写明由谁承担。技术上多一次调用，承担的是录入的医生；映射维护成为常规工作，承担的是病案室。不写承担者，后果就变成一句没人负责的预测，出事时也无从追溯。</p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、ADR 的五段式，以及一个具体的例子</div>
+                <div class="compact"><p>ADR 的长度不必统一，但要有上限。一页半到两页是常见区间【教学设定】；超过三页，通常是背景写成了需求文档，或者选项写成了方案设计。ADR 不是设计文档，它只需要让读者能判断&quot;这个决定在当时是否合理、现在是否还成立&quot;，不需要让读者照着它去实现。</p>
+<p>一份 ADR 从起草到定稿，通常要经历三轮修改，三轮改的东西各不相同。第一轮改背景：把&quot;我们要做证候编码&quot;改成&quot;我们在三个约束下的证候编码&quot;，约束比目标更重要。第二轮改选项：把明显不成立的方案删掉，把被忽略的方案补上，尤其是&quot;维持现状&quot;与&quot;外部采购&quot;这两个常被跳过的选项。第三轮改后果与失效条件：把&quot;可能有影响&quot;改成具体的承担者与可观察的触发点。三轮改完，ADR 才从一篇说明变成一份可复核的记录。</p></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、ADR 的五段式，以及一个具体的例子</div>
+                <div class="compact"><p>起草人最好不是最终决策人。起草人负责把约束、选项、后果摆清楚，决策人负责在清楚的选项里选。两者合一，容易出现&quot;先有结论再补理由&quot;的 ADR，而补出来的理由往往只支持已选的方案。分开之后，起草人的任务是让每个选项都显得有道理，决策人的任务是在都有道理的选项里取舍——这个分工能显著提高 ADR 的质量。</p></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、什么该记，什么不必记</div>
+                <div class="compact dense"><p>全都记，等于全都不记。仓库里堆三百份 ADR，没人会读。判据是三条同时满足才记：</p>
+<ol><li><strong>不可逆或逆转很贵</strong>：数据模型、编码体系、关键接口的形态、技术栈依赖。</li><li><strong>跨团队</strong>：影响两个以上团队或两个以上系统，需要别人知道。</li><li><strong>有争议</strong>：当时有明确的反对意见，且反对的理由不是&quot;感觉不好&quot;。</li></ol>
+<p>三条都满足的决策，一年通常不超过十件。数量少才有可读性。</p>
+<p>反过来，不必记的：命名规范、目录结构、单个类的设计、随时可改的界面布局。这些记录下来只会稀释信号。</p>
+<p>三条判据可以做成一张速查表，评审前逐项打勾：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>问法</th><th>命中则</th></tr></thead><tbody><tr><td>不可逆</td><td>这个决定三年后要改，代价大不大？</td><td>记</td></tr><tr><td>跨团队</td><td>有没有第二个团队会受它影响？</td><td>记</td></tr><tr><td>有争议</td><td>当时有没有人明确反对？</td><td>记</td></tr><tr><td>三者皆无</td><td>随时可改、只影响本团队、无异议</td><td>不记</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、什么该记，什么不必记</div>
+                <div class="compact dense"><p>三条是&quot;且&quot;不是&quot;或&quot;。只有一条命中的决策，通常靠代码注释或提交信息就够了，不必单独立一份 ADR。三条全中的决策，不记的代价会在两三年后一次性显现——那时当事人已经不在，剩下的人只能靠猜。</p>
+<p>有一个中间地带值得单独说：<strong>被反复推翻的决策</strong>。同一个问题一年内改了三次，说明第一次的 ADR 写错了——要么背景没写清（约束理解错了），要么失效条件没定（不知道什么时候该重新评估），要么选项不全（漏了一个关键方案）。遇到这种情况，应当补一份&quot;复盘型 ADR&quot;，说明前一次为什么不足，而不是把第三份记录叠上去。</p>
+<p>复盘型 ADR 的结构与普通 ADR 略有不同：它不写&quot;选项&quot;，写&quot;前一次的判断错在哪里&quot;；它的&quot;决定&quot;是&quot;如何修正判断方法&quot;，而不是&quot;选哪个方案&quot;。这类记录的价值特别高，因为它记录的不是一个决定，而是团队判断力的演化。一个团队如果三年里积累了五六份复盘型 ADR，说明它在真正从决策中学习；如果一份都没有，要么它从不犯错（不太可能），要么它从不复盘。</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、什么该记，什么不必记</div>
+                <div class="compact"><p>还有一类值得记但常被漏掉：<strong>主动放弃的选项</strong>。团队认真评估了某个方案，最后决定不做，理由充分。这种&quot;不做&quot;的决定如果不记，两年后会有人重新提出同一个方案，团队要再评估一遍，而评估的结论很可能与两年前相同。把&quot;为什么不做&quot;记下来，省下的是重复劳动，避免的是&quot;这次说不定行&quot;的幻觉。</p>
+<p>记录数量要控制，但控制的方式不是&quot;少写&quot;，而是&quot;写对&quot;。一年十份左右是一个合理的量级，超过二十份通常说明判据放得太松——把本可以用提交信息说明的事也立了 ADR。数量过多时，先检查是不是&quot;跨团队&quot;这条判据用错了：影响两个团队但决策本身很轻的，一份短记录或一封邮件就够，不必套用五段式。判据的作用是筛选，不是给所有事都套一个模板。</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、写"失效条件"比写"理由"更有用</div>
+                <div class="compact dense"><p>大多数团队写 ADR 只写到&quot;后果&quot;就停了。而真正让 ADR 活下来的，是失效条件。</p>
+<p>理由是给当时的人看的，失效条件是给未来的人看的。它回答一个具体问题：<strong>什么情况下应该重新讨论这件事。</strong> 没有这一句，决策就变成不可质疑的既成事实，即使环境早已改变。</p>
+<p>失效条件要写得可观察，不能写成&quot;如果业务变化&quot;这种空话。可观察的写法举三例：</p>
+<ul><li>&quot;如果上报口径改为按病种结算，则本决策需重新评估&quot;；</li><li>&quot;如果映射表的维护工作量连续三个月超过每周若干小时，则改用内嵌方案&quot;；</li><li>&quot;如果标准词表发布新版本且合并了本地常用表述，则重跑一次覆盖率评估&quot;。</li></ul>
+<p>三种写法都有一个共同点：它们指向一个能被观测到的事件或数字。写不出可观察的失效条件，通常说明这个决策的真实约束还没想清楚。</p>
+<p>失效条件还可以按触发类型分类，不同类型的复查方式不同：</p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、写"失效条件"比写"理由"更有用</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>类型</th><th>例子</th><th>谁来发现</th><th>复查方式</th></tr></thead><tbody><tr><td>外部规则变化</td><td>上级口径调整、标准换版</td><td>业务对接人</td><td>收到文件时触发</td></tr><tr><td>内部指标越线</td><td>一致率连续下降、维护工时上升</td><td>指标监控</td><td>定期看板</td></tr><tr><td>规模越界</td><td>数据量、机构数超过设计假设</td><td>容量监控</td><td>阈值告警</td></tr><tr><td>技术前提消失</td><td>依赖的组件停止维护</td><td>技术负责人</td><td>年度盘点</td></tr></tbody></table></div>
+<p>分类的用处是把&quot;失效条件&quot;从一句被动等待的话，变成一条有人负责的监控项。只写条件不写谁来看，条件永远不会被发现——文件收到了没人转达，指标越线了没人看板，规模超了没人告警。</p>
+<p>失效条件还要能被&quot;归档&quot;处理。条件触发后，有三种结局：决策仍然成立（更新条件，继续观察）、决策需要调整（新开一份 ADR，旧的一份标为被替代）、决策彻底失效（标为已废弃）。三种结局都要留痕，否则失效条件会变成一个反复触发却从无结论的告警，最后没人再理它。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、写"失效条件"比写"理由"更有用</div>
+                <div class="compact"><p>还有一个反面写法要避免：<strong>把失效条件写成对未来的承诺</strong>。&quot;如果明年业务量翻倍，我们就重构&quot;——这不是失效条件，是一句没有触发机制的口号。可观察的写法应当指向一个具体的观测点与一个具体的动作，而不是一个模糊的意愿。</p>
+<p>失效条件最难写的一类，是&quot;当时认为不可能变&quot;的前提。比如&quot;医生一定能接受多选证素&quot;，这在当时是共识，写进 ADR 时会觉得多余。但恰恰是这类前提，几年后最可能被推翻——录入方式变了、医生群体变了、考核要求变了，前提不再成立，而决策还立在那里。可行的做法是给 ADR 加一段&quot;依赖的假设&quot;，把那些&quot;看起来显然成立、实际上可能变化&quot;的前提单独列出来，并给每条假设配一个可观察的检查方式。假设清单比失效条件更容易被忽略，因为它没有直接的&quot;触发事件&quot;，只有缓慢的漂移。</p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、写"失效条件"比写"理由"更有用</div>
+                <div class="compact"><p>假设清单的写法可以很短，一行一条：&quot;假设 A：门诊录入时间不超过 X 分钟；检查方式：每季度抽样计时。&quot;四五个假设、四五个检查方式，就足以覆盖大多数缓慢漂移的风险。不写这一段的 ADR，失效条件往往只覆盖了外部规则的突变，覆盖不了内部前提的渐变，而后者才是决策悄悄失效的主要方式。</p>
+<p>失效条件与&quot;技术债&quot;的关系值得点明。一条 ADR 的失效条件被触发，往往意味着一笔技术债到期：当初为了赶进度选的方案，现在到了该重议的时候。把失效条件当成技术债的到期提醒，比另建一套债务台账更自然——债务本来就写在决策里，只需要在写决策时把&quot;什么时候该还&quot;一并写下。没有这一句，债务不会消失，只会变成没人记得的既成事实。</p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、评审会不是投票会</div>
+                <div class="compact dense"><p>架构评审最常见的失败形态是&quot;投票&quot;：五个部门各有一票，谁声音大听谁的，最后取一个折中方案，谁都不满意，且没人负责。</p>
+<p>评审的正确结构是四问：</p>
+<ol><li><strong>约束是否完整？</strong> 时间、预算、合规、存量系统，缺一条就会在今天看起来最优的方案上埋雷。</li><li><strong>选项是否穷尽？</strong> 至少要有&quot;什么都不做&quot;这一项。很多方案的对照基准不是另一个方案，而是维持现状。</li><li><strong>后果是否被承认？</strong> 每个选项的代价必须写出来，只写优点的方案不是方案，是提案。</li><li><strong>谁签字，谁承担后果？</strong> 决策必须有一个具名负责人，而不是&quot;集体决定&quot;。</li></ol>
+<p>四问里，第二问最容易被跳过。团队往往在&quot;方案 A 与方案 B&quot;之间比较，而真正的第三个选项是&quot;先不改，用流程绕过&quot;，它有时是最优解，有时是最差解，但必须被摆到桌上。</p>
+<p>四问可以展开成一张评审记录表，每次评审留下一行：</p></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、评审会不是投票会</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>评审项</th><th>结论</th><th>遗留问题</th><th>负责人</th></tr></thead><tbody><tr><td>约束完整性</td><td>已列出时间、预算、合规</td><td>存量系统接口未确认</td><td>信息科</td></tr><tr><td>选项穷尽性</td><td>含&quot;维持现状&quot;共三项</td><td>无</td><td>—</td></tr><tr><td>后果承认</td><td>三项均列代价</td><td>运维成本估算偏粗</td><td>运维</td></tr><tr><td>具名负责</td><td>已指定</td><td>无</td><td>项目负责人</td></tr></tbody></table></div>
+<p>这张表的价值在于它把评审从&quot;开会讨论&quot;变成了&quot;逐项确认&quot;。讨论可以很热闹，但没有逐项确认的讨论留不下任何东西。表里&quot;遗留问题&quot;一列尤其重要：评审不可能解决所有问题，但必须把没解决的问题写下来、指定人、定期限，否则它们会在实施阶段变成&quot;当时没考虑到&quot;。</p>
+<p>否决权归谁，要事先说清。医疗信息化项目里，通常有三类否决理由是不可协商的：合规不可行、临床安全不可接受、运维能力不具备。这三条由对应责任人单方否决，不进投票。剩下的取舍才进入讨论。</p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、评审会不是投票会</div>
+                <div class="compact"><p>否决权与投票权的区别必须写进评审规则。投票产生的是&quot;多数意见&quot;，否决产生的是&quot;不可逾越的底线&quot;。把两者混在一起，会出现&quot;投票通过了但合规不允许&quot;的局面，而这时推翻决议的成本远高于事先否决。可行的规则是：先由三类责任人行使否决权，剔除不可行方案，再对剩余方案讨论取舍；否决必须写明理由，理由要能被复核。</p>
+<p>评审还要防止一种隐性失败：<strong>评审通过，但没人执行</strong>。通过之后没有跟进，决策停留在会议记录里，实施时又按各自理解来。防止的办法是把每条决议转成一条带负责人与期限的待办，进入与代码变更同一套追踪系统。决议不进入追踪系统，等于没有决议——这一点与 ADR 的逻辑相同：写下来还不够，要能被检查。</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、评审会不是投票会</div>
+                <div class="compact"><p>四问里最难落地的是第三问&quot;后果是否被承认&quot;。承认后果意味着有人要在会上说&quot;这个方案会让病案室每月多两天工作量&quot;，而这句话往往不讨喜。可行的做法是把代价写成可量化的形式：多几个人天、多几次人工核对、多长的上线周期。可量化的代价能被讨论，模糊的代价只能被感觉；感觉没法比较，也就没法取舍。评审主持人的职责之一，就是把每一句&quot;可能会有点麻烦&quot;逼成&quot;具体麻烦在哪、多大&quot;。</p>
+<p>评审会还要留一份&quot;未采纳意见&quot;清单。会上被否掉的意见，如果不记，下次评审又会重新提出，且提出者会觉得上次没被认真听。记下来的意见附上否掉的理由，既能避免重复讨论，也能在条件变化时被重新捡起——很多后来证明正确的判断，最初都在&quot;未采纳&quot;清单里。</p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、ADR 与代码同仓</div>
+                <div class="compact"><p>ADR 放在共享盘或知识库里，半年后必然找不到。可行做法是放进代码仓，与实现同目录或相邻目录，纳入版本管理。</p>
+<p>这样做有四个直接好处：改代码的提交能顺带改 ADR；代码回滚时 ADR 跟着回滚；评审时能 diff 出&quot;这次改了什么决策&quot;；新人读代码时能顺着目录读到理由。</p>
+<p>编号规则要简单：顺序编号 + 短标题，不编码日期与部门（日期在版本记录里，部门会变）。状态只有四种：提议、已接受、已废弃、被替代。被替代的 ADR 不删除，标注指向新的那一份，形成一条链。这条链本身极有价值——它是一份系统演进史，比任何&quot;系统现状说明&quot;都准确。</p>
+<p>ADR 与代码的关联要双向可查。ADR 里写明它约束哪些模块、哪些文件；代码的关键位置用注释指向 ADR 编号。单向关联不够：只有 ADR 指代码，改代码的人不会去看 ADR；只有代码指 ADR，找决策的人不知道影响面。双向关联的成本很低，一条注释、一行路径，但它决定了三年后的人能不能从代码找到理由。</p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、ADR 与代码同仓</div>
+                <div class="compact"><p>ADR 与提交信息的分工也要明确。提交信息回答&quot;这次改了什么&quot;，ADR 回答&quot;为什么这样设计&quot;。一次提交可以引用一份 ADR，但 ADR 不能退化成一条长提交信息——提交信息随代码走，ADR 随决策走，两者的生命周期不同。把决策写进提交信息，等于把它埋进了历史，没人会去翻。</p>
+<p>一个容易忽略的细节：ADR 里引用的外部材料（标准、规范、上级文件）要写清名称与发布主体，不写页码与具体条目号——因为那些会随版本变化，写死了反而制造错误引用。同理，ADR 里不要写具体的容量、并发数这类会过时的参数，写&quot;量级&quot;与&quot;判断依据&quot;。</p>
+<p>这条规矩背后是一个更一般的判断：<strong>ADR 里应当写&quot;不随版本变化的东西&quot;</strong>。语义、约束、取舍逻辑是不变的；页码、参数、产品版本是易变的。把易变的东西写进 ADR，它会在第一次外部更新时变成错误信息，而错误信息比没有信息更糟——读者会以为它仍然有效。</p></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、ADR 与代码同仓</div>
+                <div class="compact"><p>目录结构可以很简单：仓库根下一个 <code>decisions/</code> 目录，文件名 <code>0001-短标题.md</code>，一份 <code>README</code> 列出全部编号与状态。不需要专门的工具，不需要数据库。工具越轻，越可能长期维护；工具越重，越容易在换人时被弃用。</p>
+<p>同仓还有一个连带好处：<strong>ADR 能与代码一起被评审</strong>。新增一份 ADR 的合并请求，评审者能在 diff 里直接看到它约束了哪些文件、有没有与既有决策冲突。把 ADR 放在另一个系统里，评审就要在两个界面之间来回跳，跳几次之后就没人跳了。评审的便利性直接决定评审的质量，这一点常被低估。</p>
+<p>同仓也有一个代价：ADR 会跟着代码分支走，多个分支各自新增 ADR 时会出现编号冲突。解决办法很简单：编号按合并顺序分配，分支里先用临时名，合并时由维护者统一编号。这个流程不需要工具，一条约定加一份 README 就够。不要为了回避编号冲突去引入复杂的文档系统，那会把一个五分钟的问题换成一个五个月的工程。</p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、ADR 的四种死法</div>
+                <div class="compact dense"><p>第一种，写成会议纪要。纪要是流水账（谁说了什么），ADR 是结论与理由。两者混在一起，读的人要在十页里找一句决定。</p>
+<p>第二种，只写结论。结论没有理由，就无法判断它是否仍然成立。这是最常见的一种，也是最没用的一种。</p>
+<p>第三种，不写选项。只记录&quot;我们决定用 X&quot;，不记录&quot;考虑过 Y 与 Z，因为某原因否掉&quot;。下一次有人提 Y，讨论要从零开始。</p>
+<p>第四种，写完不维护。环境变了、决策变了，文档没变，于是文档开始骗人。骗人的文档比没有文档更糟——没有文档时人会去问，有文档时人会信。</p>
+<p>四种死法有一个共同的解药：<strong>把 ADR 纳入交付物清单与评审清单</strong>。写在清单上的东西才会被做，这是项目管理最基本的规律。教材第 6 章讲项目管理的各项交付物时反复强调&quot;可检查&quot;，ADR 完全适用同一条标准：它必须可检查——有没有、五段全不全、失效条件是否可观察、是否与代码同版本。</p>
+<p>四种死法可以对照成一张症状表，便于自查：</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、ADR 的四种死法</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>死法</th><th>症状</th><th>最小修复</th></tr></thead><tbody><tr><td>会议纪要化</td><td>有讨论过程，无明确决定</td><td>抽出决定与理由，单列一段</td></tr><tr><td>只写结论</td><td>无选项、无代价</td><td>补两个真实选项与各自代价</td></tr><tr><td>不写选项</td><td>只有&quot;用 X&quot;</td><td>补&quot;考虑过 Y、Z，因何否掉&quot;</td></tr><tr><td>不维护</td><td>状态长期不变，与代码不符</td><td>评审时同步状态，标废弃或替代</td></tr></tbody></table></div>
+<p>四种死法里，第四种最难发现，因为它的症状不是&quot;缺什么&quot;，而是&quot;有什么但不对&quot;。可行的自查方法是定期抽查：随机取三份 ADR，对照当前代码，看它约束的模块是否还在、决定是否仍被遵守。对不上的，要么更新 ADR，要么承认决策已被悄悄推翻——后一种情况更值得警惕，因为它意味着有一批变更绕过了记录。</p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、ADR 的四种死法</div>
+                <div class="compact"><p>还有一种介于死法与活法之间的状态：<strong>ADR 写得很全，但没人读</strong>。它五段齐全、失效条件可观察、与代码同版本，就是从来没人在决策时翻过它。这种 ADR 不是失败的记录，是失败的检索——它没有在需要的时候被找到。修复的办法不是写得更详细，而是让它可检索：按模块建索引、在代码关键处留指针、在评审模板里放一条&quot;是否与既有 ADR 冲突&quot;。记录的价值等于它被使用的次数，不被使用的记录只是存档。</p>
+<p>四种死法里，&quot;只写结论&quot;最常见，也最容易被误认为已完成——因为它看起来像一份完整的文档：有标题、有决定、有日期。识别它的方法是问一句&quot;如果现在有人反对这个决定，他能从哪里读到反对意见被如何回应&quot;。答不上来，说明这份 ADR 只记录了胜利者的结论，没有记录辩论。而 ADR 的核心价值恰恰在辩论的部分：它让后来的人知道，这个决定不是没人质疑过，而是质疑被认真考虑后仍然做出。</p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、ADR 的四种死法</div>
+                <div class="compact"><p>修复死法不需要重写全部历史。可行的做法是从最近十份开始，逐份补上缺失的段落；更早的只在被引用时补。全部重写的成本高到没人会做，而&quot;最近十份完整&quot;已经足以让新决定有样可循。记录的质量是靠最近的样本维持的，不是靠一次性的清理。</p>
+<p>ADR 的数量与系统的复杂度应当同向增长，但增长要慢于代码量。一个新模块上线，值得记的决策通常只有一两个；如果每个模块都产出五六份 ADR，多半是把设计说明当成了决策记录。判断方法很简单：把 ADR 的&quot;决定&quot;一句话念出来，如果它只是描述了&quot;我们建了一个模块&quot;，那不是决策；如果它说了&quot;我们选择了某种取舍，而放弃了另一种&quot;，那才是。</p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、ADR 的四种死法</div>
+                <div class="compact"><p>「其次有立言」——立德靠行，立功靠事，立言靠写。架构这件事，能留下来的只有写下来的那一部分。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章的 ADR 格式是<strong>通用结构</strong>，不强制某一套文档工具；落地方式应适配机构的文档习惯与评审流程。</li><li>写 ADR 有成本：一份一页半，一年十份，大约是一个人两三天的工作量。这个成本远低于一次返工，但必须有人承担，且要计入项目计划，否则永远排在最后。</li><li>ADR 记录的是当时的判断，不是真理。它允许被推翻，但推翻要留痕——这是它区别于&quot;规定&quot;的地方。</li><li>本章不构成任何具体项目的管理建议；项目立项、评审与验收的流程要求以机构制度与主管部门规定为准。</li></ul>
+<p><strong>免责声明：</strong> 本章为软件架构与项目管理教学讨论，不构成诊疗、用药或信息化项目决策建议。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

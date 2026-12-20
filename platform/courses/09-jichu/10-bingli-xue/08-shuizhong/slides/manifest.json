@@ -1,6 +1,6 @@
 {
   "chapter": "08-shuizhong",
-  "slideCount": 41,
+  "slideCount": 42,
   "segmentCount": 13,
   "slides": [
     {
@@ -176,35 +176,40 @@
     {
       "n": 35,
       "segment": 12,
-      "chars": 366
+      "chars": 277
     },
     {
       "n": 36,
       "segment": 12,
-      "chars": 203
+      "chars": 367
     },
     {
       "n": 37,
       "segment": 12,
-      "chars": 393
+      "chars": 84
     },
     {
       "n": 38,
       "segment": 12,
-      "chars": 391
+      "chars": 393
     },
     {
       "n": 39,
       "segment": 12,
-      "chars": 409
+      "chars": 391
     },
     {
       "n": 40,
       "segment": 12,
-      "chars": 407
+      "chars": 409
     },
     {
       "n": 41,
+      "segment": 12,
+      "chars": 407
+    },
+    {
+      "n": 42,
       "segment": 13,
       "chars": 52
     }

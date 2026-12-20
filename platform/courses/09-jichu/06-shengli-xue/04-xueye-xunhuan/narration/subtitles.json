@@ -2,12 +2,12 @@
   "generatedBy": "platform/pipeline/build_subtitles.js",
   "source": "platform/courses/09-jichu/06-shengli-xue/04-xueye-xunhuan/narration/lesson.json",
   "rule": "语义群 = 段；字幕绝不在段内断开；切换点对齐配音实测时长，不做累计漂移",
-  "cueCount": 10,
+  "cueCount": 11,
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioTotalSeconds": 2620.24,
+  "audioTotalSeconds": 2631.54,
   "estimatedCues": 0,
   "videoSeconds": 2620.242667,
-  "videoMinusNarrationSeconds": 0.003,
+  "videoMinusNarrationSeconds": -11.297,
   "textMatchesNarration": true,
   "mismatches": [],
   "cues": [
@@ -103,13 +103,23 @@
     },
     {
       "n": 10,
-      "role": "disclaimer",
+      "role": "body",
       "start": 2608.94,
       "end": 2620.24,
       "seconds": 11.3,
       "estimated": false,
-      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "text": "上一章（xueye）的核心判据之一是：「两端的重心落在同一个单元，这不是巧合：稳定不靠「多造」，靠「造与毁相等」。」。上一章说稳定不靠「多造」、靠「造与毁相等」；本章的循环稳态同样不靠更强的泵，靠压差与阻力的平衡。",
       "audio": "010.mp3"
+    },
+    {
+      "n": 11,
+      "role": "disclaimer",
+      "start": 2620.24,
+      "end": 2631.54,
+      "seconds": 11.3,
+      "estimated": false,
+      "text": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
+      "audio": "011.mp3"
     }
   ]
 }

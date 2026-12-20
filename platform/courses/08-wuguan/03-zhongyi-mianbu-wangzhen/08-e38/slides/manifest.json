@@ -1,7 +1,7 @@
 {
   "chapter": "08-e38",
-  "slideCount": 16,
-  "segmentCount": 12,
+  "slideCount": 34,
+  "segmentCount": 21,
   "slides": [
     {
       "n": 1,
@@ -76,11 +76,101 @@
     {
       "n": 15,
       "segment": 11,
-      "chars": 393
+      "chars": 355
     },
     {
       "n": 16,
+      "segment": 11,
+      "chars": 254
+    },
+    {
+      "n": 17,
       "segment": 12,
+      "chars": 417
+    },
+    {
+      "n": 18,
+      "segment": 12,
+      "chars": 86
+    },
+    {
+      "n": 19,
+      "segment": 13,
+      "chars": 327
+    },
+    {
+      "n": 20,
+      "segment": 13,
+      "chars": 154
+    },
+    {
+      "n": 21,
+      "segment": 14,
+      "chars": 420
+    },
+    {
+      "n": 22,
+      "segment": 14,
+      "chars": 101
+    },
+    {
+      "n": 23,
+      "segment": 15,
+      "chars": 345
+    },
+    {
+      "n": 24,
+      "segment": 15,
+      "chars": 100
+    },
+    {
+      "n": 25,
+      "segment": 16,
+      "chars": 337
+    },
+    {
+      "n": 26,
+      "segment": 16,
+      "chars": 190
+    },
+    {
+      "n": 27,
+      "segment": 17,
+      "chars": 412
+    },
+    {
+      "n": 28,
+      "segment": 17,
+      "chars": 49
+    },
+    {
+      "n": 29,
+      "segment": 18,
+      "chars": 377
+    },
+    {
+      "n": 30,
+      "segment": 19,
+      "chars": 376
+    },
+    {
+      "n": 31,
+      "segment": 19,
+      "chars": 283
+    },
+    {
+      "n": 32,
+      "segment": 19,
+      "chars": 139
+    },
+    {
+      "n": 33,
+      "segment": 20,
+      "chars": 393
+    },
+    {
+      "n": 34,
+      "segment": 21,
       "chars": 52
     }
   ]

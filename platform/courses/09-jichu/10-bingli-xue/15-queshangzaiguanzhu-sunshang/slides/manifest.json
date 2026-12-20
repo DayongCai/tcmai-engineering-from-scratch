@@ -1,6 +1,6 @@
 {
   "chapter": "15-queshangzaiguanzhu-sunshang",
-  "slideCount": 47,
+  "slideCount": 48,
   "segmentCount": 13,
   "slides": [
     {
@@ -206,35 +206,40 @@
     {
       "n": 41,
       "segment": 12,
-      "chars": 394
+      "chars": 400
     },
     {
       "n": 42,
       "segment": 12,
-      "chars": 298
+      "chars": 364
     },
     {
       "n": 43,
       "segment": 12,
-      "chars": 410
+      "chars": 87
     },
     {
       "n": 44,
       "segment": 12,
-      "chars": 417
+      "chars": 410
     },
     {
       "n": 45,
       "segment": 12,
-      "chars": 420
+      "chars": 417
     },
     {
       "n": 46,
       "segment": 12,
-      "chars": 387
+      "chars": 420
     },
     {
       "n": 47,
+      "segment": 12,
+      "chars": 387
+    },
+    {
+      "n": 48,
       "segment": 13,
       "chars": 52
     }

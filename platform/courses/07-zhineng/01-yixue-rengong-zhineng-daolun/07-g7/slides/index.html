@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 7 章 · 伦理、隐私与责任 · 幻灯片</title>
+<title>第 7 章 · 伦理不进日志，就等于没进系统 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,231 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 7 章 · 伦理、隐私与责任</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 7 章 · 伦理不进日志，就等于没进系统</h1></div>
+  <div class="slide-foot"><span>1 / 32</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·伦理、隐私与责任》」——教材第7章。本章要回答的是：伦理、隐私与责任：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「莫见乎隐，莫显乎微，故君子慎其独也。」——《礼记·中庸》</blockquote></div>
+  <div class="slide-foot"><span>2 / 32</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">伦理、隐私与责任：本课第 7 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">底本第 7 章 6 个单元、8,948 汉字，全部落在卫生信息管理：行政法规、部门规章、个人信息分类、数据安全义务、违法责任、伦理原则。六个单元没有一条提到模型——没有一条回答「一个用 20 万条病历训出来的模型，它的知情同意覆盖到哪里」。可这门课真正的争议全在这一侧。先给一个能量出来的数：删掉姓名与身份证号之后，剩下的出生日期、性别、邮编前三位的组合数是 36,500 × 2 × 1,000 ≈ 7.3 × 10⁷；在 10 万人的机构人群里，每个组合平均只对应 0.0014 人——意思是绝大多数非空组合里<strong>只有一个人</strong>。这就是「去标识」这道工序的真实起点：删姓名一分钱不花，也不产生任何保护强度。</p></div>
+  <div class="slide-foot"><span>3 / 32</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（导论的判据是「说清边界」：这门技术能做什么、不能做什么、出问题谁负责）+ 知识积累（本章 6 单元 8,948 汉字；三辨主 <strong>治理与责任 161</strong>；四位面（章群结构）主 <strong>治理与地图 8948</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（医疗数据处理的合法性建立在「目的特定 + 单独同意」上，而模型训练是二次利用，目的在采集时无法穷尽；机构只能用「概括同意 + 伦理审查」来补，两套程序的时间尺度差一个数量级——审查三个月，迭代两周）+ 知识积累（伦理原则在教材里写成四条德目，在系统里必须落成三个可测参数：同意的作用域、去标识的强度、留痕的完整性；德目没有接口，参数才有）</p></div>
+  <div class="slide-foot"><span>4 / 32</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、伦理的三种存在方式：口号、参数、日志</div>
+                <div class="compact dense"><p>同一句「保护患者隐私」，在项目里可以存在于三个完全不同的位置，能不能被检查，差别极大：</p>
+<div class="table-wrap"><table><thead><tr><th>存在方式</th><th>例子</th><th>能否验收</th><th>通常写在哪</th></tr></thead><tbody><tr><td>口号</td><td>「以患者为中心」「严守隐私底线」</td><td>否</td><td>立项书、汇报材料</td></tr><tr><td>参数</td><td>同意用途枚举、k 值、隐私预算 ε</td><td>能：可读出具体值，可被代码读取</td><td>配置项、数据字典</td></tr><tr><td>日志</td><td>谁在何时读了谁的哪条记录</td><td>能：可回放、可抽样复核</td><td>审计表</td></tr></tbody></table></div>
+<p>本章的题目来自这张表的判定：<strong>凡是不能被读成一个配置值或一条日志的伦理表述，在这个系统里等于不存在</strong>。</p>
+<p>这不是犬儒。伦理原则本身没有问题，问题在于它在这个行业里的唯一执行机制是「人被追责」，而追责需要证据；证据只有两种——<strong>配置</strong>（当时系统允许什么）与<strong>日志</strong>（当时实际发生了什么）。一条没有进配置、没有进日志的承诺，事后既无法证明它被遵守，也无法证明它被违反。争议一旦发生，双方都只能各说各话。</p></div></div>
+  <div class="slide-foot"><span>5 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、伦理的三种存在方式：口号、参数、日志</div>
+                <div class="compact dense"><p>从这张表还能推出一条工程判据：伦理条款的写法应当向「可执行语句」靠。把「数据仅用于本项目」改写成「出库时校验 用途 ∈ {质控, 已批课题号, 聚合统计}，其余拒绝」，字数多了十几个，但前者只能辩论，后者能跑单测。</p>
+<h3 id="1-1-配置项只有三种形态-各有各的验收方式">1.1 配置项只有三种形态，各有各的验收方式</h3>
+<p>把伦理落成参数，参数本身也只有三种写法，验收方式各不相同：</p>
+<div class="table-wrap"><table><thead><tr><th>形态</th><th>例子</th><th>怎么验收</th><th>漏了会怎样</th></tr></thead><tbody><tr><td>开关</td><td>「是否允许导出原始记录」</td><td>检查默认值与谁能改</td><td>默认开启，等于没关</td></tr><tr><td>枚举</td><td>用途白名单</td><td>出库时校验属于枚举</td><td>加一个「其他」就绕过</td></tr><tr><td>阈值</td><td>k 值、ε、单元最小规模</td><td>与数据字典比对</td><td>阈值写在 PPT 里，库里没有</td></tr></tbody></table></div>
+<p>三种里最容易糊弄的是开关：它「有」，但默认值没人看。可执行的验收是<strong>默认值必须是拒绝</strong>，且改动默认值要留痕。这一条比写十页制度有用，因为它不依赖执行者的自觉。</p>
+<h3 id="1-3-谁能改配置-比配置本身更值得记录">1.3 谁能改配置，比配置本身更值得记录</h3></div></div>
+  <div class="slide-foot"><span>6 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、伦理的三种存在方式：口号、参数、日志</div>
+                <div class="compact"><p>配置项的效力取决于「谁能改」。可执行的最小治理是三条：改动需要两个角色（提出 + 批准）、改动前后值都留档、以及与用途相关的配置改动要通知到使用科室。</p>
+<p>第三条常被省略，而它恰恰是纠纷的来源：某次「为了排查问题」把导出开关临时打开，事后忘了关，三个月后的审计里被发现——此时已经无法说明那段时间到底导出了什么。留档能证明「什么时候开的、谁开的」，通知能让使用科室知道「那段时间的数据要重新核对」。两者都不是技术问题，而是流程问题，但都能被系统强制。</p>
+<h3 id="1-2-日志要留几项-留多久-也得是个决定">1.2 日志要留几项、留多久，也得是个决定</h3>
+<p>日志不是越多越好。留得太多，存储成本与泄露风险一起上升；留得太少，事后无法回放。可执行的最小充分集是五项（第 4 节会展开），而<strong>保存期限</strong>是另一个必须显式决定的参数：</p></div></div>
+  <div class="slide-foot"><span>7 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、伦理的三种存在方式：口号、参数、日志</div>
+                <div class="compact"><ul><li>期限过短（如 30 天）：纠纷往往在数月后才出现，到那时已无可回放；</li><li>期限过长（如永久）：日志里含大量可识别信息，本身成为风险面；</li><li>可行做法：按用途分表——访问日志留较长、内容摘要留较短、明文输入不留或只留极短窗口。</li></ul>
+<p>这三条不需要新法规，只需要在数据字典里写一行「保存期限与依据」。写不出来，说明这项决定还没人做过。</p></div></div>
+  <div class="slide-foot"><span>8 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、同意的作用域：一次同意不是无限授权</div>
+                <div class="compact"><p>知情同意在系统里落成三个维度：<strong>用途、期限、撤回</strong>。三个维度里最容易漏的是撤回，因为它要求数据是可删除的，而训练过的模型不是。</p>
+<p>先算撤回的账：</p>
+<blockquote><p><strong>演算设定：</strong> 20 万条病历纳入科研库；年撤回率 3%；一次重训 40 人日；每次重训前须剔除撤回样本并复核，附加 2 人日。</p></blockquote>
+<ul><li>第一年撤回 6,000 条，可用总量降到 194,000 条</li><li>若把「撤回」实现成「不再新增」（不删存量）：库里仍含 6,000 条已撤回数据，每次训练都在用无权使用的数据——这不是技术债，是合规缺口</li><li>若实现成「可剔除」：年重训 4 次，附加成本 <strong>8 人日/年</strong></li></ul></div></div>
+  <div class="slide-foot"><span>9 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、同意的作用域：一次同意不是无限授权</div>
+                <div class="compact dense"><p>8 人日换掉一个合规缺口，这笔账在任何机构都算得过来。所以「支持撤回」不是道德姿态，是成本选择：只要把两边的数摆在同一张纸上，答案就唯一了。真正需要讨论的是<strong>模型侧的撤回</strong>——把某条数据从训练集删除后，模型参数不会自动遗忘它。工程上的通行做法是「数据侧移除 + 版本切换 + 影响评估」，而不是承诺「模型已遗忘」；后者在技术上无法证明，写进协议就是给自己埋雷。</p>
+<p>第二个维度是用途，它必须写成<strong>枚举</strong>而不是描述。「用于医学研究」不是作用域，因为没有任何程序能判断一次导出是否属于「医学研究」；「用于：①本院质量改进 ②已获批课题（附编号） ③对外发布的聚合统计（单元 ≥ 30）」才是，因为每一条都能被校验。差别只在写法，但写法决定了它能不能变成一行拦截规则。</p>
+<p>第三个维度是期限。「长期保存」在协议里是常见表述，在系统里应该落成一个到期日与一条到期动作（自动归档或自动删除）。没有到期日的授权，等于永久授权。</p>
+<h3 id="2-1-同意的三种粒度-各有各的失败方式">2.1 同意的三种粒度，各有各的失败方式</h3></div></div>
+  <div class="slide-foot"><span>10 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、同意的作用域：一次同意不是无限授权</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>粒度</th><th>写法</th><th>优点</th><th>失败方式</th></tr></thead><tbody><tr><td>概括同意</td><td>「同意用于医学研究」</td><td>采集成本低</td><td>范围过宽，二次利用无边界</td></tr><tr><td>分层同意</td><td>按用途分项勾选</td><td>边界清楚</td><td>选项过多，勾选疲劳</td></tr><tr><td>动态同意</td><td>每次新用途再征询</td><td>最贴合目的特定</td><td>运营成本高，退出率高</td></tr></tbody></table></div>
+<p>三种没有优劣，只有适用场景。回顾性研究多用概括同意 + 伦理审查（因为无法逐一再联系）；前瞻性采集可以分层；长期随访库适合动态。<strong>关键是不要把一种场景的做法直接搬到另一种场景</strong>——把回顾性研究的概括同意用到前瞻性产品上，是合规争议最常见的起点之一。</p>
+<p>还有一条工程要求：同意状态必须是<strong>带时间戳的状态机</strong>，而不是一个布尔字段。「同意过」与「当前同意」不同，撤回之后又同意的情况在真实世界很常见，用布尔值会丢掉这段历史。</p>
+<h3 id="2-3-代理同意与特殊情况-要在字段上留位置">2.3 代理同意与特殊情况，要在字段上留位置</h3></div></div>
+  <div class="slide-foot"><span>11 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、同意的作用域：一次同意不是无限授权</div>
+                <div class="compact dense"><p>临床上存在大量「不是本人签字」的情形：未成年人、意识障碍、紧急救治。这些情形的合法性来源不同（监护人、法律授权、紧急避险），在系统里不能都记成「已同意」。</p>
+<p>可用的字段设计是一个三元组：<strong>同意主体类型</strong>（本人／监护人／法定授权）、<strong>依据</strong>（知情同意书编号／法律条款类别／紧急处置记录）、<strong>范围</strong>（与本人同意是否相同）。三元组齐全，事后才能说清这次使用凭什么合法；只记一个布尔值，任何一次争议都无法自证。</p>
+<h3 id="2-2-撤回的三种实现-代价与合规含义不同">2.2 撤回的三种实现，代价与合规含义不同</h3>
+<div class="table-wrap"><table><thead><tr><th>实现</th><th>做法</th><th>代价</th><th>合规含义</th></tr></thead><tbody><tr><td>不再新增</td><td>停止纳入，存量保留</td><td>最低</td><td>存量仍在被使用，属缺口</td></tr><tr><td>可剔除</td><td>从库中删除，重训时排除</td><td>中（每次重训附加人日）</td><td>满足「不再使用」</td></tr><tr><td>模型侧遗忘</td><td>从参数中移除影响</td><td>最高，且难以证明</td><td>承诺容易，验证困难</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>12 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、同意的作用域：一次同意不是无限授权</div>
+                <div class="compact"><p>三种里第二种是工程上可交付的底线。第三种要谨慎承诺：技术上没有通用方法能证明「某条数据的影响已被完全移除」，把它写进协议等于给自己留一个无法履行的条款。诚实的写法是「数据侧移除 + 版本切换 + 影响评估」，并把「评估结论」而不是「已遗忘」作为交付物。</p></div></div>
+  <div class="slide-foot"><span>13 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、去标识的强度：k、ε 与两个算术</div>
+                <div class="compact"><p><strong>k-匿名的真实含义。</strong> 一条记录满足 k-匿名，指它在准标识符上与至少 k−1 条其他记录不可区分。请注意这句话在说概率：k = 5 不是「安全」，是「被指认的机会约 1/5」。</p>
+<p>用开头那个算术走一遍粒度与强度的关系：</p>
+<blockquote><p><strong>演算设定：</strong> 人群 10 万人；准标识符 = 出生日期 × 性别 × 邮编。</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>粒度</th><th>组合数</th><th>平均每组合人数</th><th>结论</th></tr></thead><tbody><tr><td>日 × 性别 × 邮编 3 位</td><td>7.3 × 10⁷</td><td>0.0014</td><td>几乎每个非空组合唯一</td></tr><tr><td>年 × 性别 × 邮编 3 位</td><td>2.0 × 10⁵</td><td>0.5</td><td>约 77% 的非空组合只有一人</td></tr><tr><td>年 × 性别 × 邮编 2 位</td><td>2.0 × 10⁴</td><td>5.0</td><td>接近 k = 5</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>14 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、去标识的强度：k、ε 与两个算术</div>
+                <div class="compact"><p>三行合起来说明一件事：<strong>k 值靠「降粒度」换，不靠「删字段」换。</strong> 删姓名是一分钱不花也不产生 k 的动作（它只防住了最笨的指认）；把出生日期从日降到年，才第一次产生 k；再把邮编从三位降到两位，才到 k ≈ 5。每一步都要付信息损失，而这个取舍必须写进数据字典——写在评审 PPT 里的 k 值，下一个接手的人读不到。</p>
+<p>中医数据在这一节有一个特殊项：<strong>舌象照片</strong>。它同时是人脸影像（生物识别特征）与诊疗记录，落在敏感个人信息里；「打码眼部」不足以去标识，因为面部轮廓、痣、牙齿仍可识别。可操作的处理是裁剪到舌体区域 + 统一色卡校正，这样既保留判读所需信息，又切掉识别线索——顺带解决了第 3 章提过的设备偏倚（不同光源下的舌色不可比）。医案文本里的「某地某氏」「去年春天」这类间接标识同理，单看无害，与门诊排班表交叉就能定位。</p>
+<p><strong>差分隐私：ε 是预算，不是参数。</strong> 对敏感度 Δ = 1 的计数查询，Laplace 机制的噪声尺度 b = Δ/ε，95% 区间半宽约 3b：</p></div></div>
+  <div class="slide-foot"><span>15 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、去标识的强度：k、ε 与两个算术</div>
+                <div class="compact dense"><blockquote><p><strong>演算设定：</strong> 真实计数 1,200。</p></blockquote>
+<ul><li>ε = 1：半宽 ≈ 3，相对误差 <strong>0.25%</strong></li><li>ε = 0.1：半宽 ≈ 30，相对误差 <strong>2.5%</strong></li><li>ε = 8：半宽 ≈ 0.375，相对误差 <strong>0.03%</strong>，但隐私保证很弱</li></ul>
+<p>单看这张表，会得出「ε 是精度与隐私的旋钮」这个印象，而它漏掉了最关键的一条：<strong>ε 是累加的</strong>。100 次查询各取 ε = 1，按基本组合定理总预算就是 100，等于没有保护。所以差分隐私在工程上不是「加噪声」这个动作，是<strong>查询预算管理</strong>——给每个分析者一个额度，用完即止，额度与身份绑定、与用途绑定。</p>
+<p>这一条几乎总被忽略，原因很直白：预算管理在产品上表现为「限制」，在论文里只表现为一个希腊字母。写论文的人不需要为额度负责，做系统的人必须。</p>
+<h3 id="3-1-k-匿名之外-还有两个必须知道的强度概念">3.1 k-匿名之外，还有两个必须知道的强度概念</h3>
+<p>k-匿名只保证「不可区分」，不保证「属性不泄露」。两种典型补充：</p></div></div>
+  <div class="slide-foot"><span>16 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、去标识的强度：k、ε 与两个算术</div>
+                <div class="compact dense"><ul><li><strong>l-多样性</strong>：同一等价类里，敏感属性的取值至少有 l 种。它防的是「整类同值」——例如某个邮编下的所有人都是同一个诊断，那么即使 k=5，攻击者也知道这个诊断；</li><li><strong>t-接近</strong>：等价类里的敏感属性分布，与总体分布的差距不超过 t。它防的是「分布偏斜」——即使有 l 种取值，若 95% 都是同一个值，泄露依然严重。</li></ul>
+<p>两者都只是提高门槛，不构成形式化保证。工程含义是：<strong>k 值必须与敏感属性的分布一起看</strong>。只报 k，读者无法判断这个匿名化到底挡住了什么。可执行的报告写法是「k=5，等价类内敏感属性取值数最少为 3，最大占比 60%」——三个数一起，才是可评估的。</p>
+<h3 id="3-3-去标识要验收-办法是-试着指认一次">3.3 去标识要验收，办法是「试着指认一次」</h3>
+<p>匿名化是否足够，不能靠「我们删了姓名」自证。可执行的验收是组织一次受限的指认测试：由不参与项目的人，仅凭去标识后的字段，尝试指认若干条记录，并报告成功条数与所用线索。</p></div></div>
+  <div class="slide-foot"><span>17 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、去标识的强度：k、ε 与两个算术</div>
+                <div class="compact dense"><p>测试的价值不在结果好不好看，而在它会暴露「没想到的组合」——邮编 + 就诊日期 + 罕见诊断，三者单独看都无害，合起来唯一。测试结束后，把成功的线索逐条写进数据字典的「已知风险」一节，下一次处理就有了依据。</p>
+<h3 id="3-2-隐私预算会累加-也会被-并行-摊薄">3.2 隐私预算会累加，也会被「并行」摊薄</h3>
+<p>第 3 节讲了 ε 的累加。还有一条对系统设计影响更大的性质：<strong>对互不相交的数据子集分别查询，预算可以取最大值而不是求和</strong>（并行组合）。这条性质给出的设计空间是：</p>
+<ul><li>按科室、按时间段把数据切块，各块的查询预算独立计算；</li><li>同一个分析者的多次查询若都落在同一块上，仍然累加；</li><li>因此「给每个科室一个额度」在数学上是成立的，不是敷衍。</li></ul>
+<p>反过来，如果所有查询都打在同一张全量视图上，任何分块都救不了预算。所以「要不要建视图」不只是性能问题，也是隐私预算的结构问题——这一点在做数据中台时几乎不会被想到，因为中台的默认设计是「一张大宽表」。</p>
+<h3 id="3-4-去标识只是第一道门-访问控制与聚合下限要同时在场">3.4 去标识只是第一道门，访问控制与聚合下限要同时在场</h3></div></div>
+  <div class="slide-foot"><span>18 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、去标识的强度：k、ε 与两个算术</div>
+                <div class="compact"><p>去标识降低的是「记录本身指向谁」的风险，它挡不住「有权限的人把整批数据拿走」。所以它必须与两件事一起部署：<strong>按用途的访问控制</strong>（谁能读哪些字段、能读多少行、能不能导出）与<strong>聚合下限</strong>（对外只发布任一分组人数不低于某一阈值的结果）。</p>
+<p>聚合下限的具体数值须由伦理审查与数据安全评估确定；要求是它必须写成配置，而不是写在报告里。还要防一种常见绕过：把一次大查询拆成多次小查询再拼回去。对策是预算式管理——按人、按用途记累计查询量与覆盖行数，超出即拒绝，而不是只看单次请求是否合规。</p></div></div>
+  <div class="slide-foot"><span>19 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、责任链：从「谁签字」到「谁可回放」</div>
+                <div class="compact"><p>第 1 章说过签字人在人。这一节把它变成可施工的东西：一条可回放的日志要有五个要素——<strong>谁（主体）、何时（时间）、问了什么（请求原文）、系统给了什么（输出 + 模型版本）、人改了什么（编辑差分）</strong>。缺任何一环，复盘就会退化成互相指认：没有请求原文，无法判断是不是问错了；没有模型版本，无法判断是不是旧版本的已知缺陷；没有编辑差分，无法判断人是否真的看过。</p>
+<p>有了这五要素，才谈得上「事前确认」与「事后抽检」的取舍。这是本章最硬的一笔算术：</p>
+<blockquote><p><strong>演算设定：</strong> 日生成 500 次；实质错误率 1%（每 100 次生成有 1 次会改变处置，且不会被阅读者当场发现）；每周 5 个工作日。</p></blockquote></div></div>
+  <div class="slide-foot"><span>20 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、责任链：从「谁签字」到「谁可回放」</div>
+                <div class="compact"><ul><li>每周生成 2,500 次，其中实质错误约 <strong>25 条</strong></li><li><strong>事后抽检 2%</strong>：每周抽 50 条（阅读成本仅约 13 分钟），命中的期望 λ = 50 × 0.01 = 0.5，一周内至少发现一次的概率 1 − e^(−0.5) ≈ <strong>39%</strong>；要把发现率做到 95%，需 λ ≥ 3，即抽检率 ≥ 3 ÷ (2,500 × 0.01) = <strong>12%</strong>（每周 300 条，约 1.3 小时）</li><li><strong>事前确认</strong>：每条 15 秒，500 × 15 = 7,500 秒 = <strong>2.1 小时/日</strong>，覆盖 100%</li></ul>
+<p>于是三选一很清楚：每天 2.1 小时买 100% 覆盖；每周 1.3 小时买 95% 发现率；每周 13 分钟买 39%。抽检唯一的优点是便宜，而它便宜的原因恰恰是<strong>大部分错误它看不见</strong>——39% 的周能发现一次，剩下 61% 的周里 25 条错误全部落地，且无人知晓。所以「我们每周抽检」这句话，如果不把抽检率与发现率一起报出来，等于什么都没说。</p></div></div>
+  <div class="slide-foot"><span>21 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、责任链：从「谁签字」到「谁可回放」</div>
+                <div class="compact dense"><p>最后还有一条常被写成「体验问题」的硬要求：<strong>人必须能拒绝，且拒绝要留痕</strong>。不采纳记录的价值在于事后能区分两种情形——「模型对而人错」与「模型错而人对」。这两种情形的整改方向完全相反：前者要补培训与流程，后者要改数据与阈值。没有不采纳记录，机构只能用「采纳率低」这个合并指标，而采纳率低既可能是模型差，也可能是医生保守，无从拆解。</p>
+<h3 id="4-1-五要素落到字段上-才叫可回放">4.1 五要素落到字段上，才叫可回放</h3>
+<div class="table-wrap"><table><thead><tr><th>要素</th><th>最小字段</th><th>常见缺失</th></tr></thead><tbody><tr><td>谁</td><td>账号、角色、终端</td><td>只记账号，不记角色</td></tr><tr><td>何时</td><td>服务端时间（不可由客户端给）</td><td>用客户端时间，可被改</td></tr><tr><td>问了什么</td><td>输入摘要 + 关键字段快照</td><td>只存请求 ID</td></tr><tr><td>系统给了什么</td><td>输出全文 + 模型版本</td><td>只存输出，不存版本</td></tr><tr><td>人改了什么</td><td>编辑差分或「未修改」标记</td><td>无标记，无法区分「没看」与「看了同意」</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>22 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、责任链：从「谁签字」到「谁可回放」</div>
+                <div class="compact dense"><p>第五行的「未修改标记」值得单说：没有它，「医生确认了」与「医生直接点了通过」在日志里完全一样。加上一个「是否展开过理由」的字段，就能区分这两种情形——而这两种情形在复盘时的意义完全不同。</p>
+<h3 id="4-3-不采纳记录有三个用途-不止-追责">4.3 不采纳记录有三个用途，不止「追责」</h3>
+<ul><li><strong>区分责任</strong>：模型对而人错、模型错而人对，整改方向相反（第 4 节已述）；</li><li><strong>发现界面问题</strong>：大量「看了但不采纳」往往意味着建议出现得太晚或位置太偏；</li><li><strong>支撑阈值调整</strong>：不采纳率在某个风险区间显著偏高，说明该区间的阈值与科室的代价比不匹配。</li></ul>
+<p>第三个用途最实用：它是唯一能<strong>从使用行为反推代价比</strong>的数据来源。科室口头说「我们很怕漏诊」，但行为上在低风险区间大量不采纳，说明实际代价比与口头表述不一致——这种不一致只能靠记录发现，靠访谈发现不了。</p>
+<h3 id="4-2-抽检率-发现率-覆盖率的三角">4.2 抽检率、发现率、覆盖率的三角</h3>
+<p>第 4 节的算术可以压成一张表，用于向管理者解释为什么要选事前确认：</p></div></div>
+  <div class="slide-foot"><span>23 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、责任链：从「谁签字」到「谁可回放」</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>方案</th><th>周成本</th><th>覆盖</th><th>一周内发现至少一次的概率</th></tr></thead><tbody><tr><td>事前逐条确认</td><td>约 10 小时</td><td>100%</td><td>100%</td></tr><tr><td>抽检 12%</td><td>约 1.3 小时</td><td>12%</td><td>约 95%</td></tr><tr><td>抽检 2%</td><td>约 13 分钟</td><td>2%</td><td>约 39%</td></tr></tbody></table></div>
+<p>三行摆在一起，讨论就从「要不要抽检」变成「愿意用多少小时买多少覆盖」。这是把伦理问题转成预算问题的标准做法，也是本章反复出现的同一条方法：<strong>能被算的东西，才谈得上被决定。</strong></p></div></div>
+  <div class="slide-foot"><span>24 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、伦理审查与工程交付的接口</div>
+                <div class="compact dense"><p>伦理审查不是盖章，它的产出应该是一组可执行条款。审查意见与工程动作之间有一张相当稳定的翻译表：</p>
+<div class="table-wrap"><table><thead><tr><th>审查意见的常见表述</th><th>落到工程上的动作</th><th>验收物</th></tr></thead><tbody><tr><td>数据须去标识后使用</td><td>定准标识符清单与 k 值</td><td>数据字典的一节</td></tr><tr><td>须再次征得知情同意</td><td>同意状态字段 + 出库校验</td><td>一条拦截规则 + 单测</td></tr><tr><td>须保护受试者隐私</td><td>输出侧最小化，只给必要字段</td><td>接口字段白名单</td></tr><tr><td>须可追溯、可核查</td><td>日志五要素 + 保存期限</td><td>一张审计表</td></tr><tr><td>不得用于商业目的</td><td>用途枚举 + 合同约束 + 调用方登记</td><td>调用方清单</td></tr></tbody></table></div>
+<p>凡是不能被翻译进这张表的审查意见，都值得在评审会上追问一次。追问不是刁难，理由很实在：<strong>没法验收的承诺，最后一定变成事故之后的争议</strong>。反过来，把每条意见翻译成验收物，伦理审查就从一个时间节点变成了一组持续生效的约束——它在每次出库、每次改接口时都会重新拦一次，而不是只在立项时拦一次。</p></div></div>
+  <div class="slide-foot"><span>25 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、伦理审查与工程交付的接口</div>
+                <div class="compact dense"><p>这也是本章标题的意思：慎独不是靠自觉，是靠那些「隐」和「微」的地方留下了记录。一个系统在没人看的时候做了什么，只有日志知道。</p>
+<h3 id="5-1-伦理审查管事前-上市后再管一次">5.1 伦理审查管事前，上市后再管一次</h3>
+<p>伦理审查是事前的关口，它无法覆盖上线后的三件事：真实使用中的偏离、性能随时间的漂移、以及未预期的不良事件。这三件事属于上市后监管与机构内的质量管理的范围。</p>
+<p>两者的接口只有一个，但很关键：<strong>审查批件里写明的用途与限制，必须能被转成上线后的监测项</strong>。例如批件写明「仅用于辅助提示」，那么监测里就要有一条「是否存在直接写入结论的记录」；批件写明「仅限成人」，监测里就要有一条「年龄超界调用次数」。</p>
+<p>没有这层转换，批件的约束在上线那一刻就归档了。可执行的写法是在验收清单里加一行：<strong>每条使用限制对应一条可查的监测项，缺项即不通过验收。</strong></p>
+<h3 id="5-2-可验收条款-的写法模板">5.2 「可验收条款」的写法模板</h3>
+<p>把审查意见改写成可执行条款，有一个稳定句式：</p></div></div>
+  <div class="slide-foot"><span>26 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、伦理审查与工程交付的接口</div>
+                <div class="compact dense"><blockquote><p>当〈触发条件〉发生时，系统〈执行动作〉，并留下〈记录〉；若无法执行，则〈降级行为〉。</p></blockquote>
+<p>举例：「当导出请求的用途不在白名单内时，系统拒绝导出，并记录请求者、用途字段与时间；若用途字段为空，按拒绝处理。」这句话可以直接变成一条校验规则与一条单测，也可以被第三方复核。</p>
+<p>反过来，凡是写不成这个句式的意见，都值得在评审会上再问一次：它可能是一条原则，而不是一条要求；原则不该被当成验收项，否则验收会变成形式。</p>
+<h3 id="5-3-数据最小化要落成-字段白名单-不是一句原则">5.3 数据最小化要落成「字段白名单」，不是一句原则</h3>
+<p>「只给必要字段」在系统里的形态只有一种：接口返回的字段白名单。它有三个可查的属性：</p>
+<ul><li><strong>默认拒绝</strong>：不在白名单里的字段不返回，而不是返回后在前端隐藏；</li><li><strong>与用途绑定</strong>：同一接口按用途返回不同字段集，用途来自已校验的枚举；</li><li><strong>可审计</strong>：每次调用记录返回了哪些字段，事后能回答「那次导出包含什么」。</li></ul></div></div>
+  <div class="slide-foot"><span>27 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、伦理审查与工程交付的接口</div>
+                <div class="compact"><p>三条里第一条最关键。前端隐藏是伪最小化——数据已经离开服务端，浏览器缓存、日志、代理都可能留下副本。真正的边界只在服务端生效，这与第 4 章「约束写在服务端而非提示词里」是同一条工程原则。白名单本身也要版本化：字段新增必须先过用途评审，否则它会慢慢长回原来的样子。</p>
+<h3 id="5-4-注册-备案与院内准入是三件事-别混成一件">5.4 注册、备案与院内准入是三件事，别混成一件</h3>
+<p>一个医学 AI 功能要进临床，通常要过三道不同的门：<strong>产品注册</strong>回答「这个软件作为医疗器械能不能上市、按什么预期用途」；<strong>机构准入</strong>回答「这家医院允不允许它接入、接在哪一层」；<strong>伦理审查</strong>回答「用这些数据、在这个人群里做这件事合不合规」。三道门的主语、依据与有效期都不同，任何一道通过都不自动等于另两道通过。</p></div></div>
+  <div class="slide-foot"><span>28 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、伦理审查与工程交付的接口</div>
+                <div class="compact"><p>工程上的含义很具体：注册证上的适用范围要逐条转成系统约束（人群、设备、输出位置），院内准入要把这些约束转成接口权限与监测项，伦理批件要把数据用途转成出库校验。三份文件如果各自躺在三个部门，系统里就没有任何一处拦得住越界——而越界往往不是有人故意，是没人把三份文件翻译成同一套配置。</p>
+<p>这一章的落点因此不在伦理学的论证，而在工程的可见性：<strong>把每一条承诺写成一个参数或一条日志，写不进去的，就不要写进承诺。</strong></p>
+<p>「莫见乎隐，莫显乎微。」——《礼记·中庸》。数据系统把这句话反过来读了一遍：它让所有隐藏的东西都变得可见，包括设计者自己的疏忽。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ul><li>本章所有撤回率、错误率、抽检率、ε 与半宽均为<strong>演算设定</strong>，用于演示关系；不代表任何真实机构的数据或任何产品的隐私参数。</li><li>法规部分只讲机制（目的特定、单独同意、分类分级、留痕可追溯），<strong>不引条文编号、不引处罚幅度</strong>；具体适用以现行有效文本与主管部门解释为准，本章不代替法律意见。</li><li>k-匿名与差分隐私是两种不同强度的保证，本章只做工程口径的对比，不涉及形式化证明；真实的隐私风险评估须由数据安全与法务部门共同完成。</li><li>「事前确认 2.1 小时/日」是在错误率 1%、且错误不被当场发现的假设下算的。若错误率高到会被阅读者自然发现，事后抽检的相对价值上升——本算术不适用于那种情形，须重算。</li><li>一个必须承认的局限：本章把「同意」当作可执行的开关，而临床上大量数据是在紧急救治、公共卫生等无同意场景下产生的。这些场景的合法性来自法律授权而非同意，本章的框架不覆盖，不能硬套。</li><li>中医医案、舌象、脉图在去标识上比结构化检验数据更难，本章给的是清单式处理（裁剪、色卡、粒度降级），不是完整方案；具体处理须经伦理审查确认。</li></ul></div></div>
+  <div class="slide-foot"><span>30 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><p><strong>免责声明：</strong> 本章为医疗数据伦理、隐私与责任的工程讨论，不构成法律意见、合规结论或伦理审查决定；实际处理以《个人信息保护法》《数据安全法》等现行法律、主管部门规定与所在机构伦理委员会意见为准。</p></div></div>
+  <div class="slide-foot"><span>31 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="31">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>32 / 32</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

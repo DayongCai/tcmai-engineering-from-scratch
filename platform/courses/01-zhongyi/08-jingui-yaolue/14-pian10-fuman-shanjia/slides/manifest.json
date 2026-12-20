@@ -1,7 +1,7 @@
 {
   "chapter": "14-pian10-fuman-shanjia",
-  "slideCount": 18,
-  "segmentCount": 10,
+  "slideCount": 34,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
@@ -11,86 +11,166 @@
     {
       "n": 2,
       "segment": 2,
-      "chars": 82
+      "chars": 65
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 23
+      "chars": 90
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 83
+      "chars": 110
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 408
+      "chars": 392
     },
     {
       "n": 6,
       "segment": 5,
-      "chars": 329
+      "chars": 394
     },
     {
       "n": 7,
-      "segment": 5,
-      "chars": 160
+      "segment": 6,
+      "chars": 366
     },
     {
       "n": 8,
-      "segment": 5,
-      "chars": 541
+      "segment": 6,
+      "chars": 464
     },
     {
       "n": 9,
-      "segment": 5,
-      "chars": 285
+      "segment": 6,
+      "chars": 332
     },
     {
       "n": 10,
       "segment": 6,
-      "chars": 375
+      "chars": 334
     },
     {
       "n": 11,
-      "segment": 7,
-      "chars": 113
+      "segment": 6,
+      "chars": 108
     },
     {
       "n": 12,
-      "segment": 8,
-      "chars": 195
+      "segment": 7,
+      "chars": 288
     },
     {
       "n": 13,
-      "segment": 9,
-      "chars": 403
+      "segment": 7,
+      "chars": 231
     },
     {
       "n": 14,
-      "segment": 9,
-      "chars": 411
+      "segment": 7,
+      "chars": 315
     },
     {
       "n": 15,
-      "segment": 9,
-      "chars": 355
+      "segment": 7,
+      "chars": 118
     },
     {
       "n": 16,
-      "segment": 9,
-      "chars": 369
+      "segment": 8,
+      "chars": 389
     },
     {
       "n": 17,
-      "segment": 9,
-      "chars": 393
+      "segment": 8,
+      "chars": 319
     },
     {
       "n": 18,
+      "segment": 8,
+      "chars": 376
+    },
+    {
+      "n": 19,
+      "segment": 8,
+      "chars": 365
+    },
+    {
+      "n": 20,
+      "segment": 8,
+      "chars": 389
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 341
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 365
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 290
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 365
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 406
+    },
+    {
+      "n": 26,
+      "segment": 8,
+      "chars": 199
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 374
+    },
+    {
+      "n": 28,
       "segment": 10,
+      "chars": 346
+    },
+    {
+      "n": 29,
+      "segment": 11,
+      "chars": 403
+    },
+    {
+      "n": 30,
+      "segment": 11,
+      "chars": 411
+    },
+    {
+      "n": 31,
+      "segment": 11,
+      "chars": 355
+    },
+    {
+      "n": 32,
+      "segment": 11,
+      "chars": 369
+    },
+    {
+      "n": 33,
+      "segment": 11,
+      "chars": 393
+    },
+    {
+      "n": 34,
+      "segment": 12,
       "chars": 52
     }
   ]

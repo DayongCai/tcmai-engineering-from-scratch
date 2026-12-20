@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 21 章 · 智能系·案例二：三维极坐标张量——中医语义表示的邻域稳定性 · 幻灯片</title>
+<title>第 21 章 · 换一种坐标表示，近邻集合先要稳住 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,112 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 21 章 · 智能系·案例二：三维极坐标张量——中医语义表示的邻域稳定性</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 21 章 · 换一种坐标表示，近邻集合先要稳住</h1></div>
+  <div class="slide-foot"><span>1 / 16</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「阴阳者，数之可十，推之可百」——教材·第21章·21.1（《素问·阴阳离合论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「名定而实辨」——《荀子·正名》</blockquote></div>
+  <div class="slide-foot"><span>2 / 16</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">极坐标表示相较笛卡尔表示，在同类聚类上能否给出更稳的邻域？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">同一批嵌入，用笛卡尔余弦与极坐标各跑一次 kNN，判据是邻居集合的 Jaccard 与「翻转条数 ÷ 查询条数」。极坐标要把半径量化，量化误差足以让近邻在边界处互换；翻转比例若高，说明这种表示只适合可视化，不适合做检索。</p></div>
+  <div class="slide-foot"><span>3 / 16</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（中医语义表示要能解释「为什么这两条相近」，单一向量答不了）+ 知识积累（嵌入样例与两种表示的脚本均已就位，可同批对比）</p></div>
+  <div class="slide-foot"><span>4 / 16</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/21-zhineng-yuyi-zhangliang
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：表示换了，邻居不能全换</div>
+                <div class="compact dense"><p>本章的命题是：<strong>极坐标表示相较笛卡尔表示，在同类聚类上能否给出更稳的邻域</strong>。这句话里最容易被含糊的是「更稳」——稳不稳，要用同一批查询、同一套 k，比较两次邻居集合的重合度。</p>
+<p>资产与口径摆清：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>内容</th><th>说明</th></tr></thead><tbody><tr><td>semtensor 目录</td><td>8 项</td><td>标注／数据集／描述／嵌入等</td></tr><tr><td>嵌入模型</td><td>bge-small-zh</td><td>版本须锁定</td></tr><tr><td>查询条数</td><td>本章自定</td><td>建议不少于 20</td></tr><tr><td>k</td><td>本章自定</td><td>建议 10</td></tr><tr><td>基线</td><td>笛卡尔余弦</td><td>常规做法</td></tr><tr><td>消融</td><td>极坐标</td><td>半径＋角度</td></tr></tbody></table></div>
+<p>8 项资产里最要紧的是嵌入与等价关系两组。嵌入决定向量本身，等价关系决定「什么叫同类」。没有等价关系，就无法判断邻居对不对；只有嵌入，只能看相似度数值，看不出语义是否合理。</p></div></div>
+  <div class="slide-foot"><span>5 / 16</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：表示换了，邻居不能全换</div>
+                <div class="compact"><p>极坐标表示的想法是把向量拆成半径与方向：半径表示「离原点多远」，方向表示「朝哪个语义方向」。好处是可解释——两条文本方向接近、半径不同，可以说「同类但典型性不同」。坏处是半径量化：把连续的半径分成若干档，跨档的近邻会被推开或拉近。</p>
+<p>量化误差是本章的核心变量。档数多，误差小，但可解释性下降（几十档没人看得懂）；档数少，可解释，但翻转多。论文里要报「档数—翻转率」的关系，而不是只报一个最好看的档数。只报一个，读者无法判断这个结果是调出来的还是本来就稳。</p>
+<p>还有一条边界：嵌入维度与模型版本必须锁定。换模型、换维度，向量全变，Jaccard 也就失去意义。本库用 bge-small-zh 生成，论文里要写清模型名与版本，缺一项则结果不可复现。</p></div></div>
+  <div class="slide-foot"><span>6 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>查询集、k 值、半径档数方案、模型版本登记</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>笛卡尔 kNN 结果、极坐标 kNN 结果 v1</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>Jaccard 表、翻转案例、档数敏感性</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>嵌入样例、两种邻居表、翻转清单、复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>开题要定三件事：查询集、k、档数。三件事定完才跑，跑完再改就成了调参。查询集建议从等价关系里取，保证「同类」有客观依据；若查询是随手挑的，后面判断邻居对不对就只能靠感觉。</p>
+<p>分工上，查询集与 k 由导师确认，向量与两种表示由学生做，翻转案例的语义判断由同学复核。第三项为什么需要复核？因为「翻转后还是不是同类」是语义判断，作者容易替自己的方法辩护；换一个人看，结论会更冷。</p></div></div>
+  <div class="slide-foot"><span>7 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><p>中期两套结果都要跑完，不能先跑一套看效果。先跑一套再决定另一套的参数，等于让消融去迁就基线，对照就失效了。正确顺序是参数先冻结，两套同跑。</p>
+<p>预答辩要交档数敏感性：档数从少到多各跑一次，报翻转率怎么变。这张表能回答一个关键问题——极坐标的稳定性是表示本身带来的，还是档数选得巧。答不出，评委会认为结论不可靠。</p>
+<h3 id="翻转案例该怎么看">翻转案例该怎么看</h3>
+<p>翻转有两类：一类是边界互换（第 10 名与第 11 名互换），一类是远邻替换（本该在前的掉到很后）。前者影响小，后者影响大。只报总翻转率，会把两类混在一起，看不出严重程度。</p>
+<p>处置办法是分层报：前 5 名内的翻转、5 到 10 名之间的翻转、10 名以后的翻转。前 5 名翻转最要命，因为它直接影响用户看到的结果；10 名以后翻转，多数场景可以容忍。</p>
+<p>翻转案例还要看语义。两条文本互换位置，若它们本来就同义，互换无害；若语义差得远，互换就是错误。所以每条翻转案例都要标「互换双方是否同类」，标完才能算「有害翻转率」。</p></div></div>
+  <div class="slide-foot"><span>8 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact dense"><p>方法层判据四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>两套可跑</td><td>基线与消融都能重跑</td><td>换 k 结果变</td></tr><tr><td>邻居可存</td><td>两次邻居表都可导出</td><td>表里逐条</td></tr><tr><td>翻转可分</td><td>分层与同类判断都有</td><td>清单有列</td></tr><tr><td>版本锁定</td><td>模型与维度写明</td><td>论文可查</td></tr></tbody></table></div>
+<p>评分维度（教学设定）：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「做语义表示」</td><td>有 Jaccard 判据</td><td>预写翻转阈值</td></tr><tr><td>数据可核</td><td>20%</td><td>资产说不清</td><td>8 项与模型可查</td><td>版本已锁定</td></tr><tr><td>对照可复跑</td><td>25%</td><td>只跑一种表示</td><td>两套都跑</td><td>档数敏感性成表</td></tr><tr><td>评价完整</td><td>25%</td><td>只报总翻转率</td><td>分层报</td><td>有害翻转有判据</td></tr><tr><td>移交可用</td><td>15%</td><td>只交结论</td><td>表＋脚本</td><td>附复跑记录</td></tr></tbody></table></div>
+<p>「对照可复跑」与「评价完整」各占 25%。前者保证结论不是一次性调出来的，后者保证翻转被看懂而不是被计数。两项都硬，这一章才立得住。</p></div></div>
+  <div class="slide-foot"><span>9 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact"><p>评分时通常要求当场改一次 k，看结果是否按预期变化。改 k 后邻居集合完全不变，说明脚本没真跑；变化过大，说明 k 的实现有问题。这个小测试比读论文快。</p></div></div>
+  <div class="slide-foot"><span>10 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact dense"><p>邻居台账建议七列：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>查询号</td><td>编号</td><td>Q-03</td></tr><tr><td>表示</td><td>笛卡尔／极坐标</td><td>极坐标</td></tr><tr><td>邻居序</td><td>第几位</td><td>4</td></tr><tr><td>邻居文本</td><td>首句</td><td>（首句）</td></tr><tr><td>同类</td><td>是／否</td><td>是</td></tr><tr><td>翻转</td><td>无／边界／远邻</td><td>边界</td></tr><tr><td>档数</td><td>极坐标档数</td><td>8</td></tr></tbody></table></div>
+<p>「同类」这一列来自等价关系，不来自相似度。这一点必须写清：若用相似度自己判同类，就成了循环论证——相似度高所以同类，同类所以相似度高。等价关系要另有来源，例如标注文件或人工判断。</p>
+<p>复算口径三条：Jaccard ＝ 交集 ÷ 并集；翻转率 ＝ 翻转条数 ÷ 查询条数；有害翻转率 ＝ 有害翻转 ÷ 翻转总数。三条都要能从台账算出，且分母写清。</p></div></div>
+  <div class="slide-foot"><span>11 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>半径量化过粗</td><td>边界大量互换</td><td>档数敏感性</td></tr><tr><td>循环判同类</td><td>用相似度定同类</td><td>等价关系另取</td></tr><tr><td>只报总翻转</td><td>严重程度不明</td><td>分层报</td></tr><tr><td>版本漂移</td><td>换模型重跑不一致</td><td>模型名写死</td></tr><tr><td>表示当结论</td><td>「极坐标更好」</td><td>只报本批数据</td></tr></tbody></table></div>
+<p>第五条要展开。即使本批数据上极坐标的 Jaccard 更高，也只能说「在这批查询与这个 k 下更稳」，不能说「极坐标表示更好」。后者是普遍结论，需要多批数据、多个模型；一章做不到。</p>
+<p>八条考核项：</p>
+<ul><li>[ ] 能报出 8 项资产与所用模型；</li><li>[ ] 能说出 k 与档数的取值理由；</li><li>[ ] 能跑出两套邻居表；</li><li>[ ] 能算出 Jaccard；</li><li>[ ] 能分层报翻转率；</li><li>[ ] 能判断翻转双方是否同类；</li><li>[ ] 能报档数敏感性；</li><li>[ ] 能说明结论只对本批数据成立。</li></ul></div></div>
+  <div class="slide-foot"><span>12 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><p>Jaccard 定多少算稳，本章不给绝对值，只给比较法：同一批查询下，两种表示的 Jaccard 谁高；以及档数变化时，Jaccard 是否剧烈波动。绝对值受查询集影响太大，跨数据集比较没有意义。</p>
+<p>查询集也要说清来源。若查询是从等价关系里取的，结论只对「有等价标注的这部分语义」成立；若查询是从真实使用场景里取的，覆盖面更广但标注更难。两种来源各有利弊，选一种并写明。</p>
+<p>复现记录要写到能重建的程度：模型名、维度、查询列表、k、档数、脚本版本。六项缺一，别人就重建不出同一个结果。这六项写在一页纸上，比散落在各节里可靠。</p>
+<p>阈值与档数一旦定下，就不要在看到结果后回调。回调一次，整批结果都要重跑；更麻烦的是，读者无法判断最终结果是不是调出来的。把参数冻结写进流程，是最省事的自保。</p>
+<h3 id="极坐标的解释力从哪来">极坐标的解释力从哪来</h3></div></div>
+  <div class="slide-foot"><span>13 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><p>极坐标的最大卖点是可解释：半径表示典型性，方向表示语义归属。但解释力只有在半径档数不多时才成立——分八档，可以说「这两条在同一档、方向相近」；分八十档，说出来的话与笛卡尔坐标一样抽象。</p>
+<p>所以档数与解释力是一对权衡。论文里最好画一张小表：档数、翻转率、可解释性（用一句话描述某档能否用人话说清）。三个一起看，读者才知道作者为什么选这个档数。</p>
+<p>这张表也能挡住一种质疑：「你是不是为了让结果好看而挑档数」。三个指标同时报，挑的空间就小了；只报翻转率，挑档数几乎无法被发现。</p>
+<h3 id="表示法不是模型">表示法不是模型</h3>
+<p>还有一条常被混淆：换表示不等于换模型。嵌入还是那个嵌入，只是把向量换个坐标读法。因此结果差异只能归因于表示，不能归因于模型能力。这一点写清，结论才站得住。</p>
+<p>反过来说，若同时换了模型又换了表示，就无法判断差异来自哪一边。这类「双变量实验」在毕设里很常见，评审一问就露馅。本章要求表示变、模型不变，是最低限度的对照纪律。</p></div></div>
+  <div class="slide-foot"><span>14 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>嵌入维度与模型版本须锁定，否则结果不可复现（本库嵌入由 bge-small-zh 生成）；</li><li>查询集规模有限，Jaccard 只对本批查询成立，不外推为表示法的普遍优劣；</li><li>等价关系来自标注，标注本身有主观性，同类的边界个案须保留原始判断；</li><li>商业侧按本库实例：医疗 AI 厂商与知识图谱团队客群 200 家、取带中位 8% 对应 16 家、客单 40,000 元，三年收入 800,000 元，回本 27.1 个月——在窗口内，但客户技术门槛高；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成技术选型结论、商业承诺或法律意见；表示法对比只对本批数据与模型成立。</li></ol></div></div>
+  <div class="slide-foot"><span>15 / 16</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>16 / 16</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

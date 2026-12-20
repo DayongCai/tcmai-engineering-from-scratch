@@ -60,7 +60,7 @@ function analyze() {
 
   const facts = [
     { label: '内容节数', got: contentSections.length, want: 7 },
-    { label: '正文汉字（不含生成块）', got: s.hanzi, want: 4545 },
+    { label: '正文汉字（不含生成块）', got: s.hanzi, want: 5394 },
     { label: '带 locator 的引文', got: cites, want: 13 },
     { label: '禁词命中', got: BANNED.filter((w) => s.body.includes(w)).length, want: 0 },
     { label: '5.2 四节汉字', got: binganHz, want: 3370 },

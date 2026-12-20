@@ -1,6 +1,6 @@
 {
   "chapter": "11-linchuang-chuancheng",
-  "slideCount": 17,
+  "slideCount": 27,
   "segmentCount": 8,
   "slides": [
     {
@@ -75,16 +75,66 @@
     },
     {
       "n": 15,
+      "segment": 6,
+      "chars": 319
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 320
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 384
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 342
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 393
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 348
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 351
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 384
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 354
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 385
+    },
+    {
+      "n": 25,
       "segment": 7,
       "chars": 357
     },
     {
-      "n": 16,
+      "n": 26,
       "segment": 7,
       "chars": 293
     },
     {
-      "n": 17,
+      "n": 27,
       "segment": 8,
       "chars": 52
     }

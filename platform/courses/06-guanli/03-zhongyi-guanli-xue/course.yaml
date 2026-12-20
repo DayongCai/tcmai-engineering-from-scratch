@@ -31,47 +31,47 @@ chapters:
   - slug: 01-z31
     title: 中医机构的效率，不能按手术台的产出来算
     video: rendered
-    estimate_minutes: 0.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.60      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.50      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-z32
     title: 规划一家中医机构，真正要决定的是关掉哪些科室
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.40      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-z33
     title: 名医工作室的成本，记在导师的号源上
     video: rendered
-    estimate_minutes: 0.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.75      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.09      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-z34
     title: 科主任的两套权威，一套来自疗效，一套来自表格
     video: rendered
-    estimate_minutes: 0.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.03      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.25      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-z35
     title: 中医治疗率 92%，没有一张方是对证的
     video: rendered
-    estimate_minutes: 0.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.17      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-z36
     title: 中药房是成本中心，也是唯一不能省的那道关
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 30.43      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.13      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-z37
     title: 门诊流程是按检查设计的，病人却是来复诊调方的
     video: rendered
-    estimate_minutes: 0.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 32.03      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.87      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-z38
     title: 医共体的牌子挂上了，中医馆里没有人会开方
     video: rendered
-    estimate_minutes: 0.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 31.88      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

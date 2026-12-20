@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 7 章 · 卫生信息分析与决策支持 · 幻灯片</title>
+<title>第 7 章 · 指标算错不会报错，只会安静地错 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,204 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 7 章 · 卫生信息分析与决策支持</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 7 章 · 指标算错不会报错，只会安静地错</h1></div>
+  <div class="slide-foot"><span>1 / 31</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/卫生信息管理·卫生信息分析与决策支持》」——教材第7章。本章要回答的是：卫生信息分析与决策支持：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「千丈之堤，以蝼蚁之穴溃。」——《韩非子·喻老》</blockquote></div>
+  <div class="slide-foot"><span>2 / 31</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">卫生信息分析与决策支持：本课第 7 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">教材第 7 章 11 个单元、17,076 汉字，讲卫生信息分析与决策支持。这一层是全系统里测试最薄弱的一层：页面点得开、报表出得来、导出不报错，就算通过验收。可指标不是界面——它错了不会抛异常。一份&quot;中药饮片使用率&quot;少算了一个分母，结论可能从&quot;达标&quot;变成&quot;未达标&quot;，而没有任何一个环节会报警。真实的规模感是这样的：一张核心指标的口径表改了一个过滤条件，受影响的报表可能有几十张，依赖它的月度通报、年度考核、科室排名全部跟着变，而没有一个人能把这些报表逐一核对一遍。</p></div>
+  <div class="slide-foot"><span>3 / 31</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（软件架构的判据是「模块—接口—数据流」三件套，缺一条就无法交接）+ 知识积累（本章 11 单元 17,076 汉字；三辨主 <strong>数据与标准 223</strong>；四位面（章群结构）主 <strong>工程与规划 17076</strong>；引书 <strong>0 部 0 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（报表随考核口径频繁调整，测试跟不上变更节奏；业务方验收时只看&quot;数字对不对&quot;，而&quot;对不对&quot;通常只核一两个自己知道的数）+ 知识积累（指标被当作一段 SQL，而不是一个有定义的函数：总体、分子、排除项没有写成可执行的断言，口径只存在于某位统计人员的经验里）</p></div>
+  <div class="slide-foot"><span>4 / 31</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、指标是一个函数，先把它写成三段</div>
+                <div class="compact dense"><p>任何指标都可以拆成三段：<strong>总体</strong>（分母的候选集合）、<strong>分子</strong>（满足条件的子集）、<strong>排除</strong>（从总体里剔除的情形）。三段写清，指标才是可实现的；写不清，实现出来的东西只是&quot;看起来像&quot;。</p>
+<p>以&quot;中药饮片使用率&quot;为例，教学口径可以写成这样：</p>
+<div class="table-wrap"><table><thead><tr><th>段</th><th>定义</th><th>常见的错法</th></tr></thead><tbody><tr><td>总体</td><td>统计期内门诊就诊人次，按就诊标识去重</td><td>用挂号人次代替就诊人次，同一次就诊多挂号被重复计</td></tr><tr><td>分子</td><td>总体中，本次就诊开具了中药饮片处方的人次</td><td>把中成药、颗粒剂混入饮片，口径被放大</td></tr><tr><td>排除</td><td>总体中剔除体检、单纯取药、退号未就诊等情形</td><td>忘记退号，分子分母同时被污染</td></tr></tbody></table></div>
+<p>三段之外还有两个必须写明的参数：<strong>时间基准</strong>（按就诊日期、开方日期还是结算日期）与<strong>去重键</strong>（按就诊标识、患者标识还是处方标识）。这两个参数一变，同一个指标可以差出十几个百分点，而且从结果上看不出原因。</p></div></div>
+  <div class="slide-foot"><span>5 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、指标是一个函数，先把它写成三段</div>
+                <div class="compact dense"><p>把这三段两参数写成一份&quot;指标定义卡&quot;，是这一章最实用的一件事。定义卡不需要长，一页就够，但必须由业务方与信息方共同签字——因为口径是业务概念，不是技术选择。</p>
+<p>定义卡可以固定成七个字段，填不满就是没想清：</p>
+<div class="table-wrap"><table><thead><tr><th>字段</th><th>内容</th><th>作用</th></tr></thead><tbody><tr><td>名称</td><td>指标全称与简称</td><td>避免同名不同义</td></tr><tr><td>总体</td><td>分母的候选集合</td><td>固定统计对象</td></tr><tr><td>分子</td><td>满足条件的子集</td><td>固定判定条件</td></tr><tr><td>排除</td><td>从总体剔除的情形</td><td>防止口径放大或污染</td></tr><tr><td>时间基准</td><td>发生、录入、结算</td><td>固定统计期</td></tr><tr><td>去重键</td><td>就诊、患者、处方</td><td>固定计数单位</td></tr><tr><td>责任方</td><td>业务定义人、技术实现人</td><td>固定维护责任</td></tr></tbody></table></div>
+<p>七个字段里，&quot;排除&quot;最容易被漏。排除项往往是口径争议的来源：体检算不算就诊、单纯取药算不算诊疗、退号未就诊算不算人次。每一项都有两种合理答案，而两种答案算出的指标可以差出几个百分点。定义卡的作用不是替业务做决定，是把决定写下来，让同一个指标在任何时候、任何报表里都用同一个答案。</p></div></div>
+  <div class="slide-foot"><span>6 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、指标是一个函数，先把它写成三段</div>
+                <div class="compact dense"><p>时间基准的三种选择值得单独比较，因为它们对应三种不同的管理意图：</p>
+<div class="table-wrap"><table><thead><tr><th>时间基准</th><th>适用于回答</th><th>副作用</th></tr></thead><tbody><tr><td>业务发生日期</td><td>实际诊疗量、临床工作量</td><td>补录数据会回落到过去，历史报表会变</td></tr><tr><td>记录（录入）日期</td><td>系统使用量、录入时效</td><td>与实际诊疗时间脱节，月底集中录入会虚高</td></tr><tr><td>结算日期</td><td>收入、医保结算</td><td>与临床时间错位，跨月结算会错配</td></tr></tbody></table></div>
+<p>三种都合法，但不能混用。一张报表里上半部分按发生日期、下半部分按结算日期，两个数并排放着，读者会默认同源。定义卡要求每个指标只选一种，并在输出中标注，就是为了防这件事。</p>
+<p>定义卡还有一条隐含要求：<strong>它必须能被人读懂，而不只是被机器执行</strong>。很多口径只存在于 SQL 里，业务方看不懂，只能在结果出来后说&quot;这个数不对&quot;，却说不清哪里不对。写成定义卡之后，业务方可以逐段对照：&quot;总体是不是该包含急诊&quot;&quot;排除是不是该含体检&quot;，讨论就有了共同的语言。口径争议的解决成本，与双方能否用同一份语言描述口径成正比。</p></div></div>
+  <div class="slide-foot"><span>7 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、金标准用例：十条手算样本</div>
+                <div class="compact dense"><p>有了定义卡，下一步是让它可验证。方法很朴素：<strong>准备一小份数据，手算出期望值，把它固化成测试用例。</strong></p>
+<p>样本的选法有讲究，十条左右就够，但要覆盖边界：</p>
+<ul><li>一条最普通的（一次就诊、一张饮片处方）；</li><li>一条同次就诊多张处方的（验证去重）；</li><li>一条开了中成药但没开饮片的（验证分子不误计）；</li><li>一条退号的（验证排除）；</li><li>一条跨月就诊、次月开方的（验证时间基准）；</li><li>一条体检记录（验证排除）；</li><li>一条饮片处方被作废的（验证状态过滤）；</li><li>一条患者同一天两次就诊的（验证去重键）；</li><li>一条数据缺失关键字段的（验证缺失处理策略）；</li><li>一条边界值（统计期首日与末日各一条，验证区间开闭）。</li></ul>
+<p>十条样本、十条期望值，写在一个可执行的测试里。它的作用不是保证&quot;永远正确&quot;，而是保证&quot;改动不会悄悄改变结果&quot;。任何一次口径调整，都会让其中某几条的期望值变化——这时必须有人解释为什么变，而不是直接把期望值改掉。<strong>直接改期望值，等于把测试作废。</strong></p></div></div>
+  <div class="slide-foot"><span>8 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、金标准用例：十条手算样本</div>
+                <div class="compact dense"><p>十条样本可以整理成一张表，每条写明它验证什么、期望值是多少：</p>
+<div class="table-wrap"><table><thead><tr><th>编号</th><th>情形</th><th>验证点</th><th>分子计</th><th>分母计</th></tr></thead><tbody><tr><td>S01</td><td>一次就诊一张饮片方</td><td>基线</td><td>是</td><td>是</td></tr><tr><td>S02</td><td>同次就诊两张饮片方</td><td>去重</td><td>是（一次）</td><td>是（一次）</td></tr><tr><td>S03</td><td>只开中成药</td><td>分子边界</td><td>否</td><td>是</td></tr><tr><td>S04</td><td>退号未就诊</td><td>排除</td><td>否</td><td>否</td></tr><tr><td>S05</td><td>跨月就诊次月开方</td><td>时间基准</td><td>按基准定</td><td>按基准定</td></tr><tr><td>S06</td><td>体检记录</td><td>排除</td><td>否</td><td>否</td></tr><tr><td>S07</td><td>饮片方已作废</td><td>状态过滤</td><td>否</td><td>是</td></tr><tr><td>S08</td><td>同日两次就诊</td><td>去重键</td><td>各计一次</td><td>各计一次</td></tr><tr><td>S09</td><td>关键字段缺失</td><td>缺失策略</td><td>按约定</td><td>按约定</td></tr><tr><td>S10</td><td>统计期首末日</td><td>区间开闭</td><td>按约定</td><td>按约定</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>9 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、金标准用例：十条手算样本</div>
+                <div class="compact"><p>S05 与 S10 两行的&quot;期望值&quot;不能拍板，必须先定规则。S05 取决于时间基准选发生还是结算；S10 取决于统计期是左闭右闭还是左闭右开。两条规则本身也是口径的一部分，要写进定义卡。样本的作用之一，就是逼着这些隐含规则浮出水面——不写样本，规则会以&quot;实现时顺手这么写&quot;的形式存在，而没人知道它是什么。</p>
+<p>期望值的维护要有纪律。口径调整导致期望值变化时，必须走三步：先改定义卡，再改样本期望值，最后改实现。三步的顺序不能反：先改实现再改期望值，等于用实现去定义口径，测试就退化成&quot;记录当前行为&quot;，而不是&quot;验证约定行为&quot;。顺序对了，测试才是一份独立的判据；顺序反了，测试只是一面镜子。</p>
+<p>样本数据本身也要版本化。它是一份固定的、脱敏的小数据集，随测试一起发布，任何改动都要在变更记录里说明。样本一变，所有期望值都要重新核对——这正是它有价值的地方：它把&quot;口径变化&quot;变成了一次显式的、可评审的事件，而不是某次提交里悄悄改掉的一行条件。</p></div></div>
+  <div class="slide-foot"><span>10 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、金标准用例：十条手算样本</div>
+                <div class="compact"><p>十条样本覆盖的是&quot;规则边界&quot;，不是&quot;业务全貌&quot;。它们不追求代表真实分布，只追求每条对应一条规则。因此样本里的数字可以很小、很刻意：一次就诊一张方、一天两次就诊、一张作废方。刻意的样本比随机样本更容易解释——失败时能一眼看出是哪条规则被改坏了，而随机样本失败时，往往要先花半天定位是哪条记录触发的。</p></div></div>
+  <div class="slide-foot"><span>11 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、回归的三层</div>
+                <div class="compact dense"><p>数据系统的回归测试不是一种，是三层，各管一段。</p>
+<div class="table-wrap"><table><thead><tr><th>层</th><th>测什么</th><th>速度</th><th>何时跑</th></tr></thead><tbody><tr><td>口径单元</td><td>单个指标函数在固定样本上的输出</td><td>秒级</td><td>每次提交</td></tr><tr><td>报表快照</td><td>整张报表在固定数据集上的完整输出</td><td>分钟级</td><td>每日／每次发布</td></tr><tr><td>端到端</td><td>从业务录入到报表呈现的完整链路</td><td>小时级</td><td>发布前、割接前</td></tr></tbody></table></div>
+<p>第一层最容易被忽略，却最划算。它把&quot;口径&quot;从 SQL 里剥出来，变成一个有输入输出的函数，测试就变得和普通代码一样简单。第二层靠快照：把报表输出整体存下来，下一次运行逐行比对，差异要人工确认。第三层最贵，通常只覆盖几条主链路，但它能发现&quot;数据在传递中被改坏&quot;这类问题——这类问题前两层都发现不了。</p>
+<p>三层的关系是漏斗不是金字塔：底层的用例最多、跑得最勤，上层的用例最少、跑得最慎重。</p>
+<p>三层的分工可以用一张表说清，重点是每层&quot;能发现什么、发现不了什么&quot;：</p></div></div>
+  <div class="slide-foot"><span>12 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、回归的三层</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>层</th><th>能发现</th><th>发现不了</th></tr></thead><tbody><tr><td>口径单元</td><td>计算逻辑错、边界处理错</td><td>数据源变了、字段含义变了</td></tr><tr><td>报表快照</td><td>展示错、聚合错、格式漂移</td><td>上游数据质量问题</td></tr><tr><td>端到端</td><td>链路断、转换丢字段、时序错</td><td>单点逻辑的细微错误</td></tr></tbody></table></div>
+<p>这张表解释了为什么三层都要有：每一层都有自己看不见的盲区，而盲区恰好是另一层的强项。只做单元测试，会在数据源悄悄变化时全绿；只做端到端，会在细微逻辑错误上全绿，因为端到端通常只校验几个总数。三层叠加，盲区才被覆盖。</p>
+<p>第一层的实现有一个关键决定：<strong>指标函数只接收数据，不自己取数</strong>。取数逻辑（连库、查表、过滤）放在函数外面，函数只负责&quot;给定这批数据，算出这个值&quot;。这样测试可以直接喂样本，不必搭数据库；口径变更只改函数，不改取数。把取数和计算混在一起，是数据系统测试难写的主要原因——混在一起之后，想测一个指标就得准备一整套环境。</p></div></div>
+  <div class="slide-foot"><span>13 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、回归的三层</div>
+                <div class="compact"><p>第二层的快照要存&quot;可读的差异&quot;，而不是只存&quot;通过／失败&quot;。报表快照失败时，运维需要知道哪个单元格变了、从多少变成多少、变化是否在预期内。只报&quot;快照不一致&quot;，等于把排查工作推给了下一个人。可用的做法是把差异输出成一张对照表，列出变化的位置与前后值，并允许对已知的、预期内的变化做标注。</p>
+<p>第三层的端到端要选主链路，不要贪多。一条主链路通常包括：录入一笔业务、经过若干次状态流转、进入汇总、出现在报表。三条这样的链路足以覆盖大部分&quot;数据在传递中丢失&quot;的问题，而十条链路会让端到端跑一次要几个小时，最后没人愿意在发布前跑。</p></div></div>
+  <div class="slide-foot"><span>14 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、回归的三层</div>
+                <div class="compact"><p>三层之外还有一层常被漏掉的&quot;零层&quot;：<strong>定义卡本身的校验</strong>。它不测代码，测的是定义卡是否自洽——总体是否包含分子、排除项是否与分子互斥、去重键是否在总体里唯一。这些检查不依赖任何数据，只比对定义卡的文字与字段，可以用脚本做。定义卡自洽性出错的指标，无论代码写得多对，结果都是错的，而这类错误在单元测试里看不出来，因为单元测试是按定义卡写的，定义卡错了，测试也跟着错。</p></div></div>
+  <div class="slide-foot"><span>15 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、数据快照：测试要有固定的底座</div>
+                <div class="compact dense"><p>数据系统的测试有个特殊要求：<strong>输入必须稳定</strong>。接在真实库上跑测试，结果每天都在变，测试就失去意义——今天通过，明天失败，原因不是代码变了，是有新病人挂号了。</p>
+<p>解决办法是数据快照：把一份脱敏的、固定的小数据集作为测试底座，版本化管理，随测试一起发布。要点有四：</p>
+<ol><li><strong>脱敏要彻底</strong>，姓名、证件号、联系方式一律替换，且替换规则本身要可复现（同一输入永远替换成同一输出，否则跨快照的外键会断）。</li><li><strong>规模要小</strong>，几千条记录足够覆盖逻辑，太大则测试变慢、维护变难。</li><li><strong>要包含&quot;脏数据&quot;</strong>，真实库里有空值、有重复、有逻辑矛盾，快照里也要有，否则测试会在干净数据上永远通过。</li><li><strong>要与生产同构</strong>，表结构、约束、索引都要一致，否则测试通过而生产失败。</li></ol>
+<p>第四条常被妥协：测试库为了跑得快，省掉索引与外键约束，结果测试里能跑的查询在生产上超时，测试里能写的脏数据在生产上被约束拦住。测试环境的简化必须有记录，且简化项不能涉及被测试的行为。</p></div></div>
+  <div class="slide-foot"><span>16 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、数据快照：测试要有固定的底座</div>
+                <div class="compact"><p>四条要点里，第三条与第一条最难同时满足：要包含脏数据，又不能包含真实身份。可行的做法是把&quot;脏&quot;与&quot;真&quot;分开——脏数据指的是空值、重复、矛盾这些结构特征，它们与身份无关；身份字段一律替换成可复现的假值。两者并不冲突，冲突的是&quot;图省事直接拷一份生产数据&quot;，那既没法脱敏，也没法固定。</p>
+<p>脱敏规则要能反向验证。可用的检验是：把脱敏后的数据再做一次同样的脱敏，结果应当完全相同（幂等）；用脱敏数据的关联查询，结果应当与用原始数据一致（关系保持）。两条都通过，说明脱敏没有破坏数据结构；有一条不通过，说明某条替换规则引入了新的不一致，后续所有基于这份快照的测试都不可信。</p>
+<p>快照的规模要按&quot;覆盖逻辑&quot;而不是&quot;接近生产&quot;来定。几千条记录、覆盖全部边界情形，比几十万条随机数据有用得多。数据量大的快照有两个坏处：跑得慢，以及&quot;哪条数据触发了哪条逻辑&quot;变得难以追踪。测试的价值在于可解释，而不在于逼真。</p></div></div>
+  <div class="slide-foot"><span>17 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、数据快照：测试要有固定的底座</div>
+                <div class="compact"><p>快照还要有&quot;老化&quot;机制。生产表结构变了，快照要跟着变；字段废弃了，快照里不该再出现。可行的做法是把快照的生成脚本与建表脚本放在一起，表结构变更时同一次提交更新快照。快照长期不更新，会积累出一批&quot;测试里还在用、生产里早已没有&quot;的字段，测试因此变成了一种幻觉。</p>
+<p>&quot;与生产同构&quot;最难做到的是<strong>约束与默认值</strong>。测试库往往省略外键、唯一约束、非空约束，于是一批在生产上会被拦住的脏数据，在测试里畅通无阻，测试结果反而比生产&quot;更好看&quot;。可行的折中是保留全部约束，只省掉与行为无关的索引；如果查询性能是测试的一部分，则连索引也保留，用更小的数据量控制耗时。省掉什么、为什么省，要写在快照的说明里，而不是靠人记得。</p></div></div>
+  <div class="slide-foot"><span>18 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、改口径之前，先看影响面</div>
+                <div class="compact"><p>指标变更的最大风险不是算错，是<strong>改了一处、忘了一处</strong>。同一份数据被十几张报表、几个接口、若干导出文件使用，改口径只改了其中一处，结果系统内部出现两个版本的同一个指标，谁也不信谁。</p>
+<p>可行做法是维护一张数据血缘图：字段 → 指标 → 报表 → 使用方。这张图不需要很精细，能做到&quot;字段级到报表级&quot;就够用。它的用途只有一个：改之前查一遍，把受影响的使用方列出来，逐一确认。</p>
+<p>血缘图最难维护的是&quot;人肉使用&quot;——有人把报表导出成表格，加工后发给上级，这条链路系统看不见。所以血缘图之外还需要一条规矩：<strong>报表口径变更必须公告</strong>，公告里写清变更点、生效日期、影响范围，让使用导出数据的人自己判断要不要重算。</p>
+<p>影响面评估可以做成一张四列的清单，每次变更填一次：</p></div></div>
+  <div class="slide-foot"><span>19 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、改口径之前，先看影响面</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>列</th><th>内容</th><th>用途</th></tr></thead><tbody><tr><td>改什么</td><td>指标的哪一段或哪个参数</td><td>定位变更范围</td></tr><tr><td>谁受影响</td><td>报表、接口、导出、外部报送</td><td>列出使用方</td></tr><tr><td>何时生效</td><td>生效日期与过渡方式</td><td>安排重算与公告</td></tr><tr><td>怎么验证</td><td>变更前后对照的样本</td><td>证明没改坏</td></tr></tbody></table></div>
+<p>四列里&quot;怎么验证&quot;最常被空着。口径变更不能只靠&quot;上线后看看数对不对&quot;，要在变更前准备一组对照：用新口径与旧口径各算一遍同一批数据，差异逐条解释。差异解释不清的，说明变更引入了一处未预期的影响，应当先查清再上线。</p>
+<p>血缘图与公告要配合使用，缺一不可。只有血缘图，导出数据的人不知道自己受影响；只有公告，发公告的人不知道还有谁在用自己的数据。两者合起来，才能做到&quot;改一处、通知到全部&quot;。</p></div></div>
+  <div class="slide-foot"><span>20 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、改口径之前，先看影响面</div>
+                <div class="compact"><p>变更还要有回退方案。口径变更不像代码变更那样容易回滚——数据可能已经按新口径重算过。可行的做法是保留旧口径的计算能力一段时间，新旧两套并行，报表默认用新的，出问题时能切回旧的。并行的成本与并存期长度成正比，因此并存期要有明确的截止日，到了就收口，不能无限拖。</p>
+<p>血缘图不必一开始就精确。可以先用&quot;报表清单 + 责任人&quot;这种最粗的形式起步：每张报表登记它的数据来源与使用方，改口径时按清单逐个通知。这个版本的信息量不大，但足以回答&quot;改了会影响谁&quot;。等报表数量涨到人工清单维护不动时，再上自动解析 SQL 的血缘工具。工具是为问题服务的，先有问题再有工具，顺序反了会先花半年搭工具、再发现没人用。</p></div></div>
+  <div class="slide-foot"><span>21 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、改口径之前，先看影响面</div>
+                <div class="compact"><p>血缘图还有一个常被忽略的用途：<strong>反向查询</strong>。正向查是&quot;改这个字段影响哪些报表&quot;，反向查是&quot;这张报表的每个数从哪来&quot;。反向查在排查&quot;数字不对&quot;时特别有用——从结果追到源头，逐段比对中间值，能快速定位是哪一段断了。正向查服务变更，反向查服务排障，两者都要有，而多数团队只做了正向。</p></div></div>
+  <div class="slide-foot"><span>22 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">六、无异常的错误：漂移监控</div>
+                <div class="compact dense"><p>回归测试防的是&quot;已知的错&quot;，还有一类错误只能靠监控发现：<strong>没有代码变更，但结果变了</strong>。常见原因有三个：上游数据质量下降（某科室开始不填某个必填项）、口径被执行环境改变（时区、字符集、排序规则）、外部数据源变更（对照表更新了）。</p>
+<p>监控的做法是看分布，不看单值。为每个核心指标记一条时间序列，设定合理的波动区间；超出区间就告警，让人去查原因。告警阈值不要用固定百分比，要用历史同期的分位数——门诊量本身有季节性，固定阈值会产生大量误报，误报多了就没人看了。</p>
+<p>漂移的类型不同，监控手段也不同：</p>
+<div class="table-wrap"><table><thead><tr><th>漂移类型</th><th>表现</th><th>监控手段</th></tr></thead><tbody><tr><td>数据质量下降</td><td>某字段空值率上升</td><td>字段完整率时间序列</td></tr><tr><td>口径执行环境变化</td><td>同一查询结果整体偏移</td><td>固定样本的日结果比对</td></tr><tr><td>外部数据源变更</td><td>对照表匹配率下降</td><td>匹配率监控</td></tr><tr><td>采集流程变化</td><td>某科室录入量骤降</td><td>分科室录入量监控</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>23 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">六、无异常的错误：漂移监控</div>
+                <div class="compact"><p>四种漂移里，第四种最容易被当成&quot;业务量变化&quot;放过。某科室录入量骤降，可能是真的病人少了，也可能是这个科室换了一套录入流程、数据进了另一个系统。区分方法是看同期其他科室是否也降：只有一科降，多半是流程问题；全院都降，才可能是业务量。监控要能按维度下钻，才能做这个区分。</p>
+<p>另一条实用的监控是<strong>关联一致性</strong>：几个应当相等的数字是否仍然相等（比如明细汇总与总表合计）。这类断言成本极低，却能抓住大部分数据链路故障。</p>
+<p>关联一致性还可以扩展成一组&quot;应当成立的关系&quot;，例如：分子不大于总体、排除项之和不大于总体、分科室之和等于全院合计、本期与上期之差等于本期增减明细之和。每一条都是一个低成本断言，合起来能覆盖大部分结构性错误。这类断言不需要历史数据，也不需要统计模型，写起来就是几行比较——性价比极高，却常被忽略，因为大家默认&quot;这些显然成立&quot;。</p></div></div>
+  <div class="slide-foot"><span>24 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、无异常的错误：漂移监控</div>
+                <div class="compact"><p>断言失败时的处理要分级。有些失败是数据延迟造成的（明细还没到齐），有些是真实错误。前者应当自动重试并延后告警，后者应当立即告警。不区分两者，会让告警在每天凌晨集中爆发，最后被静音——而被静音的告警等于没有告警。</p></div></div>
+  <div class="slide-foot"><span>25 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">七、报表的三种"没错"</div>
+                <div class="compact dense"><p>数据系统的错误几乎不会以异常的形式出现。它通常表现为三种&quot;看起来都对&quot;：</p>
+<p><strong>分母不同。</strong> 同一张报告里，前面的&quot;门诊人次&quot;按挂号算，后面的&quot;饮片使用率&quot;按就诊算，两个数并排放在一起，读者会默认它们同源。这类错误最难发现，因为每个数字单独看都正确。</p>
+<p><strong>口径不同。</strong> 同一个指标名，在不同报表里定义不同（一张含急诊、一张不含），两张表放在同一个通报里，趋势线的拐点就是假的。</p>
+<p><strong>时间不同。</strong> 一张报表按结算日期统计，另一张按发生日期统计，月末几天的数据会落在不同的月份，两个月的对比因此失真。</p>
+<p>三种错误有一条共同的防线：<strong>报表自带口径说明</strong>，并且口径说明能被机器读出。可行的做法是每一张报表的输出带一个元数据块，写明每个指标的定义卡编号、时间基准、去重键。读者看到数字时能立刻知道它的来源，做交叉引用时能自动发现口径冲突。</p>
+<p>三种&quot;没错&quot;可以用一张对照表区分，它们的共同点是&quot;单看都对、合看矛盾&quot;：</p></div></div>
+  <div class="slide-foot"><span>26 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">七、报表的三种"没错"</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>类型</th><th>单看</th><th>合看</th><th>发现方式</th></tr></thead><tbody><tr><td>分母不同</td><td>每个数都对</td><td>比率与总数对不上</td><td>交叉核对分子分母</td></tr><tr><td>口径不同</td><td>两张表各自自洽</td><td>趋势拐点异常</td><td>比对定义卡编号</td></tr><tr><td>时间不同</td><td>月度数各自正确</td><td>两月对比失真</td><td>比对时间基准</td></tr></tbody></table></div>
+<p>这张表可以直接做成报表发布前的检查项：同一份通报里的所有指标，定义卡编号是否一致、时间基准是否一致、去重键是否一致。三项有一项不一致，就要么统一，要么在报表里显式标注差异。检查不需要懂业务，只需要比对元数据，因此可以自动化。</p>
+<p>这条做法听起来笨，但它解决的问题很实在：报表的误读比报表的错误更常见，而误读无法通过测试发现。</p>
+<p>元数据块还要能被下游使用。报表被导出、被转发、被再加工时，元数据应当跟着走。可行的做法是把元数据写进导出文件的头部或附页，而不是只存在于系统界面里。数据一旦离开系统，界面上的说明就消失了，而误解往往发生在离开系统之后。</p></div></div>
+  <div class="slide-foot"><span>27 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">七、报表的三种"没错"</div>
+                <div class="compact"><p>元数据块的最小内容可以固定成四行：指标名、定义卡编号、时间基准、去重键。四行之外再加一行&quot;生成时间与数据截止时间&quot;，因为读者最常问的第二个问题是&quot;这批数是什么时候的&quot;。五行元数据，比一整页口径说明更容易被真正读完；而能被读完的说明，才有防误读的作用。</p>
+<p>报表的&quot;三种没错&quot;归根到底是一个问题：<strong>读者无法从数字本身判断它的口径</strong>。数字看起来都一样，来源却可能完全不同。元数据块解决的是&quot;能不能查&quot;，更前一步是&quot;要不要查&quot;——如果报表在同一个页面里就把口径标在指标名旁边，读者根本不需要去查。可行的做法是让指标名自带口径修饰，比如&quot;饮片使用率（按就诊、按发生日期）&quot;，一眼就能看出它是什么，而不是等出了矛盾再去对元数据。</p></div></div>
+  <div class="slide-foot"><span>28 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">七、报表的三种"没错"</div>
+                <div class="compact"><p>「千丈之堤，以蝼蚁之穴溃」——指标体系的崩溃从来不是一次大错，是若干个小口径各自松动，松到某一天，会上有人问&quot;这两个数为什不一样&quot;，然后没人答得上来。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>29 / 31</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章提到的指标口径均为<strong>教学示例</strong>，不是任何考核办法的官方定义；实际口径以主管部门发布的指标解释与本机构制度为准。</li><li>测试能保证&quot;按定义算对&quot;，不能保证&quot;定义本身合理&quot;。一个定义错误的指标，测得再严也只是稳定地错。定义的正确性要靠业务评审，不能靠测试。</li><li>数据快照需要持续维护：生产表结构变了，快照要跟着变；脱敏规则要定期复核。这块工作量常被低估，通常需要一个兼职角色长期负责。</li><li>本章不评价任何具体报表工具或统计产品，也不构成数据发布与对外报送的建议。</li></ul>
+<p><strong>免责声明：</strong> 本章为数据分析与测试教学讨论，不构成诊疗、用药或管理决策建议；对外报送的数据口径与时限以主管部门规定为准。</p></div></div>
+  <div class="slide-foot"><span>30 / 31</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>31 / 31</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

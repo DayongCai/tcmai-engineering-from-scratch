@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 3 章 · 中医系·案例二：给「张从正＝攻邪」祛魅——学派词表消融的检索产品 · 幻灯片</title>
+<title>第 3 章 · 一词命中一千四百次，证的是字频不是学派 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,98 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 3 章 · 中医系·案例二：给「张从正＝攻邪」祛魅——学派词表消融的检索产品</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 3 章 · 一词命中一千四百次，证的是字频不是学派</h1></div>
+  <div class="slide-foot"><span>1 / 16</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「谨守病机，各司其属」——教材·第3章·3.1（《素问·至真要大论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「医之门户分于金元」——《四库全书总目·医家类》</blockquote></div>
+  <div class="slide-foot"><span>2 / 16</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">八派的关键词命中排序，在「单字词表」与「多字词表」两种设定下是否稳定？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">伤寒 1,760 ＋ 金匮 402 ＋ 温病 630 ＝ 2,792 条；八派命中区间 7–1,476，张从正一派 1,476 次占全库 52.9%，最少一派 7 次占 0.25%，相差约 211 倍。去掉单字、只留多字词重跑，这个 52.9% 若不显著下降，说明命中的是「汗」「下」这类高频字，而不是学派特征。</p></div>
+  <div class="slide-foot"><span>3 / 16</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（审稿与答辩都会质疑「某派主张」这类断言）+ 知识积累（伤寒、金匮、温病三套底本已按条文切开，八派词表可逐条比对）</p></div>
+  <div class="slide-foot"><span>4 / 16</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/03-zhongyi-xuepai-cibiao
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：命中次数量的是字，不是主张</div>
+                <div class="compact dense"><p>这一章要做的不是「评价某派」，而是<strong>给一句常见断言做压力测试</strong>。「张从正等于攻邪」这句话在教材里出现过很多次，本章不问它对不对，只问：如果只用词频来支持它，这个支持有多稳？稳的意思是——换一套词表，排序不能整个翻掉。</p>
+<p>三套底本合计 2,792 条，是本章唯一的计数母体：</p>
+<div class="table-wrap"><table><thead><tr><th>底本</th><th>条文</th><th>说明</th></tr></thead><tbody><tr><td>伤寒</td><td>1,760</td><td>按条文切分，含辨脉与方后注</td></tr><tr><td>金匮</td><td>402</td><td>按篇内条文切分</td></tr><tr><td>温病</td><td>630</td><td>按条与证治段落切分</td></tr><tr><td>合计</td><td>2,792</td><td>八派词表逐条匹配</td></tr></tbody></table></div>
+<p>八派的命中从 7 到 1,476。1,476 ÷ 2,792 ＝ 52.9%，也就是说，只要词表里含「汗」「下」「吐」这类单字，攻邪一派几乎能命中一半以上的条文。这不是因为条文在讲攻邪，而是因为这些字在任何一本临床书里都高频。7 ÷ 2,792 ＝ 0.25% 的那一派则相反，它的关键词是多字术语，出现次数天然少。</p></div></div>
+  <div class="slide-foot"><span>5 / 16</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：命中次数量的是字，不是主张</div>
+                <div class="compact"><p>所以本章的消融设计很直接：<strong>基线是单字词表，消融是只留多字词</strong>。两种结果都报，再算两次排序的 Spearman 相关与逐派位次变化。</p>
+<p>为什么只拿这三本做母体，而不把八派原书一起收进来？因为原书是否入库决定的是「能不能证明该派用语」，不是「词在三本经典里出现多少次」。前者需要版本、校勘与切分，本库没有；后者只需要一个稳定的文本层。把两件事混在一章里，最可能的结局是原书收了一半、结论写得像收全了。所以本章主动把范围收窄，并在标题与结论里都写明「三本经典」。</p></div></div>
+  <div class="slide-foot"><span>6 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：命中次数量的是字，不是主张</div>
+                <div class="compact"><p>再补一句匹配口径：同一段条文里，同一个词出现三次算三次还是算一次，会明显改变结果。本章按「出现次数」计，因为词频研究关心的是密度；如果按「条」计，短条文与长条文的权重会被拉平。两种口径都合理，但必须选定一种并写进字典，不能中途换。相关高不代表没问题——八个派里七个位次不动、第一名从攻邪换成补土，Spearman 依然可能很高，但结论已经反了。因此位次表必须逐派列出，不能只报一个相关系数。</p>
+<p>「排序稳定」与「结论稳定」是两件事，这里要专门说清。排序稳定指八派的相对次序大体不变；结论稳定指<strong>被引用最多的那一派是否还是同一派</strong>。前者是统计量，后者是读者真正会拿去做判断的东西。审稿人质疑的通常是后者，而作者常常用前者来回答，于是答非所问。本章要求两件都报：一个相关系数，加一张首三位的变化表。</p></div></div>
+  <div class="slide-foot"><span>7 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物：四个节点各交什么</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>两套词表 v0（单字版／多字版）、八派词表来源说明、条文切分口径</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>复跑脚本、逐派命中表 v1、位次表 v1</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>Spearman 与位次变化表、张从正失效案例、原书未收声明</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>两套词表、复跑脚本、位次表、他人复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>分工上，词表来源必须由导师确认一次。原因很实在：八派的关键词不是随手列的，它要么引自教材的学派章节，要么引自该派原书的常用语；两者的证据强度差很多，混着用会让读者无法判断「命中」到底证明了什么。学生负责跑与表，导师负责词表出处这一处判断，教学秘书归档两版词表。三件事分开，答辩时谁都能说清自己签的是哪一段。</p></div></div>
+  <div class="slide-foot"><span>8 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物：四个节点各交什么</div>
+                <div class="compact"><p>中期要交的脚本有一个硬要求：<strong>一次运行能出两套结果</strong>。分两次手动跑、再拼表，很容易出现版本错配——单字表用了 v1、多字表用了 v2，两表不可比，而这种错在表上看不出来。做法是把两套词表作为两个参数传入同一个入口，输出时带上版本号；版本号与词表文件里的号一致，才算跑对。还有一种做法要避免：先跑一版看结果、再决定另一版怎么设。那会让词表变成「为了得到想要的位次而调出来的」，在方法课上要判不合格。正确顺序是：先按教材用语固定两套词表，冻结版本号，再跑；跑完发现结论反了，也照实报，那正是本章最有价值的输出。</p>
+<p>预答辩要交的失效案例只有一个：张从正一派从 1,476 掉到多少。这个数必须报，而且要与 2,792 一起报，读者才能算出降幅。降幅小，说明该派的命中主要来自多字术语，词表敏感性问题不大；降幅大，说明此前的高位次是单字堆出来的，凡引用过它的讲义都该加一句限定。</p></div></div>
+  <div class="slide-foot"><span>9 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物：四个节点各交什么</div>
+                <div class="compact"><p>答辩阶段的复现包四件照旧：词表、脚本、位次表、README。门禁两条——每派至少有一个多字关键词、命中数必须能由条文数复算。第一条拦住「整派只有一个单字」的空词表，第二条拦住手工改过的结果表。</p></div></div>
+  <div class="slide-foot"><span>10 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、判据、评分维度与考核项【教学设定】</div>
+                <div class="compact dense"><p>方法层的判据是「消融差 + 失效案例」，本章落成四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>基线明确</td><td>单字词表结果完整可读</td><td>打开表即有八派数</td></tr><tr><td>消融可复跑</td><td>多字词表能一键重跑</td><td>换版本号结果变</td></tr><tr><td>差可定位</td><td>位次变化能落到具体派</td><td>逐派列出前后位次</td></tr><tr><td>失效有案例</td><td>张从正一派的降幅有数</td><td>表里能查到</td></tr></tbody></table></div>
+<p>评分维度为教学设定，维度不删、权重可调：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「分析学派」</td><td>有对照与降幅判据</td><td>预写「降到多少算失效」</td></tr><tr><td>数据可核</td><td>20%</td><td>条文数说不清</td><td>三本底本数可查</td><td>报切分口径</td></tr><tr><td>消融设计</td><td>25%</td><td>只有一套词表</td><td>两套可切换</td><td>词表版本冻结</td></tr><tr><td>评价完整</td><td>20%</td><td>只报相关系数</td><td>相关系数＋位次表</td><td>首三位变化单独报</td></tr><tr><td>边界与移交</td><td>20%</td><td>不写原书未收</td><td>写明未收</td><td>附复跑记录与声明</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>11 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、判据、评分维度与考核项【教学设定】</div>
+                <div class="compact"><p>有一点要提前说清：<strong>相关系数不能单独作为结论</strong>。八派里若有一派的词表只有两个字，它的命中数在任何设定下都不稳，相关系数会被它拉低或拉高，读者却看不出原因。所以评分表把「位次表」与「首三位变化」单列，作者必须两者都交。</p>
+<p>八条考核项：</p>
+<ul><li>[ ] 能报出三本底本的条文数与合计 2,792；</li><li>[ ] 能算出 1,476 ÷ 2,792 ＝ 52.9% 并解释它的含义；</li><li>[ ] 能说出单字版与多字版各含哪些词；</li><li>[ ] 能跑出两版结果并报 Spearman；</li><li>[ ] 能列出位次变化最大的三派；</li><li>[ ] 能报张从正一派的降幅；</li><li>[ ] 能说明「词在经典里」与「该派如此用语」的区别；</li><li>[ ] 能列出八派原书中本库未收的几种。</li></ul></div></div>
+  <div class="slide-foot"><span>12 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">四、记录字段与失效模式</div>
+                <div class="compact dense"><p>条文级台账建议七列，它是所有汇总表的底稿：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>条文号</td><td>底本内唯一编号</td><td>伤寒·0123</td></tr><tr><td>书名</td><td>三本之一</td><td>伤寒</td></tr><tr><td>篇名</td><td>所在篇</td><td>辨太阳病脉证并治</td></tr><tr><td>派</td><td>命中的派，可多值</td><td>攻邪</td></tr><tr><td>命中词</td><td>具体词</td><td>下</td></tr><tr><td>词长</td><td>单字／多字</td><td>单字</td></tr><tr><td>版本</td><td>词表版本</td><td>v2</td></tr></tbody></table></div>
+<p>七列里最容易省的是「词长」。省了它，汇总时就算不出单字贡献了多少命中，也就无法解释消融差从哪来。第二容易省的是「版本」，两版混跑之后表里会出现同一派对不上数的情况，而作者往往以为是脚本错了。</p>
+<p>台账的更新频率建议一周一次，每次只写三行以内：这周跑了哪一版、哪个数变了、为什么变。到预答辩时，这三行就是「结论怎么来的」的唯一证据。若中途换过词表，必须留旧版文件，不能覆盖——审稿人若问「上一版是什么结果」，覆盖过的作者只能重跑，而重跑往往已经跑不出当时的数。</p>
+<p>五种失效模式：</p></div></div>
+  <div class="slide-foot"><span>13 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、记录字段与失效模式</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>高频字误判</td><td>「汗」「下」撑起整派命中</td><td>单字／多字分列统计</td></tr><tr><td>原书未收</td><td>用教材转述代替该派著作</td><td>限制节明写未收书目</td></tr><tr><td>以词代论</td><td>「词在经典里」说成「该派主张」</td><td>结论只写词频，不写主张</td></tr><tr><td>系数掩盖反转</td><td>只报 Spearman，不提首位易位</td><td>首三位变化单列</td></tr><tr><td>词表反推</td><td>先看结果再定词表</td><td>版本冻结后才跑</td></tr></tbody></table></div>
+<p>还有一层引用边界要写进论文：本章引条文只标<strong>书名与篇名</strong>，不标到具体页、不标版次。原因是不同印次的分页不同，标页反而制造一种「可以核对到某一页」的假精确；篇名是稳定的，读者按篇名能自己找到。这条规矩与全书一致，不是本章特例。</p></div></div>
+  <div class="slide-foot"><span>14 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>八派原书（《素问玄机原病式》《儒门事亲》等）本库未收，命中只能证明「词在这三本经典里出现过」，不能证明「该派确实如此用语」；这是本章最大的限制，必须写在结论第一段；</li><li>2,792 条是三套底本按条文切分的结果，换一种切分（如按方、按证）条文数会变，百分比随之变；</li><li>本章不评价任何学派的学术价值，只做词表敏感性检验，结论不得引申为「某派不重要」；</li><li>商业侧按本库实例：院校客群 60 家、取渗透带中位 22.5% 对应 14 家、客单 12,000 元时三年收入 216,000 元，回本 70.4 个月，已超出三年窗口——这条数本身就是「该渠道不成立」的判据，不能包装成「长线投入」；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成诊疗建议、学术评价、商业承诺或法律意见。</li></ol></div></div>
+  <div class="slide-foot"><span>15 / 16</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>16 / 16</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

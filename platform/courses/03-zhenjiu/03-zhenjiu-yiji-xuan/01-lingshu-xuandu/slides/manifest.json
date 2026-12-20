@@ -1,6 +1,6 @@
 {
   "chapter": "01-lingshu-xuandu",
-  "slideCount": 16,
+  "slideCount": 27,
   "segmentCount": 10,
   "slides": [
     {
@@ -26,60 +26,115 @@
     {
       "n": 5,
       "segment": 5,
-      "chars": 360
+      "chars": 388
     },
     {
       "n": 6,
       "segment": 5,
-      "chars": 212
+      "chars": 405
     },
     {
       "n": 7,
-      "segment": 6,
-      "chars": 329
+      "segment": 5,
+      "chars": 170
     },
     {
       "n": 8,
       "segment": 6,
-      "chars": 316
+      "chars": 363
     },
     {
       "n": 9,
-      "segment": 7,
-      "chars": 314
+      "segment": 6,
+      "chars": 339
     },
     {
       "n": 10,
-      "segment": 7,
-      "chars": 365
+      "segment": 6,
+      "chars": 397
     },
     {
       "n": 11,
-      "segment": 8,
-      "chars": 371
+      "segment": 6,
+      "chars": 391
     },
     {
       "n": 12,
+      "segment": 6,
+      "chars": 147
+    },
+    {
+      "n": 13,
+      "segment": 7,
+      "chars": 348
+    },
+    {
+      "n": 14,
+      "segment": 7,
+      "chars": 384
+    },
+    {
+      "n": 15,
+      "segment": 7,
+      "chars": 366
+    },
+    {
+      "n": 16,
+      "segment": 7,
+      "chars": 388
+    },
+    {
+      "n": 17,
+      "segment": 8,
+      "chars": 405
+    },
+    {
+      "n": 18,
       "segment": 8,
       "chars": 170
     },
     {
-      "n": 13,
+      "n": 19,
       "segment": 8,
-      "chars": 270
+      "chars": 288
     },
     {
-      "n": 14,
+      "n": 20,
+      "segment": 8,
+      "chars": 328
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 298
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 391
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 282
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 413
+    },
+    {
+      "n": 25,
       "segment": 9,
-      "chars": 360
+      "chars": 394
     },
     {
-      "n": 15,
+      "n": 26,
       "segment": 9,
-      "chars": 226
+      "chars": 253
     },
     {
-      "n": 16,
+      "n": 27,
       "segment": 10,
       "chars": 52
     }

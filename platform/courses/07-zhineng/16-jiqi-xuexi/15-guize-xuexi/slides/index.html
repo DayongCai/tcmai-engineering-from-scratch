@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 15 章 · 规则学习 · 幻灯片</title>
+<title>第 15 章 · 规则的代价不是条数，是它覆盖了多少不该覆盖的 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,220 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 15 章 · 规则学习</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 15 章 · 规则的代价不是条数，是它覆盖了多少不该覆盖的</h1></div>
+  <div class="slide-foot"><span>1 / 32</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《机器学习·规则学习》」——教材第15章；章号一一对应。本章要回答的是：规则学习：这一章的判据是什么，什么算「会用」。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「尺寸也，绳墨也，规矩也，衡石也，斗斛也，角量也，谓之法。」——《管子·七法》</blockquote></div>
+  <div class="slide-foot"><span>2 / 32</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">规则学习：可解释性与覆盖。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">演算设定 1,000 条样本、阳性 400 条。规则甲「脉浮紧 ∧ 无汗 → 风寒」覆盖 120 条，其中 108 条确实是风寒——精度 0.90，覆盖率 0.12。规则乙「恶寒重 ∧ 脉浮紧 → 风寒」覆盖 300 条，其中 240 条对——精度 0.80，覆盖率 0.30。<strong>哪条更好？没有任何单一指标能回答。</strong> 甲更精确但只覆盖一成病例，乙覆盖三成但要错 60 条。规则学习的所有技术分歧——怎么长规则、怎么剪枝、怎么排序——都源于这一个无法回避的权衡。</p></div>
+  <div class="slide-foot"><span>3 / 32</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（机器学习的判据是「假设—损失—泛化」三件套：假设空间多大、损失怎么定、泛化凭什么保证）+ 知识积累（本章 13 单元 11,644 汉字；三辨主 <strong>模型与算法 38</strong>；四位面（章群结构）主 <strong>应用与前沿 11644</strong>；引书 <strong>2 部 2 次</strong>；数值类命中 1）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（规则必须是「合取式」这个人能读的形式，而合取式的表达能力有限，宽松则误报多、严格则覆盖少，这条曲线无法同时优化两端）+ 知识积累（规则学习有两个战场：命题规则（属性—值对）与一阶规则（含变量与关系）；后者能表达「A 的父亲的 B」这类结构，表达力强一个量级，但搜索空间也随之爆炸，多数人只学了前者）</p></div>
+  <div class="slide-foot"><span>4 / 32</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、规则的四个量</div>
+                <div class="compact"><p>一条规则 <span class="math">r: <span class="math-text">条件</span>→<span class="math-text">类别</span></span>，在数据集 <span class="math">D</span> 上有四个可直接算的量：</p>
+<div class="table-wrap"><table><thead><tr><th>量</th><th>定义</th><th>甲</th><th>乙</th></tr></thead><tbody><tr><td>覆盖 <span class="math">n<sub>r</sub></span></td><td>满足条件的样本数</td><td>120</td><td>300</td></tr><tr><td>精度 <span class="math"><span class="math-text">acc</span><sub>r</sub></span></td><td>其中判对的占比</td><td>0.90</td><td>0.80</td></tr><tr><td>覆盖率</td><td><span class="math">n<sub>r</sub>/m</span></td><td>0.12</td><td>0.30</td></tr><tr><td>召回</td><td>判对的 / 该类总数（400）</td><td>0.27</td><td>0.60</td></tr></tbody></table></div>
+<p>（以上为演算设定。）</p>
+<p>四个量之间存在必然的取舍。<strong>加一个合取项，覆盖一定不增、精度一般不降；去掉一个合取项，覆盖增、精度降。</strong> 所以规则的生长过程就是在这条曲线上移动，而「停在哪里」是唯一的决策点。</p></div></div>
+  <div class="slide-foot"><span>5 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、规则的四个量</div>
+                <div class="compact"><p>常用的折中指标是 <span class="math">F<sub>1</sub>=<span class="frac"><span class="frac-num">2·<span class="math-text">acc</span>·<span class="math-text">recall</span></span><span class="frac-den"><span class="math-text">acc</span>+<span class="math-text">recall</span></span></span></span>，但它把两个量当成同等重要——在医疗场景里，漏诊与误诊的代价从不同等，所以 <span class="math">F<sub></sub>beta</span> 或直接写代价矩阵更合适。<strong>用一个对称指标处理不对称代价，是规则学习里最常见的量化错误。</strong></p>
+<p>四个量的取舍可以画成一条曲线，而这条曲线的形状由「合取项」决定。</p>
+<p>每加一个合取项，覆盖集合只会缩小；精度一般上升（因为留下的样本更「纯」），但不保证——若新条件恰好筛掉了正例、留下了反例，精度也会降。<strong>所以「加条件」不是一个单调改进的操作</strong>，它是在两个维度上同时移动，而移动的方向依赖具体数据。</p></div></div>
+  <div class="slide-foot"><span>6 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、规则的四个量</div>
+                <div class="compact dense"><p>这条曲线解释了规则学习为什么必须「先长后剪」：生长阶段为了让规则覆盖到足够的正例，会不断加条件，精度上升但覆盖下降；一旦覆盖降到某个最小值以下，规则就变成了「只针对几条样本的特例」。<strong>剪枝阶段做的事，就是从后往前把那些「只带来一点点精度提升、却砍掉大量覆盖」的条件删掉。</strong></p>
+<p>F 指标的问题也在这里：它把精度与召回看成同等重要，而医疗场景里两者从来不对称。更合适的做法是写出代价矩阵，直接算期望代价：<strong>一条规则的价值 = 它正确覆盖的收益 − 它误覆盖的代价</strong>。这个式子比任何单一指标都更贴近「这条规则能不能用」。</p>
+<p>规则生长的「停止条件」值得再细一层，因为它是精度与覆盖之间的实际旋钮。</p>
+<p>常见的三种停止条件：精度达到 1.0、覆盖数低于阈值、或「再加条件也不会提升净收益」。<strong>第一种最容易导致过拟合</strong>（覆盖几条样本就能到 1.0）；第二种直接规定了最小覆盖，最可控；第三种最贴近「这条规则值不值得」的本意，但需要一个明确的净收益定义。</p></div></div>
+  <div class="slide-foot"><span>7 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、规则的四个量</div>
+                <div class="compact"><p>实践中更稳的组合是：<strong>设一个最小覆盖数（例如不低于总样本的 2%），再用净收益判断是否继续加条件</strong>。前者防止规则过小，后者防止规则为了纯度而牺牲太多覆盖。<strong>两个约束一起用，比单独调任何一个都稳。</strong></p>
+<p>还有一条与「候选条件」有关的实务：条件不是越多越好。若某个属性有 50 个取值，加一个条件就有 50 个候选，搜索代价随之上升，而过拟合风险也上升（取值越细，越容易切出「纯」的小集合）。<strong>所以离散化或合并稀有取值，往往是规则学习前的必要预处理</strong>，它的作用与第 4 章「最小叶样本数」是同一条纪律。</p></div></div>
+  <div class="slide-foot"><span>8 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、Learn-One-Rule：从一般到特殊</div>
+                <div class="compact"><p>序贯覆盖（sequential covering）把「学一个规则集」拆成「反复学一条最好的规则，删掉它覆盖的样本，再来一次」。所以核心子问题是：<strong>在假设空间里找一条「最佳」规则</strong>。</p>
+<p>搜索策略是自顶向下的贪心（从一般到特殊）：</p>
+<ol><li>从空规则开始（覆盖全部样本，精度 = 基准率）；</li><li>每次加一个合取项（属性 = 值），在所有候选里选使某个指标最大的那个；</li><li>重复直到规则精度达到 1.0，或覆盖数低于阈值。</li></ol>
+<p>每一步的候选数是 <span class="math">O(d· n<sub>j</sub>)</span>，选最优的代价是 <span class="math">O(d· n<sub>j</sub>· m)</span>。这个贪心<strong>不回溯</strong>——加了就加了，所以它对早期的选择极敏感。</p>
+<p>选择准则有几种，差别不小：</p></div></div>
+  <div class="slide-foot"><span>9 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、Learn-One-Rule：从一般到特殊</div>
+                <div class="compact"><ul><li><strong>精度</strong>：<span class="math"><span class="math-text">acc</span><sub>r</sub></span>。问题是它在覆盖数很小时容易达到 1.0（覆盖 1 条、判对 1 条），导致规则过早停止、严重过拟合。</li><li><strong>信息增益</strong>（FOIL 的核心）：<span class="math"><span class="math-text">Gain</span>=n<sub>r</sub><span class="math-op">log</span><sub>2</sub><span class="frac"><span class="frac-num">n<sub>r</sub><sup>+</sup></span><span class="frac-den">n<sub>r</sub></span></span>-<span class="math-op">log</span><sub>2</sub><span class="frac"><span class="frac-num">n<sup>+</sup></span><span class="frac-den">m</span></span></span>，它同时奖励「覆盖多」与「比基准好」，比纯精度稳。注意 <span class="math">n<sub>r</sub>=1</span> 时增益接近 0，所以它天然抑制「一条样本的规则」。</li><li><strong>似然比</strong>：与信息增益同源，形式略不同，在 ILP 系统里常用。</li></ul>
+<p><strong>算例（演算设定）。</strong> 当前规则覆盖 200 条、其中 100 条正（精度 0.5，与基准率相同）。加条件 A 后覆盖 80 条、60 条正；加条件 B 后覆盖 150 条、110 条正。用信息增益：</p></div></div>
+  <div class="slide-foot"><span>10 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、Learn-One-Rule：从一般到特殊</div>
+                <div class="compact"><ul><li>A：<span class="math">80×(<span class="math-op">log</span><sub>2</sub><span class="frac"><span class="frac-num">60</span><span class="frac-den">80</span></span>-<span class="math-op">log</span><sub>2</sub><span class="frac"><span class="frac-num">100</span><span class="frac-den">200</span></span>)=80×(-0.415-(-1))=80×0.585=46.8</span></li><li>B：<span class="math">150×(<span class="math-op">log</span><sub>2</sub><span class="frac"><span class="frac-num">110</span><span class="frac-den">150</span></span>-(-1))=150×(-0.448+1)=150×0.552=82.8</span></li></ul>
+<p>选 B。虽然 A 的精度更高（0.75 vs 0.733），但 B 覆盖近两倍，增益更大。<strong>这就是「精度」与「增益」的分野：前者只看纯度，后者兼顾规模。</strong></p>
+<p>Learn-One-Rule 的三种选择准则，差别可以用「它们各自惩罚什么」来概括。</p>
+<p><strong>精度</strong>只奖励纯度，不奖励规模，所以在小覆盖上容易满值——覆盖 1 条、判对 1 条，精度 1.0，规则立即停止，严重过拟合。<strong>它惩罚不了「太小」。</strong></p></div></div>
+  <div class="slide-foot"><span>11 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、Learn-One-Rule：从一般到特殊</div>
+                <div class="compact"><p><strong>信息增益</strong>同时奖励纯度与规模：<span class="math">n<sub>r</sub></span> 是覆盖数，括号里是「精度相对基准率的对数比」。覆盖少时 <span class="math">n<sub>r</sub></span> 小，乘积自然小；与基准率相同（括号为 0）时增益为 0。<strong>它惩罚「太小」与「不比基准好」两件事</strong>，因此更稳。</p>
+<p><strong>似然比</strong>与信息增益同源，形式略不同，在归纳逻辑程序设计的系统里常用；它在大覆盖上的数值更平滑，但解释性稍差。</p>
+<p>这三者的选择会影响规则的形态：用精度会长出很多「小而尖」的规则，用增益会长出「大而钝」的规则。<strong>在需要覆盖率的场景（如筛查）用增益，在需要极高精度的场景（如确诊辅助）用精度加最小覆盖约束。</strong> 选择准则本身就是一条业务判断。</p>
+<p>规则集的「顺序语义」还可以从工程角度再看一层：first-match 意味着<strong>规则集是一个有序列表，不是一个集合</strong>。这带来三个具体要求。</p></div></div>
+  <div class="slide-foot"><span>12 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、Learn-One-Rule：从一般到特殊</div>
+                <div class="compact"><p>第一，<strong>排序必须有明确的依据</strong>（新覆盖正例数、精度、特异性），不能靠实现里的默认顺序。第二，<strong>插入新规则时必须重新审视顺序</strong>——一条新规则可能遮住后面的规则，使它们永远不生效。第三，<strong>规则集的版本必须包含顺序</strong>，否则「同一组规则」在不同实现里会给出不同预测。</p>
+<p>这三条加起来说明：规则集的「可解释」不仅取决于每条规则写得好不好，还取决于<strong>顺序是否被显式管理</strong>。一份没有顺序说明的规则集，读者无法预测它的行为——那它就不是可解释的，只是可读的。</p></div></div>
+  <div class="slide-foot"><span>13 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、序贯覆盖与 RIPPER 的剪枝</div>
+                <div class="compact dense"><p>一个规则集是若干条规则的<strong>析取</strong>（满足任一条即判该类）。序贯覆盖的完整流程：</p>
+<ol><li>把正例与反例分开；</li><li>学一条规则覆盖尽量多的正例、尽量少的反例；</li><li>删掉被它覆盖的正例；</li><li>重复直到正例被覆盖完或规则数达上限；</li><li>对规则集做剪枝。</li></ol>
+<p>前三步是生长，后两步是修剪。<strong>修剪比生长更重要</strong>，因为贪心生长必然过拟合——它每一步都在优化训练集上的指标。</p>
+<p>RIPPER（Repeated Incremental Pruning to Produce Error Reduction）的做法有两层：</p>
+<ul><li><strong>增量剪枝</strong>：每长完一条规则，从后往前逐个删掉合取项，只要删掉后验证集上的指标（<span class="math"><span class="frac"><span class="frac-num">p-n</span><span class="frac-den">p+n</span></span></span>，<span class="math">p</span> 正例、<span class="math">n</span> 反例）不下降就删。这一步把「过度特化」的规则拉回泛化更好的形态。</li><li><strong>规则集优化</strong>：对每条规则，用「替换」与「修订」两种方式重新生长，取验证集上更好的那个。</li></ul></div></div>
+  <div class="slide-foot"><span>14 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、序贯覆盖与 RIPPER 的剪枝</div>
+                <div class="compact"><p>指标 <span class="math"><span class="frac"><span class="frac-num">p-n</span><span class="frac-den">p+n</span></span></span> 的妙处是它<strong>对称处理正反例</strong>：一条覆盖 10 正 0 反的规则得 1.0，覆盖 10 正 5 反得 0.33，覆盖 0 正 5 反得 −1.0。这比精度更适合不平衡数据——精度会把「覆盖 1 正 0 反」判为 1.0，而该指标给 1.0 但要求 <span class="math">p</span> 足够大才有意义（实现里通常要求最小覆盖数）。</p>
+<p><strong>规则集的排序</strong>也重要。RIPPER 把规则按「新覆盖的正例数」降序排列，预测时<strong>第一条匹配的规则决定输出</strong>（first-match）。这与「所有匹配规则投票」不同：first-match 更快、更可预测，但也意味着规则顺序本身就是模型的一部分——<strong>换一个顺序，预测就变</strong>。这一点在交付时必须说明，否则「同一组规则」在不同实现里给出不同结果，会被当成 bug。</p>
+<p>序贯覆盖的五个步骤里，第四步「直到正例被覆盖完」有一个隐含假设：<strong>规则集必须覆盖所有正例</strong>。这个假设在真实场景里往往不该成立。</p></div></div>
+  <div class="slide-foot"><span>15 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、序贯覆盖与 RIPPER 的剪枝</div>
+                <div class="compact"><p>若正例里有 20% 是噪声或标注错误，强行覆盖它们会让规则集长出大量特例规则，整体精度崩塌。<strong>更稳的做法是设一个「覆盖率目标」</strong>（例如覆盖 90% 的正例即可），剩下的交给兜底策略。这与第 4 章树剪枝里「不强求训练误差为零」是同一个思想。</p>
+<p>RIPPER 的增量剪枝值得说清它的判据：把规则从后往前逐个删合取项，只要删掉后验证集上的「净收益」不下降就删。这里的净收益用 <span class="math">(p-n)/(p+n)</span>，<span class="math">p</span> 是覆盖的正例、<span class="math">n</span> 是覆盖的反例。<strong>它的好处是对正反例对称</strong>：覆盖 10 正 0 反得 1.0，10 正 5 反得 0.33，0 正 5 反得 −1.0。精度做不到这一点——精度会把「1 正 0 反」判为满分，而规则学习真正怕的正是这种「一条样本的规则」。</p>
+<p>first-match 的语义值得单独强调：<strong>规则顺序是模型的一部分</strong>。同一组规则，换个顺序，预测就变。这不是实现差异，是定义差异。交付时必须把顺序固化，并在文档里写明「按顺序匹配，第一条命中即输出」。</p></div></div>
+  <div class="slide-foot"><span>16 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、序贯覆盖与 RIPPER 的剪枝</div>
+                <div class="compact"><p>规则的评估口径值得单独说清，因为它与分类器的评估口径不同。</p>
+<p>分类器报的是「整体指标」（准确率、AUC），规则集报的是「每条规则的覆盖与精度」再加「整体的覆盖与精度」。<strong>这两个层次不能混</strong>：一个规则集可能整体精度 0.85，但里面有一条规则精度只有 0.4、覆盖了 5% 的样本——整体指标会把它稀释掉，而它恰恰是最该被删掉的那条。<strong>所以规则集的评估必须逐条看，再看整体。</strong></p>
+<p>逐条看的标准可以写成一张表：覆盖数、精度、覆盖率、以及「净收益」（正确覆盖的正例减去误覆盖的反例）。净收益为负的规则应当直接删除——它带来的错误比正确多。<strong>这张表比任何单一指标都更能指导「留哪几条」。</strong></p>
+<p>还有一条与「规则数」有关的实务：规则数增加时，整体覆盖率上升，但边际精度下降。<strong>画一条「规则数—覆盖率—精度」的曲线，能看出收益在哪里饱和</strong>；饱和之后再加规则，只是把噪声写进模型。</p></div></div>
+  <div class="slide-foot"><span>17 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、一阶规则：FOIL 与 ILP</div>
+                <div class="compact dense"><p>命题规则只能表达「属性 = 值」的合取。真实关系数据里，很多规律需要<strong>变量与关系</strong>才能写出来，比如「病人 A 的病位与病人 B 相同，且 A 服用了 X，则 B 也可用 X」。这需要一阶逻辑：</p>
+<span class="math-block"><span class="math-text">同证</span>(A,B)← <span class="math-text">病位</span>(A,p)∧<span class="math-text">病位</span>(B,p)∧<span class="math-text">主症</span>(A,s)∧<span class="math-text">主症</span>(B,s)</span>
+<p>FOIL 是 ILP（归纳逻辑程序设计）里的经典算法，流程与 Learn-One-Rule 同构，只是「候选合取项」从「属性 = 值」变成了「谓词(变量/常量)」，并且引入了两种新操作：</p>
+<ul><li><strong>加新变量</strong>：引入一个新的存在量化变量，扩大表达能力（也扩大搜索空间）；</li><li><strong>换变量</strong>：把一个变量绑定到另一个已出现的变量上，用于表达「同一个体」。</li></ul>
+<p>搜索空间因此大得多，FOIL 用信息增益做启发式，并要求每个新合取项至少覆盖一个<strong>当前未被覆盖的正例</strong>（否则它不推进目标）。</p></div></div>
+  <div class="slide-foot"><span>18 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、一阶规则：FOIL 与 ILP</div>
+                <div class="compact dense"><p>ILP 的价值在结构化领域（分子结构、知识图谱、家族关系）里无可替代，因为它能表达「传递性」「对称性」这类命题规则根本写不出的性质。代价是：搜索慢、对噪声敏感、可解释性随规则长度迅速下降——一条含 8 个文字与 4 个变量的规则，读起来并不比一个 20 维的线性模型容易。</p>
+<p>一阶规则的价值与代价都来自「变量」。</p>
+<p>命题规则的条件是「属性 = 值」，一阶规则的条件是「谓词(变量)」。多出变量之后，规则可以表达「存在某个 <span class="math">p</span>，使 A 与 B 的病位都是 <span class="math">p</span>」——这是命题规则写不出来的。<strong>表达力的提升来自「变量可以共享」，而不是来自「谓词更多」。</strong></p>
+<p>代价也在变量上：搜索空间从「属性值组合」变成「谓词与变量绑定的组合」，后者大得多。FOIL 的两条操作（加新变量、换变量）各自扩大搜索：加新变量会引入新的存在量化，换变量会引入新的等价约束。<strong>若不限制，搜索会迅速不可控</strong>，所以实现里通常限制：每条规则最多几个变量、每个新条件必须覆盖至少一个尚未覆盖的正例。</p></div></div>
+  <div class="slide-foot"><span>19 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、一阶规则：FOIL 与 ILP</div>
+                <div class="compact"><p>可解释性也随变量数下降。一条含 8 个文字与 4 个变量的规则，读起来并不比一个 20 维线性模型容易——<strong>「一阶规则可解释」这句话只在规则短的时候成立</strong>。这与第六节要讲的「可解释性随规模衰减」是同一个规律，只是这里的「规模」是文字数与变量数。</p>
+<p>规则与线性模型的对照也值得一句：线性模型给的是「加权求和」，规则给的是「合取判定」。<strong>前者对「每个特征的边际贡献」敏感，后者对「组合是否同时满足」敏感</strong>。所以两类模型在同一个问题上常常给出不同的解释：线性模型说「年龄每增加一岁风险升 3%」，规则说「年龄大于 65 且伴两项以上指标异常则判高风险」。<strong>前者适合描述趋势，后者适合写进流程。</strong></p>
+<p>这也是为什么临床路径多用规则、风险评分多用线性模型：<strong>路径需要「是/否」的判定，评分需要「多少」的刻度。</strong> 两种表达服务于两种决策方式，不是谁更先进。</p></div></div>
+  <div class="slide-foot"><span>20 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、一阶规则：FOIL 与 ILP</div>
+                <div class="compact"><p>规则集还有一个与「树」不同的性质：<strong>它可以表达「不完整」</strong>。一棵树必须对每个样本给出结论，所以它必然包含一些「为了覆盖而存在」的低质量叶子；一组规则可以只保留高置信的那几条，明确声明其余交给人工。<strong>这不是能力不足，而是对能力边界的诚实表达</strong>——在需要署名的场景里，这种诚实比覆盖率更有价值。</p>
+<p>反过来，树的「完备」在需要自动化全流程的场景里是优点：每个样本都有输出，系统不需要设计「无结论」的分支。<strong>两种结构的适用场景因此不同：规则适合「辅助判断」，树适合「自动分派」。</strong></p></div></div>
+  <div class="slide-foot"><span>21 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、规则与树：同一个东西的两种写法</div>
+                <div class="compact dense"><p>一条根到叶的路径就是一条合取规则，整棵树就是一组互斥且完备的规则（每条样本恰好匹配一条）。反过来，一组规则也可以写成树（按属性逐层分裂）。<strong>两者在表达能力上等价</strong>，差别在呈现方式与学习过程：</p>
+<div class="table-wrap"><table><thead><tr><th></th><th>决策树</th><th>规则集</th></tr></thead><tbody><tr><td>结构</td><td>互斥完备（每样本一条路径）</td><td>可重叠（多条规则可同时匹配）</td></tr><tr><td>学习</td><td>自顶向下分裂，全局贪心</td><td>逐条生长，局部贪心 + 删样本</td></tr><tr><td>剪枝</td><td>剪枝整棵子树</td><td>剪掉单个合取项</td></tr><tr><td>可读性</td><td>路径长时难读</td><td>可只保留少数高质量规则</td></tr></tbody></table></div>
+<p>规则集的一个实际优势是<strong>可以只保留精度高的那几条</strong>，而不必覆盖全部样本。这在「找规则」而非「做预测」的任务里非常有用：你可以输出 5 条高置信规则，明确说明它们只覆盖 32% 的病例，剩下的交给人工。<strong>决策树做不到这一点</strong>——它必须给出一个完备的划分，于是必然包含一堆低质量的叶子。</p></div></div>
+  <div class="slide-foot"><span>22 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、规则与树：同一个东西的两种写法</div>
+                <div class="compact dense"><p>这也是规则学习在专家系统与知识提取场景里仍然有价值的原因：<strong>它允许「部分覆盖」</strong>，而部分覆盖恰恰是真实知识库的常态。</p>
+<p>规则集与决策树的等价性有一个常被忽略的推论：<strong>树可以转成规则集，规则集不一定能转成树</strong>。</p>
+<p>树转规则很直接：每条根到叶的路径就是一条合取规则，路径的叶子是结论。转出来的规则集是<strong>互斥且完备</strong>的——每条样本恰好匹配一条。</p>
+<p>反过来，一组可重叠的规则（多条规则可同时命中同一批样本）无法转成互斥完备的树，除非补上大量的否定条件（「不满足规则 1、不满足规则 2……」），而那会让可读性彻底消失。<strong>所以「规则集比树表达力强」这句话，严格说是「规则集允许部分覆盖与重叠覆盖，树不允许」。</strong></p>
+<p>这个差别在交付时很实际：树必须对每个样本给出结论（哪怕是低质量的叶子），规则集可以说「这条不覆盖，交给人工」。<strong>在需要「只输出高置信结论」的场景，规则集的结构优势是决定性的</strong>；在需要「对每个样本都要有输出」的场景，树更合适。</p></div></div>
+  <div class="slide-foot"><span>23 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、规则与树：同一个东西的两种写法</div>
+                <div class="compact"><p>规则系统上线后最常见的失效不是「规则错了」，而是「规则没覆盖到」。新病人出现了训练时没有的组合，规则集给不出结论，系统要么报错、要么默认输出。<strong>这两种处理都会在无人注意时积累错误</strong>。</p>
+<p>正确的做法是把「无规则覆盖」当成一等公民：显式记录它、统计它的比例、并把它路由给人工。<strong>一份「覆盖率 32%、其余人工」的系统，比一份「覆盖率 95%、精度参差」的系统更安全</strong>，因为前者的风险是可见的、可管理的，后者的风险被平均指标掩盖了。</p>
+<p>这条原则可以推广到所有符号模型：<strong>模型的能力边界应当被显式表达，而不是被默认输出填充。</strong></p>
+<p>规则系统还有一项常被忽略的维护成本：<strong>规则会随指南更新而过时</strong>。临床指南改一条阈值，对应的一批规则都要改；而这些规则可能分散在多条路径里，改漏一条就产生内部矛盾。<strong>所以规则集必须有「来源标注」</strong>——每条规则对应哪条指南、哪条证据，改动时能一次找全。</p></div></div>
+  <div class="slide-foot"><span>24 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、规则与树：同一个东西的两种写法</div>
+                <div class="compact"><p>这一点与「规则可解释」是两件事：可解释说的是「人能读懂」，可维护说的是「改动可控」。<strong>一个只满足前者、不满足后者的规则库，会在两三年内变成无人敢改的黑箱</strong>——它有规则的形式，却没有规则的可控性。</p>
+<p>最后一句：规则的价值不在于「它能覆盖多少」，而在于「它敢说自己覆盖不了多少」。一份写清边界的规则集，是可被信任的工具；一份假装全覆盖的规则集，只是把不确定性藏起来了。</p></div></div>
+  <div class="slide-foot"><span>25 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、可解释性的真实成本</div>
+                <div class="compact"><p>「规则可解释」这句话需要拆开看。三个层次：</p>
+<ol><li><strong>单条规则可读</strong>。5 个合取项以内的规则，专业人士能秒读。这是真的。</li><li><strong>规则集可读</strong>。30 条规则、彼此有重叠、有优先级，读起来需要对照表，还需要理解 first-match 的顺序语义。这时「可解释」已经打了折扣。</li><li><strong>规则集的整体行为可预测</strong>。给定一个新病例，你能否不运行程序就说出它会匹配哪条规则？规则超过 20 条、条件有交叉时，通常不能。</li></ol>
+<p>所以「可解释性」是一个<strong>随规模衰减</strong>的性质，不是一个二元的标签。一份 100 条规则的模型，在监管意义上可能算「白箱」，在临床医生眼里已经是「另一套需要学习的知识」了。</p>
+<p>三条让规则真正可用的做法：</p></div></div>
+  <div class="slide-foot"><span>26 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、可解释性的真实成本</div>
+                <div class="compact dense"><ul><li><strong>限制规则数与长度</strong>（如最多 20 条、每条最多 4 个条件），把可解释性当成硬约束而不是事后指标；</li><li><strong>每条规则附覆盖率与精度</strong>，让读者知道它的适用范围与可信度；</li><li><strong>给出「无规则覆盖」的兜底策略</strong>，明确说明这部分样本交给谁判断——<strong>空白的诚实，好过编造的覆盖</strong>。</li></ul>
+<p>最后一条尤其重要。规则学习系统最危险的输出不是错规则，是<strong>在没把握的地方给出规则</strong>。一份明说「本规则集仅覆盖 32% 病例，其余建议人工复核」的模型，临床价值远高于一个覆盖率 95% 但精度参差的模型。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<p>可解释性的三层衰减，可以用一组具体数字感受。</p></div></div>
+  <div class="slide-foot"><span>27 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、可解释性的真实成本</div>
+                <div class="compact"><p>5 个合取项以内的规则，专业人士能秒读——这一层是真的。10 条规则、彼此不重叠，读一遍需要几分钟，但能形成整体印象——这一层也基本成立。30 条规则、有重叠、有 first-match 顺序，读一遍需要对照表，且很难回答「给定这个病例会命中哪条」——<strong>这一层，「可解释」已经退化成了「可审计」</strong>：你能逐条追溯，但无法在脑中预测整体行为。</p>
+<p>这个衰减不是规则的缺陷，是所有「符号模型」的共同特征。决策树超过四五层、线性模型超过几十个特征，都会遇到同样的墙。<strong>所以「可解释性」不应当被当成一个二元的属性去宣称，而应当被当成一个「规模预算」去管理</strong>：规定最多多少条规则、每条最多几个条件，把可解释性做成硬约束。</p></div></div>
+  <div class="slide-foot"><span>28 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、可解释性的真实成本</div>
+                <div class="compact"><p>三条让规则可用的做法之外，还可以加一条：<strong>给出规则之间的冲突处理</strong>。若两条规则同时匹配且结论相反，必须有明确的优先级（顺序、特异性、置信度），并写进文档。<strong>没有冲突处理的规则集，在真实数据上一定会给出自相矛盾的输出</strong>，而这类矛盾在测试集上往往不出现（因为测试样本很少同时触发两条冲突规则）。</p>
+<p>补充一条：本章的覆盖率一律按「占总样本」计算，而不是「占该类样本」；后者是召回，两者不可混用，报告时须写明分母。</p></div></div>
+  <div class="slide-foot"><span>29 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有数值（1,000 条样本、400 阳性、规则甲 120/108、规则乙 300/240、信息增益 46.8 与 82.8）均为<strong>演算设定</strong>，用于演示覆盖与精度的权衡，不对应任何真实病例或规则库。</li><li>本章的规则示例（脉浮紧、恶寒重等）仅用于说明计算形式，不构成辨证标准；中医证候判断须依教材与临床规范，不得由算法规则替代。</li><li>序贯覆盖是贪心算法，不保证全局最优规则集；规则顺序影响 first-match 预测结果，交付时必须固化并声明。</li><li>本章不推荐任何具体的规则学习实现；最小覆盖数、规则数上限、剪枝指标都必须在验证集上确定。</li></ul>
+<p><strong>免责声明：</strong> 本章为规则学习的教学讨论，不构成医学意见、诊断或治疗建议；由算法学出的规则不得直接作为诊疗规范或辨证依据，须经专家逐条复核与临床验证。</p></div></div>
+  <div class="slide-foot"><span>30 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">承接上一章</div>
+                <div class="compact"><p>上一章（<code>gailv-tu-moxing</code>）的核心判据之一是：「它编码的核心是局部马尔可夫性：给定父节点，一个变量与其非后代条件独立。」。上一章说局部马尔可夫性靠「给定父节点」切开依赖；本章的规则学习靠加条件切分：加一个合取项就是加一个条件，覆盖与精度因此互换。</p></div></div>
+  <div class="slide-foot"><span>31 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>32 / 32</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

@@ -1,36 +1,91 @@
 {
   "chapter": "01-xinbing-lunzhuan",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 17,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 20
+      "chars": 25
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 39
+      "chars": 52
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 79
+      "chars": 105
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 63
+      "chars": 80
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 136
+      "chars": 411
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 331
+    },
+    {
+      "n": 7,
       "segment": 6,
+      "chars": 106
+    },
+    {
+      "n": 8,
+      "segment": 6,
+      "chars": 460
+    },
+    {
+      "n": 9,
+      "segment": 6,
+      "chars": 413
+    },
+    {
+      "n": 10,
+      "segment": 6,
+      "chars": 51
+    },
+    {
+      "n": 11,
+      "segment": 7,
+      "chars": 391
+    },
+    {
+      "n": 12,
+      "segment": 7,
+      "chars": 221
+    },
+    {
+      "n": 13,
+      "segment": 8,
+      "chars": 393
+    },
+    {
+      "n": 14,
+      "segment": 9,
+      "chars": 329
+    },
+    {
+      "n": 15,
+      "segment": 9,
+      "chars": 229
+    },
+    {
+      "n": 16,
+      "segment": 10,
+      "chars": 349
+    },
+    {
+      "n": 17,
+      "segment": 11,
       "chars": 52
     }
   ]

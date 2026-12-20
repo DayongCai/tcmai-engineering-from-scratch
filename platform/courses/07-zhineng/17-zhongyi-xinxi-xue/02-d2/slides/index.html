@@ -60,23 +60,171 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <div id="deck">
 <section class="slide" data-i="0">
   <div class="slide-inner"><h1 class="big">第 2 章 · 学科定位：研究对象是信息的运动，不是计算机在中医里的用法</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-foot"><span>1 / 29</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
   <div class="slide-inner"><blockquote class="motto">「名定而实辨，道行而志通」——《荀子·正名》</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-foot"><span>2 / 29</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
   <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">有两种说法听上去差不多，做出来的东西完全不同。「中医 + 计算机」以技术为纲：上了什么系统、用了什么模型，就是成果；「以信息为对象」以形态变化为纲：这条知识从哪来、变成了什么形态、被谁用、错了能不能查回去。前者做完往往留下一堆界面，后者做完至少留下一条能复核的数据链。<strong>同一个项目，两种纲，验收标准是两套。</strong></p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-foot"><span>3 / 29</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
   <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（学科评估与项目验收要看「看得见的东西」，界面与平台最看得见，词表与编码最看不见）+ 知识积累（本章 29 个单元 1,785 汉字里，前 12 单元讲平台编码、后 17 单元讲定位与分期——教材自己是「平台 + 理论」两截拼起来的，通读时很容易只记住前一半）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-foot"><span>4 / 29</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、定义里有两个关键词，缺一个就跑偏</div>
+                <div class="compact"><p>教材给的定义是：中医信息学研究中医药信息的<strong>采集、表示、存储、检索、挖掘与应用</strong>。这句话里有两个关键词，各自都能挡掉一批跑偏的做法。</p>
+<p>第一个关键词是<strong>研究对象</strong>：信息。不是「中医文献」，不是「医院的信息系统」，也不是「中医的电子化」。文献是载体，系统是工具，电子化是手段，三者都可以是工作对象，但都不是学科的研究对象。研究对象是信息本身——它以什么形态存在、如何在系统之间流动、在流动中损失了什么。</p>
+<p>第二个关键词是<strong>运动</strong>。教材 2.29 特意点明：研究的不是静态的信息，而是它的运动规律。这句话把「建一个库」和「研究信息学」区分开了。建库是给信息找一个存放点；研究信息学要回答的是它从原始文本到结构化字段、再到统计结论、最后到临床动作，这一路上每一跳丢了什么、补了什么、可不可逆。</p>
+<p>由此可以推出两条判据，都很硬：</p></div></div>
+  <div class="slide-foot"><span>5 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、定义里有两个关键词，缺一个就跑偏</div>
+                <div class="compact"><ul><li><strong>判断一项工作是否属于本学科，看它是否改变了信息的形态或可及性，不看它是否用了计算机。</strong> 用电子表格手工编出一张带定义与参照关系的规范词表，是标准的信息学工作；装一套昂贵系统、数据仍然各说各话，不是。</li><li><strong>两种纲的失败模式不一样。</strong> 技术先行的失败是「先定模型再找数据，数据不够就凑数据」，凑出来的数据没人敢用，且难以事后补救；以信息为纲的失败是「库建得很全，却算不出结论」，这种可以救——补方法即可。所以宁可先难后易。</li></ul>
+<p>把「以信息为对象」落成可操作的判据，可以追问三个问题，每个问题都把「技术」挡在门外、把「信息」请进来。第一问：这条知识来自哪一份原始记录，能否回到那一行？第二问：它经过了哪些形态变换，每一步丢了什么、补了什么？第三问：它最终被谁用来做什么决定，这个决定错了能否回溯到是哪一步出的错？三问都答得出，才算一条完整的信息链；任何一问答不出，前面堆的系统再漂亮，也只是界面。</p></div></div>
+  <div class="slide-foot"><span>6 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、定义里有两个关键词，缺一个就跑偏</div>
+                <div class="compact"><p>合成案例：某课题组做了一个「智能辨证」演示，输入症状、输出证型，演示很流畅。追问第一问——训练数据来自哪家医院、哪一批病历、有无标注规范——答「网上找的公开数据」。追问第二问——症状是怎么标准化的、同义词怎么处理——答「没有特别处理」。追问第三问——如果判错，是数据错还是规则错——答不上来。三问皆虚，按本章的判据，这不是信息学工作，是一次界面演示。反之，另一个组只做了一件小事：把一万份病历里的「不寐／失眠／少寐」统一到一个概念号，并留下每一条的原始出处。它没有任何「AI」，却是一条真正可复核的信息链，价值在演示之上。</p></div></div>
+  <div class="slide-foot"><span>7 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、定义里有两个关键词，缺一个就跑偏</div>
+                <div class="compact"><p>两种纲还有一个易被忽略的差别：<strong>失败可恢复性不同</strong>。技术先行如果失败，往往是「数据不够，模型凑」，凑出来的数据进了库就洗不干净，因为没人记得哪条是凑的；以信息为纲如果失败，通常是「库建全了，算法还没跟上」，这种失败是暂停而不是污染，补上方法就能继续。所以从工程风险看，先信息后算法不仅更慢，也更安全——它把错误挡在可以被发现的那一端。</p></div></div>
+  <div class="slide-foot"><span>8 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、三段分期：产物不一样，判据也不一样</div>
+                <div class="compact dense"><p>教材把学科史分成三段，每段的产物与判据都不同。这三段不是「越晚越高级」的线性进步，而是<strong>资源 → 方法 → 平台</strong>的依赖顺序：</p>
+<div class="table-wrap"><table><thead><tr><th>阶段</th><th>年份（教材口径）</th><th>主要产物</th><th>判据</th></tr></thead><tbody><tr><td>起步期</td><td>2009–2012</td><td>文献资源保护、情报研究</td><td>散在古籍与期刊中的知识「保下来、管起来」</td></tr><tr><td>体系化期</td><td>2013–2018</td><td>四大研究方向成形；9 分册丛书（2014）；信息特征框架与方法学原理</td><td>从零散课题变成可陈述的学科内涵</td></tr><tr><td>智能化期</td><td>2019–2025</td><td>古籍数字图书馆、《中华医藏》数字化、2025 年智能计算平台与古籍自动标引</td><td>从人工整理转向机器辅助整理</td></tr></tbody></table></div>
+<p>这张表最有用的一栏是第三列：<strong>每段都留下了可查的产物</strong>。资源期留下的是目录与影印，体系期留下的是丛书与方向，智能期留下的是平台与标引能力。反过来看，如果一个单位在资源期就想直接做智能期的事，它手上没有可标引的干净文本，自动标引就只能标在噪声上。</p></div></div>
+  <div class="slide-foot"><span>9 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、三段分期：产物不一样，判据也不一样</div>
+                <div class="compact"><p>这也是教材 2.23 那个思考题的答案：顺序不能颠倒。理由不是「尊重学科史」，而是数据依赖——上游文本没结构化，下游任何算法都只是在拟合排版噪声。现实中大量「中医 AI」项目卡在这一步，卡的不是模型，是手里那批扫描件还没有变成可对齐的文本。</p>
+<p>每一段都有它的「毕业条件」，达不到就进入下一段，必然返工。</p>
+<p>起步期的毕业条件是<strong>有一套能被人读、能被检索的目录</strong>：哪些典籍、收了哪些版本、藏在哪个库、有无影印。这个条件听起来低，却是后面一切的地基——没有目录，智能期的「自动标引」连要标哪些书都不知道。现实中不少单位跳过这一步，直接买 OCR 与标引系统，结果系统对着来源不明、版本混乱的扫描件工作，标出来的结果无法回溯到具体版本，等于白标。</p></div></div>
+  <div class="slide-foot"><span>10 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、三段分期：产物不一样，判据也不一样</div>
+                <div class="compact dense"><p>体系化期的毕业条件是<strong>学科内涵能被写成一套可教、可引的体系</strong>：不是零散论文，而是有分册、有框架、有方法学原理的整体。这一段的产物之所以重要，是因为它把「我们做了什么」升级成「这门学科研究什么、怎么研究」，后者才能被后来者继承和批评。没有这一层，学科就停留在「一批项目」的水平，换个负责人就散了。</p>
+<p>智能期的毕业条件是<strong>整理工作从人工转向机器辅助，且规模可验证</strong>。注意是「辅助」不是「替代」：机器做初筛、做候选、做对齐，专家做裁定。判断一个单位是否真的进入了这一阶段，不看它有没有「AI 平台」，而看它的产出规模有没有因为机器而上升一个量级，同时错误率有没有被控制在可复核的范围内。只上线平台、产出规模不变，那是把平台当成了成果本身。</p>
+<p>把三段的毕业条件并排看，就明白为什么顺序不能颠倒：每一段交付的东西，恰好是下一段的输入。目录是标引的对象，体系是平台要承载的内容，标引能力是规模化的前提。缺了输入就做下一段，做的不是下一段，是空中楼阁。</p></div></div>
+  <div class="slide-foot"><span>11 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、三段分期：产物不一样，判据也不一样</div>
+                <div class="compact"><p>把三段放到真实的机构里，最常见的不是「顺序颠倒」这么整齐，而是「三段同时开工、各做各的」。资源组在扫书，算法组在训练模型，平台组在搭界面，三拨人很少对表。结果是：模型用的文本不是扫书组最新校的那批，界面展示的指标不是模型真正算的那批，出了问题谁也说不清是哪一环。这种「并行失联」比顺序颠倒更隐蔽，因为它表面上每段都在推进，实际上没有一条贯通的数据链。</p>
+<p>纠偏的办法不是叫停某一段，而是<strong>先立一条端到端的样板链</strong>：选一部篇幅适中、版本清楚的典籍（不是最大的那部），从扫描、校勘、结构化、标引一路做到可检索，全程留痕。这条链跑通，三组才有了共同的对表基准——扫书组知道下游要什么格式，算法组知道上游能提供什么质量，平台组知道要展示什么字段。样板链的意义不在于它覆盖多少内容，而在于它把「三段的接口」从口头约定变成了一份可执行的事实。等样板链跑顺再铺规模，返工率会显著下降。</p></div></div>
+  <div class="slide-foot"><span>12 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、三段分期：产物不一样，判据也不一样</div>
+                <div class="compact"><p>样板链还能顺手定出「分段验收」的交接单：上游交给下游时，要附一份说明——文本来自哪个版本、校勘到哪一级、已知的缺字与异体如何处理。没有这份交接单，下游拿到文本只能猜，猜错了要等很久才发现。这份单子看起来是管理动作，实质上是把「信息在流动中损失了什么」显式记下来，而这正是本章开篇说的「运动」二字最朴素的落地。</p></div></div>
+  <div class="slide-foot"><span>13 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、信息特征框架：四条特征，四条工程后果</div>
+                <div class="compact"><p>教材说学科率先提出「中医药信息特征框架」，回答「中医信息区别于一般医学信息的特征是什么」。把四条特征各自翻译成工程约束，这张表才算读通：</p>
+<div class="table-wrap"><table><thead><tr><th>特征</th><th>具体表现</th><th>直接后果</th></tr></thead><tbody><tr><td>病证双轨</td><td>一条记录同时有西医病名与中医证候</td><td>必须有双向锚定字段与映射表；单侧缺失要显式标「未锚定」，不能留空</td></tr><tr><td>术语歧义</td><td>「少阳」三义；「虚」既是病机又是证候名</td><td>必须靠概念号与上下文消歧，字符串匹配一定会合并错</td></tr><tr><td>标注稀缺</td><td>高质量标注依赖专家，成本高、速度慢</td><td>先规则后模型；把专家时间集中在难例上，别让他标一千条阳性</td></tr><tr><td>文本为主、多模态</td><td>医案与古籍是自由文本；舌象、面色、声音、脉象是信号</td><td>文本侧从字符 n-gram 起步；多模态侧先解决「同一患者的时间对齐」</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>14 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、信息特征框架：四条特征，四条工程后果</div>
+                <div class="compact"><p>第一条的工程解法比它听起来复杂。病证双轨不是「两个字段」就完事，而是三种状态都要有位置：<strong>双侧已锚定</strong>（病与证都有且已建立对应）、<strong>单侧仅有</strong>（只记了西医诊断，未辨证）、<strong>双侧冲突</strong>（诊断与证候在体系上不相容）。第三种最危险，因为系统不会报错，只在统计时表现为「某病种下出现了一个不该出现的证」。把这三态做成枚举而不是靠 NULL 与文本备注区分，质量报告才可能自动统计「未辨证率」——而这个比率本身就是中医电子病历质量的核心指标之一。</p>
+<p>第二条值得多说一句。术语歧义不是「同义词多」这种温和的问题，而是同一个字面挂着互不相容的义项。一个只做字符串匹配的检索系统，搜「少阳」会把六经辨证、经络循行、方证三条线的人混在一起，统计出来的「少阳证占比」是一个人造数字。这类错误的可怕之处在于它不报错——系统照常返回结果，只是结果没有意义。</p></div></div>
+  <div class="slide-foot"><span>15 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、信息特征框架：四条特征，四条工程后果</div>
+                <div class="compact dense"><p>第四条则决定了工程顺序。多模态四诊数据看起来最「高级」，但它的前提是时间对齐：一次就诊的舌象、脉象、问诊文本必须落在同一个时间戳与同一个患者主索引下。<strong>对齐没做，多模态融合就是把不同人的数据平均。</strong></p>
+<p>四条特征落到系统里，各自对应一类可自动检测的「病灶」，这让它们从描述变成了可运维的指标：</p>
+<div class="table-wrap"><table><thead><tr><th>特征</th><th>可检测的病灶</th><th>检测方法</th></tr></thead><tbody><tr><td>病证双轨</td><td>未辨证率异常、病证冲突率上升</td><td>统计证候字段空值与「病—证不相容」组合</td></tr><tr><td>术语歧义</td><td>同一字面命中多个体系、统计口径漂移</td><td>按体系字段分组后的分布对比</td></tr><tr><td>标注稀缺</td><td>标注集中在少数专家、难例长期无人标</td><td>标注人分布、难例队列积压时长</td></tr><tr><td>多模态</td><td>同一就诊多模态记录时间戳不一致</td><td>时间戳分布与患者主索引对齐率</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>16 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、信息特征框架：四条特征，四条工程后果</div>
+                <div class="compact"><p>这张表的价值在于把「信息特征」从讲课用的四条，变成运维用的四个告警项。一个库如果「未辨证率」在三个月内从 30% 升到 60%，不必等专家抽查，系统就该报警——多半是某个科室换了录入模板，或者某批接口回填失败。同理，「术语歧义」的病灶表现为「同一查询在不同体系下结果差异骤增」，这可以直接用分组分布对比抓出来。</p>
+<p>第三条「标注稀缺」要单独说一句，因为它常被误读成「多招人就行」。真实约束是：高质量的证候标注必须由有临床经验的人做，而这样的人时间极贵。工程上的正解不是「多标」，是「把专家时间用在边际收益最高的地方」——先用规则或弱模型把大量典型病例自动处理掉，把模型不确定的难例挑出来交给专家，专家只标难例。这叫主动学习的基本思路：<strong>让每一分钟专家时间都花在模型最没把握的地方</strong>。反过来，让专家从第一条标到第一千条，其中九百条模型本来就能判对，是最大的浪费。</p></div></div>
+  <div class="slide-foot"><span>17 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、信息特征框架：四条特征，四条工程后果</div>
+                <div class="compact"><p>第一条「病证双轨」的三态若做成枚举，还能反过来指导采集流程：系统发现某科室「未辨证率」长期偏高，就可以在录入界面把「证候」字段上移到诊断之后、并在保存时给一次温和提醒，而不是等月底统计才发现。这类「用质量指标反推采集设计」的闭环，是把信息特征从名词变成动词的关键——特征不是用来描述的，是用来驱动改动的。</p>
+<p>第二条「术语歧义」的检测要落到「体系」这个字段上。做法是给每个概念号标注它所属的体系（六经、脏腑、卫气营血、三焦……），检索与统计时按体系分组。分组之后，「少阳」在六经体系下的分布与在经络体系下的分布是两张表，各自成立；不分组，两张表被压成一张，得出的任何占比都无意义。这一步的技术成本很低（加一个字段、改几条查询），但收益极大——它把「看起来能查」变成了「查出来的数敢用」。</p></div></div>
+  <div class="slide-foot"><span>18 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、方法学主链：四级台阶，四种判据</div>
+                <div class="compact dense"><p>教材的主链只有一句：信息获取（采集、数字化）→ 信息处理（表示、存储、检索、挖掘）→ 信息应用（临床、科研、决策）。把它铺成台阶，就有了评估任何一项工作的尺子：</p>
+<ol><li><strong>检索</strong>：能不能找到。判据是召回与排序质量。</li><li><strong>结构化</strong>：找到的东西能不能算。判据是有没有稳定字段与受控值域。</li><li><strong>挖掘</strong>：算出来的关系能不能被检验。判据是规则有没有 support、结论有没有复核。</li><li><strong>智能</strong>：能不能给出可追溯的建议。判据是每一条输出都带得出处与证据等级。</li></ol>
+<p>这四级的关键在于<strong>不能跳级</strong>。教材 2.17 的思考题问得很准：为什么全文检索只能算第二级，而关联规则才算第三级？因为全文检索解决的是「命中」，它的输出仍是文本，没有任何新关系被提出来；关联规则输出的是「A 与 B 同现的强度」，那是一个可以被反驳、被复核的假设，才算走到发现这一步。同理，一个问答系统如果答不出处，它的实际水平仍停在第一级——只是把检索结果换了个说法。</p></div></div>
+  <div class="slide-foot"><span>19 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、方法学主链：四级台阶，四种判据</div>
+                <div class="compact"><p>用这把尺子去量市面上的「中医 AI」产品，最有用的一问是：<strong>你处在第几级，出处怎么给。</strong> 答不上来的，多半是把界面当成了能力。</p>
+<p>四级台阶还可以各自配一道「毕业题」，答得出才说明真到了这一级：</p>
+<ul><li>检索的毕业题：给一个患者自述式的查询（「老是睡不着，心里发慌」），系统能不能召回「不寐」「心悸」相关记录，且排序把最相关的放在前面。</li><li>结构化的毕业题：把同一批记录导出成表，每个字段能不能被独立统计，且值域封闭、无自由文本混入。</li><li>挖掘的毕业题：给出的一条规则，能不能同时报出 support、confidence 与样本量，并说明它在多大语料上成立。</li><li>智能的毕业题：给出的每一条建议，能不能点开看到出处（哪条记录、哪份条文、哪个版本）与证据等级。</li></ul></div></div>
+  <div class="slide-foot"><span>20 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、方法学主链：四级台阶，四种判据</div>
+                <div class="compact"><p>四道题里，第三道最能筛掉「伪挖掘」。因为只要要求同时报出样本量，那些「lift 很高但只出现过一次」的规则会立刻现形——样本量一栏写着 1，任何读者都会警觉。这也是为什么第 4 章要把 lift 陷阱单独讲：不是因为公式难，而是因为不报样本量的挖掘太容易蒙混。</p>
+<p>台阶之间还有一条「隐性越级」值得警惕：把检索结果包装成「智能问答」，用户看到的是自然语言回答，以为到了第四级，实际上背后只是把 Top-K 文档拼给人看，既没有结构化，也没有可复核的关系。识别方法是问一句「你的回答能不能定位到某一条结构化记录」——定位不到，就还在第一、二级之间。</p></div></div>
+  <div class="slide-foot"><span>21 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、方法学主链：四级台阶，四种判据</div>
+                <div class="compact"><p>台阶的排序还有一层现实理由：<strong>检索是唯一能立刻产生用户价值的一级</strong>。一个库哪怕还没结构化、没挖掘，只要检索做得好，医生就能查到相关医案，价值当场兑现；反过来，一个库结构化得很漂亮却搜不出东西，用户第一天就会弃用，后面的挖掘再强也没人看得到。所以工程上常把「检索先上线」当作争取时间与信任的手段：先用可用的检索把人留住，再在后台慢慢补结构化。这与「不能跳级」不矛盾——检索是一级，本来就可以先做；不能跳的是「没有结构化就宣称在挖掘」。</p></div></div>
+  <div class="slide-foot"><span>22 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、方法学主链：四级台阶，四种判据</div>
+                <div class="compact"><p>一个反面教材：某系统把关联规则的结果直接渲染成「智能推荐方剂」，医生点开一条推荐，看不到这条规则基于多少病例、support 多少、出自哪批数据。医生试了两次，发现推荐的方子与自己的思路出入很大，从此不再打开。问题不在算法，在于它把第三级（挖掘，产出假设）的中间结果，伪装成了第四级（智能，可追溯建议）的成品。第三级的输出必须标明「这是假设、样本量多少、待复核」，冒充成品，信任一次就没了。信任一旦失去，要用多得多的正确结果才能换回来，而多数系统在换回来之前就已被停用。</p></div></div>
+  <div class="slide-foot"><span>23 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、与相邻学科的边界</div>
+                <div class="compact"><p>学科边界不是面子问题，它决定引用谁的方法、向谁交付结论。</p>
+<ul><li><strong>与中医文献学</strong>：文献学关心「文本准确」——版本、校勘、辑佚、辨伪；信息学关心「机器可用」——编码、结构、可计算。同一部《伤寒论》，文献学要定版本与字句，信息学要把方证条文变成可检索、可对齐的单元，并给每条一个标识。两者是接力关系，不是竞争关系；但接力棒掉了，下游全废。</li><li><strong>与医学信息学</strong>：后者研究通用医疗信息，标准体系是 HL7、FHIR、DICOM、SNOMED 这一套。中医信息学要复用它们，但必须补上双轨与证候这两块它们没有的东西。</li><li><strong>与数据科学</strong>：方法与工具大量共享，问题不同。数据科学问「这批数据能预测什么」，中医信息学还要问「这条知识凭什么算知识」——后者需要专家复核与证据等级，这是纯数据科学不提供的环节。</li></ul></div></div>
+  <div class="slide-foot"><span>24 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、与相邻学科的边界</div>
+                <div class="compact"><p>还有一条常被混淆的边界：<strong>学科不等于平台</strong>。平台是学科的一种实验装置，用来把标准、资产、算子跑通；平台失败不代表学科判断错，平台成功也不等于学科成熟。把两者等同，就会把「系统上线」当成「学科建成」。</p>
+<p>边界还要再划两条，常被漏掉。</p>
+<p><strong>与图书馆学／情报学</strong>：三者都处理文献与检索，但图书馆学关心「收藏、编目、服务」，情报学关心「情报的加工与分布」，中医信息学在此基础上还要回答「内容能不能被计算、被推理」。一部古籍进了图书馆，编目到「子部医家类」就算到位；进了情报学，要能被主题检索；进了信息学，还要能把其中的方证条文拆成可对齐、可推理的单元。三者是递进，不是替代——但很多「中医古籍数字化」项目停在图书馆学层（有影像、有目录），就宣称完成了信息学工作，缺的正是最后那一步「可计算」。</p></div></div>
+  <div class="slide-foot"><span>25 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、与相邻学科的边界</div>
+                <div class="compact"><p><strong>与统计学／数据科学</strong>：共享方法，但目标不同。统计学的目标是从样本推断总体，它关心抽样代表性、显著性、置信区间；中医信息学的挖掘目标是从语料提出可复核的知识假设，它更关心「这条规则在临床上说不说得通、能不能回到原文」。这带来一个实操差异：统计学可以接受「统计显著但机制不明」的结论，中医信息学不行——一条「证候 A 与方剂 B 强关联」的规则，即使 p 值很小，若专家说不出「为什么该用 B」，它仍只是待核假设。把统计显著直接当临床知识，是这类研究最常见的越界。</p>
+<p>这两条边界划清后，「交付给谁」也就清楚了：给图书馆学交付的是目录与影像，给情报学交付的是可检索的主题标引，给信息学交付的是可对齐、可推理、带出处的数据结构，给临床交付的是经复核的辅助建议。四份交付物不能互相冒充，冒充一次，下游就会拿着半成品当成品用。</p></div></div>
+  <div class="slide-foot"><span>26 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、与相邻学科的边界</div>
+                <div class="compact"><p>「名不正则言不顺，言不顺则事不成。」——《论语·子路》。信息学是给中医「正名」的工种：名字不先立住，后面的检索、统计与互换都无从谈起。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>27 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact"><ul><li>本章的年份、团队规模与项目进展，全部是<strong>教材口径</strong>，会随发布更新。引用时须回到原始发布核对，本章不代为背书。</li><li>三段分期是<strong>事后归纳</strong>，不是当年的规划。归纳能解释「为什么是这个顺序」，不能证明「只能是这个顺序」；把归纳当因果，是最常见的误读。</li><li>本章不评价任何具体机构、产品或团队。文中出现的数字只用于说明结构，不构成排名。</li><li>「信息特征四条」是框架，不是清单的全部。真实项目里还会遇到方言、异体字、少数民族医籍等特征，框架给的是提问方式，不是封闭答案。</li></ul>
+<p><strong>免责声明：</strong> 本章为学科定位与方法论的讨论，不构成诊疗建议，也不构成对任何系统或产品的评价。</p></div></div>
+  <div class="slide-foot"><span>28 / 29</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="28">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>29 / 29</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

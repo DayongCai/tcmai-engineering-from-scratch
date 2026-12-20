@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 1 章 · 选题：从中医问题到可复现实验 · 幻灯片</title>
+<title>第 1 章 · 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,99 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 1 章 · 选题：从中医问题到可复现实验</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 1 章 · 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验</h1></div>
+  <div class="slide-foot"><span>1 / 17</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·选题：从中医问题到可复现实验》」——第1阶段。本章要回答的是：选题：从中医问题到可复现实验：这一阶段要交付什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「诊病不问其始，忧患饮食之失节，起居之过度，或伤于毒，不先言此，卒持寸口，何病能中」——《素问·徵四失论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 17</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">选题：从中医问题到可复现实验：本课第 1 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本课 72 学时、6 个阶段，选题吃掉第一个阶段。本系的毕设按「模块分包」定价：一个可交付单元 200,000 元/院，而整院 AI 项目在 100–300 万之间——这意味着一名学生的产出必须能作为一个分包被交出去，交不出去，它在账面上就是 0。选题拖晚的代价是复利式的：8 人月的预算里，若头一个月还在换题，此后每一次返工都要重做数据、重跑基线、重画图表，而这三件事恰好是整个流程里最贵的部分。三个可交给学生的题目（编码翻译层、邻域稳定性检验、可审计失效包）之所以被挑出来，不是因为它们容易，是因为它们都能被第三方在不了解作者思路的情况下检验。</p></div>
+  <div class="slide-foot"><span>3 / 17</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设的判据是「问题可复现—实验可对照—交付可接手」三条，缺一条不算毕业）+ 知识积累（本章 13 单元 9,673 汉字；三辨主 <strong>问题与数据 210</strong>；四位面（阶段结构）主 <strong>选题与数据 9673</strong>；引书 <strong>4 部 6 次</strong>；数值类命中 1）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（答辩要证据、交付要接手人、定价要能分包，三者都不接受「我在做一件大事」这种回答）+ 知识积累（教材 77 个单元把「从数据到模型」的每一步都拆得很细，却没有一处告诉你哪一步可以砍、砍了会怎样；这个判断只能由题目本身给出）</p></div>
+  <div class="slide-foot"><span>4 / 17</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、三条判据：可复现、可对照、可接手</div>
+                <div class="compact dense"><p>毕设评审上最常出现的一句评语是「这个题目太大了」。这句话之所以难反驳，是因为它没有给出尺度——大到什么程度算大，没人说。把它换成三个可以当场回答的问题，争议就消失了。</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>问法</th><th>不合格的样子</th></tr></thead><tbody><tr><td>可复现</td><td>换一台机器、换一个人，能不能在一天内跑出同一个数？</td><td>「结果在我的电脑上」</td></tr><tr><td>可对照</td><td>不做你的方法时，那个数是多少？</td><td>「效果明显提升」</td></tr><tr><td>可接手</td><td>你毕业离校以后，谁按什么顺序接手？</td><td>「后续可以继续完善」</td></tr></tbody></table></div>
+<p>三条判据的分量并不相等。<strong>可对照最硬</strong>：没有基线，任何改进都无法度量，答辩时专家只要问一句「不做呢」，整篇的结构就塌了。<strong>可复现次之</strong>，它决定你的结论能不能被别人检验，也决定你的数字是证据还是传闻。<strong>可接手最软，却决定了账面价值</strong>——模块分包卖的是「能被人接着用的东西」，不是「一份只有作者看得懂的代码」。一份跑不起来、也没人敢接的交付物，在定价表上等价于零。</p></div></div>
+  <div class="slide-foot"><span>5 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、三条判据：可复现、可对照、可接手</div>
+                <div class="compact"><p>把三条倒过来用，就是选题的筛选器。一个题目如果在三条里有一条答不上来，它不是「难」，是「还没成形」。这两者的处理方式完全不同：难，靠加时间和加人手；没成形，只能退回上一步重做，越往后越贵。</p></div></div>
+  <div class="slide-foot"><span>6 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、四步降维：从中医问题到实验对象</div>
+                <div class="compact"><p>中医问题天然是宽的。「中医治疗失眠」这个说法里，至少藏着四个不同的问题：谁失眠（人群）、失眠的哪一面（对象）、你要机器做什么（任务）、做到什么算成功（终点）。四步降维就是把宽度一寸一寸收掉，每收一步，题目就少一种被质疑的方式。</p>
+<div class="table-wrap"><table><thead><tr><th>步</th><th>要收掉什么</th><th>收完的样子</th><th>还宽着的样子</th></tr></thead><tbody><tr><td>问题</td><td>从「某病」收到「某个判断」</td><td>给定一段症状描述，能否命中对应的方证条文</td><td>中医治疗失眠</td></tr><tr><td>对象</td><td>从「患者」收到「一条记录」</td><td>一条经审校的医案记录</td><td>门诊失眠患者</td></tr><tr><td>任务</td><td>从「辅助诊疗」收到一个动词加一个输出格式</td><td>返回 Top-5 候选证型及其编码</td><td>智能辨证</td></tr><tr><td>终点</td><td>从「效果好」收到一个可算的量加一个对照物</td><td>Top-5 命中率，对照关键词检索基线</td><td>准确率越高越好</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>7 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、四步降维：从中医问题到实验对象</div>
+                <div class="compact"><p>四步里最容易跳过的是第三步。「智能辨证」不是任务，它是一个领域。任务是「给定什么输入、输出什么、输出几个、允许弃权吗」。一个连输出格式都说不清的题目，进入实现阶段一定会变成「先做出来再看看能测什么」——而到那时候数据已经标完，改不动了。输出的形状决定了标注的形状，标注的形状决定了数据集的成本，这条链是单向的。</p>
+<p>第四步的终点必须自带对照物。终点写成「Top-5 命中率」没有意义，写成「Top-5 命中率比关键词检索的基线高」才有意义。对照物决定了你的数字落在哪一个坐标系里；坐标系换了，同一个 0.72 可以是相当好，也可以是相当难看。很多「提升显著」的报告，问题不在数字假，在于坐标系被换过而没有说明。</p>
+<p>还有一条不写在表里、但必须提前想清楚的：<strong>这个判断错了会怎样</strong>。同一个错误率，落在检索候选上只是让人多翻一页，落在「建议停药」上就是一次伤害。终点定完，紧接着要定「错的代价是不是对称的」——不对称，后面第四章的误差分析才有东西可做。</p></div></div>
+  <div class="slide-foot"><span>8 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、三种能交出去的题目形态</div>
+                <div class="compact"><p>本系的交付结构是「ICD-11 TM1 中文检索栈 + 三维极坐标表示检验 + 指标／失效包」，它天然对应三类可以分包给学生做的题目。三类难度相近，失败模式却完全不同，选题时应当按自己的能力短板挑，而不是按听起来高深挑。</p>
+<div class="table-wrap"><table><thead><tr><th>形态</th><th>交付物</th><th>主要工作</th><th>典型失败</th></tr></thead><tbody><tr><td>编码翻译层</td><td>中文病名／证名到 ICD-11 TM1 编码的映射与歧义处理</td><td>术语对齐、同义词归并、歧义消解</td><td>把「同义词」当「同编码」，映射表越做越像一本词典</td></tr><tr><td>邻域稳定性检验</td><td>表示空间中同一编码的近邻在不同扰动下是否稳定</td><td>扰动设计、重复采样、稳定性指标</td><td>只报平均稳定性，掩盖少数编码的整体崩塌</td></tr><tr><td>可审计失效包</td><td>一批可复现的失败案例，附归因分类与复现脚本</td><td>失败采集、最小复现、归因</td><td>失败案例挑得好看，不能代表真实分布</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>9 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、三种能交出去的题目形态</div>
+                <div class="compact"><p>三类题目共享一个特征：产出都能被第三方在不知道你思路的情况下检验。这正是「分包」的含义——买方买的不是一个想法，是一个能验的东西。反过来，如果一个题目的价值只能由作者本人阐述，它就很难被分包，也就很难估价。</p>
+<p>选形态时有一个实用问法：<strong>你更怕哪种失败</strong>。怕「看似都对其实全靠词典」，去做邻域稳定性；怕「说不清为什么错」，去做可审计失效包；怕「术语本身就没有唯一答案」，去做编码翻译层。三种怕对应三种方法论，先认领怕，再认领题。</p></div></div>
+  <div class="slide-foot"><span>10 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、里程碑与交付物</div>
+                <div class="compact"><p>选题阶段按里程碑切，不绑定具体校历。四个里程碑各有一件必须交出去的东西，交不出来就不进入下一阶段——这条规则比任何日程表都管用，因为它把「进度」定义成了「有东西可看」，而不是「花掉了多少时间」。</p>
+<div class="table-wrap"><table><thead><tr><th>里程碑</th><th>交付物</th><th>验收动作</th><th>常见拖延借口</th></tr></thead><tbody><tr><td>M1 选题单</td><td>一页纸：问题、对象、任务、终点、对照物</td><td>同组同学读完能复述你的终点</td><td>「再想想」</td></tr><tr><td>M2 数据可得性证据</td><td>数据来源、条数、字段清单、授权状态</td><td>当场打开十条真实记录并跑通读取</td><td>「数据还在申请」</td></tr><tr><td>M3 基线数字</td><td>不做你的方法时的那一个数</td><td>一条命令跑出来，结果写进实验日志</td><td>「基线还没调好」</td></tr><tr><td>M4 失败清单</td><td>你预判会失败的三种情形</td><td>每条写清「怎么知道它失败了」</td><td>「应该不会失败」</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>11 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">四、里程碑与交付物</div>
+                <div class="compact"><p>M2 是最容易被糊过去的一关。判断标准很朴素：<strong>能不能当场打开十条真实记录</strong>。打不开，就说明数据还没到手，此时任何关于方法的讨论都是空转。相当一部分毕设的崩盘不是方法不行，是在 M2 用「数据快到了」这句话推进了三个月，最后用一批自己编的样例撑完了中期。</p>
+<p>M3 的价值在于把「对照」落到地上。基线不需要强，甚至可以先是规则系统或关键词检索；它只需要存在，并且能被重跑。一个弱的基线加一个诚实的差距，比一个没有基线的「显著提升」有价值得多，因为前者可以被追问，后者只能被相信。</p>
+<p>M4 常被当成走过场，其实它是整章最实用的一件交付物。写下「我认为它会在这三种情况下失败」，等于提前把边界画出来；等到第四章做误差分析时，你手里已经有了一张待验证的清单，而不是对着一堆错分样本重新找规律。</p></div></div>
+  <div class="slide-foot"><span>12 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、五种常见失败模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>失败</th><th>症状</th><th>根因</th><th>及早纠正的动作</th></tr></thead><tbody><tr><td>题目漂移</td><td>每两周换一个说法</td><td>终点没定死，靠感觉推进</td><td>把终点写成一行公式贴在工作区</td></tr><tr><td>方法先行</td><td>先选了大模型，再去找它能干什么</td><td>选题的起点是工具，不是问题</td><td>用四步降维重走一遍，让终点先于方法</td></tr><tr><td>数据幻觉</td><td>反复说「数据应该够」</td><td>没做 M2</td><td>当场打开十条记录，不够就改题</td></tr><tr><td>范围蔓延</td><td>越做越多，没有一个做完</td><td>把「相关」当成「必须」</td><td>列出「本期不做」清单并写明理由</td></tr><tr><td>借来的题目</td><td>用师兄的代码，但说不清为什么这样设计</td><td>没有独立的判据</td><td>用自己的话把三条判据重写一遍</td></tr></tbody></table></div>
+<p>「本期不做」清单看起来消极，实际上是进度控制的唯一杠杆。一个毕设的容量大约是 8 人月，任何新增都要从别处扣；把不做什么写下来，比把做什么写下来更能防止蔓延。清单还有一个附带作用：中期检查时，它是你唯一能证明「范围是我主动划的，不是被动缩的」的材料。</p></div></div>
+  <div class="slide-foot"><span>13 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、五种常见失败模式</div>
+                <div class="compact"><p>题目漂移与范围蔓延经常同时出现，症状是「越做越大、越做越浅」。它们的共同根因是终点没有被写成可算的量——只要终点还是形容词，任何新想法都能被塞进来，因为没有一个数会因此变坏。</p></div></div>
+  <div class="slide-foot"><span>14 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><p><strong>严判据会筛掉一部分本来能做完的题目。</strong> 三条判据都满足的题目通常偏小，做出来的东西看起来不够宏大。这是有意的取舍：毕设要交的是一件能被验的交付物，不是一份宏大的设想。宏大可以留给更高阶段，可复现必须留在本科。</p>
+<p><strong>本章不给具体评分标准，也不给周次日期。</strong> 各校的开题、中期、答辩时点与评审细则不同，本章只给里程碑的先后与每一关的验收动作；具体时间以所在院系的安排为准，本章不虚构任何校历日期。</p>
+<p><strong>三类题目形态来自本系的交付结构，不是全部可能。</strong> 若所在课题组的交付形态不同（以论文为主、以竞赛为主、以工程交付为主），三条判据仍然适用，形态需要替换；照抄形态而不管交付结构，会造出一份漂亮但没人要的东西。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>15 / 17</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><p><strong>文中的人月与定价是本系毕设口径的教学数字。</strong> 模块分包 200,000 元/院、8 人月、建设成本 187,400 元、回本 3.9 个月，用于说明「交付不出去等于 0」这件事，不构成对任何具体项目的报价或承诺；真实报价须依现行采购规则与实际工作量核算。</p>
+<p><strong>免责声明：</strong> 本章为教学材料，不构成医学意见、诊断或治疗建议，也不构成商业或合规意见；毕设涉及临床数据时，须依现行数据安全、个人信息保护与伦理审查要求及所在机构制度办理。</p></div></div>
+  <div class="slide-foot"><span>16 / 17</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="16">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>17 / 17</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

@@ -1,6 +1,6 @@
 {
   "chapter": "02-jiyin-de-jiegou-zuzhi",
-  "slideCount": 16,
+  "slideCount": 31,
   "segmentCount": 11,
   "slides": [
     {
@@ -31,55 +31,130 @@
     {
       "n": 6,
       "segment": 5,
-      "chars": 74
+      "chars": 237
     },
     {
       "n": 7,
+      "segment": 5,
+      "chars": 345
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 368
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 265
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 321
+    },
+    {
+      "n": 11,
       "segment": 6,
       "chars": 344
     },
     {
-      "n": 8,
+      "n": 12,
       "segment": 6,
-      "chars": 99
+      "chars": 276
     },
     {
-      "n": 9,
+      "n": 13,
+      "segment": 6,
+      "chars": 407
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 150
+    },
+    {
+      "n": 15,
       "segment": 7,
       "chars": 350
     },
     {
-      "n": 10,
+      "n": 16,
       "segment": 7,
-      "chars": 77
+      "chars": 322
     },
     {
-      "n": 11,
+      "n": 17,
+      "segment": 7,
+      "chars": 289
+    },
+    {
+      "n": 18,
+      "segment": 7,
+      "chars": 358
+    },
+    {
+      "n": 19,
+      "segment": 7,
+      "chars": 286
+    },
+    {
+      "n": 20,
+      "segment": 7,
+      "chars": 198
+    },
+    {
+      "n": 21,
       "segment": 8,
       "chars": 314
     },
     {
-      "n": 12,
+      "n": 22,
       "segment": 8,
-      "chars": 244
+      "chars": 283
     },
     {
-      "n": 13,
+      "n": 23,
+      "segment": 8,
+      "chars": 239
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 354
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 131
+    },
+    {
+      "n": 26,
       "segment": 9,
-      "chars": 321
+      "chars": 357
     },
     {
-      "n": 14,
+      "n": 27,
+      "segment": 9,
+      "chars": 325
+    },
+    {
+      "n": 28,
+      "segment": 9,
+      "chars": 292
+    },
+    {
+      "n": 29,
+      "segment": 9,
+      "chars": 358
+    },
+    {
+      "n": 30,
       "segment": 10,
       "chars": 343
     },
     {
-      "n": 15,
-      "segment": 10,
-      "chars": 136
-    },
-    {
-      "n": 16,
+      "n": 31,
       "segment": 11,
       "chars": 52
     }

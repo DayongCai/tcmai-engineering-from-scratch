@@ -1,7 +1,7 @@
 {
   "chapter": "11-ganjue-qiguan",
-  "slideCount": 39,
-  "segmentCount": 10,
+  "slideCount": 40,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -196,6 +196,11 @@
     {
       "n": 39,
       "segment": 10,
+      "chars": 127
+    },
+    {
+      "n": 40,
+      "segment": 11,
       "chars": 52
     }
   ]

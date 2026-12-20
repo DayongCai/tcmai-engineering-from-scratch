@@ -1,36 +1,141 @@
 {
   "chapter": "04-jijiu-jishu-fangyao",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 27,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 21
+      "chars": 27
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 43
+      "chars": 25
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 65
+      "chars": 134
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 97
+      "chars": 101
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 133
+      "chars": 336
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 228
+    },
+    {
+      "n": 7,
       "segment": 6,
+      "chars": 376
+    },
+    {
+      "n": 8,
+      "segment": 6,
+      "chars": 417
+    },
+    {
+      "n": 9,
+      "segment": 6,
+      "chars": 415
+    },
+    {
+      "n": 10,
+      "segment": 6,
+      "chars": 383
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 315
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 181
+    },
+    {
+      "n": 13,
+      "segment": 7,
+      "chars": 337
+    },
+    {
+      "n": 14,
+      "segment": 8,
+      "chars": 411
+    },
+    {
+      "n": 15,
+      "segment": 8,
+      "chars": 330
+    },
+    {
+      "n": 16,
+      "segment": 9,
+      "chars": 325
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 367
+    },
+    {
+      "n": 18,
+      "segment": 9,
+      "chars": 396
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 350
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 392
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 351
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 381
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 393
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 405
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 333
+    },
+    {
+      "n": 26,
+      "segment": 10,
+      "chars": 297
+    },
+    {
+      "n": 27,
+      "segment": 11,
       "chars": 52
     }
   ]

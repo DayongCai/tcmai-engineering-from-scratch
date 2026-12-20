@@ -1,36 +1,161 @@
 {
   "chapter": "08-xingan-jibing",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 31,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 25
+      "chars": 30
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 37
+      "chars": 42
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 156
+      "chars": 235
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 118
+      "chars": 420
     },
     {
       "n": 5,
-      "segment": 5,
-      "chars": 123
+      "segment": 4,
+      "chars": 324
     },
     {
       "n": 6,
+      "segment": 4,
+      "chars": 113
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 320
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 230
+    },
+    {
+      "n": 9,
       "segment": 6,
+      "chars": 239
+    },
+    {
+      "n": 10,
+      "segment": 6,
+      "chars": 200
+    },
+    {
+      "n": 11,
+      "segment": 6,
+      "chars": 337
+    },
+    {
+      "n": 12,
+      "segment": 7,
+      "chars": 306
+    },
+    {
+      "n": 13,
+      "segment": 7,
+      "chars": 395
+    },
+    {
+      "n": 14,
+      "segment": 8,
+      "chars": 333
+    },
+    {
+      "n": 15,
+      "segment": 8,
+      "chars": 363
+    },
+    {
+      "n": 16,
+      "segment": 8,
+      "chars": 335
+    },
+    {
+      "n": 17,
+      "segment": 9,
+      "chars": 304
+    },
+    {
+      "n": 18,
+      "segment": 9,
+      "chars": 413
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 331
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 351
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 415
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 350
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 346
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 270
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 406
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 323
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 103
+    },
+    {
+      "n": 28,
+      "segment": 10,
+      "chars": 379
+    },
+    {
+      "n": 29,
+      "segment": 10,
+      "chars": 61
+    },
+    {
+      "n": 30,
+      "segment": 11,
+      "chars": 209
+    },
+    {
+      "n": 31,
+      "segment": 12,
       "chars": 52
     }
   ]

@@ -1,6 +1,6 @@
 {
   "chapter": "09-citie-fucha",
-  "slideCount": 15,
+  "slideCount": 27,
   "segmentCount": 10,
   "slides": [
     {
@@ -31,50 +31,110 @@
     {
       "n": 6,
       "segment": 5,
-      "chars": 231
+      "chars": 399
     },
     {
       "n": 7,
+      "segment": 5,
+      "chars": 327
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 336
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 322
+    },
+    {
+      "n": 10,
+      "segment": 5,
+      "chars": 156
+    },
+    {
+      "n": 11,
       "segment": 6,
       "chars": 238
     },
     {
-      "n": 8,
+      "n": 12,
       "segment": 6,
       "chars": 389
     },
     {
-      "n": 9,
+      "n": 13,
       "segment": 6,
-      "chars": 62
+      "chars": 248
     },
     {
-      "n": 10,
+      "n": 14,
+      "segment": 6,
+      "chars": 392
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 380
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 337
+    },
+    {
+      "n": 17,
       "segment": 7,
       "chars": 385
     },
     {
-      "n": 11,
+      "n": 18,
       "segment": 7,
-      "chars": 74
+      "chars": 256
     },
     {
-      "n": 12,
+      "n": 19,
+      "segment": 7,
+      "chars": 328
+    },
+    {
+      "n": 20,
+      "segment": 7,
+      "chars": 344
+    },
+    {
+      "n": 21,
       "segment": 8,
       "chars": 378
     },
     {
-      "n": 13,
+      "n": 22,
+      "segment": 8,
+      "chars": 360
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 356
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 351
+    },
+    {
+      "n": 25,
       "segment": 9,
       "chars": 369
     },
     {
-      "n": 14,
+      "n": 26,
       "segment": 9,
-      "chars": 84
+      "chars": 111
     },
     {
-      "n": 15,
+      "n": 27,
       "segment": 10,
       "chars": 52
     }

@@ -31,107 +31,107 @@ chapters:
   - slug: 01-gaishu
     title: 老年护理的边界由功能决定，不由年龄决定
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 23.28      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-shengli-xinli
     title: 老化不是一条下坡路，而是几条坡度不同的坡
     video: rendered
-    estimate_minutes: 1.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.28      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-lunli-goutong
     title: 知情同意不是签字，是把选择权交回本人
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.80      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.35      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-zonghe-pinggu
     title: 评估不是把项目做全，是把可干预的挑出来
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.20      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.34      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-jiankang-cujin
     title: 老年期的预防不是做加法，是保住已有的余量
     video: rendered
-    estimate_minutes: 1.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.42      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.13      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-manbing-huli
     title: 慢病护理的目标不是把指标压到正常，是让功能不掉
     video: rendered
-    estimate_minutes: 1.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.70      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.67      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-laonian-zonghezheng
     title: 老年综合征不是一串小毛病，是同一个底子上的连锁反应
     video: rendered
-    estimate_minutes: 1.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 23.10      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.34      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-renzhi-zhangai
     title: 失智照护的第一原则，是承认他现在的世界是真的
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 27.57      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.25      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-jizheng-guancha
     title: 老年急症的第一信号常常不是主诉，是功能突然掉下来
     video: rendered
-    estimate_minutes: 1.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.22      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.25      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-kangfu-huli
     title: 康复不是把力气练回来，是把剩下的能力用到极限
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.40      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.55      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-yingyang-huli
     title: 老年营养的入口不在食谱，在牙齿和吞咽
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.13      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 26.36      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-xinli-qingzhi
     title: 老年人的情绪问题常以身体不适出场
     video: rendered
-    estimate_minutes: 1.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.57      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-changqi-zhaohu
     title: 长期照护的关键不是照护强度，是照护能持续多久
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.05      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-anquan-fengxian
     title: 安全管理的水平，看的是上报之后发生了什么
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.92      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.33      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-anning-liaohu
     title: 临终照护的目标不是延长时间，是不让这段时间难熬
     video: rendered
-    estimate_minutes: 1.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.83      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 16-zhiliang-tuandui
     title: 质量不是查出来的，是流程里长出来的
     video: rendered
-    estimate_minutes: 1.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 28.38      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.43      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 17-zhihui-yanglao
     title: 设备的价值不在报警那一刻，在报警之后谁去
     video: rendered
-    estimate_minutes: 1.05      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.00      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 25.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 18-pingtai
     title: 学老年护理，学的不是知识清单，是在信息不全时作判断
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 29.17      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 24.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

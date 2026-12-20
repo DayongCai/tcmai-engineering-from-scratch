@@ -1,7 +1,7 @@
 {
   "chapter": "14-qunti-yichuan-xue",
-  "slideCount": 14,
-  "segmentCount": 12,
+  "slideCount": 31,
+  "segmentCount": 13,
   "slides": [
     {
       "n": 1,
@@ -26,51 +26,136 @@
     {
       "n": 5,
       "segment": 5,
-      "chars": 393
+      "chars": 405
     },
     {
       "n": 6,
-      "segment": 6,
-      "chars": 271
+      "segment": 5,
+      "chars": 394
     },
     {
       "n": 7,
+      "segment": 5,
+      "chars": 103
+    },
+    {
+      "n": 8,
+      "segment": 6,
+      "chars": 335
+    },
+    {
+      "n": 9,
+      "segment": 6,
+      "chars": 365
+    },
+    {
+      "n": 10,
+      "segment": 6,
+      "chars": 75
+    },
+    {
+      "n": 11,
       "segment": 7,
       "chars": 311
     },
     {
-      "n": 8,
+      "n": 12,
       "segment": 7,
-      "chars": 319
+      "chars": 381
     },
     {
-      "n": 9,
+      "n": 13,
+      "segment": 7,
+      "chars": 315
+    },
+    {
+      "n": 14,
+      "segment": 7,
+      "chars": 111
+    },
+    {
+      "n": 15,
       "segment": 8,
-      "chars": 307
+      "chars": 392
     },
     {
-      "n": 10,
+      "n": 16,
+      "segment": 8,
+      "chars": 406
+    },
+    {
+      "n": 17,
+      "segment": 8,
+      "chars": 59
+    },
+    {
+      "n": 18,
       "segment": 9,
-      "chars": 221
+      "chars": 387
     },
     {
-      "n": 11,
+      "n": 19,
+      "segment": 9,
+      "chars": 334
+    },
+    {
+      "n": 20,
       "segment": 10,
       "chars": 273
     },
     {
-      "n": 12,
+      "n": 21,
       "segment": 10,
       "chars": 185
     },
     {
-      "n": 13,
+      "n": 22,
       "segment": 11,
-      "chars": 397
+      "chars": 406
     },
     {
-      "n": 14,
+      "n": 23,
+      "segment": 11,
+      "chars": 392
+    },
+    {
+      "n": 24,
+      "segment": 11,
+      "chars": 402
+    },
+    {
+      "n": 25,
+      "segment": 11,
+      "chars": 395
+    },
+    {
+      "n": 26,
+      "segment": 11,
+      "chars": 401
+    },
+    {
+      "n": 27,
+      "segment": 11,
+      "chars": 269
+    },
+    {
+      "n": 28,
+      "segment": 11,
+      "chars": 153
+    },
+    {
+      "n": 29,
       "segment": 12,
+      "chars": 401
+    },
+    {
+      "n": 30,
+      "segment": 12,
+      "chars": 113
+    },
+    {
+      "n": 31,
+      "segment": 13,
       "chars": 52
     }
   ]

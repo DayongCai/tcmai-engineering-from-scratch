@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 4 章 · 中医系·案例三：内经范畴检索——49 万字里的 12 个范畴与 Top 篇 · 幻灯片</title>
+<title>第 4 章 · 四十九万字里，先分清是哪一个范畴的密度 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,110 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 4 章 · 中医系·案例三：内经范畴检索——49 万字里的 12 个范畴与 Top 篇</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 4 章 · 四十九万字里，先分清是哪一个范畴的密度</h1></div>
+  <div class="slide-foot"><span>1 / 18</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「夫道者，上知天文，下知地理，中知人事」——教材·第4章·4.1（《素问·气交变大论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「夫道者，上知天文，下知地理，中知人事」——《素问·气交变大论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 18</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">去掉运气七篇之后，12 个范畴的「内经密度」还成立吗？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">内经 162 篇、490,232 汉字；「气」出现 10,855 次（每万字 221.4 次）、「道」1,479 次（30.2 次）、「五行」129 次（2.6 次）、「临床」30 次（0.6 次）——同一张 12 范畴表里最大与最小相差 84 倍。剔除运气七篇重算，这个倍数若大幅变化，说明所谓「内经密度」主要反映的是七篇的存在。</p></div>
+  <div class="slide-foot"><span>3 / 18</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（文化传播与通识课程需要一个能引用的分布，而不是印象式的「内经重气」）+ 知识积累（162 篇已切分、字数可现算，范畴表可逐词回查）</p></div>
+  <div class="slide-foot"><span>4 / 18</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/04-zhongyi-zhexue-fanchou
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：密度是除法，不是感觉</div>
+                <div class="compact dense"><p>本章的命题只有一句：<strong>去掉运气七篇之后，12 个范畴的「内经密度」还成立吗</strong>。这是一个典型的消融设计——全量计数是基线，剔除七篇是消融，两者之差就是那七篇的贡献。之所以要剔，是因为运气七篇篇幅长、术语密，任何「内经重某范畴」的结论都可能只是被它单独拉起来的。</p>
+<p>先把母体摆清：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>数</th><th>口径</th></tr></thead><tbody><tr><td>篇</td><td>162</td><td>素问与灵枢合计，按篇计</td></tr><tr><td>汉字</td><td>490,232</td><td>只计汉字，不含标点与编号</td></tr><tr><td>范畴</td><td>12</td><td>气、道、阴阳、五行、藏象、经络、病因、病机、治则、养生、运气、临床</td></tr><tr><td>每万字密度</td><td>次数 ÷ 字数 × 10,000</td><td>跨篇可比的分母统一</td></tr></tbody></table></div>
+<p>四个示范数先算出来，读者才知道「差 84 倍」是什么意思：</p>
+<div class="table-wrap"><table><thead><tr><th>范畴</th><th>次数</th><th>每万字</th><th>备注</th></tr></thead><tbody><tr><td>气</td><td>10,855</td><td>221.4</td><td>单字，多义</td></tr><tr><td>道</td><td>1,479</td><td>30.2</td><td>单字，多义</td></tr><tr><td>五行</td><td>129</td><td>2.6</td><td>多字，歧义小</td></tr><tr><td>临床</td><td>30</td><td>0.6</td><td>多字，现代词</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>5 / 18</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：密度是除法，不是感觉</div>
+                <div class="compact"><p>10,855 ÷ 129 ＝ 84.1，这就是标题里那个「84 倍」的来源。它说明的第一件事不是「气最重要」，而是<strong>单字与多字不能放在同一张表里直接比</strong>。「气」既可指呼吸之气，也可指药性、气机、运气；「五行」几乎只有一个意思。把两者并列排序，等于拿一个多义词和一个专名比出场次数，比出来的差异一半来自词义宽度。</p>
+<p>所以本章要求每张分布表都同时给两列：单字命中与多字命中。单字列用来看趋势，多字列用来下结论；两列结论不一致时，以多字列为准，并把这个不一致写进限制节。这条规矩很笨，但它能拦住「内经重气所以重气」这类循环论证。</p>
+<p>第二个要摆清的是篇目集中度。162 篇里，某些篇的长度是另一些的数倍，Top 篇一旦集中在少数长篇，全库密度就会被它们支配。因此每次报总密度，都要同时报 Top 10 篇的占比；占比过高（例如超过三成），就必须说明结论主要由哪几篇支撑，不能让读者以为分布是均匀的。</p></div></div>
+  <div class="slide-foot"><span>6 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：密度是除法，不是感觉</div>
+                <div class="compact"><p>12 个范畴是怎么来的，也要交代。它不是从某本工具书抄的现成分类，而是按「一个学中医的人会问什么」凑出来的：气与道问本体，阴阳与五行问框架，藏象与经络问结构，病因与病机问发生，治则与养生问处置，运气与临床问应用。这个来历决定了它的性质——它适合做检索入口，不适合做理论分类学。凡是拿它去论证「内经的理论体系由 12 个范畴构成」的写法，都超出了本表能支持的范围。</p></div></div>
+  <div class="slide-foot"><span>7 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物：四个节点各交什么</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>12 范畴定义、单字／多字词表、运气七篇黑名单</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>全量计数表（次数／密度／Top 篇）、切分口径说明</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>去七篇对照表、两次密度的降幅、多字列结论</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>范畴库、黑名单、两次结果对照表、他人复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>开题阶段最需要盯的是<strong>黑名单</strong>。运气七篇不是「大概那几篇」，而是要在开题时就列出篇名并锁定，否则中期改一次、预答辩再改一次，两次结果就无法比较。黑名单锁定后写进脚本常量，不写在文档里，避免「文档说剔了、脚本其实没剔」。</p></div></div>
+  <div class="slide-foot"><span>8 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物：四个节点各交什么</div>
+                <div class="compact"><p>分工写成一句话：学生负责词表与两套计数，导师负责范畴定义与黑名单这两处判断，教学秘书负责版本归档与节点签收。范畴定义为什么归导师？因为它决定后面所有数的分母，学生自己改一次，前面跑的表就全部作废；黑名单同理，它决定消融的边界。两处都属「一改就全变」的参数，必须由同一人锁定。</p>
+<p>中期的活是纯计数，但有两个坑。第一个是字数分母：篇首标题、篇末标点、编号数字算不算，必须在字典里定死；不统一定义，两次跑的密度会差出几个百分点，而这种差最容易被误读成「剔七篇的效果」。第二个是匹配方式：子串匹配会把「气」匹配进「气味」「气交」，也会把「道」匹配进「道路」，这些都要在报告里说明，不能默认读者知道。</p>
+<p>预答辩要回答一个问题：<strong>去七篇之后，哪一个范畴的密度降得最多</strong>。这个答案通常不是「气」，因为气在全书都密；更可能是「运气」与「治则」这类与七篇高度绑定的范畴。把这个结果写清楚，比笼统地说「内经重视整体观」有用得多。</p></div></div>
+  <div class="slide-foot"><span>9 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物：四个节点各交什么</div>
+                <div class="compact"><p>答辩阶段的复现包四件：范畴库（含词表）、黑名单、两次对照表、README。门禁两条——每个范畴至少一个多字词、密度必须能由次数与字数复算。第一条拦住只靠单字撑起来的范畴，第二条拦住手工改过的密度表。</p></div></div>
+  <div class="slide-foot"><span>10 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、判据、评分维度与考核项【教学设定】</div>
+                <div class="compact dense"><p>移交层的判据是「他人能否在无指导下重跑」，本章落成四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>母体可核</td><td>162 篇／490,232 字可查</td><td>脚本打印两个数</td></tr><tr><td>密度可复算</td><td>任一范畴密度可手算对</td><td>抽一行验算</td></tr><tr><td>消融可切换</td><td>去七篇能一键重跑</td><td>改常量结果变</td></tr><tr><td>对照可读</td><td>两次结果并排放</td><td>一张表两列</td></tr></tbody></table></div>
+<p>评分维度为教学设定：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「梳理范畴」</td><td>有消融与判据</td><td>预写降幅阈值</td></tr><tr><td>数据可核</td><td>20%</td><td>字数口径不明</td><td>两数可查</td><td>报切分细则</td></tr><tr><td>消融设计</td><td>25%</td><td>无黑名单</td><td>七篇可剔</td><td>黑名单锁进脚本</td></tr><tr><td>评价完整</td><td>20%</td><td>只报总密度</td><td>报 Top 篇占比</td><td>单字／多字分列</td></tr><tr><td>移交可用</td><td>20%</td><td>无复跑说明</td><td>README 三步</td><td>附对照表与记录</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>11 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、判据、评分维度与考核项【教学设定】</div>
+                <div class="compact"><p>要提醒一句：<strong>密度不是重要性</strong>。某个范畴每万字出现两百次，只说明这个词被用得多，不说明它在理论体系里更重要；反过来说，「五行」只有 2.6 次，也不等于五行思想不重要，它在汉代以后的地位不是靠《内经》词频支撑的。评分表里没有「结论正确性」一栏，就是因为这条界线——本章评的是方法是否可复跑，不是替思想史下判断。</p>
+<p>这条界线在答辩时最好主动说。可以这样表述：本章能回答「哪个范畴在哪几篇最密」，不能回答「哪个范畴更重要」；后者需要思想史的论证，词频只能当线索。主动划界不会减分，被评委追问出界才会。往届最常见的扣分点，就是把一张密度表读成一份价值排序，然后再用这个排序去解释教材编排，两步都超出了数据能支持的范围。</p>
+<p>八条考核项：</p></div></div>
+  <div class="slide-foot"><span>12 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、判据、评分维度与考核项【教学设定】</div>
+                <div class="compact"><ul><li>[ ] 能报出 162 篇与 490,232 字两个母体数；</li><li>[ ] 能算出「气」的每万字密度 221.4 并说明算法；</li><li>[ ] 能解释 10,855 ÷ 129 ＝ 84.1 的含义与陷阱；</li><li>[ ] 能列出运气七篇的篇名；</li><li>[ ] 能跑出全量与去七篇两套结果；</li><li>[ ] 能报出降幅最大的三个范畴；</li><li>[ ] 能报 Top 10 篇的占比；</li><li>[ ] 能说明为什么单字结论要让位于多字结论。</li></ul></div></div>
+  <div class="slide-foot"><span>13 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、记录字段与失效模式</div>
+                <div class="compact dense"><p>篇级台账建议七列，任何汇总都能从它重算：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>篇名</td><td>底本篇名</td><td>上古天真论</td></tr><tr><td>范畴</td><td>12 之一</td><td>养生</td></tr><tr><td>匹配词</td><td>实际命中的词</td><td>恬淡</td></tr><tr><td>词长</td><td>单字／多字</td><td>多字</td></tr><tr><td>次数</td><td>该篇该词次数</td><td>2</td></tr><tr><td>篇字数</td><td>该篇汉字数</td><td>1,338</td></tr><tr><td>含七篇</td><td>是／否</td><td>否</td></tr></tbody></table></div>
+<p>七列里最容易被省的是「篇字数」。省了它，密度只能靠总数除总字数，一遇到篇间长度差异就无法解释；保留它，才能算出「某篇为什么密」——是因为词多，还是因为篇短。</p>
+<p>记录节奏上，建议每跑完一版就存一份带日期的表，不做覆盖。这一章的数最容易被「顺手更新」毁掉：全量版被去七篇版覆盖，预答辩时想拿基线做对照，只能重跑；而重跑时的底本可能已经不是当初那一版。带日期的表不值钱，丢掉的基线很值钱。</p>
+<p>五种失效模式：</p></div></div>
+  <div class="slide-foot"><span>14 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、记录字段与失效模式</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>单字噪声</td><td>气、道、阴、阳 多义混计</td><td>单字列只作趋势</td></tr><tr><td>七篇支配</td><td>全库密度被少数长篇拉高</td><td>报 Top 篇占比</td></tr><tr><td>分母漂移</td><td>两次跑的字数口径不同</td><td>字典定死口径</td></tr><tr><td>以密度代重要</td><td>「出现多」说成「更重要」</td><td>限制节写死界线</td></tr><tr><td>引用越界</td><td>标到具体页、标版次</td><td>只标篇名</td></tr></tbody></table></div>
+<p>引用边界要单独说：本章所有引文只到<strong>书名与篇名</strong>（如《素问·至真要大论》），不标到具体页。这不是省事，而是因为不同印次的分页不同，标到页会给读者一种「可以精确核对」的错觉，而实际上核不到。篇名稳定，读者按篇名自查即可。这条规矩写在复现包 README 的第一段，避免后续接手的人又加回具体页。</p></div></div>
+  <div class="slide-foot"><span>15 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、记录字段与失效模式</div>
+                <div class="compact"><p>台账还有一个常被浪费的用处：它可以直接生成附录里的「篇—范畴」对照表。很多论文在附录里另做一张表，结果与正文的密度数对不上，原因是两张表各算了一遍。正确做法是从台账导出，正文与附录同源；这样即使后来改了词表，重导一次两张表一起更新，不会出现正文说 221.4、附录说 218 的情况。</p></div></div>
+  <div class="slide-foot"><span>16 / 18</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>单字（气、道、阴、阳）噪声大，本章的单字列只用于看趋势，任何结论必须有多字列支撑；两列不一致时以多字列为准；</li><li>12 范畴是自建表，不是任何一部工具书的标准分类，换一套范畴，密度排序会变；</li><li>490,232 字是当前底本口径的汉字数，换版本或换切分规则，分母要重算，历史百分比不可直接沿用；</li><li>商业侧按本库实例：院校客群 60 家、取带中位 22.5% 对应 14 家、客单 9,000 元，三年收入 162,000 元，回本 90.3 个月，是 27 案里最慢的一个——说明这个产品适合做机构内部工具或课程配套，不适合当独立生意；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成诊疗建议、学术定论、商业承诺或法律意见；范畴分布只反映文本用词，不反映理论价值高低。</li></ol></div></div>
+  <div class="slide-foot"><span>17 / 18</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="17">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>18 / 18</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

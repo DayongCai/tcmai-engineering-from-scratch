@@ -1,12 +1,12 @@
 {
   "chapter": "03-zangfu-bianzheng-gangyao",
   "slideCount": 20,
-  "segmentCount": 12,
+  "segmentCount": 8,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 30
+      "chars": 38
     },
     {
       "n": 2,
@@ -26,7 +26,7 @@
     {
       "n": 5,
       "segment": 5,
-      "chars": 404
+      "chars": 417
     },
     {
       "n": 6,
@@ -41,66 +41,66 @@
     {
       "n": 8,
       "segment": 5,
-      "chars": 307
+      "chars": 395
     },
     {
       "n": 9,
-      "segment": 6,
-      "chars": 396
+      "segment": 5,
+      "chars": 325
     },
     {
       "n": 10,
-      "segment": 6,
-      "chars": 146
+      "segment": 5,
+      "chars": 292
     },
     {
       "n": 11,
-      "segment": 7,
-      "chars": 396
+      "segment": 5,
+      "chars": 357
     },
     {
       "n": 12,
-      "segment": 7,
-      "chars": 61
-    },
-    {
-      "n": 13,
-      "segment": 8,
+      "segment": 5,
       "chars": 387
     },
     {
+      "n": 13,
+      "segment": 5,
+      "chars": 367
+    },
+    {
       "n": 14,
-      "segment": 8,
-      "chars": 232
+      "segment": 5,
+      "chars": 316
     },
     {
       "n": 15,
-      "segment": 9,
-      "chars": 402
+      "segment": 5,
+      "chars": 367
     },
     {
       "n": 16,
-      "segment": 9,
-      "chars": 150
+      "segment": 5,
+      "chars": 103
     },
     {
       "n": 17,
-      "segment": 10,
-      "chars": 339
-    },
-    {
-      "n": 18,
-      "segment": 11,
+      "segment": 6,
       "chars": 409
     },
     {
-      "n": 19,
-      "segment": 11,
+      "n": 18,
+      "segment": 6,
       "chars": 139
     },
     {
+      "n": 19,
+      "segment": 7,
+      "chars": 114
+    },
+    {
       "n": 20,
-      "segment": 12,
+      "segment": 8,
       "chars": 52
     }
   ]

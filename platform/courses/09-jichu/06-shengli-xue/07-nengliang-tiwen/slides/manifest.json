@@ -1,7 +1,7 @@
 {
   "chapter": "07-nengliang-tiwen",
-  "slideCount": 41,
-  "segmentCount": 10,
+  "slideCount": 42,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -206,6 +206,11 @@
     {
       "n": 41,
       "segment": 10,
+      "chars": 103
+    },
+    {
+      "n": 42,
+      "segment": 11,
       "chars": 52
     }
   ]

@@ -31,35 +31,35 @@ chapters:
   - slug: 01-xuan-ti
     title: 选题不是挑题目，是先把一个中医问题压成一条别人能重跑的实验
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 10.62      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 8.18      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-shujuji-biaozhu
     title: 标注规范不是给数据打标签，是把「谁说了算」写进文件
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 8.15      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 6.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-fangfa-xiaorong
     title: 消融不是删模块看掉多少分，是回答「哪一步在替我说话」
     video: rendered
-    estimate_minutes: 0.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 8.77      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 6.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-wucha-fenxi
     title: 误差分析不是算准确率，是找出「它错在谁身上」
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 8.37      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 6.31      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-lunwen-dabian
     title: 论文不是把做过的事写一遍，是把「别人凭什么信你」按顺序摆出来
     video: rendered
-    estimate_minutes: 0.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.69      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 8.63      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 6.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-zhishi-yijiao
     title: 移交不是交一份文档，是让接手的人在没有你的情况下跑出同一个数
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 7.90      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 6.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

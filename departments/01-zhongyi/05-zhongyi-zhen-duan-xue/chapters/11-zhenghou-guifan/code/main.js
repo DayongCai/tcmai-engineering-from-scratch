@@ -61,7 +61,7 @@ function analyze() {
 
   const facts = [
     { label: '内容节数', got: contentSections.length, want: 7 },
-    { label: '正文汉字（不含生成块）', got: s.hanzi, want: 4604 },
+    { label: '正文汉字（不含生成块）', got: s.hanzi, want: 6180 },
     { label: '带 locator 的引文', got: cites, want: 8 },
     { label: '禁词命中', got: BANNED.filter((w) => s.body.includes(w)).length, want: 0 },
     { label: '底本 5.1 三节汉字', got: benDi, want: 4212 },

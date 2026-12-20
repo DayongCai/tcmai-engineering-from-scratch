@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 10 章 · 落地边界：能抽不能断 · 幻灯片</title>
+<title>第 10 章 · 抽得出「舌红苔黄」，断不出「此为热证」 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,216 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 10 章 · 落地边界：能抽不能断</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 10 章 · 抽得出「舌红苔黄」，断不出「此为热证」</h1></div>
+  <div class="slide-foot"><span>1 / 30</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·落地边界：能抽不能断》」——教材第10章。本章要回答的是：落地边界：能抽不能断：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「人之所病，病疾多；而医之所病，病道少。」——《史记·扁鹊仓公列传》</blockquote></div>
+  <div class="slide-foot"><span>2 / 30</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">落地边界：能抽不能断：本课第 10 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">底本第 10 章 5 个单元、7,299 汉字，讲的是编码质量的评价、编码数据的管理应用、数据使用审批、脱敏与去标识化、科研数据管理——全部取自《卫生信息管理》，一个字都没讲 NLP。这个错位本身是个提示：这一章的主题不是技术，是<strong>责任</strong>。前九章攒下的抽取、分类、检索、规则，最后都要回答一个问题——系统给出的这句话，谁负责？本章的答案是：系统只负责「这段文本里写了什么」，不负责「所以病人是什么证」。</p></div>
+  <div class="slide-foot"><span>3 / 30</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（文本处理的判据是「抽得出、说得清出处、退得回人」：抽不准就标不确定，不许编）+ 知识积累（本章 5 单元 7,299 汉字；三辨主 <strong>模型与推断 50</strong>；四位面（章群结构）主 <strong>语料与边界 7299</strong>；引书 <strong>6 部 8 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（抽取的产物一旦进入病历、编码或上报，就从「文本处理结果」变成了「医疗数据」，受审批、脱敏、留痕的约束） + 知识积累（中医的判断链条是「症→证→法→方」，NLP 只能稳定覆盖第一环，后三环每一步都需要人的判断与条文的支持）</p></div>
+  <div class="slide-foot"><span>4 / 30</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、一条不能越的线：抽取与推断</div>
+                <div class="compact"><p>抽取与推断的区别，用一句话能说清：<strong>抽取的答案在文本里，推断的答案在文本外。</strong></p>
+<p>「舌红苔黄」——文本里写了，抽取。「此为热证」——文本里没写，是由「舌红苔黄」加上医学知识推出来的。前者是读，后者是判。</p>
+<p>这条线看起来简单，工程上极容易被越过，因为越过它的方式很自然：先抽到一批症，再用一个分类器把症映射到证，然后把分类器的输出当作「抽取结果」一起返回。用户看到的是一行整齐的结构化数据，分不清哪一格是读出来的、哪一格是猜出来的。</p>
+<p>越线的代价不是精度下降，是<strong>错误的性质变了</strong>。抽取错了，是标注或匹配的问题，可以定位到具体字段；推断错了，是整个判断链的问题，无法定位，也无法复核。医疗系统里，无法复核的错误比错误本身更危险。</p>
+<p>所以本章的第一条纪律是：<strong>输出必须分层标注来源</strong>。至少三档：</p></div></div>
+  <div class="slide-foot"><span>5 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、一条不能越的线：抽取与推断</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>档</th><th>含义</th><th>例</th><th>可否作为结论</th></tr></thead><tbody><tr><td>原文直述</td><td>文本里逐字可查</td><td>「舌红苔黄」</td><td>可作为记录</td></tr><tr><td>规则推出</td><td>由条文或硬约束推出，附依据</td><td>「太阳病」→ 六经属太阳</td><td>可作为提示，须附条文</td></tr><tr><td>模型猜测</td><td>相似度或分类器给出，无条文支持</td><td>「倾向湿热」</td><td>不可作为结论，只可作候选</td></tr></tbody></table></div>
+<p>三档的区分不是形式。它决定了这条数据能不能进病历、能不能进统计、能不能被引用。混在一起输出，等于把三档的可信度压成同一档——而用户只会按最乐观的那一档去用。</p>
+<h3 id="三档怎么判-看依据-不看措辞">三档怎么判：看依据，不看措辞</h3>
+<p>档位不能由输出的措辞决定，也不能由系统的自我描述决定。判据只有一条：<strong>这条结论的依据在哪一层</strong>。</p>
+<p>有原文 span 且 span 能逐字切回，就是原文直述。注意「逐字切回」是硬条件：若 span 指向的字与原文不一致（比如经过了归一化但没有记录），它就不是原文直述，而是「规则推出」——因为中间隔了一次改写。</p></div></div>
+  <div class="slide-foot"><span>6 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、一条不能越的线：抽取与推断</div>
+                <div class="compact dense"><p>有明确的条文或硬约束，且能指出是哪一条，就是规则推出。这里的「明确」也有硬条件：条文必须能引到篇与条，硬约束必须能引到规则 id。只说「根据经典理论」不算，因为不可核。</p>
+<p>两者都没有，只是模型的分数或相似度，就是模型猜测。这一档不是「次品」，它是合法的输出，只是不能当结论用。把它标出来，用户就知道该复核；不标，用户会以为它是抽出来的。</p>
+<p>三档之外还有一个状态要单列：<strong>拒答</strong>。它不是「猜测」，是「明确不判」。拒答要带原因（超出语料、文本残缺、超出职责范围），原因要能分类统计。把拒答混进「猜测」，会让拒答率这个指标消失——而拒答率上升往往是最早的漂移信号。</p>
+<p>判定还要防一种伪装：系统把模型的输出包装成「规则」，比如在输出里附一句「依据：辨证逻辑」。这是措辞层面的伪装，判定时要看它能不能指到具体的条文 id 或规则 id。指不到，就还是猜测。这条纪律要写进接口，而不是写进文档——接口里没有 <code>ruleId</code> 字段，就没法伪装。</p></div></div>
+  <div class="slide-foot"><span>7 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、一条不能越的线：抽取与推断</div>
+                <div class="compact"><h3 id="分档之后-输出字段也要分">分档之后，输出字段也要分</h3>
+<p>档位不是一句标注，它要落到字段上。一条输出至少带四个字段：<code>tier</code>（三档之一）、<code>evidence</code>（span 或条文 id 或规则 id）、<code>confidence</code>（可选，模型分）、<code>note</code>（拒答原因或复核提示）。四个字段里，<code>evidence</code> 是关键——它是档位的物理依据，没有它，<code>tier</code> 就只是一个自称。</p>
+<p>字段化还有一个好处：下游可以按档位过滤。入库只收「原文直述」，统计可以把「规则推出」单列，「模型猜测」只作展示。若不分字段，下游只能全收或全弃，两种都会出问题——全收会把猜测写进病历，全弃会让系统看起来毫无用处。</p>
+<p>分档还要与界面对齐。界面上三档要有不同的视觉处理，而不是一段小字说明。原因很实际：用户不会读说明，但会看颜色与位置。把「模型猜测」放在最下面、用灰底，比在它旁边写「仅供参考」有效得多。</p></div></div>
+  <div class="slide-foot"><span>8 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、证据链的五个环节</div>
+                <div class="compact dense"><p>一条能被采信的结论，背后要有五环，缺一环就降级：</p>
+<ol><li><strong>原文 span</strong>：这句话在文本里的起止位置。没有它，无法核对。</li><li><strong>出处</strong>：书名、版本、篇名、条序。没有它，无法追溯。</li><li><strong>术语归一</strong>：这段文本对应术语表里的哪一条，别名与异体如何处理。</li><li><strong>依据</strong>：规则、条文或模型，以及它给出的置信。</li><li><strong>人签</strong>：谁看过、改了什么、什么时候。</li></ol>
+<p>五环里最容易被省掉的是第二环与第五环：出处被当成「有原文就够了」，签字被当成流程负担。但恰恰是这两环决定了系统的可用性——第一环让结论可核对，第五环让结论可追责。</p>
+<p>第 6 章已经说过「没有回链的检索在医案场景等于零」，这里是同一条原则的延伸：<strong>没有出处的抽取，与模型幻觉在形式上无法区分。</strong>两者都表现为「一段看起来合理的文本」，区别只在于一个有据可查、一个没有。</p>
+<h3 id="五环各自的字段与失败模式">五环各自的字段与失败模式</h3>
+<p>五环不能只当口号，每一环都要落到字段，并且有明确的失败模式。</p></div></div>
+  <div class="slide-foot"><span>9 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、证据链的五个环节</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>环</th><th>字段</th><th>失败模式</th><th>检测办法</th></tr></thead><tbody><tr><td>原文 span</td><td><code>start</code>、<code>end</code>、<code>textHash</code></td><td>偏移错位、归一后未回映射</td><td>切回原文比对</td></tr><tr><td>出处</td><td><code>work</code>、<code>edition</code>、<code>chapter</code>、<code>seg</code></td><td>缺版本、条序与版本不匹配</td><td>四字段完整性检查</td></tr><tr><td>术语归一</td><td><code>termId</code>、<code>aliasOf</code>、<code>normVersion</code></td><td>归到同名异实、别名指向错</td><td>抽样看 termId 是否同类</td></tr><tr><td>依据</td><td><code>ruleId</code>／<code>passageId</code>／<code>modelId</code></td><td>引不到具体条目</td><td>反查依据表</td></tr><tr><td>人签</td><td><code>reviewer</code>、<code>action</code>、<code>timestamp</code></td><td>签了但没改、改而无记录</td><td>比对签署前后 diff</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>10 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、证据链的五个环节</div>
+                <div class="compact dense"><p>五环里，失败模式最隐蔽的是术语归一。归错了不会报错，只会让下游把两个不同的东西当成一个；而且错误发生在「看起来最技术」的一环，复核的人往往跳过。检测办法很土：按 <code>termId</code> 抽样，看同一 id 下的原文片段是不是同一个概念。若同一个 id 下既有「消渴」又有「糖尿病」，就归错了。</p>
+<p>人签这一环的失败模式也值得说。签署常常退化成「点一下通过」，没有任何判断。可行的补救是要求签署时至少做一件事：确认或修改一个字段。这个动作很小，但它把「通过」变成了「看过」。若系统允许批量通过，批量必须留痕，且批量通过的比例要能被统计——这个比例高，说明签署形同虚设。</p>
+<p>五环还要能被降级，而不是全有或全无。缺人签的记录可以进「待审」库，不能进「已确认」库；缺出处的记录可以展示，不能引用。降级规则要写死，且每一级对应一个使用场景。没有降级规则，系统只会在「全部可用」与「全部不可用」之间摇摆，而两种都不符合实际。</p>
+<h3 id="span-是证据的锚-不是装饰">span 是证据的锚，不是装饰</h3></div></div>
+  <div class="slide-foot"><span>11 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、证据链的五个环节</div>
+                <div class="compact"><p>五环里最基础的是原文 span，因为其他四环都挂在它上面：出处指向包含 span 的那一条，术语归一作用于 span 覆盖的字，依据解释 span 为什么被抽，人签确认 span 对不对。span 错了，后面全错。</p>
+<p>span 的常见错误有三种。第一种是偏移错位：文本经过清洗（去空格、全半角转换）后，偏移与原文对不上。修法是清洗时同步维护偏移映射，或者干脆在原文上标注、在派生文本上展示。第二种是跨条：一个实体横跨两条，span 落在两条之间，回链时指不到任何一条。修法是先分条再抽取，不允许跨条实体。第三种是重叠：两个实体共享部分字符，BIO 表达不了，span 存了两条但展示时叠在一起。修法是允许重叠但要显式记录，并在展示时合并显示。</p>
+<p>三种错误都可以用同一个检查发现：把 span 切回原文，看切出来的字符串是否等于记录的 <code>text</code>。这个检查成本极低，应当在每次抽取后跑一遍；跑不过的记录直接标 <code>quality=low</code>，不进已确认库。</p></div></div>
+  <div class="slide-foot"><span>12 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、证据链的五个环节</div>
+                <div class="compact"><p>还有一条：span 要存「归一前」的位置。若存归一后的位置，原文一改（换版本、补脱文），偏移全废；存归一前的位置，至少还能按原文重新定位。归一化的结果另存一份，两者用映射表连接——这与第 2 章的偏移表是同一套机制。</p></div></div>
+  <div class="slide-foot"><span>13 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、四类不该自动化的动作</div>
+                <div class="compact dense"><p>不是所有能算的东西都该自动出结论。四类动作，本课的立场是明确不自动化：</p>
+<p><strong>证型定论。</strong> 证型是判断，不是观测（第 4 章）。系统可以给候选与依据，不能给唯一结论。理由是标注一致性：两位医师自己都不一致的事，系统给一个确定答案，等于把分歧藏起来。</p>
+<p><strong>方药剂量。</strong> 剂量涉及体质、病程、兼证、配伍，且古今度量衡的换算本身有争议（第 7 章）。任何自动换算并给出克数的系统，都是在替医师做一次没有依据的换算。</p>
+<p><strong>配伍禁忌的放行。</strong> 禁忌是硬约束，属于第 8 章四层仲裁的第一层——只能拦，不能放。系统可以提示「未发现已知禁忌」，但不能输出「可以合用」，因为「未发现」是检索结果，不是安全性结论。</p>
+<p><strong>预后判断。</strong> 预后依赖病程观察与治疗反应，文本里通常没有这些信息。从一段病历推断预后，是用最薄的信息做最重的判断。</p>
+<p>这四类的共同点是：<strong>错了不可见</strong>。抽错一个症，医生一眼能看出来；判错一个证，若系统说得很像样，反而没人核。</p></div></div>
+  <div class="slide-foot"><span>14 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、四类不该自动化的动作</div>
+                <div class="compact dense"><p>「辅助」这个定位也常被用来放宽边界：既然是辅助，给个建议无妨。这个理由站不住。辅助的意思是「人可以不采纳」，而人能不能不采纳，取决于他有没有能力判断——如果系统输出的是一个他不熟悉的证型名、附着一堆他来不及核的依据，实际操作中他会采纳。所以边界的严格程度不取决于系统自称的定位，取决于使用场景里人的复核能力。教学场景可以宽，临床场景必须严，差别不在系统，在人。</p>
+<h3 id="一条可操作的判断框架">一条可操作的判断框架</h3>
+<p>四类动作不是凭直觉列的，背后有一个框架，可以推到别的动作上。框架有三个问题，按顺序问：</p>
+<p>第一个问题：这个动作错了，后果可不可逆。抽错一个症，改回来即可；判错一个证，可能已经写进病历、影响了一次处方。可逆性越低，越不该自动化。</p>
+<p>第二个问题：复核这个动作，成本有多高。若复核一次要读三条条文、比对两个版本，那么「让系统先做、人再核」实际上是把成本转移给了人，而不是省掉。复核成本高于自己做，自动化就没有意义。</p></div></div>
+  <div class="slide-foot"><span>15 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、四类不该自动化的动作</div>
+                <div class="compact"><p>第三个问题：做这个动作的人，有没有能力判断系统错没错。若使用者是专家，系统给候选，他能筛；若使用者是初学者或患者，系统给什么他就信什么，此时「辅助」等于「替代」。</p>
+<p>三个问题的答案组合起来，就是一条边界。四类动作的答案都落在「后果不可逆 + 复核成本高 + 使用者未必能判」这一角，所以明确不自动化。反过来，抽取症名落在「可逆 + 复核成本低 + 专家能一眼看出」这一角，所以可以自动化。</p>
+<p>框架还能用来处理第五类：方证对应的自动生成。它的后果不可逆（等于开方），复核成本高（要核条文与兼证），使用者未必能判（尤其是初学者）——三条都踩，所以与四类同列。之所以没写进那四类，是因为它不属于「抽取」的范畴，而是「推理」的范畴；但按框架判，结论一样。</p>
+<p>框架的用处不在于给出唯一答案，而在于让「放宽边界」这件事需要论证。任何一次放宽，都要回答这三个问题，并写下答案；写不出答案的放宽，就是默认把风险转给了使用者。</p></div></div>
+  <div class="slide-foot"><span>16 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、失败模式与降级</div>
+                <div class="compact"><p>一个只报告成功案例的系统不值得信任。可用的系统必须定义失败时的行为。</p>
+<p>三条降级规则：</p>
+<p><strong>抽不到就返回「未识别」，不许补全。</strong> 文本里没有舌象，就不能填一个「舌淡红」的默认值。默认值在数据表里看起来无害，在统计里会变成一个真实的观测，污染整批数据。宁可留空。</p>
+<p><strong>置信度外显。</strong> 每一档输出都要带来源标记（上一节的三档），而不是一个 0 到 1 的分数。分数会被人当成概率去用，而模型的 softmax 输出不是校准过的概率。</p>
+<p><strong>拒答是功能。</strong> 当输入超出语料覆盖（比如一份从未见过的文体、一段残缺的 OCR 文本），正确行为是拒绝并说明原因，而不是给一个看起来合理的答案。拒答率本身是一个应该被监控的指标——它上升，说明语料漂移了。</p></div></div>
+  <div class="slide-foot"><span>17 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、失败模式与降级</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>输入情形</th><th>系统行为</th><th>输出</th></tr></thead><tbody><tr><td>文本含明确症名</td><td>抽取</td><td>原文 span + 出处 + 档位「原文直述」</td></tr><tr><td>文本含异体字</td><td>归一后抽取</td><td>归一结果 + 原字形 + 档位同上</td></tr><tr><td>文本残缺／OCR 错字多</td><td>部分抽取 + 标记</td><td>已抽部分 + <code>quality=low</code></td></tr><tr><td>文本无相关实体</td><td>不输出</td><td>空 + 原因码，不填默认值</td></tr><tr><td>超出语料覆盖</td><td>拒答</td><td>原因 + 建议人工处理</td></tr></tbody></table></div>
+<h3 id="降级要分级-不能只有-正常-和-坏">降级要分级，不能只有「正常」和「坏」</h3>
+<p>上表里的 <code>quality=low</code> 是一个标记，但只有一个标记不够。实际系统至少要分四级，每级对应不同的下游处置：</p>
+<div class="table-wrap"><table><thead><tr><th>级别</th><th>触发条件</th><th>下游处置</th></tr></thead><tbody><tr><td>A 正常</td><td>span 可切回、出处四字段齐</td><td>可直接入库</td></tr><tr><td>B 待核</td><td>span 可切回、缺一处出处或人签</td><td>可展示，入库需签署</td></tr><tr><td>C 低质</td><td>span 偏移可疑、或文本残缺比例高</td><td>只作提示，不入库</td></tr><tr><td>D 拒答</td><td>超出语料、无法定位</td><td>不输出结论，只给原因</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>18 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、失败模式与降级</div>
+                <div class="compact dense"><p>四级的分界要写死，不能凭感觉。A 与 B 的界是「四字段是否齐」，B 与 C 的界是「span 能否切回」，C 与 D 的界是「有没有任何可用依据」。三条界都能脚本判，不依赖人的判断——这正是分级的价值：它把「这条能不能用」从一次主观评估变成一个可复算的判定。</p>
+<p>四级还要能统计。每周报一次各级的比例，比报一个总准确率有用：A 级比例下降、C/D 级比例上升，说明语料或模型在漂移，早于任何离线指标的变化。这个监控的成本很低，因为它只需要读日志。</p>
+<h3 id="拒答率为什么必须单独看">拒答率为什么必须单独看</h3>
+<p>拒答是合法输出，但拒答率不能混在准确率里。一个系统拒答一半、答的另一半全对，准确率是满分，覆盖率只有一半；若把拒答算作错误，准确率立刻掉到五成。两种算法都「对」，但含义完全不同，混着报会让读者无法判断。</p>
+<p>正确的报法是三个数一起：覆盖率（非拒答比例）、覆盖样本上的准确率、拒答原因分布。三个数一起看，才能回答「这个系统能覆盖多少、覆盖的部分准不准、不覆盖的是为什么」。</p></div></div>
+  <div class="slide-foot"><span>19 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、失败模式与降级</div>
+                <div class="compact"><p>拒答原因要能分类，至少四类：超出语料（这部书没谈这个）、超出文体（没见过这种写法）、文本质量（OCR 太差）、超出职责（不属于本系统该判的）。四类的处置完全不同：第一类扩语料，第二类扩训练数据，第三类退回重扫，第四类根本不该由系统处理。不分类，拒答率只是一个笼统的数，看不出该做什么。</p>
+<p>还要防一种坏倾向：为了降低拒答率而放宽判据。拒答率降下来，覆盖率上去，但错误率也跟着上去——而错误率往往不被同时监控。可行的约束是把「拒答率」与「错误证据率」绑在一起看：前者降、后者升，说明是在用错误换覆盖率。这一条要写进监控面板，而不是写在文档里。</p>
+<h3 id="两个失败实例">两个失败实例</h3></div></div>
+  <div class="slide-foot"><span>20 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、失败模式与降级</div>
+                <div class="compact"><p>第一个实例是 OCR 错字带来的性质变化。一份扫描件的「舌淡红」被识别成「舌淡江」，抽取器在症名表里找不到「淡江」，于是这一项被记为「未采集」。单看这一条，是小事；但若同批扫描件里这类错误集中出现，整批数据的舌象缺失率会异常升高，而报告里只会显示「舌象抽取率低」。定位到 OCR，需要一条从「抽取失败」到「原文图像」的回链——没有它，修法只能是把整批重扫一遍。这个实例说明：失败模式要能回溯到上游，否则修错地方。</p></div></div>
+  <div class="slide-foot"><span>21 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、失败模式与降级</div>
+                <div class="compact"><p>第二个实例是模板化病历的陷阱。住院病历常用模板，模板里的阴性症状是默认填好的（「无发热、无恶寒、无腹痛」）。抽取器把这些当成「现症阴性」抽出来，看起来完全正确——原文确实这么写。但模板默认值与医师实际询问是两件事：医师可能根本没问，模板自动带了「无」。这批数据若用于训练，模型会学到「大多数病人无恶寒」，而真实分布并非如此。识别这类问题的办法只有一个：看模板字段与实际填写是否可区分（字体、位置、修改痕迹），并在入库时标 <code>fromTemplate=true</code>。标了之后，统计时可以单列或剔除；不标，它会静默污染整个分布。</p>
+<p>两个实例的共同点是：错误不在抽取算法，在数据来源。抽取器忠实地抽了原文，原文本身有问题。这类错误无法靠改模型解决，只能靠「把来源信息带进来」——而这正是本章反复说的「记录比结果重要」的另一面。</p></div></div>
+  <div class="slide-foot"><span>22 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、责任、记录与合规</div>
+                <div class="compact dense"><p>最后一节回到章首的错位：这一章的底本讲的是数据合规，而合规恰好是 NLP 落地的最后一公里。</p>
+<p>抽取结果一旦入库，就是医疗数据。四件事随之而来：</p>
+<p><strong>审批。</strong> 超出日常诊疗与管理职责的数据使用要经申请与审批，最小必要是贯穿原则——能用汇总数据满足的，不提供个案；能用部分字段说明的，不给全字段。这条对 NLP 系统的设计要求很直接：抽取服务默认只返回必要字段，全文不落地。</p>
+<p><strong>脱敏。</strong> 直接标识符（姓名、证件号、病案号）删除或替换，准标识符（出生日期、就诊日期、住址）泛化。要注意的是「去标识化」与「匿名化」不是一回事：去标识化后的信息仍属个人信息，仍受相应规则约束；匿名化才不再属于个人信息。系统若声称「已匿名」，须能说明处理方式与不可复原性。</p>
+<p><strong>留痕。</strong> 每一次自动抽取的输出、人工修改、最终采纳，都要有记录。这不是为了追责某个人，是为了让错误可回溯——当一批数据出现系统性偏差时，能定位到是哪一版规则、哪一次模型更新引入的。</p></div></div>
+  <div class="slide-foot"><span>23 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、责任、记录与合规</div>
+                <div class="compact"><p><strong>版本。</strong> 术语表、规则库、模型都要有版本号，且与产出数据绑定。一条 2024 年抽出来的记录，用 2026 年的术语表去解释，可能得出不同结论；不记版本，这种差异无法解释。</p>
+<p>把这些做完，系统的定位才清楚：它不替医师判断，它让医师更快找到依据、更少抄写、更容易复核。<strong>能抽不能断</strong>不是能力的谦辞，是责任的边界——抽取错了可以改，判断错了要有人负责，而这个「人」只能是执业医师。</p>
+<p>记录该记什么，可以列成一张最小的清单：输入（原文或其哈希）、输出（抽取结果与档位）、依据（命中的条文、规则版本、模型版本）、人的动作（采纳／修改／驳回）、时间与操作者。五项缺一，事后就无法回答「这条数据是怎么来的」。这张清单看起来像运维细节，实际上是这一章全部论证的落点：前九章讲的是怎么把文本变成结构化数据，这一章讲的是——变成数据之后，它就不再是中性的字符串，而是一条需要有人署名的记录。</p>
+<h3 id="四件事的字段化">四件事的字段化</h3></div></div>
+  <div class="slide-foot"><span>24 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、责任、记录与合规</div>
+                <div class="compact dense"><p>审批、脱敏、留痕、版本，四件事各有一组最小字段，缺了就无法自证。</p>
+<p>审批：申请事由、数据范围、用途、期限、审批人、审批日期。六项里最容易缺的是「期限」——没有期限的审批等于永久授权，而数据用途会变。期限到了要复审，复审不是形式，它逼人重新回答「这个用途还需要吗」。</p>
+<p>脱敏：处理对象（哪些字段）、处理方法（删除／替换／泛化／哈希）、处理人、处理日期、不可复原性说明。最后一项最关键：若声称「已匿名」，必须能说清为什么不可复原。说不清，就只是「去标识化」，仍属个人信息，仍受约束。</p>
+<p>留痕：操作类型、操作对象、操作前后值、操作者、时间、理由。六项里「理由」最容易被省，而它恰恰是事后判断「这次修改对不对」的唯一线索。可以写得很短，但必须有。</p>
+<p>版本：术语表版本、规则库版本、模型版本、抽取程序版本。四个版本要能组合成一个快照 id，挂在每条输出上。没有快照 id，跨版本的数据无法比较，也无法回滚。</p></div></div>
+  <div class="slide-foot"><span>25 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、责任、记录与合规</div>
+                <div class="compact"><p>四组字段加起来不过二十来个，实现成本很低。它们之所以常被省略，不是因为难，而是因为开发期看不到收益——收益要到出问题时才显出来。可行的做法是把它们做成默认：字段不由开发者填，而由框架自动记录，开发者只在必要时补充理由。默认记录的成本接近零，漏记的成本很高。</p>
+<h3 id="责任链要能落到人">责任链要能落到人</h3>
+<p>「系统负责抽取，医师负责判断」这句话是对的，但它不是责任链，只是分工。责任链要能回答：这条数据出错时，找谁。</p>
+<p>一条可用的链有三段：抽取环节的责任人（对规则与模型的版本负责）、签署环节的责任人（对「看过并确认」负责）、使用环节的责任人（对「据此作出的决定」负责）。三段可以重合，但必须能被指认。链上每一段都要有记录，否则「找谁」这个问题无法回答。</p></div></div>
+  <div class="slide-foot"><span>26 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、责任、记录与合规</div>
+                <div class="compact"><p>三段里最容易被虚化的是第一段。规则是团队写的、模型是团队训的，出错时「团队负责」等于没人负责。可行的做法是给每个版本指定一个责任人，版本发布时签字；责任人对「这个版本的行为」负责，不对「使用者的决定」负责。这个区分很重要，否则没有人愿意承担抽取环节的责任。</p>
+<p>责任链还要与拒答配套。系统拒答时，责任在使用环节——使用者要么自己判，要么转交。系统若不给拒答、硬给一个猜测，责任就被悄悄转移到了抽取环节，而抽取环节并没有能力承担临床责任。这就是为什么拒答不是「功能缺失」，而是责任分配的一部分。</p>
+<p>落地时还有三个问题要提前答：这条输出进哪个库（决定档位门槛）、谁来看（决定解释深度）、错了谁改（决定留痕粒度）。三个问题的答案不同，同一套抽取结果可以有完全不同的形态。先答再建，比建完再补要省得多。</p></div></div>
+  <div class="slide-foot"><span>27 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、责任、记录与合规</div>
+                <div class="compact"><p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>28 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章的合规章节依据底本（《卫生信息管理》编码质量、数据审批、脱敏、科研数据管理）的类别与要求，<strong>具体条款、审批层级与时限须以现行法规与所在机构制度为准</strong>；本章不给条号，也不替代合规审查。</li><li>「四类不该自动化」是本课的工程立场，不是行业规范；不同场景（教学、科研、辅助）边界可以不同，但每一处放宽都应有书面依据。</li><li>三档来源标记的划分是本仓约定；实现上可以与置信度并存，但不可用置信度替代档位——两者含义不同。</li><li>本章不涉及任何具体诊疗判断；所引文本只用于说明抽取与推断的边界。</li></ul>
+<p><strong>免责声明：</strong> 本章为系统边界与合规的讨论，不构成诊断、辨证或治疗建议；一切临床判断须由执业中医师依现行规范作出，系统输出不得作为诊疗依据。</p></div></div>
+  <div class="slide-foot"><span>29 / 30</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>30 / 30</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

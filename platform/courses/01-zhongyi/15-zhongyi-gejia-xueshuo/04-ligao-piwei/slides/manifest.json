@@ -1,36 +1,86 @@
 {
   "chapter": "04-ligao-piwei",
-  "slideCount": 6,
-  "segmentCount": 6,
+  "slideCount": 16,
+  "segmentCount": 10,
   "slides": [
     {
       "n": 1,
       "segment": 1,
-      "chars": 17
+      "chars": 32
     },
     {
       "n": 2,
       "segment": 2,
-      "chars": 52
+      "chars": 23
     },
     {
       "n": 3,
       "segment": 3,
-      "chars": 70
+      "chars": 176
     },
     {
       "n": 4,
       "segment": 4,
-      "chars": 64
+      "chars": 159
     },
     {
       "n": 5,
       "segment": 5,
-      "chars": 128
+      "chars": 317
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 120
+    },
+    {
+      "n": 7,
       "segment": 6,
+      "chars": 341
+    },
+    {
+      "n": 8,
+      "segment": 6,
+      "chars": 253
+    },
+    {
+      "n": 9,
+      "segment": 7,
+      "chars": 350
+    },
+    {
+      "n": 10,
+      "segment": 7,
+      "chars": 384
+    },
+    {
+      "n": 11,
+      "segment": 7,
+      "chars": 364
+    },
+    {
+      "n": 12,
+      "segment": 7,
+      "chars": 267
+    },
+    {
+      "n": 13,
+      "segment": 8,
+      "chars": 274
+    },
+    {
+      "n": 14,
+      "segment": 9,
+      "chars": 501
+    },
+    {
+      "n": 15,
+      "segment": 9,
+      "chars": 133
+    },
+    {
+      "n": 16,
+      "segment": 10,
       "chars": 52
     }
   ]

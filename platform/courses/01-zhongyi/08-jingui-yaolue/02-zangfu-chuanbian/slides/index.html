@@ -60,80 +60,72 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <div id="deck">
 <section class="slide" data-i="0">
   <div class="slide-inner"><h1 class="big">第 2 章 · 十七句话，把「治病」改成「预判」</h1></div>
-  <div class="slide-foot"><span>1 / 25</span><span>title</span></div>
+  <div class="slide-foot"><span>1 / 33</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
   <div class="slide-inner"><blockquote class="motto">「见肝之病，知肝传脾，当先实脾」，又补一句边界——「四季脾旺不受邪，即勿补之」。——《金匮要略·脏腑经络先后病脉证第一》第 1 条（外源·笈成·金匮要略方论 第1篇·第1条）</blockquote></div>
-  <div class="slide-foot"><span>2 / 25</span><span>motto</span></div>
+  <div class="slide-foot"><span>2 / 33</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
   <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">「治未病」被背成一句口号，于是它既不改变诊病的顺序，也不改变下手的时机。第 1 篇 17 条一条方都没有，却交出了三样能执行的东西：一张传变图、一套病因分轴、一组望闻判据。把这三样还原成可计算的结构，才看得出「上工」与「中工」差在哪一步——不在用药，在<strong>用药之前的那次预判</strong>。中工并非不会治肝，1.1 说他「见肝之病，不解实脾，惟治肝也」，差的就是这一步。</p></div>
-  <div class="slide-foot"><span>3 / 25</span><span>problem</span></div>
+  <div class="slide-foot"><span>3 / 33</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
   <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（本篇无方，教材多作绪论带过，跳过不影响考试；不做成可计算结构，就只剩背诵）+ 知识积累（17 条 × 判据/分类/治则三层 = 后面 21 篇每逢「先治后治」都能回查的一张底表）</p></div>
-  <div class="slide-foot"><span>4 / 25</span><span>roots</span></div>
+  <div class="slide-foot"><span>4 / 33</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">这一篇为什么一条方都没有</div>
-                <div class="compact dense"><p>实测形制（<code>node code/main.js</code> 第一段）：</p>
-<div class="table-wrap"><table><thead><tr><th>量</th><th>值</th><th>怎么算的</th></tr></thead><tbody><tr><td>条</td><td>17</td><td><code>articles.length</code></td></tr><tr><td>方</td><td>0</td><td><code>formulas[]</code> 全为空</td></tr><tr><td>字</td><td>1546</td><td>源页 <code>chars</code>，与 17 条简文重算字数相同</td></tr><tr><td>问曰起</td><td>8</td><td><code>^问曰</code></td></tr><tr><td>师曰起</td><td>6</td><td><code>^师曰</code></td></tr><tr><td>直陈起</td><td>3</td><td>其余（1.2、1.15、1.17）</td></tr></tbody></table></div>
-<p>17 条 = 8 + 6 + 3，三种句式刚好把全篇分完，没有一条落在缝里。这个分布本身就是提示：<strong>这是一篇「问答体」的方法论，不是病案集</strong>。八问八答里，问的人问的都是「何谓也」——概念怎么界定；答的人给的都是判据与次序。方要等到第 2 篇痉湿暍才出现。</p>
-<p>把本篇当绪论跳过，代价是后面每一处「先治」「急当」「不治」都失去依据：1.14 的急当救里、1.15 的先治卒病、1.16 的所得则愈，全部长在这一篇的判据上。</p></div></div>
-  <div class="slide-foot"><span>5 / 25</span><span>body</span></div>
-</section>
-<section class="slide" data-i="5">
   <div class="slide-inner"><div class="kicker">核心概念</div>
                 <div class="compact"><h3 id="一-传变不是联想-是一张能算的图">一、传变不是联想，是一张能算的图</h3>
 <p>1.1 只明说了一条边：「见肝之病，知肝传脾」。但这一条的后半段自己把整圈走完了——「脾能伤肾，肾气微弱则水不行，水不行则心火气盛，心火气盛则伤肺，肺被伤则金气不行，金气不行则肝气盛」。五个分句，正好是五行相克的五次推进。</p>
 <p>所以本课的传变图不是抄来的，是<strong>推出来的</strong>：先写五行配属与相克表（木克土、土克水、水克火、火克金、金克木），从肝起手按克序走，走到第五步必须回到肝。代码里 <code>chuanbian()</code> 用 <code>closes</code> 与 <code>unique</code> 两个自检位守住这件事——克序表若写错一个字，链条会提前重复或合不拢，测试立刻红，而不是安静地画出一张错图。</p>
 <p>推出来的结果与原文逐边对得上，5 条边 5 条印证：</p></div></div>
-  <div class="slide-foot"><span>6 / 25</span><span>concept</span></div>
+  <div class="slide-foot"><span>5 / 33</span><span>concept</span></div>
 </section>
-<section class="slide" data-i="6">
+<section class="slide" data-i="5">
   <div class="slide-inner"><div class="kicker">核心概念</div>
                 <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>边</th><th>克</th><th>1.1 原文印证</th></tr></thead><tbody><tr><td>肝 → 脾</td><td>木克土</td><td>「知肝传脾」</td></tr><tr><td>脾 → 肾</td><td>土克水</td><td>「脾能伤肾」</td></tr><tr><td>肾 → 心</td><td>水克火</td><td>「水不行则心火气盛」</td></tr><tr><td>心 → 肺</td><td>火克金</td><td>「心火气盛则伤肺」</td></tr><tr><td>肺 → 肝</td><td>金克木</td><td>「金气不行则肝气盛」</td></tr></tbody></table></div>
 <p>链：肝 → 脾 → 肾 → 心 → 肺 → 肝，闭环成立，五藏互异。<strong>本篇是全库唯一能拿一条原文把整圈克序验证完的地方</strong>——这也是它值得单独成章的理由。</p>
 <p>注意这条链的读法：它说的是「病会往哪走」，不是「病一定会走到那」。1.1 的处置正是在第二步就把它截住——「当先实脾」。</p>
 <h3 id="二-治未病有三个出口-不是一个">二、治未病有三个出口，不是一个</h3>
 <p>「当先实脾」只被记住，于是「治未病 = 提前补脾」成了通例。原文其实给了三个互斥出口，代码 <code>zhiweibing()</code> 三个分支都在：</p></div></div>
-  <div class="slide-foot"><span>7 / 25</span><span>concept</span></div>
+  <div class="slide-foot"><span>6 / 33</span><span>concept</span></div>
 </section>
-<section class="slide" data-i="7">
+<section class="slide" data-i="6">
   <div class="slide-inner"><div class="kicker">核心概念</div>
                 <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>条件</th><th>出手</th><th>依据（均出自 1.1）</th></tr></thead><tbody><tr><td>肝虚，脾未当旺</td><td>实脾</td><td>「知肝传脾，当先实脾」</td></tr><tr><td>肝虚，但脾当旺（四季/长夏）</td><td><strong>勿补</strong></td><td>「四季脾旺不受邪，即勿补之」</td></tr><tr><td>肝实</td><td><strong>不补</strong></td><td>「肝虚则用此法，实则不在用之」</td></tr></tbody></table></div>
 <p>第二个出口最容易被抹掉：旺时不受邪，此时补脾是无的放矢，补了反而助邪。第三个出口更关键——「虚虚实实，补不足，损有余」这句话在 1.1 末尾，它把「实脾」这条路限定给虚证。<strong>一条治则带着自己的失效条件，才算治则；不带条件的治则只是口号。</strong></p>
 <p>代码里非肝起手时引「余脏准此」而不引肝的例句：例句是举例，通则是通则，两者不能互相顶替。</p>
 <h3 id="三-三因按途径分-五邪按性质分">三、三因按途径分，五邪按性质分</h3>
 <p>1.2 的「千般疢难，不越三条」是本篇第二个分类器。三类 9 个举项：</p></div></div>
-  <div class="slide-foot"><span>8 / 25</span><span>concept</span></div>
+  <div class="slide-foot"><span>7 / 33</span><span>concept</span></div>
 </section>
-<section class="slide" data-i="8">
+<section class="slide" data-i="7">
   <div class="slide-inner"><div class="kicker">核心概念</div>
                 <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>序</th><th>类</th><th>原文</th><th>举项</th><th>病位</th></tr></thead><tbody><tr><td>1</td><td>内所因</td><td>经络受邪，入脏腑</td><td>2</td><td>脏腑</td></tr><tr><td>2</td><td>外皮肤所中</td><td>四肢九窍，血脉相传，壅塞不通</td><td>4</td><td>四肢九窍血脉</td></tr><tr><td>3</td><td>房室、金刃、虫兽所伤</td><td>房室、金刃、虫兽所伤</td><td>3</td><td>非六淫，人事与外伤</td></tr></tbody></table></div>
 <p>轴是<strong>受邪途径与部位</strong>，不是邪名。所以拿「风」去这张表里查，查不到——这不是表漏了，是问错了轴。代码 <code>classifyCause('风')</code> 返回 <code>null</code>，并把这条写成断言：<strong>一个分类器的边界，就体现在它拒绝回答什么。</strong></p>
 <p>1.13 另起一套：「五邪中人，各有法度」。这里藏着两串「五」——前半「清邪居上，浊邪居下，大邪中表，小邪中里」再加以「从口入者，宿食也」一种，是按部位列的五邪；后半「风中于前，寒中于暮，湿伤于下，雾伤于上」与「食伤脾胃」，是按邪性列的五法度。两串都是五，但同名者 0——交集是算出来的（<code>wuxie().paired === 0</code>），不是眼睛数的。</p></div></div>
-  <div class="slide-foot"><span>9 / 25</span><span>concept</span></div>
+  <div class="slide-foot"><span>8 / 33</span><span>concept</span></div>
 </section>
-<section class="slide" data-i="9">
+<section class="slide" data-i="8">
   <div class="slide-inner"><div class="kicker">核心概念</div>
                 <div class="compact dense"><p><strong>两套分类并列而不互译，这是本篇的方法论特征</strong>：三因回答「病从哪条路进来」，五邪回答「进来的是什么样的邪」，1.13 末尾还补一句「极寒伤经，极热伤络」把寒热另立一维。谁想把它们压成一张表，就会丢掉其中一半的信息。</p>
 <h3 id="四-望闻判据-21-条里-7-条写死了预后">四、望闻判据：21 条里 7 条写死了预后</h3>
 <p>1.3–1.6 是全篇唯一可以直接当查询表用的部分。实测 21 条：色 11、声 3、息 7（1.5 三条 + 1.6 四条）。</p>
 <p>色（1.3，11 条）：</p>
 <div class="table-wrap"><table><thead><tr><th>所见</th><th>读作</th><th>预后</th></tr></thead><tbody><tr><td>鼻头色青</td><td>腹中痛；苦冷者死</td><td>死</td></tr><tr><td>鼻头色微黑</td><td>有水气</td><td>—</td></tr><tr><td>色黄者，胸上有寒</td><td>胸上有寒</td><td>—</td></tr><tr><td>色白者，亡血也</td><td>亡血</td><td>—</td></tr><tr><td>设微赤非时者死</td><td>面色微赤而非当令之时</td><td>死</td></tr><tr><td>其目正圆者痉，不治</td><td>两目直视圆睁，属痉</td><td>不治</td></tr><tr><td>色青为痛</td><td>痛</td><td>—</td></tr><tr><td>色黑为劳</td><td>劳</td><td>—</td></tr><tr><td>色赤为风</td><td>风</td><td>—</td></tr><tr><td>色黄者便难</td><td>便难</td><td>—</td></tr><tr><td>色鲜明者有留饮</td><td>有留饮</td><td>—</td></tr></tbody></table></div></div></div>
-  <div class="slide-foot"><span>10 / 25</span><span>concept</span></div>
+  <div class="slide-foot"><span>9 / 33</span><span>concept</span></div>
 </section>
-<section class="slide" data-i="10">
+<section class="slide" data-i="9">
   <div class="slide-inner"><div class="kicker">核心概念</div>
                 <div class="compact dense"><p>声（1.4，3 条）：语声寂然、喜惊呼者，骨节间病；语声喑喑然不澈者，心膈间病；语声啾啾然细而长者，头中病。</p>
 <p>息（1.5–1.6，7 条）：息摇肩者心中坚；息引胸中上气者咳；息张口短气者肺痿唾沫；吸而微数病在中焦（实者下之即愈，虚者不治）；在上焦者其吸促（难治）；在下焦者其吸远（难治）；呼吸动摇振振者不治。</p>
 <p>预后词的分布是全表最硬的信息：<strong>死 2 · 不治 3 · 难治 2，共 7 条；余 14 条只给定位、不给预后</strong>。而在篇一级统计里，含「死」字的条是 4 条（1.2、1.3、1.11、1.12），含「不治」的是 2 条（1.3、1.6）——<strong>条级与判据级不是同一个口径</strong>，报数时必须说清数的是条还是判据，这是本课反复要练的一件事。</p>
 <p>表里有一处不能合并：色黄出现两次，一读「胸上有寒」，一读「便难」。前者在鼻头局部的上下文里，后者在面部总色的列举里。合并成一行会好看，但会丢原文的分层。<strong>表宁可多一行，不可少一层。</strong></p>
 <h3 id="五-治则先后-先治的未必是标">五、治则先后：先治的未必是标</h3></div></div>
-  <div class="slide-foot"><span>11 / 25</span><span>concept</span></div>
+  <div class="slide-foot"><span>10 / 33</span><span>concept</span></div>
 </section>
-<section class="slide" data-i="11">
+<section class="slide" data-i="10">
   <div class="slide-inner"><div class="kicker">核心概念</div>
                 <div class="compact dense"><p>1.14 与 1.15 给的是次序，不是方。</p>
 <ul><li>1.14：下利清谷不止而身疼痛，「急当救里」；待「清便自调」而身痛仍在，「急当救表」。</li><li>1.15：「病痼疾加以卒病，当先治其卒病，后乃治其痼疾也。」</li></ul>
@@ -141,15 +133,85 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <p>四证并见时的实测次序：里急（本）→ 卒病（标）→ 表证（标）→ 痼疾（本）。</p>
 <p>还有一处原文没给答案：若「痼疾 + 卒病 + 里急」三者并见，1.14 说先救里，1.15 说先治卒病，两条撞车而原文无判据。本课把二者并列 <code>rank 0</code>，不替原文裁决——<strong>遇到原文不判的地方，标注「未定」比编一条规则诚实。</strong></p>
 <h3 id="六-所喜所恶与随所得而攻">六、所喜所恶与随所得而攻</h3></div></div>
-  <div class="slide-foot"><span>12 / 25</span><span>concept</span></div>
+  <div class="slide-foot"><span>11 / 33</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><p>1.16 给的是判据而非对照表：「五脏病各有所得者愈」，「各随其所不喜者为病」，以及一句很像临床意外的观察——「病者素不应食，而反暴思之，必发热也」。原文没有逐藏列出喜恶，本章因此<strong>不补那张表</strong>：补了就是替原文说话。</p>
+<p>1.17 补的是方向：「夫诸病在脏，欲攻之，当随其所得而攻之」，例子只给了一个——「如渴者与猪苓汤」。渴是邪与水结之象，攻其水则热无所附。<strong>这是全篇唯一一次出现方名，而这个方并不属于本篇</strong>：它被引来示范「随其所得而攻之」这句规则，不是本篇的方证。统计方数时它当然不计入 0 之外——篇 1 的方数仍是 0。</p>
+<h3 id="七-同一观察项的三个落点-判据-分类-预后">七、同一观察项的三个落点：判据、分类、预后</h3>
+<p>望闻判据之所以难用，不在于记不住那些对应，而在于同一句观察可以落进三种不同的格子，落错格子，后面的动作全错。</p>
+<p>第一个落点是<strong>判据</strong>：某个所见指向某个病机，动作是「据此辨别」。色青为痛、色黑为劳，都是这一层——它们只解决「这是什么」，不解「能不能治」。</p></div></div>
+  <div class="slide-foot"><span>12 / 33</span><span>concept</span></div>
 </section>
 <section class="slide" data-i="12">
   <div class="slide-inner"><div class="kicker">核心概念</div>
-                <div class="compact"><p>1.16 给的是判据而非对照表：「五脏病各有所得者愈」，「各随其所不喜者为病」，以及一句很像临床意外的观察——「病者素不应食，而反暴思之，必发热也」。原文没有逐藏列出喜恶，本章因此<strong>不补那张表</strong>：补了就是替原文说话。</p>
-<p>1.17 补的是方向：「夫诸病在脏，欲攻之，当随其所得而攻之」，例子只给了一个——「如渴者与猪苓汤」。渴是邪与水结之象，攻其水则热无所附。<strong>这是全篇唯一一次出现方名，而这个方并不属于本篇</strong>：它被引来示范「随其所得而攻之」这句规则，不是本篇的方证。统计方数时它当然不计入 0 之外——篇 1 的方数仍是 0。</p></div></div>
-  <div class="slide-foot"><span>13 / 25</span><span>concept</span></div>
+                <div class="compact dense"><p>第二个落点是<strong>分类</strong>：某个所见把病人分进某一类，动作是「据此分路」。鼻头色微黑读作有水气，就是把人分进水气一类，后面才谈得上怎么治。</p>
+<p>第三个落点是<strong>预后</strong>：某个所见直接判能不能治，动作是「据此决定治不治」。苦冷者死、目正圆者不治，都在这一层。</p>
+<p>三种落点的区别在于<strong>它后面接什么动作</strong>。判据后面接辨病，分类后面接分路，预后后面接处置决策。原文没有把这些词标出来，读者要靠句式分辨：出现「死」「不治」「难治」的是预后；出现「有水气」「亡血」「有留饮」的是分类；出现「为痛」「为劳」「为风」的是判据。</p>
+<p>一个常见的错法是拿预后条去当判据用：把「苦冷者死」读成「腹中痛要温阳」，于是把一条判死的条目变成了一张处方依据。<strong>判死的条文不产出治法</strong>，它产出的是「不要在这条路上继续投入」的决定。混淆这两件事，是读金匮最贵的一种错，因为它把停止信号读成了开始信号。</p>
+<h3 id="八-传变图只给了克序-缺的两条要标出来">八、传变图只给了克序，缺的两条要标出来</h3></div></div>
+  <div class="slide-foot"><span>13 / 33</span><span>concept</span></div>
 </section>
 <section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p>本篇推出的闭环是相克的一条环：肝传脾、脾传肾、肾传心、心传肺、肺传肝。这条环能算、能验、能闭环，所以它是可靠的。</p>
+<p>但五行关系不止相克一种。<strong>相生</strong>（母子）与<strong>乘侮</strong>（太过不及所致的反向克制）在本书的这一篇里没有展开，原文只把克序写完就收住了。读法上必须把这一点标出来，理由有三：</p>
+<p>其一，只有克序会被读成「病只会往一个方向走」，而临床上病既可以顺传也可以逆传，逆传的判据不在本篇。其二，克序是「脏与脏」的关系，而乘侮需要先有虚实判断作前提，本篇的虚实判断只到「肝虚则用此法」这一句，不足以支撑乘侮的推演。其三，一旦读者自行补上相生与乘侮，闭环就变成了一张「什么都能推」的图——<strong>能推出一切的图，等于什么都推不出来。</strong></p></div></div>
+  <div class="slide-foot"><span>14 / 33</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><p>所以本课的处理是：把克序做成可算的闭环并逐边对原文，把相生与乘侮标为「本篇未给」，不补图、不推演。这不是保守，而是让读者清楚知道自己手里有什么、缺什么。缺的那两条，要到后面讲虚劳、讲水气、讲妇人病时才陆续有材料，届时再补。</p>
+<h3 id="九-与伤寒的鉴别-两套时钟">九、与伤寒的鉴别：两套时钟</h3>
+<p>伤寒讲传经，金匮讲传脏。这两件事常被当成同一件事的两种说法，其实它们的时钟不一样。</p>
+<p>传经的时钟是<strong>日程</strong>：一日太阳、二日阳明，按日推进，判据是「第几日见什么脉什么证」。传脏的时钟是<strong>关系</strong>：肝病传脾，推进的动力是脏与脏之间的克制关系，不是日子。所以同样一句「病在进展」，在伤寒里问的是「到第几天了」，在金匮里问的是「克到哪一脏了」。</p>
+<p>两套时钟混用会出两个错。第一个错是把传脏读成按日推进，于是拿「几日」去套「传脾」，套不上就以为原文有脱简。第二个错是把传经读成按关系推进，于是拿五行去推六经的次序，推出来的次序与原文不合，又反过来怀疑原文。</p></div></div>
+  <div class="slide-foot"><span>15 / 33</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p>正确的用法是各用各的：判急慢性、判阶段用传经；判病位转移、判「先实哪里」用传脏。两套时钟同时可用时，先看有没有「急当」这类字眼——有，说明时间压力在先，按传经判；没有，按传脏判转移方向。</p>
+<h3 id="十-分类器的三种用法与一条禁忌">十、分类器的三种用法与一条禁忌</h3>
+<p>本篇给了两个分类器（三因、五邪），加上一个治则次序，合起来是三种用法。</p>
+<p><strong>用法一：用于定位。</strong> 病人来了，先问「从哪条路进来的」——经络入脏腑、皮肤中四肢九窍、还是房室金刃虫兽。这一步决定后面查哪一篇。</p>
+<p><strong>用法二：用于排除。</strong> 分类器最强的功能是排除。一个症状若在三条路上都讲得通，说明分类器在这里没有分辨力，要换一个轴（比如改用五邪的性质轴）再问一次。</p>
+<p><strong>用法三：用于交接。</strong> 分类结果是可以写进病历的公共语言：「内所因，入脏腑」这六个字，换一个医生也能接着往下做。这是分类器在团队协作里的价值。</p></div></div>
+  <div class="slide-foot"><span>16 / 33</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p><strong>一条禁忌：不同轴的分类结果不能相乘。</strong> 三因按途径分，五邪按性质分，两者并列而不互译。硬把「内所因」与「风」交叉成一张表，会得出「内风」「外风」这类看似整齐、实则两边都不对应的格子。原文把两套并列摆着，就是在说：<strong>它们是两个问题，不是一个问题的两个维度。</strong></p>
+<h3 id="十一-治则先后撞车时的三种处理-合成案例">十一、治则先后撞车时的三种处理（合成案例）</h3>
+<p>次序规则一旦超过两条，就会撞车。本篇已经露出一处撞车（里急与卒病谁先），处理办法是并列不裁。把这类撞车归一下类，只有三种，处置各不相同。</p>
+<p><strong>第一种：判据齐全，结论冲突。</strong> 两条规则各自的判据都在，但指向相反。这类只能并列，标注「原文未定」，等读者按具体情形取舍——本课对里急与卒病的处理就是这一类。</p>
+<p><strong>第二种：判据不齐，其中一条是通则。</strong> 一条是通则（余脏准此），一条是举例。这类以通则为主，例子只作印证，不能反过来用举例去否定通则。</p></div></div>
+  <div class="slide-foot"><span>17 / 33</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p><strong>第三种：判据不齐，两条都是举例。</strong> 这类最危险，因为两条都没有覆盖全部情形，却都长得像规则。处置是都不当规则用，只当「已知的两个样本」，遇到第三种情形时明确说「样本外」。</p>
+<p>以下三例均为<strong>合成</strong>，只演示次序判断怎么走，不对应真实病例，也不构成诊疗依据。</p>
+<p><strong>案例一（合成）</strong>：素有久病，近日又感外邪，同时下利清谷。三条线索同时在场。按本篇次序，先判有没有「里急」——下利清谷不止，属里急，先救里；里和之后再处理外感；久病放最后。<strong>这一步的关键不是记住了顺序，而是记住了「先判有没有里急」。</strong></p>
+<p><strong>案例二（合成）</strong>：久病之人，近日症状加重，但无下利、无新感，只是原有症状变密。此时「卒病」不成立——加重不等于新病。误判成卒病，会把治疗方向从「守」改成「攻」，代价很大。</p></div></div>
+  <div class="slide-foot"><span>18 / 33</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact dense"><p><strong>案例三（合成）</strong>：外感与久病并见，但外感已见汗出而热不退。此时外感这一路已不是「当先治」的单纯表证，而要重新判它在哪一层。次序规则只解决「谁先」，不解决「这一路现在是什么」——<strong>次序是第二步，辨病永远是第一步。</strong></p>
+<h3 id="十二-这一篇在全书里的三处回查点">十二、这一篇在全书里的三处回查点</h3>
+<p>把本篇当绪论跳过，会在后面三处立刻卡住。</p>
+<p>第一处是<strong>水气与痰饮</strong>。那两篇反复出现「先治其水」类的次序判断，判断依据就是本篇的「随其所得而攻之」——攻其所得，不是攻其所属。没有这一句，读者会按症状所在部位去攻，而不是按邪之所附去攻。</p>
+<p>第二处是<strong>虚劳</strong>。虚劳篇的补法有明确的失效条件（什么时候不补），这正是本篇「四季脾旺不受邪，即勿补之」的同一条逻辑：<strong>补法要带「什么时候不补」。</strong> 不读本篇，虚劳篇的补法会被读成「虚就补」。</p>
+<p>第三处是<strong>妇人病</strong>。妇人三篇里「先治其卒病」出现得极频繁——妊娠与时病并见时，先治哪一个，全按本篇的次序规则走。这一处的判断错一次，代价是两命。</p></div></div>
+  <div class="slide-foot"><span>19 / 33</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">核心概念</div>
+                <div class="compact"><p>三处回查点合起来说明一件事：这一篇十七句话不是引言，是索引。<strong>它不提供方，它提供的是后面二十一篇在需要做次序决定时回去查的那张底表。</strong> 底表若不牢，后面每一处「急当」「当先」都变成凭感觉。</p></div></div>
+  <div class="slide-foot"><span>20 / 33</span><span>concept</span></div>
+</section>
+<section class="slide" data-i="20">
   <div class="slide-inner"><div class="kicker">BUILD IT · 从零实现</div>
                 <div class="compact dense"><div class="codeblock"><div class="codeblock-lang">js</div><pre><code class="lang-js">// code/main.js
 chuanbian()      // 五藏传变：由 KE 表推出 5 条边，逐边回源找印证
@@ -164,79 +226,89 @@ verifyQuotes()   // 47 处引文逐条回源比对</code></pre></div>
 <p>运行：</p>
 <div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node code/main.js
 node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>14 / 25</span><span>build</span></div>
+  <div class="slide-foot"><span>21 / 33</span><span>build</span></div>
 </section>
-<section class="slide" data-i="14">
+<section class="slide" data-i="21">
   <div class="slide-inner"><div class="kicker">BUILD IT · 从零实现</div>
-                <div class="compact"><p>实测输出：条 17 · 方 0 · 1546 字；问曰 8 / 师曰 6 / 直陈 3；传变 5 边闭环、5 条印证；三因 3 类 9 举项；五邪 5 名 / 5 法度、同名 0；判据 21 条（色 11 / 声 3 / 息 7），预后 死 2 / 不治 3 / 难治 2；引文核验 47 处、违反 0。</p></div></div>
-  <div class="slide-foot"><span>15 / 25</span><span>build</span></div>
-</section>
-<section class="slide" data-i="15">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node code/main.js | tail -5     # 引文核验 47 处 · 违反 0
+                <div class="compact"><p>实测输出：条 17 · 方 0 · 1546 字；问曰 8 / 师曰 6 / 直陈 3；传变 5 边闭环、5 条印证；三因 3 类 9 举项；五邪 5 名 / 5 法度、同名 0；判据 21 条（色 11 / 声 3 / 息 7），预后 死 2 / 不治 3 / 难治 2；引文核验 47 处、违反 0。</p>
+<h3 id="验证">验证</h3>
+<div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">node code/main.js | tail -5     # 引文核验 47 处 · 违反 0
 node --test code/main.test.js   # 19 项断言</code></pre></div>
 <p>断言全部来自真实计算，没有硬写期望值再让代码去凑：条数从 <code>articles.length</code> 来，传变边从 <code>KE</code> 表推，预后词从 21 条判据里数，引文从源条 <code>includes()</code> 里验。<strong>若把 <code>底本.json</code> 篇 1 的某条改了字，<code>verifyQuotes()</code> 会立刻炸——这是本课唯一真正的护栏。</strong></p></div></div>
-  <div class="slide-foot"><span>16 / 25</span><span>verify</span></div>
+  <div class="slide-foot"><span>22 / 33</span><span>build</span></div>
 </section>
-<section class="slide" data-i="16">
+<section class="slide" data-i="22">
   <div class="slide-inner"><div class="kicker">代价与边界</div>
                 <div class="compact"><ul><li><strong>不是校勘本。</strong> 引文只保证「等于笈成留档页面的字」，不宣称等于宋本原文；1.3 有异文「一云腹中冷，苦痛者死」，本课按正文取「苦冷者死」，异文存于源数据 <code>notes</code>。</li><li><strong>传变图是推演，不是原文图。</strong> 五条边里只有「肝→脾」是明说的，其余四条是从 1.1 后半段逐句抽出的；把它们排成一圈是本章的整理，原文没有画这张图。五行配属中「肝—青—春」由 1.7 坐实，其余四组按同一框架补全，属框架补全而非原文枚举。</li><li><strong>五行配属不等于辨证结论。</strong> 现实的传变有乘侮、有直中、有伏气，本篇这一条只给了最简的克序模型；把它当诊断算法用，会漏掉一半病人。</li><li><strong>判据表的「读作」是白话归纳。</strong> 原文是「色白者，亡血也」六个字，本课的「亡血」是摘字，不是解释；「面色微赤而非当令之时」是本课补的读法，原文只有「设微赤非时者死」。</li><li>**三因、五邪、四类划分都是整理。</li></ul></div></div>
-  <div class="slide-foot"><span>17 / 25</span><span>boundary</span></div>
+  <div class="slide-foot"><span>23 / 33</span><span>boundary</span></div>
 </section>
-<section class="slide" data-i="17">
+<section class="slide" data-i="23">
   <div class="slide-inner"><div class="kicker">代价与边界</div>
                 <div class="compact"><p>** 三因之名（内所因/外皮肤所中/不内外因）中，「不内外因」是后世对第三类的叫法，1.2 原文只列「房室、金刃、虫兽所伤」。</p>
 <ul><li><strong>治则阶梯里的 rank 是本章归纳。</strong> 原文只给了 1.14 与 1.15 两个场景，四证并见的排序与并列规则是推的，遇原文不判处已标注。</li><li><strong>不能据本章处方。</strong> 本篇 0 方，唯一出现的猪苓汤是 1.17 的举例；剂量、煎服、禁忌须回原书与药典，由执业医师判断。</li></ul>
 <blockquote><p><strong>免责声明：</strong> 本章条文引自外源 <code>standards/jingui/底本.json</code>（来源与 sha256 见该目录 README），本学科无教材底本。文中的传变图、分类表与治则阶梯均为文本结构整理，<strong>不构成诊疗依据</strong>，不可据以自行用药。</p></blockquote></div></div>
-  <div class="slide-foot"><span>18 / 25</span><span>boundary</span></div>
+  <div class="slide-foot"><span>24 / 33</span><span>boundary</span></div>
 </section>
-<section class="slide" data-i="18">
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">考核项</div>
+                <div class="compact"><h3 id="练习">练习</h3>
+<ol><li>1.1 说「四季脾旺不受邪，即勿补之」。若病人肝虚而正值长夏，<code>zhiweibing()</code> 返回哪个分支？这个分支为什么必须存在，否则「治未病」会退化成什么？</li><li>三因表查不到「风」，五邪表查得到。这个「查不到」说明了三因的分类轴是什么？举一个能查到的邪名。</li><li>1.14 先救里、1.15 先治卒病，两条在「痼疾+卒病+里急」并见时相撞。本章为什么选择并列而不排先后？</li><li>篇级「含死不治的条」是 4 条与 2 条，判据级是 2 条与 3 条。两个数都对，差别在哪？报数时该怎么说？</li><li>1.17 出现猪苓汤，而本篇方数为 0。这两件事如何同时成立？</li></ol>
+<h3 id="进阶思考">进阶思考</h3></div></div>
+  <div class="slide-foot"><span>25 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">考核项</div>
+                <div class="compact"><p>第 1 篇教的不是知识，是<strong>顺序</strong>：先判传变方向，再判病因来路，再判可治不可治，最后才轮到先后。这四步里没有一步需要方。今天把它做成可查询的表，最大的风险不是表不全，而是<strong>把顺序读成了清单</strong>——查得到「鼻头色青主腹中痛」，却不再问「腹中痛会不会传到脾、该不该先实脾」。上工与中工的分界，1.1 已经写死了：不在知不知道肝病，在知不知道它下一步要往哪走。</p>
+<p>&lt;!-- jingui-quanwen:start --&gt;</p></div></div>
+  <div class="slide-foot"><span>26 / 33</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
   <div class="slide-inner"><div class="kicker">附：本篇原文全录（逐条，主见证）</div>
                 <div class="compact"><blockquote><p><strong>第 1 篇 · 脏腑经络先后病脉证第一</strong>：17 条 · 0 方 · 1546 字（本库 <code>tiao</code> 编号即源页 <code>&amp;lt;p id=&amp;quot;X.Y&amp;quot;&amp;gt;</code>，不等于宋本分条）。本章逐条录出，未做改写；与古诗文网本的分篇/分字差异见 <code>standards/jingui/gushiwen/校勘.md</code>。</p></blockquote>
 <p><strong>第1.1条</strong>　问曰：上工治未病，何也？师曰：夫治未病者，见肝之病，知肝传脾，当先实脾，四季脾旺不受邪，即勿补之；中工不晓相传，见肝之病，不解实脾，惟治肝也。夫肝之病，补用酸，助用焦苦，益用甘味之药调之。酸入肝，焦苦入心，甘入脾。脾能伤肾，肾气微弱则水不行，水不行则心火气盛，心火气盛则伤肺，肺被伤则金气不行，金气不行则肝气盛，故实脾则肝自愈。此治肝补脾之要妙也。肝虚则用此法，实则不在用之。经曰：「虚虚实实，补不足，损有余」，是其义也。余脏准此。</p></div></div>
-  <div class="slide-foot"><span>19 / 25</span><span>body</span></div>
+  <div class="slide-foot"><span>27 / 33</span><span>body</span></div>
 </section>
-<section class="slide" data-i="19">
+<section class="slide" data-i="27">
   <div class="slide-inner"><div class="kicker">附：本篇原文全录（逐条，主见证）</div>
                 <div class="compact"><p><strong>第1.2条</strong>　夫人禀五常，因风气而生长，风气虽能生万物，亦能害万物，如水能浮舟，亦能覆舟。若五脏元真通畅，人即安和。客气邪风，中人多死。千般疢难，不越三条：一者，经络受邪，入脏腑，为内所因也；二者，四肢九窍，血脉相传，壅塞不通，为外皮肤所中也；三者，房室、金刃、虫兽所伤。以此详之，病由都尽。若人能养慎，不令邪风干忤经络；适中经络，未流传脏腑，即医治之。四肢才觉重滞，即导引、吐纳、针灸、膏摩，勿令九窍闭塞；更能无犯王法、禽兽灾伤，房室勿令竭乏，服食节其冷热苦酸辛甘，不遗形体有衰，病则无由入其腠理。腠者，是三焦通会元真之处，为血气所注；理者，是皮肤脏腑之文理也。</p>
 <p><strong>第1.3条</strong>　问曰：病人有气色见于面部，愿闻其说。师曰：鼻头色青，腹中痛，苦冷者死。鼻头色微黑者，有水气；色黄者，胸上有寒；色白者，亡血也，设微赤非时者死；其目正圆者痉，不治。又色青为痛，色黑为劳，色赤为风，色黄者便难，色鲜明者有留饮。</p></div></div>
-  <div class="slide-foot"><span>20 / 25</span><span>body</span></div>
+  <div class="slide-foot"><span>28 / 33</span><span>body</span></div>
 </section>
-<section class="slide" data-i="20">
+<section class="slide" data-i="28">
   <div class="slide-inner"><div class="kicker">附：本篇原文全录（逐条，主见证）</div>
                 <div class="compact"><p><strong>第1.4条</strong>　师曰：病人语声寂然，喜惊呼者，骨节间病；语声喑喑然不澈者，心膈间病；语声啾啾然细而长者，头中病。</p>
 <p><strong>第1.5条</strong>　师曰：息摇肩者，心中坚；息引胸中上气者，咳；息张口短气者，肺痿唾沫。</p>
 <p><strong>第1.6条</strong>　师曰：吸而微数，其病在中焦，实也，当下之即愈；虚者不治。在上焦者，其吸促，在下焦者，其吸远，此皆难治。呼吸动摇振振者，不治。</p>
 <p><strong>第1.7条</strong>　师曰：寸口脉动者，因其旺时而动，假令肝旺色青，四时各随其色。肝色青而反色白，非其时色脉，皆当病。</p>
 <p><strong>第1.8条</strong>　问曰：有未至而至，有至而不至，有至而不去，有至而太过，何谓也？师曰：冬至之后，甲子夜半少阳起，少阳之时，阳始生，天得温和。以未得甲子，天因温和，此为未至而至也；以得甲子，而天未温和，为至而不至也；以得甲子，而天大寒不解，此为至而不去也；以得甲子，而天温如盛夏五六月时，此为至而太过也。</p></div></div>
-  <div class="slide-foot"><span>21 / 25</span><span>body</span></div>
+  <div class="slide-foot"><span>29 / 33</span><span>body</span></div>
 </section>
-<section class="slide" data-i="21">
+<section class="slide" data-i="29">
   <div class="slide-inner"><div class="kicker">附：本篇原文全录（逐条，主见证）</div>
                 <div class="compact"><p><strong>第1.9条</strong>　师曰：病人脉浮者在前，其病在表；浮者在后，其病在里，腰痛背强不能行，必短气而极也。</p>
 <p><strong>第1.10条</strong>　问曰：经云：「厥阳独行」，何谓也？师曰：此为有阳无阴，故称厥阳。</p>
 <p><strong>第1.11条</strong>　问曰：寸脉沉大而滑，沉则为实，滑则为气，实气相搏，血气入脏即死，入腑即愈，此为卒厥，何谓也？师曰：唇口青，身冷，为入脏即死；如身和，汗自出，为入腑即愈。</p>
 <p><strong>第1.12条</strong>　问曰：脉脱入脏即死，入腑即愈，何谓也？师曰：非为一病，百病皆然。譬如浸淫疮，从口起流向四肢者可治，从四肢流来入口者不可治；病在外者可治，入里者即死。</p></div></div>
-  <div class="slide-foot"><span>22 / 25</span><span>body</span></div>
+  <div class="slide-foot"><span>30 / 33</span><span>body</span></div>
 </section>
-<section class="slide" data-i="22">
+<section class="slide" data-i="30">
   <div class="slide-inner"><div class="kicker">附：本篇原文全录（逐条，主见证）</div>
                 <div class="compact"><p><strong>第1.13条</strong>　问曰：阳病十八，何谓也？师曰：头痛、项、腰、脊、臂、脚掣痛。阴病十八，何谓也？师曰：咳、上气、喘、哕、咽、肠鸣、胀满、心痛、拘急。五脏病各有十八，合为九十病，人又有六微，微有十八病，合为一百八病，五劳、七伤、六极、妇人三十六病，不在其中。清邪居上，浊邪居下，大邪中表，小邪中里，䅽饪之邪，从口入者，宿食也。五邪中人，各有法度，风中于前，寒中于暮，湿伤于下，雾伤于上，风令脉浮，寒令脉急，雾伤皮腠，湿流关节，食伤脾胃，极寒伤经，极热伤络。</p>
 <p><strong>第1.14条</strong>　问曰：病有急当救里救表者，何谓也？师曰：病，医下之，续得下利清谷不止，身体疼痛者，急当救里；后身体疼痛，清便自调者，急当救表也。</p>
 <p><strong>第1.15条</strong>　夫病痼疾加以卒病，当先治其卒病，后乃治其痼疾也。</p>
 <p><strong>第1.16条</strong>　师曰：五脏病各有所得者愈，五脏病各有所恶，各随其所不喜者为病。病者素不应食，而反暴思之，必发热也。</p></div></div>
-  <div class="slide-foot"><span>23 / 25</span><span>body</span></div>
+  <div class="slide-foot"><span>31 / 33</span><span>body</span></div>
 </section>
-<section class="slide" data-i="23">
+<section class="slide" data-i="31">
   <div class="slide-inner"><div class="kicker">附：本篇原文全录（逐条，主见证）</div>
                 <div class="compact"><p><strong>第1.17条</strong>　夫诸病在脏，欲攻之，当随其所得而攻之，如渴者与猪苓汤。余皆仿此。</p>
 <blockquote><p>本章全录 <strong>17 条</strong>。全书 402 条的分布：前十章 191 条（含序 1）+ 篇目精读 14 章 208 条 + 附篇 3 篇（笈成本各作 1 条、按段引用于第 22-24 章）。</p></blockquote>
 <p>&lt;!-- jingui-quanwen:end --&gt;</p></div></div>
-  <div class="slide-foot"><span>24 / 25</span><span>body</span></div>
+  <div class="slide-foot"><span>32 / 33</span><span>body</span></div>
 </section>
-<section class="slide" data-i="24">
+<section class="slide" data-i="32">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>25 / 25</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>33 / 33</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

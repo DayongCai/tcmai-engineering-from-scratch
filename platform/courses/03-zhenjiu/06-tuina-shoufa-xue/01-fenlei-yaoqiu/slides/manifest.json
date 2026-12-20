@@ -1,6 +1,6 @@
 {
   "chapter": "01-fenlei-yaoqiu",
-  "slideCount": 15,
+  "slideCount": 30,
   "segmentCount": 8,
   "slides": [
     {
@@ -61,20 +61,95 @@
     {
       "n": 12,
       "segment": 6,
-      "chars": 184
+      "chars": 301
     },
     {
       "n": 13,
+      "segment": 6,
+      "chars": 381
+    },
+    {
+      "n": 14,
+      "segment": 6,
+      "chars": 275
+    },
+    {
+      "n": 15,
+      "segment": 6,
+      "chars": 241
+    },
+    {
+      "n": 16,
+      "segment": 6,
+      "chars": 295
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 310
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 258
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 315
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 390
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 334
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 365
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 338
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 371
+    },
+    {
+      "n": 25,
+      "segment": 6,
+      "chars": 268
+    },
+    {
+      "n": 26,
+      "segment": 6,
+      "chars": 398
+    },
+    {
+      "n": 27,
+      "segment": 6,
+      "chars": 214
+    },
+    {
+      "n": 28,
       "segment": 7,
       "chars": 495
     },
     {
-      "n": 14,
+      "n": 29,
       "segment": 7,
       "chars": 143
     },
     {
-      "n": 15,
+      "n": 30,
       "segment": 8,
       "chars": 52
     }

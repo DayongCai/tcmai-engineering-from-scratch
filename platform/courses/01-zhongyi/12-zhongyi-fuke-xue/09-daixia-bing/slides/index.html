@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 9 章 · 带下病：多与少，两种方向 · 幻灯片</title>
+<title>第 9 章 · 带下病只有一个病名，却有两个相反的方向 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,31 +59,227 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 9 章 · 带下病：多与少，两种方向</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 9 章 · 带下病只有一个病名，却有两个相反的方向</h1></div>
+  <div class="slide-foot"><span>1 / 32</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「任脉为病……女子带下瘕聚」——教材·第9章·9.1.1（《素问·骨空论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「夫带下俱是湿症，而以带名者，因带脉不能约束而有此病。」——《傅青主女科·带下》（教材·第 9 章·9.1.1 引）</blockquote></div>
+  <div class="slide-foot"><span>2 / 32</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">带下病看起来只有「量多」一种。教材却把它拆成<strong>过多</strong>与<strong>过少</strong>两个方向，而且后者常被漏诊——因为患者不会主动说「我分泌物少了」，只会说「干、痛、不舒服」。方向一反，治法从「除湿止带」变成「滋营养精」，用错则越治越干。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">本章 10 单元 8,536 汉字里，「证候表现」160 次，是「病因」74 次的 2.2 倍、「病机」59 次的 2.7 倍——三组的差距是本书最大的一章；四个观察面则 肾 35、肝脾 34 几乎相等，冲任 20、胞宫只有 7。复算：按 <code>units.json</code> 第 9 章各单元 <code>prose</code> 与 <code>views</code>／<code>levels</code> 词表计数。这组数说明带下病的判据几乎全落在<strong>可观察的四项</strong>上（量、色、质、味），而病位主要在脾与肾，胞宫几乎不参与——带下是「任带之液」，不是「胞宫之血」。若把它当月经病来处理，就会在「多」与「少」之间用错方向。（三组＝病机／病因／证候表现；四个观察面＝肾／肝脾／冲任／胞宫）</p></div>
+  <div class="slide-foot"><span>3 / 32</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（带下的量、色、质、味四栏必须合看，单看「量多」会把湿热与脾虚混为一谈）+ 知识积累（本章 10 单元、8,536 字，<strong>证候表现 160</strong> 居三辨首位、肾 35 居四位面首位；引书 13 部 18 次——带下病的方几乎全出自《傅青主女科》与《金匮》系统）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（同一个「带下多」，色白质稀无臭与色黄黏稠臭秽，一方要健脾升阳、一方要清热利湿，方向相反）＋知识积累（「带下俱是湿症」一句定了几百年的总纲，但它只管「过多」；「过少」的阴液亏虚要另立一条线，两条线在教材里分列两节）</p></div>
+  <div class="slide-foot"><span>4 / 32</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/12-zhongyi-fuke-xue/chapters/09-daixia-bing
-node code/main.js
-node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、一个「多」与一个「少」：先把生理的刻度立起来</div>
+                <div class="compact"><p>生理性带下是少量、无色或白色、透明、无臭、润泽阴户的液体。教材给它的三个来源很清楚：<strong>肾精所化、任脉所司、带脉所约。</strong> 这三句各有对应的失效形态——肾精亏则化源不足（过少），任脉不固则泌出无度（过多），带脉失约则约束无权（过多且绵绵不绝）。</p>
+<p>它的量随周期与年龄变化：经间期最多、质稀如蛋清；经前期略增而稠；妊娠期增多；青春期前与绝经后甚少。<strong>这条曲线是判「多」与「少」的参照系</strong>，离开它谈多少，等于没有刻度。</p>
+<p>于是同一个病名下有两个相反的方向：</p></div></div>
+  <div class="slide-foot"><span>5 / 32</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、一个「多」与一个「少」：先把生理的刻度立起来</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th></th><th>带下过多</th><th>带下过少</th></tr></thead><tbody><tr><td>判据</td><td>量明显增多，色、质、气味异常，或伴局部全身症状</td><td>量明显减少、阴道干涩，甚则无带下，伴阴部不适</td></tr><tr><td>核心病机</td><td><strong>湿</strong>伤任带，带脉失约、任脉不固</td><td><strong>阴液不足</strong>，任带失养，阴窍失润</td></tr><tr><td>病性</td><td>虚（脾、肾）与实（湿热、热毒）并见</td><td>以虚为主（肝肾亏损），虚中夹瘀（血枯瘀阻）</td></tr><tr><td>治法总纲</td><td>除湿止带</td><td>滋补肝肾、养血润燥</td></tr><tr><td>一个字的差别</td><td><strong>祛</strong></td><td><strong>补</strong></td></tr></tbody></table></div>
+<p>「一祛一补，不可混淆」是教材按语里的原话。它之所以要说，是因为两者都以「带下」为名，而治法相反——<strong>病名相同不构成同治的理由。</strong></p></div></div>
+  <div class="slide-foot"><span>6 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、两个方向：过多的四端，过少的两端</div>
+                <div class="compact"><h3 id="带下过多-四端-三鉴别-一条总纲">带下过多：四端、三鉴别、一条总纲</h3>
+<p>四端各有其位。<strong>脾虚</strong>是最常见的一端：脾失健运、水湿内停、下注任带，带下色白或淡黄、质稀薄、无臭，伴面色萎黄、神疲纳少、便溏、舌淡苔白、脉缓弱；代表方是完带汤——傅山立此方，正是把「带下俱是湿症」落到「健脾除湿」上。<strong>肾虚</strong>分两层：肾阳虚则封藏失职，带下清稀如水、量多淋漓、腰酸肢冷；肾阴虚则虚火内扰、灼伤任带，带下色黄或赤白相兼、质稠而有气味（教材称「阴虚夹湿」）。<strong>湿热</strong>多由摄生不洁、久居阴湿、手术损伤，或肝郁化火、横逆犯脾生湿，带下色黄或黄绿、质黏稠、臭秽，伴阴痒、口苦、小便短赤、舌红苔黄腻。<strong>热毒</strong>是湿热的进一步：热毒直犯胞宫阴器、腐蚀血肉，带下如脓如血、五色杂下、臭秽难闻。</p>
+<p>三鉴别必须会，因为它们决定「这是不是带下病」：</p></div></div>
+  <div class="slide-foot"><span>7 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、两个方向：过多的四端，过少的两端</div>
+                <div class="compact"><ul><li><strong>白淫</strong>：欲念不遂时自阴道流出的少量清稀液体，量不多，随心境增减——属情志所伤，不是湿。</li><li><strong>白浊</strong>：尿道口流出浊物如脓、溺时涩痛——病在溺窍，不在阴器胞宫。</li><li><strong>漏下</strong>：经血非时而下、淋漓不断，以血为主——带下以津液为主、质地黏滑，两者迥异。</li></ul>
+<p>治则一句话：<strong>除湿止带。</strong> 五法都围绕它转——健脾益气升阳除湿、温肾培元固涩止带、滋阴益肾清热祛湿、清利湿热解毒止带、清热解毒除湿止带。教材给的两条用药边界最关键：<strong>用药宜轻灵流动，慎用固涩之品，以免闭门留寇</strong>，尤以湿热、热毒实证为忌；虚证用固涩也须与健脾温肾相伍，标本兼顾。</p>
+<h3 id="带下过少-两端-一条慢线">带下过少：两端、一条慢线</h3>
+<p>带下过少只有两端，但都不好治。</p></div></div>
+  <div class="slide-foot"><span>8 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、两个方向：过多的四端，过少的两端</div>
+                <div class="compact"><p><strong>肝肾亏损</strong>是本：先天不足、房劳多产、大病久病失血、年老天癸将竭，精血乏源，阴液生化无源，任带失于濡养。证见带下少、阴道干涩、头晕耳鸣、腰膝酸软、烘热汗出、五心烦热、失眠多梦、舌红少苔、脉细数。<strong>血枯瘀阻</strong>是虚中夹瘀：产后大失血、人流或刮宫损伤冲任，血海空虚而瘀血内阻，阴液虽生而不能输布下润，证见带下少、面色萎黄、皮肤干燥甚则肌肤甲错、小腹刺痛拒按、舌紫暗有瘀点、脉细涩。</p>
+<p>教材对这一病的态度很实在，值得整段记住：<strong>阴液之恢复非朝夕可成，疗效缓慢，当缓缓图之</strong>；用药以甘润为主，慎用辛燥耗液；化瘀当选养血活血，不可峻破猛攻；并要「客观告知患者预后」，不可因短期效果不显而频繁更方，亦不可妄投峻补温燥以求速效。它还把一条排除写在前面：<strong>绝经前后带下减少而无明显不适者，属生理现象，不作病论。</strong></p></div></div>
+  <div class="slide-foot"><span>9 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、问诊项、成组判据与必转红线【教学设定】</div>
+                <div class="compact"><p>带下的问诊只有四项，但要问到「与周期的关系」：<strong>量</strong>（多少、与经间期经前期比）、<strong>色</strong>（白／淡黄／黄绿／赤白相兼／五色杂下）、<strong>质</strong>（稀薄如水／黏稠如涕如脓／夹血丝／米泔样）、<strong>味</strong>（无臭／腥／臭秽／恶臭）。加两问：阴部有无瘙痒灼痛，小腹腰骶有无坠痛。</p>
+<p>【教学设定】检查项按四项取值分派：色黄稠臭秽者做白带常规与病原学（滴虫、假丝酵母菌、细菌性阴道病）；带下夹血或接触性出血者做宫颈筛查与妇科检查；带下量多伴腹痛发热者查血象与盆腔超声；带下过少者查性激素评估卵巢功能。<strong>四项取值正常但患者主诉明显者，先复查取值的时点，再谈辨证。</strong></p></div></div>
+  <div class="slide-foot"><span>10 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、问诊项、成组判据与必转红线【教学设定】</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>判为</th><th>成立需</th><th>不成立</th></tr></thead><tbody><tr><td>脾虚带下</td><td>色白或淡黄＋质稀薄＋无臭＋纳少便溏舌淡</td><td>只有量多</td></tr><tr><td>肾阳虚带下</td><td>清稀如水＋量多淋漓＋腰酸肢冷</td><td>只有清稀</td></tr><tr><td>阴虚夹湿</td><td>色黄或赤白相兼＋质稠＋有气味＋舌红少苔</td><td>只有色黄</td></tr><tr><td>湿热下注</td><td>黄或黄绿＋黏稠＋臭秽＋阴痒＋苔黄腻</td><td>只有臭</td></tr><tr><td>热毒蕴结</td><td>如脓如血＋五色杂下＋恶臭</td><td>只有量多色黄</td></tr><tr><td>肝肾亏损（过少）</td><td>量少干涩＋腰酸耳鸣＋舌红少苔脉细数</td><td>只有干涩</td></tr><tr><td>血枯瘀阻（过少）</td><td>有失血或手术史＋肌肤甲错＋舌紫暗脉细涩</td><td>只有量少</td></tr></tbody></table></div>
+<p><strong>必转红线【教学设定】</strong>——识别即转，转诊先于止带：</p></div></div>
+  <div class="slide-foot"><span>11 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、问诊项、成组判据与必转红线【教学设定】</div>
+                <div class="compact"><ol><li>带下五色杂下、如脓如血、恶臭难闻。</li><li>带下夹血，或接触性出血。</li><li>绝经后带下量多、异味或夹血。</li><li>带下量多伴发热、下腹剧痛、压痛明显（盆腔感染重症）。</li><li>带下伴消瘦、腹水、腹部包块。</li><li>阴痒反复、伴侣同有症状而未同治（须同治并复查）。</li><li>带下过少伴闭经、潮热盗汗（须评估卵巢功能）。</li><li>妊娠期带下异味伴腹痛或流血。</li></ol>
+<p>前五条指向「先看有没有更坏的东西」，第六条指向「不同治就会复发」，第七、八条指向「不是带下病本身的问题」。</p></div></div>
+  <div class="slide-foot"><span>12 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>动作层只有两个方向、五组法：<strong>向「多」走</strong>——健脾升阳除湿（完带汤）、温肾固涩（肾阳虚）、滋阴清热祛湿（阴虚夹湿）、清热利湿解毒（湿热、热毒），共同约束是「慎固涩，实证忌收涩」；<strong>向「少」走</strong>——滋补肝肾、养精益血（肝肾亏损）、补血化瘀、润燥生津（血枯瘀阻），共同约束是「甘润为主，慎辛燥，化瘀不峻破」。</p>
+<p>两条方向性错误要单列，因为它们是本章的常见误治：<strong>把「多」当「虚」而固涩</strong>（闭门留寇，湿热愈盛）；<strong>把「少」当「火」而苦寒</strong>（更伤阴液，干涩加重）。教材对第一条写了「尤以湿热、热毒实证为忌」，对第二条写了「慎用辛燥耗液之药」。</p>
+<p>七栏记录，把四项取值写成可比的形式：</p></div></div>
+  <div class="slide-foot"><span>13 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>字段</th><th>记什么</th><th>例</th></tr></thead><tbody><tr><td>方向</td><td>多／少</td><td>多</td></tr><tr><td>四项</td><td>量、色、质、味各一句</td><td>量多；黄绿；黏稠；臭秽</td></tr><tr><td>周期关系</td><td>与经间期、经前期比是增是减</td><td>经后仍多，不随周期减</td></tr><tr><td>局部与全身</td><td>阴痒灼痛、小腹腰骶、纳便、舌脉</td><td>阴痒灼痛；口苦；苔黄腻</td></tr><tr><td>病位病性</td><td>脾／肾／肝经／任带；虚／实</td><td>肝经湿热（实）</td></tr><tr><td>红线筛查</td><td>八条逐条打勾</td><td>宫颈筛查已做，阴性</td></tr><tr><td>转诊与同治</td><td>转与不转；是否需伴侣同治</td><td>不转；需同治</td></tr></tbody></table></div>
+<p><strong>四种失效模式。</strong></p>
+<p><strong>一、把生理当病理。</strong> 经间期蛋清样带下、经前期略增而稠、孕期增多、绝经后减少而无不适——四件都写在生理段。误治的代价是给正常分泌用止带药。</p>
+<p><strong>二、周期不分期。</strong> 带下的「期」有两层：一层是月经周期（经间期该多、经前该稠），一层是病程（新病多实、久病多虚）。不分层，就会把经间期的多当湿热，把久病的虚当新感的实。</p></div></div>
+  <div class="slide-foot"><span>14 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p><strong>三、以调经代替查因。</strong> 带下夹血当「月经拖尾」、绝经后带下当「返老」、带下如脓当「湿热重」——三者都是把该查的事当成了该清的事。教材在辨证论治里明写「须结合妇科检查与白带化验明确诊断，排除生殖道恶性肿瘤等器质性病变」。</p>
+<p><strong>四、延误转诊。</strong> 八条红线里第 1、2、3、4 条延误的代价最大。带下是少数「症状轻、后果重」的病类——量多一点不影响生活，但它可能是宫颈或内膜病变的唯一线索。</p>
+<h3 id="带下与周期的四段对照">带下与周期的四段对照</h3>
+<p>带下的量、色、质随周期变，这个变化本身就是判据。把四段的「该有」与「不该有」排出来，「多」与「少」才有参照。</p>
+<div class="table-wrap"><table><thead><tr><th>段</th><th>量的常</th><th>色质的常</th><th>该没有的</th></tr></thead><tbody><tr><td>行经期</td><td>经血为主，带下难辨</td><td>—</td><td>经血中混大量黏冻样物</td></tr><tr><td>经后期</td><td>少而润</td><td>白、稀</td><td>量多、色黄、臭秽</td></tr><tr><td>经间期</td><td>增多、可拉丝</td><td>透明、蛋清样</td><td>夹血丝以外的异常色味</td></tr><tr><td>经前期</td><td>略增而稠</td><td>白、稠</td><td>黄绿、臭秽、瘙痒</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>15 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>判「过多」不是看绝对量，而是看「离开这一段还在多」。经间期多而稀、无臭，是常；经后期仍多、经前期黄稠臭秽，才是病。<strong>带下的判据永远是「与段位比」，不是「与别人比」。</strong></p>
+<p>「少」也一样。经后期少而润是常；经间期仍少、阴道干涩，才要问。教材把「量少或全无而阴道干涩」单列为病，正是因为它要跟「经后期的少」分开——前者是持续干涩，后者是段位性的少。</p>
+<h3 id="带下判据向妊娠与产后的迁移">带下判据向妊娠与产后的迁移</h3>
+<p>带下的四项（量色质味）在妊娠期与产褥期照样能用，但读法要换：妊娠期有生理性增多，产褥期有恶露与带下的交叠。</p>
+<div class="table-wrap"><table><thead><tr><th>时期</th><th>生理</th><th>病理</th><th>判据入口</th></tr></thead><tbody><tr><td>妊娠期</td><td>量增多、白、无臭</td><td>色黄稠臭秽、夹血、伴腹痛</td><td>四项＋有无腹痛流血</td></tr><tr><td>产褥期</td><td>恶露由血性转浆再转白</td><td>臭秽、量多不止、色复转红</td><td>四项＋产后天数</td></tr><tr><td>哺乳期</td><td>量少而润</td><td>干涩、瘙痒、色黄</td><td>四项＋哺乳状态</td></tr><tr><td>绝经后</td><td>量少</td><td>量多、臭秽、夹血</td><td>四项＋绝经年限</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>16 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>迁移的规矩与月经章相同：<strong>借栏目、不借结论。</strong> 妊娠期带下增多是生理，不能直接套「脾虚湿盛」；产褥期恶露臭秽是红线，不能只按「湿热」清利。教材把妊娠期带下异常写进妊娠病、把恶露写进产后病，正是要求「按时期读四项」，而不是「按四项定病名」。</p>
+<p>还有一条迁移的方向要单记：<strong>带下过少的判据可以借到「产后阴液亏虚」与「围绝经期干涩」上。</strong> 三者的共同点是「阴液不足、任带失养」，但成因不同：过少是本，产后是耗损，围绝经期是天癸渐竭。成因不同，档位不同——产后多兼瘀，围绝经期多兼阳亢。</p>
+<h3 id="带下过多的四端-时点与病程怎样改判据">带下过多的四端：时点与病程怎样改判据</h3>
+<p>四端（脾虚、肾虚、湿热、热毒）的判据，教材是按「色质味＋全身」写的；加上时点与病程，每一端还会再分。</p></div></div>
+  <div class="slide-foot"><span>17 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p><strong>脾虚</strong>：色白或淡黄、质稀、无臭，伴纳少便溏。时点上看，它多在经后与劳累后加重；病程上看，它多缠绵数年。<strong>肾虚</strong>：分阳虚与阴虚夹湿。阳虚者清稀如水、腰酸肢冷，时点上多晨起与冬季加重；阴虚夹湿者色黄或赤白相兼、质稠，时点上多经间期与经前加重。</p>
+<p><strong>湿热</strong>：黄或黄绿、黏稠、臭秽、阴痒。时点上看，它多在经后、房事后、梅雨季节加重；病程上看，它多急性或亚急性。<strong>热毒</strong>：如脓如血、五色杂下、恶臭，多急性，且多伴发热或剧痛——这一端本身就在红线附近。</p>
+<div class="table-wrap"><table><thead><tr><th>端</th><th>时点特征</th><th>病程特征</th><th>一个要追的问</th></tr></thead><tbody><tr><td>脾虚</td><td>经后、劳累后加重</td><td>数年缠绵</td><td>纳便如何</td></tr><tr><td>肾阳虚</td><td>晨起、冬季加重</td><td>数年</td><td>腰膝是否冷</td></tr><tr><td>阴虚夹湿</td><td>经间期、经前加重</td><td>数月</td><td>有无五心烦热</td></tr><tr><td>湿热</td><td>经后、房事后、梅雨加重</td><td>急性或亚急性</td><td>有无阴痒、口苦</td></tr><tr><td>热毒</td><td>急性、进展快</td><td>数日</td><td>有无发热、剧痛</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>18 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>时点与病程的用处是「让四端互相区分」。四端单看色质味常有重叠（黄稠既可见于湿热，也可见于阴虚夹湿），加上时点与病程，重叠就少了。<strong>判据不是越多越好，而是越能分开越好。</strong></p>
+<h3 id="带下过少的慢线-为什么不能求速效">带下过少的慢线：为什么不能求速效</h3>
+<p>带下过少的两端（肝肾亏损、血枯瘀阻）都属虚，且都难速效。教材对这一病的态度值得整段记住：阴液之恢复非朝夕可成，当缓缓图之；甘润为主，慎辛燥；化瘀选养血活血，不峻破；并要客观告知预后，不可因短期不显而频繁更方。</p>
+<p>这条「慢线」有三层意思。<strong>其一，疗程要按「月」算，不按「周」算。</strong> 阴液的恢复以周期为单位，一个周期看不出变化是常态。<strong>其二，症状改善滞后于病因改善。</strong> 干涩感可能在阴液恢复之后才缓解，不能因为「还干」就加峻补。<strong>其三，过用温燥求速效，是这一病最常见的伤害。</strong> 教材明写「慎用辛燥耗液」，正是因为「想快点好」的心态最容易导致辛燥。</p></div></div>
+  <div class="slide-foot"><span>19 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>求速效的做法</th><th>后果</th><th>正确做法</th></tr></thead><tbody><tr><td>加大滋阴力度</td><td>滋腻碍胃，化源更弱</td><td>甘润为主，佐健脾</td></tr><tr><td>用辛燥温通「促分泌」</td><td>更伤阴液，干涩加重</td><td>养血润燥，忌辛燥</td></tr><tr><td>频繁更方</td><td>无法判断哪一方有效</td><td>守方以月计，按期评估</td></tr></tbody></table></div>
+<p>教材还把一条排除写在最前：绝经前后带下减少而无明显不适，属生理，不作病论。这一条与「慢线」是一体两面：<strong>先确认该不该治，再谈治多久。</strong></p>
+<h3 id="治法档位-五组法的轻重与退出">治法档位：五组法的轻重与退出</h3>
+<p>带下过多五法、过少两法，每一法都有档位。档位由「虚实比例」与「病程」定，退出条件由「四项取值」定。</p></div></div>
+  <div class="slide-foot"><span>20 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>法</th><th>轻档</th><th>中档</th><th>重档</th><th>退出条件</th></tr></thead><tbody><tr><td>健脾升阳除湿</td><td>健脾化湿</td><td>升阳除湿</td><td>益气升提兼固涩</td><td>色转白、量减</td></tr><tr><td>温肾固涩</td><td>温肾化湿</td><td>温肾固涩</td><td>温补命门兼固任带</td><td>清稀减、腰冷缓</td></tr><tr><td>滋阴清热祛湿</td><td>滋阴兼清</td><td>滋阴清热</td><td>滋阴降火兼利湿</td><td>色转淡、质转稀</td></tr><tr><td>清热利湿解毒</td><td>清利</td><td>清利解毒</td><td>清热解毒兼凉血</td><td>色转白、臭减</td></tr><tr><td>滋补肝肾（过少）</td><td>甘润</td><td>填精养血</td><td>峻补仅限虚甚</td><td>干涩减</td></tr><tr><td>补血化瘀（过少）</td><td>养血活血</td><td>化瘀生新</td><td>峻破禁用</td><td>瘀象减</td></tr></tbody></table></div>
+<p>【教学设定】表里最要紧的是最后一行：过少的「血枯瘀阻」<strong>没有重档</strong>。教材明写「不可峻破猛攻」，所以化瘀的最高档只到「化瘀生新」。这一格是本章唯一一个「档位封顶」的格，值得单记。</p>
+<p>过多与过少的档位方向相反，退出条件也不同：过多看「色味是否转常」，过少看「干涩是否减轻」。<strong>用错方向的退出条件，比用错法更常见</strong>——比如用「量减」去评估过少的疗效，量本来就少，永远「达标」。</p></div></div>
+  <div class="slide-foot"><span>21 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><h3 id="合成案例-四次-方向与档位">合成案例：四次「方向与档位」</h3>
+<p>（合成）一名三十岁女性，带下量多、色白、质稀、无臭，纳少便溏，经后加重。四端判为脾虚，方向为「祛」；档位轻中档（健脾升阳除湿），退出条件为「色转白、量减」。不可用固涩，以免闭门留寇。</p>
+<p>（合成）一名四十二岁女性，带下量多、黄绿、黏稠、臭秽、阴痒，苔黄腻。四端判为湿热，方向为「祛」；档位中档（清利解毒），退出条件为「色转白、臭减」。须同时查病原并同治伴侣。</p>
+<p>（合成）一名五十一岁女性，带下少、阴道干涩、腰酸耳鸣、舌红少苔。方向为「补」；档位甘润中档，退出条件为「干涩减」。须先确认不是绝经后的生理性减少。</p>
+<p>（合成）一名三十六岁女性，产后一年、带下少、面色萎黄、肌肤甲错、小腹刺痛。判为血枯瘀阻，方向为「补中寓通」；档位封顶在「养血活血」，不可峻破。退出条件为「干涩减、瘀象缓」。</p></div></div>
+  <div class="slide-foot"><span>22 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>四例的共同点：<strong>方向先分「祛」与「补」，档位再分轻中重，退出条件最后写。</strong> 三步里最容易错的是把「多」当成「虚」而固涩，把「少」当成「火」而苦寒——两个方向性错误，都比档位错误更贵。</p>
+<h3 id="三鉴别的展开-白淫-白浊-漏下各问一句">三鉴别的展开：白淫、白浊、漏下各问一句</h3>
+<p>三种「像带下而不是带下」的情形，靠一句问话就能分开，但那一句要问到点上。</p>
+<div class="table-wrap"><table><thead><tr><th>鉴别</th><th>关键一问</th><th>分界</th></tr></thead><tbody><tr><td>白淫</td><td>「是不是多在欲念不遂时出现、量不多？」</td><td>随心境增减、量少、清稀——属情志，不属湿</td></tr><tr><td>白浊</td><td>「是不是从尿道口出、溺时涩痛？」</td><td>病在溺窍，不在阴器胞宫</td></tr><tr><td>漏下</td><td>「是不是以血为主、淋漓不断？」</td><td>以血为主属经病，带下以津液为主、黏滑</td></tr></tbody></table></div>
+<p>三句的共同点是：<strong>问的是「从哪里出」「以什么为主」「随什么变」，不是问「量多少」。</strong> 这三种情形与带下病最像，也最容易误治：白淫当湿热清利，白浊当带下止带，漏下当脾虚固涩，三者都会越治越偏。</p></div></div>
+  <div class="slide-foot"><span>23 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>教材把三者单列在带下病之前，用意是「先排它不是带下病」。排除的顺序与红线同理：<strong>先排「不是」，再谈「是」。</strong></p>
+<h3 id="问诊四问的顺序与追问">问诊四问的顺序与追问</h3>
+<p>带下的四问（量、色、质、味）有固定顺序，不能打乱。顺序的意义是「后一问由前一问导」。</p>
+<div class="table-wrap"><table><thead><tr><th>顺序</th><th>问什么</th><th>追问</th></tr></thead><tbody><tr><td>一、量</td><td>多少、与经间期比</td><td>是一直多，还是某一段多</td></tr><tr><td>二、色</td><td>白／黄／赤白／五色</td><td>有没有夹血、是不是混在带下里</td></tr><tr><td>三、质</td><td>稀／稠／如涕如脓／米泔</td><td>有没有块、有没有泡沫</td></tr><tr><td>四、味</td><td>无臭／腥／臭秽／恶臭</td><td>洗后是否仍存、伴侣是否同有</td></tr></tbody></table></div>
+<p>顺序的用处是「让答案能组合」。量多而色白质稀无臭是一组，量多而色黄质稠臭秽是另一组；如果先问味再问量，答案容易被打乱，组合也就乱了。追问的用处是「把单栏变成两栏」：单问「臭不臭」分不出虚实，追问「洗后是否仍存」才能排除卫生干扰。</p></div></div>
+  <div class="slide-foot"><span>24 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>还有一问必须补在四问之后：<strong>「与周期是什么关系？」</strong> 这一问把四问放回段位，也把「多」与「少」变成可比。教材把带下的量写作「随周期变」，正是要求这一问。</p>
+<h3 id="红线在带下病里的-轻重倒挂">红线在带下病里的「轻重倒挂」</h3>
+<p>带下病的红线有一个特点：<strong>症状越轻，后果可能越重。</strong> 量多一点不影响生活，但它可能是宫颈或内膜病变的唯一线索。这个「轻重倒挂」决定了带下病的红线不能按「症状重不重」排，只能按「指向什么」排。</p>
+<div class="table-wrap"><table><thead><tr><th>红线</th><th>指向</th><th>为什么不能等</th></tr></thead><tbody><tr><td>五色杂下、恶臭</td><td>湿毒重证、晚期病变</td><td>进展快，窗口窄</td></tr><tr><td>带下夹血、接触性出血</td><td>宫颈病变</td><td>早期唯一线索</td></tr><tr><td>绝经后带下异常</td><td>内膜或宫颈病变</td><td>年龄是独立风险</td></tr><tr><td>伴发热、下腹剧痛</td><td>盆腔感染重症</td><td>可致脓毒</td></tr><tr><td>伴消瘦、腹水、包块</td><td>恶性</td><td>时间敏感</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>25 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>五条的共同结构是：<strong>它们都要求「先看」，不要求「先清」。</strong> 把红线写成「先清热利湿看看」，就是把「症状轻」误读成「病情轻」。教材在辨证论治里明写须结合妇科检查与化验排除器质，理由正在此。</p>
+<h3 id="带下与月经的-同症异源-对照">带下与月经的「同症异源」对照</h3>
+<p>带下与月经有两个症状会重叠：出血与腹痛。同一句「出血」，可能是月经、可能是带下夹血、可能是妊娠；同一句「腹痛」，可能是痛经、可能是盆腔炎、可能是异位妊娠。对照表能把这些分开。</p>
+<div class="table-wrap"><table><thead><tr><th>症状</th><th>月经源</th><th>带下源</th><th>必须排除</th></tr></thead><tbody><tr><td>出血</td><td>周期性、量如常</td><td>混在带下里、量少</td><td>妊娠、宫颈病变</td></tr><tr><td>腹痛</td><td>随周期、经净止</td><td>持续、与带下相关</td><td>盆腔炎、异位妊娠</td></tr><tr><td>下坠</td><td>经前经期</td><td>久立久蹲后</td><td>阴挺、盆腔包块</td></tr></tbody></table></div>
+<p>对照的用法是「先问源，再问性」。源不清，性无从谈起；源清之后，才轮到四栏与四端。<strong>带下病的辨证之所以常出错，多半不是四端辨错，而是源没分清。</strong></p>
+<h3 id="合成案例-四次-先排不是">合成案例：四次「先排不是」</h3></div></div>
+  <div class="slide-foot"><span>26 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact dense"><p>（合成）一名二十七岁女性，自述「带下多、清稀」。追问「是否多在欲念不遂时出现、量不多」后，判为白淫，属情志所伤，不按湿热清利。</p>
+<p>（合成）一名三十四岁女性，自述「内裤常有浊物」。追问「是否从尿道口出、溺时涩痛」后，判为白浊，转查泌尿系，不按带下止带。</p>
+<p>（合成）一名四十五岁女性，自述「带下夹血」。追问「是否以血为主、淋漓不断」后，判为漏下，按经病查因，并先排宫颈病变。</p>
+<p>（合成）一名五十八岁女性，自述「带下多、有点味」。绝经后带下异常属红线，先做宫颈筛查与超声，不先按湿热清利。</p>
+<p>四例的共同点：<strong>先排「不是带下病」，再谈「是哪一端」。</strong> 排除在前，辨证在后；顺序反了，四端辨得再细也可能辨错对象。</p>
+<h3 id="一句边界">一句边界</h3>
+<p>本章可以压成一句：<strong>先分方向，再分四端，最后定档。</strong> 方向只有两个（祛与补），四端只在「多」这一向里分，档位只在「虚实比例」里定。三步里最容易错的是方向——把「多」当虚而固涩，把「少」当火而苦寒。</p></div></div>
+  <div class="slide-foot"><span>27 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">四、调治动作、记录字段与失效模式</div>
+                <div class="compact"><p>它只保证「方向不反、档位不越」，不保证「速效」。带下过少的慢线尤其如此：疗程以月计，守方比更方重要。</p></div></div>
+  <div class="slide-foot"><span>28 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact"><p><strong>第一层，「带下俱是湿症」这句话有边界。</strong> 它解释「过多」极好，解释「过少」完全失效——过少是阴液不足，无湿可除。教材把过少另立一节，正是给这句名言划界。<strong>名言越简洁，越要问它不覆盖什么。</strong></p>
+<p><strong>第二层，四项判据的可靠性依次下降。</strong> 量可用护垫数替代，色可描述，质与味只能主观判断，而「味」还要排除卫生用品与衣物污染。<strong>判据越靠后越依赖经验，这是本章需要检查项兜底的原因。</strong></p>
+<p><strong>第三层，「多」与「少」都容易过度治疗。</strong> 过多者长期用清热利湿，伤脾阳而湿更盛；过少者长期用滋阴，碍脾胃而化源更弱。教材对两者的用药边界都写了，但边界只有在复诊时才用得上——<strong>它要求随访，而随访不在本章范围内。</strong></p>
+<p><strong>第四层边界，本章不含阴痒、阴疮与癥瘕。</strong> 阴痒在第 12 章，带下伴包块者属癥瘕范畴。本章的「转诊」是终点，不是起点。</p></div></div>
+  <div class="slide-foot"><span>29 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+                <div class="compact"><p>本章为教学整理，<strong>免责声明：</strong> 不构成诊疗建议，不能替代医师面诊；带下异常须先排除感染与器质性病变，用药与阴道给药由具备资质的医师指导。</p></div></div>
+  <div class="slide-foot"><span>30 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">六、考核项</div>
+                <div class="compact"><ol><li>用「一祛一补」概括带下过多与过少的治法差别，并各写一条核心病机。</li><li>复算 160∶74∶59 与 35∶34∶20∶7，说明为什么带下病的判据落在四项取值上、胞宫几乎不参与。</li><li>带下过多四端各写一条成立判据，并指出哪一端「用固涩最危险」、为什么。</li><li>白淫、白浊、漏下三者的鉴别各一句，并说明为什么必须先排除它们。</li><li>带下过少的「血枯瘀阻」为什么不能峻破猛攻？教材给了哪两条理由？</li><li>从八条红线里挑出三条「症状轻、后果重」的，各说明它指向什么。</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>31 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>32 / 32</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

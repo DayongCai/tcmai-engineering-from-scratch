@@ -1,6 +1,6 @@
 {
   "chapter": "14-gongdu-badu",
-  "slideCount": 17,
+  "slideCount": 29,
   "segmentCount": 10,
   "slides": [
     {
@@ -35,56 +35,116 @@
     },
     {
       "n": 7,
+      "segment": 5,
+      "chars": 359
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 412
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 174
+    },
+    {
+      "n": 10,
       "segment": 6,
       "chars": 332
     },
     {
-      "n": 8,
+      "n": 11,
       "segment": 6,
-      "chars": 140
+      "chars": 336
     },
     {
-      "n": 9,
+      "n": 12,
+      "segment": 6,
+      "chars": 189
+    },
+    {
+      "n": 13,
       "segment": 7,
       "chars": 416
     },
     {
-      "n": 10,
+      "n": 14,
       "segment": 7,
       "chars": 301
     },
     {
-      "n": 11,
+      "n": 15,
       "segment": 7,
       "chars": 303
     },
     {
-      "n": 12,
+      "n": 16,
+      "segment": 7,
+      "chars": 362
+    },
+    {
+      "n": 17,
+      "segment": 7,
+      "chars": 415
+    },
+    {
+      "n": 18,
+      "segment": 7,
+      "chars": 368
+    },
+    {
+      "n": 19,
       "segment": 8,
       "chars": 335
     },
     {
-      "n": 13,
+      "n": 20,
       "segment": 8,
       "chars": 358
     },
     {
-      "n": 14,
+      "n": 21,
       "segment": 8,
       "chars": 413
     },
     {
-      "n": 15,
+      "n": 22,
       "segment": 8,
       "chars": 288
     },
     {
-      "n": 16,
+      "n": 23,
+      "segment": 8,
+      "chars": 398
+    },
+    {
+      "n": 24,
+      "segment": 8,
+      "chars": 409
+    },
+    {
+      "n": 25,
+      "segment": 8,
+      "chars": 226
+    },
+    {
+      "n": 26,
+      "segment": 8,
+      "chars": 232
+    },
+    {
+      "n": 27,
+      "segment": 8,
+      "chars": 192
+    },
+    {
+      "n": 28,
       "segment": 9,
       "chars": 505
     },
     {
-      "n": 17,
+      "n": 29,
       "segment": 10,
       "chars": 52
     }

@@ -1,7 +1,7 @@
 {
   "chapter": "06-qingre",
-  "slideCount": 17,
-  "segmentCount": 10,
+  "slideCount": 28,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
@@ -71,21 +71,76 @@
     {
       "n": 14,
       "segment": 9,
-      "chars": 44
+      "chars": 284
     },
     {
       "n": 15,
       "segment": 9,
-      "chars": 408
+      "chars": 284
     },
     {
       "n": 16,
       "segment": 9,
-      "chars": 149
+      "chars": 281
     },
     {
       "n": 17,
+      "segment": 9,
+      "chars": 201
+    },
+    {
+      "n": 18,
       "segment": 10,
+      "chars": 401
+    },
+    {
+      "n": 19,
+      "segment": 10,
+      "chars": 402
+    },
+    {
+      "n": 20,
+      "segment": 10,
+      "chars": 405
+    },
+    {
+      "n": 21,
+      "segment": 10,
+      "chars": 361
+    },
+    {
+      "n": 22,
+      "segment": 10,
+      "chars": 327
+    },
+    {
+      "n": 23,
+      "segment": 10,
+      "chars": 411
+    },
+    {
+      "n": 24,
+      "segment": 10,
+      "chars": 184
+    },
+    {
+      "n": 25,
+      "segment": 11,
+      "chars": 44
+    },
+    {
+      "n": 26,
+      "segment": 11,
+      "chars": 408
+    },
+    {
+      "n": 27,
+      "segment": 11,
+      "chars": 149
+    },
+    {
+      "n": 28,
+      "segment": 12,
       "chars": 52
     }
   ]

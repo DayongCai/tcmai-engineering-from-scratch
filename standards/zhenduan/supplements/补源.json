@@ -2,8 +2,8 @@
  "generated": "2026-10-28",
  "what": "中医诊断学教材缺口的外源补录层（底本一个字不改，两笔账分开算）",
  "base": {
-  "file": "standards/zhenduan/底本.json",
-  "sha256": "4c8cc01c64dc0ec2faceb42678f61698008e5b409597b9b88e6ea21b33a133be"
+  "file": "standards/zhenduan/底本-qhzy.json",
+  "sha256": "d7769e886dbcc88f0143e831ac1efd18e3261bfcb02807d27dcf85dd8c793f73"
  },
  "principle": [
   "教材缺什么就如实留账，缺的部分另立本层补录，补录条目不并进 底本.json。",

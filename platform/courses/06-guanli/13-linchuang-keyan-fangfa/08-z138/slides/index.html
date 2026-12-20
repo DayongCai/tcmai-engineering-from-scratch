@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 8 章 · 数据管理与项目执行 · 幻灯片</title>
+<title>第 8 章 · 方案书写在收第一例之前，因为收完之后它什么都改不了 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,173 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 8 章 · 数据管理与项目执行</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 8 章 · 方案书写在收第一例之前，因为收完之后它什么都改不了</h1></div>
+  <div class="slide-foot"><span>1 / 29</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·数据管理与项目执行》」——教材第8章。本章要回答的是：数据管理与项目执行：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「凡事豫则立，不豫则废。」——《礼记·中庸》</blockquote></div>
+  <div class="slide-foot"><span>2 / 29</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">数据管理与项目执行：本课第 8 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">某课题 24 个月周期，方案书 12 页，伦理审查退回三次：第一次因未说明重症患者的排除依据，第二次因知情同意书未写清「假针刺可能产生轻微不适」，第三次因数据保存期限与隐私条款不匹配。每次补正与排队平均 10 周，三次共 30 周——<strong>首次入组从第 4 个月推到第 11 个月</strong>，入组窗口从 12 个月压到 5 个月，原定 142 例（71 例/组）只完成 68 例（34 例/组）。若真实差值只有 1.0 分而非假设的 1.5 分，34 例/组的把握度只有 0.46；即便差值确为 1.5 分，也只是勉强 0.80，少一例就跌破。方案书里没有一处「科学错误」，问题全在它没写的东西上。<strong>方案的价钱不在写它的那两周，在它漏掉的那几行。</strong></p></div>
+  <div class="slide-foot"><span>3 / 29</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（科研方法的判据是「假设可检验、偏倚可评、结果可复现」）+ 知识积累（本章 33 单元 49,186 汉字；三辨主 <strong>绩效与评价 473</strong>；四位面（章群结构）主 <strong>报告与复现 49186</strong>；引书 <strong>14 部 17 次</strong>；数值类命中 0）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（课题申报看创新性与前期基础，方案的执行细节被视为「立项后再补」；伦理审查又被当成流程障碍而不是设计审查，于是补正往复消耗的是最贵的入组时间）+ 知识积累（方案书有一份固定骨架，伦理审查有三个独立的判断维度，数据管理有一整套从字段到锁库的动作——这三样都不是靠经验能补齐的，缺一项就在某个环节卡住）</p></div>
+  <div class="slide-foot"><span>4 / 29</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、方案书的骨架：十五项，缺一项都会在后面付费</div>
+                <div class="compact"><p>一份能通过审查、能被执行的方案，至少有十五个部分。它们不是格式要求，每一部分都对应一个具体的失误：</p></div></div>
+  <div class="slide-foot"><span>5 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、方案书的骨架：十五项，缺一项都会在后面付费</div>
+                <div class="compact dense"><ol><li><strong>背景与立题依据</strong>：已知什么、未知什么、本研究的增量在哪。缺此项，评审无法判断值不值得做。</li><li><strong>研究目的与假设</strong>：主假设一句、次要假设分列，各自带否证条件。</li><li><strong>设计类型</strong>：随机对照、真实世界、单病例交叉，并说明为何选它。</li><li><strong>研究人群</strong>：纳入、排除、剔除标准，逐条给理由。排除标准最容易出事——「排除重症」若无依据，等于把结论的适用范围悄悄缩小。</li><li><strong>样本量</strong>：δ、σ、α、把握度、失访率的取值与来源，逐项写明。</li><li><strong>干预方案</strong>：各组的具体内容、剂量、频次、疗程、合并用药规定。</li><li><strong>对照</strong>：性质（空白、安慰剂、假操作、阳性）与选择理由。</li><li><strong>随机化与分配隐藏</strong>：序列生成方法、隐藏方式、分层与区组设置。</li><li><strong>盲法</strong>：谁盲、盲到什么程度、如何揭盲、盲法失效时怎么办。</li><li><strong>结局指标</strong>：主结局与次要结局的定义、工具、时点、汇总方式。</li></ol></div></div>
+  <div class="slide-foot"><span>6 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、方案书的骨架：十五项，缺一项都会在后面付费</div>
+                <div class="compact"><ol><li><strong>统计分析计划</strong>：分析人群、主模型、协变量清单、缺失值处理、多重性校正、敏感性分析。</li><li><strong>数据管理</strong>：数据库类型、录入方式、核查规则、保存期限与权限。</li><li><strong>质量控制</strong>：培训、监查比例、方案偏离处理。</li><li><strong>伦理与知情同意</strong>：风险受益评估、同意流程、弱势群体保护。</li><li><strong>进度与预算</strong>：里程碑、入组曲线、风险预案。</li></ol>
+<p>第 11 项最常被写成一句话（「采用 SPSS 分析」），而它恰恰是最不能笼统的一项——分析计划写得含糊，等于把结论的解释权留给了数据。第 4 项与第 10 项同样值得多看两眼：排除标准每一条都要有理由，否则等于悄悄缩小结论的适用范围；结局的工具、时点、汇总方式三样缺一，结果就能被两种方式解读。</p></div></div>
+  <div class="slide-foot"><span>7 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、方案书的骨架：十五项，缺一项都会在后面付费</div>
+                <div class="compact"><p>十五项的顺序不是随意的，它大体沿「先定问题、再定方法、最后定执行」的链条排。写作时最容易犯的错是从第一项一路写到第十五项，却在第五项发现样本量凑不出来，于是回头改动第三、第四项——每改一次，后面的段落都要重写，而重写往往只改字面、不改逻辑，留下前后矛盾。更稳的做法是先写第 2、3、4、5、10、11 项这六项核心，把它们互相咬合上，再补背景、干预、质控与进度；核心一旦锁定，其余部分只是给它们加细节。</p>
+<p>方案与统计分析计划应当分成两份文件，而不是把分析塞在方案末尾一段。方案回答「做什么、为什么做」，分析计划回答「数据到手后每一步怎么算」：分析人群如何定义、主模型包含哪些项、缺失怎么处理、多重性怎么校正、敏感性分析做哪几项。分成两份的好处是修订互不牵连——改一个协变量不必重印整本方案，而分析计划的每一次版本都能独立留痕。合并成一份也可以，但那份文件必须细到能被另一个统计师照做。</p></div></div>
+  <div class="slide-foot"><span>8 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、方案书的骨架：十五项，缺一项都会在后面付费</div>
+                <div class="compact"><p>版本控制是方案书最被低估的一环。每一版都要有版本号、日期、修订摘要与批准记录；修正案要能回答「哪一条改了、为什么改、对已入组患者有无影响」。没有版本控制的项目，在结题时往往说不清「最终分析用的是哪一版计划」，而这恰恰是审稿与核查时第一个被问到的问题。可行的最低标准是：方案、分析计划、知情同意书、病例报告表四份文件共用一套版本号，任何一份改动都同步更新其余三份的引用。</p>
+<p>多中心研究还要多一层：牵头方案与各中心附录。牵头方案写共同的部分，附录写各中心特有的部分（本地伦理要求、本地实验室的正常值范围、本地语言版本的量表）。附录不是形式，它让「同一份方案在不同中心执行」这件事变得可核查——核查员比对牵头方案与附录，就能判断某个偏离是设计允许的，还是执行走样。</p></div></div>
+  <div class="slide-foot"><span>9 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、方案书的骨架：十五项，缺一项都会在后面付费</div>
+                <div class="compact"><p>病例报告表不是方案的附属品，而是方案的执行版本。方案里写「第 8 周评分」，病例报告表就要有对应的字段、时点与填写说明；方案里写「合并用药记录」，表里就要有药名、剂量、起止日期与是否与干预相关。两者对不上，执行者只能临场决定填哪里，而临场决定就是数据不一致的来源。定稿前把方案逐条对照表格过一遍，是成本最低的一次质检。</p>
+<p>培训手册要把「怎么做」写到新手能照做。以针刺为例：取穴的定位方法、进针深度与角度、得气判定、留针时长、异常情况的处理，每一项都要有图或可核对的标准；以量表为例：指导语怎么念、哪些问题必须追问、遇到拒答怎么记录。培训后要考核，考核记录留档——这一份记录在审稿与核查时，是「干预被标准化」的唯一证据。</p></div></div>
+  <div class="slide-foot"><span>10 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">一、方案书的骨架：十五项，缺一项都会在后面付费</div>
+                <div class="compact"><p>方案定稿前最好做一次预演：把方案交给不参与设计的人，让他按方案写出「第一例患者怎么入组、第一周做什么、第 8 周测什么」。写不下去的地方，就是方案里缺的步骤。这种预演比通读一遍有效，因为它强迫读的人执行，而不是理解；执行暴露的缺口，通读往往会自动脑补过去。</p></div></div>
+  <div class="slide-foot"><span>11 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、伦理审查：三道各自独立的关</div>
+                <div class="compact"><p>伦理审查不是盖章，它同时问三个问题，任何一个答不上都会退回：</p>
+<p><strong>第一关，科学价值。</strong> 一项设计不良、样本量不足、根本无法回答问题的研究，本身就是不伦理的——它让受试者承担风险却不产生知识。这一关最容易被误解为「方法学问题不归伦理管」，实际上伦理委员会常以「样本量不足以检验假设」为由退回。</p>
+<p><strong>第二关，风险受益比。</strong> 风险要与预期受益相称。针刺的轻微不适、汤药的胃肠反应、抽血的次数，都要逐项列出并说明最小化措施。假操作对照尤其要说清：患者被扎了但可能不是穴位，这算不算欺骗、事后如何告知，必须在方案与同意书里交代。</p>
+<p><strong>第三关，知情同意。</strong> 同意书要写清：研究目的、流程与时长、可预见的风险与不适、替代方案、随时退出的权利且不影响常规诊疗、数据如何使用与保存多久、谁可以联系。含糊的表述（「可能有不适」）不算告知；未写退出机制，几乎必被退回。</p></div></div>
+  <div class="slide-foot"><span>12 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">二、伦理审查：三道各自独立的关</div>
+                <div class="compact"><p>三关之外还有两类常被忽略的事项：<strong>修正案</strong>——入组开始后任何方案改动都须重新报审，包括改样本量、改结局、加中心；<strong>弱势群体</strong>——学生、下级医务人员、认知障碍者、经济困难者，需额外的保护措施与独立的同意程序。</p>
+<p>风险最小化是一项要写进方案的技术活，而不是一句「风险可控」。可写的内容包括：减少不必要的检查（每一次抽血都要说明为什么不能省）、把侵入性操作集中在必要的时点、给受试者明确的退出信号、以及预设出现不良事件时的处理流程与转诊路径。写不出这些，伦理委员会只能按「风险未充分最小化」退回，而退回一次就是几周。</p></div></div>
+  <div class="slide-foot"><span>13 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">二、伦理审查：三道各自独立的关</div>
+                <div class="compact"><p>知情同意的语言要写到普通人能读懂，而不是写到律师满意。可核查的标准是：把同意书给一位不从事本行的人读，他能否说出「我要做什么、可能有什么风险、不想做可以随时退出」。做不到，说明它只是在履行形式。同意书还应当写清数据的使用范围与保存期限，若涉及未来二次使用，须单独征得同意或说明豁免依据——「以后可能用于其他研究」这种笼统表述，通常不被接受。</p>
+<p>伦理审查与试验注册是两条线，但彼此牵连。注册要在首例入组前完成，注册信息与方案一致；伦理批件是注册与投稿的必备材料。两者的时间要并行安排：等伦理批件下来再去注册，往往把首例入组又推迟数周。可行的做法是把注册材料与伦理材料同时准备，共用同一份方案版本。</p></div></div>
+  <div class="slide-foot"><span>14 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">二、伦理审查：三道各自独立的关</div>
+                <div class="compact"><p>被退回往往不是原则问题，而是材料不全。提交前按一份自查清单过一遍能挡掉大部分退回：排除标准的每一条是否给了依据、知情同意是否写清退出与联系方式、风险是否逐项列出并给出最小化措施、数据保存期限与隐私条款是否一致、是否说明弱势群体的保护、是否有独立的判定者与揭盲流程。这份清单不必复杂，但它把「委员会会问什么」提前问了一遍。</p>
+<p>生物样本的条款常被漏掉，而它最容易在事后补不上。若研究要留血样或组织，方案里要写清：采集量、用途范围、保存期限与地点、是否用于未来研究、销毁方式、以及受试者能否要求销毁。只写「留取标本用于研究」而不写用途范围，等于把同意书变成一张空白授权；一旦想拿它做计划外的检测，就只能重新报审、重新征得同意。</p></div></div>
+  <div class="slide-foot"><span>15 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、数据管理计划：从字段到锁库</div>
+                <div class="compact dense"><p>数据管理不是「录入之后检查一下」，它有固定的六步，每一步都要留痕：</p>
+<p><strong>第一步，建库。</strong> 按病例报告表的字段建数据库，字段类型、取值范围、必填项、逻辑关系在此时定义。10,000 个字段的数据集，建库阶段的规则设计决定了后面能查出多少错。</p>
+<p><strong>第二步，录入。</strong> 双人独立双录入是最低标准。单录入的字段错误率约 0.8%，双录入比对可降到 0.05%——10,000 个字段，前者约 80 处错误，后者约 5 处。这个差别的代价只是每人多花一倍录入时间，而它省下的是分析阶段逐个回溯原始记录的时间。</p>
+<p><strong>第三步，核查。</strong> 三类规则：范围核查（数值是否在合理区间）、逻辑核查（性别与生育史、日期先后）、缺失核查（必填项是否为空）。核查结果以「质疑」形式发给研究者，答复后闭环，每条质疑的提出与关闭都要有时间戳。</p>
+<p><strong>第四步，质疑管理。</strong> 质疑不是错误清单，而是沟通记录。一条质疑可能以「已核对原始记录，数值正确，系极端值」关闭——这也算闭环，但必须留下依据。</p></div></div>
+  <div class="slide-foot"><span>16 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、数据管理计划：从字段到锁库</div>
+                <div class="compact"><p><strong>第五步，锁库。</strong> 数据清理完成、所有质疑关闭、方案偏离登记完毕后锁库。锁库前须做一次完整的数据审核：随机化表与入组表核对、各中心例数核对、主结局变量无缺失、分析数据集可复现。</p>
+<p><strong>第六步，存档。</strong> 原始记录、数据库、分析代码、分析数据集一并保存，保存期限按规范与机构要求执行（通常不少于研究结束后五年）。存档的目的只有一个：让第三方能重跑出同一组数。</p>
+<p>数据字典是六步之外的第一份文件，也是建库之前必须有的东西。它规定每个字段的名称、类型、取值范围、单位、编码与缺失码，以及「什么情况下可以留空」。没有字典，同一位患者的「1.70 米」与「170 厘米」会在同一列里共存，分析阶段再清洗，错误已经随录入扩散。字典要写版本号，修订时注明生效日期与影响的字段——否则「这个变量什么时候改过」会成为核查时最难回答的问题。</p></div></div>
+  <div class="slide-foot"><span>17 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、数据管理计划：从字段到锁库</div>
+                <div class="compact dense"><p>编码与派生规则要在锁库前冻结。派生变量（如「缓解与否」由多个原始字段计算而来）必须写成可执行代码，并与分析计划一起存档；这样别人拿到底层数据与代码，能重跑出同一组结果。派生规则写不清的项目，往往在复核时发现「同一个变量在两份表里数字不同」，而这种不一致没有一种解释是体面的。</p>
+<p>电子数据采集系统的验证与权限管理是数据可信的基础。系统要能记录每一次新增、修改、删除的操作者、时间与原因；账号按角色分配，录入者不能自行解锁已提交的表单；稽查轨迹不可被普通用户覆盖。纸质的病例报告表则靠划改签名实现同样功能：不能涂改，只能划线保留原值、旁边写新值并签名。</p>
+<p>去标识化与共享要提前想清楚。研究编号与身份信息的对照表单独保存、访问受限；对外共享的数据集去掉姓名、身份证号、精确日期与可识别的小样本特征。共享的尺度依授权与伦理批件而定，但至少应在方案里写明「哪些数据可以共享、通过什么渠道、需要哪些审批」。含糊地写「数据可向作者索取」，在实践中往往等于不可得。</p></div></div>
+  <div class="slide-foot"><span>18 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">三、数据管理计划：从字段到锁库</div>
+                <div class="compact"><p>建库完成之后、正式入组之前，要用模拟数据把整条流水线跑通一次：录入、核查、质疑、锁库、派生、出表。这一步俗称模拟运行，它能在真实的入组压力到来之前暴露「字段缺一项」「逻辑核查写错」「派生代码引用错列」这类问题。跑通之后再改动数据库，成本是重跑一遍；不跑通就入组，成本是带着错误收完所有数据。</p>
+<p>锁库前的核查清单要固定下来，而不是凭记忆过。可核查的项包括：随机化表与入组表逐例核对、各中心例数与计划一致、主结局字段无缺失、全部质疑已关闭、方案偏离已登记、分析数据集能由原始数据重跑、以及分析代码与数据集的版本号已记录。清单上的每一项都有对应的失误模式——缺哪一项，就是哪一类错误被放进最终分析。锁库之后再改一个数字，都要走一次完整的变更记录，这本身就是设计来让人不敢随手改的。</p></div></div>
+  <div class="slide-foot"><span>19 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、监查与证据链</div>
+                <div class="compact"><p>监查要回答的不是「研究者是否努力」，而是「记录是否可信」。这里先要定义清楚「源数据」是什么。可接受的源数据应当同时满足几件事：当时记录、由记录者署名、可追溯到具体日期与操作者、原始且未被改写、准确。电子病历在多数机构算源数据，但它是否可修改、修改是否留痕，决定了它能否作为核查依据；若系统允许无痕修改，核查就只能依赖打印件与签名，而打印件本身又是转录。</p>
+<p>监查方式不止现场一种。现场监查最彻底，成本也最高；远程监查通过调阅电子记录与影像完成大部分核查，成本低但依赖系统的可访问性；触发式监查按风险信号启动，例如某中心入组异常快、某医师的结局分布与其他中心明显不同、或质疑关闭率异常低。三者组合使用，比一律平均分配监查次数更能发现真问题，也更省钱。</p></div></div>
+  <div class="slide-foot"><span>20 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、监查与证据链</div>
+                <div class="compact"><p>发现的问题要分级处理，而不是一律「要求整改」。轻微问题现场纠正并记录；重大问题（影响主结局、涉及知情同意、疑似造假）须启动调查、暂停该中心入组、并按规定上报；系统性问题进入纠正与预防措施，分析根因并修改流程。判断标准不是「错了多少处」，而是「这些错误是否可能改变结论」。一个不影响主结局的录入笔误，与一个把不符合条件的患者纳入的错误，处置方式不该相同。</p>
+<p>监查还要留下「监查本身的证据」：访视日期、参与人、核查了哪些病例、发现了什么、如何关闭。没有这份记录，监查就只是口头承诺，无法在核查时自证。这份记录同时也是下一轮监查的输入——上一轮发现的问题，这一轮要专门回看。</p>
+<p>可核查的证据链有四个环节，缺一环，整条链就断在那一处：</p></div></div>
+  <div class="slide-foot"><span>21 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、监查与证据链</div>
+                <div class="compact"><ul><li><strong>源数据</strong>：病历、检验报告、影像、原始量表。它是唯一的事实来源。</li><li><strong>病例报告表</strong>：从源数据转录而来，每个字段应能回溯到源数据的具体位置。</li><li><strong>数据库</strong>：从病例报告表录入，双录入比对留痕。</li><li><strong>分析数据集</strong>：从数据库按预设规则派生，派生规则写成可执行的代码。</li></ul>
+<p>监查的常规做法是源数据核查，按比例抽查（如 10% 的病例、全部严重不良事件、全部主结局关键字段）。抽查发现问题时扩大比例，问题成片时全查。方案偏离（入组错误、访视超窗、用药超量、失访）逐条登记，作为敏感性分析的输入——<strong>偏离登记得越细，结论被质疑时越站得住。</strong> 证据链最容易断在两处：一是病例报告表缺了「这份数据来自哪张化验单」的指引，回溯时只能凭记忆找；二是派生规则只写在某个人的脚本里，人一走，规则就随着消失了。两处都不是技术难题，只是有没有被当成方案的一部分来对待。</p></div></div>
+  <div class="slide-foot"><span>22 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、进度与风险：把延期写进计划</div>
+                <div class="compact dense"><p>24 个月的项目，合理的切分是：准备 4 个月（方案、伦理、建库、培训）、入组 12 个月、随访 6 个月、分析与成文 2 个月。这四个数字里最容易被压缩的是准备期，而它恰恰是最不该压的——开头的例子已经说明，准备期省下的两个月，会在入组期以五个月的形式还回来。</p>
+<p>风险预案要写到「触发条件」这一层，而不是「加强管理」这种话：</p>
+<div class="table-wrap"><table><thead><tr><th>风险</th><th>触发条件</th><th>预案</th></tr></thead><tbody><tr><td>入组慢于预期</td><td>连续 2 个月入组量 &lt; 计划 70%</td><td>启动备选中心、放宽次要纳入条件（须报修正案）</td></tr><tr><td>失访超预期</td><td>累计失访 &gt; 15%</td><td>增加追访方式、延长追访窗口、按最坏情况做敏感性分析</td></tr><tr><td>不良事件聚集</td><td>同类事件 ≥3 例</td><td>暂停入组、报伦理与安全监查、评估因果关系</td></tr><tr><td>关键人员变动</td><td>主要研究者或判定者离岗</td><td>提前培训替补、留存操作录像与判定标准手册</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>23 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、进度与风险：把延期写进计划</div>
+                <div class="compact"><p>这张表的价值不在预测，在于让「出问题时怎么办」在出问题之前就有答案，而不是在会议室里临时讨论该不该停。表里每一行都对应一次已经发生过的教训：入组慢、失访多、事件聚集、人员离岗，四种情形合起来覆盖了多数延期；没写进来的第五种，往往就是这次要付代价的那一种。</p>
+<p>进度表要按关键路径排，而不是把各项任务平铺。准备期（方案、伦理、建库、培训）在链条最前端，它每延一周，后面全部顺延；入组期与随访期可以部分重叠（早期入组者进入随访时，晚期入组者仍在入组），这个重叠是缓解工期的主要空间；分析与成文期在最后一例完成随访之后才开始，压缩它等于压缩返修与投稿的余地。把这条链条画出来，哪个环节缩短能真正省时间、哪个只是把压力推到后面，一目了然。</p></div></div>
+  <div class="slide-foot"><span>24 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、进度与风险：把延期写进计划</div>
+                <div class="compact"><p>缓冲应当加在关键路径的末端，并写明用途，而不是平均摊在每一项上。平均摊的缓冲会被每一项「用掉一点」，到末端所剩无几；集中在入组期之后的缓冲，才能在真正的延误发生时吸收冲击。缓冲的大小依据历史数据与不确定性估计，而不是「留一点总没错」——留得太多会让方案看起来不可信，留得太少等于没留。</p>
+<p>入组曲线要按「爬坡—稳态—收尾」三段预测，而不是用总目标除以月数。头三个月的实际入组通常只有稳态的三到五成，因为伦理、培训、流程改造都在这段时间收尾；尾段可能因凑数而放宽标准，速率回升但数据质量下降。按稳态速率乘月数估算，几乎必然高估全年可入组量。把三段分开画，才能在第一个月就判断「这条曲线能不能在窗口内到达目标」。</p></div></div>
+  <div class="slide-foot"><span>25 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、进度与风险：把延期写进计划</div>
+                <div class="compact"><p>预算要按「筛选人数」而不是「入组人数」编制，并把几项常被低估的成本单列：数据管理与统计分析（在方案里只占一行，在结题时最费人力）、监查与差旅、伦理与注册的规费、以及发表与开放获取的费用。团队分工也要写进方案：谁负责入组、谁负责判定、谁负责数据、谁负责统计，关键岗位的替补与培训安排一并写明——人一变动，最先断的往往是判定标准。</p>
+<p>里程碑应当设成「可判断的节点」，而不是日期。可判断的节点是：首例入组、第一月入组量是否达到计划的七成、入组过半时的例数与失访率、末例随访完成、锁库、分析完成。每个节点都要预设「达到什么算通过、达不到走哪条预案」。日期只是提醒，节点才是决策点；把里程碑写成日期，项目就会在到期时才第一次面对「到底做没做到」。节点还有一层用处：它把「感觉进展还行」换成「这个月入组 9 例，计划 14 例，已触发预案」，讨论就从情绪转向数字。</p></div></div>
+  <div class="slide-foot"><span>26 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、进度与风险：把延期写进计划</div>
+                <div class="compact"><p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>27 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、代价与边界</div>
+                <div class="compact dense"><ul><li><strong>方案再细也挡不住执行走样。</strong> 它是约束，不是保证。方案与执行之间的差距，只能靠监查与偏离登记来度量，不能靠承诺来消除。</li><li><strong>伦理审查的严格程度不统一，这不是漏洞而是常态。</strong> 不同机构对同一方案的判断会有差别，跨中心研究须按各中心要求分别报审，时间成本要提前算进进度表。</li><li><strong>数据管理的投入有边际递减。</strong> 10,000 个字段做双录入值得，100 个字段做三录入不值。投入应与数据规模、结局关键性相匹配。</li><li><strong>本章数字为教学设定。</strong> 12 页方案、三次退回、30 周延误、142 例与 68 例、0.80 与 0.46 的把握度、0.8% 与 0.05% 的录入错误率，均为便于复算的合成数据，不对应任何真实机构或课题；实际执行须依所在机构制度与现行规范。</li></ul>
+<p><strong>免责声明：</strong> 本章讨论方案设计、伦理审查与数据管理，属方法学内容，不构成研究结论或临床建议；涉及人体的研究须经伦理审查与知情同意后实施，具体程序以所在机构规定为准。</p></div></div>
+  <div class="slide-foot"><span>28 / 29</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="28">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>29 / 29</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

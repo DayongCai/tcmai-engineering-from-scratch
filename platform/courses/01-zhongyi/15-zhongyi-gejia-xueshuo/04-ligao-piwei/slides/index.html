@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 4 章 · 李杲与脾胃论：内伤也会发热 · 幻灯片</title>
+<title>第 4 章 · 内伤发热：给一个已有 60 条记载的老问题造一套 0 命中的新词 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,95 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 4 章 · 李杲与脾胃论：内伤也会发热</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 4 章 · 内伤发热：给一个已有 60 条记载的老问题造一套 0 命中的新词</h1></div>
+  <div class="slide-foot"><span>1 / 16</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「脾胃之气既伤，而元气亦不能充，而诸病之所由生也」——教材·第4章·4.1（《脾胃论·脾胃虚实传变论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「脾者土也，治中央。」——《素问·太阴阳明论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 16</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">李杲最实用的一条，是把「发热」分成外感与内伤两路：内伤发热没有外邪，补中气即可退。这条区分在当时是救命的——把内伤当外感发汗，人会越治越虚。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">李杲的六个核心词——脾胃、中气、升阳、饮食、劳倦、阴火——在 2,792 条条文里合计命中 68 条，占 2.4%，是八派中的第五位；其中「升阳」命中 0 条，「阴火」命中 0 条。而他要接手的那个问题并非新问题：「胃气」在底本里有 60 条记载，「虚」有 235 条。三个数排在一起是 0 / 68 / 60 —— 新词为空，旧题有存，中间那一步是命名。学派的诞生，往往就是一次成功的命名。</p></div>
+  <div class="slide-foot"><span>3 / 16</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（战乱饥荒年代，劳倦与饮食所伤者众）+ 知识积累（本章 1 单元；「脾胃／中气／升阳／劳倦／阴火」命中 68 条，为八派中第三低）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（金元之际围城、饥馑、劳役之后，一类「因劳倦饮食而发热」的病大量出现，用治外感的汗法一治就坏，医者迫切需要把它从「伤寒」里分出来）+ 知识积累（《素问》论脾胃的文本极厚，本库所收《素问》选读中「脾」281 见、「胃」412 见，足以支撑一套以中焦为轴的理论；而《伤寒论》里「胃气」60 条的存量，提供了现成的问题清单）</p></div>
+  <div class="slide-foot"><span>4 / 16</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/04-ligao-piwei
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、问题：发热被一种解释垄断</div>
+                <div class="compact"><p>在张仲景的框架里，发热的首要归属是外邪。太阳病发热、阳明病发热、少阳病往来寒热——发热是邪正交争的外显，治法总围绕「邪从哪里来、从哪里去」。</p>
+<p>这套解释的覆盖面极大，大到会遮蔽一类病人：<strong>没有受寒、没有表证、脉不浮、却持续发热，而且越用发散越坏。</strong>这类人在承平年代零星出现，在战乱饥馑之后成批出现。当成批出现时，旧解释不是「略有不足」，而是彻底失效——你无法给一个没有邪的人发表。</p>
+<p>失效的症状是诊断上的：病人有热，医生无话可说。这时候出现两种可能的应对。一种是承认自己不懂，把它记为「杂病」搁置；另一种是<strong>给这个热指定一个新的来源</strong>。李杲选了后者，指定的来源是中焦：脾胃之气不足，谷气不能上奉，郁而下流，化为一团「阴火」，于是发热。</p></div></div>
+  <div class="slide-foot"><span>5 / 16</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、问题：发热被一种解释垄断</div>
+                <div class="compact"><p>这个指定的关键不在「阴火」这个词，而在<strong>它把发热的来源从「外」搬到了「内」</strong>。一旦来源在内，治法的方向就整个翻转：不是发表，是升举；不是清热，是补中。同一个症状，两套完全相反的处理，而且都能自圆其说——因为它们对「热从哪来」的回答不同。</p></div></div>
+  <div class="slide-foot"><span>6 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、换词不换题：60 条的存量与 6 条的新词</div>
+                <div class="compact dense"><p>这是本章最需要盯住的一张对照。</p>
+<div class="table-wrap"><table><thead><tr><th>词</th><th>归属</th><th>2,792 条命中</th><th>说明</th></tr></thead><tbody><tr><td>胃气</td><td>底本原有</td><td>60</td><td>经典自带的问题意识</td></tr><tr><td>虚</td><td>底本原有</td><td>235</td><td>极高频，但无部位</td></tr><tr><td>脾胃</td><td>李杲词表</td><td>6</td><td>连用极少，多为并列叙述</td></tr><tr><td>中气</td><td>李杲词表</td><td>12</td><td>偶见，语境多指脉气</td></tr><tr><td>劳倦</td><td>李杲词表</td><td>5</td><td>有，但未与发热挂钩</td></tr><tr><td>升阳</td><td>李杲词表</td><td>0</td><td>治法词，经典全无</td></tr><tr><td>阴火</td><td>李杲词表</td><td>0</td><td>病机词，经典全无</td></tr></tbody></table></div>
+<p>读法是这样的：底本给出了一个<strong>问题</strong>（胃气虚，60 条），但没有给出一个<strong>部位化的答案</strong>——「胃气」讲的是功能状态，不是解剖归属；「虚」讲的是程度，不是位置。李杲做的事，是把「胃气虚」这个散落的功能描述，收拢到「脾胃」这个部位上，再给它配一套治法词（升阳）与一套病机词（阴火）。</p></div></div>
+  <div class="slide-foot"><span>7 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、换词不换题：60 条的存量与 6 条的新词</div>
+                <div class="compact"><p>这就是命名的经济学：<strong>问题越老，命名越值钱。</strong>一个旧问题被新名字接管之后，所有关于这个旧问题的记载都可以被重新解释一遍——60 条「胃气」条文，从此都可以读成「脾胃论的前史」。学派的说服力，很大一部分来自这种追溯性的重读，而不是来自新证据。</p>
+<p>也正因为如此，「命中 0」不能被读成「无据」。升阳、阴火命中 0，只说明这两个词是新的；它们所指的现象在底本里以别的名字存在（胃气、虚、劳倦）。第 1 章已经给出这条判据的形式：<strong>命中 0 的词，标出的是新增问题的位置。</strong>李杲的 0，标出的是「虚而发热」这个当时无名的现象。</p></div></div>
+  <div class="slide-foot"><span>8 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、阴火成立的三个条件，与四种失效</div>
+                <div class="compact"><p>「阴火」这两个字最容易出的错，是把它当成「阴虚之火」的简称。它不是。它的构词方向相反：「阴」在这里指<strong>位</strong>（下、内），不指<strong>质</strong>（津液）。「阴火」是「位于阴分的火」，不是「阴液不足所生的火」。</p>
+<p>按学术史通行的描述，这条链路有三步，三步缺一，命题不成立：</p>
+<p><strong>第一步：脾胃先虚。</strong>这是起点，也是整个框架的地基。没有脾胃虚，后面两步无从发生。这一步的可观察面是：食少、倦怠、气短、脉大而无力。</p>
+<p><strong>第二步：谷气下流。</strong>清气不升，反往下走。这一步是<strong>动力学</strong>的描述，也是全章最容易被跳过的一步——它把「虚」从一个静态的量，变成了一个方向错乱的过程。虚不是「不够」，是「走错了路」。</p>
+<p><strong>第三步：阴火上冲。</strong>下流之气郁而化火，上冲为热。这一步给出的可观察面是：热而躁、口渴而喜热饮、脉数而按之无力。</p></div></div>
+  <div class="slide-foot"><span>9 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、阴火成立的三个条件，与四种失效</div>
+                <div class="compact"><p>三步连起来，构成一个非常特殊的病机：<strong>热的源头在下面，热的表现在上面，而中间的原因是「该升的没升」。</strong>这就是为什么它的治法叫「升阳」而不叫「清热」——你要处理的是方向，不是温度。</p>
+<p>分清这一点，就分清了李杲与朱震亨。两人都说「有火」，都反对一味苦寒，但分歧在源头：李杲的火源于<strong>气机下陷</strong>，朱震亨的火源于<strong>阴不制阳</strong>。前者要升，后者要滋。用滋法治李杲，会把已经下流的谷气再压一层；用升法治朱震亨，会把本已妄动的相火再鼓一鼓。<strong>两个都反对苦寒的学派，彼此之间也互不通用</strong>——这是各家学说最容易被讲丢的一层。</p>
+<p>四条失效各配一条判据，可以收成下面这组。</p>
+<p><strong>失效一：把阴火当实火清。</strong>这是最常见的错，也是李杲立论时最主要的对手。判据很硬：实火清热有效且越快越好；阴火清热初效而后反剧，或热退而人更倦。凡「清之暂效、继则愈清愈热」的，就该考虑方向问题而不是热度问题。</p></div></div>
+  <div class="slide-foot"><span>10 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、阴火成立的三个条件，与四种失效</div>
+                <div class="compact"><p><strong>失效二：把阴火当阴虚滋。</strong>第二常见的错，且更难识别，因为两者都反对苦寒。判据在舌与渴：阴虚者舌红少苔、口干而欲冷饮；阴火者舌淡或胖、口干而欲热饮。渴的<strong>温度偏好</strong>是一个极好的分水岭，比脉象稳定。</p>
+<p><strong>失效三：把「升阳」当「提气」无条件使用。</strong>升举之品性温而升，凡上有实火、中有积滞、下有湿热者，升之则火上添火。底本的 235 条「虚」并不都在中焦，把一切虚都归脾胃，等于把李杲的适用范围从「虚而发热」扩到了「一切虚」——这是学派扩张的典型形态。</p>
+<p><strong>失效四：把「内伤发热」当排除性诊断的终点。</strong>临床上「查不出原因的发热」被归入内伤，是一个逻辑上安全的答案，也是一个可能延误诊断的答案。判据是：<strong>内伤发热的成立，需要三步链各自的正面证据，而不是「外感排除了」这一条负面证据。</strong>只有排除、没有正面证据的归属，是命名的滥用。</p></div></div>
+  <div class="slide-foot"><span>11 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、阴火成立的三个条件，与四种失效</div>
+                <div class="compact"><p>四条判据合起来，可以写成一句检查语：<strong>问这个热「从哪里来、往哪里去、中间卡在哪一步」。</strong>三步都能指出具体观察的，是李杲的适用域；只能指出「不是外感」的，不属于任何学派，只属于待查。</p>
+<p>顺带一个可复算的旁证，说明这套框架后世确实被吸收：本库 132 证的证候库里，气虚族 14 证、痰湿族 9 证，合计 23 证（占 17.4%）挂接在李杲名下；这 23 证的方源中，出自《脾胃论》的有 12 方。文本命中只有 68 条（2.4%），证候覆盖 23 证（17.4%），方源占位 12 方——<strong>三个数一个比一个大，方向与第 1 章的 ρ = 0.19 完全一致：词频低估了这类学派。</strong></p></div></div>
+  <div class="slide-foot"><span>12 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">四、可教性：这套框架为什么能传下来</div>
+                <div class="compact"><p>学派能不能传，不取决于它说得多对，取决于它能不能被<strong>教</strong>。李杲的框架有一个罕见的特点：它的三步链各自对应一个可教的观察（食少倦怠、气短脉大、热而欲热饮），三者都能在诊室里被指认，也都能被写成歌诀。相比之下，「六气皆从火化」的转化规则难以指认具体时点，「三法该尽」的出口顺序难以评估体质——李杲的框架在<strong>可教性</strong>上明显占优。</p>
+<p>代价是可教性会带来简化。三步链一旦被教成「气虚发热用升阳」，第三步「阴火上冲」就会被跳过；跳过之后，「升阳」就退化成一个症状对应的方，而不是一个方向对应的法。教材里大量「某证用某方」的条目，都是这样从机制退化成对子的。</p></div></div>
+  <div class="slide-foot"><span>13 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ul><li><strong>李杲的原书（《脾胃论》《内外伤辨惑论》等）本库未收全文，本章不引其原文。</strong>「阴火」的三步链按学术史通行描述整理，属转述层；本章对该链的拆解（位而非质、方向而非温度）是对通行描述的再表述，不是原文的逐句解释。</li><li><strong>68 与 60 的对照依赖词表选择。</strong>若把「胃气」并入李杲词表，命中会从 68 升到 128，占比从 2.4% 升到 4.6%，八派中的位次也会变。本章刻意不并入，因为「胃气」是底本原有的词，并入等于把底本的功算在学派头上——这一步在方法上必须守住。</li><li><strong>证候库的 23 证与 12 方，是教材整理的挂接关系，不是历史传播的实证。</strong>它说明当代证候学吸收了这套分类，不说明金元之际的实际流传广度。</li><li><strong>「阴火」的现代解释存在多种版本</strong>（气机下陷说、气虚发热说、自体调节说等）。本章只取学术史层面能相互印证的三步链，不介入各家解释之争，也不为任何一种现代机制背书。</li><li><strong>本章不给方药与用量。</strong>「升阳」「补中」只作方向词；凡涉具体方药、用量、用药时长，须依执业医师判断。</li><li><strong>本章不处理李杲与朱震亨之争的临床结论。</strong>哪一类病人该升、哪一类该滋，需要四诊合参与临床证据，本章只给出方向性的判据，不替代辨证。</li></ul></div></div>
+  <div class="slide-foot"><span>14 / 16</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><blockquote><p><strong>免责声明：</strong> 本章为学术史与文本统计的教学整理，命中数可由本库 <code>standards/{shanghan,jingui,wenbing}/底本.json</code> 与 <code>standards/zhenghou/证候库.json</code> 复算；本章不构成诊疗建议，读者不可据以自行用药。</p></blockquote></div></div>
+  <div class="slide-foot"><span>15 / 16</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>16 / 16</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

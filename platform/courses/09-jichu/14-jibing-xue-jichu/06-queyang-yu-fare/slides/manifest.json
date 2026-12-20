@@ -1,7 +1,7 @@
 {
   "chapter": "06-queyang-yu-fare",
-  "slideCount": 14,
-  "segmentCount": 10,
+  "slideCount": 29,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
@@ -31,46 +31,121 @@
     {
       "n": 6,
       "segment": 5,
-      "chars": 90
+      "chars": 399
     },
     {
       "n": 7,
+      "segment": 5,
+      "chars": 371
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 105
+    },
+    {
+      "n": 9,
       "segment": 6,
       "chars": 370
     },
     {
-      "n": 8,
+      "n": 10,
       "segment": 6,
-      "chars": 243
+      "chars": 359
     },
     {
-      "n": 9,
+      "n": 11,
+      "segment": 6,
+      "chars": 413
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 282
+    },
+    {
+      "n": 13,
       "segment": 7,
       "chars": 356
     },
     {
-      "n": 10,
+      "n": 14,
       "segment": 7,
-      "chars": 84
+      "chars": 312
     },
     {
-      "n": 11,
+      "n": 15,
+      "segment": 7,
+      "chars": 120
+    },
+    {
+      "n": 16,
       "segment": 8,
       "chars": 357
     },
     {
-      "n": 12,
+      "n": 17,
       "segment": 8,
-      "chars": 84
+      "chars": 388
     },
     {
-      "n": 13,
+      "n": 18,
       "segment": 9,
+      "chars": 277
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 365
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 310
+    },
+    {
+      "n": 21,
+      "segment": 10,
+      "chars": 298
+    },
+    {
+      "n": 22,
+      "segment": 10,
+      "chars": 381
+    },
+    {
+      "n": 23,
+      "segment": 10,
+      "chars": 313
+    },
+    {
+      "n": 24,
+      "segment": 10,
+      "chars": 372
+    },
+    {
+      "n": 25,
+      "segment": 10,
+      "chars": 344
+    },
+    {
+      "n": 26,
+      "segment": 10,
+      "chars": 412
+    },
+    {
+      "n": 27,
+      "segment": 10,
+      "chars": 162
+    },
+    {
+      "n": 28,
+      "segment": 11,
       "chars": 359
     },
     {
-      "n": 14,
-      "segment": 10,
+      "n": 29,
+      "segment": 12,
       "chars": 52
     }
   ]

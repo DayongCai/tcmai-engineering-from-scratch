@@ -52,6 +52,26 @@ function sha256File(p) {
   return h.digest('hex');
 }
 
+/** 找一门课这些章在 HLS 侧最新一次改动的时间（分钟级足够，用来判断包是否过期） */
+function newestSourceMtime(courseId, slugs) {
+  let newest = 0;
+  const walk = (dir) => {
+    let ents;
+    try { ents = fs.readdirSync(dir, { withFileTypes: true }); } catch { return; }
+    for (const e of ents) {
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) walk(p);
+      else { try { const m = fs.statSync(p).mtimeMs; if (m > newest) newest = m; } catch { /* 忽略 */ } }
+    }
+  };
+  for (const slug of slugs) walk(path.join(HLS_ROOT, courseId, slug));
+  try {
+    const pm = fs.statSync(path.join(HLS_ROOT, courseId, 'publish.json')).mtimeMs;
+    if (pm > newest) newest = pm;
+  } catch { /* publish.json 缺失时由上游报错 */ }
+  return newest;
+}
+
 /** 按章把一门课切成若干卷（不拆章——拆了章就不是「完整一集」了） */
 function splitParts(chapters, maxBytes) {
   const parts = [];
@@ -89,10 +109,18 @@ function packCourse(courseId) {
     const expectedBytes = chs.reduce((a, c) => a + c.bytes, 0);
 
     if (fs.existsSync(out) && fs.statSync(out).size > 0) {
-      // 幂等：已存在就只重新登记（体积/哈希重算，防止半截文件被当成成品）
-      const size = fs.statSync(out);
-      console.log(`  · ${name} 已有 ${(size.size / 1048576).toFixed(0)} MB，重算 sha256 …`);
-    } else {
+      // 幂等，但不能只看「文件名在不在」：正文/成片重渲后源目录比包新，就得重打。
+      // 旧行为只重算 sha256，结果把 11-28 的旧包当成新包上传（与配音缓存同一个坑）。
+      const newest = newestSourceMtime(courseId, chs.map((c) => c.slug));
+      if (newest > fs.statSync(out).mtimeMs) {
+        console.log(`  · ${name} 已有但源已更新（包 ${new Date(fs.statSync(out).mtimeMs).toISOString().slice(0, 16)} < 源 ${new Date(newest).toISOString().slice(0, 16)}），重打`);
+        fs.unlinkSync(out);
+      } else {
+        const size = fs.statSync(out);
+        console.log(`  · ${name} 已有 ${(size.size / 1048576).toFixed(0)} MB，源未变，重算 sha256 …`);
+      }
+    }
+    if (!fs.existsSync(out)) {
       process.stdout.write(`  · ${name} ← ${chs.length} 章（源 ${(expectedBytes / 1048576).toFixed(0)} MB）… `);
       // -C 到课时目录，包内路径保持 <course>/<slug>/…，解压后能直接对着 index.json 用
       // 不压缩：HLS 分片已是压缩码流；且 Node 调到的可能是 System32 的 bsdtar，

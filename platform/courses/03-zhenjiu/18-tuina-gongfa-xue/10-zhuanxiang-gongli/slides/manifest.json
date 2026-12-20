@@ -1,6 +1,6 @@
 {
   "chapter": "10-zhuanxiang-gongli",
-  "slideCount": 18,
+  "slideCount": 28,
   "segmentCount": 8,
   "slides": [
     {
@@ -76,20 +76,70 @@
     {
       "n": 15,
       "segment": 6,
-      "chars": 359
+      "chars": 420
     },
     {
       "n": 16,
+      "segment": 6,
+      "chars": 340
+    },
+    {
+      "n": 17,
+      "segment": 6,
+      "chars": 359
+    },
+    {
+      "n": 18,
+      "segment": 6,
+      "chars": 407
+    },
+    {
+      "n": 19,
+      "segment": 6,
+      "chars": 386
+    },
+    {
+      "n": 20,
+      "segment": 6,
+      "chars": 404
+    },
+    {
+      "n": 21,
+      "segment": 6,
+      "chars": 391
+    },
+    {
+      "n": 22,
+      "segment": 6,
+      "chars": 414
+    },
+    {
+      "n": 23,
+      "segment": 6,
+      "chars": 347
+    },
+    {
+      "n": 24,
+      "segment": 6,
+      "chars": 364
+    },
+    {
+      "n": 25,
+      "segment": 6,
+      "chars": 77
+    },
+    {
+      "n": 26,
       "segment": 7,
       "chars": 391
     },
     {
-      "n": 17,
+      "n": 27,
       "segment": 7,
       "chars": 373
     },
     {
-      "n": 18,
+      "n": 28,
       "segment": 8,
       "chars": 52
     }

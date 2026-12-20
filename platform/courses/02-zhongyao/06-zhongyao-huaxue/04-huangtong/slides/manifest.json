@@ -1,7 +1,7 @@
 {
   "chapter": "04-huangtong",
-  "slideCount": 18,
-  "segmentCount": 10,
+  "slideCount": 32,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -81,16 +81,86 @@
     {
       "n": 16,
       "segment": 9,
-      "chars": 406
+      "chars": 300
     },
     {
       "n": 17,
       "segment": 9,
-      "chars": 237
+      "chars": 321
     },
     {
       "n": 18,
+      "segment": 9,
+      "chars": 241
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 279
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 320
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 409
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 390
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 360
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 196
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 225
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 289
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 354
+    },
+    {
+      "n": 28,
+      "segment": 9,
+      "chars": 357
+    },
+    {
+      "n": 29,
+      "segment": 9,
+      "chars": 142
+    },
+    {
+      "n": 30,
       "segment": 10,
+      "chars": 406
+    },
+    {
+      "n": 31,
+      "segment": 10,
+      "chars": 237
+    },
+    {
+      "n": 32,
+      "segment": 11,
       "chars": 52
     }
   ]

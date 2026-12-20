@@ -1,6 +1,6 @@
 {
   "chapter": "07-duyao-peiwu",
-  "slideCount": 18,
+  "slideCount": 30,
   "segmentCount": 12,
   "slides": [
     {
@@ -30,66 +30,126 @@
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 326
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 257
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 302
+    },
+    {
+      "n": 9,
+      "segment": 5,
+      "chars": 161
+    },
+    {
+      "n": 10,
       "segment": 6,
       "chars": 408
     },
     {
-      "n": 7,
+      "n": 11,
       "segment": 6,
       "chars": 344
     },
     {
-      "n": 8,
+      "n": 12,
       "segment": 6,
-      "chars": 87
+      "chars": 389
     },
     {
-      "n": 9,
+      "n": 13,
+      "segment": 6,
+      "chars": 392
+    },
+    {
+      "n": 14,
       "segment": 7,
       "chars": 340
     },
     {
-      "n": 10,
+      "n": 15,
       "segment": 7,
-      "chars": 164
+      "chars": 405
     },
     {
-      "n": 11,
+      "n": 16,
+      "segment": 7,
+      "chars": 333
+    },
+    {
+      "n": 17,
+      "segment": 7,
+      "chars": 243
+    },
+    {
+      "n": 18,
       "segment": 8,
       "chars": 400
     },
     {
-      "n": 12,
+      "n": 19,
       "segment": 8,
-      "chars": 155
+      "chars": 312
     },
     {
-      "n": 13,
+      "n": 20,
+      "segment": 8,
+      "chars": 402
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 258
+    },
+    {
+      "n": 22,
       "segment": 9,
       "chars": 383
     },
     {
-      "n": 14,
+      "n": 23,
       "segment": 9,
-      "chars": 120
+      "chars": 410
     },
     {
-      "n": 15,
+      "n": 24,
+      "segment": 9,
+      "chars": 367
+    },
+    {
+      "n": 25,
       "segment": 10,
       "chars": 328
     },
     {
-      "n": 16,
+      "n": 26,
+      "segment": 10,
+      "chars": 411
+    },
+    {
+      "n": 27,
+      "segment": 10,
+      "chars": 137
+    },
+    {
+      "n": 28,
       "segment": 11,
       "chars": 331
     },
     {
-      "n": 17,
+      "n": 29,
       "segment": 11,
       "chars": 152
     },
     {
-      "n": 18,
+      "n": 30,
       "segment": 12,
       "chars": 52
     }

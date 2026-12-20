@@ -60,93 +60,174 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <div id="deck">
 <section class="slide" data-i="0">
   <div class="slide-inner"><h1 class="big">第 9 章 · 特定穴是同一批穴上越挂越多的牌子，不是六类并列的穴</h1></div>
-  <div class="slide-foot"><span>1 / 17</span><span>title</span></div>
+  <div class="slide-foot"><span>1 / 30</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
   <div class="slide-inner"><blockquote class="motto">「所出为井，所溜为荥，所注为输，所行为经，所入为合」——《灵枢·九针十二原》</blockquote></div>
-  <div class="slide-foot"><span>2 / 17</span><span>motto</span></div>
+  <div class="slide-foot"><span>2 / 30</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
   <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">库内 270 穴有 102 个挂了特定穴标签，共 13 类。把标签数加起来会撞上一处自相矛盾：井 11、荥 10、输 2、经 8、合 9，合计 40，而十二经五输穴应有 60 个。差的 20 个不是教材没讲——库内实有 50 个五输穴，其中 10 个被别的类别占了名分：太渊记作八会穴，足三里记作下合穴，太白、神门、太溪、大陵、太冲记作原穴，后溪、足临泣记作八脉交会穴，阳陵泉记作八会穴。募穴上再演一遍：十二募穴库内只标了 7 个，而膻中、中脘、章门三穴明明在库内，标签却是八会穴。十三类里只有八会穴 8/8 满额，因为它只跟八个穴打交道，不与谁抢位置。一个穴只能挂一块牌子，而一个穴可以有三种用法——这是本章要处理的第一处失真。</p></div>
-  <div class="slide-foot"><span>3 / 17</span><span>problem</span></div>
+  <div class="slide-foot"><span>3 / 30</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
   <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（腕踝以下那一段只有几寸长，却要依次放下井、荥、输、经、合五个刻度；指下摸不出「这是井不是荥」，只能靠一套命名把位置钉死，于是分类必须先于触摸存在）+ 知识积累（五输之名出自《灵枢》，原穴、络穴、郄穴、俞募、八会、下合、八脉交会分别成于《难经》《甲乙经》《针灸聚英》等不同年代的追加，每一代都在同一批穴上再挂一块牌子；牌子越挂越多，穴还是那些穴）</p></div>
-  <div class="slide-foot"><span>4 / 17</span><span>roots</span></div>
+  <div class="slide-foot"><span>4 / 30</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
   <div class="slide-inner"><div class="kicker">一、102 块牌子，13 个类别，只有一处满额</div>
                 <div class="compact"><p>先把现算的数摆开。这不是教材的穴数，是穴位库里 <code>特定穴</code> 字段的实际取值分布：</p></div></div>
-  <div class="slide-foot"><span>5 / 17</span><span>body</span></div>
+  <div class="slide-foot"><span>5 / 30</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
   <div class="slide-inner"><div class="kicker">一、102 块牌子，13 个类别，只有一处满额</div>
                 <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>类别</th><th>标签</th><th>应有</th><th>差</th><th>差在哪</th></tr></thead><tbody><tr><td>井穴</td><td>11</td><td>12</td><td>1</td><td>至阴不在库</td></tr><tr><td>荥穴</td><td>10</td><td>12</td><td>2</td><td>大都、足通谷不在库</td></tr><tr><td>输穴</td><td>2</td><td>12</td><td>10</td><td>五条阴经以输为原，被原穴标签占走；太渊记作八会穴；后溪、足临泣记作八脉交会穴；陷谷、束骨不在库</td></tr><tr><td>经穴</td><td>8</td><td>12</td><td>4</td><td>解溪、商丘、昆仑、中封不在库</td></tr><tr><td>合穴</td><td>9</td><td>12</td><td>3</td><td>委中不在库；足三里记作下合穴、阳陵泉记作八会穴</td></tr><tr><td>原穴</td><td>9</td><td>12</td><td>3</td><td>太渊记作八会穴；冲阳、京骨不在库</td></tr><tr><td>络穴</td><td>8</td><td>16</td><td>8</td><td>十五别络加大包，库内只收 8</td></tr><tr><td>郄穴</td><td>11</td><td>16</td><td>5</td><td>地机、金门、中都、跗阳不在库；会宗在库却无标签</td></tr><tr><td>募穴</td><td>7</td><td>12</td><td>5</td><td>膻中、中脘、章门记作八会穴；巨阙、石门不在库</td></tr><tr><td>背俞穴</td><td>10</td><td>12</td><td>2</td><td>大肠俞、膀胱俞不在库</td></tr><tr><td>八会穴</td><td>8</td><td>8</td><td>0</td><td>唯一满额</td></tr><tr><td>八脉交会穴</td><td>7</td><td>8</td><td>1</td><td>申脉不在库</td></tr><tr><td>下合穴</td><td>2</td><td>6</td><td>4</td><td>阳陵泉记作八会穴；委中、委阳、下巨虚不在库</td></tr></tbody></table></div></div></div>
-  <div class="slide-foot"><span>6 / 17</span><span>body</span></div>
+  <div class="slide-foot"><span>6 / 30</span><span>body</span></div>
 </section>
 <section class="slide" data-i="6">
   <div class="slide-inner"><div class="kicker">一、102 块牌子，13 个类别，只有一处满额</div>
                 <div class="compact"><p>合计 102 块牌子。这张表最容易被误读成「教材不全」，它其实是「字段只能存一个值」。同一批穴在两千多年里被反复编目：战国给它们排了五输的次序，汉代补了原穴与络穴，晋代把郄穴凑成十六，金元把俞募配成对，明代又把八会与八脉交会编进来。<strong>每一次编目都是一次新增，而不是一次替换。</strong> 于是到了要写进一个字段的时候，只能挑一个身份写——挑哪个都合理，丢哪个都失真。</p>
-<p>八会穴满额不是因为它更重要，是因为它的成员本来就只被当作八会穴使用：阳陵泉虽兼胆经合穴与胆之下合穴，底本仍把它编进八会；悬钟、膈俞、大杼除八会之外没有第二个常用身份。<strong>一个类别的完整度，取决于它与其他类别争不争同一批穴，而不取决于它的理论地位。</strong></p></div></div>
-  <div class="slide-foot"><span>7 / 17</span><span>body</span></div>
+<p>「应有」那一栏也要交代来路。五输 60（十二经各五）、原 12（十二经各一）、络 16（十五别络加脾之大络）、郄 16、募 12、背俞 12、下合 6、八脉交会 8、八会 8——这些数目各有各的出处，不是同一次统计的产物。<strong>把它们并成一列，等于把九套不同年代的账本合成一张表</strong>；表能做，但每一格的口径都得记住。谁若以为「60 与 12 是同一层级的数」，就会在「为什么原穴只有 12 而络穴有 16」这类问题上绕不出来。</p></div></div>
+  <div class="slide-foot"><span>7 / 30</span><span>body</span></div>
 </section>
 <section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、102 块牌子，13 个类别，只有一处满额</div>
+                <div class="compact"><p>十三类的层积关系还可以按年代粗排一下：五输之名出自《灵枢》，原穴与俞募成于《难经》与《甲乙经》一系，郄穴凑成十六晚于前两者，八会与八脉交会再晚。<strong>越晚出的类别，成员越不按位置规则分布</strong>——这正好解释了为什么五输最整齐、八会最散：前者是按框架生成的，后者是从既有穴位里追认的。</p>
+<p>八会穴满额不是因为它更重要，是因为它的成员本来就只被当作八会穴使用：阳陵泉虽兼胆经合穴与胆之下合穴，底本仍把它编进八会；悬钟、膈俞、大杼除八会之外没有第二个常用身份。<strong>一个类别的完整度，取决于它与其他类别争不争同一批穴，而不取决于它的理论地位。</strong></p></div></div>
+  <div class="slide-foot"><span>8 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、102 块牌子，13 个类别，只有一处满额</div>
+                <div class="compact"><p>募穴 7/12 的缺口，比络穴的 8/16 更值得看一眼，因为它缺的恰好是最出名的几个：膻中、中脘、章门三穴都在库内，标签却是八会穴（气会、腑会、脏会）；巨阙、石门根本不在库。<strong>所以「募穴只有七个」这句话，把三个最重要的募穴漏掉了</strong>——漏的原因不是它们不重要，是它们太重要，重要到被另一套体系抢先编了进去。这是第 1 章「一个字段只能存一个值」的最直观后果。</p>
+<p>阴经「以输为原」还省下了一个位置，这一点常被漏算。十二经各有五输，若每条经再单立一个原穴，就该有 60 加 12 个点；阴经以输为原，省下 6 个点，于是全身的「五输加原」只有 66 个位置而不是 72。<strong>这个「省」不是减法，是把两个身份压在一个点上</strong>——所以阴经的输穴同时是原穴，阳经的输穴与原穴分处两地。六与六之差，就是阴经与阳经在结构上的第一处不对称，也是后面所有「为什么阳经多一个」问题的源头。</p></div></div>
+  <div class="slide-foot"><span>9 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
   <div class="slide-inner"><div class="kicker">二、五输：一条线上的五个刻度</div>
                 <div class="compact dense"><p>《灵枢·九针十二原》把经气在四肢末端的行程切成五段：出为井、溜为荥、注为输、行为经、入为合。《难经·六十八难》再给每段配一句主治——「井主心下满，荥主身热，输主体重节痛，经主喘咳寒热，合主逆气而泄」。合起来是一条从指尖往肘膝走的线，五个点各管一段。</p>
 <p>拿肺经这条线核对底本的刺灸，会看到一个反直觉的结果：</p>
 <div class="table-wrap"><table><thead><tr><th>刻度</th><th>穴</th><th>底本刺灸</th><th>深度（寸）</th></tr></thead><tbody><tr><td>井</td><td>少商</td><td>浅刺 0.1 寸，或点刺出血</td><td>0.1</td></tr><tr><td>荥</td><td>鱼际</td><td>直刺 0.5～0.8 寸；可灸；治小儿疳积可用割治法</td><td>0.5～0.8</td></tr><tr><td>输</td><td>太渊</td><td>避开桡动脉，直刺 0.3～0.5 寸</td><td>0.3～0.5</td></tr><tr><td>经</td><td>经渠</td><td>避开桡动脉，直刺 0.3～0.5 寸</td><td>0.3～0.5</td></tr><tr><td>合</td><td>尺泽</td><td>直刺 0.8～1.2 寸，或点刺出血</td><td>0.8～1.2</td></tr></tbody></table></div></div></div>
-  <div class="slide-foot"><span>8 / 17</span><span>body</span></div>
-</section>
-<section class="slide" data-i="8">
-  <div class="slide-inner"><div class="kicker">二、五输：一条线上的五个刻度</div>
-                <div class="compact"><p>如果「井→合」是经气由浅入深，深度该逐格递增。实际是 0.1、0.5～0.8、0.3～0.5、0.3～0.5、0.8～1.2：<strong>第三、四格反而比第二格浅</strong>，因为太渊与经渠底下正压着桡动脉，底本的红线写得明白——「穴下为桡动脉，针刺时须避开血管」。</p>
-<p><strong>五输的「由浅入深」是气机模型，不是进针深度表。</strong> 这两件事在教材上共用「浅深」两个字，落到数字上就分家了：一个说的是邪气在哪一层，一个说的是针尖离血管还有几毫米。混着记的人会在太渊上扎 0.8 寸，而那句话的意思是「别扎到动脉」。</p></div></div>
-  <div class="slide-foot"><span>9 / 17</span><span>body</span></div>
-</section>
-<section class="slide" data-i="9">
-  <div class="slide-inner"><div class="kicker">二、五输：一条线上的五个刻度</div>
-                <div class="compact"><p>第二个失真在输穴与原穴。底本写神门的定位是「为输穴、原穴：在腕前区，腕掌侧远端横纹尺侧端」，写太白是「脾经输穴、原穴」，写太溪是「肾经输穴、原穴」。六条阴经皆同此制——<strong>「所注为输」与「原气留止」在阴经上落在同一个点</strong>，因为阴经没有独立的原穴，以输代原。这件事在字段里表现为输穴只剩 2 个（三间、中渚，都是阳经）：另外 10 个里，神门、太白、太溪、大陵、太冲被原穴标签占走，太渊被八会穴占走，后溪、足临泣被八脉交会穴占走，陷谷、束骨不在库。谁若按字段统计「输穴只有两个」，结论会与教材相反。</p></div></div>
-  <div class="slide-foot"><span>10 / 17</span><span>body</span></div>
+  <div class="slide-foot"><span>10 / 30</span><span>body</span></div>
 </section>
 <section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、五输：一条线上的五个刻度</div>
+                <div class="compact"><p>如果「井→合」是经气由浅入深，深度该逐格递增。实际是 0.1、0.5～0.8、0.3～0.5、0.3～0.5、0.8～1.2：<strong>第三、四格反而比第二格浅</strong>，因为太渊与经渠底下正压着桡动脉，底本的红线写得明白——「穴下为桡动脉，针刺时须避开血管」。</p>
+<p><strong>五输的「由浅入深」是气机模型，不是进针深度表。</strong> 这两件事在教材上共用「浅深」两个字，落到数字上就分家了：一个说的是邪气在哪一层，一个说的是针尖离血管还有几毫米。混着记的人会在太渊上扎 0.8 寸，而那句话的意思是「别扎到动脉」。</p>
+<p>《难经·六十八难》给每一格配的主治，是五输最实用的一层：「井主心下满，荥主身热，输主体重节痛，经主喘咳寒热，合主逆气而泄」。<strong>五句话、五个方向，把「格位」变成了「问诊入口」。</strong> 病人说心下满，先想井穴；说身热，先想荥穴；说身体沉重、关节痛，先想输穴。这套配对不是按解剖来的，是按「邪气深浅」来的——与进针深度是两回事，正好证明格位与深度脱钩。</p></div></div>
+  <div class="slide-foot"><span>11 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、五输：一条线上的五个刻度</div>
+                <div class="compact"><p>井穴在指端这件事，本身也有一个解释：指端是经气「所出」之处，最浅、最末、最易得气。<strong>所以井穴的操作几乎全是点刺放血</strong>——位置太浅，容不下留针；而放血恰好是浅刺激里最强的一种。这一条把「位置」与「操作」接上了：不是教材偏爱放血，是那个位置只允许这种操作。</p>
+<p>第二个失真在输穴与原穴。底本写神门的定位是「为输穴、原穴：在腕前区，腕掌侧远端横纹尺侧端」，写太白是「脾经输穴、原穴」，写太溪是「肾经输穴、原穴」。六条阴经皆同此制——<strong>「所注为输」与「原气留止」在阴经上落在同一个点</strong>，因为阴经没有独立的原穴，以输代原。这件事在字段里表现为输穴只剩 2 个（三间、中渚，都是阳经）：另外 10 个里，神门、太白、太溪、大陵、太冲被原穴标签占走，太渊被八会穴占走，后溪、足临泣被八脉交会穴占走，陷谷、束骨不在库。谁若按字段统计「输穴只有两个」，结论会与教材相反。</p></div></div>
+  <div class="slide-foot"><span>12 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
   <div class="slide-inner"><div class="kicker">三、原络：一条经上的两个接口</div>
                 <div class="compact"><p>原穴十二，库内 9 个。底本在太白条下把原穴的功能说尽了：引「五脏有疾，当取之十二原」，并解作「原穴为脏腑原气所过留止之处」。所以原穴是一条经通向本脏腑的接口。</p>
 <p>络穴十六（十五别络加脾之大络大包），库内 8 个。底本在公孙条下把络穴说尽了：「脾经络穴，络脉从本穴别走足阳明胃经，能沟通表里两经」。所以络穴是一条经通向表里经的接口。</p>
 <p>两个接口的区别只有一句：<strong>原穴管本脏，络穴管对面的那一脏。</strong> 于是在同一条经上，肺的窗口是太渊，通向大肠的窗口是列缺；心的窗口是神门，通向小肠的窗口是通里；脾的窗口是太白，通向胃的窗口是公孙。底本把公孙同时写成「脾经络穴」与「八脉交会穴之一，通于冲脉」——一个穴上有两个窗口，这正是字段只能记一个值的地方。</p></div></div>
-  <div class="slide-foot"><span>11 / 17</span><span>body</span></div>
+  <div class="slide-foot"><span>13 / 30</span><span>body</span></div>
 </section>
-<section class="slide" data-i="11">
+<section class="slide" data-i="13">
   <div class="slide-inner"><div class="kicker">三、原络：一条经上的两个接口</div>
-                <div class="compact"><p>这也解释了为什么库内络穴缺得最多（8/16）：十五别络里有一半落在肘膝以下的远端，而远端穴在本书的收录里本来就偏少；另一半落在头面躯干（长强、大包、鸠尾等），底本讲得不细。<strong>缺的不是理论，是收录范围。</strong> 把 8/16 读成「络穴只有八个」是彻底的误读。</p></div></div>
-  <div class="slide-foot"><span>12 / 17</span><span>body</span></div>
+                <div class="compact"><p>这也解释了为什么库内络穴缺得最多（8/16）：十五别络里有一半落在肘膝以下的远端，而远端穴在本书的收录里本来就偏少；另一半落在头面躯干（长强、大包、鸠尾等），底本讲得不细。<strong>缺的不是理论，是收录范围。</strong> 把 8/16 读成「络穴只有八个」是彻底的误读。</p>
+<p>原穴的原理在教材里有一句原话可依：引「五脏有疾，当取之十二原」，解作「原穴为脏腑原气所过留止之处」。<strong>这句话把原穴的适用范围限定了：它管的是「五脏有疾」，不是「一切病」。</strong> 所以原穴的主治表里，脏病排在前面，经络肢体病排在后面；把它当「本经万能穴」，是把一句有范围的话读成了无限定的话。</p></div></div>
+  <div class="slide-foot"><span>14 / 30</span><span>body</span></div>
 </section>
-<section class="slide" data-i="12">
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、原络：一条经上的两个接口</div>
+                <div class="compact"><p>十五别络与脾之大络的数目关系也要说清：十二经各有一别络，加任脉、督脉各一，再加脾之大络，共十六。<strong>这个「十六」不是「十六经」，而是「十五条别络加一条大络」</strong>——口径不同，说法就不同。库内 8 个的缺口，一半落在头面躯干的别络上（长强、大包、鸠尾等），一半落在肘膝以下的远端；缺的不是理论，是收录范围，这一点在第三节已经说过。</p>
+<p>俞募的空间关系值得再用一句话收紧：背俞在后正中线旁开，募穴在前正中线旁开或中线，两者把同一个脏腑夹在中间。<strong>这个「夹」不是比喻，是三维关系</strong>——前腹壁、胸腔/腹腔、后背，三个面依次排开，俞与募正好落在最外两层。理解了这一层，「俞募配穴」就不是一条口诀，而是一个几何事实。</p></div></div>
+  <div class="slide-foot"><span>15 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、原络：一条经上的两个接口</div>
+                <div class="compact"><p>下合穴则是另一条线：六腑之气在下肢的三个穴位上汇合（胃、大肠、小肠在足三里、上巨虚、下巨虚；胆、膀胱、三焦在阳陵泉、委中、委阳）。<strong>「合治内腑」这四个字，把下合穴的适用范围限定在腑病</strong>，与五输的「合主逆气而泄」不是一回事。两组「合」字重名而所指不同：一个是五输的第五格，一个是六腑的下合点；库内足三里与阳陵泉各只能记一个，正是这两种「合」在同一批穴上撞车的证据。</p></div></div>
+  <div class="slide-foot"><span>16 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
   <div class="slide-inner"><div class="kicker">四、俞募：一前一后夹住同一个脏腑</div>
                 <div class="compact"><p>背俞穴在背腰，募穴在胸腹，两者夹住的是同一个脏腑。底本在肺俞条下把这条规则直接写成了配穴法：「常与中府（肺之募穴）配伍，为俞募配穴之代表」。</p>
 <p>两个坐标系在定位文本里是对称的：</p>
 <ul><li>肺俞：「在脊柱区，第 3 胸椎棘突下，后正中线旁开 1.5 寸」——纵坐标是棘突序数，横坐标是后正中线旁开。</li><li>中府：「在胸部，横平第 1 肋间隙，锁骨下窝外侧，前正中线旁开 6 寸」——纵坐标是肋间隙序数，横坐标是前正中线旁开。</li></ul>
 <p>一个用椎骨数，一个用肋骨数；一个在后，一个在前；旁开的 1.5 寸与 6 寸看着毫不相干，其实是同一套骨度分寸在两个面上的投影。<strong>俞募之所以能配，前提是两者都能被同一套骨度坐标定位。</strong> 换成阿是穴就没有俞募配穴，因为后者没有坐标。</p></div></div>
-  <div class="slide-foot"><span>13 / 17</span><span>body</span></div>
+  <div class="slide-foot"><span>17 / 30</span><span>body</span></div>
 </section>
-<section class="slide" data-i="13">
+<section class="slide" data-i="17">
   <div class="slide-inner"><div class="kicker">四、俞募：一前一后夹住同一个脏腑</div>
                 <div class="compact"><p>底本在这里留了一处体例不齐，值得单独指出：中脘的定位字段写的是「胃之募穴；八会穴之腑会」，膻中的定位字段写的是「心包之募穴；八会穴之气会」。<strong>定位字段里装的是身份，不是位置。</strong> 从数据角度这是一处污染——按「定位」取值的人会拿到一句职衔。但它同时是本章最好的证据：底本自己也知道一个穴可以有两重身份，只是没有第二个字段可以放。</p>
 <p>阳陵泉更彻底。底本写「阳陵泉为足少阳胆经合穴，又是胆之下合穴、八会穴之筋会」——三重身份，字段里只有「八会穴」一个。同一条还说「其二，为八会穴之筋会，筋会治筋病，凡筋脉拘急、屈伸不利之筋病皆可用之」。三种用法在同一段里并列，任何一种单独拿出来都不算错，单独拿出来都不够用。</p></div></div>
-  <div class="slide-foot"><span>14 / 17</span><span>body</span></div>
+  <div class="slide-foot"><span>18 / 30</span><span>body</span></div>
 </section>
-<section class="slide" data-i="14">
-  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、特定穴的取法：先定身份，还是先找位置</div>
+                <div class="compact"><p>特定穴的取法有两套顺序，各有各的用处。</p>
+<p>第一套是「先定身份，再找位置」。要取五输，就先知道它在这一条线的第几格，再按梯度去找：井在指端，荥在掌或跖，输在腕或踝，经在前臂或小腿，合在肘或膝。这一套顺序的好处是可推——知道格位就知道大概在哪一段，不必逐穴记坐标。<strong>五输是十三类里唯一可以用「位置规则」推出来的一类</strong>，其余十二类都不能。</p>
+<p>第二套是「先找位置，再查身份」。背俞在棘突旁开，募穴在胸腹的中线或旁开，络穴在腕上或前臂下段，郄穴散在前臂与小腿——这些位置只能记，不能推。到了位置再查它挂什么牌子：这个点是原穴还是络穴，是郄穴还是八会。<strong>这一套顺序的用处是「到了一个已知的点，判断它能做什么」</strong>，与第一套正好相反。</p></div></div>
+  <div class="slide-foot"><span>19 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、特定穴的取法：先定身份，还是先找位置</div>
+                <div class="compact"><p>两套顺序在一件事上会合：八会穴。八会的成员散在全身（脏会章门、腑会中脘、气会膻中、血会膈俞、筋会阳陵泉、脉会太渊、骨会大杼、髓会悬钟），位置毫无规律，只能逐个记。<strong>但每一个八会穴的身份都以「会」字打头，取穴时先问「这一病属于哪一会」</strong>——筋病找筋会，脉病找脉会，骨病找骨会。这是「先定身份」的一次特殊应用：身份不是按位置推的，是按病性查的。</p>
+<p>于是取穴的实际流程可以写成一个三段式：<strong>按经找五输（梯度可推），按段找原络郄（就近记），按脏腑找俞募（前后对）</strong>。三段各管一类问题，混着用会绕远路。比如要取一个「本经虚证」的穴，先在五输里找母子（可推），不必去翻原穴表；要取一个「表里同病」的穴，直接找络穴（就近），不必绕五输。</p></div></div>
+  <div class="slide-foot"><span>20 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、特定穴的取法：先定身份，还是先找位置</div>
+                <div class="compact"><p>还有一条容易被忽略：特定穴的取法要与「同身寸」配合，但配合的方式各不相同。五输的梯度是「段」，与寸无关；背俞的旁开是「寸」，要按骨度折；募穴的旁开与肋间也要按骨度折。<strong>所以同一张特定穴表里，有的格位是「第几格」，有的是「旁开几分」，单位不统一。</strong> 读表时先看这一格用的是哪种单位，再决定怎么量。</p>
+<p>三段式还有一个次序上的理由：<strong>从「可推」到「须记」，成本递增。</strong> 五输可以推，所以先查；原络郄在固定段落，记住段位即可，所以次查；俞募要按脏腑逐个对，成本最高，所以最后查。反过来先查俞募，会在「哪一个背俞对应这一脏」上耗掉大量时间，而答案本来可以靠五输推出来。<strong>取穴的效率，取决于查表的次序是否与信息的可推性一致。</strong></p></div></div>
+  <div class="slide-foot"><span>21 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、特定穴的取法：先定身份，还是先找位置</div>
+                <div class="compact"><p>102/270 这个分母也要交代：270 是库内全部穴位条目，102 是其中「特定穴」字段非空的条目数。<strong>分母包含大量没有标签的穴</strong>（四肢远端的次要穴、头面的局部穴），所以 102/270 这个比例不能读成「三成八的穴是特定穴」，只能读成「库内三成八的条目挂了标签」。把比例当覆盖率，是统计口径最常见的误用。</p></div></div>
+  <div class="slide-foot"><span>22 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">六、特定穴主治的层次：一个穴挂三块牌子怎么排</div>
+                <div class="compact"><p>一个穴挂多块牌子，主治也就有多个方向。太渊是最清楚的例子：它是肺经输穴（五行属土）、肺经原穴、又是脉会。三个身份给三个方向——输穴主「体重节痛」、原穴主本经虚实、脉会主脉病（无脉症）。<strong>三个方向都能用，但用哪一个取决于病是什么。</strong></p>
+<p>排的顺序有两条依据，可以并用。</p>
+<p>第一条是「本经优先」。教材写主治时，总是先把本经循行所过放在最前，再补特定穴身份带来的延伸。太渊的第一条主治是肺系病（咳嗽、气喘、胸痛），第二条才是无脉症。<strong>顺序不是随意排的，它反映了证据的强度</strong>：本经循行是硬的，特定穴身份是次一级的推论。</p></div></div>
+  <div class="slide-foot"><span>23 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">六、特定穴主治的层次：一个穴挂三块牌子怎么排</div>
+                <div class="compact"><p>第二条是「按病种挑身份」。这一条更实用：见到筋病（拘急、屈伸不利）先想筋会阳陵泉；见到腑病（胃、大肠、小肠）先想下合穴；见到血病（月经、出血、皮肤病）先想血会膈俞；见到髓病（骨痿、眩晕）先想髓会悬钟。<strong>病种一定，身份就定了，取穴也就定了。</strong> 这与「按经取穴」不是一回事：同一条经上可能有多个穴，按病种挑身份能一步跳到那个挂了对应牌子的穴。</p>
+<p>两条依据冲突时怎么办？教材的做法是「以本经为主，以身份为辅」——即一个穴的主治表里，本经那几条永远排在前，身份带来的那几条排在后。<strong>读者若把顺序颠倒，会把一个「兼治」说成「主治」。</strong> 这是特定穴材料最常被误读的地方：不是条目错，是权重被读反了。</p></div></div>
+  <div class="slide-foot"><span>24 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、特定穴主治的层次：一个穴挂三块牌子怎么排</div>
+                <div class="compact"><p>「本经优先」也有例外，例外恰好出现在「身份比本经更专」的时候。膈俞是膀胱经的背俞，但它的血会身份比「膀胱经穴」这个身份更常被用到；悬钟是胆经穴，髓会身份却常被单独提出来。<strong>判断标准是「病种与身份的重合度」</strong>：病恰好落在那一「会」上，身份就压过本经；病在本经循行上，本经就压过身份。这不是教材明文写的规则，是从它排列主治的次序里读出来的。</p>
+<p>郄穴「十六」这个数也要交代口径：十二经各一，加阴维、阳维、阴跷、阳跷各一，共十六。<strong>奇经四穴算不算，是这一栏的关键分歧</strong>；不算则十二，算则十六。本章取十六，与「应有」一栏一致；若换一个口径，表里「差 5」那一格就要重算。<strong>口径一变，差值就变，结论也就变</strong>——这正是本章反复强调「先报口径」的原因。</p></div></div>
+  <div class="slide-foot"><span>25 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、特定穴主治的层次：一个穴挂三块牌子怎么排</div>
+                <div class="compact"><p>合成案例（案例为合成）。一名患者膝痛、屈伸不利。三个候选：阳陵泉、血海、足三里。按病种挑身份——屈伸不利属筋病，筋会阳陵泉；若兼见局部肿胀色暗属血分，可加血海（血会膈俞在背，局部取血海更近）；若兼见乏力、纳差属脾胃，可加足三里（胃经合穴兼下合）。<strong>三个穴各挂一块牌子，选哪个取决于「这一病归哪一会」</strong>，不是取决于哪个穴名气大。</p>
+<p>边界的另一半：身份多不等于疗效强。阳陵泉挂三块牌子（合穴、筋会、胆之下合），但教材给它的主治仍以胆与下肢为主，筋会那一条是延伸。<strong>牌子多只说明它能接的病种多，不说明它对每种病都最有效。</strong> 这一点与第 1 章「数目多不等于重要」是同一条纪律的另一种形态：编目状态与临床权重，永远是两件事。</p></div></div>
+  <div class="slide-foot"><span>26 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、特定穴主治的层次：一个穴挂三块牌子怎么排</div>
+                <div class="compact"><p>还有一个数字容易被读反：十三类里「满额」的只有八会，而八会的成员最少（八个）。<strong>满额与规模无关，只与「争不争位置」有关</strong>——八个穴、八块牌子，一对一，谁也不跟谁抢；五输六十个位置，却要与原、下合、八脉交会分同一批穴，于是只剩四十块。看完整度表时先看分母大小，再看满额与否，否则会把「小类满额」误读成「这一类最重要」。</p>
+<p>还有一处口径要说：13 类之间不是并列关系，而是「位置类」（五输、原、络、郄、俞、募、下合）与「功能类」（八会、八脉交会、交会）两群。位置类的成员靠体段与规则分布，功能类的成员靠病性与验证指认。<strong>两群的统计特性不同</strong>：位置类会出现「应有的数」，功能类只能数「指认了几个」。把它们放进同一张表，表能做，但「差几」这一列对功能类没有意义。</p></div></div>
+  <div class="slide-foot"><span>27 / 30</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">七、代价与边界</div>
                 <div class="compact dense"><ol><li>「应有」一栏用的是通行数目：五输 60、原 12、络 16、郄 16、募 12、背俞 12、下合 6、八脉交会 8、八会 8。这些数目本身有异说（如络穴是否计脾之大络、郄穴是否计奇经四穴），本章取最常见的一种口径，不主张它唯一。</li><li>102 是字段值的个数，不是底本讲到的特定穴个数。底本正文里另有许多穴被顺带点名（如委中、下巨虚、委阳、地机、金门、中都、跗阳、申脉、冲阳、京骨、巨阙、石门、大肠俞、膀胱俞），这些穴不在库内 270 穴中，本章只在表里点到，未逐穴展开。<strong>底本讲到的比库内收的多，两者不能混算。</strong></li><li>「被别类占名」的 10 个五输穴，是按「库内有此穴名、且其 <code>特定穴</code> 不是五输五类之一」判定的，属于编目口径的判定，不是教材的判定。教材把这 10 个穴同时写作五输穴与另一身份，两说并存。</li><li>本章的深度数字全部照录底本，未换算为毫米，未按体型修正，也未与国标逐条核对。太渊、经渠的「避开桡动脉」是方向与位置约束，不是深度约束；把它读成「0.5 寸以内安全」是错的。</li><li>本章不给任何取穴或针刺操作建议。特定穴的主治、配伍与操作，须由执业医师在辨证与解剖判断之后决定。</li></ol></div></div>
-  <div class="slide-foot"><span>15 / 17</span><span>boundary</span></div>
+  <div class="slide-foot"><span>28 / 30</span><span>boundary</span></div>
 </section>
-<section class="slide" data-i="15">
-  <div class="slide-inner"><div class="kicker">五、代价与边界</div>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">七、代价与边界</div>
                 <div class="compact"><blockquote><p><strong>免责声明：</strong> 本章为腧穴学特定穴部分的教学整理，穴数、类别归属、定位、深度与主治均转自课程底本与穴位库字段；标签数是编目统计，不等于教材的穴数，也不构成操作依据。腕踝部穴位邻近桡动脉、尺动脉与正中神经，胸腹部募穴深部为心肺肝脾，背腰部背俞穴深部为胸膜与肺，操作须由执业医师完成，读者不可据本章数字自行针刺。</p></blockquote></div></div>
-  <div class="slide-foot"><span>16 / 17</span><span>boundary</span></div>
+  <div class="slide-foot"><span>29 / 30</span><span>boundary</span></div>
 </section>
-<section class="slide" data-i="16">
+<section class="slide" data-i="29">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>17 / 17</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>30 / 30</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

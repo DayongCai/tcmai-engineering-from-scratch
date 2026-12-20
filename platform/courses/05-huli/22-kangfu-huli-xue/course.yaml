@@ -31,107 +31,107 @@ chapters:
   - slug: 01-gaishu
     title: 康复护理管的是功能，不是病
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 21.50      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-lilun
     title: 可塑性有前提，不是一句安慰话
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 21.17      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.85      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-tuandui-moshi
     title: 康复的效果写在交接里，不在某个人手上
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 18.42      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.57      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-pinggu-jichu
     title: 评估的用处是把「他说不行」换成「卡在哪一步」
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 18.25      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 16.63      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-lunli-goutong
     title: 同意不是签个字，是让他知道可以说不
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 19.72      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.41      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-jishu-anquan
     title: 体位是处方，不是把被子掖好
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 18.75      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 16.29      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-yundong-gongneng
     title: 训练的成败取决于护理怎么排那二十三个小时
     video: rendered
-    estimate_minutes: 0.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 20.05      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.69      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-adl
     title: 让他自己做，比替他做慢得多也难得多
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 19.25      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 16.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-yanyu-yantun-renzhi
     title: 误吸的风险不在餐盘里，在喂饭的人手上
     video: rendered
-    estimate_minutes: 1.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 19.45      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-zhongyi-kangfu
     title: 中医技术的边界，比它的手法更需要交代
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 20.55      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-bingfazheng-yufang
     title: 并发症不是意外，是没被记录下来的趋势
     video: rendered
-    estimate_minutes: 1.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 18.72      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-shenjing-xitong
     title: 神经康复的难处，是从「没变化」里看出变化
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 20.33      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-gu-guanjie
     title: 骨科康复先问骨头稳不稳，再问能不能动
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 18.68      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-xinfei-daixie
     title: 心肺康复的门槛不在能不能动，在动到什么程度该停
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 20.10      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-teshu-renqun
     title: 特殊人群的护理，先去掉标签再谈方案
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 20.37      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 16-shequ-jujia
     title: 出院不是终点，是把病房里的假设全部推翻
     video: rendered
-    estimate_minutes: 0.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 19.23      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 18.49      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 17-zhiliang-fengxian
     title: 质量不是不出事，是把出事的方式提前写下来
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 1.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 19.22      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 17.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 18-pingtai
     title: 教学平台给的是可复算的地基，不是标准答案
     video: rendered
-    estimate_minutes: 0.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 20.33      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

@@ -1,6 +1,6 @@
 {
   "chapter": "02-sizhen-shili",
-  "slideCount": 14,
+  "slideCount": 29,
   "segmentCount": 11,
   "slides": [
     {
@@ -30,46 +30,121 @@
     },
     {
       "n": 6,
+      "segment": 5,
+      "chars": 346
+    },
+    {
+      "n": 7,
+      "segment": 5,
+      "chars": 324
+    },
+    {
+      "n": 8,
+      "segment": 5,
+      "chars": 279
+    },
+    {
+      "n": 9,
       "segment": 6,
       "chars": 340
     },
     {
-      "n": 7,
+      "n": 10,
       "segment": 6,
-      "chars": 87
+      "chars": 393
     },
     {
-      "n": 8,
+      "n": 11,
+      "segment": 6,
+      "chars": 307
+    },
+    {
+      "n": 12,
+      "segment": 6,
+      "chars": 118
+    },
+    {
+      "n": 13,
       "segment": 7,
       "chars": 367
     },
     {
-      "n": 9,
+      "n": 14,
       "segment": 7,
       "chars": 270
     },
     {
-      "n": 10,
+      "n": 15,
+      "segment": 7,
+      "chars": 401
+    },
+    {
+      "n": 16,
+      "segment": 7,
+      "chars": 293
+    },
+    {
+      "n": 17,
       "segment": 8,
       "chars": 317
     },
     {
-      "n": 11,
+      "n": 18,
       "segment": 8,
       "chars": 259
     },
     {
-      "n": 12,
+      "n": 19,
+      "segment": 8,
+      "chars": 399
+    },
+    {
+      "n": 20,
+      "segment": 8,
+      "chars": 233
+    },
+    {
+      "n": 21,
+      "segment": 8,
+      "chars": 265
+    },
+    {
+      "n": 22,
+      "segment": 8,
+      "chars": 380
+    },
+    {
+      "n": 23,
+      "segment": 8,
+      "chars": 167
+    },
+    {
+      "n": 24,
       "segment": 9,
       "chars": 277
     },
     {
-      "n": 13,
+      "n": 25,
+      "segment": 9,
+      "chars": 395
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 399
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 319
+    },
+    {
+      "n": 28,
       "segment": 10,
       "chars": 339
     },
     {
-      "n": 14,
+      "n": 29,
       "segment": 11,
       "chars": 52
     }

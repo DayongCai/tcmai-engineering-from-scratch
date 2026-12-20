@@ -1,7 +1,7 @@
 {
   "chapter": "11-shenjing-xitong",
-  "slideCount": 17,
-  "segmentCount": 9,
+  "slideCount": 28,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -81,11 +81,66 @@
     {
       "n": 16,
       "segment": 8,
-      "chars": 419
+      "chars": 267
     },
     {
       "n": 17,
+      "segment": 8,
+      "chars": 386
+    },
+    {
+      "n": 18,
+      "segment": 8,
+      "chars": 344
+    },
+    {
+      "n": 19,
+      "segment": 8,
+      "chars": 107
+    },
+    {
+      "n": 20,
       "segment": 9,
+      "chars": 350
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 347
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 345
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 307
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 346
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 415
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 352
+    },
+    {
+      "n": 27,
+      "segment": 10,
+      "chars": 419
+    },
+    {
+      "n": 28,
+      "segment": 11,
       "chars": 52
     }
   ]

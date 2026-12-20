@@ -49,20 +49,11 @@
     },
     {
       "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "status": "partial",
+      "status": "mapped",
       "chapters": 12,
-      "total": 14,
+      "total": 6,
       "covered": 6,
-      "uncovered": [
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14
-      ],
+      "uncovered": [],
       "unmapped": 0,
       "headerDrops": []
     },
@@ -2585,94 +2576,6 @@
       "textbookExcerpt": "--- 【网络校准·2026-08】\"十四五\"规划教材中\"体质\"为独立章(位于经络之后、病因之前); 本版依此升级: 原种子 11.3 小节(体质辨识与健康管理",
       "verdict": "待核",
       "reason": "仅 2 次字面提及，证据不足"
-    },
-    {
-      "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "textbookChapter": 7,
-      "title": "",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 0,
-      "textbookExcerpt": "",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "textbookChapter": 8,
-      "title": "",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 0,
-      "textbookExcerpt": "",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "textbookChapter": 9,
-      "title": "",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 0,
-      "textbookExcerpt": "",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "textbookChapter": 10,
-      "title": "",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 0,
-      "textbookExcerpt": "",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "textbookChapter": 11,
-      "title": "",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 0,
-      "textbookExcerpt": "",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "textbookChapter": 12,
-      "title": "",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 0,
-      "textbookExcerpt": "",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "textbookChapter": 13,
-      "title": "",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 0,
-      "textbookExcerpt": "",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
-    },
-    {
-      "subject": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "textbookChapter": 14,
-      "title": "",
-      "nearestCourseChapter": null,
-      "nearestHits": 0,
-      "textbookChars": 0,
-      "textbookExcerpt": "",
-      "verdict": "待核",
-      "reason": "课程正文零字面命中，需人读底本章确认是否属本课范围"
     },
     {
       "subject": "01-zhongyi/06-neijing-xuandu",

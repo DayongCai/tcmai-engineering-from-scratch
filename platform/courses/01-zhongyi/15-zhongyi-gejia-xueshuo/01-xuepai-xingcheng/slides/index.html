@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 1 章 · 学派的形成：地域、师承与文本 · 幻灯片</title>
+<title>第 1 章 · 学派不是标签，是同一个病人身上的四种不同提问 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,31 +59,96 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 1 章 · 学派的形成：地域、师承与文本</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 1 章 · 学派不是标签，是同一个病人身上的四种不同提问</h1></div>
+  <div class="slide-foot"><span>1 / 17</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「医之治病也，一病而治各不同，皆愈何也？」——教材·第1章·1.1（《素问·异法方宜论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「医之治病也，一病而治各不同，皆愈，何也？」——《素问·异法方宜论》</blockquote></div>
+  <div class="slide-foot"><span>2 / 17</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">「金元四大家」四个字学生都会背，但很少有人能回答：为什么是那个时代、那个地方、那四个人？把学派当成四个标签贴上去，结果是记住了名字、丢掉了问题——学派真正教人的，是<strong>同一件事可以有四种讲法</strong>。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">八个学派的关键词表在本库 2,792 条条文里的命中，从 7 条到 1,476 条，相差 211 倍；而同样这八派关联的证候数，从 23 证到 43 证，只差 1.9 倍。把两组排序并排求秩相关，得 ρ = 0.19 —— 几乎不相关。如果词频真能代表一个学派的分量，这两个数就该同向走；它们没有。这条 0.19 是本章唯一要解释的东西。</p></div>
+  <div class="slide-foot"><span>3 / 17</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（临床上同一个人可以被四位医家开出四张不同的方）+ 知识积累（本课程无同名母本，底本由本库<strong>已结构化的 2,792 条经典条文</strong>派生：伤寒 1,760、金匮 402、温病 630）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（金元之际北方战乱、疫病频发，同一批经典在不同地域被读出互不相同的结论，而雕版印刷让这些读法能各自成书、各自传下去）+ 知识积累（本库已把 2,792 条条文、132 个证候与八套学派词表结构化为可复算的表，使「某派说了什么」与「某派被用了多少次」第一次能分成两个独立的量来算）</p></div>
+  <div class="slide-foot"><span>4 / 17</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/15-zhongyi-gejia-xueshuo/chapters/01-xuepai-xingcheng
-node code/main.js
-node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、三个条件里，缺了最要紧的第四个</div>
+                <div class="compact dense"><p>通行讲法说学派成立要三个条件：地域、师承、一个能记住的主张。这三条都对，但都不足以把「学派」与「一家之言」分开。</p>
+<div class="table-wrap"><table><thead><tr><th>条件</th><th>具体所指</th><th>缺了它会怎样</th></tr></thead><tbody><tr><td>地域</td><td>同一地区的气候、病种、药材供应</td><td>主张悬空：不知道为什么偏偏在这里出现</td></tr><tr><td>师承</td><td>文本与口传的传递链</td><td>主张散失：一个人的见解传不到下一代</td></tr><tr><td>一句可记住的立场</td><td>能被引用、能被反驳的一句话</td><td>群体无核：一群人而没有共同命题</td></tr></tbody></table></div>
+<p>三条齐备，得到的仍然只是一个「医学群体」。要成为学派，还需要第四条：<strong>这句话必须可以被反驳</strong>。</p>
+<p>「治病要求其本」不能被反驳——没有人主张不求本，所以它不构成学派。「六气皆从火化」可以被反驳：如果临床上寒证多于热证，这条就站不住。正因为站得住与站不住是可判的，刘完素之后的医家才有事可做——他们不是在继承一句话，而是在检验一句话。</p></div></div>
+  <div class="slide-foot"><span>5 / 17</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、三个条件里，缺了最要紧的第四个</div>
+                <div class="compact"><p>这条判据推下去，会得到一个不太舒服的结论：<strong>一个学派的价值，大半不在它说对了什么，而在它把什么问题变成了可争论的问题。</strong>朱震亨与张景岳争「阳有余还是阳不足」，两个人不可能都对；但这场争论本身把「虚」从一个模糊的总体感受，拆成了「阳虚」与「阴虚」两条可以分别处理的路径。今天证候库里阳虚族 7 证、阴虚族 13 证并存，就是那场争论留下的分工。</p></div></div>
+  <div class="slide-foot"><span>6 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、两个独立的量：词面命中与证候占位</div>
+                <div class="compact"><p>本库能给出的第一个量是词面命中：把每一派的核心词表拿去检索 2,792 条条文，数命中多少条。第二个量是证候占位：把每一派挂接的证候族在 132 证里数一遍。</p></div></div>
+  <div class="slide-foot"><span>7 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、两个独立的量：词面命中与证候占位</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>学派</th><th>词表</th><th>命中条</th><th>占 2,792</th><th>关联证</th><th>占 132</th></tr></thead><tbody><tr><td>刘完素（河间）</td><td>火·热·燥·寒凉·六气</td><td>637</td><td>22.8%</td><td>37</td><td>28.0%</td></tr><tr><td>张从正（攻邪）</td><td>汗·吐·下·邪·攻</td><td>1,476</td><td>52.9%</td><td>39</td><td>29.5%</td></tr><tr><td>李杲（补土）</td><td>脾胃·中气·升阳·饮食·劳倦·阴火</td><td>68</td><td>2.4%</td><td>23</td><td>17.4%</td></tr><tr><td>朱震亨（滋阴）</td><td>阴虚·相火·痰·湿热·降火</td><td>50</td><td>1.8%</td><td>35</td><td>26.5%</td></tr><tr><td>张景岳（温补）</td><td>命门·元阳·真阴·温补·水火</td><td>7</td><td>0.3%</td><td>34</td><td>25.8%</td></tr><tr><td>叶天士（温病）</td><td>卫·气·营·血·逆传·舌绛·透</td><td>824</td><td>29.5%</td><td>37</td><td>28.0%</td></tr><tr><td>王清任（活血）</td><td>瘀·血·气·逐瘀·通窍</td><td>803</td><td>28.8%</td><td>23</td><td>17.4%</td></tr><tr><td>张锡纯（汇通）</td><td>大气·镇·肝·西·参西</td><td>49</td><td>1.8%</td><td>43</td><td>32.6%</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>8 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、两个独立的量：词面命中与证候占位</div>
+                <div class="compact"><p>两列的极值长得完全不一样。命中列的两端是张从正的 1,476 与张景岳的 7；证候列的两端是张锡纯的 43 与李杲、王清任并列的 23。把它们各自排名再算秩相关，ρ = 0.19。</p>
+<p>0.19 意味着什么，值得说透：<strong>在这八个样本上，词频对证候覆盖几乎没有预测力。</strong>如果词频是学派影响力的代理变量，那么命中 1,476 条的张从正，其证候覆盖应当是命中 7 条的张景岳的两百倍量级；实际是 39 对 34。反过来，命中 49 条的张锡纯，覆盖 43 证，是全表最高。</p>
+<p>这不是数据出错，是两个量在测不同的东西。词面命中测的是「这个词在经典文本里出现得多不多」；证候占位测的是「这个学派给出的分类框架，被后世的证候学吸收了多少」。前者是文本属性，后者是制度属性。一个学派可以文本上几乎不存在、临床上无处不在——张景岳就是标本。</p></div></div>
+  <div class="slide-foot"><span>9 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、1,476 与 7 的差，是词的年龄，不是学派的分量</div>
+                <div class="compact"><p>拆开词表就看得见原因。张从正的五个词是「汗、吐、下、邪、攻」，其中「下」单字在 2,792 条里命中 940 条，「汗」696 条，「吐」232 条。这三个字不是医学术语，是汉语基本动词——《伤寒论》大半篇幅在讲「可汗」「不可下」，用字压不下去。</p>
+<p>张景岳的五个词是「命门、元阳、真阴、温补、水火」。「命门」全库 1 条，「真阴」3 条，「温补」2 条，「相火」0 条。这些词在汉代文本里基本还没出生。</p>
+<p>同一个方法，一组词落在高频基本字上，另一组落在后世才造出的双音词上，命中数差两个数量级是必然的。<strong>词频在这里实际测量的是词龄。</strong></p></div></div>
+  <div class="slide-foot"><span>10 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">三、1,476 与 7 的差，是词的年龄，不是学派的分量</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>词</th><th>全库命中</th><th>说明</th></tr></thead><tbody><tr><td>下</td><td>940</td><td>基本动词</td></tr><tr><td>汗</td><td>696</td><td>基本动词</td></tr><tr><td>热</td><td>493</td><td>高频单字</td></tr><tr><td>寒</td><td>650</td><td>高频单字</td></tr><tr><td>火</td><td>96</td><td>高频单字，但语境多为「火邪」「火气」</td></tr><tr><td>痰</td><td>31</td><td>后世病理词</td></tr><tr><td>瘀</td><td>37</td><td>后世病理词</td></tr><tr><td>中气</td><td>12</td><td>后世方剂学词</td></tr><tr><td>真阴</td><td>3</td><td>明代以后的概念词</td></tr><tr><td>命门</td><td>1</td><td>概念词，且此 1 条语境与温补无关</td></tr><tr><td>相火</td><td>0</td><td>概念词，本库三部经典全无</td></tr><tr><td>阴火</td><td>0</td><td>李杲自铸词，经典全无</td></tr><tr><td>升阳</td><td>0</td><td>李杲治法词，经典全无</td></tr></tbody></table></div>
+<p>最刺眼的是最后三行。「相火」0 条，「阴火」0 条，「升阳」0 条——朱震亨、李杲这两位在教材里分量极重的医家，他们最核心的三个词在 2,792 条里一次都不出现。任何以「命中条数」排座次的做法，会把这两位排到最末。</p></div></div>
+  <div class="slide-foot"><span>11 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">三、1,476 与 7 的差，是词的年龄，不是学派的分量</div>
+                <div class="compact"><p>这条事实反过来给了本课程一个正面用法：<strong>命中为 0 的词，标出的是「新增问题」的位置。</strong>经典里没有「相火」，说明「火有没有生理态」这个问题在汉代还没被提出来；经典里没有「阴火」，说明「脾胃虚能不能发热」这个问题当时还没有名字。学派做的正是给这些无名的问题命名。命名是创造，不是发现——所以它不可能在旧文本里有命中。</p></div></div>
+  <div class="slide-foot"><span>12 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">四、判据：四条认出「学派被当标签用」</div>
+                <div class="compact"><p>课堂上、教材里、科普文章里，把学派讲成标签是最常见的退化。四条可操作的判据，中一条就要停下来追问。</p>
+<p><strong>判据一：只报名字，不报它要解决的那个问题。</strong>听到「这是补土派」，追问一句「它反对谁、要解释哪个别人解释不了的现象」。答不出，这个名字就还只是名字。李杲反对的是「凡发热皆属外感」这条垄断；他要不解释的是「人没受寒却发热、且越补越好的那类病」。名字背后必须有这个对手。</p>
+<p><strong>判据二：用命中条数给学派排重要性。</strong>本章第二节的 ρ = 0.19 就是这个判据的量化版。凡见「某派条文最多所以最重要」的说法，先问它的词表里有没有高频单字；有，这个排序就作废。</p></div></div>
+  <div class="slide-foot"><span>13 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">四、判据：四条认出「学派被当标签用」</div>
+                <div class="compact"><p><strong>判据三：把学派关系讲成替代关系。</strong>「朱震亨取代了刘完素」「温补纠正了寒凉」——这类句子假定医学史是单向进步。可复算的事实是：八派在同一部 132 证的证候库里并存，没有哪一族的证被删掉。刘完素关联的热毒、血热、湿热三族共 37 证仍在；朱震亨关联的阴虚、湿热、痰湿三族共 35 证也在。<strong>它们是分工，不是接力。</strong></p>
+<p><strong>判据四：把一派的一句话当全派共识。</strong>「温病派主张清热」——叶天士原文里有一句极重的告诫：面色白者要顾阳气，「清凉到十分之六七，即不可过于寒凉，恐成功反弃」。这句话与「温病派 = 清热」的印象直接冲突。凡把某派压成一句口号，都可以用该派自己的原文去反驳它。这条判据的成本很低：只要手上有原文，一句就能验。</p></div></div>
+  <div class="slide-foot"><span>14 / 17</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ul><li><strong>八派词表是人选的，不是文本长出来的。</strong>「火·热·燥·寒凉·六气」这五个词由本库 <code>standards/gejia/</code> 的构建脚本指定，换五个词，637 这个数就变。所有命中数只在「同一套词表」内部可比，跨词表不可比。</li><li><strong>证候占位测的是本库 132 证的覆盖面，不是临床真实使用率。</strong>这 132 证来自本库各临床课程的证候整理，取样偏向教材收录的常见证，冷门证与地方性证候不在其中。用它衡量学派影响，等于只在一个教室里点名。</li><li><strong>秩相关只有八个样本。</strong>ρ = 0.19 在统计上说明不了强结论；它的价值不在精确，而在方向——它足以否证「词频可作影响力度量」这个假设，不足以支持任何正向排序。本章只作否定用。</li><li><strong>各派原书（《素问玄机原病式》《儒门事亲》《脾胃论》《格致余论》《景岳全书》《医林改错》《医学衷中参西录》等）本库未收全文，本章不引其原文。</strong>凡涉及其立论的具体表述，本章只作条理性概括，并在后续各章标明哪些属于可核、哪些属于转述。</li></ul></div></div>
+  <div class="slide-foot"><span>15 / 17</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li><strong>本章不判定任何一派的对错。</strong>学派之间的分歧多数不是真假之争，而是适用域之争；判定对错需要临床证据，本课程不提供，也不替代。</li><li><strong>本章不给方药。</strong>凡出现的方名、药名仅为标明某派的处理方向，用量、煎服、禁忌一概不论。</li></ul>
+<blockquote><p><strong>免责声明：</strong> 本章为学术史与文本统计的教学整理，所有数字可由 <code>standards/gejia/</code> 与 <code>standards/{shanghan,jingui,wenbing}/底本.json</code> 复算；文中不构成任何诊疗建议，读者不可据以自行用药。</p></blockquote></div></div>
+  <div class="slide-foot"><span>16 / 17</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="16">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>17 / 17</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

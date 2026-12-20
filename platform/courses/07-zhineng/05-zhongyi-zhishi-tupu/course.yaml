@@ -31,35 +31,35 @@ chapters:
   - slug: 01-j1
     title: 三元组答得出「谁和谁有关」，答不出「先学谁」
     video: rendered
-    estimate_minutes: 0.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.33      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 20.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-j2
     title: 本体的最底层不该是「学科」，而该是「共祖」
     video: rendered
-    estimate_minutes: 0.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 25.70      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-j3
     title: 六类边撑起半张中医图，但两套坐标系不能合并
     video: rendered
-    estimate_minutes: 0.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.57      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.38      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-j4
     title: 一棵树值不值钱，取决于它能不能被重跑出来
     video: rendered
-    estimate_minutes: 0.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.45      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 21.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-j5
     title: 「消渴」「糖尿病」「E11」：三个名字都不算错，但系统只认一个
     video: rendered
-    estimate_minutes: 0.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.15      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 22.36      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-j6
     title: 「恶寒重、发热轻、无汗」有几种存法，只有一种能算
     video: rendered
-    estimate_minutes: 0.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 0.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 26.53      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 19.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

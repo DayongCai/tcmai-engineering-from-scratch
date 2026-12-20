@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 7 章 · 骨肿瘤：先分良恶，再谈阴阳 · 幻灯片</title>
+<title>第 7 章 · 良恶之分看边界与生长方式，不看肿块大小 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,229 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 7 章 · 骨肿瘤：先分良恶，再谈阴阳</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 7 章 · 良恶之分看边界与生长方式，不看肿块大小</h1></div>
+  <div class="slide-foot"><span>1 / 29</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「凝血蕴里而不散，津液涩渗，著而不去，而积皆成矣」——教材·第7章·7.1.1（《灵枢·百病始生》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「骨瘤者，形色紫黑，坚硬如石，推之不移」——《医宗金鉴·外科心法要诀》</blockquote></div>
+  <div class="slide-foot"><span>2 / 29</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">骨肿瘤是骨病学里最不能「慢慢辨证」的一类。学生常把中医的「阴证／阳证」当成良恶性的替代品，结果把骨肉瘤当「寒痰凝滞」慢慢温化。教材的立场很清楚：<strong>良恶性靠影像与病理，阴阳靠辨证，两者是两套坐标，不能互替。</strong></p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">一个直径两厘米、边界清楚、多年不变的骨性突起，多数是良性；一个直径一厘米、边界模糊、近期变大的破坏区，可能是恶性。体积在良恶判断里几乎不占权重，权重在边界、皮质、骨膜与生长速度。本章要求把评估从「摸起来有多大」转到「边界清不清、皮质断没断、骨膜有没有反应」。</p></div>
+  <div class="slide-foot"><span>3 / 29</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（恶性骨肿瘤的自然史以月计，延误直接决定保肢还是截肢）+ 知识积累（本章 <strong>9 单元 19,155 汉字（全书最长）</strong>，三辨主证候表现 283（全书最高）；四位面主骨蚀 196；引书 19 部 36 次；数值 47）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（患者最先注意的是「长了个包」，医患沟通的第一句话就是大小，评估被这个第一印象锚定）+ 知识积累（中医典籍以「骨瘤」统称骨部肿物，寒热虚实的分辨与良恶的生物学行为不是同一套语言，混用会把「阴证」当成「良性」的同义词）</p></div>
+  <div class="slide-foot"><span>4 / 29</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/07-gu-zhongliu
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、四个判据比「大小」有用</div>
+                <div class="compact dense"><p>良性与恶性的分别，落在骨的反应方式上，而不是落在体积上。四条判据的权重从高到低：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>良性倾向</th><th>恶性倾向</th></tr></thead><tbody><tr><td>边界</td><td>清楚，常有硬化边</td><td>模糊，与正常骨之间无过渡带</td></tr><tr><td>骨皮质</td><td>完整，可膨胀但连续</td><td>中断，被破坏穿透</td></tr><tr><td>骨膜反应</td><td>无，或厚实连续</td><td>葱皮样、Codman 三角、日光放射状</td></tr><tr><td>生长方式</td><td>缓慢，多年变化不大</td><td>快，与既往片对比可见明显进展</td></tr></tbody></table></div>
+<p>软组织肿块是第五条：良性一般没有，恶性常见，且边界不清。疼痛的性质是第六条：良性多无痛或仅活动后不适，恶性常有夜间痛与静息痛，普通止痛手段难以缓解。</p>
+<p>年龄与部位构成第一层筛查，它的作用是缩小范围，不是下诊断：青少年长骨干骺端（骨肉瘤、骨软骨瘤）、骨骺闭合前后的骨骺端（骨巨细胞瘤）、儿童骨干与干骺端（尤文肉瘤、嗜酸性肉芽肿）、中老年脊柱与骨盆（骨髓瘤、转移性肿瘤）。中老年人发现骨破坏，第一件事是问原发肿瘤史——乳腺、肺、前列腺、肾、甲状腺都是常见来源。</p></div></div>
+  <div class="slide-foot"><span>5 / 29</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、四个判据比「大小」有用</div>
+                <div class="compact"><p>还有一类必须单列：瘤样病变（骨囊肿、骨纤维结构不良、嗜酸性肉芽肿）。它们不是真性肿瘤，但会造成骨质破坏与病理性骨折，处理原则是「防折、随访、必要时手术」，不是「切掉」。</p>
+<p><strong>中间性</strong>也要留一个位置：骨巨细胞瘤有局部侵袭性，可以复发，少数可转移。把它当良性放任，与把它当恶性过度，都是错的。</p>
+<p>三类容易混淆的「同像」要单独提出来。第一类是<strong>骨转移瘤与原发性骨肿瘤</strong>：中老年的脊柱破坏，多为转移，处理的方向是找原发灶与控制病灶，而不是按原发骨肿瘤去做大范围切除。第二类是<strong>瘤样病变与真性肿瘤</strong>：骨囊肿、骨纤维结构不良、嗜酸性肉芽肿都可以表现为破坏区，但它们的自然史是「可能自愈或稳定」，处理是防折与随访，不是切除。第三类是<strong>感染与肿瘤</strong>：两者的早期都可以只有疼痛与影像上的破坏，区别在于感染有发热与炎症指标升高、肿瘤有软组织肿块与骨膜反应；判断不清时先做感染的相关检查，因为感染的时间成本更高。</p></div></div>
+  <div class="slide-foot"><span>6 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、四个判据比「大小」有用</div>
+                <div class="compact"><p>把这三类分开，是为了避免一个更常见的错误：把所有「骨破坏」都往肿瘤上想，或者都往感染上想。分类的价值不在于给病命名，而在于决定下一步查什么、能不能动手、以及要不要转诊。（底本 第7章·第1节）</p>
+<h3 id="为什么体积在良恶判断里几乎不占权重">为什么体积在良恶判断里几乎不占权重</h3>
+<p>患者最先注意的是「长了个包」，医患沟通的第一句话就是大小，评估容易被这个第一印象锚定。但体积恰恰是最不可靠的一条。</p>
+<p><strong>大而良性。</strong> 骨软骨瘤可以长得很大，多年不变，边界清楚，皮质连续。体积大不改变它的性质。</p>
+<p><strong>小而恶性。</strong> 尤文肉瘤、骨肉瘤的早期病灶可以很小，边界模糊、皮质已破、骨膜反应明显。体积小不减轻它的危险。</p>
+<p><strong>为什么大小会误导。</strong> 因为大小是「看得见」的，边界与皮质是「要读片」的。人倾向于用容易获得的信息替代难获得的信息，这是判断上的省力，也是错误的来源。</p></div></div>
+  <div class="slide-foot"><span>7 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、四个判据比「大小」有用</div>
+                <div class="compact dense"><p><strong>什么才占权重。</strong> 边界（清不清、有无硬化边）、皮质（连续还是中断）、骨膜反应（无、厚实连续、还是葱皮样与 Codman 三角）、生长速度（与旧片对比）。四条都是「骨的反应方式」，不是「肿块的尺寸」。</p>
+<p><strong>一处边界。</strong> 体积不是完全无用。短期内明显增大，是生长速度的证据；负重骨上的大病灶，是病理骨折风险的证据。它的用途在「速度」与「风险」，不在「良恶」。</p>
+<p>【教学设定】体积权重与四条判据为课堂训练内容；实际判断以影像与病理为准。</p>
+<h3 id="骨膜反应的三型各说明什么">骨膜反应的三型各说明什么</h3>
+<p>骨膜反应是良恶判断里权重很高的一条，但它的三型含义不同，不能一概而论。</p>
+<p><strong>厚实连续型。</strong> 骨膜增厚而连续，多见于良性病变或慢性修复。它的意思是「骨在慢慢反应」，不是「骨在被快速破坏」。</p>
+<p><strong>葱皮样。</strong> 多层平行的骨膜新生骨，像洋葱皮。多见于进展较快的病变，包括尤文肉瘤与某些感染。它的意思是「骨膜在被反复掀起又修复」。</p></div></div>
+  <div class="slide-foot"><span>8 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、四个判据比「大小」有用</div>
+                <div class="compact dense"><p><strong>Codman 三角。</strong> 骨膜被肿瘤顶起，两端残留的骨膜形成三角形。它是恶性倾向的强信号，因为它说明病灶生长速度超过了骨膜修复速度。</p>
+<p><strong>日光放射状。</strong> 针状骨小梁向外放射，多见于骨肉瘤。它与 Codman 三角一样，提示生长迅速。</p>
+<p><strong>怎么用。</strong> 三型不是「有就算恶性」。要看型别、范围、是否伴随皮质中断与软组织肿块。单有厚实连续型，良性可能大；出现 Codman 三角或日光放射状，恶性可能大，按红线处理。</p>
+<p><strong>一处边界。</strong> 骨膜反应也可以在感染中出现（葱皮样），所以它要与体温、炎症指标一起读。只看骨膜反应，会把骨髓炎当成肿瘤。</p>
+<p>【教学设定】三型骨膜反应与含义为课堂训练内容；实际判读以影像科与专科为准。</p>
+<h3 id="年龄与部位-第一层筛子怎么用">年龄与部位：第一层筛子怎么用</h3>
+<p>年龄与部位构成第一层筛查，作用是缩小范围，不是下诊断。</p>
+<p><strong>青少年长骨干骺端。</strong> 骨肉瘤、骨软骨瘤。膝周最常见，所以青少年膝周持续疼痛必须拍片。</p>
+<p><strong>骨骺闭合前后。</strong> 骨巨细胞瘤，多见于骨骺端，有局部侵袭性。</p></div></div>
+  <div class="slide-foot"><span>9 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、四个判据比「大小」有用</div>
+                <div class="compact"><p><strong>儿童骨干与干骺端。</strong> 尤文肉瘤、嗜酸性肉芽肿。</p>
+<p><strong>中老年脊柱与骨盆。</strong> 骨髓瘤、转移性肿瘤。中老年人发现骨破坏，第一件事是问原发肿瘤史——乳腺、肺、前列腺、肾、甲状腺都是常见来源。</p>
+<p><strong>怎么用这把筛子。</strong> 先按年龄与部位缩小到一两类，再去看边界、皮质、骨膜反应。筛子的价值是「不漏」，不是「确诊」；它告诉你「这个年龄、这个部位，最该想到什么」。</p>
+<p><strong>一处边界。</strong> 年龄与部位也会骗人：年轻人也可以有转移瘤（罕见但存在），老年人也可以有良性病变。筛子缩小范围，最终仍要靠影像与病理。</p>
+<p>【教学设定】年龄部位筛子为课堂训练内容；实际诊断以病理为准。</p></div></div>
+  <div class="slide-foot"><span>10 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、采集项：六组，重点是三径与旧片</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>组</th><th>采集项</th><th>判读要点</th></tr></thead><tbody><tr><td>基本信息</td><td>年龄、性别、职业、既往肿瘤史与家族史</td><td>年龄是缩小范围的第一把筛子</td></tr><tr><td>疼痛</td><td>夜间痛、静息痛、是否痛醒、与活动的关系、对普通止痛手段的反应</td><td>夜间痛是恶性倾向的强信号</td></tr><tr><td>肿块</td><td>长、宽、高三径（用尺量并记录），质地、边界、活动度、皮温、浅静脉、有无搏动、与深部是否固定</td><td>「推之不移」提示与骨固定，是古籍已经抓住的征象</td></tr><tr><td>生长速度</td><td>与既往照片、既往记录、患者自述的衣物松紧对比</td><td>速度比大小重要</td></tr><tr><td>影像</td><td>边界、皮质中断、骨膜反应、软组织肿块、基质钙化；必要时 CT 看皮质与死骨、MRI 看髓内范围与软组织</td><td>五项逐项写，不写「见骨质破坏」一句了事</td></tr><tr><td>实验室</td><td>碱性磷酸酶、血钙、血常规、红细胞沉降率、蛋白电泳与免疫固定电泳（怀疑骨髓瘤时）</td><td>碱性磷酸酶升高提示成骨活动活跃</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>11 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、采集项：六组，重点是三径与旧片</div>
+                <div class="compact"><p>肿块三径必须用尺量并写数值，不能用「鸡蛋大」「拳头大」。理由是随访时无法比较——「鸡蛋大」过了三个月还是「鸡蛋大」，而实际上已经从三厘米变成五厘米。有条件的应同时留照片，标尺入镜。</p>
+<p>旧片对比是本章最容易被跳过、也最能改变结论的一步。一个「边界清楚」的病灶，若与两年前的片子相比明显扩大且边界变模糊，性质判断就要改写。因此采集项里应有一行：<strong>有无既往影像、是否已调取对比</strong>。</p>
+<p>采集项里还有一行常被漏掉：同一体位下的肢体周径。病灶在深部时，尺子量不到三径，大腿或小腿的周径却能反映深部体积的变化。测量点要固定在骨性标志之上若干厘米，并写明体位与测量者；换点、换人、换体位，周径的变化可能来自测量而不是病情。</p></div></div>
+  <div class="slide-foot"><span>12 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、成组判据与四条红线</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>组</th><th>成立条件</th></tr></thead><tbody><tr><td>良性倾向</td><td>边界清楚有硬化边 + 皮质完整 + 无骨膜反应 + 无软组织肿块 + 生长缓慢</td></tr><tr><td>恶性倾向</td><td>边界模糊 + 皮质中断 + 骨膜反应 + 软组织肿块 + 夜间痛，五项中三项以上</td></tr><tr><td>中间性</td><td>边界尚清但皮质变薄或膨胀明显 + 局部侵袭表现 + 有复发史</td></tr><tr><td>瘤样病变</td><td>年龄与部位符合 + 囊性改变或纤维替代 + 无软组织肿块 + 常以病理骨折首现</td></tr></tbody></table></div>
+<p>四条红线，触线即转，不做任何局部处置（教学设定，实际以机构制度与专科会诊为准）：</p></div></div>
+  <div class="slide-foot"><span>13 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、成组判据与四条红线</div>
+                <div class="compact"><ol><li><strong>夜间痛 + 肿块 + 皮质中断</strong>——疑似恶性。不穿刺、不按摩、不贴敷、不热敷，直接转骨肿瘤专科。活检的部位与入路由专科规划，随手一针可能污染将来保肢要用的通道。</li><li><strong>青少年膝关节周围持续疼痛</strong>——不按「生长痛」观察。生长痛多为双侧、夜间发作、次日如常；单侧、持续、渐重、伴压痛的，必须拍片。</li><li><strong>中老年脊柱破坏伴体重下降</strong>——不按骨质疏松治疗，先查原发灶。把转移瘤当骨质疏松治，会一直治到病理骨折。</li><li><strong>瘤样病变已发生病理骨折</strong>——制动、转专科，不反复手法复位。囊性病灶的骨折端反复搬动，既不复位也不愈合。</li></ol></div></div>
+  <div class="slide-foot"><span>14 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、外治与固定：肿块上的三条禁令</div>
+                <div class="compact"><p>骨肿瘤的局部外治有三条禁令，理由各不相同：</p>
+<p><strong>禁热敷。</strong>局部加热使血流增加，对恶性病灶不利；同时热敷会掩盖皮温变化的观察。</p>
+<p><strong>禁按摩与推拿。</strong>机械挤压可能使肿瘤细胞进入破裂的血管与周围软组织，也可能直接把薄化的皮质压断。患者常因「按一按舒服些」而自行按摩，这句话要写进交代事项。</p>
+<p><strong>禁贴敷与自行穿刺。</strong>贴敷造成皮肤改变，影响后续手术的皮肤条件与切口设计；穿刺更是直接污染活检通道。任何取样都必须由专科在规划好的位置完成。</p>
+<p>三条禁令还有一层共同的道理：皮肤条件是后续手术的门票。膏药与热敷留下的色素沉着、水疱与破损，会让切口设计被迫改变，甚至推迟手术等皮肤愈合；穿刺通道一旦污染，能保住肢体的机会就少一分。转诊之前，任何接触皮肤的处理都该停下，只留制动与减痛两件事。</p></div></div>
+  <div class="slide-foot"><span>15 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、外治与固定：肿块上的三条禁令</div>
+                <div class="compact"><p>固定的边界要按目的写。对病理骨折风险高的病灶（皮质破坏范围大、负重骨），固定是「防折」，范围要跨过病灶上下各一个关节，避免应力集中在病灶处；对已发生病理骨折者，固定是「维持对位与减痛」，需与专科的手术计划衔接，不宜自行长期维持。固定期内禁止负重，负重时机由影像的骨愈合或病灶稳定决定，不由疼痛决定。</p>
+<p>停做指征：疼痛加剧或由活动痛转为静息痛、肿块在短期内明显增大、出现新的麻木无力、固定远端肤色与感觉改变。</p></div></div>
+  <div class="slide-foot"><span>16 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>字段</th><th>写法要求</th></tr></thead><tbody><tr><td>肿块三径</td><td>三个数值加单位，注明测量部位与体位；有条件留照片</td></tr><tr><td>疼痛节律</td><td>夜间痛有／无、是否痛醒、与负重的关系</td></tr><tr><td>影像五征</td><td>边界、皮质、骨膜反应、软组织肿块、基质钙化，逐项写</td></tr><tr><td>旧片对比</td><td>有无既往片、是否已对比、变化描述</td></tr><tr><td>倾向判断</td><td>良性／中间性／恶性／瘤样，四者选一并写依据条数</td></tr><tr><td>处置</td><td>是否转诊、转往何处、转诊前做了什么（制动／禁止事项）</td></tr><tr><td>交代事项</td><td>不按摩、不热敷、不贴敷、不自行穿刺，四项逐一交代并记录</td></tr></tbody></table></div>
+<p>四条失效模式：</p></div></div>
+  <div class="slide-foot"><span>17 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact"><ul><li><strong>把骨病当劳损</strong>：青少年膝周痛按生长痛、运动损伤处理；中老年背痛按劳损处理。对策是单侧、持续、夜间痛三项成立即拍片。</li><li><strong>外治禁忌漏查</strong>：在肿块上贴膏药、做热敷、做推拿。对策是把三条禁令写进交代事项并留痕。</li><li><strong>延误手术时机</strong>：把恶性倾向的病灶按良性「随访观察」，观察期一过，分期已变。对策是随访必须有期限与转诊条件，且恶性倾向不进入随访通道。</li><li><strong>固定过久</strong>：病理骨折后长期制动，肌肉萎缩、关节僵硬，等到能手术时全身条件反而更差。对策是固定与专科计划衔接，固定期同步非制动关节的活动。</li></ul>
+<p>考核项三项：给四份影像与体征描述，判断倾向并写出依据条数；指出其中哪一份触线、触哪一条；给一份写了「肿块约鸡蛋大，建议随访」的记录，指出它在字段与判断上各缺什么。</p></div></div>
+  <div class="slide-foot"><span>18 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p>还有一种失效属于沟通层面：用「先观察看看」回答患者的追问。患者问「这个包要紧吗」，这句话等于把判断推回给他；他回去会上网查，或被邻里劝去做推拿。可执行的说法是三句：目前的倾向是什么、观察多久、出现哪几条就立刻回来。</p>
+<h3 id="活检为什么必须由专科规划">活检为什么必须由专科规划</h3>
+<p>骨肿瘤的活检，是「一步定生死」的操作：取对了，诊断与保肢都成立；取错了，可能污染保肢通道，让本来能保的肢只能截。</p>
+<p><strong>部位为什么关键。</strong> 活检通道要落在将来手术的切口线上，这样切除时可以把通道一并切掉。随手一针扎在别处，等于在健康组织里留下一条「肿瘤通道」，手术时切不干净。</p>
+<p><strong>入路为什么关键。</strong> 要避开血管神经、避开关节腔、避开未受累的间室。入路错了，肿瘤可能沿通道进入另一个间室，分期改变。</p>
+<p><strong>谁来做。</strong> 由骨肿瘤专科规划并执行，不是「哪里摸到就扎哪里」，也不是「门诊顺手取一点」。取样量要够，位置要有代表性。</p></div></div>
+  <div class="slide-foot"><span>19 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p><strong>一处边界。</strong> 「不穿刺」不等于「不诊断」。影像、实验室、临床表现可以先给出倾向；穿刺只是最后由专科完成的一步。把「不穿刺」理解成「不检查」，是另一种错误。</p>
+<p><strong>一处代价。</strong> 穿刺通道污染之后，保肢的可能性下降，截肢率上升。这个代价不会立刻显现，而是在手术方案确定时才暴露；所以它最容易被低估。</p>
+<p>【教学设定】活检规划原则为课堂训练内容；实际操作以骨肿瘤专科为准。</p>
+<h3 id="良恶性与手术边界-保肢的前提">良恶性与手术边界：保肢的前提</h3>
+<p>骨肿瘤的手术边界，不是「切掉就行」，它有明确的前提条件。</p>
+<p><strong>保肢的三个前提。</strong> 一是能获得足够的切除边界（肿瘤学安全）；二是切除后能重建功能（假体、植骨、关节融合）；三是软组织覆盖与血运允许愈合。三个前提缺一，保肢就不成立。</p>
+<p><strong>良性肿瘤的边界。</strong> 多数只需刮除、植骨或观察；但骨巨细胞瘤有局部侵袭性，需要更彻底的刮除与辅助处理，复发率高。</p></div></div>
+  <div class="slide-foot"><span>20 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact"><p><strong>瘤样病变的边界。</strong> 骨囊肿、骨纤维结构不良、嗜酸性肉芽肿，自然史可能自愈或稳定，处理是防折、随访、必要时手术，不是「切掉」。</p>
+<p><strong>恶性肿瘤的边界。</strong> 以综合治疗为主：术前化疗、广泛切除、重建、术后化疗。手术的时机与范围由分期决定，不由「肿块大小」决定。</p>
+<p><strong>一处边界。</strong> 保肢不是「比截肢更好」的绝对结论。肿瘤学安全优先于功能；为了保肢而缩小切除边界，是把复发风险留给病人。</p>
+<p>【教学设定】保肢前提与各类边界为课堂归纳；实际决策以骨肿瘤专科为准。</p>
+<h3 id="一例合成-膝周夜间痛">一例合成：膝周夜间痛</h3>
+<p><strong>合成病例。</strong> 男，十六岁，右膝周围疼痛两月，夜间加重，近三周痛醒；无外伤。查：右膝上端轻压痛，局部不红不热，皮温略高，无明显肿块可及；活动度基本正常。</p></div></div>
+  <div class="slide-foot"><span>21 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p>采集：疼痛（夜间痛、痛醒、普通止痛效果差）；肿块（三径未及明显肿块，但深部压痛固定）；生长速度（与两月前照片对比，右膝上端似较前饱满）；影像（正侧位见股骨远端干骺端边界模糊的破坏区，皮质似有中断，骨膜反应呈放射状）；实验室（碱性磷酸酶升高）。</p>
+<p>判断：青少年 + 膝周 + 夜间痛 + 边界模糊 + 皮质中断 + 放射状骨膜反应，恶性倾向五项中五项成立，触红线第一条。处置：不穿刺、不按摩、不贴敷、不热敷，制动、转骨肿瘤专科，由专科规划活检部位与入路。</p>
+<p>这一例的教学点：<strong>大小不占权重。</strong> 病人摸不到明显肿块，但影像上的四条判据全部指向恶性；按「没摸到包」观察，是最危险的延误。</p>
+<p>【教学设定】本例为合成，用于演示四条判据与红线；数值与体征为课堂示意，不对应任何真实病人。</p>
+<h3 id="交代事项为什么必须留痕">交代事项为什么必须留痕</h3>
+<p>骨肿瘤的局部禁令——不按摩、不热敷、不贴敷、不自行穿刺——只有写进交代事项并留痕，才算真的交代过。</p></div></div>
+  <div class="slide-foot"><span>22 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p><strong>为什么。</strong> 患者常因「按一按舒服些」而自行按摩；家属常因「热敷能消肿」而上热敷。这些动作在家里发生，医生看不到，只能靠交代。</p>
+<p><strong>怎么留痕。</strong> 在病历的交代事项栏逐项写「已交代」，并让患者或家属签字。四项逐一写，不写「已交代注意事项」一句带过。</p>
+<p><strong>为什么留痕重要。</strong> 一旦发生按摩后的肿块增大或穿刺后的通道污染，留痕能证明「交代过」；没有留痕，责任与事实都说不清。</p>
+<p><strong>一处边界。</strong> 交代不是「念一遍」。要用患者能懂的话说清「为什么不能」：按摩可能把肿瘤细胞挤进血管，热敷会让局部血流增加、还可能掩盖皮温变化。说清理由，依从性才高。</p>
+<p>【教学设定】交代留痕为课堂训练要求；实际告知以机构规范为准。</p>
+<h3 id="三类-同像-为什么要先分开">三类「同像」为什么要先分开</h3>
+<p>骨肿瘤的难点不在典型病例，在三类「看起来一样」的病例。分开它们，才知道下一步查什么。</p></div></div>
+  <div class="slide-foot"><span>23 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact"><p><strong>第一类：转移瘤与原发性骨肿瘤。</strong> 中老年的脊柱破坏，多为转移。处理方向是找原发灶与控制病灶，不是按原发骨肿瘤做大范围切除。两者的手术边界完全不同：转移瘤的手术目标是稳定与减压，原发恶性肿瘤的目标是广泛切除。</p>
+<p><strong>第二类：瘤样病变与真性肿瘤。</strong> 骨囊肿、骨纤维结构不良、嗜酸性肉芽肿都可以表现为破坏区，但自然史是「可能自愈或稳定」。处理是防折与随访，不是切除。把它们当真性肿瘤切掉，是过度。</p>
+<p><strong>第三类：感染与肿瘤。</strong> 两者早期都可以只有疼痛与破坏。区别在于感染有发热与炎症指标升高，肿瘤有软组织肿块与骨膜反应。判断不清时先做感染的相关检查，因为感染的时间成本更高——拖一天，骨破坏与全身中毒都在进展。</p>
+<p><strong>为什么要先分开。</strong> 因为三类的「下一步」不同：转移瘤要找原发灶，瘤样病变要随访防折，感染要抗感染与引流。不先分开，就会用错检查、用错时间。</p></div></div>
+  <div class="slide-foot"><span>24 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p><strong>一处边界。</strong> 分类不是「一次性完成」。有些病例在初诊时无法归类，此时按「最危险的一类」处理：先排除感染与恶性，再考虑良性随访。把「暂时归不了类」写成「良性可能性大」，是最常见的自我安慰，也是最容易把窗口关上的写法。</p>
+<p>【教学设定】三类同像与处置方向为课堂训练内容；实际判断以影像、实验室与病理为准。</p>
+<h3 id="随访为什么必须有期限">随访为什么必须有期限</h3>
+<p>良性倾向的病灶可以随访，但「随访」不是「不管」。它必须有期限、有内容、有转诊条件。</p>
+<p><strong>期限。</strong> 写「三个月复查」，不写「定期复查」。有期限，病人知道什么时候来，医生知道什么时候评估。</p>
+<p><strong>内容。</strong> 每次随访看三样：肿块三径、疼痛节律、影像变化。三样都要与上次对比；没有对比，随访就只是「又拍了一次片」。</p>
+<p><strong>转诊条件。</strong> 写清「出现什么就转」：肿块短期明显增大、疼痛由活动痛转为静息痛、出现新的麻木无力、影像见皮质中断或骨膜反应。四条任一出现，即转专科。</p></div></div>
+  <div class="slide-foot"><span>25 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p><strong>为什么恶性倾向不进入随访通道。</strong> 因为恶性倾向的「随访」等于「观察它长大」。正确的做法是转诊，由专科决定活检与手术，不是「先看三个月」。</p>
+<p><strong>一处边界。</strong> 随访不是「低一等」的处置。对瘤样病变与明确良性病灶，随访是恰当的处理；错的是把该转的放进随访，或把随访做成「没有期限的等待」。</p>
+<p>【教学设定】随访期限与转诊条件为课堂训练要求；实际随访以专科规范为准。</p>
+<h3 id="病理骨折之后为什么不能反复复位">病理骨折之后为什么不能反复复位</h3>
+<p>瘤样病变或良性病灶发生病理骨折，最常见的错误是「先复位看看」。</p>
+<p><strong>为什么不能反复复位。</strong> 囊性病灶的骨折端反复搬动，既不复位也不愈合；反复手法还会扩大骨缺损，让后续手术更困难。</p>
+<p><strong>正确的动作。</strong> 制动（跨过病灶上下各一个关节）、减痛、转专科。固定的目的是「防移位、防再折」，不是「把骨头对回去」。</p>
+<p><strong>为什么固定要跨关节。</strong> 病理骨折的骨质量差，应力容易集中在病灶处；跨关节固定能把应力分散，减少再折与内固定失败。</p></div></div>
+  <div class="slide-foot"><span>26 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact"><p><strong>一处边界。</strong> 制动不等于「一直躺着」。非制动关节要活动，肌肉要等长收缩，否则等到能手术时全身条件更差。固定保护的是病灶，康复保护的是「能上手术台、能下手术台」的那副身体，两件事从第一天起就该同时开始，而不是等固定结束再补，更不是等手术日期定了再补，那时候已经晚了，也常常来不及了。</p>
+<p><strong>一处代价。</strong> 反复复位的代价不只是「没复好」，还有软组织条件变差、手术方案从简单变复杂。这个代价在当下看不出来，在手术台上才显现。所以「先复位看看」这句话，在病理骨折上应当被「先制动、再转诊」替代，且不需要犹豫。</p>
+<p>【教学设定】病理骨折处置为课堂训练内容；实际处置以专科规范为准。</p></div></div>
+  <div class="slide-foot"><span>27 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ol><li>本章讲良恶倾向的判断与边界，不给化疗方案、术式与生存数据；确诊依赖病理，治疗由骨肿瘤专科完成。</li><li>四条判据是影像学的经验总结，存在不典型病例；倾向判断不能替代病理诊断，遇不典型应转诊而非自行归类。</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li>四条红线是教学设定的下限判据，不构成手术适应证的全部。</li><li><strong>免责声明：</strong> 本章为教学整理，不构成诊疗建议，不能替代医师面诊、影像判读与病理诊断。</li></ol></div></div>
+  <div class="slide-foot"><span>28 / 29</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="28">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>29 / 29</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

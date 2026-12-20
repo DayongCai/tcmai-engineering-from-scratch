@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 5 章 · 神经网络 · 幻灯片</title>
+<title>第 5 章 · 深度不是层数，是每层都在换一次坐标 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,219 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 5 章 · 神经网络</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 5 章 · 深度不是层数，是每层都在换一次坐标</h1></div>
+  <div class="slide-foot"><span>1 / 35</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《机器学习·神经网络》」——教材第5章；章号一一对应。本章要回答的是：神经网络：这一章的判据是什么，什么算「会用」。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「有机械者必有机事，有机事者必有机心。」——《庄子·天地》</blockquote></div>
+  <div class="slide-foot"><span>2 / 35</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">神经网络：多层与反向传播。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">演算设定一个 2-2-1 的网络，总共 9 个参数。用它解 XOR 的四个点：单层感知机无论怎么调，训练误差都停在 0.5（四点错两点），因为 XOR 不是线性可分的；加一层两个隐单元之后，误差降到 0。但同样是这个结构，若把权重初始化到 <span class="math">±3</span> 的量级，第一层的梯度只有 <span class="math">10<sup>-4</sup></span>，训练一千轮损失几乎不动。<strong>表达能力与优化困难是同一件事的两面</strong>：能表示的函数越多，能训到的那一小块就越依赖初始化、激活与归一化这三个工程细节。</p></div>
+  <div class="slide-foot"><span>3 / 35</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（机器学习的判据是「假设—损失—泛化」三件套：假设空间多大、损失怎么定、泛化凭什么保证）+ 知识积累（本章 13 单元 14,581 汉字；三辨主 <strong>模型与算法 248</strong>；四位面（章群结构）主 <strong>经典模型 14581</strong>；引书 <strong>2 部 2 次</strong>；数值类命中 7）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（真实任务的决策边界几乎从不是线性的，必须有隐层做坐标变换，而变换之后的损失曲面高度非凸，没有全局最优保证）+ 知识积累（反向传播只是链式法则的记账方式，模型能不能训起来取决于初始化尺度、激活函数饱和区、层间数值范围三件事；教科书把 BP 讲得很清楚，把这三件讲得很轻，于是「神经网络训不动」成了最常见的挫败）</p></div>
+  <div class="slide-foot"><span>4 / 35</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、感知机与它的天花板</div>
+                <div class="compact dense"><p>感知机是最小的神经元：输入加权求和，过一个阶跃函数。</p>
+<span class="math-block">y=<span class="math-bb">1</span><b>w</b><sup>ᵀ</sup><b>x</b>+b&gt;0</span>
+<p>它的学习规则极简：分对了不动，分错了把 <span class="math"><b>w</b></span> 往样本方向推一格。Novikoff 定理保证：<strong>若数据线性可分，感知机在有限步内收敛</strong>。这条定理很漂亮，但它同时暴露了天花板——数据线性不可分时，它不收敛，只会永远震荡。</p>
+<p>XOR 就是最小的反例。四个点 <span class="math">(0,0)→0</span>、<span class="math">(0,1)→1</span>、<span class="math">(1,0)→1</span>、<span class="math">(1,1)→0</span>，任何一条直线都无法把它分开。演算设定：单层感知机在 XOR 上的最好成绩是 4 个错 2 个，误差 0.5。<strong>这不是训练不充分，是假设空间里根本没有解。</strong></p>
+<p>这个反例在 1969 年几乎让神经网络研究停摆了十几年。它的教训不是「感知机没用」，而是：<strong>线性模型的假设空间太小，小到连这么简单的一条规律都装不下。</strong></p></div></div>
+  <div class="slide-foot"><span>5 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、感知机与它的天花板</div>
+                <div class="compact"><p>「线性可分」这四个字有严格定义，值得写清：存在 <span class="math"><b>w</b>,b</span> 与某个 <span class="math">γ&amp;gt;0</span>，使所有样本满足 <span class="math">y<sub>i</sub>(<b>w</b><sup>ᵀ</sup><b>x</b><sub>i</sub>+b)≥γ</span>。<span class="math">γ</span> 叫间隔。Novikoff 的收敛界与间隔直接相关：若样本都落在半径 <span class="math">R</span> 的球内，感知机的更新步数不超过 <span class="math">(R/γ)<sup>2</sup></span>。演算设定 <span class="math">R=2</span>、<span class="math">γ=0.5</span>，步数上界约 16。这条界说明两件事：<strong>间隔越小，收敛越慢</strong>；以及<strong>间隔本身是一个可优化的量</strong>——第 6 章的 SVM 正是把「最大化间隔」当成目标，而不是当成收敛速度的副产品。</p>
+<p>反过来，若数据不可分，感知机不会收敛到一个解，它会在若干个「差不多好」的权重之间循环。工程上看到的「损失在 0.5 附近来回跳」，往往就是这个现象，而不是学习率没调好。<strong>先判可分性，再调优化器</strong>，顺序反了会白花很多时间。</p></div></div>
+  <div class="slide-foot"><span>6 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、感知机与它的天花板</div>
+                <div class="compact"><p>这里还要把「表达力」与「可学性」分开。单隐层网络能逼近任意连续函数，这是存在性定理：它说「有这样一组权重」，不说「梯度下降能找到」。二者的差距正是本章后半部分的主题——也是第 12 章 VC 维与泛化界要量化的东西。<strong>一个模型「能表示」什么，和它「能被训成」什么，是两个独立的问题。</strong></p></div></div>
+  <div class="slide-foot"><span>7 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、隐层做了什么：一次坐标变换</div>
+                <div class="compact dense"><p>加一层隐单元，本质是<strong>先把输入映射到一个新坐标系，再在新坐标系里做线性划分</strong>。</p>
+<span class="math-block"><b>h</b>=σ(<b>W</b><sub>1</sub><b>x</b>+<b>b</b><sub>1</sub>),   y=σ(<b>w</b><sub>2</sub><sup>ᵀ</sup><b>h</b>+b<sub>2</sub>)</span>
+<p>XOR 可以被两个隐单元精确解出，取</p>
+<ul><li><span class="math">h<sub>1</sub>=σ(20x<sub>1</sub>+20x<sub>2</sub>-10)</span>，近似「或」；</li><li><span class="math">h<sub>2</sub>=σ(20x<sub>1</sub>+20x<sub>2</sub>-30)</span>，近似「与」；</li><li><span class="math">y=σ(20h<sub>1</sub>-20h<sub>2</sub>-10)</span>，近似「或且非与」。</li></ul>
+<p>逐点验算：</p>
+<div class="table-wrap"><table><thead><tr><th><span class="math"><b>x</b></span></th><th><span class="math">h<sub>1</sub></span></th><th><span class="math">h<sub>2</sub></span></th><th><span class="math">y</span></th><th>目标</th></tr></thead><tbody><tr><td>(0,0)</td><td>≈0</td><td>≈0</td><td>≈0</td><td>0</td></tr><tr><td>(0,1)</td><td>≈1</td><td>≈0</td><td>≈1</td><td>1</td></tr><tr><td>(1,0)</td><td>≈1</td><td>≈0</td><td>≈1</td><td>1</td></tr><tr><td>(1,1)</td><td>≈1</td><td>≈1</td><td>≈0</td><td>0</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>8 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、隐层做了什么：一次坐标变换</div>
+                <div class="compact"><p>原来在二维平面上分不开的四个点，被 <span class="math">(h<sub>1</sub>,h<sub>2</sub>)</span> 这个新坐标系送到了 <span class="math">(0,0),(1,0),(1,0),(1,1)</span>——<strong>后三个点在新坐标里已经线性可分了</strong>。这就是隐层做的事：它不是「多了一层计算」，它是换了一套描述方式，让原本纠缠的类别在新描述下分开。</p>
+<p>理解了这一句，就理解了为什么深：单隐层理论上已能逼近任意连续函数（通用逼近定理），但所需的宽度可能是指数级的。深层的价值在于<strong>用层次化的坐标变换复用中间表示</strong>——第一层学边缘，第二层学纹理，第三层学部件。这不是理论保证，是统计效率上的经验事实。</p>
+<p>把隐层理解成「学到的特征映射」，会看清它与前几章的关系。多项式基、样条基都是<strong>人工指定的</strong>特征映射，选错了只能重选；网络的隐层把特征映射本身也放进优化目标里，于是「选什么特征」变成了「学什么权重」。代价是目标函数不再凸，失去了闭式解与全局最优保证。<strong>这不是免费的升级，而是一次交换：用可优化性换表达力。</strong></p></div></div>
+  <div class="slide-foot"><span>9 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、隐层做了什么：一次坐标变换</div>
+                <div class="compact"><p>深度与宽度的差别也可以说清。通用逼近定理给的是「足够宽」的存在性，而那个宽度随目标函数的复杂度增长，最坏情形是指数级。深层的价值在于<strong>复用</strong>：若同一个子函数在多个位置反复出现，深层网络学一次就够，宽而浅的网络要为每个位置各学一份。这是统计效率上的论证，不是表达力上的——两者能表示的函数族在极限意义下相同，需要的数据量不同。</p>
+<p>这条差别在医学数据上很具体：一份病历里「是否发热」「是否咳嗽」这类子判断会在多个证型的判定路径里重复出现。深层结构让这些子判断被共享，浅层结构则倾向于为每个证型单独记忆。<strong>共享带来的是样本效率，代价是耦合</strong>——一处训练信号的错误会传播到所有复用处。</p></div></div>
+  <div class="slide-foot"><span>10 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、隐层做了什么：一次坐标变换</div>
+                <div class="compact"><p>感知机与逻辑回归的差别，其实只在一个函数：阶跃换成 sigmoid。<span class="math"><span class="math-bb">1</span>[z&amp;gt;0]</span> 与 <span class="math">σ(z)</span> 的决策边界完全相同（都在 <span class="math">z=0</span>），差别在于后者可导、且输出有概率含义。这一句解释了两件事：为什么多层网络不能拿阶跃当隐层激活（导数几乎处处为零，反向传播无从下手）；以及为什么「加一层」不是简单地把逻辑回归叠起来（叠加后仍是线性，必须有非线性激活才产生新坐标）。</p>
+<p>顺带把「深度」这个词拆开。日常说的「深度学习」在数学上只要求「有至少一个隐层 + 非线性激活」，层数多少是另一回事。<strong>一个两层的网络在理论上已经是「深度」模型</strong>；把这个词与「很多层」绑定，是工程习惯，不是定义。这一点在看文献时很重要：很多被称为「浅层」的方法（核方法、树集成）在表达力上并不弱，弱的是它们对特征的适应方式。</p></div></div>
+  <div class="slide-foot"><span>11 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、隐层做了什么：一次坐标变换</div>
+                <div class="compact"><p>关于「宽度」，还有一个常被误用的说法：隐单元越多，模型越强。这句话只在<strong>样本量跟得上</strong>时成立。每个隐单元都带来一组待估权重，参数量的增长远快于隐单元数的增长（第一层 <span class="math">d</span> 个输入、<span class="math">h</span> 个隐单元就是 <span class="math">dh</span> 个参数）。演算设定输入 20 维、隐层 50 个单元，仅第一层就有 1,020 个权重；若样本只有 300 例，平均每个参数不到三分之一个样本。<strong>这不是「模型太强」，是「数据太少而参数太多」</strong>，此时加正则只是把方差压住，不会把信息变出来。</p>
+<p>反过来，隐单元太少时网络的表达力不足，表现为训练损失也降不下去——注意这与「训不动」不同：前者是容量不够，后者是优化失败。区分办法很直接：<strong>容量不够时，训练损失会稳定停在一个不为零的水平；优化失败时，训练损失会剧烈波动或完全不动。</strong> 这条判据能省掉大量「到底是模型小还是学习率大」的争论。</p></div></div>
+  <div class="slide-foot"><span>12 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、反向传播：链式法则的记账</div>
+                <div class="compact"><p>训练要算 <span class="math">∂ L/∂ w</span>，对每个参数都要算。朴素做法是数值微分，每个参数扰动两次，<span class="math">10<sup>7</sup></span> 个参数的模型需要 <span class="math">2×10<sup>7</sup></span> 次前向——不可行。反向传播把它降到<strong>一次前向 + 一次反向</strong>，代价与参数数量同阶。</p>
+<p>做法是把网络看成计算图，对每条边记录局部导数，然后用链式法则从输出往回乘：</p>
+<span class="math-block"><span class="frac"><span class="frac-num">∂ L</span><span class="frac-den">∂ <b>W</b><sub>1</sub></span></span>=<span class="frac"><span class="frac-num">∂ L</span><span class="frac-den">∂ <b>h</b></span></span><sub class="math-note"><span class="math-text">来自上层</span></sub>⊙σ'(<b>z</b><sub>1</sub>)<sub class="math-note"><span class="math-text">本层激活导数</span></sub>·<b>x</b><sup>ᵀ</sup><sub class="math-note"><span class="math-text">本层输入</span></sub></span></div></div>
+  <div class="slide-foot"><span>13 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、反向传播：链式法则的记账</div>
+                <div class="compact"><p>演算设定一个单隐单元的例子：<span class="math">x=1</span>、<span class="math">w=0.5</span>、无偏置、<span class="math">σ</span> 为 sigmoid、目标 <span class="math">y=1</span>、损失取 <span class="math"><span class="frac"><span class="frac-num">1</span><span class="frac-den">2</span></span>(<span class="math-hat">y</span>-y)<sup>2</sup></span>。</p>
+<ul><li>前向：<span class="math">z=0.5</span>，<span class="math"><span class="math-hat">y</span>=σ(0.5)=0.6225</span>，<span class="math">L=<span class="frac"><span class="frac-num">1</span><span class="frac-den">2</span></span>(0.6225-1)<sup>2</sup>=0.0713</span>；</li><li>反传：<span class="math">∂ L/∂<span class="math-hat">y</span>=-0.3775</span>，<span class="math">σ'(z)=<span class="math-hat">y</span>(1-<span class="math-hat">y</span>)=0.235</span>，故 <span class="math">∂ L/∂ z=-0.0887</span>，<span class="math">∂ L/∂ w=-0.0887×1=-0.0887</span>。</li></ul></div></div>
+  <div class="slide-foot"><span>14 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、反向传播：链式法则的记账</div>
+                <div class="compact"><p>取学习率 1.0，<span class="math">w</span> 更新为 <span class="math">0.5887</span>。下一轮前向 <span class="math"><span class="math-hat">y</span>=σ(0.5887)=0.643</span>，<span class="math">L=0.0637</span>——降了 0.0076。这就是全部机制；深度学习的复杂度不在这个公式里，在「怎么让它不炸」。</p>
+<p>一个必须记住的细节：<strong><span class="math">σ'(z)</span> 的最大值是 0.25</strong>（在 <span class="math">z=0</span> 处）。所以每穿过一层 sigmoid，梯度至少乘以 0.25。十层之后，<span class="math">0.25<sup>10</sup>≈9.5×10<sup>-7</sup></span>——梯度在到达第一层时已经消失。这就是梯度消失的算术，不是玄学。</p></div></div>
+  <div class="slide-foot"><span>15 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、反向传播：链式法则的记账</div>
+                <div class="compact"><p>反向传播的复杂度值得算清，因为它解释了框架里的很多设计。一次前向大约是「每层一次矩阵乘法」，代价与参数量同阶；一次反向约为前向的两倍（要算对输入的梯度与对权重的梯度）。所以一轮训练的代价约是前向的三倍，显存则随层数线性增长——因为每一层的中间激活都要留着给反向用。<strong>显存不够时，最先该想到的是「少存一点」，而不是「换小模型」</strong>：checkpointing 就是每隔几层只存一个锚点，反向时重算中间激活，用计算换显存，通常能把显存压到原来的几分之一。</p>
+<p>实现是否正确，可以用数值梯度校验。对某个参数 <span class="math">w</span>，取一小步 <span class="math">ε</span>：</p>
+<span class="math-block">g<sub><span class="math-text">num</span></sub>=<span class="frac"><span class="frac-num">L(w+ε)-L(w-ε)</span><span class="frac-den">2ε</span></span></span></div></div>
+  <div class="slide-foot"><span>16 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">三、反向传播：链式法则的记账</div>
+                <div class="compact"><p>与反向传播给出的 <span class="math">g<sub><span class="math-text">bp</span></sub></span> 比较相对误差，若在 <span class="math">10<sup>-7</sup></span> 量级说明实现基本正确【教学设定：本课程统一用这个量级做判据】。误差偏大通常意味着三件事之一：某层的导数写错、共享参数的梯度被覆盖而不是累加、或者用了不连续的操作（如硬阈值）导致数值差分失真。<strong>这项检查花十分钟，能省掉几天的盲调。</strong></p>
+<p>还有一个与批量有关的事实：批量大小同时影响梯度噪声与每步代价。批量翻倍，梯度方差减半，但每步代价翻倍，所以「每单位计算」的噪声下降只按批量的平方根走。这就是为什么大批量训练需要配合更大的步长与更长的预热——不是玄学，是噪声尺度的算术。</p>
+<p>自动微分的实现方式值得分清，因为它决定了显存与速度的取舍。前向模式（对每个输入方向做一次前向）适合「输入少、输出多」；反向模式（先前向存中间量，再从输出往回推）适合「输入多、输出少」——神经网络正是后者，这也是为什么深度学习的自动微分几乎都实现为反向模式，代价是必须缓存中间激活。</p></div></div>
+  <div class="slide-foot"><span>17 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">三、反向传播：链式法则的记账</div>
+                <div class="compact"><p>批量与步长的关系可以写成一句可操作的规则：<strong>批量放大 <span class="math">k</span> 倍时，步长大致可以放大 <span class="math"><span class="math-sqrt">√</span><span class="math-line">k</span></span> 倍</strong>（线性缩放是另一种经验规则，适用于大批量）。这条规则的根据是梯度噪声按 <span class="math">1/<span class="math-sqrt">√</span><span class="math-line">k</span></span> 下降。它解释了为什么「把批量改大、步长不变」常常导致训练变慢——每步更准了，但走得更少。</p>
+<p>还有一件与数据管道有关的事：训练速度的瓶颈往往不在模型，而在数据加载。若 GPU 利用率长期低于一半，先查数据管道的并行度与预处理是否在 CPU 上重复计算，而不是急着换更大的模型。<strong>先修管道，再调模型</strong>，顺序反了会把工程问题误诊成算法问题。</p></div></div>
+  <div class="slide-foot"><span>18 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、为什么训不动：三件工程事</div>
+                <div class="compact"><p>第一件是<strong>初始化</strong>。若所有权重初始化为同一个值，同一层的所有神经元会算出完全相同的输出、得到完全相同的梯度、永远保持相同——这叫对称性破缺失败。所以要随机初始化。但随机的尺度很讲究：</p>
+<ul><li>太小：信号逐层衰减，输出接近常数，梯度也接近 0；</li><li>太大：sigmoid 进入饱和区（<span class="math">|z|&amp;gt;4</span> 时导数小于 0.018），梯度同样消失。</li></ul>
+<p>Xavier 初始化的解是让每层的输入输出方差一致，取 <span class="math">w∼<span class="math-cal">N</span>(0,2/(n<sub>in</sub>+n<sub>out</sub>))</span>；He 初始化针对 ReLU（只保留一半激活）改为 <span class="math">w∼<span class="math-cal">N</span>(0,2/n<sub>in</sub>)</span>。这两个公式不是调参技巧，是从「方差沿层传播不放大不缩小」这个约束解出来的。</p></div></div>
+  <div class="slide-foot"><span>19 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、为什么训不动：三件工程事</div>
+                <div class="compact"><p>第二件是<strong>激活函数</strong>。sigmoid 的两个毛病（饱和、输出非零均值）使它不适合做隐层。ReLU <span class="math"><span class="math-op">max</span>(0,z)</span> 的导数在正半轴恒为 1，彻底绕开了消失问题，且计算极快。代价是负半轴梯度恒为 0，神经元可能「死亡」不再更新——所以有了 Leaky ReLU、ELU 这些变体。<strong>换激活函数是过去十年里最划算的一次改动</strong>，收益远大于同期的架构微调。</p>
+<p>第三件是<strong>归一化</strong>。批归一化把每层的输入重新拉到零均值单位方差，再做一次可学习的仿射变换。它同时缓解了内部协变量偏移与初始化敏感度，允许更大的学习率。演算设定：同一网络，无归一化时学习率超过 0.01 就发散；加批归一化后 0.1 仍能稳定下降。这是量级上的差别，不是边际改善。</p>
+<p>「训不动」的三种典型症状要分开认，因为修法完全不同。</p></div></div>
+  <div class="slide-foot"><span>20 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">四、为什么训不动：三件工程事</div>
+                <div class="compact"><p><strong>症状一：损失从一开始就不动。</strong> 多半是梯度通路断了——激活写错、某层没有接进计算图、或者初始化尺度让所有单元进入饱和区。修法是先做「单批次过拟合」检查，再逐层看激活分布。</p>
+<p><strong>症状二：损失降一阵后突然发散。</strong> 这是步长与曲率不匹配：某些方向的曲率很大，固定步长会在那里来回跳并放大。修法是梯度裁剪（按范数截断）、学习率预热（前几百步从小步长爬升）、或改用自适应方法。<strong>发散前的那段下降曲线是有信息的</strong>：它告诉你模型确实在学，只是步子迈大了。</p>
+<p><strong>症状三：训练损失降、验证损失升。</strong> 这才是真正的过拟合，对策是本章第五节那四条。注意症状三与症状一、二的区别不在数值大小，而在两条曲线的<strong>相对走向</strong>——只看训练损失一个数字，永远分不清是「学不动」还是「学过了」。</p></div></div>
+  <div class="slide-foot"><span>21 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">四、为什么训不动：三件工程事</div>
+                <div class="compact"><p>这三条之外，还有一件在深层网络里被反复验证的结构性手段：残差连接。把一层的输出写成 <span class="math"><b>h</b>=<b>x</b>+F(<b>x</b>)</span>，梯度就多了一条恒等通路，反向时不必逐层乘过所有雅可比。它缓解的是消失，不是过拟合；把它当成「更深的许可证」是误读，它真正的贡献是让「深」在优化上变得可行。</p>
+<p>归一化要分清是哪一种，因为它们的适用条件不同。批归一化依赖「一批样本」来估计均值方差，批量小时统计量噪声大，批量为一（如在线推理或某些序列任务）时根本无法计算；层归一化沿特征维归一，与批量无关，因此在序列模型与小批量场景下更常用。<strong>选哪一种不是口味，而是由「哪个维度上的统计量稳定」决定的</strong>。</p></div></div>
+  <div class="slide-foot"><span>22 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">四、为什么训不动：三件工程事</div>
+                <div class="compact"><p>归一化还有一个常被忽略的副作用：它改变了损失曲面的尺度，从而改变了「多大的步长算合适」。这就是为什么加了归一化之后原来会发散的步长变得可用——不是模型变强了，是曲率被压平了。<strong>理解了这一层，就不会把归一化当成「提升精度的技巧」</strong>，它的首要作用是让优化变得可控。</p></div></div>
+  <div class="slide-foot"><span>23 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、容量与正则：深度学习的偏差—方差</div>
+                <div class="compact"><p>深层网络的参数动辄百万，而样本可能只有几千。按第 2 章的偏差—方差框架，这必然高方差。但实践上它并不总是过拟合，原因至今没有完全统一的理论解释，工程上有四条被反复验证的手段：</p>
+<div class="table-wrap"><table><thead><tr><th>手段</th><th>机制</th><th>代价</th></tr></thead><tbody><tr><td>权重衰减</td><td>惩罚 $\</td><td>\mathbf{W}\</td><td>_2^2$，限制有效容量</td><td>需调系数，过大则欠拟合</td></tr><tr><td>Dropout</td><td>训练时随机置零一半单元，等效于集成大量子网</td><td>训练变慢，推理时需缩放</td></tr><tr><td>早停</td><td>验证损失回升即停</td><td>需要可靠的验证集，且会掩盖真正的问题</td></tr><tr><td>数据增广</td><td>扩大有效样本，注入不变性</td><td>增广必须与标签可交换，否则是噪声</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>24 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、容量与正则：深度学习的偏差—方差</div>
+                <div class="compact"><p>第四条最值得展开。「与标签可交换」的意思是：增广之后，样本的真实标签不应改变。翻转对猫狗分类成立（猫翻转还是猫），对心电图不成立（左右翻转会改变导联的物理含义）；旋转对细胞图像成立，对含方向语义的舌象（舌尖/舌根方位）不成立。<strong>增广错了不是「效果差一点」，是给模型喂了错标签</strong>，而它学得越好，错得越系统。</p>
+<p>深度模型的可解释性是它最大的负债。演算设定：一个 5 层网络在测试集上 0.91，同一份数据上逻辑回归 0.84。这 7 个点的差距是否值得放弃「每个系数都能读成人话」，取决于用途——筛查可以用黑箱，因为它后面还有人复核；直接给患者看的风险提示不行，因为没人能解释「为什么是你」。</p></div></div>
+  <div class="slide-foot"><span>25 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、容量与正则：深度学习的偏差—方差</div>
+                <div class="compact"><p>关于容量，还有一个必须承认的现状：经典的偏差—方差曲线预测「模型复杂到一定程度后测试误差单调上升」，而实践中深层网络常出现「先降、再升、再降」的双下降现象——在参数量超过样本量、训练误差降到零之后，测试误差反而再次下降。这个现象的机制至今没有统一解释，几种假说都与「隐式正则」有关：随机梯度下降的噪声偏好平坦的极小值，而这种偏好本身起到正则作用。</p>
+<p><strong>这里只描述现象，不给数字，也不宣称哪一种解释是定论。</strong> 它对实践的启示是有限的、但明确的一条：不要用「参数量超过样本量」单独判定模型一定会过拟合，要看实测的学习曲线。反过来说，也不要把双下降当成「大模型总能赢」的许可证——它在小样本、强噪声的表格数据上并不稳定复现。</p></div></div>
+  <div class="slide-foot"><span>26 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、容量与正则：深度学习的偏差—方差</div>
+                <div class="compact"><p>早停与 <span class="math">L<sub>2</sub></span> 之间还有一个可算的对应关系：在二次近似与小步长的条件下，从零初始化走 <span class="math">t</span> 步的早停，近似等价于强度 <span class="math">λ∝1/t</span> 的岭正则。这条等价解释了为什么早停「免费」却有效——它做的是同一件事，只是用步数而不是用惩罚系数来表达。<strong>理解了这一点，就不会把早停与权重衰减当成两个可以随意叠加的技巧</strong>：叠加时它们的效果会互相抵消一部分。</p>
+<p>三个检查之外，还可以加一个专门针对小样本医学数据的检查：<strong>把「同一病人的不同就诊」分到同一侧之后重新评估</strong>。深度模型在小样本上极易记住个体特征（某个病人的采集设备、某次检查的光照），随机切分时这些信息会泄漏到验证集，指标虚高；按病人分组切分后指标常常明显下降。<strong>下降的那部分不是模型变差，是之前那个数字本来就不成立</strong>（第 2 章的切分纪律在这里的具体形态）。</p></div></div>
+  <div class="slide-foot"><span>27 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">五、容量与正则：深度学习的偏差—方差</div>
+                <div class="compact"><p>这条检查的成本很低，却能挡住医疗 AI 项目里最常见的一类虚高。做法是：同一批数据，分别做随机切分与按病人分组切分，各训一次，比较验证指标；差距大就说明独立性被违反，此后一律以分组切分为准。</p>
+<p>再补一条：把「随机切分与分组切分的指标差」写进报告。它不是模型的缺点，而是数据结构的说明；写出来，后来者才知道这个数字是在什么前提下成立的。</p></div></div>
+  <div class="slide-foot"><span>28 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、三个能当场做的检查</div>
+                <div class="compact dense"><p>神经网络最难的地方在于「不出错的时候看起来都对」。三个检查可以放在训练开始之前，各花几分钟，能挡掉大部分低级失败。</p>
+<p><strong>检查一：先让损失在单个批次上降到接近零。</strong> 取一个小批次（比如 4 条样本），关掉正则，训练几百步。若损失降不下去，说明网络结构或梯度通路有问题——可能是某层没接上、激活写错、标签与输出维度不匹配。这个检查叫「过拟合一个小批次」，它的逻辑是：如果连 4 条都记不住，问题不在泛化，在实现。</p>
+<p><strong>检查二：看初始损失是否等于随机猜测的水平。</strong> <span class="math">K</span> 分类的交叉熵在均匀预测下是 <span class="math"><span class="math-op">ln</span> K</span>：二分类 0.693，十分类 2.303。若初始损失远高于此，通常是输出层初始化尺度不对；远低于此，多半是标签泄漏了。</p>
+<p><strong>检查三：检查每层的激活分布。</strong> 把某一层的输出直方图画出来：若大量值堆在 0 或 1（sigmoid）、或大量为 0（ReLU 死亡），说明该层已经饱和，梯度通不过去。健康的状态是分布大致对称、有相当比例的取值落在中间区。</p></div></div>
+  <div class="slide-foot"><span>29 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、三个能当场做的检查</div>
+                <div class="compact dense"><p>这三条检查之所以有效，是因为它们<strong>不需要知道正确答案就能判断「明显不对」</strong>。在医学场景里这一点尤其重要：模型上线前的最后一道人工复核，靠的就是这种「不用算也知道不合理」的直觉。
+本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<p>三个检查之外，还有两件在工程上更常见、却很少写进教材的事。</p>
+<p>第一件是<strong>可复现性</strong>。同一个脚本跑两次得到不同的损失曲线，通常来自四处：随机种子没固定（初始化、数据打乱、dropout 掩码）、多线程归约顺序不同、GPU 上的非确定性算子、以及数据加载的乱序。要把「两次运行差异在多少以内算一致」写成判据，否则调参时无法区分「改动有效」与「这次运气好」【教学设定：本书统一要求同一配置重复三次，报告均值与极差】。</p></div></div>
+  <div class="slide-foot"><span>30 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">六、三个能当场做的检查</div>
+                <div class="compact"><p>第二件是<strong>推理侧的一致性</strong>。训练时按批计算，推理时往往单条计算；批归一化在两种模式下的统计量不同（训练用批统计，推理用滑动平均），若忘记切换，同一个模型在两条路径上的输出会系统性偏移。这类错误不会报错，只会让离线指标与线上表现对不上。<strong>上线前的最后一道检查，应当用同一批样本分别走训练模式与推理模式，逐条比对输出。</strong></p>
+<p>接口层面，神经网络比其他模型多三项契约：输入张量的形状与归一化参数（均值、方差必须与训练时逐通道一致）、模型文件的框架与版本（同一权重在不同版本框架下的数值可能不同）、以及批量假设（是否允许单条推理、最大批量多少）。三项都要写进部署文档，缺一项就可能出现「本地好好的，上线就歪了」。</p>
+<p>最后一句口径提醒：本章的「层数」「宽度」「参数量」三个词经常被混用。层数指有多少次坐标变换，宽度指每次变换的维度，参数量指所有权重与偏置的总数。<strong>三者的增长关系不是线性的</strong>，讨论「模型大不大」时必须说明指的是哪一个。</p></div></div>
+  <div class="slide-foot"><span>31 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="31">
+  <div class="slide-inner"><div class="kicker">六、三个能当场做的检查</div>
+                <div class="compact"><p>规范约定：本章报告任何「参数量」时，一律计入权重与偏置，不计入批量归一化的统计量；这样不同实现的数字才可比较。</p></div></div>
+  <div class="slide-foot"><span>32 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="32">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有数值（2-2-1 结构、XOR 误差 0.5、<span class="math">h<sub>1</sub>/h<sub>2</sub></span> 的权重、<span class="math">L=0.0713→0.0637</span>、<span class="math">0.25<sup>10</sup>≈9.5×10<sup>-7</sup></span>、0.91 与 0.84）均为<strong>演算设定</strong>，用于演示机制，不对应任何实际训练实验。</li><li>通用逼近定理承诺的是「存在性」，不是「可学性」：存在一组权重能拟合，不等于梯度下降能找到它。</li><li>本章不对任何网络结构或框架做推荐；层数、宽度、学习率、批量大小都必须在具体数据上以验证集确定。</li><li>神经网络在小样本（数百例以下）表格数据上通常不如线性模型或树集成稳定，这一点在医疗场景里尤其重要，不应被「深度学习」的名义覆盖。</li></ul>
+<p><strong>免责声明：</strong> 本章为神经网络原理的教学讨论，不构成医学意见、诊断或治疗建议；任何模型输出须由具备资质的专业人员复核，不得直接用于临床决策。</p></div></div>
+  <div class="slide-foot"><span>33 / 35</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="33">
+  <div class="slide-inner"><div class="kicker">承接上一章</div>
+                <div class="compact"><p>上一章（<code>juece-shu</code>）的核心判据之一是：「三者选哪个，对最终形状的影响远小于「树深与剪枝」的影响——这是被高估的一个选择。」。本章把容量控制落在层数与宽度上，而不是换激活函数。</p></div></div>
+  <div class="slide-foot"><span>34 / 35</span><span>body</span></div>
+</section>
+<section class="slide" data-i="34">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>35 / 35</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

@@ -1,7 +1,7 @@
 {
   "chapter": "04-linchuang-shiji",
-  "slideCount": 15,
-  "segmentCount": 10,
+  "slideCount": 30,
+  "segmentCount": 17,
   "slides": [
     {
       "n": 1,
@@ -71,11 +71,86 @@
     {
       "n": 14,
       "segment": 9,
-      "chars": 294
+      "chars": 329
     },
     {
       "n": 15,
+      "segment": 9,
+      "chars": 360
+    },
+    {
+      "n": 16,
+      "segment": 9,
+      "chars": 68
+    },
+    {
+      "n": 17,
       "segment": 10,
+      "chars": 400
+    },
+    {
+      "n": 18,
+      "segment": 10,
+      "chars": 356
+    },
+    {
+      "n": 19,
+      "segment": 11,
+      "chars": 331
+    },
+    {
+      "n": 20,
+      "segment": 11,
+      "chars": 308
+    },
+    {
+      "n": 21,
+      "segment": 12,
+      "chars": 370
+    },
+    {
+      "n": 22,
+      "segment": 12,
+      "chars": 380
+    },
+    {
+      "n": 23,
+      "segment": 13,
+      "chars": 282
+    },
+    {
+      "n": 24,
+      "segment": 13,
+      "chars": 166
+    },
+    {
+      "n": 25,
+      "segment": 14,
+      "chars": 414
+    },
+    {
+      "n": 26,
+      "segment": 14,
+      "chars": 237
+    },
+    {
+      "n": 27,
+      "segment": 15,
+      "chars": 322
+    },
+    {
+      "n": 28,
+      "segment": 15,
+      "chars": 288
+    },
+    {
+      "n": 29,
+      "segment": 16,
+      "chars": 294
+    },
+    {
+      "n": 30,
+      "segment": 17,
       "chars": 52
     }
   ]

@@ -1,7 +1,7 @@
 {
   "chapter": "07-guizhong-zhenwei",
-  "slideCount": 17,
-  "segmentCount": 10,
+  "slideCount": 30,
+  "segmentCount": 11,
   "slides": [
     {
       "n": 1,
@@ -76,16 +76,81 @@
     {
       "n": 15,
       "segment": 9,
-      "chars": 353
+      "chars": 400
     },
     {
       "n": 16,
       "segment": 9,
-      "chars": 222
+      "chars": 346
     },
     {
       "n": 17,
+      "segment": 9,
+      "chars": 381
+    },
+    {
+      "n": 18,
+      "segment": 9,
+      "chars": 400
+    },
+    {
+      "n": 19,
+      "segment": 9,
+      "chars": 384
+    },
+    {
+      "n": 20,
+      "segment": 9,
+      "chars": 323
+    },
+    {
+      "n": 21,
+      "segment": 9,
+      "chars": 355
+    },
+    {
+      "n": 22,
+      "segment": 9,
+      "chars": 318
+    },
+    {
+      "n": 23,
+      "segment": 9,
+      "chars": 405
+    },
+    {
+      "n": 24,
+      "segment": 9,
+      "chars": 269
+    },
+    {
+      "n": 25,
+      "segment": 9,
+      "chars": 361
+    },
+    {
+      "n": 26,
+      "segment": 9,
+      "chars": 312
+    },
+    {
+      "n": 27,
+      "segment": 9,
+      "chars": 194
+    },
+    {
+      "n": 28,
       "segment": 10,
+      "chars": 353
+    },
+    {
+      "n": 29,
+      "segment": 10,
+      "chars": 222
+    },
+    {
+      "n": 30,
+      "segment": 11,
       "chars": 52
     }
   ]

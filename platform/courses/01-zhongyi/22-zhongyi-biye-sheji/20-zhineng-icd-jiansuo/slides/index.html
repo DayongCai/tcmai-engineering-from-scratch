@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 20 章 · 智能系·案例一：ICD-11 TM1 检索栈——中医病证的编码翻译层 · 幻灯片</title>
+<title>第 20 章 · 检索栈能重建，才算编码翻译层 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,111 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 20 章 · 智能系·案例一：ICD-11 TM1 检索栈——中医病证的编码翻译层</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 20 章 · 检索栈能重建，才算编码翻译层</h1></div>
+  <div class="slide-foot"><span>1 / 16</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「神乎神，耳不闻，目明心开而志先」——教材·第20章·20.1（《素问·八正神明论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「名不正则言不顺」——《论语·子路》</blockquote></div>
+  <div class="slide-foot"><span>2 / 16</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">用本机镜像重建检索栈，召回与延迟能否同时达标？ 本章还要回答：谁会用、他付多少、客户数从哪来、多久回本、AI 解决了什么、能不能卖给个人（多数不能）。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">ICD-11 传统医学章节的资产共 8 件（含 tm1 子目录与指标文件），查询集 20 条。可复算的判据是「20 条里的失败条数」：基线关键词检索与消融向量检索各跑一遍，失败查询要逐条列出，例如「消渴」对「糖尿病」这类同义表述。线上接口需授权，本机镜像之外不可直连。</p></div>
+  <div class="slide-foot"><span>3 / 16</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（毕设要落到可交付的假设与判据上）+ 知识积累（本库该院系资产已可支撑一次真实计算）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（病案与结算要按编码对接，名称对不上就结不了）+ 知识积累（8 件资产与嵌入指标已在库，索引可从镜像重建）</p></div>
+  <div class="slide-foot"><span>4 / 16</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/22-zhongyi-biye-sheji/chapters/20-zhineng-icd-jiansuo
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：召回与延迟要一起报</div>
+                <div class="compact dense"><p>本章的命题是：<strong>用本机镜像重建检索栈，召回与延迟能否同时达标</strong>。两个指标必须一起报，因为只报一个都能做出好看的结果：只报召回，可以把所有条目都返回；只报延迟，可以什么都不检索。</p>
+<p>资产与查询集摆清：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>数</th><th>说明</th></tr></thead><tbody><tr><td>ICD-11 资产</td><td>8 件</td><td>含 tm1 子目录</td></tr><tr><td>指标文件</td><td>1 份</td><td>嵌入检索指标</td></tr><tr><td>查询集</td><td>20 条</td><td>含同义与近义</td></tr><tr><td>基线</td><td>关键词检索</td><td>字面匹配</td></tr><tr><td>消融</td><td>向量检索</td><td>语义近邻</td></tr><tr><td>失败判据</td><td>失败条数</td><td>逐条列</td></tr></tbody></table></div>
+<p>20 条查询的规模不大，但够用：它能把两类失败暴露出来。一类是字面对不上（「消渴」对「糖尿病」），一类是字面对得上但语义不同（同名不同病）。前者靠向量检索能改善，后者反而可能被向量带偏。</p></div></div>
+  <div class="slide-foot"><span>5 / 16</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、命题与数据锚点：召回与延迟要一起报</div>
+                <div class="compact"><p>「消渴」这个例子值得单独说。它是中医病名，与西医「糖尿病」并非完全等同，但在编码映射里常被互指。检索栈若把两者直接等同，会掩盖差异；若完全不认，又会让实际使用的人找不到条目。处置办法是返回候选并标注关系类型（等同、近似、相关），不替使用者做判定。</p>
+<p>延迟指标要报分位。只报平均延迟，读者不知道最慢的那几条有多慢；报 p50 与最慢 10 条，才能看出尾部长什么样。检索类产品的体验往往由尾部决定，平均值好看不代表能用。</p>
+<p>线上接口需 OAuth，本机镜像之外不可直连。这一条要写在开题：本章只用镜像，不接线上；镜像的版本要记下来，否则半年后重建会得到不同结果。版本一换，召回复现不了，前面所有指标都作废。</p></div></div>
+  <div class="slide-foot"><span>6 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>节点</th><th>时点</th><th>必交物</th><th>责任人</th><th>签收人</th></tr></thead><tbody><tr><td>开题</td><td>第 1–4 周</td><td>查询集 20 条、指标定义（召回／延迟分位）、镜像版本登记</td><td>学生</td><td>开题小组</td></tr><tr><td>中期</td><td>第 8 周</td><td>索引构建脚本、关键词基线结果</td><td>学生</td><td>导师</td></tr><tr><td>预答辩</td><td>第 12 周</td><td>向量检索结果、失败查询清单、两套指标对照</td><td>学生</td><td>预答辩组</td></tr><tr><td>答辩</td><td>第 16 周</td><td>建索引脚本、查询集、指标表、失败清单、复跑记录</td><td>学生</td><td>答辩委员会</td></tr></tbody></table></div>
+<p>开题的关键是<strong>查询集</strong>，不是索引。索引可以用现成工具建，查询集要自己设计：20 条里要有明确命中、同义改写、跨体系近义、以及一两条注定失败的。四条各五条，才能测出方法的边界。</p>
+<p>分工上，查询集由导师确认（因为要判断哪些同义关系是合理的），索引与脚本由学生做，镜像版本由教学秘书登记。查询集为什么不能学生自己定？因为学生会不自觉地挑「自己的方法能答对」的查询，测试集一偏，指标就没有意义。</p></div></div>
+  <div class="slide-foot"><span>7 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">二、分阶段交付物与分工</div>
+                <div class="compact dense"><p>中期先跑关键词基线。基线不是陪衬，它是判断向量检索有没有价值的唯一参照。若基线在 20 条里已经答对 17 条，向量检索只多答对 1 条，那这套改造的收益就很小；这个结论同样有价值，值得写进论文。</p>
+<p>预答辩要交失败清单。清单每条写：查询、预期编码、实际返回、失败原因。原因分三类：字面不匹配、语义歧义、索引缺失。三类处置不同，混在一起就看不出该改哪一层。</p>
+<h3 id="索引重建的三个版本坑">索引重建的三个版本坑</h3>
+<p>第一个坑是资产版本。8 件资产若有更新，重建出来的索引与上次不同，召回自然不同。处置是把资产版本号写进索引文件名，一眼能看出用的是哪版。</p>
+<p>第二个坑是嵌入模型版本。同一段文本，换一个模型版本，向量就变，近邻也变。处置同前：模型名与版本写进指标表，缺一项则指标不可比。</p>
+<p>第三个坑是分词与归一化。中文检索里，全半角、繁简、异体字都会影响匹配。处置是把归一化规则写进脚本，并在论文里说明「归一化后再匹配」，避免读者以为匹配是原样进行的。</p></div></div>
+  <div class="slide-foot"><span>8 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact dense"><p>数据层判据四条：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>合格线</th><th>检查方式</th></tr></thead><tbody><tr><td>资产可数</td><td>8 件可列</td><td>目录可查</td></tr><tr><td>查询集可读</td><td>20 条有预期</td><td>表里逐条</td></tr><tr><td>两套可跑</td><td>基线与消融都能重跑</td><td>换参数结果变</td></tr><tr><td>指标可复算</td><td>召回与延迟可手算</td><td>抽一条验算</td></tr></tbody></table></div>
+<p>评分维度（教学设定）：</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>不合格</th><th>合格</th><th>优秀</th></tr></thead><tbody><tr><td>命题可判</td><td>15%</td><td>只说「做检索」</td><td>有失败条数判据</td><td>预写同义词案例</td></tr><tr><td>数据可核</td><td>20%</td><td>资产说不清</td><td>8 件与 20 条可查</td><td>版本已登记</td></tr><tr><td>双路可比</td><td>25%</td><td>只跑一路</td><td>两路都跑</td><td>差可归因</td></tr><tr><td>评价完整</td><td>20%</td><td>只报均值</td><td>报 p50 与最差</td><td>失败有分类</td></tr><tr><td>移交可用</td><td>20%</td><td>只交结果</td><td>脚本＋查询集</td><td>附复跑记录</td></tr></tbody></table></div>
+<p>「双路可比」占 25%，因为这一章的方法价值全在对照。只跑向量检索，无法说明它比关键词好在哪里；两路都跑，才能算出「多答对几条、多花多少延迟」。这一对数字，比任何「效果良好」都有说服力。</p></div></div>
+  <div class="slide-foot"><span>9 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">三、判据与评分维度【教学设定】</div>
+                <div class="compact"><p>「评价完整」看尾部。只报平均延迟的表，通常会被追问「最慢的一条多少毫秒」。答不出，说明没测尾部；答得出，说明指标是认真做的。</p></div></div>
+  <div class="slide-foot"><span>10 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">四、记录字段与复算口径</div>
+                <div class="compact dense"><p>查询台账建议八列：</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>填什么</th><th>例</th></tr></thead><tbody><tr><td>查询号</td><td>编号</td><td>Q-07</td></tr><tr><td>查询</td><td>原词</td><td>消渴</td></tr><tr><td>预期编码</td><td>人工标注</td><td>待填</td></tr><tr><td>基线返回</td><td>首条编码</td><td>待填</td></tr><tr><td>向量返回</td><td>首条编码</td><td>待填</td></tr><tr><td>排名</td><td>命中位置</td><td>3</td></tr><tr><td>延迟</td><td>毫秒</td><td>待测</td></tr><tr><td>失败原因</td><td>三类之一</td><td>字面不匹配</td></tr></tbody></table></div>
+<p>「排名」这一列比「是否命中」更有信息量。命中排第一与排第五，体验差很多；只记是否命中，会把两者的差别抹掉。排名也是判断向量检索是否真的改善的依据：改善往往体现在排名前移，而不只是从无到有。</p>
+<p>复算口径三条：召回率 ＝ 命中条数 ÷ 20；p50 延迟 ＝ 20 条延迟的中位数；失败率 ＝ 失败条数 ÷ 20。三条都要能从台账直接算出，不另设汇总表。</p></div></div>
+  <div class="slide-foot"><span>11 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>失效</th><th>表现</th><th>拦截</th></tr></thead><tbody><tr><td>同义词失败</td><td>「消渴」找不到「糖尿病」</td><td>查询集含同义条</td></tr><tr><td>只报均值</td><td>尾部延迟未知</td><td>报 p50 与最差</td></tr><tr><td>索引漂移</td><td>重建结果不同</td><td>版本写进文件名</td></tr><tr><td>接线上接口</td><td>依赖授权不可复现</td><td>只用镜像</td></tr><tr><td>强行等同</td><td>近似关系说成等同</td><td>标注关系类型</td></tr></tbody></table></div>
+<p>第一条是本章要暴露的典型失效，不是要掩盖的缺陷。论文里应当明确写：同义表述上向量检索优于字面匹配，但近似关系不能直接等同，须返回候选并标注关系。这条写法既承认方法的用处，也划清它的边界。</p>
+<p>第四条关乎可复现。线上接口需要授权，别人的机器上没有凭据，跑不起来；用镜像，任何人都能重建。这一选择会让指标略低于线上，但换来可复现，值得。</p>
+<p>八条考核项：</p></div></div>
+  <div class="slide-foot"><span>12 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact dense"><ul><li>[ ] 能报出 8 件资产与 20 条查询；</li><li>[ ] 能说出基线与消融各是什么；</li><li>[ ] 能跑出两套结果并报召回；</li><li>[ ] 能报 p50 与最慢 10 条延迟；</li><li>[ ] 能列出失败查询与原因；</li><li>[ ] 能说明「消渴」与「糖尿病」的关系不是等同；</li><li>[ ] 能说出索引与模型的版本号；</li><li>[ ] 能说明为何只用本机镜像。</li></ul>
+<p>检索栈建好之后，还要回答一个使用问题：返回几条候选。只返一条，用户没有选择；返十条，用户不知道看哪条。合理的做法是返三到五条，并把关系类型标在前面，让用户先看关系再看编码。</p>
+<p>候选条数也影响指标。召回按「前 k 条内是否命中」计算，k 取多少会改变结果；论文里必须写明 k，否则同一套结果可以报出不同的召回。这是检索类论文最常见的口径漏洞。</p>
+<p>还有一层：失败查询要不要修。修是应该的，但修完要重跑全部 20 条，不能只跑修过的那几条。只跑局部，会掩盖修复带来的副作用——补一个同义词，可能让另一条查询的首位结果变了。</p>
+<h3 id="指标表要能自己解释">指标表要能自己解释</h3></div></div>
+  <div class="slide-foot"><span>13 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">五、失效模式与考核项</div>
+                <div class="compact"><p>指标表若只有数字没有口径，读者无法判断这些数是怎么算的。建议每张表配三行说明：查询集是什么、k 取多少、命中如何判定。三行写在表下，比另起一节省事，也不容易被漏读。</p>
+<p>阈值也一样。召回多少算达标，是本章设定的，不是行业标准。写清「本章以 0.8 为达标线，属教学设定」，读者就知道这是自定门槛；不写，一个 0.8 会被当成客观基准。</p>
+<h3 id="从检索栈到编码服务的距离">从检索栈到编码服务的距离</h3>
+<p>检索栈能返回候选，编码服务要给出编码，两者之间还差一层规则。比如返回三个候选，最终选哪个，取决于病案的具体描述与编码规范，不是相似度最高的那个。这一层本章不做，但要在结论里点出，否则读者以为检索即编码。</p>
+<p>点出这层距离还有一个好处：它把产品的定位说清了。检索栈是辅助工具，不是决策工具；使用者仍需具备编码知识。这个定位与本章的边界声明一致，答辩时也更容易守住。</p></div></div>
+  <div class="slide-foot"><span>14 / 16</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact dense"><ol><li>id.who.int 需 OAuth，线上接口不可直连；本案例只用本机镜像，指标与线上服务可能不同；</li><li>查询集 20 条为教学规模，指标只对这 20 条与镜像版本成立，不外推为系统整体性能；</li><li>ICD-11 编码体系有版本更新，镜像版本变更后须重建索引并重跑指标；</li><li>商业侧按本库实例：医院病案室与医保结算平台客群 6,498 家、取带中位 5.5% 对应 50 家、客单 60,000 元，三年收入 3,720,000 元，回本 7.8 个月——客单高、回本快，但要求客户已有编码基础；</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学与毕设指导用，不构成编码规范解释、医保结算依据、商业承诺或法律意见；检索结果不得直接用于病案编码的最终判定。</li></ol></div></div>
+  <div class="slide-foot"><span>15 / 16</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="15">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>16 / 16</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

@@ -1,103 +1,67 @@
 {
   "schema": "tcm-media-bundle/1",
-  "generatedAt": "2026-12-12T17:25:22.821Z",
+  "generatedAt": "2026-12-20T02:11:05.868Z",
   "partMaxBytes": 1717986918.4,
-  "totalChapters": 12,
-  "totalBytes": 571545600,
+  "totalChapters": 6,
+  "totalBytes": 139509760,
   "bundles": [
     {
-      "course": "01-zhongyi/05-zhongyi-zhen-duan-xue",
-      "title": "中医诊断学",
+      "course": "09-jichu/17-jichu-biye-sheji",
+      "title": "基础医学毕业设计与知识移交",
       "version": "v1",
-      "chapterCount": 12,
-      "totalDurationSec": 15758.905,
-      "totalBytes": 567933259,
+      "chapterCount": 6,
+      "totalDurationSec": 3240.059,
+      "totalBytes": 138318371,
       "partMaxBytes": 1717986918.4,
       "parts": [
         {
           "part": 1,
-          "file": "05-zhongyi-zhen-duan-xue-v1-part-01.tar",
-          "bytes": 571545600,
-          "sha256": "0859f4fe7c1207a79736e38e5db83a35871496363488f0e3922cfc49bae08f38",
+          "file": "17-jichu-biye-sheji-v1-part-01.tar",
+          "bytes": 139509760,
+          "sha256": "08a171eee06645bb0a7e24f7c5598ce6898ef76bf8716837823519fb4c6610eb",
           "chapters": [
             {
-              "slug": "01-sizhen-zonglun",
-              "title": "四诊总论：教材把「闻」写成最薄的一诊",
-              "bytes": 33268975,
-              "durationSec": 951.763
+              "slug": "01-xuan-ti",
+              "title": "好选题是在证据缺口上开出的可检验问题",
+              "bytes": 27110286,
+              "durationSec": 636.58
             },
             {
-              "slug": "02-wangzhen-shense",
-              "title": "望诊：2,812 字里 1,249 字在舌上",
-              "bytes": 35476995,
-              "durationSec": 969.42
+              "slug": "02-fangan-lunli",
+              "title": "方案经不起偏倚追问，伦理批件就过不了",
+              "bytes": 27732846,
+              "durationSec": 614.9
             },
             {
-              "slug": "03-shezhen-tese",
-              "title": "舌诊：27 个特征词，是望诊里唯一能拆成「离散取值」的部分",
-              "bytes": 28996129,
-              "durationSec": 830.73
+              "slug": "03-shiyan-shishi",
+              "title": "原始记录的分量在于别人能照着重做出同一结果",
+              "bytes": 16783384,
+              "durationSec": 400.06
             },
             {
-              "slug": "04-wenzhen-shengyin",
-              "title": "闻诊：一半内容（嗅）没有量表，所以它只有 855 字",
-              "bytes": 55754456,
-              "durationSec": 1566.68
+              "slug": "04-shuju-fenxi",
+              "title": "分析方法没有高级低级，只有配不配这批数据",
+              "bytes": 24044341,
+              "durationSec": 565.859
             },
             {
-              "slug": "05-wenzhen-wenjuan",
-              "title": "问诊：标题写「十问歌」，实际只列了八节",
-              "bytes": 61138154,
-              "durationSec": 1662.347
+              "slug": "05-lunwen-dabian",
+              "title": "论文与答辩输在口径不一致，不输在口才",
+              "bytes": 23062367,
+              "durationSec": 554.27
             },
             {
-              "slug": "06-qiezhen-maixiang",
-              "title": "切诊：给了「28 脉」的名号，标题只拼得出 27 个脉名",
-              "bytes": 65874462,
-              "durationSec": 1832.163
-            },
-            {
-              "slug": "07-bagang-bianzheng",
-              "title": "八纲辨证：四对轴 8 纲，16 格组合只点名 2 格",
-              "bytes": 77368711,
-              "durationSec": 2076.803
-            },
-            {
-              "slug": "08-zangfu-bianzheng",
-              "title": "脏腑辨证 → 规则表与权重：把「肝气郁结」写成可复核的打分",
-              "bytes": 49354745,
-              "durationSec": 1339.859
-            },
-            {
-              "slug": "09-qixue-bianzheng",
-              "title": "气血津液辨证：770 字的气血，和只有 175 字的七情",
-              "bytes": 40985041,
-              "durationSec": 1144.17
-            },
-            {
-              "slug": "10-liujing-weifen",
-              "title": "六经与卫气营血：三套坐标，13 个节点，1,767 字",
-              "bytes": 47746571,
-              "durationSec": 1350.371
-            },
-            {
-              "slug": "11-zhenghou-guifan",
-              "title": "证候规范化：38 条命名里，只有 18 条真挂上了 ICD-11",
-              "bytes": 37263219,
-              "durationSec": 1046.5
-            },
-            {
-              "slug": "12-zhenduan-wucha",
-              "title": "诊断推理的误差来源：教材给了四条来源，没给一个百分比",
-              "bytes": 34705801,
-              "durationSec": 988.099
+              "slug": "06-zhishi-yijiao",
+              "title": "移交不是交钥匙，是把判断的依据一并交出去",
+              "bytes": 19585147,
+              "durationSec": 468.39
             }
           ],
-          "sourceBytes": 567933259
+          "sourceBytes": 138318371
         }
       ],
       "note": "解压：tar -xf <part>.tar -C <目标目录>；各卷互不重叠，按章切分，可单独解压其中一卷。",
-      "packedAt": "2026-12-12T17:25:22.820Z"
+      "packedAt": "2026-12-20T02:11:05.868Z"
     }
   ],
   "uploadHint": "GitHub: gh release upload media-v1 <file>；或 rclone copy 到对象存储的 /v1/offline/ 前缀。"

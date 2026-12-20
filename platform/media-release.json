@@ -1,6 +1,6 @@
 {
   "schema": "tcm-media-index/1",
-  "generatedAt": "2026-11-28T12:07:12.103Z",
+  "generatedAt": "2026-12-20T02:10:51.473Z",
   "note": "APP 只读这一份：每门课、每章的 HLS 地址 / 时长 / 封面 / 字幕。播放用 HLS，支持 EXT-X-MEDIA 字幕组。",
   "segmentSeconds": 6,
   "ladder": [
@@ -15,335 +15,335 @@
       "height": 540
     }
   ],
-  "totalDurationSec": 914198.061,
-  "totalBytes": 37248493026,
+  "totalDurationSec": 2170199.261,
+  "totalBytes": 84782735838,
   "courses": [
     {
       "id": "01-zhongyi/01-zhongyi-jichu-lilun",
       "title": "中医基础理论",
       "chapterCount": 10,
-      "totalDurationSec": 2821.661,
-      "totalBytes": 100147477,
+      "totalDurationSec": 2851.158,
+      "totalBytes": 141068783,
       "publishJson": "01-zhongyi/01-zhongyi-jichu-lilun/publish.json"
     },
     {
       "id": "01-zhongyi/02-yi-gu-wen",
       "title": "医古文",
       "chapterCount": 8,
-      "totalDurationSec": 966.306,
-      "totalBytes": 35171111,
+      "totalDurationSec": 9446.97,
+      "totalBytes": 346523164,
       "publishJson": "01-zhongyi/02-yi-gu-wen/publish.json"
     },
     {
       "id": "01-zhongyi/03-zhongguo-yixue-shi",
       "title": "中国医学史",
       "chapterCount": 8,
-      "totalDurationSec": 483.046,
-      "totalBytes": 15020716,
+      "totalDurationSec": 10319.883,
+      "totalBytes": 388738341,
       "publishJson": "01-zhongyi/03-zhongguo-yixue-shi/publish.json"
     },
     {
       "id": "01-zhongyi/04-zhongyi-tizhi-xue",
       "title": "中医体质学",
       "chapterCount": 8,
-      "totalDurationSec": 482.08,
-      "totalBytes": 14327755,
+      "totalDurationSec": 7128.511,
+      "totalBytes": 264670890,
       "publishJson": "01-zhongyi/04-zhongyi-tizhi-xue/publish.json"
     },
     {
       "id": "01-zhongyi/05-zhongyi-zhen-duan-xue",
       "title": "中医诊断学",
       "chapterCount": 12,
-      "totalDurationSec": 15758.69,
-      "totalBytes": 567949185,
+      "totalDurationSec": 15758.905,
+      "totalBytes": 567933259,
       "publishJson": "01-zhongyi/05-zhongyi-zhen-duan-xue/publish.json"
     },
     {
       "id": "01-zhongyi/06-neijing-xuandu",
       "title": "内经选读",
       "chapterCount": 10,
-      "totalDurationSec": 2356.26,
-      "totalBytes": 90189557,
+      "totalDurationSec": 3825.8,
+      "totalBytes": 155544233,
       "publishJson": "01-zhongyi/06-neijing-xuandu/publish.json"
     },
     {
       "id": "01-zhongyi/07-shanghanlun",
       "title": "伤寒论",
       "chapterCount": 12,
-      "totalDurationSec": 2674.306,
-      "totalBytes": 99412976,
+      "totalDurationSec": 5251.807,
+      "totalBytes": 210184342,
       "publishJson": "01-zhongyi/07-shanghanlun/publish.json"
     },
     {
       "id": "01-zhongyi/08-jingui-yaolue",
       "title": "金匮要略",
       "chapterCount": 24,
-      "totalDurationSec": 20659.897,
-      "totalBytes": 787124242,
+      "totalDurationSec": 25728.821,
+      "totalBytes": 982905612,
       "publishJson": "01-zhongyi/08-jingui-yaolue/publish.json"
     },
     {
       "id": "01-zhongyi/09-wenbing-xue",
       "title": "温病学",
-      "chapterCount": 10,
-      "totalDurationSec": 3585.194,
-      "totalBytes": 147710718,
+      "chapterCount": 11,
+      "totalDurationSec": 5140.966,
+      "totalBytes": 194229998,
       "publishJson": "01-zhongyi/09-wenbing-xue/publish.json"
     },
     {
       "id": "01-zhongyi/10-zhongyi-neike-xue",
       "title": "中医内科学",
       "chapterCount": 14,
-      "totalDurationSec": 16685.557,
-      "totalBytes": 698677999,
+      "totalDurationSec": 10392.456,
+      "totalBytes": 440725205,
       "publishJson": "01-zhongyi/10-zhongyi-neike-xue/publish.json"
     },
     {
       "id": "01-zhongyi/11-zhongyi-waike-xue",
       "title": "中医外科学",
       "chapterCount": 13,
-      "totalDurationSec": 1169.877,
-      "totalBytes": 38338890,
+      "totalDurationSec": 15947.18,
+      "totalBytes": 592965632,
       "publishJson": "01-zhongyi/11-zhongyi-waike-xue/publish.json"
     },
     {
       "id": "01-zhongyi/12-zhongyi-fuke-xue",
       "title": "中医妇科学",
       "chapterCount": 13,
-      "totalDurationSec": 1088.847,
-      "totalBytes": 34661300,
+      "totalDurationSec": 14256.98,
+      "totalBytes": 498425689,
       "publishJson": "01-zhongyi/12-zhongyi-fuke-xue/publish.json"
     },
     {
       "id": "01-zhongyi/13-zhongyi-erke-xue",
       "title": "中医儿科学",
       "chapterCount": 14,
-      "totalDurationSec": 1096.812,
-      "totalBytes": 34470204,
+      "totalDurationSec": 16802.483,
+      "totalBytes": 600484118,
       "publishJson": "01-zhongyi/13-zhongyi-erke-xue/publish.json"
     },
     {
       "id": "01-zhongyi/14-zhongyi-zhenghou-xue",
       "title": "01-zhongyi/14-zhongyi-zhenghou-xue",
       "chapterCount": 27,
-      "totalDurationSec": 1386.083,
-      "totalBytes": 41536294,
+      "totalDurationSec": 37761.352,
+      "totalBytes": 1339851530,
       "publishJson": "01-zhongyi/14-zhongyi-zhenghou-xue/publish.json"
     },
     {
       "id": "01-zhongyi/15-zhongyi-gejia-xueshuo",
       "title": "中医各家学说",
       "chapterCount": 8,
-      "totalDurationSec": 480.434,
-      "totalBytes": 14233148,
+      "totalDurationSec": 3799.01,
+      "totalBytes": 135438754,
       "publishJson": "01-zhongyi/15-zhongyi-gejia-xueshuo/publish.json"
     },
     {
       "id": "01-zhongyi/16-zhongyi-zhexue-shi",
       "title": "中医哲学史",
       "chapterCount": 8,
-      "totalDurationSec": 494.32,
-      "totalBytes": 14568585,
+      "totalDurationSec": 7773.593,
+      "totalBytes": 291996033,
       "publishJson": "01-zhongyi/16-zhongyi-zhexue-shi/publish.json"
     },
     {
       "id": "01-zhongyi/17-zhongyi-jizhen-xue",
       "title": "中医急诊学",
       "chapterCount": 12,
-      "totalDurationSec": 758.596,
-      "totalBytes": 22565791,
+      "totalDurationSec": 12927.802,
+      "totalBytes": 467285869,
       "publishJson": "01-zhongyi/17-zhongyi-jizhen-xue/publish.json"
     },
     {
       "id": "01-zhongyi/18-zhongyi-gubing-xue",
       "title": "中医骨病学",
       "chapterCount": 12,
-      "totalDurationSec": 812.688,
-      "totalBytes": 24527012,
+      "totalDurationSec": 12451.558,
+      "totalBytes": 450001375,
       "publishJson": "01-zhongyi/18-zhongyi-gubing-xue/publish.json"
     },
     {
       "id": "01-zhongyi/19-zhongyi-laonianbing-xue",
       "title": "中医老年病学",
       "chapterCount": 12,
-      "totalDurationSec": 805.886,
-      "totalBytes": 24113943,
+      "totalDurationSec": 15095.687,
+      "totalBytes": 550704699,
       "publishJson": "01-zhongyi/19-zhongyi-laonianbing-xue/publish.json"
     },
     {
       "id": "01-zhongyi/20-zhongyi-jingshenbing-xue",
       "title": "中医精神病学",
       "chapterCount": 12,
-      "totalDurationSec": 791.038,
-      "totalBytes": 23521075,
+      "totalDurationSec": 16419.073,
+      "totalBytes": 595417637,
       "publishJson": "01-zhongyi/20-zhongyi-jingshenbing-xue/publish.json"
     },
     {
       "id": "01-zhongyi/21-zhongyi-linchuang-lunzhuan",
       "title": "中医临床轮转",
       "chapterCount": 6,
-      "totalDurationSec": 355.652,
-      "totalBytes": 10476312,
+      "totalDurationSec": 1942.852,
+      "totalBytes": 66014428,
       "publishJson": "01-zhongyi/21-zhongyi-linchuang-lunzhuan/publish.json"
     },
     {
       "id": "01-zhongyi/22-zhongyi-biye-sheji",
       "title": "中医毕业设计与知识移交",
       "chapterCount": 28,
-      "totalDurationSec": 1618.856,
-      "totalBytes": 47421352,
+      "totalDurationSec": 11133.696,
+      "totalBytes": 381464486,
       "publishJson": "01-zhongyi/22-zhongyi-biye-sheji/publish.json"
     },
     {
       "id": "01-zhongyi/23-zhongcan-xilu-xuandu",
       "title": "医学衷中参西录选读",
       "chapterCount": 10,
-      "totalDurationSec": 1317.394,
-      "totalBytes": 49017897,
+      "totalDurationSec": 13686.74,
+      "totalBytes": 501604295,
       "publishJson": "01-zhongyi/23-zhongcan-xilu-xuandu/publish.json"
     },
     {
       "id": "02-zhongyao/01-zhongyaoxue",
       "title": "中药学",
       "chapterCount": 14,
-      "totalDurationSec": 7300.658,
-      "totalBytes": 295031586,
+      "totalDurationSec": 7300.772,
+      "totalBytes": 319239179,
       "publishJson": "02-zhongyao/01-zhongyaoxue/publish.json"
     },
     {
       "id": "02-zhongyao/02-yaoyong-zhiwu-xue",
       "title": "药用植物学",
       "chapterCount": 9,
-      "totalDurationSec": 5064.858,
-      "totalBytes": 208174087,
+      "totalDurationSec": 5064.829,
+      "totalBytes": 224116274,
       "publishJson": "02-zhongyao/02-yaoyong-zhiwu-xue/publish.json"
     },
     {
       "id": "02-zhongyao/03-fangjixue",
       "title": "方剂学",
       "chapterCount": 15,
-      "totalDurationSec": 9908.991,
-      "totalBytes": 402459319,
+      "totalDurationSec": 9942.802,
+      "totalBytes": 417950994,
       "publishJson": "02-zhongyao/03-fangjixue/publish.json"
     },
     {
       "id": "02-zhongyao/04-zhongyao-ziyuan-xue",
       "title": "中药资源学",
       "chapterCount": 8,
-      "totalDurationSec": 4767.666,
-      "totalBytes": 196729751,
+      "totalDurationSec": 4767.681,
+      "totalBytes": 208277051,
       "publishJson": "02-zhongyao/04-zhongyao-ziyuan-xue/publish.json"
     },
     {
       "id": "02-zhongyao/05-zhongyao-jianding-xue",
       "title": "中药鉴定学",
       "chapterCount": 10,
-      "totalDurationSec": 5341.225,
-      "totalBytes": 221966640,
+      "totalDurationSec": 5454.152,
+      "totalBytes": 232827949,
       "publishJson": "02-zhongyao/05-zhongyao-jianding-xue/publish.json"
     },
     {
       "id": "02-zhongyao/06-zhongyao-huaxue",
       "title": "中药化学",
       "chapterCount": 12,
-      "totalDurationSec": 7831.36,
-      "totalBytes": 328939593,
+      "totalDurationSec": 7966.963,
+      "totalBytes": 349062044,
       "publishJson": "02-zhongyao/06-zhongyao-huaxue/publish.json"
     },
     {
       "id": "02-zhongyao/07-zhongyao-yaoli-xue",
       "title": "中药药理学",
       "chapterCount": 11,
-      "totalDurationSec": 7160.456,
-      "totalBytes": 305728128,
+      "totalDurationSec": 7284.755,
+      "totalBytes": 324614593,
       "publishJson": "02-zhongyao/07-zhongyao-yaoli-xue/publish.json"
     },
     {
       "id": "02-zhongyao/08-zhongyao-paozhi-xue",
       "title": "中药炮制学",
       "chapterCount": 9,
-      "totalDurationSec": 6174.15,
-      "totalBytes": 266453987,
+      "totalDurationSec": 6897.592,
+      "totalBytes": 304536844,
       "publishJson": "02-zhongyao/08-zhongyao-paozhi-xue/publish.json"
     },
     {
       "id": "02-zhongyao/09-zhongyao-yaoji-xue",
       "title": "中药药剂学",
       "chapterCount": 10,
-      "totalDurationSec": 6837.286,
-      "totalBytes": 290610069,
+      "totalDurationSec": 6950.287,
+      "totalBytes": 303269778,
       "publishJson": "02-zhongyao/09-zhongyao-yaoji-xue/publish.json"
     },
     {
       "id": "02-zhongyao/10-zhongyao-fenxi-xue",
       "title": "中药分析学",
       "chapterCount": 12,
-      "totalDurationSec": 7668.323,
-      "totalBytes": 327004516,
+      "totalDurationSec": 7803.887,
+      "totalBytes": 351897597,
       "publishJson": "02-zhongyao/10-zhongyao-fenxi-xue/publish.json"
     },
     {
       "id": "02-zhongyao/11-zhongyao-yaodai-donglixue",
       "title": "中药药代动力学",
       "chapterCount": 8,
-      "totalDurationSec": 4534.179,
-      "totalBytes": 187938177,
+      "totalDurationSec": 4534.178,
+      "totalBytes": 200675685,
       "publishJson": "02-zhongyao/11-zhongyao-yaodai-donglixue/publish.json"
     },
     {
       "id": "02-zhongyao/12-daodi-yaocai",
       "title": "道地药材与产地加工",
       "chapterCount": 8,
-      "totalDurationSec": 4873.426,
-      "totalBytes": 201128351,
+      "totalDurationSec": 4873.285,
+      "totalBytes": 216800477,
       "publishJson": "02-zhongyao/12-daodi-yaocai/publish.json"
     },
     {
       "id": "02-zhongyao/13-zhongchengyao-linchuang",
       "title": "中成药与临床用药",
       "chapterCount": 10,
-      "totalDurationSec": 5703.389,
-      "totalBytes": 237255029,
+      "totalDurationSec": 5703.376,
+      "totalBytes": 254727729,
       "publishJson": "02-zhongyao/13-zhongchengyao-linchuang/publish.json"
     },
     {
       "id": "02-zhongyao/14-peiwu-yu-jinji",
       "title": "中药配伍与禁忌",
       "chapterCount": 8,
-      "totalDurationSec": 5540.006,
-      "totalBytes": 230319676,
+      "totalDurationSec": 5539.966,
+      "totalBytes": 242777069,
       "publishJson": "02-zhongyao/14-peiwu-yu-jinji/publish.json"
     },
     {
       "id": "02-zhongyao/15-zhongyao-xinyao-yanfa",
       "title": "中药新药研发",
       "chapterCount": 8,
-      "totalDurationSec": 5097.349,
-      "totalBytes": 210693756,
+      "totalDurationSec": 5097.322,
+      "totalBytes": 222865429,
       "publishJson": "02-zhongyao/15-zhongyao-xinyao-yanfa/publish.json"
     },
     {
       "id": "02-zhongyao/16-linchuang-zhongyaoxue",
       "title": "临床中药学",
       "chapterCount": 15,
-      "totalDurationSec": 10012.792,
-      "totalBytes": 430238660,
+      "totalDurationSec": 11449.268,
+      "totalBytes": 494474854,
       "publishJson": "02-zhongyao/16-linchuang-zhongyaoxue/publish.json"
     },
     {
       "id": "02-zhongyao/17-zhongyao-shangpin-xue",
       "title": "中药商品学",
       "chapterCount": 18,
-      "totalDurationSec": 12026.7,
-      "totalBytes": 510289076,
+      "totalDurationSec": 12396.405,
+      "totalBytes": 539296084,
       "publishJson": "02-zhongyao/17-zhongyao-shangpin-xue/publish.json"
     },
     {
       "id": "02-zhongyao/18-yaoshi-guanli-xue",
       "title": "药事管理学",
       "chapterCount": 28,
-      "totalDurationSec": 16112.398,
-      "totalBytes": 667176293,
+      "totalDurationSec": 24166.895,
+      "totalBytes": 964812821,
       "publishJson": "02-zhongyao/18-yaoshi-guanli-xue/publish.json"
     },
     {
@@ -366,168 +366,168 @@
       "id": "02-zhongyao/21-zhongyao-du-li-xue",
       "title": "中药毒理学",
       "chapterCount": 10,
-      "totalDurationSec": 4766.449,
-      "totalBytes": 193338668,
+      "totalDurationSec": 4766.623,
+      "totalBytes": 211370796,
       "publishJson": "02-zhongyao/21-zhongyao-du-li-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/01-jingluo-xue",
       "title": "经络学",
       "chapterCount": 10,
-      "totalDurationSec": 7985.215,
-      "totalBytes": 335926379,
+      "totalDurationSec": 7985.225,
+      "totalBytes": 349311085,
       "publishJson": "03-zhenjiu/01-jingluo-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/02-shuxue-xue",
       "title": "腧穴学",
       "chapterCount": 12,
-      "totalDurationSec": 6950.119,
-      "totalBytes": 281659880,
+      "totalDurationSec": 8282.208,
+      "totalBytes": 349158237,
       "publishJson": "03-zhenjiu/02-shuxue-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/03-zhenjiu-yiji-xuan",
       "title": "针灸医籍选",
       "chapterCount": 8,
-      "totalDurationSec": 6467.883,
-      "totalBytes": 274876629,
+      "totalDurationSec": 6467.873,
+      "totalBytes": 284091300,
       "publishJson": "03-zhenjiu/03-zhenjiu-yiji-xuan/publish.json"
     },
     {
       "id": "03-zhenjiu/04-qigong-xue",
       "title": "中医气功学",
       "chapterCount": 7,
-      "totalDurationSec": 5652.526,
-      "totalBytes": 235552420,
+      "totalDurationSec": 5652.546,
+      "totalBytes": 241517948,
       "publishJson": "03-zhenjiu/04-qigong-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/05-tuina-xue",
       "title": "推拿学",
       "chapterCount": 10,
-      "totalDurationSec": 7357.277,
-      "totalBytes": 311803309,
+      "totalDurationSec": 7357.294,
+      "totalBytes": 321632503,
       "publishJson": "03-zhenjiu/05-tuina-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/06-tuina-shoufa-xue",
       "title": "推拿手法学",
       "chapterCount": 8,
-      "totalDurationSec": 3165.885,
-      "totalBytes": 128520229,
+      "totalDurationSec": 7730.248,
+      "totalBytes": 301516098,
       "publishJson": "03-zhenjiu/06-tuina-shoufa-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/07-cifa-jiufa-xue",
       "title": "刺法灸法学",
       "chapterCount": 10,
-      "totalDurationSec": 6171.79,
-      "totalBytes": 262511695,
+      "totalDurationSec": 6861.64,
+      "totalBytes": 298365968,
       "publishJson": "03-zhenjiu/07-cifa-jiufa-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/08-zhenjiu-zhiliao-xue",
       "title": "针灸治疗学",
       "chapterCount": 12,
-      "totalDurationSec": 7776.243,
-      "totalBytes": 319884087,
+      "totalDurationSec": 7776.291,
+      "totalBytes": 337827029,
       "publishJson": "03-zhenjiu/08-zhenjiu-zhiliao-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/09-kangfu-yixue-jichu",
       "title": "康复医学基础",
       "chapterCount": 8,
-      "totalDurationSec": 5205.491,
-      "totalBytes": 221389443,
+      "totalDurationSec": 5205.484,
+      "totalBytes": 230778570,
       "publishJson": "03-zhenjiu/09-kangfu-yixue-jichu/publish.json"
     },
     {
       "id": "03-zhenjiu/10-shiyan-zhenjiu-xue",
       "title": "实验针灸学",
       "chapterCount": 11,
-      "totalDurationSec": 8008.301,
-      "totalBytes": 346651201,
+      "totalDurationSec": 8008.173,
+      "totalBytes": 359034452,
       "publishJson": "03-zhenjiu/10-shiyan-zhenjiu-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/11-wuli-zhiliao",
       "title": "物理治疗与运动康复",
       "chapterCount": 8,
-      "totalDurationSec": 5181.192,
-      "totalBytes": 217921530,
+      "totalDurationSec": 5181.24,
+      "totalBytes": 228549556,
       "publishJson": "03-zhenjiu/11-wuli-zhiliao/publish.json"
     },
     {
       "id": "03-zhenjiu/12-erxue-zhenduan-xue",
       "title": "耳穴诊治学",
       "chapterCount": 8,
-      "totalDurationSec": 4396.927,
-      "totalBytes": 183486924,
+      "totalDurationSec": 4396.901,
+      "totalBytes": 185743547,
       "publishJson": "03-zhenjiu/12-erxue-zhenduan-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/13-zhendao-yixue",
       "title": "针刀医学",
       "chapterCount": 8,
-      "totalDurationSec": 1927.832,
-      "totalBytes": 85404469,
+      "totalDurationSec": 1927.819,
+      "totalBytes": 92438282,
       "publishJson": "03-zhenjiu/13-zhendao-yixue/publish.json"
     },
     {
       "id": "03-zhenjiu/14-zhenjiu-zhentong-mazui",
       "title": "针灸镇痛与麻醉",
       "chapterCount": 8,
-      "totalDurationSec": 4563.42,
-      "totalBytes": 193487073,
+      "totalDurationSec": 4563.363,
+      "totalBytes": 205375075,
       "publishJson": "03-zhenjiu/14-zhenjiu-zhentong-mazui/publish.json"
     },
     {
       "id": "03-zhenjiu/15-zhongyi-kangfu-xue",
       "title": "中医康复学",
       "chapterCount": 10,
-      "totalDurationSec": 7002.945,
-      "totalBytes": 291881896,
+      "totalDurationSec": 7002.912,
+      "totalBytes": 307214364,
       "publishJson": "03-zhenjiu/15-zhongyi-kangfu-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/16-zhenjiu-xue",
       "title": "针灸学",
       "chapterCount": 30,
-      "totalDurationSec": 5945.576,
-      "totalBytes": 230135731,
+      "totalDurationSec": 38218.486,
+      "totalBytes": 1422394146,
       "publishJson": "03-zhenjiu/16-zhenjiu-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/17-gejia-zhenjiu-xueshuo",
       "title": "各家针灸学说",
       "chapterCount": 12,
-      "totalDurationSec": 9386.539,
-      "totalBytes": 397928159,
+      "totalDurationSec": 9386.509,
+      "totalBytes": 410078735,
       "publishJson": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/publish.json"
     },
     {
       "id": "03-zhenjiu/18-tuina-gongfa-xue",
       "title": "推拿功法学",
       "chapterCount": 12,
-      "totalDurationSec": 9643.024,
-      "totalBytes": 412067147,
+      "totalDurationSec": 9642.996,
+      "totalBytes": 422430926,
       "publishJson": "03-zhenjiu/18-tuina-gongfa-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/19-tuina-zhiliao-xue",
       "title": "推拿治疗学",
       "chapterCount": 12,
-      "totalDurationSec": 7630.381,
-      "totalBytes": 329744952,
+      "totalDurationSec": 9190.5,
+      "totalBytes": 398378364,
       "publishJson": "03-zhenjiu/19-tuina-zhiliao-xue/publish.json"
     },
     {
       "id": "03-zhenjiu/20-xiaoer-tuina-xue",
       "title": "小儿推拿学",
       "chapterCount": 12,
-      "totalDurationSec": 5590.621,
-      "totalBytes": 234287105,
+      "totalDurationSec": 5590.596,
+      "totalBytes": 245973948,
       "publishJson": "03-zhenjiu/20-xiaoer-tuina-xue/publish.json"
     },
     {
@@ -535,7 +535,7 @@
       "title": "针灸临床轮转",
       "chapterCount": 6,
       "totalDurationSec": 3352.512,
-      "totalBytes": 139123879,
+      "totalBytes": 139125732,
       "publishJson": "03-zhenjiu/21-zhenjiu-linchuang-lunzhuan/publish.json"
     },
     {
@@ -550,816 +550,816 @@
       "id": "04-gushang/01-zhongyi-yundong-xue",
       "title": "中医运动学",
       "chapterCount": 8,
-      "totalDurationSec": 4289.668,
-      "totalBytes": 175577842,
+      "totalDurationSec": 4289.831,
+      "totalBytes": 188804833,
       "publishJson": "04-gushang/01-zhongyi-yundong-xue/publish.json"
     },
     {
       "id": "04-gushang/02-yao-shang-jiepou",
       "title": "骨伤解剖学",
       "chapterCount": 10,
-      "totalDurationSec": 6351.054,
-      "totalBytes": 260772739,
+      "totalDurationSec": 6351.2,
+      "totalBytes": 276596606,
       "publishJson": "04-gushang/02-yao-shang-jiepou/publish.json"
     },
     {
       "id": "04-gushang/03-gushang-kexue-jichu",
       "title": "中医骨伤科学基础",
       "chapterCount": 10,
-      "totalDurationSec": 6547.406,
-      "totalBytes": 265477117,
+      "totalDurationSec": 6547.387,
+      "totalBytes": 277173752,
       "publishJson": "04-gushang/03-gushang-kexue-jichu/publish.json"
     },
     {
       "id": "04-gushang/04-chuangshang-jijiu-xue",
       "title": "创伤急救学",
       "chapterCount": 8,
-      "totalDurationSec": 4553.152,
-      "totalBytes": 186735686,
+      "totalDurationSec": 4553.16,
+      "totalBytes": 199004958,
       "publishJson": "04-gushang/04-chuangshang-jijiu-xue/publish.json"
     },
     {
       "id": "04-gushang/05-yundong-yixue",
       "title": "运动医学与损伤防护",
       "chapterCount": 8,
-      "totalDurationSec": 4236.662,
-      "totalBytes": 170480726,
+      "totalDurationSec": 4236.72,
+      "totalBytes": 183250497,
       "publishJson": "04-gushang/05-yundong-yixue/publish.json"
     },
     {
       "id": "04-gushang/06-zhongyi-zhenggu-xue",
       "title": "中医正骨学",
       "chapterCount": 12,
-      "totalDurationSec": 6702.938,
-      "totalBytes": 280241150,
+      "totalDurationSec": 6703.015,
+      "totalBytes": 297660417,
       "publishJson": "04-gushang/06-zhongyi-zhenggu-xue/publish.json"
     },
     {
       "id": "04-gushang/07-zhongyi-jinshang-xue",
       "title": "中医筋伤学",
       "chapterCount": 10,
-      "totalDurationSec": 6186.066,
-      "totalBytes": 256718598,
+      "totalDurationSec": 6186.407,
+      "totalBytes": 274619167,
       "publishJson": "04-gushang/07-zhongyi-jinshang-xue/publish.json"
     },
     {
       "id": "04-gushang/08-gushang-shoufa-zhiliao",
       "title": "骨伤科手法治疗学",
       "chapterCount": 10,
-      "totalDurationSec": 5924.808,
-      "totalBytes": 239303798,
+      "totalDurationSec": 5924.901,
+      "totalBytes": 256917711,
       "publishJson": "04-gushang/08-gushang-shoufa-zhiliao/publish.json"
     },
     {
       "id": "04-gushang/09-guke-yingxiang-zhenduan",
       "title": "骨科影像诊断学",
-      "chapterCount": 10,
-      "totalDurationSec": 6423.66,
-      "totalBytes": 246563042,
+      "chapterCount": 12,
+      "totalDurationSec": 9790.45,
+      "totalBytes": 403731605,
       "publishJson": "04-gushang/09-guke-yingxiang-zhenduan/publish.json"
     },
     {
       "id": "04-gushang/10-jizhu-bing-xue",
       "title": "脊柱病学",
       "chapterCount": 10,
-      "totalDurationSec": 5947.842,
-      "totalBytes": 232805054,
+      "totalDurationSec": 5947.98,
+      "totalBytes": 243392241,
       "publishJson": "04-gushang/10-jizhu-bing-xue/publish.json"
     },
     {
       "id": "04-gushang/11-guanjie-bing-xue",
       "title": "关节病学",
       "chapterCount": 10,
-      "totalDurationSec": 6882.242,
-      "totalBytes": 269378147,
+      "totalDurationSec": 6882.239,
+      "totalBytes": 281449346,
       "publishJson": "04-gushang/11-guanjie-bing-xue/publish.json"
     },
     {
       "id": "04-gushang/12-guzhishusong-tuibian",
       "title": "骨质疏松与退行性疾病",
       "chapterCount": 8,
-      "totalDurationSec": 5099.598,
-      "totalBytes": 199266085,
+      "totalDurationSec": 5099.799,
+      "totalBytes": 214519600,
       "publishJson": "04-gushang/12-guzhishusong-tuibian/publish.json"
     },
     {
       "id": "04-gushang/13-zhongyi-zhengji-xue",
       "title": "中医整脊学",
       "chapterCount": 8,
-      "totalDurationSec": 5375.28,
-      "totalBytes": 204572497,
+      "totalDurationSec": 5375.328,
+      "totalBytes": 219492812,
       "publishJson": "04-gushang/13-zhongyi-zhengji-xue/publish.json"
     },
     {
       "id": "04-gushang/14-kangfu-gongcheng-zhiju",
       "title": "康复工程与支具学",
       "chapterCount": 8,
-      "totalDurationSec": 4655.526,
-      "totalBytes": 190859786,
+      "totalDurationSec": 4655.734,
+      "totalBytes": 207926999,
       "publishJson": "04-gushang/14-kangfu-gongcheng-zhiju/publish.json"
     },
     {
       "id": "04-gushang/15-gushang-kangfu-pingding",
       "title": "骨伤康复评定",
       "chapterCount": 8,
-      "totalDurationSec": 4137.582,
-      "totalBytes": 170574655,
+      "totalDurationSec": 4137.566,
+      "totalBytes": 183094338,
       "publishJson": "04-gushang/15-gushang-kangfu-pingding/publish.json"
     },
     {
       "id": "04-gushang/16-gushang-linchuang-lunzhuan",
       "title": "骨伤临床轮转",
       "chapterCount": 6,
-      "totalDurationSec": 2307.874,
-      "totalBytes": 88521090,
+      "totalDurationSec": 2307.937,
+      "totalBytes": 88994161,
       "publishJson": "04-gushang/16-gushang-linchuang-lunzhuan/publish.json"
     },
     {
       "id": "04-gushang/17-gushang-biye-sheji",
       "title": "骨伤毕业设计与知识移交",
       "chapterCount": 6,
-      "totalDurationSec": 3040.556,
-      "totalBytes": 104459378,
+      "totalDurationSec": 3040.717,
+      "totalBytes": 103714654,
       "publishJson": "04-gushang/17-gushang-biye-sheji/publish.json"
     },
     {
       "id": "05-huli/01-zhongyi-huli-jichu",
       "title": "中医护理学基础",
       "chapterCount": 12,
-      "totalDurationSec": 700.224,
-      "totalBytes": 21597462,
+      "totalDurationSec": 16334.535,
+      "totalBytes": 607483034,
       "publishJson": "05-huli/01-zhongyi-huli-jichu/publish.json"
     },
     {
       "id": "05-huli/02-jichu-huli-xue",
       "title": "基础护理学",
       "chapterCount": 14,
-      "totalDurationSec": 906.454,
-      "totalBytes": 28140221,
+      "totalDurationSec": 17217.999,
+      "totalBytes": 620052441,
       "publishJson": "05-huli/02-jichu-huli-xue/publish.json"
     },
     {
       "id": "05-huli/03-jiankang-pinggu",
       "title": "健康评估",
       "chapterCount": 8,
-      "totalDurationSec": 501.624,
-      "totalBytes": 15497565,
+      "totalDurationSec": 10433.412,
+      "totalBytes": 383831479,
       "publishJson": "05-huli/03-jiankang-pinggu/publish.json"
     },
     {
       "id": "05-huli/04-zhongyi-huli-jishu",
       "title": "中医护理技术",
       "chapterCount": 14,
-      "totalDurationSec": 823.946,
-      "totalBytes": 25715491,
+      "totalDurationSec": 19519.243,
+      "totalBytes": 702400564,
       "publishJson": "05-huli/04-zhongyi-huli-jishu/publish.json"
     },
     {
       "id": "05-huli/05-zhongyi-yangsheng-xue",
       "title": "中医养生学",
       "chapterCount": 8,
-      "totalDurationSec": 481.372,
-      "totalBytes": 14897168,
+      "totalDurationSec": 9005.248,
+      "totalBytes": 320199143,
       "publishJson": "05-huli/05-zhongyi-yangsheng-xue/publish.json"
     },
     {
       "id": "05-huli/06-zhongyi-xinli-xue",
       "title": "中医心理学",
       "chapterCount": 8,
-      "totalDurationSec": 482.978,
-      "totalBytes": 14983622,
+      "totalDurationSec": 9696.929,
+      "totalBytes": 350108169,
       "publishJson": "05-huli/06-zhongyi-xinli-xue/publish.json"
     },
     {
       "id": "05-huli/07-neike-huli-xue",
       "title": "内科护理学",
       "chapterCount": 14,
-      "totalDurationSec": 907.752,
-      "totalBytes": 28323405,
+      "totalDurationSec": 17380.013,
+      "totalBytes": 621166326,
       "publishJson": "05-huli/07-neike-huli-xue/publish.json"
     },
     {
       "id": "05-huli/08-waike-huli-xue",
       "title": "外科护理学",
-      "chapterCount": 13,
-      "totalDurationSec": 785.899,
-      "totalBytes": 24553400,
+      "chapterCount": 14,
+      "totalDurationSec": 18732.418,
+      "totalBytes": 701072356,
       "publishJson": "05-huli/08-waike-huli-xue/publish.json"
     },
     {
       "id": "05-huli/09-fuchanke-huli-xue",
       "title": "妇产科护理学",
       "chapterCount": 16,
-      "totalDurationSec": 969.112,
-      "totalBytes": 30105357,
+      "totalDurationSec": 17101.17,
+      "totalBytes": 605031978,
       "publishJson": "05-huli/09-fuchanke-huli-xue/publish.json"
     },
     {
       "id": "05-huli/10-erke-huli-xue",
       "title": "儿科护理学",
       "chapterCount": 15,
-      "totalDurationSec": 921.069,
-      "totalBytes": 28729245,
+      "totalDurationSec": 20766.321,
+      "totalBytes": 759570891,
       "publishJson": "05-huli/10-erke-huli-xue/publish.json"
     },
     {
       "id": "05-huli/11-shequ-huli-xue",
       "title": "社区护理学",
       "chapterCount": 8,
-      "totalDurationSec": 467.328,
-      "totalBytes": 14477699,
+      "totalDurationSec": 10457.473,
+      "totalBytes": 384515434,
       "publishJson": "05-huli/11-shequ-huli-xue/publish.json"
     },
     {
       "id": "05-huli/12-jiwei-zhengzheng-huli",
       "title": "急危重症护理学",
       "chapterCount": 10,
-      "totalDurationSec": 603.968,
-      "totalBytes": 18735509,
+      "totalDurationSec": 11773.07,
+      "totalBytes": 441074771,
       "publishJson": "05-huli/12-jiwei-zhengzheng-huli/publish.json"
     },
     {
       "id": "05-huli/13-huli-guanli-xue",
       "title": "护理管理学",
       "chapterCount": 6,
-      "totalDurationSec": 350.258,
-      "totalBytes": 10884049,
+      "totalDurationSec": 8468.101,
+      "totalBytes": 313809850,
       "publishJson": "05-huli/13-huli-guanli-xue/publish.json"
     },
     {
       "id": "05-huli/14-huli-lunli-fagui",
       "title": "护理伦理与法规",
       "chapterCount": 6,
-      "totalDurationSec": 356.298,
-      "totalBytes": 11053675,
+      "totalDurationSec": 8434.69,
+      "totalBytes": 311938059,
       "publishJson": "05-huli/14-huli-lunli-fagui/publish.json"
     },
     {
       "id": "05-huli/15-huli-yanjiu-zhengxun",
       "title": "护理研究与循证护理",
       "chapterCount": 8,
-      "totalDurationSec": 455.36,
-      "totalBytes": 14152387,
+      "totalDurationSec": 9179.839,
+      "totalBytes": 337434780,
       "publishJson": "05-huli/15-huli-yanjiu-zhengxun/publish.json"
     },
     {
       "id": "05-huli/16-huli-xue-daolun",
       "title": "护理学导论",
       "chapterCount": 18,
-      "totalDurationSec": 12784.83,
-      "totalBytes": 529485509,
+      "totalDurationSec": 12785.067,
+      "totalBytes": 548348570,
       "publishJson": "05-huli/16-huli-xue-daolun/publish.json"
     },
     {
       "id": "05-huli/17-huli-xinli-xue",
       "title": "护理心理学",
       "chapterCount": 18,
-      "totalDurationSec": 1114.636,
-      "totalBytes": 34311897,
+      "totalDurationSec": 23814.548,
+      "totalBytes": 861748468,
       "publishJson": "05-huli/17-huli-xinli-xue/publish.json"
     },
     {
       "id": "05-huli/18-huli-zonghe-jineng",
       "title": "护理综合技能",
       "chapterCount": 18,
-      "totalDurationSec": 1129.436,
-      "totalBytes": 35021030,
+      "totalDurationSec": 22818.456,
+      "totalBytes": 820048507,
       "publishJson": "05-huli/18-huli-zonghe-jineng/publish.json"
     },
     {
       "id": "05-huli/19-huli-renwen-goutong",
       "title": "护理人文修养与沟通",
       "chapterCount": 14,
-      "totalDurationSec": 808.382,
-      "totalBytes": 25137806,
+      "totalDurationSec": 20994.91,
+      "totalBytes": 770886487,
       "publishJson": "05-huli/19-huli-renwen-goutong/publish.json"
     },
     {
       "id": "05-huli/20-jijiu-huli-xue",
       "title": "急救护理学",
       "chapterCount": 18,
-      "totalDurationSec": 1107.122,
-      "totalBytes": 34671616,
+      "totalDurationSec": 21757.56,
+      "totalBytes": 771686405,
       "publishJson": "05-huli/20-jijiu-huli-xue/publish.json"
     },
     {
       "id": "05-huli/21-laonian-huli-xue",
       "title": "老年护理学",
       "chapterCount": 18,
-      "totalDurationSec": 1127.37,
-      "totalBytes": 35436686,
+      "totalDurationSec": 24302.254,
+      "totalBytes": 887915775,
       "publishJson": "05-huli/21-laonian-huli-xue/publish.json"
     },
     {
       "id": "05-huli/22-kangfu-huli-xue",
       "title": "康复护理学",
       "chapterCount": 18,
-      "totalDurationSec": 1066.618,
-      "totalBytes": 33408966,
+      "totalDurationSec": 19490.544,
+      "totalBytes": 671206971,
       "publishJson": "05-huli/22-kangfu-huli-xue/publish.json"
     },
     {
       "id": "05-huli/23-jingshenke-huli-xue",
       "title": "精神科护理学",
       "chapterCount": 18,
-      "totalDurationSec": 1085.198,
-      "totalBytes": 33878803,
+      "totalDurationSec": 21891.466,
+      "totalBytes": 787506129,
       "publishJson": "05-huli/23-jingshenke-huli-xue/publish.json"
     },
     {
       "id": "05-huli/24-zhongyi-huli-xue",
       "title": "中医护理学",
       "chapterCount": 18,
-      "totalDurationSec": 1148.774,
-      "totalBytes": 35668200,
+      "totalDurationSec": 27161.381,
+      "totalBytes": 961672668,
       "publishJson": "05-huli/24-zhongyi-huli-xue/publish.json"
     },
     {
       "id": "05-huli/25-zhongyi-linchuang-huli",
       "title": "中医临床护理学",
       "chapterCount": 18,
-      "totalDurationSec": 1075.968,
-      "totalBytes": 33392590,
+      "totalDurationSec": 20694.372,
+      "totalBytes": 738315366,
       "publishJson": "05-huli/25-zhongyi-linchuang-huli/publish.json"
     },
     {
       "id": "05-huli/26-huli-linchuang-lunzhuan",
       "title": "护理临床轮转",
       "chapterCount": 6,
-      "totalDurationSec": 348.52,
-      "totalBytes": 10710992,
+      "totalDurationSec": 3337.718,
+      "totalBytes": 118117881,
       "publishJson": "05-huli/26-huli-linchuang-lunzhuan/publish.json"
     },
     {
       "id": "05-huli/27-huli-biye-sheji",
       "title": "护理毕业设计与知识移交",
       "chapterCount": 6,
-      "totalDurationSec": 355.536,
-      "totalBytes": 10978921,
+      "totalDurationSec": 3217.964,
+      "totalBytes": 115682393,
       "publishJson": "05-huli/27-huli-biye-sheji/publish.json"
     },
     {
       "id": "06-guanli/01-yixue-tongjixue",
       "title": "医学统计学",
       "chapterCount": 10,
-      "totalDurationSec": 672.688,
-      "totalBytes": 21878585,
+      "totalDurationSec": 12629.928,
+      "totalBytes": 468981685,
       "publishJson": "06-guanli/01-yixue-tongjixue/publish.json"
     },
     {
       "id": "06-guanli/02-zhongyiyao-zhengce-fagui",
       "title": "中医药政策与法规",
       "chapterCount": 8,
-      "totalDurationSec": 454.178,
-      "totalBytes": 13975488,
+      "totalDurationSec": 11118.553,
+      "totalBytes": 419997683,
       "publishJson": "06-guanli/02-zhongyiyao-zhengce-fagui/publish.json"
     },
     {
       "id": "06-guanli/03-zhongyi-guanli-xue",
       "title": "中医管理学",
       "chapterCount": 8,
-      "totalDurationSec": 442.818,
-      "totalBytes": 13604969,
+      "totalDurationSec": 10766.788,
+      "totalBytes": 415424376,
       "publishJson": "06-guanli/03-zhongyi-guanli-xue/publish.json"
     },
     {
       "id": "06-guanli/04-weisheng-shiye-guanli",
       "title": "卫生事业管理",
       "chapterCount": 8,
-      "totalDurationSec": 439.348,
-      "totalBytes": 13413578,
+      "totalDurationSec": 10657.758,
+      "totalBytes": 398194797,
       "publishJson": "06-guanli/04-weisheng-shiye-guanli/publish.json"
     },
     {
       "id": "06-guanli/05-zhongyi-wenhua-chuanbo",
       "title": "中医文化传播学",
       "chapterCount": 6,
-      "totalDurationSec": 345.54,
-      "totalBytes": 10632470,
+      "totalDurationSec": 8340.035,
+      "totalBytes": 315071626,
       "publishJson": "06-guanli/05-zhongyi-wenhua-chuanbo/publish.json"
     },
     {
       "id": "06-guanli/06-yiyuan-guanli-xue",
       "title": "医院管理学",
       "chapterCount": 10,
-      "totalDurationSec": 530.09,
-      "totalBytes": 16117389,
+      "totalDurationSec": 13860.169,
+      "totalBytes": 525721544,
       "publishJson": "06-guanli/06-yiyuan-guanli-xue/publish.json"
     },
     {
       "id": "06-guanli/07-zhongyi-jiaoyu-xue",
       "title": "中医教育学",
       "chapterCount": 8,
-      "totalDurationSec": 432.796,
-      "totalBytes": 13221162,
+      "totalDurationSec": 10705.731,
+      "totalBytes": 397160696,
       "publishJson": "06-guanli/07-zhongyi-jiaoyu-xue/publish.json"
     },
     {
       "id": "06-guanli/08-jiankang-fuwu-guanli",
       "title": "健康服务与管理",
       "chapterCount": 8,
-      "totalDurationSec": 438.276,
-      "totalBytes": 13424435,
+      "totalDurationSec": 10701.267,
+      "totalBytes": 408881513,
       "publishJson": "06-guanli/08-jiankang-fuwu-guanli/publish.json"
     },
     {
       "id": "06-guanli/09-yiliao-baoxian-jingji",
       "title": "医疗保险与卫生经济",
       "chapterCount": 8,
-      "totalDurationSec": 424.572,
-      "totalBytes": 12923746,
+      "totalDurationSec": 11266.96,
+      "totalBytes": 422636664,
       "publishJson": "06-guanli/09-yiliao-baoxian-jingji/publish.json"
     },
     {
       "id": "06-guanli/10-yixue-xinxi-guanli",
       "title": "医学信息管理",
       "chapterCount": 8,
-      "totalDurationSec": 427.426,
-      "totalBytes": 13074648,
+      "totalDurationSec": 10511.51,
+      "totalBytes": 387751480,
       "publishJson": "06-guanli/10-yixue-xinxi-guanli/publish.json"
     },
     {
       "id": "06-guanli/11-yiyuan-xinxihua-bingan",
       "title": "医院信息化与病案管理",
       "chapterCount": 8,
-      "totalDurationSec": 437.57,
-      "totalBytes": 13413385,
+      "totalDurationSec": 9878.968,
+      "totalBytes": 375305787,
       "publishJson": "06-guanli/11-yiyuan-xinxihua-bingan/publish.json"
     },
     {
       "id": "06-guanli/12-zhongyiyao-biaozhunhua",
       "title": "中医药标准化",
       "chapterCount": 8,
-      "totalDurationSec": 430.604,
-      "totalBytes": 13137245,
+      "totalDurationSec": 11259.504,
+      "totalBytes": 426285283,
       "publishJson": "06-guanli/12-zhongyiyao-biaozhunhua/publish.json"
     },
     {
       "id": "06-guanli/13-linchuang-keyan-fangfa",
       "title": "临床科研方法学",
       "chapterCount": 8,
-      "totalDurationSec": 436.602,
-      "totalBytes": 13364373,
+      "totalDurationSec": 10382.78,
+      "totalBytes": 391880017,
       "publishJson": "06-guanli/13-linchuang-keyan-fangfa/publish.json"
     },
     {
       "id": "06-guanli/14-zhishichanquan-zhuanhua",
       "title": "中医药知识产权与成果转化",
       "chapterCount": 6,
-      "totalDurationSec": 357.898,
-      "totalBytes": 11091184,
+      "totalDurationSec": 8157.009,
+      "totalBytes": 309438690,
       "publishJson": "06-guanli/14-zhishichanquan-zhuanhua/publish.json"
     },
     {
       "id": "06-guanli/15-zhongyi-guojijiaoyu",
       "title": "中医国际教育与传播",
       "chapterCount": 6,
-      "totalDurationSec": 328.582,
-      "totalBytes": 10088284,
+      "totalDurationSec": 8008.41,
+      "totalBytes": 312871094,
       "publishJson": "06-guanli/15-zhongyi-guojijiaoyu/publish.json"
     },
     {
       "id": "06-guanli/16-gonggong-guanli-xue",
       "title": "公共管理学",
       "chapterCount": 18,
-      "totalDurationSec": 996.98,
-      "totalBytes": 30668404,
+      "totalDurationSec": 23728.937,
+      "totalBytes": 898583348,
       "publishJson": "06-guanli/16-gonggong-guanli-xue/publish.json"
     },
     {
       "id": "06-guanli/17-guanli-xue-jichu",
       "title": "管理学基础",
       "chapterCount": 18,
-      "totalDurationSec": 920.938,
-      "totalBytes": 27897719,
+      "totalDurationSec": 24035.146,
+      "totalBytes": 901381661,
       "publishJson": "06-guanli/17-guanli-xue-jichu/publish.json"
     },
     {
       "id": "06-guanli/18-guanli-xinli-xue",
       "title": "管理心理学",
       "chapterCount": 18,
-      "totalDurationSec": 974.08,
-      "totalBytes": 29850716,
+      "totalDurationSec": 24619.671,
+      "totalBytes": 925268045,
       "publishJson": "06-guanli/18-guanli-xinli-xue/publish.json"
     },
     {
       "id": "06-guanli/19-shehui-yixue",
       "title": "社会医学",
       "chapterCount": 18,
-      "totalDurationSec": 992.514,
-      "totalBytes": 30416998,
+      "totalDurationSec": 24933.244,
+      "totalBytes": 930476474,
       "publishJson": "06-guanli/19-shehui-yixue/publish.json"
     },
     {
       "id": "06-guanli/20-weisheng-fa-xue",
       "title": "卫生法学",
       "chapterCount": 18,
-      "totalDurationSec": 1008.282,
-      "totalBytes": 30878472,
+      "totalDurationSec": 24794.292,
+      "totalBytes": 936745330,
       "publishJson": "06-guanli/20-weisheng-fa-xue/publish.json"
     },
     {
       "id": "06-guanli/21-yixue-lunli-xue",
       "title": "医学伦理学",
       "chapterCount": 18,
-      "totalDurationSec": 938.074,
-      "totalBytes": 28493549,
+      "totalDurationSec": 23700.017,
+      "totalBytes": 894528438,
       "publishJson": "06-guanli/21-yixue-lunli-xue/publish.json"
     },
     {
       "id": "06-guanli/22-yiyao-renli-ziyuan",
       "title": "医药人力资源管理",
       "chapterCount": 18,
-      "totalDurationSec": 1007.578,
-      "totalBytes": 31098113,
+      "totalDurationSec": 22558.159,
+      "totalBytes": 836352578,
       "publishJson": "06-guanli/22-yiyao-renli-ziyuan/publish.json"
     },
     {
       "id": "06-guanli/23-yiyuan-kuaiji-caiwu",
       "title": "医院会计与财务管理",
       "chapterCount": 18,
-      "totalDurationSec": 996.226,
-      "totalBytes": 30759975,
+      "totalDurationSec": 26278.213,
+      "totalBytes": 979400766,
       "publishJson": "06-guanli/23-yiyuan-kuaiji-caiwu/publish.json"
     },
     {
       "id": "06-guanli/24-zhongyi-jiankang-guanli",
       "title": "中医健康管理",
       "chapterCount": 18,
-      "totalDurationSec": 975.44,
-      "totalBytes": 29934126,
+      "totalDurationSec": 23954.84,
+      "totalBytes": 891836748,
       "publishJson": "06-guanli/24-zhongyi-jiankang-guanli/publish.json"
     },
     {
       "id": "06-guanli/25-guanli-shixi-shijian",
       "title": "管理实习与实践",
       "chapterCount": 6,
-      "totalDurationSec": 330.044,
-      "totalBytes": 10131487,
+      "totalDurationSec": 3212.89,
+      "totalBytes": 114765772,
       "publishJson": "06-guanli/25-guanli-shixi-shijian/publish.json"
     },
     {
       "id": "06-guanli/26-guanli-biye-sheji",
       "title": "管理毕业设计与知识移交",
       "chapterCount": 6,
-      "totalDurationSec": 328.04,
-      "totalBytes": 10046196,
+      "totalDurationSec": 3215.421,
+      "totalBytes": 111790077,
       "publishJson": "06-guanli/26-guanli-biye-sheji/publish.json"
     },
     {
       "id": "07-zhineng/01-yixue-rengong-zhineng-daolun",
       "title": "医学人工智能导论",
       "chapterCount": 8,
-      "totalDurationSec": 446.034,
-      "totalBytes": 13746667,
+      "totalDurationSec": 10727.884,
+      "totalBytes": 379171104,
       "publishJson": "07-zhineng/01-yixue-rengong-zhineng-daolun/publish.json"
     },
     {
       "id": "07-zhineng/02-zhongyi-ruanjian-jiagou-xue",
       "title": "中医软件架构学",
       "chapterCount": 10,
-      "totalDurationSec": 561.088,
-      "totalBytes": 17296242,
+      "totalDurationSec": 13064.58,
+      "totalBytes": 476617617,
       "publishJson": "07-zhineng/02-zhongyi-ruanjian-jiagou-xue/publish.json"
     },
     {
       "id": "07-zhineng/03-zhongyi-zhineng-shebei",
       "title": "中医智能设备与可穿戴设备",
       "chapterCount": 6,
-      "totalDurationSec": 486.75,
-      "totalBytes": 15729007,
+      "totalDurationSec": 8968.243,
+      "totalBytes": 342000283,
       "publishJson": "07-zhineng/03-zhongyi-zhineng-shebei/publish.json"
     },
     {
       "id": "07-zhineng/04-zhongyi-ziran-yuyan-chuli",
       "title": "中医自然语言处理",
       "chapterCount": 10,
-      "totalDurationSec": 572.358,
-      "totalBytes": 17704342,
+      "totalDurationSec": 13644.328,
+      "totalBytes": 501738905,
       "publishJson": "07-zhineng/04-zhongyi-ziran-yuyan-chuli/publish.json"
     },
     {
       "id": "07-zhineng/05-zhongyi-zhishi-tupu",
       "title": "中医知识树",
       "chapterCount": 6,
-      "totalDurationSec": 291.23,
-      "totalBytes": 8806754,
+      "totalDurationSec": 7518.419,
+      "totalBytes": 267910780,
       "publishJson": "07-zhineng/05-zhongyi-zhishi-tupu/publish.json"
     },
     {
       "id": "07-zhineng/06-zhongyi-zhineng-bianzheng",
       "title": "中医智能辨证系统",
       "chapterCount": 10,
-      "totalDurationSec": 656.256,
-      "totalBytes": 21020784,
+      "totalDurationSec": 11996.059,
+      "totalBytes": 438774704,
       "publishJson": "07-zhineng/06-zhongyi-zhineng-bianzheng/publish.json"
     },
     {
       "id": "07-zhineng/07-yixue-tuxiang-shezhen",
       "title": "医学图像处理与舌诊客观化",
       "chapterCount": 10,
-      "totalDurationSec": 570.25,
-      "totalBytes": 17637697,
+      "totalDurationSec": 15172.843,
+      "totalBytes": 557234003,
       "publishJson": "07-zhineng/07-yixue-tuxiang-shezhen/publish.json"
     },
     {
       "id": "07-zhineng/08-maizhen-keguanhua",
       "title": "脉诊客观化与信号处理",
       "chapterCount": 10,
-      "totalDurationSec": 583.876,
-      "totalBytes": 18110117,
+      "totalDurationSec": 15355.075,
+      "totalBytes": 573048216,
       "publishJson": "07-zhineng/08-maizhen-keguanhua/publish.json"
     },
     {
       "id": "07-zhineng/09-zhongyi-dashuju-fenxi",
       "title": "中医大数据分析",
       "chapterCount": 8,
-      "totalDurationSec": 462.208,
-      "totalBytes": 14290324,
+      "totalDurationSec": 11786.868,
+      "totalBytes": 430445558,
       "publishJson": "07-zhineng/09-zhongyi-dashuju-fenxi/publish.json"
     },
     {
       "id": "07-zhineng/10-llm-yu-zhongyi-zhinengti",
       "title": "大语言模型与中医智能体",
       "chapterCount": 12,
-      "totalDurationSec": 713.156,
-      "totalBytes": 22237192,
+      "totalDurationSec": 16488.866,
+      "totalBytes": 611675452,
       "publishJson": "07-zhineng/10-llm-yu-zhongyi-zhinengti/publish.json"
     },
     {
       "id": "07-zhineng/11-zhongyi-jiqiren-xue",
       "title": "中医机器人学",
       "chapterCount": 8,
-      "totalDurationSec": 452.624,
-      "totalBytes": 13961537,
+      "totalDurationSec": 12146.987,
+      "totalBytes": 453982784,
       "publishJson": "07-zhineng/11-zhongyi-jiqiren-xue/publish.json"
     },
     {
       "id": "07-zhineng/12-shuzi-renti-xuni-fangzhen",
       "title": "数字人体与虚拟仿真",
       "chapterCount": 8,
-      "totalDurationSec": 454.166,
-      "totalBytes": 14025576,
+      "totalDurationSec": 11158.23,
+      "totalBytes": 411925881,
       "publishJson": "07-zhineng/12-shuzi-renti-xuni-fangzhen/publish.json"
     },
     {
       "id": "07-zhineng/13-zhongyi-duomotai-ronghe",
       "title": "中医多模态数据融合",
       "chapterCount": 10,
-      "totalDurationSec": 545.574,
-      "totalBytes": 16867639,
+      "totalDurationSec": 12302.4,
+      "totalBytes": 435558366,
       "publishJson": "07-zhineng/13-zhongyi-duomotai-ronghe/publish.json"
     },
     {
       "id": "07-zhineng/14-yixue-shuju-anquan-yinsi",
       "title": "医学数据安全与隐私保护",
       "chapterCount": 8,
-      "totalDurationSec": 441.718,
-      "totalBytes": 13736918,
+      "totalDurationSec": 11155.179,
+      "totalBytes": 411368418,
       "publishJson": "07-zhineng/14-yixue-shuju-anquan-yinsi/publish.json"
     },
     {
       "id": "07-zhineng/15-zhongyi-ai-lunli-zhili",
       "title": "中医AI伦理与治理",
       "chapterCount": 8,
-      "totalDurationSec": 393.166,
-      "totalBytes": 11673937,
+      "totalDurationSec": 10871.585,
+      "totalBytes": 409844806,
       "publishJson": "07-zhineng/15-zhongyi-ai-lunli-zhili/publish.json"
     },
     {
       "id": "07-zhineng/16-jiqi-xuexi",
       "title": "机器学习",
       "chapterCount": 16,
-      "totalDurationSec": 889.936,
-      "totalBytes": 27720582,
+      "totalDurationSec": 23332.601,
+      "totalBytes": 824825523,
       "publishJson": "07-zhineng/16-jiqi-xuexi/publish.json"
     },
     {
       "id": "07-zhineng/17-zhongyi-xinxi-xue",
       "title": "中医信息学",
       "chapterCount": 6,
-      "totalDurationSec": 479.518,
-      "totalBytes": 14701261,
+      "totalDurationSec": 7861.275,
+      "totalBytes": 285326173,
       "publishJson": "07-zhineng/17-zhongyi-xinxi-xue/publish.json"
     },
     {
       "id": "07-zhineng/18-zhineng-gongcheng-shijian",
       "title": "工程实践与系统交付",
       "chapterCount": 6,
-      "totalDurationSec": 335.392,
-      "totalBytes": 10326795,
+      "totalDurationSec": 2970.426,
+      "totalBytes": 101445055,
       "publishJson": "07-zhineng/18-zhineng-gongcheng-shijian/publish.json"
     },
     {
       "id": "07-zhineng/19-zhineng-biye-sheji",
       "title": "智能系毕业设计与知识移交",
       "chapterCount": 6,
-      "totalDurationSec": 329.328,
-      "totalBytes": 10187313,
+      "totalDurationSec": 2418.055,
+      "totalBytes": 82183990,
       "publishJson": "07-zhineng/19-zhineng-biye-sheji/publish.json"
     },
     {
       "id": "08-wuguan/01-erbihou-jiepou-shengli",
       "title": "耳鼻喉解剖生理学",
       "chapterCount": 8,
-      "totalDurationSec": 6461.243,
-      "totalBytes": 273975185,
+      "totalDurationSec": 6461.154,
+      "totalBytes": 283446921,
       "publishJson": "08-wuguan/01-erbihou-jiepou-shengli/publish.json"
     },
     {
       "id": "08-wuguan/02-kouqiang-jiepou-shengli",
       "title": "口腔解剖生理学",
       "chapterCount": 8,
-      "totalDurationSec": 5309.905,
-      "totalBytes": 220676007,
+      "totalDurationSec": 5309.914,
+      "totalBytes": 233804293,
       "publishJson": "08-wuguan/02-kouqiang-jiepou-shengli/publish.json"
     },
     {
       "id": "08-wuguan/03-zhongyi-mianbu-wangzhen",
       "title": "中医面部望诊学",
       "chapterCount": 8,
-      "totalDurationSec": 4468.219,
-      "totalBytes": 184137184,
+      "totalDurationSec": 10547.35,
+      "totalBytes": 404170183,
       "publishJson": "08-wuguan/03-zhongyi-mianbu-wangzhen/publish.json"
     },
     {
       "id": "08-wuguan/04-yanke-guangxue-yanguang",
       "title": "眼科光学与验光",
       "chapterCount": 8,
-      "totalDurationSec": 4201.288,
-      "totalBytes": 179423535,
+      "totalDurationSec": 4201.28,
+      "totalBytes": 191563953,
       "publishJson": "08-wuguan/04-yanke-guangxue-yanguang/publish.json"
     },
     {
       "id": "08-wuguan/05-zhongyi-wuguan-jingdian",
       "title": "中医五官科经典选读",
       "chapterCount": 6,
-      "totalDurationSec": 3199.203,
-      "totalBytes": 133500769,
+      "totalDurationSec": 3199.195,
+      "totalBytes": 140745436,
       "publishJson": "08-wuguan/05-zhongyi-wuguan-jingdian/publish.json"
     },
     {
       "id": "08-wuguan/06-zhongyi-yanke-xue",
       "title": "中医眼科学",
       "chapterCount": 10,
-      "totalDurationSec": 4762.626,
-      "totalBytes": 196612335,
+      "totalDurationSec": 4762.506,
+      "totalBytes": 211341502,
       "publishJson": "08-wuguan/06-zhongyi-yanke-xue/publish.json"
     },
     {
       "id": "08-wuguan/07-zhongyi-erbihou-xue",
       "title": "中医耳鼻喉科学",
       "chapterCount": 10,
-      "totalDurationSec": 5464.424,
-      "totalBytes": 225564440,
+      "totalDurationSec": 5464.418,
+      "totalBytes": 242710249,
       "publishJson": "08-wuguan/07-zhongyi-erbihou-xue/publish.json"
     },
     {
       "id": "08-wuguan/08-zhongyi-kouqiang-kexue",
       "title": "中医口腔科学",
       "chapterCount": 10,
-      "totalDurationSec": 6278.874,
-      "totalBytes": 263012807,
+      "totalDurationSec": 6278.83,
+      "totalBytes": 276372887,
       "publishJson": "08-wuguan/08-zhongyi-kouqiang-kexue/publish.json"
     },
     {
       "id": "08-wuguan/09-kouqiang-neike-xue",
       "title": "口腔内科学",
       "chapterCount": 10,
-      "totalDurationSec": 6435.891,
-      "totalBytes": 263900882,
+      "totalDurationSec": 6435.855,
+      "totalBytes": 280975557,
       "publishJson": "08-wuguan/09-kouqiang-neike-xue/publish.json"
     },
     {
       "id": "08-wuguan/10-yanke-yingxiang-jiancha",
       "title": "眼科影像与检查技术",
       "chapterCount": 8,
-      "totalDurationSec": 6196.359,
-      "totalBytes": 263096298,
+      "totalDurationSec": 6196.358,
+      "totalBytes": 268831683,
       "publishJson": "08-wuguan/10-yanke-yingxiang-jiancha/publish.json"
     },
     {
       "id": "08-wuguan/11-kouqiang-hemian-waike",
       "title": "口腔颌面外科学",
       "chapterCount": 10,
-      "totalDurationSec": 6196.805,
-      "totalBytes": 255674054,
+      "totalDurationSec": 6196.683,
+      "totalBytes": 271993111,
       "publishJson": "08-wuguan/11-kouqiang-hemian-waike/publish.json"
     },
     {
       "id": "08-wuguan/12-kouqiang-xiufu-xue",
       "title": "口腔修复学",
       "chapterCount": 10,
-      "totalDurationSec": 4913.342,
-      "totalBytes": 204986623,
+      "totalDurationSec": 4913.306,
+      "totalBytes": 216690669,
       "publishJson": "08-wuguan/12-kouqiang-xiufu-xue/publish.json"
     },
     {
       "id": "08-wuguan/13-kouqiang-zhengji-xue",
       "title": "口腔正畸学",
       "chapterCount": 10,
-      "totalDurationSec": 5932.635,
-      "totalBytes": 247353860,
+      "totalDurationSec": 5932.636,
+      "totalBytes": 262937152,
       "publishJson": "08-wuguan/13-kouqiang-zhengji-xue/publish.json"
     },
     {
@@ -1367,15 +1367,15 @@
       "title": "中医嗓音医学",
       "chapterCount": 8,
       "totalDurationSec": 4173.272,
-      "totalBytes": 170705221,
+      "totalBytes": 184091311,
       "publishJson": "08-wuguan/14-zhongyi-sangyin-yixue/publish.json"
     },
     {
       "id": "08-wuguan/15-zhongyi-meirong-pifu",
       "title": "中医美容与皮肤治疗学",
       "chapterCount": 8,
-      "totalDurationSec": 5247.068,
-      "totalBytes": 218675465,
+      "totalDurationSec": 5247.056,
+      "totalBytes": 231773111,
       "publishJson": "08-wuguan/15-zhongyi-meirong-pifu/publish.json"
     },
     {
@@ -1391,127 +1391,127 @@
       "title": "五官口腔毕业设计与知识移交",
       "chapterCount": 6,
       "totalDurationSec": 2951.071,
-      "totalBytes": 119216664,
+      "totalBytes": 119209156,
       "publishJson": "08-wuguan/17-wuguan-biye-sheji/publish.json"
     },
     {
       "id": "09-jichu/01-renti-jiepou-xue",
       "title": "人体解剖学",
       "chapterCount": 10,
-      "totalDurationSec": 8108.853,
-      "totalBytes": 345266967,
+      "totalDurationSec": 8108.81,
+      "totalBytes": 355827360,
       "publishJson": "09-jichu/01-renti-jiepou-xue/publish.json"
     },
     {
       "id": "09-jichu/02-zuzhi-peitai-xue",
       "title": "组织学与胚胎学",
       "chapterCount": 20,
-      "totalDurationSec": 14438.904,
-      "totalBytes": 614207779,
+      "totalDurationSec": 15372.89,
+      "totalBytes": 665273660,
       "publishJson": "09-jichu/02-zuzhi-peitai-xue/publish.json"
     },
     {
       "id": "09-jichu/03-yixue-xibao-shengwu-xue",
       "title": "医学细胞生物学",
       "chapterCount": 12,
-      "totalDurationSec": 5851.026,
-      "totalBytes": 241709018,
+      "totalDurationSec": 5851.056,
+      "totalBytes": 257320391,
       "publishJson": "09-jichu/03-yixue-xibao-shengwu-xue/publish.json"
     },
     {
       "id": "09-jichu/04-yixue-shengwu-xue",
       "title": "医学生物学",
       "chapterCount": 16,
-      "totalDurationSec": 8181.374,
-      "totalBytes": 330888152,
+      "totalDurationSec": 8426.32,
+      "totalBytes": 361606859,
       "publishJson": "09-jichu/04-yixue-shengwu-xue/publish.json"
     },
     {
       "id": "09-jichu/05-zhengchang-renti-xue",
       "title": "正常人体学",
       "chapterCount": 18,
-      "totalDurationSec": 11014.37,
-      "totalBytes": 464113862,
+      "totalDurationSec": 12848.13,
+      "totalBytes": 548611754,
       "publishJson": "09-jichu/05-zhengchang-renti-xue/publish.json"
     },
     {
       "id": "09-jichu/06-shengli-xue",
       "title": "生理学",
       "chapterCount": 11,
-      "totalDurationSec": 20553.631,
-      "totalBytes": 775197398,
+      "totalDurationSec": 20666.824,
+      "totalBytes": 778480714,
       "publishJson": "09-jichu/06-shengli-xue/publish.json"
     },
     {
       "id": "09-jichu/07-shenghua-xue",
       "title": "生物化学",
       "chapterCount": 21,
-      "totalDurationSec": 11531.515,
-      "totalBytes": 488814426,
+      "totalDurationSec": 11656.043,
+      "totalBytes": 526223578,
       "publishJson": "09-jichu/07-shenghua-xue/publish.json"
     },
     {
       "id": "09-jichu/08-jubu-jiepou-xue",
       "title": "局部解剖学",
       "chapterCount": 9,
-      "totalDurationSec": 7771.103,
-      "totalBytes": 326260517,
+      "totalDurationSec": 8487.055,
+      "totalBytes": 358920336,
       "publishJson": "09-jichu/08-jubu-jiepou-xue/publish.json"
     },
     {
       "id": "09-jichu/09-yixue-yichuan-xue",
       "title": "医学遗传学",
       "chapterCount": 12,
-      "totalDurationSec": 6636.465,
-      "totalBytes": 267101350,
+      "totalDurationSec": 6636.417,
+      "totalBytes": 289501579,
       "publishJson": "09-jichu/09-yixue-yichuan-xue/publish.json"
     },
     {
       "id": "09-jichu/10-bingli-xue",
       "title": "病理学",
       "chapterCount": 21,
-      "totalDurationSec": 52540.935,
-      "totalBytes": 2213608392,
+      "totalDurationSec": 52541.647,
+      "totalBytes": 2211442030,
       "publishJson": "09-jichu/10-bingli-xue/publish.json"
     },
     {
       "id": "09-jichu/11-bingli-shengli-xue",
       "title": "病理生理学",
       "chapterCount": 53,
-      "totalDurationSec": 86659.934,
-      "totalBytes": 3599657977,
+      "totalDurationSec": 93837.078,
+      "totalBytes": 3891281994,
       "publishJson": "09-jichu/11-bingli-shengli-xue/publish.json"
     },
     {
       "id": "09-jichu/12-yaoli-xue",
       "title": "药理学",
       "chapterCount": 49,
-      "totalDurationSec": 68816.929,
-      "totalBytes": 2910295831,
+      "totalDurationSec": 68806.085,
+      "totalBytes": 2910760137,
       "publishJson": "09-jichu/12-yaoli-xue/publish.json"
     },
     {
       "id": "09-jichu/13-mianyi-bingyuan-shengwu",
       "title": "免疫学基础与病原生物学",
       "chapterCount": 15,
-      "totalDurationSec": 10559.928,
-      "totalBytes": 462193512,
+      "totalDurationSec": 10560.075,
+      "totalBytes": 474478209,
       "publishJson": "09-jichu/13-mianyi-bingyuan-shengwu/publish.json"
     },
     {
       "id": "09-jichu/14-jibing-xue-jichu",
       "title": "疾病学基础",
       "chapterCount": 18,
-      "totalDurationSec": 8099.542,
-      "totalBytes": 329595357,
+      "totalDurationSec": 9608.923,
+      "totalBytes": 402556990,
       "publishJson": "09-jichu/14-jibing-xue-jichu/publish.json"
     },
     {
       "id": "09-jichu/15-liuxingbing-xue",
       "title": "流行病学",
       "chapterCount": 18,
-      "totalDurationSec": 13693.313,
-      "totalBytes": 579938098,
+      "totalDurationSec": 13693.333,
+      "totalBytes": 605361570,
       "publishJson": "09-jichu/15-liuxingbing-xue/publish.json"
     },
     {
@@ -1526,16 +1526,16 @@
       "id": "09-jichu/17-jichu-biye-sheji",
       "title": "基础医学毕业设计与知识移交",
       "chapterCount": 6,
-      "totalDurationSec": 3240.05,
-      "totalBytes": 138335699,
+      "totalDurationSec": 3240.059,
+      "totalBytes": 138318371,
       "publishJson": "09-jichu/17-jichu-biye-sheji/publish.json"
     }
   ],
   "repoRecord": "platform/media-release.json",
   "regenerate": "npm run media:hls:index",
   "previous": {
-    "generatedAt": "2026-11-28T05:54:16.238Z",
-    "totalBytes": 37248493026,
+    "generatedAt": "2026-12-20T02:07:20.564Z",
+    "totalBytes": 84782753166,
     "courses": 189
   }
 }

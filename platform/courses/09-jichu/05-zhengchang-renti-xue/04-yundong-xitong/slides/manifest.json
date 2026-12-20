@@ -1,7 +1,7 @@
 {
   "chapter": "04-yundong-xitong",
-  "slideCount": 17,
-  "segmentCount": 10,
+  "slideCount": 29,
+  "segmentCount": 12,
   "slides": [
     {
       "n": 1,
@@ -76,16 +76,76 @@
     {
       "n": 15,
       "segment": 9,
-      "chars": 397
+      "chars": 410
     },
     {
       "n": 16,
       "segment": 9,
-      "chars": 119
+      "chars": 381
     },
     {
       "n": 17,
+      "segment": 9,
+      "chars": 75
+    },
+    {
+      "n": 18,
       "segment": 10,
+      "chars": 357
+    },
+    {
+      "n": 19,
+      "segment": 10,
+      "chars": 277
+    },
+    {
+      "n": 20,
+      "segment": 10,
+      "chars": 341
+    },
+    {
+      "n": 21,
+      "segment": 10,
+      "chars": 417
+    },
+    {
+      "n": 22,
+      "segment": 10,
+      "chars": 351
+    },
+    {
+      "n": 23,
+      "segment": 10,
+      "chars": 307
+    },
+    {
+      "n": 24,
+      "segment": 10,
+      "chars": 334
+    },
+    {
+      "n": 25,
+      "segment": 10,
+      "chars": 356
+    },
+    {
+      "n": 26,
+      "segment": 10,
+      "chars": 212
+    },
+    {
+      "n": 27,
+      "segment": 11,
+      "chars": 397
+    },
+    {
+      "n": 28,
+      "segment": 11,
+      "chars": 119
+    },
+    {
+      "n": 29,
+      "segment": 12,
       "chars": 52
     }
   ]

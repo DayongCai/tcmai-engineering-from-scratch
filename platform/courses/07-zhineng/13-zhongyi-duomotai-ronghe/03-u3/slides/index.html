@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 3 章 · 信号与图像的基本处理 · 幻灯片</title>
+<title>第 3 章 · 预处理不是洗干净，是翻译到同一把尺子上 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,24 +59,199 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 3 章 · 信号与图像的基本处理</h1></div>
-  <div class="slide-foot"><span>1 / 5</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 3 章 · 预处理不是洗干净，是翻译到同一把尺子上</h1></div>
+  <div class="slide-foot"><span>1 / 32</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「《F:/textbooks/机器学习·信号与图像的基本处理》」——教材第3章。本章要回答的是：信号与图像的基本处理：这一章要回答什么。</blockquote></div>
-  <div class="slide-foot"><span>2 / 5</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「不以规矩，不能成方圆。」——《孟子·离娄上》</blockquote></div>
+  <div class="slide-foot"><span>2 / 32</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">信号与图像的基本处理：本课第 3 章。</p></div>
-  <div class="slide-foot"><span>3 / 5</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">两台舌象仪，光源色温差 800 K，同一张舌面在 CIELAB 空间的 a\*（红度）相差 4.2。而「淡红舌」与「红舌」的判读界在 a\* 上大约是 3.0。也就是说，<strong>设备之间的差异比证候之间的差异还大</strong>。如果不做色度校正，模型学到的第一个判别方向就是「这台机器拍的」而不是「这个人的舌」。同样的事发生在每一路上：脉图有基线漂移，语音有频响差异，问诊有口径不一致。预处理要解决的从来不是「脏」，而是「不同」。</p></div>
+  <div class="slide-foot"><span>3 / 32</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（多模态的判据不是「数据多」，是「多出来的一模态带来了可测量的增益」）+ 知识积累（本章 17 单元 1,555 汉字；三辨主 <strong>采集与信号 9</strong>；四位面（章群结构）主 <strong>采集与处理 1555</strong>；引书 <strong>1 部 2 次</strong>；数值类命中 4）</p></div>
-  <div class="slide-foot"><span>4 / 5</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（设备、光源、受试者状态与操作者手法共同决定原始读数，同一受试者在不同条件下能测出不同结论）+ 知识积累（预处理的目的是把各模态映射到一个可比、可逆、可复算的坐标里；「归一化」与「标准化」是两件事，混用会把生理差异当噪声删掉）</p></div>
+  <div class="slide-foot"><span>4 / 32</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
+  <div class="slide-inner"><div class="kicker">一、脉图：先去趋势，再滤带外</div>
+                <div class="compact dense"><p>脉图的能量集中在 0.5–10 Hz（对应 30–600 次/分的基频与若干谐波），但原始信号里混着三类干扰：呼吸引起的 0.2–0.4 Hz 基线摆动、50 Hz 工频、以及按压力度变化造成的整体漂移。</p>
+<p>处理顺序不能交换：</p>
+<ol><li><strong>去趋势</strong>（0.05 Hz 高通或多项式拟合减去），目的是去掉整体漂移，保留搏动形态。</li><li><strong>带通 0.5–15 Hz</strong>，保留基频与前四个谐波。上限取 15 Hz 而非更高，是因为再高的频段主要是噪声与伪迹；但若研究关注重搏波细节，可放到 25 Hz。</li><li><strong>50 Hz 陷波</strong>（Q = 30），去掉工频。</li><li><strong>按周期切分</strong>，以主波起点分段，每段归一化到固定长度。</li></ol>
+<p>第三步的顺序有一个易错点：先陷波再去趋势，会让陷波器的瞬态响应被趋势项放大；先带通再陷波，50 Hz 在带通里已被衰减，陷波器几乎无事可做。正确顺序是<strong>去趋势 → 陷波 → 带通</strong>，最后一步的边界效应最小。</p>
+<p>一个二阶 Butterworth 带通的传递函数是</p></div></div>
+  <div class="slide-foot"><span>5 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、脉图：先去趋势，再滤带外</div>
+                <div class="compact"><span class="math-block">|H(jω)|<sup>2</sup>=<span class="frac"><span class="frac-num">1</span><span class="frac-den">1+<span class="frac"><span class="frac-num">ω/ω<sub>c</sub>- ω<sub>c</sub>/ω</span><span class="frac-den">1/Q</span></span><sup>2</sup></span></span></span>
+<p>工程上不必手推，但要知道两件事：阶数越高，通带越平、过渡带越陡，但相位失真越大；而脉象判读恰恰依赖<strong>相位</strong>（主波与重搏波的先后），所以滤波器的相位响应必须检查。用零相位滤波（前向—反向各滤一次）可以消除相位失真，代价是边界效应加倍，两端各丢若干采样点。这段丢弃要在记录里写清，否则后面按周期切分时会把边界当成真实的波形变化。</p></div></div>
+  <div class="slide-foot"><span>6 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、脉图：先去趋势，再滤带外</div>
+                <div class="compact"><p>去趋势这一步看似简单，实际有三种做法，各自的副作用不同。多项式拟合适合缓慢的整体漂移，但阶数选高了会把低频搏动一起削掉；高通滤波实现简单，但会在起始处产生瞬态；中值滤波对脉冲噪声稳健，却会改变波形的尖锐度。选哪一种，取决于干扰是「慢漂」还是「突变」。门诊脉图多为慢漂（呼吸、体位），多项式拟合通常够用；若受试者有频繁的小动作，中值滤波更稳。关键不是找一种万能方法，而是先说清「要去的趋势是什么频段」，再让方法与频段匹配。</p>
+<div class="table-wrap"><table><thead><tr><th>去趋势方法</th><th>适用干扰</th><th>副作用</th><th>参数要点</th></tr></thead><tbody><tr><td>多项式拟合</td><td>缓慢整体漂移</td><td>阶数高会削低频搏动</td><td>阶数取 2–4</td></tr><tr><td>高通滤波</td><td>持续慢漂</td><td>起点瞬态</td><td>截止 0.05 Hz 量级</td></tr><tr><td>中值滤波</td><td>脉冲式突变</td><td>改变波形尖锐度</td><td>窗长小于一个周期</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>7 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、脉图：先去趋势，再滤带外</div>
+                <div class="compact"><p>滤波器的阶数与相位是一对矛盾。阶数低，相位失真小，但过渡带缓，邻近工频的噪声滤不干净；阶数高，过渡带陡，但相位失真大，而脉象判读恰恰看相位。工程上的折中是「阶数适中 + 零相位实现」：先用二阶或四阶做幅频选择，再用前向—反向滤波消掉相位，接受两端的边界损失。边界损失不是免费的——它会让每段波形的两端各缺几个点，若按周期切分时把边界点当成真实变化，就会得到「每段开头都有一个尖峰」的假象。处理办法是把边界点标记出来，切分时跳过。</p>
+<p>滤波参数一旦定下，就要写进版本并在数据里记录。同一批数据用两套不同的滤波参数处理，得到的特征不可直接比较；若训练集用一套、测试集用另一套，模型指标会无端下降，而排查时很难想到是滤波器的问题。把「去趋势方法 + 阶数 + 截止频率 + 是否零相位」打包成一个预处理版本号，是最便宜的可复现手段。</p></div></div>
+  <div class="slide-foot"><span>8 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">二、重采样：向下必须抗混叠，向上毫无意义</div>
+                <div class="compact dense"><p>采样率统一是多模态绕不开的一步，但方向很关键。</p>
+<p><strong>向下采样</strong>必须先低通。把 500 Hz 的脉图降到 100 Hz，若直接隔点取，100 Hz 以上的能量会折叠进 0–50 Hz，表现为波形上出现不存在的「高频抖动」。抗混叠滤波的截止频率要设在目标奈奎斯特频率的 80% 以下，即 40 Hz。</p>
+<p><strong>向上采样</strong>（插值）不增加任何信息。把 200 Hz 的脉图插到 1 kHz，只是把每个点变成五个点，频谱上仍然是 200 Hz 的内容。它唯一的价值是让不同采样率的数组能拼进同一个张量——这是工程便利，不是数据增强，报告里不能算作「提高了分辨率」。</p>
+<div class="table-wrap"><table><thead><tr><th>方向</th><th>操作</th><th>目的</th><th>风险</th></tr></thead><tbody><tr><td>下采样</td><td>抗混叠低通 + 抽取</td><td>统一到较低率、降算力</td><td>折叠失真、丢失高频细节</td></tr><tr><td>上采样</td><td>插值（线性/样条）</td><td>拼接张量、对齐长度</td><td>制造虚假精度</td></tr><tr><td>重采样到非整数比</td><td>多相滤波</td><td>兼容不同设备</td><td>相位偏移、边界处理</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>9 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">二、重采样：向下必须抗混叠，向上毫无意义</div>
+                <div class="compact"><p>对多模态而言，更稳的做法是<strong>不强行统一采样率</strong>，而是按第 1 章的三层时间轴，在窗口层各自保留原生率，只在进入融合层之前把每个窗口压成一个定长向量。这样既避免了重采样的信息损失，也避免了跨模态张量对不齐的问题。</p>
+<p>重采样的一个隐蔽陷阱是「比例不当」。把 500 Hz 降到 100 Hz 是整数倍（5:1），实现简单；但若设备实际是 195.3 Hz 而标称 200 Hz，降到 100 Hz 就成了 1.953:1 的非整数比，这时必须用多相滤波或重采样器，直接隔点取会引入周期性相位误差。设备标称频率与实际频率不符是多模态里很常见的事，尤其在低成本采集卡上。所以重采样前要先核对实际采样率，而不是相信标称值。</p></div></div>
+  <div class="slide-foot"><span>10 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、重采样：向下必须抗混叠，向上毫无意义</div>
+                <div class="compact dense"><p>另一个陷阱是「抗混叠滤波器本身有过渡带」。理论上截止在奈奎斯特频率以下即可，但实际滤波器有过渡带，若把截止设得正好在 40 Hz，过渡带会延伸到 50 Hz 附近，仍有少量高频折叠进来。稳妥做法是把截止设在目标奈奎斯特的 80% 以下，留出过渡带余量。这也是上面「即 40 Hz」的来源：目标奈奎斯特是 50 Hz，取 80% 得 40 Hz，剩下的 10 Hz 给过渡带。</p>
+<div class="table-wrap"><table><thead><tr><th>原始率</th><th>目标率</th><th>目标奈奎斯特</th><th>建议截止</th><th>说明</th></tr></thead><tbody><tr><td>500 Hz</td><td>100 Hz</td><td>50 Hz</td><td>40 Hz</td><td>留 10 Hz 过渡带</td></tr><tr><td>200 Hz</td><td>100 Hz</td><td>50 Hz</td><td>40 Hz</td><td>整数比，直接抽取</td></tr><tr><td>1000 Hz</td><td>200 Hz</td><td>100 Hz</td><td>80 Hz</td><td>留 20 Hz 过渡带</td></tr><tr><td>195.3 Hz</td><td>100 Hz</td><td>50 Hz</td><td>40 Hz</td><td>非整数比，多相滤波</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>11 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、重采样：向下必须抗混叠，向上毫无意义</div>
+                <div class="compact"><p>向上插值的「虚假精度」值得单独强调。把 200 Hz 插到 1 kHz 后，波形看起来更「平滑」，容易让人误以为分辨率提高了。实际上，插值只能恢复采样点之间的平滑过渡，不能恢复采样时已经丢失的高频信息。若把插值后的数据拿去做频谱分析，高频段仍然是空的，只是被插值「填平」了，看起来更好看而已。报告里若写「重采样到 1 kHz 以提高分辨率」，是把工程便利说成了科学结论，属于典型的口径错误。</p>
+<p>重采样的另一条实务原则是「能不动就不动」。若下游模型能直接接受变长序列，就不必把所有模态强行拉到同一采样率；若必须拼接，也应在窗口层压成定长向量之后再拼，而不是在原始波形层重采样。前者只损失窗口内部的时间分辨率，后者会损失整段波形的高频信息，两者代价不同。把「在哪一层统一」当成一个显式设计决策，而不是默认动作，能避免很多不必要的精度损失。</p></div></div>
+  <div class="slide-foot"><span>12 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、舌象：色卡、白平衡、Lab</div>
+                <div class="compact dense"><p>舌象的预处理链比信号长，因为它的「传感器」包括光源、镜头与人眼三部分。</p>
+<ol><li><strong>色卡校正</strong>。采集时同框放置标准色卡（24 色或专用中医色卡），用最小二乘拟合一个 3×3 或 3×4 的色彩校正矩阵，把相机的 RGB 映射到标准色空间。这一步解决光源色温与相机响应的联合偏差。</li><li><strong>白平衡</strong>。若没有色卡，退而用中性灰参考（舌象仪通常内置），做通道增益校正。精度低于色卡，但比不做要好一个量级。</li><li><strong>转 CIELAB</strong>。Lab 的 L\*（明度）、a\*（红绿）、b\*（黄蓝）与人的色觉更接近线性，且三个通道近似解耦。舌质判读主要看 a\* 与 L\*，舌苔主要看 b\* 与 L\*。</li><li><strong>ROI 分割</strong>。舌体分割（阈值 + 形态学，或轻量分割网络），排除唇、齿、背景。分割不准会把牙齿的白色算进舌苔，直接把「薄白苔」判成「白苔厚」。</li><li><strong>反光剔除</strong>。镜面高光区域的像素值饱和，必须掩蔽，否则会被当成「白苔」或「光剥」。</li></ol></div></div>
+  <div class="slide-foot"><span>13 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、舌象：色卡、白平衡、Lab</div>
+                <div class="compact"><p>第 3 步之后，还可以做一次<strong>按设备分层的标准化</strong>：对每台设备单独估计 a\*、b\* 的均值与方差，做 z-score。这与全局 z-score 有本质区别——全局标准化会把「这台设备的舌偏黄」当成真实变异保留下来，分层标准化才把设备效应去掉。但分层标准化要求每台设备有足够样本（演算设定：≥ 50 例），否则估计不稳，反而引入新偏差。</p>
+<p>色卡校正的准确性取决于两个条件：色卡本身的标准值可靠，且色卡与舌体在<strong>同一光照条件</strong>下。若色卡放在画面边缘、舌体在中心，而光源不均匀，那么用边缘的色卡去校正中心的舌体，会把光照梯度当成色彩偏差。所以色卡要放在与舌体尽量接近的位置，且每次采集都要重拍，不能用一张「参考色卡图」反复套用——光源会老化，色温会漂移，一张旧色卡图代表不了今天的光。</p></div></div>
+  <div class="slide-foot"><span>14 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">三、舌象：色卡、白平衡、Lab</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>校正方式</th><th>前提</th><th>精度</th><th>失效场景</th></tr></thead><tbody><tr><td>同框色卡</td><td>色卡与舌同光照</td><td>高</td><td>色卡反光、位置偏远</td></tr><tr><td>内置灰参考</td><td>设备支持</td><td>中</td><td>灰板污染、老化</td></tr><tr><td>无参考、仅白平衡</td><td>无</td><td>低</td><td>光源色温未知</td></tr><tr><td>分层标准化</td><td>每设备足够样本</td><td>中高</td><td>小样本设备</td></tr></tbody></table></div>
+<p>ROI 分割是舌象链里最容易「一步错、步步错」的环节。分割多了，把唇色算进舌体，a\* 偏高；分割少了，把舌苔边缘漏掉，苔质判读失真；反光没剔，饱和像素被当成白苔。三种错误都会在特征上留下痕迹，但很难从特征值本身看出来，因为它们看起来都「合理」。可行的检查是把分割掩膜叠加回原图，人工抽看若干例，确认边界与反光都被正确处理。这一步不能省，因为后续所有色彩特征都建立在掩膜之上。</p></div></div>
+  <div class="slide-foot"><span>15 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">三、舌象：色卡、白平衡、Lab</div>
+                <div class="compact"><p>分层标准化还有一个「样本量悖论」：设备越多、每台样本越少，越需要分层校正，但每台样本越少，分层估计越不稳。演算设定每台至少 50 例，低于这个数，z-score 的均值方差估计噪声会大于它要校正的设备偏差。此时更稳的做法是「部分池化」：用全体数据估计一个共同分布，再按设备做小幅偏移校正，而不是每台独立估计。这本质上是在「校正不足」与「估计噪声」之间取平衡。</p>
+<p>色彩空间的选择也影响下游。RGB 三个通道高度相关，且与光照强度耦合；Lab 把明度与色度分开，更适合舌质判读；HSV 的色相在低饱和区不稳定。选 Lab 不是因为它「更科学」，而是因为它把「亮不亮」与「红不红、黄不黄」拆成了近似独立的维度，方便分别设阈值。若用 RGB 直接做阈值分割，光源一变，三个通道同时漂移，阈值就失效。这也是为什么舌象链要专门做色度校正，而不是简单调个对比度。</p></div></div>
+  <div class="slide-foot"><span>16 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">四、语音：帧化、谱、归一</div>
+                <div class="compact"><p>语音的预处理是标准流程，但与中医闻诊结合时有三个要点。</p>
+<p><strong>帧长与帧移</strong>。25 ms 帧长、10 ms 帧移是通用设置；对气声与嗓音嘶哑的分析，帧长可放到 40 ms 以覆盖更多周期。</p>
+<p><strong>特征选择</strong>。梅尔频谱（40–80 维）适合喂给网络；基频（F0）、共振峰（F1–F3）、谐噪比（HNR）、jitter/shimmer 适合作为可解释特征。后者与「语声低微」「声嘶」这类描述对得上，前者不对应任何中医术语，但判别力通常更强。两条都留，前者进模型，后者进报告。</p>
+<p><strong>归一化</strong>。说话人的声道长度差异会让共振峰整体偏移 10%–15%，这个偏移大于多数病理变化。做法是<strong>按说话人做声道长度归一化（VTLN）</strong>或用倒谱均值归一化（CMN），把说话人身份的影响压下去。注意这里不能做全局 z-score：全局标准化会把「男性基频低」这种真实生理差异保留为判别信息，模型于是学会用性别代替病理。</p></div></div>
+  <div class="slide-foot"><span>17 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">四、语音：帧化、谱、归一</div>
+                <div class="compact dense"><p>语音预处理还有一个常被忽略的步骤：<strong>端点检测</strong>。一段录音里往往有静音、咳嗽、翻页声，若不做端点检测，这些非语音段会污染帧级统计。端点检测的阈值要按环境噪声自适应，固定阈值在安静诊室与嘈杂病房里表现完全不同。检测之后还要保留被切掉的段落，因为「说话前的吸气声」「停顿的长短」本身可能携带闻诊信息，不能一删了之。</p>
+<div class="table-wrap"><table><thead><tr><th>步骤</th><th>目的</th><th>常见做法</th><th>风险</th></tr></thead><tbody><tr><td>端点检测</td><td>去除非语音段</td><td>能量 + 过零率</td><td>阈值不当切掉气声</td></tr><tr><td>预加重</td><td>补偿高频衰减</td><td>一阶高通</td><td>过度放大噪声</td></tr><tr><td>分帧加窗</td><td>短时平稳假设</td><td>25 ms / 10 ms</td><td>窗长与病理尺度不匹配</td></tr><tr><td>特征提取</td><td>降维与可解释</td><td>梅尔谱 + 基频</td><td>特征与术语脱节</td></tr><tr><td>归一化</td><td>去说话人差异</td><td>VTLN / CMN</td><td>误删真实生理差异</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>18 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">四、语音：帧化、谱、归一</div>
+                <div class="compact"><p>闻诊的特殊性在于，它关心的不只是「说了什么」，还有「怎么说」。语声低微、气短、声嘶这些描述，对应的是音量、气息支撑、声带状态，而不是语义内容。所以语音特征要分两组：一组是「内容无关」的声学特征（基频、能量、谐噪比），用于判读语声状态；另一组是「内容相关」的转写文本，用于问诊信息。两组不能混在一个向量里，否则模型会把「说了什么」和「怎么说的」搅在一起，解释时说不清依据。</p>
+<p>全局 z-score 在这里的错误值得再强调一次。假设男女各半，男性基频低、女性基频高，全局标准化后两组都被拉回同一均值附近，表面上「消除了性别差异」，实际上把「基频低」这个真实的生理信息也抹掉了。更糟的是，若某一证型在男性中更常见，模型可能通过「标准化后的残余差异」间接学到性别，而不是学到证候。正确做法是按说话人归一化，保留「这个人相对他自己」的偏离，而不是「这个人相对全体」的偏离。</p></div></div>
+  <div class="slide-foot"><span>19 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">四、语音：帧化、谱、归一</div>
+                <div class="compact"><p>语音链的版本化同样重要。梅尔滤波器组的数量、窗函数、预加重系数、归一化方式，任何一个改动都会让特征整体平移。这些参数不写进版本，特征库里的「同一特征」其实来自不同口径，混在一起训练等于引入隐变量。工程上把语音预处理的所有参数打包成一个版本号，与特征一起存，是最低要求。</p>
+<p>还有一个容易被忽略的细节是录音设备的方向性。指向性麦克风正对说话人时高频更清晰，偏离三十度就会让齿音衰减；全向麦则对环境噪声更敏感。同一个受试者换一个麦克风角度，HNR 与高频能量都会变，而这种变化在听感上几乎察觉不到。所以语音采集要么固定支架与角度，要么每次记录麦克风型号与相对位置。把这些当成「采集参数」而不是「无所谓的小事」，是语音特征能否跨批次可比的前提。</p></div></div>
+  <div class="slide-foot"><span>20 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、问诊：结构化不是把话变成数字</div>
+                <div class="compact dense"><p>问诊的预处理最容易被简化成「one-hot 编码」，而这一步丢掉的东西最多。</p>
+<p>可行的做法是三层：</p>
+<div class="table-wrap"><table><thead><tr><th>层</th><th>形式</th><th>保留什么</th><th>丢失什么</th></tr></thead><tbody><tr><td>原文层</td><td>逐字转写</td><td>表述、修饰、程度词</td><td>无（但不可直接建模）</td></tr><tr><td>术语层</td><td>映射到标准症状词表</td><td>可聚合、可统计</td><td>个体化表述、方言差异</td></tr><tr><td>编码层</td><td>one-hot / 序数 / 嵌入</td><td>可直接喂模型</td><td>语义细节、否定与限定</td></tr></tbody></table></div>
+<p>三层都留，模型用编码层，解释用术语层，复核用原文层。把原文丢掉是常见错误：半年后有人质疑某个判读，没有原文就无法回溯是病人说错了还是映射错了。</p>
+<p>否定与限定要单独处理。「无口干」与「口干」在 one-hot 里只差一个位，但语义相反；「偶有口干」与「口干明显」在二值编码里完全相同。至少要有「有/无/程度」三态，加一个否定标记位。</p></div></div>
+  <div class="slide-foot"><span>21 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、问诊：结构化不是把话变成数字</div>
+                <div class="compact"><p>术语映射本身是一个「有损压缩」，压缩比取决于词表的粒度。词表太粗，「纳差」「食少」「食欲不振」并成一类，丢掉了程度与语感差异；词表太细，每个说法一个码，又退化成原文，无法聚合。可行的折中是「两级词表」：一级是粗类（食欲相关），二级是细目（纳差/食少/不欲食），模型用粗类，统计与解释用细目。这样既保住了可聚合性，也保住了可解释性。</p>
+<div class="table-wrap"><table><thead><tr><th>表述</th><th>粗类</th><th>细目</th><th>程度</th><th>否定</th></tr></thead><tbody><tr><td>偶有口干</td><td>口干</td><td>口干</td><td>轻</td><td>否</td></tr><tr><td>口干明显</td><td>口干</td><td>口干</td><td>重</td><td>否</td></tr><tr><td>无口干</td><td>口干</td><td>口干</td><td>—</td><td>是</td></tr><tr><td>夜间盗汗</td><td>汗出</td><td>盗汗</td><td>中</td><td>否</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>22 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、问诊：结构化不是把话变成数字</div>
+                <div class="compact"><p>问诊还有一个「时序」问题：症状是何时开始的、持续多久、什么情况下加重，这些时间信息往往比「有没有」更重要。「口干三个月」与「口干三天」指向不同的证，但二值编码里完全一样。所以结构化问诊至少要保留「有/无」「程度」「病程」三个维度，缺一个就会把不同的证混成一类。这也是为什么问诊的预处理不能只做 one-hot——它把一个本来有结构的信息压成了一个位。</p>
+<p>原文层的价值在复核时最明显。模型给出「阴虚」的判断，医师要问「依据是什么」，若只能回答「编码 17 为 1」，等于没回答；若能调出「夜间盗汗、五心烦热、舌红少苔」的原文，医师才能逐条核对。所以原文层不是「留着以后再说」的备份，而是解释链的最后一环。把它丢掉，等于把可解释性也一起丢了。</p></div></div>
+  <div class="slide-foot"><span>23 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、问诊：结构化不是把话变成数字</div>
+                <div class="compact"><p>三层之间要保持一致的映射版本。同一句原文，若术语映射改了（比如「纳差」从「食欲相关」改到「脾胃相关」），编码层就会整体变，而模型若没重训，输入分布就变了。所以映射表也要版本化，并与特征版本绑定。问诊看起来最「轻」，实际上它的版本耦合最深，因为它的每一步都是人为定义的映射，而不是物理测量。</p></div></div>
+  <div class="slide-foot"><span>24 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">六、顺序与验证</div>
+                <div class="compact"><p>把上面几节合起来，最重要的工程结论是：<strong>预处理步骤的顺序会改变结果，而且改变的方向不可预测</strong>。</p>
+<p>一个具体例子：舌象先做 ROI 分割再做色卡校正，与先校正再分割，结果不同。原因是分割依赖颜色阈值，而未校正的颜色里混着光源偏移，阈值会偏；先校正再分割，阈值稳定。反过来，如果先校正，校正矩阵是用整幅图（含背景）拟合的，背景色会影响矩阵；先分割再校正则矩阵只由舌体与色卡决定，更准。两种顺序各有取舍，但没有一种顺序是「都一样」。</p>
+<p>因此预处理链必须<strong>版本化并固定</strong>，写进血缘。特征库里同一特征的两个版本如果来自不同的预处理顺序，它们的数值不可直接比较，混在一起训练等于引入一个隐变量。</p>
+<h3 id="三项可复算的检查">三项可复算的检查</h3>
+<p>预处理做完了，怎么知道做得对？三项检查都能在十行代码内实现，却常被跳过。</p></div></div>
+  <div class="slide-foot"><span>25 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">六、顺序与验证</div>
+                <div class="compact"><p><strong>第一，回路检查（round-trip）</strong>。把校正矩阵作用于色卡，色卡的标准值应当被还原，残差应在 ΔE &lt; 2（人眼可辨阈）以内。若残差大，说明矩阵拟合有问题，或者色卡在采集时被反光污染。这项检查用的是色卡自身的标准值，不依赖任何标注，因此可以在采集现场跑。</p>
+<p><strong>第二，滤波器响应检查</strong>。输入一个已知频率的合成正弦（比如 1 Hz 与 5 Hz 的叠加），看滤波后的幅值比是否与理论传递函数一致。若不一致，通常是滤波器系数算错，或者采样率参数与实际不符——后者是极常见的错误，因为设备标称 200 Hz、实际 195.3 Hz 的情况并不少见。</p>
+<p><strong>第三，分布检查</strong>。对每一路特征，比较「本批数据」与「参考批次」的均值、方差、分位。若某一路的均值偏移超过 0.5 个标准差，说明设备换了、光源老化，或采集流程改了。这项检查的价值在于早发现：等到模型指标掉了再查，已经损失几周。</p></div></div>
+  <div class="slide-foot"><span>26 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">六、顺序与验证</div>
+                <div class="compact dense"><p>三项检查的共同点是<strong>不依赖标签、不依赖模型</strong>，因此可以在数据入库时自动执行。它们是预处理链的单元测试。</p>
+<p>顺序问题之所以重要，还因为它会沿着链路累积。预处理的第一步错了，后面的校正、分割、特征提取都会带着这个错误，而且每一环都可能把它「合理化」——滤波器会把偏差平滑掉，标准化会把它拉回均值附近，最终特征看起来正常，偏差却已经固化。这也是为什么预处理链要固定顺序并版本化：不是因为这个顺序一定最优，而是因为只有固定了，不同批次之间才可比。</p>
+<div class="table-wrap"><table><thead><tr><th>检查</th><th>输入</th><th>判据（教学设定）</th><th>失败含义</th></tr></thead><tbody><tr><td>回路检查</td><td>色卡标准值</td><td>ΔE &lt; 2</td><td>矩阵拟合或反光问题</td></tr><tr><td>滤波器响应</td><td>合成正弦</td><td>幅值比符合理论</td><td>系数或采样率错</td></tr><tr><td>分布检查</td><td>本批 vs 参考批</td><td>均值偏移 &lt; 0.5 SD</td><td>设备或流程变化</td></tr></tbody></table></div></div></div>
+  <div class="slide-foot"><span>27 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">六、顺序与验证</div>
+                <div class="compact"><p>三项检查的另一个用处是「变更管理」。每当预处理链改一个参数（滤波器阶数、分割阈值、归一化方式），都应当重跑这三项检查，确认改动没有引入系统性偏移。很多团队改完参数只看模型指标，指标没掉就上线，结果新数据与旧数据不可比，而这一点在指标上完全看不出来。三项检查的作用，就是把「不可比」变成「当场可见」。</p>
+<p>三项检查之外，还可以加一项「跨模态一致性检查」，它专门针对多模态的翻译问题。做法是找一个既有舌象又有问诊、且判读结论明确的子集，看「按舌象判」与「按问诊判」在多大比例上一致。若一致率骤降，可能是某一路的预处理出了偏差，把这一路「翻译」到了错误的位置。单模态的检查只能发现「这一路自己不对」，跨模态检查才能发现「这一路与那一路不再对得上」——而后者恰恰是融合失败最常见的前兆。</p></div></div>
+  <div class="slide-foot"><span>28 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="28">
+  <div class="slide-inner"><div class="kicker">六、顺序与验证</div>
+                <div class="compact"><p>四个检查合起来，构成预处理链的「单元测试集」。它们的共同点是「不依赖标签、不依赖模型、可自动执行」，因此可以在每次数据入库时跑一遍，也可以在每次改参数后跑一遍。把「检查通过」作为数据入库的门槛，比事后「发现不对再回查」便宜得多。预处理做得好不好，不靠感觉，靠这些检查能不能稳定通过。检查若只是一次性的「验收报告」，而不是每次入库都跑的「门」，那它很快就会与现状脱节。</p>
+<p>把这一章收拢成一句话：预处理的目标不是「把数据洗干净」，而是「把不同来源的数据翻译到同一把尺子上，并且翻译过程可逆、可复算、可版本化」。洗干净是一次性的，翻译是持续性的；洗干净只关乎这一批，翻译关乎这一批与下一批能不能放在一起。多模态融合的上限，很大程度上就取决于这把尺子有没有校准好。</p></div></div>
+  <div class="slide-foot"><span>29 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="29">
+  <div class="slide-inner"><div class="kicker">六、顺序与验证</div>
+                <div class="compact"><p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p></div></div>
+  <div class="slide-foot"><span>30 / 32</span><span>body</span></div>
+</section>
+<section class="slide" data-i="30">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ul><li>本章所有数值（800 K、a\* 差 4.2、阈值 3.0、0.5–15 Hz、50 例、10%–15% 共振峰偏移）均为<strong>演算设定</strong>，用于说明设备差异与证候差异的量级关系，不对应任何实测设备或数据集。</li><li>滤波器参数（阶数、截止频率、Q 值）须按具体设备的采样率与噪声谱重新设计；本章给的是设计思路，不是可直用的参数表。</li><li>色卡校正只能修正线性或近线性的色彩偏差，对强反光、遮挡、染苔无效；这类问题属于采集侧，见第 2 章。</li><li>本章不构成任何图像处理或信号处理软件的选型建议，也不评价具体设备的色彩还原能力。</li></ul>
+<p><strong>免责声明：</strong> 本章为多模态信号与图像预处理的教学讨论，不构成临床判读标准或设备性能评价；实际处理流程须经方法学验证并在报告中完整披露。</p></div></div>
+  <div class="slide-foot"><span>31 / 32</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="31">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>5 / 5</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>32 / 32</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>

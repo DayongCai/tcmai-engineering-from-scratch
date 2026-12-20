@@ -31,65 +31,65 @@ chapters:
   - slug: 01-xulun-dingwei
     title: 实验针灸学的分水岭不是技术，而是敢不敢把结论降级
     video: rendered
-    estimate_minutes: 10.78      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 26.08      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 8.32      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-shuxue-xingtai
     title: 穴位不是皮上的一个点，而是贯穿六层的立体接口
     video: rendered
-    estimate_minutes: 14.45      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 26.68      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 12.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-jingluo-xianxiang
     title: 经络研究缺的不是现象，而是能把现象判死的对照
     video: rendered
-    estimate_minutes: 15.87      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 26.93      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 12.46      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-xiaoying-tedian
     title: 针灸的效应不是一条线，而是一族随状态漂移的曲线
     video: rendered
-    estimate_minutes: 15.98      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 26.82      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 12.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-zhentong-jizhi
     title: 证据最厚的镇痛方向，恰恰最需要一套降级规则
     video: rendered
-    estimate_minutes: 16.25      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 28.10      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 13.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-shenjing-tiaojie
     title: 神经系统研究最难的一步，是把「激活了」读成「起效了」
     video: rendered
-    estimate_minutes: 15.93      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 27.58      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 13.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-neifen-mianyi
     title: 四个单元写得一样长，四块证据的分量却差着量级
     video: rendered
-    estimate_minutes: 15.38      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 26.02      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 11.48      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-xunhuan-huxi-xiaohua
     title: 三个系统共用一条判读纪律，比各自记住一串指标更有用
     video: rendered
-    estimate_minutes: 15.27      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 25.92      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 13.46      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-miniao-shengzhi-yundong
     title: 四个系统篇幅几乎相等，证据厚薄却分成四档
     video: rendered
-    estimate_minutes: 16.48      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 26.55      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 12.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-fangfa-moxing
     title: 技术章的价值不在会做，而在知道它会在哪里骗你
     video: rendered
-    estimate_minutes: 15.73      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 27.13      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 13.69      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-xunzheng-qianyan
     title: 收口的不是知识清单，而是说清每句话能撑多重的证据
     video: rendered
-    estimate_minutes: 11.52      # = lesson.json estimateTotalSeconds ÷ 60
+    estimate_minutes: 23.00      # = lesson.json estimateTotalSeconds ÷ 60
     measured_minutes: 10.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

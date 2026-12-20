@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>第 12 章 · 康复与数字化：把「动静结合」变成可执行的动作 · 幻灯片</title>
+<title>第 12 章 · 「动静结合」要拆成负荷、时相、监测三个可执行变量 · 幻灯片</title>
 <style>
 
 :root{--ink:#1b1a17;--paper:#faf8f3;--paper-2:#f2efe6;--line:#ddd7c8;--muted:#6f6a5e;
@@ -59,30 +59,230 @@ p.lead{font-size:clamp(18px,2.1vw,28px);line-height:1.7;margin:0;font-family:var
 <body>
 <div id="deck">
 <section class="slide" data-i="0">
-  <div class="slide-inner"><h1 class="big">第 12 章 · 康复与数字化：把「动静结合」变成可执行的动作</h1></div>
-  <div class="slide-foot"><span>1 / 6</span><span>title</span></div>
+  <div class="slide-inner"><h1 class="big">第 12 章 · 「动静结合」要拆成负荷、时相、监测三个可执行变量</h1></div>
+  <div class="slide-foot"><span>1 / 29</span><span>title</span></div>
 </section>
 <section class="slide" data-i="1">
-  <div class="slide-inner"><blockquote class="motto">「圣人杂合以治，各得其所宜」——教材·第12章·12.1.1（《素问·异法方宜论》）</blockquote></div>
-  <div class="slide-foot"><span>2 / 6</span><span>motto</span></div>
+  <div class="slide-inner"><blockquote class="motto">「吹呴呼吸，吐故纳新，熊经鸟申」——《庄子·刻意》</blockquote></div>
+  <div class="slide-foot"><span>2 / 29</span><span>motto</span></div>
 </section>
 <section class="slide" data-i="2">
-  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">康复部分最容易写成口号：「动静结合」「循序渐进」。本章的写法是把口号拆成可执行的动作与可监测的指标——<strong>练什么、练多少、什么时候不能练</strong>，以及数字化能替人做什么、不能替人做什么。</p></div>
-  <div class="slide-foot"><span>3 / 6</span><span>problem</span></div>
+  <div class="slide-inner"><div class="kicker">PROBLEM</div><p class="lead">「动静结合」被写进几乎每一份骨病康复医嘱，也因此几乎没有约束力——患者听成「适当活动」，医生写成本意正确的空话。可执行的说法必须回答三个问题：动多少（负荷）、什么时候动（时相）、看什么决定加减（监测）。三个变量不写清，康复就退化成「多走走」与「少动动」的拉锯。</p></div>
+  <div class="slide-foot"><span>3 / 29</span><span>problem</span></div>
 </section>
 <section class="slide" data-i="3">
-  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（骨病疗程长，康复依从性决定结局）+ 知识积累（本章 4 单元 11,443 汉字，三辨主证候表现 50（全书最低）；四位面主骨痿 58；引书 3 部 5 次、<strong>数值 0</strong>——本章讲架构与流程，几乎不带量）</p></div>
-  <div class="slide-foot"><span>4 / 6</span><span>roots</span></div>
+  <div class="slide-inner"><div class="kicker">双根因定位</div><p class="lead">环境逼迫（骨病康复周期长，患者依从性随疼痛波动，医嘱越模糊越容易被自行解释）+ 知识积累（导引与练功传统重「法」而轻「量」，讲究动作要领与意念，对负荷与时相缺少可传递的参数，进入现代康复语境后无法对接）</p></div>
+  <div class="slide-foot"><span>4 / 29</span><span>roots</span></div>
 </section>
 <section class="slide" data-i="4">
-  <div class="slide-inner"><div class="kicker">验证</div>
-                <div class="compact"><div class="codeblock"><div class="codeblock-lang">bash</div><pre><code class="lang-bash">cd departments/01-zhongyi/18-zhongyi-gubing-xue/chapters/12-kangfu-shuzihua
-node code/main.js &amp;&amp; node --test code/main.test.js</code></pre></div></div></div>
-  <div class="slide-foot"><span>5 / 6</span><span>verify</span></div>
+  <div class="slide-inner"><div class="kicker">一、三个变量，一个也不能省</div>
+                <div class="compact dense"><p><strong>负荷。</strong>指力的大小与重复次数，也包括体重的承载比例。同样是膝关节训练，坐位伸膝与深蹲的负荷差几个量级。骨病患者的负荷要同时满足两个条件：足以刺激骨与肌肉，又不至于突破病灶的承受能力。前者决定「有没有效果」，后者决定「安不安全」。</p>
+<p><strong>时相。</strong> 指在病程的哪一段做什么。急性期、恢复期、维持期的目标不同：急性期是保住邻近关节与肌肉，恢复期是恢复活动度与力量，维持期是重建负重能力与平衡。把维持期的方案用在急性期，等于在伤口上做体能训练。</p>
+<p><strong>监测。</strong> 指用什么指标决定加量、减量或停止。可用的是疼痛（性质与持续时间）、肿胀、活动度、肌力、步态、以及次日的反应。<strong>「次日反应」是康复中最实用的监测点</strong>：训练后当晚与次日的疼痛、肿胀若超过原有水平，说明负荷过大；若在一天内回落，说明可以维持或小幅增加。</p>
+<p>三个变量的关系是：时相决定负荷的上限，监测决定负荷能否上调。只写负荷不写时相，是冒险；只写时相不写监测，是放任。</p></div></div>
+  <div class="slide-foot"><span>5 / 29</span><span>body</span></div>
 </section>
 <section class="slide" data-i="5">
+  <div class="slide-inner"><div class="kicker">一、三个变量，一个也不能省</div>
+                <div class="compact"><p>负荷可以用三档描述，避免在没有数字的情况下无从下手：<strong>轻</strong>，指肌肉做等长收缩或在无阻力下完成关节活动，患者不觉疲劳；<strong>中</strong>，指对抗自身肢体重量的活动或轻阻力，做完有轻微酸胀、次日消退；<strong>重</strong>，指对抗外加阻力或单腿承载全部体重，做完有明显疲劳感。三档不需要设备就能区分，也能在病历里被下一位医生读懂。骨病的常规路径是从轻起步，在监测通过后升一档，而不是一上来就中或重。对于骨质疏松、骨坏死、术后早期的患者，档位的上限由病灶的力学条件决定，不由患者的意愿决定。</p>
+<p>时相上还有一个容易被忽视的点：<strong>一天之内的顺序</strong>。先做活动度、再做力量、最后做负重与平衡，是同一天内的常规次序；反过来（先负重再活动度）会让已经疲劳的关节在僵硬状态下承受负荷，训练后的疼痛更难归因。这条次序看起来琐碎，却是「次日反应」能否被正确解读的前提——顺序颠倒了，第二天痛了，你分不清是负荷过大还是次序错了。（底本 第12章·第1节）</p></div></div>
+  <div class="slide-foot"><span>6 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="6">
+  <div class="slide-inner"><div class="kicker">一、三个变量，一个也不能省</div>
+                <div class="compact dense"><p>运动量还要写成可核对的一行：动作、组数、每组次数、间歇。哪怕最低配置——「坐位伸膝，三组，每组十次，间歇一分钟」——也比「适当活动」有用，因为复评时能知道改动落在哪里。只写「加强股四头肌」，等于把方案留给患者自己发明。</p>
+<h3 id="负荷三档为什么能替代数字">负荷三档为什么能替代数字</h3>
+<p>负荷指力的大小与重复次数，也包括体重的承载比例。同样是膝关节训练，坐位伸膝与深蹲的负荷差几个量级。</p>
+<p><strong>为什么不用数字。</strong> 因为骨病患者的负荷上限，取决于病灶的力学条件，而病灶的力学条件因人而异。写「负重若干公斤」看似精确，实际上无法覆盖所有人的情况；写「轻、中、重」三档，反而能被下一位医生读懂、被患者执行。</p>
+<p><strong>轻。</strong> 肌肉做等长收缩，或在无阻力下完成关节活动，患者不觉疲劳。</p>
+<p><strong>中。</strong> 对抗自身肢体重量的活动，或轻阻力；做完有轻微酸胀，次日消退。</p>
+<p><strong>重。</strong> 对抗外加阻力，或单腿承载全部体重；做完有明显疲劳感。</p></div></div>
+  <div class="slide-foot"><span>7 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="7">
+  <div class="slide-inner"><div class="kicker">一、三个变量，一个也不能省</div>
+                <div class="compact dense"><p><strong>三档为什么要与监测配套。</strong> 因为档位只是「起点」，能不能升档由监测决定。常规路径是从轻起步，监测通过后升一档，而不是一上来就中或重。</p>
+<p><strong>一处边界。</strong> 骨质疏松、骨坏死、术后早期，档位的上限由病灶的力学条件决定，不由患者的意愿决定。患者想练，不等于病灶能承受。</p>
+<p>【教学设定】负荷三档为课堂训练内容；实际负荷以康复治疗师评估为准。</p>
+<h3 id="时相-一天之内的顺序为什么重要">时相：一天之内的顺序为什么重要</h3>
+<p>时相指在病程的哪一段做什么，但还有一层更细的时相：一天之内的顺序。</p>
+<p><strong>常规次序。</strong> 先做活动度、再做力量、最后做负重与平衡。这个次序的道理是「先松后练、先练后载」：关节先活动开，肌肉再发力，最后才承受体重。</p>
+<p><strong>反过来的问题。</strong> 先负重再活动度，会让已经疲劳的关节在僵硬状态下承受负荷；训练后的疼痛更难归因——是负荷过大，还是次序错了？</p>
+<p><strong>为什么这一条常被忽略。</strong> 因为它看起来琐碎。但它是「次日反应」能否被正确解读的前提：顺序颠倒了，第二天痛了，你分不清原因。</p></div></div>
+  <div class="slide-foot"><span>8 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="8">
+  <div class="slide-inner"><div class="kicker">一、三个变量，一个也不能省</div>
+                <div class="compact dense"><p><strong>一处用法。</strong> 把顺序写进医嘱：「每日先活动度、再力量、后负重」。三句话，患者能记住，复评时也能核对。</p>
+<p><strong>一处边界。</strong> 顺序不是绝对的。某些术后早期，负重训练要放在活动度之前（比如负重感知训练）；此时要在医嘱里写清「为什么这样排」，否则下一位医生会以为排错了。</p>
+<p>【教学设定】一日顺序为课堂训练内容；实际安排以康复方案为准。</p>
+<h3 id="分期为什么不能被-感觉-替代">分期为什么不能被「感觉」替代</h3>
+<p>急性期、恢复期、维持期的目标不同，进入下一期的条件也不同。用「感觉」替代分期，是康复里最常见的错误。</p>
+<p><strong>急性期。</strong> 目标是保护病灶、维持邻近关节与肌肉。负荷以等长收缩为主，不负重或部分负重，避免剪切与旋转。进入下一期的条件：肿胀与静息痛消退，活动时不引起明显疼痛。</p>
+<p><strong>恢复期。</strong> 目标是恢复活动度与力量。主动活动度训练，渐进抗阻，负荷小幅递增。进入下一期的条件：活动度接近健侧，肌力达到可支撑日常活动的水平。</p></div></div>
+  <div class="slide-foot"><span>9 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="9">
+  <div class="slide-inner"><div class="kicker">一、三个变量，一个也不能省</div>
+                <div class="compact"><p><strong>维持期。</strong> 目标是重建负重与平衡。负重训练、平衡与步态训练、功能性动作。长期维持，不再以「期」为界。</p>
+<p><strong>为什么不能用感觉。</strong> 「感觉好点了」可能是肿胀消退，也可能是痛觉适应；两者对负荷的承受能力完全不同。分期的判断要靠体征与功能，不靠感觉。</p>
+<p><strong>一处边界。</strong> 分期不是「单向推进」。病情反复时可以退回上一期，退回不是失败，是保护。把「退回」写成方案的一部分，患者才不会因为「退步」而自责、放弃。</p>
+<p>【教学设定】三期目标与进入条件为课堂训练内容；实际分期以功能评定为准。</p></div></div>
+  <div class="slide-foot"><span>10 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="10">
+  <div class="slide-inner"><div class="kicker">二、采集项：活动度、肌力、疼痛、步态与依从性</div>
+                <div class="compact dense"><div class="table-wrap"><table><thead><tr><th>组</th><th>采集项</th><th>判读要点</th></tr></thead><tbody><tr><td>活动度</td><td>各方向角度，与健侧对比</td><td>写度数，不写「活动可」</td></tr><tr><td>肌力</td><td>徒手肌力 0–5 级，按肌群分别记录</td><td>分级是结构性描述，用于随访对比</td></tr><tr><td>疼痛</td><td>部位、性质、与活动的关系、静息时是否痛、0–10 评分</td><td>性质变化比数值更重要</td></tr><tr><td>肿胀</td><td>周径测量（固定标志点）、皮温、浮髌</td><td>周径必须写测量点位置</td></tr><tr><td>步态</td><td>步幅、步速、是否需要辅助、跛行程度</td><td>可用「能连续行走的距离类别」记录</td></tr><tr><td>日常活动</td><td>进食、穿衣、如厕、转移、行走、上下楼等自理项目的完成情况</td><td>按项目逐条记录，不写「生活自理」一句</td></tr><tr><td>支具与辅具</td><td>种类、佩戴场景、适配情况、皮肤</td><td>辅具是负荷的调节器</td></tr><tr><td>依从性</td><td>家庭训练的执行情况、中断原因、家属能否复述要点</td><td>依从性低时先改方案，不要先归因于患者</td></tr></tbody></table></div>
+<p>自理项目这一栏要逐条写。写成「生活能自理」看起来省事，实际上把最有信息量的部分抹掉了——能穿衣但不能如厕，与能如厕但不能上下楼，康复重点完全不同。</p></div></div>
+  <div class="slide-foot"><span>11 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="11">
+  <div class="slide-inner"><div class="kicker">二、采集项：活动度、肌力、疼痛、步态与依从性</div>
+                <div class="compact"><p>疼痛评分用 0 到 10 的数字量表即可，但要同时记录性质（钝痛、刺痛、酸胀、牵拉感）。数字回答「多痛」，性质回答「为什么痛」；只记数字，复评时会发现分数相同而病情已变。</p></div></div>
+  <div class="slide-foot"><span>12 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="12">
+  <div class="slide-inner"><div class="kicker">三、阶段判据与「必须停止训练」的红线</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>期</th><th>目标</th><th>负荷原则</th><th>进入下一期的条件</th></tr></thead><tbody><tr><td>急性期</td><td>保护病灶、维持邻近关节与肌肉</td><td>等长收缩为主，不负重或部分负重，避免剪切与旋转</td><td>肿胀与静息痛消退，活动时不引起明显疼痛</td></tr><tr><td>恢复期</td><td>恢复活动度与力量</td><td>主动活动度训练，渐进抗阻，负荷小幅递增</td><td>活动度接近健侧，肌力达到可支撑日常活动的水平</td></tr><tr><td>维持期</td><td>重建负重与平衡</td><td>负重训练、平衡与步态训练、功能性动作</td><td>长期维持，不再以「期」为界</td></tr></tbody></table></div>
+<p>红线四条，触线即停训并复评（教学设定，实际以机构制度与专科会诊为准）：</p></div></div>
+  <div class="slide-foot"><span>13 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="13">
+  <div class="slide-inner"><div class="kicker">三、阶段判据与「必须停止训练」的红线</div>
+                <div class="compact"><ol><li><strong>训练中出现新的神经症状</strong>——麻木、无力、放射痛向下肢扩散、二便异常。立即停止，制动，转诊。</li><li><strong>关节在训练后肿胀明显增加且次日不消</strong>——减量或暂停，复评。持续加量会走向滑膜炎与关节破坏。</li><li><strong>固定期内的疼痛性质改变</strong>——由活动痛转为静息痛或夜间痛，停训复评，警惕感染、血栓与病灶进展。</li><li><strong>跌倒后出现新的局部压痛或不能负重</strong>——先拍片排除骨折，不按「扭了一下」处理。骨质疏松者的跌倒不能靠观察。</li></ol>
+<p>另有两条边界属于「不该做」的范畴：急性炎症期不做抗阻训练；关节明显积液时不做大范围活动度训练，先处理积液。</p></div></div>
+  <div class="slide-foot"><span>14 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="14">
+  <div class="slide-inner"><div class="kicker">四、支具与数字化工具：适配边界与三条纪律</div>
+                <div class="compact"><p>康复工程解决的是「力怎么传」的问题。支具与矫形器的适配四要素与上一章相同：对线、压力分布、关节轴心、皮肤。假肢的适配还多一项——残端的形态与体积会随消肿与肌肉变化而变，因此接受腔需要随复评调整，一次做好并不意味着长期合适。</p>
+<p>数字化工具在这一层的定位要写清，否则很容易从「辅助」滑向「替代」：</p>
+<p><strong>骨密度与影像的人工智能评估</strong>可以辅助质控、提示可疑病灶、提高阅片一致性；<strong>手术导航</strong>可以提高置钉与截骨的精度；<strong>三维打印</strong>可以做术前模型、截骨导板与定制植入物。这些工具的共同点是：它们改善的是「精度与效率」，不改变「判断与责任」。</p>
+<p>三条纪律：</p></div></div>
+  <div class="slide-foot"><span>15 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="15">
+  <div class="slide-inner"><div class="kicker">四、支具与数字化工具：适配边界与三条纪律</div>
+                <div class="compact"><ol><li><strong>AI 结果必须由医师复核后方可用于临床</strong>。提示可疑不等于诊断，提示阴性不免除阅片责任。</li><li><strong>AI 不改变转诊红线</strong>。上一章与本章列出的红线，不因某项检查「AI 判为低风险」而降级。红线的依据是病程与体征，不是算法输出。</li><li><strong>数据与知情</strong>。影像与骨密度数据涉及个人信息，采集、存储、用于模型训练都需脱敏、知情同意与伦理审查；植入物的材料与结构须可溯源。</li></ol>
+<p>对教学而言，还有一条附加纪律：数字化平台给出的「病—证—法—方—边界」推荐，只能作为检索与提示，不能作为考核的答案标准。考核要考的是判断依据，不是系统输出。</p></div></div>
+  <div class="slide-foot"><span>16 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="16">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact"><div class="table-wrap"><table><thead><tr><th>字段</th><th>写法要求</th></tr></thead><tbody><tr><td>分期</td><td>急性期／恢复期／维持期，写进入该期的依据</td></tr><tr><td>负荷</td><td>动作、组次类别、负重比例、辅助具</td></tr><tr><td>时相</td><td>每日安排的时段与训练顺序（先活动度后力量）</td></tr><tr><td>监测</td><td>看哪几项、由谁看、什么情况下减量或停</td></tr><tr><td>活动度与肌力</td><td>角度与级别，注明与上次对比</td></tr><tr><td>支具与辅具</td><td>类型、场景、适配检查、皮肤情况</td></tr><tr><td>数字化结果</td><td>工具名称、提示内容、复核人、是否改变处置</td></tr><tr><td>家庭执行</td><td>家属能否复述要点、复述中出错的地方</td></tr></tbody></table></div>
+<p>四条失效模式：</p></div></div>
+  <div class="slide-foot"><span>17 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="17">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><ul><li><strong>把骨病当劳损</strong>：以「多活动活动就好了」替代分期方案，急性期加量导致肿胀加重。对策是分期与负荷同时写，急性期不给负重训练。</li><li><strong>外治禁忌漏查</strong>：在关节积液明显时做大范围活动度训练，或以热敷加训练同时进行，渗出增加。</li><li><strong>延误手术时机</strong>：把「康复没效果」当成需要继续加练，而实际是结构问题已经需要手术评估。对策是设「康复一定阶段无改善即复评」的节点。</li><li><strong>固定过久、训练过少</strong>：怕痛而长期制动，肌力与骨量双降，形成「越不动越痛、越痛越不动」的循环。对策是把等长收缩写进固定期医嘱，并以次日反应作为加量的开关。</li></ul>
+<p>考核项三项：给三份不同分期的病例，写出该期的负荷原则与监测指标；指出哪一份触了停训红线、第一个动作是什么；给一份「适当活动、避免负重、定期复查」的康复医嘱，改写为含负荷、时相、监测三要素的可执行版本。</p>
+<h3 id="次日反应-康复里最实用的监测点">次日反应：康复里最实用的监测点</h3></div></div>
+  <div class="slide-foot"><span>18 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="18">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p>监测指用什么指标决定加量、减量或停止。可用的是疼痛、肿胀、活动度、肌力、步态，以及次日的反应。</p>
+<p><strong>为什么次日反应最实用。</strong> 因为它把「训练后当晚与次日」的变化，作为负荷是否合适的直接证据：训练后当晚与次日的疼痛、肿胀若超过原有水平，说明负荷过大；若在一天内回落，说明可以维持或小幅增加。</p>
+<p><strong>为什么不用「训练当时」的感受。</strong> 训练当时，内啡肽与注意力会掩盖疲劳与疼痛；当时的「还行」不代表负荷合适。次日是身体「算总账」的时候。</p>
+<p><strong>怎么记。</strong> 写「训练后当晚疼痛较前加重，次日晨回落」或「次日仍加重」。两种写法，对应「可以维持」与「需要减量」。</p>
+<p><strong>一处边界。</strong> 次日反应不是唯一指标。出现新的神经症状、关节肿胀明显增加且次日不消，要按红线处理，不等次日反应。</p>
+<p><strong>一处用法。</strong> 把「次日反应」写进医嘱的监测栏，并由患者或家属记录。记录不需要专业设备，只需要一个简单的日志。</p>
+<p>【教学设定】次日反应监测为课堂训练内容；实际监测以康复方案为准。</p></div></div>
+  <div class="slide-foot"><span>19 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="19">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><h3 id="数字化工具为什么不能改变红线">数字化工具为什么不能改变红线</h3>
+<p>数字化工具在这一层的定位要写清，否则很容易从「辅助」滑向「替代」。</p>
+<p><strong>能做什么。</strong> 骨密度与影像的人工智能评估，可以辅助质控、提示可疑病灶、提高阅片一致性；手术导航可以提高置钉与截骨的精度；三维打印可以做术前模型、截骨导板与定制植入物。共同点是：改善「精度与效率」，不改变「判断与责任」。</p>
+<p><strong>三条纪律。</strong> 一，AI 结果必须由医师复核后方可用于临床；提示可疑不等于诊断，提示阴性不免除阅片责任。二，AI 不改变转诊红线；上一章与本章列出的红线，不因某项检查「AI 判为低风险」而降级。三，数据与知情；影像与骨密度数据涉及个人信息，采集、存储、用于模型训练都需脱敏、知情同意与伦理审查。</p>
+<p><strong>为什么红线不能被算法降级。</strong> 红线的依据是病程与体征，不是算法输出。算法学的是历史数据，而历史数据里可能缺少那些被漏掉的病例；用算法给红线「松绑」，等于把漏诊制度化。</p></div></div>
+  <div class="slide-foot"><span>20 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="20">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p><strong>一处边界。</strong> 「辅助」不等于「可不用」。复核是义务，不是可选；提示阴性也要看片，因为阴性提示的假阴性率不为零。</p>
+<p>【教学设定】数字化三条纪律为课堂训练内容；实际应用以机构与法规要求为准。</p>
+<h3 id="一例合成-三份医嘱">一例合成：三份医嘱</h3>
+<p><strong>病例甲（合成）。</strong> 女，七十岁，骨质疏松性椎体压缩骨折两周，疼痛已减轻，能短距离行走。分期：急性期末、恢复期初。医嘱：等长收缩（腰背肌、臀肌）为主，部分负重；每日先活动度、再力量、后短距离行走；监测次日疼痛与肿胀。禁止：弯腰搬物、久坐、突然起身。</p>
+<p><strong>病例乙（合成）。</strong> 男，四十五岁，膝关节术后六周，活动度尚可，肌力下降。分期：恢复期。医嘱：主动活动度训练、渐进抗阻（轻到中）、平衡训练；监测次日反应与关节肿胀；若肿胀明显增加且次日不消，减量复评。</p>
+<p><strong>病例丙（合成）。</strong> 女，五十八岁，类风湿缓解期，多关节活动度受限。分期：维持期。医嘱：维持活动度、轻阻力力量训练、功能性动作；避免在活动期加量；监测晨僵方向与关节肿胀。</p></div></div>
+  <div class="slide-foot"><span>21 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="21">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p><strong>三份医嘱的教学点。</strong> 同一句「动静结合」，三份医嘱的负荷、时相、监测都不同。可执行的说法，必须回答「动多少、什么时候动、看什么决定加减」。</p>
+<p>【教学设定】三例为合成，用于演示三要素写法；数值与病史为课堂示意，不对应任何真实病人。</p>
+<h3 id="依从性低时为什么要先改方案">依从性低时为什么要先改方案</h3>
+<p>依从性指家庭训练的执行情况、中断原因、家属能否复述要点。依从性低时，第一反应常是「患者不配合」；正确的第一反应是「方案是否可执行」。</p>
+<p><strong>为什么要先改方案。</strong> 因为多数不配合，不是不愿意，是「做不到」：动作太复杂、频次太高、疼痛让人不敢做、家属没听懂。方案不可执行，再好的设计也落不了地。</p>
+<p><strong>怎么改。</strong> 三个方向：减动作（从三五个动作减到一两个核心动作）、降频次（从每日多次改为每日一次）、换场景（把训练嵌进日常动作，如坐下起立、上下楼）。三个方向的共同点是「降低门槛，保住核心」。</p></div></div>
+  <div class="slide-foot"><span>22 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="22">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p><strong>怎么判断家属听懂了。</strong> 让家属复述要点，复述中出错的地方，就是需要再讲的地方。只问「听懂了吗」，得到的永远是「懂了」。</p>
+<p><strong>一处边界。</strong> 「先改方案」不等于「无限迁就」。核心的训练不能省，能省的是形式与频次；把核心也省掉，依从性再高也没用。</p>
+<p>家庭训练的执行记录要留「中断原因」一栏：疼痛、遗忘、家属不在、动作不会。四种原因对应四种改法——减量、设提醒、教家属、简化动作。不写原因，复诊只能得到「没坚持」这个结论，而它对下一步没有帮助，也容易把方案问题误记成患者问题。</p>
+<p>【教学设定】依从性三方向为课堂训练内容；实际方案以康复治疗师评估为准。</p>
+<h3 id="疼痛评分为什么要配上-性质">疼痛评分为什么要配上「性质」</h3>
+<p>疼痛用零到十的数字量表即可，但要同时记录性质：钝痛、刺痛、酸胀、牵拉感。</p>
+<p><strong>数字回答什么。</strong> 「多痛」。它适合比较同一病人在不同时间的总体感受，也适合观察趋势。</p></div></div>
+  <div class="slide-foot"><span>23 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="23">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p><strong>性质回答什么。</strong> 「为什么痛」。钝痛多与负荷或炎症相关，刺痛多与神经相关，牵拉感多与粘连或短缩相关，酸胀多与肌肉疲劳相关。性质变了，原因可能就变了。</p>
+<p><strong>为什么只记数字不够。</strong> 复评时会发现「分数相同而病情已变」：同样是四分，性质从酸胀变成刺痛，意味着从肌肉疲劳变成了神经刺激，处置完全不同。</p>
+<p><strong>怎么记。</strong> 写「四分，牵拉感，活动后出现，休息可缓」。一句话里同时有分数、性质、时相与缓解方式，比单写「四分」有用十倍。</p>
+<p><strong>一处边界。</strong> 数字量表受情绪与注意力影响；焦虑、失眠、恐惧都会抬高分数。判断趋势要看多次，不要被单次高分带偏。</p>
+<p>【教学设定】疼痛数字与性质并记为课堂训练要求；实际评估以康复评定为准。</p>
+<h3 id="自理项目为什么要逐条写">自理项目为什么要逐条写</h3>
+<p>自理项目要逐条写：进食、穿衣、如厕、转移、行走、上下楼。写「生活能自理」看起来省事，实际上把最有信息量的部分抹掉了。</p></div></div>
+  <div class="slide-foot"><span>24 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="24">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p><strong>为什么。</strong> 能穿衣但不能如厕，与能如厕但不能上下楼，康复重点完全不同。前者要练髋关节活动度与坐站转移，后者要练下肢力量与平衡。</p>
+<p><strong>怎么记。</strong> 每项写「独立完成／需辅助／不能完成」，必要时写辅助方式。三档足够区分，不需要更细。</p>
+<p><strong>为什么常被合并。</strong> 因为逐条写要花时间，而写「生活自理」只要四个字。省下的时间，会在制定方案时以「不知道练什么」的形式还回来。</p>
+<p><strong>一处用法。</strong> 入院与出院各评一次，两次对比就是康复效果的最直观证据。</p>
+<p><strong>一处边界。</strong> 自理能力不是「全或无」。同一项目在不同环境下的表现可能不同（家里的厕所与医院的厕所），评估要写清环境。</p>
+<p>【教学设定】自理项目逐条记为课堂训练要求；实际评定以康复量表为准。</p>
+<h3 id="康复没效果时-为什么先想结构">康复没效果时，为什么先想结构</h3>
+<p>把「康复没效果」当成「需要继续加练」，是康复里最常见的延误。</p></div></div>
+  <div class="slide-foot"><span>25 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="25">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact dense"><p><strong>为什么。</strong> 康复能改善的是「功能」，不能改变「结构」。结构问题——关节间隙消失、力线严重异常、病灶进展、内固定失效——靠加练解决不了，只会越练越痛。</p>
+<p><strong>怎么分。</strong> 三条：规范康复一定阶段仍无改善；疼痛性质由活动痛转为静息痛；功能出现新的受限（如新的交锁、新的不稳）。三条里任一成立，要复评影像与专科，而不是加量。</p>
+<p><strong>为什么容易误判。</strong> 因为「加练」是一个「积极」的动作，容易被当成负责任；而「复评」看起来像「放弃」。实际上，及时复评才是负责。</p>
+<p><strong>一处节点。</strong> 在康复方案里预设一个「复评节点」：若干周无改善即复评。有节点，才不会在「再练练」里耗掉窗口。</p>
+<p>【教学设定】康复无改善的复评为课堂训练内容；实际节点以康复方案为准。</p>
+<h3 id="支具适配为什么要跟着消肿改">支具适配为什么要跟着消肿改</h3>
+<p>支具与矫形器的适配四要素与上一章相同：对线、压力分布、关节轴心、皮肤。假肢的适配还多一项：残端的形态与体积会随消肿与肌肉变化而变，因此接受腔需要随复评调整。</p></div></div>
+  <div class="slide-foot"><span>26 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="26">
+  <div class="slide-inner"><div class="kicker">五、记录字段、失效模式与考核</div>
+                <div class="compact"><p><strong>为什么。</strong> 一次做好并不意味着长期合适。术后早期的残端在消肿，体积一天一个样；接受腔不合适，轻则压痛，重则皮肤破溃，无法佩戴。</p>
+<p><strong>怎么盯。</strong> 每次复评看三样：残端周径、皮肤受压处、佩戴时的稳定性。三样里，皮肤是最早的信号。</p>
+<p><strong>一处边界。</strong> 「调整」不等于「重做」。多数不适通过衬垫、松紧、对线微调可以解决；重做是最后的选择，因为重做要时间，而时间在康复里很贵。</p>
+<p>【教学设定】支具适配随访为课堂训练内容；实际适配以康复工程规范为准。</p></div></div>
+  <div class="slide-foot"><span>27 / 29</span><span>body</span></div>
+</section>
+<section class="slide" data-i="27">
+  <div class="slide-inner"><div class="kicker">代价与边界</div>
+                <div class="compact"><ol><li>本章讲康复的变量与边界，不给具体训练处方参数与辅具型号，实施由康复治疗师与专科按个体情况制定。</li><li>分期名称与进入下一期的条件是教学用的简化标准，实际以功能评定结果为准。</li><li>数字化工具的能力与局限会随技术演进而变，本章只固定三条纪律（复核、红线不变、数据合规），不评价具体产品。</li></ol>
+<p>本章可直接验证：<code>node code/main.js</code> 打印结构清点与判据清单（数字从 <code>docs/zh.md</code> 现算），<code>node --test code/main.test.js</code> 跑本章单测；两条命令只读正文与代码，不写任何文件。</p>
+<ol><li><strong>免责声明：</strong> 本章为教学整理，不构成诊疗建议，不能替代医师面诊、康复评定与专科会诊。</li></ol></div></div>
+  <div class="slide-foot"><span>28 / 29</span><span>boundary</span></div>
+</section>
+<section class="slide" data-i="28">
   <div class="slide-inner"><div class="kicker warn">免责声明</div><p class="lead">本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。</p></div>
-  <div class="slide-foot"><span>6 / 6</span><span>disclaimer</span></div>
+  <div class="slide-foot"><span>29 / 29</span><span>disclaimer</span></div>
 </section>
 </div>
 <div id="hud">← → 翻页 · 空格下一页 · Home/End 首尾 · p 打印/导出 PDF</div>
