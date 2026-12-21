@@ -40,15 +40,11 @@ test('看板与重算一致（数字不是手写的）', () => {
   assert.strictEqual(board.kpi.istt, fresh.kpi.istt);
 });
 
-test('单元数 ≠ 证候数：必须同时报，且重复对能点名', () => {
-  assert.ok(board.kpi.syndromeUnits > board.kpi.syndromes, '单元数应大于不同证候数');
-  const dups = board.syndromeDetail.duplicates;
-  assert.strictEqual(dups.length, board.kpi.syndromeUnits - board.kpi.syndromes, '重复对数 = 单元数 - 不同证候数');
-  for (const d of dups) {
-    assert.strictEqual(d.count, 2, `${d.label} 应为 2 条单元`);
-    assert.strictEqual(d.uids.length, 2);
-    assert.ok(/^DSU-\d{5}$/.test(d.uids[0]), 'uid 形态');
-  }
+test('证候去重后：单元数 = 不同证候数，重复对为 0（7 对同名已合并）', () => {
+  // 2026-12-21 证候去重：脾胃湿热证 DSU-00004/00046 等 7 对是同一证候在不同语境下的
+  // 相同定义，合并为同一 DSU（见 reference-units.json 的 dedupe 字段），不再有重复单元。
+  assert.strictEqual(board.kpi.syndromeUnits, board.kpi.syndromes, '去重后单元数应等于不同证候数');
+  assert.strictEqual(board.syndromeDetail.duplicates.length, 0, '去重后不应再有重复证候单元');
 });
 
 test('教材汉字取 totals.hanzi，不许用非空白字符冒充', () => {
@@ -80,10 +76,16 @@ test('七层齐全，且每层都带缺口', () => {
   }
 });
 
-test('缺口清单覆盖六类，且每类都带补法', () => {
+test('缺口清单覆盖各类，且每类都带补法', () => {
   const kinds = board.gaps.map((g) => g.kind);
-  for (const k of ['章节未建', '教材过薄', '结构化层缺位', '视频缺位', '证候重复单元']) {
+  // 「证候重复单元」随 2026-12-21 证候去重（7 对同名合并）清零，看板按实况不再列出它；
+  // 若又出现重复单元它必须重新出现 —— 这里只允许它因去重而缺席。
+  for (const k of ['章节未建', '教材过薄', '结构化层缺位', '视频缺位']) {
     assert.ok(kinds.includes(k), `缺 ${k}`);
+  }
+  if (kinds.includes('证候重复单元')) {
+    const g = board.gaps.find((x) => x.kind === '证候重复单元');
+    assert.ok(g.n > 0 && g.detail.length === g.n, '重复单元缺口要有明细');
   }
   // 「教材缺稿」是该清零的一类：教材层 189/189 全覆盖后看板不再列出它。
   // 允许它消失，但只允许因为「学科全部有稿」——否则就是漏写了缺口。

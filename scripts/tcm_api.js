@@ -251,6 +251,14 @@ function mergeByLabel(rows, dsu, attrs) {
       const at = attrs.get(m.uid) || {};
       return { uid: m.uid, disease: at.disease || null, icd: at.icd || null, x: u.x, y: u.y, z: u.z, hex: u.colorSourceHex };
     });
+    // 2026-12-21 证候去重：源 reference-units.json 已把 7 对同名合并（被并的坐标记在 units[].contexts）。
+    // 这里把 contexts 展开成「同一 DSU 的其他语境」，aliases/coordSpread 的含义不变（仍是同一证候的多个球面位置）。
+    for (const r of [...recs]) {
+      const u = byUid.get(r.uid);
+      if (u && Array.isArray(u.contexts)) {
+        for (const c of u.contexts) recs.push({ uid: c.uid, disease: null, icd: null, x: c.x, y: c.y, z: c.z, hex: c.colorSourceHex });
+      }
+    }
     // canonical：记录最全 → 最小 uid
     const sorted = [...recs].sort((a, b) => {
       const richness = (r) => (r.disease ? 1 : 0) + (r.icd ? 1 : 0);

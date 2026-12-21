@@ -15,11 +15,11 @@
   "sources": {
     "units": {
       "file": "standards/semtensor/datasets/reference-units.json",
-      "sha256": "7fe9276d74607038d9bb87c898adf4aeaafe308dd8a0c26b89de2fa14f65bf6c"
+      "sha256": "e122a5cb0db760eaaf373a7be6dfa5c673c0ce1c2c67243dead7b63eff80fc58"
     },
     "descriptions": {
       "file": "standards/semtensor/descriptions/dsu-descriptions.json",
-      "sha256": "dda72fb99a8a0009f465d78c6876f405ef4afa9c602df0d8db2ffe6ba9d0d067"
+      "sha256": "48a90dab5ea3cc2300b793987e6237ce2b2616a0e0aadd4d322bdd52cc006925"
     },
     "whoIstt": {
       "file": "standards/semtensor/descriptions/who-istt-terms.json",
@@ -38,32 +38,32 @@
     }
   },
   "counts": {
-    "classes": 117,
+    "classes": 110,
     "byKind": {
-      "dsu": 104,
+      "dsu": 97,
       "six_channel": 6,
       "system": 4,
       "treasure": 3
     },
-    "members": 251,
+    "members": 224,
     "membersByLang": {
-      "zh-Hans": 137,
-      "zh-Hant": 61,
-      "en": 53
+      "zh-Hans": 127,
+      "zh-Hant": 52,
+      "en": 45
     },
     "membersByStrength": {
-      "A": 239,
-      "B": 8,
-      "C": 4
+      "A": 214,
+      "B": 7,
+      "C": 3
     },
-    "classesWithEnglish": 42,
-    "classesWithProbeOnly": 66,
-    "classesWithWhoEntry": 41,
-    "classesWithIcd": 19,
-    "classesWithTm1": 15,
+    "classesWithEnglish": 36,
+    "classesWithProbeOnly": 65,
+    "classesWithWhoEntry": 35,
+    "classesWithIcd": 14,
+    "classesWithTm1": 10,
     "unresolved": 9,
-    "ambiguousForms": 31,
-    "translatableClasses": 108
+    "ambiguousForms": 13,
+    "translatableClasses": 101
   },
   "unresolved": [
     {
@@ -136,17 +136,7 @@
       "form": "ascendant hyperactivity liver yang",
       "classes": [
         "EQ-DSU-00008",
-        "EQ-DSU-00023",
-        "EQ-DSU-00033"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "en",
-      "form": "b chronic hepatitis",
-      "classes": [
-        "EQ-DSU-00007",
-        "EQ-DSU-00052"
+        "EQ-DSU-00023"
       ],
       "note": "同名多义：各候选的张量点不同，须按上下文择一"
     },
@@ -161,38 +151,10 @@
     },
     {
       "lang": "en",
-      "form": "dampness gallbladder heat liver",
-      "classes": [
-        "EQ-DSU-00007",
-        "EQ-DSU-00052"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "en",
-      "form": "dampness heat spleen stomach",
-      "classes": [
-        "EQ-DSU-00004",
-        "EQ-DSU-00046"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "en",
       "form": "deficiency depression liver spleen",
       "classes": [
         "EQ-DSU-00006",
-        "EQ-DSU-00049",
         "EQ-DSU-00059"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "en",
-      "form": "deficiency kidney spleen yang",
-      "classes": [
-        "EQ-DSU-00011",
-        "EQ-DSU-00072"
       ],
       "note": "同名多义：各候选的张量点不同，须按上下文择一"
     },
@@ -201,35 +163,7 @@
       "form": "disharmony liver spleen systems",
       "classes": [
         "EQ-DSU-00006",
-        "EQ-DSU-00049",
         "EQ-DSU-00059"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "en",
-      "form": "heat invading lung wind",
-      "classes": [
-        "EQ-DSU-00025",
-        "EQ-DSU-00030"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "中焦湿热证",
-      "classes": [
-        "EQ-DSU-00004",
-        "EQ-DSU-00046"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "中焦濕熱證",
-      "classes": [
-        "EQ-DSU-00004",
-        "EQ-DSU-00046"
       ],
       "note": "同名多义：各候选的张量点不同，须按上下文择一"
     },
@@ -262,28 +196,9 @@
     },
     {
       "lang": "zh",
-      "form": "痰湿内阻证",
-      "classes": [
-        "EQ-DSU-00038",
-        "EQ-DSU-00051"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "肝胆湿热证",
-      "classes": [
-        "EQ-DSU-00007",
-        "EQ-DSU-00052"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
       "form": "肝脾不調證",
       "classes": [
         "EQ-DSU-00006",
-        "EQ-DSU-00049",
         "EQ-DSU-00059"
       ],
       "note": "同名多义：各候选的张量点不同，须按上下文择一"
@@ -293,17 +208,7 @@
       "form": "肝脾不调证",
       "classes": [
         "EQ-DSU-00006",
-        "EQ-DSU-00049",
         "EQ-DSU-00059"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "肝膽濕熱證",
-      "classes": [
-        "EQ-DSU-00007",
-        "EQ-DSU-00052"
       ],
       "note": "同名多义：各候选的张量点不同，须按上下文择一"
     },
@@ -312,7 +217,6 @@
       "form": "肝郁脾虚证",
       "classes": [
         "EQ-DSU-00006",
-        "EQ-DSU-00049",
         "EQ-DSU-00059"
       ],
       "note": "同名多义：各候选的张量点不同，须按上下文择一"
@@ -322,8 +226,7 @@
       "form": "肝阳上亢证",
       "classes": [
         "EQ-DSU-00008",
-        "EQ-DSU-00023",
-        "EQ-DSU-00033"
+        "EQ-DSU-00023"
       ],
       "note": "同名多义：各候选的张量点不同，须按上下文择一"
     },
@@ -332,8 +235,7 @@
       "form": "肝陽上亢證",
       "classes": [
         "EQ-DSU-00008",
-        "EQ-DSU-00023",
-        "EQ-DSU-00033"
+        "EQ-DSU-00023"
       ],
       "note": "同名多义：各候选的张量点不同，须按上下文择一"
     },
@@ -342,80 +244,7 @@
       "form": "肝鬱脾虛證",
       "classes": [
         "EQ-DSU-00006",
-        "EQ-DSU-00049",
         "EQ-DSU-00059"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "脾肾虚寒证",
-      "classes": [
-        "EQ-DSU-00011",
-        "EQ-DSU-00072"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "脾肾阳虚证",
-      "classes": [
-        "EQ-DSU-00011",
-        "EQ-DSU-00072"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "脾胃湿热证",
-      "classes": [
-        "EQ-DSU-00004",
-        "EQ-DSU-00046"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "脾胃濕熱證",
-      "classes": [
-        "EQ-DSU-00004",
-        "EQ-DSU-00046"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "脾腎虛寒證",
-      "classes": [
-        "EQ-DSU-00011",
-        "EQ-DSU-00072"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "脾腎陽虛證",
-      "classes": [
-        "EQ-DSU-00011",
-        "EQ-DSU-00072"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "風熱犯肺證",
-      "classes": [
-        "EQ-DSU-00025",
-        "EQ-DSU-00030"
-      ],
-      "note": "同名多义：各候选的张量点不同，须按上下文择一"
-    },
-    {
-      "lang": "zh",
-      "form": "风热犯肺证",
-      "classes": [
-        "EQ-DSU-00025",
-        "EQ-DSU-00030"
       ],
       "note": "同名多义：各候选的张量点不同，须按上下文择一"
     }
@@ -2329,57 +2158,6 @@
       }
     },
     {
-      "id": "EQ-DSU-00030",
-      "uid": "DSU-00030",
-      "label": "风热犯肺证",
-      "kind": "dsu",
-      "tensor": {
-        "x": 1,
-        "y": 0.3,
-        "z": 0.0909,
-        "r": 0.67,
-        "theta": 4.976,
-        "phi": 16.699,
-        "hex": "#9232B6"
-      },
-      "members": [
-        {
-          "lang": "zh-Hans",
-          "form": "风热犯肺证",
-          "strength": "A",
-          "source": "standards/semtensor/datasets/reference-units.json"
-        },
-        {
-          "lang": "zh-Hant",
-          "form": "風熱犯肺證",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.29 书页 134"
-        },
-        {
-          "lang": "en",
-          "form": "pattern/syndrome of wind-heat invading the lung",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.29 书页 134"
-        }
-      ],
-      "evidence": {
-        "uid": "DSU-00030",
-        "label": "风热犯肺证",
-        "kind": "dsu",
-        "who": {
-          "code": "2.9.29",
-          "section": "Diagnostics - Visceral Pattern Identification/ Syndrome Differentiation",
-          "bookPage": 134
-        },
-        "icd": [
-          {
-            "code": "SF8A",
-            "title": "Wind-heat invading the lung pattern (TM1)"
-          }
-        ]
-      }
-    },
-    {
       "id": "EQ-DSU-00031",
       "uid": "DSU-00031",
       "label": "阳虚水泛证",
@@ -2524,57 +2302,6 @@
           "property"
         ],
         "note": "四轴组合探针：切词 → 归轴 → 按官方轴序（locus>severity>cause>property）排列；**只用于检索**，不宣称与某条 WHO 术语等价"
-      }
-    },
-    {
-      "id": "EQ-DSU-00033",
-      "uid": "DSU-00033",
-      "label": "肝阳上亢证",
-      "kind": "dsu",
-      "tensor": {
-        "x": 1,
-        "y": 1,
-        "z": 0.4545,
-        "r": 0.7335,
-        "theta": 17.818,
-        "phi": 45,
-        "hex": "#91428C"
-      },
-      "members": [
-        {
-          "lang": "zh-Hans",
-          "form": "肝阳上亢证",
-          "strength": "A",
-          "source": "standards/semtensor/datasets/reference-units.json"
-        },
-        {
-          "lang": "zh-Hant",
-          "form": "肝陽上亢證",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.90 书页 141"
-        },
-        {
-          "lang": "en",
-          "form": "pattern/syndrome of ascendant hyperactivity of liver yang",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.90 书页 141"
-        }
-      ],
-      "evidence": {
-        "uid": "DSU-00033",
-        "label": "肝阳上亢证",
-        "kind": "dsu",
-        "who": {
-          "code": "2.9.90",
-          "section": "Diagnostics - Visceral Pattern Identification/ Syndrome Differentiation",
-          "bookPage": 141
-        },
-        "icd": [
-          {
-            "code": "SF52",
-            "title": "Liver yang ascendant hyperactivity pattern (TM1)"
-          }
-        ]
       }
     },
     {
@@ -3588,63 +3315,6 @@
       }
     },
     {
-      "id": "EQ-DSU-00046",
-      "uid": "DSU-00046",
-      "label": "脾胃湿热证",
-      "kind": "dsu",
-      "tensor": {
-        "x": 1,
-        "y": 1,
-        "z": 0.1,
-        "r": 0.7715,
-        "theta": 4.045,
-        "phi": 45,
-        "hex": "#AA2B82"
-      },
-      "members": [
-        {
-          "lang": "zh-Hans",
-          "form": "脾胃湿热证",
-          "strength": "A",
-          "source": "standards/semtensor/datasets/reference-units.json"
-        },
-        {
-          "lang": "zh-Hans",
-          "form": "中焦湿热证",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.52 书页 136"
-        },
-        {
-          "lang": "zh-Hant",
-          "form": "脾胃濕熱證",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.52 书页 136"
-        },
-        {
-          "lang": "zh-Hant",
-          "form": "中焦濕熱證",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.52 书页 136"
-        },
-        {
-          "lang": "en",
-          "form": "pattern/syndrome of dampness-heat in the spleen and stomach",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.52 书页 136"
-        }
-      ],
-      "evidence": {
-        "uid": "DSU-00046",
-        "label": "脾胃湿热证",
-        "kind": "dsu",
-        "who": {
-          "code": "2.9.52",
-          "section": "Diagnostics - Visceral Pattern Identification/ Syndrome Differentiation",
-          "bookPage": 136
-        }
-      }
-    },
-    {
       "id": "EQ-DSU-00047",
       "uid": "DSU-00047",
       "label": "肝胃不和证",
@@ -3795,75 +3465,6 @@
       }
     },
     {
-      "id": "EQ-DSU-00049",
-      "uid": "DSU-00049",
-      "label": "肝郁脾虚证",
-      "kind": "dsu",
-      "tensor": {
-        "x": 0.6,
-        "y": 0,
-        "z": 0.4545,
-        "r": 0.759,
-        "theta": 37.147,
-        "phi": 0,
-        "hex": "#2F89A1"
-      },
-      "members": [
-        {
-          "lang": "zh-Hans",
-          "form": "肝郁脾虚证",
-          "strength": "A",
-          "source": "standards/semtensor/datasets/reference-units.json"
-        },
-        {
-          "lang": "zh-Hans",
-          "form": "肝脾不调证",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.124 书页 146"
-        },
-        {
-          "lang": "zh-Hant",
-          "form": "肝鬱脾虛證",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.124 书页 146"
-        },
-        {
-          "lang": "zh-Hant",
-          "form": "肝脾不調證",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.124 书页 146"
-        },
-        {
-          "lang": "en",
-          "form": "pattern/syndrome of liver depression and spleen deficiency",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.124 书页 146"
-        },
-        {
-          "lang": "en",
-          "form": "Disharmony of liver and spleen systems pattern (TM1)",
-          "strength": "C",
-          "source": "ICD-11 SF5J（与 WHO 英文名规范化后逐字相等）"
-        }
-      ],
-      "evidence": {
-        "uid": "DSU-00049",
-        "label": "肝郁脾虚证",
-        "kind": "dsu",
-        "who": {
-          "code": "2.9.124",
-          "section": "Diagnostics - Various Pattern Identification/ Syndrome Differentiation",
-          "bookPage": 146
-        },
-        "icd": [
-          {
-            "code": "SF5J",
-            "title": "Disharmony of liver and spleen systems pattern (TM1)"
-          }
-        ]
-      }
-    },
-    {
       "id": "EQ-DSU-00050",
       "uid": "DSU-00050",
       "label": "水湿内停证（鼓胀）",
@@ -3932,143 +3533,6 @@
           "property"
         ],
         "note": "四轴组合探针：切词 → 归轴 → 按官方轴序（locus>severity>cause>property）排列；**只用于检索**，不宣称与某条 WHO 术语等价"
-      }
-    },
-    {
-      "id": "EQ-DSU-00051",
-      "uid": "DSU-00051",
-      "label": "痰湿内阻证",
-      "kind": "dsu",
-      "tensor": {
-        "x": -0.6,
-        "y": 1,
-        "z": -0.1818,
-        "r": 0.6915,
-        "theta": -8.862,
-        "phi": 120.964,
-        "hex": "#E95310"
-      },
-      "members": [
-        {
-          "lang": "zh-Hans",
-          "form": "痰湿内阻证",
-          "strength": "A",
-          "source": "standards/semtensor/datasets/reference-units.json"
-        }
-      ],
-      "evidence": {
-        "uid": "DSU-00051",
-        "label": "痰湿内阻证",
-        "kind": "dsu"
-      },
-      "probe": {
-        "strength": "D",
-        "en": "phlegm dampness obstruction pattern",
-        "method": "axes",
-        "coverage": 0.6,
-        "parts": [
-          {
-            "zh": "痰湿",
-            "en": "phlegm-dampness",
-            "code": "1.6.83"
-          },
-          {
-            "zh": "证",
-            "en": "pattern/syndrome",
-            "code": "2.0.7"
-          }
-        ],
-        "unmatched": [
-          "内阻"
-        ],
-        "axisClean": true,
-        "axes": [
-          {
-            "token": "phlegm",
-            "axis": "cause",
-            "zh": "痰湿"
-          },
-          {
-            "token": "dampness",
-            "axis": "cause",
-            "zh": "痰湿"
-          },
-          {
-            "token": "obstruction",
-            "axis": "property",
-            "zh": "阻"
-          }
-        ],
-        "uncoveredTokens": [],
-        "attested": [],
-        "axisOrder": [
-          "locus",
-          "severity",
-          "cause",
-          "property"
-        ],
-        "note": "四轴组合探针：切词 → 归轴 → 按官方轴序（locus>severity>cause>property）排列；**只用于检索**，不宣称与某条 WHO 术语等价"
-      }
-    },
-    {
-      "id": "EQ-DSU-00052",
-      "uid": "DSU-00052",
-      "label": "肝胆湿热证",
-      "kind": "dsu",
-      "tensor": {
-        "x": 1,
-        "y": 0.3,
-        "z": 0.1667,
-        "r": 0.705,
-        "theta": 9.07,
-        "phi": 16.699,
-        "hex": "#8B3AB6"
-      },
-      "members": [
-        {
-          "lang": "zh-Hans",
-          "form": "肝胆湿热证",
-          "strength": "A",
-          "source": "standards/semtensor/datasets/reference-units.json"
-        },
-        {
-          "lang": "zh-Hant",
-          "form": "肝膽濕熱證",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.91 书页 141"
-        },
-        {
-          "lang": "en",
-          "form": "liver-gallbladder dampness-heat pattern/syndrome",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.91 书页 141"
-        },
-        {
-          "lang": "en",
-          "form": "Chronic hepatitis B",
-          "strength": "B",
-          "source": "data/icd11（1E51.0 官方标题）"
-        }
-      ],
-      "evidence": {
-        "uid": "DSU-00052",
-        "label": "肝胆湿热证",
-        "kind": "dsu",
-        "who": {
-          "code": "2.9.91",
-          "section": "Diagnostics - Visceral Pattern Identification/ Syndrome Differentiation",
-          "bookPage": 141
-        },
-        "icd": [
-          {
-            "code": "1E51.0",
-            "title": "Chronic hepatitis B"
-          },
-          {
-            "code": "SF5A",
-            "title": "Liver-gallbladder dampness-heat pattern (TM1)"
-          }
-        ]
       }
     },
     {
@@ -5775,69 +5239,6 @@
           "property"
         ],
         "note": "四轴组合探针：切词 → 归轴 → 按官方轴序（locus>severity>cause>property）排列；**只用于检索**，不宣称与某条 WHO 术语等价"
-      }
-    },
-    {
-      "id": "EQ-DSU-00072",
-      "uid": "DSU-00072",
-      "label": "脾肾阳虚证",
-      "kind": "dsu",
-      "tensor": {
-        "x": -1,
-        "y": 0.4,
-        "z": -0.375,
-        "r": 0.7025,
-        "theta": -19.197,
-        "phi": 158.199,
-        "hex": "#F47E06"
-      },
-      "members": [
-        {
-          "lang": "zh-Hans",
-          "form": "脾肾阳虚证",
-          "strength": "A",
-          "source": "standards/semtensor/datasets/reference-units.json"
-        },
-        {
-          "lang": "zh-Hans",
-          "form": "脾肾虚寒证",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.126 书页 146"
-        },
-        {
-          "lang": "zh-Hant",
-          "form": "脾腎陽虛證",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.126 书页 146"
-        },
-        {
-          "lang": "zh-Hant",
-          "form": "脾腎虛寒證",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.126 书页 146"
-        },
-        {
-          "lang": "en",
-          "form": "spleen-kidney yang deficiency pattern/syndrome",
-          "strength": "A",
-          "source": "WHO ISTT 2.9.126 书页 146"
-        }
-      ],
-      "evidence": {
-        "uid": "DSU-00072",
-        "label": "脾肾阳虚证",
-        "kind": "dsu",
-        "who": {
-          "code": "2.9.126",
-          "section": "Diagnostics - Various Pattern Identification/ Syndrome Differentiation",
-          "bookPage": 146
-        },
-        "icd": [
-          {
-            "code": "SF7M",
-            "title": "Spleen and kidney yang deficiency pattern (TM1)"
-          }
-        ]
       }
     },
     {

@@ -485,9 +485,9 @@ window.TCMAI_SEMTENSOR_DATA = {
       ]
     },
     "ruling": "θ = 仰角 elevation ∈ [−90°,+90°] ; φ = 方位角 azimuth ∈ [0°,360°) ; X = r·cosθ·cosφ , Y = r·cosθ·sinφ , Z = r·sinθ",
-    "unitCount": 117,
+    "unitCount": 110,
     "byKind": {
-      "dsu": 104,
+      "dsu": 97,
       "six_channel": 6,
       "system": 4,
       "treasure": 3
@@ -571,7 +571,26 @@ window.TCMAI_SEMTENSOR_DATA = {
         "colorSourceHex": "#556D66",
         "colorDerived": "#B62B79",
         "colorMatch": false,
-        "meta": "dsu"
+        "meta": "dsu",
+        "contexts": [
+          {
+            "uid": "DSU-00046",
+            "x": 1,
+            "y": 1,
+            "z": 0.1,
+            "theta": 4.045,
+            "phi": 45,
+            "r": 0.7715,
+            "u": [
+              0.7053453470715045,
+              0.7053453470715044,
+              0.07053993712187295
+            ],
+            "colorSourceHex": "#556D67",
+            "colorDerived": "#AA2B82",
+            "colorMatch": false
+          }
+        ]
       },
       {
         "uid": "DSU-00005",
@@ -611,7 +630,26 @@ window.TCMAI_SEMTENSOR_DATA = {
         "colorSourceHex": "#358A65",
         "colorDerived": "#5A6F7C",
         "colorMatch": false,
-        "meta": "dsu"
+        "meta": "dsu",
+        "contexts": [
+          {
+            "uid": "DSU-00049",
+            "x": 0.6,
+            "y": 0,
+            "z": 0.4545,
+            "theta": 37.147,
+            "phi": 0,
+            "r": 0.759,
+            "u": [
+              0.7970888461570291,
+              0,
+              0.6038620466067196
+            ],
+            "colorSourceHex": "#32859D",
+            "colorDerived": "#2F89A1",
+            "colorMatch": false
+          }
+        ]
       },
       {
         "uid": "DSU-00007",
@@ -631,7 +669,26 @@ window.TCMAI_SEMTENSOR_DATA = {
         "colorSourceHex": "#507266",
         "colorDerived": "#A23286",
         "colorMatch": false,
-        "meta": "dsu"
+        "meta": "dsu",
+        "contexts": [
+          {
+            "uid": "DSU-00052",
+            "x": 1,
+            "y": 0.3,
+            "z": 0.1667,
+            "theta": 9.07,
+            "phi": 16.699,
+            "r": 0.705,
+            "u": [
+              0.9458512973060638,
+              0.2837509944609432,
+              0.1576410369379178
+            ],
+            "colorSourceHex": "#6057A8",
+            "colorDerived": "#8B3AB6",
+            "colorMatch": false
+          }
+        ]
       },
       {
         "uid": "DSU-00008",
@@ -651,7 +708,26 @@ window.TCMAI_SEMTENSOR_DATA = {
         "colorSourceHex": "#427D66",
         "colorDerived": "#92418C",
         "colorMatch": false,
-        "meta": "dsu"
+        "meta": "dsu",
+        "contexts": [
+          {
+            "uid": "DSU-00033",
+            "x": 1,
+            "y": 1,
+            "z": 0.4545,
+            "theta": 17.818,
+            "phi": 45,
+            "r": 0.7335,
+            "u": [
+              0.6731892085294697,
+              0.6731892085294696,
+              0.3059944101432774
+            ],
+            "colorSourceHex": "#427D66",
+            "colorDerived": "#91428C",
+            "colorMatch": false
+          }
+        ]
       },
       {
         "uid": "DSU-00009",
@@ -711,7 +787,26 @@ window.TCMAI_SEMTENSOR_DATA = {
         "colorSourceHex": "#959422",
         "colorDerived": "#F47A07",
         "colorMatch": false,
-        "meta": "dsu"
+        "meta": "dsu",
+        "contexts": [
+          {
+            "uid": "DSU-00072",
+            "x": -1,
+            "y": 0.4,
+            "z": -0.375,
+            "theta": -19.197,
+            "phi": 158.199,
+            "r": 0.7025,
+            "u": [
+              -0.8768499404827699,
+              0.3507327067888097,
+              -0.3288171988566865
+            ],
+            "colorSourceHex": "#8C9725",
+            "colorDerived": "#F47E06",
+            "colorMatch": false
+          }
+        ]
       },
       {
         "uid": "DSU-00012",
@@ -991,7 +1086,26 @@ window.TCMAI_SEMTENSOR_DATA = {
         "colorSourceHex": "#515DB0",
         "colorDerived": "#6444DE",
         "colorMatch": false,
-        "meta": "dsu"
+        "meta": "dsu",
+        "contexts": [
+          {
+            "uid": "DSU-00030",
+            "x": 1,
+            "y": 0.3,
+            "z": 0.0909,
+            "theta": 4.976,
+            "phi": 16.699,
+            "r": 0.67,
+            "u": [
+              0.9542175716144652,
+              0.2862608378810488,
+              0.08673845005436102
+            ],
+            "colorSourceHex": "#6750AD",
+            "colorDerived": "#9232B6",
+            "colorMatch": false
+          }
+        ]
       },
       {
         "uid": "DSU-00026",
@@ -1074,26 +1188,6 @@ window.TCMAI_SEMTENSOR_DATA = {
         "meta": "dsu"
       },
       {
-        "uid": "DSU-00030",
-        "label": "风热犯肺证",
-        "kind": "dsu",
-        "x": 1,
-        "y": 0.3,
-        "z": 0.0909,
-        "theta": 4.976,
-        "phi": 16.699,
-        "r": 0.67,
-        "u": [
-          0.9542175716144652,
-          0.2862608378810488,
-          0.08673845005436102
-        ],
-        "colorSourceHex": "#6750AD",
-        "colorDerived": "#9232B6",
-        "colorMatch": false,
-        "meta": "dsu"
-      },
-      {
         "uid": "DSU-00031",
         "label": "阳虚水泛证",
         "kind": "dsu",
@@ -1130,26 +1224,6 @@ window.TCMAI_SEMTENSOR_DATA = {
         ],
         "colorSourceHex": "#708231",
         "colorDerived": "#A57621",
-        "colorMatch": false,
-        "meta": "dsu"
-      },
-      {
-        "uid": "DSU-00033",
-        "label": "肝阳上亢证",
-        "kind": "dsu",
-        "x": 1,
-        "y": 1,
-        "z": 0.4545,
-        "theta": 17.818,
-        "phi": 45,
-        "r": 0.7335,
-        "u": [
-          0.6731892085294697,
-          0.6731892085294696,
-          0.3059944101432774
-        ],
-        "colorSourceHex": "#427D66",
-        "colorDerived": "#91428C",
         "colorMatch": false,
         "meta": "dsu"
       },
@@ -1251,7 +1325,26 @@ window.TCMAI_SEMTENSOR_DATA = {
         "colorSourceHex": "#6D8732",
         "colorDerived": "#ED5D0D",
         "colorMatch": false,
-        "meta": "dsu"
+        "meta": "dsu",
+        "contexts": [
+          {
+            "uid": "DSU-00051",
+            "x": -0.6,
+            "y": 1,
+            "z": -0.1818,
+            "theta": -8.862,
+            "phi": 120.964,
+            "r": 0.6915,
+            "u": [
+              -0.5083574372157077,
+              0.847254234768023,
+              -0.15405511252512719
+            ],
+            "colorSourceHex": "#806F2E",
+            "colorDerived": "#E95310",
+            "colorMatch": false
+          }
+        ]
       },
       {
         "uid": "DSU-00039",
@@ -1394,26 +1487,6 @@ window.TCMAI_SEMTENSOR_DATA = {
         "meta": "dsu"
       },
       {
-        "uid": "DSU-00046",
-        "label": "脾胃湿热证",
-        "kind": "dsu",
-        "x": 1,
-        "y": 1,
-        "z": 0.1,
-        "theta": 4.045,
-        "phi": 45,
-        "r": 0.7715,
-        "u": [
-          0.7053453470715045,
-          0.7053453470715044,
-          0.07053993712187295
-        ],
-        "colorSourceHex": "#556D67",
-        "colorDerived": "#AA2B82",
-        "colorMatch": false,
-        "meta": "dsu"
-      },
-      {
         "uid": "DSU-00047",
         "label": "肝胃不和证",
         "kind": "dsu",
@@ -1454,26 +1527,6 @@ window.TCMAI_SEMTENSOR_DATA = {
         "meta": "dsu"
       },
       {
-        "uid": "DSU-00049",
-        "label": "肝郁脾虚证",
-        "kind": "dsu",
-        "x": 0.6,
-        "y": 0,
-        "z": 0.4545,
-        "theta": 37.147,
-        "phi": 0,
-        "r": 0.759,
-        "u": [
-          0.7970888461570291,
-          0,
-          0.6038620466067196
-        ],
-        "colorSourceHex": "#32859D",
-        "colorDerived": "#2F89A1",
-        "colorMatch": false,
-        "meta": "dsu"
-      },
-      {
         "uid": "DSU-00050",
         "label": "水湿内停证（鼓胀）",
         "kind": "dsu",
@@ -1490,46 +1543,6 @@ window.TCMAI_SEMTENSOR_DATA = {
         ],
         "colorSourceHex": "#7A8E2C",
         "colorDerived": "#F06D0A",
-        "colorMatch": false,
-        "meta": "dsu"
-      },
-      {
-        "uid": "DSU-00051",
-        "label": "痰湿内阻证",
-        "kind": "dsu",
-        "x": -0.6,
-        "y": 1,
-        "z": -0.1818,
-        "theta": -8.862,
-        "phi": 120.964,
-        "r": 0.6915,
-        "u": [
-          -0.5083574372157077,
-          0.847254234768023,
-          -0.15405511252512719
-        ],
-        "colorSourceHex": "#806F2E",
-        "colorDerived": "#E95310",
-        "colorMatch": false,
-        "meta": "dsu"
-      },
-      {
-        "uid": "DSU-00052",
-        "label": "肝胆湿热证",
-        "kind": "dsu",
-        "x": 1,
-        "y": 0.3,
-        "z": 0.1667,
-        "theta": 9.07,
-        "phi": 16.699,
-        "r": 0.705,
-        "u": [
-          0.9458512973060638,
-          0.2837509944609432,
-          0.1576410369379178
-        ],
-        "colorSourceHex": "#6057A8",
-        "colorDerived": "#8B3AB6",
         "colorMatch": false,
         "meta": "dsu"
       },
@@ -1910,26 +1923,6 @@ window.TCMAI_SEMTENSOR_DATA = {
         ],
         "colorSourceHex": "#4E68B1",
         "colorDerived": "#5E5CD9",
-        "colorMatch": false,
-        "meta": "dsu"
-      },
-      {
-        "uid": "DSU-00072",
-        "label": "脾肾阳虚证",
-        "kind": "dsu",
-        "x": -1,
-        "y": 0.4,
-        "z": -0.375,
-        "theta": -19.197,
-        "phi": 158.199,
-        "r": 0.7025,
-        "u": [
-          -0.8768499404827699,
-          0.3507327067888097,
-          -0.3288171988566865
-        ],
-        "colorSourceHex": "#8C9725",
-        "colorDerived": "#F47E06",
         "colorMatch": false,
         "meta": "dsu"
       },
@@ -2842,7 +2835,58 @@ window.TCMAI_SEMTENSOR_DATA = {
         "colorMatch": true,
         "meta": "treasure · 精气神"
       }
-    ]
+    ],
+    "dedupe": {
+      "脾胃湿热证": {
+        "canonical": "DSU-00004",
+        "merged": [
+          "DSU-00046"
+        ],
+        "why": "同一证候在不同语境（不同球面位置）重复出现，定义相同；不可视为两个 DSU"
+      },
+      "肝郁脾虚证": {
+        "canonical": "DSU-00006",
+        "merged": [
+          "DSU-00049"
+        ],
+        "why": "同一证候在不同语境（不同球面位置）重复出现，定义相同；不可视为两个 DSU"
+      },
+      "肝胆湿热证": {
+        "canonical": "DSU-00007",
+        "merged": [
+          "DSU-00052"
+        ],
+        "why": "同一证候在不同语境（不同球面位置）重复出现，定义相同；不可视为两个 DSU"
+      },
+      "肝阳上亢证": {
+        "canonical": "DSU-00008",
+        "merged": [
+          "DSU-00033"
+        ],
+        "why": "同一证候在不同语境（不同球面位置）重复出现，定义相同；不可视为两个 DSU"
+      },
+      "脾肾阳虚证": {
+        "canonical": "DSU-00011",
+        "merged": [
+          "DSU-00072"
+        ],
+        "why": "同一证候在不同语境（不同球面位置）重复出现，定义相同；不可视为两个 DSU"
+      },
+      "风热犯肺证": {
+        "canonical": "DSU-00025",
+        "merged": [
+          "DSU-00030"
+        ],
+        "why": "同一证候在不同语境（不同球面位置）重复出现，定义相同；不可视为两个 DSU"
+      },
+      "痰湿内阻证": {
+        "canonical": "DSU-00038",
+        "merged": [
+          "DSU-00051"
+        ],
+        "why": "同一证候在不同语境（不同球面位置）重复出现，定义相同；不可视为两个 DSU"
+      }
+    }
   },
   "neijing": {
     "generatedBy": "scripts/build_semtensor_datasets.js",
