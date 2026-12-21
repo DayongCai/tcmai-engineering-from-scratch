@@ -690,8 +690,19 @@ function main() {
       const hasSymptoms = (rec.sampleSymptoms || []).length > 0;
       if (!hasSymptoms) {
         // 主症缺失时，查询侧最常见的入口（「失眠」「口苦」这类症状词）就无处可落。
-        // 补**教材语境窗口**并显式标注来源 —— 这是「描述缺一项」的补救，不是拿共现冒充定义。
-        const ctx = harvestContexts(u.label, corpus, { max: 2, window: 90, maxSnippet: 300 });
+        // 补**教材语境**并显式标注来源 —— 这是「描述缺一项」的补救，不是拿共现冒充定义。
+        // 优先用描述记录里已登记、可回查的 textbookEvidence 片段：它是建描述时核过的原文窗口，
+        // 比现割的 90 字窗口宽，常含证名 100+ 字外的症状词（心脾两虚证：「故失眠心悸…
+        // （4）不寐多梦…此是心脾两虚证」——90 字窗口只够到「脉细弱」，够不到「失眠」）。
+        // 证据片段一条都没有时，才退到 harvestContexts 现割窗口。
+        const evSnips = (rec.textbookEvidence || [])
+          .map((t) => (typeof t === 'string' ? t : (t && t.snippet) || ''))
+          .filter((x) => x && x.length >= 20)
+          .slice(0, 3)
+          .map((x) => (x.length > 320 ? `${x.slice(0, 320)}…` : x));
+        const ctx = evSnips.length
+          ? evSnips.map((snippet) => ({ snippet }))
+          : harvestContexts(u.label, corpus, { max: 2, window: 90, maxSnippet: 300 });
         if (ctx.length) {
           supplement = ctx;
           text = `${text}\n教材语境：${ctx.map((c) => c.snippet).join(' ')}`;
@@ -750,9 +761,25 @@ function main() {
   const ftsStats = fts.stats();
   const bm25 = buildBm25(docs, variants.bigram2);   // 进程内对照，仅用于对读排序
 
+  // ── 查询侧症状同义扩展（文档一个字都不改，只扩查询串）──
+  // 现代口语/病名 ↔ 中医术语：失眠 = 不寐（教材章题 textbooks/01-zhongyi/20-zhongyi-jingshenbing-xue/
+  // 08-第8章-不寐与焦虑障碍.md）、腹泻 = 泄泻。不扩展的话，描述里写「不寐」的证候
+  // （心脾两虚证）在查「失眠」时永远接不住。
+  const QUERY_SYNONYMS = [
+    ['失眠', '不寐'], ['不寐', '失眠'],
+    ['腹泻', '泄泻'], ['泄泻', '腹泻'],
+  ];
+  const expandQuery = (q) => {
+    const qs = String(q);
+    const extra = [];
+    for (const [a, b] of QUERY_SYNONYMS) if (qs.includes(a) && !qs.includes(b)) extra.push(b);
+    return extra.length ? `${qs} ${[...new Set(extra)].join(' ')}` : qs;
+  };
+
   // ── 三通道检索 ──
-  const retrieve = (q, opts = {}) => {
+  const retrieve = (q0, opts = {}) => {
     const k = opts.pool || 40;
+    const q = expandQuery(q0);
     const qt = tok(q);
     const qv = sparseFromTokens(qt, tfidf);
     const vecRank = docs
@@ -784,7 +811,7 @@ function main() {
   // 对位次到底是正是负。三通道融合的绝对位次会随通道数变化，不适合做归因。
   const tfidfNoSupp = buildTfidf(docsNoSupp, tok);
   const vectorRank = (docSet, tf, q, label) => {
-    const qv = sparseFromTokens(tok(q), tf);
+    const qv = sparseFromTokens(tok(expandQuery(q)), tf);
     const ranked = docSet
       .map((d, i) => ({ i, s: cosine(tf.vectors[i], qv) }))
       .filter((x) => x.s > 0)
@@ -886,6 +913,7 @@ function main() {
       `① 输入字段不全：证候 97/97；病性 92 · 病位 80 · 动作 73 · 病机 60 · 主症 60 · 病 ${dsuDocs.filter((d) => d.hasDisease).length} · ICD ${dsuDocs.filter((d) => d.hasIcd).length} · WHO 术语 26。dcat/dsym/six/formula 仍 0。空字段不占位、不倒推。`,
       '③ 不是稠密向量：TF-IDF 稀疏 + 余弦。语义泛化弱于论文的 LangChain embedding，是口径差不是等价实现。',
       '② 与③在源材料里互不一致（bigram vs 1–3gram），两个都实现，向量默认 1–3gram，FTS5 写入侧用 bigram，不做取舍。',
+      '查询侧症状同义扩展（失眠↔不寐、腹泻↔泄泻）：规格无此步，属本仓增量；文档文本不改，只扩查询串并在本字段登记。',
     ],
     counts: {
       units: units.length,
