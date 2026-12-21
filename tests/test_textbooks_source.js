@@ -24,16 +24,24 @@ const TB = path.join(ROOT, 'textbooks');
 const MARK = '本文件由 `scripts/import_textbooks.js` 从源工作簿生成';
 
 let passed = 0;
+let skipped = 0;
 const failures = [];
 function test(name, fn) {
   try { fn(); passed += 1; console.log(`  ✓ ${name}`); }
   catch (e) { failures.push({ name, err: e }); console.log(`  ✗ ${name}\n      ${e.message}`); }
 }
+function skip(name, reason) { skipped += 1; console.log(`  ⏭ ${name}（跳过：${reason}）`); }
 
 console.log('═══ 学科种子稿 → [textbooks] 抽取层 ═══\n');
 
 const reg = JSON.parse(fs.readFileSync(REG, 'utf8'));
-const { parseWorkbook } = require('../scripts/import_textbooks.js');
+const { parseWorkbook, SRC_DIR } = require('../scripts/import_textbooks.js');
+// 源工作簿（100 份 qhzy-*.xlsx）**不入库**（都在本机 E:/textbooks 或桌面），CI 上没有。
+// 凡是需要回源解析的断言（[2] 逐章复算、[3] 抽 6 章核字数）在无源时显式跳过，不假装通过也不假红；
+// 其余断言全部只读入库产物（registry.json / textbooks/），在 CI 上照常执行。
+// 按份判断：source 工作簿在不在（resolveSrcDir 会回退到别的候选目录，得逐份确认）
+const hasWorkbook = (base) => { try { return fs.existsSync(path.join(SRC_DIR, `qhzy-${base}.xlsx`)); } catch { return false; } };
+const NO_SRC = `本机无源工作簿（${SRC_DIR}；100 份 qhzy-*.xlsx 不入库，可用 TEXTBOOKS_DIR 指到源目录后再跑）`;
 const words = (t) => t.replace(/\s/g, '').length;
 
 // 复算三份形态各异的：五列数值族 / 类型族 / 卷族
@@ -64,7 +72,9 @@ test('summary 的章数/字数等于逐条累加', () => {
 
 console.log('\n[2] 逐章可复算（三份形态不同的源）');
 for (const base of SAMPLE) {
-  test(`${base}：章数 / 逐章字数 / 总字数与账本一致`, () => {
+  const name = `${base}：章数 / 逐章字数 / 总字数与账本一致`;
+  if (!hasWorkbook(base)) { skip(name, NO_SRC); continue; }
+  test(name, () => {
     const entry = reg.materials.find((m) => m.base === base);
     assert.ok(entry, '账本里没有这份');
     const p = parseWorkbook(`qhzy-${base}.xlsx`);
@@ -111,8 +121,10 @@ test('每门 textbook 学科的章文件数 = 账本章数 + 补章数，且都�
     assert.ok(fs.existsSync(path.join(dir, '00-前言.md')), `${m.subject} 缺 00-前言.md`);
   }
 });
-test('抽 6 章核对「源文 N 字」与实际复算字数一致', () => {
-  const samples = textbookEntries.slice(0, 6);
+const srcAvailable = textbookEntries.slice(0, 6).filter((m) => hasWorkbook(m.base));
+if (!srcAvailable.length) skip('抽 6 章核对「源文 N 字」与实际复算字数一致', NO_SRC);
+else test('抽 6 章核对「源文 N 字」与实际复算字数一致', () => {
+  const samples = srcAvailable;
   for (const m of samples) {
     const p = parseWorkbook(`qhzy-${m.base}.xlsx`);
     const dir = path.join(TB, m.subject);
@@ -191,5 +203,5 @@ test('全量正文仍按 2860 万字级保全（含两份 conflict 的全文）'
   }
 });
 
-console.log(`\n═══ ${passed} 通过 · ${failures.length} 失败 ═══`);
+console.log(`\n═══ ${passed} 通过 · ${failures.length} 失败${skipped ? ` · ${skipped} 跳过` : ''} ═══`);
 if (failures.length) process.exit(1);

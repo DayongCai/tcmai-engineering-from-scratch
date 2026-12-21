@@ -45,6 +45,12 @@ const LOC = /教材·中医内科学·第(\d+)章·(\d+\.\d+(?:\.\d+)?)/g;
 
 const base = () => JSON.parse(read(BASE));
 const list = () => JSON.parse(read(path.join(SUB, 'chapters.json'))).chapters;
+// 成片（video/lesson.mp4）与配音（narration/audio/*.mp3）不入库：干净检出（CI）上没有。
+// 只有 #11 依赖成片 → 无成片时用 node:test 的 skip 显式跳过（不是删断言，也不是改阈值）。
+const PLAT_DIR = path.join(ROOT, 'platform', 'courses', '01-zhongyi', '10-zhongyi-neike-xue');
+const HAS_VIDEO = process.env.TCMAI_NO_MEDIA !== '1'
+  && list().some((c) => fs.existsSync(path.join(PLAT_DIR, c.slug, 'video', 'lesson.mp4')));
+const NO_VIDEO_WHY = '本机无 video/lesson.mp4（成片不入库；TCMAI_NO_MEDIA=1 也走这里）';
 const docsOf = (slug) => read(path.join(DIR, slug, 'docs', 'zh.md'));
 const chapOf = (n) => base().chapters.find((c) => c.no === Number(n));
 
@@ -233,7 +239,7 @@ test('10. 旁白层：14 章 lesson.json 段数/角色齐 · course.yaml 状态�
 
 // ── 11. 成片：时长必须等于实测配音，且有字幕轨 ──
 // 与病理生理学的成片项同一判据：时长不等于配音 = 中间被裁（concat demuxer 单帧的坑）。
-test('11. 成片：14 章时长等于实测配音 · 带字幕轨', () => {
+test('11. 成片：14 章时长等于实测配音 · 带字幕轨', HAS_VIDEO ? {} : { skip: NO_VIDEO_WHY }, () => {
   const { spawnSync } = require('node:child_process');
   const PLAT = path.join(ROOT, 'platform', 'courses', '01-zhongyi', '10-zhongyi-neike-xue');
   let total = 0;
