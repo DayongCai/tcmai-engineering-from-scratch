@@ -155,6 +155,15 @@ if (HAS_AXES) {
     const before = fs.readFileSync(AX.OUT);
     AX.build();
     const after = fs.readFileSync(AX.OUT);
+    if (!before.equals(after)) {
+      let k = 0;
+      while (k < Math.min(before.length, after.length) && before[k] === after[k]) k += 1;
+      const ctx = (b) => JSON.stringify(b.slice(Math.max(0, k - 60), k + 80).toString());
+      console.error(`[DIFF] node=${process.versions.node} before=${before.length} after=${after.length} first@${k}`);
+      console.error(`[DIFF] before: ${ctx(before)}`);
+      console.error(`[DIFF] after : ${ctx(after)}`);
+      console.error(`[DIFF] zh-names sha=${require('node:crypto').createHash('sha256').update(fs.readFileSync(ZH)).digest('hex')}`);
+    }
     assert.ok(before.equals(after), '两次建表结果不同（产物里混进了时间戳或随机序）');
   });
 }
