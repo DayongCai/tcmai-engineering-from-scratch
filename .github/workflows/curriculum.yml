@@ -395,13 +395,14 @@ jobs:
         # 直接读它们——不预建就会「本地绿、CI 红」。
         # icd11_client --ensure：data/icd11 缺就按 standards/icd11/README.md 登记的上游地址取快照
         # （marcolomele/vectorization-ICD11 的 icd11-25_data_clean.csv，19.4 MB，无需凭据）并建本地库。
-        # 不跑 import_materials.js：它是「从 J:/Users/user/Desktop 取源文件」的一次性导入器，
-        # CI 上源文件不在桌面 → 会把 registry 覆写成 0 份（实测 test_materials_import 报「注册了 0 份」），
-        # 且 content.json 也建不出来。要从仓库内 sources/ 重建 content.json 得先给它加 --from-sources 分支。
+        # import_materials.js 默认读 J:/Users/user/Desktop 的原始 xlsx（CI 上没有，会把 registry 覆写成 0 份）；
+        # 加 --from-sources 后改从仓库内 standards/materials/<slug>/sources/ 读，产物逐字节同仓（本机实测
+        # 重跑后 git status 无变化）→ 可以安全放 CI，建出 13 份 content.json（hdnj-yinpin 等）。
         run: |
           node scripts/icd11_client.js --ensure
           node scripts/icd11_terms.js
           node scripts/build_dsu_descriptions.js
+          node scripts/import_materials.js --from-sources
       - name: npm test（node tests/run_all.js）
         env:
           TCMAI_NO_MEDIA: '1'

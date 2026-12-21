@@ -28,11 +28,10 @@
      地址（marcolomele/vectorization-ICD11 · icd11-25_data_clean.csv · 19.4 MB · 无需凭据）取快照并建本地库
   2. `node scripts/icd11_terms.js` —— 建 data/icd11/term-index（实测 29 s）
   3. `node scripts/build_dsu_descriptions.js` —— 建 standards/semtensor/descriptions/dsu-descriptions.json
-  4. ~~`node scripts/import_materials.js`~~ —— **不能放 CI**：该脚本从 `J:/Users/user/Desktop` 取源文件并
-     覆写 `standards/materials/registry.json`，CI 上没有桌面 → 注册表被写成 0 份（实测 test_materials_import
-     报「注册了 0 份」）。它是一次性导入器，不是可重放构建。要建 `standards/materials/*/content.json`
-     得先给它（或新脚本）加「从仓库内 `sources/` 重建」的分支。受影响：`test_materials_import`、
-     `test_video_lessons`（hdnj-yinpin 的 content.json）、`test_lingjichu_ai` 类读 content.json 的套件。
+  4. `node scripts/import_materials.js --from-sources` —— 建 13 份 `standards/materials/*/content.json`。
+     默认模式读 `J:/Users/user/Desktop`（CI 上没有，会把 `registry.json` 写成 0 份——实测 test_materials_import
+     报「注册了 0 份」）；`--from-sources` 改从仓库内 `standards/materials/<slug>/sources/` 读，
+     本机重跑后 `git status` 无变化（registry / md 全本字节一致）→ 可放 CI。
 
   ⚠ 只补 `icd11_terms.js` 是不够的：data/icd11/ 整个目录不入库（WHO 版权），必须先 `--ensure` 取快照。
 
