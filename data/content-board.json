@@ -1,6 +1,6 @@
 {
  "$generated": "node scripts/build_content_board.js",
- "generatedAt": "2026-12-20",
+ "generatedAt": "2026-12-21",
  "rules": {
   "structure": "dist/catalog.json（SSOT）",
   "chapters": "catalog.chaptersBuilt + 盘上 departments/*/*/chapters/* 目录核对",
@@ -20,7 +20,7 @@
   "hanzi": 41335322,
   "nonWs": 50565755,
   "syndromes": 97,
-  "syndromeUnits": 104,
+  "syndromeUnits": 97,
   "shanghanTiao": 398,
   "formulas": 111,
   "istt": 3148,
@@ -42,9 +42,9 @@
   {
    "key": "syndrome",
    "name": "② 证候",
-   "have": "97 个（104 单元）",
+   "have": "97 个（97 单元）",
    "target": "目标 300+（**本看板假设**，仓库无此指标）",
-   "note": "有描述 97 · 有症状 60 · 有 ICD 9 · 有外部证据 97 · 有教材证据 33 · 重复单元 7 对",
+   "note": "有描述 97 · 有症状 60 · 有 ICD 9 · 有外部证据 97 · 有教材证据 33 · 重复单元 0 对",
    "cover": 32.33,
    "gaps": [
     "胸阳痹阻、痰瘀互结证 缺：病位词、西医病名、ICD-11 编码、教材上下文、WHO-TCM 代码、病机",
@@ -106,9 +106,9 @@
    "have": "证候证据 97 条",
    "target": "每个证候 ≥1 条外部证据 + 可检索语料",
    "note": "ICD-11 术语层 13306 实体 / 释义 6653",
-   "cover": 93.27,
+   "cover": 100,
    "gaps": [
-    "7 个证候无外部证据"
+    "0 个证候无外部证据"
    ]
   }
  ],
@@ -150,20 +150,6 @@
     "platform 已发布 0 讲"
    ],
    "fix": "tcmP 流水线已就绪，选题材（内经/伤寒各 1 讲试水）"
-  },
-  {
-   "kind": "证候重复单元",
-   "n": 7,
-   "detail": [
-    "脾胃湿热证 ×2（DSU-00004 / DSU-00046）",
-    "肝郁脾虚证 ×2（DSU-00006 / DSU-00049）",
-    "肝胆湿热证 ×2（DSU-00007 / DSU-00052）",
-    "肝阳上亢证 ×2（DSU-00008 / DSU-00033）",
-    "脾肾阳虚证 ×2（DSU-00011 / DSU-00072）",
-    "风热犯肺证 ×2（DSU-00025 / DSU-00030）",
-    "痰湿内阻证 ×2（DSU-00038 / DSU-00051）"
-   ],
-   "fix": "同一证候不同来源各建一条 → 需人工定「是否合并」；合并前 104 单元 ≠ 104 证候，别拿单元数当证候数"
   }
  ],
  "departments": [
@@ -293,67 +279,10 @@
   "mismatched": []
  },
  "syndromeDetail": {
-  "total": 104,
+  "total": 97,
   "distinctLabels": 97,
   "records": 97,
-  "duplicates": [
-   {
-    "label": "脾胃湿热证",
-    "count": 2,
-    "uids": [
-     "DSU-00004",
-     "DSU-00046"
-    ]
-   },
-   {
-    "label": "肝郁脾虚证",
-    "count": 2,
-    "uids": [
-     "DSU-00006",
-     "DSU-00049"
-    ]
-   },
-   {
-    "label": "肝胆湿热证",
-    "count": 2,
-    "uids": [
-     "DSU-00007",
-     "DSU-00052"
-    ]
-   },
-   {
-    "label": "肝阳上亢证",
-    "count": 2,
-    "uids": [
-     "DSU-00008",
-     "DSU-00033"
-    ]
-   },
-   {
-    "label": "脾肾阳虚证",
-    "count": 2,
-    "uids": [
-     "DSU-00011",
-     "DSU-00072"
-    ]
-   },
-   {
-    "label": "风热犯肺证",
-    "count": 2,
-    "uids": [
-     "DSU-00025",
-     "DSU-00030"
-    ]
-   },
-   {
-    "label": "痰湿内阻证",
-    "count": 2,
-    "uids": [
-     "DSU-00038",
-     "DSU-00051"
-    ]
-   }
-  ],
+  "duplicates": [],
   "withDescription": 97,
   "withSymptoms": 60,
   "withIcd": 9,

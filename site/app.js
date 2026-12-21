@@ -959,7 +959,7 @@ function renderSemtensor() {
   <div class="controls">
     <label class="small muted">数据集
       <select id="st-which">
-        <option value="reference">源实现 · 117 个真实语义单元</option>
+        <option value="reference">源实现 · 110 个真实语义单元</option>
         <option value="neijing">内经 12 语义域</option>
         <option value="shanghan-domain">伤寒论 9 域</option>
         <option value="shanghan">伤寒论 28 集</option>
@@ -1012,7 +1012,7 @@ function renderSemtensor() {
 三轴同强时趋向三端色的加权混合；镜像不变色；对符号敏感（v 与 −v 必异色）。
 <strong>颜色取方向不取尺度</strong> —— 否则「尺度伸缩不改色」不成立，见规范 §4.1。</p>
 
-<h2>源实现 · 117 个真实语义单元（104 病证 + 六经域 6 + 四系统 4 + 精气神 3）</h2>
+<h2>源实现 · 110 个真实语义单元（97 病证 + 六经域 6 + 四系统 4 + 精气神 3）</h2>
 <p class="small muted">数据取自源实现交付物 <code>standards/semtensor/sources/</code> 内嵌的 <code>DATA.units</code>，
 原样入库、不做二次加工。<strong>这是真实数据，站点默认用它</strong>；
 下方「内经 12 语义域」的球面映射是本仓库的本地约定，只在源数据不可得时才用。</p>

@@ -220,14 +220,15 @@ console.log('\n[5] 与语义张量参考实现的交叉印证');
 const ref = JSON.parse(fs.readFileSync(path.join(ROOT, 'standards', 'semtensor', 'datasets', 'reference-units.json'), 'utf8'));
 const xref = schema.crossReferences.dsuIdentifierSpace;
 
-test('参考实现的 DSU 数 = xlsx 声称的 103 + 已登记的 1 处拆分', () => {
+test('参考实现 DSU：去重后 97 个（原 104 条记录 = 97 个证候 + 7 对同名不同语境的重复单元）', () => {
   const n = ref.units.filter((u) => u.kind === 'dsu').length;
-  // xlsx 那张样例表声称 103；参考实现的 104 多出来的一条来自
-  // `standards/semtensor/descriptions/splice-repairs.json` 里 DSU-00102 的 1→2 拆分
-  // （痰郁气结 / 毒热蕴结）。**源与源不一致的地方要显式记，不许把 104 说成 103。**
+  // xlsx 那张样例表声称 103；原参考实现 104 多出的一条来自 splice 拆分（DSU-00102 → 2 条）。
+  // 2026-12-21 证候去重：7 对同名单元（脾胃湿热证 DSU-00004/00046 等）是同一证候在不同语境
+  // 下的相同定义，合并为同一 DSU（见 reference-units.json 的 dedupe 字段），104 → 97。
+  // 源与源不一致的地方要显式记，不许把 97 说成 103，也不许把 104 条记录当 104 个证候。
   assert.strictEqual(xref.xlsxClaimedCount, 103, 'xlsx 的声称值变了');
-  assert.strictEqual(n, 104, `参考实现 DSU ${n} 个`);
-  assert.strictEqual(xref.referenceDsuCount, 104);
+  assert.strictEqual(n, 97, `参考实现去重后 DSU ${n} 个`);
+  assert.strictEqual(xref.referenceDsuCount, 97);
 });
 
 test('编号三元组逐条吻合：DSU-00001 在两边都是「风寒束表证」', () => {
@@ -240,7 +241,7 @@ test('编号三元组逐条吻合：DSU-00001 在两边都是「风寒束表证�
   assert.strictEqual(one.nameInXlsx, '风寒束表证');
 });
 
-test('零矛盾：xlsx 里出现的证名没有一个是参考实现 104 之外的', () => {
+test('零矛盾：xlsx 里出现的证名没有一个是参考实现 97 之外的', () => {
   assert.strictEqual(xref.contradictions, 0, `发现 ${xref.contradictions} 个外来证名: ${xref.foreignNames.join(', ')}`);
   assert.strictEqual(xref.verdict, '编号空间同源（已按编号+名字核对）');
 });

@@ -124,9 +124,9 @@ test('产物 index.json 记录了对规格的每一处偏离（偏离必须显�
 });
 
 test('字段供给被如实记录（证候满、病侧稀）', () => {
-  // 103 → 104：reference-units 里 DSU-00102 按 descriptions/splice-repairs.json 拆成了
-  // 痰郁气结 / 毒热蕴结 两条。数字跟着源走，测试跟着数字走 —— 但不许悄悄改。
-  assert.strictEqual(idx.counts.dsu, 104);
+  // 103 → 104（splice 拆分）→ 97（2026-12-21 证候去重：7 对同名同定义的 DSU 合并）。
+  // 数字跟着源走，测试跟着数字走 —— 但不许悄悄改。
+  assert.strictEqual(idx.counts.dsu, 97);
   assert.strictEqual(idx.evaluation.ngram13.diseaseCoverage, 12, '病侧覆盖数变了');
   const withIcd = idx.documents.filter((d) => d.kind === 'dsu' && d.fields.icd).length;
   assert.strictEqual(withIcd, 7, `ICD 覆盖数变了：${withIcd}`);

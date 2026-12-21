@@ -230,7 +230,7 @@ test('英文查询不受影响（字面通道照旧）', () => {
 
 // ── 发布门：D 级探针分两档，下游只吃 axisClean 的那一档 ──────────────
 //
-// 「42 条 axes / 24 条 glossary」不是拍脑袋分的：axes 探针的每一片都落在官方命名法的轴上
+// 「41 条 axes / 24 条 glossary」不是拍脑袋分的（2026-12-21 证候去重后 42→41，少的是被合并的同名单元的探针）：axes 探针的每一片都落在官方命名法的轴上
 // （locus/cause/property/severity），glossary 探针含 WHO 的 TM1 英文里根本没有的词
 // （toxin、failure to constrain、non interaction）。后者不是没用，是**不能当检索依据**。
 test('发布门：四轴探针放行，词表切词探针降级为「仅供参考」', () => {
@@ -253,12 +253,12 @@ test('发布门：gate=all 能复现旧行为（对照实验用，不是默认�
   assert.strictEqual(r.referenceOnly.length, 0, 'gate=all 下不该有被挡的探针');
 });
 
-test('发布门的分档与产物一致：42 条 axes 放行 / 24 条 glossary 挡住', () => {
+test('发布门的分档与产物一致：41 条 axes 放行 / 24 条 glossary 挡住', () => {
   const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'standards/semtensor/equivalence/classes.json'), 'utf8'));
   const withProbe = d.classes.filter((c) => c.probe);
   const axes = withProbe.filter((c) => c.probe.axisClean === true);
   const glossary = withProbe.filter((c) => c.probe.axisClean !== true);
-  assert.strictEqual(axes.length, 42, `axes 探针应为 42 条，实际 ${axes.length}`);
+  assert.strictEqual(axes.length, 41, `axes 探针应为 41 条，实际 ${axes.length}`);
   assert.strictEqual(glossary.length, 24, `glossary 探针应为 24 条，实际 ${glossary.length}`);
   for (const c of axes) assert.strictEqual(c.probe.method, 'axes', `${c.id} 标了 axisClean 却不是 axes 方法`);
 });
