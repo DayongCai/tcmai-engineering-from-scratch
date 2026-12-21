@@ -19,9 +19,9 @@
    "provider": "中醫笈成（漢リポ 文字化本）",
    "url": "https://jicheng.tw/tcm/book/脈經/index.html",
    "role": "脈形狀指下秘決第一（二十四種）· 緩脈定義",
-   "file": "脈經.html",
-   "bytes": 98045,
-   "sha256": "4169e5f0960838979227bde51fc61fac9ac0aea5f497ae38c4cab80883a42e9c",
+   "file":"脈經.html",
+   "bytes":97796,
+   "sha256":"9d30d0b5c0e47f321d205d18d25e76396541834438fe922048b2b33d7c924e84",
    "partial": true,
    "coverage": "含序、卷一、卷二（止於卷二，卷三以下未取）"
   },
@@ -33,9 +33,9 @@
    "provider": "中醫笈成（漢リポ 文字化本）",
    "url": "https://jicheng.tw/tcm/book/景岳全書/index.html",
    "role": "卷之一 傳忠錄 十問篇（九）· 十問歌與十問目次",
-   "file": "景岳全書.html",
-   "bytes": 212435,
-   "sha256": "5cb566083c487ad09c172bbd3c47cbaba9d25faaa4c3abdfc8c7b68fe632ea38",
+   "file":"景岳全書.html",
+   "bytes":212197,
+   "sha256":"a0bda32e940ca7687464514917ebd3f8b460c3f701d64201db23114f47dba5fa",
    "partial": true,
    "coverage": "含全書紀略、卷之一、卷之二前半（止於卷之二中途，其後未取）"
   },
@@ -47,9 +47,9 @@
    "provider": "中醫笈成（漢リポ 文字化本）",
    "url": "https://jicheng.tw/tcm/book/黃帝內經素問/index.html",
    "role": "金匱真言論篇第四 · 五臭（臊焦香腥腐）",
-   "file": "standards/jichu/supplements/sources/黃帝內經素問.html",
-   "bytes": 955879,
-   "sha256": "79cead941f5f4dbb44c638a003ff07f898c34fa758a937f97066a1ddc2de060f",
+   "file":"standards/jichu/supplements/sources/黃帝內經素問.html",
+   "bytes":955208,
+   "sha256":"875536b077d24c30b729c505ad9310ca616358a968cc37dbcbc8961e2ad9e0f4",
    "partial": false,
    "coverage": "全书 27 篇（复用中基补源层留档，不重复下载）"
   }

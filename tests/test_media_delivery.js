@@ -332,6 +332,13 @@ test('10. 本地媒体服务：200/206/CORS/MIME 都对', async () => {
 test('11. GitHub 发布脚本：--self-test 全流程通过（附件数自洽）', () => {
   const rec = path.join(ROOT, 'platform', 'release-bundle.json');
   if (!fs.existsSync(rec)) return;
+  // self-test 仍要读 bundle-index.json + 每个分卷文件（stat 字节数）—— 分卷 7.9 GB 只在打包机（D:/tcm-release）
+  // 干净检出（CI）上没有 → 显式跳过（与 #12 一致）
+  const relRoot = process.env.RELEASE_ROOT || 'D:/tcm-release';
+  if (!fs.existsSync(path.join(relRoot, 'bundle-index.json'))) {
+    console.log(`[跳过] 未 pack 离线包（${relRoot}/bundle-index.json 不存在）；在打包机上跑 npm run media:pack 后本项自动恢复`);
+    return;
+  }
   const py = ['python', 'py', 'python3'].find((c) => {
     const r = spawnSync(c, ['--version'], { encoding: 'utf8' });
     return r.status === 0;
@@ -340,7 +347,8 @@ test('11. GitHub 发布脚本：--self-test 全流程通过（附件数自洽）
   const r = spawnSync(py, [path.join(ROOT, 'scripts', 'publish_release_github.py'),
     '--repo', 'DayongCai/tcm-course-media', '--create-repo', '--self-test'],
   { encoding: 'utf8', env: { ...process.env, GITHUB_TOKEN: 'selftest' } });
-  assert.strictEqual(r.status, 0, `self-test 失败：${(r.stderr || '').slice(-400)}`);
+  assert.strictEqual(r.status, 0,
+    `self-test 失败（status=${r.status}）\n--- stdout 尾 ---\n${(r.stdout || '').slice(-1200)}\n--- stderr 尾 ---\n${(r.stderr || '').slice(-800)}`);
   const out = r.stdout || '';
   assert.match(out, /发布完成/, '没有「发布完成」字样');
   // 附件数不写死：分卷会随教材章数增长，写死 13 就只能等着每天红一次

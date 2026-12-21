@@ -3,7 +3,7 @@
  "what": "中药学教材缺口的补录层（底本一个字不改，两笔账分开算）",
  "base": {
   "file": "standards/zhongyao/底本.json",
-  "sha256": "e9c54748cab8172e15a3ec4b5690d1f83bb5753bfcaddae4d0d41c3bf9f78cd2"
+  "sha256": "da71d736877ceb394f0428b819adcc2ea7eace0240c0c533120f18b99d623b5d"
  },
  "principle": [
   "教材缺什么就如实留账，缺的部分另立本层，补录条目不并进 底本.json。",
@@ -19,9 +19,9 @@
    "provider": "中醫笈成（漢リポ 文字化本）",
    "url": "https://jicheng.tw/tcm/book/醫學衷中參西錄/index.html",
    "role": "升降浮沉的同句线索（逐篇标题可核对）",
-   "file": "standards/zhongyao/supplements/sources/醫學衷中參西錄.html",
-   "bytes": 3990177,
-   "sha256": "6e7c559bd57b0c4f0cc5af3db859d168d269e1894f8937729806edd169e8098b",
+   "file":"standards/zhongyao/supplements/sources/醫學衷中參西錄.html",
+   "bytes":3984638,
+   "sha256":"bfd004334d2108e2886bd61bf65ee35347f35cedb41a2601999be1a5c00b9fd7",
    "structure": {
     "h1": 7,
     "h2": 265,

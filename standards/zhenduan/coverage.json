@@ -3,11 +3,11 @@
  "inputs": {
   "bzu": {
    "file": "standards/zhenduan/bzu.json",
-   "sha256": "d345e598d0e702818ed864bfabf753b42a142a8deb992550c15c1d00db694533"
+   "sha256": "dcc04bd30b97523aa7d84176b096773732249760afe4f21f782873e084e7fc29"
   },
   "zhNames": {
    "file": "standards/icd11/zh-names.json",
-   "sha256": "d5758951d88bebf906119eaf1a4043bb12c68ffbfabbca52a6bf1ac8648030a1",
+   "sha256": "902f819f71b9dbce142e4473ee5673585b424af4f8e32196f2a05c19e83860c6",
    "tm1": 472,
    "patterns": 254
   },

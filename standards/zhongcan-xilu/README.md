@@ -5,7 +5,7 @@
 | 作者 | 張錫純（清，1909） |
 | 底本声明 | 《医学衷中参西录》，河北人民出版社1977年2版。 |
 | 来源 | 中醫笈成（漢リポ 文字化本）· https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E8%A1%B7%E4%B8%AD%E5%8F%83%E8%A5%BF%E9%8C%84/index.html |
-| 留档 | `sources/source.html` · 3,990,177 B · sha256 `6e7c559bd57b0c4f0cc5af3db859d168d269e1894f8937729806edd169e8098b` |
+| 留档 | `sources/source.html` · 3,984,638 B · sha256 `bfd004334d2108e2886bd61bf65ee35347f35cedb41a2601999be1a5c00b9fd7` |
 | 抓取 | 2026-11-12（服务器在 ~3MB 处重置连接，脚本用 Range 续传直到 `</html>`） |
 | 规模 | 5 大类 · 265 篇 · 534 单元 · 4346 段 · 459,728 汉字 |
 

@@ -155,8 +155,18 @@ for (const s of SUITES) {
   const icon = ok ? '✅' : s.advisory ? '⚠' : '❌';
   console.log(`  ${icon} ${s.file} (${ms}ms) — ${s.desc}`);
   if (!ok) {
-    const out = (fs.existsSync(tmp) ? fs.readFileSync(tmp, 'utf8') : '').trim().split('\n');
-    out.slice(-14).forEach((l) => console.log(`       ${l}`));
+    const lines = (fs.existsSync(tmp) ? fs.readFileSync(tmp, 'utf8') : '').trim().split('\n');
+    // 只打末 14 行会漏掉 node:test 的 not ok 明细（失败项在上面的窗口外）→ 先扫 not ok/✗ 块再打尾巴
+    const fails = [];
+    lines.forEach((l, i) => {
+      if (/^\s*(not ok \d+|✗)/.test(l)) fails.push(...lines.slice(i, i + 8));
+    });
+    if (fails.length) {
+      console.log('       ── 失败明细 ──');
+      fails.slice(0, 90).forEach((l) => console.log(`       ${l}`));
+    }
+    console.log('       ── 末 14 行 ──');
+    lines.slice(-14).forEach((l) => console.log(`       ${l}`));
   }
   results.push({ ...s, status, ms, ok });
 }

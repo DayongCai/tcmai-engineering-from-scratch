@@ -4,11 +4,11 @@
  "inputs": {
   "drugs": {
    "file": "standards/zhongyao/drugs.json",
-   "sha256": "e89add2e6ef05126fb1b4fce642593e94281bcc427ad4a70000ad6758a8c2b29"
+   "sha256": "165ec1b3b5edaca1a56263ee0244d93e3f49dd6a804380915de0691a077aa791"
   },
   "base": {
    "file": "standards/zhongyao/底本.json",
-   "sha256": "e9c54748cab8172e15a3ec4b5690d1f83bb5753bfcaddae4d0d41c3bf9f78cd2"
+   "sha256": "da71d736877ceb394f0428b819adcc2ea7eace0240c0c533120f18b99d623b5d"
   }
  },
  "gateDefs": [
