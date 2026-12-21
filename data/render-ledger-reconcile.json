@@ -1,0 +1,245 @@
+{
+  "$generated": "node scripts/… (手工一次性，见 docs)",
+  "why": "渲染台账对账（P10）：data/video-artifacts.json 的 rendered 来自磁盘实测（build_video_ledger），scratch/batch_render_done.txt 只是批处理脚本的 OK 日志；两者差 26 章 = 批处理后经修复重渲（音频补段 / 引文返修 / 重抽旁白）重新出片的章。计数对得上就无须改数据。",
+  "totals": {
+    "rendered": 2173,
+    "batchRenderOk": 2147,
+    "outsideBatchLog": 26
+  },
+  "outside": [
+    {
+      "key": "01-zhongyi/05-zhongyi-zhen-duan-xue/04-wenzhen-shengyin",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "01-zhongyi/05-zhongyi-zhen-duan-xue/05-wenzhen-wenjuan",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "01-zhongyi/05-zhongyi-zhen-duan-xue/06-qiezhen-maixiang",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "01-zhongyi/05-zhongyi-zhen-duan-xue/07-bagang-bianzheng",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "01-zhongyi/05-zhongyi-zhen-duan-xue/08-zangfu-bianzheng",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "01-zhongyi/05-zhongyi-zhen-duan-xue/10-liujing-weifen",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "04-gushang/09-guke-yingxiang-zhenduan/11-ertong-guguanjie",
+      "evidence": [
+        "check_after_zhd2.out",
+        "check_book.out",
+        "check_bundle2.out",
+        "check_final.out"
+      ]
+    },
+    {
+      "key": "04-gushang/09-guke-yingxiang-zhenduan/12-jieru-yindao",
+      "evidence": [
+        "check_after_zhd2.out",
+        "check_book.out",
+        "check_bundle2.out",
+        "check_final.out"
+      ]
+    },
+    {
+      "key": "05-huli/04-zhongyi-huli-jishu/12-zhengzhuang-yingyong",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "05-huli/08-waike-huli-xue/14-jishu-anquan",
+      "evidence": [
+        "check_after_zhd2.out",
+        "check_book.out",
+        "check_bundle2.out",
+        "check_final.out"
+      ]
+    },
+    {
+      "key": "06-guanli/16-gonggong-guanli-xue/17-g17",
+      "evidence": [
+        "batch_render.log",
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/17-guanli-xue-jichu/02-m2",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/17-guanli-xue-jichu/03-m3",
+      "evidence": [
+        "batch_render.log",
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/17-guanli-xue-jichu/04-m4",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/17-guanli-xue-jichu/14-m14",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/17-guanli-xue-jichu/15-m15",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/17-guanli-xue-jichu/18-m18",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/18-guanli-xinli-xue/05-p5",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/18-guanli-xinli-xue/06-p6",
+      "evidence": [
+        "batch_render.log",
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/18-guanli-xinli-xue/08-p8",
+      "evidence": [
+        "batch_render.log",
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/18-guanli-xinli-xue/11-p11",
+      "evidence": [
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out",
+        "check_audit2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/18-guanli-xinli-xue/12-p12",
+      "evidence": [
+        "batch_render.log",
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/18-guanli-xinli-xue/13-p13",
+      "evidence": [
+        "batch_render.log",
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/18-guanli-xinli-xue/16-p16",
+      "evidence": [
+        "batch_render.log",
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/19-shehui-yixue/02-z192",
+      "evidence": [
+        "batch_render.log",
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out"
+      ]
+    },
+    {
+      "key": "06-guanli/19-shehui-yixue/03-z193",
+      "evidence": [
+        "batch_render.log",
+        "check11.log",
+        "check_after_fix2.out",
+        "check_after_zhd2.out"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+name: pages
+
+# 站点托管（P07）：把 site/ 构建物发到 GitHub Pages。
+# 为什么用 actions 产物而不是提交 gh-pages 分支：site/content.js 单文件 ~166 MB，
+# 超过 GitHub 单文件 100 MB 的 git 限制；Pages 的 artifact 部署没有这个限制。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'departments/**'
+      - 'data/**'
+      - 'standards/**'
+      - 'scripts/build_catalog.js'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: 构建站点
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build_catalog.js
+      - run: node site/pages.js
+      - run: node site/build.js
+      - run: node tests/test_site_artifacts.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    name: 发布到 Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

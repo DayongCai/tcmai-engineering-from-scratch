@@ -51,8 +51,9 @@ function havePython() {
   return null;
 }
 
-const nodeOk = Number(process.versions.node.split('.')[0]) >= 20;
-row('运行时', 'Node', `v${process.versions.node}（engines >=20）`, nodeOk ? 'ok' : 'missing');
+const [nMaj, nMin] = process.versions.node.split('.').map(Number);
+const nodeOk = nMaj > 22 || (nMaj === 22 && nMin >= 5);
+row('运行时', 'Node', `v${process.versions.node}（engines >=22.5）`, nodeOk ? 'ok' : 'missing');
 const npmV = cmd(process.platform === 'win32' ? 'npm.cmd' : 'npm', ['-v'])
   || (spawnSync('npm', ['-v'], { encoding: 'utf8', shell: true, timeout: 20000 }).stdout || '').trim().split(/\r?\n/)[0];
 row('运行时', 'npm', npmV ? `v${npmV}` : '不可用', npmV ? 'ok' : 'degraded');

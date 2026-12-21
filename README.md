@@ -8,7 +8,7 @@
 </p>
 
 <!-- COUNTS:START (由 scripts/build_catalog.js 生成 — 请勿手工编辑) -->
-**9** 院系 &nbsp;·&nbsp; **189** 学科 &nbsp;·&nbsp; **2173** 章节 &nbsp;·&nbsp; **11547** 学时 &nbsp;·&nbsp; 已建 **2173** 章 &nbsp;·&nbsp; 视频 **0** / 教材章节 **2032**
+**9** 院系 &nbsp;·&nbsp; **189** 学科 &nbsp;·&nbsp; **2173** 章节 &nbsp;·&nbsp; **11547** 学时 &nbsp;·&nbsp; 已建 **2173** 章 &nbsp;·&nbsp; 视频 **2173** / 教材章节 **2032**
 <!-- COUNTS:END -->
 
 <p align="center">
@@ -32,6 +32,8 @@
 > 两类交付物：**[tcmP]** 网络视频教育平台 · **[textbooks]** 189 门学科教材。
 >
 > 免费，开源，MIT。在你自己的机器上跑。
+>
+> 🚀 **第一次来**：读 [`docs/QUICKSTART.md`](docs/QUICKSTART.md) —— 30 分钟在这台机器上跑通 `npm run check`（含 Node ≥22.5 / Python ≥3.12 / `requirements.txt` 依赖表 / 无本机媒体时 `TCMAI_NO_MEDIA=1` 的用法）。
 
 ---
 

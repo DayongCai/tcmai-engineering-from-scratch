@@ -57,7 +57,7 @@
   .note b{color:var(--ink);font-weight:400}
 </style></head><body><div class="wrap">
 <h1>tcmai · 教材看板</h1>
-<div class="sub">9 院系 × 169 学科 × [textbooks] 教材落盘实况 · 由 <code>node scripts/build_textbook_board.js</code> 从 <code>curriculum.json</code> / <code>standards/materials/textbooks-batch/registry.json</code> / 文件系统 / <code>departments/&#42;&#42;/meta.json</code> 生成 · 2026-12-20 · 数据 <code>data/textbook-board.json</code></div>
+<div class="sub">9 院系 × 169 学科 × [textbooks] 教材落盘实况 · 由 <code>node scripts/build_textbook_board.js</code> 从 <code>curriculum.json</code> / <code>standards/materials/textbooks-batch/registry.json</code> / 文件系统 / <code>departments/&#42;&#42;/meta.json</code> 生成 · 2026-12-21 · 数据 <code>data/textbook-board.json</code></div>
 <h2>规模与覆盖</h2>
 <div class="kpis">
 <div class="kpi"><div class="k">院系 / 学科</div><div class="v">9 / 189</div><div class="n">必修 171 · 选修 18</div></div>
@@ -119,8 +119,8 @@
 <h2>外源补录：公有领域古籍（与底本分账）</h2>
 <div class="note">五官口腔系与骨伤系有 25 门学科在底本（桌面 <code>qhzy-*.xlsx</code>）里<b>根本没有源件</b> —— 不是抽取失败。其中 7 门有对口的公有领域古籍，按「先立约定、再落正文」补录：源件只读留档 + sha256，章首标「外源·笈成」，<b>不并入底本统计</b>。另 18 门是现代学科（口腔正畸/修复、颌面外科、眼科验光、解剖生理…），古籍支撑不了，<b>不补、不编</b>。</div>
 <table><thead><tr><th>学科</th><th>院系</th><th>书</th><th>章</th><th>汉字</th><th>sha256(16)</th><th>抓取</th></tr></thead><tbody>
-<tr><td>中医面部望诊学<br><span class="meta">工程·第5学期·54h</span></td><td>五官口腔系</td><td>《望診遵經》<br><span class="meta">北京大學圖書館掃描本…</span></td><td class="num">10</td><td class="num">236,983</td><td class="meta">`4bfa7129a8f949c4…`</td><td class="meta">2026-10-21</td></tr>
-<tr><td>中医五官科经典选读<br><span class="meta">参考·第5学期·36h</span></td><td>五官口腔系</td><td>《審視瑤函》<br><span class="meta">明崇禎十七年刊本（國家圖書館掃描本）…</span></td><td class="num">6</td><td class="num">139,368</td><td class="meta">`b663916b651e9a4f…`</td><td class="meta">2026-10-21</td></tr>
+<tr><td>中医面部望诊学<br><span class="meta">工程·第5学期·54h</span></td><td>五官口腔系</td><td>《望診遵經》<br><span class="meta">北京大學圖書館掃描本…</span></td><td class="num">10</td><td class="num">236,983</td><td class="meta">`dba339cd9f1efc36…`</td><td class="meta">2026-10-21</td></tr>
+<tr><td>中医五官科经典选读<br><span class="meta">参考·第5学期·36h</span></td><td>五官口腔系</td><td>《審視瑤函》<br><span class="meta">明崇禎十七年刊本（國家圖書館掃描本）…</span></td><td class="num">6</td><td class="num">139,368</td><td class="meta">`c4245eebbdc7ae28…`</td><td class="meta">2026-10-21</td></tr>
 </tbody></table>
 <div class="note">引用须标「<b>外源·笈成·&lt;书名&gt; 第N条</b>」，不得标「底本」；繁→简只做字形转换（opencc t2s），不改字词。完整约定与 25 门分级（A 已落 / B 可部分支撑 / C 无源需供件）见 <code>standards/materials/textbooks-batch/EXTERNAL-SOURCES.md</code>。</div>
 <h2>操作型章：18 门轮转/毕设手册（第二套章契约）</h2>

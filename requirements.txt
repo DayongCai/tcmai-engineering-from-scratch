@@ -1,0 +1,25 @@
+# tcmai-engineering-from-scratch — Python 依赖
+#
+# 安装：python -m pip install -r requirements.txt
+# 要求：Python ≥ 3.12（CI 用 3.12；脚本只用标准库 + 下列包，无编译依赖）
+#
+# ── 核心（npm run check / npm test 必需）──────────────────────────────
+openpyxl>=3.1,<4          # 读 xlsx 底本与知识树（scripts/lib_xlsx.py、build_*_text.py 等）
+
+# ── 可选：只有「重跑某条管线」才需要（干净 clone 跑 check 不需要）──────
+# 教材插图 / 渲染
+#   pip install matplotlib numpy pillow
+# 文档（docx 转换 / PDF 抽取）
+#   pip install python-docx PyMuPDF pdfplumber
+# 繁简转换 / 拼音 / OCR（经典出处核对、扫描书）
+#   pip install opencc-python-reimplemented pypinyin rapidocr-onnxruntime
+# 语音识别（ASR 转写，体积大、需模型）
+#   pip install faster-whisper
+# Windows 上 Word → PDF（docx 转 pdf，非 Windows 不可用）
+#   pip install pywin32
+
+# ── 系统工具（不是 pip 包）──────────────────────────────────────────
+#   Node ≥ 22.5（node:sqlite 的 FTS5；见 package.json engines）
+#   ffmpeg / ffprobe   —— 媒体管线（配音 / 成片 / HLS）；纯 check 不需要
+#   Chrome             —— 幻灯片截图 / 成片渲染；纯 check 不需要
+#   xelatex（TeX Live）—— 教材 PDF 出卷；纯 check 不需要

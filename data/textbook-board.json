@@ -1,6 +1,6 @@
 {
   "$generated": "node scripts/build_textbook_board.js",
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "rules": {
     "weeks": 18,
     "teachWeeks": 16,
@@ -19566,7 +19566,7 @@
             "external": {
               "id": "kouchide-leiyao",
               "title": "口齒類要",
-              "sha256": "db74dbe8fdf885cc",
+              "sha256": "e741ce5f51fe7edc",
               "baseText": "",
               "fetchedAt": "",
               "coverage": ""
@@ -19885,7 +19885,7 @@
             "external": {
               "id": "waike-xinfa",
               "title": "醫宗金鑑·外科心法要訣",
-              "sha256": "9989a4279eff2b9d",
+              "sha256": "ed913c08f8a228bc",
               "baseText": "",
               "fetchedAt": "",
               "coverage": ""
@@ -20317,7 +20317,7 @@
             "external": {
               "id": "kouchide-leiyao",
               "title": "口齒類要",
-              "sha256": "db74dbe8fdf885cc",
+              "sha256": "e741ce5f51fe7edc",
               "baseText": "",
               "fetchedAt": "",
               "coverage": ""
@@ -20688,7 +20688,7 @@
             "external": {
               "id": "waike-xinfa",
               "title": "醫宗金鑑·外科心法要訣",
-              "sha256": "9989a4279eff2b9d",
+              "sha256": "ed913c08f8a228bc",
               "baseText": "",
               "fetchedAt": "",
               "coverage": ""

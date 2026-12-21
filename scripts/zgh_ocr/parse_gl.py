@@ -192,6 +192,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
+    if a.check and (not os.path.isdir(OCR) or not all(
+            os.path.exists(os.path.join(OCR, "shang-%04d.json" % p)) for p in (PDF_FROM, PDF_TO))):
+        # 干净 clone 里没有 scratch/zgh_ocr/ocr（OCR 原页缓存不入库，见 QUICKSTART §4）——
+        # 没有原页就没法校验，显式 SKIP（不假装通过）。
+        print("SKIP 概论层：OCR 原页缓存不在（scratch/zgh_ocr/ocr/shang-%04d..%04d.json）" % (PDF_FROM, PDF_TO))
+        return 0
     data = build()
     txt = json.dumps(data, ensure_ascii=False, indent=1) + "\n"
     if a.check:

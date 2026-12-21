@@ -102,6 +102,9 @@ def build():
 def main():
     txt = build()
     old = io.open(OUT, encoding='utf-8').read() if os.path.isfile(OUT) else None
+    if '--check' in sys.argv and os.environ.get('TCMAI_NO_MEDIA') == '1':
+        print('SKIP course.yaml 校核：TCMAI_NO_MEDIA=1 —— 本机没有成片/幻灯片，按盘状态没法复核')
+        sys.exit(0)
     if '--check' in sys.argv:
         if old != txt:
             print('course.yaml 与 chapters.json / 磁盘实况不一致（应重渲染）')

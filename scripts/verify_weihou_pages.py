@@ -154,10 +154,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
-    data = verify()
-    txt = json.dumps(data, ensure_ascii=False, indent=1) + "\n"
     if a.check and not os.path.isdir(OCR):
         # 干净克隆没有 OCR 原页（scratch 不入库）：只核产物自洽，不重算、不假装核过
+        # 必须在 verify() 之前判：verify() 的 page_index() 缺 OCR 会直接退出
         d = json.load(io.open(OUT, encoding="utf-8"))
         n = len(d["条目"])
         assert n == d["counts"]["复核条数"], "复核表条数与 counts 不符"
@@ -165,6 +164,8 @@ def main():
         assert d["counts"]["按册"] and sum(d["counts"]["按册"].values()) == n
         print("✓ 危候复核表自洽（%d 条）· 本机无 OCR 原页，未重算" % n)
         return 0
+    data = verify()
+    txt = json.dumps(data, ensure_ascii=False, indent=1) + "\n"
     if a.check:
         old = io.open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
         if old != txt:
