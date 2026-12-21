@@ -8,8 +8,8 @@
   "providerTitle": "中醫笈成（漢リポ 文字化本）",
   "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E8%A1%B7%E4%B8%AD%E5%8F%83%E8%A5%BF%E9%8C%84/index.html",
   "edition": "《医学衷中参西录》，河北人民出版社1977年2版。",
-  "rawSha256": "6e7c559bd57b0c4f0cc5af3db859d168d269e1894f8937729806edd169e8098b",
-  "rawBytes": 3990177,
+  "rawSha256": "bfd004334d2108e2886bd61bf65ee35347f35cedb41a2601999be1a5c00b9fd7",
+  "rawBytes": 3984638,
   "evidence": "正文逐段取自笈成文字化本（底本声明为河北人民出版社1977年2版）；字形统一走 opencc t2s（与 scripts/convert_t2s.py 同一转换器），底本.json 同时保留 zhHant / zhHans 双栏，可逐条回核。"
  },
  "basis": {

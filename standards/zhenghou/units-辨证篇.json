@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhenghou/底本-辨证篇.json",
-  "sha256": "a89619f9b370e6afd37945479408f721c1be4c8e30f7992a7d5ee37b598ddefb",
+  "sha256": "a9ed503975025b891959021b7e766c354a15c3d13dee538d638519ac9d74dbbe",
   "script": "scripts/build_zhenghou_units.py",
   "note": "由 qhzy-中医诊断学.xlsx 第 6–12 表摘出（源 sha256 见 证候库.json 的 source.classical）"
  },

@@ -20,7 +20,7 @@
       "year": "公元1742年",
       "baseText": "《御纂醫宗金鑑》，光緒十八年（1892）上海五彩書局石印本（香港中文大學圖書館掃描本），卷七十一至卷七十四；《欽定四庫全書·子部五·醫家類·御纂醫宗金鑑》卷八十七至卷九十（漢リポ掃描及文字化本）",
       "bytes": 206455,
-      "sha256": "24c62475ccfe8e36e88f2120cde98c778482675cfd215cec9768d9dd5e233fc4",
+      "sha256": "d6581b2f716a76d5f7ce892cfe4ce79ebfc49135d3865517fa2c77e9653b292b",
       "chars": 26033,
       "simplifiedSha256": "ce5cdb00e06331748809858d649ca24dd5fdc9a925d613366b96e0b9ef7c52dc",
       "chapters": {
@@ -54,7 +54,7 @@
       "year": "公元1644年",
       "baseText": "明崇禎十七年刊本（國家圖書館掃描本）",
       "bytes": 1064571,
-      "sha256": "b663916b651e9a4fa7039593cd574bf56c861e1352b5d8d12562e89500160413",
+      "sha256": "c4245eebbdc7ae28c41405cd1b9374d44d97eae8ea26f39089c44ecdad48c31c",
       "chars": 137525,
       "simplifiedSha256": "aec4ee3679469f2b540489bca9452560f7154e128f82636596035fd640497a4f",
       "chapters": {
@@ -88,7 +88,7 @@
       "year": "公元1838年（清·乾隆年間）",
       "baseText": "北京大學圖書館掃描本",
       "bytes": 239004,
-      "sha256": "6d565fbe372d0d29535340302a66926bf016a12f181b334815323ff339400c25",
+      "sha256": "559f85b169f1431eabe40d4b56d41c8164e4acacd5bb295aaa1498e3484a52a4",
       "chars": 32902,
       "simplifiedSha256": "f6966357591d9292deddecf39ce38f0149d9f828820173c41f582159ed07f13c",
       "chapters": {
@@ -122,7 +122,7 @@
       "year": "公元1742年",
       "baseText": "《御纂醫宗金鑑》，光緒十八年（1892）上海五彩書局石印本（香港中文大學圖書館掃描本），外科卷一至卷十六；《欽定四庫全書·子部五·醫家類·御纂醫宗金鑑》卷六十一至卷七十六（漢リポ掃描及文字化本）",
       "bytes": 1388174,
-      "sha256": "9989a4279eff2b9db6169cbb8b159e3ac5ead8eaf8b21550037c730a92111794",
+      "sha256": "ed913c08f8a228bc174ed976e6a90b011c74185b75d8dab93dda6ace28efd624",
       "chars": 178305,
       "simplifiedSha256": "ee54beb9b489d596d56e415870eb824ef5391e9b03b2bf54a88495c77747d320",
       "chapters": {
@@ -156,7 +156,7 @@
       "year": "公元1891年",
       "baseText": "",
       "bytes": 98371,
-      "sha256": "45a132a17492ca5d6ffa747d9df3095ea65ff07a5ab3cc04b03a760aa645bbb0",
+      "sha256": "0656fbfc5c20d04d77d5ddba14ad679bcc934619cec21f316d83a42002870d5b",
       "chars": 12575,
       "simplifiedSha256": "f2c56fa39b0236c68e4fa3ffa95a515574c5a8204c213c2a885b5b1e91274d6b",
       "chapters": {
@@ -190,7 +190,7 @@
       "year": "公元1875年",
       "baseText": "北京大學圖書館掃描本",
       "bytes": 628952,
-      "sha256": "4bfa7129a8f949c4c02fe8d31c158c20363c6113f118cdb3620fce4e1090d2c2",
+      "sha256": "dba339cd9f1efc363ed466de659bdba1e92f0717876426366336f316e780509a",
       "chars": 75452,
       "simplifiedSha256": "f8da9691376f0fc8f27e5750defcde1c869902c7a61827a7eaaa901320bbdb80",
       "chapters": {
@@ -224,7 +224,7 @@
       "year": "公元1528年",
       "baseText": "日本承應三年（1654年）刊本（國家圖書館掃描本）",
       "bytes": 120596,
-      "sha256": "db74dbe8fdf885cc11a26a2addfa57a4c7561b885305cb4179044abe859e673d",
+      "sha256": "e741ce5f51fe7edcf05491f2156466f63f9cf628d7dd48f08bf21b076568360c",
       "chars": 14157,
       "simplifiedSha256": "fdc89126345b81349dfbc6692b8004ecfe12dc7ce53c1e15cc558c272cf27f99",
       "chapters": {
