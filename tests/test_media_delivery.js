@@ -340,7 +340,8 @@ test('11. GitHub 发布脚本：--self-test 全流程通过（附件数自洽）
   const r = spawnSync(py, [path.join(ROOT, 'scripts', 'publish_release_github.py'),
     '--repo', 'DayongCai/tcm-course-media', '--create-repo', '--self-test'],
   { encoding: 'utf8', env: { ...process.env, GITHUB_TOKEN: 'selftest' } });
-  assert.strictEqual(r.status, 0, `self-test 失败：${(r.stderr || '').slice(-400)}`);
+  assert.strictEqual(r.status, 0,
+    `self-test 失败（status=${r.status}）\n--- stdout 尾 ---\n${(r.stdout || '').slice(-1200)}\n--- stderr 尾 ---\n${(r.stderr || '').slice(-800)}`);
   const out = r.stdout || '';
   assert.match(out, /发布完成/, '没有「发布完成」字样');
   // 附件数不写死：分卷会随教材章数增长，写死 13 就只能等着每天红一次

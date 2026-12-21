@@ -31,7 +31,10 @@ const drugs = () => JSON.parse(fs.readFileSync(DRUGS, 'utf8'));
 
 const QI = ['微寒', '大寒', '大热', '微温', '平', '寒', '热', '温', '凉'];
 
-test('1. 母本指纹', () => {
+// 母本 qhzy-中药学.xlsx 在 E:\textbooks（不入库）：干净检出（CI）上没有 → 这条显式跳过
+const ZY_SRC = base().source.path;
+const ZY_HAS_SRC = fs.existsSync(ZY_SRC);
+test('1. 母本指纹', ZY_HAS_SRC ? {} : { skip: `母本不在原路径（${ZY_SRC}；工作簿不入库）` }, () => {
   const s = base().source;
   assert.strictEqual(s.bytes, 240889);
   assert.strictEqual(s.sha256, '6934bcebc856a70f' + s.sha256.slice(16));

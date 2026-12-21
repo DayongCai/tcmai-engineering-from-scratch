@@ -23,10 +23,12 @@ function sha256(p) {
   return crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 }
 
-test('母本 sha256 与记录一致（教材换版必须重跑 build_jichu_text.py）', () => {
-  const p = doc.source.path;
-  assert.ok(fs.existsSync(p), `母本不存在：${p}`);
-  assert.strictEqual(sha256(p), doc.source.sha256);
+// 母本是本机 E:\textbooks\qhzy-*.xlsx（不入库）：干净检出（CI）上没有 → 这条显式跳过
+const SRC_PATH = doc.source.path;
+const HAS_SRC = fs.existsSync(SRC_PATH);
+test('母本 sha256 与记录一致（教材换版必须重跑 build_jichu_text.py）',
+  HAS_SRC ? {} : { skip: `母本不在本机（${SRC_PATH}；qhzy 工作簿不入库）` }, () => {
+  assert.strictEqual(sha256(SRC_PATH), doc.source.sha256);
 });
 
 test('章 13 · 节 70 · 小节 164 · 段 327 · 45,199 字', () => {
