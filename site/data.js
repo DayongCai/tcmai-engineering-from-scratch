@@ -4724,7 +4724,7 @@ window.TCMAI_DATA = {
             "external": {
               "id": "shangke-dacheng",
               "title": "傷科大成",
-              "sha256": "45a132a17492ca5d6ffa747d9df3095ea65ff07a5ab3cc04b03a760aa645bbb0",
+              "sha256": "0656fbfc5c20d04d77d5ddba14ad679bcc934619cec21f316d83a42002870d5b",
               "role": "appendix-only"
             },
             "extractedAt": "2026-11-21",
@@ -4774,7 +4774,7 @@ window.TCMAI_DATA = {
             "external": {
               "id": "zhenggu-xinfa",
               "title": "醫宗金鑑·正骨心法要旨",
-              "sha256": "24c62475ccfe8e36e88f2120cde98c778482675cfd215cec9768d9dd5e233fc4",
+              "sha256": "d6581b2f716a76d5f7ce892cfe4ce79ebfc49135d3865517fa2c77e9653b292b",
               "role": "appendix-only"
             },
             "extractedAt": "2026-11-21"
@@ -7886,7 +7886,7 @@ window.TCMAI_DATA = {
               "id": "wangzhen-zunjing",
               "title": "望診遵經",
               "url": "https://jicheng.tw/tcm/book/%E6%9C%9B%E8%A8%BA%E9%81%B5%E7%B6%93/index.html",
-              "sha256": "4bfa7129a8f949c4c02fe8d31c158c20363c6113f118cdb3620fce4e1090d2c2",
+              "sha256": "dba339cd9f1efc363ed466de659bdba1e92f0717876426366336f316e780509a",
               "baseText": "北京大學圖書館掃描本",
               "fetchedAt": "2026-10-21",
               "coverage": "古籍可对上的部分；现代内容未覆盖"
@@ -7972,7 +7972,7 @@ window.TCMAI_DATA = {
               "id": "shenshi-yaohan",
               "title": "審視瑤函",
               "url": "https://jicheng.tw/tcm/book/%E5%AF%A9%E8%A6%96%E7%91%A4%E5%87%BD/index.html",
-              "sha256": "b663916b651e9a4fa7039593cd574bf56c861e1352b5d8d12562e89500160413",
+              "sha256": "c4245eebbdc7ae28c41405cd1b9374d44d97eae8ea26f39089c44ecdad48c31c",
               "baseText": "明崇禎十七年刊本（國家圖書館掃描本）",
               "fetchedAt": "2026-10-21",
               "coverage": "古籍可对上的部分；现代内容未覆盖"
@@ -8329,7 +8329,7 @@ window.TCMAI_DATA = {
             "external": {
               "id": "chonglou-yuyao",
               "title": "重樓玉鑰",
-              "sha256": "6d565fbe372d0d29535340302a66926bf016a12f181b334815323ff339400c25",
+              "sha256": "559f85b169f1431eabe40d4b56d41c8164e4acacd5bb295aaa1498e3484a52a4",
               "role": "appendix-only"
             },
             "extractedAt": "2026-11-21",
