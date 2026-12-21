@@ -8095,7 +8095,7 @@ window.TCMAI_DATA = {
             "external": {
               "id": "kouchide-leiyao",
               "title": "口齒類要",
-              "sha256": "db74dbe8fdf885cc",
+              "sha256": "e741ce5f51fe7edc",
               "role": "appendix-only"
             },
             "extractedAt": "2026-10-21",
@@ -8375,7 +8375,7 @@ window.TCMAI_DATA = {
             "external": {
               "id": "waike-xinfa",
               "title": "醫宗金鑑·外科心法要訣",
-              "sha256": "9989a4279eff2b9d",
+              "sha256": "ed913c08f8a228bc",
               "role": "appendix-only"
             },
             "extractedAt": "2026-10-21",
