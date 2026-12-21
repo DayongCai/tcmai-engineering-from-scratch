@@ -213,7 +213,13 @@ test('10. 旁白层：14 章 lesson.json 段数/角色齐 · course.yaml 状态�
     const p = path.join(PLAT, c.slug, 'narration/lesson.json');
     assert.ok(fs.existsSync(p), `${c.slug} 缺 narration/lesson.json`);
     const L = JSON.parse(read(p));
-    assert.ok(L.segmentCount >= 8, `${c.slug} 只有 ${L.segmentCount} 段（<8）`);
+    // 段数门槛按「真内容」定，不按章外的附加节定：五段假旁白（title/motto/problem/roots/disclaimer）
+    // 根本没有 body/boundary，已在下面 ROLES 里被拦；01-xulun 没有「承接上一章」节，实测 7 段
+    // 但正文 body 段 5,588 字（14 章正文旁白 3,710–7,091 字），是正常形态，不许被判成假旁白。
+    assert.ok(L.segmentCount >= 7, `${c.slug} 只有 ${L.segmentCount} 段（<7）`);
+    const bodyChars = L.segments.filter((s) => s.role === 'body')
+      .reduce((a, s) => a + String(s.spoken || '').length, 0);
+    assert.ok(bodyChars >= 1500, `${c.slug} 正文段旁白只有 ${bodyChars} 字（<1,500）`);
     const roles = new Set(L.segments.map((s) => s.role));
     for (const r of ROLES) assert.ok(roles.has(r), `${c.slug} 缺角色 ${r}`);
     const docs = nonWs(docsOf(c.slug));
