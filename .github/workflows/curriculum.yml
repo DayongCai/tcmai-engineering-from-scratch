@@ -386,6 +386,18 @@ jobs:
           node scripts/build_dashboard.js
           node site/pages.js
           node site/build.js
+      - name: 前置派生数据（ICD-11 快照与术语索引 / 证候描述 / 材料解析）
+        # 这些派生数据被 .gitignore 挡在版本库外，但一批套件（test_icd11_terms / test_equivalence /
+        # test_tm1_axes / test_embeddings / test_tcm_api / test_term_alignment / test_literature_names /
+        # test_dsu_descriptions / test_zhenduan_icd / test_zhenduan_coverage / test_video_lessons …）
+        # 直接读它们——不预建就会「本地绿、CI 红」。
+        # icd11_client --ensure：data/icd11 缺就按 standards/icd11/README.md 登记的上游地址取快照
+        # （marcolomele/vectorization-ICD11 的 icd11-25_data_clean.csv，19.4 MB，无需凭据）并建本地库。
+        run: |
+          node scripts/icd11_client.js --ensure
+          node scripts/icd11_terms.js
+          node scripts/build_dsu_descriptions.js
+          node scripts/import_materials.js
       - name: npm test（node tests/run_all.js）
         env:
           TCMAI_NO_MEDIA: '1'

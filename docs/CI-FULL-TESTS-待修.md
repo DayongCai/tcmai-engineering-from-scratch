@@ -14,14 +14,23 @@
 
 ## 27 条失败按类分
 
-### A. 缺派生数据（先在 job 里加构建步骤，预计一条命令解决大半）
+### A. 缺派生数据（**已在 job 里补前置**：icd11_client --ensure → icd11_terms → build_dsu_descriptions → import_materials）
 
 - `test_embeddings`、`test_icd11_terms`、`test_equivalence`、`test_tm1_axes`、`test_tcm_api`、
   `test_dsu_descriptions`、`test_term_alignment`、`test_literature_names`、
   `test_zhenduan_icd`、`test_zhenduan_coverage`、`test_zhenduan_supplements`
 
-  报错：`ENOENT … data/icd11/term-index/meta.json` / `缺 data/icd11/term-index/units.ndjson`
-  → 在 `full-tests` 的「前置生成物」步骤里补 `node scripts/icd11_terms.js`（生成 term-index）。
+  报错：`ENOENT … data/icd11/term-index/meta.json` / `缺 data/icd11/term-index/units.ndjson` /
+  `缺 standards/semtensor/descriptions/dsu-descriptions.json` / `缺 standards/materials/hdnj-yinpin/content.json`
+
+  前置步骤（详见 workflow `full-tests` → 「前置派生数据」）：
+  1. `node scripts/icd11_client.js --ensure` —— data/icd11 缺就按 standards/icd11/README.md 登记的上游
+     地址（marcolomele/vectorization-ICD11 · icd11-25_data_clean.csv · 19.4 MB · 无需凭据）取快照并建本地库
+  2. `node scripts/icd11_terms.js` —— 建 data/icd11/term-index（实测 29 s）
+  3. `node scripts/build_dsu_descriptions.js` —— 建 standards/semtensor/descriptions/dsu-descriptions.json
+  4. `node scripts/import_materials.js` —— 建 standards/materials/*/content.json
+
+  ⚠ 只补 `icd11_terms.js` 是不够的：data/icd11/ 整个目录不入库（WHO 版权），必须先 `--ensure` 取快照。
 
 ### B. 本机路径依赖
 
