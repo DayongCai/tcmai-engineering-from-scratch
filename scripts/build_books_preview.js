@@ -25,6 +25,15 @@ const PDFJS = fs.readFileSync(path.join(ROOT, 'platform', 'vendor', 'pdfjs', 'pd
 const WORKER = fs.readFileSync(path.join(ROOT, 'platform', 'vendor', 'pdfjs', 'pdf.worker.min.js'), 'utf8');
 
 const BUILD = path.join(ROOT, 'textbooks', 'build');
+// 下载地址里的 tag 取发布清单 books-release.json（publish_books_github.py 写），
+// 没发布过时兜底 books-v2 —— 别再把 tag 硬编码成旧的。
+const RELEASE_BASE = (() => {
+  try {
+    const j = JSON.parse(fs.readFileSync(path.join(BUILD, 'books-release.json'), 'utf8'));
+    if (j.downloadBase) return j.downloadBase;
+  } catch (_) { /* 没发布过：用兜底 */ }
+  return 'https://github.com/DayongCai/tcm-course-books/releases/download/books-v2/';
+})();
 const VOLUMES = [
   { file: 'volume-1-sheng.pdf', name: '第一卷 · 生', sub: '中医基础与临床主干' },
   { file: 'volume-2-zhang.pdf', name: '第二卷 · 长', sub: '内科、方药与辨证' },
@@ -140,7 +149,7 @@ ${PDFJS}
   pdfjsLib.GlobalWorkerOptions.workerSrc = workerSrc;
 
   var VOLUMES = ${JSON.stringify(VOLUMES)};
-  var RELEASE = 'https://github.com/DayongCai/tcm-course-books/releases/download/books-v1/';
+  var RELEASE = ${JSON.stringify(RELEASE_BASE)};
   var MIRROR = 'https://ghfast.top/' + RELEASE;
 
   var cv = document.getElementById('cv');
