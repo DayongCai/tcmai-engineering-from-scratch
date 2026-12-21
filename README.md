@@ -8,7 +8,7 @@
 </p>
 
 <!-- COUNTS:START (由 scripts/build_catalog.js 生成 — 请勿手工编辑) -->
-**9** 院系 &nbsp;·&nbsp; **189** 学科 &nbsp;·&nbsp; **2173** 章节 &nbsp;·&nbsp; **11547** 学时 &nbsp;·&nbsp; 已建 **2173** 章 &nbsp;·&nbsp; 视频 **0** / 教材章节 **2032**
+**9** 院系 &nbsp;·&nbsp; **189** 学科 &nbsp;·&nbsp; **2173** 章节 &nbsp;·&nbsp; **11547** 学时 &nbsp;·&nbsp; 已建 **2173** 章 &nbsp;·&nbsp; 视频 **2173** / 教材章节 **2032**
 <!-- COUNTS:END -->
 
 <p align="center">
@@ -337,7 +337,7 @@ node manuals/<slug>/capture.js --write      # 重出某本手册的命令块
 | 上游 | 本项目继承 | 本项目改造 |
 |------|-----------|-----------|
 | [ai-engineering-from-scratch](https://aiengineeringfromscratch.com/) | phase→lesson 结构、章节契约、静态站点 + CI 重建、learning-paths、glossary、Build It / Use It 双段 | 领域从 AI 换成中医药；进度轴从"20 phase 线性"换成"8 院系 × 10 学期"；新增教材交付轨道 |
-| [医圣成长 · tcm-textbooks](E:/医圣成长/tcm-textbooks) | 双根因共振模型、MOTTO/PROBLEM/CONCEPT/BUILD IT/USE IT/SHIP IT 章节骨架、生长壮老已五阶段、中医↔AI 桥梁表 | 从 22 课扩展到 120 学科 × 1086 章节；新增视频平台与教材出版两条交付线 |
+| 医圣成长 · tcm-textbooks（本机工作区 `E:/医圣成长/tcm-textbooks`，不入库） | 双根因共振模型、MOTTO/PROBLEM/CONCEPT/BUILD IT/USE IT/SHIP IT 章节骨架、生长壮老已五阶段、中医↔AI 桥梁表 | 从 22 课扩展到 120 学科 × 1086 章节；新增视频平台与教材出版两条交付线 |
 
 ---
 

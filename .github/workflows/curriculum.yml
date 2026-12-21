@@ -370,7 +370,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          # 全量套件要 node:sqlite（scripts/lib_fts5.js 的 FTS5 虚拟表；icd11_terms / embeddings 都要它），
+          # 内置模块要求 Node ≥ 22.5 —— 其它 job 用 20 没关系，这个 job 必须是 22+。
+          node-version: '22'
       - name: 工具链（个别套件要 ffprobe 读时长）
         run: |
           if ! command -v ffmpeg >/dev/null 2>&1 || ! command -v ffprobe >/dev/null 2>&1; then
@@ -386,6 +388,21 @@ jobs:
           node scripts/build_dashboard.js
           node site/pages.js
           node site/build.js
+      - name: 前置派生数据（ICD-11 快照与术语索引 / 证候描述 / 材料解析）
+        # 这些派生数据被 .gitignore 挡在版本库外，但一批套件（test_icd11_terms / test_equivalence /
+        # test_tm1_axes / test_embeddings / test_tcm_api / test_term_alignment / test_literature_names /
+        # test_dsu_descriptions / test_zhenduan_icd / test_zhenduan_coverage / test_video_lessons …）
+        # 直接读它们——不预建就会「本地绿、CI 红」。
+        # icd11_client --ensure：data/icd11 缺就按 standards/icd11/README.md 登记的上游地址取快照
+        # （marcolomele/vectorization-ICD11 的 icd11-25_data_clean.csv，19.4 MB，无需凭据）并建本地库。
+        # import_materials.js 默认读 J:/Users/user/Desktop 的原始 xlsx（CI 上没有，会把 registry 覆写成 0 份）；
+        # 加 --from-sources 后改从仓库内 standards/materials/<slug>/sources/ 读，产物逐字节同仓（本机实测
+        # 重跑后 git status 无变化）→ 可以安全放 CI，建出 13 份 content.json（hdnj-yinpin 等）。
+        run: |
+          node scripts/icd11_client.js --ensure
+          node scripts/icd11_terms.js
+          node scripts/build_dsu_descriptions.js
+          node scripts/import_materials.js --from-sources
       - name: npm test（node tests/run_all.js）
         env:
           TCMAI_NO_MEDIA: '1'

@@ -30,12 +30,24 @@ const RATE = 4.6;
 
 let pass = 0;
 let fail = 0;
+let skipN = 0;
 const reds = [];
 const ok = (n) => { pass++; console.log('  ✅ ' + n); };
 const no = (n, why) => { fail++; reds.push(n + ' — ' + why); console.log('  ❌ ' + n + ' — ' + why); };
+const sk = (n, why) => { skipN++; console.log('  ⏭ ' + n + ' — 跳过：' + why); };
 
 const chapters = JSON.parse(fs.readFileSync(
   path.join(ROOT, 'departments/09-jichu/11-bingli-shengli-xue/chapters.json'), 'utf8')).chapters;
+
+// 配音（narration/audio/*.mp3）与成片（video/*.mp4）都被 .gitignore 挡在仓库外：
+// 干净检出（CI）上没有它们。有媒体的断言（诚实字段 / yaml 状态 / 配音字幕 / 成片）
+// 在无媒体时显式跳过——不假装通过，也不把「本机才有媒体」当成内容缺陷。
+// TCMAI_NO_MEDIA=1 可在本机强制走跳过分支（CI job 里已设）。
+const NO_MEDIA = process.env.TCMAI_NO_MEDIA === '1';
+const HAS_AUDIO = !NO_MEDIA && chapters.some((c) => fs.existsSync(path.join(COURSE, c.slug, 'narration', 'audio')));
+const HAS_VIDEO = !NO_MEDIA && chapters.some((c) => fs.existsSync(path.join(COURSE, c.slug, 'video', 'lesson.mp4')));
+const WHY_AUDIO = '本机无 narration/audio/*.mp3（配音产物不入库）';
+const WHY_VIDEO = '本机无 video/lesson.mp4（成片不入库；TCMAI_NO_MEDIA=1 也会走到这里）';
 
 // ── 1. 段数与角色 ────────────────────────────────────────────────────
 const missing = [];
@@ -97,8 +109,9 @@ for (const c of chapters) {
 if (drift.length) no('估算时长自洽', `${drift.length} 处，如 ${drift[0]}`);
 else ok(`估算：每段按 ${RATE} 字/秒可复算，段和 = 总时长`);
 
-// ── 4. 诚实字段 ────────────────────────────────────────────────────
-{
+// ── 4. 诚实字段 ────────────────────────────────────────────────
+if (!HAS_AUDIO) sk('诚实字段（有实测时长就必须有音频 / 没音频不许写实测）', WHY_AUDIO);
+else {
   const bad = [];
   for (const c of chapters) {
     const p = path.join(COURSE, c.slug, 'narration/lesson.json');
@@ -124,7 +137,8 @@ else ok(`估算：每段按 ${RATE} 字/秒可复算，段和 = 总时长`);
 }
 
 // ── 5. course.yaml 与旁白一致 ──────────────────────────────────────
-{
+if (!HAS_VIDEO) sk('course.yaml 状态与磁盘一致（rendered 需 video/lesson.mp4）', WHY_VIDEO);
+else {
   const txt = fs.readFileSync(YAML, 'utf8');
   const entries = [];
   let cur = null;
@@ -191,7 +205,8 @@ else ok(`估算：每段按 ${RATE} 字/秒可复算，段和 = 总时长`);
 // ── 7. 配音与字幕：时长是实测值，字幕条数与段数对齐 ────────────
 // 这一层最容易自欺：把估算值抄进 audioMeasuredSeconds 也"有数"。
 // 所以核三件事：音频文件数与段数相等、字段时间轴不超过实测时长、字幕条数 = 段数。
-{
+if (!HAS_AUDIO) sk('配音与字幕（音频数 = 段数 · 时间轴不越界 · 字幕条数对齐）', WHY_AUDIO);
+else {
   const bad = [];
   let totalAudio = 0;
   let totalCues = 0;
@@ -249,7 +264,8 @@ else ok(`估算：每段按 ${RATE} 字/秒可复算，段和 = 总时长`);
 // ── 9. 成片：时长必须等于实测配音，且有字幕轨 ──────────────────
 // 时长不等于配音 = 中间被裁（本仓踩过：concat demuxer 对单帧图片不认 duration，
 // 整段只显示第一张，成片比配音短 28%，而日志仍写"成功"）。
-{
+if (!HAS_VIDEO) sk('成片：时长等于实测配音 · 带字幕轨', WHY_VIDEO);
+else {
   const bad = [];
   let n = 0;
   let totalSec = 0;
@@ -274,6 +290,6 @@ else ok(`估算：每段按 ${RATE} 字/秒可复算，段和 = 总时长`);
   else ok(name);
 }
 
-console.log(`\n# pass ${pass}\n# fail ${fail}`);
+console.log(`\n# pass ${pass}\n# fail ${fail}${skipN ? `\n# skip ${skipN}` : ''}`);
 if (reds.length) for (const r of reds) console.log('  RED ' + r);
 process.exit(fail ? 1 : 0);

@@ -40,6 +40,9 @@ const ROOT = path.resolve(__dirname, '..');
 const DESKTOP = 'J:/Users/user/Desktop';
 const OUTROOT = path.join(ROOT, 'standards', 'materials');
 const CHECK_ONLY = process.argv.includes('--check');
+// --from-sources：从仓库内 standards/materials/<slug>/sources/ 取源（CI 上/换机后重建 content.json 用）；
+// 默认仍是本机桌面（一次性导入的原始出处）。
+const FROM_SOURCES = process.argv.includes('--from-sources');
 const onlyIdx = process.argv.indexOf('--only');
 const ONLY = onlyIdx >= 0 ? process.argv[onlyIdx + 1] : null;
 
@@ -306,18 +309,19 @@ const problems = [];
 
 for (const spec of REGISTRY) {
   if (ONLY && spec.slug !== ONLY) continue;
-  const src = path.join(DESKTOP, spec.file);
+  const base = FROM_SOURCES ? path.join(OUTROOT, spec.slug, 'sources') : DESKTOP;
+  const src = path.join(base, spec.file);
   if (!fs.existsSync(src)) {
     // 允许用 altFile 兜底（同名两份时取其一）
-    const alt = spec.altFile ? path.join(DESKTOP, spec.altFile) : null;
+    const alt = spec.altFile ? path.join(base, spec.altFile) : null;
     if (alt && fs.existsSync(alt)) { spec.__used = spec.altFile; }
-    else { problems.push(`${spec.file}: 源文件不存在`); continue; }
+    else { problems.push(`${spec.file}: 源文件不存在（${base}）`); continue; }
   }
   const usedFile = spec.__used || spec.file;
-  const buf = fs.readFileSync(path.join(DESKTOP, usedFile));
+  const buf = fs.readFileSync(path.join(base, usedFile));
   // docx 不是工作簿：走 OOXML 读取器，把「块」当成它的分节
   if (spec.body.shape === 'docx') {
-    const d = readDocx(path.join(DESKTOP, usedFile));
+    const d = readDocx(path.join(base, usedFile));
     results.push({
       slug: spec.slug, file: usedFile, title: spec.title, note: spec.note,
       sha256: sha256(buf), bytes: buf.length,
@@ -329,7 +333,7 @@ for (const spec of REGISTRY) {
     });
     continue;
   }
-  const wb = readWorkbook(path.join(DESKTOP, usedFile));
+  const wb = readWorkbook(path.join(base, usedFile));
 
   const tocSheet = spec.toc.sheet ? wb.sheets.find((s) => s.name === spec.toc.sheet) : null;
   if (spec.toc.sheet && !tocSheet) { problems.push(`${usedFile}: 找不到目录表 ${spec.toc.sheet}`); continue; }
@@ -420,8 +424,8 @@ for (const r of results) {
   const dir = path.join(OUTROOT, r.slug);
   fs.mkdirSync(path.join(dir, 'sources'), { recursive: true });
 
-  // 源数据原样入库
-  fs.copyFileSync(path.join(DESKTOP, r.file), path.join(dir, 'sources', r.file));
+  // 源数据原样入库（--from-sources 时源就在 sources/，不用再拷）
+  if (!FROM_SOURCES) fs.copyFileSync(path.join(DESKTOP, r.file), path.join(dir, 'sources', r.file));
 
   // content.json
   fs.writeFileSync(path.join(dir, 'content.json'), `${JSON.stringify({
