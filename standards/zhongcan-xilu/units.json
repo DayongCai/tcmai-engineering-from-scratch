@@ -1,7 +1,7 @@
 {
  "source": {
   "file": "standards/zhongcan-xilu/底本.json",
-  "sha256": "85cd113f7d15205904964304203a5f045ca0e892b2a83c1c966c460ff01c86de",
+  "sha256": "d5f7784c1d9c5bdd2f45956057c12da4e53e3daa13086049fb17a8b14e35a2c8",
   "script": "scripts/build_zhongcan_xilu_text.py",
   "label": "外源·文字化本",
   "provider": "jicheng",

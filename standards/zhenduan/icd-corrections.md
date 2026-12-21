@@ -1,6 +1,6 @@
 # 中医诊断学 · ICD-11 病码更正建议
 
-> 生成 2026-10-28 · 依据 `standards/zhenduan/icd-align.json`（`9f1dafaa83d0`）· 镜像 `definitions-en.json` 2394 条
+> 生成 2026-10-28 · 依据 `standards/zhenduan/icd-align.json`（`eec20fd44aa6`）· 镜像 `definitions-en.json` 2394 条
 
 ## 一、要改多少格
 
