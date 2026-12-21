@@ -353,7 +353,8 @@ function build() {
     meta: {
       rule: 'Traditional Medicine disorder and pattern are named after the body structures, '
         + 'causal explanations, properties and severity (ICD-11 Reference Guide §3.2.26, PDF p.331)',
-      source: { zhNames: path.relative(ROOT, ZH_NAMES) },
+      // 用 POSIX 分隔符：Windows 上 path.relative 出的是反斜杠，会让 --check/确定性测试在 Linux CI 上逐字节失败
+      source: { zhNames: path.relative(ROOT, ZH_NAMES).split(path.sep).join('/') },
       policy: '英文种子人工列，只保留官方题名里 ≥1 次的项（零次进 dropped）；'
         + '轴序由 ≥2 轴的题名两两计先后；中文构件只收**官方 zh/en 对里读得出来**的（每条带码），'
         + '官方 472 条里没有的构件（内停/失养/浸淫/互结/晶珠混浊）不补 —— 没有出处就不造',
