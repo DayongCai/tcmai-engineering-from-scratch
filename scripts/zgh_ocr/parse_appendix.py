@@ -160,6 +160,10 @@ def jdump(obj):
 
 def main():
     check = "--check" in sys.argv
+    if check and (not os.path.isdir(OCR) or not os.listdir(OCR)):
+        # 干净 clone 没有 scratch/zgh_ocr/ocr（OCR 原页缓存不入库，见 QUICKSTART §4）→ 显式 SKIP
+        print("SKIP 附录表：OCR 原页缓存不在（scratch/zgh_ocr/ocr）")
+        return 0
     pages = load_pages()
     p_a2 = find_pages(pages, "附录二")
     p_a1 = find_pages(pages, "附录一")

@@ -6,7 +6,7 @@
   "license": "MIT",
   "type": "commonjs",
   "engines": {
-    "node": ">=20"
+    "node": ">=22.5"
   },
   "scripts": {
     "build": "node scripts/build_catalog.js && node scripts/build_roadmap.js && node scripts/build_doc_indexes.js && node scripts/build_outputs_index.js && node scripts/build_books_data.js && node site/pages.js && node site/build.js",

@@ -240,6 +240,11 @@ function renderMd(ledger) {
 // ── 门 ──────────────────────────────────────────────────────
 function check(ledger) {
   const problems = [];
+  if (process.env.TCMAI_NO_MEDIA === '1') {
+    console.log('═══ [tcmP] 成片台账校核 ═══\n');
+    console.log('  SKIP: TCMAI_NO_MEDIA=1 —— 这台机器不跑成片校验（跳过，不是通过）');
+    return problems;
+  }
   const withArtifacts = ledger.courses.filter((c) => c.rendered + c.partial > 0);
   console.log('═══ [tcmP] 成片台账校核 ═══\n');
   console.log(`  课程 ${ledger.courses.length} · 章 ${ledger.totals.chapters} · rendered ${ledger.totals.rendered} · partial ${ledger.totals.partial} · missing ${ledger.totals.missing}`);

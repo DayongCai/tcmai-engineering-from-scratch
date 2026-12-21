@@ -43,7 +43,7 @@ const ALLOW = new Set([
   '.gitattributes', '.github-token.example', '.gitignore', '.github',
   'LICENSE', 'README.md', 'CONTRIBUTING.md', 'CHANGELOG.md', 'FORKING.md',
   'OPENVIKING.md', 'ROADMAP.md', 'PORTING.md', 'ARCHITECTURE.md', 'VIDEO-LESSONS.md',
-  'package.json', '补源约定.md',
+  'package.json', 'requirements.txt', '补源约定.md',
   // 手写源（不是生成物：curriculum.json 是单一事实来源，另两份渲染各自的 md）
   'curriculum.json', 'architecture.json', 'porting-map.json',
   // 生成物统一落点（内容见下面的 DIST_ALLOW）

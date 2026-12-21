@@ -269,7 +269,11 @@ if (MODE_CHECK) {
         console.error(`✗ ${sub.dept}/${sub.slug} 第 1 章标题不一致（期望「${want}」）`);
         bad += 1;
       }
-      const allBody = existing.map((x) => fs.readFileSync(path.join(abs(dir), x), 'utf8')).join('\n');
+      // 指纹不止在章文件：判断层改写过的书把 sha 指纹写在 00-前言.md（renderPreface）里，
+      // 只看 ^NN-第N章.* 会误报「章首缺指纹」（03/05 两门实测）。两处都认。
+      const allBody = existing.concat(['00-前言.md'])
+        .filter((x) => fs.existsSync(path.join(abs(dir), x)))
+        .map((x) => fs.readFileSync(path.join(abs(dir), x), 'utf8')).join('\n');
       if (!allBody.includes(plan.reg.sha256.slice(0, 16))) {
         console.error(`✗ ${sub.dept}/${sub.slug} 章首缺 sha256 指纹`);
         bad += 1;
