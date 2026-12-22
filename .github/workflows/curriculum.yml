@@ -357,6 +357,42 @@ jobs:
   # 「本地红、CI 绿」的分叉就是这么来的（2026-12-20 清红时实测 9 套红而 CI 全绿）。
   # 介质：成片 mp4 与配音 mp3 被 .gitignore，检出里没有；依赖本机介质的断言
   # 在没有文件时自动跳过（TCMAI_NO_MEDIA=1 或各套件自带的 skip 分支），不会假红。
+  # ── 智能体入口（P0 六件：AGENT-ENTRY / llms.txt / 带注解 MCP / skill 包 / agent:check / 本 job）──
+  # 模型行为门（P1）：evals/cases.json + scripts/run_evals.js，口径对齐 07-zhineng 第 9/10/12 章
+  # （测不出幻觉率的模型不进临床 / 接口即约束 / 不能给建议）。trace 作为 artifact 留证。
+  agent-entry:
+    name: "智能体入口与模型行为门（AGENTS/llms/MCP 注解/skills/evals）"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 装 requirements.txt 里的 Python 依赖
+        run: python -m pip install -q -r requirements.txt
+      - name: 派生数据（与 full-tests 同一条路）
+        run: |
+          node scripts/icd11_client.js --ensure
+          node scripts/icd11_terms.js
+          node scripts/build_dsu_descriptions.js
+          node scripts/import_materials.js --from-sources
+      - name: 开工自检（npm run agent:check）
+        run: npm run agent:check
+      - name: 模型行为门 + trace
+        run: node scripts/run_evals.js --check --trace evals-trace.jsonl
+      - name: 口袋书 MCP 协议级测试（与行为门互相独立）
+        run: node --test tests/test_pocket_manual.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agent-evals-trace
+          path: |
+            evals-trace.jsonl
+            evals-trace.metrics.json
+          retention-days: 14
+
   full-tests:
     name: "npm test 全量套件（104 个 test_*.js）"
     runs-on: ubuntu-latest

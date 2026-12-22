@@ -20,6 +20,22 @@
 `symptom_triage` 的分工写死在数据里：**危象词只做安全分流，不参与辨证计分，宁可误报**。
 命中「晕倒 / 不省人事 / 冷汗淋漓」这类词时，服务返回「先立即就医」，不给辨证结论。
 
+## 带注解 + 回执契约（2026-12-22 起）
+
+六件工具的 `tools/list` 都带 MCP `annotations`：`title` 中文名、`readOnlyHint: true`、`destructiveHint: false`、`idempotentHint: true`、`openWorldHint: false`——
+客户端据此知道「这个服务只读、可幂等重试、不访问外网」，可以放心自动调用（《07-zhineng · 10-llm-yu-zhongyi-zhinengti》第 10 章「接口即约束」的做法）。
+
+`tools/call` 的回执统一带状态码：
+
+```jsonc
+// 成功
+{ "ok": true, "source": "standards/zhenghou/证候库.json", "hits": [ … ], "query": "气滞血瘀" }
+// 失败（未收录 / 未找到 / 参数为空）—— 这就是拒答，不要换个近义名再试
+{ "ok": false, "reason": "证候库未收「…」（共 132 证）", "hint": "检查参数是否来自仓内枚举…", "error": "证候库未收「…」（共 132 证）" }
+```
+
+原字段（`hits` / `total` / `error` …）全部保留，不破现有调用方。行为门（拒答 / 幂等 / 上限 / 安全分流 / 注解）的 11 条用例见 [evals/README.md](../../evals/README.md)，跑 `npm run agent:evals`。
+
 ## 挂载
 
 ```jsonc

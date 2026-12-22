@@ -1,0 +1,41 @@
+# tcmai-engineering-from-scratch
+
+> 《中医药 · 从零工程》—— 9 院系 / 189 学科 / 2,173 章课程 + 189 门教材 + 视频平台（tcmP）。
+> 零 npm 依赖；`npm run check` 117 步全绿、`npm test` 106 套件全绿是硬门槛。
+> 给 coding agent / LLM：先读本页，再按「入口」顺序读文件；不要先翻全库。
+
+## 入口（按顺序读）
+
+- [docs/AGENT-ENTRY.md](docs/AGENT-ENTRY.md)：规范入口 —— 5 分钟开工命令、硬规则、地图、智能体一等公民入口表
+- [docs/QUICKSTART.md](docs/QUICKSTART.md)：环境（Node ≥22.5 / Python ≥3.12）、派生数据四步、`TCMAI_NO_MEDIA=1` 逐条行为
+- [FORKING.md](FORKING.md)：改造流程与「生成物不手改 / 只走生成器槽位」的口径
+- [mcp/pocket-manual/README.md](mcp/pocket-manual/README.md)：带注解 MCP（六件只读工具：手册检索/整章/课图/证候/方名/主诉安全分流）
+- [skills/README.md](skills/README.md)：skill 包（Agent Skills 格式）
+- [evals/README.md](evals/README.md)：模型行为门 —— `evals/cases.json` + `scripts/run_evals.js`（passRate / hallucinationRate / traces）
+
+## 数据与结构
+
+- [README.md](README.md)：总览、数字、站点
+- [ARCHITECTURE.md](ARCHITECTURE.md)：分层与目录
+- [ROADMAP.md](ROADMAP.md)：路线与现状
+- [manuals/README.md](manuals/README.md)：工程手册（gates-101 / textbook-standards-101 / chapter-contract-101）
+- [platform/README.md](platform/README.md)：视频平台（tcmP）管线与发版
+
+## 给智能体的正文本体（本仓教材写的「智能体」是什么）
+
+- [07-zhineng · 10-llm-yu-zhongyi-zhinengti 第 10 章](departments/07-zhineng/10-llm-yu-zhongyi-zhinengti/chapters/10-llm10/docs/zh.md)：智能体是四拍循环（观察→计划→调用→校验）；接口即约束
+- [第 9 章](departments/07-zhineng/10-llm-yu-zhongyi-zhinengti/chapters/09-llm9/docs/zh.md)：测不出幻觉率的模型，不该进临床流程
+- [第 12 章](departments/07-zhineng/10-llm-yu-zhongyi-zhinengti/chapters/12-llm12/docs/zh.md)：模型可以生成建议，但不能承担责任
+
+## 常用命令
+
+- `npm run agent:check` —— 一条命令开工自检（环境 / 入口文件 / 派生数据 / MCP 自检）
+- `npm run agent:evals` —— 模型行为门（11 条用例，幻觉率上限 0）
+- `npm test` / `node tests/run_all.js` —— 106 个测试套件
+- `npm run check` —— 117 步全量门（无本机媒体时加 `TCMAI_NO_MEDIA=1`）
+- `node scripts/verify_dept_uploads.js --all` —— 全量对账 media-v1 的 580 个发布附件（需 `.github-token`）
+
+## 站点
+
+- https://dayongcai.github.io/tcmai-engineering-from-scratch/ （Pages，`pages.yml` 发布）
+- https://dayongcai.github.io/tcm-course-books/ （五卷教材在线预览）

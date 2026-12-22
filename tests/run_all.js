@@ -125,6 +125,7 @@ const SUITES = [
   { file: 'test_textbooks_source.js', desc: '学科种子稿 → [textbooks]（100 份账本齐全 / 逐章可复算 / 章文件与账本一一对应 / conflict 不越权且正文保全）' },
   { file: 'test_content_review.js', desc: '人机闭环：内容复核清单', advisory: true },
   { file: 'assert_disclaimers.js', desc: '[tcmP] 每集讲稿必须带末位免责声明卡' },
+  { file: 'test_agent_evals.js', desc: '模型行为门（evals/traces：pocket-manual 六件工具对齐 07-zhineng 智能体本体）' },
 ];
 
 console.log('═══ tcmai-engineering-from-scratch · 测试 ═══');

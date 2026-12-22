@@ -40,7 +40,7 @@ node scripts/import_materials.js --from-sources   # 从仓库内 standards/mater
 
 这四步是幂等的；已经生成过再跑也安全（`--from-sources` 已实测重跑后 `git status` 无变化）。
 
-## 3. 跑测试（`tests/run_all.js` 跑 105 个套件，~10 分钟）
+## 3. 跑测试（`tests/run_all.js` 跑 106 个套件，~10 分钟）
 
 ```bash
 node tests/run_all.js      # 等价于 npm test；逐套件一行，失败时打印 not ok 明细
@@ -102,7 +102,7 @@ TCMAI_NO_MEDIA=1 npm run check
 | `platform/` | tcmP 视频平台（`courses/` 讲稿与幻灯片、`pipeline/` 六段管线、`release-bundle.json`） |
 | `site/` | 静态站点生成物（`node site/build.js` 重出） |
 | `scripts/` | 生成器 / 校验器（`*:check` 都在 `package.json`） |
-| `tests/` | 105 个 `test_*.js`（`tests/run_all.js` 统一跑） |
+| `tests/` | 106 个 `test_*.js`（`tests/run_all.js` 统一跑） |
 | `dist/`、`data/` | 看板 / 目录（生成物，入库）；`data/icd11/` 与 `…/content.json` 等不入库 |
 
 ## 7. 想再省事的作弊码
@@ -121,3 +121,14 @@ node scripts/build_content_board.js --check
 # 全量对账 media-v1 的 580 个发布附件（逐卷 size + sha256 digest；需要 .github-token）
 node scripts/verify_dept_uploads.js --all
 ```
+
+## 8. 给 coding agent 的入口（5 分钟正确开工）
+
+| 入口 | 一句话 |
+|---|---|
+| [AGENT-ENTRY.md](AGENT-ENTRY.md) | 规范入口（硬规则 + 地图 + 智能体一等公民入口表） |
+| [../llms.txt](../llms.txt) | 机器可读发现索引 |
+| `npm run agent:check` | 一条命令开工自检（运行时 / 入口文件 / 派生数据 / MCP 自检） |
+| `npm run agent:evals` | 模型行为门（11 条用例，幻觉率上限 0，产物可加 `--trace`） |
+| [../skills/README.md](../skills/README.md) | skill 包（Agent Skills 格式：`skills/tcmai-*`） |
+| [../evals/README.md](../evals/README.md) | 行为门口径（对齐 07-zhineng 第 9/10/12 章）与 traces 格式 |
