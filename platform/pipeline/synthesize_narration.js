@@ -219,16 +219,25 @@ for (const ch of chapters) {
     });
     // 讲稿变了而音频没变，是最难发现的一类错：文件名相同、时长不同，
     // 成片会把旧内容的配音剪到新画面的时间轴上。用旁注文件记「这段音频是为哪版文字合成的」，
-    // 文字哈希对不上就重合成；没有旁注（旧产物）按老规矩跳过，但顺手补写旁注，
-    // 让下一次改动一定能被发现。
+    // 文字哈希对不上就重合成。
+    //
+    // 2026-12-22 纠偏（W2 根因）：旧产物**没有旁注**时，老规则是「跳过并顺手补写旁注」——
+    // 等于把「不知道哪版文字合成的旧音频」冒充成「为当前文字合成」，之后永远不再重合成。
+    // 实测全库 2,173 章里 937 章口播速度 >8 字/秒（正常 3–6），即音频是旧稿的、文字是新的。
+    // 现在：无旁注 = 来源不明 = 视为过期待重合成，绝不补写新旁注来「洗白」旧音频。
     const segText = seg.spoken || seg.text || '';
     const stampPath = path.join(audioDir, `${nnn}.txt.sha1`);
     const stamp = crypto.createHash('sha1').update(segText).digest('hex');
     let stampStale = false;
-    if (existingOk && fs.existsSync(stampPath)) {
-      try { stampStale = fs.readFileSync(stampPath, 'utf8').trim() !== stamp; } catch { stampStale = false; }
+    if (existingOk) {
+      if (!fs.existsSync(stampPath)) {
+        stampStale = true;
+        console.log(`     ↻ 第 ${seg.n} 段旧音频无旁注（来源不明），作废重合成`);
+      } else {
+        try { stampStale = fs.readFileSync(stampPath, 'utf8').trim() !== stamp; } catch { stampStale = false; }
+      }
     }
-    if (stampStale) console.log(`     ↻ 第 ${seg.n} 段文字已变，旧音频作废重合成`);
+    if (stampStale && fs.existsSync(stampPath)) console.log(`     ↻ 第 ${seg.n} 段文字已变，旧音频作废重合成`);
 
     if (!force && existingOk && !stampStale) {
       // 跳过不等于不计时：只累加新合成的秒数会让总时长归零（重跑一次就把实测值冲成 0）。
@@ -238,7 +247,6 @@ for (const ch of chapters) {
       if (Number.isFinite(dur)) chapterSec += dur;
       seg.audio = path.basename(existing);
       seg.audioSeconds = Number.isFinite(dur) ? Number(dur.toFixed(2)) : seg.audioSeconds ?? null;
-      if (!fs.existsSync(stampPath)) fs.writeFileSync(stampPath, stamp + String.fromCharCode(10));
       skipped += 1;
       continue;
     }
@@ -247,12 +255,16 @@ for (const ch of chapters) {
     const text = seg.spoken || seg.text;
     if (!seg.spoken) console.log(`     ⚠ 第 ${seg.n} 段无 spoken 字段（旧版讲稿），用 text 合成`);
 
-    // edge-tts 偶发「exit 0 但 0 字节」（远端断开）：同一次跑里就地重试一次，
-    // 否则整册批量会卡在某一段，人得手动删文件重跑（05-qi-xue-jin-ye 就是这么卡的）。
-    let ok = backend.kind === 'edge' ? synthEdge(text, mp3) : synthSapi(text, wav);
-    if (!ok) {
-      console.log(`     ↻ 第 ${seg.n} 段首次失败，重试一次`);
+    // edge-tts 偶发「exit 0 但 0 字节」或 NoAudioReceived（远端断开/限流）：同一次跑里就地重试，
+    // 2026-12-22 从「重试一次」提到「最多 3 次、间隔 3 s」——实测 937 章批量时首段 title 两连失败
+    // 会把整章判成失败（旧逻辑只重试 1 次），而整章只是 1 段没出声。
+    let ok = false;
+    for (let attempt = 1; attempt <= 3 && !ok; attempt += 1) {
       ok = backend.kind === 'edge' ? synthEdge(text, mp3) : synthSapi(text, wav);
+      if (!ok) {
+        console.log(`     ↻ 第 ${seg.n} 段第 ${attempt} 次失败${attempt < 3 ? '，3 s 后重试' : ''}`);
+        if (attempt < 3) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 3000);
+      }
     }
     if (!ok) {
       console.error(`     ✗ 第 ${seg.n} 段合成失败`);
