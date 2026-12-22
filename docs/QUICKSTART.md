@@ -126,7 +126,7 @@ node scripts/verify_dept_uploads.js --all
 
 | 入口 | 一句话 |
 |---|---|
-| [AGENT-ENTRY.md](AGENT-ENTRY.md) | 规范入口（硬规则 + 地图 + 智能体一等公民入口表） |
+| [../AGENTS.md](../AGENTS.md) | 规范入口（标准名；同文详细版 [AGENT-ENTRY.md](AGENT-ENTRY.md)） |
 | [../llms.txt](../llms.txt) | 机器可读发现索引 |
 | `npm run agent:check` | 一条命令开工自检（运行时 / 入口文件 / 派生数据 / MCP 自检） |
 | `npm run agent:evals` | 模型行为门（11 条用例，幻觉率上限 0，产物可加 `--trace`） |
