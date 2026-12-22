@@ -6,7 +6,8 @@
 
 ## 入口（按顺序读）
 
-- [docs/AGENT-ENTRY.md](docs/AGENT-ENTRY.md)：规范入口 —— 5 分钟开工命令、硬规则、地图、智能体一等公民入口表
+- [AGENTS.md](AGENTS.md)：规范入口（标准名）—— 5 分钟开工命令、硬规则、地图、智能体一等公民入口表
+- [docs/AGENT-ENTRY.md](docs/AGENT-ENTRY.md)：同一份入口的详细版（保留旧链接）
 - [docs/QUICKSTART.md](docs/QUICKSTART.md)：环境（Node ≥22.5 / Python ≥3.12）、派生数据四步、`TCMAI_NO_MEDIA=1` 逐条行为
 - [FORKING.md](FORKING.md)：改造流程与「生成物不手改 / 只走生成器槽位」的口径
 - [mcp/pocket-manual/README.md](mcp/pocket-manual/README.md)：带注解 MCP（六件只读工具：手册检索/整章/课图/证候/方名/主诉安全分流）

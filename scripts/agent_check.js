@@ -60,7 +60,8 @@ if (!py) {
 
 // ── 2. 入口文件 ──
 const ENTRY = [
-  ['docs/AGENT-ENTRY.md', '规范入口（智能体）'],
+  ['AGENTS.md', '规范入口（智能体 · 标准名）'],
+  ['docs/AGENT-ENTRY.md', '规范入口（详细版）'],
   ['llms.txt', '机器可读发现索引'],
   ['docs/QUICKSTART.md', '环境与 117 步说明'],
   ['requirements.txt', 'Python 依赖表'],

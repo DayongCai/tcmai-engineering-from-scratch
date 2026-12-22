@@ -4,8 +4,7 @@
 > 本仓的正文自己写着「智能体是什么」（`departments/07-zhineng/10-llm-yu-zhongyi-zhinengti/chapters/10-llm10/docs/zh.md`：
 > 观察→计划→调用→校验的四拍循环、接口即约束），这份入口就按那套本体写：先验证，再动手。
 >
-> **为什么文件名不是 `AGENTS.md`**：那个名字被本机工具的保护策略挡住（需要用户显式批准才能写）。
-> 如果你用的 agent 只认 `AGENTS.md`，把本文件复制/链接成该名即可（或让维护者批一次写入）。
+> 标准入口名 `AGENTS.md` 已在仓库根目录（用户批准后落盘，内容与本文一致）；本文件是最初落点，保留以免旧链接失效。
 
 ## 1. 五分钟开工
 
@@ -52,7 +51,7 @@ npm run check                                      # 117 步全量门（无本�
 
 | 入口 | 是什么 | 怎么用 |
 |---|---|---|
-| 本文件（`docs/AGENT-ENTRY.md`） | 规范入口（`AGENTS.md` 受保护未落地，见文件头说明） | 先读它 |
+| [AGENTS.md](../AGENTS.md)（同文详细版：本文件 `docs/AGENT-ENTRY.md`） | 规范入口 | 先读它 |
 | [llms.txt](../llms.txt) | 机器可读发现索引（哪些文件最值得先读） | 模型/agent 抓取根路径 |
 | [mcp/pocket-manual/README.md](../mcp/pocket-manual/README.md) | 带注解 MCP（六件只读工具：手册检索/整章/课图/证候/方名/主诉分流；每件带 `annotations`，返回 `{ok, source, ...}`） | `node mcp/pocket-manual/server.js`（stdio JSON-RPC） |
 | [skills/README.md](../skills/README.md) | skill 包（Agent Skills 格式：`skills/*/SKILL.md`） | 复制 `skills/tcmai-*` 到你的 agent skills 目录 |

@@ -44,7 +44,8 @@ const ALLOW = new Set([
   'LICENSE', 'README.md', 'CONTRIBUTING.md', 'CHANGELOG.md', 'FORKING.md',
   'OPENVIKING.md', 'ROADMAP.md', 'PORTING.md', 'ARCHITECTURE.md', 'VIDEO-LESSONS.md',
   'package.json', 'requirements.txt', '补源约定.md',
-  // 智能体入口（2026-12-22，P0 六件）：llms.txt 是机器可读发现索引；skills/ 与 evals/ 是 skill 包与模型行为门
+  // 智能体入口（2026-12-22，P0 六件）：AGENTS.md 是规范入口（用户批准后落盘），llms.txt 是机器可读发现索引；skills/ 与 evals/ 是 skill 包与模型行为门
+  'AGENTS.md',
   'llms.txt',
   // 手写源（不是生成物：curriculum.json 是单一事实来源，另两份渲染各自的 md）
   'curriculum.json', 'architecture.json', 'porting-map.json',
