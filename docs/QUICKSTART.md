@@ -40,7 +40,7 @@ node scripts/import_materials.js --from-sources   # 从仓库内 standards/mater
 
 这四步是幂等的；已经生成过再跑也安全（`--from-sources` 已实测重跑后 `git status` 无变化）。
 
-## 3. 跑测试（105 套件，~10 分钟）
+## 3. 跑测试（`tests/run_all.js` 跑 105 个套件，~10 分钟）
 
 ```bash
 node tests/run_all.js      # 等价于 npm test；逐套件一行，失败时打印 not ok 明细
@@ -67,9 +67,14 @@ TCMAI_NO_MEDIA=1 npm run check
 | `tests/test_binglishengli_narration.js` | 诚实字段 / yaml 状态 / 配音字幕 / 成片 4 块打印 `⏭ 跳过` |
 | `tests/test_neike_chapters.js`、`tests/test_yaoli_chapters.js` | `#11 成片` 用 `node:test` 的 `skip` 跳过 |
 | `tests/test_media_delivery.js` | 无 `D:/tcm-media` 时整门返回；无 `RELEASE_ROOT/bundle-index.json` 时 `#11` 跳过 |
-| `scripts/build_video_ledger.js --check` | 本机无任何成片中间产物时跳过实物校验（打印提示） |
+| `scripts/build_video_ledger.js --check` | 打印 `SKIP: TCMAI_NO_MEDIA=1` 并 exit 0（不逐门比「台账 rendered ≠ 实测 0」） |
+| `scripts/build_binglishengli_course_yaml.py`、`build_yaoli_course_yaml.py`、`build_neike_course_yaml.py` 的 `--check` | 打印 `SKIP course.yaml 校核` 并 exit 0（盘上没成片/幻灯片，按盘状态没法复核） |
 
 ⚠ `TCMAI_NO_MEDIA=1` 是**机器状态声明**，不是开关：它跳过的是「需要本机成片/配音」的断言；内容、结构、账本类断言照跑。
+
+**另一类不入库的输入：OCR 原页缓存 `scratch/zgh_ocr/ocr/`**（《中医证候学》逐框 JSON，只在本机）。
+缺它时相关门**显式打印 SKIP 并 exit 0**，不假装通过：
+`zgh_ocr/parse_gl.py` / `parse_biblio.py` / `parse_appendix.py`（`--check`）、`verify_weihou_pages.py`（降为「只核产物自洽」）。
 
 ## 5. 常见问题
 
@@ -85,7 +90,7 @@ TCMAI_NO_MEDIA=1 npm run check
 
 **跑 check 到一半失败，怎么找断点？** `npm run check` 是 `&&` 链，断了就是第一条 `✗` —— 直接看上一条命令的 stderr。想分层跑可用 `package.json` 里 `*:check` 的单项命令（例：`npm run content:board:check`、`npm run knowledge:check`）。
 
-**不想联网跑（CI 同款）** → `.github/workflows/curriculum.yml` 的 `full-tests` job 是标准答案：前置 5 步生成物（catalog / outputs_index / dashboard / site pages / site build）+ 第 2 步的派生数据 + `TCMAI_NO_MEDIA=1 node tests/run_all.js`。
+**不想联网跑（CI 同款）** → `.github/workflows/curriculum.yml` 的 `full-tests` job 是标准答案：前置 5 步生成物（catalog / outputs_index / dashboard / site pages / site build）+ 第 2 步的派生数据 + `TCMAI_NO_MEDIA=1 node tests/run_all.js`。该 job 自 2026-12-21 起是**阻断门**（105 通过 · 0 失败，已去掉 `continue-on-error`）。
 
 ## 6. 目录速览
 
