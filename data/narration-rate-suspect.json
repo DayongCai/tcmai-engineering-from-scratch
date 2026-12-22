@@ -1,0 +1,5589 @@
+{
+ "generatedBy": "scripts/check_narration_audio_rate.js",
+ "threshold": 8,
+ "scanned": 2173,
+ "buckets": {
+  "gt8": 929,
+  "6-8": 347,
+  "3-6": 897,
+  "lt3": 0
+ },
+ "suspectCount": 929,
+ "missingHoursEstimate": 277.7,
+ "chapters": [
+  {
+   "key": "01-zhongyi/01-zhongyi-jichu-lilun/02-wu-xing-duo-fenlei",
+   "rate": 25.93,
+   "chars": 7420,
+   "audioSeconds": 286.2
+  },
+  {
+   "key": "01-zhongyi/01-zhongyi-jichu-lilun/03-zang-xiang-tupu",
+   "rate": 24.86,
+   "chars": 7428,
+   "audioSeconds": 298.76
+  },
+  {
+   "key": "01-zhongyi/01-zhongyi-jichu-lilun/04-xulun",
+   "rate": 25.77,
+   "chars": 7334,
+   "audioSeconds": 284.57
+  },
+  {
+   "key": "01-zhongyi/01-zhongyi-jichu-lilun/05-qi-xue-jin-ye",
+   "rate": 28.1,
+   "chars": 7728,
+   "audioSeconds": 275.04
+  },
+  {
+   "key": "01-zhongyi/01-zhongyi-jichu-lilun/06-jingluo-tuxing",
+   "rate": 25.89,
+   "chars": 7047,
+   "audioSeconds": 272.16
+  },
+  {
+   "key": "01-zhongyi/01-zhongyi-jichu-lilun/07-bingyin-bingji",
+   "rate": 24.14,
+   "chars": 6903,
+   "audioSeconds": 285.94
+  },
+  {
+   "key": "01-zhongyi/01-zhongyi-jichu-lilun/08-fangzhi-yuanze",
+   "rate": 26.42,
+   "chars": 7310,
+   "audioSeconds": 276.65
+  },
+  {
+   "key": "01-zhongyi/01-zhongyi-jichu-lilun/09-tizhi-fabing",
+   "rate": 28.15,
+   "chars": 7471,
+   "audioSeconds": 265.37
+  },
+  {
+   "key": "01-zhongyi/01-zhongyi-jichu-lilun/10-siwei-fangfa",
+   "rate": 25.33,
+   "chars": 6985,
+   "audioSeconds": 275.74
+  },
+  {
+   "key": "01-zhongyi/02-yi-gu-wen/01-gaishu-gongjushu",
+   "rate": 14.76,
+   "chars": 8045,
+   "audioSeconds": 544.99
+  },
+  {
+   "key": "01-zhongyi/04-zhongyi-tizhi-xue/02-tizhi-chengyin",
+   "rate": 8.44,
+   "chars": 7259,
+   "audioSeconds": 860.5
+  },
+  {
+   "key": "01-zhongyi/04-zhongyi-tizhi-xue/03-tizhi-liangbiao",
+   "rate": 9.15,
+   "chars": 6934,
+   "audioSeconds": 757.75
+  },
+  {
+   "key": "01-zhongyi/04-zhongyi-tizhi-xue/06-tizhi-liuxing",
+   "rate": 9.14,
+   "chars": 7688,
+   "audioSeconds": 840.74
+  },
+  {
+   "key": "01-zhongyi/04-zhongyi-tizhi-xue/07-tizhi-tiaoli",
+   "rate": 9.38,
+   "chars": 7383,
+   "audioSeconds": 787.22
+  },
+  {
+   "key": "01-zhongyi/06-neijing-xuandu/01-suwen-chengshu",
+   "rate": 18.96,
+   "chars": 6952,
+   "audioSeconds": 366.74
+  },
+  {
+   "key": "01-zhongyi/06-neijing-xuandu/02-yinyang-yingxiang",
+   "rate": 17.73,
+   "chars": 6861,
+   "audioSeconds": 387.07
+  },
+  {
+   "key": "01-zhongyi/06-neijing-xuandu/03-zangxiang-xitong",
+   "rate": 19.07,
+   "chars": 6786,
+   "audioSeconds": 355.82
+  },
+  {
+   "key": "01-zhongyi/06-neijing-xuandu/04-jingmai-bielun",
+   "rate": 17.64,
+   "chars": 7062,
+   "audioSeconds": 400.3
+  },
+  {
+   "key": "01-zhongyi/06-neijing-xuandu/05-bingji-shijiu",
+   "rate": 16.98,
+   "chars": 6538,
+   "audioSeconds": 385.13
+  },
+  {
+   "key": "01-zhongyi/06-neijing-xuandu/06-zhenfa-maiyao",
+   "rate": 20.61,
+   "chars": 6743,
+   "audioSeconds": 327.12
+  },
+  {
+   "key": "01-zhongyi/06-neijing-xuandu/07-zhize-biaoben",
+   "rate": 17.84,
+   "chars": 7059,
+   "audioSeconds": 395.74
+  },
+  {
+   "key": "01-zhongyi/06-neijing-xuandu/08-lunqi-qipian",
+   "rate": 15.58,
+   "chars": 7063,
+   "audioSeconds": 453.38
+  },
+  {
+   "key": "01-zhongyi/06-neijing-xuandu/09-lingshu-jiuzhen",
+   "rate": 19.04,
+   "chars": 6765,
+   "audioSeconds": 355.34
+  },
+  {
+   "key": "01-zhongyi/06-neijing-xuandu/10-neijing-lianghua",
+   "rate": 17.86,
+   "chars": 7131,
+   "audioSeconds": 399.19
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/01-chengshu-banben",
+   "rate": 23.78,
+   "chars": 7861,
+   "audioSeconds": 330.62
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/02-liujing-kuangjia",
+   "rate": 20.55,
+   "chars": 7375,
+   "audioSeconds": 358.87
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/03-taiyang-biao",
+   "rate": 22.36,
+   "chars": 7699,
+   "audioSeconds": 344.3
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/04-yangming-li",
+   "rate": 20.21,
+   "chars": 7760,
+   "audioSeconds": 383.93
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/05-shaoyang-banbiao",
+   "rate": 20.33,
+   "chars": 7700,
+   "audioSeconds": 378.77
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/06-taiyin-xuhan",
+   "rate": 22.44,
+   "chars": 7870,
+   "audioSeconds": 350.64
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/08-jueyin-hanre",
+   "rate": 21.8,
+   "chars": 7816,
+   "audioSeconds": 358.58
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/09-hebing-bingbing",
+   "rate": 23.34,
+   "chars": 7546,
+   "audioSeconds": 323.28
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/10-fangzheng-duiying",
+   "rate": 22.01,
+   "chars": 7417,
+   "audioSeconds": 337.03
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/11-tiaowen-jiansuo",
+   "rate": 18.49,
+   "chars": 7943,
+   "audioSeconds": 429.62
+  },
+  {
+   "key": "01-zhongyi/07-shanghanlun/12-jiliang-zhesuan",
+   "rate": 18.32,
+   "chars": 7705,
+   "audioSeconds": 420.53
+  },
+  {
+   "key": "01-zhongyi/08-jingui-yaolue/01-chengshu-zabing",
+   "rate": 18.8,
+   "chars": 7875,
+   "audioSeconds": 418.78
+  },
+  {
+   "key": "01-zhongyi/08-jingui-yaolue/04-baihe-huhuo",
+   "rate": 13.96,
+   "chars": 9077,
+   "audioSeconds": 649.99
+  },
+  {
+   "key": "01-zhongyi/08-jingui-yaolue/08-xiaoke-linbing",
+   "rate": 9.24,
+   "chars": 7479,
+   "audioSeconds": 809.62
+  },
+  {
+   "key": "01-zhongyi/08-jingui-yaolue/12-pian8-bentun",
+   "rate": 13.51,
+   "chars": 7519,
+   "audioSeconds": 556.49
+  },
+  {
+   "key": "01-zhongyi/08-jingui-yaolue/13-pian9-xiongbi",
+   "rate": 10.89,
+   "chars": 7810,
+   "audioSeconds": 717.12
+  },
+  {
+   "key": "01-zhongyi/08-jingui-yaolue/15-pian11-zangfu-jiju",
+   "rate": 9.39,
+   "chars": 7870,
+   "audioSeconds": 838.44
+  },
+  {
+   "key": "01-zhongyi/08-jingui-yaolue/17-pian15-huangdan",
+   "rate": 8.72,
+   "chars": 8077,
+   "audioSeconds": 925.75
+  },
+  {
+   "key": "01-zhongyi/08-jingui-yaolue/18-pian16-jingji-tunv",
+   "rate": 11.67,
+   "chars": 7782,
+   "audioSeconds": 666.77
+  },
+  {
+   "key": "01-zhongyi/08-jingui-yaolue/20-pian18-chuangyong",
+   "rate": 12.96,
+   "chars": 7674,
+   "audioSeconds": 592.27
+  },
+  {
+   "key": "01-zhongyi/08-jingui-yaolue/21-pian19-fujue-shanchong",
+   "rate": 14.13,
+   "chars": 7641,
+   "audioSeconds": 540.79
+  },
+  {
+   "key": "01-zhongyi/09-wenbing-xue/01-wenbing-fanwei",
+   "rate": 9.53,
+   "chars": 6528,
+   "audioSeconds": 685.22
+  },
+  {
+   "key": "01-zhongyi/09-wenbing-xue/02-weiqi-yingxue",
+   "rate": 10.79,
+   "chars": 7183,
+   "audioSeconds": 665.86
+  },
+  {
+   "key": "01-zhongyi/09-wenbing-xue/03-sanjiao-bianzheng",
+   "rate": 24.53,
+   "chars": 6765,
+   "audioSeconds": 275.76
+  },
+  {
+   "key": "01-zhongyi/09-wenbing-xue/04-fengwen-chunwen",
+   "rate": 20.5,
+   "chars": 7111,
+   "audioSeconds": 346.8
+  },
+  {
+   "key": "01-zhongyi/09-wenbing-xue/05-shuwen-shiwen",
+   "rate": 8.61,
+   "chars": 7054,
+   "audioSeconds": 818.98
+  },
+  {
+   "key": "01-zhongyi/09-wenbing-xue/06-qiuzzao-fushu",
+   "rate": 22.34,
+   "chars": 6929,
+   "audioSeconds": 310.1
+  },
+  {
+   "key": "01-zhongyi/09-wenbing-xue/07-wenbing-shezhen",
+   "rate": 23.65,
+   "chars": 6849,
+   "audioSeconds": 289.61
+  },
+  {
+   "key": "01-zhongyi/09-wenbing-xue/08-qingre-yangyin",
+   "rate": 24.96,
+   "chars": 6811,
+   "audioSeconds": 272.93
+  },
+  {
+   "key": "01-zhongyi/09-wenbing-xue/09-tiaobian-fangji",
+   "rate": 23.95,
+   "chars": 7394,
+   "audioSeconds": 308.69
+  },
+  {
+   "key": "01-zhongyi/09-wenbing-xue/11-wenbing-shigang",
+   "rate": 13.59,
+   "chars": 6697,
+   "audioSeconds": 492.82
+  },
+  {
+   "key": "01-zhongyi/10-zhongyi-neike-xue/01-xulun",
+   "rate": 12.06,
+   "chars": 6461,
+   "audioSeconds": 535.61
+  },
+  {
+   "key": "01-zhongyi/10-zhongyi-neike-xue/02-bianzheng-silu",
+   "rate": 10.29,
+   "chars": 7068,
+   "audioSeconds": 686.98
+  },
+  {
+   "key": "01-zhongyi/10-zhongyi-neike-xue/04-feixi-bingzheng",
+   "rate": 8.69,
+   "chars": 5193,
+   "audioSeconds": 597.62
+  },
+  {
+   "key": "01-zhongyi/10-zhongyi-neike-xue/05-xinxi-bingzheng",
+   "rate": 10.61,
+   "chars": 4743,
+   "audioSeconds": 447.14
+  },
+  {
+   "key": "01-zhongyi/10-zhongyi-neike-xue/06-piwei-bingzheng",
+   "rate": 11.45,
+   "chars": 5076,
+   "audioSeconds": 443.5
+  },
+  {
+   "key": "01-zhongyi/10-zhongyi-neike-xue/07-ganxi-bingzheng",
+   "rate": 11.14,
+   "chars": 5836,
+   "audioSeconds": 523.87
+  },
+  {
+   "key": "01-zhongyi/10-zhongyi-neike-xue/08-shenxi-bingzheng",
+   "rate": 9.95,
+   "chars": 5392,
+   "audioSeconds": 542.09
+  },
+  {
+   "key": "01-zhongyi/10-zhongyi-neike-xue/13-zhengfang-liaoxiao",
+   "rate": 12.68,
+   "chars": 7912,
+   "audioSeconds": 623.81
+  },
+  {
+   "key": "01-zhongyi/10-zhongyi-neike-xue/14-fenxing-icd11",
+   "rate": 12,
+   "chars": 7078,
+   "audioSeconds": 589.85
+  },
+  {
+   "key": "01-zhongyi/16-zhongyi-zhexue-shi/03-yinyang",
+   "rate": 8.01,
+   "chars": 7586,
+   "audioSeconds": 947.26
+  },
+  {
+   "key": "01-zhongyi/16-zhongyi-zhexue-shi/05-tianren",
+   "rate": 9.13,
+   "chars": 7575,
+   "audioSeconds": 829.3
+  },
+  {
+   "key": "01-zhongyi/22-zhongyi-biye-sheji/01-tongyong-liucheng",
+   "rate": 9.32,
+   "chars": 2807,
+   "audioSeconds": 301.25
+  },
+  {
+   "key": "01-zhongyi/22-zhongyi-biye-sheji/02-zhongyi-zhenghou-paisheng",
+   "rate": 9.61,
+   "chars": 2961,
+   "audioSeconds": 307.97
+  },
+  {
+   "key": "01-zhongyi/22-zhongyi-biye-sheji/03-zhongyi-xuepai-cibiao",
+   "rate": 9.73,
+   "chars": 2859,
+   "audioSeconds": 293.69
+  },
+  {
+   "key": "01-zhongyi/22-zhongyi-biye-sheji/04-zhongyi-zhexue-fanchou",
+   "rate": 8.47,
+   "chars": 3052,
+   "audioSeconds": 360.26
+  },
+  {
+   "key": "01-zhongyi/22-zhongyi-biye-sheji/08-zhenjiu-jingluo-diben",
+   "rate": 8.11,
+   "chars": 3056,
+   "audioSeconds": 376.61
+  },
+  {
+   "key": "01-zhongyi/22-zhongyi-biye-sheji/09-zhenjiu-shuxue-guishu",
+   "rate": 8.39,
+   "chars": 2981,
+   "audioSeconds": 355.18
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/01-xingneng-siqi",
+   "rate": 14.94,
+   "chars": 7121,
+   "audioSeconds": 476.64
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/02-jiebiaoyao-fengh",
+   "rate": 12.89,
+   "chars": 7343,
+   "audioSeconds": 569.86
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/03-qingreyao-fenlei",
+   "rate": 11.59,
+   "chars": 7497,
+   "audioSeconds": 646.87
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/04-xiexia-qushi",
+   "rate": 14.44,
+   "chars": 7453,
+   "audioSeconds": 516.05
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/05-wenli-liqi",
+   "rate": 14.03,
+   "chars": 7547,
+   "audioSeconds": 537.94
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/06-xiaoshi-zhixue",
+   "rate": 15.12,
+   "chars": 7567,
+   "audioSeconds": 500.42
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/07-huoxue-huayu",
+   "rate": 15.34,
+   "chars": 7663,
+   "audioSeconds": 499.42
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/08-huatan-kesou",
+   "rate": 14.33,
+   "chars": 7645,
+   "audioSeconds": 533.52
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/09-anshen-pinggan",
+   "rate": 13.4,
+   "chars": 7656,
+   "audioSeconds": 571.49
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/10-buxuyao-fenlei",
+   "rate": 11.45,
+   "chars": 7413,
+   "audioSeconds": 647.26
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/11-shouse-yongtu",
+   "rate": 12.28,
+   "chars": 7675,
+   "audioSeconds": 624.84
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/12-xingneng-bianma",
+   "rate": 35.05,
+   "chars": 7746,
+   "audioSeconds": 221.02
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/13-caiyao-zhijian",
+   "rate": 21.51,
+   "chars": 8129,
+   "audioSeconds": 377.88
+  },
+  {
+   "key": "02-zhongyao/01-zhongyaoxue/14-gongdu-badu",
+   "rate": 13.79,
+   "chars": 7962,
+   "audioSeconds": 577.51
+  },
+  {
+   "key": "02-zhongyao/02-yaoyong-zhiwu-xue/01-xulun-jichu",
+   "rate": 14.13,
+   "chars": 7353,
+   "audioSeconds": 520.32
+  },
+  {
+   "key": "02-zhongyao/02-yaoyong-zhiwu-xue/02-xibao-zuzhi",
+   "rate": 14.77,
+   "chars": 7041,
+   "audioSeconds": 476.81
+  },
+  {
+   "key": "02-zhongyao/02-yaoyong-zhiwu-xue/03-gen-jing",
+   "rate": 13.99,
+   "chars": 7147,
+   "audioSeconds": 510.89
+  },
+  {
+   "key": "02-zhongyao/02-yaoyong-zhiwu-xue/04-ye",
+   "rate": 14.31,
+   "chars": 6921,
+   "audioSeconds": 483.55
+  },
+  {
+   "key": "02-zhongyao/02-yaoyong-zhiwu-xue/05-hua-guoshi-zhongzi",
+   "rate": 13.34,
+   "chars": 7613,
+   "audioSeconds": 570.72
+  },
+  {
+   "key": "02-zhongyao/02-yaoyong-zhiwu-xue/06-fenlei-deng",
+   "rate": 11.91,
+   "chars": 7347,
+   "audioSeconds": 617.02
+  },
+  {
+   "key": "02-zhongyao/02-yaoyong-zhiwu-xue/07-taixian-jue-luozi",
+   "rate": 12.04,
+   "chars": 7127,
+   "audioSeconds": 591.86
+  },
+  {
+   "key": "02-zhongyao/02-yaoyong-zhiwu-xue/08-beizi-zhiwu",
+   "rate": 10.75,
+   "chars": 7141,
+   "audioSeconds": 664.18
+  },
+  {
+   "key": "02-zhongyao/02-yaoyong-zhiwu-xue/09-ziyuan-fenzi",
+   "rate": 11.81,
+   "chars": 7434,
+   "audioSeconds": 629.42
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/01-fangfa-ducong",
+   "rate": 34.9,
+   "chars": 7164,
+   "audioSeconds": 205.25
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/02-junchen-zuoshi",
+   "rate": 33.11,
+   "chars": 6925,
+   "audioSeconds": 209.18
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/03-jiebiaoji",
+   "rate": 30.9,
+   "chars": 7284,
+   "audioSeconds": 235.7
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/04-xiexia-hejie",
+   "rate": 22.43,
+   "chars": 6667,
+   "audioSeconds": 297.17
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/05-qingre-qushu",
+   "rate": 19.22,
+   "chars": 6883,
+   "audioSeconds": 358.2
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/06-wenli-buyi",
+   "rate": 19.6,
+   "chars": 6541,
+   "audioSeconds": 333.65
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/07-guse-anshen",
+   "rate": 10.37,
+   "chars": 7312,
+   "audioSeconds": 705.1
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/08-liqi-lixue",
+   "rate": 10.83,
+   "chars": 7202,
+   "audioSeconds": 665.28
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/09-zhifeng-zhizao",
+   "rate": 8.28,
+   "chars": 7833,
+   "audioSeconds": 945.82
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/10-qushi-qutan",
+   "rate": 13.24,
+   "chars": 7323,
+   "audioSeconds": 553.25
+  },
+  {
+   "key": "02-zhongyao/03-fangjixue/11-xiaoshi-quchong",
+   "rate": 9.76,
+   "chars": 7131,
+   "audioSeconds": 730.49
+  },
+  {
+   "key": "02-zhongyao/04-zhongyao-ziyuan-xue/01-fenbu-quhua",
+   "rate": 16.23,
+   "chars": 7458,
+   "audioSeconds": 459.5
+  },
+  {
+   "key": "02-zhongyao/04-zhongyao-ziyuan-xue/02-daodi-xingcheng",
+   "rate": 16.08,
+   "chars": 7089,
+   "audioSeconds": 440.88
+  },
+  {
+   "key": "02-zhongyao/04-zhongyao-ziyuan-xue/03-yewai-diaocha",
+   "rate": 14.76,
+   "chars": 7080,
+   "audioSeconds": 479.54
+  },
+  {
+   "key": "02-zhongyao/04-zhongyao-ziyuan-xue/04-zaipei-gap",
+   "rate": 15.28,
+   "chars": 7146,
+   "audioSeconds": 467.64
+  },
+  {
+   "key": "02-zhongyao/04-zhongyao-ziyuan-xue/05-kaifa-liyong",
+   "rate": 9.53,
+   "chars": 7414,
+   "audioSeconds": 778.13
+  },
+  {
+   "key": "02-zhongyao/04-zhongyao-ziyuan-xue/06-binwei-baohu",
+   "rate": 10.04,
+   "chars": 7375,
+   "audioSeconds": 734.54
+  },
+  {
+   "key": "02-zhongyao/04-zhongyao-ziyuan-xue/07-pucha-shujuku",
+   "rate": 11.82,
+   "chars": 7656,
+   "audioSeconds": 647.78
+  },
+  {
+   "key": "02-zhongyao/04-zhongyao-ziyuan-xue/08-gongxu-moxing",
+   "rate": 9.65,
+   "chars": 7331,
+   "audioSeconds": 759.67
+  },
+  {
+   "key": "02-zhongyao/05-zhongyao-jianding-xue/01-jianding-yiju",
+   "rate": 13.98,
+   "chars": 6420,
+   "audioSeconds": 459.26
+  },
+  {
+   "key": "02-zhongyao/05-zhongyao-jianding-xue/02-laiyuan-jianding",
+   "rate": 13.24,
+   "chars": 6961,
+   "audioSeconds": 525.79
+  },
+  {
+   "key": "02-zhongyao/05-zhongyao-jianding-xue/03-xingzhuang-jianding",
+   "rate": 11.87,
+   "chars": 6343,
+   "audioSeconds": 534.31
+  },
+  {
+   "key": "02-zhongyao/05-zhongyao-jianding-xue/04-xianwei-jianding",
+   "rate": 14.41,
+   "chars": 6737,
+   "audioSeconds": 467.62
+  },
+  {
+   "key": "02-zhongyao/05-zhongyao-jianding-xue/05-lihua-jianding",
+   "rate": 12.97,
+   "chars": 6840,
+   "audioSeconds": 527.18
+  },
+  {
+   "key": "02-zhongyao/05-zhongyao-jianding-xue/06-weipin-jianbie",
+   "rate": 15,
+   "chars": 6800,
+   "audioSeconds": 453.41
+  },
+  {
+   "key": "02-zhongyao/05-zhongyao-jianding-xue/07-guizhong-zhenwei",
+   "rate": 13.89,
+   "chars": 6550,
+   "audioSeconds": 471.46
+  },
+  {
+   "key": "02-zhongyao/05-zhongyao-jianding-xue/08-dna-tiaoxingma",
+   "rate": 9.9,
+   "chars": 7172,
+   "audioSeconds": 724.25
+  },
+  {
+   "key": "02-zhongyao/05-zhongyao-jianding-xue/09-baogao-guifan",
+   "rate": 10.56,
+   "chars": 7231,
+   "audioSeconds": 685.01
+  },
+  {
+   "key": "02-zhongyao/05-zhongyao-jianding-xue/10-tuxiang-wupan",
+   "rate": 11.79,
+   "chars": 7142,
+   "audioSeconds": 605.93
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/01-huaxue-leixing",
+   "rate": 14.3,
+   "chars": 7289,
+   "audioSeconds": 509.57
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/02-tiqu-fenli",
+   "rate": 12.35,
+   "chars": 7288,
+   "audioSeconds": 590.06
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/03-shengwujian",
+   "rate": 10.56,
+   "chars": 7760,
+   "audioSeconds": 734.93
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/04-huangtong",
+   "rate": 11.68,
+   "chars": 7651,
+   "audioSeconds": 655.13
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/05-tielei-huiyou",
+   "rate": 12.17,
+   "chars": 7780,
+   "audioSeconds": 639.29
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/06-zaogan-lei",
+   "rate": 11.18,
+   "chars": 8071,
+   "audioSeconds": 721.82
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/07-kun-xiangdousu",
+   "rate": 10.29,
+   "chars": 7987,
+   "audioSeconds": 776.3
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/08-duotang-rouzhi",
+   "rate": 11.37,
+   "chars": 7876,
+   "audioSeconds": 692.54
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/09-jiegou-bopu",
+   "rate": 11.01,
+   "chars": 7753,
+   "audioSeconds": 704.02
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/10-yaoxiao-wuzhi",
+   "rate": 11.29,
+   "chars": 7650,
+   "audioSeconds": 677.3
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/11-hanshang-ceding",
+   "rate": 11.42,
+   "chars": 7334,
+   "audioSeconds": 642.43
+  },
+  {
+   "key": "02-zhongyao/06-zhongyao-huaxue/12-chengfen-badian",
+   "rate": 11.7,
+   "chars": 7295,
+   "audioSeconds": 623.54
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/01-yanjiu-fanshi",
+   "rate": 12.99,
+   "chars": 6053,
+   "audioSeconds": 465.89
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/02-yaoxiaoxue",
+   "rate": 10.88,
+   "chars": 7322,
+   "audioSeconds": 673.01
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/03-jiebiao-yaoli",
+   "rate": 10.79,
+   "chars": 7129,
+   "audioSeconds": 660.79
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/04-xiexia-qushi-wenli",
+   "rate": 9.69,
+   "chars": 7344,
+   "audioSeconds": 758.06
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/05-huoxue-yaoli",
+   "rate": 12.52,
+   "chars": 7256,
+   "audioSeconds": 579.7
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/06-buxu-mianyi",
+   "rate": 10.06,
+   "chars": 7328,
+   "audioSeconds": 728.5
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/07-huatan-anshen",
+   "rate": 10.18,
+   "chars": 7162,
+   "audioSeconds": 703.75
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/08-duxing-anquan",
+   "rate": 9.16,
+   "chars": 7293,
+   "audioSeconds": 796.49
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/09-yaodai-peiwu",
+   "rate": 11.52,
+   "chars": 7198,
+   "audioSeconds": 624.65
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/10-zhengxing-moxing",
+   "rate": 11.24,
+   "chars": 7229,
+   "audioSeconds": 643.3
+  },
+  {
+   "key": "02-zhongyao/07-zhongyao-yaoli-xue/11-zhengju-fenji",
+   "rate": 11.22,
+   "chars": 7299,
+   "audioSeconds": 650.66
+  },
+  {
+   "key": "02-zhongyao/08-zhongyao-paozhi-xue/01-mudi-yuanliu",
+   "rate": 10.72,
+   "chars": 7821,
+   "audioSeconds": 729.79
+  },
+  {
+   "key": "02-zhongyao/08-zhongyao-paozhi-xue/02-jingzhi-qiezhi",
+   "rate": 11.16,
+   "chars": 8043,
+   "audioSeconds": 720.6
+  },
+  {
+   "key": "02-zhongyao/08-zhongyao-paozhi-xue/03-chaofa",
+   "rate": 9.64,
+   "chars": 8090,
+   "audioSeconds": 839.5
+  },
+  {
+   "key": "02-zhongyao/08-zhongyao-paozhi-xue/04-zhifa-fuliao",
+   "rate": 9.42,
+   "chars": 7962,
+   "audioSeconds": 845.59
+  },
+  {
+   "key": "02-zhongyao/08-zhongyao-paozhi-xue/05-duanfa",
+   "rate": 9.35,
+   "chars": 8043,
+   "audioSeconds": 859.82
+  },
+  {
+   "key": "02-zhongyao/08-zhongyao-paozhi-xue/06-zhengzhu-fajiao",
+   "rate": 11.07,
+   "chars": 8040,
+   "audioSeconds": 726.46
+  },
+  {
+   "key": "02-zhongyao/08-zhongyao-paozhi-xue/07-fuzhi-fa",
+   "rate": 10.66,
+   "chars": 8290,
+   "audioSeconds": 777.53
+  },
+  {
+   "key": "02-zhongyao/08-zhongyao-paozhi-xue/08-chengfen-yingxiang",
+   "rate": 11.12,
+   "chars": 8019,
+   "audioSeconds": 720.82
+  },
+  {
+   "key": "02-zhongyao/08-zhongyao-paozhi-xue/09-gongyi-biaozhun",
+   "rate": 11.69,
+   "chars": 7924,
+   "audioSeconds": 677.57
+  },
+  {
+   "key": "02-zhongyao/09-zhongyao-yaoji-xue/01-jixing-xuanze",
+   "rate": 14.14,
+   "chars": 6981,
+   "audioSeconds": 493.54
+  },
+  {
+   "key": "02-zhongyao/09-zhongyao-yaoji-xue/02-tangji-jianzhu",
+   "rate": 14.01,
+   "chars": 7709,
+   "audioSeconds": 550.22
+  },
+  {
+   "key": "02-zhongyao/09-zhongyao-yaoji-xue/03-sanji-wanpian",
+   "rate": 10.27,
+   "chars": 7580,
+   "audioSeconds": 738.34
+  },
+  {
+   "key": "02-zhongyao/09-zhongyao-yaoji-xue/04-jiaonang-keli",
+   "rate": 10.79,
+   "chars": 8114,
+   "audioSeconds": 752.06
+  },
+  {
+   "key": "02-zhongyao/09-zhongyao-yaoji-xue/05-zhusheji-wujun",
+   "rate": 10.83,
+   "chars": 7989,
+   "audioSeconds": 737.38
+  },
+  {
+   "key": "02-zhongyao/09-zhongyao-yaoji-xue/06-waiyong-gaoyao",
+   "rate": 9.41,
+   "chars": 7910,
+   "audioSeconds": 840.24
+  },
+  {
+   "key": "02-zhongyao/09-zhongyao-yaoji-xue/07-huanshi-baxiang",
+   "rate": 9.44,
+   "chars": 7912,
+   "audioSeconds": 837.89
+  },
+  {
+   "key": "02-zhongyao/09-zhongyao-yaoji-xue/08-wendingxing",
+   "rate": 11.86,
+   "chars": 7712,
+   "audioSeconds": 650.28
+  },
+  {
+   "key": "02-zhongyao/09-zhongyao-yaoji-xue/09-shengwu-liyongdu",
+   "rate": 11.73,
+   "chars": 7794,
+   "audioSeconds": 664.49
+  },
+  {
+   "key": "02-zhongyao/09-zhongyao-yaoji-xue/10-fangda-yanzheng",
+   "rate": 11.49,
+   "chars": 7878,
+   "audioSeconds": 685.87
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/01-fangfa-yanzheng",
+   "rate": 12.31,
+   "chars": 7771,
+   "audioSeconds": 631.2
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/02-yangpin-qianchuli",
+   "rate": 10.84,
+   "chars": 8343,
+   "audioSeconds": 769.9
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/03-jianding",
+   "rate": 11.5,
+   "chars": 7309,
+   "audioSeconds": 635.38
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/04-jiancha",
+   "rate": 10.99,
+   "chars": 8192,
+   "audioSeconds": 745.7
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/05-tlc-hplc",
+   "rate": 13.35,
+   "chars": 7680,
+   "audioSeconds": 575.16
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/06-gc-ms",
+   "rate": 12.34,
+   "chars": 7461,
+   "audioSeconds": 604.78
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/07-zhiwen-tupu",
+   "rate": 12.61,
+   "chars": 7545,
+   "audioSeconds": 598.37
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/08-duochengfen-dingliang",
+   "rate": 13,
+   "chars": 7483,
+   "audioSeconds": 575.5
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/09-zhiji-fenxi",
+   "rate": 13.27,
+   "chars": 7754,
+   "audioSeconds": 584.45
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/10-biaozhun-wuzhi",
+   "rate": 11.98,
+   "chars": 8656,
+   "audioSeconds": 722.26
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/11-anquan-pingjia",
+   "rate": 11.74,
+   "chars": 8514,
+   "audioSeconds": 725.14
+  },
+  {
+   "key": "02-zhongyao/10-zhongyao-fenxi-xue/12-shuju-xin-jishu",
+   "rate": 12.45,
+   "chars": 7917,
+   "audioSeconds": 636.1
+  },
+  {
+   "key": "02-zhongyao/11-zhongyao-yaodai-donglixue/01-adme-gailun",
+   "rate": 13.8,
+   "chars": 6838,
+   "audioSeconds": 495.58
+  },
+  {
+   "key": "02-zhongyao/11-zhongyao-yaodai-donglixue/02-tinei-guocheng",
+   "rate": 14.64,
+   "chars": 7693,
+   "audioSeconds": 525.58
+  },
+  {
+   "key": "02-zhongyao/11-zhongyao-yaodai-donglixue/03-canshu-moxing",
+   "rate": 14.55,
+   "chars": 7767,
+   "audioSeconds": 533.83
+  },
+  {
+   "key": "02-zhongyao/11-zhongyao-yaodai-donglixue/04-chengfen-zhuanyun",
+   "rate": 13.79,
+   "chars": 7155,
+   "audioSeconds": 518.9
+  },
+  {
+   "key": "02-zhongyao/11-zhongyao-yaodai-donglixue/05-daixie-daixiewu",
+   "rate": 12.08,
+   "chars": 7705,
+   "audioSeconds": 637.73
+  },
+  {
+   "key": "02-zhongyao/11-zhongyao-yaodai-donglixue/06-xianghu-zuoyong",
+   "rate": 12.78,
+   "chars": 7555,
+   "audioSeconds": 591.05
+  },
+  {
+   "key": "02-zhongyao/11-zhongyao-yaodai-donglixue/07-fufang-tedian",
+   "rate": 12.47,
+   "chars": 7618,
+   "audioSeconds": 611.09
+  },
+  {
+   "key": "02-zhongyao/11-zhongyao-yaodai-donglixue/08-fangfaxue-guifan",
+   "rate": 11.83,
+   "chars": 7338,
+   "audioSeconds": 620.45
+  },
+  {
+   "key": "02-zhongyao/12-daodi-yaocai/01-daodi-gainian",
+   "rate": 15.65,
+   "chars": 7606,
+   "audioSeconds": 486.1
+  },
+  {
+   "key": "02-zhongyao/12-daodi-yaocai/02-quhua-fenbu",
+   "rate": 12.03,
+   "chars": 8027,
+   "audioSeconds": 667.32
+  },
+  {
+   "key": "02-zhongyao/12-daodi-yaocai/03-shengtai-pinzhi",
+   "rate": 13.78,
+   "chars": 8688,
+   "audioSeconds": 630.29
+  },
+  {
+   "key": "02-zhongyao/12-daodi-yaocai/04-jiyuan-pinzhong",
+   "rate": 12.44,
+   "chars": 7682,
+   "audioSeconds": 617.47
+  },
+  {
+   "key": "02-zhongyao/12-daodi-yaocai/05-zaipei-caishou",
+   "rate": 12.9,
+   "chars": 7741,
+   "audioSeconds": 600.07
+  },
+  {
+   "key": "02-zhongyao/12-daodi-yaocai/06-chandi-jiagong",
+   "rate": 13.82,
+   "chars": 8362,
+   "audioSeconds": 605.28
+  },
+  {
+   "key": "02-zhongyao/12-daodi-yaocai/07-guige-dengji",
+   "rate": 11.41,
+   "chars": 7580,
+   "audioSeconds": 664.46
+  },
+  {
+   "key": "02-zhongyao/12-daodi-yaocai/08-pingjia-zhuisu",
+   "rate": 12.73,
+   "chars": 7670,
+   "audioSeconds": 602.28
+  },
+  {
+   "key": "02-zhongyao/13-zhongchengyao-linchuang/01-gailun-fenlei",
+   "rate": 15.68,
+   "chars": 8002,
+   "audioSeconds": 510.19
+  },
+  {
+   "key": "02-zhongyao/13-zhongchengyao-linchuang/02-jixing-gongyi",
+   "rate": 12.72,
+   "chars": 8190,
+   "audioSeconds": 643.75
+  },
+  {
+   "key": "02-zhongyao/13-zhongchengyao-linchuang/03-zhiliang-biaozhun",
+   "rate": 14.29,
+   "chars": 8035,
+   "audioSeconds": 562.13
+  },
+  {
+   "key": "02-zhongyao/13-zhongchengyao-linchuang/04-zhusheji",
+   "rate": 14.28,
+   "chars": 8243,
+   "audioSeconds": 577.27
+  },
+  {
+   "key": "02-zhongyao/13-zhongchengyao-linchuang/05-neike-yongyao",
+   "rate": 14.33,
+   "chars": 8343,
+   "audioSeconds": 582.07
+  },
+  {
+   "key": "02-zhongyao/13-zhongchengyao-linchuang/06-fuke-erke",
+   "rate": 14.95,
+   "chars": 8418,
+   "audioSeconds": 563.09
+  },
+  {
+   "key": "02-zhongyao/13-zhongchengyao-linchuang/07-gushang-pifu",
+   "rate": 15.62,
+   "chars": 8253,
+   "audioSeconds": 528.38
+  },
+  {
+   "key": "02-zhongyao/13-zhongchengyao-linchuang/08-lianhe-yongyao",
+   "rate": 13.88,
+   "chars": 8158,
+   "audioSeconds": 587.86
+  },
+  {
+   "key": "02-zhongyao/13-zhongchengyao-linchuang/09-buliang-fanying",
+   "rate": 14.05,
+   "chars": 8440,
+   "audioSeconds": 600.62
+  },
+  {
+   "key": "02-zhongyao/13-zhongchengyao-linchuang/10-heli-yongyao",
+   "rate": 15.17,
+   "chars": 8314,
+   "audioSeconds": 547.97
+  },
+  {
+   "key": "02-zhongyao/14-peiwu-yu-jinji/01-qiqing-lilun",
+   "rate": 11.97,
+   "chars": 7972,
+   "audioSeconds": 666.22
+  },
+  {
+   "key": "02-zhongyao/14-peiwu-yu-jinji/02-junchenzuoshi",
+   "rate": 12.54,
+   "chars": 8113,
+   "audioSeconds": 647.21
+  },
+  {
+   "key": "02-zhongyao/14-peiwu-yu-jinji/03-shihba-fan",
+   "rate": 11.76,
+   "chars": 7958,
+   "audioSeconds": 676.8
+  },
+  {
+   "key": "02-zhongyao/14-peiwu-yu-jinji/04-renshen-jinji",
+   "rate": 11.36,
+   "chars": 8265,
+   "audioSeconds": 727.44
+  },
+  {
+   "key": "02-zhongyao/14-peiwu-yu-jinji/05-zhenghou-jinji",
+   "rate": 11.54,
+   "chars": 8292,
+   "audioSeconds": 718.78
+  },
+  {
+   "key": "02-zhongyao/14-peiwu-yu-jinji/06-zhongxi-lianyong",
+   "rate": 12.36,
+   "chars": 8207,
+   "audioSeconds": 663.82
+  },
+  {
+   "key": "02-zhongyao/14-peiwu-yu-jinji/07-duyao-peiwu",
+   "rate": 11.52,
+   "chars": 8355,
+   "audioSeconds": 725.18
+  },
+  {
+   "key": "02-zhongyao/14-peiwu-yu-jinji/08-fangfa-pingjia",
+   "rate": 11.6,
+   "chars": 8286,
+   "audioSeconds": 714.53
+  },
+  {
+   "key": "02-zhongyao/15-zhongyao-xinyao-yanfa/01-lujing-zhiku",
+   "rate": 10.82,
+   "chars": 7574,
+   "audioSeconds": 700.13
+  },
+  {
+   "key": "02-zhongyao/15-zhongyao-xinyao-yanfa/02-gacp-yaocai",
+   "rate": 11.33,
+   "chars": 8047,
+   "audioSeconds": 710.21
+  },
+  {
+   "key": "02-zhongyao/15-zhongyao-xinyao-yanfa/03-gmp-shengchan",
+   "rate": 12.27,
+   "chars": 7779,
+   "audioSeconds": 633.94
+  },
+  {
+   "key": "02-zhongyao/15-zhongyao-xinyao-yanfa/04-zhiliang-biaozhiwu",
+   "rate": 11.97,
+   "chars": 7924,
+   "audioSeconds": 661.97
+  },
+  {
+   "key": "02-zhongyao/15-zhongyao-xinyao-yanfa/05-wuranwu-canyu",
+   "rate": 11.89,
+   "chars": 7768,
+   "audioSeconds": 653.09
+  },
+  {
+   "key": "02-zhongyao/15-zhongyao-xinyao-yanfa/06-shangshi-jiankong",
+   "rate": 13.34,
+   "chars": 7891,
+   "audioSeconds": 591.72
+  },
+  {
+   "key": "02-zhongyao/15-zhongyao-xinyao-yanfa/07-zhuce-ziliao",
+   "rate": 12.98,
+   "chars": 7661,
+   "audioSeconds": 590.33
+  },
+  {
+   "key": "02-zhongyao/15-zhongyao-xinyao-yanfa/08-chanye-jiaofu",
+   "rate": 13.71,
+   "chars": 7619,
+   "audioSeconds": 555.91
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/01-xulun",
+   "rate": 11.25,
+   "chars": 7120,
+   "audioSeconds": 632.64
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/02-jiben-lilun",
+   "rate": 10.74,
+   "chars": 7477,
+   "audioSeconds": 695.95
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/04-yongfa-jiliang",
+   "rate": 11.66,
+   "chars": 7306,
+   "audioSeconds": 626.62
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/05-jiebiao",
+   "rate": 10,
+   "chars": 7398,
+   "audioSeconds": 740.11
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/06-qingre",
+   "rate": 9.6,
+   "chars": 7156,
+   "audioSeconds": 745.63
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/07-xiexia-qushi",
+   "rate": 9.34,
+   "chars": 7285,
+   "audioSeconds": 780.36
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/08-huashi-lijin",
+   "rate": 9.82,
+   "chars": 7389,
+   "audioSeconds": 752.78
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/09-wenli-liqi-xiaoshi",
+   "rate": 9.51,
+   "chars": 7503,
+   "audioSeconds": 789.02
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/10-zhixue-huoxue",
+   "rate": 9.07,
+   "chars": 7358,
+   "audioSeconds": 811.18
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/11-huatan-anshen",
+   "rate": 8.22,
+   "chars": 7427,
+   "audioSeconds": 904.06
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/12-pinggan-kaiqiao",
+   "rate": 9.74,
+   "chars": 7449,
+   "audioSeconds": 764.98
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/13-buxu",
+   "rate": 9.48,
+   "chars": 7414,
+   "audioSeconds": 782.18
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/14-shoushe-yongtu",
+   "rate": 11.58,
+   "chars": 7448,
+   "audioSeconds": 642.96
+  },
+  {
+   "key": "02-zhongyao/16-linchuang-zhongyaoxue/15-gongdu-badu",
+   "rate": 9.35,
+   "chars": 7248,
+   "audioSeconds": 775.39
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/01-daolun",
+   "rate": 15.66,
+   "chars": 6918,
+   "audioSeconds": 441.79
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/02-lishi-liutong",
+   "rate": 10.25,
+   "chars": 7697,
+   "audioSeconds": 751.13
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/03-fenlei-mingming",
+   "rate": 10.04,
+   "chars": 7327,
+   "audioSeconds": 729.46
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/04-daodi-chanqu",
+   "rate": 9.3,
+   "chars": 6912,
+   "audioSeconds": 743.47
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/05-zhiliang-biaozhun",
+   "rate": 8.56,
+   "chars": 7038,
+   "audioSeconds": 822.46
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/06-jianding-fangfa",
+   "rate": 8.4,
+   "chars": 7490,
+   "audioSeconds": 891.34
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/07-guige-dengji",
+   "rate": 15.86,
+   "chars": 7169,
+   "audioSeconds": 452.09
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/08-yinpian",
+   "rate": 13.43,
+   "chars": 7100,
+   "audioSeconds": 528.7
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/09-zhongchengyao",
+   "rate": 18.28,
+   "chars": 7304,
+   "audioSeconds": 399.53
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/10-baozhuang-chucang",
+   "rate": 12.84,
+   "chars": 6942,
+   "audioSeconds": 540.5
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/11-jingying-zhiliang",
+   "rate": 12.52,
+   "chars": 7403,
+   "audioSeconds": 591.48
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/12-jiage-shichang",
+   "rate": 11.7,
+   "chars": 7210,
+   "audioSeconds": 616.49
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/14-teshu-guanli",
+   "rate": 10.41,
+   "chars": 7173,
+   "audioSeconds": 689.21
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/15-guomao-maoyi",
+   "rate": 9.11,
+   "chars": 7096,
+   "audioSeconds": 779.14
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/17-fengxian-zhuisu",
+   "rate": 9.72,
+   "chars": 6967,
+   "audioSeconds": 716.88
+  },
+  {
+   "key": "02-zhongyao/17-zhongyao-shangpin-xue/18-jiaoxue-pingtai",
+   "rate": 9.63,
+   "chars": 7325,
+   "audioSeconds": 760.7
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/15-jingying",
+   "rate": 14.64,
+   "chars": 7268,
+   "audioSeconds": 496.34
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/16-fenlei-wangluo-guanggao",
+   "rate": 13.87,
+   "chars": 7203,
+   "audioSeconds": 519.31
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/17-yiliaojigou",
+   "rate": 14.15,
+   "chars": 7231,
+   "audioSeconds": 510.86
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/18-shangshihou-jiancha",
+   "rate": 14.09,
+   "chars": 7251,
+   "audioSeconds": 514.75
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/19-jialieyao",
+   "rate": 14.44,
+   "chars": 7415,
+   "audioSeconds": 513.53
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/20-falv-zeren-chubei",
+   "rate": 16.16,
+   "chars": 7361,
+   "audioSeconds": 455.38
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/21-jialie-jianyan-huomian",
+   "rate": 9.18,
+   "chars": 7309,
+   "audioSeconds": 796.2
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/22-shishitiao-zengliang",
+   "rate": 9.99,
+   "chars": 6131,
+   "audioSeconds": 613.56
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/23-yaojing-tixi",
+   "rate": 11.01,
+   "chars": 7276,
+   "audioSeconds": 660.94
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/24-geren-xinhao-fengxian",
+   "rate": 11.37,
+   "chars": 7350,
+   "audioSeconds": 646.22
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/25-gmp-tixi-rendyuan",
+   "rate": 9.25,
+   "chars": 7121,
+   "audioSeconds": 770.16
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/26-gmp-sigen-zhizhu",
+   "rate": 9.88,
+   "chars": 7439,
+   "audioSeconds": 753.02
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/27-gsp-zuzhi",
+   "rate": 11.02,
+   "chars": 7186,
+   "audioSeconds": 652.2
+  },
+  {
+   "key": "02-zhongyao/18-yaoshi-guanli-xue/28-gsp-sizhizhu",
+   "rate": 9.41,
+   "chars": 7324,
+   "audioSeconds": 778.34
+  },
+  {
+   "key": "02-zhongyao/20-zhongyao-biye-sheji/05-lunwen-dabian",
+   "rate": 10.13,
+   "chars": 2825,
+   "audioSeconds": 278.78
+  },
+  {
+   "key": "02-zhongyao/21-zhongyao-du-li-xue/01-du-xing-gainian",
+   "rate": 12.37,
+   "chars": 8116,
+   "audioSeconds": 655.99
+  },
+  {
+   "key": "02-zhongyao/21-zhongyao-du-li-xue/02-du-xing-wuzhi",
+   "rate": 15.86,
+   "chars": 7785,
+   "audioSeconds": 490.8
+  },
+  {
+   "key": "02-zhongyao/21-zhongyao-du-li-xue/03-gan-du-xing",
+   "rate": 19.37,
+   "chars": 7904,
+   "audioSeconds": 407.95
+  },
+  {
+   "key": "02-zhongyao/21-zhongyao-du-li-xue/04-shen-du-xing",
+   "rate": 19.29,
+   "chars": 7648,
+   "audioSeconds": 396.55
+  },
+  {
+   "key": "02-zhongyao/21-zhongyao-du-li-xue/05-xin-shen-jing-du-xing",
+   "rate": 19.34,
+   "chars": 7663,
+   "audioSeconds": 396.17
+  },
+  {
+   "key": "02-zhongyao/21-zhongyao-du-li-xue/06-shengzhi-du-xing",
+   "rate": 17.32,
+   "chars": 7959,
+   "audioSeconds": 459.65
+  },
+  {
+   "key": "02-zhongyao/21-zhongyao-du-li-xue/07-peiwu-paozhi-jian-du",
+   "rate": 16.91,
+   "chars": 7941,
+   "audioSeconds": 469.51
+  },
+  {
+   "key": "02-zhongyao/21-zhongyao-du-li-xue/08-jian-ce-anquan-bianjie",
+   "rate": 17.61,
+   "chars": 8087,
+   "audioSeconds": 459.1
+  },
+  {
+   "key": "02-zhongyao/21-zhongyao-du-li-xue/09-shiyan-anquan-pingjia",
+   "rate": 15.77,
+   "chars": 8426,
+   "audioSeconds": 534.17
+  },
+  {
+   "key": "02-zhongyao/21-zhongyao-du-li-xue/10-zhiyanxing-changqi",
+   "rate": 16.44,
+   "chars": 8166,
+   "audioSeconds": 496.7
+  },
+  {
+   "key": "03-zhenjiu/01-jingluo-xue/01-zucheng-mingming",
+   "rate": 9.87,
+   "chars": 7336,
+   "audioSeconds": 743.5
+  },
+  {
+   "key": "03-zhenjiu/01-jingluo-xue/02-shier-jingmai",
+   "rate": 10.71,
+   "chars": 6828,
+   "audioSeconds": 637.78
+  },
+  {
+   "key": "03-zhenjiu/01-jingluo-xue/03-qijing-bamai",
+   "rate": 8.4,
+   "chars": 7379,
+   "audioSeconds": 878.62
+  },
+  {
+   "key": "03-zhenjiu/01-jingluo-xue/04-jingbie-jinjing",
+   "rate": 8.27,
+   "chars": 7500,
+   "audioSeconds": 906.82
+  },
+  {
+   "key": "03-zhenjiu/01-jingluo-xue/05-biaoli-peishu",
+   "rate": 11.66,
+   "chars": 7277,
+   "audioSeconds": 624.12
+  },
+  {
+   "key": "03-zhenjiu/01-jingluo-xue/06-bingli-fanying",
+   "rate": 8.84,
+   "chars": 7458,
+   "audioSeconds": 843.41
+  },
+  {
+   "key": "03-zhenjiu/01-jingluo-xue/07-jingluo-kongjian",
+   "rate": 8.73,
+   "chars": 7322,
+   "audioSeconds": 838.58
+  },
+  {
+   "key": "03-zhenjiu/01-jingluo-xue/08-liuzhu-shijian",
+   "rate": 9.5,
+   "chars": 7346,
+   "audioSeconds": 773.14
+  },
+  {
+   "key": "03-zhenjiu/01-jingluo-xue/09-jiepou-zhengyi",
+   "rate": 8.84,
+   "chars": 7393,
+   "audioSeconds": 836.66
+  },
+  {
+   "key": "03-zhenjiu/01-jingluo-xue/10-tupu-jianku",
+   "rate": 8.47,
+   "chars": 7643,
+   "audioSeconds": 902.57
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/01-fenlei-dingwei",
+   "rate": 14.01,
+   "chars": 7531,
+   "audioSeconds": 537.38
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/02-gudu-fencun",
+   "rate": 10.42,
+   "chars": 7211,
+   "audioSeconds": 692.11
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/03-shou-san-yin",
+   "rate": 12.29,
+   "chars": 7173,
+   "audioSeconds": 583.44
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/04-shou-san-yang",
+   "rate": 10.31,
+   "chars": 7224,
+   "audioSeconds": 700.78
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/05-zu-san-yang",
+   "rate": 9.83,
+   "chars": 7435,
+   "audioSeconds": 756.12
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/06-zu-san-yin",
+   "rate": 9.97,
+   "chars": 7383,
+   "audioSeconds": 740.71
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/07-ren-du-xue",
+   "rate": 10.4,
+   "chars": 7500,
+   "audioSeconds": 721.32
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/08-jingwai-qixue",
+   "rate": 10.78,
+   "chars": 7286,
+   "audioSeconds": 676.01
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/09-teding-xue",
+   "rate": 8.87,
+   "chars": 7274,
+   "audioSeconds": 819.98
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/10-zhuzhi-guilv",
+   "rate": 9.54,
+   "chars": 8067,
+   "audioSeconds": 845.83
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/11-weixian-shendu",
+   "rate": 22.65,
+   "chars": 7976,
+   "audioSeconds": 352.18
+  },
+  {
+   "key": "03-zhenjiu/02-shuxue-xue/12-dingwei-sanwei",
+   "rate": 9.03,
+   "chars": 7737,
+   "audioSeconds": 856.34
+  },
+  {
+   "key": "03-zhenjiu/03-zhenjiu-yiji-xuan/01-lingshu-xuandu",
+   "rate": 11.9,
+   "chars": 7809,
+   "audioSeconds": 656.04
+  },
+  {
+   "key": "03-zhenjiu/03-zhenjiu-yiji-xuan/02-suwen-nanjing",
+   "rate": 10.94,
+   "chars": 7819,
+   "audioSeconds": 714.77
+  },
+  {
+   "key": "03-zhenjiu/03-zhenjiu-yiji-xuan/03-jia-yi-jing-suitang",
+   "rate": 8.72,
+   "chars": 7790,
+   "audioSeconds": 893.83
+  },
+  {
+   "key": "03-zhenjiu/03-zhenjiu-yiji-xuan/04-songjinyuan",
+   "rate": 8.5,
+   "chars": 7649,
+   "audioSeconds": 899.66
+  },
+  {
+   "key": "03-zhenjiu/03-zhenjiu-yiji-xuan/05-mingqing",
+   "rate": 8.93,
+   "chars": 7654,
+   "audioSeconds": 857.3
+  },
+  {
+   "key": "03-zhenjiu/03-zhenjiu-yiji-xuan/06-gefu",
+   "rate": 9.62,
+   "chars": 7862,
+   "audioSeconds": 817.22
+  },
+  {
+   "key": "03-zhenjiu/03-zhenjiu-yiji-xuan/07-yian",
+   "rate": 9.35,
+   "chars": 7767,
+   "audioSeconds": 830.42
+  },
+  {
+   "key": "03-zhenjiu/03-zhenjiu-yiji-xuan/08-shuzihua-yuedu",
+   "rate": 9.59,
+   "chars": 7662,
+   "audioSeconds": 798.62
+  },
+  {
+   "key": "03-zhenjiu/04-qigong-xue/01-gaishu-yuanyuan",
+   "rate": 8.46,
+   "chars": 7679,
+   "audioSeconds": 907.44
+  },
+  {
+   "key": "03-zhenjiu/04-qigong-xue/02-lilun-jichu",
+   "rate": 10.83,
+   "chars": 9162,
+   "audioSeconds": 846.14
+  },
+  {
+   "key": "03-zhenjiu/04-qigong-xue/04-jinggong-donggong",
+   "rate": 8.92,
+   "chars": 7200,
+   "audioSeconds": 807
+  },
+  {
+   "key": "03-zhenjiu/04-qigong-xue/05-taiji-jianshen",
+   "rate": 8.76,
+   "chars": 6316,
+   "audioSeconds": 721.15
+  },
+  {
+   "key": "03-zhenjiu/04-qigong-xue/06-bianzheng-shigong",
+   "rate": 8.9,
+   "chars": 5935,
+   "audioSeconds": 666.5
+  },
+  {
+   "key": "03-zhenjiu/04-qigong-xue/07-yanjiu-zhiweibing",
+   "rate": 8.63,
+   "chars": 6760,
+   "audioSeconds": 783.62
+  },
+  {
+   "key": "03-zhenjiu/05-tuina-xue/01-yuanliu-yuanli",
+   "rate": 10.56,
+   "chars": 7808,
+   "audioSeconds": 739.22
+  },
+  {
+   "key": "03-zhenjiu/05-tuina-xue/02-shiyingzheng-fengxian",
+   "rate": 13.06,
+   "chars": 7626,
+   "audioSeconds": 583.7
+  },
+  {
+   "key": "03-zhenjiu/05-tuina-xue/03-chengren-buwei",
+   "rate": 10.1,
+   "chars": 7851,
+   "audioSeconds": 777.55
+  },
+  {
+   "key": "03-zhenjiu/05-tuina-xue/04-xiaoer-tuina",
+   "rate": 9.52,
+   "chars": 7798,
+   "audioSeconds": 819.12
+  },
+  {
+   "key": "03-zhenjiu/05-tuina-xue/05-jizhu-tuina",
+   "rate": 8.15,
+   "chars": 8070,
+   "audioSeconds": 990
+  },
+  {
+   "key": "03-zhenjiu/05-tuina-xue/06-jingjian-yaotui",
+   "rate": 8.06,
+   "chars": 7763,
+   "audioSeconds": 962.83
+  },
+  {
+   "key": "03-zhenjiu/05-tuina-xue/07-neike-fuke",
+   "rate": 10.24,
+   "chars": 7171,
+   "audioSeconds": 700.51
+  },
+  {
+   "key": "03-zhenjiu/05-tuina-xue/08-lixue-celiang",
+   "rate": 11.96,
+   "chars": 7296,
+   "audioSeconds": 610.01
+  },
+  {
+   "key": "03-zhenjiu/05-tuina-xue/09-liaoxiao-pingjia",
+   "rate": 12.87,
+   "chars": 6986,
+   "audioSeconds": 542.76
+  },
+  {
+   "key": "03-zhenjiu/05-tuina-xue/10-chufang-jilu",
+   "rate": 11.67,
+   "chars": 7371,
+   "audioSeconds": 631.49
+  },
+  {
+   "key": "03-zhenjiu/06-tuina-shoufa-xue/01-fenlei-yaoqiu",
+   "rate": 11.14,
+   "chars": 7358,
+   "audioSeconds": 660.74
+  },
+  {
+   "key": "03-zhenjiu/06-tuina-shoufa-xue/02-baidong-yizhichan",
+   "rate": 11.52,
+   "chars": 7572,
+   "audioSeconds": 657.22
+  },
+  {
+   "key": "03-zhenjiu/06-tuina-shoufa-xue/04-zhendong-kouji",
+   "rate": 9.73,
+   "chars": 7473,
+   "audioSeconds": 767.98
+  },
+  {
+   "key": "03-zhenjiu/06-tuina-shoufa-xue/05-yundong-guanjie",
+   "rate": 31.84,
+   "chars": 7750,
+   "audioSeconds": 243.38
+  },
+  {
+   "key": "03-zhenjiu/06-tuina-shoufa-xue/07-xunlian-pingjia",
+   "rate": 8.87,
+   "chars": 7588,
+   "audioSeconds": 855.53
+  },
+  {
+   "key": "03-zhenjiu/07-cifa-jiufa-xue/01-gaishu-yuanliu",
+   "rate": 11.12,
+   "chars": 7254,
+   "audioSeconds": 652.15
+  },
+  {
+   "key": "03-zhenjiu/07-cifa-jiufa-xue/02-haozhen-cifa",
+   "rate": 11.81,
+   "chars": 6995,
+   "audioSeconds": 592.39
+  },
+  {
+   "key": "03-zhenjiu/07-cifa-jiufa-xue/03-neijing-nanjing",
+   "rate": 12.89,
+   "chars": 7341,
+   "audioSeconds": 569.62
+  },
+  {
+   "key": "03-zhenjiu/07-cifa-jiufa-xue/04-jinzhenfu-dacheng",
+   "rate": 12.43,
+   "chars": 7108,
+   "audioSeconds": 571.73
+  },
+  {
+   "key": "03-zhenjiu/07-cifa-jiufa-xue/05-jiufa",
+   "rate": 11.51,
+   "chars": 7295,
+   "audioSeconds": 633.53
+  },
+  {
+   "key": "03-zhenjiu/07-cifa-jiufa-xue/06-tezhong-zhenfa",
+   "rate": 8.32,
+   "chars": 7326,
+   "audioSeconds": 880.2
+  },
+  {
+   "key": "03-zhenjiu/07-cifa-jiufa-xue/07-weizhen-xitong",
+   "rate": 9.28,
+   "chars": 7290,
+   "audioSeconds": 785.45
+  },
+  {
+   "key": "03-zhenjiu/07-cifa-jiufa-xue/08-dianzhen-zhushe",
+   "rate": 11.46,
+   "chars": 7482,
+   "audioSeconds": 653.16
+  },
+  {
+   "key": "03-zhenjiu/07-cifa-jiufa-xue/09-mailiao-ciliao",
+   "rate": 9.9,
+   "chars": 7722,
+   "audioSeconds": 779.74
+  },
+  {
+   "key": "03-zhenjiu/07-cifa-jiufa-xue/10-anquan-shuzihua",
+   "rate": 10.75,
+   "chars": 7998,
+   "audioSeconds": 743.76
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/01-zhiliao-yuanze",
+   "rate": 8.07,
+   "chars": 8021,
+   "audioSeconds": 993.65
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/02-zhenzhi-tedian-chufang",
+   "rate": 11.01,
+   "chars": 7638,
+   "audioSeconds": 693.48
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/03-tedingxue-yingyong",
+   "rate": 12.88,
+   "chars": 7670,
+   "audioSeconds": 595.42
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/04-toumina-tongzheng",
+   "rate": 13.09,
+   "chars": 7237,
+   "audioSeconds": 552.86
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/05-neike-yi",
+   "rate": 10.71,
+   "chars": 7720,
+   "audioSeconds": 721.15
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/06-neike-er",
+   "rate": 12.19,
+   "chars": 7743,
+   "audioSeconds": 635.38
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/07-fuerke",
+   "rate": 12.89,
+   "chars": 7577,
+   "audioSeconds": 588
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/08-piwaike",
+   "rate": 12.97,
+   "chars": 7520,
+   "audioSeconds": 579.79
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/09-wuguan",
+   "rate": 12.95,
+   "chars": 7596,
+   "audioSeconds": 586.78
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/10-jizheng-qita",
+   "rate": 12.97,
+   "chars": 8140,
+   "audioSeconds": 627.46
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/11-zhiwuliu-zhu",
+   "rate": 12.43,
+   "chars": 7875,
+   "audioSeconds": 633.58
+  },
+  {
+   "key": "03-zhenjiu/08-zhenjiu-zhiliao-xue/12-yanjiu-jinzhan",
+   "rate": 14.28,
+   "chars": 8119,
+   "audioSeconds": 568.73
+  },
+  {
+   "key": "03-zhenjiu/09-kangfu-yixue-jichu/01-kangfu-gailun",
+   "rate": 11.2,
+   "chars": 8462,
+   "audioSeconds": 755.5
+  },
+  {
+   "key": "03-zhenjiu/09-kangfu-yixue-jichu/02-gongneng-pingding",
+   "rate": 15.06,
+   "chars": 8426,
+   "audioSeconds": 559.37
+  },
+  {
+   "key": "03-zhenjiu/09-kangfu-yixue-jichu/03-yundong-gongneng",
+   "rate": 11.65,
+   "chars": 8214,
+   "audioSeconds": 705.26
+  },
+  {
+   "key": "03-zhenjiu/09-kangfu-yixue-jichu/04-richeng-shenghuo",
+   "rate": 12.88,
+   "chars": 8457,
+   "audioSeconds": 656.66
+  },
+  {
+   "key": "03-zhenjiu/09-kangfu-yixue-jichu/05-yanyu-yinshi",
+   "rate": 12.51,
+   "chars": 8333,
+   "audioSeconds": 666.34
+  },
+  {
+   "key": "03-zhenjiu/09-kangfu-yixue-jichu/06-kangfu-huli",
+   "rate": 13.17,
+   "chars": 7834,
+   "audioSeconds": 594.62
+  },
+  {
+   "key": "03-zhenjiu/09-kangfu-yixue-jichu/07-shequ-changqi",
+   "rate": 12.84,
+   "chars": 8141,
+   "audioSeconds": 634.22
+  },
+  {
+   "key": "03-zhenjiu/09-kangfu-yixue-jichu/08-tuandui-lunli",
+   "rate": 13.44,
+   "chars": 8515,
+   "audioSeconds": 633.5
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/01-xulun-dingwei",
+   "rate": 14.44,
+   "chars": 7203,
+   "audioSeconds": 498.94
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/02-shuxue-xingtai",
+   "rate": 10.16,
+   "chars": 7361,
+   "audioSeconds": 724.27
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/03-jingluo-xianxiang",
+   "rate": 9.94,
+   "chars": 7434,
+   "audioSeconds": 747.84
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/04-xiaoying-tedian",
+   "rate": 9.57,
+   "chars": 7406,
+   "audioSeconds": 773.62
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/05-zhentong-jizhi",
+   "rate": 9.81,
+   "chars": 7758,
+   "audioSeconds": 791.18
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/06-shenjing-tiaojie",
+   "rate": 9.68,
+   "chars": 7616,
+   "audioSeconds": 786.6
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/07-neifen-mianyi",
+   "rate": 10.42,
+   "chars": 7182,
+   "audioSeconds": 688.94
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/08-xunhuan-huxi-xiaohua",
+   "rate": 8.86,
+   "chars": 7159,
+   "audioSeconds": 807.84
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/09-miniao-shengzhi-yundong",
+   "rate": 9.55,
+   "chars": 7329,
+   "audioSeconds": 767.23
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/10-fangfa-moxing",
+   "rate": 9.11,
+   "chars": 7487,
+   "audioSeconds": 821.69
+  },
+  {
+   "key": "03-zhenjiu/10-shiyan-zhenjiu-xue/11-xunzheng-qianyan",
+   "rate": 10.59,
+   "chars": 6355,
+   "audioSeconds": 600.07
+  },
+  {
+   "key": "03-zhenjiu/11-wuli-zhiliao/01-wuli-gailun",
+   "rate": 13.22,
+   "chars": 7720,
+   "audioSeconds": 583.85
+  },
+  {
+   "key": "03-zhenjiu/11-wuli-zhiliao/02-dianliao",
+   "rate": 11.06,
+   "chars": 7868,
+   "audioSeconds": 711.43
+  },
+  {
+   "key": "03-zhenjiu/11-wuli-zhiliao/03-reliao-guangliao",
+   "rate": 12.12,
+   "chars": 8121,
+   "audioSeconds": 670.25
+  },
+  {
+   "key": "03-zhenjiu/11-wuli-zhiliao/04-lengliao-chaosheng",
+   "rate": 10.84,
+   "chars": 7959,
+   "audioSeconds": 734.04
+  },
+  {
+   "key": "03-zhenjiu/11-wuli-zhiliao/05-yundong-jichu",
+   "rate": 12.42,
+   "chars": 7727,
+   "audioSeconds": 622.22
+  },
+  {
+   "key": "03-zhenjiu/11-wuli-zhiliao/06-guanjie-jili",
+   "rate": 12.17,
+   "chars": 7423,
+   "audioSeconds": 610.1
+  },
+  {
+   "key": "03-zhenjiu/11-wuli-zhiliao/07-pingheng-butai",
+   "rate": 12.58,
+   "chars": 7599,
+   "audioSeconds": 604.13
+  },
+  {
+   "key": "03-zhenjiu/11-wuli-zhiliao/08-fangan-fengxian",
+   "rate": 11.89,
+   "chars": 7674,
+   "audioSeconds": 645.17
+  },
+  {
+   "key": "03-zhenjiu/12-erxue-zhenduan-xue/01-yuanliu-lilun",
+   "rate": 11.7,
+   "chars": 7661,
+   "audioSeconds": 654.91
+  },
+  {
+   "key": "03-zhenjiu/12-erxue-zhenduan-xue/02-jiepou-fenqu",
+   "rate": 12.25,
+   "chars": 6066,
+   "audioSeconds": 495.38
+  },
+  {
+   "key": "03-zhenjiu/12-erxue-zhenduan-xue/03-dingwei",
+   "rate": 12.31,
+   "chars": 6669,
+   "audioSeconds": 541.8
+  },
+  {
+   "key": "03-zhenjiu/12-erxue-zhenduan-xue/04-zhenduan",
+   "rate": 10.57,
+   "chars": 6622,
+   "audioSeconds": 626.69
+  },
+  {
+   "key": "03-zhenjiu/12-erxue-zhenduan-xue/05-zhiliao-fangfa",
+   "rate": 16.29,
+   "chars": 6271,
+   "audioSeconds": 384.86
+  },
+  {
+   "key": "03-zhenjiu/12-erxue-zhenduan-xue/06-neike-yingyong",
+   "rate": 10.38,
+   "chars": 6640,
+   "audioSeconds": 639.58
+  },
+  {
+   "key": "03-zhenjiu/12-erxue-zhenduan-xue/07-fuer-wuguan",
+   "rate": 11.32,
+   "chars": 6109,
+   "audioSeconds": 539.62
+  },
+  {
+   "key": "03-zhenjiu/12-erxue-zhenduan-xue/08-anquan-guifan",
+   "rate": 11.51,
+   "chars": 5917,
+   "audioSeconds": 514.1
+  },
+  {
+   "key": "03-zhenjiu/13-zhendao-yixue/01-zhendao-gailun",
+   "rate": 26.65,
+   "chars": 6948,
+   "audioSeconds": 260.71
+  },
+  {
+   "key": "03-zhenjiu/13-zhendao-yixue/02-qixie-guifan",
+   "rate": 27.64,
+   "chars": 7155,
+   "audioSeconds": 258.86
+  },
+  {
+   "key": "03-zhenjiu/13-zhendao-yixue/03-ruanzuzhi-bingli",
+   "rate": 29.86,
+   "chars": 7211,
+   "audioSeconds": 241.51
+  },
+  {
+   "key": "03-zhenjiu/13-zhendao-yixue/04-jingjian-yaotui",
+   "rate": 30.24,
+   "chars": 7298,
+   "audioSeconds": 241.37
+  },
+  {
+   "key": "03-zhenjiu/13-zhendao-yixue/05-guanjie-jianqiao",
+   "rate": 32.19,
+   "chars": 7502,
+   "audioSeconds": 233.04
+  },
+  {
+   "key": "03-zhenjiu/13-zhendao-yixue/06-shenjing-kaya",
+   "rate": 31.21,
+   "chars": 7436,
+   "audioSeconds": 238.27
+  },
+  {
+   "key": "03-zhenjiu/13-zhendao-yixue/07-anquan-jinji",
+   "rate": 32.97,
+   "chars": 7564,
+   "audioSeconds": 229.39
+  },
+  {
+   "key": "03-zhenjiu/13-zhendao-yixue/08-liaoxiao-zhengju",
+   "rate": 34.3,
+   "chars": 7701,
+   "audioSeconds": 224.54
+  },
+  {
+   "key": "03-zhenjiu/14-zhenjiu-zhentong-mazui/01-tengtong-shengli",
+   "rate": 13.1,
+   "chars": 7649,
+   "audioSeconds": 583.9
+  },
+  {
+   "key": "03-zhenjiu/14-zhenjiu-zhentong-mazui/02-zhentong-jizhi",
+   "rate": 11.46,
+   "chars": 7956,
+   "audioSeconds": 694.49
+  },
+  {
+   "key": "03-zhenjiu/14-zhenjiu-zhentong-mazui/03-dianzhen-canshu",
+   "rate": 12.82,
+   "chars": 8188,
+   "audioSeconds": 638.47
+  },
+  {
+   "key": "03-zhenjiu/14-zhenjiu-zhentong-mazui/04-jixing-tong",
+   "rate": 15.18,
+   "chars": 8294,
+   "audioSeconds": 546.38
+  },
+  {
+   "key": "03-zhenjiu/14-zhenjiu-zhentong-mazui/05-manxing-tong",
+   "rate": 14.38,
+   "chars": 7505,
+   "audioSeconds": 521.81
+  },
+  {
+   "key": "03-zhenjiu/14-zhenjiu-zhentong-mazui/06-zhenci-mazui",
+   "rate": 15.85,
+   "chars": 8018,
+   "audioSeconds": 505.92
+  },
+  {
+   "key": "03-zhenjiu/14-zhenjiu-zhentong-mazui/07-weishouqi",
+   "rate": 14.12,
+   "chars": 7901,
+   "audioSeconds": 559.46
+  },
+  {
+   "key": "03-zhenjiu/14-zhenjiu-zhentong-mazui/08-anquan-zhengju",
+   "rate": 14.39,
+   "chars": 7383,
+   "audioSeconds": 512.95
+  },
+  {
+   "key": "03-zhenjiu/15-zhongyi-kangfu-xue/01-zhongyi-kangfu-gailun",
+   "rate": 10.25,
+   "chars": 7874,
+   "audioSeconds": 767.95
+  },
+  {
+   "key": "03-zhenjiu/15-zhongyi-kangfu-xue/02-bianzheng-pingding",
+   "rate": 11.51,
+   "chars": 7432,
+   "audioSeconds": 645.48
+  },
+  {
+   "key": "03-zhenjiu/15-zhongyi-kangfu-xue/03-zhongyao-kangfu",
+   "rate": 12.31,
+   "chars": 7693,
+   "audioSeconds": 624.96
+  },
+  {
+   "key": "03-zhenjiu/15-zhongyi-kangfu-xue/04-zhenjiu-kangfu",
+   "rate": 10.9,
+   "chars": 7682,
+   "audioSeconds": 704.81
+  },
+  {
+   "key": "03-zhenjiu/15-zhongyi-kangfu-xue/05-tuina-kangfu",
+   "rate": 12.04,
+   "chars": 8739,
+   "audioSeconds": 725.74
+  },
+  {
+   "key": "03-zhenjiu/15-zhongyi-kangfu-xue/06-qigong-kangfu",
+   "rate": 12.03,
+   "chars": 8189,
+   "audioSeconds": 680.98
+  },
+  {
+   "key": "03-zhenjiu/15-zhongyi-kangfu-xue/07-yinshi-qingzhi",
+   "rate": 11.33,
+   "chars": 8259,
+   "audioSeconds": 729.14
+  },
+  {
+   "key": "03-zhenjiu/15-zhongyi-kangfu-xue/08-zhongfeng-kangfu",
+   "rate": 11.7,
+   "chars": 8289,
+   "audioSeconds": 708.38
+  },
+  {
+   "key": "03-zhenjiu/15-zhongyi-kangfu-xue/09-gushang-manbing",
+   "rate": 11.52,
+   "chars": 8511,
+   "audioSeconds": 738.96
+  },
+  {
+   "key": "03-zhenjiu/15-zhongyi-kangfu-xue/10-shequ-jiating",
+   "rate": 12.24,
+   "chars": 8280,
+   "audioSeconds": 676.39
+  },
+  {
+   "key": "03-zhenjiu/16-zhenjiu-xue/01-xulun",
+   "rate": 9.3,
+   "chars": 7285,
+   "audioSeconds": 783.65
+  },
+  {
+   "key": "03-zhenjiu/16-zhenjiu-xue/04-shoutaiyin-feijing",
+   "rate": 8.19,
+   "chars": 6738,
+   "audioSeconds": 822.38
+  },
+  {
+   "key": "03-zhenjiu/16-zhenjiu-xue/05-shouyangming-dachangjing",
+   "rate": 8.09,
+   "chars": 6867,
+   "audioSeconds": 848.33
+  },
+  {
+   "key": "03-zhenjiu/16-zhenjiu-xue/06-zuyangming-weijing",
+   "rate": 9.62,
+   "chars": 7630,
+   "audioSeconds": 793.06
+  },
+  {
+   "key": "03-zhenjiu/16-zhenjiu-xue/18-jingwai-qixue",
+   "rate": 12.49,
+   "chars": 7359,
+   "audioSeconds": 589.37
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/01-gaishu-yanbian",
+   "rate": 12.54,
+   "chars": 7177,
+   "audioSeconds": 572.4
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/02-liupai-xingcheng",
+   "rate": 9.86,
+   "chars": 7289,
+   "audioSeconds": 738.94
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/03-neijing-sixiang",
+   "rate": 8.96,
+   "chars": 8009,
+   "audioSeconds": 893.4
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/04-nanjing-shanghan",
+   "rate": 9.35,
+   "chars": 7726,
+   "audioSeconds": 826.42
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/05-jintang-yijia",
+   "rate": 9.32,
+   "chars": 7775,
+   "audioSeconds": 833.88
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/06-songjinyuan-yijia",
+   "rate": 8.87,
+   "chars": 7705,
+   "audioSeconds": 868.49
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/07-mingdai-yijia",
+   "rate": 23.22,
+   "chars": 7779,
+   "audioSeconds": 334.97
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/08-qingdai-yijia",
+   "rate": 8.76,
+   "chars": 7891,
+   "audioSeconds": 900.65
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/09-jindai-yijia",
+   "rate": 8.86,
+   "chars": 7682,
+   "audioSeconds": 866.66
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/10-dangdai-liupai",
+   "rate": 9.23,
+   "chars": 7801,
+   "audioSeconds": 844.97
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/11-linchuang-chuancheng",
+   "rate": 9.31,
+   "chars": 7952,
+   "audioSeconds": 853.78
+  },
+  {
+   "key": "03-zhenjiu/17-gejia-zhenjiu-xueshuo/12-shuzihua-ai",
+   "rate": 9.32,
+   "chars": 7937,
+   "audioSeconds": 851.83
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/01-gaishu-yanbian",
+   "rate": 11.66,
+   "chars": 7828,
+   "audioSeconds": 671.45
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/02-lilun-jichu",
+   "rate": 10.09,
+   "chars": 7871,
+   "audioSeconds": 780.12
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/03-jiben-neirong",
+   "rate": 9.35,
+   "chars": 7700,
+   "audioSeconds": 823.54
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/04-gongli-guanxi",
+   "rate": 9.77,
+   "chars": 7528,
+   "audioSeconds": 770.18
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/05-yijinjing",
+   "rate": 9.27,
+   "chars": 7902,
+   "audioSeconds": 852.86
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/06-shaolin-neigong",
+   "rate": 9.4,
+   "chars": 7496,
+   "audioSeconds": 797.28
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/07-wuqinxi",
+   "rate": 9.73,
+   "chars": 7679,
+   "audioSeconds": 789.6
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/08-baduanjin",
+   "rate": 9.78,
+   "chars": 7534,
+   "audioSeconds": 770.47
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/09-liuzijue-qita",
+   "rate": 9.33,
+   "chars": 7724,
+   "audioSeconds": 827.45
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/10-zhuanxiang-gongli",
+   "rate": 9.16,
+   "chars": 7638,
+   "audioSeconds": 834.05
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/11-linchuang-yingyong",
+   "rate": 8.68,
+   "chars": 7426,
+   "audioSeconds": 855.12
+  },
+  {
+   "key": "03-zhenjiu/18-tuina-gongfa-xue/12-xiandai-shuzihua",
+   "rate": 8.51,
+   "chars": 7405,
+   "audioSeconds": 870.65
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/01-gaishu-tixi",
+   "rate": 9.61,
+   "chars": 7323,
+   "audioSeconds": 761.69
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/02-zhiliao-jichu",
+   "rate": 9.56,
+   "chars": 7640,
+   "audioSeconds": 798.91
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/03-jizhu-bingzheng",
+   "rate": 8.2,
+   "chars": 6735,
+   "audioSeconds": 821.83
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/04-guguanjie-jinshang",
+   "rate": 8.99,
+   "chars": 6594,
+   "audioSeconds": 733.42
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/06-fuke-bingzheng",
+   "rate": 8.03,
+   "chars": 7303,
+   "audioSeconds": 909.91
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/07-erke-bingzheng",
+   "rate": 10.29,
+   "chars": 7427,
+   "audioSeconds": 722.09
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/08-wuguan-qita",
+   "rate": 10.45,
+   "chars": 7202,
+   "audioSeconds": 689.21
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/09-yundong-kangfu",
+   "rate": 9.9,
+   "chars": 7134,
+   "audioSeconds": 720.55
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/10-anquan-yichang",
+   "rate": 10.75,
+   "chars": 7561,
+   "audioSeconds": 703.03
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/11-xiandai-yanzheng",
+   "rate": 11.61,
+   "chars": 7548,
+   "audioSeconds": 650.33
+  },
+  {
+   "key": "03-zhenjiu/19-tuina-zhiliao-xue/12-shuzihua-ai",
+   "rate": 9.37,
+   "chars": 7487,
+   "audioSeconds": 799.37
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/01-fazhan-jianshi",
+   "rate": 11.12,
+   "chars": 7780,
+   "audioSeconds": 699.6
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/02-jichu-zhishi",
+   "rate": 9.76,
+   "chars": 7814,
+   "audioSeconds": 801.02
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/03-zhiliao-gaiyao",
+   "rate": 10.13,
+   "chars": 7156,
+   "audioSeconds": 706.61
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/04-changyong-shoufa",
+   "rate": 10.18,
+   "chars": 7333,
+   "audioSeconds": 720.48
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/05-teding-xue",
+   "rate": 10.95,
+   "chars": 7267,
+   "audioSeconds": 663.65
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/06-feixi-bingzheng",
+   "rate": 9.03,
+   "chars": 8064,
+   "audioSeconds": 893.35
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/07-pixi-bingzheng",
+   "rate": 40.91,
+   "chars": 7365,
+   "audioSeconds": 180.05
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/08-xinganxi-bingzheng",
+   "rate": 42.01,
+   "chars": 7619,
+   "audioSeconds": 181.34
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/09-shenxi-wuguan",
+   "rate": 41.21,
+   "chars": 7292,
+   "audioSeconds": 176.93
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/10-xinshenger-zabing",
+   "rate": 39.27,
+   "chars": 7521,
+   "audioSeconds": 191.52
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/11-baojian-tuina",
+   "rate": 38.7,
+   "chars": 7561,
+   "audioSeconds": 195.36
+  },
+  {
+   "key": "03-zhenjiu/20-xiaoer-tuina-xue/12-anquan-shuzihua",
+   "rate": 41.26,
+   "chars": 7452,
+   "audioSeconds": 180.6
+  },
+  {
+   "key": "04-gushang/01-zhongyi-yundong-xue/01-gailun-yuanliu",
+   "rate": 17.83,
+   "chars": 7967,
+   "audioSeconds": 446.88
+  },
+  {
+   "key": "04-gushang/01-zhongyi-yundong-xue/02-lilun-jichu",
+   "rate": 15.94,
+   "chars": 8137,
+   "audioSeconds": 510.58
+  },
+  {
+   "key": "04-gushang/01-zhongyi-yundong-xue/03-gongneng-suzhi",
+   "rate": 13.86,
+   "chars": 7820,
+   "audioSeconds": 564.02
+  },
+  {
+   "key": "04-gushang/01-zhongyi-yundong-xue/04-daoyin-chufang",
+   "rate": 14.97,
+   "chars": 7656,
+   "audioSeconds": 511.54
+  },
+  {
+   "key": "04-gushang/01-zhongyi-yundong-xue/05-guanjie-jianrou",
+   "rate": 16.88,
+   "chars": 8390,
+   "audioSeconds": 497.14
+  },
+  {
+   "key": "04-gushang/01-zhongyi-yundong-xue/06-jili-naili",
+   "rate": 13.64,
+   "chars": 8218,
+   "audioSeconds": 602.28
+  },
+  {
+   "key": "04-gushang/01-zhongyi-yundong-xue/07-pingheng-diedao",
+   "rate": 15.37,
+   "chars": 8172,
+   "audioSeconds": 531.74
+  },
+  {
+   "key": "04-gushang/01-zhongyi-yundong-xue/08-shanghai-yufang",
+   "rate": 12.74,
+   "chars": 7970,
+   "audioSeconds": 625.68
+  },
+  {
+   "key": "04-gushang/02-yao-shang-jiepou/01-gu-jiegou",
+   "rate": 11.41,
+   "chars": 7906,
+   "audioSeconds": 693.07
+  },
+  {
+   "key": "04-gushang/02-yao-shang-jiepou/02-gu-fayu",
+   "rate": 11.91,
+   "chars": 8013,
+   "audioSeconds": 672.77
+  },
+  {
+   "key": "04-gushang/02-yao-shang-jiepou/03-guanjie",
+   "rate": 12.84,
+   "chars": 7729,
+   "audioSeconds": 601.8
+  },
+  {
+   "key": "04-gushang/02-yao-shang-jiepou/04-ji-jinmo",
+   "rate": 13.66,
+   "chars": 8432,
+   "audioSeconds": 617.38
+  },
+  {
+   "key": "04-gushang/02-yao-shang-jiepou/05-shenjing-xueguan",
+   "rate": 14.01,
+   "chars": 8645,
+   "audioSeconds": 616.87
+  },
+  {
+   "key": "04-gushang/02-yao-shang-jiepou/06-jizhu-jiepou",
+   "rate": 15.3,
+   "chars": 8640,
+   "audioSeconds": 564.82
+  },
+  {
+   "key": "04-gushang/02-yao-shang-jiepou/07-shangzhi",
+   "rate": 14.14,
+   "chars": 9369,
+   "audioSeconds": 662.38
+  },
+  {
+   "key": "04-gushang/02-yao-shang-jiepou/08-xiazhi",
+   "rate": 15.28,
+   "chars": 8782,
+   "audioSeconds": 574.61
+  },
+  {
+   "key": "04-gushang/02-yao-shang-jiepou/09-biaozhi",
+   "rate": 14.58,
+   "chars": 8770,
+   "audioSeconds": 601.68
+  },
+  {
+   "key": "04-gushang/02-yao-shang-jiepou/10-yingxiang-jiepou",
+   "rate": 12.43,
+   "chars": 9271,
+   "audioSeconds": 745.9
+  },
+  {
+   "key": "04-gushang/03-gushang-kexue-jichu/01-jianshi-bingyin",
+   "rate": 12.24,
+   "chars": 8178,
+   "audioSeconds": 668.3
+  },
+  {
+   "key": "04-gushang/03-gushang-kexue-jichu/02-linchuang-zhencha",
+   "rate": 13.63,
+   "chars": 7516,
+   "audioSeconds": 551.59
+  },
+  {
+   "key": "04-gushang/03-gushang-kexue-jichu/03-zhiliao-fangfa",
+   "rate": 12.42,
+   "chars": 7719,
+   "audioSeconds": 621.29
+  },
+  {
+   "key": "04-gushang/03-gushang-kexue-jichu/04-chuangshang-jijiu",
+   "rate": 12.63,
+   "chars": 7734,
+   "audioSeconds": 612.38
+  },
+  {
+   "key": "04-gushang/03-gushang-kexue-jichu/05-guzhe-yi",
+   "rate": 13.34,
+   "chars": 7752,
+   "audioSeconds": 581.04
+  },
+  {
+   "key": "04-gushang/03-gushang-kexue-jichu/06-guzhe-er",
+   "rate": 12.82,
+   "chars": 7729,
+   "audioSeconds": 603.02
+  },
+  {
+   "key": "04-gushang/03-gushang-kexue-jichu/07-tuowei",
+   "rate": 11.94,
+   "chars": 7794,
+   "audioSeconds": 652.92
+  },
+  {
+   "key": "04-gushang/03-gushang-kexue-jichu/08-jinshang",
+   "rate": 10.31,
+   "chars": 7961,
+   "audioSeconds": 772.32
+  },
+  {
+   "key": "04-gushang/03-gushang-kexue-jichu/09-neishang-gubing",
+   "rate": 10.95,
+   "chars": 7829,
+   "audioSeconds": 714.84
+  },
+  {
+   "key": "04-gushang/03-gushang-kexue-jichu/10-kangfu-shuzihua",
+   "rate": 10.11,
+   "chars": 7780,
+   "audioSeconds": 769.73
+  },
+  {
+   "key": "04-gushang/04-chuangshang-jijiu-xue/01-jijiu-gailun",
+   "rate": 15.55,
+   "chars": 8203,
+   "audioSeconds": 527.62
+  },
+  {
+   "key": "04-gushang/04-chuangshang-jijiu-xue/02-xianchang-huli",
+   "rate": 13.84,
+   "chars": 8179,
+   "audioSeconds": 590.76
+  },
+  {
+   "key": "04-gushang/04-chuangshang-jijiu-xue/03-chuxue-shuke",
+   "rate": 13.85,
+   "chars": 8145,
+   "audioSeconds": 588
+  },
+  {
+   "key": "04-gushang/04-chuangshang-jijiu-xue/04-lunao-jizhu",
+   "rate": 14.67,
+   "chars": 8573,
+   "audioSeconds": 584.3
+  },
+  {
+   "key": "04-gushang/04-chuangshang-jijiu-xue/05-xiongfu",
+   "rate": 17.66,
+   "chars": 8333,
+   "audioSeconds": 471.79
+  },
+  {
+   "key": "04-gushang/04-chuangshang-jijiu-xue/06-sizhi-guzhe-tuowei",
+   "rate": 13.93,
+   "chars": 8216,
+   "audioSeconds": 589.82
+  },
+  {
+   "key": "04-gushang/04-chuangshang-jijiu-xue/07-shaoshang-jishang",
+   "rate": 13.63,
+   "chars": 8438,
+   "audioSeconds": 618.96
+  },
+  {
+   "key": "04-gushang/04-chuangshang-jijiu-xue/08-zainan-zhuanyun",
+   "rate": 14.52,
+   "chars": 8450,
+   "audioSeconds": 581.95
+  },
+  {
+   "key": "04-gushang/05-yundong-yixue/01-gailun",
+   "rate": 14.04,
+   "chars": 7671,
+   "audioSeconds": 546.31
+  },
+  {
+   "key": "04-gushang/05-yundong-yixue/02-sunshang-jizhi",
+   "rate": 14.99,
+   "chars": 7332,
+   "audioSeconds": 489.05
+  },
+  {
+   "key": "04-gushang/05-yundong-yixue/03-pinggu-yingxiang",
+   "rate": 13.93,
+   "chars": 7910,
+   "audioSeconds": 567.72
+  },
+  {
+   "key": "04-gushang/05-yundong-yixue/04-jixing-chuli",
+   "rate": 16.52,
+   "chars": 7758,
+   "audioSeconds": 469.63
+  },
+  {
+   "key": "04-gushang/05-yundong-yixue/05-sizhi-sunshang",
+   "rate": 14.33,
+   "chars": 8024,
+   "audioSeconds": 559.8
+  },
+  {
+   "key": "04-gushang/05-yundong-yixue/06-qugan-guoyong",
+   "rate": 14.61,
+   "chars": 7894,
+   "audioSeconds": 540.46
+  },
+  {
+   "key": "04-gushang/05-yundong-yixue/07-fanghu-xunlian",
+   "rate": 15.27,
+   "chars": 7819,
+   "audioSeconds": 512.16
+  },
+  {
+   "key": "04-gushang/05-yundong-yixue/08-chongfan-yundong",
+   "rate": 14.39,
+   "chars": 7936,
+   "audioSeconds": 551.62
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/01-xulun-lilun",
+   "rate": 11.24,
+   "chars": 7758,
+   "audioSeconds": 690.31
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/02-shoufa-gailun",
+   "rate": 19.46,
+   "chars": 7862,
+   "audioSeconds": 404.09
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/03-zhenggu-bafa",
+   "rate": 13.53,
+   "chars": 7717,
+   "audioSeconds": 570.41
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/04-guzhe-zonglun",
+   "rate": 11.83,
+   "chars": 7633,
+   "audioSeconds": 644.98
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/05-shangzhi-guzhe",
+   "rate": 12.01,
+   "chars": 7510,
+   "audioSeconds": 625.42
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/06-xiazhi-guzhe",
+   "rate": 13.57,
+   "chars": 7518,
+   "audioSeconds": 553.87
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/07-qugan-guzhe",
+   "rate": 14.06,
+   "chars": 7583,
+   "audioSeconds": 539.38
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/08-guanjie-tuowei",
+   "rate": 13.77,
+   "chars": 7682,
+   "audioSeconds": 557.71
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/09-jinshang-zonglun",
+   "rate": 13.98,
+   "chars": 7611,
+   "audioSeconds": 544.46
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/10-jingjian-yaotui",
+   "rate": 15.16,
+   "chars": 7936,
+   "audioSeconds": 523.56
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/11-sizhi-xiaoer",
+   "rate": 14.77,
+   "chars": 7611,
+   "audioSeconds": 515.18
+  },
+  {
+   "key": "04-gushang/06-zhongyi-zhenggu-xue/12-gubing-kangfu",
+   "rate": 14.33,
+   "chars": 7648,
+   "audioSeconds": 533.62
+  },
+  {
+   "key": "04-gushang/07-zhongyi-jinshang-xue/01-jinshang-zonglun",
+   "rate": 11.91,
+   "chars": 7836,
+   "audioSeconds": 657.84
+  },
+  {
+   "key": "04-gushang/07-zhongyi-jinshang-xue/02-bingli-fenqi",
+   "rate": 14.4,
+   "chars": 7819,
+   "audioSeconds": 543.02
+  },
+  {
+   "key": "04-gushang/07-zhongyi-jinshang-xue/03-zhencha",
+   "rate": 15.6,
+   "chars": 7807,
+   "audioSeconds": 500.3
+  },
+  {
+   "key": "04-gushang/07-zhongyi-jinshang-xue/04-shoufa-guding",
+   "rate": 14.06,
+   "chars": 7536,
+   "audioSeconds": 536.14
+  },
+  {
+   "key": "04-gushang/07-zhongyi-jinshang-xue/05-jingbu",
+   "rate": 10.16,
+   "chars": 7931,
+   "audioSeconds": 780.96
+  },
+  {
+   "key": "04-gushang/07-zhongyi-jinshang-xue/06-jianbu",
+   "rate": 11.87,
+   "chars": 7954,
+   "audioSeconds": 670.34
+  },
+  {
+   "key": "04-gushang/07-zhongyi-jinshang-xue/07-yaobei",
+   "rate": 12.05,
+   "chars": 8020,
+   "audioSeconds": 665.54
+  },
+  {
+   "key": "04-gushang/07-zhongyi-jinshang-xue/08-xihuai",
+   "rate": 11.25,
+   "chars": 8188,
+   "audioSeconds": 728.06
+  },
+  {
+   "key": "04-gushang/07-zhongyi-jinshang-xue/09-qita",
+   "rate": 13.52,
+   "chars": 7726,
+   "audioSeconds": 571.27
+  },
+  {
+   "key": "04-gushang/07-zhongyi-jinshang-xue/10-kangfu",
+   "rate": 15.71,
+   "chars": 8374,
+   "audioSeconds": 532.92
+  },
+  {
+   "key": "04-gushang/08-gushang-shoufa-zhiliao/01-shoufa-jichu",
+   "rate": 11.65,
+   "chars": 7511,
+   "audioSeconds": 644.45
+  },
+  {
+   "key": "04-gushang/08-gushang-shoufa-zhiliao/02-zhenggu-bafa",
+   "rate": 10.57,
+   "chars": 7669,
+   "audioSeconds": 725.21
+  },
+  {
+   "key": "04-gushang/08-gushang-shoufa-zhiliao/03-ruanzuzhi-shoufa",
+   "rate": 13.59,
+   "chars": 7590,
+   "audioSeconds": 558.38
+  },
+  {
+   "key": "04-gushang/08-gushang-shoufa-zhiliao/04-zhenggu-shoufa",
+   "rate": 13.17,
+   "chars": 7454,
+   "audioSeconds": 565.8
+  },
+  {
+   "key": "04-gushang/08-gushang-shoufa-zhiliao/05-jingjian",
+   "rate": 11.79,
+   "chars": 7468,
+   "audioSeconds": 633.48
+  },
+  {
+   "key": "04-gushang/08-gushang-shoufa-zhiliao/06-yaotui",
+   "rate": 12.8,
+   "chars": 7182,
+   "audioSeconds": 560.98
+  },
+  {
+   "key": "04-gushang/08-gushang-shoufa-zhiliao/07-guanjie-songdong",
+   "rate": 14.46,
+   "chars": 7701,
+   "audioSeconds": 532.7
+  },
+  {
+   "key": "04-gushang/08-gushang-shoufa-zhiliao/08-xiaoer-shoufa",
+   "rate": 13.14,
+   "chars": 7799,
+   "audioSeconds": 593.74
+  },
+  {
+   "key": "04-gushang/08-gushang-shoufa-zhiliao/09-fengxian-jinji",
+   "rate": 13.24,
+   "chars": 7045,
+   "audioSeconds": 532.2
+  },
+  {
+   "key": "04-gushang/08-gushang-shoufa-zhiliao/10-pingjia",
+   "rate": 12.74,
+   "chars": 7365,
+   "audioSeconds": 578.02
+  },
+  {
+   "key": "04-gushang/09-guke-yingxiang-zhenduan/01-xulun-jishu",
+   "rate": 11.41,
+   "chars": 8035,
+   "audioSeconds": 703.92
+  },
+  {
+   "key": "04-gushang/09-guke-yingxiang-zhenduan/02-zhengchang-jiepou",
+   "rate": 12.38,
+   "chars": 8024,
+   "audioSeconds": 647.9
+  },
+  {
+   "key": "04-gushang/09-guke-yingxiang-zhenduan/03-jiben-bingbian",
+   "rate": 12.76,
+   "chars": 8460,
+   "audioSeconds": 663.26
+  },
+  {
+   "key": "04-gushang/09-guke-yingxiang-zhenduan/04-guzhe-tuowei",
+   "rate": 11.49,
+   "chars": 8320,
+   "audioSeconds": 723.96
+  },
+  {
+   "key": "04-gushang/09-guke-yingxiang-zhenduan/05-guanjie-chuangshang",
+   "rate": 13.96,
+   "chars": 9168,
+   "audioSeconds": 656.54
+  },
+  {
+   "key": "04-gushang/09-guke-yingxiang-zhenduan/06-jizhu-sunshang",
+   "rate": 14.16,
+   "chars": 9110,
+   "audioSeconds": 643.46
+  },
+  {
+   "key": "04-gushang/09-guke-yingxiang-zhenduan/07-jizhu-tuibian",
+   "rate": 14.84,
+   "chars": 9902,
+   "audioSeconds": 667.34
+  },
+  {
+   "key": "04-gushang/09-guke-yingxiang-zhenduan/08-ganran-yanxing",
+   "rate": 16.96,
+   "chars": 10035,
+   "audioSeconds": 591.86
+  },
+  {
+   "key": "04-gushang/09-guke-yingxiang-zhenduan/09-guhuaisi-daixie",
+   "rate": 19.16,
+   "chars": 10904,
+   "audioSeconds": 569.16
+  },
+  {
+   "key": "04-gushang/09-guke-yingxiang-zhenduan/10-zhongliu-ertong-jieru",
+   "rate": 14.09,
+   "chars": 7836,
+   "audioSeconds": 556.32
+  },
+  {
+   "key": "04-gushang/10-jizhu-bing-xue/01-jiepou-lixue",
+   "rate": 12.2,
+   "chars": 7771,
+   "audioSeconds": 636.94
+  },
+  {
+   "key": "04-gushang/10-jizhu-bing-xue/02-yingxiang-zhenduan",
+   "rate": 13.69,
+   "chars": 7603,
+   "audioSeconds": 555.22
+  },
+  {
+   "key": "04-gushang/10-jizhu-bing-xue/03-jingzhuibing",
+   "rate": 16,
+   "chars": 8037,
+   "audioSeconds": 502.18
+  },
+  {
+   "key": "04-gushang/10-jizhu-bing-xue/04-jingzhu-sunshang",
+   "rate": 14.99,
+   "chars": 7887,
+   "audioSeconds": 525.98
+  },
+  {
+   "key": "04-gushang/10-jizhu-bing-xue/05-yaojianpan",
+   "rate": 15.7,
+   "chars": 8227,
+   "audioSeconds": 523.85
+  },
+  {
+   "key": "04-gushang/10-jizhu-bing-xue/06-yaozhuiguan-xiazhai",
+   "rate": 12.24,
+   "chars": 7796,
+   "audioSeconds": 636.67
+  },
+  {
+   "key": "04-gushang/10-jizhu-bing-xue/07-cewan",
+   "rate": 12.39,
+   "chars": 7962,
+   "audioSeconds": 642.5
+  },
+  {
+   "key": "04-gushang/10-jizhu-bing-xue/08-guzhishusong-guzhe",
+   "rate": 12.43,
+   "chars": 8017,
+   "audioSeconds": 645.17
+  },
+  {
+   "key": "04-gushang/10-jizhu-bing-xue/09-shoufa-shoushu",
+   "rate": 12.92,
+   "chars": 8127,
+   "audioSeconds": 629.06
+  },
+  {
+   "key": "04-gushang/10-jizhu-bing-xue/10-kangfu",
+   "rate": 12.38,
+   "chars": 8051,
+   "audioSeconds": 650.42
+  },
+  {
+   "key": "04-gushang/11-guanjie-bing-xue/01-gailun-bingyin",
+   "rate": 11.66,
+   "chars": 8211,
+   "audioSeconds": 704.42
+  },
+  {
+   "key": "04-gushang/11-guanjie-bing-xue/02-linchuang-zhencha",
+   "rate": 13.9,
+   "chars": 8495,
+   "audioSeconds": 611.35
+  },
+  {
+   "key": "04-gushang/11-guanjie-bing-xue/03-zhiliao-fangfa",
+   "rate": 12.25,
+   "chars": 8340,
+   "audioSeconds": 680.86
+  },
+  {
+   "key": "04-gushang/11-guanjie-bing-xue/04-huamou-guanjieyan",
+   "rate": 12.69,
+   "chars": 8320,
+   "audioSeconds": 655.42
+  },
+  {
+   "key": "04-gushang/11-guanjie-bing-xue/05-gujiehe",
+   "rate": 19.86,
+   "chars": 8272,
+   "audioSeconds": 416.45
+  },
+  {
+   "key": "04-gushang/11-guanjie-bing-xue/06-guzhongliu",
+   "rate": 11.76,
+   "chars": 8422,
+   "audioSeconds": 716.06
+  },
+  {
+   "key": "04-gushang/11-guanjie-bing-xue/07-gudaixie",
+   "rate": 10.91,
+   "chars": 8420,
+   "audioSeconds": 771.94
+  },
+  {
+   "key": "04-gushang/11-guanjie-bing-xue/08-guhuaisi",
+   "rate": 12.17,
+   "chars": 8301,
+   "audioSeconds": 682.1
+  },
+  {
+   "key": "04-gushang/11-guanjie-bing-xue/09-tuixing-mianyi",
+   "rate": 9.51,
+   "chars": 8365,
+   "audioSeconds": 879.17
+  },
+  {
+   "key": "04-gushang/11-guanjie-bing-xue/10-jixing-kangfu",
+   "rate": 10.89,
+   "chars": 8327,
+   "audioSeconds": 764.5
+  },
+  {
+   "key": "04-gushang/12-guzhishusong-tuibian/01-gudaixie-jichu",
+   "rate": 14.79,
+   "chars": 8432,
+   "audioSeconds": 570.26
+  },
+  {
+   "key": "04-gushang/12-guzhishusong-tuibian/02-zhenduan-pinggu",
+   "rate": 13.12,
+   "chars": 7953,
+   "audioSeconds": 606.19
+  },
+  {
+   "key": "04-gushang/12-guzhishusong-tuibian/03-guzhishusong",
+   "rate": 13.48,
+   "chars": 8050,
+   "audioSeconds": 597.34
+  },
+  {
+   "key": "04-gushang/12-guzhishusong-tuibian/04-guguanjieyan",
+   "rate": 21.12,
+   "chars": 8006,
+   "audioSeconds": 379.15
+  },
+  {
+   "key": "04-gushang/12-guzhishusong-tuibian/05-tuibian-yingxiang",
+   "rate": 11.5,
+   "chars": 8187,
+   "audioSeconds": 712.01
+  },
+  {
+   "key": "04-gushang/12-guzhishusong-tuibian/06-yaowu",
+   "rate": 10.52,
+   "chars": 7932,
+   "audioSeconds": 754.34
+  },
+  {
+   "key": "04-gushang/12-guzhishusong-tuibian/07-kangfu-diedao",
+   "rate": 11.71,
+   "chars": 8087,
+   "audioSeconds": 690.86
+  },
+  {
+   "key": "04-gushang/12-guzhishusong-tuibian/08-changqi-guanli",
+   "rate": 10.19,
+   "chars": 8046,
+   "audioSeconds": 789.6
+  },
+  {
+   "key": "04-gushang/13-zhongyi-zhengji-xue/01-yuanliu-lilun",
+   "rate": 11.82,
+   "chars": 8305,
+   "audioSeconds": 702.62
+  },
+  {
+   "key": "04-gushang/13-zhongyi-zhengji-xue/02-jiepou-lixue",
+   "rate": 11.51,
+   "chars": 8173,
+   "audioSeconds": 710.38
+  },
+  {
+   "key": "04-gushang/13-zhongyi-zhengji-xue/03-yingxiang-pinggu",
+   "rate": 12.45,
+   "chars": 8172,
+   "audioSeconds": 656.3
+  },
+  {
+   "key": "04-gushang/13-zhongyi-zhengji-xue/04-shoufa-tixi",
+   "rate": 12.81,
+   "chars": 8068,
+   "audioSeconds": 629.64
+  },
+  {
+   "key": "04-gushang/13-zhongyi-zhengji-xue/05-jingzhui",
+   "rate": 11.13,
+   "chars": 8320,
+   "audioSeconds": 747.26
+  },
+  {
+   "key": "04-gushang/13-zhongyi-zhengji-xue/06-xiongyaozhui",
+   "rate": 12.55,
+   "chars": 8155,
+   "audioSeconds": 649.56
+  },
+  {
+   "key": "04-gushang/13-zhongyi-zhengji-xue/07-gupen-xiayao",
+   "rate": 12.75,
+   "chars": 8153,
+   "audioSeconds": 639.31
+  },
+  {
+   "key": "04-gushang/13-zhongyi-zhengji-xue/08-fengxian-liaoxiao",
+   "rate": 12.56,
+   "chars": 8041,
+   "audioSeconds": 640.3
+  },
+  {
+   "key": "04-gushang/14-kangfu-gongcheng-zhiju/01-gailun",
+   "rate": 13.37,
+   "chars": 8350,
+   "audioSeconds": 624.43
+  },
+  {
+   "key": "04-gushang/14-kangfu-gongcheng-zhiju/02-fenlei-cailiao",
+   "rate": 17.46,
+   "chars": 9516,
+   "audioSeconds": 544.94
+  },
+  {
+   "key": "04-gushang/14-kangfu-gongcheng-zhiju/03-jizhu-zhiju",
+   "rate": 15.5,
+   "chars": 8851,
+   "audioSeconds": 570.94
+  },
+  {
+   "key": "04-gushang/14-kangfu-gongcheng-zhiju/04-shangzhi-zhiju",
+   "rate": 15.97,
+   "chars": 9315,
+   "audioSeconds": 583.37
+  },
+  {
+   "key": "04-gushang/14-kangfu-gongcheng-zhiju/05-xiazhi-zhiju",
+   "rate": 15.41,
+   "chars": 9390,
+   "audioSeconds": 609.31
+  },
+  {
+   "key": "04-gushang/14-kangfu-gongcheng-zhiju/06-zuxie-yali",
+   "rate": 15.53,
+   "chars": 9246,
+   "audioSeconds": 595.32
+  },
+  {
+   "key": "04-gushang/14-kangfu-gongcheng-zhiju/07-zhuxing-fuzhu",
+   "rate": 14.91,
+   "chars": 8273,
+   "audioSeconds": 554.95
+  },
+  {
+   "key": "04-gushang/14-kangfu-gongcheng-zhiju/08-pinggu-suifang",
+   "rate": 15.76,
+   "chars": 9025,
+   "audioSeconds": 572.5
+  },
+  {
+   "key": "04-gushang/15-gushang-kangfu-pingding/01-pingding-gailun",
+   "rate": 19.14,
+   "chars": 7999,
+   "audioSeconds": 417.94
+  },
+  {
+   "key": "04-gushang/15-gushang-kangfu-pingding/02-guanjie-jili",
+   "rate": 16.18,
+   "chars": 8953,
+   "audioSeconds": 553.3
+  },
+  {
+   "key": "04-gushang/15-gushang-kangfu-pingding/03-pingheng-butai",
+   "rate": 16.65,
+   "chars": 8262,
+   "audioSeconds": 496.22
+  },
+  {
+   "key": "04-gushang/15-gushang-kangfu-pingding/04-adl-shenghuo",
+   "rate": 16.44,
+   "chars": 8546,
+   "audioSeconds": 519.94
+  },
+  {
+   "key": "04-gushang/15-gushang-kangfu-pingding/05-tengtong-xinli",
+   "rate": 15.6,
+   "chars": 8379,
+   "audioSeconds": 537.14
+  },
+  {
+   "key": "04-gushang/15-gushang-kangfu-pingding/06-yingxiang-gongneng",
+   "rate": 15.54,
+   "chars": 8083,
+   "audioSeconds": 520.06
+  },
+  {
+   "key": "04-gushang/15-gushang-kangfu-pingding/07-liangbiao",
+   "rate": 14.82,
+   "chars": 8019,
+   "audioSeconds": 541.22
+  },
+  {
+   "key": "04-gushang/15-gushang-kangfu-pingding/08-baogao-suifang",
+   "rate": 15.17,
+   "chars": 8370,
+   "audioSeconds": 551.78
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/01-fazhan-daolun",
+   "rate": 9.7,
+   "chars": 7887,
+   "audioSeconds": 813.07
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/02-linian-jiazhiguan",
+   "rate": 9.93,
+   "chars": 7691,
+   "audioSeconds": 774.5
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/03-jiben-gainian",
+   "rate": 9.94,
+   "chars": 7538,
+   "audioSeconds": 758.38
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/04-huanhuan-goutong",
+   "rate": 12.33,
+   "chars": 7691,
+   "audioSeconds": 623.78
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/05-huli-chengxu",
+   "rate": 11.73,
+   "chars": 7696,
+   "audioSeconds": 656.06
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/06-jiankang-jiaoyu",
+   "rate": 12.11,
+   "chars": 7822,
+   "audioSeconds": 645.94
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/07-lunli-falv",
+   "rate": 11.11,
+   "chars": 7770,
+   "audioSeconds": 699.62
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/08-zhuanye-tuandui",
+   "rate": 11.85,
+   "chars": 7780,
+   "audioSeconds": 656.78
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/09-zhiye-suyang",
+   "rate": 11.75,
+   "chars": 7900,
+   "audioSeconds": 672.31
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/10-shengming-tizheng",
+   "rate": 11.08,
+   "chars": 7781,
+   "audioSeconds": 702
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/11-huanzhe-anquan",
+   "rate": 10.94,
+   "chars": 7957,
+   "audioSeconds": 727.44
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/12-shushi-xiuxi",
+   "rate": 11.69,
+   "chars": 8120,
+   "audioSeconds": 694.58
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/13-yingyang-paixie",
+   "rate": 11.24,
+   "chars": 7869,
+   "audioSeconds": 699.96
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/14-geiyao-zhiliao",
+   "rate": 11.4,
+   "chars": 7875,
+   "audioSeconds": 691.03
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/15-zhongyi-huli-jichu",
+   "rate": 11.69,
+   "chars": 8088,
+   "audioSeconds": 691.87
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/16-teshu-renqun",
+   "rate": 11.69,
+   "chars": 8107,
+   "audioSeconds": 693.53
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/17-shequ-jiankang",
+   "rate": 12.01,
+   "chars": 8198,
+   "audioSeconds": 682.7
+  },
+  {
+   "key": "05-huli/16-huli-xue-daolun/18-pingtai-duijie",
+   "rate": 9.16,
+   "chars": 8258,
+   "audioSeconds": 901.44
+  },
+  {
+   "key": "05-huli/20-jijiu-huli-xue/15-laonian-teshu",
+   "rate": 8.08,
+   "chars": 6769,
+   "audioSeconds": 837.7
+  },
+  {
+   "key": "06-guanli/01-yixue-tongjixue/09-duochong-jiaoyan",
+   "rate": 29.99,
+   "chars": 8577,
+   "audioSeconds": 286.01
+  },
+  {
+   "key": "06-guanli/24-zhongyi-jiankang-guanli/01-j1",
+   "rate": 11.14,
+   "chars": 8020,
+   "audioSeconds": 719.64
+  },
+  {
+   "key": "07-zhineng/06-zhongyi-zhineng-bianzheng/07-yizhixing-pinggu",
+   "rate": 28.89,
+   "chars": 7955,
+   "audioSeconds": 275.35
+  },
+  {
+   "key": "08-wuguan/01-erbihou-jiepou-shengli/01-e11",
+   "rate": 10.26,
+   "chars": 7189,
+   "audioSeconds": 700.39
+  },
+  {
+   "key": "08-wuguan/01-erbihou-jiepou-shengli/02-e12",
+   "rate": 9.93,
+   "chars": 7693,
+   "audioSeconds": 774.67
+  },
+  {
+   "key": "08-wuguan/01-erbihou-jiepou-shengli/03-e13",
+   "rate": 9.55,
+   "chars": 7829,
+   "audioSeconds": 820.06
+  },
+  {
+   "key": "08-wuguan/01-erbihou-jiepou-shengli/04-e14",
+   "rate": 10.21,
+   "chars": 8163,
+   "audioSeconds": 799.42
+  },
+  {
+   "key": "08-wuguan/01-erbihou-jiepou-shengli/05-e15",
+   "rate": 9.25,
+   "chars": 8000,
+   "audioSeconds": 864.62
+  },
+  {
+   "key": "08-wuguan/01-erbihou-jiepou-shengli/06-e16",
+   "rate": 9.93,
+   "chars": 7887,
+   "audioSeconds": 794.26
+  },
+  {
+   "key": "08-wuguan/01-erbihou-jiepou-shengli/07-e17",
+   "rate": 9.81,
+   "chars": 8614,
+   "audioSeconds": 877.78
+  },
+  {
+   "key": "08-wuguan/01-erbihou-jiepou-shengli/08-e18",
+   "rate": 9.78,
+   "chars": 8118,
+   "audioSeconds": 829.97
+  },
+  {
+   "key": "08-wuguan/02-kouqiang-jiepou-shengli/01-e21",
+   "rate": 10.41,
+   "chars": 7619,
+   "audioSeconds": 732.02
+  },
+  {
+   "key": "08-wuguan/02-kouqiang-jiepou-shengli/02-e22",
+   "rate": 9.45,
+   "chars": 7655,
+   "audioSeconds": 810.19
+  },
+  {
+   "key": "08-wuguan/02-kouqiang-jiepou-shengli/03-e23",
+   "rate": 9.66,
+   "chars": 7370,
+   "audioSeconds": 762.65
+  },
+  {
+   "key": "08-wuguan/02-kouqiang-jiepou-shengli/04-e24",
+   "rate": 12.9,
+   "chars": 7595,
+   "audioSeconds": 588.91
+  },
+  {
+   "key": "08-wuguan/02-kouqiang-jiepou-shengli/05-e25",
+   "rate": 11.86,
+   "chars": 7589,
+   "audioSeconds": 639.91
+  },
+  {
+   "key": "08-wuguan/02-kouqiang-jiepou-shengli/06-e26",
+   "rate": 13.07,
+   "chars": 7721,
+   "audioSeconds": 590.81
+  },
+  {
+   "key": "08-wuguan/02-kouqiang-jiepou-shengli/07-e27",
+   "rate": 12.32,
+   "chars": 7736,
+   "audioSeconds": 628.15
+  },
+  {
+   "key": "08-wuguan/02-kouqiang-jiepou-shengli/08-e28",
+   "rate": 14.07,
+   "chars": 7838,
+   "audioSeconds": 557.23
+  },
+  {
+   "key": "08-wuguan/04-yanke-guangxue-yanguang/01-e41",
+   "rate": 12.74,
+   "chars": 7721,
+   "audioSeconds": 606.26
+  },
+  {
+   "key": "08-wuguan/04-yanke-guangxue-yanguang/02-e42",
+   "rate": 14.4,
+   "chars": 7538,
+   "audioSeconds": 523.42
+  },
+  {
+   "key": "08-wuguan/04-yanke-guangxue-yanguang/03-e43",
+   "rate": 15.06,
+   "chars": 7625,
+   "audioSeconds": 506.38
+  },
+  {
+   "key": "08-wuguan/04-yanke-guangxue-yanguang/04-e44",
+   "rate": 16.06,
+   "chars": 7651,
+   "audioSeconds": 476.47
+  },
+  {
+   "key": "08-wuguan/04-yanke-guangxue-yanguang/05-e45",
+   "rate": 13.8,
+   "chars": 7804,
+   "audioSeconds": 565.58
+  },
+  {
+   "key": "08-wuguan/04-yanke-guangxue-yanguang/06-e46",
+   "rate": 14.73,
+   "chars": 7703,
+   "audioSeconds": 522.82
+  },
+  {
+   "key": "08-wuguan/04-yanke-guangxue-yanguang/07-e47",
+   "rate": 15.27,
+   "chars": 7526,
+   "audioSeconds": 492.86
+  },
+  {
+   "key": "08-wuguan/04-yanke-guangxue-yanguang/08-e48",
+   "rate": 15.45,
+   "chars": 7840,
+   "audioSeconds": 507.48
+  },
+  {
+   "key": "08-wuguan/05-zhongyi-wuguan-jingdian/01-e51",
+   "rate": 13.12,
+   "chars": 7260,
+   "audioSeconds": 553.54
+  },
+  {
+   "key": "08-wuguan/05-zhongyi-wuguan-jingdian/02-e52",
+   "rate": 14.28,
+   "chars": 7504,
+   "audioSeconds": 525.55
+  },
+  {
+   "key": "08-wuguan/05-zhongyi-wuguan-jingdian/03-e53",
+   "rate": 15.06,
+   "chars": 7204,
+   "audioSeconds": 478.37
+  },
+  {
+   "key": "08-wuguan/05-zhongyi-wuguan-jingdian/04-e54",
+   "rate": 14.64,
+   "chars": 7413,
+   "audioSeconds": 506.28
+  },
+  {
+   "key": "08-wuguan/05-zhongyi-wuguan-jingdian/05-e55",
+   "rate": 13.27,
+   "chars": 7298,
+   "audioSeconds": 549.86
+  },
+  {
+   "key": "08-wuguan/05-zhongyi-wuguan-jingdian/06-e56",
+   "rate": 12.47,
+   "chars": 7305,
+   "audioSeconds": 585.62
+  },
+  {
+   "key": "08-wuguan/06-zhongyi-yanke-xue/01-wulun-bakuo",
+   "rate": 29.08,
+   "chars": 7425,
+   "audioSeconds": 255.29
+  },
+  {
+   "key": "08-wuguan/06-zhongyi-yanke-xue/02-sizhen-shili",
+   "rate": 16.77,
+   "chars": 7387,
+   "audioSeconds": 440.62
+  },
+  {
+   "key": "08-wuguan/06-zhongyi-yanke-xue/03-waizhang-yanbing",
+   "rate": 13.64,
+   "chars": 7236,
+   "audioSeconds": 530.4
+  },
+  {
+   "key": "08-wuguan/06-zhongyi-yanke-xue/04-neizhang-yanbing",
+   "rate": 13.68,
+   "chars": 7004,
+   "audioSeconds": 511.9
+  },
+  {
+   "key": "08-wuguan/06-zhongyi-yanke-xue/05-jinshi-pilao",
+   "rate": 14.94,
+   "chars": 7327,
+   "audioSeconds": 490.49
+  },
+  {
+   "key": "08-wuguan/06-zhongyi-yanke-xue/06-ganyan-jianbanxian",
+   "rate": 15.46,
+   "chars": 7228,
+   "audioSeconds": 467.45
+  },
+  {
+   "key": "08-wuguan/06-zhongyi-yanke-xue/07-qingguangyan-shishenjing",
+   "rate": 14.62,
+   "chars": 7451,
+   "audioSeconds": 509.54
+  },
+  {
+   "key": "08-wuguan/06-zhongyi-yanke-xue/08-dichuxue-tangwang",
+   "rate": 14.44,
+   "chars": 7401,
+   "audioSeconds": 512.5
+  },
+  {
+   "key": "08-wuguan/06-zhongyi-yanke-xue/09-waizhi-yonganquan",
+   "rate": 13.86,
+   "chars": 7134,
+   "audioSeconds": 514.75
+  },
+  {
+   "key": "08-wuguan/06-zhongyi-yanke-xue/10-liaoxiao-suifang",
+   "rate": 14.33,
+   "chars": 7591,
+   "audioSeconds": 529.66
+  },
+  {
+   "key": "08-wuguan/07-zhongyi-erbihou-xue/01-zangfu-jingluo",
+   "rate": 12.34,
+   "chars": 7324,
+   "audioSeconds": 593.42
+  },
+  {
+   "key": "08-wuguan/07-zhongyi-erbihou-xue/02-erbing-tiaoming",
+   "rate": 13.51,
+   "chars": 7981,
+   "audioSeconds": 590.71
+  },
+  {
+   "key": "08-wuguan/07-zhongyi-erbihou-xue/03-bibing-biyuan",
+   "rate": 14.6,
+   "chars": 7727,
+   "audioSeconds": 529.34
+  },
+  {
+   "key": "08-wuguan/07-zhongyi-erbihou-xue/04-yanhou-bing",
+   "rate": 14.89,
+   "chars": 8093,
+   "audioSeconds": 543.46
+  },
+  {
+   "key": "08-wuguan/07-zhongyi-erbihou-xue/05-sangyin-shengdai",
+   "rate": 14.9,
+   "chars": 7639,
+   "audioSeconds": 512.62
+  },
+  {
+   "key": "08-wuguan/07-zhongyi-erbihou-xue/06-bianyingxing-biyan",
+   "rate": 14.22,
+   "chars": 7998,
+   "audioSeconds": 562.46
+  },
+  {
+   "key": "08-wuguan/07-zhongyi-erbihou-xue/07-zhongeryan-gumo",
+   "rate": 17.73,
+   "chars": 7983,
+   "audioSeconds": 450.22
+  },
+  {
+   "key": "08-wuguan/07-zhongyi-erbihou-xue/08-waizhi-xuewei",
+   "rate": 13.34,
+   "chars": 7911,
+   "audioSeconds": 593.11
+  },
+  {
+   "key": "08-wuguan/07-zhongyi-erbihou-xue/09-neijing-shuhou",
+   "rate": 15.28,
+   "chars": 7917,
+   "audioSeconds": 518.18
+  },
+  {
+   "key": "08-wuguan/07-zhongyi-erbihou-xue/10-liangbiao-pingjia",
+   "rate": 14.56,
+   "chars": 8314,
+   "audioSeconds": 570.89
+  },
+  {
+   "key": "08-wuguan/08-zhongyi-kouqiang-kexue/01-e81",
+   "rate": 13.26,
+   "chars": 7685,
+   "audioSeconds": 579.77
+  },
+  {
+   "key": "08-wuguan/08-zhongyi-kouqiang-kexue/02-e82",
+   "rate": 12.07,
+   "chars": 7604,
+   "audioSeconds": 629.98
+  },
+  {
+   "key": "08-wuguan/08-zhongyi-kouqiang-kexue/03-e83",
+   "rate": 13.72,
+   "chars": 8206,
+   "audioSeconds": 598.1
+  },
+  {
+   "key": "08-wuguan/08-zhongyi-kouqiang-kexue/04-e84",
+   "rate": 13.2,
+   "chars": 8088,
+   "audioSeconds": 612.7
+  },
+  {
+   "key": "08-wuguan/08-zhongyi-kouqiang-kexue/05-e85",
+   "rate": 11.09,
+   "chars": 7977,
+   "audioSeconds": 719.59
+  },
+  {
+   "key": "08-wuguan/08-zhongyi-kouqiang-kexue/06-e86",
+   "rate": 12.14,
+   "chars": 8276,
+   "audioSeconds": 681.72
+  },
+  {
+   "key": "08-wuguan/08-zhongyi-kouqiang-kexue/07-e87",
+   "rate": 11.86,
+   "chars": 8433,
+   "audioSeconds": 711.24
+  },
+  {
+   "key": "08-wuguan/08-zhongyi-kouqiang-kexue/08-e88",
+   "rate": 13.7,
+   "chars": 8601,
+   "audioSeconds": 627.86
+  },
+  {
+   "key": "08-wuguan/08-zhongyi-kouqiang-kexue/09-e89",
+   "rate": 16.38,
+   "chars": 7936,
+   "audioSeconds": 484.54
+  },
+  {
+   "key": "08-wuguan/08-zhongyi-kouqiang-kexue/10-e810",
+   "rate": 13.06,
+   "chars": 8269,
+   "audioSeconds": 633.26
+  },
+  {
+   "key": "08-wuguan/09-kouqiang-neike-xue/01-e91",
+   "rate": 12.96,
+   "chars": 7150,
+   "audioSeconds": 551.62
+  },
+  {
+   "key": "08-wuguan/09-kouqiang-neike-xue/02-e92",
+   "rate": 10.69,
+   "chars": 7805,
+   "audioSeconds": 730.08
+  },
+  {
+   "key": "08-wuguan/09-kouqiang-neike-xue/03-e93",
+   "rate": 12.03,
+   "chars": 8184,
+   "audioSeconds": 680.42
+  },
+  {
+   "key": "08-wuguan/09-kouqiang-neike-xue/04-e94",
+   "rate": 12.68,
+   "chars": 7342,
+   "audioSeconds": 579.07
+  },
+  {
+   "key": "08-wuguan/09-kouqiang-neike-xue/05-e95",
+   "rate": 10.91,
+   "chars": 7413,
+   "audioSeconds": 679.75
+  },
+  {
+   "key": "08-wuguan/09-kouqiang-neike-xue/06-e96",
+   "rate": 10.59,
+   "chars": 7353,
+   "audioSeconds": 694.61
+  },
+  {
+   "key": "08-wuguan/09-kouqiang-neike-xue/07-e97",
+   "rate": 11.81,
+   "chars": 7424,
+   "audioSeconds": 628.44
+  },
+  {
+   "key": "08-wuguan/09-kouqiang-neike-xue/08-e98",
+   "rate": 11.47,
+   "chars": 8177,
+   "audioSeconds": 712.85
+  },
+  {
+   "key": "08-wuguan/09-kouqiang-neike-xue/09-e99",
+   "rate": 13.29,
+   "chars": 7989,
+   "audioSeconds": 601.03
+  },
+  {
+   "key": "08-wuguan/09-kouqiang-neike-xue/10-e910",
+   "rate": 13.33,
+   "chars": 7705,
+   "audioSeconds": 577.99
+  },
+  {
+   "key": "08-wuguan/10-yanke-yingxiang-jiancha/01-e101",
+   "rate": 11.15,
+   "chars": 7738,
+   "audioSeconds": 693.96
+  },
+  {
+   "key": "08-wuguan/10-yanke-yingxiang-jiancha/02-e102",
+   "rate": 10.81,
+   "chars": 8263,
+   "audioSeconds": 764.21
+  },
+  {
+   "key": "08-wuguan/10-yanke-yingxiang-jiancha/03-e103",
+   "rate": 9.2,
+   "chars": 7780,
+   "audioSeconds": 845.86
+  },
+  {
+   "key": "08-wuguan/10-yanke-yingxiang-jiancha/04-e104",
+   "rate": 10.12,
+   "chars": 8059,
+   "audioSeconds": 796.63
+  },
+  {
+   "key": "08-wuguan/10-yanke-yingxiang-jiancha/05-e105",
+   "rate": 8.88,
+   "chars": 7217,
+   "audioSeconds": 813.14
+  },
+  {
+   "key": "08-wuguan/10-yanke-yingxiang-jiancha/06-e106",
+   "rate": 8.82,
+   "chars": 7069,
+   "audioSeconds": 801.22
+  },
+  {
+   "key": "08-wuguan/10-yanke-yingxiang-jiancha/07-e107",
+   "rate": 9.99,
+   "chars": 6853,
+   "audioSeconds": 685.7
+  },
+  {
+   "key": "08-wuguan/10-yanke-yingxiang-jiancha/08-e108",
+   "rate": 9.51,
+   "chars": 7567,
+   "audioSeconds": 795.65
+  },
+  {
+   "key": "08-wuguan/11-kouqiang-hemian-waike/01-e111",
+   "rate": 15.21,
+   "chars": 8078,
+   "audioSeconds": 531.22
+  },
+  {
+   "key": "08-wuguan/11-kouqiang-hemian-waike/02-e112",
+   "rate": 12.97,
+   "chars": 7729,
+   "audioSeconds": 595.87
+  },
+  {
+   "key": "08-wuguan/11-kouqiang-hemian-waike/03-e113",
+   "rate": 13.44,
+   "chars": 7944,
+   "audioSeconds": 591.12
+  },
+  {
+   "key": "08-wuguan/11-kouqiang-hemian-waike/04-e114",
+   "rate": 14,
+   "chars": 8134,
+   "audioSeconds": 581.06
+  },
+  {
+   "key": "08-wuguan/11-kouqiang-hemian-waike/05-e115",
+   "rate": 11.91,
+   "chars": 8510,
+   "audioSeconds": 714.79
+  },
+  {
+   "key": "08-wuguan/11-kouqiang-hemian-waike/06-e116",
+   "rate": 11.57,
+   "chars": 7871,
+   "audioSeconds": 680.06
+  },
+  {
+   "key": "08-wuguan/11-kouqiang-hemian-waike/07-e117",
+   "rate": 11.89,
+   "chars": 8652,
+   "audioSeconds": 727.42
+  },
+  {
+   "key": "08-wuguan/11-kouqiang-hemian-waike/08-e118",
+   "rate": 13.66,
+   "chars": 7813,
+   "audioSeconds": 571.8
+  },
+  {
+   "key": "08-wuguan/11-kouqiang-hemian-waike/09-e119",
+   "rate": 12.58,
+   "chars": 7568,
+   "audioSeconds": 601.61
+  },
+  {
+   "key": "08-wuguan/11-kouqiang-hemian-waike/10-e1110",
+   "rate": 12.84,
+   "chars": 7724,
+   "audioSeconds": 601.78
+  },
+  {
+   "key": "08-wuguan/12-kouqiang-xiufu-xue/01-duixiang-sanlei",
+   "rate": 17.58,
+   "chars": 6525,
+   "audioSeconds": 371.14
+  },
+  {
+   "key": "08-wuguan/12-kouqiang-xiufu-xue/02-zong-yuanze",
+   "rate": 16.75,
+   "chars": 6789,
+   "audioSeconds": 405.38
+  },
+  {
+   "key": "08-wuguan/12-kouqiang-xiufu-xue/03-pinggu-quanshen",
+   "rate": 14.05,
+   "chars": 7103,
+   "audioSeconds": 505.7
+  },
+  {
+   "key": "08-wuguan/12-kouqiang-xiufu-xue/04-kouqiang-jiancha",
+   "rate": 17.78,
+   "chars": 6946,
+   "audioSeconds": 390.58
+  },
+  {
+   "key": "08-wuguan/12-kouqiang-xiufu-xue/05-shuqian-chuli",
+   "rate": 16.12,
+   "chars": 7082,
+   "audioSeconds": 439.22
+  },
+  {
+   "key": "08-wuguan/12-kouqiang-xiufu-xue/06-quankou-yinmo",
+   "rate": 12.72,
+   "chars": 7035,
+   "audioSeconds": 552.86
+  },
+  {
+   "key": "08-wuguan/12-kouqiang-xiufu-xue/07-yipang-cadcam",
+   "rate": 12.42,
+   "chars": 7155,
+   "audioSeconds": 576.05
+  },
+  {
+   "key": "08-wuguan/12-kouqiang-xiufu-xue/08-cailiao-tiaohe",
+   "rate": 12.67,
+   "chars": 7287,
+   "audioSeconds": 575.14
+  },
+  {
+   "key": "08-wuguan/12-kouqiang-xiufu-xue/09-citie-fucha",
+   "rate": 15.18,
+   "chars": 7336,
+   "audioSeconds": 483.22
+  },
+  {
+   "key": "08-wuguan/12-kouqiang-xiufu-xue/10-piaobai",
+   "rate": 11.95,
+   "chars": 7337,
+   "audioSeconds": 614.04
+  },
+  {
+   "key": "08-wuguan/13-kouqiang-zhengji-xue/01-duixiang-congye",
+   "rate": 15.16,
+   "chars": 7803,
+   "audioSeconds": 514.58
+  },
+  {
+   "key": "08-wuguan/13-kouqiang-zhengji-xue/02-zhiliao-fengxian",
+   "rate": 13.87,
+   "chars": 7775,
+   "audioSeconds": 560.57
+  },
+  {
+   "key": "08-wuguan/13-kouqiang-zhengji-xue/03-shiyingzheng",
+   "rate": 14.22,
+   "chars": 7894,
+   "audioSeconds": 555.14
+  },
+  {
+   "key": "08-wuguan/13-kouqiang-zhengji-xue/04-ziliao-caiji",
+   "rate": 12.76,
+   "chars": 7849,
+   "audioSeconds": 615.34
+  },
+  {
+   "key": "08-wuguan/13-kouqiang-zhengji-xue/05-fangan-sheji",
+   "rate": 14.48,
+   "chars": 7897,
+   "audioSeconds": 545.38
+  },
+  {
+   "key": "08-wuguan/13-kouqiang-zhengji-xue/06-tui-moya",
+   "rate": 14.4,
+   "chars": 7896,
+   "audioSeconds": 548.5
+  },
+  {
+   "key": "08-wuguan/13-kouqiang-zhengji-xue/07-linmian-quyou",
+   "rate": 15.18,
+   "chars": 8102,
+   "audioSeconds": 533.88
+  },
+  {
+   "key": "08-wuguan/13-kouqiang-zhengji-xue/08-fenbu-yidong",
+   "rate": 14.39,
+   "chars": 7803,
+   "audioSeconds": 542.18
+  },
+  {
+   "key": "08-wuguan/13-kouqiang-zhengji-xue/09-jianxi-baochi",
+   "rate": 11.34,
+   "chars": 8121,
+   "audioSeconds": 716.26
+  },
+  {
+   "key": "08-wuguan/13-kouqiang-zhengji-xue/10-yiwei-chuneilie",
+   "rate": 9.99,
+   "chars": 8000,
+   "audioSeconds": 800.76
+  },
+  {
+   "key": "08-wuguan/14-zhongyi-sangyin-yixue/01-e141",
+   "rate": 12.63,
+   "chars": 7225,
+   "audioSeconds": 572.14
+  },
+  {
+   "key": "08-wuguan/14-zhongyi-sangyin-yixue/02-e142",
+   "rate": 14.69,
+   "chars": 7469,
+   "audioSeconds": 508.51
+  },
+  {
+   "key": "08-wuguan/14-zhongyi-sangyin-yixue/03-e143",
+   "rate": 15.27,
+   "chars": 7263,
+   "audioSeconds": 475.63
+  },
+  {
+   "key": "08-wuguan/14-zhongyi-sangyin-yixue/04-e144",
+   "rate": 16.16,
+   "chars": 7526,
+   "audioSeconds": 465.65
+  },
+  {
+   "key": "08-wuguan/14-zhongyi-sangyin-yixue/05-e145",
+   "rate": 11.6,
+   "chars": 7235,
+   "audioSeconds": 623.57
+  },
+  {
+   "key": "08-wuguan/14-zhongyi-sangyin-yixue/06-e146",
+   "rate": 15.7,
+   "chars": 7371,
+   "audioSeconds": 469.63
+  },
+  {
+   "key": "08-wuguan/14-zhongyi-sangyin-yixue/07-e147",
+   "rate": 16.64,
+   "chars": 7093,
+   "audioSeconds": 426.31
+  },
+  {
+   "key": "08-wuguan/14-zhongyi-sangyin-yixue/08-e148",
+   "rate": 11.96,
+   "chars": 7556,
+   "audioSeconds": 631.82
+  },
+  {
+   "key": "08-wuguan/15-zhongyi-meirong-pifu/01-shechuanchuang",
+   "rate": 12.43,
+   "chars": 7478,
+   "audioSeconds": 601.39
+  },
+  {
+   "key": "08-wuguan/15-zhongyi-meirong-pifu/02-shichuang",
+   "rate": 12.11,
+   "chars": 7508,
+   "audioSeconds": 619.92
+  },
+  {
+   "key": "08-wuguan/15-zhongyi-meirong-pifu/03-yinzhen",
+   "rate": 13.02,
+   "chars": 7454,
+   "audioSeconds": 572.45
+  },
+  {
+   "key": "08-wuguan/15-zhongyi-meirong-pifu/04-baipi",
+   "rate": 12.04,
+   "chars": 7488,
+   "audioSeconds": 621.67
+  },
+  {
+   "key": "08-wuguan/15-zhongyi-meirong-pifu/05-youfeng",
+   "rate": 11.19,
+   "chars": 7452,
+   "audioSeconds": 665.66
+  },
+  {
+   "key": "08-wuguan/15-zhongyi-meirong-pifu/06-fenci",
+   "rate": 11.16,
+   "chars": 7757,
+   "audioSeconds": 695.23
+  },
+  {
+   "key": "08-wuguan/15-zhongyi-meirong-pifu/07-jiuzhabi",
+   "rate": 12.09,
+   "chars": 7600,
+   "audioSeconds": 628.56
+  },
+  {
+   "key": "08-wuguan/15-zhongyi-meirong-pifu/08-yaodu-jiechuang",
+   "rate": 9.54,
+   "chars": 8035,
+   "audioSeconds": 842.18
+  },
+  {
+   "key": "09-jichu/01-renti-jiepou-xue/01-xulun",
+   "rate": 10.16,
+   "chars": 7216,
+   "audioSeconds": 710.3
+  },
+  {
+   "key": "09-jichu/01-renti-jiepou-xue/02-yundong-xitong",
+   "rate": 9.59,
+   "chars": 7423,
+   "audioSeconds": 773.88
+  },
+  {
+   "key": "09-jichu/01-renti-jiepou-xue/03-xiaohua-xitong",
+   "rate": 9.64,
+   "chars": 7747,
+   "audioSeconds": 803.45
+  },
+  {
+   "key": "09-jichu/01-renti-jiepou-xue/04-huxi-xitong",
+   "rate": 11.34,
+   "chars": 7455,
+   "audioSeconds": 657.48
+  },
+  {
+   "key": "09-jichu/01-renti-jiepou-xue/05-miniao-xitong",
+   "rate": 10.8,
+   "chars": 7509,
+   "audioSeconds": 695.21
+  },
+  {
+   "key": "09-jichu/01-renti-jiepou-xue/06-shengzhi-xitong",
+   "rate": 10.64,
+   "chars": 7532,
+   "audioSeconds": 708.19
+  },
+  {
+   "key": "09-jichu/01-renti-jiepou-xue/07-xunhuan-xitong",
+   "rate": 9.47,
+   "chars": 7786,
+   "audioSeconds": 822.17
+  },
+  {
+   "key": "09-jichu/01-renti-jiepou-xue/08-neifenmi-xitong",
+   "rate": 9.66,
+   "chars": 8120,
+   "audioSeconds": 840.62
+  },
+  {
+   "key": "09-jichu/01-renti-jiepou-xue/09-ganjueqi",
+   "rate": 13.05,
+   "chars": 8822,
+   "audioSeconds": 675.98
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/01-zuzhixue-xulun",
+   "rate": 8.76,
+   "chars": 7127,
+   "audioSeconds": 813.74
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/02-shangpi-zuzhi",
+   "rate": 8.21,
+   "chars": 7133,
+   "audioSeconds": 868.8
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/03-jiedi-zuzhi",
+   "rate": 9.14,
+   "chars": 7405,
+   "audioSeconds": 809.95
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/04-ji-zuzhi",
+   "rate": 9.75,
+   "chars": 6995,
+   "audioSeconds": 717.46
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/05-shenjing-zuzhi",
+   "rate": 9.33,
+   "chars": 6937,
+   "audioSeconds": 743.38
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/06-shenjing-xitong",
+   "rate": 9.45,
+   "chars": 6985,
+   "audioSeconds": 739.13
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/07-xunhuan-xitong",
+   "rate": 8.85,
+   "chars": 7314,
+   "audioSeconds": 826.25
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/08-mianyi-xitong",
+   "rate": 8.99,
+   "chars": 7069,
+   "audioSeconds": 786.67
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/09-xiaohua-xitong",
+   "rate": 8.5,
+   "chars": 7138,
+   "audioSeconds": 839.45
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/10-huxi-xitong",
+   "rate": 9.41,
+   "chars": 7434,
+   "audioSeconds": 789.74
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/11-miniao-xitong",
+   "rate": 10.78,
+   "chars": 7461,
+   "audioSeconds": 692.16
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/12-pifu",
+   "rate": 8.23,
+   "chars": 7880,
+   "audioSeconds": 957.55
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/13-yan-he-er",
+   "rate": 10.24,
+   "chars": 9658,
+   "audioSeconds": 943.08
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/14-neifenmi-xitong",
+   "rate": 8.86,
+   "chars": 8362,
+   "audioSeconds": 943.8
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/15-nanxing-shengzhi-xitong",
+   "rate": 20.3,
+   "chars": 8401,
+   "audioSeconds": 413.88
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/16-nvxing-shengzhi-xitong",
+   "rate": 12.71,
+   "chars": 8483,
+   "audioSeconds": 667.68
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/17-peitaixue-xulun",
+   "rate": 13.4,
+   "chars": 8319,
+   "audioSeconds": 621.05
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/18-zaoqi-fasheng",
+   "rate": 12.81,
+   "chars": 8422,
+   "audioSeconds": 657.6
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/19-qiguan-fasheng",
+   "rate": 10.05,
+   "chars": 8648,
+   "audioSeconds": 860.18
+  },
+  {
+   "key": "09-jichu/02-zuzhi-peitai-xue/20-xiantianxing-jixing",
+   "rate": 11.21,
+   "chars": 7637,
+   "audioSeconds": 681.36
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/01-xibao-shengwuxue-gailun",
+   "rate": 14.11,
+   "chars": 6877,
+   "audioSeconds": 487.32
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/02-xibaomo-yu-kuamo-yunshu",
+   "rate": 16.05,
+   "chars": 7799,
+   "audioSeconds": 485.78
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/03-xibao-lianjie-yu-nianfu",
+   "rate": 16.77,
+   "chars": 7602,
+   "audioSeconds": 453.38
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/04-xibao-waijizhi",
+   "rate": 13.61,
+   "chars": 7524,
+   "audioSeconds": 552.86
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/05-xibao-gujia-yu-yundong",
+   "rate": 12.77,
+   "chars": 7527,
+   "audioSeconds": 589.44
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/06-shenjingyuan-xinxi-chuandi",
+   "rate": 13.98,
+   "chars": 7467,
+   "audioSeconds": 534.07
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/07-xibaohe-yu-ransezhi",
+   "rate": 15.97,
+   "chars": 7667,
+   "audioSeconds": 480.19
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/08-jiyin-biaoda-tiaokong",
+   "rate": 12.96,
+   "chars": 7580,
+   "audioSeconds": 584.95
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/09-xibao-zhouqi-yu-dna-fuzhi",
+   "rate": 19.84,
+   "chars": 7503,
+   "audioSeconds": 378.22
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/10-danbaizhi-hecheng-yu-xibao-gongneng",
+   "rate": 18.17,
+   "chars": 7736,
+   "audioSeconds": 425.86
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/11-xibao-fenhua-yu-qiguan-fasheng",
+   "rate": 14.63,
+   "chars": 7611,
+   "audioSeconds": 520.13
+  },
+  {
+   "key": "09-jichu/03-yixue-xibao-shengwu-xue/12-xibao-yu-fenzi-jishu",
+   "rate": 20.04,
+   "chars": 7190,
+   "audioSeconds": 358.82
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/01-xulun",
+   "rate": 15.96,
+   "chars": 7980,
+   "audioSeconds": 499.97
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/02-yixue-xibao-shengwuxue-gailun",
+   "rate": 11.86,
+   "chars": 7649,
+   "audioSeconds": 644.71
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/03-xibao-gaishu",
+   "rate": 15.17,
+   "chars": 7847,
+   "audioSeconds": 517.3
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/04-xibaomo",
+   "rate": 11.56,
+   "chars": 7765,
+   "audioSeconds": 671.88
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/05-xibao-zhi",
+   "rate": 14.83,
+   "chars": 7758,
+   "audioSeconds": 522.98
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/06-xibao-he",
+   "rate": 12.32,
+   "chars": 7816,
+   "audioSeconds": 634.37
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/07-zengzhi-fenhua-shuailao-siwang",
+   "rate": 13.82,
+   "chars": 7583,
+   "audioSeconds": 548.78
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/08-ganxibao-yu-xibao-gongcheng",
+   "rate": 16.34,
+   "chars": 7768,
+   "audioSeconds": 475.39
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/09-yixue-yichuanxue-gailun",
+   "rate": 18.75,
+   "chars": 7857,
+   "audioSeconds": 418.97
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/10-jiyin-ji-jiyin-tubian",
+   "rate": 15.57,
+   "chars": 7634,
+   "audioSeconds": 490.44
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/11-dan-jiyin-yichuan",
+   "rate": 18.45,
+   "chars": 7458,
+   "audioSeconds": 404.21
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/12-duo-jiyin-yichuan",
+   "rate": 14.45,
+   "chars": 7840,
+   "audioSeconds": 542.54
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/13-renlei-ranse-ti-yu-ranse-ti-bing",
+   "rate": 12.97,
+   "chars": 7713,
+   "audioSeconds": 594.7
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/14-qunti-yichuan-xue",
+   "rate": 17.54,
+   "chars": 7678,
+   "audioSeconds": 437.74
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/15-linchuang-yichuan-xue",
+   "rate": 14.98,
+   "chars": 7749,
+   "audioSeconds": 517.42
+  },
+  {
+   "key": "09-jichu/04-yixue-shengwu-xue/16-zhongyi-yichuan-xue",
+   "rate": 15.77,
+   "chars": 7965,
+   "audioSeconds": 505.01
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/02-xibao-yu-jiben-zuzhi",
+   "rate": 8.41,
+   "chars": 7050,
+   "audioSeconds": 838.3
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/03-fasheng-yu-fayu-gaishu",
+   "rate": 11.63,
+   "chars": 7202,
+   "audioSeconds": 619.27
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/04-yundong-xitong",
+   "rate": 9.17,
+   "chars": 7326,
+   "audioSeconds": 798.58
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/05-xiaohua-xitong",
+   "rate": 11.19,
+   "chars": 7075,
+   "audioSeconds": 632.33
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/06-huxi-xitong",
+   "rate": 10.44,
+   "chars": 7151,
+   "audioSeconds": 684.94
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/07-miniao-xitong",
+   "rate": 9.44,
+   "chars": 6870,
+   "audioSeconds": 727.7
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/08-shengzhi-xitong",
+   "rate": 10.9,
+   "chars": 7027,
+   "audioSeconds": 644.74
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/09-maiguan-xitong",
+   "rate": 11.68,
+   "chars": 7054,
+   "audioSeconds": 604.13
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/10-ganjue-qiguan",
+   "rate": 11.8,
+   "chars": 6608,
+   "audioSeconds": 560.16
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/11-shenjing-xitong",
+   "rate": 10.12,
+   "chars": 6806,
+   "audioSeconds": 672.5
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/12-neifenmi-xitong",
+   "rate": 11.61,
+   "chars": 6796,
+   "audioSeconds": 585.41
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/13-xueye-yu-neihuanjing",
+   "rate": 11.64,
+   "chars": 6728,
+   "audioSeconds": 578.04
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/14-xunhuan-huxi-tiaojie",
+   "rate": 9.28,
+   "chars": 6873,
+   "audioSeconds": 740.4
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/15-xiaohua-nengliang-daixie",
+   "rate": 8.02,
+   "chars": 6722,
+   "audioSeconds": 838.13
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/17-zhengti-tiaojie-baohu",
+   "rate": 11.02,
+   "chars": 6793,
+   "audioSeconds": 616.56
+  },
+  {
+   "key": "09-jichu/05-zhengchang-renti-xue/18-pingtai-lianjie",
+   "rate": 8.98,
+   "chars": 7096,
+   "audioSeconds": 790.27
+  },
+  {
+   "key": "09-jichu/06-shengli-xue/01-xulun",
+   "rate": 16.86,
+   "chars": 9698,
+   "audioSeconds": 575.06
+  },
+  {
+   "key": "09-jichu/06-shengli-xue/10-shenjing-xitong",
+   "rate": 15.21,
+   "chars": 10523,
+   "audioSeconds": 691.73
+  },
+  {
+   "key": "09-jichu/06-shengli-xue/11-ganjue-qiguan",
+   "rate": 16.03,
+   "chars": 10486,
+   "audioSeconds": 654.22
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/01-xulun",
+   "rate": 15.1,
+   "chars": 7843,
+   "audioSeconds": 519.26
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/02-tang-huaxue",
+   "rate": 15.06,
+   "chars": 7660,
+   "audioSeconds": 508.68
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/03-zhizhi-huaxue",
+   "rate": 18.78,
+   "chars": 8629,
+   "audioSeconds": 459.58
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/04-danbaizhi-huaxue",
+   "rate": 15.96,
+   "chars": 8814,
+   "audioSeconds": 552.36
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/05-hesuan-huaxue",
+   "rate": 16.01,
+   "chars": 8525,
+   "audioSeconds": 532.58
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/06-mei",
+   "rate": 17.33,
+   "chars": 8601,
+   "audioSeconds": 496.39
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/07-weishengsu-yu-weiliang-yuansu",
+   "rate": 16.83,
+   "chars": 8769,
+   "audioSeconds": 521.02
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/08-shengwu-yanghua-yu-nengliang",
+   "rate": 14.73,
+   "chars": 8282,
+   "audioSeconds": 562.37
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/09-tang-daixie",
+   "rate": 16.99,
+   "chars": 9786,
+   "audioSeconds": 575.93
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/10-zhizhi-daixie",
+   "rate": 15.75,
+   "chars": 8996,
+   "audioSeconds": 571.32
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/11-anjisuan-daixie",
+   "rate": 13.47,
+   "chars": 9134,
+   "audioSeconds": 678
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/12-hegansuan-daixie",
+   "rate": 12.37,
+   "chars": 7080,
+   "audioSeconds": 572.21
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/13-daixie-tiaojie",
+   "rate": 10.79,
+   "chars": 7011,
+   "audioSeconds": 649.82
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/14-xueye-shenghua",
+   "rate": 12.36,
+   "chars": 7256,
+   "audioSeconds": 587.02
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/15-gandan-shenghua",
+   "rate": 11.83,
+   "chars": 7284,
+   "audioSeconds": 615.53
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/16-shuiyan-yu-suanjian-pingheng",
+   "rate": 13.51,
+   "chars": 7259,
+   "audioSeconds": 537.38
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/17-dna-shengwu-hecheng",
+   "rate": 16.04,
+   "chars": 7294,
+   "audioSeconds": 454.68
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/18-rna-shengwu-hecheng",
+   "rate": 14.08,
+   "chars": 7286,
+   "audioSeconds": 517.58
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/19-danbaizhi-shengwu-hecheng",
+   "rate": 11.09,
+   "chars": 7473,
+   "audioSeconds": 674.14
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/20-jiyin-biaoda-tiaokong",
+   "rate": 13.84,
+   "chars": 7053,
+   "audioSeconds": 509.64
+  },
+  {
+   "key": "09-jichu/07-shenghua-xue/21-changyong-jishu",
+   "rate": 12.95,
+   "chars": 7260,
+   "audioSeconds": 560.62
+  },
+  {
+   "key": "09-jichu/08-jubu-jiepou-xue/01-xulun",
+   "rate": 9.4,
+   "chars": 7112,
+   "audioSeconds": 756.31
+  },
+  {
+   "key": "09-jichu/08-jubu-jiepou-xue/03-xiazhi",
+   "rate": 8.61,
+   "chars": 7097,
+   "audioSeconds": 824.23
+  },
+  {
+   "key": "09-jichu/08-jubu-jiepou-xue/05-jingbu",
+   "rate": 8.69,
+   "chars": 7031,
+   "audioSeconds": 808.7
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/01-yichuanxue-gailun",
+   "rate": 13.83,
+   "chars": 8124,
+   "audioSeconds": 587.23
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/02-jiyin-de-jiegou-zuzhi",
+   "rate": 17.09,
+   "chars": 7598,
+   "audioSeconds": 444.7
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/03-jiyin-tubian-yu-xiaoying",
+   "rate": 15.88,
+   "chars": 7529,
+   "audioSeconds": 473.98
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/04-xipu-yu-chuandi-fangshi",
+   "rate": 14.8,
+   "chars": 8094,
+   "audioSeconds": 546.77
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/05-dan-jiyin-yichuanbing",
+   "rate": 15.25,
+   "chars": 7815,
+   "audioSeconds": 512.3
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/06-duo-jiyin-yuzhi-moxing",
+   "rate": 15.54,
+   "chars": 8278,
+   "audioSeconds": 532.7
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/07-yiganxing-yu-zaifa-fengxian",
+   "rate": 14.14,
+   "chars": 8045,
+   "audioSeconds": 568.87
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/08-heti-yu-ranse-ti-jibian",
+   "rate": 13.16,
+   "chars": 7998,
+   "audioSeconds": 607.7
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/09-changjian-ranse-ti-bing",
+   "rate": 11.51,
+   "chars": 7937,
+   "audioSeconds": 689.4
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/10-qunti-yichuan-xue",
+   "rate": 16.12,
+   "chars": 8146,
+   "audioSeconds": 505.39
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/11-linchuang-yichuan-xue",
+   "rate": 13.9,
+   "chars": 7942,
+   "audioSeconds": 571.46
+  },
+  {
+   "key": "09-jichu/09-yixue-yichuan-xue/12-zhongyi-yichuan-xue",
+   "rate": 13.67,
+   "chars": 8148,
+   "audioSeconds": 595.94
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/01-introduction",
+   "rate": 8.6,
+   "chars": 9981,
+   "audioSeconds": 1160.14
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/03-pharmacokinetics",
+   "rate": 11.9,
+   "chars": 11218,
+   "audioSeconds": 942.72
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/04-factors-affecting-drug-response",
+   "rate": 10.6,
+   "chars": 11991,
+   "audioSeconds": 1131.22
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/05-autonomic-nervous-system-overview",
+   "rate": 11.43,
+   "chars": 12651,
+   "audioSeconds": 1107.24
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/06-cholinergic-agonists",
+   "rate": 8.14,
+   "chars": 9197,
+   "audioSeconds": 1129.87
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/08-cholinergic-antagonists",
+   "rate": 10.8,
+   "chars": 10576,
+   "audioSeconds": 978.86
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/09-adrenergic-agonists",
+   "rate": 8.59,
+   "chars": 8696,
+   "audioSeconds": 1012.63
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/10-adrenergic-antagonists",
+   "rate": 9.49,
+   "chars": 10011,
+   "audioSeconds": 1054.46
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/12-general-anesthetics",
+   "rate": 8.14,
+   "chars": 9300,
+   "audioSeconds": 1142.81
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/17-antipyretic-analgesic-and-anti-inflammatory-drugs",
+   "rate": 8.01,
+   "chars": 11246,
+   "audioSeconds": 1404.58
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/18-opioid-analgesics",
+   "rate": 8.53,
+   "chars": 10622,
+   "audioSeconds": 1245.58
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/19-central-nervous-system-stimulants",
+   "rate": 11.24,
+   "chars": 10928,
+   "audioSeconds": 971.95
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/20-histamine-and-antihistamines",
+   "rate": 9.2,
+   "chars": 9909,
+   "audioSeconds": 1077.5
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/21-other-autacoid-drugs",
+   "rate": 10.5,
+   "chars": 11171,
+   "audioSeconds": 1064.38
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/22-drugs-acting-on-cardiovascular-ion-channels",
+   "rate": 9.25,
+   "chars": 10000,
+   "audioSeconds": 1080.89
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/24-antihypertensive-drugs",
+   "rate": 9.35,
+   "chars": 12731,
+   "audioSeconds": 1361.62
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/27-antiatherosclerotic-drugs",
+   "rate": 8.98,
+   "chars": 9767,
+   "audioSeconds": 1087.82
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/29-gastrointestinal-drugs",
+   "rate": 11.29,
+   "chars": 10159,
+   "audioSeconds": 899.71
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/35-thyroid-hormones-and-antithyroid-drugs",
+   "rate": 10.78,
+   "chars": 11495,
+   "audioSeconds": 1066.42
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/36-antihyperglycemic-drugs",
+   "rate": 12.53,
+   "chars": 12084,
+   "audioSeconds": 964.54
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/38-antimicrobial-drugs-overview",
+   "rate": 13.43,
+   "chars": 12709,
+   "audioSeconds": 946.22
+  },
+  {
+   "key": "09-jichu/12-yaoli-xue/39-synthetic-antibacterial-drugs",
+   "rate": 12.79,
+   "chars": 12946,
+   "audioSeconds": 1012.25
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/01-mianyi-xulun",
+   "rate": 10,
+   "chars": 7285,
+   "audioSeconds": 728.64
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/02-kangyuan",
+   "rate": 9.12,
+   "chars": 6988,
+   "audioSeconds": 766.22
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/03-mianyi-fenzi",
+   "rate": 9.2,
+   "chars": 7153,
+   "audioSeconds": 777.14
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/04-mianyi-xibao",
+   "rate": 9.29,
+   "chars": 7163,
+   "audioSeconds": 770.86
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/05-mianyi-yingda",
+   "rate": 10.29,
+   "chars": 6982,
+   "audioSeconds": 678.7
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/06-chaomin-fanying",
+   "rate": 9.44,
+   "chars": 7215,
+   "audioSeconds": 764.69
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/07-mianyi-yingyong",
+   "rate": 9.65,
+   "chars": 7326,
+   "audioSeconds": 759.07
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/08-bingyuan-xulun",
+   "rate": 9.73,
+   "chars": 7165,
+   "audioSeconds": 736.73
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/09-xijun-zonglun",
+   "rate": 9.67,
+   "chars": 7448,
+   "audioSeconds": 770.45
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/10-changjian-xijun",
+   "rate": 10.82,
+   "chars": 7248,
+   "audioSeconds": 669.67
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/11-bingdu-zonglun",
+   "rate": 10.8,
+   "chars": 7249,
+   "audioSeconds": 671.18
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/12-changjian-bingdu",
+   "rate": 11.37,
+   "chars": 7280,
+   "audioSeconds": 640.46
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/13-zhenjunxue",
+   "rate": 12.73,
+   "chars": 7198,
+   "audioSeconds": 565.54
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/14-jishengchong-gaishu",
+   "rate": 11.93,
+   "chars": 7240,
+   "audioSeconds": 606.62
+  },
+  {
+   "key": "09-jichu/13-mianyi-bingyuan-shengwu/15-changjian-jishengchong",
+   "rate": 11.25,
+   "chars": 7359,
+   "audioSeconds": 654.05
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/01-gaishu-jibing-gainian",
+   "rate": 12.37,
+   "chars": 6919,
+   "audioSeconds": 559.56
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/02-sunshang-yu-shiying",
+   "rate": 13.26,
+   "chars": 6570,
+   "audioSeconds": 495.55
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/03-yanzheng-yu-xiufu",
+   "rate": 14.44,
+   "chars": 6802,
+   "audioSeconds": 470.95
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/04-xunhuan-zhangai",
+   "rate": 13.6,
+   "chars": 6753,
+   "audioSeconds": 496.54
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/05-shuidianjie-suojian-wenluan",
+   "rate": 12.67,
+   "chars": 6571,
+   "audioSeconds": 518.74
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/06-queyang-yu-fare",
+   "rate": 15.01,
+   "chars": 7383,
+   "audioSeconds": 491.78
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/07-xiuke-yu-yingji",
+   "rate": 10.96,
+   "chars": 6468,
+   "audioSeconds": 589.92
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/08-zhongliu",
+   "rate": 11.95,
+   "chars": 6515,
+   "audioSeconds": 544.99
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/09-xinxueguan-jibing",
+   "rate": 11.09,
+   "chars": 6459,
+   "audioSeconds": 582.38
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/10-huxi-xitong-jibing",
+   "rate": 11.61,
+   "chars": 6563,
+   "audioSeconds": 565.32
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/11-xiaohua-miniao-jibing",
+   "rate": 11.04,
+   "chars": 6721,
+   "audioSeconds": 608.52
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/12-mianyi-bingyuan-jibing",
+   "rate": 10.52,
+   "chars": 6463,
+   "audioSeconds": 614.14
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/13-yaowu-zuoyong-jichu",
+   "rate": 12.55,
+   "chars": 6421,
+   "audioSeconds": 511.63
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/14-kangganran-kangyan",
+   "rate": 13.48,
+   "chars": 6862,
+   "audioSeconds": 509.06
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/15-zhongliu-manxingbing-zhiliao",
+   "rate": 13.47,
+   "chars": 6608,
+   "audioSeconds": 490.54
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/16-jibing-fangzhi-kangfu",
+   "rate": 12.77,
+   "chars": 6828,
+   "audioSeconds": 534.5
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/17-lunli-yu-goutong",
+   "rate": 13.92,
+   "chars": 6870,
+   "audioSeconds": 493.66
+  },
+  {
+   "key": "09-jichu/14-jibing-xue-jichu/18-pingtai-lianjie",
+   "rate": 13.25,
+   "chars": 7040,
+   "audioSeconds": 531.26
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/01-xulun",
+   "rate": 10.59,
+   "chars": 7440,
+   "audioSeconds": 702.38
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/02-jibing-fenbu-miaoshu",
+   "rate": 10.67,
+   "chars": 7565,
+   "audioSeconds": 709.22
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/03-xiankuang-shaijian",
+   "rate": 9.73,
+   "chars": 7900,
+   "audioSeconds": 811.82
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/04-bingli-duizhao",
+   "rate": 8.35,
+   "chars": 7847,
+   "audioSeconds": 939.53
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/05-duilie",
+   "rate": 9.71,
+   "chars": 7765,
+   "audioSeconds": 799.42
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/06-shiyan-liuxingbingxue",
+   "rate": 9.07,
+   "chars": 7464,
+   "audioSeconds": 823.1
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/07-bingyin-yinguo",
+   "rate": 9.2,
+   "chars": 7567,
+   "audioSeconds": 822.84
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/08-chuanranbing",
+   "rate": 9.63,
+   "chars": 7773,
+   "audioSeconds": 807.48
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/10-yanjiu-sheji",
+   "rate": 8.38,
+   "chars": 7263,
+   "audioSeconds": 866.78
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/11-shuju-zhengli-fenxi",
+   "rate": 9.06,
+   "chars": 7638,
+   "audioSeconds": 842.81
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/12-pianyi-hunza",
+   "rate": 8.29,
+   "chars": 8037,
+   "audioSeconds": 969.17
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/13-xianchang-diaocha-zhikong",
+   "rate": 11.74,
+   "chars": 7275,
+   "audioSeconds": 619.92
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/14-jibing-jiance-gongwei",
+   "rate": 11.91,
+   "chars": 7218,
+   "audioSeconds": 606.29
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/15-fenzi-yichuan",
+   "rate": 11.43,
+   "chars": 7209,
+   "audioSeconds": 630.94
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/16-xunzheng-yixue",
+   "rate": 11.75,
+   "chars": 7111,
+   "audioSeconds": 605.33
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/17-zhongyi-yao-yanjiu",
+   "rate": 11.73,
+   "chars": 7144,
+   "audioSeconds": 608.83
+  },
+  {
+   "key": "09-jichu/15-liuxingbing-xue/18-pingtai-lianjie",
+   "rate": 14.49,
+   "chars": 7948,
+   "audioSeconds": 548.52
+  }
+ ]
+}

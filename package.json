@@ -17,6 +17,7 @@
     "audit": "node scripts/audit_curriculum.js",
     "agent:check": "node scripts/agent_check.js",
     "agent:evals": "node scripts/run_evals.js --check",
+    "media:narration-rate": "node scripts/check_narration_audio_rate.js",
     "outputs": "node scripts/build_outputs_index.js",
     "porting": "node scripts/build_porting_map.js",
     "architecture": "node scripts/build_architecture.js",
