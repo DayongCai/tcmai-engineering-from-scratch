@@ -32,19 +32,19 @@ chapters:
     title: 阴阳不是两个筐，而是一条能反向追问的偏向轴
     video: rendered
     estimate_minutes: 26.37      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 8.68      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.31      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-wu-xing-duo-fenlei
     title: 五行是一张十根边的约束网，不是一个分成五份的筐
     video: rendered
     estimate_minutes: 26.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.53      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-zang-xiang-tupu
     title: 藏象是一张「黑箱—输出」对照表，解剖实体只解释了它的一半
     video: rendered
     estimate_minutes: 26.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 20.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-xulun
     title: 中基的「基础」不是简单，是替所有临床科目背下了同一套定义

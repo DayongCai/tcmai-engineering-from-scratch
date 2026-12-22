@@ -45,7 +45,8 @@ trap 'rm -rf "$LOCK"' EXIT
 
 LOG="$STATE/narration_rerender.log"
 DONE="$STATE/narration_rerender_done.txt"
-touch "$DONE"
+COURSES_TOUCHED="$STATE/narration_rerender_courses.txt"
+touch "$DONE" "$COURSES_TOUCHED"
 REPORT=data/narration-rate-suspect.json
 
 if [ -z "$QUEUE" ]; then
@@ -99,13 +100,22 @@ fix_one() {
     echo "=== $(date '+%F %T') FAIL verify-rate $key" >> "$LOG"; return 1
   fi
   if grep -qxF "$key" "$DONE" 2>/dev/null; then :; else echo "$key" >> "$DONE"; fi
+  if grep -qxF "$dept/$subject" "$COURSES_TOUCHED" 2>/dev/null; then :; else echo "$dept/$subject" >> "$COURSES_TOUCHED"; fi
   echo "=== $(date '+%F %T') OK $key" >> "$LOG"
   return 0
 }
 export -f fix_one
-export LOG DONE
+export LOG DONE COURSES_TOUCHED
 
 cat "$STATE/narration_rerender_take.txt" | xargs -r -P "$WORKERS" -I{} bash -c 'IFS=/ read -r d s c <<< "{}"; fix_one "$d" "$s" "$c"'
+
+# 收尾：每章时长变了 → 回写各门 course.yaml 的 measured_minutes/video 状态（test_platform_pipeline 要对账；
+# 按课程去重、在所有 worker 结束后串行做，避免两个 worker 同时写同一份 yaml 互相覆盖）
+if [ -s "$COURSES_TOUCHED" ]; then
+  sort -u "$COURSES_TOUCHED" | while read -r course; do
+    python scripts/sync_course_yaml_media.py "$course" >> "$LOG" 2>&1 || echo "=== $(date '+%F %T') FAIL course-yaml $course" >> "$LOG"
+  done
+fi
 
 DONEN=$(wc -l < "$DONE" | tr -d ' ')
 echo "$(date '+%F %T') 本轮结束：累计已修 $DONEN 章（/ 队列 $(wc -l < "$QUEUE" | tr -d ' ')）"
