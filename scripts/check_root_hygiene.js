@@ -44,6 +44,8 @@ const ALLOW = new Set([
   'LICENSE', 'README.md', 'CONTRIBUTING.md', 'CHANGELOG.md', 'FORKING.md',
   'OPENVIKING.md', 'ROADMAP.md', 'PORTING.md', 'ARCHITECTURE.md', 'VIDEO-LESSONS.md',
   'package.json', 'requirements.txt', '补源约定.md',
+  // 智能体入口（2026-12-22，P0 六件）：llms.txt 是机器可读发现索引；skills/ 与 evals/ 是 skill 包与模型行为门
+  'llms.txt',
   // 手写源（不是生成物：curriculum.json 是单一事实来源，另两份渲染各自的 md）
   'curriculum.json', 'architecture.json', 'porting-map.json',
   // 生成物统一落点（内容见下面的 DIST_ALLOW）
@@ -52,7 +54,7 @@ const ALLOW = new Set([
   'assets', 'data', 'departments', 'docs', 'glossary', 'learning-paths', 'outputs',
   'platform', 'scripts', 'site', 'sources', 'standards', 'templates', 'tests', 'textbooks',
   // MCP 服务（把仓内数据做成随身工具，见 mcp/pocket-manual/README.md）
-  'mcp',
+  'mcp', 'skills', 'evals',
   // 工程手册（一本一目录，见 manuals/README.md；生成页落 site/)
   'manuals',
   // 本机目录（.gitignore 已排除，但会出现在磁盘上）

@@ -160,24 +160,40 @@ function symptomTriage({ text: t }) {
   };
 }
 
+// 每个工具的数据来源（逐字取自仓内文件；见 README「边界」）
+const SOURCE_OF = {
+  manual_search: 'data/handbook/*.json',
+  manual_chapter: 'data/handbook/*.json',
+  course_map: 'data/handbook/*.json',
+  zheng_lookup: 'standards/zhenghou/证候库.json',
+  fang_lookup: 'standards/zhenghou-cidian/方症索引.json',
+  symptom_triage: 'standards/zhenghou-cidian/口语别名.json',
+};
+
 const TOOLS = [
   { name: 'manual_search', description: '检索 18 门实践课手册（handbook-v2，130 章）。返回章定位与片段。',
     inputSchema: { type: 'object', properties: { query: { type: 'string' }, course: { type: 'string' }, limit: { type: 'number' } }, required: ['query'] },
+    annotations: { title: '手册检索', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     run: manualSearch },
   { name: 'manual_chapter', description: '取某一章手册全文（H.1–H.7）。',
     inputSchema: { type: 'object', properties: { course: { type: 'string' }, chapter: { type: 'number' } }, required: ['course', 'chapter'] },
+    annotations: { title: '取整章手册', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     run: manualChapter },
   { name: 'course_map', description: '某门实践课的章清单（含是否有判断层）。',
     inputSchema: { type: 'object', properties: { course: { type: 'string' } }, required: ['course'] },
+    annotations: { title: '课程章清单', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     run: courseMap },
   { name: 'zheng_lookup', description: '证候 → 门类/常见病/常用方（取自 standards/zhenghou/证候库.json，132 证）。',
     inputSchema: { type: 'object', properties: { name: { type: 'string' } }, required: ['name'] },
+    annotations: { title: '证候反查', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     run: zhengLookup },
   { name: 'fang_lookup', description: '方名 → 所主证候（方症索引 1,860 条反查）。',
     inputSchema: { type: 'object', properties: { fang: { type: 'string' }, limit: { type: 'number' } }, required: ['fang'] },
+    annotations: { title: '方名反查证候', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     run: fangLookup },
   { name: 'symptom_triage', description: '口语主诉 → 危象分流 + 别名归一（安全优先）。',
     inputSchema: { type: 'object', properties: { text: { type: 'string' } }, required: ['text'] },
+    annotations: { title: '主诉安全分流', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     run: symptomTriage },
 ];
 
@@ -195,7 +211,7 @@ function handle(req) {
   }
   if (method === 'notifications/initialized') return null;
   if (method === 'tools/list') {
-    return ok({ tools: TOOLS.map(({ name, description, inputSchema }) => ({ name, description, inputSchema })) });
+    return ok({ tools: TOOLS.map(({ name, description, inputSchema, annotations }) => ({ name, description, inputSchema, annotations })) });
   }
   if (method === 'tools/call') {
     const name = params && params.name;
@@ -203,6 +219,16 @@ function handle(req) {
     if (!tool) return err(-32602, `未知工具 ${name}`);
     let out;
     try { out = tool.run(params.arguments || {}); } catch (e) { return err(-32603, String(e && e.message)); }
+    // 返回带状态码（《07-zhineng · 10-llm-yu-zhongyi-zhinengti》第 10 章「接口即约束」）：
+    //   { ok, source, ... }；失败也带 ok:false + reason + 可读的 hint，模型能看懂怎么改参数。
+    //   同时保留原字段（hits / error …）不破现有调用方。
+    if (out && typeof out === 'object' && !Array.isArray(out)) {
+      out = out.error
+        ? { ok: false, reason: out.error, hint: '检查参数是否来自仓内枚举（证候名/课 key/章号）；未收录就是未收录，不要补一个近义名再试', ...out }
+        : { ok: true, source: SOURCE_OF[name], ...out };
+    } else {
+      out = { ok: true, source: SOURCE_OF[name], data: out };
+    }
     return ok({ content: [{ type: 'text', text: JSON.stringify(out, null, 2) }] });
   }
   if (method === 'ping') return ok({});

@@ -50,7 +50,14 @@ test('口袋书 MCP：initialize / tools.list / 六件工具可用', async () =>
     const list = await s.call('tools/list', {});
     const names = list.result.tools.map((t) => t.name).sort();
     assert.deepEqual(names, ['course_map', 'fang_lookup', 'manual_chapter', 'manual_search', 'symptom_triage', 'zheng_lookup']);
-    for (const t of list.result.tools) assert.ok(t.inputSchema && t.inputSchema.type === 'object', `${t.name} 缺 schema`);
+    for (const t of list.result.tools) {
+      assert.ok(t.inputSchema && t.inputSchema.type === 'object', `${t.name} 缺 schema`);
+      // 带注解 MCP：客户端靠 annotations 判断「能不能自动调、是否只读、是否幂等」
+      assert.ok(t.annotations && t.annotations.title, `${t.name} 缺 annotations.title`);
+      assert.equal(t.annotations.readOnlyHint, true, `${t.name} 必须声明 readOnlyHint:true（服务只读）`);
+      assert.equal(t.annotations.destructiveHint, false, `${t.name} 必须声明 destructiveHint:false`);
+      assert.equal(t.annotations.idempotentHint, true, `${t.name} 必须声明 idempotentHint:true`);
+    }
 
     const search = await s.call('tools/call', { name: 'manual_search', arguments: { query: '晕针', limit: 3 } });
     const sres = JSON.parse(search.result.content[0].text);
@@ -68,6 +75,16 @@ test('口袋书 MCP：initialize / tools.list / 六件工具可用', async () =>
     const zres = JSON.parse(z.result.content[0].text);
     assert.equal(zres.hits[0].name, '气滞血瘀证');
     assert.ok(zres.hits[0].fang.length > 0, '证候应带常用方');
+    // 返回带状态码 + 来源（第 10 章「接口即约束」：{ok, data, reason, source}）
+    assert.equal(zres.ok, true, '成功返回必须带 ok:true');
+    assert.match(zres.source, /证候库\.json$/, '成功返回必须带 source（逐字来自哪个文件）');
+
+    // 未收录 → ok:false + reason + hint；不许「补一个近义名」假装有（第 10 章：把缺失显式化）
+    const miss = await s.call('tools/call', { name: 'zheng_lookup', arguments: { name: '并不存在的证候XYZ' } });
+    const mres = JSON.parse(miss.result.content[0].text);
+    assert.equal(mres.ok, false, '未收录必须回 ok:false');
+    assert.match(mres.reason, /未收/, 'ok:false 必须有可读的 reason');
+    assert.ok(!mres.hits || !mres.hits.length, '未收录不许返回 hit');
 
     const f = await s.call('tools/call', { name: 'fang_lookup', arguments: { fang: '小柴胡汤', limit: 5 } });
     const fres = JSON.parse(f.result.content[0].text);
