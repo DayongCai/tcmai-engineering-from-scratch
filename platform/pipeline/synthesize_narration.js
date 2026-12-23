@@ -102,11 +102,12 @@ function synthEdge(text, outWav) {
   // timeout 必给：edge-tts 在远端掐断时会**无限挂着**（2026-11-18 实测：第 4 章第 5 段
   // 挂 20 分钟不返回，整批 58 章就停在那里）。超时被杀 → 走下面的重试 / SAPI 降级，
   // 而不是让一条挂死的子进程拖住整批。
+  // 2026-12-23：150s→45s（批量实测 80 次 ETIMEDOUT 拖掉 ~3.3h；正常 edge 单段 <5s，45s 仍宽裕）。
   const r = spawnSync(edgeTts, [
     '--voice', 'zh-CN-XiaoxiaoNeural',
     '--text', text,
     '--write-media', outWav,
-  ], { encoding: 'utf8', timeout: 150000 });
+  ], { encoding: 'utf8', timeout: 45000 });
   // 退出码 0 不等于出了音频：实测过 edge-tts 远端断开仍 exit 0、留下 0 字节文件，
   // 后续 ffprobe 拿不到时长，字幕层只好按字数猜——所以这里必须验体积。
   if (r.error || r.status !== 0) {
@@ -259,17 +260,17 @@ for (const ch of chapters) {
     // 2026-12-22 从「重试一次」提到「最多 3 次、间隔 3 s」——实测 937 章批量时首段 title 两连失败
     // 会把整章判成失败（旧逻辑只重试 1 次），而整章只是 1 段没出声。
     let ok = false;
-    for (let attempt = 1; attempt <= 4 && !ok; attempt += 1) {
+    for (let attempt = 1; attempt <= 3 && !ok; attempt += 1) {
       ok = backend.kind === 'edge' ? synthEdge(text, mp3) : synthSapi(text, wav);
       if (!ok) {
-        console.log(`     ↻ 第 ${seg.n} 段第 ${attempt} 次失败${attempt < 4 ? '，4 s 后重试' : ''}`);
-        if (attempt < 4) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 4000);
+        console.log(`     ↻ 第 ${seg.n} 段第 ${attempt} 次失败${attempt < 3 ? '，4 s 后重试' : ''}`);
+        if (attempt < 3) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 4000);
       }
     }
-    // edge-tts 连续 4 次 NoAudioReceived 时，如果本机有 SAPI 中文语音就逐段兜底（整章不要卡死在一段上）。
+    // edge-tts 连续 3 次 NoAudioReceived/超时 时，如果本机有 SAPI 中文语音就逐段兜底（整章不要卡死在一段上）。
     // 音色会与前后段不同（Huihui vs Xiaoxiao），但比「缺段 → 半静音成片」好；审计用 audioBackend 字段仍记录主后端。
     if (!ok && backend.kind === 'edge' && sapi) {
-      console.log(`     ⚠ 第 ${seg.n} 段 edge 4 次失败 → 降级 SAPI（${sapi.voice}）兜底`);
+      console.log(`     ⚠ 第 ${seg.n} 段 edge 3 次失败 → 降级 SAPI（${sapi.voice}）兜底`);
       ok = synthSapi(text, wav);
       if (ok) {
         const converted = toMp3(wav, mp3);
