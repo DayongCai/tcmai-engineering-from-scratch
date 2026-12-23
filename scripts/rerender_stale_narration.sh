@@ -46,7 +46,8 @@ trap 'rm -rf "$LOCK"' EXIT
 LOG="$STATE/narration_rerender.log"
 DONE="$STATE/narration_rerender_done.txt"
 COURSES_TOUCHED="$STATE/narration_rerender_courses.txt"
-touch "$DONE" "$COURSES_TOUCHED"
+STARTED="$STATE/narration_rerender_started.txt"
+touch "$DONE" "$COURSES_TOUCHED" "$STARTED"
 REPORT=data/narration-rate-suspect.json
 
 if [ -z "$QUEUE" ]; then
@@ -73,18 +74,47 @@ fix_one() {
   {
     echo "=== $(date '+%F %T') START $key"
   } >> "$LOG"
-  # 先验：如果这章的口播速度已正常（例如上次死在 build_video 阶段），跳过重新配音，直接重出字幕+成片
-  if node scripts/check_narration_audio_rate.js --chapter "$key" > /dev/null 2>&1; then
+  # 先验 1：口播速度（章级 ≤8 字/秒）；先验 2：每段 audio/ 文件真的在且 ≥1 KB（体检只看 lesson.json，
+  # 文件被删/失败段还留着旧 audioSeconds 时体检会误判，所以这里必须再验一遍文件）。
+  AUDIO_RATE_OK=0
+  if node scripts/check_narration_audio_rate.js --chapter "$key" > /dev/null 2>&1; then AUDIO_RATE_OK=1; fi
+  if ! node -e "
+      const fs=require('fs'),path=require('path');
+      const j=require('./platform/courses/$key/narration/lesson.json');
+      const ad='./platform/courses/$key/narration/audio';
+      const miss=[];
+      for(const s of j.segments){
+        const nnn=String(s.n).padStart(3,'0');
+        const ok=['.mp3','.wav'].some(ext=>{try{return fs.statSync(path.join(ad,nnn+ext)).size>=1024}catch(e){return false}});
+        if(!ok||s.audioSeconds==null||!(s.audioSeconds>0))miss.push(s.n);
+      }
+      if(miss.length){console.error('缺失音频段',miss);process.exit(1)}
+    " > /dev/null 2>&1; then AUDIO_FILES_OK=0; else AUDIO_FILES_OK=1; fi
+  if [ "$AUDIO_RATE_OK" = "1" ] && [ "$AUDIO_FILES_OK" = "1" ]; then
     echo "--- $(date '+%F %T') audio already ok, skip synth: $key" >> "$LOG"
   else
-    rm -f "$audioDir"/*.mp3 "$audioDir"/*.txt.sha1 "$audioDir"/*.wav
+    # 只有「第一次修这章」且体检判定异常（旧音频+被洗白的旁注）才整章清空；
+    # 部分失败再进来（或只是缺文件）时保留已合成的段，靠 .txt.sha1 旁注让 synthesize 只补缺的段。
+    if ! grep -qxF "$key" "$STARTED" 2>/dev/null; then
+      if [ "$AUDIO_RATE_OK" != "1" ]; then
+        rm -f "$audioDir"/*.mp3 "$audioDir"/*.txt.sha1 "$audioDir"/*.wav
+      fi
+      echo "$key" >> "$STARTED"
+    fi
     if ! node platform/pipeline/synthesize_narration.js "$dept/$subject" --chapter "$chapter" >> "$LOG" 2>&1; then
       echo "=== $(date '+%F %T') FAIL synth $key" >> "$LOG"; return 1
     fi
     if ! node -e "
+      const fs=require('fs'),path=require('path');
       const j=require('./platform/courses/$key/narration/lesson.json');
-      const bad=j.segments.filter(s=>s.audioSeconds==null||!(s.audioSeconds>0));
-      if(bad.length){console.error('缺失音频段',bad.map(s=>s.n));process.exit(1)}
+      const ad='./platform/courses/$key/narration/audio';
+      const miss=[];
+      for(const s of j.segments){
+        const nnn=String(s.n).padStart(3,'0');
+        const ok=['.mp3','.wav'].some(ext=>{try{return fs.statSync(path.join(ad,nnn+ext)).size>=1024}catch(e){return false}});
+        if(!ok||s.audioSeconds==null||!(s.audioSeconds>0))miss.push(s.n);
+      }
+      if(miss.length){console.error('缺失音频段',miss);process.exit(1)}
     " >> "$LOG" 2>&1; then
       echo "=== $(date '+%F %T') FAIL missing-audio $key" >> "$LOG"; return 1
     fi
@@ -105,7 +135,7 @@ fix_one() {
   return 0
 }
 export -f fix_one
-export LOG DONE COURSES_TOUCHED
+export LOG DONE COURSES_TOUCHED STARTED
 
 cat "$STATE/narration_rerender_take.txt" | xargs -r -P "$WORKERS" -I{} bash -c 'IFS=/ read -r d s c <<< "{}"; fix_one "$d" "$s" "$c"'
 
