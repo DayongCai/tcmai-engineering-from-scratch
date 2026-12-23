@@ -259,16 +259,30 @@ for (const ch of chapters) {
     // 2026-12-22 从「重试一次」提到「最多 3 次、间隔 3 s」——实测 937 章批量时首段 title 两连失败
     // 会把整章判成失败（旧逻辑只重试 1 次），而整章只是 1 段没出声。
     let ok = false;
-    for (let attempt = 1; attempt <= 3 && !ok; attempt += 1) {
+    for (let attempt = 1; attempt <= 4 && !ok; attempt += 1) {
       ok = backend.kind === 'edge' ? synthEdge(text, mp3) : synthSapi(text, wav);
       if (!ok) {
-        console.log(`     ↻ 第 ${seg.n} 段第 ${attempt} 次失败${attempt < 3 ? '，3 s 后重试' : ''}`);
-        if (attempt < 3) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 3000);
+        console.log(`     ↻ 第 ${seg.n} 段第 ${attempt} 次失败${attempt < 4 ? '，4 s 后重试' : ''}`);
+        if (attempt < 4) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 4000);
+      }
+    }
+    // edge-tts 连续 4 次 NoAudioReceived 时，如果本机有 SAPI 中文语音就逐段兜底（整章不要卡死在一段上）。
+    // 音色会与前后段不同（Huihui vs Xiaoxiao），但比「缺段 → 半静音成片」好；审计用 audioBackend 字段仍记录主后端。
+    if (!ok && backend.kind === 'edge' && sapi) {
+      console.log(`     ⚠ 第 ${seg.n} 段 edge 4 次失败 → 降级 SAPI（${sapi.voice}）兜底`);
+      ok = synthSapi(text, wav);
+      if (ok) {
+        const converted = toMp3(wav, mp3);
+        if (!converted) fs.copyFileSync(wav, path.join(audioDir, `${nnn}.wav`));
       }
     }
     if (!ok) {
       console.error(`     ✗ 第 ${seg.n} 段合成失败`);
       failed += 1;
+      // 失败段必须清掉旧时长/文件指针：否则 lesson.json 里还留着上一次的 audioSeconds，
+      // 口播速度体检会以为这段没问题，而 audio/ 里其实没有对应文件。
+      seg.audioSeconds = null;
+      seg.audio = null;
       continue;
     }
 
