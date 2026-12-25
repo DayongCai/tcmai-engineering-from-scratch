@@ -32,7 +32,7 @@ chapters:
     title: 查得到不等于引得对：工具书是取证链的第一环
     video: rendered
     estimate_minutes: 29.13      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 19.23      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-hanzi-cihui
     title: 用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据
