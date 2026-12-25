@@ -335,7 +335,7 @@ function ffmpegArgs({ frames, seconds, audioFile, out }) {
     );
   }
   args.push(
-    '-c:v', 'libx264', '-tune', 'stillimage', '-pix_fmt', 'yuv420p', '-r', '25',
+    '-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'stillimage', '-pix_fmt', 'yuv420p', '-r', '25',
     '-c:a', 'aac', '-b:a', '128k',
     '-t', String(seconds)
   );
