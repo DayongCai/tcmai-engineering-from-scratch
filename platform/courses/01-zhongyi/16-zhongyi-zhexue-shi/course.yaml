@@ -44,7 +44,7 @@ chapters:
     title: 阴阳是一组关系，不是一个可以计数的实体
     video: rendered
     estimate_minutes: 27.50      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 15.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-wuxing
     title: 五行在临床上用的是生克传变，不是万物归类
@@ -56,7 +56,7 @@ chapters:
     title: 天人相应是以天地为参数的关系模型，不是养生口号
     video: rendered
     estimate_minutes: 27.45      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-xingshen
     title: 神既依赖形又能病形，所以治形与治神都是正治

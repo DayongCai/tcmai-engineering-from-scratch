@@ -32,58 +32,58 @@ chapters:
     title: 骨不是一根柱子：它按受力方向长成
     video: rendered
     estimate_minutes: 28.63      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.55      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.13      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-gu-fayu
     title: 骺板是一条时间线，不是一道缝
     video: rendered
     estimate_minutes: 29.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.21      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-guanjie
     title: 关节的稳定不在骨头上，在骨头以外的四层
     video: rendered
     estimate_minutes: 27.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-ji-jinmo
     title: 肌不拉骨头，它拉的是自己的附着点
     video: rendered
     estimate_minutes: 30.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.29      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-shenjing-xueguan
     title: 神经和血管走的是空隙，不是路线
     video: rendered
     estimate_minutes: 31.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-jizhu-jiepou
     title: 脊柱的稳定是三根柱子的事，不是一块骨头的事
     video: rendered
     estimate_minutes: 31.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.41      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.13      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-shangzhi
     title: 上肢用稳定换灵活，代价写在同一副骨架上
     video: rendered
     estimate_minutes: 33.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 32.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-xiazhi
     title: 下肢的力线一偏，整副骨架都要还债
     video: rendered
     estimate_minutes: 31.78      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.58      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.72      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-biaozhi
     title: 摸得到的解剖，才是能在病人身上用的解剖
     video: rendered
     estimate_minutes: 31.77      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-yingxiang-jiepou
     title: 同一个结构，在三种影像上是三个样子
     video: rendered
     estimate_minutes: 33.60      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.43      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.31      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

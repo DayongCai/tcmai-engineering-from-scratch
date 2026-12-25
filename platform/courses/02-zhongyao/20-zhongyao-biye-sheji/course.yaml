@@ -56,7 +56,7 @@ chapters:
     title: 论文的说服力在绪论就定了，答辩只是把它念一遍
     video: rendered
     estimate_minutes: 10.23      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 9.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-zhishi-yijiao
     title: 记录不完整的实验等于没做过，交接不清的成果等于没留下

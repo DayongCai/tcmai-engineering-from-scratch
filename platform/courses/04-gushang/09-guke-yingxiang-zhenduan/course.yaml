@@ -32,61 +32,61 @@ chapters:
     title: 先问要回答什么，再决定拍什么
     video: rendered
     estimate_minutes: 29.12      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 32.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-zhengchang-jiepou
     title: 正常不是"没有异常"，是知道什么算正常
     video: rendered
     estimate_minutes: 29.08      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 31.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-jiben-bingbian
     title: 病变不是病名，是几种基本变化的组合
     video: rendered
     estimate_minutes: 30.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-guzhe-tuowei
     title: 骨折的片子，先看片子，再看骨头
     video: rendered
     estimate_minutes: 30.12      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 32.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-guanjie-chuangshang
     title: 关节的伤，看不见的那一半才是麻烦
     video: rendered
     estimate_minutes: 33.18      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 38.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-jizhu-sunshang
     title: 脊柱的片子，最危险的不是那条骨折线
     video: rendered
     estimate_minutes: 33.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.72      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 32.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-jizhu-tuibian
     title: 退变是年龄写在片子上的字，痛是另一回事
     video: rendered
     estimate_minutes: 35.87      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.12      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 41.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-ganran-yanxing
     title: 感染与肿瘤在早期长得像，时间是最好的鉴别
     video: rendered
     estimate_minutes: 36.33      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 41.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-guhuaisi-daixie
     title: 骨坏死最早的那一步，只有 MRI 看得见
     video: rendered
     estimate_minutes: 39.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.49      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 40.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-zhongliu-ertong-jieru
     title: 儿童不是缩小的成人，肿瘤不是一诊断就手术
     video: rendered
     estimate_minutes: 28.35      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 37.21      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-ertong-guguanjie
     title: 儿童的片子要先问「这块骨头长到哪一步了」

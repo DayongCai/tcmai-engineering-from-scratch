@@ -38,13 +38,13 @@ chapters:
     title: 底板改不了，漂移的方向可以选
     video: rendered
     estimate_minutes: 26.30      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 14.34      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 18.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-tizhi-liangbiao
     title: 判定要靠两条同向证据，不能靠一条扎眼的特征
     video: rendered
     estimate_minutes: 25.10      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.63      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-tizhi-zhenghou
     title: 同一个证可以长在不同底子上，处理要分两步走
@@ -62,13 +62,13 @@ chapters:
     title: 证候表能算出共现，算不出谁会得病
     video: rendered
     estimate_minutes: 27.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 14.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.34      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-tizhi-tiaoli
     title: 调体质的目标是把偏拉回来，不是把人调成标准件
     video: rendered
     estimate_minutes: 26.73      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.12      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-tizhi-wucha
     title: 同一个人测出两个体质，先查尺子再查人

@@ -32,58 +32,58 @@ chapters:
     title: 162 篇不是一部书，是一部丛书的合订本
     video: rendered
     estimate_minutes: 25.13      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-yinyang-yingxiang
     title: 阴阳不是两个东西，是一张对照表的两个轴
     video: rendered
     estimate_minutes: 24.80      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-zangxiang-xitong
     title: 藏象是一张职能编制表，不是一张解剖图
     video: rendered
     estimate_minutes: 24.53      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 5.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 19.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-jingmai-bielun
     title: 气血走的是环，不是河：一条被写死的路线
     video: rendered
     estimate_minutes: 25.52      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.67      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.35      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-bingji-shijiu
     title: 十九条不是症状清单，是十九条带范围词的映射规则
     video: rendered
     estimate_minutes: 23.65      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.42      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-zhenfa-maiyao
     title: 诊法是先定条件再读信号，不是「摸一下就知道」
     video: rendered
     estimate_minutes: 24.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 5.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.29      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-zhize-biaoben
     title: 治则是排序问题，不是选方问题
     video: rendered
     estimate_minutes: 25.52      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.43      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-lunqi-qipian
     title: 运气七篇给的不是预言，是一张外部变量的周期表
     video: rendered
     estimate_minutes: 25.53      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 7.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.55      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-lingshu-jiuzhen
     title: 九针是一套器材规格表，玄的那一半它管不了
     video: rendered
     estimate_minutes: 24.45      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 5.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.12      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-neijing-lianghua
     title: 量化能测《内经》的什么，测不出什么
     video: rendered
     estimate_minutes: 25.80      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

@@ -32,70 +32,70 @@ chapters:
     title: 正骨是一门判断的学问，不是一套手法的目录
     video: rendered
     estimate_minutes: 28.08      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.51      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 34.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-shoufa-gailun
     title: 手法的四个变量：体位、着力点、方向、幅度
     video: rendered
     estimate_minutes: 28.50      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 35.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-zhenggu-bafa
     title: 八法的次序比八法的名目重要
     video: rendered
     estimate_minutes: 27.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.51      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-guzhe-zonglun
     title: 复位的成功标准写在功能里，不写在片子上
     video: rendered
     estimate_minutes: 27.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.75      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-shangzhi-guzhe
     title: 上肢的目标函数是「手能到该到的地方」
     video: rendered
     estimate_minutes: 27.20      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.42      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.50      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-xiazhi-guzhe
     title: 下肢的第一标准是能承重，第二才是对线
     video: rendered
     estimate_minutes: 27.25      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.23      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 36.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-qugan-guzhe
     title: 躯干的正骨，底线是不制造第二个损伤
     video: rendered
     estimate_minutes: 27.47      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 8.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 37.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-guanjie-tuowei
     title: 脱位复位成功的那一刻，评估才刚开始
     video: rendered
     estimate_minutes: 27.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.30      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 36.35      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-jinshang-zonglun
     title: 筋伤不是「没有骨折」，是另一类损伤
     video: rendered
     estimate_minutes: 27.57      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 31.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-jingjian-yaotui
     title: 颈肩腰腿：手法收益最大，风险也最集中
     video: rendered
     estimate_minutes: 28.77      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 8.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 34.52      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-sizhi-xiaoer
     title: 儿童不是小一号的成人，老人也不是老一号的成人
     video: rendered
     estimate_minutes: 27.57      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 8.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 34.46      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-gubing-kangfu
     title: 康复从受伤那天开始，不是治疗结束之后
     video: rendered
     estimate_minutes: 27.68      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 8.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 36.51      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

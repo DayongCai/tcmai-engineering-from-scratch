@@ -32,46 +32,46 @@ chapters:
     title: 康复的目标是功能而不是治愈，判据必须落在活动上
     video: rendered
     estimate_minutes: 30.65      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 37.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-gongneng-pingding
     title: 评定不是打分，是把功能变化变成别人能复核的说法
     video: rendered
     estimate_minutes: 30.53      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.32      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-yundong-gongneng
     title: 训练不是加量，是在能承受的范围里换回可控的动作
     video: rendered
     estimate_minutes: 29.75      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.75      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-richeng-shenghuo
     title: 自理能力是康复的终点，替他做得越多他恢复得越少
     video: rendered
     estimate_minutes: 30.63      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 32.16      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-yanyu-yinshi
     title: 言语、吞咽与认知康复：三块里只有一块按秒计时
     video: rendered
     estimate_minutes: 30.18      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-kangfu-huli
     title: 康复护理与并发症预防：同一个翻身动作，既是五种并发症的解药，也是引信
     video: rendered
     estimate_minutes: 28.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-shequ-changqi
     title: 社区与长期照护：断点不在家里，在从机构到家那一次交接
     video: rendered
     estimate_minutes: 29.50      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.57      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.18      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-tuandui-lunli
     title: 康复团队与伦理：分工写在职责里，伦理写在两列里
     video: rendered
     estimate_minutes: 30.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

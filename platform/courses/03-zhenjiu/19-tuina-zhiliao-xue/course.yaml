@@ -32,25 +32,25 @@ chapters:
     title: 推拿治疗学不是手法目录，是从辨证到疗效评定的一条链
     video: rendered
     estimate_minutes: 26.52      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.69      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-zhiliao-jichu
     title: 处方里最虚的一格不是穴位，是刺激量
     video: rendered
     estimate_minutes: 27.68      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.32      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-jizhu-bingzheng
     title: 脊柱推拿的分水岭不在手法，在分型与禁忌
     video: rendered
     estimate_minutes: 24.38      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-guguanjie-jinshang
     title: 关节与筋伤靠分期，不靠一次扳到位
     video: rendered
     estimate_minutes: 23.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.52      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-neike-bingzheng
     title: 内科推拿卖的是症状缓解，不是治愈承诺
@@ -62,40 +62,40 @@ chapters:
     title: 妇科推拿的第一道工序不是通，是排除妊娠
     video: rendered
     estimate_minutes: 26.45      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 15.17      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-erke-bingzheng
     title: 小儿的剂量按次数给，成人的时长表搬不过来
     video: rendered
     estimate_minutes: 26.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.12      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-wuguan-qita
     title: 五官三病，推拿只够得到功能那一层
     video: rendered
     estimate_minutes: 26.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.49      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-yundong-kangfu
     title: 运动损伤的手法表只有一张，日期表有四张
     video: rendered
     estimate_minutes: 25.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-anquan-yichang
     title: 推拿的安全事故几乎都不是手法问题，而是诊断问题
     video: rendered
     estimate_minutes: 27.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.72      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-xiandai-yanzheng
     title: 证据等级不决定推拿有没有效，只决定这句话能说多响
     video: rendered
     estimate_minutes: 27.30      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-shuzihua-ai
     title: 设备能把手法变成数字，不能把数字变成判断
     video: rendered
     estimate_minutes: 27.10      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.32      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

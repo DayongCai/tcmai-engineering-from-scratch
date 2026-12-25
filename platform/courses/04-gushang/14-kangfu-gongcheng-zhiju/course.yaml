@@ -32,46 +32,46 @@ chapters:
     title: 支具不治病，它改变的是力的分配
     video: rendered
     estimate_minutes: 30.22      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.41      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 32.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-fenlei-cailiao
     title: 分类看约束的方向，材料看它能撑多久
     video: rendered
     estimate_minutes: 34.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 42.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-jizhu-zhiju
     title: 脊柱支具靠三点力，不靠把躯干裹紧
     video: rendered
     estimate_minutes: 32.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.52      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 33.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-shangzhi-zhiju
     title: 手部支具的目标是滑动，不是固定
     video: rendered
     estimate_minutes: 33.75      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.72      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 39.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-xiazhi-zhiju
     title: 下肢支具先回答负重，再回答步态
     video: rendered
     estimate_minutes: 34.02      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.16      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 42.33      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-zuxie-yali
     title: 鞋垫改变力矩，压力衣改变梯度
     video: rendered
     estimate_minutes: 33.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 41.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-zhuxing-fuzhu
     title: 辅具的第一判据是使用者能不能自己用
     video: rendered
     estimate_minutes: 29.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.25      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.54      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-pinggu-suifang
     title: 适配好不好，皮肤先说话
     video: rendered
     estimate_minutes: 32.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.54      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 34.53      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

@@ -116,7 +116,7 @@ chapters:
     title: 老年急症的危险在于「看起来不重」
     video: rendered
     estimate_minutes: 24.53      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 16-zainan-qunti
     title: 群体伤害的分诊不是选重的，是选能救的
