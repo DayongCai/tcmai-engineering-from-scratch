@@ -32,58 +32,58 @@ chapters:
     title: 关节病的第一个动作不是开药，是把病人放进正确的类别里
     video: rendered
     estimate_minutes: 29.73      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.74      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 31.52      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-linchuang-zhencha
     title: 关节病的体征长得很慢，判据必须写在流程里
     video: rendered
     estimate_minutes: 30.75      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 39.30      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-zhiliao-fangfa
     title: 治疗不是选项的堆叠，是先分层、再分期、后选法
     video: rendered
     estimate_minutes: 30.22      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.35      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 40.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-huamou-guanjieyan
     title: 化脓性关节病的时间里没有「观察一下」这个选项
     video: rendered
     estimate_minutes: 30.13      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 38.87      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-gujiehe
     title: 骨结核最像的不是结核，是劳损
     video: rendered
     estimate_minutes: 29.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 39.13      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-guzhongliu
     title: 骨肿瘤的第一个动作是拍片，不是解释
     video: rendered
     estimate_minutes: 30.52      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 39.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-gudaixie
     title: 骨量的流失是安静的，骨折是它第一次说话
     video: rendered
     estimate_minutes: 30.50      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.87      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 41.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-guhuaisi
     title: 骨坏死的窗口期，落在 X 线还看不见的那段时间里
     video: rendered
     estimate_minutes: 30.05      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 40.57      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-tuixing-mianyi
     title: 骨关节炎与类风湿的治疗方向是相反的
     video: rendered
     estimate_minutes: 30.30      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 14.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 36.69      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-jixing-kangfu
     title: 畸形不疼，所以它总在没人看着的时候长
     video: rendered
     estimate_minutes: 30.17      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.74      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 37.72      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

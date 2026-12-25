@@ -50,43 +50,43 @@ chapters:
     title: 中基的「基础」不是简单，是替所有临床科目背下了同一套定义
     video: rendered
     estimate_minutes: 26.55      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.74      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-qi-xue-jin-ye
     title: 气血津液给的是方向，不是配额，所以它不能当化验单读
     video: rendered
     estimate_minutes: 28.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.58      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.30      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-jingluo-tuxing
     title: 十二经是一条闭合的环，环上的接点比穴名更值得先记住
     video: rendered
     estimate_minutes: 25.55      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.54      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-bingyin-bingji
     title: 病因不是一份清单，而是一台从症状倒推的反向机器
     video: rendered
     estimate_minutes: 25.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 16.33      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-fangzhi-yuanze
     title: 治则不是八个字的目录，是八条各带「何时不能用」的判据
     video: rendered
     estimate_minutes: 26.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-tizhi-fabing
     title: 体质决定的是「从化方向」，不是「一定会得什么病」
     video: rendered
     estimate_minutes: 27.05      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.42      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.25      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-siwei-fangfa
     title: 象思维的第一步不是联想，是说清这个象排除了哪些解释
     video: rendered
     estimate_minutes: 25.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.32      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
 
 capstone:

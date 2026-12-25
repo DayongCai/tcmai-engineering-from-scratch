@@ -32,46 +32,46 @@ chapters:
     title: 导引能进医书，靠的不是古老，是能被开出方
     video: rendered
     estimate_minutes: 28.87      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 7.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-lilun-jichu
     title: 运动调的不是肌肉，是气机的升降出入
     video: rendered
     estimate_minutes: 29.45      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 8.51      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.30      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-gongneng-suzhi
     title: 体能不是六项指标的并列，是一条有先后的链
     video: rendered
     estimate_minutes: 28.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-daoyin-chufang
     title: 处方的完整性不在功法选得对不对，在停的条件写没写
     video: rendered
     estimate_minutes: 27.72      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 8.53      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-guanjie-jianrou
     title: 柔韧不是拉得越开越好，是关节在该动的地方动、该稳的地方稳
     video: rendered
     estimate_minutes: 30.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 8.29      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-jili-naili
     title: 力量练的是能不能做，耐力练的是能做多久
     video: rendered
     estimate_minutes: 29.77      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-pingheng-diedao
     title: 跌倒不是意外，是一次没通过的压力测试
     video: rendered
     estimate_minutes: 29.57      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 8.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-shanghai-yufang
     title: 损伤处理的第一件事不是止痛，是判断这能不能由你处理
     video: rendered
     estimate_minutes: 28.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.43      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

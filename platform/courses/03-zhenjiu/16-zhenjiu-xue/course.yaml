@@ -32,7 +32,7 @@ chapters:
     title: 绪论不是开场白：它划定针灸学的边界、来路与读法
     video: rendered
     estimate_minutes: 26.38      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-jingluo-zonglun
     title: 经络不是线路图，是把脏腑与肢节接成闭环的规则
@@ -50,19 +50,19 @@ chapters:
     title: 肺经十一穴：一条从胸走到拇指的经，先定属络再定穴
     video: rendered
     estimate_minutes: 24.38      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.71      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-shouyangming-dachangjing
     title: 大肠经二十穴：把面口与肠腑拴在同一条经上的长线
     video: rendered
     estimate_minutes: 24.87      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 14.14      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-zuyangming-weijing
     title: 胃经的重量不在四十五穴，而在十四组可操作条目
     video: rendered
     estimate_minutes: 27.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-zutaiyin-pijing
     title: 脾经全部关键压在一个八寸的交叉点上
@@ -134,7 +134,7 @@ chapters:
     title: 经外奇穴的密度是全课最高，四十二个穴名只摊到五千字
     video: rendered
     estimate_minutes: 26.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 19-cijiufa-zonglun
     title: 刺灸法总论的产物不是穴位表，而是一张能不能扎的清单

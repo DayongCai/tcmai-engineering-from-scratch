@@ -32,7 +32,7 @@ chapters:
     title: 健康管理卖的不是道理，是一个能被复评的闭环
     video: rendered
     estimate_minutes: 29.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 33.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-j2
     title: 理论不能生成分层，就只是修辞

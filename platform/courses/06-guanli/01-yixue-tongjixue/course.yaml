@@ -80,7 +80,7 @@ chapters:
     title: 做了 20 个指标，「总有一个显著」是算术，不是运气
     video: rendered
     estimate_minutes: 31.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-baogao-kefuxian
     title: 报告的价值，在于别人能照着重算一遍

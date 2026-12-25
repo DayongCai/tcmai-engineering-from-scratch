@@ -32,13 +32,13 @@ chapters:
     title: 临床中药学不是中药学的缩写，而是换了一道题
     video: rendered
     estimate_minutes: 25.77      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.54      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-jiben-lilun
     title: 药性不是四组形容词，而是一套能把药放到证上的坐标
     video: rendered
     estimate_minutes: 27.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-paozhi-zhiji
     title: 炮制不改药名，改的是这味药在方子里干什么
@@ -50,70 +50,70 @@ chapters:
     title: 煎法与剂量是两处最容易被跳过的疗效变量
     video: rendered
     estimate_minutes: 26.47      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.44      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 19.09      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-jiebiao
     title: 解表药考的是一句话：这个热在表还是在里
     video: rendered
     estimate_minutes: 26.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.34      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 19.53      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-qingre
     title: 清热药分五类，分的不是五种热而是五个位置
     video: rendered
     estimate_minutes: 25.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.43      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.14      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-xiexia-qushi
     title: 泻下与祛风湿都攻邪，难的不是敢用而是判定邪还在不在
     video: rendered
     estimate_minutes: 26.38      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-huashi-lijin
     title: 湿与水的分界不在病名，而在小便通不通、肿不肿
     video: rendered
     estimate_minutes: 26.77      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.55      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-wenli-liqi-xiaoshi
     title: 温、行、消三法并立，是因为中焦的寒、滞、积常同时到场
     video: rendered
     estimate_minutes: 27.18      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-zhixue-huoxue
     title: 止血与活血是同一件事的两端：瘀不去则血不归经
     video: rendered
     estimate_minutes: 26.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.52      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 17.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-huatan-anshen
     title: 痰与神是一件事的两头：化痰即所以安神，安神须先问痰
     video: rendered
     estimate_minutes: 26.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 15.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 19.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-pinggan-kaiqiao
     title: 平肝息风治的是「动」，开窍治的是「闭」：闭证与脱证只差一步
     video: rendered
     estimate_minutes: 26.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.75      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-buxu
     title: 补虚药最容易用错：补有方向，补更有时机
     video: rendered
     estimate_minutes: 26.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.54      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-shoushe-yongtu
     title: 收涩与涌吐是一对反向操作：一个关门，一个开闸
     video: rendered
     estimate_minutes: 26.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.72      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-gongdu-badu
     title: 以毒攻毒的药，边界写在剂量与用法上
     video: rendered
     estimate_minutes: 26.25      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 12.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

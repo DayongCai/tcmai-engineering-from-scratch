@@ -32,46 +32,46 @@ chapters:
     title: 研发失败多数不是做不出药，而是证不出可复现
     video: rendered
     estimate_minutes: 27.43      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.67      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-gacp-yaocai
     title: 源头记录写不到地块，批间一致性就只是这三批的运气
     video: rendered
     estimate_minutes: 29.17      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-gmp-shengchan
     title: GMP 的水平不看厂房，看换一个班组能否做出等价的批
     video: rendered
     estimate_minutes: 28.18      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.57      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.25      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-zhiliang-biaozhiwu
     title: 标准成熟的标志是别人拿它去检别的批次，结论和你一致
     video: rendered
     estimate_minutes: 28.70      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.51      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-wuranwu-canyu
     title: 污染物的控制成本是反的：源头拦最便宜，成品检最贵
     video: rendered
     estimate_minutes: 28.13      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-shangshi-jiankong
     title: 监测的价值不在发现报告，在把信号闭成环
     video: rendered
     estimate_minutes: 28.57      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.34      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-zhuce-ziliao
     title: 资料不是把证据摞高，是让陌生人半小时内看懂证据到哪一步
     video: rendered
     estimate_minutes: 27.75      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.63      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-chanye-jiaofu
     title: 移交完成的标志不是签收，是别人独立做出一批合格产品
     video: rendered
     estimate_minutes: 27.62      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

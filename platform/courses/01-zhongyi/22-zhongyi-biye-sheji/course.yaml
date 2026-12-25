@@ -32,25 +32,25 @@ chapters:
     title: 毕业设计的硬标准是别人能重跑，不是结论漂亮
     video: rendered
     estimate_minutes: 10.15      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 5.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 9.69      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-zhongyi-zhenghou-paisheng
     title: 证候词表的价值在可归并，不在证名多
     video: rendered
     estimate_minutes: 10.73      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 5.13      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.36      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-zhongyi-xuepai-cibiao
     title: 一词命中一千四百次，证的是字频不是学派
     video: rendered
     estimate_minutes: 10.35      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-zhongyi-zhexue-fanchou
     title: 四十九万字里，先分清是哪一个范畴的密度
     video: rendered
     estimate_minutes: 11.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 9.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-zhongyao-xingzhuang-jiexi
     title: 药表的价值在缺项说得清，不在味数多
@@ -74,13 +74,13 @@ chapters:
     title: 底本从零建，先算「还没有的东西」值多少
     video: rendered
     estimate_minutes: 11.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.71      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-zhenjiu-shuxue-guishu
     title: 补源之前，冲突率只能是零比零
     video: rendered
     estimate_minutes: 10.78      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 5.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-zhenjiu-zhishishu-guadian
     title: 挂点覆盖率的分母没建起来之前，分子毫无意义

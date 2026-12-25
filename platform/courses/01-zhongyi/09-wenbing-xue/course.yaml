@@ -32,55 +32,55 @@ chapters:
     title: 温病不是「另一类伤寒」，是一套换了入口的病
     video: rendered
     estimate_minutes: 23.63      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.42      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.44      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-weiqi-yingxue
     title: 卫气营血不是四个格子，是一条四级的治法阶梯
     video: rendered
     estimate_minutes: 25.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-sanjiao-bianzheng
     title: 三焦不是「纵向的卫气营血」：6 组映射里只有 1 组严丝合缝
     video: rendered
     estimate_minutes: 24.52      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.74      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-fengwen-chunwen
     title: 「新感」与「伏邪」不是吴鞠通贴的标签：93 条里只有 16 条有词证
     video: rendered
     estimate_minutes: 25.77      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 5.78      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-shuwen-shiwen
     title: 暑温与湿温：不是两种病，是「暑兼湿热」的两端
     video: rendered
     estimate_minutes: 25.58      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 13.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.12      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-qiuzzao-fushu
     title: 凉燥不在「秋燥篇」里：正文 5 条全是温燥，凉燥 6 条全在补论
     video: rendered
     estimate_minutes: 25.10      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 5.17      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-wenbing-shezhen
     title: 温病最密的证据不是脉，是舌：83 条带舌象，斑疹判据只有 6 个维度
     video: rendered
     estimate_minutes: 24.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.83      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-qingre-yangyin
     title: 治法不是一条阶梯，是「按焦换味」：7 阶治法 / 27 处禁例
     video: rendered
     estimate_minutes: 24.68      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.55      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-tiaobian-fangji
     title: 温病书里用得最多的不是清热药，是人参：34 方 / 19.1%
     video: rendered
     estimate_minutes: 26.80      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 5.14      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-yibing-gongwei
     title: 《温疫论》没有病原体，却建成了一个「同一因子、不同传变」的模型
@@ -91,5 +91,5 @@ chapters:
   - slug: 11-wenbing-shigang
     title: 温病学的历史不是人名表，是四次「入口」的更换
     video: rendered
-    estimate_minutes: 24.22      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 8.21      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    estimate_minutes: 24.25      # = lesson.json estimateTotalSeconds ÷ 60
+    measured_minutes: 23.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

@@ -68,7 +68,7 @@ chapters:
     title: kappa 高不代表系统对，只代表它像那位医生
     video: rendered
     estimate_minutes: 28.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-anquan-daijia
     title: 漏诊与误诊的代价不对称，阈值就不该对称

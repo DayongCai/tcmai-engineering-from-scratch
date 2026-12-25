@@ -32,46 +32,46 @@ chapters:
     title: 「针」与「刀」本是两件器械，合成一件就是把两种权限绑在一起
     video: rendered
     estimate_minutes: 25.17      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.35      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 32.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-qixie-guifan
     title: 刀口方向是第一条纪律，因为深度错了能退，方向错了切的是另一个结构
     video: rendered
     estimate_minutes: 25.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.31      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 33.74      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-ruanzuzhi-bingli
     title: 粘连、瘢痕、挛缩不是三种病，是同一条修复链上的三个时相
     video: rendered
     estimate_minutes: 26.13      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 34.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-jingjian-yaotui
     title: 颈肩腰腿痛是针刀最主要的适应证群，因为这一群里痛的位置最常不是病灶的位置
     video: rendered
     estimate_minutes: 26.43      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 4.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 34.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-guanjie-jianqiao
     title: 这一章叫关节与腱鞘，而腱鞘在正文里只以一个检查手法的名字出现
     video: rendered
     estimate_minutes: 27.17      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 3.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 35.32      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-shenjing-kaya
     title: 这一章叫神经卡压，而「卡压」二字在 11,230 字正文里一次都没出现
     video: rendered
     estimate_minutes: 26.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 3.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 35.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-anquan-jinji
     title: 这一章讲的全是针灸的禁忌，针刀那几条底本一个字也没写
     video: rendered
     estimate_minutes: 27.42      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 3.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 36.55      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-liaoxiao-zhengju
     title: 这一章讲的全是针灸的证据，针刀的证据一条也没有
     video: rendered
     estimate_minutes: 27.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 3.74      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 36.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
