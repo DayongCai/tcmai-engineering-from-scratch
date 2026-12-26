@@ -17,7 +17,7 @@ node scripts/icd11_terms.js                        # 术语索引（约 30 s）
 node scripts/build_dsu_descriptions.js             # 证候描述
 node scripts/import_materials.js --from-sources    # 13 份 content.json
 npm run agent:check                                # 一键自检：环境 / 入口文件 / 派生数据 / MCP 自检
-npm run check                                      # 117 步全量门（无本机媒体：TCMAI_NO_MEDIA=1 npm run check）
+npm run check                                      # 118 步全量门（无本机媒体：TCMAI_NO_MEDIA=1 npm run check）
 ```
 
 完整说明（含 `TCMAI_NO_MEDIA=1` 逐条行为、OCR 缓存缺失时哪些门会 SKIP）见 [QUICKSTART.md](QUICKSTART.md)。
@@ -44,7 +44,7 @@ npm run check                                      # 117 步全量门（无本�
 | 教材正文 | `textbooks/<院系>/<学科>/` —— 多数是生成物，见上面的生成器规则 |
 | 底本 / 单元层 / 证候词典 / 语义张量 | `standards/` |
 | 视频平台的讲稿与幻灯片 | `platform/courses/<院系>/<学科>/`（`course.yaml`、`narration/lesson.json`、`slides/`） |
-| 生成器与门 | `scripts/`（`npm run check` 的 117 步都在 `package.json` 的 `check` 里） |
+| 生成器与门 | `scripts/`（`npm run check` 的 118 步都在 `package.json` 的 `check` 里） |
 | 逐条测试 | `tests/`（`node tests/run_all.js`，106 个套件） |
 
 ## 4. 智能体同为一等公民（P0 六件 + P1 行为门）
@@ -62,6 +62,6 @@ npm run check                                      # 117 步全量门（无本�
 ## 5. 做改动时的最小闭环
 
 1. 改之前：`npm run agent:check`；定位到你要动的文件。
-2. 改之后：跑对应单项门（`node tests/test_<x>.js` 或 `npm run <x>:check`），再跑 `npm run check`（117 步）。
+2. 改之后：跑对应单项门（`node tests/test_<x>.js` 或 `npm run <x>:check`），再跑 `npm run check`（118 步）。
 3. 涉及智能体工具/规则：跑 `npm run agent:evals`（11 条行为用例，幻觉率上限 0）。
 4. 交 PR；等 CI 全绿（11 个 job → 12 个 job，其中 `npm test 全量` 106 套件是阻断门）。

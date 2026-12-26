@@ -32,7 +32,7 @@ chapters:
     title: 整脊的第一道门槛不是手法，是「什么算有效」
     video: rendered
     estimate_minutes: 30.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 30.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 32.54      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-jiepou-lixue
     title: 脊柱的稳定不是骨头撑住的，是三种组织在互相欠账

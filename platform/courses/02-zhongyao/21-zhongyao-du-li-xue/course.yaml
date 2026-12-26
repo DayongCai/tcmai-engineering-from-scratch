@@ -32,7 +32,7 @@ chapters:
     title: 毒性不是标签，是三个剂量与一条曲线共同决定的区间
     video: rendered
     estimate_minutes: 29.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.25      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-du-xing-wuzhi
     title: 决定毒性的是代谢产物与靶分子的反应，不是药材的名字
@@ -74,13 +74,13 @@ chapters:
     title: 监测不是等报告，是先定义什么算异常
     video: rendered
     estimate_minutes: 29.30      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-shiyan-anquan-pingjia
     title: 试验的样本量，决定了结论能说到哪一步
     video: rendered
     estimate_minutes: 30.52      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-zhiyanxing-changqi
     title: 致癌的门槛不是剂量，是潜伏期

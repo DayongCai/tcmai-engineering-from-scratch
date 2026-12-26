@@ -74,4 +74,4 @@ chapters:
     title: 配伍证据的强弱由设计决定，不由成分数量决定
     video: rendered
     estimate_minutes: 30.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 26.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

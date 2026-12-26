@@ -103,7 +103,7 @@
       "spoken": "把一个象写成三句。 通过标准：部位、性质、时间齐全；缺一句即不通过。\n给一个象列两个候选并排他。 通过标准：排他栏不出现结论词（防循环论证）。\n指出一处机械类比。 通过标准：说出两端在哪一点上不同，而不只是「不像」。\n写一条可验条件。 通过标准：条件必须是否定式（出现什么则作废），且可观察。\n解释「不以数推」的边界。 通过标准：落在「象与数各管一层」，不得读成禁止计量。\n判分口径：第 1 题缺一句即不通过，三句是后面所有步骤的地基；第 2 题排他栏出现结论词即不通过，这一题专防循环论证；第 3 题只说「不像」不给分，必须指出不同在哪一点；第 4 题写成肯定式（「若好转则继续」）不给分，作废条件必须是否定式；第 5 题读成「禁止计量」即不通过。",
       "estimateSeconds": 66,
       "audio": "009.mp3",
-      "audioSeconds": 30.12
+      "audioSeconds": 96.61
     },
     {
       "n": 10,
@@ -128,6 +128,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1399.25,
+  "audioMeasuredSeconds": 1495.86,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

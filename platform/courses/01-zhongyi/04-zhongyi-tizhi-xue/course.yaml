@@ -38,7 +38,7 @@ chapters:
     title: 底板改不了，漂移的方向可以选
     video: rendered
     estimate_minutes: 26.30      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 18.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.52      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-tizhi-liangbiao
     title: 判定要靠两条同向证据，不能靠一条扎眼的特征
@@ -68,7 +68,7 @@ chapters:
     title: 调体质的目标是把偏拉回来，不是把人调成标准件
     video: rendered
     estimate_minutes: 26.73      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-tizhi-wucha
     title: 同一个人测出两个体质，先查尺子再查人

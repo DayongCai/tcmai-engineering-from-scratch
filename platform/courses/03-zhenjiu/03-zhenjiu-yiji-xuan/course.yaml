@@ -38,7 +38,7 @@ chapters:
     title: 《素问》立治则，《难经》把治则算成补泻公式
     video: rendered
     estimate_minutes: 28.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.25      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-jia-yi-jing-suitang
     title: 《甲乙经》把穴编成目录，隋唐把针灸写进方书与医德
@@ -50,13 +50,13 @@ chapters:
     title: 宋金元把针灸变成国家标准、时间表和一家之言
     video: rendered
     estimate_minutes: 27.72      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 26.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-mingqing
     title: 明清针灸的份量不在新穴新法，而在把经验编成可教的体例
     video: rendered
     estimate_minutes: 27.73      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 18.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.72      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-gefu
     title: 歌赋用押韵换来了记得住，代价是把异文压成一个说法

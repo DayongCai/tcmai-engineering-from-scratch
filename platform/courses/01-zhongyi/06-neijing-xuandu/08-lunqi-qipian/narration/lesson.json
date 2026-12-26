@@ -92,7 +92,7 @@
       "spoken": "定年：先写干支，再写运与气，两步都不许跳。\n算一遍：720/30、1440/60 各等于 24，用这条自查把单位锁死。\n标共现：运与气同气时记「天符」或「岁会」，只作记号，不作评分。\n问承制：见到亢盛，先问制约在不在，再决定轻疏还是折亢。\n分观察与推演：五疫三特征是观察，三年化疫是推演，两者分栏记。\n落记录：按下面七项填，缺项即视为未核。\n能干的三件事：给时间坐标、标记共现、提供机制语汇。\n考核项（三条）：一、任给一个干支年份，须写出运与气，并判断是否构成天符或岁会。二、任给一句「某年某病必发」，须指出它属观察还是推演，并说出原文的自我限定句。三、任给一个亢盛表现，须先答「制约在不在」，再给处理方向。",
       "estimateSeconds": 64,
       "audio": "008.mp3",
-      "audioSeconds": 17.09
+      "audioSeconds": 65.71
     },
     {
       "n": 9,
@@ -139,6 +139,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1413.22,
+  "audioMeasuredSeconds": 1478.93,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

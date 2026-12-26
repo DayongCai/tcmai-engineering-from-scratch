@@ -48,7 +48,7 @@ node tests/run_all.js      # 等价于 npm test；逐套件一行，失败时打
 node tests/run_all.js --fast
 ```
 
-## 4. 跑全量门（117 步，~15 分钟）
+## 4. 跑全量门（118 步，~15 分钟）
 
 ```bash
 npm run check

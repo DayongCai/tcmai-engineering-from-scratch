@@ -50,7 +50,7 @@ chapters:
     title: 复位不是「推回去」，是把四个方向的移位逐个消到容差以内
     video: rendered
     estimate_minutes: 26.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 31.55      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-jingjian
     title: 颈肩的风险不在手上，在筛上

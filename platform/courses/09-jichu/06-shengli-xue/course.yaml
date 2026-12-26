@@ -32,7 +32,7 @@ chapters:
     title: 绪论：把「稳态」写成一条可检查的回路
     video: rendered
     estimate_minutes: 34.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.58      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 47.71      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-xibao-jiben-gongneng
     title: 细胞的基本功能：一条从膜到肌丝的链
@@ -86,10 +86,10 @@ chapters:
     title: 神经系统：全章最密的一节不是电，是抑制
     video: rendered
     estimate_minutes: 37.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.53      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 50.71      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-ganjue-qiguan
     title: 感觉器官：全书最容易被写成参数表的一章，给了最多的「不给值」
     video: rendered
     estimate_minutes: 37.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 10.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 50.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

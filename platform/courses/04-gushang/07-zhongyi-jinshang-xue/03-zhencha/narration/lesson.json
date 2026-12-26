@@ -113,8 +113,8 @@
       "heading": "代价与边界",
       "spoken": "没有图。 体表标志、试验体位、压痛点的解剖位置全靠文字描述，本章只能给「名称 + 相对位置」；看图须对教材，本课程与骨伤系其他课一样没有插图。\n没有阈值。 压痛几公斤、活动度差几度算异常、肌力掉一级算不算阳性——课程单元与教材正文都只给类别与要点，本章不给数值。给了就是编。\n没有信度数据。 压痛定位的观察者间一致性、量角器的测量误差、周径测量的重复性，本章只说「要报告」，不给系数。\n个案不进入正文。 文中的例子是合成的说明性情形，不含可定位的机构、人名与时间地点。\n只覆盖五个病种单元。 颈、肩、腰背、膝的系统诊查在第 5～8 章；本章借这五个单元说明「怎么取证据」，不代替各部位的诊查要点。\n「摸」的手感无法传递。 什么算条索、什么算痉挛、多深算深压痛，文字只能描边界，不能给手感；这一层只能靠在带教下反复对照健侧获得。\n本章可直接验证：node code/main.js 打印结构清点与判据清单（数字从 docs/zh.md 现算），node --test code/main.test.js 跑本章单测；两条命令只读正文与代码，不写任何文件。\n免责声明： 本章为教学材料，不构成诊疗建议、诊断或治疗指导；诊查、影像与转诊须由具备执业资质的人员依现行规范与所在机构制度作出。急性期禁热敷、禁重度按摩与酒精搓揉；按压的目的只是定位，不是「按开」。凡遇本章第四节所列任一条，先转影像与转诊，不以手法试探。",
       "estimateSeconds": 125,
-      "audio": null,
-      "audioSeconds": null
+      "audio": "010.mp3",
+      "audioSeconds": 120.65
     },
     {
       "n": 11,
@@ -123,11 +123,11 @@
       "slide": "disclaimer",
       "spoken": "本内容仅用于教育与科研，不构成临床诊疗建议。任何基于本内容的临床决策，必须由具备合法执业资格的医师复核。",
       "estimateSeconds": 11,
-      "audio": null,
-      "audioSeconds": null
+      "audio": "011.mp3",
+      "audioSeconds": 11.3
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1522.82,
+  "audioMeasuredSeconds": 1654.78,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

@@ -44,7 +44,7 @@ chapters:
     title: 压痛点的位置，比疼了多久更有信息量
     video: rendered
     estimate_minutes: 28.28      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 25.38      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.58      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-shoufa-guding
     title: 手法的水平不在力度，在边界

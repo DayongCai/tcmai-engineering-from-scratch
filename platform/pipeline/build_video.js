@@ -189,7 +189,7 @@ for (const ch of chapters) {
     // 而且「实测」要以音频文件本身为准（ffprobe），不能信 lesson.json 里的 audioSeconds——
     // 那个字段在旧批次里记的是估算值，会让画面被拉长到估算长度、段尾留一段静音。
     const probeSeconds = hasAudio && ffprobe
-      ? Number((spawnSync(ffprobe, ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', audioFile], { encoding: 'utf8' }).stdout || '').trim())
+      ? Number((spawnSync(ffprobe, ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', audioFile], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }).stdout || '').trim())
       : NaN;
     const seconds = Number.isFinite(probeSeconds) && probeSeconds > 0
       ? probeSeconds
@@ -217,7 +217,7 @@ for (const ch of chapters) {
       break;
     }
     const args = ffmpegArgs({ frames: plans, seconds, audioFile: hasAudio ? audioFile : null, out: partFile });
-    const r = spawnSync(ffmpeg, args, { encoding: 'utf8' });
+    const r = spawnSync(ffmpeg, args, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
     if (r.status !== 0) {
       console.error(`  ✗ ${ch} 第 ${i + 1} 段编码失败:`);
       console.error(`     ${(r.stderr || '').split('\n').slice(-4).join('\n     ')}`);
@@ -233,7 +233,7 @@ for (const ch of chapters) {
 
   fs.writeFileSync(listPath, `${lines.join('\n')}\n`, 'utf8');
   const outFile = path.join(videoDir, 'lesson.mp4');
-  const concat = spawnSync(ffmpeg, ['-y', '-f', 'concat', '-safe', '0', '-i', listPath, '-c', 'copy', outFile], { encoding: 'utf8' });
+  const concat = spawnSync(ffmpeg, ['-y', '-f', 'concat', '-safe', '0', '-i', listPath, '-c', 'copy', outFile], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
   if (concat.status !== 0) {
     console.error(`  ✗ ${ch}: 拼接失败`);
     console.error(`     ${(concat.stderr || '').split('\n').slice(-4).join('\n     ')}`);
@@ -242,7 +242,7 @@ for (const ch of chapters) {
 
   let duration = null;
   if (ffprobe) {
-    const p = spawnSync(ffprobe, ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', outFile], { encoding: 'utf8' });
+    const p = spawnSync(ffprobe, ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', outFile], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
     duration = p.status === 0 ? Number(String(p.stdout).trim()) : null;
   }
 
@@ -256,12 +256,12 @@ for (const ch of chapters) {
       '-y', '-i', outFile, '-i', vttPath,
       '-map', '0', '-map', '1', '-c', 'copy', '-c:s', 'mov_text',
       '-metadata:s:s:0', 'language=chi', embedded,
-    ], { encoding: 'utf8' });
+    ], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
     if (r.status === 0 && fs.existsSync(embedded)) {
       fs.renameSync(embedded, outFile);
       // 复核：字幕轨必须真的在成片里，不能只相信 ffmpeg 的退出码
       if (ffprobe) {
-        const probe = spawnSync(ffprobe, ['-v', 'error', '-select_streams', 's', '-show_entries', 'stream=index,codec_name', '-of', 'csv=p=0', outFile], { encoding: 'utf8' });
+        const probe = spawnSync(ffprobe, ['-v', 'error', '-select_streams', 's', '-show_entries', 'stream=index,codec_name', '-of', 'csv=p=0', outFile], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
         const hasSub = /mov_text|subrip/.test(String(probe.stdout || ''));
         subtitleNote = hasSub ? '已嵌入 mov_text 字幕轨' : '⚠ 字幕嵌入后 ffprobe 未检出字幕轨';
       } else {
@@ -336,7 +336,7 @@ function ffmpegArgs({ frames, seconds, audioFile, out }) {
   }
   args.push(
     '-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'stillimage', '-pix_fmt', 'yuv420p', '-r', '25',
-    '-c:a', 'aac', '-b:a', '128k',
+    '-c:a', 'aac', '-b:a', '128k', '-ar', '22050', '-ac', '1',
     '-t', String(seconds)
   );
   if (hasAudio) args.push('-shortest');
