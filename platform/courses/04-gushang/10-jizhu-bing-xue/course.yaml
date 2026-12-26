@@ -68,7 +68,7 @@ chapters:
     title: 侧弯不是姿势问题：谁在长，谁在弯，谁在代偿
     video: rendered
     estimate_minutes: 28.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.32      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-guzhishusong-guzhe
     title: 一次椎体压缩骨折，是下一次骨折的预告

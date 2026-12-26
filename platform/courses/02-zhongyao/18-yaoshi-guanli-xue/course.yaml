@@ -116,43 +116,43 @@ chapters:
     title: 经营的责任不是把药送到，是送到时它还是原来那批药
     video: rendered
     estimate_minutes: 26.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 16-fenlei-wangluo-guanggao
     title: 线上不创造新的豁免，只把信息不对称搬到了屏幕这一侧
     video: rendered
     estimate_minutes: 26.10      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 21.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 17-yiliaojigou
     title: 审方的价值不在改处方，在给药之前发现不该发生的错误
     video: rendered
     estimate_minutes: 26.20      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.33      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 18-shangshihou-jiancha
     title: 监测的成果不是报表数量，是它改过哪一个用药决定
     video: rendered
     estimate_minutes: 26.28      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.09      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 19-jialieyao
     title: 假药问它是不是那个东西，劣药问它够不够格
     video: rendered
     estimate_minutes: 26.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.17      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.18      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 20-falv-zeren-chubei
     title: 一端罚到人，一端不许缺，两头合起来才叫药事管理
     video: rendered
     estimate_minutes: 26.65      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.23      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 21-jialie-jianyan-huomian
     title: 假劣药的认定靠证据链，检验只是链上的一环
     video: rendered
     estimate_minutes: 26.45      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 18.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.80      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 22-shishitiao-zengliang
     title: 条例的增量写在三处：不能做、可以不罚、做了有奖
@@ -170,7 +170,7 @@ chapters:
     title: 药物警戒的效率由时钟决定，判断再准也补不回迟到
     video: rendered
     estimate_minutes: 26.62      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 25.34      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.46      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 25-gmp-tixi-rendyuan
     title: GMP 要的是一个能说不的组织，不是一套齐备的文件
@@ -182,7 +182,7 @@ chapters:
     title: 一次合格证明不了下一次，合格要靠四根支柱咬合
     video: rendered
     estimate_minutes: 26.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.69      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 27-gsp-zuzhi
     title: GSP 的组织条件要随规模同步长，只扩仓库不扩人
@@ -194,4 +194,4 @@ chapters:
     title: 经营环节的质量不是造出来的，是四个支点各防一种错
     video: rendered
     estimate_minutes: 26.52      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.48      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

@@ -50,7 +50,7 @@ chapters:
     title: 四十九万字里，先分清是哪一个范畴的密度
     video: rendered
     estimate_minutes: 11.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 9.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 11.17      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-zhongyao-xingzhuang-jiexi
     title: 药表的价值在缺项说得清，不在味数多
