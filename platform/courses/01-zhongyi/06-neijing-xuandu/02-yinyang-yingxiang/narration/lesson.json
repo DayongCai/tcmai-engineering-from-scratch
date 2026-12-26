@@ -48,7 +48,7 @@
       "spoken": "环境逼迫（辨证第一步就是「先别阴阳」，这一步分不下去，后面八纲、脏腑、六经全部悬空；而临床上必须给出一个方向，含糊等于没辨） + 知识积累（阴阳在《内经》不是一条定义，是四种用法叠在一起：定义句、五方映射表、三阴三阳命名法、脉象判据。只会背诵第一条，等于只学了四分之一）",
       "estimateSeconds": 29,
       "audio": "004.mp3",
-      "audioSeconds": 13.37
+      "audioSeconds": 27.34
     },
     {
       "n": 5,
@@ -139,6 +139,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1372.68,
+  "audioMeasuredSeconds": 1400.02,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

@@ -48,7 +48,7 @@
       "spoken": "环境逼迫（毒性、成瘾性、物种濒危这三类风险都不体现在常规质量检验里——性状合格、含量合格的货，照样可能因流向失控而伤人或毁掉一个物种，约束只能加在「谁可以碰、可以碰多少、碰了怎么记」上）+ 知识积累（毒性药品、麻醉药品与精神药品、濒危物种三套制度各有自己的目录、许可与罚则，分别成文于行政法规、部门规章与国际公约；把三套边界理清，才解释得清同一批货为什么会被两套规则同时管住）",
       "estimateSeconds": 41,
       "audio": "004.mp3",
-      "audioSeconds": 21.43
+      "audioSeconds": 38.76
     },
     {
       "n": 5,
@@ -139,6 +139,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1487.04,
+  "audioMeasuredSeconds": 1525.8,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

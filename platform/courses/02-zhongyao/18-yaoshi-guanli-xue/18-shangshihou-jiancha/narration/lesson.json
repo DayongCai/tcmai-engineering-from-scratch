@@ -48,7 +48,7 @@
       "spoken": "环境逼迫（上市前临床试验的样本量与观察时长存在硬上限，低频反应、迟发反应、特殊人群与长期用药的风险在批准时根本无法被观察到；不靠上市后取证，这部分风险就永远不会有答案）＋ 知识积累（把监测理解成「上报合规」，即把报告交上去就算尽责；于是考核指标落在报告数量上，而报告数量与风险是否被控制之间没有因果关系）",
       "estimateSeconds": 33,
       "audio": "004.mp3",
-      "audioSeconds": 21.46
+      "audioSeconds": 31.78
     },
     {
       "n": 5,
@@ -139,6 +139,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1473.38,
+  "audioMeasuredSeconds": 1505.16,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

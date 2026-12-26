@@ -6,8 +6,8 @@
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
   "audioTotalSeconds": 1532.01,
   "estimatedCues": 0,
-  "videoSeconds": 286.2161,
-  "videoMinusNarrationSeconds": -1245.794,
+  "videoSeconds": 1532.026667,
+  "videoMinusNarrationSeconds": 0.017,
   "textMatchesNarration": true,
   "mismatches": [],
   "cues": [

@@ -126,6 +126,10 @@ fix_one() {
     echo "=== $(date '+%F %T') FAIL video $key" >> "$LOG"; return 1
   fi
   rm -f platform/courses/"$key"/video/part-*.mp4
+  # 成片后再跑一次字幕：字幕在成片前生成（要嵌轨），但 videoSeconds 只有成片存在时才量得出
+  if ! node platform/pipeline/build_subtitles.js "$dept/$subject" --chapter "$chapter" >> "$LOG" 2>&1; then
+    echo "=== $(date '+%F %T') FAIL subtitles-refresh $key" >> "$LOG"; return 1
+  fi
   if ! node scripts/check_narration_audio_rate.js --chapter "$key" >> "$LOG" 2>&1; then
     echo "=== $(date '+%F %T') FAIL verify-rate $key" >> "$LOG"; return 1
   fi

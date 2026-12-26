@@ -38,7 +38,7 @@
       "spoken": "本章只有 3 单元 16,883 汉字，却平均 5,628 字一单元，高于全书 73 单元的 4,368 字。病位词 66.4%（722 次）落在心肝，是全课最集中的两章之一；临床应用类叙述 300 次占 46.8%，用法与禁忌 213 次占 33.2%，引书 23 部 38 次。数字里藏着一个事实：这一章的用法与禁忌占到三分之一，因为息风药多有毒、开窍药多为急救药。",
       "estimateSeconds": 35,
       "audio": "003.mp3",
-      "audioSeconds": 9.1
+      "audioSeconds": 38.62
     },
     {
       "n": 4,
@@ -139,6 +139,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1595.47,
+  "audioMeasuredSeconds": 1634.09,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }
