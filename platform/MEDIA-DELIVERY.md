@@ -257,6 +257,7 @@ node platform/serve_media.js --port 8080 --root D:/tcm-media
 | `Content-Type` | m3u8 → `application/vnd.apple.mpegurl`；m4s → `video/iso.segment`；vtt → `text/vtt` | 播放器报「清单解析失败」，但文件明明下载成功 |
 | `Accept-Ranges` / `Content-Range` | `bytes` / `bytes a-b/size` | 拖动失效；Safari 直接拒绝播放 |
 | `Access-Control-Allow-Origin` | `*`（或你的 APP 域名） | 浏览器里 HLS 被 CORS 拦掉 |
+| `Access-Control-Allow-Methods`（OPTIONS 预检 204） | `GET, HEAD, OPTIONS`；并回显 `Access-Control-Request-Headers` | 浏览器带 `Range` 预检时被 CORS 拒（2026-12-27 补上；此前 OPTIONS 只有 204 无 Allow-Methods） |
 
 **实测踩到的两个坑**（都写进代码注释了）：
 
@@ -267,13 +268,21 @@ node platform/serve_media.js --port 8080 --root D:/tcm-media
    行为一致，master 立刻可播（`ffprobe` 给出 1284.93 s，抽帧与原片逐字节相同）。
    真实 CDN/nginx 不存在这个问题，但本地验证时会被它骗。
 
-验证（门第 10 项会真起服务器跑这几条）：
+验证（门第 10 项会真起服务器跑下面这些；只跑这一项：`npm run media:hls:smoke`）：
 
 ```bash
+npm run media:hls:smoke          # 起临时服务器跑「本地媒体服务」门（3 秒）
 curl -sI http://127.0.0.1:7788/09-jichu/12-yaoli-xue/01-introduction/master.m3u8
-curl -s -o /dev/null -w '%{http_code}
-' -H 'Range: bytes=0-99'   http://127.0.0.1:7788/09-jichu/12-yaoli-xue/01-introduction/1080p/seg_00001.m4s   # 要 206
+curl -s -o /dev/null -w '%{http_code}' -H 'Range: bytes=0-99' \
+  http://127.0.0.1:7788/09-jichu/12-yaoli-xue/01-introduction/1080p/seg_00001.m4s   # 要 206
+# 活 HLS 实播：ffprobe 直接读 HTTP master.m3u8，时长应与 publish.json 一致（±3s）
+ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 \
+  http://127.0.0.1:7788/01-zhongyi/01-zhongyi-jichu-lilun/09-tizhi-fabing/master.m3u8
 ```
+
+第 10 项同时验：OPTIONS 预检 204 且带 `Allow-Methods/Allow-Headers`；m3u8 即使带 `Range` 也回 200；
+`subs/zh.vtt`(text/vtt) / `poster.jpg`(image/jpeg) / `audio.m3u8` 均 200；越界 Range 回 416；
+ffprobe 实读 HTTP HLS 的时长与 `publish.json` 差 ≤3s（缺 ffprobe 时显式跳过，不假装通过）。
 
 ## 五、APP 侧契约（照这个顺序读）
 
@@ -312,6 +321,8 @@ node tests/test_media_delivery.js
 5. `publish.json` 的章数 = 磁盘章数，字段齐（`hls/poster/renditions/bytes/source.mp4Sha256`）；
 6. `index.json` 汇总的 `totalDurationSec` / `totalBytes` 与各课 `publish.json` 一致；
 7. 分片总字节与 `bytes` 字段差 ≤1%（防止清单写的是旧数）。
+8. 本地服务实拉（第 10 项）：200/206/416、CORS 预检、MIME、m3u8 不吃 Range、subs/poster/audio 可达，
+   并以 ffprobe 经 HTTP 实读 master.m3u8 核对时长（没有 ffprobe 显式跳过）。
 
 ---
 

@@ -221,6 +221,7 @@
     "media:check": "node tests/test_media_delivery.js",
     "media:pack": "node platform/pipeline/pack_release.js",
     "media:serve": "node platform/serve_media.js",
+    "media:hls:smoke": "node --test --test-name-pattern=\"本地媒体服务\" tests/test_media_delivery.js",
     "media:publish": "python scripts/publish_release_github.py --repo DayongCai/tcm-course-media --create-repo --tag media-v1",
     "paths:check": "python scripts/check_scaffold_paths.py",
     "biye:readme:check": "python scripts/sync_biye_readme.py --check",

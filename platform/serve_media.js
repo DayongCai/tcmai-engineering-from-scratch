@@ -76,7 +76,11 @@ function resolveSafe(urlPath) {
 }
 
 const server = http.createServer((req, res) => {
-  if (req.method === 'OPTIONS') return send(res, 204, '');
+  if (req.method === 'OPTIONS') return send(res, 204, '', {
+    'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS',
+    'Access-Control-Allow-Headers': req.headers['access-control-request-headers'] || '*',
+    'Access-Control-Max-Age': '86400',
+  });
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'method not allowed');
 
   let u;

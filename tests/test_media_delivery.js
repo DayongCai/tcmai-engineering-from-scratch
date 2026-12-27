@@ -322,6 +322,43 @@ test('10. 本地媒体服务：200/206/CORS/MIME 都对', async () => {
     assert.strictEqual(seg.status, 206, '分片必须支持 Range（206）');
     assert.match(seg.headers.get('content-range') || '', /^bytes 0-99\//, 'Content-Range 头不对');
     assert.match(seg.headers.get('content-type') || '', /iso\.segment/, 'fMP4 分片 MIME 应为 video/iso.segment');
+
+    // 浏览器预检：GET+Range 可能触发 OPTIONS；缺 Allow-Methods 会被 CORS 拒
+    const pre = await fetch(`${base}/${first.id}/${ch.slug}/master.m3u8`, {
+      method: 'OPTIONS',
+      headers: { Origin: 'http://localhost', 'Access-Control-Request-Method': 'GET', 'Access-Control-Request-Headers': 'range' },
+    });
+    assert.strictEqual(pre.status, 204, 'OPTIONS 预检应 204');
+    assert.strictEqual(pre.headers.get('access-control-allow-origin'), '*');
+    assert.match(pre.headers.get('access-control-allow-methods') || '', /GET/);
+    assert.match(pre.headers.get('access-control-allow-headers') || '', /range/i);
+
+    // 清单不接受 Range 切片：ffmpeg 取变体清单会带 Range，206 会被判成非法播放列表
+    const masterRange = await fetch(`${base}/${first.id}/${ch.slug}/master.m3u8`, { headers: { Range: 'bytes=0-10' } });
+    assert.strictEqual(masterRange.status, 200, 'm3u8 即使带 Range 也应回 200');
+
+    // 字幕 / 封面 / 纯音频 / 非法 Range
+    const vtt = await fetch(`${base}/${ch.subtitles}`);
+    assert.strictEqual(vtt.status, 200);
+    assert.match(vtt.headers.get('content-type') || '', /text\/vtt/);
+    const poster = await fetch(`${base}/${ch.poster}`);
+    assert.strictEqual(poster.status, 200);
+    assert.match(poster.headers.get('content-type') || '', /image\/jpeg/);
+    const audio = await fetch(`${base}/${ch.audioOnly}`);
+    assert.strictEqual(audio.status, 200, '纯音频清单应 200');
+    const badRange = await fetch(`${base}/${first.id}/${ch.slug}/${segUri}`, { headers: { Range: 'bytes=999999999-' } });
+    assert.strictEqual(badRange.status, 416, '越界 Range 应 416');
+
+    // 活 HLS：让 ffprobe 直接读 HTTP master.m3u8，验证能 demux 且时长与清单一致
+    const ffprobeLet = ['C:/Users/user/AppData/Local/ffmpeg/ffmpeg-9.0.2-essentials_build/bin/ffprobe.exe', 'ffprobe'].find((c) => spawnSync(c, ['-version'], { encoding: 'utf8' }).status === 0);
+    if (ffprobeLet) {
+      const pr = spawnSync(ffprobeLet, ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', `${base}/${ch.hls}`], { encoding: 'utf8' });
+      assert.strictEqual(pr.status, 0, `ffprobe 读 HTTP HLS 失败: ${(pr.stderr || '').slice(0, 200)}`);
+      const live = Number(String(pr.stdout).trim());
+      assert.ok(Math.abs(live - ch.durationSec) <= 3, `活 HLS 时长 ${live} 与 publish ${ch.durationSec} 相差过大`);
+    } else {
+      console.log('[跳过] 没有 ffprobe，未验 HTTP 实播时长');
+    }
   } finally {
     srv.kill();
   }
