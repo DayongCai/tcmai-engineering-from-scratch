@@ -186,6 +186,24 @@ function main() {
 
   const bundles = [];
   for (const c of courses) bundles.push(packCourse(c.id));
+  // --course 增量打包时不能把全库清单覆盖成「只有这一门」：读取已有 bundle-index.json，
+  // 用新包的这门覆盖同名项，其余保留，再按 index.json 顺序排好。
+  if (only) {
+    const prevPath = path.join(RELEASE_ROOT, 'bundle-index.json');
+    if (fs.existsSync(prevPath)) {
+      try {
+        const prev = JSON.parse(fs.readFileSync(prevPath, 'utf8'));
+        if (Array.isArray(prev.bundles)) {
+          const by = new Map(prev.bundles.map((b) => [b.course, b]));
+          for (const b of bundles) by.set(b.course, b);
+          const ordered = idx.courses.map((c) => by.get(c.id)).filter(Boolean);
+          for (const b of by.values()) if (!ordered.includes(b)) ordered.push(b);
+          bundles.length = 0;
+          for (const b of ordered) bundles.push(b);
+        }
+      } catch { /* 旧清单坏了就用本次结果 */ }
+    }
+  }
 
   const all = {
     schema: 'tcm-media-bundle/1',

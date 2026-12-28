@@ -22,6 +22,18 @@ H_AUTH="Authorization: Bearer $TOK"
 H_ACC="Accept: application/vnd.github+json"
 
 REL_ID=460690089
+# 串行锁：publish_media_curl 用 scratch/.rel_page_*.json / .rel_assets.json / curl_sink.txt 共享临时文件，
+# 两个院系并行上传会互相覆盖清单 → 误删/误报 422/上传失败（2026-12-28 三 lane 并发实测 11 门失败）。
+# 用目录锁把「抓清单→删旧→上传」整段串行化；持锁进程死了自动清锁。
+LOCK="scratch/publish_media.lock"
+while ! mkdir "$LOCK" 2>/dev/null; do
+  LPID=$(cat "$LOCK/pid" 2>/dev/null || echo 0)
+  if [ "${LPID:-0}" -gt 0 ] && ! kill -0 "$LPID" 2>/dev/null; then rm -rf "$LOCK"; continue; fi
+  echo "… 等待另一个 publish_media_curl 完成 (pid=${LPID:-?})"
+  sleep 10
+done
+echo $$ > "$LOCK/pid"
+trap 'rm -rf "$LOCK"' EXIT
 BUNDLE_DIR="D:/tcm-release/${COURSE//\//__}"
 SUBJ="$(basename "$COURSE")"
 SINK="${LOCALAPPDATA:-/tmp}/Temp/curl_sink.txt"
@@ -51,7 +63,7 @@ const fs=require("fs"),path=require("path");
 const m={};
 for (const f of fs.readdirSync("scratch").filter((x)=>/^\.rel_page_\d+\.json$/.test(x))) {
   const arr=JSON.parse(fs.readFileSync(path.join("scratch",f),"utf8"));
-  for (const a of arr) (m[a.name]=m[a.name]||[]).push({id:a.id,size:a.size,digest:a.digest||""});
+  for (const a of arr) (m[a.name]=m[a.name]||[]).push({id:a.id,size:a.size,digest:a.digest||"",state:a.state||""});
 }
 if (!Object.keys(m).length) process.exit(1);
 fs.writeFileSync("scratch/.rel_assets.json", JSON.stringify(m));
@@ -71,7 +83,7 @@ remote_same() {
 const m=require("./scratch/.rel_assets.json");
 const e=(m[process.argv[1]]||[]);
 const size=Number(process.argv[2]), sha=process.argv[3];
-const hit=e.some(x=>x.size===size && (!x.digest || x.digest==="sha256:"+sha));
+const hit=e.some(x=>x.state==="uploaded" && x.size===size && x.digest==="sha256:"+sha);
 console.log(hit?"1":"0");
 ' "$name" "$size" "$sha" 2>/dev/null || echo 0
 }
