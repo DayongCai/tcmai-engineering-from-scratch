@@ -32,7 +32,7 @@ chapters:
     title: 口腔不是一条通道，是六扇各有主人的门
     video: rendered
     estimate_minutes: 27.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-e82
     title: 「火」是口齿科最省力的答案，也是最容易错的那一个

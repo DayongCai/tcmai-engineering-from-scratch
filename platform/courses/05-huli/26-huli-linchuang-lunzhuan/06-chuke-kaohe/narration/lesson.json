@@ -38,7 +38,7 @@
       "spoken": "一轮 6 站、每站 1 次出科考，共 6 次（6 × 1 = 6）。若每次只交一份操作清单，按【教学设定】平均 8 项勾选，六份合计 48 个勾选（6 × 8 = 48），能带走的可迁移判断是 0 条——勾选记录的是「做过」，不是「会判断」。若改为每站一例个案复盘、按六栏写，六例合计 36 栏（6 × 6 = 36），每例至少能带出 3 条可迁移判断，全轮约 18 条（6 × 3 = 18）。同样的 6 次机会，产出的东西不同。",
       "estimateSeconds": 39,
       "audio": "003.mp3",
-      "audioSeconds": 8.14
+      "audioSeconds": 44.88
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "同一个操作，三层能力对应三种完全不同的证据：\n三层的关系是递进的，但不能互相替代。只考第一层，会做不会看的人过关；只考第三层，会说不会做的人过关。三层都考，才会把「熟练」与「胜任」分开。\n三层里最容易被忽略的是第二层，因为它没有独立的考核形式——它寄生在第一层的操作现场与第三层的叙述里。可执行的办法是给它一个具体动作：操作过程中，考官在任意时点问一句「你现在看到什么、接下来要看什么」，答得出来就是会看。",
       "estimateSeconds": 44,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 40.39
     },
     {
       "n": 6,
@@ -128,6 +128,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 520.51,
+  "audioMeasuredSeconds": 586.34,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

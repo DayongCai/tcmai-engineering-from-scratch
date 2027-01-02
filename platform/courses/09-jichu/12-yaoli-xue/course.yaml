@@ -43,7 +43,7 @@ chapters:
     title: 药物作用与药理效应分属分子事件与整体表现，两套语言混用就说不清机制
     video: rendered
     estimate_minutes: 38.37      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 29.63      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 37.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-pharmacokinetics
     title: 房室模型只是拟合曲线的工具，拟合得上不等于机制成立
@@ -73,7 +73,7 @@ chapters:
     title: 磷酰化写定了中毒的时间表，老化一旦发生，复活药就失去作用位点
     video: rendered
     estimate_minutes: 33.28      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 35.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-cholinergic-antagonists
     title: 抗胆碱药本身不产生效应，它显示的只是原有张力的对比
@@ -97,7 +97,7 @@ chapters:
     title: 碱基型负责穿膜、阳离子型负责结合，感觉先于运动的顺序决定了观察表分栏
     video: rendered
     estimate_minutes: 33.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.71      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 36.36      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-general-anesthetics
     title: 全身麻醉药的分类只给坐标不给名次，机制是网络而不是一把锁
@@ -109,31 +109,31 @@ chapters:
     title: 镇静与催眠是同一机制上的剂量档位，不是一个管入睡、一个管维持
     video: rendered
     estimate_minutes: 32.68      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 34.14      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-antiepileptic-and-anticonvulsant-drugs
     title: 抗癫痫药的全部难点在选择性：压低异常放电，又不许压掉正常神经功能
     video: rendered
     estimate_minutes: 35.87      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 21.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 36.09      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-antipsychotic-drugs
     title: 抗精神病药的治疗作用与不良反应出自同一条受体通路，分开讲就讲不通
     video: rendered
     estimate_minutes: 30.38      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 18.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 16-drugs-for-neurodegenerative-diseases
     title: 现有药物只补偿递质、不阻止神经元丢失，效应的上限由残存神经元决定
     video: rendered
     estimate_minutes: 32.28      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 36.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 17-antipyretic-analgesic-and-anti-inflammatory-drugs
     title: 解热、镇痛、抗炎不是三套机制，而是同一条前列腺素线在三处的分配
     video: rendered
     estimate_minutes: 40.72      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 38.13      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 40.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 18-opioid-analgesics
     title: 镇痛药的选择性在于保住意识，它与解热镇痛药、局麻药分处三个环节
@@ -169,7 +169,7 @@ chapters:
     title: 慢性心衰的中心环节是重构与神经内分泌激活，不是「泵弱了」这一个直觉
     video: rendered
     estimate_minutes: 39.77      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.83      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 39.56      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 24-antihypertensive-drugs
     title: 降压的终点不是把数字降下来，而是让覆盖撑过整个给药间隔
@@ -181,13 +181,13 @@ chapters:
     title: 抗心绞痛药争的是耗氧与灌注的平衡，β 阻断药不扩血管也算一种解法
     video: rendered
     estimate_minutes: 30.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 33.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 26-antiarrhythmic-drugs
     title: 抗心律失常药既能治心律失常也能致心律失常，因为动的是同一台电生理机器
     video: rendered
     estimate_minutes: 33.47      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 26.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 36.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 27-antiatherosclerotic-drugs
     title: 抗动脉粥样硬化药分四类靠的是卡在事件链的哪一步，不是药效强弱
@@ -199,7 +199,7 @@ chapters:
     title: 利尿药动的是管腔侧转运体，脱水药靠的是血管侧渗透压，两者不在同一侧发力
     video: rendered
     estimate_minutes: 32.58      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 29-gastrointestinal-drugs
     title: 抗溃疡药的三条路径互相制约，所以分类不能按化学结构切
@@ -211,31 +211,31 @@ chapters:
     title: 呼吸系统药的分节依据是症状出现的时相，不是化学结构或作用强弱
     video: rendered
     estimate_minutes: 29.35      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.85      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 31-uterine-stimulants
     title: 子宫兴奋药的选择性越低，需要跟上的观察密度就越高
     video: rendered
     estimate_minutes: 31.25      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.53      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 33.68      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 32-antianemic-drugs
     title: 抗贫血药补的是三个不同层次，血象恢复的先后次序本身就是观察项目
     video: rendered
     estimate_minutes: 30.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.16      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 31.32      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 33-drugs-affecting-coagulation
     title: 抗凝与溶栓不是强弱两档，而是一个管「不再长」、一个管「已经长的」
     video: rendered
     estimate_minutes: 30.68      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.67      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 33.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 34-adrenocortical-hormones
     title: 糖皮质激素的一个受体给出两套效应，剂量与疗程因此是分类的一列而非附注
     video: rendered
     estimate_minutes: 37.37      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 25.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 40.50      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 35-thyroid-hormones-and-antithyroid-drugs
     title: T3 与 T4 的差别是一个碘原子，含量多少不等于活性强弱
@@ -271,19 +271,19 @@ chapters:
     title: β-内酰胺类的共同点只是那个四元环，环在不在决定药还有没有效
     video: rendered
     estimate_minutes: 34.53      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 21.92      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 34.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 41-macrolides-lincosamides-and-polypeptide-antibiotics
     title: 同一个五十S 靶点上的药未必能合用，位点重叠反而会互相抢位
     video: rendered
     estimate_minutes: 31.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.21      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 42-aminoglycoside-antibiotics
     title: 氨基糖苷类的抗菌谱由转运决定，毒性则由药物蓄积在哪一处决定
     video: rendered
     estimate_minutes: 36.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 34.64      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 43-tetracyclines-and-chloramphenicol
     title: 四环素类与氯霉素类编在一章不是因为同构，而是同一种「宽谱的代价」

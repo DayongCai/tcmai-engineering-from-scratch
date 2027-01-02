@@ -32,7 +32,7 @@ chapters:
     title: 脊柱不是一根柱子，而是一组会互相代偿的关节
     video: rendered
     estimate_minutes: 28.13      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 27.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.48      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-yingxiang-zhenduan
     title: 片子回答「有没有」，不回答「痛不痛」
@@ -68,7 +68,7 @@ chapters:
     title: 侧弯不是姿势问题：谁在长，谁在弯，谁在代偿
     video: rendered
     estimate_minutes: 28.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 29.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-guzhishusong-guzhe
     title: 一次椎体压缩骨折，是下一次骨折的预告

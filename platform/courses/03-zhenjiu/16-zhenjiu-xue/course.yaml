@@ -38,13 +38,13 @@ chapters:
     title: 经络不是线路图，是把脏腑与肢节接成闭环的规则
     video: rendered
     estimate_minutes: 26.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.15      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-shuxue-zonglun
     title: 腧穴的数目是历代校订出来的，不是一次定死的
     video: rendered
     estimate_minutes: 25.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 15.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 21.78      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-shoutaiyin-feijing
     title: 肺经十一穴：一条从胸走到拇指的经，先定属络再定穴
@@ -68,67 +68,67 @@ chapters:
     title: 脾经全部关键压在一个八寸的交叉点上
     video: rendered
     estimate_minutes: 27.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.83      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-shoushaoyin-xinjing
     title: 心经九穴全在手臂上，病候却全在胸咽目
     video: rendered
     estimate_minutes: 26.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 21.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-shoutaiyang-xiaochangjing
     title: 小肠经十九穴有七穴挤在肩胛区，主治的头一条却是耳
     video: rendered
     estimate_minutes: 26.50      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 21.75      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-zutaiyang-pangguangjing
     title: 六十七穴不是清单，是两条平行侧线加一张背俞索引
     video: rendered
     estimate_minutes: 27.70      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.68      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.85      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-zushaoyin-shenjing
     title: 二十七穴里只有十穴配得上独立条目
     video: rendered
     estimate_minutes: 26.08      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.23      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.68      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-shoujueyin-xinbaojing
     title: 九穴共用一条肌腱缝，红线却有八条
     video: rendered
     estimate_minutes: 27.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.26      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.14      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-shoushaoyang-sanjiaojing
     title: 二十三穴没有一条定位标记，只能顺着一条线读
     video: rendered
     estimate_minutes: 28.05      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.38      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-zushaoyang-danjing
     title: 四十四穴的取舍不在穴数，在五个身份
     video: rendered
     estimate_minutes: 28.63      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.50      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-zujueyin-ganjing
     title: 十四穴七个有身份，另七个只占一行
     video: rendered
     estimate_minutes: 26.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.07      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 16-dumai
     title: 督脉的效力与风险同出一处，都在棘突下那一道凹陷
     video: rendered
     estimate_minutes: 26.50      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.49      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 17-renmai
     title: 任脉二十四穴全靠软组织兜底，没有一块骨头替你挡针
     video: rendered
     estimate_minutes: 26.55      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 18-jingwai-qixue
     title: 经外奇穴的密度是全课最高，四十二个穴名只摊到五千字
@@ -140,70 +140,70 @@ chapters:
     title: 刺灸法总论的产物不是穴位表，而是一张能不能扎的清单
     video: rendered
     estimate_minutes: 26.15      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.51      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 20-haozhen-cifa
     title: 毫针的风险不在扎错穴，在扎对了却扎过头
     video: rendered
     estimate_minutes: 25.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 21-jiufa
     title: 灸法真正要记的不是几壮，而是以何为度
     video: rendered
     estimate_minutes: 25.90      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 22-baguan-qita-cifa
     title: 这一章的主语不是穴位，而是器具的可调参数
     video: rendered
     estimate_minutes: 25.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.69      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.36      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 23-zhiliao-zonglun
     title: 这一章不给穴位，只给把穴位连成方子的规则
     video: rendered
     estimate_minutes: 25.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 24-tongzheng
     title: 八个痛证是同一张处方的八次填空
     video: rendered
     estimate_minutes: 26.38      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.25      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 25-neike-bingzheng
     title: 九十个证型压在二万二千字里，平均二百四十九字一个
     video: rendered
     estimate_minutes: 28.78      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 26.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 26-fuer-bingzheng
     title: 妇儿科不按「科」分，按周期、胎位、发育三条轴分
     video: rendered
     estimate_minutes: 25.47      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.52      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 27-piwai-bingzheng
     title: 皮肤外科九病：皮损看得见，局部取穴就压过了循经
     video: rendered
     estimate_minutes: 26.70      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.76      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 28-wuguan-bingzheng
     title: 五官五病共用一条路径：局部开窍、远端引火下行，代价是引文全部悬空
     video: rendered
     estimate_minutes: 26.05      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.25      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 29-jizheng-qita
     title: 急症八证写得最省：八张方共用内关，最薄的一节给了高热
     video: rendered
     estimate_minutes: 26.13      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.63      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.33      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 30-xiandai-yanjiu
     title: 现代研究章靠数字立论：75 个数字串，三条古籍只作背书
     video: rendered
     estimate_minutes: 26.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

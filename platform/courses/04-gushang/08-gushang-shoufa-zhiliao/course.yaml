@@ -68,13 +68,13 @@ chapters:
     title: 松动不改位置，只改活动度：这条界划错，处方就错
     video: rendered
     estimate_minutes: 27.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 28.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-xiaoer-shoufa
     title: 小儿的手法清单短得多，因为最薄的一层是骺板
     video: rendered
     estimate_minutes: 28.23      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 25.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-fengxian-jinji
     title: 手法是主动加荷：先排危险，再谈手法

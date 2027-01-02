@@ -38,7 +38,7 @@
       "spoken": "本章底本 16,788 汉字、145 段，数字 36 个，其中没有一处写「患者拒绝之后怎么办」。这是伦理章的通病：原则齐备，程序缺席。签字页上有一栏叫「拒绝治疗」，可是没有一页告诉护士，拒绝之后该记什么、还能做什么、谁该知道。",
       "estimateSeconds": 23,
       "audio": "003.mp3",
-      "audioSeconds": 4.34
+      "audioSeconds": 23.09
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "原则写在纸上都很顺，落到床边必须能变成动作，否则就是墙上的标语。\n第四条最容易被善意破坏。康复的进程长，患者需要希望，护士也愿意给；但「你练三个月就能自己走」这句话一旦落空，损失的不只是信任，还有后续所有建议的可信度。可行的替代表达是：能保证的是今天做什么、这周看哪一项变化；不能保证的是恢复到什么程度。",
       "estimateSeconds": 33,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 31.49
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1104.43,
+  "audioMeasuredSeconds": 1143.36,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

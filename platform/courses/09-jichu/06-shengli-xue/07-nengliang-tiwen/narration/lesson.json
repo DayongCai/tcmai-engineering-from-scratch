@@ -114,7 +114,7 @@
       "spoken": "上一章（xiaohua-xishou）的核心判据之一是：「所以不是「两者并列」，而是一条推动另一条、再被另一条推回来。」。上一章把机械与化学写成互推；本章的产热与散热是一进一出两条账，先问失衡在哪一头。",
       "estimateSeconds": 22,
       "audio": "010.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 18.31
     },
     {
       "n": 11,
@@ -128,6 +128,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 2183.95,
+  "audioMeasuredSeconds": 2190.96,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

@@ -38,7 +38,7 @@
       "spoken": "本章底本 16,850 汉字、114 段，数字 0 个。全章讲质量评价与风险管理，却没有一个指标的定义式。而没有分子分母的指标，最后都会退化成「比去年好一点」这类谁也无法核对的结论——它在汇报里成立，在病房里不成立。",
       "estimateSeconds": 22,
       "audio": "003.mp3",
-      "audioSeconds": 4.58
+      "audioSeconds": 21.5
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "康复护理的指标不怕少，怕口径不明。一个可用的指标必须写清四件事：定义（算的是什么）、分子（分子是什么人群的什么事件）、分母（在哪个范围、哪段时间里算）、来源（数据从哪份记录取）。\n四行里最容易被做假的是第二行：分母若用「全部住院患者」，比率会被稀释得很好看；用「高危患者」，才反映预防工作本身。指标一旦被用于排名，分母就会被无意识地挑；所以先定分母，再谈比较，顺序不能反。\n第三行有一个隐含要求：报告例数不等于发生例数。报告少可能是预防好，也可能是没人报。因此这类指标必须与「报告氛围」一起看，单看数字会得出相反结论。",
       "estimateSeconds": 56,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 53.18
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1068.05,
+  "audioMeasuredSeconds": 1126.85,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

@@ -62,7 +62,7 @@ chapters:
     title: 全口义齿的固位，一半在印模室里就已经决定
     video: rendered
     estimate_minutes: 25.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.66      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-yipang-cadcam
     title: 椅旁修复把加工厂搬进诊室，也把全部误差留在同一天

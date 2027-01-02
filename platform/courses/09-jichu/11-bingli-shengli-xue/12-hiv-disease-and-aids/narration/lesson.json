@@ -92,7 +92,7 @@
       "spoken": "HIV 这一章最容易读错的地方不在机制，在时间。病毒复制、免疫反应与可检测信号三者不同步：感染早期病毒已在扩增而抗体尚未出现，这一段的所有抗体读数都可以是阴性；抗体出现后病毒载量可能正在回落，看起来像自限；进入慢性期后病毒载量可以很低而免疫储备仍在下降。三处错位叠在一起，使任何单次读数都不足以单独定性。\n判据的顺序因此是：先看暴露与时间窗，判断这次检测落在哪一段；再看两类信号是否同向，即抗原抗体信号与核酸信号是否一致；最后才谈分期。跳过第一步，阴性会被读成未感染，低载量会被读成病情稳定。",
       "estimateSeconds": 53,
       "audio": "008.mp3",
-      "audioSeconds": 18.02
+      "audioSeconds": 53.42
     },
     {
       "n": 9,
@@ -139,6 +139,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1749.29,
+  "audioMeasuredSeconds": 1784.69,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

@@ -38,7 +38,7 @@
       "spoken": "学生能背出十二经络的走向、几十个证型的代表方，却在床边站定之后说不出那句最要紧的话：「这个病人现在该不该做、做到什么程度该停。」原因是训练与考核都盯着动作的熟练度：灸法的手法、拔罐的角度、记录的格式都能打分，而「该不该做」没有分值。本章用三层训练结构、4 类考核站点与 5 项评分维度，把判据变成可教、可考的东西。",
       "estimateSeconds": 33,
       "audio": "003.mp3",
-      "audioSeconds": 4.37
+      "audioSeconds": 32.14
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "一个反复出现的问题：学生在练习室里手法很熟，进病房之后不敢做决定。原因不在手法，在训练的目标设错了。\n手法是可以反复练的技能，判断不是。判断由三部分组成：看到什么（观察）、这意味着什么（解释）、所以做什么（决策与边界）。三部分里，观察可以标准化训练，解释需要案例与讨论，决策需要在有反馈的环境里反复试错。只练手法，等于只训练了这三部分的最后一环，而且是最不需要创造力的那一环。\n所以教学平台的第一功能不是「练手」，是让学生在一个安全的、可重复的环境里做判断并立刻看到后果。这决定了平台的三层结构。",
       "estimateSeconds": 53,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 51.31
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1317,
+  "audioMeasuredSeconds": 1384.78,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

@@ -28,7 +28,7 @@
       "spoken": "「按者，谓以手往下抑之也」「摩者，谓徐徐揉摩之也」——《医宗金鉴·正骨心法要旨》。两句只差一个字：一个是「抑」，向下压而不移；一个是「摩」，环旋而滑。挤压与摩擦的分界，古人写定义时就摆在了明面上。",
       "estimateSeconds": 21,
       "audio": "002.mp3",
-      "audioSeconds": 11.69
+      "audioSeconds": 19.44
     },
     {
       "n": 3,
@@ -38,7 +38,7 @@
       "spoken": "底本 8 个单元 44,654 字，跨教材第 6 章（4 单元 21,609 字）与第 8 章（4 单元 23,045 字）。其中写「临床应用」的词 710 处（31.7%），是四章里最高的一章；写「操作要领」的 465 处（20.8%），是四章里最低的一章，两者之比 2.29。教材把这一类讲成了「治什么」，而不是「怎么做」——可两类手法恰恰是日日都在用、最容易做错的那一批。",
       "estimateSeconds": 37,
       "audio": "003.mp3",
-      "audioSeconds": 8.04
+      "audioSeconds": 35.74
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "能用一句话分开摩擦类与挤压类：着力面在皮肤上有没有位移\n能指出推法与一指禅推法的三处不同（吸定、方向、节律），并说出为什么不是同一类\n能排出挤压类由轻到重的四级（掌按、指按、拇指端点、屈指点与肘点），并说明重的手法容错更小\n能解释这一章「临床应用最多、操作要领最少」意味着什么，并各举一个做错的典型\n能说出踩跷法为什么是本章唯一需要专人保护的手法",
       "estimateSeconds": 37,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 36.82
     },
     {
       "n": 6,
@@ -95,6 +95,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1460.06,
+  "audioMeasuredSeconds": 1521.02,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

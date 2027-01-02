@@ -68,7 +68,7 @@ chapters:
     title: 维生素本身不供能，它的价值在辅酶那一半
     video: rendered
     estimate_minutes: 31.73      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 28.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 31.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-shengwu-yanghua-yu-nengliang
     title: 呼吸链不是管道，是按氧化还原电位排好的一组能量台阶

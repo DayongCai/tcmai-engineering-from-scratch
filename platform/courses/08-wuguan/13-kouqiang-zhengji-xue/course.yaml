@@ -74,13 +74,13 @@ chapters:
     title: 一次移动多颗牙，等于每颗都不到位
     video: rendered
     estimate_minutes: 28.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 24.46      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.16      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-jianxi-baochi
     title: 乳牙早失丢的不是一颗牙，是后面几颗牙的位置
     video: rendered
     estimate_minutes: 29.40      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 27.23      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-yiwei-chuneilie
     title: 有些错𬌗不是牙齿的问题，是萌出路径与治疗时序的问题

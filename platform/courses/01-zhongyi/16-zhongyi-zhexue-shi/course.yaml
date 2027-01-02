@@ -32,13 +32,13 @@ chapters:
     title: 范畴史研究的是词在文本中的用法，不是人物年表
     video: rendered
     estimate_minutes: 27.20      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.10      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-qi-dao
     title: 气是内容，道是形式，两个本体词不能互换
     video: rendered
     estimate_minutes: 27.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.46      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-yinyang
     title: 阴阳是一组关系，不是一个可以计数的实体
@@ -50,7 +50,7 @@ chapters:
     title: 五行在临床上用的是生克传变，不是万物归类
     video: rendered
     estimate_minutes: 27.78      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.20      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-tianren
     title: 天人相应是以天地为参数的关系模型，不是养生口号
@@ -62,16 +62,16 @@ chapters:
     title: 神既依赖形又能病形，所以治形与治神都是正治
     video: rendered
     estimate_minutes: 27.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.12      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-changbian-quanheng
     title: 辨证的难点是排序：先常变，再顺逆，后标本
     video: rendered
     estimate_minutes: 27.72      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-jiegouhua
     title: 范畴结构化的价值在可检索与可对照，不在判定高下
     video: rendered
     estimate_minutes: 27.07      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.21      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

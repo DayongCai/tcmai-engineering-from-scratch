@@ -38,40 +38,40 @@ chapters:
     title: 用字关系分不清，训释就只是猜：通假、古今、异体、讹字各是一条证据
     video: rendered
     estimate_minutes: 28.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.64      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-yufa
     title: 语法不是贴标签：它是给歧义句定出唯一读法的手续
     video: rendered
     estimate_minutes: 30.25      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-duanju-jinyi
     title: 断句不是加标点：一处断错，病位与治法一起改写
     video: rendered
     estimate_minutes: 28.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.03      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 31.76      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-zhuanji
     title: 读传不是读故事：姓、字、籍贯、师承、著作各是一条待核的证据
     video: rendered
     estimate_minutes: 28.43      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.58      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-yijing-yilun
     title: 医论读的是论证，不是警句：一句名言脱离上下文就不能引用
     video: rendered
     estimate_minutes: 29.10      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.72      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 31.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-xuwen-yian
     title: 序文讲书怎么来的，医案讲人怎么决断：两种文体各有一份必答清单
     video: rendered
     estimate_minutes: 28.25      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 21.21      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-shuzi-renwen
     title: 检索不是回答：词频给出的是候选，不是结论
     video: rendered
     estimate_minutes: 28.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.64      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.17      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

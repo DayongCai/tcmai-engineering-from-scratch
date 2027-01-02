@@ -38,7 +38,7 @@
       "spoken": "本章底本 17,106 汉字、108 段，是全书分段最少的一章，阿拉伯数字 0 个。它讲针、灸、推拿与传统运动，却没有一处写清「哪些情况不能做」。一门技术课缺了禁忌，等于把判断权交给了最不敢问的那个人——刚入科的学生。",
       "estimateSeconds": 23,
       "audio": "003.mp3",
-      "audioSeconds": 4.51
+      "audioSeconds": 22.39
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "技术选择的第一步不是选手法，是排除。三档划分如下，具体条目以现行规范、技术操作规范与所在机构制度为准，本章只给判断的框架。\n「慎做」这一档最容易出事，因为它看起来像「可以做」。判断的办法是问三个问题：这个人现在有没有感觉减退（烫伤与压伤的第一个条件）？有没有出血或感染的风险？他能不能在过程中说出不适？三问里有一个答不上来，就退回「不做」并报告。\n还有一条与三档并列的边界：针刺属于医疗行为，护理不执行。护理在中医康复里承担的是配合、观察、护理性操作（如穴位按压、贴敷、艾灸的护理配合）与反应记录，具体到哪一项属于护理可独立执行，以执业范围与机构制度为准。这条界线不因「学过一点」而移动。",
       "estimateSeconds": 63,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 60.07
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1139.54,
+  "audioMeasuredSeconds": 1206.19,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

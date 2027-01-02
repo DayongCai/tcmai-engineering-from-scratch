@@ -66,7 +66,7 @@ chapters:
     title: 经络图不是一张画，而是一套可折量的坐标系
     video: rendered
     estimate_minutes: 26.53      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.17      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-liuzhu-shijian
     title: 流注是一个闭环，时辰表是后人往环上刻的刻度

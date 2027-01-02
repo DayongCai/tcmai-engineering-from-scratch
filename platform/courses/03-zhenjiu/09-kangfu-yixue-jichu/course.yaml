@@ -74,4 +74,4 @@ chapters:
     title: 康复团队与伦理：分工写在职责里，伦理写在两列里
     video: rendered
     estimate_minutes: 30.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 26.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

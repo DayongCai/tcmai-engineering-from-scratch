@@ -38,7 +38,7 @@
       "spoken": "本章底本 16,465 汉字、183 段，是全书分段最多的一章，阿拉伯数字 0 个。它讲压力性损伤、血栓、误吸与跌倒四类风险，却没有一处给出评分与分层。于是「高危」成了一个谁都能说、说完没人复核的词；而预防措施没有对象与频次，就成了口号的复述。",
       "estimateSeconds": 25,
       "audio": "003.mp3",
-      "audioSeconds": 5.57
+      "audioSeconds": 25.94
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "并发症预防若不讲机制，就只剩清单。四类风险背后的力学完全不同，这决定了措施为什么是那几条。\n看清「能改变的」与「不能改变的」这一栏，才能解释一件事：为什么同样的措施，有人有效有人无效。措施只能作用在前一栏；把后一栏的责任也压给护理，结果是记录越写越全，事件照样发生。",
       "estimateSeconds": 29,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 27.86
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1067.81,
+  "audioMeasuredSeconds": 1104.74,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

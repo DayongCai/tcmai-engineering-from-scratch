@@ -50,7 +50,7 @@ chapters:
     title: 证名是结论，不是起点
     video: rendered
     estimate_minutes: 26.57      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.09      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-e95
     title: 外治的边界，就是药液与器械能触到的边界

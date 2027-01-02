@@ -80,7 +80,7 @@ chapters:
     title: 慢病防的是几十年的暴露，伤害防的是那一秒的能量
     video: rendered
     estimate_minutes: 27.68      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.32      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-yanjiu-sheji
     title: 设计不是方法的名字，而是研究能回答什么问题的预算表

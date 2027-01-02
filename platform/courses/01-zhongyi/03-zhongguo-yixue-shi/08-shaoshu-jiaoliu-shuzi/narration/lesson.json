@@ -38,7 +38,7 @@
       "spoken": "本章并列三件事：少数民族医学、中外医学交流、医史数字化。三者看上去互不相干，材料条件却有一个共同的缺口——它们的主体都不在本课程能直接读到的文本里。 本章底本 6 个单元、10,426 汉字，引书 67 种，标为【原文】的引文块 2 处。藏、蒙、维、傣、壮五种医学的原始文献多非汉文，交流史的另一侧材料在他国，数字化的对象又是二手加工品。三种「读不到」，正是本章要处理的对象。",
       "estimateSeconds": 39,
       "audio": "003.mp3",
-      "audioSeconds": 6.29
+      "audioSeconds": 57.96
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "先把三件事的材料条件摆开，才能看清各自的限度。\n三种缺口的性质不同。第一种缺的是语言：不懂藏文，就只能读别人对藏医的叙述。第二种缺的是对侧：只看汉文记载，看到的永远是「别人来了」，看不到「我们去了」。第三种缺的是过程：数据库只交结果，不交它如何得出这个结果。\n三种缺口有一个共同的后果：它们都使「转述」成为唯一的路径。 而转述层的材料只能证「有人这样概括」，不能证「原文如此」。这条限制贯穿全章。",
       "estimateSeconds": 42,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 39.62
     },
     {
       "n": 6,
@@ -128,6 +128,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1583.38,
+  "audioMeasuredSeconds": 1663.36,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

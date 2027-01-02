@@ -68,7 +68,7 @@ chapters:
     title: 少阴病：45 条里 13 条在讲预后，不是讲方
     video: rendered
     estimate_minutes: 27.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-jueyin-hanre
     title: 厥阴病：30 条，乌梅丸一次也没出现

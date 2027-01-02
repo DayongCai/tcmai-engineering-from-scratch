@@ -38,7 +38,7 @@
       "spoken": "一位 12 岁的女孩，母亲发现她洗澡时两肩不等高，学校筛查提示「脊柱侧弯」。社区医生建议「多做做操、站直一点，长大就好了」。一年后她月经初潮，身高猛长，复查 Cobb 角从 18 度进展到 34 度；再晚一年，支具已经错过了最好的窗口。她并不痛，也不觉得有什么不舒服——这正是问题所在：儿童与青少年的侧弯，几乎总是在无声中进展，而「站直一点」对结构性侧弯没有任何作用。",
       "estimateSeconds": 38,
       "audio": "003.mp3",
-      "audioSeconds": 1.08
+      "audioSeconds": 35.9
     },
     {
       "n": 4,
@@ -128,6 +128,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1779.29,
+  "audioMeasuredSeconds": 1814.12,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

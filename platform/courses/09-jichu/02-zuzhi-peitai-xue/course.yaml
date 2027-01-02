@@ -80,13 +80,13 @@ chapters:
     title: 消化管是同一套四层结构被逐段改装的结果
     video: rendered
     estimate_minutes: 25.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 25.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-huxi-xitong
     title: 呼吸道是一条逐级减配、逐级变薄的管道
     video: rendered
     estimate_minutes: 26.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 27.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.17      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-miniao-xitong
     title: 肾的两套毛细血管网，让同一份血在一个器官里过两遍

@@ -49,7 +49,7 @@ chapters:
     title: 脏腑辨证纲要与内科治则：二十五个小节只是六份同构模板的重复加两个补丁
     video: rendered
     estimate_minutes: 17.73      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 11.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.96      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-feixi-bingzheng
     title: 肺系病证：八个病证共用一个模板，彼此的界线只能靠三组眼目分开
@@ -85,25 +85,25 @@ chapters:
     title: 气血津液病证：55 个小节装不下 71 个证
     video: rendered
     estimate_minutes: 24.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 37.73      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-zhiti-jingluo-bingzheng
     title: 肢体经络病证：五个病证，五格骨架，二十五条一对一的证—方
     video: rendered
     estimate_minutes: 25.63      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 44.87      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-jizheng-chuanranbing
     title: 常见急症与传染病：同一个槽位名，两种语义
     video: rendered
     estimate_minutes: 25.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 18.85      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 41.34      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-shuzihua-ai
     title: 数字化与 AI 时代：要素可枚举，编码可对齐，裁量不可交出去
     video: rendered
     estimate_minutes: 29.30      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.68      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 51.55      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-zhengfang-liaoxiao
     title: 证候—方剂—疗效：链条前三段可回查，第四段在教材里根本没有字段
