@@ -18,7 +18,7 @@
       "spoken": "第 15 章 · 保健的效果不看到课人数，看出问题的人有没有被接住",
       "estimateSeconds": 6,
       "audio": "001.mp3",
-      "audioSeconds": 3.58
+      "audioSeconds": 6.58
     },
     {
       "n": 2,
@@ -38,7 +38,7 @@
       "spoken": "底本第 16 章 17,137 汉字，12 个分段，每段 1,428 字。全书按场景统计只有四类：门诊 127、病房 66、手术室 44、产房 8，合计 245 处——\"社区\"不在其中，本课底本没有社区场景的独立计数。而 12 个标题里，流程类占 5 段（普查与筛查配合、检查前后告知与核对、异常报告与转介、随访管理、社区与医院衔接），占 41.7%，是全课流程段落占比最高的一章。问题恰好在这里：筛查真正的失败都不在流程内——假阴性、失访、查出异常却没人回来，三者都发生在流程结束之后。",
       "estimateSeconds": 49,
       "audio": "003.mp3",
-      "audioSeconds": 5.09
+      "audioSeconds": 51.17
     },
     {
       "n": 4,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1171.34,
+  "audioMeasuredSeconds": 1220.42,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

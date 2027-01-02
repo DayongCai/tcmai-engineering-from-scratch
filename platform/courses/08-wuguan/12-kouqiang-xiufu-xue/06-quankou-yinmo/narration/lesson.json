@@ -38,7 +38,7 @@
       "spoken": "无牙颌没有一颗天然牙可以提供固位，全部固位来自基托与黏膜的贴合和边缘封闭；而这条链只有四步，却分布着三次验收和十来个硬数字：成品托盘比牙槽嵴宽 2—3mm、托盘边缘离开黏膜反折处约 2—3mm、个别托盘边缘线比黏膜反折线短 2mm 左右、托盘边缘比前庭沟深度短约 2mm、树脂片厚约 2mm、终印模材厚 1—2mm、模型底座至少 10mm。任何一处超差，都不会在当天表现为失败，而会在戴牙后表现为「固位不好」——那时已经无法归因。",
       "estimateSeconds": 45,
       "audio": "003.mp3",
-      "audioSeconds": 0.72
+      "audioSeconds": 44.09
     },
     {
       "n": 4,
@@ -117,6 +117,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1436.5,
+  "audioMeasuredSeconds": 1479.86,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

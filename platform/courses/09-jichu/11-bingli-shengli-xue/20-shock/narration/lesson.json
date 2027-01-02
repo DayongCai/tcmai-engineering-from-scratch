@@ -103,7 +103,7 @@
       "spoken": "休克的分期常被写成压力高低，而本章的主线是灌注。压力是灌注的驱动之一，不是灌注本身：代偿期靠血管收缩与心率加快把压力维持住，灌注已经在下降；失代偿期压力开始掉，灌注的缺口早已存在。以压力作为分期起点，会把代偿期读成正常，把失代偿期读成突然恶化。\n判据的顺序是：先看组织灌注的间接征象（意识状态、尿量、皮肤温度与毛细血管再充盈这一组床旁观察，本书不给取值），再看微循环是否已进入淤滞，最后才看压力读数落在哪一档。三步之外还要加一条时间判断——灌注缺口持续多久，决定了从可逆走向不可逆的位置。",
       "estimateSeconds": 53,
       "audio": "009.mp3",
-      "audioSeconds": 22.2
+      "audioSeconds": 52.49
     },
     {
       "n": 10,
@@ -125,7 +125,7 @@
       "spoken": "链上任何一段被跳过都会读错：只读 20.1 不读 20.6，会把「血压正常」当成安全；不读 20.5，就解释不了为什么复苏之后器官还在坏；不读 20.9，就会用同一种办法对付四种不同的休克；不读 20.12，就会把「撑住」当成「解决」。",
       "estimateSeconds": 24,
       "audio": "011.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 22.2
     },
     {
       "n": 12,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1848.24,
+  "audioMeasuredSeconds": 1889.42,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

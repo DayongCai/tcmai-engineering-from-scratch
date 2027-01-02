@@ -32,70 +32,70 @@ chapters:
     title: 骨病学的门槛不在辨证，而在先把「病」从「伤」里择出来
     video: rendered
     estimate_minutes: 24.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.83      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-fenlei-bingyin-bingji
     title: 「肾主骨」要落到三条可测的轴上，否则它只是一个结论
     video: rendered
     estimate_minutes: 25.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 15.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.69      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-linchuang-zhencha
     title: 影像不是辅助检查，它是分型与边界的判据
     video: rendered
     estimate_minutes: 24.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-zhiliao-fangfa
     title: 五条路各有各的禁区，选路之前先算边界
     video: rendered
     estimate_minutes: 25.45      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 18.49      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.21      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-huaxing-guisuiyan-guanjieyan
     title: 化脓的病，要先问脓积在哪一层
     video: rendered
     estimate_minutes: 25.18      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.18      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-gu-guanjie-jiehe
     title: 冷脓肿不热，截瘫不可逆，中间那段就是诊断的窗口
     video: rendered
     estimate_minutes: 25.28      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.64      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-gu-zhongliu
     title: 良恶之分看边界与生长方式，不看肿块大小
     video: rendered
     estimate_minutes: 25.78      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-gu-daixie
     title: 骨量是一本账，看余额也要看已经发生的支出
     video: rendered
     estimate_minutes: 26.23      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.14      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.62      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-gu-quexue-xingsi
     title: 塌陷是一条单行道，围塌陷期是唯一的岔口
     video: rendered
     estimate_minutes: 25.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.18      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-tuixing-mianyixing
     title: 痹的时间感不止一种：越动越痛，越歇越僵
     video: rendered
     estimate_minutes: 26.08      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 18.11      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.16      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-gu-jixing-ruangu
     title: 畸形的窗口只开一次：骨在长，机会不等人
     video: rendered
     estimate_minutes: 25.38      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.51      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 28.86      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-kangfu-shuzihua
     title: 「动静结合」要拆成负荷、时相、监测三个可执行变量
     video: rendered
     estimate_minutes: 25.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.82      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

@@ -7,8 +7,7 @@
  *   node scripts/check_narration_audio_rate.js --check         # 有可疑章就 exit 1（预留 gate，暂未接 CI）
  *   node scripts/check_narration_audio_rate.js --chapter <dept>/<subject>/<chapter>   # 单章体检
  *
- * 判据（章级）：全章「汉字数 ÷ audioMeasuredSeconds > 8」= 音频明显短于文字（正常约 3–6 字/秒）；
- * 报告另附段级 >8 的明细（badSegments）仅供定位，不单独判嫌疑。
+ * 判据：章级「汉字数 ÷ audioMeasuredSeconds > 8」，**或任一段**（汉字数≥20）「段字数 ÷ audioSeconds > 8.5 或时长缺失」= 可疑章。
  * 这是 2026-12-22 查出的 W2 根因的量化面：synthesize_narration 旧规则遇到「没有 .txt.sha1 旁注的旧音频」
  * 会跳过并顺手补写**新文字**的旁注 → 旧音频被「洗白」，之后文字再改也不会重合成。
  * 全库 2173 章里有 937 章 >8 字/秒（缺 269 小时旁白时长）。
@@ -21,6 +20,7 @@ const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..');
 const COURSES = path.join(ROOT, 'platform', 'courses');
 const THRESHOLD = 8;
+const SEG_THRESHOLD = 8.5;
 const argv = process.argv.slice(2);
 const jsonArg = argv.find((a) => a.startsWith('--json='));
 const JSON_OUT = jsonArg ? jsonArg.slice(7) : null;
@@ -43,14 +43,15 @@ function inspectChapter(dept, subject, chapter) {
     const c = chars(s.spoken || s.text);
     const d = Number(s.audioSeconds || 0);
     const rate = d > 0 ? c / d : Infinity;
-    if (c >= 20 && (d <= 0 || rate > THRESHOLD)) {
+    if (c >= 20 && (d <= 0 || rate > SEG_THRESHOLD)) {
       segProblems.push({ n: s.n, role: s.role, chars: c, audioSeconds: d || null, rate: Number.isFinite(rate) ? Number(rate.toFixed(1)) : null });
     }
   }
   const chapterRate = totalAudio > 0 ? totalChars / totalAudio : Infinity;
-  // 章级判据与 W2 口径一致：全章 字/秒 > 8 或时长缺失。段级明细只作为定位线索写进报告，不单独定罪
-  // （6–8 字/秒这一档多为「旧稿音频 + 新稿文字」的轻度错配，留作下一批，不混入 937 章队列）。
-  const suspect = !Number.isFinite(chapterRate) || chapterRate > THRESHOLD;
+  // 章级判据（>8 字/秒或时长缺失）之外，**段级坏段也定罪**（≥20 字的段 >8.5 字/秒或时长缺失）：
+  // 2026-12-28 实测 1208 章「章均 3–8 但单段 11–287 字/秒」——章均被同章其他段拉平，
+  // 只看章级会漏掉 2899 个坏段（≈105 小时旁白缺失）。段级 8.5 避免把短段标点/数字当坏段。
+  const suspect = !Number.isFinite(chapterRate) || chapterRate > THRESHOLD || segProblems.length > 0;
   return {
     key: `${dept}/${subject}/${chapter}`,
     dept, subject, chapter,

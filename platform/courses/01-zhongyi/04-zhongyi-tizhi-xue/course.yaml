@@ -32,7 +32,7 @@ chapters:
     title: 九种体质是九把尺子，量的是倾向不是病名
     video: rendered
     estimate_minutes: 24.58      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 14.78      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-tizhi-chengyin
     title: 底板改不了，漂移的方向可以选
@@ -50,13 +50,13 @@ chapters:
     title: 同一个证可以长在不同底子上，处理要分两步走
     video: rendered
     estimate_minutes: 26.32      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.85      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-tizhi-tezheng
     title: 量表算出来的不是一分数，是四组分数
     video: rendered
     estimate_minutes: 24.95      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 15.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.04      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-tizhi-liuxing
     title: 证候表能算出共现，算不出谁会得病
@@ -74,4 +74,4 @@ chapters:
     title: 同一个人测出两个体质，先查尺子再查人
     video: rendered
     estimate_minutes: 27.70      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.71      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

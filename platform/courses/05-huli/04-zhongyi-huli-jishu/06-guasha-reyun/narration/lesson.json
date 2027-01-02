@@ -18,7 +18,7 @@
       "spoken": "第 6 章 · 刮痧与热熨的观察对象是「一片」，不是一个点",
       "estimateSeconds": 5,
       "audio": "001.mp3",
-      "audioSeconds": 2.69
+      "audioSeconds": 5.42
     },
     {
       "n": 2,
@@ -38,7 +38,7 @@
       "spoken": "本章单单元 20,096 汉字，「观察」118 次、「记录」163 次、「报告」108 次，而「皮肤」只有 2 次、「中止」17 次、「禁忌」1 次；同时「不适用」23 次、「不适」48 次。两个反常同时出现：一是它几乎不说「皮肤」，二是不说「禁忌」。结合 17 次「中止」——比灸罐章低了一档——可以读出教材对这一章的判断：即时风险低于灸罐，但延迟反应与范围失控更被忽略，所以它谈的是「不适用」和「不适」，而不是「停」。 复算：python scripts/huli_jishu_chapter_stats.py 6",
       "estimateSeconds": 53,
       "audio": "003.mp3",
-      "audioSeconds": 4.01
+      "audioSeconds": 45.17
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "刮痧的物理量是摩擦。 变量是压力、介质（润滑）、方向与角度、作用面积与时长。它的作用层次在皮肤与皮下浅层，失控的表现是表皮破损、皮下瘀斑范围过大、疼痛超出耐受。\n热熨的物理量是热。 变量是热源温度、接触时长、压迫重量、作用面积。它比灸温和，因为它不产生明火、热源与皮肤之间通常隔一层布；但「温和」不等于「不会烫」，恰恰相反，热熨的烫伤常常是延迟发现的——温度不高、时间长、患者睡着了，等发现时已经是低温烫伤。\n一句话区分：刮的问题在「擦破了没有」，熨的问题在「烫进去没有」。 前者看得见，后者看不见；所以热熨比刮痧更需要主动询问，而不是等患者说。",
       "estimateSeconds": 58,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 57.86
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1416.12,
+  "audioMeasuredSeconds": 1506.58,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

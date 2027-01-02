@@ -18,7 +18,7 @@
       "spoken": "第 4 章 · 急危重症轮转先学排序：谁先看，比看得多快更重要",
       "estimateSeconds": 6,
       "audio": "001.mp3",
-      "audioSeconds": 3.29
+      "audioSeconds": 6.67
     },
     {
       "n": 2,
@@ -38,7 +38,7 @@
       "spoken": "按【教学设定】，一个繁忙班次接诊 40 人次。若按到达顺序处理，平均每个人要等前面 20 个人（40 ÷ 2 = 20）；若最重的那一位恰好排在第二十位，他前面有 19 人次占用了同一段时间，而这 19 位里有相当一部分并不需要优先处理。排序不是效率问题，是这位病人能不能等到的问题：同样的 40 人次，换个顺序，最重的那一位前面可能只有 1 位。",
       "estimateSeconds": 34,
       "audio": "003.mp3",
-      "audioSeconds": 7.97
+      "audioSeconds": 34.03
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "分诊的本质是一句话：这个人现在能不能等，能等多久。 四级划分在各地名称不同，结构大体一致：\n四级的关键不在命名，在判据落在什么上。落在「主诉听起来严重不严重」上，就会把能忍的病人排在后面、把会叫的病人排在前面。落在可观察的表现上（呼吸的费力程度、面色与末梢、意识与反应、能否说完整句子、能否平卧），排序才有依据。\n一条实操经验：能大声说话、能完整描述自己哪里不舒服的人，通常不是最重的那一个。最重的那一位往往安静——不是不疼，是没有力气表达。轮转学生最容易犯的错，是把注意力给了声音最大的病人，而把最安静的那一位留在候诊区。",
       "estimateSeconds": 56,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 54.41
     },
     {
       "n": 6,
@@ -128,6 +128,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 583.46,
+  "audioMeasuredSeconds": 656.02,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

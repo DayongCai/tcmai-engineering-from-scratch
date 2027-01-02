@@ -32,7 +32,7 @@ chapters:
     title: 物理治疗的门槛不在选哪一种因子，而在能不能给这个因子配出四个量
     video: rendered
     estimate_minutes: 27.98      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 29.75      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 33.12      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-dianliao
     title: 电针的杀伤力主要不来自参数，而来自那一对电极接在哪

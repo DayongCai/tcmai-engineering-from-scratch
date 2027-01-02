@@ -32,13 +32,13 @@ chapters:
     title: 区划不是画在地图上的线，而是一组可复核的判据
     video: rendered
     estimate_minutes: 27.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 26.58      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-daodi-xingcheng
     title: 道地是三件事同时对上的结果，不是一句产地评语
     video: rendered
     estimate_minutes: 25.68      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.52      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.43      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-yewai-diaocha
     title: 蕴藏量不是一个数，而是一条由四步误差叠出来的区间

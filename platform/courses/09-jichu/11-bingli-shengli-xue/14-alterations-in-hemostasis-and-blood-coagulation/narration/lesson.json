@@ -92,7 +92,7 @@
       "spoken": "止血在本章被拆成内皮、血小板、凝血级联与纤溶四道闸。四道闸不是并列的四个检查项，而是有先后的四道工序：内皮先收缩并暴露基底，血小板随后黏附聚集形成初栓，级联在初栓表面把纤维蛋白铺开，纤溶最后把多余的部分清掉。判据的次序跟着工序走——先问初栓够不够，再问纤维蛋白网结不结实，最后才问网是不是被过早拆掉。\n顺序颠倒会造出一类很典型错判：初栓数量正常，于是判定止血没有问题，而实际是网不结实，出血照样发生。反过来，网铺得过密而纤溶不足，读数上没有任何一项偏低，风险却在往血栓一侧移动。四道闸里任何一道的正常，都只覆盖它自己那一段。",
       "estimateSeconds": 57,
       "audio": "008.mp3",
-      "audioSeconds": 24.34
+      "audioSeconds": 57
     },
     {
       "n": 9,
@@ -114,7 +114,7 @@
       "spoken": "链上三处最容易断：14.1 与 14.5 之间若省略形态对应，四层排查会退化成一张清单；14.3 与 14.7 之间若省略半衰期那条推理，维生素 K 缺乏的实验室表现就只能背；14.8 与 14.9 之间若省略「叠加」，预防措施的成组性就失去了理由。",
       "estimateSeconds": 25,
       "audio": "010.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 24.34
     },
     {
       "n": 11,
@@ -139,6 +139,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1968.94,
+  "audioMeasuredSeconds": 2014.63,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

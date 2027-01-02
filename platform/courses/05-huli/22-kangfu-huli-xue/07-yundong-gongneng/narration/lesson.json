@@ -38,7 +38,7 @@
       "spoken": "本章底本 17,503 汉字、154 段，是全书最长的一章，阿拉伯数字 0 个。它通篇讲运动训练，却不说练多少、练多久、什么时候停。这不是谨慎，是把剂量整个交给了团队——而团队每天只见患者四十分钟，剩下二十三个小时二十分钟，由护理与患者自己支配。",
       "estimateSeconds": 26,
       "audio": "003.mp3",
-      "audioSeconds": 4.27
+      "audioSeconds": 25.75
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "运动训练的量由四个要素构成：强度、时间、频次、类型。四者由治疗师按评定结果开出处方，护理不能改类型，也不能自行加码。\n护理真正的操作空间在「时间」这一栏：把处方里的训练量摊到班次里，让它与吃饭、洗漱、如厕、探视这些真实生活事件咬合。处方写「每日坐站训练若干组」，护理要做的是决定这些组落在哪几个时间点，并保证它们真的发生。一份处方在记录上完成了八成，在患者身上可能只完成了三成——差的那部分不是治疗师的责任，是排班的责任。",
       "estimateSeconds": 46,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 65.07
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1121.23,
+  "audioMeasuredSeconds": 1196.48,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

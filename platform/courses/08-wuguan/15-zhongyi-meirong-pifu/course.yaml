@@ -32,7 +32,7 @@ chapters:
     title: 蛇串疮：皮疹是过程，疼痛才是结局
     video: rendered
     estimate_minutes: 27.08      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 27.16      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 30.75      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-shichuang
     title: 湿疮：辨证辨得再准，剂型用错也白搭

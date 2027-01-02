@@ -38,7 +38,7 @@
       "spoken": "本章底本 16,762 汉字、105 段，数字 0 个。脑卒中、颅脑损伤、脊髓损伤、帕金森病、周围神经病五种病挤在一章里，每种摊不到四千字；而它们的护理差别恰恰落在细节上——同样是翻身，偏瘫与脊髓损伤的翻法、翻的时机、翻完要看的东西，全不一样。",
       "estimateSeconds": 25,
       "audio": "003.mp3",
-      "audioSeconds": 5.3
+      "audioSeconds": 25.92
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "先立一张差异表，比逐病背诵有效。表中风险按「最需要护理盯住」的顺序排列，具体处置以现行规范与专科意见为准。\n这张表最重要的用法是排优先级。五种病的并发症都能列十几条，而一个班次只能守三件事。把「首先要盯的」放在交接的第一句，比把十九条平均写进记录有用。",
       "estimateSeconds": 27,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 27.05
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1168.3,
+  "audioMeasuredSeconds": 1204.66,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

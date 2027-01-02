@@ -92,7 +92,7 @@
       "spoken": "肾内病变的定位在本章被写成四步：先分肾小球与肾小管间质，再分血管与间质，再分弥漫与局灶，最后才落到具体综合征。四步是有依赖的顺序：前一步定的是判据的尺度，后一步只是在这个尺度内收窄。\n顺序颠倒的后果是尺度错配：在弥漫性病变里找局灶证据，或在局灶病变上用弥漫性指标判断。两种错法都会得出看起来合理而实际错误的结论。\n判据的顺序因此是先定尺度、再看分布、最后才谈命名。命名是最后一步，不是第一步；以命名开始，会把定位问题变成记忆问题。",
       "estimateSeconds": 46,
       "audio": "008.mp3",
-      "audioSeconds": 24
+      "audioSeconds": 47.21
     },
     {
       "n": 9,
@@ -114,7 +114,7 @@
       "spoken": "漏与破损在本章被并列，方向却不同：漏是选择性丢失，破损是非选择性丢失。漏丢的是本不该通过的物质（蛋白、红细胞），破损丢的是该保留的一切，包括细胞与管型。\n这一条给出了一个稳定的区分判据：丢失物的构成比丢失量更有分辨力。以量判断，两类会混在一起；以构成判断，两类的分野很清楚。\n判据的顺序是先看丢失物的构成、再看量、最后才谈部位。把量放在前面，是这一节最常见的误判来源。",
       "estimateSeconds": 40,
       "audio": "010.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 39.7
     },
     {
       "n": 11,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1799.59,
+  "audioMeasuredSeconds": 1851.19,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

@@ -32,85 +32,85 @@ chapters:
     title: 注册不是递材料等批文，而是拿证据换结论的双向程序
     video: rendered
     estimate_minutes: 21.35      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 20.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 02-shenqingren
     title: 申请人资格是责任锚点：担不起责的主体不该出现在申报书上
     video: rendered
     estimate_minutes: 22.70      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.23      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 03-shangshi-qian
     title: 上市前的四组证据必须同版，否则每份都对、合起来互不支持
     video: rendered
     estimate_minutes: 20.72      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 15.63      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 21.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-linchuang-shiji
     title: 跳期不是加速，是让某一类问题永远没有答案
     video: rendered
     estimate_minutes: 22.92      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.65      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.54      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 05-anquan-biangeng
     title: 试验期间的变化必须留下同步记录，否则数据一律被当作来路不明
     video: rendered
     estimate_minutes: 22.10      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.38      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.46      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-shenping
     title: 审评结论要能被换一组人复核，做不到多半是推理链没写出来
     video: rendered
     estimate_minutes: 22.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 17.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.52      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-hecha-jianyan
     title: 核查与检验的价值不在补充材料，而在让纸面证据可被推翻
     video: rendered
     estimate_minutes: 23.33      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 18.79      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.55      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-jiakuai
     title: 加快通道换的是证据的时间表，不是证据的门槛
     video: rendered
     estimate_minutes: 23.13      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.43      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.84      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 09-shangshi-hou
     title: 批准只是起点，变更与再注册才是持有人真正的日常
     video: rendered
     estimate_minutes: 23.30      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.14      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.77      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 10-zhongyao-tese
     title: 中药注册的特殊性不在放宽标准，而在证据形态不同
     video: rendered
     estimate_minutes: 23.37      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 18.51      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.52      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-dingyi-shiyong
     title: 管辖判断在合规动作之前，定错管辖则后面全部白做
     video: rendered
     estimate_minutes: 24.73      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 23.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-chiyouren
     title: 责任可以外包作业，不能外包给受托人
     video: rendered
     estimate_minutes: 24.00      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-zhuisu
     title: 追溯的判据不是上了系统，是能从患者倒走回投料批
     video: rendered
     estimate_minutes: 24.82      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 24.02      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-shengchan
     title: 批检验合格只证明这一批，工艺记录才证明下一批
     video: rendered
     estimate_minutes: 24.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 19.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 22.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-jingying
     title: 经营的责任不是把药送到，是送到时它还是原来那批药

@@ -38,7 +38,7 @@
       "spoken": "本章原文 16,852 汉字里，「外治」出现 44 次、「熏洗」33 次、「敷」34 次、「禁忌」30 次、「报告」116 次，而「辨证」0 次。这一章的偏心很明显：它几乎不谈「什么证用什么药」，全部篇幅在谈「怎么让皮肤受得住」。原因不难推：外治是唯一把药物与皮肤同时交给护士处置的技术类别——药不是护士配的，皮却是护士要负责的。所以这一章真正的核心不是药方，是温度、接触面积、作用时间这三个变量，以及过敏与皮肤损伤的识别。",
       "estimateSeconds": 44,
       "audio": "003.mp3",
-      "audioSeconds": 9.72
+      "audioSeconds": 41.74
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "教材列的外治类别：熏洗（含浸洗、淋洗、溻渍）、敷贴（含药膏、散剂调敷、穴位贴敷）、涂搽（含酊剂、油剂）、中药离子导入一类（设备辅助）。剂型与技术不同，护理上要控的变量只有三个：\n三个变量的具体数值，教材一律不给，本章也不给——它们依药液性质、部位、年龄、皮肤状态与现行规范而定。本章要立的是判断：这三个变量存在，且必须由执行者在每一次操作前重新确认，不能沿用上一次。",
       "estimateSeconds": 40,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 38.71
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1644.96,
+  "audioMeasuredSeconds": 1704.38,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

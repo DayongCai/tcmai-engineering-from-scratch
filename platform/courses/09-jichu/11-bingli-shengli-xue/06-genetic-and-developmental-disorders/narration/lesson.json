@@ -103,7 +103,7 @@
       "spoken": "三种传递方式与四种例外，判读上的分野不在单个病例，而在家系的分布形态：显性看代代相连，隐性看同胞受累而父母无病，性连锁看性别分布偏移。单个病例的读数几乎不提供信息，家系图才提供。\n四种例外正是判据的边界：新发突变让显性病可以没有家族史，外显不全让携带者可以没有表现，生殖细胞嵌合让同胞风险与家系图不符，母系传递让分布打破孟德尔比例。四条之中任何一条成立，家系图就会与预期不符；此时不能反过来否定诊断，只能承认这一层判据失效，改走分子层面的证据。\n顺序判据因此是：先看家系形态、再查四种例外、最后才做分子确认。把顺序倒过来，会用一次阴性结果否掉一个临床证据充分的判断。",
       "estimateSeconds": 61,
       "audio": "009.mp3",
-      "audioSeconds": 15.53
+      "audioSeconds": 61.49
     },
     {
       "n": 10,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1809.6,
+  "audioMeasuredSeconds": 1855.56,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

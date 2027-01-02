@@ -103,7 +103,7 @@
       "spoken": "上一章（xibao-jiben-gongneng）的核心判据之一是：「这条链的价值在于可追问：链上的每一环都可以问「如果这一环被阻断，下一环还有没有输入」。」。上一章把功能写成一条可追问的链；本章把血液拆成材料—细胞—止血—判定四段，段与段之间同样可以问「断了会怎样」。",
       "estimateSeconds": 29,
       "audio": "009.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 22.99
     },
     {
       "n": 10,
@@ -117,6 +117,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 2102.81,
+  "audioMeasuredSeconds": 2114.5,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

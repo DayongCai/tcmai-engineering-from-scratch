@@ -4,9 +4,9 @@
  "scanned": 2173,
  "buckets": {
   "gt8": 0,
-  "6-8": 346,
-  "3-6": 1827,
-  "lt3": 0
+  "6-8": 0,
+  "3-6": 2167,
+  "lt3": 6
  },
  "suspectCount": 0,
  "missingHoursEstimate": 0,

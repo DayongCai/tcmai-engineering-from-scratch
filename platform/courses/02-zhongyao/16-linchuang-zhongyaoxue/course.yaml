@@ -44,7 +44,7 @@ chapters:
     title: 炮制不改药名，改的是这味药在方子里干什么
     video: rendered
     estimate_minutes: 26.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.76      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 21.45      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-yongfa-jiliang
     title: 煎法与剂量是两处最容易被跳过的疗效变量

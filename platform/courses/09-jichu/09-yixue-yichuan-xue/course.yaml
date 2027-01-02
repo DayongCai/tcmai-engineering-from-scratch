@@ -98,4 +98,4 @@ chapters:
     title: 「禀赋」不是遗传学的同义词，它是一套描述系统，价值在提问而不在术语对接
     video: rendered
     estimate_minutes: 29.53      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 26.41      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 27.38      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

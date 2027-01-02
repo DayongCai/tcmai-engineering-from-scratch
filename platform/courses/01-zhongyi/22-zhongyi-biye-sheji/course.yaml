@@ -56,19 +56,19 @@ chapters:
     title: 药表的价值在缺项说得清，不在味数多
     video: rendered
     estimate_minutes: 11.47      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 7.33      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 12.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 06-zhongyao-fangji-yaowei
     title: 方剂对账先认药位，再谈配伍
     video: rendered
     estimate_minutes: 10.85      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 11.68      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 07-zhongyao-yaoli-nandu
     title: 难度图谱是代理指标，不能替老师判难
     video: rendered
     estimate_minutes: 10.62      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 11.00      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 08-zhenjiu-jingluo-diben
     title: 底本从零建，先算「还没有的东西」值多少
@@ -86,112 +86,112 @@ chapters:
     title: 挂点覆盖率的分母没建起来之前，分子毫无意义
     video: rendered
     estimate_minutes: 10.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 9.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 11-gushang-gubing-qianyi
     title: 底本可以迁移，章轴必须重算
     video: rendered
     estimate_minutes: 11.03      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 7.60      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 11.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 12-gushang-chuangshang-shijianchuang
     title: 教材不给时点，就别替它编一个
     video: rendered
     estimate_minutes: 10.45      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.88      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-gushang-kangfu-pingding
     title: 缺项填零，量表就成了假分数
     video: rendered
     estimate_minutes: 10.52      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.67      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.05      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-huli-pinggu-diben
     title: 一证多护不是缺陷，是护理评估的常态
     video: rendered
     estimate_minutes: 10.25      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.71      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.64      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-huli-jiaoban-sbar
     title: 交接班留空不是省事，是把风险留给下一班
     video: rendered
     estimate_minutes: 10.93      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 7.24      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.49      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 16-huli-yangsheng-fangan
     title: 忌比宜难写，因为「忌」必须能勾选
     video: rendered
     estimate_minutes: 10.73      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 7.31      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 11.27      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 17-guanli-tongji-diben
     title: 对不上的数不是笔误，是没有人负责计数
     video: rendered
     estimate_minutes: 11.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.99      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 12.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 18-guanli-fugaidu-baobiao
     title: 一个覆盖率会把「章节多」读成「底本齐」
     video: rendered
     estimate_minutes: 10.48      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.23      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 19-guanli-zhengce-guadian
     title: 条文没登记来源，挂上去也是无出处
     video: rendered
     estimate_minutes: 10.15      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.19      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 9.91      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 20-zhineng-icd-jiansuo
     title: 检索栈能重建，才算编码翻译层
     video: rendered
     estimate_minutes: 10.72      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.94      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 12.76      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 21-zhineng-yuyi-zhangliang
     title: 换一种坐标表示，近邻集合先要稳住
     video: rendered
     estimate_minutes: 10.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.81      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 11.18      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 22-zhineng-zhibiao-shibai
     title: 只报均值，等于把失败藏进平均里
     video: rendered
     estimate_minutes: 10.55      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.95      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.42      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 23-wuguan-mianbu-wangzhen
     title: 「神疲」写不进字段，就别硬塞进形态
     video: rendered
     estimate_minutes: 10.53      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.70      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 11.06      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 24-wuguan-fangji-shai
     title: 两条筛方路径的差别，用交集与差集说话
     video: rendered
     estimate_minutes: 10.83      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 7.01      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.47      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 25-wuguan-guangxue-canliang
     title: 留空与写「无」，在报表里是两件事
     video: rendered
     estimate_minutes: 10.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 6.87      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 10.12      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 26-jichu-bingli-diben
     title: 最大的底本层，先证明它可被别人复用
     video: rendered
     estimate_minutes: 10.73      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 7.22      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 11.59      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 27-jichu-bingsheng-jiuzhou
     title: 一条单元打三个轴，覆盖率就会虚高
     video: rendered
     estimate_minutes: 10.77      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 7.08      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 11.37      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 28-jichu-shengli-zhengchangzhi
     title: 正常值没有单位，等于没有参考区间
     video: rendered
     estimate_minutes: 10.67      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 7.17      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 11.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）

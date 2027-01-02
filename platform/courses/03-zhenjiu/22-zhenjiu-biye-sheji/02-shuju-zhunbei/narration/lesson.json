@@ -38,7 +38,7 @@
       "spoken": "本章单元层 13 节 24,091 汉字里，「经络」出现 228 次，「寸」40 次，而「骨度」0 次、「定位」6 次、「穴位」12 次。近一半篇幅（2.1–2.4 四节，11,972 字，占 49.7%）在讲根结、标本、气街、四海——讲的是经络怎么纵横联络，不是体表那几寸怎么记。而病例表的 10 行里有 4 行是位置（穴位与定位、坐标、进针参数、得气）。需要的和给的，正好错开。",
       "estimateSeconds": 38,
       "audio": "003.mp3",
-      "audioSeconds": 7.15
+      "audioSeconds": 37.75
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "针灸的数据丢失有自己的形状。它不像药物试验那样丢在\"剂量\"上，而是丢在三个地方：扎在哪、扎多深多快、谁在评。三者缺一，组间差异就无法归因——到底是不对症、没扎准、量不够，还是评分漂移，四种解释在数据里长得一模一样。\n把底本的 10 行模板按这三类摊开：\n十行里位置占四行，是比例最高的一类，因为位置最容易被\"经验\"两个字糊过去。\"经验取穴\"四个字在表里出现一次，这一例的定位就永久不可复核。",
       "estimateSeconds": 42,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 39.82
     },
     {
       "n": 6,
@@ -117,6 +117,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 449.28,
+  "audioMeasuredSeconds": 508.39,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

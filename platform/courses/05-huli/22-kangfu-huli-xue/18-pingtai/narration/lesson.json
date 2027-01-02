@@ -38,7 +38,7 @@
       "spoken": "本章底本 16,239 汉字、122 段、数字 151 个，是全书数字第二多的一章——它讲知识组织，因此不得不出现编号与条目。但编号多不等于可复算：全课 305,891 汉字里带单位的参数只有 4 处（standards/kangfu-huli/units.json 的 counts.valueLike 现算）。而这个平台的价值主张，恰恰是「每个数都能算回来」。",
       "estimateSeconds": 37,
       "audio": "003.mp3",
-      "audioSeconds": 4.32
+      "audioSeconds": 30.91
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "一门课的可靠性，先取决于它的结构是否可定位。本课的组织方式分四级，每一级各有职责。\n四级结构的用处在于：任何一个说法都能被降级追问——「这句话在哪一节」「这一节依据哪个单元」「这个数怎么算出来」。答不上任何一级，这句话就不该出现在教材里。\n反过来，结构也有一个陷阱：层级越清楚，越容易把人引向填表。四级填满而内容空洞的教材市面上并不少。判断的办法只有一个：看第二级（节）是否写着动作与判据。若每一节都是「概述」「意义」「特点」，结构再整齐也只是目录的放大。",
       "estimateSeconds": 49,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 45.7
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1145.98,
+  "audioMeasuredSeconds": 1206.96,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

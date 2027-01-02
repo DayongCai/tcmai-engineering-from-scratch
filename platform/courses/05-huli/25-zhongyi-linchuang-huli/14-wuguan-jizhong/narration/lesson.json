@@ -38,7 +38,7 @@
       "spoken": "急症现场最常见的四个「顺手动作」，恰好每一个都会让病情更糟：喉头水肿喂水、鼻出血后仰、抽搐掐人中、晕厥扶坐起。四个动作都不需要恶意，只需要「少想一步」。本章用 4 类首动、3 档时限与 6 列记录，把「先做什么」写成不可商量的顺序——气道、循环、意识、出血，四者按序取一，其余全部靠后。",
       "estimateSeconds": 30,
       "audio": "003.mp3",
-      "audioSeconds": 4.06
+      "audioSeconds": 28.63
     },
     {
       "n": 4,
@@ -59,7 +59,7 @@
       "spoken": "急症与病房护理最大的区别在时间结构：病房的护理是「观察—判断—措施—评价」的循环，急症的护理是「一个动作决定下一个动作能不能做」。\n所以急症护理的教学重点不是清单，而是首动：第一步做什么，以及与此对应的禁忌。四类首动对应四类常见急症：\n这张表要背下来的不是病名，是每一行的第三种内容：错在哪。知道错在哪，才能在陌生场景里推出正确动作。",
       "estimateSeconds": 36,
       "audio": "005.mp3",
-      "audioSeconds": 11.3
+      "audioSeconds": 33.94
     },
     {
       "n": 6,
@@ -150,6 +150,6 @@
     }
   ],
   "audioBackend": "edge-tts (C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\edge-tts.exe)",
-  "audioMeasuredSeconds": 1196.54,
+  "audioMeasuredSeconds": 1243.75,
   "estimateVsActual": "estimateSeconds 为排期估算；audioSeconds 为合成实测，成片时长由后者决定"
 }

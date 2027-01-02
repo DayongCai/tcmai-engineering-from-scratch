@@ -104,7 +104,7 @@ chapters:
     title: 品牌护住的是来源的名声，护不住这一批药的质量
     video: rendered
     estimate_minutes: 24.62      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 15.39      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 19.28      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-teshu-guanli
     title: 特殊管理管的不是等级，是每一笔货的来去
@@ -122,7 +122,7 @@ chapters:
     title: 监管划的是底线，合规做的是把底线变成流程
     video: rendered
     estimate_minutes: 26.47      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 16.98      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 20.40      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 17-fengxian-zhuisu
     title: 追溯不解决质量问题，它只解决「出了问题找谁」

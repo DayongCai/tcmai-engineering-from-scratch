@@ -44,7 +44,7 @@ chapters:
     title: 根与茎的分界只有一条：节、叶与芽长在谁身上
     video: rendered
     estimate_minutes: 25.88      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 22.61      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.68      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 04-ye
     title: 一片叶能定的只有大类，定到科要靠叶背那层看不见的结构

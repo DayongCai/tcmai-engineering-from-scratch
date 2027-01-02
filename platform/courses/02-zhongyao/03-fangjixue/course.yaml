@@ -98,22 +98,22 @@ chapters:
     title: 方剂配伍的数据化：药物共现网络
     video: rendered
     estimate_minutes: 25.18      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 14.63      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.89      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 13-jixing-jianfu
     title: 剂型与煎服法：方剂的物理形态
     video: rendered
     estimate_minutes: 26.27      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 18.90      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 25.64      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 14-biaoli-yongyang
     title: 表里双解与治痈疡：六首方的两个方向
     video: rendered
     estimate_minutes: 28.23      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 20.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 33.97      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
 
   - slug: 15-fangzheng-ai
     title: 方证对应与 AI：第24章的四个层次
     video: rendered
     estimate_minutes: 30.97      # = lesson.json estimateTotalSeconds ÷ 60
-    measured_minutes: 23.93      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
+    measured_minutes: 29.72      # = lesson.json audioMeasuredSeconds ÷ 60（实测配音）
